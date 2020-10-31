@@ -3,417 +3,215 @@ jurisdiction: "BE"
 number: "426.51"
 title: "Gesetz über die Pärke von nationaler Bedeutung und das Weltnaturerbe"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133343/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23761"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Loi sur les parcs d'importance nationale et sur les sites du patrimoine mondial naturel (LPaP)
 
-426.51
-
-Loi
-sur les parcs d'importance nationale et sur les sites du patrimoine
-mondial naturel (LPaP)
-du 01.02.2012 (état au 01.01.2013)
+du 01.02.2012 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
-en application des articles 23e ss de la loi fédérale du 1 er juillet 1966 sur la
-protection de la nature et du paysage (LPN) 1) et des articles 31 et 32 de la
-Constitution cantonale2),
+
+en application des articles 23e ss de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage (LPN)[^1] et des articles 31 et 32 de la Constitution cantonale[^2],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-1 Généralités
-Art. 1
-Objet et but
-1
-La présente loi réglemente le soutien que le canton apporte aux parcs
-d’importance nationale (parcs) et aux sites du patrimoine mondial naturel.
-2
+# 1 Généralités
 
-Elle vise la mise en place de conditions générales favorables à la création et
-à la gestion de parcs ainsi qu’à la reconnaissance et à la protection des sites
-du patrimoine mondial naturel.
-Art. 2
-Champ d’application
-1
-La présente loi s’applique aux parcs et aux sites du patrimoine mondial
-naturel entièrement ou partiellement situés dans le canton de Berne.
+###### Art. 1 Objet et but
 
-2 Parcs
-Art. 3
-Principe
-1
-Le canton soutient les efforts déployés par les communes et les régions en
-vue de l’étude de faisabilité, de la création et de la gestion de parcs.
-2
+<sup>1</sup> La présente loi réglemente le soutien que le canton apporte aux parcs d’importance nationale (parcs) et aux sites du patrimoine mondial naturel.
 
-Il encourage la coopération entre les parcs situés dans le canton de Berne et
-favorise leur mise en réseau avec des parcs situés en-dehors du canton.
+<sup>2</sup> Elle vise la mise en place de conditions générales favorables à la création et à la gestion de parcs ainsi qu’à la reconnaissance et à la protection des sites du patrimoine mondial naturel.
 
-1)
+###### Art. 2 Champ d’application
 
-RS 451
-RSB 101.1
-* Tableaux des modifications à la fin du document
-12-53
-2)
+<sup>1</sup> La présente loi s’applique aux parcs et aux sites du patrimoine mondial naturel entièrement ou partiellement situés dans le canton de Berne.
 
-426.51
+# 2 Parcs
 
-2
+###### Art. 3 Principe
 
-Art. 4
-Organes responsables des parcs
-1
-Les organes responsables des parcs s’organisent sous la forme d’une
-personne morale de droit public ou de droit privé.
-2
+<sup>1</sup> Le canton soutient les efforts déployés par les communes et les régions en vue de l’étude de faisabilité, de la création et de la gestion de parcs.
 
-Les communes situées dans le périmètre d’un parc (communes du parc) sont
-représentées de manière déterminante au sein de l’organe responsable et
-disposent de la majorité des voix dans l’organe suprême.
-3
+<sup>2</sup> Il encourage la coopération entre les parcs situés dans le canton de Berne et favorise leur mise en réseau avec des parcs situés en-dehors du canton.
 
-Les organes responsables des parcs élaborent et mettent en œuvre
+###### Art. 4 Organes responsables des parcs
 
-a
-b
+<sup>1</sup> Les organes responsables des parcs s’organisent sous la forme d’une personne morale de droit public ou de droit privé.
 
-le plan de management nécessaire à la création du parc et
-la charte sur la gestion et l’assurance de la qualité de celui-ci.
-4
-Ils veillent à ce que la population, les communes, les régions d’aménagement
-ou les conférences régionales, les entreprises et les organisations intéressées
-de la région concernée soient associées de manière adéquate aux phases
-d’étude de faisabilité, de création et de gestion du parc.
-5
+<sup>2</sup> Les communes situées dans le périmètre d’un parc (communes du parc) sont représentées de manière déterminante au sein de l’organe responsable et disposent de la majorité des voix dans l’organe suprême.
 
-Ils présentent chaque année au service compétent de la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques un compte
-rendu de leur activité et de l’utilisation des aides financières fédérales et
-cantonales.
-Art. 5
+<sup>3</sup> Les organes responsables des parcs élaborent et mettent en œuvre
 
-Communes du parc, régions d’aménagement ou conférences
-régionales
-1
-Les communes du parc ainsi que les régions d’aménagement ou les
-conférences régionales harmonisent leurs plans avec les objectifs du parc et
-tiennent compte de ceux-ci dans le cadre de leurs autres activités à incidence
-spatiale.
-Art. 6
-Contrat de parc
-1
-L’organe responsable du parc conclut avec les communes concernées un
-contrat dont la durée de validité minimale est de dix ans.
-2
+- a le plan de management nécessaire à la création du parc et
+- b la charte sur la gestion et l’assurance de la qualité de celui-ci.
 
-Le contrat de parc est un élément de la charte sur la gestion et l’assurance de
-la qualité du parc. Il règle en particulier
-a
-b
-c
-d
+<sup>4</sup> Ils veillent à ce que la population, les communes, les régions d’aménagement ou les conférences régionales, les entreprises et les organisations intéressées de la région concernée soient associées de manière adéquate aux phases d’étude de faisabilité, de création et de gestion du parc.
 
-le périmètre du parc;
-les objectifs stratégiques du parc;
-les mesures d’organisation permettant d’atteindre ces objectifs;
-les ressources financières et la répartition des coûts.
-3
-Il nécessite l’approbation du corps électoral des communes du parc. Dans les
-communes dotées d’un parlement, celui-ci est compétent pour arrêter la
-décision à cet égard, sous réserve de la votation populaire facultative.
+<sup>5</sup> Ils présentent chaque année au service compétent de la Direction de l’intérieur et de la justice un compte rendu de leur activité et de l’utilisation des aides financières fédérales et cantonales. \*
 
-3
+###### Art. 5 Communes du parc, régions d’aménagement ou conférences régionales
 
-426.51
+<sup>1</sup> Les communes du parc ainsi que les régions d’aménagement ou les conférences régionales harmonisent leurs plans avec les objectifs du parc et tiennent compte de ceux-ci dans le cadre de leurs autres activités à incidence spatiale.
 
-4
+###### Art. 6 Contrat de parc
 
-Le contrat de parc est soumis à l’examen préalable et à l’approbation du
-service compétent de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques.
+<sup>1</sup> L’organe responsable du parc conclut avec les communes concernées un contrat dont la durée de validité minimale est de dix ans.
 
-3 Patrimoine mondial naturel
-Art. 7
-Principe
-1
-Le canton soutient les efforts déployés en vue de l’inscription de biens
-naturels dignes de protection sur la liste du patrimoine mondial de
-l’Organisation des Nations Unies pour l’éducation, la science et la culture
-(UNESCO).
-2
+<sup>2</sup> Le contrat de parc est un élément de la charte sur la gestion et l’assurance de la qualité du parc. Il règle en particulier
 
-Il s’engage pour la protection du patrimoine mondial naturel, conformément à
-la Convention du 23 novembre 1972 pour la protection du patrimoine mondial
-culturel et naturel1).
-Art. 8
-Candidatures
-1
-Les candidatures à l’inscription de biens naturels dignes de protection sur la
-liste du patrimoine mondial de l’UNESCO nécessitent l’approbation du Conseilexécutif, qui décide en qualité de dernière instance cantonale.
-Art. 9
-Organes responsables des sites du patrimoine mondial naturel
-1
-Les organes responsables des sites du patrimoine mondial naturel
-s’organisent sous la forme d’une personne morale de droit public ou de droit
-privé.
-2
+- a le périmètre du parc;
+- b les objectifs stratégiques du parc;
+- c les mesures d’organisation permettant d’atteindre ces objectifs;
+- d les ressources financières et la répartition des coûts.
 
-Ils prennent des mesures en vue de protéger le patrimoine mondial naturel.
+<sup>3</sup> Il nécessite l’approbation du corps électoral des communes du parc. Dans les communes dotées d’un parlement, celui-ci est compétent pour arrêter la décision à cet égard, sous réserve de la votation populaire facultative.
 
-3
+<sup>4</sup> Le contrat de parc est soumis à l’examen préalable et à l’approbation du service compétent de la Direction de l’intérieur et de la justice. \*
 
-Ils veillent à ce que la population, les communes, les régions d’aménagement
-ou les conférences régionales, les entreprises et les organisations intéressées
-de la région concernée soient associées de manière adéquate aux
-candidatures à l’inscription de biens naturels dignes de protection sur la liste du
-patrimoine mondial de l’UNESCO ainsi qu’à la mise en oeuvre de mesures
-visant à protéger le patrimoine mondial naturel.
-4
+# 3 Patrimoine mondial naturel
 
-Ils présentent chaque année au service compétent de la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques un compte
-rendu de leur activité et de l’utilisation des aides financières fédérales et
-cantonales.
+###### Art. 7 Principe
 
-1)
+<sup>1</sup> Le canton soutient les efforts déployés en vue de l’inscription de biens naturels dignes de protection sur la liste du patrimoine mondial de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO).
 
-RS 0.451.41
+<sup>2</sup> Il s’engage pour la protection du patrimoine mondial naturel, conformément à la Convention du 23 novembre 1972 pour la protection du patrimoine mondial culturel et naturel[^3].
 
-426.51
+###### Art. 8 Candidatures
 
-4
+<sup>1</sup> Les candidatures à l’inscription de biens naturels dignes de protection sur la liste du patrimoine mondial de l’UNESCO nécessitent l’approbation du Conseil-exécutif, qui décide en qualité de dernière instance cantonale.
 
-Art. 10
-Communes, régions d’aménagement ou conférences régionales
-1
-Les communes ainsi que les régions d’aménagement ou les conférences
-régionales harmonisent leurs plans avec la protection du patrimoine mondial
-naturel et tiennent compte de celle-ci dans le cadre de leurs autres activités à
-incidence spatiale.
+###### Art. 9 Organes responsables des sites du patrimoine mondial naturel
 
-4 Tâches du canton
-Art. 11
-Principe
-1
-Le canton tient compte des objectifs des parcs et de la protection du
-patrimoine mondial naturel dans le cadre de ses plans et de ses autres
-activités à incidence spatiale.
-Art. 12
-Garantie territoriale et coordination
-1
-Le Conseil-exécutif inscrit dans le plan directeur cantonal les parcs et les
-sites du patrimoine mondial naturel sis dans le canton de Berne.
-2
+<sup>1</sup> Les organes responsables des sites du patrimoine mondial naturel s’organisent sous la forme d’une personne morale de droit public ou de droit privé.
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques examine, dans le cadre de l’examen préalable et
-de l’approbation des plans établis par les communes, par les régions
-d’aménagement ou les conférences régionales, si ceux-ci sont coordonnés
-avec les objectifs des parcs et la protection du patrimoine mondial naturel.
-3
+<sup>2</sup> Ils prennent des mesures en vue de protéger le patrimoine mondial naturel.
 
-Les services administratifs qui, en vertu de la présente loi ou de la législation
-spéciale, traitent d’affaires concernant les parcs et le patrimoine mondial
-naturel, harmonisent leurs activités entre eux.
-Art. 13
-Coopération avec la Confédération
-1
-Le canton assure la coordination avec la Confédération dans le domaine des
-parcs et des sites du patrimoine mondial naturel.
-2
+<sup>3</sup> Ils veillent à ce que la population, les communes, les régions d’aménagement ou les conférences régionales, les entreprises et les organisations intéressées de la région concernée soient associées de manière adéquate aux candidatures à l’inscription de biens naturels dignes de protection sur la liste du patrimoine mondial de l’UNESCO ainsi qu’à la mise en oeuvre de mesures visant à protéger le patrimoine mondial naturel.
 
-Les organes responsables des parcs et des sites du patrimoine mondial
-naturel concernés sont associés de manière adéquate aux négociations entre
-le canton et la Confédération.
-3
+<sup>4</sup> Ils présentent chaque année au service compétent de la Direction de l’intérieur et de la justice un compte rendu de leur activité et de l’utilisation des aides financières fédérales et cantonales. \*
 
-Le Conseil-exécutif approuve les conventions-programmes sur les aides
-financières globales que la Confédération octroie aux organes responsables
-des parcs et des sites du patrimoine mondial naturel. Il habilite la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques à les signer.
+###### Art. 10 Communes, régions d’aménagement ou conférences régionales
 
-5
+<sup>1</sup> Les communes ainsi que les régions d’aménagement ou les conférences régionales harmonisent leurs plans avec la protection du patrimoine mondial naturel et tiennent compte de celle-ci dans le cadre de leurs autres activités à incidence spatiale.
 
-426.51
+# 4 Tâches du canton
 
-4
+###### Art. 11 Principe
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques
-a
-b
-c
+<sup>1</sup> Le canton tient compte des objectifs des parcs et de la protection du patrimoine mondial naturel dans le cadre de ses plans et de ses autres activités à incidence spatiale.
 
-examine les demandes adressées par les organes responsables des
-parcs et des sites du patrimoine mondial naturel à la Confédération et les
-lui remet;
-assure la transmission des aides financières de la Confédération aux
-organes responsables concernés;
-est responsable de l’établissement des comptes rendus destinés à la
-Confédération.
+###### Art. 12 Garantie territoriale et coordination
 
-Art. 14
+<sup>1</sup> Le Conseil-exécutif inscrit dans le plan directeur cantonal les parcs et les sites du patrimoine mondial naturel sis dans le canton de Berne.
 
-Parcs et sites du patrimoine mondial naturel situés dans plusieurs
-cantons
-1
-Dans le cas des parcs et des sites du patrimoine mondial naturel qui
-s’étendent au-delà du territoire bernois, le canton assure la coordination avec
-les autres cantons concernés.
-2
+<sup>2</sup> Le service compétent de la Direction de l’intérieur et de la justice examine, dans le cadre de l’examen préalable et de l’approbation des plans établis par les communes, par les régions d’aménagement ou les conférences régionales, si ceux-ci sont coordonnés avec les objectifs des parcs et la protection du patrimoine mondial naturel. \*
 
-En accord avec les autres cantons concernés, le Conseil-exécutif peut
-assumer la responsabilité à l’égard de la Confédération ou transférer cette
-responsabilité à un autre canton.
-3
+<sup>3</sup> Les services administratifs qui, en vertu de la présente loi ou de la législation spéciale, traitent d’affaires concernant les parcs et le patrimoine mondial naturel, harmonisent leurs activités entre eux.
 
-Le Conseil-exécutif réglemente au moyen de contrats la coopération avec les
-autres cantons concernés et habilite la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques à les signer.
+###### Art. 13 Coopération avec la Confédération
 
-5 Subventions cantonales
-Art. 15
-Parcs
-1
-Sur demande, le canton peut octroyer des aides financières
-a
+<sup>1</sup> Le canton assure la coordination avec la Confédération dans le domaine des parcs et des sites du patrimoine mondial naturel.
 
-allant jusqu’à deux tiers des coûts attestés, destinées à l’étude de
-faisabilité et au projet de parc, lorsque celui-ci va vraisemblablement
-obtenir la reconnaissance de la Confédération;
-b
-allant jusqu’à un tiers des coûts attestés, destinées à la création ainsi qu’à
-la gestion et à l’assurance de la qualité d’un parc, pour autant que celui-ci
-soit reconnu par la Confédération.
-2
-Dès le début de la phase de création d’un parc (al. 1, lit. b), le canton
-subordonne en règle générale son soutien à une participation équitable au
-financement de la Confédération et, le cas échéant, des autres cantons
-concernés.
+<sup>2</sup> Les organes responsables des parcs et des sites du patrimoine mondial naturel concernés sont associés de manière adéquate aux négociations entre le canton et la Confédération.
 
-426.51
+<sup>3</sup> Le Conseil-exécutif approuve les conventions-programmes sur les aides financières globales que la Confédération octroie aux organes responsables des parcs et des sites du patrimoine mondial naturel. Il habilite la Direction de l’intérieur et de la justice à les signer. \*
 
-6
+<sup>4</sup> Le service compétent de la Direction de l’intérieur et de la justice \*
 
-Art. 16
-Sites du patrimoine mondial naturel
-1
-Le canton peut soutenir, sur demande, des candidatures à l’inscription de
-biens naturels dignes de protection sur la liste du patrimoine mondial de
-l’UNESCO par des aides financières allant au maximum jusqu’à 50 pour cent
-des coûts attestés, pour autant qu’il soit vraisemblable que la Confédération
-approuve les candidatures concernées.
-2
+- a examine les demandes adressées par les organes responsables des parcs et des sites du patrimoine mondial naturel à la Confédération et les lui remet;
+- b assure la transmission des aides financières de la Confédération aux organes responsables concernés;
+- c est responsable de l’établissement des comptes rendus destinés à la Confédération.
 
-Il peut accorder aux organes responsables des sites du patrimoine mondial
-inscrits sur la liste de l’UNESCO des aides financières à la gestion allant
-jusqu’à un tiers des coûts attestés, pour autant que la Confédération et, le cas
-échéant, les autres cantons concernés participent de manière équitable au
-financement.
-Art. 17
-Coopération
-1
-Sur demande, le canton peut soutenir des projets de coopération de parcs et
-de sites du patrimoine mondial naturel par des aides financières s’élevant au
-maximum à 50 pour cent des coûts attestés.
-Art. 18
-Conditions
-1
-L’attribution d’aides financières présuppose que les organes responsables et
-les communes impliquées fournissent, ensemble, des prestations financières
-propres s’élevant au minimum à 20 pour cent des coûts totaux attestés. Au
-surplus, les dispositions de la législation sur les subventions cantonales sont
-applicables.
-Art. 19
-Contrats de prestations
-1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques conclut des contrats de prestations avec les
-organes responsables des parcs et des sites du patrimoine mondial naturel.
-2
+###### Art. 14 Parcs et sites du patrimoine mondial naturel situés dans plusieurs cantons
 
-Les contrats de prestations réglementent notamment les prestations à fournir
-par les organes responsables et les effets ainsi visés, le montant des aides
-financières accordées et les modalités de leur versement, l’établissement de
-comptes rendus (art. 4, al. 5 et art. 9, al. 4) ainsi que les conséquences pour le
-cas où les prestations convenues ne sont pas fournies.
-Art. 20
-Crédit-cadre
-1
-Le Grand Conseil est seul compétent pour arrêter tous les quatre ans, par un
-crédit-cadre, le montant qui peut être affecté aux aides financières en
-application des articles 15 à 17.
+<sup>1</sup> Dans le cas des parcs et des sites du patrimoine mondial naturel qui s’étendent au-delà du territoire bernois, le canton assure la coordination avec les autres cantons concernés.
 
-7
+<sup>2</sup> En accord avec les autres cantons concernés, le Conseil-exécutif peut assumer la responsabilité à l’égard de la Confédération ou transférer cette responsabilité à un autre canton.
 
-426.51
+<sup>3</sup> Le Conseil-exécutif réglemente au moyen de contrats la coopération avec les autres cantons concernés et habilite la Direction de l’intérieur et de la justice à les signer. \*
 
-2
+# 5 Subventions cantonales
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques est responsable de l’utilisation du crédit-cadre.
+###### Art. 15 Parcs
 
-6 Entrée en vigueur
-Art. 21
-1
-La présente loi entre en vigueur le 1er janvier 2013.
+<sup>1</sup> Sur demande, le canton peut octroyer des aides financières
 
-Berne, le 1er février 2012
+- a allant jusqu’à deux tiers des coûts attestés, destinées à l’étude de faisabilité et au projet de parc, lorsque celui-ci va vraisemblablement obtenir la reconnaissance de la Confédération;
+- b allant jusqu’à un tiers des coûts attestés, destinées à la création ainsi qu’à la gestion et à l’assurance de la qualité d’un parc, pour autant que celui-ci soit reconnu par la Confédération.
 
-Au nom du Grand Conseil,
-le président: Giauque
-la vice-chancelière: Aeschmann
+<sup>2</sup> Dès le début de la phase de création d’un parc (al. 1, lit. b), le canton subordonne en règle générale son soutien à une participation équitable au financement de la Confédération et, le cas échéant, des autres cantons concernés.
 
-426.51
+###### Art. 16 Sites du patrimoine mondial naturel
 
-8
+<sup>1</sup> Le canton peut soutenir, sur demande, des candidatures à l’inscription de biens naturels dignes de protection sur la liste du patrimoine mondial de l’UNESCO par des aides financières allant au maximum jusqu’à 50 pour cent des coûts attestés, pour autant qu’il soit vraisemblable que la Confédération approuve les candidatures concernées.
+
+<sup>2</sup> Il peut accorder aux organes responsables des sites du patrimoine mondial inscrits sur la liste de l’UNESCO des aides financières à la gestion allant jusqu’à un tiers des coûts attestés, pour autant que la Confédération et, le cas échéant, les autres cantons concernés participent de manière équitable au financement.
+
+###### Art. 17 Coopération
+
+<sup>1</sup> Sur demande, le canton peut soutenir des projets de coopération de parcs et de sites du patrimoine mondial naturel par des aides financières s’élevant au maximum à 50 pour cent des coûts attestés.
+
+###### Art. 18 Conditions
+
+<sup>1</sup> L’attribution d’aides financières présuppose que les organes responsables et les communes impliquées fournissent, ensemble, des prestations financières propres s’élevant au minimum à 20 pour cent des coûts totaux attestés. Au surplus, les dispositions de la législation sur les subventions cantonales sont applicables.
+
+###### Art. 19 Contrats de prestations
+
+<sup>1</sup> Le service compétent de la Direction de l’intérieur et de la justice conclut des contrats de prestations avec les organes responsables des parcs et des sites du patrimoine mondial naturel. \*
+
+<sup>2</sup> Les contrats de prestations réglementent notamment les prestations à fournir par les organes responsables et les effets ainsi visés, le montant des aides financières accordées et les modalités de leur versement, l’établissement de comptes rendus (art. 4, al. 5 et art. 9, al. 4) ainsi que les conséquences pour le cas où les prestations convenues ne sont pas fournies.
+
+###### Art. 20 Crédit-cadre
+
+<sup>1</sup> Le Grand Conseil est seul compétent pour arrêter tous les quatre ans, par un crédit-cadre, le montant qui peut être affecté aux aides financières en application des articles 15 à 17.
+
+<sup>2</sup> Le service compétent de la Direction de l’intérieur et de la justice est responsable de l’utilisation du crédit-cadre. \*
+
+# 6 Entrée en vigueur
+
+###### Art. 21
+
+<sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 2013.
+
+Berne, le 1er février 2012 Au nom du Grand Conseil, le président: Giauque la vice-chancelière: Aeschmann
 
 Tableau des modifications par date de décision
-Décision
-01.02.2012
 
-Entrée en
-vigueur
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-12-53
-
-9
-
-426.51
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 01.02.2012 | 01.01.2013 | Texte législatif | première version | 12-53 |
+| 02.09.2020 | 01.11.2020 | Art. 4 al. 5 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 6 al. 4 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 9 al. 4 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 12 al. 2 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 13 al. 3 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 13 al. 4 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 14 al. 3 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 19 al. 1 | modifié | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 20 al. 2 | modifié | 20-089 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 01.02.2012 | 01.01.2013 | première version | 12-53 |
+| Art. 4 al. 5 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 6 al. 4 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 9 al. 4 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 12 al. 2 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 13 al. 3 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 13 al. 4 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 14 al. 3 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 19 al. 1 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
+| Art. 20 al. 2 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
 
-Texte législatif
-
-01.02.2012
-
-Entrée en
-vigueur
-01.01.2013
-
-Modification
-
-Référence ROB
-
-première version
-
-12-53
+[^1]: RS 451
+[^2]: RSB 101.1
+[^3]: RS 0.451.41
