@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/96529/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verfassung
 des Kantons Wallis
 (KV)
-vom 08.03.1907 (Stand 01.02.2018)
+vom 08.03.1907 (Stand 01.11.2020)
 Im Namen Gottes des Allmächtigen!
 
 1 Allgemeine Grundsätze
@@ -648,9 +648,7 @@ Art. 44 *
 
 Der Grosse Rat versammelt sich von Rechts wegen:
 
-a)
-
-zur konstituierenden Session am vierten Montag nach seiner Gesamterneuerung;
+a) * zur konstituierenden Session am siebten Montag nach seiner Gesamterneuerung;
 b) * zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten
 Terminen.
 c)
@@ -797,8 +795,7 @@ zu besetzen, insofern die Gesamterneuerung nicht innert vier Monaten erfolgt. *
 5
 
 Die Wahl der Mitglieder des Staatsrates findet mittels des gleichen Listenskrutiniums statt. Werden die Wahlverhandlungen am bestimmten Tage
-nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag
-wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. *
+nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. *
 6
 
 Hat sich im ersten Wahlgange die absolute Mehrheit nicht auf soviele Personen vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In
@@ -1325,7 +1322,7 @@ Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem
 1
 
 Die Wahl des Ständerates findet mittels des gleichen Listenskrutiniums
-statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. *
+statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. *
 2
 
 26
@@ -3123,6 +3120,30 @@ Art. 65a
 
 eingefügt
 
+10.03.2016
+
+01.11.2020
+
+Art. 44 Abs. 1, a)
+
+geändert
+
+10.03.2016
+
+01.11.2020
+
+Art. 52 Abs. 6
+
+geändert
+
+10.03.2016
+
+01.11.2020
+
+Art. 85a Abs. 2
+
+geändert
+
 38
 
 Quelle Publikation
@@ -3171,6 +3192,12 @@ BO/Abl. 24/2016,
 5/2018
 BO/Abl. 24/2016,
 5/2018
+RO/AGS 2019-026,
+2020-084
+RO/AGS 2019-026,
+2020-084
+RO/AGS 2019-026,
+2020-084
 
 101.1
 
@@ -3512,6 +3539,14 @@ Art. 44
 
 totalrevidiert
 
+Art. 44 Abs. 1, a)
+
+10.03.2016
+
+01.11.2020
+
+geändert
+
 Art. 44 Abs. 1, b)
 
 24.09.2000
@@ -3656,14 +3691,6 @@ Art. 52 Abs. 4
 
 eingefügt
 
-Art. 52 Abs. 5
-
-11.11.1920
-
-07.01.1921
-
-eingefügt
-
 40
 
 Quelle Publikation
@@ -3683,6 +3710,8 @@ RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1994 f 1, 81 | d
 1, 96
+RO/AGS 2019-026,
+2020-084
 BO/Abl. 31/2000,
 11/2002
 RO/AGS 1920-1923 f
@@ -3715,8 +3744,6 @@ RO/AGS 1994 f 1, 81 | d
 1, 96
 RO/AGS 1994 f 1, 81 | d
 1, 96
-RO/AGS 1920-1923 f
-119 | d 110
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1920-1923 f
@@ -3726,7 +3753,7 @@ RO/AGS 1920-1923 f
 
 101.1
 Element
-Art. 52 Abs. 6
+Art. 52 Abs. 5
 
 Beschluss
 11.11.1920
@@ -3739,9 +3766,25 @@ eingefügt
 
 Art. 52 Abs. 6
 
+11.11.1920
+
+07.01.1921
+
+eingefügt
+
+Art. 52 Abs. 6
+
 21.01.1996
 
 01.02.1997
+
+geändert
+
+Art. 52 Abs. 6
+
+10.03.2016
+
+01.11.2020
 
 geändert
 
@@ -3913,27 +3956,15 @@ Art. 72
 
 totalrevidiert
 
-Art. 73
-
-28.09.1975
-
-01.01.1981
-
-totalrevidiert
-
-Art. 74
-
-28.09.1975
-
-01.01.1981
-
-totalrevidiert
-
 Quelle Publikation
+RO/AGS 1920-1923 f
+119 | d 110
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1997 f 1, 267 |
 d 1, 277
+RO/AGS 2019-026,
+2020-084
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1997 f 1, 267 |
@@ -3981,16 +4012,12 @@ RO/AGS 1981 f 218,
 221 | 228, 231
 RO/AGS 1981 f 218,
 221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
 
 41
 
 101.1
 Element
-Art. 75
+Art. 73
 
 Beschluss
 28.09.1975
@@ -3999,6 +4026,22 @@ Inkrafttreten
 01.01.1981
 
 Änderung
+totalrevidiert
+
+Art. 74
+
+28.09.1975
+
+01.01.1981
+
+totalrevidiert
+
+Art. 75
+
+28.09.1975
+
+01.01.1981
+
 totalrevidiert
 
 Art. 75 Abs. 3
@@ -4201,17 +4244,13 @@ Art. 84 Abs. 2
 
 geändert
 
-Art. 84 Abs. 4
-
-20.11.1919
-
-13.03.1920
-
-geändert
-
 42
 
 Quelle Publikation
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
 RO/AGS 1981 f 218,
 221 | 228, 231
 BO/Abl. 30/2004,
@@ -4264,21 +4303,26 @@ RO/AGS 1911-1913 f
 199 | d 125
 RO/AGS 1952 f 242 | d
 242
-RO/AGS 1917-1920 f
-413 | d 413, 1920-1923
-f 15 | d 15
 
 101.1
 Element
 Art. 84 Abs. 4
 
 Beschluss
-21.12.1952
+20.11.1919
 
 Inkrafttreten
-23.01.1953
+13.03.1920
 
 Änderung
+geändert
+
+Art. 84 Abs. 4
+
+21.12.1952
+
+23.01.1953
+
 geändert
 
 Art. 84 Abs. 5
@@ -4342,6 +4386,14 @@ Art. 85a Abs. 2
 21.01.1996
 
 01.02.1997
+
+geändert
+
+Art. 85a Abs. 2
+
+10.03.2016
+
+01.11.2020
 
 geändert
 
@@ -4449,31 +4501,10 @@ Art. 91 Abs. 1, b)
 
 geändert
 
-Art. 91 Abs. 1, c)
-
-12.04.1970
-
-01.11.1970
-
-geändert
-
-Art. 91 Abs. 1, d)
-
-12.04.1970
-
-01.11.1970
-
-geändert
-
-Art. 91 Abs. 1, e)
-
-12.04.1970
-
-01.11.1970
-
-aufgehoben
-
 Quelle Publikation
+RO/AGS 1917-1920 f
+413 | d 413, 1920-1923
+f 15 | d 15
 RO/AGS 1952 f 242 | d
 242
 RO/AGS 1917-1920 f
@@ -4496,6 +4527,8 @@ RO/AGS 1934-1935 f
 76 | d 76
 RO/AGS 1997 f 1, 267 |
 d 1, 277
+RO/AGS 2019-026,
+2020-084
 RO/AGS 1997 f 1, 267 |
 d 1, 277
 RO/AGS 1969 f 60 | d
@@ -4524,18 +4557,12 @@ RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
 
 43
 
 101.1
 Element
-Art. 91 Abs. 1, f)
+Art. 91 Abs. 1, c)
 
 Beschluss
 12.04.1970
@@ -4544,6 +4571,30 @@ Inkrafttreten
 01.11.1970
 
 Änderung
+geändert
+
+Art. 91 Abs. 1, d)
+
+12.04.1970
+
+01.11.1970
+
+geändert
+
+Art. 91 Abs. 1, e)
+
+12.04.1970
+
+01.11.1970
+
+aufgehoben
+
+Art. 91 Abs. 1, f)
+
+12.04.1970
+
+01.11.1970
+
 aufgehoben
 
 Art. 91 Abs. 2
@@ -4685,6 +4736,12 @@ totalrevidiert
 44
 
 Quelle Publikation
+RO/AGS 1970 f 15, 138
+| d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138

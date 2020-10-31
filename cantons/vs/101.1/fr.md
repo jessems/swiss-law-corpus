@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "fr"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/96529/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Constitution
 du canton du Valais
 (Cst. cant.)
-du 08.03.1907 (état 01.02.2018)
+du 08.03.1907 (état 01.11.2020)
 Au nom de Dieu tout-puissant!
 
 1 Principes généraux
@@ -652,9 +652,7 @@ Art. 44 *
 
 Le Grand Conseil s'assemble de plein droit:
 
-a)
-
-en session constitutive le quatrième lundi qui suit son renouvellement
+a) * en session constitutive le septième lundi qui suit son renouvellement
 intégral;
 b) * en sessions ordinaires, aux échéances fixées par la loi.
 c)
@@ -801,7 +799,7 @@ moins que le renouvellement intégral n'intervienne dans les quatre mois. *
 5
 
 La nomination des membres du Conseil d'Etat a lieu par un même scrutin
-de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le deuxième dimanche qui suit. Dans ce cas, le
+de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit. Dans ce cas, le
 résultat de la première opération et l'avis de la reprise des opérations seront publiés immédiatement. *
 6
 
@@ -1333,7 +1331,7 @@ seul arrondissement électoral. *
 1
 
 La nomination des députés au Conseil des Etats a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les
-élections, elles seront reprises le deuxième dimanche qui suit. Dans ce cas,
+élections, elles seront reprises le troisième dimanche qui suit. Dans ce cas,
 le résultat de la première opération et l'avis de reprise des opérations seront publiés immédiatement. *
 2
 
@@ -3168,6 +3166,22 @@ Art. 65a
 
 introduit
 
+10.03.2016
+
+01.11.2020
+
+Art. 44 al. 1, a)
+
+modifié
+
+10.03.2016
+
+01.11.2020
+
+Art. 52 al. 6
+
+modifié
+
 RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
@@ -3219,8 +3233,35 @@ BO/Abl. 24/2016,
 5/2018
 BO/Abl. 24/2016,
 5/2018
+RO/AGS 2019-026,
+2020-084
+RO/AGS 2019-026,
+2020-084
 
 37
+
+101.1
+Décision
+10.03.2016
+
+38
+
+Entrée en
+vigueur
+01.11.2020
+
+Elément
+
+Modification
+
+Source publication
+
+Art. 85a al. 2
+
+modifié
+
+RO/AGS 2019-026,
+2020-084
 
 101.1
 
@@ -3236,6 +3277,69 @@ Acte législatif
 Entrée en
 vigueur
 02.06.1907
+
+Modification
+
+Source publication
+
+première
+version
+révisé
+totalement
+révisé
+totalement
+introduit
+
+RO/AGS 1907 f 215,
+249 | d 173, 206
+RO/AGS 1974 f 4 | d 1,
+1993 f 1, 102 | d 1, 116
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+BO/Abl. 20/1999,
+40/2000
+RO/AGS 1976 f 51, 52 |
+d 105, 106
+RO/AGS 1920-1923 f
+119 | d 110
+BO/Abl. 31/2002,
+51/2004
+BO/Abl. 3/2007,
+26/2009
+BO/Abl. 3/2007,
+26/2009
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1973 f 60, 72 |
+d 60, 74
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1972 f 136 | d
+136, 1973 f 46 | d 49
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
 
 Art. 2
 
@@ -3397,71 +3501,6 @@ Art. 38
 
 01.06.1994
 
-38
-
-Modification
-
-Source publication
-
-première
-version
-révisé
-totalement
-révisé
-totalement
-introduit
-
-RO/AGS 1907 f 215,
-249 | d 173, 206
-RO/AGS 1974 f 4 | d 1,
-1993 f 1, 102 | d 1, 116
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-BO/Abl. 20/1999,
-40/2000
-RO/AGS 1976 f 51, 52 |
-d 105, 106
-RO/AGS 1920-1923 f
-119 | d 110
-BO/Abl. 31/2002,
-51/2004
-BO/Abl. 3/2007,
-26/2009
-BO/Abl. 3/2007,
-26/2009
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1973 f 60, 72 |
-d 60, 74
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1972 f 136 | d
-136, 1973 f 46 | d 49
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-
 révisé
 totalement
 modifié
@@ -3485,6 +3524,8 @@ révisé
 totalement
 révisé
 totalement
+
+39
 
 101.1
 Elément
@@ -3499,74 +3540,11 @@ Entrée en
 vigueur
 01.06.1994
 
-Modification
-
-Source publication
-
 Art. 39 al. 2
 
 10.03.2016
 
 01.02.2018
-
-révisé
-totalement
-modifié
-
-RO/AGS 1994 f 1, 81 | d
-1, 96
-BO/Abl. 24/2016,
-5/2018
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1994 f 1, 81 | d
-1, 96
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-BO/Abl. 31/2000,
-11/2002
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1994 f 1, 81 | d
-1, 96
-RO/AGS 1920-1923 f
-119 | d 110
-RO/AGS 1920-1923 f
-119 | d 110
 
 Art. 40
 
@@ -3610,14 +3588,22 @@ Art. 44
 
 01.06.1994
 
+Art. 44 al. 1, a)
+
+10.03.2016
+
+01.11.2020
+
+révisé
+totalement
+modifié
+
 Art. 44 al. 1, b)
 
 24.09.2000
 
 01.05.2002
 
-révisé
-totalement
 modifié
 
 Art. 44 al. 1, h)
@@ -3738,13 +3724,70 @@ Art. 52 al. 2
 
 modifié
 
-Art. 52 al. 3
+40
 
-11.11.1920
+Modification
 
-07.01.1921
+Source publication
 
-introduit
+révisé
+totalement
+modifié
+
+RO/AGS 1994 f 1, 81 | d
+1, 96
+BO/Abl. 24/2016,
+5/2018
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 2019-026,
+2020-084
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1920-1923 f
+119 | d 110
+RO/AGS 1994 f 1, 81 | d
+1, 96
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+BO/Abl. 31/2000,
+11/2002
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1994 f 1, 81 | d
+1, 96
+RO/AGS 1920-1923 f
+119 | d 110
 
 révisé
 totalement
@@ -3761,8 +3804,6 @@ révisé
 totalement
 introduit
 
-39
-
 101.1
 Elément
 
@@ -3778,10 +3819,18 @@ Entrée en
 vigueur
 07.01.1921
 
+Art. 52 al. 3
 Art. 52 al. 4
-Art. 52 al. 5
 
 introduit
+
+11.11.1920
+
+07.01.1921
+
+introduit
+
+Art. 52 al. 5
 
 11.11.1920
 
@@ -3802,6 +3851,14 @@ Art. 52 al. 6
 21.01.1996
 
 01.02.1997
+
+modifié
+
+Art. 52 al. 6
+
+10.03.2016
+
+01.11.2020
 
 modifié
 
@@ -3958,25 +4015,11 @@ Art. 70
 
 01.01.1981
 
-Art. 71
-
-28.09.1975
-
-01.01.1981
-
-Art. 72
-
-28.09.1975
-
-01.01.1981
-
-révisé
-totalement
-révisé
-totalement
 révisé
 totalement
 
+RO/AGS 1920-1923 f
+119 | d 110
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1920-1923 f
@@ -3985,6 +4028,8 @@ RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1997 f 1, 267 |
 d 1, 277
+RO/AGS 2019-026,
+2020-084
 RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1997 f 1, 267 |
@@ -4028,19 +4073,15 @@ RO/AGS 1981 f 218,
 221 | 228, 231
 RO/AGS 1981 f 218,
 221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
 
-40
+41
 
 101.1
 Elément
 
 Décision
 
-Art. 73
+Art. 71
 
 28.09.1975
 
@@ -4048,78 +4089,23 @@ Entrée en
 vigueur
 01.01.1981
 
-Modification
+Art. 72
 
-Source publication
+28.09.1975
+
+01.01.1981
+
+Art. 73
+
+28.09.1975
+
+01.01.1981
 
 Art. 74
 
 28.09.1975
 
 01.01.1981
-
-révisé
-totalement
-révisé
-totalement
-révisé
-totalement
-modifié
-
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | d 228, 231
-BO/Abl. 30/2004,
-3/2006
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1981 f 218,
-221 | 228, 231
-RO/AGS 1993 f 1, 102 |
-d 1, 116
-RO/AGS 1985 f 1, 139 |
-d 1, 148
-RO/AGS 1911-1913 f
-199 | d 125
-RO/AGS 1952 f 242 | d
-242
-RO/AGS 1911-1913 f
-199 | d 125
 
 Art. 75
 
@@ -4297,27 +4283,82 @@ Art. 84 al. 1
 
 25.10.1912
 
+42
+
+Modification
+
+Source publication
+
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
+révisé
+totalement
 révisé
 totalement
 modifié
 
-Art. 84 al. 1
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+BO/Abl. 30/2004,
+3/2006
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+BO/Abl. 30/2004,
+3/2006
+RO/AGS 1981 f 218,
+221 | d 228, 231
+BO/Abl. 30/2004,
+3/2006
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+RO/AGS 1981 f 218,
+221 | 228, 231
+RO/AGS 1993 f 1, 102 |
+d 1, 116
+RO/AGS 1985 f 1, 139 |
+d 1, 148
+RO/AGS 1911-1913 f
+199 | d 125
 
-21.12.1952
-
-23.01.1953
-
+révisé
+totalement
 modifié
-
-Art. 84 al. 2
-
-23.06.1912
-
-25.10.1912
-
-modifié
-
-41
 
 101.1
 Elément
@@ -4334,10 +4375,26 @@ Entrée en
 vigueur
 23.01.1953
 
+Art. 84 al. 1
 Art. 84 al. 2
-Art. 84 al. 4
 
 modifié
+
+23.06.1912
+
+25.10.1912
+
+modifié
+
+Art. 84 al. 2
+
+21.12.1952
+
+23.01.1953
+
+modifié
+
+Art. 84 al. 4
 
 20.11.1919
 
@@ -4414,6 +4471,14 @@ Art. 85a al. 2
 21.01.1996
 
 01.02.1997
+
+modifié
+
+Art. 85a al. 2
+
+10.03.2016
+
+01.11.2020
 
 modifié
 
@@ -4495,32 +4560,13 @@ Art. 90
 
 01.07.1998
 
-Art. 91
-
-24.10.1993
-
-01.07.1998
-
 remis en
 vigueur
-abrogé
 
-Art. 91 al. 1, a)
-
-12.04.1970
-
-01.11.1970
-
-modifié
-
-Art. 91 al. 1, b)
-
-12.04.1970
-
-01.11.1970
-
-modifié
-
+RO/AGS 1952 f 242 | d
+242
+RO/AGS 1911-1913 f
+199 | d 125
 RO/AGS 1952 f 242 | d
 242
 RO/AGS 1917-1920 f
@@ -4548,6 +4594,8 @@ RO/AGS 1934-1935 f
 76 | d 76
 RO/AGS 1997 f 1, 267 |
 d 1, 277
+RO/AGS 2019-026,
+2020-084
 RO/AGS 1997 f 1, 267 |
 d 1, 277
 RO/AGS 1969 f 60 | d
@@ -4569,15 +4617,8 @@ RO/AGS 1920-1923 f
 119 | d 110
 RO/AGS 1998 f 1, 337 |
 d 1, 365
-RO/AGS 1994 f 1, 81 | d
-1, 96, 1998 f 1, 337 | d
-1, 365
-RO/AGS 1970 f 15, 138
-| d 18,141
-RO/AGS 1970 f 15, 138
-| d 18,141
 
-42
+43
 
 101.1
 Elément
@@ -4588,16 +4629,41 @@ Modification
 
 Source publication
 
-12.04.1970
+24.10.1993
 
 Entrée en
 vigueur
+01.07.1998
+
+Art. 91
+
+abrogé
+
+Art. 91 al. 1, a)
+
+12.04.1970
+
 01.11.1970
 
-Art. 91 al. 1, c)
-Art. 91 al. 1, d)
+modifié
+
+Art. 91 al. 1, b)
+
+12.04.1970
+
+01.11.1970
 
 modifié
+
+Art. 91 al. 1, c)
+
+12.04.1970
+
+01.11.1970
+
+modifié
+
+Art. 91 al. 1, d)
 
 12.04.1970
 
@@ -4747,17 +4813,16 @@ Art. 108
 
 01.06.1994
 
-Art. 109
-
-24.10.1993
-
-01.07.1998
-
-révisé
-totalement
 révisé
 totalement
 
+RO/AGS 1994 f 1, 81 | d
+1, 96, 1998 f 1, 337 | d
+1, 365
+RO/AGS 1970 f 15, 138
+| d 18,141
+RO/AGS 1970 f 15, 138
+| d 18,141
 RO/AGS 1970 f 15, 138
 | d 18,141
 RO/AGS 1970 f 15, 138
@@ -4805,8 +4870,31 @@ RO/AGS 1994 f 1, 81 | d
 1, 96
 RO/AGS 1994 f 1, 81 | d
 1, 96
+
+44
+
+101.1
+Elément
+
+Décision
+
+Art. 109
+
+24.10.1993
+
+Entrée en
+vigueur
+01.07.1998
+
+Modification
+
+Source publication
+
+révisé
+totalement
+
 RO/AGS 1994 f 1, 81 | d
 1, 96, 1998 f 1, 337 | d
 1, 365
 
-43
+45
