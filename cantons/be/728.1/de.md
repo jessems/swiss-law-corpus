@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107642/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Dekret
 über die Umlegung von Baugebiet, die Grenzregulierung und die
 Ablösung oder Verlegung von Dienstbarkeiten
 (Baulandumlegungsdekret/BUD)
-vom 12.02.1985 (Stand 01.01.2012)
+vom 12.02.1985 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 143 Absatz 1 Buchstabe d des Baugesetzes 1) vom 9. Juni
@@ -47,8 +47,8 @@ dieses Dekrets).
 Art. 2
 Oberaufsicht
 1
-Der Regierungsrat übt durch die kantonale Bau-, Verkehrs- und Energiedirektion die Oberaufsicht über die Baulandumlegung, die Grenzregulierung und die
-Ablösung oder Verlegung von Dienstbarkeiten aus. *
+Der Regierungsrat übt durch die Direktion für Inneres und Justiz die Oberaufsicht über die Baulandumlegung, die Grenzregulierung und die Ablösung oder
+Verlegung von Dienstbarkeiten aus. *
 1)
 
 BSG 721.0
@@ -67,8 +67,8 @@ Art. 3
 Grundlage
 1
 Grundlage für die Baulandumlegung, die Grenzregulierung und die Ablösung
-beziehungsweise Verlegung von Dienstbarkeiten bildet die Grundbuchvermessung. Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann anordnen, dass neue oder zusätzliche Vermessungsgrundlagen zu beschaffen
-sind. *
+beziehungsweise Verlegung von Dienstbarkeiten bildet die Grundbuchvermessung. Die zuständige Stelle der Direktion für Inneres und Justiz kann anordnen,
+dass neue oder zusätzliche Vermessungsgrundlagen zu beschaffen sind. *
 Art. 4
 Vollstreckungstitel
 1
@@ -147,13 +147,13 @@ Die Baulandumlegung wird mit dem Einleitungsbeschluss (Art. 14) eingeleitet.
 2
 
 Sie wird entweder als Umlegung nach Vereinbarung (Art. 17 und 18) oder
-durch Gründung einer Umlegungsgenossenschaft (Art. 19-36) oder von Amtes
-wegen (Art. 37-39) durchgeführt.
+durch Gründung einer Umlegungsgenossenschaft (Art. 19 bis 36) oder von
+Amtes wegen (Art. 37 bis 39) durchgeführt. *
 3
 
 Für die Durchführung sind in allen Fällen die Umlegungsgrundsätze und die
-Bestimmungen über das Verfahren, die Genehmigung und den Vollzug (Art.
-40-65) massgebend, soweit dafür nicht besondere Vorschriften bestehen.
+Bestimmungen über das Verfahren, die Genehmigung und den Vollzug (Art. 40
+bis 65) massgebend, soweit dafür nicht besondere Vorschriften bestehen. *
 4
 
 Die Umlegung ist beendet und ihre Anmerkung im Grundbuch (Art. 15) zu
@@ -167,9 +167,9 @@ b*
 
 4
 
-wenn innert einer von der zuständigen Stelle der Bau-, Verkehrs- und
-Energiedirektion von Amtes wegen oder auf Antrag eines Beteiligten nach
-Anhörung der Gemeinde angesetzten Frist die Umlegung nach dem Einleitungsbeschluss nicht aufgenommen oder weitergeführt oder abgeschlossen wird.
+wenn innert einer von der zuständigen Stelle der Direktion für Inneres und
+Justiz von Amtes wegen oder auf Antrag eines Beteiligten nach Anhörung
+der Gemeinde angesetzten Frist die Umlegung nach dem Einleitungsbeschluss nicht aufgenommen oder weitergeführt oder abgeschlossen wird.
 
 Art. 11
 Erfordernis der Überbauungsordnung
@@ -202,15 +202,6 @@ Als Grundlagen für den Einleitungsbeschluss sind erforderlich der Perimeterplan
 2
 
 Der Bericht hat den Zweck der Umlegung, die vorgesehenen Bewertungsgrundsätze, die voraussichtlichen Kosten und die ungefähre Belastung der Beteiligten anzugeben. Es kann ihm gegebenenfalls der Statutenentwurf beigefügt werden.
-
-1)
-
-BSG 721.0
-
-5
-
-728.1
-
 3
 
 Die Grundlagen werden während dreissig Tagen auf der Gemeindeverwaltung
@@ -219,9 +210,18 @@ Amtsblatt und im amtlichen Anzeiger bekanntzumachen mit dem Hinweis, dass
 während der Auflagefrist Einwendungen erhoben und Anregungen unterbreitet
 werden können. Die Grundeigentümer mit bekannter Adresse sind schriftlich zu
 benachrichtigen. *
+1)
+
+BSG 721.0
+
+5
+
+728.1
+
 4
 
-Die Auflage bedarf der Zustimmung der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion. Im übrigen gilt Artikel 58 des Baugesetzes 1) sinngemäss. *
+Die Auflage bedarf der Zustimmung der zuständigen Stelle der Direktion für
+Inneres und Justiz. Im übrigen gilt Artikel 58 BauG sinngemäss. *
 Art. 14
 Beschlussfassung
 1
@@ -233,14 +233,14 @@ c*
 durch öffentlich beurkundeten Mehrheitsbeschluss der Grundeigentümer
 oder
 durch Beschluss des Gemeinderates oder
-durch Anordnung der Bau-, Verkehrs- und Energiedirektion auf Antrag des
-Amtes für Gemeinden und Raumordnung oder im Einvernehmen mit diesem.
+durch Anordnung der Direktion für Inneres und Justiz.
 
 Art. 15
 Mitteilung; Anmerkung im Grundbuch
 1
 Der Einleitungsbeschluss ist ohne Verzug der zuständigen Gemeindebehörde
-und von dieser dem Grundbuchamt und der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion mitzuteilen. *
+und von dieser dem Grundbuchamt und der zuständigen Stelle der Direktion
+für Inneres und Justiz mitzuteilen. *
 2
 
 Auf die Mitteilung des Einleitungsbeschlusses hin merkt das Grundbuchamt
@@ -259,28 +259,22 @@ Wirkungen
 1
 Während des Umlegungsverfahrens dürfen keine rechtlichen oder tatsächlichen Änderungen an Grundstücken des Umlegungsgebietes vorgenommen
 werden, welche die Umlegung beeinträchtigen könnten (Umlegungsbann).
-
-1)
-
-BSG 721.0
-
-728.1
-
-6
-
 2
 
 Änderungen bedürfen der Bewilligung des Umlegungsausschusses (Art. 25),
 wo kein solcher besteht, der Bewilligung der zuständigen Gemeindebehörde.
-Gegen den Entscheid kann Beschwerde bei der Bau-, Verkehrs- und Energiedirektion geführt werden. *
+Gegen den Entscheid kann Beschwerde bei der Direktion für Inneres und Justiz geführt werden. *
 3
 
 Der Erwerber eines im Umlegungsgebiet gelegenen Grundstückes tritt gegenüber dem Unternehmen verfahrens- und materiellrechtlich in die Rechte und
 Pflichten des früheren Eigentümers ein.
 4
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann nach Anhörung der betroffenen Grundeigentümer (Art. 7 Abs. 1) sowie der Gemeinde
-Änderungen des Umlegungsgebietes beschliessen. *
+Die zuständige Stelle der Direktion für Inneres und Justiz kann nach Anhörung der betroffenen Grundeigentümer (Art. 7 Abs. 1) sowie der Gemeinde Änderungen des Umlegungsgebietes beschliessen. *
+
+728.1
+
+6
 
 2.3 Umlegung nach Vereinbarung
 Art. 17
@@ -310,7 +304,19 @@ Gemeinschaft oder von einem von ihr bezeichneten Ausschuss oder Sachverständige
 
 Nicht anwendbar sind die Bestimmungen über die formelle Auflage von Plänen und Verzeichnissen unter den Beteiligten (Art. 50, 51 Abs. 2, 54 und 59).
 Vorbehalten bleiben die Absätze 3 und 4.
+3
 
+Die Planentwürfe für die Neuordnung (Art. 52) sind den Bau- und Nutzungsberechtigten (Art. 7 Abs. 1 Ziff. 2) auf der Gemeindeverwaltung jeder berührten
+Gemeinde während dreissig Tagen zur Einsichtnahme aufzulegen. Die Auflage
+ist ihnen mit eingeschriebenem Brief mitzuteilen mit dem Hinweis, dass innert
+der Auflagefrist bei der Gemeinde zur Wahrung schutzwürdiger Interessen Einsprache erhoben werden kann. Artikel 54 Absatz 3 ist anwendbar. *
+4
+
+Die Gemeindebehörde führt Einigungsverhandlungen durch. Unerledigte Einsprachen gegen die geplante Neuordnung entscheidet der Regierungsstatthalter unter Vorbehalt der Beschwerde an das Verwaltungsgericht. Dessen Überprüfung unterliegt das gesamte Verfahren der Vorinstanz.
+5
+
+Die zuständige Gemeindebehörde kann im Einvernehmen mit der zuständigen Stelle der Direktion für Inneres und Justiz für die Durchführung der einzelnen Verfahrensabschnitte Fristen setzen oder die Umlegung im Verfahren mit
+Umlegungsgenossenschaft oder von Amtes wegen weiterführen. *
 1)
 
 SR 220
@@ -318,20 +324,6 @@ SR 220
 7
 
 728.1
-
-3
-
-Die Planentwürfe für die Neuordnung (Art. 52) sind den Bau- und Nutzungsberechtigten (Art. 7 Ziff. 2) auf der Gemeindeverwaltung jeder berührten
-Gemeinde während dreissig Tagen zur Einsichtnahme aufzulegen. Die Auflage
-ist ihnen mit eingeschriebenem Brief mitzuteilen mit dem Hinweis, dass innert
-der Auflagefrist bei der Gemeinde zur Wahrung schutzwürdiger Interessen Einsprache erhoben werden kann. Artikel 54 Absatz 3 ist anwendbar.
-4
-
-Die Gemeindebehörde führt Einigungsverhandlungen durch. Unerledigte Einsprachen gegen die geplante Neuordnung entscheidet der Regierungsstatthalter unter Vorbehalt der Beschwerde an das Verwaltungsgericht. Dessen Überprüfung unterliegt das gesamte Verfahren der Vorinstanz.
-5
-
-Die zuständige Gemeindebehörde kann im Einvernehmen mit der zuständigen Stelle der Bau-, Verkehrs- und Energiedirektion für die Durchführung der
-einzelnen Verfahrensabschnitte Fristen setzen oder die Umlegung im Verfahren mit Umlegungsgenossenschaft oder von Amtes wegen weiterführen. *
 
 2.4 Umlegung durch Gründung einer Umlegungsgenossenschaft
 2.4.1 Organisation der Umlegungsgenossenschaft
@@ -359,6 +351,7 @@ d
 e
 f
 g
+h
 
 Namen, Sitz und Zweck der Genossenschaft;
 Rechte und Pflichten der Mitglieder;
@@ -367,12 +360,6 @@ die Leitung der Ausführungsarbeiten und die Aufsicht;
 die Bewertungsgrundsätze;
 die Deckung der Kosten der Umlegung;
 das Rechnungswesen;
-
-728.1
-h
-
-8
-
 die Auflösung der Genossenschaft und die Verteilung des Vermögens.
 
 Art. 21
@@ -397,11 +384,15 @@ nicht Mitglieder zu sein.
 
 Die Organe der Genossenschaft haben über wesentliche Verhandlungen und
 über alle Beschlüsse und Wahlen Protokoll zu führen.
+
+728.1
+
+8
+
 4
 
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion und die
-Gemeindebehörde sind zu den Genossenschaftsversammlungen und zu den
-Sitzungen des Vorstandes sowie des Umlegungsausschusses einzuladen. *
+Die zuständige Stelle der Direktion für Inneres und Justiz und die Gemeindebehörde sind zu den Genossenschaftsversammlungen und zu den Sitzungen
+des Vorstandes sowie des Umlegungsausschusses einzuladen. *
 Art. 22
 
 2 Genossenschaftsversammlung
@@ -409,7 +400,7 @@ Art. 22
 1
 Die Genossenschaftsversammlung ist wenigstens fünfzehn Tage zum voraus
 einzuberufen; gleichzeitig ist der Verhandlungstermin der zuständigen Stelle
-der Bau-, Verkehrs- und Energiedirektion und der Gemeindebehörde anzuzeigen. *
+der Direktion für Inneres und Justiz und der Gemeindebehörde anzuzeigen. *
 2
 
 Die Genossenschaftsversammlung fasst ihre Beschlüsse und vollzieht ihre
@@ -426,12 +417,7 @@ Art. 23 *
 2.2 Anfechtung von Versammlungsbeschlüssen
 1
 Die Mitglieder können gegen die Beschlüsse der Gründerversammlung und
-weiterer Genossenschaftsversammlungen Beschwerde bei der Bau-, Verkehrsund Energiedirektion führen.
-
-9
-
-728.1
-
+weiterer Genossenschaftsversammlungen Beschwerde bei der Direktion für Inneres und Justiz führen. *
 Art. 24
 3 Vorstand
 1
@@ -451,6 +437,11 @@ beteiligten Sachverständigen.
 2
 
 Dem Umlegungsausschuss obliegt die technische Durchführung der Umlegung.
+
+9
+
+728.1
+
 Art. 26
 5 Kontrollstelle
 1
@@ -470,13 +461,10 @@ Er beschafft die erforderlichen Unterlagen und entwirft den Plan für die Neuord
 Der Notar nimmt die erforderlichen öffentlichen Beurkundungen vor, meldet
 die Rechtsänderungen beim Grundbuchamt an und berät den Umlegungsausschuss in rechtlicher Hinsicht.
 Art. 28 *
-Massnahmen der Bau-, Verkehrs- und Energiedirektion
+Massnahmen der Direktion für Inneres und Justiz *
 1
-Fehlen einer Umlegungsgenossenschaft die notwendigen Organe oder missachten diese ihre Pflichten, so kann die kantonale Bau-, Verkehrs- und Energiedirektion die erforderlichen Massnahmen zur Erreichung des Umlegungszwecks nach Anhörung der Gemeinde auf Kosten der Genossenschaft anordnen oder von Amtes wegen die Auflösung der Genossenschaft durchführen. *
-
-728.1
-
-10
+Fehlen einer Umlegungsgenossenschaft die notwendigen Organe oder missachten diese ihre Pflichten, so kann die Direktion für Inneres und Justiz die erforderlichen Massnahmen zur Erreichung des Umlegungszwecks nach Anhörung der Gemeinde auf Kosten der Genossenschaft anordnen oder von Amtes
+wegen die Auflösung der Genossenschaft durchführen. *
 
 2.4.2 Gründung der Genossenschaft
 Art. 29
@@ -494,7 +482,13 @@ Art. 30
 Gründungsversammlung
 1
 Nach erfolgter Orientierung lädt die Gemeindebehörde die Grundeigentümer
-sowie die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion unter Angabe der Verhandlungsgegenstände zur Gründungsversammlung ein. *
+sowie die zuständige Stelle der Direktion für Inneres und Justiz unter Angabe
+der Verhandlungsgegenstände zur Gründungsversammlung ein. *
+
+728.1
+
+10
+
 2
 
 In der Einladung ist darauf hinzuweisen, dass die Beschlüsse nach der Versammlung während dreissig Tagen öffentlich aufgelegt werden und dass innert
@@ -523,17 +517,13 @@ Art. 31 *
 Beschwerde
 1
 Die Gemeindebehörde leitet die Akten mit den eingelangten Beschwerden
-und einem begründeten Antrag an die Bau-, Verkehrs- und Energiedirektion
-weiter. Diese entscheidet als erste Instanz über die Beschwerden. *
-
-11
-
-728.1
-
+und einem begründeten Antrag an die Direktion für Inneres und Justiz weiter.
+Diese entscheidet als erste Instanz über die Beschwerden. *
 Art. 32
 Genehmigung
 1
-Die Bau-, Verkehrs- und Energiedirektion genehmigt Perimeterplan und Statuten der Genossenschaft, wenn die Umlegung im öffentlichen Interesse liegt,
+Die Direktion für Inneres und Justiz genehmigt Perimeterplan und Statuten
+der Genossenschaft, wenn die Umlegung im öffentlichen Interesse liegt,
 zweckmässig ist und keine schutzwürdigen privaten Interessen verletzt werden. *
 2
 
@@ -549,6 +539,11 @@ Erwerb von Rechten durch die Genossenschaft
 1
 Um die Durchführung der Umlegung zu erleichtern, kann die Genossenschaft
 Grundstücke und beschränkte dingliche Rechte freihändig erwerben.
+
+11
+
+728.1
+
 Art. 35 *
 Pfandrecht
 1
@@ -563,15 +558,34 @@ Abs. 4) und ihre Verbindlichkeiten erfüllt sind.
 2
 
 Der Auflösungsbeschluss bedarf der Genehmigung der zuständigen Stelle der
-Bau-, Verkehrs- und Energiedirektion. Vorbehalten bleibt die Auflösung gemäss
-Artikel 28. *
+Direktion für Inneres und Justiz. Vorbehalten bleibt die Auflösung gemäss Artikel 28. *
 
 2.5 Umlegung von Amtes wegen
 Art. 37
 Voraussetzungen
 1
 Die Umlegung kann von Amtes wegen angeordnet werden, wenn ein überwiegendes öffentliches Interesse an ihrer Durchführung besteht.
+2
+
+Die Anordnung darf erst erfolgen, wenn die Gründung einer Umlegungsgenossenschaft gescheitert ist.
+Art. 38
+Organe; Anordnungen
+1
+Die zuständige Gemeindebehörde beziehungsweise die zuständige Stelle
+der Direktion für Inneres und Justiz bestimmt den Umlegungsausschuss, den
+technischen Leiter und den Notar. Die Grundeigentümer sind dazu anzuhören. *
+2
+
+Die Zusammensetzung des Umlegungsausschusses kann von Artikel 25 abweichen.
+3
+
+Die zuständige Stelle der Direktion für Inneres und Justiz ist befugt, nach Anhörung der Gemeinde die zur Durchführung des Unternehmens erforderlichen
+weiteren Anordnungen zu treffen. *
+4
+
 1)
+
+…*
 
 BSG 211.1
 
@@ -579,35 +593,14 @@ BSG 211.1
 
 12
 
-2
-
-Die Anordnung darf erst erfolgen, wenn die Gründung einer Umlegungsgenossenschaft gescheitert ist.
-Art. 38
-Organe; Anordnungen
-1
-Die zuständige Gemeindebehörde beziehungsweise die zuständige Stelle der
-Bau-, Verkehrs- und Energiedirektion bestimmt den Umlegungsausschuss, den
-technischen Leiter und den Notar. Die Grundeigentümer sind dazu anzuhören. *
-2
-
-Die Zusammensetzung des Umlegungsausschusses kann von Artikel 25 abweichen.
-3
-
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion ist befugt,
-nach Anhörung der Gemeinde die zur Durchführung des Unternehmens erforderlichen weiteren Anordnungen zu treffen. *
-4
-
-…*
-
 Art. 39
 Verfahren
 1
-Die bestellten Organe führen das Umlegungsverfahren gemäss Artikel 49-65
-durch.
+Die bestellten Organe führen das Umlegungsverfahren gemäss Artikel 49 bis
+65 durch. *
 2
 
-Ist die Umlegung beendet, so wird das durch die zuständige Stelle der Bau-,
-Verkehrs- und Energiedirektion in einem Beschluss festgehalten. *
+Ist die Umlegung beendet, so wird das durch die zuständige Stelle der Direktion für Inneres und Justiz in einem Beschluss festgehalten. *
 3
 
 Die zuständige Stelle eröffnet den Beschluss den Beteiligten sowie der
@@ -623,11 +616,6 @@ Die Gesamtheit der Flächen der am Umlegungsverfahren beteiligten Grundstücke b
 
 Von der Umlegungsmasse ist das für Strassen und andere öffentliche Bauten
 und Anlagen erforderliche Land in Abzug zu bringen.
-
-13
-
-728.1
-
 Art. 41
 
 Zuteilung
@@ -647,6 +635,11 @@ Art. 42
 Erfolgt die Umlegung nach Flächen, so soll der Zuteilungsanspruch durch
 zweckmässig überbaubare Grundstücke in gleicher oder gleichwertiger Lage
 und unter gleichmässiger Wahrung der Interessen aller Beteiligten erfüllt werden.
+
+13
+
+728.1
+
 Art. 43
 3 Zuteilung nach Werten
 1
@@ -670,10 +663,6 @@ geteilt oder in der Form von Miteigentum neu gebildet werden;
 neue beschränkte dingliche Rechte, wie Baurechte oder Wohnrechte, mit
 schriftlicher Einwilligung der Berechtigten und Belasteten begründet werden.
 
-728.1
-
-14
-
 Art. 45
 5 Zuteilung mit Baupflicht
 1
@@ -682,7 +671,7 @@ welches die Gemeinde das Enteignungsrecht zur Durchführung einer Altstadtoder Q
 2
 
 Die Frist wird im Zuteilungsplan oder von der Gemeinde festgesetzt. Sie kann
-von der kantonalen Bau-, Verkehrs- und Energiedirektion verlängert werden. *
+von der Direktion für Inneres und Justiz verlängert werden. *
 3
 
 Unterbleibt die Überbauung, so kann die Gemeinde das Enteignungsrecht
@@ -697,6 +686,15 @@ Besitzstandes.
 2
 
 Flächen, die zur Hauptsache den Bedürfnissen der Bewohner des Umlegungsgebietes dienen, sind nicht zu entschädigen.
+
+1)
+
+BSG 721.0
+
+728.1
+
+14
+
 Art. 47
 2 der Genossenschaft an Inhaber beschränkter dinglicher Rechte
 1
@@ -710,22 +708,13 @@ Art. 48
 1
 Volle Entschädigung ist zu leisten,
 a
-b
-
-1)
 
 wenn die Zuteilung nicht wenigstens dem massgebenden Wert der eingeworfenen Grundstücke entspricht. Die nicht durch die Umlegung bedingten Wertveränderungen fallen ausser Betracht;
+b
 wenn wegen der Kleinheit der eingeworfenen Fläche kein für die Überbauung geeignetes Grundstück zugeteilt werden kann. Die Entschädigung
 entspricht in der Regel dem Mittel zwischen dem Wert, den das Land für
 den bisherigen Eigentümer hatte, und dem Wert, den es für die Umlegungsgenossenschaft unter Berücksichtigung von Artikel 40 Absatz 2 hat;
-BSG 721.0
-
-15
-
-728.1
-
 c
-
 für den Verlust baulicher Anlagen, Anpflanzungen, sonstiger Einrichtungen
 und Nutzungsmöglichkeiten und für die daraus entstehenden weiteren
 Nachteile.
@@ -749,6 +738,15 @@ Schätzungsverfahrens nach den bisher geltenden Bauvorschriften.
 3
 
 Befinden sich auf dem Grundstück bauliche Anlagen, Anpflanzungen und dergleichen, so ist ausserdem der Wert zu ermitteln, den das Grundstück mit diesen Bestandteilen hat.
+
+1)
+
+SR 210
+
+15
+
+728.1
+
 Art. 50
 2 Auflage
 1
@@ -768,15 +766,6 @@ einen Zuteilungsentwurf aus.
 
 Die Grundeigentümer werden mit eingeschriebenem Brief benachrichtigt,
 dass sie innerhalb von dreissig Tagen in den Zuteilungsentwurf Einsicht nehmen und dazu schriftlich Stellung beziehen können.
-
-1)
-
-SR 210
-
-728.1
-
-16
-
 Art. 52
 2 Plan der Neuordnung
 1
@@ -802,6 +791,11 @@ Art. 53
 1
 Zur Festsetzung der sich aus der Umlegung ergebenden Entschädigungen
 (Art. 46–48) nimmt der Umlegungsausschuss die nötigen Schätzungen vor.
+
+728.1
+
+16
+
 Art. 54
 4 Auflage; Bekanntmachung
 1
@@ -809,19 +803,14 @@ Der Plan der Neuordnung und das Verzeichnis der Entschädigungen werden
 ohne Angaben über die Grundpfandrechte während dreissig Tagen auf der
 Gemeindeverwaltung jeder berührten Gemeinde zur Einsichtnahme durch die
 Beteiligten aufgelegt. Orientierungshalber ist gegebenenfalls die gemäss Artikel
-11 beschlossene Überbauungsordnung den Auflageakten beizufügen. Die Auflage bedarf der Zustimmung der zuständigen Stelle der Bau-, Verkehrs- und
-Energiedirektion. *
+11 beschlossene Überbauungsordnung den Auflageakten beizufügen. Die Auflage bedarf der Zustimmung der zuständigen Stelle der Direktion für Inneres
+und Justiz. *
 2
 
 Die Beteiligten sind mit eingeschriebenem Brief über die Auflage und ihre Einsprachebefugnis (Art. 55) zu unterrichten.
 3
 
 Die Auflage ist öffentlich bekanntzumachen, wenn nicht alle Beteiligten zuverlässig erfasst oder erreicht werden können. Für die Publikationsorgane gilt Artikel 13 Absatz 3.
-
-17
-
-728.1
-
 Art. 55
 
 Einsprachen; Rechtspflege
@@ -846,6 +835,10 @@ Art. 56 *
 Aus der geplanten Neuordnung können keine Rechte abgeleitet werden, solange Einsprachen oder Beschwerden rechtshängig sind. Vorbehalten bleiben
 die Artikel 60 Absatz 3 und 63.
 
+17
+
+728.1
+
 2.6.3 Kosten der Umlegung
 Art. 57
 Grundsätze der Kostentragung; Vorschusspflicht
@@ -867,15 +860,10 @@ Kostenverteilungsplan
 Der Umlegungsausschuss erstellt unter Mitwirkung des technischen Leiters
 den Kostenverteilungsplan nach folgenden Grundsätzen:
 a
+b
 
 In der Regel sind die Kosten bei der Umlegung nach Flächen entsprechend der zugeteilten Grundstückfläche, bei der Umlegung nach Werten
 entsprechend dem Wert des neuen Zustandes zu verteilen.
-
-728.1
-b
-
-18
-
 Es ist jedoch unterschiedlichen aus der Umlegung erwachsenden Vorteilen Rechnung zu tragen.
 
 Art. 59
@@ -888,15 +876,20 @@ Rechtspflege Artikel 55.
 Art. 60
 Genehmigung
 1
-Die Neuordnung ist der kantonalen Bau-, Verkehrs- und Energiedirektion zur
-Genehmigung zu unterbreiten. *
+Die Neuordnung ist der kantonalen Direktion für Inneres und Justiz zur Genehmigung zu unterbreiten. *
 2
 
 Die Genehmigung wird erteilt, wenn die Neuordnung mit den gesetzlichen
 Vorschriften, insbesondere den Bauvorschriften, und den öffentlichen Interessen im Einklang steht, zweckmässig ist und den Anforderungen für die Anmeldung der Rechtsänderungen im Grundbuch entspricht.
 3
 
-Die kantonale Bau-, Verkehrs- und Energiedirektion kann Teile der Neuordnung genehmigen, wenn es möglich ist, sie ohne Nachteil für noch angefochtene Teile zu vollziehen. *
+Die Direktion für Inneres und Justiz kann Teile der Neuordnung genehmigen,
+wenn es möglich ist, sie ohne Nachteil für noch angefochtene Teile zu vollziehen. *
+
+728.1
+
+18
+
 Art. 61
 Ausserbuchlicher Rechtserwerb
 1
@@ -918,19 +911,12 @@ gleicher Lage zugewiesenen neuen Grundstücke über, auch wenn sie im Plan
 Art. 63
 Vorzeitige Besitzeseinweisung
 1
-Die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion kann die Beteiligten ermächtigen, von einzelnen oder allen Grundstücken vorzeitig Besitz
-zu ergreifen oder andere Rechte auszuüben. *
-1)
-
-SR 210
-
-19
-
-728.1
-
+Die zuständige Stelle der Direktion für Inneres und Justiz kann die Beteiligten
+ermächtigen, von einzelnen oder allen Grundstücken vorzeitig Besitz zu ergreifen oder andere Rechte auszuüben. *
 2
 
-Gegen seine Verfügung kann Beschwerde bei der Bau-, Verkehrs- und Energiedirektion erhoben werden. Deren Beschwerdeentscheid unterliegt der Beschwerde an das Verwaltungsgericht. *
+Gegen ihre Verfügung kann Beschwerde bei der Direktion für Inneres und
+Justiz erhoben werden. Deren Beschwerdeentscheid unterliegt der Beschwerde an das Verwaltungsgericht. *
 3
 
 Die Besitzeseinweisung darf nur erfolgen, wenn der Nachweis des früheren
@@ -950,6 +936,15 @@ Das Eigentum an den nicht zugewiesenen Grundstücken muss mit der Vorabzuweisung
 
 Im Rahmen der abschliessenden Neuordnung sind allfällige Minder- oder
 Mehrwerte auszugleichen.
+
+1)
+
+SR 210
+
+19
+
+728.1
+
 5
 
 Vorbehalten bleibt die Aufteilung des ursprünglichen Umlegungsperimeters
@@ -975,11 +970,6 @@ vorschriftsgemässe oder zweckmässige Überbauung wenigstens eines der beteilig
 2
 
 Die Grenzregulierung darf die Überbaubarkeit der weiteren beteiligten Grundstücke nicht wesentlich verschlechtern.
-
-728.1
-
-20
-
 3
 
 Soweit die nachstehenden Vorschriften nichts anderes festlegen, sind die Bestimmungen über die Baulandumlegung sinngemäss anwendbar.
@@ -1004,10 +994,15 @@ Der Regierungsstatthalter entscheidet, ob die beantragte Grenzregulierung
 durchzuführen ist und setzt gegebenenfalls die Grundsätze der Durchführung
 und der Kostentragung fest. Er hat vorgängig die beteiligten Grundeigentümer
 anzuhören.
+
+728.1
+
+20
+
 2
 
 Gegen die Verfügung des Regierungsstatthalters kann Beschwerde bei der
-Bau-, Verkehrs- und Energiedirektion geführt werden. *
+Direktion für Inneres und Justiz geführt werden. *
 3
 
 Für die Mitteilung der Einleitungsverfügung und die Anmerkung im Grundbuch
@@ -1029,11 +1024,6 @@ Sofern ein Abtausch nicht durchführbar ist, können unüberbaubare Grundstücke
 
 Soweit die Grenzregulierung es erfordert, können beschränkte dingliche und
 vorgemerkte persönliche Rechte neu geordnet werden.
-
-21
-
-728.1
-
 Art. 70
 2 Entschädigungen
 1
@@ -1051,6 +1041,11 @@ Art. 71
 1
 Die Kosten der Grenzregulierung sind von den Grundeigentümern nach
 Massgabe ihres Interesses zu tragen.
+
+21
+
+728.1
+
 Art. 72
 
 4 Verfahren
@@ -1077,12 +1072,7 @@ Der Regierungsstatthalter prüft die Einsprachen, versucht, eine Verständigung 
 4
 
 Gegen die Verfügung des Regierungsstatthalters kann Beschwerde bei der
-Bau-, Verkehrs- und Energiedirektion geführt werden. *
-
-728.1
-
-22
-
+Direktion für Inneres und Justiz geführt werden. *
 Art. 74
 Vollzug
 1
@@ -1097,12 +1087,19 @@ der Rechtsänderungen im Grundbuch.
 Art. 75
 Grundsatz
 1
-In sinngemässer Anwendung des Enteignungsgesetzes 1) können abgelöst
+In sinngemässer Anwendung des Enteignungsgesetzes1) können abgelöst
 oder verlegt werden
 a
-b
+1)
 
 Dienstbarkeiten, die zwingenden Bauvorschriften widersprechen;
+BSG 711.0
+
+728.1
+b
+
+22
+
 Dienstbarkeiten, die eine im öffentlichen Interesse notwendige rationelle
 Nutzung des Bodens verunmöglichen, ohne dass ein genügendes Interesse des Dienstbarkeitsberechtigten diese Folge rechtfertigen würde.
 
@@ -1128,15 +1125,6 @@ zu leisten.
 
 Können sich die Genannten über Entschädigung oder Vorteilsausgleich nicht
 einigen, so entscheidet auf Klage eines Beteiligten der Enteignungsrichter.
-
-1)
-
-BSG 711.0
-
-23
-
-728.1
-
 Art. 78
 Vollzug
 1
@@ -1157,6 +1145,15 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens 1) dieses Dekretes.
 
 Mit dem Inkrafttreten ist das Dekret betreffend die Umlegung von Baugebiet
 und die Grenzregulierung vom 13. Mai 1965 aufgehoben.
+
+1)
+
+1. 1. 1986
+
+23
+
+728.1
+
 Art. 80
 Vollzug; Übergangsbestimmung
 1
@@ -1183,9 +1180,6 @@ Der Vizestaatsschreiber: Nuspliger
 
 Beschluss des Bundesrates vom 24. September 1985:
 Die Artikel 15 Absatz 2, 35 und 68 Absatz 3 werden genehmigt.
-1)
-
-1. 1. 1986
 
 728.1
 
@@ -1432,6 +1426,33 @@ Beschluss
 29.10.2008
 26.01.2010
 16.06.2011
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 728.1
 Inkrafttreten
@@ -1453,6 +1474,33 @@ Inkrafttreten
 01.01.2009
 01.01.2011
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 45 Abs. 2
@@ -1473,8 +1521,62 @@ Art. 63 Abs. 2
 Art. 76 Abs. 3
 Art. 13 Abs. 3
 Art. 35
+Art. 2 Abs. 1
+Art. 3 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4, b
+Art. 13 Abs. 4
+Art. 14 Abs. 1, c
+Art. 15 Abs. 1
+Art. 16 Abs. 2
+Art. 16 Abs. 4
+Art. 18 Abs. 3
+Art. 18 Abs. 5
+Art. 21 Abs. 4
+Art. 22 Abs. 1
+Art. 23 Abs. 1
+Art. 28
+Art. 28 Abs. 1
+Art. 30 Abs. 1
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 36 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 45 Abs. 2
+Art. 54 Abs. 1
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1513,10 +1615,79 @@ BAG-Fundstelle
 08-123
 10-84
 11-118
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
 
 728.1
+Beschluss
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 26
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 60 Abs. 1
+Art. 60 Abs. 3
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 68 Abs. 2
+Art. 73 Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+
+27
+
+728.1
 
 Änderungstabelle - nach Artikel
 Element
@@ -1524,135 +1695,140 @@ Erlass
 Ingress
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 3 Abs. 1
 Art. 3 Abs. 1
 Art. 5 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 10 Abs. 4, b
 Art. 10 Abs. 4, b
 Art. 11a
 Art. 12
 Art. 13 Abs. 3
 Art. 13 Abs. 3
 Art. 13 Abs. 4
+Art. 13 Abs. 4
+Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 14 Abs. 1, c
 Art. 15 Abs. 1
+Art. 15 Abs. 1
 Art. 15 Abs. 2
 Art. 16 Abs. 2
+Art. 16 Abs. 2
 Art. 16 Abs. 4
+Art. 16 Abs. 4
+Art. 18 Abs. 3
+Art. 18 Abs. 5
 Art. 18 Abs. 5
 Art. 21 Abs. 4
+Art. 21 Abs. 4
+Art. 22 Abs. 1
 Art. 22 Abs. 1
 Art. 23
+Art. 23 Abs. 1
+Art. 28
 Art. 28
 Art. 28 Abs. 1
+Art. 28 Abs. 1
 Art. 30 Abs. 1
-Art. 30 Abs. 2
-Art. 31
-Art. 31 Abs. 1
-Art. 32 Abs. 1
-Art. 35
-Art. 36 Abs. 2
-Art. 38 Abs. 1
-Art. 38 Abs. 3
-Art. 38 Abs. 4
-Art. 39 Abs. 2
-Art. 39 Abs. 3
-Art. 45 Abs. 2
-Art. 45 Abs. 2
-Art. 54 Abs. 1
-Art. 55 Abs. 3
-Art. 56
-Art. 60 Abs. 1
 
 Beschluss
 12.02.1985
 04.06.2008
 24.03.1993
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 04.06.2008
+02.09.2020
+02.09.2020
 10.04.2008
+02.09.2020
 23.03.1994
 18.03.1992
 04.06.2008
 26.01.2010
 10.04.2008
+02.09.2020
 24.03.1993
 23.06.1993
+02.09.2020
 10.04.2008
+02.09.2020
 28.03.2006
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 24.03.1993
+02.09.2020
 10.04.2008
-29.10.2008
-17.09.1992
-10.04.2008
-10.04.2008
-16.06.2011
-10.04.2008
-10.04.2008
-17.09.1992
-10.04.2008
-10.04.2008
-29.10.1997
-24.03.1993
-10.04.2008
-10.04.2008
-17.09.1992
-17.09.1992
-24.03.1993
 
 Inkrafttreten
 01.01.1986
 01.01.2009
 01.01.1993
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.1995
 01.10.1992
 01.01.2009
 01.01.2011
 01.01.2009
+01.11.2020
 01.01.1993
 01.01.1994
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2010
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.1993
+01.11.2020
 01.01.2009
-01.01.2009
-15.12.1992
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2009
-15.12.1992
-01.01.2009
-01.01.2009
-01.01.1998
-01.01.1993
-01.01.2009
-01.01.2009
-15.12.1992
-15.12.1992
-01.01.1993
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1685,12 +1861,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1700,108 +1871,220 @@ BAG-Fundstelle
 08-132
 1993 d 247 | f 260
 08-46
+20-089
 08-46
+20-089
 08-132
+20-089
+20-089
 08-46
+20-089
 94-78
 1992 d 67 | f 69
 08-132
 10-84
 08-46
+20-089
 1993 d 247 | f 260
 1993 d 440 | f 461
+20-089
 08-46
+20-089
 08-135 | 09-90
 08-46
+20-089
 08-46
+20-089
+20-089
 08-46
+20-089
 08-46
+20-089
 08-46
+20-089
 08-46
+20-089
 08-46
+20-089
 1993 d 247 | f 260
+20-089
 08-46
-08-123
-1992 d 322 | 346
-08-46
-08-46
-11-118
-08-46
-08-46
-1992 d 322 | 346
-08-46
-08-46
-97-100
-1993 d 247 | f 260
-08-46
-08-46
-1992 d 322 | 346
-1992 d 322 | 346
-1993 d 247 | f 260
 
-27
+728.1
 Element
+Art. 30 Abs. 1
+Art. 30 Abs. 2
+Art. 31
+Art. 31 Abs. 1
+Art. 31 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 1
+Art. 35
+Art. 36 Abs. 2
+Art. 36 Abs. 2
+Art. 38 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 3
+Art. 38 Abs. 3
+Art. 38 Abs. 4
+Art. 39 Abs. 1
+Art. 39 Abs. 2
+Art. 39 Abs. 2
+Art. 39 Abs. 3
+Art. 45 Abs. 2
+Art. 45 Abs. 2
+Art. 45 Abs. 2
+Art. 54 Abs. 1
+Art. 54 Abs. 1
+Art. 55 Abs. 3
+Art. 56
+Art. 60 Abs. 1
+Art. 60 Abs. 1
 Art. 60 Abs. 1
 Art. 60 Abs. 3
 Art. 60 Abs. 3
+Art. 60 Abs. 3
+Art. 63 Abs. 1
 Art. 63 Abs. 1
 Art. 63 Abs. 2
 Art. 63 Abs. 2
+Art. 63 Abs. 2
 Art. 68
+Art. 68 Abs. 2
 Art. 68 Abs. 2
 Art. 68 Abs. 2
 Art. 68 Abs. 3
 Art. 72 Abs. 1
 Art. 73 Abs. 3
 Art. 73 Abs. 4
-Art. 73 Abs. 4
-Art. 76 Abs. 2
-Art. 76 Abs. 3
-Art. 76 Abs. 3
-Art. 80 Abs. 2
 
-728.1
+28
 Beschluss
+02.09.2020
+29.10.2008
+17.09.1992
 10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+16.06.2011
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+17.09.1992
+02.09.2020
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+29.10.1997
 24.03.1993
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
+17.09.1992
+17.09.1992
+24.03.1993
+10.04.2008
+02.09.2020
+24.03.1993
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
 10.04.2008
 29.10.2008
+02.09.2020
 10.04.2008
 24.03.1993
 10.04.2008
+02.09.2020
 10.04.2008
 28.03.2006
 17.09.1992
 24.03.1993
-10.04.2008
-17.09.1992
-17.09.1992
-29.10.2008
-29.10.1997
 
 Inkrafttreten
+01.11.2020
+01.01.2009
+15.12.1992
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2012
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+15.12.1992
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.1998
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+15.12.1992
+15.12.1992
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2009
+01.01.2009
+01.11.2020
 01.01.2009
 01.01.1993
 01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.1993
-01.01.2009
+01.11.2020
 01.01.2009
 01.01.2010
 15.12.1992
 01.01.1993
-01.01.2009
-15.12.1992
-15.12.1992
-01.01.2009
-01.01.1998
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1816,6 +2099,83 @@ geändert
 geändert
 geändert
 geändert
+
+BAG-Fundstelle
+20-089
+08-123
+1992 d 322 | 346
+08-46
+20-089
+08-46
+20-089
+11-118
+08-46
+20-089
+08-46
+20-089
+1992 d 322 | 346
+20-089
+08-46
+20-089
+08-46
+20-089
+97-100
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+20-089
+1992 d 322 | 346
+1992 d 322 | 346
+1993 d 247 | f 260
+08-46
+20-089
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+20-089
+08-46
+08-123
+20-089
+08-46
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+08-135 | 09-90
+1992 d 322 | 346
+1993 d 247 | f 260
+
+29
+Element
+Art. 73 Abs. 4
+Art. 73 Abs. 4
+Art. 76 Abs. 2
+Art. 76 Abs. 3
+Art. 76 Abs. 3
+Art. 80 Abs. 2
+
+728.1
+Beschluss
+10.04.2008
+02.09.2020
+17.09.1992
+17.09.1992
+29.10.2008
+29.10.1997
+
+Inkrafttreten
+01.01.2009
+01.11.2020
+15.12.1992
+15.12.1992
+01.01.2009
+01.01.1998
+
+Änderung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1823,19 +2183,7 @@ geändert
 
 BAG-Fundstelle
 08-46
-1993 d 247 | f 260
-08-46
-08-46
-08-46
-08-123
-08-46
-1993 d 247 | f 260
-08-46
-08-46
-08-135 | 09-90
-1992 d 322 | 346
-1993 d 247 | f 260
-08-46
+20-089
 1992 d 322 | 346
 1992 d 322 | 346
 08-123
