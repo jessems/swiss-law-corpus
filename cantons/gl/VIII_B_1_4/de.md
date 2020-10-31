@@ -1,25 +1,27 @@
 ---
 jurisdiction: "GL"
 number: "VIII B/1/4"
-title: "Verordnung zum kantonalen Umweltschutzgesetz"
+title: "Verordnung zum Kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2015-07-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/1742/show_as_json"
+version: "2020-11-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/2186/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6739"
 format: "lexwork"
 ---
 
 VIII B/1/4
 
-Verordnung zum kantonalen Umweltschutzgesetz
+Verordnung zum Kantonalen Umweltschutzgesetz \*
 
-Vom 26.06.1991 (Stand 01.07.2015)
+(Umweltschutzverordnung, USV)
+
+Vom 26.06.1991 (Stand 01.11.2020)
 
 Der Landrat,
 
-gestützt auf Artikel 2 Absatz 2 des Einführungsgesetzes vom 7. Mai 1989 zum Bundesgesetz über den Umweltschutz (kantonales Umweltschutzgesetz)[^1],
+gestützt auf das Kantonale Umweltschutzgesetz[^1], \*
 
-verordnet:
+erlässt:
 
 # 1. Allgemeine Bestimmungen
 
@@ -27,17 +29,20 @@ verordnet:
 
 ###### Art. 2 \* Umweltschutz im öffentlichen Dienst
 
-<sup>1</sup> Bei der Vergabe von Aufträgen durch die öffentliche Hand ist die Umweltverträglichkeit der angebotenen Verfahren, Ausrüstungen und Materialien als wichtiges Kriterium des Zuschlages zu berücksichtigen. Die kantonale Umweltschutzfachstelle orientiert regelmässig über den Stand der Technik von umweltschonenden Verfahren und Produkten.
+<sup>1</sup> Bei der Vergabe von Aufträgen durch die öffentliche Hand ist die Umweltverträglichkeit der angebotenen Verfahren, Ausrüstungen und Materialien als wichtiges Kriterium des Zuschlages zu berücksichtigen. \*
 
 ###### Art. 3 \* Ausbildung von Behördenmitgliedern und Angestellten
 
 <sup>1</sup> Die kantonale Umweltschutzfachstelle informiert die Departemente und die Gemeinden über Möglichkeiten zur Ausbildung der Behördenmitglieder und Angestellten im Umweltschutzbereich.
 
-# 2. Schutz vor Luftverunreinigungen
+# 2. Schutz vor Luftverunreinigungen und Lichtemissionen \*
 
 ###### Art. 4 Zuständigkeiten von Kanton und Gemeinden bei der Kontrolle von Anlagen
 
-<sup>1</sup> Die Gemeinden sind zuständig für die Kontrolle von Öl- und Gasfeuerungen unter 350 kW Feuerungswärmeleistung und Feststofffeuerungen unter 70 kW Feuerungswärmeleistung.
+<sup>1</sup> Die Gemeinden sind zuständig für die Kontrolle von: \*
+
+- a. \* Öl- und Gasfeuerungen unter 350 Kilowatt Feuerungswärmeleistung;
+- b. \* Feststofffeuerungen unter 70 Kilowatt Feuerungswärmeleistung.
 
 <sup>2</sup> Der Kanton ist zuständig für die Kontrolle aller übrigen Anlagen, die der Luftreinhalteverordnung unterstellt sind.
 
@@ -58,60 +63,66 @@ verordnet:
 
 ###### Art. 5a \* Holzfeuerungskontrolle
 
-<sup>1</sup> Holzfeuerungen mit einer Leistung von weniger als 70 kW müssen alle zwei Jahre kontrolliert werden, wenig benutzte Feuerungen spätestens alle fünf Jahre. Die Kontrolle erfolgt im Auftrag des Anlagenbetreibers durch den beauftragten Kaminfeger oder durch den von der Gemeinde bestimmten Kontrolleur.
+<sup>1</sup> Holzfeuerungen mit einer Leistung von weniger als 70 Kilowatt müssen gemäss den Vorgaben der Luftreinhalteverordnung kontrolliert beziehungsweise gemessen werden. Die Kontrolle beziehungsweise Messung erfolgt im Auftrag des Anlagenbetreibers durch den beauftragten Kaminfeger, durch den von der Gemeinde bestimmten Kontrolleur oder im Rahmen eines Serviceabonnements. \*
 
 ###### Art. 6 \* Aufgabenerfüllung durch den Kanton
 
 <sup>1</sup> Der zuständigen kantonalen Verwaltungsbehörde obliegen:
 
-- a. die Zulassung von Kontrolleuren mit eidgenössischer Berufsprüfung für alle der Luftreinhalteverordnung unterstellten Anlagen;
+- a. \* die Zulassung von Kontrolleuren für die Kontrolle von Öl- und Gasfeuerungen mit einer Leistung von weniger als 350 Kilowatt und von Feststofffeuerungen mit einer Leistung von weniger als 70 Kilowatt;
 - b. die Anleitung und Überwachung der durch die Gemeinden und Fachfirmen beauftragten Feuerungskontrolleure und die Koordination ihrer Tätigkeiten;
-- c. die Ausarbeitung eines Pflichtenheftes für die Feuerungskontrolle;
-- d. die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle, im Besonderen von Bedingungen für die Verträge zwischen Gemeinden und Fachfirmen in Form eines verbindlichen Mustervertrages;
+- c. \* die Ausarbeitung eines Pflichtenheftes für die Kontrolle von Öl- und Gasfeuerungen mit einer Leistung von weniger als 350 Kilowatt und von Feststofffeuerungen mit einer Leistung von weniger als 70 Kilowatt;
+- d. \* die Ausarbeitung von Durchführungsbestimmungen für die Feuerungskontrolle;
 - e. die Kontrolle der dem Kanton übertragenen Anlagen; die kantonale Verwaltungsbehörde kann diese Kontrollen auch Privaten übertragen;
 - f. die Anordnung der notwendigen Massnahmen bei Sanierungen im Zuständigkeitsbereich des Kantons;
 - g. der Entscheid über die Gewährung von Erleichterungen bei Sanierungen.
 
-<sup>2</sup> Die Glarnersach kontrolliert im Rahmen der brandschutztechnischen Beurteilung von Feuerungsanlagen, dass nur typengeprüfte bzw. zugelassene Brenner und Kessel eingebaut werden. \*
+<sup>2</sup> … \*
+
+###### Art. 6a \* Vermeidung und Verminderung von Lichtemissionen
+
+<sup>1</sup> Die zuständigen Behörden treffen im Rahmen der Nutzungsplanung und bei der Erteilung von Bewilligungen die notwendigen Massnahmen zur Verhinderung von übermässigen oder unnötigen Lichtemissionen durch Bauten und Anlagen.
 
 # 3. Schutz vor Lärm
 
 ###### Art. 7 Aufgaben der Gemeinden
 
-<sup>1</sup> Der Gemeinderat vollzieht unter Vorbehalt von Artikel 8 die bundesrechtlichen Vorschriften über:
+<sup>1</sup> Die Gemeinde vollzieht unter Vorbehalt von Artikel 8 die bundesrechtlichen Vorschriften über: \*
 
-- a. die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutzverordnung, LSV);
-- b. \* die Schall- und Laserverordnung.
+- a. \* die Durchführung von Schallschutzmassnahmen an bestehenden Gebäuden, soweit dies im Zusammenhang mit der Errichtung, der wesentlichen Änderung sowie der Sanierung öffentlicher oder konzessionierter ortsfester Anlagen erforderlich ist (Art. 10, 15 und 18 Lärmschutz-Verordnung, LSV)[^2];
+- b. \* Veranstaltungen mit Schall gemäss der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall[^3].
 
-<sup>2</sup> Der Gemeinderat erbringt zuhanden der zuständigen kantonalen Verwaltungsbehörde bei Neueinzonungen von Bauzonen den Nachweis, dass die Grenzwerte der Lärmschutzverordnung (Art. 29 LSV) eingehalten werden können. \*
+<sup>2</sup> Die Gemeinde erbringt zuhanden der zuständigen kantonalen Verwaltungsbehörde bei Neueinzonungen von Bauzonen den Nachweis, dass die Grenzwerte der Lärmschutz-Verordnung (Art. 29 LSV) eingehalten werden können. \*
 
-<sup>3</sup> Der Gemeinderat ist verantwortlich für die Erstellung und Durchführung von Lärmsanierungsprogrammen entlang von Gemeinde- und Gemeindeverbindungsstrassen. \*
+<sup>3</sup> Die Gemeinde ist verantwortlich für die Erstellung und Durchführung von Lärmsanierungsprogrammen entlang von Gemeindestrassen. \*
 
 ###### Art. 8 \* Aufgaben des Kantons
 
-<sup>1</sup> Für die Lärmsanierung von Strassen beschliesst der Regierungsrat die Mehrjahrespläne zuhanden des Bundes.
+<sup>1</sup> … \*
 
 <sup>2</sup> Der zuständigen kantonalen Verwaltungsbehörde obliegen ausser den im Gesetz genannten Aufgaben: \*
 
 - a. das Führen von Verzeichnissen über die Lärmbelastung bei bestehenden lärmigen Anlagen, soweit nicht der Bund hierfür zuständig ist, insbesondere die Ausarbeitung von Lärmkatastern entlang von Strassen;
 - b. der Vollzug der Lärmschutzverordnung bei Eisenbahnen und Flugfeldern, soweit nicht der Bund oder eine andere Behörde dafür zuständig ist;
-- c. die lärmtechnische Kontrolle von typengeprüften beweglichen Geräten und Maschinen;
+- c. \* …
 - d. die Gewährung von Erleichterungen, wenn die Forderungen des Mindestschallschutzes nicht eingehalten werden können (Art. 32 Abs. 3 LSV);
 - e. die Prüfung der von den zuständigen Strassenbaubehörden (Art. 83 Strassengesetz) ausgearbeiteten Lärmsanierungsprogramme bei Strassen;
-- f. bis zur Zuordnung der Empfindlichkeitsstufen durch die Gemeinden im Rahmen der Nutzungsplanung ordnet sie im Einzelfall die Empfindlichkeitsstufen zu (Art. 44 Abs. 3 LSV).
+- f. \* …
 
-<sup>3</sup> Eine mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt für: \*
+<sup>3</sup> Die mit dem Strassenbau befasste kantonale Verwaltungsbehörde sorgt für: \*
 
-- a. die Erstellung von Lärmsanierungsprogrammen und Mehrjahresplänen bei National- und Kantonsstrassen;
-- b. die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Strassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
+- a. \* die Erstellung von Lärmsanierungsprogrammen bei Kantonsstrassen;
+- b. \* die Abstimmung des Vorgehens mit den Gemeinden bei allen Lärm- und Schallschutzmassnahmen an Kantonsstrassen im Rahmen von Lärmsanierungsprogrammen. In Streitfällen entscheidet der Regierungsrat.
 
 ###### Art. 9 \* …
 
 # 4. Umweltgefährdende Chemikalien \*
 
-###### Art. 10 \* Fachbewilligungen
+###### Art. 10 \* Bewilligungen \*
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Aufgaben gemäss Artikel 11 der eidgenössischen Chemikalien-Risikoreduktions-Verordnung. \*
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Aufgaben gemäss Artikel 11 der Chemikalien-Risikoreduktions-Verordnung[^4]. \*
+
+<sup>2</sup> Für Anwendungen von Pflanzenschutzmittel an geschlagenem Holz ausserhalb des Waldes ist eine Bewilligung nach Artikel 14 des Einführungsgesetzes zum Bundesgesetz über den Wald[^5] notwendig. \*
 
 ###### Art. 10a \* Weitere Zuständigkeiten kantonaler Vollzugsorgane
 
@@ -121,9 +132,21 @@ verordnet:
 
 # 5. Bodenschutz
 
-###### Art. 13 \*
+###### Art. 13 \* Kostenteilung \*
 
 <sup>1</sup> Fallen bei einer Sanierung aufgrund von Artikel 25 Absatz 3 des Gesetzes Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinden. Es berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
+
+<sup>2</sup> Die Finanzierung des Kantonsanteils erfolgt aus dem Altlastenfonds. \*
+
+###### Art. 13a \* Verwertung von Ober- und Unterboden
+
+<sup>1</sup> Die zuständige Baubewilligungsbehörde entscheidet über die Verwertung von abzutragendem Ober- und Unterboden gemäss den Vorgaben von Artikel 18 der Abfallverordnung[^6].
+
+<sup>2</sup> Der Boden soll, wenn immer möglich, zur Verbesserung der landwirtschaftlichen Böden im Kanton verwendet werden.
+
+###### Art. 14a \* Koordination mit der Richt- und Nutzungsplanung
+
+<sup>1</sup> Die zuständige Verwaltungsbehörde ist Vollzugsbehörde im Sinne von Artikel 11a Absatz 2 und 3 der Störfallverordnung[^7].
 
 # 6. Katastrophen- und Strahlenschutz \*
 
@@ -139,15 +162,17 @@ verordnet:
 
 ###### Art. 15a \* Entsorgung von Bau- und Sonderabfällen
 
-<sup>1</sup> Der Gemeinderat kann bei der Erstellung, Änderung oder dem Abbruch von Bauten und Anlagen Angaben über die Entsorgung der anfallenden Bauabfälle verlangen.
+<sup>1</sup> Die Gemeinde kann bei der Erstellung, Änderung oder dem Abbruch von Bauten und Anlagen Angaben über die Entsorgung der anfallenden Bauabfälle verlangen. \*
+
+<sup>1a</sup> Sofern bei Bauvorhaben ein Entsorgungskonzept gemäss Artikel 16 der Abfallverordnung zu erstellen ist, kann die Gemeinde nach Abschluss der Bauarbeiten einen Nachweis verlangen, dass die angefallenen Abfälle entsprechend den Vorgaben der Behörde entsorgt worden sind. \*
 
 <sup>2</sup> Sonderabfälle aus Industrie und Gewerbe werden vom Kanton verwertet, unschädlich gemacht oder beseitigt, wenn weder der Abgeber noch der Empfänger ermittelt werden kann oder wenn die Entsorgungspflicht wegen Zahlungsunfähigkeit der Pflichtigen nicht erfolgen kann.
 
 ###### Art. 16 Sammlung von Sonderabfällen
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde sorgt zusammen mit den betroffenen Produzenten oder Händlern für die Einrichtung von Sammelstellen für Sonderabfälle. Die Sammelstellen sollen wenn immer möglich bei den Verkaufsstellen liegen. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Ausnahmsweise können die Kosten für die Entsorgung von Kleinmengen aus Haushaltungen von weniger als 10 kg pro Haushalt und Jahr von der öffentlichen Hand übernommen werden. Dabei können die Gemeinden die Entsorgung spezieller Sonderabfälle (z. B. Altöl und Batterien) und der Kanton die Entsorgung der übrigen Sonderabfälle finanzieren. Bei regelmässigen Entsorgungsaktionen in den Gemeinden werden die Kosten zwischen Kanton und Gemeinde halbiert.
+<sup>2</sup> Die Kosten für die Entsorgung von Kleinmengen aus Haushaltungen von weniger als zehn Kilogramm pro Haushalt und Jahr werden von der Gemeinde übernommen. \*
 
 <sup>3</sup> … \*
 
@@ -155,11 +180,17 @@ verordnet:
 
 <sup>1</sup> Fallen bei der Sanierung aufgrund von Artikel 34 Absatz 3 des Gesetzes Kosten für die öffentliche Hand an, so entscheidet das zuständige Departement über die Aufteilung der Kosten zwischen Kanton und Gemeinde. Es berücksichtigt dabei die Verantwortlichkeiten sowie die Kostenhöhe.
 
+<sup>2</sup> Der Kanton und die zuständige Gemeinde tragen je die Hälfte der Ausfallkosten für die Sanierung von Schiessanlagen für Armee- und Sportwaffen, die nach Abzug eines allfälligen Bundesbeitrags verbleiben. \*
+
+<sup>3</sup> Bei der Sanierung von Jagdschiessanlagen, auf denen der Treffsicherheitsnachweis für Jagdberechtigte erbracht wird, werden die Ausfallkosten nach Abzug eines allfälligen Bundesbeitrages zu 95 Prozent vom Kanton getragen. \*
+
 ###### Art. 18 \* Bauvorhaben auf mit Abfällen belasteten Standorten
 
 <sup>1</sup> Wenn Bauten und Anlagen, die sich auf einen mit Abfällen belasteten Standort auswirken, erstellt oder geändert werden, so sorgt die Baubewilligungsbehörde dafür, dass der Bauherr vor Bewilligungserteilung Art, Umfang und Lage der Belastungen abklärt und Massnahmen zur Behebung oder Verminderung der Belastung erarbeitet und sie im Rahmen der Bauausführung durchführt.
 
 <sup>2</sup> Die zuständige kantonale Verwaltungsbehörde berät die Baubewilligungsbehörde beim Vollzug der Vorschriften über die Erstellung und Änderung von Bauten und Anlagen auf einem mit Abfällen belasteten Standort. \*
+
+<sup>3</sup> Die zuständige Bewilligungsbehörde ist für den Vollzug von Artikel 3 der Altlasten-Verordnung[^8] zuständig. \*
 
 ###### Art. 19 Finanzierung von Entsorgungsanlagen für Sonderabfälle
 
@@ -171,17 +202,49 @@ verordnet:
 
 ###### Art. 20 \* …
 
+# 7a. Schutz vor invasiven gebietsfremden Organismen \*
+
+###### Art. 20a \* Koordination
+
+<sup>1</sup> Die Koordination des Schutzes vor invasiven gebietsfremden Organismen obliegt der zuständigen kantonalen Verwaltungsbehörde.
+
+<sup>2</sup> Die Gemeinde bezeichnet eine für den Schutz vor invasiven gebietsfremden Organismen zuständige Stelle.
+
+<sup>3</sup> Sie überprüft die auf ihrem Gemeindegebiet gemeldeten beziehungsweise bekämpften Vorkommen von invasiven gebietsfremden Organismen. Sie kann dafür Dritte beauftragen.
+
+<sup>4</sup> Für die Meldung, die Überprüfung und die Publikation von Vorkommen invasiver Organismen stellt der Kanton geeignete elektronische Hilfsmittel zur Verfügung.
+
+###### Art. 20b \* Melde- und Bekämpfungspflicht
+
+<sup>1</sup> Als Grundlage für die Festlegung der Melde- und Bekämpfungspflicht durch den Regierungsrat dient Anhang 2 der Freisetzungsverordnung[^9] und Anhang 3 der Verordnung zum Bundesgesetz über die Fischerei[^10]. Zusätzlich dazu kann der Regierungsrat für weitere Organismen eine Melde- und Bekämpfungspflicht anordnen.
+
+<sup>2</sup> Der Regierungsrat legt den zeitlichen und örtlichen Umfang der Melde-, Unterhalts- und Bekämpfungspflicht fest. Er legt fest, unter welchen Voraussetzungen der Unterhalt oder die Bekämpfung von invasiven gebietsfremden Organismen durch Dritte zu dulden ist.
+
+###### Art. 20c \* Bekämpfung
+
+<sup>1</sup> Der Regierungsrat definiert zudem die Voraussetzungen für die Durchführung von Pilotversuchen zur Bekämpfung von invasiven gebietsfremden Organismen.
+
+<sup>2</sup> Soweit chemische Hilfsmittel für die Bekämpfung erforderlich sind, sind entsprechende Fachleute beizuziehen. Bei der Bekämpfung von gesundheitsgefährdenden Arten sind geeignete Schutzvorkehrungen zu treffen.
+
+<sup>3</sup> Weitergehende Bestimmungen des Bundes bleiben vorbehalten.
+
+###### Art. 20d \* Finanzierung
+
+<sup>1</sup> Der Kanton übernimmt maximal 50 Prozent der Kosten für die Bekämpfung der Arten nach Artikel 20b Absatz 2.
+
+<sup>2</sup> Der Regierungsrat legt die Beiträge und die Abrechnungsmodalitäten fest.
+
+<sup>3</sup> Für die Abrechnung stellt der Kanton ein geeignetes elektronisches Hilfsmittel zur Verfügung.
+
 # 8. Schlussbestimmungen \*
 
-###### Art. 21 Übergangsbestimmung zum Lärmschutz
-
-<sup>1</sup> Sofern die Gemeinden die Lärmempfindlichkeitsstufen gemäss Lärmschutzverordnung bis zum 1. April 1997 nicht ausdrücklich zugeordnet haben, gelten die Zuordnungen gemäss Artikel 43 Absatz 1 der Lärmschutzverordnung.
+###### Art. 21 \* …
 
 ###### Art. 22 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Verordnung.
 
-Datum des Inkrafttretens: 1. Januar 1992; Artikel 5 Absatz 2 bereits ab 1. November 1991 in Kraft.[^2]
+Datum des Inkrafttretens: 1. Januar 1992; Artikel 5 Absatz 2 bereits ab 1. November 1991 in Kraft.[^11]
 
 SBE V/1 34
 
@@ -233,40 +296,115 @@ SBE V/1 34
 | 18.02.2015 | 01.07.2015 | Art. 5 Abs. 1 | geändert | SBE 2015 03 |
 | 18.02.2015 | 01.07.2015 | Art. 5a | eingefügt | SBE 2015 03 |
 | 18.02.2015 | 01.07.2015 | Art. 10 Abs. 1 | geändert | SBE 2015 03 |
+| 21.10.2020 | 01.11.2020 | Erlasstitel | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Ingress | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 2 Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Titel 2. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 1, a. | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 4 Abs. 1, b. | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 5a Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 6 Abs. 1, a. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 6 Abs. 1, c. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 6 Abs. 1, d. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 6 Abs. 2 | aufgehoben | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 6a | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 7 Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 7 Abs. 1, a. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 7 Abs. 1, b. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 7 Abs. 2 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 7 Abs. 3 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 1 | aufgehoben | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 2, c. | aufgehoben | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 2, f. | aufgehoben | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 3 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 3, a. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 8 Abs. 3, b. | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 10 | Sachüberschrift geänd. | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 10 Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 10 Abs. 2 | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 13 | Sachüberschrift geänd. | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 13 Abs. 2 | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 13a | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 14a | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 15a Abs. 1 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 15a Abs. 1a | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 1 | aufgehoben | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 16 Abs. 2 | geändert | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 17 Abs. 2 | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 17 Abs. 3 | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 18 Abs. 3 | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Titel 7a. | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 20a | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 20b | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 20c | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 20d | eingefügt | SBE 2020 31 |
+| 21.10.2020 | 01.11.2020 | Art. 21 | aufgehoben | SBE 2020 31 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.06.1991 | 01.01.1992 | Erstfassung | SBE V/1 34 |
+| Erlasstitel | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Ingress | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 1 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 1 | 15.02.2006 | 07.05.2006 | aufgehoben | SBE IX/6 311 |
 | Art. 2 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Art. 2 Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 3 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Titel 2. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 4 Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 4 Abs. 1, a. | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 4 Abs. 1, b. | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Art. 5 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
 | Art. 5 Abs. 1 | 18.02.2015 | 01.07.2015 | geändert | SBE 2015 03 |
 | Art. 5a | 18.02.2015 | 01.07.2015 | eingefügt | SBE 2015 03 |
+| Art. 5a Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 6 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
 | Art. 6 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Art. 6 Abs. 1, a. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 6 Abs. 1, c. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 6 Abs. 1, d. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 6 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
+| Art. 6 Abs. 2 | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
+| Art. 6a | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 7 Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 7 Abs. 1, a. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 7 Abs. 1, b. | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
+| Art. 7 Abs. 1, b. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 7 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
+| Art. 7 Abs. 2 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 7 Abs. 3 | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
+| Art. 7 Abs. 3 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 8 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
+| Art. 8 Abs. 1 | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
 | Art. 8 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
+| Art. 8 Abs. 2, c. | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
+| Art. 8 Abs. 2, f. | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
 | Art. 8 Abs. 3 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
+| Art. 8 Abs. 3 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 8 Abs. 3, a. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 8 Abs. 3, b. | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 9 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 9 | 15.02.2006 | 07.05.2006 | aufgehoben | SBE IX/6 311 |
 | Titel 4. | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
 | Art. 10 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 10 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Art. 10 | 21.10.2020 | 01.11.2020 | Sachüberschrift geänd. | SBE 2020 31 |
 | Art. 10 Abs. 1 | 18.02.2015 | 01.07.2015 | geändert | SBE 2015 03 |
+| Art. 10 Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 10 Abs. 2 | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Art. 10a | 15.02.2006 | 07.05.2006 | eingefügt | SBE IX/6 311 |
 | Art. 11 | 11.11.1998 | 01.01.1999 | aufgehoben | SBE VII/2 75 |
 | Art. 12 | 15.02.2006 | 07.05.2006 | aufgehoben | SBE IX/6 311 |
 | Art. 13 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 13 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 13 | 24.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/7 491 |
+| Art. 13 | 21.10.2020 | 01.11.2020 | Sachüberschrift geänd. | SBE 2020 31 |
+| Art. 13 Abs. 2 | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 13a | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 14a | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Titel 6. | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
 | Art. 14 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 14 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
@@ -274,14 +412,36 @@ SBE V/1 34
 | Art. 15 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 15 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 15a | 11.11.1998 | 01.01.1999 | eingefügt | SBE VII/2 75 |
+| Art. 15a Abs. 1 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
+| Art. 15a Abs. 1a | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Art. 16 Abs. 1 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
+| Art. 16 Abs. 1 | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
+| Art. 16 Abs. 2 | 21.10.2020 | 01.11.2020 | geändert | SBE 2020 31 |
 | Art. 16 Abs. 3 | 11.11.1998 | 01.01.1999 | aufgehoben | SBE VII/2 75 |
 | Art. 17 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 17 | 24.11.2010 | 01.01.2011 | totalrevidiert | SBE XI/7 491 |
+| Art. 17 Abs. 2 | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 17 Abs. 3 | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Art. 18 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 18 Abs. 2 | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
+| Art. 18 Abs. 3 | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Art. 20 | 11.11.1998 | 01.01.1999 | aufgehoben | SBE VII/2 75 |
+| Titel 7a. | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 20a | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 20b | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 20c | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
+| Art. 20d | 21.10.2020 | 01.11.2020 | eingefügt | SBE 2020 31 |
 | Titel 8. | 11.11.1998 | 01.01.1999 | geändert | SBE VII/2 75 |
+| Art. 21 | 21.10.2020 | 01.11.2020 | aufgehoben | SBE 2020 31 |
 
 [^1]: GS VIII B/1/3
-[^2]: B des RR vom 22. Oktober 1991
+[^2]: SR 814.41
+[^3]: SR 814.711
+[^4]: SR 814.81
+[^5]: GS IX E/1/1
+[^6]: SR 814.600
+[^7]: SR 814.012
+[^8]: SR 814.680
+[^9]: SR 814.911
+[^10]: SR 923.01
+[^11]: B des RR vom 22. Oktober 1991
