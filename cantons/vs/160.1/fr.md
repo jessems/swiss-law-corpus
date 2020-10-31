@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/96587/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191851/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Loi
 sur les droits politiques
 (LcDP)
-du 13.05.2004 (état 01.07.2018)
+du 13.05.2004 (état 01.11.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 34, 39 et 136 de la Constitution fédérale et les articles 30 à
@@ -1971,8 +1971,8 @@ Au second tour, seule la majorité simple est exigée. En cas d'égalité, on
 procède à un tirage au sort (art. 84).
 3
 
-Le scrutin de ballottage a lieu le deuxième dimanche qui suit le premier
-tour.
+Le scrutin de ballottage a lieu le troisième dimanche qui suit le premier
+tour. *
 4
 
 35
@@ -4242,13 +4242,6 @@ modifié
 
 08.04.2016
 09.04.2017
-09.04.2017
-08.04.2016
-09.04.2017
-08.04.2016
-08.04.2016
-09.04.2017
-09.04.2017
 08.04.2016
 09.04.2017
 08.04.2016
@@ -4258,6 +4251,13 @@ modifié
 08.04.2016
 09.04.2017
 08.04.2016
+09.04.2017
+09.04.2017
+08.04.2016
+08.04.2016
+09.04.2017
+08.04.2016
+09.04.2017
 09.04.2017
 
 Art. 136 al. 1
@@ -4342,8 +4342,8 @@ Art. 11 al. 1, a)
 
 modifié
 modifié
-abrogé
 introduit
+abrogé
 titre modifié
 titre modifié
 introduit
@@ -5749,6 +5749,14 @@ Art. 221 al. 1
 
 modifié
 
+17.06.2020
+
+01.11.2020
+
+Art. 127 al. 4
+
+modifié
+
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
@@ -5785,6 +5793,8 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
+RO/AGS 2020-080,
+2020-081
 
 73
 
@@ -6436,6 +6446,14 @@ Art. 127 al. 2, b)
 
 modifié
 
+Art. 127 al. 4
+
+17.06.2020
+
+01.11.2020
+
+modifié
+
 Art. 128 al. 1
 
 12.12.2007
@@ -6484,8 +6502,8 @@ Art. 136 al. 1
 09.03.2016
 14.12.2017
 
-08.04.2016
 09.04.2017
+08.04.2016
 01.07.2018
 
 modifié
@@ -6556,14 +6574,6 @@ titre modifié
 titre modifié
 titre modifié
 
-Art. 137 al. 1
-
-14.12.2017
-
-01.07.2018
-
-modifié
-
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 51/2007,
@@ -6586,6 +6596,8 @@ BO/Abl. 51/2007,
 13/2008
 BO/Abl. 3/2018,
 24/2018
+RO/AGS 2020-080,
+2020-081
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 3/2018,
@@ -6614,8 +6626,6 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
 BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
 BO/Abl. 3/2018,
 24/2018
 
@@ -6636,10 +6646,18 @@ Entrée en
 vigueur
 01.07.2018
 
+Art. 137 al. 1
 Art. 137 al. 2
-Titre 6.3
 
 modifié
+
+14.12.2017
+
+01.07.2018
+
+modifié
+
+Titre 6.3
 
 14.12.2017
 
@@ -6837,14 +6855,6 @@ Art. 153
 
 09.04.2017
 
-Art. 153
-
-09.03.2016
-
-08.04.2016
-
-révisé
-totalement
 révisé
 totalement
 
@@ -6854,26 +6864,6 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
@@ -6882,8 +6872,12 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
@@ -6898,7 +6892,24 @@ BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 15/2016
 
 77
@@ -6908,20 +6919,31 @@ Elément
 
 Décision
 
+Art. 153
+
+09.03.2016
+
+Entrée en
+vigueur
+08.04.2016
+
 Modification
 
 Source publication
 
+Art. 153
+
 14.12.2017
 
-Entrée en
-vigueur
+révisé
+totalement
+titre modifié
+
+BO/Abl. 15/2016
+
 01.07.2018
 
-Art. 153
 Art. 153 al. 1
-
-titre modifié
 
 14.12.2017
 
@@ -6976,18 +6998,6 @@ totalement
 révisé
 totalement
 titre modifié
-
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 15/2016
 
 Art. 155 al. 1
 
@@ -7133,24 +7143,19 @@ Art. 157 al. 3
 
 modifié
 
-Art. 157 al. 4
-
-14.12.2017
-
-01.07.2018
-
-modifié
-
-Art. 157 al. 6
-
-09.03.2016
-
-08.04.2016
-
-modifié
-
 78
 
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
@@ -7188,9 +7193,6 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 15/2016
 
 160.1
 Elément
@@ -7201,17 +7203,28 @@ Modification
 
 Source publication
 
-09.03.2016
 14.12.2017
 
 Entrée en
 vigueur
+01.07.2018
+
+Art. 157 al. 4
+Art. 157 al. 6
+Art. 157 al. 6
+Art. 157 al. 6
+
+modifié
+
+09.03.2016
+09.03.2016
+14.12.2017
+
+08.04.2016
 09.04.2017
 01.07.2018
 
-Art. 157 al. 6
-Art. 157 al. 6
-
+modifié
 modifié
 modifié
 
@@ -7407,22 +7420,9 @@ Art. 178 al. 2
 
 modifié
 
-Art. 181 al. 1
-
-14.12.2017
-
-01.07.2018
-
-modifié
-
-Art. 183 al. 2
-
-14.12.2017
-
-01.07.2018
-
-modifié
-
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
@@ -7472,10 +7472,6 @@ BO/Abl. 51/2007,
 13/2008
 BO/Abl. 51/2007,
 13/2008
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
 BO/Abl. 3/2018,
 24/2018
 
@@ -7490,16 +7486,32 @@ Modification
 
 Source publication
 
-12.12.2007
+14.12.2017
 
 Entrée en
 vigueur
-01.04.2008
+01.07.2018
 
-Art. 184 al. 1
-Art. 184 al. 2
+Art. 181 al. 1
+Art. 183 al. 2
 
 modifié
+
+14.12.2017
+
+01.07.2018
+
+modifié
+
+Art. 184 al. 1
+
+12.12.2007
+
+01.04.2008
+
+modifié
+
+Art. 184 al. 2
 
 12.12.2007
 
@@ -7691,22 +7703,10 @@ révisé
 totalement
 modifié
 
-Art. 200 al. 1
-
-14.12.2017
-
-01.07.2018
-
-modifié
-
-Art. 200 al. 2
-
-12.12.2007
-
-01.04.2008
-
-modifié
-
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 51/2007,
@@ -7755,10 +7755,6 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 51/2007,
 13/2008
-BO/Abl. 51/2007,
-13/2008
-BO/Abl. 3/2018,
-24/2018
 BO/Abl. 51/2007,
 13/2008
 
@@ -7779,10 +7775,26 @@ Entrée en
 vigueur
 01.07.2018
 
+Art. 200 al. 1
 Art. 200 al. 2
-Art. 200 al. 2, a)
 
 modifié
+
+12.12.2007
+
+01.04.2008
+
+modifié
+
+Art. 200 al. 2
+
+14.12.2017
+
+01.07.2018
+
+modifié
+
+Art. 200 al. 2, a)
 
 12.12.2007
 
@@ -7910,6 +7922,10 @@ Art. 224 al. 2
 
 introduit
 
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 51/2007,
+13/2008
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 51/2007,

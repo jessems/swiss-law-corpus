@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/96587/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die politischen Rechte
 (kGPR)
-vom 13.05.2004 (Stand 01.07.2018)
+vom 13.05.2004 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 34, 39 und 136 der Bundesverfassung und die Artikel
@@ -1972,8 +1972,8 @@ die Wählbarkeitsvoraussetzungen gemäss Artikel 52 der Kantonsverfassung erfül
 Im zweiten Wahlgang ist einzig das einfache Mehr erforderlich. Bei Stimmengleichheit entscheidet das Los (Art. 84).
 3
 
-Die Stichwahl findet am zweiten Sonntag nach dem ersten Wahlgang
-statt.
+Die Stichwahl findet am dritten Sonntag nach dem ersten Wahlgang
+statt. *
 4
 
 Art. 128
@@ -4226,13 +4226,6 @@ geändert
 
 08.04.2016
 09.04.2017
-09.04.2017
-08.04.2016
-09.04.2017
-08.04.2016
-08.04.2016
-09.04.2017
-09.04.2017
 08.04.2016
 09.04.2017
 08.04.2016
@@ -4242,6 +4235,13 @@ geändert
 08.04.2016
 09.04.2017
 08.04.2016
+09.04.2017
+09.04.2017
+08.04.2016
+08.04.2016
+09.04.2017
+08.04.2016
+09.04.2017
 09.04.2017
 08.04.2016
 08.04.2016
@@ -4294,8 +4294,8 @@ Art. 11 Abs. 1, a)
 
 geändert
 geändert
-aufgehoben
 eingefügt
+aufgehoben
 Titel geändert
 Titel geändert
 eingefügt
@@ -5685,6 +5685,14 @@ Art. 221 Abs. 1
 
 geändert
 
+17.06.2020
+
+01.11.2020
+
+Art. 127 Abs. 4
+
+geändert
+
 76
 
 Quelle Publikation
@@ -5704,6 +5712,8 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
+RO/AGS 2020-080,
+2020-081
 
 160.1
 
@@ -6344,6 +6354,14 @@ Art. 127 Abs. 2, b)
 
 geändert
 
+Art. 127 Abs. 4
+
+17.06.2020
+
+01.11.2020
+
+geändert
+
 Art. 128 Abs. 1
 
 12.12.2007
@@ -6392,8 +6410,8 @@ Art. 136 Abs. 1
 09.03.2016
 14.12.2017
 
-08.04.2016
 09.04.2017
+08.04.2016
 01.07.2018
 
 geändert
@@ -6488,14 +6506,6 @@ Titel 6.3
 
 geändert
 
-Art. 138 Abs. 1
-
-14.12.2017
-
-01.07.2018
-
-geändert
-
 Quelle Publikation
 BO/Abl. 3/2018,
 24/2018
@@ -6515,6 +6525,8 @@ BO/Abl. 51/2007,
 13/2008
 BO/Abl. 3/2018,
 24/2018
+RO/AGS 2020-080,
+2020-081
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 3/2018,
@@ -6551,28 +6563,34 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 3/2018,
-24/2018
 
 79
 
 160.1
 Element
+Art. 138 Abs. 1
+
+Beschluss
+14.12.2017
+
+Inkrafttreten
+01.07.2018
+
+Änderung
+geändert
+
 Art. 138a
 Art. 138a
 Art. 138a
 
-Beschluss
 09.03.2016
 09.03.2016
 14.12.2017
 
-Inkrafttreten
 08.04.2016
 09.04.2017
 01.07.2018
 
-Änderung
 eingefügt
 aufgehoben
 Titel geändert
@@ -6771,43 +6789,19 @@ geändert
 
 Art. 154 Abs. 1
 Art. 154 Abs. 1
-Art. 154 Abs. 1
 
 09.03.2016
 09.03.2016
-14.12.2017
 
 08.04.2016
 09.04.2017
-01.07.2018
 
-geändert
 geändert
 geändert
 
 80
 
 Quelle Publikation
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
@@ -6816,8 +6810,12 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 15/2016
-BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
@@ -6832,6 +6830,24 @@ BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 3/2018,
 24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 15/2016
 BO/Abl. 15/2016
 BO/Abl. 3/2018,
@@ -6842,26 +6858,32 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
 BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
 
 160.1
 Element
+Art. 154 Abs. 1
+
+Beschluss
+14.12.2017
+
+Inkrafttreten
+01.07.2018
+
+Änderung
+geändert
+
 Art. 155
 Art. 155
 Art. 155
 
-Beschluss
 09.03.2016
 09.03.2016
 14.12.2017
 
-Inkrafttreten
 08.04.2016
 09.04.2017
 01.07.2018
 
-Änderung
 totalrevidiert
 totalrevidiert
 Titel geändert
@@ -7066,25 +7088,7 @@ eingefügt
 aufgehoben
 eingefügt
 
-Art. 160 Abs. 3
-
-14.12.2017
-
-01.07.2018
-
-geändert
-
 Quelle Publikation
-BO/Abl. 15/2016
-BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
-BO/Abl. 3/2018,
-24/2018
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
@@ -7099,6 +7103,18 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
+BO/Abl. 15/2016
+BO/Abl. 15/2016
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
@@ -7127,8 +7143,6 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 15/2016
 BO/Abl. 15/2016
-BO/Abl. 3/2018,
-24/2018
 BO/Abl. 3/2018,
 24/2018
 
@@ -7136,7 +7150,7 @@ BO/Abl. 3/2018,
 
 160.1
 Element
-Art. 160 Abs. 4
+Art. 160 Abs. 3
 
 Beschluss
 14.12.2017
@@ -7145,6 +7159,14 @@ Inkrafttreten
 01.07.2018
 
 Änderung
+geändert
+
+Art. 160 Abs. 4
+
+14.12.2017
+
+01.07.2018
+
 geändert
 
 Art. 160 Abs. 5
@@ -7355,14 +7377,6 @@ Art. 185 Abs. 3
 
 geändert
 
-Art. 185 Abs. 3
-
-14.12.2017
-
-01.07.2018
-
-geändert
-
 82
 
 Quelle Publikation
@@ -7372,6 +7386,8 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 3/2018,
 24/2018
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 51/2007,
@@ -7420,20 +7436,26 @@ BO/Abl. 3/2018,
 24/2018
 BO/Abl. 51/2007,
 13/2008
-BO/Abl. 3/2018,
-24/2018
 
 160.1
 Element
-Art. 187 Abs. 1
+Art. 185 Abs. 3
 
 Beschluss
-12.12.2007
+14.12.2017
 
 Inkrafttreten
-01.04.2008
+01.07.2018
 
 Änderung
+geändert
+
+Art. 187 Abs. 1
+
+12.12.2007
+
+01.04.2008
+
 geändert
 
 Art. 190 Abs. 1
@@ -7644,15 +7666,9 @@ Art. 203 Abs. 1
 
 geändert
 
-Art. 206
-
-14.12.2017
-
-01.07.2018
-
-Titel geändert
-
 Quelle Publikation
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 51/2007,
@@ -7707,22 +7723,28 @@ BO/Abl. 51/2007,
 13/2008
 BO/Abl. 3/2018,
 24/2018
-BO/Abl. 3/2018,
-24/2018
 
 83
 
 160.1
 Element
-Art. 206 Abs. 1
+Art. 206
 
 Beschluss
-12.12.2007
+14.12.2017
 
 Inkrafttreten
-01.04.2008
+01.07.2018
 
 Änderung
+Titel geändert
+
+Art. 206 Abs. 1
+
+12.12.2007
+
+01.04.2008
+
 geändert
 
 Art. 206 Abs. 2
@@ -7784,6 +7806,8 @@ eingefügt
 84
 
 Quelle Publikation
+BO/Abl. 3/2018,
+24/2018
 BO/Abl. 51/2007,
 13/2008
 BO/Abl. 51/2007,
