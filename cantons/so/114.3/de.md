@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "114.3"
 title: "Gesetz über die Einwohnerregister- und die Stimmregisterplattform"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/114.3/versions/4385/show_as_json"
+version: "2020-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/114.3/versions/4983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16477"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einwohnerregister- und die Stimmregisterplattform
 
 (GESP)
 
-Vom 05.11.2014 (Stand 01.01.2015)
+Vom 05.11.2014 (Stand 01.11.2020)
 
 Der Kantonsrat von Solothurn
 
@@ -116,6 +116,11 @@ beschliesst:
 
 <sup>1</sup> Zur Erfüllung ihrer Aufgaben dürfen die Behörden für die Abfrage der Daten die Versichertennummer gemäss Artikel 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^10] verwenden, wenn sie dazu über eine gesetzliche Grundlage nach AHVG verfügen. Die Abfrage kann auch über einen anderen Personenidentifikator erfolgen.
 
+<sup>2</sup> Für die Nutzung eines elektronischen Dienstes kann die Versichertennummer nach Artikel 50c AHVG[^11] zur Personenidentifikation verwendet werden, sofern:\*
+
+- a) der elektronische Dienst die Versichertennummer enthält;
+- b) oder die Versichertennummer in den Datensammlungen, welche dem elektronischen Dienst zugrunde liegen, geführt wird.
+
 ###### § 14 Kosten
 
 <sup>1</sup> Der Kanton trägt die Kosten für den Betrieb der Einwohnerregister- und der Stimmregisterplattform.
@@ -155,12 +160,14 @@ GS 2014, 59
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 05.11.2014 | 01.01.2015 | Erlass | Erstfassung | GS 2014, 59 |
+| 06.05.2020 | 01.11.2020 | § 13 Abs. 2 | eingefügt | GS 2020, 20 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.11.2014 | 01.01.2015 | Erstfassung | GS 2014, 59 |
+| § 13 Abs. 2 | 06.05.2020 | 01.11.2020 | eingefügt | GS 2020, 20 |
 
 [^1]: SR 431.02.
 [^2]: BGS 111.11.
@@ -172,3 +179,4 @@ GS 2014, 59
 [^8]: SR 431.02.
 [^9]: SR 431.021.
 [^10]: SR 831.10.
+[^11]: SR 831.10.
