@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.321"
 title: "Gesetz über die Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/126598/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22625"
 format: "pdf"
 ---
@@ -15,35 +15,31 @@ format: "pdf"
 
 Gesetz
 über die Regierungsstatthalterinnen und Regierungsstatthalter (RStG)
-vom 28.03.2006 (Stand 01.04.2018)
+vom 28.03.2006 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 93 Absätze 2 und 3 der Kantonsverfassung 1),
+in Ausführung von Artikel 93 Absätze 2 und 3 der Kantonsverfassung1),
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Organisation
+Art. 1 Organisation
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist die Verwaltungs- und Verwaltungsjustizbehörde des Verwaltungskreises.
 2
 
 Für jeden Verwaltungskreis wählen die Stimmberechtigten eine Regierungsstatthalterin oder einen Regierungsstatthalter.
-Art. 2
-Wählbarkeitsvoraussetzungen
+Art. 2 Wählbarkeitsvoraussetzungen
 1
 Wählbar ist jede in eidgenössischen Angelegenheiten stimmberechtigte Person, die das ordentliche Pensionierungsalter bei Amtsantritt noch nicht erreicht
 hat. *
-Art. 2a *
-Amtsdauer
+Art. 2a * Amtsdauer
 1
 Die Amtsdauer der Regierungsstatthalterinnen und Regierungsstatthalter beträgt vier Jahre. Beginn und Ende werden durch Beschluss des Regierungsrates festgelegt.
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter kann nach Erreichen des ordentlichen Pensionierungsalters längstens bis zum Ablauf der
 Amtsdauer im Amt bleiben. *
-Art. 3
-Amts- und Wohnsitz
+Art. 3 Amts- und Wohnsitz
 1
 Der Amtssitz befindet sich im Verwaltungskreis. Der Regierungsrat bestimmt
 den Ort.
@@ -60,25 +56,21 @@ BSG 101.1
 
 2
 
-Art. 4
-Stellvertretung
+Art. 4 Stellvertretung
 1
 Der Regierungsrat regelt die Stellvertretung der Regierungsstatthalterinnen
 und Regierungsstatthalter durch Verordnung.
-Art. 5
-Ablehnung und Ausstand
+Art. 5 Ablehnung und Ausstand
 1
 Für die Zuständigkeit bei Ablehnung und Ausstand gelten die Bestimmungen
-von Artikel 9 Absatz 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)).
+von Artikel 9 Absatz 2 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG2)).
 
 2 Geschäftsleitung, Aufsicht, Ausbildung, Berichterstattung *
-Art. 6 *
-Geschäftsleitung
+Art. 6 * Geschäftsleitung
 1
 Die Geschäftsleitung ist das gemeinsame Organ der Regierungsstatthalterinnen und Regierungsstatthalter. Sie besteht aus sämtlichen Regierungsstatthalterinnen und Regierungsstatthaltern und ist zuständig für die Koordination der
 Aufgabenerfüllung und die Umsetzung der Einsatzstrategie und der Leistungsvereinbarung.
-Art. 6a *
-Ausschuss
+Art. 6a * Ausschuss
 1
 Die Geschäftsleitung bestellt zur Vorbereitung ihrer Geschäfte und zur selbstständigen Erledigung einzelner Angelegenheiten einen Ausschuss von mindestens drei und höchstens fünf Regierungsstatthalterinnen und Regierungsstatthaltern. Sie bestimmt ein Mitglied des Ausschusses, das den Vorsitz im Ausschuss und in der Geschäftsleitung führt.
 2
@@ -91,13 +83,11 @@ Der Ausschuss verfügt über ein ständiges Sekretariat.
 4
 
 Der Regierungsrat regelt die Organisation der Geschäftsleitung durch Verordnung und bestimmt, welche Geschäfte dem Ausschuss zur selbstständigen Erledigung übertragen sind.
-Art. 6b *
-Aufsicht
+Art. 6b * Aufsicht
 1
-Der Regierungsrat übt durch die Justiz-, Gemeinde- und Kirchendirektion die
-Aufsicht über die administrative, organisatorische und fachliche Führung der
-Regierungsstatthalterinnen und Regierungsstatthalter aus. Er legt eine Einsatzstrategie als Führungsinstrument fest.
-1)
+Der Regierungsrat übt durch die Direktion für Inneres und Justiz die Aufsicht
+über die administrative, organisatorische und fachliche Führung der Regierungsstatthalterinnen und Regierungsstatthalter aus. Er legt eine Einsatzstrategie als Führungsinstrument fest. *
+2)
 
 BSG 155.21
 
@@ -107,24 +97,23 @@ BSG 155.21
 
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion schliesst mit der Geschäftsleitung eine Leistungsvereinbarung ab.
+Die Direktion für Inneres und Justiz schliesst mit der Geschäftsleitung eine
+Leistungsvereinbarung ab. *
 3
 
 Sie kann den Regierungsstatthalterinnen und Regierungsstatthaltern verbindliche generelle Weisungen erteilen.
-Art. 7
-Ausbildung
+Art. 7 Ausbildung
 1
-Die Justiz-, Gemeinde- und Kirchendirektion sorgt für die Aus- und Weiterbildung der Regierungsstatthalterinnen und Regierungsstatthalter.
-Art. 8
-Berichterstattung
+Die Direktion für Inneres und Justiz sorgt für die Aus- und Weiterbildung der
+Regierungsstatthalterinnen und Regierungsstatthalter. *
+Art. 8 Berichterstattung
 1
 Die Regierungsstatthalterinnen und Regierungsstatthalter erstellen jährlich
 einen Bericht zuhanden des Regierungsrates über die wesentlichen Aspekte
 ihrer Tätigkeit sowie besondere Ereignisse im Verwaltungskreis.
 
 3 Aufgaben
-Art. 9
-Allgemeine Aufgaben
+Art. 9 Allgemeine Aufgaben
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter erfüllt im Verwaltungskreis insbesondere die folgenden Aufgaben: sie oder er
 a
@@ -145,8 +134,7 @@ f
 nimmt Aufgaben im Bereich der Bekämpfung der häuslichen Gewalt wahr.
 2
 Die weiteren Aufgaben richten sich nach der besonderen Gesetzgebung.
-Art. 10
-Koordination, Information
+Art. 10 Koordination, Information
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter koordiniert im Verwaltungskreis die Tätigkeit und den Geschäftsverkehr zwischen der kantonalen
 Verwaltung und den Gemeinden und ist deren Verbindungsstelle.
@@ -159,8 +147,7 @@ notwendigen Informationen und Unterlagen zeitgerecht zur Verfügung.
 
 4
 
-Art. 11
-Öffentliche Ordnung und Sicherheit
+Art. 11 Öffentliche Ordnung und Sicherheit
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter wacht über die
 Wahrung der öffentlichen Ordnung und Sicherheit im Verwaltungskreis und trifft
@@ -172,7 +159,8 @@ oder zu beseitigen.
 Sie oder er kann dabei die Unterstützung der Polizeiorgane des Kantons und
 der Gemeinden, der Feuerwehr und des Zivilschutzes anfordern. Bei Bedarf
 können weitere personelle oder materielle Mittel zur Verfügung gestellt werden.
-Art. 11a * Bekämpfung der häuslichen Gewalt
+Art. 11a *
+Bekämpfung der häuslichen Gewalt
 1
 Im Bereich der Bekämpfung der häuslichen Gewalt kann die Regierungsstatthalterin oder der Regierungsstatthalter namentlich
 a
@@ -199,9 +187,9 @@ erforderlich ist.
 
 Das Verfahren zur Vorladung und Vorführung richtet sich sinngemäss nach
 den Bestimmungen der Schweizerischen Strafprozessordnung vom 5. Oktober
-2007 (Strafprozessordnung, StPO)1).
+2007 (Strafprozessordnung, StPO)3).
 
-1)
+3)
 
 SR 312.0
 
@@ -209,51 +197,45 @@ SR 312.0
 
 152.321
 
-Art. 12
-Vollstreckung, Amts- und Rechtshilfe
+Art. 12 Vollstreckung, Amts- und Rechtshilfe
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter wirkt im Rahmen
 der besonderen Gesetzgebung bei der Vollstreckung von gerichtlichen Urteilen
 sowie Entscheiden und Verfügungen der Verwaltungs- und Verwaltungsjustizbehörden mit und leistet auf deren Ersuchen Amts- und Rechtshilfe.
 
 4 Verschiedene Bestimmungen
-Art. 13
-Personal, Räumlichkeiten, Hilfsmittel
+Art. 13 Personal, Räumlichkeiten, Hilfsmittel
 1
 Der Kanton stellt den Regierungsstatthalterinnen und Regierungsstatthaltern
 das erforderliche Personal sowie die nötigen Räumlichkeiten, Einrichtungen
 und Hilfsmittel zur Verfügung.
-Art. 14
-Geschäftsordnung
+Art. 14 Geschäftsordnung
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter regelt Aufgaben,
-Befugnisse und Verantwortung des Personals in einer Geschäftsordnung. Diese ist durch die Justiz-, Gemeinde- und Kirchendirektion zu genehmigen.
+Befugnisse und Verantwortung des Personals in einer Geschäftsordnung. Diese ist durch die Direktion für Inneres und Justiz zu genehmigen. *
 
 5 Übergangs- und Schlussbestimmungen
-Art. 15
-Übergangsbestimmungen
+Art. 15 Übergangsbestimmungen
 1
 Die nach bisherigem Recht am 1. Januar 2008 beginnende Amtsdauer der
 Regierungsstatthalterinnen und Regierungsstatthalter endet mit dem Inkrafttreten dieses Gesetzes.
 2
 
 Die Regierungsstatthalterinnen und Regierungsstatthalter der Verwaltungskreise werden auf diesen Zeitpunkt hin nach neuem Recht gewählt.
-Art. 16
-Stellenaufhebungen
+Art. 16 Stellenaufhebungen
 1
 Bei Stellenaufhebungen zufolge der Reform der dezentralen kantonalen Verwaltung gilt grundsätzlich die Personalgesetzgebung. Der Regierungsrat kann
 eine abweichende Regelung treffen.
-Art. 17
-Änderung von Erlassen
+Art. 17 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 2.
-1)
-2)
+4)
+5)
 
-Publikationsgesetz vom 18. Januar 1993 (PuG1))
-Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)2)
+Publikationsgesetz vom 18. Januar 1993 (PuG4))
+Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)5)
 BSG 103.1
 Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
 
@@ -272,143 +254,140 @@ Aufgehoben durch G vom 5. 6. 2012 über die politischen Rechte, BSG 141.1
 14.
 15.
 16.
-1)
+6)
 
 6
 
 Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz;
-GRG1))
+GRG6))
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz; OrG2))
-Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG 3))
+und der Verwaltung (Organisationsgesetz; OrG7))
+Gesetz vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG8))
 Gesetz vom 14. März 1995 über die Organisation der Gerichtsbehörden in
-Zivil- und Strafsachen (GOG4))
-Gemeindegesetz vom 16. März 1998 (GG5))
+Zivil- und Strafsachen (GOG9))
+Gemeindegesetz vom 16. März 1998 (GG10))
 Gesetz vom 28. Mai 1911 betreffend die Einführung des Schweizerischen
-Zivilgesetzbuches (EG ZGB6))
-Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 7))
+Zivilgesetzbuches (EG ZGB11))
+Gesetz vom 22. November 1989 über die fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge (FFEG 12))
 Gesetz vom 21. Juni 1995 über das bäuerliche Boden- und Pachtrecht
-(BPG8))
+(BPG13))
 Einführungsgesetz vom 25. September 1988 zum Bundesgesetz vom 16.
 Dezember 1983 über den Erwerb von Grundstücken durch Personen im
-Ausland (EG BewG9))
-Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG10))
-Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG 11))
-Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO 12))
-Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG 13))
-Gesetz vom 15. März 1995 über das Strafverfahren (StrV 14))
+Ausland (EG BewG14))
+Gesetz vom 18. März 1992 betreffend die Handänderungs- und Pfandrechtssteuern (HPG15))
+Gesetz vom 15. Januar 1996 über die amtliche Vermessung (AVG16))
+Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO17))
+Einführungsgesetz vom 16. März 1995 zum Bundesgesetz über Schuldbetreibung und Konkurs (EG SchKG 18))
+Gesetz vom 15. März 1995 über das Strafverfahren (StrV19))
 
 Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
 BSG 152.01
-3)
+8)
 BSG 155.21
-4)
+9)
 Aufgehoben durch G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft; BSG 161.1
-5)
-BSG 170.11
-6)
-BSG 211.1
-7)
-Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
-8)
-BSG 215.124.1
-9)
-BSG 215.126.1
 10)
-BSG 215.326.2
+BSG 170.11
 11)
-BSG 215.341
+BSG 211.1
 12)
-Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
-zur Jugendstrafprozessordnung; BSG 271.1
+Aufgehoben durch G vom 1. 2. 2012 über den Kindes- und Erwachsenenschutz , BSG 213.316
 13)
-BSG 281.1
+BSG 215.124.1
 14)
+BSG 215.126.1
+15)
+BSG 215.326.2
+16)
+BSG 215.341
+17)
 Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
 zur Jugendstrafprozessordnung; BSG 271.1
-2)
+18)
+BSG 281.1
+19)
+Aufgehoben durch EG vom 11. 6. 2009 zur Zivilprozessordnung, zur Strafprozessordnung und
+zur Jugendstrafprozessordnung; BSG 271.1
+7)
 
 7
 
 152.321
 
 17. Gesetz vom 25. Juni 2003 über den Straf- und Massnahmenvollzug
-(SMVG1))
-18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen 2)
-19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG 3))
-20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004
-(KBZG4))
-21. Polizeigesetz vom 8. Juni 1997 (PolG5))
-22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen 6)
-23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG7))
-24. Gesetz vom 3. Oktober 1965 über die Enteignung 8)
-25. Baugesetz vom 9. Juni 1985 (BauG 9))
+(SMVG20))
+18. Gesetz vom 6. Mai 1945 über die bernischen Landeskirchen21)
+19. Gesetz vom 8. September 1999 über die Denkmalpflege (Denkmalpflegegesetz; DPG 22))
+20. Kantonales Bevölkerungs- und Zivilschutzgesetz vom 24. Juni 2004 (KBZG23))
+21. Polizeigesetz vom 8. Juni 1997 (PolG24))
+22. Gesetz vom 1. Dezember 1996 über die Ruhe an öffentlichen Feiertagen25)
+23. Gesetz vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG26))
+24. Gesetz vom 3. Oktober 1965 über die Enteignung27)
+25. Baugesetz vom 9. Juni 1985 (BauG 28))
 26. Gesetz vom 14. Februar 1989 über Gewässerunterhalt und Wasserbau
-(Wasserbaugesetz; WBG10))
-27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG11))
+(Wasserbaugesetz; WBG29))
+27. Gesundheitsgesetz vom 2. Dezember 1984 (GesG30))
 28. Gesetz vom 4. November 1992 über die Arbeit, Betriebe und Anlagen
-(ABAG12))
-29. Gesetz vom 7. Februar 1978 über die Einigungsämter13)
-30. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG14))
-31. Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG 15))
-32. Fischereigesetz vom 21. Juni 1995 (FiG16))
-33. Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG 17))
-1)
+(ABAG31))
+29. Gesetz vom 7. Februar 1978 über die Einigungsämter32)
+30. Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG33))
+31. Feuerschutz- und Feuerwehrgesetz vom 20. Januar 1994 (FFG34))
+32. Fischereigesetz vom 21. Juni 1995 (FiG35))
+33. Gesetz vom 4. November 1992 über Handel und Gewerbe (HGG36))
+20)
 
 BSG 341.1
 BSG 410.11
-3)
+22)
 BSG 426.41
-4)
+23)
 BSG 521.1
-5)
+24)
 BSG 551.1
-6)
+25)
 BSG 555.1
-7)
+26)
 BSG 620.0
-8)
+27)
 BSG 711.0
-9)
+28)
 BSG 721.0
-10)
+29)
 BSG 751.11
-11)
+30)
 BSG 811.01
-12)
+31)
 BSG 832.01
-13)
+32)
 BSG 833.21
-14)
+33)
 BSG 860.1
-15)
+34)
 BSG 871.11
-16)
+35)
 BSG 923.11
-17)
+36)
 BSG 930.1
-2)
+21)
 
 152.321
 
 8
 
-34. Gastgewerbegesetz vom 11. November 1993 (GGG18))
-35. Lotteriegesetz vom 4. Mai 19932)
-Art. 18
-Aufhebung eines Erlasses
+34. Gastgewerbegesetz vom 11. November 1993 (GGG37))
+35. Lotteriegesetz vom 4. Mai 199338)
+Art. 18 Aufhebung eines Erlasses
 1
-Das Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Re gierungsstatthalter (BSG 152.321) wird aufgehoben.
-Art. 19
-Inkrafttreten
+Das Gesetz vom 16. März 1995 über die Regierungsstatthalterinnen und Regierungsstatthalter (BSG 152.321) wird aufgehoben.
+Art. 19 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 28. März 2006
 
-18)
-2)
+37)
+38)
 
 BSG 935.11
 BSG 935.52
@@ -453,6 +432,10 @@ Beschluss
 05.09.2017
 05.09.2017
 05.09.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2009
@@ -464,6 +447,10 @@ Inkrafttreten
 01.04.2018
 01.04.2018
 01.04.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -475,6 +462,10 @@ Art. 2a
 Art. 2 Abs. 1
 Art. 2a Abs. 2
 Art. 11a
+Art. 6b Abs. 1
+Art. 6b Abs. 2
+Art. 7 Abs. 1
+Art. 14 Abs. 1
 
 Änderung
 Erstfassung
@@ -486,6 +477,10 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 08-134
@@ -497,6 +492,10 @@ BAG-Fundstelle
 18-015
 18-015
 18-015
+20-091
+20-091
+20-091
+20-091
 
 11
 
@@ -512,7 +511,11 @@ Titel 2
 Art. 6
 Art. 6a
 Art. 6b
+Art. 6b Abs. 1
+Art. 6b Abs. 2
+Art. 7 Abs. 1
 Art. 11a
+Art. 14 Abs. 1
 
 Beschluss
 28.03.2006
@@ -523,7 +526,11 @@ Beschluss
 11.06.2009
 11.06.2009
 11.06.2009
+02.09.2020
+02.09.2020
+02.09.2020
 05.09.2017
+02.09.2020
 
 Inkrafttreten
 01.01.2009
@@ -534,7 +541,11 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.11.2020
+01.11.2020
+01.11.2020
 01.04.2018
+01.11.2020
 
 Änderung
 Erstfassung
@@ -545,7 +556,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 08-134
@@ -556,4 +571,8 @@ BAG-Fundstelle
 09-147
 09-147
 09-147
+20-091
+20-091
+20-091
 18-015
+20-091
