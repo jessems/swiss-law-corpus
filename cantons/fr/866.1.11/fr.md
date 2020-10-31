@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "fr"
-version: "2012-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/5614/show_as_json"
+version: "2020-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'emploi et le marché du travail
 
 (REMT)
 
-du 02.07.2012 (version entrée en vigueur le 01.08.2012)
+du 02.07.2012 (version entrée en vigueur le 01.11.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,7 +47,7 @@ Arrête:
 
 <sup>1</sup> Le Service public de l'emploi (ci-après: le Service) est organisé de façon à exécuter les tâches découlant de la LEMT.
 
-<sup>2</sup> Il comprend notamment les offices régionaux de placement (ci-après: les offices régionaux), l'unité de la surveillance du marché du travail, l'unité de l'inspection du travail et l'unité de la logistique des mesures relatives au marché du travail.
+<sup>2</sup> Il comprend notamment les offices régionaux de placement (ci-après: les ORP), l'unité chargée de la surveillance du marché du travail, l'unité chargée de l'inspection du travail et l'unité chargée de la logistique des mesures du marché du travail.
 
 ###### Art. 2 Médecins-conseils (art. 14 LEMT)
 
@@ -59,7 +59,7 @@ Arrête:
 
 ###### Art. 3 Commission cantonale de l'emploi et du marché du travail (art. 15 à 18 LEMT) – Echange de données
 
-<sup>1</sup> Les membres de la Commission cantonale de l'emploi et du marché du travail (ci-après: la Commission) et de ses bureaux s'échangent les informations nécessaires à l'accomplissement de leurs tâches, notamment celles qui sont définies à l'article 16 LEMT, en respectant les principes de proportionnalité et de finalité.
+<sup>1</sup> Les membres de la Commission cantonale de l'emploi et du marché du travail (ci-après: la CEMT) et de ses bureaux s'échangent les informations nécessaires à l'accomplissement de leurs tâches, notamment celles qui sont définies à l'article 16 LEMT, en respectant les principes de proportionnalité et de finalité.
 
 <sup>2</sup> Ils s'échangent principalement des données d'identifications, des données relatives à la situation financière et sociale des personnes et des entreprises concernées ainsi que des données ayant trait aux infractions en lien avec le marché du travail.
 
@@ -67,15 +67,15 @@ Arrête:
 
 ###### Art. 4 Commission cantonale de l'emploi et du marché du travail (art. 15 à 18 LEMT) – Composition des bureaux (art. 18 LEMT)
 
-<sup>1</sup> Les bureaux sont composés de sept membres, présidence comprise. Parmi ces sept membres, deux personnes représentent les associations patronales, deux personnes représentent les associations de travailleurs et travailleuses et trois personnes représentent l'Etat. Pour chacun des milieux représentés, au moins un représentant ou une représentante doit être membre de la Commission.
+<sup>1</sup> Les bureaux sont composés de sept membres, présidence comprise. Parmi ces sept membres, deux personnes représentent les associations patronales, deux personnes représentent les associations de travailleurs et travailleuses et trois personnes représentent l'Etat. Pour chacun des milieux représentés, au moins un représentant ou une représentante doit être membre de la CEMT.
 
 <sup>2</sup> Le ou la chef-fe du Service assure la présidence des bureaux. Les autres membres sont désignés par le Conseil d'Etat.
 
-<sup>3</sup> Avec l'accord de la Commission, les bureaux peuvent s'adjoindre, si nécessaire, un ou plusieurs membres experts. Ces derniers n'ont qu'une voix consultative.
+<sup>3</sup> Avec l'accord de la CEMT, les bureaux peuvent s'adjoindre, si nécessaire, un ou plusieurs membres experts. Ces derniers n'ont qu'une voix consultative.
 
 ###### Art. 5 Commissions particulières (art. 19 LEMT) – Institution et organisation
 
-<sup>1</sup> L'institution de commissions particulières est ordonnée par le Conseil d'Etat, sur la proposition de la Direction de l'économie et de l'emploi ou de la Commission.
+<sup>1</sup> L'institution de commissions particulières est ordonnée par le Conseil d'Etat, sur la proposition de la Direction de l'économie et de l'emploi (ci-après: la Direction) ou de la CEMT.
 
 <sup>2</sup> Le Conseil d'Etat nomme le président ou la présidente ainsi que les autres membres des commissions particulières, dont le nombre dépend des besoins de la question abordée.
 
@@ -89,9 +89,11 @@ Arrête:
 
 ###### Art. 7 Formation du personnel (art. 20 LEMT)
 
-<sup>1</sup> Le Service veille à ce que le personnel présente la formation requise par la législation fédérale, notamment pour les personnes chargées du suivi et du conseil des demandeurs et demandeuses d'emploi ainsi que pour les membres de l'inspection du travail et de la surveillance du marché du travail.
+<sup>1</sup> Le Service veille à ce que le personnel présente la formation requise par les législations fédérale et cantonale.
 
-<sup>2</sup> Il applique les directives fédérales relatives aux domaines concernés, qui prévalent sur la législation cantonale en matière de personnel.
+<sup>2</sup> Les inspecteurs et inspectrices de la surveillance du marché du travail (ci-après: les inspecteurs et inspectrices SMT) bénéficient d'une partie des cours délivrés pour la formation des agents et agentes de police afin d'acquérir les compétences d'autorité judiciaire.
+
+<sup>3</sup> Le Service applique les directives fédérales relatives aux domaines concernés, qui prévalent sur la législation cantonale en matière de personnel.
 
 # 2 Dispositions d'application de la législation fédérale
 
@@ -111,7 +113,7 @@ Arrête:
 
 ###### Art. 10 Réexamen (art. 22 LEMT)
 
-<sup>1</sup> Le réexamen des autorisations de placement privé et de location de services doit être effectué au moins tous les cinq ans ou sur demande de la Commission.
+<sup>1</sup> Le réexamen des autorisations de placement privé et de location de services doit être effectué au moins tous les cinq ans ou sur demande de la CEMT.
 
 ###### Art. 11 Emoluments (art. 24 LEMT)
 
@@ -121,27 +123,27 @@ Arrête:
 
 ## 2.2 Application de la LACI
 
-###### Art. 12 Inscription des demandeurs et demandeuses d'emploi (art. 32 LEMT) par les offices régionaux
+###### Art. 12 Inscription par les ORP des demandeurs et demandeuses d'emploi (art. 32 LEMT)
 
-<sup>1</sup> Les offices régionaux fournissent leur assistance aux demandeurs et demandeuses d'emploi qui s'inscrivent.
+<sup>1</sup> Les ORP fournissent leur assistance aux demandeurs et demandeuses d'emploi qui s'inscrivent.
 
 <sup>2</sup> Ils renseignent les demandeurs et demandeuses d'emploi sur leur situation de chômage et établissent une liste des documents à fournir selon les prescriptions du droit fédéral. Ils leur remettent les adresses des caisses de chômage du canton.
 
 <sup>3</sup> Conformément au droit fédéral, ils introduisent, au plus tard dans les sept jours suivant l'inscription, les données des demandeurs et demandeuses d'emploi dans le système d'information en matière de placement et de marché de travail (PLASTA) et remettent à ces derniers les documents destinés à la caisse. Ils veillent à ce que les documents remis par les demandeurs et demandeuses d'emploi soient numérisés et attribués aux dossiers PLASTA respectifs.
 
-<sup>4</sup> Conformément au droit fédéral, ils convoquent les demandeurs et demandeuses d'emploi à une séance d'information ainsi qu'à un entretien de conseil, au plus tard dans les quinze jours suivant leur inscription.
+<sup>4</sup> Conformément au droit fédéral, le Service dispense aux demandeurs et demandeuses d'emploi les informations relatives à l'assurance-chômage. Il les convoque à un entretien de conseil, au plus tard dans les quinze jours suivant leur inscription.
 
 ###### Art. 13 Inscription des demandeurs et demandeuses d'emploi (art. 32 LEMT) par les communes
 
 <sup>1</sup> Les communes qui ont une population supérieure à 5000 habitants ou les chefs-lieux des districts du canton peuvent conserver la compétence d'inscrire les demandeurs et demandeuses d'emploi. Ils en informent le Service.
 
-<sup>2</sup> L'office communal du travail remplit avec les demandeurs et demandeuses d'emploi les formules nécessaires à leur inscription au chômage. Il est compétent pour vérifier leur domicile et signale toute modification à l'office régional compétent.
+<sup>2</sup> L'office communal du travail remplit avec les demandeurs et demandeuses d'emploi les formules nécessaires à leur inscription au chômage. Il est compétent pour vérifier leur domicile et signale toute modification à l'ORP compétent.
 
-<sup>3</sup> Pour tout renseignement relatif à la situation de chômage des demandeurs et demandeuses d'emploi, il remet à ces derniers l'adresse de l'office régional compétent ainsi que les adresses des caisses de chômage du canton.
+<sup>3</sup> Pour tout renseignement relatif à la situation de chômage des demandeurs et demandeuses d'emploi, il remet à ces derniers l'adresse de l'ORP compétent ainsi que les adresses des caisses de chômage du canton.
 
 ###### Art. 14 Procédure de désinscription (art. 32 LEMT)
 
-<sup>1</sup> Les offices régionaux procèdent à la désinscription des demandeurs et demandeuses d'emploi.
+<sup>1</sup> Les ORP procèdent à la désinscription des demandeurs et demandeuses d'emploi.
 
 <sup>2</sup> Sur requête des demandeurs et demandeuses d'emploi ou des autorités compétentes en matière d'aide sociale, la désinscription fait l'objet d'une décision motivée au sens du droit de procédure.
 
@@ -159,7 +161,13 @@ Arrête:
 
 <sup>2</sup> Les demandes d'autorisation et de dérogation doivent être déposées, en règle générale, une semaine avant le début de la prestation de travail.
 
-<sup>3</sup> L'inspection du travail livre annuellement à la Commission une statistique de ses décisions rendues selon l'alinéa 1.
+<sup>3</sup> L'inspection du travail livre annuellement à la CEMT une statistique de ses décisions rendues selon l'alinéa 1.
+
+<sup>4</sup> Pour l'emploi de jeunes travailleurs et travailleuses à des travaux dangereux dans le cadre de leur formation initiale ou pour des cours reconnus par les autorités, le Service de la formation professionnelle entend l'inspection du travail avant d'octroyer une autorisation de formation en entreprise.
+
+<sup>5</sup> L'inspection du travail s'assure que l'entreprise formatrice a mis en place les mesures d'accompagnement relatives aux travaux dangereux et à la sécurité au travail pour les jeunes travailleurs et travailleuses, selon l'article 4 de l'ordonnance fédérale du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5).
+
+<sup>6</sup> En l'absence de mesures d'accompagnement selon l'alinéa 5, l'inspection du travail préavise négativement la demande d'autorisation de former.
 
 ###### Art. 17 Mesures de contrainte administrative (art. 53 LEMT)
 
@@ -169,7 +177,7 @@ Arrête:
 
 <sup>3</sup> Les décisions de mesures de contrainte ont le caractère de décisions incidentes au sens de l'article 4 al. 2 CPJA. Un éventuel recours contre ces décisions n'a pas d'effet suspensif.
 
-<sup>4</sup> L'inspection du travail livre annuellement à la Commission une statistique de ses décisions rendues selon l'alinéa 1.
+<sup>4</sup> L'inspection du travail livre annuellement à la CEMT une statistique de ses décisions rendues selon l'alinéa 1.
 
 <sup>5</sup> Les autorités compétentes notamment en matière de police cantonale ou communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de contrainte administrative.
 
@@ -208,7 +216,7 @@ Arrête:
 
 <sup>6</sup> La décision de suspension a le caractère de décision incidente au sens de l'article 4 al. 2 CPJA. Un éventuel recours contre cette décision n'a pas d'effet suspensif.
 
-<sup>7</sup> Le Service communique ses décisions à la Commission, aux personnes chargées des contrôles, à la commission paritaire concernée et, le cas échéant, à l'adjudicateur des travaux ainsi qu'au maître d'ouvrage.
+<sup>7</sup> Le Service communique ses décisions à la CEMT, aux personnes chargées des contrôles, à la commission paritaire concernée et, le cas échéant, à l'adjudicateur des travaux ainsi qu'au maître d'ouvrage.
 
 <sup>8</sup> Les autorités compétentes notamment en matière de police cantonale ou communale, de police des constructions, de police du feu et de police sanitaire peuvent être appelées à collaborer à l'application des mesures de contrainte administrative. Il appartient aux personnes chargées des contrôles de s'assurer que la décision soit appliquée.
 
@@ -216,40 +224,142 @@ Arrête:
 
 ###### Art. 21 Lutte contre le travail au noir (art. 70 et 71 LEMT)
 
-<sup>1</sup> La Commission analyse chaque année le bien-fondé de la stratégie cantonale et en définit les objectifs et plans d'action cantonaux, sur la base des statistiques fournies par la surveillance du marché du travail ainsi que des informations et propositions des partenaires sociaux et de leurs organes de contrôle.
+<sup>1</sup> La CEMT analyse chaque année le bien-fondé de la stratégie cantonale et en définit les objectifs et plans d'action cantonaux, sur la base des statistiques fournies par la surveillance du marché du travail (ci-après: la SMT) ainsi que des informations et propositions des partenaires sociaux et de leurs organes de contrôle.
+
+###### Art. 21a Objet du contrôle
+
+<sup>1</sup> Le contrôle en matière de lutte contre le travail au noir vise à détecter et à sanctionner tout abus sur un lieu de travail, notamment:
+
+- a) l'occupation de travailleurs et travailleuses non déclarés aux assurances sociales obligatoires;
+- b) l'exécution non déclarée de travaux par des travailleurs et travailleuses percevant des prestations de l'assurance-chômage, d'une autre assurance sociale ou de l'aide sociale;
+- c) l'indépendance fictive;
+- d) l'occupation de travailleurs et travailleuses étrangers en infraction aux dispositions du droit des étrangers;
+- e) l'emploi de travailleurs et travailleuses soumis à l'impôt à la source non annoncés aux autorités fiscales;
+- f) les travaux exécutés par des travailleurs et travailleuses ou par des indépendants et indépendantes qui ne déclarent pas aux autorités fiscales tout ou partie de leur salaire ou de leur revenu.
+
+###### Art. 21b Organisation
+
+<sup>1</sup> Le Service est l'organe cantonal de contrôle et de sanction. Il est le garant de la bonne application de la stratégie cantonale en matière de lutte contre le travail au noir.
+
+<sup>2</sup> L'ensemble des compétences de contrôle dévolues au Service est exercé par la SMT, laquelle:
+
+- a) procède aux contrôles et enquêtes, spontanément ou sur la base d'informations reçues;
+- b) établit les rapports de contrôle et d'enquête et les transmet aux autorités compétentes;
+- c) ordonne les mesures provisoires selon l'article 77 al. 1 LEMT;
+- d) transmet au Ministère public, dans le cadre de l'application de la LTN, les dossiers relatifs aux infractions poursuivies d'office.
+
+###### Art. 21c Coordination (art. 72 LEMT)
+
+<sup>1</sup> La Direction désigne un ou une délégué‑e à la coordination de la lutte contre le travail au noir.
+
+<sup>2</sup> Cette personne a pour tâche principale de collecter et de transmettre les informations nécessaires aux autorités compétentes et tiers mandatés pour surveiller et lutter contre le travail au noir ainsi que de coordonner les actions des divers intervenants et intervenantes sur le terrain, pour autant qu'aucune autorité pénale n'est saisie.
+
+###### Art. 21d Dénonciation par des tiers
+
+<sup>1</sup> Tous les acteurs impliqués dans les contrôles du travail au noir doivent traiter de manière confidentielle les informations relatives à une dénonciation. Celles-ci ne pourront en aucun cas être divulguées à des tiers.
+
+<sup>2</sup> La transmission des informations aux autorités pénales est réglée par le code de procédure pénale.
+
+<sup>3</sup> Pour le surplus, la conservation et la destruction du matériel recueilli sont réglées par la législation fédérale.
+
+<sup>4</sup> Le Service peut, aux conditions posées par la loi sur la protection des données, conserver les données qu'il a recueillies dans l'accomplissement de ses tâches, en vue de leur réutilisation à des fins de lutte contre le travail au noir.
 
 ###### Art. 22 Mandat de prestations (art. 75 LEMT)
 
 <sup>1</sup> Le mandat de prestations conclu entre le Service et le tiers délégué prévoit notamment l'étendue de la délégation, la fréquence des contrôles et la rémunération de l'organe de contrôle délégué.
 
-<sup>2</sup> Le mandat de prestations établit également le contenu du procès-verbal de contrôle, lequel fait état des résultats des contrôles effectués conformément au droit fédéral.
+<sup>2</sup> Le mandat de prestations établit également le contenu du procès-verbal de contrôle, lequel fait état des résultats des contrôles effectués conformément au droit fédéral, ainsi que les règles à suivre en matière d'instruction des dossiers.
 
 ###### Art. 23 Mesures de contrainte administrative (art. 77 LEMT)
 
-<sup>1</sup> Des mesures de contrainte administrative peuvent être prises s'il y a suspicion d'infraction à la législation fédérale et si l'entreprise refuse de collaborer à l'établissement des faits, à savoir lorsqu'elle:
+<sup>1</sup> Des mesures de contrainte administrative peuvent être prises s'il y a suspicion d'infraction à la législation fédérale ou si la personne ou l'entreprise refuse de collaborer à l'établissement des faits, à savoir lorsqu'elle:
 
 - a) refuse aux personnes chargées des contrôles l'accès au chantier ou à l'entreprise;
-- b) refuse de livrer l'identité de personnes qui se sont enfuies lors d'un contrôle;
-- c) ne fournit pas, dans un délai raisonnable, les pièces nécessaires à l'établissement des faits.
+- b) refuse de livrer l'identité des personnes présentes sur le lieu de travail ou s'éloignant pour fuir un contrôle;
+- c) s'oppose au contrôle ou refuse de fournir les informations demandées par les personnes chargées des contrôles;
+- d) refuse ou n'est pas en mesure de fournir l'identité et les coordonnées de l'employeur ou de l'employeuse.
 
-<sup>2</sup> Pour le surplus, les alinéas 2 à 8 de l'article 20 sont applicables.
+<sup>2</sup> Des mesures de contrainte administrative peuvent aussi être prises, notamment dans les situations suivantes:
+
+- a) plusieurs personnes prennent la fuite ou tentent de se soustraire au contrôle;
+- b) plus de cinq travailleurs ou travailleuses étrangers au sein d'une même entreprise ou au minimum la moitié du personnel engagé sont dépourvus d'autorisation de séjour ou de travail;
+- c) des travailleurs et travailleuses sont hébergés sur le lieu de travail;
+- d) la sécurité des travailleurs et travailleuses n'est pas assurée;
+- e) à la demande du préfet compétent.
+
+<sup>3</sup> Les mesures prévues à l'article 77 al. 1 LEMT peuvent être prononcées à titre provisoire directement par les inspecteurs et inspectrices SMT ainsi que par les inspecteurs et inspectrices du tiers délégué. Elles sont notifiées sans délai, par écrit, à la personne ou à l'entreprise concernée. La copie de cette notification est transmise au Service pour instruction.
+
+<sup>4</sup> S'il estime que les conditions prévues aux alinéas 1 et 2 sont remplies, le Service rend sans délai une décision selon l'article 77 LEMT. Dans sa décision, il avise l'entreprise que la mesure de contrainte pourra être levée lorsqu'il aura pu constater que les causes ayant justifié la décision ont disparu. La levée de la suspension fait également l'objet d'une décision du Service.
+
+<sup>5</sup> Le Service communique ses décisions à la CEMT, aux personnes chargées des contrôles, à la commission paritaire concernée et, le cas échéant, à l'adjudicateur des travaux ainsi qu'au maître d'ouvrage.
+
+<sup>6</sup> Un recours éventuel contre une mesure ou une décision au sens des alinéas 1 à 5 ne déploie aucun effet suspensif.
+
+###### Art. 23a Formation
+
+<sup>1</sup> Le Service veille à la formation initiale et continue des inspecteurs et inspectrices SMT, notamment en matière de gestion des conflits et de maîtrise comportementale en situation difficile.
+
+<sup>2</sup> La formation des inspecteurs et inspectrices SMT aux compétences judiciaires a lieu selon un plan de formation élaboré en accord avec la Direction de la sécurité et de la justice, autorité chargée de la Police cantonale.
+
+<sup>3</sup> Pour le surplus, le Service veille à ce que le personnel du tiers mandaté dispose des compétences requises pour être assermenté comme inspecteur ou inspectrice auxiliaire de l'Etat. Le devoir de formation initiale et continue incombe à l'entreprise mandatée pour les contrôles. Le Service peut en tout temps exiger l'attestation de formation des inspecteurs et inspectrices.
+
+<sup>4</sup> En vue d'une exécution conforme et coordonnée de la lutte contre le travail au noir, le Service invite le personnel du tiers mandaté à suivre une formation administrative avec les inspecteurs et inspectrices SMT.
+
+###### Art. 23b Légitimation et assermentation (art. 74c, 74f et 75a LEMT)
+
+<sup>1</sup> Les inspecteurs et inspectrices SMT sont assermentés avant leur entrée en fonction et reçoivent à cette occasion leur carte de légitimation.
+
+<sup>2</sup> Les inspecteurs et inspectrices SMT en fonction lors de l'entrée en vigueur du présent règlement ne pourront exercer des fonctions accrues en qualité d'agents ou agentes de la police judiciaire que s'ils remplissent les exigences prévues à l'article 23a.
+
+<sup>3</sup> Les inspecteurs et inspectrices du tiers mandaté sont également assermentés sous réserve de la validation de formation selon l'article 23a al. 3. La carte de légitimation leur est délivrée lors de l'assermentation.
+
+###### Art. 23c Enquêtes et observation (art. 74e LEMT)
+
+<sup>1</sup> Pour chaque cas dûment autorisé par le Service ou par une autorité pénale, les inspecteurs et inspectrices SMT peuvent réaliser des enquêtes préliminaires et observer, à son insu, toute personne ou entreprise soupçonnée d'agir en infraction à la LTN et à l'article 72 LEMT, aux conditions suivantes:
+
+- a) l'inspection de la surveillance du marché du travail (ci-après: l'inspection SMT) dispose d'indices concrets laissant présumer que la personne en question exerce une activité au noir ou que l'entreprise considérée emploie des travailleurs et travailleuses au noir;
+- b) d'autres formes d'investigations n'auraient aucune chance d'aboutir ou seraient excessivement difficiles.
+
+<sup>2</sup> Lors de l'observation, la personne ou l'entreprise soupçonnée ne peut faire l'objet d'enregistrements visuels et sonores qu'aux conditions suivantes:
+
+- a) les enregistrements portent exclusivement sur une ou plusieurs situations définies à l'article 23d;
+- b) la personne ou l'entreprise soupçonnée se trouve dans un lieu librement accessible ou un établissement public, ou encore dans un lieu visible depuis un lieu librement accessible.
+
+<sup>3</sup> La poursuite d'une observation au-delà d'un mois est soumise à l'approbation du Ministère public.
+
+<sup>4</sup> L'inspection SMT, ou, en cas d'ouverture d'une enquête, le Ministère public, communique à la personne qui a été observée, au plus tard au moment de la clôture de l'enquête, les motifs, le mode et la durée de l'observation.
+
+<sup>5</sup> La communication est différée ou il y est renoncé aux conditions suivantes:
+
+- a) des intérêts publics ou privés prépondérants doivent être protégés de manière indispensable;
+- b) les informations recueillies ne sont pas utilisées à titre de preuves; dans cette hypothèse, les données recueillies sont détruites dans les trois mois suivant l'observation.
+
+###### Art. 23d Auditions (art. 74e LEMT)
+
+<sup>1</sup> A la suite d'un contrôle sur le lieu de travail et/ou d'une enquête préliminaire, l'inspection SMT peut citer aux fins d'audition toute personne suspectée d'exercer du travail au noir ainsi que toute personne appelée à donner des renseignements.
+
+<sup>2</sup> Lors de l'audition, la personne suspectée de travailler au noir ou d'employer une personne au noir est informée des soupçons d'infractions qui reposent sur elle. Elle est informée de ses droits.
+
+<sup>3</sup> A l'issue de l'audition, la personne entendue signe le procès-verbal d'audition et en reçoit une copie.
+
+<sup>4</sup> La personne citée qui ne se présente pas à une audition sans justes motifs peut faire l'objet d'une sanction pour violation de l'obligation de collaborer en vertu de l'article 18 LTN. Un mandat d'amener peut en outre être décerné contre cette personne par le Ministère public, si elle a été menacée par écrit de cette mesure.
 
 # 3 Mesures cantonales
 
 ###### Art. 24 Transfert des quotas (art. 80 LEMT)
 
-<sup>1</sup> Sur la proposition du Service, la Commission peut autoriser un transfert des quotas entre les offices régionaux de placement et la structure particulière au sens de l'article 86 LEMT.
+<sup>1</sup> Sur la proposition du Service, la CEMT peut autoriser un transfert des quotas entre les ORP et la structure particulière au sens de l'article 86 LEMT.
 
 ###### Art. 25 Bénéficiaires (art. 81 LEMT)
 
 <sup>1</sup> Sont considérés comme bénéficiaires uniquement les demandeurs et demandeuses d'emploi qui:
 
-- a) sont inscrits auprès d'un office régional, une interruption de l'inscription d'une durée de quinze jours pouvant toutefois être tolérée;
+- a) sont inscrits auprès d'un ORP, une interruption de l'inscription d'une durée de quinze jours pouvant toutefois être tolérée;
 - b) sont aptes au placement au sens de la législation fédérale;
 - c) disposent d'une aptitude fragile ou d'une employabilité restreinte, dans la mesure où ils sont pris en charge par la structure particulière au sens de l'article 86 LEMT;
 - d) n'ont pas fait l'objet d'une sanction définitive pour un refus d'emploi dans les six mois précédant l'octroi de la mesure;
-- e) se rendent au moins tous les deux mois auprès de l'office régional pour un entretien de conseil et cherchent personnellement un emploi de manière assidue;
-- f) ont signé un contrat de placement avec cet office, aux termes duquel ils s'engagent à répondre aux obligations décrites à la lettre e ci-avant;
+- e) se rendent au moins tous les deux mois auprès de l'ORP pour un entretien de conseil et cherchent personnellement un emploi de manière assidue;
+- f) ont signé un contrat de placement avec cet ORP, aux termes duquel ils s'engagent à répondre aux obligations décrites à la lettre e ci-avant;
 - g) sont de nationalité suisse ou titulaires d'un permis d'établissement (C) ou de séjour (B) susceptible de déboucher sur l'octroi d'un permis d'établissement, à la condition qu'ils puissent disposer d'une autorisation de travailler en Suisse, ou
 - h) font l'objet d'une décision d'admission provisoire (F) susceptible de déboucher sur une autorisation de séjour, à la condition que la Confédération ne soit plus soumise à l'obligation de rembourser les frais au sens de la législation sur l'asile et que ces personnes puissent disposer d'une autorisation de travailler en Suisse;
 - i) sont âgés de 18 ans au moins et n'ont pas atteint l'âge ouvrant droit à une rente AVS;
@@ -262,11 +372,11 @@ Arrête:
 
 ###### Art. 26 Procédure et critères d'octroi (art. 81 et 82 al. 2 LEMT)
 
-<sup>1</sup> Le demandeur ou la demandeuse d'emploi soumet à l'office régional une requête écrite visant à l'octroi d'une mesure cantonale de réinsertion professionnelle.
+<sup>1</sup> Le demandeur ou la demandeuse d'emploi soumet à l'ORP une requête écrite visant à l'octroi d'une mesure cantonale de réinsertion professionnelle.
 
-<sup>2</sup> L'office régional examine en premier lieu si le requérant ou la requérante a la qualité de bénéficiaire au sens du présent règlement.
+<sup>2</sup> L'ORP examine en premier lieu si le requérant ou la requérante a la qualité de bénéficiaire au sens du présent règlement.
 
-<sup>3</sup> Il analyse ensuite la requête en fonction des quotas arrêtés par le Service et de la priorité à donner aux assuré-e-s pour lesquels la nécessité d'une telle mesure est avérée.
+<sup>3</sup> L'ORP analyse ensuite la requête en fonction des quotas arrêtés par le Service et de la priorité à donner aux assuré‑e‑s pour lesquels la nécessité d'une telle mesure est avérée.
 
 <sup>4</sup> Les mesures sont octroyées en fonction de critères tels que l'objectif de réinsertion professionnelle envisagé, la formation et l'expérience professionnelle du demandeur ou de la demandeuse d'emploi, le nombre et la qualité de ses recherches d'emploi durant son délai cadre d'assurance-chômage, les éventuelles procédures de justification ouvertes dans le cadre de la gestion du dossier d'assurance-chômage, les mesures du marché du travail octroyées au préalable, les gains intermédiaires réalisés, la connaissance des langues, l'âge et l'état de santé ainsi que l'éventuelle obligation d'entretien de la famille.
 
@@ -276,15 +386,15 @@ Arrête:
 
 ###### Art. 27 Genre et durée des prestations (art. 84 LEMT)
 
-<sup>1</sup> Le Service, les offices régionaux et la structure particulière au sens de l'article 86 LEMT s'efforcent de favoriser l'organisation de programmes de qualification auprès des entreprises.
+<sup>1</sup> Le Service, les ORP et la structure particulière au sens de l'article 86 LEMT s'efforcent de favoriser l'organisation de programmes d'emploi auprès des entreprises.
 
-<sup>2</sup> Les programmes de qualification au sens de la LEMT sont accordés pour une durée initiale de trois mois au plus. Ils peuvent être prolongés dans la limite de la durée maximale prévue par ladite loi si l'objectif de réinsertion le justifie.
+<sup>2</sup> Les programmes d'emploi au sens de la LEMT sont accordés pour une durée initiale de trois mois au plus. Ils peuvent être prolongés dans la limite de la durée maximale prévue par ladite loi si l'objectif de réinsertion le justifie.
 
-<sup>3</sup> Les programmes prolongés sont considérés comme ayant été conclus pour l'intégralité de la durée du contrat, en particulier pour ce qui concerne l'affiliation aux assurances sociales.
+<sup>3</sup> Les programmes d'emploi prolongés sont considérés comme ayant été conclus pour l'intégralité de la durée du contrat, en particulier pour ce qui concerne l'affiliation aux assurances sociales.
 
 ###### Art. 28 Structure particulière de prise en charge de certains bénéficiaires (art. 86 LEMT) – Fonctionnement
 
-<sup>1</sup> Les offices régionaux de placement, les autorités d'aide sociale et les autres services compétents qui collaborent avec la structure particulière de prise en charge de certains bénéficiaires (ci-après: la structure) lui fournissent tous les renseignements nécessaires sur la situation des demandeurs et demandeuses d'emploi en vue de leur insertion professionnelle, en respectant les principes de proportionnalité et de finalité. Ils lui indiquent notamment les données d'identification et de correspondance, les données sociodémographiques, les données relatives aux professions exercées et à la formation ainsi que les données sociales en ce qui concerne la capacité de travail et de gain.
+<sup>1</sup> Les ORP, les autorités d'aide sociale et les autres services compétents qui collaborent avec la structure particulière de prise en charge de certains bénéficiaires (ci-après: la structure) lui fournissent tous les renseignements nécessaires sur la situation des demandeurs et demandeuses d'emploi en vue de leur insertion professionnelle, en respectant les principes de proportionnalité et de finalité. Ils lui indiquent notamment les données d'identification et de correspondance, les données sociodémographiques, les données relatives aux professions exercées et à la formation ainsi que les données sociales en ce qui concerne la capacité de travail et de gain.
 
 <sup>2</sup> La structure peut demander aux autorités d'aide sociale compétentes la conclusion d'un contrat d'insertion sociale au sens de la loi sur l'aide sociale, la procédure prévue dans cette loi demeurant réservée.
 
@@ -296,7 +406,7 @@ Arrête:
 
 - a) les mesures qui sont énumérées dans la LEMT et dont le financement est assuré par le Fonds cantonal de l'emploi;
 - b) les mesures au sens des dispositions sur l'aide sociale, dont le financement est assuré par les autorités compétentes en matière d'aide sociale;
-- c) de nouvelles mesures, proposées par la structure selon ses besoins, à la condition qu'elles aient été préalablement approuvées par la Commission. Cette dernière préavise, à l'intention du Service, par quel dispositif leur financement doit être pris en charge. Un financement conjoint demeure réservé pour ces nouvelles mesures.
+- c) de nouvelles mesures, proposées par la structure selon ses besoins, à la condition qu'elles aient été préalablement approuvées par la CEMT; cette dernière préavise, à l'intention du Service, par quel dispositif leur financement doit être pris en charge; un financement conjoint demeure réservé pour ces nouvelles mesures.
 
 ###### Art. 30 Structure particulière pour les jeunes – Commission cantonale pour les jeunes en difficulté d'insertion dans la vie professionnelle (art. 87 LEMT)
 
@@ -309,29 +419,31 @@ Arrête:
 - a) elle formule toute proposition utile visant à la réalisation du plan d'action cantonal;
 - b) elle formule toute proposition utile à l'établissement des règles permettant d'assurer le financement et la coordination des mesures;
 - c) elle veille à la coordination, par les partenaires concernés, de la mise en œuvre du développement et de l'évaluation des mesures;
-- d) elle informe la Commission cantonale de l'emploi et du marché du travail ainsi que le Conseil d'Etat sur ses activités.
+- d) elle informe la CEMT ainsi que le Conseil d'Etat sur ses activités.
 
 <sup>4</sup> Le Service en assure la gestion.
 
-###### Art. 31 Structure particulière pour les jeunes – Plate-Forme Jeunes
+###### Art. 31 Structure particulière pour les jeunes – Plate-forme Jeunes
 
-<sup>1</sup> Il est institué, sous le nom de Plate-Forme Jeunes, une entité traitant des questions liées aux jeunes rencontrant des difficultés d'insertion professionnelle, dont la gestion est confiée à la Commission cantonale pour les jeunes en difficulté d'insertion dans la vie professionnelle.
+<sup>1</sup> Il est institué, sous le nom de Plate-forme Jeunes, une entité traitant des questions liées aux jeunes rencontrant des difficultés d'insertion professionnelle, dont la gestion est confiée à la Commission cantonale pour les jeunes en difficulté d'insertion dans la vie professionnelle.
 
-<sup>2</sup> La Plate-Forme Jeunes est encadrée par des personnes issues des services chargés respectivement de l'emploi et de la lutte contre le chômage, de l'instruction publique, de la formation professionnelle, des questions de migration et des questions sociales. La participation d'autres personnes à l'encadrement demeure réservée.
+<sup>2</sup> La Plate-forme Jeunes est encadrée par des personnes issues des services chargés respectivement de l'emploi et de la lutte contre le chômage, de l'instruction publique, de la formation professionnelle, des questions de migration et des questions sociales. La participation d'autres personnes à l'encadrement demeure réservée.
 
-<sup>3</sup> La Plate-Forme Jeunes informe régulièrement la Commission cantonale pour les jeunes en difficulté d'insertion dans la vie professionnelle de l'évolution de la situation des jeunes qui n'ont pas trouvé de solutions de formation à la fin de leur scolarité obligatoire ou dans les années qui suivent.
+<sup>3</sup> La Plate-forme Jeunes informe régulièrement la Commission cantonale pour les jeunes en difficulté d'insertion dans la vie professionnelle de l'évolution de la situation des jeunes qui n'ont pas trouvé de solutions de formation à la fin de leur scolarité obligatoire ou dans les années qui suivent.
 
-###### Art. 32 Frais d'encadrement et salaires (art. 91 LEMT)
+###### Art. 32 …
 
-<sup>1</sup> L'organisateur du programme de qualification prend en charge les frais d'encadrement.
+###### Art. 32a Frais d'encadrement et salaires (art. 91 LEMT)
 
-<sup>2</sup> Les salaires versés lors de programmes auprès des collectivités publiques ou d'associations à but non lucratif sont définis dans l'Annexe 1 au présent règlement. Dans la mesure où des motifs d'équité ne s'y opposent pas, ils sont plafonnés au dernier gain assuré ou aux montants forfaitaires appliqués par les caisses de chômage pour les bénéficiaires n'ayant pas cotisé ou ayant été libérés de la période de cotisation.
+<sup>1</sup> L'organisateur du programme d'emploi prend en charge les frais d'encadrement.
 
-<sup>3</sup> Les associations à but non lucratif peuvent être déchargées des frais d'encadrement lorsque ceux-ci sont assurés par un demandeur ou une demandeuse d'emploi engagé-e dans le cadre d'un programme d'emploi temporaire ou d'un programme de qualification.
+<sup>2</sup> Les salaires versés lors de programmes d'emploi auprès des collectivités publiques sont définis dans l'Annexe 1 au présent règlement. Dans la mesure où des motifs d'équité ne s'y opposent pas, ils sont plafonnés au dernier gain assuré ou aux montants forfaitaires appliqués par les caisses de chômage pour les bénéficiaires n'ayant pas cotisé ou ayant été libérés de la période de cotisation.
 
-<sup>4</sup> Les salaires versés lors de programmes auprès d'entreprises sont les salaires conventionnels ou, à défaut, les salaires usuels.
+<sup>3</sup> Les salaires versés lors de programmes d'emploi auprès d'entreprises sont les salaires conventionnels ou, à défaut, les salaires usuels.
 
-<sup>5</sup> L'entreprise organisatrice verse une contribution de 75 % du salaire fixé par le Service. Cette contribution peut être réduite de 25 % en fonction de la situation de la personne concernée et de 25 % en fonction de la nature de la formation dispensée par l'entreprise, mais elle ne peut être inférieure à 25 %.
+<sup>4</sup> L'entreprise organisatrice verse une contribution de 75 % du salaire fixé par le Service.
+
+<sup>5</sup> Selon le profil du demandeur ou de la demandeuse d'emploi et les besoins de formation de l'entreprise, la contribution de l'entreprise peut être réduite. Elle ne pourra en aucun cas être inférieure à 40 % du salaire fixé par le Service.
 
 ###### Art. 33 Prévoyance professionnelle des bénéficiaires (art. 91 LEMT)
 
@@ -377,7 +489,7 @@ Arrête:
 
 <sup>1</sup> L'Etat rembourse les frais administratifs encourus par la Caisse publique de chômage en application du présent règlement, par l'intermédiaire du Fonds cantonal de l'emploi.
 
-<sup>2</sup> Ce remboursement fait l'objet d'une convention entre la Direction de l'économie et de l'emploi et la Caisse publique de chômage. Un montant forfaitaire par dossier peut être convenu.
+<sup>2</sup> Ce remboursement fait l'objet d'une convention entre la Direction et la Caisse publique de chômage. Un montant forfaitaire par dossier peut être convenu.
 
 # 4 Dispositions diverses
 
@@ -440,7 +552,7 @@ Arrête:
 
 <sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> août 2012.
 
-# A1 ANNEXE 1 – Salaires des personnes participant aux programmes de qualification auprès d'associations ou de collectivités publiques (art. 32 al. 2)
+# A1 ANNEXE 1 – Salaires des personnes participant aux programmes d'emploi auprès de collectivités publiques (art. 32a al. 2)
 
 ###### Art. A1-1
 
@@ -496,9 +608,141 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 02.07.2012 | Acte | acte de base | 01.08.2012 | 2012_058 |
+| 22.09.2020 | Art. 1 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 3 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 4 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 4 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 5 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 al. 3 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 10 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 | titre modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 al. 4 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 13 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 13 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 14 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 al. 4 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 al. 5 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 al. 6 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 17 al. 4 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 20 al. 7 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21a | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21b | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21c | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21d | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 22 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 1, b) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 1, c) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 1, d) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2, a) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2, b) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2, c) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2, d) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 2, e) | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 3 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 4 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 5 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 al. 6 | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23a | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23b | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23c | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23d | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 24 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 al. 1, a) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 al. 1, e) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 al. 1, f) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 28 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 29 al. 2, c) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 30 al. 3, d) | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 | titre modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 al. 1 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 al. 3 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 32 | abrogé | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 32a | introduit | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 38 al. 2 | modifié | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Section A1 | modifié | 01.11.2020 | 2020_115 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 02.07.2012 | 01.08.2012 | 2012_058 |
+| Art. 1 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 3 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 4 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 4 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 5 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 al. 3 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 10 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 | titre modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 al. 4 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 14 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 al. 4 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 al. 5 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 al. 6 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 17 al. 4 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 20 al. 7 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21a | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21b | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21c | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21d | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 22 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 1, b) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 1, c) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 1, d) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2, a) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2, b) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2, c) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2, d) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 2, e) | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 3 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 4 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 5 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 al. 6 | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23a | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23b | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23c | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23d | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 24 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 al. 1, a) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 al. 1, e) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 al. 1, f) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 28 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 29 al. 2, c) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 30 al. 3, d) | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 | titre modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 al. 1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 al. 3 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 32 | abrogé | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 32a | introduit | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 38 al. 2 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Section A1 | modifié | 22.09.2020 | 01.11.2020 | 2020_115 |
