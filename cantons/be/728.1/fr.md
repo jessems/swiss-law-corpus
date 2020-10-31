@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "728.1"
 title: "Dekret über die Umlegung von Baugebiet, die Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107642/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20358"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Décret
 concernant le remaniement parcellaire de terrains à bâtir, les
 rectifications de limites et les libérations ou transferts de servitudes
 (Décret sur le remaniement parcellaire de terrains à bâtir/DRTB)
-du 12.02.1985 (état au 01.01.2012)
+du 12.02.1985 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 143, 1er alinéa, lettre d de la loi du 9 juin 1985 sur les constructions
@@ -29,13 +29,11 @@ décrète:
 Art. 1
 Objet
 1
-Le présent décret règle le remaniement parcellaire de terrains à bâtir, les
-rectifications de limites et les libérations ou transferts de servitudes.
+Le présent décret règle le remaniement parcellaire de terrains à bâtir, les rectifications de limites et les libérations ou transferts de servitudes.
 2
 
 Le remaniement parcellaire consiste en une nouvelle répartition des biensfonds de la zone à bâtir ainsi qu'en une redistribution de la propriété et des
-autres droits réels qui y sont liés (art. 119 à 124 LC 3); art. 5 à 65 du présent
-décret).
+autres droits réels qui y sont liés (art. 119 à 124 LC 3); art. 5 à 65 du présent décret).
 3
 
 La rectification des limites a pour but de redéfinir les limites séparant des
@@ -46,7 +44,11 @@ du présent décret).
 Les servitudes qui empêchent une construction opportune ou conforme aux
 prescriptions peuvent être libérées ou transférées (art. 126 LC; art. 75 à 78 du
 présent décret).
-
+Art. 2
+Haute surveillance
+1
+Le Conseil-exécutif exerce, par l'intermédiaire de la Direction de l'intérieur et
+de la justice, la haute surveillance sur les remaniements, les rectifications de limites et les libérations ou transferts de servitudes. *
 1)
 
 RSB 721.0
@@ -61,21 +63,12 @@ RSB 721.0
 
 2
 
-Art. 2
-Haute surveillance
-1
-Le Conseil-exécutif exerce, par l'intermédiaire de la Direction des travaux
-publics, des transports et de l'énergie, la haute surveillance sur les
-remaniements, les rectifications de limites et les libérations ou transferts de
-servitudes. *
 Art. 3
 Base
 1
 La mensuration cadastrale constitue la base pour le remaniement parcellaire,
-les rectifications de limites et les libérations ou transferts de servitudes. Le
-service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut ordonner que des bases de mensuration nouvelles ou
-supplémentaires soient créées. *
+les rectifications de limites et les libérations ou transferts de servitudes. Le service compétent de la Direction de l'intérieur et de la justice peut ordonner que
+des bases de mensuration nouvelles ou supplémentaires soient créées. *
 Art. 4
 Titre exécutoire
 1
@@ -89,10 +82,8 @@ Art. 5
 But; réserve d'expropriation
 1
 Il convient de procéder au remaniement parcellaire de terrains à bâtir lorsque
-la réalisation de plans d'affectation (art. 57 LC 2)) l'exige, ainsi que lorsque la
-répartition des biens-fonds est désavantageuse, en cas de rénovation de
-vieilles villes ou de quartiers (art. 128, 1 er al., lit. d, LC3)) et en cas d'acquisition
-de terrains lors des constructions de routes (art. 19 LR4)). *
+la réalisation de plans d'affectation (art. 57 LC 2)) l'exige, ainsi que lorsque la répartition des biens-fonds est désavantageuse, en cas de rénovation de vieilles
+villes ou de quartiers (art. 128, 1 er al., lit. d, LC3)) et en cas d'acquisition de terrains lors des constructions de routes (art. 19 LR4)). *
 2
 
 L'expropriation dans les cas prévus par la loi est réservée.
@@ -103,11 +94,21 @@ Arrondissement de remaniement
 L'arrondissement de remaniement doit être délimité, compte tenu des intérêts
 des fonds voisins, de telle sorte que le remaniement parcellaire puisse se faire
 judicieusement.
+2
+
+L'arrondissement peut être composé de biens-fonds qui ne sont pas contigus
+et s'étendre sur plusieurs communes.
+3
+
+Des biens-fonds situés hors de la zone à bâtir peuvent être compris dans l'arrondissement, lorsque c'est là le seul moyen permettant d'aboutir à une répartition judicieuse.
+4
 
 1)
 2)
 3)
 4)
+
+L'arrondissement est représenté par le plan du périmètre de remaniement.
 
 RS 281.1
 RSB 721.0
@@ -118,19 +119,6 @@ RSB 732.11
 
 728.1
 
-2
-
-L'arrondissement peut être composé de biens-fonds qui ne sont pas contigus
-et s'étendre sur plusieurs communes.
-3
-
-Des biens-fonds situés hors de la zone à bâtir peuvent être compris dans
-l'arrondissement, lorsque c'est là le seul moyen permettant d'aboutir à une
-répartition judicieuse.
-4
-
-L'arrondissement est représenté par le plan du périmètre de remaniement.
-
 Art. 7
 Participants
 1
@@ -139,11 +127,9 @@ Participent à la procédure de remaniement:
 2.
 3.
 
-les propriétaires des biens-fonds situés dans l'arrondissement de
-remaniement, y compris le titulaire de droits distincts et permanents
-grevant ces biens-fonds (propriétaire foncier);
-les titulaires d'autres droits réels (droits de superficie non distincts,
-usufruit, droits d'habitation, etc.) et de droits personnels annotés (droits de
+les propriétaires des biens-fonds situés dans l'arrondissement de remaniement, y compris le titulaire de droits distincts et permanents grevant
+ces biens-fonds (propriétaire foncier);
+les titulaires d'autres droits réels (droits de superficie non distincts, usufruit, droits d'habitation, etc.) et de droits personnels annotés (droits de
 jouissance) grevant ces biens-fonds;
 les collectivités publiques (communes, syndicats de communes, Etat)
 pour lesquelles des zones affectées à des besoins publics ou d'autres
@@ -158,35 +144,30 @@ territoire. Si le remaniement s'étend sur plusieurs communes, la surveillance
 sera exercée par la commune ayant le plus de propriétaires fonciers.
 2
 
-Le conseil communal est l'autorité communale compétente au sens du
-présent décret si le règlement communal ne désigne pas une autre autorité.
+Le conseil communal est l'autorité communale compétente au sens du présent décret si le règlement communal ne désigne pas une autre autorité.
 Art. 9
 Contributions
 1
-La commune peut fournir des avances pour les frais engendrés par les
-travaux préparatoires ou prendre les frais à sa charge si le remaniement
-parcellaire est dans son intérêt.
+La commune peut fournir des avances pour les frais engendrés par les travaux préparatoires ou prendre les frais à sa charge si le remaniement parcellaire est dans son intérêt.
 Art. 10
 Principes applicables à la procédure
 1
-Le remaniement parcellaire de terrains à bâtir est engagé par la décision
-d'introduction (art. 14).
+Le remaniement parcellaire de terrains à bâtir est engagé par la décision d'introduction (art. 14).
 2
 
 Le remaniement parcellaire est réalisé soit de gré à gré (art. 17 et 18), soit
 par création d'un syndicat de remaniement (art. 19 à 36), soit d'office (art. 37 à
-39).
+39). *
+3
+
+Les principes de base du remaniement parcellaire et les dispositions concernant la procédure, l'approbation et l'exécution (art. 40 à 65) sont dans tous les
+cas déterminants, pour autant qu'il n'existe pas de prescriptions spéciales à ce
+sujet. *
 
 728.1
 
 4
 
-3
-
-Les principes de base du remaniement parcellaire et les dispositions
-concernant la procédure, l'approbation et l'exécution (art. 40 à 65) sont dans
-tous les cas déterminants, pour autant qu'il n'existe pas de prescriptions
-spéciales à ce sujet.
 4
 
 Le remaniement parcellaire est terminé et sa mention au registre foncier (art.
@@ -196,20 +177,18 @@ b*
 
 en règle générale dès l'approbation de la nouvelle répartition des terrains
 (art. 60);
-si, dans un délai fixé par le service compétent de la Direction des travaux
-publics, des transports et de l'énergie, d'office ou sur proposition d'un
-participant après que la commune a été entendue, le remaniement n'est
-pas entrepris après la décision d'introduction, ou poursuivi, ou terminé.
+si, dans un délai fixé par le service compétent de la Direction de l'intérieur
+et de la justice, d'office ou sur proposition d'un participant après que la
+commune a été entendue, le remaniement n'est pas entrepris après la décision d'introduction, ou poursuivi, ou terminé.
 
 Art. 11
 Régime du plan de quartier
 1
 Parallèlement au remaniement parcellaire, un plan de quartier (art. 88 ss LC 1))
 règlant l'équipement et les principes à observer pour la construction devra être
-édicté pour l'arrondissement de remaniement. Sont réservés les cas pour
-lesquels il existe déjà un plan de quartier approprié ou pour lesquels
-l'équipement en place et la réglementation fondamentale en matière de
-construction sont suffisants.
+édicté pour l'arrondissement de remaniement. Sont réservés les cas pour lesquels il existe déjà un plan de quartier approprié ou pour lesquels l'équipement
+en place et la réglementation fondamentale en matière de construction sont
+suffisants.
 2
 
 Le plan de quartier doit être accepté par l'autorité communale compétente
@@ -223,33 +202,31 @@ Art. 11a *
 Obligation de procéder au remaniement parcellaire du terrain à
 bâtir
 1
-Parallèlement à l'édiction du plan de quartier, il y a lieu, au besoin, de
-procéder au remaniement parcellaire du terrain à bâtir.
+Parallèlement à l'édiction du plan de quartier, il y a lieu, au besoin, de procéder au remaniement parcellaire du terrain à bâtir.
 Art. 12 *
 
-1)
-
-RSB 721.0
-
 …
-
-5
-
-728.1
 
 2.2 Introduction de la procédure de remaniement parcellaire
 Art. 13
 Documents de base
 1
 Le plan du périmètre (art. 6) accompagné de la désignation des biens-fonds
-qu'il comprend, et le rapport sur le projet sont les documents de base
-nécessaires pour la décision d'introduction.
+qu'il comprend, et le rapport sur le projet sont les documents de base nécessaires pour la décision d'introduction.
+
+1)
+
+RSB 721.0
+
+5
+
+728.1
+
 2
 
-Le rapport doit indiquer le but du remaniement, les modes d'évaluation
-prévus, l'estimation des frais et les charges financières approximatives
-qu'auront à supporter les participants. Un projet des statuts peut, le cas
-échéant, lui être annexé.
+Le rapport doit indiquer le but du remaniement, les modes d'évaluation prévus, l'estimation des frais et les charges financières approximatives qu'auront à
+supporter les participants. Un projet des statuts peut, le cas échéant, lui être
+annexé.
 3
 
 Les documents de base seront déposés publiquement dans les bureaux de
@@ -260,9 +237,8 @@ objections et des propositions. Les propriétaires fonciers ayant un domicile
 connu doivent être informés par écrit. *
 4
 
-Le dépôt public doit être approuvé par le service compétent de la Direction
-des travaux publics, des transports et de l'énergie. Au demeurant, l'article 58
-de la loi sur les constructions1) s'applique par analogie. *
+Le dépôt public doit être approuvé par le service compétent de la Direction de
+l'intérieur et de la justice. Au demeurant, l'article 58 LC s'applique par analogie. *
 Art. 14
 Décision d'introduction
 1
@@ -271,34 +247,19 @@ a
 b
 c*
 
-par décision, constatée par acte authentique, de la majorité des
-propriétaires fonciers ou
+par décision, constatée par acte authentique, de la majorité des propriétaires fonciers ou
 par décision du conseil communal ou
-par ordre de la Direction des travaux publics, des transports et de
-l'énergie, sur proposition de l'Office des affaires communales et de
-l'organisation du territoire ou d'entente avec ce dernier.
+par ordre de la Direction de l'intérieur et de la justice.
 
 Art. 15
 Communication; mention au registre foncier
 1
-La décision d'introduction doit être sans retard communiquée à l'autorité
-communale compétente qui la transmet au bureau du registre foncier et au
-service compétent de la Direction des travaux publics, des transports et de
-l'énergie. *
-
-1)
-
-RSB 721.0
-
-728.1
-
-6
-
+La décision d'introduction doit être sans retard communiquée à l'autorité communale compétente qui la transmet au bureau du registre foncier et au service
+compétent de la Direction de l'intérieur et de la justice. *
 2
 
 Suite à la communication de la décision d'introduction, le bureau du registre
-foncier y mentionne l'inclusion des biens-fonds de l'arrondissement de
-remaniement dans la procédure de remaniement parcellaire. *
+foncier y mentionne l'inclusion des biens-fonds de l'arrondissement de remaniement dans la procédure de remaniement parcellaire. *
 3
 
 Il donne connaissance aux participants des mentions les concernant ou bien
@@ -307,37 +268,34 @@ publie la décision d'introduction.
 
 La mention est maintenue jusqu'à la fin de la procédure de remaniement (art.
 10, 4e al.).
+
+728.1
+
+6
+
 Art. 16
 Effets
 1
-Aucune modification juridique ou objective susceptible de compromettre le
-remaniement ne doit être apportée à un bien-fonds de l'arrondissement de
-remaniement durant la procédure de remaniement parcellaire (ban de
-remaniement).
+Aucune modification juridique ou objective susceptible de compromettre le remaniement ne doit être apportée à un bien-fonds de l'arrondissement de remaniement durant la procédure de remaniement parcellaire (ban de remaniement).
 2
 
 Les modifications doivent être autorisées par la commission de remaniement
 (art. 25) ou, à défaut, par l’autorité communale compétente. La décision peut
-être portée par voie de recours devant la Direction des travaux publics, des
-transports et de l’énergie. *
+être portée par voie de recours devant la Direction de l'intérieur et la justice. *
 3
 
-L'acquéreur d'un bien-fonds situé dans l'arrondissement de remaniement
-reprend les droits et devoirs du précédent propriétaire sur le plan de la
-procédure et du droit matériel.
+L'acquéreur d'un bien-fonds situé dans l'arrondissement de remaniement reprend les droits et devoirs du précédent propriétaire sur le plan de la procédure
+et du droit matériel.
 4
 
 Après avoir entendu les propriétaires fonciers concernés (art. 7, al. 1) ainsi
-que la commune, le service compétent de la Direction des travaux publics, des
-transports et de l’énergie peut décider de modifier l'arrondissement de
-remaniement. *
+que la commune, le service compétent de la Direction de l'intérieur et de la justice peut décider de modifier l'arrondissement de remaniement. *
 
 2.3 Remaniement de gré à gré
 Art. 17
 Généralités
 1
-Le remaniement peut être réalisé de gré à gré si tous les propriétaires
-fonciers et les collectivités publiques concernés ont donné leur accord.
+Le remaniement peut être réalisé de gré à gré si tous les propriétaires fonciers et les collectivités publiques concernés ont donné leur accord.
 2
 
 Les dispositions du Code des obligations1) sur la société simple s'appliquent à
@@ -348,6 +306,19 @@ participants conformément au 1er alinéa.
 
 La communauté des participants doit faire appel à un directeur technique
 qualifié et à un notaire; l'article 27 est applicable.
+4
+
+Le remaniement de gré à gré est exclu s'il a pour but de provoquer des changements juridiques qui n'exigent pas de procédure au sens des articles 49 à
+65.
+Art. 18
+Prescriptions spéciales
+1
+Les tâches de la commission de remaniement (art. 25) incombent à la communauté ou à une commission ou un expert désigné par elle.
+2
+
+Les dispositions sur le dépôt formel des plans et des listes à l'adresse des
+participants (art. 50, 51, 2e al., 54 et 59) ne sont pas applicables. Les 3e et 4e
+alinéas sont réservés.
 1)
 
 RS 220
@@ -356,61 +327,34 @@ RS 220
 
 728.1
 
-4
-
-Le remaniement de gré à gré est exclu s'il a pour but de provoquer des
-changements juridiques qui n'exigent pas de procédure au sens des articles 49
-à 65.
-Art. 18
-Prescriptions spéciales
-1
-Les tâches de la commission de remaniement (art. 25) incombent à la
-communauté ou à une commission ou un expert désigné par elle.
-2
-
-Les dispositions sur le dépôt formel des plans et des listes à l'adresse des
-participants (art. 50, 51, 2e al., 54 et 59) ne sont pas applicables. Les 3e et 4e
-alinéas sont réservés.
 3
 
 Les projets de plan pour la nouvelle répartition (art. 52) doivent être déposés
 pendant trente jours auprès de l'administration de chaque commune concernée
-à l'adresse des superficiaires et des titulaires de droits de jouissance (art. 7, ch.
-2). Le dépôt doit leur être communiqué par lettre recommandée avec mention
-de la possibilité qu'ils ont, durant le délai de dépôt, de former opposition auprès
-de la commune pour sauvegarder des intérêts dignes de protection. L'article
-54, 3e alinéa est applicable.
+à l'adresse des superficiaires et des titulaires de droits de jouissance (art. 7, al.
+1, ch. 2). Le dépôt doit leur être communiqué par lettre recommandée avec
+mention de la possibilité qu'ils ont, durant le délai de dépôt, de former opposition auprès de la commune pour sauvegarder des intérêts dignes de protection. L'article 54, 3e alinéa est applicable. *
 4
 
 L'autorité communale conduit les pourparlers de conciliation. Le préfet statue
-sur les oppositions non vidées formées contre la nouvelle répartition, sous
-réserve de recours au Tribunal administratif. Son pouvoir d'examen s'étend à
+sur les oppositions non vidées formées contre la nouvelle répartition, sous réserve de recours au Tribunal administratif. Son pouvoir d'examen s'étend à
 l'ensemble de la procédure en instance inférieure.
 5
 
 L'autorité communale compétente peut, d'entente avec le service compétent
-de la Direction des travaux publics, des transports et de l'énergie, fixer des
-délais pour l'exécution des différentes phases de la procédure ou poursuivre
-d'office la réalisation du remaniement par création d'un syndicat de
-remaniement. *
+de la Direction de l'intérieur et de la justice, fixer des délais pour l'exécution des
+différentes phases de la procédure ou poursuivre d'office la réalisation du remaniement par création d'un syndicat de remaniement. *
 
 2.4 Remaniement par création d'un syndicat de remaniement
 2.4.1 Organisation du syndicat de remaniement
 Art. 19
 Qualité de membre; droit de vote
 1
-Sont membres du syndicat, les propriétaires fonciers et les collectivités
-publiques au sens de l'article 7, chiffres 1 et 3.
+Sont membres du syndicat, les propriétaires fonciers et les collectivités publiques au sens de l'article 7, chiffres 1 et 3.
 2
 
 Sauf disposition contraire des statuts et sous réserve du 3e alinéa, chaque
-membre dispose d'une voix. L'article 30 est applicable pour l'assemblée
-constitutive.
-
-728.1
-
-8
-
+membre dispose d'une voix. L'article 30 est applicable pour l'assemblée constitutive.
 3
 
 Les propriétaires communs d'un bien-fonds conviennent lequel d'entre eux
@@ -426,15 +370,20 @@ b
 c
 d
 e
-f
-g
-h
 
 le nom, le siège et le but du syndicat;
 les droits et devoirs des membres;
 les organes, leurs compétences et la durée des mandats;
 la direction des travaux et la surveillance;
 les modes d'évaluation;
+
+728.1
+f
+g
+h
+
+8
+
 la couverture des frais du remaniement;
 la comptabilité;
 la dissolution du syndicat et la répartition de la fortune sociale.
@@ -459,35 +408,26 @@ Il n'est pas nécessaire que le président, le secrétaire, le caissier et l'org
 de contrôle soient membres du syndicat.
 3
 
-Les organes du syndicat doivent tenir un procès-verbal des délibérations
-importantes et de toutes les décisions et élections.
+Les organes du syndicat doivent tenir un procès-verbal des délibérations importantes et de toutes les décisions et élections.
 4
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie et l'autorité communale doivent être invités aux assemblées générales
-et aux séances du comité ainsi que de la commission de remaniement. *
+Le service compétent de la Direction de l'intérieur et de la justice et l'autorité
+communale doivent être invités aux assemblées générales et aux séances du
+comité ainsi que de la commission de remaniement. *
 Art. 22
 
 2 Assemblée générale
 2.1 Convocation et décision
 1
 L'assemblée générale doit être convoquée au moins quinze jours à l'avance;
-dans le même temps, le service compétent de la Direction des travaux publics,
-des transports et de l'énergie et l'autorité communale seront avertis de la date
-des délibérations. *
-
-9
-
-728.1
-
+dans le même temps, le service compétent de la Direction de l'intérieur et de la
+justice et l'autorité communale seront avertis de la date des délibérations. *
 2
 
-Sauf disposition contraire des statuts, l'assemblée générale prend ses
-décisions à la majorité des voix exprimées.
+Sauf disposition contraire des statuts, l'assemblée générale prend ses décisions à la majorité des voix exprimées.
 3
 
-La représentation d'un membre, sur la base d'une procuration écrite, est
-autorisée. Les statuts peuvent restreindre le droit de représentation.
+La représentation d'un membre, sur la base d'une procuration écrite, est autorisée. Les statuts peuvent restreindre le droit de représentation.
 4
 
 L'article 30, 4e alinéa, est réservé pour l'assemblée constitutive.
@@ -495,15 +435,18 @@ L'article 30, 4e alinéa, est réservé pour l'assemblée constitutive.
 Art. 23 *
 2.2 Opposition contre les décisions de l'assemblée générale
 1
-Les membres peuvent former recours devant la Direction des travaux publics,
-des transports et de l'énergie contre les décisions de l’assemblée constitutive
-et de l'assemblée générale.
+Les membres peuvent former recours devant la Direction de l'intérieur et de la
+justice contre les décisions de l’assemblée constitutive et de l'assemblée générale. *
+
+9
+
+728.1
+
 Art. 24
 3 Comité
 1
-Le comité exécute les décisions de l'assemblée générale et pourvoit à
-l'administration. Il est habilité à prendre des décisions sur toutes les affaires qui
-ne ressortissent pas à un autre organe.
+Le comité exécute les décisions de l'assemblée générale et pourvoit à l'administration. Il est habilité à prendre des décisions sur toutes les affaires qui ne
+ressortissent pas à un autre organe.
 2
 
 Sauf disposition contraire des statuts, le président, le secrétaire et le caissier
@@ -516,13 +459,11 @@ La commission de remaniement se compose de trois ou cinq experts n'ayant
 pas qualité de participant au remaniement.
 2
 
-La réalisation technique du remaniement incombe à la commission de
-remaniement.
+La réalisation technique du remaniement incombe à la commission de remaniement.
 Art. 26
 5 Organe de contrôle
 1
-L'organe de contrôle vérifie les comptes annuels et présente un rapport à
-l'assemblée générale.
+L'organe de contrôle vérifie les comptes annuels et présente un rapport à l'assemblée générale.
 Art. 27
 Directeur technique; notaire
 1
@@ -531,29 +472,22 @@ pratiquant pour la réalisation du remaniement. L'article 25, 1er alinéa, s'app
 par analogie.
 2
 
-Le directeur technique assiste la commission de remaniement dans ses
-activités. Il lui procure les documents nécessaires et élabore le plan pour la
-nouvelle répartition des terrains (art. 52).
+Le directeur technique assiste la commission de remaniement dans ses activités. Il lui procure les documents nécessaires et élabore le plan pour la nouvelle répartition des terrains (art. 52).
+3
+
+Le notaire dresse les actes authentiques requis, annonce au bureau du registre foncier les modifications juridiques et conseille la commission de remaniement sur les problèmes juridiques.
+Art. 28 *
+Mesures de la Direction de l'intérieur et de la justice *
+1
+Si le syndicat de remaniement ne dispose pas des organes nécessaires ou si
+ceux-ci négligent leurs devoirs, la Direction de l'intérieur et de la justice peut,
+après avoir entendu la commune, ordonner, aux frais du syndicat, les mesures
+utiles pour atteindre le but du remaniement ou procéder d'office à la dissolution
+du syndicat. *
 
 728.1
 
 10
-
-3
-
-Le notaire dresse les actes authentiques requis, annonce au bureau du
-registre foncier les modifications juridiques et conseille la commission de
-remaniement sur les problèmes juridiques.
-Art. 28 *
-
-Mesures de la Direction des travaux publics, des transports et de
-l’énergie
-1
-Si le syndicat de remaniement ne dispose pas des organes nécessaires ou si
-ceux-ci négligent leurs devoirs, la Direction des travaux publics, des transports
-et de l'énergie peut, après avoir entendu la commune, ordonner, aux frais du
-syndicat, les mesures utiles pour atteindre le but du remaniement ou procéder
-d'office à la dissolution du syndicat. *
 
 2.4.2 Création du syndicat
 Art. 29
@@ -565,44 +499,32 @@ propriétaires fonciers sur le plan du périmètre et sur le projet et elle les 
 sens de l'article 13, 3e alinéa.
 2
 
-L'information se fera en règle générale par le dépôt à fin d'examen des
-documents de base (art. 13, 1er et 2e al.) pendant trente jours et par la tenue
-d'une assemblée d'information.
+L'information se fera en règle générale par le dépôt à fin d'examen des documents de base (art. 13, 1er et 2e al.) pendant trente jours et par la tenue d'une
+assemblée d'information.
 Art. 30
 Assemblée constitutive
 1
-Après les avoir informés, l'autorité communale convoque les propriétaires
-fonciers ainsi que le service compétent de la Direction des travaux publics, des
-transports et de l'énergie à l'assemblée constitutive, en indiquant les objets des
-délibérations. *
+Après les avoir informés, l'autorité communale convoque les propriétaires fonciers ainsi que le service compétent de la Direction de l'intérieur et de la justice
+à l'assemblée constitutive, en indiquant les objets des délibérations. *
 2
 
-La convocation devra indiquer que les décisions seront déposées
-publiquement durant trente jours après l'assemblée et qu'il pourra être formé
-recours durant ce délai. *
+La convocation devra indiquer que les décisions seront déposées publiquement durant trente jours après l'assemblée et qu'il pourra être formé recours
+durant ce délai. *
 3
+
+Il est du ressort de l'assemblée constitutive
 
 a
 b
 c
 
-Il est du ressort de l'assemblée constitutive
 de discuter et d'adopter le périmètre et les statuts;
 d'adopter le principe du remaniement;
 d'élire les organes statutaires ainsi que le directeur technique et le notaire.
-
-11
-
-728.1
-
 4
-
 La décision concernant les travaux à entreprendre est prise à la majorité des
-propriétaires fonciers votants. Si des personnes ayant le droit de vote
-n'assistent pas à l'assemblée malgré une convocation en bonne et due forme,
-elles sont réputées avoir donné leur accord tacite, à moins qu'elles n'aient au
-préalable refusé par écrit la création du syndicat de remaniement ou que des
-propriétaires communs ne parviennent pas à s'entendre (art. 19, 3e al.).
+propriétaires fonciers votants. Si des personnes ayant le droit de vote n'assistent pas à l'assemblée malgré une convocation en bonne et due forme, elles
+sont réputées avoir donné leur accord tacite, à moins qu'elles n'aient au préa lable refusé par écrit la création du syndicat de remaniement ou que des pro priétaires communs ne parviennent pas à s'entendre (art. 19, 3e al.).
 5
 
 La décision doit être constatée par acte authentique.
@@ -611,19 +533,21 @@ Art. 31 *
 Recours
 1
 L'autorité communale transmet les dossiers avec les recours reçus et une
-proposition motivée à la Direction des travaux publics, des transports et de
-l’énergie. Celui-ci connaît des recours en première instance. *
+proposition motivée à la Direction de l'intérieur et de la justice. Celle-ci connaît
+des recours en première instance. *
+
+11
+
+728.1
+
 Art. 32
 Approbation
 1
-La Direction des travaux publics, des transports et de l'énergie approuve le
-plan du périmètre et les statuts du syndicat, si le remaniement répond à un
-intérêt public, qu'il soit opportun et qu'il ne lèse aucun intérêt privé digne de
-protection. *
+La Direction de l'intérieur et de la justice approuve le plan du périmètre et les
+statuts du syndicat, si le remaniement répond à un intérêt public, qu'il soit opportun et qu'il ne lèse aucun intérêt privé digne de protection. *
 2
 
-Le syndicat acquiert la personnalité par l'approbation, sans inscription au
-registre du commerce.
+Le syndicat acquiert la personnalité par l'approbation, sans inscription au registre du commerce.
 
 2.4.3 Divers
 Art. 33
@@ -643,14 +567,6 @@ Il existe, en faveur du syndicat de remaniement, une hypothèque légale au
 sens de l’article 109b, lettre d de la loi du 28 mai 1911 sur l’introduction du
 Code civil suisse (LiCCS)1) pour garantir ses créances.
 
-1)
-
-RSB 211.1
-
-728.1
-
-12
-
 2.4.4 Dissolution du syndicat
 Art. 36
 Conditions
@@ -660,35 +576,41 @@ Le syndicat doit être dissout lorsque le remaniement parcellaire est terminé
 2
 
 La décision de dissolution doit être approuvée par le service compétent de la
-Direction des travaux publics, des transports et de l'énergie. La dissolution au
-sens de l'article 28 est réservée. *
+Direction de l'intérieur et de la justice. La dissolution au sens de l'article 28 est
+réservée. *
 
 2.5 Remaniement parcellaire d'office
 Art. 37
 Conditions
 1
-Le remaniement parcellaire peut être ordonné d'office, si un intérêt public
-prépondérant l'exige.
+Le remaniement parcellaire peut être ordonné d'office, si un intérêt public prépondérant l'exige.
+
+1)
+
+RSB 211.1
+
+728.1
+
+12
+
 2
 
-Le remaniement parcellaire ne peut être ordonné que si la création du
-syndicat de remaniement a échoué.
+Le remaniement parcellaire ne peut être ordonné que si la création du syndicat de remaniement a échoué.
 Art. 38
 Organes; décisions
 1
 L'autorité communale compétente ou, le cas échéant, le service compétent de
-la Direction des travaux publics, des transports et de l'énergie désigne la
-commission de remaniement, le directeur technique et le notaire. Les
-propriétaires fonciers devront être entendus. *
+la Direction de l'intérieur et de la justice désigne la commission de remaniement, le directeur technique et le notaire. Les propriétaires fonciers devront
+être entendus. *
 2
 
 La composition de la commission de remaniement peut être différente de
 celle prévue à l'article 25.
 3
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie est habilité, après avoir entendu la commune, à prendre les
-dispositions nécessaires à la réalisation du remaniement. *
+Le service compétent de la Direction de l'intérieur et de la justice est habilité,
+après avoir entendu la commune, à prendre les dispositions nécessaires à la
+réalisation du remaniement. *
 4
 
 …*
@@ -697,19 +619,14 @@ Art. 39
 Procédure
 1
 Les organes désignés conduisent la procédure de remaniement parcellaire
-conformément aux articles 49 à 65.
+conformément aux articles 49 à 65. *
 2
 
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie constate dans une décision la fin du remaniement parcellaire. *
+Le service compétent de la Direction de l'intérieur et de la justice constate
+dans une décision la fin du remaniement parcellaire. *
 3
 
-Le service compétent notifie la décision aux participants ainsi qu'à la
-commune et requiert la radiation de la mention au registre foncier. *
-
-13
-
-728.1
+Le service compétent notifie la décision aux participants ainsi qu'à la commune et requiert la radiation de la mention au registre foncier. *
 
 2.6 Réalisation du remaniement
 2.6.1 Principes
@@ -722,46 +639,37 @@ constitue, arithmétiquement parlant, la masse de remaniement.
 
 Le terrain affecté aux routes et aux autres bâtiments et installations publics
 sera soustrait de la masse de remaniement.
+
+13
+
+728.1
+
 Art. 41
 
 Répartition
 1 Principe
 1
-Le droit à la répartition des propriétaires fonciers participants est fixé
-proportionnellement aux surfaces ou aux valeurs déterminantes de la propriété
-précédente ou sur la base d'une combinaison rationnelle de ces deux modes
-de répartition.
+Le droit à la répartition des propriétaires fonciers participants est fixé proportionnellement aux surfaces ou aux valeurs déterminantes de la propriété précédente ou sur la base d'une combinaison rationnelle de ces deux modes de répartition.
 2
 
 Lorsque, en raison de l'exiguïté du terrain auquel a droit le participant, aucune
-parcelle susceptible d'être construite ne peut être attribuée, et que les
-tentatives faites pour attribuer des parts de copropriété ou de propriété
-commune, ou d'autres mesures destinées au maintien de la propriété foncière
-ont échoué, une indemnité doit être versée, conformément à l'article 48.
+parcelle susceptible d'être construite ne peut être attribuée, et que les tentatives faites pour attribuer des parts de copropriété ou de propriété commune,
+ou d'autres mesures destinées au maintien de la propriété foncière ont échoué,
+une indemnité doit être versée, conformément à l'article 48.
 Art. 42
 2 Répartition sur la base des surfaces
 1
-Lorsque le remaniement a lieu sur la base des surfaces, le droit à la
-répartition doit être satisfait par l'attribution de biens-fonds susceptibles d'être
-construits de façon rationnelle, et situés au même endroit ou jouissant d'une
-situation équivalente. Les intérêts de tous les participants doivent être
-sauvegardés selon le principe de l'équité.
+Lorsque le remaniement a lieu sur la base des surfaces, le droit à la répartition doit être satisfait par l'attribution de biens-fonds susceptibles d'être
+construits de façon rationnelle, et situés au même endroit ou jouissant d'une situation équivalente. Les intérêts de tous les participants doivent être sauvegardés selon le principe de l'équité.
 Art. 43
 3 Répartition sur la base des valeurs
 1
 Lorsque le remaniement a lieu sur la base des valeurs, la répartition s'opère
-en principe proportionnellement à la valeur déterminante de la propriété
-antérieure.
+en principe proportionnellement à la valeur déterminante de la propriété antérieure.
 2
 
 L'article 42 est applicable par analogie pour le droit à la répartition. Dans la
-mesure du possible, on veillera au maintien des entreprises artisanales
-existantes.
-
-728.1
-
-14
-
+mesure du possible, on veillera au maintien des entreprises artisanales existantes.
 Art. 44
 
 4 Répartition de la propriété commune, de droits de superficie,
@@ -776,24 +684,25 @@ une propriété commune peut, avec l'assentiment écrit des propriétaires,
 des droits limités, tels que droits de superficie ou d'habitation peuvent être
 nouvellement créés avec l'assentiment écrit du titulaire et du grevé.
 
+728.1
+
+14
+
 Art. 45
 5 Répartition avec obligation de construire
 1
-S'agissant d'un bien-fonds pour lequel la commune a obtenu le droit
-d'expropriation à des fins de rénovation de vieille ville ou de quartier (art.
-128, 1er al., lit. d, LC1)) ou pour lequel il existe une obligation légale de
-construire, la répartition peut être assortie de la condition que le bien-fonds
-sera construit dans un délai convenable, selon les prescriptions en matière de
-construction en vigueur pour le nouvel état (art. 11).
+S'agissant d'un bien-fonds pour lequel la commune a obtenu le droit d'expropriation à des fins de rénovation de vieille ville ou de quartier (art. 128, 1er al.,
+lit. d, LC1)) ou pour lequel il existe une obligation légale de construire, la répartition peut être assortie de la condition que le bien-fonds sera construit dans un
+délai convenable, selon les prescriptions en matière de construction en vigueur
+pour le nouvel état (art. 11).
 2
 
 Le délai est fixé dans le plan de répartition ou par la commune. Il peut être
-prolongé par la Direction des travaux publics, des transports et de l'énergie. *
+prolongé par la Direction de l'intérieur et de la justice. *
 3
 
 Lorsque le fonds n'est pas construit, la commune peut faire usage du droit
-d'expropriation. L'indemnité sera fixée par le juge compétent en matière
-d'expropriation.
+d'expropriation. L'indemnité sera fixée par le juge compétent en matière d'expropriation.
 Art. 46
 
 Indemnités dues
@@ -804,20 +713,25 @@ terrains destinés à des buts d'utilité publique une indemnité correspondant 
 valeur de l'ancienne propriété.
 2
 
-Les terrains qui servent essentiellement aux besoins des habitants de
-l'arrondissement de remaniement ne doivent pas être indemnisés.
+Les terrains qui servent essentiellement aux besoins des habitants de l'arrondissement de remaniement ne doivent pas être indemnisés.
 Art. 47
 2 par le syndicat à des titulaires de droits réels limités
 1
 Une indemnité doit être versée pour la libération de droits réels limités pour
-autant que l'intérêt au maintien du droit ne disparaisse pas du fait du
-remaniement.
+autant que l'intérêt au maintien du droit ne disparaisse pas du fait du remaniement.
 2
 
 L'indemnité est mise à la charge du propriétaire du bien-fonds libéré du droit
 réel limité, jusqu'à concurrence de l'avantage qu'il en retire.
+Art. 48
+3 par le syndycat aux propriétaires fonciers
+1
+Une indemnité entière doit être versée
+a
 
 1)
+
+lorsque la répartition ne correspond pas au moins à la valeur déterminante des biens-fonds compris dans la masse. Les changements de valeur ne résultant pas du remaniement n'entrent pas en considération;
 
 RSB 721.0
 
@@ -825,22 +739,12 @@ RSB 721.0
 
 728.1
 
-Art. 48
-3 par le syndycat aux propriétaires fonciers
-1
-Une indemnité entière doit être versée
-a
-
-lorsque la répartition ne correspond pas au moins à la valeur
-déterminante des biens-fonds compris dans la masse. Les changements
-de valeur ne résultant pas du remaniement n'entrent pas en
-considération;
 b
+
 lorsque par suite de l'exiguïté de la superficie comprise dans la masse,
-aucun bien-fonds susceptible d'être construit ne peut être attribué.
-L'indemnité correspond en général à la moyenne entre la valeur qu'avait
-le fonds pour le propriétaire précédent et la valeur qu'il a pour le syndicat
-de remaniement, compte tenu de l'article 40, 2e alinéa;
+aucun bien-fonds susceptible d'être construit ne peut être attribué. L'indemnité correspond en général à la moyenne entre la valeur qu'avait le
+fonds pour le propriétaire précédent et la valeur qu'il a pour le syndicat de
+remaniement, compte tenu de l'article 40, 2e alinéa;
 c
 pour la perte de constructions, de plantations, d'autres installations et
 jouissances et pour les autres inconvénients en résultant.
@@ -853,13 +757,10 @@ Art. 49
 Ancien état
 1 Constatation et estimation
 1
-Le directeur technique se procure les plans de situation et la liste des
-propriétaires de l'ancien état de l'arrondissement de remaniement.
+Le directeur technique se procure les plans de situation et la liste des propriétaires de l'ancien état de l'arrondissement de remaniement.
 2
 
-Si le remaniement est réalisé sur la base des valeurs, la commission de
-remaniement établit, avec la participation du directeur technique, la liste des
-valeurs des biens-fonds compris dans la masse. Est déterminante la valeur des
+Si le remaniement est réalisé sur la base des valeurs, la commission de remaniement établit, avec la participation du directeur technique, la liste des valeurs des biens-fonds compris dans la masse. Est déterminante la valeur des
 biens-fonds en tant que terrains à bâtir, à l'époque du début de la procédure
 d'estimation, selon les prescriptions en matière de construction en vigueur à
 cette époque.
@@ -872,9 +773,17 @@ Art. 50
 1
 Le plan de situation et la liste des propriétaires de l'ancien état ainsi que, le
 cas échéant, la liste des valeurs seront déposés pendant trente jours auprès
-de l'administration de chaque commune concernée à l'adresse des
-propriétaires fonciers.
+de l'administration de chaque commune concernée à l'adresse des propriétaires fonciers.
+2
 
+Le dépôt doit leur être communiqué par lettre recommandée avec mention du
+droit de former opposition (art. 55).
+Art. 51
+
+Redistribution
+1 Préparation de la nouvelle répartition
+1
+La commission de remaniement élabore un plan de répartition avec la participation du directeur technique.
 1)
 
 RS 210
@@ -885,17 +794,6 @@ RS 210
 
 2
 
-Le dépôt doit leur être communiqué par lettre recommandée avec mention du
-droit de former opposition (art. 55).
-Art. 51
-
-Redistribution
-1 Préparation de la nouvelle répartition
-1
-La commission de remaniement élabore un plan de répartition avec la
-participation du directeur technique.
-2
-
 Les propriétaires fonciers seront avertis par lettre recommandée qu'ils
 peuvent prendre connaissance du plan de répartition dans les trente jours et
 prendre position par écrit à son sujet.
@@ -903,19 +801,16 @@ Art. 52
 2 Plan de redistribution des terrains
 1
 La commission de remaniement établit, avec la participation du directeur
-technique et du notaire mandaté, le plan de redistribution des terrains. Ce
-dernier comporte:
+technique et du notaire mandaté, le plan de redistribution des terrains. Ce dernier comporte:
 a
 
 le plan de répartition avec le tracé des anciens et des nouveaux biensfonds;
 b
 le plan des servitudes avec la représentation graphique des nouvelles
-servitudes et de celles qui subsistent. Si nécessaire, les servitudes
-libérées doivent aussi être représentées;
+servitudes et de celles qui subsistent. Si nécessaire, les servitudes libérées doivent aussi être représentées;
 c
 l'état du remaniement comportant:
-1. les tableaux des états de propriété pour l'ancien et le nouvel état
-selon les surfaces ou les valeurs;
+1. les tableaux des états de propriété pour l'ancien et le nouvel état selon les surfaces ou les valeurs;
 2. les servitudes, charges foncières, gages immobiliers, annotations et
 mentions selon l'ancien et le nouvel état;
 d
@@ -930,54 +825,43 @@ Art. 53
 1
 La commission de remaniement procède aux estimations nécessaires pour
 fixer les indemnités qui résultent du remaniement (art. 46 à 48).
+Art. 54
+4 Dépôt; avis
+1
+Le plan de redistribution des terrains et la liste des indemnités, sans indication concernant les droits de gage immobiliers, seront déposés auprès de l'administration de chaque commune concernée à l'adresse des participants pendant trente jours. A titre d'information, le plan de quartier édicté conformément
+à l'article 11 sera, le cas échéant, joint aux actes déposés. Le dépôt est soumis
+à l'approbation du service compétent de la Direction de l'intérieur et de la justice. *
+2
+
+Les participants doivent être informés du dépôt et de leur droit de former opposition (art. 55) par lettre recommandée.
 
 17
 
 728.1
 
-Art. 54
-4 Dépôt; avis
-1
-Le plan de redistribution des terrains et la liste des indemnités, sans
-indication concernant les droits de gage immobiliers, seront déposés auprès de
-l'administration de chaque commune concernée à l'adresse des participants
-pendant trente jours. A titre d'information, le plan de quartier édicté
-conformément à l'article 11 sera, le cas échéant, joint aux actes déposés. Le
-dépôt est soumis à l'approbation du service compétent de la Direction des
-travaux publics, des transports et de l'énergie. *
-2
-
-Les participants doivent être informés du dépôt et de leur droit de former
-opposition (art. 55) par lettre recommandée.
 3
 
 Le dépôt doit être annoncé publiquement si tous les participants ne peuvent
-pas être recensés ou avertis de manière sûre. L'article 13, 3e alinéa est
-applicable pour les organes de publication.
+pas être recensés ou avertis de manière sûre. L'article 13, 3e alinéa est applicable pour les organes de publication.
 Art. 55
 
 Opposition; voies de droit
 1 Généralités
 1
 Les participants peuvent former opposition contre l'estimation de la valeur de
-leur ancien état de propriété, la redistribution projetée des terrains et les
-indemnités prévues, pendant le délai de dépôt (art. 50 et 54) auprès de la
-commission de remaniement. L'opposition doit être motivée.
+leur ancien état de propriété, la redistribution projetée des terrains et les indemnités prévues, pendant le délai de dépôt (art. 50 et 54) auprès de la commission de remaniement. L'opposition doit être motivée.
 2
 
 La commission de remaniement essaie de parvenir à un arrangement avec
-les opposants. Elle statue sur les oppositions non vidées, sous réserve de
-recours au préfet.
+les opposants. Elle statue sur les oppositions non vidées, sous réserve de recours au préfet.
 3
 
-La décision sur recours du préfet est susceptible de recours devant le
-Tribunal administratif. Son pouvoir d'examen s'étend à l'ensemble de la
-procédure en première instance, y compris la pertinence de l'estimation. *
+La décision sur recours du préfet est susceptible de recours devant le Tribunal administratif. Son pouvoir d'examen s'étend à l'ensemble de la procédure
+en première instance, y compris la pertinence de l'estimation. *
 Art. 56 *
 2 Effet suspensif
 1
-La redistribution projetée ne fonde aucun droit tant que des oppositions ou
-recours sont en suspens. Les articles 60, 3e alinéa et 63 sont réservés.
+La redistribution projetée ne fonde aucun droit tant que des oppositions ou recours sont en suspens. Les articles 60, 3e alinéa et 63 sont réservés.
 
 2.6.3 Frais de remaniement
 Art. 57
@@ -987,21 +871,19 @@ Les participants doivent répondre des frais de remaniement, y compris les
 frais de mensuration, ainsi que des engagements financiers du syndicat,
 conformément aux principes contenus dans le présent décret, dans les statuts
 ou fixés par convention.
+2
+
+La collectivité publique doit, pour les parcelles qui lui sont attribuées, participer aux frais de remaniement dans la mesure où ces parcelles ne servent pas
+principalement les besoins des habitants de l'arrondissement de remaniement.
+3
+
+La commisson de remaniement peut fixer les avances de frais devant être
+fournies par les participants ainsi que les échéances.
 
 728.1
 
 18
 
-2
-
-La collectivité publique doit, pour les parcelles qui lui sont attribuées,
-participer aux frais de remaniement dans la mesure où ces parcelles ne
-servent pas principalement les besoins des habitants de l'arrondissement de
-remaniement.
-3
-
-La commisson de remaniement peut fixer les avances de frais devant être
-fournies par les participants ainsi que les échéances.
 Art. 58
 Plan de répartition des frais
 1
@@ -1012,55 +894,51 @@ a
 b
 
 En général, les frais doivent être répartis lors d'un remaniement sur la
-base des surfaces, proportionnellement aux surfaces des biens-fonds
-répartis, et lors d'un remaniement sur la base des valeurs,
-proportionnellement à la valeur du nouvel état.
+base des surfaces, proportionnellement aux surfaces des biens-fonds répartis, et lors d'un remaniement sur la base des valeurs, proportionnellement à la valeur du nouvel état.
 Il convient toutefois de tenir compte des différents avantages résultant du
 remaniement.
 
 Art. 59
 Dépôt; oppositions et voies de droit
 1
-L'article 54 est applicable pour le dépôt du plan de répartition des frais et
-l'article 55 pour les oppositions et les voies de droit.
+L'article 54 est applicable pour le dépôt du plan de répartition des frais et l'article 55 pour les oppositions et les voies de droit.
 
 2.6.4 Approbation et exécution de la redistribution des terrains
 Art. 60
 Approbation
 1
 La redistribution des terrains doit être soumise à l'approbation de la Direction
-des travaux publics, des transports et de l'énergie. *
+de l'intérieur et de la justice. *
 2
 
 L'approbation est accordée si la redistribution est conforme aux dispositions
 légales, en particulier aux prescriptions en matière de construction et à l'intérêt
-public, elle est judicieuse et elle répond aux exigences requises pour
-l'inscription des modifications juridiques au registre foncier.
+public, elle est judicieuse et elle répond aux exigences requises pour l'inscription des modifications juridiques au registre foncier.
 3
 
-La Direction des travaux publics, des transports et de l'énergie peut
-approuver des parties de la redistribution s'il est possible d'y procéder sans
-préjudice pour les parties encore contestées. *
+La Direction de l'intérieur et de la justice peut approuver des parties de la redistribution s'il est possible d'y procéder sans préjudice pour les parties encore
+contestées. *
 Art. 61
 
-Acquisition de droits immobiliers sans inscription au registre
-foncier
+Acquisition de droits immobiliers sans inscription au registre foncier
 1
 Dès l'approbation, les modifications juridiques résultant de la redistribution
 des terrains s'opèrent de plein droit.
+Art. 62
+Droits de gage immobilier
+1
+Les dispositions du Code civil1), en particulier les articles 802, 803, 804 et
+811, sont applicables pour l'épuration des droits de gage immobilier.
+2
+
+1)
+
+L'article 55 s'applique par analogie en cas de litige.
+RS 210
 
 19
 
 728.1
-
-Art. 62
-Droits de gage immobilier
-1
-Les dispositions du Code civil 1), en particulier les articles 802, 803, 804 et
-811, sont applicables pour l'épuration des droits de gage immobilier.
-2
-
-L'article 55 s'applique par analogie en cas de litige.
 
 3
 
@@ -1070,14 +948,12 @@ pas mentionnées dans le plan de redistribution des terrains.
 Art. 63
 Envoi en possession anticipé
 1
-Le service compétent de la Direction des travaux publics, des transports et de
-l'énergie peut autoriser les participants à prendre possession par anticipation
-de tout ou partie des biens-fonds ou à exercer d'autres droits. *
+Le service compétent de la Direction de l'intérieur et de la justice peut autoriser les participants à prendre possession par anticipation de tout ou partie des
+biens-fonds ou à exercer d'autres droits. *
 2
 
-Sa décision est susceptible de recours à la Direction des travaux publics, des
-transports et de l'énergie. La décision sur recours de cette dernière peut être
-attaquée par voie de recours au Tribunal administratif. *
+Sa décision est susceptible de recours à la Direction de l'intérieur et de la justice. La décision sur recours de cette dernière peut être attaquée par voie de
+recours au Tribunal administratif. *
 3
 
 L'envoi en possession anticipé ne peut avoir lieu que si les moyens de preuve
@@ -1096,8 +972,7 @@ de quartier (art. 11) est approuvé pour le terrain en question.
 
 Lors de l'attribution préalable, les droits de propriété sur les biens-fonds qui
 n'ont pas été attribués doivent être épurés dans le registre foncier. A cet effet,
-l'ensemble du terrain restant provisoirement inclus dans la masse de
-remaniement peut être soumis au régime de la copropriété.
+l'ensemble du terrain restant provisoirement inclus dans la masse de remaniement peut être soumis au régime de la copropriété.
 4
 
 Les plus ou moins-values éventuelles doivent être compensées dans le cadre
@@ -1107,26 +982,18 @@ de la redistribution définitive des terrains.
 La division du périmètre de remaniement initial en fonction des étapes de
 construction, destinée à la réalisation de remaniements parcellaires distincts,
 est réservée.
-
-1)
-
-RS 210
-
-728.1
-
-20
-
 Art. 65
 Modification au registre foncier; mensuration
 1
-Le notaire mandaté requiert l'inscription des modifications juridiques au
-registre foncier.
+Le notaire mandaté requiert l'inscription des modifications juridiques au registre foncier.
 2
 
-La redistribution des terrains approuvée avec l'indication provisoire des
-superficies sert de justificatif pour les réquisitions d'inscriptions des
-modifications juridiques au registre foncier.
+La redistribution des terrains approuvée avec l'indication provisoire des superficies sert de justificatif pour les réquisitions d'inscriptions des modifications juridiques au registre foncier.
+
+728.1
 3
+
+20
 
 L'arrondissement remanié doit faire l'objet d'une nouvelle mensuration.
 
@@ -1150,17 +1017,15 @@ Art. 67
 Introduction de la procédure
 1 Requête
 1
-Chaque propriétaire foncier intéressé peut requérir auprès de l'autorité
-communale compétente la réalisation d'une rectification de limites. Un plan
-avec la nouvelle limite proposée sera joint à la requête.
+Chaque propriétaire foncier intéressé peut requérir auprès de l'autorité communale compétente la réalisation d'une rectification de limites. Un plan avec la
+nouvelle limite proposée sera joint à la requête.
 2
 
 L'autorité communale compétente transmet la requête accompagnée d'un
 rapport et d'une proposition au préfet.
 3
 
-Le conseil communal peut aussi proposer d'office la réalisation d'une
-rectification de limites.
+Le conseil communal peut aussi proposer d'office la réalisation d'une rectification de limites.
 Art. 68
 2 Décision d'introduction *
 1
@@ -1171,12 +1036,7 @@ frais. Il doit préalablement entendre les propriétaires fonciers concernés.
 2
 
 La décision du préfet peut être portée par voie de recours devant la Direction
-des travaux publics, des transports et de l’énergie. *
-
-21
-
-728.1
-
+de l'intérieur et de la justice. *
 3
 
 L'article 15 s'applique pour la communication de la décision d'introduction et
@@ -1188,6 +1048,11 @@ Réalisation de la rectification de limites
 1
 La rectification de limites est en général réalisée par échange de parties de
 biens-fonds de même valeur.
+
+21
+
+728.1
+
 2
 
 L'échange se fera sur la base des superficies ou des valeurs; il faut tenir
@@ -1206,15 +1071,12 @@ Art. 70
 1
 Lorsqu'un des biens-fonds concernés subit une moins-value ou qu'il bénéficie
 des plus-values résultant de la rectification des limites dans une mesure par
-trop limitée, ces inégalités doivent être compensées en espèces entre les
-propriétaires fonciers participants.
+trop limitée, ces inégalités doivent être compensées en espèces entre les propriétaires fonciers participants.
 2
 
 Une indemnité entière doit être versée pour les biens-fonds ou les parties de
 biens-fonds attribués à titre de supplément à un autre propriétaire foncier (art.
-69, 3e al.). Elle correspond en général à la moyenne de la valeur que
-représentent les superficies respectivement pour l'ancien et pour le nouveau
-propriétaire.
+69, 3e al.). Elle correspond en général à la moyenne de la valeur que représentent les superficies respectivement pour l'ancien et pour le nouveau propriétaire.
 Art. 71
 3 Frais
 1
@@ -1225,15 +1087,9 @@ Art. 72
 4 Procédure
 4.1 Fixation des nouvelles limites
 1
-Sitôt la décision d'introduction devenue exécutoire, le préfet, avec la
-participation du géomètre d'arrondissement compétent et du bureau du registre
-foncier, établit le plan de rectification des limites, fixe les indemnités et la
-répartition des frais. *
-
-728.1
-
-22
-
+Sitôt la décision d'introduction devenue exécutoire, le préfet, avec la participation du géomètre d'arrondissement compétent et du bureau du registre foncier,
+établit le plan de rectification des limites, fixe les indemnités et la répartition
+des frais. *
 2
 
 Le plan de rectification des limites doit répondre aux exigences requises pour
@@ -1244,11 +1100,15 @@ Art. 73
 Le plan de rectification des limites, le plan de répartition des frais et, le cas
 échéant, la liste des indemnités seront déposés pendant trente jours auprès de
 l'administration de chaque commune concernée à l'adresse des participants.
+
+728.1
+
+22
+
 2
 
-Ces derniers seront informés par lettre recommandée du dépôt, avec
-l'indication qu'ils peuvent former opposition motivée auprès de l'autorité
-communale compétente pendant le délai de dépôt.
+Ces derniers seront informés par lettre recommandée du dépôt, avec l'indication qu'ils peuvent former opposition motivée auprès de l'autorité communale
+compétente pendant le délai de dépôt.
 3
 
 Le préfet examine les oppositions; il essaie de parvenir à un arrangement
@@ -1257,7 +1117,7 @@ répartition des frais et, le cas échéant, la liste des indemnités. *
 4
 
 La décision du préfet peut être portée par voie de recours devant la Direction
-des travaux publics, des transports et de l’énergie. *
+de l'intérieur et de la justice. *
 Art. 74
 Exécution
 1
@@ -1266,29 +1126,33 @@ s'opèrent de plein droit. La préfecture doit en requérir l'inscription au reg
 foncier.
 2
 
-Le plan de rectification des limites tient lieu de pièce justificative pour les
-réquisitions d'inscription des modifications juridiques au registre foncier.
+Le plan de rectification des limites tient lieu de pièce justificative pour les réquisitions d'inscription des modifications juridiques au registre foncier.
 
 4 Libération et transfert de servitudes
 Art. 75
 Principe
 1
-Par analogie avec la loi sur l'expropriation 1), les servitudes suivantes peuvent
+Par analogie avec la loi sur l'expropriation1), les servitudes suivantes peuvent
 être libérées ou transférées:
 a
 b
 
-les servitudes qui se trouvent en contradiction avec des prescriptions
-impératives en matière de construction;
-les servitudes qui font obstacle à une utilisation rationnelle du sol
-commandée par l'intérêt public, sans qu'un intérêt suffisant du propriétaire
-du fonds dominant le justifie.
+les servitudes qui se trouvent en contradiction avec des prescriptions impératives en matière de construction;
+les servitudes qui font obstacle à une utilisation rationnelle du sol commandée par l'intérêt public, sans qu'un intérêt suffisant du propriétaire du
+fonds dominant le justifie.
 
 Art. 76
 Procédure
 1
 La procédure est introduite par le conseil communal soit sur proposition d'un
 propriétaire foncier, soit d'office.
+2
+
+Le conseil communal rend la décision de libération ou de transfert qui s'impose en vertu de l'article 75 après avoir entendu les participants. *
+3
+
+La décision est susceptible de recours devant le préfet. La décision sur recours rendue par ce dernier peut être attaquée devant le Tribunal administratif. *
+
 1)
 
 RSB 711.0
@@ -1297,47 +1161,33 @@ RSB 711.0
 
 728.1
 
-2
-
-Le conseil communal rend la décision de libération ou de transfert qui
-s'impose en vertu de l'article 75 après avoir entendu les participants. *
-3
-
-La décision est susceptible de recours devant le préfet. La décision sur
-recours rendue par ce dernier peut être attaquée devant le Tribunal
-administratif. *
 Art. 77
 Indemnisation et compensation d'avantages
 1
 Le propriétaire du fonds dominant doit être indemnisé par la commune selon
 les principes de la législation en matière d'expropriation. Le propriétaire du
-fonds servant doit verser une contribution correspondant à l'avantage qu'il
-retire.
+fonds servant doit verser une contribution correspondant à l'avantage qu'il retire.
 2
 
 Si les personnes précitées ne parviennent pas à s'entendre sur l'indemnité ou
-sur la compensation des avantages, le juge compétent en matière
-d'expropriation tranche si l'un des participants intente une action.
+sur la compensation des avantages, le juge compétent en matière d'expropriation tranche si l'un des participants intente une action.
 Art. 78
 Exécution
 1
-La libération ou le transfert de la servitude s'opère de plein droit dès le
-versement de l'indemnité.
+La libération ou le transfert de la servitude s'opère de plein droit dès le verse ment de l'indemnité.
 2
 
-Le conseil communal requiert l'inscription des modifications juridiques au
-registre foncier. La décision accompagnée de l'attestation d'entrée en force et
+Le conseil communal requiert l'inscription des modifications juridiques au registre foncier. La décision accompagnée de l'attestation d'entrée en force et
 des pièces prouvant le payement seront jointes à la réquisition.
 
 5 Dispositions finales et transitoires
 Art. 79
 Entrée en vigueur; abrogation de textes législatifs
 1
-Le Conseil-exécutif fixe la date d'entrée en vigueur1) du présent décret.
+Le Conseil-exécutif fixe la date d'entrée en vigueur 1) du présent décret.
 2
 
-L'entrée en vigueur entraîne l'abrogation du décret du 13 mai 1965 sur les
-remaniements de fonds bâtis et non bâtis et les ajustements de limites.
+L'entrée en vigueur entraîne l'abrogation du décret du 13 mai 1965 sur les remaniements de fonds bâtis et non bâtis et les ajustements de limites.
 Art. 80
 Exécution; dispositions transitoires
 1
@@ -1347,27 +1197,23 @@ du présent décret.
 
 Le service compétent de la Direction des travaux publics, des transports et de
 l'énergie édicte les directives techniques requises. *
+3
+
+Il définit, sous réserve de recours au Conseil-exécutif, celles des procédures
+de remaniement parcellaire actuellement en cours qui seront soumises à l'ancien droit, et celles soumises au droit nouveau.
+Art. 81
+Approbation par le Conseil fédéral
+1
+L'approbation du présent décret par le Conseil fédéral est réservée.
 
 1)
 
 1. 1. 1986
 
 728.1
-
-24
-
-3
-
-Il définit, sous réserve de recours au Conseil-exécutif, celles des procédures
-de remaniement parcellaire actuellement en cours qui seront soumises à
-l'ancien droit, et celles soumises au droit nouveau.
-Art. 81
-Approbation par le Conseil fédéral
-1
-L'approbation du présent décret par le Conseil fédéral est réservée.
-
 Berne, le 12 février 1985
 
+24
 Au nom du Grand Conseil,
 le président: Mast
 le vice-chancelier: Nuspliger
@@ -1423,8 +1269,7 @@ Décision
 10.04.2008
 10.04.2008
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1986
 01.10.1992
 15.12.1992
@@ -1620,10 +1465,34 @@ Décision
 29.10.2008
 26.01.2010
 16.06.2011
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 26
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
@@ -1643,6 +1512,31 @@ vigueur
 01.01.2009
 01.01.2011
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -1669,6 +1563,31 @@ Art. 63 al. 2
 Art. 76 al. 3
 Art. 13 al. 3
 Art. 35
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4, b
+Art. 13 al. 4
+Art. 14 al. 1, c
+Art. 15 al. 1
+Art. 16 al. 2
+Art. 16 al. 4
+Art. 18 al. 3
+Art. 18 al. 5
+Art. 21 al. 4
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 28
+Art. 28 al. 1
+Art. 30 al. 1
+Art. 31 al. 1
+Art. 32 al. 1
+Art. 36 al. 2
+Art. 38 al. 1
+Art. 38 al. 3
+Art. 39 al. 1
+Art. 39 al. 2
 
 modifié
 modifié
@@ -1680,6 +1599,31 @@ modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -1709,10 +1653,90 @@ modifié
 08-123
 10-84
 11-118
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
 
 27
+Décision
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 728.1
+Entrée en vigueur
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 45 al. 2
+Art. 54 al. 1
+Art. 60 al. 1
+Art. 60 al. 3
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 68 al. 2
+Art. 73 al. 4
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+20-089
+
+728.1
+
+28
 
 Tableau des modifications par disposition
 Elément
@@ -1723,135 +1747,139 @@ Texte législatif
 Préambule
 Art. 2 al. 1
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 3 al. 1
 Art. 3 al. 1
 Art. 5 al. 1
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 10 al. 4, b
 Art. 10 al. 4, b
 Art. 11a
 Art. 12
 Art. 13 al. 3
 Art. 13 al. 3
 Art. 13 al. 4
+Art. 13 al. 4
+Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 14 al. 1, c
 Art. 15 al. 1
+Art. 15 al. 1
 Art. 15 al. 2
 Art. 16 al. 2
+Art. 16 al. 2
 Art. 16 al. 4
+Art. 16 al. 4
+Art. 18 al. 3
+Art. 18 al. 5
 Art. 18 al. 5
 Art. 21 al. 4
+Art. 21 al. 4
+Art. 22 al. 1
 Art. 22 al. 1
 Art. 23
+Art. 23 al. 1
+Art. 28
 Art. 28
 Art. 28 al. 1
-Art. 30 al. 1
-Art. 30 al. 2
-Art. 31
-Art. 31 al. 1
-Art. 32 al. 1
-Art. 35
-Art. 36 al. 2
-Art. 38 al. 1
-Art. 38 al. 3
-Art. 38 al. 4
-Art. 39 al. 2
-Art. 39 al. 3
-Art. 45 al. 2
-Art. 45 al. 2
-Art. 54 al. 1
-Art. 55 al. 3
-Art. 56
+Art. 28 al. 1
 
 12.02.1985
 04.06.2008
 24.03.1993
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 04.06.2008
+02.09.2020
+02.09.2020
 10.04.2008
+02.09.2020
 23.03.1994
 18.03.1992
 04.06.2008
 26.01.2010
 10.04.2008
+02.09.2020
 24.03.1993
 23.06.1993
+02.09.2020
 10.04.2008
+02.09.2020
 28.03.2006
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 10.04.2008
+02.09.2020
 24.03.1993
-10.04.2008
-29.10.2008
-17.09.1992
-10.04.2008
-10.04.2008
-16.06.2011
-10.04.2008
-10.04.2008
-17.09.1992
-10.04.2008
-10.04.2008
-29.10.1997
-24.03.1993
-10.04.2008
-10.04.2008
-17.09.1992
-17.09.1992
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1986
 01.01.2009
 01.01.1993
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.1995
 01.10.1992
 01.01.2009
 01.01.2011
 01.01.2009
+01.11.2020
 01.01.1993
 01.01.1994
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2010
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.2009
+01.11.2020
 01.01.1993
-01.01.2009
-01.01.2009
-15.12.1992
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2009
-15.12.1992
-01.01.2009
-01.01.2009
-01.01.1998
-01.01.1993
-01.01.2009
-01.01.2009
-15.12.1992
-15.12.1992
+01.11.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -1884,6 +1912,215 @@ modifié
 modifié
 modifié
 modifié
+titre modifié
+modifié
+modifié
+
+1985 d 72 | f 78
+08-132
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+20-089
+08-132
+20-089
+20-089
+08-46
+20-089
+94-78
+1992 d 67 | f 69
+08-132
+10-84
+08-46
+20-089
+1993 d 247 | f 260
+1993 d 440 | f 461
+20-089
+08-46
+20-089
+08-135 | 09-90
+08-46
+20-089
+08-46
+20-089
+20-089
+08-46
+20-089
+08-46
+20-089
+08-46
+20-089
+08-46
+20-089
+08-46
+20-089
+1993 d 247 | f 260
+20-089
+
+29
+
+728.1
+
+Elément
+
+Décision
+
+Art. 30 al. 1
+Art. 30 al. 1
+Art. 30 al. 2
+Art. 31
+Art. 31 al. 1
+Art. 31 al. 1
+Art. 32 al. 1
+Art. 32 al. 1
+Art. 35
+Art. 36 al. 2
+Art. 36 al. 2
+Art. 38 al. 1
+Art. 38 al. 1
+Art. 38 al. 3
+Art. 38 al. 3
+Art. 38 al. 4
+Art. 39 al. 1
+Art. 39 al. 2
+Art. 39 al. 2
+Art. 39 al. 3
+Art. 45 al. 2
+Art. 45 al. 2
+Art. 45 al. 2
+Art. 54 al. 1
+Art. 54 al. 1
+Art. 55 al. 3
+Art. 56
+Art. 60 al. 1
+Art. 60 al. 1
+Art. 60 al. 1
+Art. 60 al. 3
+Art. 60 al. 3
+Art. 60 al. 3
+Art. 63 al. 1
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 63 al. 2
+Art. 63 al. 2
+Art. 68
+Art. 68 al. 2
+Art. 68 al. 2
+Art. 68 al. 2
+Art. 68 al. 3
+Art. 72 al. 1
+
+10.04.2008
+02.09.2020
+29.10.2008
+17.09.1992
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+16.06.2011
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+17.09.1992
+02.09.2020
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+29.10.1997
+24.03.1993
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+17.09.1992
+17.09.1992
+24.03.1993
+10.04.2008
+02.09.2020
+24.03.1993
+10.04.2008
+02.09.2020
+10.04.2008
+02.09.2020
+10.04.2008
+29.10.2008
+02.09.2020
+10.04.2008
+24.03.1993
+10.04.2008
+02.09.2020
+10.04.2008
+28.03.2006
+
+Entrée en vigueur
+01.01.2009
+01.11.2020
+01.01.2009
+15.12.1992
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2012
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+15.12.1992
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.1998
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+15.12.1992
+15.12.1992
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2009
+01.01.2009
+01.11.2020
+01.01.2009
+01.01.1993
+01.01.2009
+01.11.2020
+01.01.2009
+01.01.2010
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -1892,70 +2129,83 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
-1985 d 72 | f 78
-08-132
-1993 d 247 | f 260
 08-46
-08-46
-08-132
-08-46
-94-78
-1992 d 67 | f 69
-08-132
-10-84
-08-46
-1993 d 247 | f 260
-1993 d 440 | f 461
-08-46
-08-135 | 09-90
-08-46
-08-46
-08-46
-08-46
-08-46
-08-46
-08-46
-1993 d 247 | f 260
-08-46
+20-089
 08-123
 1992 d 322 | 346
 08-46
+20-089
 08-46
+20-089
 11-118
 08-46
+20-089
 08-46
+20-089
 1992 d 322 | 346
+20-089
 08-46
+20-089
 08-46
+20-089
 97-100
 1993 d 247 | f 260
 08-46
+20-089
 08-46
+20-089
 1992 d 322 | 346
 1992 d 322 | 346
+1993 d 247 | f 260
+08-46
+20-089
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+20-089
+08-46
+08-123
+20-089
+08-46
+1993 d 247 | f 260
+08-46
+20-089
+08-46
+08-135 | 09-90
 
 728.1
 
-28
+30
 
 Elément
 
 Décision
 
-Art. 60 al. 1
-Art. 60 al. 1
-Art. 60 al. 3
-Art. 60 al. 3
-Art. 63 al. 1
-Art. 63 al. 2
-Art. 63 al. 2
-Art. 68
-Art. 68 al. 2
-Art. 68 al. 2
-Art. 68 al. 3
-Art. 72 al. 1
 Art. 73 al. 3
+Art. 73 al. 4
 Art. 73 al. 4
 Art. 73 al. 4
 Art. 76 al. 2
@@ -1963,43 +2213,20 @@ Art. 76 al. 3
 Art. 76 al. 3
 Art. 80 al. 2
 
-24.03.1993
-10.04.2008
-24.03.1993
-10.04.2008
-10.04.2008
-10.04.2008
-29.10.2008
-10.04.2008
-24.03.1993
-10.04.2008
-10.04.2008
-28.03.2006
 17.09.1992
 24.03.1993
 10.04.2008
+02.09.2020
 17.09.1992
 17.09.1992
 29.10.2008
 29.10.1997
 
-Entrée en
-vigueur
-01.01.1993
-01.01.2009
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.1993
-01.01.2009
-01.01.2009
-01.01.2010
+Entrée en vigueur
 15.12.1992
 01.01.1993
 01.01.2009
+01.11.2020
 15.12.1992
 15.12.1992
 01.01.2009
@@ -2016,34 +2243,12 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 
-1993 d 247 | f 260
-08-46
-1993 d 247 | f 260
-08-46
-08-46
-08-46
-08-123
-08-46
-1993 d 247 | f 260
-08-46
-08-46
-08-135 | 09-90
 1992 d 322 | 346
 1993 d 247 | f 260
 08-46
+20-089
 1992 d 322 | 346
 1992 d 322 | 346
 08-123
