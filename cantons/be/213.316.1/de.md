@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/133393/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191760/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Kindes- und Erwachsenenschutz (KESV)
-vom 24.10.2012 (Stand 01.04.2017)
+vom 24.10.2012 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 3 Absatz 4, 4 Absatz 2, 12 Absatz 3, 21 Absatz 3, 23 Absatz 3, 42 Absatz 3, 63 Absatz 4 und 75 des Gesetzes vom 1. Februar 2012
@@ -108,14 +108,12 @@ Franken.
 Art. 4
 Zuständige Behörde
 1
-Die Justiz-, Gemeinde- und Kirchendirektion (JGK) übt nach den Grundsätzen
-der Verordnung vom 9. September 2009 über die Organisation und Steuerung
-der dezentralen Verwaltung der JGK (OSDV) 1) die Aufsicht über die
-administrative und organisatorische Führung der KESB aus.
+Die Direktion für Inneres und Justiz (DIJ) übt nach den Grundsätzen der Verordnung vom 9. September 2009 über die Organisation und Steuerung der dezentralen Verwaltung der Direktion für Inneres und Justiz (OSDV)1) die Aufsicht
+über die administrative und organisatorische Führung der KESB aus. *
 2
 
-Innerhalb der JGK ist das Kantonale Jugendamt (KJA) zuständig für die Instruktion von Aufsichtsverfahren und die Vorbereitung aufsichtsrechtlicher
-Massnahmen.
+Innerhalb der DIJ ist das Kantonale Jugendamt (KJA) zuständig für die Instruktion von Aufsichtsverfahren und die Vorbereitung aufsichtsrechtlicher
+Massnahmen. *
 
 1)
 
@@ -197,7 +195,7 @@ KESB in ihrer Aufgabenerfüllung.
 3
 
 Die Einzelheiten der gemeinsamen Aufgabenerfüllung legen die Präsidentin
-oder der Präsident der KESB und die Regierungsstatthalterin oder der Regierungsstatthalter durch Vereinbarung fest. Die beiden Ausschüsse der Geschäftsleitungen sowie die zuständigen Stellen der JGK sind über die Vereinbarung in Kenntnis zu setzen.
+oder der Präsident der KESB und die Regierungsstatthalterin oder der Regierungsstatthalter durch Vereinbarung fest. Die beiden Ausschüsse der Geschäftsleitungen sowie die zuständigen Stellen der DIJ sind über die Vereinbarung in Kenntnis zu setzen. *
 
 5 Mitteilungspflichten *
 Art. 8 *
@@ -206,7 +204,7 @@ Die KESB orientiert die zuständige Wohnsitzgemeinde, wenn sie eine minderjähri
 2
 
 Sie meldet dem Kantonalen Jugendamt jedes Kind, das von seinen Eltern zur
-Adoption freigegeben wird.
+Adoption freigegeben wird. *
 
 5a Meldung von suchtbedingten Störungen *
 Art. 8a *
@@ -356,7 +354,7 @@ Art. 15
 Verordnung vom 1. März 2006 über das Einbürgerungsverfahren (Einbürgerungsverordnung, EbüV)2)
 Verordnung vom 18. Juni 1986 über Niederlassung und Aufenthalt der
 Schweizer (VNA)3)
-Verordnung vom 10. Dezember 1980 über das Stimmregister4)
+Verordnung vom 10. Dezember 1980 über das Stimmregister 4)
 Verordnung vom 29. November 2000 über die Organisation und die Aufgaben der Gesundheits- und Fürsorgedirektion (Organisationsverordnung
 GEF, OrV GEF)5)
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion (Organisationsverordnung JGK; OrV JGK)6)
@@ -456,6 +454,10 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2013
@@ -469,6 +471,10 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -482,6 +488,10 @@ Art. 10 Abs. 3
 Art. 10 Abs. 4
 Art. 12 Abs. 1
 Art. 12 Abs. 2
+Art. 4 Abs. 1
+Art. 4 Abs. 2
+Art. 7 Abs. 3
+Art. 8 Abs. 2
 
 Änderung
 Erstfassung
@@ -495,6 +505,10 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-97
@@ -508,6 +522,10 @@ BAG-Fundstelle
 17-011
 17-011
 17-011
+20-088
+20-088
+20-088
+20-088
 
 213.316.1
 
@@ -516,9 +534,13 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 4 Abs. 1
+Art. 4 Abs. 2
 Art. 7 Abs. 2
+Art. 7 Abs. 3
 Titel 5
 Art. 8
+Art. 8 Abs. 2
 Titel 5a
 Art. 8a
 Art. 9 Abs. 1
@@ -529,9 +551,13 @@ Art. 12 Abs. 2
 
 Beschluss
 24.10.2012
+02.09.2020
+02.09.2020
 15.02.2017
+02.09.2020
 18.12.2013
 18.12.2013
+02.09.2020
 29.05.2013
 29.05.2013
 15.02.2017
@@ -542,9 +568,13 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.11.2020
+01.11.2020
 01.04.2017
+01.11.2020
 01.03.2014
 01.03.2014
+01.11.2020
 01.08.2013
 01.08.2013
 01.04.2017
@@ -555,7 +585,11 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -568,9 +602,13 @@ eingefügt
 
 BAG-Fundstelle
 12-97
+20-088
+20-088
 17-011
+20-088
 14-17
 14-17
+20-088
 13-52
 13-52
 17-011
