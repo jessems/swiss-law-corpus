@@ -4,381 +4,74 @@ sr: "933.011.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/510"
 title: "Ordinanza dell'UFCL del 10 settembre 2014 sulla designazione di atti normativi d'esecuzione e atti normativi delegati europei relativi a prodotti da costruzione"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-510-20191201-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/510/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2014-510-20201101-it-xml-5.xml"
+format: "akn"
 ---
 
-Ordinanza dell’UFCL
-sulla designazione di atti normativi d’esecuzione e
-atti normativi delegati europei relativi a prodotti
-da costruzione
-
 933.011.3
 
-del 10 settembre 2014 (Stato 1° dicembre 2019)
+Ordinanza dell’UFCL<br>sulla designazione di atti normativi d’esecuzione e atti normativi delegati europei relativi a prodotti da costruzione
 
-L’Ufficio federale delle costruzioni e della logistica (UFCL),
-previa consultazione della Segreteria di Stato dell’economia e della
-Commissione federale dei prodotti da costruzione,
-visti gli articoli 2 capoverso 1, 3, 4 capoverso 2, 9 capoverso 4 e 20 capoversi 2 e 3
-dell’ordinanza del 27 agosto 20141 sui prodotti da costruzione (OProdC),2
+del 10 settembre 2014 (Stato 1° novembre 2020)
+
+L’Ufficio federale delle costruzioni e della logistica (UFCL),<br>previa consultazione della Segreteria di Stato dell’economia e della Commissione federale dei prodotti da costruzione,
+
+visti gli articoli 2 capoverso 1, 3, 4 capoverso 2, 9 capoverso 4 e 20 capoversi 2 e 3 dell’ordinanza del 27 agosto 2014[^1] sui prodotti da costruzione (OProdC),[^2]
+
 ordina:
 
-Art. 13
-Quali prescrizioni tecniche per l’esecuzione della legge del 21 marzo 20144 sui
-prodotti da costruzione (LProdC) e dell’OProdC si applicano gli atti normativi
-dell’Unione europea di cui agli allegati 1 e 2.
-Art. 2
+###### Art. 1[^3]
+
+Quali prescrizioni tecniche per l’esecuzione della legge del 21 marzo 2014[^4] sui prodotti da costruzione (LProdC) e dell’OProdC si applicano gli atti normativi dell’Unione europea di cui agli allegati 1 e 2.
+
+###### Art. 2
+
 La presente ordinanza entra in vigore il 1° ottobre 2014.
 
-RU 2014 3021
-1
-RS 933.01
-2
-Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal
-15 dic. 2014 (RU 2014 4233).
-3
-Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal
-15 dic. 2014 (RU 2014 4233).
-4
-RS 933.0
+Allegato 1
 
-1
-
-933.011.3
-
-Edilizia
-
-Allegato 15
 (art. 1)
 
-Atti normativi d’esecuzione dell’Unione europea secondo
-l’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011 con
-riferimento alla direttiva 89/106/CEE abrogata
-Gli atti normativi d’esecuzione applicabili nell’Unione europea in virtù dell’articolo 65 capoverso 2 del regolamento (UE) n. 305/20116 sono elencati nell’allegato 1, capitolo 16, sezione I dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di
-valutazione della conformità in quanto atti normativi dell’Unione europea. Fintanto
-che sono validi anche nell’Unione europea, questi atti normativi d’esecuzione sono
-disposizioni d’esecuzione ai sensi dell’articolo 35 capoverso 3 LProdC8.
+# Atti normativi d’esecuzione dell’Unione europea secondo l’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011 con riferimento alla direttiva 89/106/CEE abrogata
 
-5
-6
+Gli atti normativi d’esecuzione applicabili nell’Unione europea in virtù dell’articolo 65 capoverso 2 del regolamento (UE) n. 305/2011[^5] sono elencati nell’allegato 1, capitolo 16, sezione I dell’Accordo del 21 giugno 1999[^6] tra la Confederazione Svizzera e la Comunità europea sul reciproco riconoscimento in materia di valutazione della conformità in quanto atti normativi dell’Unione europea. Fintanto che sono validi anche nell’Unione europea, questi atti normativi d’esecuzione sono disposizioni d’esecuzione ai sensi dell’articolo 35 capoverso 3 LProdC[^7].
 
-7
-8
+Allegato 2
 
-2
-
-Introdotto dal n. II cpv. 2 dell’O dell’UFCL del 24 nov. 2014, in vigore dal 15 dic. 2014
-(RU 2014 4233).
-Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo
-2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da
-costruzione e che abroga la direttiva 89/106/CEE del Consiglio, GU L 88 del 4.4.2011,
-pag. 5.
-RS 0.946.526.81
-RS 933.0
-
-Designazione di atti normativi d’esecuzione e atti normativi delegati europei
-relativi a prodotti da costruzione. O dell’UFCL
-
-933.011.3
-
-Allegato 29
 (art. 1)
 
-Atti normativi d’esecuzione e atti normativi delegati
-dell’Unione europea secondo il regolamento (UE) n. 305/2011
-Gli atti normativi qui appresso sono disposizioni d’esecuzione ai sensi dell’articolo 35 capoverso 3 LProdC10.
-Categoria
+# Atti normativi d’esecuzione e atti normativi delegati dell’Unione europea secondo il regolamento (UE) n. 305/2011
 
-Atto normativo dell’Unione europea
+Gli atti normativi qui appresso sono disposizioni d’esecuzione ai sensi dell’articolo 35 capoverso 3 LProdC[^8].
 
-Definizione delle classi
-di prestazione in relazione
-alle caratteristiche essenziali
-di un prodotto da costruzione
-(art. 3 lett. a OProdC)
+| Categoria | Atto normativo dell’Unione europea |
+|---|---|
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2019/1764 della Commissione, del 14 marzo 2019, che integra il regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio per quanto riguarda i sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei kit per parapetti e dei kit per ringhiere destinati a essere utilizzati nelle opere di costruzione al solo scopo di evitare cadute e non soggetti a carichi verticali della struttura, versione della GU L 270 del 24.10.2019, pag. 81. |
+| Definizione delle classi di prestazione in relazione alle caratteristiche essenziali di un prodotto da costruzione (art. 3 lett. a OProdC) | Regolamento delegato (UE) 2019/1342 della Commissione, del 14 marzo 2019, che integra il regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio stabilendo classi di prestazione in relazione alla permeabilità all’aria per i lucernari di materie plastiche e di vetro e le botole sul tetto, versione della GU L 211 del 12.8.2019, pag. 1. |
+| Definizione delle classi di prestazione in relazione alle caratteristiche essenziali di un prodotto da costruzione (art. 3 lett. a OProdC) | Regolamento delegato (UE) 2019/1188 della Commissione, del 14 marzo 2019, che integra il regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio mediante la definizione di classi di prestazione in relazione alla resistenza al vento per le tende esterne e i tendoni, versione della GU L 187 del 12.7.2019, pag. 11. |
+| Definizione delle classi di prestazione in relazione alle caratteristiche essenziali di un prodotto da costruzione (art. 3 lett. a OProdC) | Regolamento delegato (UE) 2017/1475 della Commissione, del 26 gennaio 2017, relativo alla classificazione della prestazione di resistenza al gelo per le tegole di laterizio ai sensi della norma EN 1304 in applicazione del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 211 del 17.8.2017, pag. 1. |
+| Definizione delle classi di prestazione in relazione alle caratteristiche essenziali di un prodotto da costruzione (art. 3 lett. a OProdC) | Regolamento delegato (UE) 2017/959 della Commissione, del 24 febbraio 2017, sulla classificazione dell’assestamento orizzontale e dell’assorbimento d’acqua a breve termine dei prodotti di cellulosa sfusa (LFCI) per isolamento termico realizzato in sito ai sensi della norma EN 15101‑1 in conformità del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 145 dell’8.6.2017, pag. 1. |
+| Definizione delle classi di prestazione in relazione alle caratteristiche essenziali di un prodotto da costruzione (art. 3 lett. a OProdC) | Regolamento delegato (UE) 2016/364 della Commissione, del 1° luglio 2015, relativo alla classificazione della prestazione dei prodotti da costruzione in relazione alla reazione al fuoco a norma del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 68 del 15.3.2016, pag. 4. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) 2017/2293 della Commissione, del 3 agosto 2017, relativo alle condizioni di classificazione, senza prove, dei prodotti in legno lamellare a strati incrociati contemplati dalla norma armonizzata EN 16351 e dei prodotti in LVL contemplati dalla norma armonizzata EN 14374 riguardo alla loro reazione al fuoco, versione della GU L 329 del 13.12.2017, pag. 1. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) 2017/1228 della Commissione, del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, degli intonaci esterni ed interni a base di leganti organici contemplati dalla norma armonizzata EN 15824 e delle malte per intonaci contemplate dalla norma armonizzata EN 998-1 per quanto riguarda la loro reazione al fuoco, versione della GU L 177 dell’8.7.2017, pag. 4. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) 2017/1227 della Commissione, del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, dei prodotti di legno lamellare incollato contemplati dalla norma armonizzata EN 14080 e dei prodotti di legno massiccio strutturale giuntato a dita contemplati dalla norma armonizzata EN 15497 per quanto riguarda la loro reazione al fuoco, e che modifica la decisione 2005/610/CE, versione della GU L 177 dell’8.7.2017, pag. 1. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) n. 1293/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la classificazione, senza prove, dei profili e dei bordi di metallo per intonaco interno oggetto della norma armonizzata EN 13658-1, dei profili e dei bordi di metallo per intonaco esterno oggetto della norma EN 13658-2 e dei profili metallici oggetto della norma EN 14353, per quanto riguarda la loro reazione all’azione dell’incendio, versione della GU L 349 del 5.12.2014, pag. 29. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) n. 1292/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la classificazione senza ulteriori prove di alcune pavimentazioni in legno non verniciate conformi alla norma EN 14342 per quanto riguarda la loro reazione al fuoco, versione della GU L 349 del 5.12.2014, pag. 27. |
+| Classificazione di prodotti da costruzione senza prove in determinati livelli o classi di prestazione (art. 3 lett. b OProdC) | Regolamento delegato (UE) n. 1291/2014 della Commissione, del 16 luglio 2014, relativo alle condizioni di classificazione, senza prove, dei pannelli a base di legno oggetto della norma EN 13986 e dei rivestimenti e pannelli in legno massiccio oggetto della norma EN 14915 per quanto riguarda la loro capacità di protezione dal fuoco se impiegati come rivestimento per pareti e soffitti, versione della GU L 349 del 5.12.2014, pag. 25. |
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2018/779 della Commissione, del 19 febbraio 2018 relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei pannelli a sandwich con facce metalliche per impiego strutturale in conformità al regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 131 del 29.5.2018, pag. 23. |
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2018/771 della Commissione, del 25 gennaio 2018, relativa al sistema applicabile per la valutazione e la verifica della costanza della prestazione dei dispositivi di ancoraggio utilizzati per lavori di costruzione e destinati a prevenire o impedire le cadute delle persone dall’alto a norma del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 129 del 25.5.2018, pag. 82. |
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2015/1959 della Commissione, del 1° luglio 2015, relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei prodotti per il trattamento delle acque reflue a norma del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 284 del 30.10.2015, pag. 184. |
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2015/1958 della Commissione, del 1° luglio 2015, relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei prodotti geosintetici e dei prodotti correlati a norma del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 284 del 30.10.2015, pag. 181. |
+| Definizione dei sistemi di valutazione e verifica della costanza della prestazione applicabili a prodotti da costruzione, a famiglie di prodotti da costruzione o a una determinata caratteristica essenziale (art. 4 cpv. 2 OProdC) | Decisione delegata (UE) 2015/1936 della Commissione, dell’8 luglio 2015, relativa ai sistemi applicabili per la valutazione e la verifica della costanza della prestazione dei condotti e dei tubi di ventilazione dell’aria a norma del regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, versione della GU L 282 del 28.10.2015, pag. 34. |
+| Condizioni per la messa a disposizione della dichiarazione di prestazione per i prodotti da costruzione su un sito web (art. 9 cpv. 4 lett. a OProdC) | Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni per rendere disponibile su un sito web una dichiarazione di prestazione per i prodotti da costruzione, versione della GU L 52 del 21.2.2014, pag. 1. |
+| Definizione del formato delle valutazioni tecniche europee (art. 20 cpv. 2 OProdC) | Regolamento di esecuzione (UE) n. 1062/2013 della Commissione, del 30 ottobre 2013, relativo al formato della valutazione tecnica europea per i prodotti da costruzione, versione della GU L 289 del 31.10.2013, pag. 42. |
 
-Regolamento delegato (UE) 2019/1342 della Commissione
-del 14 marzo 2019 che integra il regolamento (UE)
-n. 305/2011 del Parlamento europeo e del Consiglio stabilendo classi di prestazione in relazione alla permeabilità
-all’aria per i lucernari di materie plastiche e di vetro e
-le botole sul tetto, GU L 211 del 12.8.2019, pag. 1.
-
-Definizione delle classi
-di prestazione in relazione
-alle caratteristiche essenziali
-di un prodotto da costruzione
-(art. 3 lett. a OProdC)
-
-Regolamento delegato (UE) 2019/1188 della Commissione,
-del 14 marzo 2019, che integra il regolamento (UE)
-n. 305/2011 del Parlamento europeo e del Consiglio
-mediante la definizione di classi di prestazione in relazione
-alla resistenza al vento per le tende esterne e i tendoni,
-GU L 187 del 12.7.2019, pag. 11.
-
-Definizione delle classi
-di prestazione in relazione
-alle caratteristiche essenziali
-di un prodotto da costruzione
-(art. 3 lett. a OProdC)
-
-Regolamento delegato (UE) 2017/1475 della Commissione,
-del 26 gennaio 2017, relativo alla classificazione della
-prestazione di resistenza al gelo per le tegole di laterizio ai
-sensi della norma EN 1304 in applicazione del regolamento
-(UE) n. 305/2011 del Parlamento europeo e del Consiglio,
-GU L 211 del 17.8.2017, pag. 1.
-
-Definizione delle classi
-di prestazione in relazione
-alle caratteristiche essenziali
-di un prodotto da costruzione
-(art. 3 lett. a OProdC)
-
-Regolamento delegato (UE) 2017/959 della Commissione,
-del 24 febbraio 2017, sulla classificazione dell’assestamento orizzontale e dell’assorbimento d’acqua a breve
-termine dei prodotti di cellulosa sfusa (LFCI) per
-isolamento termico realizzato in sito ai sensi della norma
-EN 15101-1 in conformità del regolamento (UE)
-n. 305/2011 del Parlamento europeo e del Consiglio,
-GU L 145 dell’8.6.2017, pag. 1.
-
-Definizione delle classi
-di prestazione in relazione
-alle caratteristiche essenziali
-di un prodotto da costruzione
-(art. 3 lett. a OProdC)
-
-Regolamento delegato (UE) 2016/364 della Commissione,
-del 1° luglio 2015, relativo alla classificazione della prestazione dei prodotti da costruzione in relazione alla reazione
-al fuoco a norma del regolamento (UE) n. 305/2011
-del Parlamento europeo e del Consiglio, GU L 68
-del 15.3.2016, pag. 4.
-
-9
-10
-
-Originario all. Nuovo testo giusta il n. I dell’O dell’UFCL del 24 ott. 2019, in vigore dal
-1° dic. 2019 (RU 2019 3423).
-RS 933.0
-
-3
-
-933.011.3
-
-Edilizia
-
-Categoria
-
-Atto normativo dell’Unione europea
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) 2017/2293 della Commissione,
-del 3 agosto 2017, relativo alle condizioni di classificazione, senza prove, dei prodotti in legno lamellare a strati
-incrociati contemplati dalla norma armonizzata EN 16351
-e dei prodotti in LVL contemplati dalla norma armonizzata
-EN 14374 riguardo alla loro reazione al fuoco, GU L 329
-del 13.12.2017, pag. 1.
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) 2017/1228 della Commissione,
-del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, degli intonaci esterni ed interni a base
-di leganti organici contemplati dalla norma armonizzata
-EN 15824 e delle malte per intonaci contemplate dalla
-norma armonizzata EN 998-1 per quanto riguarda la loro
-reazione al fuoco, GU L 177 dell’8.7.2017, pag. 4.
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) 2017/1227 della Commissione,
-del 20 marzo 2017, relativo alle condizioni di classificazione, senza prove, dei prodotti di legno lamellare incollato
-contemplati dalla norma armonizzata EN 14080 e dei
-prodotti di legno massiccio strutturale giuntato a dita
-contemplati dalla norma armonizzata EN 15497 per quanto
-riguarda la loro reazione al fuoco, e che modifica la decisione 2005/610/CE, GU L 177 dell’8.7.2017, pag. 1.
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) n. 1293/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per
-la classificazione, senza prove, dei profili e dei bordi
-di metallo per intonaco interno oggetto della norma
-armonizzata EN 13658-1, dei profili e dei bordi di metallo
-per intonaco esterno oggetto della norma EN 13658-2 e dei
-profili metallici oggetto della norma EN 14353, per quanto
-riguarda la loro reazione all’azione dell’incendio, GU L 349
-del 5.12.2014, pag. 29.
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) n. 1292/2014 della Commissione, del 17 luglio 2014, relativo alle condizioni per la
-classificazione senza ulteriori prove di alcune pavimentazioni in legno non verniciate conformi alla norma
-EN 14342 per quanto riguarda la loro reazione al fuoco,
-GU L 349 del 5.12.2014, pag. 27.
-
-Classificazione di prodotti
-da costruzione senza prove
-in determinati livelli o classi
-di prestazione
-(art. 3 lett. b OProdC)
-
-Regolamento delegato (UE) n. 1291/2014 della Commissione, del 16 luglio 2014, relativo alle condizioni di classificazione, senza prove, dei pannelli a base di legno oggetto
-della norma EN 13986 e dei rivestimenti e pannelli in legno
-massiccio oggetto della norma EN 14915 per quanto
-riguarda la loro capacità di protezione dal fuoco se
-impiegati come rivestimento per pareti e soffitti, GU L 349
-del 5.12.2014, pag. 25.
-
-4
-
-Designazione di atti normativi d’esecuzione e atti normativi delegati europei
-relativi a prodotti da costruzione. O dell’UFCL
-
-933.011.3
-
-Categoria
-
-Atto normativo dell’Unione europea
-
-Definizione dei sistemi
-di valutazione e verifica della
-costanza della prestazione
-applicabili a prodotti
-da costruzione, a famiglie
-di prodotti da costruzione o
-a una determinata caratteristica
-essenziale
-(art. 4 cpv. 2 OProdC)
-
-Decisione delegata (UE) 2018/779 della Commissione,
-del 19 febbraio 2018 relativa ai sistemi applicabili per la
-valutazione e la verifica della costanza della prestazione
-dei pannelli a sandwich con facce metalliche per impiego
-strutturale in conformità al regolamento (UE) n. 305/2011
-del Parlamento europeo e del Consiglio, GU L 131
-del 29.5.2018, pag. 23.
-
-Definizione dei sistemi
-di valutazione e verifica della
-costanza della prestazione
-applicabili a prodotti
-da costruzione, a famiglie
-di prodotti da costruzione o
-a una determinata caratteristica
-essenziale
-(art. 4 cpv. 2 OProdC)
-
-Decisione delegata (UE) 2018/771 della Commissione,
-del 25 gennaio 2018, relativa al sistema applicabile per la
-valutazione e la verifica della costanza della prestazione dei
-dispositivi di ancoraggio utilizzati per lavori di costruzione
-e destinati a prevenire o impedire le cadute delle persone
-dall’alto a norma del regolamento (UE) n. 305/2011
-del Parlamento europeo e del Consiglio, GU L 129
-del 25.5.2018, pag. 82.
-
-Definizione dei sistemi
-di valutazione e verifica della
-costanza della prestazione
-applicabili a prodotti
-da costruzione, a famiglie
-di prodotti da costruzione o
-a una determinata caratteristica
-essenziale
-(art. 4 cpv. 2 OProdC)
-
-Decisione delegata (UE) 2015/1959 della Commissione,
-del 1° luglio 2015, relativa ai sistemi applicabili per la
-valutazione e la verifica della costanza della prestazione
-dei prodotti per il trattamento delle acque reflue a norma
-del regolamento (UE) n. 305/2011 del Parlamento europeo
-e del Consiglio, GU L 284 del 30.10.2015, pag. 184.
-
-Definizione dei sistemi
-di valutazione e verifica della
-costanza della prestazione
-applicabili a prodotti
-da costruzione, a famiglie
-di prodotti da costruzione o
-a una determinata caratteristica
-essenziale
-(art. 4 cpv. 2 OProdC)
-
-Decisione delegata (UE) 2015/1958 della Commissione,
-del 1° luglio 2015, relativa ai sistemi applicabili per
-la valutazione e la verifica della costanza della prestazione
-dei prodotti geosintetici e dei prodotti correlati a norma
-del regolamento (UE) n. 305/2011 del Parlamento europeo
-e del Consiglio, GU L 284 del 30.10.2015, pag. 181.
-
-Definizione dei sistemi
-di valutazione e verifica della
-costanza della prestazione
-applicabili a prodotti
-da costruzione, a famiglie
-di prodotti da costruzione o
-a una determinata caratteristica
-essenziale
-(art. 4 cpv. 2 OProdC)
-
-Decisione delegata (UE) 2015/1936 della Commissione,
-dell’8 luglio 2015, relativa ai sistemi applicabili per la
-valutazione e la verifica della costanza della prestazione
-dei condotti e dei tubi di ventilazione dell’aria a norma
-del regolamento (UE) n. 305/2011 del Parlamento europeo
-e del Consiglio, GU L 282 del 28.10.2015, pag. 34.
-
-Condizioni per la messa a
-disposizione della dichiarazione
-di prestazione per i prodotti
-da costruzione su un sito web
-(art. 9 cpv. 4 lett. a OProdC)
-
-Regolamento delegato (UE) n. 157/2014 della Commissione, del 30 ottobre 2013, relativo alle condizioni
-per rendere disponibile su un sito web una dichiarazione
-di prestazione per i prodotti da costruzione, GU L 52
-del 21.2.2014, pag. 1.
-
-5
-
-933.011.3
-
-Edilizia
-
-Categoria
-
-Atto normativo dell’Unione europea
-
-Definizione del formato delle
-valutazioni tecniche europee
-(art. 20 cpv. 2 OProdC)
-
-Regolamento di esecuzione (UE) n. 1062/2013 della
-Commissione, del 30 ottobre 2013, relativo al formato della
-valutazione tecnica europea per i prodotti da costruzione,
-GU L 289 del 31.10.2013, pag. 42.
-
-6
+[^1]: RS 933.01
+[^2]: Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal 15 dic. 2014 (RU 2014 4233).
+[^3]: Nuovo testo giusta il n. I dell’O dell’UFCL del 24 nov. 2014, in vigore dal 15 dic. 2014 (RU 2014 4233).
+[^4]: RS 933.0
+[^5]: Regolamento (UE) n. 305/2011 del Parlamento europeo e del Consiglio, del 9 marzo 2011, che fissa condizioni armonizzate per la commercializzazione dei prodotti da costruzione e che abroga la direttiva 89/106/CEE del Consiglio, GU L 88 del 4.4.2011, pag. 5.
+[^6]: RS 0.946.526.81
+[^7]: RS 933.0
+[^8]: RS 933.0
