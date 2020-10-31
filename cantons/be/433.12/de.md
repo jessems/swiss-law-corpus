@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2017-08-01"
-source: "https://www.lexfind.ch/tolv/131558/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.12
 
 Mittelschulgesetz (MiSG)
-vom 27.03.2007 (Stand 01.08.2017)
+vom 27.03.2007 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 43 der Kantonsverfassung1),
@@ -96,10 +96,8 @@ II anschliesst. *
 Art. 5
 Zusammenarbeit
 1
-Die Erziehungsdirektion schafft die Voraussetzungen für die Zusammenarbeit
-zwischen den Mittelschulen einerseits und den kantonalen Universitäten, den
-Eidgenössischen Technischen Hochschulen, den Fachhochschulen und den
-pädagogischen Hochschulen andererseits.
+Die Bildungs- und Kulturdirektion schafft die Voraussetzungen für die Zusammenarbeit zwischen den Mittelschulen einerseits und den kantonalen Universitäten, den Eidgenössischen Technischen Hochschulen, den Fachhochschulen
+und den pädagogischen Hochschulen andererseits. *
 
 2 Kantonale Bildungsangebote
 2.1 Allgemeines
@@ -170,14 +168,12 @@ Dauer
 1
 Die gymnasialen Bildungsgänge dauern vier Jahre bis zur Maturität.
 2
+3
 
 Sie beginnen nach dem zweitletzten Schuljahr der Volksschule. *
 
-a* …
-b* …
-3
 Der Regierungsrat kann für gymnasiale Bildungsgänge mit besonderen Aufgaben (Art. 8) eine abweichende Dauer durch Verordnung festlegen. Er kann
-diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 
 433.12
 
@@ -224,14 +220,12 @@ Der Lehrplan für das erste Jahr des französischsprachigen gymnasialen Bildungs
 3
 
 Der Regierungsrat kann die Befugnis zum Erlass der Lehrpläne ganz oder
-teilweise der Erziehungsdirektion übertragen. *
+teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 13
 
 Obligatorische Lehrmittel im ersten Jahr des gymnasialen Bildungsgangs *
 1
-Die Erziehungsdirektion kann die Verwendung von bestimmten Lehrmitteln für
-das erste Jahr des gymnasialen Bildungsgangs obligatorisch erklären, wenn
-die Ziele des Lehrplans und die Koordination es erfordern. *
+Die Bildungs- und Kulturdirektion kann die Verwendung von bestimmten Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs obligatorisch erklären, wenn die Ziele des Lehrplans und die Koordination es erfordern. *
 
 5
 
@@ -249,8 +243,7 @@ Anforderungen des Unterrichts im Hinblick auf ein späteres Studium an einer
 universitären Hochschule genügen werden.
 2
 
-Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion
-übertragen.
+Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 15
 
 Zulassungsbeschränkungen
@@ -280,7 +273,7 @@ entsprechenden Bildungsgang bezogen ist.
 3
 
 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann
-diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 17
 
 Schulungsort
@@ -302,13 +295,14 @@ frei. *
 Ab dem zweiten Jahr des gymnasialen Bildungsgangs ist die Wahl des Schulungsortes unter Vorbehalt von Absatz 3 frei. *
 3
 
-Die zuständige Stelle der Erziehungsdirektion kann zum Ausgleich der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und Schüler
-einem kantonalen Gymnasium zuweisen.
+Die zuständige Stelle der Bildungs- und Kulturdirektion kann zum Ausgleich
+der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und
+Schüler einem kantonalen Gymnasium zuweisen. *
 Art. 19
 Promotionen und Maturitätsprüfungen
 1
 Der Regierungsrat regelt die Promotionen und die Maturitätsprüfungen durch
-Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 20
 Kantonale Maturitätskommission
 1
@@ -320,14 +314,14 @@ Sie koordiniert die Maturitätsprüfungen und stellt deren Qualität sicher.
 
 3
 
-Sie ist beratendes Organ der Erziehungsdirektion in Fragen der gymnasialen
-Bildungsgänge.
+Sie ist beratendes Organ der Bildungs- und Kulturdirektion in Fragen der
+gymnasialen Bildungsgänge. *
 4
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und die Organisation durch Verordnung.
 5
 
-Die Erziehungsdirektion ernennt die Mitglieder.
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder. *
 
 2.3 Fachmittelschulbildungsgänge
 Art. 21
@@ -376,7 +370,7 @@ Dauer
 Die Fachmittelschulbildungsgänge dauern mindestens drei Jahre.
 2
 
-Der Regierungsrat legt die Dauer durch Verordnung fest. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Der Regierungsrat legt die Dauer durch Verordnung fest. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 24
 Organisation
 1
@@ -388,7 +382,8 @@ Lehrpläne
 Der Regierungsrat erlässt die Lehrpläne für die Fachmittelschulbildungsgänge.
 2
 
-Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion
+übertragen. *
 Art. 26
 Aufnahme
 1
@@ -396,8 +391,7 @@ In die Fachmittelschulbildungsgänge können Schülerinnen und Schüler aufgenom
 ein späteres Studium an einer Fachhochschule genügen werden.
 2
 
-Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion
-übertragen.
+Der Regierungsrat regelt die Voraussetzungen und das Verfahren durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 
 433.12
 
@@ -431,20 +425,21 @@ entsprechenden Bildungsgang bezogen ist.
 3
 
 Der Regierungsrat regelt die Eignungsabklärung durch Verordnung. Er kann
-diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 29
 Schulungsort
 1
 Die Wahl des Schulungsortes ist unter Vorbehalt von Absatz 2 frei.
 2
 
-Die zuständige Stelle der Erziehungsdirektion kann zum Ausgleich der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und Schüler
-einer kantonalen Fachmittelschule oder Fachmittelschulabteilung zuweisen.
+Die zuständige Stelle der Bildungs- und Kulturdirektion kann zum Ausgleich
+der Klassenbestände oder aus anderen wichtigen Gründen Schülerinnen und
+Schüler einer kantonalen Fachmittelschule oder Fachmittelschulabteilung zuweisen. *
 Art. 30
 Promotionen und Abschlussprüfungen
 1
 Der Regierungsrat regelt die Promotionen und die Fachmittelschulausweisund Fachmaturitätsprüfungen durch Verordnung. Er kann diese Befugnis ganz
-oder teilweise der Erziehungsdirektion übertragen.
+oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 31
 Kantonale Prüfungskommission Fachmittelschulen
 1
@@ -454,20 +449,21 @@ die Fachmittelschulausweis- und Fachmaturitätsprüfungen.
 
 Sie koordiniert die Fachmittelschulausweis- und Fachmaturitätsprüfungen und
 stellt deren Qualität sicher.
-3
-
-Sie ist beratendes Organ der Erziehungsdirektion in Fragen der Fachmittelschulbildungsgänge.
 
 9
 
 433.12
 
+3
+
+Sie ist beratendes Organ der Bildungs- und Kulturdirektion in Fragen der
+Fachmittelschulbildungsgänge. *
 4
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer, die Aufgaben und die Organisation durch Verordnung.
 5
 
-Die Erziehungsdirektion ernennt die Mitglieder.
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder. *
 
 2.4 Weitere allgemein bildende Bildungsgänge mit anerkannten
 Abschlüssen der Sekundarstufe II und spezielle Bildungsgänge, die auf
@@ -486,7 +482,7 @@ Die Aufnahmen und die Zuständigkeit für die Lehrpläne richten sich sinngemäs
 4
 
 Der Regierungsrat regelt diese Bildungsgänge und die Abschlussprüfungen
-durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungsund Kulturdirektion übertragen. *
 
 2.5 Kantonale Mittelschulen
 Art. 33
@@ -509,24 +505,25 @@ Art. 34
 Führung
 1
 Die Mittelschulen werden durch Schulleitungen geführt.
-2
-
-Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
 
 433.12
+2
 
 10
+
+Mehrere Bildungsgänge können derselben Schulleitung unterstellt werden.
 
 3
 
 Den Schulleitungen obliegen die pädagogische und betriebliche Leitung sowie die Qualitätsentwicklung der Schule.
 4
 
-Die zuständige Stelle der Erziehungsdirektion ernennt die gesamtverantwortlichen Mitglieder der Schulleitung. Diese bestimmen die weiteren Mitglieder.
+Die zuständige Stelle der Bildungs- und Kulturdirektion ernennt die gesamtverantwortlichen Mitglieder der Schulleitung. Diese bestimmen die weiteren
+Mitglieder. *
 5
 
 Der Regierungsrat regelt Aufgaben und Befugnisse der Schulleitungen durch
-Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 35
 Konferenz der Schulleitungen
 1
@@ -539,41 +536,41 @@ je einem Schulleitungsmitglied der kantonalen Fachmittelschulen oder Fachmittels
 3
 
 Die Konferenzen sind insbesondere zuständig für die operative Koordination
-der Aufnahmeverfahren. Sie beraten die zuständige Stelle der Erziehungsdirektion in allgemeinen Fragen der Mittelschulen und der Bildungsgänge.
+der Aufnahmeverfahren. Sie beraten die zuständige Stelle der Bildungs- und
+Kulturdirektion in allgemeinen Fragen der Mittelschulen und der Bildungsgänge. *
 4
 
 Der Regierungsrat regelt die Aufgaben und Organisation der Konferenzen
-durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+durch Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungsund Kulturdirektion übertragen. *
 Art. 36
 Schulkommission
 1
-Die Erziehungsdirektion setzt für jede Mittelschule eine Schulkommission ein
-und ernennt deren Mitglieder. Sie kann die gleiche Schulkommission für mehrere Mittelschulen einsetzen.
+Die Bildungs- und Kulturdirektion setzt für jede Mittelschule eine Schulkommission ein und ernennt deren Mitglieder. Sie kann die gleiche Schulkommission für mehrere Mittelschulen einsetzen. *
 2
 
 Die Schulkommission
 
 a
-b
+b*
+c
+d
 
 unterstützt die regionale Verankerung der Schulen,
-erlässt unter Vorbehalt der Genehmigung durch die Erziehungsdirektion
-die Schulreglemente,
-c
+erlässt unter Vorbehalt der Genehmigung durch die Bildungs- und Kulturdirektion die Schulreglemente,
 verfügt Wegweisungen gemäss Artikel 44 Absatz 4 und
-d
 berät die Schulleitung in strategischen Fragen.
-3
-Der Regierungsrat regelt Zusammensetzung, Amtsdauer, Aufgaben und Befugnisse sowie die Organisation der Schulkommissionen durch Verordnung.
-Art. 37
-Lehrerkonferenzen
-1
-Die Lehrerkonferenzen sind beratende Organe der Schulleitung.
 
 11
 
 433.12
 
+3
+
+Der Regierungsrat regelt Zusammensetzung, Amtsdauer, Aufgaben und Befugnisse sowie die Organisation der Schulkommissionen durch Verordnung.
+Art. 37
+Lehrerkonferenzen
+1
+Die Lehrerkonferenzen sind beratende Organe der Schulleitung.
 2
 
 Sie befassen sich insbesondere mit pädagogischen Fragen und mit Fragen
@@ -601,7 +598,7 @@ Art. 41
 Mitwirkung der Schülerinnen und Schüler
 1
 Der Regierungsrat regelt die Mitwirkung der Schülerinnen und Schüler durch
-Verordnung. Er kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Verordnung. Er kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 42
 
 Absenzen und Disziplin im ersten Jahr des gymnasialen Bildungsgangs *
@@ -610,6 +607,10 @@ Die Absenzen, Dispensationen, disziplinarischen Massnahmen und die vorzeitige En
 2
 
 Die Zuständigkeiten richten sich nach Artikel 11. *
+
+433.12
+
+12
 
 Art. 43
 
@@ -621,15 +622,11 @@ Die Schülerinnen und Schüler haben die Regeln der Schule für das Zusammenlebe
 
 Der Besuch des Unterrichts ist für die Schülerinnen und Schüler obligatorisch,
 sofern die Schulleitung nichts anderes bestimmt.
-
-433.12
-
-12
-
 3
 
 Der Regierungsrat regelt Absenzen und Dispensationen durch Verordnung. Er
-kann diese Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+kann diese Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion
+übertragen. *
 Art. 44
 
 Disziplin und Massnahmen ab dem zweiten Jahr des gymnasialen
@@ -660,13 +657,6 @@ Befreiung von der Anzeigepflicht
 1
 Die Beratungs- und Gesundheitsdienste, die Lehrkräfte und die Aufsichtsbehörden sind von der Anzeigepflicht für von Amtes wegen zu verfolgende Verbrechen an die zuständige Strafverfolgungsbehörde gemäss Artikel 48 des Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1) befreit, soweit
 das Wohl der Schülerinnen und Schüler dies erfordert. *
-Art. 46
-
-Eltern
-1 Im ersten Jahr des gymnasialen Bildungsgangs *
-1
-Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im ersten
-Jahr des gymnasialen Bildungsgangs richten sich nach der Volksschulgesetzgebung. *
 
 1)
 
@@ -676,6 +666,13 @@ BSG 271.1
 
 433.12
 
+Art. 46
+
+Eltern
+1 Im ersten Jahr des gymnasialen Bildungsgangs *
+1
+Die Rechte und Pflichten der Eltern von Schülerinnen und Schülern im ersten
+Jahr des gymnasialen Bildungsgangs richten sich nach der Volksschulgesetzgebung. *
 Art. 47
 2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
 1
@@ -698,7 +695,8 @@ Bestimmungen wahrgenommen.
 3 Anerkennen von Ausbildungsabschlüssen privater Anbieter
 Art. 48
 1
-Die zuständige Stelle der Erziehungsdirektion anerkennt gymnasiale Ausbildungsabschlüsse privater Anbieter, wenn die Bildungsgänge
+Die zuständige Stelle der Bildungs- und Kulturdirektion anerkennt gymnasiale
+Ausbildungsabschlüsse privater Anbieter, wenn die Bildungsgänge *
 a
 b
 c
@@ -715,33 +713,32 @@ werden.
 Die Anerkennung der gymnasialen Ausbildungsabschlüsse gilt hinsichtlich
 des ersten Jahrs des gymnasialen Bildungsgangs zugleich als Bewilligung zur
 Führung einer Privatschule im Sinne der Volksschulgesetzgebung. *
-3
 
-Die zuständige Stelle der Erziehungsdirektion anerkennt Fachmittelschulausbildungsabschlüsse privater Anbieter, wenn die Bildungsgänge
-a
-b
-c
-d
 2)
 
-die Aufgaben und allfällige besondere Aufgaben erfüllen,
-einen kantonalen Lehrplan einhalten,
-die Grundrechte der Schülerinnen und Schüler wahren,
-die interkantonalen Bestimmungen über die Anerkennung der Abschlüsse
-von Fachmittelschulen beachten und
 SR 210
 
 433.12
 
 14
 
-e
+3
 
+Die zuständige Stelle der Bildungs- und Kulturdirektion anerkennt Fachmittelschulausbildungsabschlüsse privater Anbieter, wenn die Bildungsgänge *
+a
+b
+c
+d
+
+die Aufgaben und allfällige besondere Aufgaben erfüllen,
+einen kantonalen Lehrplan einhalten,
+die Grundrechte der Schülerinnen und Schüler wahren,
+die interkantonalen Bestimmungen über die Anerkennung der Abschlüsse
+von Fachmittelschulen beachten und
+e
 mit Fachmittelschulausweisprüfungen oder Fachmaturitätsprüfungen unter der Verantwortung der kantonalen Prüfungskommission Fachmittelschulen und nach den kantonalen Bestimmungen abgeschlossen werden.
 4
-Die zuständige Stelle der Erziehungsdirektion kann Ausbildungsabschlüsse
-von allgemein bildenden Bildungsgängen der Sekundarstufe II privater Anbieter
-anerkennen, wenn die Bildungsgänge *
+Die zuständige Stelle der Bildungs- und Kulturdirektion kann Ausbildungsabschlüsse von allgemein bildenden Bildungsgängen der Sekundarstufe II privater Anbieter anerkennen, wenn die Bildungsgänge *
 a
 b
 c
@@ -777,6 +774,10 @@ insbesondere zur Angebotssicherung, kann von diesem Höchstsatz abgewichen werde
 
 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+15
+
+433.12
+
 Art. 50
 Weitere Beiträge
 1
@@ -786,11 +787,6 @@ auf bestimmte Hochschulstudiengänge vorbereiten, leisten, sofern die kantonalen
 
 Der Kanton kann weitere allgemein bildende Bildungsgänge der Sekundarstufe II mit Beiträgen unterstützen, sofern sie im Interesse der Erhöhung der
 Wirtschaftskraft des Kantons geführt werden und einen international anerkannten Abschluss ermöglichen. *
-
-15
-
-433.12
-
 3
 
 Der Kanton kann weitere Bildungsbestrebungen wie Pilotprojekte, Massnahmen zur Bildungs- und Qualitätsentwicklung, besondere Veranstaltungen im
@@ -804,7 +800,7 @@ die Steuerung von Finanzen und Leistungen zuständige Organ.
 Art. 52
 Leistungsverträge
 1
-Die zuständige Stelle der Erziehungsdirektion schliesst mit den privaten Anbietern Leistungsverträge ab.
+Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den privaten Anbietern Leistungsverträge ab. *
 2
 
 Die Leistungsverträge regeln die zu erbringenden Bildungsangebote, die damit verbundenen Qualitätsvorgaben sowie das Reporting und Controlling.
@@ -813,20 +809,23 @@ Die Leistungsverträge regeln die zu erbringenden Bildungsangebote, die damit ve
 Art. 53
 Bedarfserhebung und Planung
 1
-Die Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an
-Leistungen und legt die qualitativen Standards für das Angebot fest.
+Die Bildungs- und Kulturdirektion erhebt und analysiert regelmässig den Bedarf an Leistungen und legt die qualitativen Standards für das Angebot fest. *
 2
 
 Leistungen privater Anbieter werden bei der Bedarfserhebung und Planung
 berücksichtigt.
 3
 
-Die Erziehungsdirektion sorgt im Rahmen der strategischen Vorgaben des
-Regierungsrates für einen zielgerichteten Einsatz der verfügbaren Mittel und
-für ein bedarfsgerechtes Bildungsangebot.
+Die Bildungs- und Kulturdirektion sorgt im Rahmen der strategischen Vorgaben des Regierungsrates für einen zielgerichteten Einsatz der verfügbaren Mittel und für ein bedarfsgerechtes Bildungsangebot. *
 4
 
-Die zuständige Stelle der Erziehungsdirektion überprüft regelmässig die Qualität des Angebots.
+Die zuständige Stelle der Bildungs- und Kulturdirektion überprüft regelmässig
+die Qualität des Angebots. *
+
+433.12
+
+16
+
 Art. 54
 Bildungsangebote
 1
@@ -837,21 +836,17 @@ a
 mit welchen Schwerpunktfächern die gymnasialen Bildungsgänge im
 Kanton angeboten werden,
 b
-mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton angeboten werden.
+mit welchen Berufsfeldern Fachmittelschulbildungsgänge im Kanton
+angeboten werden.
 2
 Er beschliesst über Errichtung und Aufhebung kantonaler Mittelschulen.
-
-433.12
-
-16
-
 Art. 55
 
 Leistungsvereinbarungen
 1 Abschluss
 1
-Die zuständige Stelle der Erziehungsdirektion schliesst mit den kantonalen
-Mittelschulen Leistungsvereinbarungen ab.
+Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den
+kantonalen Mittelschulen Leistungsvereinbarungen ab. *
 Art. 56
 2 Inhalt
 1
@@ -861,10 +856,10 @@ die damit verbundenen Qualitätsvorgaben und finanziellen Mittel sowie die Veran
 
 Die Bildungsangebote können auch Weiterbildungsangebote im Sinne des
 Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die
-Berufsberatung (BerG1)) umfassen.
+Berufsberatung (BerG)1) umfassen. *
 3
 
-Die zuständige Stelle der Erziehungsdirektion sorgt für ein regelmässiges Reporting und Controlling.
+Die zuständige Stelle der Bildungs- und Kulturdirektion sorgt für ein regelmässiges Reporting und Controlling. *
 
 6 Finanzierung der kantonalen Bildungsangebote
 Art. 57
@@ -880,6 +875,15 @@ Art. 59
 Finanzierung der übrigen kantonalen Bildungsangebote
 1
 Die Kosten für die übrigen kantonalen Bildungsangebote trägt der Kanton.
+
+1)
+
+BSG 435.11
+
+17
+
+433.12
+
 Art. 60
 Mensen und Internate
 1
@@ -889,21 +893,13 @@ werden können.
 2
 
 Der Regierungsrat regelt die Finanzierung durch Verordnung. Er kann diese
-Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
 Art. 61
 
 Gebühren
 1 Im ersten Jahr des gymnasialen Bildungsgangs *
 1
 Das erste Jahr des gymnasialen Bildungsgangs ist unentgeltlich. *
-1)
-
-BSG 435.11
-
-17
-
-433.12
-
 Art. 62
 2 Ab dem zweiten Jahr des gymnasialen Bildungsgangs *
 1
@@ -934,12 +930,17 @@ Entschädigungen
 Der Regierungsrat regelt die Entschädigung der Mitglieder der kantonalen
 Maturitätskommission, der kantonalen Prüfungskommission Fachmittelschulen
 sowie der Prüfungsexpertinnen und -experten durch Verordnung. Er kann diese
-Befugnis ganz oder teilweise der Erziehungsdirektion übertragen.
+Befugnis ganz oder teilweise der Bildungs- und Kulturdirektion übertragen. *
+
+433.12
+
+18
+
 Art. 64
 Ausgabenbefugnisse
 1
 Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung der
-kantonalen Bildungsangebote. Die Ausgabenbefugnisse der Erziehungsdirektion bleiben vorbehalten.
+kantonalen Bildungsangebote. Die Ausgabenbefugnisse der Bildungs- und Kulturdirektion bleiben vorbehalten. *
 2
 
 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
@@ -948,14 +949,11 @@ Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 Art. 65
 Interkantonaler Schulbesuch
 1
-Die zuständige Stelle der Erziehungsdirektion kann Schülerinnen und Schülern mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons im Rahmen
-der verfügbaren Plätze den Besuch eines Bildungsgangs an einer kantonalen
-Mittelschule bewilligen, wenn die Kostenübernahme durch den Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sichergestellt ist.
-
-433.12
-
-18
-
+Die zuständige Stelle der Bildungs- und Kulturdirektion kann Schülerinnen
+und Schülern mit stipendienrechtlichem Wohnsitz ausserhalb des Kantons im
+Rahmen der verfügbaren Plätze den Besuch eines Bildungsgangs an einer
+kantonalen Mittelschule bewilligen, wenn die Kostenübernahme durch den
+Wohnsitzkanton, die Schülerin oder den Schüler oder durch einen Dritten sichergestellt ist. *
 2
 
 Die Schulgebühren für Schülerinnen und Schüler mit stipendienrechtlichem
@@ -979,6 +977,14 @@ Interkantonale Schulgeldvereinbarungen
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über
 Schulgeldbeiträge abzuschliessen.
 
+1)
+
+BSG 439.14-1
+
+19
+
+433.12
+
 8 Datenschutz und Rechtspflege
 Art. 67
 Datenschutz
@@ -999,14 +1005,6 @@ die Bekanntgabe der Qualitätssicherung der Schullaufbahnentscheide dient. *
 4
 
 Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung. *
-1)
-
-BSG 439.14
-
-19
-
-433.12
-
 5
 
 Der Regierungsrat regelt die Bearbeitung nicht besonders schützenswerter
@@ -1015,12 +1013,13 @@ Art. 68
 Rechtspflege
 1
 Gegen Verfügungen, die gestützt auf dieses Gesetz erlassen werden, kann
-Beschwerde bei der Erziehungsdirektion geführt werden. Vorbehalten bleibt
-Absatz 4. *
+Beschwerde bei der Bildungs- und Kulturdirektion geführt werden. Vorbehalten
+bleibt Absatz 4. *
 2
 
-Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können
-nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)) angefochten werden.
+Verfügungen und Beschwerdeentscheide der Bildungs- und Kulturdirektion
+können nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG)1) angefochten werden. *
 3
 
 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf
@@ -1030,6 +1029,14 @@ Rechtsverletzungen hin überprüft.
 Gegen Verfügungen, die gestützt auf dieses Gesetz von kommunalen Behörden erlassen werden, kann Beschwerde gemäss den Bestimmungen der
 Volksschulgesetzgebung geführt werden. *
 
+1)
+
+BSG 155.21
+
+433.12
+
+20
+
 9 Vollzug
 Art. 69
 Regierungsrat
@@ -1037,16 +1044,16 @@ Regierungsrat
 Der Regierungsrat erlässt die für den Vollzug dieses Gesetzes notwendigen
 Ausführungsbestimmungen durch Verordnung.
 Art. 70
-Erziehungsdirektion
+Bildungs- und Kulturdirektion *
 1
-Die Erziehungsdirektion genehmigt die Schulreglemente.
+Die Bildungs- und Kulturdirektion genehmigt die Schulreglemente. *
 2
 
 Sie kann Evaluationen und Untersuchungen sowie Schulversuche bewilligen
 oder veranlassen.
 3
 
-Die zuständige Stelle der Erziehungsdirektion
+Die zuständige Stelle der Bildungs- und Kulturdirektion *
 
 a
 b
@@ -1061,13 +1068,6 @@ e
 übt die Aufsicht über die Schulkommissionen und die Tätigkeit der Leistungsanbieter aus.
 4
 Sie vollzieht die Gesetzgebung von Bund und Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten dafür zuständig erklärt.
-1)
-
-BSG 155.21
-
-433.12
-
-20
 
 10 Übergangs- und Schlussbestimmungen
 Art. 71
@@ -1084,6 +1084,11 @@ Kommissionen
 Die nach bisherigem Recht bestellten Kommissionen bleiben bis zum Ablauf
 der Amtsdauer im Amt und erfüllen ab Inkrafttreten dieses Gesetzes die neu
 zugewiesenen Aufgaben.
+
+21
+
+433.12
+
 Art. 74
 Änderung von Erlassen
 1
@@ -1121,10 +1126,6 @@ Gesetz vom 12. September 1995 über die Maturitätsschulen (MaSG; BSG
 433.11),
 Diplommittelschulgesetz vom 17. Februar 1986 (BSG 433.51).
 
-21
-
-433.12
-
 Art. 76
 Inkrafttreten
 1
@@ -1143,8 +1144,10 @@ und
 den Vorbereitungshandlungen für die Neuorganisation des gymnasialen
 Unterrichts im 9. Schuljahr.
 
+433.12
 Bern, 10. Juni 2014
 
+22
 Im Namen des Grossen Rates
 Die Präsidentin: Struchen
 Der Generalsekretär: Trees
@@ -1152,9 +1155,9 @@ Der Generalsekretär: Trees
 RRB Nr. 1888 vom 7. November 2007:
 Inkraftsetzung auf den 1. August 2008
 
-433.12
+23
 
-22
+433.12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1377,7 +1380,7 @@ BAG-Fundstelle
 15-012
 15-012
 
-23
+433.12
 Beschluss
 10.06.2014
 10.06.2014
@@ -1400,8 +1403,32 @@ Beschluss
 19.11.2015
 19.11.2015
 19.11.2015
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
-433.12
+24
 Inkrafttreten
 01.08.2017
 01.08.2017
@@ -1424,6 +1451,30 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 44
@@ -1447,6 +1498,30 @@ Art. 67 Abs. 2
 Art. 67 Abs. 3
 Art. 67 Abs. 4
 Art. 67 Abs. 5
+Art. 5 Abs. 1
+Art. 9 Abs. 3
+Art. 12 Abs. 3
+Art. 13 Abs. 1
+Art. 14 Abs. 2
+Art. 16 Abs. 3
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 20 Abs. 3
+Art. 20 Abs. 5
+Art. 23 Abs. 2
+Art. 25 Abs. 2
+Art. 26 Abs. 2
+Art. 28 Abs. 3
+Art. 29 Abs. 2
+Art. 30 Abs. 1
+Art. 31 Abs. 3
+Art. 31 Abs. 5
+Art. 32 Abs. 4
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 36 Abs. 1
 
 Änderung
 Titel geändert
@@ -1470,6 +1545,30 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-012
@@ -1493,10 +1592,161 @@ BAG-Fundstelle
 16-068
 16-068
 16-068
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+
+25
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+
+433.12
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 36 Abs. 2, b
+Art. 41 Abs. 1
+Art. 43 Abs. 3
+Art. 48 Abs. 1
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+Art. 52 Abs. 1
+Art. 53 Abs. 1
+Art. 53 Abs. 3
+Art. 53 Abs. 4
+Art. 55 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 60 Abs. 2
+Art. 63 Abs. 1
+Art. 64 Abs. 1
+Art. 65 Abs. 1
+Art. 65 Abs. 2
+Art. 68 Abs. 1
+Art. 68 Abs. 2
+Art. 70
+Art. 70 Abs. 1
+Art. 70 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
 
 433.12
 
-24
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -1504,12 +1754,14 @@ Erlass
 Art. 4 Abs. 1
 Art. 4 Abs. 2
 Art. 4 Abs. 3
+Art. 5 Abs. 1
 Art. 6 Abs. 1, a
 Art. 6 Abs. 1, b
 Art. 6 Abs. 1, d
 Art. 9 Abs. 2
 Art. 9 Abs. 2, a
 Art. 9 Abs. 2, b
+Art. 9 Abs. 3
 Art. 9a
 Art. 10
 Art. 10 Abs. 1
@@ -1521,39 +1773,39 @@ Art. 11 Abs. 2
 Art. 12 Abs. 1
 Art. 12 Abs. 2
 Art. 12 Abs. 3
+Art. 12 Abs. 3
 Art. 13
 Art. 13 Abs. 1
+Art. 13 Abs. 1
 Art. 13 Abs. 2
+Art. 14 Abs. 2
+Art. 16 Abs. 3
 Art. 17 Abs. 1
 Art. 18 Abs. 1
 Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 20 Abs. 3
+Art. 20 Abs. 5
 Art. 21 Abs. 1
-Titel 2.4
-Art. 32 Abs. 1
-Art. 42
-Art. 42 Abs. 1
-Art. 42 Abs. 2
-Art. 43
-Art. 44
-Art. 45 Abs. 1
-Art. 46
-Art. 46 Abs. 1
-Art. 47
-Art. 47 Abs. 1
-Art. 47 Abs. 3
-Art. 48 Abs. 2
+Art. 23 Abs. 2
+Art. 25 Abs. 2
+Art. 26 Abs. 2
+Art. 28 Abs. 3
 
 Beschluss
 27.03.2007
 21.03.2012
 21.03.2012
 21.03.2012
+16.09.2020
 10.06.2014
 10.06.2014
 21.03.2012
 10.06.2014
 10.06.2014
 10.06.2014
+16.09.2020
 10.06.2014
 10.06.2014
 10.06.2014
@@ -1565,39 +1817,39 @@ Beschluss
 10.06.2014
 10.06.2014
 10.06.2014
+16.09.2020
+10.06.2014
+10.06.2014
+16.09.2020
+10.06.2014
+16.09.2020
+16.09.2020
 10.06.2014
 10.06.2014
 10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 21.01.2015
-21.03.2012
-21.03.2012
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-10.06.2014
-11.06.2009
-10.06.2014
-10.06.2014
-10.06.2014
-01.02.2012
-01.02.2012
-10.06.2014
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
 Inkrafttreten
 01.08.2008
 01.08.2013
 01.08.2013
 01.08.2013
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2013
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2017
@@ -1609,27 +1861,25 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2015
-01.08.2012
-01.08.2012
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2011
-01.08.2017
-01.08.2017
-01.08.2017
-01.01.2013
-01.01.2013
-01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Änderung
 Erstfassung
@@ -1637,24 +1887,28 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
-geändert
 geändert
 aufgehoben
+geändert
+geändert
 aufgehoben
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
+aufgehoben
 geändert
 eingefügt
 Titel geändert
 geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1662,15 +1916,11 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
-eingefügt
-Titel geändert
-Titel geändert
 geändert
-Titel geändert
 geändert
-Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1680,12 +1930,14 @@ BAG-Fundstelle
 12-61
 12-61
 12-61
+20-098
 15-012
 15-012
 12-61
 15-012
 15-012
 15-012
+20-098
 15-012
 15-012
 15-012
@@ -1697,19 +1949,236 @@ BAG-Fundstelle
 15-012
 15-012
 15-012
+20-098
+15-012
+15-012
+20-098
+15-012
+20-098
+20-098
 15-012
 15-012
 15-012
-15-012
-15-012
-15-012
+20-098
+20-098
+20-098
+20-098
 15-46
+20-098
+20-098
+20-098
+20-098
+
+27
+Element
+Art. 29 Abs. 2
+Art. 30 Abs. 1
+Art. 31 Abs. 3
+Art. 31 Abs. 5
+Titel 2.4
+Art. 32 Abs. 1
+Art. 32 Abs. 4
+Art. 34 Abs. 4
+Art. 34 Abs. 5
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 36 Abs. 1
+Art. 36 Abs. 2, b
+Art. 41 Abs. 1
+Art. 42
+Art. 42 Abs. 1
+Art. 42 Abs. 2
+Art. 43
+Art. 43 Abs. 3
+Art. 44
+Art. 45 Abs. 1
+Art. 46
+Art. 46 Abs. 1
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 3
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 48 Abs. 3
+Art. 48 Abs. 4
+Art. 48 Abs. 4
+Art. 50 Abs. 2
+Art. 52 Abs. 1
+Art. 53 Abs. 1
+Art. 53 Abs. 3
+Art. 53 Abs. 4
+Art. 55 Abs. 1
+Art. 56 Abs. 2
+Art. 56 Abs. 3
+Art. 57
+Art. 57
+Art. 57 Abs. 1
+Art. 58
+Art. 60 Abs. 2
+Art. 61
+
+433.12
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+21.03.2012
+21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+10.06.2014
+10.06.2014
+10.06.2014
+10.06.2014
+16.09.2020
+10.06.2014
+11.06.2009
+10.06.2014
+10.06.2014
+10.06.2014
+01.02.2012
+01.02.2012
+16.09.2020
+10.06.2014
+16.09.2020
+21.03.2012
+16.09.2020
+21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+01.02.2011
+10.06.2014
+10.06.2014
+01.02.2011
+16.09.2020
+10.06.2014
+
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2012
+01.08.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2017
+01.01.2011
+01.08.2017
+01.08.2017
+01.08.2017
+01.01.2013
+01.01.2013
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2012
+01.11.2020
+01.08.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2012
+01.08.2017
+01.08.2017
+01.08.2012
+01.11.2020
+01.08.2017
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
 12-61
 12-61
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
 15-012
 15-012
 15-012
 15-012
+20-098
 15-012
 09-148 | 10-44
 15-012
@@ -1717,20 +2186,35 @@ BAG-Fundstelle
 15-012
 12-47
 12-47
+20-098
+15-012
+20-098
+12-61
+20-098
+12-61
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+11-105 | 12-11
+15-012
+15-012
+11-105 | 12-11
+20-098
 15-012
 
-25
+433.12
 Element
-Art. 48 Abs. 4
-Art. 50 Abs. 2
-Art. 57
-Art. 57
-Art. 57 Abs. 1
-Art. 58
-Art. 61
 Art. 61 Abs. 1
 Art. 62
 Art. 62 Abs. 1
+Art. 63 Abs. 1
+Art. 64 Abs. 1
+Art. 65 Abs. 1
+Art. 65 Abs. 2
 Art. 65 Abs. 2
 Art. 65 Abs. 3
 Art. 67 Abs. 1
@@ -1739,23 +2223,25 @@ Art. 67 Abs. 3
 Art. 67 Abs. 4
 Art. 67 Abs. 5
 Art. 68 Abs. 1
+Art. 68 Abs. 1
+Art. 68 Abs. 2
 Art. 68 Abs. 4
+Art. 70
+Art. 70 Abs. 1
+Art. 70 Abs. 3
 Titel T1
 Art. T1-1
 
-433.12
+28
 Beschluss
-21.03.2012
-21.03.2012
-01.02.2011
-10.06.2014
-10.06.2014
-01.02.2011
 10.06.2014
 10.06.2014
 10.06.2014
+16.09.2020
+16.09.2020
+16.09.2020
 10.06.2014
-10.06.2014
+16.09.2020
 10.06.2014
 19.11.2015
 19.11.2015
@@ -1763,22 +2249,24 @@ Beschluss
 19.11.2015
 19.11.2015
 29.10.2008
+16.09.2020
+16.09.2020
 21.03.2012
+16.09.2020
+16.09.2020
+16.09.2020
 10.06.2014
 10.06.2014
 
 Inkrafttreten
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2017
-01.08.2017
-01.08.2012
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2017
-01.08.2017
+01.11.2020
 01.08.2017
 01.01.2017
 01.01.2017
@@ -1786,20 +2274,22 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2009
+01.11.2020
+01.11.2020
 01.08.2013
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2017
 01.08.2017
 
 Änderung
 geändert
-geändert
-Titel geändert
 Titel geändert
 geändert
-aufgehoben
-Titel geändert
 geändert
-Titel geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1808,23 +2298,25 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-12-61
-12-61
-11-105 | 12-11
-15-012
-15-012
-11-105 | 12-11
 15-012
 15-012
 15-012
+20-098
+20-098
+20-098
 15-012
-15-012
+20-098
 15-012
 16-068
 16-068
@@ -1832,6 +2324,11 @@ BAG-Fundstelle
 16-068
 16-068
 08-123
+20-098
+20-098
 12-61
+20-098
+20-098
+20-098
 15-012
 15-012
