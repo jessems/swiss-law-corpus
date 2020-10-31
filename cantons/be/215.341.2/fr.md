@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/120663/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -14,8 +14,8 @@ format: "pdf"
 215.341.2
 
 Ordonnance
-cantonale sur la géoinformation (OCGéo)
-du 11.11.2015 (état au 01.01.2020)
+cantonale sur la géoinformation * (OCGéo)
+du 11.11.2015 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 10, alinéa 2, 11, alinéa 4, 12, alinéa 1, 14, alinéa 4, 15, alinéa 3,
@@ -549,8 +549,7 @@ et à l’harmonisation dans le domaine des géodonnées répertoriées à l’a
 2
 
 Les Directions, la Chancellerie d’Etat et le service compétent de la Direction
-des travaux publics, des transports et de l’énergie désignent chacun un représentant ou une représentante et l’Association des communes bernoises trois
-représentants ou représentantes au sein de la Commission de géoinformation.
+de l'intérieur et de la justice désignent chacun un représentant ou une représentante et l’Association des communes bernoises trois représentants ou représentantes au sein de la Commission de géoinformation. *
 
 11
 
@@ -655,6 +654,7 @@ Décision
 23.10.2019
 23.10.2019
 23.10.2019
+02.09.2020
 
 Entrée en vigueur
 01.01.2016
@@ -665,6 +665,17 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -680,6 +691,11 @@ Annexe 2
 Annexe 1
 Annexe 2
 Annexe 3
+Titre de l'acte législatif
+Art. 31 al. 2
+Annexe 1
+Annexe 2
+Annexe 3
 
 première version
 Contenu modifié
@@ -689,6 +705,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
 
 15-95
 18-098
@@ -698,6 +715,17 @@ Contenu modifié
 19-069
 19-069
 19-069
+20-088
+
+modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
+
+20-088
+20-088
+20-088
+20-088
 
 215.341.2
 
@@ -708,39 +736,65 @@ Elément
 
 Décision
 
-Texte législatif
-Annexe 1
-Annexe 1
-Annexe 2
-Annexe 2
-Annexe 2
-Annexe 3
-Annexe 3
-
-11.11.2015
-21.11.2018
-23.10.2019
-21.11.2018
-16.10.2019
-23.10.2019
-21.11.2018
-23.10.2019
-
-Entrée en vigueur
-01.01.2016
-01.01.2019
-01.01.2020
-01.01.2019
-01.01.2020
-01.01.2020
-01.01.2019
-01.01.2020
-
 Modification
 
 Référence ROB
 
+11.11.2015
+02.09.2020
+
+Entrée en vigueur
+01.01.2016
+01.11.2020
+
+Texte législatif
+Titre de l'acte législatif
+Art. 31 al. 2
+Annexe 1
+Annexe 1
+Annexe 1
+Annexe 2
+Annexe 2
+Annexe 2
+Annexe 2
+Annexe 3
+Annexe 3
+Annexe 3
+
 première version
+modifié
+
+15-95
+20-088
+
+02.09.2020
+21.11.2018
+23.10.2019
+02.09.2020
+21.11.2018
+16.10.2019
+23.10.2019
+02.09.2020
+21.11.2018
+23.10.2019
+02.09.2020
+
+01.11.2020
+01.01.2019
+01.01.2020
+01.11.2020
+01.01.2019
+01.01.2020
+01.01.2020
+01.11.2020
+01.01.2019
+01.01.2020
+01.11.2020
+
+modifié
+Contenu modifié
+Contenu modifié
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -749,14 +803,17 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
-15-95
+20-088
 18-098
 19-069
+20-088
 18-098
 19-081
 19-069
+20-088
 18-098
 19-069
+20-088
 
 1
 
@@ -764,7 +821,7 @@ Contenu modifié
 
 Annexe 1 à l’article 2, alinéa 1
 
-(état au 01.01.2020)
+(état au 01.11.2020)
 
 Service de téléchargement
 GRUDIS 3)
@@ -1338,7 +1395,7 @@ A
 
 
 
-beco
+OEE
 
 A
 
@@ -1762,7 +1819,7 @@ A
 
 
 LC
-OCEE
+OEE
 
 B
 A
@@ -1968,7 +2025,7 @@ selon l’article 13 de l’ordonnance du 18 décembre 2002 concernant le systè
 
 Annexe 2 à l’article 2, alinéa 2
 
-(état 01.01.2020)
+(état 01.11.2020)
 
 1-BE
 
@@ -2051,8 +2108,8 @@ RSB 821.1 art. 22
 RSB 821.1 art. 2 al. 3
 
 commune
-OCEE
-OCEE
+OEE
+OEE
 commune
 OED
 commune
@@ -2066,7 +2123,7 @@ commune
 
 OIG
 
-OCEE
+OEE
 
 OED
 OED
@@ -2475,7 +2532,7 @@ Service d’avis de tempête et de secours sur l’eau
 Vidéosurveillance dans le secteur public
 Fichier d’obstacles réseau routier concernant les transports spéciaux
 Communes à vocation touristique
-Cadastre des foyers beco
+Cadastre des foyers OEE
 
 OACOT
 Région
@@ -2487,8 +2544,8 @@ RSB 215.126.1 art. 7, 8, annexe I
 RSB 823.111 art. 6, 7, 11
 RSB 823.215.1
 
-beco
-beco
+OEC
+OEE
 
 66-BE
 
@@ -2506,12 +2563,12 @@ RSB 823.215.1
 RSB 823.111 art. 2 al. 2
 RSB 823.1 art. 8
 
-beco
+OEE
 
 OSSM
 OSSM
 
-beco
+OEE
 
 Cadastre RDPPF
 
@@ -2665,8 +2722,8 @@ RSB 941.11 art. 3
 RSB 923.111 art. 11, 11a
 RSB 426.11 art. 15 al. 3 lit. h, l
 
-beco
-beco
+OEC
+OEC
 
 A
 A
@@ -2674,8 +2731,8 @@ A
 
 
 
-beco
-beco
+OEC
+OEC
 OFDN
 
 A
@@ -2932,10 +2989,10 @@ A
 
 
 Région
-OCEE
+OEE
 d’aménagement ou conférence régionale
 commune
-OCEE
+OEE
 
 A
 
@@ -3148,7 +3205,7 @@ selon l’article 7 de la loi cantonale du 8 juin 2015 sur la géoinformation (L
 
 Annexe 3 à l’article 2, alinéa 3
 
-(état: 01.01.2020)
+(état: 01.11.2020)
 Catalogue des autres géodonnées d’importance cantonale
 Niveau d’autorisation
 d’accès
@@ -3161,8 +3218,8 @@ OIG
 OIG
 OIG
 OIG
-OCEE
-OCEE
+OEE
+OEE
 OPC
 
 A
@@ -3307,7 +3364,7 @@ Parquet général
 Cercles électoraux et circonscriptions politiques
 OGDP
 Régions des offices régionaux de placement (ORP)
-beco
+OAC
 Arrondissements de surveillance de la pêche
 OAN
 Divisions forestières
