@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122789/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Loi
 sur l'encouragement des fusions de communes (Loi sur les fusions de
 communes, LFCo)
-du 25.11.2004 (état au 01.01.2017)
+du 25.11.2004 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -37,8 +37,7 @@ c
 
 accroissement des capacités des communes,
 renforcement de l'autonomie communale,
-accomplissement efficace des prestations communales à des coûts
-avantageux.
+accomplissement efficace des prestations communales à des coûts avantageux.
 
 Art. 2
 Contrôle des effets et des résultats
@@ -55,13 +54,10 @@ communes mixtes
 1. Conditions *
 1
 L’aide financière peut être accordée sur demande
-a*
-b*
-c
-
-lorsque la fusion est achevée;
-que la nouvelle commune a une population résidante d'au moins 1000
+a * lorsque la fusion est achevée;
+b * que la nouvelle commune a une population résidante d'au moins 1000
 personnes et que
+c
 les ressources financières nécessaires (art. 8) sont disponibles.
 
 * Tableaux des modifications à la fin du document
@@ -73,9 +69,7 @@ les ressources financières nécessaires (art. 8) sont disponibles.
 
 2
 
-Sur requête motivée, une aide financière peut exceptionnellement être
-accordée si la nouvelle commune a une population résidante inférieure à 1000
-personnes. *
+Sur requête motivée, une aide financière peut exceptionnellement être accordée si la nouvelle commune a une population résidante inférieure à 1000 personnes. *
 3
 
 Les demandes sont traitées dans leur ordre d'arrivée.
@@ -109,8 +103,7 @@ ayant déjà bénéficié d’une aide financière lors d’une précédente fus
 pas prise en considération dans le calcul de la nouvelle aide financière.
 Art. 7a *
 
-Octroi aux paroisses de l’aide financière et de prestations
-complémentaires liées à des projets
+Octroi aux paroisses de l’aide financière et de prestations complémentaires liées à des projets
 1
 Lors de fusions de paroisses, une aide financière d’un montant allant jusqu’à
 200 000 francs par cas peut être accordée sur demande lorsque
@@ -121,10 +114,7 @@ la fusion est achevée, et que
 les ressources financières nécessaires (art. 8) sont disponibles.
 2
 Lors du calcul de l’aide financière au sens de l’alinéa 1, le service compétent
-de la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques tient compte de la situation financière des paroisses qui ont
-fusionné et du nombre de leurs paroissiens et paroissiennes. La procédure est
-régie par l’article 9.
+de la Direction de l’intérieur et de la justice tient compte de la situation financière des paroisses qui ont fusionné et du nombre de leurs paroissiens et paroissiennes. La procédure est régie par l’article 9. *
 1)
 
 RSB 631.1
@@ -137,9 +127,8 @@ RSB 631.1
 
 Le Conseil-exécutif peut verser aux paroisses désireuses de fusionner des
 prestations complémentaires d’un montant allant jusqu’à 50 000 francs par cas
-pour la préparation et la mise en œuvre des projets. Les prestations
-complémentaires accordées aux paroisses sont à la charge du crédit-cadre
-prévu à l’article 8, alinéa 2.
+pour la préparation et la mise en œuvre des projets. Les prestations complémentaires accordées aux paroisses sont à la charge du crédit-cadre prévu à
+l’article 8, alinéa 2.
 Art. 8
 Financement
 1
@@ -149,35 +138,28 @@ communes à charge du financement spécial «Fonds pour les cas spéciaux» au
 sens de l'article 49 LPFC.
 2
 
-En complément aux ressources prévues à l'alinéa 1, le Grand Conseil
-autorise un crédit-cadre à charge du compte de résultats. *
+En complément aux ressources prévues à l'alinéa 1, le Grand Conseil autorise un crédit-cadre à charge du compte de résultats. *
 Art. 9
 Procédure et compétences
 1
-Les communes désireuses de fusionner soumettent conjointement une
-demande d'aide financière au service compétent de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques.
+Les communes désireuses de fusionner soumettent conjointement une demande d'aide financière au service compétent de la Direction de l’intérieur et
+de la justice. *
 2
 
 Les communes concernées sont informées du montant de l'aide financière
 qu'elles peuvent escompter.
 3
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques accorde l'aide financière à la nouvelle commune
-dans les limites des ressources libérées par le Conseil-exécutif et le Grand
-Conseil. *
+Le service compétent de la Direction de l’intérieur et de la justice accorde
+l'aide financière à la nouvelle commune dans les limites des ressources libérées par le Conseil-exécutif et le Grand Conseil. *
 4
 
-La décision au sens de l'alinéa 3 est susceptible de recours devant la
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-qui statue en dernière instance cantonale. *
+La décision au sens de l'alinéa 3 est susceptible de recours devant la Direction de l’intérieur et de la justice qui statue en dernière instance cantonale. *
 Art. 10
 Dispositions transitoires
 1
-Une aide financière au sens de la présente loi peut être accordée
-rétroactivement aux communes qui ont fusionné avant son entrée en vigueur,
-mais après le 1er janvier 2003.
+Une aide financière au sens de la présente loi peut être accordée rétroactivement aux communes qui ont fusionné avant son entrée en vigueur, mais après
+le 1er janvier 2003.
 2
 
 Les communes qui ont obtenu une aide financière au sens de la présente loi
@@ -234,9 +216,12 @@ Décision
 23.09.2012
 23.09.2012
 28.11.2013
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2005
 01.01.2009
 01.01.2009
@@ -257,6 +242,10 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -284,6 +273,10 @@ Art. 7a
 Art. 9 al. 3
 Art. 12
 Art. 8 al. 2
+Art. 7a al. 2
+Art. 9 al. 1
+Art. 9 al. 3
+Art. 9 al. 4
 
 première version
 modifié
@@ -304,6 +297,10 @@ modifié
 introduit
 modifié
 titre modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 
 05-28
@@ -326,6 +323,10 @@ modifié
 12-83
 12-83
 14-88
+20-091
+20-091
+20-091
+20-091
 
 170.12
 
@@ -350,8 +351,12 @@ Art. 5
 Art. 6
 Art. 7
 Art. 7a
+Art. 7a al. 2
 Art. 8 al. 2
+Art. 9 al. 1
 Art. 9 al. 3
+Art. 9 al. 3
+Art. 9 al. 4
 Art. 9 al. 4
 Art. 9 al. 4
 Art. 10 al. 2
@@ -371,15 +376,18 @@ Art. 12
 23.09.2012
 23.09.2012
 23.09.2012
+02.09.2020
 28.11.2013
+02.09.2020
 23.09.2012
+02.09.2020
 10.04.2008
 29.10.2008
+02.09.2020
 24.03.2010
 23.09.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.06.2005
 01.01.2013
 01.01.2013
@@ -394,10 +402,14 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2017
+01.11.2020
 01.01.2013
+01.11.2020
 01.01.2009
 01.01.2009
+01.11.2020
 01.11.2010
 01.01.2013
 
@@ -423,6 +435,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 titre modifié
 
@@ -440,9 +456,13 @@ titre modifié
 12-83
 12-83
 12-83
+20-091
 14-88
+20-091
 12-83
+20-091
 08-109
 08-123
+20-091
 10-75
 12-83
