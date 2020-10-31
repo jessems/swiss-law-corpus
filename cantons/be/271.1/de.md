@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/120369/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung
 und zur Jugendstrafprozessordnung (EG ZSJ)
-vom 11.06.2009 (Stand 01.12.2018)
+vom 11.06.2009 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 3 ff. der Schweizerischen Zivilprozessordnung vom
@@ -80,7 +80,7 @@ und 4 GSOG geführt werden.
 
 Die Aufbewahrung der Akten der Zivil- und Strafgerichte, des Jugendgerichts
 sowie der Staatsanwaltschaft erfolgt nach den Bestimmungen des Gesetzes
-vom 31. März 2009 über die Archivierung (ArchG) 3).
+vom 31. März 2009 über die Archivierung (ArchG)3).
 Art. 4
 
 Aufbewahrung, Verwendung und Vernichtung von Daten der
@@ -169,7 +169,7 @@ BSG 101.1
 4
 
 Als einzige kantonale Instanz entscheidet es über Beschwerden gegen Verfügungen des kantonalen Handelsregisteramtes (Art. 165 der eidgenössischen
-Handelsregisterverordnung vom 17. Oktober 2007 [HRegV] 2)).
+Handelsregisterverordnung vom 17. Oktober 2007 [HRegV]2)).
 Art. 7
 Handelsgericht
 1
@@ -1069,7 +1069,7 @@ vier Laienrichterinnen oder -richtern.
 Art. 58
 Vertretung der Anklage (Art. 337 StPO)
 1
-Die persönliche Vertretung der Anklage obliegt in der Regel der Staatsanwäl tin oder dem Staatsanwalt, die oder der die Untersuchung geführt hat.
+Die persönliche Vertretung der Anklage obliegt in der Regel der Staatsanwältin oder dem Staatsanwalt, die oder der die Untersuchung geführt hat.
 2
 
 Die Leitung der kantonalen oder der regionalen Staatsanwaltschaft kann im
@@ -1132,8 +1132,7 @@ Art. 61a *
 Verfahren bei selbstständigen nachträglichen Entscheiden (Art.
 363 ff. StPO)
 1
-Die zuständige Stelle der Polizei- und Militärdirektion hat im Verfahren bei
-selbstständigen nachträglichen richterlichen Entscheiden Parteistellung mit vollen Parteirechten.
+Die zuständige Stelle der Sicherheitsdirektion hat im Verfahren bei selbstständigen nachträglichen richterlichen Entscheiden Parteistellung mit vollen Parteirechten. *
 
 3.8 Rechtsmittel
 Art. 62
@@ -1237,17 +1236,15 @@ Freiheitsstrafen und strafrechtliche Massnahmen (Art. 439
 StPO) *
 1
 Für den Vollzug von Freiheitsstrafen und strafrechtlichen Massnahmen ist die
-zuständige Stelle der Polizei- und Militärdirektion verantwortlich. *
+zuständige Stelle der Sicherheitsdirektion verantwortlich. *
 2
 
 Der Vollzug richtet sich nach dem JVG. *
 
 3
 
-Die zuständige Stelle der Polizei- und Militärdirektion trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das
-Bundesrecht oder das kantonale Recht ausdrücklich einem Gericht vorbehalten
-werden. Sie ist namentlich zuständig in folgenden Fällen des Schweizerischen
-Strafgesetzbuchs:
+Die zuständige Stelle der Sicherheitsdirektion trifft die in diesem Bereich notwendigen nachträglichen Anordnungen, soweit diese nicht durch das Bundesrecht oder das kantonale Recht ausdrücklich einem Gericht vorbehalten werden. Sie ist namentlich zuständig in folgenden Fällen des Schweizerischen
+Strafgesetzbuchs: *
 a*
 b
 c
@@ -1296,8 +1293,8 @@ Art. 64b Abs. 1 Bst. b: Antrag auf Anordnung einer stationären therapeutischen 
 v1 * Art. 67 Abs. 6: Antrag auf Verlängerung des Tätigkeitsverbots,
 v2 * Art. 67b Abs. 3: Einsatz von technischen Geräten,
 v3 * Art. 67b Abs. 5: Antrag auf Verlängerung des Kontakt- und Rayonverbots,
-v4 * Art. 67c Abs. 7: Aufhebung oder Neuanordnung der Bewährungshilfe, sofern diese von der zuständigen Stelle der Polizei- und Militärdirektion
-angeordnet wurde,
+v4 * Art. 67c Abs. 7: Aufhebung oder Neuanordnung der Bewährungshilfe, sofern diese von der zuständigen Stelle der Sicherheitsdirektion angeordnet
+wurde,
 v5 * Art. 67d Abs. 1: Antrag auf Erweiterung des Verbots oder auf Anordnung
 eines zusätzlichen Verbots,
 v6 * Art. 67d Abs. 2: Antrag auf nachträgliche Anordnung des Verbots,
@@ -1385,9 +1382,10 @@ Die Berechtigung, ein Begnadigungsgesuch zu stellen, bestimmt sich nach
 Artikel 382 StGB.
 2
 
-Das Begnadigungsgesuch ist schriftlich an die zuständige Stelle der Polizeiund Militärdirektion zu richten. Diese trifft die notwendigen Anordnungen und
-holt beim urteilenden Gericht oder bei der Staatsanwaltschaft die Verfahrensakten ein. Soweit erforderlich wirkt die Gesuchstellerin oder der Gesuchsteller
-an der Feststellung des Sachverhalts mit. *
+Das Begnadigungsgesuch ist schriftlich an die zuständige Stelle der Sicherheitsdirektion zu richten. Diese trifft die notwendigen Anordnungen und holt
+beim urteilenden Gericht oder bei der Staatsanwaltschaft die Verfahrensakten
+ein. Soweit erforderlich wirkt die Gesuchstellerin oder der Gesuchsteller an der
+Feststellung des Sachverhalts mit. *
 Art. 76
 Aufschiebende Wirkung
 1
@@ -1396,8 +1394,7 @@ Das Begnadigungsgesuch hat keine aufschiebende Wirkung.
 
 Steht der Vollzug einer Freiheitsstrafe bis zu sechs Monaten in Frage und
 handelt es sich um das erste Begnadigungsgesuch, gewährt die zuständige
-Stelle der Polizei- und Militärdirektion auf Antrag der verurteilten Person hin in
-der Regel Aufschub. Der Aufschub ist ausgeschlossen, wenn die Freiheitsstrafe bereits angetreten worden ist. *
+Stelle der Sicherheitsdirektion auf Antrag der verurteilten Person hin in der Regel Aufschub. Der Aufschub ist ausgeschlossen, wenn die Freiheitsstrafe bereits angetreten worden ist. *
 Art. 77
 Umfang und Wirkung des Entscheids
 1
@@ -2125,6 +2122,12 @@ Beschluss
 23.01.2018
 23.01.2018
 23.01.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 38
 Inkrafttreten
@@ -2163,6 +2166,12 @@ Inkrafttreten
 01.12.2018
 01.12.2018
 01.12.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 69 Abs. 3, r
@@ -2200,6 +2209,12 @@ Art. 69 Abs. 2
 Art. 69 Abs. 3, a
 Art. 69 Abs. 4
 Art. 90
+Art. 61a Abs. 1
+Art. 69 Abs. 1
+Art. 69 Abs. 3
+Art. 69 Abs. 3, v4
+Art. 75 Abs. 2
+Art. 76 Abs. 2
 
 Änderung
 geändert
@@ -2237,6 +2252,12 @@ geändert
 aufgehoben
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 17-038
@@ -2274,6 +2295,12 @@ BAG-Fundstelle
 18-074
 18-074
 18-074
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 
 39
 
@@ -2310,19 +2337,19 @@ Art. 46b
 Art. 48 Abs. 1
 Art. 55 Abs. 3
 Art. 61a
+Art. 61a Abs. 1
 Art. 63 Abs. 1
 Art. 64
 Art. 67 Abs. 1
 Art. 69
 Art. 69 Abs. 1
+Art. 69 Abs. 1
 Art. 69 Abs. 2
+Art. 69 Abs. 3
 Art. 69 Abs. 3, a
 Art. 69 Abs. 3, f
 Art. 69 Abs. 3, g
 Art. 69 Abs. 3, h
-Art. 69 Abs. 3, l
-Art. 69 Abs. 3, q
-Art. 69 Abs. 3, r
 
 Beschluss
 11.06.2009
@@ -2393,17 +2420,17 @@ BAG-Fundstelle
 20.11.2012
 29.11.2016
 23.01.2018
+02.09.2020
 29.11.2016
 29.11.2016
 29.11.2016
 23.01.2018
 23.01.2018
+02.09.2020
 23.01.2018
+02.09.2020
 23.01.2018
 29.11.2016
-29.11.2016
-29.11.2016
-01.02.2012
 29.11.2016
 29.11.2016
 
@@ -2424,17 +2451,17 @@ BAG-Fundstelle
 01.06.2013
 01.10.2017
 01.12.2018
+01.11.2020
 01.10.2017
 01.10.2017
 01.10.2017
 01.12.2018
 01.12.2018
+01.11.2020
 01.12.2018
+01.11.2020
 01.12.2018
 01.10.2017
-01.10.2017
-01.10.2017
-01.01.2013
 01.10.2017
 01.10.2017
 
@@ -2456,17 +2483,17 @@ geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 Titel geändert
 geändert
 Titel geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 13-23
@@ -2486,28 +2513,32 @@ geändert
 13-23
 17-038
 18-074
+20-088
 17-038
 17-038
 17-038
 18-074
 18-074
+20-088
 18-074
+20-088
 18-074
 17-038
-17-038
-17-038
-12-47
 17-038
 17-038
 
 271.1
 Element
+Art. 69 Abs. 3, l
+Art. 69 Abs. 3, q
+Art. 69 Abs. 3, r
 Art. 69 Abs. 3, s
 Art. 69 Abs. 3, t
 Art. 69 Abs. 3, u
 Art. 69 Abs. 3, v1
 Art. 69 Abs. 3, v2
 Art. 69 Abs. 3, v3
+Art. 69 Abs. 3, v4
 Art. 69 Abs. 3, v4
 Art. 69 Abs. 3, v5
 Art. 69 Abs. 3, v6
@@ -2526,6 +2557,8 @@ Art. 71 Abs. 1, d
 Art. 71 Abs. 2
 Art. 71 Abs. 3
 Art. 75 Abs. 2
+Art. 75 Abs. 2
+Art. 76 Abs. 2
 Art. 76 Abs. 2
 Art. 82 Abs. 2
 Art. 87 Abs. 2, a
@@ -2540,6 +2573,7 @@ Art. 94 Abs. 4
 
 40
 Beschluss
+01.02.2012
 29.11.2016
 29.11.2016
 29.11.2016
@@ -2547,6 +2581,9 @@ Beschluss
 29.11.2016
 29.11.2016
 29.11.2016
+29.11.2016
+29.11.2016
+02.09.2020
 29.11.2016
 29.11.2016
 29.11.2016
@@ -2564,7 +2601,9 @@ Beschluss
 29.11.2016
 29.11.2016
 29.11.2016
+02.09.2020
 29.11.2016
+02.09.2020
 20.11.2012
 29.11.2016
 20.11.2012
@@ -2577,6 +2616,7 @@ Beschluss
 20.11.2012
 
 Inkrafttreten
+01.01.2013
 01.10.2017
 01.10.2017
 01.10.2017
@@ -2584,6 +2624,9 @@ Inkrafttreten
 01.10.2017
 01.10.2017
 01.10.2017
+01.10.2017
+01.10.2017
+01.11.2020
 01.10.2017
 01.10.2017
 01.10.2017
@@ -2601,7 +2644,9 @@ Inkrafttreten
 01.10.2017
 01.10.2017
 01.10.2017
+01.11.2020
 01.10.2017
+01.11.2020
 01.06.2013
 01.10.2017
 01.06.2013
@@ -2615,12 +2660,16 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2642,15 +2691,18 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
+geändert
+eingefügt
+eingefügt
 geändert
 Titel geändert
+geändert
 Titel geändert
 geändert
 
 BAG-Fundstelle
+12-47
 17-038
 17-038
 17-038
@@ -2658,6 +2710,9 @@ BAG-Fundstelle
 17-038
 17-038
 17-038
+17-038
+17-038
+20-088
 17-038
 17-038
 17-038
@@ -2675,7 +2730,9 @@ BAG-Fundstelle
 17-038
 17-038
 17-038
+20-088
 17-038
+20-088
 13-23
 17-038
 13-23
