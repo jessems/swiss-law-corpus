@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.010"
 title: "Verordnung zum Jagdgesetz"
 lang: "de"
-version: "2016-02-01"
-source: "https://www.lexfind.ch/tolv/2519/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/227123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/833"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung zum Jagdgesetz *
 (JaV)
-vom 13. Juni 1989 (Stand 1. Februar 2016)
+vom 13. Juni 1989 (Stand 1. November 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 27 Abs. 1 der Kantonsverfassung vom 24. Wintermonat
 1872 und Art. 3 Abs. 1 des Jagdgesetzes vom 30. April 1989 (JaG), *
@@ -54,8 +54,9 @@ Säugetiere und Vögel vom 29. Februar 1988, JSV);
 
 Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-1
 * vgl. Änderungstabelle am Schluss des Erlasses
+
+1
 
 922.010
 f)
@@ -695,7 +696,6 @@ Als unweidmännisch sind insbesondere verboten:
 a)
 
 Schüsse aus spitzem Winkel von hinten;
-
 11
 
 922.010
@@ -827,6 +827,15 @@ Motorfahrrädern ist verboten.
 
 Kanton Appenzell Innerrhoden
 
+Der Betrieb von unbemannten Luftfahrzeugen wie Drohnen mit einem
+Fluggewicht von weniger als 30kg ist im Gebiet gemäss Karte im Anhang
+verboten; vorbehalten sind der Betrieb in Ausübung gesetzlicher Aufgaben
+wie des Katastrophen- und Personenschutzes sowie bewilligte Flüge, die
+der Bewirtschaftung des fraglichen Gebiets, der gewerblichen Nutzung, der
+Berichterstattung oder wissenschaftlichen Zwecken dienen. Die Bewilligung
+ist mitzuführen und den Jagdpolizeiorganen auf Verlangen vorzuweisen. 1) *
+2a
+
 Zum Schutze von Einstandsgebieten des Wildes kann die Standeskommission nach Anhörung des Standortbezirks örtlich und zeitlich begrenzte Bejagungsverbote erlassen. Aus dem gleichen Grund kann sie das Skifahren,
 Langlaufen und dergleichen beschränken. *
 3
@@ -837,7 +846,7 @@ Schutzmassnahmen anordnen oder Ruhezonen erlassen. *
 
 5
 
-Die systematische Suche nach Abwurfstangen ist verboten. *
+Die systematische Suche nach Abwurfstangen ist verboten.2) *
 
 Art. 38
 
@@ -870,19 +879,24 @@ Für die Errichtung von Wildfütterungsstellen sowie von Salzstellen ist das
 Einverständnis des Grundeigentümers, des Oberforstamtes und der Jagdverwaltung erforderlich.
 1
 
+1)
+2)
+
+14
+
+Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
+Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
+
+Kanton Appenzell Innerrhoden
 Art. 41
+
+922.010
 
 Jagende Hunde und streunende Katzen
 
 Hunde, die unberechtigt dem Wild nachstellen, sowie streunende Katzen
 dürfen vom Wildhüter und von diesem Beauftragten erlegt werden.
 1
-
-14
-
-Kanton Appenzell Innerrhoden
-
-922.010
 
 VI. Wildschaden
 Art. 42
@@ -941,10 +955,19 @@ Art. 46 *
 
 Rechte und Pflichten der Jagdpolizei
 
-Die Jagdpolizeiorgane sind berechtigt, zu Kontrollzwecken eine Person anzuhalten, sich die Ausweise vorzeigen zu lassen und zweckdienliche Personen- und Sachdurchsuchungen vorzunehmen. Sie sind befugt, zur Abwendung einer Gefahr Wild, Waffen und Jagdgeräte zu beschlagnahmen und
-bei Verdacht auf ein Jagddelikt angehaltene Personen bis zum Eintreffen
-der Kantonspolizei festzuhalten.
+Die Jagdpolizeiorgane sind berechtigt, zu Kontrollzwecken eine Person anzuhalten, sich die Ausweise vorzeigen zu lassen und zweckdienliche Personen- und Sachdurchsuchungen vorzunehmen. *
 1
+
+Sie sind befugt, zur Abwendung einer Gefahr Wild, Waffen und Jagdgeräte
+sicherzustellen und bei Verdacht auf ein Jagddelikt angehaltene Personen
+bis zum Eintreffen der Kantonspolizei festzuhalten. *
+2
+
+Sie können verbotenerweise verwendete unbemannte Luftfahrzeuge wie
+Drohnen sicherstellen; in diesem Zusammenhang angehaltene Personen
+können sie bis zum Eintreffen der Kantonspolizei anhalten, wenn diese sich
+nicht ausweisen oder keine zweckdienlichen Personenangaben machen. *
+3
 
 Art. 47
 
@@ -967,19 +990,18 @@ Die Jagdverwaltung bezeichnet die Fälle, in denen das Wild dem Erleger
 unter Entrichtung einer Gebühr und unter Anrechnung an das Abschusskontingent verbleibt. Im übrigen gilt Art. 31 Abs. 1 dieser Verordnung. *
 2
 
+16
+
+Kanton Appenzell Innerrhoden
 Art. 49
+
+922.010
 
 Säugende Tiere
 
 Besteht ein Irrtum im Abschuss eines säugenden (führenden) Tieres, und
 anerkennt der Erleger den Kontrollbefund über den Milchgehalt des Gesäuges nicht, so ist eine Gesäugehälfte wissenschaftlich begutachten zu lassen.
 1
-
-16
-
-Kanton Appenzell Innerrhoden
-
-922.010
 
 Bestätigt der Befund den Milchgehalt, trägt der Erleger die Kosten der Begutachtung, andernfalls werden sie zulasten des Jagdregals vom Kanton
 übernommen.
@@ -1024,24 +1046,27 @@ Art. 52
 Beschlagnahme von Waffen und Geräten
 
 Die zur Jagdausübung verbotenerweise verwendeten Waffen und Geräte
-sind zu beschlagnahmen.
+werden von der Strafverfolgungsbehörde beschlagnahmt; verbotenerweise
+verwendete unbemannte Luftfahrzeuge können beschlagnahmt werden. *
 1
 
 In schweren oder wiederholten Fällen von Jagdvergehen oder Jagdübertretungen kann die Strafbehörde auch nicht verbotene Waffen und Geräte einziehen.
 2
+
+17
+
+922.010
+
+Kanton Appenzell Innerrhoden
 
 Für die Rückgabe der Waffen und Geräte sowie allfällig damit verbundene
 Bedingungen gilt Art. 267 der Schweizerischen Strafprozessordnung vom
 5. Oktober 2007 (StPO) sinngemäss. *
 3
 
-17
-
-922.010
 Art. 53 *
 1
 
-Kanton Appenzell Innerrhoden
 Verfahren
 
 Das Verfahren richtet sich nach der Strafprozessgesetzgebung.
@@ -1082,7 +1107,6 @@ welcher über den Fortbestand des vorläufigen Entzuges unverzüglich entscheide
 
 XI. Rechtspflege
 Art. 57 *
-
 18
 
 …
@@ -1111,7 +1135,7 @@ Art. 60 *
 Inkrafttreten
 
 Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem
-Vorbehalt der Genehmigung des Bundesrates1) in Kraft.
+Vorbehalt der Genehmigung des Bundesrates1) in Kraft. *
 1
 
 Art. 61 *
@@ -1121,7 +1145,8 @@ Art. 61 *
 …
 
 Vom Bundesrat genehmigt am 30. April 1991. Revisionen vom 22. Juni 2015 und
-1. Februar 2016 vom Bund am … genehmigt.
+1. Februar 2016 vom Bund genehmigt. Revision vom 19. November 2020 (Art. 37
+Abs. 2a und Abs. 5) vom Bundesrat am 15. Februar 2021 genehmigt.
 
 19
 
@@ -2151,7 +2176,102 @@ geändert
 
 -
 
+19.10.2020
+
+01.11.2020
+
+Art. 37 Abs. 2a
+
+eingefügt
+
+2020-36
+
 22
+
+922.010
+
+Kanton Appenzell Innerrhoden
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+19.10.2020
+
+01.11.2020
+
+Art. 37 Abs. 5
+
+geändert
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Art. 46 Abs. 1
+
+geändert
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Art. 46 Abs. 2
+
+eingefügt
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Art. 46 Abs. 3
+
+eingefügt
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Art. 52 Abs. 1
+
+geändert
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Art. 60 Abs. 1
+
+geändert
+
+2020-36
+
+19.10.2020
+
+01.11.2020
+
+Anhang E922.010
+
+eingefügt
+
+2020-36
+
+23
 
 922.010
 
@@ -2478,12 +2598,11 @@ eingefügt
 
 -
 
-23
+24
 
 922.010
 
 Kanton Appenzell Innerrhoden
-
 Element
 
 Beschluss
@@ -2834,11 +2953,12 @@ geändert
 
 -
 
-24
+25
 
 922.010
 
 Kanton Appenzell Innerrhoden
+
 Element
 
 Beschluss
@@ -2879,6 +2999,16 @@ geändert
 
 -
 
+Art. 37 Abs. 2a
+
+19.10.2020
+
+01.11.2020
+
+eingefügt
+
+2020-36
+
 Art. 37 Abs. 3
 
 22.06.2015
@@ -2918,6 +3048,16 @@ Art. 37 Abs. 5
 eingefügt
 
 -
+
+Art. 37 Abs. 5
+
+19.10.2020
+
+01.11.2020
+
+geändert
+
+2020-36
 
 Art. 38 Abs. 1
 
@@ -2979,6 +3119,36 @@ geändert
 
 -
 
+Art. 46 Abs. 1
+
+19.10.2020
+
+01.11.2020
+
+geändert
+
+2020-36
+
+Art. 46 Abs. 2
+
+19.10.2020
+
+01.11.2020
+
+eingefügt
+
+2020-36
+
+Art. 46 Abs. 3
+
+19.10.2020
+
+01.11.2020
+
+eingefügt
+
+2020-36
+
 Art. 48
 
 25.03.2002
@@ -3018,6 +3188,16 @@ Art. 51 Abs. 4
 geändert
 
 -
+
+Art. 52 Abs. 1
+
+19.10.2020
+
+01.11.2020
+
+geändert
+
+2020-36
 
 Art. 52 Abs. 3
 
@@ -3129,6 +3309,21 @@ geändert
 
 -
 
+26
+
+922.010
+
+Kanton Appenzell Innerrhoden
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 59
 
 25.10.2004
@@ -3148,6 +3343,16 @@ Art. 60
 geändert
 
 -
+
+Art. 60 Abs. 1
+
+19.10.2020
+
+01.11.2020
+
+geändert
+
+2020-36
 
 Art. 61
 
@@ -3179,4 +3384,17 @@ aufgehoben
 
 -
 
-25
+Anhang E922.010
+
+19.10.2020
+
+01.11.2020
+
+eingefügt
+
+2020-36
+
+27
+
+Anhang
+Gebiet Drohnenflugverbot
