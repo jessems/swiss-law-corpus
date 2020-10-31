@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "922.010"
 title: "Verordnung zum Jagdgesetz"
 lang: "de"
-version: "2016-02-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/922.010/versions/1578/show_as_json"
+version: "2020-11-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/922.010/versions/2116/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/833"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Jagdgesetz \*
 
 (JaV)
 
-vom 13.06.1989 (Stand 01.02.2016)
+vom 13.06.1989 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -365,11 +365,13 @@ beschliesst:
 
 <sup>2</sup> Veranstaltungen sportlicher oder anderer Natur, die nachhaltige Störungen des Wildes oder dessen Lebensraumes hervorrufen können, sind bewilligungspflichtig. Das Befahren von Wald und Weide mit Motorrädern und Motorfahrrädern ist verboten.
 
+<sup>2a</sup> Der Betrieb von unbemannten Luftfahrzeugen wie Drohnen mit einem Fluggewicht von weniger als 30kg ist im Gebiet gemäss Karte im Anhang verboten; vorbehalten sind der Betrieb in Ausübung gesetzlicher Aufgaben wie des Katastrophen- und Personenschutzes sowie bewilligte Flüge, die der Bewirtschaftung des fraglichen Gebiets, der gewerblichen Nutzung, der Berichterstattung oder wissenschaftlichen Zwecken dienen. Die Bewilligung ist mitzuführen und den Jagdpolizeiorganen auf Verlangen vorzuweisen. [^2] \*
+
 <sup>3</sup> Zum Schutze von Einstandsgebieten des Wildes kann die Standeskommission nach Anhörung des Standortbezirks örtlich und zeitlich begrenzte Bejagungsverbote erlassen. Aus dem gleichen Grund kann sie das Skifahren, Langlaufen und dergleichen beschränken. \*
 
 <sup>4</sup> Treten wiederholt Störungen des Wildes auf, kann die Standeskommission Schutzmassnahmen anordnen oder Ruhezonen erlassen. \*
 
-<sup>5</sup> Die systematische Suche nach Abwurfstangen ist verboten. \*
+<sup>5</sup> Die systematische Suche nach Abwurfstangen ist verboten.[^3] \*
 
 ###### Art. 38 Schutzgebiete
 
@@ -423,7 +425,11 @@ beschliesst:
 
 ###### Art. 46 \* Rechte und Pflichten der Jagdpolizei
 
-<sup>1</sup> Die Jagdpolizeiorgane sind berechtigt, zu Kontrollzwecken eine Person anzuhalten, sich die Ausweise vorzeigen zu lassen und zweckdienliche Personen- und Sachdurchsuchungen vorzunehmen. Sie sind befugt, zur Abwendung einer Gefahr Wild, Waffen und Jagdgeräte zu beschlagnahmen und bei Verdacht auf ein Jagddelikt angehaltene Personen bis zum Eintreffen der Kantonspolizei festzuhalten.
+<sup>1</sup> Die Jagdpolizeiorgane sind berechtigt, zu Kontrollzwecken eine Person anzuhalten, sich die Ausweise vorzeigen zu lassen und zweckdienliche Personen- und Sachdurchsuchungen vorzunehmen. \*
+
+<sup>2</sup> Sie sind befugt, zur Abwendung einer Gefahr Wild, Waffen und Jagdgeräte sicherzustellen und bei Verdacht auf ein Jagddelikt angehaltene Personen bis zum Eintreffen der Kantonspolizei festzuhalten. \*
+
+<sup>3</sup> Sie können verbotenerweise verwendete unbemannte Luftfahrzeuge wie Drohnen sicherstellen; in diesem Zusammenhang angehaltene Personen können sie bis zum Eintreffen der Kantonspolizei anhalten, wenn diese sich nicht ausweisen oder keine zweckdienlichen Personenangaben machen. \*
 
 ###### Art. 47 Auskunftspflicht
 
@@ -461,7 +467,7 @@ beschliesst:
 
 ###### Art. 52 Beschlagnahme von Waffen und Geräten
 
-<sup>1</sup> Die zur Jagdausübung verbotenerweise verwendeten Waffen und Geräte sind zu beschlagnahmen.
+<sup>1</sup> Die zur Jagdausübung verbotenerweise verwendeten Waffen und Geräte werden von der Strafverfolgungsbehörde beschlagnahmt; verbotenerweise verwendete unbemannte Luftfahrzeuge können beschlagnahmt werden. \*
 
 <sup>2</sup> In schweren oder wiederholten Fällen von Jagdvergehen oder Jagdübertretungen kann die Strafbehörde auch nicht verbotene Waffen und Geräte einziehen.
 
@@ -503,11 +509,15 @@ beschliesst:
 
 ###### Art. 60 \* Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt der Genehmigung des Bundesrates[^2] in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Annahme durch den Grossen Rat unter dem Vorbehalt der Genehmigung des Bundesrates[^4] in Kraft. \*
 
 ###### Art. 61 \* …
 
 cGS -
+
+# Anhänge
+
+- [Anhang E922.010: Anhang Karte Drohnenflugverbot AI](https://ai.clex.ch/api/annex_document_dictionaries/207)
 
 # Änderungstabelle – Nach Beschluss
 
@@ -611,6 +621,14 @@ cGS -
 | 22.06.2015 | 22.06.2015 | Art. 46 | geändert | - |
 | 22.06.2015 | 22.06.2015 | Art. 61 | aufgehoben | - |
 | 01.02.2016 | 01.02.2016 | Art. 37 Abs. 3 | geändert | - |
+| 19.10.2020 | 01.11.2020 | Art. 37 Abs. 2a | eingefügt | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 37 Abs. 5 | geändert | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 46 Abs. 1 | geändert | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 46 Abs. 2 | eingefügt | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 46 Abs. 3 | eingefügt | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 52 Abs. 1 | geändert | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Art. 60 Abs. 1 | geändert | 2020-36 |
+| 19.10.2020 | 01.11.2020 | Anhang E922.010 | eingefügt | 2020-36 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -684,20 +702,26 @@ cGS -
 | Art. 33 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 33 | 22.06.2015 | 22.06.2015 | geändert | - |
 | Art. 35 Abs. 1 | 22.06.2015 | 22.06.2015 | geändert | - |
+| Art. 37 Abs. 2a | 19.10.2020 | 01.11.2020 | eingefügt | 2020-36 |
 | Art. 37 Abs. 3 | 22.06.2015 | 22.06.2015 | geändert | - |
 | Art. 37 Abs. 3 | 01.02.2016 | 01.02.2016 | geändert | - |
 | Art. 37 Abs. 4 | 25.03.2002 | 25.03.2002 | eingefügt | - |
 | Art. 37 Abs. 5 | 25.03.2002 | 25.03.2002 | eingefügt | - |
+| Art. 37 Abs. 5 | 19.10.2020 | 01.11.2020 | geändert | 2020-36 |
 | Art. 38 Abs. 1 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 39 | 22.06.2015 | 22.06.2015 | Titel geändert | - |
 | Art. 39 Abs. 2 | 22.06.2015 | 22.06.2015 | aufgehoben | - |
 | Art. 40 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 42 Abs. 4 | 25.03.2002 | 25.03.2002 | eingefügt | - |
 | Art. 46 | 22.06.2015 | 22.06.2015 | geändert | - |
+| Art. 46 Abs. 1 | 19.10.2020 | 01.11.2020 | geändert | 2020-36 |
+| Art. 46 Abs. 2 | 19.10.2020 | 01.11.2020 | eingefügt | 2020-36 |
+| Art. 46 Abs. 3 | 19.10.2020 | 01.11.2020 | eingefügt | 2020-36 |
 | Art. 48 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 48 Abs. 2 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 50 Abs. 2 | 25.03.2002 | 25.03.2002 | geändert | - |
 | Art. 51 Abs. 4 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 52 Abs. 1 | 19.10.2020 | 01.11.2020 | geändert | 2020-36 |
 | Art. 52 Abs. 3 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 52 Abs. 3 | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 53 | 25.10.2004 | 25.10.2004 | geändert | - |
@@ -711,9 +735,13 @@ cGS -
 | Art. 58 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 59 | 25.10.2004 | 25.10.2004 | aufgehoben | - |
 | Art. 60 | 25.10.2004 | 25.10.2004 | geändert | - |
+| Art. 60 Abs. 1 | 19.10.2020 | 01.11.2020 | geändert | 2020-36 |
 | Art. 61 | 25.03.2002 | 25.03.2002 | eingefügt | - |
 | Art. 61 | 25.10.2004 | 25.10.2004 | geändert | - |
 | Art. 61 | 22.06.2015 | 22.06.2015 | aufgehoben | - |
+| Anhang E922.010 | 19.10.2020 | 01.11.2020 | eingefügt | 2020-36 |
 
 [^1]: Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-[^2]: Vom Bundesrat genehmigt am 30. April 1991. Revisionen vom 22. Juni 2015 und 1. Februar 2016 vom Bund am … genehmigt.
+[^2]: Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
+[^3]: Revision vom 19. November 2020 vom Bundesrat genehmigt am 15. Februar 2021
+[^4]: Vom Bundesrat genehmigt am 30. April 1991. Revisionen vom 22. Juni 2015 und 1. Februar 2016 vom Bund genehmigt. Revision vom 19. November 2020 (Art. 37 Abs. 2a und Abs. 5) vom Bundesrat am 15. Februar 2021 genehmigt.
