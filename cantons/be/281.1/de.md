@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "281.1"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120153/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253534/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21750"
 format: "pdf"
 ---
@@ -15,18 +15,17 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und
 Konkurs (EGSchKG)
-vom 16.03.1995 (Stand 01.01.2019)
+vom 16.03.1995 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung der Artikel 1, 2 Absatz 5, 3, 13 Absatz 1, 20a Absatz 3, 23 und 24
-des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und Konkurs
-(SchKG)1),
+in Ausführung der Artikel 1, 2 Absatz 5, 3, 13 Absatz 1, 20a Absatz 3, 23 und
+24 des Bundesgesetzes vom 11. April 1889 über Schuldbetreibung und
+Konkurs (SchKG)1),
 auf Antrag des Regierungsrates, *
 beschliesst:
 
 1 Organisation der Betreibungs- und Konkursämter
-Art. 1 *
-Betreibungs- und Konkursregionen
+Art. 1 * Betreibungs- und Konkursregionen
 1
 Die Regionen für die Durchführung der Schuldbetreibung und der Konkurse
 entsprechen den Verwaltungsregionen des Kantons:
@@ -42,13 +41,13 @@ Oberaargau-Emmental2),
 Bern-Mittelland,
 Oberland.
 
-Art. 2
-Sitz
+Art. 2 Sitz
 1
-Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Sitz der Betreibungs- und Konkursämter. *
+Die Direktion für Inneres und Justiz bestimmt den Sitz der Betreibungs- und
+Konkursämter. *
 2
 
-Zur Durchführung der Betreibungen und Konkurse können die Betreibungsund Konkursämter Dienststellen unterhalten. Die Justiz-, Gemeinde- und Kirchendirektion bestimmt die Standorte der Dienststellen. *
+Zur Durchführung der Betreibungen und Konkurse können die Betreibungsund Konkursämter Dienststellen unterhalten. Die Direktion für Inneres und Justiz bestimmt die Standorte der Dienststellen. *
 3
 
 …*
@@ -69,41 +68,30 @@ Richtig: Emmental-Oberaargau
 
 2
 
-Art. 3
-Organisationsreglement
+Art. 3 Organisationsreglement
 1
 Die Betreibungs- und Konkursbeamtin oder der Betreibungs- und Konkursbeamte legt den für die ordnungsgemässe Durchführung der Betreibungen und
 Konkurse in der Region zweckmässigen Einsatz des Personals und der Mittel
 in einem Organisationsreglement fest.
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion genehmigt die regionalen Organisationsreglemente. Sie kann dabei ergänzende und abweichende Regelungen treffen. *
-Art. 4 *
-
-…
-
-Art. 5 *
-Ernennung, Fähigkeitsausweis
+Die Direktion für Inneres und Justiz genehmigt die regionalen Organisationsreglemente. Sie kann dabei ergänzende und abweichende Regelungen treffen. *
+Art. 4 * …
+Art. 5 * Ernennung, Fähigkeitsausweis
 1
-Die Betreibungs- und Konkursbeamtinnen und -beamten werden durch die
-Justiz-, Gemeinde- und Kirchendirektion ernannt. Ernennbar ist, wer über einen
-Fähigkeitsausweis verfügt. *
+Die Betreibungs- und Konkursbeamtinnen und -beamten werden durch die Direktion für Inneres und Justiz ernannt. Ernennbar ist, wer über einen Fähigkeitsausweis verfügt. *
 2
 
 Der Regierungsrat regelt die Voraussetzungen zum Erlangen des Fähigkeitsausweises, insbesondere hinsichtlich Ausbildung, Prüfung und den allfälligen
 Verzicht darauf, durch Verordnung.
-Art. 6
-Stellvertretung
+Art. 6 Stellvertretung
 1
-Die Justiz-, Gemeinde- und Kirchendirektion bestimmt für jede Betreibungsund Konkursbeamtin und jeden Betreibungs- und Konkursbeamten eine Stellvertreterin oder einen Stellvertreter. *
-Art. 7 *
-
-…*
-
-Art. 8
-Verfahren in Haftungsfällen *
+Die Direktion für Inneres und Justiz bestimmt für jede Betreibungs- und
+Konkursbeamtin und jeden Betreibungs- und Konkursbeamten eine Stellvertreterin oder einen Stellvertreter. *
+Art. 7 * … *
+Art. 8 Verfahren in Haftungsfällen *
 1
-Haftungsansprüche gegen den Kanton (Art. 5 SchKG) sind nach den Bestimmungen des Personalgesetzes vom 16. September 2004 (PG 1)) geltend zu machen. *
+Haftungsansprüche gegen den Kanton (Art. 5 SchKG) sind nach den Bestimmungen des Personalgesetzes vom 16. September 2004 (PG 3)) geltend zu machen. *
 2
 
 Die Rückgriffsforderungen des Kantons gegenüber seinen Angestellten sowie
@@ -114,7 +102,7 @@ richten sich nach dem Personalgesetz. *
 Die Rückgriffsforderungen des Kantons gegenüber anderen im SchKG vorgesehenen Organen, insbesondere externen Sachwalterinnen und Sachwaltern,
 Liquidatorinnen und Liquidatoren und ausseramtlichen Konkursverwaltungen,
 richten sich nach dem Zivilrecht. *
-1)
+3)
 
 BSG 153.01
 
@@ -122,8 +110,7 @@ BSG 153.01
 
 281.1
 
-Art. 9
-Sprache
+Art. 9 Sprache
 1
 Die Betreibungsverfahren werden in der Sprache der Verwaltungsregion
 durchgeführt. *
@@ -133,22 +120,21 @@ Die Konkursverfahren werden in der Sprache durchgeführt, in welcher über
 die Konkurseröffnung entschieden worden ist.
 
 2 Aufsicht
-Art. 10 *
-Kantonale Aufsichtsbehörde
+Art. 10 * Kantonale Aufsichtsbehörde
 1
 Das Obergericht bildet die einzige kantonale Aufsichtsbehörde. Diese besteht
-aus der Präsidentin oder dem Präsidenten sowie zwei Mitgliedern und entscheidet über Beschwerden gemäss Artikel 17 SchKG. Zudem führt sie die Disziplinarverfahren.
+aus der Präsidentin oder dem Präsidenten sowie zwei Mitgliedern und entscheidet über Beschwerden gemäss Artikel 17 SchKG. Zudem führt sie die
+Disziplinarverfahren.
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion übt die Aufsicht über die
-administrative, organisatorische und fachliche Führung der Betreibungs- und
-Konkursämter aus und legt mit ihnen Leistungsvereinbarungen fest.
+Die Direktion für Inneres und Justiz übt die Aufsicht über die administrative,
+organisatorische und fachliche Führung der Betreibungs- und Konkursämter
+aus und legt mit ihnen Leistungsvereinbarungen fest. *
 3
 
 Der Regierungsrat regelt die Organisation der Betreibungs- und Konkursämter, die Aufsicht über diese und deren Steuerung durch Verordnung. Er kann
-diese Befugnis der Justiz-, Gemeinde- und Kirchendirektion übertragen.
-Art. 11
-Beschwerden
+diese Befugnis der Direktion für Inneres und Justiz übertragen. *
+Art. 11 Beschwerden
 1
 Beschwerden und Gesuche nach den Vorschriften des Bundesgesetzes sind
 der kantonalen Aufsichtsbehörde schriftlich einzureichen. *
@@ -159,9 +145,9 @@ Parteiverhandlung. *
 3
 
 Im Übrigen richtet sich das Beschwerdeverfahren nach den Artikeln 17 bis 21
-SchKG und den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG1)). *
+SchKG und den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG4)). *
 
-1)
+4)
 
 BSG 155.21
 
@@ -170,18 +156,16 @@ BSG 155.21
 4
 
 3 Gerichtliches Verfahren
-Art. 12
-Regionalgericht *
+Art. 12 Regionalgericht *
 1
 Das Regionalgericht entscheidet als Einzelgericht in allen Fällen, in denen
 das Bundesrecht den Gerichten eine Entscheidung oder Verfügung zuweist,
-sofern nicht das SchKG, die Schweizerische Zivilprozessordnung oder das Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 1) etwas anderes bestimmen. *
-Art. 13
-Nachlassverfahren
+sofern nicht das SchKG, die Schweizerische Zivilprozessordnung oder das Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)5) etwas anderes bestimmen. *
+Art. 13 Nachlassverfahren
 1
-Das Regionalgericht ist erstinstanzliche, die kantonale Aufsichtsbehörde oberinstanzliche Nachlassbehörde. *
-Art. 14
-Rechtsöffnungstitel
+Das Regionalgericht ist erstinstanzliche, die kantonale Aufsichtsbehörde
+oberinstanzliche Nachlassbehörde. *
+Art. 14 Rechtsöffnungstitel
 1
 Im Rechtsöffnungsverfahren werden im Sinne von Artikel 80 des Bundesgesetzes einem vollstreckbaren gerichtlichen Urteil gleichgestellt
 a
@@ -197,8 +181,7 @@ anderer Kantone und ausserkantonaler Gemeinden sowie der von ihnen
 errichteten Körperschaften, Anstalten und Zweckverbände.
 
 4 Verschiedenes
-Art. 15
-Depositenanstalten
+Art. 15 Depositenanstalten
 1
 Die Betreibungs- und Konkursämter sowie die ausseramtlichen Konkursverwaltungen sind für die Entgegennahme von Barschaften und Wertsachen aus
 Betreibungs- und Konkursverfahren zuständig.
@@ -206,37 +189,31 @@ Betreibungs- und Konkursverfahren zuständig.
 
 Das Nähere regelt ein Dekret des Grossen Rates.
 
-Art. 16 *
+Art. 16–17 *
 
-…
-
-Art. 17 *
-
-…
-
-1)
+5)
 
 BSG 271.1
+
+…
 
 5
 
 281.1
 
-Art. 18
-Meldung von Verlustscheinen
+Art. 18 Meldung von Verlustscheinen
 1
 Die Betreibungs- und Konkursämter melden der Anwaltsaufsichtsbehörde alle
-Verlustscheine, die gegen im Kanton Bern zur Berufsausübung berechtigte Anwältinnen oder Anwälte ausgestellt werden. Sie melden der Justiz-, Gemeindeund Kirchendirektion alle Verlustscheine, die gegen im Kanton Bern praktizierende Notarinnen oder Notare ausgestellt werden. *
-Art. 19
-Fristverlängerung für Konkursverfahren
+Verlustscheine, die gegen im Kanton Bern zur Berufsausübung berechtigte Anwältinnen und Anwälte ausgestellt werden. Sie melden der Direktion für Inneres und Justiz alle Verlustscheine, die gegen im Kanton Bern praktizierende
+Notarinnen und Notare ausgestellt werden. *
+Art. 19 Fristverlängerung für Konkursverfahren
 1
 Die kantonale Aufsichtsbehörde kann auf schriftliches und begründetes Gesuch hin die Frist zur Beendigung eines Konkurses um höchstens sechs Monate verlängern.
 2
 
 In besonderen Fällen kann die Frist mehrmals verlängert werden.
 
-Art. 20
-Einsichtnahme
+Art. 20 Einsichtnahme
 1
 Kollokationspläne, Inventare, Lastenverzeichnisse und dergleichen werden
 sowohl auf dem Betreibungs- und Konkursamt als auch auf der Dienststelle
@@ -244,8 +221,7 @@ derjenigen Verwaltungsregion aufgelegt, in der sich der Betreibungs- oder
 Konkursort befindet. *
 
 5 Übergangs- und Schlussbestimmungen
-Art. 21
-Übergangsbestimmungen
+Art. 21 Übergangsbestimmungen
 1
 Die bei Inkrafttreten dieses Gesetzes eröffneten Betreibungen und Konkurse
 werden unabhängig vom Verfahrensstand durch die jeweils zuständigen regionalen Betreibungs- und Konkursämter übernommen.
@@ -253,12 +229,10 @@ werden unabhängig vom Verfahrensstand durch die jeweils zuständigen regionalen
 
 Über Ausnahmen entscheidet die Justiz-, Gemeinde- und Kirchendirektion.
 
-Art. 22
-Aufhebung eines Erlasses
+Art. 22 Aufhebung eines Erlasses
 1
 Das Einführungsgesetz für den Kanton Bern vom 18. Oktober 1891 zum Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs wird aufgehoben.
-Art. 23
-Inkrafttreten
+Art. 23 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 2
@@ -272,10 +246,9 @@ Das Inkrafttreten kann zeitlich gestaffelt erfolgen.
 T1 Übergangsbestimmungen der Änderung vom 01.01.1997 *
 Art. T1-1 *
 1
-Die neuen Vorschriften sind mit ihrem Inkrafttreten auf die hängigen Verfahren
-anwendbar, soweit sie mit ihnen vereinbar sind. Für die Länge von Fristen, die
-vor dem Inkrafttreten dieser Gesetzesänderung zu laufen begonnen haben, gilt
-das bisherige Recht.
+Die neuen Vorschriften sind mit ihrem Inkrafttreten auf die hängigen Verfahren anwendbar, soweit sie mit ihnen vereinbar sind. Für die Länge von Fristen,
+die vor dem Inkrafttreten dieser Gesetzesänderung zu laufen begonnen haben,
+gilt das bisherige Recht.
 
 Bern, 16. März 1995
 
@@ -335,6 +308,7 @@ Beschluss
 09.06.2010
 27.10.2010
 05.09.2017
+02.09.2020
 
 Inkrafttreten
 01.01.1997
@@ -378,6 +352,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2019
+01.11.2020
 
 Element
 Erlass
@@ -421,6 +396,7 @@ Art. 3 Abs. 2
 Art. 18 Abs. 1
 Art. 13 Abs. 1
 Art. 7
+Art. 2 Abs. 1
 
 Änderung
 Erstfassung
@@ -464,6 +440,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 BAG-Fundstelle
 95-67
@@ -507,10 +484,58 @@ BAG-Fundstelle
 10-115
 10-109
 18-015
+20-088
 
 281.1
+Beschluss
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 8
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 2 Abs. 2
+Art. 3 Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 18 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+
+9
+
+281.1
 
 Änderungstabelle - nach Artikel
 Element
@@ -519,15 +544,20 @@ Ingress
 Art. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 2 Abs. 2
 Art. 2 Abs. 3
 Art. 2 Abs. 3
 Art. 2 Abs. 4
 Art. 3 Abs. 2
+Art. 3 Abs. 2
 Art. 4
 Art. 5
 Art. 5 Abs. 1
+Art. 5 Abs. 1
+Art. 6 Abs. 1
 Art. 6 Abs. 1
 Art. 7
 Art. 7
@@ -541,6 +571,8 @@ Art. 9 Abs. 1
 Art. 10
 Art. 10
 Art. 10
+Art. 10 Abs. 2
+Art. 10 Abs. 3
 Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
@@ -549,12 +581,6 @@ Art. 12
 Art. 12 Abs. 1
 Art. 13 Abs. 1
 Art. 16
-Art. 16
-Art. 17
-Art. 18 Abs. 1
-Art. 20 Abs. 1
-Titel T1
-Art. T1-1
 
 Beschluss
 16.03.1995
@@ -562,16 +588,21 @@ Beschluss
 28.03.2006
 19.03.1996
 28.03.2006
+02.09.2020
 20.11.2002
 28.03.2006
+02.09.2020
 20.11.2002
 28.03.2006
 19.03.1996
 11.06.2009
+02.09.2020
 20.11.2002
 11.06.2009
 28.03.2006
+02.09.2020
 11.06.2009
+02.09.2020
 11.06.2009
 11.06.2009
 05.09.2017
@@ -584,6 +615,8 @@ Beschluss
 19.03.1996
 20.11.2002
 11.06.2009
+02.09.2020
+02.09.2020
 19.03.1996
 19.03.1996
 19.03.1996
@@ -592,12 +625,6 @@ Beschluss
 11.06.2009
 27.10.2010
 10.03.1997
-11.06.2009
-11.06.2009
-09.06.2010
-28.03.2006
-19.03.1996
-19.03.1996
 
 Inkrafttreten
 01.01.1997
@@ -605,16 +632,21 @@ Inkrafttreten
 01.01.2010
 01.01.1997
 01.01.2010
+01.11.2020
 01.08.2003
 01.01.2010
+01.11.2020
 01.08.2003
 01.01.2010
 01.01.1997
 01.01.2010
+01.11.2020
 01.08.2003
 01.01.2010
 01.01.2010
+01.11.2020
 01.01.2010
+01.11.2020
 01.01.2010
 01.01.2010
 01.01.2019
@@ -627,6 +659,8 @@ Inkrafttreten
 01.01.1997
 01.08.2003
 01.01.2010
+01.11.2020
+01.11.2020
 01.01.1997
 01.01.1997
 01.01.1997
@@ -635,12 +669,6 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 27.10.1997
-01.01.2010
-01.01.2010
-01.01.2011
-01.01.2010
-01.01.1997
-01.01.1997
 
 Änderung
 Erstfassung
@@ -651,10 +679,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
+geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -672,18 +705,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 95-67
@@ -691,16 +720,21 @@ BAG-Fundstelle
 08-134 | 09-90
 96-62
 08-134 | 09-90
+20-088
 03-47
 08-134 | 09-90
+20-088
 03-47
 08-134 | 09-90
 96-62
 09-148, 10-5
+20-088
 03-47
 09-148 | 10-5
 08-134 | 09-90
+20-088
 09-148 | 10-5
+20-088
 09-148 | 10-5
 09-148 | 10-5
 18-015
@@ -713,6 +747,8 @@ BAG-Fundstelle
 96-62
 03-47
 09-148 | 10-5
+20-088
+20-088
 96-62
 96-62
 96-62
@@ -721,13 +757,50 @@ BAG-Fundstelle
 09-148 | 10-44
 10-109
 97-72
+
+281.1
+Element
+Art. 16
+Art. 17
+Art. 18 Abs. 1
+Art. 18 Abs. 1
+Art. 20 Abs. 1
+Titel T1
+Art. T1-1
+
+10
+Beschluss
+11.06.2009
+11.06.2009
+09.06.2010
+02.09.2020
+28.03.2006
+19.03.1996
+19.03.1996
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2011
+01.11.2020
+01.01.2010
+01.01.1997
+01.01.1997
+
+Änderung
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+BAG-Fundstelle
 09-148 | 10-5
 09-148 | 10-5
 10-115
+20-088
 08-134 | 09-90
 96-62
 96-62
-
-9
-
-281.1
