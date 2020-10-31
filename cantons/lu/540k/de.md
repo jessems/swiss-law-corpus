@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "540k"
 title: "Reglement über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I"
 lang: "de"
-version: "2017-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/540k/versions/3108/show_as_json"
+version: "2020-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540k/versions/3657/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11851"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Zertifikatslehrgang «Forensics I» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensics I der Universität Luzern); CAS Forensics I \*
 
-vom 26.06.2013 (Stand 01.08.2017)
+vom 26.06.2013 (Stand 01.11.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». \*
 
-<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
+<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie wird von der Rechtswissenschaftlichen Fakultät auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie genehmigt. \*
 
 ###### § 3 Leitung
 
@@ -53,7 +53,7 @@ beschliesst:
 - 6. Ansprechpartner für Studierende,
 - 7. Organisation des Studienbetriebs (zusammen mit dem Geschäftsführer oder der Geschäftsführerin und dem Sekretariat).
 
-<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder Genehmigung durch die Geschäftsleitung der Staatsanwaltsakademie.
+<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung durch den Vorstand des Vereins Staatsanwaltsakademie. Hinsichtlich Ziffer 3 ist zusätzlich § 2 Absatz 2 massgebend. \*
 
 # 2 Zulassung
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 5 Anmeldung
 
-<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat der Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken.
+<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat des Vereins Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken. \*
 
 <sup>2</sup> Der Anmeldung sind folgende Unterlagen beizulegen:
 
@@ -78,7 +78,7 @@ beschliesst:
 
 ###### § 6 Entscheid über die Zulassung
 
-<sup>1</sup> Je Lehrgang werden in der Regel 40 Teilnehmerinnen und Teilnehmer zugelassen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Über die Aufnahme in den Lehrgang entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
 
@@ -126,13 +126,23 @@ beschliesst:
 
 ###### § 12 Art der Prüfung
 
-<sup>1</sup> Die Prüfung wird schriftlich abgelegt. Einzelheiten regelt die Wegleitung.
+<sup>1</sup> Die Prüfung wird in der Regel schriftlich abgelegt. Einzelheiten regelt die Wegleitung. Sie ist vom Vorstand des Vereins Staatsanwaltsakademie zu erlassen. \*
 
 <sup>2</sup> Als Hilfsmittel sind amtliche Ausgaben von Gesetzen, Verordnungen oder Reglementen zugelassen. Die Studienleitung kann weitere Unterlagen für zulässig erklären.
 
 ###### § 13 Zulassung zur Prüfung
 
 <sup>1</sup> Zur Prüfung werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben.
+
+###### § 13a \* Unkorrektheiten bei Prüfungen
+
+<sup>1</sup> Es ist unzulässig, während einer Prüfung
+
+- a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
+- b. mit anderen Personen Informationen auszutauschen,
+- c. die Ruhe im Raum absichtlich zu stören.
+
+<sup>2</sup> Im Fall von Unkorrektheiten kann auf failed in der betreffenden Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
 
 ###### § 14 Bestehen, Nichtbestehen und Wiederholen der Schlussprüfung
 
@@ -156,9 +166,9 @@ beschliesst:
 
 ###### § 16 Ausstellung und Verleihung der Abschlussausweise
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt. \*
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 10 ECTS- Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Forensics I der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Staatsanwaltsakademie ausgestellt. \*
 
-<sup>2</sup> Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des Rektors oder der Rektorin.
+<sup>2</sup> Die Diplomurkunde enthält die Unterschriften der Dekanin oder des Dekans sowie der Leitenden Direktorin oder des Leitenden Direktors des Vereins Staatsanwaltsakademie. \*
 
 ###### § 17 Qualitätssichernde Massnahmen
 
@@ -169,11 +179,13 @@ beschliesst:
 - c. Die Dozierenden werden evaluiert.
 - d. Die Schlussprüfung wird evaluiert.
 
+<sup>2</sup> Die Studienleitung erstattet dem Vorstand des Vereins Staatsanwaltsakademie nach Abschluss des Studienganges Bericht über die Ergebnisse der qualitätssichernden Massnahmen. \*
+
 # 5 Kosten des Lehrgangs
 
 ###### § 18 Höhe
 
-<sup>1</sup> Die Kursgelder für den Lehrgang werden vom Direktorium in Absprache mit dem Vorstand des Vereins CCFW auf Vorschlag der Geschäftsleitung festgelegt; die Genehmigung durch den Rektor oder die Rektorin bleibt vorbehalten. Sie werden mit der jeweiligen Ausschreibung veröffentlicht.
+<sup>1</sup> Die Kursgelder für den Lehrgang werden von der Rektorin oder vom Rektor auf Antrag des Direktoriums auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie festgelegt. Sie werden mit der jeweiligen Ausschreibung veröffentlicht. \*
 
 <sup>2</sup> Die Kursgelder decken die Kosten für den Besuch der einzelnen Kurse, die Kursunterlagen und die von der Kursleitung abgegebene Literatur.
 
@@ -187,24 +199,21 @@ beschliesst:
 
 <sup>1</sup> Die Kursgelder und Gebühren sind im Voraus zahlbar.
 
-<sup>2</sup> Die Studienleitung setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen.
+<sup>2</sup> Die Universität Luzern setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen. \*
 
 # 6 Sonstiges
 
-###### § 20 Entschädigung der Dozierenden
+###### § 20 Entschädigung der Dozierenden usw. \*
 
-<sup>1</sup> Die Entschädigung der Dozierenden wird in der Wegleitung geregelt.
+<sup>1</sup> Die Entschädigung der Dozierenden usw. wird in der Wegleitung geregelt. \*
 
-###### § 21 Verteilung eines Überschusses
+###### § 21 Verweis auf die Leistungsvereinbarung \*
 
-<sup>1</sup> Ein Überschuss ist vorhanden, wenn die Kosten (inkl. Strukturkosten der Zentralen Dienste) mehr als gedeckt sind.
+<sup>1</sup> Weiteres ist in der Leistungsvereinbarung zwischen der Universität Luzern, der Rechtswissenschaftlichen Fakultät sowie dem Verein Staatsanwaltsakademie vom 30. März 2020 beziehungsweise in der aktuell gültigen Nachfolgevereinbarung geregelt. \*
 
-<sup>2</sup> Vom Überschuss werden 25 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziffer 9 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke. Der Rest wird folgendermassen aufgeteilt:
+<sup>2</sup> … \*
 
-- a. 20 Prozent für die Fakultät,
-- b. 80 Prozent zur Verfügung der Staatsanwaltsakademie; dieser Betrag ist für die in Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke zu verwenden.
-
-<sup>3</sup> Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt wird.
+<sup>3</sup> … \*
 
 # 7 Schlussbestimmungen
 
@@ -228,7 +237,24 @@ G 2013 365
 | Erlasstitel | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
 | § 1 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
 | § 2 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
+| § 2 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 3 Abs. 5 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 5 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 6 Abs. 1 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-086 |
+| § 12 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 13a | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-086 |
 | § 16 Abs. 1 | 28.06.2017 | 01.08.2017 | geändert | G 2017-076 |
+| § 16 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 16 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 17 Abs. 2 | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-086 |
+| § 18 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 19 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 20 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-086 |
+| § 20 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 21 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-086 |
+| § 21 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-086 |
+| § 21 Abs. 2 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-086 |
+| § 21 Abs. 3 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-086 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -239,6 +265,23 @@ G 2013 365
 | 28.06.2017 | 01.08.2017 | § 1 Abs. 1 | geändert | G 2017-076 |
 | 28.06.2017 | 01.08.2017 | § 2 Abs. 1 | geändert | G 2017-076 |
 | 28.06.2017 | 01.08.2017 | § 16 Abs. 1 | geändert | G 2017-076 |
+| 22.10.2020 | 01.11.2020 | § 2 Abs. 2 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 3 Abs. 5 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 5 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 6 Abs. 1 | aufgehoben | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 13a | eingefügt | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 16 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 16 Abs. 2 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 17 Abs. 2 | eingefügt | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 18 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 19 Abs. 2 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 20 | Titel geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 20 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 21 | Titel geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 1 | geändert | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 2 | aufgehoben | G 2020-086 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 3 | aufgehoben | G 2020-086 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 40
