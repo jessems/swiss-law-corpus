@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "124.12"
 title: "Verordnung über die elektronische Übermittlung im Verwaltungsverfahren"
 lang: "de"
-version: "2018-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/124.12/versions/4731/show_as_json"
+version: "2020-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/124.12/versions/4981/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16503"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die elektronische Übermittlung im Verwaltungsverfahren
 
 (V-ElÜb)
 
-Vom 24.04.2018 (Stand 01.07.2018)
+Vom 24.04.2018 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -40,7 +40,7 @@ beschliesst:
 - a) einem Schlichtungsverfahren im Sinne von § 36 des Informations- und Datenschutzgesetzes (InfoDG) vom 21. Februar 2001[^6];
 - b) einem anderen in der Spezialgesetzgebung vorgesehenen Verfahren, das nicht mit einer Verfügung oder einem Entscheid im Sinne von § 20 des Verwaltungsrechtspflegesetzes[^7] abgeschlossen wird.
 
-<sup>4</sup> Auf die Verfahren vor einer Gemeindebehörde ist diese Verordnung anwendbar, wenn die Gemeinde über einen anerkannten elektronischen Zugang verfügt. Für Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen gilt dies sinngemäss.
+<sup>4</sup> Auf die von der Gemeinde festgelegten Verfahren vor einer Gemeindebehörde ist diese Verordnung anwendbar, wenn die Gemeinde über einen elektronischen Zugang im Sinne von § 2 Absatz 1 verfügt. Für Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen gilt dies sinngemäss. \*
 
 <sup>5</sup> Auf die Verfahren vor den verwaltungsgerichtlichen Behörden ist diese Verordnung nicht anwendbar.
 
@@ -50,11 +50,18 @@ beschliesst:
 
 <sup>1</sup> Eingaben können einer kantonalen Behörde elektronisch übermittelt werden, wenn die Behörde an das Behördenportal des Kantons Solothurn (Behördenportal) oder eine andere anerkannte Zustellplattform angeschlossen ist.
 
-<sup>2</sup> Die elektronische Übermittlung erfolgt über das Behördenportal oder eine andere anerkannte Zustellplattform.
+<sup>2</sup> Die elektronische Übermittlung erfolgt über das Behördenportal oder eine andere anerkannte Zustellplattform. Als andere anerkannte Zustellplattformen gelten:\*
 
-<sup>3</sup> Eingaben an eine Gemeindebehörde können elektronisch übermittelt werden, wenn die Gemeinde über einen anerkannten elektronischen Zugang verfügt. Für Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen gilt dies sinngemäss.
+- a)\* die vom Bund anerkannten Zustellplattformen;
+- b)\* weitere Zustellplattformen, die vom Regierungsrat bestimmt werden.
 
-<sup>4</sup> Die elektronische Übermittlung kann über die vom Bund anerkannten Zustellplattformen getätigt werden. Der Regierungsrat bestimmt, welche weiteren Zustellplattformen vom Kanton anerkannt werden.
+<sup>3</sup> Eingaben an eine Gemeindebehörde können elektronisch übermittelt werden, wenn die Gemeinde über einen elektronischen Zugang im Sinne von Absatz 1 verfügt und festgelegt hat, in welchen Verwaltungsverfahren elektronische Eingaben möglich sind. Für Zweckverbände und die übrigen der Zusammenarbeit der Gemeinden dienenden öffentlich-rechtlichen Organisationen gilt dies sinngemäss.\*
+
+<sup>4</sup> …\*
+
+###### § 2<sup>bis</sup>\* Übermittlung elektronischer Eingaben
+
+<sup>1</sup> Die Behörden geben in geeigneter Form bekannt, in welchen Verwaltungsverfahren elektronische Eingaben möglich sind.
 
 ###### § 3 Einhaltung von Fristen
 
@@ -123,9 +130,9 @@ beschliesst:
 
 ###### § 11 Elektronische Signierung
 
-<sup>1</sup> Die von einer Behörde elektronisch übermittelten Dokumente werden mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES[^10]) versehen.
+<sup>1</sup> Die von einer Behörde elektronisch übermittelten Dokumente können mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES[^10]) oder einem anderen geeigneten Nachweis der Authentizität des Dokuments versehen werden.\*
 
-<sup>2</sup> Verfügungen und Entscheide werden zusätzlich mit einer qualifizierten elektronischen Signatur (Art. 2 Bst. e ZertES[^11]) versehen.
+<sup>2</sup> Verfügungen und Entscheide werden mit einer qualifizierten elektronischen Signatur (Art. 2 Bst. e ZertES[^11]) versehen.\*
 
 <sup>3</sup> Bei Verfügungen, die in einem automatisierten Verfahren erlassen werden und die aufgrund ihrer grossen Anzahl nicht einzeln von einer Vertretung der Behörde unterzeichnet werden (Massenverfügungen), wird auf die qualifizierte elektronische Signatur (Art. 2 Bst. e ZertES[^12]) verzichtet.
 
@@ -155,7 +162,7 @@ beschliesst:
 
 ###### § 14 Elektronische Signierung von E-Rechnungen
 
-<sup>1</sup> Die E-Rechnungen werden mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES[^15]) versehen.
+<sup>1</sup> Die E-Rechnungen können mit einem geregelten elektronischen Siegel (Art. 2 Bst. d ZertES[^15]) oder einem anderen geeigneten Nachweis der Authentitzität des Dokuments versehen werden.\*
 
 <sup>2</sup> Das geregelte elektronische Siegel (Art. 2 Bst. d ZertES[^16]) kann im Auftrag der Behörde von den Service Providern angebracht werden.
 
@@ -189,12 +196,32 @@ GS 2018, 8
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.04.2018 | 01.07.2018 | Erlass | Erstfassung | GS 2018, 8 |
+| 25.08.2020 | 01.11.2020 | § 1 Abs. 4 | geändert | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2 Abs. 2 | geändert | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2 Abs. 2, a) | eingefügt | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2 Abs. 2, b) | eingefügt | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2 Abs. 3 | geändert | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2 Abs. 4 | aufgehoben | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 2<sup>bis</sup> | eingefügt | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 11 Abs. 1 | geändert | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 11 Abs. 2 | geändert | GS 2020, 44 |
+| 25.08.2020 | 01.11.2020 | § 14 Abs. 1 | geändert | GS 2020, 44 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.2018 | 01.07.2018 | Erstfassung | GS 2018, 8 |
+| § 1 Abs. 4 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
+| § 2 Abs. 2 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
+| § 2 Abs. 2, a) | 25.08.2020 | 01.11.2020 | eingefügt | GS 2020, 44 |
+| § 2 Abs. 2, b) | 25.08.2020 | 01.11.2020 | eingefügt | GS 2020, 44 |
+| § 2 Abs. 3 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
+| § 2 Abs. 4 | 25.08.2020 | 01.11.2020 | aufgehoben | GS 2020, 44 |
+| § 2<sup>bis</sup> | 25.08.2020 | 01.11.2020 | eingefügt | GS 2020, 44 |
+| § 11 Abs. 1 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
+| § 11 Abs. 2 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
+| § 14 Abs. 1 | 25.08.2020 | 01.11.2020 | geändert | GS 2020, 44 |
 
 [^1]: BGS 124.11.
 [^2]: BGS 124.11.
