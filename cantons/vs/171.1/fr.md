@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/95070/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191852/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Loi
 sur l'organisation des Conseils et les rapports
 entre les pouvoirs
 (LOCRP)
-du 28.03.1996 (état 01.08.2018)
+du 28.03.1996 (état 01.11.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 30 et suivants, 100 à 102 et 104 de la Constitution cantonale;
@@ -887,8 +887,8 @@ Art. 54
 Convocation
 
 Le Conseil d'Etat convoque la Constituante ou le Grand Conseil à une
-séance constitutive le quatrième lundi qui suit le renouvellement ordinaire
-ou extraordinaire.
+séance constitutive le septième lundi qui suit le renouvellement ordinaire ou
+extraordinaire. *
 1
 
 Il présente un rapport sur le déroulement et sur le résultat des élections
@@ -3442,6 +3442,14 @@ Art. 139 al. 3
 
 abrogé
 
+16.11.2017
+
+01.11.2020
+
+Art. 54 al. 1
+
+modifié
+
 BO/Abl. 9/2013,
 52/2013
 BO/Abl. 15/2014
@@ -3472,6 +3480,8 @@ BO/Abl. 48/2017,
 25/2018
 BO/Abl. 48/2017,
 25/2018
+RO/AGS 2020-080,
+2020-081
 
 50
 
@@ -3792,6 +3802,14 @@ Art. 51a
 
 introduit
 
+Art. 54 al. 1
+
+16.11.2017
+
+01.11.2020
+
+modifié
+
 Art. 55 al. 1
 
 09.10.2008
@@ -3961,16 +3979,12 @@ Art. 71 al. 5
 introduit
 
 Art. 71a
-Art. 71a al. 1
 
 28.06.2001
-09.10.2008
 
 01.05.2002
-01.03.2009
 
 introduit
-modifié
 
 BO/Abl. 45/2008,
 8/2009
@@ -3982,6 +3996,8 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
+RO/AGS 2020-080,
+2020-081
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -4025,8 +4041,6 @@ BO/Abl. 45/2008,
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
 
 52
 
@@ -4045,10 +4059,18 @@ Entrée en
 vigueur
 01.03.2009
 
+Art. 71a al. 1
 Art. 71a al. 2
-Art. 71a al. 3
 
 modifié
+
+09.10.2008
+
+01.03.2009
+
+modifié
+
+Art. 71a al. 3
 
 09.10.2008
 
@@ -4250,16 +4272,11 @@ Art. 126
 
 01.03.2009
 
-Art. 126 al. 2
-
-12.09.2007
-
-01.01.2008
-
 révisé
 totalement
-introduit
 
+BO/Abl. 45/2008,
+8/2009
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -4313,8 +4330,6 @@ BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
-BO/Abl. 40/2007,
-2/2008
 
 53
 
@@ -4327,17 +4342,25 @@ Modification
 
 Source publication
 
-09.10.2008
+12.09.2007
 
 Entrée en
 vigueur
+01.01.2008
+
+Art. 126 al. 2
+Art. 128 al. 3
+
+introduit
+
+09.10.2008
+
 01.03.2009
 
-Art. 128 al. 3
+modifié
+
 Art. 129
 Art. 130a
-
-modifié
 
 11.02.2009
 15.12.2004
@@ -4436,6 +4459,8 @@ Art. 139 al. 3
 modifié
 abrogé
 
+BO/Abl. 40/2007,
+2/2008
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 13/2009

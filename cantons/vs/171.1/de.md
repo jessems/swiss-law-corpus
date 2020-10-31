@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/95070/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetz
 über die Organisation der Räte und die
 Beziehungen zwischen den Gewalten
 (GORBG)
-vom 28.03.1996 (Stand 01.08.2018)
+vom 28.03.1996 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 30 und folgende, 100 bis 102 und 104 der Kantonsverfassung;
@@ -860,8 +860,8 @@ Art. 54
 
 Einberufung
 
-Der Staatsrat beruft den Verfassungsrat oder den Grossen Rat zur konstituierenden Sitzung auf den vierten Montag nach seiner ordentlichen oder
-ausserordentlichen Gesamterneuerung ein.
+Der Staatsrat beruft den Verfassungsrat oder den Grossen Rat zur konstituierenden Sitzung auf den siebten Montag nach seiner ordentlichen oder
+ausserordentlichen Gesamterneuerung ein. *
 1
 
 Er unterbreitet einen Bericht über den Verlauf und das Ergebnis der
@@ -3381,6 +3381,14 @@ Art. 139 Abs. 3
 
 aufgehoben
 
+16.11.2017
+
+01.11.2020
+
+Art. 54 Abs. 1
+
+geändert
+
 Quelle Publikation
 BO/Abl. 40/2014,
 22/2017
@@ -3402,6 +3410,8 @@ BO/Abl. 48/2017,
 25/2018
 BO/Abl. 48/2017,
 25/2018
+RO/AGS 2020-080,
+2020-081
 
 51
 
@@ -3701,6 +3711,14 @@ Art. 51a
 
 eingefügt
 
+Art. 54 Abs. 1
+
+16.11.2017
+
+01.11.2020
+
+geändert
+
 Art. 55 Abs. 1
 
 09.10.2008
@@ -3897,19 +3915,13 @@ Art. 71a Abs. 3
 
 geändert
 
-Art. 77a
-
-09.10.2008
-
-01.03.2009
-
-eingefügt
-
 Quelle Publikation
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
 8/2009
+RO/AGS 2020-080,
+2020-081
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -3953,8 +3965,6 @@ BO/Abl. 45/2008,
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 33/2001
-BO/Abl. 45/2008,
-8/2009
 BO/Abl. 45/2008,
 8/2009
 BO/Abl. 45/2008,
@@ -3966,15 +3976,23 @@ BO/Abl. 45/2008,
 
 171.1
 Element
-Art. 87
+Art. 77a
 
 Beschluss
-15.02.2013
+09.10.2008
 
 Inkrafttreten
-01.01.2014
+01.03.2009
 
 Änderung
+eingefügt
+
+Art. 87
+
+15.02.2013
+
+01.01.2014
+
 totalrevidiert
 
 Art. 96 Abs. 1, a)
@@ -4185,21 +4203,11 @@ Art. 130a
 aufgehoben
 eingefügt
 
-Art. 132 Abs. 1
-Art. 133 Abs. 1, d)
-
-28.06.2001
-28.06.2001
-
-01.05.2002
-01.05.2002
-
-geändert
-geändert
-
 54
 
 Quelle Publikation
+BO/Abl. 45/2008,
+8/2009
 BO/Abl. 9/2013,
 52/2013
 BO/Abl. 2/2005,
@@ -4254,11 +4262,11 @@ BO/Abl. 45/2008,
 BO/Abl. 13/2009
 BO/Abl. 2/2005,
 17/2005
-BO/Abl. 33/2001
-BO/Abl. 33/2001
 
 171.1
 Element
+Art. 132 Abs. 1
+Art. 133 Abs. 1, d)
 Art. 133 Abs. 2
 Art. 133 Abs. 2
 Art. 133 Abs. 3
@@ -4271,6 +4279,8 @@ Art. 138 Abs. 2
 
 Beschluss
 28.06.2001
+28.06.2001
+28.06.2001
 11.02.2009
 28.06.2001
 28.06.2001
@@ -4282,6 +4292,8 @@ Beschluss
 
 Inkrafttreten
 01.05.2002
+01.05.2002
+01.05.2002
 01.01.2011
 01.05.2002
 01.05.2002
@@ -4292,6 +4304,8 @@ Inkrafttreten
 01.08.2018
 
 Änderung
+geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -4343,6 +4357,8 @@ geändert
 aufgehoben
 
 Quelle Publikation
+BO/Abl. 33/2001
+BO/Abl. 33/2001
 BO/Abl. 33/2001
 BO/Abl. 13/2009
 BO/Abl. 33/2001
