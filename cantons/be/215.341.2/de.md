@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.2"
 title: "Kantonale Geoinformationsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/120663/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21827"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 215.341.2
 
-Kantonale Geoinformationsverordnung (KGeolV)
-vom 11.11.2015 (Stand 01.01.2020)
+Kantonale Geoinformationsverordnung * (KGeoIV)
+vom 11.11.2015 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 10 Absatz 2, Artikel 11 Absatz 4, Artikel 12 Absatz 1, Artikel
@@ -519,8 +519,9 @@ Kommission für Geoinformation
 Für die Koordination und Harmonisierung im Bereich der Geodaten nach Artikel 2 wird die Kommission für Geoinformation eingesetzt.
 2
 
-Die Direktionen, die Staatskanzlei und die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion bestimmen je eine Vertretung, der Verband der
-Berner Gemeinden drei Vertretungen in der Kommission für Geoinformation.
+Die Direktionen, die Staatskanzlei und die zuständige Stelle der Direktion für
+Inneres und Justiz bestimmen je eine Vertretung, der Verband der Berner
+Gemeinden drei Vertretungen in der Kommission für Geoinformation. *
 3
 
 Das Amt für Geoinformation übernimmt die Leitung der Kommission für Geoinformation und führt das Sekretariat.
@@ -613,6 +614,11 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2016
@@ -623,6 +629,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -630,6 +641,11 @@ Anhang 1
 Anhang 2
 Anhang 3
 Anhang 2
+Anhang 1
+Anhang 2
+Anhang 3
+Erlasstitel
+Art. 31 Abs. 2
 Anhang 1
 Anhang 2
 Anhang 3
@@ -643,6 +659,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 BAG-Fundstelle
 15-95
@@ -653,6 +674,11 @@ BAG-Fundstelle
 19-069
 19-069
 19-069
+20-088
+20-088
+20-088
+20-088
+20-088
 
 13
 
@@ -661,36 +687,56 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
+Art. 31 Abs. 2
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
+Anhang 2
+Anhang 3
 Anhang 3
 Anhang 3
 
 Beschluss
 11.11.2015
+02.09.2020
+02.09.2020
 21.11.2018
 23.10.2019
+02.09.2020
 21.11.2018
 16.10.2019
 23.10.2019
+02.09.2020
 21.11.2018
 23.10.2019
+02.09.2020
 
 Inkrafttreten
 01.01.2016
+01.11.2020
+01.11.2020
 01.01.2019
 01.01.2020
+01.11.2020
 01.01.2019
 01.01.2020
 01.01.2020
+01.11.2020
 01.01.2019
 01.01.2020
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -701,20 +747,25 @@ Inhalt geändert
 
 BAG-Fundstelle
 15-95
+20-088
+20-088
 18-098
 19-069
+20-088
 18-098
 19-081
 19-069
+20-088
 18-098
 19-069
+20-088
 
 1
 
 215.341.2-A1
 
 Anhang 1 zu Artikel 2 Absatz 1
-(Stand 01.01.2020)
+(Stand 01.11.2020)
 
 23
 26
@@ -1242,7 +1293,7 @@ A
 Kantonale Erhebungen der Luftbelastung (Messnetze) BSG 823.1 Art. 8
 BSG 823.111 Art. 2
 
-BECO
+AUE
 
 A
 
@@ -1932,7 +1983,7 @@ Identifikator
 215.341.2-A2
 
 Anhang 2 zu Artikel 2 Absatz 2
-(Stand 01.01.2020)
+(Stand 01.11.2020)
 
 2-BE
 3-BE
@@ -2394,7 +2445,7 @@ Sturmwarnungs- und Rettungsdienste auf dem Wasser
 Videoüberwachung im öffentlichen Raum
 Hinderniskartei Strassennetz bzgl. Ausnahmetransporte
 Fremdenverkehrsgemeinden
-Feuerungsanlagenkataster beco
+Feuerungsanlagenkataster AUE
 
 BSG 721.0 Art. 99
 
@@ -2429,8 +2480,8 @@ Gemeinde
 KAPO
 KAPO
 SVSA
-BECO
-BECO
+AWI
+AUE
 
 BSM
 BSM
@@ -2460,7 +2511,7 @@ BSG 823.215.1
 
 Gemeinde
 
-BECO
+AUE
 
 B
 
@@ -2471,7 +2522,7 @@ Gebiete übermässiger Immissionen
 BSG 823.111 Art. 2 Abs. 2
 BSG 823.1 Art. 8
 
-BECO
+AUE
 
 …
 …
@@ -2542,7 +2593,8 @@ Kanton
 
 3
 
-Downloaddienst
+AWI
+AWI
 
 A
 A
@@ -2556,8 +2608,8 @@ A
 BSG 941.11 Art. 3
 BSG 923.111 Art. 11, 11a
 
-BECO
-BECO
+AWI
+AWI
 
 A
 A
@@ -2750,19 +2802,13 @@ Bezeichnung
 
 GRUDIS 3)
 
-Zugangsberechti
-gungsstufe
-
-BECO
-BECO
-
-ÖREB- Kataster
+Downloaddienst
 
 BSG 930.11 Art. 5
 BSG 935.211 Art. 3, 8
 BSG 935.211.1 Art. 2, 4 Abs. 1
 
-Georeferenzdaten
+ÖREB- Kataster
 
 Tourismusorte
 Tourismusdestinationen
@@ -2775,7 +2821,12 @@ Fachstelle 2)
 
 Identifikator
 
+Zugangsberechti
+gungsstufe
+
 Zuständige Stelle 1)
+
+Georeferenzdaten
 
 215.341.2-A2
 Rechtsgrundlagen
@@ -3140,7 +3191,7 @@ Kanton
 215.341.2-A3
 
 Anhang 3 zu Artikel 2 Absatz 3
-(Stand 01.01.2020)
+(Stand 01.11.2020)
 Katalog weiterer Geodaten von kantonaler Bedeutung
 Zugangsberechtigungsstufe
 
@@ -3210,9 +3261,12 @@ A
 
 
 AGR
+AGR
 
 A
+A
 
+
 
 
 Identifikator
@@ -3250,6 +3304,7 @@ Kaminfegerkreise
 Zuständigkeitsgebiete der Feuerwehr
 …
 Raumplanungsregionen
+Übersichtszonenplan
 
 10-ANH3-BE
 11-ANH3-BE
@@ -3261,6 +3316,7 @@ Raumplanungsregionen
 17-ANH3-BE
 …
 19-ANH3-BE
+20-ANH3-BE
 
 2
 
@@ -3269,11 +3325,8 @@ Identifikator
 
 Bezeichnung
 
-20-ANH3-BE
 21-ANH3-BE
 
-Übersichtszonenplan
-AGR
 Administrative Einteilung der Betreibungs- und
 Betreibungs- und Konkursämter
 Konkursämter und deren Dienststellen
@@ -3296,7 +3349,7 @@ Generalstaatsanwaltschaft
 Wahl- und Stimmkreise
 ARP
 RAV-Kreise
-BECO
+AVA
 Fischereiaufsichtskreise
 LANAT
 Waldabteilungen
@@ -3316,6 +3369,8 @@ Tarifverbundzonen öffentlicher Verkehr
 AÖV
 Regionale Verkehrskonferenzen (RVK)
 AÖV
+Nicht eidgenössisch konzessionierte Seilbahnen und AÖV
+Skilifte
 
 …
 …
@@ -3339,6 +3394,7 @@ AÖV
 41-ANH3-BE
 42-ANH3-BE
 43-ANH3-BE
+44-ANH3-BE
 
 Zuständige Stelle des Kantons Bern
 
@@ -3347,9 +3403,7 @@ Zugangsberechtigungsstufe
 Downloaddienst
 
 A
-A
 
-
 
 
 A
@@ -3373,7 +3427,9 @@ A
 A
 A
 A
+A
 
+
 
 
 
@@ -3399,10 +3455,11 @@ Identifikator
 
 Bezeichnung
 
-44-ANH3-BE
+45-ANH3-BE
+46-ANH3-BE
+47-ANH3-BE
+48-ANH3-BE
 
-Nicht eidgenössisch konzessionierte Seilbahnen und AÖV
-Skilifte
 Wasserversorgungsstrategie
 AWA
 Sonderbauwerke Siedlungsentwässerung
@@ -3440,10 +3497,6 @@ LANAT
 Problempflanzen
 LANAT
 
-45-ANH3-BE
-46-ANH3-BE
-47-ANH3-BE
-48-ANH3-BE
 49-ANH3-BE
 50-ANH3-BE
 51-ANH3-BE
@@ -3466,10 +3519,6 @@ Zuständige Stelle des Kantons Bern
 Zugangsberechtigungsstufe
 
 Downloaddienst
-
-A
-
-
 
 A
 B
