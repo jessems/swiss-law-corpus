@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "fr"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/124106/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Décret
 sur l'attribution des postes de juges et de procureurs et procureures
 (DPJP)
-du 08.09.2009 (état au 01.01.2016)
+du 08.09.2009 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
-vu les articles 21, alinéa 4 et 22, alinéa 3 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM) 1),
+vu les articles 21, alinéa 4 et 22, alinéa 3 de la loi du 11 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public (LOJM)1),
 sur proposition du Conseil-exécutif,
 arrête:
 
@@ -38,8 +38,7 @@ ainsi que leurs conditions d'éligibilité.
 
 2 Tribunaux suprêmes
 2.1 Cour suprême
-Art. 2
-Juges de la Cour suprême
+Art. 2 Juges de la Cour suprême
 1
 La Cour suprême dispose au plus de 21 postes de juges à temps complet et
 au plus de 15 postes de membres suppléants.
@@ -58,8 +57,7 @@ RSB 161.1
 
 2
 
-Art. 3
-Juges spécialisés dans les différents domaines
+Art. 3 Juges spécialisés dans les différents domaines
 1
 Le Tribunal de commerce dispose au plus de 50 juges spécialisés commerciaux de langue allemande et de 20 juges spécialisés commerciaux de langue
 française.
@@ -69,33 +67,28 @@ Le Tribunal de la protection de l’enfant et de l’adulte dispose au plus de 2
 juges spécialisés. L’élection de ces juges doit garantir une représentation appropriée des deux langues officielles. Les juges spécialisés doivent être experts ou expertes des domaines du travail social, de la pédagogie, de la psychologie ou de la médecine. *
 
 2.2 Tribunal administratif
-Art. 4
-Juges du Tribunal administratif
+Art. 4 Juges du Tribunal administratif
 1
-Le Tribunal administratif dispose au plus de 23 postes de juges à temps com plet.
+Le Tribunal administratif dispose au plus de 23 postes de juges à temps complet.
 2
 
 Les postes doivent être pourvus de telle sorte que les deux langues officielles
 soient représentées de manière appropriée.
-Art. 5
-Membres suppléants
+Art. 5 Membres suppléants
 1
 Le Tribunal administratif dispose au plus de trois membres suppléants de
 langue française.
 
 3. Autorités judiciaires compétentes au niveau cantonal
-Art. 6
-Tribunal cantonal des mesures de contrainte
+Art. 6 Tribunal cantonal des mesures de contrainte
 1
 Le Tribunal cantonal des mesures de contrainte dispose au plus de cinq
 postes de juges à temps complet.
-Art. 7
-Tribunal pénal économique
+Art. 7 Tribunal pénal économique
 1
 Le Tribunal pénal économique dispose au plus de trois postes de juges à
 temps complet.
-Art. 8
-Tribunal des mineurs
+Art. 8 Tribunal des mineurs
 1
 Le Tribunal des mineurs dispose au plus de deux postes de juges à temps
 complet, dont un demi-poste doit être attribué à une personne de langue française.
@@ -113,8 +106,7 @@ une représentation appropriée de la langue française. *
 Les juges spécialisés doivent disposer d’une formation ou d’une expérience
 professionnelle suffisantes dans les domaines du droit pénal des mineurs ou
 de l’aide à la jeunesse, en particulier dans le système éducatif, les services sociaux ou les services de consultation.
-Art. 9
-Commission des recours en matière fiscale
+Art. 9 Commission des recours en matière fiscale
 1
 La Commission des recours en matière fiscale dispose au plus de deux
 postes de juges à titre principal à temps complet.
@@ -126,12 +118,10 @@ garantir une représentation appropriée de la langue française.
 
 Les juges spécialisés doivent être experts ou expertes des domaines du droit
 fiscal, de l’agriculture, de la construction ou de l’estimation.
-Art. 10
-
-Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière
+Art. 10 Commission de recours contre les mesures administratives prononcées en vertu de la loi sur la circulation routière
 1
 La Commission de recours contre les mesures administratives prononcées en
-vertu de la loi sur la circulation routière dispose d’un poste de président ou pré sidente et d’un poste de vice-président ou vice-présidente exerçant leur fonction à titre accessoire.
+vertu de la loi sur la circulation routière dispose d’un poste de président ou présidente et d’un poste de vice-président ou vice-présidente exerçant leur fonction à titre accessoire.
 2
 
 Elle dispose de huit autres juges spécialisés au plus, dont l’élection doit garantir une représentation appropriée de la langue française.
@@ -139,8 +129,7 @@ Elle dispose de huit autres juges spécialisés au plus, dont l’élection doit
 
 Les juges spécialisés doivent être experts ou expertes des domaines du droit,
 de la médecine ou de la psychologie.
-Art. 11
-Commission d’estimation en matière d’expropriation
+Art. 11 Commission d’estimation en matière d’expropriation
 1
 La Commission d’estimation en matière d’expropriation dispose d’un poste de
 président ou présidente et d’un poste de vice-président ou vice-présidente
@@ -153,8 +142,7 @@ représentation appropriée de la langue française.
 
 Les juges spécialisés doivent être experts ou expertes des domaines de la
 construction, de la sylviculture ou de l’agriculture, ou d’un domaine connexe.
-Art. 12
-Commission des améliorations foncières
+Art. 12 Commission des améliorations foncières
 1
 La Commission des améliorations foncières dispose d’un poste de président
 ou présidente et d’un poste de vice-président ou vice-présidente exerçant leur
@@ -201,15 +189,15 @@ Elles disposent au plus et en tout de 150 juges spécialisés. *
 
 3
 
-L’élection des juges spécialisés doit garantir une représentation appropriée de
-la langue française. Les autres conditions d’éligibilité des juges spécialisés
-sont régies par le code de procédure civile du 19 décembre 2008 (CPC) 1).
+L’élection des juges spécialisés doit garantir une représentation appropriée
+de la langue française. Les autres conditions d’éligibilité des juges spécialisés
+sont régies par le code de procédure civile du 19 décembre 2008 (CPC)2).
 4
 
 La Cour suprême répartit les postes de juges spécialisés entre les autorités
 régionales de conciliation par voie de règlement.
 
-1)
+2)
 
 RS 272
 
@@ -218,10 +206,9 @@ RS 272
 161.11
 
 5 Ministère public
-Art. 15
-Nombre de procureurs et procureures
+Art. 15 Nombre de procureurs et procureures
 1
-Les ministères publics disposent au plus de six postes de procureurs et procureures en chef à temps complet ainsi qu’au plus de 74 postes de procureurs
+Les ministères publics disposent au plus de six postes de procureurs et procureures en chef à temps complet ainsi qu’au plus de 78 postes de procureurs
 et procureures à temps complet. *
 2
 
@@ -231,8 +218,7 @@ Cinq postes de procureurs et procureures à temps complet au moins doivent
 
 Le Parquet général répartit les postes entre les différents ministères publics.
 
-Art. 16
-Ministère public des mineurs
+Art. 16 Ministère public des mineurs
 1
 Le Ministère public des mineurs dispose d’un poste de procureur ou procureure des mineurs en chef ainsi que, au plus, de douze postes de procureurs et
 procureures des mineurs à temps complet.
@@ -241,13 +227,11 @@ procureures des mineurs à temps complet.
 Un poste et demi au moins doit être attribué à une personne de langue française.
 
 6 Dispositions finales
-Art. 17
-Modification d’un acte législatif
+Art. 17 Modification d’un acte législatif
 1
-Le décret du 5 mai 1980 sur les droits politiques (DDP) 1) est modifié comme
+Le décret du 5 mai 1980 sur les droits politiques (DDP) 3) est modifié comme
 suit:
-Art. 18
-Abrogation d’actes législatifs
+Art. 18 Abrogation d’actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
@@ -261,12 +245,11 @@ chambre à la Cour suprême (RSB 162.21),
 décret du 20 novembre 2002 sur le nombre des postes de greffiers et de
 greffières de chambre au Tribunal administratif (RSB 162.612).
 
-Art. 19
-Entrée en vigueur
+Art. 19 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d’entrée en vigueur du présent décret.
 
-1)
+3)
 
 Abrogé par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
 
@@ -293,6 +276,7 @@ Décision
 01.12.2011
 04.09.2012
 06.06.2017
+09.09.2020
 
 Entrée en vigueur
 01.01.2011
@@ -301,6 +285,7 @@ Entrée en vigueur
 01.07.2012
 01.09.2012
 01.01.2016
+01.11.2020
 
 Elément
 
@@ -314,8 +299,10 @@ Art. 13 al. 2
 Art. 14 al. 2
 Art. 8 al. 2
 Art. 15 al. 1
+Art. 15 al. 1
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -328,6 +315,7 @@ modifié
 12-46
 12-68
 17-029
+20-092
 
 161.11
 
@@ -344,6 +332,7 @@ Art. 8 al. 2
 Art. 13 al. 2
 Art. 14 al. 2
 Art. 15 al. 1
+Art. 15 al. 1
 
 08.09.2009
 01.12.2011
@@ -351,6 +340,7 @@ Art. 15 al. 1
 01.12.2011
 01.12.2011
 06.06.2017
+09.09.2020
 
 Entrée en vigueur
 01.01.2011
@@ -359,12 +349,14 @@ Entrée en vigueur
 01.07.2012
 01.07.2012
 01.01.2016
+01.11.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -377,3 +369,4 @@ modifié
 12-46
 12-46
 17-029
+20-092
