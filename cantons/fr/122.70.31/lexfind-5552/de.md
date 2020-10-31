@@ -1,25 +1,25 @@
 ---
 jurisdiction: "FR"
 number: "122.70.31"
-title: "Verordnung über die Telearbeit des Staatspersonals"
+title: "Verordnung über die mobile Arbeit des Staatspersonals"
 lang: "de"
-version: "2017-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.31/versions/5024/show_as_json"
+version: "2020-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.70.31/versions/6613/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5552"
 format: "lexwork"
 ---
 
 122.70.31
 
-Verordnung über die Telearbeit des Staatspersonals
+Verordnung über die mobile Arbeit des Staatspersonals
 
-vom 31.01.2017 (Fassung in Kraft getreten am 01.07.2017)
+vom 12.10.2020 (Fassung in Kraft getreten am 01.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal;
+gestützt auf das Gesetz vom 17. Oktober 2001 über das Staatspersonal (StPG);
 
-gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal;
+gestützt auf das Reglement vom 17. Dezember 2002 über das Staatspersonal (StPR);
 
 auf Antrag der Finanzdirektion,
 
@@ -27,89 +27,105 @@ beschliesst:
 
 ###### Art. 1 Gegenstand
 
-<sup>1</sup> In dieser Verordnung wird der rechtliche Rahmen für die Fälle, in denen Mitarbeitende des Staatspersonals in privaten Räumlichkeiten regelmässig Telearbeit leisten, festgelegt.
+<sup>1</sup> Mobile Arbeit bezeichnet die Verrichtung beruflicher Arbeit ausserhalb des gewohnten Arbeitsplatzes, namentlich zuhause, in Co-Working Spaces, unterwegs usw.
 
-###### Art. 2 Geltungsbereich
+<sup>2</sup> Mobile Arbeit ist nur auf dem Gebiet der Schweiz erlaubt. Die Anstellungsbehörde kann Ausnahmen bewilligen.
 
-<sup>1</sup> Die Verordnung gilt für alle Funktionen; ausgenommen sind Funktionen, für deren Ausübung die Präsenz am Arbeitsplatz aus folgenden Gründen unerlässlich ist:
+<sup>3</sup> In dieser Verordnung wird der rechtliche Rahmen für die Fälle, in denen Mitarbeitende des Staatspersonals regelmässig mobile Arbeit leisten, festgelegt.
 
-- a) Zugänglichkeit zum Service public und regelmässige Kontakte zu den Bürgerinnen und Bürgern, welche die Präsenz am Arbeitsplatz erforderlich machen;
-- b) enge und/oder häufige Zusammenarbeit mit dem Staatspersonal (Vorgesetzte, Arbeitskolleginnen und -kollegen oder Ansprechpersonen aus anderen Dienststellen und/oder Anstalten) oder dem Personal anderer Organisationen;
-- c) Arbeitsorganisation und Arbeitszeiten, insbesondere bei 24-Stunden-Dienst, Schichtarbeit, Pikett- und Präsenzdienst oder über die Anzahl Unterrichtsstunden definierter Arbeitszeit (Lehrpersonal).
-- d) Gewährleistung der öffentlichen Ordnung und Sicherheit;
-- e) Sicherheit und Gesundheitsschutz am Arbeitsplatz;
-- f) Datenschutz und Amtsgeheimnis.
+###### Art. 2 Zweck
 
-<sup>2</sup> Die Verordnung gilt nicht für Funktionen, deren Inhaberinnen und Inhaber keinen fixen Arbeitsplatz haben.
+<sup>1</sup> Mobiles Arbeiten soll es dem Personal ermöglichen, das Berufsleben besser mit dem Privatleben zu vereinbaren, den Staat als Arbeitgeber attraktiver zu machen und den Pendlerverkehr zu den Stosszeiten zu reduzieren.
 
-###### Art. 3 Bewilligung und Telearbeitsvereinbarung
+<sup>2</sup> Die mobile Arbeit wird gefördert, sofern sie mit den dienstlichen Bedürfnissen, die nach wie vor massgebend sind, vereinbar ist.
 
-<sup>1</sup> Für die Erteilung und den Entzug der Bewilligung zur Telearbeit ist die Anstellungsbehörde zuständig. Bei den Gerichtsbehörden ist die betroffene Gerichtsinstanz dafür zuständig.
+###### Art. 3 Geltungsbereich
 
-<sup>2</sup> Die oder der direkte Vorgesetzte prüft das Telearbeitsgesuch anhand des einschlägigen Leitfadens des Amts für Personal und Organisation (POA). Sie oder er prüft insbesondere, ob sich die Funktion und der Ort, an dem sie ausgeübt wird, für die Telearbeit eignen. Ist dies der Fall, so entwirft die oder der direkte Vorgesetzte eine Telearbeitsvereinbarung mit den praktischen Modalitäten und den Pflichten der Telearbeiterin oder des Telearbeiters, namentlich bei der Sicherheit und beim Amtsgeheimnis.
+<sup>1</sup> Diese Verordnung gilt für alle Mitarbeitenden; davon ausgenommen sind Funktionen, für deren Ausübung die Präsenz am Arbeitsplatz namentlich aus folgenden Gründen unerlässlich ist:
 
-<sup>3</sup> Das Dossier muss dann dem POA oder der zuständigen Personalfachstelle und dem Amt für Informatik und Telekommunikation (ITA) zur Stellungnahme unterbreitet werden.
+- a) Zugänglichkeit zum Service Public und regelmässige Kontakte zu den Bürgerinnen und Bürgern, welche die Präsenz am Arbeitsplatz erforderlich machen;
+- b) Arbeitsorganisation und Arbeitszeiten, insbesondere bei 24-Stunden-Dienst, Schichtarbeit, Pikett- und Präsenzdienst;
+- c) Gewährleistung der öffentlichen Ordnung und Sicherheit;
+- d) Sicherheit und Gesundheitsschutz am Arbeitsplatz.
 
-<sup>4</sup> Ändern sich die persönlichen, betrieblichen oder organisatorischen Voraussetzungen oder sind sie nicht mehr erfüllt, so wird die Bewilligung widerrufen oder die Telearbeitsvereinbarung angepasst. Es gilt dafür eine Frist von drei Monaten, ausser beim Vorliegen wichtiger Gründe oder im Fall einer anderslautenden Abmachung.
+<sup>2</sup> Die Verordnung gilt nicht für Funktionen, deren Inhaberinnen und Inhaber keinen Arbeitsplatz in den Räumlichkeiten des Arbeitgebers Staat haben.
 
-###### Art. 4 Einschränkungen
+###### Art. 4 Freiwilligkeit und Reversibilität
 
-<sup>1</sup> Die Möglichkeit zur Telearbeit besteht nur:
+<sup>1</sup> Es besteht kein Anspruch auf mobiles Arbeiten. Diese Arbeitsform basiert auf Freiwilligkeit sowohl seitens der Mitarbeiterin oder des Mitarbeiters als auch seitens des Arbeitgebers Staat.
 
-- a) bei einem vertraglichen jährlichen Mindestbeschäftigungsgrad der Telearbeiterin oder des Telearbeiters von grundsätzlich durchschnittlich 50 % und
-- b) wenn das Budget der Dienststelle oder Anstalt für die beruflich genutzte Hardware im Sinne von Artikel 7 genehmigt wird.
+<sup>2</sup> Mobile Arbeit stellt kein wohlerworbenes Recht dar. Die Fortführung der mobilen Arbeit wird jedes Jahr beim Mitarbeitergespräch erneut besprochen. Sind sich die beiden Parteien einig, so wird die Bewilligung automatisch um ein Jahr verlängert, andernfalls wird sie unter Einhaltung der Kündigungsfrist nach Artikel 5 Abs. 2 widerrufen.
 
-<sup>2</sup> Bei einer oder einem Mitarbeitenden mit Vorgesetztenfunktion darf die Telearbeit grundsätzlich nicht mehr als 20 % des Beschäftigungsgrads ausmachen.
+###### Art. 5 Bewilligung und schriftliche Vereinbarung
 
-<sup>3</sup> Die oder der direkte Vorgesetzte legt mit den Telearbeiterinnen und Telearbeitern folgende Punkte fest:
+<sup>1</sup> Die Modalitäten der mobilen Arbeit werden in einer schriftlichen Vereinbarung zwischen der oder dem direkten Vorgesetzten und der oder dem betreffenden Mitarbeitenden festgehalten und von der Chefin oder vom Chef der Verwaltungseinheit genehmigt. Die Anstellungsbehörde wird entsprechend infomiert. Bei den Gerichtsbehörden ist die betroffene Gerichtsinstanz dafür zuständig.
 
-- a) die Präsenztage am Arbeitsplatz, damit die Koordination mit ihr oder ihm und unter den Mitarbeitenden gewährleistet ist. Die Mindestpräsenz beträgt einen halben Tag pro Woche oder einen Tag alle 14 Tage;
-- b) die Zeiten, zu denen die Telearbeiterin oder der Telearbeiter erreichbar ist, und ihre oder seine Reaktionszeit.
+<sup>2</sup> Ändern sich die persönlichen, betrieblichen oder organisatorischen Voraussetzungen oder sind sie nicht mehr erfüllt, so wird die Bewilligung widerrufen oder die schriftliche Vereinbarung angepasst. Die Bewilligung kann unter Einhaltung einer Frist von einem Monat auf das Ende eines Monats widerrufen oder geändert werden, ausser es liegen wichtige Gründe oder eine anderslautende Vereinbarung vor.
 
-<sup>4</sup> Die soziale Integration im Team und in der Organisation muss mit geeigneten Mitteln gewährleistet werden.
+###### Art. 6 Anteil der mobilen Arbeit
 
-<sup>5</sup> Die Telearbeiterin oder der Telearbeiter ist ausserdem zur Präsenz am ordentlichen dienstlichen Arbeitsplatz verpflichtet, wenn dienstbetriebliche Gründe dies erfordern (interne Sitzungen, Weiterbildung, Stellvertretung). Soweit möglich werden jedoch die ordentlichen Präsenztage berücksichtigt.
+<sup>1</sup> Der Anteil der mobilen Arbeit darf nicht mehr als 50 % des arbeitsvertraglichen Beschäftigungsgrads ausmachen.
 
-###### Art. 5 Organisatorisches
+<sup>2</sup> Die Anstellungsbehörde hat die Befugnis, Abweichungen vom Höchstanteil der mobilen Arbeit nach Absatz 1 zu bewilligen.
 
-<sup>1</sup> Die Telearbeiterin oder der Telearbeiter und die oder der direkte Vorgesetzte sind gemeinsam für die optimale Planung und Organisation der Arbeit verantwortlich. Sie regeln wesentliche Bedingungen dafür in der Telearbeitsvereinbarung.
+###### Art. 7 Arbeitsplanung und -organisation
 
-<sup>2</sup> Sie sorgen für die angemessene Information der Arbeitskolleginnen und -kollegen sowie der anderen Personen, die regemässigen Kontakt mit der Telearbeiterin oder dem Telearbeiter haben.
+<sup>1</sup> Die betreffende Person und ihre direkte Vorgesetzte oder ihr direkter Vorgesetzter sind gemeinsam für die optimale Planung und Organisation der Arbeit verantwortlich. Sie regeln die wesentlichen Bedingungen dafür in der schriftlichen Vereinbarung.
 
-###### Art. 6 Arbeitszeit
+<sup>2</sup> Die betreffende Person muss mindestens einen halben, fix vereinbarten Tag pro Woche am gewohnten Arbeitsplatz anwesend sein, um die Koordination mit der vorgesetzten Stelle und den Arbeitskolleginnen und Arbeitskollegen sicherzustellen.
 
-<sup>1</sup> Sofern nichts anderes vereinbart wird, erbringt die Telearbeiterin oder der Telearbeiter die Arbeitsleistung während der ordentlichen Arbeitszeit des Staatspersonals und muss während der vereinbarten Zeiten erreichbar sein.
+<sup>3</sup> Sie ist ausserdem zur Präsenz verpflichtet, wenn es aufgrund der Ausübung ihrer Funktion oder aus dienstlichen Gründen nötig ist. Soweit möglich werden jedoch die ordentlichen Präsenztage berücksichtigt.
 
-<sup>2</sup> Die Telearbeiterin oder der Telearbeiter erfasst die Arbeitszeit mit geeigneten elektronischen Mitteln.
+###### Art. 8 Personalführung
 
-<sup>3</sup> Grundsätzlich begründet Telearbeit keinen Anspruch auf Überstundengutschrift, ausser bei vorheriger ausdrücklicher Vereinbarung und unter Vorbehalt der Arbeitszeiterfassung. Überstunden werden nicht ausbezahlt, sondern müssen kompensiert werden.
+<sup>1</sup> Die oder der direkte Vorgesetzte sorgt für den Zusammenhalt ihres oder seines Teams, trotz physischer Abwesenheit einiger Mitarbeitender.
 
-###### Art. 7 Telearbeit
+<sup>2</sup> Die oder der direkte Vorgesetzte sorgt dafür, dass sich die Mitarbeitenden bei der Arbeit wohlfühlen und gesund bleiben. Sie oder er informiert sie über die negativen Auswirkungen, die eine nicht entsprechend angepasste Arbeitsumgebung und die Gefahr einer Überarbeitung aufgrund der Hypervernetzung auf die Gesundheit haben können.
 
-<sup>1</sup> Für die Telearbeit benützt die Telearbeiterin oder der Telearbeiter einen vom ITA speziell dafür zur Verfügung gestellten Geschäftslaptop, ausser wenn sie oder er bereits über einen Laptop am Arbeitsplatz verfügt. Falls nötig, stellt die betreffende Verwaltungseinheit in ihrem Voranschlag die Kosten für die Anschaffung eines Laptops ein und gibt den Festplatzcomputer ans ITA zurück.
+###### Art. 9 Arbeitszeit
 
-<sup>2</sup> Der technische Support für die VPN-Verbindung wird vom ITA oder von der zuständigen IT-Stelle während der Dienstzeiten (Service Desk) gewährleistet.
+<sup>1</sup> Sofern nichts anderes vereinbart wird, erbringt die betreffende Person ihre Arbeitsleistung während der ordentlichen Arbeitszeit des Staatspersonals.
 
-<sup>3</sup> Telearbeit begründet weder einen Anspruch auf Rückerstattung von Reisespesen (zwischen Telearbeitsort und üblichem Arbeitsplatz) noch auf Vergütung sonstiger Spesen (Verpflegung, Parkgebühren, sonstige Auslagen). Es besteht auch kein Anspruch auf die Rückerstattung von Telefonspesen für berufliche Gespräche, die von privaten Räumlichkeiten aus auf Apparate des Telefonnetzes des Staates geführt werden. Die Telearbeiterinnen und Telearbeiter können jedoch die Aufnahme ihres Mobiltelefons in den Mobilfunk-Rahmenvertrag des Staates beantragen. Für alles Weitere bleiben die Vorschriften über die Kostenrückerstattung und die Vergütung sonstiger Berufsauslagen vorbehalten.
+<sup>2</sup> Sie erfasst die Arbeitszeit mit geeigneten elektronischen Mitteln.
 
-###### Art. 8 Amtsgeheimnis und Vertraulichkeit
+<sup>3</sup> Während der mobilen Arbeit dürfen keine Überstunden geleistet werden, ausser auf Anordnung der oder des direkten Vorgesetzten oder mit ihrer oder seiner ausdrücklichen Zustimmung.
 
-<sup>1</sup> Die Telearbeiterin oder der Telearbeiter verpflichtet sich, der Wahrung des Amtsgeheimnisses, der Einhaltung der Datenschutzvorschriften und der physischen Sicherheit der Dossiers und Schriftstücke für die Telearbeit besondere Aufmerksamkeit zu schenken. Sie oder er richtet den privaten Telearbeitsplatz dementsprechend auf eigene Kosten ein.
+<sup>4</sup> Wie viel regelmässig unterwegs gearbeitet wird (im ÖV usw.), muss im Einvernehmen mit der oder dem direkten Vorgesetzten bestimmt und in der schriftlichen Vereinbarung festgeschrieben werden.
 
-###### Art. 9 Inkrafttreten
+###### Art. 10 Mobile Arbeit
 
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 2017 in Kraft.
+<sup>1</sup> Für die mobile Arbeit benützt die Mitarbeiterin oder der Mitarbeiter den vom Arbeitgeber zur Verfügung gestellten Geschäftslaptop. Verfügt die Mitarbeiterin oder der Mitarbeiter über keinen Laptop, so kann eine sichere Fernverbindungslösung zur Benützung eines privaten PCs vorgesehen werden.
 
-2017_008
+<sup>2</sup> Der Arbeitgeber stellt keine zusätzliche Hardware oder Abonnemente und Material für die Fernverbindung bereit.
+
+<sup>3</sup> Der IT-Support für die mobile Arbeit ist gleich wie am gewohnten Arbeitsplatz. Für private Hardware oder Internetverbindungen wird kein Support geleistet.
+
+###### Art. 11 Wahl und Ausstattung des mobilen Arbeitsplatzes
+
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter wählt den mobilen Arbeitsplatz so, dass sie oder er gut und effizient arbeiten kann.
+
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter sorgt dafür, dass der Arbeitsbereich den Anforderungen hinsichtlich Sicherheit und Ergonomie entspricht.
+
+###### Art. 12 Kosten
+
+<sup>1</sup> Die Mitarbeiterin oder der Mitarbeiter hat keinen Anspruch auf Kostenvergütung für mobile Arbeit (Miete, Kosten für Co-Working-Space-Nutzung, Mobiliar, Internetverbindung usw.). Für alles Weitere bleiben die Vorschriften über die Kostenrückerstattung und die Vergütung sonstiger Berufsauslagen vorbehalten.
+
+<sup>2</sup> Der Arbeitsweg zwischen dem mobilen Arbeitsplatz und dem gewohnten Arbeitsort wird nicht vergütet.
+
+###### Art. 13 Amtsgeheimnis und Vertraulichkeit
+
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter, die mobile Arbeit leisten, verpflichten sich, der Wahrung des Amtsgeheimnisses, der Einhaltung der Datenschutzvorschriften und der physischen Sicherheit der Dossiers und Schriftstücke besondere Aufmerksamkeit zu schenken. Sie achten bei der Wahl des mobilen Arbeitsplatzes darauf, dass die Vorgaben beim Amtsgeheimnis und bei der Verschwiegenheitspflicht umgesetzt werden können.
+
+2020_134
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 31.01.2017 | Erlass | Grunderlass | 01.07.2017 | 2017_008 |
+| 12.10.2020 | Erlass | Grunderlass | 01.11.2020 | 2020_134 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 31.01.2017 | 01.07.2017 | 2017_008 |
+| Erlass | Grunderlass | 12.10.2020 | 01.11.2020 | 2020_134 |
