@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "fr"
-version: "2018-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2443/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation des Conseils et les rapports entre les pouvoirs
 
 (LOCRP)
 
-du 28.03.1996 (état 01.08.2018)
+du 28.03.1996 (état 01.11.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -474,7 +474,7 @@ ordonne:
 
 ###### Art. 54 Convocation
 
-<sup>1</sup> Le Conseil d'Etat convoque la Constituante ou le Grand Conseil à une séance constitutive le quatrième lundi qui suit le renouvellement ordinaire ou extraordinaire.
+<sup>1</sup> Le Conseil d'Etat convoque la Constituante ou le Grand Conseil à une séance constitutive le septième lundi qui suit le renouvellement ordinaire ou extraordinaire. \*
 
 <sup>2</sup> Il présente un rapport sur le déroulement et sur le résultat des élections ainsi que sur les recours. Il tient à disposition de la commission de validation les dossiers électoraux.
 
@@ -1407,6 +1407,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | 16.11.2017 | 01.08.2018 | Art. 139 al. 1 | modifié | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 al. 2 | abrogé | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 al. 3 | abrogé | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.11.2020 | Art. 54 al. 1 | modifié | RO/AGS 2020-080, 2020-081 |
 
 # Tableau des modifications par disposition
 
@@ -1450,6 +1451,7 @@ RCV RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 50 al. 3 | 28.06.2001 | 01.05.2002 | modifié | BO/Abl. 33/2001 |
 | Titre 2.3.5 | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
 | Art. 51a | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 45/2008, 8/2009 |
+| Art. 54 al. 1 | 16.11.2017 | 01.11.2020 | modifié | RO/AGS 2020-080, 2020-081 |
 | Art. 55 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 56 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 45/2008, 8/2009 |
 | Art. 57 al. 2 | 28.06.2001 | 01.05.2002 | abrogé | BO/Abl. 33/2001 |
