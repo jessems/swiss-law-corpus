@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.11"
 title: "Gemeindegesetz"
 lang: "fr"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/122964/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/213304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22123"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur les communes (LCo)
-du 16.03.1998 (état au 01.10.2018)
+du 16.03.1998 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -101,12 +101,11 @@ Encouragement des fusions de communes
 Le canton encourage la fusion de communes. Il peut en particulier y consacrer des ressources financières.
 2
 
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques
 a
 b
 c
 
+Le service compétent de la Direction de l’intérieur et de la justice *
 soutient et conseille les communes qui souhaitent fusionner;
 peut proposer des fusions de communes;
 procède si nécessaire à des études en vue d’une fusion de communes.
@@ -525,9 +524,7 @@ Ancien alinéa 2
 
 10
 
-e*
-
-l’introduction d’une procédure concernant la création, la suppression, la
+e * l’introduction d’une procédure concernant la création, la suppression, la
 modification du territoire ou la fusion de communes, et
 f * le préavis de la commune prévu aux articles 4 et 4i, les simples rectifications de frontières relevant de la compétence du conseil communal.
 2
@@ -888,9 +885,7 @@ de se récuser lorsqu'elle est traitée.
 
 A également l’obligation de se récuser quiconque est lié à une personne dont
 l’intérêt personnel direct dans une affaire est touché 1) *
-a*
-
-du fait qu’il est son parent ou allié en ligne directe, ou jusqu’au troisième
+a * du fait qu’il est son parent ou allié en ligne directe, ou jusqu’au troisième
 degré en ligne collatérale, qu’il lui est uni par mariage ou partenariat enregistré, ou qu’il mène de fait une vie de couple avec elle;
 b * par son mandat de représentant légal, statutaire ou contractuel.
 3
@@ -974,8 +969,10 @@ Les feuilles officielles d’avis sont publiées sous forme imprimée.
 Elles peuvent en outre être publiées sous forme électronique. La version imprimée fait foi.
 Art. 49e * Partie officielle
 1
-La partie officielle ne peut contenir que des communications officielles des autorités au sens de l’article 2 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)1), des autorités des Eglises nationales ainsi que
-des autorités fédérales.
+La partie officielle ne peut contenir que des communications officielles des
+autorités au sens de l’article 2 de la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives (LPJA)1), des autorités des Eglises nationales ainsi
+que des autorités fédérales.
 2
 
 Le contenu des communications officielles publiées dans les feuilles officielles
@@ -1030,7 +1027,7 @@ Les feuilles officielles d’avis peuvent être diffusées sous forme d’encart
 1 est applicable par analogie.
 2
 
-Les feuilles officielles d’avis peuvent contenir des encarts volants. Ces encarts sont régis par les mêmes règles que la partie non officielle des feuilles officielles d’avis conformément à l’article 49f, alinéa 2. Les contributions des
+Les feuilles officielles d’avis peuvent contenir des encarts volants. Ces encarts sont régis par les mêmes règles que la partie non officielle des feuilles of ficielles d’avis conformément à l’article 49f, alinéa 2. Les contributions des
 communes qui servent à l’accomplissement de leur devoir d’information au
 sens de la loi sur l’information du public, ainsi que les cahiers consacrés à la
 culture, sont admis.
@@ -1067,8 +1064,9 @@ Les communes fixent les compétences législatives de leurs organes dans les
 limites du droit supérieur.
 2
 
-Sauf disposition contraire du règlement d'organisation ou du droit supérieur, la
-compétence législative appartient au corps électoral ou, le cas échéant, au parlement communal.
+Sauf disposition contraire du règlement d'organisation ou du droit supérieur,
+la compétence législative appartient au corps électoral ou, le cas échéant, au
+parlement communal.
 3
 
 Si la commune doit adapter sa législation au droit supérieur et qu'elle ne dispose d'aucune latitude pour le faire, le conseil communal peut arrêter lui-même
@@ -1307,7 +1305,7 @@ Le Conseil-exécutif fixe les conditions d'octroi de cette habilitation.
 3
 
 Les personnes chargées de la vérification des comptes répondent envers la
-commune des dommages résultant de la violation intentionnelle ou par négli gence de leur devoir.
+commune des dommages résultant de la violation intentionnelle ou par négligence de leur devoir.
 Art. 73 *
 Equilibre des finances
 1
@@ -1332,7 +1330,8 @@ Le découvert ne doit pas excéder un tiers du revenu annuel ordinaire des impô
 Si la commune budgète un déficit du compte de résultats qui ne peut pas être
 couvert par un excédent du bilan, le conseil communal précise les modalités
 d’amortissement du découvert du bilan dans le plan financier. Ce dernier doit
-être préalablement porté à la connaissance de l’organe compétent pour approuver le budget et du service compétent de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+être préalablement porté à la connaissance de l’organe compétent pour approuver le budget et du service compétent de la Direction de l’intérieur et de la
+justice. *
 Art. 75 *
 Mesures d'assainissement
 1
@@ -1346,18 +1345,15 @@ budget.
 2
 
 Le plan financier assorti de mesures d'assainissement fixe l'amortissement du
-découvert dans le délai prévu à l'article 74, 1er alinéa. Il doit être porté à la
-connaissance du service compétent de la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques.
+découvert dans le délai prévu à l'article 74, alinéa 1. Il doit être porté à la
+connaissance du service compétent de la Direction de l’intérieur et de la justice. *
 Art. 76
 Mesures du Conseil-exécutif
 1
 Le Conseil-exécutif arrête le budget et fixe la quotité d’impôt de la commune
 en dernière instance cantonale lorsque *
-a*
+a * le découvert budgété excède la proportion prévue à l'article 74, 2e alinéa,
 b
-
-le découvert budgété excède la proportion prévue à l'article 74, 2e alinéa,
 la commune ne présente aucun plan financier assorti de mesures d'assainissement au sens de l'article 75, ou qu'elle ne présente qu'un plan insuffisant,
 c * la commune arrête un budget ou fixe une quotité d'impôt contraires au
 plan financier assorti de mesures d'assainissement mis à jour.
@@ -1375,8 +1371,7 @@ budget le 30 juin de l’exercice comptable. Il statue en qualité de dernière 
 
 Si l’organe communal compétent n’a pas arrêté le budget avant le début de
 l’exercice comptable, le conseil communal en fait part au service compétent de
-la Direction de la justice, des affaires communales et des affaires ecclésiastiques et l’informe de la procédure qu’il entend suivre, avec copie au préfet ou
-à la préfète. *
+la Direction de l’intérieur et de la justice et l’informe de la procédure qu’il entend suivre, avec copie au préfet ou à la préfète. *
 Art. 78
 Compétences particulières des services cantonaux
 1
@@ -1390,17 +1385,14 @@ et en décrivant dans les détails l'application. *
 
 Il autorise
 
-a*
-
-…
+a* …
+b * les changements d’affectation de libéralités de tiers et
 
 170.11
-b*
 c
 
 26
 
-les changements d’affectation de libéralités de tiers et
 d'autres dérogations aux prescriptions relatives à la gestion financière,
 dans la mesure où elles sont motivées par de nouvelles formes de gestion
 administrative.
@@ -1408,11 +1400,8 @@ administrative.
 Art. 79 *
 Evolution de la situation financière
 1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques exploite, sur la base de la planification financière,
-un système permettant la détection précoce d’évolutions critiques des finances
-des communes municipales, des communes mixtes, des paroisses générales
-et des paroisses.
+Le service compétent de la Direction de l’intérieur et de la justice exploite, sur
+la base de la planification financière, un système permettant la détection précoce d’évolutions critiques des finances des communes municipales, des communes mixtes, des paroisses générales et des paroisses. *
 2
 
 Les résultats fournis par le système de détection précoce ne sont pas publics.
@@ -1448,16 +1437,15 @@ c
 blâme,
 amende de 5000 francs au plus ou
 suspension des fonctions pendant six mois au plus, assortie d'une réduction ou d'une suppression du traitement.
+4
+Les autorités disciplinaires peuvent proposer à l’autorité cantonale compétente la révocation d’un membre d’autorité ou d’une personne engagée pour
+une période de fonction si, pour cause d’incapacité, de performances durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un autre juste motif, il paraît inacceptable que la personne
+concernée continue d’exercer ses fonctions. *
 
 27
 
 170.11
 
-4
-
-Les autorités disciplinaires peuvent proposer à l’autorité cantonale compétente la révocation d’un membre d’autorité ou d’une personne engagée pour
-une période de fonction si, pour cause d’incapacité, de performances durablement insuffisantes, de manquement grave ou répété aux obligations professionnelles ou pour un autre juste motif, il paraît inacceptable que la personne
-concernée continue d’exercer ses fonctions. *
 5
 
 Les prescriptions cantonales spéciales en matière disciplinaire sont réservées.
@@ -1469,17 +1457,15 @@ de graves violations des devoirs de la charge et que l'organe communal supérieu
 2
 
 Le préfet ou la préfète dispose des compétences énoncées à l’article 81, alinéa 3 et du droit de proposition prévu à l’article 81, alinéa 4 dans le cas de
-membres d’autorité. Il ou elle est habilitée à ouvrir d’office une procédure de ré vocation contre une personne engagée pour une période de fonction. *
+membres d’autorité. Il ou elle est habilitée à ouvrir d’office une procédure de révocation contre une personne engagée pour une période de fonction. *
 3
 
-a
-b
-
 La révocation au sens de l’article 81, alinéa 4 ressortit *
-à la Direction de la justice, des affaires communales et des affaires ecclésiastiques dans le cas de membres d’autorité, et
+
+a * à la Direction de l’intérieur et de la justice dans le cas de membres d’autorité, et
+b
 au préfet ou à la préfète dans le cas de personnes engagées pour une
 période de fonction.
-
 Art. 83 *
 3. Procédure et voies de droit
 1
@@ -1499,14 +1485,14 @@ proposition de révocation est entrée en force. *
 
 La décision de révocation peut faire l’objet d’un recours de droit administratif.
 Ce recours n’a pas d’effet suspensif, à moins que l’autorité chargée de l’instruction ne l’ordonne.
+5
+
+Au surplus, la procédure et les voies de droit sont régies par la loi sur la procédure et la juridiction administratives.
 
 170.11
 
 28
 
-5
-
-Au surplus, la procédure et les voies de droit sont régies par la loi sur la procédure et la juridiction administratives.
 Art. 84
 Responsabilité civile
 1
@@ -1546,23 +1532,23 @@ Art. 88
 1
 Le service cantonal compétent ouvre une enquête sur dénonciation ou d'office
 a
+b
 
 1)
 
 lorsqu'il existe un soupçon que l'administration régulière de la commune
 soit troublée ou sérieusement compromise par des actes illicites des organes communaux ou d'une autre manière et
+que la commune ne réagit pas conformément à l'article 86.
+
 RSB 153.01
 
 29
 
 170.11
 
-b
-
-que la commune ne réagit pas conformément à l'article 86.
-La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
 2
 
+La procédure est régie par les dispositions de la loi sur la procédure et la juri diction administratives.
 Art. 89
 3. Mesures
 1
@@ -1613,61 +1599,13 @@ Les décisions rendues par le service cantonal compétent en sa qualité d’aut
 30
 
 1.9 … *
-Art. 92 *
-
-…
-
-Art. 93 *
-
-…
-
-Art. 94 *
+Art. 92–94 *
 
 …
 
 Art. 95 *
 Art. 96 *
-Art. 97 *
-
-…
-
-Art. 98 *
-
-…
-
-Art. 99 *
-
-…
-
-Art. 100 *
-
-…
-
-Art. 101 *
-
-…
-
-Art. 102 *
-
-…
-
-Art. 103 *
-
-…
-
-Art. 104 *
-
-…
-
-Art. 105 *
-
-…
-
-Art. 106 *
-
-…
-
-Art. 107 *
+Art. 97–107 *
 
 …
 
@@ -1681,11 +1619,6 @@ Art. 109
 Nom et armoiries
 1
 Les communes conservent leurs noms et armoiries.
-
-31
-
-170.11
-
 2
 
 Les noms et armoiries peuvent être modifiés avec l'approbation du Conseilexécutif.
@@ -1697,7 +1630,7 @@ pas accomplies par une autre collectivité de droit communal en vertu de disposi
 Art. 111
 Droit de cité
 1
-Le droit de cité communal est réglé par la législation sur le droit de cité cantonal.
+Le droit de cité communal est réglé par la législation sur le droit de cité canto nal.
 
 2.2 Communes et corporations bourgeoises
 Art. 112
@@ -1707,7 +1640,11 @@ Commune bourgeoise
 1
 Les communes bourgeoises sont des bourgeoisies organisées sous forme de
 communes. Elles pourvoient au bien public dans la mesure de leurs moyens.
+
+31
 2
+
+170.11
 
 Les communes bourgeoises
 
@@ -1732,11 +1669,6 @@ Le droit de vote en matière bourgeoise appartient aux bourgeois et bourgeoises 
 
 Le règlement d'organisation de la commune bourgeoise peut également accorder le droit de vote aux bourgeois et bourgeoises qui résident hors de la
 commune.
-
-170.11
-
-32
-
 Art. 114
 3. Fortune
 1
@@ -1762,13 +1694,19 @@ Art. 116
 1
 Le conseil de la commune municipale représente la bourgeoisie là où il
 n'existe pas de commune bourgeoise.
+
+170.11
+
+32
+
 2
 
 Il administre les biens de bourgeoisie qui n'appartiennent à aucune corporation bourgeoise.
 3
 
 Les arrêtés du conseil communal au sujet de l’utilisation des biens de bourgeoisie requièrent l’approbation du service cantonal compétent. Les décisions
-de ce dernier sont susceptibles de recours à la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+de ce dernier sont susceptibles de recours à la Direction de l’intérieur et de la
+justice. *
 Art. 117
 Corporations bourgeoises
 1
@@ -1785,10 +1723,6 @@ et une ou plusieurs communes bourgeoises existant sur son territoire.
 2
 
 La création de nouvelles communes mixtes est interdite.
-
-33
-
-170.11
 
 3
 
@@ -1819,6 +1753,11 @@ utilisés à d'autres fins sans le consentement de l'assemblée bourgeoise.
 Les biens de bourgeoisie qui n'ont pas passé aux communes mixtes créées
 avant le 1er janvier 1918 restent propriété de la bourgeoisie aussi longtemps
 que cette dernière ne décide pas leur transfert à la commune mixte.
+
+33
+
+170.11
+
 Art. 121
 
 Assemblée bourgeoise
@@ -1835,22 +1774,16 @@ Art. 122
 1
 L'assemblée bourgeoise statue sur
 a
-b
-c
 
 l'admission de nouveaux membres bénéficiant de droits de jouissance,
 choisis parmi les personnes qui possèdent le droit de cité de la commune
 mixte;
+b
 les actes juridiques portant sur la propriété de biens de bourgeoisie ou
 d'autres droits réels sur de tels biens;
+c
 l'approbation d'arrêtés de l'assemblée communale ou du conseil communal au sens de l'article 120, 2e alinéa.
-
-170.11
-
-34
-
 2
-
 Dans les affaires mentionnées au 1er alinéa, lettre b, un représentant ou une
 représentante du conseil communal assiste à l'assemblée bourgeoise avec
 voix consultative.
@@ -1871,6 +1804,11 @@ tâches pour autant que la commune générale ne les assume pas elle-même.
 Art. 124 * Formation de sections
 1
 La formation de sections de commune requiert l’approbation du Conseil-exécutif qui statue en qualité de dernière instance cantonale.
+
+170.11
+
+34
+
 Art. 125
 Suppression
 1
@@ -1897,11 +1835,6 @@ Art. 127
 Droit de vote
 1
 Le droit de vote est régi par les prescriptions dont se dotent les Eglises nationales.
-
-35
-
-170.11
-
 2
 
 Si les Eglises nationales ne règlent pas le droit de vote dans leurs affaires intérieures, les dispositions de la présente loi sont applicables aux paroisses.
@@ -1929,6 +1862,11 @@ paroisse générale.
 4
 
 La paroisse sortante ne dispose d'aucun droit sur la fortune de la paroisse générale, sauf disposition contraire du règlement d'organisation de cette dernière.
+
+35
+
+170.11
+
 5
 
 Le parlement d’une paroisse générale ou, à défaut, les ayants droit au vote
@@ -1951,11 +1889,6 @@ Art. 130
 Notion
 1
 Le syndicat de communes est une collectivité de droit public que forment plusieurs communes afin d'assumer ensemble une ou plusieurs tâches communales ou régionales. *
-
-170.11
-
-36
-
 Art. 131
 Statut juridique
 1
@@ -1984,6 +1917,11 @@ Organisation
 Les organes indispensables du syndicat de communes sont un exécutif et les
 corps électoraux des communes affiliées ou un parlement syndical. L'article 24,
 3e alinéa n'est pas applicable. *
+
+170.11
+
+36
+
 2
 
 Les communes membres d'un syndicat définissent la manière dont elles
@@ -2016,10 +1954,6 @@ les ressources financières et la répartition des coûts,
 la responsabilité de la commune qui sort du syndicat et
 l'information des communes affiliées.
 
-37
-
-170.11
-
 Art. 135
 Responsabilité en cas de liquidation
 1
@@ -2039,6 +1973,11 @@ Le service cantonal compétent surveille notamment l'organisation et la gestion 
 Art. 137 * But, tâches, arrêtés
 1
 Les conférences régionales sont destinées à favoriser l'accomplissement efficace des tâches incombant aux communes concernées.
+
+37
+
+170.11
+
 2
 
 Elles accomplissent les tâches que leur délèguent le canton et les communes.
@@ -2064,11 +2003,6 @@ La conférence régionale décide sa dissolution lors d'une votation populaire r
 
 La création et la dissolution d'une conférence régionale requièrent la majorité
 des votants et celle des communes concernées.
-
-170.11
-
-38
-
 5
 
 La procédure de votation est régie par les dispositions de la législation sur les
@@ -2089,6 +2023,11 @@ Art. 140 * Coopération transfrontalière et recours à des tiers
 1
 Le Conseil-exécutif règle au moyen de traités avec les cantons concernés l'affiliation de communes extracantonales à une conférence régionale bernoise
 ainsi que l'affiliation de communes bernoises à des organisations extracantonales.
+
+170.11
+
+38
+
 2
 
 Pour le traitement d'affaires suprarégionales, les conférences régionales
@@ -2114,11 +2053,6 @@ Art. 142 * 2. Autres tâches
 1
 Les communes peuvent déléguer d'autres tâches relevant de leur domaine de
 compétence aux conférences régionales.
-
-39
-
-170.11
-
 2
 
 Les conférences régionales fixent par voie réglementaire les conditions du
@@ -2146,6 +2080,11 @@ l'accomplissement de tâches obligatoires à une sous-conférence.
 
 La création d’une sous-conférence en vue de l’accomplissement d’autres
 tâches requiert l’approbation de la conférence régionale. *
+
+39
+
+170.11
+
 5
 
 Une sous-conférence regroupe les communes qui ont approuvé la délégation
@@ -2175,11 +2114,6 @@ les commissions, dans la mesure où elles ont un pouvoir décisionnel.
 2
 L'assemblée régionale désigne un président ou une présidente. Les autres
 membres du directoire sont des personnes siégeant à l'assemblée régionale.
-
-170.11
-
-40
-
 3
 
 Au sein de la conférence régionale de Biel/Bienne-Seeland-Jura bernois, les
@@ -2204,6 +2138,11 @@ membre du conseil communal désigné à cette fin de manière permanente.
 2
 
 Le conseil communal peut donner des instructions contraignantes au représentant ou à la représentante de la commune au sein de l'assemblée.
+
+170.11
+
+40
+
 Art. 146 * 2. Compétences
 1
 L'assemblée régionale est seule compétente pour
@@ -2224,22 +2163,15 @@ Elle est compétente, sous réserve de la votation populaire facultative (art.
 150), pour
 a
 b
-c
-d*
 
 les objets mentionnés dans la législation spéciale;
 la modification ou l’abrogation des règlements qui délèguent l’accomplissement d’autres tâches à la conférence régionale, pour autant qu’ils ne
 soumettent pas de telles décisions à la votation obligatoire;
+c
 l’édiction, la modification ou l’abrogation du règlement d’organisation (art.
 144, al. 4), ainsi que
-l’édiction, la modification ou l’abrogation des autres règlements.
-
-41
-
-170.11
-
+d * l’édiction, la modification ou l’abrogation des autres règlements.
 4
-
 Elle peut autoriser le directoire et les commissions à édicter des ordonnances. *
 5
 
@@ -2260,6 +2192,11 @@ d’une commission prend fin si la personne concernée quitte ses fonctions comm
 
 Le transfert de compétences décisionnelles aux commissions requiert une
 base dans le règlement d'organisation.
+
+41
+
+170.11
+
 5
 
 En cas de besoin, les commissions peuvent instituer des sections (sous-commissions) et faire appel à des tiers (représentations du canton et des régions
@@ -2287,10 +2224,6 @@ et habitantes ou fraction de tranche, en sus:
 
 1 voix
 
-170.11
-
-42
-
 4
 
 L’importance démographique servant de base au calcul de la pondération des
@@ -2317,14 +2250,23 @@ Art. 149 * Votation populaire régionale
 Font l'objet d’une votation populaire régionale
 a
 b
-c
+1)
 
 la création et la dissolution d'une conférence régionale,
 les référendums ayant abouti, et
+RSB 631.1
+
+170.11
+
+42
+
+c
+
 les initiatives.
-2
 Les votations sur les objets mentionnés à l'alinéa 1 ont lieu à la majorité des
 votants et à la majorité des communes concernées.
+2
+
 Art. 150 * Référendum populaire et référendum des autorités
 1
 Dans les 90 jours à compter de la publication, deux pour cent du corps électoral ou dix pour cent des communes du périmètre concerné peuvent exiger une
@@ -2338,15 +2280,6 @@ c
 l'édiction ou la modification du règlement d'organisation.
 2
 Sauf réglementation contraire des communes, le conseil communal est compétent en matière de référendum des autorités.
-
-1)
-
-RSB 631.1
-
-43
-
-170.11
-
 Art. 151 * Initiative populaire et initiative des autorités
 1
 Cinq pour cent du corps électoral ou vingt pour cent des communes peuvent
@@ -2377,7 +2310,12 @@ Le directoire invalide toute initiative contraire à la loi ou irréalisable apr
 avoir entendu le comité d'initiative.
 6
 
-Le corps électoral est appelé à se prononcer sur les initiatives valables lorsqu'elles portent sur la dissolution d’une conférence régionale ou que l'assem blée régionale les a rejetées.
+Le corps électoral est appelé à se prononcer sur les initiatives valables lorsqu'elles portent sur la dissolution d’une conférence régionale ou que l'assemblée régionale les a rejetées.
+
+43
+
+170.11
+
 Art. 152 * Disposition commune
 1
 L'assemblée régionale traite les référendums et les initiatives ayant abouti.
@@ -2395,11 +2333,6 @@ L'objet d'un référendum ou d'une initiative est approuvé à la majorité des 
 
 La procédure de votation est régie par application analogique des dispositions
 de la législation sur les droits politiques.
-
-170.11
-
-44
-
 Art. 153 * Rapport de gestion, droit à l'information et à la consultation
 1
 Les conférences régionales rendent compte chaque année de leurs activités
@@ -2428,6 +2361,11 @@ alinéa 2 est applicable par analogie. *
 Art. 155 * Financement et répartition des coûts
 1
 Les frais administratifs liés à la gestion d'une conférence régionale sont répartis entre les communes membres en fonction de leur importance démographique.
+
+170.11
+
+44
+
 2
 
 L’importance démographique est déterminée en application des articles 7 et 9
@@ -2443,11 +2381,6 @@ Dans le domaine des tâches obligatoires, la répartition des coûts et le verse
 5
 
 Dans le domaine des autres tâches déléguées par les communes, le financement et la répartition des coûts sont régis par voie réglementaire.
-
-45
-
-170.11
-
 Art. 156 *
 1
 Les décisions et les actes législatifs des organes d’une conférence régionale,
@@ -2480,6 +2413,10 @@ moins que des dispositions spéciales ne l’attribuent à d’autres services c
 
 Les articles 85 ss sont applicables par analogie.
 
+45
+
+170.11
+
 Art. 158a *
 1
 Les articles 31, 32, 34, 36, 47 à 49a et 80 à 84 sont applicables par analogie
@@ -2496,11 +2433,6 @@ courir dès l'entrée en vigueur de la présente loi. *
 Le Conseil-exécutif établit dans un délai d'un an un plan d'assainissement
 contraignant avec toute commune ayant un découvert au moment de l'entrée
 en vigueur de la présente loi.
-
-170.11
-
-46
-
 Art. 160
 Adaptation des prescriptions communales
 1
@@ -2519,14 +2451,13 @@ Le Conseil-exécutif édicte les prescriptions nécessaires à l'exécution de l
 présente loi.
 2
 
-Il édicte en particulier des prescriptions
-
 a
+
+Il édicte en particulier des prescriptions
 
 de procédure sur la formation et la suppression de communes, de même
 que sur les modifications territoriales,
-b
-de procédure sur la protection des minorités,
+b * de procédure sur la protection des minorités,
 c
 sur la gestion financière des communes,
 d
@@ -2538,10 +2469,15 @@ concernant le pouvoir répressif des communes,
 g
 concernant les compétences et les particularités de groupements composés de communes de plusieurs cantons,
 h* …
+
+170.11
+
+46
+
 3
+
 Il peut déléguer sa compétence législative selon l'alinéa 2, lettre c en totalité
-ou en partie à la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques. *
+ou en partie à la Direction de l’intérieur et de la justice. *
 Art. 162
 Modification d'actes législatifs
 1
@@ -2550,37 +2486,22 @@ Les actes législatifs suivants sont modifiés:
 2.
 3.
 4.
-1)
-2)
-3)
-4)
+5.
+6.
+7.
+8.
+9.
 
 Loi du 5 mai 1980 sur les droits politiques (LDP) 1)
 Loi du 19 mars 1992 sur l'école obligatoire (LEO)2)
 Loi du 16 novembre 1989 sur la protection de l'air3)
 Loi du 9 septembre 1975 sur le maintien de locaux d'habitation 4)
-Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
-RSB 432.210
-RSB 823.1
-RSB 853.1, n'est plus valable; ROB 10–73
-
-47
-
-170.11
-
-5.
-
 Loi du 23 juin 1993 portant introduction de la loi fédérale sur l'assurancevieillesse et survivants (LiLAVS)5)
-Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC) 6)
+Loi du 16 novembre 1989 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité (LPCC)6)
 Loi du 1er décembre 1996 sur le repos pendant les jours fériés officiels 7)
-Loi du 17 avril 1966 sur la projection des films8)
+Loi du 17 avril 1966 sur la projection des films 8)
 Loi du 2 novembre 1993 sur l'information du public (Loi sur l'information;
 LIn)9)
-
-6.
-7.
-8.
-9.
 
 Art. 163
 Abrogation d'actes législatifs
@@ -2605,14 +2526,10 @@ Art. 164
 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-
-T1 Disposition transitoire de la modification du 21.03.2018 *
-Art. T1-1 *
-1
-La modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 ne sont appli cables qu'au 1er janvier 2020.
-
-Berne, 16 mars 1998
-
+1)
+2)
+3)
+4)
 5)
 6)
 
@@ -2620,25 +2537,37 @@ Berne, 16 mars 1998
 8)
 9)
 
-Au nom du Grand Conseil,
-le président: Seiler
-le chancelier: Nuspliger
-
+Abrogée par L du 5. 6. 2012 sur les droits politiques (LDP); RSB 141.1
+RSB 432.210
+RSB 823.1
+RSB 853.1, n'est plus valable; ROB 10–73
 RSB 841.11
 Abrogée par L du 27. 11. 2008 portant introduction de la loi fédérale sur les prestations complé mentaires à l'AVS et à l'AI (LiLPC); RSB 841.31
 RSB 555.1
 Abrogée le 14. 4. 2003 (ROB 03–121); RSB 935.41
 RSB 107.1
 
+47
+
 170.11
+
+T1 Disposition transitoire de la modification du 21.03.2018 *
+Art. T1-1 *
+1
+La modification des articles 126, alinéas 1 et 2 et 129, alinéa 1 ne sont applicables qu'au 1er janvier 2020.
+
+Berne, 16 mars 1998
+
+Au nom du Grand Conseil,
+le président: Seiler
+le chancelier: Nuspliger
+
 ACE no 1972 du 2 septembre 1998:
 entrée en vigueur le 1er janvier 1999
 
-48
-
-49
-
 170.11
+
+48
 
 Tableau des modifications par date de décision
 Décision
@@ -2859,7 +2788,7 @@ introduit
 07-103
 07-103
 
-170.11
+49
 Décision
 17.06.2007
 17.06.2007
@@ -2906,7 +2835,7 @@ Décision
 10.04.2008
 10.04.2008
 
-50
+170.11
 Entrée en vigueur
 01.01.2008
 01.01.2008
@@ -3094,7 +3023,7 @@ abrogé
 08-109
 08-109
 
-51
+170.11
 Décision
 10.04.2008
 10.04.2008
@@ -3141,7 +3070,7 @@ Décision
 28.03.2012
 28.03.2012
 
-170.11
+50
 Entrée en vigueur
 01.01.2009
 01.01.2009
@@ -3329,7 +3258,7 @@ modifié
 12-67
 12-67
 
-170.11
+51
 Décision
 28.03.2012
 28.03.2012
@@ -3368,8 +3297,15 @@ Décision
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
-52
+170.11
 Entrée en vigueur
 01.01.2013
 01.01.2013
@@ -3408,6 +3344,13 @@ Entrée en vigueur
 01.10.2018
 01.10.2018
 01.10.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -3452,6 +3395,13 @@ Art. 128 al. 5
 Art. 129 al. 1
 Titre T1
 Art. T1-1
+Art. 4b al. 2
+Art. 74 al. 3
+Art. 75 al. 2
+Art. 77 al. 2
+Art. 79 al. 1
+Art. 82 al. 2
+Art. 82 al. 3, a
 
 modifié
 titre modifié
@@ -3490,6 +3440,13 @@ introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 12-67
 12-67
@@ -3528,6 +3485,43 @@ introduit
 18-062
 18-062
 18-062
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+
+170.11
+Décision
+02.09.2020
+02.09.2020
+02.09.2020
+
+52
+Entrée en vigueur
+01.11.2020
+01.11.2020
+01.11.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 116 al. 3
+Art. 161 al. 2, b
+Art. 161 al. 3
+
+modifié
+modifié
+modifié
+
+20-091
+20-091
+20-091
 
 53
 
@@ -3551,6 +3545,7 @@ Art. 4 al. 4
 Art. 4a
 Titre 1.1a
 Art. 4b
+Art. 4b al. 2
 Art. 4c
 Art. 4c al. 2
 Art. 4d
@@ -3578,7 +3573,6 @@ Art. 37 al. 1, d
 Art. 37 al. 2
 Titre 1.3.9
 Art. 47 al. 2
-Art. 47 al. 2, a
 
 16.03.1998
 17.06.2007
@@ -3593,6 +3587,7 @@ Art. 47 al. 2, a
 23.09.2012
 23.09.2012
 23.09.2012
+02.09.2020
 23.09.2012
 21.03.2018
 23.09.2012
@@ -3620,7 +3615,6 @@ Art. 47 al. 2, a
 08.09.2005
 10.04.2008
 08.09.2005
-28.03.2012
 
 Entrée en vigueur
 01.01.1999
@@ -3636,6 +3630,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
 01.10.2018
 01.01.2013
@@ -3663,7 +3658,6 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 01.01.2007
-01.01.2013
 
 Modification
 
@@ -3682,6 +3676,7 @@ modifié
 introduit
 introduit
 introduit
+modifié
 introduit
 modifié
 introduit
@@ -3706,7 +3701,6 @@ introduit
 introduit
 introduit
 introduit
-modifié
 modifié
 modifié
 modifié
@@ -3724,6 +3718,7 @@ modifié
 12-83
 12-83
 12-83
+20-091
 12-83
 18-062
 12-83
@@ -3751,7 +3746,6 @@ modifié
 06-39
 08-109
 06-39
-12-67
 
 170.11
 
@@ -3761,6 +3755,7 @@ Elément
 
 Décision
 
+Art. 47 al. 2, a
 Art. 47 al. 2, b
 Art. 49a
 Titre 1.3a
@@ -3782,7 +3777,9 @@ Art. 70 al. 1
 Art. 73
 Art. 74 al. 1
 Art. 74 al. 3
+Art. 74 al. 3
 Art. 75
+Art. 75 al. 2
 Art. 76 al. 1
 Art. 76 al. 1, a
 Art. 76 al. 1, c
@@ -3792,20 +3789,18 @@ Art. 77 al. 1
 Art. 77 al. 1
 Art. 77 al. 2
 Art. 77 al. 2
+Art. 77 al. 2
 Art. 78 al. 2
 Art. 78 al. 2
 Art. 78 al. 3, a
 Art. 78 al. 3, b
 Art. 79
+Art. 79 al. 1
 Art. 81 al. 4
 Art. 81 al. 4
 Art. 82 al. 2
-Art. 82 al. 3
-Art. 83
-Art. 83 al. 3
-Art. 84 al. 1
-Art. 84 al. 1
 
+28.03.2012
 28.03.2012
 10.04.2008
 24.03.2010
@@ -3827,7 +3822,9 @@ Art. 84 al. 1
 28.03.2012
 28.03.2012
 28.03.2012
+02.09.2020
 28.03.2012
+02.09.2020
 10.04.2008
 28.03.2012
 28.03.2012
@@ -3837,21 +3834,19 @@ Art. 84 al. 1
 28.03.2012
 28.03.2006
 28.03.2012
+02.09.2020
 23.06.2004
 28.03.2012
 28.03.2012
 28.03.2012
 24.03.2010
+02.09.2020
 16.09.2004
 24.03.2010
 24.03.2010
-24.03.2010
-24.03.2010
-10.04.2008
-10.04.2008
-24.03.2010
 
 Entrée en vigueur
+01.01.2013
 01.01.2013
 01.01.2009
 01.11.2010
@@ -3873,7 +3868,9 @@ Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
+01.11.2020
 01.01.2009
 01.01.2013
 01.01.2013
@@ -3883,24 +3880,22 @@ Entrée en vigueur
 01.01.2013
 01.01.2010
 01.01.2013
+01.11.2020
 01.05.2005
 01.01.2013
 01.01.2013
 01.01.2013
 01.11.2010
+01.11.2020
 01.01.2005
 01.11.2010
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2009
-01.01.2009
 01.11.2010
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 introduit
 introduit
@@ -3919,6 +3914,8 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -3934,18 +3931,16 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 modifié
 modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 
+12-67
 12-67
 08-109
 10-75
@@ -3967,7 +3962,9 @@ modifié
 12-67
 12-67
 12-67
+20-091
 12-67
+20-091
 08-109
 12-67
 12-67
@@ -3977,18 +3974,15 @@ modifié
 12-67
 08-134
 12-67
+20-091
 05-14
 12-67
 12-67
 12-67
 10-75
+20-091
 05-45
 10-75
-10-75
-10-75
-10-75
-08-109
-08-109
 10-75
 
 55
@@ -3999,6 +3993,13 @@ Elément
 
 Décision
 
+Art. 82 al. 2
+Art. 82 al. 3
+Art. 82 al. 3, a
+Art. 83
+Art. 83 al. 3
+Art. 84 al. 1
+Art. 84 al. 1
 Art. 84 al. 2
 Art. 91a
 Titre 1.9
@@ -4019,6 +4020,7 @@ Art. 105
 Art. 106
 Art. 107
 Art. 116 al. 3
+Art. 116 al. 3
 Art. 118 al. 3
 Art. 123 al. 1
 Art. 124
@@ -4035,15 +4037,14 @@ Art. 137 al. 4
 Art. 138
 Art. 138 al. 2
 Art. 138 al. 2
-Art. 139
-Art. 139 al. 3
-Art. 140
-Art. 141
-Art. 141 al. 1, b
-Art. 141 al. 1, d
-Art. 142
-Art. 143
 
+02.09.2020
+24.03.2010
+02.09.2020
+24.03.2010
+10.04.2008
+10.04.2008
+24.03.2010
 10.04.2008
 10.04.2008
 10.04.2008
@@ -4064,6 +4065,7 @@ Art. 143
 10.04.2008
 10.04.2008
 10.04.2008
+02.09.2020
 23.09.2012
 17.06.2007
 10.04.2008
@@ -4080,16 +4082,15 @@ Art. 143
 17.06.2007
 23.06.2004
 10.04.2008
-17.06.2007
-23.06.2004
-17.06.2007
-17.06.2007
-15.05.2011
-15.05.2011
-17.06.2007
-17.06.2007
 
 Entrée en vigueur
+01.11.2020
+01.11.2010
+01.11.2020
+01.11.2010
+01.01.2009
+01.01.2009
+01.11.2010
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4110,6 +4111,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.11.2020
 01.01.2013
 01.01.2008
 01.01.2009
@@ -4126,19 +4128,18 @@ Entrée en vigueur
 01.01.2008
 01.05.2005
 01.01.2009
-01.01.2008
-01.05.2005
-01.01.2008
-01.01.2008
-01.01.2012
-01.01.2012
-01.01.2008
-01.01.2008
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 abrogé
@@ -4159,20 +4160,15 @@ abrogé
 abrogé
 abrogé
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
-introduit
-introduit
-introduit
+modifié
 modifié
 modifié
 introduit
@@ -4180,10 +4176,15 @@ introduit
 introduit
 introduit
 modifié
-introduit
-introduit
-introduit
+modifié
 
+20-091
+10-75
+20-091
+10-75
+08-109
+08-109
+10-75
 08-109
 08-109
 08-109
@@ -4204,6 +4205,7 @@ introduit
 08-109
 08-109
 08-109
+20-091
 12-83
 07-103
 08-109
@@ -4220,14 +4222,6 @@ introduit
 07-103
 05-14
 08-109
-07-103
-05-14
-07-103
-07-103
-11-91
-11-91
-07-103
-07-103
 
 170.11
 
@@ -4237,6 +4231,14 @@ Elément
 
 Décision
 
+Art. 139
+Art. 139 al. 3
+Art. 140
+Art. 141
+Art. 141 al. 1, b
+Art. 141 al. 1, d
+Art. 142
+Art. 143
 Art. 143 al. 4
 Art. 144
 Art. 144 al. 5
@@ -4270,11 +4272,18 @@ Art. 158a
 Titre 2.9
 Art. 159 al. 1
 Art. 160 al. 2
+Art. 161 al. 2, b
 Art. 161 al. 2, h
 Art. 161 al. 3
-Titre T1
-Art. T1-1
 
+17.06.2007
+23.06.2004
+17.06.2007
+17.06.2007
+15.05.2011
+15.05.2011
+17.06.2007
+17.06.2007
 24.03.2010
 17.06.2007
 24.03.2010
@@ -4308,12 +4317,19 @@ Art. T1-1
 17.06.2007
 28.03.2012
 23.06.2004
+02.09.2020
 31.03.2009
 23.06.2004
-21.03.2018
-21.03.2018
 
 Entrée en vigueur
+01.01.2008
+01.05.2005
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+01.01.2008
+01.01.2008
 01.11.2010
 01.01.2008
 01.11.2010
@@ -4347,10 +4363,9 @@ Entrée en vigueur
 01.01.2008
 01.01.2013
 01.05.2005
+01.11.2020
 01.01.2010
 01.05.2005
-01.10.2018
-01.10.2018
 
 Modification
 
@@ -4360,6 +4375,14 @@ introduit
 introduit
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -4389,45 +4412,84 @@ introduit
 modifié
 modifié
 introduit
+modifié
 abrogé
 introduit
+
+07-103
+05-14
+07-103
+07-103
+11-91
+11-91
+07-103
+07-103
+10-75
+07-103
+10-75
+07-103
+07-103
+10-75
+10-75
+10-75
+07-103
+10-75
+07-103
+10-75
+07-103
+07-103
+07-103
+07-103
+07-103
+07-103
+12-67
+10-75
+07-103
+10-75
+07-103
+08-109
+08-109
+08-109
+07-103
+07-103
+08-109
+10-75
+07-103
+12-67
+05-14
+20-091
+09-146
+05-14
+
+57
+
+170.11
+
+Elément
+
+Décision
+
+Art. 161 al. 3
+Titre T1
+Art. T1-1
+
+02.09.2020
+21.03.2018
+21.03.2018
+
+Entrée en vigueur
+01.11.2020
+01.10.2018
+01.10.2018
+
+Modification
+
+Référence ROB
+
+modifié
 introduit
 introduit
 
-10-75
-07-103
-10-75
-07-103
-07-103
-10-75
-10-75
-10-75
-07-103
-10-75
-07-103
-10-75
-07-103
-07-103
-07-103
-07-103
-07-103
-07-103
-12-67
-10-75
-07-103
-10-75
-07-103
-08-109
-08-109
-08-109
-07-103
-07-103
-08-109
-10-75
-07-103
-12-67
-05-14
-09-146
-05-14
+20-091
 18-062
 18-062
