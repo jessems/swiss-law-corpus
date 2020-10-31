@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/125989/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191710/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn dies ausdrücklich bestimmt wird.
 4 Abweichungen von beachtlich erklärten Richtlinien und Normalien werden im baurechtlichen Entscheid kurz begründet; sieht der
 Anhang eine Orientierungspflicht vor, wird der bezeichneten Amtsstelle eine Kopie der Bewilligung zugestellt.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 1
 
@@ -135,7 +135,7 @@ a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung 
 b. nach Geschlechtern getrennte Waschgelegenheiten und Abortanlagen,
 c. Aufenthaltsräume.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 3
 
@@ -218,7 +218,7 @@ gelten für
 A. Allgemein
 a. Bauten und Anlagen, die beheizt oder gekühlt werden,
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 5
 
@@ -254,13 +254,17 @@ richtet sich nach dem Umweltschutzgesetz10 und seinen Ausführungsbestimmungen.
 
 Luftreinhaltung
 
-§ 19 a.74 1 Die Zuständigkeit für die Bewilligung von stationären
+§ 19 a.77 1 Die Zuständigkeit für die Bewilligung von stationären
 Anlagen mit Auswirkungen auf die Lufthygiene bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung richtet sich
-nach Ziff. 4.1–4.3 des Anhangs der Bauverfahrensverordnung vom 3. Dezember 19976. Die für die Bewilligung zuständige Stelle ist auch zuständig für die Kontrolle der Anlage.
-2 Das Amt für Abfall, Wasser, Energie und Luft (AWEL) stellt im
+nach Ziff. 4.1–4.3 des Anhangs der Bauverfahrensverordnung vom 3. Dezember 1997 (BVV)6. Die für die Bewilligung zuständige Stelle ist auch
+zuständig für die Kontrolle der Anlage.
+2 Die Städte Winterthur und Zürich führen für die Beurteilung von
+Bauten und Anlagen nach Ziff. 4.1–4.3 des Anhangs der BVV eigene
+Fachstellen. Sie werden für die Bewilligungs- und Kontrolltätigkeit vom
+Kanton angemessen entschädigt.
+3 Das Amt für Abfall, Wasser, Energie und Luft (AWEL) stellt im
 Rahmen der Aufsicht sicher, dass der Vollzug der Städte Zürich und
 Winterthur dem kantonalen Vollzug entspricht. Es erlässt die erforderlichen Weisungen.
-
 6
 
 Besondere Bauverordnung I (BBV I)
@@ -300,7 +304,7 @@ Laubengänge, brüstungslose Fenster, Treppen, Stützmauern, Schächte
 und Zugänge oder Zufahrten zu Hofunterkellerungen, sind so zu
 sichern, dass keine Absturzgefahr, insbesondere für Kinder, besteht.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 7
 
@@ -390,7 +394,7 @@ die einen getrennten Betrieb ermöglichen.59
 Anlage zur Nutzung der Abluftwärme auszurüsten, sofern der Abluftvolumenstrom mehr als 1000 m3/h und die Betriebsdauer mehr als
 500 Stunden pro Jahr beträgt. Dabei gelten mehrere getrennte einfache Abluftanlagen im gleichen Gebäude als eine Anlage.59
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 9
 
@@ -480,7 +484,7 @@ Betrieb zu untersagen.
 Hauskontrollheft eingetragen, in das die Behörden jederzeit Einblick
 nehmen können.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 11
 
@@ -578,7 +582,7 @@ Schweizerischen Obligationenrecht.
 setzt oder mit denen ausschliesslich oder zusammen mit der Raumlufttemperatur die Raumluftfeuchtigkeit beeinflusst werden kann, gelten
 als Klimaanlagen.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 13
 
@@ -661,7 +665,7 @@ PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinn- Übergangs- 
 bestimmungen
 gemäss anwendbar.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 15
 
@@ -749,7 +753,7 @@ im Aussenraum (Norm SN 586 491)
 Behinderten- und betagtengerechtes Bauen
 2.5159 Norm SIA 500:2009, Hindernisfreie Bauten
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 17
 
@@ -843,7 +847,7 @@ LSV13), sofern sie mittels einfacher Massnahmen gemäss
 Formular der Fachstelle Lärmschutz eingehalten werden
 können;
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 19
 
@@ -931,7 +935,7 @@ Abs. 1 PBG3 sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 19976
 (Fachbereich Rück- und Umbau von Bauten und Anlagen)
 a. die Bestimmungen über die Ermittlung, Vermeidung und
 Entsorgung von Bauabfällen aus dem Rück- und Umbau
-von Bauten und Anlagen (Art. 30ff. USG10, Art. 9, Art. 16–
+von Bauten und Anlagen (Art. 30 ff. USG10, Art. 9, Art. 16–
 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015
 über die Vermeidung und die Entsorgung von Abfällen15,
 Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005
@@ -944,7 +948,7 @@ Abs. 2 PBG3).
 OS 48, 184.
 LS 175.2.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 21
 
@@ -1051,7 +1055,7 @@ Kraft seit 1. Januar 2008.
 58 Eingefügt durch RRB vom 31. März 2009 (OS 64, 129; ABl 2009, 552). In
 Kraft seit 1. Juli 2009.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 23
 
@@ -1096,5 +1100,7 @@ seit 1. Oktober 2019.
 seit 1. Oktober 2019.
 76 Aufgehoben durch RRB vom 10. Juli 2019 (OS 74, 500; ABl 2019-07-19). In
 Kraft seit 1. Oktober 2019.
+77 Fassung gemäss RRB vom 2. September 2020 (OS 75, 463; ABl 2020-09-11). In
+Kraft seit 1. November 2020.
 
 24
