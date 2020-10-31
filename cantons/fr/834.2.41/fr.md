@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2020-03-16"
-source: "https://www.lexfind.ch/tolv/184034/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191694/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Ordonnance fixant la liste des établissements médico-sociaux
 du canton de Fribourg
-du 30.01.2018 (version entrée en vigueur le 16.03.2020)
+du 30.01.2018 (version entrée en vigueur le 01.11.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 39 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie;
@@ -32,16 +32,16 @@ Etablissements du district de la Sarine
 La liste des établissements médico-sociaux du district de la Sarine est la suivante:
 a) Lits EMS long séjour reconnus
 1.
-Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 lits;
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 142 lits;
 2.
 EMS La Providence, 1700 Fribourg: 92 lits;
 3.
-Résidence des Chênes, 1700 Fribourg: 70 lits;
+Résidence des Chênes, 1700 Fribourg: 83 lits;
 4.
 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg: 87
 lits;
 5.
-Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 lits;
+…
 6.
 Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 lits;
 7.
@@ -74,7 +74,7 @@ Home du Gibloux, 1726 Farvagny: 3 lits;
 Foyer Les Peupliers, 1724 Le Mouret: 17 lits.
 Lits EMS court séjour reconnus
 1.
-Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 lits;
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 4 lits;
 2.
 Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 lits,
 3.
@@ -149,11 +149,11 @@ Foyer Saint-Joseph, 1634 La Roche: 47 lits;
 Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44
 lits;
 7.
-Foyer Saint-Vincent, 1628 Vuadens: 40 lits;
+EMS de la Sionge, 1628 Vuadens: 71 lits;
 8.
 Foyer Saint-Germain, 1663 Gruyères: 31 lits;
 9.
-Foyer Saint-Joseph, 1625 Sâles: 31 lits;
+…
 10. Foyer Saint-Joseph, 1642 Sorens: 25 lits.
 b) Lits EMS long séjour AOS
 1.
@@ -166,7 +166,7 @@ c) Lits EMS court séjour reconnus
 1.
 Home Vallée de la Jogne, 1637 Charmey: 2 lits;
 2.
-Foyer Saint-Joseph, 1625 Sâles: 3 lits.
+EMS de la Sionge, 1628 Vuadens: 3 lits.
 d) Places en foyer de jour
 1.
 Home Vallée de la Jogne, 1637 Charmey: 7 places.
@@ -176,7 +176,7 @@ Etablissements du district du Lac
 La liste des établissements médico-sociaux du district du Lac est la suivante:
 a) Lits EMS long séjour reconnus
 1.
-Pflegeheim des Seebezirks, 3280 Morat: 82 lits;
+Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
 3
 
 834.2.41
@@ -237,7 +237,7 @@ Etablissements du district de la Broye
 La liste des établissements médico-sociaux du district de la Broye est la suivante:
 a) Lits EMS long séjour reconnus
 1.
-EMS Les Grèves du Lac, 1544 Gletterens: 32 lits;
+EMS Les Grèves du Lac, 1544 Gletterens: 36 lits;
 2.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
 b) Lits EMS long séjour AOS: Aucun lit.
@@ -283,6 +283,8 @@ La liste des établissements médico-sociaux au bénéfice d'un mandat cantonal 
 a) Lits EMS long séjour reconnus
 1.
 EMS Les Camélias, 1633 Marsens: 15 lits.
+2.
+Unité EMS HFR, 1681 Billens: 17 lits.
 b) Lits EMS long séjour AOS
 1.
 Institution de santé pour religieux de Fribourg, 1700 Fribourg: 70
@@ -295,16 +297,17 @@ EMS La Providence, 1700 Fribourg: 19 lits.
 d) Places en foyer de jour
 1.
 La Famille au Jardin, 1717 St. Ursen: 11 places.
-Art. 9
-Abrogation
-1
-L'ordonnance du 3 juillet 2007 fixant la liste des établissements médico-sociaux du canton de Fribourg (RSF 834.2.41) est abrogée.
+
 5
 
 834.2.41
 
 Liste des établissements médico-sociaux – O
 
+Art. 9
+Abrogation
+1
+L'ordonnance du 3 juillet 2007 fixant la liste des établissements médico-sociaux du canton de Fribourg (RSF 834.2.41) est abrogée.
 Art. 10
 Entrée en vigueur
 1
@@ -337,6 +340,16 @@ Elément touché
 12.02.2019
 12.02.2019
 13.03.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
 
 Acte
 Art. 1 al. 1, a), 7.
@@ -351,6 +364,16 @@ Art. 4 al. 1, b), 2.
 Art. 5 al. 1, b)
 Art. 5 al. 1, b), 1.
 Art. 4 al. 1, a), 1.
+Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 3.
+Art. 1 al. 1, a), 5.
+Art. 1 al. 1, c), 1.
+Art. 3 al. 1, a), 7.
+Art. 3 al. 1, a), 9.
+Art. 3 al. 1, c), 2.
+Art. 4 al. 1, a), 1.
+Art. 6 al. 1, a), 1.
+Art. 8 al. 1, a), 2.
 
 Type de
 modification
@@ -367,6 +390,16 @@ abrogé
 modifié
 introduit
 modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -383,21 +416,36 @@ vigueur
 01.01.2019
 01.01.2019
 16.03.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
+01.11.2020
+01.11.2020
+01.11.2020
 16.03.2020
-01.01.2019
-01.01.2019
-01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -417,50 +465,75 @@ Source (ROF depuis 2002)
 2019_011
 2019_011
 2020_027
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 1 al. 1, a), 1.
+Art. 1 al. 1, a), 3.
+Art. 1 al. 1, a), 5.
 Art. 1 al. 1, a), 7.
 Art. 1 al. 1, a), 10.
 Art. 1 al. 1, b), 1.
+Art. 1 al. 1, c), 1.
 Art. 2 al. 1, b)
 Art. 2 al. 1, b), 1.
+Art. 3 al. 1, a), 7.
+Art. 3 al. 1, a), 9.
+Art. 3 al. 1, c), 2.
+Art. 4 al. 1, a), 1.
 Art. 4 al. 1, a), 1.
 Art. 4 al. 1, a), 4.
 Art. 4 al. 1, a), 5.
 Art. 4 al. 1, b), 1.
-Art. 4 al. 1, b), 2.
-Art. 5 al. 1, b)
-Art. 5 al. 1, b), 1.
 
 Type de
 modification
 acte de base
 modifié
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 introduit
 modifié
+abrogé
+modifié
+modifié
+modifié
 modifié
 modifié
 abrogé
-abrogé
-modifié
-introduit
 
 Adoption
 30.01.2018
+12.10.2020
+12.10.2020
+12.10.2020
 12.02.2019
 12.02.2019
 12.02.2019
+12.10.2020
 12.02.2019
 12.02.2019
+12.10.2020
+12.10.2020
+12.10.2020
 13.03.2020
-12.02.2019
-12.02.2019
-12.02.2019
+12.10.2020
 12.02.2019
 12.02.2019
 12.02.2019
@@ -468,15 +541,62 @@ Adoption
 7
 
 2018_007
+2020_131
+2020_131
+2020_131
 2019_011
 2019_011
 2019_011
+2020_131
 2019_011
 2019_011
+2020_131
+2020_131
+2020_131
 2020_027
+2020_131
 2019_011
 2019_011
 2019_011
+
+834.2.41
+
+Liste des établissements médico-sociaux – O
+Elément touché
+Art. 4 al. 1, b), 2.
+Art. 5 al. 1, b)
+Art. 5 al. 1, b), 1.
+Art. 6 al. 1, a), 1.
+Art. 8 al. 1, a), 2.
+
+Type de
+modification
+abrogé
+modifié
+introduit
+modifié
+introduit
+
+Adoption
+12.02.2019
+12.02.2019
+12.02.2019
+12.10.2020
+12.10.2020
+
+8
+
+Entrée en
+vigueur
+01.01.2019
+01.01.2019
+01.01.2019
+01.11.2020
+01.11.2020
+
+Source (ROF depuis 2002)
 2019_011
 2019_011
 2019_011
+2020_131
+2020_131

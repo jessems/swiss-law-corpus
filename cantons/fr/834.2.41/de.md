@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2020-03-16"
-source: "https://www.lexfind.ch/tolv/184034/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 834.2.41
 Verordnung über die Liste der Pflegeheime des Kantons
 Freiburg
-vom 30.01.2018 (Fassung in Kraft getreten am 16.03.2020)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 39 des Bundesgesetzes vom 18. März 1994 über die
@@ -33,16 +33,16 @@ Pflegeheime des Saanebezirks
 Liste der Pflegeheime des Saanebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
-Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 Betten;
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 142 Betten;
 2.
 EMS La Providence, 1700 Freiburg: 92 Betten;
 3.
-Résidence des Chênes, 1700 Freiburg: 70 Betten;
+Résidence des Chênes, 1700 Freiburg: 83 Betten;
 4.
 Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87
 Betten;
 5.
-Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 Betten;
+…
 1
 
 834.2.41
@@ -74,7 +74,7 @@ Home du Gibloux, 1726 Farvagny: 3 Betten;
 Foyer Les Peupliers, 1724 Le Mouret: 17 Betten;
 Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
-Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 Betten;
+Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 4 Betten;
 2.
 Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 Betten;
 3.
@@ -147,11 +147,11 @@ Foyer Saint-Joseph, 1634 La Roche: 47 Betten;
 Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44
 Betten;
 7.
-Foyer Saint-Vincent, 1628 Vuadens: 40 Betten;
+EMS de la Sionge, 1628 Vuadens: 71 Betten;
 8.
 Foyer Saint-Germain, 1663 Gruyères: 31 Betten;
 9.
-Foyer Saint-Joseph, 1625 Sâles: 31 Betten;
+…
 10. Foyer Saint-Joseph, 1642 Sorens: 25 Betten.
 b) OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
@@ -164,7 +164,7 @@ c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
 1.
 Home Vallée de la Jogne, 1637 Charmey: 2 Betten;
 2.
-Foyer Saint-Joseph, 1625 Sâles: 3 Betten.
+EMS de la Sionge, 1628 Vuadens: 3 Betten.
 d) Betreuungsplätze im Tagesheim
 1.
 Home Vallée de la Jogne, 1637 Charmey: 7 Plätze.
@@ -174,7 +174,7 @@ Pflegeheime des Seebezirks
 Liste der Pflegeheime des Seebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
-Pflegeheim des Seebezirks, 3280 Murten: 82 Betten;
+Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
 
 3
 
@@ -236,7 +236,7 @@ Pflegeheime des Broyebezirks
 Liste der Pflegeheime des Broyebezirks:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
-EMS Les Grèves du Lac, 1544 Gletterens: 32 Betten;
+EMS Les Grèves du Lac, 1544 Gletterens: 36 Betten;
 2.
 Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
 b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
@@ -283,6 +283,8 @@ Liste der Pflegeheime des Kantons Freiburg mit einem kantonalen Auftrag:
 a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
 1.
 EMS Les Camélias, 1633 Marsens: 15 Betten.
+2.
+Pflegeheimabteilung HFR, 1681 Billens: 17 Betten.
 b) OKP-Pflegeheimbetten für Langzeitaufenthalte
 1.
 Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70
@@ -295,11 +297,6 @@ EMS La Providence, 1700 Freiburg: 19 Betten.
 d) Betreuungsplätze im Tagesheim
 1.
 La Famille au Jardin, 1717 St. Ursen: 11 Plätze.
-Art. 9
-Aufhebung bisherigen Rechts
-1
-Die Verordnung vom 3. Juli 2007 über die Liste der Pflegeheime des
-Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
 
 5
 
@@ -307,6 +304,11 @@ Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
 
 Liste der Pflegeheime – V
 
+Art. 9
+Aufhebung bisherigen Rechts
+1
+Die Verordnung vom 3. Juli 2007 über die Liste der Pflegeheime des
+Kantons Freiburg (SGF 834.2.41) wird aufgehoben.
 Art. 10
 Inkrafttreten
 1
@@ -335,6 +337,16 @@ Beschluss
 12.02.2019
 12.02.2019
 13.03.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
+12.10.2020
 
 Berührtes Element
 Erlass
@@ -350,6 +362,16 @@ Art. 4 Abs. 1, b), 2.
 Art. 5 Abs. 1, b)
 Art. 5 Abs. 1, b), 1.
 Art. 4 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 3.
+Art. 1 Abs. 1, a), 5.
+Art. 1 Abs. 1, c), 1.
+Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 9.
+Art. 3 Abs. 1, c), 2.
+Art. 4 Abs. 1, a), 1.
+Art. 6 Abs. 1, a), 1.
+Art. 8 Abs. 1, a), 2.
 
 Änderungstyp
 Grunderlass
@@ -365,6 +387,16 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
 
 Inkrafttreten
 01.01.2018
@@ -380,6 +412,16 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 16.03.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Quelle (ASF seit 2002)
 2018_007
@@ -395,16 +437,33 @@ Quelle (ASF seit 2002)
 2019_011
 2019_011
 2020_027
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
+2020_131
 
 Inkrafttreten
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
+01.11.2020
+01.11.2020
+01.11.2020
 16.03.2020
-01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -413,13 +472,20 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2018_007
+2020_131
+2020_131
+2020_131
 2019_011
 2019_011
 2019_011
+2020_131
 2019_011
 2019_011
+2020_131
+2020_131
+2020_131
 2020_027
-2019_011
+2020_131
 2019_011
 2019_011
 2019_011
@@ -429,43 +495,64 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 1 Abs. 1, a), 1.
+Art. 1 Abs. 1, a), 3.
+Art. 1 Abs. 1, a), 5.
 Art. 1 Abs. 1, a), 7.
 Art. 1 Abs. 1, a), 10.
 Art. 1 Abs. 1, b), 1.
+Art. 1 Abs. 1, c), 1.
 Art. 2 Abs. 1, b)
 Art. 2 Abs. 1, b), 1.
+Art. 3 Abs. 1, a), 7.
+Art. 3 Abs. 1, a), 9.
+Art. 3 Abs. 1, c), 2.
+Art. 4 Abs. 1, a), 1.
 Art. 4 Abs. 1, a), 1.
 Art. 4 Abs. 1, a), 4.
 Art. 4 Abs. 1, a), 5.
 Art. 4 Abs. 1, b), 1.
 Art. 4 Abs. 1, b), 2.
 Art. 5 Abs. 1, b)
-Art. 5 Abs. 1, b), 1.
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
 
 Beschluss
 30.01.2018
+12.10.2020
+12.10.2020
+12.10.2020
 12.02.2019
 12.02.2019
 12.02.2019
+12.10.2020
 12.02.2019
 12.02.2019
+12.10.2020
+12.10.2020
+12.10.2020
 13.03.2020
-12.02.2019
+12.10.2020
 12.02.2019
 12.02.2019
 12.02.2019
@@ -473,3 +560,33 @@ Beschluss
 12.02.2019
 
 7
+
+834.2.41
+
+Liste der Pflegeheime – V
+Berührtes Element
+Art. 5 Abs. 1, b), 1.
+Art. 6 Abs. 1, a), 1.
+Art. 8 Abs. 1, a), 2.
+
+Änderungstyp
+eingefügt
+geändert
+eingefügt
+
+Beschluss
+12.02.2019
+12.10.2020
+12.10.2020
+
+8
+
+Inkrafttreten
+01.01.2019
+01.11.2020
+01.11.2020
+
+Quelle (ASF seit 2002)
+2019_011
+2020_131
+2020_131
