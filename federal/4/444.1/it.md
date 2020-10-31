@@ -5,745 +5,387 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Legge federale del 20 giugno 2003 sul trasferimento internazionale dei beni culturali (Legge sul trasferimento dei beni culturali, LTBC)"
 short: "LTBC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-317-20120101-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2005-317-20201101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sul trasferimento internazionale dei beni culturali
-
 444.1
+
+Legge federale<br>sul trasferimento internazionale dei beni culturali
 
 (Legge sul trasferimento dei beni culturali, LTBC)
-del 20 giugno 2003 (Stato 1° gennaio 2012)
+
+del 20 giugno 2003 (Stato 1° novembre 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 69 capoverso 2 e 95 capoverso 1 della Costituzione federale1;
-in applicazione della Convenzione UNESCO del 14 novembre 19702 concernente le
-misure da adottare per interdire e impedire l’illecita importazione, esportazione e
-trasferimento di proprietà di beni culturali (Convenzione UNESCO 1970);
-visto il messaggio del Consiglio federale del 21 novembre 20013,
+
+visti gli articoli 69 capoverso 2 e 95 capoverso 1 della Costituzione federale[^1];<br>in esecuzione della Convenzione del 14 novembre 1970[^2] concernente le misure <br>da adottare per interdire e impedire l’illecita importazione, esportazione e trasferimento di proprietà di beni culturali (Convenzione UNESCO 1970);<br>in esecuzione della Convenzione del 2 novembre 2001[^3] sulla protezione del patrimonio culturale subacqueo (Convenzione UNESCO 2001),[^4]
+
 decreta:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto e scopo
+###### Art. 1 Oggetto e scopo
 
-1 La presente legge disciplina l’importazione di beni culturali in Svizzera, il loro
+<sup>1</sup> La presente legge disciplina l’importazione di beni culturali in Svizzera, il loro transito, la loro esportazione e il rimpatrio degli stessi a partire dalla Svizzera.
 
-transito, la loro esportazione e il rimpatrio degli stessi a partire dalla Svizzera.
-2 Con la presente legge la Confederazione intende fornire un contributo al manteni-
+<sup>2</sup> Con la presente legge la Confederazione intende fornire un contributo al mantenimento del patrimonio culturale dell’umanità e impedire il furto, il saccheggio e l’importazione ed esportazione illecite dei beni culturali.
 
-mento del patrimonio culturale dell’umanità e impedire il furto, il saccheggio e
-l’importazione ed esportazione illecite dei beni culturali.
-Art. 2
+###### Art. 2 Definizioni
 
-Definizioni
+<sup>1</sup> Per *bene culturale* si intende un bene importante, sotto il profilo religioso o laico, per l’archeologia, la preistoria, la storia, la letteratura, l’arte o la scienza, appartenente a una delle categorie definite nell’articolo 1 della Convenzione UNESCO 1970 o nell’articolo 1 paragrafo 1 lettera a della Convenzione UNESCO 2001.[^5]
 
-1 Per bene culturale si intende un bene importante, sotto il profilo religioso o laico, per
+<sup>2</sup> Per *patrimonio culturale* si intende l’insieme dei beni culturali appartenenti a una delle categorie definite nell’articolo 4 della Convenzione UNESCO 1970.
 
-l’archeologia, la preistoria, la storia, la letteratura, l’arte o la scienza, appartenente a
-una delle categorie definite nell’articolo 1 della Convenzione UNESCO 1970.
-2 Per patrimonio culturale si intende l’insieme dei beni culturali appartenenti a una
+<sup>3</sup> Per *Stati contraenti* s’intendono gli Stati che hanno ratificato la Convenzione UNESCO 1970.
 
-delle categorie definite nell’articolo 4 della Convenzione UNESCO 1970.
-3 Per
+<sup>4</sup> Per *Servizio specializzato* si intende l’organo amministrativo cui incombe l’esecuzione dei compiti definiti nell’articolo 18.
 
-Stati contraenti s’intendono gli Stati che hanno ratificato la Convenzione
-UNESCO 1970.
+<sup>5</sup> Per *importazione illecita* s’intende un’importazione che viola una convenzione secondo l’articolo 7 o un provvedimento secondo l’articolo 8 capoverso 1 lettera a.
 
-4 Per Servizio specializzato si intende l’organo amministrativo cui incombe l’esecu-
+# Sezione 2: Elenchi dei beni culturali
 
-zione dei compiti definiti nell’articolo 18.
+###### Art. 3 Elenco federale
 
-5 Per importazione illecita s’intende un’importazione che viola una convenzione
+<sup>1</sup> I beni culturali di proprietà della Confederazione e d’importanza significativa per il patrimonio culturale sono iscritti nell’Elenco federale.
 
-secondo l’articolo 7 o un provvedimento secondo l’articolo 8 capoverso 1 lettera a.
+<sup>2</sup>
 
-RU 2005 1869
-1
-RS 101
-2
-RS 0.444.1
-3
-FF 2002 457
+L’iscrizione implica che:
 
-1
+- a. i beni culturali non possono essere acquistati né per usucapione né in buona fede;
+- b. il diritto alla riconsegna è imprescrittibile;
+- c. l’esportazione definitiva dei beni culturali dalla Svizzera è vietata.
 
-444.1
+<sup>3</sup>
 
-Lingue. Arti. Cultura
+Un bene culturale può essere stralciato dall’Elenco federale se:
 
-Sezione 2: Elenchi dei beni culturali
-Art. 3
+- a. ha perso la sua importanza significativa per il patrimonio culturale;
+- b. la sua incorporazione in un insieme lo giustifica;
+- c. la Confederazione perde la proprietà del bene o vi rinuncia.
 
-Elenco federale
+<sup>4</sup> Il Servizio specializzato gestisce l’Elenco federale in forma di banca dati elettronica e lo pubblica.
 
-1 I beni culturali di proprietà della Confederazione e d’importanza significativa per il
+###### Art. 4 Elenchi dei Cantoni
 
-patrimonio culturale sono iscritti nell’Elenco federale.
-2 L’iscrizione implica che:
+<sup>1</sup>
 
-a.
+Per semplificare i controlli al confine, i Cantoni che disciplinano l’esportazione dei beni culturali esistenti sul loro territorio possono collegare con la banca dati della Confederazione:
 
-i beni culturali non possono essere acquistati né per usucapione né in buona
-fede;
+- a. gli elenchi dei loro beni culturali;
+- b. gli elenchi dei beni culturali di privati, sempreché questi ultimi diano il loro consenso.
 
-b.
+<sup>2</sup> I Cantoni possono dichiarare che i beni culturali iscritti nei loro elenchi non possono essere acquistati né per usucapione né in buona fede e che il diritto alla loro riconsegna è imprescrittibile.
 
-il diritto alla riconsegna è imprescrittibile;
+# Sezione 3: Importazione ed esportazione
 
-c.
+###### Art. 5 Autorizzazione per l’esportazione di beni culturali iscritti<br>nell’Elenco federale
 
-l’esportazione definitiva dei beni culturali dalla Svizzera è vietata.
+<sup>1</sup> Chiunque intende esportare dalla Svizzera beni culturali iscritti nell’Elenco federale necessita di un’autorizzazione del Servizio specializzato.
 
-3 Un bene culturale può essere stralciato dall’Elenco federale se:
+<sup>2</sup>
 
-a.
+L’autorizzazione è rilasciata se:
 
-ha perso la sua importanza significativa per il patrimonio culturale;
+- a. i beni culturali sono esportati temporaneamente; e
+- b. l’esportazione avviene a scopo di ricerca, conservazione, esposizione o per motivi analoghi.
 
-b.
+###### Art. 6 Pretese di rimpatrio della Svizzera
 
-la sua incorporazione in un insieme lo giustifica;
+<sup>1</sup> Se beni culturali iscritti nell’Elenco federale sono stati esportati illecitamente dalla Svizzera, il Consiglio federale fa valere pretese di rimpatrio nei confronti di altri Stati contraenti. Gli indennizzi e i costi che ne derivano sono a carico della Confederazione.
 
-c.
+<sup>2</sup> Se beni culturali iscritti in un elenco cantonale sono stati esportati illecitamente dalla Svizzera, il Consiglio federale, su richiesta del Cantone, fa valere pretese di rimpatrio nei confronti di altri Stati contraenti. Gli indennizzi e i costi che ne derivano sono a carico del Cantone richiedente.
 
-la Confederazione perde la proprietà del bene o vi rinuncia.
+###### Art. 7 Convenzioni
 
-4 Il Servizio specializzato gestisce l’Elenco federale in forma di banca dati elettronica
+<sup>1</sup> Allo scopo di salvaguardare gli interessi di politica culturale e di politica estera e di tutelare il patrimonio culturale, il Consiglio federale può concludere con gli Stati contraenti trattati internazionali concernenti l’importazione e il rimpatrio dei beni culturali (convenzioni).
 
-e lo pubblica.
-Art. 4
+<sup>2</sup>
 
-Elenchi dei Cantoni
+Le seguenti condizioni devono essere adempite:
 
-1 Per semplificare i controlli al confine, i Cantoni che disciplinano l’esportazione dei
+- a. l’oggetto della convenzione è un bene culturale di importanza significativa per il patrimonio culturale dello Stato contraente;
+- b. il bene culturale sottostà, nello Stato contraente, a norme d’esportazione intese a proteggere il patrimonio culturale; e
+- c. lo Stato contraente concede la reciprocità.
 
-beni culturali esistenti sul loro territorio possono collegare con la banca dati della
-Confederazione:
-a.
+###### Art. 8 Provvedimenti limitati nel tempo
 
-gli elenchi dei loro beni culturali;
+<sup>1</sup>
 
-b.
+Allo scopo di salvaguardare da danni il patrimonio culturale di altri Stati minacciato da eventi straordinari, il Consiglio federale può:
 
-gli elenchi dei beni culturali di privati, sempreché questi ultimi diano il loro
-consenso.
+- a. permettere, vincolare a determinate condizioni, limitare o vietare l’importazione, il transito e l’esportazione di beni culturali;
+- b. partecipare a operazioni internazionali concertate ai sensi dell’articolo 9 della Convenzione UNESCO 1970.
 
-2 I Cantoni possono dichiarare che i beni culturali iscritti nei loro elenchi non possono
-essere acquistati né per usucapione né in buona fede e che il diritto alla loro riconsegna è imprescrittibile.
+<sup>2</sup> I provvedimenti sono limitati nel tempo.
 
-Sezione 3: Importazione ed esportazione
-Art. 5
+###### Art. 9 Azioni di rimpatrio sulla base di convenzioni
 
-Autorizzazione per l’esportazione di beni culturali iscritti
-nell’Elenco federale
+<sup>1</sup> Chi possiede beni culturali importati illecitamente in Svizzera può essere convenuto in giudizio per il loro rimpatrio dallo Stato dal quale i beni sono stati esportati illecitamente. Lo Stato attore deve provare in particolare che il bene culturale è di importanza significativa per il suo patrimonio culturale ed è stato importato illecitamente.
 
-1 Chiunque intende esportare dalla Svizzera beni culturali iscritti nell’Elenco federale
+<sup>2</sup> Il giudice può sospendere l’esecuzione del rimpatrio fino a quando lo stesso non comporti un pericolo per i beni culturali.
 
-necessita di un’autorizzazione del Servizio specializzato.
-2 L’autorizzazione è rilasciata se:
+<sup>3</sup> I costi dei provvedimenti necessari per la salvaguardia, il mantenimento e il rimpatrio dei beni culturali sono a carico dello Stato attore.
 
-2
+<sup>4</sup> L’azione di rimpatrio si prescrive in un anno dopo che le autorità dello Stato interessato sono venute a conoscenza dell’ubicazione e del detentore dei beni culturali, ma al più tardi in 30 anni dopo l’esportazione illecita.
 
-a.
+<sup>5</sup> Chi ha acquistato beni culturali in buona fede e deve restituirli ha diritto, al momento del loro rimpatrio, a un’indennità commisurata al prezzo d’acquisto e alle spese necessarie e utili alla salvaguardia e al mantenimento.
 
-i beni culturali sono esportati temporaneamente; e
+<sup>6</sup> L’indennità è versata dallo Stato attore. Fino al pagamento dell’indennità la persona tenuta a restituire i beni culturali ha su di essi un diritto di ritenzione.
 
-b.
+# Sezione 4: Garanzia di restituzione
 
-l’esportazione avviene a scopo di ricerca, conservazione, esposizione o per
-motivi analoghi.
+###### Art. 10 Richiesta
 
-Legge sul trasferimento dei beni culturali
+Se un bene culturale proveniente da uno Stato contraente è temporaneamente dato in prestito per un’esposizione a un museo o altro istituto culturale in Svizzera, l’istituzione che riceve in prestito il bene può chiedere al Servizio specializzato di rilasciare all’istituzione che lo dà in prestito una garanzia di restituzione per la durata d’esposizione concordata nel contratto di prestito.
 
-Art. 6
+###### Art. 11 Pubblicazione e procedura di opposizione
 
-444.1
+<sup>1</sup> La richiesta è pubblicata nel Foglio federale. La pubblicazione comprende una descrizione esatta dei beni culturali in questione e della loro provenienza.
 
-Pretese di rimpatrio della Svizzera
+<sup>2</sup> Se non adempie manifestamente le condizioni per il rilascio di una garanzia di restituzione, la richiesta è respinta e non è pubblicata.
 
-1 Se beni culturali iscritti nell’Elenco federale sono stati esportati illecitamente dalla
+<sup>3</sup> Chi è parte ai sensi delle disposizioni della legge federale del 20 dicembre 1968[^6] sulla procedura amministrativa può fare opposizione per scritto, entro 30 giorni, presso il Servizio specializzato. Il termine di opposizione decorre dalla pubblicazione.
 
-Svizzera, il Consiglio federale fa valere pretese di rimpatrio nei confronti di altri Stati
-contraenti. Gli indennizzi e i costi che ne derivano sono a carico della Confederazione.
-2 Se beni culturali iscritti in un elenco cantonale sono stati esportati illecitamente dalla
+<sup>4</sup> Chi non ha fatto opposizione è escluso dalla procedura ulteriore.
 
-Svizzera, il Consiglio federale, su richiesta del Cantone, fa valere pretese di rimpatrio
-nei confronti di altri Stati contraenti. Gli indennizzi e i costi che ne derivano sono a
-carico del Cantone richiedente.
-Art. 7
+###### Art. 12 Rilascio
 
-Convenzioni
+<sup>1</sup> Il Servizio specializzato decide in merito alla richiesta di rilascio di una garanzia di restituzione.
 
-1 Allo scopo di salvaguardare gli interessi di politica culturale e di politica estera e di
+<sup>2</sup>
 
-tutelare il patrimonio culturale, il Consiglio federale può concludere con gli Stati
-contraenti trattati internazionali concernenti l’importazione e il rimpatrio dei beni
-culturali (convenzioni).
-2 Le seguenti condizioni devono essere adempite:
+La garanzia di restituzione può essere rilasciata se:
 
-a.
+- a. nessuno ha fatto valere, mediante opposizione, un titolo di proprietà sui beni culturali;
+- b. l’importazione dei beni culturali non è illecita;
+- c. nel contratto di prestito è concordato che a conclusione dell’esposizione i beni culturali ritornano nello Stato contraente da cui sono stati prestati.
 
-l’oggetto della convenzione è un bene culturale di importanza significativa
-per il patrimonio culturale dello Stato contraente;
+<sup>3</sup> Il Consiglio federale può stabilire condizioni supplementari.
 
-b.
+###### Art. 13 Effetto
 
-il bene culturale sottostà, nello Stato contraente, a norme d’esportazione
-intese a proteggere il patrimonio culturale; e
+La garanzia di restituzione implica che né i privati né le autorità possono far valere pretese giuridiche nei confronti dei beni culturali fintanto che questi si trovano in Svizzera.
 
-c.
+# Sezione 5: Aiuti finanziari a favore del mantenimento del patrimonio culturale
 
-lo Stato contraente concede la reciprocità.
+###### Art. 14 Aiuti finanziari[^7]
 
-Art. 8
+<sup>1</sup>
 
-Provvedimenti limitati nel tempo
+La Confederazione può concedere aiuti finanziari:
 
-1 Allo scopo di salvaguardare da danni il patrimonio culturale di altri Stati minacciato
+- a. ai musei o istituti analoghi in Svizzera, per la custodia provvisoria a titolo fiduciario e la cura conservativa dei beni culturali che sono parte del patrimonio culturale di altri Stati in cui sono minacciati da eventi straordinari;
+- b. per progetti destinati al mantenimento del patrimonio culturale in altri Stati contraenti;
+- c. in casi eccezionali, per facilitare il rimpatrio del patrimonio culturale di uno Stato contraente.
 
-da eventi straordinari, il Consiglio federale può:
-a.
+<sup>2</sup>
 
-permettere, vincolare a determinate condizioni, limitare o vietare l’importazione, il transito e l’esportazione di beni culturali;
+Gli aiuti finanziari secondo il capoverso 1 lettera a sono versati soltanto se la custodia a titolo fiduciario è eseguita:
 
-b.
+- a. d’intesa con le autorità dell’altro Stato; o
+- b. sotto gli auspici dell’UNESCO o di un’altra organizzazione internazionale dedita alla protezione dei beni culturali.
 
-partecipare a operazioni internazionali concertate ai sensi dell’articolo 9 della
-Convenzione UNESCO 1970.
+###### Art. 14a[^8] Finanziamento
 
-2 I provvedimenti sono limitati nel tempo.
+Il finanziamento degli aiuti finanziari secondo l’articolo 14 è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^9]</sup> sulla promozione della cultura.
 
-Art. 9
+# Sezione 6: Trasferimento di beni culturali
 
-Azioni di rimpatrio sulla base di convenzioni
+###### Art. 15 Trasferimento a istituzioni della Confederazione
 
-1 Chi possiede beni culturali importati illecitamente in Svizzera può essere convenuto
+<sup>1</sup>
 
-in giudizio per il loro rimpatrio dallo Stato dal quale i beni sono stati esportati illecitamente. Lo Stato attore deve provare in particolare che il bene culturale è di importanza significativa per il suo patrimonio culturale ed è stato importato illecitamente.
-2 Il giudice può sospendere l’esecuzione del rimpatrio fino a quando lo stesso non
+Le istituzioni della Confederazione non possono acquistare o esporre beni culturali:
 
-comporti un pericolo per i beni culturali.
-3 I costi dei provvedimenti necessari per la salvaguardia, il mantenimento e il rimpa-
+- a. rubati, andati persi contro la volontà del proprietario o rinvenuti con scavi illeciti;
+- b. che sono parte del patrimonio culturale di uno Stato e sono stati esportati illecitamente.
 
-trio dei beni culturali sono a carico dello Stato attore.
+<sup>2</sup> Le istituzioni della Confederazione alle quali sono offerti simili beni culturali avvertono immediatamente il Servizio specializzato.
 
-3
+###### Art. 16 Obblighi di diligenza
 
-444.1
+<sup>1</sup>
 
-Lingue. Arti. Cultura
+Nell’ambito del commercio d’arte e delle aste pubbliche i beni culturali possono essere trasferiti soltanto se chi intende trasferirli può presumere, sulla base delle circostanze, che essi:
 
-4 L’azione di rimpatrio si prescrive in un anno dopo che le autorità dello Stato inte-
+- a. non sono stati rubati, non sono andati persi contro la volontà del proprietario né sono stati rinvenuti con scavi illeciti;
+- b. non sono stati importati illecitamente.
 
-ressato sono venute a conoscenza dell’ubicazione e del detentore dei beni culturali,
-ma al più tardi in 30 anni dopo l’esportazione illecita.
-5 Chi ha acquistato beni culturali in buona fede e deve restituirli ha diritto, al momento
+<sup>2</sup>
 
-del loro rimpatrio, a un’indennità commisurata al prezzo d’acquisto e alle spese
-necessarie e utili alla salvaguardia e al mantenimento.
-6 L’indennità è versata dallo Stato attore. Fino al pagamento dell’indennità la persona
+Le persone operanti nel commercio d’arte e nelle aste pubbliche sono tenute a:
 
-tenuta a restituire i beni culturali ha su di essi un diritto di ritenzione.
+- a. stabilire l’identità dei fornitori e dei venditori ed esigere dagli stessi una dichiarazione scritta concernente il loro diritto di disporre del bene culturale;
+- b. informare la clientela in merito alle norme d’importazione e d’esportazione vigenti negli Stati contraenti;
+- c. tenere un registro dei dati concernenti l’acquisto di beni culturali, menzionandovi in particolare l’origine dei beni culturali, se è nota, il nome e l’indirizzo del fornitore o venditore, la descrizione e il prezzo d’acquisto dei beni;
+- d. fornire al Servizio specializzato tutte le informazioni necessarie per l’adempimento degli obblighi di diligenza.
 
-Sezione 4: Garanzia di restituzione
-Art. 10
+<sup>3</sup> I registri e i documenti giustificativi sono conservati per 30 anni. L’articolo 962 capoverso 2 del Codice delle obbligazioni[^10] si applica per analogia.
 
-Richiesta
+###### Art. 17 Controllo
 
-Se un bene culturale proveniente da uno Stato contraente è temporaneamente dato in
-prestito per un’esposizione a un museo o altro istituto culturale in Svizzera, l’istituzione che riceve in prestito il bene può chiedere al Servizio specializzato di rilasciare
-all’istituzione che lo dà in prestito una garanzia di restituzione per la durata d’esposizione concordata nel contratto di prestito.
-Art. 11
+<sup>1</sup> Per controllare il rispetto degli obblighi di diligenza, il Servizio specializzato è autorizzato ad accedere ai locali commerciali e ai depositi delle persone operanti nel commercio d’arte e nelle aste pubbliche.
 
-Pubblicazione e procedura di opposizione
+<sup>2</sup> Se ha il sospetto fondato che sia stato commesso un reato ai sensi della presente legge, il Servizio specializzato sporge denuncia all’autorità competente per il perseguimento penale.
 
-1 La richiesta è pubblicata nel Foglio federale. La pubblicazione comprende una
+# Sezione 7: Autorità
 
-descrizione esatta dei beni culturali in questione e della loro provenienza.
-2 Se non adempie manifestamente le condizioni per il rilascio di una garanzia di
-
-restituzione, la richiesta è respinta e non è pubblicata.
-3 Chi è parte ai sensi delle disposizioni della legge federale del 20 dicembre 19684
-
-sulla procedura amministrativa può fare opposizione per scritto, entro 30 giorni,
-presso il Servizio specializzato. Il termine di opposizione decorre dalla pubblicazione.
-4 Chi non ha fatto opposizione è escluso dalla procedura ulteriore.
-
-Art. 12
-
-Rilascio
-
-1 Il Servizio specializzato decide in merito alla richiesta di rilascio di una garanzia di
-
-restituzione.
-2 La garanzia di restituzione può essere rilasciata se:
-
-a.
-
-nessuno ha fatto valere, mediante opposizione, un titolo di proprietà sui beni
-culturali;
-
-b.
-
-l’importazione dei beni culturali non è illecita;
-
-c.
-
-nel contratto di prestito è concordato che a conclusione dell’esposizione i beni
-culturali ritornano nello Stato contraente da cui sono stati prestati.
-
-3 Il Consiglio federale può stabilire condizioni supplementari.
-4
-
-4
-
-RS 172.021
-
-Legge sul trasferimento dei beni culturali
-
-Art. 13
-
-444.1
-
-Effetto
-
-La garanzia di restituzione implica che né i privati né le autorità possono far valere
-pretese giuridiche nei confronti dei beni culturali fintanto che questi si trovano in
-Svizzera.
-
-Sezione 5:
-Aiuti finanziari a favore del mantenimento del patrimonio culturale
-Art. 14
-
-Aiuti finanziari5
-
-1 La Confederazione può concedere aiuti finanziari:
-
-a.
-
-ai musei o istituti analoghi in Svizzera, per la custodia provvisoria a titolo
-fiduciario e la cura conservativa dei beni culturali che sono parte del patrimonio culturale di altri Stati in cui sono minacciati da eventi straordinari;
-
-b.
-
-per progetti destinati al mantenimento del patrimonio culturale in altri Stati
-contraenti;
-
-c.
-
-in casi eccezionali, per facilitare il rimpatrio del patrimonio culturale di uno
-Stato contraente.
-
-2 Gli aiuti finanziari secondo il capoverso 1 lettera a sono versati soltanto se la
-
-custodia a titolo fiduciario è eseguita:
-a.
-
-d’intesa con le autorità dell’altro Stato; o
-
-b.
-
-sotto gli auspici dell’UNESCO o di un’altra organizzazione internazionale
-dedita alla protezione dei beni culturali.
-
-Art. 14a6
-
-Finanziamento
-
-Il finanziamento degli aiuti finanziari secondo l’articolo 14 è retto dall’articolo 27
-della legge dell’11 dicembre 20097 sulla promozione della cultura.
-
-Sezione 6: Trasferimento di beni culturali
-Art. 15
-
-Trasferimento a istituzioni della Confederazione
-
-1 Le istituzioni della Confederazione non possono acquistare o esporre beni culturali:
-
-a.
-
-5
-6
-7
-
-rubati, andati persi contro la volontà del proprietario o rinvenuti con scavi
-illeciti;
-
-Introdotto dal n. II 4 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
-cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-Introdotto dal n. II 4 dell’all. alla LF dell’11 dic. 2009 sulla promozione della
-cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-RS 442.1
-
-5
-
-444.1
-
-Lingue. Arti. Cultura
-
-b.
-
-che sono parte del patrimonio culturale di uno Stato e sono stati esportati
-illecitamente.
-
-2 Le istituzioni della Confederazione alle quali sono offerti simili beni culturali
-
-avvertono immediatamente il Servizio specializzato.
-Art. 16
-
-Obblighi di diligenza
-
-1 Nell’ambito del commercio d’arte e delle aste pubbliche i beni culturali possono
-
-essere trasferiti soltanto se chi intende trasferirli può presumere, sulla base delle
-circostanze, che essi:
-a.
-
-non sono stati rubati, non sono andati persi contro la volontà del proprietario
-né sono stati rinvenuti con scavi illeciti;
-
-b.
-
-non sono stati importati illecitamente.
-
-2 Le persone operanti nel commercio d’arte e nelle aste pubbliche sono tenute a:
-
-a.
-
-stabilire l’identità dei fornitori e dei venditori ed esigere dagli stessi una
-dichiarazione scritta concernente il loro diritto di disporre del bene culturale;
-
-b.
-
-informare la clientela in merito alle norme d’importazione e d’esportazione
-vigenti negli Stati contraenti;
-
-c.
-
-tenere un registro dei dati concernenti l’acquisto di beni culturali, menzionandovi in particolare l’origine dei beni culturali, se è nota, il nome e l’indirizzo del fornitore o venditore, la descrizione e il prezzo d’acquisto dei beni;
-
-d.
-
-fornire al Servizio specializzato tutte le informazioni necessarie per l’adempimento degli obblighi di diligenza.
-
-3 I registri e i documenti giustificativi sono conservati per 30 anni. L’articolo 962
-
-capoverso 2 del Codice delle obbligazioni8 si applica per analogia.
-Art. 17
-
-Controllo
-
-1 Per controllare il rispetto degli obblighi di diligenza, il Servizio specializzato è
-
-autorizzato ad accedere ai locali commerciali e ai depositi delle persone operanti nel
-commercio d’arte e nelle aste pubbliche.
-2 Se ha il sospetto fondato che sia stato commesso un reato ai sensi della presente
-
-legge, il Servizio specializzato sporge denuncia all’autorità competente per il perseguimento penale.
-
-Sezione 7: Autorità
-Art. 18
-
-Servizio specializzato
+###### Art. 18 Servizio specializzato
 
 Per l’esecuzione della presente legge la Confederazione designa un Servizio specializzato che adempie in particolare i compiti seguenti:
-8
 
-6
+- a. consiglia e coadiuva le autorità federali riguardo al trasferimento dei beni culturali e coordina i lavori;
+- b. consiglia le autorità cantonali riguardo al trasferimento dei beni culturali e collabora con esse;
+- c. rappresenta la Svizzera nei confronti delle autorità estere per le questioni connesse al trasferimento dei beni culturali;
+- d. collabora con le autorità di altri Stati allo scopo di tutelarne il patrimonio culturale;
+- e. fornisce agli operatori del commercio d’arte e delle aste pubbliche, nonché ad altre cerchie interessate, informazioni in merito alle questioni connesse al trasferimento dei beni culturali;
+- f. tiene l’elenco dei centri d’informazione in materia di beni culturali denunciati rubati;
+- g. gestisce l’Elenco federale in forma di banca dati elettronica e lo pubblica (art. 3);
+- h. rilascia garanzie di restituzione (art. 10–13);
+- i. controlla il rispetto degli obblighi di diligenza da parte delle persone operanti nel commercio d’arte e nelle aste pubbliche (art. 16 e 17).
 
-RS 220
+###### Art. 19 Dogana
 
-Legge sul trasferimento dei beni culturali
+<sup>1</sup> Le autorità doganali controllano alla frontiera il trasferimento dei beni culturali.
 
-444.1
+<sup>2</sup> Esse sono autorizzate a trattenere beni culturali sospetti all’atto dell’importazione, del transito o dell’esportazione e a sporgere denuncia alle autorità preposte al perseguimento penale.
 
-a.
+<sup>3</sup> L’immagazzinamento di beni culturali nei depositi doganali è considerato importazione ai sensi della presente legge.
 
-consiglia e coadiuva le autorità federali riguardo al trasferimento dei beni
-culturali e coordina i lavori;
+###### Art. 20 Autorità preposte al perseguimento penale
 
-b.
+<sup>1</sup> Se vi è il sospetto che beni culturali siano stati rubati, siano andati persi contro la volontà del proprietario o siano stati importati illecitamente in Svizzera, le autorità competenti per il perseguimento penale ne ordinano il sequestro.
 
-consiglia le autorità cantonali riguardo al trasferimento dei beni culturali e
-collabora con esse;
+<sup>2</sup> Ogni sequestro è notificato senza indugio al Servizio specializzato.
 
-c.
+# Sezione 8: Assistenza amministrativa e giudiziaria
 
-rappresenta la Svizzera nei confronti delle autorità estere per le questioni
-connesse al trasferimento dei beni culturali;
+###### Art. 21 Assistenza amministrativa in Svizzera
 
-d.
+Le autorità federali, cantonali e comunali competenti si comunicano tutti i dati necessari all’esecuzione della presente legge e li trasmettono alle rispettive autorità di vigilanza.
 
-collabora con le autorità di altri Stati allo scopo di tutelarne il patrimonio
-culturale;
+###### Art. 22 Assistenza amministrativa e giudiziaria internazionale
 
-e.
+<sup>1</sup>
 
-fornisce agli operatori del commercio d’arte e delle aste pubbliche, nonché ad
-altre cerchie interessate, informazioni in merito alle questioni connesse al
-trasferimento dei beni culturali;
+Le autorità federali preposte all’esecuzione della presente legge possono collaborare con le autorità estere competenti e con organizzazioni ed enti internazionali e coordinare le inchieste a condizione che:
 
-f.
+- a. tale collaborazione sia necessaria per applicare la presente legge; e
+- b. le autorità estere, le organizzazioni e gli enti internazionali siano vincolati al segreto d’ufficio o sottostiano a un corrispondente obbligo di discrezione.
 
-tiene l’elenco dei centri d’informazione in materia di beni culturali denunciati
-rubati;
+<sup>2</sup>
 
-g.
+Esse possono chiedere alle autorità estere di fornire i dati necessari. Allo scopo di ottenerli, possono comunicare loro dati concernenti in particolare:
 
-gestisce l’Elenco federale in forma di banca dati elettronica e lo pubblica
-(art. 3);
+- a. le caratteristiche, la quantità, il luogo di destinazione e il luogo di utilizzazione, lo scopo dell’utilizzazione e i destinatari dei beni culturali;
+- b. le persone coinvolte nella fornitura o mediazione dei beni culturali;
+- c. lo svolgimento delle transazioni dal punto di vista finanziario.
 
-h.
+<sup>3</sup>
 
-rilascia garanzie di restituzione (art. 10–13);
+Le autorità federali possono comunicare i dati secondo il capoverso 2, di propria iniziativa o su richiesta dello Stato estero, se lo Stato in questione:
 
-i.
+- a. concede la reciprocità;
+- b. garantisce che i dati saranno trattati esclusivamente per gli scopi stabiliti nella presente legge; e
+- a. garantisce che i dati saranno utilizzati in un procedimento penale unicamente se l’assistenza giudiziaria in materia penale non sarebbe esclusa a causa del genere del reato; in tal caso il servizio amministrativo federale competente decide previamente, dopo aver consultato l’Ufficio federale di giustizia, se l’assistenza giudiziaria in materia penale sia possibile.
 
-controlla il rispetto degli obblighi di diligenza da parte delle persone operanti
-nel commercio d’arte e nelle aste pubbliche (art. 16 e 17).
+###### Art. 23 Rapporto con la legge sull’assistenza internazionale in materia penale
 
-Art. 19
+In caso di infrazione alla presente legge, alle autorità estere competenti può essere concessa assistenza giudiziaria. Simili infrazioni non sono considerate reati di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge federale del 20 marzo 1981[^11] sull’assistenza internazionale in materia penale; le disposizioni procedurali di tale legge rimangono nondimeno applicabili.
 
-Dogana
+# Sezione 9: Disposizioni penali[^12]
 
-1 Le autorità doganali controllano alla frontiera il trasferimento dei beni culturali.
-2 Esse sono autorizzate a trattenere beni culturali sospetti all’atto dell’importazione,
+###### Art. 24 Delitti
 
-del transito o dell’esportazione e a sporgere denuncia alle autorità preposte al perseguimento penale.
-3 L’immagazzinamento di beni culturali nei depositi doganali è considerato importa-
+<sup>1</sup>
 
-zione ai sensi della presente legge.
-Art. 20
+Salvo che per il reato sia comminata una pena più severa in virtù di un’altra disposizione, è punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi chiunque, intenzionalmente:
 
-Autorità preposte al perseguimento penale
+- a. importa, vende, distribuisce, procura per mediazione, acquista o esporta beni culturali rubati o andati persi contro la volontà del proprietario;
+- b. si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile[^13];
+- c. importa illecitamente beni culturali o li dichiara in modo inesatto all’importazione o al transito;
+- d. esporta illecitamente o dichiara in modo inesatto all’esportazione beni culturali iscritti nell’Elenco federale.
 
-1 Se vi è il sospetto che beni culturali siano stati rubati, siano andati persi contro la
+<sup>2</sup> Chi ha agito per negligenza è punito con la multa fino a 20 000 franchi.
 
-volontà del proprietario o siano stati importati illecitamente in Svizzera, le autorità
-competenti per il perseguimento penale ne ordinano il sequestro.
-2 Ogni sequestro è notificato senza indugio al Servizio specializzato.
+<sup>3</sup> Chi ha agito per mestiere è punito con la detenzione fino a due anni o con la multa fino a 200 000 franchi.
 
-Sezione 8: Assistenza amministrativa e giudiziaria
-Art. 21
+###### Art. 25 Contravvenzioni
 
-Assistenza amministrativa in Svizzera
+<sup>1</sup>
 
-Le autorità federali, cantonali e comunali competenti si comunicano tutti i dati
-necessari all’esecuzione della presente legge e li trasmettono alle rispettive autorità di
-vigilanza.
-7
+Salvo che per il reato sia comminata una pena più severa in virtù di un’altra disposizione, è punito con la multa fino a 20 000 franchi chiunque, nell’ambito del commercio d’arte o delle aste pubbliche:
 
-444.1
+- a. non rispetta gli obblighi di diligenza (art. 16);
+- b. vanifica il controllo (art. 17).
 
-Lingue. Arti. Cultura
+<sup>2</sup> Il tentativo e la complicità sono punibili.
 
-Art. 22
+<sup>3</sup> Nei casi di lieve gravità si può prescindere dalla punizione.
 
-Assistenza amministrativa e giudiziaria internazionale
+###### Art. 26 Infrazioni commesse nell’azienda
 
-1 Le autorità federali preposte all’esecuzione della presente legge possono collaborare
+Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo.
 
-con le autorità estere competenti e con organizzazioni ed enti internazionali e coordinare le inchieste a condizione che:
-a.
+###### Art. 27 Perseguimento penale
 
-tale collaborazione sia necessaria per applicare la presente legge; e
+Il perseguimento e il giudizio dei reati secondo la presente legge competono ai Cantoni.
 
-b.
+###### Art. 28 Confisca di beni culturali e valori patrimoniali
 
-le autorità estere, le organizzazioni e gli enti internazionali siano vincolati al
-segreto d’ufficio o sottostiano a un corrispondente obbligo di discrezione.
+I beni culturali e valori patrimoniali confiscati secondo gli articoli 58 e 59 del Codice penale[^15] sono devoluti alla Confederazione. Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
 
-2 Esse possono chiedere alle autorità estere di fornire i dati necessari. Allo scopo di
+###### Art. 29 Obbligo d’informare
 
-ottenerli, possono comunicare loro dati concernenti in particolare:
-a.
+Le autorità doganali e quelle competenti per il perseguimento penale informano il Servizio specializzato in merito alle infrazioni alla presente legge.
 
-le caratteristiche, la quantità, il luogo di destinazione e il luogo di utilizzazione, lo scopo dell’utilizzazione e i destinatari dei beni culturali;
+# Sezione 10: Rimedi giuridici e protezione dei dati
 
-b.
+###### Art. 30
 
-le persone coinvolte nella fornitura o mediazione dei beni culturali;
+<sup>1</sup> La procedura in caso di ricorsi contro decisioni secondo la presente legge è retta dalle disposizioni generali sull’organizzazione giudiziaria.
 
-c.
+<sup>2</sup> Il trattamento di dati personali si conforma alla legislazione in materia di protezione dei dati.
 
-lo svolgimento delle transazioni dal punto di vista finanziario.
+# Sezione 11: Disposizioni finali
 
-3 Le autorità federali possono comunicare i dati secondo il capoverso 2, di propria
-
-iniziativa o su richiesta dello Stato estero, se lo Stato in questione:
-a.
-
-concede la reciprocità;
-
-b.
-
-garantisce che i dati saranno trattati esclusivamente per gli scopi stabiliti nella
-presente legge; e
-
-c.
-
-garantisce che i dati saranno utilizzati in un procedimento penale unicamente
-se l’assistenza giudiziaria in materia penale non sarebbe esclusa a causa del
-genere del reato; in tal caso il servizio amministrativo federale competente
-decide previamente, dopo aver consultato l’Ufficio federale di giustizia, se
-l’assistenza giudiziaria in materia penale sia possibile.
-
-Art. 23
-
-Rapporto con la legge sull’assistenza internazionale in materia penale
-
-In caso di infrazione alla presente legge, alle autorità estere competenti può essere
-concessa assistenza giudiziaria. Simili infrazioni non sono considerate reati di politica
-monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge
-federale del 20 marzo 1981 9 sull’assistenza internazionale in materia penale; le
-disposizioni procedurali di tale legge rimangono nondimeno applicabili.
-
-9
-
-8
-
-RS 351.1
-
-Legge sul trasferimento dei beni culturali
-
-444.1
-
-Sezione 9: Disposizioni penali10
-Art. 24
-
-Delitti
-
-1 Salvo che per il reato sia comminata una pena più severa in virtù di un’altra dispo-
-
-sizione, è punito con la detenzione fino a un anno o con la multa fino a 100 000 franchi
-chiunque, intenzionalmente:
-a.
-
-importa, vende, distribuisce, procura per mediazione, acquista o esporta beni
-culturali rubati o andati persi contro la volontà del proprietario;
-
-b.
-
-si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile11;
-
-c.
-
-importa illecitamente beni culturali o li dichiara in modo inesatto all’importazione o al transito;
-
-d.
-
-esporta illecitamente o dichiara in modo inesatto all’esportazione beni culturali iscritti nell’Elenco federale.
-
-2 Chi ha agito per negligenza è punito con la multa fino a 20 000 franchi.
-3 Chi ha agito per mestiere è punito con la detenzione fino a due anni o con la multa
-
-fino a 200 000 franchi.
-Art. 25
-
-Contravvenzioni
-
-1 Salvo che per il reato sia comminata una pena più severa in virtù di un’altra dispo-
-
-sizione, è punito con la multa fino a 20 000 franchi chiunque, nell’ambito del commercio d’arte o delle aste pubbliche:
-a.
-
-non rispetta gli obblighi di diligenza (art. 16);
-
-b.
-
-vanifica il controllo (art. 17).
-
-2 Il tentativo e la complicità sono punibili.
-3 Nei casi di lieve gravità si può prescindere dalla punizione.
-
-Art. 26
-
-Infrazioni commesse nell’azienda
-
-Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge
-federale del 22 marzo 197412 sul diritto penale amministrativo.
-Art. 27
-
-Perseguimento penale
-
-Il perseguimento e il giudizio dei reati secondo la presente legge competono ai
-Cantoni.
-
-10
-
-11
-12
-
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la
-chiave di conversione dell’art. 333 cpv. 26 del Codice penale (RS 311.0), nel testo della
-LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
-RS 210
-RS 313.0
-
-9
-
-444.1
-Art. 28
-
-Lingue. Arti. Cultura
-
-Confisca di beni culturali e valori patrimoniali
-
-I beni culturali e valori patrimoniali confiscati secondo gli articoli 58 e 59 del Codice
-penale13 sono devoluti alla Confederazione. Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
-Art. 29
-
-Obbligo d’informare
-
-Le autorità doganali e quelle competenti per il perseguimento penale informano il
-Servizio specializzato in merito alle infrazioni alla presente legge.
-
-Sezione 10: Rimedi giuridici e protezione dei dati
-Art. 30
-1 La procedura in caso di ricorsi contro decisioni secondo la presente legge è retta
-
-dalle disposizioni generali sull’organizzazione giudiziaria.
-2 Il trattamento di dati personali si conforma alla legislazione in materia di protezione
-
-dei dati.
-
-Sezione 11: Disposizioni finali
-Art. 31
-
-Esecuzione
+###### Art. 31 Esecuzione
 
 Il Consiglio federale emana le disposizioni d’esecuzione.
-Art. 32
 
-Modifica del diritto vigente
+###### Art. 32 Modifica del diritto vigente
 
-...14
-Art. 33
+...[^16]
 
-Irretroattività
+###### Art. 33 Irretroattività
 
-La presente legge non è applicabile retroattivamente. In particolare, non si applica agli
-acquisti che sono stati effettuati prima della sua entrata in vigore.
-Art. 34
+La presente legge non è applicabile retroattivamente. In particolare, non si applica agli acquisti che sono stati effettuati prima della sua entrata in vigore.
 
-Referendum ed entrata in vigore
+###### Art. 34 Referendum ed entrata in vigore
 
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Data dell’entrata in vigore: 1° giugno 200515
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-13
-14
-15
+Data dell’entrata in vigore: 1° giugno 2005[^17]
 
-10
-
-RS 311.0. Ora: gli art. 69–72.
-Le modifiche possono essere consultate alla RU 2005 1869.
-DCF del 13 apr. 2005
+[^1]: RS 101
+[^2]: RS 0.444.1
+[^3]: RS 0.444.2
+[^4]: Nuovo testo giusta l’all. n. 1 del DF del 21 giu. 2019 che approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
+[^5]: Nuovo testo giusta l’all. n. 1 del DF del 21 giu. 2019 che approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
+[^6]: RS 172.021
+[^7]: Introdotto dall’all. n. II 4 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^8]: Introdotto dall’all. n. II 4 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^9]: RS 442.1
+[^10]: RS 220
+[^11]: RS 351.1
+[^12]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
+[^13]: RS 210
+[^14]: RS 313.0
+[^15]: RS 311.0. Ora: gli art. 69–72.
+[^16]: Le modifiche possono essere consultate alla RU 2005 1869.
+[^17]: DCF del 13 apr. 2005
