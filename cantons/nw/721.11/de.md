@@ -3,717 +3,849 @@ jurisdiction: "NW"
 number: "721.11"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/207239/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/229451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12351"
 format: "pdf"
 ---
 
 721.11
 Vollzugsverordnung
-zum kantonalen Umweltschutzgesetz
-(Kantonale Umweltschutzverordnung, kUSV)24
-vom 12. Juli 20051
+zum kantonalen Umweltschutzgesetz *
+(Kantonale Umweltschutzverordnung, kUSV)
+vom 12. Juli 2005 (Stand 1. November 2020)
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
+Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 59
 des Einführungsgesetzes vom 26. Januar 2005 zum Bundesgesetz über
-den Umweltschutz (Kantonales Umweltschutzgesetz)2,
-bes c h l ies s t:
-I.
-§1
+den Umweltschutz (Kantonales Umweltschutzgesetz)1),
+beschliesst:
+1 Organisation
+§ 1
 
-ORGANISATION
 Regierungsrat
 
 Der Regierungsrat übt die Aufsicht über den Vollzug der Umweltschutzgesetzgebung aus.
-§2
+1
+
+§ 2
 
 Landwirtschafts- und Umweltdirektion
 
-1 Die Landwirtschafts- und Umweltdirektion vollzieht alle dem Kanton
+Die Landwirtschafts- und Umweltdirektion vollzieht alle dem Kanton
 nach der Umweltschutzgesetzgebung zufallenden Aufgaben, soweit sie
 nicht einer anderen Instanz übertragen sind.
-2 Sie fördert und koordiniert die Zusammenarbeit zwischen dem Kanton und den Gemeinden.
+1
 
-§3
+Sie fördert und koordiniert die Zusammenarbeit zwischen dem Kanton
+und den Gemeinden.
+2
+
+§ 3
 
 Amt für Umwelt
 
-1 Das Amt für Umwelt ist die kantonale Umweltschutzfachstelle im Sinne des Bundesrechts.
-2 Es kontrolliert die Umweltschutzvorkehren von Kanton, Gemeinden,
-Privaten und anderen Pflichtigen.
-3 Das Amt für Umwelt ist unter Vorbehalt besonderer Vorschriften zuständig für die Beratung und die fachtechnische Unterstützung der mit
-dem Vollzug der Umweltschutzgesetzgebung beauftragten Behörden
-und Privaten sowie die Information der Öffentlichkeit im kantonalen Zuständigkeitsbereich.
+Das Amt für Umwelt ist die kantonale Umweltschutzfachstelle im Sinne
+des Bundesrechts.
+1
 
-Stand: 1. Juli 2018
+Es kontrolliert die Umweltschutzvorkehren von Kanton, Gemeinden,
+Privaten und anderen Pflichtigen.
+2
+
+1)
+
+NG 721.1
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 721.11
-II.
+Das Amt für Umwelt ist unter Vorbehalt besonderer Vorschriften zuständig für die Beratung und die fachtechnische Unterstützung der mit
+dem Vollzug der Umweltschutzgesetzgebung beauftragten Behörden
+und Privaten sowie die Information der Öffentlichkeit im kantonalen Zuständigkeitsbereich.
+3
 
-Kantonale Umweltschutzverordnung, kUSV
+2 Allgemeine Massnahmen
+§ 4
 
-ALLGEMEINE MASSNAHMEN
-
-§4
 Umweltbeobachtung
-1 Im Rahmen der Umweltbeobachtung bedient sich das Amt für Umwelt der wissenschaftlich anerkannten Methoden und hält die Ergebnisse in Katastern, Inventaren, Kartenwerken oder Berichten fest.
-2 Alle Umweltdaten sind öffentlich, sofern nicht überwiegende Interessen entgegenstehen.
 
-III.
+Im Rahmen der Umweltbeobachtung bedient sich das Amt für Umwelt
+der wissenschaftlich anerkannten Methoden und hält die Ergebnisse in
+Katastern, Inventaren, Kartenwerken oder Berichten fest.
+1
 
-KATASTROPHENSCHUTZ UND SCHADENBEWÄLTIGUNG
+Alle Umweltdaten sind öffentlich, sofern nicht überwiegende Interessen
+entgegenstehen.
+2
 
-§5
+3 Katastrophenschutz und Schadenbewältigung
+§ 5
+
 Landwirtschafts- und Umweltdirektion
+
 Die Landwirtschafts- und Umweltdirektion ordnet die erforderlichen zusätzlichen Sicherheitsmassnahmen im Sinne von Art. 8 der Verordnung
-über den Schutz vor Störfällen (Störfallverordnung)3 an.
-§6
+über den Schutz vor Störfällen (Störfallverordnung)2) an.
+1
+
+§ 6
+
 Amt für Umwelt
-1 Das Amt für Umwelt nimmt die Aufgaben im Zusammenhang mit dem
+
+Das Amt für Umwelt nimmt die Aufgaben im Zusammenhang mit dem
 Katastrophenschutz im Sinne von Art. 10 des Bundesgesetzes über den
-Umweltschutz (Umweltschutzgesetz, USG)4 und mit dem Vollzug der
-Störfallverordnung3 wahr, soweit sie nicht einer anderen Instanz übertragen sind.
-2 Es ist die zuständige Instanz im Sinne von Art. 10 des kantonalen
-Umweltschutzgesetzes2 und führt einen Kataster über Gefahrenpotentiale und Risiken.
-§7
-Kantonspolizei
-1 Die Einsatzzentrale der Kantonspolizei ist die Meldestelle im Sinne
-des Bundesrechts.
-2 Sie ist insbesondere zuständig für:
-1. die unverzügliche Weiterleitung der Meldung von Störfällen an die
-Alarmstelle des Bundes;
-2. das Aufgebot der kantonalen Wehrdienste nach den Alarmplänen
-auf Begehren der Orts- oder Betriebsfeuerwehr, des Feuerwehrinspektorates, der Kantonspolizei oder des Amtes für Umwelt;
-3. die unverzügliche Benachrichtigung der zuständigen Stellen;
+Umweltschutz (Umweltschutzgesetz, USG)3) und mit dem Vollzug der
+Störfallverordnung4) wahr, soweit sie nicht einer anderen Instanz übertragen sind.
+1
+
+Es ist die zuständige Instanz im Sinne von Art. 10 des kantonalen Umweltschutzgesetzes5) und führt einen Kataster über Gefahrenpotentiale
+und Risiken.
+2
+
+SR 814.012
+SR 814.01
+4)
+SR 814.012
+5)
+NG 721.1
+2)
+3)
 
 2
 
-Kantonale Umweltschutzverordnung, kUSV
-
-4.
-
-§8
-
 721.11
+§ 7
 
-unter Vorbehalt der kantonalen Notstandsgesetzgebung5 je nach
+Kantonspolizei
+
+Die Einsatzzentrale der Kantonspolizei ist die Meldestelle im Sinne des
+Bundesrechts.
+1
+
+Sie ist insbesondere zuständig für:
+1.
+die unverzügliche Weiterleitung der Meldung von Störfällen an die
+Alarmstelle des Bundes;
+2.
+das Aufgebot der kantonalen Wehrdienste nach den Alarmplänen
+auf Begehren der Orts- oder Betriebsfeuerwehr, des Feuerwehrinspektorates, der Kantonspolizei oder des Amtes für Umwelt;
+3.
+die unverzügliche Benachrichtigung der zuständigen Stellen;
+4.
+unter Vorbehalt der kantonalen Notstandsgesetzgebung 6) je nach
 Ereignis die Alarmierung der Bevölkerung und das Erteilen von
 Verhaltensanweisungen.
+2
+
+§ 8
+
 Feuerwehrinspektorat
 
-1 Das Feuerwehrinspektorat sorgt in Zusammenarbeit mit dem Amt für
+Das Feuerwehrinspektorat sorgt in Zusammenarbeit mit dem Amt für
 Umwelt für die Ausbildung und die Ausrüstung der Wehrdienste.
-2 Es ernennt Fachberaterinnen und Fachberater, deren Aufgaben und
-Entschädigungen von der Justiz- und Sicherheitsdirektion und der
-Landwirtschafts- und Umweltdirektion festgelegt werden.
+1
 
-§9
+Es ernennt Fachberaterinnen und Fachberater, deren Aufgaben und
+Entschädigungen von der Justiz- und Sicherheitsdirektion und der Landwirtschafts- und Umweltdirektion festgelegt werden.
+2
+
+§ 9
 
 Rechnungsstellung
 
 Die Kosten werden direkt der Verursacherin oder dem Verursacher in
 Rechnung gestellt für den Einsatz:
-1. der Orts- oder der Betriebsfeuerwehr durch die Gemeinden;
-2. der kantonalen Wehrdienste durch ihre Träger;
-3. kantonaler Amtsstellen durch diese selbst.
+1.
+der Orts- oder der Betriebsfeuerwehr durch die Gemeinden;
+2.
+der kantonalen Wehrdienste durch ihre Träger;
+3.
+kantonaler Amtsstellen durch diese selbst.
+1
 
-IV.
+4 Umweltrelevante Anlagen und Betriebe
 § 10
 
-UMWELTRELEVANTE ANLAGEN UND BETRIEBE
 Begutachtung
 
-Das Amt für Umwelt begutachtet den Bau und die Umnutzung von Anlagen und Betrieben im Sinne von Art. 13 des kantonalen Umweltschutzgesetzes2.
+Das Amt für Umwelt begutachtet den Bau und die Umnutzung von Anlagen und Betrieben im Sinne von Art. 13 des kantonalen Umweltschutzgesetzes7).
+1
 
-V.
-§ 11
+6)
+7)
 
-ABFALLBEWIRTSCHAFTUNG
-Planung
-
-Das Amt für Umwelt:
-1. erhebt die Daten über die wichtigsten Abfallströme;
-2. führt ein Verzeichnis der Abfallanlagen;
-3. bearbeitet zu Handen des Regierungsrates die Abfallplanung und
-gibt insbesondere den betroffenen Gemeinden, Direktionen,
-Dienststellen, Verbänden sowie den Betreiberinnen und Betreibern
-grosser Abfallanlagen die Möglichkeit, sich zu äussern.
-
-Stand: 1. Juli 2018
+NG 152.5
+NG 721.1
 
 3
 
 721.11
-§ 12
+5 Abfallbewirtschaftung
+§ 11
 
-Kantonale Umweltschutzverordnung, kUSV
+Planung
+
+Das Amt für Umwelt:
+1.
+erhebt die Daten über die wichtigsten Abfallströme;
+2.
+führt ein Verzeichnis der Abfallanlagen;
+3.
+bearbeitet zu Handen des Regierungsrates die Abfallplanung und
+gibt insbesondere den betroffenen Gemeinden, Direktionen,
+Dienststellen, Verbänden sowie den Betreiberinnen und Betreibern grosser Abfallanlagen die Möglichkeit, sich zu äussern.
+1
+
+§ 12
 
 Bewilligungen für Abfallanlagen
 
-1 Der Regierungsrat erteilt die Bewilligung für die Errichtung und den
+Der Regierungsrat erteilt die Bewilligung für die Errichtung und den
 Betrieb von:
-1. Deponien im Sinne der Technischen Verordnung über Abfälle
-(TVA)6;
-2. wesentlichen Abfallanlagen im Sinne von Art. 19 des kantonalen
-Umweltschutzgesetzes2.
-2 Das Amt für Umwelt erteilt die Bewilligung für die Errichtung der übrigen Abfallanlagen und die Lagerung von Altwaren im Sinne von Art. 19
+1.
+Deponien im Sinne der Technischen Verordnung über Abfälle
+(TVA)8);
+2.
+wesentlichen Abfallanlagen im Sinne von Art. 19 des kantonalen
+Umweltschutzgesetzes9).
+1
+
+Das Amt für Umwelt erteilt die Bewilligung für die Errichtung der übrigen Abfallanlagen und die Lagerung von Altwaren im Sinne von Art. 19
 und 20 des kantonalen Umweltschutzgesetzes.
+2
 
 § 13
 
 Bauabfälle
 
-1 Die Empfehlung Nr. 430/1993 des schweizerischen Ingenieur- und
+Die Empfehlung Nr. 430/1993 des schweizerischen Ingenieur- und
 Architektenvereins (sia) ist für die Entsorgung von Bauabfällen bei Neubau-, Umbau und Abbrucharbeiten verbindlich.
-2 Das Mindestgebäudevolumen im Sinne von Art. 22 Abs. 2 Ziff. 2 des
-kantonalen Umweltschutzgesetzes2 beträgt 1000 m3.
+1
+
+Das Mindestgebäudevolumen im Sinne von Art. 22 Abs. 2 Ziff. 2 des
+kantonalen Umweltschutzgesetzes10) beträgt 1'000 m³.
+2
 
 § 14
 
 Getränkeverpackungen
 
-Das Laboratorium der Urkantone vollzieht die Bestimmungen der Verordnung über Getränkeverpackungen (VGV)7.
+Das Laboratorium der Urkantone vollzieht die Bestimmungen der Verordnung über Getränkeverpackungen (VGV)11).
+1
+
+SR 814.600
+NG 721.1
+10)
+NG 721.1
+11)
+SR 814.621
+8)
+9)
+
+4
+
+721.11
 § 15
 
 Elektrische und elektronische Geräte
 
 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
 die Rückgabe, die Rücknahme und die Entsorgung elektrischer und
-elektronischer Geräte (VREG)8.
-§ 16
+elektronischer Geräte (VREG)12).
+1
 
-Sonderabfälle22
+§ 16 *
+
+Sonderabfälle
 
 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
-den Verkehr mit Abfällen (VeVA)9, soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+den Verkehr mit Abfällen (VeVA)13), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+1
+
 § 17
 
 Belastete Standorte
 1. Regierungsrat
 
-1 Der Regierungsrat entscheidet über Kostenbeiträge an die Sanierungskosten. Das Gesuch ist beim Amt für Umwelt einzureichen.
+Der Regierungsrat entscheidet über Kostenbeiträge an die Sanierungskosten. Das Gesuch ist beim Amt für Umwelt einzureichen.
+1
 
-4
-
-Kantonale Umweltschutzverordnung, kUSV
-
-721.11
-
-2 Die anrechenbaren Sanierungskosten werden nach dem Bundesrecht bestimmt. Der Bundesbeitrag wird vorgängig allfälliger Beitragsberechnungen abgezogen.
+Die anrechenbaren Sanierungskosten werden nach dem Bundesrecht
+bestimmt. Der Bundesbeitrag wird vorgängig allfälliger Beitragsberechnungen abgezogen.
+2
 
 § 18
+
 2. Landwirtschafts- und Umweltdirektion
+
 Die Landwirtschafts- und Umweltdirektion:
-1. ordnet Sanierungsprojekte an;
-2. entscheidet über die Genehmigung von Sanierungsprojekten;
-3. verfügt Sanierungen belasteter Standorte;
-4. verfügt die Kostenverteilung und Nutzungseinschränkungen.
+1.
+ordnet Sanierungsprojekte an;
+2.
+entscheidet über die Genehmigung von Sanierungsprojekten;
+3.
+verfügt Sanierungen belasteter Standorte;
+4.
+verfügt die Kostenverteilung und Nutzungseinschränkungen.
+1
+
 § 19
+
 3. Amt für Umwelt
-1 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung
-über die Sanierung von belasteten Standorten (Altlasten-Verordnung;
-AltlV)10, soweit der Vollzug nicht einer anderen Instanz übertragen ist.
-2 Es ist insbesondere zuständig für:
-1. das Führen eines Katasters über die Deponien und andere durch
+
+Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
+die Sanierung von belasteten Standorten (Altlasten-Verordnung; AltlV)14), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+1
+
+Es ist insbesondere zuständig für:
+1.
+das Führen eines Katasters über die Deponien und andere durch
 Abfälle oder umweltgefährdende Stoffe belastete Standorte;
-2. das Anordnen von Untersuchungen;
-3. den Entscheid über den Überwachungs- und Sanierungsbedarf.
-VI.
+2.
+das Anordnen von Untersuchungen;
+3.
+den Entscheid über den Überwachungs- und Sanierungsbedarf.
+2
 
-LÄRM- UND SCHALLSCHUTZ, ERSCHÜTTERUNGEN
-
-A.
-
-Lärm- und Schallschutz sowie Erschütterungen bei Strassen
-
-§ 20
-Regierungsrat
-Der Regierungsrat:
-1.22 schliesst die Programmvereinbarung mit dem Bund ab (Art. 23
-Lärmschutz-Verordnung [LSV]11 in Verbindung mit Art. 42a des
-Gesetzes über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz)23;
-2. gewährt Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender Strassen und hält die zulässigen Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV );
-3. verpflichtet die Eigentümerinnen und Eigentümer bestehender,
-strassenlärmexponierter Gebäude generell, deren Fenster gegen
-Schall zu dämmen (Art. 10 und 15 LSV).
-§ 21
-
-...22
-
-Stand: 1. Juli 2018
+SR 814.620
+SR 814.610
+14)
+SR 814.680
+12)
+13)
 
 5
 
 721.11
-§ 22
+6 Lärm- und Schallschutz, Erschütterungen
+6.1 Lärm- und Schallschutz sowie Erschütterungen bei Strassen
+§ 20
 
-Kantonale Umweltschutzverordnung, kUSV
+Regierungsrat
 
-Landwirtschafts- und Umweltdirektion22
+Der Regierungsrat:
+1. * schliesst die Programmvereinbarung mit dem Bund ab (Art. 23
+Lärmschutz-Verordnung [LSV]15) in Verbindung mit Art. 42a des
+Gesetzes über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz)16);
+2.
+gewährt Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender Strassen und hält die zulässigen Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV);
+3.
+verpflichtet die Eigentümerinnen und Eigentümer bestehender,
+strassenlärmexponierter Gebäude generell, deren Fenster gegen
+Schall zu dämmen (Art. 10 und 15 LSV).
+1
 
-1 Die Landwirtschafts- und Umweltdirektion vollzieht die Bestimmungen der Lärmschutz-Verordnung11, soweit der Vollzug nicht einer anderen Instanz übertragen ist. Sie ist insbesondere zuständig für:
-1. die Erarbeitung der Grundlagen für die Programmvereinbarung mit
-dem Bund betreffend die Beiträge für Sanierungen und Schallschutzmassnahmen bei Strassen;
-2. die Einreichung des Gesuches um Beiträge für Sanierungen und
-Schallschutzmassnahmen bei Strassen nach Art. 21 Abs. 1 lit. b LSV;
-3. das Aushandeln der Höhe der Beiträge gemäss Art. 24 Abs. 3 LSV;
-4. die Berichterstattung im Sinne von Art. 26 Abs. 1 LSV.
+§ 21 *
+
+…
+
+§ 22 *
+
+Landwirtschafts- und Umweltdirektion
+
+Die Landwirtschafts- und Umweltdirektion vollzieht die Bestimmungen
+der Lärmschutz-Verordnung17), soweit der Vollzug nicht einer anderen
+Instanz übertragen ist. Sie ist insbesondere zuständig für:
+1.
+die Erarbeitung der Grundlagen für die Programmvereinbarung
+mit dem Bund betreffend die Beiträge für Sanierungen und
+Schallschutzmassnahmen bei Strassen;
+2.
+die Einreichung des Gesuches um Beiträge für Sanierungen und
+Schallschutzmassnahmen bei Strassen nach Art. 21 Abs. 1 lit. b
+LSV;
+3.
+das Aushandeln der Höhe der Beiträge gemäss Art. 24 Abs. 3
+LSV;
+4.
+die Berichterstattung im Sinne von Art. 26 Abs. 1 LSV.
+1
+
+Sie hört in den Fällen von Abs. 1 Ziff. 1 und 2 das Strassenbauorgan
+an.
 2
 
-Sie hört in den Fällen von Abs. 1 Ziff. 1 und 2 das Strassenbauorgan an.
+SR 814.41
+NG 511.1
+17)
+SR 814.41
+15)
+16)
 
-B.
+6
 
-Übriger Lärm- und Schallschutz, Erschütterungen
-
+721.11
+6.2 Übriger Lärm- und Schallschutz, Erschütterungen
 § 23
 
 Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion:
-1. ordnet die Sanierung bestehender, ortsfester Anlagen an, legt die
+1.
+ordnet die Sanierung bestehender, ortsfester Anlagen an, legt die
 Sanierungsfristen fest und genehmigt die Sanierungsprojekte;
-2. gewährt Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender ortsfester Anlagen und hält die zulässigen Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV11);
-3. verpflichtet Eigentümerinnen und Eigentümer bestehender, lärmexponierter Gebäude generell, deren Fenster gegen Schall zu
+2.
+gewährt Erleichterungen bei der Errichtung neuer oder der Sanierung bestehender ortsfester Anlagen und hält die zulässigen
+Lärmimmissionen fest (Art. 7 Abs. 2, Art. 14 und Art. 37a LSV 18));
+3.
+verpflichtet Eigentümerinnen und Eigentümer bestehender, lärmexponierter Gebäude generell, deren Fenster gegen Schall zu
 dämmen (Art. 10 und 15 LSV).
+1
+
 § 24
 
 Amt für Umwelt
 
 Das Amt für Umwelt:
-1. bewilligt Ausnahmen bei der Erschliessung kleiner Teile von
-Bauzonen (Art. 30 LSV11);
-2. stimmt Baubewilligungen in lärmbelasteten Gebieten zu (Art. 31
+1.
+bewilligt Ausnahmen bei der Erschliessung kleiner Teile von Bauzonen (Art. 30 LSV19));
+2.
+stimmt Baubewilligungen in lärmbelasteten Gebieten zu (Art. 31
 Abs. 2 LSV);
-3. verschärft angemessen die Anforderungen an die Schalldämmung
-von Aussenbauteilen (Art. 32 Abs. 2 LSV);
-4. ordnet die Empfindlichkeitsstufen im Einzelfall zu (Art. 44 Abs. 3
+3.
+verschärft angemessen die Anforderungen an die Schalldämmung von Aussenbauteilen (Art. 32 Abs. 2 LSV);
+4.
+ordnet die Empfindlichkeitsstufen im Einzelfall zu (Art. 44 Abs. 3
 LSV);
-5. ...22
+5. * …
+1
 
-6
+7 Schutz vor Schalleinwirkungen und Laserstrahlen bei
+Veranstaltungen sowie Schutz vor Lichteinwirkungen
+§ 25 *
 
-Kantonale Umweltschutzverordnung, kUSV
-
-VII.
-
-§ 25
-
-721.11
-
-SCHUTZ VOR SCHALLEINWIRKUNGEN UND LASERSTRAHLEN BEI VERANSTALTUNGEN SOWIE SCHUTZ VOR LICHTEINWIRKUNGEN
-Kantonspolizei22
+Kantonspolizei
 
 Die Kantonspolizei vollzieht die Bestimmungen der Verordnung über
-den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)12.
+den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV)20).
+1
+
+SR 814.41
+SR 814.41
+20)
+SR 814.49
+18)
+19)
+
+7
+
+721.11
 § 26
 
 Amt für Umwelt
 
 Das Amt für Umwelt bewilligt den Betrieb von starken Lichtquellen im
-Sinne von Art. 32 des kantonalen Umweltschutzgesetzes2.
+Sinne von Art. 32 des kantonalen Umweltschutzgesetzes 21).
+1
 
-VIII.
+8 Luftreinhaltung
 § 27
 
-LUFTREINHALTUNG
 Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion:
-1. vollzieht Sanierungen im Sinne von Art. 8 der LuftreinhalteVerordnung; LRV13);
-2. verschärft die Emissionsbegrenzung für einzelne bestehende Anlagen (Art. 9 LRV);
-3. verfügt Emissionsbegrenzungen im Einzelfall (Art. 12 Abs. 2
-USG4);
-4. verfügt die Stilllegung von Anlagen (Art. 16 Abs. 4 USG);
-5. gewährt Erleichterungen für bestehende stationäre Anlagen
-(Art. 11 LRV);
-6. verlangt messtechnische Überwachungen (Art. 29 LRV).
+1.
+vollzieht Sanierungen im Sinne von Art. 8 der Luftreinhalte-Verordnung; LRV22));
+2.
+verschärft die Emissionsbegrenzung für einzelne bestehende Anlagen (Art. 9 LRV);
+3.
+verfügt Emissionsbegrenzungen im Einzelfall (Art. 12 Abs. 2
+USG23));
+4.
+verfügt die Stilllegung von Anlagen (Art. 16 Abs. 4 USG);
+5.
+gewährt Erleichterungen für bestehende stationäre Anlagen (Art.
+11 LRV);
+6.
+verlangt messtechnische Überwachungen (Art. 29 LRV).
+1
+
 § 28
 
 Amt für Umwelt
 
-1 Das Amt für Umwelt vollzieht die Bestimmungen der LuftreinhalteVerordnung13, soweit der Vollzug nicht einer anderen Instanz übertragen ist.
-2 Es ist insbesondere zuständig für:
-1. die Zustimmung zur Verwendung von Umgehungsleitungen (Art. 16
-LRV);
-2.22 die Bewilligung zur Verbrennung von Abfällen im Einzelfall (Art.
+Das Amt für Umwelt vollzieht die Bestimmungen der Luftreinhalte-Verordnung24), soweit der Vollzug nicht einer anderen Instanz übertragen
+ist.
+1
+
+Es ist insbesondere zuständig für:
+1.
+die Zustimmung zur Verwendung von Umgehungsleitungen (Art.
+16 LRV);
+2. * die Bewilligung zur Verbrennung von Abfällen im Einzelfall (Art.
 26b LRV);
+3.
+die Überwachung des Standes und die Entwicklung der Luftverunreinigung (Art. 27 LRV);
+4. * die Anordnungen zur Durchsetzung der rechtlichen Vorgaben
+betreffend Emissionsmessungen und Kontrollen (Art. 13 LRV).
+2
 
-Stand: 1. Juli 2018
+NG 721.1
+SR 814.318.142.1
+23)
+SR 814.01
+24)
+SR 814.318.142.1
+21)
+22)
 
-7
+8
 
 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
-
-3.
-
-die Überwachung des Standes und die Entwicklung der Luftverunreinigung (Art. 27 LRV);
-4.25 die Anordnungen zur Durchsetzung der rechtlichen Vorgaben betreffend Emissionsmessungen und Kontrollen (Art. 13 LRV).
 § 29
 
 Feuerungskontrolle
 
-Ausgebildete Fachleute sind Feuerungskontrolleurinnen und Feuerungskontrolleure mit dem Eidgenössischen Fachausweis.
+Ausgebildete Fachleute sind Feuerungskontrolleurinnen
+Feuerungskontrolleure mit dem Eidgenössischen Fachausweis.
 1
 
-2 Die eingesetzten Messgeräte müssen die Anforderungen des Eidgenössischen Amtes für Messwesen erfüllen, gültig geeicht sein und über
+und
+
+Die eingesetzten Messgeräte müssen die Anforderungen des Eidgenössischen Amtes für Messwesen erfüllen, gültig geeicht sein und über
 eine automatische Messwertausgabe verfügen.
+2
 
 § 30
 
 Meldepflicht bei Korrosionsschutzarbeiten
 
-1 Korrosionsschutzarbeiten im Sinne von Art. 41 des kantonalen Umweltschutzgesetzes2 sind zu melden, wenn die zu behandelnde Gesamtfläche mindestens 50 m2 beträgt.
-2 Die Meldung hat mindestens 14 Tage vor dem Beginn der Arbeiten
-an die kantonale Umweltschutzfachstelle zu erfolgen.
-3 Mit der Meldung sind die notwendigen Massnahmen zum Schutz der
-Umwelt aufzuzeigen.
+Korrosionsschutzarbeiten im Sinne von Art. 41 des kantonalen Umweltschutzgesetzes25) sind zu melden, wenn die zu behandelnde Gesamtfläche mindestens 50 m² beträgt.
+1
 
-IX.
+Die Meldung hat mindestens 14 Tage vor dem Beginn der Arbeiten an
+die kantonale Umweltschutzfachstelle zu erfolgen.
+2
+
+Mit der Meldung sind die notwendigen Massnahmen zum Schutz der
+Umwelt aufzuzeigen.
+3
+
+9 Bodenschutz
 § 31
 
-BODENSCHUTZ
 Regierungsrat
 
 Der Regierungsrat erlässt im Einvernehmen mit dem Bund verschärfte
-Vorschriften im Sinne von Art. 34 Abs. 1 USG4.
+Vorschriften im Sinne von Art. 34 Abs. 1 USG26).
+1
+
 § 32
 
 Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion entscheidet über Nutzungseinschränkungen und Massnahmen im Sinne von Art. 34 Abs. 2 und 3
-USG4.
+USG27).
+1
+
 § 33
 
 Amt für Umwelt
 
-1 Das Amt für Umwelt vollzieht die Aufgaben im Zusammenhang mit
-dem Bodenschutz gemäss Art. 33 USG4 und nach kantonalem Recht,
+Das Amt für Umwelt vollzieht die Aufgaben im Zusammenhang mit
+dem Bodenschutz gemäss Art. 33 USG 28) und nach kantonalem Recht,
 soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+1
 
-8
+Es begutachtet insbesondere Terrainveränderungen ausserhalb der
+Bauzonen.
+2
 
-Kantonale Umweltschutzverordnung, kUSV
+NG 721.1
+SR 814.01
+27)
+SR 814.01
+28)
+SR 814.01
+25)
+26)
+
+9
 
 721.11
-
-2 Es begutachtet insbesondere Terrainveränderungen ausserhalb der
-Bauzonen.
-
-X.
-
-UMWELTVERTRÄGLICHKEIT
-
+10 Umweltverträglichkeit
 § 34
 
 Amt für Umwelt
 
 Das Amt für Umwelt vollzieht die Aufgaben nach der Verordnung über
-die Umweltverträglichkeitsprüfung (UVPV)14, soweit der Vollzug nicht
-einer anderen Instanz übertragen ist.
-§ 35
+die Umweltverträglichkeitsprüfung (UVPV)29), soweit der Vollzug nicht einer anderen Instanz übertragen ist.
+1
 
-Fristen22
+§ 35 *
+
+Fristen
 
 Die Umweltschutzfachstelle nimmt in der Regel Stellung:
-1. binnen zweier Monate zu Voruntersuchung und Pflichtenheft gemäss Art. 12a Abs. 1 UVPV14;
-2. binnen dreier Monate zum Bericht gemäss Art. 12b Abs. 1 UVPV.
-§ 36
+1.
+binnen zweier Monate zu Voruntersuchung und Pflichtenheft gemäss Art. 12a Abs. 1 UVPV30);
+2.
+binnen dreier Monate zum Bericht gemäss Art. 12b Abs. 1 UVPV.
+1
+
+§ 36 *
 
 Massgebliches Verfahren
-1. allgemein24
+1. allgemein
 
-1 Das für die Umweltverträglichkeitsprüfung massgebliche kantonale
+Das für die Umweltverträglichkeitsprüfung massgebliche kantonale
 Verfahren richtet sich unter dem Vorbehalt von § 36a nach dem Anhang.
-2 Benötigt eine UVP-pflichtige Anlage keine Bau-, aber eine Sonderbewilligung nach der Spezialgesetzgebung, richtet sich das massgebliche Verfahren nach deren Vorschriften. Sind diese nicht ausreichend,
-sind die Vorschriften des Baubewilligungsverfahrens ergänzend anwendbar.
-3 Bestimmt das kantonale Recht das massgebliche Verfahren nicht, ist
+1
+
+Benötigt eine UVP-pflichtige Anlage keine Bau-, aber eine Sonderbewilligung nach der Spezialgesetzgebung, richtet sich das massgebliche
+Verfahren nach deren Vorschriften. Sind diese nicht ausreichend, sind
+die Vorschriften des Baubewilligungsverfahrens ergänzend anwendbar.
+2
+
+Bestimmt das kantonale Recht das massgebliche Verfahren nicht, ist
 das Baubewilligungsverfahren anwendbar.
+3
 
-36a
+§ 36a *
 
-2. in Gebieten mit Sondernutzungsplanung 24
+2. in Gebieten mit Sondernutzungsplanung
 
 Wird eine UVP-pflichtige Anlage in einem Gebiet mit Sondernutzungsplanung erstellt und ist bei dieser Planfestsetzung:
-1. eine umfassende Prüfung der Umweltverträglichkeit möglich, gilt
+1.
+eine umfassende Prüfung der Umweltverträglichkeit möglich, gilt
 das Sondernutzungsplanverfahren als massgebliches Verfahren;
-2. eine umfassende Prüfung der Umweltverträglichkeit nicht möglich,
-wird diese Anlage jedoch durch den Plan derart vorbestimmt, dass
-das Projekt in dem gemäss Anhang massgeblichen Verfahren nicht
+1
 
-Stand: 1. Juli 2018
+29)
+30)
 
-9
+SR 814.011
+SR 814.011
+
+10
 
 721.11
+2.
 
-Kantonale Umweltschutzverordnung, kUSV
+eine umfassende Prüfung der Umweltverträglichkeit nicht möglich, wird diese Anlage jedoch durch den Plan derart vorbestimmt,
+dass das Projekt in dem gemäss Anhang massgeblichen Verfahren nicht mehr umfassend überprüft werden kann, findet eine
+mehrstufige UVP im Sinne von Art. 6 UVPV 31) statt. Für deren erste Stufe ist das Verfahren gemäss Ziff. 1 und für deren zweite
+Stufe das Verfahren nach dem Anhang massgeblich.
 
-mehr umfassend überprüft werden kann, findet eine mehrstufige
-UVP im Sinne von Art. 6 UVPV14 statt. Für deren erste Stufe ist das
-Verfahren gemäss Ziff. 1 und für deren zweite Stufe das Verfahren
-nach dem Anhang massgeblich.
+11 … *
+§ 37–39 *
 
-XI.
+…
 
-...22
-
-§ 37-39
-
-...22
-
-XII.
-
-LENKUNGSABGABEN
-
+12 Lenkungsabgaben
 § 40
 
 Amt für Umwelt
 
 Das Amt für Umwelt vollzieht die Bestimmungen der Verordnung über
 die Lenkungsabgabe auf flüchtigen organischen Verbindungen
-(VOCV)18.
+(VOCV)32).
+1
 
-XIII.
-§ 41
+13 Gen- und Biotechnologie
+§ 41 *
 
-GEN- UND BIOTECHNOLOGIE
-Landwirtschafts- und Umweltdirektion22
+Landwirtschafts- und Umweltdirektion
 
 Die Landwirtschafts- und Umweltdirektion verfügt die erforderlichen
 Massnahmen nach Art. 49 Abs. 2 der Verordnung über den Umgang mit
-Organismen in der Umwelt (Freisetzungsverordnung; FrSV) 19 und nach
-Art. 20 Abs. 4 der Verordnung über den Umgang mit Organismen in
-geschlossenen Systemen (Einschliessungsverordnung, ESV) 20.
+Organismen in der Umwelt (Freisetzungsverordnung; FrSV) 33) und nach
+Art. 20 Abs. 4 der Verordnung über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)34).
+1
+
+SR 814.011
+SR 814.018
+33)
+SR 814.911
+34)
+SR 814.912
+31)
+32)
+
+11
+
+721.11
 § 42
 
 Laboratorium der Urkantone
 
-4 Das Laboratorium der Urkantone vollzieht die Bestimmungen der
-Freisetzungs-19 und der Einschliessungsverordnung20, soweit die Kantone zuständig sind und der Vollzug nicht einer anderen Instanz übertragen ist.
-5 Es überwacht insbesondere die Einhaltung der Sorgfaltspflicht und
+Das Laboratorium der Urkantone vollzieht die Bestimmungen der Freisetzungs-35) und der Einschliessungsverordnung36), soweit die Kantone
+zuständig sind und der Vollzug nicht einer anderen Instanz übertragen
+ist.
+1
+
+Es überwacht insbesondere die Einhaltung der Sorgfaltspflicht und
 kontrolliert die Betriebe durch Stichproben.
+2
 
-XIV. ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-10
-
-Kantonale Umweltschutzverordnung, kUSV
-
+14 Übergangs- und Schlussbestimmungen
 § 43
-
-721.11
 
 Feuerungskontrolle
 
-Personen, denen vor dem Inkrafttreten dieser Verordnung die Feuerungskontrolle übertragen worden ist und die noch nicht über den Eidgenössischen Fachausweis gemäss § 29 Abs. 1 verfügen, sind weiterhin zugelassen.
+Personen, denen vor dem Inkrafttreten dieser Verordnung die
+Feuerungskontrolle übertragen worden ist und die noch nicht über den
+Eidgenössischen Fachausweis gemäss § 29 Abs. 1 verfügen, sind weiterhin zugelassen.
+1
+
 § 44
 
 Änderung bisherigen Rechts
 
 Der Anhang (Gebührentarif) zur Vollzugsverordnung vom 4. Dezember
-2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung) 21
-wird wie folgt geändert: ...
+2001 zum Gesetz über die amtlichen Kosten (Gebührenverordnung) 37)
+wird wie folgt geändert: …
+1
+
 § 45
 
 Inkrafttreten
 
 Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den
-Bund1 auf den 1. September 2005 in Kraft.
-_______________________________
+Bund38) auf den 1. September 2005 in Kraft.
 1
 
-A 2005, 1142; vom Bund genehmigt am 28. September 2005
-NG 721.1
-3
-SR 814.012
-4
-SR 814.01
-5
-NG 152.5
-6
-SR 814.600
-7
-SR 814.621
-8
-SR 814.620
-9
-SR 814.610
-10
-SR 814.680
-11
-SR 814.41
-12
-SR 814.49
-13
-SR 814.318.142.1
-14
-SR 814.011
-15
-SR 814.013
-16
-NG 821.1
-17
-NG 831.1
-18
-SR 814.018
-19
+A1 Anhang: Zur Prüfung der Umweltverträglichkeit massgebliches
+Verfahren *
+§ A1-1
+1
+
+Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren:
+
 SR 814.911
-20
 SR 814.912
-21
+37)
 NG 265.51
-22
-Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2008, A 2008, 2633; in
-Kraft seit 1. Januar 2009; vom Bund genehmigt am 10. Juli 2009
-23
-NG 511.1
-24
-Fassung gemäss Regierungsratsbeschluss vom 5. Juli 2011, A 2011, 980; in Kraft seit
-1. August 2011; vom Bund genehmigt am 9. September 2011
-25
-Fassung gemäss Regierungsratsbeschluss vom 27. März 2018, A 2018, 640; in Kraft
-seit 1. Juli 2018
-2
+38)
+Vom Bund genehmigt am 28. September 2005
+35)
+36)
 
-Stand: 1. Juli 2018
+12
 
-11
-
-Anhang 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
-
-Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren:12
-1
-11
-
-Verkehr
-Strassenverkehr
-
+721.11
 Nr.
 
-Anlagetyp
+Titel / Anlagetyp
 
 Massgebliches Verfahren
+
+1
+
+Verkehr
+
+11
+
+Strassenverkehr
 
 11.2
 
 Hauptstrassen, die mit Bundeshilfe
 ausgebaut werden
 
-Verfahren betreffend Ausführungsprojekt
+Verfahren betreffend
+Ausführungsprojekt
+(Art. 33 Strassengesetz; StrG)39)
+
+11.3
 
 Andere Hochleistungs- und Hauptverkehrsstrassen (HLS und HVS)
-Parkhäuser und -plätze für mehr
-als 500 Motorwagen
 
 analog Nr. 11.2
 
-11.3
 11.4
 
+Parkhäuser und plätze für mehr als
+500 Motorwagen
+
+Baubewilligungsverfahren (Art. 141 ff. Planungs- und Baugesetz, PBG) *
+
 13
-
-(Art. 33 Strassengesetz; StrG)1
-
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
 
 Schifffahrt
 
-Nr.
-14
-
 13.2
-13.3
 
-2
-21
-
-Anlagetyp
-
-Massgebliches Verfahren
-
-Industriehafen mit ortsfesten
-Lade- und Entlade-Einrichtungen
+Industriehafen mit ortsfesten Ladeund Entlade-Einrichtungen
 
 Konzessionsverfahren
+(Art. 106 ff. GewG)40) *
 
-Bootshafen mit mehr als
-100 Bootsplätzen in See oder mehr
-als 50 Bootsplätzen in Fliessgewässern
+13.3
+
+Bootshafen mit mehr als 100
+Bootsplätzen in See oder mehr als 50
+Bootsplätzen in Fliessgewässern
 
 analog Nr. 13.2
 
-(Art. 106 ff. GewG)15
+2
 
 Energie
+
+21
+
 Erzeugung von Energie
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
 
 21.2
 
-Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von
-- mehr als 100 MWth bei fossilen
-Energieträgern
-- mehr als 20 MWth bei erneuerbaren Energieträgern
-- mehr als 20 MWth bei kombinierten Energieträgern (fossil und erneuerbar)
-Vergärungsanlagen mit einer Behandlungskapazität von mehr als
-5000 t Substrat (Frischsubstanz)
-pro Jahr
-
-Plangenehmigungsverfahren
-(Art. 7 Arbeitsgesetz; ArG)4
-wenn kein Plangenehmigungsverfahren:
-Baubewilligungsverfahren (Art. 141 ff.
-Planungs- und Baugesetz, PBG)13
+Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer pyrolytischen Leistung von mehr als 100 MWth bei fossilen Energieträgern, mehr als 20 MWth
+bei erneuerbaren Energieträgern,
+mehr als 20 MWth bei kombinierten
+Energieträgern (fossil und erneuerbar)
 
 21.2a
 
-Stand: 1. November 2020
+Vergärungsanlagen mit einer Behand- analog Nr. 21.2
+lungskapazität von mehr als 5'000 t
+Substrat (Frischsubstanz) pro Jahr
 
-analog Nr. 21.2
+Plangenehmigungsverfahren (Art. 7
+Arbeitsgesetz; ArG)41)
+wenn kein Plangenehmigungsverfahren:
+Baubewilligungsverfahren (Art. 141 ff. Planungs- und Baugesetz, PBG) *
+
+NG 622.1
+NG 631.1
+41)
+SR 822.11
+39)
+40)
 
 13
 
-721.11 Anhang
+721.11
+Nr.
 
-Kantonale Umweltschutzverordnung, kUSV
+Titel / Anlagetyp
 
-21.314
+Massgebliches Verfahren
 
-Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer
-installierten Leistung von mehr als
-3 MW
+21.3
 
-2. Stufe (nur erforderlich, wenn
-Konzessions- und Baugesuch nicht
-gleichzeitig eingereicht werden und
+Speicher- und Laufkraftwerke sowie
+Pumpspeicherwerke mit einer installierten Leistung von mehr als 3 MW
+
+2. Stufe (nur erforderlich, wenn Konzessions- und Baugesuch
+nicht gleichzeitig eingereicht werden und
 Umweltverträglichkeitsprüfung nicht auf
-1. Stufe abgeschlossen werden konnte)
-Baubewilligungsverfahren
-(Art. 141 ff. PBG)13
+1. Stufe abgeschlossen werden konnte);
+Baubewilligungsverfahren (Art. 141 ff.
+PBG) *
 
-21.414
+21.4
 
-Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von
-Grundwasser) mit mehr als 5 MWth
+Anlagen zur Nutzung der Erdwärme
+(einschliesslich der Wärme von
+Grundwasser) mit mehr als 5 MWth *
 
-Baubewilligungsverfahren
-(Art. 141 ff. PBG)13
+Baubewilligungsverfahren (Art. 141 ff.
+PBG); Bei der Nutzung
+der Wärme von
+Grundwasser das Konzessionsverfahren
+(Art. 106 ff. GewG42)) *
 
 21.6
 
@@ -726,293 +858,277 @@ analog Nr. 21.2
 Anlagen zur Gewinnung von Erdöl,
 Erdgas oder Kohle
 
-bergregalrechtliches Verleihungsverfahren zur Ausbeutung
-(Art. 40 ff. Bergregalgesetz)5
+bergregalrechtliches
+Verleihungsverfahren
+zur Ausbeutung (Art.
+40 ff. Bergregalgesetz)43)
 
 21.8
 
-Anlagen zur Nutzung der Windenergie mit einer installierten Leistung von mehr als 5 MW
-
-analog Nr. 21.2
+Anlagen zur Nutzung der Windenergie analog Nr. 21.2
+mit einer installierten Leistung von
+mehr als 5 MW
 
 21.9
 
-Fotovoltaikanlagen mit einer installierten Leistung von mehr als 5
-MW, die nicht an Gebäuden angebracht sind
-
-analog Nr. 21.2
+Fotovoltaikanlagen mit einer installier- analog Nr. 21.2
+ten Leistung von mehr als 5 MW, die
+nicht an Gebäuden angebracht sind
 
 22
 
-Bei der Nutzung der Wärme von Grundwasser das Konzessionsverfahren
-(Art. 106 ff. GewG15)
-
 Übertragung und Lagerung von Energie
 
+42)
+43)
+
+NG 631.1
+NG 852.1
+
+14
+
+721.11
 Nr.
 
-Anlagetyp
+Titel / Anlagetyp
 
 Massgebliches Verfahren
 
 22.3
 
-Lager für Gas, Brennstoff und
-Treibstoff, die bei Normalbedingungen mehr als 50'000 m3 Gas bzw.
-5'000 m3 Flüssigkeit enthalten
-
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
-
-14
-
-Anhang 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
+Lager für Gas, Brennstoff und TreibBaubewilligungsverstoff, die bei Normalbedingungen mehr fahren (Art. 141 ff. Plaals 50'000 m³ Gas bzw. 5'000 m³ Flüs- nungs- und Baugesigkeit enthalten
+setz, PBG) *
 
 3
 
 Wasserbau
 
-Nr.
+30.1
 
-Anlagetyp
-
-Massgebliches Verfahren
-
-30.114
-
-Werke zur Regulierung des Wasserstandes oder des Abflusses von
-natürlichen Seen von mehr als
-3 km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
-
-Wasserbauverfahren
+Werke zur Regulierung des WasserWasserbauverfahren
+standes oder des Abflusses von natür- (Art. 45 ff. GewG44)) *
+lichen Seen von mehr als 3 km² mittlerer Seeoberfläche einschliesslich
+Betriebsvorschriften
 
 30.2
 
 Wasserbauliche Massnahmen wie
-Verbauungen, Eindämmungen,
-Korrektionen, Geschiebe- und
-Hochwasserrückhalteanlagen im
-Kostenvoranschlag von mehr als
-10 Millionen Franken
-
 analog Nr. 30.1
+Verbauungen, Eindämmungen, Korrektionen, Geschiebe- und Hochwasserrückhalteanlagen im Kostenvoranschlag von mehr als 10 Millionen Franken
 
 30.3
 
 Schüttungen in Seen von mehr als
-10'000 m3
+10'000 m³
 
-gewässerschutzrechtliches
-Bewilligungsverfahren
-(Art. 39 des Bundesgesetzes über den
-Gewässerschutz; GSchG)6
+30.4
 
-30.414
-
-Ausbeutung von Kies, Sand und
-anderem Material aus Gewässern
-von mehr als 50'000 m3 pro Jahr
-(ohne einmalige Entnahme aus
-Gründen der Hochwassersicherheit)
-
-Konzessionsverfahren
+Ausbeutung von Kies, Sand und ande- Konzessionsverfahren
+rem Material aus Gewässern von mehr (Art. 106 ff. GewG46)) *
+als 50'000 m³ pro Jahr (ohne einmalige
+Entnahme aus Gründen der Hochwassersicherheit)
 
 4
 
-(Art. 45 ff. GewG15)
-
-(Art. 106 ff. GewG15)
-
 Entsorgung
 
+gewässerschutzrechtliches Bewilligungsverfahren (Art. 39 des
+Bundesgesetzes über
+den Gewässerschutz;
+GSchG)45)
+
+NG 631.1
+SR 814.20
+46)
+NG 631.1
+44)
+45)
+
+15
+
+721.11
 Nr.
 
-Anlagetyp
+Titel / Anlagetyp
 
 Massgebliches Verfahren
 
 40.4
 
-Deponien der Typen A und B
-mit einem Deponievolumen
-von mehr als 500'000 m3
+Deponien der Typen A und B mit einem Deponievolumen von mehr als
+500'000 m³ *
 
-Verfahren zur Errichtungsbewilligung
-gemäss Art. 38 Abs. 1 der Verordnung
-über die Vermeidung und die Entsorgung
-von Abfällen; Abfallverordnung, VVEA16
+Verfahren zur Errichtungsbewilligung gemäss Art. 38 Abs. 1
+der Verordnung über
+die Vermeidung und
+die Entsorgung von
+Abfällen; Abfallverordnung, VVEA47) *
 
-40.514
+40.5
 
-Reaktordeponien Deponien
-der Typen C, D und E
+Reaktordeponien Deponien der Typen analog Nr. 40.4 *
+C, D und E *
 
-analog Nr. 40.4
-
-40.614
-
-…
+40.6 * …
 
 …
 
 40.7
 
-Abfallanlagen:
-a. Anlagen für die Trennung oder
-mechanische Behandlung von
-mehr als 10’000 t Abfällen pro
-Jahr
-
-umweltschutzrechtliches Errichtungsbewilligungsverfahren (Art. 19 Abs. 1 des
-kantonalen Umweltschutzgesetzes)8
-
-14
-
-Stand: 1. November 2020
-
-15
-
-721.11 Anhang
+Abfallanlagen: a. Anlagen für die Tren- umweltschutzrechtlinung oder mechanische Behandlung
+ches Errichtungsbewilvon mehr als 10'000 t Abfällen pro
+ligungsverfahren (Art.
+Jahr; b. Anlagen für die biologische
+19 Abs. 1 des kantoBehandlung von mehr als 5'000 t Ab- nalen Umweltschutzfällen pro Jahr; c. Anlagen für die ther- gesetzes)48)
+mische oder chemische Behandlung
+von mehr als 1'000 t Abfällen pro Jahr
 
 40.8
+
+Zwischenlager für mehr als 5'000 t
+Sonderabfälle
+
+analog Nr. 40.7
+
 40.9
+
+Abwasserreinigungsanlagen für eine
+Kapazität von mehr als 20'000
+Einwohnergleichwerten
+
+Baubewilligungsverfahren (Art. 141 ff. Planungs- und Baugesetz, PBG) *
 
 6
 
-Kantonale Umweltschutzverordnung, kUSV
-
-b. Anlagen für die biologische Behandlung von mehr als 5‘000 t
-Abfällen pro Jahr
-c. Anlagen für die thermische oder chemische Behandlung von
-mehr als 1 000 t Abfällen pro
-Jahr
-Zwischenlager für mehr als 5‘000 t
-Sonderabfälle
-Abwasserreinigungsanlagen für
-eine Kapazität von mehr als
-20'000 Einwohnergleichwerten
-
-analog Nr. 40.7
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
-
 Sport, Tourismus und Freizeit
-
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
 
 60.2
 
-Skilifte zur Erschliessung neuer
-Geländekammern oder für den Zusammenschluss von Schneesportgebieten
-Terrainveränderungen von mehr
-als 5'000 m2 für Schneesportanlagen
-Beschneiungsanlagen, sofern die
-beschneibare Fläche über 50’000
-m2 beträgt
-Sportstadion mit ortsfesten Tribünenanlagen für mehr als 20'000
-Zuschauer
-Vergnügungsparks mit einer Fläche
-von mehr als 75'000 m2 oder einer
-Kapazität von mehr als 4'000 Besuchern pro Tag
-Golfplatz mit neun und mehr
-Löchern
-Pistenanlagen für motorsportliche
-Veranstaltungen
-
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
+Skilifte zur Erschliessung neuer Gelän- Baubewilligungsverdekammern oder für den Zusammen- fahren (Art. 141 ff. Plaschluss von Schneesportgebieten
+nungs- und Baugesetz, PBG) *
 
 60.3
 
-60.4
+Terrainveränderungen von mehr als
+5'000 m² für Schneesportanlagen
 
-60.5
+47)
+48)
 
-60.6
-
-60.7
-60.8
+SR 814.600
+NG 721.1
 
 16
 
 analog Nr. 60.2
 
-analog Nr. 60.2
+721.11
+Nr.
 
-analog Nr. 60.2
+Titel / Anlagetyp
 
-analog Nr. 60.2
+60.4
 
-analog Nr. 60.2
-analog Nr. 60.2
+Beschneiungsanlagen, sofern die be- analog Nr. 60.2
+schneibare Fläche über 50'000 m² beträgt
 
-Anhang 721.11
+60.5
 
-Kantonale Umweltschutzverordnung, kUSV
+Sportstadion mit ortsfesten Tribünen- analog Nr. 60.2
+anlagen für mehr als 20'000 Zuschauer
+
+60.6
+
+Vergnügungsparks mit einer Fläche
+analog Nr. 60.2
+von mehr als 75'000 m² oder einer Kapazität von mehr als 4'000 Besuchern
+pro Tag
+
+60.7
+
+Golfplatz mit neun und mehr Löchern
+
+60.8
+
+Pistenanlagen für motorsportliche Ver- analog Nr. 60.2
+anstaltungen
 
 7
 
 Industrielle Bauten
 
-Nr.
-
-Anlagetyp
-
-Massgebliches Verfahren
-
 70.1
 
 Aluminiumhütten
 
-Plangenehmigungsverfahren
-(Art. 7 ArG)4
-wenn kein Plangenehmigungsverfahren:
-Baubewilligungsververfahren (Art. 141 ff.
-Planungs- und Baugesetz, PBG)13
+Plangenehmigungsverfahren (Art. 7
+ArG)49) wenn kein
+Plangenehmigungsverfahren: Baubewilligungsververfahren
+(Art. 141 ff. Planungsund Baugesetz,
+PBG) *
 
 70.2
-70.3
-70.4
 
 Stahlwerke
-Buntmetallwerke
-Anlagen zur Aufbereitung und Verhüttung von Schrott und Aluminium
-Anlagen mit mehr als 5'000 m2 Betriebsfläche oder einer Produktionskapazität von mehr als 1‘000 t
-pro Jahr zur Synthese von chemischen Produkten
 
 analog Nr. 70.1
+
+70.3
+
+Buntmetallwerke
+
 analog Nr. 70.1
+
+70.4
+
+Anlagen zur Aufbereitung und Verhüt- analog Nr. 70.1
+tung von Schrott und Aluminium
+
+70.5
+
+Anlagen mit mehr als 5'000 m²
 analog Nr. 70.1
+Betriebsfläche oder einer Produktionskapazität von mehr als 1'000 t pro Jahr
+zur Synthese von chemischen Produkten
+
+49)
+
+Massgebliches Verfahren
+
+analog Nr. 60.2
+
+SR 822.11
+
+17
+
+721.11
+Nr.
+
+Titel / Anlagetyp
+
+Massgebliches Verfahren
 
 70.5a
 
-Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr
-zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen
+Anlagen mit einer Produktionskapazität von mehr als 100 t pro Jahr zur
+Synthese von Pflanzenschutzmittel ,
+Biozid- und Arzneimittelwirkstoffen
 
 analog Nr. 70.1
 
 70.6
 
-Anlagen mit mehr als 5'000 m2 Betriebsfläche oder einer Produktionskapazität von mehr als 10‘000 t
-pro Jahr für die Verarbeitung von
-chemischen Produkten nach den
-Anlagetypen Nrn. 70.5 und 70.5a
-
+Anlagen mit mehr als 5'000 m²
 analog Nr. 70.1
+Betriebsfläche oder einer Produktionskapazität von mehr als 10'000 t pro
+Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn. 70.5 und 70.5a
 
 70.7
 
-Chemielager mit einer Lagerkapazi- analog Nr. 70.1
-tät von mehr als 1'000 t
+Chemielager mit einer Lagerkapazität
+von mehr als 1'000 t
+
+analog Nr. 70.1
 
 70.8
 
@@ -1022,10 +1138,8 @@ analog Nr. 70.1
 
 70.9
 
-Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als 5'000 t
-im Jahr
-
-analog Nr. 70.1
+Schlächtereien und fleischverarbeiten- analog Nr. 70.1
+de Betriebe mit einer Produktionskapazität von mehr als 5'000 t im Jahr
 
 70.10
 
@@ -1033,199 +1147,784 @@ Zementfabriken
 
 analog Nr. 70.1
 
-70.10a
-
-Belagswerke mit einer Produktionskapazität von mehr als 20’000 t
-pro Jahr
-
-analog Nr. 70.1
-
-70.5
-
-Stand: 1. November 2020
-
-analog Nr. 70.1
-
-17
-
-721.11 Anhang
-
-Kantonale Umweltschutzverordnung, kUSV
-
+70.10a Belagswerke mit einer Produktionska- analog Nr. 70.1
+pazität von mehr als 20'000 t pro Jahr
 70.11
 
-Glashütten mit einer Produktionskapazität von mehr als 30'000 t im
-Jahr
-
-analog Nr. 70.1
+Glashütten mit einer Produktionskapa- analog Nr. 70.1
+zität von mehr als 30'000 t im Jahr
 
 70.12
 
-Zellstoff-(Zellulose-) Fabriken mit
-einer Produktionskapazität von
-mehr als 50'000 t im Jahr
-
-analog Nr. 70.1
+Zellstoff-(Zellulose-) Fabriken mit einer analog Nr. 70.1
+Produktionskapazität von mehr als
+50'000 t im Jahr
 
 70.14
 
 Spanplattenwerke
 
-analog Nr. 70.1
-
 8
 
 Andere Anlagen
 
-Nr.
+80.1a
 
-Anlagetyp
+Gesamtmeliorationen von mehr als
+400 ha
 
-Massgebliches Verfahren
+80.1b
 
-80.1
-
-Gesamtmeliorationen:
-
-a. Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
-
-a. Gesamtmeliorationen von mehr
-als 400 ha
-b. Gesamtmeliorationen mit Bewässerungen oder Entwässerungen
-von Kulturland von mehr als 20
-ha oder Terrainveränderungen
-von mehr als 5 ha
-
-b. analog lit. a
-c. Verfahren betreffend Ausführungsprojekt (Art. 33 StrG)1
-
-c. Landwirtschaftliche Gesamterschliessungsprojekte von mehr
-als 400 ha
-80.2
-
-Forstliche Erschliessungsprojekte
-von mehr als 400 ha
-
-80.3
-
-Kies- und Sandgruben, Steinbrüche analog Nr. 80.1a
-und andere nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit einem
-abbaubaren Gesamtvolumen von
-mehr als 300'000 m3
-
-80.4
-
-Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die
-Gesamtkapazität des Betriebs
-125 Grossvieheinheiten (GVE)
-übersteigt. Ausgenommen sind
-Alpställe. Raufutter verzehrende
-Tiere zählen nur mit dem halben
-GVE-Faktor gemäss der landwirtschaftlichen Begriffsverordnung,
-LBV vom 7. Dezember 19989
+Gesamtmeliorationen mit Bewässerun- analog Nr. 80.1a
+gen oder Entwässerungen von Kulturland von mehr als 20 ha oder Terrainveränderungen von mehr als 5 ha
 
 18
 
+analog Nr. 70.1
+Baubewilligungsverfahren (Art. 141 ff. Planungs- und Baugesetz, PBG) *
+
+721.11
+Nr.
+
+Titel / Anlagetyp
+
+Massgebliches Verfahren
+
+80.1c
+
+Landwirtschaftliche Gesamterschliessungsprojekte von mehr als 400 ha
+
+Verfahren betreffend
+Ausführungsprojekt
+(Art. 33 StrG)50)
+
+80.2
+
+Forstliche Erschliessungsprojekte von
+mehr als 400 ha
+
 analog Nr. 80.1c
 
+80.3
+
+Kies- und Sandgruben, Steinbrüche
 analog Nr. 80.1a
+und andere nicht der Energiegewinnung dienende Materialentnahmen
+aus dem Boden mit einem abbaubaren
+Gesamtvolumen von mehr als
+300'000 m³
 
-Anhang 721.11
+80.4
 
-Kantonale Umweltschutzverordnung, kUSV
+Anlagen für die Haltung landwirtschaft- analog Nr. 80.1a
+licher Nutztiere, wenn die Gesamtkapazität des Betriebs 125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende Tiere zählen nur mit dem halben
+GVE-Faktor gemäss der landwirtschaftlichen Begriffsverordnung, LBV
+vom 7. Dezember 199851)
 
 80.5
 
-Einkaufszentren und Fachmärkte
-mit einer Verkaufsfläche von mehr
-als 7 500 m2
+Einkaufszentren und Fachmärkte mit
+einer Verkaufsfläche von mehr als
+7'500 m²
 
-1. Stufe
-Nutzungsplanungsverfahren
-(Art. 80 ff. BauG), sofern kein
-Sondernutzungsplanverfahren im
-Sinne von § 36a der kantonalen
-Umweltschutzverordnung
-(kUSV)10 vorgesehen ist
-2. Stufe
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
+1. Stufe: Nutzungsplanungsverfahren (Art.
+80 ff. BauG), sofern
+kein Sondernutzungsplanverfahren im Sinne von § 36a der
+kantonalen Umweltschutzverordnung
+(kUSV)52) vorgesehen
+ist; 2. Stufe: Baubewilligungsverfahren (Art.
+141 ff. Planungs- und
+Baugesetz, PBG) *
+
+NG 622.1
+SR 910.91
+52)
+NG 721.11
+50)
+51)
+
+19
+
+721.11
+Nr.
+
+Titel / Anlagetyp
 
 80.6
 
-Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche von
-mehr als 20'000 m2 Lagerfläche
-oder einem Lagervolumen von
-mehr als 120'000 m3
-Ortsfeste Funkanlagen (nur Sendeeinrichtungen) mit 500 kW oder
-mehr Sendeleistung
-
-analog Nr. 80.1a
-
-…
-
-…
-
-Anlagen zur Grundwasserfassung
-oder Grundwasseranreicherung mit
-einem jährlichen Entnahme- oder
-Anreicherungsvolumen von
-mindestens 10 Millionen m3
-
-Konzessionsverfahren
+Güterumschlagsplätze und Verteilzen- analog Nr. 80.1a
+tren mit einer Lagerfläche von mehr
+als 20'000 m² Lagerfläche oder einem
+Lagervolumen von mehr als
+120'000 m³
 
 80.7
 
-80.814
-14
+Ortsfeste Funkanlagen (nur Sendeein- analog Nr. 80.1a
+richtungen) mit 500 kW oder mehr
+Sendeleistung
 
-80.9
+80.8 * …
 
-analog Nr. 80.1a
+Massgebliches Verfahren
 
-(Art. 106 ff. GewG15)
+…
 
-____________________
-1
+80.9 * Anlagen zur Grundwasserfassung
+Konzessionsverfahren
+oder Grundwasseranreicherung mit ei- (Art. 106 ff. GewG53))
+nem jährlichen Entnahme- oder Anreicherungsvolumen von mindestens 10
+Millionen m³
 
-NG 622.1
-NG 611.1
+53)
+
 NG 631.1
-4
-SR 822.11
-5
-NG 852.1
-6
-SR 814.20
-7
-SR 814.600
-8
-NG 721.1
-9
-SR 910.91
-10
-NG 721.11
-11
-SR 814.912
-12
-Fassung gemäss Regierungsratsbeschluss vom 5. Juli 2011, A 2011, 982; in Kraft seit
-1. August 2011; vom Bund genehmigt am 9. September 2011
-13
-Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in
-Kraft seit 1. Januar 2015
-14
-Fassung gemäss Regierungsratsbeschluss vom 13. Oktober 2020; A 2020, 2031; in
-Kraft seit 1. November 2020
-15
-NG 631.1
-16
-SR 814.600
-2
-3
 
-Stand: 1. November 2020
+20
 
-19
+721.11
+Änderungstabelle - Nach Beschluss
+Beschluss Inkrafttreten Element
+
+Änderung
+
+12.07.2005 01.09.2005
+
+Erlass
+
+Erstfassung A 2005, 1142
+
+Fundstelle
+
+16.12.2008 01.01.2009
+
+§ 16
+
+totalrevidiert A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 20 Abs. 1, 1.
+
+geändert
+
+16.12.2008 01.01.2009
+
+§ 21
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 22
+
+totalrevidiert A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 24 Abs. 1, 5.
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 25
+
+totalrevidiert A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 28 Abs. 2, 2.
+
+geändert
+
+16.12.2008 01.01.2009
+
+§ 35
+
+totalrevidiert A 2008, 2633
+
+16.12.2008 01.01.2009
+
+Titel 11
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 37
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 38
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 39
+
+aufgehoben A 2008, 2633
+
+16.12.2008 01.01.2009
+
+§ 41
+
+totalrevidiert A 2008, 2633
+
+05.07.2011 01.08.2011
+
+Erlasstitel
+
+geändert
+
+05.07.2011 01.08.2011
+
+§ 36
+
+totalrevidiert A 2011, 980
+
+05.07.2011 01.08.2011
+
+§ 36a
+
+eingefügt
+
+A 2011, 980
+
+05.07.2011 01.08.2011
+
+Titel A1
+
+geändert
+
+A 2011, 982
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebli- geändert
+ches Verfahren"
+
+A 2014, 2144
+
+25.11.2014 01.01.2015
+
+§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebliches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+27.03.2018 01.07.2018
+
+§ 28 Abs. 2, 4.
+
+geändert
+
+A 2018, 640
+
+A 2008, 2633
+
+A 2008, 2633
+
+A 2011, 980
+
+21
+
+721.11
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Titel / Anlagetyp"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Titel / Anlagetyp"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Titel / Anlagetyp"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebliches Verfahren"
+
+geändert
+
+A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "40.6"
+
+aufgehoben A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "80.8"
+
+aufgehoben A 2020, 2031
+
+13.10.2020 01.11.2020
+
+§ A1-1 Abs. 1, Tabelle, "80.9"
+
+eingefügt
+
+22
+
+A 2020, 2031
+
+721.11
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Erlass
+
+12.07.2005 01.09.2005
+
+Erstfassung A 2005, 1142
+
+Fundstelle
+
+Erlasstitel
+
+05.07.2011 01.08.2011
+
+geändert
+
+§ 16
+
+16.12.2008 01.01.2009
+
+totalrevidiert A 2008, 2633
+
+§ 20 Abs. 1, 1.
+
+16.12.2008 01.01.2009
+
+geändert
+
+§ 21
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 22
+
+16.12.2008 01.01.2009
+
+totalrevidiert A 2008, 2633
+
+§ 24 Abs. 1, 5.
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 25
+
+16.12.2008 01.01.2009
+
+totalrevidiert A 2008, 2633
+
+§ 28 Abs. 2, 2.
+
+16.12.2008 01.01.2009
+
+geändert
+
+A 2008, 2633
+
+§ 28 Abs. 2, 4.
+
+27.03.2018 01.07.2018
+
+geändert
+
+A 2018, 640
+
+§ 35
+
+16.12.2008 01.01.2009
+
+totalrevidiert A 2008, 2633
+
+§ 36
+
+05.07.2011 01.08.2011
+
+totalrevidiert A 2011, 980
+
+§ 36a
+
+05.07.2011 01.08.2011
+
+eingefügt
+
+Titel 11
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 37
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 38
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 39
+
+16.12.2008 01.01.2009
+
+aufgehoben A 2008, 2633
+
+§ 41
+
+16.12.2008 01.01.2009
+
+totalrevidiert A 2008, 2633
+
+Titel A1
+
+05.07.2011 01.08.2011
+
+geändert
+
+A 2011, 982
+
+§ A1-1 Abs. 1, Tabelle, "11.4" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "13.2" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "21.2" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "21.3" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Titel / Anlagetyp"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "21.4" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "22.3" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "30.1" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+A 2011, 980
+A 2008, 2633
+
+A 2011, 980
+
+23
+
+721.11
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
+§ A1-1 Abs. 1, Tabelle, "30.4" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Titel / Anlagetyp"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.4" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Titel / Anlagetyp"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.5" / "Massgebliches Verfahren"
+
+13.10.2020 01.11.2020
+
+geändert
+
+A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.6"
+
+13.10.2020 01.11.2020
+
+aufgehoben A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "40.9" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "60.2" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "70.1" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "80.1a" / "Massgebli- 25.11.2014 01.01.2015
+ches Verfahren"
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "80.5" / "Massgebliches Verfahren"
+
+25.11.2014 01.01.2015
+
+geändert
+
+A 2014, 2144
+
+§ A1-1 Abs. 1, Tabelle, "80.8"
+
+13.10.2020 01.11.2020
+
+aufgehoben A 2020, 2031
+
+§ A1-1 Abs. 1, Tabelle, "80.9"
+
+13.10.2020 01.11.2020
+
+eingefügt
+
+24
+
+A 2020, 2031
