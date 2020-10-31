@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.11"
 title: "Dekret über die Besetzung von Richter- und Staatsanwaltsstellen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/124106/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253386/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22302"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 über die Besetzung von Richter- und Staatsanwaltsstellen (BRSD)
-vom 08.09.2009 (Stand 01.01.2016)
+vom 08.09.2009 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf Artikel 21 Absatz 4 und Artikel 22 Absatz 3 des Gesetzes vom 11.
@@ -36,8 +36,7 @@ Fachrichterinnen und Fachrichter und die Voraussetzungen für deren Wahl.
 
 2 Oberste Gerichte
 2.1 Obergericht
-Art. 2
-Oberrichterinnen und Oberrichter
+Art. 2 Oberrichterinnen und Oberrichter
 1
 Das Obergericht verfügt über höchstens 21 Vollzeitstellen für Oberrichterinnen und Oberrichter sowie über höchstens 15 Stellen für Ersatzrichterinnen
 und Ersatzrichter.
@@ -58,8 +57,7 @@ BSG 161.1
 
 2
 
-Art. 3
-Fachrichterinnen und Fachrichter in den Spezialgebieten
+Art. 3 Fachrichterinnen und Fachrichter in den Spezialgebieten
 1
 Das Handelsgericht verfügt über höchstens 50 deutschsprachige kaufmännische Fachrichterinnen und Fachrichter sowie über 20 französischsprachige
 kaufmännische Fachrichterinnen und Fachrichter.
@@ -70,32 +68,27 @@ Amtssprachen angemessen vertreten sind. Die Fachrichterinnen und Fachrichter sin
 Psychologie oder der Medizin. *
 
 2.2 Verwaltungsgericht
-Art. 4
-Verwaltungsrichterinnen und Verwaltungsrichter
+Art. 4 Verwaltungsrichterinnen und Verwaltungsrichter
 1
 Das Verwaltungsgericht verfügt über höchstens 23 Vollzeitstellen für Verwaltungsrichterinnen und Verwaltungsrichter.
 2
 
 Bei der Besetzung der Stellen ist dafür zu sorgen, dass beide Amtssprachen
 angemessen vertreten sind.
-Art. 5
-Ersatzrichterinnen und Ersatzrichter
+Art. 5 Ersatzrichterinnen und Ersatzrichter
 1
 Das Verwaltungsgericht verfügt über höchstens drei französischsprachige
 Ersatzrichterinnen und Ersatzrichter.
 
 3. Kantonal zuständige Gerichtsbehörden
-Art. 6
-Kantonales Zwangsmassnahmengericht
+Art. 6 Kantonales Zwangsmassnahmengericht
 1
 Das kantonale Zwangsmassnahmengericht verfügt über höchstens fünf Vollzeitstellen für Richterinnen und Richter.
-Art. 7
-Wirtschaftsstrafgericht
+Art. 7 Wirtschaftsstrafgericht
 1
 Das Wirtschaftsstrafgericht verfügt über höchstens drei Vollzeitstellen für
 Richterinnen und Richter.
-Art. 8
-Jugendgericht
+Art. 8 Jugendgericht
 1
 Das Jugendgericht verfügt über höchstens zwei Vollzeitstellen für Richterinnen und Richter, wovon eine halbe Stelle durch eine französischsprachige Person zu besetzen ist.
 
@@ -106,28 +99,26 @@ Das Jugendgericht verfügt über höchstens zwei Vollzeitstellen für Richterinn
 2
 
 Es verfügt weiter über höchstens 16 Fachrichterinnen und Fachrichter. Bei
-deren Wahl ist auf eine angemessene Vertretung der französischen Sprache zu
-achten. *
+deren Wahl ist auf eine angemessene Vertretung der französischen Sprache
+zu achten. *
 3
 
 Die Fachrichterinnen und Fachrichter verfügen über eine hinreichende Ausbildung oder Berufserfahrung in der Jugendrechtspflege oder Jugendhilfe, insbesondere in der Erziehung, in Sozialdiensten oder Beratungsstellen.
-Art. 9
-Steuerrekurskommission
+Art. 9 Steuerrekurskommission
 1
 Die Steuerrekurskommission verfügt über höchstens zwei Vollzeitstellen für
 hauptamtliche Richterinnen und Richter.
 2
 
 Sie verfügt weiter über höchstens zwölf Fachrichterinnen und Fachrichter. Bei
-deren Wahl ist auf eine angemessene Vertretung der französischen Sprache zu
-achten.
+deren Wahl ist auf eine angemessene Vertretung der französischen Sprache
+zu achten.
 3
 
 Die Fachrichterinnen und Fachrichter sind Sachverständige im Bereich des
 Steuerrechts, der Landwirtschaft oder des Bau- und Schätzerwesens.
-Art. 10
-
-Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern
+Art. 10 Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen
+und Fahrzeugführern
 1
 Die Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und
 Fahrzeugführern verfügt über je eine Stelle für eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten, die ihr Amt
@@ -135,14 +126,13 @@ nebenamtlich ausüben.
 2
 
 Sie verfügt über höchstens acht weitere Fachrichterinnen und Fachrichter. Bei
-deren Wahl ist auf eine angemessene Vertretung der französischen Sprache zu
-achten.
+deren Wahl ist auf eine angemessene Vertretung der französischen Sprache
+zu achten.
 3
 
 Die Fachrichterinnen und Fachrichter sind Sachverständige im Bereich des
 Rechts, der Medizin oder der Psychologie.
-Art. 11
-Enteignungsschätzungskommission
+Art. 11 Enteignungsschätzungskommission
 1
 Die Enteignungsschätzungskommission verfügt über je eine Stelle für eine
 Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten, die ihr Amt nebenamtlich ausüben.
@@ -159,8 +149,7 @@ Wahl ist auf eine angemessene Vertretung der französischen Sprache zu achten.
 
 Die Fachrichterinnen und Fachrichter sind Sachverständige im Bereich des
 Baus, der Forstwirtschaft, der Landwirtschaft oder in einem verwandten Bereich.
-Art. 12
-Bodenverbesserungskommission
+Art. 12 Bodenverbesserungskommission
 1
 Die Bodenverbesserungskommission verfügt über je eine Stelle für eine Präsidentin oder einen Präsidenten und eine Vizepräsidentin oder einen Vizepräsidenten, die ihr Amt nebenamtlich ausüben.
 2
@@ -202,25 +191,23 @@ Sie verfügen über insgesamt höchstens 150 Fachrichterinnen und Fachrichter. *
 
 Bei der Wahl der Fachrichterinnen und Fachrichter ist auf eine angemessene
 Vertretung der französischen Sprache zu achten. Die weiteren Voraussetzungen für die Wahl der Fachrichterinnen und Fachrichter richten sich nach der
-Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1).
+Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)3).
 4
 
 Die Zuteilung der Fachrichterinnen und Fachrichter auf die einzelnen Schlichtungsbehörden erfolgt durch Reglement des Obergerichts.
 
 5 Staatsanwaltschaft
-Art. 15
-Anzahl der Staatsanwältinnen und Staatsanwälte
+Art. 15 Anzahl der Staatsanwältinnen und Staatsanwälte
 1
 Die Staatsanwaltschaften verfügen über höchstens sechs Vollzeitstellen für
-leitende Staatsanwältinnen und Staatsanwälte sowie höchstens 74 Vollzeitstellen für Staatsanwältinnen und Staatsanwälte. *
+leitende Staatsanwältinnen und Staatsanwälte sowie höchstens 78 Vollzeitstellen für Staatsanwältinnen und Staatsanwälte. *
 2
 
 Mindestens fünf Vollzeitstellen für Staatsanwältinnen und Staatsanwälte müssen mit französischsprachigen Personen besetzt sein.
 3
 
 Die Generalstaatsanwaltschaft teilt die Stellen den einzelnen Staatsanwaltschaften zu.
-Art. 16
-Jugendanwaltschaft
+Art. 16 Jugendanwaltschaft
 1
 Die Jugendanwaltschaft verfügt über eine Stelle einer leitenden Jugendanwältin oder eines leitenden Jugendanwalts sowie über höchstens zwölf Vollzeitstellen für Jugendanwältinnen und Jugendanwälte.
 2
@@ -229,17 +216,15 @@ Mindestens eineinhalb Stellen müssen durch französischsprachige Personen
 besetzt sein.
 
 6 Schlussbestimmungen
-Art. 17
-Änderung eines Erlasses
+Art. 17 Änderung eines Erlasses
 1
-Das Dekret vom 5. Mai 1980 über die politischen Rechte 2) wird wie folgt geändert:
-Art. 18
-Aufhebung von Erlassen
+Das Dekret vom 5. Mai 1980 über die politischen Rechte4) wird wie folgt geändert:
+Art. 18 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-1)
-2)
+3)
+4)
 
 Dekret vom 16. März 1995 über die Organisation der Gerichtsbehörden
 und der Staatsanwaltschaft (BSG 161.11),
@@ -256,8 +241,7 @@ Dekret vom 9. November 1992 über die Zahl der Kammerschreiberinnen
 und Kammerschreiber am Obergericht (BSG 162.21),
 Dekret vom 20. November 2002 über die Anzahl der Kammerschreiberinnen- und Kammerschreiberstellen am Verwaltungsgericht (BSG 162.612).
 
-Art. 19
-Inkrafttreten
+Art. 19 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -282,6 +266,7 @@ Beschluss
 01.12.2011
 04.09.2012
 06.06.2017
+09.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -290,6 +275,7 @@ Inkrafttreten
 01.07.2012
 01.09.2012
 01.01.2016
+01.11.2020
 
 Element
 Erlass
@@ -298,9 +284,11 @@ Art. 13 Abs. 2
 Art. 14 Abs. 2
 Art. 8 Abs. 2
 Art. 15 Abs. 1
+Art. 15 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -314,6 +302,7 @@ BAG-Fundstelle
 12-46
 12-68
 17-029
+20-092
 
 161.11
 
@@ -327,6 +316,7 @@ Art. 8 Abs. 2
 Art. 13 Abs. 2
 Art. 14 Abs. 2
 Art. 15 Abs. 1
+Art. 15 Abs. 1
 
 Beschluss
 08.09.2009
@@ -335,6 +325,7 @@ Beschluss
 01.12.2011
 01.12.2011
 06.06.2017
+09.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -343,9 +334,11 @@ Inkrafttreten
 01.07.2012
 01.07.2012
 01.01.2016
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -359,3 +352,4 @@ BAG-Fundstelle
 12-46
 12-46
 17-029
+20-092
