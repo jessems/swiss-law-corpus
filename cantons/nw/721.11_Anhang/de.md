@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "721.11_Anhang"
 title: "Vollzugsverordnung zum kantonalen Umweltschutzgesetz (Anhang: Zur Prüfung der Umweltverträglichkeit massgebliches Verfahren)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/64438/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191833/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12347"
 format: "pdf"
 ---
@@ -42,27 +42,33 @@ analog Nr. 11.2
 11.3
 11.4
 
+13
+
 (Art. 33 Strassengesetz; StrG)1
 
 Baubewilligungsverfahren
 (Art. 141 ff. Planungs- und Baugesetz,
 PBG)13
 
-13
-
 Schifffahrt
 
 Nr.
+14
+
+13.2
+13.3
+
+2
+21
 
 Anlagetyp
 
 Massgebliches Verfahren
 
-13.2
+Industriehafen mit ortsfesten
+Lade- und Entlade-Einrichtungen
 
-Industriehafen mit ortsfesten Ladeund Entlade-Einrichtungen
-
-wasserrechtliches Verleihungsverfahren
+Konzessionsverfahren
 
 Bootshafen mit mehr als
 100 Bootsplätzen in See oder mehr
@@ -70,12 +76,7 @@ als 50 Bootsplätzen in Fliessgewässern
 
 analog Nr. 13.2
 
-13.3
-
-2
-21
-
-(Art. 31 ff. Wasserrechtsgesetz; WRG)3
+(Art. 106 ff. GewG)15
 
 Energie
 Erzeugung von Energie
@@ -105,7 +106,7 @@ Planungs- und Baugesetz, PBG)13
 
 21.2a
 
-Stand: 1. März 2019
+Stand: 1. November 2020
 
 analog Nr. 21.2
 
@@ -115,28 +116,27 @@ analog Nr. 21.2
 
 Kantonale Umweltschutzverordnung, kUSV
 
-21.3
+21.314
 
 Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer
 installierten Leistung von mehr als
 3 MW
 
-2. Stufe
-wasserrechtliches Verleihungsverfahren
-(Art. 31 ff. WRG)3
+2. Stufe (nur erforderlich, wenn
+Konzessions- und Baugesuch nicht
+gleichzeitig eingereicht werden und
+Umweltverträglichkeitsprüfung nicht auf
+1. Stufe abgeschlossen werden konnte)
+Baubewilligungsverfahren
+(Art. 141 ff. PBG)13
 
-21.4
+21.414
 
 Anlagen zur Nutzung der Erdwärme (einschliesslich der Wärme von
 Grundwasser) mit mehr als 5 MWth
 
 Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz;
-PBG)13
-Bei der Nutzung der Wärme von
-Grundwasser das wasserrechtliche
-Verleihungsverfahren
-(Art. 31 ff. WRG)3
+(Art. 141 ff. PBG)13
 
 21.6
 
@@ -167,6 +167,9 @@ analog Nr. 21.2
 
 22
 
+Bei der Nutzung der Wärme von Grundwasser das Konzessionsverfahren
+(Art. 106 ff. GewG15)
+
 Übertragung und Lagerung von Energie
 
 Nr.
@@ -185,6 +188,12 @@ Baubewilligungsverfahren
 (Art. 141 ff. Planungs- und Baugesetz,
 PBG)13
 
+14
+
+Anhang 721.11
+
+Kantonale Umweltschutzverordnung, kUSV
+
 3
 
 Wasserbau
@@ -195,20 +204,13 @@ Anlagetyp
 
 Massgebliches Verfahren
 
-30.1
+30.114
 
 Werke zur Regulierung des Wasserstandes oder des Abflusses von
 natürlichen Seen von mehr als
 3 km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
 
-Verfahren betreffend Wasserbauprojekt
-(Art. 13 ff. WRG)3
-
-14
-
-Anhang 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
+Wasserbauverfahren
 
 30.2
 
@@ -231,7 +233,7 @@ Bewilligungsverfahren
 (Art. 39 des Bundesgesetzes über den
 Gewässerschutz; GSchG)6
 
-30.4
+30.414
 
 Ausbeutung von Kies, Sand und
 anderem Material aus Gewässern
@@ -239,10 +241,13 @@ von mehr als 50'000 m3 pro Jahr
 (ohne einmalige Entnahme aus
 Gründen der Hochwassersicherheit)
 
-wasserrechtliches Verleihungsverfahren
-(Art. 31 ff. WRG)3
+Konzessionsverfahren
 
 4
+
+(Art. 45 ff. GewG15)
+
+(Art. 106 ff. GewG15)
 
 Entsorgung
 
@@ -254,24 +259,54 @@ Massgebliches Verfahren
 
 40.4
 
-Inertstoffdeponien mit einem Deponievolumen von mehr als 500'000
-m3
+Deponien der Typen A und B
+mit einem Deponievolumen
+von mehr als 500'000 m3
 
-umweltschutzrechtliches Errichtungsbewilligungsverfahren (Art. 21 Abs. 1
-der Technischen Verordnung über
-Abfälle; TVA)7
+Verfahren zur Errichtungsbewilligung
+gemäss Art. 38 Abs. 1 der Verordnung
+über die Vermeidung und die Entsorgung
+von Abfällen; Abfallverordnung, VVEA16
 
-40.5
-40.6
+40.514
+
+Reaktordeponien Deponien
+der Typen C, D und E
+
+analog Nr. 40.4
+
+40.614
+
+…
+
+…
+
 40.7
 
-Reaktordeponien
-Reststoffdeponien
 Abfallanlagen:
 a. Anlagen für die Trennung oder
 mechanische Behandlung von
 mehr als 10’000 t Abfällen pro
 Jahr
+
+umweltschutzrechtliches Errichtungsbewilligungsverfahren (Art. 19 Abs. 1 des
+kantonalen Umweltschutzgesetzes)8
+
+14
+
+Stand: 1. November 2020
+
+15
+
+721.11 Anhang
+
+40.8
+40.9
+
+6
+
+Kantonale Umweltschutzverordnung, kUSV
+
 b. Anlagen für die biologische Behandlung von mehr als 5‘000 t
 Abfällen pro Jahr
 c. Anlagen für die thermische oder chemische Behandlung von
@@ -283,27 +318,10 @@ Abwasserreinigungsanlagen für
 eine Kapazität von mehr als
 20'000 Einwohnergleichwerten
 
-analog Nr. 40.4
-analog Nr. 40.4
-umweltschutzrechtliches Errichtungsbewilligungsverfahren (Art. 19 Abs. 1 des
-kantonalen Umweltschutzgesetzes)8
-
-40.8
-40.9
-
-Stand: 1. März 2019
-
 analog Nr. 40.7
 Baubewilligungsverfahren
 (Art. 141 ff. Planungs- und Baugesetz,
 PBG)13
-
-15
-
-721.11 Anhang
-6
-
-Kantonale Umweltschutzverordnung, kUSV
 
 Sport, Tourismus und Freizeit
 
@@ -347,18 +365,24 @@ PBG)13
 60.7
 60.8
 
+16
+
+analog Nr. 60.2
+
+analog Nr. 60.2
+
+analog Nr. 60.2
+
+analog Nr. 60.2
+
+analog Nr. 60.2
+analog Nr. 60.2
+
+Anhang 721.11
+
+Kantonale Umweltschutzverordnung, kUSV
+
 7
-
-analog Nr. 60.2
-
-analog Nr. 60.2
-
-analog Nr. 60.2
-
-analog Nr. 60.2
-
-analog Nr. 60.2
-analog Nr. 60.2
 
 Industrielle Bauten
 
@@ -391,16 +415,6 @@ pro Jahr zur Synthese von chemischen Produkten
 analog Nr. 70.1
 analog Nr. 70.1
 analog Nr. 70.1
-
-70.5
-
-16
-
-analog Nr. 70.1
-
-Anhang 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
 
 70.5a
 
@@ -449,6 +463,18 @@ pro Jahr
 
 analog Nr. 70.1
 
+70.5
+
+Stand: 1. November 2020
+
+analog Nr. 70.1
+
+17
+
+721.11 Anhang
+
+Kantonale Umweltschutzverordnung, kUSV
+
 70.11
 
 Glashütten mit einer Produktionskapazität von mehr als 30'000 t im
@@ -470,14 +496,7 @@ Spanplattenwerke
 
 analog Nr. 70.1
 
-Stand: 1. März 2019
-
-17
-
-721.11 Anhang
 8
-
-Kantonale Umweltschutzverordnung, kUSV
 
 Andere Anlagen
 
@@ -530,7 +549,15 @@ Tiere zählen nur mit dem halben
 GVE-Faktor gemäss der landwirtschaftlichen Begriffsverordnung,
 LBV vom 7. Dezember 19989
 
+18
+
+analog Nr. 80.1c
+
 analog Nr. 80.1a
+
+Anhang 721.11
+
+Kantonale Umweltschutzverordnung, kUSV
 
 80.5
 
@@ -550,19 +577,7 @@ Baubewilligungsverfahren
 (Art. 141 ff. Planungs- und Baugesetz,
 PBG)13
 
-18
-
-analog Nr. 80.1c
-
-Anhang 721.11
-
-Kantonale Umweltschutzverordnung, kUSV
-
 80.6
-
-80.7
-
-80.8
 
 Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche von
 mehr als 20'000 m2 Lagerfläche
@@ -573,20 +588,28 @@ mehr Sendeleistung
 
 analog Nr. 80.1a
 
-Betriebe, in denen mit gentechnisch veränderten oder pathogenen
-Organismen eine Tätigkeit der
-Klasse 3 oder 4 nach der Einschliessungsverordnung vom
-25. August 199911 durchgeführt
-werden soll
+…
 
-Plangenehmigungsverfahren
-(Art. 7 ArG)4
-wenn kein Plangenehmigungsverfahren:
-Baubewilligungsverfahren
-(Art. 141 ff. Planungs- und Baugesetz,
-PBG)13
+…
+
+Anlagen zur Grundwasserfassung
+oder Grundwasseranreicherung mit
+einem jährlichen Entnahme- oder
+Anreicherungsvolumen von
+mindestens 10 Millionen m3
+
+Konzessionsverfahren
+
+80.7
+
+80.814
+14
+
+80.9
 
 analog Nr. 80.1a
+
+(Art. 106 ff. GewG15)
 
 ____________________
 1
@@ -616,9 +639,16 @@ Fassung gemäss Regierungsratsbeschluss vom 5. Juli 2011, A 2011, 982; in Kraft 
 13
 Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in
 Kraft seit 1. Januar 2015
+14
+Fassung gemäss Regierungsratsbeschluss vom 13. Oktober 2020; A 2020, 2031; in
+Kraft seit 1. November 2020
+15
+NG 631.1
+16
+SR 814.600
 2
 3
 
-Stand: 1. März 2019
+Stand: 1. November 2020
 
 19
