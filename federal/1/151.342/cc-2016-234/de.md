@@ -5,557 +5,271 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/234"
 title: "Verordnung des UVEK vom 23. März 2016 über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs (VAböV)"
 short: "VAböV"
 lang: "de"
-version: "2016-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20160701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2016-234-20160701-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/234/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2016-234-20201101-de-xml-2.xml"
+format: "akn"
 ---
 
 151.342
-Verordnung des UVEK
-über die technischen Anforderungen an die
-behindertengerechte Gestaltung des öffentlichen Verkehrs
-(VAböV)
-vom 23. März 2016 (Stand am 1. Juli 2016)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation (UVEK),
-gestützt auf Artikel 8 der Verordnung vom 12. November 20031
-über die behindertengerechte Gestaltung des öffentlichen Verkehrs,
+Verordnung des UVEK <br>über die technischen Anforderungen an die <br>behindertengerechte Gestaltung des öffentlichen Verkehrs
+
+(VAböV)
+
+vom 23. März 2016 (Stand am 1. November 2020)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und <br>Kommunikation (UVEK),
+
+gestützt auf Artikel 8 der Verordnung vom 12. November 2003[^1] <br>über die behindertengerechte Gestaltung des öffentlichen Verkehrs,
+
 verordnet:
 
-1. Abschnitt: Gegenstand
-Art. 1
-1 Diese Verordnung regelt die technischen Anforderungen an die behindertenge-
+# 1. Abschnitt: Gegenstand
 
-rechte Gestaltung der Einrichtungen und Fahrzeuge:
-a.
+###### Art. 1
 
-des öffentlichen Verkehrs im Allgemeinen;
+<sup>1</sup>
 
-b.
+Diese Verordnung regelt die technischen Anforderungen an die behindertengerechte Gestaltung der Einrichtungen und Fahrzeuge:
 
-des öffentlichen Bus- und Trolleybusverkehrs;
+- a. des öffentlichen Verkehrs im Allgemeinen;
+- b. des öffentlichen Bus- und Trolleybusverkehrs;
+- c. des öffentlichen Seilbahnverkehrs mit mehr als acht Plätzen pro Fahrzeug.
 
-c.
+<sup>2</sup> Die technischen Anforderungen an die behindertengerechte Gestaltung interoperabler Fahrzeuge richten sich nach den Bestimmungen des 7*a*. Abschnitts des Eisenbahngesetzes vom 20. Dezember 1957[^2] (EBG), des 1*a*. Kapitels und des Anhangs 7 der Eisenbahnverordnung vom 23. November 1983[^3] (EBV) und ergänzend nach den Bestimmungen dieser Verordnung.
 
-des öffentlichen Seilbahnverkehrs mit mehr als acht Plätzen pro Fahrzeug.
+<sup>3</sup> Die Bestimmungen dieser Verordnung sind anwendbar, soweit die Anwendung nicht den Bestimmungen des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^4] über die Verhältnismässigkeit widerspricht.
 
-2 Die technischen Anforderungen an die behindertengerechte Gestaltung interope-
+# 2. Abschnitt: Allgemeine Anforderungen
 
-rabler Fahrzeuge richten sich nach den Bestimmungen des 7a. Abschnitts des Eisenbahngesetzes vom 20. Dezember 19572 (EBG), des 1a. Kapitels und des Anhangs 7
-der Eisenbahnverordnung vom 23. November 19833 (EBV) und ergänzend nach den
-Bestimmungen dieser Verordnung.
-3 Die Bestimmungen dieser Verordnung sind anwendbar, soweit die Anwendung
+###### Art. 2 Bauten, Anlagen und Fahrzeuge
 
-nicht den Bestimmungen des Behindertengleichstellungsgesetzes vom 13. Dezember
-20024 über die Verhältnismässigkeit widerspricht.
+<sup>1</sup> Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von Bauten und Anlagen ist die Norm SN 521 500/SIA 500 «Hindernisfreie Bauten», Ausgabe 2009[^5], massgebend.
 
-AS 2016 1207
-1
-SR 151.34
-2
-SR 742.101
-3
-SR 742.141.1
-4
-SR 151.3
+<sup>2</sup> Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von Fahrzeugen ist die Verordnung (EU) Nr. 1300/2014[^6] massgebend. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken nach Artikel 15*a* Absatz 1 Buchstabe a EBV[^7] verkehren. Für die übrigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^8]
 
-1
+<sup>3</sup>
 
-151.342
+Abweichende und weiterführende Anforderungen an den Eisenbahn-, Strassenbahn- und Schiffverkehr sind in den folgenden Erlassen festgehalten:
 
-Rechtsgleichheit
+- a. Ausführungsbestimmungen vom 15. Dezember 1983[^9] zur Eisenbahnverordnung;
+- b. Artikel 6 Absatz 2 der Schiffbauverordnung vom 14. März 1994[^10].
 
-2. Abschnitt: Allgemeine Anforderungen
-Art. 2
+###### Art. 3 Parkfelder für Gehbehinderte
 
-Bauten, Anlagen und Fahrzeuge
+<sup>1</sup>
 
-1 Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von
+Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müssen für Gehbehinderte Parkfelder nach Artikel 65 Absatz 5 der Signalisationsverordnung vom 5. September 1979[^11] eingerichtet werden. Die Zahl der Parkfelder für Gehbehinderte beträgt bei:
 
-Bauten und Anlagen ist die Norm SN 521 500/SIA 500 «Hindernisfreie Bauten»,
-Ausgabe 20095, massgebend.
-2 Für die allgemeinen Anforderungen an die behindertengerechte Gestaltung von
+- a. bis zu 50 Parkfeldern für Personenwagen: 1 Parkfeld;
+- b. 51–150 Parkfeldern für Personenwagen: 2 Parkfelder;
+- c. 151–350 Parkfeldern für Personenwagen: 3 Parkfelder;
+- d. 351–750 Parkfeldern für Personenwagen: 4 Parkfelder;
+- e. 751 und mehr Parkfeldern für Personenwagen: 5 Parkfelder.
 
-Fahrzeugen ist die Verordnung (EU) Nr. 1300/20146 massgebend. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig,
-die auf interoperablen Strecken (Art. 15a Abs. 1 Bst. a EBV7) verkehren.
-3 Abweichende und weiterführende Anforderungen an den Eisenbahn-, Strassen-
+<sup>2</sup> Die Parkfelder für Gehbehinderte sind nahe beim Hauptzugang des Haltepunktes einzurichten.
 
-bahn- und Schiffverkehr sind in den folgenden Erlassen festgehalten:
-a.
+###### Art. 4[^12] Kontrast, Rutschfestigkeit und optische Eigenschaften
 
-Ausführungsbestimmungen vom 15. Dezember 19838 zur Eisenbahnverordnung;
+<sup>1</sup> Die materiellen Anforderungen an den Kontrast richten sich nach der SN EN 16584‑1:2017[^13].
 
-b.
+<sup>2</sup> Die Anforderungen an die Rutschfestigkeit und die optischen Eigenschaften richten sich nach der SN EN 16584-3:2017.
 
-Artikel 6 Absatz 2 der Schiffbauverordnung vom 14. März 19949.
+###### Art. 5 Kundeninformation und -kommunikation sowie Notrufsysteme
 
-Art. 3
+<sup>1</sup> Akustische Kundeninformationen müssen für Hörbehinderte gut verständlich sein, insbesondere ist auf eine geeignete Beschallung der Fahrgasträume zu achten. Nötigenfalls müssen sie wiederholt werden oder auf Abruf wiederholbar sein.
 
-Parkfelder für Gehbehinderte
+<sup>2</sup> Systeme für die Kundeninformation und -kommunikation und Notrufsysteme müssen für Hör- oder Sehbehinderte auffindbar, erkennbar und benutzbar sein. Die materiellen Anforderungen an die Kundeninformation und ‑kommunikation und die Notrufsysteme richten sich nach der SN EN 16584-2:2017[^14].[^15]
 
-1 Stehen bei Haltepunkten Parkplätze für Personenwagen zur Verfügung, so müssen
+<sup>3</sup> Ersatzlösungen für die Kundeninformation und -kommunikation und für Notrufsysteme müssen insbesondere durch den Einsatz von handelsüblichen Kleingeräten wie Mobiltelefone benutzbar sein.
 
-für Gehbehinderte Parkfelder nach Artikel 65 Absatz 5 der Signalisationsverordnung
-vom 5. September 197910 eingerichtet werden. Die Zahl der Parkfelder für Gehbehinderte beträgt bei:
-a.
+<sup>4</sup> Bei den übrigen statischen Informationen, ausser bei der Anschrift von Bahnhofsnamen, muss pro Meter Lesedistanz die Grösse der Grossbuchstaben mindestens 25 mm, die Grösse von Piktogrammen sowie von Gleis- und Sektorangaben mindestens 60 mm bei senkrechter Projektion zur Sehachse betragen; bei nicht senkrechter Projektion vergrössert sich diese Grösse entsprechend. Als Lesedistanz, gemessen auf dem Sehstrahl, gilt die grösstmögliche Annäherung bei einem Lesewinkel von maximal 45 Grad aus der Horizontalen bei einer Augenhöhe von 160 cm.
 
-bis zu 50 Parkfeldern für Personenwagen: 1 Parkfeld;
+<sup>5</sup> Aushangfahrpläne und vergleichbare statische Informationen sind so anzubringen, dass sich die oberste Inhaltszeile höchstens auf 160 cm befindet. Die Grösse der Grossbuchstaben muss mindestens 4 mm (16 Punkt) betragen. Falls Monitore in zumutbarer Entfernung vorhanden sind, kann von den vorgenannten Bestimmungen abgewichen werden.
 
-b.
+<sup>6</sup> Monitore an den für die Orientierung wichtigen Standorten von Haltepunkten sind in der Regel so anzubringen, dass sich die oberste Inhaltszeile höchstens auf 160 cm befindet. Befinden sich an einem solchen Standort mehrere Monitore mit derselben Information, so muss mindestens einer davon diese Bedingung erfüllen.
 
-51–150 Parkfeldern für Personenwagen: 2 Parkfelder;
+<sup>7</sup> In Schalteranlagen mit Gegensprecheinrichtungen ist mindestens ein Schalter mit einem Induktionsverstärker für Hörbehinderte zu versehen und entsprechend zu kennzeichnen.
 
-c.
+<sup>8</sup> Generalanzeiger müssen eine akustische Abrufbarkeit der Informationen ermöglichen.
 
-151–350 Parkfeldern für Personenwagen: 3 Parkfelder;
+###### Art. 6 Besondere Informationen an Haltepunkten für Sehbehinderte
 
-d.
+<sup>1</sup> An grösseren Haltepunkten und solchen mit bedeutenden Umsteigebeziehungen sind an für die Orientierung wichtigen Standorten an den Handläufen Informationen in Reliefschrift und, soweit möglich auch in Braille, über Gleisnummern, Perronsektoren sowie bedarfsweise weitere wichtige Ziele wie Bahnhofausgänge anzubringen.
 
-351–750 Parkfeldern für Personenwagen: 4 Parkfelder;
+<sup>2</sup> An grösseren Haltepunkten und solchen mit komplexen Verbindungswegen sind ein taktiles Leitsystem gemäss SN 640 852 «Taktil-visuelle Markierungen für blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassen- und Verkehrsfachleute VSS, Ausgabe Mai 2005[^16] und ein Treffpunkt einzurichten.
 
-e.
+<sup>3</sup> Informationsständer und andere auskragende Elemente in den Kundenbereichen sind mit blindengerechten Elementen wie einem Sockel oder einem Fusssteg zu versehen. Grosse Glasflächen sind nötigenfalls mit sehbehindertengerechten Markierungen zu versehen.
 
-751 und mehr Parkfeldern für Personenwagen: 5 Parkfelder.
+<sup>4</sup> Perronkanten müssen ausreichend beleuchtet sein.
 
-2 Die Parkfelder für Gehbehinderte sind nahe beim Hauptzugang des Haltepunktes
+###### Art. 7 Besondere Informationen an Haltepunkten für Personen im Rollstuhl
 
-einzurichten.
+Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilfen und die Einstiegsstellen auf den Perrons sind deutlich zu signalisieren, soweit dies betrieblich möglich ist.
 
-5
+###### Art. 8 Billettautomaten und Entwerter
 
-6
+<sup>1</sup> Billettautomaten und Entwerter müssen grundsätzlich durch Behinderte bedient werden können. Ist dies für einzelne Behinderungsarten nicht gewährleistet, so müssen den betroffenen Personengruppen angemessene Ersatzlösungen angeboten werden.
 
-7
-8
-9
-10
+<sup>2</sup> Die Höhe der Bedienungselemente von Billettautomaten darf maximal 130 cm betragen. Der Münzeinwurf kann höher platziert werden, wenn sich unterhalb der Maximalhöhe eine Vorrichtung für die bargeldlose Zahlung befindet.
 
-2
+<sup>3</sup> Die Höhe des Entwerterschlitzes von Billettautomaten und Entwertern an den Haltepunkten und in den Fahrzeugen darf maximal 110 cm betragen. In den Fahrzeugen mit Billettautomaten oder Entwertern muss mindestens eines dieser Geräte im Rollstuhlbereich installiert sein.
 
-Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen NormenVereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder im Bundesamt
-für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
-Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die
-technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, Fassung gemäss ABl. L 356 vom 12.12.2014, S. 110.
-SR 742.141.1
-SR 742.141.11
-SR 747.201.7
-SR 741.21
+###### Art. 9 Türöffnungs- und Halteanforderungsdrücker, Türwarnsignale
 
-Technische Anforderungen an die behindertengerechte
-Gestaltung des öffentlichen Verkehrs. V des UVEK
+<sup>1</sup> Die Anforderungen an die Türöffnungsdrücker der Fahrzeuge richten sich nach der SN EN 16584‑2:2017[^17]. Eine Konformitätsbewertung durch eine Konformitätsbewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken verkehren. Für die übrigen bewilligungspflichtigen Fahrzeuge kann der Gesuchsteller die Konformität durch eine Konformitätserklärung nachweisen.[^18]
 
-Art. 4
+<sup>2</sup> Halteanforderungsdrücker müssen im Bedarfsfall den Haltewunsch dem Fahrpersonal anmelden und im Fahrgastraum optisch und akustisch quittieren. An den Rollstuhlplätzen von Fahrzeugen ausserhalb des Eisenbahnverkehrs können anstelle der Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^19] Halteanforderungsdrücker installiert werden.[^20]
 
-151.342
+<sup>3</sup> Kann das Personal eines Fahrzeugs, das auf einer nicht-interoperablen Strecke verkehrt, nicht an allen Haltepunkten alle Fahrzeugtüren überblicken, so müssen bei freigegebener Türöffnung Blinde eine geeignete Zahl der Türdrücker auf den Fahrzeugaussenseiten mittels eines diskreten akustischen Signals auffinden können.
 
-Kontrast, Rutschfestigkeit und optische Eigenschaften
+<sup>4</sup> Zur Gewährleistung des niveaugleichen Einstiegs müssen für die Türen mit Rollstuhlzugang Türdrücker für Personen im Rollstuhl vorhanden sein. Sie sind innen und aussen am Fahrzeug an geeigneten Stellen mindestens 70 cm, höchstens 90 cm über dem jeweiligen Stehbereich anzubringen. Sie müssen ein Rollstuhlpiktogramm aufweisen und sich in Blau von den übrigen Türdrückern abheben. Nötigenfalls müssen sie eine längere Öffnungszeit bewirken. Falls eine Aktion des Fahrpersonals erforderlich ist, müssen sie ein geeignetes optisches und akustisches Signal beim Fahrpersonal und nötigenfalls im Türbereich auslösen.
 
-1 Die
+# 3. Abschnitt: Besondere Anforderungen im Bus- und Trolleybusverkehr
 
-materiellen Anforderungen an den Kontrast richten sich nach der FprEN
-16584-1:201511.
+###### Art. 10 Erreichbarkeit der Haltepunkte im Bus- und Trolleybusverkehr
 
-2 Die materiellen Anforderungen an die Rutschfestigkeit und die optischen Eigen-
+<sup>1</sup> Haltepunkte im Bus- und Trolleybusverkehr müssen für Personen im Rollstuhl erreichbar sein. Die Neigung der Zugänge darf maximal 6 Prozent betragen, wenn die topografischen Verhältnisse dies zulassen.
 
-schaften richten sich nach der FprEN 16584-3:201512.
-Art. 5
+<sup>2</sup> An Haltepunkten mit mehreren Ebenen darf die Neigung der Zugänge im Normalfall maximal 10 Prozent, bei beheizten oder gedeckten Zugängen maximal 12 Prozent betragen.
 
-Kundeninformation und -kommunikation sowie Notrufsysteme
+<sup>3</sup> Die Querneigung des Perrons darf maximal 2 Prozent betragen, wenn die topographischen Verhältnisse dies zulassen.
 
-1 Akustische Kundeninformationen müssen für Hörbehinderte gut verständlich sein,
+<sup>4</sup> Auf den Perrons muss die Durchfahrbreite für Rollstühle mindestens 90 cm betragen. Besteht für Rollstühle die Gefahr eines Sturzes auf die Fahrbahn, so muss die Durchfahrbreite mindestens 120 cm betragen.
 
-insbesondere ist auf eine geeignete Beschallung der Fahrgasträume zu achten. Nötigenfalls müssen sie wiederholt werden oder auf Abruf wiederholbar sein.
-2 Systeme
+###### Art. 11 Rollstuhleinfahrtsfläche im Bus- und Trolleybusverkehr
 
-für die Kundeninformation und -kommunikation und Notrufsysteme
-müssen für Hör- oder Sehbehinderte auffindbar, erkennbar und benutzbar sein. Die
-allgemeinen materiellen Anforderungen an die Kundeninformation und -kommunikation und die Notrufsysteme richten sich nach der FprEN 16584-2:201513.
+<sup>1</sup> Die Rollstuhleinfahrtsfläche im Bus- und Trolleybusverkehr umfasst den Bereich, den Personen im Rollstuhl benötigen, um in das Fahrzeug einsteigen zu können. Sie grenzt an die Aussenkante von fahrzeuggebundenen oder mobilen Rampen, Überbrückungsblechen oder mobilen Einstiegshilfen.
 
-3 Ersatzlösungen für die Kundeninformation und -kommunikation und für Notrufsysteme müssen insbesondere durch den Einsatz von handelsüblichen Kleingeräten wie Mobiltelefone benutzbar sein.
-4 Bei den übrigen statischen Informationen, ausser bei der Anschrift von Bahnhofs-
+<sup>2</sup> Die Rollstuhleinfahrtsfläche darf keine Hindernisse aufweisen. Sie muss mindestens 200 cm lang und mindestens 140 cm breit sein, wenn die räumlichen Verhältnisse dies zulassen.
 
-namen, muss pro Meter Lesedistanz die Grösse der Grossbuchstaben mindestens
-25 mm, die Grösse von Piktogrammen sowie von Gleis- und Sektorangaben mindestens 60 mm bei senkrechter Projektion zur Sehachse betragen; bei nicht senkrechter Projektion vergrössert sich diese Grösse entsprechend. Als Lesedistanz,
-gemessen auf dem Sehstrahl, gilt die grösstmögliche Annäherung bei einem Lesewinkel von maximal 45 Grad aus der Horizontalen bei einer Augenhöhe von
-160 cm.
-5 Aushangfahrpläne und vergleichbare statische Informationen sind so anzubringen,
-dass sich die oberste Inhaltszeile höchstens auf 160 cm befindet. Die Grösse der
-Grossbuchstaben muss mindestens 4 mm (16 Punkt) betragen. Falls Monitore in
-zumutbarer Entfernung vorhanden sind, kann von den vorgenannten Bestimmungen
-abgewichen werden.
-6 Monitore an den für die Orientierung wichtigen Standorten von Haltepunkten sind
+<sup>3</sup> Müssen Rollstühle mit kuppelbaren elektrischen Antriebsgeräten oder Behinderten-Elektroscooter mitgeführt werden können, so muss die Rollstuhleinfahrtsfläche mindestens 200 cm breit sein.
 
-in der Regel so anzubringen, dass sich die oberste Inhaltszeile höchstens auf 160 cm
-befindet. Befinden sich an einem solchen Standort mehrere Monitore mit derselben
-Information, so muss mindestens einer davon diese Bedingung erfüllen.
-7 In Schalteranlagen mit Gegensprecheinrichtungen ist mindestens ein Schalter mit
+###### Art. 12[^21] Bodenmarkierungen im Bus- und Trolleybusverkehr
 
-einem Induktionsverstärker für Hörbehinderte zu versehen und entsprechend zu
-kennzeichnen.
+Für Sehbehinderte und Blinde sind an der Haltestelle auf der Höhe der vordersten Fahrzeugtüre und mit einem Abstand von 30 cm bis 45 cm zur Perronkante taktil und optisch erkennbare Markierungen von mindestens 90 cm Länge und Breite nach der Norm SN 640 852[^22] anzubringen.
 
-11
-12
-13
-
-Diese Norm kann beim Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen,
-www.bav.admin.ch/mobile kostenlose bezogen werden.
-Siehe Fussnote zu Art. 4 Abs. 1.
-Siehe Fussnote zu Art. 4 Abs. 1.
-
-3
-
-151.342
-
-Rechtsgleichheit
-
-8 Generalanzeiger müssen eine akustische Abrufbarkeit der Informationen ermög-
-
-lichen.
-Art. 6
-
-Besondere Informationen an Haltepunkten für Sehbehinderte
-
-1 An grösseren Haltepunkten und solchen mit bedeutenden Umsteigebeziehungen
-
-sind an für die Orientierung wichtigen Standorten an den Handläufen Informationen
-in Reliefschrift und, soweit möglich auch in Braille, über Gleisnummern, Perronsektoren sowie bedarfsweise weitere wichtige Ziele wie Bahnhofausgänge anzubringen.
-2 An grösseren Haltepunkten und solchen mit komplexen Verbindungswegen sind
-
-ein taktiles Leitsystem gemäss SN 640 852 «Taktil-visuelle Markierungen für blinde
-und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassen- und
-Verkehrsfachleute VSS, Ausgabe Mai 200514 und ein Treffpunkt einzurichten.
-3 Informationsständer und andere auskragende Elemente in den Kundenbereichen
-
-sind mit blindengerechten Elementen wie einem Sockel oder einem Fusssteg zu
-versehen. Grosse Glasflächen sind nötigenfalls mit sehbehindertengerechten Markierungen zu versehen.
-4 Perronkanten müssen ausreichend beleuchtet sein.
-
-Art. 7
-
-Besondere Informationen an Haltepunkten für Personen im Rollstuhl
-
-Die rollstuhlgängigen Zu- und Abgänge, die Standorte der mobilen Einstiegshilfen
-und die Einstiegsstellen auf den Perrons sind deutlich zu signalisieren, soweit dies
-betrieblich möglich ist.
-Art. 8
-
-Billettautomaten und Entwerter
-
-1 Billettautomaten und Entwerter müssen grundsätzlich durch Behinderte bedient
-
-werden können. Ist dies für einzelne Behinderungsarten nicht gewährleistet, so
-müssen den betroffenen Personengruppen angemessene Ersatzlösungen angeboten
-werden.
-2 Die Höhe der Bedienungselemente von Billettautomaten darf maximal 130 cm
-
-betragen. Der Münzeinwurf kann höher platziert werden, wenn sich unterhalb der
-Maximalhöhe eine Vorrichtung für die bargeldlose Zahlung befindet.
-3 Die
-
-Höhe des Entwerterschlitzes von Billettautomaten und Entwertern an den
-Haltepunkten und in den Fahrzeugen darf maximal 110 cm betragen. In den Fahrzeugen mit Billettautomaten oder Entwertern muss mindestens eines dieser Geräte
-im Rollstuhlbereich installiert sein.
-Art. 9
-
-Türöffnungs- und Halteanforderungsdrücker, Türwarnsignale
-
-1 Die Anforderungen an die Türöffnungsdrücker der Fahrzeuge richten sich nach der
-
-FprEN 16584-2:201515. Eine Konformitätsbewertung durch eine Konformitäts14
-15
-
-4
-
-Siehe Fussnote zu Art. 2 Abs. 1.
-Siehe Fussnote zu Art. 4 Abs. 1.
-
-Technische Anforderungen an die behindertengerechte
-Gestaltung des öffentlichen Verkehrs. V des UVEK
-
-151.342
-
-bewertungsstelle ist nur für Fahrzeuge nötig, die auf interoperablen Strecken verkehren. Bei den übrigen bewilligungspflichtigen Fahrzeugen erfolgt die Nachweisführung durch eine Konformitätserklärung des Gesuchstellers.
-2 Halteanforderungsdrücker
-
-müssen im Bedarfsfall den Haltewunsch dem Fahrpersonal anmelden und im Fahrgastraum optisch und akustisch quittieren. An den
-Rollstuhlplätzen von Fahrzeugen ausserhalb des Eisenbahnverkehrs können anstelle
-der Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/201416 Halteanforderungsdrücker realisiert werden.
-
-3 Kann das Personal eines Fahrzeugs, das auf einer nicht-interoperablen Strecke
-
-verkehrt, nicht an allen Haltepunkten alle Fahrzeugtüren überblicken, so müssen bei
-freigegebener Türöffnung Blinde eine geeignete Zahl der Türdrücker auf den Fahrzeugaussenseiten mittels eines diskreten akustischen Signals auffinden können.
-4 Zur Gewährleistung des niveaugleichen Einstiegs müssen für die Türen mit Roll-
-
-stuhlzugang Türdrücker für Personen im Rollstuhl vorhanden sein. Sie sind innen
-und aussen am Fahrzeug an geeigneten Stellen mindestens 70 cm, höchstens 90 cm
-über dem jeweiligen Stehbereich anzubringen. Sie müssen ein Rollstuhlpiktogramm
-aufweisen und sich in Blau von den übrigen Türdrückern abheben. Nötigenfalls
-müssen sie eine längere Öffnungszeit bewirken. Falls eine Aktion des Fahrpersonals
-erforderlich ist, müssen sie ein geeignetes optisches und akustisches Signal beim
-Fahrpersonal und nötigenfalls im Türbereich auslösen.
-
-3. Abschnitt:
-Besondere Anforderungen im Bus- und Trolleybusverkehr
-Art. 10
-
-Erreichbarkeit der Haltepunkte im Bus- und Trolleybusverkehr
-
-1 Haltepunkte im Bus- und Trolleybusverkehr müssen für Personen im Rollstuhl
-
-erreichbar sein. Die Neigung der Zugänge darf maximal 6 Prozent betragen, wenn
-die topografischen Verhältnisse dies zulassen.
-2 An Haltepunkten mit mehreren Ebenen darf die Neigung der Zugänge im Normal-
-
-fall maximal 10 Prozent, bei beheizten oder gedeckten Zugängen maximal
-12 Prozent betragen.
-3 Die Querneigung des Perrons darf maximal 2 Prozent betragen, wenn die topo-
-
-graphischen Verhältnisse dies zulassen.
-4 Auf den Perrons muss die Durchfahrbreite für Rollstühle mindestens 90 cm betra-
-
-gen. Besteht für Rollstühle die Gefahr eines Sturzes auf die Fahrbahn, so muss die
-Durchfahrbreite mindestens 120 cm betragen.
-
-16
-
-Siehe Fussnote zu Art. 2 Abs. 2.
-
-5
-
-151.342
-Art. 11
-
-Rechtsgleichheit
-
-Rollstuhleinfahrtsfläche im Bus- und Trolleybusverkehr
-
-1 Die Rollstuhleinfahrtsfläche im Bus- und Trolleybusverkehr umfasst den Bereich,
-
-den Personen im Rollstuhl benötigen, um in das Fahrzeug einsteigen zu können. Sie
-grenzt an die Aussenkante von fahrzeuggebundenen oder mobilen Rampen, Überbrückungsblechen oder mobilen Einstiegshilfen.
-2 Die Rollstuhleinfahrtsfläche darf keine Hindernisse aufweisen. Sie muss mindes-
-
-tens 200 cm lang und mindestens 140 cm breit sein, wenn die räumlichen Verhältnisse dies zulassen.
-3 Müssen Rollstühle mit kuppelbaren elektrischen Antriebsgeräten oder Behinder-
-
-ten-Elektroscooter mitgeführt werden können, so muss die Rollstuhleinfahrtsfläche
-mindestens 200 cm breit sein.
-Art. 12
-
-Bodenmarkierungen im Bus- und Trolleybusverkehr
-
-Für Sehbehinderte und Blinde sind an der Haltestelle auf der Höhe der vordersten
-Fahrzeugtüre taktil und optisch erkennbare Markierungen von mindestens 90 cm
-Länge und Breite nach der Norm SN 640 852 «Taktil-visuelle Markierungen für
-blinde und sehbehinderte Fussgänger» des Schweizerischen Verbandes der Strassenund Verkehrsfachleute VSS, Ausgabe Mai 200517, anzubringen.
-Art. 13
-
-Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
+###### Art. 13 Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
 
 Der Ein- und Ausstieg ist im Bus- und Trolleybusverkehr zu gewährleisten:
-a.
 
-für Personen im Rollstuhl oder mit Rollator, indem zwischen dem Perron
-und dem Einstiegsbereich des Fahrgastraums eine Niveaudifferenz und eine
-Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der
-Verordnung (EU) Nr. 1300/201418 erreichbar sind;
+- a.[^23] für Personen im Rollstuhl oder mit Rollator, indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraums eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^24] erreichbar sind;
+- b. für Personen im Rollstuhl durch eine fahrzeuggebundene oder mobile Rampe, einen Hublift oder eine andere technische Lösung.
 
-b.
+###### Art. 14 Fahrzeuge und Fahrzeugausrüstungen
 
-für Personen im Rollstuhl durch eine fahrzeuggebundene oder mobile Rampe, einen Hublift oder eine andere technische Lösung.
+<sup>1</sup> Im Bus- und Trolleybusverkehr sind Niederflurfahrzeuge einzusetzen. In begründeten Fällen, insbesondere aus topografischen Gründen, sind Hochflurfahrzeuge zulässig.
 
-Art. 14
+<sup>2</sup>
 
-Fahrzeuge und Fahrzeugausrüstungen
+Die Fahrzeuge aller Klassen müssen den Anforderungen des Anhangs 8 der Regelung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen[^25] (UNECE) entsprechen. Vorbehalten sind folgende Abweichungen (Ziffern von Anhang 8 in Klammern):[^26]
 
-1 Im Bus- und Trolleybusverkehr sind Niederflurfahrzeuge einzusetzen. In begrün-
+- a. Die Neigung von fahrzeuggebundenen oder mobilen Rampen darf maximal 18 Prozent betragen, wenn das Personal beim Ein- und Aussteigen behilflich ist (3.11.4.1.3).
+- b. Die Behindertensitze müssen auch durch altersbedingt eingeschränkte Personen benützt werden können und sind entsprechend zu kennzeichnen (3.2).
+- c.
+  In Fahrzeugen der Klassen M1 und M2:
+  - 1. sind Behindertensitze fakultativ (3.2),
+  - 2. sind Kommunikationseinrichtungen fakultativ (3.3),
+  - 3. ist eine Rampe an der Hecktüre zulässig, wenn das Personal beim Ein- und Aussteigen behilflich ist (3.6.2),
+  - 4. ist die Hilfestellung durch das Personal auch für den Zugang zum Rollstuhlstellplatz zulässig (3.6.4),
+  - 5. ist die Türbetätigung fakultativ (3.9).
+- d. In Fahrzeugen der Klasse M3 genügt ein Behindertensitz (3.2).
+- e. Rollstühle sind durch einen Rollgurt zu sichern, der mit einem Haken an einer geeigneten Stelle des Rollstuhls eingehängt wird.
+- f.[^27] In Fahrzeugen der Klasse M3 von mehr als 12 m Länge, die mehrheitlich im Agglomerationsverkehr oder im inländischen Fernverkehr eingesetzt werden, müssen zwei Stellplätze für Rollstühle sowie die Anzahl Behindertensitze gemäss Ziffer 7.7.8.5.3 des Anhangs 3 der Regelung Nr. 107 der UNECE, mindestens jedoch zwei Behindertensitze, vorhanden sein.
+- g. Für die Türdrücker innen für Personen im Rollstuhl gilt Artikel 9 Absatz 4 (3.9.1.2).
 
-deten Fällen, insbesondere aus topografischen Gründen, sind Hochflurfahrzeuge
-zulässig.
-2 Die Fahrzeuge aller Klassen müssen den Anforderungen des Anhangs 8 der Rege-
+<sup>3</sup> Für reine Halteanforderungstaster und die Türdrücker innen gilt Ziffer 7.7.9.1 des Anhangs 3 der Regelung Nr. 107 der UNECE. Zudem müssen Halteanforderungstaster und Türdrücker den Haltewunsch im Bedarfsfall im Fahrgastraum akustisch quittieren.
 
-lung Nr. 107 der Wirtschaftskommission für Europa der Vereinten Nationen19
+<sup>4</sup> In Bussen sind Toiletten rollstuhlgängig und sehbehindertengerecht auszugestalten. Die Einhaltung der Abmessungen sowie eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/2014[^28] sind nicht erforderlich, sofern die Benutzbarkeit durch Hilfestellung des Personals des Unternehmens gewährleistet ist. Die Toilettenschüssel muss für Personen im Rollstuhl soweit möglich in frontaler und seitlicher Anfahrt erreichbar sein.[^29]
 
-17
-18
-19
+###### Art. 15 Erkennbarkeit von Türen im Bus- und Trolleybusverkehr
 
-6
+Türen oder der Umriss von Türen, die durch Fahrgäste bedient werden, müssen auf der Fahrzeugaussenseite für Sehbehinderte erkennbar sein.
 
-Siehe Fussnote zu Art. 2 Abs. 1.
-Siehe Fussnote zu Art. 2 Abs. 2.
-UNECE-Reglement Nr. 107 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M2 und M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 06, Ergänzung 1, in Kraft seit
-15. Juni 2015 (Add. 106 rev. 6 Änd. 1). Bezugsquelle: www.unece.org. Dieses Reglement
-kann beim Bundesamt für Verkehr, Mühlestr. 6, 3063 Ittigen kostenlos eingesehen werden.
+# 4. Abschnitt: Besondere Anforderungen im Seilbahnverkehr
 
-Technische Anforderungen an die behindertengerechte
-Gestaltung des öffentlichen Verkehrs. V des UVEK
+###### Art. 16 Stationen im Seilbahnverkehr
 
-151.342
+<sup>1</sup> Für Behinderte sind nahe beim Hauptzugang von Stationen im Seilbahnverkehr Halteplätze einzurichten.[^30]
 
-(UNECE) entsprechen. Vorbehalten sind folgende Abweichungen (Ziffern von
-Anhang 8 in Klammern):
-a.
+<sup>2</sup> Die Neigung von ungedeckten Rampen darf maximal 10 Prozent, diejenige von beheizten oder gedeckten Rampen maximal 12 Prozent betragen.
 
-Die Neigung von fahrzeuggebundenen oder mobilen Rampen darf maximal
-18 Prozent betragen, wenn das Personal beim Ein- und Aussteigen behilflich
-ist (3.11.4.1.3).
+<sup>3</sup> Gitterroste im Passagierbereich dürfen eine Maschenweite von maximal 10×20 mm aufweisen.
 
-b.
+###### Art. 17 Fahrzeuge im Seilbahnverkehr
 
-Die Behindertensitze müssen auch durch altersbedingt eingeschränkte Personen benützt werden können und sind entsprechend zu kennzeichnen (3.2).
+<sup>1</sup> Der Fahrgastraum im Seilbahnverkehr muss eine genügend grosse Manövrierfläche für Rollstühle aufweisen. In Anwendung der Norm SN EN 13796-1:2017[^31] genügt bei Kabinen mit bis zu zehn Plätzen eine Manövrierfläche mit einem Durchmesser von 1200 mm. Eine Hilferufvorrichtung gemäss Verordnung (EU) Nr. 1300/<br>2014[^32] ist beim Rollstuhlplatz nicht erforderlich.[^33]
 
-c.
+<sup>2</sup> Bei Standseil- und Pendelbahnen muss die Schliessung der Türen bei unbegleitetem Betrieb für Hör- und Sehbehinderte optisch und akustisch erkennbar angekündigt werden.
 
-In Fahrzeugen der Klassen M1 und M2:
-1. sind Behindertensitze fakultativ (3.2),
-2. sind Kommunikationseinrichtungen fakultativ (3.3),
-3. ist eine Rampe an der Hecktüre zulässig, wenn das Personal beim Einund Aussteigen behilflich ist (3.6.2),
-4. ist die Hilfestellung durch das Personal auch für den Zugang zum Rollstuhlstellplatz zulässig (3.6.4),
-5. ist die Türbetätigung fakultativ (3.9).
+###### Art. 18 Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
 
-d.
+<sup>1</sup>
 
-In Fahrzeugen der Klasse M3 genügt ein Behindertensitz (3.2).
+Der Ein- und Ausstieg im Seilbahnverkehr ist für Personen im Rollstuhl oder mit Rollator prioritär ohne Personalhilfe zu gewährleisten:
 
-e.
+- a.
+  durch eine fahrzeuggebundene Rampe mit einer Neigung von:
+  - 1. maximal 18 Prozent bei einer Niveaudifferenz von maximal 50 mm,
+  - 2. maximal 6 Prozent bei einer Niveaudifferenz von über 50 mm;
+- b.[^34] indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraumes eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/2014[^35] erreichbar sind.
 
-Rollstühle sind durch einen Rollgurt zu sichern, der mit einem Haken an einer geeigneten Stelle des Rollstuhls eingehängt wird.
+<sup>2</sup> Subsidiär kann das Personal beim Ein- und Ausstieg helfen. In diesem Fall ist dieser für Personen im Rollstuhl mit einer fahrzeuggebundenen oder mobilen Rampe, einem Überbrückungsblech oder einer mobilen Einstiegshilfe zu gewährleisten. Die Neigung der Rampe oder des Überbrückungsblechs darf maximal 18 Prozent betragen.
 
-f.
+###### Art. 19[^36] Kundeninformation und -kommunikation, Notrufsysteme
 
-In Fahrzeugen der Klasse M3 von mehr als 12 m Länge, die mehrheitlich im
-Agglomerationsverkehr eingesetzt werden, müssen zwei Stellplätze für Rollstühle sowie zwei Behindertensitze vorhanden sein.
+<sup>1</sup> Im Seilbahnverkehr gilt Artikel 5 für die Notrufsysteme.
 
-g.
+<sup>2</sup> Beim unbegleiteten Betrieb von Standseil- und Pendelbahnen gilt er zudem für die Anlagen zur Kundeninformation und -kommunikation.
 
-Für die Türdrücker innen für Personen im Rollstuhl gilt Artikel 9 Absatz 4
-(3.9.1.2).
+# 5. Abschnitt: Schlussbestimmungen
 
-3 Für reine Halteanforderungstaster und die Türdrücker innen gilt Ziffer 7.7.9.1 des
+###### Art. 20 Evaluation
 
-Anhangs 3 der Regelung Nr. 107 der UNECE. Zudem müssen Halteanforderungstaster und Türdrücker den Haltewunsch im Bedarfsfall im Fahrgastraum akustisch
-quittieren.
-Art. 15
+Das Bundesamt für Verkehr überprüft periodisch, ob die Anforderungen dem Stand der Technik anzupassen sind, und schlägt dem UVEK entsprechende Massnahmen vor.
 
-Erkennbarkeit von Türen im Bus- und Trolleybusverkehr
+###### Art. 21 Aufhebung eines anderen Erlasses
 
-Türen oder der Umriss von Türen, die durch Fahrgäste bedient werden, müssen auf
-der Fahrzeugaussenseite für Sehbehinderte erkennbar sein.
+Die Verordnung des UVEK vom 22. Mai 2006[^37] über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs wird aufgehoben.
 
-4. Abschnitt: Besondere Anforderungen im Seilbahnverkehr
-Art. 16
-
-Stationen im Seilbahnverkehr
-
-1 Für
-
-Behinderte sind nahe beim Hauptzugang von Station im Seilbahnverkehr
-Halteplätze einzurichten.
-
-2 Die Neigung von ungedeckten Rampen darf maximal 10 Prozent, diejenige von
-
-beheizten oder gedeckten Rampen maximal 12 Prozent betragen.
-7
-
-151.342
-
-Rechtsgleichheit
-
-3 Gitterroste
-
-im Passagierbereich dürfen eine Maschenweite von maximal
-10×20 mm aufweisen.
-Art. 17
-
-Fahrzeuge im Seilbahnverkehr
-
-1 Der Fahrgastraum im Seilbahnverkehr muss eine genügend grosse Manövrierflä-
-
-che für Rollstühle aufweisen. Eine Hilferufvorrichtung gemäss der Verordnung (EU)
-Nr. 1300/201420 ist beim Rollstuhlplatz nicht erforderlich.
-2 Bei Standseil- und Pendelbahnen muss die Schliessung der Türen bei unbegleite-
-
-tem Betrieb für Hör- und Sehbehinderte optisch und akustisch erkennbar angekündigt werden.
-Art. 18
-
-Ein- und Ausstieg von Personen im Rollstuhl oder mit Rollator
-
-1 Der Ein- und Ausstieg im Seilbahnverkehr ist für Personen im Rollstuhl oder mit
-
-Rollator prioritär ohne Personalhilfe zu gewährleisten:
-a.
-
-durch eine fahrzeuggebundene Rampe mit einer Neigung von:
-1. maximal 18 Prozent bei einer Niveaudifferenz von maximal 50 mm,
-2. maximal 6 Prozent bei einer Niveaudifferenz von über 50 mm;
-
-b.
-
-indem zwischen dem Perron und dem Einstiegsbereich des Fahrgastraumes eine Niveaudifferenz und eine Spaltbreite für den niveaugleichen Einstieg gemäss Anhang Ziffer 2.3 der Verordnung (EU) Nr. 1300/201421 erreichbar sind.
-
-2 Subsidiär kann das Personal beim Ein- und Ausstieg helfen. In diesem Fall ist
-
-dieser für Personen im Rollstuhl mit einer fahrzeuggebundenen oder mobilen Rampe, einem Überbrückungsblech oder einer mobilen Einstiegshilfe zu gewährleisten.
-Die Neigung der Rampe oder des Überbrückungsblechs darf maximal 18 Prozent
-betragen.
-Art. 19
-
-Kundeninformation und -kommunikation, Notrufsysteme
-
-Artikel 5 gilt im Seilbahnverkehr nur:
-
-20
-21
-
-8
-
-a.
-
-beim unbegleiteten Betrieb: für Notrufsysteme;
-
-b.
-
-beim unbegleiteten Betrieb von Standseil- und Pendelbahnen mit Zwischenstationen: für Anlagen zur Kundeninformation und -kommunikation und für
-Notrufsysteme.
-
-Siehe Fussnote zu Art. 2 Abs. 2.
-Siehe Fussnote zu Art. 2 Abs. 2.
-
-Technische Anforderungen an die behindertengerechte
-Gestaltung des öffentlichen Verkehrs. V des UVEK
-
-151.342
-
-5. Abschnitt: Schlussbestimmungen
-Art. 20
-
-Evaluation
-
-Das Bundesamt für Verkehr überprüft periodisch, ob die Anforderungen dem Stand
-der Technik anzupassen sind, und schlägt dem UVEK entsprechende Massnahmen
-vor.
-Art. 21
-
-Aufhebung eines anderen Erlasses
-
-Die Verordnung des UVEK vom 22. Mai 200622 über die technischen Anforderungen an die behindertengerechte Gestaltung des öffentlichen Verkehrs wird aufgehoben.
-Art. 22
-
-Inkrafttreten
+###### Art. 22 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2016 in Kraft.
 
-22
-
-[AS 2006 2309, 2010 1263, 2012 3411, 2014 559]
-
-9
-
-151.342
-
-10
-
-Rechtsgleichheit
+[^1]: SR 151.34
+[^2]: SR 742.101
+[^3]: SR 742.141.1
+[^4]: SR 151.3
+[^5]: Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch oder im Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
+[^6]: 2 Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; geändert durch Durchführungsverordnung (EU) Nr. 2019/772 vom 16.5.2019 ABl. L 139 I vom 27.5.2019. S. 1.
+[^7]: SR 742.141.1
+[^8]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^9]: SR 742.141.11
+[^10]: SR 747.201.7
+[^11]: SR 741.21
+[^12]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^13]: Diese Norm kann bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur, www.snv.ch bezogen oder im Bundesamt für Verkehr, Mühlestrasse 6, 3063 Ittigen kostenlos eingesehen werden.
+[^14]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^15]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^16]: Siehe Fussnote zu Art. 2 Abs. 1.
+[^17]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^18]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^19]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^20]: Fassung des zweiten Satzes gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^21]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^22]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^23]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^24]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^25]: UNECE-Reglement Nr. 107 vom 7. Mai 1998 über einheitliche Vorschriften für die Genehmigung von Fahrzeugen der Klassen M2 und M3 hinsichtlich ihrer allgemeinen Konstruktionsmerkmale; zuletzt geändert durch Änderungsserie 07, Ergänzung 1, in Kraft seit 22. Juni 2017; Fassung gemäss ABl. L 52 vom 23.2.2018, S. 1.
+[^26]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^27]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^28]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^29]: Eingefügt durch Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^30]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^31]: Siehe Fussnote zu Art. 4 Abs. 1.
+[^32]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^33]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^34]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^35]: Siehe Fussnote zu Art. 2 Abs. 2.
+[^36]: Fassung gemäss Ziff. I der V des UVEK vom 20. Juli 2020, in Kraft seit 1. Nov. 2020 (AS 2020 3509).
+[^37]: [AS 2006 2309, 2010 1263, 2012 3411, 2014 559]
