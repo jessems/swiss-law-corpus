@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "222.100"
 title: "Exmissionsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/134553/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253843/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24133"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 222.100
 
 Exmissionsverordnung (ExmV)
-vom 14.11.2018 (Stand 01.01.2019)
+vom 14.11.2018 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 137f Absatz 1 des Gesetzes vom 28. Mai 1911 betreffend
@@ -23,13 +23,11 @@ auf Antrag der Justiz, Gemeinde- und Kirchendirektion,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Geltungsbereich
+Art. 1 Geltungsbereich
 1
 Diese Verordnung regelt das Vorgehen bei gerichtlich bewilligten Räumungen
 von Liegenschaften (Exmissionen).
-Art. 2
-Zuständigkeiten
+Art. 2 Zuständigkeiten
 1
 Das Gericht erteilt der zuständigen Regierungsstatthalterin oder dem zuständigen Regierungsstatthalter den Auftrag, die Exmission zu vollziehen.
 2
@@ -40,8 +38,7 @@ Verwaltungskreises, in dem sich die Liegenschaft befindet.
 
 Das Gericht weist die ausgewiesene Partei auf die mögliche Verwertung bzw.
 Entsorgung des Exmissionsguts hin.
-Art. 3
-Umfeldabklärung
+Art. 3 Umfeldabklärung
 1
 Zur Abklärung der Verhältnisse und insbesondere des Gefahrenpotentials erhebt die Regierungsstatthalterin oder der Regierungsstatthalterin, falls erforderlich, die hierzu notwendigen Daten bei den zuständigen Behörden.
 2
@@ -62,8 +59,7 @@ BSG 152.04
 
 2 Durchführung der Exmission
 2.1 Allgemeines
-Art. 4
-Koordination und Organisation
+Art. 4 Koordination und Organisation
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist verantwortlich
 für die Koordination und Organisation der Exmission.
@@ -73,8 +69,7 @@ Sie oder er kann nach Bedarf geeignete Stellen sowie kantonale oder kommunale Be
 3
 
 Die kommunalen Behörden erhalten eine Entschädigung nach ihren Gebührentarifen.
-Art. 5
-Kostenvorschuss
+Art. 5 Kostenvorschuss
 1
 Bei der ausweisenden Partei wird ein Kostenvorschuss erhoben.
 2
@@ -82,14 +77,12 @@ Bei der ausweisenden Partei wird ein Kostenvorschuss erhoben.
 Der Kostenvorschuss bemisst sich nach den mutmasslichen Gesamtkosten
 für die Räumung und den Abtransport sowie den in diesem Zusammenhang
 stehenden Gebühren des Regierungsstatthalteramtes.
-Art. 6
-Inventar
+Art. 6 Inventar
 1
 Das Exmissionsgut wird in geeigneter Form inventarisiert.
 
 2.2 Räumung und Einlagerung
-Art. 7
-Räumung und Abtransport
+Art. 7 Räumung und Abtransport
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter beauftragt falls
 notwendig ein geeignetes Unternehmen mit der Räumung der Liegenschaft sowie dem Abtransport des einzulagernden Exmissionsguts an einen geeigneten Aufbewahrungsort.
@@ -97,8 +90,7 @@ notwendig ein geeignetes Unternehmen mit der Räumung der Liegenschaft sowie dem
 
 Die an das Unternehmen ausgehändigten Gegenstände werden in geeigneter
 Form dokumentiert.
-Art. 8
-Einlagerung
+Art. 8 Einlagerung
 1
 Das Exmissionsgut wird auf den Namen und auf Kosten der ausgewiesenen
 Partei an einem geeigneten Aufbewahrungsort eingelagert.
@@ -117,23 +109,20 @@ Die Versicherung des eingelagerten Exmissionsguts ist Sache der ausgewiesenen Pa
 4
 
 Der Kanton übernimmt keine Verantwortung für die Sicherheit und Instandhaltung des eingelagerten Exmissionsguts.
-Art. 9
-Verzicht auf Einlagerung
+Art. 9 Verzicht auf Einlagerung
 1
 Die ausgewiesene Partei kann bei der Räumung auf eine Einlagerung des
 Exmissionsguts verzichten und dieses in einer Erklärung zur sofortigen Verwertung bzw. Entsorgung freigeben.
 
 2.3 Umgang mit besonderen Gegenstandskategorien
-Art. 10
-Wertlose oder verderbliche Gegenstände sowie Pflanzen
+Art. 10 Wertlose oder verderbliche Gegenstände sowie Pflanzen
 1
 Offensichtlich wertlose oder verderbliche Gegenstände sowie Pflanzen werden sofort entsorgt.
 2
 
 Wertlose, aber allenfalls mit einem affektiven Wert belegte Gegenstände werden nur dann eingelagert, wenn sie nicht beschädigt oder verschmutzt sind und
 ohne grossen Aufwand eingelagert werden können.
-Art. 11
-Tiere
+Art. 11 Tiere
 1
 Tiere werden vom Veterinärdienst des Kantons abgeholt oder einer anderen
 geeigneten Stelle übergeben.
@@ -141,10 +130,9 @@ geeigneten Stelle übergeben.
 
 Das behördliche Einschreiten richtet sich nach der Gesetzgebung über den
 Tierschutz.
-Art. 12
-Waffen, Munition und gefährliche Gegenstände
+Art. 12 Waffen, Munition und gefährliche Gegenstände
 1
-Waffen, Munition und gefährliche Gegenstände im Sinne des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)1) werden der Kantonspolizei übergeben, sofern
+Waffen, Munition und gefährliche Gegenstände im Sinne des Bundesgesetzes vom 20. Juni 1997 über Waffen, Waffenzubehör und Munition (Waffengesetz, WG)3) werden der Kantonspolizei übergeben, sofern
 a
 b
 
@@ -153,12 +141,11 @@ ein Verdacht auf eine Straftat besteht.
 2
 Besteht keine Gefahren- oder Verdachtssituation nach Absatz 1, sind Waffen,
 Munition und gefährliche Gegenstände wie das restliche Exmissionsgut zu behandeln.
-Art. 13
-Sprengstoffe und pyrotechnische Gegenstände
+Art. 13 Sprengstoffe und pyrotechnische Gegenstände
 1
 Werden Sprengstoffe oder pyrotechnische Gegenstände vorgefunden, wird
 die Kantonspolizei informiert.
-1)
+3)
 
 SR 514.54
 
@@ -169,9 +156,8 @@ SR 514.54
 2
 
 Die Stoffe bzw. Gegenstände sind nach den Bestimmungen der Verordnung
-vom 27. November 2000 über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV)2) zu vernichten bzw. zu entsorgen.
-Art. 14
-Chemikalien und gefährliche Stoffe
+vom 27. November 2000 über explosionsgefährliche Stoffe (Sprengstoffverordnung, SprstV)4) zu vernichten bzw. zu entsorgen.
+Art. 14 Chemikalien und gefährliche Stoffe
 1
 Werden gefährliche oder unbekannte Chemikalien oder sonstige gefährliche
 Stoffe vorgefunden, wird die Kantonspolizei informiert.
@@ -179,39 +165,35 @@ Stoffe vorgefunden, wird die Kantonspolizei informiert.
 
 Die Kantonspolizei entscheidet über das weitere Vorgehen.
 
-Art. 15
-Betäubungsmittel
+Art. 15 Betäubungsmittel
 1
 Werden Betäubungsmittel vorgefunden, wird die Kantonspolizei informiert.
 2
 
 Die Kantonspolizei entscheidet über das weitere Vorgehen.
 
-Art. 16
-Ausweise und Kontrollschilder
+Art. 16 Ausweise und Kontrollschilder
 1
-Personenausweise werden dem Amt für Migration und Personenstand übergeben.
+Personenausweise werden dem Amt für Bevölkerungsdienste übergeben. *
 2
 
-Führer-, Lernfahr-, Fahrzeug- und Schiffsausweise sowie Kontrollschilder werden dem Strassenverkehrs- und Schifffahrtsamt übergeben.
-Art. 17
-Bargeld, Wertpapiere und sehr wertvolle Gegenstände
+Führer-, Lernfahr-, Fahrzeug- und Schiffsausweise sowie Kontrollschilder
+werden dem Strassenverkehrs- und Schifffahrtsamt übergeben.
+Art. 17 Bargeld, Wertpapiere und sehr wertvolle Gegenstände
 1
 Bargeld, Wertpapiere und als sehr wertvoll eingeschätzte Gegenstände werden bis zur allfälligen Rückgabe oder Verwertung sicher aufbewahrt.
-Art. 18
-Tresore
+Art. 18 Tresore
 1
 Tresore werden durch eine Fachperson geöffnet.
 2
 
 Der Inhalt gelangt unter Vorbehalt der Bestimmung von Artikel 17 zum übrigen Exmissionsgut. Der Tresor wird verwertet.
-Art. 19
-Elektronische Datenträger
+Art. 19 Elektronische Datenträger
 1
 Elektronische Datenträger werden vor der allfälligen Verwertung des übrigen
 Exmissionsguts fachgerecht entsorgt.
 
-2)
+4)
 
 SR 941.411
 
@@ -220,8 +202,7 @@ SR 941.411
 222.100
 
 2.4 Herausgabe und Verwertung
-Art. 20
-Herausgabe
+Art. 20 Herausgabe
 1
 Das Exmissionsgut kann während der gesamten Einlagerungsdauer von
 längstens drei Monaten herausverlangt werden von
@@ -240,8 +221,7 @@ Räumung, den Abtransport und die Einlagerung bezahlt worden sind.
 
 Bei der Herausgabe wird das aufbewahrte Bargeld mit den Kosten, die der
 Regierungsstatthalterin oder dem Regierungsstatthalter entstanden sind, verrechnet.
-Art. 21
-Verwertung
+Art. 21 Verwertung
 1
 Die Verwertung des eingelagerten Exmissionsguts erfolgt, wenn dieses nicht
 spätestens bei Ablauf der Einlagerungsdauer von längstens drei Monaten und
@@ -255,17 +235,14 @@ Das aufbewahrte Bargeld wird zum Verwertungserlös hinzugezählt.
 
 Die Verwertung erfolgt durch öffentliche Versteigerung nach Artikel 132 EG
 ZGB.
-Art. 22
-Freihändiger Verkauf und sofortige Verwertung
+Art. 22 Freihändiger Verkauf und sofortige Verwertung
 1
-An die Stelle der Versteigerung kann der freihändige Verkauf treten, wenn alle
-Beteiligten ausdrücklich damit einverstanden sind.
+An die Stelle der Versteigerung kann der freihändige Verkauf treten, wenn alle Beteiligten ausdrücklich damit einverstanden sind.
 2
 
 In besonderen Fällen kann das Exmissionsgut nach vorgängiger Androhung
 sofort verwertet werden.
-Art. 23
-Verwertungserlös
+Art. 23 Verwertungserlös
 1
 Aus dem Verwertungserlös sind alle Kosten zu decken, die der Regierungsstatthalterin oder dem Regierungsstatthalter im Zusammenhang mit der Exmission entstanden sind.
 
@@ -280,8 +257,7 @@ Werden die Kosten durch die Verwertung nicht gedeckt, auferlegt die Regierungsst
 
 Ein allfälliger Überschuss wird der ausgewiesenen Partei zugesprochen.
 
-Art. 24
-Entsorgung
+Art. 24 Entsorgung
 1
 Zu verwertendes Exmissionsgut, das nicht verkauft werden konnte, wird fachgerecht entsorgt.
 2
@@ -296,7 +272,7 @@ In der Schlussverfügung ist durch eine Schlussabrechnung festzuhalten, welche K
 
 Ist die ausgewiesene Partei unbekannten Aufenthalts, wird die Verfügung
 nach Artikel 44 Absatz 5 Buchstabe a des Gesetzes vom 23. Mai 1989 über die
-Verwaltungsrechtspflege (VRPG)1) ohne Begründung im Amtsblatt eröffnet.
+Verwaltungsrechtspflege (VRPG)5) ohne Begründung im Amtsblatt eröffnet.
 
 3 Schlussbestimmung
 Art. 26
@@ -305,7 +281,7 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 Bern, 14. November 2018
 
-1)
+5)
 
 BSG 155.21
 
@@ -320,18 +296,23 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 14.11.2018
+02.09.2020
 
 Inkrafttreten
 01.01.2019
+01.11.2020
 
 Element
 Erlass
+Art. 16 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 18-078
+20-088
 
 222.100
 
@@ -340,15 +321,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 16 Abs. 1
 
 Beschluss
 14.11.2018
+02.09.2020
 
 Inkrafttreten
 01.01.2019
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 18-078
+20-088
