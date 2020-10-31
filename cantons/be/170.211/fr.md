@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/130901/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les conférences régionales (OCR)
-du 24.10.2007 (état au 01.01.2020)
+du 24.10.2007 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 139, alinéa 1 de la loi du 16 mars 1998 sur les communes (LCo 1)),
@@ -159,7 +159,7 @@ RSB 721.0
 
 2
 
-Le plan comptable est établi selon les consignes de l'ordonnance de la Direction de la justice, des affaires communales et des affaires ecclésiastiques. *
+Le plan comptable est établi selon les consignes de l'ordonnance de la Direction de l’intérieur et de la justice. *
 Art. 10
 Validité de décisions
 1
@@ -331,12 +331,13 @@ Décision
 06.11.2019
 06.11.2019
 06.11.2019
+02.09.2020
 
 Entrée en vigueur
 01.01.2008
 01.01.2009
-01.01.2010
 01.01.2009
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -362,6 +363,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Elément
 
@@ -398,8 +400,10 @@ Art. A1-4 al. 2
 Art. A1-2 al. 2
 Art. A1-4 al. 2
 Art. A1-5 al. 2
+Art. 9 al. 2
 
 première version
+modifié
 modifié
 modifié
 modifié
@@ -458,6 +462,7 @@ modifié
 19-068
 19-068
 19-068
+20-091
 
 9
 
@@ -469,6 +474,7 @@ Elément
 Décision
 
 Texte législatif
+Art. 9 al. 2
 Art. 9 al. 2
 Art. A1-1 al. 2
 Art. A1-1 al. 2
@@ -500,6 +506,7 @@ Art. A1-6 al. 2
 
 24.10.2007
 17.10.2012
+02.09.2020
 11.11.2009
 22.12.2010
 07.11.2012
@@ -531,6 +538,7 @@ Art. A1-6 al. 2
 Entrée en vigueur
 01.01.2008
 01.01.2013
+01.11.2020
 01.01.2010
 01.01.2011
 01.01.2013
@@ -543,8 +551,8 @@ Entrée en vigueur
 01.01.2016
 01.01.2020
 01.01.2016
-01.01.2009
 01.01.2010
+01.01.2009
 01.01.2010
 01.01.2011
 01.01.2012
@@ -592,9 +600,11 @@ modifié
 modifié
 modifié
 modifié
+modifié
 
 07-119
 12-94
+20-091
 09-142
 11-6
 12-104

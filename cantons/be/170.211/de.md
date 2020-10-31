@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.211"
 title: "Verordnung über die Regionalkonferenzen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/130901/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191754/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23257"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Regionalkonferenzen (RKV)
-vom 24.10.2007 (Stand 01.01.2020)
+vom 24.10.2007 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 139 Absatz 1 des Gemeindegesetzes vom 16. März 1998
@@ -162,8 +162,8 @@ Die Regionalkonferenzen führen ihren Finanzhaushalt nach den für die
 Gemeinden geltenden Bestimmungen.
 2
 
-Der Kontenplan richtet sich nach den Vorgaben der Verordnung der Justiz-,
-Gemeinde- und Kirchendirektion. *
+Der Kontenplan richtet sich nach den Vorgaben der Verordnung der Direktion
+für Inneres und Justiz. *
 Art. 10
 Weitergeltung von Beschlüssen
 1
@@ -328,12 +328,13 @@ Beschluss
 06.11.2019
 06.11.2019
 06.11.2019
+02.09.2020
 
 Inkrafttreten
 01.01.2008
 01.01.2009
-01.01.2010
 01.01.2009
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -359,6 +360,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Element
 Erlass
@@ -390,9 +392,11 @@ Art. A1-4 Abs. 2
 Art. A1-2 Abs. 2
 Art. A1-4 Abs. 2
 Art. A1-5 Abs. 2
+Art. 9 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -452,6 +456,7 @@ BAG-Fundstelle
 19-068
 19-068
 19-068
+20-091
 
 9
 
@@ -460,6 +465,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. A1-1 Abs. 2
 Art. A1-1 Abs. 2
@@ -492,6 +498,7 @@ Art. A1-6 Abs. 2
 Beschluss
 24.10.2007
 17.10.2012
+02.09.2020
 11.11.2009
 22.12.2010
 07.11.2012
@@ -523,6 +530,7 @@ Beschluss
 Inkrafttreten
 01.01.2008
 01.01.2013
+01.11.2020
 01.01.2010
 01.01.2011
 01.01.2013
@@ -535,8 +543,8 @@ Inkrafttreten
 01.01.2016
 01.01.2020
 01.01.2016
-01.01.2009
 01.01.2010
+01.01.2009
 01.01.2010
 01.01.2011
 01.01.2012
@@ -581,10 +589,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 07-119
 12-94
+20-091
 09-142
 11-6
 12-104
