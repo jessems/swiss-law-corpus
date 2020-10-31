@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.1"
 title: "Verordnung über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121969/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191756/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22022"
 format: "pdf"
 ---
@@ -16,14 +16,12 @@ format: "pdf"
 Ordonnance
 sur la surveillance des fondations et des institutions de prévoyance
 (OSFI)
-du 21.10.2009 (état au 01.01.2012)
+du 21.10.2009 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 52 du titre final du Code civil suisse du 10 décembre 1907
-(CCS)1) et 97, alinéa 2 de la loi fédérale du 25 juin 1982 sur la prévoyance
-professionnelle vieillesse, survivants et invalidité (LPP) 2),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+(CCS)1) et 97, alinéa 2 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (LPP) 2),
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
 
 1 Objet
@@ -33,8 +31,7 @@ La présente ordonnance règle la surveillance
 a
 b
 
-des fondations au sens des articles 80 ss CCS qui ne sont ni des
-fondations de famille ni des fondations ecclésiastiques,
+des fondations au sens des articles 80 ss CCS qui ne sont ni des fondations de famille ni des fondations ecclésiastiques,
 des institutions de prévoyance placées sous la surveillance du canton
 conformément aux articles 89bis, alinéa 6, chiffre 12 CCS et 61, alinéa 1
 LPP.
@@ -71,8 +68,7 @@ a
 b
 
 le rapport de gestion ou rapport annuel,
-les comptes annuels (contenant également les chiffres de l’exercice
-précédent) composés du bilan, du compte d’exploitation et de l’annexe,
+les comptes annuels (contenant également les chiffres de l’exercice précédent) composés du bilan, du compte d’exploitation et de l’annexe,
 c
 le rapport de l’organe de révision.
 2
@@ -89,15 +85,12 @@ organisation de la fondation, liste des membres du conseil de fondation,
 liste des personnes qui sont habilitées à signer,
 nom et adresse de l’organe de révision,
 type et volume des prestations fournies,
-conformité de l’utilisation par rapport au but, composition, montant et
-évolution de la fortune de la fondation,
+conformité de l’utilisation par rapport au but, composition, montant et évolution de la fortune de la fondation,
 montant et évolution du capital de la fondation selon le principe du produit
 brut,
-le cas échéant, montant et évolution de la fortune des fonds à but
-spécifique selon le principe du produit brut,
+le cas échéant, montant et évolution de la fortune des fonds à but spécifique selon le principe du produit brut,
 explications complémentaires sur les comptes annuels, par exemple sur
-la formation et la dissolution de rectifications de valeur, de réserves
-d’évaluation, de provisions.
+la formation et la dissolution de rectifications de valeur, de réserves d’évaluation, de provisions.
 
 Art. 4
 
@@ -117,8 +110,7 @@ c
 Elles doivent par la même occasion attester que
 les comptes annuels sont complets et conformes au droit,
 l’utilisation de la fortune est conforme au but,
-les conditions auxquelles est soumise la dispense de l’obligation de
-désigner un organe de révision restent remplies.
+les conditions auxquelles est soumise la dispense de l’obligation de désigner un organe de révision restent remplies.
 
 3
 
@@ -127,10 +119,8 @@ désigner un organe de révision restent remplies.
 Art. 5
 Placement de la fortune
 1
-Les dispositions de la législation fédérale sur la prévoyance vieillesse,
-survivants et invalidité relatives au placement de la fortune des institutions de
-prévoyance sont applicables par analogie, pour autant que le but de la
-fondation le permette.
+Les dispositions de la législation fédérale sur la prévoyance vieillesse, survivants et invalidité relatives au placement de la fortune des institutions de prévoyance sont applicables par analogie, pour autant que le but de la fondation le
+permette.
 
 2.3 Acte de fondation, règlements, plan de répartition
 Art. 6
@@ -151,11 +141,9 @@ L’acte de fondation et les règlements, ainsi que leurs modifications, peuvent
 Art. 9
 Plan de répartition
 1
-Le plan de répartition établi lors de la liquidation d’une fondation doit être
-remis pour examen préalable à l’autorité compétente pour modifier le but de la
+Le plan de répartition établi lors de la liquidation d’une fondation doit être remis pour examen préalable à l’autorité compétente pour modifier le but de la
 fondation. Les dispositions de la législation fédérale sur la prévoyance
-vieillesse, survivants et invalidité relatives au plan de répartition sont
-applicables par analogie.
+vieillesse, survivants et invalidité relatives au plan de répartition sont applicables par analogie.
 
 2.4 Autorités compétentes
 Art. 10
@@ -188,16 +176,12 @@ e
 f
 g
 
-de tenir une liste des fondations placées sous sa surveillance qui
-mentionne le nom, le siège, l’adresse domiciliaire et le but de chaque
-fondation;
-de placer la fondation sous sa surveillance et d’examiner l’acte de
-fondation;
+de tenir une liste des fondations placées sous sa surveillance qui mentionne le nom, le siège, l’adresse domiciliaire et le but de chaque fondation;
+de placer la fondation sous sa surveillance et d’examiner l’acte de fondation;
 d’examiner le rapport de gestion ou rapport annuel ainsi que les comptes
 annuels;
-d’examiner les demandes de modifications importantes de l’acte de
-fondation et de présenter une demande d’approbation à l’autorité
-compétente pour modifier le but de la fondation;
+d’examiner les demandes de modifications importantes de l’acte de fondation et de présenter une demande d’approbation à l’autorité compétente
+pour modifier le but de la fondation;
 d’examiner et d’approuver les demandes de modifications accessoires de
 l’acte de fondation au sens de l’article 86b CCS;
 d’examiner les règlements et leurs modifications;
@@ -215,12 +199,10 @@ a*
 b*
 
 l’Autorité bernoise de surveillance des institutions de prévoyance et des
-fondations pour les fondations placées sous la surveillance d’une
-commune,
-la Direction de la justice, des affaires communales et des affaires
-ecclésiastiques pour les fondations placées sous la surveillance de
-l’Autorité bernoise de surveillance des institutions de prévoyance et des
-fondations.
+fondations pour les fondations placées sous la surveillance d’une commune,
+la Direction de l’intérieur et de la justice pour les fondations placées sous
+la surveillance de l’Autorité bernoise de surveillance des institutions de
+prévoyance et des fondations.
 
 Art. 13
 2. Tâches dans la procédure de dissolution et de liquidation
@@ -229,31 +211,27 @@ Dans la procédure de dissolution et de liquidation, l’autorité compétente p
 modifier le but de la fondation
 a
 b*
-
-approuve la demande de dissolution d’une fondation en vue de sa
-liquidation;
-procède à l’examen préalable d’un éventuel plan de répartition, le fait
-publier dans la feuille officielle d’avis et dans la feuille officielle cantonale
-et l’approuve;
-
-5
 c
 
-212.223.1
+approuve la demande de dissolution d’une fondation en vue de sa liquidation;
+procède à l’examen préalable d’un éventuel plan de répartition, le fait publier dans la feuille officielle d’avis et dans la feuille officielle cantonale et
+l’approuve;
 constate que la liquidation de la fondation est terminée.
+
+5
+
+212.223.1
 
 3 Institutions de prévoyance
 3.1 Rapports
 Art. 14
 1
-Les institutions de prévoyance présentent chaque année à l’autorité de
-surveillance, dans les six mois suivant la clôture de l’exercice,
+Les institutions de prévoyance présentent chaque année à l’autorité de surveillance, dans les six mois suivant la clôture de l’exercice,
 a
 b
 
 le rapport de gestion ou rapport annuel,
-les comptes annuels (contenant également les chiffres de l’exercice
-précédent) composés du bilan, du compte d’exploitation et de l’annexe,
+les comptes annuels (contenant également les chiffres de l’exercice précédent) composés du bilan, du compte d’exploitation et de l’annexe,
 c
 le rapport de l’organe de contrôle,
 d
@@ -278,9 +256,8 @@ L’acte de fondation et les règlements, ainsi que leurs modifications, peuvent
 être soumis à l’autorité de surveillance pour examen préalable.
 2
 
-Les plans de répartition, à l’exception de ceux relatifs à une procédure de
-liquidation partielle, doivent être soumis à l’autorité de surveillance pour
-examen préalable.
+Les plans de répartition, à l’exception de ceux relatifs à une procédure de liquidation partielle, doivent être soumis à l’autorité de surveillance pour examen
+préalable.
 
 3.3 Autorité de surveillance
 Art. 17
@@ -294,8 +271,7 @@ bernoise de surveillance des institutions de prévoyance et des fondations. *
 
 2
 
-L’Autorité bernoise de surveillance des institutions de prévoyance et des
-fondations est notamment chargée *
+L’Autorité bernoise de surveillance des institutions de prévoyance et des fondations est notamment chargée *
 a
 b
 c
@@ -319,8 +295,7 @@ d’examiner et d’approuver la demande de dissolution d’une institution de
 prévoyance;
 de faire publier la dissolution et la répartition de la fortune proposée dans
 la feuille officielle d’avis et dans la feuille officielle cantonale;
-de faire publier la répartition proposée d’une partie importante de la
-fortune dans la feuille officielle d’avis et dans la feuille officielle cantonale,
+de faire publier la répartition proposée d’une partie importante de la fortune dans la feuille officielle d’avis et dans la feuille officielle cantonale,
 pour autant qu’elle ne concerne pas une procédure de liquidation partielle;
 d’examiner et d’approuver les plans de répartition, à l’exception de ceux
 qui concernent une procédure de répartition partielle;
@@ -330,8 +305,7 @@ de constater que la liquidation de l’institution de prévoyance est terminée.
 Art. 18
 1
 Les autorités de surveillance des fondations et des institutions de prévoyance
-ont notamment recours aux moyens suivants pour remplir leurs tâches de
-surveillance:
+ont notamment recours aux moyens suivants pour remplir leurs tâches de surveillance:
 a
 b
 c
@@ -342,8 +316,7 @@ g
 h
 
 la réquisition d’informations, de rapports et de documents,
-l’édiction de directives à l’intention des organes, des experts agréés et
-expertes agréées en matière de prévoyance professionnelle ainsi que des
+l’édiction de directives à l’intention des organes, des experts agréés et expertes agréées en matière de prévoyance professionnelle ainsi que des
 organes de contrôle ou de révision,
 l'envoi de rappels et d’avertissements aux organes,
 l’annulation ou la modification de décisions prises par les organes,
@@ -369,8 +342,7 @@ de prévoyance.
 5 Communications à l’Intendance cantonale des impôts
 Art. 19
 1
-L’Autorité bernoise de surveillance des institutions de prévoyance et des
-fondations communique à l’Intendance cantonale des impôts *
+L’Autorité bernoise de surveillance des institutions de prévoyance et des fondations communique à l’Intendance cantonale des impôts *
 a
 b
 c
@@ -386,28 +358,21 @@ fiscal.
 Art. 20 *
 1
 Les émoluments perçus par l’Autorité bernoise de surveillance des institutions
-de prévoyance et des fondations sont régis par le règlement du 21 octobre
-2011 fixant les émoluments de l’Autorité bernoise de surveillance des
-institutions de prévoyance et des fondations1).
+de prévoyance et des fondations sont régis par le règlement du 20 août
+2014 fixant les émoluments de l’Autorité bernoise de surveillance des institutions de prévoyance et des fondations (REmo ABSPF)1). *
 2
 
-Les émoluments perçus par la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques sont régis par l’ordonnance du 22
-février 1995 fixant les émoluments de l’administration cantonale (ordonnance
-sur les émoluments; OEmo)2).
+Les émoluments perçus par la Direction de l’intérieur et de la justice sont régis par l’ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (ordonnance sur les émoluments; OEmo) 2). *
 3
 
 Les émoluments perçus par les autorités communales sont déterminés dans
 un règlement communal. Si la commune ne fixe pas ses émoluments, le tarif
-prévu par le règlement fixant les émoluments de l’Autorité bernoise de
-surveillance des institutions de prévoyance et des fondations est applicable.
+prévu par le règlement fixant les émoluments de l’Autorité bernoise de surveillance des institutions de prévoyance et des fondations est applicable.
 
 1)
-
 2)
 
-Abrogé par R du 20. 8. 2014 fixant les émoluments de l'Autorité bernoise de surveillance des
-institutions de prévoyance et des fondations (REmo ABSPF); RSB 212.223.3
+RSB 212.223.3
 RSB 154.21
 
 212.223.1
@@ -426,13 +391,10 @@ Les actes législatifs suivants sont modifiés:
 
 Ordonnance du 11 août 1993 sur les feuilles officielles d’avis des districts
 (OFOA):1)
-Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la
-Direction de la justice, des affaires communales et des affaires
-ecclésiastiques (ordonnance d’organisation JCE; OO JCE): 2)
+Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (ordonnance d’organisation JCE; OO JCE):2)
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments; OEmo): 3)
-Ordonnance du 18 octobre 2000 sur l’exonération de l’impôt des
-personnes morales (OEI):4)
+cantonale (ordonnance sur les émoluments; OEmo):3)
+Ordonnance du 18 octobre 2000 sur l’exonération de l’impôt des personnes morales (OEI):4)
 
 Art. 22
 Abrogation d’un acte législatif
@@ -480,9 +442,11 @@ Décision
 26.10.2011
 26.10.2011
 26.10.2011
+02.09.2020
+02.09.2020
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.11.2010
 01.11.2010
@@ -494,6 +458,9 @@ vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -512,8 +479,14 @@ Art. 17 al. 1
 Art. 17 al. 2
 Art. 19 al. 1
 Art. 20
+Art. 12 al. 1, b
+Art. 20 al. 1
+Art. 20 al. 2
 
 première version
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -536,6 +509,9 @@ modifié
 11-129
 11-129
 11-129
+20-088
+20-088
+20-088
 
 212.223.1
 
@@ -550,6 +526,7 @@ Texte législatif
 Art. 10 al. 2
 Art. 12 al. 1, a
 Art. 12 al. 1, b
+Art. 12 al. 1, b
 Art. 13 al. 1, b
 Art. 17 al. 1
 Art. 17 al. 2
@@ -557,11 +534,14 @@ Art. 17 al. 2, g
 Art. 17 al. 2, h
 Art. 19 al. 1
 Art. 20
+Art. 20 al. 1
+Art. 20 al. 2
 
 21.10.2009
 26.10.2011
 26.10.2011
 26.10.2011
+02.09.2020
 25.08.2010
 26.10.2011
 26.10.2011
@@ -569,13 +549,15 @@ Art. 20
 25.08.2010
 26.10.2011
 26.10.2011
+02.09.2020
+02.09.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2010
 01.01.2012
 01.01.2012
 01.01.2012
+01.11.2020
 01.11.2010
 01.01.2012
 01.01.2012
@@ -583,6 +565,8 @@ vigueur
 01.11.2010
 01.01.2012
 01.01.2012
+01.11.2020
+01.11.2020
 
 Modification
 
@@ -599,11 +583,15 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
 09-127
 11-129
 11-129
 11-129
+20-088
 10-68
 11-129
 11-129
@@ -611,3 +599,5 @@ modifié
 10-68
 11-129
 11-129
+20-088
+20-088
