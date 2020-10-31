@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101175/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202011/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur la préservation des bases naturelles de la vie et des paysages *
 (OPBNP)
-du 05.11.1997 (état au 01.01.2020)
+du 05.11.1997 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 41, 44, 45 et 51 de la loi cantonale du 16 juin 1997 sur l'agriculture (LCAB)1),
@@ -165,41 +165,7 @@ respect des prescriptions pour la réalisation de travaux de terrassement;
 réalisation de mesures de remise en culture.
 
 3…*
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
-
-Art. 5 *
-
-…
-
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
+Art. 3–11 * …
 
 4 Promotion de la biodiversité et de la qualité du paysage *
 4.1 Subventions à la mise en réseau *
@@ -212,33 +178,20 @@ l’octroi de subventions fédérales au sens de l'article 61 de l’ordonnance 
 
 Les subventions ne sont versées qu'à des exploitants et exploitantes qui ont
 droit à des contributions à la biodiversité selon l'OPD. *
-
-1)
-
-RS 910.13
-
-5
-
-910.112
-
 Art. 13 *
 Parcelles et objets donnant droit à subvention
 1
 Donnent droit à subvention les surfaces et objets de promotion de la biodiversité au sens de l'article 62, alinéa 1 OPD s'ils *
 a
 b
-c*
-d*
-e
-f*
 
 font partie de la surface agricole utile,
 sont aménagés et exploités selon les directives d'un projet de mise en réseau approuvé,
+c–d *
 …
-…
+e
 ne se situent pas dans la zone à bâtir,
-ont été déclarés en tant que surfaces ou objets de promotion de la biodiversité lors du recensement des données agricoles de l'année en cours.
-
+f * ont été déclarés en tant que surfaces ou objets de promotion de la biodiversité lors du recensement des données agricoles de l'année en cours.
 Art. 14 *
 
 Projet de mise en réseau
@@ -246,26 +199,21 @@ Projet de mise en réseau
 1
 Un projet de mise en réseau est un projet qui définit, pour un périmètre de
 projet donné, la continuité spatiale et l'exploitation ciblées de surfaces et d'objets de promotion de la biodiversité, conformément à l'OPD. *
-2
+1)
 
-…*
+RS 910.13
 
-3
+5
+2–4
 
-…*
-
-4
-
+910.112
 …*
 
 Art. 15 *
-1
+1–2
 …*
-2
 
 2. Directives *
-
-…*
 
 3
 
@@ -279,11 +227,6 @@ et en les consultant. *
 
 La teneur des projets de mise en réseau doit être harmonisée avec celle des
 plans et concepts nationaux et cantonaux existants. *
-
-910.112
-
-6
-
 3
 
 L'OAN peut édicter des directives formelles relatives à l'harmonisation de la
@@ -313,6 +256,11 @@ les tâches qui lui incombent.
 
 Les autres tâches incombant au SCR sont définies, le cas échéant, dans la
 convention de prestations conclue entre ce dernier et l'OAN.
+
+910.112
+
+6
+
 Art. 15c * 3b. Organisation du SCR
 1
 Chaque périmètre de projet dispose d'un SCR. Ce dernier doit compter au
@@ -327,11 +275,6 @@ conférence régionale, la région d'aménagement ou le parc naturel régional.
 3
 
 L'OAN dispose d'un siège permanent au sein du SCR. Ce siège peut être délégué à un spécialiste approprié.
-
-7
-
-910.112
-
 4
 
 L'OAN peut convoquer un groupe de suivi du SCR; la convocation est impérative sur proposition d'au moins un tiers des membres du SCR. Composé de
@@ -348,11 +291,7 @@ Art. 16 *
 1
 Les plans directeurs en vigueur ayant exclusivement pour objet des projets de
 mise en réseau selon l'OPD seront abrogés le 1er janvier 2017. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -368,6 +307,11 @@ Si le bilan prévu à l’alinéa 1 établit que les objectifs de réalisation d
 d’après l'annexe 4, lettre B, chiffre 2 OPD ne peuvent pas être atteints à 80
 pour cent au moins, l'OAN modifie le projet de mise en réseau à la fin de la hui tième année civile, ou l’abandonne. Dans des cas motivés, il est possible de
 déroger à cette règle conformément à l'annexe 4, lettre B, chiffre 5 OPD. *
+
+7
+
+910.112
+
 3
 
 Si le projet de mise en réseau n'est pas abandonné, il continue d'exister pour
@@ -381,10 +325,6 @@ l'annexe 4, lettre B, chiffre 4.3 OPD. *
 5
 
 …*
-
-910.112
-
-8
 
 Art. 17a * Recours à des consultants ou consultantes *
 1
@@ -424,30 +364,26 @@ Après le terme de la période de réalisation du projet de mise en réseau, les
 exploitants et exploitantes peuvent décider s'il convient de maintenir la surface
 ou l'objet comme élément de mise en réseau pour la prochaine période de réalisation. *
 3
-4
 
 …*
+
+910.112
+
+8
+
+4
 
 En cas de réduction des taux des subventions ou de modification importante
 des conditions et modalités fixées par l'OAN ou l'OFAG au détriment des exploitants et exploitantes, ces derniers peuvent reprendre les modifications ou
 désinscrire les surfaces et objets concernés et renoncer ainsi aux subventions
 à la mise en réseau. *
-
-9
-
-910.112
-
 Art. 20 *
 Demande
 1
 Au moment du recensement au jour de référence de l'année pour laquelle la
 subvention à la mise en réseau est demandée pour la première fois, les exploitants et exploitantes doivent faire parvenir à l'OAN une demande électronique
 de subvention par le biais du système cantonal d'information agricole. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -476,44 +412,16 @@ les conditions et le cadre régissant l’octroi des contributions sont régis, 
 
 Les contributions ne doivent pas excéder les taux fixés à l’annexe 7, chiffre
 4.1 OPD.
-Art. 20b *
+Art. 20b–20h *
 
 …
 
-Art. 20c *
-
-…
-
-Art. 20d *
-
-…
-
-Art. 20e *
-
-…
+9
 
 910.112
 
-10
-
-Art. 20f *
-
-…
-
-Art. 20g *
-
-…
-
-Art. 20h *
-
-…
-
 4.3 Contrôle et versement des subventions *
-Art. 20i *
-
-…
-
-Art. 20k *
+Art. 20i–20k *
 
 …
 
@@ -546,26 +454,13 @@ L’OAN verse les subventions dans le cadre du crédit approuvé. *
 Si le crédit budgété se révèle insuffisant, les contributions à la qualité du paysage sont, exception faite des contributions d’investissement uniques, réduites
 de manière linéaire et les subventions à la mise en réseau sont limitées aux
 surfaces et objets déjà soutenus l’année précédente. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
 Art. 20n * Réduction, refus, remboursement
 1
 L'OAN peut réduire, refuser des subventions ou en demander le remboursement lorsque les conditions de l'article 105 OPD sont remplies. *
-
-1)
-
-RS 910.15
-
-11
-
-910.112
-
 2
 
 Si les conditions temporelles ne peuvent pas être respectées en raison d'un
@@ -575,6 +470,15 @@ changement d'exploitant ou d'exploitante, il ne sera pas exigé de remboursement
 Si le projet de mise en réseau (art. 17, al. 2 et 3) ou de qualité du paysage est
 abandonné, les subventions seront versées jusqu’au moment de l’abandon; il
 ne sera pas exigé de remboursement pour les prestations déjà fournies. *
+
+1)
+
+RS 910.15
+
+910.112
+
+10
+
 4
 
 Si des exploitants ou exploitantes renoncent à des subventions à la mise en
@@ -590,47 +494,55 @@ Art. 21
 Organes d’exécution *
 1
 Afin de protéger les plantes agricoles cultivées et les surfaces affectées à
-l’agriculture contre les organismes nuisibles, l’OAN gère une Station phytosanitaire qui exécute la législation fédérale sur la protection des végétaux ainsi
-que, dans le domaine des produits phytosanitaires, la législation fédérale sur
-les produits chimiques, l’agriculture et la protection de l’environnement. *
+l’agriculture contre les organismes nuisibles, l’OAN gère une Station phytosanitaire qui exécute les dispositions cantonales sur la protection des plantes dans
+l'agriculture, la législation fédérale sur la santé des végétaux ainsi que, dans le
+domaine des produits phytosanitaires, la législation fédérale sur les produits
+chimiques, l’agriculture et la protection de l’environnement. *
 2
 
-Les mesures de lutte contre le feu bactérien suivantes, indemnisées selon
-l’article 26b, incombent aux communes: *
-a
-
-information de la population sur l’obligation d’annoncer, les interlocuteurs,
-la situation phytosanitaire, les mesures et la procédure de lutte;
+Les communes sont notamment chargées d'effectuer, contre indemnisation
+selon l'article 26b, les tâches suivantes de surveillance, de prévention et de
+lutte contre les organismes nuisibles particulièrement dangereux: *
+a * information de la population ;
 b
 réception et traitement des annonces de soupçon d’infection;
-c
-éloignement et élimination des plantes ou parties de plantes infectées;
-d
-désignation des objets protégés et conclusion de contrats d’exploitation;
-e
-surveillance du territoire;
-f
-rapport et décompte des indemnisations à la Station phytosanitaire selon
+c–d *
+…
+e * surveillance du territoire selon les instructions de la Station phytosanitaire;
+e1 * mise en œuvre des mesures nécessaires selon les instructions de la Station phytosanitaire;
+f * rapport et décompte des indemnisations à la Station phytosanitaire selon
 l’article 26b.
 3
 L'OAN peut confier des tâches déterminées à d'autres personnes et organisations et les indemniser à ce titre. *
 4
 
-Pour surveiller l’état de santé des plantes cultivées et les dangers pesant sur
-les surfaces affectées à l’agriculture, les collaborateurs et collaboratrices de
-l’OAN et des communes sont en tout temps habilités à accéder sans préavis
-aux biens-fonds. *
+…*
+
+Art. 21a * Directives
+1
+Après consultation des associations communales, l'OAN peut édicter des directives internes à l'administration basées sur les consignes fédérales en vue
+de l'exécution des tâches selon l'article 21, alinéa 2.
+
+11
 
 910.112
 
-12
+Art. 21b * Droit de s'informer et droit d'accès
+1
+Pour surveiller l’état de santé des plantes cultivées et la dangerosité d'une situation ainsi que pour réaliser des contrôles portant sur les mesures ordonnées, les organes chargés des mesures relatives à la santé des végétaux sont
+habilités à requérir des informations et à accéder aux biens-fonds concernés.
+2
+
+Il convient de leur garantir également l'accès aux bâtiments sur préavis.
 
 Art. 22
 Déclaration obligatoire
 1
-Les exploitants et exploitantes qui constatent sur leur bien-fonds ou un bienfonds voisin la présence d'organismes nuisibles particulièrement dangereux
-soumis selon les dispositions des législations fédérale ou cantonale à une déclaration obligatoire sont tenus de le signaler à la Station phytosanitaire, à la
-Station des cultures fruitières ou à l’INFORAMA. *
+Toute personne soupçonnant ou constatant la présence d'organismes nuisibles soumis à une déclaration obligatoire selon les dispositions de la législation fédérale ou cantonale est tenue de le signaler au plus vite à la Station phy tosanitaire. *
+2
+
+La Station phytosanitaire transmet la déclaration à la division forestière
+concernée si des surfaces forestières sont touchées. *
 Art. 22a *
 
 Organismes nuisibles
@@ -660,56 +572,18 @@ l'alinéa 1 doivent enlever et détruire les organismes nuisibles visés; au cas
 la parcelle n'est pas exploitée, ces mesures doivent être prises par les proprié taires. *
 3
 
-La Station phytosanitaire fixe à cette fin un délai approprié.
+La Station phytosanitaire fixe à cette fin un délai approprié. *
+
+910.112
+
+12
 
 4
 
 Si des règles d'exploitation selon la législation sur l'agriculture sont applicables aux parcelles concernées, elles doivent être respectées.
 Art. 23 *
-3. Lutte contre le feu bactérien
-1
-La lutte contre le feu bactérien a en priorité pour objet les objets protégés et
-l’espace qui les entoure dans un rayon de 500 mètres; les objets protégés sont
-notamment:
-a
-b
 
-les cultures commerciales de fruits à pépins,
-les pépinières avec des plantes hôtes du feu bactérien,
-
-13
-
-910.112
-
-c
-
-les vergers d’arbres fruitiers à pépins haute-tige particulièrement précieux.
-La culture et la plantation des plantes hôtes du feu bactérien particulièrement
-susceptibles d’être infectées, visées à l’annexe 1, sont interdites sur tout le territoire cantonal.
-2
-
-3
-
-A des fins de prévention, la Station phytosanitaire peut
-
-a
-
-fixer, en accord avec le vétérinaire cantonal ou la vétérinaire cantonale et
-les associations d’apiculteurs et apicultrices, des restrictions de temps et
-de lieu pour le déplacement de colonies d’abeilles,
-b
-décider un arrachage préventif du Cotonéaster (cotonéaster à feuilles entières, alisier nain).
-4
-L’OAN peut édicter des directives internes à l’administration après consultation des associations communales, concernant notamment
-a
-b
-c
-d
-
-la délimitation des objets protégés,
-la surveillance du territoire,
-les rapports,
-les demandes et les décomptes.
+…
 
 Art. 24
 
@@ -720,15 +594,13 @@ Lorsque le versement de subventions fédérales est soumis à la condition que
 des subventions cantonales soient accordées, le canton peut se contenter de
 verser la prestation minimale définie dans la législation fédérale.
 Art. 25
-
-2. Contributions à la prévention, à la lutte et aux plantations de
-remplacement *
+2. Contributions à la prévention et à la lutte *
 1
 Le canton peut subventionner les frais de la prévention et de la lutte contre
 les organismes nuisibles si *
 a
 b
-c
+c*
 
 la campagne cause des frais particulièrement élevés;
 des projets collectifs particulièrement coûteux sont menés à bien ou
@@ -744,14 +616,10 @@ les objets dont la valeur a été réduite ou perdue suite à des mesures de dé
 
 …*
 
-910.112
-
-14
-
 Art. 26
 3. Demandes de subvention
 1
-Les demandes de subvention doivent être déposées à la Station phytosanitaire avant la mise en œuvre de la mesure.
+Les demandes de subvention doivent être déposées à la Station phytosanitaire avant la mise en œuvre de la mesure. *
 2
 
 …*
@@ -764,39 +632,29 @@ plus tard dans l'année qui suit la mise en œuvre de la mesure qui les a causé
 Art. 26a * 4. Versement des subventions
 1
 L’OAN verse les subventions selon les articles 24 et 25 dans le cadre du cré dit approuvé.
+
+13
+
+910.112
+
 2
 
 Si le crédit approuvé s’avère insuffisant, la préférence sera donnée aux surfaces et objets subventionnés par la Confédération, pour autant que le versement de subventions cantonales constitue une condition préalable à l’octroi de
 subventions fédérales.
 Art. 26b *
+1–2
+…*
 
-Indemnisation des mesures de lutte des communes contre le feu
-bactérien
-1
-Les indemnités forfaitaires suivantes peuvent être accordées pour les frais
-d’éloignement, complet ou au niveau du sol, des plantes infectées auquel l’exploitant ou l’exploitante procède lui-même ou elle-même en accord avec la personne chargée du contrôle par la commune:
-a
-b
-c
+Indemnisation des tâches communales *
 
-selon la circonférence, de 50 à 300 francs par arbre,
-40 francs par arbuste,
-12,50 francs par mètre carré de plantes tapissantes.
-2
-Les charges des communes en personnel pour les contrôles et les mesures
-de lutte sont indemnisées par un montant forfaitaire compris entre 25 et 50
-francs au plus par heure, selon les exigences requises de la part du personnel
-employé; les taux d’indemnisation des frais sont définis selon l’article 6, alinéa
-1 de l’ordonnance fédérale du 6 décembre 1994 concernant les aides financières pour les indemnités versées en vertu de la loi sur l’agriculture (ordonnance sur les indemnités dans l’agriculture)1).
+2a
 
-1)
+Les charges en personnel supportées par les communes pour les mesures
+de surveillance, de prévention et de lutte sont indemnisées selon le forfait journalier prévu par la législation fédérale. *
+2b
 
-RS 916.013
-
-15
-
-910.112
-
+Les mesures de lutte prises par les exploitants et exploitantes eux-mêmes
+d'entente avec le personnel de contrôle de la commune bénéficient d'une indemnisation de même ampleur. Le décompte est effectué par la commune. *
 3
 
 Les dépenses en machines supportées par les communes et par les personnes mandatées par elles sont indemnisées en fonction des coûts d’intervention, qui doivent être calculés selon le prix d’acquisition, la durée d’utilisation, la mise à contribution annuelle et les frais d’exploitation de la machine
@@ -809,9 +667,9 @@ Les stations de fécondation destinées à l'apiculture peuvent être mises sous
 protection sur demande des organismes responsables.
 2
 
-Le Service de l'apiculture peut ordonner les mesures de protection suivantes:
-
 a
+
+Le Service de l'apiculture peut ordonner les mesures de protection suivantes:
 
 Deux zones de protection sont établies autour des stations de fécondation
 A:
@@ -826,6 +684,11 @@ où seules des colonies d'abeilles de même race que celle de la station
 sont admises.
 3
 Le Service de l'apiculture publie ses mesures de protection dans la Feuille officielle cantonale et la Feuille officielle d'avis correspondante.
+
+910.112
+
+14
+
 Art. 26d *
 
 Procédure
@@ -839,11 +702,6 @@ Art. 26e * 2. Commission spécialisée
 1
 L'OAN peut nommer une commission spécialisée pour l'examen matériel
 préalable des demandes.
-
-910.112
-
-16
-
 2
 
 Les organisations d'élevage d'abeilles de race actives dans le canton, les organisations faîtières des sociétés apicoles des deux régions linguistiques ainsi
@@ -875,6 +733,11 @@ que la biodiversité et des paysages traditionnels précieux risquent d’être
 perdus.
 2
 Pour autant que le droit cantonal n’en dispose pas autrement, la réglementation fédérale selon l’OPD s’applique pour le versement des subventions à l’exploitation.
+
+15
+
+910.112
+
 Art. 28 *
 Personnes ayant droit aux subventions
 1
@@ -891,11 +754,7 @@ L’OAN fixe les régions prioritaires (art. 27, al. 1, lit. a), ainsi que les t
 subventionnement par hectare et par an y relatifs. Les régions prioritaires sont
 définies en fonction de l’impact social du changement structurel sur la base de
 critères économiques régionaux, démographiques et agricoles. *
-
-17
 3
-
-910.112
 
 …*
 
@@ -932,6 +791,10 @@ Contrôle de l’exploitation
 L’OAN intègre le contrôle de l’exploitation aux contrôles de droit public selon
 la législation fédérale sur l’agriculture.
 
+910.112
+
+16
+
 7 Dommages causés par les éléments
 Art. 33
 1
@@ -943,11 +806,6 @@ Les subventions cantonales ne sont versées que si le même sinistre donne
 droit à une subvention du Fonds suisse de secours en cas de dommages non
 assurables causés par les éléments, et si moins de 90 pour cent de l'ampleur
 déterminante du dommage ont été couverts.
-
-910.112
-
-18
-
 3
 
 L'ampleur déterminante du dommage et la procédure d'estimation sont régies
@@ -974,6 +832,11 @@ Il garantit l’accès des exploitants et des exploitantes aux données qu’ils
 saisies pour leur exploitation et aux décisions qui leur ont été notifiées au
 moyen des données d’accès qui leur ont été fournies en vue de la demande de
 paiements directs.
+
+17
+
+910.112
+
 3
 
 Il peut créer à l’attention de ses propres services et des services suivants un
@@ -990,7 +853,6 @@ f*
 g
 h
 i*
-k*
 
 l’Office des affaires communales et de l’organisation du territoire,
 l’Office des eaux et des déchets,
@@ -1000,16 +862,10 @@ la Fondation Rurale Interjurassienne,
 les SCR,
 les organisations de contrôle,
 les préfectures,
-le Service juridique de la Direction de l’économie publique,
-les consultants ou consultantes auxquels l'OAN fait appel pour les projets
+le Service juridique de la Direction de l’économie, de l'énergie et de l'environnement,
+k * les consultants ou consultantes auxquels l'OAN fait appel pour les projets
 de mise en réseau et de qualité du paysage.
-
-19
-
-910.112
-
 4
-
 L’OAN dresse une liste de tous les droits d’accès attribués nommément à des
 personnes internes et externes à l’office.
 5
@@ -1024,62 +880,47 @@ Les décisions relatives aux subventions selon les articles 20m et 31 peuvent
 2
 
 Les autres décisions et les décisions sur opposition peuvent être contestées
-par voie de recours auprès de la Direction de l’économie publique. *
+par voie de recours auprès de la Direction de l’économie, de l'énergie et de
+l'environnement. *
 3
 
-Les décisions rendues par la Direction de l'économie publique au sujet des
-subventions fédérales peuvent être contestées par voie de recours auprès du
-Tribunal administratif fédéral. *
+Les décisions rendues par la Direction de l'économie, de l'énergie et de l'environnement au sujet des subventions fédérales peuvent être contestées par
+voie de recours auprès du Tribunal administratif fédéral. *
 4
 
 La procédure cantonale de recours est régie au surplus par les dispositions
 de la loi du 23 mai 1989 sur la procédure et la juridiction administratives 2).
+1)
+2)
+
+Ancien alinéa 3
+RSB 155.21
+
+910.112
+
+18
 
 9 Dispositions transitoires et finales
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
+Art. 36–39 *
 
 …
 
 Art. 40
 Modification d'un acte législatif
 1
-L'ordonnance du 4 juillet 1990 sur la protection du sol 3) est modifiée comme
+L'ordonnance du 4 juillet 1990 sur la protection du sol 1) est modifiée comme
 suit:
 Art. 41
 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 1.
-
-1)
-2)
-3)
-
-ordonnance du 13 avril 1983 fixant les subsides ordinaires à prélever sur
-le fonds des dommages causés par les éléments,
-Ancien alinéa 3
-RSB 155.21
-Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
-
-910.112
 2.
 3.
 4.
 
-20
-
+ordonnance du 13 avril 1983 fixant les subsides ordinaires à prélever sur
+le fonds des dommages causés par les éléments,
 ordonnance du 13 octobre 1982 sur les contributions à l'exploitation,
 ordonnance du 12 juillet 1972 concernant la protection des cultures contre
 les organismes des espèces végétales et animales constituant un danger
@@ -1107,6 +948,14 @@ ait également eu lieu avant cette même date.
 T2 … *
 Art. T2-1 * …
 
+1)
+
+Abrogée par O du 29. 10. 2008 sur l'organisation et les tâches de la Direction des travaux publics, des transports et de l'énergie (O d'organisation TTE, OO TTE); RSB 152.221.191
+
+19
+
+910.112
+
 T3 … *
 Art. T3-1 * …
 
@@ -1119,13 +968,6 @@ Art. T5-1 *
 Si l'ordonnance du Département fédéral de l'économie (DFE) du 15 avril 2002
 sur les végétaux interdits1) ne contient pas déjà des interdictions de cultiver et
 de planter, l'interdiction de cultiver et de planter selon l'article 23, alinéa 2 s'applique à partir du 1er juin 2010.
-1)
-
-RS 916.205.1
-
-21
-
-910.112
 
 T6 Disposition transitoire de la modification du 14.12.2016 *
 Art. T6-1 *
@@ -1142,35 +984,24 @@ Art. T7-1 *
 L'article 2, alinéas 1 et 2, lettres a1, d, e et f ainsi que les articles 2c à 2e sont
 applicables à partir du 1er juillet 2020.
 
-A1 Annexe 1: à l'article 23 *
-Art. A1-1 * Plantes hôtes du feu bactérien(Erwinia amylovora)particulièrement susceptibles d'être infectées
-1
+A1 … *
+Art. A1-1 * …
 
-a
-b
-c
-d
-e
-f
-g
+1)
 
-Chaenomeles (cognassier du Japon)
-Cotoneaster (cotonéaster à feuilles entières, alisier nain)
-Crataegus (aubépine)
-Eriobotrya (bibacier)
-Photinia davidiana et Photinia nussia (stranvaesia)
-Pyracantha (buisson ardent)
-Ornements des espèces Cydonia (cognassier) et Pyrus (poirier)
+RS 916.205.1
 
+910.112
 Berne, le 5 novembre 1997
 
+20
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 
-910.112
+21
 
-22
+910.112
 
 Tableau des modifications par date de décision
 Décision
@@ -1391,7 +1222,7 @@ abrogé
 06-109
 06-109
 
-23
+910.112
 Décision
 18.10.2006
 18.10.2006
@@ -1438,7 +1269,7 @@ Décision
 12.03.2008
 12.03.2008
 
-910.112
+22
 Entrée en vigueur
 01.01.2007
 01.01.2007
@@ -1626,7 +1457,7 @@ modifié
 08-39
 08-39
 
-910.112
+23
 Décision
 12.03.2008
 12.03.2008
@@ -1673,7 +1504,7 @@ Décision
 30.04.2014
 30.04.2014
 
-24
+910.112
 Entrée en vigueur
 01.06.2008
 01.06.2008
@@ -1861,7 +1692,7 @@ modifié
 14-47
 14-47
 
-25
+910.112
 Décision
 30.04.2014
 30.04.2014
@@ -1908,7 +1739,7 @@ Décision
 14.12.2016
 14.12.2016
 
-910.112
+24
 Entrée en vigueur
 01.01.2014
 01.01.2014
@@ -2096,7 +1927,7 @@ titre modifié
 17-001
 17-001
 
-910.112
+25
 Décision
 14.12.2016
 14.12.2016
@@ -2142,7 +1973,7 @@ Décision
 14.11.2018
 14.11.2018
 
-26
+910.112
 Entrée en vigueur
 01.01.2017
 01.01.2017
@@ -2326,10 +2157,10 @@ introduit
 18-079
 18-079
 
-27
+910.112
 Décision
 
-910.112
+26
 
 24.04.2019
 
@@ -2347,6 +2178,36 @@ Entrée en vigueur
 23.10.2019
 23.10.2019
 23.10.2019
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
 
 01.01.2020
 01.01.2020
@@ -2359,6 +2220,36 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -2378,6 +2269,36 @@ Art. 2d
 Art. 2e
 Titre T7
 Art. T7-1
+Art. 21 al. 1
+Art. 21 al. 2
+Art. 21 al. 2, a
+Art. 21 al. 2, c
+Art. 21 al. 2, d
+Art. 21 al. 2, e
+Art. 21 al. 2, e1
+Art. 21 al. 2, f
+Art. 21 al. 3
+Art. 21 al. 4
+Art. 21a
+Art. 21b
+Art. 22 al. 1
+Art. 22 al. 2
+Art. 22b al. 1
+Art. 22b al. 3
+Art. 23
+Art. 25
+Art. 25 al. 1, c
+Art. 26 al. 1
+Art. 26b
+Art. 26b al. 1
+Art. 26b al. 2
+Art. 26b al. 2a
+Art. 26b al. 2b
+Art. 34 al. 3, i
+Art. 35 al. 2
+Art. 35 al. 3
+Titre A1
+Art. A1-1
 
 modifié
 
@@ -2394,6 +2315,36 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+titre modifié
+abrogé
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+abrogé
 
 19-059
 19-059
@@ -2406,10 +2357,40 @@ introduit
 19-059
 19-059
 19-059
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+
+27
 
 910.112
-
-28
 
 Tableau des modifications par disposition
 Elément
@@ -2630,9 +2611,9 @@ modifié
 03-84
 14-47
 
-29
-
 910.112
+
+28
 
 Elément
 
@@ -2868,9 +2849,9 @@ modifié
 17-001
 14-47
 
-910.112
+29
 
-30
+910.112
 
 Elément
 
@@ -3106,9 +3087,9 @@ abrogé
 11-64
 11-64
 
-31
-
 910.112
+
+30
 
 Elément
 
@@ -3138,26 +3119,26 @@ Art. 20n al. 5
 Art. 20n al. 5
 Art. 21
 Art. 21 al. 1
+Art. 21 al. 1
 Art. 21 al. 2
+Art. 21 al. 2
+Art. 21 al. 2, a
+Art. 21 al. 2, c
+Art. 21 al. 2, d
+Art. 21 al. 2, e
+Art. 21 al. 2, e1
+Art. 21 al. 2, f
+Art. 21 al. 3
 Art. 21 al. 3
 Art. 21 al. 3
 Art. 21 al. 4
+Art. 21 al. 4
+Art. 21a
+Art. 21b
 Art. 22 al. 1
+Art. 22 al. 1
+Art. 22 al. 2
 Art. 22a
-Art. 22b
-Art. 22b al. 1
-Art. 22b al. 2
-Art. 23
-Art. 25
-Art. 25 al. 1
-Art. 25 al. 3
-Art. 25 al. 4
-Art. 26 al. 2
-Art. 26a
-Art. 26b
-Titre 5a.
-Art. 26c
-Art. 26d
 
 18.10.2006
 18.10.2006
@@ -3183,26 +3164,26 @@ Art. 26d
 14.12.2016
 12.03.2008
 30.04.2014
+09.09.2020
 12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
 22.10.2003
 18.10.2006
+09.09.2020
 12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
 18.10.2006
+09.09.2020
+09.09.2020
 18.10.2006
-03.09.2003
-18.10.2006
-18.10.2006
-12.03.2008
-12.03.2008
-12.09.2001
-12.09.2001
-12.03.2008
-18.10.2006
-18.10.2006
-12.03.2008
-14.11.2018
-14.11.2018
-14.11.2018
 
 Entrée en vigueur
 01.01.2007
@@ -3229,26 +3210,26 @@ Entrée en vigueur
 01.01.2017
 01.06.2008
 01.01.2014
+01.11.2020
 01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2004
 01.01.2007
+01.11.2020
 01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2007
+01.11.2020
+01.11.2020
 01.01.2007
-01.10.2003
-01.01.2007
-01.01.2007
-01.06.2008
-01.06.2008
-01.12.2001
-01.12.2001
-31.12.2013
-01.01.2007
-01.01.2007
-01.06.2008
-01.01.2019
-01.01.2019
-01.01.2019
 
 Modification
 
@@ -3282,22 +3263,22 @@ modifié
 modifié
 modifié
 modifié
-modifié
+abrogé
+abrogé
 modifié
 introduit
 modifié
 modifié
 modifié
-titre modifié
 modifié
 modifié
 abrogé
-abrogé
 introduit
 introduit
+modifié
+modifié
 introduit
-introduit
-introduit
+modifié
 
 06-109
 06-109
@@ -3323,35 +3304,60 @@ introduit
 17-001
 08-39
 14-47
+20-090
 08-39
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
 03-97
 06-109
+20-090
 08-39
+20-090
+20-090
+20-090
 06-109
+20-090
+20-090
 06-109
-03-84
-06-109
-06-109
-08-39
-08-39
-01-69
-01-69
-08-39
-06-109
-06-109
-08-39
-18-079
-18-079
-18-079
+
+31
 
 910.112
-
-32
 
 Elément
 
 Décision
 
+Art. 22b
+Art. 22b al. 1
+Art. 22b al. 1
+Art. 22b al. 2
+Art. 22b al. 3
+Art. 23
+Art. 23
+Art. 25
+Art. 25
+Art. 25 al. 1
+Art. 25 al. 1, c
+Art. 25 al. 3
+Art. 25 al. 4
+Art. 26 al. 1
+Art. 26 al. 2
+Art. 26a
+Art. 26b
+Art. 26b
+Art. 26b al. 1
+Art. 26b al. 2
+Art. 26b al. 2a
+Art. 26b al. 2b
+Titre 5a.
+Art. 26c
+Art. 26d
 Art. 26e
 Art. 26f
 Art. 27
@@ -3371,32 +3377,32 @@ Art. 31
 Art. 32
 Art. 33 al. 4
 Art. 34
-Art. 34 al. 3
-Art. 34 al. 3, f
-Art. 34 al. 3, f
-Art. 34 al. 3, i
-Art. 34 al. 3, k
-Art. 34 al. 5
-Art. 35 al. 1
-Art. 35 al. 2
-Art. 35 al. 3
-Art. 36
-Art. 37
-Art. 38
-Art. 39
-Titre T1
-Art. T1-1
-Titre T2
-Titre T2
-Art. T2-1
-Art. T2-1
-Titre T3
-Titre T3
-Art. T3-1
-Art. T3-1
-Art. T3-1 al. 1
-Art. T3-1 al. 4
 
+03.09.2003
+18.10.2006
+09.09.2020
+18.10.2006
+09.09.2020
+12.03.2008
+09.09.2020
+12.03.2008
+09.09.2020
+12.09.2001
+09.09.2020
+12.09.2001
+12.03.2008
+09.09.2020
+18.10.2006
+18.10.2006
+12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+14.11.2018
+14.11.2018
+14.11.2018
 14.11.2018
 14.11.2018
 18.10.2006
@@ -3416,33 +3422,33 @@ Art. T3-1 al. 4
 18.10.2006
 22.10.2003
 29.06.2011
-30.04.2014
-30.04.2014
-14.12.2016
-14.12.2016
-14.12.2016
-18.10.2006
-18.10.2006
-18.10.2006
-18.10.2006
-12.03.2008
-12.03.2008
-12.03.2008
-03.09.2003
-27.01.1999
-27.01.1999
-12.09.2001
-14.12.2016
-12.09.2001
-14.12.2016
-03.09.2003
-14.12.2016
-03.09.2003
-14.12.2016
-22.10.2003
-22.10.2003
 
 Entrée en vigueur
+01.10.2003
+01.01.2007
+01.11.2020
+01.01.2007
+01.11.2020
+01.06.2008
+01.11.2020
+01.06.2008
+01.11.2020
+01.12.2001
+01.11.2020
+01.12.2001
+31.12.2013
+01.11.2020
+01.01.2007
+01.01.2007
+01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2019
+01.01.2019
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2007
@@ -3462,37 +3468,37 @@ Entrée en vigueur
 01.01.2007
 01.01.2004
 01.08.2011
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.06.2008
-01.06.2008
-01.06.2008
-01.10.2003
-01.01.1999
-01.01.1999
-01.05.2001
-01.01.2017
-01.05.2001
-01.01.2017
-01.10.2003
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2004
-01.01.2004
 
 Modification
 
 Référence ROB
 
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+introduit
+introduit
+titre modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 modifié
 modifié
@@ -3509,34 +3515,34 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-abrogé
 modifié
 modifié
 
+03-84
+06-109
+20-090
+06-109
+20-090
+08-39
+20-090
+08-39
+20-090
+01-69
+20-090
+01-69
+08-39
+20-090
+06-109
+06-109
+08-39
+20-090
+20-090
+20-090
+20-090
+20-090
+18-079
+18-079
+18-079
 18-079
 18-079
 06-109
@@ -3556,40 +3562,43 @@ modifié
 06-109
 03-97
 11-64
-14-47
-14-47
-17-001
-17-001
-17-001
-06-109
-06-109
-06-109
-06-109
-08-39
-08-39
-08-39
-03-84
-99-18
-99-18
-01-69
-17-001
-01-69
-17-001
-03-84
-17-001
-03-84
-17-001
-03-97
-03-97
-
-33
 
 910.112
+
+32
 
 Elément
 
 Décision
 
+Art. 34 al. 3
+Art. 34 al. 3, f
+Art. 34 al. 3, f
+Art. 34 al. 3, i
+Art. 34 al. 3, i
+Art. 34 al. 3, k
+Art. 34 al. 5
+Art. 35 al. 1
+Art. 35 al. 2
+Art. 35 al. 2
+Art. 35 al. 3
+Art. 35 al. 3
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Titre T1
+Art. T1-1
+Titre T2
+Titre T2
+Art. T2-1
+Art. T2-1
+Titre T3
+Titre T3
+Art. T3-1
+Art. T3-1
+Art. T3-1 al. 1
+Art. T3-1 al. 4
 Titre T4
 Titre T4
 Art. T4-1
@@ -3601,8 +3610,38 @@ Art. T6-1
 Titre T7
 Art. T7-1
 Titre A1
+Titre A1
+Art. A1-1
 Art. A1-1
 
+30.04.2014
+30.04.2014
+14.12.2016
+14.12.2016
+09.09.2020
+14.12.2016
+18.10.2006
+18.10.2006
+18.10.2006
+09.09.2020
+18.10.2006
+09.09.2020
+12.03.2008
+12.03.2008
+12.03.2008
+03.09.2003
+27.01.1999
+27.01.1999
+12.09.2001
+14.12.2016
+12.09.2001
+14.12.2016
+03.09.2003
+14.12.2016
+03.09.2003
+14.12.2016
+22.10.2003
+22.10.2003
 18.10.2006
 14.12.2016
 18.10.2006
@@ -3614,9 +3653,39 @@ Art. A1-1
 23.10.2019
 23.10.2019
 12.03.2008
+09.09.2020
 12.03.2008
+09.09.2020
 
 Entrée en vigueur
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.11.2020
+01.01.2017
+01.01.2007
+01.01.2007
+01.01.2007
+01.11.2020
+01.01.2007
+01.11.2020
+01.06.2008
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.1999
+01.01.1999
+01.05.2001
+01.01.2017
+01.05.2001
+01.01.2017
+01.10.2003
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2004
+01.01.2004
 01.01.2007
 01.01.2017
 01.01.2007
@@ -3628,12 +3697,42 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.06.2008
+01.11.2020
 01.06.2008
+01.11.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -3645,8 +3744,38 @@ introduit
 introduit
 introduit
 introduit
+abrogé
 introduit
+abrogé
 
+14-47
+14-47
+17-001
+17-001
+20-090
+17-001
+06-109
+06-109
+06-109
+20-090
+06-109
+20-090
+08-39
+08-39
+08-39
+03-84
+99-18
+99-18
+01-69
+17-001
+01-69
+17-001
+03-84
+17-001
+03-84
+17-001
+03-97
+03-97
 06-109
 17-001
 06-109
@@ -3658,4 +3787,6 @@ introduit
 19-059
 19-059
 08-39
+20-090
 08-39
+20-090
