@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.321.2"
 title: "Verordnung betreffend das kantonale Grundbuch und die Einführung des schweizerischen Grundbuches"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121256/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201981/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21926"
 format: "pdf"
 ---
@@ -16,129 +16,19 @@ format: "pdf"
 Verordnung
 betreffend das kantonale Grundbuch und die Einführung des
 schweizerischen Grundbuches
-vom 09.12.1911 (Stand 01.01.2010)
+vom 09.12.1911 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 171 des Gesetzes vom 28. Mai 1911 1) betreffend die Einführung des schweizerischen Zivilgesetzbuches2), auf Antrag der Justizdirektion,
 beschliesst:
 
 1 ... *
-Art. 1 *
-
-…
-
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
-
-Art. 5 *
+Art. 1–5 *
 
 …
 
 2…*
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
-
-Art. 12 *
-
-…
-
-1)
-
-BSG 211.1
-SR 210
-* Änderungstabellen am Schluss des Erlasses
-II d 548 | II f 477
-2)
-
-215.321.2
-
-2
-
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
-
-…
-
-Art. 16 *
-
-…
-
-Art. 17 *
-
-…
-
-Art. 18 *
-
-…
-
-Art. 19 *
-
-…
-
-Art. 20 *
-
-…
-
-Art. 21 *
-
-…
-
-Art. 22 *
-
-…
-
-Art. 23 *
-
-…
-
-Art. 24 *
-
-…
-
-Art. 25 *
-
-…
-
-Art. 26 *
-
-…
+Art. 6–26 * …
 
 3 Die Anlage des schweizerischen Grundbuches
 Art. 27
@@ -159,9 +49,17 @@ Liegenschaftsverzeichnisse angefertigt werden.
 Die Organe der Gemeinden sind verpflichtet, alle erforderlichen Ergänzungen
 und notwendigen Feststellungen vorzunehmen.
 
-3
+1)
+
+BSG 211.1
+SR 210
+* Änderungstabellen am Schluss des Erlasses
+II d 548 | II f 477
+2)
 
 215.321.2
+
+2
 
 Art. 29
 3 Übertragung
@@ -171,8 +69,8 @@ nach Prüfung durch das Grundbuchamt gemäss den folgenden Bestimmungen,
 gemeindeweise auf die für das schweizerische Grundbuch bestehenden Formulare übertragen. *
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion bestimmt, welches System hinsichtlich der Grundbuchformulare für eine Gemeinde zur Anwendung kommt
-(vgl. Kreisschreiben des schweizerischen Bundesrates vom 22. März 1910). *
+Die Direktion für Inneres und Justiz bestimmt, welches System hinsichtlich
+der Grundbuchformulare für eine Gemeinde zur Anwendung kommt (vgl. Kreisschreiben des schweizerischen Bundesrates vom 22. März 1910). *
 Art. 30
 4 Unzulässige dingliche Rechte
 1
@@ -194,9 +92,9 @@ Die Nachprüfung über den Eigentumserwerb erfolgt in der Weise, dass die alten 
 bei der Grundbuchstelle des Erwerbtitels wird die Verbindung zwischen beiden
 Grundbüchern hergestellt.
 
-215.321.2
+3
 
-4
+215.321.2
 
 Art. 33
 2 Neue Grundbuchblätter
@@ -236,9 +134,9 @@ Art. 38
 Das Grundbuchamt erlässt an die zuständigen Gemeindeorgane die Aufforderung, ihm innert der Frist von drei Monaten eine Anmeldung über die durch bestehende Alignementspläne geschaffenen Eigentumsbeschränkungen gemäss
 Baugesetzgebung einzureichen. *
 
-5
-
 215.321.2
+
+4
 
 2
 
@@ -279,16 +177,10 @@ Art. 42
 1
 In gleicher Weise ist die Eintragung von Wasserrechtsverleihungen, die verpfändet sind, vorzunehmen. Die Eintragung erfolgt auf Grundlage der Konzessionsurkunde und des Wasserrechtskatasters.
 
+5
+Art. 43–44 *
+
 215.321.2
-
-6
-
-Art. 43 *
-
-…
-
-Art. 44 *
-
 …
 
 Art. 45
@@ -329,9 +221,9 @@ Belastet ein Grundpfandrecht nur einen Teil eines Grundstückes, so fordert
 das Grundbuchamt die Beteiligten auf, innert der Frist von drei Monaten für
 Entlassung zu sorgen. *
 
-7
-
 215.321.2
+
+6
 
 2
 
@@ -369,9 +261,9 @@ dreissig Tagen nach Erhalt der Mitteilung zu dem Zwecke einzureichen. Die der
 Verfügung entsprechende Eintragung im Grundbuch darf erst nach Vorlage des
 Titels geschehen. Wird der Titel nicht abgegeben, so ist das betreffende Pfandrecht vorzumerken (Art. 961 ZGB). *
 
-215.321.2
+7
 
-8
+215.321.2
 
 Art. 53
 9 Einsprache
@@ -395,10 +287,12 @@ Streitigkeiten
 1 Beschwerde *
 1
 Gegen die Verfügung des Grundbuchamts können die Beteiligten innerhalb
-der Frist von 30 Tagen nach Eröffnung bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde führen. *
+der Frist von 30 Tagen nach Eröffnung bei der Direktion für Inneres und Justiz
+Beschwerde führen. *
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion macht von Amtes wegen die nötigen Erhebungen. Mit dem Entscheid in der Hauptsache ist auch die Kostenfrage zu ordnen.
+Die Direktion für Inneres und Justiz macht von Amtes wegen die nötigen Erhebungen. Mit dem Entscheid in der Hauptsache ist auch die Kostenfrage zu
+ordnen. *
 Art. 56
 2 Klage
 1
@@ -416,17 +310,18 @@ Anwendung eidgenössischer Vorschriften
 Bei Durchführung der Übertragungsarbeiten finden die bundesrechtlichen
 Vorschriften über das Grundbuch und die Grundbuchführung zweckentsprechende Anwendung.
 
-9
-
 215.321.2
+
+8
 
 4 Die Einführung des schweizerischen Grundbuches
 Art. 58 *
 Zeitpunkt der Einführung
 1
-Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Zeitpunkt der Einführung des Grundbuchs für eine Gemeinde. Dabei ist auf die besonderen Verhältnisse Rücksicht zu nehmen. Vor Einführung hat durch die Justiz-,
-Gemeinde- und Kirchendirektion eine Prüfung sowohl der Aufnahmen als der
-Eintragungen im neu erstellten Grundbuch stattzufinden.
+Die Direktion für Inneres und Justiz bestimmt den Zeitpunkt der Einführung
+des Grundbuchs für eine Gemeinde. Dabei ist auf die besonderen Verhältnisse
+Rücksicht zu nehmen. Vor Einführung hat durch die Direktion für Inneres und
+Justiz eine Prüfung sowohl der Aufnahmen als der Eintragungen im neu erstellten Grundbuch stattzufinden. *
 Art. 59
 Bekanntmachung
 1
@@ -453,9 +348,9 @@ Inkrafttreten des schweizerischen Grundbuches abgegebenen Anmeldungen
 auf die Eintragungen im alten Grundbuch (Grundprotokoll), soweit im neuen
 Grundbuch Verweisungen auf dieselben enthalten sind.
 
-215.321.2
+9
 
-10
+215.321.2
 
 Art. 62
 
@@ -474,8 +369,8 @@ Art. 64
 3 Ordnung und Aufbewahrung
 1
 Die Belege werden bezirksweise in chronologischer Reihenfolge aufbewahrt.
-Über die Art und Weise der Numerierung und Einordnung wird die Justiz-,
-Gemeinde- und Kirchendirektion die nähern Vorschriften erlassen. *
+Über die Art und Weise der Nummerierung und Einordnung wird die Direktion
+für Inneres und Justiz die nähern Vorschriften erlassen. *
 
 5 Schluss- und Übergangsbestimmungen
 Art. 65
@@ -498,9 +393,9 @@ Im Namen des Regierungsrates
 Der Präsident: Burren
 Der Staatsschreiber: Kistler
 
-11
-
 215.321.2
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -723,7 +618,7 @@ II d 548 | II f 477
 09-119
 09-119
 
-215.321.2
+11
 Beschluss
 14.10.2009
 14.10.2009
@@ -745,8 +640,14 @@ Beschluss
 14.10.2009
 14.10.2009
 14.10.2009
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
-12
+215.321.2
 Inkrafttreten
 01.01.2010
 01.01.2010
@@ -768,6 +669,12 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 35 Abs. 1
@@ -790,6 +697,12 @@ Art. 56 Abs. 3
 Art. 58
 Art. 59 Abs. 1
 Art. 66 Abs. 1
+Art. 29 Abs. 2
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56 Abs. 1
+Art. 58 Abs. 1
+Art. 64 Abs. 1
 
 Änderung
 geändert
@@ -800,6 +713,12 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -834,10 +753,16 @@ BAG-Fundstelle
 09-119
 09-119
 09-119
-
-13
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 
 215.321.2
+
+12
 
 Änderungstabelle - nach Artikel
 Element
@@ -872,6 +797,7 @@ Art. 25
 Art. 26
 Art. 29 Abs. 1
 Art. 29 Abs. 2
+Art. 29 Abs. 2
 Art. 30 Abs. 1
 Art. 31 Abs. 1
 Art. 33 Abs. 1
@@ -882,7 +808,6 @@ Art. 38 Abs. 1
 Art. 38 Abs. 3
 Art. 39 Abs. 1
 Art. 43
-Art. 44
 
 Beschluss
 09.12.1911
@@ -916,7 +841,7 @@ Beschluss
 14.10.2009
 14.10.2009
 10.11.1993
-14.10.2009
+02.09.2020
 14.10.2009
 14.10.2009
 14.10.2009
@@ -960,7 +885,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.1994
-01.01.2010
+01.11.2020
 01.01.2010
 01.01.2010
 01.01.2010
@@ -1013,7 +938,7 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
 aufgehoben
 
 BAG-Fundstelle
@@ -1048,7 +973,7 @@ II d 548 | II f 477
 09-119
 09-119
 1993 d 682 | f 725
-09-119
+20-088
 09-119
 09-119
 09-119
@@ -1060,8 +985,9 @@ II d 548 | II f 477
 09-119
 09-119
 
-215.321.2
+13
 Element
+Art. 44
 Art. 48 Abs. 1
 Art. 48 Abs. 2
 Art. 49
@@ -1073,18 +999,24 @@ Art. 55
 Art. 55 Abs. 1
 Art. 55 Abs. 1
 Art. 55 Abs. 1
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56 Abs. 1
 Art. 56 Abs. 1
 Art. 56 Abs. 3
 Art. 58
 Art. 58
+Art. 58 Abs. 1
 Art. 59 Abs. 1
+Art. 64 Abs. 1
 Art. 64 Abs. 1
 Art. 66
 Art. 66 Abs. 1
 Art. 66 Abs. 1
 
-14
+215.321.2
 Beschluss
+14.10.2009
 14.10.2009
 14.10.2009
 14.10.2009
@@ -1096,12 +1028,17 @@ Beschluss
 02.12.1992
 10.11.1993
 14.10.2009
+02.09.2020
+02.09.2020
 10.11.1993
+02.09.2020
 14.10.2009
 15.05.1970
 14.10.2009
+02.09.2020
 14.10.2009
 10.11.1993
+02.09.2020
 10.11.1993
 10.11.1993
 14.10.2009
@@ -1114,21 +1051,28 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
+01.01.2010
 01.01.1994
 31.12.1992
 01.01.1994
 01.01.2010
+01.11.2020
+01.11.2020
 01.01.1994
+01.11.2020
 01.01.2010
 01.01.1971
 01.01.2010
+01.11.2020
 01.01.2010
 01.01.1994
+01.11.2020
 01.01.1994
 01.01.1994
 01.01.2010
 
 Änderung
+aufgehoben
 geändert
 geändert
 geändert
@@ -1137,6 +1081,11 @@ geändert
 geändert
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1158,16 +1107,22 @@ BAG-Fundstelle
 09-119
 09-119
 09-119
+09-119
 1993 d 682 | f 725
 1992 d 440 | f 461
 1993 d 682 | f 725
 09-119
+20-088
+20-088
 1993 d 682 | f 725
+20-088
 09-119
 1970 d 138 | f 142
 09-119
+20-088
 09-119
 1993 d 682 | f 725
+20-088
 1993 d 682 | f 725
 1993 d 682 | f 725
 09-119
