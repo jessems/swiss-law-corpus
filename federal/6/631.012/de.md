@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201001-de-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2020)
+vom 4. April 2007 (Stand am 1. November 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -767,8 +767,8 @@ gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 201
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS
 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017 (AS 2017
 6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), des EFD vom 9. Aug. 2019 (AS 2019
-2569), der OZD vom 19. Aug. 2020 (AS 2020 3591) und vom 22. Sept. 2020, in Kraft
-seit 1. Okt. 2020 (AS 2020 3867).
+2569), der OZD vom 19. Aug. 2020 (AS 2020 3591), vom 22. Sept. (AS 2020 3867) und
+vom 20. Okt. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4363).
 
 631.012
 
@@ -1185,27 +1185,21 @@ zu technischen Zwecken
 
 1008.
 1008.
+1008.
 
 29 29
 30 20
 40 29
+50 29
 
 Kanariensaat
 Fonio (Digitaria spp.)
 Quinoa (Chenopodium quinoa)
-
-1008.
-50 29
-
 Triticale
 
 1008.
 60 39
 1008.
-
-Anderes Getreide
-90 27
-
 1102.
 1102.
 1102.
@@ -1220,6 +1214,7 @@ Anderes Getreide
 
 14
 
+90 27
 20 10
 90 51
 90 61
@@ -1232,6 +1227,7 @@ Anderes Getreide
 19 39
 19 99
 
+Anderes Getreide
 Mehl von Mais
 Mehl von Reis
 Mehl von anderem Getreide
@@ -1242,10 +1238,10 @@ brutto
 
 frei
 2.––
-6.50
-6.50
+5.50
+5.50
 6.––
-6.50
+5.50
 20.—
 20.—
 20.—
@@ -1377,6 +1373,7 @@ Futtermittelanfall
 1104.
 
 1104.
+1104.
 
 20 19
 20 29
@@ -1393,8 +1390,6 @@ Futtermittelanfall
 29 22
 
 29 22
-
-1104.
 29 32
 
 Anders bearbeitete Körner von Hafer
@@ -1432,7 +1427,7 @@ brutto
 ––.85
 
 10.—
-12.60
+12.––
 
 15
 
