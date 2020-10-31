@@ -3,129 +3,64 @@ jurisdiction: "BE"
 number: "152.321.2"
 title: "Verordnung über die Stellvertretung der Regierungsstatthalterinnen und Regierungsstatthalter"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132385/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23581"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur la suppléance des préfets et des préfètes (OSPr)
 
-152.321.2
-
-Ordonnance
-sur la suppléance des préfets et des préfètes (OSPr)
-du 18.02.2009 (état au 01.01.2010)
+du 18.02.2009 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 4 de la loi du 28 mars 2006 sur les préfets et les préfètes (LPr) 1), sur
-proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques,
+
+vu l’article 4 de la loi du 28 mars 2006 sur les préfets et les préfètes (LPr)[^1], sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
+
 arrête:
-Art. 1
-Suppléance ordinaire
-1
-Chaque préfet et chaque préfète dispose d’un suppléant ou d’une suppléante
-ordinaire.
-2
 
-Le suppléant ou la suppléante ordinaire est un collaborateur ou une
-collaboratrice de la préfecture.
-3
+###### Art. 1 Suppléance ordinaire
 
-La suppléance peut si nécessaire être assumée par plusieurs personnes.
+<sup>1</sup> Chaque préfet et chaque préfète dispose d’un suppléant ou d’une suppléante ordinaire.
 
-4
+<sup>2</sup> Le suppléant ou la suppléante ordinaire est un collaborateur ou une collaboratrice de la préfecture.
 
-Dans l’arrondissement administratif bilingue de Biel/Bienne, une
-représentation équitable des deux langues officielles est observée lors de la
-désignation de la suppléance.
-Art. 2
-Autorité d’engagement
-1
-L’autorité d’engagement des suppléants et des suppléantes des préfets et
-des préfètes est la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques.
-Art. 3
-Suppléance extraordinaire
-1
-Si le préfet ou la préfète et son suppléant ou sa suppléante ordinaire sont
-tous deux empêchés, la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques nomme un suppléant ou une suppléante extraordinaire
-parmi les préfets, préfètes, suppléants et suppléantes des autres
-arrondissements administratifs.
+<sup>3</sup> La suppléance peut si nécessaire être assumée par plusieurs personnes.
 
-1)
+<sup>4</sup> Dans l’arrondissement administratif bilingue de Biel/Bienne, une représentation équitable des deux langues officielles est observée lors de la désignation de la suppléance.
 
-RSB 152.321
-* Tableaux des modifications à la fin du document
-09-28
+###### Art. 2 Autorité d’engagement
 
-152.321.2
+<sup>1</sup> L’autorité d’engagement des suppléants et des suppléantes des préfets et des préfètes est la Direction de l’intérieur et de la justice. \*
 
-2
+###### Art. 3 Suppléance extraordinaire
 
-2
+<sup>1</sup> Si le préfet ou la préfète et son suppléant ou sa suppléante ordinaire sont tous deux empêchés, la Direction de l’intérieur et de la justice nomme un suppléant ou une suppléante extraordinaire parmi les préfets, préfètes, suppléants et suppléantes des autres arrondissements administratifs. \*
 
-Exceptionnellement, la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques peut nommer une autre personne comme suppléant ou
-suppléante extraordinaire.
-Art. 4
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2010.
+<sup>2</sup> Exceptionnellement, la Direction de l’intérieur et de la justice peut nommer une autre personne comme suppléant ou suppléante extraordinaire. \*
 
-Berne, le 18 février 2009
+###### Art. 4 Entrée en vigueur
 
-Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
-le chancelier: Nuspliger
+<sup>1</sup> La présente ordonnance entre en vigueur le 1er janvier 2010.
 
-3
-
-152.321.2
+Berne, le 18 février 2009 Au nom du Conseil-exécutif, la présidente: Egger-Jenzer le chancelier: Nuspliger
 
 Tableau des modifications par date de décision
-Décision
-18.02.2009
 
-Entrée en
-vigueur
-01.01.2010
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-
-première version
-
-09-28
-
-152.321.2
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 18.02.2009 | 01.01.2010 | Texte législatif | première version | 09-28 |
+| 02.09.2020 | 01.11.2020 | Art. 2 al. 1 | modifié | 20-091 |
+| 02.09.2020 | 01.11.2020 | Art. 3 al. 1 | modifié | 20-091 |
+| 02.09.2020 | 01.11.2020 | Art. 3 al. 2 | modifié | 20-091 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 18.02.2009 | 01.01.2010 | première version | 09-28 |
+| Art. 2 al. 1 | 02.09.2020 | 01.11.2020 | modifié | 20-091 |
+| Art. 3 al. 1 | 02.09.2020 | 01.11.2020 | modifié | 20-091 |
+| Art. 3 al. 2 | 02.09.2020 | 01.11.2020 | modifié | 20-091 |
 
-Texte législatif
-
-18.02.2009
-
-Entrée en
-vigueur
-01.01.2010
-
-Modification
-
-Référence ROB
-
-première version
-
-09-28
+[^1]: RSB 152.321
