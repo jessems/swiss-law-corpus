@@ -3,160 +3,85 @@ jurisdiction: "BE"
 number: "620.03"
 title: "Dekret über die Besondere Rechnung der kantonalen Aufsichtsstelle für Datenschutz"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/132926/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253596/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23681"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Décret sur le compte spécial du Bureau cantonal pour la surveillance de la protection des données (DCSPD)
 
-620.03
-
-Décret
-sur le compte spécial du Bureau cantonal pour la surveillance de la
-protection des données (DCSPD)
-du 01.02.2011 (état au 01.06.2014)
+du 01.02.2011 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
-vu l’article 33b de la loi du 19 février 1986 sur la protection des données
-(LCPD)1),
+
+vu l’article 33b de la loi du 19 février 1986 sur la protection des données (LCPD)[^1],
+
 sur proposition du Conseil-exécutif,
+
 arrête:
 
-1 Gestion financière
-Art. 1
-1
-La législation sur le pilotage des finances et des prestations s’applique à la
-gestion financière du Bureau cantonal pour la surveillance de la protection des
-données pour autant que la loi sur la protection des données ne contienne pas
-de dispositions particulières.
+# 1 Gestion financière
 
-2 Compétences en matière d’autorisation de dépenses
-Art. 2
-Dépenses d’exploitation courantes
-1
-Le Bureau cantonal pour la surveillance de la protection des données est seul
-compétent pour autoriser les dépenses d’exploitation courantes dans le cadre
-du budget.
-Art. 3
-Dépenses pour des investissements
-1
-Le Bureau cantonal pour la surveillance de la protection des données autorise
-les dépenses suivantes pour les investissements dans le cadre du budget:
-a
-b
-c
-d
+###### Art. 1
 
-1)
+<sup>1</sup> La législation sur le pilotage des finances et des prestations s’applique à la gestion financière du Bureau cantonal pour la surveillance de la protection des données pour autant que la loi sur la protection des données ne contienne pas de dispositions particulières.
 
-dépenses nouvelles uniques jusqu’à concurrence de 250'000 francs,
-dépenses nouvelles périodiques jusqu’à concurrence de 50'000 francs,
-dépenses liées uniques jusqu’à concurrence de 500'000 francs,
-dépenses liées périodiques jusqu’à concurrence de 100'000 francs.
+# 2 Compétences en matière d’autorisation de dépenses
 
-RSB 152.04
-* Tableaux des modifications à la fin du document
-11-22
+###### Art. 2 Dépenses d’exploitation courantes
 
-620.03
+<sup>1</sup> Le Bureau cantonal pour la surveillance de la protection des données est seul compétent pour autoriser les dépenses d’exploitation courantes dans le cadre du budget.
 
-2
+###### Art. 3 Dépenses pour des investissements
 
-2
+<sup>1</sup> Le Bureau cantonal pour la surveillance de la protection des données autorise les dépenses suivantes pour les investissements dans le cadre du budget:
 
-Le Conseil-exécutif autorise les crédits d’engagement pluriannuels qui
-excèdent 100'000 francs.
-3
+- a dépenses nouvelles uniques jusqu’à concurrence de 250'000 francs,
+- b dépenses nouvelles périodiques jusqu’à concurrence de 50'000 francs,
+- c dépenses liées uniques jusqu’à concurrence de 500'000 francs,
+- d dépenses liées périodiques jusqu’à concurrence de 100'000 francs.
 
-Les dépenses nouvelles uniques excédant 100'000 francs et les dépenses
-liées uniques excédant 200'000 francs doivent être portées à la connaissance
-de la Commission de gestion du Grand Conseil. *
+<sup>2</sup> Le Conseil-exécutif autorise les crédits d’engagement pluriannuels qui excèdent 100'000 francs.
 
-3 Finances et comptabilité
-Art. 4
-1
-Le service compétent de la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques assume toutes les tâches en relation avec les
-finances et la comptabilité du Bureau cantonal pour la surveillance de la
-protection des données.
+<sup>3</sup> Les dépenses nouvelles uniques excédant 100'000 francs et les dépenses liées uniques excédant 200'000 francs doivent être portées à la connaissance de la Commission de gestion du Grand Conseil. \*
 
-4 Controlling
-Art. 5
-1
-Le Bureau cantonal pour la surveillance de la protection des données
-harmonise son controlling avec celui du Conseil-exécutif.
+# 3 Finances et comptabilité
 
-5 Entrée en vigueur
-Art. 6
-1
-Le Conseil-exécutif fixe la date d’entrée en vigueur du présent décret.
+###### Art. 4
 
-Berne, le 1er février 2011
+<sup>1</sup> Le service compétent de la Direction de l’intérieur et de la justice assume toutes les tâches en relation avec les finances et la comptabilité du Bureau cantonal pour la surveillance de la protection des données. \*
 
-ACE n° 234 du 9 février 2011:
-entrée en vigueur le 1er avril 2011
+# 4 Controlling
 
-Au nom du Grand Conseil,
-le président: Fischer
-le vice-chancelier: Schwob
+###### Art. 5
 
-3
+<sup>1</sup> Le Bureau cantonal pour la surveillance de la protection des données harmonise son controlling avec celui du Conseil-exécutif.
 
-620.03
+# 5 Entrée en vigueur
+
+###### Art. 6
+
+<sup>1</sup> Le Conseil-exécutif fixe la date d’entrée en vigueur du présent décret.
+
+Berne, le 1<sup>er</sup> février 2011 Au nom du Grand Conseil, le président: Fischer le vice-chancelier: Schwob
+
+ACE n° 234 du 9 février 2011: entrée en vigueur le 1<sup>er</sup> avril 2011
 
 Tableau des modifications par date de décision
-Décision
-01.02.2011
-04.06.2013
 
-Entrée en
-vigueur
-01.04.2011
-01.06.2014
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 3 al. 3
-
-première version
-modifié
-
-11-22
-13-87
-
-620.03
-
-4
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 01.02.2011 | 01.04.2011 | Texte législatif | première version | 11-22 |
+| 04.06.2013 | 01.06.2014 | Art. 3 al. 3 | modifié | 13-87 |
+| 02.09.2020 | 01.11.2020 | Art. 4 al. 1 | modifié | 20-089 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 01.02.2011 | 01.04.2011 | première version | 11-22 |
+| Art. 3 al. 3 | 04.06.2013 | 01.06.2014 | modifié | 13-87 |
+| Art. 4 al. 1 | 02.09.2020 | 01.11.2020 | modifié | 20-089 |
 
-Texte législatif
-Art. 3 al. 3
-
-01.02.2011
-04.06.2013
-
-Entrée en
-vigueur
-01.04.2011
-01.06.2014
-
-Modification
-
-Référence ROB
-
-première version
-modifié
-
-11-22
-13-87
+[^1]: RSB 152.04
