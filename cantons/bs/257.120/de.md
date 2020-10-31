@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.120"
 title: "Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/186120/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/240362/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3222"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Staatsanwaltschaft: Verordnung
 
 Verordnung über die Zusammensetzung, Organisation und Befugnisse der
 Staatsanwaltschaft
-Vom 28. Juni 2016 (Stand 1. Juli 2016)
+Vom 28. Juni 2016 (Stand 1. November 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 14 Abs. 2 und 5 der Schweizerischen Strafprozessordnung (Strafprozessordnung,
 StPO) vom 5. Oktober 2007 1), § 5 Abs. 2 des Gesetzes über die Einführung der Schweizerischen
@@ -80,8 +80,10 @@ den Kriminalkommissärinnen und Kriminalkommissären,
 den Jugendkriminalkommissärinnen und Jugendkriminialkommissären,
 9.
 dem Detektivpersonal,
-10. den Untersuchungsbeamtinnen und Untersuchungsbeamten,
-11. den Revisorinnen und Revisoren,
+10.
+den Untersuchungsbeamtinnen und Untersuchungsbeamten,
+11.
+den Revisorinnen und Revisoren,
 SR 312.0
 SG 257.100
 SG 257.500
@@ -110,8 +112,7 @@ Die Geschäftsleitung der Staatsanwaltschaft behandelt insbesondere folgende Ges
 1.
 sie schlägt Änderungen dieser Verordnung vor,
 2.
-sie macht Vorschläge über die Zahl der zu besetzenden Stellen und bereitet das Jahresbudget
-vor und
+sie macht Vorschläge über die Zahl der zu besetzenden Stellen und bereitet das Jahres budget vor und
 3.
 sie bestimmt das Aufgabengebiet der Abteilungen.
 
@@ -119,24 +120,23 @@ sie bestimmt das Aufgabengebiet der Abteilungen.
 
 Für die Behandlung von Geschäften gelten folgende Vorschriften:
 1.
-Die Geschäftsleitung tritt auf Anordnung der Ersten Staatsanwältin oder des Ersten Staatsanwaltes oder auf Verlangen von zwei Mitgliedern der Geschäftsleitung zu ihren Sitzungen zusammen. Weniger wichtige Geschäfte können, wenn kein Mitglied der Geschäftsleitung Einspruch erhebt, auf dem Zirkulationsweg behandelt werden.
+Die Geschäftsleitung tritt auf Anordnung der Ersten Staatsanwältin oder des Ersten
+Staatsanwaltes oder auf Verlangen von zwei Mitgliedern der Geschäftsleitung zu ihren
+Sitzungen zusammen. Weniger wichtige Geschäfte können, wenn kein Mitglied der Geschäftsleitung Einspruch erhebt, auf dem Zirkulationsweg behandelt werden.
 2.
-Die Erste Staatsanwältin oder der Erste Staatsanwalt bereitet die Sitzungen vor, bezeichnet
-die zur Verhandlung kommenden Geschäfte und gibt den Mitgliedern der Geschäftsleitung
-frühzeitig von den Traktanden Kenntnis. Findet die Sitzung auf Verlangen der Mitglieder der
-Geschäftsleitung statt, so sind die von ihnen bezeichneten Geschäfte zur Verhandlung zu
-bringen.
+Die Erste Staatsanwältin oder der Erste Staatsanwalt bereitet die Sitzungen vor, bezeichnet die zur Verhandlung kommenden Geschäfte und gibt den Mitgliedern der Geschäftsleitung frühzeitig von den Traktanden Kenntnis. Findet die Sitzung auf Verlangen der
+Mitglieder der Geschäftsleitung statt, so sind die von ihnen bezeichneten Geschäfte zur
+Verhandlung zu bringen.
 3.
-Die Mitglieder der Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet. Die
-Geschäftsleitung ist bei Anwesenheit von mindestens vier Mitgliedern beschlussfähig.
+Die Mitglieder der Geschäftsleitung sind zur Teilnahme an den Sitzungen verpflichtet.
+Die Geschäftsleitung ist bei Anwesenheit von mindestens vier Mitgliedern beschlussfähig.
 4.
-Den Vorsitz der Geschäftsleitung führt die Erste Staatsanwältin oder der Erste Staatsanwalt.
-Sie oder er nimmt an den Wahlen und Abstimmungen teil. Bei Stimmengleichheit gibt die
-Erste Staatsanwältin oder der Erste Staatsanwalt den Ausschlag.
+Den Vorsitz der Geschäftsleitung führt die Erste Staatsanwältin oder der Erste Staatsan walt. Sie oder er nimmt an den Wahlen und Abstimmungen teil. Bei Stimmengleichheit
+gibt die Erste Staatsanwältin oder der Erste Staatsanwalt den Ausschlag.
 5.
-Die Verhandlungen der Geschäftsleitung sind vertraulich. Über ihre Beschlüsse wird ein Protokoll geführt, das von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt aufbewahrt
-und den Mitgliedern der Geschäftsleitung und auf Verlangen dem Regierungsrat vorgelegt
-wird.
+Die Verhandlungen der Geschäftsleitung sind vertraulich. Über ihre Beschlüsse wird ein
+Protokoll geführt, das von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt aufbewahrt und den Mitgliedern der Geschäftsleitung und auf Verlangen dem Regierungsrat
+vorgelegt wird.
 
 3. Die Erste Staatsanwältin oder der Erste Staatsanwalt
 § 4
@@ -154,22 +154,22 @@ gewählten Leitenden Staatsanwältinnen und Leitenden Staatsanwälten zu und ent
 3.
 erlässt organisatorische, administrative und, mit Ausnahme im Bereich der Jugendstrafverfolgung, fachliche und fallbezogene Weisungen,
 4.
-legt fest, bei welchen Straftaten die Einleitung der Strafverfolgung gegen Erwachsene nicht
-durch die Kriminalpolizei, sondern durch eine andere Abteilung der Staatsanwaltschaft zu erfolgen hat,
-5.
-gewährleistet die interne und externe Kommunikation,
+legt fest, bei welchen Straftaten die Einleitung der Strafverfolgung gegen Erwachsene
+nicht durch die Kriminalpolizei, sondern durch eine andere Abteilung der Staatsanwaltschaft zu erfolgen hat,
 1
 
 2
 
 Staatsanwaltschaft: Verordnung
 
+5.
 6.
 7.
 8.
 
 257.120
 
+gewährleistet die interne und externe Kommunikation,
 fördert die fachbezogene Weiterbildung,
 sorgt für die einheitliche Rechtsanwendung und
 entscheidet über die Vergabe von Belohnungen.
@@ -181,7 +181,7 @@ gemäss § 7 dieser Verordnung aus.
 4. Stab
 § 5
 Der Stab umfasst das Sekretariat, die Ressorts Personelles und Logistik, Kasse und Rechnungswesen,
-Information und Kommunikation, Aus- und Weiterbildung, Informatikcenter mit IT-Ermittlung.
+Information und Kommunikation, Aus- und Weiterbildung sowie Informatik. *
 1
 
 5. Die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte, die Leitende
@@ -202,9 +202,11 @@ sorgen für die einheitliche Rechtsanwendung,
 2.
 entscheiden über die Einlegung von Rechtsmitteln,
 3.
-qualifizieren die Staatsanwältinnen und Staatsanwälte sowie die weiteren unterstellten Personen und
+qualifizieren die Staatsanwältinnen und Staatsanwälte sowie die weiteren unterstellten
+Personen und
 4.
-führen die administrativen Geschäfte der Abteilung, sofern diese nicht vom Stab besorgt werden.
+führen die administrativen Geschäfte der Abteilung, sofern diese nicht vom Stab besorgt
+werden.
 1
 
 Im Übrigen üben sie die Funktionen einer Staatsanwältin oder eines Staatsanwaltes gemäss § 7 dieser
@@ -213,7 +215,7 @@ Verordnung aus.
 
 6. Staatsanwältinnen und Staatsanwälte
 § 7
-Die Staatsanwältinnen und Staatsanwälte leiten das Vorverfahren und vertreten die Anklage vor Ge richt.
+Die Staatsanwältinnen und Staatsanwälte leiten das Vorverfahren und vertreten die Anklage vor Gericht.
 2
 Ihnen obliegen insbesondere folgende Aufgaben:
 1.
@@ -256,7 +258,7 @@ unter Aufsicht einer Staatsanwältin oder eines Staatsanwaltes.
 Aufgaben
 
 Die Kriminalpolizei nimmt die bei der Staatsanwaltschaft eingehenden Anzeigen entgegen, leitet die
-Strafverfolgung ein, trifft die ersten Massnahmen und führt die ersten Ermittlungen oder Untersuchun gen durch, insbesondere:
+Strafverfolgung ein, trifft die ersten Massnahmen und führt die ersten Ermittlungen oder Untersuchungen durch, insbesondere:
 1.
 Tatbestandsfeststellung,
 2.
@@ -267,10 +269,11 @@ Ermittlung und nötigenfalls die vorläufige Festnahme der Täterschaft,
 Fahndung nach der flüchtigen Täterschaft, soweit sie nicht in Zusammenarbeit mit der
 Kantonspolizei erfolgt,
 5.
-Einvernahmen von beschuldigten Personen, Auskunftspersonen sowie Zeuginnen und Zeugen,
+Einvernahmen von beschuldigten Personen, Auskunftspersonen sowie Zeuginnen und
+Zeugen,
 6.
-Erstellen von Anträgen an das Zwangsmassnahmengericht auf Anordnung von Untersuchungshaft oder Ersatzmassnahmen und Vertretung der Anträge in der Verhandlung vor dem
-Zwangsmassnahmengericht,
+Erstellen von Anträgen an das Zwangsmassnahmengericht auf Anordnung von Untersuchungshaft oder Ersatzmassnahmen und Vertretung der Anträge in der Verhandlung vor
+dem Zwangsmassnahmengericht,
 7.
 Gerichtsstandsabklärungen und
 8.
@@ -281,17 +284,19 @@ Sind die ersten Massnahmen getroffen und die ersten Ermittlungen und Untersuchun
 3
 Die Kriminalpolizei
 1.
-besorgt die von der Staatsanwaltschaft zu leistende Rechtshilfe, sofern sich nicht vom Verfahrensstand oder vom Sachgebiet her die Behandlung durch eine andere Abteilung der
-Staatsanwaltschaft aufdrängt,
+besorgt die von der Staatsanwaltschaft zu leistende Rechtshilfe, sofern sich nicht vom
+Verfahrensstand oder vom Sachgebiet her die Behandlung durch eine andere Abteilung
+der Staatsanwaltschaft aufdrängt,
 2.
-hat bei ihrer Tätigkeit in Verbindung mit der Kantonspolizei der Begehung von Straftaten mit
-den der Staatsanwaltschaft zur Verfügung stehenden Mitteln präventiv entgegenzuwirken,
+hat bei ihrer Tätigkeit in Verbindung mit der Kantonspolizei der Begehung von Straftaten
+mit den der Staatsanwaltschaft zur Verfügung stehenden Mitteln präventiv entgegenzuwirken,
 3.
 erfüllt im Rahmen der Kantonalen Krisenorganisation die dem Ermittlungsdienst zugewiesenen Aufgaben und
 4.
-unterhält die für die Aus- und Weiterbildung der Mitarbeitenden sowie von Angehörigen der
-Kantonspolizei und allenfalls weiteren Behörden oder Zielgruppen erforderlichen Sammlungen von Dokumenten und Gegenständen, die für die Begehung von Straftaten von Bedeutung
-waren oder sind.
+unterhält die für die Aus- und Weiterbildung der Mitarbeitenden sowie von Angehörigen
+der Kantonspolizei und allenfalls weiteren Behörden oder Zielgruppen erforderlichen
+Sammlungen von Dokumenten und Gegenständen, die für die Begehung von Straftaten
+von Bedeutung waren oder sind.
 2
 
 4
@@ -304,7 +309,7 @@ Staatsanwaltschaft: Verordnung
 
 Organisation
 
-Der Kriminalpolizei steht eine Leitende Staatsanwältin oder ein Leitender Staatsanwalt vor. Ihr beziehungsweise ihm sind die nötige Anzahl Staatsanwältinnen und Staatsanwälte zugewiesene.
+Der Kriminalpolizei steht eine Leitende Staatsanwältin oder ein Leitender Staatsanwalt vor. Ihr be ziehungsweise ihm sind die nötige Anzahl Staatsanwältinnen und Staatsanwälte zugewiesene.
 2
 Die Kriminalpolizei umfasst:
 1.
@@ -322,8 +327,7 @@ die Fachgruppen,
 7.
 die kriminalpolizeiliche Analysestelle und
 8.
-das der Kriminalpolizei im Rahmen der Kantonalen Krisenorganisation zur Auftragserfüllung
-zugewiesene Personal.
+das der Kriminalpolizei im Rahmen der Kantonalen Krisenorganisation zur Auftragserfüllung zugewiesene Personal.
 1
 
 § 12
@@ -485,8 +489,8 @@ den Jugendkriminalkommissärinnen und Jugendkriminalkommissären,
 4.
 dem Detektivpersonal,
 5.
-den Sozialarbeiterinnen und Sozialarbeitern sowie den Praktikantinnen und Praktikanten im
-Sozialbereich,
+den Sozialarbeiterinnen und Sozialarbeitern sowie den Praktikantinnen und Praktikanten
+im Sozialbereich,
 6.
 dem Sekretariatspersonal und
 7.
@@ -506,7 +510,7 @@ Die Leitende Jugendanwältin oder der Leitende Jugendanwalt ist verantwortlich f
 des Vollzugs von Strafen und Schutzmassnahmen. Sie beziehungsweise er kann dafür in begrenztem
 Rahmen finanzielle Befugnisse an Mitarbeiterinnen und Mitarbeiter übertragen.
 4
-Die Leitende Jugendanwältin oder der Leitende Jugendanwalt ist besorgt für eine enge Zusammenar beit mit den anderen Organen der Strafverfolgungsbehörden, der Jugendstrafrechtspflege, des Jugend schutzes und mit den Präventionsstellen.
+Die Leitende Jugendanwältin oder der Leitende Jugendanwalt ist besorgt für eine enge Zusammenarbeit mit den anderen Organen der Strafverfolgungsbehörden, der Jugendstrafrechtspflege, des Jugendschutzes und mit den Präventionsstellen.
 1
 
 § 23
@@ -572,7 +576,7 @@ Handlungen gegen die sexuelle Integrität und von innerfamiliärer Gewalt alters
 Aufgaben
 
 Die Strafbefehlsabteilung nimmt die von der Kantonspolizei, den Verwaltungsbehörden mit Ermittlungsbefugnis und der Kriminalpolizei mittels Überweisung mit Antrag an die Staatsanwaltschaft
-überwiesenen Vorverfahren entgegen und schliesst das Vorverfahren ab, soweit keine andere Abtei lung der Staatsanwaltschaft zuständig ist.
+überwiesenen Vorverfahren entgegen und schliesst das Vorverfahren ab, soweit keine andere Abteilung der Staatsanwaltschaft zuständig ist.
 2
 Staatsanwältinnen und Staatsanwälte nehmen die Aufgaben der Verfahrensleitung in Vorverfahren
 wahr, die von der Kantonspolizei und den Verwaltungsbehörden mit Ermittlungsbefugnis aufgrund
@@ -609,8 +613,7 @@ Zur Durchführung von Ermittlungen und Untersuchungen sind folgende Mitarbeiteri
 1.
 Staatsanwältinnen und Staatsanwälte sowie Jugendanwältinnen und Jugendanwälte,
 2.
-Kriminalkommissärinnen und Kriminalkommissäre sowie Jugendkriminalkommissärinnen
-und Jugendkriminalkommissäre,
+Kriminalkommissärinnen und Kriminalkommissäre sowie Jugendkriminalkommissärinnen und Jugendkriminalkommissäre,
 3.
 Detektivpersonal,
 4.
@@ -667,26 +670,29 @@ Alle zur Durchführung von Ermittlungen und Untersuchungen ermächtigte Mitarbei
 1.
 Übersetzerinnen und Übersetzer beiziehen (Art. 68 Abs. 1 StPO),
 2.
-Richtigkeit von Protokollen bestätigen und Verantwortung für vollständige und richtige Protokollführung tragen (Art. 76 Abs. 2 und 3 StPO),
+Richtigkeit von Protokollen bestätigen und Verantwortung für vollständige und richtige
+Protokollführung tragen (Art. 76 Abs. 2 und 3 StPO),
 3.
-einvernommenen Personen gestatten, ihre Aussagen selbst zu diktieren (Art. 78 Abs. 4 StPO),
+einvernommenen Personen gestatten, ihre Aussagen selbst zu diktieren (Art. 78 Abs. 4
+StPO),
 4.
 Protokolle berichtigen (Art. 79 StPO),
 5.
 neue Termine bei Wiederherstellung von Fristen festsetzen (Art. 94 Abs. 5 StPO),
 6.
-für systematische Aktenablage und fortlaufende Erfassung in einem Verzeichnis sorgen (Art.
-100 Abs. 2 StPO),
+für systematische Aktenablage und fortlaufende Erfassung in einem Verzeichnis sorgen
+(Art. 100 Abs. 2 StPO),
 7.
-darauf achten, dass unverzüglich eine Verteidigung bestellt wird, wenn ein Fall notwendiger
-Verteidigung vorliegt (Art. 131 Abs. 1 StPO),
+darauf achten, dass unverzüglich eine Verteidigung bestellt wird, wenn ein Fall notwendiger Verteidigung vorliegt (Art. 131 Abs. 1 StPO),
 8.
 beschuldigte Personen und Auskunftspersonen einvernehmen (Art. 142 Abs. 1 StPO),
 9.
 der Verwendung schriftlicher Unterlagen während der Einvernahme zustimmen (Art. 143
 Abs. 6 StPO),
-10. vorladen (Art. 201 Abs. 1, Art. 206 Abs. 1 StPO) und
-11. Post kontrollieren (Art. 235 Abs. 2 und 3 StPO).
+10.
+vorladen (Art. 201 Abs. 1, Art. 206 Abs. 1 StPO) und
+11.
+Post kontrollieren (Art. 235 Abs. 2 und 3 StPO).
 2
 
 Mitglieder der Opferbefragungsgruppe der Jugendanwaltschaft sind ebenfalls befugt, Zeuginnen und
@@ -733,8 +739,8 @@ Werden Mitarbeiterinnen oder Mitarbeiter der Staatsanwaltschaft schuldig erkannt
 die Kosten dieses Rechtsschutzes auferlegt, sofern sie ihre Dienstpflichten vorsätzlich oder grobfahrlässig verletzt haben.
 
 Schlussbestimmung
-Dieses Verordnung ist zu publizieren; sie wird am 1. Juli 2016 wirksam. 5) Auf den gleichen Zeitipunkt
-wird die Verordnung über die Zuammensetzung, Organisation und Befugnisse der Staatsanwaltschaft
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2016 wirksam. 5) Auf den gleichen Zeitpunkt
+wird die Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft
 vom 22. November 2011 aufgehoben. Die Änderung der 6) Verordnung über das Informatiksystem der
 Staatsanwaltschaft wird am 1. Februar 2017 wirksam. 7)
 
@@ -747,3 +753,77 @@ Publiziert am 2. 7. 2016.
 Für die Änderungen und Aufhebungen anderer Erlasse: siehe Kantonsblatt Nr. 50 vom 2. 7. 2016 oder Chronologische Gesetzessammlung (Pu blikation 02.07.2016 - 2016-062).
 
 10
+
+257.120
+
+Staatsanwaltschaft: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+28.06.2016
+
+01.07.2016
+
+Erlass
+
+Erstfassung
+
+KB 02.07.2016
+
+13.10.2020
+
+01.11.2020
+
+§ 5 Abs. 1
+
+geändert
+
+KB 17.10.2020
+
+11
+
+257.120
+
+Staatsanwaltschaft: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+28.06.2016
+
+01.07.2016
+
+Erstfassung
+
+KB 02.07.2016
+
+§ 5 Abs. 1
+
+13.10.2020
+
+01.11.2020
+
+geändert
+
+KB 17.10.2020
+
+12
