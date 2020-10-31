@@ -5,19 +5,21 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2020-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-it-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20201101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-814.81
 Ordinanza
-concernente la riduzione dei rischi nell’utilizzazionedi
-determinate sostanze, preparati e oggetti
+concernente la riduzione dei rischi nell’utilizzazione
+di determinate sostanze, preparati e oggetti
 particolarmente pericolosi
+
+814.81
+
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 23 giugno 2020)
+del 18 maggio 2005 (Stato 1° novembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2, 44
@@ -113,11 +115,8 @@ a.
 fabbricante: ogni persona fisica o giuridica che fabbrica, ottiene o importa
 sostanze, preparati o oggetti a titolo professionale o commerciale; è inoltre
 considerato fabbricante chi acquista sostanze, preparati o oggetti in Svizzera e
-li fornisce a titolo professionale o commerciale, senza modificarne la
-composizione con il proprio nome commerciale o per un altro impiego; chi fa
-fabbricare a terzi in Svizzera una sostanza, un preparato o un oggetto è
-considerato il fabbricante esclusivo, purché abbia il domicilio o la sede in
-Svizzera;
+li fornisce a titolo professionale o commerciale, senza modificarne la composizione con il proprio nome commerciale o per un altro impiego; chi fa
+fabbricare a terzi in Svizzera una sostanza, un preparato o un oggetto è considerato il fabbricante esclusivo, purché abbia il domicilio o la sede in Svizzera;
 
 b.
 
@@ -315,8 +314,7 @@ le nozioni fondamentali dell’ecologia e della tossicologia;
 
 b.
 
-la legislazione in materia di protezione dell’ambiente, della salute e dei
-lavoratori;
+la legislazione in materia di protezione dell’ambiente, della salute e dei lavoratori;
 
 c.
 
@@ -385,8 +383,7 @@ ripetuta negligenza alle prescrizioni previste dalla legislazione in materia di 
 decisione:
 a.
 
-esigere che il titolare dell’autorizzazione speciale frequenti un corso o
-sostenga un esame professionale; o
+esigere che il titolare dell’autorizzazione speciale frequenti un corso o sostenga un esame professionale; o
 
 b.
 
@@ -492,8 +489,7 @@ ordinanza.
 2 Se sospettano un’infrazione, gli uffici doganali sono autorizzati a trattenere la merce
 
 alla frontiera e a consultare le altre autorità esecutive ai sensi della presente ordinanza.
-Queste ultime si fanno carico degli ulteriori accertamenti e adottano le misure
-necessarie.
+Queste ultime si fanno carico degli ulteriori accertamenti e adottano le misure necessarie.
 
 22
 23
@@ -875,8 +871,7 @@ cento;
 
 b.
 
-il loro contenuto in massa di tetra-, penta-, esa- e eptabromodifeniletere
-secondo il numero 3 lettera d non supera per ciascuno lo 0,001 per cento
+il loro contenuto in massa di tetra-, penta-, esa- e eptabromodifeniletere secondo il numero 3 lettera d non supera per ciascuno lo 0,001 per cento
 (10 mg/kg).
 
 3 I divieti di cui al numero 1 capoversi 1 lettera b e 2 non si applicano inoltre ai
@@ -1778,8 +1773,7 @@ b
 
 gli altri composti organici fluorurati49 con una pressione di vapore di almeno
 0,1 mbar a 20° C oppure con un punto di ebollizione di al massimo 240° C a
-1013,25 mbar e il cui periodo di permanenza medio nell’atmosfera è di
-almeno 2 anni;
+1013,25 mbar e il cui periodo di permanenza medio nell’atmosfera è di almeno 2 anni;
 
 c.
 
@@ -1892,6 +1886,7 @@ alogenati. Essa è personale e non trasferibile.
 3 L’UFAM informa i Cantoni e l’Amministrazione federale delle dogane in merito
 
 alla concessione e alla revoca di autorizzazioni generali d’importazione.
+
 29
 
 814.81
@@ -2500,9 +2495,7 @@ il nome del fabbricante;
 
 b.
 
-un’indicazione dei pericoli per l’uomo e per l’ambiente e delle misure
-protettive, redatta in almeno due lingue ufficiali e conforme al modello
-seguente:
+un’indicazione dei pericoli per l’uomo e per l’ambiente e delle misure protettive, redatta in almeno due lingue ufficiali e conforme al modello seguente:
 Testa
 
 H = almeno 5 cm
@@ -2553,8 +2546,7 @@ le seguenti informazioni:
 
 a.
 
-l’avviso che un impiego non conforme comporta il pericolo di malattie
-polmonari e un maggior rischio cancerogeno; e
+l’avviso che un impiego non conforme comporta il pericolo di malattie polmonari e un maggior rischio cancerogeno; e
 
 b.
 
@@ -3430,8 +3422,7 @@ prima del trattamento biologico delle acque di scarico;
 
 c.
 
-ai prodotti per la lavorazione dei metalli destinati all’impiego in sistemi
-controllati e chiusi nei quali il liquido detergente è riciclato o incenerito;
+ai prodotti per la lavorazione dei metalli destinati all’impiego in sistemi controllati e chiusi nei quali il liquido detergente è riciclato o incenerito;
 
 d.
 
@@ -3681,10 +3672,9 @@ Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e
 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento
 (UE) 2018/675, GU L 114 del 4.5.2018, pag. 4.
 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre
-2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e
-delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca
-modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato
-da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
+2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
+al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo
+dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -4342,8 +4332,7 @@ secondo lo stato della tecnica per l’impiego in questione non esistono alterna
 
 b.
 
-la quantità di preparati contenenti catrame impiegata non supera quella
-necessaria per lo scopo perseguito; e
+la quantità di preparati contenenti catrame impiegata non supera quella necessaria per lo scopo perseguito; e
 
 c.
 
@@ -4530,8 +4519,8 @@ combustione mobili o fissi e come combustibili in sistemi chiusi;
 
 h.
 
-in prodotti cosmetici, se la sostanza è stata inclusa nell’elenco di cui al
-numero 5 esclusivamente per le seguenti proprietà intrinseche: «cancerogena», «mutagena», «pericolosa per la riproduzione» o «avente altri effetti gravi
+in prodotti cosmetici, se la sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le seguenti proprietà intrinseche: «cancerogena»,
+«mutagena», «pericolosa per la riproduzione» o «avente altri effetti gravi
 sulla salute umana»;
 
 i.
@@ -4542,16 +4531,16 @@ sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le
 Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n. II
 cpv. 2 dell’O del 1° lug. 2015 (RU 2015 2367), dai n. I delle O dell’UFAM del 27 ott. 2016
 (RU 2016 4051), del 10 gen. 2017 (RU 2017 173), del 27 set. 2018 (RU 2018 3519), dalla
-correzione del 26 feb. 2019 (RU 2019 759) e dal n. I dell’O del 17 apr. 2019, in vigore dal
-1° giu. 2019 (RU 2019 1495).
-104 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del
-18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la
-restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le
-sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento
-(CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione,
-nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione
-91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1;
-modificato da ultimo dal regolamento (UE) 2017/999, GU L 150 del 14.6.2017, pag. 7.
+correzione del 26 feb. 2019 (RU 2019 759), dal n. I dell’O del 17 apr. 2019 (RU 2019 1495)
+e dal n. I dell’O dell’UFAM del 29 set. 2020, in vigore dal 1° nov. 2020 (RU 2020 4315).
+104 Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre
+2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle
+sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche,
+che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del
+Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva
+76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE,
+93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal
+regolamento (UE) 2020/171, GU L 35 del 7.2.2020, pag. 1.
 105 RS 813.11
 
 70
@@ -4606,8 +4595,7 @@ un numero (numero del permesso), se:
 
 a.
 
-il richiedente mette a disposizione le informazioni secondo l’articolo 62
-paragrafi 4–6 del regolamento (CE) n. 1907/2006 adeguando l’analisi sociologica alle condizioni vigenti in Svizzera; e
+il richiedente mette a disposizione le informazioni secondo l’articolo 62 paragrafi 4–6 del regolamento (CE) n. 1907/2006 adeguando l’analisi sociologica alle condizioni vigenti in Svizzera; e
 
 b.
 
@@ -4926,13 +4914,9 @@ Cancerogeno
 
 9.
 
-Pentaossido di
-diarsenico n. CE
-215-116-9
+Pentaossido di diarse- Cancerogeno
+nico n. CE 215-116-9 (categoria 1A)
 n. CAS 1303-28-2
-
-Cancerogeno
-(categoria 1A)
 
 21 maggio
 2015
@@ -5115,15 +5099,12 @@ n. CAS 7789-12-0
 10588-01-9
 
 Cancerogeno
-(categoria 1B)
-Mutageno
-(categoria 1B)
-Tossico per la
-riproduzione
-(categoria 1B)
-
 1° giugno
+(categoria 1B)
 2021
+Mutageno (categoria 1B) Tossico per
+la riproduzione
+(categoria 1B)
 
 Uso in processi nei –
 quali non risultano
@@ -5166,17 +5147,14 @@ revisione
 19.
 
 Dicromato di potassio Cancerogeno
+1° giugno
 n. CE 231-906-6
 (categoria 1B)
-n. CAS 7778-50-9
-Mutageno
-(categoria 1B)
-Tossico per la
-riproduzione
-(categoria 1B)
-
-1° giugno
 2021
+n. CAS 7778-50-9
+Mutageno (categoria 1B) Tossico per
+la riproduzione
+(categoria 1B)
 
 –
 
@@ -5185,17 +5163,14 @@ riproduzione
 20.
 
 Dicromato di ammonio Cancerogeno
+1° giugno
 n. CE 232-143-1
 (categoria 1B)
-n. CAS 7789-09-5
-Mutageno
-(categoria 1B)
-Tossico per la
-riproduzione
-(categoria 1B)
-
-1° giugno
 2021
+n. CAS 7789-09-5
+Mutageno (categoria 1B) Tossico per
+la riproduzione
+(categoria 1B)
 
 –
 
@@ -5208,12 +5183,10 @@ n. CE 232-140-5
 n. CAS 7789-00-6
 
 Cancerogeno
-(categoria 1B)
-Mutageno
-(categoria 1B)
-
 1° giugno
+(categoria 1B)
 2021
+Mutageno (categoria 1B)
 
 –
 
@@ -5226,15 +5199,12 @@ n. CE 231-889-5
 n. CAS 7775-11-3
 
 Cancerogeno
-(categoria 1B)
-Mutageno
-(categoria 1B)
-Tossico per la
-riproduzione
-(categoria 1B)
-
 1° giugno
+(categoria 1B)
 2021
+Mutageno (categoria 1B) Tossico per
+la riproduzione
+(categoria 1B)
 
 –
 
@@ -5323,6 +5293,9 @@ n. CAS 101-14-4
 28.
 
 Tris(cromato) di
+dicromo
+n. CE 246-356-2
+n. CAS 24613-89-6
 
 1°aprile 2023 –
 
@@ -5331,6 +5304,7 @@ Tris(cromato) di
 76
 
 Cancerogeno
+(categoria 1B)
 
 814.81
 
@@ -5344,18 +5318,6 @@ alla base dei divieti
 
 Periodo di
 transizione
-
-Impieghi o categorie di
-impiego esentati
-
-Periodi di
-revisione
-
-dicromo
-n. CE 246-356-2
-n. CAS 24613-89-6
-
-(categoria 1B)
 
 29.
 
@@ -5393,8 +5355,443 @@ n. CAS 49663-84-5
 
 –
 
+32.
+
+1-Bromopropano
+Tossico per la
+(n-bromuro di propile) riproduzione
+n. CE: 203-445-0
+(categoria 1B)
+n. CAS: 106-94-5
+
+2 novembre
+2023
+
+–
+
+–
+
+33.
+
+Diisopentilftalato
+n. CE 210-088-4
+n. CAS 605-50-5
+
+Tossico per la
+riproduzione
+(categoria 1B)
+
+2 novembre
+2023
+
+–
+
+–
+
+34.
+
+Acido 1,2Tossico per la
+benzendicarbossilico, riproduzione
+esteri alchilici di-C6- (categoria 1B)
+8-ramificati, ricchi di
+C7
+n. CE 276-158-1
+n. CAS 71888-89-6
+
+2 novembre
+2023
+
+–
+
+–
+
+35.
+
+Acido 1,2Tossico per la
+benzenedicarbossilico, riproduzione
+esteri alchilici di-C7- (categoria 1B)
+11-ramificati e lineari
+n. CE 271-084-6
+n. CAS 68515-42-4
+
+2 novembre
+2023
+
+–
+
+–
+
+36.
+
+Acido 1,2Tossico per la
+benzendicarbossilico, riproduzione
+dipentilestere, ramifi- (categoria 1B)
+cato e lineare
+n. CE 284-032-2
+n. CAS 84777-06-0
+
+2 novembre
+2023
+
+–
+
+–
+
+37.
+
+Ftalato di
+bis(2-metossietile)
+n. CE 204-212-6
+n. CAS 117-82-8
+
+2 novembre
+2023
+
+–
+
+–
+
 Cancerogeno
 (categoria 1A)
+
+Tossico per la
+riproduzione
+(categoria 1B)
+
+Impieghi o categorie di
+impiego esentati
+
+Periodi di
+revisione
+
+77
+
+814.81
+
+Protezione dell’equilibrio ecologico
+
+N. di Sostanza
+registrazione
+
+Proprietà intrinseche
+alla base dei divieti
+
+Periodo di
+transizione
+
+Impieghi o categorie
+di impiego esentati
+
+Periodi di
+revisione
+
+38.
+
+Dipentilftalato
+n. CE 205-017-9
+n. CAS 131-18-0
+
+Tossico per la
+riproduzione
+(categoria 1B)
+
+2 novembre
+2023
+
+–
+
+–
+
+39.
+
+N-pentilisopentilftalato Tossico per la
+n. CE —
+riproduzione
+n. CAS 776297-69-9 (categoria 1B)
+
+2 novembre
+2023
+
+–
+
+–
+
+40.
+
+Olio di antracene
+n. CE 292-602-7
+n. CAS 90640-80-5
+
+Cancerogeno
+2 febbraio 2024 –
+(categoria 1B), se il
+contenuto di
+benzo[a]pirene
+supera lo 0,005 %,
+PBT, vPvB
+
+–
+
+41.
+
+Pece, catrame di
+Cancerogeno
+carbone, alta tempera- (categoria 1B),
+tura.
+PBT, vPvB
+n. CE 266-028-2
+n. CAS 65996-93-2
+
+2 febbraio 2024 –
+
+–
+
+42.
+
+4-(1,1,3,3Proprietà di
+2 maggio 2024 –
+tetrametilbutil)fenolo, interferenza con il
+etossilato [che comsistema endocrino
+prende sostanze ben
+definite e sostanze
+UVCB, polimeri e
+omologhi]
+n. CE —
+n. CAS —
+
+–
+
+43.
+
+4-nonilfenolo, ramifi- Proprietà di
+2 maggio 2024 –
+cato e lineare, etossilatointerferenza con il
+[sostanze con catena sistema endocrino
+alchilica lineare e/o
+ramificata C9 legata
+covalentemente in
+posizione 4 al fenolo,
+etossilato che coprono
+sostanze UVCB e ben
+definite, polimeri e
+omologhi, che includono qualsiasi isomero
+e/o combinazioni di
+isomeri]
+n. CE —
+n. CAS —
+
+–
+
+44.
+
+Acido 1,2Tossico per la
+benzendicarbossilico, riproduzione
+diesil estere, ramificato (categoria 1B)
+e lineare
+n. CE 271-093-5
+n. CAS 68515-50-4
+
+–
+
+78
+
+2 novembre
+2023
+
+–
+
+814.81
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+N. di Sostanza
+registrazione
+
+Proprietà intrinseche
+alla base dei divieti
+
+Periodo di
+transizione
+
+Impieghi o categorie
+di impiego esentati
+
+Periodi di
+revisione
+
+45.
+
+Ftalato di diesile
+n. CE 201-559-5
+n. CAS 84-75-3
+
+Tossico per la
+riproduzione
+(categoria 1B)
+
+2 novembre
+2023
+
+–
+
+–
+
+46.
+
+Acido 1,2Tossico per la
+benzendicarbossilico, riproduzione
+esteri alchilici
+(categoria 1B)
+di-C6-10; acido
+1,2-benzendicarbossilic
+o, diesteri misti decilici
+ed esilici e ottilici con
+una concentrazione ≥
+0,3 % di ftalato di
+diesile (n. CE
+201-559-5)
+n. CE 271-094-0;
+272-013-1
+n. CAS 68515-51-5;
+68648-93-1
+
+2 novembre
+2023
+
+–
+
+–
+
+47.
+
+Fosfato di trixilile
+n. CE 246-677-8
+n. CAS 25155-23-1
+
+Tossico per la
+riproduzione
+(categoria 1B)
+
+2 febbraio 2024 –
+
+–
+
+48.
+
+Perborato di sodio;
+Tossico per la
+acido perborico, sale di riproduzione
+sodio
+(categoria 1B)
+n. CE 239-172-9;
+234-390-0
+n. CAS —
+
+2 febbraio 2024 –
+
+–
+
+49.
+
+Perossometaborato di Tossico per la
+sodio
+riproduzione
+n. CE 231-556-4
+(categoria 1B)
+n. CAS 7632-04-4
+
+2 febbraio 2024 –
+
+–
+
+50.
+
+5-sec-butil-2-(2,4-dime vPvB
+tilcicloes-3-en-1-il)-5metil-1,3-diossano [1],
+5-sec-butil-2-(4,6-dime
+tilcicloes-3-en-1-il)-5-metil
+-1,3-diossano [2]
+(comprendenti qualsiasi
+singolo stereoisomero
+di [1] e [2] o qualsiasi
+combinazione degli
+stessi)
+n. CE —
+n. CAS —
+
+2 maggio 2024 –
+
+–
+
+79
+
+814.81
+
+Protezione dell’equilibrio ecologico
+
+N. di Sostanza
+registrazione
+
+Proprietà intrinseche
+alla base dei divieti
+
+Periodo di
+transizione
+
+Impieghi o categorie
+di impiego esentati
+
+Periodi di
+revisione
+
+51.
+
+2-(2H-benzotriazol-2-il PBT, vPvB
+)-4,6-diterzpentilfenolo
+(UV-328)
+n. CE 247-384-8
+n. CAS 25973-55-1
+
+2 agosto 2024 –
+
+–
+
+52.
+
+2,4-di-terz-butil-6vPvB
+(5-clorobenzotriazol-2il) fenolo
+(UV-327)
+n. CE 223-383-8
+n. CAS 3864-99-1
+
+2 agosto 2024 –
+
+–
+
+53.
+
+2-(2H-benzotriazolvPvB
+2-il)-4-(terz-butil)-6-(se
+c- butil)fenolo
+(UV-350)
+n. CE 253-037-1
+n. CAS 36437-37-3
+
+2 agosto 2024 –
+
+–
+
+54.
+
+2-benzotriazol-2-ilPBT, vPvB
+4,6-di-terz-butilfenolo
+(UV-320)
+n. CE 223-346-6
+n. CAS 3846-71-7
+
+2 agosto 2024 –
+
+–
 
 1bis Per le sostanze di cui ai numeri di registrazione 4–7, 10–12, nonché 14 e 15 è
 inoltre fissato un periodo di transizione fino al 1° maggio 2021 per gli impieghi
@@ -5413,6 +5810,29 @@ riparazione di un oggetto quando la sostanza interessata è o è stata impiegata
 nella produzione dell’oggetto, la cui riparazione è possibile soltanto con
 l’impiego di questa sostanza.
 
+1ter Per le sostanze di cui ai numeri di registrazione 32–46 è inoltre fissato un periodo
+
+di transizione fino al 2 luglio 2026 per gli impieghi seguenti:
+
+80
+
+a.
+
+produzione di un pezzo di ricambio destinato alla riparazione di un oggetto
+quando la sostanza interessata è o è stata impiegata nella produzione
+dell’oggetto, il cui funzionamento non è possibile senza l’impiego di questo
+pezzo di ricambio;
+
+b.
+
+riparazione di un oggetto quando la sostanza interessata è o è stata impiegata
+nella produzione dell’oggetto, la cui riparazione è possibile soltanto con
+l’impiego di questa sostanza.
+
+O sulla riduzione dei rischi inerenti ai prodotti chimici
+
+814.81
+
 2 L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni di cui al capo-
 
 verso 1. Nel far questo tiene conto delle modifiche dell’allegato XIV al regolamento
@@ -5422,7 +5842,7 @@ verso 1. Nel far questo tiene conto delle modifiche dell’allegato XIV al regol
 
 Cfr. nota a piè di pagina relativa al titolo di questo all.
 
-77
+81
 
 814.81
 
@@ -5501,7 +5921,7 @@ dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n
 (CEE) n. 3922/91 del Consiglio, modificato dalla GU L 212 del 22.8.2018, pag. 1.
 114 RS 0.748.0
 
-78
+82
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -5581,7 +6001,7 @@ recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del
 28.11.2001, pag. 67; modificata da ultimo dalla direttiva (UE) 2017/745, GU L 117 del
 5.5.2017, pag. 1.
 
-79
+83
 
 814.81
 
@@ -5606,7 +6026,7 @@ Il divieto di cui al numero 2 capoverso 1 non si applica:
 
 121
 
-80
+84
 
 a.
 
@@ -5713,7 +6133,7 @@ Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O
 (RU 2008 561), dal n. 2 dell’all. all’ O del 14 gen. 2009 (RU 2009 401) e dal n. II cpv. 2
 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015 (RU 2015 2367).
 
-81
+85
 
 814.81
 
@@ -5811,7 +6231,7 @@ l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere vision
 gratuitamente oppure consultati al seguente sito Internet: www.cheminfo.ch
 124 International Union of Pure and Applied Chemistry.
 
-82
+86
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -5900,7 +6320,7 @@ Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
 da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
 127 RS 813.11
 
-83
+87
 
 814.81
 
@@ -5941,7 +6361,7 @@ confidenziale i dati loro forniti e possono utilizzarli esclusivamente per scopi
 
 128
 
-84
+88
 
 a.
 
@@ -6045,7 +6465,7 @@ membro dell’UE una domanda di deroga relativa al campo d’impiego in
 
 RS 813.12
 
-85
+89
 
 814.81
 
@@ -6061,7 +6481,7 @@ b.
 
 tente non decide in merito alla richiesta di approvazione di una deroga.
 
-86
+90
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6154,7 +6574,7 @@ dell’UFAM del 19 ott. 2009 (RU 2009 5429), dal n. I 6 dell’O del 10 dic. 201
 1° lug. 2015, in vigore dal 1° set. 2016 (RU 2015 2367). Correzione del 20 giu. 2017
 (RU 2017 3541).
 
-87
+91
 
 814.81
 
@@ -6225,7 +6645,7 @@ visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 30
 oppure consultati al sito internet www.cheminfo.ch.
 132 International Union of Pure and Applied Chemistry.
 
-88
+92
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6347,7 +6767,7 @@ tale definizione.
 
 International Nomenclature of Cosmetic Ingredients.
 
-89
+93
 
 814.81
 
@@ -6407,7 +6827,7 @@ Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del
 da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
 135 RS 813.11
 
-90
+94
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6479,7 +6899,7 @@ International Nomenclature of Cosmetic Ingredients.
 RS 813.12
 RS 812.213
 
-91
+95
 
 814.81
 
@@ -6563,7 +6983,7 @@ tente non decide in merito alla richiesta di approvazione di una deroga.
 verso 1 non si applicano ai detersivi per lavastoviglie domestiche immessi sul mercato
 la prima volta prima del 1° gennaio 2017.
 
-92
+96
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -6575,7 +6995,7 @@ mercato secondo il capoverso 5, il dosaggio deve essere indicato in modo tale ch
 rispettando dette istruzioni, non si impieghino più di 2,5 g di fosforo per ciclo di
 lavaggio.
 
-93
+97
 
 814.81
 
@@ -6628,7 +7048,7 @@ modo visibile, leggibile e indelebile.
 
 139
 
-94
+98
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n.
 I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019 (RU 2019 1495).
@@ -6698,7 +7118,7 @@ industriale».
 3 La dicitura di cui ai capoversi 1 e 2 deve essere scritta in almeno due lingue ufficiali,
 in modo visibile, leggibile e indelebile.
 
-95
+99
 
 814.81
 
@@ -6746,8 +7166,7 @@ nell’aria o preparati e oggetti alternativi a quelli contenenti tali sostanze;
 
 b.
 
-la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria
-impiegate non superano i livelli necessari, secondo lo stato della tecnica, per
+la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria impiegate non superano i livelli necessari, secondo lo stato della tecnica, per
 raggiungere lo scopo perseguito; e
 
 c.
@@ -6762,12 +7181,6 @@ Etichettatura particolare
 1 I contenitori che contengono o conterranno sostanze elencate nell’allegato I del
 
 regolamento (UE) n. 517/2014141 devono essere etichettati con i seguenti dati:
-
-140
-141
-
-96
-
 a.
 
 la dicitura: «Contiene gas fluorurati ad effetto serra»;
@@ -6777,6 +7190,11 @@ b.
 le designazioni chimiche abbreviate delle sostanze stabili nell’aria che sono
 nei contenitori, utilizzando la nomenclatura industriale riconosciuta per il
 campo di applicazione in questione;
+
+140
+141
+
+100
 
 RS 814.318.142.1
 Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014,
@@ -6789,8 +7207,7 @@ c.
 
 814.81
 
-le quantità di sostanze in kg e in tonnellate di CO2 equivalenti nonché il
-potenziale di effetto serra delle sostanze.
+le quantità di sostanze in kg e in tonnellate di CO2 equivalenti nonché il potenziale di effetto serra delle sostanze.
 
 2 La dicitura di cui al capoverso 1 deve essere scritta in almeno due lingue ufficiali, in
 
@@ -6871,7 +7288,7 @@ superiore a 20 litri è tenuto a riprendere detti solventi, compresi le impurit�
 additivi derivanti dalla procedura utilizzata, oppure a garantirne la ripresa da parte di
 terzi, qualora il consumatore lo esiga.
 
-97
+101
 
 814.81
 
@@ -6883,9 +7300,6 @@ Riciclaggio
 
 Il Cantone può esigere dal detentore di rifiuti di solventi alogenati e dalle ditte che
 accettano tali rifiuti per smaltirli:
-
-6
-
 a.
 
 che accertino se esistono possibilità di riciclaggio o se è possibile crearle;
@@ -6899,6 +7313,8 @@ c.
 che provvedano al riciclaggio di tali rifiuti se ciò è tecnicamente possibile e
 sopportabile sotto il profilo economico e non causa un consumo di energia
 sproporzionato.
+
+6
 
 Disposizioni transitorie
 
@@ -6915,7 +7331,7 @@ anche un’etichettatura secondo l’articolo 4.3 ORRPChim nella versione del 7 
 142
 143
 
-98
+102
 
 RU 2012 6161
 RS 0.814.011
@@ -7006,7 +7422,7 @@ n. 2 dell’O del 4 nov. 2015 (RU 2015 4791) e dal n. I dell’O del 17 apr. 201
 1° giu. 2019 (RU 2019 1495).
 145 RS 813.12
 
-99
+103
 
 814.81
 
@@ -7078,7 +7494,7 @@ dilavamento e l’infiltrazione dei prodotti per la protezione del legno.
 
 146
 
-100
+104
 
 RS 813.11
 
@@ -7158,7 +7574,7 @@ Definizione
 Le vernici antivegetative sono biocidi appartenenti al tipo di prodotto 21 di cui
 all’allegato 10 OBioc.
 
-101
+105
 
 814.81
 
@@ -7238,7 +7654,7 @@ prodotti per la protezione del legno che adempiono i requisiti elencati nel nume
 capoverso 1 lettera a, se il legno trattato è stato fornito entro il 1° giugno 2019 e la sua
 utilizzazione è prevista entro il 1° giugno 2021 per uno dei seguenti impieghi:
 
-102
+106
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -7268,7 +7684,7 @@ che vengono realizzati al di fuori delle zone abitate; dopo avere consultato gli
 uffici federali interessati, l’UFAM emana delle raccomandazioni
 all’attenzione delle autorità esecutive.
 
-103
+107
 
 814.81
 
@@ -7349,13 +7765,13 @@ sotterranee è disciplinato dall’ordinanza del 12 maggio 2010150 sui prodotti 
 
 Aggiornato dal n. I 3 dell’O del 29 giu. 2011 (RU 2011 3379), dal n. II cpv. 3 dell’O del
 7 nov. 2012 (RU 2012 6161), dall’all. 9 n. 1 dell’O del 23 ott. 2013 sui pagamenti diretti
-(RU 2013 4145) ) e dall’all. n. 2 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2013 4145) e dall’all. n. 2 dell’O del 4 nov. 2015, in vigore dal 1° gen. 2016
 (RU 2015 4791).
 148 RS 814.201
 149 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
 150 RS 916.161
 
-104
+108
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -7417,7 +7833,7 @@ d.
 per l’eliminazione dei danni causati dalla fauna selvatica alle rinnovazioni
 naturali come pure alle piantagioni o ai rimboschimenti se ciò è indispensabile
 per la conservazione del patrimonio forestale.
-105
+109
 
 814.81
 
@@ -7482,7 +7898,7 @@ Obbligo di riconsegna
 che vuole smaltire a una persona tenuta a riprenderli o a un centro di raccolta appositamente designato.
 2 Le piccole quantità di prodotti fitosanitari devono essere riprese gratuitamente.
 
-106
+110
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -7553,7 +7969,7 @@ ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4205). La correzione del 7 mag. 
 concerne soltanto il testo francese (RU 2019 1339).
 152 RS 916.171
 
-107
+111
 
 814.81
 
@@ -7628,7 +8044,7 @@ animale
 Il tenore di inquinanti nei concimi minerali e nei prodotti derivati da sottoprodotti di
 origine animale non deve superare i seguenti valori limite:
 
-108
+112
 
 814.81
 
@@ -7700,7 +8116,7 @@ Cromo (Cr)
 
 1 000
 
-109
+113
 
 814.81
 
@@ -7779,7 +8195,7 @@ Limitazioni
 1 I concimi azotati possono essere sparsi soltanto nei periodi in cui le piante sono in
 grado di assimilare l’azoto. Se tuttavia esigenze particolari della coltivazione ri-
 
-110
+114
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -7839,7 +8255,7 @@ d.
 nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive
 delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio
 
-111
+115
 
 814.81
 
@@ -7897,7 +8313,7 @@ concimi minerali privi di azoto su pascoli alberati.
 153
 154
 
-112
+116
 
 RS 814.201
 Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
@@ -7920,7 +8336,7 @@ impianti esaminati.
 al numero 2.2.1 capoverso 3 e provvedono affinché il compost e il digestato non
 vengano forniti se la loro utilizzazione può danneggiare la fertilità del suolo.
 
-113
+117
 
 814.81
 
@@ -7986,7 +8402,7 @@ a.
 
 155
 
-114
+118
 
 sulle strade nazionali, se:
 1. lo spargimento della salamoia è effettuato meccanicamente con la tecnica della salamoia o del sale umido, e
@@ -8042,7 +8458,7 @@ sulle strade nazionali nonché in luoghi esposti.
 stabiliti i periodi, i luoghi e le modalità di impiego dei prodotti disgelanti oppure di
 altre procedure contro superfici ghiacciate e neve gelata.
 
-115
+119
 
 814.81
 
@@ -8113,7 +8529,7 @@ menzionati al capoverso 3.
 
 156
 
-116
+120
 
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. II cpv. 3 dell’O del 7 nov.
 2012, (RU 2012 6161) e dal n. II cpv. 2 dell’O del 1° lug. 2015, in vigore dal 1° set. 2015
@@ -8137,7 +8553,7 @@ Disposizioni transitorie
 Le pitture e le lacche al piombo come pure gli oggetti trattati con tali prodotti possono
 essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006.
 
-117
+121
 
 814.81
 
@@ -8210,7 +8626,7 @@ all’omologazione dei veicoli a motore a due o tre ruote e che abroga la dirett
 del Consiglio, GU L124 del 9.5.2002, pag. 1; modificata l’ultima volta dal regolamento
 (CE) n. 1137/2008, GU L 311 del 21.11.2008, pag. 1.
 
-118
+122
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -8268,7 +8684,7 @@ o superiore allo 0,1 per cento per applicazioni di consolidamento del suolo
 quali ad esempio l’iniezione, l’iniezione in profondità, la ripassatura dei
 giunti o la sigillatura.
 
-119
+123
 
 814.81
 
@@ -8320,9 +8736,8 @@ con altri materiali;
 
 b.
 
-la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria
-impiegate non sono superiori ai livelli necessari, secondo lo stato della
-tecnica, per raggiungere lo scopo perseguito; e
+la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria impiegate non sono superiori ai livelli necessari, secondo lo stato della tecnica,
+per raggiungere lo scopo perseguito; e
 
 c.
 
@@ -8338,7 +8753,7 @@ direttiva 76/769/CEE del Consiglio e le direttive della Commissione n. 91/155/CE
 ultimo dal regolamento (UE) n. 326/2015, GU L 58 del 3.3.2015, pag. 43.
 162 RS 817.02
 
-120
+124
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -8362,8 +8777,8 @@ nell’aria o preparati e oggetti alternativi a quelli fabbricati con tali sosta
 
 b.
 
-la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria
-impiegate non superano i livelli minimi necessari secondo lo stato della tecnica; e
+la quantità e il potenziale di effetto serra delle sostanze stabili nell’aria impiegate non superano i livelli minimi necessari secondo lo stato della tecnica;
+e
 
 c.
 
@@ -8399,7 +8814,7 @@ protettiva con un idoneo filtro antigas (di tipo A1 conforme alla norma EN 14387
 
 essere scritte in almeno due lingue ufficiali, in modo visibile, leggibile e indelebile.
 
-121
+125
 
 814.81
 
@@ -8469,7 +8884,7 @@ mercato di pneumatici e battistrada per la rigenerazione fabbricati prima del
 1° gennaio 2010.
 163
 
-122
+126
 
 RS 930.111
 
@@ -8480,7 +8895,7 @@ O sulla riduzione dei rischi inerenti ai prodotti chimici
 5 Il divieto di cui al numero 2 capoverso 1 lettera ebis non si applica agli oggetti
 immessi sul mercato per la prima volta prima del 1° settembre 2016.
 
-123
+127
 
 814.81
 
@@ -8539,7 +8954,7 @@ correzione del 18 set. 2018 (RU 2018 3215), dal n. I dell’O del 17 apr. 2019 (
 166 In vigore dal 1° gen. 2020 (RU 2019 1495).
 167 In vigore dal 1° gen. 2020 (RU 2019 1495).
 
-124
+128
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -8620,7 +9035,7 @@ combinati con un freddo positivo, o
 
 In vigore dal 1° gen. 2020 (RU 2019 1495).
 
-125
+129
 
 814.81
 
@@ -8684,7 +9099,7 @@ cooling e per kW di potenza di raffreddamento contengono:
 169
 170
 
-126
+130
 
 In vigore dal 1° gen. 2020 (RU 2019 1495).
 In vigore dal 1° gen. 2020 (RU 2019 1495).
@@ -8768,7 +9183,7 @@ c.
 
 secondo lo stato della tecnica sono state selezionate le sostanze refrigeranti
 stabili nell’aria con il minor impatto sul clima; e
-127
+131
 
 814.81
 d.
@@ -8850,7 +9265,7 @@ gestore di questo impianto si è previamente accertato dell’esistenza di tale 
 171
 172
 
-128
+132
 
 In vigore dal 1° gen. 2020 (RU 2019 1495).
 Queste norme possono essere consultate gratuitamente o ottenute dietro pagamento presso
@@ -8931,7 +9346,7 @@ pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2019.
 sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione
 secondo GU L 150 del 20.5.2014, pag. 195.
 
-129
+133
 
 814.81
 
@@ -8996,7 +9411,7 @@ mente, almeno a ogni intervento e a ogni manutenzione, la tenuta stagna:
 175
 176
 
-130
+134
 
 RU 2015 2367
 In vigore dal 1° gen. 2020 (RU 2019 1495).
@@ -9083,7 +9498,7 @@ Principio
 kg di prodotti refrigeranti deve notificarlo all’UFAM.
 2 Nella notifica devono figurare le seguenti indicazioni:
 
-131
+135
 
 814.81
 
@@ -9164,7 +9579,7 @@ stabili nell’aria elencati nell’allegato A del Protocollo di Kyoto dell’11
 
 177
 
-132
+136
 
 RU 2005 2917
 
@@ -9192,7 +9607,7 @@ RS 0.814.011
 RU 2011 113
 In vigore dal 1° gen. 2020 (RU 2019 1495).
 
-133
+137
 
 814.81
 
@@ -9258,7 +9673,7 @@ autovettura;
 
 181
 
-134
+138
 
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113), dal n. II cpv. 2 dell’O del
 1° lug. 2015 (RU 2015 2367) e dal n. I dell’O del 17 apr. 2019, in vigore dal 1° giu. 2019
@@ -9279,8 +9694,7 @@ quando la sicurezza delle persone negli aeroplani, nei veicoli speciali
 dell’esercito o negli impianti nucleari, tenendo conto dello stato della tecnica
 in materia di prevenzione degli incendi, non è sufficientemente garantita
 senza l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono o
-che sono stabili nell’aria; in altri casi analoghi l’UFAM può concedere
-deroghe temporanee ai detentori di singoli oggetti.
+che sono stabili nell’aria; in altri casi analoghi l’UFAM può concedere deroghe temporanee ai detentori di singoli oggetti.
 
 3
 3.1
@@ -9338,7 +9752,7 @@ c.
 
 per ogni prodotto estinguente che impoverisce lo strato di ozono da esportare:
 1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
-135
+139
 
 814.81
 
@@ -9405,7 +9819,7 @@ sono considerati rifiuti se sono contenuti in un apparecchio o un impianto che v
 186
 187
 
-136
+140
 
 RS 632.10
 RS 0.814.021
@@ -9491,7 +9905,7 @@ la quantità di prodotto estinguente fornita con gli apparecchi;
 c.
 
 la quantità di prodotto estinguente fornita per essere impiegata negli apparecchi e negli impianti;
-137
+141
 
 814.81
 d.
@@ -9571,7 +9985,7 @@ sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006 
 189 RS 0.814.011
 190 RU 2011 113
 
-138
+142
 
 814.81
 
@@ -9652,7 +10066,7 @@ dall’all. n. 3 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggett
 283), dalla correzione del 20 nov. 2018 (RU 2018 4093) e dal n. I dell’O del 17 apr. 2019,
 in vigore dal 1° giu. 2019 (RU 2019 1495).
 
-139
+143
 
 814.81
 b.
@@ -9678,8 +10092,7 @@ di preparati, soddisfano i criteri di cui all’allegato I del regolamento (CE) 
 
 a.
 
-classi di pericolo 2.2 (gas infiammabili), 2.6 (liquidi infiammabili) e 2.7
-(solidi infiammabili);
+classi di pericolo 2.2 (gas infiammabili), 2.6 (liquidi infiammabili) e 2.7 (solidi infiammabili);
 
 b.
 
@@ -9721,7 +10134,7 @@ miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca mo
 regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; nella versione menzionata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno 2015 sui prodotti chimici
 (OPChim).
 
-140
+144
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -9768,7 +10181,7 @@ d’impiego.
 Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata
 l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109.
 
-141
+145
 
 814.81
 
@@ -9816,7 +10229,7 @@ dell’ordinanza del 16 dicembre 1985195 contro l’inquinamento atmosferico.
 
 195
 
-142
+146
 
 RS 814.318.142.1
 
@@ -9890,7 +10303,7 @@ dell’installazione.
 Aggiornato dal n. I 6 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 (RU 2011 113).
 RS 734.27
 
-143
+147
 
 814.81
 
@@ -9960,7 +10373,7 @@ rifiuti di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pa
 I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati
 all’indirizzo www.cheminfo.ch.
 
-144
+148
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -10025,11 +10438,9 @@ Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 200
 relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva
 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva
 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
-202 Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme
-relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari
-(ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
+202 Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
 
-145
+149
 
 814.81
 
@@ -10105,7 +10516,7 @@ non sono già gravate da una tassa.
 
 203
 
-146
+150
 
 RS 814.610
 
@@ -10169,7 +10580,7 @@ durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
 
 RS 814.610
 
-147
+151
 
 814.81
 
@@ -10240,7 +10651,7 @@ attività economiche in relazione con la fabbricazione, l’importazione, la ven
 riciclaggio di pile.
 2 L’UFAM stipula di volta in volta per un periodo massimo di cinque anni un contratto con l’organizzazione. Il contratto stabilisce in particolare la parte della tassa che
 
-148
+152
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -10312,7 +10723,7 @@ e sulle domande concernenti i finanziamenti a terzi.
 mento conformemente al numero 6.4 capoverso 1 periodo 1.
 3 Le procedure sono rette dalle disposizioni della procedura amministrativa federale.
 
-149
+153
 
 814.81
 
@@ -10373,7 +10784,7 @@ del 1° luglio 2013.
 
 superiore a 5 kg che sono state immesse sul mercato entro il 1° gennaio 2012.
 
-150
+154
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -10421,8 +10832,9 @@ della direttiva 1999/45/CE207 e che devono essere contrassegnati con la frase H3
 Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic.
 2010 (RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012 (RU 2012 6161), dal n. II cpv.
 2 dell’O del 1° lug. 2015 (RU 2015 2367), dal n. I dell’O dell’UFAG del 27 ott. 2016
-(RU 2016 4051), dal n. I del 25 ott. 2017 (RU 2017 5963) e dal n. I dell’O dell’UFAM del
-27 set. 2018, in vigore dal 1° nov. 2018 (RU 2018 3519).
+(RU 2016 4051), dal n. I dell’O del 25 ott. 2017 (RU 2017 5963) e dai n. I delle O
+dell’UFAM del 27 set. 2018 (RU 2018 3519) e del 29 set. 2020, in vigore dal 1° nov. 2020
+(RU 2020 4315).
 206 Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del
 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle
 sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che
@@ -10434,7 +10846,7 @@ all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 
 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag.
 1.
 
-151
+155
 
 814.81
 
@@ -10499,7 +10911,7 @@ Divieti
 fabbricante sono vietate.
 208
 
-152
+156
 
 Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento
 delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione,
@@ -10577,19 +10989,18 @@ soluzione o della massa in fusione impiegata per la zincatura non è superiore a
 
 solo se il tenore di cadmio nello zinco applicato non supera il valore massimo di cui al
 capoverso 1.
-4 Il capoverso 3 non si applica all’importazione di oggetti zincati se sono solo
-ulteriormente lavorati o diversamente imballati in Svizzera e riesportati nella loro
-totalità.
+4 Il capoverso 3 non si applica all’importazione di oggetti zincati se sono solo ulte-
 
-153
+riormente lavorati o diversamente imballati in Svizzera e riesportati nella loro totalità.
+5 Per l’immissione sul mercato di materiali e componenti per veicoli, veicoli nonché
+
+apparecchiature elettriche ed elettroniche e relativi pezzi di ricambio contenenti
+componenti zincati si applicano i numeri 5, 7 capoversi 2 e 3 nonché l’allegato 2.18.
+157
 
 814.81
 
 Protezione dell’equilibrio ecologico
-
-5 Per l’immissione sul mercato di materiali e componenti per veicoli, veicoli nonché
-apparecchiature elettriche ed elettroniche e relativi pezzi di ricambio contenenti
-componenti zincati si applicano i numeri 5, 7 capoversi 2 e 3 nonché l’allegato 2.18.
 
 3bis
 Cadmio nelle leghe per brasatura
@@ -10626,16 +11037,20 @@ loro parti accessibili possono essere messi in bocca dai bambini.
 materiali legnosi nonché apparecchiature elettriche ed elettroniche contenenti piombo
 o composti di piombo si applicano il numero 4 e gli allegati 2.8, 2.17 e 2.18.
 
-154
+3ter.3 Relazione con l’ordinanza del 16 dicembre 2016209 sulle derrate
+alimentari e gli oggetti d’uso (ODerr)
+Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocattoli, gioielli e
+stoppini di candele contenenti piombo o composti di piombo destinati al grande
+209
+
+158
+
+RS 817.02
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
 814.81
 
-3ter.3 Relazione con l’ordinanza del 16 dicembre 2016209 sulle derrate
-alimentari e gli oggetti d’uso (ODerr)
-Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocattoli, gioielli e
-stoppini di candele contenenti piombo o composti di piombo destinati al grande
 pubblico, e tali oggetti o loro parti accessibili possono, in condizioni d’uso normali o
 ragionevolmente prevedibili, essere messi in bocca dai bambini.
 
@@ -10686,9 +11101,6 @@ alle pile portatili zinco-carbone e alle pile a bottone.
 
 2 Il divieto di cui al numero 3ter.2 capoverso 1 non si applica inoltre a:
 
-209
-210
-
 a.
 
 oggetti contenenti piombo non rivestiti, se esiste la prova che il tasso di cessione del piombo dall’oggetto o da sue parti accessibili non supera
@@ -10701,26 +11113,28 @@ di cessione di cui alla lettera a e il rivestimento è sufficiente a garantire c
 questo tasso di cessione non è superato per un periodo di almeno due anni, in
 condizioni d’uso normali o ragionevolmente prevedibili.
 
-RS 817.02
-Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle
-legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969,
-pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006,
-pag. 81.
-
-155
-
-814.81
-
 4
 4.1
-
-Protezione dell’equilibrio ecologico
 
 Metalli pesanti in imballaggi
 Definizioni
 
 1 Sono considerati metalli pesanti il piombo, il cadmio, il mercurio e i loro composti
 nonché il cromo(VI).
+
+210
+
+Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle
+legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969,
+pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006,
+pag. 81.
+
+159
+
+814.81
+
+Protezione dell’equilibrio ecologico
+
 2 Sono considerati imballaggi, inclusi i componenti, i prodotti fabbricati con diversi
 materiali e destinati alla ricezione, alla protezione, all’uso, alla fornitura o alla
 presentazione di merci.
@@ -10744,9 +11158,9 @@ agli imballaggi fabbricati interamente con cristallo al piombo;
 
 b.
 
-agli imballaggi fabbricati con altro vetro se il superamento del tenore di
-metalli pesanti di cui al numero 4.2 è riconducibile a materie prime secondarie
-e i metalli pesanti non sono stati aggiunti di proposito come componenti durante il processo di fabbricazione;
+agli imballaggi fabbricati con altro vetro se il superamento del tenore di metalli pesanti di cui al numero 4.2 è riconducibile a materie prime secondarie e
+i metalli pesanti non sono stati aggiunti di proposito come componenti durante
+il processo di fabbricazione;
 
 c.
 
@@ -10755,8 +11169,7 @@ alle capsule su bottiglie che contengono vino di un’annata anteriore al 1996;
 d.
 
 a casse e palette di plastica se:
-1. il superamento del tenore massimo di metalli pesanti secondo il
-numero 4.2 è dovuto al riciclaggio delle casse e palette di plastica,
+1. il superamento del tenore massimo di metalli pesanti secondo il numero 4.2 è dovuto al riciclaggio delle casse e palette di plastica,
 2. il materiale utilizzato per il riciclaggio proviene unicamente da altre
 casse o palette di plastica,
 3. l’introduzione di altro materiale non menzionato al numero 2 di questa
@@ -10773,7 +11186,7 @@ pure dello stato della tecnica.
 
 211
 
-156
+160
 
 GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente
 allegato possono essere consultati all’indirizzo www.cheminfo.ch.
@@ -10839,9 +11252,9 @@ sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva qu
 15.1.2015, pag. 1.
 214 Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000,
 relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla
-direttiva (UE) 2017/2096, GU L 299 del 16.11.2017, pag. 24.
+direttiva delegata (UE) 2020/363, GU L 67 del 5.3.2020, pag. 119.
 
-157
+161
 
 814.81
 
@@ -10892,7 +11305,7 @@ mercato secondo il capoverso 2.
 216
 217
 
-158
+162
 
 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
 Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
@@ -10968,8 +11381,7 @@ divieti di cui al numero 2 se:
 
 a.
 
-i superamenti dei valori limite non sono riconducibili alla materia prima
-secondaria; e
+i superamenti dei valori limite non sono riconducibili alla materia prima secondaria; e
 
 b.
 
@@ -10979,7 +11391,7 @@ o servono per l’impiego previsto.
 
 Aggiornato dal n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2008 561).
 
-159
+163
 
 814.81
 
@@ -10991,7 +11403,7 @@ Disposizione transitoria
 
 I divieti di cui al numero 2 entrano in vigore il 1° agosto 2006.
 
-160
+164
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -11040,14 +11452,15 @@ che immette sul mercato svizzero un’apparecchiatura elettrica o elettronica pr
 219
 
 Introdotto dal n. II cpv. 1 dell’O del 7 nov. 2012 (RU 2012 6161). Aggiornato dal n. I
-dell’O dell’UFAM del 27 ott. 2016 (RU 2016 4051) e dal n. I dell’O del 17 apr. 2019, in
-vigore dal 1° giu. 2019 (RU 2019 1495).
+dell’O dell’UFAM del 27 ott. 2016 (RU 2016 4051), dal n. I dell’O del 17 apr. 2019 (RU
+2019 1495) e dal n. I dell’O dell’UFAM del 29 set. 2020, in vigore dal 1° nov. 2020
+(RU 2020 4315).
 220 Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
 restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
 elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE)
 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
 
-161
+165
 
 814.81
 
@@ -11090,8 +11503,7 @@ N.
 
 Sostanze
 
-Valori massimi di concentrazione
-(contenuto in massa)
+Valori massimi di concentrazione (contenuto in massa)
 
 1.
 2.
@@ -11124,7 +11536,7 @@ n. CAS 85-68-7
 
 221
 
-162
+166
 
 0,1 per cento
 
@@ -11141,8 +11553,7 @@ N.
 
 Sostanze
 
-Valori massimi di concentrazione
-(contenuto in massa)
+Valori massimi di concentrazione (contenuto in massa)
 
 9.
 
@@ -11194,16 +11605,15 @@ aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzer
 inglese.
 222
 
-Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla
-restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed
-elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata
-(UE) 2018/742 della Commissione, GU L 123 del 18.5.2018, pag. 112.
+Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011,
+sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature
+elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla
+direttiva delegata (UE) 2020/366, GU L 67 del 5.3.2020, pag. 129.
 223 Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008,
-relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la
-decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
+relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
 224 Cfr. nota al n. 1 cpv. 1.
 
-163
+167
 
 814.81
 
@@ -11260,7 +11670,7 @@ b.
 su richiesta motivata dell’autorità cantonale competente, fornire a tale autorità
 tutte le informazioni e la documentazione necessarie per dimostrare la conformità delle apparecchiature elettriche ed elettroniche al presente allegato;
 
-164
+168
 
 O sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -11324,7 +11734,7 @@ i dettagli relativi alla mancata conformità e alle misure correttive adottate.
 che non conformi importate come pure dei richiami e dei ritiri di tali apparecchiature
 elettriche ed elettroniche e informare regolarmente i rivenditori a tale proposito.
 
-165
+169
 
 814.81
 
@@ -11391,7 +11801,7 @@ il numero 3 alla versione vigente degli allegati III e IV della direttiva
 norme armonizzate di cui al numero 5 capoverso 2 lettera b.
 225
 
-166
+170
 
 Cfr. nota al n. 1 cpv. 1.
 
@@ -11435,12 +11845,9 @@ Dispositivi medico-diagnostici in vitro
 
 Strumenti di monitoraggio e di controllo industriali destinati 22 luglio 2017
 esclusivamente a uso industriale e commerciale
-Altre apparecchiature che non rientrano nell’ambito di
-applicazione della direttiva 2002/95/CE226 (art. 4 par. 3
-della direttiva 2011/65/UE)227
+Altre apparecchiature che non rientrano nell’ambito di appli- 22 luglio 2019
+cazione della direttiva 2002/95/CE226 (art. 4 par. 3 della direttiva 2011/65/UE)227
 b.
-
-22 luglio 2019
 
 alle altre apparecchiature elettriche ed elettroniche immesse sul mercato in
 Svizzera o in uno Stato membro dell’UE o dell’AELS prima del 1° luglio
@@ -11477,7 +11884,7 @@ elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata da ultimo dalla decisio
 174 dell’1.7.2011, pag. 88.
 227 Cfr. nota relativa al n. 1 cpv. 1.
 
-167
+171
 
 814.81
 b.
@@ -11528,4 +11935,4 @@ mercato prima del 22 luglio 2029.
 elettroniche che contengono esabromobifenile o difenileteri bromati ad eccezione di
 quelle che contengono decabromodifeniletere.
 
-168
+172
