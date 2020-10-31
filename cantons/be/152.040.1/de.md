@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.040.1"
 title: "Datenschutzverordnung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132111/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23528"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 152.040.1
 
 Datenschutzverordnung (DSV)
-vom 22.10.2008 (Stand 01.01.2009)
+vom 22.10.2008 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 38 des Datenschutzgesetzes vom 19. Februar 1986
@@ -38,11 +38,11 @@ die Identifizierung der betroffenen Person sicherzustellen und
 die persönlichen Daten der betroffenen Person bei der Gesuchsbehandlung vor dem Zugriff unberechtigter Dritter zu schützen.
 
 2 Bekanntgabe ins Ausland
-Art. 2
-Veröffentlichung in elektronischer Form
+Art. 2 Veröffentlichung in elektronischer Form
 1
-Werden Personendaten mittels automatisierter Informations- und Kommunikationsdienste zwecks Information der Öffentlichkeit zugänglich gemacht, so stellt
-die verantwortliche Behörde sicher, dass die Rechtsgrundlage auch die Datenbekanntgabe ins Ausland erlaubt.
+Werden Personendaten mittels automatisierter Informations- und Kommunikationsdienste zwecks Information der Öffentlichkeit zugänglich gemacht, so
+stellt die verantwortliche Behörde sicher, dass die Rechtsgrundlage auch die
+Datenbekanntgabe ins Ausland erlaubt.
 
 1)
 
@@ -56,11 +56,10 @@ BSG 152.04
 
 2
 
-Art. 3
-Informationspflicht
+Art. 3 Informationspflicht
 1
 Wurde die Aufsichtsstelle über die Garantien gemäss Artikel 14a Absatz 2
-Buchstabe a KDSG1) informiert, so gilt die Informationspflicht für alle weiteren
+Buchstabe a KDSG3) informiert, so gilt die Informationspflicht für alle weiteren
 Bekanntgaben als erfüllt, die unter denselben Garantien erfolgen, soweit die
 Kategorien der Empfängerinnen oder der Empfänger, der Zweck der Bearbeitung und die Datenkategorien im Wesentlichen unverändert bleiben.
 2
@@ -72,8 +71,7 @@ Die verantwortliche Behörde trifft Massnahmen, um sicherzustellen, dass die
 Empfängerin oder der Empfänger die Garantien beachtet.
 
 3 Technische und organisatorische Massnahmen
-Art. 4
-Grundsatz
+Art. 4 Grundsatz
 1
 Die verantwortliche Behörde, die Personendaten bearbeitet oder ein Datenkommunikationsnetz zur Verfügung stellt, sorgt mit technischen und organisatorischen Massnahmen für die Vertraulichkeit, die Verfügbarkeit und die Richtigkeit der Daten (Art. 17 KDSG). Insbesondere schützt sie die Systeme gegen
 folgende Risiken:
@@ -101,7 +99,7 @@ Einschätzung der möglichen Risiken für die betroffenen Personen,
 gegenwärtigem Stand der Technik.
 3
 Die Risiken und Massnahmen sind periodisch zu überprüfen.
-1)
+3)
 
 BSG 152.04
 
@@ -109,8 +107,7 @@ BSG 152.04
 
 152.040.1
 
-Art. 5
-Besondere Massnahmen
+Art. 5 Besondere Massnahmen
 1
 Die verantwortliche Behörde trifft insbesondere bei der elektronischen Bearbeitung von Personendaten die folgenden technischen und organisatorischen
 Massnahmen:
@@ -139,8 +136,7 @@ Eingabekontrolle: In automatisierten Systemen muss nachträglich überprüft wer
 2
 Die Datensammlungen sind so zu gestalten, dass die betroffenen Personen
 ihr Auskunftsrecht und ihr Recht auf Berichtigung wahrnehmen können.
-Art. 6
-Protokollierung
+Art. 6 Protokollierung
 1
 Die verantwortliche Behörde protokolliert die automatisierte Bearbeitung von
 besonders schützenswerten Personendaten oder von Personendaten, die einer
@@ -162,8 +158,7 @@ verwendet werden. Abweichende Vorgaben in der Gesetzgebung oder in
 Betriebsbewilligungen bleiben vorbehalten.
 
 4 Vorabkontrolle
-Art. 7
-Begriffe
+Art. 7 Begriffe
 1
 Technische Mittel mit besonderen Risiken für die Rechte und Freiheiten der
 betroffenen Personen im Sinne von Artikel 17a Absatz 1 Buchstabe d KDSG
@@ -202,8 +197,7 @@ erfüllt.
 
 152.040.1
 
-Art. 8
-Verzicht auf Vorabkontrolle
+Art. 8 Verzicht auf Vorabkontrolle
 1
 Gemeinden und andere gemeinderechtliche Körperschaften können auf eine
 Vorabkontrolle verzichten, wenn
@@ -212,12 +206,11 @@ a
 b
 
 sie Datenbearbeitungssysteme oder -programme einsetzen, für die eine
-Zertifizierung nach Artikel 11 des Bundesgesetzes vom 19. Juni 1992 über
-den Datenschutz (DSG)1) vorliegt und diese sowohl die Informatiksicherheit als auch den Datenschutz insgesamt umfasst oder
+Zertifizierung nach Artikel 11 des Bundesgesetzes vom 19. Juni 1992
+über den Datenschutz (DSG)4) vorliegt und diese sowohl die Informatiksicherheit als auch den Datenschutz insgesamt umfasst oder
 die Datenbearbeitung einschliesslich der elektronisch archivierten Datenbearbeitungen weniger als 500 Personen betrifft.
 
-Art. 9
-Delegation
+Art. 9 Delegation
 1
 Für die Informatikprojekte des Kantons und für Informatikprojekte, an die der
 Kanton nach der besonderen Gesetzgebung Abgeltungen gewährt, regelt die
@@ -243,16 +236,14 @@ im Staats- oder Gemeindearchiv aufbewahrt werden oder
 in Form von Jahrbüchern der Öffentlichkeit zugänglich sind.
 
 6 Auskunftsrecht
-Art. 11
-Modalitäten
+Art. 11 Modalitäten
 1
 Die Auskunft oder der begründete Entscheid über die Einschränkung des
-Auskunftsrechts (Art. 21 und 22 KDSG) ist spätestens innert 30 Tagen seit dem
-Eingang des Auskunftsbegehrens zu erteilen. Kann die Auskunft nicht innert 30
-Tagen erteilt werden, so muss die verantwortliche Behörde die Gesuchstellerin
-oder den Gesuchsteller darüber benachrichtigen und ihr oder ihm die Frist mitteilen, in der die Auskunft erfolgen wird.
+Auskunftsrechts (Art. 21 und 22 KDSG) ist spätestens innert 30 Tagen seit
+dem Eingang des Auskunftsbegehrens zu erteilen. Kann die Auskunft nicht innert 30 Tagen erteilt werden, so muss die verantwortliche Behörde die Gesuchstellerin oder den Gesuchsteller darüber benachrichtigen und ihr oder ihm die
+Frist mitteilen, in der die Auskunft erfolgen wird.
 
-1)
+4)
 
 SR 235.1
 
@@ -270,8 +261,7 @@ die Identifizierung der betroffenen Person sicherzustellen und
 die persönlichen Daten der betroffenen Person bei der Auskunftserteilung
 vor dem Zugriff unberechtigter Dritter zu schützen.
 
-Art. 12
-Auskunft über Daten von verstorbenen Personen
+Art. 12 Auskunft über Daten von verstorbenen Personen
 1
 Wird Auskunft über Daten von verstorbenen Personen verlangt, so ist sie zu
 erteilen, wenn die Gesuchstellerin oder der Gesuchsteller ein Interesse an der
@@ -279,18 +269,15 @@ Auskunft nachweist und keine überwiegenden Interessen von Angehörigen der
 verstorbenen Person oder von Dritten entgegenstehen. Bei naher Verwandtschaft sowie Ehe oder eingetragener Partnerschaft mit der verstorbenen Person gilt dieser Nachweis als erbracht. Vorbehalten bleiben besondere Geheimhaltungspflichten.
 
 7 Datenschutzaufsichtsstelle, Kontaktstellen für Datenschutz
-Art. 13
-Dokumentation
+Art. 13 Dokumentation
 1
 Die verantwortlichen Behörden legen der Aufsichtsstelle alle Vorlagen über
 Erlasse und andere Massnahmen nach Artikel 34 Absatz 1 Buchstabe k KDSG
 vor, welche die Bearbeitung von Personendaten und den Datenschutz betreffen.
 2
 
-Die Direktionen und die Staatskanzlei teilen der kantonalen Aufsichtsstelle
-ihre Verfügungen und Entscheide im Bereich des Datenschutzes in anonymisierter Form mit.
-Art. 14
-Gemeinden, Ausgabenbefugnis
+Die Direktionen und die Staatskanzlei teilen der kantonalen Aufsichtsstelle ihre Verfügungen und Entscheide im Bereich des Datenschutzes in anonymisierter Form mit.
+Art. 14 Gemeinden, Ausgabenbefugnis
 1
 Treffen die Gemeinden und die anderen gemeinderechtlichen Körperschaften
 keine abweichende Regelung, verfügen ihre Aufsichtsstellen pro Jahr über folgende Ausgabenbefugnis:
@@ -298,9 +285,9 @@ a
 b
 c
 
-1)
+5)
 
-1000 Franken für Kleinstkörperschaften gemäss Artikel 64a der Gemeindeverordnung1),
+1000 Franken für Kleinstkörperschaften gemäss Artikel 64a der Gemeindeverordnung5),
 5000 Franken für Gemeinden bis 10 000 Einwohner und für die andern
 gemeinderechtlichen Körperschaften,
 10 000 Franken für Gemeinden mit mehr als 10 000 Einwohnern.
@@ -311,8 +298,7 @@ BSG 170.111
 
 152.040.1
 
-Art. 15
-Kontaktstelle für Datenschutz
+Art. 15 Kontaktstelle für Datenschutz
 1
 Die Staatskanzlei und die Direktionen bezeichnen jeweils mindestens eine
 Kontaktstelle für Datenschutz. Diese
@@ -333,14 +319,13 @@ Bezeichnen die Direktionen und die Staatskanzlei keine anderen Stellen, sind
 die Rechtsdienste der Direktionen und der Staatskanzlei bzw. die Amtsjuristinnen und -juristen Kontaktstelle.
 3
 
-Die Beratung der gemeinderechtlichen Körperschaften in allgemeinen Datenschutzfragen erfolgt durch das Amt für Gemeinden und Raumordnung der Justiz-, Gemeinde- und Kirchendirektion. Zu fachspezifischen Datenschutzfragen
-erfolgt die Beratung durch die je zuständigen Rechtsdienste der Direktionen
-und der Staatskanzlei bzw. die Amtsjuristinnen und -juristen. Die kantonale Datenschutzaufsichtsstelle bleibt Anlaufstelle für die Datenschutzaufsichtsstellen
-gemeinderechtlicher Körperschaften.
+Die Beratung der gemeinderechtlichen Körperschaften in allgemeinen Datenschutzfragen erfolgt durch das Amt für Gemeinden und Raumordnung der Direktion für Inneres und Justiz. Zu fachspezifischen Datenschutzfragen erfolgt
+die Beratung durch die je zuständigen Rechtsdienste der Direktionen und der
+Staatskanzlei bzw. die Amtsjuristinnen und -juristen. Die kantonale Datenschutzaufsichtsstelle bleibt Anlaufstelle für die Datenschutzaufsichtsstellen
+gemeinderechtlicher Körperschaften. *
 
 8 Verfahren und Rechtsschutz
-Art. 16
-Zuständigkeiten der Behörden der Verwaltungsrechtspflege
+Art. 16 Zuständigkeiten der Behörden der Verwaltungsrechtspflege
 1
 Die Zuständigkeiten der Behörden der Verwaltungsrechtspflege richten sich
 grundsätzlich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
@@ -351,15 +336,15 @@ von Privaten, die kantonale öffentliche Aufgaben erfüllen, kann bei jener Dire
 dem Fachbereich am nächsten steht.
 3
 
-Gegen Verfügungen von Organen des Grossen Rates kann das Plenum angerufen werden.
+Gegen Verfügungen von Organen des Grossen Rates kann das Plenum
+angerufen werden.
 
 152.040.1
 
 8
 
 9. Schlussbestimmungen
-Art. 17
-Änderung von Erlassen
+Art. 17 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -369,26 +354,21 @@ Folgende Erlasse werden geändert:
 5.
 
 Verordnung vom 26. Oktober 1994 über die Information der Bevölkerung
-(Informationsverordnung; IV)1)
-Verordnung vom 26. Juni 1996 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)2)
+(Informationsverordnung; IV)6)
+Verordnung vom 26. Juni 1996 über das Vernehmlassungs- und das Mitberichtsverfahren (VMV)7)
 Verordnung über die Organisation und die Aufgaben der Justiz-,
-Gemeinde- und Kirchendirektion vom 18. Oktober 1995 (Organisationsverordnung JGK; OrV JGK)3)
+Gemeinde- und Kirchendirektion vom 18. Oktober 1995 (Organisationsverordnung JGK; OrV JGK)8)
 Verordnung über die Gebühren der Kantonsverwaltung vom 22. Februar
-1995 (Gebührenverordnung; GebV)4)
-Spitalversorgungsverordnung vom 30. November 2005 (SpVV) 5)
+1995 (Gebührenverordnung; GebV)9)
+Spitalversorgungsverordnung vom 30. November 2005 (SpVV)10)
 
-Art. 18
-Inkrafttreten
+Art. 18 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
 Bern, 22. Oktober 2008
 
-1)
-2)
-3)
-4)
-5)
+6)
 
 Im Namen des Regierungsrates
 Die Präsidentin: Egger-Jenzer
@@ -396,9 +376,13 @@ Der Staatsschreiber: Nuspliger
 
 BSG 107.111
 BSG 152.025
+8)
 BSG 152.221.131
+9)
 BSG 154.21
+10)
 Aufgehoben durch Spitalversorgungsverordnung vom 23. 10. 2013, BSG 812.112
+7)
 
 9
 
@@ -407,18 +391,23 @@ Aufgehoben durch Spitalversorgungsverordnung vom 23. 10. 2013, BSG 812.112
 Änderungstabelle - nach Beschluss
 Beschluss
 22.10.2008
+02.09.2020
 
 Inkrafttreten
 01.01.2009
+01.11.2020
 
 Element
 Erlass
+Art. 15 Abs. 3
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 08-119
+20-091
 
 152.040.1
 
@@ -427,15 +416,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 15 Abs. 3
 
 Beschluss
 22.10.2008
+02.09.2020
 
 Inkrafttreten
 01.01.2009
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 08-119
+20-091
