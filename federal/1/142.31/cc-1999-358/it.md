@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Legge del 26 giugno 1998 sull'asilo (LAsi)"
 short: "LAsi"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-it-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20201101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’asilo
 142.31
 
 (LAsi)
-del 26 giugno 1998 (Stato 1° aprile 2020)
+del 26 giugno 1998 (Stato 1° novembre 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;2
@@ -2967,9 +2967,9 @@ Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 20
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745, 2007 5573; FF 2002 6087).
 Tali Accordi sono elencati nell’all. 1.
-Introdotto dall’all. n. 1 della alla LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza
-e di comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore
-dal 1° ott. 2015 (RU 2015 3023; FF 2013 2195).
+Introdotto dall’all. n. 1 della LF del 20 giu. 2014 (Violazioni dell’obbligo di diligenza e di
+comunicazione delle imprese di trasporto aereo; sistemi d’informazione), in vigore dal 1°
+ott. 2015 (RU 2015 3023; FF 2013 2195).
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745, 2007 5573; FF 2002 6087).
 
@@ -4810,11 +4810,18 @@ adeguati.
 Capitolo 9: Collaborazione internazionale357
 Art. 113
 
-...358
+Principi358
 
 La Confederazione partecipa all’armonizzazione a livello internazionale della politica europea in materia di rifugiati e alla soluzione dei problemi dei rifugiati
 all’estero. Essa sostiene l’attività delle istituzioni internazionali di soccorso. Collabora segnatamente con l’Alto Commissariato delle Nazioni Unite per i rifugiati.
 Art 114359
+
+Trattati internazionali
+
+Al fine di implementare un credito quadro per la migrazione, approvato in virtù
+dell’articolo 91 capoverso 7 in combinato disposto con l’articolo 113 o dell’articolo 93 capoverso 1 lettera c e capoverso 2, il Consiglio federale può concludere
+trattati internazionali sul versamento di sussidi ad alcuni Stati membri dell’UE o a
+organizzazioni internazionali. Consulta previamente le Commissioni competenti.
 
 356
 357
@@ -4822,10 +4829,10 @@ Art 114359
 RS 142.20
 Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014
 (RU 2013 4375 5357; FF 2010 3889, 2011 6503).
-358 Abrogata dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-359 Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
+358 Nuovo testo giusta il n. I della LF del 20 dic. 2019, in vigore dal 1° nov. 2020
+(RU 2020 3989; FF 2018 5563).
+359 Nuovo testo giusta il n. I della LF del 20 dic. 2019, in vigore dal 1° nov. 2020
+(RU 2020 3989; FF 2018 5563).
 
 72
 
