@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120771/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur la mensuration officielle (OCMO)
-du 05.03.1997 (état au 01.01.2019)
+du 05.03.1997 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 12, 13, alinéa 2, 17, alinéa 2, 23, alinéa 2 et 42, alinéa 1 de l’ordonnance fédérale du 18 novembre 1992 sur la mensuration officielle (OMO) 1)
@@ -197,7 +197,7 @@ Art. 12
 Relations avec le bureau du registre foncier
 1
 Le géomètre conservateur ou la géomètre conservatrice et le bureau du registre foncier se prêtent mutuellement assistance. Ils fournissent gratuitement
-les renseignements nécessaires à l'accomplissement de leurs tâches.
+les renseignements nécessaires à l'accomplissement de leurs tâches. *
 2
 
 Le géomètre conservateur ou la géomètre conservatrice veille à ce que la
@@ -207,7 +207,7 @@ inscrites au second.
 
 Au surplus, les relations entre le géomètre conservateur ou la géomètre
 conservatrice et le bureau du registre foncier sont régies par les instructions de
-la Direction de la justice, des affaires communales et des affaires ecclésiastiques et de la Direction des travaux publics, des transports et de l'énergie.
+la Direction de l’intérieur et de la justice. *
 
 5
 
@@ -269,11 +269,7 @@ Le géomètre conservateur ou la géomètre conservatrice transmet sans délai
 construction.
 
 2…*
-Art. 13 *
-
-…
-
-Art. 14 *
+Art. 13–14 *
 
 …
 
@@ -387,7 +383,7 @@ ou à la mandante, ou, à défaut, au propriétaire foncier ou à la propriétai
 couche d'information «biens-fonds» en cours mais non encore inscrites au registre foncier. Si ce délai expire sans avoir été utilisé, le géomètre conservateur
 ou la géomètre conservatrice les annule. Les frais d'annulation et de rétablissement éventuel de l'abornement antérieur sont supportés par le mandant ou la
 mandante, ou, à défaut, par la commune (art. 41 de la loi du 15 janvier 1996
-sur la mensuration officielle [LMO]1)). Celle-ci sera informée avant le début des
+sur la mensuration officielle [LMO] 1)). Celle-ci sera informée avant le début des
 travaux.
 
 T2 Disposition transitoire de la modification du 02.03.2011 *
@@ -655,6 +651,9 @@ Décision
 11.11.2015
 11.11.2015
 21.11.2018
+02.09.2020
+02.09.2020
+02.09.2020
 
 10
 Entrée en vigueur
@@ -682,6 +681,9 @@ Entrée en vigueur
 01.01.2016
 01.01.2016
 01.01.2019
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -713,6 +715,9 @@ Art. 17 al. 1
 Annexe 1
 Annexe 2
 Annexe 1
+Art. 12 al. 1
+Art. 12 al. 3
+Art. 12 al. 4
 
 abrogé
 abrogé
@@ -738,6 +743,9 @@ modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+modifié
+modifié
+modifié
 
 15-94
 15-94
@@ -763,6 +771,9 @@ Contenu modifié
 15-94
 15-94
 18-098
+20-088
+20-088
+20-088
 
 11
 
@@ -806,14 +817,14 @@ Art. 11 al. 2
 Art. 11 al. 2
 Art. 11 al. 3
 Art. 11 al. 3
+Art. 12 al. 1
+Art. 12 al. 3
+Art. 12 al. 4
 Art. 12 al. 4
 Art. 12a
 Art. 12a al. 2
 Art. 12a al. 3
 Art. 12b
-Titre 2
-Art. 13
-Art. 14
 
 05.03.1997
 11.11.2015
@@ -848,13 +859,13 @@ Art. 14
 11.11.2015
 26.01.2005
 11.11.2015
+02.09.2020
+02.09.2020
 29.10.2008
+02.09.2020
 09.08.2000
 14.10.2009
 14.10.2009
-11.11.2015
-11.11.2015
-11.11.2015
 11.11.2015
 
 Entrée en vigueur
@@ -891,13 +902,13 @@ Entrée en vigueur
 01.01.2016
 01.04.2005
 01.01.2016
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.10.2000
 01.01.2010
 01.01.2010
-01.01.2016
-01.01.2016
-01.01.2016
 01.01.2016
 
 Modification
@@ -938,13 +949,13 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
 introduit
-abrogé
-abrogé
-abrogé
 
 97-34
 15-94
@@ -979,13 +990,13 @@ abrogé
 15-94
 05-11
 15-94
+20-088
+20-088
 08-122
+20-088
 00-61
 09-119
 09-119
-15-94
-15-94
-15-94
 15-94
 
 215.341.1
@@ -996,6 +1007,9 @@ Elément
 
 Décision
 
+Titre 2
+Art. 13
+Art. 14
 Art. 14 al. 1
 Titre 3
 Art. 15 al. 1
@@ -1021,6 +1035,9 @@ Annexe 1
 Annexe 2
 Annexe 2
 
+11.11.2015
+11.11.2015
+11.11.2015
 26.01.2005
 02.03.2011
 02.03.2011
@@ -1047,6 +1064,9 @@ Annexe 2
 11.11.2015
 
 Entrée en vigueur
+01.01.2016
+01.01.2016
+01.01.2016
 01.04.2005
 01.06.2011
 01.06.2011
@@ -1076,6 +1096,9 @@ Modification
 
 Référence ROB
 
+abrogé
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1101,6 +1124,9 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 
+15-94
+15-94
+15-94
 05-11
 11-28
 11-28
