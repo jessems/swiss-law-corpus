@@ -1,1490 +1,1550 @@
 ---
 jurisdiction: "NW"
 number: "631.1"
-title: "Gesetz über die Rechte am Wasser"
+title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/65104/de"
+version: "2020-11-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/631.1/versions/1256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12588"
-format: "pdf"
+format: "lexwork"
 ---
 
 631.1
-Gesetz
-über die Rechte am Wasser
-(Wasserrechtsgesetz, WRG)19
-vom 30. April 19671
 
-Di e L a nds g em ei nd e,
-gestützt auf Art. 52 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung betreffend die Wasserbaupolizei und die Nutzbarmachung der
-Wasserkräfte2 sowie des Schweizerischen Zivilgesetzbuches3,
-bes c h l ies s t:
+Gesetz<br>über die Gewässer
 
-I.
-Art. 1
+(Gewässergesetz, GewG)
 
-ALLGEMEINE BESTIMMUNGEN
-Hoheit
+vom 12.02.2020 (Stand 01.11.2020)
 
-1 Unter Vorbehalt der Befugnisse des Bundes steht die Hoheit über die
-öffentlichen Gewässer dem Kanton und im Rahmen dieses Gesetzes den
-Gemeinden zu.
-2 Die Gewässerhoheit erstreckt sich auch auf die privaten Gewässer,
-soweit es dieses Gesetz bestimmt.
+Der Landrat von Nidwalden,
 
-Art. 2
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 12 des Bundesgesetzes vom 21. Juni 1991 über den Wasserbau[^1], Art. 75 des Bundesgesetzes vom 22. Dezember 1916 über die Nutzbarmachung der Wasserkräfte (Wasserrechtsgesetz, WRG)[^2], Art. 45 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG)[^3] und Art. 664 des Schweizerischen Zivilgesetzbuches (ZGB)[^4],
 
-Öffentliche Gewässer
+beschliesst:
 
-Öffentliche Gewässer sind unter Vorbehalt von Art. 4:
-1. die Seen, die Flüsse und die Bäche, die für Wassernutzungsanlagen
-benützt werden oder sich hiezu eignen;
-2. die Grundwasservorkommen, die nach ihrer Grösse oder ihrem Nutzen von allgemeiner Bedeutung sind.
-Art. 3
+# 1 Allgemeine Bestimmungen
 
-Seen
+###### Art. 1 Gegenstand, Geltungsbereich
 
-1 Der Strandboden an den Seen ist Bestandteil des öffentlichen Gewässers; wo keine Grundbuchvermessung besteht, gilt der mittlere Hochwasserstand als Grenze.
+<sup>1</sup> Dieses Gesetz regelt:
 
-Stand: 1. Oktober 2018
+- 1. den Hochwasserschutz, die Revitalisierung und den Unterhalt der Gewässer;
+- 2. den Schutz der Gewässer;
+- 3. die Nutzung der Gewässer;
+- 4. die Wasserversorgung.
 
-1
+<sup>2</sup> Vorbehalten bleiben die Regelungen der Spezialgesetzgebung, insbesondere die Gesetzgebungen über die Binnenschifffahrt[^5] und die Fischerei[^6].
 
-631.1
+<sup>3</sup> Dieses Gesetz gilt für alle öffentlichen und privaten Gewässer.
 
-Wasserrechtsgesetz, WRG
+###### Art. 2 Zweck
 
-2 Der Landrat erlässt über die Abtretung von Seegrund oder Strandboden sowie über die verleihungsweise Benützung von Seegebiet besondere Vorschriften.
+<sup>1</sup> Dieses Gesetz bezweckt den nachhaltigen Umgang mit Gewässern, insbesondere:
 
-Art. 4
+- 1. den Schutz von Menschen, Tieren und erheblichen Sachwerten vor schädlichen Auswirkungen der Gewässer;
+- 2. die Gewässer natürlich zu erhalten oder naturnah zu gestalten;
+- 3. den Schutz der Gewässer vor nachteiligen Einwirkungen;
+- 4. die Regelung der Nutzung der Gewässer;
+- 5. die Sicherstellung der Versorgung der Menschen, Tiere und Pflanzen mit Wasser in hinreichender Qualität und Menge.
 
-Privatrechte
+###### Art. 3 Begriffe
 
-1 Nachgewiesene Privatrechte an Gewässern und am Strandboden bleiben vorbehalten.
-2 An öffentlichen Gewässern und am Strandboden können weder durch
-Aneignung noch durch Ersitzung private Rechte erworben werden.
+<sup>1</sup> Die Begriffe richten sich nach dem Bundesrecht.
 
-Art. 5
-1
+<sup>2</sup> Soweit sich diese nicht aus dem Bundesrecht ergeben, definiert der Regierungsrat sie in einer Verordnung.
 
-Vermessung
+###### Art. 4 Öffentliche Gewässer 1. Grundsatz
 
-Die Flüsse und die Bäche sind zu vermessen.
+<sup>1</sup> Die ober- und unterirdischen Gewässer sind grundsätzlich öffentlich.
 
-2 Die Seen sind ins Grundbuch aufzunehmen; ihre Vermessung kann
-jedoch unterbleiben.
+<sup>2</sup> Die öffentlichen Gewässer unterstehen der Hoheit des Kantons.
 
-Art. 6
+<sup>3</sup> Sie stehen unabhängig der privatrechtlichen Eigentumsverhältnisse an den Grundstücken nicht im Privateigentum. An den öffentlichen Gewässern können keine privaten Rechte erworben werden.
 
-Duldungspflicht24
+<sup>4</sup> Der Kanton kann für die oberirdischen öffentlichen Gewässer selbständige Grundstücke ausscheiden.
 
-1 Die Grundeigentümerinnen und Grundeigentümer sind verpflichtet,
-den Durchfluss bestehender Gewässer zu dulden.
-2 Sie haben nach erfolgter Anzeige die vorübergehende Beanspruchung
-ihrer Grundstücke für Arbeiten im Zusammenhang mit der Planung von
-Nutzungsanlagen sowie für Wasserbau- oder Gewässerunterhaltsarbeiten zu dulden; für den hieraus entstehenden Schaden ist voller Ersatz zu
-leisten, der im Streitfall durch die Enteignungskommission festgelegt
-wird.
+###### Art. 5 2. Ausnahmen a) Quellen
 
-II.
-Art. 7
+<sup>1</sup> Quellen sind privat, wenn:
 
-ORGANISATION
-Aufsicht24
+- 1. deren oberirdischer Wasserlauf kein Gerinne zu bilden vermag; und
+- 2. sie eine mittlere Ergiebigkeit von weniger als 300 Litern pro Minute aufweisen.
 
-1 Die öffentlichen und privaten Gewässer unterstehen der Oberaufsicht
-des Regierungsrates; dieser ist zuständig für alle Verfügungen und Entscheide, die nicht ausdrücklich einer anderen Verwaltungsbehörde zugewiesen werden.24
+###### Art. 6 b) Nachweis privater Gewässer
 
-Die unmittelbare Aufsicht obliegt:
-der Direktion für die Engelbergeraa und die Einmündungen von Steinibach und Buoholzbach;24
-2. dem Gemeinderat für die übrigen öffentlichen und privaten Gewässer.
-2
+<sup>1</sup> Gewässer sind privat, wenn der Nachweis gemäss Art. 664 Abs. 2 ZGB[^7] erbracht werden kann. Es können auch nur Teile des Gewässers privat sein.
 
-1.
+<sup>2</sup> Der Nachweis gilt höchstens im Umfang der bisherigen rechtmässigen Nutzung.
 
-2
+<sup>3</sup> Für den Nachweis muss glaubhaft gemacht werden, dass:
 
-Wasserrechtsgesetz, WRG
+- 1. das Gewässer bereits vor dem Inkrafttreten des Gesetzes vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^8] ununterbrochen privat genutzt wurde;
+- 2. diese private Nutzung gemäss dem Wasserrechtsgesetz vom 30. April 1967 weiterhin ohne Bewilligung beziehungsweise Verleihung zulässig war; und
+- 3. eine Dienstbarkeit im Grundbuch eingetragen ist, sofern sich das genutzte Gewässer auf einem fremden Grundstück befindet.
 
-631.1
+<sup>4</sup> Bei Quellen gilt der Nachweis alternativ zu Abs. 3 als erbracht, wenn die Dienstbarkeit gemäss Art. 704 Abs. 2 ZGB vor dem Inkrafttreten des Wasserrechtsgesetzes vom 30. April 1967 im Grundbuch eingetragen wurde.
 
-3 Die Aufsichtsorgane wachen insbesondere darüber, dass die erforderlichen wasserbaulichen Massnahmen getroffen werden, dass der Pflicht
-zum Gewässerunterhalt nachgekommen wird, und dass durch die Gewässernutzungen weder öffentliche noch private Interessen verletzt werden.
+###### Art. 7 3. Feststellung
 
-Art. 8
+<sup>1</sup> Die für die Gewässernutzung zuständige Direktion stellt von Amtes wegen oder auf Antrag einer Person mit einem schutzwürdigen Interesse fest, ob und in welchem Umfang ein Gewässer öffentlicher Natur ist.
 
-…24
+<sup>2</sup> Sie lässt die Feststellungsverfügung nach deren Rechtskraft im Grundbuch anmerken.
 
-Art. 9
+###### Art. 8 Gewässerkataster, Wasserrechtsverzeichnis
 
-Ersatzvornahme
+<sup>1</sup> Der Kanton führt:
 
-1 Durch Verfügung des Regierungsrates kann der Kanton die einer Gemeinde nach Massgabe dieses Gesetzes obliegenden Aufgaben auf Kosten der Gemeinde ganz oder teilweise übernehmen:
-1. wenn die Gemeinde darum nachsucht und nach den tatsächlichen
-Verhältnissen ausserstande ist, die entsprechenden Aufgaben
-selbst zu erfüllen;
-2. wenn es die Sicherstellung des Werkes erfordert und die Gemeinde
-sich weigert, binnen einer vom Regierungsrat festgesetzten Frist die
-ihr übertragenen Aufgaben auszuführen.
-2 Die gleichen Befugnisse stehen dem Gemeinderat in bezug auf die
-Verpflichtungen Privater zu.
+- 1. einen Kataster über die Gewässer;
+- 2. ein Verzeichnis über die Wasserrechte.
 
-Art. 10
+<sup>2</sup> Gewässerkataster und Wasserrechtsverzeichnis haben keine Rechtsverbindlichkeit.
 
-Rechtsmittel24
+<sup>3</sup> Der Regierungsrat legt in einer Verordnung den Inhalt und die Nachführung des Gewässerkatasters und des Wasserrechtsverzeichnisses fest.
 
-1 Streitigkeiten aus Verleihungen oder Bewilligungen sind unter Vorbehalt von Art. 42a durch die Verleihungs- oder Bewilligungsbehörde mittels
-Verfügung zu entscheiden, soweit es sich nicht um private Rechte handelt.
-2 Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz25.
+###### Art. 9 Kataster der Gefahrengebiete und Abflusskorridore
 
-III.
+<sup>1</sup> Der Kanton führt einen Kataster für diejenigen Gebiete, bei denen die Errichtung oder Änderung von Bauten oder Anlagen zu einer Gefährdung von Menschen, Tieren oder Sachen durch Gewässer führen kann.
 
-WASSERBAU UND GEWÄSSERUNTERHALT
+<sup>2</sup> Der Kataster bedarf der Genehmigung des Regierungsrates und ist öffentlich einsehbar.
 
-1.
+<sup>3</sup> Bei der baubewilligungspflichtigen Errichtung oder Änderung von Bauten oder Anlagen in Gefahrengebieten und Abflusskorridoren ist nachzuweisen, dass Art. 132 des Planungs- und Baugesetzes (PBG)[^9] aus wasserbaulicher Sicht eingehalten ist.
 
-Allgemein
+###### Art. 10 Seeuferkonzept Vierwaldstättersee
 
-Art. 11
+<sup>1</sup> Der Regierungsrat erlässt für den Vierwaldstättersee ein behördenverbindliches Seeuferkonzept.
 
-Begriffsbestimmung
-1. Wasserbau
+<sup>2</sup> Es zeigt abschnittsweise die Abstimmung von Schutz- und Nutzungsansprüchen im Bereich des Seeufers auf.
 
-1 Der Wasserbau umfasst die Korrektion bestehender und die Erstellung
-neuer Gewässer.
+###### Art. 11 Duldungspflicht
 
-Stand: 1. Oktober 2018
+<sup>1</sup> Personen mit rechtlicher oder tatsächlicher Herrschaft über Grundstücke und Anlagen haben den Konzessions-, Bewilligungs- oder Aufsichtsbehörden beziehungsweise den von ihnen beauftragten Stellen:
 
-3
+- 1. jederzeit Zugang zu ihren Grundstücken und Anlagen zu gewähren;
+- 2. erforderliche Auskünfte zu erteilen und Unterlagen auszuhändigen;
+- 3. Untersuchungen oder Planungsarbeiten auf dem Grundstück sowie in und um Anlagen zu dulden.
 
-631.1
+<sup>2</sup> Sie haben den Personen, die gemäss Art. 19 ff. für den Wasserbau zuständig sind, zur Wahrnehmung ihrer gesetzlichen Aufgaben Zugang zu ihren Grundstücken zu gewähren.
 
-Wasserrechtsgesetz, WRG
+<sup>3</sup> Für den hieraus entstehenden Schaden ist voller Ersatz zu leisten; Streitigkeiten über die Entschädigung werden im Schätzungsverfahren nach dem kantonalen Enteignungsrecht[^10] entschieden.
 
-Eine Korrektion liegt vor:
-wenn das bisherige Bett ganz oder zum Teil verlassen oder wesentlich verändert wird;
-2. wenn grössere Verbauungen der Ufer oder des Bettes vorgenommen werden;
-3. wenn grössere Wiederherstellungsarbeiten vorgenommen werden.
-2
+###### Art. 12 Übernahme von Aufgaben
 
-1.
+<sup>1</sup> Der Kanton kann mit Entscheid des Regierungsrates die Aufgaben der Gemeinden auf deren Kosten übernehmen, wenn dies die Gemeindeversammlung beschliesst.
 
-Art. 12
+<sup>2</sup> Die Gemeinde kann mit Entscheid des Gemeinderates die Verpflichtungen Privater auf deren Kosten übernehmen, wenn diese darum ersuchen.
 
-2. Gewässerunterhalt
+###### Art. 13 Aufsicht
 
-Zum Gewässerunterhalt gehören die zur Erhaltung des Bettes und der
-Ufer nötigen Arbeiten, insbesondere Reinigung oder Ausbaggerung des
-Bettes, Schneiden des Ufergebüsches sowie kleinere Wiederherstellungsarbeiten und Ausbesserungen des Bettes und der Ufer.
-Art. 12a
+<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der einzelnen Sachbereiche aus, soweit dieses Gesetz keine abweichenden Bestimmungen enthält.
 
-Kataster der Gefahrengebiete und Abflusskorridore28
+<sup>2</sup> Im Weiteren gelten insbesondere die Vorschriften:
 
-1 Der Kanton führt einen Kataster für diejenigen Gebiete, bei denen die
-Errichtung oder Änderung von Bauten oder Anlagen zu einer Gefährdung
-von Menschen, Tieren oder Sachen durch Gewässer führen kann.
-2 Der Kataster bedarf der Genehmigung des Regierungsrates und ist öffentlich einsehbar.
-3 Bei der baubewilligungspflichtigen Errichtung oder Änderung von Bauten oder Anlagen in Gefahrengebieten und Abflusskorridoren ist nachzuweisen, dass Art. 132 des Planungs- und Baugesetzes (PBG)7 aus wasserbaulicher Sicht eingehalten ist.
+- 1. des Gemeindegesetzes[^11] über die Aufsicht;
+- 2. des Verwaltungsrechtspflegegesetzes[^12] über die Ersatzvornahme.
 
-2.
+###### Art. 14 Sicherheitsleistung
 
-Wasserbau
+<sup>1</sup> Zur Sicherstellung der im Rahmen einer Bewilligung oder Konzession festgelegten Bedingungen und Auflagen kann die anordnende Instanz eine angemessene Sicherheitsleistung verlangen.
 
-Art. 13
+###### Art. 15 Enteignungsrecht
 
-Öffentliche Gewässer
-1. Zuständigkeit
+<sup>1</sup> Der Regierungsrat kann für Gewässernutzungen, für Gewässerschutzmassnahmen oder für Wasserbauprojekte der oder dem Berechtigten das Enteignungsrecht gewähren, wenn dies im öffentlichen Interesse liegt. Die Erteilung des Enteignungsrechtes für Wasserkraftnutzungen und Speicheranlagen richtet sich nach Art. 46 und 47 WRG[^13].
 
-1 Für die Korrektion bestehender und die Erstellung neuer öffentlicher
-Gewässer sind zuständig:
-1.18 der Kanton für die Engelbergeraa und die Einmündung von Steinibach (Dallenwil) und Buoholzbach;
-2. die Gemeinden für alle übrigen öffentlichen Gewässer.
-2 Mit Bewilligung des Regierungsrates können an Stelle der Gemeinden
-Bodenverbesserungsgenossenschaften oder Private öffentliche Gewässer korrektionieren oder neu anlegen.
-3 Projektierung und Durchführung von Wasserbauarbeiten durch Gemeinden, Bodenverbesserungsgenossenschaften oder Private haben im
+<sup>2</sup> Das Enteignungsrecht umfasst:
 
-4
+- 1. die Gegenstände nach der kantonalen Enteignungsgesetzgebung[^14];
+- 2. entgegenstehende private und öffentliche Nutzungsrechte.
 
-Wasserrechtsgesetz, WRG
+<sup>3</sup> Soweit nicht eidgenössische Enteignungsvorschriften anwendbar sind, richtet sich die Enteignung nach dem Gesetz über die Enteignung (Kantonales Enteignungsgesetz, kEntG)[^15]; Art. 10 und 18 des Bundesgesetzes über die Enteignung[^16] kommen dabei zwingend zur Anwendung.
 
-631.1
+###### Art. 16 Ersatz und Abgeltung bei Beeinträchtigungen von Gewässern
 
-Einvernehmen mit den für Wasserbau und Gewässerschutz zuständigen
-Direktionen zu erfolgen.18
-Art. 14
+<sup>1</sup> Wird bei Massnahmen an Gewässern eine zusätzliche Beeinträchtigung von Lebensräumen nicht verhindert, hat die Verursacherin oder der Verursacher für gleichwertigen Ersatz zu sorgen.
 
-2. Einwendungsverfahren23
+<sup>2</sup> Ist ein gleichwertiger Ersatz nicht möglich, ist eine zweckgebundene Abgeltung gemäss Art. 26 Abs. 2 des Naturschutzgesetzes (NSchG)[^17] zu leisten.
 
-1 Wasserbauprojekte sind in den Gemeinden öffentlich aufzulegen; die
-durch die geplanten Wasserbauarbeiten bedingten Veränderungen im
-Gelände sind durch Aussteckungen kenntlich zu machen.
-2 Während der Auflagefrist von 20 Tagen kann gegen Wasserbauprojekte für die Engelbergeraa beim Kanton und gegen solche für die übrigen
-öffentlichen Gewässer bei der Gemeinde Einwendung erhoben werden.27
-3 Über die Einwendungen entscheidet der Regierungsrat beziehungsweise der Gemeinderat.24
-4 Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz25.24
+<sup>3</sup> Die Bewilligungsinstanz entscheidet über die Ersatzmassnahmen und die Abgeltung. Dieser Entscheid bedarf der Zustimmung des Kantons.
 
-Art. 15
+###### Art. 17 Anmerkung im Grundbuch
 
-3. Abänderung von Wasserbauprojekten
+<sup>1</sup> Die zum Zweck des Vollzugs der Gewässergesetzgebung verfügten oder vereinbarten öffentlich-rechtlichen Eigentumsbeschränkungen sowie Bedingungen und Auflagen mit länger dauernder Wirkung sind durch die anordnende Instanz im Grundbuch anmerken zu lassen.
 
-1 Die Vorschriften von Art. 14 gelten sinngemäss auch für die Abänderung oder Ergänzung von Wasserbauprojekten.
-2 Auf die nochmalige öffentliche Auflage und die Veröffentlichung kann
-verzichtet werden, wenn den Betroffenen Gelegenheit gegeben wird, in
-die neuen Pläne Einsicht zu nehmen und Einwendung zu erheben.23
+<sup>2</sup> Die Kosten für die Anmerkung hat diejenige Person zu tragen, welche das Verfahren, in dem die Eigentumsbeschränkung verfügt oder vereinbart wurde, verursacht hat.
 
-Art. 16
+# 2 Wasserbau
 
-4. Baubeschluss
+## 2.1 Allgemeine Bestimmungen
 
-Nach Abschluss des Einwendungsverfahrens beschliesst:23
-1. der Landrat auf Antrag des Regierungsrates über die durch den Kanton auszuführenden Wasserbauprojekte;
-2. die Gemeindeversammlung über die durch die Gemeinde auszuführenden Wasserbauprojekte.
-Art. 17
+###### Art. 18 Gegenstand, Zweck
 
-5. Landerwerb
+<sup>1</sup> Die Bestimmungen zum Wasserbau bezwecken:
 
-1 Das für den Wasserbau öffentlicher Gewässer erforderliche Land ist,
-sofern ein freihändiger Erwerb ausser Betracht fällt, im Landumlegungsoder Enteignungsverfahren zu erwerben.
-2 Für den Landerwerb ist unter Vorbehalt der bundesrechtlichen Bestimmungen das in der Strassengesetzgebung4 festgesetzte Verfahren
-sinngemäss anwendbar.
+- 1. die Risiken, die von Gewässern ausgehen, zu mindern (Hochwasserschutz);
+- 2. die natürlichen Funktionen der Gewässer zu erhalten oder wiederherzustellen (Revitalisierung);
+- 3. den Unterhalt der Gewässer sicherzustellen.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Der Wasserbau umfasst planerische, organisatorische, betriebliche und bauliche Massnahmen.
 
-5
+###### Art. 19 Zuständigkeit 1. Grundsatz
 
-631.1
-Art. 18
+<sup>1</sup> Die Anstösserinnen und Anstösser an Gewässer sind für den Wasserbau zuständig (Wasserbaupflicht), soweit nicht Nutzungsberechtigte, die Gemeinden oder der Kanton:
 
-Wasserrechtsgesetz, WRG
+- 1. für bestimmte Gewässer wasserbaupflichtig sind; oder
+- 2. für bestimmte Aufgaben zuständig sind.
 
-Private Gewässer, Bewilligungspflicht
+###### Art. 20 2. Gemeinden a) Wasserbaupflicht
 
-Die Korrektion bestehender und die Erstellung neuer privater Gewässer,
-die Einfluss auf das Einzugsgebiet, die Wasserführung oder die Wasserstandsverhältnisse öffentlicher Gewässer ausüben, bedürfen der Bewilligung des Regierungsrates.
-Art. 18a
+<sup>1</sup> Die Gemeinden sind wasserbaupflichtig für diejenigen Gewässer oder Gewässerabschnitte, bei denen:
 
-Gewässerraum28
-1. Begrenzung
+- 1. ein erhebliches Schutzdefizit besteht und ein allfälliger Schaden grossflächig auftritt;
+- 2. das Schadenpotential erheblich ist und mehrheitlich abseits der Grundstücke der Anstösserinnen und Anstösser besteht;
+- 3. sie bauliche Massnahmen vor Inkrafttreten dieses Gesetzes umgesetzt haben; oder
+- 4. die Gemeindeversammlung die Übernahme der Wasserbaupflicht beschliesst.
 
-1 Der Gewässerraum beträgt für Fliessgewässer mit einer Gerinnesohle
-von mehr als 15 m natürlicher Breite mindestens die Breite der Gerinnesohle plus insgesamt 30 m.
-2 Die Uferlinie des Vierwaldstädtersees ergibt sich aus seiner horizontalen
-Begrenzung bei einem Wasserstand von 434.00 m.ü.M. Bei der Revitalisierung von Seeufern wird die Uferlinie an die veränderten Verhältnisse
-angepasst; seeseitig bleibt der Gewässerraum jedoch durch die Uferlinie
-vor der Revitalisierung begrenzt.
-3 Die Direktion legt die Uferlinie bei den übrigen Seen gestützt auf dem
-regelmässig wiederkehrenden höchsten Wasserstand im Einzelfall fest.
+###### Art. 21 b) Zuständigkeiten für bestimmte Aufgaben
 
-Art. 18b
+<sup>1</sup> Die Gemeinden sind ungeachtet der Wasserbaupflicht zuständig für:
 
-2. Festlegung bei Verbauung oder Korrektion
-eines Gewässers
+- 1. die Mitwirkung bei der Grundlagenerhebung;
+- 2. raumplanerische Massnahmen;
+- 3. Revitalisierungen, soweit diese nicht durch Private im Rahmen von Projekten an Gewässern erfolgen oder nicht der Kanton wasserbaupflichtig ist;
+- 4. die Notfallplanungen und Notfalleinsätze;
+- 5. die Überwachung der Gewässer und die Anordnung der nötigen Massnahmen, insbesondere bei drohender Gefahr.
 
-1 Bei der Verbauung oder der Korrektion eines Gewässers hat die Bewilligungsinstanz den Gewässerraum festzulegen, wenn:
-1. die Festlegung eines solchen gemäss Bundesrecht erforderlich ist
-und keine Gewässerraumzone ausgeschieden ist; oder
-2. der Gewässerraum abweichend von der Gewässerraumzone festgelegt werden soll.
-2 Die Festlegung der Gewässerräume bedarf der Zustimmung der Direktion.
+###### Art. 22 3. Kanton a) Wasserbaupflicht
 
-Art. 18c
+<sup>1</sup> Der Kanton ist wasserbaupflichtig für:
 
-Abflusswege
+- 1. die Engelbergeraa;
+- 2. die Einmündungen in die Engelbergeraa aus:
+  -  dem Buoholzbach;
+  -  dem Rotihaltengraben;
+  -  dem Steinibach.
 
-7
-1 Als Abflusswege gelten die gemäss Planungs- und Baugesetzgebung
-festgelegten Abflusswegzonen.
-2 In Sondernutzungsplanungsverfahren, Wasserbauverfahren und Baubewilligungsverfahren können die Abflusswege mit Zustimmung der Direktion festgelegt werden, wenn:
-1. kein Gewässerraum festzulegen ist und keine Abflusswegzone ausgeschieden ist; oder
+###### Art. 23 b) Zuständigkeiten für bestimmte Aufgaben
 
-6
+<sup>1</sup> Der Kanton ist ungeachtet der Wasserbaupflicht zuständig für:
 
-Wasserrechtsgesetz, WRG
+- 1. die Erstellung und die Nachführung der Grundlagen und der übergeordneten Gefahrenbeurteilung;
+- 2. die Erstellung kantonsweiter Risikobeurteilungen;
+- 3. die Notfallplanung Engelbergeraa und die Koordination aller Notfallplanungen;
+- 4. den Erlass von Richtlinien;
+- 5. die Beratung im Wasserbau;
+- 6. die Wirkungskontrollen bei Wasserbauprojekten.
 
-2.
+<sup>2</sup> Er ist beim Vierwaldstättersee zuständig für:
 
-631.1
+- 1. die Seeregulierung;
+- 2. die Geschiebeentnahme und Revitalisierung bei den Deltas;
+- 3. die Räumung von Schwemmgut und Verkrautungen im offenen See, welche die Schifffahrt gefährden;
+- 4. die Säuberung abgelegener natürlicher Ufer von Abfällen.
 
-die Abflusswege abweichend von der Abflusswegzone festgelegt
-werden sollen.
+## 2.2 Wasserbauliche Massnahmen
 
-3 Für die Abflusswege gelten die Bau- und Nutzungsbeschränkungen
-gemäss den Bestimmungen zur Abflusswegzone.
+###### Art. 24 Grundsatz
 
-3.
+<sup>1</sup> Die Gemeinden und der Kanton sorgen mittels integraler Planung für einen angemessenen Schutz von Menschen, Tieren und erheblichen Sachwerten vor Hochwasser und den Erhalt beziehungsweise die Wiederherstellung der natürlichen Funktion der Gewässer.
 
-Gewässerunterhalt
+<sup>2</sup> Die wasserbaulichen Massnahmen sind nach folgenden Prioritäten umzusetzen:
 
-Art. 19
+- 1. Unterhalt der Gewässer;
+- 2. raumplanerische Massnahmen;
+- 3. organisatorische Massnahmen;
+- 4. bauliche Massnahmen.
 
-Unterhaltspflicht10
-1. Grundsatz
+###### Art. 25 Gefahren- und Risikobeurteilung 1. übergeordnete Gefahrenbeurteilung
 
-1 Die Unterhaltspflicht für das Bett (Sohle und Leitwerke) der Engelbergeraa obliegt dem Kanton.
-2 Die Gemeinden haben die Ufer und das Bett jener Bäche zu unterhalten, die mit Hilfe des Bundes und des Kantons ganz oder zum Teil korrektioniert worden sind.
-3 Die übrigen öffentlichen Gewässer sind durch die Eigentümer und Inhaber von Baurechten der anstossenden Grundstücke zu unterhalten.
-4 Geschiebeablagerungen von Bächen bei ihren Einmündungen in den
-Vierwaldstättersee sowie Verschlammungen und Verkrautungen im Bereich der Bacheinmündungen sind vom Kanton auf seine Kosten zu entfernen, soweit sie sich auf Seegebiet befinden und den ungehinderten
-Wasserablauf der Bäche beeinträchtigen.
+<sup>1</sup> Der Kanton erarbeitet unter Mitwirkung der Gemeinden für Gebiete, die von Hochwasser bedroht sind (Gefahrengebiete), eine behördenverbindliche, übergeordnete Gefahrenbeurteilung; sie wird durch die Fachkommission Naturgefahren erlassen und bedarf der Genehmigung des Regierungsrates.
 
-Art. 20
+<sup>2</sup> Der Regierungsrat regelt die übergeordnete Gefahrenbeurteilung in einer Verordnung.
 
-2. Ausnahmen
+###### Art. 26 2. Schutzziele
 
-1 Verpflichtungen, wonach Personen des öffentlichen und privaten
-Rechts das Gewässer auf eine bestimmte Strecke unterhalten müssen,
-bleiben vorbehalten.
-2 Künstliche Anlagen, deren Erstellung durch den Kanton weder vorgenommen noch mit Beiträgen unterstützt worden sind, hat der Eigentümer
-oder Ersteller zu unterhalten.
+<sup>1</sup> Die Direktion legt unter Mitwirkung der Gemeinden allgemeine Schutzziele fest; diese haben sich an den anerkannten Richtwerten zu orientieren, sind auf die örtlichen Verhältnisse abzustimmen und müssen nachhaltig sein.
 
-Art. 21
+<sup>2</sup> Die Wasserbaupflichtigen können die Schutzziele im Einzelfall mit Zustimmung der Direktion abweichend festlegen, insbesondere bei Bauten und Anlagen mit grossem Risikopotenzial oder zur Erreichung der Nachhaltigkeit von Massnahmen.
 
-3. Ausführungsorgane
+###### Art. 27 3. Risikobeurteilung
 
-1 Die zuständige Direktion ist für die Durchführung der Unterhaltsarbeiten an der Engelbergeraa und den Einmündungen von Steinibach und
-Buoholzbach zuständig.10
-2 Die Unterhaltsarbeiten an den übrigen öffentlichen Gewässern sind
-durch die Unterhaltspflichtigen vorzunehmen; in wichtigen Fällen ist die
-Zustimmung der zuständigen Direktion einzuholen.
+<sup>1</sup> Auf der Grundlage der übergeordneten Gefahrenbeurteilung und der Schutzziele sind Risikobeurteilungen im Hinblick auf die Massnahmenplanung zu erstellen.
 
-Stand: 1. Oktober 2018
+###### Art. 28 Erhaltung und Aufwertung von Seeufern und Seegebieten
 
-7
+<sup>1</sup> Wertvolle Ufer und Seegebiete dürfen nicht beeinträchtigt werden, sofern das öffentliche Interesse nicht Eingriffe erfordert; als wertvoll gelten insbesondere:
 
-631.1
+- 1. Flachwassergebiete;
+- 2. Fluss- und Bacheinmündungen;
+- 3. natürliche Uferabschnitte;
+- 4. Uferabschnitte und Seegebiete mit grossem Aufwertungspotenzial.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Erneuerungen bestehender Seeuferbefestigungen sind unter Berücksichtigung des vorhandenen Aufwertungspotenzials möglichst naturnah auszuführen. Dabei sind insbesondere zu beachten:
 
-IV.
+- 1. die Eingliederung in die Landschaft;
+- 2. die Reduktion der Ufererosion;
+- 3. die Förderung der standortgerechten Ufervegetation.
 
-NUTZUNG DER GEWÄSSER
+###### Art. 29 Gewässer in Sondernutzungsplangebieten
 
-1.
+<sup>1</sup> Eingedolte Gewässer in Sondernutzungsplangebieten sind grundsätzlich zu öffnen, wenn das Gebiet überbaut wird.
 
-Allgemein
+<sup>2</sup> Auf die Öffnung kann mit Zustimmung der Direktion verzichtet werden, wenn dies:
 
-Art. 22
+- 1. aus Gründen des Hochwasserschutzes oder der Siedlungsentwässerung nicht erforderlich ist; und
+- 2. für die Natur und Landschaft im Verhältnis zum Aufwand nur einen geringen Nutzen bringt.
 
-Gemeingebrauch
-1. oberirdische Gewässer
+<sup>3</sup> Mit Zustimmung der Direktion kann auf die Öffnung verzichtet werden, wenn dies gestützt auf einen Sondernutzungsplan, der beim Inkrafttreten dieses Gesetzes bereits genehmigt war, nicht umsetzbar ist.
 
-1 Oberirdische öffentliche Gewässer dürfen im Rahmen der Gesetzgebung zur Schifffahrt, zum Wasserschöpfen, Tränken, Baden und dergleichen durch jedermann frei genutzt werden.
-2 Der Wasserbezug für den häuslichen, landwirtschaftlichen oder gewerblichen Eigengebrauch bis zu 50 Minutenlitern ist nach erfolgter Meldung an die zuständige Direktion frei, sofern dadurch das oberirdische
-Gewässer weder qualitativ noch quantitativ gefährdet ist.
+###### Art. 30 Gewässerunterhalt 1. Grundsatz
 
-Art. 23
+<sup>1</sup> Die Wasserbaupflichtigen sorgen für die Ausführung der Unterhaltsmassnahmen am Gerinne, Ufer und Delta sowie an Bauten und Anlagen des Wasserbaus.
 
-2. Grundwasser
+<sup>2</sup> Der Gewässerunterhalt hat den ökologischen Anforderungen zu entsprechen.
 
-Dem Grundeigentümer steht nach erfolgter Meldung an die zuständige
-Direktion der Wasserbezug aus einem öffentlichen Grundwasservorkommen bis zu 50 Minutenlitern zum häuslichen, landwirtschaftlichen oder
-gewerblichen Eigengebrauch frei, sofern dadurch das Grundwasser weder qualitativ noch quantitativ gefährdet wird.
-Art. 24
+<sup>3</sup> Bei erheblichen Eingriffen in das Gewässer ist die Zustimmung der Direktion einzuholen.
 
-3. Beschränkung
+<sup>4</sup> Der Regierungsrat legt in einer Verordnung fest, welche Massnahmen zum Unterhalt der Gewässer getroffen werden müssen.
 
-Der Gemeingebrauch kann durch Verordnung des Landrates eingeschränkt werden, soweit es das öffentliche Wohl oder die Interessen der
-übrigen Benützer erfordern.
-Art. 25
+###### Art. 31 2. Vernachlässigung des Unterhalts
 
-Sondernutzung
-1. Grundsatz
+<sup>1</sup> Die Direktion beziehungsweise der Gemeinderat hat einzuschreiten, wenn der Unterhalt von Gewässern durch die Gemeinde beziehungsweise die privaten Wasserbaupflichtigen auf eine Weise vernachlässigt wird, die:
 
-1 Alle Arten von Nutzungen, die den Gemeingebrauch überschreiten,
-bedürfen der Verleihung oder der Bewilligung.
-2 Gegenüber jeder Verleihung oder Bewilligung bleiben das bestehende
-und zukünftige Recht des Bundes und des Kantons sowie bestehende
-Ansprüche des Kantons oder Dritter vorbehalten.
+- 1. eine Gefährdung von Menschen, Tieren oder erheblichen Sachwerten zur Folge haben kann;
+- 2. künftige wasserbauliche Massnahmen erschwert; oder
+- 3. die Erhaltung des natürlichen Ufers gefährdet.
 
-Art. 26
-1
+###### Art. 32 Raumplanerische Massnahmen 1. Grundsatz
 
-8
+<sup>1</sup> Die Gemeinden und der Kanton sorgen dafür, dass Hochwasserrisiken und die Beeinträchtigung von Gewässern möglichst vermieden werden.
 
-2. Verleihungsbedürftige Nutzungen
-a) Nutzungsarten
+<sup>2</sup> Die Gemeinden erarbeiten ein flächendeckendes Hochwasserschutzkonzept. Die Konzepte bedürfen der Genehmigung der Direktion.
 
-Einer Verleihung durch den Regierungsrat bedürfen:
+<sup>3</sup> Die Schadenabwehr erfolgt durch eine angepasste Nutzungsplanung, insbesondere mit der Ausscheidung von Gewässerraum-, Abflussweg-, Abflusskorridor- und Gefahrenzonen.
 
-Wasserrechtsgesetz, WRG
+<sup>4</sup> Im Sondernutzungsplan- und Baubewilligungsverfahren ist sicherzustellen, dass Bauten und Anlagen hinreichend vor Hochwasser geschützt werden und die Hochwassergefährdung nicht erhöhen.
 
-631.1
+###### Art. 33 2. Gewässerraum a) allgemein
 
-1.10 die Fortleitung von Quellwasser oder Grundwasser über die Kantonsgrenze sowie Wasserentnahmen aus dem Vierwaldstättersee,
-die nicht der Versorgung der Uferkantone mit Trink- oder Brauchwasser dienen;
-2. der Bezug von Steinen, Kies, Sand und dergleichen aus öffentlichen
-Gewässern; ausgenommen sind Bezüge für den üblichen privaten
-Eigengebrauch, sofern sie die Ufer oder das Bett des Gewässers
-nicht gefährden;
-3. die Benützung von Seegebiet für Hafenanlagen, Bootsstege, Bojen
-und dergleichen;
-4. die Nutzung der Wasserkraft eines öffentlichen Gewässers;
-5. der Wasserbezug aus öffentlichen Gewässern, wenn er nicht dem
-Eigengebrauch dient oder wenn er 50 Minutenliter übersteigt;
-6. die Errichtung und der Betrieb von Anlagen jeder Art, bei denen
-Wasser aus öffentlichen Gewässern zu Pumpspeicherzwecken,
-Kühlzwecken oder zur Gewinnung von Wärme (Wärmepumpen) verwendet wird;
-7. die Errichtung und der Betrieb von Anlagen für Nutzungsarten, die
-bei Erlass dieses Gesetzes nicht bekannt sind.
-2 Für geringfügige oder vorübergehende Nutzungen kann anstelle der
-Verleihung auf Zusehen hin eine Bewilligung erteilt werden.
+<sup>1</sup> Die Ausscheidung und zulässige Nutzung des Gewässerraums richtet sich nach den Vorschriften der Bundesgesetzgebung über den Gewässerschutz[^18] und den Wasserbau[^19].
 
-Art. 27
+<sup>2</sup> Der Gewässerraum beträgt für Fliessgewässer mit einer Gerinnesohle von mehr als 15 m natürlicher Breite mindestens die natürliche Breite der Gerinnesohle plus insgesamt 30 m.
 
-b) Änderungen
+<sup>3</sup> Als Gewässerräume gelten die gemäss Planungs- und Baugesetzgebung[^20] festgelegten Gewässerraumzonen; vorbehalten bleibt Art. 35.
 
-1 Für Änderungen der Nutzung, durch die der Wasserlauf, der Wasserverbrauch, die Qualität des Wassers oder die Abflussverhältnisse beeinflusst werden, ist eine Verleihung erforderlich.
-2 Der blosse Umbau von verleihungs- oder bewilligungspflichtigen Nutzungsanlagen bedarf der Bewilligung durch den Regierungsrat.
+###### Art. 34 b) Uferlinie Seen
 
-Art. 28
+<sup>1</sup> Die Uferlinie des Vierwaldstädtersees ergibt sich aus seiner horizontalen Begrenzung bei einem Wasserstand von 434.00 m.ü.M.
 
-3. Bewilligungspflichtige Nutzungen
+<sup>2</sup> Die Direktion legt die Uferlinie bei den übrigen Seen gestützt auf den regelmässig wiederkehrenden höchsten Wasserstand im Einzelfall fest.
 
-Der Bewilligung des Regierungsrates bedürfen insbesondere:
-1.11 ...
-2. die Nutzung von Privatgewässern zur Krafterzeugung;
-3. die Ableitung oder Veränderung des Abflusses einer Quelle oder eines andern privaten Gewässers, sofern:
-a) das Wasser schon bisher für den häuslichen, landwirtschaftlichen oder gewerblichen Gebrauch eines grösseren Personenkreises benützt wurde;
+<sup>3</sup> Bei der Revitalisierung von Seeufern wird die Uferlinie an die veränderten Verhältnisse angepasst; seeseitig bleibt der Gewässerraum jedoch durch die Uferlinie vor der Revitalisierung begrenzt.
 
-Stand: 1. Oktober 2018
+###### Art. 35 c) Festlegung bei Verbauung oder Korrektion eines Gewässers
 
-9
+<sup>1</sup> Bei der Verbauung oder der Korrektion eines Gewässers hat die Bewilligungsinstanz den Gewässerraum festzulegen, wenn:
 
-631.1
-b)
-c)
+- 1. die Festlegung eines solchen gemäss Bundesrecht erforderlich ist und keine Gewässerraumzone ausgeschieden ist; oder
+- 2. der Gewässerraum abweichend von der Gewässerraumzone festgelegt werden soll.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Die Festlegung der Gewässerräume bedarf der Zustimmung der Direktion.
 
-das Wasser für die Erhaltung der Fruchtbarkeit des Bodens in
-einem grösseren Umkreis unentbehrlich ist;
-dadurch der Wasserstand oder Wasserlauf eines öffentlichen
-Gewässers in erheblicher Weise beeinflusst wird;
+###### Art. 36 d) Bauten und Anlagen im Gewässerraum
 
-4.18 ...
-5.18 ...
-6.18 ...
-7. das Erstellen von Brücken, Stegen, Uferschutzmauern, Stützmauern
-und dergleichen an öffentlichen Gewässern;
-8. die Abweichung von genehmigten Plänen sowie der Umbau von bewilligungspflichtigen Anlagen.
-Art. 29
+<sup>1</sup> Die für die Bewilligung zuständige Instanz erteilt gestützt auf die Bundesgesetzgebung über den Gewässerschutz[^21] Ausnahmenbewilligungen für Bauten und Anlagen im Gewässerraum; sie bedürfen der Genehmigung der Direktion.
 
-4. Aufsicht
+###### Art. 37 3. Abflusswege a) allgemein
 
-1 Die an öffentlichen Gewässern bestehenden Nutzungsanlagen unterliegen der Aufsicht der zuständigen Direktion.
-2 Dieses kann vom Berechtigten alle erforderlichen Auskünfte und Unterlagen verlangen.
+<sup>1</sup> Als Abflusswege gelten die gemäss Planungs- und Baugesetzgebung[^22] festgelegten Abflusswegzonen; vorbehalten bleibt Art. 38.
 
-2.
+<sup>2</sup> Für die Abflusswege gelten die Bau- und Nutzungsbeschränkungen gemäss den Bestimmungen zur Abflusswegzone.
 
-Verleihung von Wassernutzungsrechten
+###### Art. 38 b) Festlegung bei Verbauung oder Korrektion eines Gewässers
 
-Art. 30
+<sup>1</sup> In Sondernutzungsplanungsverfahren, Wasserbauverfahren und Baubewilligungsverfahren können die Abflusswege festgelegt werden, wenn:
 
-Projektierung für verleihungsbedürftige
-Wassernutzungen11
+- 1. kein Gewässerraum festzulegen ist und keine Abflusswegzone ausgeschieden ist; oder
+- 2. die Abflusswege abweichend von der Abflusswegzone festgelegt werden sollen.
 
-1 Vor der Bewerbung um eine verleihungsbedürftige Wassernutzung ist
-bei der zuständigen Direktion ein Gesuch für die Bewilligung der Projektierung der geplanten Nutzungsanlage einzureichen.
-2 Die Projektierungsbewilligung ist durch die zuständige Direktion zu erteilen, sofern die nachgesuchte Nutzung dem öffentlichen Interesse nicht
-widerspricht; die Projektierungsbewilligung ist zu befristen.
-3 Der Inhaber der Projektierungsbewilligung ist berechtigt, die bewilligten Messungen, Markierungen, Sondierungen und Pumpversuche sowie
-übrigen Untersuchungen vorzunehmen.
-4 Die Ergebnisse der Messungen, Markierungen, Sondierungen und
-Pumpversuche sowie übrigen Untersuchungen sind der zuständigen Direktion vorzulegen.
+<sup>2</sup> Die Festlegung der Abflusswege bedarf der Zustimmung der Direktion.
 
-10
+###### Art. 39 Organisatorische Massnahmen
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Die Gemeinden sorgen für die Notfallplanung für Hochwasserereignisse; sie arbeiten mit den Organen des Bevölkerungsschutzes und der Schadenwehren zusammen.
 
-Art. 31
+<sup>2</sup> Sie haben die Gefahrensituation und die Wirksamkeit der getroffenen Massnahmen regelmässig zu überprüfen.
 
-631.1
+###### Art. 40 Bauliche Massnahmen
 
-Veröffentlichung des Verleihungsgesuches23
+<sup>1</sup> Die Wasserbaupflichtigen haben bauliche Massnahmen vorzunehmen, wenn:
 
-1 Das Verleihungsgesuch ist durch die Direktion zusammen mit den Beilagen in den betroffenen Gemeinden während 20 Tagen öffentlich aufzulegen.
-2 Die Auflage ist durch die Direktion im Amtsblatt zu veröffentlichen mit
-der Aufforderung, allfällige Einwendungen wegen Verletzung öffentlicher
-oder privater Interessen binnen der Auflagefrist bei der Direktion einzureichen.
+- 1. der Gewässerunterhalt, raumplanerische Massnahmen, der Objektschutz sowie die Notfallplanung nicht ausreichen; und
+- 2. erhebliche Schutzdefizite oder ökologische Defizite bestehen.
 
-Art. 32
+<sup>2</sup> Bauliche Massnahmen müssen nachhaltig sein; sie sind so zu erstellen, dass sie insbesondere:
 
-Mitbewerbung der Gemeinden
+- 1. Hochwasserereignisse bis zum festgelegten Schutzziel bewältigen;
+- 2. im Überlastfall ein möglichst geringer Schaden entsteht; und
+- 3. die natürlichen Funktionen des Gewässers möglichst beibehalten oder wiederhergestellt werden.
 
-1 Gemeinden, auf deren Gebiet die zu nutzenden Gewässerabschnitte
-liegen, können während der Auflagefrist ein Verleihungsgesuch für ein
-eigenes Unternehmen zur Wassernutzung anmelden.
-2 Der Regierungsrat setzt in diesem Fall den Gemeinden für die Einreichung des Verleihungsgesuches eine Frist von höchstens einem Jahr,
-sofern der Kanton von seinem Vorzugsrecht gemäss Art. 33 nicht Gebrauch machen will; während dieser Frist bleibt der Entscheid über die
-Verleihung aufgeschoben.
+###### Art. 41 Sofortmassnahmen
 
-Art. 33
+<sup>1</sup> Besteht eine unmittelbare Hochwassergefahr, haben die Gemeinden Sofortmassnahmen anzuordnen.
 
-Vorzugsrecht des Kantons
+<sup>2</sup> Werden die erforderlichen Sofortmassnahmen nicht angeordnet, kann das Amt die Sofortmassnahmen anordnen oder auf Kosten der Wasserbaupflichtigen vornehmen.
 
-Dem Kanton steht das Vorzugsrecht auf die Nutzung der öffentlichen Gewässer zu.
-Art. 34
+<sup>3</sup> Beschwerden gegen die Anordnung von Sofortmassnahmen haben keine aufschiebende Wirkung.
 
-Einwendungen23
+## 2.3 Verfahren bei Projekten an Gewässern
 
-1 Personen des öffentlichen und privaten Rechts können gegen das Verleihungsgesuch wegen Verletzung öffentlicher oder privater Interessen
-Einwendung erheben.
-2 Die Direktion teilt dem Bewerber die Einwendungen mit und gibt ihm
-Gelegenheit, sich binnen einer festgesetzten Frist zu äussern.
+###### Art. 42 Begriff, Verfahrenskoordination
 
-Art. 35
+<sup>1</sup> Als Projekte an Gewässern gemäss diesem Gesetz gelten sämtliche baubewilligungspflichtigen Vorhaben, bei denen ein Eingriff in ein Gewässer erfolgt oder der Abfluss ausserhalb eines Gerinnes gesteuert wird.
 
-Verleihung
-1. Wirkung
+<sup>2</sup> Beinhaltet ein Projekt an Gewässern auch Bauten oder Anlagen, die nicht dem Hochwasserschutz, der Revitalisierung oder dem Gewässerunterhalt dienen, ist ein einziges, gemeinsames Bewilligungsverfahren durchzuführen, wenn ein sachlicher Zusammenhang besteht.
 
-Die Verleihung verschafft dem Beliehenen nach Massgabe ihres Inhalts
-sowie der gegenwärtigen und zukünftigen Gesetzgebung ein wohlerworbenes Recht auf die Nutzung des Gewässers.
+<sup>3</sup> Das gemeinsame Baubewilligungsverfahren bei Projekten an Gewässern ist entweder das Wasserbauverfahren oder das Bewilligungsverfahren gemäss Spezialgesetzgebung.
 
-Stand: 1. Oktober 2018
+###### Art. 43 Massgebliches Bewilligungsverfahren 1. Wasserbauverfahren
 
-11
+<sup>1</sup> Bezweckt ein Projekt an Gewässern hauptsächlich den Hochwasserschutz, die Revitalisierung oder den Gewässerunterhalt (Wasserbauprojekt), ist das gesamte Projekt im Rahmen eines kantonalen beziehungsweise kommunalen Wasserbauverfahrens gemäss Art. 45 ff. zu beurteilen.
 
-631.1
-Art. 36
+<sup>2</sup> Die Bauten und Anlagen des Projekts, die nicht dem Wasserbau dienen, benötigen im Rahmen des Wasserbauverfahrens die gemäss Spezialgesetzgebung erforderliche Bewilligung.
 
-Wasserrechtsgesetz, WRG
+###### Art. 44 2. Bewilligungsverfahren gemäss Spezialgesetzgebung
 
-2. Erteilung
+<sup>1</sup> Bezweckt ein Projekt an Gewässern nicht hauptsächlich den Hochwasserschutz, die Revitalisierung oder den Gewässerunterhalt, ist das gesamte Projekt im Bewilligungsverfahren gemäss Spezialgesetzgebung zu beurteilen.
 
-1 Will der Kanton von dem ihm zustehenden Vorzugsrecht keinen Gebrauch machen und ist eine Gefährdung öffentlicher Interessen nicht zu
-befürchten, kann die Verleihung erteilt werden.
-2 Liegen für eine Verleihung mehrere Gesuche vor, ist jener Bewerber
-vorzuziehen, dessen Unternehmen für das Gemeinwohl die grössten Vorteile verspricht.
-3 Wird die Verleihung erteilt, bevor alle privatrechtlichen Vorbringen behoben sind, bleibt deren Erledigung vorbehalten.23
+<sup>2</sup> Die Bestimmungen dieses Gesetzes sind zusätzlich zu berücksichtigen, insbesondere ist eine wasserbauliche Bewilligung gemäss Art. 55 erforderlich.
 
-Art. 37
+###### Art. 45 Wasserbauverfahren 1. Zuständigkeit
 
-3. Gemeinsame Nutzung
+<sup>1</sup> Für die Durchführung des Wasserbauverfahrens ist zuständig:
 
-1 Sind mehrere Bewerber oder bestehende und zukünftige Nutzungen
-auf das gleiche Wasservorkommen angewiesen, und sind bei getrennten
-Anlagen erhebliche gegenseitige Beeinträchtigungen, eine unwirtschaftliche Nutzung des Gewässers oder andere wesentliche Nachteile vorauszusehen, kann der Regierungsrat eine gemeinsame Nutzung verfügen.
-2 Art. 32 bis 37 des Bundesgesetzes über die Nutzbarmachung der
-Wasserkräfte5 sind auf die nicht der Kraftgewinnung dienenden verleihungsbedürftigen Gewässernutzungen sinngemäss anwendbar.
+- 1. die Direktion bei Wasserbauprojekten, bei denen der Kanton wasserbaupflichtig ist;
+- 2. der Gemeinderat bei Wasserbauprojekten an allen übrigen Gewässern.
 
-Art. 38
+###### Art. 46 2. Konzept
 
-4. 23Bedingungen und Entscheid über öffentlichrechtliche Einwendungen
+<sup>1</sup> Die Wasserbaupflichtigen haben für Wasserbauprojekte ein Konzept zu erstellen; der Regierungsrat legt den Inhalt der Konzepte in einer Verordnung fest.
 
-1 Der Regierungsrat setzt die Verleihungsbedingungen fest und entscheidet über die öffentlich-rechtlichen Einwendungen.23
-2 Er hat Vorschriften zur Wahrung öffentlicher Interessen in die Verleihung aufzunehmen, insbesondere über künftige Korrektionen und andere
-bauliche Massnahmen, zwangsweise gemeinsame Nutzung, Reinigung
-des Wassers sowie Schutz des Grundwassers und des Landschaftsbildes.
-3 Die Verleihungen sollen Rückkauf und Heimfall regeln, wobei Bestimmungen über den frühesten Zeitpunkt des Rückkaufes und dessen Voranzeige sowie über die zu leistenden Kostennachweise, die an den Kanton übergehenden Anlageteile und die hiefür massgebenden Abtretungsbedingungen in die Verleihung aufgenommen werden sollen.
-4 Der Bewerber ist vor dem Verleihungsbeschluss über die Verleihungsbedingungen anzuhören; nach dem Beschluss ist ihm eine angemessene
-Frist zur Annahme der Verleihung anzusetzen.
+<sup>2</sup> Bei Massnahmen mit geringen Auswirkungen auf die Natur und das Gemeinwohl kann gestützt auf einen Entscheid der Direktion auf ein Konzept verzichtet werden.
 
-12
+<sup>3</sup> Das Konzept bedarf der Genehmigung der Direktion beziehungsweise bei kantonalen Wasserbauprojekten des Regierungsrates.
 
-Wasserrechtsgesetz, WRG
+###### Art. 47 3. Gefahren- und Risikobeurteilung
 
-Art. 39
+<sup>1</sup> Bei Wasserbauprojekten, welche die Gefahrensituation wesentlich verändern, ist eine Gefahren- und Risikobeurteilung zu erstellen.
 
-631.1
+<sup>2</sup> Die Gefahren- und Risikobeurteilung ist dem Kanton mit der Vorprüfung einzureichen.
 
-5. Dauer
+###### Art. 48 4. Vorprüfung
 
-1 Die Verleihungsdauer beträgt, von der Eröffnung des Betriebes an gerechnet, für Wasserkraftnutzungen und Pumpspeicherwerke höchstens
-80 Jahre, für andere Nutzungsarten höchstens 20 Jahre.
-2 Der Regierungsrat kann eine Verleihung auf Gesuch hin erneuern,
-wenn vom Heimfall nicht Gebrauch gemacht wird und keine Gründe des
-öffentlichen Wohls entgegenstehen; das Gesuch für die Erneuerung ist
-für Wasserkraftanlagen mindestens drei Jahre, für die übrigen Nutzungsarten mindestens ein Jahr vor Ablauf der Verleihungsdauer einzureichen.
-3 Die Gemeinden besitzen nebst dem Anspruch gemäss Art. 58 Abs. 2
-des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte einen
-Rechtsanspruch auf die Erneuerung einer Verleihung für die öffentliche
-Wasserversorgung, sofern keine übergeordneten Gründe des öffentlichen Wohls entgegenstehen.
-4 Bei der Erneuerung können die Verleihungsbedingungen abgeändert
-oder ergänzt werden.
+<sup>1</sup> Kommunale und private Wasserbauprojekte bedürfen der Vorprüfung durch die Direktion.
 
-Art. 40
+<sup>2</sup> Die Direktion kann auf eine Vorprüfung verzichten.
 
-6. Widerruf
+###### Art. 49 5. Gesuch, öffentliche Auflage, Einwendung
 
-1 Die Verleihung kann unter Vorbehalt des Bundesrechts durch den Regierungsrat jederzeit ganz oder teilweise widerrufen oder abgeändert
-werden, wenn sie an wesentlichen Mängeln leidet, insbesondere, wenn
-sie gegen zwingendes Recht verstösst oder auf Irrtum oder Täuschung
-beruht.
-2 Für den Widerruf oder die Abänderung der Verleihung hat der Kanton
-keine Entschädigung zu bezahlen, wenn der Beliehene die wesentlichen
-Mängel verursacht hat.
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung die Anforderungen an Wasserbaugesuche.
 
-Art. 41
+<sup>2</sup> Die Direktion beziehungsweise der Gemeinderat legt das Gesuch in der Standortgemeinde während 20 Tagen öffentlich auf, veröffentlicht es unter Hinweis auf die Möglichkeit zur Einwendung und steckt das Projekt spätestens am Tag der Veröffentlichung aus.
 
-7. Übertragung
+<sup>3</sup> Während der Auflagefrist kann schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 
-1 Die Verleihung kann nur mit Zustimmung des Regierungsrates übertragen werden; die Übertragung ist gebührenpflichtig.
-2 An die Genehmigung der Übertragung können neue Bedingungen und
-Auflagen geknüpft werden.
+###### Art. 50 6. Sonderbewilligungen
 
-Art. 42
+<sup>1</sup> Die gemäss Spezialgesetzgebung erforderlichen Bewilligungen für Bauten oder Anlagen, die nicht dem Wasserbau dienen, sind durch die Direktion beziehungsweise den Gemeinderat bei den zuständigen Instanzen einzuholen.
 
-8. Ende
+###### Art. 51 7. Entscheid, Genehmigung
 
-Soweit die Verleihung nichts anderes bestimmt, verfügt der Regierungsrat, ob der Beliehene nach Erlöschen der Verleihung den früheren Zu-
+<sup>1</sup> Die Direktion beziehungsweise der Gemeinderat entscheidet gleichzeitig über das Wasserbaugesuch und die nicht erledigten öffentlich-rechtlichen Einwendungen; mit privatrechtlichen Vorbringen sind die Parteien an das Zivilgericht zu verweisen.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Wasserbauprojekte sind zu genehmigen durch:
 
-13
+- 1. die Direktion bei kommunalen und privaten Wasserbauprojekten;
+- 2. den Regierungsrat bei kantonalen Wasserbauprojekten.
 
-631.1
+<sup>3</sup> Die Genehmigungsinstanz kann Auflagen und Bedingungen anordnen.
 
-Wasserrechtsgesetz, WRG
+<sup>4</sup> Sie eröffnet alle Entscheide gemeinsam.
 
-stand wiederherzustellen hat und welche Sicherungsarbeiten vorzunehmen sind; die Arbeiten sind im Einvernehmen mit der zuständigen Direktion auszuführen.
-Art. 42a
+<sup>5</sup> Kantonale Wasserbauprojekte mit beitragsberechtigten Bruttokosten unter Fr. 100'000.– benötigen keine Genehmigung. Die Direktion eröffnet alle Entscheide gemeinsam.
 
-Streitigkeiten24
+###### Art. 52 8. vorzeitige bauliche Massnahmen
 
-1 Entstehen zwischen der Verleihungsnehmerin oder dem Verleihungsnehmer und der Verleihungsbehörde Streitigkeiten über die sich aus dem
-Verleihungsverhältnis von Kraftnutzungen ergebenden Rechte und
-Pflichten, entscheidet, wenn durch die Gesetzgebung oder die Verleihung
-nichts anderes bestimmt wird, auf Klage hin in erster Instanz das Verwaltungsgericht und in zweiter Instanz gemäss Art. 71 des Bundesgesetzes
-über die Nutzbarmachung der Wasserkräfte5 das Bundesgericht.
-2 Entstehen zwischen der Verleihungsnehmerin oder dem Verleihungsnehmer und anderen Nutzungsberechtigten Streitigkeiten über den Umfang ihrer Nutzungsrechte, entscheidet darüber das Zivilgericht.
+<sup>1</sup> Die Direktion kann zur Abwehr unmittelbarer und erheblicher Gefährdungen während des Verfahrens vorzeitige bauliche Massnahmen bewilligen.
 
-Art. 43
+<sup>2</sup> In der Auflage ist auf die vorzeitigen baulichen Massnahmen hinzuweisen.
 
-Enteignungsrecht
+<sup>3</sup> Beschwerden dagegen haben keine aufschiebende Wirkung.
 
-1 Die Erteilung des Enteignungsrechtes für die Wasserkraftnutzungen
-richtet sich nach Art. 46 und 47 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte5; der Regierungsrat kann auch für andere
-Wassernutzungen dem Beliehenen das Enteignungsrecht gewähren,
-wenn dies im unbestreitbaren öffentlichen Interesse liegt.
-2 Das Enteignungsrecht umfasst den Erwerb der zum Bau, zur Änderung oder Erweiterung der Nutzungsanlage nötigen Grundstücke und
-dinglichen Rechte sowie der entgegenstehenden privaten und öffentlichen Nutzungsrechte.
-3 Soweit nicht eidgenössische Enteignungsvorschriften anzuwenden
-sind, richtet sich die Enteignung nach dem kantonalen Recht; Art. 10 und
-18 des Bundesgesetzes vom 20. Juni 1930 über die Enteignung6 finden
-als kantonales Recht Anwendung.
+###### Art. 53 9. Kreditbeschluss
 
-3.
+<sup>1</sup> Bei kantonalen und kommunalen Wasserbauprojekten sind die notwendigen Kredite für die Ausführung des Projekts in der Regel nicht vor erfolgter Vorprüfung einzuholen.
 
-Bewilligung von Wassernutzungsrechten
+<sup>2</sup> Für den Kreditbeschluss für die Ausführung kantonaler Wasserbauprojekte ist unabhängig der verfassungsmässigen Finanzkompetenz zuständig:
 
-Art. 44
+- 1. der Regierungsrat bis Fr. 1'000'000.–;
+- 2. der Landrat über Fr. 1'000'000.–.
 
-Veröffentlichung der Bewilligungsgesuche23
+###### Art. 54 10. Landerwerb
 
-1 Bewilligungsgesuche sind durch die Direktion mit den zugehörigen
-Beilagen in den betroffenen Gemeinden während 20 Tagen öffentlich aufzulegen.
+<sup>1</sup> Das für den Wasserbau an öffentlichen Gewässern erforderliche private Land ist im Landumlegungs- oder Enteignungsverfahren zu erwerben, wenn ein freihändiger Erwerb ausser Betracht fällt.
 
-14
+###### Art. 55 Bewilligungsverfahren gemäss Spezialgesetzgebung
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Werden Projekte an Gewässern im Rahmen eines Bewilligungsverfahrens gemäss Spezialgesetzgebung beurteilt, ist vor der Bewilligung des Projekts eine wasserbauliche Bewilligung der Direktion einzuholen.
 
-631.1
+<sup>2</sup> Mit der wasserbaulichen Bewilligung wird geprüft, ob:
 
-2 Die Auflage ist durch die Direktion im Amtsblatt zu veröffentlichen mit
-der Aufforderung, allfällige Einwendungen wegen Verletzung öffentlicher
-oder privater Interessen binnen der Auflagefrist bei der Direktion einzureichen.
+- 1. der Hochwasserschutz beziehungsweise die Revitalisierung hinreichend gewährleistet wird; und
+- 2. der Eingriff in das Gewässer notwendig und verhältnismässig ist.
 
-Art. 45
+<sup>3</sup> Für die wasserbauliche Bewilligung ist unter den Voraussetzungen gemäss Art. 47 eine Gefahren- und Risikobeurteilung einzureichen.
 
-Einwendungsverfahren24
+## 2.4 Finanzielle Bestimmungen
 
-1 Über die Einwendungen entscheidet der Regierungsrat, soweit nicht
-das Zivilgericht über bestrittene Privatrechte zu befinden hat.
-2 Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz25.
+### 2.4.1 Kostentragung
 
-Art. 46
+###### Art. 56 Gefahren- und Risikobeurteilung
 
-Bewilligung
+<sup>1</sup> Der Kanton trägt die Kosten für die übergeordnete Gefahrenbeurteilung, die Festlegung der allgemeinen Schutzziele und die Risikobeurteilung.
 
-Aus Gründen des öffentlichen Wohls kann die Bewilligung verweigert, befristet oder an sichernde Bedingungen und Auflagen geknüpft oder jederzeit entschädigungslos widerrufen werden.
-4.
+<sup>2</sup> Die Kosten der Gefahren- und Risikobeurteilung gemäss Art. 47 haben die Wasserbaupflichtigen zu tragen.
 
-Bau und Betrieb von Wassernutzungsanlagen
+###### Art. 57 Gewässerunterhalt
 
-Art. 47
+<sup>1</sup> Die Unterhaltspflichtigen tragen die Kosten der Unterhaltsmassnahmen, soweit sie nicht von Nutzungsberechtigten zu tragen sind.
 
-Auflage der Baupläne23
+<sup>2</sup> Diese Kosten werden aufgeteilt, wenn die Unterhaltsmassnahmen mehrere Unterhaltspflichtige oder Nutzungsberechtigte betreffen; die Kostenanteile richten sich grundsätzlich nach der Unterhaltspflicht.
 
-1 Nach erfolgter Erteilung der Verleihung sind der Direktion die Baupläne für die Anlagen zur Nutzung der Wasserkraft einzureichen; das
-Baubewilligungsverfahren gemäss der Planungs- und Baugesetzgesetzgebung7 bleibt vorbehalten.
-2 Die Baupläne sind durch die Direktion während 20 Tagen in den betroffenen Gemeinden öffentlich aufzulegen; die Auflage ist im Amtsblatt
-zu veröffentlichen mit dem Hinweis, dass während der Auflage bei der
-Direktion Einwendungen eingereicht werden können.
+<sup>3</sup> Mehrkosten, die durch die Vernachlässigung des Unterhalts entstanden sind, müssen diejenigen Personen tragen, welche ihrer Unterhaltspflicht nicht genügend nachgekommen sind.
 
-Art. 48
+<sup>4</sup> Können sich die Pflichtigen nicht einigen, legt die Direktion die Kostenaufteilung mittels Verfügung fest.
 
-Bauaufsicht und Überwachung der Anlagen
+###### Art. 58 Notfallplanung
 
-1 Die Ausführung aller Bauten und Anlagen steht unter Aufsicht der zuständigen Direktion.
-2 Die Anlagen dürfen nicht in Betrieb gesetzt werden, bevor sie durch
-die zuständige Direktion abgenommen worden sind; die teilweise Nutzung vor Vollendung der ganzen Nutzungsanlagen darf erst nach Genehmigung durch die zuständige Direktion erfolgen.
+<sup>1</sup> Der Kanton trägt die Kosten für die Koordination der Notfallplanungen und die Kosten der Notfallplanung für die Engelbergeraa.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Die Gemeinden tragen die weiteren Kosten für die Notfallplanungen bei den Wassergefahren.
 
-15
+###### Art. 59 Bauliche Massnahmen
 
-631.1
+<sup>1</sup> Die Kosten für bauliche Massnahmen gehen zu Lasten der Wasserbaupflichtigen; vorbehalten bleiben Beiträge des Bundes, des Kantons oder der Gemeinden sowie Nutzenabgeltungen.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Bei gemeinsamen baulichen Massnahmen sind die Kosten nach dem Verhältnis des Nutzens anteilsmässig aufzuteilen; vorbehalten bleiben anderslautende vertragliche Regelungen.
 
-3 Die zuständige Direktion überwacht die Aufrechterhaltung des verleihungsmässigen Zustandes der Bauten und Anlagen; für die Überwachung kann es die Erstellung besonderer Einrichtungen verlangen, und
-die Inhaber von Verleihungen sind verpflichtet, die Ergebnisse eigener
-Prüfungen der zuständigen Direktion mitzuteilen.
+<sup>3</sup> Können sich die Wasserbaupflichtigen nicht einigen, legt der Regierungsrat die Kostenaufteilung mittels Verfügung fest.
 
-Art. 49
+###### Art. 60 Wirkungskontrollen
 
-Allgemeine Betriebsvorschriften
+<sup>1</sup> Der Kanton trägt die Kosten der Wirkungskontrollen bei Wasserbauprojekten soweit diese nicht durch Bundesbeiträge abgedeckt sind.
 
-1 Die Nutzungsanlagen müssen den Vorschriften des Bundes und des
-Kantons entsprechen und sind stets in gutem, betriebssicherem Zustand
-zu erhalten.
-2 Der Gemeingebrauch darf nicht unnötig erschwert oder eingeschränkt
-werden.
-3 Der Nutzungsberechtigte hat dafür zu sorgen, dass das für die Bewirtschaftung eines Grundstückes oder für die Trinkwasserversorgung benötigte Quell- und Brunnenwasser nicht entzogen oder verunreinigt wird;
-der Regierungsrat kann den Nutzungsberechtigten zur Leistung von Naturalersatz verpflichten.
+### 2.4.2 Beiträge an Wasserbaumassnahmen
 
-Art. 50
+###### Art. 61 Grundsatz
 
-Besondere Massnahmen
+<sup>1</sup> An die gemäss Bundesrecht beitragsberechtigten Kosten von Wasserbaumassnahmen leisten Beiträge:
 
-1 Zur Verhütung oder Beseitigung erheblicher Schäden oder Gefährdungen kann der Regierungsrat jederzeit die erforderlichen Massnahmen
-treffen.
-2 Bei Hochwasser hat der Nutzungsberechtigte seine Anlagen in den
-Dienst zur Verhütung von Wasserschäden zu stellen, soweit dies ohne
-erhebliche Schädigung oder Gefährdung möglich ist.
-3 In den Zeiten erheblichen Wassermangels kann der Regierungsrat unter Vorbehalt des Bundesrechts die vorübergehende Herabsetzung der
-verliehenen oder bewilligten Wassernutzung anordnen, um Dritten die
-Beschaffung des nötigen Wassers zu ermöglichen.
-4 Ein Entschädigungsanspruch der Nutzungsberechtigten gegenüber
-dem begünstigten Dritten entsteht nur, wenn ein verliehenes Nutzungsrecht in unzumutbarer Weise eingeschränkt wird.
+- 1. der Bund nach den Bundesvorschriften;
+- 2. der Kanton an Wasserbaumassnahmen der Gemeinden und Dritter;
+- 3. die Gemeinden an Wasserbaumassnahmen Dritter.
 
-Art. 51
+<sup>2</sup> Der Kanton leistet gemäss Art. 69 Beiträge an die Kosten infolge raumplanerischer Massnahmen, die der Bund nicht als beitragsberechtigte Kosten anerkennt.
 
-Löscheinrichtungen der Gemeinden
+<sup>3</sup> Der Regierungsrat ist unabhängig der verfassungsmässigen Finanzkompetenz zuständig, die Kredite für kantonale Beiträge zu bewilligen; vorbehalten bleiben Rahmenkredite des Landrates gemäss Art. 75 Abs. 2 des Gesetzes über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz, kFHG)[^23].
 
-Die Gemeinden sind unter Vorbehalt des Bundesrechts befugt, ohne Entschädigungspflicht auf eigene Kosten Löscheinrichtungen mit den Nutzungsanlagen in Verbindung zu setzen und im Brandfall oder für Proben
-zu benützen, sofern dies ohne erhebliche Schädigung möglich ist.
-16
+<sup>4</sup> Die Beiträge sind im Rahmen der bewilligten Kredite durch den Regierungsrat beziehungsweise bei Wasserbauprojekten mit beitragsberechtigten Bruttokosten unter Fr. 100'000.– durch die Direktion festzulegen.
 
-Wasserrechtsgesetz, WRG
+<sup>5</sup> Auf Beiträge des Kantons besteht kein Rechtsanspruch.
 
-Art. 52
+<sup>6</sup> Leistet der Kanton an Wasserbaumassnahmen Dritter keine Beiträge, ist die Gemeinde auch nicht beitragspflichtig.
 
-631.1
+###### Art. 62 Beiträge an beitragsberechtigte Kosten 1. Voraussetzungen
 
-Haftung
+<sup>1</sup> Kantonale und kommunale Beiträge werden nur gewährt, sofern die Mindestanforderungen von Bund und Kanton erfüllt sind; vorbehalten bleiben abweichende Bestimmungen dieses Gesetzes.
 
-1 Sofern durch Bau oder Betrieb von Wassernutzungsanlagen ein Schaden eintritt, hat der Nutzungsberechtigte auf Weisung des Regierungsrates den ursprünglichen Zustand wiederherzustellen und die Störung zu
-beseitigen; im Falle einer Gefährdung kann der Regierungsrat Sicherungsmassnahmen anordnen.
-2 Wird den Anordnungen des Regierungsrates nicht oder ungenügend
-Folge geleistet, kann er nach fruchtloser Mahnung und Fristansetzung
-die erforderlichen Arbeiten auf Kosten des Nutzungsberechtigten ausführen lassen.
-3 Der Nutzungsberechtigte haftet im Übrigen für den aus Bau, Bestand
-und Betrieb der Nutzungsanlage entstehenden Schaden nach den zivilrechtlichen Vorschriften; der Kanton kann hiefür von keiner Seite in Anspruch genommen werden.
+<sup>2</sup> Der Regierungsrat regelt die Mindestanforderungen des Kantons in einer Verordnung.
 
-Art. 53
+###### Art. 63 2. beitragsberechtigte Kosten
 
-Anpassungspflicht
+<sup>1</sup> Die beitragsberechtigten Kosten richten sich nach dem Bundesrecht.
 
-Werden während der Dauer der Verleihung aus öffentlichen Gründen Gewässerkorrektionen ausgeführt, hat der Nutzungsberechtigte die Anpassung seiner Anlagen auf eigene Kosten vorzunehmen; Art. 44 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte bleibt vorbehalten.
-Art. 54
+<sup>2</sup> Zur Berechnung der beitragsberechtigten Kosten sind die Nutzenabgeltungen gemäss Art. 67 sowie Beiträge gestützt auf andere gesetzliche Grundlagen in Abzug zu bringen.
 
-Störung durch öffentliche Arbeiten
+###### Art. 64 3. Höhe a) Grundsatz
 
-1 Wegen vorübergehender Behinderung oder Unterbrechung einer
-Wassernutzung infolge öffentlicher Arbeiten (Korrektionen, Bodenverbesserungen, Unterhaltsarbeiten, Vorkehren bei Naturereignissen usw.)
-hat der Berechtigte unter Vorbehalt des Bundesrechts keinen Anspruch
-auf Schadenersatz, es sei denn, dass die Arbeiten unnötig verzögert werden.
-2 Wird der Inhaber eines wohlerworbenen Rechtes durch solche Arbeiten in seiner Nutzung bleibend benachteiligt, und kann er seine Anlagen
-nicht oder nur mit grossen Kosten anpassen, ist ihm der Schaden in Geld
-oder durch entsprechende Sachleistung zu ersetzen.
-3 Wird die Wassernutzung durch äussere Ereignisse oder durch Verschulden Dritter geschädigt oder behindert, hat der Berechtigte keinen
-Anspruch auf Schadenersatz durch den Kanton.
+<sup>1</sup> Der Kanton gewährt zusätzlich zu den Bundesbeiträgen einen Grundbeitrag von 25 Prozent der beitragsberechtigten Kosten.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Dieser Grundbeitrag wird gekürzt, wenn der Bund seine Beiträge erhöht, weil ausserordentliche Schutzmassnahmen zu einer erheblichen Belastung des Kantons führen (Schwerfinanzierbarkeitszuschlag). Die Kürzung des kantonalen Grundbeitrags erfolgt im Umfang der Hälfte des Schwerfinanzierbarkeitszuschlags.
 
-17
+<sup>3</sup> Bei Projekten, welche Hochwasserschutzmassnahmen umfassen, kann der kantonale Grundbeitrag mit einem Beitrag für qualitative Mehrleistungen ergänzt werden. An Projekte mit beitragsberechtigten Bruttokosten unter Fr. 100'000.– werden keine Mehrleistungen abgegolten.
 
-631.1
-5.
+<sup>4</sup> Der Kanton macht seinen Beitrag bei Wasserbaumassnahmen Dritter von der Leistung eines mindestens gleich hohen Grundbeitrages der Gemeinde abhängig.
 
-Wasserrechts- und Grundwasserverzeichnis
+<sup>5</sup> Der Grundanteil des Dritten umfasst die beitragsberechtigten Kosten abzüglich der Grundbeiträge von Bund, Kanton und Gemeinden; er vermindert sich gemäss Art. 66 Abs. 2 durch Mehrleistungen.
 
-Art. 55
-1
+###### Art. 65 b) Beitrag für Mehrleistungen
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Die Höhe des Beitrages für qualitative Mehrleistungen richtet sich, sofern nicht vom Bund festgelegt, nach folgenden Kriterien:
 
-Verzeichnis
-1. Wasserrechte
+- 1. dem Anteil der Zielerfüllung der Programmvereinbarung mit dem Bund;
+- 2. der Wirtschaftlichkeit der Wasserbaumassnahme;
+- 3. der Berücksichtigung des integralen Risikomanagements;
+- 4. der Optimierung der technischen Aspekte;
+- 5. der Erfüllung ökologischer und sozialer Aspekte.
 
-Die zuständige Direktion führt ein Wasserrechtsverzeichnis.
+<sup>2</sup> Die Direktion führt die Kriterien zur Bemessung der Beiträge in einer Richtlinie aus.
 
-Darin werden aufgenommen:
-die verliehenen Nutzungsrechte an oberirdischen öffentlichen Gewässern;
-2. die gemäss Art. 93 ohne Verleihung anerkannten Nutzungsrechte an
-oberirdischen öffentlichen Gewässern;
-3. die an oberirdischen privaten Gewässern bewilligten Anlagen zur
-Kraftnutzung.
-2
+###### Art. 66 c) Begrenzung
 
-1.
+<sup>1</sup> Die Beiträge von Bund und Kanton an die Kosten von Wasserbaumassnahmen der Gemeinden sind auf höchstens 90 Prozent der beitragsberechtigten Kosten begrenzt.
 
-Art. 56
+<sup>2</sup> Überschreiten bei Wasserbaumassnahmen Dritter die Beiträge von Bund, Kanton und Gemeinden sowie der Grundanteil des Dritten 100 Prozent, sind die Grundbeiträge von Kanton und Gemeinden sowie der Grundanteil des Dritten verhältnismässig zu kürzen.
 
-2. Grundwasser
+###### Art. 67 4. Nutzenabgeltung durch Dritte
 
-1 Die zuständige Direktion führt ein Verzeichnis über die öffentlichen
-Grundwasservorkommen und ihre Nutzung.
+<sup>1</sup> Entsteht für Dritte aus Wasserbaumassnahmen zusätzlich zum Schutz vor Hochwasser ein besonderer Nutzen, ist dieser abzugelten.
 
-Darin werden aufgenommen:
-die verliehenen Nutzungsrechte an öffentlichen Grundwasservorkommen;
-2. die gemäss Art. 93 ohne Verleihung anerkannten Nutzungsrechte an
-öffentlichen Grundwasservorkommen;
-3. die gemäss Art. 23 der zuständigen Direktion zu meldenden Nutzungen an öffentlichen Grundwasservorkommen.
-2
+<sup>2</sup> Werden Bauten und Anlagen infolge einer Wasserbaumassnahme umgebaut, haben sich die Eigentümerinnen und Eigentümer im Umfang des besonderen Nutzens zu beteiligen; der besondere Nutzen bemisst sich nach dem Umfang des heutigen Neuwerts der bisherigen Baute oder Anlage abzüglich des Zeitwerts.
 
-1.
+<sup>3</sup> Nationalstrassen und Eisenbahnen haben den Nutzen aus dem Schutz vor Hochwasser und besonderen Nutzen abzugelten; die Abgeltung richtet sich nach den Bundesvorgaben.
 
-3 Die Tatsache, dass ein Grundwasservorkommen in der zum Verzeichnis gehörenden Grundwasserkarte nicht enthalten ist, schliesst seinen öffentlichen Charakter nicht aus.
+<sup>4</sup> Können sich die Parteien nicht über die Beteiligung einigen, legt der Regierungsrat die Kostenaufteilung mittels Verfügung fest.
 
-Art. 57
+###### Art. 68 5. Kostenabgeltung unter Gemeinden und Kanton
 
-Erstellung und Nachführung
+<sup>1</sup> Ein kostenpflichtiges Gemeinwesen kann von einem anderen Gemeinwesen, das aufgrund einer Wasserbaumassnahme seine Aufwendungen für den Hochwasserschutz reduzieren kann, angemessene Anteile an seine Kosten verlangen.
 
-1 Das Wasserrechts- und das Grundwasserverzeichnis sind nach ihrer
-Erstellung unter Ansetzung einer Einsprachefrist von 30 Tagen öffentlich
-aufzulegen; die Auflage ist durch die zuständige Direktion im Amtsblatt
-bekanntzumachen.
-2 Nachträge und Abänderungen sind jeweils für ein ganzes Kalenderjahr
-zu Beginn des folgenden Jahres im Amtsblatt zu veröffentlichen.
-3 Die Grundwasserkarte ist aufgrund der der zuständigen Direktion zu
-meldenden Resultate von Grundwasserbohrungen laufend zu ergänzen;
-sie unterliegt der Auflagepflicht gemäss Abs. 1 nicht.
+<sup>2</sup> Der Anteil bemisst sich nach den eingesparten Kosten eigener Wasserbaumassnahmen.
 
-18
+<sup>3</sup> Der Gemeinderat beziehungsweise der Regierungsrat sind bei der Zusicherung des gesetzlich vorgeschriebenen Anteils nicht an die Finanzkompetenz gemäss Gemeindeordnung beziehungsweise an die verfassungsmässige Finanzkompetenz gebunden.
 
-Wasserrechtsgesetz, WRG
+<sup>4</sup> Können sich die Gemeinwesen nicht über die Abgeltung einigen, legt der Regierungsrat die Kostenaufteilung mittels Verfügung fest.
 
-Art. 58
+###### Art. 69 Beiträge an raumplanerische Massnahmen
 
-631.1
+<sup>1</sup> Der Kanton leistet einen Beitrag von 50 Prozent an die Entschädigungsansprüche und Planungskosten infolge raumplanerischer Massnahmen zur Umsiedlung im Rahmen von Wasserbauprojekten, wenn der Bund diese Kosten nicht als beitragsberechtigt anerkennt.
 
-Wirkung des Wasserrechts- und Grundwasserverzeichnisses
+<sup>2</sup> Beiträge werden nur an die Kosten derjenigen Massnahmen ausgerichtet, die dem Schutz vor Hochwasser, der Reduktion des Schadenpotentials oder der Revitalisierung dienen.
 
-Unter Vorbehalt des Gegenbeweises besteht die Vermutung, dass die
-Wasserrechte und Grundwassernutzungen in jenem Umfang und in jener
-Nutzungsart zu Recht bestehen, wie sie im Wasserrechts- und Grundwasserverzeichnis eingetragen sind.
-Art. 59
+<sup>3</sup> Planungs- und Verfahrenskosten der Nutzungsplanung werden nicht entschädigt.
 
-Bereinigung der Wasserrechte
+<sup>4</sup> Beiträge werden nur gewährt, wenn sie kostenwirksamer als bauliche Massnahmen sind und die Projektziele hinreichend erfüllen.
 
-1 Der Landrat erlässt die nähern Vorschriften über die Führung des Wasserrechts- und Grundwasserverzeichnisses sowie über die Bereinigung
-der Wasserrechte.
-2 Er hat für die Feststellung der bestehenden Rechte und Anlagen das
-Aufgebotsverfahren vorzusehen, mit der Wirkung, dass nicht angemeldete und nicht nachgewiesene Rechte untergehen; Wassernutzungsanlagen, für die schon bisher eine Wasserwerksteuer entrichtet wurde, gelten im Rahmen der besteuerten Leistung als angemeldet und nachgewiesen.
+# 3 Gewässerschutz
 
-6.
+## 3.1 Allgemeine Bestimmungen
 
-Wasserversorgung
+###### Art. 70 Zuständigkeiten 1. Vollzug
 
-Art. 60
+<sup>1</sup> Der Vollzug der Gewässerschutzgesetzgebung erfolgt unter Vorbehalt von Art. 48 GSchG[^24] durch den Kanton, soweit dieser nicht den Gemeinden übertragen ist.
 
-Zuständigkeit
+###### Art. 71 2. Bewilligungen
 
-1 Die Wasserversorgung obliegt im Rahmen dieses Gesetzes den Gemeinden; bestehende andere Verhältnisse bleiben vorbehalten.
-2 Wo das öffentliche Interesse eine das Gebiet mehrerer Gemeinden
-umfassende Wasserversorgung verlangt, kann der Regierungsrat Massnahmen zugunsten der Gruppenwasserversorgung vorschreiben.
-3 Wasserversorgungsanlagen, die von Genossenschaften oder andern
-privaten Organisationen erstellt werden, unterliegen den gleichen Vorschriften wie die Anlagen der Gemeinden.
+<sup>1</sup> Bei der Bewilligung für die Erstellung und Änderung von Bauten und Anlagen hat die Bewilligungsinstanz für die Einhaltung der gewässerschutzrechtlichen Vorschriften zu sorgen.
 
-Art. 61
+<sup>2</sup> Der Kanton erteilt gewässerschutzrechtliche Bewilligungen für die Erstellung und Änderung:
 
-Schutzzone
-1. Errichtung
+- 1. von Bauten und Anlagen ausserhalb der Bauzonen;
+- 2. von Bauten und Anlagen, bei denen Industrieabwasser gemäss Anhang 3.2 der eidgenössischen Gewässerschutzverordnung (GSchV)[^25] oder anderes nicht kommunales, verschmutztes Abwasser gemäss Anhang 3.3 GSchV anfällt;
+- 3. von Anlagen, in denen nicht verschmutztes Abwasser konzentriert ober- oder unterirdisch versickert wird;
+- 4. von Anlagen zur Nutzung von Erdwärme;
+- 5. von Bauten und Anlagen in Grundwasserschutzzonen und ‑arealen sowie für Grabungen, Erdbewegungen und ähnliche Arbeiten in diesen Gebieten.
 
-Zur Verhütung von Wasserverunreinigungen kann der Gemeinderat die
-Errichtung von Schutzzonen anordnen.
+###### Art. 72 3. Gewässerschutzpolizei, Anlaufstelle
 
-Stand: 1. Oktober 2018
+<sup>1</sup> Die Gemeinden organisieren die Gewässerschutzpolizei und bezeichnen eine Anlaufstelle für die Belange des Gewässerschutzes.
 
-19
+<sup>2</sup> Sie werden durch die kantonale Gewässerschutzfachstelle und die Kantonspolizei unterstützt.
 
-631.1
-Art. 62
+<sup>3</sup> Der Kanton kann die Einhaltung seiner Bewilligungen zusätzlich zur Kontrolltätigkeit der Gemeinden überprüfen.
 
-Wasserrechtsgesetz, WRG
+###### Art. 73 Normen, Richtlinien
 
-2. Entschädigung
+<sup>1</sup> Die Normen anerkannter gesamtschweizerischer Fachverbände gelten als Richtlinien; der Regierungsrat kann diese in einer Verordnung als verbindlich erklären.
 
-1 Die Beschränkung des Grundeigentums durch Schutzzonen begründet nur dann einen Anspruch auf Entschädigung, wenn sie eine der Enteignung ähnliche Wirkung hat.
-2 Für die Entschädigungspflicht und die Bemessung der Entschädigung
-sind die Verhältnisse beim Inkrafttreten der Eigentumsbeschränkung
-massgebend.
-3 Der Betroffene hat seine Ansprüche bei der Gemeinde anzumelden;
-werden die Ansprüche ganz oder teilweise bestritten, hat der Enteignungskommission zu entscheiden.24
-4
+<sup>2</sup> Die Direktion kann zum Vollzug der gewässerschutzrechtlichen Vorschriften weitere Richtlinien erlassen.
 
-…24
+## 3.2 Planerischer Schutz
 
-Art. 63
+###### Art. 74 Grundsatz
 
-Verpflichtung zur Wasserabgabe
+<sup>1</sup> Als planerische Schutzmassnahmen gelten:
 
-1 Der Inhaber der Wasserversorgung hat im engern Baugebiet der Gemeinde den Bezug des für die hygienischen Bedürfnisse erforderlichen
-Wassers zu gestatten und sicherzustellen.
-2
+- 1. die behördenverbindlichen Gewässerschutzbereiche;
+- 2. die grundeigentümerverbindlichen Grundwasserschutzzonen und ‑areale.
 
-Das engere Baugebiet ist durch die Gemeinden zu umschreiben.
+###### Art. 75 Gewässerschutzbereiche
 
-Art. 64
+<sup>1</sup> Der Regierungsrat teilt das Kantonsgebiet nach der Gefährdung der ober- und unterirdischen Gewässer in besonders gefährdete und übrige Gewässerschutzbereiche ein.
 
-Erstellung der Wasserversorgung
-1. durch Gemeinden
+###### Art. 76 Grundwasserschutzzonen 1. Zuständigkeit
 
-Wo es das öffentliche Interesse verlangt, kann der Regierungsrat eine
-Gemeinde zur Erstellung oder Erweiterung einer Trinkwasserversorgung
-verhalten, wobei er auf die finanziellen Möglichkeiten Rücksicht zu nehmen hat.
-Art. 65
+<sup>1</sup> Der Gemeinderat legt zum Schutz der im öffentlichen Interesse liegenden, bestehenden oder geplanten Grundwasserfassungen und ‑anreicherungsanlagen Grundwasserschutzzonen und die entsprechenden Schutzmassnahmen fest.
 
-2. durch Genossenschaften
+###### Art. 77 2. öffentliche Auflage, Einwendung
 
-Ausserhalb des engern Baugebietes einer Gemeinde können Wasserversorgungen durch Bodenverbesserungsgenossenschaften erstellt werden.
-Art. 66
+<sup>1</sup> Der Gemeinderat legt während 30 Tagen öffentlich auf:
 
-Erstellung der Wasserleitungen
-1. Grundsätze
+- 1. den Plan mit den Grundwasserschutzzonen; und
+- 2. die Schutzmassnahmen.
 
-1 Der Inhaber der Wasserversorgung erstellt im engern Baugebiet einer
-Gemeinde die Hauptleitungen des Wasserversorgungsnetzes auf eigene
-Kosten.
-2 Die Erstellung der Zweigleitungen und der Hauszuleitungen ist im Reglement über die Wasserversorgung zu ordnen.
+<sup>2</sup> Die Auflage ist unter Hinweis auf die Einwendungsmöglichkeit zu veröffentlichen.
 
-20
+<sup>3</sup> Während der Auflagefrist kann beim Gemeinderat gegen den Plan und die Schutzmassnahmen schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 
-Wasserrechtsgesetz, WRG
+###### Art. 78 3. Entscheid, Genehmigung
 
-631.1
+<sup>1</sup> Der Gemeinderat entscheidet gleichzeitig über den Plan und die Schutzmassnahmen sowie die nicht erledigten öffentlich-rechtlichen Einwendungen; mit privatrechtlichen Vorbringen sind die Parteien an das Zivilgericht zu verweisen.
 
-3 Der Inhaber der Wasserversorgung kann von den Grundeigentümern
-oder Inhabern von Baurechten nach erteilter Anschlussbewilligung im
-Rahmen des Wasserversorgungsreglementes Anschlussgebühren verlangen.
+<sup>2</sup> Der Plan und die Schutzmassnahmen bedürfen der Genehmigung des Regierungsrates.
 
-Art. 67
+###### Art. 79 4. Kosten
 
-2. besondere Fälle
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Grundwasserfassung oder einer Anreicherungsanlage trägt die Kosten der Zonenausscheidung.
 
-Der Inhaber der Wasserversorgung kann einem Bauherrn, der ausserhalb des engern Baugebietes baut, die Anschlussstelle, die Leitungsführung sowie die Beschaffenheit und den Querschnitt der Wasserzuleitung vorschreiben und dabei die Möglichkeit weiterer Anschlüsse berücksichtigen.
-1
+###### Art. 80 Grundwasserschutzareale 1. Grundsatz
 
-2 Er kann die Wasserzuleitung auch selber erstellen und vom Grundeigentümer oder Inhaber eines Baurechtes nach seinem Ermessen einen
-Beitrag bis zu den gesamten Kosten erheben; zwischen dem Inhaber der
-Wasserversorgung und dem Bauherrn ist die Vornahme weiterer Anschlüsse an solche Wasserzuleitungen vertraglich zu regeln.
+<sup>1</sup> Der Regierungsrat legt nach Anhörung der Gemeinden die Grundwasserschutzareale und die entsprechenden Schutzmassnahmen fest, die für die künftige Nutzung und Anreicherung von Grundwasservorkommen von Bedeutung sind.
 
-Art. 68
+###### Art. 81 2. öffentliche Auflage, Einwendung, Entscheid
 
-Unterhalt
+<sup>1</sup> Die Direktion legt während 30 Tagen öffentlich auf:
 
-1 Der Inhaber der Wasserversorgung hat für den einwandfreien Unterhalt der Anlagen zu sorgen.
-2 Die Kontrolle hat sich insbesondere auf den hygienischen und baulichen Zustand der Anlagen zu erstrecken.
+- 1. den Plan mit den Grundwasserschutzarealen; und
+- 2. die Schutzmassnahmen.
 
-Art. 69
+<sup>2</sup> Die Auflage ist unter Hinweis auf die Einwendungsmöglichkeit zu veröffentlichen.
 
-Anschlusspflicht
+<sup>3</sup> Während der Auflagefrist kann beim Regierungsrat gegen den Plan und die Schutzmassnahmen schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 
-Die Gemeinden können den obligatorischen Anschluss an öffentliche
-Wasserversorgungen für das ganze oder für einen Teil des Gemeindegebietes vorschreiben.
-Art. 70
+<sup>4</sup> Der Regierungsrat entscheidet gleichzeitig über den Plan und die Schutzmassnahmen sowie die nicht erledigten öffentlich-rechtlichen Einwendungen; mit privatrechtlichen Vorbringen sind die Parteien an das Zivilgericht zu verweisen.
 
-Reglement
+## 3.3 Siedlungsentwässerung
 
-Für die öffentlichen Wasserversorgungen haben die Gemeinden ein Reglement zu erlassen.
-7.
+###### Art. 82 Entwässerungsplanung 1. Erstellung, Genehmigung
 
-Schifffahrt
+<sup>1</sup> Die Gemeinden erstellen einen behördenverbindlichen generellen Entwässerungsplan (GEP); sie stimmen ihre Planung aufeinander ab.
 
-Art. 71 – 73 ...14
+<sup>2</sup> Kann eine gemeindeübergreifende Koordination nicht sichergestellt werden oder erweist sich die kommunale Planung als unwirtschaftlich oder nicht wirkungsvoll, kann der Regierungsrat auf Kosten der betroffenen Gemeinden einen behördenverbindlichen regionalen Entwässerungsplan (REP) erstellen.
 
-Stand: 1. Oktober 2018
+<sup>3</sup> Der GEP und die darauf basierenden Entwässerungsprojekte bedürfen der Genehmigung des Kantons.
 
-21
+###### Art. 83 2. Überprüfung, Nachführung
 
-631.1
-V.
+<sup>1</sup> Die Gemeinden überprüfen ihren GEP regelmässig und passen ihn den aktuellen Gegebenheiten an.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Die Direktion legt die Häufigkeit und den Umfang der Nachführung in einer Richtlinie fest.
 
-FINANZIELLE BESTIMMUNGEN
+###### Art. 84 Abwasserentsorgung 1. Grundsatz
 
-Art. 74
+<sup>1</sup> Die Gemeinden sorgen nach Massgabe des Entwässerungsplanes auf ihrem Gemeindegebiet für:
 
-Kostentragung26
-1. Gefahren- und Risikoanalyse
+- 1. die Versickerung oder Ableitung von nicht verschmutztem Abwasser;
+- 2. die Sammlung, Ableitung und Reinigung von verschmutztem Abwasser.
 
-1 Der Kanton trägt die Kosten für die übergeordnete Gefahrenbeurteilung, die Festlegung der allgemeinen Schutzziele und die Risikoanalysen.
-2 Erfolgt die Erarbeitung im Rahmen eines Wasserbauprojekts, haben
-diese Kosten die für den Wasserbau Zuständigen (Wasserbaupflichtige)
-zu tragen.
+###### Art. 85 2. nicht verschmutztes Abwasser
 
-Art. 75
+<sup>1</sup> Die Gemeinden haben innerhalb des Bereichs öffentlicher Kanalisationen die für die Ableitung von nicht verschmutztem Abwasser notwendigen Entwässerungssysteme zu erstellen, betreiben, unterhalten, sanieren und zu erneuern.
 
-2. Notfallplanung
+<sup>2</sup> Die Grundeigentümerinnen und Grundeigentümer sorgen nach Massgabe des Entwässerungsplanes für die Versickerungsanlagen oder die gedrosselte Einleitung in Entwässerungssysteme oder Gewässer.
 
-1 Der Kanton trägt die Kosten für die Koordination der Notfallplanung
-Engelberger Aa.
-2 Die Gemeinden tragen die weiteren Kosten für die Notfallplanung bei
-den Wassergefahren.
+###### Art. 86 3. verschmutztes Abwasser
 
-Art. 76
+<sup>1</sup> Die Gemeinden haben innerhalb des Bereichs öffentlicher Kanalisationen die Anlagen zur Sammlung und Ableitung von verschmutztem Abwasser und die zentralen Abwasserreinigungsanlagen zu erstellen, betreiben, unterhalten, sanieren und zu erneuern.
 
-3. Gewässerunterhalt
+<sup>2</sup> Die Grundeigentümerinnen und Grundeigentümer haben nach Massgabe des Entwässerungsplanes für den Bau, den Betrieb, den fachgerechten Unterhalt, die Sanierung und die Erneuerung zu sorgen von:
 
-1 Die Unterhaltspflichtigen tragen die Kosten der Unterhaltsmassnahmen, soweit sie nicht von Nutzungsberechtigten zu tragen sind.
-2 Diese Kosten werden aufgeteilt, wenn die Unterhaltsmassnahmen
-mehrere Unterhaltspflichtige oder Nutzungsberechtigte betreffen; die
-Kostenanteile richten sich nach der Unterhaltspflicht beziehungsweise
-dem Grad der Verursachung.
-3 Können sich die Pflichtigen nicht einigen, legt der Regierungsrat die
-Kostenaufteilung mittels Verfügung fest.
+- 1. Zuleitungen zur öffentlichen Kanalisation innerhalb des Bereichs öffentlicher Kanalisationen;
+- 2. Abwasseranlagen ausserhalb des Bereichs öffentlicher Kanalisationen.
 
-22
+###### Art. 87 4. Anschlussbewilligung
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Die Gemeinde erteilt nach Massgabe des Entwässerungsplanes die Bewilligung zum Anschluss an:
 
-Art. 77
+- 1. die Entwässerungssysteme zur Ableitung von nicht verschmutztem Abwasser;
+- 2. die öffentliche Kanalisation für verschmutztes Abwasser.
 
-631.1
+<sup>2</sup> Sie legt im Rahmen der Bewilligung die bautechnischen Bedingungen und Auflagen sowie die maximal zulässigen Einleitmengen fest.
 
-4. Wasserbaumassnahmen
+###### Art. 88 Anlagenkataster
 
-1 Die Kosten für Wasserbaumassnahmen gehen zu Lasten der Wasserbaupflichtigen; vorbehalten bleiben Beiträge des Bundes, des Kantons
-oder der Gemeinden sowie Nutzenabgeltungen.
-2 Bei gemeinsamen Wasserbaumassnahmen sind die Kosten nach dem
-Verhältnis des Nutzens anteilsmässig aufzuteilen; vorbehalten bleiben
-anderslautende vertragliche Regelungen.
-3 Können sich die Wasserbaupflichtigen nicht einigen, legt der Regierungsrat die Kostenaufteilung mittels Verfügung fest.
+<sup>1</sup> Die Gemeinden erstellen einen Anlagenkataster über die Siedlungsentwässerung und führen diesen laufend nach.
 
-Art. 78
+<sup>2</sup> Die Direktion legt den Inhalt und die Darstellung dieses Katasters in einer Richtlinie fest.
 
-Beiträge an Wasserbaumassnahmen26
-1. Grundsatz
+###### Art. 89 Zustandskontrollen, Sanierung
 
-1 An die beitragsberechtigten Kosten von Wasserbaumassnahmen leisten Beiträge:
-1. der Bund nach den Bundesvorschriften;
-2. der Kanton an Wasserbaumassnahmen der Gemeinden und Dritter;
-3. die Gemeinden an Wasserbaumassnahmen Dritter.
-2
+<sup>1</sup> Die Gemeinden haben den Zustand der öffentlichen Abwasseranlagen regelmässig zu überprüfen.
 
-Der Regierungsrat legt die kantonalen Beiträge fest.
+<sup>2</sup> Sie sorgen dafür, dass die privaten Abwasseranlagen regelmässig überprüft werden.
 
-Art. 79
+<sup>3</sup> Die Gemeinden können die Grundeigentümerinnen und Grundeigentümer verpflichten, schadhafte Anlagen zu sanieren.
 
-2. Voraussetzungen
+###### Art. 90 Gemeinsame Anlagen
 
-1 Kantonale und kommunale Beiträge werden nur gewährt, sofern die
-Mindestanforderungen von Bund und Kanton erfüllt sind.
-2 Werden in rechtskräftig ausgeschiedenen Gefahrengebieten neue
-Bauten oder Anlagen erstellt, entfällt die Ausrichtung von Beiträgen für
-Objektschutzmassnahmen und bauliche Schutzmassnahmen.
+<sup>1</sup> Der Regierungsrat kann Gemeinden verpflichten, öffentliche Abwasseranlagen gemeinsam zu erstellen und zu betreiben, wenn sich dadurch die Einwirkungen auf die Gewässer reduzieren oder sich erhebliche wirtschaftliche Vorteile ergeben.
 
-Art. 79a
-1
+<sup>2</sup> Der Gemeinderat kann Grundeigentümerinnen und Grundeigentümer verpflichten, Abwasseranlagen gemeinsam zu erstellen und zu betreiben, wenn sich dadurch die Einwirkungen auf die Gewässer reduzieren.
 
-3. beitragsberechtigte Kosten
+<sup>3</sup> Können sich die Parteien über die Kostenanteile nicht verständigen, entscheidet die anordnende Instanz. Sie legt die Kostenanteile gestützt auf die Vorteile, die aus der gemeinsamen Anlage erwachsen, im Perimeterverfahren fest.
 
-Die beitragsberechtigten Kosten richten sich nach dem Bundesrecht.
+###### Art. 91 Mitbenützung von Abwasseranlagen
 
-2 Zur Berechnung der beitragsberechtigten Kosten sind die Nutzenabgeltungen gemäss Art. 79e Abs. 1 und 2 sowie Beiträge gestützt auf andere gesetzliche Grundlagen in Abzug zu bringen; nicht in Abzug zu bringen sind Nutzenabgeltungen gemäss Art. 79e Abs. 3.
+<sup>1</sup> Der Gemeinderat kann die Eigentümerinnen und Eigentümer von Abwasseranlagen verpflichten, Dritten gegen angemessene Entschädigung das Recht zur Mitbenützung ihrer Anlagen einzuräumen.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Streitigkeiten über die Entschädigung werden im Schätzungsverfahren nach dem kantonalen Enteignungsrecht[^26] entschieden.
 
-23
+###### Art. 92 Finanzierung
 
-631.1
-Art. 79b
+<sup>1</sup> Die Gemeinden haben dafür zu sorgen, dass die Kosten der Abwasserentsorgung mittels Spezialfinanzierung nach Art. 49 des Gesetzes über den Finanzhaushalt der Gemeinden (Gemeindefinanzhaushaltgesetz, GemFHG)[^27] vollumfänglich mit Beiträgen und Gebühren im Sinne von Art. 60a GSchG[^28] den Verursacherinnen und Verursachern überbunden werden.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Sie sorgen für einen wirtschaftlichen Betrieb der Siedlungsentwässerung, führen eine Anlagenbuchhaltung über die bestehenden Anlagen und erstellen eine finanzielle Planung unter Einbezug der zu erwartenden Investitionen über einen Zeithorizont von mindestens 10 Jahren.
 
-4. Höhe
-a) Grundsatz
+<sup>3</sup> Die finanzielle Planung ist mindestens alle fünf Jahre zu überprüfen.
 
-1 Der Kanton gewährt zusätzlich zu den Bundesbeiträgen einen Grundbeitrag von 25 Prozent der beitragsberechtigten Kosten; dieser kann mit
-einem Beitrag für qualitative Mehrleistungen ergänzt werden.
-2 Er macht seinen Beitrag bei Wasserbaumassnahmen Dritter von der
-Leistung eines mindestens gleich hohen Grundbeitrages der Gemeinde
-abhängig.
-3 Der Grundanteil des Dritten umfasst die beitragsberechtigten Kosten
-abzüglich der Grundbeiträge von Bund, Kanton und Gemeinden; er vermindert sich gemäss Art. 79d Abs. 2 durch Mehrleistungen.
+<sup>4</sup> Erstellt, betreibt, unterhält, saniert und ersetzt der Kanton Teile des öffentlichen Entwässerungs- oder Kanalisationssystems, haben ihm die Gemeinden die Kosten abzugelten, die aufgrund von Einleitungen der Gemeinden oder Dritter entstehen.
 
-Art. 79c
+###### Art. 93 Reglement
 
-b) Beitrag für Mehrleistungen
+<sup>1</sup> Die Gemeinden erlassen ein Reglement über die Siedlungsentwässerung.
 
-Die Höhe des Beitrages für qualitative Mehrleistungen richtet sich, sofern
-nicht vom Bund festgelegt, insbesondere nach folgenden Kriterien:
-1. dem Anteil der Zielerfüllung der Programmvereinbarung mit dem
-Bund;
-2. der Wirtschaftlichkeit der Verbauung;
-3. der Berücksichtigung des integralen Risikomanagements;
-4. der Optimierung der technischen Aspekte;
-5. der Erfüllung ökologischer und sozialer Aspekte.
-Art. 79d
+<sup>2</sup> Der Regierungsrat legt den erforderlichen Inhalt in einer Verordnung fest.
 
-c) Begrenzung
+## 3.4 Umgang mit wassergefährdenden Flüssigkeiten
 
-1 Die Beiträge von Bund und Kanton an die Kosten von Wasserbaumassnahmen der Gemeinden sind auf höchstens 90 Prozent der beitragsberechtigten Kosten begrenzt.
-2 Überschreiten bei Wasserbaumassnahmen Dritter die Beiträge von
-Bund, Kanton und Gemeinden sowie der Grundanteil des Dritten 100 Prozent, sind die Grundbeiträge von Kanton und Gemeinden sowie der Grundanteil des Dritten verhältnismässig zu kürzen.
+###### Art. 94 Tankanlagen
 
-Art. 79e
+<sup>1</sup> Bewilligungs- und meldepflichtige Tankanlagen mit wassergefährdenden Flüssigkeiten sind mit einer gebührenpflichtigen Vignette zum Nachweis der Funktionstüchtigkeit zu versehen.
 
-5. Nutzenabgeltung
+<sup>2</sup> Tankanlagen ohne gültige Vignette oder mit offensichtlichen Mängeln dürfen nicht befüllt werden.
 
-Entsteht für Dritte aus Massnahmen zusätzlich zum Schutz vor Hochwasser ein besonderer Nutzen, ist dieser abzugelten.
-1
+<sup>3</sup> Der Kanton führt einen Kataster der bewilligungs- und meldepflichtigen Tankanlagen.
 
-2 Werden Bauten und Anlagen infolge einer Wasserbaumassnahme
-umgebaut, haben sich die Eigentümerinnen und Eigentümer im Umfang
-des besonderen Nutzens zu beteiligen; der besondere Nutzen bemisst
+## 3.5 Schadendienst und Gefahrenabwehr
 
-24
+###### Art. 95 Schadendienst
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Die Gemeinden organisieren den Schadendienst, um die Gefährdung oder Verunreinigung von Gewässern bei Schadenfällen zu vermeiden, einzudämmen oder zu beheben.
 
-631.1
+<sup>2</sup> Sie ergreifen bei Gefährdung oder Verunreinigung eines Gewässers Sofortmassnahmen; sie werden durch die kantonale Gewässerschutzfachstelle und die Kantonspolizei unterstützt.
 
-sich nach dem Umfang des heutigen Neuwerts der bisherigen Baute oder
-Anlage abzüglich des Zeitwerts.
-3 Ein kostenpflichtiges Gemeinwesen kann von einem anderen Gemeinwesen, das aufgrund einer Wasserbaumassnahme seine Aufwendungen
-für den Hochwasserschutz reduzieren kann, angemessene Anteile an
-seine Kosten verlangen; der Anteil bemisst sich nach den eingesparten
-Kosten eigener Schutzmassnahmen.
-4 Können sich die Parteien nicht über die Beteiligung einigen, legt der
-Regierungsrat die Kostenaufteilung mittels Verfügung fest. Dagegen
-kann Einsprache erhoben werden.
-5 Eisenbahnen und Nationalstrassen haben den Nutzen aus dem
-Schutz vor Hochwasser und besonderen Nutzen abzugelten; die Abgeltung richtet sich nach den Bundesvorgaben.
+<sup>3</sup> Der Kanton kann Betriebe, von denen eine erhebliche Gefährdung für die Gewässer ausgeht, verpflichten, auf ihre Kosten einen Schadendienst sicherzustellen.
 
-Art. 80
+###### Art. 96 Gefahrenabwehr
 
-Verleihungsgebühr
+<sup>1</sup> Gefährdungen und Verunreinigungen eines Gewässers sind von der Verursacherin oder dem Verursacher unverzüglich der Kantonspolizei zu melden. Diese sorgt für die Alarmierung der Einsatzkräfte.
 
-1 Für die Verleihung oder deren Erneuerung wird eine einmalige Gebühr
-erhoben, bei deren Bemessung die Kosten des Verfahrens, die Bedeutung der Anlage und die Wirtschaftlichkeit des Unternehmens zu berücksichtigen sind; von öffentlichen Wasserversorgungen wird keine Verleihungsgebühr erhoben.
-2 Wenn dem Verleihungsgesuch nicht entsprochen wird, kann eine angemessene Behandlungsgebühr erhoben werden.
+<sup>2</sup> Die Verursacherin oder der Verursacher hat ohne Verzug alle zur Vermeidung, Eindämmung oder Behebung eines Schadens erforderlichen und zumutbaren Massnahmen zu treffen.
 
-Art. 81
+<sup>3</sup> Die Einsatzkräfte und die Verursacherin oder der Verursacher sind berechtigt, zur Gefahrenabwehr nötigenfalls in fremdes Eigentum einzugreifen.
 
-Wasserzins
-1. Grundsatz
+<sup>4</sup> Die kantonale Gewässerschutzfachstelle kann zur Abwehr einer unmittelbar drohenden Einwirkung auf die Gewässer vorsorglich Massnahmen anordnen.
 
-1 Für die verliehenen Wassernutzungen wird ein jährlicher Wasserzins
-erhoben.
-2 Bei der Bemessung des Wasserzinses ist auf die Verhältnisse des Unternehmens, insbesondere auf Grösse, Lage, Anlagekosten und Wirtschaftlichkeit Rücksicht zu nehmen; der Wasserzins für Kraftnutzungen
-wird nach den bundesrechtlichen Bestimmungen ermittelt.
-3 Wird eine Wassernutzung während eines zusammenhängenden Zeitraumes von mindestens sechs Monaten infolge höherer Gewalt oder aus
-entschuldbaren Gründen nicht benützt, kann der Regierungsrat den Wasserzins auf Gesuch hin angemessen ermässigen; natürlicher Wassermangel gibt keinen Anspruch auf Ermässigung.
+###### Art. 97 Kostentragung
 
-Art. 82
+<sup>1</sup> Die Einsatzkosten des Schadendienstes sowie die übrigen Kosten für die Beseitigung von Gefährdungen oder Verunreinigungen gehen zu Lasten der Verursacherinnen oder Verursacher.
 
-2. Ausnahme21
+<sup>2</sup> Können diese nicht ermittelt werden oder sind sie zahlungsunfähig, gehen die ungedeckten Kosten zu Lasten der Gemeinde; die ungedeckten Kosten bei Ereignissen auf National- und Kantonsstrassen gehen zu Lasten der Strasseneigentümerin beziehungsweise des Strasseneigentümers.
 
-Stand: 1. Oktober 2018
+# 4 Gewässernutzung
 
-25
+## 4.1 Freie Nutzung
 
-631.1
+###### Art. 98 Grundsatz
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Öffentliche Gewässer dürfen frei genutzt werden:
 
-1 Die öffentlichen Wasserversorgungsunternehmen sind von der Wasserzinspflicht befreit.
-2 Die Wasserzinsen für die Nutzung der Wasserkraft durch das Elektrizitätswerk Nidwalden werden gemäss Art. 5 des Elektrizitätswerkgesetzes22 geregelt.
+- 1. zum Wasserbezug bis zu insgesamt 50 Litern pro Minute zum privaten Eigengebrauch, sofern die Gewässerschutzgesetzgebung eingehalten wird;
+- 2. zum Tränken, Baden und dergleichen;
+- 3. zum Bezug von Material für den privaten Eigengebrauch, sofern dies keine nachteiligen Einwirkungen auf das Gewässer zur Folge hat;
+- 4. für Kleinstanlagen wie Badetreppen und dergleichen, die dem Seezugang dienen und weniger als 1 m 2 Seegebiet beanspruchen.
 
-Art. 83
+<sup>2</sup> Der Wasserbezug ist dem Amt vorgängig zu melden.
 
-Gebühren für Materialbezüge
+<sup>3</sup> Die Nutzung der Gewässer zur Kraft-, Wärme- oder Kältegewinnung ist nicht frei.
 
-Für den Materialbezug aus öffentlichen Gewässern werden die Nutzungsgebühren aufgrund der durch den Landrat in der Vollziehungsverordnung festzusetzenden Ansätze durch den Regierungsrat im Verleihungsbeschluss festgelegt.
-Art. 84
+###### Art. 99 Vorübergehende Einschränkung
 
-Wasserwerksteuer
+<sup>1</sup> Die Direktion kann bei besonderen Verhältnissen wie ausserordentlicher Trockenheit, Wasserknappheit oder Grossanlässen die freie Nutzung vorübergehend einschränken.
 
-1 Für die im Wasserrechts- oder im Grundwasserverzeichnis eingetragenen wasserzinsfreien Nutzungsanlagen wird eine jährliche Wasserwerksteuer erhoben, die vom Landrat in der Vollziehungsverordnung festgesetzt wird.
-2 Nutzungsanlagen von Gemeinden sind von der Entrichtung der Wasserwerksteuer befreit.
+<sup>2</sup> Sie legt im Bedarfsfall die Zuteilung der Nutzungsberechtigung fest.
 
-Art. 85
+## 4.2 Konzessionspflichtige Nutzung
 
-Bewilligungsgebühren
+###### Art. 100 Grundsätze
 
-Der Landrat setzt für die aufgrund dieses Gesetzes erteilten Bewilligungen auf dem Verordnungsweg Bewilligungsgebühren fest.
+<sup>1</sup> Die Nutzung öffentlicher Gewässer bedarf einer Konzession, soweit sie nicht gemäss Art. 98 frei ist; der Regierungsrat kann in einer Verordnung Ausnahmen von der Konzessionspflicht vorsehen.
 
-VI.
+<sup>2</sup> Auf die Erteilung einer Konzession sowie deren Erneuerung besteht kein Rechtsanspruch.
 
-VOLLZUGS-, STRAF-, ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
+<sup>3</sup> Die politischen Gemeinden besitzen für die öffentliche Wasserversorgung einen Rechtsanspruch auf die Erneuerung einer Konzession, sofern keine gesetzlichen Vorschriften oder öffentlichen Interessen entgegenstehen.
 
-Art. 86
+###### Art. 101 Nutzung von Seegebiet 1. Grundsatz
 
-Vollzug des Gesetzes
-1. durch den Landrat
+<sup>1</sup> Im Seegebiet über öffentlichem Grund sind nur Nutzungen im öffentlichen Interesse zulässig; der Regierungsrat kann in einer Verordnung Ausnahmen regeln.
 
-1 Der Landrat erlässt die zum Vollzug der Bundesgesetzgebung und dieses Gesetzes erforderlichen Vorschriften.
-2 Er kann Vorschriften über den Schutz von Heil- und Mineralquellen jeder Grösse aufstellen.
+<sup>2</sup> In die Konzession zur Nutzung von Seegebiet können kleine angrenzende Landflächen oder aufgeschüttete Seeflächen im Eigentum des Kantons eingeschlossen werden.
 
-Art. 87
+###### Art. 102 2. Standplätze für Schiffe
 
-26
+<sup>1</sup> Neue Standplätze für Schiffe sind in Hafenanlagen zu erstellen; der Regierungsrat kann in einer Verordnung Ausnahmen regeln.
 
-2. durch die Gemeinden
+<sup>2</sup> Der Kanton hat in seinen Entscheiden zu neuen Standplätzen die Kontingentsbestimmungen gemäss der Interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee[^29] zu berücksichtigen.
 
-Wasserrechtsgesetz, WRG
+###### Art. 103 Nutzungsänderungen
 
-631.1
+<sup>1</sup> Änderungen von Art und Umfang der konzessionierten Nutzung sind konzessionspflichtig.
 
-Die Gemeinden regeln im Rahmen der Gesetzgebung die Zuständigkeiten zur Erfüllung der ihnen zugewiesenen Aufgaben und das dabei anwendbare Verfahren.
-Art. 88
+<sup>2</sup> Das Verfahren für ausschliesslich bauliche Änderungen an den Nutzungsanlagen richtet sich nach der Planungs- und Baugesetzgebung[^30].
 
-Übertretungen
-1. Strafen
+<sup>3</sup> Nicht baubewilligungspflichtige Änderungen an den Nutzungsanlagen sind dem Amt vor der Ausführung unter Beilage einer Dokumentation zu melden.
 
-Widerhandlungen gegen Bestimmungen dieses Gesetzes und der sich
-darauf stützenden Erlasse und Verfügungen werden mit Busse16 bestraft.
-Art. 89
+## 4.3 Vorzugsrechte
 
-2. Verwaltungsmassnahmen
+###### Art. 104 Vorzugsrechte von Kanton und Gemeinden 1. Grundsätze
 
-Unabhängig von der Einleitung oder vom Ausgang eines Strafverfahrens
-kann der Regierungsrat den Fehlbaren zur Beseitigung der Anlage, zur
-Herstellung des früheren oder des vorgeschriebenen Zustandes und zur
-Nachzahlung der hinterzogenen Gebühren und Wasserzinse anhalten;
-nach erfolgter Mahnung und Fristansetzung kann der Regierungsrat auf
-Kosten des Widerhandelnden die nötigen Massnahmen zur Wiederherstellung des rechtsmässigen Zustandes treffen.
-Art. 90
+<sup>1</sup> Dem Kanton steht das Vorzugsrecht zur Nutzung der öffentlichen Gewässer zu; die Konzessionsbehörde entscheidet für den Kanton und seine selbständigen öffentlich-rechtlichen Anstalten über die Ausübung.
 
-Vollstreckbarkeit
+<sup>2</sup> Verzichtet der Kanton, steht das Vorzugsrecht derjenigen Gemeinde zu, auf deren Gebiet die zu nutzenden Gewässerabschnitte liegen. Der Gemeinderat entscheidet für die Gemeinde und ihre selbständigen öffentlich-rechtlichen Anstalten über die Ausübung.
 
-Die aufgrund dieses Gesetzes über Bussen, Kosten, Gebühren, Wasserzinse und andere Geldleistungen getroffenen rechtskräftigen Verfügungen und Entscheide sind vollstreckbaren Urteilen im Sinne von Art. 80
-des Bundesgesetzes über Schuldbetreibung und Konkurs8 gleichgestellt.
-Art. 91
+<sup>3</sup> Machen mehrere Gemeinden ein Vorzugsrecht geltend, entscheidet die Konzessionsbehörde unter Berücksichtigung der Nachhaltigkeit, des Gemeinwohls und der kantonalen Interessen.
 
-Gesetzliches Pfandrecht
+###### Art. 105 2. Geltendmachung
 
-1 Für sämtliche Forderungen aus den Verleihungen besitzt der Kanton
-ein gesetzliches Grundpfandrecht im Sinne von Art. 152 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch9.
-2 Die Forderungen werden, sofern in der Verleihungsurkunde kein besonderer Zeitpunkt bestimmt ist, mit der Rechnungsstellung fällig.
+<sup>1</sup> Die Gemeinden haben das Vorzugsrecht spätestens mit der Überweisung beziehungsweise Weiterleitung des Konzessionsgesuchs gemäss Art. 109 geltend zu machen.
 
-Art. 92
+<sup>2</sup> Meldet eine Gemeinde ein Vorzugsrecht an, setzt die Direktion eine angemessene Frist zur Einreichung des vollständigen Konzessionsgesuchs an.
 
-Übergangsrecht
-1. Grundsatz
+<sup>3</sup> Besteht bereits eine Konzession, bleibt diese bis zum Entscheid über das Vorzugsrecht in Kraft.
 
-Die Vorschriften dieses Gesetzes und der sich darauf stützenden Erlasse
-finden unter Vorbehalt der wohlerworbenen Rechte auf alle bestehenden
-Gewässernutzungen Anwendung.
-Art. 93
+## 4.4 Konzessionsverfahren
 
-2. ohne Verleihung anerkannte Anlagen
+###### Art. 106 Zuständigkeit
 
-Stand: 1. Oktober 2018
+<sup>1</sup> Der Regierungsrat legt in einer Verordnung die Zuständigkeit für die Erteilung der Konzessionen fest.
 
-27
+###### Art. 107 Verfahren 1. Projektierungsbewilligung
 
-631.1
+<sup>1</sup> Der Regierungsrat legt in einer Verordnung fest, welche konzessionspflichtigen Nutzungen vor der Einreichung des Konzessionsgesuches einer befristeten Projektierungsbewilligung bedürfen; aus dieser erwächst kein Anspruch auf eine Konzessionserteilung.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Die Inhaberin oder der Inhaber der Projektierungsbewilligung ist berechtigt, die notwendigen Abklärungen wie Messungen oder Sondierungen vorzunehmen. Die Ergebnisse sind der Direktion abzugeben.
 
-1 Die folgenden Nutzungsanlagen werden ohne Verleihungsurkunden
-anerkannt:
-1. unter Vorbehalt des Bundesrechts die vor 1912 ohne Verleihung geschaffenen Wasserkraftnutzungsanlagen in dem Umfang und in der
-Nutzungsart, wie sie am 1. Januar 1912 bestanden haben; sie unterliegen der Wasserzinspflicht nicht;
-2. die vor 1912 ohne Verleihung geschaffenen Nutzungsanlagen an öffentlichen Grundwasservorkommen in dem Umfang und in der Nutzungsart, wie sie am 1. Januar 1912 bestanden haben; sie unterliegen der Wasserzinspflicht nicht.
-2 Für Grundwassernutzungen aus der Zeit zwischen dem 1. Januar
-1912 und dem 25. April 1965 ist eine nachträgliche Verleihung auszustellen, sofern der Wasserbezug 50 Minutenliter übersteigt; deren Erneuerung nach Ablauf der Verleihungsdauer darf nur verweigert werden, wenn
-das Grundwasser dringend für lebenswichtige öffentliche Bedürfnisse benötigt und für den Wegfall der Nutzung, wie sie am 25. April 1965 bestanden hat, volle Entschädigung geleistet wird.
-3 Vorbehalten bleibt der Untergang der Rechte durch Verzicht oder
-durch Nichtanmeldung im Aufgebotsverfahren; das Nichtbezahlen von
-drei Jahresbetreffnissen der Wasserwerksteuer gilt als Verzicht.
+<sup>3</sup> Die Projektierungsbewilligung kann nur erteilt werden, wenn:
 
-Art. 94
+- 1. die nachgesuchte Nutzung nicht dem öffentlichen Interesse widerspricht;
+- 2. für die nachgesuchte Nutzung nicht bereits eine andere Projektierungsbewilligung erteilt worden ist; und
+- 3. weder der Kanton noch die Gemeinde zu diesem Zeitpunkt ein Vorzugsrecht geltend machen.
 
-3. Anpassung der Wasserzinse
+<sup>4</sup> Mehrere Projektierungsbewilligungen können erteilt werden, wenn die Übertragung des Gewässernutzungsrechts der Ausschreibungspflicht gemäss der Binnenmarktgesetzgebung[^31] unterliegt und mehrere Bewerberinnen oder Bewerber die Ausschreibungskriterien erfüllen.
 
-Die Vorschriften dieses Gesetzes und der sich darauf stützenden Erlasse
-über die Wasserzinse finden auf die vor dem Inkrafttreten erteilten Verleihungen Anwendung, sofern der Inhalt der Verleihungsurkunde dies zulässt, insbesondere, wenn darin die zukünftige Gesetzgebung vorbehalten ist.
-Art. 95
+<sup>5</sup> Macht der Kanton oder die Gemeinde das Vorzugsrecht erst nach Erteilung der Projektierungsbewilligung geltend, sind die angefallenen Kosten abzugelten.
 
-4. Wasserrechts- und Grundwasserverzeichnisse
+###### Art. 108 2. Konzessionsgesuch a) Inhalt
 
-Das Wasserrechts- und das Grundwasserverzeichnis sind binnen drei
-Jahren seit dem Inkrafttreten dieses Gesetzes zu erstellen und öffentlich
-aufzulegen.
-Art. 96
+<sup>1</sup> Im Konzessionsgesuch sind Art und Umfang der Nutzung und deren Anlagen zu dokumentieren.
 
-5. Wasserbaukosten der Engelbergeraa
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung, welche Unterlagen dem Gesuch beizulegen sind.
 
-Die Kosten der bis zum 31. Dezember 1967 durchgeführten Wasserbauarbeiten an der Engelbergeraa und den Einmündungen von Steinibach
-und Buoholzbach sind nach den Vorschriften der bisherigen Gesetzgebung zu tragen; auf den genannten Zeitpunkt ist eine Kostenabrechnung
-zu erstellen.
-28
+###### Art. 109 b) Einreichung
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Das Konzessionsgesuch ist bei der Standortgemeinde einzureichen; sie prüft, ob gleichzeitig ein kommunales Bewilligungsverfahren zur Errichtung oder Änderung von Bauten und Anlagen durchzuführen ist.
 
-Art. 97
+<sup>2</sup> Projekte, bei denen kein kommunales Bewilligungsverfahren erforderlich ist, sind der Direktion zur Durchführung des Konzessionsverfahrens zu überweisen.
 
-631.1
+<sup>3</sup> Bei Projekten, bei denen ein kommunales Bewilligungsverfahren erforderlich ist, wird das Konzessionsgesuch der Direktion zur formellen Überprüfung weitergeleitet.
 
-6. Rechtsmittel
+###### Art. 110 c) Prüfung des Konzessionsgesuchs
 
-Bis zum Inkrafttreten der Gesetzgebung über das Verwaltungsgericht
-können Verfügungen und Entscheide des Regierungsrates beim Obergericht angefochten werden.
-Art. 97a
+<sup>1</sup> Die Direktion prüft das Konzessionsgesuch mit den Beilagen auf Vollständigkeit und Richtigkeit.
 
-7. Aufhebung der Spezialrechnung für die Korrektion
-der Engelbergeraa10
+<sup>2</sup> Sie setzt der Gesuchstellerin oder dem Gesuchsteller eine Frist zur Behebung der Mängel an, wenn Gesuch und Unterlagen nicht den gesetzlichen Bestimmungen entsprechen.
 
-1 Die Spezialrechnung für die Engelbergeraa bezüglich der Wasserbauund Gewässerunterhaltsarbeiten sowie die Perimeterbeiträge ist nicht
-mehr weiterzuführen; sie ist auf den 31. Dezember 1987 abzuschliessen.
-2 Das am 31. Dezember 1987 vorhandene Vermögen dieser Spezialrechnung ist für zusätzliche Abschreibungen auf den Investitionsbeiträgen für Wildbachverbauungen zu verwenden.
+###### Art. 111 d) mehrere Gesuche
 
-Art. 97b
+<sup>1</sup> Liegen für die Nutzung eines Gewässers mehrere Gesuche vor, ist jene gesuchstellende Person vorzuziehen, deren Projekt für das Gemeinwohl den grössten Nutzen verspricht.
 
-In Ausführung begriffene Bauetappen von Bachverbauungen10
+<sup>2</sup> Die Konzessionsbehörde kann eine gemeinsame Nutzung verfügen, wenn:
 
-1 Für Bauetappen von Bachverbauungen, die beim Inkrafttreten dieses
-Gesetzes in Ausführung begriffen sind, gilt bis zu ihrem Abschluss das
-bisherige Recht.
-2 Für Bauetappen von Bachverbauungen, die vom Landrat nach dem 1.
-Mai 1987 behandelt werden, gilt das neue Recht.
+- 1. mehrere gesuchstellende Personen auf die Nutzung desselben Gewässers angewiesen sind; oder
+- 2. bei getrennten Anlagen erhebliche gegenseitige Beeinträchtigungen, unwirtschaftliche Nutzungen des Gewässers oder andere wesentliche Nachteile vorauszusehen sind.
 
-Art. 97c
+<sup>3</sup> Die Art. 32–37 WRG[^32] sind auf die nicht der Kraftgewinnung dienenden Gewässernutzungen sinngemäss anwendbar.
 
-Übergangsbestimmung zur Änderung vom 29. Juni
-201626
+###### Art. 112 3. öffentliche Auflage
 
-Auf Verfahren zur Kostentragung, die beim Inkrafttreten der Änderung
-vom 29. Juni 2016 erstinstanzlich entschieden sind, kommt das bisherige
-Recht zur Anwendung.
-Art. 98
+<sup>1</sup> Zuständig für die Auflage ist:
 
-Anmerkung im Grundbuch
+- 1. die Direktion bei Projekten, bei denen nicht gleichzeitig ein Bewilligungsverfahren zur Errichtung oder Änderung von Bauten und Anlagen durchzuführen ist;
+- 2. die Bewilligungsbehörde bei Projekten, bei denen gleichzeitig ein Bewilligungsverfahren durchzuführen ist.
 
-1 Die zuständige Behörde oder Amtsstelle hat die zum Zweck des Vollzugs der Wasserrechtsgesetzgebung verfügten oder vereinbarten öffentlich-rechtlichen Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des
-Gesetzes über das Grundbuch20 im Grundbuch anmerken zu lassen.19
-2 Der Gemeinderat kann die Errichtung von Schutzzonen (Art. 61) im
-Grundbuch anmerken lassen.
+<sup>2</sup> Das Konzessionsgesuch ist in den Standortgemeinden, gleichzeitig mit einem allfälligen Baugesuch, während 20 Tagen öffentlich aufzulegen und unter Hinweis auf die Möglichkeit zur Einwendung zu veröffentlichen.
 
-Art. 99
+###### Art. 113 4. Einwendung
 
-Genehmigung durch den Bundesrat
+<sup>1</sup> Während der Auflagefrist kann zum Konzessionsgesuch schriftlich, begründet und mit Anträgen bei der Behörde, welche die Auflage vorgenommen hat, Einwendung erhoben werden.
 
-Stand: 1. Oktober 2018
+<sup>2</sup> Sie stellt der gesuchstellenden Person die Einwendungen zur Stellungnahme zu und versucht, eine gütliche Einigung herbeizuführen.
 
-29
+<sup>3</sup> Die Einwendungen und Stellungnahmen zum Konzessionsgesuch sind der Konzessionsbehörde zu überweisen.
 
-631.1
+###### Art. 114 5. Gutachten
 
-Wasserrechtsgesetz, WRG
+<sup>1</sup> Die Konzessionsbehörde kann auf Kosten der gesuchstellenden Person Gutachten einholen, sofern dies erforderlich ist.
 
-Die Einführungsbestimmungen dieses Gesetzes zum Bundesgesetz betreffend die Wasserbaupolizei und die Vorschriften über die Anmerkung
-der öffentlichrechtlichen Beschränkungen des Grundeigentums im
-Grundbuch unterliegen der Genehmigung durch den Bundesrat.
-Art. 100
-1
+###### Art. 115 6. Entscheid, Eröffnung, Vorbehalt
 
-Rechtskraft
+<sup>1</sup> Die Konzessionsbehörde entscheidet gleichzeitig über das Gesuch und die nicht erledigten öffentlich-rechtlichen Einwendungen; mit privatrechtlichen Vorbringen sind die Parteien an das Zivilgericht zu verweisen.
 
-Dieses Gesetz tritt auf den 1. Januar 1968 in Kraft.
+<sup>2</sup> Die Konzession darf nur erteilt werden, wenn die öffentlichen Interessen gewahrt bleiben und keine konzessionierten Rechte anderer Wassernutzungsberechtigter unzumutbar eingeschränkt werden.
 
-2 Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere:
-1. Gesetz betreffend die Ableitung von Quellen, Wasservorräten oder
-elektrischer Energie ausser den Kanton vom 28. April 1907;
-2. die Paragraphen 113 bis 132 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 30. April 1911;
-3. Gesetz über die Erhebung einer Wasserwerksteuer vom 28. April
-1925;
-4. Gesetz über die Fortsetzung der Korrektion der Aa vom 25. April
-1954;
-5. Gesetz über die Flössordnung im Aawasser von 1753;
-6. Gesetz über die Pflichten der Aawasservögte vom 10. Mai 1829.
+<sup>3</sup> Bei Projekten, bei denen gleichzeitig ein Bewilligungsverfahren zur Errichtung oder Änderung von Bauten und Anlagen durchgeführt wird, eröffnet die Bewilligungsbehörde die Konzession zusammen mit der Bewilligung, sofern eine abschliessende Beurteilung der Auswirkungen der Gewässernutzung möglich ist.
 
-______________________
-1
+<sup>4</sup> Können die Auswirkungen der Gewässernutzung nicht abschliessend beurteilt werden, wird die Bewilligung unter der Bedingung der nachträglichen Konzessionserteilung gewährt.
 
-A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968
-SR 721
-3
-SR 210
-4
-NG 622.1
-5
-SR 721.80
-6
-SR 711
-7
-NG 611.1
-8
-SR 281.1
-9
-NG 211.1 (heute Art. 117)
-10
-Fassung gemäss Landsgemeindebeschluss vom 26. April 1987, A 1987, 695; in Kraft
-seit 1. Mai 1987
-11
-Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 675
-12
-Der Begriff «zuständiges Departement» ist durch den Begriff «zuständige Direktion» ersetzt; Fassung gemäss Landsgemeindebeschluss vom 24. April 1994, A 1994, 682
-13
-Fassung gemäss Landsgemeindebeschluss vom 23. Oktober 1994, A 1994, 1737; in
-Kraft seit 1. Januar 1995
-14
-Fassung gemäss Landratsbeschluss vom 23. Februar 2000, A 2000, 285, 810; in Kraft
-seit 1. August 2000
-15
-Fassung gemäss Landratsbeschluss vom 17. April 2002, A 2002, 569, 1178; in Kraft seit
-1. Januar 2003
-16
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in
-Kraft seit 1. Januar 2007
-2
+###### Art. 116 Kontrolle, Abnahme
 
-30
+<sup>1</sup> Das Amt überwacht die Einhaltung der Bedingungen und Auflagen; für die Überwachung kann es die Erstellung besonderer Einrichtungen auf Kosten der berechtigten Person verlangen.
 
-Wasserrechtsgesetz, WRG
+<sup>2</sup> Wassernutzungsanlagen dürfen nicht in Betrieb gesetzt werden, bevor sie durch das Amt abgenommen worden sind.
 
-631.1
+## 4.5 Konzession
 
-17
+###### Art. 117 Inhalt
 
-Fassung gemäss Landratsbeschluss vom 24. Oktober 2007, A 2007, 1734, A 2008, 92;
-in Kraft seit 1. Januar 2008
-Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit
-1. August 2009
-19
-Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769, A 2012,
-558; in Kraft seit 1. Januar 2012; vom Bund genehmigt am 25. Mai 2012
-20
-NG 214.1
-21
-Fassung gemäss Landratsbeschluss vom 27. März 2013, A 2013, 501, 1060; in Kraft
-seit 1. Januar 2014
-22
-NG 642.1
-23
-Fassung gemäss Landratsbeschluss vom 21. Mai 2014, A 2014, 874, 2227, 2228; in
-Kraft seit 1. Januar 2015
-24
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-25
-NG 265.1
-26
-Fassung gemäss Landratsbeschluss vom 29. Juni 2016, A 2016, 1188, 1604; in Kraft
-seit 1. Januar 2017
-27
-Fassung gemäss Landratsbeschluss vom 28. Februar 2018, A 2018, 427, 981; in Kraft
-seit 1. Juni 2018
-28
-Fassung gemäss Landratsbeschluss vom 13. Juni 2018, A 2018, 1109, 1623; in Kraft
-seit 1. Oktober 2018
-18
+<sup>1</sup> Der Regierungsrat legt in einer Verordnung den Inhalt der Konzession fest; vorbehalten bleiben die Vorgaben des eidgenössischen Wasserrechtsgesetzes[^33].
 
-Stand: 1. Oktober 2018
+###### Art. 118 Dauer
 
-31
+<sup>1</sup> Konzessionen sind auf höchstens 20 Jahre zu befristen.
+
+<sup>2</sup> Der Regierungsrat kann in einer Verordnung für Konzessionen, deren Investitionskosten in der Regel nicht binnen 20 Jahren amortisiert werden können, längere Konzessionsdauern von höchstens 40 Jahren vorsehen.
+
+<sup>3</sup> Das Gesuch für eine Erneuerung ist mindestens zwei Jahre vor Ablauf der Konzessionsdauer einzureichen.
+
+<sup>4</sup> Für konzessionspflichtige Wasserkraftnutzungen und Speicheranlagen richten sich die Konzessionsdauer und die Frist der Gesuchseingabe für eine Erneuerung nach dem Bundesrecht[^34].
+
+###### Art. 119 Pflichten
+
+<sup>1</sup> Werden während der Dauer der Konzession im öffentlichen Interesse bauliche Massnahmen an Gewässern ausgeführt, haben die Berechtigten die Anpassung ihrer Wassernutzungsanlagen auf eigene Kosten vorzunehmen. Vorbehalten bleibt Art. 44 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte[^35].
+
+<sup>2</sup> Die Berechtigten sind verpflichtet, im betroffenen Gewässerabschnitt die durch die Nutzung direkt oder indirekt verursachten Unterhaltsmassnahmen zu ergreifen.
+
+<sup>3</sup> In der Konzession können den Berechtigten weitergehende Wasserbaupflichten übertragen werden.
+
+###### Art. 120 Haftung
+
+<sup>1</sup> Die Berechtigten haften für aus der Gewässernutzung sowie dem aus Bau, Bestand und Betrieb der Nutzungsanlagen entstehenden Schaden nach den zivilrechtlichen Vorschriften.
+
+<sup>2</sup> Der Kanton kann für daraus entstehende Veränderungen im Gewässer wie Wasserqualität, Wasserstand oder Abflussverhalten nicht haftbar gemacht werden.
+
+###### Art. 121 Übertragung
+
+<sup>1</sup> Konzessionen gehen bei Handänderungen von Grundstücken oder bei Übergang von Geschäftsbetrieben an die Erwerberin oder den Erwerber über.
+
+<sup>2</sup> In der Konzession kann ein Vorbehalt aufgenommen werden, dass die Übertragung an Dritte der Zustimmung der Konzessionsbehörde bedarf; die Zustimmung kann mit neuen Bedingungen und Auflagen versehen werden.
+
+###### Art. 122 Widerruf, Abänderung
+
+<sup>1</sup> Die Konzession kann jederzeit ganz oder teilweise widerrufen werden, wenn sie an wesentlichen Mängeln leidet, insbesondere wenn sie auf Irrtum oder Täuschung beruht.
+
+<sup>2</sup> Der Widerruf erfolgt entschädigungslos, wenn die berechtigte Person die wesentlichen Mängel verursacht hat.
+
+<sup>3</sup> Die Konzession kann abgeändert werden:
+
+- 1. zur Wahrung wichtiger öffentlicher Interessen; oder
+- 2. beim Vorliegen wichtiger Bedürfnisse einer anderen Person, wenn diese auf die Nutzung angewiesen ist und dies gesamthaft im öffentlichen Interesse liegt.
+
+###### Art. 123 Rückkaufsrecht
+
+<sup>1</sup> Der Kanton kann das eingeräumte Recht einschliesslich der Bauten und Anlagen während der Konzessionsdauer nach den Konzessionsbestimmungen zurückkaufen.
+
+<sup>2</sup> Er hat das Rückkaufsrecht mindestens zwei Jahre im Voraus geltend zu machen.
+
+###### Art. 124 Beendigung 1. Erlöschen, Verwirkung
+
+<sup>1</sup> Die Konzession erlischt mit dem Ablauf ihrer Dauer oder durch Verzicht der Inhaberin oder des Inhabers.
+
+<sup>2</sup> Sie kann von der Konzessionsbehörde nach Ansetzung einer Frist als verwirkt erklärt werden, wenn die Inhaberin oder der Inhaber:
+
+- 1. während mehr als zwei Jahren von den Rechten keinen Gebrauch macht oder den Bau beziehungsweise Betrieb ohne fremdes Verschulden unterbricht; oder
+- 2. wichtige Pflichten trotz Mahnung verletzt.
+
+###### Art. 125 2. Zustand nach Beendigung
+
+<sup>1</sup> Die Konzessionsbehörde bestimmt in der Konzession:
+
+- 1. welchen Zustand die berechtigte Person nach der Beendigung der Konzession herzustellen hat;
+- 2. welchen Zustand die Bauten und Anlagen, an denen ein Heimfallrecht besteht, nach der Beendigung der Konzession aufweisen müssen;
+- 3. welche Sicherungsarbeiten vorzunehmen sind.
+
+<sup>2</sup> Kann auf die berechtigte Person nicht mehr zurückgegriffen werden, hat die Grundeigentümerin oder der Grundeigentümer auf eigene Kosten die angeordneten Massnahmen umzusetzen.
+
+###### Art. 126 Heimfall
+
+<sup>1</sup> Bauten und Anlagen gehen bei Ablauf der Nutzungsdauer entschädigungslos an den Kanton über.
+
+<sup>2</sup> Der Kanton kann auf die Ausübung des Heimfallrechts verzichten.
+
+<sup>3</sup> In der Konzession können Entschädigungspflichten und abweichende Regelungen zum Heimfall verankert werden.
+
+<sup>4</sup> Für die Wasserkraftnutzung und Speicheranlagen richtet sich die Regelung des Heimfalls nach dem Bundesrecht.
+
+## 4.6 Massnahmen bei ausserordentlichen Situationen
+
+###### Art. 127 Grundsatz
+
+<sup>1</sup> Die berechtigte Person hat vorübergehende Nutzungseinschränkungen entschädigungslos zu dulden, sofern diese durch im öffentlichen Interesse erfolgende Massnahmen wie Vorkehren bei Naturereignissen, Wasserbauarbeiten, Untersuchungen, Wassermangel und dergleichen erforderlich werden.
+
+<sup>2</sup> Die für den jeweiligen Sachbereich zuständige Instanz ordnet die Nutzungseinschränkungen an.
+
+###### Art. 128 Hochwasser
+
+<sup>1</sup> Bei Hochwasser hat die berechtigte Person ihre Wassernutzungsanlagen zur Verhütung von Schäden zur Verfügung zu stellen, soweit dies ohne erhebliche Schädigung oder Gefährdung möglich ist.
+
+###### Art. 129 Wassermangel
+
+<sup>1</sup> Bei erheblichem Wassermangel kann die vorübergehende Herabsetzung der konzessionierten Wassernutzung angeordnet werden, um Dritten die Beschaffung des nötigen Wassers zu ermöglichen.
+
+<sup>2</sup> Ein Entschädigungsanspruch der berechtigten Person gegenüber begünstigten Dritten entsteht nur, wenn ein konzessioniertes Nutzungsrecht in unzumutbarer Weise eingeschränkt wird.
+
+###### Art. 130 Löscheinrichtungen, Löschwasserbezug
+
+<sup>1</sup> Die Schadendienste sind befugt, entschädigungslos bei Nutzungsanlagen auf eigene Kosten Löscheinrichtungen zu erstellen und im Brandfall oder für Übungen Wasser zu beziehen.
+
+## 4.7 Finanzielles
+
+###### Art. 131 Konzessionsgebühren
+
+<sup>1</sup> Zusätzlich zu den amtlichen Kosten werden in Konzessionsverfahren erhoben:
+
+- 1. einmalige Konzessionsgebühren für die Erteilung des Nutzungsrechtes; und
+- 2. jährlich wiederkehrende Konzessionsgebühren für die Nutzung des Rechts, wie Wasserzinsen oder Nutzungsentschädigungen.
+
+<sup>2</sup> Die Ansätze richten sich nach dem Anhang. Die Konzessionsgebühren sind innerhalb des vorgegebenen Rahmens festzulegen und bemessen sich insbesondere nach der Bedeutung der Gewässernutzung und der Wirtschaftlichkeit des Berechtigten.
+
+<sup>3</sup> Der Wasserzins für Wasserkraftnutzungen bemisst sich nach dem bundesrechtlichen Maximum.
+
+###### Art. 132 Herabsetzung, Befreiung
+
+<sup>1</sup> Die Konzessionsgebühren können herabgesetzt werden, wenn die Nutzung im öffentlichen Interesse oder zu gemeinnützigen Zwecken erfolgt.
+
+<sup>2</sup> Wird eine Wassernutzung während eines zusammenhängenden Zeitraumes von mindestens sechs Monaten infolge höherer Gewalt oder aus entschuldbaren Gründen nicht benützt, können die wiederkehrenden Konzessionsgebühren auf Gesuch hin angemessen herabgesetzt werden; natürlicher Wassermangel begründet keinen Anspruch auf Herabsetzung.
+
+<sup>3</sup> Wasserversorgungsorganisationen sind insoweit von der Konzessionsgebührenpflicht befreit, als die Wassernutzung zur Trink- und Löschwasserversorgung von Gebieten im Kanton Nidwalden dient.
+
+# 5 Wasserversorgung
+
+## 5.1 Öffentliche Wasserversorgung
+
+###### Art. 133 Zuständigkeit
+
+<sup>1</sup> Die Wasserversorgung obliegt den politischen Gemeinden.
+
+<sup>2</sup> Die politischen Gemeinden können diese Aufgabe mit Rechten und Pflichten gebietsweise anderen öffentlich-rechtlichen Körperschaften und Anstalten oder privaten Organisationen übertragen; die Übertragung bedarf der Genehmigung des Regierungsrates.
+
+<sup>3</sup> Der Kanton unterstützt die öffentlichen Wasserversorgungsorganisationen gemäss Abs. 1 und 2 in fachlicher Hinsicht.
+
+###### Art. 134 Versorgungsgebiete
+
+<sup>1</sup> Der Gemeinderat legt die Versorgungsgebiete der öffentlichen Wasserversorgungsorganisationen fest; diese bestehen insbesondere aus:
+
+- 1. Bauzonen; und
+- 2. weiteren Gebieten, in welchen der Anschluss an das Netz der öffentlichen Wasserversorgungsorganisation zweckmässig und zumutbar ist.
+
+###### Art. 135 Planung
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen erstellen für ihr Versorgungsgebiet einen generellen Wasserversorgungsplan; sie stimmen ihre Planung mit den benachbarten Wasserversorgungsorganisationen ab.
+
+<sup>2</sup> Sie überprüfen ihren generellen Wasserversorgungsplan regelmässig und passen diesen den aktuellen Gegebenheiten an.
+
+<sup>3</sup> Der Gemeinderat genehmigt die generellen Wasserversorgungspläne und sorgt bei mehreren Wasserversorgungsorganisationen für die Koordination.
+
+<sup>4</sup> Die Direktion legt den Inhalt des generellen Wasserversorgungsplans sowie die Häufigkeit und den Umfang der Nachführung in einer Richtlinie fest.
+
+###### Art. 136 Anlagenkataster
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen erstellen einen Anlagenkataster über die Wasserversorgung und führen diesen laufend nach.
+
+<sup>2</sup> Die Direktion legt den Inhalt und die Darstellung dieses Katasters in einer Richtlinie fest.
+
+###### Art. 137 Finanzierung
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen sorgen dafür, dass die Kosten der Wasserversorgung mittels Spezialfinanzierung nach Art. 49 des Gesetzes über den Finanzhaushalt der Gemeinden (Gemeindefinanzhaushaltgesetz, GemFHG)[^36] vollumfänglich mit Beiträgen und Gebühren den Verursacherinnen und Verursachern überbunden werden.
+
+<sup>2</sup> Sie sorgen für einen wirtschaftlichen Betrieb der Wasserversorgung, führen eine Anlagenbuchhaltung über die bestehenden Anlagen und erstellen eine finanzielle Planung unter Einbezug der zu erwartenden Investitionen über einen Zeithorizont von mindestens 10 Jahren.
+
+<sup>3</sup> Die finanzielle Planung ist mindestens alle fünf Jahre zu überprüfen.
+
+<sup>4</sup> Wasserbezügerinnen und Wasserbezüger mit übermässigem Wasserbedarf haben die Kosten für die Erweiterung der Anlagen zu tragen.
+
+###### Art. 138 Reglement
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen erlassen ein Reglement.
+
+<sup>2</sup> Das Reglement bedarf der Genehmigung des Regierungsrates.
+
+<sup>3</sup> Der Regierungsrat regelt den erforderlichen Inhalt des Reglements in einer Verordnung.
+
+## 5.2 Pflichten der Wasserversorgungsorganisationen
+
+###### Art. 139 Erschliessungs- und Versorgungspflicht
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen haben in ihrem Versorgungsgebiet mindestens das Versorgungsnetz einschliesslich der Hauptleitungen selber zu erstellen.
+
+<sup>2</sup> Sie haben in ihrem Versorgungsgebiet dauernd Trink-, Brauch- und Löschwasser in ausreichender Menge und Qualität abzugeben; ausgenommen sind Unterbrechungen infolge höherer Gewalt oder Unterhaltsarbeiten.
+
+<sup>3</sup> Sie haben die Versorgungssicherheit durch Wasserverbunde oder andere Massnahmen sicherzustellen.
+
+<sup>4</sup> Öffentliche Wasserversorgungsorganisationen sind nicht verpflichtet, Wasserbezügerinnen und Wasserbezüger mit übermässigem Wasserbedarf vollumfänglich zu beliefern.
+
+###### Art. 140 Gemeinsame Wasserversorgung, Wasserabgabe
+
+<sup>1</sup> Wasserversorgungsorganisationen können verpflichtet werden:
+
+- 1. Wasserversorgungsanlagen gemeinsam zu erstellen und zu betreiben, wenn dies zumutbar ist und sich dadurch die Einwirkungen auf die Gewässer reduzieren oder sich erhebliche wirtschaftliche Vorteile ergeben;
+- 2. andere Wasserversorgungsorganisationen kostendeckend mit Wasser zu beliefern;
+- 3. ihre Anlagen im Interesse anderer Wasserversorgungsorganisationen gegen volle Entschädigung zu erweitern.
+
+<sup>2</sup> Die Verpflichtung kann angeordnet werden durch:
+
+- 1. den Gemeinderat gegenüber den Wasserversorgungsorganisationen innerhalb des Gemeindegebietes;
+- 2. den Regierungsrat in den übrigen Fällen.
+
+<sup>3</sup> Die Beteiligten haben die Verteilung der Kosten in einer Vereinbarung zu regeln; im Streitfall entscheidet die anordnende Instanz.
+
+###### Art. 141 Betrieb, Unterhalt
+
+<sup>1</sup> Die Wasserversorgungsanlagen sind in betriebssicherem Zustand zu halten und haben dem Stand der Technik zu entsprechen.
+
+<sup>2</sup> Die Wasserversorgungsorganisationen erfassen das Wasserdargebot und die Wasserabgabe.
+
+<sup>3</sup> Sie sorgen für einen sparsamen Wasserverbrauch, indem sie insbesondere:
+
+- 1. systematische Leckortungen durchführen und Leckstellen beheben;
+- 2. Massnahmen zur Verminderung der Verbrauchsspitzen treffen;
+- 3. wassersparende Massnahmen bei Wassermangel anordnen;
+- 4. Wasserbezügerinnen und Wasserbezüger in geeigneter Weise informieren.
+
+## 5.3 Pflichten der Wasserbezügerinnen und Wasserbezüger
+
+###### Art. 142 Anschluss- und Bezugspflicht
+
+<sup>1</sup> Der Gemeinderat kann den Anschluss an die öffentliche Wasserversorgung oder den Bezug von Trink-, Brauch- oder Löschwasser für das ganze oder für einen Teil des Gemeindegebietes anordnen.
+
+<sup>2</sup> Keine Anschluss- und Bezugspflicht besteht:
+
+- 1. für Gebäude, die hinreichend mit Löschwasser versorgt sind und im Zeitpunkt der Erschliessung bereits aus anderen Anlagen hinreichend mit Trinkwasser versorgt werden, das den Anforderungen der Lebensmittelgesetzgebung[^37] genügt;
+- 2. für Brauchwasser.
+
+# 6 Vollzugs- und Rechtsschutzbestimmungen
+
+###### Art. 143 Vollzug
+
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
+
+###### Art. 144 Behördenbeschwerde
+
+<sup>1</sup> Die zuständige Direktion kann gegen Verfügungen und Entscheide von Gemeinden, öffentlich-rechtlichen Anstalten und beauftragten Privaten das erstinstanzliche Rechtsmittel des kantonalen Rechts ergreifen.
+
+###### Art. 145 Rechtsschutz bei Konzessionen
+
+<sup>1</sup> Gegen Entscheide des Regierungsrates zu Konzessionsgesuchen gemäss Art. 115 kann Einsprache gemäss Art. 61 ff. VRG[^38] erhoben werden. Wird neben dem Konzessionsentscheid eine gemeinsam eröffnete Verfügung mittels Verwaltungsbeschwerde angefochten, sind das Einsprache- und Verwaltungsbeschwerdeverfahren zu koordinieren.
+
+<sup>2</sup> Streitigkeiten aus Konzessionen sind durch die Konzessionsbehörde mittels Verfügung zu entscheiden, soweit es sich nicht um private Rechte handelt.
+
+<sup>3</sup> Entstehen aus dem Konzessionsverhältnis bei Wasserkraftnutzungen zwischen der Konzessionärin oder dem Konzessionär sowie der Konzessionsbehörde Streitigkeiten über die sich ergebenden Rechte und Pflichten, entscheidet auf Klage hin das Verwaltungsgericht, soweit durch die Gesetzgebung oder die Konzession nichts anderes bestimmt wird.
+
+<sup>4</sup> Entstehen zwischen der Konzessionärin oder dem Konzessionär und anderen Nutzungsberechtigten Streitigkeiten über den Umfang ihrer Nutzungsrechte, entscheidet darüber das Zivilgericht.
+
+# 7 Strafbestimmungen
+
+###### Art. 146 Strafbarkeit
+
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes und gestützt darauf erlassene Ausführungsbestimmungen oder Verfügungen werden mit Busse bestraft.
+
+<sup>2</sup> Strafbar macht sich insbesondere, wer:
+
+- 1. den Pflichten gemäss Art. 11 nach Ablauf einer angesetzten Frist nicht nachkommt;
+- 2. wertvolle Ufer und Seegebiete zerstört oder beeinträchtigt;
+- 3. der Wasserbaupflicht, insbesondere dem Unterhalt an Gewässern, nach Ablauf einer angesetzten Frist nicht nachkommt;
+- 4. Bauten und Anlagen ohne gewässerschutzrechtliche Bewilligung gemäss Art. 71 Abs. 2 erstellt oder ändert;
+- 5. gegen Schutzmassnahmen in Grundwasserschutzzonen und Grundwasserschutzarealen verstösst;
+- 6. ohne Bewilligung Anschlüsse an die Entwässerungssysteme oder an die öffentliche Kanalisation erstellt;
+- 7. Tankanlagen ohne gültige Vignette oder mit offensichtlichen Mängeln befüllt;
+- 8. als Verursacherin oder Verursacher die Meldepflicht gemäss Art. 96 Abs. 1 verletzt;
+- 9. vorsätzlich als Verursacherin oder Verursacher die zur Vermeidung, Eindämmung oder Behebung eines Schadens erforderlichen und zumutbaren Massnahmen gemäss Art. 96 Abs. 2 vernachlässigt;
+- 10. Gewässer nutzt, ohne über die erforderliche Konzession zu verfügen;
+- 11. vorsätzlich der Meldepflicht bei Wasserbezug gemäss Art. 98 nicht nachkommt;
+- 12. Anordnungen zum Anschluss an die öffentliche Wasserversorgung nicht befolgt;
+- 13. angeordneten Massnahmen bei Wassermangel zuwiderhandelt.
+
+<sup>3</sup> Mit Busse bis Fr. 100'000.– wird bestraft, wer Abwasser, das einer Vorbehandlung unterzogen werden muss, ohne Bewilligung in eine öffentliche Kanalisation, in eine Kläranlage oder in ein Gewässer einleitet oder versickern lässt.
+
+###### Art. 147 Verantwortlichkeit des Unternehmens
+
+<sup>1</sup> Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt haben oder hätten handeln sollen.
+
+<sup>2</sup> Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
+
+###### Art. 148 Verjährung
+
+<sup>1</sup> Die Strafverfolgung verjährt fünf Jahre nach der letzten strafbaren Handlung.
+
+###### Art. 149 Anzeigepflicht
+
+<sup>1</sup> Die Vollzugsinstanzen sind zur Strafanzeige verpflichtet, wenn die Widerhandlung nicht geringfügig ist.
+
+###### Art. 150 Mitteilungspflicht, Mitwirkungsrecht
+
+<sup>1</sup> Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf diese Gesetzgebung stützen, sind der Direktion und der betreffenden Gemeinde mitzuteilen.
+
+<sup>2</sup> Die Vollzugsinstanzen können im Strafverfahren Parteirechte ausüben.
+
+# 8 Übergangs- und Schlussbestimmungen
+
+###### Art. 151 Übergangsbestimmungen 1. Grundsatz
+
+<sup>1</sup> In Verfahren, die beim Inkrafttreten dieses Gesetzes hängig sind, ist das neue Recht anwendbar.
+
+<sup>2</sup> Das bisherige Recht ist anwendbar:
+
+- 1. in Verfahren, bei denen bereits eine öffentliche Auflage mit Einwendungsmöglichkeit erfolgt ist;
+- 2. in Rechtsmittelverfahren zu Entscheiden nach bisherigem Recht, die noch nicht in Rechtskraft erwachsen sind.
+
+###### Art. 152 2. Wasserrechts- und Grundwasserverzeichnis
+
+<sup>1</sup> Personen, die aus einem Eintrag im Wasserrechts- oder Grundwasserverzeichnis gemäss dem Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^39] ein Recht zur Nutzung von Gewässern ableiten wollen und hierfür über keine Urkunde verfügen, haben das Nutzungsrecht binnen eines Jahres seit Inkrafttreten dieses Gesetzes der für das Wasserrechtsverzeichnis zuständigen kantonalen Stelle anzumelden.
+
+<sup>2</sup> Diese Stelle hat die Frist zur Meldung zu veröffentlichen und den eingetragenen Personen mitzuteilen.
+
+<sup>3</sup> Die Direktion entscheidet über den Bestand der gemeldeten öffentlich-rechtlichen Nutzungsrechte.
+
+<sup>4</sup> Öffentlich-rechtliche Nutzungsrechte, für die keine Urkunde besteht, erlöschen, wenn sie nicht binnen der Frist gemeldet werden und keine wohlerworbene Rechte darstellen. Für die verspätete Anmeldung anderer Nutzungsrechte können die Kosten für den entstandenen Mehraufwand in Konzessionsverfahren oder dergleichen überbunden werden.
+
+###### Art. 153 3. Wasserbau
+
+<sup>1</sup> Die neuen finanziellen Bestimmungen zum Wasserbau gemäss Art. 56 ff. sind in allen Verfahren anwendbar, in denen der Kanton über die Kostentragung noch nicht mittels Verfügung entschieden hat.
+
+###### Art. 154 4. Gewässerschutz
+
+<sup>1</sup> Die Gemeinden haben binnen dreier Jahre seit Inkrafttreten dieses Gesetzes ihre Reglemente über die Siedlungsentwässerung anzupassen und den Anlagenkataster gemäss Art. 88 binnen fünf Jahren zu erstellen.
+
+###### Art. 155 5. Gewässernutzung a) neue konzessionspflichtige Nutzungen, Meldepflicht
+
+<sup>1</sup> Für konzessionspflichtige Nutzungen von Gewässern, die gemäss dem Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^40] ohne Verleihung oder Bewilligung zulässig waren, sind die Konzessionsgesuche binnen eines Jahres seit Inkrafttreten dieses Gesetzes einzureichen.
+
+<sup>2</sup> Die Nutzung gemäss Abs. 1 ist bis zum rechtskräftigen Abschluss des Konzessionsverfahrens im bisherigen Umfang ohne Konzession zulässig, sofern das Gesuch rechtzeitig und ordnungsgemäss eingereicht wurde.
+
+<sup>3</sup> Personen, welche die Gewässer vor dem Inkrafttreten dieses Gesetzes gemäss Abs. 1 nutzten, haben bei der erstmaligen Konzessionserteilung ein Vorzugsrecht.
+
+###### Art. 156 b) ehehafte Rechte
+
+<sup>1</sup> Konzessionspflichtige Nutzungen von öffentlichen Gewässern, die gestützt auf ein ehehaftes Recht ausgeübt werden, sind binnen eines Jahres seit Inkrafttreten dieses Gesetzes bei der zuständigen kantonalen Stelle zu melden.
+
+<sup>2</sup> Die berechtigten Personen haben das ehehafte Recht in eine Konzession überführen zu lassen, wenn:
+
+- 1. sie das ehehafte Recht nicht oder nicht für die gesamte Nutzung nachweisen können;
+- 2. die Amortisationsdauer jeder zulässigen Investition zur Gewässernutzung abgelaufen ist;
+- 3. für die Gewässernutzung zusätzlich Investitionen getätigt werden oder Bewilligungen notwendig sind; oder
+- 4. die Gewässernutzung ausgeweitet oder nach einem Unterbruch von mehr als fünf Jahren wieder ausgeübt werden soll.
+
+<sup>3</sup> Die zuständige kantonale Stelle hat Personen, deren ehehaften Rechte ihr bekannt sind, schriftlich über die Pflicht und den spätesten Zeitpunkt zur Überführung zu informieren.
+
+<sup>4</sup> Personen, die ehehafte Rechte in Konzessionen überführen lassen müssen, haben bei der erstmaligen Konzessionserteilung ein Vorzugsrecht.
+
+###### Art. 157 c) Konzessionsgebühren
+
+<sup>1</sup> Die neuen Bestimmungen zu den Konzessionsgebühren gemäss Art. 131 f. sind in allen hängigen Verfahren anwendbar, in denen der Kanton noch nicht über die Konzession entschieden hat.
+
+<sup>2</sup> Für konzessionspflichtige Nutzungen von Gewässern, die gemäss dem Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^41] ohne Verleihung oder Bewilligung zulässig waren, sind für die erste Konzessionsdauer keine Konzessionsgebühren zu entrichten.
+
+<sup>3</sup> Bei der Überführung ehehafter Rechte in Konzessionen können die Konzessionsgebühren herabgesetzt werden, wenn deren Zahlung für die betroffene Person eine besondere Härte darstellt oder unter dem Gesichtspunkt der Rechtsgleichheit unzumutbar erscheint.
+
+###### Art. 158 d) altrechtliche Verleihungen und Bewilligungen
+
+<sup>1</sup> Die beim Inkrafttreten dieses Gesetzes bestehenden Verleihungen und Bewilligungen gemäss dem Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^42] bleiben bis zu deren Ablauf bestehen.
+
+<sup>2</sup> Die Erneuerung von Konzessionen, die den zulässigen Umfang gemäss diesem Gesetz überschreiten, kann ausnahmsweise im Umfang der altrechtlichen Verleihung oder Bewilligung erfolgen, wenn dies keinen wesentlichen öffentlichen Interessen widerspricht.
+
+<sup>3</sup> Die Vorschriften dieses Gesetzes zu den Konzessionen finden auf die bestehenden Verleihungen und Bewilligungen Anwendung, wenn der Inhalt der Verleihung oder Bewilligung dies zulässt und kein Eingriff in wohlerworbene Rechte erfolgt.
+
+###### Art. 159 6. Wasserversorgung
+
+<sup>1</sup> Die öffentlichen Wasserversorgungsorganisationen haben seit Inkrafttreten dieses Gesetzes:
+
+- 1. ihre Reglemente über die Wasserversorgung binnen dreier Jahre anzupassen;
+- 2. einen generellen Wasserversorgungsplan dem Gemeinderat binnen dreier Jahre zur Genehmigung einzureichen;
+- 3. einen Anlagenkataster binnen fünf Jahren zu erstellen.
+
+###### Art. 160 Schlussbestimmungen 1. Änderung bisherigen Rechts a) Einführungsgesetz zum Zivilgesetzbuch
+
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^43] wird wie folgt geändert: …
+
+###### Art. 161 b) Verwaltungsrechtspflegegesetz
+
+<sup>1</sup> Das Gesetz vom 8. Februar 1985 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRG)[^44] wird wie folgt geändert: …
+
+###### Art. 162 c) Gebührengesetz
+
+<sup>1</sup> Das Gesetz vom 27. Juni 2001 über die amtlichen Kosten (Gebührengesetz, GebG)[^45] wird wie folgt geändert: …
+
+###### Art. 163 d) Planungs- und Baugesetz
+
+<sup>1</sup> Das Gesetz vom 21. Mai 2014 über die Raumplanung und das öffentliche Baurecht (Planungs- und Baugesetz, PBG)[^46] wird wie folgt geändert: …
+
+###### Art. 164 e) Elektrizitätswerkgesetz
+
+<sup>1</sup> Das Gesetz vom 27. März 2013 über das Kantonale Elektrizitätswerk Nidwalden (Elektrizitätswerkgesetz, EWNG)[^47] wird wie folgt geändert: …
+
+###### Art. 165 f) Kantonales Binnenschifffahrtsgesetz
+
+<sup>1</sup> Das Einführungsgesetz vom 23. Februar 2000 zum Bundesgesetz über die Binnenschifffahrt (Kantonales Binnenschifffahrtsgesetz, kBSG)[^48] wird wie folgt geändert: …
+
+###### Art. 166 g) Kantonales Waldgesetz
+
+<sup>1</sup> Das Einführungsgesetz vom 11. März 1998 zum Bundesgesetz über den Wald (Kantonales Waldgesetz, kWaG)[^49] wird wie folgt geändert: …
+
+###### Art. 167 2. Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die folgenden Erlasse werden aufgehoben:
+
+- 1. das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz, WRG)[^50];
+- 2. die Vollziehungsverordnung vom 6. Juli 1968 zum Gesetz über die Rechte am Wasser (Wasserrechtsverordnung)[^51];
+- 3. das Einführungsgesetz vom 1. April 2009 zum Bundesgesetz über den Schutz der Gewässer (Kantonales Gewässerschutzgesetz, kGSchG)[^52].
+
+###### Art. 168 3. Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum, es unterliegt der Genehmigung des Bundes.
+
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
+
+# A1 Anhang 1: Konzessionsgebühren
+
+## A1.1 Einmalige Konzessionsgebühren (Art. 131 Abs. 1 Ziff. 1)
+
+###### Art. A1-1
+
+<sup>1</sup> Die Konzessionsbehörde erhebt eine einmalige Konzessionsgebühr; sie beträgt:
+
+- 1. Fortleitung von Gewässern über die Kantonsgrenze:
+- 2. Entnahme von Material aus Gewässern, Einbringen von Material in Gewässer:
+- 3. Benützung von Gewässern für Hafenanlagen, Schiffsstandplätze, Bootshäuser, Badeflösse, Bojen und dergleichen:
+- 4. Erstellung und Erneuerung von Bauten und Anlagen in und an Seen wie Stege, Pfähle, Treppen, Uferschutzmauern, Stützmauern und dergleichen:
+- 5. Nutzung der Wasserkraft eines Gewässers beziehungsweise des aus einem Gewässer abgeleiteten Wassers, je Bruttoleistung in kW:
+- 6. Wasserbezug aus einem Gewässer:
+- 7. Errichtung und Betrieb von Anlagen jeder Art, bei denen Wasser aus Gewässern zu Kühlzwecken oder zur Gewinnung von Wärme verwendet wird:
+  -  Grundgebühr:
+  -  zuzüglich je Kilowatt installierte Verdampferleistung (bei Wasser 10°C / Wasser 35°C):
+
+<sup>2</sup> Für alle anderen Konzessionen wird die einmalige Konzessionsgebühr durch die Konzessionsbehörde nach den besonderen Verhältnissen von Fall zu Fall festgesetzt.
+
+<sup>3</sup> Bei der Erneuerung einer Konzession richtet sich die einmalige Konzession nach dem vorstehenden Tarif.
+
+## A1.2 Wiederkehrende Konzessionsgebühren (Art. 131 Abs. 1 Ziff. 2)
+
+###### Art. A1-2 Wasserzinsen
+
+<sup>1</sup> Die Konzessionsbehörde erhebt für Wasserbezüge einen jährlichen Wasserzins; er beträgt 1 bis 10 Rappen je Kubikmeter des während eines Jahres bezogenen Wassers.
+
+<sup>2</sup> Für die Feststellung der bezogenen Wassermenge ist in der Regel ein Wassermesser einzubauen; rechtfertigt sich der Einbau eines Wassermessers nicht, ist die installierte Pumpenleistung und die Betriebsdauer für die Feststellung der bezogenen Wassermenge massgebend.
+
+<sup>3</sup> Wird für den Wasserbezug keine Pumpe verwendet, ist die bezogene Wassermenge auf andere sachgemässe Weise zu berechnen.
+
+###### Art. A1-3 Nutzungsentschädigungen
+
+<sup>1</sup> Wenn kein Wasserzins zu entrichten ist, erhebt die Konzessionsbehörde eine jährlich zu entrichtende Nutzungsentschädigung; sie beträgt:
+
+- 1. für die Fortleitung von Gewässern über die Kantonsgrenze, je Kubikmeter:
+- 2. für die Entnahme von Material aus Gewässern, je Kubikmeter:
+- 3. für die Benützung von Gewässern über öffentlichem Grund:
+  -  Seegebiet allgemein (Hafenanlagen, Schiffsstandplätze, Bootshäuser, Badeflösse, Stege, Pfähle, Treppen, Mauern usw.), je m²:
+  -  Zuschlag für kurzfristige Schiffsanlegemöglichkeit, sofern nicht über Fläche verrechnet:
+  -  Zuschlag für Standplatz, sofern nicht über Fläche verrechnet:
+  -  Nauen- und Bootsstandplätze für industrielle und gewerbliche Nutzungen, Anlegeplätze für Gastbetriebe, je m²:
+  -  Temporäre Anlegeplätze für Nauen, je m²:
+  -  Boje mit Bootsstandplatz:
+  -  Boje oder Einzelpfahl ohne Bootsstandplatz:
+  -  Hinterfüllungen zur Befestigung von Ufermauern bzw. zur Sicherung von Landparzellen, je m²:
+  -  Mindestansatz für Benützung von Gewässern über öffentlichem Grund:
+- 4. für die Benützung von Gewässern über privatem Grund:
+  -  Seegebiet allgemein (Hafenanlagen, Schiffsstandplätze, Bootshäuser, Badeflösse, Stege, Pfähle, Treppen, Mauern usw.), je m²:
+  -  Zuschlag für kurzfristige Schiffsanlegemöglichkeit, sofern nicht über Fläche verrechnet
+  -  Zuschlag für Standplatz, sofern nicht über Fläche verrechnet:
+  -  Nauen- und Bootsstandplätze für industrielle und gewerbliche Nutzungen, Anlegeplätze für Gastbetriebe, je m²:
+  -  Temporäre Anlegeplätze für Nauen, je m²:
+  -  Boje mit Bootsstandplatz:
+  -  Boje oder Einzelpfahl ohne Bootsstandplatz:
+  -  Hinterfüllungen zur Befestigung von Ufermauern bzw. zur Sicherung von Landparzellen, je m²:
+  -  Mindestansatz für Benützung von Gewässern über privatem Grund:
+- 5. Errichtung und der Betrieb von Anlagen jeder Art, bei denen Wasser aus Gewässern zu Kühlzwecken oder zur Gewinnung von Wärme verwendet wird, je Kilowatt installierte Verdampferleistung (bei Wasser 10°C / Wasser 35°C):
+
+<sup>2</sup> Für die übrigen konzessionspflichtigen Gewässernutzungen sowie in Sonderfällen setzt die Konzessionsbehörde die jährlich zu entrichtenden Nutzungsentschädigungen von Fall zu Fall fest.
+
+A 2020, 327, 2029
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.02.2020 | 01.11.2020 | Erlass | Erstfassung | A 2020, 327, 2029 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.02.2020 | 01.11.2020 | Erstfassung | A 2020, 327, 2029 |
+
+[^1]: SR 721.100
+[^2]: SR 721.80
+[^3]: SR 814.20
+[^4]: SR 220
+[^5]: SR 747.201, NG 654.1
+[^6]: SR 923.0, NG 842.1
+[^7]: SR 210
+[^8]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^9]: NG 611.1
+[^10]: NG 266.1
+[^11]: NG 171.1
+[^12]: NG 265.1
+[^13]: SR 721.80
+[^14]: NG 266.1
+[^15]: NG 266.1
+[^16]: SR 711
+[^17]: NG 331.1
+[^18]: SR 814.20
+[^19]: SR 721.100
+[^20]: NG 611.1
+[^21]: SR 814.20
+[^22]: NG 611.1
+[^23]: NG 511.1
+[^24]: SR 814.20
+[^25]: SR 814.201
+[^26]: NG 266.1
+[^27]: NG 171.2
+[^28]: SR 814.20
+[^29]: SR 943.02
+[^30]: NG 611.1
+[^31]: NG 654.2
+[^32]: SR 721.80
+[^33]: SR 721.80
+[^34]: SR 721.80
+[^35]: SR 721.100
+[^36]: NG 171.2
+[^37]: SR 817.0
+[^38]: NG 265.1
+[^39]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^40]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^41]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^42]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^43]: NG 211.1
+[^44]: NG 265.1
+[^45]: NG 265.5
+[^46]: NG 611.1
+[^47]: NG 642.1
+[^48]: NG 654.1
+[^49]: NG 831.1
+[^50]: A 1967, 563; vom Bundesrat genehmigt am 29. Februar 1968; Inkrafttreten am 1. Januar 1968
+[^51]: A 1968, 759, 975
+[^52]: A 2009, 517, 1288
