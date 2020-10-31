@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/128028/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Organisation des Regierungsrates (Organisationsverordnung
 RR; OrV RR)
-vom 18.10.1995 (Stand 01.01.2019)
+vom 18.10.1995 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 50 Buchstabe a des Gesetzes vom 20. Juni 1995 über die
@@ -274,13 +274,13 @@ Der Regierungsrat kann einem seiner Mitglieder vorübergehend einzelne Organisat
 Art. 21
 Kompetenzkonflikte
 1
-Der Regierungsrat entscheidet auf der Grundlage eines Berichts der Justiz-,
-Gemeinde- und Kirchendirektion oder, wenn diese selber betroffen ist, auf der
-Grundlage eines Berichts der Staatskanzlei über Kompetenzkonflikte zwischen
-den Direktionen.
+Der Regierungsrat entscheidet auf der Grundlage eines Berichts der Direktion
+für Inneres und Justiz oder, wenn diese selber betroffen ist, auf der Grundlage
+eines Berichts der Staatskanzlei über Kompetenzkonflikte zwischen den Direktionen. *
 2
 
-Bei Kompetenzkonflikten zwischen der Justiz-, Gemeinde- und Kirchendirektion und der Staatskanzlei bestimmt die Regierungspräsidentin oder der Regierungspräsident die Direktion, die den Bericht vorzulegen hat.
+Bei Kompetenzkonflikten zwischen der Direktion für Inneres und Justiz und
+der Staatskanzlei bestimmt die Regierungspräsidentin oder der Regierungspräsident die Direktion, die den Bericht vorzulegen hat. *
 Art. 22
 Führungsinstrumente
 1
@@ -384,6 +384,8 @@ Beschluss
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.1996
@@ -413,6 +415,8 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -442,6 +446,8 @@ Art. 9 Abs. 3, c
 Art. 9 Abs. 3, d
 Art. 9 Abs. 4
 Art. 15 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
 
 Änderung
 Erstfassung
@@ -470,6 +476,8 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -500,6 +508,8 @@ BAG-Fundstelle
 18-094
 18-094
 18-094
+20-091
+20-091
 
 9
 
@@ -525,6 +535,8 @@ Art. 10
 Art. 10a
 Art. 11 Abs. 2
 Art. 15 Abs. 2
+Art. 21 Abs. 1
+Art. 21 Abs. 2
 Art. 22 Abs. 1
 Art. 22 Abs. 1, a
 Art. 22 Abs. 1, b
@@ -554,6 +566,8 @@ Beschluss
 13.03.2013
 02.07.2008
 21.11.2018
+02.09.2020
+02.09.2020
 24.01.2018
 24.01.2018
 24.01.2018
@@ -583,6 +597,8 @@ Inkrafttreten
 01.10.2013
 01.08.2008
 01.01.2019
+01.11.2020
+01.11.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -610,6 +626,8 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -641,6 +659,8 @@ BAG-Fundstelle
 13-19
 08-73
 18-094
+20-091
+20-091
 18-012
 18-012
 18-012

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/128028/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191741/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -16,10 +16,10 @@ format: "pdf"
 Ordonnance
 sur l'organisation du Conseil-exécutif (Ordonnance d'organisation CE;
 OO CE)
-du 18.10.1995 (état au 01.01.2019)
+du 18.10.1995 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA) 1),
+vu l'article 50, lettre ade la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)1),
 arrête:
 
 1 Siège et jour de séance du Conseil-exécutif
@@ -166,7 +166,7 @@ sous forme de lettres.
 
 2
 
-Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chancelière.
+Les arrêtés édictés sous forme de lettres sont signés en principe par le pré sident ou la présidente du Conseil-exécutif et par le chancelier ou la chance lière.
 3
 
 Les décisions administratives délivrées sous forme de lettres sont signées par
@@ -256,7 +256,7 @@ collège et ne disposent pas d'un pouvoir de décision propre.
 3
 
 Les procès-verbaux et les documents de travail des cellules de réflexion sont
-à la disposition de tous les membres du Conseil-exécutif ainsi que du chance lier ou de la chancelière.
+à la disposition de tous les membres du Conseil-exécutif ainsi que du chancelier ou de la chancelière.
 
 1)
 
@@ -288,12 +288,13 @@ Le Conseil-exécutif peut assigner temporairement à l'un de ses membres certain
 Art. 21
 Conflits de compétence
 1
-Les conflits de compétence entre les Directions sont tranchés par le Conseilexécutif sur la base d'un rapport de la Direction de la justice, des affaires communales et des affaires ecclésiastiques ou, si celle-ci est impliquée dans le
-conflit, de la Chancellerie d'Etat.
+Les conflits de compétence entre les Directions sont tranchés par le Conseilexécutif sur la base d'un rapport de la Direction de l’intérieur et de la justice ou,
+si celle-ci est impliquée dans le conflit, de la Chancellerie d'Etat. *
 2
 
-En cas de conflit entre la Chancellerie d'Etat et la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques, le président ou la présidente désigne la Direction qui se chargera de présenter le rapport.
+En cas de conflit entre la Chancellerie d'Etat et la Direction de l’intérieur et de
+la justice, le président ou la présidente désigne la Direction qui se chargera de
+présenter le rapport. *
 Art. 22
 Outils de direction
 1
@@ -311,6 +312,7 @@ e * la Conférence des finances et du controlling (FICON),
 f * la Conférence des statistiques.
 2
 Il règle plus en détail leur domaine d'activité et leur organisation par voie d'ordonnance ou de règlement. *
+
 1)
 
 RSB 152.01
@@ -395,6 +397,8 @@ Décision
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
+02.09.2020
 
 Entrée en vigueur
 01.01.1996
@@ -424,6 +428,8 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -458,6 +464,8 @@ Art. 9 al. 3, c
 Art. 9 al. 3, d
 Art. 9 al. 4
 Art. 15 al. 2
+Art. 21 al. 1
+Art. 21 al. 2
 
 première version
 modifié
@@ -485,6 +493,8 @@ introduit
 introduit
 introduit
 abrogé
+modifié
+modifié
 modifié
 
 95-82
@@ -514,6 +524,8 @@ modifié
 18-094
 18-094
 18-094
+20-091
+20-091
 
 9
 
@@ -542,6 +554,8 @@ Art. 10
 Art. 10a
 Art. 11 al. 2
 Art. 15 al. 2
+Art. 21 al. 1
+Art. 21 al. 2
 Art. 22 al. 1
 Art. 22 al. 1, a
 Art. 22 al. 1, b
@@ -570,6 +584,8 @@ Art. 24
 13.03.2013
 02.07.2008
 21.11.2018
+02.09.2020
+02.09.2020
 24.01.2018
 24.01.2018
 24.01.2018
@@ -599,6 +615,8 @@ Entrée en vigueur
 01.10.2013
 01.08.2008
 01.01.2019
+01.11.2020
+01.11.2020
 01.03.2018
 01.03.2018
 01.03.2018
@@ -632,6 +650,8 @@ introduit
 modifié
 modifié
 modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -659,6 +679,8 @@ modifié
 13-19
 08-73
 18-094
+20-091
+20-091
 18-012
 18-012
 18-012
