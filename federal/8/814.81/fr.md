@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2020-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-fr-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20201101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 23 juin 2020)
+du 18 mai 2005 (Etat le 1er novembre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -766,7 +766,7 @@ Fluides frigorigènes
 
 10
 
-Mise à jour selon le ch. I des O du 1er juil. 2015 (RO 2015 2367) et du 17 avr. 2019, en
+Mise à jour par le ch. I des O du 1er juil. 2015 (RO 2015 2367) et du 17 avr. 2019, en
 vigueur depuis le 1er juin 2019 (RO 2019 1495).
 
 O sur la réduction des risques liés aux produits chimiques
@@ -879,7 +879,7 @@ leur teneur en chacune des substances de diphényléthers bromés au sens du
 ch. 3, let. d, n’excède pas 0,001 % masse (10 mg/kg).
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 1er juil. 2015 (RO 2015 2367). Mise à jour
-selon le ch. I des O du 25 oct. 2017 (RO 2017 5963) et du 17 avr. 2019, en vigueur depuis
+par le ch. I des O du 25 oct. 2017 (RO 2017 5963) et du 17 avr. 2019, en vigueur depuis
 le 1er déc. 2019 (RO 2019 1495) et par l’erratum du 23 juin 2020, ne concerne que le
 texte italien (RO 2020 2547).
 
@@ -1244,8 +1244,8 @@ a.
 
 si, selon l’état de la technique, on ne connaît pas encore de substitut du chloroforme pour l’emploi concerné, et
 
-Mise à jour selon l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires
-et les objets usuels (RO 2005 5451), le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113) et le
+Mise à jour par l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels (RO 2005 5451), le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113) et le
 ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
 RS 817.02
 
@@ -2453,7 +2453,7 @@ si, selon l’état de la technique, on ne connaît pas encore de substitut de
 l’amiante et que la quantité d’amiante à laquelle il est fait recours ne dépasse
 pas ce qui est nécessaire pour un emploi conforme à l’usage prévu;
 
-Mise à jour selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019
+Mise à jour par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1495).
 
 37
@@ -2650,8 +2650,8 @@ d.
 les types de produits suivants s’ils contiennent des composés du mercure:
 1. produits phytosanitaires,
 
-Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017 (RO 2017 5963). Mise à jour selon
-le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017 (RO 2017 5963). Mise à jour par le
+ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 Entre en vigueur le 1er janv. 2021 (RO 2017 5963).
 
 O sur la réduction des risques liés aux produits chimiques
@@ -3404,8 +3404,8 @@ b.
 produits de traitement des textiles et du cuir:
 1. lorsque les traitements n’entraînent pas de rejet d’éthoxylates d’octylphénol ou de nonylphénol dans les eaux usées, ou
 
-Mise à jour selon l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires
-et les objets usuels (RO 2005 5451), le ch. I des O du 25 oct. 2017 (RO 2017 5963) et du
+Mise à jour par l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels (RO 2005 5451), le ch. I des O du 25 oct. 2017 (RO 2017 5963) et du
 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 RS 817.02
 
@@ -3509,7 +3509,7 @@ b.
 
 un aéronef militaire.
 
-Mise à jour selon le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du
+Mise à jour par le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du
 17 avr. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 1495).
 Règlement (UE) 2018/1139 du Parlement européen et du Conseil du 4 juillet 2018 concernant des règles communes dans le domaine de l’aviation civile et instituant une
 Agence de l’Union européenne pour la sécurité aérienne, et modifiant les règlements (CE)
@@ -3660,7 +3660,7 @@ d
 aux produits dérivés d’huiles minérales, aux combustibles dans des installations de combustion mobiles ou fixes, et aux combustibles dans des systèmes fermés;
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O du
+par le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O du
 25 oct. 2017 (RO 2017 5963), le ch. I des O de l’OFSP du 5 fév. 2018 (RO 2018 715), du
 31 oct. 2018 (RO 2018 4069) et le ch. I de l’O du 17 avr. 2019, en vigueur depuis le
 1er juin 2020 (RO 2019 1495).
@@ -3783,7 +3783,7 @@ des jeux et des objets destinés au jeu pouvant également avoir une fonction
 décorative.
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 Directive 1999/45/CE du Parlement européen et du Conseil du 31 mai 1999 concernant le
 rapprochement des dispositions législatives, réglementaires et administratives des États
 membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE)
@@ -3983,8 +3983,8 @@ al. 1, ou d’autres amines aromatiques.
 
 92
 
-Mise à jour selon l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires
-et les objets usuels (RO 2005 5451) et le ch. I de l’O du 25 oct. 2017, en vigueur depuis le
+Mise à jour par l’annexe 2 ch. II 2 de l’O du 23 nov. 2005 sur les denrées alimentaires et
+les objets usuels (RO 2005 5451) et le ch. I de l’O du 25 oct. 2017, en vigueur depuis le
 1er janv. 2018 (RO 2017 5963).
 RS 817.02
 
@@ -4058,7 +4058,7 @@ denrées alimentaires et les objets usuels.
 94
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le ch. I de l’O du
+par le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et le ch. I de l’O du
 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5963).
 RS 817.02
 
@@ -4412,9 +4412,8 @@ traitements anti-buée pour le chromage dur (VI) non décoratif utilisés dans
 des systèmes de dépôt électrolytique en circuit fermé où la quantité de SPFO
 rejetée dans l’environnement est réduite autant que possible.
 
-Introduite par le ch. I 4 de l’O du 10 déc. 2010 (RO 2011 113). Mise à jour selon le ch. II
-al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du 17 avr. 2019, en vigueur
-depuis le 1er juin 2019 (RO 2019 1495).
+Introduite par le ch. I 4 de l’O du 10 déc. 2010 (RO 2011 113). Mise à jour par le ch. II al.
+3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -4523,16 +4522,20 @@ dans les produits cosmétiques, lorsque la substance a été incluse dans la lis
 au ch. 5 uniquement pour une ou plusieurs des propriétés intrinsèques suivantes: «cancérogène», «mutagène», «toxique pour la reproduction» ou
 «ayant d’autres effets graves sur la santé humaine»;
 
-Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour selon le
+Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour par le
 ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I des O de l’OFEV du
-27 oct. 2016 (RO 2016 4051), du 10 janv 2017 (RO 2017 173), du 27 sept. 2018,
-(RO 2018 3519), l’erratum du 26 fév. 2019 (RO 2019 759) et le ch. I de l’O du
-17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+27 oct. 2016 (RO 2016 4051), du 10 janv 2017 (RO 2017 173), du 27 sept. 2018
+(RO 2018 3519), l’erratum du 26 fév. 2019 (RO 2019 759), le ch. I de l’O du
+17 avr. 2019 (RO 2019 1495) et le ch. I de l’O de l’OFEV du 29 sept. 2020, en vigueur
+depuis le 1er nov. 2020 (RO 2020 4315).
 102 Règlement (CE) no 1907/2006 du Parlement européen et du Conseil du 18 décembre 2006
-concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi
-que les restrictions applicables à ces substances (REACH), instituant une agence européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
+concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques,
+ainsi que les restrictions applicables à ces substances (REACH), instituant une agence
+européenne des produits chimiques, modifiant la directive 1999/45/CE et abrogeant le
+règlement (CEE) no 793/93 du Conseil et le règlement (CE) no 1488/94 de la Commission
+ainsi que la directive 76/769/CEE du Conseil et les directives 91/155/CEE, 93/67/CEE,
 93/105/CE et 2000/21/CE de la Commission, JO L 396 du 30.12.2006, p. 1; modifié en
-dernier lieu par le règlement (UE) no 2017/999, JO L 150 du 14.6.2017, p. 7.
+dernier lieu par le règlement (UE) 2020/171, JO L 35 du 7.2.2020, p. 1.
 103 RS 813.11
 
 70
@@ -5349,9 +5352,399 @@ Cancérogène
 
 Protection de l’équilibre écologique
 
-1bis Pour les substances des entrées no 4 à 7, 10 à 12, ainsi que 14 et 15, un délai
+Entrée Substance
+no
 
+Propriétés intrinsèques motivant
+l’interdiction
+
+32.
+
+1-Bromopropane
+(bromure de
+n-propyle)
+No CE: 203-445-0
+No CAS: 106-94-5
+
+Toxique pour la 2 novembre 2023 –
+reproduction
+(de catégorie 1B)
+
+–
+
+33.
+
+Phtalate de
+diisopentyle
+No CE: 210-088-4
+No CAS: 605-50-5
+
+Toxique pour la 2 novembre 2023 –
+reproduction
+(de catégorie 1B)
+
+–
+
+34.
+
+Acide benzènedicarboxylique-1,2,
+esters de dialkyles
+ramifiés en C6-8,
+riches en C7
+No CE: 276-158-1
+No CAS: 71888-89-6
+
+Toxique pour la 2 novembre 2023 –
+reproduction
+(de catégorie 1B)
+
+–
+
+35.
+
+Acide benzènedicarboxylique-1,2,
+esters de dialkyles en
+C7-11, ramifiés et
+linéaires
+No CE: 271-084-6
+No CAS: 68515-42-4
+
+Toxique pour la 2 novembre 2023 –
+reproduction
+(de catégorie 1B)
+
+–
+
+36.
+
+Ester dipentylique
+Toxique pour la 2 novembre 2023 –
+(ramifié et linéaire) de reproduction (de
+l’acide 1,2- benzène- catégorie 1B)
+dicarboxylique
+No CE: 284-032-2
+No CAS: 84777-06-0
+
+–
+
+37.
+
+Toxique pour la 2 novembre 2023 –
+Phtalate de
+bis(2-méthoxyéthyle) reproduction
+No CE: 204-212-6
+(de catégorie 1B)
+No CAS: 117-82-8
+
+–
+
+38.
+
+Phtalate de
+dipentyle
+No CE: 205-017-9
+No CAS: 131-18-0
+
+Toxique pour la 2 novembre 2023 –
+reproduction
+(de catégorie 1B)
+
+–
+
+39.
+
+Toxique pour la 2 novembre 2023 –
+N-pentylreproduction
+isopentylphtalate
+o
+N CE: –
+(de catégorie 1B)
+o
+N CAS: 776297-69-9
+
+–
+
+40.
+
+Huile anthracénique
+No CE: 292-602-7
+No CAS: 90640-80-5
+
+78
+
+Délai transitoire
+
+Cancérogène
+2 février 2024
+(de catégorie 1B),
+lorsque la teneur
+en benzo[a]pyrène
+est supérieure à
+0,005 %,
+PBT, vPvB
+
+Emplois ou catégories
+d’emploi exemptés
+
+–
+
+Périodes
+de
+révision
+
+–
+
+814.81
+
+O sur la réduction des risques liés aux produits chimiques
+
+Entrée Substance
+no
+
+Propriétés intrinsèques motivant
+l’interdiction
+
+Délai transitoire
+
+Emplois ou catégories
+d’emploi exemptés
+
+Périodes
+de
+révision
+
+41.
+
+Cancérogène
+2 février 2024
+Brai de goudron de
+houille à haute tempé- (de catégorie 1B),
+PBT, vPvB
+rature
+No CE: 266-028-2
+o
+N CAS: 65996-93-2
+
+–
+
+–
+
+42.
+
+2 mai 2024
+Propriétés
+4-(1,1,3,3perturbant le
+tétraméthylbutyl)
+phénol, éthoxylé
+système endocri[couvrant les subsnien
+tances bien définies et
+les substances UVCB,
+les polymères et
+homologues]
+No CE: –
+No CAS: –
+
+–
+
+–
+
+43.
+
+4-nonylphénol, ramifié Propriétés
+2 mai 2024
+et linéaire, éthoxylé
+perturbant le
+[substances ayant une système endocrichaîne alkyle linéaire nien
+et/ou ramifiée à 9
+atomes de carbone liés
+par covalence en
+position 4 au phénol,
+éthoxylées, couvrant
+les substances UVCB
+et les substances bien
+définies, les polymères
+et homologues, y
+compris tous les
+isomères individuels
+et/ou combinaisons de
+ceux-ci]
+No CE: –
+No CAS: –
+
+–
+
+–
+
+44.
+
+Acide 1,2benzènedicarboxylique,
+ester de dihexyle,
+ramifié ou linéaire
+No CE: 271-093-5
+No CAS: 68515-50-4
+
+45.
+
+Phthalate de dihexyle Toxique pour la 2 novembre 2023
+No CE: 201-559-5
+reproduction
+No CAS: 84-75-3
+(de catégorie 1B)
+
+Toxique pour la 2 novembre 2023
+reproduction
+(de catégorie 1B)
+
+79
+
+814.81
+
+Entrée Substance
+no
+
+Protection de l’équilibre écologique
+
+Propriétés intrinsèques motivant
+l’interdiction
+
+Délai transitoire
+
+46.
+
+Acide 1,2Toxique pour la 2 novembre 2023
+benzènedicarboreproduction
+xylique, esters de di- (de catégorie 1B)
+C6-10-alkyle;
+acide 1,2benzènedicarboxylique,
+mélange de diesters de
+décyle, d’hexyle et
+d’octyle avec ≥ 0,3 %
+de phtalate de dihexyle
+(No CE 201-559-5)
+No CE:
+271-094-0; 272-013-1
+No CAS:
+68515-51-5;
+68648-93-1
+
+47.
+
+Phosphate de trixylyle Toxique pour la 2 février 2024
+reproduction
+No CE: 246-677-8
+No CAS:
+(de catégorie 1B)
+25155-23-1
+
+48.
+
+Perborate de sodium;
+acide perborique,
+sel de sodium
+No CE: 239-172-9;
+234-390-0
+No CAS: –
+
+Toxique pour la 2 février 2024
+reproduction
+(de catégorie 1B)
+
+49.
+
+Peroxométaborate de
+sodium
+No CE: 231-556-4
+No CAS: 7632-04-4
+
+Toxique pour la 2 février 2024
+reproduction
+(de catégorie 1B)
+
+50.
+
+5-sec-Butyl-2-(2,4vPvB
+diméthylcyclohex-3én-1- yl)-5-méthyl-1,3dioxane [1],
+5-sec-butyl-2- (4,6diméthylcyclohex-3én-1-yl)-5-méthyl- 1,3dioxane [2]
+[couvrant l’un des
+stéréo-isomères individuels de [1] et [2] ou
+toute combinaison de
+ceux-ci]
+No CE: –
+No CAS: –
+
+80
+
+2 mai 2024
+
+Emplois ou catégories
+d’emploi exemptés
+
+Périodes
+de
+révision
+
+814.81
+
+O sur la réduction des risques liés aux produits chimiques
+
+Entrée Substance
+no
+
+Propriétés intrinsèques motivant
+l’interdiction
+
+Délai transitoire
+
+51.
+
+2-(2H-Benzotriazol-2- PBT, vPvB
+yl)-4,6-di-tertpentylphenol
+(UV-328)
+No CE: 247-384-8
+No CAS: 25973-55-1
+
+2 août 2024
+
+52.
+
+2,4-Di-tert-butyl-6-(5- vPvB
+chlorbenzotriazol-2yl)phenol
+(UV-327)
+No CE: 223-383-8
+No CAS: 3864-99-1
+
+2 août 2024
+
+53.
+
+2-(2H-Benzotriazol-2- vPvB
+yl)-4-(tert-butyl)-6(sec-butyl)phénol
+(UV-350)
+No CE: 253-037-1
+No CAS: 36437-37-3
+
+2 août 2024
+
+54.
+
+2-Benzotriazol-2-yl- PBT, vPvB
+4,6-di-tert-butylphénol
+(UV-320)
+No CE: 223-346-6
+No CAS: 3846-71-7
+
+2 août 2024
+
+Emplois ou catégories
+d’emploi exemptés
+
+Périodes
+de
+révision
+
+1bis Pour les substances des entrées no 4 à 7, 10 à 12, ainsi que 14 et 15, un délai
 transitoire jusqu’au 1er mai 2021 s’applique en outre pour les emplois suivants:
+
 a.
 
 production d’une pièce de rechange destinée à la réparation d’un objet lorsque la substance concernée est ou a été employée dans la production de cet
@@ -5363,6 +5756,26 @@ réparation d’un objet lorsque la substance concernée est ou a été employé
 dans la production de cet objet et que celui-ci ne peut être réparé autrement
 qu’en utilisant cette substance.
 
+1ter Pour les substances des entrées no 32 à 46, un délai transitoire jusqu’au
+2 Juillet 2026 s’applique en outre pour les emplois suivants:
+
+a.
+
+production d’une pièce de rechange destinée à la réparation d’un objet lorsque la substance concernée est ou a été employée dans la production de cet
+objet et que celui-ci ne peut fonctionner comme prévu sans cette pièce de rechange;
+
+b.
+
+réparation d’un objet lorsque la substance concernée est ou a été employée
+dans la production de cet objet et que celui-ci ne peut être réparé autrement
+qu’en utilisant cette substance.
+
+81
+
+814.81
+
+Protection de l’équilibre écologique
+
 2 Après entente avec l’OFSP et le SECO, l’OFEV adapte les dispositions de l’al. 1.
 
 Ce faisant, il prend en considération les modifications de l’annexe XIV du règlement
@@ -5370,7 +5783,7 @@ Ce faisant, il prend en considération les modifications de l’annexe XIV du r�
 
 109
 
-78
+82
 
 Voir la note relative au titre de la présente annexe.
 
@@ -5448,7 +5861,7 @@ no 2111/2005, (CE) no 1008/2008, (UE) no 996/2010, (UE) no 376/2014 et les direc
 que le règlement (CEE) no 3922/91 du Conseil, version du JO L 212 du 22.8.2018, p. 1.
 112 RS 0.748.0
 
-79
+83
 
 814.81
 
@@ -5501,7 +5914,7 @@ JO L 263 du 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 20
 JO L 192 du 24.7.2017, p. 1.
 115 RS 817.02
 
-80
+84
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -5566,7 +5979,7 @@ du 18.7.2009, p. 14.
 5.5.2017, p. 1.
 119 RS 812.213
 
-81
+85
 
 814.81
 
@@ -5628,7 +6041,7 @@ lessives qui contiennent:
 
 120
 
-82
+86
 
 a.
 
@@ -5639,10 +6052,10 @@ b.
 
 des phosphates;
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O du
-13 fév. 2008 (RO 2008 561), l’annexe ch. 2 de l’O du 14 janv. 2009 (RO 2009 401), le
-ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015,
-en vigueur depuis le 1er sept. 2015 (RO 2015 2367).
+Mise à jour par le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O du 13 fév.
+2008 (RO 2008 561), l’annexe ch. 2 de l’O du 14 janv. 2009 (RO 2009 401), le ch. II al. 3
+de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur
+depuis le 1er sept. 2015 (RO 2015 2367).
 
 814.81
 
@@ -5727,7 +6140,7 @@ frais ou consultés gratuitement auprès de l’organe de réception des notific
 Berne; ils peuvent également être téléchargés à l’adresse www.cheminfo.ch.
 122 Union internationale de chimie pure et appliquée.
 
-83
+87
 
 814.81
 
@@ -5823,7 +6236,7 @@ l’adresse et le numéro de téléphone du responsable de la première mise sur
 123
 124
 
-84
+88
 
 International Nomenclature of Cosmetic Ingredients
 Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
@@ -5892,7 +6305,7 @@ tous les composants, en ordre décroissant de poids, selon la répartition suiva
 – 1 % ou plus, mais moins de 10 %,
 RS 813.11
 
-85
+89
 
 814.81
 
@@ -5964,7 +6377,7 @@ les dispositions concernant la fiche d’information au sens du ch. 5.
 Nomenclature internationale des ingrédients des produits de beauté (International Nomenclature of Cosmetic Ingredients).
 127 RS 813.12
 
-86
+90
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -5993,7 +6406,7 @@ s’il a reçu une demande de dérogation au sens du ch. 6, al. 5.
 dispositions détaillées aux al. 2 et 3 s’appliquent jusqu’au moment où
 l’autorité compétente a statué sur la demande de dérogation.
 
-87
+91
 
 814.81
 
@@ -6073,14 +6486,14 @@ aucune substance odorante allergène au sens du ch. 3, al. 4.
 
 128
 
-88
+92
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O du
-13 fév. 2008 (RO 2008 561), l’annexe ch. 2 de l’O du 14 janv. 2009 (RO 2009 401), le
-ch. I de l’O de l’OFEV du 19 oct. 2009 (RO 2009 5429), le ch. I 6 de l’O du 10 déc. 2010
-(RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de
-l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2016 (RO 2015 2367). Erratum du 20
-juin 2017 (RO 2017 3541).
+Mise à jour par le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I de l’O du 13 fév.
+2008 (RO 2008 561), l’annexe ch. 2 de l’O du 14 janv. 2009 (RO 2009 401), le ch. I de
+l’O de l’OFEV du 19 oct. 2009 (RO 2009 5429), le ch. I 6 de l’O du 10 déc. 2010 (RO
+2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du
+1er juil. 2015, en vigueur depuis le 1er sept. 2016 (RO 2015 2367). Erratum du 20 juin
+2017 (RO 2017 3541).
 
 814.81
 
@@ -6153,7 +6566,7 @@ acquittement des frais ou consultés gratuitement auprès de l’organe de réce
 www.cheminfo.ch.
 130 Union internationale de chimie pure et appliquée.
 
-89
+93
 
 814.81
 
@@ -6257,7 +6670,7 @@ moins de 5 %,
 
 leur concentration et sans mention de leur titre massique:
 
-90
+94
 
 a.
 
@@ -6328,7 +6741,7 @@ Règlement (CE) no 1223/2009 du Parlement européen et du Conseil du 30 novembre
 lieu par le règlement (UE) no 358/2014, JO L 107 du 10.4.2014, p. 5.
 133 RS 813.11
 
-91
+95
 
 814.81
 
@@ -6387,7 +6800,7 @@ sens du ch. 2, al. 1, let. a:
 
 134
 
-92
+96
 
 a.
 
@@ -6481,7 +6894,7 @@ de l’UE, selon la procédure fixée par le Règlement (CE) no 648/2004, ou
 RS 813.12
 RS 812.213
 
-93
+97
 
 814.81
 b.
@@ -6501,7 +6914,7 @@ marché pour la première fois avant le 1er janvier 2017.
 mis en circulation selon l’al. 5 doit indiquer le dosage à respecter afin qu’il ne soit
 pas utilisé plus de 2,5 grammes de phosphore par cycle de lavage.
 
-94
+98
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -6551,9 +6964,9 @@ et être visible, bien lisible et indélébile.
 137
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+par le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 
-95
+99
 
 814.81
 
@@ -6619,7 +7032,7 @@ tion à l’al. 1, porter la mention: «Exclusivement réservé à un usage indu
 
 moins et être visible, bien lisible et indélébile.
 
-96
+100
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -6693,7 +7106,7 @@ Règlement (UE) no 517/2014 du Parlement européen et du Conseil du 16 avril 201
 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version
 du JO L 150 du 20.5.2014, p. 195.
 
-97
+101
 
 814.81
 
@@ -6780,7 +7193,7 @@ n’emploient pas plus de 20 litres par an d’une substance au sens du ch. 5.1.
 3 Les interdictions au sens de l’al. 1 ne s’appliquent pas aux personnes qui valorisent
 ou incinèrent elles-mêmes dans les règles les déchets de solvants halogénés.
 
-98
+102
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -6837,7 +7250,7 @@ décembre 1997 à la Convention-cadre des Nations Unies sur les changements clim
 RO 2012 6161
 RS 0.814.011
 
-99
+103
 
 814.81
 
@@ -6920,13 +7333,13 @@ comme type de produit 8 dans:
 
 142
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
-7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367),
+Mise à jour par le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7
+nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367),
 l’annexe ch. 2 de l’O du 4 nov. 2015 (RO 2015 4791) et le ch. I de l’O du 17 avr. 2019,
 en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 143 RS 813.12
 
-100
+104
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -7000,7 +7413,7 @@ construction nécessaires pour empêcher l’infiltration et l’entraînement p
 
 RS 813.11
 
-101
+105
 
 814.81
 
@@ -7065,7 +7478,7 @@ c.
 
 de la strychnine.
 
-102
+106
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -7142,7 +7555,7 @@ ouvrages de consolidation des chemins et des routes en dehors des zones habitée
 e.
 
 socles de pylônes électriques;
-103
+107
 
 814.81
 f.
@@ -7181,7 +7594,7 @@ autres installations ayant des fins comparables aux installations au sens des
 let. a à d, et qui sont construites en dehors des zones habitées; l’OFEV édicte
 des recommandations destinées aux autorités d’exécution après avoir consulté les offices fédéraux concernés.
 
-104
+108
 
 814.81
 
@@ -7257,14 +7670,14 @@ sur les talus et les bandes de verdure le long des routes et des voies ferrées.
 
 145
 
-Mise à jour selon le ch. I 3 de l’O du 29 juin 2011 (RO 2011 3379), le ch. II al. 3 de l’O
-du 7 nov. 2012 (RO 2012 6161), l’annexe 9 ch. 1 de l’O du 23 oct. 2013 sur les paiements
+Mise à jour par le ch. I 3 de l’O du 29 juin 2011 (RO 2011 3379), le ch. II al. 3 de l’O du
+7 nov. 2012 (RO 2012 6161), l’annexe 9 ch. 1 de l’O du 23 oct. 2013 sur les paiements
 directs (RO 2013 4145) et l’annexe ch. 2 de l’O du 4 nov. 2015, en vigueur depuis le
 1er janv. 2016 (RO 2015 4791).
 146 RS 814.201
 147 La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
 
-105
+109
 
 814.81
 
@@ -7324,7 +7737,7 @@ l’infiltration et l’entraînement par ruissellement des produits;
 
 148
 
-106
+110
 
 RS 916.161
 
@@ -7387,7 +7800,7 @@ d’entreposage, sur les routes, les chemins et les places, sur les talus et les
 verdure le long des routes et des voies ferrées». Cette mention doit être rédigée en
 deux langues officielles au moins et être visible, bien lisible et indélébile.
 
-107
+111
 
 814.81
 
@@ -7402,7 +7815,7 @@ Obligation de rapporter
 employer ou qu’il veut éliminer entre les mains d’une personne habilitée à les reprendre, ou de les déposer dans un centre de collecte prévu à cet effet.
 2 En petites quantités, les produits phytosanitaires doivent être repris gratuitement.
 
-108
+112
 
 814.81
 
@@ -7448,14 +7861,14 @@ dépasser les valeurs limites suivantes:
 
 149
 
-Mise à jour selon l’annexe de l’O du 14 nov. 2007 (RO 2007 6295), l’annexe 9 ch. 1 de
-l’O du 23 oct. 2013 sur les paiements directs (RO 2013 4145), l’annexe ch. 2 de l’O du
-4 nov. 2015 (RO 2015 4791), l’annexe 6 ch. 11 de l’O du 4 déc. 2015 sur les déchets
+Mise à jour par l’annexe de l’O du 14 nov. 2007 (RO 2007 6295), l’annexe 9 ch. 1 de l’O
+du 23 oct. 2013 sur les paiements directs (RO 2013 4145), l’annexe ch. 2 de l’O du 4 nov.
+2015 (RO 2015 4791), l’annexe 6 ch. 11 de l’O du 4 déc. 2015 sur les déchets
 (RO 2015 5699), l’annexe ch. 2 de l’O du 31 oct. 2018, en vigueur depuis le
 1er janv. 2019 (RO 2018 4205) et l’erratum du 7 mai 2019 (RO 2019 1339).
 150 RS 916.171
 
-109
+113
 
 814.81
 
@@ -7535,7 +7948,7 @@ pyrène, benzo(a)anthracène, chrysène, benzo(b)fluoranthène, benzo(k)fluorant
 utilisés dans l’exploitation de production, ni aux engrais provenant d’une exploitation pratiquant l’élevage d’animaux et qui sont remis directement aux utilisateurs
 finals. Les dispositions de l’art. 30a, al. 2, OEng, sont aussi réservées.
 
-110
+114
 
 814.81
 
@@ -7621,7 +8034,7 @@ Hydrocarbures aromatiques polycycliques (HAP)
 Biphényles polychlorés (PCB)
 
 0,5 gramme par tonne de phosphore (P)2
-111
+115
 
 814.81
 
@@ -7687,7 +8100,7 @@ engrais n’est autorisé que s’ils ne risquent pas de porter atteinte à la q
 ne doivent surtout pas être épandus lorsque le sol est saturé d’eau, gelé, couvert de
 neige ou desséché.
 
-112
+116
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -7749,7 +8162,7 @@ Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009152;
 RS 814.201
 La brochure peut être obtenue auprès d’Agridea 1000 Lausanne 6.
 
-113
+117
 
 814.81
 e.
@@ -7810,7 +8223,7 @@ l’OFAG et aux détenteurs des installations examinées.
 tives au sens du ch. 2.2.1, al. 3, et veillent à ce que le compost et les digestats ne
 soient pas remis si leur épandage peut présenter un danger pour la fertilité du sol.
 
-114
+118
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -7881,10 +8294,10 @@ sur les routes nationales si:
 1. l’épandage de la saumure se fait à la machine selon la technique de la
 saumure ou du sel pré-humidifié, et que
 
-Mise à jour selon le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015
+Mise à jour par le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le 1er sept. 2015
 (RO 2015 2367).
 
-115
+119
 
 814.81
 
@@ -7937,7 +8350,7 @@ dans des conditions météorologiques critiques.
 dégeler ou du recours à d’autres procédés pour lutter contre le verglas et la neige
 glissante.
 
-116
+120
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -8007,11 +8420,11 @@ b.
 à l’importation d’objets qui sont simplement valorisés ou réemballés en
 Suisse avant d’être entièrement exportés;
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. II al. 3 de l’O du
-7 nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le
+Mise à jour par le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. II al. 3 de l’O du 7
+nov. 2012 (RO 2012 6161) et le ch. II al. 2 de l’O du 1er juil. 2015, en vigueur depuis le
 1er sept. 2015 (RO 2015 2367).
 
-117
+121
 
 814.81
 c.
@@ -8034,7 +8447,7 @@ Dispositions transitoires
 La mise sur le marché, par le fabricant, de peintures et de vernis contenant du plomb
 ainsi que d’objets qui ont été traités avec ces peintures et ces vernis est encore autorisée jusqu’au 31 juillet 2006.
 
-118
+122
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -8084,7 +8497,7 @@ supérieure à 0,01 % masse;
 
 155
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
+Mise à jour par le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le
 ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367) et l’annexe ch. 3 de l’O du
 16 déc. 2016 sur les denrées alimentaires et les objets usuels (RO 2017 283) et le ch. I de
@@ -8103,7 +8516,7 @@ réception des véhicules à moteur à deux ou trois roues et abrogeant la direc
 92/61/CEE du Conseil, JO L 124 du 9.5.2002, p. 1; modifiée en dernier lieu par le R (CE)
 no 1137/2008, JO L 311 du 21.11.2008, p. 1.
 
-119
+123
 
 814.81
 
@@ -8156,7 +8569,7 @@ ainsi que,
 – les bracelets de montres, les bracelets, les masques et les serre-tête;
 f.
 
-120
+124
 
 la mise sur le marché et l’emploi d’acrylamide (no CAS 79-06-1) ainsi que
 de substances et de préparations dont la teneur en acrylamide est égale ou
@@ -8219,7 +8632,7 @@ que les restrictions applicables à ces substances (REACH), instituant une agenc
 dernier lieu par le règlement (UE) no 2015/326, JO L 58 du 3.3.2015, p. 43.
 160 RS 817.02
 
-121
+125
 
 814.81
 
@@ -8283,7 +8696,7 @@ mention suivante: «Les personnes déjà sensibilisées aux diisocyanates peuven
 développer des réactions allergiques en utilisant ce produit. – Il est conseillé aux
 personnes souffrant d’asthme, d’eczéma ou de réactions cutanées d’éviter le contact,
 y compris cutané, avec ce produit. – Ce produit ne peut pas être utilisé dans les lieux
-122
+126
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -8351,7 +8764,7 @@ ont été fabriquées avant le 1er janvier 2000.
 
 RS 930.111
 
-123
+127
 
 814.81
 
@@ -8376,7 +8789,7 @@ ché de pneumatiques et de chapes de rechapage qui ont été fabriqués avant le
 
 été mis sur le marché pour la première fois avant le 1er septembre 2016.
 
-124
+128
 
 814.81
 
@@ -8424,15 +8837,15 @@ avec une température d’utilisation inférieure à –25 °C.165
 
 162
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du
-7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le
-ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495) et
-l’erratum du 9 juil. 2019 (RO 2019 2113).
+Mise à jour par le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7
+nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I
+de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495) et l’erratum du
+9 juil. 2019 (RO 2019 2113).
 163 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 164 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 165 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 
-125
+129
 
 814.81
 
@@ -8508,7 +8921,7 @@ avec du froid positif, ou
 
 166
 
-126
+130
 
 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 
@@ -8576,7 +8989,7 @@ elles sont munies d’un récupérateur de chaleur ou d’un dispositif à refro
 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 
-127
+131
 
 814.81
 
@@ -8655,7 +9068,7 @@ c.
 selon l’état de la technique, le fluide frigorigène stable dans l’air ayant
 l’impact le plus faible sur le climat a été choisi, et que
 
-128
+132
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -8736,7 +9149,7 @@ Ces normes peuvent être consultées gratuitement ou obtenue contre paiement aup
 l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour;
 www.snv.ch.
 
-129
+133
 
 814.81
 
@@ -8806,7 +9219,7 @@ Le renvoi a été adapté au 1er juin 2019 en application de l’art. 12 al. 2 d
 relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 842/2006, version
 du JO L 150 du 20.5.2014, p. 195.
 
-130
+134
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -8871,7 +9284,7 @@ nécessaire au remplissage.
 
 RO 2015 2367
 
-131
+135
 
 814.81
 
@@ -8945,7 +9358,7 @@ le nom de l’entreprise ainsi que son propre nom et sa signature.
 
 174
 
-132
+136
 
 En vigueur depuis le 1er janv. 2020 (RO 2019 1495).
 
@@ -9028,7 +9441,7 @@ c.
 
 le livret d’entretien au sens du ch. 3.5.
 
-133
+137
 
 814.81
 
@@ -9067,7 +9480,7 @@ remplissage avec des fluides frigorigènes stables dans l’air régénérés do
 177
 178
 
-134
+138
 
 RO 2005 2917
 RO 2011 113
@@ -9133,11 +9546,11 @@ a.
 
 à la remise à des fins de valorisation;
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 2 de l’O du
+Mise à jour par le ch. I 6 de l’O du 10 déc. 2010 (RO 2011 113), le ch. II al. 2 de l’O du
 1er juil. 2015 (RO 2015 2367) et le ch. I de l’O du 17 avr. 2019, en vigueur depuis le
 1er juin 2019 (RO 2019 1495).
 
-135
+139
 
 814.81
 
@@ -9209,7 +9622,7 @@ b.
 
 le nom et l’adresse de l’importateur étranger;
 
-136
+140
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -9274,7 +9687,7 @@ RS 0.814.021.2
 RS 0.814.021.3
 RS 0.814.021.4
 
-137
+141
 
 814.81
 
@@ -9345,7 +9758,7 @@ Obligation de communiquer
 
 vrissant la couche d’ozone ou stables dans l’air, ou encore des appareils ou des installations qui en contiennent, doit communiquer à l’OFEV, chaque année et le
 31 mars au plus tard, les données suivantes concernant l’année précédente:
-138
+142
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -9435,7 +9848,7 @@ relatif aux gaz à effet de serre fluorés et abrogeant le règlement (CE) no 84
 du JO L 150 du 20.5.2014, p. 195.
 187 RO 2011 113
 
-139
+143
 
 814.81
 
@@ -9448,7 +9861,7 @@ de Kyoto)188.
 
 188
 
-140
+144
 
 RS 0.814.011
 
@@ -9526,11 +9939,11 @@ a.
 du chlorure de vinyle, ou
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour
-selon l’annexe ch. 3 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets
-usuels (RO 2017 283), l’erratum du 20 nov. 2018 (RO 2018 4093) et le ch. I de l’O du
+par l’annexe ch. 3 de l’O du 16 déc. 2016 sur les denrées alimentaires et les objets usuels
+(RO 2017 283), l’erratum du 20 nov. 2018 (RO 2018 4093) et le ch. I de l’O du
 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
 
-141
+145
 
 814.81
 b.
@@ -9604,7 +10017,7 @@ l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.19
 (CE) no 1907/2006, JO L 353 du 31.12.2008, p. 1; dans la version visée à l’annexe 2,
 ch. 1, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim).
 
-142
+146
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -9652,7 +10065,7 @@ trois années précédentes; les données doivent être ventilées entre importa
 JO L 147 du 9.6.1975, p. 40; modifiée en dernier lieu par le R (CE) no 219/2009, JO L 87
 du 31.3.2009, p. 109.
 
-143
+147
 
 814.81
 
@@ -9702,7 +10115,7 @@ L’ajout d’additifs aux combustibles est régi par l’annexe 5 de l’ordonn
 
 193
 
-144
+148
 
 RS 814.318.142.1
 
@@ -9773,11 +10186,11 @@ le remplacement des condensateurs mentionnés à l’al. 1 et leur élimination.
 
 194
 
-Mise à jour selon le ch. I 6 de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
+Mise à jour par le ch. I 6 de l’O du 10 déc. 2010, en vigueur depuis le 1er fév. 2011
 (RO 2011 113).
 195 RS 734.27
 
-145
+149
 
 814.81
 
@@ -9786,7 +10199,7 @@ Protection de l’équilibre écologique
 4 Les coûts du contrôle mentionné à l’al. 1 doivent être supportés par le propriétaire
 de l’installation.
 
-146
+150
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -9839,8 +10252,8 @@ faire fonctionner entièrement ou en partie à l’aide de piles.
 
 196
 
-Nouvelle teneur selon le ch. I 5 de l’O du 10 déc. 2010 (RO 2011 113). Mise à jour selon
-le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015
+Nouvelle teneur selon le ch. I 5 de l’O du 10 déc. 2010 (RO 2011 113). Mise à jour par le
+ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le ch. II al. 2 de l’O du 1er juil. 2015
 (RO 2015 2367) et le ch. I de l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019
 (RO 2019 1495).
 197 Directive 2002/96/CE du Parlement européen et du Conseil du 27 janv. 2003 relative aux
@@ -9848,7 +10261,7 @@ déchets d’équipements électriques et électroniques, JOCE L 37 du 13.2.2003
 textes des actes de l’UE mentionnés dans la présente annexe peuvent être téléchargés à
 l’adresse www.cheminfo.ch.
 
-147
+151
 
 814.81
 
@@ -9916,7 +10329,7 @@ piles et accumulateurs ainsi qu’aux déchets de piles et d’accumulateurs et 
 directive 2006/66/CE du Parlement européen et du Conseil, des règles relatives au marquage de la capacité des piles secondaires (rechargeables) et accumulateurs portables et
 des piles et accumulateurs automobiles, JO L 313 du 30.11.2010, p. 3.
 
-148
+152
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -9987,7 +10400,7 @@ pour les piles mises sur le marché (piles soumises à la taxe):
 
 RS 814.610
 
-149
+153
 
 814.81
 
@@ -10056,7 +10469,7 @@ de déchets doivent communiquer à l’organisation, selon ses prescriptions, au
 tard le 30 avril de chaque année, les quantités de piles reprises en Suisse qu’elles ont
 valorisées ou exportées l’année précédente en vue d’une élimination.
 
-150
+154
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -10126,7 +10539,7 @@ des piles.
 2 L’OFEV conclut avec l’organisation un contrat d’une durée maximale de cinq ans.
 Ce contrat fixe notamment le pourcentage du produit de la taxe que l’organisation
 
-151
+155
 
 814.81
 
@@ -10200,7 +10613,7 @@ une décision de taxation.
 
 procédures se fondent sur les dispositions de la procédure administrative
 fédérale.
-152
+156
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -10259,7 +10672,7 @@ et aux piles portables rechargeables, ni aux véhicules et aux appareils qui en 
 
 supérieur à 5 kg qui ont été mises sur le marché avant le 1er janvier 2012.
 
-153
+157
 
 814.81
 
@@ -10303,12 +10716,12 @@ no 1272/2008202 ou selon les critères de l’annexe II, partie A, de la directi
 
 201
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
+Mise à jour par le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
 10 déc. 2010 (RO 2011 113), le ch. II al. 3 de l’O du 7 nov. 2012 (RO 2012 6161), le
 ch. II al. 2 de l’O du 1er juil. 2015 (RO 2015 2367), le ch. I de l’O de l’OFEV du
-27 oct. 2016 (RO 2016 4051), du 25 oct. 2017 (RO 2017 5963) et du 27 sept. 2018,
-en vigueur depuis le 1er nov. 2018 (RO 2018 3519). Erratum du 20 juin 2017
-(RO 2017 3541).
+27 oct. 2016 (RO 2016 4051), l’erratum du 20 juin 2017 (RO 2017 3541), le ch. I de l’O
+du 25 oct. 2017 (RO 2017 5963), et le ch. I des O de l’OFEV du 27 sept. 2018
+(RO 2018 3519) et du 29 sept. 2020, en vigueur depuis le 1er nov. 2020 (RO 2020 4315).
 202 R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008 relatif à la
 classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant et
 abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) no 1907/2006,
@@ -10319,7 +10732,7 @@ rapprochement des dispositions législatives, réglementaires et administratives
 membres relatives à la classification, à l’emballage et à l’étiquetage des préparations dangereuses, JO L 200 du 30.7.1999, p. 1; modifiée en dernier lieu par le R (CE)
 no 1272/2008, JO L 83 du 30.3.2011, p. 1.
 
-154
+158
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -10385,7 +10798,7 @@ Directive 67/548/CEE du Conseil du 27 juin 1967 concernant le rapprochement des
 dispositions législatives, réglementaires et administratives relatives à la classification,
 l’emballage et l’étiquetage des substances dangereuses, JO L 196 du 16.8.1967, p. 1, modifiée en dernier lieu par la directive 2009/2/CE, JO L 11 du 16.1.2009, p. 6.
 
-155
+159
 
 814.81
 
@@ -10460,7 +10873,7 @@ la teneur en cadmium du zinc appliqué dépasse la valeur fixée à l’al. 1.
 
 nés ou emballés différemment en Suisse et sont ensuite entièrement réexportés.
 
-156
+160
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -10509,7 +10922,7 @@ mis en bouche par des enfants dans des conditions d’utilisation normales ou ra
 bois ou d’équipements électriques ou électroniques contenant du plomb ou des
 composés de plomb est régie par le ch. 4 ainsi que par les annexes 2.8, 2.17 et 2.18.
 
-157
+161
 
 814.81
 
@@ -10586,7 +10999,7 @@ une période d’au moins deux ans d’utilisation de cet article dans des condi
 205
 206
 
-158
+162
 
 RS 817.02
 Directive 69/493/CEE du Conseil du 15 décembre 1969 concernant le rapprochement des
@@ -10659,7 +11072,7 @@ européen et du Conseil, du 20 décembre 1994, relative aux emballages et aux d�
 JOCE L 365 du 31.12.1994, p. 10. Les textes des actes de l’UE mentionnés dans la
 présente annexe peuvent être téléchargés à l’adresse www.cheminfo.ch.
 
-159
+163
 
 814.81
 
@@ -10718,10 +11131,11 @@ Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 r
 209 Directive 2007/46/CE du Parlement européen et du Conseil, du 5 septembre 2007 établissant un cadre pour la réception des véhicules à moteur, de leurs remorques et des systèmes, des composants et des entités techniques destinés à ces véhicules, JO L 263 du
 9.10.2007, p. 1; modifiée en dernier lieu par le règlement (UE) 2015/45, JO L 9 du
 15.1.2015, p. 1.
-210 Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000 relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier lieu
-par la directive (UE) 2017/2096, JO L 299 du 16.11.2017, p. 24.
+210 Directive 2000/53/CE du Parlement européen et du Conseil du 18 septembre 2000
+relative aux véhicules hors d’usage, JO L 269 du 21.10.2000, p. 34; modifiée en dernier
+lieu par la directive (UE) 2020/363, JO L 67 du 5.3.2020, p. 119.
 
-160
+164
 
 O sur la réduction des risques liés aux produits chimiques
 
@@ -10779,7 +11193,7 @@ Voir la note du ch. 5.3, al. 1.
 Voir la note du ch. 5.3, al. 1.
 Voir la note relative au ch. 5.3, al. 1.
 
-161
+165
 
 814.81
 
@@ -10851,12 +11265,12 @@ a.
 
 214
 
-162
+166
 
 si les dépassements des valeurs limites ne sont pas dus à la matière première
 secondaire, et
 
-Mise à jour selon le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
+Mise à jour par le ch. I de l’O du 13 fév. 2008, en vigueur depuis le 1er mars 2008
 (RO 2008 561).
 
 O sur la réduction des risques liés aux produits chimiques
@@ -10874,7 +11288,7 @@ Disposition transitoire
 
 Les interdictions au sens du ch. 2 entrent en vigueur le 1er août 2006.
 
-163
+167
 
 814.81
 
@@ -10915,23 +11329,25 @@ sous son propre nom ou sa propre marque.
 6 On entend par importateur toute personne physique ou morale établie en Suisse qui
 
 met sur le marché un équipement électrique ou électronique provenant de l’étranger.
-7 On entend par commerçant toute personne physique ou morale de la chaîne de
 
-fournisseurs qui met un équipement électrique ou électronique à disposition sur le
-marché, à l’exception du fabricant et de l’importateur.
 215
 
-Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour selon les
-ch. I de l’O de l’OFEV du 27 oct. 2016 (RO 2016 4051) et l’O du 17 avr. 2019, en vigueur depuis le 1er juin 2019 (RO 2019 1495).
+Introduite par le ch. II al. 1 de l’O du 7 nov. 2012 (RO 2012 6161). Mise à jour par le
+ch. I de l’O de l’OFEV du 27 oct. 2016 (RO 2016 4051), le ch. I de l’O du 17 avr. 2019
+(RO 2019 1495) et le ch. I de l’O de l’OFEV du 29 sept. 2020, en vigueur depuis le
+1er nov. 2020 (RO 2020 4315).
 216 Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la
 limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive (UE) 2017/2102, JO L 305 du 21.11.2017, p. 8.
 
-164
+168
 
 814.81
 
 O sur la réduction des risques liés aux produits chimiques
 
+7 On entend par commerçant toute personne physique ou morale de la chaîne de
+fournisseurs qui met un équipement électrique ou électronique à disposition sur le
+marché, à l’exception du fabricant et de l’importateur.
 8 L’importateur ou le commerçant qui met sur le marché des équipements électriques
 
 ou électroniques sous son propre nom ou sa propre marque ou qui modifie les
@@ -10983,10 +11399,6 @@ Phtalate de bis(2-éthylhexyle) (DEHP)
 no CAS 117-81-7
 Phtalate de benzyle et de butyle (BBP)
 no CAS 85-68-7
-Phtalate de dibutyle (DBP)
-no CAS 84-74-2
-Phtalate de diisobutyle (DIBP)
-no CAS 84-69-5
 
 0,1 %
 0,1 %
@@ -10997,23 +11409,38 @@ no CAS 84-69-5
 0,1 %
 
 8.
-9.
-10.
 
 217
 
-0,1 %
-0,1 %
 0,1 %
 
 Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la
 limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2015/863 de la Commission, JO L 137 du 4.6.2015, p. 10.
 
-165
+169
 
 814.81
 
 Protection de l’équilibre écologique
+
+No
+
+Substances
+
+Concentrations maximales (en poids)
+
+9.
+
+Phtalate de dibutyle (DBP)
+no CAS 84-74-2
+Phtalate de diisobutyle (DIBP)
+no CAS 84-69-5
+
+0,1 %
+
+10.
+
+0,1 %
 
 2 Le respect des valeurs de concentration maximales de l’al. 1 est soumis aux moda-
 
@@ -11025,9 +11452,9 @@ lités techniques mentionnées à l’art. 4, al. 2, deuxième phrase, de la dir
 Exceptions
 
 Les interdictions au sens du ch. 2 ne s’appliquent pas aux équipements électriques et
-électroniques, câbles et pièces détachées qui contiennent des substances figurant aux
-annexes III et IV de la directive 2011/65/UE218 pour les applications qui y sont
-mentionnées.
+électroniques, aux câbles et aux pièces détachées qui contiennent des substances
+énumérées aux annexes III et IV de la directive 2011/65/UE218 pour les applications
+qui y sont mentionnées.
 
 4
 4.1
@@ -11051,6 +11478,23 @@ dans le contexte de cette procédure. Une documentation technique unique peut ê
 4 La déclaration de conformité doit être établie selon le modèle figurant à l’annexe
 
 VI de la directive 2011/65/UE220. Elle doit contenir les éléments précisés dans ladite
+
+218
+
+Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative
+à la limitation de l’utilisation de certaines substances dangereuses dans les équipements
+électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la
+directive déléguée (UE) 2020/366, JO L 67 du 5.3.2020, p. 129.
+219 D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre
+commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
+220 Voir la note du ch. 1, al. 1.
+
+170
+
+O sur la réduction des risques liés aux produits chimiques
+
+814.81
+
 annexe et être mise à jour en permanence. Elle doit être rédigée dans une des
 langues officielles suisses ou en anglais.
 5 Le fabricant doit s’assurer qu’il existe des procédures garantissant que les exi-
@@ -11059,20 +11503,6 @@ gences de la présente annexe sont respectées lors de la production en série. 
 dûment tenu compte des modifications de la conception ou des caractéristiques de
 l’équipement ainsi que des modifications des normes harmonisées ou des spécifications techniques par rapport auxquelles la conformité d’un équipement électrique ou
 électronique est déclarée.
-218
-
-Directive 2011/65/UE du Parlement européen et du Conseil du 8 juin 2011 relative à la
-limitation de l’utilisation de certaines substances dangereuses dans les équipements électriques et électroniques, JO L 174 du 1.7.2011, p. 88; modifiée en dernier lieu par la directive déléguée (UE) 2018/742 de la Commission, JO L 123 du 18.5.2018, p. 112.
-219 D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre
-commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil, JO L 218 du 13.8.2008, p. 82.
-220 Voir la note du ch. 1, al. 1.
-
-166
-
-O sur la réduction des risques liés aux produits chimiques
-
-814.81
-
 6 Le fabricant doit conserver la documentation technique et la déclaration de con-
 
 formité pendant dix ans à partir de la mise sur le marché de l’équipement électrique
@@ -11116,6 +11546,12 @@ conservation de la déclaration de conformité et des documents techniques
 pour l’autorité cantonale compétente, durant une période de dix ans à partir
 de la mise sur le marché de l’équipement électrique ou électronique;
 
+171
+
+814.81
+
+Protection de l’équilibre écologique
+
 b.
 
 sur demande motivée de l’autorité cantonale compétente, remise à celle-ci de
@@ -11128,13 +11564,7 @@ sur demande de l’autorité cantonale compétente, collaboration avec celle-ci
 pour toutes les mesures visant à garantir que l’équipement électrique ou
 électronique respecte les dispositions de la présente annexe.
 
-167
-
-814.81
-
 4.2
-
-Protection de l’équilibre écologique
 
 Obligations de l’importateur
 
@@ -11181,7 +11611,13 @@ notamment sur la non-conformité et toute mesure corrective adoptée.
 non conformes qu’il a importés, ainsi que des rappels et retraits d’appareils électriques et électroniques effectués dans ce domaine, et informer régulièrement les
 commerçants à ce sujet.
 
+172
+
+O sur la réduction des risques liés aux produits chimiques
+
 4.3
+
+814.81
 
 Obligations du commerçant
 
@@ -11190,13 +11626,6 @@ Obligations du commerçant
 diligence requise lorsqu’ils mettent à disposition sur le marché des équipements
 électriques et électroniques, en contrôlant notamment si le fabricant et l’importateur
 ont respecté les exigences des ch. 4.1, al. 7, et 4.2, al. 3
-
-168
-
-O sur la réduction des risques liés aux produits chimiques
-
-814.81
-
 2 Le commerçant qui considère ou a des raisons de croire qu’un équipement élec-
 
 trique ou électronique n’est pas conforme aux exigences du ch. 2, sous réserve des
@@ -11250,24 +11679,23 @@ le ch. 3 à la version qui fait foi des annexes III et IV de la directive 2011/6
 2 L’OFEV désigne en outre, dans la Feuille fédérale, le titre et la référence ou la
 
 source des normes harmonisées au sens du ch. 5, al. 2, let. b.
+221
+
+Voir la note du ch. 1, al. 1.
+
+173
+
+814.81
 
 7
+
+Protection de l’équilibre écologique
 
 Piles
 
 Les piles des équipements électriques et électroniques sont régies par l’annexe 2.15.
 
-221
-
-Voir la note du ch. 1, al. 1.
-
-169
-
-814.81
-
 8
-
-Protection de l’équilibre écologique
 
 Dispositions transitoires
 
@@ -11335,9 +11763,6 @@ b.
 
 contiennent des substances employées dans des applications ayant fait
 l’objet d’une dérogation en vertu des annexes III et IV de la directive
-2011/65/UE, et ayant été mis sur le marché en Suisse ou dans un État
-membre de l’UE ou de l’AELE avant l’expiration de cette dérogation, si les
-composants faisant l’objet de la dérogation sont remplacés sur ces équipements.
 
 222
 
@@ -11348,12 +11773,15 @@ décision 2011/534/UE, JO L 234 du 10.9.2011, p. 44; abrogée par la directive
 2011/65/UE, JO L 174 du 1.7.2011, p. 88.
 223 Voir la note relative au ch. 1, al. 1.
 
-170
+174
 
 O sur la réduction des risques liés aux produits chimiques
 
 814.81
 
+2011/65/UE, et ayant été mis sur le marché en Suisse ou dans un État
+membre de l’UE ou de l’AELE avant l’expiration de cette dérogation, si les
+composants faisant l’objet de la dérogation sont remplacés sur ces équipements.
 4 À condition que le réemploi s’effectue dans le cadre de systèmes de récupération
 interentreprises en circuit fermé et contrôlables et que le réemploi des pièces soit
 notifié aux consommateurs, les interdictions au sens du ch. 2 ne s’appliquent pas non
@@ -11395,10 +11823,10 @@ marché avant le 22 juillet 2029.
 niques qui contiennent de l’hexabromobiphényle ou des diphényléthers polybromés,
 à l’exception de ceux contenant du décabromodiphényléther.
 
-171
+175
 
 814.81
 
-172
+176
 
 Protection de l’équilibre écologique

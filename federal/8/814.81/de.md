@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2020-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20200623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20200623-de-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20201101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 23. Juni 2020)
+vom 18. Mai 2005 (Stand am 1. November 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2,
@@ -4419,15 +4419,16 @@ ist;
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V des BAFU
 vom 27. Okt. 2016 (AS 2016 4051), vom 10. Jan. 2017 (AS 2017 173), vom
-27. Sept. 2018 (AS 2018 3519), der Berichtigung vom 26. Febr. 2019 (AS 2019 759) und
-Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
+27. Sept. 2018 (AS 2018 3519), der Berichtigung vom 26. Febr. 2019 (AS 2019 759),
+Ziff. I der V vom 17. April 2019 (AS 2019 1495) und Ziff. I der V des BAFU vom
+29. Sept. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4315).
 105 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
 zur Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
 Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
 76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
 2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) 2017/999, ABl. L 150 vom 14.6.2017, S. 7.
+Verordnung (EU) 2020/171, ABl. L 35 vom 7.2.2020, S. 1.
 106 SR 813.11
 
 67
@@ -5051,16 +5052,6 @@ Nr.
 
 Stoff
 
-VerbotsÜbergangsfrist
-begründende inhärente
-Eigenschaften
-
-Ausgenommene
-Verwendungen
-oder Verwendungskategorien
-
-Überprüfungszeiträume
-
 23.
 
 Formaldehyd, oligo- Krebserzeugend
@@ -5181,22 +5172,402 @@ CAS-Nr.: 49663-84-5
 
 –
 
-1bis Für Stoffe der Einträge Nummern 4–7, 10–12 sowie 14 und 15 gilt zudem eine
-Übergangsfrist bis zum 1. Mai 2021 für folgende Verwendungen:
+32.
 
-a.
+1-Brompropan
+(n-Propylbromid)
+EG-Nr.: 203-445-0
+CAS-Nr.: 106-94-5
+
+Fortpflanzungsgefährdend
+(Kategorie 1B)
+
+2. November –
+2023
+
+–
+
+33.
+
+Diisopentylphthalat FortpflanzungsEG-Nr.: 210-088-4 gefährdend
+CAS-Nr.: 605-50-5 (Kategorie 1B)
+
+2. November –
+2023
+
+–
 
 74
+
+VerbotsÜbergangsfrist
+begründende inhärente
+Eigenschaften
+
+Ausgenommene
+Verwendungen
+oder Verwendungskategorien
+
+Überprüfungszeiträume
+
+814.81
+
+Chemikalien-Risikoreduktions-Verordnung
+
+Eintrag
+Nr.
+
+Stoff
+
+34.
+
+1,2-Benzoldicarbon- Fortpflanzungssäure, Di-C6-8-ver- gefährdend
+zweigte Alkylester, (Kategorie 1B)
+C7-reich
+EG-Nr.: 276-158-1
+CAS-Nr.: 71888-89-6
+
+2. November –
+2023
+
+–
+
+35.
+
+1,2-Benzoldicarbon- Fortpflanzungssäure, Di-C7-11-ver- gefährdend
+zweigte und lineare (Kategorie 1B)
+Alkylester
+EG-Nr.: 271-084-6
+CAS-Nr.: 68515-42-4
+
+2. November –
+2023
+
+–
+
+36.
+
+1,2-Benzoldicarbon- Fortpflanzungssäure, Dipentylester, gefährdend
+verzweigt und linear (Kategorie 1B)
+EG-Nr.: 284-032-2
+CAS-Nr.: 84777-06-0
+Bis(2-methoxyethyl) Fortpflanzungsphthalat
+gefährdend
+EG-Nr.: 204-212-6 (Kategorie 1B)
+CAS-Nr.: 117-82-8
+
+2. November –
+2023
+
+–
+
+2. November –
+2023
+
+–
+
+37.
+
+VerbotsÜbergangsfrist
+begründende inhärente
+Eigenschaften
+
+Ausgenommene
+Verwendungen
+oder Verwendungskategorien
+
+Überprüfungszeiträume
+
+38.
+
+Dipentylphthalat
+EG-Nr.: 205-017-9
+CAS-Nr.: 131-18-0
+
+Fortpflanzungsgefährdend
+(Kategorie 1B)
+
+2. November –
+2023
+
+–
+
+39.
+
+n-Pentylisopentylphthalat
+EG-Nr.: –
+CAS-Nr.:
+776297-69-9
+
+Fortpflanzungsgefährdend
+(Kategorie 1B)
+
+2. November –
+2023
+
+–
+
+40.
+
+Anthracenöl
+EG-Nr.: 292-602-7
+CAS-Nr.:
+90640-80-5
+
+Krebserzeugend 2. Februar
+(Kategorie 1B),
+2024
+wenn der Benzo[a]pyren-Gehalt
+0,005 % übersteigt,
+PBT, vPvB
+
+41.
+
+Pech, Kohlenteer,
+Krebserzeugend
+Hochtemp.
+(Kategorie 1B),
+EG-Nr.: 266-028-2 PBT, vPvB
+CAS-Nr.: 65996-93-2
+
+2. Februar
+2024
+
+42.
+
+4-(1,1,3,3-tetraEndokrinmethylbutyl) phenol, schädliche
+ethoxyliert [umfasst Eigenschaften
+eindeutig definierte
+Stoffe sowie UVCBStoffe, Polymere und
+homologe Stoffe]
+EG-Nr.: –
+CAS-Nr.: –
+
+–
+
+–
+
+–
+
+–
+
+2. Mai 2024 –
+
+–
+
+75
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
+Eintrag
+Nr.
+
+Stoff
+
+43.
+
+4-Nonylphenol,
+Endokrinverzweigt und linear, schädliche
+ethoxyliert [Stoffe
+Eigenschaften
+mit einer linearen
+und/oder verzweigten
+Alkylkette mit einer
+Kohlenstoffzahl von
+9, in der Position 4
+kovalent an Phenol
+gebunden, ethoxyliert, darunter UVCBStoffe und eindeutig
+definierte Stoffe,
+Polymere und homologe Stoffe, die die
+einzelnen Isomere
+und/oder Kombinationen davon umfassen]
+EG-Nr.: –
+CAS-Nr.: –
+
+2. Mai 2024 –
+
+44.
+
+1,2-Benzoldicarbon- Fortpflanzungssäure, Dihexylester, gefährdend
+verzweigt und linear (Kategorie 1B)
+EG-Nr.: 271-093-5
+CAS-Nr.: 68515-50-4
+
+2. November
+2023
+
+45.
+
+Dihexylphthalat
+EG-Nr.: 201-559-5
+CAS-Nr.: 84-75-3
+
+Fortpflanzungsgefährdend
+(Kategorie 1B)
+
+2. November
+2023
+
+46.
+
+1,2-Benzoldicarbon- Fortpflanzungssäure, Di-C6-10gefährdend
+Alkylester; 1,2-Ben- (Kategorie 1B)
+zoldicarbonsäure,
+gemischte Decyl-,
+Hexyl- und Octyldiester mit ≥ 0,3 %
+Dihexylphthalat (EGNr.: 201-559-5)
+EG-Nr.:
+271-094-0; 272-013-1
+CAS-Nr.:
+68515-51-5;
+68648-93-1
+
+2. November
+2023
+
+47.
+
+Trixylylphosphat
+EG-Nr.: 246-677-8
+CAS-Nr.:
+25155-23-1
+
+2. Februar
+2024
+
+76
+
+VerbotsÜbergangsfrist
+begründende inhärente
+Eigenschaften
+
+Fortpflanzungsgefährdend
+(Kategorie 1B)
+
+Ausgenommene
+Verwendungen
+oder Verwendungskategorien
+
+Überprüfungszeiträume
+
+–
+
+814.81
+
+Chemikalien-Risikoreduktions-Verordnung
+
+Eintrag
+Nr.
+
+Stoff
+
+VerbotsÜbergangsfrist
+begründende inhärente
+Eigenschaften
+
+48.
+
+Natriumperborat;
+FortpflanzungsPerborsäure,
+gefährdend
+Natriumsalz
+(Kategorie 1B)
+EG-Nr.: 239-172-9;
+234-390-0
+CAS-Nr.: –
+
+2. Februar
+2024
+
+49.
+
+Natriumperoxome- Fortpflanzungstaborat
+gefährdend
+EG-Nr.: 231-556-4 (Kategorie 1B)
+CAS-Nr.: 7632-04-4
+
+2. Februar
+2024
+
+50.
+
+5-sec-Butyl-2-(2,4- vPvB
+dimethylcyclohex-3en-1- yl)–5-methyl1,3-dioxan [1], 5-secButyl-2- (4,6-dimethylcyclohex-3-en1-yl)-5-methyl- 1,3dioxan [2] [erfasst
+jedes einzelne Stereoisomer von [1]
+und [2] bzw. jede
+Kombination davon]
+EG-Nr.: –
+CAS-Nr.: –
+
+2. Mai 2024
+
+51.
+
+2-(2H-Benzotriazol- PBT, vPvB
+2-yl)-4,6-di-tertpentylphenol
+(UV-328)
+EG-Nr.: 247-384-8
+CAS-Nr.: 25973-55-1
+
+2. August
+2024
+
+52.
+
+2,4-Di-tert-butyl-6- vPvB
+(5-chlorbenzotriazol2- yl)phenol
+(UV-327)
+EG-Nr.: 223-383-8
+CAS-Nr.: 3864-99-1
+
+2. August
+2024
+
+53.
+
+2-(2H-Benzotriazol- vPvB
+2-yl)-4-(tert-butyl)6- (sec-butyl)phenol
+(UV-350)
+EG-Nr.: 253-037-1
+CAS-Nr.: 36437-37-3
+
+2. August
+2024
+
+54.
+
+2-Benzotriazol-2-yl- PBT, vPvB
+4,6-di-tertbutylphenol
+(UV-320)
+EG-Nr.: 223-346-6
+CAS-Nr.: 3846-71-7
+
+2. August
+2024
+
+Ausgenommene
+Verwendungen
+oder Verwendungskategorien
+
+Überprüfungszeiträume
+
+77
+
+814.81
+
+Schutz des ökologischen Gleichgewichts
+
+1ter Für Stoffe der Einträge Nummern 32–46 gilt zudem eine Übergangsfrist bis zum
+
+2. Juli 2026 für folgende Verwendungen:
+a.
 
 Herstellung eines Ersatzteils für die Reparatur eines Gegenstands, wenn der
 betreffende Stoff bei der Herstellung dieses Gegenstands verwendet wird
 oder wurde und er ohne dieses Ersatzteil nicht ordnungsgemäss funktioniert;
 
-Chemikalien-Risikoreduktions-Verordnung
-
 b.
-
-814.81
 
 Reparatur eines Gegenstands, wenn der betreffende Stoff bei der Herstellung
 dieses Gegenstands verwendet wird oder wurde und er nur unter Verwendung des betreffenden Stoffs repariert werden kann.
@@ -5208,13 +5579,13 @@ Verordnung (EG) Nr. 1907/2006112 und die Einträge in Anhang 3 ChemV.
 
 112
 
-Siehe Fussnote zum Titel dieses Anhangs.
+78
 
-75
+Siehe Fussnote zum Titel dieses Anhangs.
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 1.18113
 (Art. 3)
@@ -5271,12 +5642,12 @@ Kontakt mit einem Phthalat enthaltenden Gegenstand ist.
 
 a.
 
-113
-
 ein ziviles Luftfahrzeug, das entsprechend einer nach der Verordnung (EU)
 Nr. 2018/1139114 ausgestellten Musterzulassung oder einer nach den nationalen Vorschriften eines Vertragsstaats des Übereinkommens vom
 7. Dezember 1944115 über die internationale Zivilluftfahrt der Internationalen Zivilluftfahrtorganisation (ICAO) erteilten Konstruktionsgenehmigung
 produziert worden ist, oder für das ein Lufttüchtigkeitszeugnis von einem
+
+113
 
 Eingefügt durch Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
 (AS 2019 1495).
@@ -5288,11 +5659,11 @@ Nr. 216/2008 des Europäischen Parlaments und des Rates und der Verordnung (EWG)
 Nr. 3922/91 des Rates, Fassung gemäss ABl. L 212 vom 22.8.2018, S. 1.
 115 SR 0.748.0
 
-76
-
-Chemikalien-Risikoreduktions-Verordnung
+79
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 ICAO-Vertragsstaat nach Anhang 8 des Übereinkommens ausgestellt worden ist116;
 b.
@@ -5327,9 +5698,9 @@ Ausnahmen
 
 a.
 
-Messgeräte für Laborzwecke sowie Teile von solchen Messgeräten;
-
 116
+
+Messgeräte für Laborzwecke sowie Teile von solchen Messgeräten;
 
 Die Liste der Staaten kann im Internet bei der ICAO unter www.icao.int > About ICAO >
 List Member States abgerufen werden.
@@ -5338,11 +5709,11 @@ und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen t
 zuletzt geändert durch Verordnung (EU) 2017/1347, ABl. L 192 vom 24.7.2017, S. 1.
 118 SR 817.02
 
-77
+80
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -5366,9 +5737,6 @@ längere Zeit mit der menschlichen Haut in Berührung kommt.
 Übergangsbestimmungen
 
 Das Verbot nach Ziffer 2 Absatz 1 gilt nicht für:
-
-119
-
 a.
 
 das Inverkehrbringen von folgenden Phthalat enthaltenden Gegenständen:
@@ -5389,6 +5757,8 @@ b.
 alle übrigen Phthalat enthaltenden Gegenstände, die vor dem 7. Juli 2020
 erstmals in Verkehr gebracht worden sind.
 
+119
+
 Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates vom
 31. März 2004 zur Festlegung von Gemeinschaftsverfahren für die Genehmigung und
 Überwachung von Human- und Tierarzneimitteln und zur Errichtung einer Europäischen
@@ -5403,11 +5773,12 @@ Arzneimittel-Agentur, ABl. L 136 vom 30.4.2004, S. 1; zuletzt geändert durch Ve
 5.5.2017, S. 1.
 122 SR 812.213
 
-78
-
-Chemikalien-Risikoreduktions-Verordnung
+81
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2
 
 Bestimmungen für Gruppen von Zubereitungen
@@ -5467,6 +5838,8 @@ gebracht werden, wenn sie enthalten:
 
 123
 
+82
+
 a.
 
 flüssige organische Halogenverbindungen wie Dichlormethan (CASNr. 75-09-2), Trichlorethylen (CAS-Nr. 79-01-6), Tetrachlorethylen (CASNr. 127-18-4);
@@ -5483,11 +5856,9 @@ Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V
 13. Febr. 2008 (AS 2008 561), Anhang Ziff. 2 der V vom 14. Jan. 2009 (AS 2009 401)
 und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015 (AS 2015 2367).
 
-79
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 d.
 
@@ -5535,9 +5906,6 @@ Besondere Kennzeichnung
 
 Textilwaschmitteln müssen die folgenden Inhaltsstoffe angegeben werden,
 wenn ihr Massengehalt mehr als 0,2 Prozent beträgt:
-
-124
-
 a.
 
 Phosphonate;
@@ -5570,6 +5938,8 @@ h.
 
 aromatische Kohlenwasserstoffe;
 
+124
+
 ABl. L 104 vom 8.4.2004, S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 907/2006
 der Kommission vom 20. Juni 2006 (ABl. L 168 vom 21.6.2006, S. 5). Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für
@@ -5577,9 +5947,11 @@ Chemikalien, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unte
 der Internetadresse www.cheminfo.ch abgerufen werden.
 125 International Union of Pure and Applied Chemistry
 
-80
+83
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
+
+Schutz des ökologischen Gleichgewichts
 
 i.
 
@@ -5596,8 +5968,6 @@ Nitrilotriessigsäure (NTA, CAS-Nr. 139-13-9) und deren Salze;
 l.
 
 Seife;
-
-814.81
 
 m. Zeolithe;
 n.
@@ -5672,11 +6042,11 @@ Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
 geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
 128 SR 813.11
 
-81
+84
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 5 Bei Textilwaschmitteln müssen Anschrift, E-Mail-Adresse, soweit vorhanden, und
 Telefonnummer, unter denen das Datenblatt über Inhaltsstoffe nach Ziffer 5 erhältlich ist, angegeben werden.
@@ -5714,8 +6084,6 @@ gestellten Daten vertraulich behandeln und dürfen sie nur für medizinische Zwe
 verwenden.
 4 Das Datenblatt über Inhaltsstoffe muss folgende Angaben enthalten:
 
-82
-
 a.
 
 Name des Textilwaschmittels;
@@ -5734,13 +6102,14 @@ alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil
 – 0,1 % oder darüber jedoch weniger als 1 %
 – unter 0,1 %;
 
+85
+
 814.81
-
-Chemikalien-Risikoreduktions-Verordnung
-
 d.
 
 6
+
+Schutz des ökologischen Gleichgewichts
 
 für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
 CAS-Nummer und, falls verfügbar, die INCI129-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
@@ -5786,6 +6155,8 @@ Nr. 648/2004 festgelegten Kriterien.
 129
 130
 
+86
+
 a.
 
 die Verbote nach Ziffer 2 Absatz 1 Buchstaben f, g und h;
@@ -5801,11 +6172,9 @@ die Bestimmungen über das Datenblatt nach Ziffer 5.
 International Nomenclature of Cosmetic Ingredients.
 SR 813.12
 
-83
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Textilwaschmittel, die Tenside nach Ziffer 2 Absatz 1 Buchstabe g enthalten und
 
@@ -5827,11 +6196,12 @@ ein Gesuch um eine Ausnahme nach Ziffer 6 Absatz 5 gestellt wurde.
 
 Behörde über den Antrag auf Genehmigung einer Ausnahme.
 
-84
-
-Chemikalien-Risikoreduktions-Verordnung
+87
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2.2131
 (Art. 3)
 
@@ -5912,6 +6282,8 @@ Verbote
 gebracht werden, wenn sie enthalten:
 131
 
+88
+
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I der V vom
 13. Febr. 2008 (AS 2008 561), Anhang Ziff. 2 der V vom 14. Jan. 2009 (AS 2009 401),
 Ziff. I der V des BAFU vom 19. Okt. 2009 (AS 2009 5429), Ziff. I 6 der V vom
@@ -5920,11 +6292,9 @@ und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2016 (AS 2015
 Die Berichtigung vom 20. Juni 2017 betrifft nur den französischen und italienischen Text
 (AS 2017 3541).
 
-85
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 a.
 
@@ -5987,13 +6357,13 @@ der Kommission vom 25. Juni 2009 (ABl. L 164 vom 26.6.2009, S. 3). Die Texte der
 diesem Anhang erwähnten Rechtsakte der EU können bei der Anmeldestelle für Chemikalien, 3003 Berngegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.cheminfo.ch abgerufen werden.
 133 International Union of Pure and Applied Chemistry.
 
-86
+89
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Besondere Kennzeichnung
 
@@ -6108,16 +6478,18 @@ d.
 
 Duftstoffe.
 
-3bis Soweit eine INCI-Bezeichnung134 existiert, sind Konservierungsmittel entsprechend dieser anzugeben.
+3bis Soweit eine INCI-Bezeichnung134 existiert, sind Konservierungsmittel entspre-
+
+chend dieser anzugeben.
 134
+
+90
 
 International Nomenclature of Cosmetic Ingredients.
 
-87
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4 Werden allergene Duftstoffe, die im Stoffverzeichnis von Anhang III der Verord-
 
@@ -6169,11 +6541,11 @@ Verordnung (EG) Nr. 1223/2009 des Europäischen Parlaments und des Rates vom
 geändert durch Verordnung (EU) Nr. 358/2014, ABl. L 107 vom 10.4.2014, S. 5.
 136 SR 813.11
 
-88
-
-Chemikalien-Risikoreduktions-Verordnung
+91
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Herstellerinnen haben zudem das Datenblatt über Inhaltsstoffe auf Anfrage unverzüglich und kostenlos Ärzten sowie ihren Hilfspersonen, die an die berufliche
 Schweigepflicht gebunden sind, für medizinische Zwecke zur Verfügung zu stellen.
@@ -6234,15 +6606,15 @@ im Verzeichnis von Anhang V der Verordnung (EG) Nr. 648/2004 aufgeführt sind:
 138
 139
 
+92
+
 International Nomenclature of Cosmetic Ingredients
 SR 813.12
 SR 812.213
 
-89
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Name (IUPAC
 Nomenklatur)
@@ -6320,22 +6692,20 @@ gelten nicht für Geschirrspülmittel für Maschinen, die im Haushalt verwendet 
 
 Geschirrspülmitteln für Maschinen, die im Haushalt verwendet und nach
 Absatz 5 in Verkehr gebracht werden, muss in der Gebrauchsanweisung für das
-
-90
-
-Chemikalien-Risikoreduktions-Verordnung
-
-814.81
-
-Geschirrspülmittel die Dosierung so angegeben werden, dass bei ihrer Einhaltung
-pro Waschgang nicht mehr als 2,5 g Phosphor verbraucht werden.
-
-91
+93
 
 814.81
 
 Schutz des ökologischen Gleichgewichts
 
+Geschirrspülmittel die Dosierung so angegeben werden, dass bei ihrer Einhaltung
+pro Waschgang nicht mehr als 2,5 g Phosphor verbraucht werden.
+
+94
+
+Chemikalien-Risikoreduktions-Verordnung
+
+814.81
 Anhang 2.3140
 (Art. 3)
 
@@ -6380,17 +6750,17 @@ gut sichtbar, leserlich und unverwischbar sein.
 
 140
 
-92
-
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
 gemäss Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
 
-Chemikalien-Risikoreduktions-Verordnung
+95
+
+814.81
 
 2
 2.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Cyclohexan
 Besondere Kennzeichnung
@@ -6449,14 +6819,14 @@ Verwendung».
 
 abgefasst, gut sichtbar, leserlich und unverwischbar sein.
 
-93
+96
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 4
 4.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Ozonschichtabbauende und in der Luft stabile Stoffe
 Verbote
@@ -6510,8 +6880,6 @@ nung (EU) Nr. 517/2014142 aufgeführt sind, müssen mit folgenden Angaben gekenn
 141
 142
 
-94
-
 a.
 
 Aufschrift: «Enthält fluorierte Treibhausgase»;
@@ -6530,9 +6898,11 @@ Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung
 (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
 
-Chemikalien-Risikoreduktions-Verordnung
+97
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Die Aufschrift nach Absatz 1 muss in mindestens zwei Amtssprachen abgefasst,
 
@@ -6619,13 +6989,13 @@ Verwertung
 
 Der Kanton kann von Inhaberinnen halogenierter Lösungsmittelabfälle und von
 Betrieben, die solche Abfälle zur Entsorgung entgegennehmen, verlangen, dass sie:
-95
+98
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 a.
 
@@ -6657,14 +7027,14 @@ Fassung vom 7. November 2012 zulässig.
 143
 144
 
-96
-
 AS 2012 6161
 SR 0.814.011
 
+99
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2.4145
 (Art. 3)
@@ -6744,10 +7114,10 @@ eingeführt werden, wenn jeder Wirkstoff, der in dem Holzschutzmittel enthalten 
 zur Verwendung in der Produktart 8 aufgeführt ist:
 a.
 
+145
+
 in der Liste der notifizierten Wirkstoffe nach Artikel 9 Absatz 1 Buchstabe d
 in Verbindung mit Absatz 2 Buchstabe b und Absatz 3 VBP; oder
-
-145
 
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
@@ -6755,14 +7125,15 @@ vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
 V vom 17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
 146 SR 813.12
 
-97
+100
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
+
 b.
 
 1.3
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 in Anhang 1 Liste I oder Anhang 2 Liste IA VBP und die dort festgelegten
 Bedingungen einhält.
@@ -6826,13 +7197,13 @@ Als Schutzmittel gelten:
 
 147
 
-98
-
 SR 813.11
 
-Chemikalien-Risikoreduktions-Verordnung
+101
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -6908,11 +7279,11 @@ Antifoulings sind verboten.
 
 Bestimmungen von Anhang 1.14.
 
-99
+102
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 4bis 148 ...
 5
@@ -6976,14 +7347,14 @@ Holzschutzmitteln behandelt worden ist, welche die in Ziffer 1.3 Absatz 1 Buchst
 a.
 148
 
-100
-
 Hang- und Lawinenverbauungen ausserhalb von Wohnsiedlungen;
 In Kraft ab 1. Dez. 2020 (AS 2019 1495).
 
-Chemikalien-Risikoreduktions-Verordnung
+103
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -7002,12 +7373,11 @@ e.
 andere Anlagen, die einen den Anlagen nach den Buchstaben a–d vergleichbaren Zweck haben und die ausserhalb von Wohnsiedlungen errichtet werden; das BAFU erlässt nach Anhörung der betroffenen Bundesämter für die
 Vollzugsbehörden Empfehlungen.
 
-101
+104
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.5149
 (Art. 3)
 
@@ -7083,11 +7453,11 @@ vom 7. Nov. 2012 (AS 2012 6161), Anhang 9 Ziff. 1 der Direktzahlungsverordnung v
 150 SR 814.201
 151 Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
 
-102
-
-Chemikalien-Risikoreduktions-Verordnung
+105
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 3 Für die Verwendung von Pflanzenschutzmitteln in den Zonen S2 und Sh von
 Grundwasserschutzzonen gilt die Pflanzenschutzmittelverordnung vom 12. Mai
@@ -7121,8 +7491,6 @@ welche die Umwelt weniger belasten, erteilt die zuständige kantonale Behörde i
 Abweichung vom Verbot nach Ziffer 1.1 Absatz 1 Buchstabe d eine Bewilligung
 nach den Artikeln 4–6 für die Anwendung von Pflanzenschutzmitteln:
 
-152
-
 a.
 
 zur Behandlung von Holz im Wald, von dem in der Folge von Naturereignissen Waldschäden ausgehen können, und gegen die Erreger von Waldschäden selbst, wenn dies für die Erhaltung des Waldes unerlässlich ist;
@@ -7136,13 +7504,15 @@ sofern das Holz nicht rechtzeitig abgeführt werden kann, diese Plätze nicht
 in den Zonen S1, S2 und Sh von Grundwasserschutzzonen liegen und wirksame Massnahmen gegen das Versickern und das Abschwemmen der Mittel
 getroffen werden;
 
+152
+
+106
+
 SR 916.161
 
-103
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 c.
 
@@ -7200,13 +7570,13 @@ Angaben enthalten: «Die Verwendung auf Dächern und Terrassen, auf Lagerplätze
 auf und an Strassen, Wegen und Plätzen, auf Böschungen und Grünstreifen entlang
 von Strassen und Gleisanlagen ist verboten». Sie muss in mindestens 2 Amtssprachen abgefasst, gut sichtbar, leserlich und unverwischbar sein.
 
-104
+107
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Rückgabepflicht
 
@@ -7217,11 +7587,11 @@ vorgesehenen Sammelstelle übergeben.
 2 Kleinmengen von Pflanzenschutzmitteln müssen unentgeltlich zurückgenommen
 werden.
 
-105
+108
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.6153
 (Art. 3)
@@ -7294,11 +7664,11 @@ der V vom 4. Nov. 2015 (AS 2015 4791), Anhang 6 Ziff. 11 der Abfallverordnung vo
 1. Jan. 2019 (AS 2018 4205). Die Berichtigung vom 7. Mai 2019 betrifft nur den französischen Text (AS 2019 1339).
 154 SR 916.171
 
-106
+109
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Schadstoff
 
@@ -7360,8 +7730,6 @@ Trockensubstanz
 Cadmium (Cd) in Phosphordüngern mit
 einem Phosphorgehalt von mehr als 1 Prozent
 
-Phosphor (P)
-
 50
 
 Chrom (Cr)
@@ -7372,11 +7740,13 @@ Vanadium (V)
 
 4000
 
-107
+110
+
+Phosphor (P)
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 2.2.3 Organisch-mineralische Dünger
 Der Schadstoffgehalt von organisch-mineralischen Düngern darf die Grenzwerte der
@@ -7453,14 +7823,14 @@ I-TEQ = Internationale Toxizitätsäquivalente
 3 Mineralische Recyclingdünger mit zurückgewonnenem Stickstoff oder Kalium
 dürfen die Grenzwerte für Recyclingdünger nach Ziffer 2.2.1 nicht überschreiten.
 
-108
+111
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 3
 3.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Verwendung
 Grundsätze
@@ -7521,11 +7891,11 @@ ohne Abfluss
 1 Rückstände aus nichtlandwirtschaftlichen Abwasserreinigungsanlagen mit höchs-
 
 tens 200 Einwohnerwerten und aus nichtlandwirtschaftlichen Abwassergruben ohne
-109
+112
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 Abfluss dürfen mit Bewilligung der kantonalen Behörde ausserhalb von Grundwasserschutzzonen auf Futterflächen in weit abgelegenen oder verkehrstechnisch
 schlecht erschlossenen Gebieten verwendet werden.
@@ -7588,14 +7958,14 @@ Abständen in einer Menge von höchstens 20 m3 pro ha ausgebracht werden dürfen
 155
 156
 
-110
-
 SR 814.201
 Das Merkblatt kann bei Agridea, 8315 Lindau, bezogen werden.
 
-Chemikalien-Risikoreduktions-Verordnung
+113
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 wenn aufgrund der Bodenbeschaffenheit gewährleistet ist, dass keine pathogenen
 Mikroorganismen in die Grundwasserfassung oder -anreicherungsanlage gelangen.
@@ -7632,11 +8002,11 @@ werten nach Ziffer 2.2.1 Absatz 3 und sorgen dafür, dass Kompost und Gärgut ni
 abgegeben werden, wenn durch deren Verwendung die Fruchtbarkeit des Bodens
 gefährdet werden kann.
 
-111
+114
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.7157
 (Art. 3)
@@ -7699,8 +8069,6 @@ a.
 
 157
 
-112
-
 auf Nationalstrassen, wenn:
 1. die Ausbringung der Sole maschinell mit der Sole- oder mit der Feuchtsalztechnik erfolgt, und
 2. ihr gelöster organischer Kohlenstoff (DOC) biologisch leicht abbaubar
@@ -7709,9 +8077,11 @@ ist und dessen Massengehalt bei Verwendung der Soletechnik
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft seit 1. Sept. 2015
 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
+115
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 20 Gramm je Kilogramm Sole und bei Verwendung der Feuchtsalztechnik 10 Gramm je Kilogramm Feuchtsalz nicht übersteigt;
 b.
@@ -7752,11 +8122,11 @@ nur bei kritischen Wetterlagen und nur auf Nationalstrassen sowie an exponierten
 
 gelegt wird, wann, wo und wie Auftaumittel verwendet werden oder andere Verfahren zur Bekämpfung von Glatteis und Schneeglätte zum Einsatz kommen.
 
-113
+116
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.8158
 (Art. 3)
@@ -7807,6 +8177,8 @@ Gegenständen, die mit Anstrichfarben oder Lacken nach Buchstabe a behandelt sin
 
 2 Das Verbot nach Ziffer 2 Absatz 2 gilt vorbehältlich Anhang 1.17 nicht für:
 
+158
+
 a.
 
 die Einfuhr von Anstrichfarben und Lacken zur Behandlung von Gegenständen, die in vollem Umfang ausgeführt werden;
@@ -7815,19 +8187,16 @@ b.
 
 die Einfuhr von Gegenständen, wenn diese im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt werden;
 
-158
-
-114
-
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161) und Ziff. II Abs. 2 der V vom 1. Juli 2015, in Kraft
 seit 1. Sept. 2015 (AS 2015 2367).
 
-Chemikalien-Risikoreduktions-Verordnung
-
-c.
+117
 
 814.81
+c.
+
+Schutz des ökologischen Gleichgewichts
 
 das Inverkehrbringen von Anstrichfarben und Lacken für die Behandlung
 der in Absatz 3 genannten Gegenstände.
@@ -7844,12 +8213,11 @@ Elektronikgeräten sowie Bauteilen solcher Geräte und Fahrzeuge.
 Bleihaltige Anstrichfarben und Lacke sowie damit behandelte Gegenstände dürfen
 durch die Herstellerin noch bis zum 31. Juli 2006 in Verkehr gebracht werden.
 
-115
+118
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.9159
 (Art. 3)
 
@@ -7890,10 +8258,10 @@ Verbote
 
 a.
 
-159
-
 die Herstellung und das Inverkehrbringen durch die Herstellerin von cadmiumhaltigen Kunststoffen, wenn ihr Cadmium-Gehalt 0,01 Massenprozent
 des Kunststoffs oder mehr beträgt;
+
+159
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161),
@@ -7912,11 +8280,11 @@ Richtlinie 74/150/EWG, ABl. L 171 vom 9.7.2003, S. 1; zuletzt geändert durch Ri
 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie 92/61/EWG des Rates, ABl. L 124 vom 9.5.2002, S. 1; zuletzt
 geändert durch Verordnung (EG) Nr. 1137/2008, ABl. L 311 vom 21.11.2008, S. 1.
 
-116
-
-Chemikalien-Risikoreduktions-Verordnung
+119
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -7961,15 +8329,15 @@ kommt. Dies gilt insbesondere für:
 – Uhrenarmbänder, Armbänder, Masken, Stirnbänder;
 f.
 
+120
+
 das Inverkehrbringen und die Verwendung von Acrylamid (CAS-Nr. 79-06-1)
 sowie von Stoffen und Zubereitungen mit einem Massengehalt von 0,1 Prozent
 oder mehr Acrylamid für Abdichtungsanwendungen wie Injektion, Verpressung, Verfugung oder Verguss.
 
-117
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 1bis Die Prüf- und Analysemethoden für die Bestimmung der Grenzwerte nach
 Absatz 1 Buchstaben d und e richten sich nach Anhang XVII Eintrag 50 der Verordnung (EG) Nr. 1907/2006163.
@@ -8003,9 +8371,9 @@ wird und vollständig mit einer Schicht von neu hergestelltem PVC
 
 a.
 
-163
-
 nach dem Stand der Technik die nötige Wärmedämmung mit anderen Materialien nicht möglich ist;
+
+163
 
 Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
 18. Dezember 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe,
@@ -8016,11 +8384,11 @@ Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtl
 Verordnung (EU) 2015/326, ABl. L 58 vom 3.3.2015, S. 43.
 164 SR 817.02
 
-118
-
-Chemikalien-Risikoreduktions-Verordnung
+121
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -8077,11 +8445,11 @@ sein:
 
 oder mehr beträgt, und die für die Abgabe an die breite Öffentlichkeit bestimmt sind,
 müssen mit folgender Aufschrift versehen sein: «Bei Personen, die bereits für Diisocyanate sensibilisiert sind, kann der Umgang mit diesem Produkt allergische Reaktionen auslösen. – Bei Asthma, ekzematösen Hauterkrankungen oder Hautproblemen
-119
+122
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 Kontakt, einschließlich Hautkontakt, mit dem Produkt vermeiden. – Das Produkt
 nicht bei ungenügender Lüftung verwenden oder Schutzmaske mit entsprechendem
@@ -8119,6 +8487,9 @@ Schaumstoffen enthalten sind.
 1 Das Einfuhrverbot nach Ziffer 2 Absatz 1 Buchstabe b gilt nicht für die Einfuhr
 
 von:
+
+165
+
 a.
 
 Kühlgeräten, Wassererwärmern und Warmwasserspeichern mit Schaumstoffen, die teilweise halogenierte Fluorchlorkohlenwasserstoffe (Anhang 1.4)
@@ -8135,15 +8506,13 @@ c.
 Integralschaumstoffen, die mit teilweise halogenierten Fluorchlorkohlenwasserstoffen hergestellt worden sind und Sicherheitszwecken dienen, wenn
 sie vor dem 1. Januar 2000 hergestellt worden sind.
 
-165
-
-120
-
 SR 930.111
 
-Chemikalien-Risikoreduktions-Verordnung
+123
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Das Verwendungsverbot nach Ziffer 2 Absatz 1 Buchstabe c gilt nicht für die
 
@@ -8161,12 +8530,11 @@ hergestellt worden sind.
 5 Das Verbot nach Ziffer 2 Absatz 1 Buchstabe ebis gilt nicht für das Inverkehrbringen von Gegenständen, die vor dem 1. September 2016 erstmals in Verkehr gebracht
 worden sind.
 
-121
+124
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.10166
 (Art. 3)
 
@@ -8217,8 +8585,6 @@ und einer Anlagenauslegung gemäss dem Stand der Technik.170
 169
 170
 
-122
-
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V
 vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Juli 2015
 (AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit 1. Juni 2019
@@ -8228,12 +8594,14 @@ In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 
-Chemikalien-Risikoreduktions-Verordnung
+125
+
+814.81
 
 2
 2.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Herstellung, Inverkehrbringen, Ein- und Ausfuhr
 Verbote
@@ -8305,14 +8673,14 @@ c.
 Industriekälteanlagen für die Prozesskühlung und alle anderen Kühlanwendungen:
 1. mit einer Kälteleistung von mehr als 400 kW, oder
 
-123
+126
 
-814.81
-
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 2.
 3.
+
+814.81
 
 wenn bei einer Kälteleistung von höchstens 100 kW das verwendete in
 der Luft stabile Kältemittel ein Treibhauspotenzial von mehr als 2100
@@ -8348,6 +8716,9 @@ Ziffer 2.1 Absatz 3.
 6 Verboten ist das Inverkehrbringen von Anlagen mit luftgekühltem Verflüssiger
 und einer Kälteleistung von mehr als 100 kW, wenn sie:
 
+171
+172
+
 a.
 
 pro kW Kälteleistung enthalten:
@@ -8370,17 +8741,14 @@ Luftwärmeaustauscher verfügen, und pro kW Kälteleistung mehr als 0,37 kg
 eines in der Luft stabilen Kältemittels mit einem Treibhauspotenzial von
 mehr als 1900 enthalten.
 
-171
-172
-
-124
-
 In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 
-Chemikalien-Risikoreduktions-Verordnung
+127
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 7 Verboten ist das Inverkehrbringen von Anlagen für die Plus-, Minus- oder kombi-
 
@@ -8457,14 +8825,14 @@ werden, wenn sie nicht umgebaut werden und ihr Standort nicht verändert wird.
 a.
 173
 
+128
+
 nach dem Stand der Technik ein Ersatz fehlt;
 In Kraft seit 1. Jan. 2020 (AS 2019 1495).
 
-125
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 b.
 
@@ -8541,11 +8909,11 @@ www.snv.ch.
 175 Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
 
-126
-
-Chemikalien-Risikoreduktions-Verordnung
+129
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Für Geräte und Anlagen, die Kältemittel enthalten oder enthalten werden, die in
 Anhang I der Verordnung (EU) Nr. 517/2014176 aufgeführt sind, muss die Kennzeichnung folgende Angaben enthalten:
@@ -8607,9 +8975,6 @@ Sorgfaltspflicht
 Wer mit Kältemitteln oder mit Geräten oder Anlagen, die Kältemittel enthalten,
 umgeht oder solche verwendet, muss dafür sorgen, dass die Kältemittel die Umwelt
 nicht gefährden können, insbesondere:
-
-176
-
 a.
 
 indem Emissionen dieser Kältemittel vermieden werden; und
@@ -8618,15 +8983,17 @@ b.
 
 indem die vorschriftsgemässe Entsorgung von Abfällen solcher Stoffe sichergestellt wird.
 
+176
+
+130
+
 Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom
 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG)
 Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
 
-127
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 3.2
 Nachfüllen von ozonschichtabbauenden Kältemitteln
@@ -8697,13 +9064,13 @@ enthalten, müssen dafür sorgen, dass ein Wartungsheft geführt wird.
 stehen.
 177
 
-128
-
 AS 2015 2367
 
-Chemikalien-Risikoreduktions-Verordnung
+131
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 3 Im Wartungsheft muss die Fachperson, welche die Arbeiten durchführt, nach
 jedem Eingriff oder jeder Wartung am Gerät oder an der Anlage folgende Angaben
@@ -8781,13 +9148,13 @@ genommen hat oder in Betrieb nimmt, mit.
 
 sichtbar, leicht lesbar und dauerhaft auf der Anlage anzubringen.
 
-129
+132
 
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 5.2
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Ausnahmen
 
@@ -8798,6 +9165,9 @@ Nicht nach Ziffer 5.1 zu melden sind Anlagen, die der Landesverteidigung dienen.
 Empfehlungen
 
 Das BAFU erlässt Empfehlungen:
+
+7
+
 a.
 
 zum Stand der Technik nach Ziffer 2.2 Absätzen 2–4 und 6–8;
@@ -8809,8 +9179,6 @@ zur Dichtigkeitskontrolle nach Ziffer 3.4;
 c.
 
 zum Wartungsheft nach Ziffer 3.5.
-
-7
 
 Übergangsbestimmungen
 
@@ -8841,15 +9209,15 @@ zum 31. Dezember 2029.
 179
 180
 
-130
-
 AS 2005 2917
 SR 0.814.011
 AS 2011 113
 
+133
+
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2.11181
 (Art. 3)
@@ -8897,9 +9265,6 @@ die solche Löschmittel enthalten, sind verboten.
 Ausnahmen
 
 Die Verbote nach Ziffer 2.1 gelten nicht:
-
-181
-
 a.
 
 für die Abgabe zum Zwecke der Verwertung;
@@ -8912,19 +9277,22 @@ c.
 
 für die Wiedereinfuhr von Löschmitteln, die nachweislich für die Verwertung ausgeführt worden sind;
 
+181
+
+134
+
 Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 2 der V
 vom 1. Juli 2015 (AS 2015 2367) und Ziff. I der V vom 17. April 2019, in Kraft seit
 1. Juni 2019 (AS 2019 1495).
 
-131
+Chemikalien-Risikoreduktions-Verordnung
 
-814.81
 d.
 
 3
 3.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 wenn die Sicherheit von Personen in Flugzeugen, in Spezialfahrzeugen der
 Armee oder in Atomanlagen nach dem Stand der Technik der Brandverhütung ohne den Einsatz ozonschichtabbauender oder in der Luft stabiler
@@ -8970,6 +9338,8 @@ Ausfuhrbewilligung
 einreichen.
 2 Das Gesuch muss enthalten:
 
+182
+
 a.
 
 den Namen und die Adresse der Gesuchstellerin;
@@ -8986,16 +9356,13 @@ zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
 3. den Namen und die Adresse der vorherigen Inhaberin,
 4. die vorgesehene Ausfuhrmenge in Kilogramm,
 5. die Bestätigung nach Absatz 3 Buchstabe b.
-
-182
-
-132
-
 SR 632.10
 
-Chemikalien-Risikoreduktions-Verordnung
+135
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 3 Eine Ausfuhrbewilligung wird erteilt, wenn:
 
@@ -9050,20 +9417,20 @@ die sachgerechte Entsorgung ozonschichtabbauender Löschmittel.
 186
 187
 
+136
+
 SR 0.814.021
 SR 0.814.021.1
 SR 0.814.021.2
 SR 0.814.021.3
 SR 0.814.021.4
 
-133
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6
 6.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Geräte und Anlagen mit ozonschichtabbauenden
 oder in der Luft stabilen Löschmitteln
@@ -9154,13 +9521,13 @@ der Art der Behandlung.
 3 Wer ozonschichtabbauende Löschmittel ausführt, muss dem BAFU spätestens bei
 
 der Ausfuhr die ausgeführte Menge bekanntgeben.
-134
+137
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 8
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Besondere Kennzeichnung
 
@@ -9205,12 +9572,11 @@ vom 20.5.2014, S. 195.
 189 SR 0.814.011
 190 AS 2011 113
 
-135
+138
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.12191
 (Art. 3)
 
@@ -9281,19 +9647,18 @@ a.
 
 191
 
-136
-
 Vinylchlorid enthalten; oder
 
 Fassung gemäss Ziff. II Abs. 2 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt gemäss Anhang Ziff. 3 der Lebensmittel- und Gebrauchsgegenständeverordnung vom
 16. Dez. 2016 (AS 2017 283) und Ziff. I der V vom 17. April 2019, in Kraft seit
 1. Juni 2019 (AS 2019 1495).
 
-Chemikalien-Risikoreduktions-Verordnung
-
-b.
+139
 
 814.81
+b.
+
+Schutz des ökologischen Gleichgewichts
 
 Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG192 oder Anhang III der Verordnung (EG) Nr. 1272/2008193 wie folgt gekennzeichnet werden müssen:
 1. R23, R26, oder
@@ -9360,11 +9725,11 @@ und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008,
 S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV)
 genannten Fassung.
 
-137
+140
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Das BAFU kann im Einvernehmen mit dem BAG einer Herstellerin auf begründe-
 
@@ -9406,14 +9771,15 @@ im Inland und Ausfuhr sowie nach Verwendungszwecken.
 
 194
 
-138
-
 Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40;
 zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
 
-Chemikalien-Risikoreduktions-Verordnung
+141
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2.13
 (Art. 3)
 
@@ -9453,13 +9819,13 @@ nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985195.
 
 195
 
-SR 814.318.142.1
+142
 
-139
+SR 814.318.142.1
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.14196
 (Art. 3)
@@ -9494,6 +9860,8 @@ Verbote
 gebracht noch zu privaten Zwecken eingeführt werden.
 2 Verboten ist zudem die Verwendung von:
 
+3
+
 a.
 
 schadstoffhaltigen Kondensatoren mit mehr als 1 kg Gesamtgewicht;
@@ -9501,8 +9869,6 @@ schadstoffhaltigen Kondensatoren mit mehr als 1 kg Gesamtgewicht;
 b.
 
 schadstoffhaltigen Transformatoren.
-
-3
 
 Überwachung
 
@@ -9524,11 +9890,12 @@ Bereinigt gemäss Ziff. I 6 der V vom 10. Dez. 2010, in Kraft seit 1. Febr. 2011
 (AS 2011 113).
 197 SR 734.27
 
-140
-
-Chemikalien-Risikoreduktions-Verordnung
+143
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
+
 Anhang 2.15198
 (Art. 3)
 
@@ -9592,11 +9959,11 @@ II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161), Ziff. II Abs. 2 der V vom 1. Ju
 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in
 diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
-141
+144
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 2 Gerätebatterien einschliesslich derjenigen, die in Geräten enthalten sind, dürfen
 
@@ -9654,11 +10021,11 @@ von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbar
 Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren,
 ABl. L 313 vom 30.11.2010, S. 3.
 
-142
-
-Chemikalien-Risikoreduktions-Verordnung
+145
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 5 Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzeichens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung
 (EU) Nr. 1103/2010.
@@ -9715,16 +10082,16 @@ Verbraucherinnen, Händlerinnen und Betreiberinnen von Sammlungen oder Sammelste
 
 202
 
+146
+
 SR 814.610
 
-143
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 6
 6.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Vorgezogene Entsorgungsgebühr und Meldepflicht
 Gebührenpflicht
@@ -9785,11 +10152,11 @@ elektronischer Form zur Verfügung. Sie leitet dem BAFU die eingegangenen Meldun
 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen zur Entgegennahme
 von Batterien berechtigt sind, müssen der Organisation nach deren Vorgaben jähr-
 
-144
-
-Chemikalien-Risikoreduktions-Verordnung
+147
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 lich bis zum 30. April die Mengen der in der Schweiz zurückgenommenen und von
 ihnen im Vorjahr verwerteten oder zur Entsorgung exportierten Batterien melden.
@@ -9857,11 +10224,11 @@ Batterien ausüben.
 2 Das BAFU schliesst mit der Organisation jeweils für längstens fünf Jahre einen
 Vertrag ab. Dieser regelt insbesondere den Anteil der Gebühr, den die Organisation
 
-145
+148
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 für ihre eigenen Tätigkeiten beanspruchen darf, sowie die Voraussetzungen und
 Folgen einer vorzeitigen Vertragsauflösung.
@@ -9928,13 +10295,13 @@ eine Gebührenverfügung.
 
 rechtspflege.
 
-146
+149
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 7
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmungen
 
@@ -9989,12 +10356,11 @@ worden sind.
 3 Die Gebührenpflicht nach Ziffer 6.1 gilt nicht für die vor dem 1. Januar 2012 in
 Verkehr gebrachten Batterien mit einem Gewicht über 5 kg.
 
-147
+150
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.16203
 (Art. 3)
 
@@ -10031,17 +10397,18 @@ Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 
 203
 
-148
-
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
 10. Dez. 2010 (AS 2011 113), Ziff. II Abs. 3 der V vom 7. Nov. 2012 (AS 2012 6161),
 Ziff. II Abs. 2 der V vom 1. Juli 2015 (AS 2015 2367), Ziff. I der V des BAFU vom
 27. Okt. 2016 (AS 2016 4051), Ziff. I der V vom 25. Okt. 2017 (AS 2017 5963) und
-Ziff. I der V des BAFU vom 27. Sept. 2018, in Kraft seit 1. Nov. 2018 (AS 2018 3519).
+Ziff. I der V des BAFU vom 27. Sept. 2018 (AS 2018 3519) und vom 29. Sept. 2020, in
+Kraft seit 1. Nov. 2020 (AS 2020 4315).
 
-Chemikalien-Risikoreduktions-Verordnung
+151
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den
 
@@ -10099,11 +10466,11 @@ Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die
 Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie
 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
 
-149
+152
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -10162,6 +10529,9 @@ Ersatzteile für cadmierte Gegenstände.
 3 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
 nahmen für weitere Gegenstände zulassen, wenn:
+
+3
+
 a.
 
 nach dem Stand der Technik ein nicht cadmierter Ersatz fehlt; und
@@ -10169,8 +10539,6 @@ nach dem Stand der Technik ein nicht cadmierter Ersatz fehlt; und
 b.
 
 die aufgebrachte Menge Cadmium nicht höher ist als für die bestimmungsgemässe Verwendung des Gegenstandes nötig.
-
-3
 
 Cadmium in verzinkten Gegenständen
 
@@ -10184,11 +10552,11 @@ der beim Verzinken verwendeten Lösung oder Schmelze nicht überschritten wird.
 
 eingeführt werden, wenn der Cadmiumgehalt des aufgebrachten Zinks den Höchstwert nach Absatz 1 überschreitet.
 
-150
-
-Chemikalien-Risikoreduktions-Verordnung
+153
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 4 Absatz 3 gilt nicht für die Einfuhr von verzinkten Gegenständen, wenn sie im
 
@@ -10234,11 +10602,11 @@ behandelten Gegenständen, Holzwerkstoffen sowie Elektro- und Elektronikgeräten
 die Blei oder Bleiverbindungen enthalten, gelten Ziffer 4 sowie die Anhänge 2.8,
 2.17 und 2.18.
 
-151
+154
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 3ter.3 Verhältnis zur Lebensmittel- und
 Gebrauchsgegenständeverordnung vom 16. Dezember 2016207
@@ -10292,6 +10660,9 @@ Zink-Kohle-Gerätebatterien und Knopfzellen.
 
 2 Zusätzlich ausgenommen vom Verbot nach Ziffer 3ter.2 Absatz 1 sind:
 
+207
+208
+
 a.
 
 nicht beschichtete bleihaltige Gegenstände, wenn die Freisetzungsrate von
@@ -10304,20 +10675,17 @@ beschichtete bleihaltige Gegenstände, wenn sie die Freisetzungsrate nach
 Buchstabe a nachweislich nicht überschreiten und die Beschichtung ausreicht, damit diese Rate für einen Zeitraum von mindestens zwei Jahren bei
 normalen oder vernünftigerweise vorhersehbaren Bedingungen der Verwendung des Gegenstandes nicht überschritten wird.
 
-207
-208
-
-152
-
 SR 817.02
 Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
 
-Chemikalien-Risikoreduktions-Verordnung
+155
+
+814.81
 
 4
 4.1
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Schwermetalle in Verpackungen
 Begriffe
@@ -10376,17 +10744,17 @@ Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
 209
 
+156
+
 ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten
 Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
 
-153
-
-814.81
+Chemikalien-Risikoreduktions-Verordnung
 
 5
 5.1
 
-Schutz des ökologischen Gleichgewichts
+814.81
 
 Schwermetalle in Fahrzeugen
 Begriffe
@@ -10444,16 +10812,16 @@ Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. Septemb
 und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1;
 zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
 212 Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September
-2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2017/2096, ABl. L 299 vom 16.11.2017, S. 24.
+2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2020/363, ABl. L 67 vom 5.3.2020, S. 119.
 213 Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
-154
+157
 
-Chemikalien-Risikoreduktions-Verordnung
+814.81
 
 5.5
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Anpassung der Ausnahmen und Kennzeichnung
 
@@ -10493,14 +10861,14 @@ dürfen.
 214
 215
 
-Siehe Fussnote zu Ziffer 5.3 Absatz 1.
-Siehe Fussnote zu Ziffer 5.3 Absatz 1.
+158
 
-155
+Siehe Fussnote zu Ziffer 5.3 Absatz 1.
+Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Anhang 2.17216
 (Art. 3)
@@ -10562,6 +10930,9 @@ sie im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausg
 2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
 nahmen von den Verboten nach Ziffer 2 zulassen, wenn:
+
+216
+
 a.
 
 Grenzwertüberschreitungen nicht auf den Sekundärrohstoff zurückzuführen
@@ -10572,29 +10943,26 @@ b.
 Holzwerkstoffe nicht mehr der aufgeführten Stoffe enthalten, als für die
 Herstellung aus technischen Gründen erforderlich oder für die bestimmungsgemässe Verwendung nötig ist.
 
-216
-
-156
-
 Bereinigt gemäss Ziff. I der V vom 13. Febr. 2008, in Kraft seit 1. März 2008
 (AS 2008 561).
 
-Chemikalien-Risikoreduktions-Verordnung
+159
+
+814.81
 
 4
 
-814.81
+Schutz des ökologischen Gleichgewichts
 
 Übergangsbestimmung
 
 Die Verbote nach Ziffer 2 treten am 1. August 2006 in Kraft.
 
-157
+160
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 2.18217
 (Art. 3)
 
@@ -10633,18 +11001,19 @@ ein Elektro- oder Elektronikgerät aus dem Ausland in die Schweiz in Verkehr bri
 217
 
 Eingefügt durch Ziff. II Abs. 1 der V vom 7. Nov. 2012 (AS 2012 6161). Bereinigt
-gemäss Ziff. I der V des BAFU vom 27. Okt. 2016 (AS 2016 4051) und Ziff. I der V vom
-17. April 2019, in Kraft seit 1. Juni 2019 (AS 2019 1495).
+gemäss Ziff. I der V des BAFU vom 27. Okt. 2016 (AS 2016 4051), Ziff. I der V vom
+17. April 2019 (AS 2019 1495) und Ziff. I der V des BAFU vom 29. Sept. 2020, in Kraft
+seit 1. Nov. 2020 (AS 2020 4315).
 218 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU)
 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017,
 S. 8.
 
-158
+161
 
 814.81
 
-Chemikalien-Risikoreduktions-Verordnung
+Schutz des ökologischen Gleichgewichts
 
 7 Als Händlerin gilt jede natürliche oder juristische Person in der Lieferkette, die ein
 Elektro- oder Elektronikgerät auf dem Markt bereitstellt, ausser der Herstellerin und
@@ -10713,15 +11082,15 @@ Benzylbutylphthalat (BBP)
 CAS-Nr. 85-68-7
 219
 
+162
+
 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
 (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
 
-159
-
 814.81
 
-Schutz des ökologischen Gleichgewichts
+Chemikalien-Risikoreduktions-Verordnung
 
 Nr.
 
@@ -10774,21 +11143,22 @@ Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische
 Unterlagen erstellt werden.
 4 Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI
 
-der Richtlinie 2011/65/EU222 entsprechen, hat die in diesem Anhang VI angegebe220
+der Richtlinie 2011/65/EU222 entsprechen, hat die in diesem Anhang VI angegebe-
+
+220
 
 Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur
 Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie
-(EU) 2018/742 des Europäischen Parlaments und des Rates, ABl. L 123 vom 18.5.2018,
-S. 112.
+(EU) 2020/366, ABl. L 67 vom 5.3.2020, S. 129.
 221 Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008
 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
 222 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-160
-
-Chemikalien-Risikoreduktions-Verordnung
+163
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 nen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
 5 Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen,
@@ -10832,11 +11202,11 @@ Ziffer 4.1 Absätze 1 und 2.
 2 Eine Bevollmächtigte nimmt die Aufgaben wahr, die im Auftrag der Herstellerin
 festgelegt sind. Der Auftrag muss der Bevollmächtigten gestatten, mindestens folgende Aufgaben wahrzunehmen:
 
-161
+164
+
+Chemikalien-Risikoreduktions-Verordnung
 
 814.81
-
-Schutz des ökologischen Gleichgewichts
 
 a.
 
@@ -10896,11 +11266,11 @@ diese Anforderungen erfüllt; sie hat die Herstellerin und die zuständige kanto
 Behörde darüber zu unterrichten.
 6 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
 
-von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmas162
-
-Chemikalien-Risikoreduktions-Verordnung
+von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmas165
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 snahmen ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen; sie hat unverzüglich die zuständige
 kantonale Behörde darüber zu unterrichten, wobei sie ausführliche Angaben macht,
@@ -10947,13 +11317,13 @@ b.
 sie nach harmonisierten Normen bewertet wurden, deren Fundstellen im
 Amtsblatt der Europäischen Union veröffentlicht worden sind.
 
-163
+166
 
 814.81
 
-6
+Chemikalien-Risikoreduktions-Verordnung
 
-Schutz des ökologischen Gleichgewichts
+6
 
 Kompetenzen des Bundesamtes für Umwelt (BAFU)
 
@@ -11006,9 +11376,6 @@ Gerät
 
 b.
 
-223
-224
-
 Datum
 
 medizinische Geräte
@@ -11038,6 +11405,9 @@ Richtlinie 2011/65/EU225)
 für die übrigen Elektro- und Elektronikgeräte, die in der Schweiz oder einem
 Mitgliedsstaat der EU oder der EFTA vor dem 1. Juli 2006 in Verkehr gebracht worden sind.
 
+223
+224
+
 Siehe Fussnote zu Ziffer 1 Absatz 1.
 Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003
 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss
@@ -11045,11 +11415,11 @@ zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und
 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
 225 Siehe Fussnote zu Ziffer 1 Absatz 1.
 
-164
-
-Chemikalien-Risikoreduktions-Verordnung
+167
 
 814.81
+
+Schutz des ökologischen Gleichgewichts
 
 2 Die Verbote nach Ziffer 2 Absatz 1 Nummern 7–10 gelten nicht:
 
@@ -11115,10 +11485,4 @@ vor dem 22. Juli 2019 in Verkehr gebracht und in Elektro- und Elektronikgeräten
 Diphenylether mit Ausnahme von Decabromdiphenylether enthalten, gilt Absatz 1
 Buchstabe a nicht.
 
-165
-
-814.81
-
-166
-
-Schutz des ökologischen Gleichgewichts
+168
