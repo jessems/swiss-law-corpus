@@ -3,181 +3,95 @@ jurisdiction: "BE"
 number: "224.11"
 title: "Dekret über die Organisation des Handelsregisters"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/120450/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21800"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Dekret über die Organisation des Handelsregisters
 
-224.11
-
-Dekret
-über die Organisation des Handelsregisters
-vom 16.03.1995 (Stand 01.09.2007)
+vom 16.03.1995 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 139 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches1),
+
+gestützt auf Artikel 139 des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1 *
-Organisation
-1
-Der Kanton Bern führt ein zentrales Handelsregister.
-Art. 2 *
-Sitz
-1
-Der Sitz des Handelsregisteramtes wird durch die Justiz-, Gemeinde- und Kirchendirektion festgelegt.
-Art. 3
-Leitung und Stellvertretung
-1
-Das Handelsregisteramt verfügt über *
-a
-eine Handelsregisterführerin oder einen Handelsregisterführer,
-b * eine bzw. einen oder mehrere Stellvertreterinnen oder Stellvertreter.
-2
-Die Handelsregisterführerin oder der Handelsregisterführer
-a
-b
-c
 
-sorgt für die Erfüllung der Aufgaben gemäss den gesetzlichen Bestimmungen über das Handelsregister;
-ist für die personellen, organisatorischen und administrativen Bereiche
-des Amtes verantwortlich;
-regelt mit Zustimmung der Justiz-, Gemeinde- und Kirchendirektion im
-Rahmen einer Geschäftsordnung die Aufgaben, Befugnisse und Verantwortung des Personals.
+###### Art. 1 \* Organisation
 
-Art. 4 *
-Ernennungsbehörde, Sprache
-1
-Ernennungsbehörde für die Handelsregisterführerin oder den Handelsregisterführer sowie deren Stellvertretung ist die Justiz-, Gemeinde- und Kirchendirektion.
-1)
+<sup>1</sup> Der Kanton Bern führt ein zentrales Handelsregister.
 
-BSG 211.1
-* Änderungstabellen am Schluss des Erlasses
-95-71
+###### Art. 2 \* Sitz
 
-224.11
+<sup>1</sup> Der Sitz des Handelsregisteramtes wird durch die Direktion für Inneres und Justiz festgelegt. \*
 
-2
+###### Art. 3 Leitung und Stellvertretung
 
-2
+<sup>1</sup> Das Handelsregisteramt verfügt über \*
 
-Die Handelsregisterführerin oder der Handelsregisterführer muss beide
-Amtssprachen beherrschen.
-Art. 5
-Personal und Einrichtung
-1
-Der Regierungsrat bewilligt im Rahmen der verfügbaren Kontingente die Stellen für das wissenschaftliche und administrative Personal.
-2
+- a eine Handelsregisterführerin oder einen Handelsregisterführer,
+- b \* eine bzw. einen oder mehrere Stellvertreterinnen und Stellvertreter.
 
-Der Kanton stellt die notwendigen Einrichtungen und Hilfsmittel zur Verfügung.
-Art. 6
-Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
-2
+<sup>2</sup> Die Handelsregisterführerin oder der Handelsregisterführer
 
-Das Inkrafttreten kann zeitlich gestaffelt erfolgen.
+- a sorgt für die Erfüllung der Aufgaben gemäss den gesetzlichen Bestimmungen über das Handelsregister;
+- b ist für die personellen, organisatorischen und administrativen Bereiche des Amtes verantwortlich;
+- c \* regelt mit Zustimmung der Direktion für Inneres und Justiz im Rahmen einer Geschäftsordnung die Aufgaben, Befugnisse und Verantwortung des Personals.
 
-Bern, 16. März 1995
+###### Art. 4 \* Ernennungsbehörde, Sprache
 
-Im Namen des Grossen Rates
-Der Präsident: Marthaler
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Ernennungsbehörde für die Handelsregisterführerin oder den Handelsregisterführer sowie deren Stellvertretung ist die Direktion für Inneres und Justiz. \*
 
-RRB 2348 vom 6. September 1995:
-Inkraftsetzung auf den 1. Januar 1997
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 4. Januar
-1996
+<sup>2</sup> Die Handelsregisterführerin oder der Handelsregisterführer muss beide Amtssprachen beherrschen.
 
-3
+###### Art. 5 Personal und Einrichtung
 
-224.11
+<sup>1</sup> Der Regierungsrat bewilligt im Rahmen der verfügbaren Kontingente die Stellen für das wissenschaftliche und administrative Personal.
+
+<sup>2</sup> Der Kanton stellt die notwendigen Einrichtungen und Hilfsmittel zur Verfügung.
+
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+<sup>2</sup> Das Inkrafttreten kann zeitlich gestaffelt erfolgen.
+
+Bern, 16. März 1995 Im Namen des Grossen Rates Der Präsident: Marthaler Der Staatsschreiber: Nuspliger
+
+RRB 2348 vom 6. September 1995: Inkraftsetzung auf den 1. Januar 1997 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 4. Januar 1996
 
 Änderungstabelle - nach Beschluss
-Beschluss
-16.03.1995
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
 
-Inkrafttreten
-01.01.1997
-01.09.2007
-01.09.2007
-01.09.2007
-01.09.2007
-01.09.2007
-
-Element
-Erlass
-Art. 1
-Art. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 1, b
-Art. 4
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-95-71
-07-73
-07-73
-07-73
-07-73
-07-73
-
-224.11
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 16.03.1995 | 01.01.1997 | Erlass | Erstfassung | 95-71 |
+| 28.03.2006 | 01.09.2007 | Art. 1 | geändert | 07-73 |
+| 28.03.2006 | 01.09.2007 | Art. 2 | geändert | 07-73 |
+| 28.03.2006 | 01.09.2007 | Art. 3 Abs. 1 | geändert | 07-73 |
+| 28.03.2006 | 01.09.2007 | Art. 3 Abs. 1, b | geändert | 07-73 |
+| 28.03.2006 | 01.09.2007 | Art. 4 | geändert | 07-73 |
+| 02.09.2020 | 01.11.2020 | Art. 2 Abs. 1 | geändert | 20-088 |
+| 02.09.2020 | 01.11.2020 | Art. 3 Abs. 1, b | geändert | 20-088 |
+| 02.09.2020 | 01.11.2020 | Art. 3 Abs. 2, c | geändert | 20-088 |
+| 02.09.2020 | 01.11.2020 | Art. 4 Abs. 1 | geändert | 20-088 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1
-Art. 2
-Art. 3 Abs. 1
-Art. 3 Abs. 1, b
-Art. 4
 
-Beschluss
-16.03.1995
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.03.1995 | 01.01.1997 | Erstfassung | 95-71 |
+| Art. 1 | 28.03.2006 | 01.09.2007 | geändert | 07-73 |
+| Art. 2 | 28.03.2006 | 01.09.2007 | geändert | 07-73 |
+| Art. 2 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
+| Art. 3 Abs. 1 | 28.03.2006 | 01.09.2007 | geändert | 07-73 |
+| Art. 3 Abs. 1, b | 28.03.2006 | 01.09.2007 | geändert | 07-73 |
+| Art. 3 Abs. 1, b | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
+| Art. 3 Abs. 2, c | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
+| Art. 4 | 28.03.2006 | 01.09.2007 | geändert | 07-73 |
+| Art. 4 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-088 |
 
-Inkrafttreten
-01.01.1997
-01.09.2007
-01.09.2007
-01.09.2007
-01.09.2007
-01.09.2007
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-95-71
-07-73
-07-73
-07-73
-07-73
-07-73
+[^1]: BSG 211.1
