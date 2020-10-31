@@ -4,2264 +4,878 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20190701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-159-20190701-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20201101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente le aliquote di dazio preferenziali
-a favore dei Paesi in sviluppo
-
 632.911
+
+Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paesi in sviluppo
 
 (Ordinanza sulle preferenze tariffali)
-del 16 marzo 2007 (Stato 1° luglio 2019)
+
+del 16 marzo 2007 (Stato 1° novembre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 1 capoverso 1 della legge del 9 ottobre 19811 sulle preferenze
-tariffali,
+
+visto l’articolo 1 capoverso 1 della legge del 9 ottobre 1981[^1] sulle preferenze <br>tariffali,
+
 ordina:
 
-Art. 1
+###### Art. 1 Oggetto
 
-Oggetto
+La presente ordinanza disciplina le preferenze tariffali generalizzate a favore dei Paesi in sviluppo concesse sulle aliquote di dazio della legge del 9 ottobre 1986[^2] sulla tariffa delle dogane. Essa stabilisce le aliquote di dazio e le condizioni di riduzione dei dazi.
 
-La presente ordinanza disciplina le preferenze tariffali generalizzate a favore dei
-Paesi in sviluppo concesse sulle aliquote di dazio della legge del 9 ottobre 19862
-sulla tariffa delle dogane. Essa stabilisce le aliquote di dazio e le condizioni di
-riduzione dei dazi.
-Art. 2
+###### Art. 2 Campo di applicazione
 
-Campo di applicazione
+Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e territori di cui all’allegato 1.
 
-Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e territori
-di cui all’allegato 1.
-Art. 3
+###### Art. 3 Preferenze tariffali generalizzate
 
-Preferenze tariffali generalizzate
+<sup>1</sup> Ai prodotti originari provenienti da Paesi in sviluppo si applicano le aliquote di dazio preferenziali di cui all’allegato 2.
 
-1 Ai prodotti originari provenienti da Paesi in sviluppo si applicano le aliquote di
+<sup>2</sup> Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in questione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza del 30 marzo 2011[^3] sulle regole d’origine.
 
-dazio preferenziali di cui all’allegato 2.
-2 Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in que-
+<sup>3</sup> Ai materiali tessili e ai materiali tessili intermedi che figurano nell’allegato 1 dell’ordinanza del 1° maggio 2019<sup>[^4]</sup> sulla sospensione temporanea delle aliquote di dazio per materiali tessili e materiali tessili intermedi si applicano le aliquote di dazio ivi fissate.[^5]
 
-stione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza
-del 30 marzo 20113 sulle regole d’origine.
+###### Art. 4[^6] Contingenti doganali
 
-RU 2007 875
-1
-RS 632.91
-2
-RS 632.10
-3
-RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del
-17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+<sup>1</sup> Le merci il cui quantitativo annuo importato con trattamento preferenziale è limitato (contingenti doganali) sono indicate nell’allegato 2.[^7]
 
-1
+<sup>2</sup> In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^8] può aumentare temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/1400[^9] dopo aver sentito gli ambienti interessati.
 
-632.911
+<sup>3</sup> Dopo aver sentito gli ambienti interessati, il DEFR può aumentare o ridurre i contingenti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non corrispondono ai prezzi di mercato nell’Unione europea.
 
-Tariffe doganali
+<sup>4</sup> La dichiarazione doganale di merci che fanno parte di contingenti doganali deve essere effettuata per via elettronica.
 
-3 Ai materiali tessili e ai materiali tessili intermedi che figurano nell’allegato 1
+<sup>5</sup> Le quote di contingente doganale per contingenti doganali di cui al capoverso 1 sono assegnate in base all’ordine di accettazione delle dichiarazioni doganali.
 
-dell’ordinanza del 1° maggio 20194 sulla sospensione temporanea delle aliquote di
-dazio per materiali tessili e materiali tessili intermedi si applicano le aliquote di
-dazio ivi fissate.5
-Art. 46
+<sup>6</sup> Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rimanente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
 
-Contingenti doganali
+<sup>7</sup> L’Amministrazione federale delle dogane pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
 
-1 Le merci il cui quantitativo annuo importato con trattamento preferenziale è limi-
+###### Art. 5 Deroga per le merci competitive a livello internazionale
 
-tato (contingenti doganali) sono indicate nell’allegato 2.7
-2 In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento
+<sup>1</sup> Per le merci dei Paesi in sviluppo più progrediti le preferenze tariffali possono essere sospese, se una concessione di preferenze tariffali per le merci provenienti da questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci provenienti da altri Paesi in sviluppo.
 
-federale dell’economia, della formazione e della ricerca (DEFR)8 può aumentare
-temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/14009
-dopo aver sentito gli ambienti interessati.
-3 Dopo aver sentito gli ambienti interessati, il DEFR può aumentare o ridurre i
+<sup>2</sup> Condizione per la sospensione di preferenze tariffali è la competitività sul mercato internazionale del Paese in questione in una sezione della nomenclatura dell’allegato alla convenzione internazionale del 14 giugno 1983[^10] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è considerato competitivo sul mercato internazionale quando la sua quota delle esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è determinante il valore medio delle esportazioni negli ultimi tre anni.
 
-contingenti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni
-non corrispondono ai prezzi di mercato nell’Unione europea.
-4 La dichiarazione doganale di merci che fanno parte di contingenti doganali deve
+<sup>3</sup> Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese per merci di diverse sezioni del SA.
 
-essere effettuata per via elettronica.
-5 Le quote di contingente doganale per contingenti doganali di cui al capoverso 1
+<sup>4</sup> Le sospensioni delle preferenze tariffali di cui al capoverso 1 sono indicate nell’allegato 1.
 
-sono assegnate in base all’ordine di accettazione delle dichiarazioni doganali.
-6 Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rima-
+###### Art. 6 Regime speciale per i Paesi in sviluppo meno progrediti
 
-nente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
-7 L’Amministrazione federale delle dogane pubblica periodicamente, per via elettro-
+<sup>1</sup> L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC, *Least Developed Countries*) (allegato 1 colonna C) è esente da dazio.
 
-nica, lo stato d’utilizzazione dei contingenti doganali.
-Art. 5
+<sup>2</sup> I Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione temporanea termina dopo lo sdebitamento.
 
-Deroga per le merci competitive a livello internazionale
+###### Art. 7 Cooperazione amministrativa
 
-1 Per le merci dei Paesi in sviluppo più progrediti le preferenze tariffali possono
+<sup>1</sup> L’assistenza amministrativa e la cooperazione amministrativa sono rette dagli articoli 38–45 dell’ordinanza del 30 marzo 2011[^11] sulle regole d’origine.
 
-essere sospese, se una concessione di preferenze tariffali per le merci provenienti da
-questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci
-provenienti da altri Paesi in sviluppo.
-4
-5
+<sup>2</sup> Il DEFR può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine o di lotta contro le pratiche fraudolente.
 
-6
-7
-8
+###### Art. 8 Ricorso alla clausola preferenziale
 
-9
+<sup>1</sup> Il DEFR può prendere, per tre mesi al massimo, le misure previste dall’articolo 2 capoverso 2 della legge del 9 ottobre 1981 sulle preferenze tariffali per i prodotti agricoli dei capitoli 1, 2, 4–8, 10–12 e 15–17 della tariffa doganale. A tale scopo pondera i bisogni dell’agricoltura svizzera e gli interessi della politica economica esterna.
 
-2
+<sup>2</sup> Per determinare se gli interessi dell’agricoltura siano lesi, l’Ufficio federale dell’agricoltura e la Segretaria di Stato dell’economia stabiliscono criteri comuni. Tra questi vi sono una crescita inusuale dei quantitativi importati, un aumento dell’offerta interna e una stagnazione della domanda interna, che comportano, o rischiano di comportare, un crollo dei prezzi alla produzione in Svizzera.
 
-RS 632.102.1
-Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle
-aliquote di dazio per tessili (RU 2015 4935). Nuovo testo giusta l’all. 2 n. II 2 dell’O del
-1° mag. 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e
-materiali tessili intermedi, in vigore dal 1° lug. 2019 con effetto sino al 31 dic. 2023
-(RU 2019 1611).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008
-(RU 2007 7053).
-Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009
-(RU 2009 1149).
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937),
-con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la
-modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+<sup>3</sup> Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali ai sensi dell’articolo 6.
 
-O sulle preferenze tariffali
+<sup>4</sup> Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno 1982[^12] sulle misure economiche esterne, il Consiglio federale presenta un rapporto all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
-632.911
+###### Art. 9 Diritto previgente: abrogazione
 
-2 Condizione per la sospensione di preferenze tariffali è la competitività sul mercato
+L’ordinanza del 29 gennaio 1997[^13] concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo è abrogata.
 
-internazionale del Paese in questione in una sezione della nomenclatura dell’allegato
-alla convenzione internazionale del 14 giugno 198310 sul Sistema armonizzato di
-designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è
-considerato competitivo sul mercato internazionale quando la sua quota delle
-esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è
-determinante il valore medio delle esportazioni negli ultimi tre anni.
-3 Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese
+###### Art. 10[^14]
 
-per merci di diverse sezioni del SA.
-4 Le sospensioni delle preferenze tariffali di cui al capoverso 1 sono indicate nel-
-
-l’allegato 1.
-Art. 6
-
-Regime speciale per i Paesi in sviluppo meno progrediti
-
-1 L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC,
-
-Least Developed Countries) (allegato 1 colonna C) è esente da dazio.
-2I
-
-Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del
-debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna
-D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione
-temporanea termina dopo lo sdebitamento.
-Art. 7
-
-Cooperazione amministrativa
-
-1 L’assistenza
-
-amministrativa e la cooperazione amministrativa sono rette dagli
-articoli 38–45 dell’ordinanza del 30 marzo 201111 sulle regole d’origine.
-
-2 Il
-
-DEFR può sospendere tutte le preferenze tariffali concesse a un Paese
-beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di
-controllo delle prove dell’origine o di lotta contro le pratiche fraudolente.
-Art. 8
-
-Ricorso alla clausola preferenziale
-
-1 Il DEFR può prendere, per tre mesi al massimo, le misure previste dall’articolo 2
-
-capoverso 2 della legge del 9 ottobre 1981 sulle preferenze tariffali per i prodotti
-agricoli dei capitoli 1, 2, 4–8, 10–12 e 15–17 della tariffa doganale. A tale scopo
-pondera i bisogni dell’agricoltura svizzera e gli interessi della politica economica
-esterna.
-2 Per
-
-determinare se gli interessi dell’agricoltura siano lesi, l’Ufficio federale
-dell’agricoltura e la Segretaria di Stato dell’economia stabiliscono criteri comuni.
-Tra questi vi sono una crescita inusuale dei quantitativi importati, un aumento
-dell’offerta interna e una stagnazione della domanda interna, che comportano, o
-rischiano di comportare, un crollo dei prezzi alla produzione in Svizzera.
-
-10
-11
-
-RS 0.632.11
-RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17
-nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-
-3
-
-632.911
-
-Tariffe doganali
-
-3 Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio
-
-di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto
-concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali
-ai sensi dell’articolo 6.
-4 Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno
-198212 sulle misure economiche esterne, il Consiglio federale presenta un rapporto
-all’Assemblea federale sulle misure adottate secondo il capoverso 1.
-
-Art. 9
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 29 gennaio 199713 concernente le aliquote di dazio preferenziali a
-favore dei Paesi in sviluppo è abrogata.
-Art. 1014
-Art. 11
-
-Entrata in vigore
+###### Art. 11 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2007.
 
-12
-13
-14
+Allegato 1
 
-4
-
-RS 946.201
-[RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004
-1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
-Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa
-doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
-
-632.911
-
-O sulle preferenze tariffali
-
-Allegato 115
 (art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
 
-Elenco dei Paesi e territori in sviluppo
-Colonna A: Codice ISO del Paese
-Colonna B: Nome del Paese
-Colonna C: Paesi che sono considerati Paesi in sviluppo meno progrediti (art. 6
-cpv. 1)
-Colonna D: Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione
-del debito e che non sono ancora sdebitati (art. 6 cpv. 2)
-Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 della L
-del 9 ott. 1981 sulle preferenze tariffali)
-A
+# Elenco dei Paesi e territori in sviluppo
 
-B
+- Colonna A: Codice ISO del Paese
+- Colonna B: Nome del Paese
+- Colonna C: Paesi che sono considerati Paesi in sviluppo meno progrediti (art. 6 cpv. 1)
+- Colonna D: Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del debito e che non sono ancora sdebitati (art. 6 cpv. 2)
+- Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 della L del 9 ott. 1981 sulle preferenze tariffali)
 
-C
+| A | B | C | D | E |
+|---|---|---|---|---|
+| AF | Afghanistan | X |  |  |
+| AG | Antigua e Barbuda |  |  |  |
+| AI | Anguilla |  |  |  |
+| AM | Armenia |  |  |  |
+| AO | Angola | X |  |  |
+| AR | Argentina |  |  |  |
+| AZ | Azerbaigian |  |  |  |
+| BD | Bangladesh | X |  |  |
+| BF | Burkina Faso | X |  |  |
+| BI | Burundi | X |  |  |
+| BJ | Benin | X |  |  |
+| BO | Bolivia |  |  |  |
+| BR | Brasile |  |  | Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) e 1701 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido) della tariffa doganale svizzera non sono applicabili alle merci originarie di questo Paese. |
+| BT | Bhutan | X |  |  |
+| BY | Bielorussia |  |  |  |
+| BZ | Belize |  |  |  |
+| CD | Repubblica Democratica del Congo | X |  |  |
+| CF | Repubblica centrafricana | X |  |  |
+| CG | Repubblica del Congo |  |  |  |
+| CI | Costa d’Avorio |  | X |  |
+| CK | Isole Cook |  |  |  |
+| CM | Camerun |  |  |  |
+| CU | Cuba |  |  |  |
+| CV | Capo Verde |  |  |  |
+| DJ | Gibuti | X |  |  |
+| DM | Dominica |  |  |  |
+| DO | Repubblica dominicana |  |  |  |
+| DZ | Algeria |  |  |  |
+| ER | Eritrea | X | X |  |
+| ET | Etiopia | X |  |  |
+| FJ | Figi |  |  |  |
+| FM | Micronesia |  |  |  |
+| GA | Gabon |  |  |  |
+| GD | Grenada |  |  |  |
+| GH | Ghana |  |  |  |
+| GM | Gambia | X |  |  |
+| GN | Guinea | X | X |  |
+| GQ | Guinea equatoriale | X |  |  |
+| GT | Guatemala |  |  |  |
+| GW | Guinea-Bissau | X |  |  |
+| GY | Guyana |  |  |  |
+| HN | Honduras |  |  |  |
+| HT | Haiti | X |  |  |
+| ID | Indonesia |  |  |  |
+| IN | India |  |  |  |
+| IQ | Iraq |  |  |  |
+| IR | Iran |  |  |  |
+| JM | Giamaica |  |  |  |
+| KE | Kenia |  |  |  |
+| KG | Kirghizistan |  |  |  |
+| KH | Cambogia | X |  |  |
+| KI | Kiribati | X |  |  |
+| KM | Comore | X | X |  |
+| KN | Saint Kitts e Nevis |  |  |  |
+| KP | Repubblica popolare democratica di Corea |  |  | Le aliquote di dazio preferenziali dei capitoli 50–64 della tariffa doganale svizzera (materie tessili, articoli di dette materie e calzature), della voce di tariffa 9405.9912 (paralumi) e della voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini piccoli e articoli simili di materie tessili) non sono applicabili alle merci originarie di questo Paese, eccettuate le merci delle voci di tariffa ex 5007.2010 (pongée, habutai, honan, shantung, corah e tessuti simili dell’Estremo Oriente, di seta pura non mista con borra di seta, con cascami di borra di seta o con altre materie tessili), 5101.1100/1900, 5307.2000, 5310.1000/9000, 5607.9020, ex 5608.9000 (manufatti di iuta e di cocco), 5701.1000/5703.9000, 5705.0000, 5805.0000, 6305.1000, ex 6305.9000 (manufatti di cocco). |
+| KZ | Kazakistan |  |  |  |
+| LA | Laos | X |  |  |
+| LC | Saint Lucia |  |  |  |
+| LK | Sri Lanka |  |  |  |
+| LR | Liberia | X |  |  |
+| LY | Libia |  |  |  |
+| MD | Moldova |  |  |  |
+| MG | Madagascar | X |  |  |
+| MH | Isole Marshall |  |  |  |
+| ML | Mali | X |  |  |
+| MM | Myanmar | X |  |  |
+| MN | Mongolia |  |  |  |
+| MR | Mauritania | X |  |  |
+| MS | Montserrat |  |  |  |
+| MU | Maurizio |  |  |  |
+| MV | Maldive |  |  |  |
+| MW | Malawi | X |  |  |
+| MY | Malaysia |  |  |  |
+| MZ | Mozambico | X |  |  |
+| NE | Niger | X |  |  |
+| NG | Nigeria |  |  |  |
+| NI | Nicaragua |  |  |  |
+| NP | Nepal | X |  |  |
+| NR | Nauru |  |  |  |
+| NU | Niue |  |  |  |
+| PG | Papua Nuova Guinea |  |  |  |
+| PK | Pakistan |  |  |  |
+| PW | Palau |  |  |  |
+| PY | Paraguay |  |  |  |
+| RW | Ruanda | X |  |  |
+| SB | Isole Salomone | X |  |  |
+| SC | Seicelle |  |  |  |
+| SD | Sudan | X | X |  |
+| SH | Sant’Elena |  |  |  |
+| SL | Sierra Leone | X |  |  |
+| SN | Senegal | X |  |  |
+| SO | Somalia | X | X |  |
+| SR | Suriname |  |  |  |
+| SS | Sudan del Sud |  |  |  |
+| ST | São Tomé e Príncipe | X |  |  |
+| SV | El Salvador |  |  |  |
+| SY | Siria |  |  |  |
+| TD | Ciad | X | X |  |
+| TG | Togo | X |  |  |
+| TH | Thailandia |  |  |  |
+| TJ | Tagikistan |  |  |  |
+| TK | Tokelau |  |  |  |
+| TL | Timor-Leste | X |  |  |
+| TM | Turkmenistan |  |  |  |
+| TO | Tonga |  |  |  |
+| TV | Tuvalu | X |  |  |
+| TZ | Tanzania | X |  |  |
+| UG | Uganda | X |  |  |
+| UY | Uruguay |  |  |  |
+| UZ | Uzbekistan |  |  |  |
+| VC | Saint Vincent e Grenadine |  |  |  |
+| VE | Venezuela |  |  |  |
+| VN | Vietnam |  |  |  |
+| VU | Vanuatu | X |  |  |
+| WF | Wallis e Futuna |  |  |  |
+| WS | Samoa | X |  |  |
+| XK | Kosovo |  |  |  |
+| YE | Yemen | X |  |  |
+| ZM | Zambia | X |  |  |
+| ZW | Zimbabwe |  |  |  |
 
-AF
-AG
-AI
-AM
-AO
-AR
-AZ
-BD
-BF
-BI
-BJ
-BO
-BR
+Allegato 2
 
-Afghanistan
-Antigua e Barbuda
-Anguilla
-Armenia
-Angola
-Argentina
-Azerbaigian
-Bangladesh
-Burkina Faso
-Burundi
-Benin
-Bolivia
-Brasile
-
-X
-
-BT
-BY
-BZ
-CD
-
-Bhutan
-Bielorussia
-Belize
-Repubblica Democratica
-del Congo
-
-15
-
-D E
-
-X
-X
-X
-X
-X
-Le aliquote di dazio preferenziali delle
-voci di tariffa 0901.1200/2200 (caffè)
-e 1701 (zuccheri di canna o di barbabietola e saccarosio chimicamente
-puro, allo stato solido) della tariffa
-doganale svizzera non sono applicabili
-alle merci originarie di questo Paese.
-X
-X
-
-Nuovo testo giusta il n. I dell’O del 15 ago. 2012 (RU 2012 4331). Aggiornato dal n. I
-dell’O del 17 set. 2010 (RU 2010 4097, 2014 1463), dal n. I dell’O del 20 ago. 2014
-(RU 2014 2749), dal n. I cpv. 1 dell’O del 6 giu. 2014 (RU 2014 1573 4499), dal n. I
-delle O del 28 mar. 2018 (RU 2018 1517) e del 9 mag. 2018, in vigore dal 1° giu. 2018
-(RU 2018 1995).
-
-5
-
-632.911
-
-Tariffe doganali
-
-A
-
-B
-
-C
-
-CF
-CG
-CI
-CK
-CM
-CU
-CV
-DJ
-DM
-DO
-DZ
-EC
-ER
-ET
-FJ
-FM
-GA
-GD
-GH
-GM
-GN
-GQ
-GT
-GW
-GY
-HN
-HT
-ID
-IN
-IQ
-IR
-JM
-KE
-KG
-KH
-KI
-KM
-KN
-KP
-
-Repubblica centrafricana
-Repubblica del Congo
-Costa d’Avorio
-Isole Cook
-Camerun
-Cuba
-Capo Verde
-Gibuti
-Dominica
-Repubblica dominicana
-Algeria
-Ecuador
-Eritrea
-Etiopia
-Figi
-Micronesia
-Gabon
-Grenada
-Ghana
-Gambia
-Guinea
-Guinea equatoriale
-Guatemala
-Guinea-Bissau
-Guyana
-Honduras
-Haiti
-Indonesia
-India
-Iraq
-Iran
-Giamaica
-Kenia
-Kirghizistan
-Cambogia
-Kiribati
-Comore
-Saint Kitts e Nevis
-Repubblica popolare
-democratica di Corea
-
-X
-
-6
-
-D E
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-Le aliquote di dazio preferenziali dei
-capitoli 50–64 della tariffa doganale
-svizzera (materie tessili, articoli di
-dette materie e calzature), della voce di
-tariffa 9405.9912 (paralumi) e della
-voce ex 9619.0000 (assorbenti e tamponi igienici, pannolini per bambini
-piccoli e articoli simili di materie
-
-632.911
-
-O sulle preferenze tariffali
-
-A
-
-B
-
-C
-
-D E
-
-tessili) non sono applicabili alle merci
-originarie di questo Paese, eccettuate
-le merci delle voci di tariffa ex
-5007.2010 (pongée, habutai, honan,
-shantung, corah e tessuti simili
-dell’Estremo Oriente, di seta pura non
-mista con borra di seta, con cascami di
-borra di seta o con altre materie
-tessili), 5101.1100/1900, 5307.2000,
-5310.1000/9000, 5607.9020, ex
-5608.9000 (manufatti di iuta e di
-cocco), 5701.1000/5703.9000,
-5705.0000, 5805.0000, 6305.1000, ex
-6305.9000 (manufatti di cocco).
-KZ
-LA
-LC
-LK
-LR
-LY
-MD
-MG
-MH
-ML
-MM
-MN
-MR
-MS
-MU
-MV
-MW
-MY
-MZ
-NE
-NG
-NI
-NP
-NR
-NU
-PG
-PK
-PW
-PY
-RW
-SB
-SC
-
-Kazakistan
-Laos
-Saint Lucia
-Sri Lanka
-Liberia
-Libia
-Moldova
-Madagascar
-Isole Marshall
-Mali
-Myanmar
-Mongolia
-Mauritania
-Montserrat
-Maurizio
-Maldive
-Malawi
-Malaysia
-Mozambico
-Niger
-Nigeria
-Nicaragua
-Nepal
-Nauru
-Niue
-Papua Nuova Guinea
-Pakistan
-Palau
-Paraguay
-Ruanda
-Isole Salomone
-Seicelle
-
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-
-7
-
-632.911
-
-Tariffe doganali
-
-A
-
-B
-
-C
-
-D E
-
-SD
-SH
-SL
-SN
-SO
-SR
-SS
-ST
-SV
-SY
-TD
-TG
-TH
-TJ
-TK
-TL
-TM
-TO
-TV
-TZ
-UG
-UY
-UZ
-VC
-VE
-VN
-VU
-WF
-WS
-XK
-YE
-ZM
-ZW
-
-Sudan
-Sant’Elena
-Sierra Leone
-Senegal
-Somalia
-Suriname
-Sudan del Sud
-São Tomé e Príncipe
-El Salvador
-Siria
-Ciad
-Togo
-Thailandia
-Tagikistan
-Tokelau
-Timor-Leste
-Turkmenistan
-Tonga
-Tuvalu
-Tanzania
-Uganda
-Uruguay
-Uzbekistan
-Saint Vincent e Grenadine
-Venezuela
-Vietnam
-Vanuatu
-Wallis e Futuna
-Samoa
-Kosovo
-Yemen
-Zambia
-Zimbabwe
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-8
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-632.911
-
-O sulle preferenze tariffali
-
-Allegato 216
 (art. 3 e 4)
 
-Elenco delle preferenze
-Voce di tariffa17
+# Elenco delle preferenze
+
+| Voce di tariffa<sup>[^15]</sup> | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
+|---|---|---|---|---|---|
+|  | applicabile | Aliquota normale meno |  |  |  |
+|  |  | Fr./pezzo | Fr./pezzo |  |  |
+| 0101. | 21 10 | esente |  |  |  |
+|  | 29 11 |  | 10.— |  |  |
+|  | 29 91 | esente |  |  |  |
+| 0102. | 29 11 |  | 10.— |  |  |
+|  | 39 11 |  | 10.— |  |  |
+|  | 90 12 |  | 10.— |  |  |
+|  | 29 91 | esente |  |  |  |
+|  | 39 91 | esente |  |  |  |
+|  | 90 92 | esente |  |  |  |
+| 0103. | 91 10/91 20 |  | 33.— |  |  |
+|  | 92 10/92 20 |  | 10.— |  |  |
+| 0104. | 10 10/10 20 |  | 5.— |  |  |
+|  | 20 10/20 20 |  | 3.— |  |  |
+|  |  | Fr./100 kg peso lordo | Fr./10 kg peso lordo |  |  |
+| 0105. | 99 00 | esente |  |  |  |
+| 0201. | 10 11, 10 91 |  | 9.— |  |  |
+|  | 20 11, 20 91 |  | 9.— |  |  |
+|  | 30 11, 30 91 |  | 9.— |  |  |
+| 0202. | 10 11, 10 91 |  | 9.— |  |  |
+|  | 20 11, 20 91 |  | 9.— |  |  |
+|  | 30 11, 30 91 |  | 9.— |  |  |
+| 0203. | 11 10 | esente |  |  |  |
+|  | 11 91 |  | 13.— |  |  |
+|  | 12 10 | esente |  |  |  |
+|  | 12 91 |  | 10.— |  |  |
+|  | 19 10 | esente |  |  |  |
+|  | 19 81 |  | 10.— |  |  |
+|  | 21 10 | esente |  |  |  |
+|  | 21 91 |  | 13.— |  |  |
+|  | 22 10 | esente |  |  |  |
+|  | 22 91 |  | 10.— |  |  |
+|  | 29 10 | esente |  |  |  |
+|  | 29 81 |  | 10.— |  |  |
+
+| Voce di tariffa | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
+|---|---|---|---|---|---|
+|  | applicabile | Aliquota normale meno |  |  |  |
+| 0204. | 10 10, 21 10 |  | 10.— |  |  |
+|  | 22 10, 23 10 |  | 10.— |  |  |
+|  | 30 10, 41 10 |  | 10.— |  |  |
+|  | 42 10, 43 10 |  | 10.— |  |  |
+|  | 50 10 |  | 9.— |  |  |
+| 0205. | 00 10 |  | 9.— |  |  |
+| 0206. | 10 11, 10 21 |  | 9.— |  |  |
+|  | 10 91 |  | 9.— |  |  |
+|  | 21 10, 22 10 |  | 40.— |  |  |
+|  | 29 10 |  | 40.— |  |  |
+|  | 30 10 | esente |  |  |  |
+|  | 30 91 |  | 10.— |  |  |
+|  | 41 10 | esente |  |  |  |
+|  | 41 91 |  | 30.— |  |  |
+|  | 49 10 | esente |  |  |  |
+|  | 49 91 |  | 30.— |  |  |
+|  | 80 10 |  | 9.— |  |  |
+|  | 90 10 |  | 10.— |  |  |
+| 0207. | 11 10 |  | 6.— |  |  |
+|  | 12 10 |  | 15.— |  |  |
+|  | 14 81, 14 91 |  | 15.— |  |  |
+|  | 24 10, 25 10 |  | 6.— |  |  |
+|  | 27 81 |  | 15.— |  |  |
+|  | 27 91 |  | 30.— |  |  |
+|  | 41 10 |  | 6.— |  |  |
+|  | 42 10 |  | 15.— |  |  |
+|  | 43 00 |  | 22.50 |  |  |
+|  | 45 10 | esente |  |  |  |
+|  | 45 91 |  | 30.— |  |  |
+|  | 51 10 |  | 6.— |  |  |
+|  | 52 10 |  | 15.— |  |  |
+|  | 53 00 |  | 22.50 |  |  |
+|  | 55 10 | esente |  |  |  |
+|  | 55 91 |  | 30.— |  |  |
+|  | 60 11 |  | 6.— |  |  |
+|  | 60 21 |  | 15.— |  |  |
+|  | 60 91 |  | 30.— |  |  |
+| 0208. | 10 00/90 90 |  | 15.— |  |  |
+| 0210. | 11 10 | esente |  |  |  |
+|  | 11 91 |  | 75.— |  |  |
+|  | 19 10 | esente |  |  |  |
+|  | 19 91 |  | 75.— |  |  |
+| 0301. | 11 00/19 00 | esente |  |  |  |
+|  | 92 00/93 00 | esente |  |  |  |
+|  | 99 20 | esente |  |  |  |
+| 0302. | 19 00 | esente |  |  |  |
+|  | 71 00/79 00 | esente |  |  |  |
+|  | 89 20, 91 00 | esente |  |  |  |
+| 0303. | 19 00/29 00 | esente |  |  |  |
+|  | 89 20, 91 00 | esente |  |  |  |
+| 0304. 31 00/39 00 | esente |  |  |  |  |
+| 49 20, 51 00 | esente |  |  |  |  |
+| 59 20 | esente |  |  |  |  |
+| 61 00/69 00 | esente |  |  |  |  |
+| 82 00, 89 20 | esente |  |  |  |  |
+| 0305. 20 00 | esente |  |  |  |  |
+| 31 00, 39 20 | esente |  |  |  |  |
+| 43 00/44 00 | esente |  |  |  |  |
+| 49 20 | esente |  |  |  |  |
+| 52 00 | esente |  |  |  |  |
+| 59 20 | esente |  |  |  |  |
+| 64 00 | esente |  |  |  |  |
+| 69 20 | esente |  |  |  |  |
+| 0402. | 21 11 |  | 25.— |  |  |
+|  | 91 10 |  | 5.— |  |  |
+| 0403. | 10 10/10 20 | em[^16] |  |  |  |
+|  | 90 31, 90 41 | em |  |  |  |
+|  | 90 49, 90 61 | em |  |  |  |
+|  | 90 72/90 79 | em |  |  |  |
+| 0405. | 20 11, 20 91 | em |  |  |  |
+| 0406. | 10 10 |  | 6.— |  |  |
+|  | 10 20 |  | 8.— |  |  |
+|  | 10 90 |  | 10.— |  |  |
+|  | 20 10/20 90 |  | 16.— |  |  |
+|  | 30 90 |  | 16.— |  |  |
+| 0407. | 11 10 |  | 3.— |  |  |
+|  | 19 10 |  | 3.— |  |  |
+|  | 21 10 |  | 3.— |  |  |
+|  | 29 10 |  | 3.— |  |  |
+|  | 90 10 |  | 3.— |  |  |
+| 0408. | 91 10 |  | 16.— |  |  |
+|  | 99 10 |  | 8.— |  |  |
+| 0409. | 00 00 |  | 30.— |  | miele d’acacia |
+|  |  |  | 19.— |  | altro |
+| 0504. | 00 39 | esente |  |  |  |
+| 0507. | 10 00 | esente |  |  |  |
+| 0511. | 10 10 | esente |  |  |  |
+| 0601. | 10 10 |  | 17.— |  |  |
+|  | 10 90/20 99 | esente |  |  |  |
+| 0602. | 10 00 | esente |  |  |  |
+|  | 40 91/40 99 |  | 20.— |  |  |
+|  | 90 11/90 99 | esente |  |  |  |
+| 0603. | 11 10, 12 10 | esente |  |  |  |
+|  | 13 10 | 20.— |  |  |  |
+|  | 14 10 | 20.— |  |  |  |
+|  | 15 10 | 20.— |  |  |  |
+|  | 19 11/19 18 | 20.— |  |  |  |
+|  | 90 90 | esente |  |  |  |
+| 0604. | 20 29, 90 12 | esente |  |  |  |
+|  | 90 99 | esente |  |  |  |
+| 0701. | 10 10 | esente |  |  |  |
+|  | 90 10 |  | 3.— |  |  |
+| 0702. | 00 10 | esente |  |  |  |
+|  | 00 20 | esente |  |  |  |
+|  | 00 30 | esente |  |  |  |
+|  | 00 90 | esente |  |  |  |
+| 0703. | 10 11/10 13 | esente |  |  |  |
+|  | 10 20/10 21 | esente |  |  |  |
+|  | 10 30/10 31 | esente |  |  |  |
+|  | 10 40/10 41 | esente |  |  |  |
+|  | 10 50/10 51 | esente |  |  |  |
+|  | 10 60/10 61 | esente |  |  |  |
+|  | 10 70/10 71 | esente |  |  |  |
+|  | 10 80 | esente |  |  |  |
+|  | 90 10/90 11 | 5.— |  |  |  |
+|  | 90 20/90 21 | 5.— |  |  |  |
+|  | 90 90 |  | 5.— |  |  |
+| 0704. | 10 10/10 11 | esente |  |  |  |
+|  | 10 20/10 21 | esente |  |  |  |
+|  | 10 90/10 91 | esente |  |  |  |
+|  | 20 10/20 11 | 5.— |  |  |  |
+|  | 90 11/90 18 | esente |  |  |  |
+|  | 90 20/90 21 | esente |  |  |  |
+|  | 90 30/90 31 | esente |  |  |  |
+|  | 90 40/90 41 | esente |  |  |  |
+|  | 90 50/90 51 | esente |  |  |  |
+|  | 90 60/90 61 | 5.— |  |  |  |
+|  | 90 63/90 64 | 5.— |  |  |  |
+|  | 90 70/90 71 | 5.— |  |  |  |
+|  | 90 80/90 81 | 5.— |  |  |  |
+|  | 90 90 | 5.— |  |  |  |
+| 0705. | 11 11/11 18 | 3.50 |  |  |  |
+|  | 11 20/11 21 | 3.50 |  |  |  |
+|  | 11 91/11 98 | 5.— |  |  |  |
+|  | 19 10/19 11 | 5.— |  |  |  |
+|  | 19 20/19 21 | 5.— |  |  |  |
+|  | 19 30/19 31 | 5.— |  |  |  |
+|  | 19 40/19 41 | 5.— |  |  |  |
+|  | 19 50/19 51 | 5.— |  |  |  |
+|  | 19 90/19 91 | 5.— |  |  |  |
+|  | 21 10/21 11 | 3.50 |  |  |  |
+| 0706. | 10 10/10 11 | 2.— |  |  |  |
+|  | 10 20/10 21 | 2.— |  |  |  |
+|  | 10 30/10 31 | 2.— |  |  |  |
+|  | 90 11/90 18 | 2.— |  |  |  |
+|  | 90 21/90 28 | 3.50 |  |  |  |
+|  | 90 30/90 31 | 5.— |  |  |  |
+|  | 90 40/90 41 | 5.— |  |  |  |
+|  | 90 50/90 51 | 5.— |  |  |  |
+|  | 90 60/90 61 | 5.— |  |  |  |
+|  | 90 90 | 5.— |  |  |  |
+| 0707. | 00 10/00 11 | 5.— |  |  |  |
+|  | 00 20/00 21 | 5.— |  |  |  |
+| 0708. | 10 10 | esente |  |  |  |
+|  | 10 11 | 5.— |  |  |  |
+|  | 10 20 | esente |  |  |  |
+|  | 10 21 | 5.— |  |  |  |
+|  | 20 10/20 28 | esente |  |  |  |
+|  | 20 31/20 38 | esente |  |  |  |
+|  | 20 41/20 48 | esente |  |  |  |
+|  | 20 91/20 98 | esente |  |  |  |
+|  | 90 80 | esente |  |  |  |
+|  | 90 81 | 5.— |  |  |  |
+|  | 90 90 | esente |  |  |  |
+| 0709. | 20 90 |  | 3.50 |  |  |
+|  | 30 10 | esente |  |  |  |
+|  | 30 11 | 5.— |  |  |  |
+|  | 40 10/40 11 | 5.— |  |  |  |
+|  | 40 20/40 21 | 5.— |  |  |  |
+|  | 40 90/40 91 | 5.— |  |  |  |
+|  | 60 11 | esente |  |  |  |
+|  | 70 10/70 11 | 5.— |  |  |  |
+|  | 70 90 |  | 5.— |  |  |
+|  | 91 10 | esente |  |  |  |
+|  | 91 20 | 5.— |  |  |  |
+|  | 92 00/93 00 |  | 5.— |  |  |
+|  | 99 40/99 41 | 5.— |  |  |  |
+|  | 99 50/99 51 | 5.— |  |  |  |
+|  | 99 80 |  | 5.— |  |  |
+|  | 99 99 |  | 5.— |  |  |
+| 0710. | 40 00 | esente |  |  |  |
+| 0711 | 90 10 | esente |  |  |  |
+| 0712. | 20 00 | esente |  |  |  |
+|  | 90 21 |  | 10.— |  |  |
+|  | 90 81/90 89 | esente |  |  | aglio e pomodori, non mescolati |
+| 0713. | 10 19 | esente |  |  |  |
+|  | 10 99 | esente |  |  |  |
+|  | 20 99 | esente |  |  |  |
+|  | 31 99 | esente |  |  |  |
+|  | 32 19 | esente |  |  |  |
+|  | 32 99 | esente |  |  |  |
+|  | 33 99 | esente |  |  |  |
+|  | 34 99, 35 99 | esente |  |  |  |
+|  | 39 99, 50 99 | esente |  |  |  |
+|  | 60 99, 90 89 | esente |  |  |  |
+| 0714. | 10 90, 20 90 |  | –.75 |  |  |
+|  | 30 90, 40 90 |  | –.75 |  |  |
+|  | 50 90, 90 80 |  | –.75 |  |  |
+| 0801. | 11 00/19 00 | esente |  |  |  |
+| 0802. | 21 90, 22 90 | esente |  |  |  |
+|  | 31 90, 32 90 | esente |  |  |  |
+|  | 61 00/90 90 | esente |  |  |  |
+| 0804. | 10 00 | esente |  |  |  |
+|  | 20 20/50 00 | esente |  |  |  |
+| 0805. | 10 00/29 00 |  | 5.— |  |  |
+|  | 40 00, 90 00 | esente |  |  |  |
+| 0807. | 11 00/19 00 | esente |  |  |  |
+| 0808. | 10 11 | esente |  |  |  |
+|  | 10 21/10 22 | esente |  |  |  |
+|  | 10 31/10 32 | 2.50 |  |  |  |
+|  | 30 11, 40 11 | esente |  |  |  |
+|  | 30 21/30 22 | esente |  |  |  |
+|  | 40 21/40 22 | esente |  |  |  |
+|  | 30 31/30 32 | 2.50 |  |  |  |
+|  | 40 31/40 32 | 2.50 |  |  |  |
+| 0809. | 10 11/10 18 | esente |  |  |  |
+|  | 10 91/10 98 | esente |  |  |  |
+|  | 21 10/21 11 | esente |  |  |  |
+|  | 29 10/29 11 | esente |  |  |  |
+|  | 40 12/40 13 | esente |  |  |  |
+|  | 40 15/40 93 | esente |  |  |  |
+|  | 40 95 | esente |  |  |  |
+| 0810. | 10 10/10 11 | esente |  |  |  |
+|  | 20 10/20 11 | esente |  |  |  |
+|  | 20 20/20 21 | esente |  |  |  |
+|  | 20 30 | esente |  |  |  |
+|  | 30 12/30 22 | esente |  |  |  |
+|  | 50 00/90 98 | esente |  |  |  |
+| 0811. | 10 00 |  | 22.50 |  |  |
+|  | 20 10 |  | 8.— |  |  |
+|  | 20 90 |  | 22.50 |  |  |
+|  | 90 10 | esente |  |  |  |
+|  | 90 29/90 90 | esente |  |  |  |
+| 0812. | 90 10 | esente |  |  |  |
+|  | 90 80 |  | 5.— |  |  |
+| 0813. | 10 00 |  | 15.50 |  |  |
+|  | 40 99 | esente |  |  |  |
+|  | 50 29 | esente |  |  |  |
+| 0901. | 12 00/22 00 | esente |  |  |  |
+|  | 90 20 | esente |  |  |  |
+| 0904. | 12 00, 22 00 | esente |  |  |  |
+| 0906. | 20 00 | esente |  |  |  |
+| 0908. | 12 00, 22 00 | esente |  |  |  |
+|  | 32 00 | esente |  |  |  |
+| 0909. | 21 00/ |  |  |  |  |
+|  | 0910. 99 00 | esente |  |  |  |
+| 1001. | 19 90 | esente |  |  |  |
+| 1006. | 30 90 | esente |  |  |  |
+|  | 40 90 | esente |  |  |  |
+| 1007. | 10 00, 90 90 | esente |  |  |  |
+| 1008. | 50 29 | esente |  |  |  |
+|  | 90 27 | esente |  |  | amaranto (*Amaranthus L.*) e kañiwa (*Chenopodium pall**i**dicaule*) |
+| 1102. | 90 59 | esente |  |  |  |
+| 1104. | 30 99 | esente |  |  |  |
+| 1106. | 10 90 | esente |  |  |  |
+| 1107. | 10 19, 20 19 | esente |  |  |  |
+| 1108. | 11 90 | esente |  |  |  |
+|  | 12 90 | esente |  |  |  |
+|  | 13 90 | esente |  |  |  |
+|  | 14 90 | esente |  |  |  |
+|  | 19 19 | esente |  |  |  |
+|  | 19 99 | esente |  |  |  |
+|  | 20 90 | esente |  |  |  |
+| 1201. | 10 00, 90 99 | esente |  |  |  |
+| 1202. | 30 00, 41 99 | esente |  |  |  |
+|  | 42 99 | esente |  |  |  |
+| 1203. | 00 90 | esente |  |  |  |
+| 1204. | 00 99 | esente |  |  |  |
+| 1205. | 10 31/10 39 | esente |  |  |  |
+|  | 10 61/10 69 | esente |  |  |  |
+|  | 90 31/90 39 | esente |  |  |  |
+|  | 90 61/90 69 | esente |  |  |  |
+| 1206. | 00 31/00 39 | esente |  |  |  |
+|  | 00 61/00 69 | esente |  |  |  |
+| 1207. | 10 91/10 99 | esente |  |  |  |
+|  | 21 00 | esente |  |  |  |
+|  | 29 91/29 99 | esente |  |  |  |
+|  | 30 91/ 3099 | esente |  |  |  |
+|  | 40 91/40 99 | esente |  |  |  |
+|  | 50 91/50 99 | esente |  |  |  |
+|  | 60 91/60 99 | esente |  |  |  |
+|  | 70 91/70 99 | esente |  |  |  |
+|  | 91 18/91 19 | esente |  |  |  |
+|  | 99 27/99 29 | esente |  |  |  |
+|  | 99 88/99 89 | esente |  |  |  |
+| 1208. | 10 90 | esente |  |  |  |
+|  | 90 90 | esente |  |  |  |
+| 1404. | 20 90 | esente |  |  |  |
+| 1501. | 10 91/10 99 | esente |  |  | per usi tecnici |
+|  | 20 91/20 99 | esente |  |  | per usi tecnici |
+|  | 90 91/90 99 | esente |  |  | per usi tecnici |
+| 1502. | 10 91/10 99 | esente |  |  | per usi tecnici |
+|  | 90 91/90 99 | esente |  |  | per usi tecnici |
+| 1504. | 10 98/10 99 | esente |  |  | per usi tecnici |
+|  | 20 91/20 99 | esente |  |  | per usi tecnici |
+|  | 30 91/30 99 | esente |  |  | per usi tecnici |
+| 1505. | 00 99 | esente |  |  |  |
+| 1506. | 00 91/00 99 | esente |  |  | olio di piede di bue, grassi e oli di ossa, per usi tecnici |
+| 1508. | 10 90 | esente |  |  | per usi tecnici |
+|  | 90 18/90 19 | esente |  |  | per usi tecnici |
+|  | 90 98/90 99 | esente |  |  | per usi tecnici |
+| 1509. | 10 91/10 99 | esente |  |  | per usi tecnici |
+|  | 90 91/90 99 | esente |  |  | per usi tecnici |
+| 1510. | 00 91/00 99 | esente |  |  | per usi tecnici |
+| 1511. | 10 90 | esente |  |  | per usi tecnici |
+|  | 90 18/90 19 | esente |  |  | per usi tecnici |
+|  | 90 98/90 99 | esente |  |  | per usi tecnici |
+| 1512. | 11 90 | esente |  |  | per usi tecnici |
+|  | 19 18/19 19 | esente |  |  | per usi tecnici |
+|  | 19 98/19 99 | esente |  |  | per usi tecnici |
+|  | 21 90 | esente |  |  | per usi tecnici |
+|  | 29 91/29 99 | esente |  |  | per usi tecnici |
+| 1513. | 11 90 | esente |  |  | per usi tecnici |
+|  | 19 18/19 19 | esente |  |  | per usi tecnici |
+|  | 19 98/19 99 | esente |  |  | per usi tecnici |
+|  | 21 90 | esente |  |  | per usi tecnici |
+|  | 29 18/29 19 | esente |  |  | per usi tecnici |
+|  | 29 98/29 99 | esente |  |  | per usi tecnici |
+| 1514. | 11 90, 19 91 | esente |  |  | per usi tecnici |
+|  | 19 99, 91 90 | esente |  |  | per usi tecnici |
+|  | 99 91, 99 99 | esente |  |  | per usi tecnici |
+| 1515. | 21 90 | esente |  |  | per usi tecnici |
+|  | 29 91/29 99 | esente |  |  | per usi tecnici |
+|  | 30 91/30 99 | esente |  |  | per usi tecnici |
+|  | 50 19 | esente |  |  | per usi tecnici |
+|  | 50 91/50 99 | esente |  |  | per usi tecnici |
+|  | 90 13/90 19 | esente |  |  | per usi tecnici |
+|  | 90 28/90 29 | esente |  |  | per usi tecnici |
+|  | 90 38/90 39 | esente |  |  | per usi tecnici |
+|  | 90 98/90 99 | esente |  |  | per usi tecnici |
+| 1516. | 10 91/10 99 | esente |  |  | per usi tecnici |
+|  | 20 92/20 98 | esente |  |  | per usi tecnici |
+| 1517. | 10 62, 10 67 | em |  |  |  |
+|  | 10 72, 10 77 | em |  |  |  |
+|  | 10 82, 10 87 | em |  |  |  |
+|  | 10 92, 10 97 | em |  |  |  |
+|  | 90 20 | esente |  |  |  |
+|  | 90 62, 90 67 | em |  |  |  |
+| 1518. | 00 19 | esente |  |  | per usi tecnici |
+|  | 00 89/00 92 | esente |  |  |  |
+|  | 00 97 | esente |  |  |  |
+| 1520. | 00 00 | esente |  |  |  |
+| 1521. | 90 20 | esente |  |  |  |
+| 1601. | 00 21, 00 31 |  | 15.— |  |  |
+|  | 00 49 |  | 15.— |  |  |
+| 1602. | 10 10 |  | 42.50 |  |  |
+|  | 20 10 | esente |  |  |  |
+|  | 31 10, 32 10 |  | 25.— |  |  |
+|  | 39 10 |  | 25.— |  |  |
+|  | 41 11 |  | 52.— |  |  |
+| 1604. | 12 90, 13 90 | esente |  |  |  |
+|  | 14 90, 15 90 | esente |  |  |  |
+|  | 16 90, 17 00 | esente |  |  |  |
+|  | 19 99 | esente |  |  |  |
+|  | 20 90 | esente |  |  |  |
+| 1701. | 13 00/14 00 | esente |  |  | contingente doganale annuale di 7 000 t peso netto, solo a uso commestibile, non per raffinazione) |
+|  | 13 00/14 00 |  | 22.— |  |  |
+|  | 12 00 |  | 22.— |  |  |
+|  | 99 99 |  | 22.— |  | contingente doganale annuale di 10 000 t peso netto |
+|  |  |  | 7.— |  |  |
+| 1702. | 50 00 | esente |  |  |  |
+|  | 90 22/90 28 | esente |  |  |  |
+| 1704. | 10 10/90 31 | em |  |  |  |
+|  | 90 32 | esente |  |  |  |
+|  | 90 41/90 93 | em |  |  |  |
+| 1802. | 00 90/ |  |  |  |  |
+|  | 1805. 00 00 | esente |  |  |  |
+| 1806. | 10 10/90 69 | em |  |  |  |
+| 1901. | 10 11/90 96 | em |  |  |  |
+|  | 90 99 | esente |  |  |  |
+| 1902. | 11 10/40 90 | em |  |  |  |
+| 1903. | 00 00 | esente |  |  |  |
+| 1904. | 10 10/90 10 | em |  |  |  |
+|  | 90 90 | em |  |  |  |
+| 1905. | 10 10/40 29 | em |  |  |  |
+|  | 90 25/90 39 | em |  |  |  |
+|  | 90 71/90 89 | em |  |  |  |
+| 2001. | 90 11 | esente |  |  |  |
+|  | 90 20 | esente |  |  |  |
+|  | 90 92 | esente |  |  | cuori di palma; ignami, patate dolci e parti commestibili di piante simili con tenore, in peso, di amido di 5 % o più |
+|  | 90 98 | esente |  |  | pimenti del genere *Capsicum* o *Pimenta*, funghi, capperi e olive |
+| 2002. | 90 10 | esente |  |  |  |
+| 2004. | 10 12 | em |  |  |  |
+|  | 10 14, 10 92 | em |  |  |  |
+|  | 10 94 | em |  |  |  |
+|  | 90 13 | esente |  |  |  |
+|  | 90 41 |  | 5.10 |  |  |
+|  | 90 43 | esente |  |  |  |
+| 2005. | 60 90 |  | 4.20 |  |  |
+| 2006. | 00 10/00 20 | esente |  |  |  |
+|  | 00 80 | esente |  |  | non a base di frutta a granella, ciliege o prugne |
+| 2007. | 10 00 | esente |  |  | non a base di frutta a granella, ciliege o prugne |
+|  | 91 10 | esente |  |  |  |
+|  | 91 20 | em |  |  |  |
+|  | 99 11 | esente |  |  |  |
+|  | 99 19 | esente |  |  | non a base di frutta a granella, ciliege o prugne |
+|  | 99 21 | esente |  |  |  |
+|  | 99 29 | esente |  |  | non a base di frutta a granella, ciliege o prugne |
+| 2008. | 11 90/1910 | esente |  |  |  |
+|  | 19 90 |  | 7.50 |  |  |
+|  | 20 00 | esente |  |  |  |
+|  | 30 10 |  | 12.50 |  |  |
+|  | 91 00 | esente |  |  |  |
+|  | 93 10 | esente |  |  | polpa, senza aggiunta di zuccheri o di altri dolcificanti |
+|  | 97 11 | esente |  |  |  |
+|  | 99 11 | esente |  |  |  |
+|  | 99 19 | esente |  |  | non a base di frutta a granella, ciliege o prugne |
+|  | 99 96 | esente |  |  |  |
+|  | 99 98 | esente |  |  |  |
+| 2009. | 11 10/19 40 |  | 14.— |  |  |
+|  | 21 20, 29 20 |  | 14.— |  |  |
+|  | 31 19 | esente |  |  |  |
+|  | 39 19 | esente |  |  |  |
+|  | 41 10/49 20 | esente |  |  |  |
+|  | 69 10 | 50.— |  |  |  |
+|  | 81 10/81 20 | esente |  |  |  |
+|  | 89 81/89 99 | esente |  |  |  |
+|  | 90 61/90 69 | esente |  |  |  |
+|  | 90 98/90 99 | esente |  |  |  |
+| 2101. | 11 00 | esente |  |  |  |
+|  | 12 11 | em |  |  |  |
+|  | 12 19 | esente |  |  |  |
+|  | 12 91 | em |  |  |  |
+|  | 12 99 | esente |  |  |  |
+|  | 20 11 | em |  |  |  |
+|  | 20 19 | esente |  |  |  |
+|  | 20 91 | em |  |  |  |
+|  | 20 99/30 00 | esente |  |  |  |
+| 2102. | 10 99 | esente |  |  |  |
+|  | 20 19 | esente |  |  |  |
+|  | 20 29/30 00 | esente |  |  |  |
+| 2103. | 10 00/20 00 | esente |  |  |  |
+|  | 30 18/90 00 | esente |  |  |  |
+| 2104. | 10 00 | esente |  |  |  |
+|  | 20 00 | em |  |  |  |
+| 2105. | 00 10/00 53 | em |  |  |  |
+| 2106. | 10 11 | em |  |  |  |
+|  | 10 19/90 10 | esente |  |  |  |
+| 2106. | 90 21/90 23 | em |  |  | non a base di frutta a granella |
+|  | 90 24 | esente |  |  | non a base di frutta a granella |
+|  | 90 29/90 30 | esente |  |  |  |
+|  | 90 40 | em |  |  |  |
+|  | 90 50/90 96 | em |  |  |  |
+|  | 90 99 | esente |  |  |  |
+| 2201. | 10 00 | esente |  |  |  |
+| 2202. 10 00 | esente |  |  |  |  |
+| 91 00 | esente |  |  |  |  |
+| 99 90 | esente |  |  |  |  |
+| 2203. | 00 10/00 39 | esente |  |  |  |
+| 2204. 21 50 |  | 17.50 |  |  |  |
+| 22 41/22 42 | esente |  |  |  |  |
+| 22 50 |  | 17.50 |  |  |  |
+| 29 43/29 44 | esente |  |  |  |  |
+| 29 60 |  | 17.50 |  |  |  |
+| 30 00 | esente |  |  |  |  |
+| 2205. | 10 20, 90 20 | esente |  |  |  |
+| 2207. | 10 00/20 00 | esente |  |  |  |
+| 2208. | 20 11/90 10 | esente |  |  |  |
+|  | 90 21 |  | 29.— |  |  |
+|  | 90 22 |  | 40.— |  |  |
+|  | 90 99 | esente |  |  |  |
+| 2209. | 00 00 | esente |  |  |  |
+| 2309. | 10 21 |  | 6.40 |  |  |
+|  | 10 29 |  | 5.50 |  |  |
+| 2402. | 20 10/20 20 | esente |  |  | Beedies |
+| 2403. | 91 00/99 20 | esente |  |  |  |
+| 2501. | 00 10/ |  |  |  |  |
+|  | 2706. 0000 | esente |  |  |  |
+| 2708. | 1000 | esente |  |  |  |
+| 2712. | 1000/ |  |  |  |  |
+|  | 2853. 0000 | esente |  |  |  |
+| 2903. | 1100/ |  |  |  |  |
+|  | 2904.9090 | esente |  |  |  |
+| 2905. | 11 90, 12 90 | esente |  |  |  |
+|  | 13 00, 14 90 | esente |  |  |  |
+|  | 16 90, 17 00 | esente |  |  |  |
+|  | 19 80, 22 99 | esente |  |  |  |
+|  | 29 99/42 00 | esente |  |  |  |
+|  | 43 00 | em |  |  |  |
+|  | 44 00/59 90 | esente |  |  |  |
+| 2906. | 11 90/ |  |  |  |  |
+|  | 2908. 99 80 | esente |  |  |  |
+| 2909. | 11 00, 19 99 | esente |  |  |  |
+|  | 20 99, 30 99 | esente |  |  |  |
+|  | 41 00, 43 90 | esente |  |  |  |
+|  | 44 80, 49 99 | esente |  |  |  |
+|  | 50 99, 60 90 | esente |  |  |  |
+| 2910. | 1000/ |  |  |  |  |
+|  | 3403. 11 00 | esente |  |  |  |
+| 3403. | 91 00 | esente |  |  |  |
+| 3404. | 20 00/ |  |  |  |  |
+|  | 3407. 00 00 | esente |  |  |  |
+| 3503. | 0000/ |  |  |  |  |
+|  | 3504. 00 00 | esente |  |  |  |
+| 3506. | 10 00/91 80 | esente |  |  |  |
+|  | 99 10 |  | 6.— |  |  |
+|  | 99 90 | esente |  |  |  |
+| 3507 | 1010/ |  |  |  |  |
+|  | 3603. 00 00 | esente |  |  |  |
+| 3604. | 10 00/90 00 | esente |  |  |  |
+| 3605. | 00 00/ |  |  |  |  |
+|  | 3808. 99 00 | esente |  |  |  |
+| 3809. | 10 90/ |  |  |  |  |
+|  | 3811. 29 00 | esente |  |  |  |
+| 3811. | 90 90/ |  |  |  |  |
+|  | 3813. 00 00 | esente |  |  |  |
+| 3814. | 00 90/ |  |  |  |  |
+|  | 3816. 00 00 | esente |  |  |  |
+| 3817. | 00 90/ |  |  |  |  |
+|  | 3822. 00 00 | esente |  |  |  |
+| 3823. | 11 90 |  | 1.— |  |  |
+|  | 12 90/13 00 | esente |  |  |  |
+|  | 19 90/70 00 | esente |  |  |  |
+| 3824. | 10 10 |  | 1.50 |  |  |
+|  | 19 90/99 19 | esente |  |  |  |
+|  | 99 91 |  | 2.— |  |  |
+|  | 99 99 | esente |  |  |  |
+| 3825. | 10 00/69 00 | esente |  |  |  |
+|  | 90 90 | esente |  |  |  |
+| 3826. | 00 90 | esente |  |  |  |
+| 3901. | 10 00/ |  |  |  |  |
+|  | 4911.99 90 | esente |  |  |  |
+| 5004. | 00 10/ |  |  |  |  |
+|  | 5007. 90 30 |  | 50 % |  |  |
+| 5104. | 00 00/ |  |  |  |  |
+|  | 5109. 90 00 |  | 50 % |  |  |
+| 5110. | 00 10/00 90 | esente |  |  |  |
+| 5111. | 11 00/ |  |  |  |  |
+|  | 5112. 90 90 |  | 50 % |  |  |
+| 5113. | 00 00 | esente |  |  |  |
+| 5204. | 11 00/ |  |  |  |  |
+|  | 5212. 25 00 |  | 50 % |  |  |
+| 5306. | 10 10/ |  |  |  |  |
+|  | 5311. 00 00 | esente |  |  |  |
+| 5401. | 10 00/ |  |  |  |  |
+|  | 5606. 00 90 |  | 50 % |  |  |
+| 5607. | 21 00/29 00 | esente |  |  |  |
+|  | 41 00/50 00 |  | 50 % |  |  |
+|  | 90 10/90 20 | esente |  |  |  |
+| 5607. | 90 80/ |  |  |  |  |
+|  | 5608. 19 00 |  | 50 % |  |  |
+| 5608. | 90 00 | esente |  |  |  |
+| 5609. | 00 00/ |  |  |  |  |
+|  | 5702. 10 00 |  | 50 % |  |  |
+| 5702. | 20 00 | esente |  |  |  |
+| 5702. | 31 00/ |  |  |  |  |
+|  | 5704. 90 00 |  | 50 % |  |  |
+| 5705. | 00 00 | esente |  |  |  |
+| 5801. | 10 00/ |  |  |  |  |
+|  | 6304. 99 90 |  | 50 % |  |  |
+| 6305. | 10 00 | esente |  |  |  |
+| 6305. | 20 00/ |  |  |  |  |
+|  | 6309. 00 00 |  | 50 % |  |  |
+| 6401. | 10 00/ |  |  |  |  |
+| 6601. | 10 00/99 00 | esente |  |  |  |
+| 6602. | 00 00/ |  |  |  |  |
+|  | 9706. 00 00 | esente |  |  |  |
+
+Allegato 2a
 
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-Fr./pezzo
-
-0101. 21 10
-29 11
-29 91
-0102. 29 11
-39 11
-90 12
-29 91
-39 91
-90 92
-0103. 91 10/91 20
-92 10/92 20
-0104. 10 10/10 20
-20 10/20 20
-
-esente
-esente
-
-esente
-esente
-esente
-
-16
-
-17
-
-10.—
-10.—
-10.—
-10.—
-
-33.—
-10.—
-5.—
-3.—
-Fr./100 kg peso
-lordo
-
-0105. 99 00
-0201. 10 11, 10 91
-20 11, 20 91
-30 11, 30 91
-0202. 10 11, 10 91
-20 11, 20 91
-30 11, 30 91
-0203. 11 10
-11 91
-12 10
-12 91
-19 10
-19 81
-21 10
-21 91
-22 10
-22 91
-29 10
-29 81
-
-Fr./pezzo
-
-Fr./10 kg peso
-lordo
-
-esente
-9.—
-9.—
-9.—
-9.—
-9.—
-9.—
-esente
-esente
-esente
-esente
-esente
-esente
-
-13.—
-10.—
-10.—
-13.—
-10.—
-10.—
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 25 mar. 2009 (RU 2009 1149). Aggiornato
-dal n. I cpv. 2 dell’O del 10 giu. 2011 (RU 2011 2541), dal n. 11 dell’all. 3 all’O del
-22 giu. 2011 concernente la modifica della tariffa doganale (RU 2011 3331), dal n. I cpv.
-2 dell’O del 6 giu. 2014 (RU 2014 1573 4499), dal n. 8 dell’all. 3 all’O del 10 giu. 2016
-concernente la modifica della tariffa doganale (RU 2016 2445) e dal n. 5 dell’all. 2 dell’O
-del 29 giu. 2016 che modifica la tariffa doganale relativamente ai dazi doganali per alcuni
-prodotti delle tecnologie dell’informazione, in vigore dal 1° gen. 2017 (RU 2016 2647).
-RS 632.10, allegato
-
-9
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-applicabile Aliquota normale
-meno
-
-0204. 10 10, 21 10
-22 10, 23 10
-30 10, 41 10
-42 10, 43 10
-50 10
-0205. 00 10
-0206. 10 11, 10 21
-10 91
-21 10, 22 10
-29 10
-30 10
-30 91
-41 10
-41 91
-49 10
-49 91
-80 10
-90 10
-0207. 11 10
-12 10
-14 81, 14 91
-24 10, 25 10
-27 81
-27 91
-41 10
-42 10
-43 00
-45 10
-45 91
-51 10
-52 10
-53 00
-55 10
-55 91
-60 11
-60 21
-60 91
-0208. 10 00/90 90
-0210. 11 10
-11 91
-19 10
-19 91
-0301. 11 00/19 00
-92 00/93 00
-99 20
-0302. 19 00
-71 00/79 00
-89 20, 91 00
-0303. 19 00/29 00
-89 20, 91 00
-
-10
-
-esente
-esente
-esente
-
-esente
-
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-10.—
-10.—
-10.—
-10.—
-9.—
-9.—
-9.—
-9.—
-40.—
-40.—
-10.—
-30.—
-30.—
-9.—
-10.—
-6.—
-15.—
-15.—
-6.—
-15.—
-30.—
-6.—
-15.—
-22.50
-30.—
-6.—
-15.—
-22.50
-30.—
-6.—
-15.—
-30.—
-15.—
-75.—
-75.—
-
-Contingenti doganali; disposizioni particolari
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-0304. 31 00/39 00
-49 20, 51 00
-59 20
-61 00/69 00
-82 00, 89 20
-0305. 20 00
-31 00, 39 20
-43 00/44 00
-49 20
-52 00
-59 20
-64 00
-69 20
-0402. 21 11
-91 10
-0403. 10 10/10 20
-90 31, 90 41
-90 49, 90 61
-90 72/90 79
-0405. 20 11, 20 91
-0406. 10 10
-10 20
-10 90
-20 10/20 90
-30 90
-0407. 11 10
-19 10
-21 10
-29 10
-90 10
-0408. 91 10
-99 10
-0409. 00 00
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-0504. 00 39
-0507. 10 00
-0511. 10 10
-0601. 10 10
-10 90/20 99
-0602. 10 00
-40 91/40 99
-90 11/90 99
-0603. 11 10, 12 10
-13 10
-14 10
-15 10
-
-esente
-esente
-esente
-
-18
-
-25.—
-5.—
-em18
-em
-em
-em
-em
-6.—
-8.—
-10.—
-16.—
-16.—
-3.—
-3.—
-3.—
-3.—
-3.—
-16.—
-8.—
-30.—
-19.—
-
-esente
-esente
-esente
-esente
-20.—
-20.—
-20.—
-
-miele d’acacia
-altro
-
-17.—
-20.—
-
-elemento mobile
-
-11
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-applicabile Aliquota normale
-meno
-
-19 11/19 18
-90 90
-0604. 20 29, 90 12
-90 99
-0701. 10 10
-90 10
-0702. 00 10
-00 20
-00 30
-00 90
-0703. 10 11/10 13
-10 20/10 21
-10 30/10 31
-10 40/10 41
-10 50/10 51
-10 60/10 61
-10 70/10 71
-10 80
-90 10/90 11
-90 20/90 21
-90 90
-0704. 10 10/10 11
-10 20/10 21
-10 90/10 91
-20 10/20 11
-90 11/90 18
-90 20/90 21
-90 30/90 31
-90 40/90 41
-90 50/90 51
-90 60/90 61
-90 63/90 64
-90 70/90 71
-90 80/90 81
-90 90
-0705. 11 11/11 18
-11 20/11 21
-11 91/11 98
-19 10/19 11
-19 20/19 21
-19 30/19 31
-19 40/19 41
-19 50/19 51
-19 90/19 91
-21 10/21 11
-0706. 10 10/10 11
-10 20/10 21
-10 30/10 31
-90 11/90 18
-90 21/90 28
-90 30/90 31
-90 40/90 41
-
-12
-
-20.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-5.—
-5.—
-esente
-esente
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-3.50
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-5.—
-3.50
-2.—
-2.—
-2.—
-2.—
-3.50
-5.—
-5.—
-
-3.—
-
-5.—
-
-Contingenti doganali; disposizioni particolari
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-90 50/90 51
-90 60/90 61
-90 90
-0707. 00 10/00 11
-00 20/00 21
-0708. 10 10
-10 11
-10 20
-10 21
-20 10/20 28
-20 31/20 38
-20 41/20 48
-20 91/20 98
-90 80
-90 81
-90 90
-0709. 20 90
-30 10
-30 11
-40 10/40 11
-40 20/40 21
-40 90/40 91
-60 11
-70 10/70 11
-70 90
-91 10
-91 20
-92 00/93 00
-99 40/99 41
-99 50/99 51
-99 80
-99 99
-0710. 40 00
-0711 90 10
-0712. 20 00
-90 21
-90 81/90 89
-0713. 10 19
-10 99
-20 99
-31 99
-32 19
-32 99
-33 99
-34 99, 35 99
-39 99, 50 99
-60 99, 90 89
-0714. 10 90, 20 90
-30 90, 40 90
-50 90, 90 80
-0801. 11 00/19 00
-
-5.—
-5.—
-5.—
-5.—
-5.—
-esente
-5.—
-esente
-5.—
-esente
-esente
-esente
-esente
-esente
-5.—
-esente
-esente
-5.—
-5.—
-5.—
-5.—
-esente
-5.—
-esente
-5.—
-5.—
-5.—
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-3.50
-
-5.—
-5.—
-5.—
-5.—
-
-10.—
-
-aglio e pomodori, non mescolati
-
-–.75
-–.75
-–.75
-esente
-
-13
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-applicabile Aliquota normale
-meno
-
-0802. 21 90, 22 90
-31 90, 32 90
-61 00/90 90
-0804. 10 00
-20 20/50 00
-0805. 10 00/29 00
-40 00, 90 00
-0807. 11 00/19 00
-0808. 10 11
-10 21/10 22
-10 31/10 32
-30 11, 40 11
-30 21/30 22
-40 21/40 22
-30 31/30 32
-40 31/40 32
-0809. 10 11/10 18
-10 91/10 98
-21 10/21 11
-29 10/29 11
-40 12/40 13
-40 15/40 93
-40 95
-0810. 10 10/10 11
-20 10/20 11
-20 20/20 21
-20 30
-30 12/30 22
-50 00/90 98
-0811. 10 00
-20 10
-20 90
-90 10
-90 29/90 90
-0812. 90 10
-90 80
-0813. 10 00
-40 99
-50 29
-0901. 12 00/22 00
-90 20
-0904. 12 00, 22 00
-0906. 20 00
-0908. 12 00, 22 00
-32 00
-0909. 21 00/
-0910. 99 00
-1001. 19 90
-
-14
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-2.50
-esente
-esente
-esente
-2.50
-2.50
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-5.—
-
-22.50
-8.—
-22.50
-
-5.—
-15.50
-
-Contingenti doganali; disposizioni particolari
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-1006. 30 90
-40 90
-1007. 10 00, 90 90
-1008. 50 29
-90 27
-
-esente
-esente
-esente
-esente
-esente
-
-1102. 90 59
-1104. 30 99
-1106. 10 90
-1107. 10 19, 20 19
-1108. 11 90
-12 90
-13 90
-14 90
-19 19
-19 99
-20 90
-1201. 10 00, 90 99
-1202. 30 00, 41 99
-42 99
-1203. 00 90
-1204. 00 99
-1205. 10 31/10 39
-10 61/10 69
-90 31/90 39
-90 61/90 69
-1206. 00 31/00 39
-00 61/00 69
-1207. 10 91/10 99
-21 00
-29 91/29 99
-30 91/ 3099
-40 91/40 99
-50 91/50 99
-60 91/60 99
-70 91/70 99
-91 18/91 19
-99 27/99 29
-99 88/99 89
-1208. 10 90
-90 90
-1404. 20 90
-1501. 10 91/10 99
-20 91/20 99
-90 91/90 99
-1502. 10 91/10 99
-90 91/90 99
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-amaranto (Amaranthus L.) e kañiwa
-(Chenopodium pallidicaule)
-
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-
-15
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-1504. 10 98/10 99
-20 91/20 99
-30 91/30 99
-1505. 00 99
-1506. 00 91/00 99
-
-esente
-esente
-esente
-esente
-esente
-
-1508. 10 90
-90 18/90 19
-90 98/90 99
-1509. 10 91/10 99
-90 91/90 99
-1510. 00 91/00 99
-1511. 10 90
-90 18/90 19
-90 98/90 99
-1512. 11 90
-19 18/19 19
-19 98/19 99
-21 90
-29 91/29 99
-1513. 11 90
-19 18/19 19
-19 98/19 99
-21 90
-29 18/29 19
-29 98/29 99
-1514. 11 90, 19 91
-19 99, 91 90
-99 91, 99 99
-1515. 21 90
-29 91/29 99
-30 91/30 99
-50 19
-50 91/50 99
-90 13/90 19
-90 28/90 29
-90 38/90 39
-90 98/90 99
-1516. 10 91/10 99
-20 92/20 98
-1517. 10 62, 10 67
-10 72, 10 77
-10 82, 10 87
-10 92, 10 97
-90 20
-90 62, 90 67
-1518. 00 19
-00 89/00 92
-00 97
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-em
-esente
-em
-esente
-esente
-esente
-
-16
-
-per usi tecnici
-per usi tecnici
-per usi tecnici
-olio di piede di bue, grassi e oli di ossa,
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-per usi tecnici
-
-per usi tecnici
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-1520. 00 00
-1521. 90 20
-1601. 00 21, 00 31
-00 49
-1602. 10 10
-20 10
-31 10, 32 10
-39 10
-41 11
-1604. 12 90, 13 90
-14 90, 15 90
-16 90, 17 00
-19 99
-20 90
-1701. 13 00/14 00
-
-esente
-esente
-
-esente
-
-15.—
-15.—
-42.50
-25.—
-25.—
-52.—
-
-esente
-esente
-esente
-esente
-esente
-esente
-
-13 00/14 00
-12 00
-99 99
-
-22.—
-22.—
-22.—
-7.—
-
-1702. 50 00
-90 22/90 28
-1704. 10 10/90 31
-90 32
-90 41/90 93
-1802. 00 90/
-1805. 00 00
-1806. 10 10/90 69
-1901. 10 11/90 96
-90 99
-1902. 11 10/40 90
-1903. 00 00
-1904. 10 10/90 10
-90 90
-1905. 10 10/40 29
-90 25/90 39
-90 71/90 89
-2001. 90 11
-90 20
-90 92
-
-esente
-em
-em
-esente
-em
-esente
-em
-em
-em
-em
-em
-esente
-esente
-esente
-
-90 98
-
-esente
-
-2002. 90 10
-2004. 10 12
-
-esente
-em
-
-contingente doganale annuale di 7 000 t
-peso netto, solo a uso commestibile, non
-per raffinazione)
-contingente doganale annuale di 10 000 t
-peso netto
-
-esente
-esente
-em
-esente
-em
-
-cuori di palma; ignami, patate dolci e
-parti commestibili di piante simili con
-tenore, in peso, di amido di 5 % o più
-pimenti del genere Capsicum o Pimenta,
-funghi, capperi e olive
-
-17
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-10 14, 10 92
-10 94
-90 13
-90 41
-90 43
-2005. 60 90
-2006. 00 10/00 20
-00 80
-
-esente
-esente
-
-2007. 10 00
-
-esente
-
-91 10
-91 20
-99 11
-99 19
-
-esente
-em
-esente
-esente
-
-99 21
-99 29
-
-esente
-esente
-
-2008. 11 90/1910
-19 90
-20 00
-30 10
-91 00
-93 10
-
-esente
-
-97 11
-99 11
-99 19
-
-esente
-esente
-esente
-
-99 96
-99 98
-2009. 11 10/19 40
-21 20, 29 20
-31 19
-39 19
-41 10/49 20
-69 10
-81 10/81 20
-89 81/89 99
-90 61/90 69
-90 98/90 99
-2101. 11 00
-12 11
-12 19
-12 91
-12 99
-20 11
-20 19
-20 91
-20 99/30 00
-2102. 10 99
-
-esente
-esente
-
-18
-
-em
-em
-esente
-esente
-
-5.10
-4.20
-
-esente
-esente
-esente
-
-esente
-esente
-esente
-50.—
-esente
-esente
-esente
-esente
-esente
-em
-esente
-em
-esente
-em
-esente
-em
-esente
-esente
-
-non a base di frutta a granella, ciliege o
-prugne
-non a base di frutta a granella, ciliege o
-prugne
-
-non a base di frutta a granella, ciliege o
-prugne
-non a base di frutta a granella, ciliege o
-prugne
-7.50
-12.50
-polpa, senza aggiunta di zuccheri o di
-altri dolcificanti
-non a base di frutta a granella, ciliege o
-prugne
-14.—
-14.—
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-20 19
-20 29/30 00
-2103. 10 00/20 00
-30 18/90 00
-2104. 10 00
-20 00
-2105. 00 10/00 53
-2106. 10 11
-10 19/90 10
-2106. 90 21/90 23
-90 24
-90 29/90 30
-90 40
-90 50/90 96
-90 99
-2201. 10 00
-2202. 10 00
-91 00
-99 90
-2203. 00 10/00 39
-2204. 21 50
-22 41/22 42
-22 50
-29 43/29 44
-29 60
-30 00
-2205. 10 20, 90 20
-2207. 10 00/20 00
-2208. 20 11/90 10
-90 21
-90 22
-90 99
-2209. 00 00
-2309. 10 21
-10 29
-2402. 20 10/20 20
-2403. 91 00/99 20
-2501. 00 10/
-2706. 0000
-2708. 1000
-2712. 1000/
-2853. 0000
-2903. 1100/
-2904.9090
-2905. 11 90, 12 90
-13 00, 14 90
-16 90, 17 00
-
-esente
-esente
-esente
-esente
-esente
-em
-em
-em
-esente
-em
-esente
-esente
-em
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-non a base di frutta a granella
-non a base di frutta a granella
-
-17.50
-17.50
-17.50
-
-29.—
-40.—
-6.40
-5.50
-
-esente
-esente
-
-Beedies
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-19
-
-632.911
-
-Voce di tariffa
-
-Tariffe doganali
-
-Aliquota di dazio preferenziale
-applicabile Aliquota normale
-meno
-
-19 80, 22 99
-29 99/42 00
-43 00
-44 00/59 90
-2906. 11 90/
-2908. 99 80
-2909. 11 00, 19 99
-20 99, 30 99
-41 00, 43 90
-44 80, 49 99
-50 99, 60 90
-2910. 1000/
-3403. 11 00
-3403. 91 00
-3404. 20 00/
-3407. 00 00
-3503. 0000/
-3504. 00 00
-3506. 10 00/91 80
-99 10
-99 90
-3507 1010/
-3603. 00 00
-3604. 10 00/90 00
-3605. 00 00/
-3808. 99 00
-3809. 10 90/
-3811. 29 00
-3811. 90 90/
-3813. 00 00
-3814. 00 90/
-3816. 00 00
-3817. 00 90/
-3822. 00 00
-3823. 11 90
-12 90/13 00
-19 90/70 00
-3824. 10 10
-19 90/99 19
-99 91
-99 99
-3825. 10 00/69 00
-90 90
-3826. 00 90
-
-20
-
-esente
-esente
-em
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-6.—
-
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-esente
-
-1.—
-1.50
-2.—
-
-Contingenti doganali; disposizioni particolari
-
-632.911
-
-O sulle preferenze tariffali
-
-Voce di tariffa
-
-Aliquota di dazio preferenziale
-
-Contingenti doganali; disposizioni particolari
-
-applicabile Aliquota normale
-meno
-
-3901. 10 00/
-4911.99 90
-5004. 00 10/
-5007. 90 30
-5104. 00 00/
-5109. 90 00
-5110. 00 10/00 90
-5111. 11 00/
-5112. 90 90
-5113. 00 00
-5204. 11 00/
-5212. 25 00
-5306. 10 10/
-5311. 00 00
-5401. 10 00/
-5606. 00 90
-5607. 21 00/29 00
-41 00/50 00
-90 10/90 20
-5607. 90 80/
-5608. 19 00
-5608. 90 00
-5609. 00 00/
-5702. 10 00
-5702. 20 00
-5702. 31 00/
-5704. 90 00
-5705. 00 00
-5801. 10 00/
-6304. 99 90
-6305. 10 00
-6305. 20 00/
-6309. 00 00
-6401. 10 00/
-6601. 10 00/99 00
-6602. 00 00/
-9706. 00 00
-
-esente
-50 %
-50 %
-esente
-50 %
-esente
-50 %
-esente
-50 %
-esente
-esente
-
-50 %
-50 %
-
-esente
-50 %
-esente
-50 %
-esente
-50 %
-esente
-50 %
-esente
-esente
-
-21
-
-632.911
-
-Tariffe doganali
-
-Allegato 2a19
-
-19
-
-22
-
-Introdotto dal n. II cpv. 2 dell’O del 7 dic. 2007 (RU 2007 7053). Abrogato dal II cpv. 2
-dell’O del 25 mar. 2009, con effetto dal 1° apr. 2009 (RU 2009 1149).
-
-O sulle preferenze tariffali
-
-632.911
 Allegato 3
+
 (art. 10)
 
-Riduzione tariffale per le merci delle voci di tariffa 1006.4020 e
-1701.1100/9999
-Le aliquote di dazio per le merci della voce di tariffa 1006.4020 (rotture di riso, per
-l’alimentazione di animali) e le merci delle voci di tariffa 1701.1100/9999 (zuccheri
-di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido)
-vengono ridotte nel modo seguente:
+# Riduzione tariffale per le merci delle voci di tariffa 1006.4020 e 1701.1100/9999
+
+Le aliquote di dazio per le merci della voce di tariffa 1006.4020 (rotture di riso, per l’alimentazione di animali) e le merci delle voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido) vengono ridotte nel modo seguente:
+
 Voce di tariffa 1006.4020 (rotture di riso):
+
 1° aprile 2007 – riduzione del 55 % dell’aliquota normale
+
 1° settembre 2008 – riduzione dell’80 % dell’aliquota normale
+
 1° settembre 2009 – riduzione completa
-Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio
-chimicamente puro, allo stato solido):
+
+Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido):
+
 1° aprile 2007 – riduzione del 75 % dell’aliquota normale
+
 1° luglio 2008 – riduzione dell’80 % dell’aliquota normale
+
 1° luglio 2009 – riduzione completa
 
-23
-
-632.911
-
-24
-
-Tariffe doganali
+[^1]: RS 632.91
+[^2]: RS 632.10
+[^3]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^4]: RS 632.102.1
+[^5]: Introdotto dal n. 1 dell’all 2 all’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Nuovo testo giusta l’all. 2 n. II 2 dell’O del 1° mag. 2019 sulla sospensione temporanea delle aliquote di dazio per materiali tessili e materiali tessili intermedi, in vigore dal 1° lug. 2019 con effetto sino al 31 dic. 2023 (RU 2019 1611).
+[^6]: Nuovo testo giusta il n. I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
+[^7]: Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
+[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuove voci di tariffa giusta il n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^10]: RS 0.632.11
+[^11]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^12]: RS 946.201
+[^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 n. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 n. II 9 5751]
+[^14]: Abrogato dal n. 11 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
+[^15]: RS 632.10, allegato
+[^16]: elemento mobile
