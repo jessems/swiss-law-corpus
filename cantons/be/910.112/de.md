@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "910.112"
 title: "Verordnung über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/101175/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202011/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19718"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Erhaltung der Lebensgrundlagen und der Kulturlandschaft *
 (ELKV)
-vom 05.11.1997 (Stand 01.01.2020)
+vom 05.11.1997 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 41, 44, 45 und 51 des Kantonalen Landwirtschaftsgesetzes
@@ -157,45 +157,11 @@ Vorgaben zur Ausführung von Erdarbeiten,
 Umsetzung von Rekultivierungsmassnahmen.
 
 3…*
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
-
-Art. 5 *
-
-…
+Art. 3–11 * …
 
 910.112
 
 4
-
-Art. 6 *
-
-…
-
-Art. 7 *
-
-…
-
-Art. 8 *
-
-…
-
-Art. 9 *
-
-…
-
-Art. 10 *
-
-…
-
-Art. 11 *
-
-…
 
 4 Förderung der Biodiversität und der Landschaftsqualität *
 4.1 Vernetzungsbeiträge *
@@ -216,55 +182,40 @@ Beitragsberechtigt sind Biodiversitätsförderflächen und -objekte im Sinne von
 Artikel 62 Absatz 1 DZV2), sofern sie *
 a
 b
-c*
-d*
-e
-f*
-
-1)
-2)
 
 der landwirtschaftlichen Nutzfläche angehören,
 nach den Vorgaben eines genehmigten Vernetzungsprojektes angelegt
 und bewirtschaftet werden,
+c–d *
 …
-…
+e
 nicht in der Bauzone liegen,
-bei der Agrardatenerhebung des laufenden Jahres als Biodiversitätsförderflächen oder -objekte angemeldet worden sind.
-
-SR 910.13
-SR 910.13
-
-5
-
-910.112
-
+f * bei der Agrardatenerhebung des laufenden Jahres als Biodiversitätsförderflächen oder -objekte angemeldet worden sind.
 Art. 14 *
 
 Vernetzungsprojekt
 1. Begriff und Inhalt
 1
 Ein Vernetzungsprojekt ist ein Vorhaben, das in einem bestimmten Projektperimeter die zielorientierte räumliche Verbindung und Bewirtschaftung von Biodiversitätsförderflächen und -objekten gemäss der DZV festlegt. *
-2
-
-…*
-
-3
-
-…*
-
-4
+2–4
 
 …*
 
 Art. 15 *
-1
+1–2
 …*
-2
+
+1)
+2)
+
+SR 910.13
+SR 910.13
 
 2. Weisungen *
 
-…*
+5
+
+910.112
 
 3
 
@@ -293,11 +244,6 @@ Zwischen- und Schlussbericht gemäss den Vorgaben des LANAT.
 
 Sie überprüft nach Artikel 20 Absatz 4 jährlich die für Vernetzungsbeiträge
 neu angemeldeten Biodiversitätsförderflächen und –objekte gemäss den Vorgaben des LANAT.
-
-910.112
-
-6
-
 3
 
 Sie bestimmt die Beratungspersonen nach Artikel 17a gemäss den Vorgaben
@@ -316,6 +262,11 @@ Für jeden Projektperimeter besteht eine RKS. Diese besteht aus mindestens
 sechs Personen und wird unter Berücksichtigung der unterschiedlichen Interessen ausgewogen zusammengesetzt. Eine angemessene bäuerliche Vertretung,
 der Beizug von Natur- und Landschaftsschutzfachpersonen sowie weiterer
 Betroffener sind zu gewährleisten.
+
+910.112
+
+6
+
 2
 
 Die RKS bezeichnet in Absprache mit dem LANAT eine für die Geschäftsführung zuständige Stelle. Diese Geschäftsstelle kann durch den regionalen Landwirtschaftsverein, die Regionalkonferenz, die Planungsregion oder durch den
@@ -339,17 +290,9 @@ Art. 16 *
 1
 Bestehende Richtpläne, die ausschliesslich Vernetzungsprojekte nach der
 DZV zum Gegenstand haben, werden am 1. Januar 2017 ausser Kraft gesetzt. *
-2
+2–3
 
 …*
-
-3
-
-…*
-
-7
-
-910.112
 
 Art. 17 *
 5. Projektdauer und Überprüfung
@@ -368,6 +311,11 @@ kann gestützt auf Anhang 4 Buchstabe B Ziffer 5 DZV davon abgewichen werden. *
 Wird das Vernetzungsprojekt nicht aufgehoben, besteht es während weiteren
 acht Kalenderjahren in seiner ursprünglichen oder abgeänderten Form weiter.
 Die Absätze 1 und 2 gelten sinngemäss. *
+
+7
+
+910.112
+
 4
 
 Jeweils vier Jahre nach dem Umsetzungsbeginn muss die RKS gestützt auf
@@ -404,10 +352,6 @@ Artikel 61 Absatz 4 DZV.
 
 …*
 
-910.112
-
-8
-
 Art. 19 *
 Verpflichtungsdauer und Bewirtschaftung
 1
@@ -418,26 +362,26 @@ Objekte mindestens bis zum Ablauf der Umsetzungsperiode des Vernetzungsprojekts 
 Nach Ablauf der Umsetzungsperiode des Vernetzungsprojekts können die Bewirtschafterinnen und Bewirtschafter neu entscheiden, ob die Fläche oder das
 Objekt für die nächste Umsetzungsperiode als Vernetzungselement weitergeführt werden soll. *
 3
+4
 
 …*
-
-4
 
 Wirkt sich eine Reduktion der Beitragsansätze oder eine wesentliche Änderung der durch das LANAT oder das BLW festgelegten Voraussetzungen und
 Bedingungen zum Nachteil der Bewirtschafterin oder des Bewirtschafters aus,
 so kann diese oder dieser die Änderungen übernehmen oder die betroffenen
 Flächen und Objekte abmelden und auf die Vernetzungsbeiträge verzichten. *
+
+910.112
+
+8
+
 Art. 20 *
 Gesuch
 1
 Die Bewirtschafterinnen und Bewirtschafter haben dem LANAT zum Zeitpunkt
 der Stichtagserhebung des Jahres, für das der Vernetzungsbeitrag erstmals
 beantragt wird, im kantonalen Agrarinformationssystem ein elektronisches Beitragsgesuch einzureichen. *
-2
-
-…*
-
-3
+2–3
 
 …*
 
@@ -452,14 +396,6 @@ betreffend die Ziel- und Leitarten und deren Bedürfnisse sowie die agrarpolitis
 Das LANAT genehmigt die eingereichten Gesuche. Gegenstand der Genehmigung sind insbesondere auch die schriftlich vereinbarten Abweichungen von
 den Nutzungsvorschriften nach Artikel 62 Absatz 5 DZV1). *
 
-1)
-
-SR 910.13
-
-9
-
-910.112
-
 4.2 Landschaftsqualitätsbeiträge *
 Art. 20a *
 1
@@ -472,60 +408,31 @@ Die Landschaftsqualitätsbeiträge werden nur an Bewirtschafterinnen und Bewirts
 3
 
 Die Beiträge dürfen die Ansätze nach Anhang 7 Ziffer 4.1 DZV nicht übersteigen.
-Art. 20b *
-
-…
-
-Art. 20c *
-
-…
-
-Art. 20d *
-
-…
-
-Art. 20e *
-
-…
-
-Art. 20f *
-
-…
-
-Art. 20g *
-
-…
-
-Art. 20h *
+Art. 20b–20h *
 
 …
 
 4.3 Kontrolle und Beitragszahlung *
-Art. 20i *
+Art. 20i–20k *
+
+1)
+
+SR 910.13
 
 …
 
-Art. 20k *
+9
 
-…
+910.112
 
 Art. 20l * Kontrollen in den Betrieben
 1
 Das LANAT ist verantwortlich für die Durchführung der öffentlich-rechtlichen
-Kontrollen gemäss Artikel 104 DZV2). *
+Kontrollen gemäss Artikel 104 DZV1). *
 2
 
 Es zieht für die Kontrollen gemäss Absatz 1 Kontrollorganisationen bei, die
 gemäss EN 45004 bzw. ISO/IEC 17020 akkreditiert sind. *
-
-2)
-
-SR 910.13
-
-910.112
-
-10
-
 3
 
 Es sorgt dafür, dass sich die Koordination der Kontrollen gemäss Absatz 1 so wie deren Häufigkeit nach der eidgenössischen Verordnung vom 23. Oktober
@@ -546,11 +453,7 @@ Das LANAT richtet die Beiträge im Rahmen des genehmigten Kredits aus. *
 Reicht der genehmigte Kredit nicht aus, so werden die Landschaftsqualitätsbeiträge mit Ausnahme der einmaligen Investitionsbeiträge linear gekürzt und
 die Vernetzungsbeiträge auf bereits im Vorjahr geförderte Flächen und Objekte
 beschränkt. *
-3
-
-…*
-
-4
+3–4
 
 …*
 
@@ -571,17 +474,18 @@ ausbezahlt; Beiträge für bereits erbrachte Leistungen werden nicht zurückgefo
 Verzichten die Bewirtschafterinnen und Bewirtschafter bei Änderungen eines
 laufenden Projekts auf Vernetzungsbeiträge (Art. 19 Abs. 4) oder auf Landschaftsqualitätsbeiträge, werden Beiträge für bereits erbrachte Leistungen nicht
 zurückgefordert. *
-5
-
+1)
 2)
 
-…*
-
+SR 910.13
 SR 910.15
 
-11
-
 910.112
+5
+
+10
+
+…*
 
 5 Landwirtschaftlicher Pflanzenschutz
 Art. 21
@@ -589,36 +493,55 @@ Vollzugsorgane *
 1
 Zum Schutz der landwirtschaftlichen Kulturpflanzen und der landwirtschaftlich
 genutzten Flächen vor Schadorganismen unterhält das LANAT eine Fachstelle
-Pflanzenschutz, welche die eidgenössische Pflanzenschutzgesetzgebung und
-im Bereich der Pflanzenschutzmittel die eidgenössische Chemikalien-, Landwirtschafts- und Umweltschutzgesetzgebung vollzieht. *
+Pflanzenschutz, welche die kantonalen Bestimmungen zum landwirtschaftlichen Pflanzenschutz, die eidgenössische Pflanzengesundheitsgesetzgebung
+und im Bereich der Pflanzenschutzmittel die eidgenössische Chemikalien-,
+Landwirtschafts- und Umweltschutzgesetzgebung vollzieht. *
 2
 
-Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b folgende Massnahmen zur Bekämpfung des Feuerbrands: *
-a
-
-Information der Bevölkerung über Meldepflicht, Ansprechpersonen, Befallssituation, Massnahmen und Vorgehen zur Bekämpfung,
+Den Gemeinden obliegen gegen Abgeltung nach Artikel 26b namentlich folgende Aufgaben zur Überwachung, Prävention und Bekämpfung besonders
+gefährlicher Schadorganismen: *
+a * Information der Bevölkerung,
 b
 Annahme und Bearbeitung von Verdachtsmeldungen,
-c
-Entfernung und Vernichtung befallener Pflanzen oder Pflanzenteile,
-d
-Bezeichnung von Schutzobjekten und Abschluss von Bewirtschaftungsverträgen,
-e
-Gebietsüberwachung,
-f
-Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b
-an die Fachstelle für Pflanzenschutz.
+c–d *
+…
+e * Gebietsüberwachung unter Anleitung der Fachstelle Pflanzenschutz,
+e1 * Umsetzung der notwendigen Massnahmen unter Anleitung der Fachstelle
+Pflanzenschutz,
+f * Berichterstattung und Abrechnung über die Abgeltungen nach Artikel 26b
+an die Fachstelle Pflanzenschutz.
 3
-Das LANAT kann für einzelne Aufgaben weitere Personen und Organisationen heranziehen und diese abgelten. *
+Das LANAT kann für einzelne Aufgaben weitere Personen und Organisationen beiziehen und diese abgelten. *
 4
 
-Zur Überwachung des Gesundheitszustands der Kulturpflanzen und der Gefährdungslage der landwirtschaftlich genutzten Flächen sind die Mitarbeiterinnen und Mitarbeiter des LANAT und der Gemeinden befugt, Grundstücke jederzeit ohne Anmeldung zu betreten. *
+…*
+
+Art. 21a * Weisungen
+1
+Das LANAT kann nach Anhörung der kommunalen Verbände und gestützt auf
+die Vorgaben des Bundes verwaltungsinterne Weisungen betreffend die Aufgaben nach Artikel 21 Absatz 2 erlassen.
+Art. 21b * Auskunfts- und Betretungsrecht
+1
+Zur Überwachung des Gesundheitszustands der Kulturpflanzen und der Gefährdungslage sowie zur Kontrolle der angeordneten Massnahmen sind die mit
+den Pflanzengesundheitsmassnahmen betrauten Organe befugt, Auskünfte
+einzuholen und Grundstücke zu betreten.
+2
+
+Zu den Gebäuden ist ihnen nach Voranmeldung Zutritt zu gewähren.
+
+11
+
+910.112
+
 Art. 22
 Meldepflicht
 1
-Bewirtschafterinnen und Bewirtschafter, welche auf ihren oder angrenzenden
-Grundstücken besonders gefährliche Schadorganismen feststellen, die nach
-den Vorschriften des Bundes oder des Kantons meldepflichtig sind, haben unverzüglich die Fachstelle für Pflanzenschutz, die Fachstelle für Obst und Beeren oder das INFORAMA zu benachrichtigen. *
+Wer den Verdacht hat oder feststellt, dass Schadorganismen auftreten, die
+nach den Vorschriften des Bundes oder des Kantons meldepflichtig sind, muss
+dies so schnell wie möglich der Fachstelle Pflanzenschutz melden. *
+2
+
+Die Fachstelle Pflanzenschutz leitet die Meldung an die zuständige Waldabteilung weiter, wenn Waldflächen betroffen sind. *
 Art. 22a *
 
 Schadorganismen
@@ -627,11 +550,6 @@ Schadorganismen
 Als Schadorganismen im Sinne dieser Verordnung gelten Arten, Stämme oder
 Biotypen von Pflanzen, Tieren oder Krankheitserregern, die landwirtschaftliche
 Kulturpflanzen bedrohen und schwierig zu bekämpfen sind.
-
-910.112
-
-12
-
 2
 
 Landwirtschaftliche Kulturpflanzen gelten als bedroht, wenn eine starke Ausbreitung der Schadorganismen über grosse Distanzen hinweg wahrscheinlich
@@ -644,8 +562,8 @@ der befallene Pflanzenbestand eine Gefahr für Menschen oder Tiere darstellen w�
 
 Art. 22b * 2. Obligatorische Bekämpfungsmassnahmen
 1
-Die Fachstelle für Pflanzenschutz kann die Bekämpfung von bestimmten
-Schadorganismen auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a ausgeht, obligatorisch erklären. *
+Die Fachstelle Pflanzenschutz kann die Bekämpfung von bestimmten Schadorganismen auf Parzellen, von denen eine Bedrohung im Sinne von Artikel 22a
+ausgeht, obligatorisch erklären. *
 2
 
 Die Bewirtschafterinnen und Bewirtschafter von Parzellen, die vom Obligatorium nach Absatz 1 erfasst sind, müssen die entsprechenden Schadorganismen
@@ -653,57 +571,18 @@ entfernen und vernichten; falls die Parzelle nicht bewirtschaftet wird, sind die
 Massnahmen von den Eigentümerinnen und Eigentümern zu treffen. *
 3
 
-Die Fachstelle für Pflanzenschutz setzt dafür eine angemessene Frist.
+Die Fachstelle Pflanzenschutz setzt dafür eine angemessene Frist. *
 
 4
 
 Gelten für die betroffenen Parzellen Bewirtschaftungsregeln nach der Landwirtschaftsgesetzgebung, so sind diese einzuhalten.
 Art. 23 *
-3. Bekämpfung des Feuerbrands
-1
-Die Bekämpfung des Feuerbrands hat in erster Linie Schutzobjekte mit ihrer
-Umgebung im Umkreis von 500 Metern zum Gegenstand; Schutzobjekte sind
-insbesondere
-a
-b
-c
 
-Erwerbsobstanlagen des Kernobstbaus,
-Baumschulen mit Feuerbrandwirtspflanzen,
-besonders wertvolle Hochstammkernobstgärten.
-2
-Im ganzen Kantonsgebiet sind der Anbau und das Anpflanzen besonders anfälliger Wirtspflanzen des Feuerbrands nach Anhang 1 verboten. 1)
-3
-
-a
-b
-1)
-
-Die Fachstelle für Pflanzenschutz kann zum Zweck der Prävention
-in Absprache mit der Kantonstierärztin oder dem Kantonstierarzt und den
-Imkervereinigungen zeitliche und örtliche Beschränkungen des Verstellens von Bienenvölkern verfügen,
-eine vorbeugende Rodung des Cotoneasters Ehrh. (Stein-, Zwergmispel)
-verfügen.
-Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD)
-vom 15. April 2002 über die verbotenen Pflanzen (SR 916.205.1) Anbau- und Anpflanzverbote
-enthält, gilt das Anbau- und Anpflanzverbot nach Artikel 23 Absatz 2 ab dem 1. Juni 2010.
-
-13
+…
 
 910.112
 
-4
-
-Das LANAT kann nach Anhörung der kommunalen Verbände verwaltungsinterne Weisungen erlassen, insbesondere über
-a
-b
-c
-d
-
-die Ausscheidung von Schutzobjekten,
-die Gebietsüberwachung,
-die Berichterstattung,
-das Gesuchs- und Abrechnungswesen.
+12
 
 Art. 24
 
@@ -712,9 +591,7 @@ Kantonsbeiträge
 1
 Werden Bundesbeiträge nur unter der Bedingung von Kantonsbeiträgen erbracht, so kann der Kanton die von der Bundesgesetzgebung verlangten Mindestleistungen gewähren.
 Art. 25
-
-2. Beiträge an die Prävention, die Bekämpfung
-und die Ersatzpflanzungen *
+2. Beiträge an die Prävention und Bekämpfung *
 1
 An die Kosten der Prävention und Bekämpfung von Schadorganismen kann
 der Kanton Beiträge leisten, wenn *
@@ -724,8 +601,7 @@ b
 die Massnahme besonders hohe Aufwendungen verursacht;
 besonders kostspielige gemeinschaftliche Unternehmen zur Ausführung
 gelangen oder
-c
-auf Veranlassung der Fachstelle für Pflanzenschutz biologische, biotechnische oder integrierte Pflanzenschutzmassnahmen durchgeführt werden.
+c * auf Veranlassung der Fachstelle Pflanzenschutz biologische, biotechnische oder integrierte Pflanzenschutzmassnahmen durchgeführt werden.
 2
 Die Fachstelle überwacht die Bekämpfungsaktionen.
 3
@@ -741,19 +617,15 @@ Art. 26
 3. Beitragsgesuche
 1
 Beitragsgesuche sind vor Durchführung der Massnahme bei der Fachstelle
-für Pflanzenschutz einzureichen.
+Pflanzenschutz einzureichen. *
 2
-3
 
 …*
 
+3
+
 Das Gesuch um Abfindung nach Artikel 25 Absatz 3 ist sofort nach Feststellung des Schadens, spätestens aber innert Jahresfrist seit Durchführung der
 schädigenden Massnahme einzureichen und zu begründen.
-
-910.112
-
-14
-
 Art. 26a * 4. Auszahlung
 1
 Das LANAT richtet die Beiträge nach den Artikeln 24 und 25 im Rahmen des
@@ -763,24 +635,23 @@ genehmigten Kredits aus.
 Reicht der genehmigte Kredit nicht aus, sind die mit Bundesbeiträgen geförderten Flächen und Gegenstände zu bevorzugen, soweit die Ausrichtung von
 Kantonsbeiträgen eine Voraussetzung zur Auslösung von Bundesbeiträgen
 darstellt.
+
+13
 Art. 26b *
+1–2
+…*
 
-Abgeltung für Massnahmen der Gemeinden zur Bekämpfung des
-Feuerbrands
-1
-An die Kosten für die vollständige oder bodenebene Entfernung befallener
-Pflanzen, welche die Bewirtschafterin oder der Bewirtschafter in Absprache mit
-der Kontrollperson der Gemeinde selbst vornimmt, können folgende pauschalen Abgeltungen gewährt werden:
-a
-b
-c
+910.112
+Abgeltung für Aufgaben der Gemeinden *
 
-je nach Umfang 50 bis 300 Franken je Baum,
-40 Franken je Strauch,
-12.50 Franken je Quadratmeter für bodendeckende Pflanzen.
-2
-Der Personalaufwand der Gemeinden für Kontrollen und Bekämpfungsmassnahmen wird je nach den Anforderungen an das eingesetzte Personal mit einem Pauschalansatz zwischen 25 und höchstens 50 Franken pro Stunde abgegolten; die Ansätze für die Vergütung von Spesen richten sich nach Artikel 6
-Absatz 1 der eidgenössischen Verordnung vom 6. Dezember 1994 über Finanzhilfen an Vergütungen nach dem Landwirtschaftsgesetz (Landwirtschaftliche Vergütungsverordnung1)).
+2a
+
+Der Personalaufwand der Gemeinden für Überwachung, Prävention und Bekämpfungsmassnahmen wird mit der von der Bundesgesetzgebung vorgesehenen Tagespauschale abgegolten. *
+2b
+
+Bekämpfungsmassnahmen, welche die Bewirtschafterin oder der Bewirtschafter in Absprache mit der Kontrollperson der Gemeinde selbst vornimmt,
+werden in gleichem Umfang abgegolten. Die Abrechnung erfolgt durch die
+Gemeinden. *
 3
 
 Der den Gemeinden und den von ihnen beauftragten Personen anfallende
@@ -793,14 +664,7 @@ empfohlenen Ansätze gelten als Richtwerte.
 Art. 26c * Schutzobjekte und -massnahmen
 1
 Belegstationen, die der Bienenzucht dienen, können auf Gesuch der Trägerorganisationen geschützt werden.
-1)
-
-SR 916.013
-
-15
 2
-
-910.112
 
 Die Fachstelle Bienen kann als Schutzmassnahmen anordnen, dass
 
@@ -824,6 +688,11 @@ Verfahren
 1
 Gesuche nach Artikel 26c Absatz 1 sind auf dem amtlichen Formular bei der
 Fachstelle Bienen einzureichen.
+
+910.112
+
+14
+
 2
 
 Für die Behandlung der Gesuche und den Vollzug der verfügten Massnahmen zieht die Fachstelle Bienen den kantonalen Veterinärdienst bei.
@@ -849,15 +718,9 @@ Grundsatz
 Der Kanton kann für Flächen nach Artikel 35 DZV mit mehr als 35 Prozent
 Hangneigung (Steillagen) in Ergänzung der Hangbeiträge des Bundes Bewirtschaftungsbeiträge ausrichten, wenn *
 a
-
-die Flächen in Schwerpunktregionen nach Artikel 29 Absatz 2 liegen und
-
-910.112
-
-16
-
 b
 
+die Flächen in Schwerpunktregionen nach Artikel 29 Absatz 2 liegen und
 es sich um Wiesen handelt, deren landwirtschaftliche Nutzung und Pflege
 gefährdet ist, und deswegen die Biodiversität und wertvolle traditionelle
 Kulturlandschaften verloren zu gehen drohen.
@@ -874,6 +737,11 @@ Höhe der Bewirtschaftungsbeiträge *
 1
 Die Bewirtschaftungsbeiträge betragen höchstens 260 Franken je Hektare
 und Jahr. *
+
+15
+
+910.112
+
 2
 
 Das LANAT legt die Schwerpunktregionen (Art. 27 Abs. 1 Bst. a ) sowie die
@@ -902,11 +770,6 @@ Die öffentlich aufzulegenden Pläne sowie die Verzeichnisse sind nachzuführen.
 
 Die Bewirtschafterinnen und Bewirtschafter vermerken Änderungen in der Bewirtschaftungsart oder in der Nutzungsberechtigung jährlich im elektronischen
 Erhebungsformular für die Ausrichtung der Direktzahlungen gemäss DZV. *
-
-17
-
-910.112
-
 Art. 31 *
 Auszahlung
 1
@@ -921,6 +784,11 @@ Art. 33
 1
 An Schäden, die durch nicht vorhersehbare und nicht versicherbare Naturereignisse an im Kanton Bern gelegenen Grundstücken entstanden sind, kann
 ein Beitrag von 30 bis 50 Prozent des anrechenbaren Schadens geleistet werden.
+
+910.112
+
+16
+
 2
 
 Kantonsbeiträge werden nur geleistet, wenn für den gleichen Schaden ein
@@ -949,13 +817,7 @@ b
 die Daten der amtlichen Vermessung und
 das steuerbare Einkommen und das steuerbare Vermögen der einzelnen
 Beitragsempfängerinnen und Beitragsempfänger.
-
-910.112
-
-18
-
 2
-
 Es stellt sicher, dass die Bewirtschafterinnen und Bewirtschafter mit den für
 die Geltendmachung der Direktzahlungen zugewiesenen Zugangsdaten Zugriff
 auf die von ihnen hinterlegten Betriebsdaten und die Daten der ihnen eröffneten Verfügungen haben.
@@ -972,8 +834,6 @@ e
 f*
 g
 h
-i*
-k*
 
 das Amt für Gemeinden und Raumordnung,
 das Amt für Wasser und Abfall,
@@ -983,7 +843,15 @@ die Fondation Rurale Interjurassienne,
 die RKS,
 die Kontrollorganisationen,
 die Regierungsstatthalterämter,
-die Rechtsabteilung der Volkswirtschaftsdirektion,
+
+17
+
+910.112
+
+i*
+k*
+
+die Rechtsabteilung der Wirtschafts-, Energie- und Umweltdirektion,
 die vom LANAT beigezogenen Beratungspersonen für Vernetzungs- und
 Landschaftsqualitätsprojekte.
 4
@@ -1000,43 +868,24 @@ Gegen Beitragsverfügungen nach den Artikeln 20m und 31 kann bei der verfügende
 2
 
 Gegen andere Verfügungen und Einspracheverfügungen kann Beschwerde
-bei der Volkswirtschaftsdirektion geführt werden. *
+bei der Wirtschafts-, Energie- und Umweltdirektion geführt werden. *
 3
 
-Entscheide der Volkswirtschaftsdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an das Bundesverwaltungsgericht. *
+Entscheide der Wirtschafts-, Energie- und Umweltdirektion, die Bundesbeiträge betreffen, unterliegen der Beschwerde an das Bundesverwaltungsgericht. *
 4
 
 Für das kantonale Beschwerdeverfahren gelten im übrigen die Bestimmungen
 des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege 1).
-1)
-
-BSG 155.21
-
-19
-
-910.112
 
 9 Übergangs- und Schlussbestimmungen
-Art. 36 *
-
-…
-
-Art. 37 *
-
-…
-
-Art. 38 *
-
-…
-
-Art. 39 *
+Art. 36–39 *
 
 …
 
 Art. 40
 Änderung eines Erlasses
 1
-Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: 1)
+Die Bodenschutzverordnung vom 4. Juli 1990 wird wie folgt geändert: 2)
 Art. 41
 Aufhebung von Erlassen
 1
@@ -1045,6 +894,8 @@ Folgende Erlasse werden aufgehoben:
 2.
 3.
 4.
+1)
+2)
 
 Verordnung vom 13. April 1983 über die ordentlichen Beiträge aus dem
 Naturschadenfonds,
@@ -1052,6 +903,13 @@ Verordnung vom 13. Oktober 1982 über Bewirtschaftungsbeiträge,
 Verordnung vom 12. Juli 1972 über den Schutz der landwirtschaftlichen
 Kulturen vor gemeingefährlichen, schädigenden pflanzlichen und tierischen Lebewesen,
 Reglement vom 27. Dezember 1983 über die Spritzenführerprüfung.
+BSG 155.21
+Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
+der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
+
+910.112
+
+18
 
 Art. 42
 Inkrafttreten
@@ -1069,15 +927,6 @@ Gesuche um die Ausrichtung von kantonalen Umstellungsbeiträgen werden
 nach den bis zum 31. Dezember 1998 geltenden Bestimmungen beurteilt, sofern sie vor dem 1. April 1999 eingereicht worden sind und die Anerkennung
 des betroffenen Gewerbes als Kontrollbetrieb ebenfalls vor diesem Datum erfolgt ist.
 
-1)
-
-Aufgehoben durch Änderung vom 29. 10. 2008 der V über die Organisation und die Aufgaben
-der Bau-, Verkehrs- und Energiedirektion, BSG 152.221.191, BAG 08–125
-
-910.112
-
-20
-
 T2 … *
 Art. T2-1 * …
 
@@ -1093,6 +942,14 @@ Art. T5-1 *
 Soweit nicht bereits die Verordnung des Eidgenössischen Volkswirtschaftsdepartements (EVD) vom 15. April 2002 über die verbotenen Pflanzen 1) Anbauund Anpflanzverbote enthält, gilt das Anbau- und Anpflanzverbot nach Artikel
 23 Absatz 2 ab dem 1. Juni 2010.
 
+1)
+
+SR 916.205.1
+
+19
+
+910.112
+
 T6 Übergangsbestimmung der Änderung vom 14.12.2016 *
 Art. T6-1 *
 1
@@ -1106,33 +963,8 @@ Art. T7-1 *
 Artikel 2 Absätze 1 und 2 Buchstaben a1, d, e und f sowie Artikel 2c bis 2e
 sind ab dem 1. Juli 2020 anwendbar.
 
-1)
-
-SR 916.205.1
-
-21
-
-910.112
-
-A1 Anhang 1: zu Artikel 23 *
-Art. A1-1 * Besonders anfällige Wirtspflanzen des Feuerbrands (Erwinia amylovora)
-1
-
-a
-b
-c
-d
-e
-f
-g
-
-Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte)
-Cotoneaster Ehrh. (Stein-, Zwergmispel)
-Crataegus L. (Weissdorn)
-Eriobotrya Lindl. (Wollmispel)
-Photinia davidiana und Photinia nussia (Stranvaesia)
-Pyracantha Roem. (Feuerdorn)
-Zierformen der Gattungen Cydonia Mill. (Quitte) und Pyrus L. (Birne)
+A1 … *
+Art. A1-1 * …
 
 Bern, 5. November 1997
 
@@ -1142,7 +974,7 @@ Der Staatsschreiber: Nuspliger
 
 910.112
 
-22
+20
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -1365,7 +1197,7 @@ BAG-Fundstelle
 06-109
 06-109
 
-23
+21
 Beschluss
 18.10.2006
 18.10.2006
@@ -1650,7 +1482,7 @@ Beschluss
 30.04.2014
 30.04.2014
 
-24
+22
 Inkrafttreten
 31.12.2013
 01.06.2008
@@ -1839,7 +1671,7 @@ BAG-Fundstelle
 14-47
 14-47
 
-25
+23
 Beschluss
 30.04.2014
 30.04.2014
@@ -2124,7 +1956,7 @@ Beschluss
 23.10.2019
 23.10.2019
 
-26
+24
 Inkrafttreten
 01.01.2017
 01.01.2017
@@ -2313,7 +2145,7 @@ BAG-Fundstelle
 19-059
 19-059
 
-27
+25
 Beschluss
 23.10.2019
 23.10.2019
@@ -2321,6 +2153,36 @@ Beschluss
 23.10.2019
 23.10.2019
 23.10.2019
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
 
 910.112
 Inkrafttreten
@@ -2330,6 +2192,36 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 2 Abs. 2, f
@@ -2338,6 +2230,36 @@ Art. 2d
 Art. 2e
 Titel T7
 Art. T7-1
+Art. 21 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 2, a
+Art. 21 Abs. 2, c
+Art. 21 Abs. 2, d
+Art. 21 Abs. 2, e
+Art. 21 Abs. 2, e1
+Art. 21 Abs. 2, f
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 21a
+Art. 21b
+Art. 22 Abs. 1
+Art. 22 Abs. 2
+Art. 22b Abs. 1
+Art. 22b Abs. 3
+Art. 23
+Art. 25
+Art. 25 Abs. 1, c
+Art. 26 Abs. 1
+Art. 26b
+Art. 26b Abs. 1
+Art. 26b Abs. 2
+Art. 26b Abs. 2a
+Art. 26b Abs. 2b
+Art. 34 Abs. 3, i
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Titel A1
+Art. A1-1
 
 Änderung
 eingefügt
@@ -2346,6 +2268,36 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 
 BAG-Fundstelle
 19-059
@@ -2354,10 +2306,40 @@ BAG-Fundstelle
 19-059
 19-059
 19-059
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
 
 910.112
 
-28
+26
 
 Änderungstabelle - nach Artikel
 Element
@@ -2580,7 +2562,7 @@ BAG-Fundstelle
 17-001
 08-39
 
-29
+27
 Element
 Art. 13 Abs. 1, d
 Art. 13 Abs. 1, f
@@ -2865,7 +2847,7 @@ Art. 20l
 Art. 20l Abs. 1
 Art. 20l Abs. 1
 
-30
+28
 Beschluss
 30.04.2014
 14.12.2016
@@ -3054,7 +3036,7 @@ BAG-Fundstelle
 14-47
 17-001
 
-31
+29
 Element
 Art. 20l Abs. 2
 Art. 20l Abs. 3
@@ -3076,31 +3058,31 @@ Art. 20n Abs. 5
 Art. 20n Abs. 5
 Art. 21
 Art. 21 Abs. 1
+Art. 21 Abs. 1
 Art. 21 Abs. 2
+Art. 21 Abs. 2
+Art. 21 Abs. 2, a
+Art. 21 Abs. 2, c
+Art. 21 Abs. 2, d
+Art. 21 Abs. 2, e
+Art. 21 Abs. 2, e1
+Art. 21 Abs. 2, f
+Art. 21 Abs. 3
 Art. 21 Abs. 3
 Art. 21 Abs. 3
 Art. 21 Abs. 4
+Art. 21 Abs. 4
+Art. 21a
+Art. 21b
 Art. 22 Abs. 1
+Art. 22 Abs. 1
+Art. 22 Abs. 2
 Art. 22a
 Art. 22b
 Art. 22b Abs. 1
+Art. 22b Abs. 1
 Art. 22b Abs. 2
-Art. 23
-Art. 25
-Art. 25 Abs. 1
-Art. 25 Abs. 3
-Art. 25 Abs. 4
-Art. 26 Abs. 2
-Art. 26a
-Art. 26b
-Titel 5a.
-Art. 26c
-Art. 26d
-Art. 26e
-Art. 26f
-Art. 27
-Art. 27 Abs. 1
-Art. 28
+Art. 22b Abs. 3
 
 910.112
 Beschluss
@@ -3124,31 +3106,31 @@ Beschluss
 14.12.2016
 12.03.2008
 30.04.2014
+09.09.2020
 12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
 22.10.2003
 18.10.2006
+09.09.2020
 12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
 18.10.2006
+09.09.2020
+09.09.2020
 18.10.2006
 03.09.2003
 18.10.2006
+09.09.2020
 18.10.2006
-12.03.2008
-12.03.2008
-12.09.2001
-12.09.2001
-12.03.2008
-18.10.2006
-18.10.2006
-12.03.2008
-14.11.2018
-14.11.2018
-14.11.2018
-14.11.2018
-14.11.2018
-18.10.2006
-30.04.2014
-18.10.2006
+09.09.2020
 
 Inkrafttreten
 01.01.2017
@@ -3171,31 +3153,31 @@ Inkrafttreten
 01.01.2017
 01.06.2008
 01.01.2014
+01.11.2020
 01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2004
 01.01.2007
+01.11.2020
 01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2007
+01.11.2020
+01.11.2020
 01.01.2007
 01.10.2003
 01.01.2007
+01.11.2020
 01.01.2007
-01.06.2008
-01.06.2008
-01.12.2001
-01.12.2001
-31.12.2013
-01.01.2007
-01.01.2007
-01.06.2008
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2007
-01.01.2014
-01.01.2007
+01.11.2020
 
 Änderung
 geändert
@@ -3222,24 +3204,24 @@ geändert
 geändert
 geändert
 geändert
-geändert
+aufgehoben
+aufgehoben
 geändert
 eingefügt
 geändert
 geändert
 geändert
-Titel geändert
 geändert
 geändert
 aufgehoben
-aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -3265,34 +3247,59 @@ BAG-Fundstelle
 17-001
 08-39
 14-47
+20-090
 08-39
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
+20-090
 03-97
 06-109
+20-090
 08-39
+20-090
+20-090
+20-090
 06-109
+20-090
+20-090
 06-109
 03-84
 06-109
+20-090
 06-109
-08-39
-08-39
-01-69
-01-69
-08-39
-06-109
-06-109
-08-39
-18-079
-18-079
-18-079
-18-079
-18-079
-06-109
-14-47
-06-109
+20-090
 
 910.112
 Element
+Art. 23
+Art. 23
+Art. 25
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 1, c
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 26a
+Art. 26b
+Art. 26b
+Art. 26b Abs. 1
+Art. 26b Abs. 2
+Art. 26b Abs. 2a
+Art. 26b Abs. 2b
+Titel 5a.
+Art. 26c
+Art. 26d
+Art. 26e
+Art. 26f
+Art. 27
+Art. 27 Abs. 1
+Art. 28
 Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
@@ -3311,10 +3318,205 @@ Art. 34 Abs. 3
 Art. 34 Abs. 3, f
 Art. 34 Abs. 3, f
 Art. 34 Abs. 3, i
+Art. 34 Abs. 3, i
 Art. 34 Abs. 3, k
+
+30
+Beschluss
+12.03.2008
+09.09.2020
+12.03.2008
+09.09.2020
+12.09.2001
+09.09.2020
+12.09.2001
+12.03.2008
+09.09.2020
+18.10.2006
+18.10.2006
+12.03.2008
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+09.09.2020
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+14.11.2018
+18.10.2006
+30.04.2014
+18.10.2006
+18.10.2006
+18.10.2006
+18.10.2006
+28.06.2000
+28.06.2000
+18.10.2006
+18.10.2006
+26.01.2005
+18.10.2006
+29.06.2011
+18.10.2006
+18.10.2006
+22.10.2003
+29.06.2011
+30.04.2014
+30.04.2014
+14.12.2016
+14.12.2016
+09.09.2020
+14.12.2016
+
+Inkrafttreten
+01.06.2008
+01.11.2020
+01.06.2008
+01.11.2020
+01.12.2001
+01.11.2020
+01.12.2001
+31.12.2013
+01.11.2020
+01.01.2007
+01.01.2007
+01.06.2008
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2019
+01.01.2007
+01.01.2014
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2000
+01.01.2000
+01.01.2007
+01.01.2007
+01.04.2005
+01.01.2007
+01.08.2011
+01.01.2007
+01.01.2007
+01.01.2004
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2017
+01.01.2017
+01.11.2020
+01.01.2017
+
+Änderung
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+08-39
+20-090
+08-39
+20-090
+01-69
+20-090
+01-69
+08-39
+20-090
+06-109
+06-109
+08-39
+20-090
+20-090
+20-090
+20-090
+20-090
+18-079
+18-079
+18-079
+18-079
+18-079
+06-109
+14-47
+06-109
+06-109
+06-109
+06-109
+00-55
+00-55
+06-109
+06-109
+05-11
+06-109
+11-64
+06-109
+06-109
+03-97
+11-64
+14-47
+14-47
+17-001
+17-001
+20-090
+17-001
+
+31
+Element
 Art. 34 Abs. 5
 Art. 35 Abs. 1
 Art. 35 Abs. 2
+Art. 35 Abs. 2
+Art. 35 Abs. 3
 Art. 35 Abs. 3
 Art. 36
 Art. 37
@@ -3338,234 +3540,164 @@ Art. T4-1
 Art. T4-1
 Titel T5
 Art. T5-1
-
-32
-Beschluss
-18.10.2006
-18.10.2006
-18.10.2006
-28.06.2000
-28.06.2000
-18.10.2006
-18.10.2006
-26.01.2005
-18.10.2006
-29.06.2011
-18.10.2006
-18.10.2006
-22.10.2003
-29.06.2011
-30.04.2014
-30.04.2014
-14.12.2016
-14.12.2016
-14.12.2016
-18.10.2006
-18.10.2006
-18.10.2006
-18.10.2006
-12.03.2008
-12.03.2008
-12.03.2008
-03.09.2003
-27.01.1999
-27.01.1999
-12.09.2001
-14.12.2016
-12.09.2001
-14.12.2016
-03.09.2003
-14.12.2016
-03.09.2003
-14.12.2016
-22.10.2003
-22.10.2003
-18.10.2006
-14.12.2016
-18.10.2006
-14.12.2016
-12.03.2008
-12.03.2008
-
-Inkrafttreten
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2000
-01.01.2000
-01.01.2007
-01.01.2007
-01.04.2005
-01.01.2007
-01.08.2011
-01.01.2007
-01.01.2007
-01.01.2004
-01.08.2011
-01.01.2014
-01.01.2014
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.06.2008
-01.06.2008
-01.06.2008
-01.10.2003
-01.01.1999
-01.01.1999
-01.05.2001
-01.01.2017
-01.05.2001
-01.01.2017
-01.10.2003
-01.01.2017
-01.10.2003
-01.01.2017
-01.01.2004
-01.01.2004
-01.01.2007
-01.01.2017
-01.01.2007
-01.01.2017
-01.06.2008
-01.06.2008
-
-Änderung
-Titel geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-06-109
-06-109
-06-109
-00-55
-00-55
-06-109
-06-109
-05-11
-06-109
-11-64
-06-109
-06-109
-03-97
-11-64
-14-47
-14-47
-17-001
-17-001
-17-001
-06-109
-06-109
-06-109
-06-109
-08-39
-08-39
-08-39
-03-84
-99-18
-99-18
-01-69
-17-001
-01-69
-17-001
-03-84
-17-001
-03-84
-17-001
-03-97
-03-97
-06-109
-17-001
-06-109
-17-001
-08-39
-08-39
-
-33
-Element
 Titel T6
 Art. T6-1
 Titel T7
 Art. T7-1
 Titel A1
+Titel A1
+Art. A1-1
 Art. A1-1
 
 910.112
 Beschluss
+18.10.2006
+18.10.2006
+18.10.2006
+09.09.2020
+18.10.2006
+09.09.2020
+12.03.2008
+12.03.2008
+12.03.2008
+03.09.2003
+27.01.1999
+27.01.1999
+12.09.2001
+14.12.2016
+12.09.2001
+14.12.2016
+03.09.2003
+14.12.2016
+03.09.2003
+14.12.2016
+22.10.2003
+22.10.2003
+18.10.2006
+14.12.2016
+18.10.2006
+14.12.2016
+12.03.2008
+12.03.2008
 14.12.2016
 14.12.2016
 23.10.2019
 23.10.2019
 12.03.2008
+09.09.2020
 12.03.2008
+09.09.2020
 
 Inkrafttreten
+01.01.2007
+01.01.2007
+01.01.2007
+01.11.2020
+01.01.2007
+01.11.2020
+01.06.2008
+01.06.2008
+01.06.2008
+01.10.2003
+01.01.1999
+01.01.1999
+01.05.2001
+01.01.2017
+01.05.2001
+01.01.2017
+01.10.2003
+01.01.2017
+01.10.2003
+01.01.2017
+01.01.2004
+01.01.2004
+01.01.2007
+01.01.2017
+01.01.2007
+01.01.2017
+01.06.2008
+01.06.2008
 01.01.2017
 01.01.2017
 01.01.2020
 01.01.2020
 01.06.2008
+01.11.2020
 01.06.2008
+01.11.2020
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 
 BAG-Fundstelle
+06-109
+06-109
+06-109
+20-090
+06-109
+20-090
+08-39
+08-39
+08-39
+03-84
+99-18
+99-18
+01-69
+17-001
+01-69
+17-001
+03-84
+17-001
+03-84
+17-001
+03-97
+03-97
+06-109
+17-001
+06-109
+17-001
+08-39
+08-39
 17-001
 17-001
 19-059
 19-059
 08-39
+20-090
 08-39
+20-090
