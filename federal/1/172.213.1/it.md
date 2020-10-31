@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20191201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20191201-it-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20201101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 1° dicembre 2019)
+del 17 novembre 1999 (Stato 1° novembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -91,7 +91,7 @@ migrazione: il Dipartimento attua la politica svizzera in materia di stranieri e
 di asilo e la coordina, d’intesa con i dipartimenti interessati, con le politiche
 degli altri Stati europei;
 
-d.4 …
+d.4 ...
 e.5 ordinamento economico: il Dipartimento elabora, ove necessario d’intesa
 con il Dipartimento federale dell’economia, della formazione e della ricerca
 (DEFR)6, le basi di diritto privato nei settori del diritto contrattuale e delle
@@ -151,15 +151,15 @@ Organizzazione del DFGP. O
 
 affari esteri (DFAE); può sottoporre al Consiglio federale casi di particolare
 importanza;
-b.8 …
+b.8 ...
 
 Capitolo 2:
 Uffici e altre unità dell’Amministrazione federale centrale
 Sezione 1: Segreteria generale
 Art. 4
 1 La Segreteria generale esercita le funzioni di cui all’articolo 42 LOGA e assume le
-funzioni centrali seguenti:
 
+funzioni centrali seguenti:
 a.
 
 sostiene il capo del Dipartimento nel suo ruolo di membro del Consiglio
@@ -192,8 +192,8 @@ g.
 
 istruisce i ricorsi interposti contro uffici del Dipartimento.
 
-2 …9
-3 …10
+2 ...9
+3 ...10
 4 Alla Segreteria generale è aggregata amministrativamente la Commissione per la
 
 prevenzione della tortura e la sua segreteria. I membri della Commissione hanno
@@ -351,11 +351,11 @@ pubblico che non competono ad altri uffici federali.
 
 perizie all’attenzione dell’Assemblea federale, del Consiglio federale e dell’Amministrazione federale.
 3 Controlla tutti i progetti di atti normativi sotto il profilo della costituzionalità e
+
 della legalità, della conformità al diritto nazionale e internazionale vigente e della
 compatibilità con lo stesso, della correttezza materiale e, in collaborazione con la
 Cancelleria federale (CaF), dell’adeguatezza dal punto di vista della tecnica legislativa e della redazione.
 4 Sviluppa principi metodologici per l’elaborazione di atti normativi e la valutazione
-
 di misure statuali, in particolare per quanto concerne la loro efficacia ed economicità, e provvede affinché sussistano adeguate possibilità di perfezionamento.
 5 Elabora i messaggi concernenti il conferimento della garanzia federale alle costitu-
 
@@ -368,9 +368,7 @@ articoli 394 e 395 del Codice penale17 (CP).
 
 amministrativa, civile e commerciale e decide sulle domande d’assistenza giudiziaria, d’estradizione, di consegna nonché sul perseguimento e l’esecuzione penali in
 via sostitutiva.18
-7 È l’autorità centrale della Confederazione per quanto concerne il rapimento inter-
-
-nazionale di minori, la protezione internazionale dei minorenni, le pratiche internazionali in materia di pensioni alimentari, le cause internazionali di diritto successorio e l’assistenza giudiziaria internazionale in materia civile e commerciale.19
+7 È l’autorità centrale della Confederazione per quanto concerne il rapimento internazionale di minori, la protezione internazionale dei minorenni, le pratiche internazionali in materia di pensioni alimentari, le cause internazionali di diritto successorio e l’assistenza giudiziaria internazionale in materia civile e commerciale.19
 8 Istruisce i ricorsi su cui decide il Consiglio federale, fatti salvi i ricorsi contro il
 
 Dipartimento, i ricorsi contro misure locali concernenti la circolazione stradale
@@ -410,9 +408,10 @@ discriminazione razziale.22 A tal fine può far capo a consulenti.23
 civile, nella misura in cui non siano di competenza di altri uffici federali.
 11 Gestisce un servizio responsabile del trattamento elettronico dei dati giuridici.
 12 Mette a disposizione i moduli per i documenti giudiziari e per gli atti scritti delle
-
 parti in procedure civili secondo il Codice di procedura civile del 19 dicembre 200824 (CPC).25
-13 È competente per l’approvazione di progetti pilota cantonali secondo l’articolo 401 CPC.26
+13 È
+
+competente per l’approvazione di progetti pilota cantonali secondo l’articolo 401 CPC.26
 
 Art. 8
 
@@ -435,11 +434,8 @@ l’Ufficio del registro di commercio;
 
 d.27 insieme ad altre autorità federali e ai Cantoni un casellario giudiziale informatizzato.
 2 I compiti e le competenze degli uffici di cui al capoverso 1 sono disciplinati in atti
-
 normativi speciali28.
-3 Sono annesse al DFGP sul piano amministrativo la Commissione peritale incari-
-
-cata di valutare l’idoneità alla terapia dei criminali internati a vita e la sua segreteria.29
+3 Sono annesse al DFGP sul piano amministrativo la Commissione peritale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita e la sua segreteria.29
 
 22
 23
@@ -500,7 +496,7 @@ e.33 intrattenere e potenziare i contatti con le autorità di sicurezza, di poli
 perseguimento penale nazionali e internazionali.
 2 Per conseguire tali obiettivi, fedpol svolge le funzioni seguenti:
 
-a.34 …
+a.34 ...
 b.35 elabora analisi sulla criminalità;
 
 30
@@ -574,10 +570,10 @@ a.
 
 gli Uffici centrali seguenti:
 1.37 armi,
-2. e 3.38 …
+2. e 3.38 ...
 4. esplosivi e pirotecnica;
 
-b.39 …
+b.39 ...
 c.
 
 l’Ufficio centrale nazionale INTERPOL;
@@ -623,9 +619,9 @@ Originaria lett. e.
 Originaria lett. f.
 Nuovo testo giusta il n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 4787).
-Introdotta dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta il n. 4
-dell’all. all’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore
-dal 1° gen. 2013 (RU 2012 6731).
+Introdotta dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta l’all. n. 4
+dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1°
+gen. 2013 (RU 2012 6731).
 
 9
 
@@ -636,7 +632,6 @@ Consiglio federale e Amministrazione federale
 201346 contro la tratta di esseri umani e prendono provvedimenti volti a prevenire e
 combattere il traffico di migranti.47
 3 Fatte salve speciali disposizioni derogatorie, è il servizio federale competente in
-
 materia di documenti di legittimazione e dirige il Servizio di coordinazione
 nell’ambito dei documenti d’identità e di legittimazione.
 4 Adempie
@@ -645,21 +640,15 @@ i compiti in materia di diritto degli stranieri connessi alla sicurezza
 
 interna.48
 5 Stabilisce i requisiti degli addetti alla sicurezza del traffico aereo, dirige la loro
-
 formazione ed è responsabile del loro impiego. Elabora rapporti di analisi sui rischi e
 sulle minacce che riguardano il loro impiego.49
-6 …50
-7 Assicura
-
-la prontezza d’intervento permanente dello Stato maggiore Presa
+6 ...50
+7 Assicura la prontezza d’intervento permanente dello Stato maggiore Presa
 d’ostaggi e ricatto e, in caso d’intervento, ne dirige il nucleo operativo.
-
 8 Gestisce i sistemi d’informazione nei settori della polizia e del perseguimento
 
 penale.51
-9 Può
-
-mettere a disposizione delle autorità cantonali apparecchi tecnici speciali
+9 Può mettere a disposizione delle autorità cantonali apparecchi tecnici speciali
 nonché programmi informatici speciali di sorveglianza del traffico delle telecomunicazioni (art. 269bis–269quater del Codice di procedura penale52; art. 35 cpv. 3 e 36
 cpv. 2 della LF del 18 mar. 201653 sulla sorveglianza della corrispondenza postale e
 del traffico delle telecomunicazioni).54
@@ -705,12 +694,13 @@ Organizzazione del DFGP. O
 
 172.213.1
 
-13 …57
+13 ...57
 14 Esercita la vigilanza sui laboratori forensi di analisi del DNA e sui laboratori che
+
 allestiscono profili del DNA in materia civile e amministrativa.58
 15 D’intesa con il DFAE e le autorità cantonali, dirige e coordina gli interventi del
-Disaster Victim Identification Team (DVI) svizzero all’estero.59
 
+Disaster Victim Identification Team (DVI) svizzero all’estero.59
 Art. 11
 
 Competenze speciali
@@ -762,13 +752,13 @@ Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Abrogato dal n. I 
 Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4787).
 Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4787).
 RS 101
-Nuovo testo giusta il n. II 9 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Nuovo testo giusta l’all. 4 n. II 9 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Abrogato dal n. I dell’O del 2 mar. 2018, con effetto dal 15 apr. 2018 (RU 2018 1241).
 RS 143.1
 Introdotto dal n. I dell’O del 17 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 4787).
-Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta il n. II 9
-dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
+Introdotto dal n. I dell’O del 17 ott. 2007 (RU 2007 4787). Nuovo testo giusta l’all. 4 n. II
+9 dell’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RU 2009 6937).
 Introdotto dal n. I dell’O del 2 mar. 2018, in vigore dal 15 apr. 2018 (RU 2018 1241).
 
 11
@@ -893,15 +883,16 @@ Compiti speciali
 1 La SEM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati
 
 internazionali concernenti la libera circolazione delle persone e il domicilio.
-2 Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il tran-
+2 Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transi-
 
-sito nonché su partenariati in materia di migrazione e li esegue.71
+to, sul versamento di sussidi secondo l’articolo 114 della legge del 26 giugno 199871
+sull’asilo, nonché su partenariati in materia di migrazione e li esegue.72
 3 Rilascia documenti di legittimazione per rifugiati, persone sprovviste di documenti
 
 e apolidi.
 4 Gestisce un servizio di informazione e di consulenza per il collocamento di prati-
 
-canti.72
+canti.73
 Art. 14
 
 Competenze speciali
@@ -911,13 +902,12 @@ Competenze speciali
 cittadinanza svizzera.
 
 71
-
 72
+73
 
-Nuovo testo giusta il n. I 3 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze
-nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L
-sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia
-e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+RS 142.31
+Nuovo testo giusta il n. I dell’O del 18 set. 2020, in vigore dal 1° nov. 2020
+(RU 2020 4003).
 Nuovo testo giusta l’art. 76 n. 2 dell’O del 7 ott. 2015 sugli Svizzeri all’estero, in vigore
 dal 1° nov. 2015 (RU 2015 3879).
 
@@ -929,27 +919,27 @@ Consiglio federale e Amministrazione federale
 
 2 È autorizzato a interporre ricorso presso il Tribunale federale contro decisioni
 
-cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.73
+cantonali di ultima istanza in materia di diritto degli stranieri e di cittadinanza.74
 3 È competente in materia di riconoscimento di apolidi.
 
-Sezione 6: …
-Art. 15 e 1674
+Sezione 6: ...
+Art. 15 e 1675
 
-Sezione 7: …
-Art. 17 e 1875
+Sezione 7: ...
+Art. 17 e 1876
 
-Sezione 8: …
-Art. 19 a 2176
+Sezione 8: ...
+Art. 19 a 2177
 
-Sezione 9: …
-Art. 22 a 2477
-
-73
+Sezione 9: ...
+Art. 22 a 2478
 
 74
+
 75
 76
 77
+78
 
 14
 
@@ -958,7 +948,7 @@ ordinanze del Consiglio federale alla revisione totale dell’organizzazione giu
 federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
 Abrogati dal n. II 2 dell’O del 25 giu. 2003, con effetto dal 1° lug. 2003 (RU 2003 2122).
 Abrogati dal n. I dell’O del 28 giu. 2000, con effetto dal 1° lug. 2000 (RU 2000 1849).
-Abrogati dal n. 3 dell’all. all’O del 21 nov. 2012 sull’Istituto federale di metrologia, con
+Abrogati dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, con
 effetto dal 1° gen. 2013 (RU 2012 6887).
 Abrogati dal n. I dell’O del 3 nov. 2004, con effetto dal 1° gen. 2005 (RU 2004 4813).
 
@@ -967,13 +957,13 @@ Organizzazione del DFGP. O
 172.213.1
 
 Capitolo 3: Unità dell’Amministrazione federale decentralizzata
-Sezione 1:78
+Sezione 1:79
 Servizio di sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni
-Art. 2579
+Art. 2580
 Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico
 delle telecomunicazioni ai sensi dell’articolo 3 della legge federale del
-18 marzo 201680 sulla sorveglianza della corrispondenza postale e del traffico delle
+18 marzo 201681 sulla sorveglianza della corrispondenza postale e del traffico delle
 telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
 Art. 26 e 27
 Abrogati
@@ -986,22 +976,22 @@ diritto estero e di diritto internazionale, l’Istituto svizzero di diritto com
 (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
 perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197881 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197882 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199582 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199583 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti83.
+compiti conformemente alle leggi e agli accordi internazionali vigenti84.
 
-78
 79
-
 80
+
 81
 82
 83
+84
 
 Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5051).
@@ -1020,49 +1010,45 @@ RS 231.1–232.23, 0.231.0-0.232.163
 Consiglio federale e Amministrazione federale
 
 2 L’IPI assolve i compiti relativi a questioni economiche generali e gli altri compiti
-
 affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
 3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
 
-Tribunale federale.84
+Tribunale federale.85
 
-Sezione 4:85 Autorità federale di sorveglianza dei revisori
+Sezione 4:86 Autorità federale di sorveglianza dei revisori
 Art. 29a
-1 L’Autorità
-
-federale di sorveglianza dei revisori è l’autorità specializzata della
+1 L’Autorità federale di sorveglianza dei revisori è l’autorità specializzata della
 Confederazione per l’abilitazione di persone fisiche e imprese di revisione a fornire
 servizi di revisione previsti dalla legge, per la sorveglianza degli organi di revisione
 di società con azioni quotate in borsa e per la concessione dell’assistenza amministrativa e giudiziaria in materia di sorveglianza dei revisori.
-
 2 Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si
 
-basano sulla legge del 16 dicembre 200586 sui revisori, sull’ordinanza del 22 agosto
-200787 sui revisori e sui pertinenti accordi internazionali.
+basano sulla legge del 16 dicembre 200587 sui revisori, sull’ordinanza del 22 agosto
+200788 sui revisori e sui pertinenti accordi internazionali.
 
-Sezione 5:88 Commissione federale delle case da gioco
+Sezione 5:89 Commissione federale delle case da gioco
 Art. 29b
 1 L’organizzazione e i compiti della Commissione federale delle case da gioco sono
 
-retti dagli articoli 46–53 della legge del 18 dicembre 199889 sulle case da gioco.
+retti dagli articoli 46–53 della legge del 18 dicembre 199890 sulle case da gioco.
 2 La Commissione federale delle case da gioco e la sua segreteria sono aggregate
 
 amministrativamente alla Segreteria generale.
 
-84
-
 85
+
 86
 87
 88
 89
+90
 
 16
 
 Introdotto dal n. II 10 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
 del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
 in vigore dal 1° gen. 2007 (RU 2006 4705).
-Introdotta dal n. II 2 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2007
+Introdotta dall’all. n. II 2 dell’O del 22 ago. 2007 sui revisori, in vigore dal 1° set. 2007
 (RU 2007 3989).
 RS 221.302
 RS 221.302
@@ -1073,26 +1059,23 @@ Organizzazione del DFGP. O
 
 172.213.1
 
-Sezione 6:90
+Sezione 6:91
 Commissione arbitrale federale per la gestione dei diritti d’autore e dei
 diritti affini
 Art. 29c
 1 L’organizzazione e i compiti della Commissione federale per la gestione dei diritti
 
 d’autore e dei diritti affini sono retti dagli articoli 55–60 della legge federale del
-9 ottobre 199291 sul diritto d’autore e sui diritti di protezione affini.
+9 ottobre 199292 sul diritto d’autore e sui diritti di protezione affini.
 2 La Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
 
 affini e la sua segreteria sono aggregate amministrativamente alla Segreteria generale.
 
-Sezione 7:92 Istituto federale di metrologia
+Sezione 7:93 Istituto federale di metrologia
 Art. 29d
-1 L’Istituto federale di metrologia (METAS) è l’autorità competente della Confede-
-
-razione in materia di metrologia.
-2 La sua organizzazione e i suoi compiti sono retti dalla legge del 17 giugno 201193
-
-sulla metrologia e dalla legge del 17 giugno 201194 sull’Istituto federale di metrologia.
+1 L’Istituto federale di metrologia (METAS) è l’autorità competente della Confederazione in materia di metrologia.
+2 La sua organizzazione e i suoi compiti sono retti dalla legge del 17 giugno 201194
+sulla metrologia e dalla legge del 17 giugno 201195 sull’Istituto federale di metrologia.
 3 Nella sua sfera di competenze, il METAS ha diritto di ricorrere al Tribunale fede-
 
 rale.
@@ -1109,15 +1092,15 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-90
 91
 92
 93
 94
+95
 
 Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
 RS 231.1
-Introdotta dal n. 3 dell’all. all’O del 21 nov. 2012 sull’Istituto federale di metrologia, in
+Introdotta dall’all. n. 3 dell’O del 21 nov. 2012 sull’Istituto federale di metrologia, in
 vigore dal 1° gen. 2013 (RU 2012 6887).
 RS 941.20
 RS 941.27
@@ -1134,14 +1117,14 @@ Allegato
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197795 sulla rappresentanza del Consiglio federale
+Ordinanza del 7 settembre 197796 sulla rappresentanza del Consiglio federale
 davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
-…96
+...97
 
-95
 96
+97
 
 18
 
