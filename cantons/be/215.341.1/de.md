@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.1"
 title: "Kantonale Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120771/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21847"
 format: "pdf"
 ---
@@ -14,12 +14,12 @@ format: "pdf"
 215.341.1
 
 Kantonale Verordnung über die amtliche Vermessung (KVAV)
-vom 05.03.1997 (Stand 01.01.2019)
+vom 05.03.1997 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 12, Artikel 13 Absatz 2, Artikel 17 Absatz 2, Artikel 23 Absatz
 2 und Artikel 42 Absatz 1 der Verordnung des Bundesrats vom 18. November
-1992 über die amtliche Vermessung (VAV)1) sowie Artikel 67 des Kantonalen
+1992 über die amtliche Vermessung (VAV) 1) sowie Artikel 67 des Kantonalen
 Geoinformationsgesetzes vom 8. Juni 2015 (KGeoIG)2), *
 beschliesst:
 
@@ -200,28 +200,27 @@ sichern. *
 Art. 12
 Geschäftsverkehr mit dem Grundbuch
 1
-Die Nachführungsgeometerinnen bzw. -geometer und das Grundbuchamt unterstützen sich gegenseitig. Sie erteilen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte unentgeltlich.
+Die Nachführungsgeometerinnen und -geometer und das Grundbuchamt unterstützen sich gegenseitig. Sie erteilen die zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte unentgeltlich. *
 2
 
 Die Nachführungsgeometerinnen und -geometer sorgen dafür, dass die Informationsebene «Liegenschaften» mit dem Grundbuch übereinstimmt. Daten
 der Informationsebene «Liegenschaften» dürfen erst nach Eintrag im Grundbuch definitiv geändert werden.
 3
 
-Im übrigen richtet sich der Geschäftsverkehr zwischen den Nachführungsgeometerinnen bzw. -geometern und den Grundbuchämtern nach den Weisungen
-der Justiz-, Gemeinde- und Kirchendirektion sowie der Bau-, Verkehrs- und
-Energiedirektion.
+Im übrigen richtet sich der Geschäftsverkehr zwischen den Nachführungsgeometerinnen und -geometern und den Grundbuchämtern nach den Weisungen
+der Direktion für Inneres und Justiz. *
 4
 
-Über Streitigkeiten zwischen den Nachführungsgeometerinnen bzw. -geometern und den Grundbuchämtern entscheidet der Regierungsrat kantonal letztinstanzlich. *
+Über Streitigkeiten zwischen den Nachführungsgeometerinnen und -geometern und den Grundbuchämtern entscheidet der Regierungsrat kantonal letztinstanzlich. *
+Art. 12a * Anmeldung und Aufhebung von projektierten Geschäften
+1
+Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb
+eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggebenden darüber.
 
 5
 
 215.341.1
 
-Art. 12a * Anmeldung und Aufhebung von projektierten Geschäften
-1
-Projektierte Geschäfte der Informationsebene "Liegenschaften" sind innerhalb
-eines Jahres seit Erstellung der Mutationsakten zur grundbuchlichen Behandlung anzumelden. Die Nachführungsgeometerin oder der Nachführungsgeometer informiert die Auftraggebenden darüber.
 2
 
 Das Grundbuchamt kann die Anmeldungsfrist aus wichtigen Gründen verlängern. Die Auftraggebenden oder, bei deren Fehlen, die Grundeigentümerinnen
@@ -260,18 +259,14 @@ Die Gemeinden teilen der Nachführungsgeometerin oder dem Nachführungsgeometer 
 Die Nachführungsgeometerin oder der Nachführungsgeometer teilt der
 Gemeinde Änderungen von Grundstücknummern bebauter Grundstücke unverzüglich mit.
 
+2…*
+Art. 13–14 *
+
+…
+
 215.341.1
 
 6
-
-2…*
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
 
 3 Gebühren für die Verrichtungen der Nachführungsgeometerinnen
 und -geometer *
@@ -311,24 +306,24 @@ Art. 16b * Verzicht auf die Vermarkung
 1
 Auf das Anbringen von dauerhaften Grenzzeichen kann verzichtet werden
 a
+b
+c
 
 in zusammenlegungsbedürftigen Gebieten,
+in Gebieten, in denen die Grenzzeichen durch landwirtschaftliche Nutzung
+oder andere Einwirkungen dauernd gefährdet sind,
+in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster sowie in
+unproduktiven Gebieten,
 
 7
 
 215.341.1
 
-b
+d
 
-in Gebieten, in denen die Grenzzeichen durch landwirtschaftliche Nutzung
-oder andere Einwirkungen dauernd gefährdet sind,
-in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem Produktionskataster sowie in
-unproduktiven Gebieten,
 bei Feld- und Waldwegen sowie Gewässern, mit Ausnahme der aufstossenden Eigentumsgrenzen,
 an Bauwerken, wenn durch die Anbringung mit einem unverhältnismässigen Schaden gerechnet werden muss.
 
-c
-d
 e
 
 Art. 16c * Grenzzeichen
@@ -365,6 +360,7 @@ Art. 19
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
+
 1)
 
 BAG 96-60
@@ -642,6 +638,9 @@ Beschluss
 11.11.2015
 11.11.2015
 21.11.2018
+02.09.2020
+02.09.2020
+02.09.2020
 
 10
 Inkrafttreten
@@ -668,6 +667,9 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2019
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 7
@@ -693,6 +695,9 @@ Art. 17 Abs. 1
 Anhang 1
 Anhang 2
 Anhang 1
+Art. 12 Abs. 1
+Art. 12 Abs. 3
+Art. 12 Abs. 4
 
 Änderung
 aufgehoben
@@ -718,6 +723,9 @@ geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 15-94
@@ -743,6 +751,9 @@ BAG-Fundstelle
 15-94
 15-94
 18-098
+20-088
+20-088
+20-088
 
 11
 
@@ -783,15 +794,15 @@ Art. 11 Abs. 2
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11 Abs. 3
+Art. 12 Abs. 1
+Art. 12 Abs. 3
+Art. 12 Abs. 4
 Art. 12 Abs. 4
 Art. 12a
 Art. 12a Abs. 2
 Art. 12a Abs. 3
 Art. 12b
 Titel 2
-Art. 13
-Art. 14
-Art. 14 Abs. 1
 
 Beschluss
 05.03.1997
@@ -827,15 +838,15 @@ Beschluss
 11.11.2015
 26.01.2005
 11.11.2015
+02.09.2020
+02.09.2020
 29.10.2008
+02.09.2020
 09.08.2000
 14.10.2009
 14.10.2009
 11.11.2015
 11.11.2015
-11.11.2015
-11.11.2015
-26.01.2005
 
 Inkrafttreten
 01.01.1998
@@ -871,15 +882,15 @@ Inkrafttreten
 01.01.2016
 01.04.2005
 01.01.2016
+01.11.2020
+01.11.2020
 01.01.2009
+01.11.2020
 01.10.2000
 01.01.2010
 01.01.2010
 01.01.2016
 01.01.2016
-01.01.2016
-01.01.2016
-01.04.2005
 
 Änderung
 Erstfassung
@@ -916,14 +927,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 BAG-Fundstelle
 97-34
@@ -959,18 +970,21 @@ BAG-Fundstelle
 15-94
 05-11
 15-94
+20-088
+20-088
 08-122
+20-088
 00-61
 09-119
 09-119
 15-94
 15-94
-15-94
-15-94
-05-11
 
 215.341.1
 Element
+Art. 13
+Art. 14
+Art. 14 Abs. 1
 Titel 3
 Art. 15 Abs. 1
 Art. 15 Abs. 2
@@ -997,6 +1011,9 @@ Anhang 2
 
 12
 Beschluss
+11.11.2015
+11.11.2015
+26.01.2005
 02.03.2011
 02.03.2011
 02.03.2011
@@ -1022,6 +1039,9 @@ Beschluss
 11.11.2015
 
 Inkrafttreten
+01.01.2016
+01.01.2016
+01.04.2005
 01.06.2011
 01.06.2011
 01.06.2011
@@ -1047,6 +1067,9 @@ Inkrafttreten
 01.01.2016
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1072,6 +1095,9 @@ Inhalt geändert
 Inhalt geändert
 
 BAG-Fundstelle
+15-94
+15-94
+05-11
 11-28
 11-28
 11-28
