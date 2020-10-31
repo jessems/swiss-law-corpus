@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "866.1.11"
 title: "Reglement über die Beschäftigung und den Arbeitsmarkt"
 lang: "de"
-version: "2012-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/5614/show_as_json"
+version: "2020-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/866.1.11/versions/6604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Beschäftigung und den Arbeitsmarkt
 
 (BAMR)
 
-vom 02.07.2012 (Fassung in Kraft getreten am 01.08.2012)
+vom 02.07.2012 (Fassung in Kraft getreten am 01.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,7 +47,7 @@ beschliesst:
 
 <sup>1</sup> Das Amt für den Arbeitsmarkt (das Amt) verfügt über eine geeignete Struktur für den Vollzug der Aufgaben, für die es aufgrund des BAMG zuständig ist.
 
-<sup>2</sup> Es besteht insbesondere aus den regionalen Arbeitsvermittlungszentren (die regionalen Zentren), der Einheit für die Arbeitsmarktüberwachung, der Einheit Arbeitsinspektorat und der Einheit für die logistische Unterstützung der arbeitsmarktlichen Massnahmen.
+<sup>2</sup> Es besteht insbesondere aus den regionalen Arbeitsvermittlungszentren (RAV), der für die Arbeitsmarktüberwachung zuständigen Einheit, der für das Arbeitsinspektorat zuständigen Einheit und der für die logistische Unterstützung der arbeitsmarktlichen Massnahmen zuständigen Einheit.
 
 ###### Art. 2 Vertrauensärztinnen und Vertrauensärzte (Art. 14 BAMG)
 
@@ -59,7 +59,7 @@ beschliesst:
 
 ###### Art. 3 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt (Art. 15–18 BAMG) – Datenaustausch
 
-<sup>1</sup> Die Mitglieder der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt (die Kommission) und ihrer Unterkommissionen tauschen untereinander die Informationen aus, die sie zur Erfüllung ihrer Aufgaben, insbesondere der Aufgaben nach Artikel 16 BAMG, benötigen. Dabei beachten sie die Grundsätze der Verhältnismässigkeit und der Zweckbindung.
+<sup>1</sup> Die Mitglieder der kantonalen Kommission für die Beschäftigung und den Arbeitsmarkt (die BAMK) und ihrer Unterkommissionen tauschen untereinander die Informationen aus, die sie zur Erfüllung ihrer Aufgaben, insbesondere der Aufgaben nach Artikel 16 BAMG, benötigen. Dabei beachten sie die Grundsätze der Verhältnismässigkeit und der Zweckbindung.
 
 <sup>2</sup> Die Mitglieder tauschen untereinander hauptsächlich Identifikationsdaten, Daten zur finanziellen und sozialen Situation der betroffenen Personen und Unternehmen und Daten zu Verstössen im Zusammenhang mit dem Arbeitsmarkt aus.
 
@@ -67,15 +67,15 @@ beschliesst:
 
 ###### Art. 4 Kantonale Kommission für die Beschäftigung und den Arbeitsmarkt (Art. 15–18 BAMG) – Zusammensetzung der Unterkommissionen (Art. 18 BAMG)
 
-<sup>1</sup> Die Unterkommissionen setzen sich aus sieben Mitgliedern, darunter die Präsidentin oder der Präsident, zusammen. Zwei Mitglieder vertreten die Arbeitgebervereinigungen, zwei die Arbeitnehmervereinigungen und drei Mitglieder vertreten den Staat. Jeweils eine Vertreterin oder ein Vertreter der genannten Vereinigungen muss Mitglied der Kommission sein.
+<sup>1</sup> Die Unterkommissionen setzen sich aus sieben Mitgliedern, darunter die Präsidentin oder der Präsident, zusammen. Zwei Mitglieder vertreten die Arbeitgebervereinigungen, zwei die Arbeitnehmervereinigungen und drei Mitglieder vertreten den Staat. Jeweils eine Vertreterin oder ein Vertreter der genannten Vereinigungen muss Mitglied der BAMK sein.
 
 <sup>2</sup> Die Vorsteherin oder der Vorsteher des Amts übernimmt das Präsidium der Unterkommissionen. Der Staatsrat ernennt die übrigen Mitglieder.
 
-<sup>3</sup> Mit dem Einverständnis der Kommission können die Unterkommissionen Expertinnen und Experten beiziehen. Letztere haben lediglich eine beratende Stimme.
+<sup>3</sup> Mit dem Einverständnis der BAMK können die Unterkommissionen Expertinnen und Experten beiziehen. Letztere haben lediglich eine beratende Stimme.
 
 ###### Art. 5 Besondere Kommissionen (Art. 19 BAMG) – Errichtung und Organisation
 
-<sup>1</sup> Die Einsetzung von besonderen Kommissionen wird vom Staatsrat auf Antrag der Volkswirtschaftsdirektion oder der Kommission angeordnet.
+<sup>1</sup> Die Einsetzung von besonderen Kommissionen wird vom Staatsrat auf Antrag der Volkswirtschaftsdirektion (die Direktion) oder der BAMK angeordnet.
 
 <sup>2</sup> Der Staatsrat ernennt die Präsidentin oder den Präsidenten sowie alle übrigen Mitglieder von besonderen Kommissionen; deren Mitgliederzahl hängt von der Fragestellung ab.
 
@@ -89,9 +89,11 @@ beschliesst:
 
 ###### Art. 7 Ausbildung des Personals (Art. 20 BAMG)
 
-<sup>1</sup> Das Amt sorgt dafür, dass das Personal über die nach Bundesrecht vorgeschriebene Ausbildung verfügt. Dies gilt insbesondere für das Personal, das für die Betreuung und Beratung von arbeitslosen Personen zuständig ist, sowie für die Mitglieder des Arbeitsinspektorats und der Arbeitsmarktüberwachung.
+<sup>1</sup> Das Amt sorgt dafür, dass das Personal über die nach Bundesrecht und kantonalem Recht vorgeschriebene Ausbildung verfügt.
 
-<sup>2</sup> Das Amt wendet die Weisungen des Bundes zu den betreffenden Bereichen an, die gegenüber der kantonalen Gesetzgebung im Bereich des Personals Vorrang haben.
+<sup>2</sup> Um die gerichtspolizeilichen Kompetenzen zu erwerben, nehmen die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung an einem Teil der Kurse teil, die bei der Ausbildung der Polizeibeamtinnen und Polizeibeamten erteilt werden.
+
+<sup>3</sup> Das Amt wendet die Weisungen des Bundes zu den betreffenden Bereichen an, die gegenüber der kantonalen Gesetzgebung im Bereich des Personals Vorrang haben.
 
 # 2 Ausführungsbestimmungen zur Bundesgesetzgebung
 
@@ -111,7 +113,7 @@ beschliesst:
 
 ###### Art. 10 Überprüfung (Art. 22 BAMG)
 
-<sup>1</sup> Die Bewilligungen für die private Arbeitsvermittlung und den Personalverleih müssen mindestens alle fünf Jahre oder auf Verlangen der Kommission überprüft werden.
+<sup>1</sup> Die Bewilligungen für die private Arbeitsvermittlung und den Personalverleih müssen mindestens alle fünf Jahre oder auf Verlangen der BAMK überprüft werden.
 
 ###### Art. 11 Gebühren (Art. 24 BAMG)
 
@@ -121,27 +123,27 @@ beschliesst:
 
 ## 2.2 Ausführung des AVIG
 
-###### Art. 12 Anmeldung der Stellensuchenden (Art. 32 BAMG) durch die regionalen Zentren
+###### Art. 12 Anmeldung der Stellensuchenden durch die RAV (Art. 32 BAMG)
 
-<sup>1</sup> Die regionalen Zentren unterstützen die Stellensuchenden, die sich anmelden.
+<sup>1</sup> Die RAV unterstützen die Stellensuchenden, die sich anmelden.
 
 <sup>2</sup> Sie informieren die Stellensuchenden über ihre Arbeitslosensituation und stellen eine Liste der Unterlagen auf, die gemäss den Vorschriften des Bundes vorgelegt werden müssen. Sie händigen ihnen ferner eine Liste aller Arbeitslosenkassen im Kanton aus.
 
 <sup>3</sup> Gemäss Bundesrecht erfassen sie die Daten der stellensuchenden Person spätestens sieben Tage nach der Anmeldung im Informationssystem für die Arbeitsvermittlung und die Arbeitsmarktstatistik (AVAM) und übergeben der stellensuchenden Person die Unterlagen, die für die Arbeitslosenkasse bestimmt sind. Sie sorgen dafür, dass die von der stellensuchenden Person eingereichten Unterlagen digitalisiert und den entsprechenden AVAM-Dossiers zugeteilt werden.
 
-<sup>4</sup> Gemäss Bundesrecht laden sie die stellensuchende Person spätestens fünfzehn Tage nach ihrer Anmeldung zu einer Informationssitzung und zu einem Beratungsgespräch ein.
+<sup>4</sup> Gemäss Bundesrecht gibt das Amt den stellensuchenden Personen die Informationen zur Arbeitslosenversicherung. Es lädt die stellensuchende Person spätestens fünfzehn Tage nach ihrer Anmeldung zu einem Beratungsgespräch ein.
 
 ###### Art. 13 Anmeldung der Stellensuchenden (Art. 32 BAMG) durch die Gemeinden
 
 <sup>1</sup> Gemeinden mit einer Bevölkerung von mehr als 5000 Einwohnerinnen und Einwohnern und die Bezirkshauptorte des Kantons können die Befugnis für die Anmeldung der stellensuchenden Personen behalten. Sie setzen das Amt darüber in Kenntnis.
 
-<sup>2</sup> Das Gemeindearbeitsamt füllt gemeinsam mit der stellensuchenden Person die Formulare aus, die benötigt werden, um sich arbeitslos zu melden. Es ist zuständig für die Überprüfung des Wohnsitzes und meldet dem zuständigen regionalen Zentrum alle Änderungen.
+<sup>2</sup> Das Gemeindearbeitsamt füllt gemeinsam mit der stellensuchenden Person die Formulare aus, die benötigt werden, um sich arbeitslos zu melden. Es ist zuständig für die Überprüfung des Wohnsitzes und meldet dem zuständigen RAV alle Änderungen.
 
-<sup>3</sup> Für alle weiteren Informationen zur Arbeitslosensituation der stellensuchenden Person übergibt das Gemeindearbeitsamt ihr die Adresse des zuständigen regionalen Zentrums und die Adressen der Arbeitslosenkassen im Kanton.
+<sup>3</sup> Für alle weiteren Informationen zur Arbeitslosensituation der stellensuchenden Person übergibt das Gemeindearbeitsamt ihr die Adresse des zuständigen RAV und die Adressen der Arbeitslosenkassen im Kanton.
 
 ###### Art. 14 Abmeldeverfahren (Art. 32 BAMG)
 
-<sup>1</sup> Die regionalen Zentren sind für die Abmeldung der stellensuchenden Personen zuständig.
+<sup>1</sup> Die RAV sind für die Abmeldung der stellensuchenden Personen zuständig.
 
 <sup>2</sup> Die stellensuchende Person oder die für die Sozialhilfe zuständige Behörde kann für die Abmeldung eine begründete Verfügung im Sinne des Verfahrensrechts verlangen.
 
@@ -159,7 +161,13 @@ beschliesst:
 
 <sup>2</sup> Gesuche für Bewilligungen oder Ausnahmen müssen in der Regel eine Woche vor Beginn der Arbeiten eingereicht werden.
 
-<sup>3</sup> Das Arbeitsinspektorat übergibt der Kommission eine jährliche Statistik über die Verfügungen, die gemäss Absatz 1 erlassen wurden.
+<sup>3</sup> Das Arbeitsinspektorat übergibt der BAMK eine jährliche Statistik über die Verfügungen, die gemäss Absatz 1 erlassen wurden.
+
+<sup>4</sup> Für die Beschäftigung von jugendlichen Arbeitnehmenden für gefährliche Arbeiten im Rahmen ihrer beruflichen Grundbildung oder von behördlich anerkannten Kursen hört das Amt für Berufsbildung das Arbeitsinspektorat an, bevor es einem Lehrbetrieb eine Bildungsbewilligung erteilt.
+
+<sup>5</sup> Das Arbeitsinspektorat stellt sicher, dass der Lehrbetrieb begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes für jugendliche Arbeitnehmende gemäss Artikel 4 der eidgenössischen Jugendarbeitsschutzverordnung vom 28. September 2007 (ArGV 5) umgesetzt hat.
+
+<sup>6</sup> Fehlen begleitende Massnahme nach Absatz 5, so gibt das Arbeitsinspektorat eine negative Stellungnahme zum Gesuch um eine Bildungsbewilligung ab.
 
 ###### Art. 17 Zwangsmassnahmen der Verwaltungsbehörde (Art. 53 BAMG)
 
@@ -169,7 +177,7 @@ beschliesst:
 
 <sup>3</sup> Die Verfügungen über Zwangsmassnahmen der Verwaltungsbehörde sind Zwischenentscheide im Sinne von Artikel 4 Abs. 2 VRG. Eine allfällige Beschwerde hat keine aufschiebende Wirkung.
 
-<sup>4</sup> Das Arbeitsinspektorat übergibt der Kommission eine jährliche Statistik über die Verfügungen, die gemäss Absatz 1 erlassen wurden.
+<sup>4</sup> Das Arbeitsinspektorat übergibt der BAMK eine jährliche Statistik über die Verfügungen, die gemäss Absatz 1 erlassen wurden.
 
 <sup>5</sup> Die Behörden, die namentlich für die Kantons- oder Gemeindepolizei, die Baupolizei, die Feuer- und Sanitätspolizei zuständig sind, können bei der Ausführung von Zwangsmassnahmen beigezogen werden.
 
@@ -208,7 +216,7 @@ beschliesst:
 
 <sup>6</sup> Die Verfügung des Amts über eine Betriebseinstellung ist ein Zwischenentscheid im Sinne von Artikel 4 Abs. 2 VRG. Eine allfällige Beschwerde hat keine aufschiebende Wirkung.
 
-<sup>7</sup> Das Amt informiert die Kommission, die für die Kontrollen zuständigen Personen, die zuständige paritätische Kommission und gegebenenfalls die Auftraggeberin und die Bauherrschaft über seine Verfügungen.
+<sup>7</sup> Das Amt informiert die BAMK, die für die Kontrollen zuständigen Personen, die zuständige paritätische Kommission und gegebenenfalls die Auftraggeberin oder den Auftraggeber und die Bauherrschaft über seine Verfügungen.
 
 <sup>8</sup> Die Behörden, die namentlich für die Kantons- oder Gemeindepolizei, die Baupolizei, die Feuer- und Sanitätspolizei zuständig sind, können bei der Ausführung von Zwangsmassnahmen beigezogen werden. Die für die Kontrolle zuständigen Personen müssen sicherstellen, dass die Verfügung umgesetzt wird.
 
@@ -216,40 +224,142 @@ beschliesst:
 
 ###### Art. 21 Bekämpfung der Schwarzarbeit (Art. 70 und 71 BAMG)
 
-<sup>1</sup> Die Kommission prüft jedes Jahr die Angemessenheit der kantonalen Strategie und definiert die kantonalen Ziele und Aktionspläne anhand der Statistiken der Arbeitsmarktüberwachung und anhand der Informationen und Vorschläge der Sozialpartner und deren Kontrollorgane.
+<sup>1</sup> Die BAMK prüft jedes Jahr die Angemessenheit der kantonalen Strategie und definiert die kantonalen Ziele und Aktionspläne anhand der Statistiken der Arbeitsmarktüberwachung und anhand der Informationen und Vorschläge der Sozialpartner und deren Kontrollorgane.
+
+###### Art. 21a Gegenstand der Kontrolle
+
+<sup>1</sup> Die Kontrolle im Bereich der Bekämpfung der Schwarzarbeit bezweckt die Aufdeckung und die Bestrafung von Verstössen an einem Arbeitsort. Dazu zählen namentlich:
+
+- a) die Beschäftigung von Arbeitnehmenden, die nicht bei den obligatorischen Sozialversicherungen gemeldet sind;
+- b) die nicht deklarierte Ausführung von Arbeiten durch Arbeitnehmende, die Leistungen der Arbeitslosenversicherung, einer anderen Sozialversicherung oder der Sozialhilfe beziehen;
+- c) die Scheinselbständigkeit;
+- d) die Beschäftigung von ausländischen Arbeitnehmenden in Verletzung von Bestimmungen des Ausländerrechts;
+- e) die Beschäftigung von Arbeitnehmenden, die der Quellensteuer unterstehen, aber nicht bei den Steuerbehörden gemeldet sind;
+- f) die Ausführung von Arbeiten durch Arbeitnehmende oder Selbständigerwerbende, die ihren Lohn oder ihr Einkommen nicht oder nur teilweise deklarieren.
+
+###### Art. 21b Organisation
+
+<sup>1</sup> Das Amt ist das kantonale Kontroll- und Sanktionsorgan. Es ist für die korrekte Umsetzung der kantonalen Strategie zur Bekämpfung der Schwarzarbeit verantwortlich.
+
+<sup>2</sup> Sämtliche Kontrollbefugnisse des Amts werden von der Arbeitsmarktüberwachung ausgeübt. Diese:
+
+- a) führt spontan oder gestützt auf erhaltene Informationen Kontrollen und Ermittlungen durch;
+- b) erstellt Kontroll- und Ermittlungsberichte und übermittelt diese den zuständigen Behörden;
+- c) ordnet die vorsorglichen Massnahmen nach Artikel 77 Abs. 1 BAMG an;
+- d) übermittelt der Staatsanwaltschaft im Rahmen der Anwendung des BGSA die Unterlagen zu Verstössen, die von Amtes wegen verfolgt werden.
+
+###### Art. 21c Koordination (Art. 72 BAMG)
+
+<sup>1</sup> Die Direktion bezeichnet eine Beauftragte oder einen Beauftragten für die Koordination der Bekämpfung der Schwarzarbeit.
+
+<sup>2</sup> Die Hauptaufgabe dieser Person besteht darin, die für die Überwachung und Bekämpfung der Schwarzarbeit erforderlichen Informationen zu sammeln, diese an die zuständigen Behörden und beauftragten Dritten weiterzuleiten und, sofern keine Behörde der Strafrechtspflege mit der Sache befasst ist, die Einsätze der verschiedenen Akteure vor Ort zu koordinieren.
+
+###### Art. 21d Anzeige durch Dritte
+
+<sup>1</sup> Alle an der Kontrolle der Schwarzarbeit beteiligten Akteure müssen die Informationen zu einer Anzeige vertraulich behandeln. Diese dürfen auf keinen Fall an Dritte weitergegeben werden.
+
+<sup>2</sup> Die Übermittlung der Informationen an die Strafbehörden wird in der Strafprozessordnung geregelt.
+
+<sup>3</sup> Die Aufbewahrung und die Vernichtung des gesammelten Materials werden in der Bundesgesetzgebung geregelt.
+
+<sup>4</sup> Das Amt darf die Daten, die es bei der Erfüllung seiner Aufgaben beschafft hat, zu den Bedingungen gemäss Gesetz über den Datenschutz für eine Wiederverwendung zu Zwecken der Bekämpfung der Schwarzarbeit aufbewahren.
 
 ###### Art. 22 Leistungsauftrag (Art. 75 BAMG)
 
 <sup>1</sup> Der Leistungsauftrag zwischen dem Amt und dem beauftragten Dritten regelt insbesondere den Umfang der Delegation, die Kontrolldichte und die Entschädigung des beauftragten Kontrollorgans.
 
-<sup>2</sup> Der Leistungsauftrag regelt ausserdem den Inhalt der Kontrollprotokolle, die die Ergebnisse der nach Bundesrecht ausgeführten Kontrollen enthalten.
+<sup>2</sup> Der Leistungsauftrag regelt ausserdem den Inhalt der Kontrollprotokolle, welche die Ergebnisse der nach Bundesrecht ausgeführten Kontrollen enthalten, und legt die Regeln für die Untersuchung der Dossiers fest.
 
 ###### Art. 23 Zwangsmassnahmen der Verwaltungsbehörde (Art. 77 BAMG)
 
-<sup>1</sup> Die Verwaltungsbehörde kann Zwangsmassnahmen ergreifen, wenn ein Verdacht auf einen Verstoss gegen die Bundesgesetzgebung besteht und wenn sich der Betrieb weigert, bei der Feststellung des Sachverhalts mitzuwirken, das heisst, wenn er:
+<sup>1</sup> Die Verwaltungsbehörde kann Zwangsmassnahmen ergreifen, wenn ein Verdacht auf einen Verstoss gegen die Bundesgesetzgebung besteht oder wenn sich die Person oder der Betrieb weigert, bei der Feststellung des Sachverhalts mitzuwirken, das heisst, wenn sie oder er:
 
 - a) der mit der Kontrolle beauftragten Person den Zutritt zur Baustelle oder zum Unternehmen verweigert;
-- b) sich weigert, die Identität von Personen preiszugeben, die im Rahmen einer Kontrolle die Flucht ergriffen haben;
-- c) Belege, die für die Abklärung des Sachverhalts benötigt werden, nicht innerhalb einer vernünftigen Frist liefert.
+- b) sich weigert, die Identität von Personen preiszugeben, die am Arbeitsplatz anwesend waren oder sich von dort entfernt haben, um sich einer Kontrolle zu entziehen;
+- c) sich der Kontrolle widersetzt oder sich weigert, den mit der Kontrolle betrauten Personen die verlangten Informationen herauszugeben;
+- d) sich weigert oder nicht in der Lage ist, die Identität und die Kontaktangaben des Arbeitgebers herauszugeben.
 
-<sup>2</sup> Im Übrigen gelten die Bestimmungen nach Artikel 20 Abs. 2–8.
+<sup>2</sup> Die Verwaltungsbehörde kann namentlich auch in folgenden Fällen Zwangsmassnahmen ergreifen:
+
+- a) wenn mehrere Personen die Flucht ergreifen oder sich der Kontrolle entziehen;
+- b) wenn mehr als fünf ausländische Arbeitnehmende desselben Betriebs oder mindestens die Hälfte des angestellten Personals keine Aufenthalts- oder Arbeitsbewilligung vorweisen können;
+- c) wenn Arbeitnehmende am Arbeitsort untergebracht sind;
+- d) wenn die Sicherheit der Arbeitnehmenden nicht gewährleistet ist;
+- e) auf Verlangen der zuständigen Oberamtfrau oder des zuständigen Oberamtmanns.
+
+<sup>3</sup> Die Zwangsmassnahmen nach Artikel 77 Abs. 1 BAMG können direkt von den Inspektorinnen oder Inspektoren der Arbeitsmarktüberwachung und von den Inspektorinnen oder Inspektoren von beauftragten Dritten vorsorglich angeordnet werden. Sie werden der betroffenen Person oder dem betroffenen Betrieb umgehend schriftlich mitgeteilt. Eine Kopie dieser Mitteilung wird zur Prüfung an das Amt weitergeleitet.
+
+<sup>4</sup> Erachtet das Amt die Voraussetzungen nach Absatz 1 und 2 als erfüllt, so erlässt es umgehend eine Verfügung nach Artikel 77 BAMG. In seiner Verfügung weist das Amt den fehlbaren Betrieb darauf hin, dass beim Wegfallen der Gründe, die der Verfügung zugrunde liegen, die Zwangsmassnahme aufgehoben werden kann. Die Aufhebung der Betriebseinstellung wird ebenfalls vom Amt verfügt.
+
+<sup>5</sup> Das Amt informiert die BAMK, die für die Kontrollen zuständigen Personen, die zuständige paritätische Kommission und gegebenenfalls die Auftraggeberin oder den Auftraggeber und die Bauherrschaft über seine Verfügungen.
+
+<sup>6</sup> Eine allfällige Beschwerde gegen eine Massnahme oder eine Verfügung im Sinne der Absätze 1–5 hat keine aufschiebende Wirkung.
+
+###### Art. 23a Ausbildung
+
+<sup>1</sup> Das Amt sorgt für die Grundausbildung und Weiterbildung der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung, namentlich im Bereich der Konfliktbewältigung und Selbstbeherrschung in schwierigen Situationen.
+
+<sup>2</sup> Die Schulung der Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung mit gerichtspolizeilichen Kompetenzen findet gemäss einem Ausbildungsplan statt, der in Absprache mit der Sicherheits- und Justizdirektion aufgestellt wird, die für die Kantonspolizei zuständig ist.
+
+<sup>3</sup> Im Übrigen achtet das Amt darauf, dass das Personal der beauftragten Dritten über die Kompetenzen verfügt, die für die Vereidigung als Hilfsinspektorin oder Hilfsinspektor des Staates erforderlich sind. Die Pflicht der Grundausbildung und der Weiterbildung fällt dem mit den Kontrollen beauftragten Unternehmen zu. Das Amt kann jederzeit die Ausbildungsbestätigung der Inspektorinnen und Inspektoren einfordern.
+
+<sup>4</sup> Im Hinblick auf einen ordnungsgemässen und koordinierten Vollzug der Massnahmen zur Bekämpfung der Schwarzarbeit lädt das Amt das Personal der beauftragten Dritten zu einer administrativen Schulung mit den Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung ein.
+
+###### Art. 23b Legitimation und Vereidigung (Art. 74c, 74f und 75a BAMG)
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung werden vor ihrem Amtsantritt vereidigt und erhalten bei dieser Gelegenheit ihren Dienstausweis.
+
+<sup>2</sup> Die Inspektorinnen und Inspektoren, die beim Inkrafttreten dieses Reglements bereits im Amt waren, können ihre zusätzlichen Funktionen als Beamtinnen oder Beamte der Gerichtspolizei nur ausüben, wenn sie die Anforderungen nach Artikel 23a erfüllen.
+
+<sup>3</sup> Die Inspektorinnen und Inspektoren der beauftragten Dritten werden nach der Validierung ihrer Ausbildung gemäss Artikel 23a Abs. 3 ebenfalls vereidigt. Der Legitimationsausweis wird ihnen bei der Vereidigung übergeben.
+
+###### Art. 23c Ermittlungen und Observationen (Art. 74e BAMG)
+
+<sup>1</sup> Die Inspektorinnen und Inspektoren der Arbeitsmarktüberwachung können in jedem vom Amt oder von einer Strafbehörde ordnungsgemäss genehmigten Fall Vorermittlungen durchführen und Personen oder Betriebe, die der Widerhandlung gegen das BGSA und gegen Artikel 72 BAMG verdächtigt werden, unter folgenden Bedingungen ohne ihr Wissen observieren:
+
+- a) Die Arbeitsmarktüberwachung verfügt über konkrete Anhaltspunkte, die vermuten lassen, dass die fragliche Person Schwarzarbeit leistet oder der fragliche Betrieb Schwarzarbeitende beschäftigt.
+- b) Andersartige Ermittlungen wären aussichtslos oder würden unverhältnismässig erschwert.
+
+<sup>2</sup> Bei der Observation können nur Bild- oder Tonaufzeichnungen über die verdächtigte Person oder den verdächtigten Betrieb beschafft werden, wenn folgende Voraussetzungen erfüllt sind:
+
+- a) Die Aufzeichnungen beziehen sich ausschliesslich auf eine Situation oder mehrere Situationen nach Artikel 23d.
+- b) Die verdächtigte Person oder der verdächtigte Betrieb befindet sich an einem frei zugänglichen Ort oder in einer öffentlichen Einrichtung oder an einem Ort, der von einem frei zugänglichen Ort aus einsehbar ist.
+
+<sup>3</sup> Dauert die Observation länger als einen Monat, so muss ihre Fortsetzung von der Staatsanwaltschaft genehmigt werden.
+
+<sup>4</sup> Die Arbeitsmarktüberwachung, oder, falls eine Untersuchung eröffnet wurde, die Staatsanwaltschaft, teilt der Person, die observiert wurde, spätestens beim Abschluss der Ermittlung die Gründe für die Observation, ihre Art und Dauer mit.
+
+<sup>5</sup> Diese Mitteilung wird verschoben oder es wird darauf verzichtet, wenn eine der folgenden Bedingungen erfüllt ist:
+
+- a) Überwiegende öffentliche oder private Interessen müssen unbedingt geschützt werden.
+- b) Die beschafften Informationen werden nicht als Beweise verwendet. In diesem Fall werden die beschafften Daten innerhalb von drei Monaten nach der Observation vernichtet.
+
+###### Art. 23d Einvernahmen (Art. 74e BAMG)
+
+<sup>1</sup> Im Anschluss an eine Kontrolle am Arbeitsplatz oder an eine Vorermittlung kann die Arbeitsmarktüberwachung jede der Schwarzarbeit verdächtigte Person sowie Auskunftspersonen zu einer Einvernahme vorladen.
+
+<sup>2</sup> Bei der Einvernahme wird die Person, die der Schwarzarbeit oder der Beschäftigung von Schwarzarbeitenden verdächtigt wird, über den Straftatverdacht informiert. Sie wird über ihre Rechte informiert.
+
+<sup>3</sup> Nach ihrer Einvernahme unterzeichnet die einvernommene Person das Einvernahmeprotokoll und erhält eine Kopie davon.
+
+<sup>4</sup> Die zu einer Einvernahme vorgeladene Person, die der Einvernahme unbegründet fernbleibt, kann wegen Verletzung der Mitwirkungspflicht nach Artikel 18 BGSA sanktioniert werden. Die Staatsanwaltschaft kann zudem die Vorführung der vorgeladenen Person anordnen, wenn ihr diese Massnahme vorher schriftlich angedroht wurde.
 
 # 3 Kantonale Massnahmen
 
 ###### Art. 24 Übertragung der Kontingente (Art. 80 BAMG)
 
-<sup>1</sup> Auf Antrag des Amts kann die Kommission eine Übertragung der Kontingente zwischen den regionalen Arbeitsvermittlungszentren und der besonderen Betreuungseinrichtung im Sinne von Artikel 86 BAMG gewähren.
+<sup>1</sup> Auf Antrag des Amts kann die BAMK eine Übertragung der Kontingente zwischen den RAV und der besonderen Betreuungseinrichtung im Sinne von Artikel 86 BAMG gewähren.
 
 ###### Art. 25 Leistungsempfängerinnen und -empfänger (Art. 81 BAMG)
 
 <sup>1</sup> Als Leistungsempfängerinnen und -empfänger gelten nur stellensuchende Personen, die:
 
-- a) bei einem regionalen Zentrum angemeldet sind; eine Unterbrechung der Anmeldung für 14 Tage ist jedoch zulässig;
+- a) bei einem RAV angemeldet sind; eine Unterbrechung der Anmeldung für 14 Tage ist jedoch zulässig;
 - b) im Sinne der Bundesgesetzgebung vermittlungsfähig sind;
 - c) nur bedingt leistungsfähig oder beschränkt beschäftigungsfähig sind, sofern sie von einer besonderen Betreuungseinrichtung im Sinne von Artikel 86 BAMG betreut werden;
 - d) in den sechs Monaten vor der Bewilligung der Massnahme nicht wegen Ablehnung einer Stelle ihre Anspruchsberechtigung verloren haben;
-- e) mindestens alle zwei Monate an einem Beratungsgespräch im regionalen Zentrum teilnehmen und persönlich intensiv nach einer Stelle suchen;
-- f) einen Vermittlungsvertrag mit dem regionalen Zentrum abgeschlossen haben, mit dem sie sich verpflichten, den Pflichten nach Buchstabe e dieser Bestimmung nachzukommen;
+- e) mindestens alle zwei Monate an einem Beratungsgespräch im RAV teilnehmen und persönlich intensiv nach einer Stelle suchen;
+- f) einen Vermittlungsvertrag mit dem RAV abgeschlossen haben, mit dem sie sich verpflichten, den Pflichten nach Buchstabe e dieser Bestimmung nachzukommen;
 - g) das Schweizer Bürgerrecht besitzen oder über eine Niederlassungsbewilligung (C) oder eine Aufenthaltsbewilligung (B) verfügen, die in eine Niederlassungsbewilligung umgewandelt werden kann, sofern ihnen eine Arbeitsbewilligung in der Schweiz ausgestellt werden kann, oder
 - h) über einen Ausweis für vorläufig aufgenommene Ausländer (F) verfügen, der in eine Aufenthaltsbewilligung umgewandelt werden kann, sofern der Bund keiner Kostenerstattungspflicht im Sinne der Asylgesetzgebung mehr nachkommen muss und sofern ihnen eine Arbeitsbewilligung in der Schweiz ausgestellt werden kann;
 - i) mindestens 18 Jahre alt sind und das Alter noch nicht erreicht haben, das zum Bezug einer AHV-Rente berechtigt;
@@ -262,11 +372,11 @@ beschliesst:
 
 ###### Art. 26 Verfahren und Voraussetzungen für die Gewährung (Art. 81 und 82 Abs. 2 BAMG)
 
-<sup>1</sup> Die stellensuchende Person richtet ein schriftliches Gesuch um eine kantonale Massnahme zur beruflichen Wiedereingliederung an das regionale Zentrum.
+<sup>1</sup> Die stellensuchende Person richtet ein schriftliches Gesuch um eine kantonale Massnahme zur beruflichen Wiedereingliederung an das RAV.
 
-<sup>2</sup> Das regionale Zentrum prüft als erstes, ob die betroffene Person die Bedingungen für den Empfang von Leistungen im Sinne dieses Reglements erfüllt.
+<sup>2</sup> Das RAV prüft als Erstes, ob die betroffene Person die Bedingungen für den Empfang von Leistungen im Sinne dieses Reglements erfüllt.
 
-<sup>3</sup> Danach prüft das regionale Zentrum das Gesuch unter Berücksichtigung der vom Amt festgelegten Kontingente und der Priorität, die den Personen mit einem ausgewiesenen Bedarf nach einer derartigen Massnahme eingeräumt wird.
+<sup>3</sup> Danach prüft das RAV das Gesuch unter Berücksichtigung der vom Amt festgelegten Kontingente und der Priorität, die den Personen mit einem ausgewiesenen Bedarf nach einer derartigen Massnahme eingeräumt wird.
 
 <sup>4</sup> Für die Gewährung der Massnahmen werden insbesondere folgende Kriterien geprüft: das berufliche Wiedereingliederungsziel, die Bildung und die Berufserfahrung der stellensuchenden Person, die Anzahl und die Qualität der Arbeitsbemühungen während der Rahmenfrist der Arbeitslosenversicherung, allfällige Einstellungsverfahren, die im Rahmen der Verwaltung des Arbeitslosendossiers eröffnet wurden, bisherige arbeitsmarktliche Massnahmen, die Zwischenverdienste, die Sprachkenntnisse, das Alter, der Gesundheitszustand und eine allfällige familiäre Unterstützungspflicht.
 
@@ -276,15 +386,15 @@ beschliesst:
 
 ###### Art. 27 Art und Dauer der Leistungen (Art. 84 BAMG)
 
-<sup>1</sup> Das Amt, die regionalen Zentren und die besondere Betreuungseinrichtung im Sinne von Artikel 86 BAMG sind bestrebt, die Organisation von Qualifizierungsprogrammen bei Unternehmen zu fördern.
+<sup>1</sup> Das Amt, die RAV und die besondere Betreuungseinrichtung im Sinne von Artikel 86 BAMG sind bestrebt, die Organisation von Beschäftigungsprogrammen bei Unternehmen zu fördern.
 
-<sup>2</sup> Qualifizierungsprogramme im Sinne des BAMG werden anfänglich für höchstens drei Monate gewährt. Sofern das Eingliederungsziel dies rechtfertigt, können die Programme bis zur maximalen Dauer, die nach diesem Gesetz vorgesehen ist, verlängert werden.
+<sup>2</sup> Beschäftigungsprogramme im Sinne des BAMG werden anfänglich für höchstens drei Monate gewährt. Sofern das Eingliederungsziel dies rechtfertigt, können die Programme bis zur maximalen Dauer, die nach diesem Gesetz vorgesehen ist, verlängert werden.
 
-<sup>3</sup> Programme, die verlängert werden, gelten als für die gesamte Dauer des Vertrags vereinbart, insbesondere in Bezug auf den Anschluss an die Sozialversicherungen.
+<sup>3</sup> Beschäftigungsprogramme, die verlängert werden, gelten als für die gesamte Dauer des Vertrags vereinbart, insbesondere in Bezug auf den Anschluss an die Sozialversicherungen.
 
 ###### Art. 28 Besondere Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger (Art. 86 BAMG) – Arbeitsweise
 
-<sup>1</sup> Die regionalen Zentren, die für die Sozialhilfe zuständigen Behörden und die übrigen zuständigen Ämter, die mit der besonderen Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger (die Betreuungseinrichtung) zusammenarbeiten, lassen dieser, unter Beachtung der Grundsätze der Verhältnismässigkeit und der Zweckbindung, alle Informationen über die Situation der stellensuchenden Person zukommen, die für ihre berufliche Eingliederung notwendig sind. Sie übermitteln namentlich folgende Informationen: Identifikationsdaten und Kontaktdaten, soziodemographische Daten, Angaben zu bisher ausgeführten Berufen und zur Bildung und Sozialdaten zur Arbeits- und Erwerbsfähigkeit.
+<sup>1</sup> Die RAV, die für die Sozialhilfe zuständigen Behörden und die übrigen zuständigen Ämter, die mit der besonderen Betreuungseinrichtung für bestimmte Leistungsempfängerinnen und -empfänger (die Betreuungseinrichtung) zusammenarbeiten, lassen dieser, unter Beachtung der Grundsätze der Verhältnismässigkeit und der Zweckbindung, alle Informationen über die Situation der stellensuchenden Person zukommen, die für ihre berufliche Eingliederung notwendig sind. Sie übermitteln namentlich folgende Informationen: Identifikationsdaten und Kontaktdaten, soziodemographische Daten, Angaben zu bisher ausgeführten Berufen und zur Bildung und Sozialdaten zur Arbeits- und Erwerbsfähigkeit.
 
 <sup>2</sup> Die Betreuungseinrichtung kann von den zuständigen Behörden der Sozialhilfe den Abschluss eines Vertrags zur sozialen Eingliederung im Sinne des Sozialhilfegesetzes verlangen. Das im erwähnten Gesetz vorgesehene Verfahren bleibt vorbehalten.
 
@@ -296,7 +406,7 @@ beschliesst:
 
 - a) Massnahmen, die im BAMG aufgezählt werden und die über den kantonalen Beschäftigungsfonds finanziert werden;
 - b) Massnahmen im Sinne der Bestimmungen über die Sozialhilfe, deren Finanzierung von den für die Sozialhilfe zuständigen Behörden sichergestellt wird;
-- c) neue Massnahmen, die die Betreuungseinrichtung je nach Bedarf vorschlägt, sofern diese im Vorfeld von der Kommission genehmigt wurden. Die Kommission lässt dem Amt eine Empfehlung zur Frage zukommen, von wem diese Massnahmen finanziert werden sollen. Eine gemeinsame Finanzierung der neuen Massnahmen bleibt vorbehalten.
+- c) neue Massnahmen, welche die Betreuungseinrichtung je nach Bedarf vorschlägt, sofern diese im Vorfeld von der BAMK genehmigt wurden; die BAMK lässt dem Amt eine Empfehlung zur Frage zukommen, von wem diese Massnahmen finanziert werden sollen; eine gemeinsame Finanzierung der neuen Massnahmen bleibt vorbehalten.
 
 ###### Art. 30 Besondere Einrichtung für Jugendliche – Kantonale Kommission für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung (Art. 87 BAMG)
 
@@ -309,7 +419,7 @@ beschliesst:
 - a) sie formuliert Vorschläge für die Realisierung des kantonalen Aktionsplans;
 - b) sie formuliert Vorschläge zur Einführung von Regeln, die eine gesicherte Finanzierung und die Koordination der Massnahmen ermöglichen;
 - c) sie sorgt für die Koordination der Umsetzung, der Entwicklung und der Bewertung der Massnahmen durch die zuständigen Partner;
-- d) sie informiert die kantonale Kommission für die Beschäftigung und den Arbeitsmarkt und den Staatsrat über ihre Tätigkeit.
+- d) sie informiert die BAMK und den Staatsrat über ihre Tätigkeit.
 
 <sup>4</sup> Das Amt ist für ihre Verwaltung zuständig.
 
@@ -321,17 +431,19 @@ beschliesst:
 
 <sup>3</sup> Die Plattform Jugendliche informiert die kantonale Kommission für Jugendliche mit Schwierigkeiten bei der beruflichen Eingliederung regelmässig über die Entwicklung der Situation der Jugendlichen, die am Ende der obligatorischen Schulzeit oder in den folgenden Jahren noch keine Lösung für die berufliche Zukunft gefunden haben.
 
-###### Art. 32 Betreuungs- und Lohnkosten (Art. 91 BAMG)
+###### Art. 32 …
 
-<sup>1</sup> Der Anbieter des Qualifizierungsprogramms kommt für die Betreuungskosten auf.
+###### Art. 32a Betreuungs- und Lohnkosten (Art. 91 BAMG)
 
-<sup>2</sup> Die in Programmen bei öffentlich-rechtlichen Körperschaften und nicht gewinnorientierten Institutionen ausgezahlten Löhne sind im Anhang 1 zu diesem Reglement aufgeführt. Der Lohn entspricht höchstens dem letzten versicherten Verdienst oder den Pauschalbeträgen, die von den Arbeitslosenkassen für Versicherte angewendet werden, die keine Beiträge geleistet haben oder von der Erfüllung der Beitragszeit befreit wurden, es sei denn, dass aus Gründen der Billigkeit davon abgewichen wird.
+<sup>1</sup> Der Anbieter des Beschäftigungsprogramms kommt für die Betreuungskosten auf.
 
-<sup>3</sup> Nicht gewinnorientierte Institutionen können von der Übernahme der Betreuungskosten entbunden werden, wenn die Betreuung von einer stellensuchenden Person gewährleistet wird, die ihrerseits im Rahmen eines Beschäftigungs- oder eines Qualifizierungsprogramms angestellt wird.
+<sup>2</sup> Die in Programmen bei öffentlich-rechtlichen Körperschaften ausgezahlten Löhne sind im Anhang 1 zu diesem Reglement aufgeführt. Der Lohn entspricht höchstens dem letzten versicherten Verdienst oder den Pauschalbeträgen, die von den Arbeitslosenkassen für Versicherte angewendet werden, die keine Beiträge geleistet haben oder von der Erfüllung der Beitragszeit befreit wurden, es sei denn, dass aus Gründen der Billigkeit davon abgewichen wird.
 
-<sup>4</sup> Die Löhne in Programmen bei Unternehmen entsprechen den gesamtarbeitsvertraglichen Löhnen oder, falls kein Gesamtarbeitsvertrag besteht, den üblichen Löhnen.
+<sup>3</sup> Die Löhne in Programmen bei Unternehmen entsprechen den gesamtarbeitsvertraglichen Löhnen oder, falls kein Gesamtarbeitsvertrag besteht, den üblichen Löhnen.
 
-<sup>5</sup> Das Unternehmen, das Qualifizierungsprogramme organisiert, beteiligt sich zu 75 % am Lohn, der vom Amt festgelegt wird. Die Beteiligung kann je nach der persönlichen Situation der stellensuchenden Person um 25 % und je nach der vom Unternehmen gebotenen Ausbildung um weitere 25 % gesenkt werden. Die Beteiligung darf jedoch nicht unter 25 % liegen.
+<sup>4</sup> Das Unternehmen, das Beschäftigungsprogramme organisiert, beteiligt sich zu 75 % am Lohn, der vom Amt festgelegt wird.
+
+<sup>5</sup> Die Beteiligung des Unternehmens kann abhängig vom Profil der stellensuchenden Person und von der Schulung, die das Unternehmen bietet, gesenkt werden. Sie beträgt jedoch mindestens 40 % des Lohns, der vom Amt festgelegt wird.
 
 ###### Art. 33 Berufliche Vorsorge der Leistungsempfängerinnen und -empfänger (Art. 91 BAMG)
 
@@ -377,7 +489,7 @@ beschliesst:
 
 <sup>1</sup> Der Staat erstattet der öffentlichen Arbeitslosenkasse die Verwaltungskosten, die ihr in Anwendung dieses Reglements entstehen, über den kantonalen Beschäftigungsfonds zurück.
 
-<sup>2</sup> Die Rückerstattung der Verwaltungskosten wird in einer Vereinbarung zwischen der Volkswirtschaftsdirektion und der öffentlichen Arbeitslosenkasse geregelt. Pro Dossier kann ein Pauschalbetrag festgelegt werden.
+<sup>2</sup> Die Rückerstattung der Verwaltungskosten wird in einer Vereinbarung zwischen der Direktion und der öffentlichen Arbeitslosenkasse geregelt. Pro Dossier kann ein Pauschalbetrag festgelegt werden.
 
 # 4 Verschiedene Bestimmungen
 
@@ -440,7 +552,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Reglement tritt am 1. August 2012 in Kraft.
 
-# A1 ANHANG 1 – Gehälter der Teilnehmerinnen und Teilnehmer von Qualifizierungsprogrammen bei Institutionen oder öffentlich-rechtlichen Körperschaften (Art. 32 Abs. 2)
+# A1 ANHANG 1 – Gehälter der Teilnehmerinnen und Teilnehmer von Beschäftigungsprogrammen bei öffentlich-rechtlichen Körperschaften (Art. 32a Abs. 2)
 
 ###### Art. A1-1
 
@@ -496,9 +608,141 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 02.07.2012 | Erlass | Grunderlass | 01.08.2012 | 2012_058 |
+| 22.09.2020 | Art. 1 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 3 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 4 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 4 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 5 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 7 Abs. 3 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 10 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 | Titel geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 12 Abs. 4 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 13 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 13 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 14 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 Abs. 4 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 Abs. 5 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 16 Abs. 6 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 17 Abs. 4 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 20 Abs. 7 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21a | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21b | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21c | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 21d | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 22 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 1, b) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 1, c) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 1, d) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2, a) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2, b) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2, c) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2, d) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 2, e) | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 3 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 4 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 5 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23 Abs. 6 | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23a | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23b | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23c | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 23d | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 24 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 Abs. 1, a) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 Abs. 1, e) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 25 Abs. 1, f) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 26 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 27 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 28 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 29 Abs. 2, c) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 30 Abs. 3, d) | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 | Titel geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 Abs. 1 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 31 Abs. 3 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 32 | aufgehoben | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 32a | eingefügt | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Art. 38 Abs. 2 | geändert | 01.11.2020 | 2020_115 |
+| 22.09.2020 | Abschnitt A1 | geändert | 01.11.2020 | 2020_115 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 02.07.2012 | 01.08.2012 | 2012_058 |
+| Art. 1 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 3 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 4 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 4 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 5 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 7 Abs. 3 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 10 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 | Titel geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 12 Abs. 4 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 13 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 14 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 Abs. 4 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 Abs. 5 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 16 Abs. 6 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 17 Abs. 4 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 20 Abs. 7 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21a | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21b | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21c | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 21d | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 22 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 1, b) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 1, c) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 1, d) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2, a) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2, b) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2, c) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2, d) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 2, e) | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 3 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 4 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 5 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23 Abs. 6 | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23a | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23b | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23c | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 23d | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 24 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 Abs. 1, a) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 Abs. 1, e) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 25 Abs. 1, f) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 26 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 27 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 28 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 29 Abs. 2, c) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 30 Abs. 3, d) | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 | Titel geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 Abs. 1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 31 Abs. 3 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 32 | aufgehoben | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 32a | eingefügt | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Art. 38 Abs. 2 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
+| Abschnitt A1 | geändert | 22.09.2020 | 01.11.2020 | 2020_115 |
