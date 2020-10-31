@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181235/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 1. Januar 2020)
+vom 23. November 2010 (Stand 1. November 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -198,7 +198,7 @@ Reisenden;
 8. die Meldepflichten von Arbeitgebern und selbständigen Dienstleistungserbringern;
 9. die eidgenössische Entsendegesetzgebung;
 10.* den Wald;
-11.* über Lotterien und gewerbsmässige Wetten.
+11.* die Geldspielgesetzgebung.
 b) dem Departement des Innern:
 1. wenn eine Person, die für eine bewilligungspflichtige Einrichtung oder in
 einer solchen tätig ist, angeschuldigt ist wegen eines strafbaren Verhaltens, das in der Einrichtung betreute Personen beeinträchtigen könnte;
@@ -1175,6 +1175,7 @@ Art. 8
 Art. 8, Abs. 1, a), 3.
 Art. 8, Abs. 1, a), 10.
 Art. 8, Abs. 1, a), 11.
+Art. 8, Abs. 1, a), 11.
 Art. 8, Abs. 1, b), 2.
 Art. 8, Abs. 1, b), 3.
 Art. 8, Abs. 1, b), 4.
@@ -1206,7 +1207,6 @@ Art. 21a
 Art. 21b
 Art. 22
 Art. 22, Abs. 1
-Art. 22, Abs. 2
 
 Änderungstyp
 Grunderlass
@@ -1216,6 +1216,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 aufgehoben
@@ -1245,7 +1246,6 @@ aufgehoben
 eingefügt
 eingefügt
 Artikeltitel geändert
-geändert
 geändert
 
 nGS-Fundstelle
@@ -1255,6 +1255,7 @@ nGS-Fundstelle
 2019-048
 2018-029
 2018-029
+2020-067
 2019-048
 2019-048
 2019-048
@@ -1284,6 +1285,7 @@ Erlassdatum
 18.06.2019
 06.02.2018
 06.02.2018
+25.08.2020
 18.06.2019
 18.06.2019
 18.06.2019
@@ -1313,6 +1315,7 @@ Vollzugsbeginn
 01.08.2019
 30.01.2018
 30.01.2018
+01.11.2020
 01.08.2019
 01.08.2019
 01.08.2019
@@ -1366,18 +1369,16 @@ Vollzugsbeginn
 01.01.2018
 
 2018-029
-2018-029
 
 06.02.2018
-06.02.2018
 
-01.01.2018
 01.01.2018
 
 23
 
 962.11
 Bestimmung
+Art. 22, Abs. 2
 Art. 22, Abs. 3
 Art. 22, Abs. 4
 Art. 22a
@@ -1420,6 +1421,7 @@ Anhang 1
 24
 
 Änderungstyp
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1467,6 +1469,7 @@ nGS-Fundstelle
 2018-029
 2018-029
 2018-029
+2018-029
 
 Erlassdatum
 06.02.2018
@@ -1476,8 +1479,10 @@ Erlassdatum
 06.02.2018
 06.02.2018
 06.02.2018
+06.02.2018
 
 Vollzugsbeginn
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1940,6 +1945,12 @@ Art. 10, Abs. 1, b)
 Art. 11
 Anhang 1
 
+25.08.2020
+
+01.11.2020
+
+Art. 8, Abs. 1, a), 11.
+
 26
 
 Änderungstyp
@@ -1981,6 +1992,7 @@ geändert
 geändert
 aufgehoben
 Name und Inhalt geändert
+geändert
 
 nGS-Fundstelle
 2018-029
@@ -2021,6 +2033,7 @@ nGS-Fundstelle
 2019-101
 2019-101
 2019-101
+2020-067
 
 962.11
 Anhang
