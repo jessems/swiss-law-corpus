@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "841.31"
 title: "Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103456/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19938"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ format: "pdf"
 
 Einführungsgesetz zum Bundesgesetz über Ergänzungsleistungen zur
 Alters-, Hinterlassenen- und Invalidenversicherung (EG ELG)
-vom 27.11.2008 (Stand 01.01.2012)
+vom 27.11.2008 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 10 Absatz 2, Artikel 11 Absatz 2, Artikel 14, 16, 21 und
 25 des Bundesgesetzes vom 6. Oktober 2006 über Ergänzungsleistungen zur
-Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 1) und Artikel 17 Absatz 6 und Artikel 25a der Bundesverordnung vom 15. Januar 1971 über die
+Alters-, Hinterlassenen- und Invalidenversicherung (ELG)1) und Artikel 17 Absatz 6 und Artikel 25a der Bundesverordnung vom 15. Januar 1971 über die
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung
 (ELV)2),
 auf Antrag des Regierungsrates,
@@ -40,7 +40,8 @@ Art. 3
 Vermögensverzehr
 1
 Altersrentnerinnen und Altersrentnern, die dauernd oder längere Zeit in einem
-Heim oder Spital leben, wird ein Fünftel des Reinvermögens als Einnahme angerechnet.
+Heim oder Spital leben, wird ein Fünftel des Reinvermögens als Einnahme
+angerechnet.
 
 1)
 
@@ -111,16 +112,15 @@ Art. 9
 Ergänzendes Recht
 1
 Die Bestimmungen der Einführungsgesetzgebung zum Bundesgesetz über
-die Alters- und Hinterlassenenversicherung betreffend Organisation, Geschäftsführung, Zweigstellen, Aufsicht, Verantwortlichkeit, Revision und Vollzug gelten
-sinngemäss, soweit dieses Gesetz nichts anderes bestimmt.
+die Alters- und Hinterlassenenversicherung betreffend Organisation, Geschäftsführung, Zweigstellen, Aufsicht, Verantwortlichkeit, Revision und Vollzug
+gelten sinngemäss, soweit dieses Gesetz nichts anderes bestimmt.
 Art. 10
 Buchführung und Abrechnung
 1
 Die AKB führt eine Buchhaltung nach den Bestimmungen der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung.
 2
 
-Sie reicht dem Bund jedes Jahr die Abrechnung über die jährlichen Ergänzungsleistungen ein, die dieser für die Festsetzung der Bundesbeiträge benötigt. Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion nimmt
-die Bundesbeiträge entgegen.
+Sie reicht dem Bund jedes Jahr die Abrechnung über die jährlichen Ergänzungsleistungen ein, die dieser für die Festsetzung der Bundesbeiträge benötigt. Die zuständige Stelle der Direktion für Inneres und Justiz nimmt die Bundesbeiträge entgegen. *
 3
 
 Die AKB erstattet dem Bund die in der Bundesgesetzgebung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vorgesehenen Meldungen und Statistiken.
@@ -148,9 +148,8 @@ Der Regierungsrat regelt das Nähere über die Organisation und das Verfahren du
 Art. 14
 Aufwendungen der AKB und der Zweigstellen
 1
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion stellt der
-AKB die für den Vollzug dieses Gesetzes erforderlichen Mittel vorschussweise
-zur Verfügung.
+Die zuständige Stelle der Direktion für Inneres und Justiz stellt der AKB die
+für den Vollzug dieses Gesetzes erforderlichen Mittel vorschussweise zur Verfügung. *
 2
 
 Die Verwaltungskosten der AKB werden von Bund und Kanton, diejenigen der
@@ -163,14 +162,16 @@ dauernd oder längere Zeit in einem Heim oder Spital leben, und die Krankheitsun
 2
 
 Soweit die übrigen Aufwendungen des Kantons für die Ergänzungsleistungen
-nicht durch Bundesbeiträge gedeckt sind, werden sie von Kanton und Gemeinden gemeinsam über den Lastenausgleich entsprechend Artikel 28 des Gesetzes vom 27. November 2000 über den Finanzausgleich (FILAG)1) getragen.
+nicht durch Bundesbeiträge gedeckt sind, werden sie von Kanton und Gemeinden gemeinsam über den Lastenausgleich entsprechend Artikel 28 des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) 3)
+getragen. *
 3
 
 Die zuständige Stelle der Finanzdirektion berechnet jeweils nach Erhalt der
 Abrechnung des Bundes die von den einzelnen Gemeinden zu tragenden Lastenanteile nach den Bestimmungen des FILAG.
 4
 
-Die Justiz-, Gemeinde- und Kirchendirektion eröffnet den Gemeinden die Lastenanteile durch Verfügung.
+Die Direktion für Inneres und Justiz eröffnet den Gemeinden die Lastenanteile
+durch Verfügung. *
 
 6 Schlussbestimmungen
 Art. 16
@@ -180,18 +181,16 @@ Folgende Erlasse werden geändert:
 1.
 2.
 3.
-
-1)
-2)
 3)
 4)
+5)
+6)
 
 Gesetz vom 6. Februar 1980 über Inkassohilfe und Bevorschussung von
-Unterhaltsbeiträgen:2)
+Unterhaltsbeiträgen:4)
 Gesetz vom 27. November 2000 über den Finanz- und Lastenausgleich
-(FILAG):3)
-Staatsbeitragsgesetz vom 16. September 1992 (StBG): 4)
-
+(FILAG):5)
+Staatsbeitragsgesetz vom 16. September 1992 (StBG):6)
 BSG 631.1
 BSG 213.22
 BSG 631.1
@@ -231,22 +230,42 @@ Der Staatsschreiber: Nuspliger
 Beschluss
 27.11.2008
 01.02.2011
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2010
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
 Art. 15
+Art. 10 Abs. 2
+Art. 14 Abs. 1
+Art. 15 Abs. 2
+Art. 15 Abs. 4
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
 09-62
 11-105
+20-089
+20-089
+20-089
+20-089
 
 7
 
@@ -255,20 +274,40 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 10 Abs. 2
+Art. 14 Abs. 1
 Art. 15
+Art. 15 Abs. 2
+Art. 15 Abs. 4
 
 Beschluss
 27.11.2008
+02.09.2020
+02.09.2020
 01.02.2011
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2010
+01.11.2020
+01.11.2020
 01.01.2012
+01.11.2020
+01.11.2020
 
 Änderung
 Erstfassung
 geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 09-62
+20-089
+20-089
 11-105
+20-089
+20-089
