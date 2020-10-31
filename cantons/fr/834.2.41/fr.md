@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "fr"
-version: "2020-03-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6468/show_as_json"
+version: "2020-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance fixant la liste des établissements médico-sociaux du canton de Fribourg
 
-du 30.01.2018 (version entrée en vigueur le 16.03.2020)
+du 30.01.2018 (version entrée en vigueur le 01.11.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -36,11 +36,11 @@ Arrête:
 <sup>1</sup> La liste des établissements médico-sociaux du district de la Sarine est la suivante:
 
 - a) Lits EMS long séjour reconnus
-  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 lits;
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 142 lits;
   -  EMS La Providence, 1700 Fribourg: 92 lits;
-  -  Résidence des Chênes, 1700 Fribourg: 70 lits;
+  -  Résidence des Chênes, 1700 Fribourg: 83 lits;
   -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Fribourg: 87 lits;
-  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 lits;
+  -  …
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 lits;
   -  Résidence Les Epinettes, 1723 Marly: 51 lits;
   -  Résidence Saint-Martin, 1741 Cottens: 102 lits;
@@ -52,7 +52,7 @@ Arrête:
   -  Home du Gibloux, 1726 Farvagny: 3 lits;
   -  Foyer Les Peupliers, 1724 Le Mouret: 17 lits.
 - c) Lits EMS court séjour reconnus
-  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 lits;
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 4 lits;
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 lits,
   -  Résidence Saint-Martin, 1741 Cottens: 2 lits;
   -  Villa Beausite, 1700 Fribourg: 5 lits.
@@ -92,9 +92,9 @@ Arrête:
   -  Foyer La Rose des Vents, 1636 Broc: 44 lits;
   -  Foyer Saint-Joseph, 1634 La Roche: 47 lits;
   -  Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44 lits;
-  -  Foyer Saint-Vincent, 1628 Vuadens: 40 lits;
+  -  EMS de la Sionge, 1628 Vuadens: 71 lits;
   -  Foyer Saint-Germain, 1663 Gruyères: 31 lits;
-  -  Foyer Saint-Joseph, 1625 Sâles: 31 lits;
+  -  …
   -  Foyer Saint-Joseph, 1642 Sorens: 25 lits.
 - b) Lits EMS long séjour AOS
   -  Foyer Saint-Germain, 1663 Gruyères: 5 lits;
@@ -102,7 +102,7 @@ Arrête:
   -  Foyer Saint-Joseph, 1638 Morlon: 26 lits.
 - c) Lits EMS court séjour reconnus
   -  Home Vallée de la Jogne, 1637 Charmey: 2 lits;
-  -  Foyer Saint-Joseph, 1625 Sâles: 3 lits.
+  -  EMS de la Sionge, 1628 Vuadens: 3 lits.
 - d) Places en foyer de jour
   -  Home Vallée de la Jogne, 1637 Charmey: 7 places.
 
@@ -111,7 +111,7 @@ Arrête:
 <sup>1</sup> La liste des établissements médico-sociaux du district du Lac est la suivante:
 
 - a) Lits EMS long séjour reconnus
-  -  Pflegeheim des Seebezirks, 3280 Morat: 82 lits;
+  -  Pflegeheim des Seebezirks, 3280 Morat: 65 lits;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 lits;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 lits;
   -  Home du Vully, 1786 Sugiez: 36 lits;
@@ -145,7 +145,7 @@ Arrête:
 <sup>1</sup> La liste des établissements médico-sociaux du district de la Broye est la suivante:
 
 - a) Lits EMS long séjour reconnus
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 32 lits;
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 36 lits;
   -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 lits.
 - b) Lits EMS long séjour AOS: Aucun lit.
 - c) Lits EMS court séjour reconnus
@@ -173,6 +173,7 @@ Arrête:
 
 - a) Lits EMS long séjour reconnus
   -  EMS Les Camélias, 1633 Marsens: 15 lits.
+  -  Unité EMS HFR, 1681 Billens: 17 lits.
 - b) Lits EMS long séjour AOS
   -  Institution de santé pour religieux de Fribourg, 1700 Fribourg: 70 lits.
 - c) Lits EMS court séjour reconnus
@@ -210,21 +211,41 @@ Arrête:
 | 12.02.2019 | Art. 5 al. 1, b) | modifié | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 al. 1, b), 1. | introduit | 01.01.2019 | 2019_011 |
 | 13.03.2020 | Art. 4 al. 1, a), 1. | modifié | 16.03.2020 | 2020_027 |
+| 12.10.2020 | Art. 1 al. 1, a), 1. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 al. 1, a), 3. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 al. 1, a), 5. | abrogé | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 al. 1, c), 1. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 al. 1, a), 7. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 al. 1, a), 9. | abrogé | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 al. 1, c), 2. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 4 al. 1, a), 1. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 6 al. 1, a), 1. | modifié | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 8 al. 1, a), 2. | introduit | 01.11.2020 | 2020_131 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 30.01.2018 | 01.01.2018 | 2018_007 |
+| Art. 1 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 1 al. 1, a), 3. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 1 al. 1, a), 5. | abrogé | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 1 al. 1, a), 7. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 1 al. 1, a), 10. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 1 al. 1, b), 1. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 al. 1, c), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 2 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 3 al. 1, a), 7. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 3 al. 1, a), 9. | abrogé | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 3 al. 1, c), 2. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 al. 1, a), 1. | modifié | 13.03.2020 | 16.03.2020 | 2020_027 |
+| Art. 4 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 al. 1, a), 4. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, a), 5. | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 1. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 al. 1, b), 2. | abrogé | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 al. 1, b) | modifié | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 al. 1, b), 1. | introduit | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 6 al. 1, a), 1. | modifié | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 8 al. 1, a), 2. | introduit | 12.10.2020 | 01.11.2020 | 2020_131 |

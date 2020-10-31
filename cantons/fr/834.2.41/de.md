@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.2.41"
 title: "Verordnung über die Liste der Pflegeheime des Kantons Freiburg"
 lang: "de"
-version: "2020-03-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6468/show_as_json"
+version: "2020-11-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/834.2.41/versions/6610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5317"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Liste der Pflegeheime des Kantons Freiburg
 
-vom 30.01.2018 (Fassung in Kraft getreten am 16.03.2020)
+vom 30.01.2018 (Fassung in Kraft getreten am 01.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -36,11 +36,11 @@ beschliesst:
 <sup>1</sup> Liste der Pflegeheime des Saanebezirks:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 110 Betten;
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 142 Betten;
   -  EMS La Providence, 1700 Freiburg: 92 Betten;
-  -  Résidence des Chênes, 1700 Freiburg: 70 Betten;
+  -  Résidence des Chênes, 1700 Freiburg: 83 Betten;
   -  Les Bonnesfontaines, Résidence bourgeoisiale, 1700 Freiburg: 87 Betten;
-  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 32 Betten;
+  -  …
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 100 Betten;
   -  Résidence Les Epinettes, 1723 Marly: 51 Betten;
   -  Résidence Saint-Martin, 1741 Cottens: 102 Betten;
@@ -52,7 +52,7 @@ beschliesst:
   -  Home du Gibloux, 1726 Farvagny: 3 Betten;
   -  Foyer Les Peupliers, 1724 Le Mouret: 17 Betten;
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
-  -  Foyer Rose d'Automne, 1752 Villars-sur-Glâne: 4 Betten;
+  -  Home médicalisé de la Sarine, 1752 Villars-sur-Glâne: 4 Betten;
   -  Résidence Les Martinets, 1752 Villars-sur-Glâne: 3 Betten;
   -  Résidence Saint-Martin, 1741 Cottens: 2 Betten;
   -  Villa Beausite, 1700 Freiburg; 5 Betten.
@@ -92,9 +92,9 @@ beschliesst:
   -  Foyer La Rose des Vents, 1636 Broc: 44 Betten;
   -  Foyer Saint-Joseph, 1634 La Roche: 47 Betten;
   -  Home de la Vallée de l'Intyamon, 1666 Villars- sous-Mont: 44 Betten;
-  -  Foyer Saint-Vincent, 1628 Vuadens: 40 Betten;
+  -  EMS de la Sionge, 1628 Vuadens: 71 Betten;
   -  Foyer Saint-Germain, 1663 Gruyères: 31 Betten;
-  -  Foyer Saint-Joseph, 1625 Sâles: 31 Betten;
+  -  …
   -  Foyer Saint-Joseph, 1642 Sorens: 25 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte
   -  Foyer Saint-Germain, 1663 Gruyères: 5 Betten;
@@ -102,7 +102,7 @@ beschliesst:
   -  Foyer Saint-Joseph, 1638 Morlon: 26 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
   -  Home Vallée de la Jogne, 1637 Charmey: 2 Betten;
-  -  Foyer Saint-Joseph, 1625 Sâles: 3 Betten.
+  -  EMS de la Sionge, 1628 Vuadens: 3 Betten.
 - d) Betreuungsplätze im Tagesheim
   -  Home Vallée de la Jogne, 1637 Charmey: 7 Plätze.
 
@@ -111,7 +111,7 @@ beschliesst:
 <sup>1</sup> Liste der Pflegeheime des Seebezirks:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  Pflegeheim des Seebezirks, 3280 Murten: 82 Betten;
+  -  Pflegeheim des Seebezirks, 3280 Murten: 65 Betten;
   -  Pflegeheim Jeuss, 1793 Jeuss: 46 Betten;
   -  Home médicalisé Saint-François, 1784 Courtepin: 44 Betten;
   -  Home du Vully, 1786 Sugiez: 36 Betten;
@@ -145,7 +145,7 @@ beschliesst:
 <sup>1</sup> Liste der Pflegeheime des Broyebezirks:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
-  -  EMS Les Grèves du Lac, 1544 Gletterens: 32 Betten;
+  -  EMS Les Grèves du Lac, 1544 Gletterens: 36 Betten;
   -  Homes médicalisés de la Broye, 1470 Estavayer-le-Lac: 177 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte: Kein Bett.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
@@ -173,6 +173,7 @@ beschliesst:
 
 - a) Anerkannte Pflegeheimbetten für Langzeitaufenthalte
   -  EMS Les Camélias, 1633 Marsens: 15 Betten.
+  -  Pflegeheimabteilung HFR, 1681 Billens: 17 Betten.
 - b) OKP-Pflegeheimbetten für Langzeitaufenthalte
   -  Institution de santé pour religieux de Fribourg, 1700 Freiburg: 70 Betten.
 - c) Anerkannte Pflegeheimbetten für Kurzaufenthalte
@@ -210,21 +211,41 @@ beschliesst:
 | 12.02.2019 | Art. 5 Abs. 1, b) | geändert | 01.01.2019 | 2019_011 |
 | 12.02.2019 | Art. 5 Abs. 1, b), 1. | eingefügt | 01.01.2019 | 2019_011 |
 | 13.03.2020 | Art. 4 Abs. 1, a), 1. | geändert | 16.03.2020 | 2020_027 |
+| 12.10.2020 | Art. 1 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 Abs. 1, a), 3. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 Abs. 1, a), 5. | aufgehoben | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 1 Abs. 1, c), 1. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 Abs. 1, a), 7. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 Abs. 1, a), 9. | aufgehoben | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 3 Abs. 1, c), 2. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 4 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 6 Abs. 1, a), 1. | geändert | 01.11.2020 | 2020_131 |
+| 12.10.2020 | Art. 8 Abs. 1, a), 2. | eingefügt | 01.11.2020 | 2020_131 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 30.01.2018 | 01.01.2018 | 2018_007 |
+| Art. 1 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 1 Abs. 1, a), 3. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 1 Abs. 1, a), 5. | aufgehoben | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 1 Abs. 1, a), 7. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 1 Abs. 1, a), 10. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 1 Abs. 1, b), 1. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 1 Abs. 1, c), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 2 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 2 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 3 Abs. 1, a), 7. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 3 Abs. 1, a), 9. | aufgehoben | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 3 Abs. 1, c), 2. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 Abs. 1, a), 1. | geändert | 13.03.2020 | 16.03.2020 | 2020_027 |
+| Art. 4 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
 | Art. 4 Abs. 1, a), 4. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, a), 5. | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, b), 1. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 4 Abs. 1, b), 2. | aufgehoben | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 Abs. 1, b) | geändert | 12.02.2019 | 01.01.2019 | 2019_011 |
 | Art. 5 Abs. 1, b), 1. | eingefügt | 12.02.2019 | 01.01.2019 | 2019_011 |
+| Art. 6 Abs. 1, a), 1. | geändert | 12.10.2020 | 01.11.2020 | 2020_131 |
+| Art. 8 Abs. 1, a), 2. | eingefügt | 12.10.2020 | 01.11.2020 | 2020_131 |
