@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189668/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202045/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 433.121
 
 Mittelschulverordnung (MiSV)
-vom 07.11.2007 (Stand 01.08.2020)
+vom 07.11.2007 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 69 des Mittelschulgesetzes vom 27. März 2007 (MiSG 1)),
@@ -69,8 +69,7 @@ Die kantonalen Mittelschulen einerseits, die Universität Bern, die Berner
 Fachhochschule und die deutschsprachige Pädagogische Hochschule andererseits sind zur Zusammenarbeit verpflichtet.
 2
 
-Die Erziehungsdirektion setzt eine Kommission Gymnasium– Hochschule ein,
-die sich insbesondere befasst mit
+Die Bildungs- und Kulturdirektion setzt eine Kommission Gymnasium–Hochschule ein, die sich insbesondere befasst mit *
 a
 b
 c
@@ -145,14 +144,14 @@ Lehrplan individuelle Lernziele vereinbart werden.
 3
 
 Eine besondere Förderung erfolgt in Sprachfächern, die im französischsprachigen Kantonsteil im zweitletzten oder letzten Jahr der Volksschule aus schulorganisatorischen Gründen nicht angeboten wurden. *
-a* …
-b* …
 4
-Die Erziehungsdirektion regelt die Stützmassnahmen durch Verordnung.
+
+Die Bildungs- und Kulturdirektion regelt die Stützmassnahmen durch Verordnung. *
 Art. 6
 Erlass der Lehrpläne
 1
-Die Erziehungsdirektion erlässt die Lehrpläne für die gymnasialen Bildungsgänge.
+Die Bildungs- und Kulturdirektion erlässt die Lehrpläne für die gymnasialen
+Bildungsgänge. *
 2
 
 Die Lehrpläne gelten auch für die gymnasialen Bildungsgänge privater Anbieter mit anerkannten Maturitätsabschlüssen.
@@ -190,15 +189,14 @@ Die Aufnahme in einen gymnasialen Bildungsgang erfolgt im deutschsprachigen Kant
 Für die Aufnahme in besondere Bildungsgänge kann zusätzlich die entsprechende Eignung abgeklärt werden.
 3
 
-Die Erziehungsdirektion regelt das Verfahren und die Eignungsabklärung
-durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt das Verfahren und die Eignungsabklärung durch Verordnung. *
 Art. 10
 Altersgrenzen
 1
 Für die Aufnahme in gymnasiale Bildungsgänge werden Altersgrenzen festgelegt. *
 2
 
-Die Erziehungsdirektion regelt die Altersgrenzen durch Verordnung. *
+Die Bildungs- und Kulturdirektion regelt die Altersgrenzen durch Verordnung. *
 
 3
 
@@ -212,7 +210,7 @@ gewählte Gymnasium.
 2
 
 Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann
-aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen.
+aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen. *
 3
 
 a
@@ -227,7 +225,7 @@ das Interesse an ausgeglichenen Klassenbeständen.
 Art. 12
 Promotionen
 1
-Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt die Promotionen durch Verordnung. *
 
 5
 
@@ -244,16 +242,16 @@ b*
 den Hauptexpertinnen und Hauptexperten der Prüfungsfächer und
 weiteren Mitgliedern, insbesondere zur Vernetzung mit anderen Bildungsgängen der Sekundarstufe II und mit Hochschulstudiengängen ohne entsprechende Maturitätsfächer.
 2
-Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Präsidentin
-oder den Präsidenten. Im Übrigen konstituiert sich die Kommission selbst.
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder und bestimmt die Präsidentin oder den Präsidenten. Im Übrigen konstituiert sich die Kommission
+selbst. *
 3
 
 Eine Vertreterin oder ein Vertreter des Mittelschul- und Berufsbildungsamts
 und der Konferenz der Schulleitungen der Gymnasien nehmen mit beratender
-Stimme an den Sitzungen der KMK teil.
+Stimme an den Sitzungen der KMK teil. *
 4
 
-Das Mittelschul- und Berufsbildungsamt stellt das Sekretariat sicher.
+Das Mittelschul- und Berufsbildungsamt stellt das Sekretariat sicher. *
 
 Art. 14
 Aufgaben
@@ -269,13 +267,12 @@ Die Mitglieder der KMK beurteilen die Ausbildung im Hinblick auf die Umsetzung d
 Ausbildungsziele. Dazu haben sie das Recht, den Unterricht zu besuchen.
 4
 
-Die Erziehungsdirektion unterbreitet der KMK grundsätzliche Fragen zur Stellungnahme, welche die gymnasialen Bildungsgänge, die Vorbereitung und die
-Durchführung der Maturitätsprüfungen, die Bedingungen für die Aufnahme an
-die Hochschulen und die Anerkennung gymnasialer Ausbildungsabschlüsse
-betreffen.
+Die Bildungs- und Kulturdirektion unterbreitet der KMK grundsätzliche Fragen
+zur Stellungnahme, welche die gymnasialen Bildungsgänge, die Vorbereitung
+und die Durchführung der Maturitätsprüfungen, die Bedingungen für die Aufnahme an die Hochschulen und die Anerkennung gymnasialer Ausbildungsabschlüsse betreffen. *
 5
 
-Die KMK kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
+Die KMK kann Anträge an das Mittelschul- und Berufsbildungsamt stellen. *
 
 6
 
@@ -284,14 +281,14 @@ Sie entscheidet über das Bestehen oder Nichtbestehen der Maturitätsprüfungen 
 
 Sie erlässt nach Anhören der Konferenz der Schulleitungen der Gymnasien
 Weisungen zum Prüfungsablauf und Prüfungsumfang.
-8
-
-Sie bewilligt Nachteilsausgleichsmassnahmen oder individuelle Lernziele, soweit sie für die Maturitätsprüfung relevant sind. *
 
 433.121
 
 6
 
+8
+
+Sie bewilligt Nachteilsausgleichsmassnahmen oder individuelle Lernziele, soweit sie für die Maturitätsprüfung relevant sind. *
 Art. 15
 Schweizerschulen im Ausland
 1
@@ -323,20 +320,16 @@ Die Maturitätsprüfungen finden in fünf Fächern statt. In allen Fächern wird
 schriftlich und mündlich geprüft. Eine der beiden Prüfungen kann auch praktisch durchgeführt werden.
 2
 
-Die Prüfungen werden in allen Fächern am Ende des letzten Jahrs des gymnasialen Bildungsgangs durchgeführt. Die Erziehungsdirektion kann durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste Regelungen
-treffen. *
+Die Prüfungen werden in allen Fächern am Ende des letzten Jahrs des gymnasialen Bildungsgangs durchgeführt. Die Bildungs- und Kulturdirektion kann
+durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste
+Regelungen treffen. *
 3
 
 Es gelten die Bestehensnormen nach Artikel 16 der Verordnung des Bundesrats/des Reglements der EDK vom 16. Januar 1995 über die Anerkennung von
-gymnasialen Maturitätsausweisen (MAR 1)). *
+gymnasialen Maturitätsausweisen (MAR)1). *
 4
 
-Die Erziehungsdirektion regelt die Maturitätsprüfungen durch Verordnung.
-
-5
-
-Alle Bestimmungen über die Maturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten Maturitätsabschlüssen.
-
+Die Bildungs- und Kulturdirektion regelt die Maturitätsprüfungen durch Verordnung. *
 1)
 
 BSG 439.181.1
@@ -345,13 +338,17 @@ BSG 439.181.1
 
 433.121
 
+5
+
+Alle Bestimmungen über die Maturitätsprüfungen gelten auch für die Bildungsgänge privater Anbieter mit anerkannten Maturitätsabschlüssen.
+
 3 Fachmittelschulbildungsgänge
 3.1 Allgemeine Bestimmungen
 Art. 18
 Bildungsangebot
 1
 Die Fachmittelschulbildungsgänge werden mit Ausrichtung auf die Berufsfelder in den Bereichen Gesundheit, Soziale Arbeit und Pädagogik oder deren
-Kombination gemäss dem Reglement vom 12. Juni 2003 über die Anerkennung der Abschlüsse von Fachmittelschulen2) angeboten. *
+Kombination gemäss dem Reglement vom 12. Juni 2003 über die Anerkennung der Abschlüsse von Fachmittelschulen1) angeboten. *
 2
 
 Sie schliessen an den Unterricht in der Volksschule an und dauern bis zum
@@ -378,17 +375,12 @@ Zur Integration können für die Schülerinnen und Schüler in Abweichung zum
 Lehrplan individuelle Lernziele vereinbart werden.
 3
 
-Die Erziehungsdirektion regelt die Stützmassnahmen durch Verordnung.
-
+Die Bildungs- und Kulturdirektion regelt die Stützmassnahmen durch Verordnung. *
 Art. 20
 Erlass der Lehrpläne
 1
-Die Erziehungsdirektion erlässt die Lehrpläne für die Fachmittelschulbildungsgänge.
-2
-
-Die Lehrpläne gelten auch für die Fachmittelschulbildungsgänge privater Anbieter mit anerkannten Abschlüssen.
-
-2)
+Die Bildungs- und Kulturdirektion erlässt die Lehrpläne für die Fachmittelschulbildungsgänge. *
+1)
 
 BSG 439.181.1
 
@@ -396,6 +388,9 @@ BSG 439.181.1
 
 8
 
+2
+
+Die Lehrpläne gelten auch für die Fachmittelschulbildungsgänge privater Anbieter mit anerkannten Abschlüssen.
 Art. 21
 Aufnahme
 1
@@ -414,8 +409,8 @@ im Fachmittelschulausweis. Beinhaltet der Fachmaturitätsbildungsgang ein beurte
 Praktikumsplatz vorweisen können. *
 4
 
-Die Erziehungsdirektion regelt die weiteren Voraussetzungen, das Verfahren
-und die Eignungsabklärung durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt die weiteren Voraussetzungen, das
+Verfahren und die Eignungsabklärung durch Verordnung. *
 Art. 22 *
 Altersgrenze
 1
@@ -423,7 +418,7 @@ Für die Aufnahme in Fachmittelschulbildungsgänge werden Altersgrenzen
 festgelegt.
 2
 
-Die Erziehungsdirektion regelt die Altersgrenzen durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt die Altersgrenzen durch Verordnung. *
 
 Art. 23
 Schulungsort
@@ -433,7 +428,7 @@ gewählte Fachmittelschule.
 2
 
 Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann
-aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen.
+aus wichtigen Gründen Zuteilungen verfügen, die von diesem Grundsatz abweichen. *
 3
 
 a
@@ -448,7 +443,7 @@ das Interesse an ausgeglichenen Klassenbeständen.
 Art. 24
 Promotionen
 1
-Die Erziehungsdirektion regelt die Promotionen durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt die Promotionen durch Verordnung. *
 
 9
 
@@ -468,15 +463,15 @@ je einem Mitglied der Schulkommission pro Fachmittelschule,
 weiteren Mitgliedern, die eine Vernetzung mit den abnehmenden tertiären
 Institutionen ermöglichen.
 2
-Die Erziehungsdirektion ernennt die Mitglieder und bestimmt die Präsidentin
-oder den Präsidenten. Im Übrigen konstituiert sich die Kommission selbst.
+Die Bildungs- und Kulturdirektion ernennt die Mitglieder und bestimmt die Präsidentin oder den Präsidenten. Im Übrigen konstituiert sich die Kommission
+selbst. *
 3
 
 Eine Vertreterin oder ein Vertreter des Mittelschul- und Berufsbildungsamts
-und der Konferenz der Leitungen der Fachmittelschulen nehmen mit beratender Stimme an den Sitzungen der KPFMS teil.
+und der Konferenz der Leitungen der Fachmittelschulen nehmen mit beratender Stimme an den Sitzungen der KPFMS teil. *
 4
 
-Das Mittelschul- und Berufsbildungsamt stellt das Sekretariat sicher.
+Das Mittelschul- und Berufsbildungsamt stellt das Sekretariat sicher. *
 
 Art. 26
 Aufgaben
@@ -493,24 +488,22 @@ Die Mitglieder der KPFMS beurteilen die Ausbildung an den Fachmittelschulen im H
 den Unterricht zu besuchen. *
 4
 
-Die Erziehungsdirektion unterbreitet der KPFMS grundsätzliche Fragen zur
-Stellungnahme, welche die Fachmittelschulbildungsgänge, die Vorbereitung
-und die Durchführung der Abschlussprüfungen, die Bedingungen für die Aufnahme in tertiäre Ausbildungen und die Anerkennung von Fachmittelschulabschlüssen betreffen.
+Die Bildungs- und Kulturdirektion unterbreitet der KPFMS grundsätzliche Fragen zur Stellungnahme, welche die Fachmittelschulbildungsgänge, die Vorbereitung und die Durchführung der Abschlussprüfungen, die Bedingungen für die
+Aufnahme in tertiäre Ausbildungen und die Anerkennung von Fachmittelschulabschlüssen betreffen. *
 5
 
-Die KPFMS kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
-
+Die KPFMS kann Anträge an das Mittelschul- und Berufsbildungsamt stellen. *
 6
 
 Sie entscheidet über das Bestehen oder Nichtbestehen der Abschlussprüfungen der Fachmittelschulbildungsgänge und stellt die entsprechenden Ausweise
 oder Zeugnisse aus.
-7
-
-…*
 
 433.121
+7
 
 10
+
+…*
 
 8
 
@@ -547,9 +540,8 @@ oder mündlich geprüft.
 2
 
 Die Prüfungen werden in allen Fächern am Ende des letzten Schuljahrs des
-Fachmittelschulbildungsgangs durchgeführt. Die Erziehungsdirektion kann
-durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste
-Regelungen treffen.
+Fachmittelschulbildungsgangs durchgeführt. Die Bildungs- und Kulturdirektion
+kann durch Verordnung für Bildungsgänge mit besonderen Aufgaben angepasste Regelungen treffen. *
 3
 
 Für die Fachmittelschulausweis- und die Fachmaturitätsprüfungen gelten die
@@ -557,8 +549,8 @@ Bestehensnormen nach Artikel 13 und 17 des Reglements vom 12. Juni 2003
 über die Anerkennung der Abschlüsse von Fachmittelschulen 1). *
 4
 
-Die Erziehungsdirektion regelt die Fachmittelschulausweis- und Fachmaturitätsprüfungen durch Verordnung. *
-
+Die Bildungs- und Kulturdirektion regelt die Fachmittelschulausweis- und
+Fachmaturitätsprüfungen durch Verordnung. *
 1)
 
 BSG 439.181.1
@@ -582,8 +574,8 @@ Passerelle Berufs- und Fachmaturität – universitäre Hochschule *
 Zur Vorbereitung auf die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses oder eines gesamtschweizerisch anerkannten Fachmaturitätszeugnisses zu den universitären Hochschulen wird die Passerelle Berufs- und Fachmaturität - universitäre Hochschule angeboten. *
 2
 
-Die Erziehungsdirektion erlässt den Lehrplan für die Passerelle Berufs- und
-Fachmaturität – universitäre Hochschule. *
+Die Bildungs- und Kulturdirektion erlässt den Lehrplan für die Passerelle
+Berufs- und Fachmaturität – universitäre Hochschule. *
 3
 
 Sie regelt Aufnahme, Zulassung zum Abschlussverfahren und Organisation
@@ -609,7 +601,7 @@ stellen kann.
 3
 
 Das Mittelschul- und Berufsbildungsamt entscheidet über die notwendigen
-Angebote.
+Angebote. *
 
 433.121
 
@@ -618,7 +610,7 @@ Angebote.
 Art. 31
 2. Zuständigkeiten
 1
-Die Erziehungsdirektion erlässt die Lehrpläne für die Vorbereitungskurse.
+Die Bildungs- und Kulturdirektion erlässt die Lehrpläne für die Vorbereitungskurse. *
 2
 
 Sie regelt Aufnahme- und allenfalls Abschlussverfahren durch Verordnung.
@@ -647,8 +639,7 @@ Fachmittelschulen werden als Abteilungen von Gymnasien geführt.
 Art. 33
 Unterricht
 1
-Die Erziehungsdirektion regelt Näheres zum Unterricht durch Verordnung,
-insbesondere zum Schuljahresbeginn, zur Unterrichts- und Klassenorganisation.
+Die Bildungs- und Kulturdirektion regelt Näheres zum Unterricht durch Verordnung, insbesondere zum Schuljahresbeginn, zur Unterrichts- und Klassenorganisation. *
 Art. 34
 Unterrichtszeit
 1
@@ -689,7 +680,7 @@ Art. 36
 Beratung und Aufsicht
 1
 Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts berät
-und beaufsichtigt die Mittelschulen.
+und beaufsichtigt die Mittelschulen. *
 2
 
 Sie bereitet den Abschluss von Leistungsvereinbarungen und Leistungsverträgen mit den Schulen vor und ist für die periodische Zielüberprüfung verantwortlich.
@@ -704,7 +695,7 @@ Schulleitung
 1. Gesamtverantwortliche Mitglieder
 1
 Das Mittelschul- und Berufsbildungsamt ernennt die gesamtverantwortlichen
-Schulleitungsmitglieder.
+Schulleitungsmitglieder. *
 2
 
 Wird die Gesamtverantwortung von mehreren Schulleitungsmitgliedern wahrgenommen, bestimmt die Schulleitung ein Mitglied, welches die Schule gegen
@@ -714,7 +705,7 @@ Art. 38
 1
 Die Schulleitung ist verantwortlich für die Leitung der Schule gemäss Artikel
 89 der Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte
-(LAV1))
+(LAV)1). *
 2
 
 Sie hat zudem folgende Aufgaben:
@@ -758,12 +749,12 @@ Die gesamtverantwortlichen Schulleitungsmitglieder der kantonalen Gymnasien, wel
 Schulleitungen der Gymnasien. Diese kann regionale Schulleitungskonferenzen bilden.
 2
 
-Die Konferenz der Schulleitungen der Gymnasien gibt sich ein Geschäftsreglement, das vom Mittelschul- und Berufsbildungsamt genehmigt wird.
+Die Konferenz der Schulleitungen der Gymnasien gibt sich ein Geschäftsreglement, das vom Mittelschul- und Berufsbildungsamt genehmigt wird. *
 Art. 41
 2. Aufgaben
 1
 Die Konferenz der Schulleitungen der Gymnasien berät das Mittelschul- und
-Berufsbildungsamt
+Berufsbildungsamt *
 a
 
 in allgemeinen Fragen, welche die Gymnasien und die gymnasialen Bildungsgänge betreffen und
@@ -778,8 +769,8 @@ c*
 sorgt für die Organisation der Aufnahmeverfahren,
 sorgt für eine einheitliche Umsetzung und beantragt Änderungen der
 kantonalen Lehrpläne,
-kann bei der Erziehungsdirektion die obligatorische Verwendung von
-Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs im
+kann bei der Bildungs- und Kulturdirektion die obligatorische Verwendung
+von Lehrmitteln für das erste Jahr des gymnasialen Bildungsgangs im
 deutschsprachigen Kantonsteil beantragen,
 
 15
@@ -791,10 +782,9 @@ d
 unterstützt die allgemeine Koordination im Bereich der gymnasialen Bildungsgänge,
 e * pflegt die Kontakte zur kantonalen Maturitätskommission und die Kontakte
 an der Nahtstelle zur Sekundarstufe I und
-f
-vertritt die Anliegen der Schulen gegenüber der Erziehungsdirektion.
+f * vertritt die Anliegen der Schulen gegenüber der Bildungs- und Kulturdirektion.
 3
-Sie kann Anträge an das Mittelschul- und Berufsbildungsamt stellen.
+Sie kann Anträge an das Mittelschul- und Berufsbildungsamt stellen. *
 Art. 42
 
 Konferenz der Leitungen der Fachmittelschulen (KLFMS)
@@ -804,12 +794,12 @@ Die für die kantonalen Fachmittelschulbildungsgänge verantwortlichen Schulleit
 der Fachmittelschulen.
 2
 
-Die Konferenz der Leitungen der Fachmittelschulen gibt sich ein Geschäftsreglement, das vom Mittelschul- und Berufsbildungsamt genehmigt wird.
+Die Konferenz der Leitungen der Fachmittelschulen gibt sich ein Geschäftsreglement, das vom Mittelschul- und Berufsbildungsamt genehmigt wird. *
 Art. 43
 2. Aufgaben
 1
 Die Konferenz der Leitungen der Fachmittelschulen berät das Mittelschul- und
-Berufsbildungsamt
+Berufsbildungsamt *
 a
 
 in allgemeinen Fragen, welche die Fachmittelschulbildungsgänge betreffen und
@@ -828,7 +818,7 @@ unterstützt die allgemeine Koordination im Bereich der Fachmittelschulbildungsg
 d
 pflegt die Kontakte zur kantonalen Prüfungskommission Fachmittelschulen.
 3
-Sie kann Anträge zu den Fachmittelschulbildungsgängen an das Mittelschulund Berufsbildungsamt stellen.
+Sie kann Anträge zu den Fachmittelschulbildungsgängen an das Mittelschulund Berufsbildungsamt stellen. *
 
 433.121
 
@@ -847,8 +837,8 @@ des Grossen Rates.
 Die Anzahl der Schulkommissionen, deren Zuständigkeit und Anzahl Mitglieder sind in Anhang 1 Artikel A1-2 geregelt. *
 3
 
-Die Mitglieder werden von der Erziehungsdirektion auf Antrag der Kantonalparteien ernannt. Die Schulkommission konstituiert sich selbst. Sie bestimmt
-das Präsidium und das Vizepräsidium.
+Die Mitglieder werden von der Bildungs- und Kulturdirektion auf Antrag der
+Kantonalparteien ernannt. Die Schulkommission konstituiert sich selbst. Sie bestimmt das Präsidium und das Vizepräsidium. *
 4
 
 An den Schulkommissionssitzungen nehmen mit beratender Stimme und Antragsrecht teil:
@@ -868,17 +858,17 @@ Art. 45
 Die Schulkommission unterstützt Schulleitung und Lehrerschaft bei der Weiterentwicklung der Schule.
 2
 
+Die Schulkommission
+
 a
-b
-c
+b*
+c*
 d
 e
 
-Die Schulkommission
 berät die Schulleitung in der strategischen Ausrichtung sowie der regionalen Verankerung der Schule und kann ihr in diesen Bereichen Anträge
 stellen,
-erlässt das Schulreglement und unterbreitet es der Erziehungsdirektion
-zur Genehmigung,
+erlässt das Schulreglement und unterbreitet es der Bildungs- und Kulturdirektion zur Genehmigung,
 beantragt dem Mittelschul- und Berufsbildungsamt die Anstellung der gesamtverantwortlichen Schulleitungsmitglieder nach der kantonalen Lehreranstellungsgesetzgebung,
 verfügt Disziplinarmassnahmen gemäss Artikel 44 Absatz 4 MiSG und
 vermittelt im Falle von Konflikten zwischen Schulleitung und Lehrkräften
@@ -1026,7 +1016,8 @@ Art. 54
 
 Absenzen und Dispensationen in Klassen ausserhalb der Schulpflicht *
 1
-Die Erziehungsdirektion regelt Absenzen und Dispensationen durch Verordnung.
+Die Bildungs- und Kulturdirektion regelt Absenzen und Dispensationen durch
+Verordnung. *
 Art. 55
 Beratung bei schulischen Schwierigkeiten
 1
@@ -1080,7 +1071,7 @@ Art. 58
 Gesuche um Anerkennung
 1
 Gesuche um Anerkennung von Ausbildungsabschlüssen privater Anbieter
-sind dem Mittelschul- und Berufsbildungsamt einzureichen.
+sind dem Mittelschul- und Berufsbildungsamt einzureichen. *
 2
 
 Dem Gesuch sind beizulegen
@@ -1100,14 +1091,14 @@ Informationen über das Qualitätsmanagementsystem und
 die Erfolgsquote der Absolventinnen und Absolventen der Schule an der
 Schweizerischen Maturitätsprüfung während der letzten fünf Jahre.
 3
-Das Mittelschul- und Berufsbildungsamt kann weitere Unterlagen anfordern.
+Das Mittelschul- und Berufsbildungsamt kann weitere Unterlagen anfordern. *
 4
 
 Die Gesuche werden der für den Ausbildungsabschluss zuständigen Kommission unterbreitet.
 Art. 59
 Sicherung der Abschlussqualität
 1
-Das Mittelschul- und Berufsbildungsamt kann zur Sicherung der Abschlussqualität Vorgaben machen zu
+Das Mittelschul- und Berufsbildungsamt kann zur Sicherung der Abschlussqualität Vorgaben machen zu *
 a
 
 den Wirkungszielen,
@@ -1125,7 +1116,7 @@ Jährlicher Bericht
 1
 Die privaten Anbieter mit anerkannten Abschlüssen erstatten der Abteilung
 Mittelschulen des Mittelschul- und Berufsbildungsamts einen jährlichen Bericht.
-Dieser beinhaltet
+Dieser beinhaltet *
 a
 b
 c
@@ -1162,12 +1153,8 @@ Als Grundlage für die Festlegung der Pauschalbeiträge gelten die durchschnittl
 
 Das Mittelschul- und Berufsbildungsamt bestimmt die durchschnittlichen
 Kosten periodisch. Fehlt ein entsprechendes kantonales Angebot, legt es diese
-durch eine Schätzung fest.
-4
-
-…*
-
-5
+durch eine Schätzung fest. *
+4–5
 
 …*
 
@@ -1175,7 +1162,7 @@ Art. 63 *
 2. Zweckbindung und zulässige Rückstellungen *
 1
 Die privaten Anbieter führen eine Deckungsbeitragsrechnung, in der zwischen
-den subventionierten und nicht subventionierten Bildungsgängen unterschieden wird, und legen diese der zuständigen Stelle der Erziehungsdirektion offen.
+den subventionierten und nicht subventionierten Bildungsgängen unterschieden wird, und legen diese der zuständigen Stelle der Bildungs- und Kulturdirektion offen. *
 
 433.121
 
@@ -1217,14 +1204,14 @@ die finanziellen Mittel vorhanden sind.
 Die Artikel 62 und 63 gelten sinngemäss. *
 4
 
-Gesuche sind dem Mittelschul- und Berufsbildungsamt einzureichen.
+Gesuche sind dem Mittelschul- und Berufsbildungsamt einzureichen. *
 
 8 Steuerung der Bildungsangebote
 Art. 65
 Abschluss von Leistungsvereinbarungen und Leistungsverträgen
 1
 Das Mittelschul- und Berufsbildungsamt schliesst mit kantonalen Anbietern
-Leistungsvereinbarungen und mit privaten Anbietern, sofern diese Beiträge erhalten, Leistungsverträge ab.
+Leistungsvereinbarungen und mit privaten Anbietern, sofern diese Beiträge erhalten, Leistungsverträge ab. *
 Art. 66
 Inhalt der Leistungsvereinbarungen
 1
@@ -1287,7 +1274,8 @@ Art. 68
 Auflösung des Leistungsvertrags
 1
 Das Mittelschul- und Berufsbildungsamt kann den Leistungsvertrag auf Ende
-eines Schul- oder Kalenderjahrs mit einer Frist von einem Jahr auflösen, wenn
+eines Schul- oder Kalenderjahrs mit einer Frist von einem Jahr auflösen,
+wenn *
 a
 b
 c
@@ -1300,22 +1288,22 @@ In schwerwiegenden Fällen kann der Leistungsvertrag fristlos aufgelöst werden.
 3
 
 Das Mittelschul- und Berufsbildungsamt kann bereits ausgerichtete Beiträge
-ganz oder teilweise gemäss den Bestimmungen der Staatsbeitragsgesetzgebung zurückfordern.
+ganz oder teilweise gemäss den Bestimmungen der Staatsbeitragsgesetzgebung zurückfordern. *
 4
 
 Es ergreift flankierende Massnahmen zum Schutz der Schülerinnen und
 Schüler sowie der Lehrkräfte.
-Art. 69
-Controlling
-1
-Mit einem regelmässigen Controlling überprüft die Abteilung Mittelschulen des
-Mittelschul- und Berufsbildungsamts die Zielerreichung, die Wirtschaftlichkeit
-und Ordnungsmässigkeit der Angebote. Sie orientiert sich dabei an den kantonalen Qualitätsstandards.
 
 433.121
 
 24
 
+Art. 69
+Controlling
+1
+Mit einem regelmässigen Controlling überprüft die Abteilung Mittelschulen des
+Mittelschul- und Berufsbildungsamts die Zielerreichung, die Wirtschaftlichkeit
+und Ordnungsmässigkeit der Angebote. Sie orientiert sich dabei an den kantonalen Qualitätsstandards. *
 2
 
 Sie stellt im weiteren sicher, dass sich der Personalbestand, der ausserhalb
@@ -1357,7 +1345,7 @@ die Erfüllung der Schulleitungsaufgaben zur Verfügung gestellt.
 2
 
 Das Mittelschul- und Berufsbildungsamt berechnet die Ressourcen des
-Schulleitungspools einer Schule nach der Anzahl
+Schulleitungspools einer Schule nach der Anzahl *
 a
 b
 c
@@ -1365,16 +1353,17 @@ c
 Schülerinnen und Schüler,
 gehaltswirksamer Lektionen und
 Mitarbeiterinnen und Mitarbeiter.
-3
-…*
-4
-
-Der Schulleitungspool darf nicht durch Umwandlung anderer Ressourcen erhöht werden.
 
 25
+3
 
 433.121
 
+…*
+
+4
+
+Der Schulleitungspool darf nicht durch Umwandlung anderer Ressourcen erhöht werden.
 Art. 73 *
 Pool für Spezialaufgaben *
 1
@@ -1422,13 +1411,14 @@ Erhöhung der Pools *
 1
 Bei zweisprachigen oder komplexen Schulstrukturen können der Schulleitungspool und der Pool für Spezialaufgaben um höchstens 50 Prozent erhöht
 werden. *
-2
-
-Statt einen Sonderpool gemäss Artikel 94 LAV zu bewilligen, kann das Mittelschul- und Berufsbildungsamt für Aufgaben, die nicht dem ordentlichen Schulleitungspool oder dem ordentlichen Pool für Spezialaufgaben zugeordnet werden können, diese Pools befristet erhöhen. *
 
 433.121
 
 26
+
+2
+
+Statt einen Sonderpool gemäss Artikel 94 LAV zu bewilligen, kann das Mittelschul- und Berufsbildungsamt für Aufgaben, die nicht dem ordentlichen Schulleitungspool oder dem ordentlichen Pool für Spezialaufgaben zugeordnet werden können, diese Pools befristet erhöhen. *
 
 9.2 Gebühren
 Art. 77 *
@@ -1472,14 +1462,14 @@ Art. 78
 Gebührenerlass
 1
 In Härtefällen kann die Schulleitung auf Gesuch hin die Gebühren für den Besuch von kostenpflichtigen Angeboten ganz oder teilweise erlassen.
-2
-
-Schülerinnen und Schülern, die kantonale Ausbildungsbeiträge erhalten, werden die Gebühren nicht erlassen.
 
 27
 
 433.121
 
+2
+
+Schülerinnen und Schülern, die kantonale Ausbildungsbeiträge erhalten, werden die Gebühren nicht erlassen.
 Art. 79
 Prüfungsgebühren
 1
@@ -1503,8 +1493,7 @@ GebV.
 Art. 81
 Kommissionen, Expertinnen und Experten
 1
-Die Erziehungsdirektion regelt durch Verordnung die Entschädigungen und
-Spesen
+Die Bildungs- und Kulturdirektion regelt durch Verordnung die Entschädigungen und Spesen *
 a
 
 der Präsidien sowie der Mitglieder der Maturitätskommission und der Prüfungskommission Fachmittelschulen,
@@ -1512,8 +1501,7 @@ b
 der Hauptexpertinnen und Hauptexperten,
 c
 der Expertinnen und Experten,
-d
-der Präsidien und der Mitglieder der Kommission Gymnasium– Hochschule und der Schulkommissionen und
+d * der Präsidien und der Mitglieder der Kommission Gymnasium–Hochschule und der Schulkommissionen und
 e
 der Präsidien der Konferenz der Schulleitungen der Gymnasien und der
 Konferenz der Leitungen der Fachmittelschulen.
@@ -1567,7 +1555,7 @@ Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts kann für
 Schülerinnen und Schüler ausserhalb der Schulpflicht mit stipendienrechtlichem Wohnsitz im Kanton auf Gesuch hin die Kosten für den Besuch eines
 ausserkantonalen Bildungsgangs mit schweizerisch anerkanntem Abschluss
 ganz oder teilweise übernehmen, sofern der Bildungsgang öffentlich ist oder
-besondere Aufgaben erfüllt.
+besondere Aufgaben erfüllt. *
 
 1)
 
@@ -1593,7 +1581,7 @@ eine Wohnsitzbestätigung der Wohnsitzgemeinde.
 3
 Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts erteilt
 die Kostengutsprache für den ausserkantonalen Schulbesuch, wenn der ausserkantonale Schulort mit öffentlichen Verkehrsmitteln wesentlich besser erreichbar ist, wenn sich die Förderung besonderer Begabung besser mit der
-Ausbildung verbinden lässt oder wenn wichtige subjektive Gründe vorliegen.
+Ausbildung verbinden lässt oder wenn wichtige subjektive Gründe vorliegen. *
 4
 
 Für Schülerinnen und Schüler innerhalb der Schulpflicht gelten die Bestimmungen der Schulgeldverordnung.
@@ -1603,7 +1591,7 @@ Art. 85
 Datensammlung
 1
 Das Mittelschul- und Berufsbildungsamt bestimmt Art und Umfang der an den
-Mittelschulen erfassten Personendaten.
+Mittelschulen erfassten Personendaten. *
 Art. 86
 Bearbeiten von Personendaten
 1
@@ -1650,7 +1638,7 @@ sowie die von der Schule zugeteilten E-Mail-Adressen bekannt gegeben werden.
 Art. 88
 Direktionsverordnung
 1
-Die Erziehungsdirektion regelt durch Direktionsverordnung
+Die Bildungs- und Kulturdirektion regelt durch Direktionsverordnung *
 a
 
 die Aufnahme in gymnasiale Bildungsgänge sowie Eignungsabklärung,
@@ -2353,8 +2341,8 @@ geändert
 geändert
 eingefügt
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 aufgehoben
 Titel geändert
@@ -2702,9 +2690,35 @@ Inkrafttreten
 
 06.05.2020
 06.05.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
-01.08.2020
 07.05.2020
+01.08.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. A1-1 Abs. 1,
@@ -2734,6 +2748,19 @@ Art. A1-1 Abs. 1,
 Tabelle, "Oberland" / "Bildungsgänge"
 Art. 88 Abs. 2
 Art. 88 Abs. 2
+Art. 3 Abs. 2
+Art. 5 Abs. 4
+Art. 6 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 3
+Art. 10 Abs. 2
+Art. 11 Abs. 2
+Art. 12 Abs. 1
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 14 Abs. 4
+Art. 14 Abs. 5
 
 Änderung
 geändert
@@ -2783,15 +2810,350 @@ geändert
 18-059
 18-059
 
-aufgehoben
 eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 20-047
 20-047
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+
+433.121
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+
+40
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 19 Abs. 3
+Art. 20 Abs. 1
+Art. 21 Abs. 4
+Art. 22 Abs. 2
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 4
+Art. 26 Abs. 5
+Art. 28 Abs. 2
+Art. 28 Abs. 4
+Art. 29 Abs. 2
+Art. 30 Abs. 3
+Art. 31 Abs. 1
+Art. 33 Abs. 1
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2, a
+Art. 40 Abs. 2
+Art. 41 Abs. 1
+Art. 41 Abs. 2, c
+Art. 41 Abs. 2, f
+Art. 41 Abs. 3
+Art. 42 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 3
+Art. 44 Abs. 3
+Art. 45 Abs. 2, b
+Art. 45 Abs. 2, c
+Art. 54 Abs. 1
+Art. 58 Abs. 1
+Art. 58 Abs. 3
+Art. 59 Abs. 1
+Art. 60 Abs. 1
+Art. 62 Abs. 3
+Art. 63 Abs. 1
+Art. 64 Abs. 4
+Art. 65 Abs. 1
+Art. 68 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+
+41
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+
+433.121
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 68 Abs. 3
+Art. 69 Abs. 1
+Art. 72 Abs. 2
+Art. 74 Abs. 2
+Art. 76 Abs. 2
+Art. 81 Abs. 1
+Art. 81 Abs. 1, d
+Art. 84 Abs. 1
+Art. 84 Abs. 2
+Art. 84 Abs. 3
+Art. 85 Abs. 1
+Art. 88 Abs. 1
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
 
 433.121
 
-40
+42
 
 Änderungstabelle - nach Artikel
 Element
@@ -2800,12 +3162,15 @@ Art. 2
 Art. 2 Abs. 1a
 Art. 2 Abs. 2
 Art. 3
+Art. 3 Abs. 2
 Art. 4
 Art. 4 Abs. 3
 Art. 5 Abs. 1
 Art. 5 Abs. 3
 Art. 5 Abs. 3, a
 Art. 5 Abs. 3, b
+Art. 5 Abs. 4
+Art. 6 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1, a
@@ -2813,30 +3178,27 @@ Art. 7 Abs. 1, b
 Art. 7 Abs. 1, c
 Art. 8
 Art. 8 Abs. 1
+Art. 8 Abs. 1
+Art. 9 Abs. 3
 Art. 10 Abs. 1
 Art. 10 Abs. 2
+Art. 10 Abs. 2
 Art. 10 Abs. 3
+Art. 11 Abs. 2
+Art. 12 Abs. 1
 Art. 13 Abs. 1, b
+Art. 13 Abs. 2
+Art. 13 Abs. 3
+Art. 13 Abs. 4
+Art. 14 Abs. 4
+Art. 14 Abs. 5
 Art. 14 Abs. 8
 Art. 17 Abs. 2
+Art. 17 Abs. 2
 Art. 17 Abs. 3
+Art. 17 Abs. 3
+Art. 17 Abs. 4
 Art. 18 Abs. 1
-Art. 18 Abs. 2
-Art. 18 Abs. 2
-Art. 18 Abs. 3
-Art. 18 Abs. 3
-Art. 18 Abs. 3
-Art. 18 Abs. 3
-Art. 19 Abs. 1
-Art. 21 Abs. 1
-Art. 21 Abs. 3
-Art. 21 Abs. 3
-Art. 21 Abs. 3
-Art. 22
-Art. 25 Abs. 1, a
-Art. 25 Abs. 1, b
-Art. 25 Abs. 1, c
-Art. 26 Abs. 3
 
 Beschluss
 07.11.2007
@@ -2844,12 +3206,15 @@ Beschluss
 15.02.2017
 15.02.2017
 10.01.2013
+16.09.2020
 21.05.2014
 15.02.2017
 15.02.2017
 15.02.2017
 15.02.2017
 15.02.2017
+16.09.2020
+16.09.2020
 10.01.2013
 15.02.2017
 15.02.2017
@@ -2857,30 +3222,27 @@ Beschluss
 15.02.2017
 15.02.2017
 15.02.2017
+16.09.2020
+16.09.2020
 21.09.2011
 21.09.2011
+16.09.2020
 21.09.2011
+16.09.2020
+16.09.2020
 10.01.2013
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 15.02.2017
 15.02.2017
+16.09.2020
 21.05.2014
+16.09.2020
+16.09.2020
 06.05.2015
-07.05.2008
-06.05.2015
-07.05.2008
-21.09.2011
-06.05.2015
-15.02.2017
-15.02.2017
-07.05.2008
-07.05.2008
-06.05.2015
-15.02.2017
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-15.02.2017
 
 Inkrafttreten
 01.08.2008
@@ -2888,12 +3250,15 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2013
+01.11.2020
 01.08.2014
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
+01.11.2020
 01.08.2013
 01.08.2017
 01.08.2017
@@ -2901,30 +3266,27 @@ Inkrafttreten
 01.08.2017
 01.08.2017
 01.08.2017
+01.11.2020
+01.11.2020
 01.01.2012
 01.01.2012
+01.11.2020
 01.01.2012
+01.11.2020
+01.11.2020
 01.08.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2017
 01.08.2017
+01.11.2020
 01.08.2014
+01.11.2020
+01.11.2020
 01.08.2015
-01.08.2008
-01.08.2015
-01.08.2008
-01.01.2012
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2008
-01.08.2015
-01.08.2017
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.08.2017
 
 Änderung
 Erstfassung
@@ -2936,8 +3298,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -2947,6 +3312,9 @@ Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -2955,13 +3323,7 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 geändert
@@ -2976,12 +3338,15 @@ BAG-Fundstelle
 17-010
 17-010
 13-9
+20-098
 14-52
 17-010
 17-010
 17-010
 17-010
 17-010
+20-098
+20-098
 13-9
 17-010
 17-010
@@ -2989,70 +3354,512 @@ BAG-Fundstelle
 17-010
 17-010
 17-010
+20-098
+20-098
 11-108
 11-108
+20-098
 11-108
+20-098
+20-098
 13-9
+20-098
+20-098
+20-098
+20-098
+20-098
 17-010
 17-010
+20-098
 14-52
+20-098
+20-098
 15-42
-08-57
-15-42
-08-57
-11-108
-15-42
-17-010
-17-010
-08-57
-08-57
-15-42
-17-010
-11-108
-11-108
-11-108
-11-108
-17-010
 
-41
+43
 Element
+Art. 18 Abs. 2
+Art. 18 Abs. 2
+Art. 18 Abs. 3
+Art. 18 Abs. 3
+Art. 18 Abs. 3
+Art. 18 Abs. 3
+Art. 19 Abs. 1
+Art. 19 Abs. 3
+Art. 20 Abs. 1
+Art. 21 Abs. 1
+Art. 21 Abs. 3
+Art. 21 Abs. 3
+Art. 21 Abs. 3
+Art. 21 Abs. 4
+Art. 22
+Art. 22 Abs. 2
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 25 Abs. 1, a
+Art. 25 Abs. 1, b
+Art. 25 Abs. 1, c
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 25 Abs. 4
+Art. 26 Abs. 3
+Art. 26 Abs. 4
+Art. 26 Abs. 5
 Art. 26 Abs. 7
 Art. 26 Abs. 9
 Titel 3.3
+Art. 28 Abs. 2
 Art. 28 Abs. 3
+Art. 28 Abs. 4
 Art. 28 Abs. 4
 Art. 28 Abs. 5
 Titel 4
 Art. 29
 Art. 29 Abs. 1
 Art. 29 Abs. 2
+Art. 29 Abs. 2
 Art. 29 Abs. 3
 Art. 29 Abs. 4
 Art. 30 Abs. 1
+Art. 30 Abs. 3
+Art. 31 Abs. 1
+
+433.121
+Beschluss
+07.05.2008
+06.05.2015
+07.05.2008
+21.09.2011
+06.05.2015
+15.02.2017
+15.02.2017
+16.09.2020
+16.09.2020
+07.05.2008
+07.05.2008
+06.05.2015
+15.02.2017
+16.09.2020
+21.09.2011
+16.09.2020
+16.09.2020
+16.09.2020
+21.09.2011
+21.09.2011
+21.09.2011
+16.09.2020
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+16.09.2020
+21.09.2011
+15.02.2017
+07.05.2008
+16.09.2020
+07.05.2008
+07.05.2008
+16.09.2020
+07.05.2008
+10.01.2013
+15.02.2017
+15.02.2017
+15.02.2017
+16.09.2020
+15.02.2017
+15.02.2017
+15.02.2017
+16.09.2020
+16.09.2020
+
+Inkrafttreten
+01.08.2008
+01.08.2015
+01.08.2008
+01.01.2012
+01.08.2015
+01.08.2017
+01.08.2017
+01.11.2020
+01.11.2020
+01.08.2008
+01.08.2008
+01.08.2015
+01.08.2017
+01.11.2020
+01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
+01.01.2012
+01.08.2017
+01.08.2008
+01.11.2020
+01.08.2008
+01.08.2008
+01.11.2020
+01.08.2008
+01.08.2013
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2017
+01.08.2017
+01.08.2017
+01.11.2020
+01.11.2020
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-57
+15-42
+08-57
+11-108
+15-42
+17-010
+17-010
+20-098
+20-098
+08-57
+08-57
+15-42
+17-010
+20-098
+11-108
+20-098
+20-098
+20-098
+11-108
+11-108
+11-108
+20-098
+20-098
+20-098
+17-010
+20-098
+20-098
+11-108
+17-010
+08-57
+20-098
+08-57
+08-57
+20-098
+08-57
+13-9
+17-010
+17-010
+17-010
+20-098
+17-010
+17-010
+17-010
+20-098
+20-098
+
+433.121
+Element
 Art. 32 Abs. 3
+Art. 33 Abs. 1
 Art. 34 Abs. 2
 Art. 34 Abs. 2
 Art. 34 Abs. 3
 Art. 34 Abs. 3
 Art. 35 Abs. 1, d
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 38 Abs. 1
+Art. 38 Abs. 2, a
 Art. 38 Abs. 2, a
 Art. 38 Abs. 2, b1
 Art. 39 Abs. 1
 Art. 39 Abs. 2
+Art. 40 Abs. 2
+Art. 41 Abs. 1
+Art. 41 Abs. 2, c
 Art. 41 Abs. 2, c
 Art. 41 Abs. 2, e
+Art. 41 Abs. 2, f
+Art. 41 Abs. 3
+Art. 42 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 3
 Art. 44 Abs. 2
+Art. 44 Abs. 3
+Art. 45 Abs. 2, b
+Art. 45 Abs. 2, c
 Art. 54
+Art. 54 Abs. 1
+Art. 58 Abs. 1
 Art. 58 Abs. 2, d
 Art. 58 Abs. 2, e
 Art. 58 Abs. 2, f
+Art. 58 Abs. 3
+Art. 59 Abs. 1
+Art. 60 Abs. 1
+Art. 62 Abs. 3
 Art. 62 Abs. 4
 Art. 62 Abs. 5
 Art. 63
 Art. 63
+Art. 63 Abs. 1
 Art. 64 Abs. 3
+
+44
+Beschluss
+22.08.2018
+16.09.2020
+21.09.2011
+15.02.2017
+21.09.2011
+15.02.2017
+22.08.2018
+16.09.2020
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+15.02.2017
+26.02.2014
+26.02.2014
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+10.01.2013
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+22.08.2018
+16.09.2020
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+16.09.2020
+21.05.2014
+21.05.2014
+21.05.2014
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+16.09.2020
+21.05.2014
+
+Inkrafttreten
+01.10.2018
+01.11.2020
+01.01.2012
+01.08.2017
+01.01.2012
+01.08.2017
+01.10.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2017
+01.08.2015
+01.08.2015
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.10.2018
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
+01.08.2014
+01.08.2014
+01.08.2014
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.11.2020
+01.08.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+geändert
+
+BAG-Fundstelle
+18-059
+20-098
+11-108
+17-010
+11-108
+17-010
+18-059
+20-098
+20-098
+20-098
+17-010
+20-098
+17-010
+14-31
+14-31
+20-098
+20-098
+17-010
+20-098
+13-9
+20-098
+20-098
+20-098
+20-098
+20-098
+18-059
+20-098
+20-098
+20-098
+17-010
+20-098
+20-098
+14-52
+14-52
+14-52
+20-098
+20-098
+20-098
+20-098
+11-108
+11-108
+11-108
+11-108
+20-098
+14-52
+
+45
+Element
+Art. 64 Abs. 4
+Art. 65 Abs. 1
 Art. 67 Abs. 1, g1
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+Art. 69 Abs. 1
 Art. 69 Abs. 2
+Art. 72 Abs. 2
 Art. 72 Abs. 3
 Art. 73
 Art. 73
@@ -3061,207 +3868,17 @@ Art. 73 Abs. 3, a
 Art. 73 Abs. 3, b
 Art. 73 Abs. 4
 Art. 73 Abs. 4
-
-433.121
-Beschluss
-21.09.2011
-15.02.2017
-07.05.2008
-07.05.2008
-07.05.2008
-07.05.2008
-10.01.2013
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-22.08.2018
-21.09.2011
-15.02.2017
-21.09.2011
-15.02.2017
-22.08.2018
-15.02.2017
-15.02.2017
-26.02.2014
-26.02.2014
-15.02.2017
-10.01.2013
-22.08.2018
-15.02.2017
-21.05.2014
-21.05.2014
-21.05.2014
-21.09.2011
-21.09.2011
-21.09.2011
-21.09.2011
-21.05.2014
-15.02.2017
-05.07.2017
-05.07.2017
-21.05.2014
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-05.07.2017
-
-Inkrafttreten
-01.01.2012
-01.08.2017
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2013
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.10.2018
-01.01.2012
-01.08.2017
-01.01.2012
-01.08.2017
-01.10.2018
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2013
-01.10.2018
-01.08.2017
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-
-Änderung
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-Titel geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-
-BAG-Fundstelle
-11-108
-17-010
-08-57
-08-57
-08-57
-08-57
-13-9
-17-010
-17-010
-17-010
-17-010
-17-010
-17-010
-18-059
-11-108
-17-010
-11-108
-17-010
-18-059
-17-010
-17-010
-14-31
-14-31
-17-010
-13-9
-18-059
-17-010
-14-52
-14-52
-14-52
-11-108
-11-108
-11-108
-11-108
-14-52
-17-010
-17-036
-17-036
-14-52
-14-52
-17-010
-17-010
-17-010
-17-010
-17-036
-
-433.121
-Element
 Art. 74
 Art. 74 Abs. 1
 Art. 74 Abs. 1
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 75
 Art. 76
 Art. 76
 Art. 76 Abs. 1
 Art. 76 Abs. 1
+Art. 76 Abs. 2
 Art. 76 Abs. 2
 Art. 77
 Art. 77 Abs. 1, a
@@ -3274,12 +3891,211 @@ Art. 77 Abs. 4, b
 Art. 77 Abs. 4, c
 Art. 77 Abs. 4, c
 Art. 77 Abs. 4, d
+Art. 81 Abs. 1
+Art. 81 Abs. 1, d
 Art. 82 Abs. 1
 Art. 82 Abs. 2, a
 Art. 82 Abs. 2, b
 Art. 83 Abs. 1
+
+433.121
+Beschluss
+16.09.2020
+16.09.2020
+15.02.2017
+16.09.2020
+16.09.2020
+16.09.2020
+05.07.2017
+16.09.2020
+05.07.2017
+21.05.2014
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+05.07.2017
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+21.05.2014
+05.07.2017
+21.05.2014
+05.07.2017
+05.07.2017
+16.09.2020
+21.05.2014
+15.02.2017
+15.02.2017
+15.02.2017
+15.02.2017
+07.05.2008
+15.02.2017
+15.02.2017
+17.06.2009
+21.09.2011
+21.09.2011
+16.09.2020
+16.09.2020
+21.05.2014
+21.05.2014
+21.05.2014
+21.09.2011
+
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.08.2017
+01.11.2020
+01.08.2017
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2015
+01.08.2015
+01.08.2017
+01.08.2015
+01.08.2017
+01.08.2017
+01.11.2020
+01.08.2014
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2017
+01.08.2008
+01.08.2017
+01.08.2017
+01.08.2009
+01.01.2012
+01.01.2012
+01.11.2020
+01.11.2020
+01.08.2014
+01.08.2014
+01.08.2014
+01.01.2012
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+17-010
+20-098
+20-098
+20-098
+17-036
+20-098
+17-036
+14-52
+14-52
+17-010
+17-010
+17-010
+17-010
+17-036
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+14-52
+17-036
+14-52
+17-036
+17-036
+20-098
+14-52
+17-010
+17-010
+17-010
+17-010
+08-57
+17-010
+17-010
+09-69
+11-108
+11-108
+20-098
+20-098
+14-52
+14-52
+14-52
+11-108
+
+433.121
+Element
+Art. 84 Abs. 1
 Art. 84 Abs. 2
 Art. 84 Abs. 2
+Art. 84 Abs. 2
+Art. 84 Abs. 3
+Art. 85 Abs. 1
+Art. 88 Abs. 1
 Art. 88 Abs. 1, f
 Art. 88 Abs. 2
 Art. 88 Abs. 2
@@ -3295,36 +4111,31 @@ Titel A1
 Art. A1-1
 Art. A1-1 Abs. 1,
 Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "" /
+"Schule"
+Art. A1-1 Abs. 1,
+Tabelle, "" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BielSeeland" / "Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "BienneJura Bernois" /
+"Bildungsgänge"
+Art. A1-1 Abs. 1,
+Tabelle, "Emmental-Oberaargau" /
+"Bildungsgänge"
 
-42
+46
 Beschluss
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-21.05.2014
-21.05.2014
-05.07.2017
-21.05.2014
-05.07.2017
-05.07.2017
-21.05.2014
-15.02.2017
-15.02.2017
-15.02.2017
-15.02.2017
-07.05.2008
-15.02.2017
-15.02.2017
-17.06.2009
-21.09.2011
-21.09.2011
-21.05.2014
-21.05.2014
-21.05.2014
-21.09.2011
+16.09.2020
 21.09.2011
 15.02.2017
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 15.02.2017
 06.05.2020
 06.05.2020
@@ -3341,33 +4152,13 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
-01.08.2017
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2015
-01.08.2015
-01.08.2017
-01.08.2015
-01.08.2017
-01.08.2017
-01.08.2014
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2017
-01.08.2008
-01.08.2017
-01.08.2017
-01.08.2009
-01.01.2012
-01.01.2012
-01.08.2014
-01.08.2014
-01.08.2014
-01.01.2012
+01.11.2020
 01.01.2012
 01.08.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.08.2017
 07.05.2020
 01.08.2020
@@ -3384,26 +4175,6 @@ Inkrafttreten
 01.08.2017
 
 Änderung
-Titel geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-Titel geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -3427,33 +4198,13 @@ geändert
 geändert
 
 BAG-Fundstelle
-17-036
-14-52
-17-036
-17-036
-14-52
-14-52
-17-036
-14-52
-17-036
-17-036
-14-52
-17-010
-17-010
-17-010
-17-010
-08-57
-17-010
-17-010
-09-69
-11-108
-11-108
-14-52
-14-52
-14-52
-11-108
+20-098
 11-108
 17-010
+20-098
+20-098
+20-098
+20-098
 17-010
 20-047
 20-047
@@ -3469,23 +4220,56 @@ BAG-Fundstelle
 14-52
 17-010
 
-43
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+15.02.2017
+
+01.08.2017
+
+geändert
+
+17-010
+
+47
 Element
-Art. A1-1 Abs. 1,
-Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "" /
-"Schule"
-Art. A1-1 Abs. 1,
-Tabelle, "" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "BielSeeland" / "Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "BienneJura Bernois" /
-"Bildungsgänge"
-Art. A1-1 Abs. 1,
-Tabelle, "Emmental-Oberaargau" /
-"Bildungsgänge"
 Art. A1-1 Abs. 1,
 Tabelle, "Oberland" / "Bildungsgänge"
 Art. A1-1 Abs. 1,
@@ -3508,54 +4292,6 @@ Inkrafttreten
 geändert
 
 BAG-Fundstelle
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
-17-010
-
-15.02.2017
-
-01.08.2017
-
-geändert
-
 17-010
 
 22.08.2018
