@@ -3,745 +3,424 @@ jurisdiction: "NW"
 number: "265.5"
 title: "Gesetz über die amtlichen Kosten"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/66935/de"
+version: "2020-11-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/265.5/versions/855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13014"
-format: "pdf"
+format: "lexwork"
 ---
 
 265.5
-Gesetz
-über die amtlichen Kosten
-(Gebührengesetz, GebG)40
-vom 27. Juni 20011
 
-De r Landrat vo n Nid wa ld en,
+Gesetz<br>über die amtlichen Kosten \*
+
+(Gebührengesetz, GebG)
+
+vom 27.06.2001 (Stand 01.11.2020)
+
+Der Landrat von Nidwalden,
+
 gestützt auf Art. 60 der Kantonsverfassung,
-b e sch li e s st:
-I.
 
-ALLGEMEINE BESTIMMUNGEN
+beschliesst:
 
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
-1. für die kantonale Verwaltung
+###### Art. 1 Geltungsbereich 1. für die kantonale Verwaltung
 
-Dieses Gesetz regelt die Erhebung von amtlichen Kosten durch die
-kantonale Verwaltung für Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide oder die Benützung öffentlicher Sachen und Einrichtungen.
-1
+<sup>1</sup> Dieses Gesetz regelt die Erhebung von amtlichen Kosten durch die kantonale Verwaltung für Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide oder die Benützung öffentlicher Sachen und Einrichtungen.
 
-Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder
-kantonaler Erlasse.
-2
+<sup>2</sup> Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder kantonaler Erlasse.
 
-Art. 2
+###### Art. 2 2. für Gemeinden, Gemeindeverbände sowie kantonale und kommunale selbstständige Anstalten
 
-2. für Gemeinden, Gemeindeverbände sowie kantonale
-und kommunale selbstständige Anstalten
+<sup>1</sup> Die Art. 10–26 gelten auch für die Erhebung von amtlichen Kosten durch Gemeinden, Gemeindeverbände sowie kantonale und kommunale selbstständige Anstalten, soweit diese keine abweichenden Bestimmungen erlassen.
 
-Die Art. 10–26 gelten auch für die Erhebung von amtlichen Kosten
-durch Gemeinden, Gemeindeverbände sowie kantonale und kommunale selbstständige Anstalten, soweit diese keine abweichenden Bestimmungen erlassen.
-1
+<sup>2</sup> Der administrative Rat beziehungsweise die Verwaltungsbehörde der Gemeindeverbände und Anstalten nimmt die Aufgaben und Befugnisse wahr, welche die Gebührengesetzgebung dem Regierungsrat zuweist.
 
-Der administrative Rat beziehungsweise die Verwaltungsbehörde der
-Gemeindeverbände und Anstalten nimmt die Aufgaben und Befugnisse
-wahr, welche die Gebührengesetzgebung dem Regierungsrat zuweist.
-2
+<sup>3</sup> Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder kantonaler Erlasse.
 
-Vorbehalten bleiben besondere Bestimmungen eidgenössischer oder
-kantonaler Erlasse.
-3
+###### Art. 3 Begriffe 1. amtliche Kosten
 
-Stand: 1. Januar 2016
+<sup>1</sup> Die amtlichen Kosten umfassen Verwaltungs- und Benützungsgebühren sowie Auslagen.
 
-1
+###### Art. 4 2. Verwaltungsgebühren
 
-265.5
-Art. 3
+<sup>1</sup> Verwaltungsgebühren sind Abgaben für den Erlass von Verfügungen und Entscheiden sowie für die Inanspruchnahme oder Veranlassung von Amtshandlungen und Dienstleistungen.
 
-Gebührengesetz, GebG
+###### Art. 5 3. Benützungsgebühren
 
-Begriffe
-1. amtliche Kosten
+<sup>1</sup> Benützungsgebühren sind Abgaben für die den Gemeingebrauch übersteigende Benützung öffentlicher Sachen oder Einrichtungen.
 
-Die amtlichen Kosten umfassen Verwaltungs- und Benützungsgebühren
-sowie Auslagen.
-Art. 4
+###### Art. 6 4. Auslagen
 
-2. Verwaltungsgebühren
+<sup>1</sup> Als Auslagen gelten Kosten, die für Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide zusätzlich anfallen, insbesondere:
 
-Verwaltungsgebühren sind Abgaben für den Erlass von Verfügungen
-und Entscheiden sowie für die Inanspruchnahme oder Veranlassung
-von Amtshandlungen und Dienstleistungen.
-Art. 5
+- 1. Entschädigungen für Sachverständige, Beauftragte sowie Zeuginnen oder Zeugen;
+- 2. Kosten für Beweiserhebungen, wissenschaftliche Untersuchungen, Gutachten, besondere Prüfungen oder die Beschaffung von Unterlagen;
+- 3. Porti-, Telefon- und weitere Übermittlungskosten;
+- 4. Kosten für Formulare;
+- 5. Reise- und Transportkosten;
+- 6. Kosten für Veröffentlichungen.
 
-3. Benützungsgebühren
+<sup>2</sup> Für die Entschädigung von Zeuginnen oder Zeugen sowie von Sachverständigen sind die Bestimmungen der Gesetzgebung über die Prozesskosten[^1] anwendbar.
 
-Benützungsgebühren sind Abgaben für die den Gemeingebrauch übersteigende Benützung öffentlicher Sachen oder Einrichtungen.
-Art. 6
+# 2 Erhebung von amtlichen Kosten
 
-4. Auslagen
+###### Art. 7 Grundsätze
 
-Als Auslagen gelten Kosten, die für Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide zusätzlich anfallen, insbesondere:
-1. Entschädigungen für Sachverständige, Beauftragte sowie Zeuginnen oder Zeugen;
-2. Kosten für Beweiserhebungen, wissenschaftliche Untersuchungen,
-Gutachten, besondere Prüfungen oder die Beschaffung von Unterlagen;
-3. Porti-, Telefon- und weitere Übermittlungskosten;
-4. Kosten für Formulare;
-5. Reise- und Transportkosten;
-6. Kosten für Veröffentlichungen.
-1
+<sup>1</sup> Für alle Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide sowie für die Benützung öffentlicher Sachen und Einrichtungen werden amtliche Kosten erhoben, sofern nicht die Unentgeltlichkeit vorgesehen ist.
 
-Für die Entschädigung von Zeuginnen oder Zeugen sowie von Sachverständigen sind die Bestimmungen der Gesetzgebung über die Prozesskosten2 anwendbar.
-2
+<sup>2</sup> Der Regierungsrat kann in Einführungsverordnungen zu bundesrechtlichen Erlassen bestimmen, dass Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide unentgeltlich sind.
 
-II.
-Art. 7
+###### Art. 8 Ausnahmen
 
-ERHEBUNG VON AMTLICHEN KOSTEN
-Grundsätze
+<sup>1</sup> Die Verwaltung erhebt keine amtlichen Kosten:
 
-Für alle Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide sowie für die Benützung öffentlicher Sachen und Einrichtungen
-werden amtliche Kosten erhoben, sofern nicht die Unentgeltlichkeit vorgesehen ist.
-1
+- 1. für Auskünfte, Informationen und dergleichen ohne besonderen Aufwand;
+- 2. für die Gewährung oder Verweigerung finanzieller Beitragsleistungen aller Art im erstinstanzlichen Verfahren;
+- 3. für die Festlegung von Ersatzabgaben und Steuern aller Art im erstinstanzlichen Verfahren;
+- 4. in Einspracheverfahren, sofern die Einsprache nicht leichtfertig oder trölerisch erfolgt ist;
+- 5. in Aufsichtsbeschwerdeverfahren, sofern die Aufsichtsbeschwerde nicht leichtfertig oder trölerisch erfolgt ist.
 
-2
+<sup>2</sup> Von Gemeinwesen werden keine amtlichen Kosten erhoben, wenn:
 
-Gebührengesetz, GebG
+- 1. deren Erhebung in der Spezialgesetzgebung nicht ausdrücklich vorgesehen ist;
+- 2. sie durch das Gemeinwesen nicht an Private weiterbelastet werden können;
+- 3. die Verwaltungsangelegenheit keine vermögensrechtlichen Interessen betrifft.
 
-265.5
+<sup>3</sup> Für die Benützung von Versammlungslokalen, welche politische oder gemeinnützige Organisationen für ihre nichtkommerzielle Tätigkeit benützen, werden in der Regel keine amtlichen Kosten erhoben.
 
-Der Regierungsrat kann in Einführungsverordnungen zu bundesrechtlichen Erlassen bestimmen, dass Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide unentgeltlich sind.
-2
+<sup>4</sup> In Einwendungsverfahren werden von Einwenderinnen und Einwendern keine amtlichen Kosten erhoben, sofern die Einwendung nicht offensichtlich missbräuchlich erfolgt. Die Kosten des Einwendungsverfahrens sind durch die Gesuchstellerinnen beziehungsweise Gesuchsteller zu tragen. \*
 
-Art. 8
+###### Art. 9 Gebührentarif
 
-Ausnahmen
+<sup>1</sup> Der Regierungsrat legt die Gebühren im Sinne dieses Gesetzes in einem Tarif fest.
 
-Die Verwaltung erhebt keine amtlichen Kosten:
-1. für Auskünfte, Informationen und dergleichen ohne besonderen
-Aufwand;
-2. für die Gewährung oder Verweigerung finanzieller Beitragsleistungen aller Art im erstinstanzlichen Verfahren;
-3. für die Festlegung von Ersatzabgaben und Steuern aller Art im
-erstinstanzlichen Verfahren;
-4. in Einspracheverfahren, sofern die Einsprache nicht leichtfertig
-oder trölerisch erfolgt ist;
-5. in Aufsichtsbeschwerdeverfahren, sofern die Aufsichtsbeschwerde
-nicht leichtfertig oder trölerisch erfolgt ist.
-1
+<sup>2</sup> Er überprüft die Gebühren regelmässig und passt sie der Kostenentwicklung an.
 
-Von Gemeinwesen werden keine amtlichen Kosten erhoben, wenn:
-1. deren Erhebung in der Spezialgesetzgebung nicht ausdrücklich
-vorgesehen ist;
-2. sie durch das Gemeinwesen nicht an Private weiterbelastet werden
-können;
-3. die Verwaltungsangelegenheit keine vermögensrechtlichen Interessen betrifft.
-2
+# 3 Gebührenfestsetzung
 
-Für die Benützung von Versammlungslokalen, welche politische oder
-gemeinnützige Organisationen für ihre nichtkommerzielle Tätigkeit benützen, werden in der Regel keine amtlichen Kosten erhoben.
-3
+###### Art. 10 Verwaltungsgebühren
 
-Art. 9
+<sup>1</sup> Die Verwaltungsgebühren werden nach dem massgeblichen Aufwand sowie nach den Grundsätzen der Äquivalenz und der Rechtsgleichheit festgesetzt.
 
-Gebührentarif
+<sup>2</sup> Der massgebliche Aufwand besteht aus der Summe der durch die Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide entstehenden unmittelbaren und mittelbaren Kosten.
 
-Der Regierungsrat legt die Gebühren im Sinne dieses Gesetzes in
-einem Tarif fest.
-1
+###### Art. 11 Benützungsgebühren
 
-Er überprüft die Gebühren regelmässig und passt sie der Kostenentwicklung an.
-2
+<sup>1</sup> Die Benützungsgebühren werden nach dem wirtschaftlichen Vorteil, der sich aus der Benützung öffentlicher Sachen und Einrichtungen ergibt, sowie nach den Grundsätzen der Äquivalenz und der Rechtsgleichheit festgesetzt.
 
-Stand: 1. Januar 2016
+###### Art. 12 Gebühr nach Zeitaufwand
 
-3
+<sup>1</sup> Besteht zwischen dem Arbeitsaufwand und dem anwendbaren Gebührentarif ein offensichtliches Missverhältnis, ist die Gebühr im Rahmen des doppelten Maximalansatzes nach Zeitaufwand festzusetzen.
 
-265.5
-III.
+<sup>2</sup> Bei der Gebührenerhebung nach dem Zeitaufwand wird die Gebühr nach dem Stundenansatz der bearbeitenden Personen festgesetzt. Der Regierungsrat legt die Stundenansätze nach den Leistungslohnbändern gemäss der Personalgesetzgebung[^2] fest. Er berücksichtigt dabei angemessen auch die Kosten für die Infrastruktur wie Kosten für allgemeine Stabsdienste, Raum, Mobiliar, Energie, Unterhalt und dergleichen.
 
-Gebührengesetz, GebG
+###### Art. 13 Bewilligungsverfahren
 
-GEBÜHRENFESTSETZUNG
+<sup>1</sup> Die Gebühren für die Verweigerung oder den Entzug von Bewilligungen richten sich nach den für die Bewilligungserteilung massgebenden Tarifen.
 
-Art. 10
+###### Art. 14 Mehrwertsteuer
 
-Verwaltungsgebühren
+<sup>1</sup> Wo gebührenpflichtige Verrichtungen der Mehrwertsteuer unterliegen, wird diese zusätzlich zu den amtlichen Kosten in Rechnung gestellt.
 
-Die Verwaltungsgebühren werden nach dem massgeblichen Aufwand sowie nach den Grundsätzen der Äquivalenz und der Rechtsgleichheit festgesetzt.
-1
+# 4 Zahlungsmodalitäten
 
-Der massgebliche Aufwand besteht aus der Summe der durch die
-Amtshandlungen, Dienstleistungen, Verfügungen und Entscheide entstehenden unmittelbaren und mittelbaren Kosten.
-2
+###### Art. 15 Zahlungspflicht
 
-Art. 11
+<sup>1</sup> Zur Zahlung der amtlichen Kosten ist verpflichtet, wer eine Amtshandlung, eine Dienstleistung, eine Verfügung oder einen Entscheid veranlasst oder verursacht beziehungsweise öffentliche Sachen oder Einrichtungen benützt.
 
-Benützungsgebühren
+<sup>2</sup> Die Tragung der amtlichen Kosten im Rechtsmittelverfahren richtet sich nach der Verwaltungsrechtspflegegesetzgebung[^3].
 
-Die Benützungsgebühren werden nach dem wirtschaftlichen Vorteil, der
-sich aus der Benützung öffentlicher Sachen und Einrichtungen ergibt,
-sowie nach den Grundsätzen der Äquivalenz und der Rechtsgleichheit
-festgesetzt.
-Art. 12
+###### Art. 16 Solidarhaftung
 
-Gebühr nach Zeitaufwand
+<sup>1</sup> Sind mehrere Personen zahlungspflichtig, haften sie solidarisch für die Gesamtgebühr.
 
-Besteht zwischen dem Arbeitsaufwand und dem anwendbaren Gebührentarif ein offensichtliches Missverhältnis, ist die Gebühr im Rahmen des doppelten Maximalansatzes nach Zeitaufwand festzusetzen.
-1
+###### Art. 17 Kostenvorschuss
 
-Bei der Gebührenerhebung nach dem Zeitaufwand wird die Gebühr
-nach dem Stundenansatz der bearbeitenden Personen festgesetzt. Der
-Regierungsrat legt die Stundenansätze nach den Leistungslohnbändern
-gemäss der Personalgesetzgebung3 fest. Er berücksichtigt dabei angemessen auch die Kosten für die Infrastruktur wie Kosten für allgemeine
-Stabsdienste, Raum, Mobiliar, Energie, Unterhalt und dergleichen.
-2
+<sup>1</sup> Die Verwaltung kann einen angemessenen Kostenvorschuss verlangen, sofern nicht von Amtes wegen gehandelt werden muss und die kostenpflichtige Person:
 
-Art. 13
+- 1. keinen festen Wohnsitz in der Schweiz hat;
+- 2. mit der Bezahlung früherer amtlicher Kosten im Verzug ist;
+- 3. einen Beweis veranlasst, dessen Abnahme mit verhältnismässig hohen Kosten verbunden ist;
+- 4. ein Verfahren veranlasst, das mit verhältnismässig hohen Kosten verbunden ist.
 
-Bewilligungsverfahren
+<sup>2</sup> Nach fruchtlosem Ablauf der für die Leistung des Kostenvorschusses angesetzten Frist wird eine kurze Nachfrist mit der Androhung angesetzt, das Verfahren abzuschreiben oder die beantragte Handlung zu unterlassen.
 
-Die Gebühren für die Verweigerung oder den Entzug von Bewilligungen
-richten sich nach den für die Bewilligungserteilung massgebenden Tarifen.
-Art. 14
+<sup>3</sup> Auf die Einforderung eines Kostenvorschusses kann unter den Voraussetzungen von Art. 22 und 23 ganz oder teilweise verzichtet beziehungsweise der Kostenvorschuss gestundet werden.
 
-Mehrwertsteuer
+###### Art. 18 Fälligkeit
 
-Wo gebührenpflichtige Verrichtungen der Mehrwertsteuer unterliegen,
-wird diese zusätzlich zu den amtlichen Kosten in Rechnung gestellt.
+<sup>1</sup> Die amtlichen Kosten werden fällig mit:
 
-4
+- 1. der Amtshandlung oder Dienstleistung;
+- 2. der Rechtskraft der Verfügung oder des Entscheides;
+- 3. der Zusage zur Benützung öffentlicher Sachen und Einrichtungen.
 
-Gebührengesetz, GebG
+<sup>2</sup> Wird die Festlegung der amtlichen Kosten angefochten, tritt die Fälligkeit mit der Rechtskraft des Beschwerdeentscheides ein.
 
-IV.
+<sup>3</sup> Wird eine Rechnung ausgestellt, tritt die Fälligkeit mit deren Zustellung ein.
 
-265.5
+<sup>4</sup> Die Zahlungsfrist beträgt 30 Tage ab dem Datum der Rechnungsstellung.
 
-ZAHLUNGSMODALITÄTEN
+###### Art. 19 Inkasso
 
-Art. 15
+<sup>1</sup> Amtliche Kosten können zum Voraus, gegen Barzahlung oder durch Nachnahme erhoben werden.
 
-Zahlungspflicht
+<sup>2</sup> Der Regierungsrat bestimmt den Höchstbetrag für die Erhebung von amtlichen Kosten durch Nachnahme.
 
-Zur Zahlung der amtlichen Kosten ist verpflichtet, wer eine Amtshandlung, eine Dienstleistung, eine Verfügung oder einen Entscheid
-veranlasst oder verursacht beziehungsweise öffentliche Sachen oder
-Einrichtungen benützt.
-1
+###### Art. 20 Mahnung
 
-Die Tragung der amtlichen Kosten im Rechtsmittelverfahren richtet
-sich nach der Verwaltungsrechtspflegegesetzgebung4.
-2
+<sup>1</sup> Wird eine Rechnung binnen 30 Tagen ab dem Datum der Rechnungsstellung nicht beglichen, ist die zahlungspflichtige Person zu mahnen.
 
-Art. 16
+<sup>2</sup> Für die erste Mahnung werden keine amtlichen Kosten erhoben.
 
-Solidarhaftung
+###### Art. 21 Verzugszins
 
-Sind mehrere Personen zahlungspflichtig, haften sie solidarisch für die
-Gesamtgebühr.
-Art. 17
+<sup>1</sup> Ab dem 60. Tag nach dem Datum der Rechnungsstellung ist ein Verzugszins geschuldet.
 
-Kostenvorschuss
+<sup>2</sup> Ist die zahlungspflichtige Person in Verzug, hat sie die amtlichen Kosten zu dem vom Regierungsrat festgesetzten Satz zu verzinsen.
 
-Die Verwaltung kann einen angemessenen Kostenvorschuss verlangen, sofern nicht von Amtes wegen gehandelt werden muss und die
-kostenpflichtige Person:
-1. keinen festen Wohnsitz in der Schweiz hat;
-2. mit der Bezahlung früherer amtlicher Kosten im Verzug ist;
-3. einen Beweis veranlasst, dessen Abnahme mit verhältnismässig
-hohen Kosten verbunden ist;
-4. ein Verfahren veranlasst, das mit verhältnismässig hohen Kosten
-verbunden ist.
-1
+<sup>3</sup> Bei geringen Beträgen wird auf die Erhebung von Verzugszinsen verzichtet. Der Regierungsrat bestimmt die Einzelheiten.
 
-Nach fruchtlosem Ablauf der für die Leistung des Kostenvorschusses
-angesetzten Frist wird eine kurze Nachfrist mit der Androhung angesetzt, das Verfahren abzuschreiben oder die beantragte Handlung zu
-unterlassen.
-2
+###### Art. 22 Ermässigung und Erlass
 
-Auf die Einforderung eines Kostenvorschusses kann unter den Voraussetzungen von Art. 22 und 23 ganz oder teilweise verzichtet beziehungsweise der Kostenvorschuss gestundet werden.
-3
+<sup>1</sup> Diejenige Instanz, welche amtliche Kosten erhoben hat, kann sie auf Gesuch hin im Einzelfall ganz oder teilweise erlassen, wenn:
 
-Art. 18
+- 1. die Amtshandlung oder Dienstleistung nicht zum Abschluss gelangt;
+- 2. die kostenpflichtige Person sich in einer Notlage befindet oder wenn die Zahlung der amtlichen Kosten für sie eine besondere Härte bedeuten würde;
+- 3. die Amtshandlung, die Dienstleistung, die Verfügung, der Entscheid oder die Benützung öffentlicher Sachen und Einrichtungen im Interesse eines gemeinnützigen Unternehmens erfolgt.
 
-Fälligkeit
+<sup>2</sup> Für diesen Entscheid werden keine amtlichen Kosten erhoben.
 
-Die amtlichen Kosten werden fällig mit:
-1. der Amtshandlung oder Dienstleistung;
-2. der Rechtskraft der Verfügung oder des Entscheides;
-3. der Zusage zur Benützung öffentlicher Sachen und Einrichtungen.
-1
+###### Art. 23 Stundung
 
-Stand: 1. Januar 2016
+<sup>1</sup> Die für das Inkasso zuständige Instanz kann amtliche Kosten auf begründetes Gesuch hin im Einzelfall stunden, wenn:
 
-5
+- 1. die kostenpflichtige Person sich in einer Notlage befindet oder die termingerechte Zahlung für sie eine besondere Härte bedeuten würde;
+- 2. andere wichtige Gründe vorliegen.
 
-265.5
+###### Art. 24 Verjährung
 
-Gebührengesetz, GebG
+<sup>1</sup> Das Recht, amtliche Kosten zu erheben, verjährt fünf Jahre nach Eintritt der Fälligkeit, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
 
-Wird die Festlegung der amtlichen Kosten angefochten, tritt die Fälligkeit mit der Rechtskraft des Beschwerdeentscheides ein.
-2
+<sup>2</sup> Das Recht, rechtskräftig festgesetzte amtliche Kosten einzufordern, verjährt fünf Jahre nach Eintritt der Rechtskraft, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
 
-Wird eine Rechnung ausgestellt, tritt die Fälligkeit mit deren Zustellung ein.
-3
+<sup>3</sup> Die Verjährung beginnt nicht oder steht still:
 
-Die Zahlungsfrist beträgt 30 Tage ab dem Datum der Rechnungsstellung.
-4
+- 1. wenn ein beschwerdefähiger Entscheid verlangt wird;
+- 2. während eines Einsprache- oder Beschwerdeverfahrens;
+- 3. solange eine Gebührenforderung gestundet ist.
 
-Art. 19
+<sup>4</sup> Die Verjährung beginnt neu mit:
 
-Inkasso
+- 1. jeder auf Feststellung der Gebührenforderung gerichteten Handlung der Verwaltung, die der gebührenpflichtigen Person zur Kenntnis gebracht wird;
+- 2. jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person;
+- 3. der Einreichung eines Erlassgesuches.
 
-Amtliche Kosten können zum Voraus, gegen Barzahlung oder durch
-Nachnahme erhoben werden.
-1
+# 5 Rechtsschutz
 
-Der Regierungsrat bestimmt den Höchstbetrag für die Erhebung von
-amtlichen Kosten durch Nachnahme.
-2
+###### Art. 25 Detaillierte Kostenabrechnung
 
-Art. 20
+<sup>1</sup> Die kostenpflichtige Person kann binnen 20 Tagen nach Erhalt der Rechnung eine detaillierte Kostenabrechnung verlangen.
 
-Mahnung
+<sup>2</sup> In diesem Fall beginnt der Fristenlauf zur Kostenbeschwerde mit der Zustellung der detaillierten Kostenabrechnung.
 
-Wird eine Rechnung binnen 30 Tagen ab dem Datum der Rechnungsstellung nicht beglichen, ist die zahlungspflichtige Person zu
-mahnen.
-1
+###### Art. 26 Anfechtbarkeit
 
-2
+<sup>1</sup> Die Festlegung der amtlichen Kosten kann selbstständig oder mit der Hauptsache angefochten werden.
 
-Für die erste Mahnung werden keine amtlichen Kosten erhoben.
+###### Art. 27 \* …
 
-Art. 21
+# 6 Vollzugs- und Schlussbestimmungen
 
-Verzugszins
+###### Art. 28 Vollzug
 
-Ab dem 60. Tag nach dem Datum der Rechnungsstellung ist ein Verzugszins geschuldet.
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Ist die zahlungspflichtige Person in Verzug, hat sie die amtlichen
-Kosten zu dem vom Regierungsrat festgesetzten Satz zu verzinsen.
-2
+###### Art. 29 Änderung bisherigen Rechts 1. Gemeindegesetz
 
-Bei geringen Beträgen wird auf die Erhebung von Verzugszinsen
-verzichtet. Der Regierungsrat bestimmt die Einzelheiten.
-3
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^4] wird wie folgt geändert: …
 
-Art. 22
+###### Art. 30 2. Einführungsgesetz zum Zivilgesetzbuch
 
-Ermässigung und Erlass
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)[^5] wird wie folgt geändert: …
 
-Diejenige Instanz, welche amtliche Kosten erhoben hat, kann sie auf
-Gesuch hin im Einzelfall ganz oder teilweise erlassen, wenn:
-1. die Amtshandlung oder Dienstleistung nicht zum Abschluss gelangt;
-2. die kostenpflichtige Person sich in einer Notlage befindet oder
-wenn die Zahlung der amtlichen Kosten für sie eine besondere
-Härte bedeuten würde;
-1
+###### Art. 31 3. Vollziehungsverordnung 2 zum EGZGB
 
-6
+<sup>1</sup> Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung 2 zum EGZGB)[^6] wird wie folgt geändert: …
 
-Gebührengesetz, GebG
+###### Art. 32 4. Kantonale Zivilstandsverordnung
 
-3.
+<sup>1</sup> Die Einführungsverordnung vom 24. September 1982 zur Bundesgesetzgebung über das Zivilstandswesen (Kantonale Zivilstandsverordnung)[^7] wird wie folgt geändert: …
 
-2
+###### Art. 33 5. Grundbuchgesetz
 
-265.5
+<sup>1</sup> Das Gesetz vom 26. April 1964 über das Grundbuch[^8] wird wie folgt geändert: …
 
-die Amtshandlung, die Dienstleistung, die Verfügung, der Entscheid
-oder die Benützung öffentlicher Sachen und Einrichtungen im Interesse eines gemeinnützigen Unternehmens erfolgt.
-Für diesen Entscheid werden keine amtlichen Kosten erhoben.
+###### Art. 34 6. Nomenklaturverordnung
 
-Art. 23
+<sup>1</sup> Die Verordnung vom 20. Mai 1987 über die Erhebung und Schreibweise der Lokalnamen (Nomenklaturverordnung)[^9] wird wie folgt geändert: …
 
-Stundung
+###### Art. 35 7. Prozesskostenverordnung
 
-Die für das Inkasso zuständige Instanz kann amtliche Kosten auf begründetes Gesuch hin im Einzelfall stunden, wenn:
-1. die kostenpflichtige Person sich in einer Notlage befindet oder die
-termingerechte Zahlung für sie eine besondere Härte bedeuten
-würde;
-2. andere wichtige Gründe vorliegen.
-Art. 24
+<sup>1</sup> Die Verordnung vom 8. Januar 1977 über die Kosten im Verfahren vor den Gerichten (Prozesskostenverordnung)[^10] wird wie folgt geändert: …
 
-Verjährung
+###### Art. 36 8. Verwaltungsrechtspflegeverordnung
 
-Das Recht, amtliche Kosten zu erheben, verjährt fünf Jahre nach Eintritt der Fälligkeit, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
-1
+<sup>1</sup> Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)[^11] wird wie folgt geändert: …
 
-Das Recht, rechtskräftig festgesetzte amtliche Kosten einzufordern,
-verjährt fünf Jahre nach Eintritt der Rechtskraft, bei Stillstand oder Unterbrechung der Verjährung spätestens nach zehn Jahren.
-2
+###### Art. 37 9. Beurkundungsgebührenverordnung
 
-Die Verjährung beginnt nicht oder steht still:
-1. wenn ein beschwerdefähiger Entscheid verlangt wird;
-2. während eines Einsprache- oder Beschwerdeverfahrens;
-3. solange eine Gebührenforderung gestundet ist.
-3
+<sup>1</sup> Die Verordnung vom 19. April 1994 über die Beurkundungsgebühren[^12] wird wie folgt geändert: …
 
-Die Verjährung beginnt neu mit:
-1. jeder auf Feststellung der Gebührenforderung gerichteten Handlung der Verwaltung, die der gebührenpflichtigen Person zur
-Kenntnis gebracht wird;
-2. jeder Anerkennung der Gebührenforderung durch die gebührenpflichtige Person;
-3. der Einreichung eines Erlassgesuches.
-4
+###### Art. 38 10. Gefängnisverordnung
 
-V.
+<sup>1</sup> Die Verordnung vom 20. September 1989 über das kantonale Gefängnis (Gefängnisverordnung)[^13] wird wie folgt geändert: …
 
-RECHTSSCHUTZ
+###### Art. 39 11. Berufsbildungsverordnung
 
-Art. 25
+<sup>1</sup> Die Vollziehungsverordnung vom 5. Juli 1989 zum Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung (Berufsbildungsverordnung)[^14] wird wie folgt geändert: …
 
-Detaillierte Kostenabrechnung
+###### Art. 40 12. Mittelschulgesetz
 
-Die kostenpflichtige Person kann binnen 20 Tagen nach Erhalt der
-Rechnung eine detaillierte Kostenabrechnung verlangen.
-1
+<sup>1</sup> Das Gesetz vom 26. April 1987 über die kantonale Mittelschule (Mittelschulgesetz)[^15] wird wie folgt geändert: …
 
-Stand: 1. Januar 2016
+###### Art. 41 13. Museumsverordnung
 
-7
+<sup>1</sup> Die Verordnung vom 2. Dezember 1983 über das Nidwaldner Museum (Museumsverordnung)[^16] wird wie folgt geändert: …
 
-265.5
+###### Art. 42 14. Bauverordnung
 
-Gebührengesetz, GebG
+<sup>1</sup> Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die Raumplanung und das öffentliche Baurecht (Bauverordnung)[^17] wird wie folgt geändert: …
 
-In diesem Fall beginnt der Fristenlauf zur Kostenbeschwerde mit der
-Zustellung der detaillierten Kostenabrechnung.
-2
+###### Art. 43 15. Strassenverkehrsverordnung
 
-Art. 26
+<sup>1</sup> Die Vollziehungsverordnung vom 21. Oktober 1967 zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr[^18] wird wie folgt geändert: …
 
-Anfechtbarkeit
+###### Art. 44 16. Personenbeförderungsverordnung
 
-Die Festlegung der amtlichen Kosten kann selbstständig oder mit der
-Hauptsache angefochten werden.
-Art. 27
-VI.
+<sup>1</sup> Die Einführungsverordnung vom 10. Dezember 1997 zur Automobilkonzessionsverordnung (Personenbeförderungsverordnung)[^19] wird wie folgt geändert: …
 
-…40
+###### Art. 45 17. Luftfahrtsverordnung
 
-VOLLZUGS- UND SCHLUSSBESTIMMUNGEN
+<sup>1</sup> Die Einführungsverordnung vom 24. September 1977 zur Bundesgesetzgebung über die Luftfahrt[^20] wird wie folgt geändert: …
 
-Art. 28
+###### Art. 46 18. Gesundheitsverordnung
 
-Vollzug
+<sup>1</sup> Die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)[^21] wird wie folgt geändert: …
 
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 29
+###### Art. 47 19. Kantonale Lebensmittelverordnung
 
-Änderung bisherigen Rechts
-1. Gemeindegesetz
+<sup>1</sup> Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale Lebensmittelverordnung)[^22] wird wie folgt geändert: …
 
-Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
-Gemeinden (Gemeindegesetz)5 wird wie folgt geändert: ...
-Art. 30
+###### Art. 48 20. Kantonale Gewässerschutzverordnung
 
-2. Einführungsgesetz zum Zivilgesetzbuch
+<sup>1</sup> Die Vollziehungsverordnung vom 8. Dezember 1974 zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer (Gewässerschutzverordnung)[^23] wird wie folgt geändert: …
 
-Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch)7 wird
-wie folgt geändert: ...
-Art. 31
+###### Art. 49 21. Berufliche Vorsorgeverordnung
 
-3. Vollziehungsverordnung 2 zum EGZGB
+<sup>1</sup> Die Einführungsverordnung vom 11. Januar 1985 zur Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge (Berufliche Vorsorgeverordnung)[^24] wird wie folgt geändert: …
 
-Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
-Einführung des Schweizerischen Zivilgesetzbuches betreffend das herrenlose Land und den Untergrund (Vollziehungsverordnung 2 zum
-EGZGB)8 wird wie folgt geändert: ...
-Art. 32
+###### Art. 50 22. Wirtschaftsförderungsgesetz
 
-4. Kantonale Zivilstandsverordnung
+<sup>1</sup> Das Gesetz vom 20. Oktober 1999 über die Förderung der Wirtschaft (Wirtschaftsförderungsgesetz)[^25] wird wie folgt geändert: …
 
-Die Einführungsverordnung vom 24. September 1982 zur Bundesgesetzgebung über das Zivilstandswesen (Kantonale Zivilstandsverordnung)9 wird wie folgt geändert: ...
+###### Art. 51 23. Landwirtschaftsverordnung
 
-8
+<sup>1</sup> Die Vollziehungsverordnung vom 23. November 1994 zum Einführungsgesetz zur Bundesgesetzgebung über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsverordnung)[^26] wird wie folgt geändert: …
 
-Gebührengesetz, GebG
+###### Art. 52 24. Bäuerliche Bodenrechtsverordnung
 
-Art. 33
+<sup>1</sup> Die Einführungsverordnung vom 15. Dezember 1993 zum Bundesgesetz über das bäuerliche Bodenrecht[^27] wird wie folgt geändert: …
 
-265.5
+###### Art. 53 25. Kantonales Waldgesetz
 
-5. Grundbuchgesetz
+<sup>1</sup> Das Einführungsgesetz vom 11. März 1998 zum Bundesgesetz über den Wald (Kantonales Waldgesetz)[^28] wird wie folgt geändert: …
 
-Das Gesetz vom 26. April 1964 über das Grundbuch11 wird wie folgt geändert: ...
-Art. 34
+###### Art. 54 26. Bergregalverordnung
 
-6. Nomenklaturverordnung
+<sup>1</sup> Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die Gewinnung mineralischer Rohstoffe (Bergregalverordnung)[^29] wird wie folgt geändert: …
 
-Die Verordnung vom 20. Mai 1987 über die Erhebung und Schreibweise
-der Lokalnamen (Nomenklaturverordnung)12 wird wie folgt geändert: ...
-Art. 35
+###### Art. 55 27. Gastgewerbegesetz
 
-7. Prozesskostenverordnung
+<sup>1</sup> Das Gesetz vom 28. April 1996 über das Gastgewerbe und den Handel mit alkoholischen Getränken[^30] wird wie folgt geändert: …
 
-Die Verordnung vom 8. Januar 1977 über die Kosten im Verfahren vor
-den Gerichten (Prozesskostenverordnung)13 wird wie folgt geändert: ...
-Art. 36
+###### Art. 56 28. Kantonale Lotterieverordnung
 
-8. Verwaltungsrechtspflegeverordnung
+<sup>1</sup> Die Einführungsverordnung vom 5. Januar 1929 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten[^31] wird wie folgt geändert: …
 
-Die Verordnung vom 8. Februar 1985 über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (Verwaltungsrechtspflegeverordnung)4
-wird wie folgt geändert: ...
-Art. 37
+###### Art. 57 29. Spielgesetz
 
-9. Beurkundungsgebührenverordnung
+<sup>1</sup> Das Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen (Spielgesetz)[^32] wird wie folgt geändert: …
 
-Die Verordnung vom 19. April 1994 über die Beurkundungsgebühren15
-wird wie folgt geändert: ...
-Art. 38
+###### Art. 58 Aufhebung bisherigen Rechts
 
-10. Gefängnisverordnung
+<sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-Die Verordnung vom 20. September 1989 über das kantonale Gefängnis (Gefängnisverordnung)16 wird wie folgt geändert: ...
-Art. 39
+- 1. Verordnung vom 20. Mai 1987 über die amtlichen Kosten der kantonalen Verwaltung (Verwaltungsgebührenverordnung)[^33];
+- 2. Verordnung vom 2. Juli 1997 über die amtlichen Kosten der Teilungsbehörden, der kommunalen Vormundschaftsbehörden und der Amtsvormundschaft (Gebührenverordnung ZGB)[^34];
+- 3. Verordnung vom 8. Februar 1995 über die Grundbuchgebühren[^35].
 
-11. Berufsbildungsverordnung
+###### Art. 59 Inkrafttreten
 
-Die Vollziehungsverordnung vom 5. Juli 1989 zum Einführungsgesetz
-zur Bundesgesetzgebung über die Berufsbildung (Berufsbildungsverordnung)18 wird wie folgt geändert: ...
-Art. 40
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-12. Mittelschulgesetz
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens[^36] fest.
 
-Das Gesetz vom 26. April 1987 über die kantonale Mittelschule (Mittelschulgesetz)19 wird wie folgt geändert: ...
-Art. 41
+A 2001, 935, 1252
 
-13. Museumsverordnung
+# Änderungstabelle - Nach Beschluss
 
-Die Verordnung vom 2. Dezember 1983 über das Nidwaldner Museum
-(Museumsverordnung)20 wird wie folgt geändert: ...
-Stand: 1. Januar 2016
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.06.2001 | 01.01.2002 | Erlass | Erstfassung | A 2001, 935, 1252 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 27 | aufgehoben | A 2015, 881, 1338 |
+| 12.02.2020 | 01.11.2020 | Art. 8 Abs. 4 | geändert | A 2020, 327, 2029 |
 
-9
+# Änderungstabelle - Nach Artikel
 
-265.5
-Art. 42
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.06.2001 | 01.01.2002 | Erstfassung | A 2001, 935, 1252 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Art. 8 Abs. 4 | 12.02.2020 | 01.11.2020 | geändert | A 2020, 327, 2029 |
+| Art. 27 | 27.05.2015 | 01.01.2016 | aufgehoben | A 2015, 881, 1338 |
 
-Gebührengesetz, GebG
-
-14. Bauverordnung
-
-Die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über die
-Raumplanung und das öffentliche Baurecht (Bauverordnung)21 wird wie
-folgt geändert: ...
-Art. 43
-
-15. Strassenverkehrsverordnung
-
-Die Vollziehungsverordnung vom 21. Oktober 1967 zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr22 wird wie
-folgt geändert: ...
-Art. 44
-
-16. Personenbeförderungsverordnung
-
-Die Einführungsverordnung vom 10. Dezember 1997 zur Automobilkonzessionsverordnung (Personenbeförderungsverordnung)23 wird wie folgt
-geändert: ...
-Art. 45
-
-17. Luftfahrtsverordnung
-
-Die Einführungsverordnung vom 24. September 1977 zur Bundesgesetzgebung über die Luftfahrt24 wird wie folgt geändert: ...
-Art. 46
-
-18. Gesundheitsverordnung
-
-Die Verordnung vom 10. Dezember 1997 über die Berufe der Gesundheitspflege (Gesundheitsverordnung)25 wird wie folgt geändert: ...
-Art. 47
-
-19. Kantonale Lebensmittelverordnung
-
-Die Einführungsverordnung vom 18. Dezember 1996 zur Bundesgesetzgebung über Lebensmittel und Gebrauchsgegenstände (Kantonale
-Lebensmittelverordnung)26 wird wie folgt geändert: ...
-Art. 48
-
-20. Kantonale Gewässerschutzverordnung
-
-Die Vollziehungsverordnung vom 8. Dezember 1974 zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz der Gewässer (Gewässerschutzverordnung)27 wird wie folgt geändert: ...
-Art. 49
-
-21. Berufliche Vorsorgeverordnung
-
-Die Einführungsverordnung vom 11. Januar 1985 zur Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge
-(Berufliche Vorsorgeverordnung)28 wird wie folgt geändert: ...
-
-10
-
-Gebührengesetz, GebG
-
-Art. 50
-
-265.5
-
-22. Wirtschaftsförderungsgesetz
-
-Das Gesetz vom 20. Oktober 1999 über die Förderung der Wirtschaft
-(Wirtschaftsförderungsgesetz)29 wird wie folgt geändert: ...
-Art. 51
-
-23. Landwirtschaftsverordnung
-
-Die Vollziehungsverordnung vom 23. November 1994 zum Einführungsgesetz zur Bundesgesetzgebung über die Förderung der Landwirtschaft und die Erhaltung des Bauernstandes (Landwirtschaftsverordnung)30 wird wie folgt geändert: ...
-Art. 52
-
-24. Bäuerliche Bodenrechtsverordnung
-
-Die Einführungsverordnung vom 15. Dezember 1993 zum Bundesgesetz über das bäuerliche Bodenrecht31 wird wie folgt geändert: ...
-Art. 53
-
-25. Kantonales Waldgesetz
-
-Das Einführungsgesetz vom 11. März 1998 zum Bundesgesetz über
-den Wald (Kantonales Waldgesetz)32 wird wie folgt geändert: ...
-Art. 54
-
-26. Bergregalverordnung
-
-Die Vollziehungsverordnung vom 29. Juni 1994 zum Gesetz über die
-Gewinnung mineralischer Rohstoffe (Bergregalverordnung)33 wird wie
-folgt geändert: ...
-Art. 55
-
-27. Gastgewerbegesetz
-
-Das Gesetz vom 28. April 1996 über das Gastgewerbe und den Handel
-mit alkoholischen Getränken34 wird wie folgt geändert: ...
-Art. 56
-
-28. Kantonale Lotterieverordnung
-
-Die Einführungsverordnung vom 5. Januar 1929 zum Bundesgesetz
-betreffend die Lotterien und die gewerbsmässigen Wetten35 wird wie
-folgt geändert: ...
-Art. 57
-
-29. Spielgesetz
-
-Das Gesetz vom 2. Juli 1997 über das Geldspiel in öffentlichen Lokalen
-(Spielgesetz)36 wird wie folgt geändert: ...
-
-Stand: 1. Januar 2016
-
-11
-
-265.5
-Art. 58
-
-Gebührengesetz, GebG
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse werden aufgehoben:
-1. Verordnung vom 20. Mai 1987 über die amtlichen Kosten der kantonalen Verwaltung (Verwaltungsgebührenverordnung)37;
-2. Verordnung vom 2. Juli 1997 über die amtlichen Kosten der Teilungsbehörden, der kommunalen Vormundschaftsbehörden und
-der Amtsvormundschaft (Gebührenverordnung ZGB)38;
-3. Verordnung vom 8. Februar 1995 über die Grundbuchgebühren39.
-Art. 59
-
-Inkrafttreten
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-2
-
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens1 fest.
-
-___________________
-1
-
-A 2001, 935, 1252; in Kraft seit 1. Januar 2002
-NG 261.11
-3
-NG 165
-4
-NG 265.1
-5
-NG 171.1
-6
-NG 265.5
-7
-NG 211.1
-8
-NG 211.15
-9
-NG 212.1
-10
-SR 172.042.110
-11
-NG 214.1
-12
-NG 214.21
-13
-NG 261.11
-14
-NG 262.1
-15
-NG 268.12
-16
-NG 273.41
-17
-NG 265.51
-18
-NG 313.11
-19
-NG 314.1
-20
-NG 325.11
-21
-NG 611.11
-22
-NG 651.11
-23
-NG 652.21
-24
-NG 655.1
-25
-NG 712.11
-26
-NG 717.1
-27
-NG 722.11
-28
-NG741.4
-29
-NG 811.1
-30
-NG 821.11
-31
-NG 825.11
-2
-
-12
-
-Gebührengesetz, GebG
-
-265.5
-
-32
-
-NG 831.1
-NG 852.11
-34
-NG 854.1
-35
-NG 932.1
-36
-NG 933.1
-37
-NG 265.11
-38
-NG 211.11
-39
-NG 214.12
-40
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-33
-
-Stand: 1. Januar 2016
-
-13
+[^1]: NG 261.11
+[^2]: NG 165
+[^3]: NG 265.1
+[^4]: NG 171.1
+[^5]: NG 211.1
+[^6]: NG 211.15
+[^7]: NG 212.1
+[^8]: NG 214.1
+[^9]: NG 214.21
+[^10]: NG 261.11
+[^11]: NG 265.1
+[^12]: NG 268.12
+[^13]: NG 273.41
+[^14]: NG 313.11
+[^15]: NG 314.1
+[^16]: NG 325.11
+[^17]: NG 611.11
+[^18]: NG 651.11
+[^19]: NG 652.21
+[^20]: NG 655.1
+[^21]: NG 712.11
+[^22]: NG 717.1
+[^23]: NG 722.11
+[^24]: NG741.4
+[^25]: NG 811.1
+[^26]: NG 821.11
+[^27]: NG 825.11
+[^28]: NG 831.1
+[^29]: NG 852.11
+[^30]: NG 854.1
+[^31]: NG 932.1
+[^32]: NG 933.1
+[^33]: NG 265.11
+[^34]: NG 211.11
+[^35]: NG 214.12
+[^36]: In Kraft seit 1. Januar 2002
