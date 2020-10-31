@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.3"
 title: "Verordnung über die Nomenklaturkommission"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132721/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23643"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Nomenklaturkommission (NKV)
-vom 15.09.2010 (Stand 01.01.2011)
+vom 15.09.2010 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 der Verordnung des Bundesrates vom 21. Mai 2008 über
@@ -80,8 +80,7 @@ der Ingenieur-Geometerinnen und Ingenieur-Geometer.
 Art. 3
 Wahl
 1
-Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Bau-,
-Verkehrs- und Energiedirektion für eine Amtsdauer von vier Jahren.
+Der Regierungsrat ernennt die Kommissionsmitglieder auf Antrag der Direktion für Inneres und Justiz für eine Amtsdauer von vier Jahren. *
 2
 
 Die Wiederwahl ist zulässig.
@@ -172,18 +171,23 @@ Der Staatsschreiber: Nuspliger
 Änderungstabelle - nach Beschluss
 Beschluss
 15.09.2010
+02.09.2020
 
 Inkrafttreten
 01.01.2011
+01.11.2020
 
 Element
 Erlass
+Art. 3 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 10-70
+20-088
 
 5
 
@@ -192,15 +196,20 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 
 Beschluss
 15.09.2010
+02.09.2020
 
 Inkrafttreten
 01.01.2011
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
 
 BAG-Fundstelle
 10-70
+20-088
