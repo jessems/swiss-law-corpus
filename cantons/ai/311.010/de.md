@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "311.010"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/5708/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/200028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1501"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung über die Ordnungsbussen
 (VOB)
-vom 15. Juni 2009 (Stand 1. Dezember 2014)
+vom 15. Juni 2009 (Stand 1. November 2020)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 4 Abs. 2 des Übertretungsstrafgesetzes (UeStG) vom
 30. April 2006, *
@@ -188,6 +188,16 @@ geändert
 
 -
 
+19.10.2020
+
+01.11.2020
+
+Anhang 1
+
+Inhalt geändert
+
+2020-37
+
 4
 
 311.010
@@ -235,6 +245,16 @@ Inhalt geändert
 
 -
 
+Anhang 1
+
+19.10.2020
+
+01.11.2020
+
+Inhalt geändert
+
+2020-37
+
 5
 
 Kanton Appenzell Innerrhoden
@@ -242,8 +262,7 @@ Kanton Appenzell Innerrhoden
 311.010
 
 Anhang 1: Ordnungsbussen
-(Stand 14. Juni 2010)
-
+(Stand 19. Oktober 2020)
 Busse in Fr.
 
 1.
@@ -341,6 +360,13 @@ Nichtmitführen von Fischereipatent oder Fangstatistik (Art. 4 Fischereiverordnu
 
 50.--
 
+2.5.
+
+Verbotener Betrieb eines unbemannten Luftfahrzeugs wie einer Drohne
+(Art. 37 Abs. 2a Verordnung zum Jagdgesetz)
+
+150.--
+
 1
 
 311.010
@@ -368,53 +394,28 @@ HuG)
 
 4.
 
-Bundesgesetz über das Gewerbe der Reisenden
-
-4.1.
-
-Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 lit.
-b Bundesgesetz über das Gewerbe der Reisenden)
-
-150.--
-
-4.2.
-
-Nichtmitführen der Handelsreisendenkarte (Art. 14 Abs. 1 lit. f Bundesgesetz über das Gewerbe der Reisenden)
-
-50.--
-
-5.
-
 Gastgewerbegesetz (GaG)
 
-5.1.
+4.1.
 
 Nichtbefolgen der Weisungen des Patent- oder Bewilligungsinhabers oder dessen Personals zur Ruhe und Ordnung oder zum Verlassen des
 Lokals durch den Gast (Art. 54 Abs. 2 GaG)
 
-80.--
-
-5.2.
+4.2.
 
 Widersetzen gegen Beherbergungskontrolle oder falsche Angaben durch
 den Gast (Art. 54 Abs. 2 GaG)
 
-6.
+5.
 
 Gesundheitsgesetzgebung
 
-6.1
+5.1
 
 Rauchen in einem Raum, für den ein Rauchverbot gemäss Bundesgesetz zum Schutz vor Passivrauchen gilt (Art. 8a Verordnung zum Gesundheitsgesetz)
 
-40.--
-
-6.2
-
-Unterlassen der Kennzeichnung als Raucherbetrieb (Art. 3 lit. b Bundesgesetz zum Schutz vor Passivrauchen)
-
-100.--
-
 2
 
-100.--
+80.-100.--
+
+40.--
