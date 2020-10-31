@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.112"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190127/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Organisation des
 Regierungsrates und der Verwaltung
 (RVOV)
-Vom 11. April 2000 (Stand 1. September 2020)
+Vom 11. April 2000 (Stand 1. November 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf das Gesetz über die Organisation des Regierungsrates und der
@@ -341,6 +341,12 @@ Anhang 1
 
 Anhang 1
 
+25.08.2020
+
+01.11.2020
+
+Anhang 1
+
 Änderung
 geändert
 aufgehoben
@@ -370,6 +376,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2011,12
@@ -381,6 +388,7 @@ GS 2015, 55
 GS 2017, 30
 GS 2017, 58
 GS 2020, 32
+GS 2020, 44
 
 5
 
@@ -491,6 +499,12 @@ Anhang 1
 
 01.09.2020
 
+Anhang 1
+
+25.08.2020
+
+01.11.2020
+
 6
 
 Änderung
@@ -522,6 +536,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2015, 31
@@ -533,6 +548,7 @@ GS 2015, 55
 GS 2017, 30
 GS 2017, 58
 GS 2020, 32
+GS 2020, 44
 
 122.112
 Anhang zur RVOV
@@ -566,6 +582,7 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 - Beschaffung von Lehrmitteln, Büchern und Büromaterial
 - Aufbewahrung und Pflege von Archivgut
 - Auskünfte aus der Kantonalen Einwohnerregisterplattform9)
+- E-Government10)
 
 1)
 2)
@@ -575,7 +592,9 @@ Staatsbedienstete gemäss Verantwortlichkeitsgesetz6)
 6)
 7)
 8)
+
 9)
+10)
 
 STK Lemma 4 Fassung vom 21. Oktober 2003.
 STK Lemma 8 eingefügt am 28. September 2010.
@@ -586,6 +605,7 @@ STK Lemma 12 eingefügt am 28. September 2010.
 STK Lemma 13 eingefügt am 28. September 2010.
 STK Lemma 14 eingefügt am 28. September 2010.
 STK Lemma 18 eingefügt am 10. November 2015.
+STK Lemma 19 eingefügt am 24. August 2020
 
 1
 
@@ -757,7 +777,6 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 - Aufsicht über berufliche Vorsorge und Stiftungen7)
 - Gemeinden (inkl. Zivilstand und Bürgerrecht, Finanzausgleich)
 - Kontrollen im Bereich Primärproduktion und Schlachtung8)
-- Schiesswesen9)
 
 1)
 2)
@@ -767,7 +786,6 @@ VOLKSWIRTSCHAFTSDEPARTEMENT (VWD)
 6)
 7)
 8)
-9)
 
 4
 
@@ -779,4 +797,3 @@ DDI Lemma 15 angefügt am 6. Juni 2017.
 VWD Lemma 13 Fassung vom 28. September 2010.
 VWD Lemma 16 angefügt am 21. Oktober 2003.
 VWD Lemma 18 angefügt am 6. Juni 2017.
-VWD Lemma 19 angefügt am 9. Juni 2020.
