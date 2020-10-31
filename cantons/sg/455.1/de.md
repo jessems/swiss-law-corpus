@@ -1,84 +1,287 @@
 ---
 jurisdiction: "SG"
 number: "455.1"
-title: "Gesetz über die Lotterien und die gewerbsmässigen Wetten"
+title: "Einführungsgesetz zur Bundesgesetzgebung über Geldspiele"
 lang: "de"
-version: "1996-03-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.1/versions/67/show_as_json"
+version: "2020-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/455.1/versions/3001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14075"
 format: "lexwork"
 ---
 
 455.1
 
-Gesetz<br>über die Lotterien und die gewerbsmässigen Wetten
+Einführungsgesetz<br>zur Bundesgesetzgebung über Geldspiele
 
-vom 21.06.1937 (Stand 09.11.1995)
+(EG-BGS)
 
-Der Grosse Rat des Kantons St.Gallen,
+vom 21.04.2020 (Stand 01.11.2020)
 
-in Revision des kantonalen Gesetzes betreffend die Lotterien und die gewerbsmässigen Wetten vom 22. Dezember 1924,
+Der Kantonsrat des Kantons St.Gallen
 
-nach Kenntnisnahme von einer Botschaft des Regierungsrates vom 21. April 1937,[^1][^2]
+hat von der Botschaft der Regierung vom 2. Juli 2019[^1] Kenntnis genommen und
 
-erlässt als Gesetz:[^3]
+erlässt
 
-###### Art. 1
+in Ausführung der Bundesgesetzgebung über Geldspiele[^2]
 
-<sup>1</sup> Das zuständige Departement[^4] ist ermächtigt, Lotterien für gemeinnützige oder wohltätige Zwecke zu bewilligen.[^5] Bargeld- und Naturallotterien können miteinander verbunden werden.\*
+als Gesetz:[^3]
 
-###### Art. 2
+# (1.) I. Kleinspiele
 
-<sup>1</sup> Für Lotterien, die bei einem Unterhaltungsanlass durchgeführt werden (sogenannte Tombolen)[^6], dürfen keine Gewinne in Geldbeträgen ausgesetzt werden.
+## (1.1.) 1. Allgemeine Bestimmungen
 
-<sup>2</sup> Das zuständige Departement bewilligt solche Tombolen. Der Regierungsrat kann durch Verordnung die Zuständigkeit den politischen Gemeinden übertragen.\*
+###### Art. 1 Altersgrenze
 
-###### Art. 3
+<sup>1</sup> Minderjährige sind zu bewilligungspflichtigen Kleinspielen nicht zugelassen.
 
-<sup>1</sup> Der Regierungsrat ist ermächtigt, mit andern Kantonen Vereinbarungen über das Lotteriewesen abzuschliessen.[^7]
+<sup>2</sup> Die Bewilligungsbehörde kann die Altersgrenze herabsetzen oder ganz aufheben. Massgebend ist das Gefährdungspotenzial des Spiels in Bezug auf Spielsucht und unangemessene Spieleinsätze.
 
-<sup>2</sup> Er kann zur Beschaffung der Mittel für gemeinnützige oder wohltätige Zwecke die Beteiligung des Kantons bei Lotterieunternehmungen beschliessen.
+<sup>3</sup> Bei kleinen Pokerturnieren darf die Bewilligungsbehörde die Altersgrenze nicht unter 16 Jahre herabsetzen.
 
-###### Art. 4\*
+###### Art. 2 Online-Verkauf von Losen
 
-<sup>1</sup> Für die Vermittlung und den Abschluss von Wetten am Totalisator bei Pferderennen, Bootsrennen, Fussballkämpfen und ähnlichen Veranstaltungen ist die Bewilligung des zuständigen Departementes[^8] einzuholen.
+<sup>1</sup> Lose dürfen nicht online verkauft werden.
 
-###### Art. 5
+###### Art. 3 Bewilligung und Aufsicht a) Zuständigkeit
 
-<sup>1</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften[^9] zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten[^10] wie auch zu diesem Gesetz.
+<sup>1</sup> Die politische Gemeinde bewilligt und beaufsichtigt:
 
-###### Art. 6
+- a) Tombolas und Lottoveranstaltungen;
+- b) lokale Sportwetten.
 
-<sup>1</sup> Das Gesetz tritt mit dem Inkrafttreten in Vollzug. Das Gesetz vom 22. Dezember 1924[^11] ist aufgehoben.
+<sup>2</sup> Der Kanton:
 
-nGS 31–12
+- a) bewilligt und beaufsichtigt die übrigen Kleinspiele. Er kann die Standortgemeinde mit der Kontrolle vor Ort beauftragen;
+- b) tritt Anteile aus dem Kleinlotterie-Kontingent nach Art. 4 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019[^4] an andere Vereinbarungskantone ab;
+- c) erteilt das Einverständnis nach Art. 34 Abs. 4 des Bundesgesetzes über Geldspiele vom 29. September 2017[^5], wenn die von einem anderen Kanton bewilligte Kleinlotterie auch im Kanton St.Gallen angeboten werden soll.
+
+<sup>3</sup> Die Regierung kann die Zuständigkeit für kleine Pokerturniere durch Vereinbarung an einzelne politische Gemeinden oder nach Anhörung der politischen Gemeinden durch Verordnung an alle politische Gemeinden übertragen.
+
+###### Art. 4 b) Bewilligungsgesuch
+
+<sup>1</sup> Die Veranstalterin oder der Veranstalter beantragt die Bewilligung schriftlich oder elektronisch.
+
+<sup>2</sup> Die Bewilligungsbehörde kann bei elektronisch eingereichten Gesuchen und Unterlagen auf eine anerkannte elektronische Signatur der Veranstalterin oder des Veranstalters verzichten.
+
+###### Art. 5 c) Aufsichtsbefugnisse
+
+<sup>1</sup> Die Befugnisse der Aufsichtsbehörden richten sich nach Art. 40 des Bundesgesetzes über Geldspiele vom 29. September 2017[^6].
+
+<sup>2</sup> Die Veranstalterinnen und Veranstalter von Geldspielen gewähren der Aufsichtsbehörde unentgeltlich Zutritt zur Spielveranstaltung.
+
+###### Art. 6 Gebühren
+
+<sup>1</sup> Die Bewilligungs- oder Aufsichtsbehörde erhebt für die Bewilligung und die Kontrolle von Kleinspielen eine Verwaltungsgebühr.
+
+## (1.2.) 2. Kleinlotterien
+
+### (1.2.a.) a) Tombolas
+
+###### Art. 7 Begriff
+
+<sup>1</sup> Eine Tombola ist eine Kleinlotterie:
+
+- a) die bei einem Unterhaltungsanlass veranstaltet wird;
+- b) deren Gewinne ausschliesslich in Sachpreisen bestehen;
+- c) bei der die Ausgabe der Lose, die Losziehung und die Ausrichtung der Gewinne im unmittelbaren Zusammenhang mit dem Unterhaltungsanlass erfolgen;
+- d) bei der die Plansumme den in der Bundesgesetzgebung festgelegten Höchstbetrag nicht überschreitet. Als Plansumme gilt die Summe aller möglichen Einsätze.
+
+###### Art. 8 Bewilligung a) Bewilligungspflicht
+
+<sup>1</sup> Die Durchführung einer Tombola benötigt eine Bewilligung nach Art. 32 des Bundesgesetzes über Geldspiele vom 29. September 2017[^7], wenn:
+
+- a) die Tombola nicht von einem Verein oder einer gemeinnützigen Stiftung durchgeführt wird;
+- b) die Veranstalterin oder der Veranstalter der Tombola den Unterhaltungsanlass nicht selber durchführt;
+- c) die Veranstalterin oder der Veranstalter der Tombola die Organisation oder die Durchführung der Tombola an Dritte auslagert;
+- d) sich die Tombola oder der Unterhaltungsanlass besonders an Minderjährige richtet.
+
+###### Art. 9 b) Voraussetzungen
+
+<sup>1</sup> Die Voraussetzungen der Bewilligung richten sich nach Art. 33 Abs. 1 des Bundesgesetzes über Geldspiele vom 29. September 2017[^8].
+
+<sup>2</sup> Keine Bewilligung erhalten Veranstalterinnen und Veranstalter, deren Zweck oder tatsächliche Tätigkeit zur Hauptsache in der Durchführung von eigenen Tombolas besteht.
+
+<sup>3</sup> Wird die Organisation oder die Durchführung einer Tombola an Dritte ausgelagert, müssen die Dritten die Voraussetzungen nach Art. 33 Abs. 1 Bst. a des Bundesgesetzes über Geldspiele vom 29. September 2017[^9] erfüllen.
+
+###### Art. 10 Durchführung a) Gewinn- und Trefferquote
+
+<sup>1</sup> Der Gesamtwert der ausgeschriebenen Gewinne beträgt mindestens 50 Prozent der Plansumme.
+
+<sup>2</sup> Mindestens jedes zehnte Los ist ein Treffer.
+
+<sup>3</sup> Bei höchstens 50 Prozent aller Treffer ist der Gewinn ein Gratislos.
+
+###### Art. 11 b) Vorverkauf von Losen
+
+<sup>1</sup> Lose werden frühestens drei Monate vor Beginn des Unterhaltungsanlasses verkauft.
+
+###### Art. 12 c) Berichterstattung
+
+<sup>1</sup> Die Veranstalterin oder der Veranstalter einer bewilligungspflichtigen Tombola untersteht der Pflicht zur Berichterstattung nach Art. 38 Abs. 1 des Bundesgesetzes über Geldspiele vom 29. September 2017[^10].
+
+###### Art. 13 d) weitere Bestimmungen
+
+<sup>1</sup> Die Regierung kann durch Verordnung weitere Bestimmungen zur Durchführung einer Tombola erlassen. Sie kann insbesondere bestimmen:
+
+- a) wie die Lose zu gestalten sind;
+- b) während welcher Frist über das Ende des Unterhaltungsanlasses hinaus die Veranstalterin oder der Veranstalter die Gewinne zum Abholen bereithält;
+- c) ob und wie die Spielregeln der Tombola am Veranstaltungsort bekannt gemacht werden.
+
+<sup>2</sup> Werden verbreitet Missbräuche festgestellt, kann die Regierung durch Verordnung:
+
+- a) bestimmen, dass Lose nur in der politischen Gemeinde verkauft werden dürfen, in welcher der Unterhaltungsanlass durchgeführt wird;
+- b) den Vorverkauf von Losen einschränken oder untersagen;
+- c) der Veranstalterin und dem Veranstalter vorschreiben, dass die Gewinne am Unterhaltungsanlass übergeben werden;
+- d) die Veranstalterin und den Veranstalter von nicht-bewilligungspflichtigen Tombolas der Pflicht zur Berichterstattung nach Art. 12 dieses Erlasses unterstellen.
+
+### (1.2.b.) b) Lottoveranstaltungen
+
+###### Art. 14 Begriff
+
+<sup>1</sup> Eine Lottoveranstaltung ist eine Kleinlotterie, bei der:
+
+- a) mittels eines Zufallsverfahrens Zahlen aus einer fortlaufenden Reihe ganzzahliger Zahlen von 1 bis n ausgewählt werden;
+- b) die Spielerinnen und Spieler mit Einsatzkarten spielen, die eine bestimmte Anzahl Zahlen aus der fortlaufenden Reihe nach Bst. a dieser Bestimmung enthalten;
+- c) diejenige Einsatzkarte einen Gewinn ergibt, auf der die ausgewählten Zahlen mit den Zahlen auf der Einsatzkarte ganz oder teilweise übereinstimmen;
+- d) die Auswahl der Zahlen nach Bst. a dieser Bestimmung und die Ermittlung der Gewinne unmittelbar aufeinander erfolgt und an derselben Örtlichkeit vorgenommen wird.
+
+###### Art. 15 Durchführung a) Gewinnquote und -übergabe
+
+<sup>1</sup> Der Gesamtwert der Gewinne beträgt über alle Spieldurchgänge der Lottoveranstaltung gemessen mindestens 50 Prozent der Summe aller getätigten Einsätze.
+
+<sup>2</sup> Gratis-Einsatzkarten sind als Gewinn nicht zulässig.
+
+<sup>3</sup> Die Gewinne werden unmittelbar an der Lottoveranstaltung übergeben.
+
+###### Art. 16 b) Spielregeln
+
+<sup>1</sup> Die Veranstalterin oder der Veranstalter informiert die Spielerinnen und Spieler vor Beginn des Verkaufs von Einsatzkarten über die Spielregeln.
+
+###### Art. 17 c) Anzahl
+
+<sup>1</sup> Je Veranstalterin oder Veranstalter sind höchstens zwei Lottoveranstaltungen je Kalenderjahr erlaubt.
+
+<sup>2</sup> Je Örtlichkeit sind höchstens zehn Lottoveranstaltungen je Kalenderjahr erlaubt. Ausgenommen sind Räumlichkeiten von öffentlichen Gemeinwesen.
+
+###### Art. 18 Sachgemässe Anwendung der Bestimmungen über Tombolas
+
+<sup>1</sup> Art. 7 bis 13 dieses Erlasses werden sachgemäss angewendet, soweit die Bestimmungen über Lottoveranstaltungen nicht ausdrücklich davon abweichen.
+
+<sup>2</sup> Die Lottoveranstaltung gilt als Unterhaltungsanlass nach Art. 7 Bst. a dieses Erlasses.
+
+###### Art. 19 Weitere Bestimmungen
+
+<sup>1</sup> Werden verbreitet Missbräuche festgestellt, kann die Regierung zusätzlich zur sachgemässen Anwendung der Vorschriften nach Art. 13 Abs. 2 dieses Erlasses:
+
+- a) Spielregeln erlassen;
+- b) die Plansumme einer Lottoveranstaltung beschränken;
+- c) einen Höchstbetrag für den einzelnen Einsatz festlegen;
+- d) die Bewilligungspflicht verschärfen.
+
+### (1.2.c.) c) Übrige Kleinlotterien
+
+###### Art. 20 Begriff und Geltung
+
+<sup>1</sup> Die Bestimmungen dieses Abschnitts gelten für Kleinlotterien, die keine Tombola oder Lottoveranstaltung sind.
+
+###### Art. 21 Bewilligungsvoraussetzungen
+
+<sup>1</sup> Neben den Voraussetzungen der Bundesgesetzgebung über Geldspiele[^11] gelten folgende Bewilligungsvoraussetzungen:
+
+- a) der Reingewinn wird zur Finanzierung eines gemeinnützigen Anlasses verwendet;
+- b) die Kleinlotterie und der daraus finanzierte Anlass werden von einem Verein oder einer gemeinnützigen Stiftung durchgeführt;
+- c) die Veranstalterin oder der Veranstalter erhält für den Anlass keine Beiträge aus einem Fonds, der aus Reingewinnen von Grossspielen nach Art. 3 Bst. e des Bundesgesetzes über Geldspiele vom 29. September 2017[^12] gespiesen wird. Diese Voraussetzung gilt nicht für eine Kleinlotterie, welche die Veranstalterin oder der Veranstalter selber organisiert und durchführt.
+
+<sup>2</sup> Dient die Kleinlotterie nicht zur Finanzierung eines gemeinnützigen Anlasses, verwendet die Veranstalterin oder der Veranstalter den Reingewinn vollumfänglich für einen gemeinnützigen Zweck.
+
+###### Art. 22 Durchführung
+
+<sup>1</sup> Die Regierung kann durch Verordnung Vorschriften erlassen, die eine sichere und transparente Durchführung von Kleinlotterien sowie den Schutz vor exzessivem Geldspiel, Kriminalität und Geldwäscherei sicherstellen.
+
+<sup>2</sup> Sie kann insbesondere vorschreiben, dass:
+
+- a) die Ziehung öffentlich durchgeführt und öffentlich beurkundet wird;
+- b) das Ergebnis der Ziehung im Amtsblatt veröffentlicht wird;
+- c) der Gewinnplan den Käuferinnen und Käufern von Losen bekannt gemacht wird.
+
+###### Art. 23 Rechtsanspruch
+
+<sup>1</sup> Es besteht kein Rechtsanspruch auf eine Bewilligung für die Durchführung einer Kleinlotterie, die dem Kontingent nach Art. 4 der Interkantonalen Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen vom 20. Mai 2019[^13] untersteht.
+
+## (1.3.) 3. Lokale Sportwetten
+
+###### Art. 24 Bewilligungsvoraussetzungen
+
+<sup>1</sup> Neben den Voraussetzungen der Bundesgesetzgebung über Geldspiele[^14] gelten für lokale Sportwetten folgende Bewilligungsvoraussetzungen:
+
+- a) Der Gesamtwert der Gewinne aus einer Wette beträgt mindestens 70 Prozent der Summe aller Einsätze für diese Wette.
+- b) Der einzelne Einsatz beträgt höchstens Fr. 20.– je Wette.
+- c) Das Sportereignis findet an einer öffentlich zugänglichen Örtlichkeit statt.
+
+<sup>2</sup> Die lokale Sportwette ist nicht zulässig an einem Sportereignis oder auf einen Wettkampf, an dem mehrheitlich Minderjährige teilnehmen.
+
+<sup>3</sup> Je Sportereignis erhält nur eine Veranstalterin oder ein Veranstalter eine Bewilligung.
+
+## (1.4.) 4. Kleine Pokerturniere
+
+###### Art. 25 Erkennen von Spielsucht
+
+<sup>1</sup> Wer regelmässig kleine Pokerturniere durchführt oder regelmässig gewerbsmässig Räumlichkeiten für kleine Pokerturniere zur Verfügung stellt, verfügt über Personal, das im Erkennen von Spielerinnen und Spielern mit Anzeichen von Spielsucht angemessen geschult ist.
+
+<sup>2</sup> Die Veranstalterin oder der Veranstalter sorgt dafür, dass eine geschulte Person nach Abs. 1 dieser Bestimmung während der ganzen Dauer des Turniers vor Ort anwesend ist.
+
+# (2.) II. Schlussbestimmungen
+
+###### Art. 26 Strafbestimmungen a) Übertretungen
+
+<sup>1</sup> Die Veranstalterin oder der Veranstalter wird mit Busse bis zu Fr. 50'000.– bestraft, wenn sie oder er:
+
+- a) eine Person, welche die Altersgrenze nach Art. 1 dieses Erlasses nicht erreicht hat, an einem bewilligungspflichtigen Kleinspiel teilnehmen lässt;
+- b) der Aufsichtsbehörde nicht unentgeltlich Zutritt zur Spielveranstaltung gewährt;
+- c) bei der Durchführung einer Tombola oder Lottoveranstaltung gegen Art. 10, Art. 15 oder Art. 17 dieses Erlasses verstösst;
+- d) den Reingewinn aus einer Kleinlotterie nicht zweckgemäss verwendet;
+- e) gegen eine Bestimmung in der Verordnung der Regierung verstösst, wenn die Verordnung einen Verstoss gegen die Bestimmung ausdrücklich als strafbar bezeichnet.
+
+###### Art. 27 b) gemeinsame Bestimmungen
+
+<sup>1</sup> Versuch und Gehilfenschaft sind strafbar.
+
+<sup>2</sup> Juristische Personen haften solidarisch für Bussen und Kosten, die ihren Organen oder Hilfspersonen auferlegt werden. Im Verfahren stehen ihnen die gleichen Rechte wie den Beschuldigten zu.
+
+###### Art. 28 Übergangsbestimmungen
+
+<sup>1</sup> Die Bewilligung und Durchführung eines Kleinspiels nach Art. 3 Bst. f des Bundesgesetzes über Geldspiele vom 29. September 2017[^15] richtet sich nach dem bisherigen Recht, wenn das Kleinspiel bei Vollzugsbeginn dieses Erlasses bereits bewilligt oder das Bewilligungsverfahren hängig ist. Vorbehalten bleibt Abs. 2 dieser Bestimmung.
+
+<sup>2</sup> Kleinspiele, die ganz oder teilweise nach dem 1. Januar 2021 durchgeführt werden, unterstehen den Bestimmungen des vorliegenden Erlasses und des Bundesgesetzes über Geldspiele vom 29. September 2017[^16].
+
+nGS 2020-066
 
 # \* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 31–12 | 21.06.1937 | 21.06.1937 |
-| Art. 1, Abs. 1 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
-| Art. 2, Abs. 2 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
-| Art. 4 | geändert | 31–27 | 09.11.1995 | *keine Angabe* |
+| Erlass | Grunderlass | 2020-066 | 21.04.2020 | 01.11.2020 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
-| 21.06.1937 | 21.06.1937 | Erlass | Grunderlass | 31–12 |
-| 09.11.1995 | *keine Angabe* | Art. 1, Abs. 1 | geändert | 31–27 |
-| 09.11.1995 | *keine Angabe* | Art. 2, Abs. 2 | geändert | 31–27 |
-| 09.11.1995 | *keine Angabe* | Art. 4 | geändert | 31–27 |
+| 21.04.2020 | 01.11.2020 | Erlass | Grunderlass | 2020-066 |
 
-[^1]: GS14, 82.
-[^2]: ABl 1937, 335.
-[^3]: GS16, 219; bGS 2, 401; nGS 13–41. Vom Grossen Rat erlassen am 13. Mai 1937, nach unbenützter Referendumsfrist rechtsgültig geworden am 21. Juni 1937, in Vollzug ab 21. Juni 1937.
-[^4]: Finanzdepartement, Art. 24 lit. 1 GeschR, sGS 141.3.
-[^5]: Art. 3 und 5 ff. des BG betreffend die Lotterien und die gewerbsmässigen Wetten, SR 935.51; Art. 5 der eidgV dazu vom 27. Mai 1924, SR 935.511.
-[^6]: Art. 2 des BG betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
-[^7]: Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien, sGS 455.15.
-[^8]: Finanzdepartement, Art. 24 lit. 1 GeschR, sGS 141.3.
-[^9]: VV zur Gesetzgebung über die Lotterien und die gewerbsmässigen Wetten, sGS 455.11.
-[^10]: BG betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, SR 935.51.
-[^11]: GS 14, 82.
+[^1]: ABl 2019-00.004.957.
+[^2]: SR 935.5.
+[^3]: Abgekürzt EG-BGS. Vom Kantonsrat erlassen am 19. Februar 2020; nach unbenützter Referendumsfrist rechtsgültig geworden am 21. April 2020; in Vollzug ab 1. November 2020.
+[^4]: sGS 455.31.
+[^5]: SR 935.51.
+[^6]: SR 935.5.
+[^7]: SR 935.51.
+[^8]: SR 935.51.
+[^9]: SR 935.51.
+[^10]: SR 935.51.
+[^11]: SR 935.5.
+[^12]: SR 935.51.
+[^13]: sGS 455.31.
+[^14]: SR 935.5.
+[^15]: SR 935.51.
+[^16]: SR 935.51.
