@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "de"
-version: "2018-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2365/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung<br>des Kantons Wallis
 
 (KV)
 
-vom 08.03.1907 (Stand 01.02.2018)
+vom 08.03.1907 (Stand 01.11.2020)
 
 Im Namen Gottes des Allmächtigen!
 
@@ -385,7 +385,7 @@ Im Namen Gottes des Allmächtigen!
 
 <sup>1</sup> Der Grosse Rat versammelt sich von Rechts wegen:
 
-- a) zur konstituierenden Session am vierten Montag nach seiner Gesamterneuerung;
+- a) \* zur konstituierenden Session am siebten Montag nach seiner Gesamterneuerung;
 - b) \* zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten Terminen.
 - c) …
 - d) …
@@ -473,7 +473,7 @@ Im Namen Gottes des Allmächtigen!
 
 <sup>5</sup> Die frei gewordene Stelle eines Staatsrates ist nach sechzig Tagen wieder zu besetzen, insofern die Gesamterneuerung nicht innert vier Monaten erfolgt. \*
 
-<sup>6</sup> Die Wahl der Mitglieder des Staatsrates findet mittels des gleichen Listen- skrutiniums statt. Werden die Wahlverhandlungen am bestimmten Tage nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. \*
+<sup>6</sup> Die Wahl der Mitglieder des Staatsrates findet mittels des gleichen Listen- skrutiniums statt. Werden die Wahlverhandlungen am bestimmten Tage nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. \*
 
 <sup>7</sup> Hat sich im ersten Wahlgange die absolute Mehrheit nicht auf soviele Personen vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu besetzenden Sitze jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist. \*
 
@@ -786,7 +786,7 @@ Die Gesamtzahl der schweizerischen Wohnbevölkerung wird durch 130 geteilt. Der 
 
 <sup>1</sup> Die Abgeordneten auf den Ständerat werden bei der ordentlichen Gesamt- erneuerung des Nationalrates direkt vom Volke gewählt. Diese Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem. \*
 
-<sup>2</sup> Die Wahl des Ständerates findet mittels des gleichen Listenskrutiniums statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden zweiten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. \*
+<sup>2</sup> Die Wahl des Ständerates findet mittels des gleichen Listenskrutiniums statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen. In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekannt gegeben. \*
 
 <sup>3</sup> Hat sich im ersten Wahlgang die absolute Mehrheit nicht auf soviele Abgeordnete vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu wählenden Abgeordneten jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist. \*
 
@@ -1099,6 +1099,9 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | 14.06.2007 | 01.04.2008 | Art. 87 | totalrevidiert | BO/Abl. 34/2007, 13/2008 |
 | 10.03.2016 | 01.02.2018 | Art. 39 Abs. 2 | geändert | BO/Abl. 24/2016, 5/2018 |
 | 10.03.2016 | 01.02.2018 | Art. 65a | eingefügt | BO/Abl. 24/2016, 5/2018 |
+| 10.03.2016 | 01.11.2020 | Art. 44 Abs. 1, a) | geändert | RO/AGS 2019-026, 2020-084 |
+| 10.03.2016 | 01.11.2020 | Art. 52 Abs. 6 | geändert | RO/AGS 2019-026, 2020-084 |
+| 10.03.2016 | 01.11.2020 | Art. 85a Abs. 2 | geändert | RO/AGS 2019-026, 2020-084 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1138,6 +1141,7 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 43 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 43 Abs. 1 | 11.11.1920 | 07.01.1921 | geändert | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 44 | 24.10.1993 | 01.06.1994 | totalrevidiert | RO/AGS 1994 f 1, 81 \| d 1, 96 |
+| Art. 44 Abs. 1, a) | 10.03.2016 | 01.11.2020 | geändert | RO/AGS 2019-026, 2020-084 |
 | Art. 44 Abs. 1, b) | 24.09.2000 | 01.05.2002 | geändert | BO/Abl. 31/2000, 11/2002 |
 | Art. 44 Abs. 1, h) | 11.11.1920 | 07.01.1921 | aufgehoben | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 44 Abs. 1, i) | 11.11.1920 | 07.01.1921 | aufgehoben | RO/AGS 1920-1923 f 119 \| d 110 |
@@ -1159,6 +1163,7 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 52 Abs. 5 | 11.11.1920 | 07.01.1921 | eingefügt | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 Abs. 6 | 11.11.1920 | 07.01.1921 | eingefügt | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 Abs. 6 | 21.01.1996 | 01.02.1997 | geändert | RO/AGS 1997 f 1, 267 \| d 1, 277 |
+| Art. 52 Abs. 6 | 10.03.2016 | 01.11.2020 | geändert | RO/AGS 2019-026, 2020-084 |
 | Art. 52 Abs. 7 | 11.11.1920 | 07.01.1921 | eingefügt | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 Abs. 7 | 21.01.1996 | 01.02.1997 | geändert | RO/AGS 1997 f 1, 267 \| d 1, 277 |
 | Art. 52 Abs. 8 | 11.11.1920 | 07.01.1921 | eingefügt | RO/AGS 1920-1923 f 119 \| d 110 |
@@ -1218,6 +1223,7 @@ CSW RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 85a | 11.11.1920 | 07.01.1921 | eingefügt | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 85a Abs. 1 | 11.03.1934 | 06.07.1934 | geändert | RO/AGS 1934-1935 f 76 \| d 76 |
 | Art. 85a Abs. 2 | 21.01.1996 | 01.02.1997 | geändert | RO/AGS 1997 f 1, 267 \| d 1, 277 |
+| Art. 85a Abs. 2 | 10.03.2016 | 01.11.2020 | geändert | RO/AGS 2019-026, 2020-084 |
 | Art. 85a Abs. 3 | 21.01.1996 | 01.02.1997 | geändert | RO/AGS 1997 f 1, 267 \| d 1, 277 |
 | Art. 87 | 14.09.1969 | 28.10.1970 | totalrevidiert | RO/AGS 1969 f 60 \| d 61, 1970 f 138 \| d 142 |
 | Art. 87 | 14.06.2007 | 01.04.2008 | totalrevidiert | BO/Abl. 34/2007, 13/2008 |

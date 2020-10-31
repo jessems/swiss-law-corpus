@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "fr"
-version: "2018-02-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2365/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2722/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Constitution<br>du canton du Valais
 
 (Cst. cant.)
 
-du 08.03.1907 (état 01.02.2018)
+du 08.03.1907 (état 01.11.2020)
 
 Au nom de Dieu tout-puissant!
 
@@ -385,7 +385,7 @@ Au nom de Dieu tout-puissant!
 
 <sup>1</sup> Le Grand Conseil s'assemble de plein droit:
 
-- a) en session constitutive le quatrième lundi qui suit son renouvellement intégral;
+- a) \* en session constitutive le septième lundi qui suit son renouvellement intégral;
 - b) \* en sessions ordinaires, aux échéances fixées par la loi.
 - c) …
 - d) …
@@ -473,7 +473,7 @@ Au nom de Dieu tout-puissant!
 
 <sup>5</sup> Il est pourvu à toute vacance au Conseil d'Etat dans les soixante jours, à moins que le renouvellement intégral n'intervienne dans les quatre mois. \*
 
-<sup>6</sup> La nomination des membres du Conseil d'Etat a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le deuxième dimanche qui suit. Dans ce cas, le résultat de la première opération et l'avis de la reprise des opérations seront publiés immédiatement. \*
+<sup>6</sup> La nomination des membres du Conseil d'Etat a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit. Dans ce cas, le résultat de la première opération et l'avis de la reprise des opérations seront publiés immédiatement. \*
 
 <sup>7</sup> Si tous les membres à élire ne réunissent pas la majorité au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour, ceux qui ont réuni le plus grand nombre de voix, alors même qu'ils n'auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre de sièges à repourvoir correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L'élection tacite s'applique également au premier tour des scrutins de remplacement lorsqu'il n'y a qu'un seul candidat et un seul poste à repourvoir. \*
 
@@ -786,7 +786,7 @@ Le chiffre total de la population suisse de résidence est divisé par 130. Le q
 
 <sup>1</sup> Les députés au Conseil des Etats sont nommés directement par le peuple lors des élections pour le renouvellement ordinaire du Conseil national. Ces élections se font avec le système majoritaire dans tout le canton formant un seul arrondissement électoral. \*
 
-<sup>2</sup> La nomination des députés au Conseil des Etats a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le deuxième dimanche qui suit. Dans ce cas, le résultat de la première opération et l'avis de reprise des opérations seront publiés immédiatement. \*
+<sup>2</sup> La nomination des députés au Conseil des Etats a lieu par un même scrutin de liste. Si les nominations ne sont pas terminées au jour fixé pour les élections, elles seront reprises le troisième dimanche qui suit. Dans ce cas, le résultat de la première opération et l'avis de reprise des opérations seront publiés immédiatement. \*
 
 <sup>3</sup> Si tous les députés ne réunissent pas la majorité absolue au premier tour de scrutin, il est procédé à un second tour. Sont élus au second tour ceux qui ont réuni le plus grand nombre de voix, alors même qu'ils n'auraient pas obtenu la majorité absolue. Toutefois, si, au deuxième tour, le nombre de députés à élire correspond au nombre de candidats proposés, ceux-ci sont proclamés élus, sans scrutin. L'élection tacite s'applique également au premier tour des scrutins de remplacement lorsqu'il n'y a qu'un seul candidat et un seul poste à repourvoir. \*
 
@@ -1099,6 +1099,9 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | 14.06.2007 | 01.04.2008 | Art. 87 | révisé totalement | BO/Abl. 34/2007, 13/2008 |
 | 10.03.2016 | 01.02.2018 | Art. 39 al. 2 | modifié | BO/Abl. 24/2016, 5/2018 |
 | 10.03.2016 | 01.02.2018 | Art. 65a | introduit | BO/Abl. 24/2016, 5/2018 |
+| 10.03.2016 | 01.11.2020 | Art. 44 al. 1, a) | modifié | RO/AGS 2019-026, 2020-084 |
+| 10.03.2016 | 01.11.2020 | Art. 52 al. 6 | modifié | RO/AGS 2019-026, 2020-084 |
+| 10.03.2016 | 01.11.2020 | Art. 85a al. 2 | modifié | RO/AGS 2019-026, 2020-084 |
 
 # Tableau des modifications par disposition
 
@@ -1138,6 +1141,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 43 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
 | Art. 43 al. 1 | 11.11.1920 | 07.01.1921 | modifié | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 44 | 24.10.1993 | 01.06.1994 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96 |
+| Art. 44 al. 1, a) | 10.03.2016 | 01.11.2020 | modifié | RO/AGS 2019-026, 2020-084 |
 | Art. 44 al. 1, b) | 24.09.2000 | 01.05.2002 | modifié | BO/Abl. 31/2000, 11/2002 |
 | Art. 44 al. 1, h) | 11.11.1920 | 07.01.1921 | abrogé | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 44 al. 1, i) | 11.11.1920 | 07.01.1921 | abrogé | RO/AGS 1920-1923 f 119 \| d 110 |
@@ -1159,6 +1163,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 52 al. 5 | 11.11.1920 | 07.01.1921 | introduit | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 al. 6 | 11.11.1920 | 07.01.1921 | introduit | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 al. 6 | 21.01.1996 | 01.02.1997 | modifié | RO/AGS 1997 f 1, 267 \| d 1, 277 |
+| Art. 52 al. 6 | 10.03.2016 | 01.11.2020 | modifié | RO/AGS 2019-026, 2020-084 |
 | Art. 52 al. 7 | 11.11.1920 | 07.01.1921 | introduit | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 52 al. 7 | 21.01.1996 | 01.02.1997 | modifié | RO/AGS 1997 f 1, 267 \| d 1, 277 |
 | Art. 52 al. 8 | 11.11.1920 | 07.01.1921 | introduit | RO/AGS 1920-1923 f 119 \| d 110 |
@@ -1218,6 +1223,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 85a | 11.11.1920 | 07.01.1921 | introduit | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 85a al. 1 | 11.03.1934 | 06.07.1934 | modifié | RO/AGS 1934-1935 f 76 \| d 76 |
 | Art. 85a al. 2 | 21.01.1996 | 01.02.1997 | modifié | RO/AGS 1997 f 1, 267 \| d 1, 277 |
+| Art. 85a al. 2 | 10.03.2016 | 01.11.2020 | modifié | RO/AGS 2019-026, 2020-084 |
 | Art. 85a al. 3 | 21.01.1996 | 01.02.1997 | modifié | RO/AGS 1997 f 1, 267 \| d 1, 277 |
 | Art. 87 | 14.09.1969 | 28.10.1970 | révisé totalement | RO/AGS 1969 f 60 \| d 61, 1970 f 138 \| d 142 |
 | Art. 87 | 14.06.2007 | 01.04.2008 | révisé totalement | BO/Abl. 34/2007, 13/2008 |
