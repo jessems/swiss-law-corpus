@@ -3,371 +3,234 @@ jurisdiction: "NW"
 number: "654.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Binnenschifffahrt"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/64768/de"
+version: "2020-11-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/654.1/versions/784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12473"
-format: "pdf"
+format: "lexwork"
 ---
 
 654.1
-Einführungsgesetz
-zum Bundesgesetz über die Binnenschifffahrt
-(Schifffahrtsgesetz, kBSG)9
-vom 23. Februar 20001
 
-De r Landrat vo n Nid wa ld en,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 58
-Abs. 1 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt (BSG7)2,
-b e sch li e s st:
-I.
+Einführungsgesetz<br>zum Bundesgesetz über die Binnenschifffahrt \*
 
-ALLGEMEINE BESTIMMUNGEN
+(Schifffahrtsgesetz, kBSG)
 
-Art. 1
+vom 23.02.2000 (Stand 01.11.2020)
 
-Geltungsbereich
+Der Landrat von Nidwalden,
 
-Dieses Gesetz regelt die Schifffahrt im Kanton sowie die Besteuerung von Schiffen.
-1
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 58 Abs. 1 des Bundesgesetzes vom 3. Oktober 1975 über die Binnenschifffahrt (BSG)[^1], \*
 
-Vorbehalten bleiben die Bestimmungen der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee3, der Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und
-Nidwalden (Vereinbarung VSZ)8 und der Wasserrechtsgesetzgebung4.7
-2
+beschliesst:
 
-Art. 2
+# 1 Allgemeine Bestimmungen
 
-Zuständigkeiten
+###### Art. 1 Geltungsbereich
 
-Der Regierungsrat ist zuständig:
-1. zum Erlass des Verbots oder der Einschränkung der Schifffahrt und
-zur Begrenzung der Zahl der auf einem Gewässer zugelassenen
-Schiffe (Art. 3 Abs. 2 BSG2);
-2. zum Erlass von Vorschriften für Anlagen, die der Schifffahrt dienen
-(Art. 8 Abs. 1 BSG2 und Art. 160 Abs. 1 der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern
-(BSV)5);
-3. zum Erlass besonderer Vorschriften zur Gewährleistung der Sicherheit der Schifffahrt oder des Umweltschutzes (Art. 25 Abs. 3
-BSG2);
-1
+<sup>1</sup> Dieses Gesetz regelt die Schifffahrt im Kanton sowie die Besteuerung von Schiffen.
 
-Stand: 1. Januar 2016
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen der interkantonalen Vereinbarung über die Schifffahrt auf dem Vierwaldstättersee[^2], der Vereinbarung über ein Verkehrssicherheitszentrum der Kantone Obwalden und Nidwalden (Vereinbarung VSZ)[^3] und der Gewässergesetzgebung[^4]. \*
 
-1
+###### Art. 2 Zuständigkeiten
 
-654.1
-4.
+<sup>1</sup> Der Regierungsrat ist zuständig:
 
-Schifffahrtsgesetz, kBSG
+- 1. zum Erlass des Verbots oder der Einschränkung der Schifffahrt und zur Begrenzung der Zahl der auf einem Gewässer zugelassenen Schiffe (Art. 3 Abs. 2 BSG[^5]);
+- 2. zum Erlass von Vorschriften für Anlagen, die der Schifffahrt dienen (Art. 8 Abs. 1 BSG[^6] und Art. 160 Abs. 1 der eidgenössischen Verordnung über die Schifffahrt auf schweizerischen Gewässern (BSV[^7]);
+- 3. zum Erlass besonderer Vorschriften zur Gewährleistung der Sicherheit der Schifffahrt oder des Umweltschutzes (Art. 25 Abs. 3 BSG[^8]);
+- 4. zur Aufhebung der Höchstgeschwindigkeit in der äusseren Uferzone (Art. 53 Abs. 4 BSV[^9]).
 
-zur Aufhebung der Höchstgeschwindigkeit in der äusseren Uferzone (Art. 53 Abs. 4 BSV5).
+<sup>2</sup> Der Regierungsrat bezeichnet die für den Vollzug zuständigen Instanzen.
 
-Der Regierungsrat bezeichnet die für den Vollzug zuständigen Instanzen.
-2
+# 2 Ausübung der Schifffahrt
 
-II.
-Art. 3
+###### Art. 3 Zulassung
 
-AUSÜBUNG DER SCHIFFFAHRT
-Zulassung
+<sup>1</sup> Für die dauernde Verkehrszulassung eines immatrikulationspflichtigen Schiffes, das auf einem schiffbaren Gewässer des Kantons eingesetzt wird, ist der Nachweis eines anerkannten Standplatzes zu erbringen.
 
-Für die dauernde Verkehrszulassung eines immatrikulationspflichtigen
-Schiffes, das auf einem schiffbaren Gewässer des Kantons eingesetzt
-wird, ist der Nachweis eines anerkannten Standplatzes zu erbringen.
-1
+<sup>2</sup> Schiffe ohne anerkannten Standplatz sowie Schiffe mit ausserkantonalem oder ausländischem Standort können befristet zugelassen werden.
 
-Schiffe ohne anerkannten Standplatz sowie Schiffe mit ausserkantonalem oder ausländischem Standort können befristet zugelassen werden.
-2
+<sup>3</sup> Die unter kantonaler Kontrolle stehenden Schiffe dürfen nur mit Kontrollschildern in Verkehr gebracht werden.
 
-Die unter kantonaler Kontrolle stehenden Schiffe dürfen nur mit Kontrollschildern in Verkehr gebracht werden.
-3
+<sup>4</sup> Der Regierungsrat regelt die befristete Zulassung von Schiffen und die Abgabe der Kontrollschilder.
 
-Der Regierungsrat regelt die befristete Zulassung von Schiffen und
-die Abgabe der Kontrollschilder.
-4
+###### Art. 4 Standplatz
 
-Art. 4
+<sup>1</sup> Als Standplätze werden anerkannt:
 
-Standplatz
+- 1. Wasserplätze in Hafen- oder Bootssteganlagen sowie in Bootshäusern;
+- 2. Bojenfelder;
+- 3. \* Lagerplätze, die vom Regierungsrat im Rahmen von Bewilligungen für Hafen- oder Bootssteganlagen gemäss der Gewässergesetzgebung[^10] bewilligt werden;
+- 4. Lagerplätze auf Ufergrundstücken (Trockenplätze) oder auf Binnengrundstücken (Domizilplätze). Auf dem gleichen Grundstück werden im Freien höchstens zwei Lagerplätze als Standplätze anerkannt. Wird ein Grundstück zur Gewinnung zusätzlicher Lagerplätze parzelliert, werden diese als Standplätze nicht anerkannt.
 
-Als Standplätze werden anerkannt:
-1. Wasserplätze in Hafen- oder Bootssteganlagen sowie in Bootshäusern;
-2. Bojenfelder;
-3. Lagerplätze, die vom Regierungsrat im Rahmen von Bewilligungen
-für Hafen- oder Bootssteganlagen gemäss der Wasserrechtsgesetzgebung bewilligt werden;
-4. Lagerplätze auf Ufergrundstücken (Trockenplätze) oder auf Binnengrundstücken (Domizilplätze). Auf dem gleichen Grundstück
-werden im Freien höchstens zwei Lagerplätze als Standplätze anerkannt. Wird ein Grundstück zur Gewinnung zusätzlicher Lagerplätze parzelliert, werden diese als Standplätze nicht anerkannt.
-1
+<sup>2</sup> Lagerplätze gemäss Absatz 1 Ziffer 3 und 4 werden als Standplätze nur anerkannt, sofern die Gewähr besteht, dass die Schiffe nach jedem Gebrauch aus dem Wasser genommen und auf dem bewilligten Standplatz abgestellt werden.
 
-Lagerplätze gemäss Absatz 1 Ziffer 3 und 4 werden als Standplätze
-nur anerkannt, sofern die Gewähr besteht, dass die Schiffe nach jedem
-Gebrauch aus dem Wasser genommen und auf dem bewilligten Standplatz abgestellt werden.
-2
+###### Art. 5 Sturmwarn- und Seerettungsdienst
 
-2
+<sup>1</sup> Der Kanton unterhält auf dem Vierwaldstättersee einen Sturmwarn- und Seerettungsdienst.
 
-Schifffahrtsgesetz, kBSG
+<sup>2</sup> Der Regierungsrat regelt die Einrichtung und den Betrieb.
 
-Art. 5
+<sup>3</sup> Die Rettungskosten werden der Führerin oder dem Führer, der Halterin oder dem Halter und der Eigentümerin oder dem Eigentümer des Schiffes auferlegt; sie sind solidarisch haftbar.
 
-654.1
+###### Art. 6 Amtliche Verwahrung
 
-Sturmwarn- und Seerettungsdienst
+<sup>1</sup> Auf Anordnung des Verkehrssicherheitszentrums Obwalden und Nidwalden werden durch die Kantonspolizei in Verwahrung genommen: \*
 
-Der Kanton unterhält auf dem Vierwaldstättersee einen Sturmwarnund Seerettungsdienst.
-1
+- 1. Schiffe, die ohne Zulassung im Wasser liegen;
+- 2. Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und trotz Mahnung nicht entfernt werden oder deren Halterin oder Halter und deren Eigentümerin oder Eigentümer unbekannt oder nicht erreichbar sind;
+- 3. die Schifffahrt hindernde Schiffe, die trotz Mahnung nicht entfernt werden.
 
-2
+<sup>2</sup> Wird ein verwahrtes Schiff nach erfolgter Aufforderung nicht binnen 30 Tagen abgeholt, ist dieses zu verwerten. \*
 
-Der Regierungsrat regelt die Einrichtung und den Betrieb.
+<sup>3</sup> Die Verwahrung und die Verwertung erfolgen auf Kosten und Gefahr der Schiffshalterin oder des Schiffshalters und der Eigentümerin oder des Eigentümers; sie sind solidarisch haftbar.
 
-Die Rettungskosten werden der Führerin oder dem Führer, der Halterin oder dem Halter und der Eigentümerin oder dem Eigentümer des
-Schiffes auferlegt; sie sind solidarisch haftbar.
-3
+# 3 Steuern
 
-Art. 6
+###### Art. 7 Steuerpflicht
 
-Amtliche Verwahrung
+<sup>1</sup> Für motorisierte Schiffe mit Standort im Kanton hat die Halterin oder der Halter jährlich eine Steuer zu entrichten.
 
-Auf Anordnung des Verkehrssicherheitszentrums Obwalden und Nidwalden werden durch die Kantonspolizei in Verwahrung genommen7:
-1. Schiffe, die ohne Zulassung im Wasser liegen;
-2. Schiffe, die ohne Bewilligung auf öffentlichem Grund liegen und
-trotz Mahnung nicht entfernt werden oder deren Halterin oder Halter und deren Eigentümerin oder Eigentümer unbekannt oder nicht
-erreichbar sind;
-3. die Schifffahrt hindernde Schiffe, die trotz Mahnung nicht entfernt
-werden.
-1
+###### Art. 8 Ausnahmen
 
-Wird ein verwahrtes Schiff nach erfolgter Aufforderung nicht binnen
-30 Tagen abgeholt, ist dieses zu verwerten.7
-2
+<sup>1</sup> Von der Besteuerung sind befreit:
 
-Die Verwahrung und die Verwertung erfolgen auf Kosten und Gefahr
-der Schiffshalterin oder des Schiffshalters und der Eigentümerin oder
-des Eigentümers; sie sind solidarisch haftbar.
-3
+- 1. Schiffe des Bundes und der konzessionierten Schifffahrtsunternehmen;
+- 2. Schiffe des Kantons und der Gemeinden, die ausschliesslich der Polizei, der Seerettung, der Feuerwehr oder der Fischereiaufsicht dienen;
+- 3. Schiffe mit ausserkantonalem oder ausländischem Standort, die im Kanton befristet zugelassen werden.
 
-III.
-Art. 7
+###### Art. 9 Steuerperiode
 
-STEUERN
-Steuerpflicht
+<sup>1</sup> Die Steuerperiode ist das Kalenderjahr.
 
-Für motorisierte Schiffe mit Standort im Kanton hat die Halterin oder der
-Halter jährlich eine Steuer zu entrichten.
-Art. 8
+<sup>2</sup> Wird das Schiff vor dem 31. März ausser Verkehr gesetzt, entfällt die Steuer für dieses Kalenderjahr.
 
-Ausnahmen
+<sup>3</sup> Die Hälfte der Steuer wird geschuldet, wenn die Inverkehrsetzung nach dem 31. Juli oder die Ausserverkehrsetzung zwischen dem 1. April und dem 31. Juli erfolgt.
 
-Von der Besteuerung sind befreit:
-1. Schiffe des Bundes und der konzessionierten Schifffahrtsunternehmen;
-2. Schiffe des Kantons und der Gemeinden, die ausschliesslich der
-Polizei, der Seerettung, der Feuerwehr oder der Fischereiaufsicht
-dienen;
-Stand: 1. Januar 2016
+###### Art. 10 Bemessungsgrundlagen
 
-3
+<sup>1</sup> Grundlagen für die Bemessung bilden:
 
-654.1
-3.
+- 1. die Antriebsleistung der Motoren in Kilowatt (kW);
+- 2. die Schiffslänge;
+- 3. die maximale Nutzlast bei Güterschiffen.
 
-Schiffe mit ausserkantonalem oder ausländischem Standort, die im
-Kanton befristet zugelassen werden.
+###### Art. 11 Steueransätze
 
-Art. 9
-1
+<sup>1</sup> Die jährliche Steuer beträgt für:
 
-Schifffahrtsgesetz, kBSG
+- 1. Motor- und Fahrgastschiffe sowie Segelschiffe mit Motor:
+  -  Grundtarif:
+  -  bis 5 m Länge:
+  -  bis 7 m Länge:
+  -  bis 9 m Länge:
+  -  über 9 m Länge:
+  -  Zuschlag für jedes volle oder angebrochene kW Antriebsleistung
+- 2. Güterschiffe mit Motor, je Tonne Nutzlast:
+- 3. Schiffe mit Kollektiv-Schiffsausweis: Pauschalsteuer je Kalenderjahr:
 
-Steuerperiode
+<sup>2</sup> Im Kanton immatrikulierte motorisierte Schiffe ohne anerkannten Standplatz haben einen Viertel der jährlichen Steuer, mindestens aber Fr. 35.– zu entrichten.
 
-Die Steuerperiode ist das Kalenderjahr.
+###### Art. 12 Steueranpassung
 
-Wird das Schiff vor dem 31. März ausser Verkehr gesetzt, entfällt die
-Steuer für dieses Kalenderjahr.
-2
+<sup>1</sup> Werden Veränderungen am Schiff vorgenommen, die sich auf die Höhe der Steuer auswirken, ist die Differenz anteilsmässig nachzuzahlen oder zurückzuerstatten.
 
-Die Hälfte der Steuer wird geschuldet, wenn die Inverkehrsetzung
-nach dem 31. Juli oder die Ausserverkehrsetzung zwischen dem 1. April
-und dem 31. Juli erfolgt.
-3
+###### Art. 13 Schiff- und Halterwechsel
 
-Art. 10
+<sup>1</sup> Beim Wechsel des Schiffes werden für den Rest der Steuerperiode bereits bezahlte Steuern angerechnet.
 
-Bemessungsgrundlagen
+<sup>2</sup> Bereits bezahlte Steuern werden den neuen Halterinnen und Haltern eines Schiffes nur mit schriftlicher Zustimmung der bisherigen gutgeschrieben.
 
-Grundlagen für die Bemessung bilden:
-1. die Antriebsleistung der Motoren in Kilowatt (kW);
-2. die Schiffslänge;
-3. die maximale Nutzlast bei Güterschiffen.
-Art. 11
+###### Art. 14 Wechsel in einen anderen Kanton
 
-Steueransätze
+<sup>1</sup> Wird der Standort eines Schiffes während der Steuerperiode in einen anderen Kanton verlegt, wird die Steuer anteilsmässig zurückerstattet. Die Steuerpflicht endet in diesem Fall am letzten Tag des Vormonats, in dem der Standortwechsel vorgenommen wurde.
 
-Die jährliche Steuer beträgt für:
-1. Motor- und Fahrgastschiffe sowie Segelschiffe mit Motor:
-a) Grundtarif:
-bis 5 m Länge
-Fr.
-bis 7 m Länge
-Fr.
-bis 9 m Länge
-Fr.
-über 9 m Länge
-Fr.
-b) Zuschlag für jedes volle oder angebrochene kW Antriebsleistung
-Fr.
-2. Güterschiffe mit Motor, je Tonne Nutzlast
-Fr.
-3. Schiffe mit Kollektiv-Schiffsausweis:
-Pauschalsteuer je Kalenderjahr
-Fr.
-1
+<sup>2</sup> Wird ein Schiff mit Standort im Kanton Nidwalden länger als einen Monat in einem anderen Kanton verwendet und dort besteuert, wird die Steuer anteilsmässig zurückerstattet.
 
-35.45.60.80.3.50
-2.550.-
+###### Art. 15 Erlass ergänzender Vorschriften
 
-Im Kanton immatrikulierte motorisierte Schiffe ohne anerkannten
-Standplatz haben einen Viertel der jährlichen Steuer, mindestens aber
-Fr. 35.- zu entrichten.
-2
+<sup>1</sup> Der Regierungsrat erlässt ergänzende Vorschriften, namentlich über die Veranlagung, den Bezug und die Verjährung der Steuer.
 
-Art. 12
+# 4 Gebühren, Rechtsmittel und Strafbestimmung
 
-Steueranpassung
+###### Art. 16 Verwaltungsgebühren
 
-Werden Veränderungen am Schiff vorgenommen, die sich auf die Höhe
-der Steuer auswirken, ist die Differenz anteilsmässig nachzuzahlen oder
-zurückzuerstatten.
-4
+<sup>1</sup> Für Amtshandlungen, die von der kantonalen Verwaltung im Zusammenhang mit der Schifffahrt verrichtet werden sowie für die in diesem Gesetz vorgesehenen Fälle sind Gebühren zu entrichten.
 
-Schifffahrtsgesetz, kBSG
+<sup>2</sup> Die Gebühren werden durch den Regierungsrat in einer Verordnung festgelegt.
 
-Art. 13
+###### Art. 17 \* Rechtsmittel
 
-654.1
+<sup>1</sup> Die Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz[^11].
 
-Schiff- und Halterwechsel
+<sup>2</sup> Das Einsprache- und Beschwerdeverfahren gemäss Art. 12 der Vereinbarung VSZ[^12] bleiben vorbehalten.
 
-Beim Wechsel des Schiffes werden für den Rest der Steuerperiode
-bereits bezahlte Steuern angerechnet.
-1
+###### Art. 18 Strafbestimmung
 
-Bereits bezahlte Steuern werden den neuen Halterinnen und Haltern
-eines Schiffes nur mit schriftlicher Zustimmung der bisherigen gutgeschrieben.
-2
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes oder der Vollzugsverordnung werden gestützt auf Art. 48 BSG[^13] bestraft.
 
-Art. 14
+# 5 Vollzug und Schlussbestimmungen
 
-Wechsel in einen anderen Kanton
+###### Art. 19 Vollzug
 
-Wird der Standort eines Schiffes während der Steuerperiode in einen
-anderen Kanton verlegt, wird die Steuer anteilsmässig zurückerstattet.
-Die Steuerpflicht endet in diesem Fall am letzten Tag des Vormonats, in
-dem der Standortwechsel vorgenommen wurde.
-1
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Wird ein Schiff mit Standort im Kanton Nidwalden länger als einen
-Monat in einem anderen Kanton verwendet und dort besteuert, wird die
-Steuer anteilsmässig zurückerstattet.
-2
+###### Art. 20 Aufhebung bisherigen Rechts
 
-Art. 15
+<sup>1</sup> Folgende Bestimmungen werden aufgehoben:
 
-Erlass ergänzender Vorschriften
+- 1. die Artikel 71–73 des Wasserrechtsgesetzes[^14];
+- 2. die Einführungsverordnung vom 3. Juli 1981 zum Bundesgesetz über die Binnenschifffahrt[^15].
 
-Der Regierungsrat erlässt ergänzende Vorschriften, namentlich über die
-Veranlagung, den Bezug und die Verjährung der Steuer.
-IV.
+###### Art. 21 Inkrafttreten
 
-GEBÜHREN, RECHTSMITTEL UND STRAFBESTIMMUNG
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Art. 16
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
 
-Verwaltungsgebühren
+<sup>3</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^16].
 
-Für Amtshandlungen, die von der kantonalen Verwaltung im Zusammenhang mit der Schifffahrt verrichtet werden sowie für die in diesem
-Gesetz vorgesehenen Fälle sind Gebühren zu entrichten.
-1
+A 2000, 285, 810
 
-Die Gebühren werden durch den Regierungsrat in einer Verordnung
-festgelegt.
-2
+# Änderungstabelle - Nach Beschluss
 
-Art. 17
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.02.2000 | 01.08.2000 | Erlass | Erstfassung | A 2000, 285, 810 |
+| 22.10.2008 | 01.01.2009 | Ingress | geändert | A 2008, 2103, A 2009, 2 |
+| 22.10.2008 | 01.01.2009 | Art. 6 Abs. 1 | geändert | A 2008, 2103, A 2009, 2 |
+| 22.10.2008 | 01.01.2009 | Art. 6 Abs. 2 | geändert | A 2008, 2103, A 2009, 2 |
+| 27.05.2015 | 01.01.2016 | Erlasstitel | geändert | A 2015, 881, 1338 |
+| 27.05.2015 | 01.01.2016 | Art. 17 | totalrevidiert | A 2015, 881, 1338 |
+| 12.02.2020 | 01.11.2020 | Art. 1 Abs. 2 | geändert | A 2020, 327, 2029 |
+| 12.02.2020 | 01.11.2020 | Art. 4 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
 
-Rechtsmittel9
+# Änderungstabelle - Nach Artikel
 
-Die Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz10.
-1
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.02.2000 | 01.08.2000 | Erstfassung | A 2000, 285, 810 |
+| Erlasstitel | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
+| Ingress | 22.10.2008 | 01.01.2009 | geändert | A 2008, 2103, A 2009, 2 |
+| Art. 1 Abs. 2 | 12.02.2020 | 01.11.2020 | geändert | A 2020, 327, 2029 |
+| Art. 4 Abs. 1, 3. | 12.02.2020 | 01.11.2020 | geändert | A 2020, 327, 2029 |
+| Art. 6 Abs. 1 | 22.10.2008 | 01.01.2009 | geändert | A 2008, 2103, A 2009, 2 |
+| Art. 6 Abs. 2 | 22.10.2008 | 01.01.2009 | geändert | A 2008, 2103, A 2009, 2 |
+| Art. 17 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
 
-Das Einsprache- und Beschwerdeverfahren gemäss Art. 12 der Vereinbarung VSZ8 bleiben vorbehalten.
-2
-
-Stand: 1. Januar 2016
-
-5
-
-654.1
-Art. 18
-
-Schifffahrtsgesetz, kBSG
-
-Strafbestimmung
-
-Widerhandlungen gegen Vorschriften dieses Gesetzes oder der Vollzugsverordnung werden gestützt auf Art. 48 BSG2 bestraft.
-V.
-
-VOLLZUG UND SCHLUSSBESTIMMUNGEN
-
-Art. 19
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-Art. 20
-
-Aufhebung bisherigen Rechts
-
-Folgende Bestimmungen werden aufgehoben:
-1. die Artikel 71-73 des Wasserrechtsgesetzes4;
-2. die Einführungsverordnung vom 3. Juli 1981 zum Bundesgesetz
-über die Binnenschifffahrt6.
-Art. 21
-1
-
-Inkrafttreten
-
-Dieses Gesetz untersteht dem fakultativen Referendum.
-
-Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
-aufzunehmen.
-2
-
-Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest.
-_____________________
-3
-
-1
-
-A 2000, 285, 810; in Kraft seit 1. August 2000
-SR 747.201
-3
-NG 654.2
-4
-NG 631.1
-5
-SR 747.201.1
-6
-A 1981, 818, 1114
-7
-Fassung gemäss Landratsbeschluss vom 22. Oktober 2008, A 2008, 2103, A 2009, 2; in
-Kraft seit 1. Januar 2009
-8
-NG 651.2
-9
-Fassung gemäss Landratsbeschluss vom 27. Mai 2015, A 2015, 881, 1338; in Kraft seit
-1. Januar 2016
-10
-NG 265.1
-2
-
-6
+[^1]: SR 747.201
+[^2]: NG 654.2
+[^3]: NG 651.2
+[^4]: NG 631.1
+[^5]: SR 747.201
+[^6]: SR 747.201
+[^7]: SR 747.201.1
+[^8]: SR 747.201
+[^9]: SR 747.201.1
+[^10]: NG 631.1
+[^11]: NG 265.1
+[^12]: NG 651.2
+[^13]: SR 747.201
+[^14]: NG 631.1
+[^15]: A 1981, 818, 1114
+[^16]: In Kraft seit 1. August 2000
