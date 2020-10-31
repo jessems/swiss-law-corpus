@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/128211/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection des données * (LCPD)
-du 19.02.1986 (état au 01.01.2020)
+du 19.02.1986 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -586,14 +586,14 @@ Art. 32 *
 a Canton
 1
 Le Grand Conseil élit, sur proposition du Conseil-exécutif, un délégué ou une
-déléguée à la protection des données qui dirige l’autorité de surveillance cantonale. Il veille à ce que le délégué ou la déléguée maîtrise les deux langues officielles.*1)
+déléguée à la protection des données qui dirige l’autorité de surveillance cantonale. Il veille à ce que le délégué ou la déléguée maîtrise les deux langues offi cielles.*1)
 2
 
 La période de fonction du délégué ou de la déléguée est de quatre ans.
 
 3
 
-L’autorité cantonale de surveillance est administrativement rattachée à la Direction de la justice, des affaires communales et des affaires ecclésiastiques.
+L’autorité cantonale de surveillance est administrativement rattachée à la Direction de l’intérieur et de la justice. *
 Art. 33
 
 b Communes et autres collectivités de droit communal, Eglises
@@ -1038,6 +1038,7 @@ Décision
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
 
 152.04
 Entrée en vigueur
@@ -1049,6 +1050,7 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Elément
 
@@ -1064,6 +1066,7 @@ Art. 33
 Art. 33 al. 1
 Art. 33a al. 5
 Art. 37 al. 3
+Art. 32 al. 3
 
 introduit
 introduit
@@ -1073,6 +1076,7 @@ titre modifié
 modifié
 modifié
 modifié
+modifié
 
 18-062
 18-062
@@ -1082,6 +1086,7 @@ modifié
 18-062
 18-062
 18-062
+20-091
 
 152.04
 
@@ -1137,12 +1142,12 @@ Art. 27
 Art. 30
 Art. 31
 Art. 32
+Art. 32 al. 3
 Art. 33
 Art. 33 al. 1
 Art. 33a
 Art. 33a al. 5
 Art. 33b
-Art. 34
 
 première version
 modifié
@@ -1182,12 +1187,12 @@ modifié
 15.03.1995
 31.03.2008
 31.03.2008
+02.09.2020
 21.03.2018
 21.03.2018
 31.03.2008
 21.03.2018
 11.06.2009
-31.03.2008
 
 01.12.2008
 01.01.2020
@@ -1221,12 +1226,12 @@ modifié
 01.01.1997
 01.12.2008
 01.12.2008
+01.11.2020
 01.01.2020
 01.01.2020
 01.12.2008
 01.01.2020
 01.04.2011
-01.12.2008
 
 modifié
 modifié
@@ -1260,12 +1265,12 @@ abrogé
 abrogé
 modifié
 modifié
+modifié
 titre modifié
 modifié
 introduit
 modifié
 introduit
-modifié
 
 08-102
 18-062
@@ -1299,12 +1304,12 @@ modifié
 95-65
 08-102
 08-102
+20-091
 18-062
 18-062
 08-102
 18-062
 09-147
-08-102
 
 19
 
@@ -1314,6 +1319,7 @@ Elément
 
 Décision
 
+Art. 34
 Art. 35
 Art. 35 al. 3
 Art. 35 al. 4
@@ -1323,6 +1329,7 @@ Art. 37 al. 1
 Art. 37 al. 3
 Art. 38
 
+31.03.2008
 31.03.2008
 31.03.2008
 31.03.2008
@@ -1337,6 +1344,7 @@ Entrée en vigueur
 01.12.2008
 01.12.2008
 01.12.2008
+01.12.2008
 01.01.2003
 01.12.2008
 01.01.2020
@@ -1346,6 +1354,7 @@ Modification
 
 Référence ROB
 
+modifié
 titre modifié
 modifié
 modifié
@@ -1355,6 +1364,7 @@ modifié
 modifié
 modifié
 
+08-102
 08-102
 08-102
 08-102

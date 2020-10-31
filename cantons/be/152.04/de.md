@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.04"
 title: "Datenschutzgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/128211/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22859"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 152.04
 
 Datenschutzgesetz * (KDSG)
-vom 19.02.1986 (Stand 01.01.2020)
+vom 19.02.1986 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -557,7 +557,8 @@ Die Amtsdauer der oder des Beauftragten beträgt vier Jahre.
 
 3
 
-Die kantonale Aufsichtsstelle ist administrativ der Justiz-, Gemeinde- und Kirchendirektion zugeordnet.
+Die kantonale Aufsichtsstelle ist administrativ der Direktion für Inneres und
+Justiz zugeordnet. *
 
 1)
 
@@ -986,6 +987,7 @@ Beschluss
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
 
 16
 Inkrafttreten
@@ -995,6 +997,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
 
 Element
 Art. 25 Abs. 1, c
@@ -1003,11 +1006,13 @@ Art. 33
 Art. 33 Abs. 1
 Art. 33a Abs. 5
 Art. 37 Abs. 3
+Art. 32 Abs. 3
 
 Änderung
 eingefügt
 eingefügt
 Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -1019,6 +1024,7 @@ BAG-Fundstelle
 18-062
 18-062
 18-062
+20-091
 
 17
 
@@ -1060,6 +1066,7 @@ Art. 27
 Art. 30
 Art. 31
 Art. 32
+Art. 32 Abs. 3
 Art. 33
 Art. 33 Abs. 1
 Art. 33a
@@ -1067,7 +1074,6 @@ Art. 33a Abs. 5
 Art. 33b
 Art. 34
 Art. 35
-Art. 35 Abs. 3
 
 Beschluss
 19.02.1986
@@ -1104,12 +1110,12 @@ Beschluss
 15.03.1995
 31.03.2008
 31.03.2008
+02.09.2020
 21.03.2018
 21.03.2018
 31.03.2008
 21.03.2018
 11.06.2009
-31.03.2008
 31.03.2008
 31.03.2008
 
@@ -1148,12 +1154,12 @@ Inkrafttreten
 01.01.1997
 01.12.2008
 01.12.2008
+01.11.2020
 01.01.2020
 01.01.2020
 01.12.2008
 01.01.2020
 01.04.2011
-01.12.2008
 01.12.2008
 01.12.2008
 
@@ -1192,6 +1198,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -1199,7 +1206,6 @@ geändert
 eingefügt
 geändert
 Titel geändert
-geändert
 
 BAG-Fundstelle
 1986 d 108 | f 112
@@ -1236,6 +1242,7 @@ BAG-Fundstelle
 95-65
 08-102
 08-102
+20-091
 18-062
 18-062
 08-102
@@ -1243,10 +1250,10 @@ BAG-Fundstelle
 09-147
 08-102
 08-102
-08-102
 
 152.04
 Element
+Art. 35 Abs. 3
 Art. 35 Abs. 4
 Art. 35 Abs. 5
 Art. 36a
@@ -1258,12 +1265,14 @@ Art. 38
 Beschluss
 31.03.2008
 31.03.2008
+31.03.2008
 05.06.2002
 31.03.2008
 21.03.2018
 31.03.2008
 
 Inkrafttreten
+01.12.2008
 01.12.2008
 01.12.2008
 01.01.2003
@@ -1273,6 +1282,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1280,6 +1290,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+08-102
 08-102
 08-102
 02-69
