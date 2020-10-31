@@ -4,407 +4,210 @@ sr: "531.44"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/285"
 title: "Verordnung vom 14. Juni 2002 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe"
 lang: "de"
-version: "2017-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20170601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-285-20170601-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/285/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2002-285-20201101-de-xml-6.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Verbürgung von Darlehen
-zur Finanzierung schweizerischer Hochseeschiffe
-
 531.44
 
-vom 14. Juni 2002 (Stand am 1. Juni 2017)
+Verordnung<br>über die Verbürgung von Darlehen <br>zur Finanzierung schweizerischer Hochseeschiffe
+
+vom 14. Juni 2002 (Stand am 1. November 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 27, 36, 37 Absatz 5 und 57 Absatz 1
-des Landesversorgungsgesetzes vom 17. Juni 20161,2
+
+gestützt auf die Artikel 27, 36, 37 Absatz 5 und 57 Absatz 1 <br>des Landesversorgungsgesetzes vom 17. Juni 2016[^1],[^2]
+
 verordnet:
 
-Art. 1
+###### Art. 1 Grundsatz
 
-Grundsatz
+<sup>1</sup>
 
-1 Der Bund kann im Rahmen der bewilligten Kredite Bürgschaften zur Finanzierung
+Der Bund kann im Rahmen der bewilligten Kredite Bürgschaften zur Finanzierung von Hochseeschiffen gewähren, wenn:
 
-von Hochseeschiffen gewähren, wenn:
-a.
+- a. ein Schiff für die wirtschaftliche Landesversorgung von Interesse ist und in deren Dienst gestellt werden kann;
+- b. der Erwerber oder Eigentümer eines Schiffs (Schiffseigner) in ordentlicher Weise an der Seeschifffahrt teilnimmt und einen zweckmässigen Betrieb des Schiffs gewährleistet;
+- c. die Organe des Schiffseigners und des Reeders über die erforderliche fachliche und persönliche Eignung zur Führung eines Schiffsbetriebs verfügen.
 
-ein Schiff für die wirtschaftliche Landesversorgung von Interesse ist und in
-deren Dienst gestellt werden kann;
+<sup>2</sup>
 
-b.
+Keine Bürgschaften werden gewährt:
 
-der Erwerber oder Eigentümer eines Schiffs (Schiffseigner) in ordentlicher
-Weise an der Seeschifffahrt teilnimmt und einen zweckmässigen Betrieb des
-Schiffs gewährleistet;
+- a. zur Refinanzierung von Schiffen, die vor dem 3. Juni 2002 bereits unter Schweizer Flagge registriert waren;
+- b. wenn Zweifel an einem langfristigen Betrieb unter Schweizer Flagge bestehen;
+- c. wenn ein Schiff vorwiegend aus andern Gründen erworben wird als zum operationellen Betrieb des Frachtgeschäfts;
+- d. wenn Zweifel bestehen, ob die Voraussetzungen für die erforderlichen internationalen Zertifizierungen erfüllt werden können.
 
-c.
+###### Art. 2 Anforderungen an die Schiffe
 
-die Organe des Schiffseigners und des Reeders über die erforderliche fachliche und persönliche Eignung zur Führung eines Schiffsbetriebs verfügen.
+<sup>1</sup>
 
-2 Keine Bürgschaften werden gewährt:
+Bürgschaften werden nur für Schiffe gewährt, die:
 
-a.
+- a. in der Lage sind, den Atlantik zu überqueren sowie den Panama- und den Suezkanal zu durchfahren;
+- b. über genügend Bunker- und Trinkwasserkapazität sowie über ausreichende Lagerungsmöglichkeiten für Lebensmittel und Ersatzteile verfügen;
+- c. mit modernen Navigations- und Kommunikationsmitteln ausgerüstet sind;
+- d. weniger als acht Jahre alt sind.
 
-zur Refinanzierung von Schiffen, die vor dem 3. Juni 2002 bereits unter
-Schweizer Flagge registriert waren;
+<sup>2</sup> Für Schiffe, die mehr als acht Jahre alt sind, werden Bürgschaften nur erteilt, wenn sie für die wirtschaftliche Landesversorgung von besonderem Interesse sind.
 
-b.
+###### Art. 3 Umfang der Bürgschaft
 
-wenn Zweifel an einem langfristigen Betrieb unter Schweizer Flagge bestehen;
+<sup>1</sup> Die vom Bund verbürgten Darlehen dürfen 85 Prozent der Bau- oder Erwerbskosten zuzüglich eines Jahreszinses je Schiffseinheit nicht übersteigen.
 
-c.
+<sup>2</sup> Typ, Alter und Zustand des Schiffs sowie die finanziellen und wirtschaftlichen Risiken sind angemessen zu berücksichtigen.
 
-wenn ein Schiff vorwiegend aus andern Gründen erworben wird als zum
-operationellen Betrieb des Frachtgeschäfts;
+###### Art. 4 Bürgschaftsgesuch
 
-d.
+<sup>1</sup> Schiffseigner, die beabsichtigen, ein vom Bund verbürgtes Darlehen aufzunehmen, haben dem Bundesamt für wirtschaftliche Landesversorgung (BWL) ein Bürgschaftsgesuch einzureichen. Die Gesuche werden in der Reihenfolge ihres Einganges, nach Massgabe ihrer Vollständigkeit und nach den vom BWL festgelegten Prioritäten bezüglich der Flottenzusammensetzung behandelt.
 
-wenn Zweifel bestehen, ob die Voraussetzungen für die erforderlichen internationalen Zertifizierungen erfüllt werden können.
+<sup>2</sup> Bei der Einreichung des Gesuchs ist der Nachweis zu erbringen, dass der Darlehensnehmer die Bestimmungen des Seeschiffahrtsgesetzes vom 23. September 1953[^3] über die Eintragung der Einheit im Register der schweizerischen Seeschiffe erfüllt oder erfüllen wird.
 
-Art. 2
+<sup>3</sup>
 
-Anforderungen an die Schiffe
+Dem Gesuch sind folgende Dokumente beizulegen:
 
-1 Bürgschaften werden nur für Schiffe gewährt, die:
+- a. eine Beschreibung des Schiffs und ein Schiffsplan (General- und Kapazitätsplan);
+- b. ein Nachweis über die Bau- oder Erwerbskosten;
+- c. bei bestehenden Eignergesellschaften die letzte Jahresrechnung des Darlehensnehmers mit einem Bericht der Revisionsstelle, bei neuen Gesellschaften eine Eröffnungsbilanz, ein beglaubigter Auszug aus dem Handelsregister sowie die Gesellschaftsstatuten;
+- d. eine prospektive Kapitalflussrechnung für die gesamte Dauer der anbegehrten Bürgschaft;
+- e. ein Entwurf des Darlehensvertrags, aus dem die gewünschte Bürgschaftshöhe und -dauer ersichtlich ist;
+- f. eine Darstellung des beabsichtigten Einsatzes des Schiffs;
+- g. eine Darstellung über die Organisation der Eignergesellschaft und der Reederei.
 
-a.
+<sup>4</sup> Das BWL kann von sich aus auf Kosten des Gesuchstellers weitere zweckmässige Unterlagen einfordern und Abklärungen treffen oder treffen lassen, so insbesondere, wenn Zweifel am Zustand des Schiffs, an der Herkunft der Eigenmittel oder an der Befähigung der verantwortlichen Organe zum Führen der Eignergesellschaft oder der Reederei bestehen. Der Gesuchsteller hat das BWL in seinem Gesuch zu ermächtigen, solche Abklärungen auch bei Dritten vorzunehmen oder vornehmen zu lassen.
 
-in der Lage sind, den Atlantik zu überqueren sowie den Panama- und den
-Suezkanal zu durchfahren;
+###### Art. 5 Entscheid über die Bürgschaftsgewährung
 
-AS 2002 1921
-1
-SR 531
-2
-Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3179).
+<sup>1</sup> Nach Prüfung der Unterlagen teilt das BWL dem Gesuchsteller das Ergebnis sowie seinen Entscheid mit und gibt ihm bekannt, unter welchen Bedingungen und Auflagen es gegebenenfalls zum Abschluss eines Bürgschaftsvertrags bereit ist.
 
-1
+<sup>2</sup> Bei seinem Entscheid berücksichtigt das BWL die Interessen der Landesversorgung, insbesondere die Eignung des Schiffs, dessen Wirtschaftlichkeit, die fachliche und persönliche Eignung des Schiffseigners, des Reeders und deren Organe.
 
-531.44
-b.
-
-Wirtschaftliche Landesversorgung
-
-über genügend Bunker- und Trinkwasserkapazität sowie über ausreichende
-Lagerungsmöglichkeiten für Lebensmittel und Ersatzteile verfügen;
-
-c.
-
-mit modernen Navigations- und Kommunikationsmitteln ausgerüstet sind;
-
-d.
-
-weniger als acht Jahre alt sind.
-
-2 Für Schiffe, die mehr als acht Jahre alt sind, werden Bürgschaften nur erteilt, wenn
-
-sie für die wirtschaftliche Landesversorgung von besonderem Interesse sind.
-Art. 3
-
-Umfang der Bürgschaft
-
-1 Die vom Bund verbürgten Darlehen dürfen 85 Prozent der Bau- oder Erwerbskos-
-
-ten zuzüglich eines Jahreszinses je Schiffseinheit nicht übersteigen.
-2 Typ, Alter und Zustand des Schiffs sowie die finanziellen und wirtschaftlichen
-
-Risiken sind angemessen zu berücksichtigen.
-Art. 4
-
-Bürgschaftsgesuch
-
-1 Schiffseigner, die beabsichtigen, ein vom Bund verbürgtes Darlehen aufzunehmen,
-
-haben dem Bundesamt für wirtschaftliche Landesversorgung (BWL) ein Bürgschaftsgesuch einzureichen. Die Gesuche werden in der Reihenfolge ihres Einganges, nach Massgabe ihrer Vollständigkeit und nach den vom BWL festgelegten
-Prioritäten bezüglich der Flottenzusammensetzung behandelt.
-2 Bei der Einreichung des Gesuchs ist der Nachweis zu erbringen, dass der Darle-
-
-hensnehmer die Bestimmungen des Seeschiffahrtsgesetzes vom 23. September
-19533 über die Eintragung der Einheit im Register der schweizerischen Seeschiffe
-erfüllt oder erfüllen wird.
-3 Dem Gesuch sind folgende Dokumente beizulegen:
-
-3
-
-2
-
-a.
-
-eine Beschreibung des Schiffs und ein Schiffsplan (General- und Kapazitätsplan);
-
-b.
-
-ein Nachweis über die Bau- oder Erwerbskosten;
-
-c.
-
-bei bestehenden Eignergesellschaften die letzte Jahresrechnung des Darlehensnehmers mit einem Bericht der Revisionsstelle, bei neuen Gesellschaften eine Eröffnungsbilanz, ein beglaubigter Auszug aus dem Handelsregister
-sowie die Gesellschaftsstatuten;
-
-d.
-
-eine prospektive Kapitalflussrechnung für die gesamte Dauer der anbegehrten Bürgschaft;
-
-e.
-
-ein Entwurf des Darlehensvertrags, aus dem die gewünschte Bürgschaftshöhe und -dauer ersichtlich ist;
-
-f.
-
-eine Darstellung des beabsichtigten Einsatzes des Schiffs;
-
-g.
-
-eine Darstellung über die Organisation der Eignergesellschaft und der Reederei.
-
-SR 747.30
-
-Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe. V
-
-531.44
-
-4 Das BWL kann von sich aus auf Kosten des Gesuchstellers weitere zweckmässige
-
-Unterlagen einfordern und Abklärungen treffen oder treffen lassen, so insbesondere,
-wenn Zweifel am Zustand des Schiffs, an der Herkunft der Eigenmittel oder an der
-Befähigung der verantwortlichen Organe zum Führen der Eignergesellschaft oder
-der Reederei bestehen. Der Gesuchsteller hat das BWL in seinem Gesuch zu ermächtigen, solche Abklärungen auch bei Dritten vorzunehmen oder vornehmen zu
-lassen.
-Art. 5
-
-Entscheid über die Bürgschaftsgewährung
-
-1 Nach Prüfung der Unterlagen teilt das BWL dem Gesuchsteller das Ergebnis sowie
-
-seinen Entscheid mit und gibt ihm bekannt, unter welchen Bedingungen und Auflagen es gegebenenfalls zum Abschluss eines Bürgschaftsvertrags bereit ist.
-2 Bei seinem Entscheid berücksichtigt das BWL die Interessen der Landesversor-
-
-gung, insbesondere die Eignung des Schiffs, dessen Wirtschaftlichkeit, die fachliche
-und persönliche Eignung des Schiffseigners, des Reeders und deren Organe.
-Art. 6
-
-Dokumente
+###### Art. 6 Dokumente
 
 Wird dem Gesuch entsprochen, sind dem BWL vor Abschluss des Bürgschaftsvertrages folgende Dokumente einzureichen:
-a.
 
-der rechtsgültig unterzeichnete Darlehensvertrag;
+- a. der rechtsgültig unterzeichnete Darlehensvertrag;
+- b. die Bestätigung des Schweizerischen Seeschiffsregisteramtes über die vollzogene oder angemeldete Registrierung des Schiffs im Register der schweizerischen Seeschiffe;
+- c. die rechtsgültig unterzeichnete Schiffsverschreibung;
+- d. die Klassifikationsdokumente;
+- e. Kopien der Policen der Schiffsversicherungen.
 
-b.
+###### Art. 7 Sicherheiten des Bundes
 
-die Bestätigung des Schweizerischen Seeschiffsregisteramtes über die vollzogene oder angemeldete Registrierung des Schiffs im Register der schweizerischen Seeschiffe;
+Der Gesuchsteller hat dem Bund für die Übernahme des Bürgschaftsrisikos auf eigene Kosten ein angemessenes Pfandrecht am Schiff einzuräumen und alle Ansprüche aus den üblichen Schiffsversicherungen abzutreten, sofern nicht der Darlehensgeber mit Zustimmung des Bundes sich diese Sicherheiten hat einräumen lassen.
 
-c.
+###### Art. 8 Inhalt des Bürgschaftsvertrages und Verpflichtung des Bundes
 
-die rechtsgültig unterzeichnete Schiffsverschreibung;
+<sup>1</sup> Der Bund kann durch öffentlichrechtlichen Bürgschaftsvertrag die Haftung für die Rückzahlung des Restbetrags des Darlehens am Ende der Laufzeit sowie für höchstens einen Jahreszins übernehmen, sobald das Darlehen ausbezahlt und das Schiff im Register der schweizerischen Seeschiffe registriert worden ist.[^4]
 
-d.
+<sup>2</sup> Er kann einfache oder solidarische Bürgschaften gewähren. Solidarische Bürgschaften werden nur gewährt, wenn der Darlehensgeber einen günstigeren Zins als bei der einfachen Bürgschaft einräumt.
 
-die Klassifikationsdokumente;
+<sup>3</sup> Bürgschaftsverträge können für Darlehen in schweizerischer, amerikanischer, englischer oder japanischer Währung sowie in Euro abgeschlossen werden. Eine Verbürgung von Darlehen in anderen Währungen ist nur ausnahmsweise zulässig.
 
-e.
+<sup>4</sup> Die Bürgschaftssumme ist auch bei Fremdwährungsdarlehen in Schweizer Franken anzugeben.
 
-Kopien der Policen der Schiffsversicherungen.
+<sup>5</sup> Ist dem Darlehensgeber an Stelle des Bundes ein Pfandrecht eingeräumt worden, so ist eine Pfandverwertung nur mit Zustimmung des Bürgen zulässig. Verweigert der Bund die Zustimmung, so leistet er gleichzeitig die verbürgte Zahlung.
 
-Art. 7
+<sup>6</sup> Der Bürge kann die Verwertung des Pfandes verlangen, bevor er selbst belangt wird.
 
-Sicherheiten des Bundes
+<sup>7</sup> Im Übrigen sind die Bestimmungen des Obligationenrechts[^5] über die Bürgschaft (Art. 492 ff.) sinngemäss anwendbar.
 
-Der Gesuchsteller hat dem Bund für die Übernahme des Bürgschaftsrisikos auf eigene Kosten ein angemessenes Pfandrecht am Schiff einzuräumen und alle Ansprüche
-aus den üblichen Schiffsversicherungen abzutreten, sofern nicht der Darlehensgeber
-mit Zustimmung des Bundes sich diese Sicherheiten hat einräumen lassen.
-Art. 8
+###### Art. 9 Verpflichtung des Darlehensgebers
 
-Inhalt des Bürgschaftsvertrages und Verpflichtung des Bundes
+<sup>1</sup> Darlehensgeber, die vom Bund verbürgte Darlehen gewähren, haben sich dem Bund gegenüber zu verpflichten, die Kreditgesuche nach den bankenüblichen Kriterien zu überprüfen und die Rückzahlung der gewährten Darlehen zu überwachen. Sie haben dem Bund jede erfolgte Rückzahlung umgehend schriftlich anzuzeigen.
 
-1 Der Bund kann durch öffentlichrechtlichen Bürgschaftsvertrag die Haftung für die
+<sup>1bis</sup> Der Bund kann zum Schutz seiner finanziellen Interessen den Darlehensgeber verpflichten, die unternehmerischen Tätigkeiten des Darlehnsnehmers besonders zu überwachen und darauf Einfluss zu nehmen.[^6]
 
-Rückzahlung des Restbetrags des Darlehens am Ende der Laufzeit sowie für höchstens einen Jahreszins übernehmen, sobald das Darlehen ausbezahlt und das Schiff im
-Register der schweizerischen Seeschiffe registriert worden ist.4
+<sup>2</sup> Wird die Kreditwürdigkeit des Darlehensnehmers zweifelhaft, so ist das BWL unverzüglich zu verständigen. Unterlässt der Darlehensgeber die rechtzeitige Meldung, so haftet er für allen daraus entstandenen Schaden.
 
-4
+###### Art. 10 Laufzeit
 
-Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+<sup>1</sup> Die Laufzeit der Bürgschaft wird vom BWL auf Grund von Typ, Alter und Zustand des Schiffs festgesetzt. Bei Neubauten beträgt sie höchstens 15 Jahre.
 
-3
+<sup>2</sup> Bei der Finanzierung von Schiffen, die bereits in Betrieb sind, wird die Laufzeit angemessen verkürzt.
 
-531.44
+<sup>3</sup> Das BWL kann zum Schutz der finanziellen Interessen des Bundes die Laufzeit im Rahmen der wirtschaftlichen Lebensdauer des Schiffs ausnahmsweise angemessen verlängern.[^7]
 
-Wirtschaftliche Landesversorgung
+###### Art. 11 Ersatz und Auswechslung
 
-2 Er kann einfache oder solidarische Bürgschaften gewähren. Solidarische Bürg-
+<sup>1</sup> Schiffe, für deren Finanzierung der Bund eine Bürgschaft eingegangen ist, dürfen vor Ablauf der Hälfte der Laufzeit nur nach Zustimmung des BWL veräussert werden. Der Schiffseigner muss das Darlehen vollständig zurückzahlen und sich verpflichten, das verkaufte Schiff innerhalb von zwei Jahren durch andere Einheiten zu ersetzen. Das BWL kann die Frist erstrecken oder ausnahmsweise auf eine Ersatzbeschaffung verzichten.
 
-schaften werden nur gewährt, wenn der Darlehensgeber einen günstigeren Zins als
-bei der einfachen Bürgschaft einräumt.
-3 Bürgschaftsverträge
+<sup>2</sup> Der Schiffseigner ist berechtigt, während der Laufzeit der Bürgschaft das Schiff gegen eine andere Einheit auszuwechseln, sofern die Stellung des Bundes als Bürge dadurch nicht verschlechtert wird. Der Austausch muss vom BWL genehmigt werden.
 
-können für Darlehen in schweizerischer, amerikanischer,
-englischer oder japanischer Währung sowie in Euro abgeschlossen werden. Eine
-Verbürgung von Darlehen in anderen Währungen ist nur ausnahmsweise zulässig.
+###### Art. 11a[^8] Flaggenwechsel
 
-4 Die Bürgschaftssumme ist auch bei Fremdwährungsdarlehen in Schweizer Franken
+<sup>1</sup> Schiffe, für deren Finanzierung der Bund eine Bürgschaft eingegangen ist, können bei einer Schwarzlistung der Schweizer Flagge unter einer geeigneten ausländischen Flagge betrieben werden.
 
-anzugeben.
-5 Ist dem Darlehensgeber an Stelle des Bundes ein Pfandrecht eingeräumt worden,
+<sup>2</sup> Als geeignet gelten ausländische Flaggen, die einen wirtschaftlichen Betrieb und eine Indienststellung des Schiffs zugunsten der wirtschaftlichen Landesversorgung zulassen.
 
-so ist eine Pfandverwertung nur mit Zustimmung des Bürgen zulässig. Verweigert
-der Bund die Zustimmung, so leistet er gleichzeitig die verbürgte Zahlung.
-6 Der Bürge kann die Verwertung des Pfandes verlangen, bevor er selbst belangt
+<sup>3</sup>
 
-wird.
-7 Im Übrigen sind die Bestimmungen des Obligationenrechts5 über die Bürgschaft
+Das BWL kann Gesuche um einen Flaggenwechsel bewilligen, wenn namentlich die folgenden Voraussetzungen erfüllt sind:
 
-(Art. 492 ff.) sinngemäss anwendbar.
-Art. 9
+- a. Die Schwarzlistung steht unmittelbar bevor.
+- b. Die Möglichkeit der Indienststellung des Schiffs zugunsten der wirtschaftlichen Landesversorgung ist weiterhin gewährleistet.
+- c. Die Sicherheiten des Bundes nach Artikel 7, namentlich das Pfandrecht am Schiff, sind nicht beeinträchtigt.
 
-Verpflichtung des Darlehensgebers
+<sup>4</sup> Es kann die Bewilligung befristen oder mit Auflagen verbinden. Zusätzlich kann es den Schiffseigner verpflichten, einen Sicherstellungsvertrag abzuschliessen.
 
-1 Darlehensgeber, die vom Bund verbürgte Darlehen gewähren, haben sich dem
+<sup>5</sup> Die Streichung des Schiffs im Register der schweizerischen Seeschiffe erfolgt nach Artikel 36 des Seeschifffahrtsgesetzes vom 23. September 1953[^9].
 
-Bund gegenüber zu verpflichten, die Kreditgesuche nach den bankenüblichen Kriterien zu überprüfen und die Rückzahlung der gewährten Darlehen zu überwachen.
-Sie haben dem Bund jede erfolgte Rückzahlung umgehend schriftlich anzuzeigen.
-1bis Der Bund kann zum Schutz seiner finanziellen Interessen den Darlehensgeber
-verpflichten, die unternehmerischen Tätigkeiten des Darlehnsnehmers besonders zu
-überwachen und darauf Einfluss zu nehmen.6
-2 Wird die Kreditwürdigkeit des Darlehensnehmers zweifelhaft, so ist das BWL
+###### Art. 12[^10] Wiederbenützung amortisierter Bürgschaftsmittel
 
-unverzüglich zu verständigen. Unterlässt der Darlehensgeber die rechtzeitige Meldung, so haftet er für allen daraus entstandenen Schaden.
-Art. 10
+<sup>1</sup> Hat ein Eigner mindestens die Hälfte eines verbürgten Darlehens für ein Schiff amortisiert, so kann das BWL die Wiederbeanspruchung der entsprechenden Bürgschaftsmittel nach Massgabe dieser Verordnung für die Finanzierung anderer Schiffe bewilligen.
 
-Laufzeit
+<sup>2</sup> Es kann zum Schutz der finanziellen Interessen des Bundes die Wiederbeanspruchung der Bürgschaftsmittel für das gleiche Schiff gestatten.
 
-1 Die Laufzeit der Bürgschaft wird vom BWL auf Grund von Typ, Alter und Zu-
+###### Art. 13 Auskunftspflicht und Inspektion
 
-stand des Schiffs festgesetzt. Bei Neubauten beträgt sie höchstens 15 Jahre.
-2 Bei der Finanzierung von Schiffen, die bereits in Betrieb sind, wird die Laufzeit
+<sup>1</sup> Schiffseigner, die ein verbürgtes Darlehen erhalten haben, müssen dem BWL innerhalb der Fristen des Obligationenrechts[^11] die Jahresrechnungen mit Bericht der Revisionsstelle einreichen. Das BWL kann jederzeit weitere Unterlagen zur Beurteilung der finanziellen und wirtschaftlichen Lage des Eigners verlangen und den Eigner zudem verpflichten, Massnahmen zum Schutz der finanziellen Interessen des Bundes, wie namentlich Sanierungsmassnahmen, zu treffen.[^12]
 
-angemessen verkürzt.
-3 Das BWL kann zum Schutz der finanziellen Interessen des Bundes die Laufzeit im
+<sup>2</sup> Das BWL ist berechtigt, Schiffe, die mit Hilfe einer Bürgschaft finanziert werden sollen oder finanziert worden sind, jederzeit auf Kosten des Eigners zu inspizieren. Es koordiniert seine Inspektionen mit denjenigen des Schweizerischen Seeschifffahrtsamtes.
 
-Rahmen der wirtschaftlichen Lebensdauer des Schiffs ausnahmsweise angemessen
-verlängern.7
+###### Art. 14[^13] Pflicht zur Übernahme von Sicherheitsausrüstungen
 
-5
-6
-7
+Der Fachbereich Logistik kann Schiffseigner, die ein verbürgtes Darlehen erhalten haben, dazu verpflichten, Sicherheitsausrüstungen des Bundes für Schiff und Personal an Bord zu nehmen.
 
-4
+###### Art. 15 Vollzug
 
-SR 220
-Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
-Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+<sup>1</sup> Das BWL vollzieht diese Verordnung.
 
-Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe. V
+<sup>2</sup> Es meldet der Eidgenössischen Finanzverwaltung jede Verbürgung und jede Darlehensrückzahlung.
 
-Art. 11
+###### Art. 16 Aufhebung bisherigen Rechts
 
-531.44
+Die Verordnung vom 24. Juni 1992[^14] über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe wird aufgehoben.
 
-Ersatz und Auswechslung
+###### Art. 17 Übergangsbestimmungen
 
-1 Schiffe, für deren Finanzierung der Bund eine Bürgschaft eingegangen ist, dürfen
+Für Bürgschaften, die nach den Bestimmungen der Verordnung vom 24. Juni 1992[^15] über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe gewährt worden sind, gilt weiterhin das alte Recht.
 
-vor Ablauf der Hälfte der Laufzeit nur nach Zustimmung des BWL veräussert werden. Der Schiffseigner muss das Darlehen vollständig zurückzahlen und sich verpflichten, das verkaufte Schiff innerhalb von zwei Jahren durch andere Einheiten zu
-ersetzen. Das BWL kann die Frist erstrecken oder ausnahmsweise auf eine Ersatzbeschaffung verzichten.
-2 Der Schiffseigner ist berechtigt, während der Laufzeit der Bürgschaft das Schiff
+###### Art. 17a[^16] Übergangsbestimmungen zur Änderung vom 1. Juli 2015
 
-gegen eine andere Einheit auszuwechseln, sofern die Stellung des Bundes als Bürge
-dadurch nicht verschlechtert wird. Der Austausch muss vom BWL genehmigt werden.
-Art. 128
+<sup>1</sup> Für am 1. Juli 2015 um 18 Uhr bereits bestehende Bürgschaften gilt unter Vorbehalt von Absatz 2 weiterhin das bisherige Recht.
 
-Wiederbenützung amortisierter Bürgschaftsmittel
+<sup>2</sup> Die Artikel 9 Absatz 1<sup>bis</sup>, 10 Absatz 3, 12 Absatz 2 und 13 Absatz 1 gelten auch für bestehende Bürgschaften.
 
-1 Hat ein Eigner mindestens die Hälfte eines verbürgten Darlehens für ein Schiff
-
-amortisiert, so kann das BWL die Wiederbeanspruchung der entsprechenden Bürgschaftsmittel nach Massgabe dieser Verordnung für die Finanzierung anderer Schiffe
-bewilligen.
-2 Es
-
-kann zum Schutz der finanziellen Interessen des Bundes die Wiederbeanspruchung der Bürgschaftsmittel für das gleiche Schiff gestatten.
-Art. 13
-
-Auskunftspflicht und Inspektion
-
-1 Schiffseigner,
-
-die ein verbürgtes Darlehen erhalten haben, müssen dem BWL
-innerhalb der Fristen des Obligationenrechts9 die Jahresrechnungen mit Bericht der
-Revisionsstelle einreichen. Das BWL kann jederzeit weitere Unterlagen zur Beurteilung der finanziellen und wirtschaftlichen Lage des Eigners verlangen und den
-Eigner zudem verpflichten, Massnahmen zum Schutz der finanziellen Interessen des
-Bundes, wie namentlich Sanierungsmassnahmen, zu treffen.10
-
-2 Das BWL ist berechtigt, Schiffe, die mit Hilfe einer Bürgschaft finanziert werden
-
-sollen oder finanziert worden sind, jederzeit auf Kosten des Eigners zu inspizieren.
-Es koordiniert seine Inspektionen mit denjenigen des Schweizerischen Seeschifffahrtsamtes.
-Art. 1411
-
-Pflicht zur Übernahme von Sicherheitsausrüstungen
-
-Der Fachbereich Logistik kann Schiffseigner, die ein verbürgtes Darlehen erhalten
-haben, dazu verpflichten, Sicherheitsausrüstungen des Bundes für Schiff und Personal an Bord zu nehmen.
-
-8
-9
-10
-11
-
-Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
-SR 220
-Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
-Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017
-(AS 2017 3179).
-
-5
-
-531.44
-Art. 15
-
-Wirtschaftliche Landesversorgung
-
-Vollzug
-
-1 Das BWL vollzieht diese Verordnung.
-2 Es meldet der Eidgenössischen Finanzverwaltung jede Verbürgung und jede Dar-
-
-lehensrückzahlung.
-Art. 16
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 24. Juni 199212 über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe wird aufgehoben.
-Art. 17
-
-Übergangsbestimmungen
-
-Für Bürgschaften, die nach den Bestimmungen der Verordnung vom 24. Juni 199213
-über die Verbürgung von Darlehen zur Finanzierung schweizerischer Hochseeschiffe gewährt worden sind, gilt weiterhin das alte Recht.
-Art. 17a14
-
-Übergangsbestimmungen zur Änderung vom 1. Juli 2015
-
-1 Für am 1. Juli 2015 um 18 Uhr bereits bestehende Bürgschaften gilt unter Vorbe-
-
-halt von Absatz 2 weiterhin das bisherige Recht.
-2 Die Artikel 9 Absatz 1bis, 10 Absatz 3, 12 Absatz 2 und 13 Absatz 1 gelten auch
-
-für bestehende Bürgschaften.
-Art. 18
-
-Inkrafttreten
+###### Art. 18 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
-12
-13
-14
-
-6
-
-[AS 1992 1333]
-[AS 1992 1333]
-Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^1]: SR 531
+[^2]: Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3179).
+[^3]: SR 747.30
+[^4]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^5]: SR 220
+[^6]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^7]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^8]: Eingefügt durch Ziff. I der V vom 11. September 2020, in Kraft seit 1. November 2020 (AS 2020 3909).
+[^9]: SR 747.30
+[^10]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^11]: SR 220
+[^12]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
+[^13]: Fassung gemäss Ziff. I 4 der V vom 10. Mai 2017, in Kraft seit 1. Juni 2017 (AS 2017 3179).
+[^14]: [AS 1992 1333]
+[^15]: [AS 1992 1333]
+[^16]: Eingefügt durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Juli 2015 (AS 2015 2255).
