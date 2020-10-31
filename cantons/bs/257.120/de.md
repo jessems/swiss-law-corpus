@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.120"
 title: "Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.120/versions/4110/show_as_json"
+version: "2020-11-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.120/versions/6276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3222"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft
 
-Vom 28. Juni 2016 (Stand 1. Juli 2016)
+Vom 28. Juni 2016 (Stand 1. November 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -100,7 +100,7 @@ beschliesst:
 
 ###### § 5
 
-<sup>1</sup> Der Stab umfasst das Sekretariat, die Ressorts Personelles und Logistik, Kasse und Rechnungswesen, Information und Kommunikation, Aus- und Weiterbildung, Informatikcenter mit IT-Ermittlung.
+<sup>1</sup> Der Stab umfasst das Sekretariat, die Ressorts Personelles und Logistik, Kasse und Rechnungswesen, Information und Kommunikation, Aus- und Weiterbildung sowie Informatik. \*
 
 # 5. Die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte, die Leitende Jugendanwältin oder der Leitende Jugendanwalt
 
@@ -410,7 +410,7 @@ auf Verlangen Rechtsschutz gewähren.
 
 Schlussbestimmung
 
-Dieses Verordnung ist zu publizieren; sie wird am 1. Juli 2016 wirksam.[^5] Auf den gleichen Zeitipunkt wird die Verordnung über die Zuammensetzung, Organisation und Befugnisse der Staatsanwaltschaft vom 22. November 2011 aufgehoben. Die Änderung der[^6] Verordnung über das Informatiksystem der Staatsanwaltschaft wird am 1. Februar 2017 wirksam.[^7]
+Diese Verordnung ist zu publizieren; sie wird am 1. Juli 2016 wirksam.[^5] Auf den gleichen Zeitpunkt wird die Verordnung über die Zusammensetzung, Organisation und Befugnisse der Staatsanwaltschaft vom 22. November 2011 aufgehoben. Die Änderung der[^6] Verordnung über das Informatiksystem der Staatsanwaltschaft wird am 1. Februar 2017 wirksam.[^7]
 
 KB 02.07.2016
 
@@ -419,12 +419,14 @@ KB 02.07.2016
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 28.06.2016 | 01.07.2016 | Erlass | Erstfassung | KB 02.07.2016 |
+| 13.10.2020 | 01.11.2020 | § 5 Abs. 1 | geändert | KB 17.10.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2016 | 01.07.2016 | Erstfassung | KB 02.07.2016 |
+| § 5 Abs. 1 | 13.10.2020 | 01.11.2020 | geändert | KB 17.10.2020 |
 
 [^1]: SR 312.0
 [^2]: SG 257.100
