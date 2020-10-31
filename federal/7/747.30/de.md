@@ -5,4191 +5,2067 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407"
 title: "Bundesgesetz vom 23. September 1953 über die Seeschifffahrt unter der Schweizer Flagge (Seeschifffahrtsgesetz)"
 short: "SSG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1305_1395_1407/20201101/de/xml/fedlex-data-admin-ch-eli-cc-1956-1305_1395_1407-20201101-de-xml-3.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Seeschifffahrt unter der Schweizer Flagge
-
 747.30
+
+Bundesgesetz <br>über die Seeschifffahrt unter der Schweizer Flagge
 
 (Seeschifffahrtsgesetz)
-vom 23. September 1953 (Stand am 1. Januar 2020)
+
+vom 23. September 1953 (Stand am 1. November 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 87 und 122 der Bundesverfassung1,2
-nach Einsicht in eine Botschaft des Bundesrates vom 22. Februar 19523,
+
+gestützt auf die Artikel 87 und 122 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 22. Februar 1952[^3],
+
 beschliesst:
 
-Erster Titel: Allgemeine Ordnung und Behörden
-Erster Abschnitt: Allgemeine Grundsätze
-Art. 1
-Schweizerisches
-Recht und
-Völkerrecht
-
-Die Seeschifffahrt unter der Schweizer Flagge4 untersteht dem
-schweizerischen Recht, soweit dies mit den Grundsätzen des Völkerrechts vereinbar ist.
-Art. 2
-
-Schweizerische
-Seeschiffe
+# Erster Titel: Allgemeine Ordnung und Behörden
 
-1 Schweizerische Seeschiffe sind die im Register der schweizerischen
+## Erster Abschnitt: Allgemeine Grundsätze
 
-Seeschiffe eingetragenen Schiffe.
-2 Einziger Registerhafen der schweizerischen Seeschiffe ist Basel.5
+### Schweizerisches Recht und <br>Völkerrecht
 
-Art. 3
-Schweizer
-Flagge zur See
+###### Art. 1
 
-1 Die
+Die Seeschifffahrt unter der Schweizer Flagge[^4] untersteht dem schweizerischen Recht, soweit dies mit den Grundsätzen des Völkerrechts vereinbar ist.
 
-Schweizer Flagge darf nur von schweizerischen Seeschiffen
-geführt werden; die schweizerischen Seeschiffe führen ausschliesslich
-die Schweizer Flagge.
+### Schweizerische Seeschiffe
 
-2 Für Form, Farbe und Grössenverhältnisse ist das in Anhang I abge-
+###### Art. 2
 
-bildete Muster massgebend.6
+<sup>1</sup> Schweizerische Seeschiffe sind die im Register der schweizerischen Seeschiffe eingetragenen Schiffe.
 
-AS 1956 1305
-1
-SR 101
-2
-Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in
-Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
-3
-BBl 1952 I 253
-4
-Bezeichnung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717). Diese Änd. ist im ganzen Erlass berücksichtigt.
-5
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-6
-Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in
-Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+<sup>2</sup> Einziger Registerhafen der schweizerischen Seeschiffe ist Basel.[^5]
 
-1
+### Schweizer <br>Flagge zur See
 
-747.30
+###### Art. 3
 
-Schifffahrt
+<sup>1</sup> Die Schweizer Flagge darf nur von schweizerischen Seeschiffen geführt werden; die schweizerischen Seeschiffe führen ausschliesslich die Schweizer Flagge.
 
-Art. 4
-Geltungsbereich
-des schweizerischen Rechts
+<sup>2</sup> Für Form, Farbe und Grössenverhältnisse ist das in Anhang I abgebildete Muster massgebend.[^6]
 
-1 Auf hoher See gilt an Bord schweizerischer Seeschiffe ausschliess-
+### Geltungsbereich des schweizerischen Rechts
 
-lich schweizerisches Bundesrecht. In Territorialgewässern gilt an Bord
-schweizerischer Seeschiffe schweizerisches Bundesrecht, soweit nicht
-der Uferstaat sein Recht zwingend anwendbar erklärt. In gleichem
-Umfang gilt bei einem Schiffbruch schweizerisches Recht für die
-Überlebenden.
-2 Strafbare Handlungen im Sinne des Strafgesetzbuches7 und anderer
-bundesrechtlicher Strafbestimmungen, die an Bord eines schweizerischen Seeschiffes begangen worden sind, unterstehen jedoch dem
-schweizerischen Recht ohne Rücksicht auf den Ort, wo sich das Schiff
-im Zeitpunkt der Begehung der Tat befunden hat.
-3 Die Strafbestimmungen dieses Gesetzes finden Anwendung unab-
+###### Art. 4
 
-hängig davon, ob die Tat im Ausland oder in der Schweiz begangen
-wurde.
-4 Der Täter wird in der Schweiz nicht bestraft:
+<sup>1</sup> Auf hoher See gilt an Bord schweizerischer Seeschiffe ausschliesslich schweizerisches Bundesrecht. In Territorialgewässern gilt an Bord schweizerischer Seeschiffe schweizerisches Bundesrecht, soweit nicht der Uferstaat sein Recht zwingend anwendbar erklärt. In gleichem Umfang gilt bei einem Schiffbruch schweizerisches Recht für die Überlebenden.
 
-–
+<sup>2</sup> Strafbare Handlungen im Sinne des Strafgesetzbuches[^7] und anderer bundesrechtlicher Strafbestimmungen, die an Bord eines schweizerischen Seeschiffes begangen worden sind, unterstehen jedoch dem schweizerischen Recht ohne Rücksicht auf den Ort, wo sich das Schiff im Zeitpunkt der Begehung der Tat befunden hat.
 
-wenn er im Ausland wegen des Verbrechens oder Vergehens
-endgültig freigesprochen wurde;
+<sup>3</sup> Die Strafbestimmungen dieses Gesetzes finden Anwendung unabhängig davon, ob die Tat im Ausland oder in der Schweiz begangen wurde.
 
-–
+<sup>4</sup>
 
-wenn die Strafe, zu der er im Ausland wegen der gleichen Tat
-verurteilt wurde, vollzogen, erlassen oder verjährt ist.
+Der Täter wird in der Schweiz nicht bestraft:
 
-Wurde die Strafe im Ausland nur teilweise vollzogen, so wird der
-vollzogene Teil angerechnet.
-Art. 4a8
-Selbstständiger
-Abschluss
-internationaler
-Übereinkommen
-durch den
-Bundesrat
+- – wenn er im Ausland wegen des Verbrechens oder Vergehens endgültig freigesprochen wurde;
+- – wenn die Strafe, zu der er im Ausland wegen der gleichen Tat verurteilt wurde, vollzogen, erlassen oder verjährt ist.
 
-1 Der Bundesrat kann internationale Übereinkommen, die im Rahmen
+Wurde die Strafe im Ausland nur teilweise vollzogen, so wird der vollzogene Teil angerechnet.
 
-der Internationalen Seeschifffahrtsorganisation angenommen wurden,
-abschliessen über:
-a.
+### Selbstständiger Abschluss internationaler Übereinkommen durch den Bundesrat
 
-die Verhütung und Bekämpfung der Meeresverschmutzung
-durch Schiffe;
+###### Art. 4a[^8]
 
-b.
+<sup>1</sup>
 
-die Sicherheit der Schiffsbesatzungen;
+Der Bundesrat kann internationale Übereinkommen, die im Rahmen der Internationalen Seeschifffahrtsorganisation angenommen wurden, abschliessen über:
 
-c.
+- a. die Verhütung und Bekämpfung der Meeresverschmutzung durch Schiffe;
+- b. die Sicherheit der Schiffsbesatzungen;
+- c. die Verhütung von Havarien;
+- d. Such- und Rettungsmassnahmen bei Seenot.
 
-die Verhütung von Havarien;
+<sup>2</sup> Vor dem Abschluss eines internationalen Übereinkommens hört er die interessierten Kreise an.
 
-d.
+### Verordnungen des Bundesrates
 
-Such- und Rettungsmassnahmen bei Seenot.
+###### Art. 5
 
-2 Vor dem Abschluss eines internationalen Übereinkommens hört er
+<sup>1</sup> Der Bundesrat erlässt die erforderlichen Vollzugsvorschriften zu diesem Gesetz.
 
-die interessierten Kreise an.
+<sup>2</sup> Der Bundesrat kann ergänzende Bestimmungen erlassen, falls sich diese aus den für die Seeschifffahrt unter der Schweizer Flagge geltenden internationalen Übereinkommen oder international vereinbarten Regeln ergeben.
 
-7
-8
+<sup>3</sup> Ändern sich die Einheitsbeträge oder die Rechnungseinheiten für die Haftungsbeschränkung in internationalen Übereinkommen, oder treten wesentliche und dauernde Veränderungen der Bewertungs- oder Berechnungsgrundlagen ein, so kann der Bundesrat die Haftungseinheitsbeträge (Art. 49, 105, 118 und 126) herabsetzen oder erhöhen oder in anderen Rechnungseinheiten festsetzen und das Verfahren zur Umrechnung in die Landeswährung regeln.[^9]
 
-2
+### Ausser-<br>ordentliche Massnahmen
 
-SR 311.0
-Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 20. Aug. 2013
-(AS 2013 2323; BBl 2012 8639).
+###### Art. 6
 
-Seeschifffahrtsgesetz
+<sup>1</sup> Der Bundesrat kann alle geeigneten Massnahmen treffen, welche erforderlich sind, um zu verhindern, dass durch die Führung der Schweizer Flagge zur See die Sicherheit oder die Neutralität der Eidgenossenschaft gefährdet wird oder internationale Schwierigkeiten entstehen.[^10]
 
-747.30
+<sup>2</sup> Zu diesem Zwecke kann der Bundesrat insbesondere schweizerische Seeschiffe gegen angemessene Entschädigung requirieren oder enteignen. Streitigkeiten über die Höhe der Entschädigung entscheidet das Bundesgericht als einzige Instanz.
 
-Art. 5
-Verordnungen
-des Bundesrates
+<sup>3</sup> Ergreift der Bundesrat andere Massnahmen, so kann er je nach den Umständen eine Entschädigung festsetzen, wenn infolge dieser Massnahmen die Seeschiffe nicht anderweitig nutzbringend verwendet werden können, und wenn ein wesentlicher Schaden entstanden ist; die Entschädigung ist dem Schiffseigentümer, Reeder oder Seefrachtführer auszurichten.
 
-1 Der Bundesrat erlässt die erforderlichen Vollzugsvorschriften zu die-
+### Rechtsanwendung durch den Richter
 
-sem Gesetz.
-2 Der Bundesrat kann ergänzende Bestimmungen erlassen, falls sich
+###### Art. 7
 
-diese aus den für die Seeschifffahrt unter der Schweizer Flagge geltenden internationalen Übereinkommen oder international vereinbarten
-Regeln ergeben.
-3 Ändern sich die Einheitsbeträge oder die Rechnungseinheiten für die
+<sup>1</sup> Kann der Bundesgesetzgebung, insbesondere diesem Gesetz und den als anwendbar erklärten Bestimmungen internationaler Übereinkommen keine Vorschrift entnommen werden, so entscheidet der Richter nach den allgemein anerkannten Grundsätzen des Seerechts und, wo solche fehlen, nach der Regel, die er als Gesetzgeber aufstellen würde, wobei er Gesetzgebung und Gewohnheit, Wissenschaft und Rechtsprechung der seefahrenden Staaten berücksichtigt.
 
-Haftungsbeschränkung in internationalen Übereinkommen, oder treten
-wesentliche und dauernde Veränderungen der Bewertungs- oder Berechnungsgrundlagen ein, so kann der Bundesrat die Haftungseinheitsbeträge (Art. 49, 105, 118 und 126) herabsetzen oder erhöhen oder in
-anderen Rechnungseinheiten festsetzen und das Verfahren zur Umrechnung in die Landeswährung regeln.9
-Art. 6
-Ausserordentliche
-Massnahmen
+<sup>2</sup> Dem Richter steht die freie Beweiswürdigung zu; ihr unterliegen auch die Eintragungen des Kapitäns in Tagebüchern, Registern, Protokollen und Berichten.
 
-1 Der Bundesrat kann alle geeigneten Massnahmen treffen, welche
+## Zweiter Abschnitt: Die Behördenorganisation
 
-erforderlich sind, um zu verhindern, dass durch die Führung der
-Schweizer Flagge zur See die Sicherheit oder die Neutralität der
-Eidgenossenschaft gefährdet wird oder internationale Schwierigkeiten
-entstehen.10
-2 Zu diesem Zwecke kann der Bundesrat insbesondere schweizerische
+### Aufsicht
 
-Seeschiffe gegen angemessene Entschädigung requirieren oder enteignen. Streitigkeiten über die Höhe der Entschädigung entscheidet das
-Bundesgericht als einzige Instanz.
-3 Ergreift der Bundesrat andere Massnahmen, so kann er je nach den
+###### Art. 8
 
-Umständen eine Entschädigung festsetzen, wenn infolge dieser Massnahmen die Seeschiffe nicht anderweitig nutzbringend verwendet werden können, und wenn ein wesentlicher Schaden entstanden ist; die
-Entschädigung ist dem Schiffseigentümer, Reeder oder Seefrachtführer auszurichten.
-Art. 7
-Rechtsanwendung durch den
-Richter
+<sup>1</sup> Die Seeschifffahrt unter Schweizer Flagge steht unter der Oberaufsicht des Bundesrates.
 
-9
-10
+<sup>2</sup> Die unmittelbare Aufsicht steht dem Eidgenössischen Departement für auswärtige Angelegenheiten zu, welches sie durch das Schweizerische Seeschifffahrtsamt (SSA) ausüben lässt.[^11]
 
-1 Kann der Bundesgesetzgebung, insbesondere diesem Gesetz und den
+<sup>3</sup> Das SSA[^12] hat die Bestimmungen über die Seeschifffahrt unter der Schweizer Flagge nach den Weisungen des Eidgenössischen Departements für auswärtige Angelegenheiten durchzuführen und ihre Anwendung zu überwachen. Es erstattet dem Eidgenössischen Departement für auswärtige Angelegenheiten Bericht.
 
-als anwendbar erklärten Bestimmungen internationaler Übereinkommen keine Vorschrift entnommen werden, so entscheidet der Richter
-nach den allgemein anerkannten Grundsätzen des Seerechts und, wo
-solche fehlen, nach der Regel, die er als Gesetzgeber aufstellen würde,
+### SSA
 
-Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Anhang 2 Ziff. II 4 des Landesversorgungsgesetzes vom 17. Juni 2016,
-in Kraft seit 1. Juni 2017 (AS 2017 3097; BBl 2014 7119).
+###### Art. 9
 
-3
+<sup>1</sup> Das SSA hat seinen Sitz in Basel. Es übt seine Obliegenheiten gegenüber schweizerischen Seeschiffen durch eigene Beamte oder durch die schweizerischen Konsulate aus.
 
-747.30
+<sup>2</sup> Zu diesem Zwecke kann das SSA unmittelbar mit schweizerischen Konsulaten und Konsuln sowie mit Behörden und Vertretern ausländischer Staaten verkehren.
 
-Schifffahrt
+<sup>3</sup> Die Eigentümer, Reeder und Kapitäne schweizerischer Seeschiffe sind jederzeit verpflichtet, die Auskünfte zu erteilen, die das SSA zur Ausübung seiner Obliegenheiten benötigt und verlangt. Das SSA kann Kontrollen an Bord schweizerischer Seeschiffe durchführen.
 
-wobei er Gesetzgebung und Gewohnheit, Wissenschaft und Rechtsprechung der seefahrenden Staaten berücksichtigt.
-2 Dem Richter steht die freie Beweiswürdigung zu; ihr unterliegen
+<sup>4</sup> Das SSA kann anerkannten Klassifikationsgesellschaften gewisse Aufgaben in den Bereichen der Inspektion, der Kontrolle oder der Entscheidung, namentlich diejenigen, die im Seearbeitsübereinkommen vom 23. Februar 2006[^13] vorgesehen sind, delegieren.[^14]
 
-auch die Eintragungen des Kapitäns in Tagebüchern, Registern, Protokollen und Berichten.
+### Schweizerisches Seeschiffsregisteramt
 
-Zweiter Abschnitt: Die Behördenorganisation
-Art. 8
-Aufsicht
+###### Art. 10
 
-1 Die Seeschifffahrt unter Schweizer Flagge steht unter der Oberauf-
+<sup>1</sup> Das Schweizerische Seeschiffsregisteramt hat seinen Sitz in Basel. Es führt das Register, in welchem die schweizerischen Seeschiffe und die dinglichen Rechte an solchen Schiffen eingetragen werden.
 
-sicht des Bundesrates.
-2 Die unmittelbare Aufsicht steht dem Eidgenössischen Departement
+<sup>2</sup> Auf die Einrichtung und Führung des Registers der schweizerischen Seeschiffe ist die Gesetzgebung des Bundes über das Schiffsregister sinngemäss anzuwenden, soweit dieses Gesetz oder die gestützt darauf erlassenen Verordnungen keine abweichenden Bestimmungen enthalten.[^15]
 
-für auswärtige Angelegenheiten11 zu, welches sie durch das Schweizerische Seeschifffahrtsamt ausüben lässt.
-3 Das Schweizerische Seeschifffahrtsamt hat die Bestimmungen über
+### Organisation der Ämter; Verantwortlichkeit
 
-die Seeschifffahrt unter der Schweizer Flagge nach den Weisungen
-des Eidgenössischen Departements für auswärtige Angelegenheiten
-durchzuführen und ihre Anwendung zu überwachen. Es erstattet dem
-Eidgenössischen Departement für auswärtige Angelegenheiten Bericht.
-Art. 9
-Schweizerisches
-Seeschifffahrtsamt
+###### Art. 11
 
-1 Das Schweizerische Seeschifffahrtsamt hat seinen Sitz in Basel. Es
+<sup>1</sup> Der Bundesrat bestimmt die Organisation und Amtsführung der beiden Ämter. Er erlässt den Gebührentarif für die Verrichtungen dieser Ämter und der schweizerischen Konsulate.
 
-übt seine Obliegenheiten gegenüber schweizerischen Seeschiffen
-durch eigene Beamte oder durch die schweizerischen Konsulate aus.
-2 Zu
+<sup>2</sup> Der Bund ist für jeden Schaden verantwortlich, der durch Massnahmen oder Verfügungen dieser Ämter, insbesondere aus der Führung des Registers der schweizerischen Seeschiffe, entsteht; er hat Rückgriff auf die Beamten und Angestellten, denen ein Verschulden zur Last fällt.
 
-diesem Zwecke kann das Schweizerische Seeschifffahrtsamt
-unmittelbar mit schweizerischen Konsulaten und Konsuln sowie mit
-Behörden und Vertretern ausländischer Staaten verkehren.
+### Delegation
 
-3 Die Eigentümer, Reeder und Kapitäne schweizerischer Seeschiffe
+###### Art. 12
 
-sind jederzeit verpflichtet, die Auskünfte zu erteilen, die das Schweizerische Seeschifffahrtsamt zur Ausübung seiner Obliegenheiten
-benötigt und verlangt. Das Schweizerische Seeschifffahrtsamt kann
-Kontrollen an Bord schweizerischer Seeschiffe durchführen.
-4 Das
+<sup>1</sup> Der Bundesrat kann im Einverständnis mit der Regierung des betreffenden Kantons die Geschäftsführung oder einzelne Obliegenheiten der beiden Ämter einer kantonalen Verwaltung übertragen.
 
-Schweizerische Seeschifffahrtsamt kann anerkannten Klassifikationsgesellschaften gewisse Aufgaben in den Bereichen der Inspektion, der Kontrolle oder der Entscheidung, namentlich diejenigen,
+<sup>2</sup> Für ihr Dienstverhältnis und ihre Verantwortlichkeit sind in diesem Falle die Beamten und Angestellten, soweit sie auf Grund dieses Gesetzes tätig sind, der Bundesgesetzgebung unterworfen.
 
-11
+## Dritter Abschnitt: Die Gerichtsbarkeit
 
-4
+### Verwaltungsrechtspflege
 
-Bezeichnung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717). Diese Änderung ist im ganzen Erlass berücksichtigt.
+###### Art. 13[^16]
 
-Seeschifffahrtsgesetz
+<sup>1</sup> Das Beschwerdeverfahren gegen Verfügungen des Schweizerischen Seeschifffahrtsamtes richtet sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-747.30
+<sup>2</sup> ...[^17]
 
-die im Seearbeitsübereinkommen vom 23. Februar 200612 vorgesehen
-sind, delegieren.13
-Art. 10
-Schweizerisches
-Seeschiffsregisteramt
+### Zivilrechtspflege
 
-1 Das Schweizerische Seeschiffsregisteramt hat seinen Sitz in Basel.
+###### Art. 14
 
-Es führt das Register, in welchem die schweizerischen Seeschiffe und
-die dinglichen Rechte an solchen Schiffen eingetragen werden.
-2 Auf die Einrichtung und Führung des Registers der schweizerischen
+<sup>1</sup> Ohne Rücksicht auf den Wohnsitz des Beklagten besteht für alle dinglichen Klagen in Bezug auf ein im Register der schweizerischen Seeschiffe eingetragenes Schiff der Gerichtsstand in Basel.
 
-Seeschiffe ist die Gesetzgebung des Bundes über das Schiffsregister
-sinngemäss anzuwenden, soweit dieses Gesetz oder die gestützt darauf
-erlassenen Verordnungen keine abweichenden Bestimmungen enthalten.14
-Art. 11
-Organisation der
-Ämter; Verantwortlichkeit
+<sup>2</sup> Für alle Ansprüche aus unerlaubten, an Bord eines schweizerischen Seeschiffes begangenen Handlungen sowie für alle übrigen Zivilklagen aus diesem Gesetz besteht ein Gerichtsstand in Basel, sofern kein anderer Gerichtsstand in der Schweiz gegeben ist.
 
-1 Der Bundesrat bestimmt die Organisation und Amtsführung der bei-
+<sup>3</sup> Für Klagen im Zusammenhang mit dem Verfahren auf Beschränkung der Haftung des Reeders oder der gerichtlichen Bestätigung einer Dispache bei Havarie-Grosse besteht ein Gerichtsstand in Basel.
 
-den Ämter. Er erlässt den Gebührentarif für die Verrichtungen dieser
-Ämter und der schweizerischen Konsulate.
-2 Der Bund ist für jeden Schaden verantwortlich, der durch Massnah-
+### Strafrechtspflege
 
-men oder Verfügungen dieser Ämter, insbesondere aus der Führung
-des Registers der schweizerischen Seeschiffe, entsteht; er hat Rückgriff auf die Beamten und Angestellten, denen ein Verschulden zur
-Last fällt.
-Art. 12
-Delegation
+###### Art. 15
 
-1 Der Bundesrat kann im Einverständnis mit der Regierung des betref-
+<sup>1</sup> Die an Bord eines schweizerischen Seeschiffes begangenen strafbaren Handlungen sowie die nach diesem Gesetz unter Strafe gestellten strafbaren Handlungen sind von den Behörden des Kantons Basel-Stadt zu verfolgen und zu beurteilen, sofern sie nicht der Bundesgerichtsbarkeit oder der Militärstrafgerichtsbarkeit unterliegen. Über die nach diesem Gesetz verhängten Bussen verfügt der Kanton Basel-Stadt.
 
-fenden Kantons die Geschäftsführung oder einzelne Obliegenheiten
-der beiden Ämter einer kantonalen Verwaltung übertragen.
-2 Für ihr Dienstverhältnis und ihre Verantwortlichkeit sind in diesem
+<sup>2</sup> Verzeigende Behörde bei Übertretungen dieses Gesetzes ist das SSA.
 
-Falle die Beamten und Angestellten, soweit sie auf Grund dieses
-Gesetzes tätig sind, der Bundesgesetzgebung unterworfen.
+<sup>3</sup> Die Behörden des Kantons Basel-Stadt sind verpflichtet, sämtliche auf Grund dieses Gesetzes ergangenen Strafurteile und Einstellungsbeschlüsse der Schweizerischen Bundesanwaltschaft einzusenden.
 
-12
-13
-14
+###### Art. 16[^18]
 
-SR 0.822.81
-Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+# Zweiter Titel: Die schweizerischen Seeschiffe
 
-5
+## Erster Abschnitt: Die Registrierung der Seeschiffe
 
-747.30
+### I. Voraussetzungen im Allgemeinen
 
-Schifffahrt
+###### Art. 17
 
-Dritter Abschnitt: Die Gerichtsbarkeit
-Art. 1315
-Verwaltungsrechtspflege
+<sup>1</sup> In das Register der schweizerischen Seeschiffe können nur Seeschiffe eingetragen werden, die zur gewerbsmässigen Beförderung von Personen oder Gütern oder zu einer sonstigen gewerbsmässigen Tätigkeit auf See verwendet werden oder hiefür bestimmt sind, und für welche die Bedingungen dieses Gesetzes hinsichtlich Eigentum, finanzieller Mittel, Zulassung zur Seeschifffahrt, Namengebung und Verfahren erfüllt sind.[^19]
 
-1 Das Beschwerdeverfahren gegen Verfügungen des Schweizerischen
+<sup>2</sup> Jede Eintragung und Streichung ist durch das Schweizerische Seeschiffsregisteramt im Bundesblatt und im Schweizerischen Handelsamtsblatt zu veröffentlichen.[^20]
 
-Seeschifffahrtsamtes richtet sich nach den allgemeinen Bestimmungen
-über die Bundesrechtspflege.
-2 …16
+### II. Öffentlichrechtliche <br>Körperschaften und Anstalten
 
-Art. 14
-Zivilrechtspflege
+###### Art. 18
 
-1 Ohne Rücksicht auf den Wohnsitz des Beklagten besteht für alle
+Im Register der schweizerischen Seeschiffe werden die im Eigentum des Bundes, der Kantone und der schweizerischen öffentlich-rechtlichen Körperschaften und Anstalten stehenden Seeschiffe eingetragen.
 
-dinglichen Klagen in Bezug auf ein im Register der schweizerischen
-Seeschiffe eingetragenes Schiff der Gerichtsstand in Basel.
-2 Für alle Ansprüche aus unerlaubten, an Bord eines schweizerischen
+### III. Privat-<br>rechtliche Unternehmen
 
-Seeschiffes begangenen Handlungen sowie für alle übrigen Zivilklagen aus diesem Gesetz besteht ein Gerichtsstand in Basel, sofern kein
-anderer Gerichtsstand in der Schweiz gegeben ist.
-3 Für Klagen im Zusammenhang mit dem Verfahren auf Beschrän-
+#### 1. Anspruch <br>auf Eintragung
 
-kung der Haftung des Reeders oder der gerichtlichen Bestätigung einer Dispache bei Havarie-Grosse besteht ein Gerichtsstand in Basel.
-Art. 15
-Strafrechtspflege
+###### Art. 19[^21]
 
-1 Die an Bord eines schweizerischen Seeschiffes begangenen straf-
+Im Schweizerischen Handelsregister eingetragene Einzelfirmen, Handelsgesellschaften und Genossenschaften (Unternehmen), welche die Bedingungen nach den Artikeln 20–24 erfüllen, können ihre Seeschiffe im Register der schweizerischen Seeschiffe auf ihren Namen eintragen lassen sofern sie ihren Sitz und den tatsächlichen Mittelpunkt der Geschäftstätigkeit in der Schweiz haben.
 
-baren Handlungen sowie die nach diesem Gesetz unter Strafe gestellten strafbaren Handlungen sind von den Behörden des Kantons BaselStadt zu verfolgen und zu beurteilen, sofern sie nicht der Bundesgerichtsbarkeit oder der Militärstrafgerichtsbarkeit unterliegen. Über
-die nach diesem Gesetz verhängten Bussen verfügt der Kanton BaselStadt.
-2 Verzeigende
+#### 2. Staatsangehörigkeit und Wohnsitz
 
-Behörde bei Übertretungen dieses Gesetzes ist das
-Schweizerische Seeschifffahrtsamt.
+###### Art. 20[^22]
 
-3 Die Behörden des Kantons Basel-Stadt sind verpflichtet, sämtliche
+Solange internationales Recht es nicht anders vorsieht, bestimmt der Bundesrat, welche Bedingungen die natürlichen Personen, die Inhaber einer Einzelfirma, die Gesellschafter, Kommanditäre, Aktionäre, Genossenschafter oder sonstigen Teilhaber sowie alle Geschäftsführer einer Kollektiv- oder Kommanditgesellschaft oder einer Gesellschaft mit beschränkter Haftung hinsichtlich Staatsangehörigkeit und Wohnsitz erfüllen müssen.
 
-auf Grund dieses Gesetzes ergangenen Strafurteile und Einstellungsbeschlüsse der Schweizerischen Bundesanwaltschaft einzusenden.
-Art. 1617
+#### 3. Verwaltungs- und Kontrollorgane
 
-15
-16
-17
+###### Art. 21[^23]
 
-6
+Solange internationales Recht es nicht anders vorsieht, bestimmt der Bundesrat, welche Bedingungen die Mitglieder der Verwaltung und Geschäftsführung einer Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder einer Genossenschaft sowie die mit der Kontrolle dieser Gesellschaften betrauten Personen hinsichtlich Staatsangehörigkeit und Wohnsitz erfüllen müssen.
 
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977
-(AS 1977 1323; BBl 1976 II 1181).
-Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Aufgehoben durch Anhang 1 Ziff. II 24 der Zivilprozessordnung vom 19. Dez. 2008,
-mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+#### 4. Aktien und Stammanteile
 
-Seeschifffahrtsgesetz
+###### Art. 22
 
-747.30
+<sup>1</sup> Alle Aktien müssen auf den Namen lauten. Die Gesellschaft kann, unter Einhaltung der Vorschriften des Obligationenrechts[^24], die Zustimmung zur Übertragung von Namenaktien insbesondere dann ab-lehnen, wenn der Erwerber die Bedingungen dieses Gesetzes oder der gestützt darauf erlassenen Verordnungen nicht erfüllt.[^25]
 
-Zweiter Titel: Die schweizerischen Seeschiffe
-Erster Abschnitt: Die Registrierung der Seeschiffe
-Art. 17
-I. Voraussetzungen im Allgemeinen
+<sup>2</sup> Die Mitgliedschaft bei einer Genossenschaft kann weder vererbt noch übertragen werden, auch nicht durch Übertragung von Anteilscheinen.
 
-1 In
+<sup>3</sup> Ein Pfandrecht, eine Nutzniessung oder ein sonstiges Recht an einer Aktie oder an einem Stammanteil bedürfen zu ihrer Gültigkeit der Genehmigung durch die Gesellschaft und der Eintragung in das Aktienbuch oder Anteilbuch.
 
-das Register der schweizerischen Seeschiffe können nur Seeschiffe eingetragen werden, die zur gewerbsmässigen Beförderung
-von Personen oder Gütern oder zu einer sonstigen gewerbsmässigen
-Tätigkeit auf See verwendet werden oder hiefür bestimmt sind, und
-für welche die Bedingungen dieses Gesetzes hinsichtlich Eigentum,
-finanzieller Mittel, Zulassung zur Seeschifffahrt, Namengebung und
-Verfahren erfüllt sind.18
+#### 5. Beteiligte <br>Gesellschaften und Gläubiger
 
-2 Jede Eintragung und Streichung ist durch das Schweizerische See-
+###### Art. 23[^26]
 
-schiffsregisteramt im Bundesblatt und im Schweizerischen Handelsamtsblatt zu veröffentlichen.19
-Art. 18
-II. Öffentlichrechtliche
-Körperschaften
-und Anstalten
+Der Bundesrat bestimmt im Sinne der Artikel 20 und 21, welche Bedingungen Handelsgesellschaften oder juristische Personen erfüllen müssen, die
 
-Im Register der schweizerischen Seeschiffe werden die im Eigentum
-des Bundes, der Kantone und der schweizerischen öffentlich-rechtlichen Körperschaften und Anstalten stehenden Seeschiffe eingetragen.
-Art. 1920
+- a. als Gesellschafter, Kommanditäre, Aktionäre, Genossenschafter oder sonstige Teilhaber an Unternehmen der schweizerischen Schiffseigentümer beteiligt sind;
+- b. als Gläubiger investierter Mittel schweizerischer Herkunft, als Nutzniesser oder in anderer Weise an Unternehmen berechtigt sind;
+- c. das Amt als Kontrollstelle ausüben.
 
-III. Privatrechtliche Unternehmen
-1. Anspruch
-auf Eintragung
+#### 6. Finanzielle Mittel
 
-Im Schweizerischen Handelsregister eingetragene Einzelfirmen, Handelsgesellschaften und Genossenschaften (Unternehmen), welche die
-Bedingungen nach den Artikeln 20–24 erfüllen, können ihre Seeschiffe im Register der schweizerischen Seeschiffe auf ihren Namen
-eintragen lassen sofern sie ihren Sitz und den tatsächlichen Mittelpunkt der Geschäftstätigkeit in der Schweiz haben.
-Art. 2021
+###### Art. 24[^27]
 
-2. Staatsangehörigkeit
-und Wohnsitz
+<sup>1</sup> Solange internationales Recht es nicht anders vorsieht, erlässt der Bundesrat Vorschriften über die erforderlichen eigenen Mittel des Schiffseigentümers sowie über die Herkunft der in dessen Seeschiff investierten fremden Mittel.
 
-18
-19
-20
-21
+<sup>2</sup> Der Schiffseigentümer muss über eigene Mittel verfügen, welche mindestens 20 Prozent des Buchwerts der auf seinen Namen eingetragenen Seeschiffe entsprechen; für jedes neu einzutragende Seeschiff gilt der Erwerbspreis als erster Buchwert.
 
-Solange internationales Recht es nicht anders vorsieht, bestimmt der
-Bundesrat, welche Bedingungen die natürlichen Personen, die Inhaber
-einer Einzelfirma, die Gesellschafter, Kommanditäre, Aktionäre,
-Genossenschafter oder sonstigen Teilhaber sowie alle Geschäftsführer
-einer Kollektiv- oder Kommanditgesellschaft oder einer Gesellschaft
+<sup>3</sup> Der Bundesrat bestimmt, bis zu welchem Grad und für welche Dauer die eigenen Mittel infolge von Verlusten den nach Absatz 2 festgelegten Mindestsatz unterschreiten dürfen.
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Ursprünglich Abs. 3. Ursprünglicher Abs. 2 aufgehoben durch Ziff. I des BG vom
-17. Dez. 1976, mit Wirkung seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+#### 7. Übereinstimmungsbescheinigung
 
-7
+###### Art. 25[^28]
 
-747.30
+Das SSA stellt eine Bescheinigung aus, wenn die Bedingungen nach den Artikeln 18–24 erfüllt sind.
 
-Schifffahrt
+#### 8. Kontrolle
 
-mit beschränkter Haftung hinsichtlich Staatsangehörigkeit und Wohnsitz erfüllen müssen.
-Art. 2122
-3. Verwaltungsund Kontrollorgane
+###### Art. 26
 
-Solange internationales Recht es nicht anders vorsieht, bestimmt der
-Bundesrat, welche Bedingungen die Mitglieder der Verwaltung und
-Geschäftsführung einer Aktiengesellschaft, Kommanditaktiengesellschaft, Gesellschaft mit beschränkter Haftung oder einer Genossenschaft sowie die mit der Kontrolle dieser Gesellschaften betrauten Personen hinsichtlich Staatsangehörigkeit und Wohnsitz erfüllen müssen.
-Art. 22
+<sup>1</sup> Der schweizerische Schiffseigentümer hat alljährlich bis spätestens nach Ablauf von neun Monaten seit Schluss eines Geschäftsjahres dem Schweizerischen Seeschifffahrtsamt einen besonderen Revisionsbericht einzureichen, aus welchem hervorgeht, dass die gesetzlichen Bedingungen erfüllt sind. Dieser Revisionsbericht muss von einem Revisionsverband oder einer Treuhandgesellschaft erstattet werden, die als Revisionsstelle für diesen Zweck vom Bundesrat anerkannt sind.[^29]
 
-4. Aktien und
-Stammanteile
+<sup>2</sup> Der Bundesrat kann im Hinblick auf diese Kontrolle besondere Vorschriften über die Führung der Register und Bücher sowie einen Gebührentarif für die Arbeiten der Revisionsstelle erlassen.
 
-1 Alle Aktien müssen auf den Namen lauten. Die Gesellschaft kann,
+#### 9. Berichtigungsverfahren
 
-unter Einhaltung der Vorschriften des Obligationenrechts23, die Zustimmung zur Übertragung von Namenaktien insbesondere dann ablehnen, wenn der Erwerber die Bedingungen dieses Gesetzes oder der
-gestützt darauf erlassenen Verordnungen nicht erfüllt.24
-2 Die
+###### Art. 27
 
-Mitgliedschaft bei einer Genossenschaft kann weder vererbt
-noch übertragen werden, auch nicht durch Übertragung von Anteilscheinen.
+<sup>1</sup> Sind wegen Wechsels der Staatsangehörigkeit oder des Wohnsitzes, infolge Erbgangs oder aus andern Gründen die gesetzlichen Bedingungen nicht mehr erfüllt, so beginnt für den Schiffseigentümer oder seine Rechtsnachfolger von Gesetzes wegen eine Frist von 30 Tagen seit Eintritt des Mangels zu laufen, innert welcher sie diese Bedingungen wieder zu erfüllen haben.
 
-3 Ein Pfandrecht, eine Nutzniessung oder ein sonstiges Recht an einer
+<sup>2</sup> Können die Bedingungen bis zum Ablauf dieser Frist nicht erfüllt werden oder machen die Beteiligten von den ihnen zur Verfügung stehenden Möglichkeiten zur Berichtigung keinen Gebrauch, so kann das SSA, sofern der Mangel immer noch besteht, die Übereinstimmungsbescheinigung ausser Kraft setzen und den Rückzug des Seebriefes anordnen, bis die Bedingungen wieder erfüllt sind. Diese Massnahme ist dem Bundesrat mitzuteilen.
 
-Aktie oder an einem Stammanteil bedürfen zu ihrer Gültigkeit der
-Genehmigung durch die Gesellschaft und der Eintragung in das Aktienbuch oder Anteilbuch.
-Art. 2325
-5. Beteiligte
-Gesellschaften
-und Gläubiger
+<sup>3</sup> Werden die Bedingungen auch während weiterer drei Monate nicht erfüllt, so kann der Bundesrat die Streichung des Seeschiffes im Register der schweizerischen Seeschiffe oder, wenn es für die wirtschaftliche Landesversorgung des Landes erforderlich ist, den Verkauf auf dem Wege der öffentlichen Versteigerung verfügen. Der Zuschlag darf in diesem Falle nur an einen Ersteigerer erfolgen, der durch eine Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist, dass er die gesetzlichen Bedingungen erfüllt. Der Bund kann sich an der Versteigerung beteiligen. Zuständig für die Versteigerung sind die Behörden des Kantons Basel-Stadt.
 
-22
-23
-24
-25
+#### 10. Schutz der Beteiligten
 
-8
+##### a. bei gemeinschaftlichem <br>Eigentum
 
-Der Bundesrat bestimmt im Sinne der Artikel 20 und 21, welche
-Bedingungen Handelsgesellschaften oder juristische Personen erfüllen
-müssen, die
-a.
+###### Art. 28
 
-als Gesellschafter, Kommanditäre, Aktionäre, Genossenschafter oder sonstige Teilhaber an Unternehmen der schweizerischen Schiffseigentümer beteiligt sind;
+<sup>1</sup> Erfüllt ein Gesellschafter einer Kollektiv- oder Kommanditgesellschaft die gesetzlichen Bedingungen nicht oder nicht mehr, so können die übrigen Gesellschafter, sofern sie gesamthaft mindestens zur Hälfte am Gesellschaftskapital beteiligt sind und die gesetzlichen Bedingungen erfüllen, nach unbenütztem Ablauf einer für die gütliche Berichtigung angesetzten Frist von 20 Tagen, den Gesellschafter, in dessen Person der Mangel eingetreten ist, sofort aus der Gesellschaft ausschliessen, das Geschäft fortsetzen und den Anteil des säumigen Gesellschafters am Gesellschaftsvermögen ausrichten.
 
-b.
+<sup>2</sup> Erfüllt in den übrigen Fällen von gemeinschaftlichem Eigentum ein Gesamt- oder Miteigentümer die gesetzlichen Bedingungen nicht oder nicht mehr, so können die übrigen Beteiligten bei Vorliegen derselben Voraussetzungen hinsichtlich ihrer Beteiligung, persönlichen Befähigung und Fristeinhaltung jederzeit das Gesamt- oder Miteigentum aufheben, das Seeschiff zu Eigentum übernehmen und den säumigen Gesamt- oder Miteigentümer auskaufen.
 
-als Gläubiger investierter Mittel schweizerischer Herkunft, als
-Nutzniesser oder in anderer Weise an Unternehmen berechtigt
-sind;
+<sup>3</sup> Sind im Falle eines Erbganges mehrere Miterben vorhanden, so haben diejenigen, welche die gesetzlichen Bedingungen erfüllen, gegenüber andern Miterben oder güterrechtlich Beteiligten das Vorrecht auf Zuweisung des Eigentums am Seeschiff, des Gesellschaftsanteils, der Aktien oder des Stammanteils des Erblassers. Die für die Anordnung einer Erbschaftsverwaltung zuständige Behörde hat unverzüglich die erforderlichen Massnahmen zur Aufrechterhaltung des schweizerischen Eigentums am Seeschiff zu treffen.
 
-c.
+##### b. bei juristischen Personen
 
-das Amt als Kontrollstelle ausüben.
+###### Art. 29
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-SR 220
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>1</sup> Erfüllt ein Aktionär oder ein Mitglied einer Kommanditaktiengesellschaft oder einer Gesellschaft mit beschränkter Haftung die gesetzlichen Bedingungen nicht mehr, so werden seine Aktien oder Stammanteile auf dem Wege der Versteigerung verkauft, sofern die übrigen Aktionäre oder Gesellschafter gesamthaft mindestens die Hälfte des Grund- oder Stammkapitals besitzen und ihrerseits die gesetzlichen Bedingungen erfüllen.
 
-Seeschifffahrtsgesetz
+<sup>2</sup> Der Richter ordnet auf Antrag der Gesellschaft, nach unbenütztem Ablauf einer von dieser zum Zwecke der gütlichen Berichtigung angesetzten Frist von 20 Tagen, in beschleunigtem Verfahren die Versteigerung an. Er bestimmt, ob die Versteigerung öffentlich oder nur unter den übrigen Beteiligten stattzufinden hat. Der Zuschlag darf nur an einen Ersteigerer erfolgen, der durch eine Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist, dass er die gesetzlichen Bedingungen erfüllt.
 
-747.30
+<sup>3</sup> Der durch die Versteigerung betroffene Aktionär hat der Versteigerungsbehörde unverzüglich seine Aktientitel einzureichen, widrigenfalls der Richter diese auf Antrag der Gesellschaft sofort und ohne vorhergehendes Aufgebot kraftlos erklärt. Zuständig für die Anordnung der Versteigerung und für die Kraftloserklärung ist der Richter am Sitz der Gesellschaft.
 
-Art. 2426
-6. Finanzielle
-Mittel
+<sup>4</sup> Erfüllt ein Genossenschafter nicht mehr die gesetzlichen Bedingungen, so kann er aus der Genossenschaft ausgeschlossen werden.
 
-1 Solange internationales Recht es nicht anders vorsieht, erlässt der
+### IV. Zulassung zur Seeschifffahrt
 
-Bundesrat Vorschriften über die erforderlichen eigenen Mittel des
-Schiffseigentümers sowie über die Herkunft der in dessen Seeschiff
-investierten fremden Mittel.
-2 Der Schiffseigentümer muss über eigene Mittel verfügen, welche
+#### 1. Bewilligung
 
-mindestens 20 Prozent des Buchwerts der auf seinen Namen eingetragenen Seeschiffe entsprechen; für jedes neu einzutragende Seeschiff
-gilt der Erwerbspreis als erster Buchwert.
-3 Der Bundesrat bestimmt, bis zu welchem Grad und für welche Dauer
+##### a. im all-<br>gemeinen<sup>[^30]</sup>
 
-die eigenen Mittel infolge von Verlusten den nach Absatz 2 festgelegten Mindestsatz unterschreiten dürfen.
-Art. 2527
-7. Übereinstimmungsbescheinigung
+###### Art. 30
 
-Das Schweizerische Seeschifffahrtsamt stellt eine Bescheinigung aus,
-wenn die Bedingungen nach den Artikeln 18–24 erfüllt sind.
-Art. 26
+<sup>1</sup> Ein Seeschiff wird nur gestützt auf eine Bewilligung des Schweizerischen Seeschifffahrtsamtes zur Schifffahrt zugelassen.
 
-8. Kontrolle
+<sup>2</sup> Die Zulassung zur Seeschifffahrt wird nur für seetüchtige Seeschiffe erteilt, welche einen Bruttoraumgehalt von mindestens 300 t aufweisen und von einer vom Schweizerischen Seeschifffahrtsamt anerkannten Klassifikationsgesellschaft klassifiziert worden sind.[^31]
 
-1 Der schweizerische Schiffseigentümer hat alljährlich bis spätestens
+<sup>2bis</sup> Das SSA kann die Zulassung zur Seeschifffahrt ausnahmsweise auch für Seeschiffe mit einem Bruttoraumgehalt von weniger als 300 t erteilen, sofern nachweislich ein besonderes schweizerisches Interesse an der Eintragung besteht.[^32]
 
-nach Ablauf von neun Monaten seit Schluss eines Geschäftsjahres
-dem Schweizerischen Seeschifffahrtsamt einen besonderen Revisionsbericht einzureichen, aus welchem hervorgeht, dass die gesetzlichen
-Bedingungen erfüllt sind. Dieser Revisionsbericht muss von einem
-Revisionsverband oder einer Treuhandgesellschaft erstattet werden,
-die als Revisionsstelle für diesen Zweck vom Bundesrat anerkannt
-sind.28
-2 Der Bundesrat kann im Hinblick auf diese Kontrolle besondere Vor-
+<sup>3</sup> Der Bundesrat erlässt nach Anhören der beteiligten Kreise und unter Berücksichtigung der in der Seeschifffahrt geltenden Gebräuche die erforderlichen Vorschriften für die Klassifikation der schweizerischen Seeschiffe.[^33]
 
-schriften über die Führung der Register und Bücher sowie einen Gebührentarif für die Arbeiten der Revisionsstelle erlassen.
-Art. 27
-9. Berichtigungsverfahren
+##### b. Binnenschiffe zur See
 
-26
-27
-28
+###### Art. 30a[^34]
 
-1 Sind wegen Wechsels der Staatsangehörigkeit oder des Wohnsitzes,
+Das SSA kann für ein in einem Schweizerischen Schiffsregister eingetragenes Binnenschiff, das in Verbindung mit einer gewerbsmässigen Beförderung von Gütern auf Binnengewässern auch die See befährt, für bestimmte Einzelfahrten über See die Sicherheitsvorschriften festsetzen und die benötigten Schiffspapiere ausstellen. Vorbehalten bleiben die Vorschriften des Küstenstaates, dessen Gewässer das Schiff befährt.
 
-infolge Erbgangs oder aus andern Gründen die gesetzlichen Bedingungen nicht mehr erfüllt, so beginnt für den Schiffseigentümer oder seine
-Rechtsnachfolger von Gesetzes wegen eine Frist von 30 Tagen seit
-Eintritt des Mangels zu laufen, innert welcher sie diese Bedingungen
-wieder zu erfüllen haben.
+#### 2. Reparaturen und Einrichtungen
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+###### Art. 31
 
-9
+<sup>1</sup> Ein im Register der schweizerischen Seeschiffe eingetragenes Seeschiff muss ständig die Bedingungen erfüllen, unter denen es zur Seeschifffahrt zugelassen worden ist.
 
-747.30
+<sup>2</sup> Das SSA hat darüber zu wachen, dass diese Bedingungen fortwährend erfüllt sind. Wird ein Mangel festgestellt, so ist dem Schiffseigentümer eine angemessene Frist anzusetzen, binnen welcher er für die notwendigen Reparaturen und Einrichtungen zu sorgen hat.
 
-Schifffahrt
+<sup>3</sup> Sorgt der Schiffseigentümer nicht fristgemäss für die notwendigen Reparaturen und Einrichtungen, oder erweisen sich diese als ungenügend, so setzt das SSA die Zulassung zur Seeschifffahrt ausser Kraft und ordnet den Rückzug des Seebriefes an.
 
-2 Können die Bedingungen bis zum Ablauf dieser Frist nicht erfüllt
+### V. Name <br>des Schiffes
 
-werden oder machen die Beteiligten von den ihnen zur Verfügung stehenden Möglichkeiten zur Berichtigung keinen Gebrauch, so kann das
-Schweizerische Seeschifffahrtsamt, sofern der Mangel immer noch
-besteht, die Übereinstimmungsbescheinigung ausser Kraft setzen und
-den Rückzug des Seebriefes anordnen, bis die Bedingungen wieder
-erfüllt sind. Diese Massnahme ist dem Bundesrat mitzuteilen.
-3 Werden die Bedingungen auch während weiterer drei Monate nicht
+###### Art. 32
 
-erfüllt, so kann der Bundesrat die Streichung des Seeschiffes im Register der schweizerischen Seeschiffe oder, wenn es für die wirtschaftliche Landesversorgung des Landes erforderlich ist, den Verkauf auf
-dem Wege der öffentlichen Versteigerung verfügen. Der Zuschlag
-darf in diesem Falle nur an einen Ersteigerer erfolgen, der durch eine
-Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist,
-dass er die gesetzlichen Bedingungen erfüllt. Der Bund kann sich an
-der Versteigerung beteiligen. Zuständig für die Versteigerung sind die
-Behörden des Kantons Basel-Stadt.
-Art. 28
-10. Schutz der
-Beteiligten
-a. bei gemeinschaftlichem
-Eigentum
+<sup>1</sup> Jedes schweizerische Seeschiff trägt einen Namen, der in üblicher Form am Heck und auf beiden Seiten des Bugs anzubringen ist.
 
-1 Erfüllt ein Gesellschafter einer Kollektiv- oder Kommanditgesell-
+<sup>2</sup> Der Name des Schiffes hat sich von den Namen anderer schweizerischer Seeschiffe deutlich zu unterscheiden; er bedarf der Genehmigung durch das SSA.
 
-schaft die gesetzlichen Bedingungen nicht oder nicht mehr, so können
-die übrigen Gesellschafter, sofern sie gesamthaft mindestens zur
-Hälfte am Gesellschaftskapital beteiligt sind und die gesetzlichen
-Bedingungen erfüllen, nach unbenütztem Ablauf einer für die gütliche
-Berichtigung angesetzten Frist von 20 Tagen, den Gesellschafter, in
-dessen Person der Mangel eingetreten ist, sofort aus der Gesellschaft
-ausschliessen, das Geschäft fortsetzen und den Anteil des säumigen
-Gesellschafters am Gesellschaftsvermögen ausrichten.
-2 Erfüllt in den übrigen Fällen von gemeinschaftlichem Eigentum ein
+<sup>3</sup> Der Name des Registerhafens ist am Heck unter dem Namen des Seeschiffes in einer der drei schweizerischen Amtssprachen (Basel, Bâle, Basilea) anzubringen.
 
-Gesamt- oder Miteigentümer die gesetzlichen Bedingungen nicht oder
-nicht mehr, so können die übrigen Beteiligten bei Vorliegen derselben
-Voraussetzungen hinsichtlich ihrer Beteiligung, persönlichen Befähigung und Fristeinhaltung jederzeit das Gesamt- oder Miteigentum aufheben, das Seeschiff zu Eigentum übernehmen und den säumigen
-Gesamt- oder Miteigentümer auskaufen.
-3 Sind
+### VI. Registrierungsverfahren
 
-im Falle eines Erbganges mehrere Miterben vorhanden, so
-haben diejenigen, welche die gesetzlichen Bedingungen erfüllen,
-gegenüber andern Miterben oder güterrechtlich Beteiligten das Vorrecht auf Zuweisung des Eigentums am Seeschiff, des Gesellschaftsanteils, der Aktien oder des Stammanteils des Erblassers. Die für die
-Anordnung einer Erbschaftsverwaltung zuständige Behörde hat unverzüglich die erforderlichen Massnahmen zur Aufrechterhaltung des
-schweizerischen Eigentums am Seeschiff zu treffen.
+#### 1. Antrag
 
-10
+###### Art. 33
 
-Seeschifffahrtsgesetz
+<sup>1</sup> Die Eintragung des Seeschiffes im Register der schweizerischen Seeschiffe erfolgt auf Antrag des Schiffseigentümers.
 
-747.30
+<sup>2</sup> Der Bundesrat bestimmt die Angaben, welche der Antrag zu enthalten hat, sowie die mit dem Antrag einzureichenden Belege.[^35]
 
-Art. 29
-b. bei juristischen Personen
+<sup>3</sup> Jede Änderung der angegebenen Tatsachen ist vom Schiffseigentümer unverzüglich dem Schweizerischen Seeschiffsregisteramt zu melden, das sie an das SSA weiterleitet.
 
-1 Erfüllt ein Aktionär oder ein Mitglied einer Kommanditaktiengesell-
+#### 2. ...
 
-schaft oder einer Gesellschaft mit beschränkter Haftung die gesetzlichen Bedingungen nicht mehr, so werden seine Aktien oder Stammanteile auf dem Wege der Versteigerung verkauft, sofern die übrigen
-Aktionäre oder Gesellschafter gesamthaft mindestens die Hälfte des
-Grund- oder Stammkapitals besitzen und ihrerseits die gesetzlichen
-Bedingungen erfüllen.
-2 Der Richter ordnet auf Antrag der Gesellschaft, nach unbenütztem
+###### Art. 34[^36]
 
-Ablauf einer von dieser zum Zwecke der gütlichen Berichtigung angesetzten Frist von 20 Tagen, in beschleunigtem Verfahren die Versteigerung an. Er bestimmt, ob die Versteigerung öffentlich oder nur unter
-den übrigen Beteiligten stattzufinden hat. Der Zuschlag darf nur an
-einen Ersteigerer erfolgen, der durch eine Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist, dass er die gesetzlichen
-Bedingungen erfüllt.
-3 Der durch die Versteigerung betroffene Aktionär hat der Versteige-
+### VII. Nicht <br>gewerbsmässige Schifffahrt
 
-rungsbehörde unverzüglich seine Aktientitel einzureichen, widrigenfalls der Richter diese auf Antrag der Gesellschaft sofort und ohne
-vorhergehendes Aufgebot kraftlos erklärt. Zuständig für die Anordnung der Versteigerung und für die Kraftloserklärung ist der Richter
-am Sitz der Gesellschaft.
-4 Erfüllt ein Genossenschafter nicht mehr die gesetzlichen Bedingun-
+###### Art. 35[^37]
 
-gen, so kann er aus der Genossenschaft ausgeschlossen werden.
-Art. 30
-IV. Zulassung
-zur Seeschifffahrt
-1. Bewilligung
-a. im allgemeinen29
+<sup>1</sup> Das Eidgenössische Departement für auswärtige Angelegenheiten kann ausnahmsweise einer natürlichen Person, einer Handelsgesellschaft oder einer juristischen Person, welche die gesetzlichen Anforderungen nach den Artikeln 20 und 21 erfüllt und die ein Seeschiff für einen philanthropischen, humanitären, wissenschaftlichen, kulturellen oder ähnlichen Zweck betreibt, das Recht verleihen, das Seeschiff in das Register der schweizerischen Seeschiffe einzutragen. Es legt die Bedingungen dafür von Fall zu Fall fest.[^38]
 
-1 Ein Seeschiff wird nur gestützt auf eine Bewilligung des Schweize-
+<sup>2</sup> Der Bundesrat kann durch Verordnung die Eintragung von Jachten in einem Schweizerischen Register vorsehen, die Voraussetzungen für die Eintragung und die Rechtsstellung der eingetragenen Jachten bestimmen sowie das SSA ermächtigen, die Erteilung eines schweizerischen Fähigkeitsausweises für Schiffsführer zu regeln.
 
-rischen Seeschifffahrtsamtes zur Schifffahrt zugelassen.
-2 Die Zulassung zur Seeschifffahrt wird nur für seetüchtige Seeschiffe
+<sup>3</sup> Der Bundesrat kann durch Verordnung bestimmen, dass bei Vorliegen besonderer Umstände auch Booten, die nicht ins Schweizerische Jachtenregister eingetragen werden können, eine Flaggenbestätigung ausgestellt wird.
 
-erteilt, welche einen Bruttoraumgehalt von mindestens 300 t aufweisen und von einer vom Schweizerischen Seeschifffahrtsamt anerkannten Klassifikationsgesellschaft klassifiziert worden sind.30
-2bis Das Schweizerische Seeschifffahrtsamt kann die Zulassung zur
-Seeschifffahrt ausnahmsweise auch für Seeschiffe mit einem Bruttoraumgehalt von weniger als 300 t erteilen, sofern nachweislich ein
-besonderes schweizerisches Interesse an der Eintragung besteht.31
-3 Der Bundesrat erlässt nach Anhören der beteiligten Kreise und unter
+### VIII. Freiwillige Streichung
 
-Berücksichtigung der in der Seeschifffahrt geltenden Gebräuche die
-29
-30
-31
+###### Art. 36
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>1</sup> Die Streichung eines Seeschiffes im Register der schweizerischen Seeschiffe bedarf der Bewilligung des Bundesrates. Sie kann nur verweigert werden, wenn es für die wirtschaftliche Landesversorgung erforderlich ist.
 
-11
+<sup>2</sup> Verweigert der Bundesrat die Bewilligung, so hat der Bund auf Antrag des Schiffseigentümers das Seeschiff zum Marktpreis zu erwerben, sofern nicht der Bundesrat den Verkauf auf dem Wege der öffentlichen Versteigerung nach Artikel 27 Absatz 3 verfügt. Der Schiffseigentümer kann einen entsprechenden Antrag gleichzeitig mit dem Gesuch auf Bewilligung der Streichung oder anschliessend bis spätestens 30 Tage seit der Verweigerung der Streichung stellen. Der Erwerb durch den Bund oder die Anordnung der Versteigerung hat innert 30 Tagen seit Eingang des Antrages, jedoch frühestens seit der Verweigerung der Bewilligung zu erfolgen.[^39]
 
-747.30
+<sup>3</sup> Das Rechtsgeschäft, das einer Handänderung des Seeschiffes zugrunde liegt, ist nichtig, wenn die Streichung nicht bewilligt wird.
 
-Schifffahrt
+## Zweiter Abschnitt: Dingliche Rechte an Seeschiffen
 
-erforderlichen Vorschriften für die Klassifikation der schweizerischen
-Seeschiffe.32
-Art. 30a33
-b. Binnenschiffe
-zur See
+### Eigentum und beschränkte dingliche Rechte
 
-Das Schweizerische Seeschifffahrtsamt kann für ein in einem Schweizerischen Schiffsregister eingetragenes Binnenschiff, das in Verbindung mit einer gewerbsmässigen Beförderung von Gütern auf Binnengewässern auch die See befährt, für bestimmte Einzelfahrten über
-See die Sicherheitsvorschriften festsetzen und die benötigten Schiffspapiere ausstellen. Vorbehalten bleiben die Vorschriften des Küstenstaates, dessen Gewässer das Schiff befährt.
-Art. 31
+###### Art. 37
 
-2. Reparaturen
-und Einrichtungen
+<sup>1</sup> Die Gesetzgebung des Bundes über das Schiffsregister findet, vorbehältlich gegenteiliger Bestimmungen dieses Gesetzes, auf das Eigentum und die beschränkten dinglichen Rechte an schweizerischen Seeschiffen Anwendung.
 
-1 Ein im Register der schweizerischen Seeschiffe eingetragenes See-
+<sup>2</sup> Im Falle einer Handänderung darf das Schweizerische Seeschiffsregisteramt den Erwerber eines Seeschiffes nur eintragen, wenn eine Übereinstimmungsbescheinigung vorgelegt wird.
 
-schiff muss ständig die Bedingungen erfüllen, unter denen es zur
-Seeschifffahrt zugelassen worden ist.
-2 Das Schweizerische Seeschifffahrtsamt hat darüber zu wachen, dass
+<sup>3</sup> Eine Schiffsverschreibung kann im Register der schweizerischen Seeschiffe nur eingetragen werden, wenn das SSA bescheinigt, dass die Vorschriften über die Herkunft der fremden Mittel nach Artikel 24 Absatz 1 eingehalten sind.[^40]
 
-diese Bedingungen fortwährend erfüllt sind. Wird ein Mangel festgestellt, so ist dem Schiffseigentümer eine angemessene Frist anzusetzen, binnen welcher er für die notwendigen Reparaturen und Einrichtungen zu sorgen hat.
-3 Sorgt der Schiffseigentümer nicht fristgemäss für die notwendigen
+<sup>4</sup> Eine Nutzniessung kann im Register der schweizerischen Seeschiffe nur zugunsten eines Nutzniessers eingetragen werden, der durch eine Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist, dass er die Bedingungen der Artikel 18–23 erfüllt. Das Berichtigungsverfahren findet entsprechende Anwendung.
 
-Reparaturen und Einrichtungen, oder erweisen sich diese als ungenügend, so setzt das Schweizerische Seeschifffahrtsamt die Zulassung
-zur Seeschifffahrt ausser Kraft und ordnet den Rückzug des Seebriefes
-an.
-Art. 32
-V. Name
-des Schiffes
+### Privilegien und Hypotheken
 
-1 Jedes schweizerische Seeschiff trägt einen Namen, der in üblicher
+###### Art. 38
 
-Form am Heck und auf beiden Seiten des Bugs anzubringen ist.
-2 Der Name des Schiffes hat sich von den Namen anderer schweizeri-
+<sup>1</sup> Die im Internationalen Übereinkommen vom 10. April 1926[^41] zur einheitlichen Feststellung einzelner Regeln über Privilegien und Hypotheken an Seeschiffen aufgeführten Privilegien sind gesetzliche Pfandrechte ohne Eintragung und gehen den im Register der schweizerischen Seeschiffe eingetragenen Pfandrechten im Range vor. Die Bestimmungen der Artikel 1–13 des Übereinkommens finden auf die Entstehung, den Inhalt, den Umfang und die Wirkungen dieser gesetzlichen Pfandrechte Anwendung.
 
-scher Seeschiffe deutlich zu unterscheiden; er bedarf der Genehmigung durch das Schweizerische Seeschifffahrtsamt.
-3 Der Name des Registerhafens ist am Heck unter dem Namen des
+<sup>2</sup> Die gesetzlichen Pfandrechte erlöschen mit der Tilgung der sichergestellten Forderung, mit der Zwangsverwertung des Seeschiffes, oder wenn die Voraussetzungen der Artikel 9 und 10 des Übereinkommens gegeben sind.
 
-Seeschiffes in einer der drei schweizerischen Amtssprachen (Basel,
-Bâle, Basilea) anzubringen.
+### Einseitige <br>Ablösung der Pfandrechte
 
-32
-33
+###### Art. 39
 
-12
+<sup>1</sup> Wird das Seeschiff freihändig verkauft, so fordert das Schweizerische Seeschiffsregisteramt auf Begehren des Erwerbers die Gläubiger der durch ein gesetzliches Pfandrecht ohne Eintragung gesicherten Forderungen durch zweimalige Bekanntmachung im Bundesblatt und im Schweizerischen Handelsamtsblatt auf, binnen einer mindestens auf einen Monat bemessenen Frist seit der zweiten Bekanntmachung dem Amte zuhanden des Erwerbers die Erklärung abzugeben, ob sie das Pfandrecht auch ihm gegenüber beanspruchen.
 
-Ursprünglich Abs. 4. Ursprünglicher Abs. 3 aufgehoben durch Ziff. I des BG
-vom 17. Dez. 1976, mit Wirkung seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
-Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
+<sup>2</sup> Der Pfandgläubiger, der diese Frist unbenutzt verstreichen lässt, verliert sein Pfandrecht am Seeschiff; an dessen Stelle tritt ein gesetzliches Pfandrecht ohne Eintragung an der Kaufpreisforderung des Veräusserers, soweit diese noch geschuldet ist.
 
-Seeschifffahrtsgesetz
+### Wirkung der Streichung
 
-747.30
+###### Art. 40
 
-Art. 33
-VI. Registrierungsverfahren
-1. Antrag
+<sup>1</sup> Die Streichung eines Seeschiffes im Register wirkt sich nur auf dessen Staatsangehörigkeit aus.
 
-1 Die
+<sup>2</sup> Nach erfolgter Streichung des Seeschiffes im Register bleiben die Eintragungen zur Aufrechterhaltung der privaten Rechte bestehen.
 
-Eintragung des Seeschiffes im Register der schweizerischen
-Seeschiffe erfolgt auf Antrag des Schiffseigentümers.
+## Dritter Abschnitt: Der Seebrief
 
-2 Der Bundesrat bestimmt die Angaben, welche der Antrag zu enthal-
+### Art, Bedeutung und Inhalt
 
-ten hat, sowie die mit dem Antrag einzureichenden Belege.34
-3 Jede Änderung der angegebenen Tatsachen ist vom Schiffseigentü-
+###### Art. 41
 
-mer unverzüglich dem Schweizerischen Seeschiffsregisteramt zu melden, das sie an das Schweizerische Seeschifffahrtsamt weiterleitet.
-Art. 3435
-2. …
+<sup>1</sup> Jedes schweizerische Seeschiff hat an Bord seinen Seebrief mitzuführen.
 
-Art. 3536
-VII. Nicht
-gewerbsmässige
-Schifffahrt
+<sup>2</sup> Der Seebrief beurkundet, dass das Seeschiff zur Führung der Schweizer Flagge berechtigt und verpflichtet ist. Der Seebrief dient zur Kennzeichnung des Schiffes; er enthält zu diesem Zwecke den Namen des Reeders und den wesentlichen Inhalt der Eintragungen im Register der schweizerischen Seeschiffe.
 
-1 Das
+<sup>3</sup> Im Seebrief ist seine Gültigkeitsdauer vermerkt, welche höchstens fünf Jahre betragen kann. Mit der Streichung des Seeschiffes im Register verliert der Seebrief in jedem Falle seine Gültigkeit.
 
-Eidgenössische Departement für auswärtige Angelegenheiten
-kann ausnahmsweise einer natürlichen Person, einer Handelsgesellschaft oder einer juristischen Person, welche die gesetzlichen Anforderungen nach den Artikeln 20 und 21 erfüllt und die ein Seeschiff für
-einen philanthropischen, humanitären, wissenschaftlichen, kulturellen
-oder ähnlichen Zweck betreibt, das Recht verleihen, das Seeschiff in
-das Register der schweizerischen Seeschiffe einzutragen. Es legt die
-Bedingungen dafür von Fall zu Fall fest.37
+<sup>4</sup> Die Zulassung zur Seeschifffahrt und die Ausstellung eines Seebriefes haben nicht die Bedeutung einer obrigkeitlichen Konzession.
 
-2 Der Bundesrat kann durch Verordnung die Eintragung von Jachten
+### Aushändigung und Rückgabe
 
-in einem Schweizerischen Register vorsehen, die Voraussetzungen für
-die Eintragung und die Rechtsstellung der eingetragenen Jachten
-bestimmen sowie das Schweizerische Seeschifffahrtsamt ermächtigen,
-die Erteilung eines schweizerischen Fähigkeitsausweises für Schiffsführer zu regeln.
-3 Der Bundesrat kann durch Verordnung bestimmen, dass bei Vorlie-
+###### Art. 42
 
-gen besonderer Umstände auch Booten, die nicht ins Schweizerische
-Jachtenregister eingetragen werden können, eine Flaggenbestätigung
-ausgestellt wird.
+<sup>1</sup> Der Seebrief wird vom Schweizerischen Seeschifffahrtsamt ausgestellt. Der Seebrief darf nur einem schweizerischen Reeder übergeben werden.
 
-34
-35
-36
-37
+<sup>2</sup> Ist das Seeschiff im Register der schweizerischen Seeschiffe eingetragen, so kann das SSA ausnahmsweise durch ein schweizerisches Konsulat einen provisorischen Seebrief mit einer Gültigkeitsdauer von höchstens drei Monaten ausstellen lassen.
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Aufgehoben durch Ziff. I des BG vom 18. Dez. 1992, mit Wirkung seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>3</sup> Jeder Seebrief, auch ein provisorischer, ist nach Ablauf seiner Gültigkeitsdauer, oder wenn vor diesem Zeitpunkt ein neuer Seebrief ausgestellt worden ist, durch den Reeder dem Schweizerischen Seeschifffahrtsamt zurückzugeben.
 
-13
+### Verlängerung, Änderung, <br>Ersatz
 
-747.30
+###### Art. 43
 
-Schifffahrt
+<sup>1</sup> Solange die Bedingungen für die Eintragung eines Seeschiffes im Register der schweizerischen Seeschiffe erfüllt sind, muss der Seebrief je nach den Umständen verlängert, geändert oder ersetzt werden.
 
-Art. 36
-VIII. Freiwillige
-Streichung
+<sup>2</sup> Die schweizerischen Konsulate sind befugt, Seebriefe nach den Weisungen des Schweizerischen Seeschifffahrtsamtes zu verlängern oder zu ändern.
 
-1 Die Streichung eines Seeschiffes im Register der schweizerischen
+<sup>3</sup> Verlorene oder abhanden gekommene Seebriefe erklärt das Seeschifffahrtsamt ungültig. Die Ungültigerklärung ist im Bundesblatt und im Schweizerischen Handelsamtsblatt zu veröffentlichen.
 
-Seeschiffe bedarf der Bewilligung des Bundesrates. Sie kann nur verweigert werden, wenn es für die wirtschaftliche Landesversorgung
-erforderlich ist.
-2 Verweigert
+<sup>4</sup> Das SSA stellt einen neuen Brief aus, wenn das Seeschiff den Eigentümer oder Reeder wechselt, wenn der Seebrief unbrauchbar geworden ist oder wenn er ungültig erklärt wurde.
 
-der Bundesrat die Bewilligung, so hat der Bund auf
-Antrag des Schiffseigentümers das Seeschiff zum Marktpreis zu
-erwerben, sofern nicht der Bundesrat den Verkauf auf dem Wege der
-öffentlichen Versteigerung nach Artikel 27 Absatz 3 verfügt. Der
-Schiffseigentümer kann einen entsprechenden Antrag gleichzeitig mit
-dem Gesuch auf Bewilligung der Streichung oder anschliessend bis
-spätestens 30 Tage seit der Verweigerung der Streichung stellen. Der
-Erwerb durch den Bund oder die Anordnung der Versteigerung hat
-innert 30 Tagen seit Eingang des Antrages, jedoch frühestens seit der
-Verweigerung der Bewilligung zu erfolgen.38
+### Rückzug des Seebriefes
 
-3 Das Rechtsgeschäft, das einer Handänderung des Seeschiffes zu-
+###### Art. 44
 
-grunde liegt, ist nichtig, wenn die Streichung nicht bewilligt wird.
+Das SSA ist nur in den Fällen der Artikel 27, 31, 46 und 91 Absatz 1 berechtigt, den Seebrief zurückzuziehen oder die Verlängerung oder den Ersatz zu verweigern. Vorbehalten bleiben die vom Bundesrat gestützt auf Artikel 6 getroffenen Massnahmen sowie das Recht der Betreibungs- und Konkursbehörden zur Einziehung des Seebriefes.
 
-Zweiter Abschnitt: Dingliche Rechte an Seeschiffen
-Art. 37
-Eigentum und
-beschränkte
-dingliche Rechte
+# Dritter Titel: Der Betrieb der Seeschifffahrt
 
-1 Die Gesetzgebung des Bundes über das Schiffsregister findet, vor-
+## Erster Abschnitt: Der Reeder
 
-behältlich gegenteiliger Bestimmungen dieses Gesetzes, auf das
-Eigentum und die beschränkten dinglichen Rechte an schweizerischen
-Seeschiffen Anwendung.
-2 Im Falle einer Handänderung darf das Schweizerische Seeschiffs-
+### Begriff <br>des Reeders
 
-registeramt den Erwerber eines Seeschiffes nur eintragen, wenn eine
-Übereinstimmungsbescheinigung vorgelegt wird.
-3 Eine
+###### Art. 45
 
-Schiffsverschreibung kann im Register der schweizerischen
-Seeschiffe nur eingetragen werden, wenn das Schweizerische Seeschifffahrtsamt bescheinigt, dass die Vorschriften über die Herkunft
-der fremden Mittel nach Artikel 24 Absatz 1 eingehalten sind.39
+<sup>1</sup> Der Reeder ist der Eigentümer des Schiffes oder jede andere Organisation oder Person, die vom Eigentümer die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäss dem Seearbeitsübereinkommen vom 23. Februar 2006[^42] auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen.[^43]
 
-4 Eine Nutzniessung kann im Register der schweizerischen Seeschiffe
+<sup>2</sup> Der Reeder hat das Seeschiff auszurüsten, zu bemannen und zu verproviantieren. Er ernennt und entlässt den Kapitän. Unter Vorbehalt seiner gesetzlichen Befugnisse und Pflichten werden die Obliegenheiten des Kapitäns vom Reeder frei bestimmt.
 
-nur zugunsten eines Nutzniessers eingetragen werden, der durch eine
-Bescheinigung des Schweizerischen Seeschifffahrtsamtes nachweist,
-dass er die Bedingungen der Artikel 18–23 erfüllt. Das Berichtigungsverfahren findet entsprechende Anwendung.
+### Der <br>schweizerische Reeder
 
-38
-39
+###### Art. 46
 
-14
+<sup>1</sup> Der Reeder eines schweizerischen Seeschiffes muss die für den Eigentümer nach den Artikeln 18–23 aufgestellten Bedingungen sowie die vom Bundesrat vorgeschriebenen Voraussetzungen über die Herkunft der in seinem Unternehmen investierten Mittel erfüllen, auch wenn er nicht Eigentümer des Seeschiffes ist. Desgleichen muss er die Vorschriften über die Staatsangehörigkeit der Schiffsbesatzung einhalten.[^44]
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>2</sup> Ohne Rücksicht auf die vom Reeder für die Verwendung des Seeschiffes getroffenen Anordnungen muss der Betrieb des Seeschiffes von der Schweiz aus durch eine mit Rücksicht auf die schweizerischen Interessen zweckmässig ausgebaute Betriebsorganisation geleitet werden, welche in der Lage ist, die in Artikel 45 Absatz 2 vorgesehenen betrieblichen Massnahmen durchzuführen oder anzuordnen und zu überwachen. Der Kapitän untersteht für alle den Besitz und die Führung des Seeschiffes betreffenden Belange ständig dem schweizerischen Reeder.
 
-Seeschifffahrtsgesetz
+<sup>3</sup> Sind diese Bedingungen nicht mehr erfüllt, so hat das SSA dem Reeder eine Frist von mindestens 30 Tagen anzusetzen, innert der die Bedingungen wieder zu erfüllen sind. Sind nach Ablauf dieser Frist die Bedingungen nicht erfüllt, so kann das SSA den Rückzug des Seebriefes anordnen.
 
-747.30
+### Betriebssicherheit der Seeschiffe
 
-Art. 38
-Privilegien und
-Hypotheken
+###### Art. 47
 
-1 Die im Internationalen Übereinkommen vom 10. April 192640 zur
-einheitlichen Feststellung einzelner Regeln über Privilegien und Hypotheken an Seeschiffen aufgeführten Privilegien sind gesetzliche
-Pfandrechte ohne Eintragung und gehen den im Register der schweizerischen Seeschiffe eingetragenen Pfandrechten im Range vor. Die
-Bestimmungen der Artikel 1–13 des Übereinkommens finden auf die
-Entstehung, den Inhalt, den Umfang und die Wirkungen dieser gesetzlichen Pfandrechte Anwendung.
-2 Die gesetzlichen Pfandrechte erlöschen mit der Tilgung der sicher-
+<sup>1</sup> Der Bundesrat erlässt nach Anhören der beteiligten Kreise und unter Berücksichtigung der internationalen Übereinkommen und der in der Seeschifffahrt geltenden Gebräuche die erforderlichen Vorschriften über die Ausrüstung, die Bemannung und die Sicherheit der Seeschiffe sowie über den Schutz des menschlichen Lebens.
 
-gestellten Forderung, mit der Zwangsverwertung des Seeschiffes, oder
-wenn die Voraussetzungen der Artikel 9 und 10 des Übereinkommens
-gegeben sind.
-Art. 39
-Einseitige
-Ablösung der
-Pfandrechte
+<sup>2</sup> Missachtet der Reeder eines schweizerischen Seeschiffes diese Vorschriften, so findet Artikel 31 entsprechende Anwendung.
 
-1 Wird das Seeschiff freihändig verkauft, so fordert das Schweizeri-
+### Haftung des Reeders
 
-sche Seeschiffsregisteramt auf Begehren des Erwerbers die Gläubiger
-der durch ein gesetzliches Pfandrecht ohne Eintragung gesicherten
-Forderungen durch zweimalige Bekanntmachung im Bundesblatt und
-im Schweizerischen Handelsamtsblatt auf, binnen einer mindestens
-auf einen Monat bemessenen Frist seit der zweiten Bekanntmachung
-dem Amte zuhanden des Erwerbers die Erklärung abzugeben, ob sie
-das Pfandrecht auch ihm gegenüber beanspruchen.
-2 Der Pfandgläubiger, der diese Frist unbenutzt verstreichen lässt, ver-
+###### Art. 48
 
-liert sein Pfandrecht am Seeschiff; an dessen Stelle tritt ein gesetzliches Pfandrecht ohne Eintragung an der Kaufpreisforderung des Veräusserers, soweit diese noch geschuldet ist.
-Art. 40
-Wirkung der
-Streichung
+<sup>1</sup> Der Reeder haftet für den Schaden, den ein Mitglied der Schiffsbesatzung, ein Lotse oder eine weitere an Bord des Seeschiffes tätige Person in Ausübung ihrer dienstlichen Verrichtungen einem Dritten zugefügt haben, sofern er nicht beweist, dass diesen Hilfspersonen keinerlei Verschulden zur Last falle. Er haftet jedoch Personen, denen aus der gleichen Ursache vertragliche Schadenersatzansprüche zustehen, nur soweit, als diese gehen.[^45]
 
-1 Die Streichung eines Seeschiffes im Register wirkt sich nur auf des-
+<sup>2</sup> Der Reeder kann auf denjenigen, der den Schaden gestiftet hat, insoweit Rückgriff nehmen, als dieser selbst schadenersatzpflichtig ist. Ist der Reeder Mieter des Seeschiffes, so hat er gegen den Schiffseigentümer einen Rückgriffsanspruch nur wegen verborgener Konstruktionsmängel oder mangelhaften Unterhalts des Seeschiffes vor Beginn der Miete.
 
-sen Staatsangehörigkeit aus.
-2 Nach erfolgter Streichung des Seeschiffes im Register bleiben die
+<sup>3</sup> Der Reeder eines Öltankschiffes haftet für Verschmutzungsschäden nach den Artikeln 1–11 des Internationalen Übereinkommens vom 29. November 1969[^46] über die zivilrechtliche Haftung für Ölverschmutzungsschäden und den dazugehörigen Protokollen vom 19. November 1976[^47] und 27. November 1992[^48], sobald diese in Kraft getreten sind.[^49]
 
-Eintragungen zur Aufrechterhaltung der privaten Rechte bestehen.
+### Beschränkung der Haftung
 
-Dritter Abschnitt: Der Seebrief
-Art. 41
-Art, Bedeutung
-und Inhalt
+###### Art. 49[^50]
 
-40
+<sup>1</sup> Für die Beschränkung der Haftung des Schiffseigentümers und des Reeders sowie der Haftung des Verfrachters und Seefrachtführers auch aus Verträgen über die Verwendung eines Seeschiffes gelten die Artikel 1–13 des Übereinkommens vom 19. November 1976[^51] über die Beschränkung der Haftung für Seeforderungen.[^52]
 
-1 Jedes schweizerische Seeschiff hat an Bord seinen Seebrief mitzu-
+<sup>1bis</sup> Bei Ölverschmutzungsschäden richtet sich die Haftungsbeschränkung nach dem Internationalen Übereinkommen vom 29. November 1969[^53] über die zivilrechtliche Haftung für Ölverschmutzungsschäden und den dazugehörigen Protokollen vom 19. November 1976[^54] und 27. November 1992[^55], sobald diese in Kraft getreten sind.[^56]
 
-führen.
+<sup>2</sup> Ein die Beschränkung der Haftung ausschliessendes eigenes Verschulden des Schiffseigentümers, Reeders, Verfrachters oder Seefrachtführers ist von demjenigen zu beweisen, der sich darauf beruft.
 
-SR 0.747.322.2
+### Verfahren
 
-15
+###### Art. 50[^57]
 
-747.30
+Eine Verordnung des Bundesrates bestimmt das Verfahren und die Fristen zur Durchführung der Bestimmungen über die Haftungsbeschränkung.
 
-Schifffahrt
+## Zweiter Abschnitt: Der Kapitän
 
-2 Der
+### Die Schiffsgewalt
 
-Seebrief beurkundet, dass das Seeschiff zur Führung der
-Schweizer Flagge berechtigt und verpflichtet ist. Der Seebrief dient
-zur Kennzeichnung des Schiffes; er enthält zu diesem Zwecke den
-Namen des Reeders und den wesentlichen Inhalt der Eintragungen im
-Register der schweizerischen Seeschiffe.
+###### Art. 51
 
-3 Im Seebrief ist seine Gültigkeitsdauer vermerkt, welche höchstens
+<sup>1</sup> Der von Reeder bestellte Kapitän ist von Gesetzes wegen zur Ausübung der Befehlsgewalt über das Seeschiff befugt und verpflichtet.
 
-fünf Jahre betragen kann. Mit der Streichung des Seeschiffes im
-Register verliert der Seebrief in jedem Falle seine Gültigkeit.
-4 Die Zulassung zur Seeschifffahrt und die Ausstellung eines Seebrie-
+<sup>2</sup> Der Kapitän hat sich an Bord des Seeschiffes zu befinden und während der ganzen Dauer der Reise die Befehlsgewalt selbst auszuüben, ausser wenn er in einem Hafen notwendiger- oder üblicherweise an Land geht.
 
-fes haben nicht die Bedeutung einer obrigkeitlichen Konzession.
-Art. 42
-Aushändigung
-und Rückgabe
+<sup>3</sup> Muss der Kapitän das Seeschiff verlassen oder ist er an der Ausübung seiner Obliegenheiten verhindert, so ist das ranghöchste und rangälteste Mitglied der Deckbesatzung von Gesetzes wegen befugt und verpflichtet, die Befehlsgewalt über das Seeschiff auszuüben.
 
-1 Der Seebrief wird vom Schweizerischen Seeschifffahrtsamt ausge-
+<sup>4</sup> Wer die tatsächliche Befehlsgewalt an Bord eines Seeschiffes ausübt, hat von Gesetzes wegen die Pflichten und die zivil- und strafrechtliche Verantwortung des Kapitäns.
 
-stellt. Der Seebrief darf nur einem schweizerischen Reeder übergeben
-werden.
-2 Ist das Seeschiff im Register der schweizerischen Seeschiffe einge-
+### Nautische <br>Führung des <br>Seeschiffes
 
-tragen, so kann das Schweizerische Seeschifffahrtsamt ausnahmsweise
-durch ein schweizerisches Konsulat einen provisorischen Seebrief mit
-einer Gültigkeitsdauer von höchstens drei Monaten ausstellen lassen.
-3 Jeder Seebrief, auch ein provisorischer, ist nach Ablauf seiner Gül-
+###### Art. 52
 
-tigkeitsdauer, oder wenn vor diesem Zeitpunkt ein neuer Seebrief ausgestellt worden ist, durch den Reeder dem Schweizerischen Seeschifffahrtsamt zurückzugeben.
-Art. 43
-Verlängerung,
-Änderung,
-Ersatz
+<sup>1</sup> Der Kapitän ist allein für die Führung des Seeschiffes verantwortlich.
 
-1 Solange die Bedingungen für die Eintragung eines Seeschiffes im
+<sup>2</sup> Der Kapitän führt das Seeschiff in Anwendung der anerkannten Regeln der Nautik und unter Befolgung der internationalen Übereinkommen und der für die Seeschifffahrt allgemein geltenden Gebräuche sowie der Vorschriften der Staaten, in deren Territorialgewässer sich das Seeschiff befindet.
 
-Register der schweizerischen Seeschiffe erfüllt sind, muss der Seebrief
-je nach den Umständen verlängert, geändert oder ersetzt werden.
-2 Die schweizerischen Konsulate sind befugt, Seebriefe nach den Wei-
+<sup>3</sup> Der Kapitän hat dafür zu sorgen, dass sich das Schiff in seetüchtigem Zustand befindet und für die ganze Dauer der Reise gehörig ausgerüstet, bemannt und verproviantiert ist.
 
-sungen des Schweizerischen Seeschifffahrtsamtes zu verlängern oder
-zu ändern.
-3 Verlorene
+### Sorge für sichere Überfahrt
 
-oder abhanden gekommene Seebriefe erklärt das Seeschifffahrtsamt ungültig. Die Ungültigerklärung ist im Bundesblatt
-und im Schweizerischen Handelsamtsblatt zu veröffentlichen.
+###### Art. 53
 
-4 Das Schweizerische Seeschifffahrtsamt stellt einen neuen Brief aus,
+<sup>1</sup> Der Kapitän hat nach den bestehenden Gebräuchen alle erforderlichen Massnahmen zu treffen, um die Interessen des Schiffseigentümers, des Reeders, der Schiffsbesatzung, der Passagiere und der Ladungsbeteiligten zu schützen und zu wahren. Der Kapitän sorgt für gehörige Stauung nach Seemannsbrauch.
 
-wenn das Seeschiff den Eigentümer oder Reeder wechselt, wenn der
-Seebrief unbrauchbar geworden ist oder wenn er ungültig erklärt
-wurde.
+<sup>2</sup> In Notfällen hat der Kapitän alle zum Schutz des Lebens, des Seeschiffes und der Ladung unmittelbar erforderlichen Massnahmen zu treffen; bevor er eine aussergewöhnliche Massnahme trifft, hat er jedoch, sofern die Umstände es erlauben, das Einverständnis des Reeders einzuholen.
 
-16
+### Ordnung an Bord und Anheuerung der Schiffsmannschaft
 
-Seeschifffahrtsgesetz
+###### Art. 54
 
-747.30
+<sup>1</sup> Alle an Bord befindlichen Personen unterstehen der Befehlsgewalt des Kapitäns, deren Inhalt und Umfang den im Seerecht allgemein anerkannten Regeln und Gebräuchen entspricht. Der Kapitän ist für die Ordnung an Bord verantwortlich und übt die Disziplinargewalt aus.
 
-Art. 44
-Rückzug des
-Seebriefes
+<sup>2</sup> Dem Kapitän obliegt die Anheuerung der Schiffsbesatzung, soweit der Reeder sich diese nicht selbst vorbehält. Verringert sich jedoch das Deck oder Maschinenpersonal so, dass sein Bestand unter die übliche Zahl sinkt, so ist der Kapitän verpflichtet, die notwendigen Ersatzleute sobald als möglich anzuheuern.
 
-Das Schweizerische Seeschifffahrtsamt ist nur in den Fällen der Artikel 27, 31, 46 und 91 Absatz 1 berechtigt, den Seebrief zurückzuziehen oder die Verlängerung oder den Ersatz zu verweigern. Vorbehalten bleiben die vom Bundesrat gestützt auf Artikel 6 getroffenen
-Massnahmen sowie das Recht der Betreibungs- und Konkursbehörden
-zur Einziehung des Seebriefes.
+### Die Vertretungsmacht
 
-Dritter Titel: Der Betrieb der Seeschifffahrt
-Erster Abschnitt: Der Reeder
-Art. 45
-Begriff
-des Reeders
+###### Art. 55
 
-1 Der Reeder ist der Eigentümer des Schiffes oder jede andere Organi-
+<sup>1</sup> Der Kapitän ist der gesetzliche Vertreter des Reeders. Eine Beschränkung der Vertretungsmacht ist gegenüber gutgläubigen Dritten unwirksam. Zur Veräusserung oder Belastung des Seeschiffes ist der Kapitän jedoch nicht ermächtigt.
 
-sation oder Person, die vom Eigentümer die Verantwortung für den
-Betrieb des Schiffes übernommen hat und die sich mit der Übernahme
-dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu
-erfüllen, die den Reedern gemäss dem Seearbeitsübereinkommen vom
-23. Februar 200641 auferlegt werden, ungeachtet dessen, ob andere
-Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen.42
-2 Der Reeder hat das Seeschiff auszurüsten, zu bemannen und zu ver-
+<sup>2</sup> In der Ausübung seiner kommerziellen Obliegenheiten hat sich der Kapitän an die Weisungen des Reeders zu halten. Er hat den Reeder nach den bestehenden Gebräuchen über alle Belange des Seeschiffes und der Ladung auf dem Laufenden zu halten.
 
-proviantieren. Er ernennt und entlässt den Kapitän. Unter Vorbehalt
-seiner gesetzlichen Befugnisse und Pflichten werden die Obliegenheiten des Kapitäns vom Reeder frei bestimmt.
-Art. 46
-Der
-schweizerische
-Reeder
+<sup>3</sup> Rechtsstreitigkeiten, die das Seeschiff betreffen, hat der Kapitän dem Reeder unverzüglich zu melden. Solange sich der Reeder nicht durch einen andern bevollmächtigten Vertreter am Rechtsstreit beteiligt, vertritt der Kapitän den Reeder als Kläger oder Beklagten vor Gericht.
 
-1 Der
+### Zivilrechtliche Aufgaben<sup>[^58]</sup>
 
-Reeder eines schweizerischen Seeschiffes muss die für den
-Eigentümer nach den Artikeln 18–23 aufgestellten Bedingungen sowie
-die vom Bundesrat vorgeschriebenen Voraussetzungen über die Herkunft der in seinem Unternehmen investierten Mittel erfüllen, auch
-wenn er nicht Eigentümer des Seeschiffes ist. Desgleichen muss er die
-Vorschriften über die Staatsangehörigkeit der Schiffsbesatzung einhalten.43
+###### Art. 56
 
-2 Ohne Rücksicht auf die vom Reeder für die Verwendung des See-
+<sup>1</sup> Der Kapitän beurkundet an Bord des Seeschiffes erfolgte Geburten und Todesfälle durch Eintragung im Schiffstagebuch und übergibt einen Auszug aus dem Schiffstagebuch dem nächsten schweizerischen Konsulat. Dieses übermittelt den Auszug an das SSA zuhanden des Eidgenössischen Amtes für das Zivilstandswesen.[^59]
 
-schiffes getroffenen Anordnungen muss der Betrieb des Seeschiffes
-von der Schweiz aus durch eine mit Rücksicht auf die schweizerischen
-Interessen zweckmässig ausgebaute Betriebsorganisation geleitet
-werden, welche in der Lage ist, die in Artikel 45 Absatz 2 vorge41
-42
-43
+<sup>2</sup> An Bord eines schweizerischen Seeschiffes erfolgte Geburten und Todesfälle von Schweizerbürgern sind im Geburts- und Todesregister des Heimatortes, und von Ausländern, für welche eine zivilstandsamtliche Beurkundung im Ausland nicht erfolgt ist, im Geburts- und Todesregister des Kantons Basel-Stadt einzutragen.[^60]
 
-SR 0.822.81
-Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>3</sup> Stirbt eine Person an Bord eines schweizerischen Seeschiffes, so hat der Kapitän die vorhandenen Nachlassgegenstände auf Grund eines von ihm und einem weitern Mitglied der Schiffsbesatzung zu errichtenden Inventars sowie allfällige letztwillige Verfügungen in Verwahrung zu nehmen und dem nächsten schweizerischen Konsulat zu übergeben.
 
-17
+### Strafrechtliche Befugnisse
 
-747.30
+###### Art. 57
 
-Schifffahrt
+<sup>1</sup> Ist an Bord eine strafbare Handlung begangen worden, so hat der Kapitän die Befugnisse der Polizei im Rahmen der Strafverfolgung und führt die Ermittlungen bis zum Eingreifen der zuständigen Behörde.[^61]
 
-sehenen betrieblichen Massnahmen durchzuführen oder anzuordnen
-und zu überwachen. Der Kapitän untersteht für alle den Besitz und die
-Führung des Seeschiffes betreffenden Belange ständig dem schweizerischen Reeder.
-3 Sind diese Bedingungen nicht mehr erfüllt, so hat das Schweizeri-
+<sup>2</sup> Zu diesem Zweck nimmt er diejenigen Ermittlungshandlungen vor, die keinen Aufschub ertragen, stellt er Spuren und Beweismittel sicher, ermittelt und befragt geschädigte und tatverdächtige Personen und nimmt tatverdächtige Personen nötigenfalls fest. Artikel 306 der Strafprozessordnung vom 5. Oktober 2007[^62] ist sinngemäss anwendbar.[^63]
 
-sche Seeschifffahrtsamt dem Reeder eine Frist von mindestens 30 Tagen anzusetzen, innert der die Bedingungen wieder zu erfüllen sind.
-Sind nach Ablauf dieser Frist die Bedingungen nicht erfüllt, so kann
-das Schweizerische Seeschifffahrtsamt den Rückzug des Seebriefes
-anordnen.
-Art. 47
-Betriebssicherheit der Seeschiffe
+<sup>3</sup> Der Kapitän verfasst einen Bericht über seine Untersuchungshandlungen und das Ergebnis seiner Ermittlungen. Er hält diesen Bericht, die Zeugeneinvernahmeprotokolle und sonstigen Beweisstücke zur Verfügung der zuständigen Behörde und bringt diese Tatsachen und Unterlagen der Staatsanwaltschaft des Kantons Basel-Stadt sowie dem nächsten schweizerischen Konsulat zur Kenntnis.
 
-1 Der Bundesrat erlässt nach Anhören der beteiligten Kreise und unter
+<sup>4</sup> Der Bundesrat kann besondere Verfahrensvorschriften erlassen.
 
-Berücksichtigung der internationalen Übereinkommen und der in der
-Seeschifffahrt geltenden Gebräuche die erforderlichen Vorschriften
-über die Ausrüstung, die Bemannung und die Sicherheit der Seeschiffe sowie über den Schutz des menschlichen Lebens.
-2 Missachtet der Reeder eines schweizerischen Seeschiffes diese Vor-
+### Schiffspapiere
 
-schriften, so findet Artikel 31 entsprechende Anwendung.
-Art. 48
-Haftung des
-Reeders
+###### Art. 58
 
-1 Der Reeder haftet für den Schaden, den ein Mitglied der Schiffs-
+<sup>1</sup> Der Kapitän hat dafür zu sorgen, dass sich die zum Ausweis für das Seeschiff, die Schiffsbesatzung und Passagiere und die Ladung erforderlichen Papiere an Bord befinden. Er sorgt insbesondere für die Führung des Schiffs- und des Maschinentagebuches.
 
-besatzung, ein Lotse oder eine weitere an Bord des Seeschiffes tätige
-Person in Ausübung ihrer dienstlichen Verrichtungen einem Dritten
-zugefügt haben, sofern er nicht beweist, dass diesen Hilfspersonen
-keinerlei Verschulden zur Last falle. Er haftet jedoch Personen, denen
-aus der gleichen Ursache vertragliche Schadenersatzansprüche zustehen, nur soweit, als diese gehen.44
-2 Der
+<sup>2</sup> Im Schiffstagebuch sind der Reihenfolge nach und unter genauer Angabe des Zeitpunktes ihres Eintrittes und der Eintragung alle nautischen, meteorologischen und sonstigen erheblichen Begebenheiten der Reise einzutragen. Die Eintragungen sind, soweit die Umstände es zulassen, täglich vorzunehmen. Die Richtigkeit der Eintragungen wird von dem mit der Führung des Schiffstagebuches beauftragten Schiffsoffizier unterschriftlich bescheinigt; der Kapitän hat die Eintragungen zu prüfen und seinerseits zu unterzeichnen.
 
-Reeder kann auf denjenigen, der den Schaden gestiftet hat,
-insoweit Rückgriff nehmen, als dieser selbst schadenersatzpflichtig ist.
-Ist der Reeder Mieter des Seeschiffes, so hat er gegen den Schiffseigentümer einen Rückgriffsanspruch nur wegen verborgener Konstruktionsmängel oder mangelhaften Unterhalts des Seeschiffes vor
-Beginn der Miete.
+<sup>3</sup> Wer ein berechtigtes Interesse glaubhaft macht, kann durch Vermittlung des Schweizerischen Seeschifffahrtsamtes gegen Bezahlung der Kosten einen Auszug aus dem Schiffstagebuch sowie Abschriften der Protokolle, Berichte und sonstigen vom Kapitän oder dessen Schiffsbesatzung ausgefertigten Urkunden verlangen.
 
-44
+### Verkehr mit Konsulaten
 
-18
+###### Art. 59
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>1</sup> Befindet sich im Hafen, den das Seeschiff anläuft oder in dem es seine Reise beendet, ein schweizerisches Konsulat, so hat der Kapitän dem Konsul die erfolgte Ankunft des Seeschiffes zu melden und ihn rechtzeitig von dessen Abfahrt zu verständigen.
 
-Seeschifffahrtsgesetz
+<sup>2</sup> Bis zur Ausfahrt des Seeschiffes hat der Kapitän die Schiffspapiere zur Verfügung des Konsulates zu halten.
 
-747.30
+<sup>3</sup> Das Konsulat ist auf Begehren des Kapitäns oder der betroffenen Arbeitgeber- und Arbeitnehmerorganisation befugt, im Namen der Schweizerischen Eidgenossenschaft bei der zuständigen Behörde die Rechtshilfe eines ausländischen Staates zu verlangen.[^64]
 
-3 Der Reeder eines Öltankschiffes haftet für Verschmutzungsschäden
+# Vierter Titel: Die Schiffsbesatzung
 
-nach den Artikeln 1–11 des Internationalen Übereinkommens vom
-29. November 196945 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und den dazugehörigen Protokollen vom 19. November 197646 und 27. November 199247, sobald diese in Kraft getreten sind.48
-Art. 4949
-Beschränkung
-der Haftung
+## Erster Abschnitt: Allgemeine Bestimmungen
 
-1 Für die Beschränkung der Haftung des Schiffseigentümers und des
+### Zusammensetzung
 
-Reeders sowie der Haftung des Verfrachters und Seefrachtführers
-auch aus Verträgen über die Verwendung eines Seeschiffes gelten die
-Artikel 1–13 des Übereinkommens vom 19. November 197650 über
-die Beschränkung der Haftung für Seeforderungen.51
-1bis Bei Ölverschmutzungsschäden richtet sich die Haftungsbeschränkung nach dem Internationalen Übereinkommen vom 29. November
-196952 über die zivilrechtliche Haftung für Ölverschmutzungsschäden
-und den dazugehörigen Protokollen vom 19. November 197653 und
-27. November 199254, sobald diese in Kraft getreten sind.55
-2 Ein die Beschränkung der Haftung ausschliessendes eigenes Ver-
+###### Art. 60
 
-schulden des Schiffseigentümers, Reeders, Verfrachters oder Seefrachtführers ist von demjenigen zu beweisen, der sich darauf beruft.
-Art. 5056
-Verfahren
+<sup>1</sup> Mitglieder der Schiffsbesatzung sind der Kapitän und die Seeleute, die einen Dienst an Bord versehen und in der Musterrolle eingetragen sind.[^65]
 
-45
-46
-47
-48
+<sup>2</sup> Schiffsoffiziere sind diejenigen Seeleute, welche einen entsprechenden Fähigkeitsausweis besitzen und in dieser Eigenschaft angeheuert worden sind.
 
-49
-50
-51
-52
-53
-54
-55
+<sup>3</sup> Das SSA kann, wenn es zur Wahrung schweizerischer Interessen notwendig ist, jederzeit und ohne Grundangabe die Entlassung eines Mitglieds der Schiffsbesatzung verfügen. Der Bund hat den Schaden zu ersetzen, der aus einer solchen Verfügung dem entlassenen Mitglied der Schiffsbesatzung und dem Reeder erwächst, es sei denn, dass den Reeder oder den Seemann ein Verschulden an der Entlassung trifft.
 
-56
+### Staatsangehörigkeit und <br>berufliche Ausbildung
 
-Eine Verordnung des Bundesrates bestimmt das Verfahren und die
-Fristen zur Durchführung der Bestimmungen über die Haftungsbeschränkung.
+###### Art. 61
 
-SR 0.814.291
-SR 0.814.291.1
-SR 0.814.291.2
-Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997
-(AS 1997 2184; BBl 1995 IV 241).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-SR 0.747.331.53
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-SR 0.814.291
-SR 0.814.291.1
-SR 0.814.291.2
-Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717).
-Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997
-(AS 1997 2184; BBl 1995 IV 241).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>1</sup> Der Bundesrat kann Vorschriften erlassen über die Mindestzahl von Kapitänen und Seeleuten schweizerischer Staatsangehörigkeit an Bord schweizerischer Seeschiffe.[^66]
 
-19
+<sup>2</sup> Der Bund kann die berufliche Ausbildung schweizerischer Kapitäne und Seeleute unterstützen. Der Bundesrat bestimmt die Unterstützungsmassnahmen.[^67]
 
-747.30
+### Berufliche Voraussetzungen
 
-Schifffahrt
+###### Art. 62
 
-Zweiter Abschnitt: Der Kapitän
-Art. 51
-Die Schiffsgewalt
+<sup>1</sup> Als Mitglieder der Schiffsbesatzung eines schweizerischen Seeschiffes können unter Vorbehalt von Artikel 61 Absatz 1 alle Personen angeheuert werden, die einen gültigen Reisepass oder einen gleichwertigen Identitätsausweis besitzen und sich über ihre Befähigung zum vorgesehenen Dienst ausweisen.
 
-1 Der von Reeder bestellte Kapitän ist von Gesetzes wegen zur Aus-
+<sup>2</sup> Als Schiffsoffiziere für den Deck-, Maschinen- oder Funkdienst eines schweizerischen Seeschiffes können nur Seeleute angeheuert werden, die einen vom Schweizerischen Seeschifffahrtsamt oder von der zuständigen Behörde eines andern seefahrenden Staates ausgestellten Fähigkeitsausweis für den vorgesehenen Dienst besitzen.
 
-übung der Befehlsgewalt über das Seeschiff befugt und verpflichtet.
-2 Der Kapitän hat sich an Bord des Seeschiffes zu befinden und wäh-
+<sup>3</sup> Als Kapitän eines schweizerischen Seeschiffes kann nur bestellt werden, wer ein vom Schweizerischen Seeschifffahrtsamt ausgestelltes oder anerkanntes Kapitänspatent besitzt.
 
-rend der ganzen Dauer der Reise die Befehlsgewalt selbst auszuüben,
-ausser wenn er in einem Hafen notwendiger- oder üblicherweise an
-Land geht.
-3 Muss der Kapitän das Seeschiff verlassen oder ist er an der Aus-
+### Arbeits- und <br>Sozialversicherungsrecht
 
-übung seiner Obliegenheiten verhindert, so ist das ranghöchste und
-rangälteste Mitglied der Deckbesatzung von Gesetzes wegen befugt
-und verpflichtet, die Befehlsgewalt über das Seeschiff auszuüben.
-4 Wer die tatsächliche Befehlsgewalt an Bord eines Seeschiffes aus-
+###### Art. 63[^68]
 
-übt, hat von Gesetzes wegen die Pflichten und die zivil- und strafrechtliche Verantwortung des Kapitäns.
-Art. 52
-Nautische
-Führung des
-Seeschiffes
+<sup>1</sup> An Bord schweizerischer Seeschiffe gilt für Mitglieder der Besatzung das schweizerische Arbeits- und Sozialversicherungsrecht, <br>soweit keine Ausnahmen oder Abweichungen im Gesetz oder internationalen Übereinkommen vorgesehen oder vom Bundesrat bestimmt werden.
 
-1 Der Kapitän ist allein für die Führung des Seeschiffes verantwort-
+<sup>2</sup>
 
-lich.
-2 Der
+Der Bundesrat erlässt unter Berücksichtigung der internationalen Übereinkommen und der in der Seeschifffahrt geltenden Gebräuche sowie nach Anhörung der beteiligten Kreise die Bestimmungen über:
 
-Kapitän führt das Seeschiff in Anwendung der anerkannten
-Regeln der Nautik und unter Befolgung der internationalen Übereinkommen und der für die Seeschifffahrt allgemein geltenden Gebräuche sowie der Vorschriften der Staaten, in deren Territorialgewässer
-sich das Seeschiff befindet.
+- a. Mindestanforderungen für die Arbeit von Seeleuten auf Schiffen;
+- b. Beschäftigungsbedingungen;
+- c. Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich Bedienung;
+- d. Gesundheitsschutz, medizinische Betreuung, soziale Betreuung und Gewährleistung der sozialen Sicherheit;
+- e. Erfüllung und Durchsetzung des Seearbeitsübereinkommens vom 23. Februar 2006[^69].[^70]
 
-3 Der Kapitän hat dafür zu sorgen, dass sich das Schiff in seetüchti-
+### Musterrolle
 
-gem Zustand befindet und für die ganze Dauer der Reise gehörig
-ausgerüstet, bemannt und verproviantiert ist.
-Art. 53
-Sorge für sichere
-Überfahrt
+###### Art. 64
 
-1 Der Kapitän hat nach den bestehenden Gebräuchen alle erforder-
+<sup>1</sup> Der Kapitän führt die Musterrolle in der vom Schweizerischen Seeschifffahrtsamt vorgeschriebenen Form.
 
-lichen Massnahmen zu treffen, um die Interessen des Schiffseigentümers, des Reeders, der Schiffsbesatzung, der Passagiere und der
-Ladungsbeteiligten zu schützen und zu wahren. Der Kapitän sorgt für
-gehörige Stauung nach Seemannsbrauch.
-2 In Notfällen hat der Kapitän alle zum Schutz des Lebens, des See-
+<sup>2</sup> Jeder für den Dienst an Bord eines schweizerischen Seeschiffes angeheuerte Seemann ist vor der ersten Ausfahrt des Schiffes nach der Anheuerung in der Musterrolle einzutragen. Die Eintragung hat über die Personalien des Seemannes, seine Stellung an Bord und die der Anheuerung zugrunde liegenden Bedingungen und Ausweise Aufschluss zu geben.
 
-schiffes und der Ladung unmittelbar erforderlichen Massnahmen zu
-treffen; bevor er eine aussergewöhnliche Massnahme trifft, hat er
-jedoch, sofern die Umstände es erlauben, das Einverständnis des Reeders einzuholen.
+<sup>3</sup> Verlässt der Seemann den Dienst an Bord, so hat ihn der Kapitän in der Musterrolle unter Angabe der Umstände des Ausscheidens zu streichen.
 
-20
+<sup>4</sup> Wer sich an Bord befindet ohne einen Dienst zu versehen, ist, sofern er nicht auf der Passagierliste aufgenommen ist, vom Kapitän in der Musterrolle zu vermerken.
 
-Seeschifffahrtsgesetz
+### Anmusterung und <br>Abmusterung
 
-747.30
+###### Art. 65
 
-Art. 54
-Ordnung an
-Bord und
-Anheuerung der
-Schiffsmannschaft
+<sup>1</sup> Die Anmusterung eines Seemannes erfolgt unter Ausschluss von Stellenvermittlern in Gegenwart eines schweizerischen Konsuls und womöglich an Bord des Seeschiffes.
 
-1 Alle an Bord befindlichen Personen unterstehen der Befehlsgewalt
+<sup>2</sup> Der Kapitän oder ein anderer bevollmächtigter Vertreter des Reeders und der angeheuerte Seemann unterzeichnen in der Musterrolle die betreffende Eintragung.
 
-des Kapitäns, deren Inhalt und Umfang den im Seerecht allgemein
-anerkannten Regeln und Gebräuchen entspricht. Der Kapitän ist für
-die Ordnung an Bord verantwortlich und übt die Disziplinargewalt
-aus.
-2 Dem Kapitän obliegt die Anheuerung der Schiffsbesatzung, soweit
+<sup>3</sup> Nach erfolgter Unterzeichnung durch die Parteien erklärt der Konsul durch Beisetzung eines Sichtvermerks in der Musterrolle die Anmusterung für gültig. Befindet sich im Anmusterungshafen kein erreichbares schweizerisches Konsulat, so ist die Eintragung in der Musterrolle dem nächsten Konsulat zur Genehmigung zu unterbreiten.
 
-der Reeder sich diese nicht selbst vorbehält. Verringert sich jedoch das
-Deck oder Maschinenpersonal so, dass sein Bestand unter die übliche
-Zahl sinkt, so ist der Kapitän verpflichtet, die notwendigen Ersatzleute
-sobald als möglich anzuheuern.
-Art. 55
-Die Vertretungsmacht
+<sup>4</sup> Die Abmusterung erfolgt in der gleichen Form wie die Anmusterung. Hat der Konsul Verdacht, dass der Seemann in unzulässiger Weise aus der Musterrolle gestrichen worden ist, so erstattet er dem Schweizerischen Seeschifffahrtsamt Bericht.
 
-1 Der
+### Seemannsbuch
 
-Kapitän ist der gesetzliche Vertreter des Reeders. Eine Beschränkung der Vertretungsmacht ist gegenüber gutgläubigen Dritten
-unwirksam. Zur Veräusserung oder Belastung des Seeschiffes ist der
-Kapitän jedoch nicht ermächtigt.
+###### Art. 66[^71]
 
-2 In der Ausübung seiner kommerziellen Obliegenheiten hat sich der
+<sup>1</sup> Das SSA händigt jedem schweizerischen Mitglied der Besatzung eines schweizerischen Seeschiffes ein auf seinen Namen lautendes Seemannsbuch aus. Das Seemannsbuch kann auch einem schweizerischen Mitglied der Besatzung eines ausländischen Schiffes ausgehändigt werden. Ein Seemannsbuch oder ähnlicher Ausweis kann auch an Schweizer Bürger abgegeben werden, die solche Dokumente für die Ausübung weiterer Tätigkeiten zur See nachweislich benötigen.
 
-Kapitän an die Weisungen des Reeders zu halten. Er hat den Reeder
-nach den bestehenden Gebräuchen über alle Belange des Seeschiffes
-und der Ladung auf dem Laufenden zu halten.
-3 Rechtsstreitigkeiten, die das Seeschiff betreffen, hat der Kapitän dem
+<sup>2</sup> Der Kapitän trägt Art und Dauer der an Bord seines Seeschiffes geleisteten Arbeit bei der Abmusterung in das Seemannsbuch ein.
 
-Reeder unverzüglich zu melden. Solange sich der Reeder nicht durch
-einen andern bevollmächtigten Vertreter am Rechtsstreit beteiligt, vertritt der Kapitän den Reeder als Kläger oder Beklagten vor Gericht.
-Art. 56
-Zivilrechtliche
-Aufgaben57
+### Dienst an Bord
 
-1 Der Kapitän beurkundet an Bord des Seeschiffes erfolgte Geburten
+###### Art. 67
 
-und Todesfälle durch Eintragung im Schiffstagebuch und übergibt
-einen Auszug aus dem Schiffstagebuch dem nächsten schweizerischen
-Konsulat. Dieses übermittelt den Auszug an das Schweizerische Seeschifffahrtsamt zuhanden des Eidgenössischen Amtes für das Zivilstandswesen.58
-2 An Bord eines schweizerischen Seeschiffes erfolgte Geburten und
+<sup>1</sup> Der Dienst an Bord eines schweizerischen Seeschiffes hat an sich keinen Wechsel des Wohnsitzes zur Folge.
 
-Todesfälle von Schweizerbürgern sind im Geburts- und Todesregister
-des Heimatortes, und von Ausländern, für welche eine zivilstandsamtliche Beurkundung im Ausland nicht erfolgt ist, im Geburts- und
-Todesregister des Kantons Basel-Stadt einzutragen.59
-57
-58
-59
+<sup>2</sup> Das SSA kann ein Bordreglement für den Dienst an Bord schweizerischer Seeschiffe erlassen, in dem die Art der ärztlichen Untersuchung, der Körperpflege und üblichen Fürsorge an Bord und die Durchführung der Disziplinarmassnahmen geregelt werden. Das Bordreglement bedarf der Genehmigung des Bundesrates.
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>3</sup> Jedem Mitglied der Besatzung eines schweizerischen Seeschiffes wird anlässlich der Anheuerung die Schweizerische Seemannsordnung ausgehändigt. Die Schweizerische Seemannsordnung wird vom Schweizerischen Seeschifffahrtsamt zusammengestellt und enthält die hauptsächlichen für die Seeleute geltenden Bestimmungen.
 
-21
+## Zweiter Abschnitt: Der Heuervertrag
 
-747.30
+### Anwendung schweizerischen Rechts
 
-Schifffahrt
+###### Art. 68
 
-3 Stirbt eine Person an Bord eines schweizerischen Seeschiffes, so hat
+<sup>1</sup> Die Bestimmungen über den Heuervertrag finden auf alle an Bord schweizerischer Seeschiffe dienenden Seeleute Anwendung, ohne Rücksicht auf ihre Staatsangehörigkeit.
 
-der Kapitän die vorhandenen Nachlassgegenstände auf Grund eines
-von ihm und einem weitern Mitglied der Schiffsbesatzung zu errichtenden Inventars sowie allfällige letztwillige Verfügungen in Verwahrung zu nehmen und dem nächsten schweizerischen Konsulat zu übergeben.
-Art. 57
-Strafrechtliche
-Befugnisse
+<sup>2</sup> Für den Heuervertrag der Seeleute schweizerischer Seeschiffe kommt das Obligationenrecht[^72] zur Anwendung, soweit nicht die Bestimmungen dieses Gesetzes etwas anderes enthalten. Keine Anwendung finden jedoch Artikel 333*a* des Obligationenrechts über die Konsultation der Arbeitnehmervertretung bei Übergang des Arbeitsverhältnisses, die Artikel 335*d*–335*g*über die Massenentlassung sowie Artikel 336 Absatz 3.[^73]
 
-1 Ist an Bord eine strafbare Handlung begangen worden, so hat der
+### Abschluss des Heuervertrages
 
-Kapitän die Befugnisse der Polizei im Rahmen der Strafverfolgung
-und führt die Ermittlungen bis zum Eingreifen der zuständigen Behörde.60
-2 Zu diesem Zweck nimmt er diejenigen Ermittlungshandlungen vor,
+###### Art. 69
 
-die keinen Aufschub ertragen, stellt er Spuren und Beweismittel
-sicher, ermittelt und befragt geschädigte und tatverdächtige Personen
-und nimmt tatverdächtige Personen nötigenfalls fest. Artikel 306 der
-Strafprozessordnung vom 5. Oktober 200761 ist sinngemäss anwendbar.62
-3 Der Kapitän verfasst einen Bericht über seine Untersuchungshand-
+<sup>1</sup> Der Heuervertrag kann auf eine bestimmte Zeit, für eine oder mehrere Reisen oder auf unbestimmte Zeit abgeschlossen werden. Dauert ein auf bestimmte Zeit oder für mehrere Reisen abgeschlossener <br>Heuervertrag länger als ein Jahr, so gilt der Vertrag als auf unbestimmte Zeit abgeschlossen.
 
-lungen und das Ergebnis seiner Ermittlungen. Er hält diesen Bericht,
-die Zeugeneinvernahmeprotokolle und sonstigen Beweisstücke zur
-Verfügung der zuständigen Behörde und bringt diese Tatsachen und
-Unterlagen der Staatsanwaltschaft des Kantons Basel-Stadt sowie dem
-nächsten schweizerischen Konsulat zur Kenntnis.
-4 Der Bundesrat kann besondere Verfahrensvorschriften erlassen.
+<sup>2</sup> Der Heuervertrag bedarf zu seiner Gültigkeit der schriftlichen Form. Jede Partei hat Anspruch auf eine Ausfertigung des Vertrages. Die für den Seemann bestimmte Ausfertigung ist ihm spätestens bei der Anmusterung auszuhändigen.
 
-Art. 58
-Schiffspapiere
+<sup>3</sup> Die Wirkungen eines Heuervertrages beginnen spätestens mit der Einschiffung des Seemanns.
 
-1 Der Kapitän hat dafür zu sorgen, dass sich die zum Ausweis für das
+### Inhalt des <br>Heuervertrages
 
-Seeschiff, die Schiffsbesatzung und Passagiere und die Ladung erforderlichen Papiere an Bord befinden. Er sorgt insbesondere für die Führung des Schiffs- und des Maschinentagebuches.
-2 Im Schiffstagebuch sind der Reihenfolge nach und unter genauer
+###### Art. 70
 
-Angabe des Zeitpunktes ihres Eintrittes und der Eintragung alle nautischen, meteorologischen und sonstigen erheblichen Begebenheiten der
-Reise einzutragen. Die Eintragungen sind, soweit die Umstände es
-zulassen, täglich vorzunehmen. Die Richtigkeit der Eintragungen wird
-von dem mit der Führung des Schiffstagebuches beauftragten Schiffsoffizier unterschriftlich bescheinigt; der Kapitän hat die Eintragungen
-zu prüfen und seinerseits zu unterzeichnen.
-60
-61
-62
+Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar und deutlich umschreiben; insbesondere sind darin festzuhalten:
 
-22
+- a. Namen und Vornamen, Geburtsdatum, Geburtsort und Staatsangehörigkeit des Seemannes und bei Schweizerbürgern der Heimatort;
+- b. Ort und Tag der Anheuerung und des Dienstantritts;
+- c. die Bezeichnung des oder der Seeschiffe, auf denen der Seemann Dienst zu leisten hat;
+- d. die Reise oder die Reisen, welche durchgeführt werden sollen, sofern sie im Zeitpunkt der Anheuerung bereits bestimmt werden können;
+- e. der Dienst, für welchen der Seemann angeheuert wird;
+- f. ein Hinweis auf die gesetzlichen Bestimmungen über die Arbeitszeit, die Ferien und die Versicherung gegen Krankheit und Berufsunfälle;
+- g. der Betrag der Heuer und die Währung, in welcher die Heuer zu bezahlen ist;
+- h. die für die anrechenbare Überzeit zu leistende Entschädigung;
+- i. die Beendigung des Vertrages, insbesondere die Kündigungsfristen;
+- j.[^74] Name und Anschrift des Reeders;
+- k.[^75] der Heimschaffungsanspruch der Seeleute;
+- l.[^76] gegebenenfalls die Verweisung auf den Gesamtarbeitsvertrag.
 
-Fassung gemäss Anhang 1 Ziff. II 24 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-SR 312.0
-Fassung gemäss Anhang 1 Ziff. II 24 der Strafprozessordnung vom 5. Okt. 2007, in Kraft
-seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+### Pflichten der Schiffsbesatzung
 
-Seeschifffahrtsgesetz
+###### Art. 71
 
-747.30
+<sup>1</sup> Jedes Mitglied der Schiffsbesatzung hat die übernommene Arbeit mit Sorgfalt auszuführen. Es ist für den Schaden verantwortlich, den es absichtlich oder fahrlässig verursacht.
 
-3 Wer ein berechtigtes Interesse glaubhaft macht, kann durch Vermitt-
+<sup>2</sup> Der Seemann schuldet dem Kapitän und den übrigen Vorgesetzten Achtung und Gehorsam. Er hat die erhaltenen Befehle zu befolgen und sich an die anerkannten Gebräuche zu halten.
 
-lung des Schweizerischen Seeschifffahrtsamtes gegen Bezahlung der
-Kosten einen Auszug aus dem Schiffstagebuch sowie Abschriften der
-Protokolle, Berichte und sonstigen vom Kapitän oder dessen Schiffsbesatzung ausgefertigten Urkunden verlangen.
-Art. 59
-Verkehr mit
-Konsulaten
+<sup>3</sup> Bei Seegefahr hat der Seemann jede Hilfe zu leisten, um die er zur Rettung von Personen, des Seeschiffs oder der Ladung angehalten wird.
 
-1 Befindet sich im Hafen, den das Seeschiff anläuft oder in dem es
+### Ausser-<br>gewöhnliche <br>Arbeiten
 
-seine Reise beendet, ein schweizerisches Konsulat, so hat der Kapitän
-dem Konsul die erfolgte Ankunft des Seeschiffes zu melden und ihn
-rechtzeitig von dessen Abfahrt zu verständigen.
-2 Bis zur Ausfahrt des Seeschiffes hat der Kapitän die Schiffspapiere
+###### Art. 72
 
-zur Verfügung des Konsulates zu halten.
-3 Das Konsulat ist auf Begehren des Kapitäns oder der betroffenen
+<sup>1</sup> Der Kapitän kann den Seemann zur Verrichtung einer andern als der im Heuervertrag vorgesehenen Arbeit verhalten, wenn besondere Umstände im Interesse einer ungestörten Seefahrt es erheischen. Die Heuer darf in diesem Falle nicht herabgesetzt werden.
 
-Arbeitgeber- und Arbeitnehmerorganisation befugt, im Namen der
-Schweizerischen Eidgenossenschaft bei der zuständigen Behörde die
-Rechtshilfe eines ausländischen Staates zu verlangen.63
+<sup>2</sup> Wird der Seemann zu Diensten verwendet, welche höhere Anforderungen stellen als diejenigen, für welche er angeheuert wurde, so hat er für die Zeit, während der er diese Dienste verrichtet, Anspruch auf eine entsprechende Erhöhung der Heuer.
 
-Vierter Titel: Die Schiffsbesatzung
-Erster Abschnitt: Allgemeine Bestimmungen
-Art. 60
-Zusammensetzung
+<sup>3</sup> Schiffsoffiziere dürfen zu keiner Arbeit verhalten werden, die nach den anerkannten Gebräuchen mit ihrer Stellung unvereinbar ist.
 
-1 Mitglieder der Schiffsbesatzung sind der Kapitän und die Seeleute,
+### Entschädigung und Heuer
 
-die einen Dienst an Bord versehen und in der Musterrolle eingetragen
-sind.64
-2 Schiffsoffiziere sind diejenigen Seeleute, welche einen entsprechen-
+###### Art. 73
 
-den Fähigkeitsausweis besitzen und in dieser Eigenschaft angeheuert
-worden sind.
-3 Das Schweizerische Seeschifffahrtsamt kann, wenn es zur Wahrung
+<sup>1</sup> Der Seemann hat Anspruch auf die vereinbarte Heuer und gegebenenfalls auf Überzeitentschädigung sowie auf Verpflegung und Unterkunft an Bord.
 
-schweizerischer Interessen notwendig ist, jederzeit und ohne Grundangabe die Entlassung eines Mitglieds der Schiffsbesatzung verfügen.
-Der Bund hat den Schaden zu ersetzen, der aus einer solchen Verfügung dem entlassenen Mitglied der Schiffsbesatzung und dem Reeder
-erwächst, es sei denn, dass den Reeder oder den Seemann ein Verschulden an der Entlassung trifft.
+<sup>2</sup> Der Seemann hat für jede Stunde geleisteter Überzeitarbeit Anspruch auf eine Entschädigung, die um einen Viertel höher ist als sein auf der Basis der vereinbarten Heuer errechneter Stundenlohn.[^77]
 
-63
-64
+<sup>3</sup> Der Bundesrat bestimmt durch Verordnung, in welchen Fällen eine feste und einmalige Entschädigung für Überzeitarbeit in einem Heuervertrag vereinbart werden darf.[^78]
 
-Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+### Fälligkeit und Ruhen des <br>Heueranspruchs
 
-23
+###### Art. 74
 
-747.30
+<sup>1</sup> Der Heueranspruch beginnt spätestens mit dem Tag der Anmusterung.
 
-Schifffahrt
+<sup>2</sup> Die Heuer ist am Ende jedes Monats, spätestens am Tag der Abmusterung unter Abzug allfälliger Vorschüsse auszubezahlen.
 
-Art. 61
-Staatsangehörigkeit und
-berufliche
-Ausbildung
+<sup>3</sup> Für die Zeit, während der der Seemann wegen Verbüssung einer Arreststrafe oder wegen selbstverschuldeter Arbeitsunfähigkeit an der Verrichtung seines Dienstes verhindert ist, besteht kein Heueranspruch.
 
-1 Der Bundesrat kann Vorschriften erlassen über die Mindestzahl von
+<sup>4</sup> Ist der Seemann wegen Krankheit oder Unfalls arbeitsunfähig, so ruht der Heueranspruch für die Zeit, während der der Seemann eine Taggeldentschädigung bezieht.
 
-Kapitänen und Seeleuten schweizerischer Staatsangehörigkeit an Bord
-schweizerischer Seeschiffe.65
-2 Der Bund kann die berufliche Ausbildung schweizerischer Kapitäne
+### Verteilung ausserordentlicher Vergütungen
 
-und Seeleute unterstützen. Der Bundesrat bestimmt die Unterstützungsmassnahmen.66
-Art. 62
-Berufliche Voraussetzungen
+###### Art. 75
 
-1 Als Mitglieder der Schiffsbesatzung eines schweizerischen Seeschif-
+<sup>1</sup> Sinkt der Bestand der Schiffsbesatzung während einer Reise aus irgendwelchen Gründen unter die vorgeschriebene oder übliche Zahl, so haben jene Seeleute, die deswegen zusätzliche Arbeit verrichten müssen, Anspruch auf Verteilung der durch den Ausfall ersparten Heuer im Verhältnis der von jedem geleisteten Mehrarbeit, soweit diese nicht durch Überzeitentschädigung abgegolten wird.[^79]
 
-fes können unter Vorbehalt von Artikel 61 Absatz 1 alle Personen
-angeheuert werden, die einen gültigen Reisepass oder einen gleichwertigen Identitätsausweis besitzen und sich über ihre Befähigung
-zum vorgesehenen Dienst ausweisen.
-2 Als
+<sup>2</sup> Die Vergütungen für Hilfeleistung und Bergung fallen, nach Abzug der entstandenen Betriebsmehrkosten und Schäden, je zur Hälfte dem Reeder und der Schiffsbesatzung zu. Der auf die Schiffsbesatzung entfallende Anteil wird in der Regel im Verhältnis der Heueransprüche verteilt, wobei jedoch den besonderen Verdiensten der einzelnen Mitglieder der Schiffsbesatzung Rechnung zu tragen ist.
 
-Schiffsoffiziere für den Deck-, Maschinen- oder Funkdienst
-eines schweizerischen Seeschiffes können nur Seeleute angeheuert
-werden, die einen vom Schweizerischen Seeschifffahrtsamt oder von
-der zuständigen Behörde eines andern seefahrenden Staates ausgestellten Fähigkeitsausweis für den vorgesehenen Dienst besitzen.
+### Auszahlungen <br>an die Seeleute
 
-3 Als Kapitän eines schweizerischen Seeschiffes kann nur bestellt wer-
+###### Art. 76
 
-den, wer ein vom Schweizerischen Seeschifffahrtsamt ausgestelltes
-oder anerkanntes Kapitänspatent besitzt.
-Art. 6367
-Arbeits- und
-Sozialversicherungsrecht
+<sup>1</sup> Der Kapitän führt das Lohnbuch, in welchem unter Angabe der Währung und des Wechselkurses jede dem Seemann ausgerichtete Zahlung einzutragen ist.
 
-1 An
+<sup>2</sup> Der Seemann bestätigt den Empfang jeder Zahlung durch Unterzeichnung des betreffenden Eintrags im Lohnbuch. Gleichzeitig ist dem Seemann eine Abrechnung auszuhändigen.
 
-Bord schweizerischer Seeschiffe gilt für Mitglieder der Besatzung das schweizerische Arbeits- und Sozialversicherungsrecht,
-soweit keine Ausnahmen oder Abweichungen im Gesetz oder internationalen Übereinkommen vorgesehen oder vom Bundesrat bestimmt
-werden.
+<sup>3</sup> In Schank- und Gastwirtschaften dürfen keine Zahlungen an Seeleute ausgerichtet werden.
 
-2 Der
+### Übergang des Arbeitsverhältnisses
 
-Bundesrat erlässt unter Berücksichtigung der internationalen
-Übereinkommen und der in der Seeschifffahrt geltenden Gebräuche
-sowie nach Anhörung der beteiligten Kreise die Bestimmungen über:
+###### Art. 76a[^80]
 
-65
-66
-67
+<sup>1</sup> Überträgt der Arbeitgeber den Betrieb auf einen Dritten und verabredet er mit diesem die Übernahme des Arbeitsverhältnisses, so geht dieses mit allen Rechten und Pflichten auf den Erwerber mit dem Tage der Betriebsnachfolge über, sofern der Arbeitnehmer den Übergang nicht ablehnt.
 
-24
+<sup>2</sup> Bei Ablehnung des Übergangs wird das Arbeitsverhältnis auf den Ablauf der gesetzlichen Kündigungsfrist aufgelöst; der Erwerber des Betriebes und der Arbeitnehmer sind bis dahin zur Erfüllung des Vertrages verpflichtet.
 
-a.
+<sup>3</sup> Der bisherige Arbeitgeber und der Erwerber des Betriebes haften solidarisch für die Forderungen des Arbeitnehmers, die vor dem Übergang fällig geworden sind und die nachher bis zum Zeitpunkt fällig werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt werden könnte oder, bei Ablehnung des Übergangs, durch den Arbeitnehmer beendigt wird.
 
-Mindestanforderungen für die Arbeit von Seeleuten auf Schiffen;
+<sup>4</sup> Im übrigen ist der Arbeitgeber nicht berechtigt, die Rechte aus dem Arbeitsverhältnis auf einen Dritten zu übertragen, sofern nichts anderes verabredet ist oder sich aus den Umständen ergibt.
 
-b.
+### Beendigung des Heuervertrages
 
-Beschäftigungsbedingungen;
+###### Art. 77
 
-c.
+<sup>1</sup> Läuft ein auf bestimmte Zeit abgeschlossener Heuervertrag während einer Reise ab, so verlängert sich der Vertrag bis zur Ankunft des Seeschiffes im nächsten Hafen.
 
-Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich Bedienung;
+<sup>2</sup> Ein auf unbestimmte Zeit abgeschlossener Heuervertrag kann von beiden Parteien jederzeit auf 7 Tage schriftlich gekündigt werden; läuft die Kündigungsfrist während einer Reise ab, so verlängert sich der Vertrag bis zur Ankunft des Seeschiffes im nächsten Hafen. Im Heuervertrag können längere Kündigungsfristen vereinbart werden. Die Kündigungsfristen müssen für beide Parteien gleich sein.[^81]
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Anhang Ziff. 17 des BG vom 5. Okt. 1990 über Finanzhilfen und
-Abgeltungen, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369).
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
+<sup>3</sup> Jede Partei kann den Heuervertrag jederzeit aus wichtigen Gründen sofort auflösen. Als wichtige Gründe gelten, ausser den allgemeinen wichtigen Gründen des Dienstvertragsrechtes, vornehmlich die Verletzung der gesundheits- und arbeitsrechtlichen Vorschriften durch den Reeder oder Kapitän, der Missbrauch der Befehls- oder Disziplinargewalt, auf See begangene Verbrechen, Vergehen und Übertretungen, schwere Verstösse gegen die Disziplin sowie der Umstand, dass der Seemann wegen Krankheit oder Unfalls an Land gesetzt werden muss oder die für die Anheuerung vorgesehenen gesetzlichen Voraussetzungen nicht mehr erfüllt.
 
-Seeschifffahrtsgesetz
+### Ausser-ordentliche Vertragsverlängerung
 
-747.30
+###### Art. 78
 
-d.
+<sup>1</sup> Stellt in einem Abmusterungshafen das schweizerische Konsulat oder, wo ein solches fehlt, die zuständige lokale Behörde fest, dass es unmöglich ist, einen geeigneten Ersatzmann anzuheuern, so ist der ausscheidende Seemann verpflichtet, während höchstens weitern drei Monaten gegen Erhöhung der vertraglichen Heuer um einen Viertel im Dienst des Schiffes zu bleiben.
 
-Gesundheitsschutz, medizinische Betreuung, soziale Betreuung und Gewährleistung der sozialen Sicherheit;
+<sup>2</sup> Endigt ein Heuervertrag in einem Hafen, in dem wegen Verfügungen oder Massnahmen der lokalen Behörden der Seemann nicht an Land gesetzt werden kann, so ist der Heuervertrag von Gesetzes wegen zu den bisherigen Bedingungen verlängert bis zur Ankunft im nächsten Hafen, in dem der Seemann abgemustert werden kann, höchstens aber für eine Dauer von zwei Monaten.
 
-e.
+<sup>3</sup> Kann der Seemann bis nach Ablauf dieser Frist nicht an Land gesetzt werden, so nimmt sich das SSA des Falles an.
 
-Erfüllung und Durchsetzung des Seearbeitsübereinkommens
-vom 23. Februar 200668.69
+### Zahlungen an Hinterbliebene
 
-Art. 64
-Musterrolle
+###### Art. 79
 
-1 Der Kapitän führt die Musterrolle in der vom Schweizerischen See-
+<sup>1</sup> Wird ein schweizerisches Seeschiff als verloren im Register gestrichen, so gelten die Heuerverträge der Seeleute nach Ablauf eines Monats seit der letzten Nachricht vom Seeschiff als dahingefallen. Der Reeder hat die bis dahin geschuldete Heuer nach erfolgter Streichung des Seeschiffes dem Schweizerischen Seeschifffahrtsamt zu bezahlen.
 
-schifffahrtsamt vorgeschriebenen Form.
-2 Jeder
+<sup>2</sup> Ist ein Mitglied der Schiffsbesatzung gestorben, verschollen erklärt oder unter Umständen verschwunden, die seinen Tod als sicher erscheinen lassen, so hat der Reeder die ausstehende Heuer dem SSA zu bezahlen.
 
-für den Dienst an Bord eines schweizerischen Seeschiffes
-angeheuerte Seemann ist vor der ersten Ausfahrt des Schiffes nach der
-Anheuerung in der Musterrolle einzutragen. Die Eintragung hat über
-die Personalien des Seemannes, seine Stellung an Bord und die der
-Anheuerung zugrunde liegenden Bedingungen und Ausweise Aufschluss zu geben.
+<sup>3</sup> Das SSA hält die eingegangenen Beträge zur Verfügung der Anspruchsberechtigten.
 
-3 Verlässt der Seemann den Dienst an Bord, so hat ihn der Kapitän in
+### Dienstzeugnisse
 
-der Musterrolle unter Angabe der Umstände des Ausscheidens zu
-streichen.
-4 Wer sich an Bord befindet ohne einen Dienst zu versehen, ist, sofern
+###### Art. 80
 
-er nicht auf der Passagierliste aufgenommen ist, vom Kapitän in der
-Musterrolle zu vermerken.
-Art. 65
-Anmusterung
-und
-Abmusterung
+<sup>1</sup> Jedes Mitglied der Schiffsbesatzung kann verlangen, dass ihm der Kapitän ein Zeugnis ausstelle, das sich ausschliesslich über die Art und Dauer des an Bord geleisteten Dienstes ausspricht.
 
-1 Die
+<sup>2</sup> Für Schweizerbürger wird diese Bescheinigung bei der Abmusterung im Seemannsbuch eingetragen.
 
-Anmusterung eines Seemannes erfolgt unter Ausschluss von
-Stellenvermittlern in Gegenwart eines schweizerischen Konsuls und
-womöglich an Bord des Seeschiffes.
+<sup>3</sup> Im Übrigen ist dem Seemann auf besonderes Verlangen ein Zeugnis über seine Leistungen und sein Verhalten auszustellen.
 
-2 Der Kapitän oder ein anderer bevollmächtigter Vertreter des Reeders
+###### Art. 81[^82]
 
-und der angeheuerte Seemann unterzeichnen in der Musterrolle die
-betreffende Eintragung.
-3 Nach erfolgter Unterzeichnung durch die Parteien erklärt der Konsul
+## Dritter Abschnitt: Soziale Sicherheit
 
-durch Beisetzung eines Sichtvermerks in der Musterrolle die Anmusterung für gültig. Befindet sich im Anmusterungshafen kein
-erreichbares schweizerisches Konsulat, so ist die Eintragung in der
-Musterrolle dem nächsten Konsulat zur Genehmigung zu unterbreiten.
-4 Die Abmusterung erfolgt in der gleichen Form wie die Anmuste-
+### Heimschaffungsanspruch
 
-rung. Hat der Konsul Verdacht, dass der Seemann in unzulässiger
-Weise aus der Musterrolle gestrichen worden ist, so erstattet er dem
-Schweizerischen Seeschifffahrtsamt Bericht.
+###### Art. 82
 
-68
-69
+<sup>1</sup> Der Seemann, der an Land gesetzt wird, hat Anspruch auf Heimbeförderung auf Kosten des Reeders nach dem Ort, wo er angeheuert wurde, es sei denn, dass er selber den Heuervertrag aus unberechtigten Gründen gekündigt hat oder dass der Vertrag wegen eines von ihm zu verantwortenden wichtigen Grundes aufgelöst wurde.[^83]
 
-SR 0.822.81
-Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+<sup>2</sup> Die vom Reeder zu tragenden Kosten umfassen alle notwendigen Auslagen für Beförderung, Unterkunft und Verpflegung des Seemannes während der Reise sowie für seinen Unterhalt bis zu der für die Abreise festgesetzten Zeit. Versäumt der Seemann die erste ihm angewiesene Reisegelegenheit, so hat er die daraus erwachsenden Mehrkosten selber zu tragen.
 
-25
+<sup>3</sup> Verweigert der Reeder die Heimbeförderung, obgleich der Seemann dazu berechtigt erscheint, so ist der nächste schweizerische Konsul dafür besorgt. Der Bund kann gegen den Reeder, und wenn sich der Anspruch auf Heimbeförderung als unbegründet erweist, gegen den Seemann Rückgriff nehmen.
 
-747.30
+### Durchführung der Heimbeförderung
 
-Schifffahrt
+###### Art. 83
 
-Art. 6670
-Seemannsbuch
+<sup>1</sup> Ein entstandener Anspruch auf Heimbeförderung kann durch Vereinbarung der Parteien mit einer den Kosten der Heimbeförderung entsprechenden Entschädigung abgegolten werden.
 
-1 Das Schweizerische Seeschifffahrtsamt händigt jedem schweizeri-
+<sup>2</sup> Der Reeder kann seine Pflicht zur Heimbeförderung des Seemannes auch dadurch erfüllen, dass er ihm eine angemessene Stellung auf einem andern Seeschiff verschafft, das nach dem für die Heimbeförderung massgebenden Bestimmungshafen, oder, wenn der Seemann in das Inland zurückkehren muss, nach dem Hafen fährt, von dem aus er nach den Anordnungen des Reeders die Rückreise zu Lande anzutreten hat.
 
-schen Mitglied der Besatzung eines schweizerischen Seeschiffes ein
-auf seinen Namen lautendes Seemannsbuch aus. Das Seemannsbuch
-kann auch einem schweizerischen Mitglied der Besatzung eines ausländischen Schiffes ausgehändigt werden. Ein Seemannsbuch oder
-ähnlicher Ausweis kann auch an Schweizer Bürger abgegeben werden,
-die solche Dokumente für die Ausübung weiterer Tätigkeiten zur See
-nachweislich benötigen.
-2 Der Kapitän trägt Art und Dauer der an Bord seines Seeschiffes
+### Kranken- und Unfallversicherung
 
-geleisteten Arbeit bei der Abmusterung in das Seemannsbuch ein.
-Art. 67
-Dienst an Bord
+###### Art. 84
 
-1 Der Dienst an Bord eines schweizerischen Seeschiffes hat an sich
+<sup>1</sup> Der Betrieb der Seeschifffahrt ist unter Vorbehalt derjenigen Betriebsteile, die sich in der Schweiz befinden, von der staatlichen obligatorischen Unfallversicherung ausgeschlossen.
 
-keinen Wechsel des Wohnsitzes zur Folge.
-2 Das Schweizerische Seeschifffahrtsamt kann ein Bordreglement für
+<sup>2</sup> Der Reeder eines schweizerischen Seeschiffes hat die Schiffsbesatzung gegen Krankheit und Berufsunfälle zu versichern.
 
-den Dienst an Bord schweizerischer Seeschiffe erlassen, in dem die
-Art der ärztlichen Untersuchung, der Körperpflege und üblichen Fürsorge an Bord und die Durchführung der Disziplinarmassnahmen
-geregelt werden. Das Bordreglement bedarf der Genehmigung des
-Bundesrates.
-3 Jedem
+<sup>3</sup> Der Bundesrat setzt nach Einladung der beteiligten Kreise zur Meinungsäusserung die Mindestleistungen und Bestimmungen fest, die der Versicherungsvertrag zu enthalten hat, um der Versicherungspflicht des Reeders zu genügen.
 
-Mitglied der Besatzung eines schweizerischen Seeschiffes
-wird anlässlich der Anheuerung die Schweizerische Seemannsordnung
-ausgehändigt. Die Schweizerische Seemannsordnung wird vom
-Schweizerischen Seeschifffahrtsamt zusammengestellt und enthält die
-hauptsächlichen für die Seeleute geltenden Bestimmungen.
+### Haftpflicht und Versicherung
 
-Zweiter Abschnitt: Der Heuervertrag
-Art. 68
-Anwendung
-schweizerischen
-Rechts
+###### Art. 85
 
-1 Die Bestimmungen über den Heuervertrag finden auf alle an Bord
+<sup>1</sup> Besteht ein Versicherungsschutz nach Massgabe dieses Gesetzes, so ist der Reeder von seiner Haftung für leichtes Verschulden bei Krankheit und Berufsunfällen befreit.
 
-schweizerischer Seeschiffe dienenden Seeleute Anwendung, ohne
-Rücksicht auf ihre Staatsangehörigkeit.
-2 Für
+<sup>2</sup> Fehlt der Versicherungsschutz nach Massgabe dieses Gesetzes, so haftet der Reeder, auch wenn ihn an der Verursachung des Schadens kein Verschulden trifft, dem Verunfallten oder Erkrankten oder seinen Hinterlassenen mindestens im Umfange der Versicherungsleistungen, die bei bestehendem Versicherungsschutz gewährt worden wären. Diese Ansprüche sind im gleichen Range wie die Heueransprüche privilegiert.
 
-den Heuervertrag der Seeleute schweizerischer Seeschiffe
-kommt das Obligationenrecht71 zur Anwendung, soweit nicht die Bestimmungen dieses Gesetzes etwas anderes enthalten. Keine Anwendung finden jedoch Artikel 333a des Obligationenrechts über die
-Konsultation der Arbeitnehmervertretung bei Übergang des Arbeits-
+### Arbeitslosigkeit bei Schiffbruch
 
-70
-71
+###### Art. 86
 
-26
+<sup>1</sup> Ist ein Seeschiff infolge Schiffbruches verloren gegangen, so haben die überlebenden Mitglieder der Schiffsbesatzung, unbeschadet ihres Anspruches auf Heimbeförderung, einen Anspruch auf Entschädigung für die eingetretene Arbeitslosigkeit.
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-SR 220
+<sup>2</sup> Die Entschädigung ist während der Dauer von höchstens zwei Monaten für jeden Tag tatsächlicher Arbeitslosigkeit in der Höhe der vereinbarten Heuer zu leisten.
 
-747.30
+<sup>3</sup> Die Entschädigung für Arbeitslosigkeit ist im gleichen Range wie die Heuerforderung privilegiert.
 
-Seeschifffahrtsgesetz
+# Fünfter Titel: Die Verträge über Verwendung eines Seeschiffes
 
-verhältnisses, die Artikel 335d–335g über die Massenentlassung sowie
-Artikel 336 Absatz 3.72
-Art. 69
-Abschluss des
-Heuervertrages
+## Erster Abschnitt: Allgemeine Bestimmungen
 
-1 Der Heuervertrag kann auf eine bestimmte Zeit, für eine oder meh-
+### Anwendung <br>des OR und Verjährung
 
-rere Reisen oder auf unbestimmte Zeit abgeschlossen werden. Dauert
-ein auf bestimmte Zeit oder für mehrere Reisen abgeschlossener
-Heuervertrag länger als ein Jahr, so gilt der Vertrag als auf unbestimmte Zeit abgeschlossen.
-2 Der Heuervertrag bedarf zu seiner Gültigkeit der schriftlichen Form.
+###### Art. 87[^84]
 
-Jede Partei hat Anspruch auf eine Ausfertigung des Vertrages. Die für
-den Seemann bestimmte Ausfertigung ist ihm spätestens bei der Anmusterung auszuhändigen.
-3 Die Wirkungen eines Heuervertrages beginnen spätestens mit der
+<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen enthält, findet auf die Verträge über die Verwendung eines Seeschiffes das Obligationenrecht[^85] Anwendung.
 
-Einschiffung des Seemanns.
-Art. 70
-Inhalt des
-Heuervertrages
+<sup>2</sup> Alle Ansprüche aus einer Schiffsmiete, einem Chartervertrag und einem Seefrachtvertrag verjähren mit Ablauf eines Jahres, und zwar im Falle der Schiffsmiete und des Chartervertrages seit der Beendigung des Vertrages und im Falle des Seefrachtvertrages vom Tage hinweg, an dem die Güter dem Empfänger ausgeliefert worden sind oder hätten ausgeliefert werden müssen.[^86]
 
-72
+### Unmöglich-<br>werden der Leistung
 
-Der Heuervertrag soll die Rechte und Pflichten beider Parteien klar
-und deutlich umschreiben; insbesondere sind darin festzuhalten:
-a.
+#### a. Dauernde Unmöglichkeit
 
-Namen und Vornamen, Geburtsdatum, Geburtsort und Staatsangehörigkeit des Seemannes und bei Schweizerbürgern der
-Heimatort;
+###### Art. 88
 
-b.
+<sup>1</sup> Die Verträge über die Verwendung eines Seeschiffes fallen von Gesetzes wegen dahin, ohne dass eine Partei der andern schadenersatzpflichtig wird, wenn die vertragsgemässe Verwendung des Seeschiffes vor Antritt der Reise infolge von höherer Gewalt, Krieg, Naturereignis, Zufall oder nicht selbstverschuldeten behördlichen Massnahmen oder Eingriffen des In- oder Auslandes dauernd unmöglich geworden ist.
 
-Ort und Tag der Anheuerung und des Dienstantritts;
+<sup>2</sup> Tritt eine solche Unmöglichkeit während einer Reise ein, so fällt der Vertrag spätestens bei Ankunft im nächsten erreichbaren oder von der Behörde bezeichneten Hafen dahin. Die Güter sind daselbst zu löschen und für Rechnung der Berechtigten zu hinterlegen. Die vertragliche Gegenleistung ist beim Miet- und Chartervertrag bis zum Tage des Dahinfallens des Vertrages, bei Seefrachtverträgen bis zur vollständigen Löschung der Güter geschuldet, und die Fracht ist entsprechend der zurückgelegten Entfernung zu bezahlen.
 
-c.
+#### b. Vorüber-<br>gehende Unmöglichkeit
 
-die Bezeichnung des oder der Seeschiffe, auf denen der Seemann Dienst zu leisten hat;
+###### Art. 89
 
-d.
+<sup>1</sup> Tritt vor Beginn einer Reise eine vorübergehende Behinderung ein, so kann jede Partei nach vorausgegangener Inverzugsetzung und Ablauf einer angemessenen Frist vom Vertrag zurücktreten. Die bis zum Rücktritt entstandenen Kosten, einschliesslich der notwendigen Löschungs- und Stauungskosten, sind vom zurücktretenden Teil zu tragen. Wird jedoch der Vertrag infolge behördlicher Massnahmen hinfällig und verfügt die Behörde die Löschung der Güter, so gehen die damit verbundenen Kosten auch dann zu Lasten der Ladungseigentümer, wenn der Seefrachtführer vom Vertrage zurückgetreten ist.
 
-die Reise oder die Reisen, welche durchgeführt werden sollen,
-sofern sie im Zeitpunkt der Anheuerung bereits bestimmt werden können;
+<sup>2</sup> Tritt eine vorübergehende Behinderung während einer Reise ein, so kann der Vertrag nur in gegenseitigem Einverständnis aufgehoben werden, es sei denn, die Behinderung sei voraussichtlich von erheblicher Dauer oder die Löschung der Güter sei von einer Behörde verfügt worden. In diesem Falle kann jede Partei bei Ankunft im nächsten erreichbaren oder von der Behörde bezeichneten Hafen vom Vertrag zurücktreten. Die vertragliche Gegenleistung, Kosten und Fracht sind geschuldet wie im Falle der dauernden Behinderung während einer Reise.
 
-e.
+## Zweiter Abschnitt: Die Schiffsmiete
 
-der Dienst, für welchen der Seemann angeheuert wird;
+### Begriff <br>und Form
 
-f.
+###### Art. 90
 
-ein Hinweis auf die gesetzlichen Bestimmungen über die Arbeitszeit, die Ferien und die Versicherung gegen Krankheit
-und Berufsunfälle;
+<sup>1</sup> Durch den Mietvertrag über ein Seeschiff verpflichtet sich der Vermieter, dem Mieter ein unbemanntes, nicht ausgerüstetes Seeschiff zu Gebrauch und Betrieb zu überlassen, und der Mieter, dem Vermieter hiefür einen Mietzins zu leisten.[^87]
 
-g.
+<sup>2</sup> Die Schiffsmiete bedarf zu ihrer Gültigkeit der schriftlichen Form.
 
-der Betrag der Heuer und die Währung, in welcher die Heuer
-zu bezahlen ist;
+### Miete und <br>Untermiete
 
-h.
+###### Art. 91
 
-die für die anrechenbare Überzeit zu leistende Entschädigung;
+<sup>1</sup> Miete und Untermiete eines schweizerischen Seeschiffes sind nur gültig, wenn der Mieter oder Untermieter schweizerischer Reeder im Sinne von Artikel 46 ist.
 
-i.
+<sup>2</sup> Die Untermiete ist nur zulässig, wenn sie im Mietvertrag vorgesehen worden ist.
 
-die Beendigung des Vertrages, insbesondere die Kündigungsfristen;
+<sup>3</sup> Auf die Miete und Untermiete eines Seeschiffes finden die allgemeinen mietrechtlichen Bestimmungen des Obligationenrechts[^88] insoweit Anwendung, als sie mit den Besonderheiten der Seeschifffahrt vereinbar sind.[^89]
 
-Zweiter Satz eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804; BBl 1993 I 805).
+### Rechte und Pflichten der Parteien
 
-27
+###### Art. 92
 
-747.30
+<sup>1</sup> Der Vermieter ist verpflichtet, das Seeschiff in seetüchtigem Zustand nebst Zugehör und Bestandteilen und den notwendigen Schiffspapieren zu übergeben.
 
-Schifffahrt
+<sup>2</sup> Der Mieter hat das Seeschiff, unter Berücksichtigung der gewöhnlichen Abnützung, in demselben Zustand und in demselben Hafen, in dem er es erhalten hat, zurückzugeben.
 
-j.73 Name und Anschrift des Reeders;
-k.74 der Heimschaffungsanspruch der Seeleute;
-l.75 gegebenenfalls die Verweisung auf den Gesamtarbeitsvertrag.
-Art. 71
-Pflichten der
-Schiffsbesatzung
+<sup>3</sup> Der Mietzins ist vom Tage hinweg, an dem das Seeschiff dem Mieter übergeben wird, bis zum Tage der Rückgabe an den Schiffseigentümer geschuldet.
 
-1 Jedes Mitglied der Schiffsbesatzung hat die übernommene Arbeit
+<sup>4</sup> Eine auf unbestimmte Zeit abgeschlossene Schiffsmiete kann jederzeit mit einer Kündigungsfrist von vier Monaten gekündigt werden.[^90]
 
-mit Sorgfalt auszuführen. Es ist für den Schaden verantwortlich, den
-es absichtlich oder fahrlässig verursacht.
-2 Der Seemann schuldet dem Kapitän und den übrigen Vorgesetzten
+<sup>5</sup> Die Miete eines Seeschiffes kann nach Artikel 261*b* des Obligationenrechts[^91] im Schiffsregister vorgemerkt werden.[^92]
 
-Achtung und Gehorsam. Er hat die erhaltenen Befehle zu befolgen
-und sich an die anerkannten Gebräuche zu halten.
-3 Bei Seegefahr hat der Seemann jede Hilfe zu leisten, um die er zur
+### Anmerkung <br>der Miete
 
-Rettung von Personen, des Seeschiffs oder der Ladung angehalten wird.
-Art. 72
-Aussergewöhnliche
-Arbeiten
+###### Art. 93
 
-1 Der Kapitän kann den Seemann zur Verrichtung einer andern als der
+Solange eine Vermietung des Seeschiffes nicht ins Register der schweizerischen Seeschiffe angemerkt ist, gilt der Schiffseigentümer als Reeder, sofern dem Dritten das Bestehen der Schiffsmiete zur Zeit der Entstehung seines Anspruches nicht bekannt gewesen ist.
 
-im Heuervertrag vorgesehenen Arbeit verhalten, wenn besondere
-Umstände im Interesse einer ungestörten Seefahrt es erheischen. Die
-Heuer darf in diesem Falle nicht herabgesetzt werden.
-2 Wird der Seemann zu Diensten verwendet, welche höhere Anforde-
+## Dritter Abschnitt: Der Chartervertrag
 
-rungen stellen als diejenigen, für welche er angeheuert wurde, so hat
-er für die Zeit, während der er diese Dienste verrichtet, Anspruch auf
-eine entsprechende Erhöhung der Heuer.
-3 Schiffsoffiziere dürfen zu keiner Arbeit verhalten werden, die nach
+### Begriff
 
-den anerkannten Gebräuchen mit ihrer Stellung unvereinbar ist.
-Art. 73
-Entschädigung
-und Heuer
+###### Art. 94
 
-1 Der Seemann hat Anspruch auf die vereinbarte Heuer und gegebe-
+<sup>1</sup> Durch den Chartervertrag verpflichtet sich der Reeder als Verfrachter, den Raumgehalt eines bestimmten Seeschiffes ganz oder teilweise für eine bestimmte Zeit (Zeitcharter) oder für eine oder mehrere bestimmte Seereisen (Reisecharter) dem Befrachter zur Verfügung zu stellen, und der Befrachter zur Leistung einer Vergütung.
 
-nenfalls auf Überzeitentschädigung sowie auf Verpflegung und Unterkunft an Bord.
-2 Der Seemann hat für jede Stunde geleisteter Überzeitarbeit Anspruch
+<sup>2</sup> Verfrachter und Befrachter können verlangen, dass über den Vertrag eine schriftliche Urkunde (Charterpartie) ausgestellt wird.
 
-auf eine Entschädigung, die um einen Viertel höher ist als sein auf der
-Basis der vereinbarten Heuer errechneter Stundenlohn.76
+<sup>3</sup> Verfrachter und Befrachter können vereinbaren, dass der Chartervertrag ins Register der schweizerischen Seeschiffe wie eine Miete vorgemerkt wird. Diese Vormerkung bewirkt, dass im Falle der Veräusserung des Seeschiffes jeder neue Eigentümer dem Befrachter die Benützung des Seeschiffes nach Massgabe des Chartervertrages gestatten muss.[^93]
 
-73
-74
-75
-76
+### Haftung des <br>Verfrachters
 
-28
+###### Art. 95
 
-Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>1</sup> Der Verfrachter hat das Seeschiff in seetüchtigem Zustand zu erhalten und dem vertraglichen Zweck entsprechend auszurüsten, zu bemannen und zu verproviantieren und mit den erforderlichen Schiffspapieren zu versehen.
 
-Seeschifffahrtsgesetz
+<sup>2</sup> Der Verfrachter haftet dem Befrachter für den Schaden, der aus einem Mangel an Seetüchtigkeit des Seeschiffes entstanden ist, sofern er nicht nachweist, dass er vor und beim Antritt einer Seereise die gehörige Sorgfalt angewendet hat, um das Seeschiff in seetüchtigen Zustand zu setzen, gehörig auszurüsten, zu bemannen und zu verproviantieren.[^94]
 
-747.30
+<sup>3</sup> Hat sich der Verfrachter nach Massgabe des Chartervertrages zur Beförderung von Gütern über Meer verpflichtet, so finden in Bezug auf seine Rechte gegenüber dem Ablader und Empfänger und seine Haftung für die zur Beförderung übernommenen Güter die Bestimmungen über den Seefrachtvertrag Anwendung.[^95]
 
-3 Der Bundesrat bestimmt durch Verordnung, in welchen Fällen eine
+### Verhältnis <br>zwischen Reeder, Kapitän und Befrachter
 
-feste und einmalige Entschädigung für Überzeitarbeit in einem Heuervertrag vereinbart werden darf.77
-Art. 74
-Fälligkeit und
-Ruhen des
-Heueranspruchs
+###### Art. 96
 
-1 Der Heueranspruch beginnt spätestens mit dem Tag der Anmuste-
+<sup>1</sup> Der Kapitän bleibt hinsichtlich der Führung des Seeschiffes uneingeschränkt dem Reeder unterstellt.
 
-rung.
-2 Die Heuer ist am Ende jedes Monats, spätestens am Tag der Ab-
+<sup>2</sup> Dagegen kann der Chartervertrag dem Befrachter das Recht einräumen, dem Kapitän Weisungen für die Annahme, Beförderung und Auslieferung der Güter und für die Ausstellung von Konnossementen zu erteilen; handelt der Kapitän gestützt auf solche Weisungen, so verpflichtet er den Befrachter.[^96]
 
-musterung unter Abzug allfälliger Vorschüsse auszubezahlen.
-3 Für die Zeit, während der der Seemann wegen Verbüssung einer
+<sup>3</sup> Hat der Kapitän in diesen Fällen Dritten gegenüber nicht ausdrücklich im Namen des Befrachters gehandelt, oder Konnossemente nicht ausdrücklich in dessen Namen ausgestellt, so haften der Reeder und der Befrachter solidarisch. Vorbehalten bleibt der Rückgriff des Reeders auf den Befrachter nach Massgabe des Chartervertrages.[^97]
 
-Arreststrafe oder wegen selbstverschuldeter Arbeitsunfähigkeit an der
-Verrichtung seines Dienstes verhindert ist, besteht kein Heueranspruch.
-4 Ist der Seemann wegen Krankheit oder Unfalls arbeitsunfähig, so
+<sup>4</sup> Der Reeder haftet jedoch dem Befrachter gegenüber nicht für Handlungen des Kapitäns, die sich auf Weisungen des Befrachters stützen.
 
-ruht der Heueranspruch für die Zeit, während der der Seemann eine
-Taggeldentschädigung bezieht.
-Art. 75
-Verteilung ausserordentlicher
-Vergütungen
+### Verteilung <br>der Kosten
 
-1 Sinkt der Bestand der Schiffsbesatzung während einer Reise aus
+###### Art. 97
 
-irgendwelchen Gründen unter die vorgeschriebene oder übliche Zahl,
-so haben jene Seeleute, die deswegen zusätzliche Arbeit verrichten
-müssen, Anspruch auf Verteilung der durch den Ausfall ersparten
-Heuer im Verhältnis der von jedem geleisteten Mehrarbeit, soweit
-diese nicht durch Überzeitentschädigung abgegolten wird.78
-2 Die Vergütungen für Hilfeleistung und Bergung fallen, nach Abzug
+<sup>1</sup> Die Kosten für Betriebsstoffe und für den gewöhnlichen Umschlag der Ladung sowie die gewöhnlichen Schifffahrts- und Hafenabgaben gehen beim Zeitchartervertrag zu Lasten des Befrachters.
 
-der entstandenen Betriebsmehrkosten und Schäden, je zur Hälfte dem
-Reeder und der Schiffsbesatzung zu. Der auf die Schiffsbesatzung entfallende Anteil wird in der Regel im Verhältnis der Heueransprüche
-verteilt, wobei jedoch den besonderen Verdiensten der einzelnen Mitglieder der Schiffsbesatzung Rechnung zu tragen ist.
-Art. 76
-Auszahlungen
-an die Seeleute
+<sup>2</sup> Benötigt der Reeder für die Erhaltung des Schiffes in seetüchtigem Zustand und für die Bemannung mehr als 24 aufeinander folgende Stunden, so hat ihm der Befrachter für die Überzeit keine Vergütung zu bezahlen.
 
-1 Der
+<sup>3</sup> Die Entschädigung für Überzeitarbeit der Schiffsbesatzung geht beim Chartervertrag zu Lasten des Befrachters.
 
-Kapitän führt das Lohnbuch, in welchem unter Angabe der
-Währung und des Wechselkurses jede dem Seemann ausgerichtete
-Zahlung einzutragen ist.
+### Rücktritt <br>vom Vertrag
 
-2 Der Seemann bestätigt den Empfang jeder Zahlung durch Unter-
+###### Art. 98
 
-zeichnung des betreffenden Eintrags im Lohnbuch. Gleichzeitig ist
-dem Seemann eine Abrechnung auszuhändigen.
-77
-78
+<sup>1</sup> Der Zeitchartervertrag verpflichtet den Verfrachter nicht, eine Reise auszuführen, welche das Seeschiff und die Schiffsbesatzung einer bei Vertragsabschluss nicht vorgesehenen, erst nachträglich eingetretenen oder erkannten grösseren Gefahr aussetzen würde.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>2</sup> Ist in diesem Falle die vertragsgemässe Verwendung des Seeschiffes unmöglich geworden, so kann der Befrachter jederzeit vom Vertrage zurücktreten und die Vorauszahlung, soweit keine Gegenleistung erbracht worden ist, zurückverlangen.
 
-29
+### Beendigung <br>des Vertrages
 
-747.30
+###### Art. 99
 
-Schifffahrt
+<sup>1</sup> Bei Beendigung des Zeitchartervertrages hat sich das Seeschiff wieder in demjenigen Hafen zu befinden, in dem die erste Reise angetreten worden ist.
 
-3 In Schank- und Gastwirtschaften dürfen keine Zahlungen an See-
+<sup>2</sup> Wird die vereinbarte Dauer des Zeitchartervertrages durch die letzte Reise des Seeschiffes überschritten, so gilt der Vertrag bis zur erfolgten Rückkehr als verlängert, und eine zusätzliche Vergütung ist entsprechend der entstandenen Verzögerung geschuldet.
 
-leute ausgerichtet werden.
-Art. 76a79
-Übergang des
-Arbeitsverhältnisses
+<sup>3</sup> Der Verfrachter kann den Antritt einer Reise verweigern, welche unter gewöhnlichen Umständen die vereinbarte Dauer des Zeitchartervertrages wesentlich überschreiten wird.
 
-1 Überträgt der Arbeitgeber den Betrieb auf einen Dritten und verabre-
+<sup>4</sup> Steht das Seeschiff nicht zur vertragsmässig bestimmten Zeit und am vereinbarten Ort dem Befrachter zur Verfügung, so kann dieser ohne besondere Mahnung und Inverzugsetzung sofort mittels schriftlicher Anzeige vom Chartervertrag zurücktreten und Schadenersatz geltend machen, sofern der Verfrachter nicht beweist, dass er den Verzug nicht zu vertreten hat.
 
-det er mit diesem die Übernahme des Arbeitsverhältnisses, so geht
-dieses mit allen Rechten und Pflichten auf den Erwerber mit dem Tage
-der Betriebsnachfolge über, sofern der Arbeitnehmer den Übergang
-nicht ablehnt.
-2 Bei Ablehnung des Übergangs wird das Arbeitsverhältnis auf den
+### Pflichten des <br>Befrachters
 
-Ablauf der gesetzlichen Kündigungsfrist aufgelöst; der Erwerber des
-Betriebes und der Arbeitnehmer sind bis dahin zur Erfüllung des Vertrages verpflichtet.
-3 Der bisherige Arbeitgeber und der Erwerber des Betriebes haften
+###### Art. 100
 
-solidarisch für die Forderungen des Arbeitnehmers, die vor dem Übergang fällig geworden sind und die nachher bis zum Zeitpunkt fällig
-werden, auf den das Arbeitsverhältnis ordentlicherweise beendigt
-werden könnte oder, bei Ablehnung des Übergangs, durch den Arbeitnehmer beendigt wird.
-4 Im übrigen ist der Arbeitgeber nicht berechtigt, die Rechte aus dem
+<sup>1</sup> Die volle Vergütung ist auch dann geschuldet, wenn der Befrachter den vereinbarten Raumgehalt des Seeschiffes nicht vollständig in Anspruch nimmt, es sei denn, dass der Verfrachter den unbenützten Raumgehalt anderweitig verwenden konnte.
 
-Arbeitsverhältnis auf einen Dritten zu übertragen, sofern nichts anderes verabredet ist oder sich aus den Umständen ergibt.
-Art. 77
-Beendigung des
-Heuervertrages
+<sup>2</sup> Der Verfrachter bestimmt den Reiseweg zwischen Lade- und Löschhafen.
 
-1 Läuft ein auf bestimmte Zeit abgeschlossener Heuervertrag während
+<sup>3</sup> Das Laden und das Löschen der Güter obliegt dem Befrachter.
 
-einer Reise ab, so verlängert sich der Vertrag bis zur Ankunft des Seeschiffes im nächsten Hafen.
-2 Ein auf unbestimmte Zeit abgeschlossener Heuervertrag kann von
+## Vierter Abschnitt: Der Seefrachtvertrag
 
-beiden Parteien jederzeit auf 7 Tage schriftlich gekündigt werden;
-läuft die Kündigungsfrist während einer Reise ab, so verlängert sich
-der Vertrag bis zur Ankunft des Seeschiffes im nächsten Hafen. Im
-Heuervertrag können längere Kündigungsfristen vereinbart werden.
-Die Kündigungsfristen müssen für beide Parteien gleich sein.80
-3 Jede Partei kann den Heuervertrag jederzeit aus wichtigen Gründen
+### I. Der Seefrachtvertrag im <br>allgemeinen.
 
-sofort auflösen. Als wichtige Gründe gelten, ausser den allgemeinen
-wichtigen Gründen des Dienstvertragsrechtes, vornehmlich die Verletzung der gesundheits- und arbeitsrechtlichen Vorschriften durch den
-Reeder oder Kapitän, der Missbrauch der Befehls- oder Disziplinargewalt, auf See begangene Verbrechen, Vergehen und Übertretungen,
-79
-80
+#### Begriff
 
-30
+###### Art. 101[^98]
 
-Eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994
-(AS 1994 804; BBl 1993 I 805).
-Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+<sup>1</sup> Durch den Seefrachtvertrag verpflichtet sich der Seefrachtführer, die mit dem Ablader vereinbarte Beförderung von Gütern über Meer gegen Entrichtung der Fracht auszuführen.
 
-Seeschifffahrtsgesetz
+<sup>2</sup> Bei der Anwendung und Auslegung der Bestimmungen dieses Abschnittes ist das Internationale Übereinkommen vom 25. August 1924[^99] zur einheitlichen Feststellung einzelner Regeln über die Konnossemente samt seinen Protokollen[^100] zu berücksichtigen.[^101]
 
-747.30
+#### Sorgfalts-<br>pflichten des Seefrachtführers
 
-schwere Verstösse gegen die Disziplin sowie der Umstand, dass der
-Seemann wegen Krankheit oder Unfalls an Land gesetzt werden muss
-oder die für die Anheuerung vorgesehenen gesetzlichen Voraussetzungen nicht mehr erfüllt.
-Art. 78
-Ausserordentliche
-Vertragsverlängerung
+###### Art. 102[^102]
 
-1 Stellt
+<sup>1</sup> Der Seefrachtführer ist verpflichtet, vor und beim Antritt der Seereise gehörige Sorgfalt anzuwenden, um das Schiff seetüchtig zu machen, gehörig zu bemannen, auszurüsten und zu verproviantieren, und die Lade-, Kühl- und Gefrierräume sowie alle andern Teile des Seeschiffes, in denen Güter verladen werden, für deren sichere Aufnahme, Beförderung und Erhaltung einzurichten und instand zu setzen.
 
-in einem Abmusterungshafen das schweizerische Konsulat
-oder, wo ein solches fehlt, die zuständige lokale Behörde fest, dass es
-unmöglich ist, einen geeigneten Ersatzmann anzuheuern, so ist der
-ausscheidende Seemann verpflichtet, während höchstens weitern drei
-Monaten gegen Erhöhung der vertraglichen Heuer um einen Viertel
-im Dienst des Schiffes zu bleiben.
+<sup>2</sup> Der Seefrachtführer hat die Güter sachgemäss und sorgfältig einzuladen, zu stauen, zu befördern, zu verwahren, zu behandeln und zu löschen, soweit diese Verrichtungen nicht vom Ablader oder Empfänger zu besorgen sind.
 
-2 Endigt ein Heuervertrag in einem Hafen, in dem wegen Verfügungen
+#### Haftung des Seefrachtführers
 
-oder Massnahmen der lokalen Behörden der Seemann nicht an Land
-gesetzt werden kann, so ist der Heuervertrag von Gesetzes wegen zu
-den bisherigen Bedingungen verlängert bis zur Ankunft im nächsten
-Hafen, in dem der Seemann abgemustert werden kann, höchstens aber
-für eine Dauer von zwei Monaten.
-3 Kann der Seemann bis nach Ablauf dieser Frist nicht an Land gesetzt
+###### Art. 103[^103]
 
-werden, so nimmt sich das Schweizerische Seeschifffahrtsamt des Falles an.
-Art. 79
-Zahlungen an
-Hinterbliebene
+<sup>1</sup> Der Seefrachtführer haftet in der Zeit von der Annahme bis zur Auslieferung für Verlust, gänzlichen oder teilweisen Untergang oder Beschädigung der Güter sowie eine Verspätung in der Auslieferung, sofern er nicht nachweist, dass der Schaden auf eine Ursache zurückzuführen ist, wofür weder den Seefrachtführer, noch den Kapitän, die Schiffsbesatzung oder weitere Personen im Dienste des Seeschiffes oder Personen, derer sich der Seefrachtführer bei der Durchführung der Beförderung bedient, ein Verschulden trifft.
 
-1 Wird ein schweizerisches Seeschiff als verloren im Register gestri-
+<sup>2</sup> Ist der Schaden auf einen Mangel an Seetüchtigkeit des Seeschiffes zurückzuführen, so entfällt die Haftung des Seefrachtführers nur, wenn er nachweist, dass er die in Artikel 102 Absatz 1 vorgeschriebene gehörige Sorgfalt angewendet hat.
 
-chen, so gelten die Heuerverträge der Seeleute nach Ablauf eines
-Monats seit der letzten Nachricht vom Seeschiff als dahingefallen. Der
-Reeder hat die bis dahin geschuldete Heuer nach erfolgter Streichung
-des Seeschiffes dem Schweizerischen Seeschifffahrtsamt zu bezahlen.
-2 Ist ein Mitglied der Schiffsbesatzung gestorben, verschollen erklärt
+<sup>3</sup> Werden Ansprüche wegen Verlust, Untergang oder Beschädigung der Güter oder Verspätung gegen den Kapitän, die Schiffsbesatzung oder weitere Personen im Dienste des Seeschiffes oder derer sich der Seefrachtführer bei der Durchführung der Beförderung bedient, geltend gemacht, so können sich diese, aus welchem Rechtsgrund sie auch in Anspruch genommen werden, auf dieselben Haftungsbefreiungen und Haftungsbeschränkungen berufen wie der Seefrachtführer. Vorbehalten bleibt Artikel 105*a*.[^104]
 
-oder unter Umständen verschwunden, die seinen Tod als sicher erscheinen lassen, so hat der Reeder die ausstehende Heuer dem
-Schweizerischen Seeschifffahrtsamt zu bezahlen.
-3 Das
+#### Haftungsbefreiung des Seefrachtführers
 
-Schweizerische Seeschifffahrtsamt hält die eingegangenen
-Beträge zur Verfügung der Anspruchsberechtigten.
-Art. 80
+###### Art. 104[^105]
 
-Dienstzeugnisse
+<sup>1</sup> Ist der Verlust, der Untergang oder die Beschädigung der Güter oder die Verspätung durch Handlungen, Nachlässigkeiten oder Unterlassungen des Kapitäns, Lotsen oder sonstiger Personen im Dienste des Seeschiffes bei dessen nautischer Führung oder technischer Bedienung oder durch Feuer entstanden, so ist der Seefrachtführer von seiner Haftung befreit, sofern ihn kein eigenes Verschulden trifft. Massnahmen, die überwiegend im Interesse der Ladung getroffen werden, gehören nicht zur technischen Bedienung des Seeschiffes.
 
-1 Jedes Mitglied der Schiffsbesatzung kann verlangen, dass ihm der
+<sup>2</sup>
 
-Kapitän ein Zeugnis ausstelle, das sich ausschliesslich über die Art
-und Dauer des an Bord geleisteten Dienstes ausspricht.
-2 Für Schweizerbürger wird diese Bescheinigung bei der Abmusterung
+Der Seefrachtführer haftet nicht für Verlust, Untergang oder Beschädigung der Güter oder Verspätung, wenn er nachweist, dass diese Folgen auf eine der nachfolgenden Ursachen zurückzuführen sind:
 
-im Seemannsbuch eingetragen.
-3 Im Übrigen ist dem Seemann auf besonderes Verlangen ein Zeugnis
+- a. höhere Gewalt, Zufall, Gefahren oder Unfälle der See oder anderer schiffbarer Gewässer;
+- b. kriegerische Ereignisse, Aufruhr und Unruhen;
+- c. behördliche Massnahmen, wie gerichtliche Beschlagnahme, Quarantäne oder andere Einschränkungen;
+- d. Streik, Aussperrung oder sonstige Arbeitsbehinderungen;
+- e. Rettung oder Versuch der Rettung von Leben oder Eigentum zur See oder sonst gerechtfertigte Abweichung vom Reiseweg, wobei darin keine Verletzung des Seefrachtvertrages zu erblicken ist;
+- f. Handlungen oder Unterlassungen des Abladers, Empfängers oder Eigentümers der Güter, ihrer Agenten oder Vertreter;
+- g. Schwund an Raumgehalt oder Gewicht oder sonstiger Schaden infolge verborgener Mängel der Güter; besondere Natur oder eigentümliche natürliche Art oder Beschaffenheit der Güter;
+- h. Unzulänglichkeit der Verpackung oder Unzulänglichkeit oder Ungenauigkeit der Merkzeichen;
+- i. verborgene, bei Anwendung gehöriger Sorgfalt nicht zu entdeckende Mängel des Seeschiffes.
 
-über seine Leistungen und sein Verhalten auszustellen.
-31
+Die Haftungsbefreiung tritt nicht ein, wenn nachgewiesen wird, dass der Schaden vom Seefrachtführer oder seinen Hilfspersonen verschuldet worden ist.
 
-747.30
+#### Umfang und <br>Beschränkung der Haftung
 
-Schifffahrt
+###### Art. 105[^106]
 
-Art. 8181
+<sup>1</sup> Haftet der Seefrachtführer für Verlust oder gänzlichen Untergang der Güter, so hat er nur den Wert der Güter am Ort und Tag, an dem sie nach dem Seefrachtvertrag gelöscht worden sind oder hätten gelöscht werden müssen, zu ersetzen. Der Wert der Güter bestimmt sich nach dem Börsenwert und mangels eines solchen nach dem Marktpreis oder mangels beider nach dem gemeinen Wert von Gütern gleicher Art und Beschaffenheit.
 
-Dritter Abschnitt: Soziale Sicherheit
-Art. 82
-Heimschaffungs- 1 Der Seemann, der an Land gesetzt wird, hat Anspruch auf Heimbeanspruch
+<sup>2</sup> Bei teilweisem Untergang, Beschädigung oder Verspätung hat er nur den Betrag der Wertminderung der Güter ohne weiteren Schadenersatz und in keinem Falle mehr als bei gänzlichem Verlust zu zahlen.
 
-förderung auf Kosten des Reeders nach dem Ort, wo er angeheuert
-wurde, es sei denn, dass er selber den Heuervertrag aus unberechtigten
-Gründen gekündigt hat oder dass der Vertrag wegen eines von ihm zu
-verantwortenden wichtigen Grundes aufgelöst wurde.82
+<sup>3</sup> Der Seefrachtführer haftet, vorbehältlich Artikel 105*a*, in keinem Fall und aus welchem Rechtsgrund er auch immer in Anspruch genommen wird, für höhere als die vom Bundesrat festgesetzten Haftungsbeträge. Diese Beträge berechnen sich entweder nach einem für jedes Stück oder andere Beförderungseinheit oder für jedes Kilogramm des Rohgewichts der verlorenen oder beschädigten Güter festgelegten Ansatz, je nachdem, welcher Betrag höher ist.
 
-2 Die vom Reeder zu tragenden Kosten umfassen alle notwendigen
+<sup>4</sup> Der Seefrachtführer kann sich nicht auf diese Höchstbeträge berufen, wenn der Ablader die Natur und den höheren Wert der Güter vor ihrer Einladung ausdrücklich angegeben hat und diese, durch den Seefrachtführer widerlegbaren Angaben im Konnossement vermerkt sind, oder wenn höhere Haftungsbeträge vereinbart worden sind.
 
-Auslagen für Beförderung, Unterkunft und Verpflegung des Seemannes während der Reise sowie für seinen Unterhalt bis zu der für die
-Abreise festgesetzten Zeit. Versäumt der Seemann die erste ihm angewiesene Reisegelegenheit, so hat er die daraus erwachsenden Mehrkosten selber zu tragen.
-3 Verweigert der Reeder die Heimbeförderung, obgleich der Seemann
+<sup>5</sup> Wird ein Behälter, eine Palette oder ein ähnliches Beförderungsgerät verwendet, um die Güter zusammenzufassen, so gilt jedes Stück und jede Beförderungseinheit, die im Konnossement als in oder auf einem solchen Gerät enthalten angegeben ist, als einzelnes Stück oder einzelne Beförderungseinheit; in allen andern Fällen gilt das gesamte Gerät als Stück oder Beförderungseinheit.
 
-dazu berechtigt erscheint, so ist der nächste schweizerische Konsul
-dafür besorgt. Der Bund kann gegen den Reeder, und wenn sich der
-Anspruch auf Heimbeförderung als unbegründet erweist, gegen den
-Seemann Rückgriff nehmen.
-Art. 83
-Durchführung
-der Heimbeförderung
+<sup>6</sup> Der Seefrachtführer und seine Hilfspersonen (Art. 103 Abs. 3) haften gesamthaft höchstens für den Betrag, für den der Seefrachtführer allein haften würde.
 
-1 Ein entstandener Anspruch auf Heimbeförderung kann durch Ver-
+#### Verfall der <br>Haftungsbeschränkung
 
-einbarung der Parteien mit einer den Kosten der Heimbeförderung entsprechenden Entschädigung abgegolten werden.
-2 Der Reeder kann seine Pflicht zur Heimbeförderung des Seemannes
+###### Art. 105a[^107]
 
-auch dadurch erfüllen, dass er ihm eine angemessene Stellung auf
-einem andern Seeschiff verschafft, das nach dem für die Heimbeförderung massgebenden Bestimmungshafen, oder, wenn der Seemann in
-das Inland zurückkehren muss, nach dem Hafen fährt, von dem aus er
-nach den Anordnungen des Reeders die Rückreise zu Lande anzutreten hat.
-Art. 84
-Kranken- und
-Unfallversicherung
+Weder der Seefrachtführer noch seine Hilfspersonen (Art. 103 Abs. 3) können sich auf die Haftungsbefreiungen und Haftungsbeschränkungen berufen, wenn nachgewiesen wird, dass sie den Schaden durch eine Handlung oder Unterlassung in der Absicht, einen Schaden herbeizuführen oder leichtfertig und im Bewusstsein, dass ein Schaden wahrscheinlich eintreten werde, verursacht haben.
 
-81
-82
+#### Angaben des Abladers
 
-32
+###### Art. 106[^108]
 
-1 Der Betrieb der Seeschifffahrt ist unter Vorbehalt derjenigen Be-
+<sup>1</sup>
 
-triebsteile, die sich in der Schweiz befinden, von der staatlichen obligatorischen Unfallversicherung ausgeschlossen.
+Der Ablader hat vor Einladung der Güter dem Seefrachtführer schriftlich folgende Angaben über die zu befördernden Güter zu machen:
 
-Aufgehoben durch Anhang Ziff. III 4 des Auslandschweizergesetzes vom
-26. Sept. 2014, mit Wirkung seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
-Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+- a. Mass, Zahl oder Gewicht der zu befördernden Güter;
+- b. Merkzeichen, die für die Unterscheidung der Güter erforderlich sind;
+- c. Art und Beschaffenheit der Güter.
 
-Seeschifffahrtsgesetz
+<sup>2</sup> Der Ablader haftet dem Seefrachtführer für den Schaden, der aus seinen unrichtigen Angaben über die Güter entstanden ist, auch wenn ihn kein Verschulden trifft, und den übrigen Ladungsbeteiligten, wenn ihn hierbei ein Verschulden trifft.
 
-747.30
+<sup>3</sup> Hat der Ablader wissentlich falsche Angaben über die Natur oder den Wert der Güter gemacht, so haftet der Seefrachtführer für Schäden an den Gütern oder sonstige Nachteile nicht, die auf die Unrichtigkeit der Angaben des Abladers zurückzuführen sind.
 
-2 Der Reeder eines schweizerischen Seeschiffes hat die Schiffsbesat-
+#### Gefährliche oder verbotene Güter
 
-zung gegen Krankheit und Berufsunfälle zu versichern.
-3 Der Bundesrat setzt nach Einladung der beteiligten Kreise zur Mei-
+###### Art. 107[^109]
 
-nungsäusserung die Mindestleistungen und Bestimmungen fest, die
-der Versicherungsvertrag zu enthalten hat, um der Versicherungspflicht des Reeders zu genügen.
-Art. 85
-Haftpflicht und
-Versicherung
+<sup>1</sup> Werden durch Gesetz oder Vereinbarung verbotene oder feuergefährliche, explosive oder sonst gefährliche Güter oder Sachen an Bord gebracht, ohne dass der Seefrachtführer oder Kapitän Kenntnis von deren Art und Beschaffenheit erlangt hat, so haftet der Ablader für jeden durch diese Güter oder Sachen verursachten Schaden. Der Kapitän kann diese Güter und Sachen, ohne dass der Seefrachtführer ersatzpflichtig wird, jederzeit an einem beliebigen Ort ausladen, vernichten oder unschädlich machen.
 
-1 Besteht ein Versicherungsschutz nach Massgabe dieses Gesetzes, so
+<sup>2</sup> Sind solche Güter oder Sachen in Kenntnis ihrer gefährlichen Art oder Beschaffenheit mit Zustimmung des Seefrachtführers oder Kapitäns an Bord verladen worden, so können sie, ohne dass der Seefrachtführer ersatzpflichtig wird, in gleicher Weise ausgeladen, vernichtet oder unschädlich gemacht werden, wenn sie das Seeschiff, Personen an Bord oder die übrige Ladung gefährden.
 
-ist der Reeder von seiner Haftung für leichtes Verschulden bei Krankheit und Berufsunfällen befreit.
-2 Fehlt der Versicherungsschutz nach Massgabe dieses Gesetzes, so
+#### Laden und <br>Löschen der Güter
 
-haftet der Reeder, auch wenn ihn an der Verursachung des Schadens
-kein Verschulden trifft, dem Verunfallten oder Erkrankten oder seinen
-Hinterlassenen mindestens im Umfange der Versicherungsleistungen,
-die bei bestehendem Versicherungsschutz gewährt worden wären.
-Diese Ansprüche sind im gleichen Range wie die Heueransprüche privilegiert.
-Art. 86
-Arbeitslosigkeit
-bei Schiffbruch
+###### Art. 108
 
-1 Ist ein Seeschiff infolge Schiffbruches verloren gegangen, so haben
+<sup>1</sup> Der Seefrachtführer hat die Güter im Ladehafen unter den Hebewerkzeugen des Seeschiffes in Empfang zu nehmen und daselbst im Löschhafen dem Empfänger auszuliefern, sofern nicht eine andere Art der An- und Ablieferung vereinbart oder ortsüblich ist.
 
-die überlebenden Mitglieder der Schiffsbesatzung, unbeschadet ihres
-Anspruches auf Heimbeförderung, einen Anspruch auf Entschädigung
-für die eingetretene Arbeitslosigkeit.
-2 Die Entschädigung ist während der Dauer von höchstens zwei Mona-
+<sup>2</sup> Ist der Lade- und Löschplatz nicht vertraglich festgelegt, so bestimmt der Seefrachtführer den üblichen Platz.
 
-ten für jeden Tag tatsächlicher Arbeitslosigkeit in der Höhe der vereinbarten Heuer zu leisten.
-3 Die Entschädigung für Arbeitslosigkeit ist im gleichen Range wie
+<sup>3</sup> Sind die Lade- und Löschzeiten des Seeschiffes und die Liegegelder nicht vertraglich festgelegt, so gilt der Ortsgebrauch im Lade- und Löschhafen.
 
-die Heuerforderung privilegiert.
+#### Fracht
 
-Fünfter Titel:
-Die Verträge über Verwendung eines Seeschiffes
-Erster Abschnitt: Allgemeine Bestimmungen
-Art. 8783
-Anwendung
-des OR und
-Verjährung
+###### Art. 109
 
-83
-84
+<sup>1</sup> Die Fracht ist, vorbehältlich der Bestimmungen der Artikel 88 und 89, nicht geschuldet, wenn die Güter am Bestimmungsort dem Empfänger weder ausgeliefert noch zur Verfügung gestellt werden.
 
-1 Soweit
+<sup>2</sup> Die volle Fracht ist jedoch geschuldet, wenn die Ablieferung der Güter wegen Handlungen oder Unterlassungen des Abladers oder Empfängers oder wegen der Eigenart oder natürlichen Beschaffenheit der Güter unterbleibt, oder wenn gefährliche oder verbotene Güter an Land gesetzt, zerstört oder über Bord geworfen wurden. ...[^110]
 
-dieses Gesetz keine besonderen Bestimmungen enthält,
-findet auf die Verträge über die Verwendung eines Seeschiffes das
-Obligationenrecht84 Anwendung.
+<sup>3</sup> Für unterwegs gestorbene Tiere ist die volle Fracht zu bezahlen, sofern der Ablader nicht nachweist, dass der Tod der Tiere durch Verschulden des Seefrachtführers eingetreten ist.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit l. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-SR 220
+#### Frachtschuldner
 
-33
+###### Art. 110
 
-747.30
+<sup>1</sup> Wer die Auslieferung der Güter verlangt, wird Schuldner der Fracht und der übrigen auf dem Gute haftenden Forderungen.
 
-Schifffahrt
+<sup>2</sup> Er haftet jedoch für die im Ladehafen entstandenen Liegegelder und sonstigen Ansprüche nur, wenn diese im Konnossement verzeichnet sind oder wenn ihm nachgewiesen werden kann, dass er anderweitig von diesen Forderungen Kenntnis erhalten hat.
 
-2 Alle Ansprüche aus einer Schiffsmiete, einem Chartervertrag und
+#### Feststellung <br>der Schäden
 
-einem Seefrachtvertrag verjähren mit Ablauf eines Jahres, und zwar
-im Falle der Schiffsmiete und des Chartervertrages seit der Beendigung des Vertrages und im Falle des Seefrachtvertrages vom Tage
-hinweg, an dem die Güter dem Empfänger ausgeliefert worden sind
-oder hätten ausgeliefert werden müssen.85
-Art. 88
-Unmöglichwerden der
-Leistung
-a. Dauernde
-Unmöglichkeit
+###### Art. 111[^111]
 
-1 Die
+<sup>1</sup> Der Seefrachtführer und der Empfänger können verlangen, dass der Zustand und die Menge der Güter bei der Ablieferung im Beisein beider Parteien festgestellt werden.
 
-Verträge über die Verwendung eines Seeschiffes fallen von
-Gesetzes wegen dahin, ohne dass eine Partei der andern schadenersatzpflichtig wird, wenn die vertragsgemässe Verwendung des
-Seeschiffes vor Antritt der Reise infolge von höherer Gewalt, Krieg,
-Naturereignis, Zufall oder nicht selbstverschuldeten behördlichen
-Massnahmen oder Eingriffen des In- oder Auslandes dauernd unmöglich geworden ist.
+<sup>2</sup> Die vorbehaltlose Annahme der Güter durch den Empfänger begründet die Vermutung, dass der Seefrachtführer die Güter in demselben Zustand und in derselben Menge abgeliefert hat, wie sie von ihm zur Beförderung übernommen worden sind.
 
-2 Tritt eine solche Unmöglichkeit während einer Reise ein, so fällt der
+<sup>3</sup> Vorbehalte des Empfängers sind, sofern keine gemeinsame Feststellung des Zustandes und der Menge der abgelieferten Güter erfolgt ist, schriftlich unter Angabe der allgemeinen Natur des Schadens anzubringen, und zwar bei äusserlich erkennbaren Schäden und Verlusten spätestens bis zur Ablieferung, und bei äusserlich nicht erkennbaren Schäden und Verlusten spätestens innerhalb von drei Tagen seit der Ablieferung an den Empfänger, widrigenfalls die Güter als vorbehaltlos angenommen gelten.
 
-Vertrag spätestens bei Ankunft im nächsten erreichbaren oder von der
-Behörde bezeichneten Hafen dahin. Die Güter sind daselbst zu löschen und für Rechnung der Berechtigten zu hinterlegen. Die vertragliche Gegenleistung ist beim Miet- und Chartervertrag bis zum Tage
-des Dahinfallens des Vertrages, bei Seefrachtverträgen bis zur vollständigen Löschung der Güter geschuldet, und die Fracht ist entsprechend der zurückgelegten Entfernung zu bezahlen.
-Art. 89
-1 Tritt vor Beginn einer Reise eine vorübergehende Behinderung ein,
-b. Vorübergehende Unmögso kann jede Partei nach vorausgegangener Inverzugsetzung und
-lichkeit
+### II. Das Konnossement.
 
-Ablauf einer angemessenen Frist vom Vertrag zurücktreten. Die bis
-zum Rücktritt entstandenen Kosten, einschliesslich der notwendigen
-Löschungs- und Stauungskosten, sind vom zurücktretenden Teil zu
-tragen. Wird jedoch der Vertrag infolge behördlicher Massnahmen
-hinfällig und verfügt die Behörde die Löschung der Güter, so gehen
-die damit verbundenen Kosten auch dann zu Lasten der Ladungseigentümer, wenn der Seefrachtführer vom Vertrage zurückgetreten
-ist.
+#### Begriff
 
-2 Tritt eine vorübergehende Behinderung während einer Reise ein, so
+###### Art. 112
 
-kann der Vertrag nur in gegenseitigem Einverständnis aufgehoben
-werden, es sei denn, die Behinderung sei voraussichtlich von erheblicher Dauer oder die Löschung der Güter sei von einer Behörde verfügt worden. In diesem Falle kann jede Partei bei Ankunft im nächsten
-erreichbaren oder von der Behörde bezeichneten Hafen vom Vertrag
-zurücktreten. Die vertragliche Gegenleistung, Kosten und Fracht sind
-85
+Das Konnossement ist eine Urkunde, in welcher der Seefrachtführer anerkennt, bestimmte Güter an Bord eines Seeschiffes empfangen zu haben, und sich gleichzeitig verpflichtet, diese Güter an den vereinbarten Bestimmungsort zu befördern und daselbst dem berechtigten Inhaber der Urkunde auszuliefern.
 
-34
+#### Ausstellung und Arten des <br>Konnossementes
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+###### Art. 113
 
-Seeschifffahrtsgesetz
+<sup>1</sup> Sobald die Güter an Bord genommen sind, hat der Ablader Anspruch auf Ausstellung eines Konnossementes (Bordkonnossement).
 
-747.30
+<sup>2</sup> Ein Konnossement kann auch über Güter ausgestellt werden, die zur Beförderung übernommen, aber noch nicht an Bord verbracht worden sind (Übernahmekonnossement).
 
-geschuldet wie im Falle der dauernden Behinderung während einer
-Reise.
+<sup>3</sup> Ein Konnossement kann ebenfalls für die Beförderung von Gütern durch mehrere, aufeinander folgende Seefrachtführer sowie für die Beförderung über Meer, verbunden mit einer Beförderung zu Land, auf Binnengewässern oder in der Luft, ausgestellt werden (Durchkonnossement).
 
-Zweiter Abschnitt: Die Schiffsmiete
-Art. 90
-Begriff
-und Form
+#### Form und <br>Inhalt des <br>Konnossements
 
-1 Durch den Mietvertrag über ein Seeschiff verpflichtet sich der Ver-
+###### Art. 114[^112]
 
-mieter, dem Mieter ein unbemanntes, nicht ausgerüstetes Seeschiff zu
-Gebrauch und Betrieb zu überlassen, und der Mieter, dem Vermieter
-hiefür einen Mietzins zu leisten.86
-2 Die Schiffsmiete bedarf zu ihrer Gültigkeit der schriftlichen Form.
+<sup>1</sup> Das Konnossement enthält die Bedingungen, unter denen die Annahme, Beförderung und Auslieferung der Güter erfolgt.
 
-Art. 91
-Miete und
-Untermiete
+<sup>2</sup>
 
-1 Miete und Untermiete eines schweizerischen Seeschiffes sind nur
+Das Konnossement soll insbesondere folgende Angaben enthalten:
 
-gültig, wenn der Mieter oder Untermieter schweizerischer Reeder im
-Sinne von Artikel 46 ist.
-2 Die Untermiete ist nur zulässig, wenn sie im Mietvertrag vorgesehen
+- a. den Namen und den Wohnsitz des Seefrachtführers und des Abladers;
+- b. den berechtigten Empfänger der Güter, wobei das Konnossement auf den Namen, an Ordre oder auf den Inhaber lauten kann;
+- c. den Namen des Seeschiffes, wenn die Güter an Bord genommen sind, oder die Bezeichnung als Übernahmekonnossement oder Durchkonnossement;
+- d. den Ladehafen und den Bestimmungsort;
+- e. die Art der an Bord genommenen oder zur Beförderung übernommenen Güter, deren Mass, Zahl oder Gewicht und deren Merkzeichen, wie diese vom Ablader schriftlich vor Beginn des Einladens angegeben worden sind, sowie die äusserlich erkennbare Verfassung und Beschaffenheit der Güter;
+- f. die Bestimmung über die Fracht;
+- g. den Ort und den Tag der Ausstellung;
+- h. die Anzahl der Originalausfertigungen, wobei so viele Ausfertigungen auszustellen sind, als es die Umstände erfordern.
 
-worden ist.
-3 Auf die Miete und Untermiete eines Seeschiffes finden die allgemei-
+<sup>3</sup> Der Seefrachtführer ist nicht verpflichtet
 
-nen mietrechtlichen Bestimmungen des Obligationenrechts87 insoweit
-Anwendung, als sie mit den Besonderheiten der Seeschifffahrt vereinbar sind.88
-Art. 92
-Rechte und
-Pflichten der
-Parteien
+- a. solche Merkzeichen im Konnossement aufzunehmen, welche nicht auf den Gütern selbst oder im Falle der Verpackung auf deren Behältnissen oder Umhüllungen aufgedruckt oder in anderer Weise derart angebracht sind, dass sie unter gewöhnlichen Umständen bis zum Ende der Reise lesbar bleiben;
+- b. Mass, Zahl oder Gewicht der Güter im Konnossement aufzunehmen, wenn er Grund zur Annahme hat, dass die Angaben des Abladers ungenau sind, oder wenn er keine ausreichende Gelegenheit hat, diese Angaben nachzuprüfen.
 
-1 Der Vermieter ist verpflichtet, das Seeschiff in seetüchtigem Zustand
+<sup>4</sup> Die Originalausfertigungen des Konnossementes sind vom Kapitän oder vom Seefrachtführer zu unterzeichnen; auf Verlangen des Kapitäns, des Seefrachtführers oder des Abladers sind sie vom Ablader mit zu unterzeichnen.
 
-nebst Zugehör und Bestandteilen und den notwendigen Schiffspapieren zu übergeben.
-2 Der Mieter hat das Seeschiff, unter Berücksichtigung der gewöhn-
+#### Bedeutung der Angaben im Konnossement
 
-lichen Abnützung, in demselben Zustand und in demselben Hafen, in
-dem er es erhalten hat, zurückzugeben.
-3 Der Mietzins ist vom Tage hinweg, an dem das Seeschiff dem Mie-
+###### Art. 115
 
-ter übergeben wird, bis zum Tage der Rückgabe an den Schiffseigentümer geschuldet.
-4 Eine auf unbestimmte Zeit abgeschlossene Schiffsmiete kann jeder-
+<sup>1</sup> Das Konnossement ist für das Rechtsverhältnis zwischen dem Seefrachtführer und dem Empfänger der Güter massgebend. Es begründet insbesondere die Vermutung, dass der Seefrachtführer die Güter so übernommen habe, wie sie im Konnossement beschrieben sind. Der Beweis des Gegenteils ist nicht zulässig, wenn das Konnossement an einen gutgläubigen Dritten übertragen worden ist.[^113]
 
-zeit mit einer Kündigungsfrist von vier Monaten gekündigt werden.89
-86
-87
-88
-89
+<sup>2</sup> Für das Rechtsverhältnis zwischen dem Seefrachtführer und dem Ablader sind die Bestimmungen des Seefrachtvertrages massgebend. Die Bestimmungen des Konnossementes werden als Vertragswille angenommen, sofern keine Abweichungen schriftlich vereinbart werden.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-SR 220
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+<sup>3</sup> Der Seefrachtführer ist berechtigt, Vorbehalte bezüglich der Beschreibung der Güter im Konnossement anzubringen, sofern es sich um Angaben handelt, zu deren Aufnahme in Konnossement er nicht verpflichtet ist, oder wenn ein Fall von Artikel 114 Absatz 3 gegeben ist.[^114]
 
-35
+#### Rechtswirkungen des Konnossementes
 
-747.30
+###### Art. 116
 
-Schifffahrt
+<sup>1</sup> Die Originalausfertigungen des Konnossementes sind Warenpapiere im Sinne von Artikel 925 des Zivilgesetzbuches[^115]; sie berechtigen zur Empfangnahme der Güter.
 
-5 Die Miete eines Seeschiffes kann nach Artikel 261b des Obligatio-
+<sup>2</sup> Ist ein Konnossement ausgestellt, so werden die Güter am Bestimmungsort nur gegen Rückgabe der zuerst vorgewiesenen Originalausfertigung ausgeliefert, wodurch die übrigen Originalausfertigungen ihre Wirkung verlieren. Werden mehrere Originalausfertigungen gleichzeitig von verschiedenen Konnossementsinhabern vorgewiesen, so hat der Kapitän die Güter bei der zuständigen Behörde oder bei einem Dritten zuhanden des Berechtigten zu hinterlegen.
 
-nenrechts90 im Schiffsregister vorgemerkt werden.91
-Art. 93
-Anmerkung
-der Miete
+<sup>3</sup> Vor Ankunft am Bestimmungsort darf der Seefrachtführer die Güter nur zurückgeben oder abliefern, wenn sämtliche Originalausfertigungen des Konnossementes zurückgegeben werden, und er darf einer nachträglichen Verfügung des Abladers oder eines Konnossementsinhabers nur dann Folge leisten, wenn sämtliche Originalausfertigungen vorgewiesen werden.
 
-Solange eine Vermietung des Seeschiffes nicht ins Register der
-schweizerischen Seeschiffe angemerkt ist, gilt der Schiffseigentümer
-als Reeder, sofern dem Dritten das Bestehen der Schiffsmiete zur Zeit
-der Entstehung seines Anspruches nicht bekannt gewesen ist.
+<sup>4</sup> Der Seefrachtführer haftet für jeden Schaden, der dem berechtigten Konnossementsinhaber aus der Nichtbefolgung dieser Vorschriften entsteht.
 
-Dritter Abschnitt: Der Chartervertrag
-Art. 94
-Begriff
+#### Nichtige <br>Klauseln
 
-1 Durch den Chartervertrag verpflichtet sich der Reeder als Verfrach-
+###### Art. 117[^116]
 
-ter, den Raumgehalt eines bestimmten Seeschiffes ganz oder teilweise
-für eine bestimmte Zeit (Zeitcharter) oder für eine oder mehrere bestimmte Seereisen (Reisecharter) dem Befrachter zur Verfügung zu
-stellen, und der Befrachter zur Leistung einer Vergütung.
-2 Verfrachter und Befrachter können verlangen, dass über den Vertrag
+<sup>1</sup> Jede Abrede in einem Konnossement mit dem mittelbaren oder unmittelbaren Zweck, die gesetzliche Haftung des Seefrachtführers für Verlust, Untergang oder Beschädigung der Güter aufzuheben oder zu beschränken oder die Beweislast für diese Haftung umzukehren, ist nichtig.
 
-eine schriftliche Urkunde (Charterpartie) ausgestellt wird.
-3 Verfrachter und Befrachter können vereinbaren, dass der Charter-
+<sup>2</sup> Gegenteilige Vereinbarungen über die Haftung des Seefrachtführers sind jedoch zulässig, wenn es sich um die Beförderung lebender Tiere oder um eine Ladung handelt, die tatsächlich auf Deck verladen und im Konnossement als solche verzeichnet worden ist, sowie hinsichtlich der Haftung des Seefrachtführers für die Zeit vor der Einladung der Güter an Bord und nach ihrer Löschung.
 
-vertrag ins Register der schweizerischen Seeschiffe wie eine Miete
-vorgemerkt wird. Diese Vormerkung bewirkt, dass im Falle der Veräusserung des Seeschiffes jeder neue Eigentümer dem Befrachter die
-Benützung des Seeschiffes nach Massgabe des Chartervertrages gestatten muss.92
-Art. 95
-Haftung des
-Verfrachters
+<sup>3</sup> Zulässig sind desgleichen gegenteilige Vereinbarungen in einem Chartervertrag, und zwar auch über die Haftung als Seefrachtführer, wenn mit dem Chartervertrag ein Seefrachtvertrag verbunden ist, jedoch nur für das Verhältnis zwischen den Vertragsparteien und nicht gegenüber einem dritten, aus einem Konnossement berechtigten Empfänger.
 
-1 Der Verfrachter hat das Seeschiff in seetüchtigem Zustand zu erhal-
+<sup>4</sup> Dieser Artikel steht einer für den Fall einer Havarie-Grosse getroffenen Vereinbarung nicht entgegen.
 
-ten und dem vertraglichen Zweck entsprechend auszurüsten, zu bemannen und zu verproviantieren und mit den erforderlichen Schiffspapieren zu versehen.
-2 Der
+## Fünfter Abschnitt: Die Personenbeförderung
 
-Verfrachter haftet dem Befrachter für den Schaden, der aus
-einem Mangel an Seetüchtigkeit des Seeschiffes entstanden ist, sofern
-er nicht nachweist, dass er vor und beim Antritt einer Seereise die
-gehörige Sorgfalt angewendet hat, um das Seeschiff in seetüchtigen
+###### Art. 118[^117]
 
-90
-91
-92
+<sup>1</sup> Für die Haftung des Beförderers und seiner Hilfspersonen gegenüber Passagieren und für deren Reisegepäck gelten die Artikel 1 und 3–21 des Athener Übereinkommens von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See vom 13. Dezember 1974[^118] und, nach deren Inkrafttreten, der dazugehörigen Protokolle von 1976[^119] und 1990[^120].[^121]
 
-36
+<sup>2</sup> Bei Beförderer hat jedem Passagier an Bord eines schweizerischen Seeschiffes bei der Einschiffung einen Passagierschein auszustellen, welcher den Ausstellungstag, den Abfahrtstag, den Namen und die Art des Seeschiffes, den Einschiffungshafen und Ankunftshafen sowie die Unterkunfts- und Unterhaltsbedingungen an Bord und das Überfahrtsgeld angibt.
 
-SR 220
-Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>3</sup> Der Passagier hat Anspruch auf kostenlose Beförderung der für seinen persönlichen Bedarf notwendigen Reiseeffekten. Für weiteres Reisegepäck wird mangels gegenteiliger Vereinbarung angenommen, die Beförderung erfolge nach Massgabe eines besonderen Seefrachtvertrages.
 
-Seeschifffahrtsgesetz
+<sup>4</sup> Der Bundesrat kann weitere Bestimmungen für die Personenbeförderung mit schweizerischen Seeschiffen erlassen.
 
-747.30
+# Sechster Titel: Unfälle und besondere Ereignisse der Seeschifffahrt
 
-Zustand zu setzen, gehörig auszurüsten, zu bemannen und zu verproviantieren.93
-3 Hat sich der Verfrachter nach Massgabe des Chartervertrages zur
+## Seeprotest
 
-Beförderung von Gütern über Meer verpflichtet, so finden in Bezug
-auf seine Rechte gegenüber dem Ablader und Empfänger und seine
-Haftung für die zur Beförderung übernommenen Güter die Bestimmungen über den Seefrachtvertrag Anwendung.94
-Art. 96
-Verhältnis
-zwischen
-Reeder, Kapitän
-und Befrachter
+###### Art. 119
 
-1 Der Kapitän bleibt hinsichtlich der Führung des Seeschiffes uneinge-
+<sup>1</sup> Erleidet das Seeschiff oder dessen Ladung einen Unfall oder tritt ein anderes besonderes Ereignis ein, so hat der Kapitän hierüber einen Seeprotest abzufassen und dem schweizerischen Konsulat oder, wo ein solches fehlt, der zuständigen lokalen Behörde im nächsten angelaufenen Hafen einzureichen.
 
-schränkt dem Reeder unterstellt.
-2 Dagegen kann der Chartervertrag dem Befrachter das Recht einräu-
+<sup>2</sup> Der Konsul kann an Bord eine administrative Untersuchung durchführen und die zur Abklärung des Tatbestandes notwendigen Fragen stellen.
 
-men, dem Kapitän Weisungen für die Annahme, Beförderung und
-Auslieferung der Güter und für die Ausstellung von Konnossementen
-zu erteilen; handelt der Kapitän gestützt auf solche Weisungen, so
-verpflichtet er den Befrachter.95
-3 Hat der Kapitän in diesen Fällen Dritten gegenüber nicht ausdrück-
+## Konsularisches Protokoll
 
-lich im Namen des Befrachters gehandelt, oder Konnossemente nicht
-ausdrücklich in dessen Namen ausgestellt, so haften der Reeder und
-der Befrachter solidarisch. Vorbehalten bleibt der Rückgriff des Reeders auf den Befrachter nach Massgabe des Chartervertrages.96
-4 Der Reeder haftet jedoch dem Befrachter gegenüber nicht für Hand-
+###### Art. 120
 
-lungen des Kapitäns, die sich auf Weisungen des Befrachters stützen.
-Art. 97
-Verteilung
-der Kosten
+<sup>1</sup> Wird dem Konsulat ein Seeprotest eingereicht, so hat es einen Bericht zu verfassen, aus dem die Tatumstände möglichst genau hervorgehen.
 
-1 Die Kosten für Betriebsstoffe und für den gewöhnlichen Umschlag
+<sup>2</sup> Eine Ausfertigung dieses Berichtes ist unverzüglich dem Schweizerischen Seeschifffahrtsamt einzusenden. Erfolgt der Seeprotest vor der zuständigen lokalen Behörde, so hat der Kapitän eine Abschrift dem Schweizerischen Seeschifffahrtsamt einzusenden.
 
-der Ladung sowie die gewöhnlichen Schifffahrts- und Hafenabgaben
-gehen beim Zeitchartervertrag zu Lasten des Befrachters.
-2 Benötigt der Reeder für die Erhaltung des Schiffes in seetüchtigem
+## Schiffszusammenstoss, Hilfeleistung und Bergung
 
-Zustand und für die Bemannung mehr als 24 aufeinander folgende
-Stunden, so hat ihm der Befrachter für die Überzeit keine Vergütung
-zu bezahlen.
-3 Die
+###### Art. 121
 
-Entschädigung für Überzeitarbeit der Schiffsbesatzung geht
-beim Chartervertrag zu Lasten des Befrachters.
+<sup>1</sup> Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses finden die Bestimmungen des Internationalen Übereinkommens vom 23. September 1910[^122] zur einheitlichen Feststellung einzelner Regeln über den Zusammenstoss von Schiffen Anwendung. Als Schiffszusammenstoss gilt auch ein Ereignis nach Artikel 13 des genannten Internationalen Übereinkommens, und dessen Regeln finden entsprechende Anwendung auf den Zusammenstoss oder die Berührung von Seeschiffen mit andern unbeweglichen oder beweglichen Sachen und deren Beschädigung.[^123]
 
-93
-94
-95
-96
+<sup>2</sup> Die Bestimmungen des Internationalen Übereinkommens vom 28. April 1989[^124] über Bergung finden auf die Seeschifffahrt unter Schweizer Flagge Anwendung. Die Zahlung des Berglohnes ist vom Eigentümer des geborgenen Schiffes zu leisten. Dieser Eigentümer kann auf die Personen, die auf die übrigen geborgenen Werte Anspruch haben, im Verhältnis zu deren jeweiligem Anteil Rückgriff nehmen.[^125]
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+## Havarie-Grosse
 
-37
+###### Art. 122[^126]
 
-747.30
+<sup>1</sup> Havarie-Grosse liegt vor, wenn ein ausserordentlicher Schaden dadurch entstanden ist, dass vorsätzlich und in vernünftiger Weise zur Rettung von Schiff und Ladung Opfer gebracht oder Kosten aufgewendet worden sind, um die einer gemeinsamen Seegefahr ausgesetzten Werte zu bewahren. Die Havarie-Grosse wird vom Schiff, der Fracht und den Gütern an Bord gemeinschaftlich getragen.
 
-Schifffahrt
+<sup>2</sup> Die Bestimmungen der York-Antwerpener Regeln[^127] gelten für die Havarie-Grosse. Der Bundesrat legt fest, welche Bestimmungen und welche Fassung anwendbar sind.[^128]
 
-Art. 98
-Rücktritt
-vom Vertrag
+## Dispache
 
-1 Der Zeitchartervertrag verpflichtet den Verfrachter nicht, eine Reise
+###### Art. 123
 
-auszuführen, welche das Seeschiff und die Schiffsbesatzung einer bei
-Vertragsabschluss nicht vorgesehenen, erst nachträglich eingetretenen
-oder erkannten grösseren Gefahr aussetzen würde.
-2 Ist in diesem Falle die vertragsgemässe Verwendung des Seeschiffes
+<sup>1</sup> Abgesehen von den in den Artikeln 119 und 120 vorgeschriebenen Vorkehren, hat der Kapitän in jedem Falle von Havarie-Grosse die Tatumstände, die getroffenen Massnahmen und die aufgeopferten oder beschädigten Werte im Schiffstagebuch zu verzeichnen und diese Tatsachen unverzüglich dem Reeder zur Kenntnis zu bringen.
 
-unmöglich geworden, so kann der Befrachter jederzeit vom Vertrage
-zurücktreten und die Vorauszahlung, soweit keine Gegenleistung
-erbracht worden ist, zurückverlangen.
-Art. 99
-Beendigung
-des Vertrages
+<sup>2</sup> Der Kapitän ist verpflichtet, spätestens bei Ankunft im Hafen, in dem die Reise endet, die Feststellung und Verteilung der Schäden (Dispache) zu veranlassen. Er hat sich zu diesem Zweck sofort nach Ankunft an die zuständige lokale Behörde zu wenden.
 
-1 Bei Beendigung des Zeitchartervertrages hat sich das Seeschiff wie-
+<sup>3</sup> Jeder Beteiligte an der Havarie-Grosse ist verpflichtet, die in seinem Besitz befindlichen, zur Aufmachung der Dispache erforderlichen Beweismittel den Dispacheuren zur Verfügung zu stellen.
 
-der in demjenigen Hafen zu befinden, in dem die erste Reise angetreten worden ist.
-2 Wird die vereinbarte Dauer des Zeitchartervertrages durch die letzte
+## Verjährung und Verfahren
 
-Reise des Seeschiffes überschritten, so gilt der Vertrag bis zur erfolgten Rückkehr als verlängert, und eine zusätzliche Vergütung ist entsprechend der entstandenen Verzögerung geschuldet.
-3 Der Verfrachter kann den Antritt einer Reise verweigern, welche
+###### Art. 124
 
-unter gewöhnlichen Umständen die vereinbarte Dauer des Zeitchartervertrages wesentlich überschreiten wird.
-4 Steht das Seeschiff nicht zur vertragsmässig bestimmten Zeit und am
+<sup>1</sup> Beiträge zur und Vergütungen aus Havarie-Grosse verjähren nach Ablauf von drei Jahren vom Tage hinweg, an dem die Güter im Bestimmungshafen angekommen sind oder hätten ankommen müssen.[^129]
 
-vereinbarten Ort dem Befrachter zur Verfügung, so kann dieser ohne
-besondere Mahnung und Inverzugsetzung sofort mittels schriftlicher
-Anzeige vom Chartervertrag zurücktreten und Schadenersatz geltend
-machen, sofern der Verfrachter nicht beweist, dass er den Verzug
-nicht zu vertreten hat.
-Art. 100
-Pflichten des
-Befrachters
+<sup>2</sup> Der Bundesrat erlässt die für die gerichtliche Bestätigung einer Dispache in der Schweiz erforderlichen Verfahrensbestimmungen.
 
-1 Die volle Vergütung ist auch dann geschuldet, wenn der Befrachter
+# Sechster Titel a:[^130] Unterwasser-Kulturerbe
 
-den vereinbarten Raumgehalt des Seeschiffes nicht vollständig in
-Anspruch nimmt, es sei denn, dass der Verfrachter den unbenützten
-Raumgehalt anderweitig verwenden konnte.
-2 Der Verfrachter bestimmt den Reiseweg zwischen Lade- und Lösch-
+###### Art. 124a
 
-hafen.
-3 Das Laden und das Löschen der Güter obliegt dem Befrachter.
+<sup>1</sup> Als *Unterwasser-Kulturerbe* gelten alle Spuren menschlicher Existenz, die einen kulturellen, historischen oder archäologischen Charakter aufweisen und seit mindestens 100 Jahren ununterbrochen ganz oder teilweise unter Wasser liegen oder zeitweise unter Wasser gelegen haben (Art. 1 Abs. 1 des Übereinkommens vom 2. November 2001[^131] über den Schutz des Unterwasser-Kulturerbes).
 
-38
+<sup>2</sup> Von einem schweizerischen Seeschiff aus darf Unterwasser-Kulturerbe weder zerstört noch schwer beschädigt werden.
 
-Seeschifffahrtsgesetz
+<sup>3</sup> Wer von einem schweizerischen Seeschiff aus Unterwasser-Kulturerbe entdeckt oder eine auf Unterwasser-Kulturerbe gerichtete Tätigkeit durchzuführen beabsichtigt, muss dies dem Kapitän melden. Der Kapitän muss die Meldung dem SSA weiterleiten.
 
-747.30
+<sup>4</sup> Das SSA leitet die Meldung ohne Verzug an das Bundesamt für Kultur weiter.
 
-Vierter Abschnitt: Der Seefrachtvertrag
-Art. 10197
-I. Der Seefrachtvertrag im
-allgemeinen.
-Begriff
+# Siebenter Titel: Die Anwendung seerechtlicher Bestimmungen<br>in der Binnenschifffahrt
 
-1 Durch den Seefrachtvertrag verpflichtet sich der Seefrachtführer, die
+## Voraussetzungen
 
-mit dem Ablader vereinbarte Beförderung von Gütern über Meer
-gegen Entrichtung der Fracht auszuführen.
-2 Bei der Anwendung und Auslegung der Bestimmungen dieses Ab-
+###### Art. 125
 
-schnittes ist das Internationale Übereinkommen vom 25. August
-192498 zur einheitlichen Feststellung einzelner Regeln über die Konnossemente samt seinen Protokollen99 zu berücksichtigen.100
-Art. 102101
-Sorgfaltspflichten des
-Seefrachtführers
+<sup>1</sup> Die mit Binnenschiffen betriebene Schifffahrt auf dem Rhein, seinen Nebenflüssen und Seitenkanälen sowie auf andern schiffbaren Gewässern, welche die Schweiz mit dem Meer verbinden, ist der Seeschifffahrt gleichgestellt, soweit in diesem Titel Bestimmungen dieses Gesetzes als anwendbar erklärt werden. Besondere gesetzliche Erlasse für die Binnenschifffahrt bleiben vorbehalten.
 
-1 Der Seefrachtführer ist verpflichtet, vor und beim Antritt der See-
+<sup>2</sup> Binnenschiffe sind die in einem öffentlichen Register eingetragenen Schiffe, mit oder ohne eigene Antriebskraft und mit einer Tragfähigkeit oder Wasserverdrängung von 15 t oder mehr, welche zur gewerbs-mässigen Beförderung von Personen oder Gütern verwendet werden oder hiefür bestimmt sind.
 
-reise gehörige Sorgfalt anzuwenden, um das Schiff seetüchtig zu machen, gehörig zu bemannen, auszurüsten und zu verproviantieren, und
-die Lade-, Kühl- und Gefrierräume sowie alle andern Teile des Seeschiffes, in denen Güter verladen werden, für deren sichere Aufnahme, Beförderung und Erhaltung einzurichten und instand zu setzen.
-2 Der Seefrachtführer hat die Güter sachgemäss und sorgfältig einzu-
+<sup>3</sup> Die Bestimmungen dieses Gesetzes finden jedoch keine Anwendung auf Schiffe, mit denen die Schifffahrt gestützt auf eine Bundeskonzession betrieben wird.
 
-laden, zu stauen, zu befördern, zu verwahren, zu behandeln und zu
-löschen, soweit diese Verrichtungen nicht vom Ablader oder Empfänger zu besorgen sind.
-Art. 103102
-Haftung des See- 1 Der Seefrachtführer haftet in der Zeit von der Annahme bis zur Ausfrachtführers
+## Begriff und Haftung des Binnenreeders
 
-lieferung für Verlust, gänzlichen oder teilweisen Untergang oder
-Beschädigung der Güter sowie eine Verspätung in der Auslieferung,
-sofern er nicht nachweist, dass der Schaden auf eine Ursache zurückzuführen ist, wofür weder den Seefrachtführer, noch den Kapitän, die
-Schiffsbesatzung oder weitere Personen im Dienste des Seeschiffes
-oder Personen, derer sich der Seefrachtführer bei der Durchführung
-der Beförderung bedient, ein Verschulden trifft.
+###### Art. 126
 
-2 Ist der Schaden auf einen Mangel an Seetüchtigkeit des Seeschiffes
+<sup>1</sup> Binnenreeder ist, wer ein Binnenschiff als Eigentümer, Nutzniesser oder Mieter in seinem Besitz hat und damit den Betrieb der Binnenschifffahrt ausübt.
 
-zurückzuführen, so entfällt die Haftung des Seefrachtführers nur,
-97
+<sup>2</sup> Der Binnenreeder haftet nach Artikel 48 Absätze 1 und 2. Für die Beschränkung seiner Haftung sind die Bestimmungen des Strassburger Übereinkommens vom 4. November 1988[^132] über die Beschränkung der Haftung in der Binnenschifffahrt anwendbar.[^133]
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-98
-SR 0.747.354.11
-99
-SR 0.747.354.111, SR 0.747.354.112
-100 Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-101 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-102 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>3</sup> War ein Schubboot im Zeitpunkt der Verursachung des Schadens starr mit Schubleichtern zu einem Schubverband verbunden, so berechnet sich der Haftungsbetrag gesamthaft nach der Maschinenleistung des Schubbootes und der Tragfähigkeit der Schubleichter.[^134]
 
-39
+## Weitere Fälle
 
-747.30
+###### Art. 127
 
-Schifffahrt
+<sup>1</sup> Die Artikel 51–53 und 71 finden auf den Kapitän und die Besatzung eines Binnenschiffes Anwendung.
 
-wenn er nachweist, dass er die in Artikel 102 Absatz 1 vorgeschriebene gehörige Sorgfalt angewendet hat.
-3 Werden Ansprüche wegen Verlust, Untergang oder Beschädigung
+<sup>2</sup> Für die Verträge über die Verwendung eines Binnenschiffes und die Konnossemente gelten die Bestimmungen des fünften Titels mit Ausnahme der Artikel 91 Absatz 1, 94 Absatz 3, 96 Absatz 1, 113 Absatz 1 und 118 Absätze 2, 3 und 4. Die Kantone sind befugt, für Häfen in ihrem Gebiet Vorschriften über die Lade- und Löschzeiten eines Binnenschiffes und die Liegegelder aufzustellen.[^135]
 
-der Güter oder Verspätung gegen den Kapitän, die Schiffsbesatzung
-oder weitere Personen im Dienste des Seeschiffes oder derer sich der
-Seefrachtführer bei der Durchführung der Beförderung bedient, geltend gemacht, so können sich diese, aus welchem Rechtsgrund sie
-auch in Anspruch genommen werden, auf dieselben Haftungsbefreiungen und Haftungsbeschränkungen berufen wie der Seefrachtführer.
-Vorbehalten bleibt Artikel 105a.103
-Art. 104104
-Haftungsbefreiung des Seefrachtführers
+<sup>3</sup> Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses sowie eines Zusammenstosses oder einer Berührung von Schiffen mit andern unbeweglichen oder beweglichen Sachen und deren Beschädigung finden die Bestimmungen des Übereinkommens vom 15. März 1960[^136] zur Vereinheitlichung einzelner Regeln über den Zusammenstoss von Binnenschiffen Anwendung.[^137]
 
-1 Ist der Verlust, der Untergang oder die Beschädigung der Güter oder
+<sup>4</sup> Für die Hilfeleistung und Bergung und für die Havarie-Grosse in der Binnenschifffahrt gelten die Bestimmungen der Artikel 121 Absatz 2, 122, 123 und 124, vorbehältlich gegenteiliger Abreden der Parteien für die Havarie-Grosse.[^138]
 
-die Verspätung durch Handlungen, Nachlässigkeiten oder Unterlassungen des Kapitäns, Lotsen oder sonstiger Personen im Dienste des
-Seeschiffes bei dessen nautischer Führung oder technischer Bedienung
-oder durch Feuer entstanden, so ist der Seefrachtführer von seiner
-Haftung befreit, sofern ihn kein eigenes Verschulden trifft. Massnahmen, die überwiegend im Interesse der Ladung getroffen werden,
-gehören nicht zur technischen Bedienung des Seeschiffes.
-2 Der Seefrachtführer haftet nicht für Verlust, Untergang oder Beschä-
+<sup>5</sup> Im Übrigen finden die Artikel 7 und 14 Absatz 3 entsprechende Anwendung auf die Binnenschifffahrt.[^139]
 
-digung der Güter oder Verspätung, wenn er nachweist, dass diese Folgen auf eine der nachfolgenden Ursachen zurückzuführen sind:
+# Achter Titel: Straf- und Disziplinarbestimmungen[^140]
 
-103
+## Erster Abschnitt: Strafbare Handlungen gegen die Sicherheit des Schiffes <br>und der Schifffahrt
 
-a.
+### Gefährdung <br>des Schiffes
 
-höhere Gewalt, Zufall, Gefahren oder Unfälle der See oder
-anderer schiffbarer Gewässer;
+###### Art. 128
 
-b.
+<sup>1</sup> Wer vorsätzlich ein schweizerisches Seeschiff, seine Bestandteile oder Zubehör oder die Betriebsstoffe oder Lebensmittel an Bord beschädigt, zerstört, unbrauchbar macht oder beiseite schafft, <br>wer vorsätzlich die Führung des Schiffes oder die Ordnung und den Betrieb an Bord hindert oder stört, <br>und dadurch wissentlich das Schiff oder die an Bord befindlichen Personen in Gefahr bringt,
 
-kriegerische Ereignisse, Aufruhr und Unruhen;
-
-c.
-
-behördliche Massnahmen, wie gerichtliche Beschlagnahme,
-Quarantäne oder andere Einschränkungen;
-
-d.
-
-Streik, Aussperrung oder sonstige Arbeitsbehinderungen;
-
-e.
-
-Rettung oder Versuch der Rettung von Leben oder Eigentum
-zur See oder sonst gerechtfertigte Abweichung vom Reiseweg,
-wobei darin keine Verletzung des Seefrachtvertrages zu erblicken ist;
-
-f.
-
-Handlungen oder Unterlassungen des Abladers, Empfängers
-oder Eigentümers der Güter, ihrer Agenten oder Vertreter;
-
-g.
-
-Schwund an Raumgehalt oder Gewicht oder sonstiger Schaden
-infolge verborgener Mängel der Güter; besondere Natur oder
-eigentümliche natürliche Art oder Beschaffenheit der Güter;
-
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-104 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-
-40
-
-Seeschifffahrtsgesetz
-
-747.30
-
-h.
-
-Unzulänglichkeit der Verpackung oder Unzulänglichkeit oder
-Ungenauigkeit der Merkzeichen;
-
-i.
-
-verborgene, bei Anwendung gehöriger Sorgfalt nicht zu entdeckende Mängel des Seeschiffes.
-
-Die Haftungsbefreiung tritt nicht ein, wenn nachgewiesen wird, dass
-der Schaden vom Seefrachtführer oder seinen Hilfspersonen verschuldet worden ist.
-Art. 105105
-Umfang und
-Beschränkung
-der Haftung
-
-1 Haftet der Seefrachtführer für Verlust oder gänzlichen Untergang der
-
-Güter, so hat er nur den Wert der Güter am Ort und Tag, an dem sie
-nach dem Seefrachtvertrag gelöscht worden sind oder hätten gelöscht
-werden müssen, zu ersetzen. Der Wert der Güter bestimmt sich nach
-dem Börsenwert und mangels eines solchen nach dem Marktpreis oder
-mangels beider nach dem gemeinen Wert von Gütern gleicher Art und
-Beschaffenheit.
-2 Bei teilweisem Untergang, Beschädigung oder Verspätung hat er nur
-
-den Betrag der Wertminderung der Güter ohne weiteren Schadenersatz und in keinem Falle mehr als bei gänzlichem Verlust zu zahlen.
-3 Der Seefrachtführer haftet, vorbehältlich Artikel 105a, in keinem
-
-Fall und aus welchem Rechtsgrund er auch immer in Anspruch genommen wird, für höhere als die vom Bundesrat festgesetzten Haftungsbeträge. Diese Beträge berechnen sich entweder nach einem für
-jedes Stück oder andere Beförderungseinheit oder für jedes Kilogramm des Rohgewichts der verlorenen oder beschädigten Güter festgelegten Ansatz, je nachdem, welcher Betrag höher ist.
-4 Der Seefrachtführer kann sich nicht auf diese Höchstbeträge berufen,
-
-wenn der Ablader die Natur und den höheren Wert der Güter vor ihrer
-Einladung ausdrücklich angegeben hat und diese, durch den Seefrachtführer widerlegbaren Angaben im Konnossement vermerkt sind, oder
-wenn höhere Haftungsbeträge vereinbart worden sind.
-5 Wird ein Behälter, eine Palette oder ein ähnliches Beförderungsgerät
-
-verwendet, um die Güter zusammenzufassen, so gilt jedes Stück und
-jede Beförderungseinheit, die im Konnossement als in oder auf einem
-solchen Gerät enthalten angegeben ist, als einzelnes Stück oder einzelne Beförderungseinheit; in allen andern Fällen gilt das gesamte
-Gerät als Stück oder Beförderungseinheit.
-6 Der Seefrachtführer und seine Hilfspersonen (Art. 103 Abs. 3) haften
-
-gesamthaft höchstens für den Betrag, für den der Seefrachtführer
-allein haften würde.
-
-105
-
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-
-41
-
-747.30
-
-Schifffahrt
-
-Art. 105a106
-Verfall der
-Haftungsbeschränkung
-
-Weder der Seefrachtführer noch seine Hilfspersonen (Art. 103 Abs. 3)
-können sich auf die Haftungsbefreiungen und Haftungsbeschränkungen berufen, wenn nachgewiesen wird, dass sie den Schaden durch
-eine Handlung oder Unterlassung in der Absicht, einen Schaden herbeizuführen oder leichtfertig und im Bewusstsein, dass ein Schaden
-wahrscheinlich eintreten werde, verursacht haben.
-Art. 106107
-
-Angaben des
-Abladers
-
-1 Der
-
-Ablader hat vor Einladung der Güter dem Seefrachtführer
-schriftlich folgende Angaben über die zu befördernden Güter zu machen:
-a.
-
-Mass, Zahl oder Gewicht der zu befördernden Güter;
-
-b.
-
-Merkzeichen, die für die Unterscheidung der Güter erforderlich sind;
-
-c.
-
-Art und Beschaffenheit der Güter.
-
-2 Der Ablader haftet dem Seefrachtführer für den Schaden, der aus
-
-seinen unrichtigen Angaben über die Güter entstanden ist, auch wenn
-ihn kein Verschulden trifft, und den übrigen Ladungsbeteiligten, wenn
-ihn hierbei ein Verschulden trifft.
-3 Hat der Ablader wissentlich falsche Angaben über die Natur oder
-
-den Wert der Güter gemacht, so haftet der Seefrachtführer für Schäden
-an den Gütern oder sonstige Nachteile nicht, die auf die Unrichtigkeit
-der Angaben des Abladers zurückzuführen sind.
-Art. 107108
-Gefährliche oder
-verbotene Güter
-
-1 Werden durch Gesetz oder Vereinbarung verbotene oder feuerge-
-
-fährliche, explosive oder sonst gefährliche Güter oder Sachen an Bord
-gebracht, ohne dass der Seefrachtführer oder Kapitän Kenntnis von
-deren Art und Beschaffenheit erlangt hat, so haftet der Ablader für
-jeden durch diese Güter oder Sachen verursachten Schaden. Der Kapitän kann diese Güter und Sachen, ohne dass der Seefrachtführer ersatzpflichtig wird, jederzeit an einem beliebigen Ort ausladen, vernichten oder unschädlich machen.
-2 Sind solche Güter oder Sachen in Kenntnis ihrer gefährlichen Art
-
-oder Beschaffenheit mit Zustimmung des Seefrachtführers oder Kapitäns an Bord verladen worden, so können sie, ohne dass der Seefracht106
-
-Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-107 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-108 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-
-42
-
-Seeschifffahrtsgesetz
-
-747.30
-
-führer ersatzpflichtig wird, in gleicher Weise ausgeladen, vernichtet
-oder unschädlich gemacht werden, wenn sie das Seeschiff, Personen
-an Bord oder die übrige Ladung gefährden.
-Art. 108
-Laden und
-Löschen der
-Güter
-
-1 Der Seefrachtführer hat die Güter im Ladehafen unter den Hebe-
-
-werkzeugen des Seeschiffes in Empfang zu nehmen und daselbst im
-Löschhafen dem Empfänger auszuliefern, sofern nicht eine andere Art
-der An- und Ablieferung vereinbart oder ortsüblich ist.
-2 Ist
-
-der Lade- und Löschplatz nicht vertraglich festgelegt, so bestimmt der Seefrachtführer den üblichen Platz.
-
-3 Sind die Lade- und Löschzeiten des Seeschiffes und die Liegegelder
-
-nicht vertraglich festgelegt, so gilt der Ortsgebrauch im Lade- und
-Löschhafen.
-Art. 109
-Fracht
-
-1 Die Fracht ist, vorbehältlich der Bestimmungen der Artikel 88 und
-
-89, nicht geschuldet, wenn die Güter am Bestimmungsort dem Empfänger weder ausgeliefert noch zur Verfügung gestellt werden.
-2 Die volle Fracht ist jedoch geschuldet, wenn die Ablieferung der
-
-Güter wegen Handlungen oder Unterlassungen des Abladers oder
-Empfängers oder wegen der Eigenart oder natürlichen Beschaffenheit
-der Güter unterbleibt, oder wenn gefährliche oder verbotene Güter an
-Land gesetzt, zerstört oder über Bord geworfen wurden. …109
-3 Für unterwegs gestorbene Tiere ist die volle Fracht zu bezahlen,
-
-sofern der Ablader nicht nachweist, dass der Tod der Tiere durch Verschulden des Seefrachtführers eingetreten ist.
-Art. 110
-Frachtschuldner
-
-1 Wer die Auslieferung der Güter verlangt, wird Schuldner der Fracht
-
-und der übrigen auf dem Gute haftenden Forderungen.
-2 Er haftet jedoch für die im Ladehafen entstandenen Liegegelder und
-
-sonstigen Ansprüche nur, wenn diese im Konnossement verzeichnet
-sind oder wenn ihm nachgewiesen werden kann, dass er anderweitig
-von diesen Forderungen Kenntnis erhalten hat.
-
-109
-
-Letzter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 1965, mit Wirkung seit
-1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-
-43
-
-747.30
-
-Schifffahrt
-
-Art. 111110
-Feststellung
-der Schäden
-
-1 Der Seefrachtführer und der Empfänger können verlangen, dass der
-
-Zustand und die Menge der Güter bei der Ablieferung im Beisein beider Parteien festgestellt werden.
-2 Die vorbehaltlose Annahme der Güter durch den Empfänger begrün-
-
-det die Vermutung, dass der Seefrachtführer die Güter in demselben
-Zustand und in derselben Menge abgeliefert hat, wie sie von ihm zur
-Beförderung übernommen worden sind.
-3 Vorbehalte des Empfängers sind, sofern keine gemeinsame Feststel-
-
-lung des Zustandes und der Menge der abgelieferten Güter erfolgt ist,
-schriftlich unter Angabe der allgemeinen Natur des Schadens anzubringen, und zwar bei äusserlich erkennbaren Schäden und Verlusten
-spätestens bis zur Ablieferung, und bei äusserlich nicht erkennbaren
-Schäden und Verlusten spätestens innerhalb von drei Tagen seit der
-Ablieferung an den Empfänger, widrigenfalls die Güter als vorbehaltlos angenommen gelten.
-Art. 112
-II. Das Konnossement.
-Begriff
-
-Das Konnossement ist eine Urkunde, in welcher der Seefrachtführer
-anerkennt, bestimmte Güter an Bord eines Seeschiffes empfangen zu
-haben, und sich gleichzeitig verpflichtet, diese Güter an den vereinbarten Bestimmungsort zu befördern und daselbst dem berechtigten
-Inhaber der Urkunde auszuliefern.
-
-Ausstellung und
-Arten des
-Konnossementes
-
-1 Sobald die Güter an Bord genommen sind, hat der Ablader Anspruch
-
-Art. 113
-auf Ausstellung eines Konnossementes (Bordkonnossement).
-2 Ein Konnossement kann auch über Güter ausgestellt werden, die zur
-
-Beförderung übernommen, aber noch nicht an Bord verbracht worden
-sind (Übernahmekonnossement).
-3 Ein Konnossement kann ebenfalls für die Beförderung von Gütern
-
-durch mehrere, aufeinander folgende Seefrachtführer sowie für die
-Beförderung über Meer, verbunden mit einer Beförderung zu Land,
-auf Binnengewässern oder in der Luft, ausgestellt werden (Durchkonnossement).
-Art. 114111
-Form und
-Inhalt des
-Konnossements
-110
-
-1 Das Konnossement enthält die Bedingungen, unter denen die An-
-
-nahme, Beförderung und Auslieferung der Güter erfolgt.
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-111 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-
-44
-
-747.30
-
-Seeschifffahrtsgesetz
-
-2 Das Konnossement soll insbesondere folgende Angaben enthalten:
-
-a.
-
-den Namen und den Wohnsitz des Seefrachtführers und des
-Abladers;
-
-b.
-
-den berechtigten Empfänger der Güter, wobei das Konnossement auf den Namen, an Ordre oder auf den Inhaber lauten
-kann;
-
-c.
-
-den Namen des Seeschiffes, wenn die Güter an Bord genommen sind, oder die Bezeichnung als Übernahmekonnossement
-oder Durchkonnossement;
-
-d.
-
-den Ladehafen und den Bestimmungsort;
-
-e.
-
-die Art der an Bord genommenen oder zur Beförderung übernommenen Güter, deren Mass, Zahl oder Gewicht und deren
-Merkzeichen, wie diese vom Ablader schriftlich vor Beginn
-des Einladens angegeben worden sind, sowie die äusserlich erkennbare Verfassung und Beschaffenheit der Güter;
-
-f.
-
-die Bestimmung über die Fracht;
-
-g.
-
-den Ort und den Tag der Ausstellung;
-
-h.
-
-die Anzahl der Originalausfertigungen, wobei so viele Ausfertigungen auszustellen sind, als es die Umstände erfordern.
-
-3 Der Seefrachtführer ist nicht verpflichtet
-
-a.
-
-solche Merkzeichen im Konnossement aufzunehmen, welche
-nicht auf den Gütern selbst oder im Falle der Verpackung auf
-deren Behältnissen oder Umhüllungen aufgedruckt oder in anderer Weise derart angebracht sind, dass sie unter gewöhnlichen Umständen bis zum Ende der Reise lesbar bleiben;
-
-b.
-
-Mass, Zahl oder Gewicht der Güter im Konnossement aufzunehmen, wenn er Grund zur Annahme hat, dass die Angaben
-des Abladers ungenau sind, oder wenn er keine ausreichende
-Gelegenheit hat, diese Angaben nachzuprüfen.
-
-4 Die Originalausfertigungen des Konnossementes sind vom Kapitän
-
-oder vom Seefrachtführer zu unterzeichnen; auf Verlangen des Kapitäns, des Seefrachtführers oder des Abladers sind sie vom Ablader mit
-zu unterzeichnen.
-Art. 115
-Bedeutung der
-Angaben im
-Konnossement
-
-1 Das Konnossement ist für das Rechtsverhältnis zwischen dem See-
-
-frachtführer und dem Empfänger der Güter massgebend. Es begründet
-insbesondere die Vermutung, dass der Seefrachtführer die Güter so
-übernommen habe, wie sie im Konnossement beschrieben sind. Der
-
-45
-
-747.30
-
-Schifffahrt
-
-Beweis des Gegenteils ist nicht zulässig, wenn das Konnossement an
-einen gutgläubigen Dritten übertragen worden ist.112
-2 Für das Rechtsverhältnis zwischen dem Seefrachtführer und dem
-
-Ablader sind die Bestimmungen des Seefrachtvertrages massgebend.
-Die Bestimmungen des Konnossementes werden als Vertragswille angenommen, sofern keine Abweichungen schriftlich vereinbart werden.
-3 Der
-
-Seefrachtführer ist berechtigt, Vorbehalte bezüglich der Beschreibung der Güter im Konnossement anzubringen, sofern es sich
-um Angaben handelt, zu deren Aufnahme in Konnossement er nicht
-verpflichtet ist, oder wenn ein Fall von Artikel 114 Absatz 3 gegeben
-ist.113
-Art. 116
-
-Rechtswirkungen des Konnossementes
-
-1 Die Originalausfertigungen des Konnossementes sind Warenpapiere
-
-im Sinne von Artikel 925 des Zivilgesetzbuches114; sie berechtigen
-zur Empfangnahme der Güter.
-2 Ist ein Konnossement ausgestellt, so werden die Güter am Bestim-
-
-mungsort nur gegen Rückgabe der zuerst vorgewiesenen Originalausfertigung ausgeliefert, wodurch die übrigen Originalausfertigungen
-ihre Wirkung verlieren. Werden mehrere Originalausfertigungen
-gleichzeitig von verschiedenen Konnossementsinhabern vorgewiesen,
-so hat der Kapitän die Güter bei der zuständigen Behörde oder bei
-einem Dritten zuhanden des Berechtigten zu hinterlegen.
-3 Vor Ankunft am Bestimmungsort darf der Seefrachtführer die Güter
-
-nur zurückgeben oder abliefern, wenn sämtliche Originalausfertigungen des Konnossementes zurückgegeben werden, und er darf einer
-nachträglichen Verfügung des Abladers oder eines Konnossementsinhabers nur dann Folge leisten, wenn sämtliche Originalausfertigungen
-vorgewiesen werden.
-4 Der Seefrachtführer haftet für jeden Schaden, der dem berechtigten
-
-Konnossementsinhaber aus der Nichtbefolgung dieser Vorschriften
-entsteht.
-Art. 117115
-Nichtige
-Klauseln
-
-112
-
-1 Jede
-
-Abrede in einem Konnossement mit dem mittelbaren oder
-unmittelbaren Zweck, die gesetzliche Haftung des Seefrachtführers für
-Verlust, Untergang oder Beschädigung der Güter aufzuheben oder zu
-
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-113 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-114 SR 210
-115 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-
-46
-
-Seeschifffahrtsgesetz
-
-747.30
-
-beschränken oder die Beweislast für diese Haftung umzukehren, ist
-nichtig.
-2 Gegenteilige Vereinbarungen über die Haftung des Seefrachtführers
-
-sind jedoch zulässig, wenn es sich um die Beförderung lebender Tiere
-oder um eine Ladung handelt, die tatsächlich auf Deck verladen und
-im Konnossement als solche verzeichnet worden ist, sowie hinsichtlich der Haftung des Seefrachtführers für die Zeit vor der Einladung
-der Güter an Bord und nach ihrer Löschung.
-3 Zulässig
-
-sind desgleichen gegenteilige Vereinbarungen in einem
-Chartervertrag, und zwar auch über die Haftung als Seefrachtführer,
-wenn mit dem Chartervertrag ein Seefrachtvertrag verbunden ist,
-jedoch nur für das Verhältnis zwischen den Vertragsparteien und nicht
-gegenüber einem dritten, aus einem Konnossement berechtigten Empfänger.
-
-4 Dieser Artikel steht einer für den Fall einer Havarie-Grosse getroffe-
-
-nen Vereinbarung nicht entgegen.
-
-Fünfter Abschnitt: Die Personenbeförderung
-Art. 118116
-1 Für die Haftung des Beförderers und seiner Hilfspersonen gegenüber
-
-Passagieren und für deren Reisegepäck gelten die Artikel 1 und 3–21
-des Athener Übereinkommens von 1974 über die Beförderung von
-Reisenden und ihrem Gepäck auf See vom 13. Dezember 1974117 und,
-nach deren Inkrafttreten, der dazugehörigen Protokolle von 1976118
-und 1990119.120
-2 Bei Beförderer hat jedem Passagier an Bord eines schweizerischen
-
-Seeschiffes bei der Einschiffung einen Passagierschein auszustellen,
-welcher den Ausstellungstag, den Abfahrtstag, den Namen und die Art
-des Seeschiffes, den Einschiffungshafen und Ankunftshafen sowie die
-Unterkunfts- und Unterhaltsbedingungen an Bord und das Überfahrtsgeld angibt.
-3 Der Passagier hat Anspruch auf kostenlose Beförderung der für sei-
-
-nen persönlichen Bedarf notwendigen Reiseeffekten. Für weiteres
-Reisegepäck wird mangels gegenteiliger Vereinbarung angenommen,
-die Beförderung erfolge nach Massgabe eines besonderen Seefrachtvertrages.
-116
-117
-118
-119
-120
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-SR 0.747.356.1
-SR 0.747.356.11
-In der AS noch nicht veröffentlicht.
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-
-47
-
-747.30
-
-Schifffahrt
-
-4 Der Bundesrat kann weitere Bestimmungen für die Personenbeförde-
-
-rung mit schweizerischen Seeschiffen erlassen.
-
-Sechster Titel:
-Unfälle und besondere Ereignisse der Seeschifffahrt
-Art. 119
-Seeprotest
-
-1 Erleidet das Seeschiff oder dessen Ladung einen Unfall oder tritt ein
-
-anderes besonderes Ereignis ein, so hat der Kapitän hierüber einen
-Seeprotest abzufassen und dem schweizerischen Konsulat oder, wo
-ein solches fehlt, der zuständigen lokalen Behörde im nächsten angelaufenen Hafen einzureichen.
-2 Der Konsul kann an Bord eine administrative Untersuchung durch-
-
-führen und die zur Abklärung des Tatbestandes notwendigen Fragen
-stellen.
-Art. 120
-Konsularisches
-Protokoll
-
-1 Wird dem Konsulat ein Seeprotest eingereicht, so hat es einen Be-
-
-richt zu verfassen, aus dem die Tatumstände möglichst genau hervorgehen.
-2 Eine Ausfertigung dieses Berichtes ist unverzüglich dem Schweizeri-
-
-schen Seeschifffahrtsamt einzusenden. Erfolgt der Seeprotest vor der
-zuständigen lokalen Behörde, so hat der Kapitän eine Abschrift dem
-Schweizerischen Seeschifffahrtsamt einzusenden.
-Art. 121
-Schiffszusammenstoss, Hilfeleistung und
-Bergung
-
-1 Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses
-
-finden die Bestimmungen des Internationalen Übereinkommens vom
-23. September 1910121 zur einheitlichen Feststellung einzelner Regeln
-über den Zusammenstoss von Schiffen Anwendung. Als Schiffszusammenstoss gilt auch ein Ereignis nach Artikel 13 des genannten Internationalen Übereinkommens, und dessen Regeln finden entsprechende Anwendung auf den Zusammenstoss oder die Berührung von
-Seeschiffen mit andern unbeweglichen oder beweglichen Sachen und
-deren Beschädigung.122
-2 Die
-
-Bestimmungen des Internationalen Übereinkommens vom
-28. April 1989123 über Bergung finden auf die Seeschifffahrt unter
-Schweizer Flagge Anwendung. Die Zahlung des Berglohnes ist vom
-121
-122
-
-SR 0.747.363.1
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-123 SR 0.747.363.4
-
-48
-
-Seeschifffahrtsgesetz
-
-747.30
-
-Eigentümer des geborgenen Schiffes zu leisten. Dieser Eigentümer
-kann auf die Personen, die auf die übrigen geborgenen Werte Anspruch haben, im Verhältnis zu deren jeweiligem Anteil Rückgriff
-nehmen.124
-Art. 122125
-Havarie-Grosse
-
-1 Havarie-Grosse
-
-liegt vor, wenn ein ausserordentlicher Schaden
-dadurch entstanden ist, dass vorsätzlich und in vernünftiger Weise zur
-Rettung von Schiff und Ladung Opfer gebracht oder Kosten aufgewendet worden sind, um die einer gemeinsamen Seegefahr ausgesetzten Werte zu bewahren. Die Havarie-Grosse wird vom Schiff, der
-Fracht und den Gütern an Bord gemeinschaftlich getragen.
-
-2 Die Bestimmungen der York-Antwerpener Regeln126 gelten für die
-
-Havarie-Grosse. Der Bundesrat legt fest, welche Bestimmungen und
-welche Fassung anwendbar sind.127
-Art. 123
-Dispache
-
-1 Abgesehen von den in den Artikeln 119 und 120 vorgeschriebenen
-
-Vorkehren, hat der Kapitän in jedem Falle von Havarie-Grosse die
-Tatumstände, die getroffenen Massnahmen und die aufgeopferten oder
-beschädigten Werte im Schiffstagebuch zu verzeichnen und diese Tatsachen unverzüglich dem Reeder zur Kenntnis zu bringen.
-2 Der Kapitän ist verpflichtet, spätestens bei Ankunft im Hafen, in
-
-dem die Reise endet, die Feststellung und Verteilung der Schäden
-(Dispache) zu veranlassen. Er hat sich zu diesem Zweck sofort nach
-Ankunft an die zuständige lokale Behörde zu wenden.
-3 Jeder Beteiligte an der Havarie-Grosse ist verpflichtet, die in seinem
-
-Besitz befindlichen, zur Aufmachung der Dispache erforderlichen
-Beweismittel den Dispacheuren zur Verfügung zu stellen.
-Art. 124
-Verjährung und
-Verfahren
-
-124
-125
-126
-127
-128
-
-1 Beiträge zur und Vergütungen aus Havarie-Grosse verjähren nach
-
-Ablauf von drei Jahren vom Tage hinweg, an dem die Güter im Bestimmungshafen angekommen sind oder hätten ankommen müssen.128
-
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. März 1997
-(AS 1996 1703, 1997 562; BBl 1992 II 1561).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-Frühere Fussnote berichtigt von der Redaktionskommission der BVers (Art. 33 des
-Geschäftsverkehrsgesetzes - AS 1974 1051).
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
-Fassung gemäss Anhang Ziff. 15 des BG vom 15. Juni 2018 (Revision des
-Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-
-49
-
-747.30
-
-Schifffahrt
-
-2 Der Bundesrat erlässt die für die gerichtliche Bestätigung einer Dis-
-
-pache in der Schweiz erforderlichen Verfahrensbestimmungen.
-
-Siebenter Titel:
-Die Anwendung seerechtlicher Bestimmungen
-in der Binnenschifffahrt
-Art. 125
-Voraussetzungen 1 Die mit Binnenschiffen betriebene Schifffahrt auf dem Rhein, seinen
-
-Nebenflüssen und Seitenkanälen sowie auf andern schiffbaren Gewässern, welche die Schweiz mit dem Meer verbinden, ist der Seeschifffahrt gleichgestellt, soweit in diesem Titel Bestimmungen dieses
-Gesetzes als anwendbar erklärt werden. Besondere gesetzliche Erlasse
-für die Binnenschifffahrt bleiben vorbehalten.
-2 Binnenschiffe sind die in einem öffentlichen Register eingetragenen
-
-Schiffe, mit oder ohne eigene Antriebskraft und mit einer Tragfähigkeit oder Wasserverdrängung von 15 t oder mehr, welche zur gewerbs-mässigen Beförderung von Personen oder Gütern verwendet
-werden oder hiefür bestimmt sind.
-3 Die Bestimmungen dieses Gesetzes finden jedoch keine Anwendung
-
-auf Schiffe, mit denen die Schifffahrt gestützt auf eine Bundeskonzession betrieben wird.
-Art. 126
-Begriff und
-Haftung des
-Binnenreeders
-
-1 Binnenreeder ist, wer ein Binnenschiff als Eigentümer, Nutzniesser
-
-oder Mieter in seinem Besitz hat und damit den Betrieb der Binnenschifffahrt ausübt.
-2 Der Binnenreeder haftet nach Artikel 48 Absätze 1 und 2. Für die
-
-Beschränkung seiner Haftung sind die Bestimmungen des Strassburger Übereinkommens vom 4. November 1988129 über die Beschränkung der Haftung in der Binnenschifffahrt anwendbar.130
-3 War ein Schubboot im Zeitpunkt der Verursachung des Schadens
-
-starr mit Schubleichtern zu einem Schubverband verbunden, so berechnet sich der Haftungsbetrag gesamthaft nach der Maschinenleistung des Schubbootes und der Tragfähigkeit der Schubleichter.131
-
-129
-130
-
-SR 0.747.206
-Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997
-(AS 1997 2184; BBl 1995 IV 241).
-131 Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-
-50
-
-Seeschifffahrtsgesetz
-
-747.30
-
-Art. 127
-Weitere Fälle
-
-1 Die Artikel 51–53 und 71 finden auf den Kapitän und die Besatzung
-
-eines Binnenschiffes Anwendung.
-2 Für die Verträge über die Verwendung eines Binnenschiffes und die
-
-Konnossemente gelten die Bestimmungen des fünften Titels mit Ausnahme der Artikel 91 Absatz 1, 94 Absatz 3, 96 Absatz 1, 113 Absatz 1 und 118 Absätze 2, 3 und 4. Die Kantone sind befugt, für Häfen
-in ihrem Gebiet Vorschriften über die Lade- und Löschzeiten eines
-Binnenschiffes und die Liegegelder aufzustellen.132
-3 Für die Rechtsverhältnisse im Falle eines Schiffszusammenstosses
-
-sowie eines Zusammenstosses oder einer Berührung von Schiffen mit
-andern unbeweglichen oder beweglichen Sachen und deren Beschädigung finden die Bestimmungen des Übereinkommens vom 15. März
-1960133 zur Vereinheitlichung einzelner Regeln über den Zusammenstoss von Binnenschiffen Anwendung.134
-4 Für die Hilfeleistung und Bergung und für die Havarie-Grosse in der
-
-Binnenschifffahrt gelten die Bestimmungen der Artikel 121 Absatz 2,
-122, 123 und 124, vorbehältlich gegenteiliger Abreden der Parteien
-für die Havarie-Grosse.135
-5 Im Übrigen finden die Artikel 7 und 14 Absatz 3 entsprechende
-
-Anwendung auf die Binnenschifffahrt.136
-
-Achter Titel: Straf- und Disziplinarbestimmungen137
-Erster Abschnitt:
-Strafbare Handlungen gegen die Sicherheit des Schiffes
-und der Schifffahrt
-Art. 128
-Gefährdung
-des Schiffes
-
-132
-133
-134
-135
-136
-137
-
-1 Wer vorsätzlich ein schweizerisches Seeschiff, seine Bestandteile
-
-oder Zubehör oder die Betriebsstoffe oder Lebensmittel an Bord beschädigt, zerstört, unbrauchbar macht oder beiseite schafft,
-wer vorsätzlich die Führung des Schiffes oder die Ordnung und den
-
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284) .
-SR 0.747.205
-Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über
-das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
-Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über
-das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
-Ursprünglich Abs. 4. Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft
-seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
-Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
-von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-
-51
-
-747.30
-
-Schifffahrt
-
-Betrieb an Bord hindert oder stört,
-und dadurch wissentlich das Schiff oder die an Bord befindlichen Personen in Gefahr bringt,
 wird mit Zuchthaus bis zu zehn Jahren oder Gefängnis bestraft.
-2 Hat die Tat den Untergang des Schiffes oder den Tod einer Person
 
-zur Folge und konnte der Täter dies voraussehen, so ist die Strafe
-Zuchthaus.
-3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+<sup>2</sup> Hat die Tat den Untergang des Schiffes oder den Tod einer Person zur Folge und konnte der Täter dies voraussehen, so ist die Strafe Zuchthaus.
 
-Art. 129
-Gefährdung der
-Schifffahrt
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
-1 Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der
+### Gefährdung der Schifffahrt
 
-die gesetzlichen Vorschriften oder die anerkannten Regeln über die
-nautische Führung des Schiffes oder die seepolizeilichen Vorschriften
-des In- und Auslandes vorsätzlich missachtet und dadurch wissentlich
-sein oder ein anderes Schiff oder an Bord dieser Schiffe befindliche
-Personen in Gefahr bringt, wird mit Gefängnis bestraft.
-2 Hat die Tat den Untergang des eigenen oder eines fremden Schiffes
+###### Art. 129
 
-oder den Tod von Personen zur Folge und konnte der Täter dies voraussehen, so kann er mit Zuchthaus bis zu zehn Jahren bestraft werden.
-3 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+<sup>1</sup> Der Kapitän oder Seemann eines schweizerischen Seeschiffes, der die gesetzlichen Vorschriften oder die anerkannten Regeln über die nautische Führung des Schiffes oder die seepolizeilichen Vorschriften des In- und Auslandes vorsätzlich missachtet und dadurch wissentlich sein oder ein anderes Schiff oder an Bord dieser Schiffe befindliche Personen in Gefahr bringt, wird mit Gefängnis bestraft.
 
-Art. 129a138
-Meeresverschmutzung
+<sup>2</sup> Hat die Tat den Untergang des eigenen oder eines fremden Schiffes oder den Tod von Personen zur Folge und konnte der Täter dies voraussehen, so kann er mit Zuchthaus bis zu zehn Jahren bestraft werden.
 
-1 Wer Bestimmungen internationaler Übereinkommen, dieses Geset-
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
 
-zes oder seiner Ausführungsverordnungen verletzt, indem er von einem schweizerischen Seeschiff aus feste, flüssige, gasförmige oder
-radioaktive Stoffe jeder Art ins Meer einbringt, die geeignet sind, das
-Meer, den Meeresgrund oder Meeresuntergrund zu verunreinigen,
-wird mit Gefängnis oder Busse bestraft.
-2 Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs
+### Meeresverschmutzung
 
-Monaten oder Busse bis zu 20 000 Franken.
-3 In leichten Fällen wird der Täter disziplinarisch bestraft.
+###### Art. 129a[^141]
 
-Art. 130
-Zuwiderhandlung gegen die
-Regeln der
-Schifffahrt
+<sup>1</sup> Wer Bestimmungen internationaler Übereinkommen, dieses Gesetzes oder seiner Ausführungsverordnungen verletzt, indem er von einem schweizerischen Seeschiff aus feste, flüssige, gasförmige oder radioaktive Stoffe jeder Art ins Meer einbringt, die geeignet sind, das Meer, den Meeresgrund oder Meeresuntergrund zu verunreinigen, wird mit Gefängnis oder Busse bestraft.
 
-138
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder Busse bis zu 20 000 Franken.
 
-52
+<sup>3</sup> In leichten Fällen wird der Täter disziplinarisch bestraft.
 
-Der Kapitän oder der Seemann eines schweizerischen Seeschiffes, der
-die gesetzlichen Vorschriften oder die anerkannten Regeln über die
-nautische Führung des Schiffes oder die seepolizeilichen Vorschriften
-des In- und Auslandes missachtet, wird, sofern die Tat nicht nach ei-
+### Zuwiderhandlung gegen die Regeln der Schifffahrt
 
-Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
+###### Art. 130
 
-Seeschifffahrtsgesetz
+Der Kapitän oder der Seemann eines schweizerischen Seeschiffes, der die gesetzlichen Vorschriften oder die anerkannten Regeln über die nautische Führung des Schiffes oder die seepolizeilichen Vorschriften des In- und Auslandes missachtet, wird, sofern die Tat nicht nach einer andern Bestimmung zu bestrafen ist, mit Busse bis zu 5000 Franken bestraft.
 
-747.30
+### Ausfahrt mit <br>einem see-<br>untüchtigen Schiff
 
-ner andern Bestimmung zu bestrafen ist, mit Busse bis zu 5000 Franken bestraft.
-Art. 131
-Ausfahrt mit
-einem seeuntüchtigen
-Schiff
+###### Art. 131
 
-1 Der Kapitän, der vorsätzlich oder fahrlässig mit einem seeuntüchti-
+<sup>1</sup> Der Kapitän, der vorsätzlich oder fahrlässig mit einem seeuntüchtigen, ungenügend bemannten, ausgerüsteten oder verproviantierten schweizerischen Seeschiff in See sticht und dadurch das Schiff oder Personen an Bord in Gefahr bringt, wird mit Gefängnis oder Busse bestraft.
 
-gen, ungenügend bemannten, ausgerüsteten oder verproviantierten
-schweizerischen Seeschiff in See sticht und dadurch das Schiff oder
-Personen an Bord in Gefahr bringt, wird mit Gefängnis oder Busse
-bestraft.
-2 Hat die Tat den Untergang des Schiffes oder den Tod von Personen
+<sup>2</sup> Hat die Tat den Untergang des Schiffes oder den Tod von Personen zur Folge und konnte der Täter dies voraussehen, so ist die Strafe Zuchthaus bis zu fünf Jahren oder Gefängnis.
 
-zur Folge und konnte der Täter dies voraussehen, so ist die Strafe
-Zuchthaus bis zu fünf Jahren oder Gefängnis.
-Art. 132
-Übertretung der
-Vorschriften
-über die Seetüchtigkeit
+### Übertretung der Vorschriften über die Seetüchtigkeit
 
-Der Kapitän, der mit einem seeuntüchtigen, ungenügend bemannten,
-ausgerüsteten oder verproviantierten schweizerischen Seeschiff ausfährt, oder der Reeder, der ein solches Schiff aussendet, wird, sofern
-die Tat nicht nach einer anderen Bestimmung zu bestrafen ist, mit
-Busse bis zu 5000 Franken bestraft.
+###### Art. 132
 
-Unterlassen der
-Hilfeleistung
+Der Kapitän, der mit einem seeuntüchtigen, ungenügend bemannten, ausgerüsteten oder verproviantierten schweizerischen Seeschiff ausfährt, oder der Reeder, der ein solches Schiff aussendet, wird, sofern die Tat nicht nach einer anderen Bestimmung zu bestrafen ist, mit Busse bis zu 5000 Franken bestraft.
 
-1 Der Kapitän eines schweizerischen Seeschiffes, der es unterlässt,
+### Unterlassen der Hilfeleistung
 
-Art. 133
-einem andern Schiff in Seenot oder Personen in Lebensgefahr Beistand zu leisten, obschon er dazu ohne ernstliche Gefahr für sein
-Schiff, dessen Besatzung und Passagiere imstande ist, wird mit Gefängnis bestraft.
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse.
+###### Art. 133
 
-Zweiter Abschnitt:
-Strafbare Handlungen gegen die Ordnung und Disziplin
-an Bord
-Art. 134
-Verlassen
-des Schiffes
-in Seenot
+<sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der es unterlässt, einem andern Schiff in Seenot oder Personen in Lebensgefahr Beistand zu leisten, obschon er dazu ohne ernstliche Gefahr für sein Schiff, dessen Besatzung und Passagiere imstande ist, wird mit Gefängnis bestraft.
 
-1 Der Kapitän, der ein schweizerisches Seeschiff in Gefahr nicht als
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse.
 
-letzter verlässt, wird mit Gefängnis oder Busse bestraft.
-2 Der
+## Zweiter Abschnitt: Strafbare Handlungen gegen die Ordnung und Disziplin <br>an Bord
 
-Seemann, der ein schweizerisches Seeschiff in Gefahr ohne
-Erlaubnis des Kapitäns verlässt, wird mit Gefängnis bis zu einem Jahr
-oder mit Busse bestraft.
+### Verlassen <br>des Schiffes <br>in Seenot
 
-53
+###### Art. 134
 
-747.30
+<sup>1</sup> Der Kapitän, der ein schweizerisches Seeschiff in Gefahr nicht als letzter verlässt, wird mit Gefängnis oder Busse bestraft.
 
-Schifffahrt
+<sup>2</sup> Der Seemann, der ein schweizerisches Seeschiff in Gefahr ohne Erlaubnis des Kapitäns verlässt, wird mit Gefängnis bis zu einem Jahr oder mit Busse bestraft.
 
-Art. 135
-Nichtausüben
-des Kommandos
+### Nichtausüben des Kommandos
 
-1 Der Kapitän eines schweizerischen Seeschiffes, der vorsätzlich die
+###### Art. 135
 
-ihm obliegende Führung des Schiffes nicht ausübt oder vernachlässigt,
-wird mit Gefängnis bis zu einem Jahr oder Busse bestraft.
-2 Handelt der Täter fahrlässig, so wird er mit Busse bestraft.
+<sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der vorsätzlich die ihm obliegende Führung des Schiffes nicht ausübt oder vernachlässigt, wird mit Gefängnis bis zu einem Jahr oder Busse bestraft.
 
-Art. 136
-Missbrauch
-und Anmassung
-der Befehlsund Disziplinargewalt
+<sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bestraft.
 
-1 Der Kapitän oder Schiffsoffizier eines schweizerischen Seeschiffes,
+### Missbrauch <br>und Anmassung der Befehls- <br>und Disziplinargewalt
 
-der die ihm zustehende Befehlsgewalt über einen Untergebenen zu
-Befehlen missbraucht, die in keiner Beziehung zum Dienst an Bord
-stehen,
-der Kapitän, der die ihm zustehende Disziplinargewalt überschreitet
-oder missbraucht,
-wer, ohne Befehls- oder Strafgewalt zu besitzen, sich an Bord eines
-schweizerischen Seeschiffes eine solche Gewalt anmasst,
+###### Art. 136
+
+<sup>1</sup> Der Kapitän oder Schiffsoffizier eines schweizerischen Seeschiffes, der die ihm zustehende Befehlsgewalt über einen Untergebenen zu Befehlen missbraucht, die in keiner Beziehung zum Dienst an Bord stehen, <br>der Kapitän, der die ihm zustehende Disziplinargewalt überschreitet oder missbraucht,
+
+wer, ohne Befehls- oder Strafgewalt zu besitzen, sich an Bord eines schweizerischen Seeschiffes eine solche Gewalt anmasst,
+
 wird mit Gefängnis bestraft.
-2 In leichten Fällen wird der Täter mit Busse bestraft.
 
-Art. 137139
-Desertion
+<sup>2</sup> In leichten Fällen wird der Täter mit Busse bestraft.
 
-1 Der Kapitän oder der Seemann eines schweizerischen Seeschiffes,
+### Desertion
 
-der sich in Verletzung des Heuervertrages nicht an Bord des Schiffes
-begibt oder nach erfolgter Anmusterung das Schiff verlässt, wird,
-sofern dadurch die Abfahrt des Schiffes erheblich verzögert oder
-erhebliche Kosten zur Abwendung der Verzögerung verursacht werden, mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 5000
-Franken bestraft.
-2 Handeln mehrere in gemeinsamem Vorgehen, so ist die Strafe Ge-
+###### Art. 137[^142]
 
-fängnis oder Busse. Die Anstifter werden schwerer bestraft.
-3 In leichten Fällen erfolgt disziplinarische Bestrafung.
+<sup>1</sup> Der Kapitän oder der Seemann eines schweizerischen Seeschiffes, der sich in Verletzung des Heuervertrages nicht an Bord des Schiffes begibt oder nach erfolgter Anmusterung das Schiff verlässt, wird, sofern dadurch die Abfahrt des Schiffes erheblich verzögert oder erhebliche Kosten zur Abwendung der Verzögerung verursacht werden, mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 5000 Franken bestraft.
 
-Art. 138
-Verlassen
-des Postens
+<sup>2</sup> Handeln mehrere in gemeinsamem Vorgehen, so ist die Strafe Gefängnis oder Busse. Die Anstifter werden schwerer bestraft.
 
-1 Der Seemann eines schweizerischen Seeschiffes, der während eines
+<sup>3</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-für die Sicherheit des Schiffes oder der Schifffahrt wesentlichen Dienstes seinen Posten verlässt oder während dieses Dienstes einschläft,
-wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu
-2000 Franken bestraft.
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
+### Verlassen <br>des Postens
 
-139
+###### Art. 138
 
-54
+<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der während eines für die Sicherheit des Schiffes oder der Schifffahrt wesentlichen Dienstes seinen Posten verlässt oder während dieses Dienstes einschläft, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 2000 Franken bestraft.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Seeschifffahrtsgesetz
+### Trunkenheit
 
-747.30
+###### Art. 139
 
-Art. 139
-Trunkenheit
+<sup>1</sup> Der Kapitän eines schweizerischen Seeschiffes, der sich infolge selbstverschuldeter Trunkenheit oder Betäubung in einem Zustand befindet, der seine Fähigkeit zur Führung des Schiffes ausschliesst oder wesentlich beeinträchtigt, wird mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 5000 Franken bestraft.
 
-1 Der Kapitän eines schweizerischen Seeschiffes, der sich infolge selbstverschuldeter
+<sup>2</sup> Der Seemann, der sich während eines für die Sicherheit des Schiffes oder der Schifffahrt wesentlichen Dienstes im Zustand der selbstverschuldeten Trunkenheit oder Betäubung befindet, wird mit Gefängnis bis zu sechs Monaten oder mit Busse bis zu 2000 Franken bestraft. In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Trunkenheit oder Betäubung in einem Zustand befindet, der seine
-Fähigkeit zur Führung des Schiffes ausschliesst oder wesentlich
-beeinträchtigt, wird mit Gefängnis bis zu einem Jahr oder mit Busse
-bis zu 5000 Franken bestraft.
-2 Der Seemann, der sich während eines für die Sicherheit des Schiffes
+### Ungehorsam
 
-oder der Schifffahrt wesentlichen Dienstes im Zustand der selbstverschuldeten Trunkenheit oder Betäubung befindet, wird mit Gefängnis
-bis zu sechs Monaten oder mit Busse bis zu 2000 Franken bestraft. In
-leichten Fällen erfolgt disziplinarische Bestrafung.
-Art. 140
-Ungehorsam
+###### Art. 140
 
-1 Der Seemann eines schweizerischen Seeschiffes, der dem Befehl
+<sup>1</sup> Der Seemann eines schweizerischen Seeschiffes, der dem Befehl eines Vorgesetzten betreffend die nautische oder technische Führung des Schiffes oder auf Verbüssung einer Disziplinarstrafe nicht gehorcht, wird mit Gefängnis bis zu drei Monaten oder mit Busse bis zu 1000 Franken bestraft.
 
-eines Vorgesetzten betreffend die nautische oder technische Führung
-des Schiffes oder auf Verbüssung einer Disziplinarstrafe nicht gehorcht, wird mit Gefängnis bis zu drei Monaten oder mit Busse bis zu
-1000 Franken bestraft.
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-3 Lautet der Befehl auf Rettung des eigenen oder eines fremden Schif-
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-fes oder von Personen in Seenot, so ist die Strafe Gefängnis bis zu
-einem Jahr oder Busse bis zu 5000 Franken.
-4 Eine von einem Seemann gegenüber einem Vorgesetzten begangene
+<sup>3</sup> Lautet der Befehl auf Rettung des eigenen oder eines fremden Schiffes oder von Personen in Seenot, so ist die Strafe Gefängnis bis zu einem Jahr oder Busse bis zu 5000 Franken.
 
-einfache Körperverletzung oder Tätlichkeit wird von Amtes wegen
-verfolgt.140
-Art. 141
-Unerlaubtes
-Anbordbringen
-von Personen
-und Sachen
+<sup>4</sup> Eine von einem Seemann gegenüber einem Vorgesetzten begangene einfache Körperverletzung oder Tätlichkeit wird von Amtes wegen verfolgt.[^143]
 
-1 Wer ohne Erlaubnis des Reeders oder des Kapitäns Sachen, insbe-
+### Unerlaubtes <br>Anbordbringen von Personen und Sachen
 
-sondere gefährliche oder verbotene Sachen, an Bord eines schweizerischen Seeschiffes bringt, an Bord besitzt, oder versteckt hält,
-wer ohne Erlaubnis des Reeders oder Kapitäns Personen an Bord eines
-schweizerischen Seeschiffes bringt oder daselbst versteckt hält,
+###### Art. 141
+
+<sup>1</sup> Wer ohne Erlaubnis des Reeders oder des Kapitäns Sachen, insbesondere gefährliche oder verbotene Sachen, an Bord eines schweizerischen Seeschiffes bringt, an Bord besitzt, oder versteckt hält,
+
+wer ohne Erlaubnis des Reeders oder Kapitäns Personen an Bord eines schweizerischen Seeschiffes bringt oder daselbst versteckt hält,
+
 wird mit Gefängnis oder Busse bestraft.
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-140
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+### Benachteiligung durch Widerhandlungen<sup>[^144]</sup>
 
-55
+###### Art. 142
 
-747.30
+<sup>1</sup> Wer ohne Wissen des Reeders oder des Kapitäns eines schweizerischen Seeschiffes schmuggelt oder andere unerlaubte Handlungen begeht und dadurch den Reeder oder Kapitän in Gefahr bringt, bestraft zu werden oder durch Beschlagnahme von Schiff oder Ladung, Verzögerung der Reise u. dgl. zu Verlust zu kommen, wird mit Gefängnis bis zu einem Jahr oder mit Busse bestraft.
 
-Schifffahrt
+<sup>2</sup> In leichten Fällen erfolgt disziplinarische Bestrafung.
 
-Art. 142
-Benachteiligung
-durch Widerhandlungen141
+<sup>3</sup> Der Kapitän eines schweizerischen Seeschiffes, der eine solche Handlung ohne Wissen des Reeders begeht, wird mit Gefängnis oder Busse bestraft.
 
-1 Wer ohne Wissen des Reeders oder des Kapitäns eines schweizeri-
+## Dritter Abschnitt: Strafbare Handlungen gegen die Ordnung <br>der schweizerischen Seeschifffahrt
 
-schen Seeschiffes schmuggelt oder andere unerlaubte Handlungen
-begeht und dadurch den Reeder oder Kapitän in Gefahr bringt, bestraft
-zu werden oder durch Beschlagnahme von Schiff oder Ladung, Verzögerung der Reise u. dgl. zu Verlust zu kommen, wird mit Gefängnis
-bis zu einem Jahr oder mit Busse bestraft.
-2 In leichten Fällen erfolgt disziplinarische Bestrafung.
-3 Der
+### Flaggenmissbrauch
 
-Kapitän eines schweizerischen Seeschiffes, der eine solche
-Handlung ohne Wissen des Reeders begeht, wird mit Gefängnis oder
-Busse bestraft.
+###### Art. 143
 
-Dritter Abschnitt:
-Strafbare Handlungen gegen die Ordnung
-der schweizerischen Seeschifffahrt
-Art. 143
-Flaggenmissbrauch
+<sup>1</sup> Wer auf dem Meere die Schweizer Flagge für ein Schiff führt, das nicht im Register der schweizerischen Seeschiffe eingetragen ist, <br>der Kapitän eines schweizerischen Seeschiffes, der auf dem Meere die Schweizer Flagge nicht führt oder eine fremde Flagge führt,
 
-1 Wer auf dem Meere die Schweizer Flagge für ein Schiff führt, das
-
-nicht im Register der schweizerischen Seeschiffe eingetragen ist,
-der Kapitän eines schweizerischen Seeschiffes, der auf dem Meere die
-Schweizer Flagge nicht führt oder eine fremde Flagge führt,
 wird mit Gefängnis oder mit Busse bestraft.
-2 Der Kapitän eines schweizerischen Seeschiffes, der die Schweizer
 
-Flagge nicht in der vorgeschriebenen Form oder nicht in der für Schiffe der betreffenden Gattung üblichen Art und Weise führt oder hisst,
+<sup>2</sup> Der Kapitän eines schweizerischen Seeschiffes, der die Schweizer Flagge nicht in der vorgeschriebenen Form oder nicht in der für Schiffe der betreffenden Gattung üblichen Art und Weise führt oder hisst,
+
 wird mit Busse bestraft.
-3 Wer auf dem Meere eine Schweizer Flagge oder ein ähnliches Zei-
 
-chen für eine Jacht führt, die nicht im Schweizerischen Jachtregister
-eingetragen ist, oder für eine im Schweizerischen Jachtregister eingetragene Jacht eine fremde Flagge oder ein ähnliches fremdes Zeichen
-führt,
-wird mit Gefängnis oder mit Busse bestraft.142
+<sup>3</sup> Wer auf dem Meere eine Schweizer Flagge oder ein ähnliches Zeichen für eine Jacht führt, die nicht im Schweizerischen Jachtregister eingetragen ist, oder für eine im Schweizerischen Jachtregister eingetragene Jacht eine fremde Flagge oder ein ähnliches fremdes Zeichen führt,
 
-141
+wird mit Gefängnis oder mit Busse bestraft.[^145]
 
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977
-(AS 1977 1323; BBl 1976 II 1181).
-142 Eingefügt durch Ziff. I des BG vom 14. Dez. 1965 (AS 1966 1453; BBl 1965 II 284).
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977
-(AS 1977 1323; BBl 1976 II 1181).
+### Erschleichen der Registereintragung<sup>[^146]</sup>
 
-56
+###### Art. 144
 
-Seeschifffahrtsgesetz
+<sup>1</sup> Wer im Verfahren über die Eintragung eines Seeschiffes in das Register der schweizerischen Seeschiffe oder im Verfahren über die Wiederherstellung fehlender gesetzlicher Voraussetzungen für die Eintragung, insbesondere hinsichtlich der gesetzlichen Bedingungen für das schweizerische Eigentum, des Vorhandenseins der eigenen Mittel und des Ursprungs der Kapitalien, oder des Fehlens jeglichen, nicht zugelassenen ausländischen Einflusses unwahre Angaben macht oder wesentliche Tatsachen verschweigt, wird mit Gefängnis oder mit Busse bis zu 50 000 Franken bestraft.
 
-747.30
+<sup>2</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000 Franken.
 
-Art. 144
-Erschleichen der
-Registereintragung143
+<sup>3</sup> Der Eigentümer oder Reeder eines schweizerischen Seeschiffes, der wesentliche neue Tatsachen, die zur Streichung des Schiffes im Register für schweizerische Seeschiffe oder zum Entzug des Seebriefes führen, der zuständigen Behörde nicht meldet, <br>der Eigentümer oder Mieter eines schweizerischen Seeschiffes, der sein Schiff einem Mieter oder Untermieter vermietet, der die gesetzlichen Bedingungen als Reeder eines schweizerischen Seeschiffes nicht erfüllt,
 
-1 Wer
-
-im Verfahren über die Eintragung eines Seeschiffes in das
-Register der schweizerischen Seeschiffe oder im Verfahren über die
-Wiederherstellung fehlender gesetzlicher Voraussetzungen für die
-Eintragung, insbesondere hinsichtlich der gesetzlichen Bedingungen
-für das schweizerische Eigentum, des Vorhandenseins der eigenen
-Mittel und des Ursprungs der Kapitalien, oder des Fehlens jeglichen,
-nicht zugelassenen ausländischen Einflusses unwahre Angaben macht
-oder wesentliche Tatsachen verschweigt, wird mit Gefängnis oder mit
-Busse bis zu 50 000 Franken bestraft.
-
-2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 10 000
-
-Franken.
-3 Der Eigentümer oder Reeder eines schweizerischen Seeschiffes, der
-
-wesentliche neue Tatsachen, die zur Streichung des Schiffes im Register für schweizerische Seeschiffe oder zum Entzug des Seebriefes
-führen, der zuständigen Behörde nicht meldet,
-der Eigentümer oder Mieter eines schweizerischen Seeschiffes, der
-sein Schiff einem Mieter oder Untermieter vermietet, der die gesetzlichen Bedingungen als Reeder eines schweizerischen Seeschiffes
-nicht erfüllt,
 wird mit Busse bis zu 10 000 Franken bestraft.
-4 Wer den Vorschriften des Bundesrates über die Eintragung von Jach-
 
-ten in einem schweizerischen Register zuwiderhandelt, zwecks Eintragung eines solchen Schiffes unwahre Angaben macht oder wesentliche Tatsachen verschweigt, wird mit Gefängnis oder mit Busse bis
-zu 20 000 Franken bestraft. Handelt der Täter fahrlässig, so ist die
-Strafe Busse bis zu 5000 Franken.144
-Art. 145
-Verstrickungsbruch, Missachtung behördlicher Anordnungen
+<sup>4</sup> Wer den Vorschriften des Bundesrates über die Eintragung von Jachten in einem schweizerischen Register zuwiderhandelt, zwecks Eintragung eines solchen Schiffes unwahre Angaben macht oder wesentliche Tatsachen verschweigt, wird mit Gefängnis oder mit Busse bis zu 20 000 Franken bestraft. Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.[^147]
 
-1 Wer ein im Register der schweizerischen Seeschiffe eingetragenes
+### Verstrickungsbruch, Missachtung behördlicher Anordnungen
 
-Schiff der von der zuständigen schweizerischen Behörde verfügten
-Beschlagnahme, Pfändung, Verarrestierung, Versteigerung, Requisition oder Enteignung entzieht, wird mit Gefängnis oder mit Busse bis
-zur Höhe des Wertes des Schiffes bestraft. Der Richter kann die vom
-Verurteilten bezahlte Busse den Geschädigten auf deren Verlangen
-und gegen Abtretung des entsprechenden Teils der Forderung an den
-Staat zuerkennen.
-2 Der Schiffseigentümer, Reeder oder Kapitän eines schweizerischen
+###### Art. 145
 
-Seeschiffes, der einer vom Bundesrat gestützt auf Artikel 6 erlassenen
-Anordnung keine Folge leistet, wird mit Gefängnis oder mit Busse
-bestraft.
-143
-144
+<sup>1</sup> Wer ein im Register der schweizerischen Seeschiffe eingetragenes Schiff der von der zuständigen schweizerischen Behörde verfügten Beschlagnahme, Pfändung, Verarrestierung, Versteigerung, Requisition oder Enteignung entzieht, wird mit Gefängnis oder mit Busse bis zur Höhe des Wertes des Schiffes bestraft. Der Richter kann die vom Verurteilten bezahlte Busse den Geschädigten auf deren Verlangen und gegen Abtretung des entsprechenden Teils der Forderung an den Staat zuerkennen.
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 1965 (AS 1966 1453; BBl 1965 II 284).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
+<sup>2</sup> Der Schiffseigentümer, Reeder oder Kapitän eines schweizerischen Seeschiffes, der einer vom Bundesrat gestützt auf Artikel 6 erlassenen Anordnung keine Folge leistet, wird mit Gefängnis oder mit Busse bestraft.
 
-57
+<sup>3</sup> Der Reeder, Seefrachtführer oder Kapitän, der vom Bundesrat verbotene Güter mit einem schweizerischen Seeschiff befördert, wird mit Gefängnis oder Busse bestraft. Ist Kriegsmaterial verbotswidrig befördert worden, so kann der Täter mit Zuchthaus bis zu fünf Jahren und Busse bestraft werden.
 
-747.30
+### Unerlaubte <br>Veräusserung
 
-Schifffahrt
+###### Art. 146
 
-3 Der Reeder, Seefrachtführer oder Kapitän, der vom Bundesrat ver-
+Der Schiffseigentümer, der ein schweizerisches Seeschiff, für das die Bewilligung zur Streichung im Register der schweizerischen Seeschiffe nicht erteilt worden ist, an einen Ausländer veräussert, wird mit Gefängnis oder mit Busse bis zur Höhe des Verkehrswertes bestraft.
 
-botene Güter mit einem schweizerischen Seeschiff befördert, wird mit
-Gefängnis oder Busse bestraft. Ist Kriegsmaterial verbotswidrig befördert worden, so kann der Täter mit Zuchthaus bis zu fünf Jahren und
-Busse bestraft werden.
-Art. 146
-Unerlaubte
-Veräusserung
+### Nichtaushändigung des Seebriefes
 
-Der Schiffseigentümer, der ein schweizerisches Seeschiff, für das die
-Bewilligung zur Streichung im Register der schweizerischen Seeschiffe nicht erteilt worden ist, an einen Ausländer veräussert, wird
-mit Gefängnis oder mit Busse bis zur Höhe des Verkehrswertes bestraft.
-Art. 147
+###### Art. 147
 
-Nichtaushändigung des
-Seebriefes
+Wer zur Rückgabe des Seebriefes oder eines sonstigen Zeugnisses über ein schweizerisches Seeschiff verpflichtet ist und dieser Pflicht zuwiderhandelt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-Wer zur Rückgabe des Seebriefes oder eines sonstigen Zeugnisses
-über ein schweizerisches Seeschiff verpflichtet ist und dieser Pflicht
-zuwiderhandelt, wird mit Busse bis zu 20 000 Franken bestraft.
-Art. 148145
+### Unterlassen der Führung der Schiffsbücher
 
-Unterlassen der
-Führung der
-Schiffsbücher
+###### Art. 148[^148]
 
-Der Kapitän eines schweizerischen Seeschiffes, der seiner durch
-Gesetz oder internationale Übereinkommen vorgeschriebenen Pflicht,
-a.
+Der Kapitän eines schweizerischen Seeschiffes, der seiner durch Gesetz oder internationale Übereinkommen vorgeschriebenen Pflicht,
 
-das Schiffstagebuch, die Musterrolle, das Maschinentagebuch
-oder sonstige Bücher, Protokolle und Kontrollen ordnungsgemäss zu führen und aufzubewahren;
-
-b.
-
-die vorgeschriebenen Schiffsbücher, Schiffspapiere, Urkunden
-und Dokumente an Bord des Schiffes mitzuführen,
+- a. das Schiffstagebuch, die Musterrolle, das Maschinentagebuch oder sonstige Bücher, Protokolle und Kontrollen ordnungsgemäss zu führen und aufzubewahren;
+- b. die vorgeschriebenen Schiffsbücher, Schiffspapiere, Urkunden und Dokumente an Bord des Schiffes mitzuführen,
 
 zuwiderhandelt, wird mit Busse bestraft.
-Art. 149
-Unterlassen der
-Meldepflicht
 
-Der Kapitän, der Eigentümer oder der Reeder eines schweizerischen
-Seeschiffes, der die ihm gegenüber dem Schweizerischen Seeschifffahrtsamt und dem Schweizerischen Seeschiffsregisteramt oder den
-schweizerischen Konsulaten gesetzlich obliegenden Melde- und Auskunftspflichten verletzt, wird mit Busse bestraft.
-Art. 150
+### Unterlassen der Meldepflicht
 
-Verstoss gegen
-Staatsangehörigkeits- und
-Arbeitsschutzbestimmungen
-145
+###### Art. 149
 
-58
+Der Kapitän, der Eigentümer oder der Reeder eines schweizerischen Seeschiffes, der die ihm gegenüber dem Schweizerischen Seeschifffahrtsamt und dem Schweizerischen Seeschiffsregisteramt oder den schweizerischen Konsulaten gesetzlich obliegenden Melde- und Auskunftspflichten verletzt, wird mit Busse bestraft.
 
-Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der
-den in diesem Gesetz oder in den dazugehörenden Verordnungen und
-Ausführungsvorschriften aufgestellten Bestimmungen über die Staats-
+### Verstoss gegen Staatsangehörigkeits- und <br>Arbeitsschutzbestimmungen
 
-Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+###### Art. 150
 
-Seeschifffahrtsgesetz
+Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der den in diesem Gesetz oder in den dazugehörenden Verordnungen und Ausführungsvorschriften aufgestellten Bestimmungen über die Staatsangehörigkeit der Schiffsbesatzung, die Arbeitszeit, das Mindestalter für die Anheuerung, die ärztliche Untersuchung, die Befähigung zum vorgesehenen Dienst an Bord, das An- und Abmusterungsverfahren sowie die Verpflegung und Unterkunft an Bord zuwiderhandelt,
 
-747.30
-
-angehörigkeit der Schiffsbesatzung, die Arbeitszeit, das Mindestalter
-für die Anheuerung, die ärztliche Untersuchung, die Befähigung zum
-vorgesehenen Dienst an Bord, das An- und Abmusterungsverfahren
-sowie die Verpflegung und Unterkunft an Bord zuwiderhandelt,
 der Kapitän, der den Vorschriften über den Vollzug von Disziplinarstrafen zuwiderhandelt,
+
 wird mit Busse bestraft.
-Art. 150a146
-Zuwiderhandlung gegen die
-Sicherheitsbestimmungen
-für Personentransporte
 
-Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der
-gegen die Bestimmungen des Seearbeitsübereinkommens vom 23. Februar 2006147 zuwiderhandelt, wird mit Busse bestraft.
+### Zuwiderhandlung gegen die Sicherheitsbestimmungen für Personentransporte
 
-Art. 151
-Zuwiderhandlung gegen die
-Sicherheitsbestimmungen
-für Personentransporte
+###### Art. 150a[^149]
 
-Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der
-den Bestimmungen dieses Gesetzes oder der dazu gehörenden Verordnungen oder Ausführungsvorschriften über die Sicherheit der Personentransporte über Meer, die Ausrüstung der hiezu bestimmten
-Schiffe oder die Unterkunft oder Verpflegung von Passagieren zuwiderhandelt, wird, sofern die Tat nicht nach einer andern Bestimmung
-zu bestrafen ist, mit Busse bis zu 20 000 Franken bestraft.
+Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der gegen die Bestimmungen des Seearbeitsübereinkommens vom 23. Februar 2006[^150] zuwiderhandelt, wird mit Busse bestraft.
 
-Vierter Abschnitt: Besondere Bestimmungen
-Art. 152
-Nebenstrafen
+### Zuwiderhandlung gegen die Sicherheitsbestimmungen für Personentransporte
 
-1 Wird ein Täter wegen Gefährdung des Schiffes oder der Schifffahrt,
+###### Art. 151
 
-wegen Ausfahrt mit einem seeuntüchtigen Schiff, Unterlassens der
-Hilfeleistung, Verlassens des Schiffes in Seenot Nichtausübens des
-Kommandos oder Verlassens des Postens verurteilt, so kann der Richter als Nebenstrafe den Rückzug des beruflichen Fähigkeitsausweises
-oder -zeugnisses verfügen sowie den Dienst an Bord schweizerischer
-Seeschiffe verbieten.
-2 Wird der Täter wegen Flaggenmissbrauchs, Erschleichens der Regis-
+Der Kapitän oder der Reeder eines schweizerischen Seeschiffes, der den Bestimmungen dieses Gesetzes oder der dazu gehörenden Verordnungen oder Ausführungsvorschriften über die Sicherheit der Personentransporte über Meer, die Ausrüstung der hiezu bestimmten Schiffe oder die Unterkunft oder Verpflegung von Passagieren zuwiderhandelt, wird, sofern die Tat nicht nach einer andern Bestimmung zu bestrafen ist, mit Busse bis zu 20 000 Franken bestraft.
 
-tereintragung oder Missachtung einer auf Artikel 6 gestützten Anordnung des Bundesrates verurteilt, so kann der Richter als Nebenstrafe
-den Rückzug des Seebriefes anordnen.
+### Zerstörung und schwere Beschädigung von Unterwasser-Kulturerbe
 
-146
+###### Art. 151a[^151]
 
-Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeitsübereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
-147 SR 0.822.81
+Wer von einem schweizerischen Seeschiff aus ohne Berechtigung Unterwasser-Kulturerbe zerstört oder schwer beschädigt, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft.
 
-59
+## Vierter Abschnitt: Besondere Bestimmungen
 
-747.30
+### Nebenstrafen
 
-Schifffahrt
+###### Art. 152
 
-Art. 153148
-Widerhandlungen in Geschäftsbetrieben
+<sup>1</sup> Wird ein Täter wegen Gefährdung des Schiffes oder der Schifffahrt, wegen Ausfahrt mit einem seeuntüchtigen Schiff, Unterlassens der Hilfeleistung, Verlassens des Schiffes in Seenot Nichtausübens des Kommandos oder Verlassens des Postens verurteilt, so kann der Richter als Nebenstrafe den Rückzug des beruflichen Fähigkeitsausweises oder -zeugnisses verfügen sowie den Dienst an Bord schweizerischer Seeschiffe verbieten.
 
-1 Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer
+<sup>2</sup> Wird der Täter wegen Flaggenmissbrauchs, Erschleichens der Registereintragung oder Missachtung einer auf Artikel 6 gestützten Anordnung des Bundesrates verurteilt, so kann der Richter als Nebenstrafe den Rückzug des Seebriefes anordnen.
 
-juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst
-in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen
-andern begangen, so sind die Strafbestimmungen auf diejenigen natürlichen Personen anwendbar, welche die Tat verübt haben.
-2 Der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene, der
+### Widerhandlungen in Geschäftsbetrieben
 
-es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht
-den Strafbestimmungen, die für den entsprechend handelnden Täter
-gelten.
-3 Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene ei-
+###### Art. 153[^152]
 
-ne juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird
-Absatz 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren angewendet.
-4 In
+<sup>1</sup> Wird eine Widerhandlung beim Besorgen der Angelegenheiten einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder dienstlicher Verrichtungen für einen andern begangen, so sind die Strafbestimmungen auf diejenigen natürlichen Personen anwendbar, welche die Tat verübt haben.
 
-den Fällen der Artikel 144–146 haften die juristische Person,
-Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit solidarisch mit dem Täter für
-die Bussen.
-Art. 154
+<sup>2</sup> Der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene, der es vorsätzlich oder fahrlässig in Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung des Untergebenen, Beauftragten oder Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für den entsprechend handelnden Täter gelten.
 
-Auslieferung
+<sup>3</sup> Ist der Geschäftsherr, Arbeitgeber, Auftraggeber oder Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit, so wird Absatz 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafter, tatsächlich leitenden Personen oder Liquidatoren angewendet.
 
-Die strafbaren Handlungen, die nach den Bestimmungen dieses Gesetzes mit Gefängnis von einem Jahr oder einer höhern Strafe bedroht
-sind, sind Auslieferungsdelikte im Sinne der schweizerischen Auslieferungsgesetzgebung.
+<sup>4</sup> In den Fällen der Artikel 144–146 haften die juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne Rechtspersönlichkeit solidarisch mit dem Täter für die Bussen.
 
-Fünfter Abschnitt: Disziplinarstrafordnung
-Art. 155
-Disziplinarfehler
+### Auslieferung
 
-1 Einen Disziplinarfehler begeht, wer seine Dienstpflichten verletzt
+###### Art. 154
 
-oder der guten Ordnung an Bord zuwiderhandelt, sofern die Tat nicht
-als Verbrechen, Vergehen oder Übertretung strafbar ist.
-2 Als Disziplinarfehler gelten insbesondere:
+Die strafbaren Handlungen, die nach den Bestimmungen dieses Gesetzes mit Gefängnis von einem Jahr oder einer höhern Strafe bedroht sind, sind Auslieferungsdelikte im Sinne der schweizerischen Auslieferungsgesetzgebung.
 
-a.
+## Fünfter Abschnitt: Disziplinarstrafordnung
 
-148
+### Disziplinarfehler
 
-60
+###### Art. 155
 
-Ungehorsam gegenüber dem Befehl eines Vorgesetzten in
-Dienstsachen;
+<sup>1</sup> Einen Disziplinarfehler begeht, wer seine Dienstpflichten verletzt oder der guten Ordnung an Bord zuwiderhandelt, sofern die Tat nicht als Verbrechen, Vergehen oder Übertretung strafbar ist.
 
-Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977
-(AS 1977 1323; BBl 1976 II 1181).
+<sup>2</sup>
 
-Seeschifffahrtsgesetz
+Als Disziplinarfehler gelten insbesondere:
 
-747.30
+- a. Ungehorsam gegenüber dem Befehl eines Vorgesetzten in Dienstsachen;
+- b. Zuwiderhandlung gegen die Vorschriften des Bordreglements;
+- c. Störung der Ordnung und des Betriebes an Bord;
+- d. nachlässige oder unaufmerksame Ausführung einer dienstlichen Verrichtung;
+- e. Nichterscheinen zum oder Fernbleiben vom Dienst;
+- f. unerlaubte Abwesenheit von Bord;
+- g. Betrunkenheit im Dienst; Betrunkenheit ausser Dienst, wenn sie zu öffentlichem Ärgernis Anlass gibt;
+- h. unanständiges oder anstössiges Benehmen gegenüber Vorgesetzten oder andern Personen an Bord.
 
-b.
+<sup>3</sup> Strafbar ist nur, wer schuldhaft handelt. Die Art und das Mass der Strafe sind nach dem Verschulden des Fehlbaren zu bestimmen, wobei seine Beweggründe, sein Charakter, sein sonstiges Verhalten an Bord sowie das verletzte Interesse an der Ordnung und Sicherheit an Bord zu berücksichtigen sind.
 
-Zuwiderhandlung gegen die Vorschriften des Bordreglements;
+### Geltungsbereich und Strafe
 
-c.
+###### Art. 156
 
-Störung der Ordnung und des Betriebes an Bord;
+<sup>1</sup> Der Disziplinarstrafordnung dieses Gesetzes sind alle Personen an Bord eines schweizerischen Seeschiffes unterworfen.
 
-d.
+<sup>2</sup>
 
-nachlässige oder unaufmerksame Ausführung einer dienstlichen Verrichtung;
+Als Disziplinarstrafen sind ausschliesslich zulässig:
 
-e.
+- a.
+  für Seeleute:
+  - – der Verweis,
+  - – das Ausgangsverbot während ein bis fünf Tagen,
+  - – die Ordnungsbusse von 10 bis 250 Franken,[^153]
+  - – der Arrest von ein bis drei Tagen;
+- b.[^154]
+  für Passagiere oder sonstige Personen an Bord:
+  - – der Verweis,
+  - – die Ordnungsbusse von 50 bis 500 Franken.
 
-Nichterscheinen zum oder Fernbleiben vom Dienst;
+<sup>3</sup> Verschiedene Disziplinarstrafen können nicht miteinander verbunden werden.
 
-f.
+### Zuständigkeit
 
-unerlaubte Abwesenheit von Bord;
+###### Art. 157
 
-g.
+<sup>1</sup> Die Disziplinarstrafgewalt steht dem Kapitän oder seinem Stellvertreter zu; diese können alle im Gesetz vorgesehenen Disziplinarstrafen verhängen.
 
-Betrunkenheit im Dienst; Betrunkenheit ausser Dienst, wenn
-sie zu öffentlichem Ärgernis Anlass gibt;
+<sup>2</sup> Wird in einem Strafverfahren bei einem Vergehen, bei dem in leichten Fällen disziplinarische Bestrafung erfolgt, ein solcher Fall angenommen oder wird die Tat sonst als blosser Disziplinarfehler betrachtet, so kann das erkennende Gericht unter Freisprechung des Angeklagten selber alle Disziplinarstrafen aussprechen. Stellt die Untersuchungsbehörde aus denselben Gründen ein Strafverfahren ein, so überweist sie die Akten an den Präsidenten des Gerichts, das für eine strafrechtliche Beurteilung zuständig wäre. Dieser kann alle beantragten Disziplinarstrafen aussprechen.[^155]
 
-h.
+<sup>3</sup> Leistet der Fehlbare nicht mehr Dienst an Bord eines schweizerischen Seeschiffes, so kann an Stelle einer Arreststrafe eine Haftstrafe von gleicher Dauer ausgesprochen werden.[^156]
 
-unanständiges oder anstössiges Benehmen gegenüber Vorgesetzten oder andern Personen an Bord.
+### Verbüssung <br>der Strafe
 
-3 Strafbar ist nur, wer schuldhaft handelt. Die Art und das Mass der
+###### Art. 158
 
-Strafe sind nach dem Verschulden des Fehlbaren zu bestimmen, wobei
-seine Beweggründe, sein Charakter, sein sonstiges Verhalten an Bord
-sowie das verletzte Interesse an der Ordnung und Sicherheit an Bord
-zu berücksichtigen sind.
-Art. 156
-Geltungsbereich
-und Strafe
+<sup>1</sup> Der Verweis wird mündlich oder schriftlich erteilt. Gegenüber Passagieren kann der Verweis in besonderen Fällen öffentlich erteilt werden.
 
-1 Der Disziplinarstrafordnung dieses Gesetzes sind alle Personen an
+<sup>2</sup> Das Ausgangsverbot wird bei Ankunft im nächsten Hafen vollzogen. Der Fehlbare hat auch während seiner Freizeit an Bord zu verbleiben.
 
-Bord eines schweizerischen Seeschiffes unterworfen.
-2 Als Disziplinarstrafen sind ausschliesslich zulässig:
+<sup>3</sup> Der Arrest wird von Offizieren in ihrer Kabine, von den übrigen Seeleuten in einem besonderen Raum an Bord des Schiffes erstanden. Die Arreststrafen sind, soweit es der Dienst an Bord zulässt, sofort zu vollziehen. Der Arrestant leistet keinen Dienst. Der als Arrestlokal verwendete Raum muss trocken sein, genügend Luft und Licht haben und den an eine Kabine gestellten gesundheitspolizeilichen Anforderungen entsprechen.
 
-a.
+<sup>4</sup> ...[^157]
 
-für Seeleute:
-– der Verweis,
-– das Ausgangsverbot während ein bis fünf Tagen,
-– die Ordnungsbusse von 10 bis 250 Franken,149
-– der Arrest von ein bis drei Tagen;
+<sup>5</sup> Die Ordnungsbussen sind dem Schweizerischen Seeschifffahrtsamt abzuliefern und von diesem zur Fürsorge für Seeleute und ihre Familienangehörigen zu verwenden. Das SSA kann mit diesen Mitteln auch Massnahmen, insbesondere zur Förderung der Seeschifffahrt unter der Schweizer Flagge, unterstützen oder Prämien für besondere Leistungen von Seeleuten ausrichten. Das Eidgenössische Departement für auswärtige Angelegenheiten erlässt ein Reglement über die Verwendung dieser Mittel.[^158]
 
-b.150 für Passagiere oder sonstige Personen an Bord:
-– der Verweis,
-– die Ordnungsbusse von 50 bis 500 Franken.
-3 Verschiedene Disziplinarstrafen können nicht miteinander verbun-
+### Verjährung
 
-den werden.
-Art. 157
-Zuständigkeit
+###### Art. 159
 
-1 Die Disziplinarstrafgewalt steht dem Kapitän oder seinem Stellver-
+<sup>1</sup> Die Verfolgung eines Disziplinarfehlers sowie der Vollzug einer ausgesprochenen Disziplinarstrafe verjähren in drei Monaten.
 
-treter zu; diese können alle im Gesetz vorgesehenen Disziplinarstrafen
-verhängen.
+<sup>2</sup> Eine Unterbrechung der Verjährung findet nicht statt. Findet jedoch wegen der Tat ein Strafverfahren statt, so beginnt die Verjährung erst bei Ankunft im nächsten Hafen und ruht während der Dauer des Verfahrens.[^159]
 
-149
+### Verfahren
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-150 Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
+###### Art. 160
 
-61
+<sup>1</sup> Dem Beschuldigten ist in jedem Falle Gelegenheit zu geben, sich über seine Handlungsweise und die Beweggründe seines Verhaltens mündlich oder schriftlich zu äussern. Auf Verlangen ist seine Aussage zu Protokoll zu nehmen.
 
-747.30
+<sup>2</sup> Jede Disziplinarstrafverfügung ist dem Beschuldigten mündlich oder schriftlich unter Angabe des begangenen Disziplinarfehlers zu eröffnen und im Schiffstagebuch einzutragen. Der Fehlbare und der Kapitän haben die erfolgte Eröffnung im Schiffstagebuch zu bescheinigen. Verweigert der Fehlbare diese Bescheinigung, so ist ein weiterer Offizier beizuziehen, welcher die Verfügung und deren Eröffnung schriftlich zu bezeugen hat.
 
-Schifffahrt
+### Rechtskraft und Beschwerde
 
-2 Wird in einem Strafverfahren bei einem Vergehen, bei dem in leich-
+###### Art. 161[^160]
 
-ten Fällen disziplinarische Bestrafung erfolgt, ein solcher Fall angenommen oder wird die Tat sonst als blosser Disziplinarfehler betrachtet, so kann das erkennende Gericht unter Freisprechung des Angeklagten selber alle Disziplinarstrafen aussprechen. Stellt die Untersuchungsbehörde aus denselben Gründen ein Strafverfahren ein, so
-überweist sie die Akten an den Präsidenten des Gerichts, das für eine
-strafrechtliche Beurteilung zuständig wäre. Dieser kann alle beantragten Disziplinarstrafen aussprechen.151
-3 Leistet der Fehlbare nicht mehr Dienst an Bord eines schweizeri-
+<sup>1</sup>
 
-schen Seeschiffes, so kann an Stelle einer Arreststrafe eine Haftstrafe
-von gleicher Dauer ausgesprochen werden.152
-Art. 158
-Verbüssung
-der Strafe
+Die vom Kapitän verfügte Disziplinarstrafe wird mit der Eröffnung vollstreckbar. Der Betroffene kann innert zehn Tagen seit Ankunft im nächsten Hafen schriftlich Beschwerde führen:
 
-1 Der Verweis wird mündlich oder schriftlich erteilt. Gegenüber Pas-
+- a. gegen eine verfügte Arreststrafe beim Präsidenten des in Artikel 157 Absatz 2 zweiter Satz genannten Gerichts;
+- b. gegen andere Disziplinarstrafen beim schweizerischen Seeschifffahrtsamt.[^161]
 
-sagieren kann der Verweis in besonderen Fällen öffentlich erteilt werden.
-2 Das Ausgangsverbot wird bei Ankunft im nächsten Hafen vollzogen.
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung.[^162]
 
-Der Fehlbare hat auch während seiner Freizeit an Bord zu verbleiben.
-3 Der Arrest wird von Offizieren in ihrer Kabine, von den übrigen
+<sup>3</sup> Für das Beschwerdeverfahren gilt sinngemäss das Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^163].[^164]
 
-Seeleuten in einem besonderen Raum an Bord des Schiffes erstanden.
-Die Arreststrafen sind, soweit es der Dienst an Bord zulässt, sofort zu
-vollziehen. Der Arrestant leistet keinen Dienst. Der als Arrestlokal
-verwendete Raum muss trocken sein, genügend Luft und Licht haben
-und den an eine Kabine gestellten gesundheitspolizeilichen Anforderungen entsprechen.
-4 …153
-5 Die Ordnungsbussen sind dem Schweizerischen Seeschifffahrtsamt
+<sup>4</sup> ...[^165]
 
-abzuliefern und von diesem zur Fürsorge für Seeleute und ihre Familienangehörigen zu verwenden. Das Schweizerische Seeschifffahrtsamt kann mit diesen Mitteln auch Massnahmen, insbesondere zur
-Förderung der Seeschifffahrt unter der Schweizer Flagge, unterstützen
-oder Prämien für besondere Leistungen von Seeleuten ausrichten. Das
-Eidgenössische Departement für auswärtige Angelegenheiten erlässt
-ein Reglement über die Verwendung dieser Mittel.154
+# Schluss- und Übergangsbestimmungen
 
-151
+## Zwingende <br>Bestimmungen
 
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-152 Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-153 Aufgehoben durch Ziff. I des BG vom 20. März 1987, mit Wirkung seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-154 Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993
-(AS 1993 1703; BBl 1992 II 1561).
+###### Art. 162[^166]
 
-62
+<sup>1</sup> Durch Vertragsabrede dürfen nicht geändert werden die Vorschriften der Artikel 68 Absatz 1, 76, 91 Absatz 1, 96 Absatz 1 und 118 Absatz 2.
 
-747.30
+<sup>2</sup> Durch Vertragsabrede dürfen nicht geändert werden:
 
-Seeschifffahrtsgesetz
+- a. zuungunsten des Seemanns die Vorschriften der Artikel 69, 70, 72–75, 77–80, 81 Absatz 2, 82–86;
+- b. zuungunsten des Inhabers einer Originalausfertigung eines Konnossements die Vorschriften des Artikels 117;
+- c. zuungunsten eines Passagiers die gemäss Artikel 118 Absatz 1 anwendbaren zwingenden Vorschriften über die Beförderung von Passagieren zur See.
 
-Art. 159
-Verjährung
+## ZGB Schlusstitel
 
-1 Die
+###### Art. 163
 
-Verfolgung eines Disziplinarfehlers sowie der Vollzug einer
-ausgesprochenen Disziplinarstrafe verjähren in drei Monaten.
+Die Vorschriften des Schlusstitels zum Zivilgesetzbuch[^167] finden Anwendung auf dieses Gesetz.
 
-2 Eine Unterbrechung der Verjährung findet nicht statt. Findet jedoch
+## Anpassung des frühern Rechts
 
-wegen der Tat ein Strafverfahren statt, so beginnt die Verjährung erst
-bei Ankunft im nächsten Hafen und ruht während der Dauer des Verfahrens.155
-Art. 160
-Verfahren
+### a. Flaggenrecht
 
-1 Dem Beschuldigten ist in jedem Falle Gelegenheit zu geben, sich
+###### Art. 164
 
-über seine Handlungsweise und die Beweggründe seines Verhaltens
-mündlich oder schriftlich zu äussern. Auf Verlangen ist seine Aussage
-zu Protokoll zu nehmen.
-2 Jede Disziplinarstrafverfügung ist dem Beschuldigten mündlich oder
+<sup>1</sup> Ein auf Grund des Bundesratsbeschlusses vom 9. April 1941[^168] über die Seeschifffahrt unter der Schweizer Flagge verliehenes Recht zur Führung der Schweizer Flagge erlischt nach Ablauf von zwei Jahren seit dem Inkrafttreten dieses Gesetzes.
 
-schriftlich unter Angabe des begangenen Disziplinarfehlers zu eröffnen und im Schiffstagebuch einzutragen. Der Fehlbare und der Kapitän haben die erfolgte Eröffnung im Schiffstagebuch zu bescheinigen.
-Verweigert der Fehlbare diese Bescheinigung, so ist ein weiterer Offizier beizuziehen, welcher die Verfügung und deren Eröffnung schriftlich zu bezeugen hat.
-Art. 161156
-Rechtskraft und
-Beschwerde
+<sup>2</sup> Das SSA hat von Amtes wegen mindestens ein Jahr vor Ablauf der in Absatz 1 genannten Frist den Eigentümern und Reedern schweizerischer Seeschiffe die zusätzlichen Bedingungen bekannt zu geben, die erfüllt werden müssen, damit die Eintragung im Register der schweizerischen Seeschiffe nach Ablauf der erwähnten Frist bestehen bleibt.
 
-1 Die vom Kapitän verfügte Disziplinarstrafe wird mit der Eröffnung
+<sup>3</sup> Der Bundesrat kann auf Antrag des Schweizerischen Seeschifffahrtsamtes oder des Schiffseigentümers in besonderen Fällen die Frist verlängern.
 
-vollstreckbar. Der Betroffene kann innert zehn Tagen seit Ankunft im
-nächsten Hafen schriftlich Beschwerde führen:
-a.
+### b. Heuervertrag der Seeleute
 
-gegen eine verfügte Arreststrafe beim Präsidenten des in Artikel 157 Absatz 2 zweiter Satz genannten Gerichts;
+###### Art. 165
 
-b.
+Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Heuerverträge sind innerhalb eines Jahres den neuen Vorschriften anzupassen. Nach Ablauf dieser Frist ist das neue Recht auch auf die früher abgeschlossenen Heuerverträge anwendbar.
 
-gegen andere Disziplinarstrafen beim schweizerischen Seeschifffahrtsamt.157
+### c. Verträge über die Verwendung eines Seeschiffes
 
-2 Die Beschwerde hat keine aufschiebende Wirkung.158
+###### Art. 166
 
-155
+<sup>1</sup> Auf die beim Inkrafttreten dieses Gesetzes bereits bestehenden Seefrachtverträge finden die Artikel 102–117 sofort Anwendung.
 
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-156 Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-157 Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-158 Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
+<sup>2</sup> Die übrigen im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits bestehenden Verträge über die Verwendung eines Seeschiffes sind innerhalb einer Frist von sechs Monaten den neuen Vorschriften anzupassen. Nach Ablauf dieser Frist gilt das neue Recht auch für früher abgeschlossene Verträge über die Verwendung eines Seeschiffes.
 
-63
+## Inkrafttreten <br>dieses Gesetzes
 
-747.30
-
-Schifffahrt
-
-3 Für das Beschwerdeverfahren gilt sinngemäss das Verwaltungsver-
-
-fahrensgesetz vom 20. Dezember 1968159.160
-4 …161
-
-Schluss- und Übergangsbestimmungen
-Art. 162162
-Zwingende
-Bestimmungen
-
-1 Durch Vertragsabrede dürfen nicht geändert werden die Vorschriften
-
-der Artikel 68 Absatz 1, 76, 91 Absatz 1, 96 Absatz 1 und 118 Absatz 2.
-2 Durch Vertragsabrede dürfen nicht geändert werden:
-
-a.
-
-zuungunsten des Seemanns die Vorschriften der Artikel 69,
-70, 72–75, 77–80, 81 Absatz 2, 82–86;
-
-b.
-
-zuungunsten des Inhabers einer Originalausfertigung eines
-Konnossements die Vorschriften des Artikels 117;
-
-c.
-
-zuungunsten eines Passagiers die gemäss Artikel 118 Absatz 1
-anwendbaren zwingenden Vorschriften über die Beförderung
-von Passagieren zur See.
-
-Art. 163
-ZGB Schlusstitel
-
-Die Vorschriften des Schlusstitels zum Zivilgesetzbuch163 finden Anwendung auf dieses Gesetz.
-Art. 164
-
-Anpassung des
-frühern Rechts
-a. Flaggenrecht
-
-1 Ein auf Grund des Bundesratsbeschlusses vom 9. April 1941164 über
-die Seeschifffahrt unter der Schweizer Flagge verliehenes Recht zur
-Führung der Schweizer Flagge erlischt nach Ablauf von zwei Jahren
-seit dem Inkrafttreten dieses Gesetzes.
-2 Das Schweizerische Seeschifffahrtsamt hat von Amtes wegen min-
-
-destens ein Jahr vor Ablauf der in Absatz 1 genannten Frist den Eigentümern und Reedern schweizerischer Seeschiffe die zusätzlichen
-Bedingungen bekannt zu geben, die erfüllt werden müssen, damit die
-159
-160
-161
-
-162
-163
-164
-
-64
-
-SR 172.021
-Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989
-(AS 1989 212; BBl 1986 II 717).
-Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1323; BBl 1976 II 1181).
-Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967
-(AS 1966 1453; BBl 1965 II 284).
-SR 210
-[BS 7 502; AS 1952 1046 Art. 1]
-
-Seeschifffahrtsgesetz
-
-747.30
-
-Eintragung im Register der schweizerischen Seeschiffe nach Ablauf
-der erwähnten Frist bestehen bleibt.
-3 Der Bundesrat kann auf Antrag des Schweizerischen Seeschifffahrts-
-
-amtes oder des Schiffseigentümers in besonderen Fällen die Frist verlängern.
-Art. 165
-b. Heuervertrag
-der Seeleute
-
-Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Heuerverträge sind innerhalb eines Jahres den neuen Vorschriften anzupassen. Nach Ablauf dieser Frist ist das neue Recht auch auf die früher
-abgeschlossenen Heuerverträge anwendbar.
-Art. 166
-
-c. Verträge über 1 Auf die beim Inkrafttreten dieses Gesetzes bereits bestehenden Seedie Verwendung
-eines Seeschiffes frachtverträge finden die Artikel 102–117 sofort Anwendung.
-2 Die übrigen im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits
-
-bestehenden Verträge über die Verwendung eines Seeschiffes sind
-innerhalb einer Frist von sechs Monaten den neuen Vorschriften anzupassen. Nach Ablauf dieser Frist gilt das neue Recht auch für früher
-abgeschlossene Verträge über die Verwendung eines Seeschiffes.
-Art. 167
-Inkrafttreten
-dieses Gesetzes
+###### Art. 167
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
-Datum des Inkrafttretens: 1. Januar 1957165
 
-165
+Datum des Inkrafttretens: 1. Januar 1957[^169]
 
-BRB vom 20. Nov. 1956
+Anhang I
 
-65
-
-747.30
-
-Schifffahrt
-
-Anhang I166
 (Art. 3 Abs. 2)
 
-Die Schweizer Flagge zur See
+# Die Schweizer Flagge zur See
+
+[Bild]
 
 Farbdefinition Rot:
+
 CMYK 0 / 100 / 100 / 0
+
 Pantone 485 C / 485 U
+
 RGB 255 / 0 / 0
+
 Hexadezimal #FF0000
+
 Scotchcal 100 -13
+
 RAL 3020 Verkehrsrot
+
 NCS S 1085-Y90R
 
-166
-
-66
-
-Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in
-Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
-
-747.30
-
-Seeschifffahrtsgesetz
-
 Anhang II
+
 (Art. 38 des BG vom 23. Sept. 1953)
 
-Internationales Übereinkommen vom 10. April 1926167
-über Privilegien und Hypotheken
-
-167
-
-SR 0.747.322.2
-
-67
-
-747.30
-
-Schifffahrt
+# Internationales Übereinkommen vom 10. April 1926[^170] <br>über Privilegien und Hypotheken
 
 Anhang III
+
 (Art. 48 Abs. 3 des BG vom 23. Sept. 1953)
 
-Internationales Übereinkommen vom 29. November 1969168
-über die zivilrechtliche Haftung für Ölverschmutzungsschäden
-und die dazugehörigen Protokolle vom 19. November 1976
-und 25. Mai 1984
+# Internationales Übereinkommen vom 29. November 1969[^171] <br>über die zivilrechtliche Haftung für Ölverschmutzungsschäden <br>und die dazugehörigen Protokolle vom 19. November 1976 <br>und 25. Mai 1984
 
-168
+Anhang IV
 
-68
-
-SR 0.814.291, SR 0.814.291.1
-
-747.30
-
-Seeschifffahrtsgesetz
-
-Anhang IV169
 (Art. 49 Abs. 1 des BG vom 23. Sept. 1953)
 
-Übereinkommen vom 19. November 1976170
-über die Beschränkung der Haftung für Seeforderungen
+# Übereinkommen vom 19. November 1976[^172] <br>über die Beschränkung der Haftung für Seeforderungen
 
-169
-170
+Anhang V
 
-Ursprünglich Anhang III.
-SR 0.747.331.53
-
-69
-
-747.30
-
-Schifffahrt
-
-Anhang V171
 (Art. 101 Abs. 2 des BG vom 23. Sept. 1953)
 
-Internationales Übereinkommen vom 25. August 1924172
-zur einheitlichen Feststellung einzelner Regeln
-über die Konnossemente
+# Internationales Übereinkommen vom 25. August 1924[^173] <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Konnossemente
 
-171
-172
+Anhang VI
 
-70
-
-Ursprünglich Anhang IV.
-SR 0.747.354.11
-
-747.30
-
-Seeschifffahrtsgesetz
-
-Anhang VI173
 (Art. 118 Abs. 1 des BG vom 23. Sept. 1953)
 
-Athener Übereinkommen von 1974 über die Beförderung
-von Reisenden und ihrem Gepäck auf See
-vom 13. Dezember 1974174
-mit dem dazugehörigen Protokoll von 1976175
+# Athener Übereinkommen von 1974 über die Beförderung <br>von Reisenden und ihrem Gepäck auf See <br>vom 13. Dezember 1974[^174] <br>mit dem dazugehörigen Protokoll von 1976[^175]
 
-173
-174
-175
+Anhang VII
 
-Ursprünglich Anhang V.
-SR 0.747.356.1
-SR 0.747.356.11
-
-71
-
-747.30
-
-Schifffahrt
-
-Anhang VII176
 (Art. 121 Abs. 1 des BG vom 23. Sept. 1953)
 
-Internationales Übereinkommen vom 23. September 1910177
-über den Zusammenstoss von Schiffen
+# Internationales Übereinkommen vom 23. September 1910[^176] <br>über den Zusammenstoss von Schiffen
 
-176
-177
+Anhang VIII
 
-72
-
-Ursprünglich Anhang VI.
-SR 0.747.363.1
-
-Seeschifffahrtsgesetz
-
-747.30
-
-Anhang VIII178
 (Art. 121 Abs. 2 des BG vom 23. Sept. 1953)
 
-Internationales Übereinkommen vom 23. September 1910179
-über die Hilfeleistung und die Bergung in Seenot
+# Internationales Übereinkommen vom 23. September 1910[^177] <br>über die Hilfeleistung und die Bergung in Seenot
 
-178
-179
+Anhang IX
 
-Ursprünglich Anhang VII.
-SR 0.747.363.2
-
-73
-
-747.30
-
-Schifffahrt
-
-Anhang IX180
 (Art. 122 Abs. 2 des BG vom 23. September 1953)
 
-Die York-Antwerpener Regeln von 1974 betreffend
-die Havarie-Grosse
+# Die York-Antwerpener Regeln von 1974 betreffend <br>die Havarie-Grosse
 
-180
+Anhang X
 
-74
-
-Ursprünglich Anhang VIII. Er wurde zu Anhang IV der Seeschifffahrtsverordnung vom
-20. Nov. 1956 (SR 747.301; siehe AS 1993 2284).
-
-Seeschifffahrtsgesetz
-
-747.30
-
-Anhang X181
 (Art. 127 Abs. 3 des BG vom 23. Sept. 1953)
 
-Übereinkommen vom 15. März 1960182 zur Vereinheitlichung
-einzelner Regeln über den Zusammenstoss von Binnenschiffen
+# Übereinkommen vom 15. März 1960[^178] zur Vereinheitlichung <br>einzelner Regeln über den Zusammenstoss von Binnenschiffen
 
-181
-182
-
-Ursprünglich Anhang IX.
-SR 0.747.205
-
-75
-
-747.30
-
-76
-
-Schifffahrt
+[^1]: SR 101
+[^2]: Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+[^3]: BBl 1952 I 253
+[^4]: Bezeichnung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^5]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^6]: Fassung gemäss Anhang 3 Ziff. II 4 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+[^7]: SR 311.0
+[^8]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 20. Aug. 2013 (AS 2013 2323; BBl 2012 8639).
+[^9]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 4 des Landesversorgungsgesetzes vom 17. Juni 2016, in Kraft seit 1. Juni 2017 (AS 2017 3097; BBl 2014 7119).
+[^11]: Fassung gemäss Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
+[^12]: Ausdruck gemäss Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467). Die Anpassung wurde im ganzen Erlass berücksichtigt.
+[^13]: SR 0.822.81
+[^14]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^15]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^16]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^17]: Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^18]: Aufgehoben durch Anhang 1 Ziff. II 24 der Zivilprozessordnung vom 19. Dez. 2008, mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^19]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^20]: Ursprünglich Abs. 3. Ursprünglicher Abs. 2 aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^21]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^22]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^23]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^24]: SR 220
+[^25]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^26]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^27]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^28]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^29]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^30]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^31]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^32]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^33]: Ursprünglich Abs. 4. Ursprünglicher Abs. 3 aufgehoben durch Ziff. I des BG vom 17. Dez. 1976, mit Wirkung seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^34]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^35]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^36]: Aufgehoben durch Ziff. I des BG vom 18. Dez. 1992, mit Wirkung seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^37]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^38]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^39]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^40]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^41]: SR 0.747.322.2
+[^42]: SR 0.822.81
+[^43]: Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^44]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^45]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^46]: SR 0.814.291
+[^47]: SR 0.814.291.1
+[^48]: SR 0.814.291.2
+[^49]: Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717). Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997 (AS 1997 2184; BBl 1995 IV 241).
+[^50]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^51]: SR 0.747.331.53
+[^52]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^53]: SR 0.814.291
+[^54]: SR 0.814.291.1
+[^55]: SR 0.814.291.2
+[^56]: Eingefügt durch Ziff. I des BG vom 20. März 1987 (AS 1989 212; BBl 1986 II 717). Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997 (AS 1997 2184; BBl 1995 IV 241).
+[^57]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^58]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^59]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^60]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^61]: Fassung gemäss Anhang 1 Ziff. II 24 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^62]: SR 312.0
+[^63]: Fassung gemäss Anhang 1 Ziff. II 24 der Strafprozessordnung vom 5. Okt. 2007, in Kraft seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^64]: Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^65]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^66]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^67]: Fassung gemäss Anhang Ziff. 17 des BG vom 5. Okt. 1990 über Finanzhilfen und Abgeltungen, in Kraft seit 1. April 1991 (AS 1991 857; BBl 1987 I 369).
+[^68]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^69]: SR 0.822.81
+[^70]: Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^71]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^72]: SR 220
+[^73]: Zweiter Satz eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804; BBl 1993 I 805).
+[^74]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^75]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^76]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^77]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^78]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^79]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^80]: Eingefügt durch Ziff. II des BG vom 17. Dez. 1993, in Kraft seit 1. Mai 1994 (AS 1994 804; BBl 1993 I 805).
+[^81]: Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^82]: Aufgehoben durch Anhang Ziff. III 4 des Auslandschweizergesetzes vom 26. Sept. 2014, mit Wirkung seit 1. Nov. 2015 (AS 2015 3857; BBl 2014 1915 2617).
+[^83]: Fassung gemäss Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^84]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit l. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^85]: SR 220
+[^86]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^87]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^88]: SR 220
+[^89]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^90]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^91]: SR 220
+[^92]: Eingefügt durch Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^93]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^94]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^95]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^96]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^97]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^98]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^99]: SR 0.747.354.11
+[^100]: SR 0.747.354.111, SR 0.747.354.112
+[^101]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^102]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^103]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^104]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^105]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^106]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^107]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^108]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^109]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^110]: Letzter Satz aufgehoben durch Ziff. I des BG vom 14. Dez. 1965, mit Wirkung seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^111]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^112]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^113]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^114]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^115]: SR 210
+[^116]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^117]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^118]: SR 0.747.356.1
+[^119]: SR 0.747.356.11
+[^120]: In der AS noch nicht veröffentlicht.
+[^121]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^122]: SR 0.747.363.1
+[^123]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^124]: SR 0.747.363.4
+[^125]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. März 1997 (AS 1996 1703, 1997 562; BBl 1992 II 1561).
+[^126]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^127]: Frühere Fussnote berichtigt von der Redaktionskommission der BVers (Art. 33 des Geschäftsverkehrsgesetzes - AS 1974 1051).
+[^128]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^129]: Fassung gemäss Anhang Ziff. 15 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^130]: Eingefügt durch Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
+[^131]: SR 0.444.2
+[^132]: SR 0.747.206
+[^133]: Fassung gemäss Ziff. I des BG vom 22. März 1996, in Kraft seit 1. Nov. 1997 (AS 1997 2184; BBl 1995 IV 241).
+[^134]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^135]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284) .
+[^136]: SR 0.747.205
+[^137]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^138]: Fassung gemäss Ziff. II des BG vom 8. Okt. 1971 betreffend Änderung des BG über das Schiffsregister, in Kraft seit 1. Febr. 1972 (AS 1972 345; BBl 1970 II 1236).
+[^139]: Ursprünglich Abs. 4. Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^140]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^141]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^142]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^143]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^144]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^145]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965 (AS 1966 1453; BBl 1965 II 284). Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^146]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965 (AS 1966 1453; BBl 1965 II 284).
+[^147]: Eingefügt durch Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^148]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^149]: Eingefügt durch Art. 2 des BB vom 1. Okt. 2010 über die Genehmigung des Seearbeits-übereinkommens, 2006, in Kraft seit 20. Aug. 2013 (AS 2013 2507; BBl 2009 8979).
+[^150]: SR 0.822.81
+[^151]: Eingefügt durch Anhang Ziff. 2 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
+[^152]: Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Aug. 1977 (AS 1977 1323; BBl 1976 II 1181).
+[^153]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^154]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^155]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^156]: Eingefügt durch Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^157]: Aufgehoben durch Ziff. I des BG vom 20. März 1987, mit Wirkung seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^158]: Fassung gemäss Ziff. I des BG vom 18. Dez. 1992, in Kraft seit 1. Juni 1993 (AS 1993 1703; BBl 1992 II 1561).
+[^159]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^160]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^161]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^162]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^163]: SR 172.021
+[^164]: Fassung gemäss Ziff. I des BG vom 20. März 1987, in Kraft seit 1. Febr. 1989 (AS 1989 212; BBl 1986 II 717).
+[^165]: Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1323; BBl 1976 II 1181). Aufgehoben durch Anhang Ziff. 81 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^166]: Fassung gemäss Ziff. I des BG vom 14. Dez. 1965, in Kraft seit 1. Jan. 1967 (AS 1966 1453; BBl 1965 II 284).
+[^167]: SR 210
+[^168]: [BS 7 502; AS 1952 1046 Art. 1]
+[^169]: BRB vom 20. Nov. 1956
+[^170]: SR 0.747.322.2
+[^171]: SR 0.814.291, SR 0.814.291.1
+[^172]: SR 0.747.331.53
+[^173]: SR 0.747.354.11
+[^174]: SR 0.747.356.1
+[^175]: SR 0.747.356.11
+[^176]: SR 0.747.363.1
+[^177]: SR 0.747.363.2
+[^178]: SR 0.747.205
