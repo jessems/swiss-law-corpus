@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "540l"
 title: "Reglement über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA"
 lang: "de"
-version: "2014-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/540l/versions/2334/show_as_json"
+version: "2020-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540l/versions/3658/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11854"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Zertifikatslehrgang «Wirtschaftsstrafrecht» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Wirtschaftsstrafrecht der Universität Luzern); CAS WISTRA
 
-vom 26.06.2013 (Stand 01.01.2014)
+vom 26.06.2013 (Stand 01.11.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Wirtschaftsstrafrecht der Universität Luzern».
 
-<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
+<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie wird von der Rechtswissenschaftlichen Fakultät auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie genehmigt. \*
 
 ###### § 3 Leitung
 
@@ -53,7 +53,7 @@ beschliesst:
 - 6. Ansprechpartner für Studierende,
 - 7. Organisation des Studienbetriebs (zusammen mit dem Geschäftsführer oder der Geschäftsführerin und dem Sekretariat).
 
-<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder Genehmigung durch die Geschäftsleitung der Staatsanwaltsakademie.
+<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung durch den Vorstand des Vereins Staatsanwaltsakademie. Hinsichtlich Ziffer 3 ist zusätzlich § 2 Absatz 2 massgebend. \*
 
 # 2 Zulassung
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 5 Anmeldung
 
-<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat der Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken.
+<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat des Vereins Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken. \*
 
 <sup>2</sup> Der Anmeldung sind folgende Unterlagen beizulegen:
 
@@ -78,7 +78,7 @@ beschliesst:
 
 ###### § 6 Entscheid über die Zulassung
 
-<sup>1</sup> Je Lehrgang werden in der Regel 25 Teilnehmerinnen und Teilnehmer zugelassen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Über die Aufnahme in den Lehrgang entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
 
@@ -120,45 +120,69 @@ beschliesst:
 
 ###### § 11 Zweck und Prüfungsstoff
 
-<sup>1</sup> Am Ende des Lehrgangs findet eine Schlussprüfung statt. Sie zielt darauf ab, den Nachweis zu erbringen, dass die Teilnehmerinnen und Teilnehmer das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete Fragestellungen in der Lage sind.
+<sup>1</sup> Im Lehrgang sind ein Leistungsnachweis oder eine Kombination von Leistungsnachweisen zu erbringen. Damit ist der Nachweis zu erbringen, dass die Teilnehmerinnen und Teilnehmer das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete Fragestellungen in der Lage sind. \*
 
 <sup>2</sup> Der Prüfungsstoff setzt sich aus der bis zum Prüfungstag unterrichteten Materie zusammen.
 
-###### § 12 Art der Prüfung
+###### § 12 Arten \*
 
-<sup>1</sup> Die Prüfung wird schriftlich abgelegt. Einzelheiten regelt die Wegleitung.
+<sup>1</sup> Es können die folgenden Leistungsnachweise erfolgen: \*
 
-<sup>2</sup> Als Hilfsmittel sind amtliche Ausgaben von Gesetzen, Verordnungen oder Reglementen zugelassen. Die Studienleitung kann weitere Unterlagen für zulässig erklären.
+- a. \* schriftliche oder mündliche Prüfungen,
+- b. \* schriftliche Arbeiten, Projektarbeiten, Präsentationen.
 
-###### § 13 Zulassung zur Prüfung
+<sup>2</sup> Einzelheiten regelt die Wegleitung. Sie ist vom Vorstand des Vereins Staatsanwaltsakademie zu erlassen. \*
 
-<sup>1</sup> Zur Prüfung werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben.
+###### § 13 Zulassung und Anmeldung \*
 
-###### § 14 Bestehen, Nichtbestehen und Wiederholen der Schlussprüfung
+<sup>1</sup> Zu den Leistungsnachweisen werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben. \*
 
-<sup>1</sup> Der Lehrgang ist mit Bestehen der Schlussprüfung erfolgreich absolviert (passed/failed). Die Prüfungsergebnisse werden den Absolventinnen und Absolventen schriftlich mitgeteilt.
+###### § 13a \* Unkorrektheiten bei Prüfungen
 
-<sup>2</sup> Bei Nichtbestehen der Schlussprüfung kann sie einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2.
+<sup>1</sup> Es ist unzulässig, während einer Prüfung
+
+- a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
+- b. mit anderen Personen Informationen auszutauschen,
+- c. die Ruhe im Raum absichtlich zu stören.
+
+<sup>2</sup> Im Fall von Unkorrektheiten kann auf failed in der betreffenden Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
+
+###### § 13b \* Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen
+
+<sup>1</sup> Es ist unzulässig, bei schriftlichen Arbeiten und Präsentationen
+
+- a. die fachliche Mithilfe von Drittpersonen in Anspruch zu nehmen,
+- b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate). Es gelten die universitären und fakultären Bestimmungen zu Plagiaten und unredlichem Verhalten in der Wissenschaft.
+
+<sup>2</sup> Im Fall von Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen kann auf failed erkannt werden. Die Studienleitung entscheidet nach Anhören der fehlbaren Person.
+
+<sup>3</sup> Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten richtet sich nach § 19 des Statuts der Universität Luzern.
+
+###### § 14 Bestehen, Nichtbestehen und Wiederholen von Leistungsnachweisen \*
+
+<sup>1</sup> Der Lehrgang ist mit Bestehen der Leistungsnachweise erfolgreich absolviert (passed/failed). Die Ergebnisse werden den Absolventinnen und Absolventen schriftlich mitgeteilt. \*
+
+<sup>2</sup> Bei Nichtbestehen können die Leistungsnachweise einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Abnahme der Leistungsnachweise des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2. \*
 
 <sup>3</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die besuchten Kurse.
 
-<sup>4</sup> Teilnehmerinnen und Teilnehmer, deren Schlussprüfung als ungenügend bewertet wird, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
+<sup>4</sup> Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise insgesamt als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen. \*
 
 <sup>5</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
 
 ###### § 15 Verhinderung
 
-<sup>1</sup> Wer ohne wichtigen Grund der Schlussprüfung fernbleibt, hat sie nicht bestanden.
+<sup>1</sup> Wer ohne wichtigen Grund die Leistungsnachweise nicht erbringt, hat den Lehrgang nicht bestanden. \*
 
-<sup>2</sup> Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen.
+<sup>2</sup> Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes schriftliches Gesuch um Nachholung des Leistungsnachweises einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen. \*
 
-<sup>3</sup> Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für die Prüfung fest. Sie findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt. Der Stoffumfang richtet sich nach § 11 Absatz 2.
+<sup>3</sup> Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für die Erbringung der Leistungsnachweise fest. Die Abnahme findet in der Regel im Rahmen der ordentlichen Abnahme der Leistungsnachweise des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2. \*
 
 ###### § 16 Ausstellung und Verleihung der Abschlussausweise
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 12 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Wirtschaftsstrafrecht der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Competence Center Forensik und Wirtschaftskriminalistik (CCFW) ausgestellt.
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 12 ECTS- Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in Wirtschaftsstrafrecht der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Staatsanwaltsakademie ausgestellt. \*
 
-<sup>2</sup> Der Abschlussausweis enthält die Unterschriften des Dekans oder der Dekanin und des Rektors oder der Rektorin.
+<sup>2</sup> Die Diplomurkunde enthält die Unterschriften der Dekanin oder des Dekans sowie der Leitenden Direktorin oder des Leitenden Direktors des Vereins Staatsanwaltsakademie. \*
 
 ###### § 17 Qualitätssichernde Massnahmen
 
@@ -169,11 +193,13 @@ beschliesst:
 - c. Die Dozierenden werden evaluiert.
 - d. Die Schlussprüfung wird evaluiert.
 
+<sup>2</sup> Die Studienleitung erstattet dem Vorstand des Vereins Staatsanwaltsakademie nach Abschluss des Studiengangs Bericht über die Ergebnisse der qualitätssichernden Massnahmen. \*
+
 # 5 Kosten des Lehrgangs
 
 ###### § 18 Höhe
 
-<sup>1</sup> Die Kursgelder für den Lehrgang werden vom Direktorium in Absprache mit dem Vorstand des Vereins CCFW auf Vorschlag der Geschäftsleitung festgelegt; die Genehmigung durch den Rektor oder die Rektorin bleibt vorbehalten. Sie werden mit der jeweiligen Ausschreibung veröffentlicht.
+<sup>1</sup> Die Kursgelder für den Lehrgang werden von der Rektorin oder vom Rektor auf Antrag des Direktoriums auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie festgelegt. Sie werden mit der jeweiligen Ausschreibung veröffentlicht. \*
 
 <sup>2</sup> Die Kursgelder decken die Kosten für den Besuch der einzelnen Kurse, die Kursunterlagen und die von der Kursleitung abgegebene Literatur.
 
@@ -187,24 +213,21 @@ beschliesst:
 
 <sup>1</sup> Die Kursgelder und Gebühren sind im Voraus zahlbar.
 
-<sup>2</sup> Die Studienleitung setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen.
+<sup>2</sup> Die Universität Luzern setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen. \*
 
 # 6 Sonstiges
 
-###### § 20 Entschädigung der Dozierenden
+###### § 20 Entschädigung der Dozierenden usw. \*
 
-<sup>1</sup> Die Entschädigung der Dozierenden wird in der Wegleitung geregelt.
+<sup>1</sup> Die Entschädigung der Dozierenden usw. wird in der Wegleitung geregelt. \*
 
-###### § 21 Verteilung eines Überschusses
+###### § 21 Verweis auf die Leistungsvereinbarung \*
 
-<sup>1</sup> Ein Überschuss ist vorhanden, wenn die Kosten (inkl. Strukturkosten der Zentralen Dienste) mehr als gedeckt sind.
+<sup>1</sup> Weiteres ist in der Leistungsvereinbarung zwischen der Universität Luzern, der Rechtswissenschaftlichen Fakultät sowie dem Verein Staatsanwaltsakademie vom 30. März 2020 beziehungsweise in der aktuell gültigen Nachfolgevereinbarung geregelt. \*
 
-<sup>2</sup> Vom Überschuss werden 25 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziffer 9 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke. Der Rest wird folgendermassen aufgeteilt:
+<sup>2</sup> … \*
 
-- a. 20 Prozent für die Fakultät,
-- b. 80 Prozent zur Verfügung der Staatsanwaltsakademie; dieser Betrag ist für die in Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke zu verwenden.
-
-<sup>3</sup> Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt wird.
+<sup>3</sup> … \*
 
 # 7 Schlussbestimmungen
 
@@ -225,12 +248,76 @@ G 2013 372
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 26.06.2013 | 01.01.2014 | Erstfassung | G 2013 372 |
+| § 2 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 3 Abs. 5 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 5 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 6 Abs. 1 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-087 |
+| § 11 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 12 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-087 |
+| § 12 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 12 Abs. 1, a. | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-087 |
+| § 12 Abs. 1, b. | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-087 |
+| § 12 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 13 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-087 |
+| § 13 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 13a | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-087 |
+| § 13b | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-087 |
+| § 14 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-087 |
+| § 14 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 14 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 14 Abs. 4 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 15 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 15 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 15 Abs. 3 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 16 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 16 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 17 Abs. 2 | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-087 |
+| § 18 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 19 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 20 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-087 |
+| § 20 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 21 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-087 |
+| § 21 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-087 |
+| § 21 Abs. 2 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-087 |
+| § 21 Abs. 3 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-087 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 26.06.2013 | 01.01.2014 | Erlass | Erstfassung | G 2013 372 |
+| 22.10.2020 | 01.11.2020 | § 2 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 3 Abs. 5 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 5 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 6 Abs. 1 | aufgehoben | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 11 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 12 | Titel geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1, a. | eingefügt | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1, b. | eingefügt | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 13 | Titel geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 13 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 13a | eingefügt | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 13b | eingefügt | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 14 | Titel geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 4 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 3 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 16 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 16 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 17 Abs. 2 | eingefügt | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 18 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 19 Abs. 2 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 20 | Titel geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 20 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 21 | Titel geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 1 | geändert | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 2 | aufgehoben | G 2020-087 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 3 | aufgehoben | G 2020-087 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 40
