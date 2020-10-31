@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.212"
 title: "Verordnung über das Geschäftsreglement für die Regionalkonferenzen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130943/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23276"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über das Geschäftsreglement für die Regionalkonferenzen (RKGV)
-vom 24.10.2007 (Stand 01.01.2013)
+vom 24.10.2007 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 Absatz 4 des Gemeindegesetzes vom 16. März 1998
@@ -58,7 +58,7 @@ Allgemeines
 1
 Die Regionalkonferenz dient der wirkungsvollen Erfüllung der Aufgaben der
 beteiligten Gemeinden und der gemeinsamen verbindlichen Beschlussfassung
-in regionalen Angelegenheiten, die ihr der Kanton oder die Gemeinden übertra gen haben.
+in regionalen Angelegenheiten, die ihr der Kanton oder die Gemeinden übertragen haben.
 2
 
 Sie kann die Zusammenarbeit der Gemeinden in weiteren Aufgabenbereichen
@@ -900,8 +900,8 @@ Die Regionalkonferenz plant und führt ihren Finanzhaushalt nach den für die
 Gemeinden geltenden Vorschriften.
 2
 
-Der Kontenplan richtet sich nach der Verordnung der Justiz-, Gemeinde- und
-Kirchendirektion. *
+Der Kontenplan richtet sich nach der Verordnung der Direktion für Inneres
+und Justiz. *
 Art. 48
 Rechnungswesen
 1
@@ -1033,6 +1033,7 @@ Beschluss
 17.10.2012
 17.10.2012
 17.10.2012
+02.09.2020
 
 Inkrafttreten
 01.01.2008
@@ -1059,6 +1060,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 
 Element
 Erlass
@@ -1085,6 +1087,7 @@ Art. 29 Abs. 1, g
 Art. 34 Abs. 3, c
 Art. 47 Abs. 2
 Art. 49 Abs. 2
+Art. 47 Abs. 2
 
 Änderung
 Erstfassung
@@ -1107,6 +1110,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1137,6 +1141,7 @@ BAG-Fundstelle
 12-94
 12-94
 12-94
+20-091
 
 170.212
 
@@ -1162,6 +1167,7 @@ Art. 34 Abs. 1, d
 Art. 34 Abs. 1, e
 Art. 34 Abs. 2
 Art. 34 Abs. 3, c
+Art. 47 Abs. 2
 Art. 47 Abs. 2
 Art. 49 Abs. 2
 Art. 51 Abs. 2
@@ -1189,6 +1195,7 @@ Beschluss
 25.08.2010
 17.10.2012
 17.10.2012
+02.09.2020
 17.10.2012
 25.08.2010
 25.08.2010
@@ -1215,6 +1222,7 @@ Inkrafttreten
 01.11.2010
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
 01.11.2010
 01.11.2010
@@ -1246,6 +1254,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 BAG-Fundstelle
 07-120
@@ -1267,6 +1276,7 @@ BAG-Fundstelle
 10-68
 12-94
 12-94
+20-091
 12-94
 10-68
 10-68
