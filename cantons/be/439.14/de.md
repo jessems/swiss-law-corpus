@@ -3,104 +3,68 @@ jurisdiction: "BE"
 number: "439.14"
 title: "Grossratsbeschluss betreffend den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/113019/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242533/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20907"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Grossratsbeschluss betreffend den Beitritt zum Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009)
 
-439.14
-
-Grossratsbeschluss
-betreffend den Beitritt zum Regionalen Schulabkommen über die
-gegenseitige Aufnahme von Auszubildenden und Ausrichtung von
-Beiträgen (RSA 2009)
-vom 27.01.2009 (Stand 01.08.2009)
+vom 27.01.2009 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung 1)
+
+gestützt auf Artikel 74 Absatz 2 der Kantonsverfassung[^1]
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt dem unter der BSG-Nummer 439.14-1 veröffentlichten
-Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007
-bei.
-Art. 2
-1
-Der Regierungsrat wird ermächtigt, dem Beitritt von weiteren Kantonen zum
-RSA 2009 gemäss Artikel 16 Absatz 3 zuzustimmen.
-Art. 3
-1
-Der Kanton Bern wird in der Konferenz der Abkommenskantone gemäss Artikel 12 durch die Erziehungsdirektorin oder den Erziehungsdirektor vertreten.
-Art. 4
-1
-Die Erziehungsdirektion wird ermächtigt, die Zahlungsbereitschaft gemäss Artikel 6 Absatz 2 zu erklären.
-Art. 5
-1
-Der Regierungsrat wird ermächtigt, das RSA 2009 gemäss Artikel 18 zu kündigen.
 
-1)
+###### Art. 1
 
-BSG 101.1
-* Änderungstabellen am Schluss des Erlasses
-09-67
+<sup>1</sup> Der Kanton Bern tritt dem unter der BSG-Nummer 439.14-1 veröffentlichten Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen (RSA 2009) vom 23. November 2007 bei.
 
-439.14
+###### Art. 2
 
-2
+<sup>1</sup> Der Regierungsrat wird ermächtigt, dem Beitritt von weiteren Kantonen zum RSA 2009 gemäss Artikel 16 Absatz 3 zuzustimmen.
 
-Art. 6
-1
-Dieser Beschluss tritt am 1. August 2009 in Kraft.
-Art. 7
-1
-Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+###### Art. 3
 
-Bern, 27. Januar 2009
+<sup>1</sup> Der Kanton Bern wird in der Konferenz der Abkommenskantone gemäss Artikel 12 durch die Bildungs- und Kulturdirektorin oder den Bildungs- und Kulturdirektor vertreten. \*
 
-Im Namen des Grossen Rates
-Die Präsidentin: Loosli-Amstutz
-Der Staatsschreiber: Nuspliger
+###### Art. 4
 
-3
+<sup>1</sup> Die Bildungs- und Kulturdirektion wird ermächtigt, die Zahlungsbereitschaft gemäss Artikel 6 Absatz 2 zu erklären. \*
 
-439.14
+###### Art. 5
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, das RSA 2009 gemäss Artikel 18 zu kündigen.
+
+###### Art. 6
+
+<sup>1</sup> Dieser Beschluss tritt am 1. August 2009 in Kraft.
+
+###### Art. 7
+
+<sup>1</sup> Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+
+Bern, 27. Januar 2009 Im Namen des Grossen Rates Die Präsidentin: Loosli-Amstutz Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-27.01.2009
 
-Inkrafttreten
-01.08.2009
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-09-67
-
-439.14
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 27.01.2009 | 01.08.2009 | Erlass | Erstfassung | 09-67 |
+| 16.09.2020 | 01.11.2020 | Art. 3 Abs. 1 | geändert | 20-098 |
+| 16.09.2020 | 01.11.2020 | Art. 4 Abs. 1 | geändert | 20-098 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-27.01.2009
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.2009 | 01.08.2009 | Erstfassung | 09-67 |
+| Art. 3 Abs. 1 | 16.09.2020 | 01.11.2020 | geändert | 20-098 |
+| Art. 4 Abs. 1 | 16.09.2020 | 01.11.2020 | geändert | 20-098 |
 
-Inkrafttreten
-01.08.2009
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-09-67
+[^1]: BSG 101.1
