@@ -3,99 +3,60 @@ jurisdiction: "BE"
 number: "439.175"
 title: "Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV)"
 lang: "de"
-version: "2014-10-01"
-source: "https://www.lexfind.ch/tolv/133666/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242475/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23842"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Regierungsratsbeschluss betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV)
 
-439.175
-
-Regierungsratsbeschluss
-betreffend den Beitritt zur Interkantonalen Vereinbarung über die Beiträge
-an die Bildungsgänge der höheren Fachschulen (HFSV)
-vom 03.09.2014 (Stand 01.10.2014)
+vom 03.09.2014 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 88 Absatz 4 der Verfassung des Kantons Bern vom 6. Juni
-1993 (KV 1)) und Artikel 54 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG 2)),auf Antrag der Erziehungsdirektion,
+
+gestützt auf Artikel 88 Absatz 4 der Verfassung des Kantons Bern vom 6. Juni 1993 (KV [^1]) und Artikel 54 des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG [^2]),auf Antrag der Erziehungsdirektion,
+
 beschliesst:
-Art. 1
-1
-Der Kanton Bern tritt der unter der BSG-Nummer 439.175-1 veröffentlichten
-interkantonalen Vereinbarung vom 22. März 2012 über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) bei.
-Art. 2
-1
-Die Zuständigkeit für den Abschluss von Leistungsvereinbarungen gemäss
-Artikel 3 Absatz 1 Buchstabe b richtet sich nach der Gesetzgebung über die
-Berufsbildung, die Weiterbildung und die Berufsberatung.
-Art. 3
-1
-Die Erziehungsdirektion wird ermächtigt, die Bildungsgänge gemäss Artikel 4
-Absatz 1 zu melden.
-Art. 4
-1
-Die Erziehungsdirektion bewilligt die entsprechenden Ausgaben.
-Art. 5
-1
-Dieser Beschluss tritt am 1. Oktober 2014 in Kraft. Er ist in Anwendung der
-Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 3) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
-1)
 
-BSG 101.1
-BSG 435.11
-3)
-BSG 103.1
-* Änderungstabellen am Schluss des Erlasses
-14-78
-2)
+###### Art. 1
 
-439.175
-Bern, 3. September 2014
+<sup>1</sup> Der Kanton Bern tritt der unter der BSG-Nummer 439.175-1 veröffentlichten interkantonalen Vereinbarung vom 22. März 2012 über Beiträge an die Bildungsgänge der höheren Fachschulen (HFSV) bei.
 
-2
-Im Namen des Regierungsrates
-Die Präsidentin: Egger-Jenzer
-Der Staatsschreiber: Auer
+###### Art. 2
 
-3
+<sup>1</sup> Die Zuständigkeit für den Abschluss von Leistungsvereinbarungen gemäss Artikel 3 Absatz 1 Buchstabe b richtet sich nach der Gesetzgebung über die Berufsbildung, die Weiterbildung und die Berufsberatung.
 
-439.175
+###### Art. 3
+
+<sup>1</sup> Die Bildungs- und Kulturdirektion wird ermächtigt, die Bildungsgänge gemäss Artikel 4 Absatz 1 zu melden. \*
+
+###### Art. 4
+
+<sup>1</sup> Die Bildungs- und Kulturdirektion bewilligt die entsprechenden Ausgaben. \*
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt am 1. Oktober 2014 in Kraft. Er ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993[^3] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+
+Bern, 3. September 2014 Im Namen des Regierungsrates Die Präsidentin: Egger-Jenzer Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-03.09.2014
 
-Inkrafttreten
-01.10.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-14-78
-
-439.175
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 03.09.2014 | 01.10.2014 | Erlass | Erstfassung | 14-78 |
+| 16.09.2020 | 01.11.2020 | Art. 3 Abs. 1 | geändert | 20-098 |
+| 16.09.2020 | 01.11.2020 | Art. 4 Abs. 1 | geändert | 20-098 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-03.09.2014
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.09.2014 | 01.10.2014 | Erstfassung | 14-78 |
+| Art. 3 Abs. 1 | 16.09.2020 | 01.11.2020 | geändert | 20-098 |
+| Art. 4 Abs. 1 | 16.09.2020 | 01.11.2020 | geändert | 20-098 |
 
-Inkrafttreten
-01.10.2014
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-14-78
+[^1]: BSG 101.1
+[^2]: BSG 435.11
+[^3]: BSG 103.1
