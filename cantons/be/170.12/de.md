@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.12"
 title: "Gesetz zur Förderung von Gemeindezusammenschlüssen"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/122789/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242298/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22120"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 zur Förderung von Gemeindezusammenschlüssen
 (Gemeindefusionsgesetz, GFG)
-vom 25.11.2004 (Stand 01.01.2017)
+vom 25.11.2004 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -52,12 +52,9 @@ Gewährung der Finanzhilfe an Einwohnergemeinden und gemischte Gemeinden
 1. Voraussetzungen *
 1
 Die Finanzhilfe kann auf Gesuch hin gewährt werden, wenn
-a*
-b*
+a * der Gemeindezusammenschluss vollzogen ist
+b * die neue Gemeinde eine Wohnbevölkerung von mindestens 1000 Personen zählt,
 c
-
-der Gemeindezusammenschluss vollzogen ist
-die neue Gemeinde eine Wohnbevölkerung von mindestens 1000 Personen zählt,
 die erforderlichen Finanzmittel (Art. 8) zur Verfügung stehen.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -98,8 +95,8 @@ um 0.1.
 Art. 7 *
 5. Aufeinanderfolgende Zusammenschlüsse
 1
-Bei aufeinanderfolgenden Zusammenschlüssen wird die Wohnbevölkerung jener Gemeinden, die bei einem früheren Zusammenschluss bereits eine Finanzhilfe erhalten haben, bei der Berechnung der neuen Finanzhilfe nicht berücksichtigt, sofern der frühere Zusammenschluss weniger als drei Jahre zurück
-liegt.
+Bei aufeinanderfolgenden Zusammenschlüssen wird die Wohnbevölkerung
+jener Gemeinden, die bei einem früheren Zusammenschluss bereits eine Finanzhilfe erhalten haben, bei der Berechnung der neuen Finanzhilfe nicht berücksichtigt, sofern der frühere Zusammenschluss weniger als drei Jahre zurück liegt.
 Art. 7a *
 
 Gewährung der Finanzhilfe und von projektbezogenen Zuschüssen an Kirchgemeinden
@@ -111,8 +108,9 @@ b
 der Zusammenschluss vollzogen ist und
 die erforderlichen Finanzmittel (Art. 8) zur Verfügung stehen.
 2
-Bei der Berechnung der Finanzhilfe nach Absatz 1 berücksichtigt die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion die finanzielle Situation
-und die Anzahl Angehöriger der am Zusammenschluss beteiligten Kirchgemeinden. Das Verfahren richtet sich nach Artikel 9.
+Bei der Berechnung der Finanzhilfe nach Absatz 1 berücksichtigt die zuständige Stelle der Direktion für Inneres und Justiz die finanzielle Situation und die
+Anzahl Angehöriger der am Zusammenschluss beteiligten Kirchgemeinden.
+Das Verfahren richtet sich nach Artikel 9. *
 
 3
 
@@ -136,21 +134,17 @@ Lasten der Erfolgsrechnung. *
 Art. 9
 Verfahren und Zuständigkeiten
 1
-Gemeinden, die sich zusammenschliessen wollen, unterbreiten der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion gemeinsam ein Gesuch
-um Finanzhilfe.
+Gemeinden, die sich zusammenschliessen wollen, unterbreiten der zuständigen Stelle der Direktion für Inneres und Justiz gemeinsam ein Gesuch um Finanzhilfe. *
 2
 
 Die beteiligten Gemeinden werden über die Höhe der zu erwartenden Finanzhilfe informiert.
 3
 
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion bewilligt
-die Finanzhilfe an die neue Gemeinde im Rahmen der vom Regierungsrat und
-vom Grossen Rat bereitgestellten Mittel. *
+Die zuständige Stelle der Direktion für Inneres und Justiz bewilligt die Finanzhilfe an die neue Gemeinde im Rahmen der vom Regierungsrat und vom
+Grossen Rat bereitgestellten Mittel. *
 4
 
-Die Verfügung nach Absatz 3 kann mit Beschwerde bei der Justiz-,
-Gemeinde- und Kirchendirektion angefochten werden. Deren Entscheid ist
-kantonal letztinstanzlich. *
+Die Verfügung nach Absatz 3 kann mit Beschwerde bei der Direktion für Inneres und Justiz angefochten werden. Deren Entscheid ist kantonal letztinstanzlich. *
 Art. 10
 Übergangsbestimmungen
 1
@@ -215,6 +209,10 @@ Beschluss
 23.09.2012
 23.09.2012
 28.11.2013
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.06.2005
@@ -237,6 +235,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -259,6 +261,10 @@ Art. 7a
 Art. 9 Abs. 3
 Art. 12
 Art. 8 Abs. 2
+Art. 7a Abs. 2
+Art. 9 Abs. 1
+Art. 9 Abs. 3
+Art. 9 Abs. 4
 
 Änderung
 Erstfassung
@@ -280,6 +286,10 @@ geändert
 eingefügt
 geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -303,6 +313,10 @@ BAG-Fundstelle
 12-83
 12-83
 14-88
+20-091
+20-091
+20-091
+20-091
 
 170.12
 
@@ -324,8 +338,12 @@ Art. 5
 Art. 6
 Art. 7
 Art. 7a
+Art. 7a Abs. 2
 Art. 8 Abs. 2
+Art. 9 Abs. 1
 Art. 9 Abs. 3
+Art. 9 Abs. 3
+Art. 9 Abs. 4
 Art. 9 Abs. 4
 Art. 9 Abs. 4
 Art. 10 Abs. 2
@@ -346,10 +364,14 @@ Beschluss
 23.09.2012
 23.09.2012
 23.09.2012
+02.09.2020
 28.11.2013
+02.09.2020
 23.09.2012
+02.09.2020
 10.04.2008
 29.10.2008
+02.09.2020
 24.03.2010
 23.09.2012
 
@@ -368,10 +390,14 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2017
+01.11.2020
 01.01.2013
+01.11.2020
 01.01.2009
 01.01.2009
+01.11.2020
 01.11.2010
 01.01.2013
 
@@ -394,6 +420,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 
@@ -412,9 +442,13 @@ BAG-Fundstelle
 12-83
 12-83
 12-83
+20-091
 14-88
+20-091
 12-83
+20-091
 08-109
 08-123
+20-091
 10-75
 12-83
