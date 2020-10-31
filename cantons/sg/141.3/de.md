@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/80041/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191837/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. August 2019)
+vom 7. Dezember 1951 (Stand 1. November 2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -159,7 +159,7 @@ i) …
 k) Konsulate;
 l) Statistik;
 m)* Konsumkredit;4
-n)* Lotterien.
+n)* Geldspielgesetzgebung.
 Art. 22*
 
 Departement des Innern
@@ -512,6 +512,7 @@ Art. 20
 Art. 21
 Art. 21, Abs. 1, m)
 Art. 21, Abs. 1, n)
+Art. 21, Abs. 1, n)
 Art. 22
 Art. 22
 Art. 22
@@ -524,7 +525,6 @@ Art. 23bis
 Art. 24
 Art. 24, Abs. 1, f)
 Art. 24, Abs. 1, l)
-Art. 25
 
 10
 
@@ -560,6 +560,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -568,7 +569,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
 GS 20, 74
@@ -598,6 +598,7 @@ GS 20, 74
 42–101
 2017-023
 2017-023
+2020-067
 46–8
 48–47
 48–38
@@ -610,7 +611,6 @@ GS 20, 74
 42–101
 2016-055
 2017-023
-42–101
 
 Erlassdatum
 07.12.1951
@@ -640,6 +640,7 @@ Erlassdatum
 30.10.2007
 14.03.2017
 14.03.2017
+25.08.2020
 14.12.2010
 11.12.2012
 11.12.2012
@@ -652,7 +653,6 @@ Erlassdatum
 30.10.2007
 17.05.2016
 14.03.2017
-30.10.2007
 
 Vollzugsbeginn
 01.01.1952
@@ -682,6 +682,7 @@ keine Angabe
 keine Angabe
 01.04.2017
 01.04.2017
+01.11.2020
 keine Angabe
 01.01.2013
 01.01.2013
@@ -694,10 +695,10 @@ keine Angabe
 keine Angabe
 01.06.2016
 01.04.2017
-keine Angabe
 
 141.3
 Bestimmung
+Art. 25
 Art. 25, Abs. 1, e)
 Art. 25, Abs. 1, o)
 Art. 25, Abs. 1, p)
@@ -722,6 +723,7 @@ Art. 37
 Änderungstyp
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -742,6 +744,7 @@ eingefügt
 aufgehoben
 
 nGS-Fundstelle
+42–101
 2016-033
 2016-033
 2016-033
@@ -764,6 +767,7 @@ nGS-Fundstelle
 32-38
 
 Erlassdatum
+30.10.2007
 15.12.2015
 15.12.2015
 15.12.2015
@@ -786,6 +790,7 @@ Erlassdatum
 05.05.1997
 
 Vollzugsbeginn
+keine Angabe
 01.02.2016
 01.02.2016
 01.02.2016
@@ -826,13 +831,11 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
 
 nGS-Fundstelle
 GS 20, 74
 7, 57
 9, 881
-32–38
 32–38
 32–38
 32–38
@@ -869,11 +872,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -911,12 +912,12 @@ Art. 12
 Art. 13
 Art. 14
 Art. 15
-Art. 16
 
 11
 
 141.3
 Erlassdatum
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -958,10 +959,12 @@ Erlassdatum
 04.04.2017
 05.12.2017
 18.06.2019
+25.08.2020
 
 12
 
 Vollzugsbeginn
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1003,8 +1006,10 @@ keine Angabe
 01.01.2018
 01.01.2018
 01.08.2019
+01.11.2020
 
 Bestimmung
+Art. 16
 Art. 17
 Art. 18
 Art. 19
@@ -1046,6 +1051,7 @@ Art. 24, Abs. 1, l)
 Art. 35, Abs. 1, fbis)
 Art. 22, Abs. 1, gsexies)
 Art. 22, Abs. 1, l)
+Art. 21, Abs. 1, n)
 
 Änderungstyp
 aufgehoben
@@ -1057,6 +1063,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1088,9 +1095,11 @@ eingefügt
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 
 nGS-Fundstelle
+32–38
 32–38
 32–38
 32–38
@@ -1116,8 +1125,8 @@ nGS-Fundstelle
 46–46
 46–8
 46–95
-48–47
 48–38
+48–47
 2014-045
 2014-045
 2016-033
@@ -1132,3 +1141,8 @@ nGS-Fundstelle
 2017-054
 2018-017
 2019-048
+2020-067
+
+141.3
+
+13
