@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133358/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und
 Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden
 anfallenden Aufwendungen (ZAV)
-vom 19.09.2012 (Stand 01.01.2018)
+vom 19.09.2012 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf die Artikel 22 Absatz 4, 35 Absatz 4 und Artikel 75 des Gesetzes
@@ -64,7 +64,7 @@ folgenden Aufgaben:
 a
 
 Durchführen von Sachverhaltsabklärungen im Kindesschutz nach Artikel
-307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB) 1), im Bereich der gesetzlichen Massnahmen für urteilsunfähige Personen nach Artikel 374 ff.
+307 ff. des Schweizerischen Zivilgesetzbuchs (ZGB)1), im Bereich der gesetzlichen Massnahmen für urteilsunfähige Personen nach Artikel 374 ff.
 ZGB und im Hinblick auf behördliche Massnahmen für Erwachsene gemäss Artikel 388 ff. ZGB,
 b
 Führen von Beistandschaften und Vormundschaften für Minderjährige sowie von Beistandschaften für Erwachsene,
@@ -177,7 +177,7 @@ i * einmalig 666 Franken für die Ernennung einer privaten Beiständin oder eine
 k * jährlich 666 Franken für jede private Beiständin oder jeden privaten Beistand, soweit der Sozialdienst für diese oder diesen mindestens zweimal
 beratend oder begleitend tätig geworden ist,
 l * 333 Franken, soweit der kommunale Dienst im Auftrag der privaten Beiständin oder des privaten Beistands die Rechnungsführung übernommen
-hat (Art. 6 Abs. 2).
+hat (Art. 6 Abs. 2),
 m * 630 Franken für die Erfüllung von Aufgaben gemäss Artikel 3 Absatz 1
 Buchstabe o.
 2
@@ -200,8 +200,9 @@ Die Zahl der von den kommunalen Diensten geführten Beistandschaften und
 Vormundschaften (Abs. 1 Bst. c und d) wird durch Zählung der laufenden Mandate an einem Stichtag festgelegt. Legt das Kantonale Jugendamt (KJA) keinen Stichtag fest, wird die Zahl der Beistandschaften und Vormundschaften jeweils per 31. Dezember erhoben. *
 5
 
-Die Justiz-, Gemeinde- und Kirchendirektion passt die Pauschalen gemäss
-Absatz 1 jährlich dem für das Kantonspersonal beschlossenen Lohnsummenwachstum an. *
+Die Direktion für Inneres und Justiz passt die Pauschalen gemäss Absatz 1
+jährlich dem für das Kantonspersonal beschlossenen Lohnsummenwachstum
+an. *
 Art. 8
 Festlegung der Abgeltung *
 1
@@ -246,19 +247,11 @@ Die Entschädigung für die Besoldungsaufwendungen für Praktikantinnen und
 Praktikanten richtet sich nach Artikel 35 der Verordnung vom 24. Oktober 2001
 über die öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV)1). Die dem Kanton
 entstehenden Kosten werden zwischen den beteiligten Direktionen hälftig aufgeteilt. *
-2
+2–3
 
 …*
 
-3
-
-…*
-
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
@@ -291,7 +284,8 @@ Art. 16
 Budgetverantwortung
 1
 Die den Gemeinden gestützt auf diese Verordnung ausgerichteten Beträge
-belasten die Laufende Rechnung der Justiz-, Gemeinde- und Kirchendirektion.
+belasten die Laufende Rechnung der Direktion für Inneres und Justiz. *
+
 1)
 
 BSG 860.111
@@ -311,9 +305,8 @@ anfallen.
 
 Die Entschädigung erfolgt gestützt auf Artikel 7. *
 
-a* …
-b* …
 3
+
 Die Aufwendungen sind der burgerlichen KESB in Rechnung zu stellen.
 
 5 Übergangs- und Schlussbestimmungen
@@ -621,6 +614,9 @@ Beschluss
 18.10.2017
 18.10.2017
 18.10.2017
+02.09.2020
+02.09.2020
+02.09.2020
 
 10
 Inkrafttreten
@@ -646,6 +642,9 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 13 Abs. 2
@@ -670,6 +669,9 @@ Art. 17 Abs. 2, a
 Art. 17 Abs. 2, b
 Titel T2
 Art. T2-1
+Art. 7 Abs. 1, l
+Art. 7 Abs. 5
+Art. 16 Abs. 1
 
 Änderung
 geändert
@@ -694,6 +696,9 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 16-062
@@ -718,6 +723,9 @@ BAG-Fundstelle
 17-051
 17-051
 17-051
+20-088
+20-088
+20-088
 
 11
 
@@ -756,17 +764,17 @@ Art. 7 Abs. 1, k
 Art. 7 Abs. 1, k
 Art. 7 Abs. 1, l
 Art. 7 Abs. 1, l
+Art. 7 Abs. 1, l
 Art. 7 Abs. 1, m
 Art. 7 Abs. 1, m
 Art. 7 Abs. 2
 Art. 7 Abs. 3
 Art. 7 Abs. 4
 Art. 7 Abs. 5
+Art. 7 Abs. 5
 Art. 8
 Art. 8 Abs. 1
 Art. 8 Abs. 2
-Art. 8 Abs. 3
-Art. 8 Abs. 4
 
 Beschluss
 19.09.2012
@@ -800,14 +808,14 @@ Beschluss
 18.10.2017
 19.10.2016
 18.10.2017
+02.09.2020
 19.10.2016
 18.10.2017
 19.10.2016
 19.10.2016
 19.10.2016
 19.10.2016
-19.10.2016
-19.10.2016
+02.09.2020
 19.10.2016
 19.10.2016
 19.10.2016
@@ -844,14 +852,14 @@ Inkrafttreten
 01.01.2018
 01.01.2017
 01.01.2018
+01.11.2020
 01.01.2017
 01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
+01.11.2020
 01.01.2017
 01.01.2017
 01.01.2017
@@ -888,17 +896,17 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 Titel geändert
 geändert
 geändert
-eingefügt
-eingefügt
 
 BAG-Fundstelle
 12-78
@@ -932,20 +940,22 @@ BAG-Fundstelle
 17-051
 16-062
 17-051
+20-088
 16-062
 17-051
 16-062
 16-062
 16-062
 16-062
-16-062
-16-062
+20-088
 16-062
 16-062
 16-062
 
 213.318
 Element
+Art. 8 Abs. 3
+Art. 8 Abs. 4
 Art. 9
 Art. 9 Abs. 1
 Art. 9 Abs. 2
@@ -961,6 +971,7 @@ Art. 13 Abs. 1
 Art. 13 Abs. 2
 Art. 13 Abs. 3
 Art. 14
+Art. 16 Abs. 1
 Art. 17 Abs. 2
 Art. 17 Abs. 2, a
 Art. 17 Abs. 2, b
@@ -986,6 +997,9 @@ Beschluss
 19.10.2016
 19.10.2016
 19.10.2016
+19.10.2016
+19.10.2016
+02.09.2020
 18.10.2017
 18.10.2017
 18.10.2017
@@ -1010,6 +1024,9 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.11.2020
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1019,6 +1036,8 @@ Inkrafttreten
 01.01.2018
 
 Änderung
+eingefügt
+eingefügt
 Titel geändert
 geändert
 geändert
@@ -1034,6 +1053,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1058,6 +1078,9 @@ BAG-Fundstelle
 16-062
 16-062
 16-062
+16-062
+16-062
+20-088
 17-051
 17-051
 17-051
