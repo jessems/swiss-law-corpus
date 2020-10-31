@@ -3,301 +3,173 @@ jurisdiction: "BE"
 number: "414.311"
 title: "Verordnung über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen"
 lang: "de"
-version: "2014-02-01"
-source: "https://www.lexfind.ch/tolv/133249/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253512/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23736"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und Hilfspfarrstellen (APHV)
 
-414.311
-
-Verordnung
-über das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarr- und
-Hilfspfarrstellen (APHV)
-vom 19.10.2011 (Stand 01.02.2014)
+vom 19.10.2011 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 2 Absatz 2 und Artikel 109 Absatz 1 des Personalgesetzes
-vom 16. September 2004 (PG)1) sowie die Artikel 30 Absatz 4, 32 Absatz 2 und
-33 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG)2),
+
+gestützt auf Artikel 2 Absatz 2 und Artikel 109 Absatz 1 des Personalgesetzes vom 16. September 2004 (PG)[^1] sowie die Artikel 30 Absatz 4, 32 Absatz 2 und 33 des Gesetzes vom 6. Mai 1945 über die bernischen Landeskirchen (Kirchengesetz, KG)[^2],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
-Gegenstand
-1
-Diese Verordnung enthält die von der Personalgesetzgebung abweichenden
-Bestimmungen für das Arbeitsverhältnis von Inhaberinnen und Inhabern von
-Pfarr- und Hilfspfarrstellen.
-Art. 2
-Anstellung mit öffentlich-rechtlichem Vertrag
-1
-Die Anstellung der vom Kanton entlöhnten Mitarbeiterinnen und Mitarbeiter
-erfolgt mit öffentlich-rechtlichem Vertrag gemäss den Bestimmungen der Personalgesetzgebung und des Kirchengesetzes.
-Art. 3
-Ausschreibung
-1
-Der Kirchgemeinderat schreibt vakante Stellen der Kirchgemeinde in kirchlichen Fachorganen aus und meldet die Ausschreibung der oder dem Beauftragten für kirchliche Angelegenheiten.
-2
+# 1 Allgemeine Bestimmungen
 
-Die oder der Beauftragte für kirchliche Angelegenheiten schreibt vakante Regional- und Spezialpfarrstellen im elektronischen Stellenmarkt des Kantons
-aus.
+###### Art. 1 Gegenstand
 
-1)
+<sup>1</sup> Diese Verordnung enthält die von der Personalgesetzgebung abweichenden Bestimmungen für das Arbeitsverhältnis von Inhaberinnen und Inhabern von Pfarr- und Hilfspfarrstellen.
 
-BSG 153.01
-BSG 410.11
-* Änderungstabellen am Schluss des Erlasses
-11-114
-2)
+###### Art. 2 Anstellung mit öffentlich-rechtlichem Vertrag
 
-414.311
+<sup>1</sup> Die Anstellung der vom Kanton entlöhnten Mitarbeiterinnen und Mitarbeiter erfolgt mit öffentlich-rechtlichem Vertrag gemäss den Bestimmungen der Personalgesetzgebung und des Kirchengesetzes.
 
-2
+###### Art. 3 Ausschreibung
 
-Art. 4
-Probezeit
-1
-Für Mitarbeiterinnen und Mitarbeiter, die mit Zustimmung der Kirchgemeindeversammlung angestellt werden oder die Dienstwohnungspflicht gemäss Artikel
-54a KG erfüllen, gilt keine Probezeit.
-2
+<sup>1</sup> Der Kirchgemeinderat schreibt vakante Stellen der Kirchgemeinde in kirchlichen Fachorganen aus und meldet die Ausschreibung der oder dem Beauftragten für kirchliche und religiöse Angelegenheiten. \*
 
-Für die übrigen, mit unbefristetem Vertrag angestellten Mitarbeiterinnen und
-Mitarbeiter gilt eine Probezeit von sechs Monaten.
-Art. 5
-Verweserschaft
-1
-Die Verweserschaft ist ein befristetes Arbeitsverhältnis gemäss Artikel 18 der
-Personalverordnung vom 18. Mai 2005 (PV)1).
-2
+<sup>2</sup> Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten schreibt vakante Regional- und Spezialpfarrstellen im elektronischen Stellenmarkt des Kantons aus. \*
 
-Die oder der Beauftragte für kirchliche Angelegenheiten ist zuständig für die
-Anstellung und Kündigung von Verweserinnen und Verwesern nach den Bestimmungen der Personalgesetzgebung.
-3
+###### Art. 4 Probezeit
 
-a
+<sup>1</sup> Für Mitarbeiterinnen und Mitarbeiter, die mit Zustimmung der Kirchgemeindeversammlung angestellt werden oder die Dienstwohnungspflicht gemäss Artikel 54a KG erfüllen, gilt keine Probezeit.
 
-b
+<sup>2</sup> Für die übrigen, mit unbefristetem Vertrag angestellten Mitarbeiterinnen und Mitarbeiter gilt eine Probezeit von sechs Monaten.
 
-Den Antrag für die Anstellung stellt
-bei einer Anstellung für eine Dauer von bis zu sechs Monaten
-1. für evangelisch-reformierte Verweserinnen und Verweser: die Regionalpfarrerin oder der Regionalpfarrer in Absprache mit der Präsidentin oder dem Präsidenten des Kirchgemeinderates
-2. für römisch-katholische Verweserinnen und Verweser: das Bischofsvikariat in Absprache mit der Präsidentin oder dem Präsidenten des
-Kirchgemeinderates
-3. für christkatholische Verweserinnen und Verweser: der Kirchgemeinderat
-bei einer Anstellung für eine Dauer von mehr als sechs Monaten: der
-Kirchgemeinderat.
+###### Art. 5 Verweserschaft
 
-Art. 6
-Kündigung durch den Kirchgemeinderat
-1
-Der Kirchgemeinderat zieht die kirchliche Oberbehörde zur Mitwirkung bei,
-wenn er einer vom Kanton entlöhnten und mit unbefristetem Vertrag angestellten Person zu kündigen beabsichtigt.
-2
+<sup>1</sup> Die Verweserschaft ist ein befristetes Arbeitsverhältnis gemäss Artikel 18 der Personalverordnung vom 18. Mai 2005 (PV)[^3].
 
-Der betroffenen Person ist vor der Kündigung die Gelegenheit einzuräumen,
-sich schriftlich zur beabsichtigten Kündigung zu äussern.
-3
+<sup>2</sup> Die oder der Beauftragte für kirchliche und religiöse Angelegenheiten ist zuständig für die Anstellung und Kündigung von Verweserinnen und Verwesern nach den Bestimmungen der Personalgesetzgebung. \*
 
-1)
+<sup>3</sup> Den Antrag für die Anstellung stellt
 
-Die Kündigungsverfügung hat eine Begründung zu enthalten.
+- a bei einer Anstellung für eine Dauer von bis zu sechs Monaten
+  - 1. \* für evangelisch-reformierte Verweserinnen und Verweser: die Regionalpfarrerin oder der Regionalpfarrer in Absprache mit der Präsidentin oder dem Präsidenten des Kirchgemeinderates,
+  - 2. \* für römisch-katholische Verweserinnen und Verweser: das Bischofsvikariat in Absprache mit der Präsidentin oder dem Präsidenten des Kirchgemeinderates,
+  - 3. \* für christkatholische Verweserinnen und Verweser: der Kirchgemeinderat,
+- b bei einer Anstellung für eine Dauer von mehr als sechs Monaten: der Kirchgemeinderat.
 
-BSG 153.011.1
+###### Art. 6 Kündigung durch den Kirchgemeinderat
 
-3
+<sup>1</sup> Der Kirchgemeinderat zieht die kirchliche Oberbehörde zur Mitwirkung bei, wenn er einer vom Kanton entlöhnten und mit unbefristetem Vertrag angestellten Person zu kündigen beabsichtigt.
 
-414.311
+<sup>2</sup> Der betroffenen Person ist vor der Kündigung die Gelegenheit einzuräumen, sich schriftlich zur beabsichtigten Kündigung zu äussern.
 
-4
+<sup>3</sup> Die Kündigungsverfügung hat eine Begründung zu enthalten.
 
-Mitarbeiterinnen und Mitarbeiter, die mit Zustimmung der Kirchgemeindeversammlung angestellt sind, können im Rahmen ihrer Stellungnahme gemäss
-Absatz 2 verlangen, dass die Kirchgemeinde der Kündigung zustimmen muss.
-Der Kirchgemeinderat darf der Kirchgemeindeversammlung die Kündigungsgründe darlegen.
-Art. 7 *
-Dienstwohnungen und Amtsräume
-1
-Mitarbeiterinnen und Mitarbeiter mit einer Dienstwohnung haben nach einer
-Kündigung des Arbeitsverhältnisses durch den Kirchgemeinderat zusätzlich zur
-ordentlichen Kündigungsfrist einen Anspruch auf eine Frist von drei Monaten
-zum Auszug aus der Dienstwohnung.
-2
+<sup>4</sup> Mitarbeiterinnen und Mitarbeiter, die mit Zustimmung der Kirchgemeindeversammlung angestellt sind, können im Rahmen ihrer Stellungnahme gemäss Absatz 2 verlangen, dass die Kirchgemeinde der Kündigung zustimmen muss. Der Kirchgemeinderat darf der Kirchgemeindeversammlung die Kündigungsgründe darlegen.
 
-Amtsräume in Privatwohnungen sind für Gemeindepfarrämter nicht zulässig.
-Es dürfen keine Entschädigungen für den dienstlichen Gebrauch von Räumen
-in Privatwohnungen von Gemeindepfarrerinnen und Gemeindepfarrern ausbezahlt werden.
-3
+###### Art. 7 \* Dienstwohnungen und Amtsräume
 
-Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion erlässt
-Richtlinien zu Dienstwohnungen und Amtsräumen.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter mit einer Dienstwohnung haben nach einer Kündigung des Arbeitsverhältnisses durch den Kirchgemeinderat zusätzlich zur ordentlichen Kündigungsfrist einen Anspruch auf eine Frist von drei Monaten zum Auszug aus der Dienstwohnung.
 
-2 Jobsharing
-Art. 8
-Grundsatz
-1
-Der Kirchgemeinderat kann Stellen im Jobsharing aufteilen.
-2
+<sup>2</sup> Amtsräume in Privatwohnungen sind für Gemeindepfarrämter nicht zulässig. Es dürfen keine Entschädigungen für den dienstlichen Gebrauch von Räumen in Privatwohnungen von Gemeindepfarrerinnen und Gemeindepfarrern ausbezahlt werden.
 
-In Kirchgemeinden mit einem Pfarrstellenanspruch bis 100 Stellenprozente
-sind Stellenaufteilungen in jedem Fall im Jobsharing vorzunehmen.
-Art. 9
-Zusatzvereinbarung
-1
-Der Kirchgemeinderat schliesst mit den Jobsharingpartnerinnen und Jobsharingpartnern eine Zusatzvereinbarung zum Anstellungsvertrag ab, in der insbesondere Arbeitszeiten, Arbeitsplatz, Aufgabenteilung mit gemeinsamer oder getrennter Verantwortung, Stellvertretung sowie Voraussetzungen zur Beendigung des Jobsharings gemäss Artikel 142 PV geregelt werden.
-2
+<sup>3</sup> Die zuständige Stelle der Direktion für Inneres und Justiz erlässt Richtlinien zu Dienstwohnungen und Amtsräumen. \*
 
-Er sendet eine Kopie der Zusatzvereinbarung an die oder den Beauftragten
-für kirchliche Angelegenheiten.
+# 2 Jobsharing
 
-414.311
+###### Art. 8 Grundsatz
 
-4
+<sup>1</sup> Der Kirchgemeinderat kann Stellen im Jobsharing aufteilen.
 
-Art. 10
-Kündigung im Jobsharing
-1
-Die Kündigung einer Jobsharingpartnerin oder eines Jobsharingpartners gilt
-als triftiger Kündigungsgrund nach Artikel 25 PG, um auch der Mitinhaberin
-oder dem Mitinhaber der Stelle zu kündigen. Die Zustimmung der Kirchgemeindeversammlung gemäss Artikel 6 Absatz 4 kann nicht verlangt werden.
-2
+<sup>2</sup> In Kirchgemeinden mit einem Pfarrstellenanspruch bis 100 Stellenprozente sind Stellenaufteilungen in jedem Fall im Jobsharing vorzunehmen.
 
-Will der Kirchgemeinderat das Arbeitsverhältnis mit der Mitinhaberin oder dem
-Mitinhaber der Stelle weiterführen, schreibt er die vakante Teilzeitstelle ordentlich aus.
-3
+###### Art. 9 Zusatzvereinbarung
 
-Will der Kirchgemeinderat das Arbeitsverhältnis mit der Mitinhaberin oder dem
-Mitinhaber der Stelle nicht weiterführen, hat er eine Kündigungsfrist von mindestens neun Monaten ab Zeitpunkt des Beschlusses einzuhalten.
+<sup>1</sup> Der Kirchgemeinderat schliesst mit den Jobsharingpartnerinnen und Jobsharingpartnern eine Zusatzvereinbarung zum Anstellungsvertrag ab, in der insbesondere Arbeitszeiten, Arbeitsplatz, Aufgabenteilung mit gemeinsamer oder getrennter Verantwortung, Stellvertretung sowie Voraussetzungen zur Beendigung des Jobsharings gemäss Artikel 142 PV geregelt werden.
 
-3 Entschädigung für Leitungsaufgaben
-Art. 11
-1
-Mitarbeiterinnen und Mitarbeiter, die vom zuständigen Organ mit einer Teamleitung beauftragt worden sind, haben bei befristeter Funktionsdauer Anspruch
-auf eine Funktionszulage in der Höhe von bis zu einer Gehaltsklasse und bei
-unbefristeter Funktionsdauer auf eine zusätzliche Gehaltsklasse.
-2
+<sup>2</sup> Er sendet eine Kopie der Zusatzvereinbarung an die oder den Beauftragten für kirchliche und religiöse Angelegenheiten. \*
 
-Pro Kirchgemeinde oder Region wird für die Teamleitung nur eine Entschädigung ausgerichtet.
-3
+###### Art. 10 Kündigung im Jobsharing
 
-Die Gewährung einer Entschädigung gemäss Absatz 1 setzt voraus:
+<sup>1</sup> Die Kündigung einer Jobsharingpartnerin oder eines Jobsharingpartners gilt als triftiger Kündigungsgrund nach Artikel 25 PG, um auch der Mitinhaberin oder dem Mitinhaber der Stelle zu kündigen. Die Zustimmung der Kirchgemeindeversammlung gemäss Artikel 6 Absatz 4 kann nicht verlangt werden.
 
-a
+<sup>2</sup> Will der Kirchgemeinderat das Arbeitsverhältnis mit der Mitinhaberin oder dem Mitinhaber der Stelle weiterführen, schreibt er die vakante Teilzeitstelle ordentlich aus.
 
-eine Teamgrösse von wenigstens sechs Personen mit einem über dem
-BVG-Minimum liegenden Beschäftigungsgrad,
-b
-eine schriftlich vereinbarte Führungsverantwortung mit Weisungskompetenzen,
-c
-eine genügende Aus- oder Weiterbildung in Personalführung.
-4
-Die kirchlichen Oberbehörden können für die Übertragung von Führungsaufgaben weitere Voraussetzungen und Qualitätsstandards festlegen.
+<sup>3</sup> Will der Kirchgemeinderat das Arbeitsverhältnis mit der Mitinhaberin oder dem Mitinhaber der Stelle nicht weiterführen, hat er eine Kündigungsfrist von mindestens neun Monaten ab Zeitpunkt des Beschlusses einzuhalten.
 
-4 Schlussbestimmungen
-Art. 12
-Änderung eines Erlasses
-1
-Die Personalverordnung vom 18. Mai 2005 (PV)1) wird wie folgt geändert:
+# 3 Entschädigung für Leitungsaufgaben
 
-1)
+###### Art. 11
 
-BSG 153.011.1
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die vom zuständigen Organ mit einer Teamleitung beauftragt worden sind, haben bei befristeter Funktionsdauer Anspruch auf eine Funktionszulage in der Höhe von bis zu einer Gehaltsklasse und bei unbefristeter Funktionsdauer auf eine zusätzliche Gehaltsklasse.
 
-5
+<sup>2</sup> Pro Kirchgemeinde oder Region wird für die Teamleitung nur eine Entschädigung ausgerichtet.
 
-414.311
+<sup>3</sup> Die Gewährung einer Entschädigung gemäss Absatz 1 setzt voraus:
 
-Art. 13
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 31. Mai 2006 über die Pfarrwahlen wird aufgehoben
-(BSG 410.131).
-Art. 14
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+- a eine Teamgrösse von wenigstens sechs Personen mit einem über dem BVG-Minimum liegenden Beschäftigungsgrad,
+- b eine schriftlich vereinbarte Führungsverantwortung mit Weisungskompetenzen,
+- c eine genügende Aus- oder Weiterbildung in Personalführung.
 
-T1 Übergangsbestimmung der Änderung vom 27.11.2013 *
-Art. T1-1 *
-1
-Zum Zeitpunkt des Inkrafttretens dieser Änderung bestehende Amtsräume in
-Privatwohnungen und deren Entschädigung sind bis zum 30. Juni 2015 in
-Übereinstimmung mit Artikel 7 Absatz 2 zu bringen.
+<sup>4</sup> Die kirchlichen Oberbehörden können für die Übertragung von Führungsaufgaben weitere Voraussetzungen und Qualitätsstandards festlegen.
 
-Bern, 19. Oktober 2011
+# 4 Schlussbestimmungen
 
-Im Namen des Regierungsrates
-Der Präsident: Pulver
-Der Staatsschreiber: Nuspliger
+###### Art. 12 Änderung eines Erlasses
 
-414.311
+<sup>1</sup> Die Personalverordnung vom 18. Mai 2005 (PV)[^4] wird wie folgt geändert:
 
-6
+###### Art. 13 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 31. Mai 2006 über die Pfarrwahlen wird aufgehoben (BSG 410.131).
+
+###### Art. 14 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2012 in Kraft.
+
+# T1 Übergangsbestimmung der Änderung vom 27.11.2013 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens dieser Änderung bestehende Amtsräume in Privatwohnungen und deren Entschädigung sind bis zum 30. Juni 2015 in Übereinstimmung mit Artikel 7 Absatz 2 zu bringen.
+
+Bern, 19. Oktober 2011 Im Namen des Regierungsrates Der Präsident: Pulver Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-19.10.2011
-27.11.2013
-27.11.2013
-27.11.2013
 
-Inkrafttreten
-01.01.2012
-01.02.2014
-01.02.2014
-01.02.2014
-
-Element
-Erlass
-Art. 7
-Titel T1
-Art. T1-1
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-11-114
-13-107
-13-107
-13-107
-
-7
-
-414.311
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 19.10.2011 | 01.01.2012 | Erlass | Erstfassung | 11-114 |
+| 27.11.2013 | 01.02.2014 | Art. 7 | geändert | 13-107 |
+| 27.11.2013 | 01.02.2014 | Titel T1 | eingefügt | 13-107 |
+| 27.11.2013 | 01.02.2014 | Art. T1-1 | eingefügt | 13-107 |
+| 02.09.2020 | 01.11.2020 | Art. 3 Abs. 1 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 3 Abs. 2 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 5 Abs. 2 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 5 Abs. 3, a, 1. | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 5 Abs. 3, a, 2. | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 5 Abs. 3, a, 3. | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 7 Abs. 3 | geändert | 20-089 |
+| 02.09.2020 | 01.11.2020 | Art. 9 Abs. 2 | geändert | 20-089 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 7
-Titel T1
-Art. T1-1
 
-Beschluss
-19.10.2011
-27.11.2013
-27.11.2013
-27.11.2013
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.10.2011 | 01.01.2012 | Erstfassung | 11-114 |
+| Art. 3 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 3 Abs. 2 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 5 Abs. 2 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 5 Abs. 3, a, 1. | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 5 Abs. 3, a, 2. | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 5 Abs. 3, a, 3. | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 7 | 27.11.2013 | 01.02.2014 | geändert | 13-107 |
+| Art. 7 Abs. 3 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Art. 9 Abs. 2 | 02.09.2020 | 01.11.2020 | geändert | 20-089 |
+| Titel T1 | 27.11.2013 | 01.02.2014 | eingefügt | 13-107 |
+| Art. T1-1 | 27.11.2013 | 01.02.2014 | eingefügt | 13-107 |
 
-Inkrafttreten
-01.01.2012
-01.02.2014
-01.02.2014
-01.02.2014
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-eingefügt
-
-BAG-Fundstelle
-11-114
-13-107
-13-107
-13-107
+[^1]: BSG 153.01
+[^2]: BSG 410.11
+[^3]: BSG 153.011.1
+[^4]: BSG 153.011.1
