@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183083/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les constructions (OC)
-du 06.03.1985 (état au 01.03.2020)
+du 06.03.1985 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 144 de la loi du 9 juin 1985 sur les constructions (LC) 1), 54 du
@@ -1066,24 +1066,18 @@ but visé par les mesures de protection. *
 
 …*
 
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
-721.1
+Art. 31–32 *
 Art. 33
-1
+1–2
 …*
-2
 
-20
+…
+
 Garantie concernant le rétablissement d’un état naturel *
 
-…*
+721.1
+
+20
 
 3
 
@@ -2233,11 +2227,7 @@ ou de la valeur à neuf de l’installation, ou
 3
 
 Par frais de rénovation sont entendus les frais qui ont été projetés indépendamment des mesures à prendre spécialement pour les personnes handicapées. Ces frais sont compris sans les travaux préparatoires, les travaux extérieurs, les frais accessoires et l’équipement. *
-Art. 86 *
-
-…
-
-Art. 87 *
+Art. 86–87 *
 
 …
 
@@ -2286,13 +2276,13 @@ Les effets liés à une affectation conforme à la zone doivent être tolérés.
 
 3
 
-Les cas pour lesquels l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air (OPair) ne fixe pas la hauteur minimale des cheminées doivent
+Les cas pour lesquels l’ordonnance fédérale du 16 décembre 1985 sur la protection de l’air (OPair) 1) ne fixe pas la hauteur minimale des cheminées doivent
 satisfaire aux recommandations de la Confédération (Recommandations sur la
-hauteur minimale des cheminées, version 2013). *
+hauteur minimale des cheminées, version 2018)2). *
 4
 
 La législation sur la protection de l'environnement et la protection contre les
-nuisances dans les rapports de voisinage (art. 684 CCS 1)) sont réservées.
+nuisances dans les rapports de voisinage (art. 684 CCS 3)) sont réservées.
 Art. 90
 
 Protection de la zone d'habitation et des bâtiments dont les usagers sont sensibles aux nuisances
@@ -2329,9 +2319,12 @@ une zone mixte habitation/artisanat.
 
 Les communes peuvent déterminer ce secteur (espace de transition au sens
 de l'art. 87 de la loi sur les constructions) et édicter des prescriptions plus sévères le régissant.
-
 1)
+2)
+3)
 
+RS 814.318.142.1
+Office fédéral de l'environnement (OFEV)
 RS 210
 
 721.1
@@ -2359,12 +2352,8 @@ dans les plans directeurs régionaux, pour les projets devant occasionner
 entre 2000 et 5000 trajets par jour;
 c * dans les planifications cantonales des infrastructures (p. ex. planification
 hospitalière, planification scolaire).
-2
+2–3
 …*
-3
-
-…*
-
 Art. 91c *
 
 …
@@ -2436,37 +2425,10 @@ l’indice de masse,
 l’indice d’occupation du sol,
 l’indice de surface verte.
 
-Art. 93 *
-
-…
-
-Art. 94 *
-
-…
-
-Art. 95 *
-
-…
-
-Art. 96 *
-
-…
-
-Art. 97 *
-
-…
-
-Art. 98 *
-
-…
-
-721.1
-Art. 99 *
-
-46
-…
-
+Art. 93–99 *
 Art. 100
+
+…
 
 Projets de construction liés à l'affectation
 de la zone au sens de l'article 86, 3e alinéa LC; définition et importance
@@ -2474,6 +2436,11 @@ de la zone au sens de l'article 86, 3e alinéa LC; définition et importance
 Par projets de construction liés à l'affectation de la zone au sens de l'article
 86 de la loi sur les constructions, on entend les bâtiments et installations qui
 sont nécessaires et liés à un emplacement dans la zone à protéger.
+
+721.1
+
+46
+
 2
 
 Les projets de construction au sens du 1 er alinéa, qui ne correspondent pas
@@ -2507,11 +2474,6 @@ La compétence d'autoriser les projets de construction sur les lacs et les rivi�
 2
 
 Dans le cadre de la procédure de police des constructions, la compétence revient à la commune à la limite de laquelle les eaux concernées sont attenantes. *
-
-47
-
-721.1
-
 3
 
 Lorsque l'attribution de la compétence est litigieuse, la préfecture. tranche
@@ -2520,6 +2482,10 @@ et de l'organisation du territoire tranche. *
 4
 
 …*
+
+47
+
+721.1
 
 Art. 101a * Approbation d'octroi du permis de construire dans une zone réservée cantonale
 1
@@ -2556,24 +2522,27 @@ Art. 103 * Compétence de l'Office de l'information géographique *
 L'Office de l'information géographique *
 a*
 b
+c*
+
+1)
 
 ordonne, sur proposition de l'Office des affaires communales et de l'organisation du territoire ou d'entente avec lui, l'introduction d'une procédure
 de remaniement parcellaire de terrains à bâtir (art. 120, 1 er al. lit. c LC);
 approuve les statuts du syndicat et le plan du périmètre du remaniement
 (art. 122, 2e al. LC) ainsi que la décision de dissolution du syndicat (art.
 36, 2e al. DRTB);
+statue sur les recours formés contre les décisions de l'assemblée constitutive ou les décisions prises par d'autres assemblées du syndicat de remaniement (art. 122, 3e al. LC) ainsi que contre les modifications apportées à des biens-fonds de l'arrondissement de remaniement (art. 16, 2 e al.
+DRTB1)) et peut décider de modifier l'arrondissement de remaniement (art.
+16, 4e al. DRTB);
+
+RSB 728.1
 
 721.1
-c*
-
 d*
 e
 
 48
 
-statue sur les recours formés contre les décisions de l'assemblée constitutive ou les décisions prises par d'autres assemblées du syndicat de remaniement (art. 122, 3e al. LC) ainsi que contre les modifications apportées à des biens-fonds de l'arrondissement de remaniement (art. 16, 2 e al.
-DRTB1)) et peut décider de modifier l'arrondissement de remaniement (art.
-16, 4e al. DRTB);
 ordonne d'office un remaniement parcellaire de terrains à bâtir sur proposition de l'Office des affaires communales et de l'organisation du territoire
 ou d'entente avec lui (art. 123, 1er al. LC);
 prend toutes les autres dispositions nécessaires à l'exécution d'office du
@@ -2600,30 +2569,25 @@ alinéa1 LC, les permis de construire et les dérogations qui concernent *
 Art. 105
 
 a
-b*
-c*
-
-1)
-2)
 
 la construction dans la zone agricole et dans la zone de fermes au sens
 des articles 80 et 85 de la loi sur les constructions;
-la construction hors de la zone à bâtir au sens des articles 81ss de la loi
+b * la construction hors de la zone à bâtir au sens des articles 81ss de la loi
 sur les constructions, si l'octroi de la dérogation est justifié par des circonstances touchant à la personne ou à l'entreprise du requérant;
-la construction en vertu d'une autre dérogation (art. 26 LC, art. 81 de la loi
-du 4 juin 2008 sur les routes (LR)2), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
+c * la construction en vertu d'une autre dérogation (art. 26 LC, art. 81 de la loi
+du 4 juin 2008 sur les routes (LR)1), si les circonstances touchant à la personne ou à l'entreprise du requérant constituent le motif important déterminant.
+2
+Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation
+que s'ils remplissent également les mêmes conditions.
 
-RSB 728.1
+1)
+
 RSB 732.11
 
 49
 
 721.1
 
-2
-
-Les ayants cause du requérant ne peuvent utiliser le permis ou la dérogation
-que s'ils remplissent également les mêmes conditions.
 3
 
 Dans les cas cités au 1er alinéa, les ayants cause doivent aviser l'autorité
@@ -2918,9 +2882,9 @@ attestent l'adoption de cette dernière en la signant; le secrétaire atteste de
 le déroulement réglementaire de la procédure de dépôt et le nombre des oppositions vidées et non vidées.
 3
 
-Les documents suivants doivent être joints:
-
 a
+
+Les documents suivants doivent être joints:
 
 une liste des oppositions avec l'indication, sur le plan déposé, des parcelles faisant l'objet de ces oppositions;
 b
@@ -2928,10 +2892,7 @@ les procès-verbaux des pourparlers de conciliation;
 c
 un rapport du conseil communal sur les oppositions non vidées avec un
 préavis motivé.
-4
-…*
-5
-
+4–5
 …*
 
 55
@@ -2991,11 +2952,7 @@ participation et mène les pourparlers sur les oppositions.
 3
 
 La Direction de l’intérieur et de la justice statue en matière de plan de quartier. Dans sa décision, elle traite les oppositions non vidées. *
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -3494,7 +3451,7 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
+modifié
 
 1985 d 106 | f 112
 1987 d 81 | f 83
@@ -3683,7 +3640,7 @@ Art. 102
 Art. 103
 Art. 108a
 
-modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -3926,14 +3883,14 @@ modifié
 modifié
 modifié
 titre modifié
-titre modifié
 modifié
 titre modifié
-modifié
 modifié
 titre modifié
 titre modifié
 modifié
+modifié
+titre modifié
 introduit
 titre modifié
 titre modifié
@@ -5458,6 +5415,7 @@ Décision
 22.01.2020
 22.01.2020
 22.01.2020
+02.09.2020
 
 721.1
 Entrée en vigueur
@@ -5499,6 +5457,7 @@ Entrée en vigueur
 01.03.2020
 01.03.2020
 01.03.2020
+01.11.2020
 
 Elément
 
@@ -5544,6 +5503,7 @@ Art. 120a
 Art. 120b
 Art. 120c
 Art. 121 al. 3
+Art. 89 al. 3
 
 titre modifié
 modifié
@@ -5583,6 +5543,7 @@ abrogé
 introduit
 introduit
 modifié
+modifié
 
 17-006
 17-006
@@ -5622,6 +5583,7 @@ modifié
 20-012
 20-012
 20-012
+20-086
 
 721.1
 
@@ -6822,6 +6784,7 @@ Art. 87
 Art. 88
 Art. 88 al. 3
 Art. 89 al. 3
+Art. 89 al. 3
 Titre 13a
 Art. 91a
 Art. 91a al. 1
@@ -6850,7 +6813,6 @@ Art. 91f al. 2
 Art. 91f al. 3
 Art. 91f al. 4
 Art. 92
-Art. 92 al. 2, b
 
 25.05.2011
 24.06.2009
@@ -6867,6 +6829,7 @@ Art. 92 al. 2, b
 08.02.2017
 08.02.2017
 18.06.2014
+02.09.2020
 24.06.2009
 24.06.2009
 09.12.2015
@@ -6895,7 +6858,6 @@ Art. 92 al. 2, b
 09.12.2015
 09.12.2015
 25.05.2011
-24.06.2009
 
 Entrée en vigueur
 01.08.2011
@@ -6913,6 +6875,7 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.01.2015
+01.11.2020
 01.09.2009
 01.09.2009
 01.02.2016
@@ -6941,7 +6904,6 @@ Entrée en vigueur
 01.02.2016
 01.02.2016
 01.08.2011
-01.09.2009
 
 Modification
 
@@ -6962,6 +6924,7 @@ abrogé
 titre modifié
 abrogé
 introduit
+modifié
 introduit
 introduit
 modifié
@@ -6989,7 +6952,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 modifié
 
 11-55
@@ -7007,6 +6969,7 @@ modifié
 17-006
 17-006
 14-65
+20-086
 09-71
 09-71
 16-002
@@ -7035,7 +6998,6 @@ modifié
 16-002
 16-002
 11-55
-09-71
 
 721.1
 
@@ -7045,6 +7007,7 @@ Elément
 
 Décision
 
+Art. 92 al. 2, b
 Art. 93
 Art. 93
 Art. 94
@@ -7088,8 +7051,8 @@ Art. 105 al. 1, b
 Art. 105 al. 1, c
 Art. 105 al. 4
 Art. 105 al. 5
-Art. 106
 
+24.06.2009
 24.06.2009
 25.05.2011
 24.06.2009
@@ -7133,9 +7096,9 @@ Art. 106
 24.06.2009
 26.10.1994
 26.10.1994
-26.10.1994
 
 Entrée en vigueur
+01.09.2009
 01.09.2009
 01.08.2011
 01.09.2009
@@ -7179,12 +7142,12 @@ Entrée en vigueur
 01.09.2009
 01.01.1995
 01.01.1995
-01.01.1995
 
 Modification
 
 Référence ROB
 
+modifié
 modifié
 abrogé
 modifié
@@ -7228,8 +7191,8 @@ modifié
 modifié
 modifié
 modifié
-abrogé
 
+09-71
 09-71
 11-55
 09-71
@@ -7273,7 +7236,6 @@ abrogé
 09-71
 94-127
 94-127
-94-127
 
 81
 
@@ -7283,6 +7245,7 @@ Elément
 
 Décision
 
+Art. 106
 Art. 108a
 Art. 108a al. 1
 Art. 109
@@ -7326,8 +7289,8 @@ Art. 115 al. 3
 Art. 116
 Art. 116
 Art. 117
-Art. 117
 
+26.10.1994
 29.10.1997
 22.01.2020
 29.10.1997
@@ -7371,9 +7334,9 @@ Art. 117
 10.11.1993
 25.05.2005
 25.05.2005
-08.02.2017
 
 Entrée en vigueur
+01.01.1995
 01.01.1998
 01.03.2020
 01.01.1998
@@ -7417,12 +7380,12 @@ Entrée en vigueur
 01.01.1994
 01.08.2005
 01.08.2005
-01.04.2017
 
 Modification
 
 Référence ROB
 
+abrogé
 introduit
 modifié
 modifié
@@ -7465,9 +7428,9 @@ modifié
 abrogé
 modifié
 abrogé
-titre modifié
 titre modifié
 
+94-127
 97-96
 20-012
 97-96
@@ -7511,7 +7474,6 @@ titre modifié
 1993 d 682 | f 725
 05-59
 05-59
-17-006
 
 721.1
 
@@ -7521,6 +7483,7 @@ Elément
 
 Décision
 
+Art. 117
 Art. 117 al. 1
 Art. 117 al. 1
 Art. 117 al. 1
@@ -7564,8 +7527,8 @@ Art. 121 al. 4
 Art. 121 al. 4
 Art. 121 al. 4
 Art. 121 al. 5
-Art. 121 al. 5
 
+08.02.2017
 10.11.1993
 25.05.2005
 08.02.2017
@@ -7609,9 +7572,9 @@ Art. 121 al. 5
 26.10.1994
 25.05.2005
 26.10.1994
-25.05.2005
 
 Entrée en vigueur
+01.04.2017
 01.01.1994
 01.08.2005
 01.04.2017
@@ -7655,12 +7618,12 @@ Entrée en vigueur
 01.01.1995
 01.08.2005
 01.01.1995
-01.08.2005
 
 Modification
 
 Référence ROB
 
+titre modifié
 modifié
 modifié
 modifié
@@ -7704,8 +7667,8 @@ modifié
 modifié
 abrogé
 introduit
-abrogé
 
+17-006
 1993 d 682 | f 725
 05-59
 17-006
@@ -7749,7 +7712,6 @@ abrogé
 94-127
 05-59
 94-127
-05-59
 
 83
 
@@ -7759,6 +7721,7 @@ Elément
 
 Décision
 
+Art. 121 al. 5
 Art. 121a
 Art. 121a al. 3
 Art. 122 al. 3
@@ -7798,6 +7761,7 @@ Art. T6-1
 Titre T7
 Art. T7-1
 
+25.05.2005
 24.10.2007
 24.06.2009
 10.11.1993
@@ -7838,6 +7802,7 @@ Art. T7-1
 08.02.2017
 
 Entrée en vigueur
+01.08.2005
 01.01.2008
 01.09.2009
 01.01.1994
@@ -7881,6 +7846,7 @@ Modification
 
 Référence ROB
 
+abrogé
 introduit
 modifié
 modifié
@@ -7920,6 +7886,7 @@ introduit
 introduit
 introduit
 
+05-59
 07-119
 09-71
 1993 d 682 | f 725
