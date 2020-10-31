@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.1"
 title: "Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten"
 lang: "de"
-version: "2018-08-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2443/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.1/versions/2719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Räte und die Beziehungen zwischen den Gewa
 
 (GORBG)
 
-vom 28.03.1996 (Stand 01.08.2018)
+vom 28.03.1996 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -474,7 +474,7 @@ verordnet:
 
 ###### Art. 54 Einberufung
 
-<sup>1</sup> Der Staatsrat beruft den Verfassungsrat oder den Grossen Rat zur konstituierenden Sitzung auf den vierten Montag nach seiner ordentlichen oder ausserordentlichen Gesamterneuerung ein.
+<sup>1</sup> Der Staatsrat beruft den Verfassungsrat oder den Grossen Rat zur konstituierenden Sitzung auf den siebten Montag nach seiner ordentlichen oder ausserordentlichen Gesamterneuerung ein. \*
 
 <sup>2</sup> Er unterbreitet einen Bericht über den Verlauf und das Ergebnis der Wahlen sowie über die Beschwerden. Er stellt der Validierungskommission die Wahldossiers zur Verfügung.
 
@@ -1407,6 +1407,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | 16.11.2017 | 01.08.2018 | Art. 139 Abs. 1 | geändert | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 Abs. 2 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
 | 16.11.2017 | 01.08.2018 | Art. 139 Abs. 3 | aufgehoben | BO/Abl. 48/2017, 25/2018 |
+| 16.11.2017 | 01.11.2020 | Art. 54 Abs. 1 | geändert | RO/AGS 2020-080, 2020-081 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1450,6 +1451,7 @@ CSW RO/AGS 1997 f 7, 266 | d 8, 275
 | Art. 50 Abs. 3 | 28.06.2001 | 01.05.2002 | geändert | BO/Abl. 33/2001 |
 | Titel 2.3.5 | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
 | Art. 51a | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 45/2008, 8/2009 |
+| Art. 54 Abs. 1 | 16.11.2017 | 01.11.2020 | geändert | RO/AGS 2020-080, 2020-081 |
 | Art. 55 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 56 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 45/2008, 8/2009 |
 | Art. 57 Abs. 2 | 28.06.2001 | 01.05.2002 | aufgehoben | BO/Abl. 33/2001 |
