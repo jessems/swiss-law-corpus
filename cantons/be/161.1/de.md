@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "161.1"
 title: "Gesetz über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188842/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201960/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22285"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
 (GSOG)
-vom 11.06.2009 (Stand 01.07.2020)
+vom 11.06.2009 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -136,15 +136,14 @@ Für die Bereitstellung, die Bewirtschaftung und den Unterhalt der von den Geric
 
 Die Justizleitung meldet den Bedarf der Gerichtsbehörden und der Staatsanwaltschaft frühzeitig bei der zuständigen Direktion an. Diese trägt deren Bedürfnisse unter Berücksichtigung der anwendbaren kantonalen Vorgaben angemessen Rechnung.
 Art. 7
-
-Zusammenarbeit mit der Polizeiund Militärdirektion
+Zusammenarbeit mit der Sicherheitsdirektion *
 1
 Die Gerichtsbehörden und die Staatsanwaltschaft können zur Gewährleistung
 von Sicherheit, Ruhe und Ordnung während der Verhandlungen Unterstützung
 durch die Kantonspolizei verlangen.
 2
 
-Zuführungen und Transporte von Personen sind im Auftrag der Gerichtsbehörden oder der Staatsanwaltschaft durch die zuständige Stelle der Polizeiund Militärdirektion vorzunehmen.
+Zuführungen und Transporte von Personen sind im Auftrag der Gerichtsbehörden oder der Staatsanwaltschaft durch die zuständige Stelle der Sicherheitsdirektion vorzunehmen. *
 Art. 8
 Akkreditierung
 1
@@ -316,8 +315,8 @@ wenn ein Aufschub für den Kanton erhebliche nachteilige Folgen hätte.
 Sie ist im Rahmen der gesetzlichen Vorgaben verantwortlich für die strategischen Leitlinien in den Bereichen Personal-, Finanz- und Rechnungswesen sowie Informatikmanagement und führt darüber ein Controlling. Sie
 kann den Gerichtsbehörden und der Staatsanwaltschaft entsprechende
 Weisungen erteilen sowie die notwendigen Reglemente erlassen.
-Sie koordiniert in Zusammenarbeit mit den zuständigen Stellen der Polizei- und Militärdirektion und der Bau-, Verkehrs- und Energiedirektion den
-Erlass von strategischen Leitlinien auf dem Gebiet der Sicherheit.
+Sie koordiniert in Zusammenarbeit mit den zuständigen Stellen der Sicherheitsdirektion und der Bau- und Verkehrsdirektion den Erlass von
+strategischen Leitlinien auf dem Gebiet der Sicherheit.
 Sie leitet die Stabsstelle für Ressourcen, regelt deren Organisation und
 Aufgaben durch Reglement und stellt deren Leitung sowie deren übriges
 Personal an.
@@ -404,37 +403,30 @@ b * die Höchstzahl an Fachrichterinnen und Fachrichtern, Laienrichterinnen
 und Laienrichtern sowie Ersatzrichterinnen und Ersatzrichtern,
 c * die Wahlvoraussetzungen für Richterinnen und Richter, soweit sie nicht
 durch dieses Gesetz bestimmt sind.
-3
+3–5
 …*
-4
-
-…*
-
-5
-
-…*
-
 Art. 21a * Wahlvorbereitung
 1
 Die Justizkommission des Grossen Rates bereitet die Wahlen und Wiederwahlen der Richterinnen und Richter vor.
 2
 
 Sie unterbreitet dem Grossen Rat nach Anhörung insbesondere des Obergerichts, des Verwaltungsgerichts, der Generalstaatsanwaltschaft, des bernischen Anwaltsverbands sowie des Vereins bernischer Richterinnen und Richter, Staatsanwältinnen und Staatsanwälte eine Wahlempfehlung für jede zu besetzende Richterstelle und entscheidet, welche Personen zur Wiederwahl vorgeschlagen werden.
+3
+
+Die folgenden Organisationen haben das Recht, der Justizkommission Wahlvorschläge zu unterbreiten:
+a
+b
+
+die Mieter- und Vermieterorganisationen für die Wahl der mietrechtlichen
+Fachrichterinnen und Fachrichter,
+die Arbeitgeber- und Arbeitnehmerorganisationen für die Wahl der arbeitsrechtlichen Fachrichterinnen und Fachrichter,
 
 9
 
 161.1
 
-3
-
-Die folgenden Organisationen haben das Recht, der Justizkommission Wahlvorschläge zu unterbreiten:
-a
-
-die Mieter- und Vermieterorganisationen für die Wahl der mietrechtlichen
-Fachrichterinnen und Fachrichter,
-b
-die Arbeitgeber- und Arbeitnehmerorganisationen für die Wahl der arbeitsrechtlichen Fachrichterinnen und Fachrichter,
 c
+
 die kantonale Volkswirtschaftskommission für die Wahl der Fachrichterinnen und Fachrichter des Handelsgerichts,
 d
 die kantonalen Verbände der Versicherer und der Leistungserbringer für
@@ -466,11 +458,6 @@ im Anschluss an die abgelaufene Amtsdauer. *
 
 Mit Ausnahme der Ersatzrichterinnen und Ersatzrichter werden die Richterinnen und Richter der obersten Gerichte und die Mitglieder der Generalstaatsanwaltschaft durch den Grossen Rat vereidigt. Die übrigen Richterinnen und
 Richter werden durch die Justizleitung vereidigt. *
-
-161.1
-
-10
-
 3
 
 Für den Eid oder das Gelübde sind die Formeln nach Artikel 3 des Gesetzes
@@ -479,7 +466,14 @@ Art. 24
 Amtsdauer, Ersatzwahlen
 1
 Die Amtsdauer der Mitglieder der Gerichtsbehörden und der Generalstaatsanwaltschaft beträgt sechs Jahre.
+1)
+
+Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+
+161.1
 2
+
+10
 
 Ersatzwahlen werden für den Rest der Amtsdauer vorgenommen.
 
@@ -517,18 +511,15 @@ Unvereinbarkeit in
 der Funktion
 1
 Die Mitglieder einer Gerichtsbehörde oder der Staatsanwaltschaft dürfen weder dem Grossen Rat noch dem Regierungsrat noch der kantonalen Verwaltung angehören.
-1)
+2
 
-Aufgehoben durch G vom 4. 6. 2013 über den Grossen Rat, BSG 151.21
+Mit Ausnahme der arbeitsrechtlichen Fachrichterinnen und Fachrichter dürfen
+Mitglieder eines regionalen Gerichts nicht einer regionalen Schlichtungsbehörde angehören.
 
 11
 
 161.1
 
-2
-
-Mit Ausnahme der arbeitsrechtlichen Fachrichterinnen und Fachrichter dürfen
-Mitglieder eines regionalen Gerichts nicht einer regionalen Schlichtungsbehörde angehören.
 Art. 28
 Unvereinbarkeit in der Person
 1
@@ -575,21 +566,22 @@ Nebenbeschäftigungen und öffentliche Ämter
 1
 Die hauptamtlichen Richterinnen und Richter sowie die Staatsanwältinnen
 und Staatsanwälte bedürfen einer Bewilligung für die Ausübung von Nebenbeschäftigungen und öffentlichen Ämtern. *
+2
+
+a
+b
+
+Die Bewilligung erteilt
+die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des Verwaltungsgerichts und der Generalstaatsanwaltschaft,
+das Obergericht und das Verwaltungsgericht je für die Mitglieder der von
+ihnen beaufsichtigten Gerichtsbehörden,
 
 161.1
-2
 
 12
 
-Die Bewilligung erteilt
-
-a
-
-die Justizkommission des Grossen Rates für die Mitglieder des Obergerichts, des Verwaltungsgerichts und der Generalstaatsanwaltschaft,
-b
-das Obergericht und das Verwaltungsgericht je für die Mitglieder der von
-ihnen beaufsichtigten Gerichtsbehörden,
 c
+
 die Generalstaatsanwaltschaft für die Mitglieder der kantonalen und der
 regionalen Staatsanwaltschaften.
 3
@@ -628,15 +620,15 @@ wird von der jeweiligen Gerichtsbehörde im Rahmen der zur Verfügung stehenden 
 
 Die Staatsanwaltschaft verfügt über juristische und nichtjuristische Sekretärinnen und Sekretäre. Deren Anzahl wird von der jeweiligen Staatsanwaltschaft
 im Rahmen der ihr zur Verfügung stehenden Mittel festgesetzt.
+3
+
+Die Gerichtsschreiberinnen und Gerichtsschreiber sowie die juristischen Sekretärinnen und Sekretäre verfügen in der Regel über ein Anwaltspatent oder
+das bernische Notariatspatent.
 
 13
 
 161.1
 
-3
-
-Die Gerichtsschreiberinnen und Gerichtsschreiber sowie die juristischen Sekretärinnen und Sekretäre verfügen in der Regel über ein Anwaltspatent oder
-das bernische Notariatspatent.
 4
 
 Die Aufgaben und Kompetenzen der Gerichtsschreiberinnen und Gerichtsschreiber sowie der juristischen Sekretärinnen und Sekretäre werden durch
@@ -677,14 +669,14 @@ Art. 37
 Präsidium
 1
 Die Präsidentin oder der Präsident des Obergerichts sorgt für den ordnungsgemässen Geschäftsgang der Zivil- und Strafgerichtsbarkeit.
+2
+
+Sie oder er steht den Organen der Gerichtsleitung sowie der Gerichtsinspektorin oder dem Gerichtsinspektor vor. Sie oder er vertritt das Gericht nach aussen. *
 
 161.1
 
 14
 
-2
-
-Sie oder er steht den Organen der Gerichtsleitung sowie der Gerichtsinspektorin oder dem Gerichtsinspektor vor. Sie oder er vertritt das Gericht nach aussen. *
 3
 
 Sie oder er wird durch eine Vizepräsidentin oder einen Vizepräsidenten vertreten.
@@ -731,23 +723,26 @@ den Entscheid über Veränderungen des Beschäftigungsgrads von Oberrichterinnen
 der Stellenprozente dadurch nicht erhöht wird,
 die Patentierung der Anwältinnen und Anwälte.
 
-15
-
-161.1
-
 Art. 39 *
 Geschäftsleitung *
 1
 Die Geschäftsleitung setzt sich zusammen aus
 a
 b
-c
 
 der Präsidentin oder dem Präsidenten des Obergerichts,
 den Abteilungspräsidentinnen und Abteilungspräsidenten,
+
+15
+
+161.1
+
+c
+
 der Generalsekretärin oder dem Generalsekretär,
-2
 Sie ist verantwortlich für die Gerichtsverwaltung und zuständig für alle Angelegenheiten, die nicht einem anderen Organ zugewiesen sind, insbesondere für
+2
+
 a
 
 b
@@ -763,6 +758,8 @@ i
 k
 l
 m
+n
+o
 
 die Verabschiedung der Leistungsziele, des Voranschlags, des Aufgabenund Finanzplans sowie des Tätigkeitsberichts zuhanden des Plenums sowie die Verabschiedung des Geschäftsberichts zuhanden der Justizleitung,
 die Anstellung der Gerichtsinspektorin oder des Gerichtsinspektors auf
@@ -787,17 +784,15 @@ die Einsetzung von ausserordentlichen Richterinnen und Richtern der ersten Insta
 die regionale Zuordnung der erstinstanzlichen Richterinnen und Richter,
 den Abschluss von Ressourcenvereinbarungen mit den beaufsichtigten
 Gerichtsbehörden,
+die Beschlussfassung über die administrative Zusammenarbeit mit anderen Gerichtsbehörden und der Staatsanwaltschaft,
+den Abschluss von Vereinbarungen zur Übertragung von Verwaltungsaufgaben,
 
 161.1
-n
-o
 p
 q
 
 16
 
-die Beschlussfassung über die administrative Zusammenarbeit mit anderen Gerichtsbehörden und der Staatsanwaltschaft,
-den Abschluss von Vereinbarungen zur Übertragung von Verwaltungsaufgaben,
 den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen
 Abteilungen,
 die Vorbereitung und Antragstellung in allen Geschäften des Plenums.
@@ -845,13 +840,13 @@ Die Abteilungen sorgen für die Einheitlichkeit der Rechtsprechung.
 
 Sie beantragen dem Plenum die Wahl einer Abteilungspräsidentin oder eines
 Abteilungspräsidenten für die Dauer von drei Jahren und wählen je eine Stellvertreterin oder einen Stellvertreter. Wiederwahl ist zulässig.
-
-17
 3
 
-161.1
-
 Sie können sich in Kammern gliedern.
+
+17
+
+161.1
 
 Art. 44
 Abteilungspräsidentin oder Abteilungspräsident
@@ -2310,6 +2305,9 @@ Beschluss
 20.11.2012
 20.11.2012
 09.12.2019
+02.09.2020
+02.09.2020
+02.09.2020
 
 161.1
 Inkrafttreten
@@ -2337,6 +2335,9 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.07.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 38 Abs. 2, h
@@ -2363,6 +2364,9 @@ Art. 85 Abs. 1
 Art. 86 Abs. 2
 Art. 88 Abs. 3
 Art. 57 Abs. 2, e
+Art. 7
+Art. 7 Abs. 2
+Art. 18 Abs. 1, l
 
 Änderung
 geändert
@@ -2387,6 +2391,9 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 
@@ -2415,6 +2422,9 @@ BAG-Fundstelle
 13-23
 13-23
 20-055
+20-091
+20-091
+20-091
 
 161.1
 
@@ -2423,11 +2433,14 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 7
+Art. 7 Abs. 2
 Art. 14 Abs. 1
 Art. 18 Abs. 1, b
 Art. 18 Abs. 1, e
 Art. 18 Abs. 1, f
 Art. 18 Abs. 1, i
+Art. 18 Abs. 1, l
 Art. 18 Abs. 1, l
 Art. 19 Abs. 3
 Art. 20
@@ -2461,18 +2474,18 @@ Art. 39
 Art. 39
 Art. 40 Abs. 1
 Art. 41 Abs. 1
-Art. 41 Abs. 2
-Art. 42
-Art. 45 Abs. 3
 
 Beschluss
 11.06.2009
+02.09.2020
+02.09.2020
 20.11.2012
 20.11.2012
 20.11.2012
 20.11.2012
 20.11.2012
 20.11.2012
+02.09.2020
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2505,18 +2518,18 @@ Beschluss
 20.11.2012
 20.11.2012
 20.11.2012
-20.11.2012
-20.11.2012
-01.02.2012
 
 Inkrafttreten
 01.01.2010
+01.11.2020
+01.11.2020
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
 01.06.2013
+01.11.2020
 01.06.2013
 01.06.2013
 01.06.2013
@@ -2549,18 +2562,18 @@ Inkrafttreten
 01.06.2013
 01.06.2013
 01.06.2013
-01.06.2013
-01.06.2013
-01.01.2013
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 Titel geändert
 eingefügt
@@ -2592,19 +2605,19 @@ aufgehoben
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-aufgehoben
 geändert
 
 BAG-Fundstelle
 09-147
+20-091
+20-091
 13-23
 13-23
 13-23
 13-23
 13-23
 13-23
+20-091
 13-23
 13-23
 13-23
@@ -2637,12 +2650,12 @@ BAG-Fundstelle
 13-23
 13-23
 13-23
-13-23
-13-23
-12-47
 
 43
 Element
+Art. 41 Abs. 2
+Art. 42
+Art. 45 Abs. 3
 Art. 45 Abs. 3, a
 Art. 45 Abs. 3, a,
 1.
@@ -2670,18 +2683,30 @@ Art. 88 Abs. 3
 
 161.1
 Beschluss
+20.11.2012
+20.11.2012
+01.02.2012
 01.02.2012
 01.02.2012
 
 Inkrafttreten
+01.06.2013
+01.06.2013
+01.01.2013
 01.01.2013
 01.01.2013
 
 Änderung
+geändert
+aufgehoben
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
+13-23
+13-23
+12-47
 12-47
 12-47
 
