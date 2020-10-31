@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.1"
 title: "Verordnung über die Enteignung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108581/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Verordnung
 über die Enteignung * (EntV)
-vom 02.09.1966 (Stand 01.01.2010)
+vom 02.09.1966 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 59 des Gesetzes vom 3. Oktober 1965 über die Enteig nung1),
+gestützt auf Artikel 59 des Gesetzes vom 3. Oktober 1965 über die Enteignung1),
 beschliesst:
 Art. 1
 1
@@ -93,7 +93,7 @@ Art. 5 *
 1
 Die Gebühren für die Tätigkeit des Grundbuchamtes richten sich nach der
 Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
-(Gebührenverordnung; GebV1)). *
+(Gebührenverordnung; GebV2)). *
 2
 
 …*
@@ -104,7 +104,7 @@ Art. 6 *
 
 Art. 7 *
 1
-Präsident und Vizepräsident haben die Justiz-, Gemeinde- und Kirchendirektion halbjährlich über Arbeits- und Zeitaufwand schriftlich zu orientieren. *
+Präsident und Vizepräsident haben die Direktion für Inneres und Justiz halbjährlich über Arbeits- und Zeitaufwand schriftlich zu orientieren. *
 Art. 8 *
 1
 Der Sekretär ist der Rechnungsführer der Kommission.
@@ -112,7 +112,7 @@ Art. 9
 1
 …*
 
-1)
+2)
 
 BSG 154.21
 
@@ -150,19 +150,21 @@ Der Sekretär ist Archivar des Gerichts.
 2
 
 Spätestens ein Jahr nach Erledigung des Streitfalles sind die Akten durch den
-Sekretär im zentralen Archiv für Enteignungsschätzungskommissionen zu archivieren. Die Justiz-, Gemeinde- und Kirchendirektion bestimmt den Standort
-des zentralen Archives. *
+Sekretär im zentralen Archiv für Enteignungsschätzungskommissionen zu archivieren. Die Direktion für Inneres und Justiz bestimmt den Standort des
+zentralen Archives. *
 Art. 12 *
 1
-Die Präsidenten haben der Justiz-, Gemeinde- und Kirchendirektion zuhanden des Grossen Rates jeweils bis Ende Januar einen Bericht über das abge laufene Geschäftsjahr zuzustellen.
+Die Präsidenten haben der Direktion für Inneres und Justiz zuhanden des
+Grossen Rates jeweils bis Ende Januar einen Bericht über das abgelaufene
+Geschäftsjahr zuzustellen. *
 Art. 13 *
 1
 Vom Tage der Bekanntmachung der Einleitung des Verfahrens an kann der
 Enteigner gegen Ausweis über die Benachrichtigung der zu Enteignenden den
-Bann im Sinne von Artikel 31 Enteignungsgesetz 1) im Grundbuch auf den
+Bann im Sinne von Artikel 31 Enteignungsgesetz3) im Grundbuch auf den
 betroffenen Grundstücken anmerken lassen.
 
-1)
+3)
 
 BSG 711.0
 
@@ -217,6 +219,9 @@ Beschluss
 28.03.2007
 28.03.2007
 14.10.2009
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 24.09.1966
@@ -256,6 +261,9 @@ Inkrafttreten
 01.05.2007
 01.05.2007
 01.01.2010
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -295,6 +303,9 @@ Art. 7
 Art. 8
 Art. 9 Abs. 1
 Art. 2 Abs. 1, 1.
+Art. 7 Abs. 1
+Art. 11 Abs. 2
+Art. 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -333,6 +344,9 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -373,6 +387,9 @@ BAG-Fundstelle
 07-41
 07-41
 09-119
+20-089
+20-089
+20-089
 
 711.1
 
@@ -410,12 +427,15 @@ Art. 6
 Art. 6
 Art. 7
 Art. 7 Abs. 1
+Art. 7 Abs. 1
 Art. 8
 Art. 8
 Art. 9 Abs. 1
 Art. 9 Abs. 2
 Art. 11 Abs. 2
+Art. 11 Abs. 2
 Art. 12
+Art. 12 Abs. 1
 Art. 13
 
 Beschluss
@@ -449,12 +469,15 @@ Beschluss
 28.03.2007
 28.03.2007
 10.11.1993
+02.09.2020
 23.03.1983
 28.03.2007
 28.03.2007
 23.09.1987
 27.11.2004
+02.09.2020
 10.11.1993
+02.09.2020
 25.04.1967
 
 Inkrafttreten
@@ -488,12 +511,15 @@ Inkrafttreten
 01.05.2007
 01.05.2007
 01.01.1994
+01.11.2020
 01.07.1983
 01.05.2007
 01.05.2007
 01.01.1988
 01.03.2005
+01.11.2020
 01.01.1994
+01.11.2020
 30.05.1967
 
 Änderung
@@ -529,7 +555,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -566,10 +595,13 @@ BAG-Fundstelle
 07-41
 07-41
 1993 d 682 | f 725
+20-089
 1983 d 152 | f 158
 07-41
 07-41
 1987 d 276 | 284
 05-5
+20-089
 1993 d 682 | f 725
+20-089
 1967 d 71 | f 77
