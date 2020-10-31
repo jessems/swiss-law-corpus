@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.326.2"
 title: "Gesetz betreffend die Handänderungssteuer"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/120920/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 betreffend die Handänderungssteuer * (HG)
-vom 18.03.1992 (Stand 01.01.2015)
+vom 18.03.1992 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
@@ -244,15 +244,7 @@ h
 i
 
 3…*
-Art. 13 *
-
-…
-
-Art. 14 *
-
-…
-
-Art. 15 *
+Art. 13–15 *
 
 …
 
@@ -363,16 +355,15 @@ Vor der Bezahlung der Steuer darf kein Eintrag ins Hauptbuch erfolgen; Artikel 2
 2
 
 Für die Steuer besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel
-109 Absatz 1 Buchstabe d des Gesetzes vom 28. Mai 1911 betreffend die Ein führung des Schweizerischen Zivilgesetzbuches (EG ZGB)1). *
+109 Absatz 1 Buchstabe d des Gesetzes vom 28. Mai 1911 betreffend die Ein führung des Schweizerischen Zivilgesetzbuches (EG ZGB) 1). *
 Art. 23 *
 
 Erlass und Stundung
-1. Durch die Justiz-, Gemeinde- und Kirchendirektion *
+1. Durch die Direktion für Inneres und Justiz *
 1
-Die Justiz-, Gemeinde- und Kirchendirektion erlässt oder stundet auf Gesuch
-hin die Steuer ganz oder teilweise, wenn deren Bezahlung für die betreffende
-Person eine offenbare Härte bedeutet oder sie in ihrer wirtschaftlichen Existenz
-gefährdet.
+Die Direktion für Inneres und Justiz erlässt oder stundet auf Gesuch hin die
+Steuer ganz oder teilweise, wenn deren Bezahlung für die betreffende Person
+eine offenbare Härte bedeutet oder sie in ihrer wirtschaftlichen Existenz gefährdet. *
 2
 
 1)
@@ -390,10 +381,10 @@ Art. 24 *
 Der Regierungsrat kann auf Gesuch hin die Steuer ganz oder teilweise erlassen, wenn bedeutende Interessen der bernischen Volkswirtschaft, namentlich
 die Förderung der Wirtschaft, den Erlass rechtfertigen. Sein Beschluss ist
 kantonal letztinstanzlich.
-Art. 24a * 3. Durch die Volkswirtschaftsdirektion
+Art. 24a * 3. Durch die Wirtschafts-, Energie- und Umweltdirektion *
 1
-Bei Erlassverfahren gemäss Artikel 24 stundet die Volkswirtschaftsdirektion
-auf Gesuch hin die Steuer für die Dauer des Verfahrens.
+Bei Erlassverfahren gemäss Artikel 24 stundet die Wirtschafts-, Energie- und
+Umweltdirektion auf Gesuch hin die Steuer für die Dauer des Verfahrens. *
 Art. 25
 4. Gemeinsame Bestimmungen *
 1
@@ -406,8 +397,8 @@ An den Erlass oder die Stundung können Bedingungen geknüpft und im
 Grundbuch angemerkt werden.
 3
 
-Aufgrund der Stundungsverfügung der Volkwirtschaftsdirektion oder der Justiz-, Gemeinde- und Kirchendirektion nimmt das Grundbuchamt den Eintrag im
-Hauptbuch vor. *
+Aufgrund der Stundungsverfügung der Wirtschafts-, Energie- und Umweltdirektion oder der Direktion für Inneres und Justiz nimmt das Grundbuchamt den
+Eintrag im Hauptbuch vor. *
 
 6 Rechtspflege
 Art. 26
@@ -426,7 +417,8 @@ Gegen die Veranlagung durch das Grundbuchamt kann Einsprache erhoben
 werden.
 2
 
-Gegen die Einspracheverfügung kann bei der Justiz-, Gemeinde- und Kirchendirektion Beschwerde erhoben werden. *
+Gegen die Einspracheverfügung kann bei der Direktion für Inneres und Justiz
+Beschwerde erhoben werden. *
 
 1)
 
@@ -438,24 +430,24 @@ BSG 155.21
 
 3
 
-Gegen den Entscheid der Justiz-, Gemeinde- und Kirchendirektion kann beim
-Verwaltungsgericht Beschwerde geführt werden. *
+Gegen den Entscheid der Direktion für Inneres und Justiz kann beim Verwaltungsgericht Beschwerde geführt werden. *
 4
 
-Gegen die Erlass- oder Stundungsverfügung der Justiz-, Gemeinde- und Kirchendirektion kann beim Verwaltungsgericht Beschwerde geführt werden. *
+Gegen die Erlass- oder Stundungsverfügung der Direktion für Inneres und
+Justiz kann beim Verwaltungsgericht Beschwerde geführt werden. *
 
 7 Widerhandlungen und Nachsteuer
 Art. 28 *
 1
-Die Bestimmungen des Steuergesetzes über Widerhandlungen und Nachsteuer sind sinngemäss anwendbar.
+Die Bestimmungen des Steuergesetzes vom 21. Mai 2000 (StG) 1) über Widerhandlungen und Nachsteuer sind sinngemäss anwendbar. *
 2
 
 Zuständige Behörde ist das Grundbuchamt.
 
 3
 
-Zuständige Behörde im Sinne von Artikel 228 Absatz 2 des Steuergesetzes 1)
-ist die Justiz-, Gemeinde- und Kirchendirektion.
+Zuständige Behörde im Sinne von Artikel 228 Absatz 2 StG ist die Direktion
+für Inneres und Justiz. *
 
 8 Übergangs- und Schlussbestimmungen
 Art. 29
@@ -556,6 +548,7 @@ Beschluss
 18.05.2014
 18.05.2014
 18.05.2014
+02.09.2020
 
 Inkrafttreten
 01.10.1992
@@ -599,6 +592,7 @@ keine Angabe
 01.01.2015
 01.01.2015
 01.01.2015
+01.11.2020
 
 Element
 Erlass
@@ -642,6 +636,7 @@ Art. 11b
 Art. 17
 Art. 17a
 Art. 17b
+Art. 23
 
 Änderung
 Erstfassung
@@ -685,6 +680,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Titel geändert
 
 BAG-Fundstelle
 1992 d 67 | f 69
@@ -727,10 +723,68 @@ BAG-Fundstelle
 14-55
 14-55
 14-55
+20-088
 
 215.326.2
+Beschluss
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 12
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 23 Abs. 1
+Art. 24a
+Art. 24a Abs. 1
+Art. 25 Abs. 3
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+
+13
+
+215.326.2
 
 Änderungstabelle - nach Artikel
 Element
@@ -763,18 +817,19 @@ Art. 21 Abs. 3
 Art. 22 Abs. 2
 Art. 23
 Art. 23
+Art. 23
+Art. 23 Abs. 1
 Art. 24
 Art. 24a
+Art. 24a
+Art. 24a Abs. 1
 Art. 25
 Art. 25 Abs. 1
+Art. 25 Abs. 3
 Art. 25 Abs. 3
 Art. 26 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 2
-Art. 27 Abs. 3
-Art. 27 Abs. 4
-Art. 28
-Art. 31 Abs. 1, 2.
 
 Beschluss
 18.03.1992
@@ -806,18 +861,19 @@ Beschluss
 16.06.2011
 10.11.1993
 09.04.2009
+02.09.2020
+02.09.2020
 10.04.2008
 09.04.2009
+02.09.2020
+02.09.2020
 09.04.2009
 09.04.2009
 09.04.2009
+02.09.2020
 22.11.2005
 10.11.1993
 29.10.2008
-10.11.1993
-10.04.2008
-21.05.2000
-07.04.2003
 
 Inkrafttreten
 01.10.1992
@@ -849,18 +905,19 @@ Inkrafttreten
 01.01.2012
 01.01.1994
 01.01.2009
+01.11.2020
+01.11.2020
+01.01.2009
+01.01.2009
+01.11.2020
+01.11.2020
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
-01.01.2009
+01.11.2020
 01.07.2006
 01.01.1994
 01.01.2009
-01.01.1994
-01.01.2009
-01.01.2001
-keine Angabe
 
 Änderung
 Erstfassung
@@ -892,8 +949,12 @@ geändert
 geändert
 Titel geändert
 geändert
+Titel geändert
+geändert
 geändert
 eingefügt
+Titel geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -901,9 +962,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-aufgehoben
 
 BAG-Fundstelle
 1992 d 67 | f 69
@@ -935,19 +993,73 @@ BAG-Fundstelle
 09-116
 1993 d 696 | f 714
 09-99
+20-088
+20-088
 08-109
 09-99
+20-088
+20-088
 09-99
 09-99
 09-99
+20-088
 06-40
 1993 d 696 | f 714
 08-123
-1993 d 696 | f 714
-08-109
-00-124
--
-
-13
 
 215.326.2
+Element
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Art. 27 Abs. 3
+Art. 27 Abs. 4
+Art. 27 Abs. 4
+Art. 28
+Art. 28 Abs. 1
+Art. 28 Abs. 3
+Art. 31 Abs. 1, 2.
+
+14
+Beschluss
+02.09.2020
+10.11.1993
+02.09.2020
+10.04.2008
+02.09.2020
+21.05.2000
+02.09.2020
+02.09.2020
+07.04.2003
+
+Inkrafttreten
+01.11.2020
+01.01.1994
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2001
+01.11.2020
+01.11.2020
+keine Angabe
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+
+BAG-Fundstelle
+20-088
+1993 d 696 | f 714
+20-088
+08-109
+20-088
+00-124
+20-088
+20-088
+-
