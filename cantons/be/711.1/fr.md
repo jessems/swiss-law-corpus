@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "711.1"
 title: "Verordnung über die Enteignung"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/108581/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/242557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20449"
 format: "pdf"
 ---
@@ -15,27 +15,21 @@ format: "pdf"
 
 Ordonnance
 sur l'expropriation * (OExpro)
-du 02.09.1966 (état au 01.01.2010)
+du 02.09.1966 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l'article 59 de la loi du 3 octobre 1965 sur l'expropriation 1),
+vu l'article 59 de la loi du 3 octobre 1965 sur l'expropriation1),
 arrête:
 Art. 1
 1
 La commission d'estimation perçoit un émolument forfaitaire pour l'ensemble
-de son activité et pour les travaux de secrétariat. Les débours tels que
-indemnités de déplacement et d'entretien, les indemnités de témoins,
-honoraires d'experts, ports et frais de téléphone, ne sont pas compris dans cet
-émolument.
+de son activité et pour les travaux de secrétariat. Les débours tels que indemnités de déplacement et d'entretien, les indemnités de témoins, honoraires
+d'experts, ports et frais de téléphone, ne sont pas compris dans cet émolument.
 Art. 2 *
 1
 Les émoluments sont les suivants:
-1. * Pour jugements relatifs au genre et au montant de l’indemnité
-d’expropriation, aux demandes ultérieures d’indemnité, au montant de
-l’indemnité en cas de renonciation à l’expropriation, au droit à
-rétrocession et aux demandes qui en découlent, aux indemnités en raison
-du ban d’expropriation, ainsi qu’aux litiges au sens de l’article 47, alinéa 3
-de la loi sur l’expropriation, lorsque la valeur litigieuse est
+1. * Pour jugements relatifs au genre et au montant de l’indemnité d’expropriation, aux demandes ultérieures d’indemnité, au montant de l’indemnité en
+cas de renonciation à l’expropriation, au droit à rétrocession et aux demandes qui en découlent, aux indemnités en raison du ban d’expropriation, ainsi qu’aux litiges au sens de l’article 47, alinéa 3 de la loi sur l’expropriation, lorsque la valeur litigieuse est
 a
 de 50 à 5000:
 CHF 10 à 200
@@ -54,8 +48,7 @@ CHF 7000 à 20'000
 2. Pour jugements relatifs à l'extension de l'expropriation à la demande de
 l'expropriant ou de l'exproprié:
 CHF 100 à 400
-3. Pour jugements sur les cas et les conditions du dédommagement en
-nature:
+3. Pour jugements sur les cas et les conditions du dédommagement en nature:
 CHF 100 à 400
 4. Pour jugements sur les travaux d'adaptation :
 CHF 100 à 400
@@ -74,15 +67,14 @@ RSB 711.0
 
 2
 
-Pour jugements sur les objets soumis par entente à la commission
-d'estimation:
+Pour jugements sur les objets soumis par entente à la commission d'estimation:
 CHF 200 à 600
 Pour jugements rendus par le président en qualité de juge unique:
 CHF
 100 à 200
 Pour l'audience de conciliation devant le président:
 CHF 100 à 200
-Pour d'autres jugements non spécialement désignés ci-dessus: CHF 100 à
+Pour d'autres jugements non spécialement désignés ci-dessus:CHF 100 à
 600
 
 Art. 3 *
@@ -91,9 +83,8 @@ Pour les jugements du Tribunal administratif, l'émolument est de 200 à 10'000
 francs.
 2
 
-Pour les jugements du président de la cour compétente du Tribunal
-administratif et des membres du Tribunal administratif statuant en qualité de
-juges uniques 40 à 400 francs. *
+Pour les jugements du président de la cour compétente du Tribunal administratif et des membres du Tribunal administratif statuant en qualité de juges
+uniques 40 à 400 francs. *
 Art. 4
 1
 Pour les affaires longues et compliquées, ayant une valeur litigieuse élevée,
@@ -104,7 +95,7 @@ Art. 5 *
 1
 Les émoluments pour l'activité du bureau du registre foncier sont déterminés
 selon l'ordonnance du 22 février 1995 fixant les émoluments de l'administration
-cantonale (ordonnance sur les émoluments, OEmo)1). *
+cantonale (ordonnance sur les émoluments, OEmo)2). *
 2
 
 …*
@@ -116,13 +107,13 @@ Art. 6 *
 Art. 7 *
 1
 Le président et le vice-président remettront chaque semestre à la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques un rapport
-écrit sur le travail fourni et le temps qu'ils y ont consacré. *
+l’intérieur et de la justice un rapport écrit sur le travail fourni et le temps qu'ils y
+ont consacré. *
 Art. 8 *
 1
 Le secrétaire est le comptable de la commission.
 
-1)
+2)
 
 RSB 154.21
 
@@ -138,8 +129,7 @@ Art. 9
 Pour la participation à des procédures d'instruction (inspections des lieux,
 etc.), il est versé une indemnité kilométrique qui correspond au tarif maximal
 applicable en l'occurrence, conformément aux dispositions du Conseil-exécutif
-concernant l'utilisation de véhicules motorisés privés pour les besoins du
-service. *
+concernant l'utilisation de véhicules motorisés privés pour les besoins du service. *
 3
 
 La même réglementation est applicable lorsqu'une procédure d'instruction est
@@ -166,22 +156,19 @@ Le secrétaire est l'archiviste de la commission.
 
 Une année au plus tard après la liquidation des affaires, les dossiers seront
 déposés par le secrétaire aux archives centrales des commissions d'estimation
-en matière d'expropriation. La Direction de la justice, des affaires communales
-et des affaires ecclésiastiques décide de l'emplacement des archives
-centrales. *
+en matière d'expropriation. La Direction de l’intérieur et de la justice décide de
+l'emplacement des archives centrales. *
 Art. 12 *
 1
 Les présidents des commissions d'estimation remettront chaque année à fin
-janvier un rapport d'activité concernant l'exercice écoulé à la Direction de la
-justice, des affaires communales et des affaires ecclésiastiques à l'intention du
-Grand Conseil.
+janvier un rapport d'activité concernant l'exercice écoulé à la Direction de l’intérieur et de la justice à l'intention du Grand Conseil. *
 Art. 13 *
 1
 A dater de la publication de l'ouverture de la procédure, l'expropriant peut,
-moyennant l'attestation que la personne visée par l'expropriation en a été
-informée, faire inscrire dans le registre foncier le ban, au sens de l'article 31 de
-la loi sur l'expropriation1), pour les biens-fonds en question.
-1)
+moyennant l'attestation que la personne visée par l'expropriation en a été informée, faire inscrire dans le registre foncier le ban, au sens de l'article 31 de la
+loi sur l'expropriation3), pour les biens-fonds en question.
+
+3)
 
 RSB 711.0
 
@@ -232,8 +219,7 @@ Décision
 13.01.2007
 28.03.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 24.09.1966
 30.05.1967
 01.01.1968
@@ -272,12 +258,18 @@ vigueur
 28.03.2007
 28.03.2007
 14.10.2009
+02.09.2020
+02.09.2020
+02.09.2020
 
 01.05.2007
 01.05.2007
 01.05.2007
 01.05.2007
 01.01.2010
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -316,13 +308,15 @@ Art. 5 al. 1
 Art. 5 al. 2
 Art. 11 al. 2
 Art. 6
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 6
 Art. 7
 Art. 8
 Art. 9 al. 1
 Art. 2 al. 1, 1.
+Art. 7 al. 1
+Art. 11 al. 2
+Art. 12 al. 1
 
 première version
 introduit
@@ -395,12 +389,18 @@ modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
 
 07-41
 07-41
 07-41
 07-41
 09-119
+20-089
+20-089
+20-089
 
 711.1
 
@@ -418,14 +418,12 @@ Référence ROB
 02.09.1966
 28.03.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 24.09.1966
 01.05.2007
 
 Texte législatif
-Titre de l'acte
-législatif
+Titre de l'acte législatif
 Art. 2
 Art. 2 al. 1, 1.
 Art. 3
@@ -454,12 +452,15 @@ Art. 6
 Art. 6
 Art. 7
 Art. 7 al. 1
+Art. 7 al. 1
 Art. 8
 Art. 8
 Art. 9 al. 1
 Art. 9 al. 2
 Art. 11 al. 2
+Art. 11 al. 2
 Art. 12
+Art. 12 al. 1
 Art. 13
 
 première version
@@ -496,12 +497,15 @@ modifié
 28.03.2007
 28.03.2007
 10.11.1993
+02.09.2020
 23.03.1983
 28.03.2007
 28.03.2007
 23.09.1987
 27.11.2004
+02.09.2020
 10.11.1993
+02.09.2020
 25.04.1967
 
 01.07.1983
@@ -532,12 +536,15 @@ modifié
 01.05.2007
 01.05.2007
 01.01.1994
+01.11.2020
 01.07.1983
 01.05.2007
 01.05.2007
 01.01.1988
 01.03.2005
+01.11.2020
 01.01.1994
+01.11.2020
 30.05.1967
 
 modifié
@@ -570,7 +577,10 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -604,10 +614,17 @@ introduit
 07-41
 07-41
 1993 d 682 | f 725
+20-089
 1983 d 152 | f 158
 07-41
 07-41
 1987 d 276 | 284
 05-5
+20-089
 1993 d 682 | f 725
+20-089
 1967 d 71 | f 77
+
+7
+
+711.1
