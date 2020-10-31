@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "553.1"
 title: "Gastwirtschaftsgesetz"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/184977/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/238069/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14049"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 553.1
 
 Gastwirtschaftsgesetz
-vom 26. November 1995 (Stand 22. Januar 2008)
+vom 26. November 1995 (Stand 1. November 2020)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 25. Oktober 19941 Kenntnis genommen und
@@ -94,7 +94,7 @@ Grundsatz
 
 Eines Patentes bedürfen:
 a) die gastgewerbliche Tätigkeit;
-b) der Kleinhandel mit gebrannten Wassern. 5
+b) der Kleinhandel mit gebrannten Wassern.5
 1
 
 Art. 4
@@ -118,7 +118,7 @@ Art. 5
 
 Inhaber
 
-Das Patent lautet auf den verantwortlichen Betriebsleiter und ist nicht übertrag bar.
+Das Patent lautet auf den verantwortlichen Betriebsleiter und ist nicht übertragbar.
 1
 
 3. Zuständigkeit
@@ -246,7 +246,7 @@ Es wird entzogen, wenn:
 553.1
 2.
 
-im Betrieb Vorschriften der Betäubungsmittelgesetzgebung 7 verletzt werden.
+im Betrieb Vorschriften der Betäubungsmittelgesetzgebung7 verletzt werden.
 
 2. Patent für einen Anlass
 Art. 14
@@ -256,7 +256,7 @@ Art. 14
 Voraussetzungen
 
 Das Patent für einen Anlass wird erteilt, wenn:
-a) der Gesuchsteller handlungsfähig 8 und charakterlich geeignet ist und für eine
+a) der Gesuchsteller handlungsfähig8 und charakterlich geeignet ist und für eine
 einwandfreie Betriebsführung Gewähr bietet;
 b) der nachgesuchten gastgewerblichen Nutzung keine bau-, feuer- und lebensmittelpolizeilichen Vorschriften entgegenstehen.
 1
@@ -366,16 +366,19 @@ Er hat insbesondere:
 a) dafür zu sorgen, dass die Nachbarschaft nicht durch übermässige Einwirkungen belästigt wird;
 b) den Beginn der Schliessungszeit eine Viertelstunde vorher anzukünden und
 die Gäste zum rechtzeitigen Verlassen des Betriebes aufzufordern;
+c)* …
+d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
 2
 
 6
 
 553.1
-c) das Spielen um hohe Geldbeträge oder Sachwerte zu verbieten; 9
-d) Art und Preise der gastgewerblichen Leistungen gut sichtbar bekanntzugeben;
-e) Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten,
+e)
+
+Gäste, die der Aufforderung zur Einhaltung der Ordnung keine Folge leisten,
 wegzuweisen. Kann er die Wegweisung nicht durchsetzen, nimmt er die Hilfe
 der Polizei in Anspruch.
+
 Art. 22
 
 b) bei Berechtigung zum Alkoholausschank
@@ -388,14 +391,14 @@ b) hat wenigstens drei alkoholfreie Getränke billiger anzubieten als das günst
 Er darf keine alkoholischen Getränke abgeben:
 1. Betrunkenen;
 2.* …
-3. Jugendlichen unter 16 Jahren.10
+3. Jugendlichen unter 16 Jahren.9
 2
 
 3
 
-Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser 11 abgeben.
+Er darf Jugendlichen unter 18 Jahren keine gebrannten Wasser10 abgeben.
 
-III. Kleinhandel mit gebrannten Wassern 12
+III. Kleinhandel mit gebrannten Wassern11
 Art. 23
 
 (3.)
@@ -404,7 +407,7 @@ Patent für einen Betrieb
 a) Voraussetzungen
 
 Das Patent für einen Betrieb wird erteilt, wenn der Gesuchsteller:
-a) handlungsfähig ist;13
+a) handlungsfähig ist;12
 b) charakterlich geeignet ist und Gewähr für eine einwandfreie Betriebsführung
 bietet;
 c) zur Nutzung des Betriebes berechtigt ist.
@@ -418,13 +421,18 @@ Für Dauer und Verlust des Patentes werden die Bestimmungen dieses Gesetzes
 über die gastgewerbliche Tätigkeit sachgemäss angewendet.
 1
 
+Art. 25
+
+Patent für einen Anlass
+
+Für die Erteilung des Patentes für einen Anlass wird die Bestimmung dieses Gesetzes über die gastgewerbliche Tätigkeit sachgemäss angewendet.
+1
+
 9
 10
 11
 12
-13
 
-Siehe auch BG über die Spielbanken vom 5. Oktober 1929, SR 935.52.
 Siehe Art. 136 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937, SR 311.0.
 Siehe Art. 41 Abs. 1 lit. i des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. Juni
 1932, SR 680.
@@ -435,13 +443,6 @@ Art. 13 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210.
 7
 
 553.1
-Art. 25
-
-Patent für einen Anlass
-
-Für die Erteilung des Patentes für einen Anlass wird die Bestimmung dieses Gesetzes über die gastgewerbliche Tätigkeit sachgemäss angewendet.
-1
-
 Art. 26
 
 Betriebsführung
@@ -449,9 +450,9 @@ Betriebsführung
 Gebrannte Wasser dürfen nicht abgegeben werden:
 a) Betrunkenen;
 b)* …
-c) Jugendlichen unter 18 Jahren;14
+c) Jugendlichen unter 18 Jahren;13
 d) zum Genuss an Ort und Stelle. Vorbehalten bleibt eine Ausnahmebewilligung
-für die unentgeltliche Abgabe zu Werbezwecken. 15
+für die unentgeltliche Abgabe zu Werbezwecken.14
 1
 
 IIIbis. Kleinhandel mit alkoholischen Getränken*
@@ -476,7 +477,7 @@ Strafbestimmungen bei Übertretungen
 a) allgemein
 
 Mit Busse wird bestraft, wer ohne Patent eine gastgewerbliche Tätigkeit oder den
-Kleinhandel mit gebrannten Wassern16 ausübt.
+Kleinhandel mit gebrannten Wassern15 ausübt.
 1
 
 Art. 28
@@ -490,9 +491,17 @@ b) während der Schliessungszeit Gäste bewirtet, deren Anwesenheit duldet oder
 den Kontrollorganen verheimlicht.
 1
 
+Art. 29
+
+c) Gäste
+
+Mit Busse werden Gäste bestraft, die den Anordnungen des Patentinhabers oder
+seines Stellvertreters zur Einhaltung der Ordnung keine Folge leisten.
+1
+
+13
 14
 15
-16
 
 8
 
@@ -504,14 +513,6 @@ Siehe Art. 39 Abs. 4 des BG über die gebrannten Wasser (Alkoholgesetz) vom 21. 
 SR 680.
 
 553.1
-Art. 29
-
-c) Gäste
-
-Mit Busse werden Gäste bestraft, die den Anordnungen des Patentinhabers oder
-seines Stellvertreters zur Einhaltung der Ordnung keine Folge leisten.
-1
-
 Art. 29bis*
 
 Kleinhandel
@@ -524,7 +525,7 @@ c) durch allgemein zugängliche Warenverkaufsautomaten.
 
 Art. 30
 
-17
+16
 
 Art. 31
 
@@ -532,7 +533,7 @@ Aufhebung bisherigen Rechts
 
 1
 
-Das Gastwirtschaftsgesetz vom 1. Dezember 198318 wird aufgehoben.
+Das Gastwirtschaftsgesetz vom 1. Dezember 198317 wird aufgehoben.
 
 Art. 32
 
@@ -568,15 +569,6 @@ Fr. 600 000.– werden einer Kreditreserve «Massnahmen zur Förderung der Ausun
 Die verbleibenden Mittel werden der Spezialfinanzierung für Tourismus zugeführt.
 3
 
-17
-18
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 19–106 (sGS 553.1).
-
-9
-
-553.1
 Art. 35
 
 d) Dienstbarkeitsverträge
@@ -585,6 +577,15 @@ Bestehende Dienstbarkeitsverträge, die zugunsten des Staates Ausschank und
 Verkauf alkoholischer Getränke auf einem Grundstück verbieten, werden auf Begehren des Eigentümers aufgelöst.
 1
 
+16
+17
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+nGS 19–106 (sGS 553.1).
+
+9
+
+553.1
 Die Regierung regelt durch Verordnung die Rückerstattung der Entschädigung
 und deren Verwendung.
 2
@@ -607,9 +608,9 @@ Art. 37
 
 Vollzugsbeginn
 
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes. 19
+Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.18
 
-19
+18
 
 10
 
@@ -623,6 +624,7 @@ Erlass
 Art. 2
 Art. 16
 Art. 20
+Art. 21, Abs. 2, c)
 Art. 22, Abs. 2, 2.
 Art. 26, Abs. 1, b)
 Gliederungstitel 3bis.
@@ -636,6 +638,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -645,6 +648,7 @@ nGS-Fundstelle
 43-70
 43-70
 43-70
+2020-066
 34-24
 34-24
 34-24
@@ -656,6 +660,7 @@ Erlassdatum
 22.01.2008
 22.01.2008
 22.01.2008
+21.04.2020
 14.01.1999
 14.01.1999
 14.01.1999
@@ -667,6 +672,7 @@ Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
+01.11.2020
 keine Angabe
 keine Angabe
 keine Angabe
@@ -683,6 +689,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 
 nGS-Fundstelle
 37–63
@@ -694,6 +701,7 @@ nGS-Fundstelle
 43-70
 43-70
 43-70
+2020-066
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -706,6 +714,7 @@ Erlassdatum
 22.01.2008
 22.01.2008
 22.01.2008
+21.04.2020
 
 Vollzugsbeginn
 01.04.1996
@@ -717,6 +726,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.11.2020
 
 Bestimmung
 Erlass
@@ -728,5 +738,6 @@ Art. 16
 Art. 20
 Art. 26bis
 Art. 29bis
+Art. 21, Abs. 2, c)
 
 11
