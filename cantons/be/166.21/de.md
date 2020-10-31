@@ -3,169 +3,90 @@ jurisdiction: "BE"
 number: "166.21"
 title: "Verordnung über die Entschädigung der Mitglieder der Anwalts- und Notariatsprüfungskommission"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/123263/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22186"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Entschädigung der Mitglieder der Anwalts- und Notariatsprüfungskommission (EMPV)
 
-166.21
-
-Verordnung
-über die Entschädigung der Mitglieder der Anwalts- und
-Notariatsprüfungskommission (EMPV)
-vom 25.10.2006 (Stand 01.01.2007)
+vom 25.10.2006 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 4 und 5 des Kantonalen Anwaltsgesetzes vom 28. März
-2006 (KAG)1) und auf Artikel 5 des Notariatsgesetzes vom 22. November 2005
-(NG)2),
+
+gestützt auf die Artikel 4 und 5 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG)[^1] und auf Artikel 5 des Notariatsgesetzes vom 22. November 2005 (NG)[^2],
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
-Art. 1
-Grundsatz
-1
-Die Mitglieder der Anwalts- und der Notariatsprüfungskommission sowie die
-Protokollführerinnen und Protokollführer erhalten für ihre Mitwirkung an den
-Prüfungen eine Entschädigung.
-Art. 2
-Bemessung
-1
-Die Entschädigung wird nach Zeitaufwand bemessen.
-2
 
-Bei den mündlichen Prüfungen wird die Vorbereitung, die Prüfungsabnahme
-und die Protokollführung entschädigt. Die Entschädigung berechnet sich nach
-der verdoppelten Prüfungszeit. Dadurch ist auch die Vorbereitungszeit abgegolten.
-3
+###### Art. 1 Grundsatz
 
-Bei den schriftlichen Prüfungen werden die Vorbereitung und die Korrektur
-entschädigt.
-Art. 3
+<sup>1</sup> Die Mitglieder der Anwalts- und der Notariatsprüfungskommission sowie die Protokollführerinnen und Protokollführer erhalten für ihre Mitwirkung an den Prüfungen eine Entschädigung.
 
-Ansätze
-1. Mitglieder
-1
-Die Mitglieder der Anwalts- und der Notariatsprüfungskommission erhalten
-eine Entschädigung von 150 Franken pro Stunde.
-2
+###### Art. 2 Bemessung
 
-Mitglieder, die in einem Arbeitsverhältnis zur Universität stehen, erhalten eine
-Entschädigung von 100 Franken pro Stunde.
-1)
+<sup>1</sup> Die Entschädigung wird nach Zeitaufwand bemessen.
 
-BSG 168.11
-BSG 169.11
-* Änderungstabellen am Schluss des Erlasses
-06-121
-2)
+<sup>2</sup> Bei den mündlichen Prüfungen wird die Vorbereitung, die Prüfungsabnahme und die Protokollführung entschädigt. Die Entschädigung berechnet sich nach der verdoppelten Prüfungszeit. Dadurch ist auch die Vorbereitungszeit abgegolten.
 
-166.21
+<sup>3</sup> Bei den schriftlichen Prüfungen werden die Vorbereitung und die Korrektur entschädigt.
 
-2
+###### Art. 3 Ansätze 1. Mitglieder
 
-3
+<sup>1</sup> Die Mitglieder der Anwalts- und der Notariatsprüfungskommission erhalten eine Entschädigung von 150 Franken pro Stunde.
 
-Mitglieder, die in einem Arbeitsverhältnis zum Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 100 Franken pro Stunde. Für
-mündliche Prüfungen, die während der Arbeitszeit abgenommen werden, ist in
-Abweichung von Artikel 2 Absatz 2 nur die einfache Prüfungszeit anrechenbar.
-Art. 4
-2. Protokollführerinnen und Protokollführer
-1
-Die Protokollführerinnen und Protokollführer erhalten eine Entschädigung von
-80 Franken pro Stunde. Wenn sie in einem Arbeitsverhältnis zur Universität
-stehen, beträgt die Entschädigung 60 Franken pro Stunde.
-2
+<sup>2</sup> Mitglieder, die in einem Arbeitsverhältnis zur Universität stehen, erhalten eine Entschädigung von 100 Franken pro Stunde.
 
-Protokollführerinnen und Protokollführer, die in einem Arbeitsverhältnis zum
-Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 60
-Franken pro Stunde. Die Entschädigung wird nur ausgerichtet, wenn die Prüfung ausserhalb der Arbeitszeit stattfindet.
-3
+<sup>3</sup> Mitglieder, die in einem Arbeitsverhältnis zum Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 100 Franken pro Stunde. Für mündliche Prüfungen, die während der Arbeitszeit abgenommen werden, ist in Abweichung von Artikel 2 Absatz 2 nur die einfache Prüfungszeit anrechenbar.
 
-In Abweichung von Artikel 2 Absatz 2 ist nur die einfache Prüfungszeit anrechenbar.
-Art. 5
-3. Präsidentinnen und Präsidenten
-1
-Die Präsidentinnen und Präsidenten der Prüfungskommissionen erhalten zusätzlich zur individuellen Prüfungsentschädigung eine Pauschalentschädigung
-von 1800 Franken pro Jahr.
-2
+###### Art. 4 2. Protokollführerinnen und Protokollführer
 
-Für Präsidentinnen und Präsidenten, die in einem Arbeitsverhältnis zur Universität oder zum Kanton stehen, beträgt die Pauschalentschädigung 1200
-Franken pro Jahr.
-Art. 6
-Auszahlung
-1
-Die Auszahlung der Entschädigungen erfolgt für die Anwaltsprüfungen durch
-das Obergericht, für die Notariatsprüfungen durch die Justiz-, Gemeinde- und
-Kirchendirektion.
-Art. 7
-Entschädigungen als Drittmittel
-1
-Die Entschädigungen an die Mitarbeiterinnen und Mitarbeiter der Universität
-Bern gelten als Drittmittel im Sinne von Artikel 69 des Gesetzes vom 5. Sep tember 1996 über die Universität (UniG)1).
+<sup>1</sup> Die Protokollführerinnen und Protokollführer erhalten eine Entschädigung von 80 Franken pro Stunde. Wenn sie in einem Arbeitsverhältnis zur Universität stehen, beträgt die Entschädigung 60 Franken pro Stunde.
 
-1)
+<sup>2</sup> Protokollführerinnen und Protokollführer, die in einem Arbeitsverhältnis zum Kanton, nicht aber zur Universität stehen, erhalten eine Entschädigung von 60 Franken pro Stunde. Die Entschädigung wird nur ausgerichtet, wenn die Prüfung ausserhalb der Arbeitszeit stattfindet.
 
-BSG 436.11
+<sup>3</sup> In Abweichung von Artikel 2 Absatz 2 ist nur die einfache Prüfungszeit anrechenbar.
 
-3
+###### Art. 5 3. Präsidentinnen und Präsidenten
 
-166.21
+<sup>1</sup> Die Präsidentinnen und Präsidenten der Prüfungskommissionen erhalten zusätzlich zur individuellen Prüfungsentschädigung eine Pauschalentschädigung von 1800 Franken pro Jahr.
 
-Art. 8
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 21. Dezember 1994 über die Entschädigung der Mitglieder der Prüfungskommissionen für Fürsprecher und für Notare (BSG 166.21)
-wird aufgehoben.
-Art. 9
-Inkrafttreten
-1
-Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+<sup>2</sup> Für Präsidentinnen und Präsidenten, die in einem Arbeitsverhältnis zur Universität oder zum Kanton stehen, beträgt die Pauschalentschädigung 1200 Franken pro Jahr.
 
-Bern, 25. Oktober 2006
+###### Art. 6 Auszahlung
 
-Im Namen des Regierungsrates
-Der Präsident: Luginbühl
-Der Staatsschreiber: Nuspliger
+<sup>1</sup> Die Auszahlung der Entschädigungen erfolgt für die Anwaltsprüfungen durch das Obergericht, für die Notariatsprüfungen durch die Direktion für Inneres und Justiz. \*
 
-166.21
+###### Art. 7 Entschädigungen als Drittmittel
 
-4
+<sup>1</sup> Die Entschädigungen an die Mitarbeiterinnen und Mitarbeiter der Universität Bern gelten als Drittmittel im Sinne von Artikel 69 des Gesetzes vom 5. September 1996 über die Universität (UniG)[^3].
+
+###### Art. 8 Aufhebung eines Erlasses
+
+<sup>1</sup> Die Verordnung vom 21. Dezember 1994 über die Entschädigung der Mitglieder der Prüfungskommissionen für Fürsprecher und für Notare (BSG 166.21) wird aufgehoben.
+
+###### Art. 9 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+
+Bern, 25. Oktober 2006 Im Namen des Regierungsrates Der Präsident: Luginbühl Der Staatsschreiber: Nuspliger
 
 Änderungstabelle - nach Beschluss
-Beschluss
-25.10.2006
 
-Inkrafttreten
-01.01.2007
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-06-121
-
-5
-
-166.21
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 25.10.2006 | 01.01.2007 | Erlass | Erstfassung | 06-121 |
+| 02.09.2020 | 01.11.2020 | Art. 6 Abs. 1 | geändert | 20-091 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
 
-Beschluss
-25.10.2006
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2006 | 01.01.2007 | Erstfassung | 06-121 |
+| Art. 6 Abs. 1 | 02.09.2020 | 01.11.2020 | geändert | 20-091 |
 
-Inkrafttreten
-01.01.2007
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-06-121
+[^1]: BSG 168.11
+[^2]: BSG 169.11
+[^3]: BSG 436.11
