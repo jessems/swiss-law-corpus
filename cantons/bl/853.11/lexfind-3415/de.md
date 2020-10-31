@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "853.11"
 title: "Verordnung über die Behindertenhilfe"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/190992/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/222323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3415"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Behindertenhilfe (BHV)
-Vom 6. Dezember 2016 (Stand 1. Januar 2019)
-
+Vom 6. Dezember 2016 (Stand 1. November 2020)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf das Gesetz vom 29. September 20161) über die Behindertenhilfe
 (BHG),
@@ -81,7 +80,7 @@ im Bereich Tagesgestaltung in eine tiefere Bedarfsstufe.
 § 2
 Nicht personale Leistungen
 1
-Als nicht personale in Institutionen gemäss dem Bundesgesetz vom 6. Oktober 20061) über die Institutionen zur Förderung der Eingliederung von invaliden
+Als nicht personale in Institutionen gemäss dem Bundesgesetz vom 6. Oktober 20063) über die Institutionen zur Förderung der Eingliederung von invaliden
 Personen (IFEG) erbrachte Leistungen (IFEG-Leistungen) sind behinderungsbedingt notwendige personenunabhängige und personenabhängige Leistungen anrechenbar, insbesondere:
 a.
 Unterkunft und Infrastruktur inklusive Gebäude- und Verwaltungskosten,
@@ -106,7 +105,7 @@ Beratungsangebote:
 1.
 Sozialberatung von Personen mit Behinderung bzw. Angehörigen
 und weiteren Bezugspersonen (einzeln oder in Gruppen);
-1) SR 831.26
+3) SR 831.26
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -203,7 +202,7 @@ Anmeldung und anzuwendendes Instrument für die individuelle
 Bedarfsermittlung
 1
 Personen mit Behinderung oder mit Anspruch auf Bedarfsermittlung gemäss
-§ 10 Abs. 1 BHG1), die erstmals Leistungen der Behindertenhilfe Basel-Landschaft beantragen wollen, melden sich zur Bedarfsermittlung beim Amt für
+§ 10 Abs. 1 BHG4), die erstmals Leistungen der Behindertenhilfe Basel-Landschaft beantragen wollen, melden sich zur Bedarfsermittlung beim Amt für
 Kind, Jugend und Behindertenangebote (AKJB) an.
 2
 Das AKJB prüft die Zugangsberechtigung und teilt diese der Person mit Behinderung schriftlich mit dem Hinweis auf die Möglichkeit der Unterstützung bei
@@ -233,7 +232,7 @@ a.
 bei der erstmaligen, ausschliesslichen Inanspruchnahme von Leistungen
 im Lebensbereich Tagesstruktur in Institutionen gemäss IFEG;
 abis. * bei der nachträglichen Inanspruchnahme von Leistungen im Lebensbereich Tagesstruktur zusätzlich zu Leistungen des Lebensbereichs Wohnen;
-1) SGS 853
+4) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -264,12 +263,12 @@ Kanton dies zulässt.
 Abklärung der Zugangsberechtigung zur Bedarfsermittlung für
 Personen ohne IV-Berechtigung
 1
-Behinderte Minderjährige gemäss § 4 Abs. 3 BHG1) gelten als Personen mit
+Behinderte Minderjährige gemäss § 4 Abs. 3 BHG5) gelten als Personen mit
 Behinderung, wenn eine Indikation für die Sonderschulung einer vom Kanton
 bestimmten Abklärungsstelle für den schulischen Bereich unmittelbar vor Inanspruchnahme der Leistungen der Behindertenhilfe vorgelegen hat. Sie gelten
 als behindert mit einem IV-Grad von 100 %.
 2
-Bei Personen, die gemäss § 4 Abs. 2 BHG2) als Personen mit Behinderung
+Bei Personen, die gemäss § 4 Abs. 2 BHG6) als Personen mit Behinderung
 gelten und die persönlichen Voraussetzungen für einen Anspruch auf Ergänzungsleistungen bzw. auf eine Hilflosenentschädigung nicht erfüllen, stellt die
 FAS bei nicht eindeutigen Fällen den Rentengrad bzw. die Stufe der Hilflosenentschädigung fest.
 § 11
@@ -285,8 +284,8 @@ Die Person mit Behinderung reicht den ausgefüllten IHP der FAS ein.
 4
 Die FAS überprüft den IHP und nimmt gegebenenfalls eine Differenzbereinigung mit der Person mit Behinderung vor. Dabei kann sie der Person mit Be hinderung Empfehlungen für den Leistungsbezug abgeben.
 
-1) SGS 853
-2) SGS 853
+5) SGS 853
+6) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -296,13 +295,13 @@ GS 2016.072
 
 853.11
 
-5
-
 Sie plausibilisiert und quantifiziert den individuellen Bedarf, legt den Leistungsumfang und den Überprüfungszeitpunkt des IHP fest und übermittelt die
 Bedarfsermittlung an das AKJB.
 6
 Das AKJB informiert die Person mit Behinderung über die voraussichtliche
 Bedarfsstufenzuweisung und stellt ihr das Antragsformular für die Kostenübernahmegarantie zu.
+5
+
 § 12
 Bedarfsermittlung mittels IBBplus
 1
@@ -349,13 +348,13 @@ GS 2016.072
 
 853.11
 
-2
-
 Die Bedarfsermittlung setzt eine Anmeldung gemäss § 9 dieser Verordnung
 voraus.
 3
 Leistungen, die durch den ermittelten Zusatzbedarf entfallen, werden in der
 Bedarfsermittlung berücksichtigt.
+2
+
 § 15
 Bewilligung des Leistungsbezugs
 1
@@ -387,8 +386,8 @@ Bezieht eine Person mit Behinderung keine Leistungen in den Bereichen
 Wohnen und Tagesstruktur und wird sie vom familiären Umfeld betreut, werden Leistungen mit einem Kostendach gemäss Anhang 5 bewilligt. Eine Verrechnung mit einer allfälligen Hilflosenentschädigung erfolgt nicht.
 7
 Behinderte Minderjährige ohne Anspruch auf Ergänzungsleistungen gemäss
-§ 21 BHG1), deren Erziehungsberechtigte aufgrund einer hypothetischen ELBerechnung für die Leistungen der Behindertenhilfe die Kosten tragen müssten, beteiligen sich an diesen gemäss den Ansätzen in der Kinder- und Ju gendhilfe. *
-1) SGS 853
+§ 21 BHG7), deren Erziehungsberechtigte aufgrund einer hypothetischen ELBerechnung für die Leistungen der Behindertenhilfe die Kosten tragen müssten, beteiligen sich an diesen gemäss den Ansätzen in der Kinder- und Ju gendhilfe. *
+7) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -445,8 +444,6 @@ GS 2016.072
 
 853.11
 
-2ter
-
 Die Person mit Behinderung sowie die betreuende Institution erhalten in diesem Fall eine vorläufige Kostenübernahmegarantie für die institutionsspezifische Pauschale der Bedarfsstufe IBB2 bzw. IHP4 für maximal 3 Monate. *
 3
 Nach Abschluss der individuellen Bedarfsermittlung wird mit der Institution
@@ -455,6 +452,7 @@ rückwirkend ab Eintritt der Person mit Behinderung entsprechend der definitiven
 Kann die Bedarfsermittlung nicht abgeschlossen werden, insbesondere weil
 die Person mit Behinderung innerhalb der ersten drei Monate wieder aus der
 Institution austritt, wird die vorläufige Kostenübernahmegarantie für den Zeitraum der Inanspruchnahme der Leistung zur definitiven erhoben. *
+2ter
 
 3 Finanzierung der Leistungen
 3.1 Festlegung der Normkosten
@@ -533,9 +531,6 @@ TaxpunktNorm x 360/12 x 70
 TaxpunktInst x 360/12 x 90
 TaxpunktNorm x 360/12 x 90
 
-2
-
-Die Betreuungspauschalen für die Leistungen in den Bereichen Tagesgestaltung und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
 a.
 b.
 c.
@@ -559,6 +554,9 @@ TaxpunktNorm x 260/12 x 42
 TaxpunktInst x 260/12 x 54
 TaxpunktNorm x 260/12 x 54
 
+Die Betreuungspauschalen für die Leistungen in den Bereichen Tagesgestaltung und Arbeit berechnen sich (bei einem Pensum von 100%) wie folgt:
+2
+
 § 23
 
 Festlegung der Normkosten für nicht personale IFEG-Leistungen
@@ -574,8 +572,6 @@ GS 2016.072
 
 853.11
 
-2
-
 Der Regierungsrat berücksichtigt bei der Festlegung der Objektnormkosten
 die Ist-Kosten und die Leistungsmenge in den beiden Kantonen Basel-Stadt
 und Basel-Landschaft pro Leistungsbereich, sowie insbesondere die regulatorischen und finanzpolitischen Rahmenbedingungen sowie die Preisentwicklungen der für die Leistungserbringung relevanten Faktoren. Er kann zudem die
@@ -584,6 +580,8 @@ IBB-Vergleichswerte anderer Kantone berücksichtigen. *
 Der Regierungsrat kann für Gruppen von Institutionen mit ähnlicher Angebotsstruktur unterschiedliche Normkosten definieren.
 4
 …*
+2
+
 § 24
 
 Angleichung der institutionsspezifischen Pauschalen für nicht
@@ -615,10 +613,11 @@ wie folgt:
 Institutionsspezifische Objektpauschale pro Monat
 Normkosten für nicht personale IFEG-Leistungen pro Monat
 (ObjektkostenInst pro Jahr/Anzahl Belegungstage) x 360/12 ObjektkostenNorm pro Belegungstag x 360/12
-2
 
 Die Objektpauschalen für die Leistungen in den Bereichen Tagesgestaltung
 und Arbeit berechnen sich (bei einem Pensum von 100 %) wie folgt:
+2
+
 Institutionsspezifische Objektpauschale pro Monat
 Normkosten für nicht personale IFEG-Leistungen pro Monat
 (ObjektkostenInst pro Jahr/Anzahl Belegungstage) x 260/12 ObjektkostenNorm pro Belegungstag x 260/12
@@ -664,8 +663,6 @@ Anrechnungsfaktor
 0,72
 0,01
 
-3
-
 Für die Festlegung der Bedarfsstufe im Bereich Tagesstruktur kommen die
 Fachleistungsstunden institutionell Wohnen am Tag sowie die Assistenzstunde
 institutionell Wohnen am Tag zur Anwendung.
@@ -676,6 +673,8 @@ fest.
 5
 Leistungen zur Unterstützung des betreuenden familiären Umfelds werden
 als Pauschalen für Assistenz ausgerichtet.
+3
+
 § 28
 
 Festlegung der Normkosten für ambulante nicht personale
@@ -728,7 +727,6 @@ periodisch unter Angabe der betreuten Personen mit Behinderung und der von
 diesen bezogenen Leistungen beim AKJB ein. Einzelheiten sind in den Leis tungsvereinbarungen zu regeln.
 3
 Die Auszahlung erfolgt bei Zusprache eines persönlichen Budgets an die Person mit Behinderung. In allen übrigen Fällen erfolgt sie an die Leistungserbringenden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.072
@@ -737,11 +735,11 @@ GS 2016.072
 
 853.11
 
-4
-
 Bei Verhinderung an der Erbringung der Arbeitsleistung bei Leistungsbezug
 mit einem persönlichen Budget kommen sinngemäss die Bestimmungen zum
 Bezug von Assistenzleistungen der IV zur Anwendung. *
+4
+
 3.4 Planungsbeiträge und Baudarlehen
 § 33
 Voraussetzungen
@@ -755,7 +753,7 @@ c.
 eine Projektplanung.
 2
 Das AKJB beantragt bei dem gemäss Finanzhaushaltsgesetz vom
-18. Juni 19871) bezeichneten zuständigen Organ die Beiträge bzw. das Darlehen und schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw. Darlehensnehmenden eine Leistungsvereinbarung für die Umsetzung des Vorhabens ab.
+1. Juni 20178) bezeichneten zuständigen Organ die Beiträge bzw. das Darlehen und schliesst nach deren bzw. dessen Bewilligung mit dem oder der Beitrags- bzw. Darlehensnehmenden eine Leistungsvereinbarung für die Umsetzung des Vorhabens ab. *
 3
 Es erlässt hierzu Vorgaben für die Durchführung von Raumprojekten.
 
@@ -778,8 +776,7 @@ einen Sonderprivatauszug aus dem Strafregister beibringen.
 Die Betreuung von Personen setzt den Besuch von Fachkursen im Bereich
 der Betreuung der Zielgruppe im Umfang von mindestens 5 Tagen sowie alle
 3 Jahre den Besuch von Fachkursen im Umfang von 3 Tagen voraus. Die zugelassenen Fachkurse werden jährlich vom AKJB bekanntgegeben.
-
-1) GS 29.492 , SGS 310
+8) SGS 310
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -789,15 +786,15 @@ GS 2016.072
 
 853.11
 
-4
-
 Die Planung und fachliche Begleitung der Betreuung von Personen mit
 Sonderbedarf setzt eine 3-jährige Fachausbildung sowie qualifizierte Weiterbildungen in Bezug auf den jeweiligen Unterstützungsbedarf und die spezifischen
-Anforderungen an die Betreuung bzw. Pflege der Person mit Behinderung voraus. Die FAS legt fest, über welche Zusatzqualifikation die Betreuungsperson
+Anforderungen an die Betreuung bzw. Pflege der Person mit Behinderung vor aus. Die FAS legt fest, über welche Zusatzqualifikation die Betreuungsperson
 verfügen bzw. welche spezifische Weiterbildung die Person besuchen muss.
 5
 Bei Verrichtungen der subsidiären Pflege und therapeutischen Unterstützung
 wird die fachkompetente Ausführung sichergestellt.
+4
+
 § 35
 Unabhängige Anlaufstelle
 1
@@ -843,24 +840,24 @@ GS 2016.072
 
 853.11
 
-2
-
 Das AKJB überprüft das Vorliegen der Mindestanforderungen und genehmigt
 im Rahmen der Bewilligung des Leistungsbezugs die Leistungserbringung
 durch die nicht institutionelle Leistungserbringende oder den nicht institutionellen Leistungserbringenden.
 3
 Es führt gemeinsam mit dem Amt für Sozialbeiträge des Kantons Basel-Stadt
 ein Register über die nicht institutionellen Leistungserbringenden. *
+2
+
 4.2 Anerkennung
 § 39
 Anerkennung
 1
-Die Anerkennung erfolgt gestützt auf § 27 BHG1) in der Regel für die Dauer
+Die Anerkennung erfolgt gestützt auf § 27 BHG9) in der Regel für die Dauer
 von 6 Jahren. *
 2
 Sie wird erteilt, wenn die Qualitätssicherung gewährleistet ist. Diese wird in
 Anlehnung an das Referenzsystem „Qualitäts-Richtlinien der SODK Ost+ für
-die Einrichtungen für erwachsene Menschen mit Behinderung (invalide Personen gemäss IFEG)“ vom 12. September 20112) überprüft.
+die Einrichtungen für erwachsene Menschen mit Behinderung (invalide Personen gemäss IFEG)“ vom 12. September 201110) überprüft.
 3
 Für die erstmalige Anerkennung muss die betriebsführende Trägerschaft die
 Einhaltung der Anforderungen des Referenzsystems durch eine externe fachliche Überprüfung (Audit) dokumentieren.
@@ -877,7 +874,7 @@ die Berichterstattung der Leistungserbringenden an das AKJB zusammen
 mit dem externen Prüfungsbericht (Audit) alle 3 Jahre.
 2
 Bei Leistungserbringenden gemäss IFEG erfolgt zudem jährlich ein Betriebsgespräch zur Überprüfung der Erfüllung der Leistungsvereinbarung gemäss
-§ 37 BHG3).
+§ 37 BHG11).
 § 41
 
 Aufsicht über nicht anerkannte Wohnheime für urteilsunfähige
@@ -889,9 +886,9 @@ Prüfungsbericht (Audit) alle 3 Jahre.
 Das Referenzsystem richtet sich nach § 39 Abs. 4 dieser Verordnung.
 3
 Die Leistungserbringenden müssen den Nachweis betreffend Zugang zu einer unabhängigen Anlaufstelle gemäss § 35 dieser Verordnung erbringen.
-1) SGS 853
-2) http://www.sodk.ch/fileadmin/user_upload/Fachbereiche/Behindertenpolitik/IFEG/2011.09.12_SODKOST__QRichtlinien_def_111116.pdf (Zugriff am 10. August 2016).
-3) SGS 853
+9) SGS 853
+10) http://www.sodk.ch/fileadmin/user_upload/Fachbereiche/Behindertenpolitik/IFEG/2011.09.12_SODKOST__QRichtlinien_def_111116.pdf (Zugriff am 10. August 2016).
+11) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -911,6 +908,18 @@ einen Zeitraum von 3 Jahren.
 Die Kommission „Gemeinsame Planung Behindertenhilfe BL/BS“ gibt vor dem
 Entscheid des Regierungsrates über die Bedarfsplanung ihre Stellungnahme
 ab.
+3
+Die Anzahl der Mitglieder setzt sich paritätisch aus den Kantonen BaselLandschaft und Basel-Stadt zusammen. Die Mitglieder des Kantons BaselLandschaft sind: *
+a.
+1 Mitglied der kantonalen IV-Stelle (BL);
+b.
+1 Mitglied des Behindertenforums, Bereich Selbsthilfe;
+c.
+1 Mitglied des Verbands Soziale Unternehmen beider Basel (SUbB);
+d.
+1 Mitglied des Amts für Gesundheit Basel-Landschaft;
+e.
+3 Mitglieder des Amts für Kind, Jugend und Behindertenangebote als federführende Dienststelle.
 
 6 Rechtsmittel
 § 43
@@ -929,15 +938,6 @@ Personen, die gemäss § 1 Abs. 3 bei Inkrafttreten dieser Verordnung die Alters
 1
 Eine Bedarfsermittlung für Sonder- bzw. Zusatzbedarf für Personen mit Behinderung, die zum Zeitpunkt des Inkrafttretens des BHG Leistungen der Behindertenhilfe beziehen, kann frühestens 1 Jahr nach Inkrafttreten des BHG
 beantragt werden.
-§ 46
-Übergangsbestimmung zu § 15 Abs. 5 dieser Verordnung
-1
-Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung im Bereich Wohnen ambulante Leistungen der Behindertenhilfe und parallel einen
-Assistenzbeitrag der IV (Art. 42quater ff. IVG1)) beziehen, geniessen Besitzstand
-bis 31. Dezember 2018.
-
-1) SR 831.20
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.072
@@ -946,13 +946,19 @@ GS 2016.072
 
 853.11
 
+§ 46
+Übergangsbestimmung zu § 15 Abs. 5 dieser Verordnung
+1
+Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung im Bereich Wohnen ambulante Leistungen der Behindertenhilfe und parallel einen
+Assistenzbeitrag der IV (Art. 42quater ff. IVG12)) beziehen, geniessen Besitzstand
+bis 31. Dezember 2018.
 § 47
 Übergangsbestimmung zu § 16 dieser Verordnung
 1
 Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung Leistungen im Bereich Wohnen in einer Institution gemäss IFEG beziehen und gemäss § 16 dieser Verordnung keinen Anspruch auf IFEG-Leistungen haben,
 geniessen Besitzstand.
 2
-Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung ambulante Leistungen der Behindertenhilfe beziehen und nach Ende des Bedarfsvermittlungsverfahren gemäss § 41 Abs. 2 BHG1) unter die absolute Zugangsschwelle gemäss § 16 Abs. 1 dieser Verordnung fallen, geniessen Besitzstand
+Personen mit Behinderung, welche bei Inkrafttreten dieser Verordnung ambulante Leistungen der Behindertenhilfe beziehen und nach Ende des Bedarfsvermittlungsverfahren gemäss § 41 Abs. 2 BHG13) unter die absolute Zugangsschwelle gemäss § 16 Abs. 1 dieser Verordnung fallen, geniessen Besitzstand
 für diese Leistungen. *
 § 48
 Rücklagen der Institutionen gemäss IFEG
@@ -977,8 +983,8 @@ den §§ 21 und 24 dieser Verordnung.
 Erreicht eine Institution gemäss IFEG in allen Leistungsbereichen Normkosten vor dem 1. Januar 2023, verbleibt auch ein positiver Saldo als zweckgebundenes Fremdkapital bis zu diesem Datum bei der Institution. Entnahmen
 richten sich grundsätzlich nach Abs. 1. In Ausnahmefällen können Entnahmen
 zur Deckung von Verlusten bewilligt werden.
-
-1) SGS 853
+12) SR 831.20
+13) SGS 853
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -988,8 +994,8 @@ GS 2016.072
 
 20
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+Änderungstabelle - Nach Beschlussdatum
+Beschlussdatum
 
 Inkraft seit
 
@@ -1289,6 +1295,26 @@ Inhalt geändert
 
 GS 2018.078
 
+20.10.2020
+
+01.11.2020
+
+§ 33 Abs. 2
+
+geändert
+
+GS 2020.080
+
+20.10.2020
+
+01.11.2020
+
+§ 42 Abs. 3
+
+eingefügt
+
+GS 2020.080
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.072
@@ -1300,7 +1326,7 @@ GS 2016.072
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
+Beschlussdatum
 
 Inkraft seit
 
@@ -1528,6 +1554,16 @@ eingefügt
 
 GS 2018.078
 
+§ 33 Abs. 2
+
+20.10.2020
+
+01.11.2020
+
+geändert
+
+GS 2020.080
+
 § 38 Abs. 3
 
 04.12.2018
@@ -1547,6 +1583,16 @@ GS 2018.078
 geändert
 
 GS 2018.078
+
+§ 42 Abs. 3
+
+20.10.2020
+
+01.11.2020
+
+eingefügt
+
+GS 2020.080
 
 § 47 Abs. 2
 
