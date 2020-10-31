@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2018-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2442/show_as_json"
+version: "2020-11-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2718/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (kGPR)
 
-vom 13.05.2004 (Stand 01.07.2018)
+vom 13.05.2004 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -965,7 +965,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die 
 
 <sup>3</sup> Im zweiten Wahlgang ist einzig das einfache Mehr erforderlich. Bei Stimmengleichheit entscheidet das Los (Art. 84).
 
-<sup>4</sup> Die Stichwahl findet am zweiten Sonntag nach dem ersten Wahlgang statt.
+<sup>4</sup> Die Stichwahl findet am dritten Sonntag nach dem ersten Wahlgang statt. \*
 
 ###### Art. 128 Listenhinterlegung
 
@@ -1994,6 +1994,7 @@ CSW BO/Abl. 29/2004, 52/2004
 | 14.12.2017 | 01.07.2018 | Art. 206 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 210 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 221 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
+| 17.06.2020 | 01.11.2020 | Art. 127 Abs. 4 | geändert | RO/AGS 2020-080, 2020-081 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2062,6 +2063,7 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 127 Abs. 2, a) | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 Abs. 2, b) | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 127 Abs. 2, b) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 127 Abs. 4 | 17.06.2020 | 01.11.2020 | geändert | RO/AGS 2020-080, 2020-081 |
 | Art. 128 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 130 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 133 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
