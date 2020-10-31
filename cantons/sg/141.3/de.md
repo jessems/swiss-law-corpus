@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/2768/show_as_json"
+version: "2020-11-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/141.3/versions/3005/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement der Regierung und der Staatskanzlei\*
 
 (GeschR)
 
-vom 07.12.1951 (Stand 01.08.2019)
+vom 07.12.1951 (Stand 01.11.2020)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -102,7 +102,7 @@ verordnen:[^1]
 - k) Konsulate;
 - l) Statistik;
 - m)\* Konsumkredit;[^4]
-- n)\* Lotterien.
+- n)\* Geldspielgesetzgebung.
 
 ###### Art. 22\* Departement des Innern
 
@@ -347,6 +347,7 @@ nGS GS 20, 74
 | Art. 21 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 21, Abs. 1, m) | geändert | 2017-023 | 14.03.2017 | 01.04.2017 |
 | Art. 21, Abs. 1, n) | eingefügt | 2017-023 | 14.03.2017 | 01.04.2017 |
+| Art. 21, Abs. 1, n) | geändert | 2020-067 | 25.08.2020 | 01.11.2020 |
 | Art. 22 | geändert | 46–8 | 14.12.2010 | *keine Angabe* |
 | Art. 22 | geändert | 48–47 | 11.12.2012 | 01.01.2013 |
 | Art. 22 | geändert | 48–38 | 11.12.2012 | 01.01.2013 |
@@ -445,6 +446,7 @@ nGS GS 20, 74
 | 04.04.2017 | 01.01.2018 | Art. 35, Abs. 1, f<sup>bis</sup>) | eingefügt | 2017-054 |
 | 05.12.2017 | 01.01.2018 | Art. 22, Abs. 1, g<sup>sexies</sup>) | eingefügt | 2018-017 |
 | 18.06.2019 | 01.08.2019 | Art. 22, Abs. 1, l) | geändert | 2019-048 |
+| 25.08.2020 | 01.11.2020 | Art. 21, Abs. 1, n) | geändert | 2020-067 |
 
 [^1]: Abgekürzt GeschR. GS 20, 74; bGS 1, 118; nGS 7, 421; nGS 19–75; nGS 39–100. In Vollzug ab 1. Januar 1952.
 [^2]: SR 943.1.
