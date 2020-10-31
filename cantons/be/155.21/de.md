@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/124269/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202013/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über die Verwaltungsrechtspflege (VRPG)
-vom 23.05.1989 (Stand 01.01.2020)
+vom 23.05.1989 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 100 der Kantonsverfassung 1),
+in Ausführung von Artikel 100 der Kantonsverfassung1),
 auf Antrag des Regierungsrates, *
 beschliesst:
 
@@ -198,7 +198,7 @@ die in der Sache zuständige Rechtsmittelbehörde oder, wenn Mitglieder einer
 Kollegialbehörde in den Ausstand treten, die Behörde unter Ausschluss der
 Betroffenen. Ist die Mitarbeiterin oder der Mitarbeiter einer Verwaltungs- oder
 Verwaltungsjustizbehörde betroffen, so entscheidet die vorgesetzte Stelle. Ist
-die Regierungsstatthalterin oder der Regierungsstatthalter betroffen, so entscheidet in jedem Fall die Justiz-, Gemeinde- und Kirchendirektion. *
+die Regierungsstatthalterin oder der Regierungsstatthalter betroffen, so entscheidet in jedem Fall die Direktion für Inneres und Justiz. *
 
 5
 
@@ -216,7 +216,7 @@ die Spruchbehörde nicht mehr ordnungsgemäss besetzt werden kann, entscheidet e
 Mitgliedern, welche die Wählbarkeitsvoraussetzungen erfüllen müssen. *
 5
 
-Über Ablehnung oder Ausstand kann ohne Anhörung der Gegenpartei entschieden werden. Im Übrigen gelten für das Gesuch und die Folgen der Verletzung der Ausstandsvorschriften die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO1)) sinngemäss. *
+Über Ablehnung oder Ausstand kann ohne Anhörung der Gegenpartei entschieden werden. Im Übrigen gelten für das Gesuch und die Folgen der Verletzung der Ausstandsvorschriften die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO) 1) sinngemäss. *
 
 1.2.5 Rechtshilfe
 Art. 10
@@ -243,7 +243,6 @@ selbständig vor den Behörden verfolgen und verteidigen.
 Die in ihrer Handlungsfähigkeit beschränkten Personen sind befugt, mit Bezug auf die Rechte, die ihnen um ihrer Persönlichkeit willen zustehen, und die
 Rechtsgeschäfte, die sie nach den Bestimmungen des Zivilrechtes selbständig
 vornehmen können, vor den Behörden aufzutreten.
-
 1)
 
 SR 272
@@ -1215,8 +1214,8 @@ Art. 70
 Ist der Regierungsrat Beschwerdeinstanz, so obliegt die Beschwerdeinstruktion
 a
 b*
-c
-d
+c*
+d*
 
 1)
 2)
@@ -1224,9 +1223,10 @@ d
 
 der sachlich zuständigen Direktion, wenn sie nicht selber verfügt hat oder
 nicht durch anderes Mitwirken befangen erscheint,
-der Bau-, Verkehrs- und Energiedirektion bei kantonalen Überbauungsordnungen (Art.102 Abs. 3 des Baugesetzes vom 9. Juni 1985 1)),
-der Justiz-, Gemeinde- und Kirchendirektion in den übrigen Fällen und 2)
-der Staatskanzlei, wenn die Justiz-, Gemeinde- und Kirchendirektion verfügt hat.3)
+der Bau- und Verkehrsdirektion bei kantonalen Überbauungsordnungen
+(Art.102 Abs. 3 des Baugesetzes vom 9. Juni 19851)),
+der Direktion für Inneres und Justiz in den übrigen Fällen und2)
+der Staatskanzlei, wenn die Direktion für Inneres und Justiz verfügt hat. 3)
 
 BSG 721.0
 Die Buchstaben c und d entsprechen den bisherigen Buchstaben b und c
@@ -1352,8 +1352,8 @@ der Justizverwaltung,
 c * der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen
 und Fahrzeugführern, ausgenommen gegen Verfügungen in Angelegenheiten der Justizverwaltung,
 c1 * der Rekurskommission der evangelisch-reformierten Landeskirche, ausgenommen gegen Verfügungen in Angelegenheiten der Justizverwaltung,
-d* …
-e* …
+d–e *
+…
 2
 Gegen Verfügungen und Entscheide anderer Behörden ist die Verwaltungsgerichtsbeschwerde unzulässig, wenn diese Behörden nach dem Gesetz kantonal letztinstanzlich entscheiden.
 3
@@ -1382,7 +1382,7 @@ von Versorgungs-, Planungs- und Förderungsgebieten und dergleichen,
 aufsichtsrechtliche und organisatorische Massnahmen mit vorwiegend politischem Charakter,
 öffentlich-rechtliche Angelegenheiten, die in unmittelbarem Zusammenhang mit Zivilrecht stehen, insbesondere Angelegenheiten nach Artikel 72 Absatz 2 Buchstabe b des Bundesgesetzes vom 17. Juni 2005
 über das Bundesgericht (Bundesgerichtsgesetz, BGG) 1) und nach den Artikeln 5 bis 9 des Gesetzes vom 28. Mai 1911 betreffend die Einführung
-des Schweizerischen Zivilgesetzbuches (EG ZGB) 2),
+des Schweizerischen Zivilgesetzbuches (EG ZGB)2),
 den Vollzug von Strafen und Massnahmen.
 
 Art. 78 *
@@ -2062,11 +2062,7 @@ Art. 119 * Verwaltungsgericht, Gliederung und Bestand
 Die Wahl und die Organisation des Verwaltungsgerichts einschliesslich der
 Spruchbehörden und Kompetenzen richten sich nach den Vorschriften des
 GSOG. *
-Art. 120 *
-
-…
-
-Art. 121 *
+Art. 120–121 *
 
 …
 
@@ -2076,23 +2072,7 @@ Art. 123 *
 …
 
 10.2 … *
-Art. 124 *
-
-…
-
-Art. 125 *
-
-…
-
-Art. 126 *
-
-…
-
-Art. 127 *
-
-…
-
-Art. 128 *
+Art. 124–128 *
 
 …
 
@@ -2105,16 +2085,9 @@ Art. 130 *
 Art. 131 *
 
 10.4 … *
-Art. 132 *
+Art. 132–132b *
 
 …
-
-Art. 132a * …
-Art. 132b * …
-
-155.21
-
-42
 
 11 Übergangs- und Schlussbestimmungen
 11.1 Erstmalige Wahl des Verwaltungsgerichts nach diesem Gesetz
@@ -2122,6 +2095,10 @@ Art. 133
 1
 Der Grosse Rat wählt das Verwaltungsgericht erstmals im Herbst 1989 nach
 den Vorschriften dieses Gesetzes.
+
+155.21
+
+42
 
 11.2 Anwendbares Verfahrensrecht nach dem Inkrafttreten dieses
 Gesetzes
@@ -2151,14 +2128,13 @@ Der Begriff «Weiterziehung» wird für das Beschwerdeverfahren durch «Beschwer
 2
 
 Ausser im Steuerrecht wird der Begriff «Rekurs» durch «Beschwerde» ersetzt.
+3
+
+Die Begriffe «Versicherungsgericht» und «Verwaltungs- und Versicherungsgericht» werden durch «Verwaltungsgericht» ersetzt.
 
 43
 
 155.21
-
-3
-
-Die Begriffe «Versicherungsgericht» und «Verwaltungs- und Versicherungsgericht» werden durch «Verwaltungsgericht» ersetzt.
 
 11.5 Änderungen einzelner Gesetze und Dekrete (Reihenfolge nach der
 Bernischen Systematischen Gesetzessammlung)
@@ -3075,6 +3051,11 @@ Beschluss
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 50
 Inkrafttreten
@@ -3113,6 +3094,11 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 67a Abs. 2
@@ -3150,6 +3136,11 @@ Art. 2 Abs. 1, d
 Art. 74 Abs. 2, a1
 Art. 76 Abs. 1, c1
 Art. 87 Abs. 1, b
+Art. 9 Abs. 2
+Art. 9 Abs. 5
+Art. 70 Abs. 1, b
+Art. 70 Abs. 1, c
+Art. 70 Abs. 1, d
 
 Änderung
 geändert
@@ -3186,6 +3177,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 
 BAG-Fundstelle
@@ -3224,6 +3220,11 @@ BAG-Fundstelle
 18-062
 18-062
 18-062
+20-091
+20-091
+20-091
+20-091
+20-091
 
 51
 
@@ -3247,7 +3248,9 @@ Art. 7
 Art. 8
 Art. 9 Abs. 1, c
 Art. 9 Abs. 2
+Art. 9 Abs. 2
 Art. 9 Abs. 4
+Art. 9 Abs. 5
 Art. 9 Abs. 5
 Art. 10 Abs. 2
 Art. 12 Abs. 1
@@ -3271,8 +3274,6 @@ Art. 32 Abs. 1
 Art. 34 Abs. 1
 Art. 34 Abs. 2
 Titel 2.8
-Art. 36
-Art. 37
 
 Beschluss
 23.05.1989
@@ -3291,8 +3292,10 @@ Beschluss
 20.11.2012
 08.09.2005
 10.04.2008
+02.09.2020
 14.03.1995
 11.06.2009
+02.09.2020
 11.06.2009
 10.04.2008
 11.06.2009
@@ -3315,8 +3318,6 @@ Beschluss
 28.03.2006
 28.03.2006
 10.04.2008
-10.04.2008
-10.04.2008
 
 Inkrafttreten
 01.01.1990
@@ -3335,8 +3336,10 @@ Inkrafttreten
 01.06.2013
 01.01.2007
 01.01.2009
+01.11.2020
 01.01.1997
 01.01.2011
+01.11.2020
 01.01.2011
 01.01.2009
 01.01.2011
@@ -3359,8 +3362,6 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2009
-01.01.2009
-01.01.2009
 
 Änderung
 Erstfassung
@@ -3379,23 +3380,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3423,8 +3424,10 @@ BAG-Fundstelle
 13-23
 06-39
 08-109
+20-091
 95-64
 09-147
+20-091
 09-147
 08-109
 09-147
@@ -3447,11 +3450,11 @@ BAG-Fundstelle
 08-134
 08-134
 08-109
-08-109
-08-109
 
 155.21
 Element
+Art. 36
+Art. 37
 Art. 37 Abs. 1, c
 Art. 37 Abs. 1, d
 Art. 37a
@@ -3494,12 +3497,12 @@ Art. 68 Abs. 1
 Art. 68 Abs. 3
 Art. 69 Abs. 1
 Art. 70 Abs. 1, b
-Art. 70 Abs. 3
-Art. 72 Abs. 3
-Art. 74 Abs. 2
+Art. 70 Abs. 1, b
 
 52
 Beschluss
+10.04.2008
+10.04.2008
 20.11.2012
 20.11.2012
 10.04.2008
@@ -3542,11 +3545,11 @@ Beschluss
 10.04.2008
 10.04.2008
 25.11.2004
-10.11.1993
-10.04.2008
-10.04.2008
+02.09.2020
 
 Inkrafttreten
+01.01.2009
+01.01.2009
 01.06.2013
 01.06.2013
 01.01.2009
@@ -3589,13 +3592,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.08.2005
-01.01.1994
-01.01.2009
-01.01.2009
+01.11.2020
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3636,11 +3639,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 geändert
 
 BAG-Fundstelle
+08-109
+08-109
 13-23
 13-23
 08-109
@@ -3683,12 +3686,15 @@ BAG-Fundstelle
 08-109
 08-109
 05-49
-1993 d 696 | f 714
-08-109
-08-109
+20-091
 
 53
 Element
+Art. 70 Abs. 1, c
+Art. 70 Abs. 1, d
+Art. 70 Abs. 3
+Art. 72 Abs. 3
+Art. 74 Abs. 2
 Art. 74 Abs. 2, a
 Art. 74 Abs. 2, a1
 Art. 76
@@ -3729,14 +3735,14 @@ Art. 108a
 Art. 109
 Art. 110
 Titel 8.5
-Art. 111 Abs. 1
-Art. 111 Abs. 3
-Art. 111 Abs. 3
-Art. 111 Abs. 4
-Art. 111 Abs. 4
 
 155.21
 Beschluss
+02.09.2020
+02.09.2020
+10.11.1993
+10.04.2008
+10.04.2008
 05.06.2012
 21.03.2018
 10.04.2008
@@ -3753,6 +3759,11 @@ Beschluss
 10.04.2008
 
 Inkrafttreten
+01.11.2020
+01.11.2020
+01.01.1994
+01.01.2009
+01.01.2009
 01.01.2014
 01.01.2020
 01.01.2009
@@ -3770,6 +3781,11 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -3785,6 +3801,11 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+20-091
+20-091
+1993 d 696 | f 714
+08-109
+08-109
 13-68
 18-062
 08-109
@@ -3825,11 +3846,6 @@ BAG-Fundstelle
 05.06.2012
 05.06.2012
 22.11.2012
-11.06.2009
-11.06.2009
-20.11.2012
-11.06.2009
-20.11.2012
 
 01.01.2009
 01.01.2009
@@ -3856,11 +3872,6 @@ BAG-Fundstelle
 01.01.2014
 01.01.2014
 01.06.2013
-01.01.2011
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
 
 geändert
 eingefügt
@@ -3886,11 +3897,6 @@ aufgehoben
 eingefügt
 Titel geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 
 08-109
@@ -3918,14 +3924,14 @@ geändert
 13-68
 13-68
 13-23
-09-147
-09-147
-13-23
-09-147
-13-23
 
 155.21
 Element
+Art. 111 Abs. 1
+Art. 111 Abs. 3
+Art. 111 Abs. 3
+Art. 111 Abs. 4
+Art. 111 Abs. 4
 Art. 112 Abs. 1
 Art. 112 Abs. 1
 Art. 112 Abs. 1
@@ -3964,6 +3970,11 @@ Art. T1-2
 
 54
 Beschluss
+11.06.2009
+11.06.2009
+20.11.2012
+11.06.2009
+20.11.2012
 28.03.2006
 09.06.2010
 20.11.2012
@@ -4001,6 +4012,11 @@ Beschluss
 10.04.2008
 
 Inkrafttreten
+01.01.2011
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
 01.01.2007
 01.01.2011
 01.06.2013
@@ -4045,6 +4061,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4075,6 +4096,11 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+09-147
+09-147
+13-23
+09-147
+13-23
 06-94
 10-115
 13-23
