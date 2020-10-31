@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.11"
 title: "Gesetz über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/115251/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21124"
 format: "pdf"
 ---
@@ -15,17 +15,16 @@ format: "pdf"
 
 Gesetz
 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG)
-vom 14.06.2005 (Stand 01.01.2020)
+vom 14.06.2005 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 45 der Kantonsverfassung 1), gestützt auf Artikel 66
+in Ausführung von Artikel 45 der Kantonsverfassung1), gestützt auf Artikel 66
 des Bundesgesetzes vom 13. Dezember 2002 über die Berufsbildung (Berufsbildungsgesetz, BBG2)),
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeine Bestimmungen
-Art. 1
-Aufgabenbereich
+Art. 1 Aufgabenbereich
 1
 Dieses Gesetz regelt den Vollzug der eidgenössischen Gesetzgebung über
 die berufliche Grundbildung, die höhere Berufsbildung, die berufsorientierte
@@ -36,8 +35,7 @@ allgemeine Weiterbildung.
 Es bezweckt, ein leistungsfähiges, qualitativ hochstehendes und attraktives
 Bildungs- und Beratungsangebot sicherzustellen. Dieses orientiert sich an den
 Bedürfnissen der Gesellschaft, der Arbeitswelt und der Lernenden.
-Art. 2
-Ziele und Wirkungen
+Art. 2 Ziele und Wirkungen
 1
 Die kantonale Berufs- und Weiterbildungspolitik fördert ein Bildungssystem,
 das den Einzelnen die berufliche und persönliche Entfaltung und die Integration
@@ -86,16 +84,14 @@ mit einem angemessenen Bildungsangebot die Wirtschaftskraft des
 Kantons stärken und
 die interkantonale Harmonisierung und Zusammenarbeit fördern.
 
-Art. 3
-Leistungsangebot und Innovationen
+Art. 3 Leistungsangebot und Innovationen
 1
 Der Kanton oder von ihm beauftragte Dritte führen zur Erreichung der Ziele
 das nachfolgend beschriebene Leistungsangebot.
 2
 
 Der Kanton kann mit Pilotversuchen Innovationen zur Entwicklung der Berufsund Weiterbildung sowie der Berufs-, Studien- und Laufbahnberatung fördern.
-Art. 4
-Zusammenarbeit
+Art. 4 Zusammenarbeit
 1
 Der Kanton arbeitet zur Verwirklichung der Ziele zusammen mit
 a
@@ -108,17 +104,13 @@ weiteren Organisationen,
 Anbietern der Berufs- und Weiterbildung und
 anderen Kantonen.
 
-Art. 5
-Mitsprache
+Art. 5 Mitsprache
 1
 Die Anbieter sorgen für eine angemessene Mitsprache der Lehrkräfte und der
 Lernenden.
-Art. 6
-Berufsbildungsrat
+Art. 6 Berufsbildungsrat
 1
-Der Berufsbildungsrat berät die Erziehungsdirektion in allen strategischen
-Fragen der Berufsbildung, der Weiterbildung und der Berufs-, Studien- und
-Laufbahnberatung. Er kann der Erziehungsdirektion Anträge stellen.
+Der Berufsbildungsrat berät die Bildungs- und Kulturdirektion in allen strategischen Fragen der Berufsbildung, der Weiterbildung und der Berufs-, Studienund Laufbahnberatung. Er kann der Bildungs- und Kulturdirektion Anträge stellen. *
 
 3
 
@@ -129,7 +121,7 @@ Laufbahnberatung. Er kann der Erziehungsdirektion Anträge stellen.
 Er setzt sich insbesondere aus Vertreterinnen und Vertretern der OdA, von
 Bildungsinstitutionen, von Weiterbildungsorganisationen, der Berufsberatung
 sowie der Wissenschaft zusammen. Die Sprachregionen sind angemessen
-vertreten. Die Erziehungsdirektion ernennt die Mitglieder.
+vertreten. Die Bildungs- und Kulturdirektion ernennt die Mitglieder. *
 3
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer der Mitglieder, die Aufgaben und die Organisation durch Verordnung.
@@ -137,8 +129,7 @@ Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer der Mitglieder, die 
 2 Leistungsangebot
 2.1 Grundbildung
 2.1.1 Allgemeine Bestimmungen
-Art. 7
-Ziel und Organisation
+Art. 7 Ziel und Organisation
 1
 Die Grundbildung führt zum eidgenössischen Berufsattest oder zum eidgenössischen Fähigkeitszeugnis.
 2
@@ -153,15 +144,13 @@ Als Vorbereitung auf die Grundbildung führt der Kanton Brückenangebote.
 4
 
 Während der Grundbildung oder im Anschluss daran kann ein Berufsmaturitätsunterricht besucht werden.
-Art. 8
-Massnahmen
+Art. 8 Massnahmen
 1
 Der Kanton kann nach Anhörung der betroffenen Organisationen der Arbeitswelt und Institutionen Massnahmen zur Erhaltung und zur Schaffung von Ausbildungsplätzen in beruflicher Praxis ergreifen, wenn sich ein Ungleichgewicht
 auf dem Markt für berufliche Grundbildung abzeichnet.
 
 2.1.2 Brückenangebote
-Art. 9
-Grundsatz
+Art. 9 Grundsatz
 1
 Der Kanton führt Brückenangebote in angemessenem Umfang; diese bereiten
 Personen mit individuellen Bildungsdefiziten nach der obligatorischen Schulzeit
@@ -184,13 +173,11 @@ Vorlehren und
 Angebote zur Vermeidung von Jugendarbeitslosigkeit.
 3
 Der Kanton kann Brückenangebote zur Vorbereitung auf bestimmte Grundbildungen führen.
-Art. 10
-Organisation
+Art. 10 Organisation
 1
 Brückenangebote werden von Berufsfachschulen oder anderen geeigneten
 Anbietern geführt.
-Art. 11
-Aufnahme
+Art. 11 Aufnahme
 1
 In ein berufsvorbereitendes Schuljahr wird aufgenommen, wer eine zusätzliche Vorbereitung für den Eintritt in eine berufliche Grundbildung benötigt und
 das Aufnahmeverfahren erfolgreich durchlaufen hat.
@@ -207,17 +194,14 @@ nachweist.
 
 Eine Aufnahme ist nur im Rahmen der verfügbaren Plätze möglich.
 
-Art. 12
-Lehrpläne
+Art. 12 Lehrpläne
 1
-Die Erziehungsdirektion erlässt die Lehrpläne, sofern keine eidgenössischen
-Vorschriften bestehen.
+Die Bildungs- und Kulturdirektion erlässt die Lehrpläne, sofern keine eidgenössischen Vorschriften bestehen. *
 
 2.1.3 Bildung in beruflicher Praxis
-Art. 13
-Begleitung und Aufsicht
+Art. 13 Begleitung und Aufsicht
 1
-Die zuständige Stelle der Erziehungsdirektion begleitet und überwacht die Bildung in beruflicher Praxis bei den Anbietern.
+Die zuständige Stelle der Bildungs- und Kulturdirektion begleitet und überwacht die Bildung in beruflicher Praxis bei den Anbietern. *
 2
 
 Sie kann dabei Fachpersonen aus der beruflichen Praxis beiziehen.
@@ -225,8 +209,7 @@ Sie kann dabei Fachpersonen aus der beruflichen Praxis beiziehen.
 3
 
 Der Regierungsrat regelt die fachkundige individuelle Begleitung von Personen in der zweijährigen beruflichen Grundbildung durch Verordnung.
-Art. 14
-Berufsbildnerinnen und Berufsbildner
+Art. 14 Berufsbildnerinnen und Berufsbildner
 1
 Der Kanton sorgt für ein bedarfsgerechtes Angebot für die Ausbildung der
 Berufsbildnerinnen und Berufsbildner.
@@ -237,9 +220,8 @@ Berufsbildnerinnen und Berufsbildner.
 
 2
 
-Die zuständige Stelle der Erziehungsdirektion anerkennt private Bildungsgänge, wenn sie die Anforderungen des Bundesrechts erfüllen.
-Art. 15
-Überbetriebliche Kurse
+Die zuständige Stelle der Bildungs- und Kulturdirektion anerkennt private Bildungsgänge, wenn sie die Anforderungen des Bundesrechts erfüllen. *
+Art. 15 Überbetriebliche Kurse
 1
 Überbetriebliche Kurse ergänzen die Bildung in beruflicher Praxis und die
 schulische Bildung.
@@ -249,9 +231,7 @@ Der Kanton sorgt unter Mitwirkung der Organisationen der Arbeitswelt für ein
 ausreichendes Angebot.
 
 2.1.4 Berufsfachschulen
-Art. 16
-
-Allgemeines
+Art. 16 Allgemeines
 1. Organisation
 1
 Der Kanton gewährleistet die allgemeine und die berufskundliche Bildung in
@@ -263,27 +243,25 @@ gliedern.
 3
 
 Der Regierungsrat beschliesst über die Errichtung und Aufhebung von kantonalen Berufsfachschulen.
-Art. 17
-2. Disziplin, Massnahmen
+Art. 17 2. Disziplin, Massnahmen
 1
 Bei erheblicher Beeinträchtigung des Schulbetriebs kann die Schulleitung Lernende bis zu zwölf Wochen vom Unterricht ausschliessen.
 2
 
 In schwerwiegenden Fällen kann die Schulleitung
 
-a
-
-der zuständigen Stelle der Erziehungsdirektion beantragen, den Lehrvertrag aufzuheben,
+a * der zuständigen Stelle der Bildungs- und Kulturdirektion beantragen, den
+Lehrvertrag aufzuheben,
 b
-in Vollzeitschulen den Ausschluss der oder des Lernenden von der Schule
-verfügen.
+in Vollzeitschulen den Ausschluss der oder des Lernenden von der Schule verfügen.
 3
 Die Parteien sind vorgängig anzuhören. Allfällige Beschwerden haben keine
 aufschiebende Wirkung, ausser die instruierende Behörde ordnet sie an.
-Art. 18
-3. Schulrat
+Art. 18 3. Schulrat
 1
-Die Erziehungsdirektion kann für Berufsfachschulen einen Schulrat als beratendes Organ für strategische Fragen und als Bindeglied zwischen der Berufsfachschule, der Arbeitswelt und der Gesellschaft einsetzen.
+Die Bildungs- und Kulturdirektion kann für Berufsfachschulen einen Schulrat
+als beratendes Organ für strategische Fragen und als Bindeglied zwischen der
+Berufsfachschule, der Arbeitswelt und der Gesellschaft einsetzen. *
 2
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer der Mitglieder, die Aufgaben und die Organisation durch Verordnung.
@@ -295,14 +273,12 @@ Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer der Mitglieder, die 
 3
 
 Bei Berufsfachschulen mit privater Trägerschaft bestimmt die Trägerorganisation die Zusammensetzung, die Amtsdauer der Mitglieder und die Organisation
-des Schulrats
-Art. 19
-4. Informationsaustausch
+des Schulrats. *
+Art. 19 4. Informationsaustausch
 1
 Die zuständigen Organe der Berufsfachschulen und der Lehrbetriebe sind soweit nötig zur gegenseitigen Information über die schulischen Leistungen und
 das Verhalten der Lernenden berechtigt und verpflichtet.
-Art. 20
-Vollzeitschulen und Lehrwerkstätten
+Art. 20 Vollzeitschulen und Lehrwerkstätten
 1
 Der Kanton kann bei Bedarf Handelsmittelschulen, Lehrwerkstätten oder
 andere Institutionen führen, welche die berufliche Grundbildung vermitteln.
@@ -313,8 +289,7 @@ Im Rahmen der verfügbaren Plätze wird aufgenommen,wer im Aufnahmeverfahren die
 
 Der Regierungsrat regelt die Organisation, die Aufnahme und die Promotion,
 soweit diese nicht durch Bundesrecht geregelt sind, durch Verordnung.
-Art. 21
-Berufsmaturität
+Art. 21 Berufsmaturität
 1
 Der Kanton gewährleistet den Berufsmaturitätsunterricht.
 2
@@ -323,14 +298,12 @@ Der Regierungsrat regelt das Nähere zur Organisation, zur Aufnahme und zu
 den Prüfungen durch Verordnung.
 3
 
-Die Erziehungsdirektion stellt das eidgenössische Berufsmaturitätszeugnis
-aus.
-Art. 22
-Kantonale Berufsmaturitätskommission (KBMK)
+Die Bildungs- und Kulturdirektion stellt das eidgenössische Berufsmaturitätszeugnis aus. *
+Art. 22 Kantonale Berufsmaturitätskommission (KBMK)
 1
 Die Kantonale Berufsmaturitätskommission (KBMK) leitet und koordiniert die
 eidgenössisch anerkannten Berufsmaturitätsprüfungen und stellt die Qualität
-sicher. Die Erziehungsdirektion ernennt die Mitglieder.
+sicher. Die Bildungs- und Kulturdirektion ernennt die Mitglieder. *
 2
 
 Der Regierungsrat regelt die Zusammensetzung, die Amtsdauer der Mitglieder, die Aufgaben und die Organisation durch Verordnung.
@@ -348,8 +321,7 @@ brauchen eine Bildungsbewilligung.
 
 2
 
-Die zuständige Stelle der Erziehungsdirektion erteilt die Bildungsbewilligung,
-wenn das Bildungsangebot folgende Qualitätsanforderungen erfüllt:
+Die zuständige Stelle der Bildungs- und Kulturdirektion erteilt die Bildungsbewilligung, wenn das Bildungsangebot folgende Qualitätsanforderungen erfüllt: *
 a
 b
 c
@@ -361,7 +333,7 @@ Die Berufsfachschule stellt den Bezug zur Arbeitswelt sicher.
 2.1.6 Qualifikationsverfahren, Ausweise und Titel
 Art. 24
 1
-Die zuständige Stelle der Erziehungsdirektion führt die Qualifikationsverfahren sowie die Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung durch.
+Die zuständige Stelle der Bildungs- und Kulturdirektion führt die Qualifikationsverfahren sowie die Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung durch. *
 2
 
 Sie stellt das eidgenössische Berufsattest und das eidgenössische Fähigkeitszeugnis aus.
@@ -371,8 +343,7 @@ Der Regierungsrat regelt die Organisation und Durchführung der Qualifikationsve
 erworbener Bildung durch Verordnung.
 
 2.2 Höhere Berufsbildung
-Art. 25
-Angebot
+Art. 25 Angebot
 1
 Der Kanton kann für ein ausreichendes Angebot folgender Bildungsgänge der
 höheren Berufsbildung sorgen:
@@ -385,8 +356,7 @@ eidgenössisch anerkannte Bildungsgänge an einer höheren Fachschule
 und
 eidgenössisch anerkannte Nachdiplomstudiengänge an höheren Fachschulen.
 
-Art. 26
-Organisation
+Art. 26 Organisation
 1
 Bildungsgänge der höheren Berufsbildung werden von Berufsfachschulen
 oder anderen geeigneten Institutionen geführt.
@@ -401,8 +371,7 @@ Die allgemeinen Bestimmungen für die Berufsfachschulen gelten sinngemäss.
 
 8
 
-Art. 27 *
-Förderung
+Art. 27 * Förderung
 1
 Der Kanton kann die höhere Berufsbildung fördern.
 2
@@ -411,17 +380,16 @@ Er kann Angebote der höheren Berufsbildung zusätzlich fördern, wenn ein beson
 3
 
 Der Regierungsrat bezeichnet die Angebote von besonderem öffentlichen Interesse durch Verordnung.
-Art. 28
-Aufnahme
+Art. 28 Aufnahme
 1
 Es gelten die eidgenössischen Vorschriften für die Aufnahme.
 2
 
-Wenn die Nachfrage nach Ausbildungsplätzen grösser ist als das Angebot, erfolgt die Aufnahme im Rahmen der verfügbaren Plätze. In einem Aufnahmeverfahren wird die Eignung der Lernenden überprüft.
+Wenn die Nachfrage nach Ausbildungsplätzen grösser ist als das Angebot,
+erfolgt die Aufnahme im Rahmen der verfügbaren Plätze. In einem Aufnahmeverfahren wird die Eignung der Lernenden überprüft.
 
 2.3 Weiterbildung
-Art. 29
-Angebot, Grundsätze
+Art. 29 Angebot, Grundsätze
 1
 In der Weiterbildung erwerben, erhalten und erweitern Erwachsene ihre Kompetenzen oder Qualifikationen, um ihre beruflichen Chancen zu erhöhen, ihr
 soziales oder privates Leben selbstverantwortlich zu gestalten und darin bestehen zu können.
@@ -432,12 +400,10 @@ Der Kanton sorgt für ein bedarfsgerechtes Weiterbildungsangebot und unterstütz
 
 Das Weiterbildungsangebot muss die Kosten decken. Davon ausgenommen
 sind Angebote und Massnahmen, die vom Kanton gefördert werden.
-Art. 30
-Anbieter
+Art. 30 Anbieter
 1
 Weiterbildungsangebote können von Berufsfachschulen, höheren Fachschulen, kantonalen Mittelschulen oder Dritten angeboten werden. *
-Art. 31
-Förderung
+Art. 31 Förderung
 1
 Der Kanton fördert diejenigen Angebote und Massnahmen, an denen ein besonderes öffentliches Interesse besteht und welche ohne seine Unterstützung
 nicht oder nicht ausreichend bereitgestellt werden können.
@@ -464,8 +430,7 @@ c
 d
 e
 
-Art. 32
-Anstellungsrecht
+Art. 32 Anstellungsrecht
 1
 Für die Angebote der Weiterbildung an kantonalen Institutionen können die
 Lehrkräfte und die Referentinnen und Referenten mit öffentlich-rechtlichem
@@ -483,15 +448,14 @@ Er sorgt für ein bedarfsgerechtes regionales Angebot an Beratungs- und Informat
 3.1 Bedarfserhebung und Planung
 Art. 34
 1
-Die Erziehungsdirektion erhebt und analysiert regelmässig den Bedarf an
-Leistungen.
+Die Bildungs- und Kulturdirektion erhebt und analysiert regelmässig den Bedarf an Leistungen. *
 2
 
 Sie sorgt im Rahmen der strategischen Vorgaben des Regierungsrates für
 einen zielgerichteten Einsatz der verfügbaren Mittel und für ein bedarfsgerechtes Leistungsangebot.
 3
 
-Die zuständige Stelle der Erziehungsdirektion koordiniert das Leistungsangebot mit Bildungsangeboten anderer kantonaler Stellen.
+Die zuständige Stelle der Bildungs- und Kulturdirektion koordiniert das Leistungsangebot mit Bildungsangeboten anderer kantonaler Stellen. *
 
 435.11
 
@@ -509,27 +473,25 @@ Berufsfachschule im Sinne von Artikel 16 Absatz 3 und, wenn dafür ein besondere
 Fachschule an einen privaten Anbieter. *
 3
 
-Die zuständige Stelle der Erziehungsdirektion beschliesst über die Übertragung der übrigen Angebote an private Anbieter.
+Die zuständige Stelle der Bildungs- und Kulturdirektion beschliesst über die
+Übertragung der übrigen Angebote an private Anbieter. *
 
 3.3 Leistungsvereinbarungen und Leistungsverträge
-Art. 36
-Abschluss
+Art. 36 Abschluss
 1
-Die zuständige Stelle der Erziehungsdirektion schliesst mit den Anbietern
-Leistungsvereinbarungen oder Leistungsverträge ab.
+Die zuständige Stelle der Bildungs- und Kulturdirektion schliesst mit den Anbietern Leistungsvereinbarungen oder Leistungsverträge ab. *
 2
 
 Beim Abschluss der Leistungsverträge mit Dritten ist auf eine Gleichbehandlung aller Anbieter zu achten. Diese müssen Gewähr für die Führung einer
 Kosten- und Erlösrechnung und für die Erfüllung der gesetzlichen Bestimmungen und Qualitätsvorgaben bieten.
-Art. 37
-Inhalt
+Art. 37 Inhalt
 1
 Die Leistungsvereinbarungen und Leistungsverträge regeln die zu erbringenden Leistungsangebote, die damit verbundenen Qualitätsvorgaben, Standards
 und finanziellen Mittel sowie die Verantwortlichkeiten.
 2
 
-Die zuständige Stelle der Erziehungsdirektion genehmigt im Rahmen des Voranschlags die Budgets der Leistungserbringer und sorgt für ein regelmässiges
-Reporting und Controlling.
+Die zuständige Stelle der Bildungs- und Kulturdirektion genehmigt im Rahmen
+des Voranschlags die Budgets der Leistungserbringer und sorgt für ein regelmässiges Reporting und Controlling. *
 
 11
 
@@ -549,13 +511,11 @@ Die Finanzierung richtet sich nach den Kosten, die sich bei einer ordnungsgemäs
 …*
 
 4.2 Finanzierung einzelner Leistungen
-Art. 39
-Ausbildung von Berufsbildnerinnen und Berufsbildnern
+Art. 39 Ausbildung von Berufsbildnerinnen und Berufsbildnern
 1
 Der Kanton leistet höchstens 30 Prozent an die Kosten der Ausbildung von
 Berufsbildnerinnen und Berufsbildnern. Es werden Pauschalen ausgerichtet.
-Art. 40
-Überbetriebliche Kurse
+Art. 40 Überbetriebliche Kurse
 1
 Der Kanton leistet höchstens 50 Prozent an die Kosten für überbetriebliche
 Kurse. Es werden Pauschalen gemäss interkantonal vereinbarten Ansätzen
@@ -564,12 +524,10 @@ ausgerichtet.
 
 Aus wichtigen Gründen kann von diesen Ansätzen abgewichen werden.
 
-Art. 41
-Qualifikationsverfahren
+Art. 41 Qualifikationsverfahren
 1
 Der Kanton leistet maximal kostendeckende Beiträge an Qualifikationsverfahren, welche von Dritten durchgeführt werden. Es werden Pauschalen ausgerichtet.
 Art. 41a *
-
 Vorbereitende Kurse auf eidgenössische Berufsprüfungen und
 eidgenössische höhere Fachprüfungen
 1
@@ -586,7 +544,8 @@ erhöhen.
 
 12
 
-Art. 41b * Höhere Fachschulen und Nachdiplomstudiengänge
+Art. 41b *
+Höhere Fachschulen und Nachdiplomstudiengänge
 1
 Der Kanton kann einen Beitrag an die Kosten von Bildungsgängen der höheren Fachschulen leisten. Es werden Pauschalen pro Studierende an die Anbieter ausgerichtet, die in der Regel den interkantonal vereinbarten Ansätzen entsprechen.
 2
@@ -604,32 +563,22 @@ verbleibenden Kosten decken und
 bei Nachdiplomstudiengängen eine Pauschale pro Studierende ausrichten
 oder die verbleibenden Kosten decken.
 
-Art. 42
-Weiterbildung
+Art. 42 Weiterbildung
 1
 Der Kanton leistet höchstens 80 Prozent an die Kosten der Weiterbildungsangebote. Es können Pauschalen ausgerichtet werden.
-Art. 43
-Mensen, Internate
+Art. 43 Mensen, Internate
 1
 Der Kanton beteiligt sich höchstens im Umfang der jährlichen Infrastrukturkosten an Mensen und Internaten, sofern solche Einrichtungen aus pädagogischen oder unterrichtsorganisatorischen Gründen notwendig sind und sie nicht
 kostendeckend geführt werden können.
-Art. 44
-Weitere Bildungsbestrebungen
+Art. 44 Weitere Bildungsbestrebungen
 1
 Der Kanton kann insbesondere die folgenden weiteren Bildungsbestrebungen
 mit Beiträgen unterstützen: *
-a*
-b*
-c*
-d*
-
-Pilotprojekte,
-Lehrstellenförderung,
-Massnahmen zur Steigerung der Attraktivität der Berufsbildung, zur Förderung von Berufstalenten sowie zur Bildungs- und Qualitätsentwicklung,
-Information und Dokumentation.
-
-Art. 45
-Beiträge an interkantonale Projekte
+a * Pilotprojekte,
+b * Lehrstellenförderung,
+c * Massnahmen zur Steigerung der Attraktivität der Berufsbildung, zur Förderung von Berufstalenten sowie zur Bildungs- und Qualitätsentwicklung,
+d * Information und Dokumentation.
+Art. 45 Beiträge an interkantonale Projekte
 1
 Der Kanton kann Beiträge an Organisationen und Projekte für die interkantonale Koordination leisten.
 
@@ -638,17 +587,15 @@ Der Kanton kann Beiträge an Organisationen und Projekte für die interkantonale
 435.11
 
 4.3 Gebühren
-Art. 46
-Geltungsbereich
+Art. 46 Geltungsbereich
 1
 Die nachfolgende Gebührenregelung gilt für Leistungen von kantonalen Anbietern und Dritten, denen Aufgaben gemäss Artikel 35 Absatz 2 übertragen
 sind. *
-Art. 47
-Gebührenfreiheit
+Art. 47 Gebührenfreiheit
 1
 Der Besuch der Berufsfachschule ist gebührenfrei für Lernende innerhalb der
 beruflichen Grundbildung sowie für Lernende nach Artikel 32 der Verordnung
-des Bundesrates vom 19.November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)1), welche über keinen Abschluss auf der Sekundarstufe II verfügen.
+des Bundesrates vom 19.November 2003 über die Berufsbildung (Berufsbildungsverordnung, BBV)3), welche über keinen Abschluss auf der Sekundarstufe II verfügen.
 2
 
 Der Besuch des Berufsmaturitätsunterrichts ist gebührenfrei.
@@ -667,12 +614,11 @@ Das Grundangebot der Berufs-, Studien- und Laufbahnberatung ist gebührenfrei.
 6
 
 Der Regierungsrat kann Brückenangebote gemäss Artikel 9 Absatz 2 Buchstaben b und c durch Verordnung für gebührenfrei erklären.
-Art. 48
-Schul- und Kursgebühren
+Art. 48 Schul- und Kursgebühren
 1
 Die Schulgebühr für den Besuch von Brückenangeboten beträgt 300 bis 1500
-Franken pro Semester. Die zuständige Stelle der Erziehungsdirektion kann in
-Härtefällen auf Gesuch hin die Gebühr ganz oder teilweise erlassen.
+Franken pro Semester. Die zuständige Stelle der Bildungs- und Kulturdirektion
+kann in Härtefällen auf Gesuch hin die Gebühr ganz oder teilweise erlassen. *
 2
 
 Die Schulgebühr für den Besuch der Berufsfachschule beträgt für Lernende,
@@ -683,7 +629,7 @@ Die Studien- oder Kursgebühr für den Besuch eines Angebots der höheren
 Berufsbildung deckt die Kosten, die nach Abzug der kantonalen Finanzierung
 oder der kantonalen Beiträge verbleiben. Vorbehalten bleibt Absatz 4. *
 
-1)
+3)
 
 SR 412.101
 
@@ -700,16 +646,14 @@ gemäss Artikel 41b Absatz 3 die verbleibenden Kosten deckt, entspricht mindeste
 Die Kursgebühr für den Besuch einer Ausbildung für Berufsbildnerinnen und
 Berufsbildnern oder eines Weiterbildungsangebots, das mit Beiträgen des
 Kantons gefördert wird, deckt mindestens die verbleibenden Kosten.
-Art. 49
-Aufnahme- und Prüfungsverfahren
+Art. 49 Aufnahme- und Prüfungsverfahren
 1
 Der Regierungsrat regelt die Gebühren für Aufnahme- und Prüfungsverfahren
 durch Verordnung.
 2
 
 Für unbegründetes Fernbleiben oder Zurücktreten von der Prüfung und für
-die Wiederholung von Prüfungen gemäss Artikel 47 Absatz 4 kann eine Gebühr
-nach Absatz 1 erhoben werden.
+die Wiederholung von Prüfungen gemäss Artikel 47 Absatz 4 kann eine Gebühr nach Absatz 1 erhoben werden.
 
 4.4 Entschädigungen
 Art. 50
@@ -720,8 +664,8 @@ Der Regierungsrat regelt durch Verordnung die Entschädigung für die Mitglieder
 Art. 51
 1
 Der Regierungsrat bewilligt die notwendigen Ausgaben zur Finanzierung der
-Leistungsangebote. Die Ausgabenbefugnisse der Erziehungsdirektion bleiben
-vorbehalten. *
+Leistungsangebote. Die Ausgabenbefugnisse der Bildungs- und Kulturdirektion
+bleiben vorbehalten. *
 2
 
 …*
@@ -733,19 +677,19 @@ Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 4.6 Anreizsysteme
 Art. 52
 1
-Der Regierungsrat kann durch Verordnung kollektive Anreizsysteme für kantonale und private Anbieter nach der Gesetzgebung über die Steuerung von Finanzen und Leistungen schaffen.
+Der Regierungsrat kann durch Verordnung kollektive Anreizsysteme für
+kantonale und private Anbieter nach der Gesetzgebung über die Steuerung
+von Finanzen und Leistungen schaffen.
 
 15
 
 435.11
 
 5 Interkantonale Zusammenarbeit
-Art. 53
-Interkantonaler Schulbesuch
+Art. 53 Interkantonaler Schulbesuch
 1
-Aus wichtigen Gründen kann die zuständige Stelle der Erziehungsdirektion
-den Besuch eines ausserkantonalen Bildungsangebots bewilligen und die
-Kosten dafür ganz oder teilweise übernehmen, wenn
+Aus wichtigen Gründen kann die zuständige Stelle der Bildungs- und Kulturdirektion den Besuch eines ausserkantonalen Bildungsangebots bewilligen und
+die Kosten dafür ganz oder teilweise übernehmen, wenn *
 a
 b
 
@@ -762,22 +706,21 @@ aber dem jeweiligen Ansatz der interkantonalen Vereinbarungen. *
 
 Interkantonale Vereinbarungen bleiben vorbehalten.
 
-Art. 54
-Interkantonale Schulgeldvereinbarungen
+Art. 54 Interkantonale Schulgeldvereinbarungen
 1
 Der Regierungsrat ist ermächtigt, mit anderen Kantonen Vereinbarungen über
 Schulgeldbeiträge abzuschliessen.
 
 6 Rechtspflege und Datenschutz *
-Art. 55
-Verwaltungsrechtspflege
+Art. 55 Verwaltungsrechtspflege
 1
 Gegen Verfügungen, die aufgrund dieses Gesetzes erlassen werden, kann
-Beschwerde bei der Erziehungsdirektion geführt werden. *
+Beschwerde bei der Bildungs- und Kulturdirektion geführt werden. *
 2
 
-Verfügungen und Beschwerdeentscheide der Erziehungsdirektion können
-nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1) angefochten werden.
+Verfügungen und Beschwerdeentscheide der Bildungs- und Kulturdirektion
+können nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die
+Verwaltungsrechtspflege (VRPG)4) angefochten werden. *
 3
 
 …*
@@ -786,13 +729,12 @@ nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtsp
 
 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf
 Rechtsverletzungen hin überprüft.
-Art. 56
-Strafurteile
+Art. 56 Strafurteile
 1
-Die Gerichte setzen die Erziehungsdirektion über alle Strafurteile in Kenntnis,
-die gestützt auf die Artikel 62 und 63 BBG2) gefällt werden.
-1)
-2)
+Die Gerichte setzen die Bildungs- und Kulturdirektion über alle Strafurteile in
+Kenntnis, die gestützt auf die Artikel 62 und 63 BBG5) gefällt werden. *
+4)
+5)
 
 BSG 155.21
 SR 412.10
@@ -801,15 +743,15 @@ SR 412.10
 
 16
 
-Art. 57
-Befreiung von der Anzeigepflicht *
+Art. 57 Befreiung von der Anzeigepflicht *
 1
 Die Beratungs- und Gesundheitsdienste und ihre Aufsichtsbehörden und
 Lehrkräfte sind von der Anzeigepflicht für von Amtes wegen zu verfolgende
 Verbrechen an die zuständige Strafverfolgungsbehörde gemäss Artikel 48 des
-Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ) 3) befreit, soweit
+Einführungsgesetzes vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)6) befreit, soweit
 das Wohl der Lernenden dies erfordert. *
-Art. 57a * Datenschutz
+Art. 57a *
+Datenschutz
 1
 Die Bearbeitung und die Bekanntgabe von Personendaten von Lernenden
 richtet sich nach der Datenschutzgesetzgebung.
@@ -827,19 +769,18 @@ die Behörden der abgebenden Schulen, wenn die Information der Qualitätssicheru
 Die Datenbearbeitung und -bekanntgabe in der interinstitutionellen Zusammenarbeit (IIZ) richten sich nach der kantonalen Arbeitsmarktgesetzgebung.
 
 7 Vollzug
-Art. 58
-Erziehungsdirektion
+Art. 58 Bildungs- und Kulturdirektion *
 1
-Die zuständige Stelle der Erziehungsdirektion übt die Aufsicht über die Tätigkeit der Leistungsanbieter aus.
+Die zuständige Stelle der Bildungs- und Kulturdirektion übt die Aufsicht über
+die Tätigkeit der Leistungsanbieter aus. *
 2
 
 Sie vollzieht die Gesetzgebung von Bund und Kanton, soweit die Gesetzgebung nicht andere Organisationseinheiten für zuständig erklärt.
-Art. 59
-Regierungsrat
+Art. 59 Regierungsrat
 1
 Der Regierungsrat erlässt die zum Vollzug erforderlichen Ausführungsbestimmungen.
 
-3)
+6)
 
 BSG 271.1
 
@@ -861,11 +802,9 @@ d
 die Berufsfachschulen,
 e
 die disziplinarischen Massnahmen,
-f
-die Organisation und Durchführung der Qualifikationsverfahren und der
-Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung
-g
-die höhere Berufsbildung
+f * die Organisation und Durchführung der Qualifikationsverfahren und der
+Verfahren zur Anerkennung und Validierung nicht formal erworbener Bildung,
+g * die höhere Berufsbildung,
 h
 die Weiterbildung,
 i
@@ -877,25 +816,25 @@ die Anreizsysteme, die Qualitätssysteme und die Wirkungskontrolle,
 m * die Finanzierung, die Beiträge und die Gebühren,
 n * den Datenschutz.
 3
-Er kann seine Regelungsbefugnisse ganz oder teilweise der Erziehungsdirektion übertragen.
+Er kann seine Regelungsbefugnisse ganz oder teilweise der Bildungs- und
+Kulturdirektion übertragen. *
 
 8 Übergangs- und Schlussbestimmungen
-Art. 60
-Übergangsbestimmungen
+Art. 60 Übergangsbestimmungen
 1
 Die Amtsdauer der nach bisherigem Recht bestellten Kommissionen endet
 a
 
 für die Schulkommissionen mit dem Ablauf der Amtsdauer, spätestens
 aber mit dem Inkrafttreten der Änderung vom 25. September 2005 des
-Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG) 1)
+Gesetzes vom 20. Januar 1993 über die Anstellung der Lehrkräfte (LAG)7)
 b
 für den Berufsbildungsrat und die übrigen Kommissionen mit dem Inkrafttreten dieses Gesetzes.
 2
 Für Ausbildungsgänge, welche nach geltendem Recht begonnen worden
 sind, gelten bis zu deren Abschluss die bisherigen Gebührenregelungen.
 
-1)
+7)
 
 BSG 430.250
 
@@ -905,10 +844,10 @@ BSG 430.250
 
 3
 
-Beiträge für Angebote der allgemeinen Weiterbildung, die vor Inkrafttreten dieses Gesetzes bewilligt wurden, können längstens bis drei Monate nach Inkrafttreten gemäss dem Gesetz vom 10. Juni 1990 über die Förderung der Erwachsenenbildung (EFG)1) ausgerichtet werden. An Institutionen können in
+Beiträge für Angebote der allgemeinen Weiterbildung, die vor Inkrafttreten
+dieses Gesetzes bewilligt wurden, können längstens bis drei Monate nach Inkrafttreten gemäss dem Gesetz vom 10. Juni 1990 über die Förderung der Erwachsenenbildung (EFG)8) ausgerichtet werden. An Institutionen können in
 Ausnahmefällen längstens bis 31. Juli 2006 Betriebsbeiträge gewährt werden.
-Art. 61
-Änderung von Erlassen
+Art. 61 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
@@ -916,12 +855,11 @@ Folgende Erlasse werden geändert:
 3.
 
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG):2)
-Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG): 3)
-Kantonales Waldgesetz vom 5. Mai 1997 (KWaG):4)
+und der Verwaltung (Organisationsgesetz, OrG):9)
+Kantonales Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG):10)
+Kantonales Waldgesetz vom 5. Mai 1997 (KWaG):11)
 
-Art. 62
-Aufhebung von Erlassen
+Art. 62 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
@@ -934,8 +872,7 @@ Dekret vom 27. Juni 1991 über die Förderung der Erwachsenenbildung
 (BSG 434.11),
 Gesetz vom 21. Januar 1998 über die Berufsbildung und die Berufsberatung (BerG) (BSG 435.11).
 
-Art. 63
-Inkrafttreten
+Art. 63 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -952,15 +889,15 @@ Die nach neuem Recht zuständige Behörde beschliesst im Hinblick auf das Inkraf
 
 Änderungen im Anstellungsrecht gemäss Ziffer II dieser Änderung sind auf
 das dem Inkrafttreten folgende Schuljahr zu vollziehen.
-1)
-2)
-3)
-4)
+8)
 
 Aufgehoben; siehe Artikel 62
 BSG 152.01
+10)
 BSG 910.1
+11)
 BSG 921.11
+9)
 
 19
 Bern, 19. November 2015
@@ -1005,6 +942,19 @@ Beschluss
 12.03.2019
 12.03.2019
 12.03.2019
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
 Inkrafttreten
 01.01.2006
@@ -1036,6 +986,19 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -1067,6 +1030,19 @@ Art. 44 Abs. 1, a
 Art. 44 Abs. 1, b
 Art. 44 Abs. 1, c
 Art. 44 Abs. 1, d
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 14 Abs. 2
+Art. 17 Abs. 2, a
+Art. 18 Abs. 1
+Art. 18 Abs. 3
+Art. 21 Abs. 3
+Art. 22 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 1
+Art. 34 Abs. 1
 
 Änderung
 Erstfassung
@@ -1098,6 +1074,19 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 05-142
@@ -1129,18 +1118,135 @@ BAG-Fundstelle
 19-050
 19-050
 19-050
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
 
 21
+Beschluss
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 
 435.11
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 34 Abs. 3
+Art. 35 Abs. 3
+Art. 36 Abs. 1
+Art. 37 Abs. 2
+Art. 48 Abs. 1
+Art. 51 Abs. 1
+Art. 53 Abs. 1
+Art. 55 Abs. 1
+Art. 55 Abs. 2
+Art. 56 Abs. 1
+Art. 58
+Art. 58 Abs. 1
+Art. 59 Abs. 2, f
+Art. 59 Abs. 2, g
+Art. 59 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+
+435.11
+
+22
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 12 Abs. 1
+Art. 13 Abs. 1
+Art. 14 Abs. 2
+Art. 17 Abs. 2, a
+Art. 18 Abs. 1
+Art. 18 Abs. 3
+Art. 21 Abs. 3
+Art. 22 Abs. 1
+Art. 23 Abs. 2
+Art. 24 Abs. 1
 Art. 27
 Art. 30 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 3
 Art. 35 Abs. 1
 Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 36 Abs. 1
+Art. 37 Abs. 2
 Art. 38 Abs. 3
 Art. 41a
 Art. 41b
@@ -1150,28 +1256,41 @@ Art. 44 Abs. 1, b
 Art. 44 Abs. 1, c
 Art. 44 Abs. 1, d
 Art. 46 Abs. 1
+Art. 48 Abs. 1
 Art. 48 Abs. 3
 Art. 48 Abs. 4
 Art. 51 Abs. 1
+Art. 51 Abs. 1
 Art. 51 Abs. 2
+Art. 53 Abs. 1
 Art. 53 Abs. 3
 Titel 6
 Art. 55 Abs. 1
-Art. 55 Abs. 3
-Art. 57
-Art. 57 Abs. 1
-Art. 57a
-Art. 59 Abs. 2, m
-Art. 59 Abs. 2, n
-Titel T1
-Art. T1-1
+Art. 55 Abs. 1
 
 Beschluss
 14.06.2005
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
 20.03.2014
 27.03.2007
+16.09.2020
+16.09.2020
 20.03.2014
 20.03.2014
+16.09.2020
+16.09.2020
+16.09.2020
 20.03.2014
 20.03.2014
 20.03.2014
@@ -1181,28 +1300,41 @@ Beschluss
 12.03.2019
 12.03.2019
 20.03.2014
+16.09.2020
 20.03.2014
 20.03.2014
 27.03.2007
+16.09.2020
 27.03.2007
+16.09.2020
 20.03.2014
 19.11.2015
 29.10.2008
-10.04.2008
-11.06.2009
-11.06.2009
-19.11.2015
-19.11.2015
-19.11.2015
-20.03.2014
-20.03.2014
+16.09.2020
 
 Inkrafttreten
 01.01.2006
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2015
 01.08.2008
+01.11.2020
+01.11.2020
 01.01.2015
 01.01.2015
+01.11.2020
+01.11.2020
+01.11.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1212,21 +1344,17 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2015
+01.11.2020
 01.01.2015
 01.01.2015
 01.08.2008
+01.11.2020
 01.08.2008
+01.11.2020
 01.01.2015
 01.01.2017
 01.01.2009
-01.01.2009
-01.01.2011
-01.01.2011
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2015
-01.01.2015
+01.11.2020
 
 Änderung
 Erstfassung
@@ -1234,6 +1362,23 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1246,46 +1391,142 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+
+BAG-Fundstelle
+05-142
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+20-098
+14-76
+08-7
+20-098
+20-098
+14-76
+14-76
+20-098
+20-098
+20-098
+14-76
+14-76
+14-76
+19-050
+19-050
+19-050
+19-050
+19-050
+14-76
+20-098
+14-76
+14-76
+08-7
+20-098
+08-7
+20-098
+14-76
+16-068
+08-123
+20-098
+
+23
+Element
+Art. 55 Abs. 2
+Art. 55 Abs. 3
+Art. 56 Abs. 1
+Art. 57
+Art. 57 Abs. 1
+Art. 57a
+Art. 58
+Art. 58 Abs. 1
+Art. 59 Abs. 2, f
+Art. 59 Abs. 2, g
+Art. 59 Abs. 2, m
+Art. 59 Abs. 2, n
+Art. 59 Abs. 3
+Titel T1
+Art. T1-1
+
+435.11
+Beschluss
+16.09.2020
+10.04.2008
+16.09.2020
+11.06.2009
+11.06.2009
+19.11.2015
+16.09.2020
+16.09.2020
+16.09.2020
+16.09.2020
+19.11.2015
+19.11.2015
+16.09.2020
+20.03.2014
+20.03.2014
+
+Inkrafttreten
+01.11.2020
+01.01.2009
+01.11.2020
+01.01.2011
+01.01.2011
+01.01.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2017
+01.01.2017
+01.11.2020
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 eingefügt
+Titel geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-05-142
-14-76
-08-7
-14-76
-14-76
-14-76
-14-76
-14-76
-19-050
-19-050
-19-050
-19-050
-19-050
-14-76
-14-76
-14-76
-08-7
-08-7
-14-76
-16-068
-08-123
+20-098
 08-109
+20-098
 09-148
 09-148
 16-068
+20-098
+20-098
+20-098
+20-098
 16-068
 16-068
+20-098
 14-76
 14-76
