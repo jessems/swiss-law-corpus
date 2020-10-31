@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183083/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/202004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 721.1
 
 Bauverordnung (BauV)
-vom 06.03.1985 (Stand 01.03.2020)
+vom 06.03.1985 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG 1)), Artikel 54
@@ -1023,23 +1023,14 @@ oder erweitert werden, wenn aufgrund des regionalen Bedarfs ein überwiegendes I
 
 …*
 
-Art. 31 *
-
-…
-
-Art. 32 *
-
-…
-
+Art. 31–32 *
 Art. 33
-1
+1–2
 …*
+
+…
 
 Sicherstellung für die Wiederherstellung *
-
-2
-
-…*
 
 3
 
@@ -2113,11 +2104,7 @@ b
 20 Prozent der Erneuerungskosten.
 3
 Als Erneuerungskosten gelten die voraussichtlichen Baukosten ohne besondere Massnahmen für Behinderte. Als Baukosten gelten die Kosten ohne Vorbereitungsarbeiten, Umgebungsarbeiten, Nebenkosten und Ausstattung. *
-Art. 86 *
-
-…
-
-Art. 87 *
+Art. 86–87 *
 
 …
 
@@ -2161,18 +2148,20 @@ werden. Vorbehalten bleibt Artikel 90.
 3
 
 Soweit die eidgenössische Luftreinhalte-Verordnung vom 16. Dezember 1985
-(LRV1)) die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen
+(LRV)1) die Mindesthöhe von Kaminen nicht festlegt, sind die Empfehlungen
 des Bundes (Empfehlungen über die Mindesthöhe von Kaminen über Dach,
-Version 2013) verbindlich. *
+Version 2018)2) verbindlich. *
 4
 
 Die Umweltschutzgesetzgebung und der nachbarrechtliche Immissionsschutz
-(Art. 684 ZGB2)) bleiben vorbehalten.
+(Art. 684 ZGB3)) bleiben vorbehalten.
 
 1)
 2)
+3)
 
 SR 814.318.142.1
+Bundesamt für Umwelt (BAFU)
 SR 210
 
 41
@@ -2242,12 +2231,8 @@ im regionalen Gesamtverkehrs- und Siedlungskonzept oder im regionalen
 Richtplan für Vorhaben mit 2000 Fahrten bis und mit 5000 Fahrten pro
 Tag,
 c * in der entsprechenden kantonalen Infrastrukturplanung (z. B. Spitalplanung, Schulplanung).
-2
+2–3
 …*
-3
-
-…*
-
 Art. 91c *
 
 …
@@ -2312,31 +2297,7 @@ der Baumassenziffer,
 der Überbauungsziffer,
 der Grünflächenziffer.
 
-Art. 93 *
-
-…
-
-Art. 94 *
-
-…
-
-Art. 95 *
-
-…
-
-Art. 96 *
-
-…
-
-Art. 97 *
-
-…
-
-Art. 98 *
-
-…
-
-Art. 99 *
+Art. 93–99 *
 
 …
 
@@ -2347,32 +2308,35 @@ Begriff und Bedeutung
 1
 Unter standortgebundenen Bauvorhaben im Sinne von Artikel 86 des Baugesetzes3) sind Bauten und Anlagen verstanden, die notwendig und auf einen
 Standort im Schutzgebiet angewiesen sind.
-
-1)
-2)
-3)
-
-Berichtigung vom 29. 4. 1986
-BSG 721.0
-BSG 721.0
-
-721.1
-
-44
-
 2
 
 Bauvorhaben im Sinne von Absatz 1, die den Vorschriften des Schutzgebietes
 nicht entsprechen, bedürfen
 a
+b
+
+1)
+2)
+3)
+4)
 
 in der Bauzone einer Ausnahmebewilligung nach Artikel 26 des Baugesetzes;
-b
 ausserhalb der Bauzone
 aa einer Ausnahmebewilligung nach Artikel 26 des Baugesetzes, wenn
 sie zonenkonform sind;
-bb ausserdem einer Ausnahmebewilligung nach Artikel 24 des Raumplanungsgesetzes1) (bzw. Art. 81–84 BauG), wenn sie den Nutzungsvorschriften nicht entsprechen.
+bb ausserdem einer Ausnahmebewilligung nach Artikel 24 des Raumplanungsgesetzes4) (bzw. Art. 81–84 BauG), wenn sie den Nutzungsvorschriften nicht entsprechen.
+
+Berichtigung vom 29. 4. 1986
+BSG 721.0
+BSG 721.0
+SR 700
+
+721.1
+
+44
+
 3
+
 Die Bewilligung ist ausgeschlossen, wenn das Schutzgebiet beeinträchtigt
 würde und kein das Schutzinteresse überwiegendes öffentliches Interesse am
 Bauvorhaben besteht.
@@ -2402,15 +2366,6 @@ Art. 101a * Zustimmung zur Erteilung einer Baubewilligung in einer kantonalen Pl
 1
 In einer kantonalen Planungszone bedürfen Baubewilligungen der Zustimmung des kantonalen Amtes, das die Planungszone angeordnet hat (Art. 62
 Abs. 2 BauG).
-
-1)
-
-SR 700
-
-45
-
-721.1
-
 Art. 102 * Zuständigkeit des Amtes für Gemeinden und Raumordnung
 1
 Das Amt für Gemeinden und Raumordnung überträgt Gemeinden mit weniger
@@ -2425,12 +2380,18 @@ Es ist die zuständige Stelle der Direktion für Inneres und Justiz *
 
 a*
 b*
-c*
 
 für das Erstellen des Verzeichnisses der kantonalen Fachstellen gemäss
 Artikel 22 Absatz 1 des Baubewilligungsdekrets;
 für die Zustimmung zum vorzeitigen Baubeginn gemäss Artikel 39 Absatz
 3 des Baubewilligungsdekrets;
+
+45
+
+721.1
+
+c*
+
 für die Beratung der Gemeindebehörden sowie der Regierungsstatthalterinnen und Regierungsstatthalter gemäss Artikel 49 des Baubewilligungsdekrets.
 
 Art. 103 * Zuständigkeit des Amtes für Geoinformation *
@@ -2442,8 +2403,6 @@ c*
 
 d*
 e
-
-1)
 
 ordnet auf Antrag oder im Einvernehmen mit dem Amt für Gemeinden und
 Raumordnung die Einleitung eines Baulandumlegungsverfahrens an (Art.
@@ -2458,22 +2417,26 @@ Raumordnung die Durchführung der Baulandumlegung von Amtes wegen
 an (Art. 123 Abs. 1 BauG);
 trifft alle zur Durchführung der Baulandumlegung von Amtes wegen erforderlichen weiteren Anordnungen (Art. 123 Abs. 3 BauG).
 
-BSG 728.1
-
-721.1
-
-46
-
 Art. 104 *
 
 Bekanntgabe von Daten an das Amt für Gemeinden und Raumordnung
 1
 Die Bau- und Verkehrsdirektion gewährt den zuständigen Stellen des Amts für
 Gemeinden und Raumordnung für die Erfüllung der Aufgaben nach Artikel 49
-des Baubewilligungsdekrets1) im elektronischen Abrufverfahren einen Lesezugriff auf ihre Entscheiddatenbank. *
+des Baubewilligungsdekrets2) im elektronischen Abrufverfahren einen Lesezugriff auf ihre Entscheiddatenbank. *
 2
 
+1)
+2)
+
 Die Verwendung der Daten richtet sich nach der Datenschutzgesetzgebung.
+
+BSG 728.1
+BSG 725.1
+
+721.1
+
+46
 
 Art. 105
 
@@ -2488,7 +2451,7 @@ das Bauen in der Landwirtschaftszone und in der Bauernhofzone gemäss
 Artikel 80 und 85 des Baugesetzes;
 b * das Bauen ausserhalb der Bauzone gemäss Artikel 81ff. des Baugesetzes, wenn die Ausnahmeerteilung in persönlichen oder betrieblichen Verhältnissen des Gesuchstellers begründet ist;
 c * das Bauen aufgrund einer anderen Ausnahmebewilligung (Art. 26 BauG,
-Art. 81 des Strassengesetzes vom 4. Juni 2008 [SG 2)] ), wenn persönliche
+Art. 81 des Strassengesetzes vom 4. Juni 2008 [SG 1)] ), wenn persönliche
 oder betriebliche Verhältnisse des Gesuchstellers den massgebenden
 wichtigen Grund bilden.
 2
@@ -2508,17 +2471,7 @@ Verfügungen gemäss Absatz 4 sind wie Bauentscheide anfechtbar. *
 
 Art. 106 *
 
-1)
-2)
-
-BSG 725.1
-BSG 732.11
-
 …
-
-47
-
-721.1
 
 Art. 107
 Baupolizei
@@ -2529,7 +2482,17 @@ dieser Verordnung zu prüfen.
 2
 
 Die Baupolizeiorgane der Gemeinden und die Regierungsstatthalter sind verpflichtet, die Befolgung der Bestimmungen dieser Verordnung zu überwachen
-und nötigenfalls durchzusetzen (Massnahmen gemäss Art. 45 ff. des Baugesetzes1)).
+und nötigenfalls durchzusetzen (Massnahmen gemäss Art. 45 ff. des Baugesetzes2)).
+1)
+2)
+
+BSG 732.11
+BSG 721.0
+
+47
+
+721.1
+
 Art. 108
 Widerhandlungen, Strafen
 1
@@ -2538,7 +2501,7 @@ Busse bis zu 10'000 Franken bestraft. In schweren Fällen kann die Busse bis
 auf 40'000 Franken erhöht werden. In leichten Fällen beträgt sie bis 1000 Franken.
 2
 
-Für Widerhandlungen, die nach Artikel 50 des Baugesetzes 2) oder nach anderen strengeren Strafandrohungen zu ahnden sind, ist Absatz 1 nicht anwendbar.
+Für Widerhandlungen, die nach Artikel 50 des Baugesetzes 1) oder nach anderen strengeren Strafandrohungen zu ahnden sind, ist Absatz 1 nicht anwendbar.
 Art. 108a * Zuständigkeit und Verfahren in der Landwirtschaftszone
 1
 Die zuständige Stelle der Direktion für Inneres und Justiz ist das Amt für
@@ -2550,22 +2513,28 @@ Art. 109 *
 Allgemeines
 1 Massgebende Vorschriften, Zuständigkeiten
 1
-Das Verfahren für den Erlass, die Änderung und die Aufhebung von Vorschriften und Plänen richtet sich nach Artikel 58 bis 63 des Baugesetzes 3) und nach
+Das Verfahren für den Erlass, die Änderung und die Aufhebung von Vorschriften und Plänen richtet sich nach Artikel 58 bis 63 des Baugesetzes 2) und nach
 den nachstehenden Ausführungsbestimmungen. *
 2
 
+Die Gemeinden können in ihren Vorschriften
+
 a
+
+das gemeindeinterne Verfahren für Vorschriften und Pläne der Gemeinde
+näher ordnen;
 b
+eine weitergehende Mitwirkung der Bevölkerung für Vorschriften und Pläne der Gemeinde vorsehen;
+c
+die Zuständigkeit zum Beschluss über Richtpläne dem Gemeindeparlament oder der Gemeindeversammlung übertragen.
+3
+Die zuständige Stelle der Direktion für Inneres und Justiz ist das Amt für
+Gemeinden und Raumordnung. Das Tiefbauamt kann Planungszonen für
+Strassenpläne oder Wasserbaupläne nach Artikel 62 des Baugesetzes erlassen. *
 
 1)
 2)
-3)
 
-Die Gemeinden können in ihren Vorschriften
-das gemeindeinterne Verfahren für Vorschriften und Pläne der Gemeinde
-näher ordnen;
-eine weitergehende Mitwirkung der Bevölkerung für Vorschriften und Pläne der Gemeinde vorsehen;
-BSG 721.0
 BSG 721.0
 BSG 721.0
 
@@ -2573,13 +2542,6 @@ BSG 721.0
 
 48
 
-c
-
-die Zuständigkeit zum Beschluss über Richtpläne dem Gemeindeparlament oder der Gemeindeversammlung übertragen.
-3
-Die zuständige Stelle der Direktion für Inneres und Justiz ist das Amt für
-Gemeinden und Raumordnung. Das Tiefbauamt kann Planungszonen für
-Strassenpläne oder Wasserbaupläne nach Artikel 62 des Baugesetzes erlassen. *
 Art. 109a * 2 Voranfrage
 1
 Die Gemeinden können zu Beginn von Planungsarbeiten das Amt für
@@ -2605,24 +2567,25 @@ geworden ist. *
 Die geltenden Vorschriften und Pläne sind an folgenden Stellen jedermann
 zur Einsichtnahme offenzuhalten: *
 a*
-b*
 
 Vorschriften und Pläne der Gemeinde bei der zuständigen Gemeindestelle, beim zuständigen Regierungsstatthalteramt und beim Amt für Gemeinden und Raumordnung;
-regionale Vorschriften und Pläne beim Sekretariat der Planungsregion
+b * regionale Vorschriften und Pläne beim Sekretariat der Planungsregion
 bzw. bei der Geschäftsstelle der Regionalkonferenz, bei den Regionsgemeinden und beim Amt für Gemeinden und Raumordnung;
-
-49
-
-721.1
-
-c*
-
-kantonale Vorschriften und Pläne sowie der Richtplan nach Raumplanungsgesetz1) beim Amt für Gemeinden und Raumordnung sowie bei den
+c * kantonale Vorschriften und Pläne sowie der Richtplan nach Raumplanungsgesetz1) beim Amt für Gemeinden und Raumordnung sowie bei den
 betroffenen Gemeinden und Planungsregionen bzw. Regionalkonferenzen.
 d* …
 3
 Für das Inkrafttreten und Offenlegen der Inventare nach Artikel 10d Absatz 1
 des Baugesetzes gilt Artikel 13b dieser Verordnung. *
+
+1)
+
+SR 700
+
+49
+
+721.1
+
 Art. 111
 
 Richtpläne
@@ -2658,19 +2621,16 @@ der für den Einzelfall abgesprochenen Anzahl Exemplare dem Amt für Gemeinden u
 Nach Beschlussfassung durch das zuständige Gemeindeorgan reicht der
 Gemeinderat den Richtplan mit technischem Bericht in der im Vorprüfungsbericht verlangten Anzahl Exemplare dem Amt für Gemeinden und Raumordnung
 zur Genehmigung ein. *
-1)
-
-SR 700
-
-721.1
-
-50
-
 Art. 113
 2 Regionale Richtpläne
 1
 Die Richtplanentwürfe der Planungsregion bzw. Regionalkonferenz sind mit
 den technischen Berichten sowie dem Bericht über die Information und Mitwir kung der Bevölkerung dem Amt für Gemeinden und Raumordnung zur Vorprüfung vorzulegen. *
+
+721.1
+
+50
+
 2
 
 Nach der Beschlussfassung durch das zuständige Organ der Planungsregion
@@ -2714,6 +2674,7 @@ Anpassungen des kantonalen Richtplans (Art. 9 Abs. 2 RPG) werden im Verfahren na
 Fortschreibungen des kantonalen Richtplans (Art. 11 Abs. 3 RPV) 1) werden
 von der Direktion für Inneres und Justiz vorgenommen und öffentlich bekannt
 gemacht. *
+
 1)
 
 SR 700.1
@@ -2795,12 +2756,8 @@ b
 die Protokolle der Einigungsverhandlungen;
 c
 ein Bericht des Gemeinderates über die unerledigten Einsprachen mit begründeter Stellungnahme.
-4
+4–5
 …*
-5
-
-…*
-
 Art. 120a * …
 Art. 120b * Ausgleich von Planungsvorteilen
 1
@@ -2856,11 +2813,7 @@ kantonale Überbauungsordnungen in den Gemeinden des berührten Gebietes
 
 Die Direktion für Inneres und Justiz beschliesst die Überbauungsordnung. In
 ihrem Beschluss setzt sie sich mit den unerledigten Einsprachen auseinander. *
-4
-
-…*
-
-5
+4–5
 
 …*
 
@@ -2868,15 +2821,15 @@ ihrem Beschluss setzt sie sich mit den unerledigten Einsprachen auseinander. *
 
 Soweit Sachpläne aufgrund der Spezialgesetzgebung im Verfahren der kantonalen Überbauungsordnung zu erlassen sind, bleiben dafür die nach der
 Spezialgesetzgebung massgebenden Direktionen oder Dienststellen zuständig.
+Art. 121a * 3 Regionale Überbauungsordnungen
+1
+Die Regionalversammlung der Regionalkonferenz beschliesst die Durchführung des Verfahrens auf Erlass einer regionalen Überbauungsordnung gemäss
+Artikel 98b BauG.
 
 721.1
 
 54
 
-Art. 121a * 3 Regionale Überbauungsordnungen
-1
-Die Regionalversammlung der Regionalkonferenz beschliesst die Durchführung des Verfahrens auf Erlass einer regionalen Überbauungsordnung gemäss
-Artikel 98b BauG.
 2
 
 Die Geschäftsleitung der Regionalkonferenz führt das Mitwirkungsverfahren
@@ -2915,15 +2868,15 @@ den Rechtsmittelweg gilt Artikel 102 des Baugesetzes. *
 5
 
 Die geringfügige Änderung von regionalen Überbauungsordnungen beschliesst die zuständige Regionalversammlung abschliessend. Im Übrigen gelten die Absätze 1 bis 4 sinngemäss. *
+6
+
+Das Zusammenführen von mehreren rechtskräftigen Nutzungsplanungen und
+deren Änderungen in eine neue Nutzungsplanung kann im Verfahren der geringfügigen Änderung von Nutzungsplänen vorgenommen werden. *
 
 55
 
 721.1
 
-6
-
-Das Zusammenführen von mehreren rechtskräftigen Nutzungsplanungen und
-deren Änderungen in eine neue Nutzungsplanung kann im Verfahren der geringfügigen Änderung von Nutzungsplänen vorgenommen werden. *
 7
 
 Ist zweifelhaft, ob eine vorgesehene Änderung noch als geringfügig gelten
@@ -3338,8 +3291,8 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 
 BAG-Fundstelle
 1985 d 106 | f 112
@@ -3772,14 +3725,14 @@ geändert
 geändert
 geändert
 Titel geändert
-Titel geändert
 geändert
 Titel geändert
-geändert
 geändert
 Titel geändert
 Titel geändert
 geändert
+geändert
+Titel geändert
 eingefügt
 Titel geändert
 Titel geändert
@@ -5320,6 +5273,7 @@ Beschluss
 22.01.2020
 22.01.2020
 22.01.2020
+02.09.2020
 
 70
 Inkrafttreten
@@ -5356,6 +5310,7 @@ Inkrafttreten
 01.03.2020
 01.03.2020
 01.03.2020
+01.11.2020
 
 Element
 Art. 120 Abs. 5
@@ -5391,6 +5346,7 @@ Art. 120a
 Art. 120b
 Art. 120c
 Art. 121 Abs. 3
+Art. 89 Abs. 3
 
 Änderung
 eingefügt
@@ -5425,6 +5381,7 @@ aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
@@ -5461,6 +5418,7 @@ BAG-Fundstelle
 20-012
 20-012
 20-012
+20-086
 
 71
 
@@ -6649,6 +6607,7 @@ Art. 87
 Art. 88
 Art. 88 Abs. 3
 Art. 89 Abs. 3
+Art. 89 Abs. 3
 Titel 13a
 Art. 91a
 Art. 91a Abs. 1
@@ -6681,7 +6640,6 @@ Art. 92 Abs. 2, b
 Art. 93
 Art. 93
 Art. 94
-Art. 94
 
 76
 Beschluss
@@ -6697,6 +6655,7 @@ Beschluss
 08.02.2017
 08.02.2017
 18.06.2014
+02.09.2020
 24.06.2009
 24.06.2009
 09.12.2015
@@ -6729,7 +6688,6 @@ Beschluss
 24.06.2009
 25.05.2011
 24.06.2009
-25.05.2011
 
 Inkrafttreten
 01.04.2017
@@ -6744,6 +6702,7 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.01.2015
+01.11.2020
 01.09.2009
 01.09.2009
 01.02.2016
@@ -6776,7 +6735,6 @@ Inkrafttreten
 01.09.2009
 01.08.2011
 01.09.2009
-01.08.2011
 
 Änderung
 geändert
@@ -6791,30 +6749,31 @@ aufgehoben
 Titel geändert
 aufgehoben
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-aufgehoben
 eingefügt
 Titel geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+Titel geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -6823,7 +6782,6 @@ geändert
 geändert
 aufgehoben
 geändert
-aufgehoben
 
 BAG-Fundstelle
 17-006
@@ -6838,6 +6796,7 @@ BAG-Fundstelle
 17-006
 17-006
 14-65
+20-086
 09-71
 09-71
 16-002
@@ -6870,10 +6829,10 @@ BAG-Fundstelle
 09-71
 11-55
 09-71
-11-55
 
 77
 Element
+Art. 94
 Art. 95
 Art. 96
 Art. 97
@@ -6918,10 +6877,10 @@ Art. 108a
 Art. 108a Abs. 1
 Art. 109
 Art. 109 Abs. 1
-Art. 109 Abs. 3
 
 721.1
 Beschluss
+25.05.2011
 25.05.2011
 25.05.2011
 25.05.2011
@@ -6966,9 +6925,9 @@ Beschluss
 22.01.2020
 29.10.1997
 22.01.2020
-29.10.1997
 
 Inkrafttreten
+01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -7013,9 +6972,9 @@ Inkrafttreten
 01.03.2020
 01.01.1998
 01.03.2020
-01.01.1998
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -7060,9 +7019,9 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
 
 BAG-Fundstelle
+11-55
 11-55
 11-55
 11-55
@@ -7107,10 +7066,10 @@ BAG-Fundstelle
 20-012
 97-96
 20-012
-97-96
 
 721.1
 Element
+Art. 109 Abs. 3
 Art. 109 Abs. 3
 Art. 109a
 Art. 110 Abs. 1
@@ -7155,10 +7114,10 @@ Art. 117 Abs. 1
 Art. 117 Abs. 1
 Art. 117 Abs. 1
 Art. 117 Abs. 2
-Art. 117 Abs. 2
 
 78
 Beschluss
+29.10.1997
 22.01.2020
 10.06.1998
 25.05.2005
@@ -7203,9 +7162,9 @@ Beschluss
 08.02.2017
 22.01.2020
 10.11.1993
-25.05.2005
 
 Inkrafttreten
+01.01.1998
 01.03.2020
 01.09.1998
 01.08.2005
@@ -7250,9 +7209,9 @@ Inkrafttreten
 01.04.2017
 01.03.2020
 01.01.1994
-01.08.2005
 
 Änderung
+eingefügt
 geändert
 eingefügt
 geändert
@@ -7292,7 +7251,6 @@ geändert
 aufgehoben
 Titel geändert
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -7300,6 +7258,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+97-96
 20-012
 98-41
 05-59
@@ -7344,10 +7303,10 @@ BAG-Fundstelle
 17-006
 20-012
 1993 d 682 | f 725
-05-59
 
 79
 Element
+Art. 117 Abs. 2
 Art. 117 Abs. 2
 Art. 117 Abs. 2
 Art. 117 Abs. 3
@@ -7392,10 +7351,10 @@ Art. 122 Abs. 3
 Art. 122 Abs. 3
 Art. 122 Abs. 4
 Art. 122 Abs. 5
-Art. 122 Abs. 6
 
 721.1
 Beschluss
+25.05.2005
 08.02.2017
 22.01.2020
 10.11.1993
@@ -7440,9 +7399,9 @@ Beschluss
 26.10.1994
 25.05.2005
 24.10.2007
-18.09.2013
 
 Inkrafttreten
+01.08.2005
 01.04.2017
 01.03.2020
 01.01.1994
@@ -7487,7 +7446,6 @@ Inkrafttreten
 01.01.1995
 01.08.2005
 01.01.2008
-01.01.2014
 
 Änderung
 geändert
@@ -7499,26 +7457,10 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
 geändert
 Titel geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -7529,14 +7471,31 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 
 BAG-Fundstelle
+05-59
 17-006
 20-012
 1993 d 682 | f 725
@@ -7581,10 +7540,10 @@ BAG-Fundstelle
 94-127
 05-59
 07-119
-13-80
 
 721.1
 Element
+Art. 122 Abs. 6
 Art. 122 Abs. 8
 Art. 122a
 Art. 122a
@@ -7621,6 +7580,7 @@ Art. T7-1
 
 80
 Beschluss
+18.09.2013
 08.02.2017
 26.10.1994
 10.06.1998
@@ -7633,6 +7593,7 @@ Beschluss
 25.05.2005
 
 Inkrafttreten
+01.01.2014
 01.04.2017
 01.01.1995
 01.09.1998
@@ -7647,6 +7608,7 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+eingefügt
 geändert
 Titel geändert
 eingefügt
@@ -7657,6 +7619,7 @@ geändert
 geändert
 
 BAG-Fundstelle
+13-80
 17-006
 94-127
 98-41
