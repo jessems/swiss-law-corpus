@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "540o"
 title: "Reglement über den Zertifikatslehrgang «Forensische Psychiatrie und Psychologie» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensischer Psychiatrie und Psychologie der Universität Luzern); CAS Forensische Psychiatrie und Psychologie"
 lang: "de"
-version: "2016-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/540o/versions/2889/show_as_json"
+version: "2020-11-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/540o/versions/3660/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11896"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über den Zertifikatslehrgang «Forensische Psychiatrie und Psychologie» an der Rechtswissenschaftlichen Fakultät der Universität Luzern (Certificate of Advanced Studies [CAS] in Forensischer Psychiatrie und Psychologie der Universität Luzern); CAS Forensische Psychiatrie und Psychologie
 
-vom 29.06.2016 (Stand 01.08.2016)
+vom 29.06.2016 (Stand 01.11.2020)
 
 Der Universitätsrat der Universität Luzern,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>1</sup> Das Reglement regelt die Zulassung zum Lehrgang, dessen Durchführung und die Voraussetzungen für die Verleihung des Zertifikats «Certificate of Advanced Studies (CAS) in Forensischer Psychiatrie und Psychologie der Universität Luzern».
 
-<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie ist von der Geschäftsleitung der Staatsanwaltsakademie zu erlassen.
+<sup>2</sup> Einzelheiten werden in einer Wegleitung geregelt. Sie wird von der Rechtswissenschaftlichen Fakultät auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie genehmigt. \*
 
 ###### § 3 Leitung
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>2</sup> Die Fakultätsversammlung betraut auf Vorschlag des Direktoriums der Staatsanwaltsakademie eine Professorin oder einen Professor für Strafrecht mit zeitlich unbefristeter Anstellung mit der rechtswissenschaftlichen Leitung des Lehrgangs.
 
-<sup>3</sup> Das Direktorium der Staatsanwaltsakademie bestimmt auf Vorschlag der rechtswissenschaftlichen Leitung und nach Anhörung des Vorstandes der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP) den Leiter oder die Leiterin aus der forensischen Psychiatrie bzw. Psychologie.
+<sup>3</sup> Das Direktorium der Staatsanwaltsakademie bestimmt auf Vorschlag der rechtswissenschaftlichen Leitung und nach Anhörung des Vorstandes der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP) den Leiter oder die Leiterin aus der forensischen Psychiatrie beziehungsweise Psychologie. \*
 
 <sup>4</sup> Die Studienleitung ist verantwortlich für Fragen des Studienbetriebs wie:
 
@@ -53,7 +53,7 @@ beschliesst:
 - 6. Ansprechpartner für Studierende,
 - 7. Organisation des Studienbetriebs (zusammen mit dem Geschäftsführer oder der Geschäftsführerin und dem Sekretariat).
 
-<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder Genehmigung durch die Geschäftsleitung der Staatsanwaltsakademie.
+<sup>5</sup> Die in Absatz 4 Ziffern 1–3 genannten Gegenstände unterliegen der Zustimmung oder Genehmigung durch den Vorstand des Vereins Staatsanwaltsakademie. Hinsichtlich Ziffer 3 ist zusätzlich § 2 Absatz 2 massgebend. \*
 
 # 2 Zulassung
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### § 5 Anmeldung
 
-<sup>1</sup> Die Anmeldegebühr beträgt 100 Franken.
+<sup>1</sup> Die Anmeldung erfolgt beim Sekretariat des Vereins Staatsanwaltsakademie. Die Anmeldegebühr beträgt 100 Franken. \*
 
 <sup>2</sup> Der Anmeldung sind folgende Unterlagen beizulegen:
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 6 Entscheid über die Zulassung
 
-<sup>1</sup> Je Lehrgang werden in der Regel 25 Teilnehmerinnen und Teilnehmer zugelassen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Über die Aufnahme in den Lehrgang entscheidet vorbehältlich § 4 Absatz 3 die Studienleitung.
 
@@ -131,53 +131,71 @@ beschliesst:
 
 ###### § 11 Zweck und Prüfungsstoff
 
-<sup>1</sup> Am Ende des Lehrgangs findet eine Schlussprüfung statt. Sie zielt darauf ab, den Nachweis zu erbringen, dass die Teilnehmerinnen und Teilnehmer das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete Fragestellungen in der Lage sind.
+<sup>1</sup> Im Lehrgang sind ein Leistungsnachweis oder eine Kombination von Leistungsnachweisen zu erbringen. Damit ist der Nachweis zu erbringen, dass die Teilnehmerinnen und Teilnehmer das im Rahmen des Unterrichts vermittelte Wissen erworben und verarbeitet haben und zu dessen Anwendung auf konkrete Fragestellungen in der Lage sind. \*
 
-<sup>2</sup> Der Prüfungsstoff setzt sich aus der bis zum Prüfungstag unterrichteten Materie zusammen. Einzelheiten regelt die Wegleitung.
+<sup>2</sup> Der Prüfungsstoff setzt sich aus der bis zum Prüfungstag unterrichteten Materie zusammen. \*
 
-###### § 12 Art der Prüfung
+###### § 12 Arten \*
 
-<sup>1</sup> Die Prüfung wird schriftlich abgelegt. Einzelheiten regelt die Wegleitung.
+<sup>1</sup> Es können die folgenden Leistungsnachweise erfolgen: \*
 
-###### § 13 Zulassung und Anmeldung zur Prüfung
+- a. \* schriftliche oder mündliche Prüfungen,
+- b. \* schriftliche Arbeiten, Projektarbeiten, Präsentationen.
 
-<sup>1</sup> Zur Prüfung werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben.
+Einzelheiten regelt die Wegleitung. Sie ist vom Vorstand des Vereins Staatsanwaltsakademie zu erlassen.
 
-###### § 14 Bestehen, Nichtbestehen und Wiederholen der Schlussprüfung
+###### § 13 Zulassung und Anmeldung \*
 
-<sup>1</sup> Der Lehrgang ist mit Bestehen der Schlussprüfung erfolgreich absolviert (passed/failed). Die Prüfungsergebnisse werden den Absolventinnen und Absolventen schriftlich mitgeteilt.
+<sup>1</sup> Zu den Leistungsnachweisen werden nur Personen zugelassen, welche mindestens 80 Prozent der Lektionen besucht haben. \*
 
-<sup>2</sup> Bei Nichtbestehen der Schlussprüfung kann sie einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2.
+###### § 13a \* Unkorrektheiten bei Prüfungen
 
-<sup>3</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die besuchten Kurse.
-
-<sup>4</sup> Teilnehmerinnen und Teilnehmer, deren Schlussprüfung als ungenügend bewertet wird, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen.
-
-<sup>5</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
-
-###### § 15 Verhinderung
-
-<sup>1</sup> Wer ohne wichtigen Grund der Schlussprüfung fernbleibt, hat sie nicht bestanden.
-
-<sup>2</sup> Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen.
-
-<sup>3</sup> Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für die Prüfung fest. Sie findet in der Regel im Rahmen der ordentlichen Schlussprüfung des nächsten Lehrgangs statt. Der Stoffumfang richtet sich nach § 11 Absatz 2.
-
-###### § 16 Unkorrektheiten bei Prüfungen
-
-<sup>1</sup> 1 Es ist unzulässig, während einer Prüfung:
+<sup>1</sup> Es ist unzulässig, während einer Prüfung
 
 - a. andere als die zugelassenen Hilfsmittel mitzuführen oder zu verwenden,
 - b. mit anderen Personen Informationen auszutauschen,
 - c. die Ruhe im Raum absichtlich zu stören.
 
-<sup>2</sup> Im Falle von Unkorrektheiten kann auf «failed» in der Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
+<sup>2</sup> Im Fall von Unkorrektheiten kann auf failed in der betreffenden Prüfung erkannt werden. Die Studienleitung trifft den Entscheid nach Anhören der fehlbaren Person.
+
+###### § 13b \* Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen
+
+<sup>1</sup> Es ist unzulässig, bei schriftlichen Arbeiten und Präsentationen
+
+- a. die fachliche Mithilfe von Drittpersonen in Anspruch zu nehmen,
+- b. aus anderen Quellen ohne Quellenangabe zu zitieren (Plagiate). Es gelten die universitären und fakultären Bestimmungen zu Plagiaten und unredlichem Verhalten in der Wissenschaft.
+
+<sup>2</sup> Im Fall von Unkorrektheiten bei schriftlichen Arbeiten und Präsentationen kann auf failed erkannt werden. Die Studienleitung entscheidet nach Anhören der fehlbaren Person.
+
+<sup>3</sup> Der Entzug von Titeln wegen Unkorrektheiten bei schriftlichen Arbeiten richtet sich nach § 19 des Statuts der Universität Luzern.
+
+###### § 14 Bestehen, Nichtbestehen und Wiederholen von Leistungsnachweisen \*
+
+<sup>1</sup> Der Lehrgang ist mit Bestehen der Leistungsnachweise erfolgreich absolviert (passed/failed). Die Ergebnisse werden den Absolventinnen und Absolventen schriftlich mitgeteilt. \*
+
+<sup>2</sup> Bei Nichtbestehen können die Leistungsnachweise einmal wiederholt werden. Die Wiederholung findet in der Regel im Rahmen der ordentlichen Abnahme der Leistungsnachweise des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2. \*
+
+<sup>3</sup> Wer den Lehrgang endgültig nicht besteht, erhält auf Wunsch einen Ausweis über die besuchten Kurse.
+
+<sup>4</sup> Teilnehmerinnen und Teilnehmer, deren Leistungsnachweise insgesamt als ungenügend bewertet werden, können Einsicht in die Bewertungsunterlagen und eine Besprechung verlangen. \*
+
+<sup>5</sup> Ist eine Teilnehmerin oder ein Teilnehmer mit der Bewertung nicht einverstanden, kann sie oder er innert einer Frist von 30 Tagen nach Erhalt der Bewertung eine anfechtbare Verfügung der Studienleitung verlangen.
+
+###### § 15 Verhinderung
+
+<sup>1</sup> Wer ohne wichtigen Grund die Leistungsnachweise nicht erbringt, hat den Lehrgang nicht bestanden. \*
+
+<sup>2</sup> Als wichtige Gründe gelten namentlich Militär- und Zivildienst, Krankheit, Unfall, Schwangerschaft oder Todesfall einer nahestehenden Person. In diesem Fall ist der Studienleitung innerhalb von fünf Tagen nach Wegfall des Verhinderungsgrundes beziehungsweise nach dem Todesfall ein schriftliches Gesuch um Nachholung des Leistungsnachweises einzureichen. Dem Gesuch sind Unterlagen anzufügen, die geeignet sind, die Verhinderung nachzuweisen. \*
+
+<sup>3</sup> Im Fall der Gutheissung des Gesuchs setzt die Studienleitung einen neuen Termin für die Erbringung der Leistungsnachweise fest. Die Abnahme findet in der Regel im Rahmen der ordentlichen Abnahme der Leistungsnachweise des nächsten Lehrgangs statt und umfasst den Prüfungsstoff nach § 11 Absatz 2. \*
+
+###### § 16 \* …
 
 ###### § 17 Ausstellung und Verleihung der Abschlussausweise
 
-<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 12 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in forensischer Psychiatrie und Psychologie der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern ausgestellt.
+<sup>1</sup> Für das Bestehen des Lehrgangs erhalten die Teilnehmenden das mit 12 ECTS-Kreditpunkten bewertete Zertifikat «Certificate of Advanced Studies (CAS) in forensischer Psychiatrie und Psychologie der Universität Luzern». Das Zertifikat wird im Namen der Rechtswissenschaftlichen Fakultät der Universität Luzern und des Vereins Staatsanwaltsakademie ausgestellt. \*
 
-<sup>2</sup> Die Diplomurkunde enthält die Unterschriften des Dekans oder der Dekanin sowie der Leitenden Direktorin oder des Leitenden Direktors der Staatsanwaltsakademie.
+<sup>2</sup> Die Diplomurkunde enthält die Unterschriften der Dekanin oder des Dekans sowie der Leitenden Direktorin oder des Leitenden Direktors des Vereins Staatsanwaltsakademie. \*
 
 ###### § 18 Qualitätssichernde Massnahmen
 
@@ -188,13 +206,13 @@ beschliesst:
 - c. Die Dozierenden werden evaluiert.
 - d. Die Schlussprüfung wird evaluiert.
 
-<sup>2</sup> Die Studienleitung erstattet der Geschäftsleitung der Staatsanwaltsakademie nach Abschluss des Studiengangs Bericht über die Ergebnisse der qualitätssichernden Massnahmen.
+<sup>2</sup> Die Studienleitung erstattet dem Vorstand des Vereins Staatsanwaltsakademie nach Abschluss des Studiengangs Bericht über die Ergebnisse der qualitätssichernden Massnahmen. \*
 
 # 5 Kosten des Lehrgangs
 
 ###### § 19 Höhe
 
-<sup>1</sup> Die Kursgelder für den Lehrgang werden vom Rektor oder der Rektorin auf Antrag des Direktoriums auf Vorschlag der Geschäftsleitung festgelegt. Sie werden mit der jeweiligen Ausschreibung veröffentlicht.
+<sup>1</sup> Die Kursgelder für den Lehrgang werden von der Rektorin oder vom Rektor auf Antrag des Direktoriums auf Vorschlag des Vorstandes des Vereins Staatsanwaltsakademie festgelegt. Sie werden mit der jeweiligen Ausschreibung veröffentlicht. \*
 
 <sup>2</sup> Die Kursgelder decken die Kosten für den Besuch der einzelnen Kurse, die Kursunterlagen und die von der Kursleitung abgegebene Literatur.
 
@@ -208,27 +226,23 @@ beschliesst:
 
 <sup>1</sup> Die Kursgelder und Gebühren sind im Voraus zahlbar.
 
-<sup>2</sup> Die Studienleitung setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen.
+<sup>2</sup> Die Universität Luzern setzt den Teilnehmenden mit dem Zulassungsentscheid zum Lehrgang eine Zahlungsfrist von 30 Tagen. \*
 
 # 6 Sonstiges
 
-###### § 21 Entschädigung der Dozierenden
+###### § 21 Entschädigung der Dozierenden usw. \*
 
-<sup>1</sup> Die Entschädigung der Dozierenden wird in der Wegleitung geregelt.
+<sup>1</sup> Die Entschädigung der Dozierenden usw. wird in der Wegleitung geregelt. \*
 
-###### § 22 Verteilung eines Überschusses
+###### § 22 Verweis auf die Leistungsvereinbarung \*
 
-<sup>1</sup> Ein Überschuss ist vorhanden, wenn die Einnahmen die Kosten (inkl. Strukturkosten der Zentralen Dienste) übersteigen.
+<sup>1</sup> Weiteres ist in der Leistungsvereinbarung zwischen der Universität Luzern, der Rechtswissenschaftlichen Fakultät sowie dem Verein Staatsanwaltsakademie vom 30. März 2020 beziehungsweise in der aktuell gültigen Nachfolgevereinbarung geregelt. \*
 
-<sup>2</sup> Vom Überschuss werden 20 Prozent für die Plattform der Staatsanwaltsakademie eingesetzt, das heisst für die in Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke. Der Rest wird folgendermassen aufgeteilt:
+<sup>2</sup> … \*
 
-- a. 20 Prozent für die Fakultät,
-- b. 40 Prozent zur Verfügung der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP),
-- c. 40 Prozent zur Verfügung der Staatsanwaltsakademie; dieser Betrag ist für die in Ziffer 2 des Vertrags zwischen dem Verein CCFW und der Universität Luzern genannten Zwecke zu verwenden.
+<sup>3</sup> … \*
 
-<sup>3</sup> Die gleiche Aufteilung wird angewendet, falls der Lehrgang nicht mehr fortgesetzt wird.
-
-<sup>4</sup> Ein allfälliges Defizit wird durch die Staatsanwaltsakademie getragen.
+<sup>4</sup> … \*
 
 # 7 Schlussbestimmungen
 
@@ -249,12 +263,82 @@ G 2016 198
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 29.06.2016 | 01.08.2016 | Erstfassung | G 2016 198 |
+| § 2 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 3 Abs. 3 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 3 Abs. 5 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 5 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 6 Abs. 1 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-089 |
+| § 11 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 11 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 12 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-089 |
+| § 12 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 12 Abs. 1, a. | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-089 |
+| § 12 Abs. 1, b. | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-089 |
+| § 13 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-089 |
+| § 13 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 13a | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-089 |
+| § 13b | 22.10.2020 | 01.11.2020 | eingefügt | G 2020-089 |
+| § 14 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-089 |
+| § 14 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 14 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 14 Abs. 4 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 15 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 15 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 15 Abs. 3 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 16 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-089 |
+| § 17 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 17 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 18 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 19 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 20 Abs. 2 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 21 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-089 |
+| § 21 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 22 | 22.10.2020 | 01.11.2020 | Titel geändert | G 2020-089 |
+| § 22 Abs. 1 | 22.10.2020 | 01.11.2020 | geändert | G 2020-089 |
+| § 22 Abs. 2 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-089 |
+| § 22 Abs. 3 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-089 |
+| § 22 Abs. 4 | 22.10.2020 | 01.11.2020 | aufgehoben | G 2020-089 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 29.06.2016 | 01.08.2016 | Erlass | Erstfassung | G 2016 198 |
+| 22.10.2020 | 01.11.2020 | § 2 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 3 Abs. 3 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 3 Abs. 5 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 5 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 6 Abs. 1 | aufgehoben | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 11 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 11 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 12 | Titel geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1, a. | eingefügt | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 12 Abs. 1, b. | eingefügt | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 13 | Titel geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 13 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 13a | eingefügt | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 13b | eingefügt | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 14 | Titel geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 14 Abs. 4 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 15 Abs. 3 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 16 | aufgehoben | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 17 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 17 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 18 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 19 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 20 Abs. 2 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 21 | Titel geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 21 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 22 | Titel geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 22 Abs. 1 | geändert | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 22 Abs. 2 | aufgehoben | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 22 Abs. 3 | aufgehoben | G 2020-089 |
+| 22.10.2020 | 01.11.2020 | § 22 Abs. 4 | aufgehoben | G 2020-089 |
 
 [^1]: SRL Nr. 539
 [^2]: SRL Nr. 40
