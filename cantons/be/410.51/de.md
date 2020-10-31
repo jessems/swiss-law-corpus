@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.51"
 title: "Gesetz über die jüdischen Gemeinden"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/118703/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/253502/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21528"
 format: "pdf"
 ---
@@ -15,18 +15,16 @@ format: "pdf"
 
 Gesetz
 über die jüdischen Gemeinden
-vom 28.01.1997 (Stand 01.10.2018)
+vom 28.01.1997 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 126 Absatz 1 der Kantonsverfassung 1) (KV),
+in Ausführung von Artikel 126 Absatz 1 der Kantonsverfassung1) (KV),
 beschliesst:
-Art. 1
-Zweck
+Art. 1 Zweck
 1
 Dieses Gesetz regelt die Wirkungen der öffentlichrechtlichen Anerkennung
 der jüdischen Gemeinden (Art. 126 KV).
-Art. 2
-Jüdische Gemeinden
+Art. 2 Jüdische Gemeinden
 1
 Die Jüdische Gemeinde Bern und die Israelitische Gemeinde Biel sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit.
 2
@@ -35,9 +33,8 @@ Die jüdischen Gemeinden sind in der Interessengemeinschaft der jüdischen
 Gemeinden des Kantons Bern zusammengeschlossen.
 3
 
-Weitere Gemeinden können durch die Justiz-, Gemeinde- und Kirchendirektion anerkannt werden, wenn das Bekenntnis den Grundsätzen der Interessengemeinschaft entspricht.
-Art. 3
-Statut
+Weitere Gemeinden können durch die Direktion für Inneres und Justiz anerkannt werden, wenn das Bekenntnis den Grundsätzen der Interessengemeinschaft entspricht. *
+Art. 3 Statut
 1
 Die jüdischen Gemeinden geben sich je ein Statut.
 2
@@ -76,17 +73,17 @@ die Voraussetzungen und das Verfahren für den Ausschluss von der Mitgliedschaft
 h
 den Rechtsschutz gegen Verfügungen von Gemeindeorganen.
 4
-Die Justiz-, Gemeinde- und Kirchendirektion kann die Rechte gemäss den Artikeln 6, 7 und 11 entziehen, wenn die Gemeinden die vorstehenden Anforderungen nicht mehr erfüllen.
-Art. 4
-Genehmigung
+Die Direktion für Inneres und Justiz kann die Rechte gemäss den Artikeln 6, 7
+und 11 entziehen, wenn die Gemeinden die vorstehenden Anforderungen nicht
+mehr erfüllen. *
+Art. 4 Genehmigung
 1
 Das Statut der jüdischen Gemeinde und dessen Änderungen bedürfen der
-Genehmigung durch die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion.
+Genehmigung durch die zuständige Stelle der Direktion für Inneres und Justiz. *
 2
 
 Die Genehmigung wird erteilt, wenn das Statut eidgenössischem oder kantonalem Recht entspricht.
-Art. 5
-Mitgliedschaft
+Art. 5 Mitgliedschaft
 1
 Die Mitglieder der jüdischen Gemeinden sind natürliche Personen mit Aufenthalt oder Wohnsitz im Kanton Bern.
 2
@@ -97,8 +94,7 @@ deren Statut.
 
 Der Austritt ist jederzeit durch schriftliche Erklärung möglich.
 
-Art. 6
-Datenzugang *
+Art. 6 Datenzugang *
 1
 Die jüdischen Gemeinden erhalten aus den Einwohnerregistern der Wohnsitzgemeinden im Abruf- oder Meldeverfahren die Angaben, die sie zur Erfassung
 ihrer Mitglieder, zur Führung ihrer Stimmregister oder zur Erfüllung ihrer Aufgaben benötigen. *
@@ -110,8 +106,7 @@ schützenswerte Personendaten. *
 
 …*
 
-Art. 7
-Jugendunterricht
+Art. 7 Jugendunterricht
 1
 Die jüdischen Gemeinden können für den religiösen Jugendunterricht im Rahmen der Volksschulgesetzgebung Schulräumlichkeiten benützen.
 2
@@ -127,33 +122,30 @@ schützenwerte Personendaten. *
 
 410.51
 
-Art. 8
-Geistliche Betreuung in Institutionen *
+Art. 8 Geistliche Betreuung in Institutionen *
 1
 Die jüdischen Geistlichen werden im Kanton Bern zur Seelsorge und zu
 Gottesdiensten in Institutionen des Justizvollzugs sowie in Institutionen, die
-dem Gesundheitsgesetz vom 2. Dezember 1984 (GesG) 1), dem Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG)2) oder dem Gesetz vom 11. Juni 2001
-über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 3) unterstellt sind, zugelassen. *
+dem Gesundheitsgesetz vom 2. Dezember 1984 (GesG)2), dem Spitalversorgungsgesetz vom 13. Juni 2013 (SpVG)3) oder dem Gesetz vom 11. Juni 2001
+über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)4) unterstellt sind, zugelassen. *
 2
 
-Sie erhalten von diesen Institutionen für ihre Seelsorge im Einzelfall auf Anfrage Namen und Adressen der Personen jüdischen Glaubens, die sich dort aufhalten, mitgeteilt. *
+Sie erhalten von diesen Institutionen für ihre Seelsorge im Einzelfall auf Anfrage Namen und Adressen der Personen jüdischen Glaubens, die sich dort
+aufhalten, mitgeteilt. *
 3
 
 Eine betroffene Person kann die Bekanntgabe ohne Angabe von Gründen untersagen. *
-Art. 9
-Gehälter der Geistlichen
+Art. 9 Gehälter der Geistlichen
 1
 Der Kanton finanziert höchstens das Gehalt einer Vollzeitstelle für einen jüdischen Geistlichen. *
 2
 
 Der Regierungsrat regelt das Nähere durch Verordnung. *
 
-Art. 10
-Friedhof
+Art. 10 Friedhof
 1
 Die jüdischen Gemeinden dürfen ihre Verstorbenen auf einem eigenen Friedhof beerdigen.
-Art. 11
-Haftung, Rechtspflege und Datenschutz *
+Art. 11 Haftung, Rechtspflege und Datenschutz *
 1
 Die jüdischen Gemeinden haften nach den Regeln des privaten Rechts, welches als kantonales öffentliches Recht Anwendung findet.
 1a
@@ -167,9 +159,9 @@ Die Regierungsstatthalterin oder der Regierungsstatthalter am Sitz der jüdische
 1a oder gegen Verfügungen gestützt auf öffentliches Recht des zuständigen
 Organs der jüdischen Gemeinde. *
 
-1)
 2)
 3)
+4)
 
 BSG 811.01
 BSG 812.11
@@ -181,18 +173,15 @@ BSG 860.1
 
 2a
 
-Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG)1). *
+Im Übrigen richten sich das Verfahren und die Rechtspflege nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)5). *
 3
 
 Der Datenschutz richtet sich nach den Bestimmungen für gemeinderechtliche
 Körperschaften.
-Art. 12
-Änderung eines Erlasses
+Art. 12 Änderung eines Erlasses
 1
-Das Gesetz vom 29. Oktober 1944 über die direkten Staats- und Gemeindesteuern2) wird wie folgt geändert:
-Art. 13
-Inkrafttreten
+Das Gesetz vom 29. Oktober 1944 über die direkten Staats- und Gemeindesteuern6) wird wie folgt geändert:
+Art. 13 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -211,8 +200,8 @@ a bei der Veranlagung natürlicher Personen in der Veranlagungsperiode
 b bei der Veranlagung juristischer Personen in der Veranlagungsperiode, in die
 der 1. Januar 1999 fällt.
 
-1)
-2)
+5)
+6)
 
 BSG 155.21
 Aufgehoben durch Steuergesetz vom 21. 5. 2000; BSG 661.11
@@ -240,6 +229,9 @@ Beschluss
 21.03.2018
 21.03.2018
 21.03.2018
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.09.1997
@@ -259,6 +251,9 @@ Inkrafttreten
 01.10.2018
 01.10.2018
 01.10.2018
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -278,6 +273,9 @@ Art. 11
 Art. 11 Abs. 1a
 Art. 11 Abs. 2
 Art. 11 Abs. 2a
+Art. 2 Abs. 3
+Art. 3 Abs. 4
+Art. 4 Abs. 1
 
 Änderung
 Erstfassung
@@ -297,6 +295,9 @@ Titel geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 97-67
@@ -316,6 +317,9 @@ BAG-Fundstelle
 18-062
 18-062
 18-062
+20-089
+20-089
+20-089
 
 410.51
 
@@ -324,6 +328,9 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 3
+Art. 3 Abs. 4
+Art. 4 Abs. 1
 Art. 6
 Art. 6 Abs. 1
 Art. 6 Abs. 1a
@@ -343,6 +350,9 @@ Art. 11 Abs. 2a
 
 Beschluss
 28.01.1997
+02.09.2020
+02.09.2020
+02.09.2020
 21.03.2018
 21.03.2018
 21.03.2018
@@ -362,6 +372,9 @@ Beschluss
 
 Inkrafttreten
 01.09.1997
+01.11.2020
+01.11.2020
+01.11.2020
 01.10.2018
 01.10.2018
 01.10.2018
@@ -381,6 +394,9 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -400,6 +416,9 @@ eingefügt
 
 BAG-Fundstelle
 97-67
+20-089
+20-089
+20-089
 18-062
 18-062
 18-062
