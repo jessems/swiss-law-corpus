@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "169.112"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/123054/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191750/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22156"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 169.112
 
 Notariatsverordnung (NV)
-vom 26.04.2006 (Stand 01.01.2013)
+vom 26.04.2006 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 6 Absatz 2, Artikel 7 Absatz 2, Artikel 9 Absatz 2, Artikel 14
@@ -28,7 +28,7 @@ beschliesst:
 Art. 1
 Zuständigkeit
 1
-Die Justiz-, Gemeinde- und Kirchendirektion führt das Notariatsregister.
+Die Direktion für Inneres und Justiz führt das Notariatsregister. *
 Art. 2
 Inhalt
 1
@@ -79,7 +79,7 @@ des Urschriften- und Testamentenregisters nach der Löschung des Eintrags.
 Art. 3
 Gesuch um Eintragung
 1
-Die Notarin oder der Notar richtet das Gesuch auf Eintragung in das Notariatsregister schriftlich an die Justiz-, Gemeinde- und Kirchendirektion.
+Die Notarin oder der Notar richtet das Gesuch auf Eintragung in das Notariatsregister schriftlich an die Direktion für Inneres und Justiz. *
 2
 
 Das Gesuch enthält den Namen, den Vornamen, das Geburtsdatum, den Heimatort oder die Staatsangehörigkeit der Notarin oder des Notars sowie den Namen und die Adresse des Notariatsbüros und des oder der Zweigbüros.
@@ -103,8 +103,7 @@ die Nachweise über die gestellte Sicherheit und die abgeschlossene
 Berufshaftpflichtversicherung,
 g
 eine Erklärung über das Nichtvorliegen einer Unvereinbarkeit gemäss Artikel 4 Absatz 1 NG,
-h
-das amtliche Unterschriftenformular mit der Unterschrift im Doppel.
+h * das amtliche Unterschriftenformular mit der Unterschrift im Doppel,
 i * eine Kopie des Passes oder der Identitätskarte.
 4
 Die Unterlagen gemäss Absatz 3 Buchstaben b bis e dürfen nicht älter sein
@@ -112,10 +111,8 @@ als drei Monate.
 Art. 4
 Ausweise anderer Kantone
 1
-Die Justiz-, Gemeinde- und Kirchendirektion kann anstelle des bernischen
-Notariatspatents Ausweise eines anderen Kantons über die Befähigung von Urkundspersonen als Voraussetzung für die Eintragung in das Notariatsregister
-anerkennen, sofern die Ausbildung und die Prüfungen gleichwertig sind und
-der andere Kanton Gegenrecht hält.
+Die Direktion für Inneres und Justiz kann anstelle des bernischen Notariatspatents Ausweise eines anderen Kantons über die Befähigung von Urkundspersonen als Voraussetzung für die Eintragung in das Notariatsregister anerkennen, sofern die Ausbildung und die Prüfungen gleichwertig sind und der andere
+Kanton Gegenrecht hält. *
 Art. 5
 Unterschrift
 1
@@ -127,12 +124,11 @@ Die Notarin oder der Notar setzt die Unterschrift auf dem amtlichen Unterschrift
 
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion leitet ein Exemplar des Unterschriftenformulars an die Staatskanzlei weiter.
+Die Direktion für Inneres und Justiz leitet ein Exemplar des Unterschriftenformulars an die Staatskanzlei weiter. *
 3
 
-Bei jeder Änderung der Unterschrift hat die Notarin oder der Notar der Justiz-,
-Gemeinde- und Kirchendirektion ein Muster der neuen Unterschrift im Doppel
-auf dem amtlichen Unterschriftenformular einzureichen.
+Bei jeder Änderung der Unterschrift hat die Notarin oder der Notar der Direktion für Inneres und Justiz ein Muster der neuen Unterschrift im Doppel auf dem
+amtlichen Unterschriftenformular einzureichen. *
 Art. 6
 Veröffentlichung
 1
@@ -142,13 +138,15 @@ veröffentlicht.
 2
 
 Die Namen und die Geschäftsadressen der eingetragenen Notarinnen und
-Notare werden im Internet veröffentlicht. Die Justiz-, Gemeinde- und Kirchendirektion trifft die technischen und organisatorischen Massnahmen für den sicheren Betrieb.
+Notare werden im Internet veröffentlicht. Die Direktion für Inneres und Justiz
+trifft die technischen und organisatorischen Massnahmen für den sicheren
+Betrieb. *
 
 1.2 Sicherheit
 Art. 7
 Höhe
 1
-Die Notarin oder der Notar hat zur Deckung von Ansprüchen aus der vermö gensrechtlichen Verantwortlichkeit für die haupt- und nebenberufliche Tätigkeit
+Die Notarin oder der Notar hat zur Deckung von Ansprüchen aus der vermögensrechtlichen Verantwortlichkeit für die haupt- und nebenberufliche Tätigkeit
 eine Sicherheit in der Höhe von 300 000 Franken zu stellen.
 Art. 8
 Arten
@@ -162,8 +160,7 @@ Die Sicherheit hat Schäden abzudecken, die während der Dauer der Berufsausübu
 Art. 10
 Hinterlegung
 1
-Die Bürgschaftsurkunde ist bei der Justiz-, Gemeinde- und Kirchendirektion
-zu hinterlegen und wird von dieser aufbewahrt.
+Die Bürgschaftsurkunde ist bei der Direktion für Inneres und Justiz zu hinterlegen und wird von dieser aufbewahrt. *
 
 169.112
 
@@ -191,16 +188,17 @@ Die Versicherungssumme für die Haftung aus haupt- und nebenberuflicher Tätigke
 Der Versicherungsschutz besteht für Schäden, die während der Dauer der
 Berufsausübung verursacht werden, auch wenn sie erst nach deren Beendigung innerhalb der gesetzlichen Verjährungsfristen geltend gemacht
 werden.
-Die Versicherungsgesellschaft verpflichtet sich, der Justiz-, Gemeindeund Kirchendirektion das Aussetzen, das Aufhören und sonstige Änderungen des Versicherungsschutzes schriftlich mitzuteilen.
+Die Versicherungsgesellschaft verpflichtet sich, der Direktion für Inneres
+und Justiz das Aussetzen, das Aufhören und sonstige Änderungen des
+Versicherungsschutzes schriftlich mitzuteilen.
 
 1.4 Berufssiegel
 Art. 12
 1
 Das Berufssiegel enthält das Kantonswappen, eingerahmt vom Text «N. N.
 Notarin des Kantons Bern» oder «N. N. Notar des Kantons Bern» sowie die
-Registernummer der Notarin oder des Notars und die Siegelnummer. Im Übrigen bestimmt die Justiz-, Gemeinde- und Kirchendirektion die Form, Art und
-zulässige Anzahl der Siegel. Sie gibt die Berufssiegel zum Selbstkostenpreis
-ab.
+Registernummer der Notarin oder des Notars und die Siegelnummer. Im Übrigen bestimmt die Direktion für Inneres und Justiz die Form, Art und zulässige
+Anzahl der Siegel. Sie gibt die Berufssiegel zum Selbstkostenpreis ab. *
 2
 
 Es dürfen keine anderen Siegel verwendet werden.
@@ -212,7 +210,9 @@ der Anmeldung von Rechtsgeschäften in öffentliche Register verwendet werden.
 4
 
 Bei der Suspendierung des Eintrags im Notariatsregister ist das Berufssiegel
-während der Dauer der Suspendierung bei der Justiz-, Gemeinde- und Kirchendirektion zu hinterlegen. Bei der Löschung des Eintrags im Notariatsregister ist es der Justiz-, Gemeinde- und Kirchendirektion umgehend abzuliefern.
+während der Dauer der Suspendierung bei der Direktion für Inneres und Justiz
+zu hinterlegen. Bei der Löschung des Eintrags im Notariatsregister ist es der
+Direktion für Inneres und Justiz umgehend abzuliefern. *
 
 5
 
@@ -234,15 +234,17 @@ Das Notariatsbüro darf nur für die berufliche und eine mit ihr vereinbare weit
 Art. 14
 Prüfung der Räumlichkeiten
 1
-Die Justiz-, Gemeinde- und Kirchendirektion lässt vor der Eintragung der No tarin oder des Notars im Notariatsregister durch die Revisionsorgane prüfen,
-ob die Büroräume und ihre Infrastruktur den Anforderungen entsprechen.
+Die Direktion für Inneres und Justiz lässt vor der Eintragung der Notarin oder
+des Notars im Notariatsregister durch die Revisionsorgane prüfen, ob die Büroräume und ihre Infrastruktur den Anforderungen entsprechen. *
 2
 
-Wird das Notariatsbüro verlegt, veranlasst die Justiz-, Gemeinde- und Kirchendirektion eine neue Prüfung.
+Wird das Notariatsbüro verlegt, veranlasst die Direktion für Inneres und Justiz
+eine neue Prüfung. *
 3
 
-Die Revisionsorgane melden der Justiz-, Gemeinde- und Kirchendirektion
-festgestellte Mängel. Diese setzt der Notarin oder dem Notar eine Frist zur Herstellung des vorschriftsgemässen Zustands.
+Die Revisionsorgane melden der Direktion für Inneres und Justiz festgestellte
+Mängel. Diese setzt der Notarin oder dem Notar eine Frist zur Herstellung des
+vorschriftsgemässen Zustands. *
 Art. 15
 Schliessung
 1
@@ -253,9 +255,7 @@ Buchhaltung und die hängigen Geschäfte abzuschliessen.
 Die Revisionsorgane klären die Verhältnisse im Büro ab und erteilen die notwendigen Weisungen. Sie haben eine Schlussrevision vorzunehmen.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion trifft, wenn nötig, Anordnungen
-zur Sicherstellung der Urschriften- und Testamentensammlung, des Urschriften- und Testamentenregisters, der Buchhaltung, der zusätzlich zu führenden
-Kontrollen sowie der anvertrauten Vermögenswerte.
+Die Direktion für Inneres und Justiz trifft, wenn nötig, Anordnungen zur Sicherstellung der Urschriften- und Testamentensammlung, des Urschriften- und Testamentenregisters, der Buchhaltung, der zusätzlich zu führenden Kontrollen sowie der anvertrauten Vermögenswerte. *
 4
 
 Führt eine andere Notarin oder ein anderer Notar die Geschäfte oder das
@@ -268,10 +268,9 @@ seine Verantwortung übergeben werden. Es ist ein Übergabeprotokoll zu erstelle
 
 5
 
-Werden die Urschriften- und die Testamentensammlung sowie das Urschriften- und das Testamentenregister nicht einer Büronachfolgerin oder einem Büronachfolger überlassen, sind sie nach Weisungen der Justiz-, Gemeinde- und
-Kirchendirektion dem zentralen Urschriftenarchiv zu übergeben, sobald der
-Schlussbericht der Revisionsorgane vorliegt. Dem zentralen Urschriftenarchiv
-obliegen die mit der Aufbewahrung verbundenen Pflichten.
+Werden die Urschriften- und die Testamentensammlung sowie das Urschriften- und das Testamentenregister nicht einer Büronachfolgerin oder einem Büronachfolger überlassen, sind sie nach Weisungen der Direktion für Inneres
+und Justiz dem zentralen Urschriftenarchiv zu übergeben, sobald der Schlussbericht der Revisionsorgane vorliegt. Dem zentralen Urschriftenarchiv obliegen
+die mit der Aufbewahrung verbundenen Pflichten. *
 6
 
 Die der Notarin oder dem Notar zur Aufbewahrung übergebenen Verfügungen
@@ -324,9 +323,7 @@ ein nach Namen alphabetisch geführtes Inhaltsverzeichnis.
 Art. 18
 Revisorinnen und Revisoren
 1
-Die Justiz-, Gemeinde- und Kirchendirektion ernennt eigene Revisorinnen
-und Revisoren oder beauftragt eine geeignete Person oder Organisation mit
-der Durchführung der Revision der Notariatsbüros.
+Die Direktion für Inneres und Justiz ernennt eigene Revisorinnen und Revisoren oder beauftragt eine geeignete Person oder Organisation mit der Durchführung der Revision der Notariatsbüros. *
 Art. 19
 Durchführung
 1
@@ -338,7 +335,8 @@ Ist die Notarin oder der Notar am Revisionstag abwesend, sorgt sie oder er
 für eine geeignete Vertretung, die den Revisorinnen und Revisoren vollumfängliche Auskunft erteilen und Akteneinsicht gewähren kann.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann Zwischenrevisionen durchführen oder durchführen lassen.
+Die Direktion für Inneres und Justiz kann Zwischenrevisionen durchführen
+oder durchführen lassen. *
 4
 
 Sie kann Weisungen über die Revision der Notariatsbüros erlassen.
@@ -381,7 +379,7 @@ Art. 21
 Meldung
 1
 Bei der Revision festgestellte erhebliche Widerhandlungen gegen die gesetzlichen Vorschriften, insbesondere die fehlende Zahlungsbereitschaft oder ein
-Unterkapital, sind der Justiz-, Gemeinde- und Kirchendirektion zu melden.
+Unterkapital, sind der Direktion für Inneres und Justiz zu melden. *
 Art. 22
 Gebühren
 1
@@ -411,7 +409,8 @@ sich nach den allgemein anerkannten Regeln und Fachempfehlungen, soweit
 diese Verordnung keine Vorschriften enthält.
 4
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann Weisungen über die Buchführung erlassen.
+Die Direktion für Inneres und Justiz kann Weisungen über die Buchführung
+erlassen. *
 Art. 24
 Kontrollen
 1
@@ -435,8 +434,8 @@ In die Wertschriftenkontrolle sind alle der Notarin oder dem Notar anvertrauten 
 werden.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion erlässt Weisungen über Form
-und Inhalt der Wertschriften- und Klientengelderkontrolle.
+Die Direktion für Inneres und Justiz erlässt Weisungen über Form und Inhalt
+der Wertschriften- und Klientengelderkontrolle. *
 Art. 25
 Nachführung
 1
@@ -659,7 +658,7 @@ Format DIN A4 zu verwenden.
 Für Grundbuchbelege ist das von der Staatskanzlei gelieferte Papier zu verwenden.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann Weisungen über die Qualität des Urkundenpapiers erlassen.
+Die Direktion für Inneres und Justiz kann Weisungen über die Qualität des Urkundenpapiers erlassen. *
 Art. 38
 Unselbständige Urkunden
 1
@@ -716,10 +715,9 @@ Vorübergehende Herausgabe
 der Urschrift
 1
 Die Notarin oder der Notar darf die von ihr oder ihm verwahrte Urschrift nur
-gestützt auf eine Verfügung der Justiz-, Gemeinde- und Kirchendirektion, einer
-Richterin oder eines Richters vorübergehend diesen Behörden vorlegen; der
-Richterin oder dem Richter darf die Urschrift nur vorgelegt werden, wenn eine
-Auskunftspflicht der Notarin oder des Notars besteht.
+gestützt auf eine Verfügung der Direktion für Inneres und Justiz, einer Richterin
+oder eines Richters vorübergehend diesen Behörden vorlegen; der Richterin
+oder dem Richter darf die Urschrift nur vorgelegt werden, wenn eine Auskunftspflicht der Notarin oder des Notars besteht. *
 2
 
 Vor der Herausgabe der Urschrift hat die Notarin oder der Notar eine Ausfertigung zu erstellen und auf dieser zu bescheinigen, wann und an wen sie oder er
@@ -1133,7 +1131,7 @@ des Notars, dass diese ein ihr oder ihm vorgewiesenes Dokument vollständig
 und unverändert wiedergibt. Enthält die Kopie nur einen Auszug, ist dieser Umstand zu vermerken.
 2
 
-In der Bescheinigung ist anzugeben, ob das der Notarin oder dem Notar vor gewiesene Dokument eine Originalurkunde, eine beglaubigte oder unbeglaubigte Kopie gewesen ist, wenn dies aus der Kopie nicht ersichtlich ist.
+In der Bescheinigung ist anzugeben, ob das der Notarin oder dem Notar vorgewiesene Dokument eine Originalurkunde, eine beglaubigte oder unbeglaubigte Kopie gewesen ist, wenn dies aus der Kopie nicht ersichtlich ist.
 3
 
 Bei Abschriften sind die im vorgewiesenen Dokument enthaltenen Beisätze,
@@ -1208,8 +1206,8 @@ das Siegel der Notarin oder des Notars auf jedem Blatt,
 f
 die Unterschrift der Notarin oder des Notars.
 5
-Hat die Justiz-, Gemeinde- und Kirchendirektion eine andere Notarin oder
-einen anderen Notar mit der Erstellung der Ausfertigung betraut, ist ihre Verfügung in der Ausfertigung zu erwähnen und der Urschrift beizulegen.
+Hat die Direktion für Inneres und Justiz eine andere Notarin oder einen anderen Notar mit der Erstellung der Ausfertigung betraut, ist ihre Verfügung in der
+Ausfertigung zu erwähnen und der Urschrift beizulegen. *
 
 3.5 Urschriftenregister
 Art. 69
@@ -1231,11 +1229,12 @@ Das Urschriftenregister kann in Form eines gebundenen Buches oder im Loseblattsy
 2
 
 Wird ein Loseblattsystem geführt, darf das Urschriftenregister auch mit elektronischer Datenverarbeitung erstellt werden. In diesem Fall ist monatlich ein
-Ausdruck zu erstellen, der auf die seit dem vorangegangenen Ausdruck hinzu gefügten Daten beschränkt werden darf. Vom Inhaltsverzeichnis ist mindestens
+Ausdruck zu erstellen, der auf die seit dem vorangegangenen Ausdruck hinzugefügten Daten beschränkt werden darf. Vom Inhaltsverzeichnis ist mindestens
 einmal jährlich ein Ausdruck zu erstellen. Die Loseblätter sind zu siegeln.
 3
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann Weisungen über die Führung und Aufbewahrung des Registers erlassen.
+Die Direktion für Inneres und Justiz kann Weisungen über die Führung und
+Aufbewahrung des Registers erlassen. *
 Art. 71
 Inhalt
 1
@@ -1344,6 +1343,27 @@ Beschluss
 19.09.2012
 19.09.2012
 19.09.2012
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.07.2006
@@ -1367,6 +1387,27 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -1390,6 +1431,27 @@ Art. 58 Abs. 3
 Art. 65 Abs. 3
 Titel T1
 Art. T1-1
+Art. 1 Abs. 1
+Art. 3 Abs. 1
+Art. 3 Abs. 3, h
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 6 Abs. 2
+Art. 10 Abs. 1
+Art. 11 Abs. 1, c
+Art. 12 Abs. 1
+Art. 12 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 5
+Art. 18 Abs. 1
+Art. 19 Abs. 3
+Art. 21 Abs. 1
+Art. 23 Abs. 4
+Art. 24 Abs. 3
 
 Änderung
 Erstfassung
@@ -1413,6 +1475,27 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 06-59
@@ -1427,6 +1510,284 @@ BAG-Fundstelle
 12-77
 12-77
 12-77
+12-77
+12-77
+12-77
+12-77
+12-77
+12-77
+12-77
+12-77
+12-77
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+
+169.112
+Beschluss
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+
+28
+Inkrafttreten
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Element
+Art. 37 Abs. 3
+Art. 41 Abs. 1
+Art. 68 Abs. 5
+Art. 70 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+20-091
+20-091
+20-091
+20-091
+
+29
+
+169.112
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 3 Abs. 1
+Art. 3 Abs. 3, h
+Art. 3 Abs. 3, i
+Art. 4 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
+Art. 6 Abs. 2
+Art. 10 Abs. 1
+Art. 11 Abs. 1, a
+Art. 11 Abs. 1, c
+Art. 11 Abs. 1, c
+Art. 12 Abs. 1
+Art. 12 Abs. 4
+Art. 14 Abs. 1
+Art. 14 Abs. 2
+Art. 14 Abs. 3
+Art. 15 Abs. 3
+Art. 15 Abs. 5
+Art. 18 Abs. 1
+Art. 19 Abs. 3
+Art. 21 Abs. 1
+Art. 23 Abs. 4
+Art. 24 Abs. 1, a
+Art. 24 Abs. 1, b
+Art. 24 Abs. 3
+Art. 31 Abs. 1
+Art. 33 Abs. 1
+Art. 37 Abs. 3
+Art. 41 Abs. 1
+Art. 42 Abs. 5
+Art. 42a
+Art. 56 Abs. 1
+Art. 57 Abs. 2
+Art. 57 Abs. 3
+Art. 57 Abs. 4
+Art. 58 Abs. 2
+Art. 58 Abs. 3
+Art. 65 Abs. 3
+
+Beschluss
+26.04.2006
+02.09.2020
+19.09.2012
+19.09.2012
+02.09.2020
+02.09.2020
+19.09.2012
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+19.09.2012
+19.09.2012
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+19.09.2012
+19.09.2012
+02.09.2020
+19.09.2012
+19.09.2012
+02.09.2020
+02.09.2020
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+19.09.2012
+
+Inkrafttreten
+01.07.2006
+01.11.2020
+01.01.2013
+01.01.2013
+01.11.2020
+01.11.2020
+01.01.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2013
+01.01.2013
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.01.2013
+01.01.2013
+01.11.2020
+01.01.2013
+01.01.2013
+01.11.2020
+01.11.2020
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+
+BAG-Fundstelle
+06-59
+20-091
+12-77
+12-77
+20-091
+20-091
+12-77
+20-091
+20-091
+20-091
+20-091
+20-091
+12-77
+12-77
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+12-77
+12-77
+20-091
+12-77
+12-77
+20-091
+20-091
 12-77
 12-77
 12-77
@@ -1438,121 +1799,33 @@ BAG-Fundstelle
 12-77
 
 169.112
-
-28
-
-Änderungstabelle - nach Artikel
 Element
-Erlass
-Art. 2 Abs. 1, b
-Art. 2 Abs. 1, c
-Art. 3 Abs. 3, i
-Art. 11 Abs. 1, a
-Art. 11 Abs. 1, c
-Art. 24 Abs. 1, a
-Art. 24 Abs. 1, b
-Art. 31 Abs. 1
-Art. 33 Abs. 1
-Art. 42 Abs. 5
-Art. 42a
-Art. 56 Abs. 1
-Art. 57 Abs. 2
-Art. 57 Abs. 3
-Art. 57 Abs. 4
-Art. 58 Abs. 2
-Art. 58 Abs. 3
-Art. 65 Abs. 3
+Art. 68 Abs. 5
+Art. 70 Abs. 3
 Titel T1
 Art. T1-1
 
+30
 Beschluss
-26.04.2006
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
-19.09.2012
+02.09.2020
+02.09.2020
 19.09.2012
 19.09.2012
 
 Inkrafttreten
-01.07.2006
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
+01.11.2020
+01.11.2020
 01.01.2013
 01.01.2013
 
 Änderung
-Erstfassung
-eingefügt
-eingefügt
-eingefügt
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-06-59
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
-12-77
+20-091
+20-091
 12-77
 12-77
