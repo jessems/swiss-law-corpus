@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/121696/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la protection de l’enfant et de l’adulte (LPEA)
-du 01.02.2012 (état au 01.06.2016)
+du 01.02.2012 (état au 01.11.2020)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 387, 404, 429, 437, 440 à 443, 450f et 454 du Code
@@ -136,9 +136,10 @@ Art. 5
 Nomination et statut des membres
 1. Autorités cantonales de protection de l’enfant et de l’adulte
 1
-Sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques, le Conseil-exécutif nomme le nombre de membres nécessaires à chaque autorité de protection de l’enfant et de l’adulte, et désigne
-parmi ceux-ci, également sur proposition de ladite Direction,
+Sur proposition de la Direction de l’intérieur et de la justice, le Conseil-exécutif
+nomme le nombre de membres nécessaires à chaque autorité de protection de
+l’enfant et de l’adulte, et désigne parmi ceux-ci, également sur proposition de
+ladite Direction, *
 a
 le président ou la présidente,
 b * le vice-président ou la vice-présidente,
@@ -248,7 +249,10 @@ cantonale de protection de l’enfant et de l’adulte.
 
 Sur proposition de l’autorité de protection de l’enfant et de l’adulte concernée
 et dans la mesure où le bon fonctionnement de celle-ci l’exige, la Direction de
-la justice, des affaires communales et des affaires ecclésiastiques peut nommer en tant que membre extraordinaire, pour une durée limitée ou pour une affaire déterminée, une personne répondant aux exigences d’engagement énoncées à l’article 8, alinéa 2 et en règle générale déjà liée au canton par des rapports de travail.
+l’intérieur et de la justice peut nommer en tant que membre extraordinaire, pour
+une durée limitée ou pour une affaire déterminée, une personne répondant aux
+exigences d’engagement énoncées à l’article 8, alinéa 2 et en règle générale
+déjà liée au canton par des rapports de travail. *
 3
 
 a
@@ -303,8 +307,8 @@ l’organisation de son secrétariat,
 les pouvoirs de représentation et le droit de signature,
 la communication d’informations aux plans interne et externe.
 2
-Le règlement interne est soumis à l’approbation de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques.
+Le règlement interne est soumis à l’approbation de la Direction de l’intérieur
+et de la justice. *
 
 3 Directoire et comité
 Art. 16
@@ -366,22 +370,23 @@ les compétences du comité en matière de personnel.
 Art. 18
 Principes
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques pilote et surveille la conduite des autorités de protection de l’enfant et de
-l’adulte dans les domaines administratif et organisationnel. La surveillance de
-l’autorité bourgeoisiale de protection de l’enfant et de l’adulte dans les domaines des finances et du personnel, qui est réglée et exercée par les communes bourgeoises, est réservée.
-
-213.316
-
-8
-
+La Direction de l’intérieur et de la justice pilote et surveille la conduite des autorités de protection de l’enfant et de l’adulte dans les domaines administratif et
+organisationnel. La surveillance de l’autorité bourgeoisiale de protection de
+l’enfant et de l’adulte dans les domaines des finances et du personnel, qui est
+réglée et exercée par les communes bourgeoises, est réservée. *
 2
 
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques
 a
+
+La Direction de l’intérieur et de la justice *
+pilote les finances et les prestations des autorités cantonales de protection de l’enfant et de l’adulte et conclut à cette fin une convention de prestations avec le directoire;
+
+213.316
 b
 c
 
-pilote les finances et les prestations des autorités cantonales de protection de l’enfant et de l’adulte et conclut à cette fin une convention de prestations avec le directoire;
+8
+
 peut donner, dans le domaine administratif, des instructions générales et
 contraignantes au directoire ainsi qu’aux différentes autorités de protection de l’enfant et de l’adulte;
 exerce la fonction de supérieure hiérarchique des présidents et présidentes des autorités cantonales de protection de l’enfant et de l’adulte
@@ -390,15 +395,16 @@ pour les questions relevant du droit du personnel.
 Art. 19
 Perfectionnement
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques veille au perfectionnement approprié des membres des autorités de protection de l’enfant et de l’adulte.
+La Direction de l’intérieur et de la justice veille au perfectionnement approprié
+des membres des autorités de protection de l’enfant et de l’adulte. *
 Art. 20
 
 Collaboration avec le Tribunal de la protection de l’enfant et de
 l’adulte
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques entretient des échanges réguliers, sur le plan technique, avec le Tribunal
-de la protection de l’enfant et de l’adulte, et fait appel à lui lors de l’élaboration
-de la convention de prestations.
+La Direction de l’intérieur et de la justice entretient des échanges réguliers,
+sur le plan technique, avec le Tribunal de la protection de l’enfant et de l’adulte,
+et fait appel à lui lors de l’élaboration de la convention de prestations. *
 2
 
 Elle entend le Tribunal de la protection de l’enfant et de l’adulte avant de soumettre au Conseil-exécutif une proposition pour la nomination de membres
@@ -410,18 +416,14 @@ Les autorités de protection de l’enfant et de l’adulte établissent chaque 
 à l’intention du directoire un rapport sur les aspects essentiels de leur activité.
 2
 
-Les rapports destinés à la Direction de la justice, des affaires communales et
-des affaires ecclésiastiques sont établis par le directoire.
+Les rapports destinés à la Direction de l’intérieur et de la justice sont établis
+par le directoire. *
 3
 
 Le Conseil-exécutif peut prévoir par voie d’ordonnance que les autorités de
 protection de l’enfant et de l’adulte et le Tribunal de la protection de l’enfant et
-de l’adulte communiquent certaines décisions à la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
-
-9
-
-213.316
+de l’adulte communiquent certaines décisions à la Direction de l’intérieur et de
+la justice. *
 
 5 Collaboration des autorités de protection de l’enfant et de
 l’adulte avec des services administratifs ainsi qu’avec des
@@ -431,6 +433,11 @@ Services communaux
 1
 Les autorités de protection de l’enfant et de l’adulte collaborent avec les services sociaux et les services d’enquête ainsi qu’avec les curateurs et curatrices
 professionnels.
+
+9
+
+213.316
+
 2
 
 Quand les autorités de protection de l’enfant et de l’adulte l’ordonnent, les
@@ -467,13 +474,8 @@ de l’administration du personnel ainsi que des finances et de la comptabilité
 Art. 24
 Police
 1
-Les autorités de protection de l’enfant et de l’adulte peuvent recourir au sou tien des organes de police du canton et des communes, en particulier pour
+Les autorités de protection de l’enfant et de l’adulte peuvent recourir au soutien des organes de police du canton et des communes, en particulier pour
 amener des personnes ou les transférer dans une institution. L’article 33, alinéa 5 est réservé.
-
-213.316
-
-10
-
 2
 
 La communication de données est régie par la législation sur la protection des
@@ -481,6 +483,11 @@ données. En outre, les autorités au sens de l’alinéa 1 peuvent de cas en ca
 échanger spontanément des données personnelles lorsque l’accomplissement
 d’une tâche légale le requiert impérativement. Les obligations particulières de
 garder le secret sont réservées.
+
+213.316
+
+10
+
 Art. 25
 Autres personnes et organisations
 1
@@ -514,12 +521,8 @@ notamment dans le domaine de l’accueil.
 Si des tâches sont déléguées durablement à des personnes privées, un
 contrat de prestations est conclu avec ces dernières, qui fixe la nature, l’ampleur et la qualité des prestations ainsi que leur rétribution et les exigences en
 matière d’assurance-qualité. Le contrat de prestations requiert l’approbation du
-directoire. Il doit être porté à la connaissance de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
-
-11
-
-213.316
+directoire. Il doit être porté à la connaissance de la Direction de l’intérieur et de
+la justice. *
 
 6 Placement à des fins d’assistance
 Art. 27
@@ -528,6 +531,11 @@ Placement ordonné par un ou une médecin
 Un placement à des fins d’assistance peut être ordonné non seulement par
 une autorité de protection de l’enfant et de l’adulte, mais aussi par un ou une
 médecin autorisée à exercer en Suisse. *
+
+11
+
+213.316
+
 2
 
 La décision de placement rendue par un ou une médecin doit être portée à la
@@ -564,11 +572,6 @@ Art. 30
 Transfert
 1
 Le transfert dans une autre institution n’est possible que sur la base d’une décision de placement.
-
-213.316
-
-12
-
 Art. 31
 Obligation d’annoncer la libération
 1
@@ -576,6 +579,11 @@ L’institution compétente pour libérer la personne concernée (art. 428, al. 
 429, al. 3 CCS) informe en temps utile l’autorité de protection de l’enfant et de
 l’adulte et, le cas échéant, le curateur ou la curatrice de la libération prévue, de
 façon à permettre l’organisation soigneuse du suivi post-institutionnel.
+
+213.316
+
+12
+
 Art. 32
 Suivi post-institutionnel
 1
@@ -618,15 +626,14 @@ Les mesures ambulatoires durent deux ans au plus. Elles peuvent être reconduite
 
 L’exécution de mesures ambulatoires contre la volonté de la personne
 concernée n’est pas admise.
-
-13
-
-213.316
-
 Art. 34
 Mineurs
 1
 Les articles 27 à 33 sont applicables par analogie aux mineurs.
+
+13
+
+213.316
 
 7 Gestion des curatelles
 Art. 35
@@ -691,8 +698,7 @@ du lieu où l’intervention au sens de l’article 2, alinéa 2 de la loi sur l
 2
 
 Les annonces prévues à l’article 10, alinéa 2 de la loi sur la stérilisation
-doivent être faites au service compétent de la Direction de la santé publique et
-de la prévoyance sociale.
+doivent être faites au service compétent de la Direction de la santé, des affaires sociales et de l’intégration. *
 
 9 Coûts de l’exécution des mesures
 Art. 40
@@ -705,7 +711,7 @@ c
 d
 e
 
-la rémunération et le remboursement des frais du curateur ou de la cura trice,
+la rémunération et le remboursement des frais du curateur ou de la curatrice,
 les coûts du placement à des fins d’assistance,
 les coûts du placement à des fins d’expertise,
 les coûts des mesures ambulatoires,
@@ -1159,7 +1165,7 @@ de l’adulte.
 Art. 61
 Procédure décisionnelle
 1
-Une fois que les faits sont établis et que les preuves nécessaires ont été ad ministrées, et si l’affaire ne relève pas de sa seule compétence, le membre instructeur de l’autorité de protection de l’enfant et de l’adulte formule une propo sition en vue de la décision à l’intention des autres membres composant le collège décisionnel.
+Une fois que les faits sont établis et que les preuves nécessaires ont été administrées, et si l’affaire ne relève pas de sa seule compétence, le membre instructeur de l’autorité de protection de l’enfant et de l’adulte formule une propo sition en vue de la décision à l’intention des autres membres composant le collège décisionnel.
 2
 
 Si le président ou la présidente ne fait pas partie du collège décisionnel, la
@@ -1300,7 +1306,7 @@ Art. 70
 Répartition des frais
 1
 La répartition des frais est régie en principe par les dispositions de la loi du 23
-mai 1989 sur la procédure et la juridiction administratives (LPJA) 1).
+mai 1989 sur la procédure et la juridiction administratives (LPJA)1).
 2
 
 Dans le cas d’une procédure de recours onéreuse, le Tribunal de la protection
@@ -1358,7 +1364,7 @@ Art. 72
 1
 Sauf dispositions contraires de la présente loi, la procédure devant l’autorité
 de protection de l’enfant et de l’adulte et devant le Tribunal de la protection de
-l’enfant et de l’adulte est régie par la loi sur la procédure et la juridiction administratives.
+l’enfant et de l’adulte est régie par la loi sur la procédure et la juridiction admi nistratives.
 
 13 Responsabilité du canton
 Art. 73
@@ -1387,17 +1393,18 @@ partie mis à sa charge. Si l’obligation de paiement du canton résulte d’un
 que dans la mesure où elle a approuvé la transaction.
 4
 
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques rend, après avoir pris l’avis de la Direction des finances, une décision
-sur les prétentions récursoires au sens de l’alinéa 2 qui sont contestées. La décision est susceptible de recours devant le Tribunal administratif conformément
-aux prescriptions de la loi sur la procédure et la juridiction administratives.
+La Direction de l’intérieur et de la justice rend, après avoir pris l’avis de la Direction des finances, une décision sur les prétentions récursoires au sens de
+l’alinéa 2 qui sont contestées. La décision est susceptible de recours devant le
+Tribunal administratif conformément aux prescriptions de la loi sur la procédure
+et la juridiction administratives. *
 
 14 Institutions et foyers
 Art. 74
 1
 Le canton veille, en collaboration avec les communes, à ce que les places nécessaires à l’exécution du placement à des fins d’assistance soient disponibles
-dans des institutions et foyers appropriés. La Direction de la santé publique et
-de la prévoyance sociale et la Direction de la justice, des affaires communales
-et des affaires ecclésiastiques font appel au directoire des autorités de protection de l’enfant et de l’adulte pour inventorier les besoins.
+dans des institutions et foyers appropriés. La Direction de la santé, des affaires
+sociales et de l’intégration et la Direction de l’intérieur et de la justice font appel
+au directoire des autorités de protection de l’enfant et de l’adulte pour inventorier les besoins. *
 2
 
 L’octroi de contributions d’investissement et d’exploitation à des institutions et
@@ -1466,7 +1473,7 @@ Art. 79
 Coûts des mesures
 1
 Le financement des mesures ordonnées avant la date d’entrée en vigueur de
-la présente loi et subsistant après cette date est régi, pour la période allant jusqu’au changement de régime juridique, par l’ancien droit.
+la présente loi et subsistant après cette date est régi, pour la période allant jus qu’au changement de régime juridique, par l’ancien droit.
 Art. 80
 Consultation des dossiers établis sous le régime de l’ancien droit
 1
@@ -1573,7 +1580,7 @@ RSB 271.1
 13. Loi du 16 juin 2011 sur les mesures restreignant la liberté des mineurs
 dans le cadre de l’exécution des peines et mesures et de l’aide à la jeunesse (LMMin)2)
 14. Loi du 19 mars 1992 sur l’école obligatoire (LEO)3):
-15. Loi du 27 mars 2007 sur les écoles moyennes (LEM) 4):
+15. Loi du 27 mars 2007 sur les écoles moyennes (LEM)4):
 16. Loi du 18 novembre 2004 sur l’octroi de subsides de formation (LSF) 5):
 17. Loi du 8 juin 1997 sur la police (LPol)6):
 18. Loi du 21 mai 2000 sur les impôts (LI)7):
@@ -1863,6 +1870,19 @@ Décision
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 34
 Entrée en vigueur
@@ -1876,6 +1896,19 @@ Entrée en vigueur
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -1893,6 +1926,19 @@ Art. 63 al. 3, d
 Art. 63 al. 5
 Art. 70 al. 3, d
 Art. 70 al. 4
+Art. 5 al. 1
+Art. 12 al. 2
+Art. 15 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19 al. 1
+Art. 20 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
+Art. 26 al. 2
+Art. 39 al. 2
+Art. 73 al. 4
+Art. 74 al. 1
 
 introduit
 introduit
@@ -1904,6 +1950,19 @@ modifié
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 16-035
 16-035
@@ -1915,6 +1974,19 @@ modifié
 16-035
 16-035
 16-035
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 
 35
 
@@ -1928,19 +2000,30 @@ Décision
 Texte législatif
 Art. 3 al. 2, a
 Art. 4a
+Art. 5 al. 1
 Art. 5 al. 1, b
 Art. 5 al. 1, c
 Art. 6 al. 1, b
 Art. 6 al. 1, c
 Art. 8 al. 2
 Art. 8 al. 3
+Art. 12 al. 2
+Art. 15 al. 2
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 19 al. 1
+Art. 20 al. 1
+Art. 21 al. 2
+Art. 21 al. 3
 Art. 25 al. 1, a
 Art. 25 al. 1, b
 Art. 25 al. 1, c
 Art. 25 al. 1, e
 Art. 25 al. 1, f
 Art. 25 al. 1, g
+Art. 26 al. 2
 Art. 27 al. 1
+Art. 39 al. 2
 Art. 42 al. 3
 Art. 42 al. 3, a
 Art. 42 al. 3, b
@@ -1955,45 +2038,34 @@ Art. 51 al. 2, c
 Art. 56 al. 1, b
 Art. 56 al. 1, e
 Art. 56 al. 1, f
-Art. 56 al. 1, g
-Art. 56 al. 1, h
-Art. 56 al. 1, i
-Art. 56 al. 1, n
-Art. 57 al. 1, c
-Art. 57 al. 1, d
-Art. 57 al. 1, e
-Art. 57 al. 1, f
-Art. 57 al. 1, g
-Art. 57 al. 1, h
-Art. 57 al. 1, i
 
 01.02.2012
 05.06.2012
 25.11.2015
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
 25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
@@ -2013,30 +2085,30 @@ Entrée en vigueur
 01.07.2012
 01.01.2014
 01.06.2016
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
@@ -2060,71 +2132,71 @@ première version
 modifié
 introduit
 modifié
-abrogé
 modifié
 abrogé
 modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 abrogé
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 introduit
 introduit
 introduit
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 
 12-47
 13-68
 16-035
+20-088
 16-035
 16-035
 16-035
 16-035
 16-035
 16-035
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 16-035
 16-035
 16-035
 16-035
 16-035
 16-035
+20-088
 16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
+20-088
 16-035
 16-035
 16-035
@@ -2148,6 +2220,17 @@ Elément
 
 Décision
 
+Art. 56 al. 1, g
+Art. 56 al. 1, h
+Art. 56 al. 1, i
+Art. 56 al. 1, n
+Art. 57 al. 1, c
+Art. 57 al. 1, d
+Art. 57 al. 1, e
+Art. 57 al. 1, f
+Art. 57 al. 1, g
+Art. 57 al. 1, h
+Art. 57 al. 1, i
 Art. 57 al. 1, k
 Art. 57 al. 1, l
 Art. 57 al. 2
@@ -2158,6 +2241,8 @@ Art. 63 al. 3, d
 Art. 63 al. 5
 Art. 70 al. 3, d
 Art. 70 al. 4
+Art. 73 al. 4
+Art. 74 al. 1
 
 25.11.2015
 25.11.2015
@@ -2169,6 +2254,19 @@ Art. 70 al. 4
 25.11.2015
 25.11.2015
 25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+02.09.2020
+02.09.2020
 
 Entrée en vigueur
 01.06.2016
@@ -2181,11 +2279,35 @@ Entrée en vigueur
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.11.2020
+01.11.2020
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -2194,6 +2316,8 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 
@@ -2207,3 +2331,16 @@ modifié
 16-035
 16-035
 16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+20-088
+20-088

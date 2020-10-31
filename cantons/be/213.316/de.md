@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316"
 title: "Gesetz über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2016-06-01"
-source: "https://www.lexfind.ch/tolv/121696/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21975"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Kindes- und Erwachsenenschutz (KESG)
-vom 01.02.2012 (Stand 01.06.2016)
+vom 01.02.2012 (Stand 01.11.2020)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 387, 404, 429, 437, 440 bis 443, 450f, 454 des
@@ -127,8 +127,10 @@ Art. 5
 Ernennung und personalrechtliche Stellung
 1. Kantonale Kindes- und Erwachsenenschutzbehörden
 1
-Der Regierungsrat ernennt auf Antrag der Justiz-, Gemeinde- und Kirchendirektion die nötige Anzahl Mitglieder für jede Kindes- und Erwachsenenschutzbehörde. Er bezeichnet auf Antrag der Justiz-, Gemeinde- und Kirchendirektion
-aus dem Kreis der Mitglieder für jede Behörde
+Der Regierungsrat ernennt auf Antrag der Direktion für Inneres und Justiz die
+nötige Anzahl Mitglieder für jede Kindes- und Erwachsenenschutzbehörde. Er
+bezeichnet auf Antrag der Direktion für Inneres und Justiz aus dem Kreis der
+Mitglieder für jede Behörde *
 a
 eine Präsidentin oder einen Präsidenten,
 b * eine Vizepräsidentin oder einen Vizepräsidenten,
@@ -231,10 +233,8 @@ wird sie ergänzt durch ein Mitglied oder mehrere Mitglieder einer anderen
 kantonalen Kindes- und Erwachsenenschutzbehörde.
 2
 
-Die Justiz-, Gemeinde- und Kirchendirektion kann auf Antrag der jeweiligen
-Kindes- und Erwachsenenschutzbehörde eine Person, welche die Anstellungsvoraussetzungen nach Artikel 8 Absatz 2 erfüllt und in der Regel bereits in einem Arbeitsverhältnis mit dem Kanton steht, für eine befristete Zeit oder für ein
-einzelnes Geschäft als ausserordentliches Mitglied ernennen, sofern dies zur
-Gewährleistung eines ordnungsgemässen Betriebs notwendig ist.
+Die Direktion für Inneres und Justiz kann auf Antrag der jeweiligen Kindesund Erwachsenenschutzbehörde eine Person, welche die Anstellungsvoraussetzungen nach Artikel 8 Absatz 2 erfüllt und in der Regel bereits in einem
+Arbeitsverhältnis mit dem Kanton steht, für eine befristete Zeit oder für ein einzelnes Geschäft als ausserordentliches Mitglied ernennen, sofern dies zur Gewährleistung eines ordnungsgemässen Betriebs notwendig ist. *
 3
 
 a
@@ -284,8 +284,7 @@ die Organisation des Behördensekretariats,
 die Vertretungsbefugnisse und die Unterschriftsberechtigung,
 die Information nach innen und aussen.
 2
-Die Geschäftsordnung ist durch die Justiz-, Gemeinde- und Kirchendirektion
-zu genehmigen.
+Die Geschäftsordnung ist durch die Direktion für Inneres und Justiz zu genehmigen. *
 
 3 Geschäftsleitung und Ausschuss
 Art. 16
@@ -344,7 +343,9 @@ die Personalbefugnisse des Ausschusses.
 Art. 18
 Grundsätze
 1
-Die Justiz-, Gemeinde- und Kirchendirektion übt die Steuerung und die Aufsicht über die administrative und organisatorische Führung der Kindes- und Erwachsenenschutzbehörden aus. Vorbehalten bleibt die Aufsicht über die burgerliche Kindes- und Erwachsenenschutzbehörde in finanziellen und personellen Belangen, welche von den Burgergemeinden geregelt und ausgeübt wird.
+Die Direktion für Inneres und Justiz übt die Steuerung und die Aufsicht über
+die administrative und organisatorische Führung der Kindes- und Erwachsenenschutzbehörden aus. Vorbehalten bleibt die Aufsicht über die burgerliche
+Kindes- und Erwachsenenschutzbehörde in finanziellen und personellen Belangen, welche von den Burgergemeinden geregelt und ausgeübt wird. *
 
 213.316
 2
@@ -355,7 +356,7 @@ c
 
 8
 
-Die Justiz-, Gemeinde- und Kirchendirektion
+Die Direktion für Inneres und Justiz *
 steuert die Finanzen und Leistungen der kantonalen Kindes- und Erwachsenenschutzbehörden und schliesst zu diesem Zweck mit der Geschäftsleitung eine Leistungsvereinbarung ab,
 kann der Geschäftsleitung und den einzelnen Kindes- und Erwachsenenschutzbehörden im administrativen Bereich verbindliche generelle Weisungen erteilen,
 übt gegenüber den Präsidentinnen und Präsidenten der kantonalen Kindes- und Erwachsenenschutzbehörden die Vorgesetztenfunktion in personalrechtlichen Belangen aus.
@@ -363,12 +364,12 @@ kann der Geschäftsleitung und den einzelnen Kindes- und Erwachsenenschutzbehör
 Art. 19
 Weiterbildung
 1
-Die Justiz-, Gemeinde- und Kirchendirektion sorgt für eine angemessene Weiterbildung der Mitglieder der Kindes- und Erwachsenenschutzbehörden.
+Die Direktion für Inneres und Justiz sorgt für eine angemessene Weiterbildung der Mitglieder der Kindes- und Erwachsenenschutzbehörden. *
 Art. 20
 Zusammenarbeit mit dem Kindes- und Erwachsenenschutzgericht
 1
-Die Justiz-, Gemeinde- und Kirchendirektion pflegt mit dem Kindes- und Erwachsenenschutzgericht einen regelmässigen Fachaustausch und zieht es bei
-der Erarbeitung der Leistungsvereinbarung bei.
+Die Direktion für Inneres und Justiz pflegt mit dem Kindes- und Erwachsenenschutzgericht einen regelmässigen Fachaustausch und zieht es bei
+der Erarbeitung der Leistungsvereinbarung bei. *
 2
 
 Sie hört das Kindes- und Erwachsenenschutzgericht an, bevor sie dem Regierungsrat Antrag für die Ernennung von Mitgliedern der Kindes- und Erwachsenenschutzbehörden stellt.
@@ -379,13 +380,13 @@ Die Kindes- und Erwachsenenschutzbehörden erstellen jährlich einen Bericht
 über die wesentlichen Aspekte ihrer Tätigkeit zuhanden der Geschäftsleitung.
 2
 
-Die Berichterstattung zuhanden der Justiz-, Gemeinde- und Kirchendirektion
-erfolgt durch die Geschäftsleitung.
+Die Berichterstattung zuhanden der Direktion für Inneres und Justiz erfolgt
+durch die Geschäftsleitung. *
 3
 
 Der Regierungsrat kann in einer Verordnung vorsehen, dass die Kindes- und
 Erwachsenenschutzbehörden und das Kindes- und Erwachsenenschutzgericht
-der Justiz-, Gemeinde- und Kirchendirektion gewisse Entscheide mitteilen.
+der Direktion für Inneres und Justiz gewisse Entscheide mitteilen. *
 
 5 Zusammenarbeit der Kindes- und Erwachsenenschutzbehörden
 mit Verwaltungsstellen und Trägern öffentlicher Aufgaben
@@ -469,7 +470,7 @@ der Betreuung.
 Werden Aufgaben dauerhaft an Private übertragen, so ist mit den Aufgabenträgern ein Leistungsvertrag abzuschliessen, in dem Art, Menge und Qualität
 der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden.
 Der Leistungsvertrag bedarf der Zustimmung durch die Geschäftsleitung. Er ist
-der Justiz-, Gemeinde- und Kirchendirektion zur Kenntnis zu bringen.
+der Direktion für Inneres und Justiz zur Kenntnis zu bringen. *
 
 6 Fürsorgerische Unterbringung
 Art. 27
@@ -528,7 +529,7 @@ werden kann.
 Art. 32
 Nachbetreuung
 1
-Soweit es geboten ist, namentlich zur Stabilisierung des Gesundheitszustands oder zur Vermeidung eines Rückfalls, ordnet die Kindes- und Erwach senenschutzbehörde bei der Entlassung aus der Einrichtung eine Nachbetreuung an.
+Soweit es geboten ist, namentlich zur Stabilisierung des Gesundheitszustands oder zur Vermeidung eines Rückfalls, ordnet die Kindes- und Erwachsenenschutzbehörde bei der Entlassung aus der Einrichtung eine Nachbetreuung an.
 2
 
 Ist die Kindes- und Erwachsenenschutzbehörde zuständig für die Entlassung,
@@ -640,7 +641,7 @@ ist.
 2
 
 Meldungen nach Artikel 10 Absatz 2 des Sterilisationsgesetzes erfolgen an
-die zuständige Stelle der Gesundheits- und Fürsorgedirektion.
+die zuständige Stelle der Gesundheits-, Sozial- und Integrationsdirektion. *
 
 9 Kosten des Massnahmenvollzugs
 Art. 40
@@ -1258,9 +1259,9 @@ Kantons aus einem gerichtlichen oder vertraglichen Vergleich, so ist die
 Gemeinde nur dann zum Ersatz verpflichtet, wenn sie dem Vergleich zugestimmt hat.
 4
 
-Über streitige Rückgriffsansprüche nach Absatz 2 erlässt die Justiz-,
-Gemeinde- und Kirchendirektion nach Rücksprache mit der Finanzdirektion
-eine Verfügung. Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den Vorschriften des VRPG geführt werden.
+Über streitige Rückgriffsansprüche nach Absatz 2 erlässt die Direktion für Inneres und Justiz nach Rücksprache mit der Finanzdirektion eine Verfügung.
+Gegen die Verfügung kann beim Verwaltungsgericht Beschwerde nach den
+Vorschriften des VRPG geführt werden. *
 
 27
 
@@ -1271,8 +1272,8 @@ Art. 74
 1
 Der Kanton sorgt in Zusammenarbeit mit den Gemeinden dafür, dass die zum
 Vollzug der fürsorgerischen Unterbringung erforderlichen Plätze in geeigneten
-Einrichtungen und Heimen zur Verfügung stehen. Die Gesundheits- und Fürsorgedirektion und die Justiz-, Gemeinde- und Kirchendirektion ziehen für die
-Bedarfserhebung die Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden bei.
+Einrichtungen und Heimen zur Verfügung stehen. Die Gesundheits-, Sozialund Integrationsdirektion und die Direktion für Inneres und Justiz ziehen für die
+Bedarfserhebung die Geschäftsleitung der Kindes- und Erwachsenenschutzbehörden bei. *
 2
 
 Mit Investitions- oder Betriebskostenbeiträgen an Einrichtungen und Heime im
@@ -1395,7 +1396,7 @@ Gesetz vom 12. September 1985 über Niederlassung und Aufenthalt der
 Schweizer (GNA)3):
 Gesetz vom 5. Mai 1980 über die politischen Rechte (GPR)4):
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
-und der Verwaltung (Organisationsgesetz, OrG)5):
+und der Verwaltung (Organisationsgesetz, OrG) 5):
 Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)6):
 BSG 631.1
 BSG 121.1
@@ -1742,6 +1743,19 @@ Beschluss
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 213.316
 Inkrafttreten
@@ -1754,6 +1768,19 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Art. 57 Abs. 1, l
@@ -1765,6 +1792,19 @@ Art. 63 Abs. 3, d
 Art. 63 Abs. 5
 Art. 70 Abs. 3, d
 Art. 70 Abs. 4
+Art. 5 Abs. 1
+Art. 12 Abs. 2
+Art. 15 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
+Art. 26 Abs. 2
+Art. 39 Abs. 2
+Art. 73 Abs. 4
+Art. 74 Abs. 1
 
 Änderung
 eingefügt
@@ -1774,6 +1814,19 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 
@@ -1787,6 +1840,19 @@ BAG-Fundstelle
 16-035
 16-035
 16-035
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 
 213.316
 
@@ -1797,19 +1863,30 @@ Element
 Erlass
 Art. 3 Abs. 2, a
 Art. 4a
+Art. 5 Abs. 1
 Art. 5 Abs. 1, b
 Art. 5 Abs. 1, c
 Art. 6 Abs. 1, b
 Art. 6 Abs. 1, c
 Art. 8 Abs. 2
 Art. 8 Abs. 3
+Art. 12 Abs. 2
+Art. 15 Abs. 2
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 19 Abs. 1
+Art. 20 Abs. 1
+Art. 21 Abs. 2
+Art. 21 Abs. 3
 Art. 25 Abs. 1, a
 Art. 25 Abs. 1, b
 Art. 25 Abs. 1, c
 Art. 25 Abs. 1, e
 Art. 25 Abs. 1, f
 Art. 25 Abs. 1, g
+Art. 26 Abs. 2
 Art. 27 Abs. 1
+Art. 39 Abs. 2
 Art. 42 Abs. 3
 Art. 42 Abs. 3, a
 Art. 42 Abs. 3, b
@@ -1825,46 +1902,35 @@ Art. 56 Abs. 1, b
 Art. 56 Abs. 1, e
 Art. 56 Abs. 1, f
 Art. 56 Abs. 1, g
-Art. 56 Abs. 1, h
-Art. 56 Abs. 1, i
-Art. 56 Abs. 1, n
-Art. 57 Abs. 1, c
-Art. 57 Abs. 1, d
-Art. 57 Abs. 1, e
-Art. 57 Abs. 1, f
-Art. 57 Abs. 1, g
-Art. 57 Abs. 1, h
-Art. 57 Abs. 1, i
-Art. 57 Abs. 1, k
 
 Beschluss
 01.02.2012
 05.06.2012
 25.11.2015
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
 25.11.2015
+02.09.2020
 25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
-25.11.2015
+02.09.2020
 25.11.2015
 25.11.2015
 25.11.2015
@@ -1885,30 +1951,30 @@ Inkrafttreten
 01.07.2012
 01.01.2014
 01.06.2016
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
+01.11.2020
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+01.11.2020
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1930,73 +1996,73 @@ Erstfassung
 geändert
 eingefügt
 geändert
-aufgehoben
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 aufgehoben
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 BAG-Fundstelle
 12-47
 13-68
 16-035
+20-088
 16-035
 16-035
 16-035
 16-035
 16-035
 16-035
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
+20-088
 16-035
 16-035
 16-035
 16-035
 16-035
 16-035
+20-088
 16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
-16-035
+20-088
 16-035
 16-035
 16-035
@@ -2015,6 +2081,17 @@ BAG-Fundstelle
 
 35
 Element
+Art. 56 Abs. 1, h
+Art. 56 Abs. 1, i
+Art. 56 Abs. 1, n
+Art. 57 Abs. 1, c
+Art. 57 Abs. 1, d
+Art. 57 Abs. 1, e
+Art. 57 Abs. 1, f
+Art. 57 Abs. 1, g
+Art. 57 Abs. 1, h
+Art. 57 Abs. 1, i
+Art. 57 Abs. 1, k
 Art. 57 Abs. 1, l
 Art. 57 Abs. 2
 Art. 58 Abs. 1
@@ -2024,6 +2101,8 @@ Art. 63 Abs. 3, d
 Art. 63 Abs. 5
 Art. 70 Abs. 3, d
 Art. 70 Abs. 4
+Art. 73 Abs. 4
+Art. 74 Abs. 1
 
 213.316
 Beschluss
@@ -2036,6 +2115,19 @@ Beschluss
 25.11.2015
 25.11.2015
 25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+25.11.2015
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.06.2016
@@ -2047,8 +2139,32 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.11.2020
+01.11.2020
 
 Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -2056,6 +2172,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -2069,3 +2187,16 @@ BAG-Fundstelle
 16-035
 16-035
 16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+16-035
+20-088
+20-088
