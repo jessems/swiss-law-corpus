@@ -4,8 +4,8 @@ sr: "142.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 lang: "en"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20200401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20200401-en-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20201101/en/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20201101-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ provided for information purposes only and has no legal force.
 
 Asylum Act
 (AsylA)
-of 26 June 1998 (Status as of 1 April 2020)
+of 26 June 1998 (Status as of 1 November 2020)
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 121 of the Federal Constitution1,2
@@ -3971,7 +3971,7 @@ Art. 102abis
 
 Eurodac
 
-1 Within the framework of the application of the Dublin Association Agreements 296
+1 Within the framework of the application of the Dublin Association Agreements296
 
 SEM is responsible for dealings with the Central Unit of the Eurodac System.
 2 It shall transmit the following data to the Central Unit:
@@ -4971,13 +4971,20 @@ International Cooperation357
 
 Art. 113
 
-...358
+Principles358
 
 The Confederation shall participate in the harmonisation of European refugee policy
 at international level as well as in the resolution of refugee problems abroad. It shall
 support the activities of international charitable organisations. It shall in particular
 work with the United Nations High Commissioner for Refugees.
 Art. 114359
+
+International agreements
+
+The Federal Council, in implementation of a migration framework credit approved
+on the basis of Article 91 paragraph 7 in conjunction with Article 113 or Article 93
+paragraph 1 letter c and paragraph 2, may enter into international agreements on the
+payment of contributions to selected EU member states or to international organisations. It shall consult the competent committees beforehand.
 
 Chapter 10 Criminal Provisions360
 Section 1
@@ -4990,11 +4997,6 @@ Any person who commits any of the following acts is liable to a monetary penalty
 not exceeding 180 daily penalty units, unless the act constitutes a felony or misdemeanour that carries a higher penalty under the SCC362:363
 a.
 
-obtaining, on the basis of this Act, for themselves or for another by providing false or incomplete information or in another way a pecuniary advantage
-that is not theirs by right;
-
-b.364 completely or partly evading the duty to pay the special charge in accordance with Article 86 by providing false or incomplete information or in another way;
-
 357
 358
 359
@@ -5005,14 +5007,16 @@ b.364 completely or partly evading the duty to pay the special charge in accorda
 362
 
 363
-364
+
+obtaining, on the basis of this Act, for themselves or for another by providing false or incomplete information or in another way a pecuniary advantage
+that is not theirs by right;
 
 Amended by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Repealed by No I of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Amended by No I of the FA of 20 Dec. 2019, in force since 1 Nov. 2020
+(AS 2020 3989; BBl 2018 6565).
+Amended by No I of the FA of 20 Dec. 2019, in force since 1 Nov. 2020
+(AS 2020 3989; BBl 2018 6565).
 Amended by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
 Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
 2004 5965).
@@ -5024,8 +5028,6 @@ convicted of certain criminal offences), in force since 1 Oct. 2016 (AS 2016 232
 2013 5975).
 Amended by Art. 333 of the Criminal Code (SR 311.0) in the version contained in the FA
 of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
-2007 5573; BBl 2002 6845).
 
 71
 
@@ -5033,6 +5035,7 @@ Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4
 
 Migration
 
+b.364 completely or partly evading the duty to pay the special charge in accordance with Article 86 by providing false or incomplete information or in another way;
 c.365 ...
 d.366 assists a person to commit an offence under Article 116 letter c with a view
 to his or her own financial gain, in particular through planning or organisation.
@@ -5058,13 +5061,7 @@ planning or organisation.
 Art. 116a369
 Art. 117370
 
-Section 2371 Criminal Provisions relative to Chapter 7 Section 2
-Art. 117a
-
-Improper processing of personal data
-
-Any person who processes personal data stored in Eurodac for a purpose other than
-to establish which state is responsible for examining an application for asylum made
+364
 365
 366
 367
@@ -5072,10 +5069,11 @@ to establish which state is responsible for examining an application for asylum 
 369
 
 370
-371
 
 72
 
+Amended by No I of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,
+2007 5573; BBl 2002 6845).
 Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
 1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
 Inserted by No I of the FA of 14 Dec. 2012, in force since 1 Feb. 2014
@@ -5089,14 +5087,18 @@ Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
 1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
 Repealed by Annex No 1 of the FA of 16 Dec. 2016 (Integration), with effect from
 1 Jan. 2018 (AS 2017 6521; BBl 2016 2821, 2013 2397).
-Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008
-(AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
 
 142.31
 
 Asylum Act
 
+Section 2371 Criminal Provisions relative to Chapter 7 Section 2
+Art. 117a
+
+Improper processing of personal data
+
+Any person who processes personal data stored in Eurodac for a purpose other than
+to establish which state is responsible for examining an application for asylum made
 by a citizen of a third country in a state subject to the Dublin Association Agreements is liable to a fine.
 
 Section 3
@@ -5135,6 +5137,34 @@ Art. 121
 Transitional provisions
 
 1 The new law applies to proceedings pending on the commencement of this Act.
+371
+
+372
+
+373
+
+374
+375
+
+Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008
+(AS 2008 447 5405 Art. 1 let. a; BBl 2004 5965).
+Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
+2004 5965).
+Repealed by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
+Schengen and Dublin, with effect from 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
+BBl 2004 5965).
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 No I 8.1 2876,
+1995 146 No II 1126 No II 1 4356, 1997 2372 2394, 1998 1582]
+[AS 1994 2876]
+
+73
+
+142.31
+
+Migration
+
 2 Pending proceedings on the granting of a residence permit by the immigration
 
 authorities in accordance with the prior Article 17 paragraph 2 shall become irrelevant.
@@ -5145,28 +5175,10 @@ above.
 4 On the commencement of this Act, the provisions of Chapter 4 shall apply to
 
 groups of foreign nationals temporarily admitted in accordance with the current
-
-372
-
-Inserted by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a; BBl
-2004 5965).
-373 Repealed by Art. 3 No 2 of the FD of 17 Dec. 2004 on the Approval and the Implementation of the Bilateral Agreements between Switzerland and the EU on Association with
-Schengen and Dublin, with effect from 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. a;
-BBl 2004 5965).
-374 [AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 No I 8.1 2876,
-1995 146 No II 1126 No II 1 4356, 1997 2372 2394, 1998 1582]
-375 [AS 1994 2876]
-
-73
-
-142.31
-
-Migration
-
 Article 14a paragraph 5 of the Federal Act of 26 March 1931376 on the Residence
 and Permanent Settlement of Foreign Nationals. The length of stay of persons temporarily admitted in groups shall be taken into account when calculating the time
 limits in accordance with Article 74 paragraphs 2 and 3.
+
 5 The previous law shall apply for up to two years after the commencement of this
 
 Act in relation to the payment of social assistance benefits to refugees with a residence permit.
@@ -5207,8 +5219,7 @@ Decree of 22 June 1990378 on Asylum Procedures instead of the deleted provision 
 e.
 
 Article 45 paragraph 2 (immediate implementation of decisions to dismiss
-applications); in this case, the content of Article 17a paragraph 2 shall be inserted in the version in accordance with Number II of the Federal Act of
-18 March 1994379 on Coercive Measures under the Law on Foreign Nationals instead of the deleted provision of Article 45 paragraph 2 after the adjustment of the article references.
+applications); in this case, the content of Article 17a paragraph 2 shall be in-
 
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 para. 2, 1991 362
 No II 11 1034 No III, 1995 146, 1999 1111, 2000 1891 No IV 2, 2002 685 No I 1 701
@@ -5219,7 +5230,6 @@ See: the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20).
 377 AS 1998 1582 No III. In the light of the adoption of this FD in the popular vote of
 13 June 1999, this Art. is irrelevant.
 378 AS 1990 938
-379 AS 1995 146 151
 
 74
 
@@ -5227,6 +5237,8 @@ See: the FA of 16 Dec. 2005 on Foreign Nationals (SR 142.20).
 
 Asylum Act
 
+serted in the version in accordance with Number II of the Federal Act of
+18 March 1994379 on Coercive Measures under the Law on Foreign Nationals instead of the deleted provision of Article 45 paragraph 2 after the adjustment of the article references.
 Art. 123
 
 Referendum and commencement
@@ -5257,6 +5269,22 @@ with Article 88 paragraph 1, provided the Federal Office for Refugees supported 
 cantons in the enforcement of the removal order until the commencement of this
 amendment to the Act.
 
+379
+380
+381
+382
+
+AS 1995 146 151
+Federal Council Decree of 11 Aug. 1999.
+AS 2004 1633; BBl 2003 5615
+SR 172.021
+
+75
+
+142.31
+
+Migration
+
 Transitional Provisions to the Amendment of 16 December 2005383
 1 The new law applies to the procedures pending on commencement of this amend-
 
@@ -5265,25 +5293,6 @@ ment to the Act.
 2 If there are grounds for a final account before the commencement of this amend-
 
 ment to the Act in accordance with Article 87 in the version of 26 June 1998384, the
-
-380
-381
-382
-383
-
-Federal Council Decree of 11 Aug. 1999.
-AS 2004 1633; BBl 2003 5615
-SR 172.021
-AS 2006 4745, 2007 5573; BBl 2002 6845. Para. 1 in force since 1 Jan. 2007 and
-paras. 2–4 in force since 1 Jan. 2008.
-384 AS 1999 2262
-
-75
-
-142.31
-
-Migration
-
 settlement and the balancing of the account shall be carried out in accordance with
 current legislation.
 3 The Federal Council shall regulate the settlement procedures; it determines to what
@@ -5307,7 +5316,6 @@ Transitional Provisions to the Amendment of 14 December 2012386
 1 Subject to paragraphs 2–4, the new law applies to proceedings pending when the
 
 Amendment to this Act of 14 December 2012 comes into force.
-
 2 The previous law as of 1 January 2008 applies to re-examination and multiple
 
 application proceedings pending when the Amendment to this Act of 14 December
@@ -5315,29 +5323,30 @@ application proceedings pending when the Amendment to this Act of 14 December
 3 Airport operators are responsible for making accommodation at the airport in
 
 accordance with Article 22 paragraph 3 available within two years of the Amendment to this Act of 14 December 2012 coming into force.
+
 4 Asylum applications filed before the Amendment to this Act of 14 December 2012
 
 comes into force are governed by Article 17 and 26 of the previous law. Article
-26bis 387 does not apply to asylum proceedings pending when the Amendment of 14
-December 2012 comes into force. Article 110a does not apply to appeal proceedings
-pending when the Amendment of 14 December 2012 comes into force.
 
-5 Revocation of asylum or the deprivation of refugee status does not apply to persons
-recognised as refugees under Article 51 of the previous law.
+383
 
-385
-386
-387
+AS 2006 4745, 2007 5573; BBl 2002 6845. Para. 1 in force since 1 Jan. 2007 and
+paras. 2–4 in force since 1 Jan. 2008.
+384 AS 1999 2262
+385 AS 2012 5359; BBl 2010 4455, 2011 7325
+386 AS 2013 4375 5357; BBl 2010 4455, 2011 7325
 
 76
-
-AS 2012 5359; BBl 2010 4455, 2011 7325
-AS 2013 4375 5357; BBl 2010 4455, 2011 7325
-Now: Art. 26a
 
 Asylum Act
 
 142.31
+
+26bis 387 does not apply to asylum proceedings pending when the Amendment of 14
+December 2012 comes into force. Article 110a does not apply to appeal proceedings
+pending when the Amendment of 14 December 2012 comes into force.
+5 Revocation of asylum or the deprivation of refugee status does not apply to persons
+recognised as refugees under Article 51 of the previous law.
 
 Transitional Provisions to the Amendment of 26 September 2014388
 1 On conclusion of the test phases, the Federal Council may continue to apply the
@@ -5355,7 +5364,6 @@ are incorporated in a legislative bill in accordance with Article 112b paragraph
 2 The Federal Council may make minor adjustments to the implementing provisions
 
 tested on the basis of Article 112b paragraph 2 in view of the results of the evaluation.
-
 3 The
 
 further application of the tested implementing provisions ends when the
@@ -5381,13 +5389,12 @@ the term of validity of Article 95a paragraph 1 letter a.
 5 Approval procedures for the construction of new buildings and installations that
 
 the Confederation intends to use to accommodate asylum seekers or to conduct
-asylum procedures that are pending before the first instance when the Amendment
-of 25 September 2015 comes into force shall be continued in accordance with Chapter 6a.
-
+387
 388
 389
 390
 
+Now: Art. 26a
 AS 2015 2047; BBl 2014 2087
 AS 2016 3101, 2017 6171, 2018 2855; BBl 2014 7991
 AS 2012 5359, 2015 2047
@@ -5397,6 +5404,9 @@ AS 2012 5359, 2015 2047
 142.31
 
 Migration
+
+asylum procedures that are pending before the first instance when the Amendment
+of 25 September 2015 comes into force shall be continued in accordance with Chapter 6a.
 
 Transitional Provision to the Amendment of 16 December 2016391
 Proceedings that are pending and claims that are outstanding under Articles 86 and
