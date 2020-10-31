@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "170.111"
 title: "Gemeindeverordnung"
 lang: "fr"
-version: "2016-05-01"
-source: "https://www.lexfind.ch/tolv/122728/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22113"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ format: "pdf"
 
 Ordonnance
 sur les communes (OCo)
-du 16.12.1998 (état au 01.05.2016)
+du 16.12.1998 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
-vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo) 1),
-sur proposition de la Direction de la justice, des affaires communales et des
-affaires ecclésiastiques, *
+vu l’article 161 de la loi du 16 mars 1998 sur les communes (LCo)1),
+sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques, *
 arrête:
 
 1 Création, suppression, modification du territoire et fusion de
@@ -28,14 +27,12 @@ communes *
 Art. 1
 Introduction de la procédure
 1
-La procédure visant à la création, à la suppression ou à la modification du
-territoire ainsi qu’à la fusion de communes est introduite par la ou les
-communes concernées. *
+La procédure visant à la création, à la suppression ou à la modification du territoire ainsi qu’à la fusion de communes est introduite par la ou les communes
+concernées. *
 2
 
-A la demande des communes, l'Office des affaires communales et de
-l'organisation du territoire coordonne la procédure en collaboration avec la
-préfecture compétente.
+A la demande des communes, l'Office des affaires communales et de l'organisation du territoire coordonne la procédure en collaboration avec la préfecture
+compétente.
 3
 
 Il peut introduire une procédure visant à la fusion de communes dans le cadre
@@ -43,9 +40,7 @@ de l’article 4b, alinéa 2, lettres b et c LCo. *
 Art. 2
 Contrats des communes
 1
-Les communes concernées concluent si nécessaire un contrat sur les
-conditions et la mise en oeuvre de la création, de la suppression ou de la
-modification du territoire. *
+Les communes concernées concluent si nécessaire un contrat sur les conditions et la mise en oeuvre de la création, de la suppression ou de la modification du territoire. *
 2
 
 S’agissant des fusions de communes volontaires, le contrat règle le type de
@@ -68,20 +63,16 @@ RSB 170.11
 
 4
 
-Lorsqu’une commune n’est que partiellement touchée par la création, la
-suppression ou la modification envisagée, le contrat doit en outre avoir été
-accepté par les personnes jouissant du droit de vote domiciliées dans la partie
-concernée de la commune. *
+Lorsqu’une commune n’est que partiellement touchée par la création, la suppression ou la modification envisagée, le contrat doit en outre avoir été accepté
+par les personnes jouissant du droit de vote domiciliées dans la partie concernée de la commune. *
 Art. 3
 Arrêté du Conseil-exécutif *
 1
-Le Conseil-exécutif arrête la création, la suppression et la modification du
-territoire ainsi que la fusion volontaire de communes. *
+Le Conseil-exécutif arrête la création, la suppression et la modification du territoire ainsi que la fusion volontaire de communes. *
 2
 
-A la demande des communes concernées, la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques soumet le projet au
-Conseil-exécutif. *
+A la demande des communes concernées, la Direction de l’intérieur et de la
+justice soumet le projet au Conseil-exécutif. *
 3
 
 L’arrêté du Conseil-exécutif au sens de l’alinéa 1 porte sur l’approbation du
@@ -96,34 +87,29 @@ c * les cercles électoraux et les circonscriptions politiques pour les électio
 et les votations.
 4
 Si le Conseil-exécutif refuse de donner son approbation à la création, à la
-suppression, à la modification du territoire ou à la fusion volontaire de
-communes, le Grand Conseil tranche conformément aux articles 4, alinéa 3 et
-4h, alinéa 3 LCo. *
+suppression, à la modification du territoire ou à la fusion volontaire de communes, le Grand Conseil tranche conformément aux articles 4, alinéa 3 et 4h,
+alinéa 3 LCo. *
 Art. 4
 Modification de contrats
 1
 Si le contrat au sens de l'article 2 accorde des droits à des minorités ou à des
 communes devant être supprimées, il ne pourra être modifié ou abrogé qu'avec
-l'approbation de l'Office des affaires communales et de l'organisation du
-territoire.
+l'approbation de l'Office des affaires communales et de l'organisation du territoire.
 Art. 5
 Transfert d'immeubles
 1
 Les mutations d’immeubles sont inscrites d’office au registre foncier sur la
-base d’un état de ces immeubles dès que l’arrêté de l’organe cantonal
-compétent est entré en force. Aucun impôt ni émolument n’est perçu pour
-l’inscription. *
+base d’un état de ces immeubles dès que l’arrêté de l’organe cantonal compétent est entré en force. Aucun impôt ni émolument n’est perçu pour l’inscription. *
+Art. 6
+Droit de cité
+1
+Toute personne qui, au moment d'une fusion, est citoyenne d'une commune
+devant être supprimée, acquiert de par la loi le droit de cité de la nouvelle commune ou de la commune élargie.
 
 3
 
 170.111
 
-Art. 6
-Droit de cité
-1
-Toute personne qui, au moment d'une fusion, est citoyenne d'une commune
-devant être supprimée, acquiert de par la loi le droit de cité de la nouvelle
-commune ou de la commune élargie.
 2
 
 Les dispositions contraires de la législation sur le droit de cité sont réservées.
@@ -141,9 +127,7 @@ a
 b
 
 aux dates fixées dans le règlement applicable, et
-aussi souvent que les affaires l'exigent, sur décision du conseil
-communal, ou à la demande écrite d'un dixième du corps électoral ou
-d'une proportion inférieure fixée dans le règlement d'organisation.
+aussi souvent que les affaires l'exigent, sur décision du conseil communal, ou à la demande écrite d'un dixième du corps électoral ou d'une proportion inférieure fixée dans le règlement d'organisation.
 
 Art. 9
 Convocation
@@ -177,15 +161,15 @@ nombre des personnes présentes.
 
 Les votations sur des objets ne portant pas sur une question de procédure
 ont lieu à la majorité des votants.
+3
+
+Sauf réglementation contraire de la commune, le président ou la présidente
+vote et sa voix est prépondérante en cas d'égalité des voix.
 
 170.111
 
 4
 
-3
-
-Sauf réglementation contraire de la commune, le président ou la présidente
-vote et sa voix est prépondérante en cas d'égalité des voix.
 Art. 12
 2 Parlement communal, conseil communal et commissions
 1
@@ -216,41 +200,37 @@ Toute modification importante de l'état des faits à la base d'une décision do
 Art. 15
 Communication du lancement des initiatives
 1
-Le comité d'initiative doit informer la commune de la date à laquelle
-commence toute collecte de signatures soutenant une initiative.
+Le comité d'initiative doit informer la commune de la date à laquelle commence toute collecte de signatures soutenant une initiative.
 2
 
-La date du début de la collecte doit figurer sur la demande (liste de
-signatures).
+La date du début de la collecte doit figurer sur la demande (liste de signatures).
 
 3 Protection des minorités lors d'élections au scrutin majoritaire
 3.1 Généralités
 Art. 16
 Minorités politiques
 1
-Plusieurs groupes d'électeurs et d'électrices peuvent se réunir en une
-association dans le but de faire valoir ensemble leurs droits de minorité.
+Plusieurs groupes d'électeurs et d'électrices peuvent se réunir en une association dans le but de faire valoir ensemble leurs droits de minorité.
 2
 
 Toute personne qui n'appartient pas à la minorité est réputée faire partie de la
 majorité.
-
-5
-
-170.111
-
 Art. 17
 Revendication du droit à la représentation
 1
 Si le règlement communal exige que les candidatures soient déposées par
 écrit, les minorités doivent revendiquer leur droit à la représentation au moyen
 de ces dernières.
+
+5
+
+170.111
+
 2
 
 Si le règlement communal n'exige pas que les candidatures soient déposées
 par écrit, les minorités doivent communiquer le nombre des sièges revendiqués
-par écrit au conseil communal 14 jours avant le scrutin. Le règlement
-communal peut prescrire un délai plus long.
+par écrit au conseil communal 14 jours avant le scrutin. Le règlement communal peut prescrire un délai plus long.
 3
 
 Les revendications non conformes aux prescriptions entraînent la perte du
@@ -274,9 +254,7 @@ Art. 20
 Prééminence du droit à la représentation politique
 1
 Les droits à la représentation locale ne doivent pas porter préjudice au droit à
-la représentation des minorités politiques. Les groupes d'électeurs et
-d'électrices doivent tenir compte des droits à la représentation locale dès la
-présentation de leurs candidats et candidates.
+la représentation des minorités politiques. Les groupes d'électeurs et d'électrices doivent tenir compte des droits à la représentation locale dès la présentation de leurs candidats et candidates.
 Art. 21
 Convention électorale
 1
@@ -285,25 +263,24 @@ peuvent, sous réserve de l'approbation de l'organe qui procède à l'élection,
 fixer dans une convention électorale les prétentions à des sièges.
 2
 
-Ils observent à cet égard les principes applicables à la protection des
-minorités et les prescriptions du règlement communal relatives aux élections.
+Ils observent à cet égard les principes applicables à la protection des minorités et les prescriptions du règlement communal relatives aux élections.
 3
 
+Les conventions électorales sont valables pour la durée d'un mandat.
+
+3.2 Procédure électorale
+Art. 22
+Principe
+1
+Les élections ont lieu au scrutin secret. Le règlement communal peut autoriser les élections au scrutin ouvert.
 1)
 
-Les conventions électorales sont valables pour la durée d'un mandat.
 RSB 170.11
 
 170.111
 
 6
 
-3.2 Procédure électorale
-Art. 22
-Principe
-1
-Les élections ont lieu au scrutin secret. Le règlement communal peut
-autoriser les élections au scrutin ouvert.
 Art. 23
 
 1 Elections au scrutin secret
@@ -314,9 +291,8 @@ de lignes qu'il y a de sièges à pourvoir, ainsi qu'une ligne pour le suffrage 
 parti.
 2
 
-L'emploi de bulletins électoraux non officiels comportant des noms
-préimprimés de candidats et de candidates ainsi qu'un suffrage de parti
-préimprimé est autorisé.
+L'emploi de bulletins électoraux non officiels comportant des noms préimprimés de candidats et de candidates ainsi qu'un suffrage de parti préimprimé est
+autorisé.
 3
 
 Seuls les noms des propres candidats et candidates de la minorité peuvent
@@ -326,8 +302,7 @@ Art. 24
 1
 Quiconque utilise un bulletin électoral officiel peut y inscrire de sa propre main
 autant de noms de personnes éligibles qu'il y a de sièges à pourvoir, chaque
-nom ne pouvant être inscrit qu'une fois, ainsi que la désignation du parti
-(suffrage de parti).
+nom ne pouvant être inscrit qu'une fois, ainsi que la désignation du parti (suffrage de parti).
 2
 
 Les bulletins électoraux non officiels ne peuvent être modifiés qu'à la main.
@@ -353,10 +328,6 @@ candidatures soient déposées par écrit, il réglera les modalités de détail
 concernant la signature, le délai et le lieu de dépôt ainsi que la mise au point
 des candidatures.
 
-7
-
-170.111
-
 3.3 Détermination des résultats des élections
 Art. 26
 
@@ -364,6 +335,11 @@ Manière de pourvoir les sièges
 1 Principe
 1
 Les sièges revenant à une minorité sont pourvus après le premier tour.
+
+7
+
+170.111
+
 2
 
 Sont élus les candidats et candidates de la minorité qui ont recueilli le plus de
@@ -379,20 +355,17 @@ Au second tour, la minorité doit présenter un candidat ou une candidate de
 plus que le nombre de sièges à pourvoir.
 3
 
-Le candidat ou la candidate ayant recueilli le plus petit nombre de voix est
-éliminée.
+Le candidat ou la candidate ayant recueilli le plus petit nombre de voix est éliminée.
 Art. 28
 3 Prescriptions communales
 1
 La commune peut prévoir dans son règlement d'organisation que les sièges
 de la minorité ne seront pourvus qu'au second tour dans la mesure où, lors du
-premier tour, le nombre de candidats et de candidates présentés par cette
-dernière est supérieur au nombre de sièges qui lui sont attribués.
+premier tour, le nombre de candidats et de candidates présentés par cette dernière est supérieur au nombre de sièges qui lui sont attribués.
 Art. 29
 4 Prise en compte des sièges garantis
 1
-Les personnes appartenant à une minorité qui siègent d'office au sein d'un
-organe doivent être comptées au nombre des représentants de cette minorité.
+Les personnes appartenant à une minorité qui siègent d'office au sein d'un organe doivent être comptées au nombre des représentants de cette minorité.
 Art. 30
 5 Répartition des sièges
 1
@@ -401,14 +374,17 @@ suffrages, sont élues autant de personnes qu'il y a encore de sièges revenant 
 la minorité.
 2
 
-Les autres sièges sont pourvus par des candidats et candidates qui ont
-obtenu la majorité requise par le règlement d'organisation.
+Les autres sièges sont pourvus par des candidats et candidates qui ont obtenu la majorité requise par le règlement d'organisation.
 Art. 31
 Election par un organe
 1
 En cas d'élection par un organe au sens de l'article 44 LCo 1), les prescriptions
-du règlement communal qui accordent aux minorités un droit à la
-représentation plus étendu et les conventions électorales sont réservées.
+du règlement communal qui accordent aux minorités un droit à la représentation plus étendu et les conventions électorales sont réservées.
+Art. 32
+Imputation
+1
+Une personne élue au sein d'un organe sur proposition d'un groupe d'électeurs et d'électrices est considérée comme représentante de ce groupe jusqu'à
+la fin de son mandat, même si elle s'en sépare.
 1)
 
 RSB 170.11
@@ -417,16 +393,9 @@ RSB 170.11
 
 8
 
-Art. 32
-Imputation
-1
-Une personne élue au sein d'un organe sur proposition d'un groupe
-d'électeurs et d'électrices est considérée comme représentante de ce groupe
-jusqu'à la fin de son mandat, même si elle s'en sépare.
 2
 
-Les personnes élues au sein d'un organe en tant que représentantes d'un
-arrondissement communal sont considérées comme telles jusqu'à la fin de leur
+Les personnes élues au sein d'un organe en tant que représentantes d'un arrondissement communal sont considérées comme telles jusqu'à la fin de leur
 mandat, même si elles déménagent dans un autre arrondissement de leur
 commune de domicile.
 
@@ -434,10 +403,9 @@ commune de domicile.
 Art. 33
 Publicité
 1
-La publicité des assemblées communales, des séances des organes
-communaux et des procès-verbaux y afférents ainsi que des dossiers de la
-commune est régie par les législations sur l'information du public et sur la
-protection des données.
+La publicité des assemblées communales, des séances des organes communaux et des procès-verbaux y afférents ainsi que des dossiers de la commune
+est régie par les législations sur l'information du public et sur la protection des
+données.
 Art. 34
 Publications
 1
@@ -450,8 +418,7 @@ Art. 35
 Les délibérations des organes communaux sont consignées dans un procèsverbal.
 2
 
-La commune fixe les consignes de rédaction, le contenu minimal et les
-modalités d'approbation du procès-verbal.
+La commune fixe les consignes de rédaction, le contenu minimal et les modalités d'approbation du procès-verbal.
 
 6 Compétences législatives
 Art. 36
@@ -469,10 +436,6 @@ les droits de participation politique du corps électoral,
 les grandes lignes des procédures de votation et d'élection, et
 d'autres domaines, lorsque le droit supérieur l'exige.
 
-9
-
-170.111
-
 Art. 37
 
 Dépôt public de règlements
@@ -480,6 +443,11 @@ Dépôt public de règlements
 1
 Les règlements ressortissant au corps électoral font l'objet d'un dépôt public
 durant les 30 jours qui précèdent la décision.
+
+9
+
+170.111
+
 2
 
 Le début du dépôt public ainsi que le lieu et la durée précis de ce dernier sont
@@ -491,15 +459,13 @@ Les règlements de syndicats de communes ressortissant au corps électoral
 font l'objet d'un dépôt public dans toutes les communes affiliées.
 2
 
-Le dépôt public est publié dans les feuilles officielles d'avis des communes
-affiliées. *
+Le dépôt public est publié dans les feuilles officielles d'avis des communes affiliées. *
 Art. 39
 
 Approbation
 1 Compétence
 1
-L'Office des affaires communales et de l'organisation du territoire est
-compétent pour approuver les règlements.
+L'Office des affaires communales et de l'organisation du territoire est compétent pour approuver les règlements.
 2
 
 Il peut requérir l'avis d'autres services cantonaux spécialisés.
@@ -515,8 +481,7 @@ Les règlements soumis à l'approbation du canton doivent être remis au préfet
 ou à la préfète en trois exemplaires munis des signatures originales.
 2
 
-Un certificat attestant le déroulement régulier du dépôt public sera joint au
-règlement.
+Un certificat attestant le déroulement régulier du dépôt public sera joint au règlement.
 3
 
 Le préfet ou la préfète transmet le règlement accompagné de ses remarques
@@ -524,43 +489,36 @@ Le préfet ou la préfète transmet le règlement accompagné de ses remarques
 Art. 41
 3 Décision d'approbation
 1
-Si un règlement présente des vices notables ou des vices pouvant être
-supprimés de différentes manières, l'approbation est refusée entièrement ou en
+Si un règlement présente des vices notables ou des vices pouvant être supprimés de différentes manières, l'approbation est refusée entièrement ou en
 partie.
 2
 
-Dans sa décision, l'autorité d'approbation peut procéder aux modifications
-mineures qui s'imposent pour supprimer des contradictions ou des
-incompatibilités avec le droit supérieur.
+Dans sa décision, l'autorité d'approbation peut procéder aux modifications mineures qui s'imposent pour supprimer des contradictions ou des incompatibilités avec le droit supérieur.
 3
 
 La décision d'approbation ne couvre pas d'éventuels vices juridiques.
+
+Art. 42
+Retrait de l'approbation
+1
+L'autorité d'approbation peut retirer son approbation aux dispositions réglementaires qui n'auraient pas dû être approuvées ou qui sont contraires à des
+prescriptions légales entrées ultérieurement en vigueur.
 
 170.111
 
 10
 
-Art. 42
-Retrait de l'approbation
-1
-L'autorité d'approbation peut retirer son approbation aux dispositions
-réglementaires qui n'auraient pas dû être approuvées ou qui sont contraires à
-des prescriptions légales entrées ultérieurement en vigueur.
 Art. 43
 Recours contre des actes législatifs
 1
 En cas de recours contre un acte législatif, le préfet ou la préfète ou, s'il s'agit
-de règlements soumis à l'approbation cantonale, l'autorité d'approbation
-informe la commune sans retard.
+de règlements soumis à l'approbation cantonale, l'autorité d'approbation informe la commune sans retard.
 2
 
-Les recours contre des règlements soumis à l'approbation cantonale sont
-traités dans le cadre de la procédure d'approbation.
+Les recours contre des règlements soumis à l'approbation cantonale sont traités dans le cadre de la procédure d'approbation.
 3
 
-Les décisions de l’autorité d’approbation sont susceptibles de recours
-conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1) et de la loi sur les communes. *
+Les décisions de l’autorité d’approbation sont susceptibles de recours conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la juridic tion administratives (LPJA)1) et de la loi sur les communes. *
 Art. 44
 Effets juridiques des actes législatifs
 1
@@ -578,11 +536,8 @@ b
 c
 d
 
-au préalable l'entrée en vigueur des actes législatifs approuvés en
-indiquant les modifications éventuelles apportées par l'autorité
-d'approbation,
-l'abrogation des actes législatifs qui n'ont pas été remplacés par de
-nouvelles prescriptions,
+au préalable l'entrée en vigueur des actes législatifs approuvés en indiquant les modifications éventuelles apportées par l'autorité d'approbation,
+l'abrogation des actes législatifs qui n'ont pas été remplacés par de nouvelles prescriptions,
 la non-approbation de règlements adoptés et
 la renonciation, par un organe communal, à la poursuite de la procédure
 visant à l'adoption de prescriptions qui ont fait l'objet d'un dépôt public.
@@ -590,8 +545,11 @@ visant à l'adoption de prescriptions qui ont fait l'objet d'un dépôt public.
 Art. 46
 Modification et abrogation de prescriptions
 1
-Les prescriptions communales sont modifiées ou abrogées selon la
-procédure applicable à leur édiction.
+Les prescriptions communales sont modifiées ou abrogées selon la procédure applicable à leur édiction.
+Art. 47
+Accès aux actes législatifs
+1
+Les actes législatifs mis à jour doivent être disponibles auprès de la commune, qui peut les remettre contre un émolument couvrant les coûts.
 
 1)
 
@@ -601,11 +559,6 @@ RSB 155.21
 
 170.111
 
-Art. 47
-Accès aux actes législatifs
-1
-Les actes législatifs mis à jour doivent être disponibles auprès de la
-commune, qui peut les remettre contre un émolument couvrant les coûts.
 Art. 48
 Information du canton
 1
@@ -614,30 +567,24 @@ actes législatifs à son intention et une copie à l'intention du service canto
 spécialisé compétent.
 2
 
-En cas d'incertitude dans la détermination de la teneur valable d'un acte
-législatif non soumis à l'approbation cantonale, la commune doit produire la
-teneur en vigueur et attester sa validité.
+En cas d'incertitude dans la détermination de la teneur valable d'un acte législatif non soumis à l'approbation cantonale, la commune doit produire la teneur
+en vigueur et attester sa validité.
 Art. 49
 
-Conservation des actes législatifs soumis à l'approbation
-cantonale
+Conservation des actes législatifs soumis à l'approbation cantonale
 1
 L'autorité d'approbation, la préfecture et la commune conservent chacune un
 exemplaire de tout règlement approuvé.
 2
 
 En cas de divergence entre les exemplaires, la teneur de celui que conserve
-l'autorité d'approbation fait foi. Les cas où la preuve peut être apportée que
-l'organe communal a arrêté une autre teneur qui a été approuvée sont
-réservés.
+l'autorité d'approbation fait foi. Les cas où la preuve peut être apportée que l'organe communal a arrêté une autre teneur qui a été approuvée sont réservés.
 
 7 Pouvoir répressif
 Art. 50
 Compétence
 1
-Les amendes pour des contraventions sanctionnées par une prescription
-pénale communale sont infligées par le conseil communal, à moins qu'un acte
-législatif communal ne prévoie la compétence d'un autre organe.
+Les amendes pour des contraventions sanctionnées par une prescription pénale communale sont infligées par le conseil communal, à moins qu'un acte législatif communal ne prévoie la compétence d'un autre organe.
 2
 
 Les autorités de la juridiction pénale des mineurs sont compétentes pour
@@ -649,15 +596,6 @@ Procédure
 1
 Les dispositions du code de procédure pénale suisse du 5 octobre 2007
 (CPP)1) s'appliquent par analogie à la procédure. *
-
-1)
-
-RSB 312.0; FF 2007 6583
-
-170.111
-
-12
-
 Art. 52
 2 Opposition
 1
@@ -667,6 +605,14 @@ Art. 53
 3 Effets de l'opposition
 1
 L'opposition rend la décision caduque. *
+1)
+
+RSB 312.0; FF 2007 6583
+
+170.111
+
+12
+
 2
 
 La commune transmet alors le dossier au ministère public compétent qui le
@@ -682,13 +628,11 @@ Art. 54 *
 Art. 55
 5 Exécution
 1
-L'amende entrée en force doit être payée dans un délai de 30 jours à la
-commune.
+L'amende entrée en force doit être payée dans un délai de 30 jours à la commune.
 2
 
 Si l'amende n'est pas payée dans le délai imparti, la commune transmet la
-décision au tribunal régional compétent afin qu'il fixe la peine privative de
-liberté de substitution (art. 36, al. 2 en relation avec l'art. 106, al. 5 CP 1)). *
+décision au tribunal régional compétent afin qu'il fixe la peine privative de liberté de substitution (art. 36, al. 2 en relation avec l'art. 106, al. 5 CP 1)). *
 Art. 56
 Perception des amendes prononcées judiciairement
 1
@@ -715,35 +659,35 @@ Les organes compétents dirigent la gestion financière selon les principes *
 a
 b*
 c
-1)
-
-de la légalité,
-de la rentabilité,
-de l'emploi économe des moyens,
-
-RS 311.0, RO 2006 3459
-
-13
 d*
 e*
 f*
 g*
 h*
 
-170.111
+1)
+
+de la légalité,
+de la rentabilité,
+de l'emploi économe des moyens,
 du maintien ou du rétablissement de l'équilibre des finances,
 du paiement par l'utilisateur,
 de la compensation des avantages,
 de l’urgence et
 de la gestion axée sur les résultats.
 
+RS 311.0, RO 2006 3459
+
+13
+
+170.111
+
 Art. 58
 Transparence financière lors de la prise de décisions
 1
-L'organe appelé à prendre une décision générant immédiatement ou
-ultérieurement des charges ou des revenus pour la commune doit être informé
-au préalable des coûts, des coûts induits, du financement et des répercussions
-de sa décision sur l'équilibre des finances.
+L'organe appelé à prendre une décision générant immédiatement ou ultérieurement des charges ou des revenus pour la commune doit être informé au
+préalable des coûts, des coûts induits, du financement et des répercussions de
+sa décision sur l'équilibre des finances.
 Art. 59
 Guide *
 1
@@ -783,35 +727,24 @@ Il tient compte des différents types de communes existants. *
 Art. 60
 Notion
 1
-La comptabilité comprend le plan financier, le budget et les comptes
-annuels. *
+La comptabilité comprend le plan financier, le budget et les comptes annuels. *
+2
+
+Les principes de comptabilité publique sont applicables, et en particulier le
+schéma comptable officiel selon le modèle comptable harmonisé 2 (MCH2). La
+Direction de l’intérieur et de la justice édicte les modalités de détail. *
+3
+
+Les principes de comptabilité commerciale généralement reconnus s'appliquent à titre complémentaire.
 
 170.111
 
 14
 
-2
-
-Les principes de comptabilité publique sont applicables, et en particulier le
-schéma comptable officiel selon le modèle comptable harmonisé 2 (MCH2). La
-Direction de la justice, des affaires communales et des affaires ecclésiastiques
-édicte les modalités de détail. *
-3
-
-Les principes de comptabilité
-s'appliquent à titre complémentaire.
-
-commerciale
-
-généralement
-
-reconnus
-
 4
 
 Les communes qui produisent leurs instruments comptables sur la base d'une
-classification administrative doivent également les présenter selon la
-classification fonctionnelle. *
+classification administrative doivent également les présenter selon la classification fonctionnelle. *
 Art. 61
 Annualité
 1
@@ -819,13 +752,11 @@ Le budget et les comptes annuels sont établis pour une année civile. *
 Art. 62
 Produit brut
 1
-Les dépenses et les recettes ainsi que les charges et les revenus sont
-comptabilisés de manière brute.
+Les dépenses et les recettes ainsi que les charges et les revenus sont comptabilisés de manière brute.
 Art. 63
 Principe du détail
 1
-Les recettes et les dépenses ainsi que les charges et les revenus sont
-imputés au compte matériellement approprié. *
+Les recettes et les dépenses ainsi que les charges et les revenus sont imputés au compte matériellement approprié. *
 
 8.2.2 Plan financier
 Art. 64
@@ -835,9 +766,8 @@ Les communes établissent un plan financier arrêté par l’organe compétent. 
 2
 
 Les communes municipales, les communes mixtes, les paroisses générales
-et les paroisses adressent le tableau des «résultats de la planification
-financière» à l’Office des affaires communales et de l’organisation du territoire
-avant la fin du mois de décembre. *
+et les paroisses adressent le tableau des «résultats de la planification financière» à l’Office des affaires communales et de l’organisation du territoire avant
+la fin du mois de décembre. *
 3
 
 Le plan financier donne un aperçu de l'évolution probable des finances de la
@@ -848,45 +778,40 @@ Il est actualisé au moins annuellement. *
 
 5
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte des prescriptions sur la forme et le contenu du plan
-financier. *
+La Direction de l’intérieur et de la justice édicte des prescriptions sur la forme
+et le contenu du plan financier. *
 6
 
 Le plan financier est public.
+
+Art. 64a * Petites collectivités
+1
+Les exigences auxquelles doit satisfaire le plan financier des petites collectivités sont allégées.
 
 15
 
 170.111
 
-Art. 64a * Petites collectivités
-1
-Les exigences auxquelles doit satisfaire le plan financier des petites
-collectivités sont allégées.
 2
 
-Sont réputés petites collectivités au sens de l’alinéa 1 les sections de
-commune, les communes et corporations bourgeoises, les syndicats de
-communes et les corporations de digues dont le total du bilan est inférieur à
-1'000'000 francs ou dont le total du roulement du compte de résultats n’atteint
-pas 100'000 francs. La moyenne des trois exercices précédents est
-déterminante à cet égard. *
+Sont réputés petites collectivités au sens de l’alinéa 1 les sections de commune, les communes et corporations bourgeoises, les syndicats de communes
+et les corporations de digues dont le total du bilan est inférieur à 1'000'000
+francs ou dont le total du roulement du compte de résultats n’atteint pas
+100'000 francs. La moyenne des trois exercices précédents est déterminante à
+cet égard. *
 Art. 65
 Plan financier en cas de découvert du bilan
 1
 Si le budget ou les comptes annuels de la commune comportent un découvert
 du bilan, le plan financier contiendra, outre un aperçu au sens de l'article 64,
-alinéa 3, des précisions sur les modalités et le délai d'amortissement du
-découvert du bilan. *
+alinéa 3, des précisions sur les modalités et le délai d'amortissement du découvert du bilan. *
 2
 
-Le délai d'amortissement ne doit pas excéder huit ans à compter de la
-première inscription du découvert au bilan. *
+Le délai d'amortissement ne doit pas excéder huit ans à compter de la première inscription du découvert au bilan. *
 3
 
 Aussi longtemps que le découvert du bilan n'est pas amorti, le plan financier
-doit être remis chaque année à l’Office des affaires communales et de
-l’organisation du territoire avec copie au préfet ou à la préfète. *
+doit être remis chaque année à l’Office des affaires communales et de l’organisation du territoire avec copie au préfet ou à la préfète. *
 4
 
 Le revenu annuel ordinaire des impôts au sens de l'article 74, alinéa 2 LCo 1)
@@ -906,8 +831,7 @@ Art. 66
 Plan financier assorti de mesures d'assainissement
 1
 Lorsqu'un découvert du bilan existe depuis trois ans, la commune élabore,
-conformément à l'article 75 LCo 2), un plan financier assorti de mesures
-d'assainissement qui doit être expressément désigné comme tel. *
+conformément à l'article 75 LCo2), un plan financier assorti de mesures d'assainissement qui doit être expressément désigné comme tel. *
 2
 
 Un plan financier assorti de mesures d'assainissement est réputé suffisant s'il
@@ -916,6 +840,9 @@ a
 
 indique les modalités et les mesures permettant d'amortir le découvert
 dans un délai de huit ans à compter de sa première inscription au bilan, et
+se fonde sur des postulats et prévisions réalistes.
+
+b
 
 1)
 2)
@@ -927,24 +854,18 @@ RSB 170.11
 
 16
 
-b
+3
 
-se fonde sur des postulats et prévisions réalistes.
 Le plan financier assorti de mesures d'assainissement doit être porté à la
 connaissance du parlement communal ou du corps électoral en même temps
 que le budget. *
-3
-
 4
 
-Le plan financier assorti de mesures d'assainissement doit être remis à
-l’Office des affaires communales et de l’organisation du territoire avec copie au
+Le plan financier assorti de mesures d'assainissement doit être remis à l’Office des affaires communales et de l’organisation du territoire avec copie au
 préfet ou à la préfète. *
 5
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte des prescriptions sur la présentation des mesures
-d'assainissement. *
+La Direction de l’intérieur et de la justice édicte des prescriptions sur la présentation des mesures d'assainissement. *
 
 8.2.3 Budget *
 Art. 67
@@ -954,13 +875,11 @@ Le budget est public et constitue la base du compte de résultats et du compte
 des investissements. *
 2
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte des prescriptions sur le contenu minimal du budget. *
+La Direction de l’intérieur et de la justice édicte des prescriptions sur le contenu minimal du budget. *
 Art. 68
 Arrêté
 1
-Le budget du compte de résultats et la quotité des impôts communaux
-obligatoires ou de l'impôt paroissial sont arrêtés en même temps. *
+Le budget du compte de résultats et la quotité des impôts communaux obligatoires ou de l'impôt paroissial sont arrêtés en même temps. *
 2
 
 Le budget est arrêté avant le début de l'exercice qu'il concerne. *
@@ -968,14 +887,12 @@ Le budget est arrêté avant le début de l'exercice qu'il concerne. *
 3
 
 Si ce n’est exceptionnellement pas possible, le conseil communal informe
-l’Office des affaires communales et de l’organisation du territoire de la
-procédure qu’il entend suivre et remet une copie de cette information au préfet
-ou à la préfète. *
+l’Office des affaires communales et de l’organisation du territoire de la procédure qu’il entend suivre et remet une copie de cette information au préfet ou à
+la préfète. *
 Art. 69
 Spécialité temporelle
 1
-Les dépenses décidées dans le cadre du budget sont celles de l'année
-budgétaire. *
+Les dépenses décidées dans le cadre du budget sont celles de l'année budgétaire. *
 2
 
 Un crédit budgétaire non utilisé est périmé à la clôture de l'exercice. *
@@ -1002,9 +919,8 @@ c * le compte des investissements,
 d * le tableau des flux de trésorerie et
 e * l’annexe.
 2
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques détermine les différents postes des comptes annuels et leur
-ordre. *
+La Direction de l’intérieur et de la justice détermine les différents postes des
+comptes annuels et leur ordre. *
 3
 
 Les comptes annuels sont publics. *
@@ -1026,35 +942,22 @@ que cela nuise à l'exécution des tâches publiques. *
 Art. 75
 Patrimoine administratif
 1
-Le patrimoine administratif comprend
-l'accomplissement des tâches publiques.
-
-les
-
-valeurs
-
-indispensables
-
-à
-
+Le patrimoine administratif comprend les valeurs indispensables à l'accomplissement des tâches publiques.
 Art. 75a * Subdivision de biens-fonds
 1
-Un bien-fonds peut être subdivisé entre le patrimoine administratif et le
-patrimoine financier
+Un bien-fonds peut être subdivisé entre le patrimoine administratif et le patrimoine financier
 a
 b
-
-si une répartition en propriétés par étages est possible;
-qu'il n'existe, pour l'une de ses parties, aucun lien direct avec
-l'accomplissement d'une tâche publique, et
-
-170.111
 c
 
-18
-
+si une répartition en propriétés par étages est possible;
+qu'il n'existe, pour l'une de ses parties, aucun lien direct avec l'accomplissement d'une tâche publique, et
 que la subdivision est établie sur la base du décompte des frais de
 construction ou d'après le volume des locaux et qu'elle peut être prouvée.
+
+170.111
+
+18
 
 Art. 76
 Passif
@@ -1092,18 +995,14 @@ f*
 g*
 
 les attributions aux financements spéciaux et les prélèvements sur de tels
-financements qui visent un préfinancement et reposent sur une base
-légale exclusivement communale;
+financements qui visent un préfinancement et reposent sur une base légale exclusivement communale;
 les attributions aux réserves provenant de l’enveloppe budgétaire et les
 prélèvements sur de telles réserves;
-les prélèvements sur la réserve liée à la réévaluation du patrimoine
-financier;
-les attributions à la réserve de fluctuation et les prélèvements sur cette
-réserve;
+les prélèvements sur la réserve liée à la réévaluation du patrimoine financier;
+les attributions à la réserve de fluctuation et les prélèvements sur cette réserve;
 les amortissements supplémentaires;
-les attributions au financement spécial «transfert de patrimoine
-administratif» et les prélèvements sur ce financement en application de
-l’article 85a ainsi que
+les attributions au financement spécial «transfert de patrimoine administratif» et les prélèvements sur ce financement en application de l’article
+85a ainsi que
 l’amortissement du découvert du bilan.
 
 8.2.4.4 Compte des investissements *
@@ -1112,13 +1011,7 @@ Compte des investissements
 1
 Le compte des investissements comptabilise les dépenses et les recettes qui
 créent ou augmentent le patrimoine administratif, dont la durée d'utilisation, en
-particulier pour les objets subventionnés propriété de tiers, s'étend sur
-plusieurs années. *
-
-19
-
-170.111
-
+particulier pour les objets subventionnés propriété de tiers, s'étend sur plusieurs années. *
 2
 
 Le résultat du compte des investissements modifie le patrimoine administratif.
@@ -1127,11 +1020,14 @@ Le résultat du compte des investissements modifie le patrimoine administratif.
 
 …*
 
+19
+
+170.111
+
 Art. 79a * Limites d’inscription à l’actif
 1
 Le conseil communal d’une commune municipale ou d’une commune mixte
-peut inscrire des dépenses d’investissement au compte de résultats pour
-autant qu’elles ne dépassent pas les limites d’inscription à l’actif suivantes: *
+peut inscrire des dépenses d’investissement au compte de résultats pour autant qu’elles ne dépassent pas les limites d’inscription à l’actif suivantes: *
 Nombre d'habitants et habitantes
 
 Limite d'inscription à l'actif
@@ -1194,8 +1090,7 @@ francs
 3
 
 Si le total du bilan et le total du roulement du compte de résultats au sens de
-l’alinéa 2 indiquent deux limites d’inscription à l’actif différentes, la valeur
-inférieure est déterminante.
+l’alinéa 2 indiquent deux limites d’inscription à l’actif différentes, la valeur inférieure est déterminante.
 4
 
 La limite d’inscription à l’actif au sens de l’alinéa 2 est déterminée sur la base
@@ -1218,14 +1113,12 @@ des ressources.
 
 Il présente par tranches détaillées le flux de trésorerie provenant de l’activité
 d’exploitation (compte de résultats), le flux de trésorerie provenant de l’activité
-d’investissement (compte des investissements) et le flux de trésorerie
-provenant de l’activité de financement.
+d’investissement (compte des investissements) et le flux de trésorerie provenant de l’activité de financement.
 3
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques peut prévoir des allégements pour les petites collectivités ainsi
-que pour les paroisses générales et les paroisses qui n’atteignent pas les
-valeurs prévues à l’article 64a, alinéa 2.
+La Direction de l’intérieur et de la justice peut prévoir des allégements pour
+les petites collectivités ainsi que pour les paroisses générales et les paroisses
+qui n’atteignent pas les valeurs prévues à l’article 64a, alinéa 2. *
 
 8.2.4.6 Annexe aux comptes annuels *
 Art. 80 *
@@ -1240,10 +1133,8 @@ e
 f
 g
 
-indique les règles applicables à la présentation des comptes et la
-justification des dérogations;
-énonce les principes essentiels de l’établissement du bilan et de son
-évaluation dans les cas où il existe une marge d’action;
+indique les règles applicables à la présentation des comptes et la justification des dérogations;
+énonce les principes essentiels de l’établissement du bilan et de son évaluation dans les cas où il existe une marge d’action;
 contient l’état des capitaux propres;
 contient le tableau des provisions;
 contient le tableau des participations et des garanties;
@@ -1258,8 +1149,7 @@ L’état des capitaux propres indique les causes des changements intervenus
 dans les différents postes des capitaux propres. *
 Art. 80b * Tableau des provisions
 1
-Le tableau des provisions présente les changements intervenus pour
-chacune des provisions.
+Le tableau des provisions présente les changements intervenus pour chacune des provisions.
 
 21
 
@@ -1275,13 +1165,11 @@ Le tableau des garanties présente tous les faits dont pourraient découler à
 l’avenir des engagements importants pour la commune.
 Art. 80e * Tableau des immobilisations
 1
-Le tableau des immobilisations est une synthèse de la comptabilité des
-immobilisations.
+Le tableau des immobilisations est une synthèse de la comptabilité des immobilisations.
 Art. 80f * Ordonnance de Direction
 1
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques règle les contenus des instruments mentionnés aux articles
-80a à 80e par voie d’ordonnance.
+La Direction de l’intérieur et de la justice règle les contenus des instruments
+mentionnés aux articles 80a à 80e par voie d’ordonnance. *
 Art. 80g * Vérification des comptes annuels
 1
 Le conseil communal accorde à l’organe de vérification des comptes au
@@ -1318,8 +1206,7 @@ Une réévaluation en application de l’annexe 1 a lieu *
 
 a*
 
-tous les cinq ans au moins ainsi qu’en cas de modification de la valeur
-officielle pour les biens-fonds, droits de superficie exceptés,
+tous les cinq ans au moins ainsi qu’en cas de modification de la valeur officielle pour les biens-fonds, droits de superficie exceptés,
 b * annuellement pour toutes les autres valeurs patrimoniales.
 4
 Les valeurs inscrites au bilan doivent être immédiatement rectifiées en cas de
@@ -1327,15 +1214,12 @@ dépréciation effective durable ou de perte. *
 Art. 81a * Réserve de fluctuation
 1
 La réserve de fluctuation a pour but de compenser les dépréciations résultant
-de la réévaluation périodique du patrimoine financier ou les dépréciations
-effectives durables, ainsi que les pertes du patrimoine financier, afin qu’elles
+de la réévaluation périodique du patrimoine financier ou les dépréciations effectives durables, ainsi que les pertes du patrimoine financier, afin qu’elles
 n’entraînent pas de fluctuations excessives du compte de résultats.
 2
 
-Les prélèvements sur la réserve de fluctuation ne sont admissibles que
-jusqu’à concurrence du montant de la perte résultant d’une réévaluation du
-patrimoine financier au sens de l’article 81, alinéa 3 ou d’une rectification au
-sens de l’article 81, alinéa 4.
+Les prélèvements sur la réserve de fluctuation ne sont admissibles que jusqu’à concurrence du montant de la perte résultant d’une réévaluation du patrimoine financier au sens de l’article 81, alinéa 3 ou d’une rectification au sens
+de l’article 81, alinéa 4.
 3
 
 La commune peut prévoir des attributions tenant compte des risques par voie
@@ -1353,22 +1237,19 @@ Le patrimoine administratif est amorti de manière linéaire, en fonction de la
 durée d’utilisation de chaque catégorie d’immobilisations. *
 2
 
-Les catégories d’immobilisations et les durées d’utilisation sont définies à
-l’annexe 2. *
+Les catégories d’immobilisations et les durées d’utilisation sont définies à l’annexe 2. *
 3
 
 Les valeurs inscrites au bilan doivent être immédiatement rectifiées en cas de
 dépréciation effective durable ou de perte. *
 4
 
-Les prêts et les participations ne sont amortis qu’en cas de dépréciation
-effective durable ou de perte. La rectification intervient immédiatement. *
+Les prêts et les participations ne sont amortis qu’en cas de dépréciation effective durable ou de perte. La rectification intervient immédiatement. *
 5
 
-Les prêts et les participations peuvent être revalorisés à hauteur des
-amortissements effectués précédemment et prouvés, mais jusqu’à
-concurrence du prix d’acquisition au plus, à condition que la valeur vénale soit
-au moins égale à la nouvelle valeur comptable. *
+Les prêts et les participations peuvent être revalorisés à hauteur des amortissements effectués précédemment et prouvés, mais jusqu’à concurrence du prix
+d’acquisition au plus, à condition que la valeur vénale soit au moins égale à la
+nouvelle valeur comptable. *
 
 23
 
@@ -1389,17 +1270,14 @@ En cas de découvert de son bilan, la commune ou la paroisse l’amortit avant
 de comptabiliser des amortissements supplémentaires. *
 2
 
-Les amortissements supplémentaires ne sont pas admis dans le cas des
-financements spéciaux alimentés par des émoluments. *
+Les amortissements supplémentaires ne sont pas admis dans le cas des financements spéciaux alimentés par des émoluments. *
 3
 
 Les amortissements supplémentaires doivent être inscrits au budget. *
 
 4
 
-Les amortissements supplémentaires calculés lors de la clôture qui sont
-supérieurs aux montants budgétés doivent impérativement être
-comptabilisés. *
+Les amortissements supplémentaires calculés lors de la clôture qui sont supérieurs aux montants budgétés doivent impérativement être comptabilisés. *
 Art. 85
 2 Calcul et comptabilisation *
 1
@@ -1413,16 +1291,9 @@ Les amortissements supplémentaires sont inscrits au passif du bilan, dans le
 compte ad hoc. *
 3
 
-La réserve ainsi constituée est dissoute en
-«excédent/découvert du bilan» dans la mesure où *
+La réserve ainsi constituée est dissoute en faveur du compte «excédent/découvert du bilan» dans la mesure où *
 a*
 b*
-
-faveur
-
-du
-
-compte
 
 l’exercice se solde par un excédent de charges du compte général et
 le rapport entre l’excédent du bilan d’une part, et la somme des rentrées
@@ -1432,30 +1303,23 @@ d’autre part, se situe en-deçà d’une valeur donnée.
 La formule de calcul, la valeur déterminante selon le type de commune et le
 montant maximal de la dissolution au sens de l’alinéa 3 sont fixés à l’annexe
 3. *
+Art. 85a * Transfert de patrimoine administratif
+1
+Le transfert de patrimoine administratif à un organisme responsable de l'accomplissement de tâches publiques autonome est effectué à la valeur comptable si la commune a créé cet organisme ou qu'elle participe à son capital.
 
 170.111
 
 24
 
-Art. 85a * Transfert de patrimoine administratif
-1
-Le transfert de patrimoine administratif à un organisme responsable de
-l'accomplissement de tâches publiques autonome est effectué à la valeur
-comptable si la commune a créé cet organisme ou qu'elle participe à son
-capital.
 2
 
-Si le transfert à la valeur comptable n'est pas possible pour des raisons
-d'économie d'entreprise et qu'une revalorisation s'impose, une provision est
-constituée à cet égard sous la forme d'un financement spécial intitulé «transfert
-de patrimoine administratif». Ce financement spécial ne doit pas être crédité
-d'un intérêt. *
+Si le transfert à la valeur comptable n'est pas possible pour des raisons d'économie d'entreprise et qu'une revalorisation s'impose, une provision est constituée à cet égard sous la forme d'un financement spécial intitulé «transfert de
+patrimoine administratif». Ce financement spécial ne doit pas être crédité d'un
+intérêt. *
 3
 
-Lorsque des éléments du patrimoine financés par des émoluments sont
-transférés à une valeur supérieure à la valeur comptable, un financement
-spécial intitulé «transfert de patrimoine administratif» est créé pour chaque
-type de tâche. Ce financement spécial peut être crédité d’un intérêt. *
+Lorsque des éléments du patrimoine financés par des émoluments sont transférés à une valeur supérieure à la valeur comptable, un financement spécial intitulé «transfert de patrimoine administratif» est créé pour chaque type de
+tâche. Ce financement spécial peut être crédité d’un intérêt. *
 4
 
 L’attribution aux financements spéciaux intervient au moment du transfert de
@@ -1473,44 +1337,36 @@ e*
 proportionnellement, en cas de reprise totale ou partielle de la tâche qui
 avait été transférée;
 proportionnellement, en cas de vente totale ou partielle de la participation,
-si la commune cesse entièrement ou en partie d’accomplir la tâche
-publique en question;
+si la commune cesse entièrement ou en partie d’accomplir la tâche publique en question;
 pour compenser la dépréciation d’éléments du patrimoine administratif qui
 sont à l’origine de la constitution du financement spécial;
-à raison d’une part identique pendant 16 ans de chaque attribution à un
-financement spécial au sens de l’alinéa 2, les prélèvements ne pouvant
+à raison d’une part identique pendant 16 ans de chaque attribution à un financement spécial au sens de l’alinéa 2, les prélèvements ne pouvant
 commencer que cinq ans après l’attribution, ou
-dans le cas des tâches financées par des émoluments, selon les
-prescriptions de la lettre d, les prélèvements devant toutefois avoir lieu
-uniquement en faveur des personnes assujetties aux émoluments dans
-les domaines de l’alimentation en eau, de l’assainissement et de
-l’élimination des déchets.
-
-25
-
-170.111
+dans le cas des tâches financées par des émoluments, selon les prescriptions de la lettre d, les prélèvements devant toutefois avoir lieu uniquement en faveur des personnes assujetties aux émoluments dans les domaines de l’alimentation en eau, de l’assainissement et de l’élimination
+des déchets.
 
 Art. 85b *
 
 Communes bourgeoises et autres collectivités
 soumises à l’impôt
 1
-Dans le cas des communes bourgeoises et d’autres collectivités de droit
-public soumises à l’impôt, les amortissements, les provisions, les réserves
+Dans le cas des communes bourgeoises et d’autres collectivités de droit public soumises à l’impôt, les amortissements, les provisions, les réserves
 d’amortissement et les rectifications de valeur sont régis par les prescriptions
 de la législation fiscale. *
+
+25
+
+170.111
 
 8.2.6 Financements spéciaux
 Art. 86
 Principe
 1
-Les financements spéciaux consistent en moyens financiers affectés à
-l'accomplissement d'une tâche publique déterminée.
+Les financements spéciaux consistent en moyens financiers affectés à l'accomplissement d'une tâche publique déterminée.
 2
 
 Les engagements envers les financements spéciaux et les avances octroyées
-portent intérêt. La commune peut édicter une réglementation contraire pour
-autant qu'aucune disposition spéciale du droit supérieur ne l'exclue.
+portent intérêt. La commune peut édicter une réglementation contraire pour autant qu'aucune disposition spéciale du droit supérieur ne l'exclue.
 Art. 87
 Conditions
 1
@@ -1521,8 +1377,7 @@ b
 dans le droit supérieur ou
 dans un règlement communal.
 2
-Le règlement fixe l'objet du financement spécial et la compétence pour
-effectuer les attributions et les prélèvements.
+Le règlement fixe l'objet du financement spécial et la compétence pour effectuer les attributions et les prélèvements.
 3
 
 Les financements spéciaux ne doivent pas être alimentés par des parts de
@@ -1531,20 +1386,14 @@ Art. 88
 Avances
 1
 Les avances aux financements spéciaux sont remboursées dans un délai de
-huit ans à compter de leur première inscription au bilan par les futurs
-excédents de revenus réalisés par la tâche concernée.
+huit ans à compter de leur première inscription au bilan par les futurs excédents de revenus réalisés par la tâche concernée.
 Art. 88a * Amortissement de patrimoine administratif préfinancé
 1
 Le patrimoine administratif préfinancé au moyen d’un financement spécial est
 amorti conformément à l’annexe 2.
 2
 
-Le montant de l’amortissement lié à l’objet est prélevé sur le financement
-spécial concerné.
-
-170.111
-
-26
+Le montant de l’amortissement lié à l’objet est prélevé sur le financement spécial concerné.
 
 8.2.7 Facturation des activités et prestations de la commune
 Art. 89
@@ -1556,17 +1405,21 @@ La commune fixe les principes applicables au calcul et à la perception des
 
 a
 b
-c
 
 Si un règlement est nécessaire, il précise au moins
 les activités et prestations soumises à émolument,
 le cercle des personnes assujetties et
+
+170.111
+c
+
+26
+
 les principes de calcul des émoluments.
 
 Art. 90
 
-Prestations fournies en situation de concurrence avec des
-personnes privées
+Prestations fournies en situation de concurrence avec des personnes privées
 1
 Les prestations fournies par la commune en situation de concurrence avec
 des personnes privées sont offertes sur le marché à des prix couvrant au
@@ -1578,9 +1431,8 @@ Les exceptions nécessitent une base légale dans un règlement.
 Art. 91
 Taxe sur la valeur ajoutée
 1
-En l'absence d'une réglementation de la commune, la taxe sur la valeur
-ajoutée est due, le cas échéant, en plus des émoluments, contributions et
-autres taxes fixés par la commune.
+En l'absence d'une réglementation de la commune, la taxe sur la valeur ajoutée est due, le cas échéant, en plus des émoluments, contributions et autres
+taxes fixés par la commune.
 
 8.2.8 Libéralités affectées (fondations dépendantes gérées par la
 collectivité) *
@@ -1604,37 +1456,24 @@ L'affectation des libéralités peut être modifiée lorsqu'il n'est plus possib
 poursuivre le but initial. *
 2
 
-L'affectation des libéralités est modifiée selon la volonté présumée du
-fondateur ou de la fondatrice, interprétée dans le contexte actuel. *
+L'affectation des libéralités est modifiée selon la volonté présumée du fondateur ou de la fondatrice, interprétée dans le contexte actuel. *
+3
+
+Sur proposition de la commune, l'Office des affaires communales et de l'organisation du territoire statue sur le changement d’affectation. Ce dernier est publié en application de l'article 34. *
 
 27
 
 170.111
 
-3
-
-Sur proposition de la commune, l'Office des affaires communales et de
-l'organisation du territoire statue sur le changement d’affectation. Ce dernier
-est publié en application de l'article 34. *
-
 8.2.9 Imputations internes
 Art. 94
 1
-Les imputations internes de prestations
-administratifs sont comptabilisées pour
-
-effectuées
-
-entre
-
-services
-
+Les imputations internes de prestations effectuées entre services administratifs sont comptabilisées pour
 a
 b
 
 assurer la facturation envers les tiers,
-constater le résultat économique effectif des diverses activités
-administratives,
+constater le résultat économique effectif des diverses activités administratives,
 c
 promouvoir la prise en compte des coûts et la responsabilité propre, ou
 d
@@ -1658,22 +1497,16 @@ appartiennent à la commune. *
 3
 
 Les communes peuvent intégrer à leur budget et à leurs comptes annuels les
-comptes d’entreprises communales au sens de l’article 65 LCo et d’autres
-organisations dotées de la personnalité juridique au sens de l’article 67 LCo. *
+comptes d’entreprises communales au sens de l’article 65 LCo et d’autres organisations dotées de la personnalité juridique au sens de l’article 67 LCo. *
 4
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques règle les modalités de détail de la consolidation par voie
-d’ordonnance. *
+La Direction de l’intérieur et de la justice règle les modalités de détail de la
+consolidation par voie d’ordonnance. *
 
 8.2.11 Autres registres *
 Art. 96 *
 
 …
-
-170.111
-
-28
 
 Art. 97
 Registre public *
@@ -1685,33 +1518,36 @@ b*
 les personnes agissant en son nom au sein d’organes de tiers;
 les associations dont elle est membre et les responsabilités découlant de
 sa qualité de membre;
-c * les rapports contractuels conclus en vue de l’accomplissement de tâches
+
+170.111
+
+28
+
+c*
+
+les rapports contractuels conclus en vue de l’accomplissement de tâches
 communales.
 2
 …*
 3
 
 Les inventaires et un registre des comptes collectifs sont tenus en dehors des
-comptes annuels. Les comptes collectifs ne sont pas énumérés dans le
-registre si chacun de leurs postes figure séparément au bilan. *
+comptes annuels. Les comptes collectifs ne sont pas énumérés dans le registre si chacun de leurs postes figure séparément au bilan. *
 
 8.2.12 Statistique financière
 Art. 98
 1
-L'Office des affaires communales et de l'organisation du territoire peut
-demander aux communes des données extraites de leur comptabilité à des fins
+L'Office des affaires communales et de l'organisation du territoire peut demander aux communes des données extraites de leur comptabilité à des fins
 statistiques.
 2
 
-Les résultats sont mis gratuitement à la disposition des communes qui le
-souhaitent.
+Les résultats sont mis gratuitement à la disposition des communes qui le souhaitent.
 
 8.3 Compétences financières et types de crédits
 Art. 99
 Dispositions dérogatoires des communes
 1
-Les communes peuvent déroger par voie réglementaire aux articles 100,
-alinéas 2, 3 et 4, 101, 105, 108, 109, alinéas 2 et 3, 111 et 112, alinéas 2 et 3. *
+Les communes peuvent déroger par voie réglementaire aux articles 100, alinéas 2, 3 et 4, 101, 105, 108, 109, alinéas 2 et 3, 111 et 112, alinéas 2 et 3. *
 Art. 100
 Dépenses
 1
@@ -1725,43 +1561,39 @@ Sont assimilés aux dépenses, pour déterminer la compétence,
 a*
 b
 c*
+d
+e*
+f
+g
 
-l'octroi de prêts, exception faite des immobilisations du patrimoine
-financier,
+l'octroi de prêts, exception faite des immobilisations du patrimoine financier,
 les cautionnements et la fourniture d'autres sûretés,
 la participation à des personnes morales de droit privé, exception faite
 des immobilisations du patrimoine financier,
+les actes juridiques relatifs à la propriété foncière et aux droits réels limités sur les immeubles,
+les placements immobiliers du patrimoine financier,
+l'ouverture ou l'abandon de procès ou la transmission d'un procès à un tribunal arbitral,
+la désaffectation d'éléments du patrimoine administratif, et
 
 29
 
 170.111
 
-d
-
-les actes juridiques relatifs à la propriété foncière et aux droits réels
-limités sur les immeubles,
-e * les placements immobiliers du patrimoine financier,
-f
-l'ouverture ou l'abandon de procès ou la transmission d'un procès à un
-tribunal arbitral,
-g
-la désaffectation d'éléments du patrimoine administratif, et
 h
+
 la renonciation à des recettes.
-3
 La compétence d'attribuer des tâches à des tiers est définie en fonction des
 dépenses y afférentes. *
+3
+
 4
 
-Le montant jusqu'à concurrence duquel un organe peut autoriser des
-dépenses périodiques correspond à dix pour cent du montant maximal qui
-détermine sa compétence en matière de dépenses uniques. *
+Le montant jusqu'à concurrence duquel un organe peut autoriser des dépenses périodiques correspond à dix pour cent du montant maximal qui détermine sa compétence en matière de dépenses uniques. *
 Art. 101
 Dépenses liées
 1
 Une dépense est liée si, pour ce qui est de son montant, de la date à laquelle
-elle sera engagée ou d'autres modalités, l'organe compétent ne dispose
-d'aucune liberté d'action.
+elle sera engagée ou d'autres modalités, l'organe compétent ne dispose d'aucune liberté d'action.
 2
 
 Le conseil communal décide les dépenses liées.
@@ -1769,8 +1601,7 @@ Le conseil communal décide les dépenses liées.
 3
 
 La décision portant sur le crédit d'engagement d'une dépense liée est publiée
-en application de l'article 34 si son montant est supérieur aux compétences
-financières ordinaires du conseil communal pour une dépense nouvelle.
+en application de l'article 34 si son montant est supérieur aux compétences financières ordinaires du conseil communal pour une dépense nouvelle.
 Art. 102
 Interdiction de fractionner
 1
@@ -1791,20 +1622,20 @@ valeur vénale détermine la compétence financière.
 
 Le transfert du bien est comptabilisé à la valeur comptable de ce dernier.
 
-170.111
-
-30
-
 Art. 105
 Contributions de tiers
 1
 Les contributions de tiers peuvent être soustraites de la dépense totale pour
-déterminer la compétence financière si elles sont promises de manière
-contraignante et qu'elles sont économiquement assurées.
+déterminer la compétence financière si elles sont promises de manière contraignante et qu'elles sont économiquement assurées.
 Art. 105a * Taxe sur la valeur ajoutée
 1
 Le montant des crédits et les arrêtés de compte y relatifs doivent inclure la
 taxe sur la valeur ajoutée.
+
+170.111
+
+30
+
 Art. 106
 Types de crédits
 1
@@ -1825,8 +1656,7 @@ les dépenses qui seront échues durant les exercices ultérieurs.
 Art. 108
 Crédit-cadre
 1
-Le crédit-cadre est un crédit d'engagement accordé pour plusieurs projets
-distincts présentant un lien objectif entre eux.
+Le crédit-cadre est un crédit d'engagement accordé pour plusieurs projets distincts présentant un lien objectif entre eux.
 2
 
 La décision portant sur un crédit-cadre précise l'organe compétent pour se
@@ -1834,8 +1664,7 @@ prononcer sur les projets individuels.
 Art. 109
 Arrêté de compte
 1
-Chaque crédit d'engagement destiné à un investissement fait l'objet d'un
-arrêté de compte dès que l'exécution du projet est terminée. *
+Chaque crédit d'engagement destiné à un investissement fait l'objet d'un arrêté de compte dès que l'exécution du projet est terminée. *
 2
 
 Cet arrêté de compte est porté à la connaissance de l'organe qui a décidé le
@@ -1848,25 +1677,23 @@ du parlement dans les communes qui ont institué cet organe. *
 Art. 110
 Crédit budgétaire *
 1
-Le montant attribué à un poste du compte de résultats ou du compte des
-investissements est un crédit budgétaire. *
-
-31
+Le montant attribué à un poste du compte de résultats ou du compte des investissements est un crédit budgétaire. *
 2
-
-170.111
 
 Le budget est l'addition des crédits budgétaires. *
 
 Art. 111
 Décision de dépenses
 1
-Les dépenses nouvelles uniques du compte de résultats peuvent être
-décidées conjointement avec l'approbation du budget. *
+Les dépenses nouvelles uniques du compte de résultats peuvent être décidées conjointement avec l'approbation du budget. *
 2
 
-Elles sont rendues publiques en tant que dépenses nouvelles lorsqu'elles
-ressortissent au corps électoral ou au parlement communal.
+Elles sont rendues publiques en tant que dépenses nouvelles lorsqu'elles ressortissent au corps électoral ou au parlement communal.
+
+31
+
+170.111
+
 3
 
 Si l'approbation du budget incombe au parlement, les dépenses nouvelles
@@ -1884,8 +1711,7 @@ Les crédits supplémentaires sont soumis à l'organe compétent avant que de
 nouveaux engagements financiers ne soient contractés. *
 3
 
-Si un crédit supplémentaire n'est demandé qu'une fois que la commune a
-déjà contracté des engagements, cette dernière peut faire examiner s'il y a eu
+Si un crédit supplémentaire n'est demandé qu'une fois que la commune a déjà contracté des engagements, cette dernière peut faire examiner s'il y a eu
 violation du devoir de diligence et si des mesures doivent être prises. *
 Art. 113
 Placements financiers *
@@ -1900,13 +1726,7 @@ Ils doivent être sûrs. *
 Art. 114
 1
 Le conseil communal veille à l'organisation opportune de la gestion financière
-et à l'instauration d'un système de contrôle interne efficace. La Direction de la
-justice, des affaires communales et des affaires ecclésiastiques édicte des
-prescriptions minimales en la matière. *
-
-170.111
-
-32
+et à l'instauration d'un système de contrôle interne efficace. La Direction de l’intérieur et de la justice édicte des prescriptions minimales en la matière. *
 
 8.5 Principes de nouvelle gestion publique
 Art. 115
@@ -1916,32 +1736,29 @@ La présente section s'applique aux communes administrées entièrement ou
 partiellement selon des principes de nouvelle gestion publique.
 2
 
-Les dispositions relatives aux finances s'appliquent dans la mesure où la
-présente section ne prévoit pas de dérogations. La tenue de la comptabilité
-financière et l'établissement des comptes annuels doivent en particulier
-respecter le modèle comptable applicable. *
+Les dispositions relatives aux finances s'appliquent dans la mesure où la présente section ne prévoit pas de dérogations. La tenue de la comptabilité financière et l'établissement des comptes annuels doivent en particulier respecter le
+modèle comptable applicable. *
 3
 
 Les dérogations aux dispositions relatives aux finances qui sont nécessaires
-à l'introduction de principes de nouvelle gestion publique requièrent
-l'autorisation de l'Office des affaires communales et de l'organisation du
-territoire.
+à l'introduction de principes de nouvelle gestion publique requièrent l'autorisation de l'Office des affaires communales et de l'organisation du territoire.
+
+170.111
+
+32
+
 Art. 116
 Autorisation
 1
 L'autorisation au sens de l'article 115, alinéa 3 est délivrée pour autant que la
-commune prouve avoir créé les conditions nécessaires à l'application de
-principes de nouvelle gestion publique conformément aux articles 117 à 121. *
+commune prouve avoir créé les conditions nécessaires à l'application de principes de nouvelle gestion publique conformément aux articles 117 à 121. *
 2
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte des prescriptions sur le contenu minimal de la preuve au
-sens de l'alinéa 1 et la procédure. *
+La Direction de l’intérieur et de la justice édicte des prescriptions sur le contenu minimal de la preuve au sens de l'alinéa 1 et la procédure. *
 Art. 117
 Gestion publique mettant l'accent sur les effets et les prestations *
 1
-Les tâches communales sont décrites sous forme de produits. Plusieurs
-produits peuvent être réunis en un groupe de produits. *
+Les tâches communales sont décrites sous forme de produits. Plusieurs produits peuvent être réunis en un groupe de produits. *
 2
 
 Des objectifs d'effet ou des objectifs de prestation sont fixés pour les produits
@@ -1956,18 +1773,10 @@ Enveloppe budgétaire *
 L'enveloppe budgétaire représente l'autorisation de dépenses sous forme de
 crédit budgétaire ou de crédit d'engagement. Elle contient le solde des charges
 et des revenus ou des coûts et des rentrées financières d'un produit, d'un
-groupe de produits ou de tous les groupes de produits d'une unité
-d'organisation. *
-
-33
-
-170.111
-
+groupe de produits ou de tous les groupes de produits d'une unité d'organisation. *
 2
 
-Le corps électoral ou le parlement communal décident de l'enveloppe
-budgétaire et, si le règlement le prévoit, des objectifs d'effet et des objectifs de
-prestation. *
+Le corps électoral ou le parlement communal décident de l'enveloppe budgétaire et, si le règlement le prévoit, des objectifs d'effet et des objectifs de pres tation. *
 3
 
 L'organe appelé à prendre une décision doit être informé des charges et des
@@ -1982,19 +1791,18 @@ règlement peut autoriser le report de crédits sur l'exercice suivant. *
 Art. 119
 Controlling *
 1
-La commune veille au moyen du controlling à ce que les prestations, les
-effets, ainsi que les charges et les revenus ou les coûts et les rentrées
-financières soient enregistrés et évalués. Les résultats sont portés à la
-connaissance du corps électoral ou du parlement communal. *
+La commune veille au moyen du controlling à ce que les prestations, les effets, ainsi que les charges et les revenus ou les coûts et les rentrées financières soient enregistrés et évalués. Les résultats sont portés à la connaissance du corps électoral ou du parlement communal. *
+
+33
 Art. 120 *
 
+170.111
 …
 
 Art. 121
 Examen des résultats
 1
-La commune désigne un organe chargé d'examiner les résultats de
-l'évaluation des prestations et des effets. *
+La commune désigne un organe chargé d'examiner les résultats de l'évaluation des prestations et des effets. *
 2
 
 Elle peut confier cette tâche à l'organe de vérification des comptes.
@@ -2006,11 +1814,9 @@ Organisation
 Le corps électoral ou le parlement communal élisent en qualité d'organe de
 vérification des comptes
 a
-b
-c
-
 une commission de vérification des comptes,
-un, une ou plusieurs réviseurs ou réviseuses, ou
+b * un, une ou plusieurs réviseurs ou réviseuses, ou
+c
 un organe de révision de droit privé ou de droit public.
 2
 L'organe de vérification des comptes doit être indépendant de l'administration.
@@ -2021,13 +1827,8 @@ Si la vérification des comptes est confiée à un organe de révision en vertu 
 que pour toutes les personnes qui procèdent à la vérification.
 4
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte les modalités de détail de la vérification des comptes. *
-
-170.111
-
-34
-
+La Direction de l’intérieur et de la justice édicte les modalités de détail de la
+vérification des comptes. *
 Art. 123
 Qualification *
 1
@@ -2045,13 +1846,17 @@ Lorsque le total du roulement du compte de résultats dépasse deux millions
 de francs pendant trois années consécutives, les comptes communaux doivent
 être soumis à un organe de vérification des comptes remplissant certaines
 conditions de qualification particulières. *
+
+170.111
+
+34
+
 2
 
 Un organe de vérification des comptes remplit les conditions particulières au
 sens du 1er alinéa s'il dispose, en plus des qualifications mentionnées à l'article
 123, 2e alinéa, d'une formation approfondie en matière de vérification des
-comptes communaux et qu'il possède une expérience suffisante dans le
-domaine des finances et de la comptabilité communales.
+comptes communaux et qu'il possède une expérience suffisante dans le domaine des finances et de la comptabilité communales.
 3
 
 Si la vérification des comptes est confiée à un organe composé de plusieurs
@@ -2061,8 +1866,7 @@ qualification particulières.
 
 Les organes de vérification des comptes au sens de l'article 122, 1 er alinéa,
 lettre c qui examinent des comptes communaux en application du 1 er alinéa
-doivent prouver qu'ils ont conclu une assurance responsabilité civile
-garantissant une somme appropriée.
+doivent prouver qu'ils ont conclu une assurance responsabilité civile garantissant une somme appropriée.
 Art. 125
 Tâches
 1
@@ -2079,24 +1883,15 @@ préalable.
 Art. 126
 Rapports
 1
-L'organe de vérification des comptes soumet un rapport assorti d'une
-proposition à l'organe communal compétent pour approuver les comptes
-annuels. *
-
-35
-
-170.111
-
+L'organe de vérification des comptes soumet un rapport assorti d'une proposition à l'organe communal compétent pour approuver les comptes annuels. *
 2
 
-S’il n’est pas l’organe d’approbation au sens de l’alinéa 1, le conseil
-communal doit être préalablement informé au sujet du rapport et de la
-proposition. Il peut prendre position à leur égard. *
+S’il n’est pas l’organe d’approbation au sens de l’alinéa 1, le conseil communal doit être préalablement informé au sujet du rapport et de la proposition. Il
+peut prendre position à leur égard. *
 Art. 126a * Attestation de la commune relative aux comptes annuels *
 1
 Le conseil communal et l’organe de vérification des comptes établissent
-chaque année une «attestation de la commune relative aux comptes
-annuels». *
+chaque année une «attestation de la commune relative aux comptes annuels». *
 2
 
 L’Office des affaires communales et de l’organisation du territoire examine,
@@ -2104,6 +1899,11 @@ sur la base de cette attestation, s’il doit engager une procédure portant sur
 mesures de surveillance conformément à l’article 142, et se procure en outre
 des données financières et des informations générales qui lui permettent
 d’évaluer la situation financière des communes. *
+
+35
+
+170.111
+
 3
 
 Les communes remettent l’attestation à l’Office des affaires communales et
@@ -2111,68 +1911,21 @@ de l’organisation du territoire et une copie à la préfecture compétente ava
 fin de juillet. *
 4
 
-La Direction de la justice, des affaires communales et des affaires
-ecclésiastiques édicte les modalités de détail sur le contenu de l’«attestation de
-la commune relative aux comptes annuels». *
+La Direction de l’intérieur et de la justice édicte les modalités de détail sur le
+contenu de l’«attestation de la commune relative aux comptes annuels». *
 Art. 127
 Vérification spéciale
 1
 Si la vérification des comptes n'a pas été confiée à un organe de révision au
 sens de l'article 122, 1er alinéa, lettre c, l'organe de vérification des comptes
-peut, en présence de difficultés extraordinaires, s'adjoindre des personnes
-expérimentées dans les limites des compétences financières du conseil
-communal.
+peut, en présence de difficultés extraordinaires, s'adjoindre des personnes expérimentées dans les limites des compétences financières du conseil communal.
 2
 
 L'organe de vérification des comptes reste dans tous les cas responsable de
 la révision.
 
 9…*
-Art. 128 *
-
-…
-
-Art. 129 *
-
-…
-
-Art. 130 *
-
-…
-
-Art. 131 *
-
-…
-
-Art. 132 *
-
-…
-
-170.111
-
-36
-
-Art. 133 *
-
-…
-
-Art. 134 *
-
-…
-
-Art. 135 *
-
-…
-
-Art. 136 *
-
-…
-
-Art. 137 *
-
-…
-
-Art. 138 *
+Art. 128–138 *
 
 …
 
@@ -2184,8 +1937,7 @@ La surveillance des communes incombe au préfet ou à la préfète, à moins
 que des dispositions spéciales ne l'attribuent à un autre service cantonal.
 2
 
-Le préfet ou la préfète effectue toutes les démarches et prend toutes les
-mesures nécessaires pour garantir une gestion et une administration régulières
+Le préfet ou la préfète effectue toutes les démarches et prend toutes les mesures nécessaires pour garantir une gestion et une administration régulières
 des communes.
 3
 
@@ -2194,35 +1946,31 @@ Il ou elle conseille et soutient les communes.
 Art. 140
 Obligation d'informer
 1
-Tous les services cantonaux qui accomplissent des tâches de surveillance
-informent les autres services cantonaux concernés des événements importants
+Tous les services cantonaux qui accomplissent des tâches de surveillance informent les autres services cantonaux concernés des événements importants
 et de la manière dont ils les ont traités.
 Art. 141
 Visites de contrôle
 1
 Le préfet ou la préfète se rend aussi souvent que nécessaire, mais au moins
 tous les quatre ans, dans les communes de son arrondissement administratif
-pour se rendre compte si elles sont administrées régulièrement et
-conformément au droit. *
+pour se rendre compte si elles sont administrées régulièrement et conformément au droit. *
+
+170.111
 2
-3
+
+36
 
 Il ou elle peut faire appel à des services cantonaux pour les visites.
 
-Il ou elle rapporte par écrit à la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques les résultats de sa visite.
+3
 
-37
-
-170.111
-
+Il ou elle rapporte par écrit à la Direction de l’intérieur et de la justice les résultats de sa visite. *
 Art. 142
 Surveillance financière
 1
 L’Office des affaires communales et de l’organisation du territoire soutient et
 surveille les communes en matière de gestion financière pour autant que le
-Conseil-exécutif ne soit pas compétent pour prendre des mesures de
-surveillance déterminées. *
+Conseil-exécutif ne soit pas compétent pour prendre des mesures de surveillance déterminées. *
 2
 
 Il peut en tout temps demander tous les documents nécessaires et effectuer
@@ -2231,19 +1979,15 @@ Art. 143
 Système de détection précoce *
 1
 L’Office des affaires communales et de l’organisation du territoire établit, sur
-la base du tableau des «résultats de la planification financière», un système
-interne permettant la détection précoce d’évolutions critiques des finances des
+la base du tableau des «résultats de la planification financière», un système interne permettant la détection précoce d’évolutions critiques des finances des
 communes municipales, des communes mixtes, des paroisses générales et
 des paroisses. Il informe la préfecture du résultat obtenu avec ce système. *
 2
 
-Il met à la disposition des communes, sur Internet, les indicateurs et le
-système d’évaluation afin qu’elles puissent calculer les résultats fournis par le
-système de détection précoce qui les concernent. *
+Il met à la disposition des communes, sur Internet, les indicateurs et le système d’évaluation afin qu’elles puissent calculer les résultats fournis par le système de détection précoce qui les concernent. *
 3
 
-Il soutient et conseille les communes en cas d’évolution critique de leur
-situation financière. *
+Il soutient et conseille les communes en cas d’évolution critique de leur situation financière. *
 Art. 144
 Information en cas d'annulation d'une élection ou d'un arrêté
 1
@@ -2253,25 +1997,21 @@ la commune veille à la publication immédiate de la décision préfectorale.
 11 Groupements de communes
 Art. 145
 
-Syndicats comprenant des communes de plusieurs
-arrondissements administratifs *
+Syndicats comprenant des communes de plusieurs arrondissements administratifs *
 1
-Lorsqu'un syndicat comprend des communes appartenant à plusieurs
-arrondissements administratifs, le service cantonal compétent désigne la
-préfecture compétente à l'égard du syndicat lors de l'approbation du règlement
-d'organisation. *
+Lorsqu'un syndicat comprend des communes appartenant à plusieurs arrondissements administratifs, le service cantonal compétent désigne la préfecture
+compétente à l'égard du syndicat lors de l'approbation du règlement d'organisation. *
+
+37
 
 170.111
-
-38
 
 Art. 146
 Syndicats comprenant des communes de plusieurs cantons
 1
 La création de collectivités ou d'établissements de droit public dont font partie
 des communes non seulement bernoises, mais aussi d'autres cantons, de
-même que l'affiliation à des collectivités ou établissements de ce type sont
-soumises à l'approbation cantonale au sens de l'article 56 LCo 1).
+même que l'affiliation à des collectivités ou établissements de ce type sont soumises à l'approbation cantonale au sens de l'article 56 LCo 1).
 2
 
 Les collectivités ou établissements de droit public intercantonaux sont soumis
@@ -2280,8 +2020,7 @@ plus importante de leurs activités.
 3
 
 Si la collectivité ou l'établissement de droit public est soumis au droit bernois,
-la juridiction est attribuée au canton de Berne quant aux contestations
-survenant entre
+la juridiction est attribuée au canton de Berne quant aux contestations survenant entre
 a
 b
 
@@ -2291,13 +2030,10 @@ ou entre
 c
 le groupement de communes et ses usagers.
 4
-Le droit applicable et la juridiction doivent être clairement précisés dans le
-règlement du groupement de communes.
+Le droit applicable et la juridiction doivent être clairement précisés dans le règlement du groupement de communes.
 5
 
-Le Conseil-exécutif peut, pour de justes motifs, autoriser une autre
-réglementation. Il lui incombe de régler avec les cantons voisins le statut des
-groupements de communes intercantonaux.
+Le Conseil-exécutif peut, pour de justes motifs, autoriser une autre réglementation. Il lui incombe de régler avec les cantons voisins le statut des groupements de communes intercantonaux.
 
 12 Dispositions transitoires et finales
 Art. 147
@@ -2314,8 +2050,7 @@ communes2).
 3
 
 Les organes de vérification des comptes qui entrent en fonction au 1 er janvier
-1999 ou à une date ultérieure doivent en tous les cas être habilités à la
-vérification des comptes conformément aux articles 123 et 124.
+1999 ou à une date ultérieure doivent en tous les cas être habilités à la vérification des comptes conformément aux articles 123 et 124.
 
 1)
 2)
@@ -2323,9 +2058,9 @@ vérification des comptes conformément aux articles 123 et 124.
 RSB 170.11
 RSB 170.11
 
-39
-
 170.111
+
+38
 
 Art. 148
 Découverts inscrits au bilan sous le régime de l'ancien droit
@@ -2335,9 +2070,7 @@ Le Conseil-exécutif fixe dans les plans d'assainissement au sens de l'article
 avant le 1er janvier 1999.
 2
 
-La part devant être amortie chaque année conformément au plan
-d'assainissement est inscrite comme dépense liée dans le budget et le compte
-annuel. *
+La part devant être amortie chaque année conformément au plan d'assainissement est inscrite comme dépense liée dans le budget et le compte annuel. *
 Art. 149
 Introduction du Nouveau modèle de compte
 1
@@ -2386,29 +2119,24 @@ sur les publications officielles (publication extraordinaire).
 
 RSB 170.11
 RSB 122.161
-Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l'asile et de la loi
-fédérale sur les étrangers (OiLFAE); RSB 122.201
+Abrogée par O du 14. 10. 2009 portant introduction de la loi fédérale sur l'asile et de la loi fédé rale sur les étrangers (OiLFAE); RSB 122.201
 Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1
 
-170.111
+39
 
-40
+170.111
 
 T1 Disposition transitoire de la modification du 23.02.2005 *
 Art. T1-1 *
 1
 Les dispositions relatives au contenu élargi de l'annexe au compte annuel
 (art. 80a), à l'intégration des entreprises communales (art. 95, al. 2) ainsi qu'au
-registre devant être tenu par la commune (art. 97) s'appliquent pour la
-première fois à la reddition du compte annuel de 2006.
+registre devant être tenu par la commune (art. 97) s'appliquent pour la première fois à la reddition du compte annuel de 2006.
 
 T2 Dispositions transitoires de la modification du 17.10.2012 *
 Art. T2-1 * Introduction du modèle comptable harmonisé 2 (MCH2)
 1
-Les communes municipales, les communes mixtes et les conférences
-régionales introduisent le modèle comptable harmonisé 2 (MCH2) selon la
-législation bernoise sur les communes au 1 er janvier 2016. Le budget 2016 est
-le premier à être établi en application de ces prescriptions.
+Les communes municipales, les communes mixtes et les conférences régionales introduisent le modèle comptable harmonisé 2 (MCH2) selon la législation bernoise sur les communes au 1er janvier 2016. Le budget 2016 est le premier à être établi en application de ces prescriptions.
 2
 
 Dans le cas des paroisses générales et des paroisses, la date d'introduction
@@ -2436,19 +2164,17 @@ Lors de l'octroi des autorisations, l'OACOT veille en particulier à ce que
 les communes lui communiquent périodiquement les conclusions qu'elles
 tirent de la tenue de leurs comptes selon le MCH2;
 b
-les communes prouvent qu'elles disposeront des instruments et des
-ressources nécessaires au moment de l'introduction du MCH2;
+les communes prouvent qu'elles disposeront des instruments et des ressources nécessaires au moment de l'introduction du MCH2;
 c
 des communes de différentes tailles soient prises en considération;
 d
 des communes utilisant des logiciels différents participent au projet pilote.
 3
-Les communes intéressées adressent leur demande à l'OACOT. Aucun
-émolument n'est perçu pour leur traitement.
-
-41
+Les communes intéressées adressent leur demande à l'OACOT. Aucun émolument n'est perçu pour leur traitement.
 
 170.111
+
+40
 
 Art. T2-3 * Réévaluation du patrimoine financier
 1
@@ -2461,59 +2187,36 @@ MCH2.
 2
 Réserve liée à la réévaluation du patrimoine financier et dissolution
 1.
-2.
-3.
 
-4.
-
-5.
-
-6.
-
-7.
-
-Le gain résultant de la réévaluation est attribué à la réserve liée à la
-réévaluation du patrimoine financier.
-Toute autre attribution à la réserve liée à la réévaluation du patrimoine
-financier est exclue.
-Les prélèvements sur la réserve liée à la réévaluation du patrimoine
-financier sont admis
+Le gain résultant de la réévaluation est attribué à la réserve liée à la réévaluation du patrimoine financier.
+2. Toute autre attribution à la réserve liée à la réévaluation du patrimoine financier est exclue.
+3. Les prélèvements sur la réserve liée à la réévaluation du patrimoine financier sont admis
 a
-jusqu'à concurrence du montant de la perte résultant d'une
-réévaluation du patrimoine financier au sens de l'article 81, alinéa 3
-OCo ou d'une rectification au sens de l'article 81, alinéa 4 OCo dans
-les cinq premières années suivant l'introduction du MCH2 par la
-commune;
+jusqu'à concurrence du montant de la perte résultant d'une réévaluation du patrimoine financier au sens de l'article 81, alinéa 3 OCo ou
+d'une rectification au sens de l'article 81, alinéa 4 OCo dans les cinq
+premières années suivant l'introduction du MCH2 par la commune;
 b
-dans la mesure prévue à l'article 81a, alinéa 2 OCo une fois la
-réserve de fluctuation épuisée, pour autant que la commune dispose
+dans la mesure prévue à l'article 81a, alinéa 2 OCo une fois la réserve de fluctuation épuisée, pour autant que la commune dispose
 d'un règlement au sens du chiffre 7.
-Des prélèvements sur la réserve liée à la réévaluation du patrimoine
-financier doivent obligatoirement avoir lieu en cas de vente d'éléments du
+4. Des prélèvements sur la réserve liée à la réévaluation du patrimoine financier doivent obligatoirement avoir lieu en cas de vente d'éléments du
 patrimoine financier qui avaient été revalorisés lors de l'introduction du
 MCH2.
-Après cinq ans, dix pour cent du total des immobilisations financières et
-cinq pour cent du total des immobilisations corporelles du patrimoine
-financier de la réserve liée à la réévaluation du patrimoine financier sont
+5. Après cinq ans, dix pour cent du total des immobilisations financières et
+cinq pour cent du total des immobilisations corporelles du patrimoine financier de la réserve liée à la réévaluation du patrimoine financier sont
 transférés dans la réserve de fluctuation.
-Dès la sixième année suivant l'introduction du MCH2 dans la commune, la
-réserve liée à la réévaluation du patrimoine financier est dissoute de
-manière linéaire en faveur de l'excédent du bilan dans un délai de cinq
-ans.
-Les communes peuvent prévoir par voie de règlement le maintien de la
-réserve liée à la réévaluation du patrimoine financier, ou alors sa
-dissolution sur une plus longue période que celle qui est définie au chiffre
-6.
-
-170.111
-
-42
-
+6. Dès la sixième année suivant l'introduction du MCH2 dans la commune, la
+réserve liée à la réévaluation du patrimoine financier est dissoute de manière linéaire en faveur de l'excédent du bilan dans un délai de cinq ans.
+7. Les communes peuvent prévoir par voie de règlement le maintien de la
+réserve liée à la réévaluation du patrimoine financier, ou alors sa dissolution sur une plus longue période que celle qui est définie au chiffre 6.
 3
-
 Exception: Au moment de l'introduction du MCH2, les communes bourgeoises
 et les autres collectivités de droit public soumises à l'impôt procèdent le cas
 échéant à des rectifications de valeur en application de la législation fiscale.
+
+41
+
+170.111
+
 Art. T2-4 * Evaluation et amortissement du patrimoine administratif existant
 1
 Principe
@@ -2528,8 +2231,7 @@ amortissements sont considérés comme ordinaires.
 a
 les prêts et les participations du patrimoine administratif
 b
-les éléments du patrimoine administratif qui doivent être amortis
-selon les prescriptions de la législation spéciale,
+les éléments du patrimoine administratif qui doivent être amortis selon les prescriptions de la législation spéciale,
 c
 les investissements destinés aux immobilisations en cours de
 construction et
@@ -2544,38 +2246,28 @@ Cas particuliers
 1. * Dans les domaines de l'alimentation en eau et de l'assainissement, le
 montant de l’amortissement annuel du patrimoine administratif existant au
 moment de l'introduction du MCH2 correspond à celui des attributions au
-financement spécial «maintien de la valeur» de l'année précédant
-l'introduction.
-1a * Si le montant du financement spécial «maintien de la valeur» devient
-négatif en raison de l’amortissement de nouveaux investissements,
-l’amortissement au sens de l’alinéa 1 est réduit en conséquence pour
-l’année concernée.
+financement spécial «maintien de la valeur» de l'année précédant l'introduction.
+1a * Si le montant du financement spécial «maintien de la valeur» devient négatif en raison de l’amortissement de nouveaux investissements, l’amortissement au sens de l’alinéa 1 est réduit en conséquence pour l’année
+concernée.
 2. Les décisions accordant des dérogations au taux d'amortissement selon
-l'ancien droit qui ne sont pas encore caduques au moment de
-l'introduction du MCH2 restent valables.
+l'ancien droit qui ne sont pas encore caduques au moment de l'introduction du MCH2 restent valables.
 3. Le maintien de la validité des dérogations ne s'applique qu'au patrimoine
 administratif existant au moment de l'introduction du MCH2 et visé par la
 décision.
-
-43
+3
+Exception: Les communes bourgeoises et les autres collectivités de droit public soumises à l'impôt amortissent le patrimoine administratif existant en application de la législation fiscale.
 
 170.111
-
-3
-
-Exception: Les communes bourgeoises et les autres collectivités de droit
-public soumises à l'impôt amortissent le patrimoine administratif existant en
-application de la législation fiscale.
-
 Berne, 16 décembre 1998
 
+42
 Au nom du Conseil-exécutif,
 le président: Annoni
 le chancelier: Nuspliger
 
-170.111
+43
 
-44
+170.111
 
 Tableau des modifications par date de décision
 Décision
@@ -2621,8 +2313,7 @@ Décision
 23.02.2005
 23.02.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1999
 01.01.2001
 01.09.2003
@@ -2797,7 +2488,7 @@ modifié
 05-22
 05-22
 
-45
+170.111
 Décision
 23.02.2005
 23.02.2005
@@ -2844,9 +2535,8 @@ Décision
 04.11.2009
 04.11.2009
 
-170.111
-Entrée en
-vigueur
+44
+Entrée en vigueur
 01.05.2005
 01.05.2005
 01.05.2005
@@ -3033,7 +2723,7 @@ abrogé
 09-137
 09-137
 
-170.111
+45
 Décision
 04.11.2009
 04.11.2009
@@ -3080,9 +2770,8 @@ Décision
 17.10.2012
 17.10.2012
 
-46
-Entrée en
-vigueur
+170.111
+Entrée en vigueur
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3269,7 +2958,7 @@ introduit
 12-94
 12-94
 
-47
+170.111
 Décision
 17.10.2012
 17.10.2012
@@ -3316,9 +3005,8 @@ Décision
 17.10.2012
 17.10.2012
 
-170.111
-Entrée en
-vigueur
+46
+Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3458,6 +3146,241 @@ modifié
 abrogé
 titre modifié
 modifié
+modifié
+
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+12-94
+
+47
+Décision
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+
+170.111
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 78 al. 3
+Art. 78 al. 4
+Titre 8.2.4.4
+Art. 79 al. 3
+Art. 79a
+Titre 8.2.4.5
+Art. 79b
+Titre 8.2.4.6
+Art. 80
+Art. 80
+Art. 80a
+Art. 80a al. 1
+Art. 80b
+Art. 80c
+Art. 80d
+Art. 80e
+Art. 80f
+Art. 80g
+Titre 8.2.5
+Art. 80h
+Titre 8.2.5a
+Art. 81 al. 1
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 81 al. 3, a
+Art. 81 al. 3, b
+Art. 81 al. 4
+Art. 81a
+Art. 82 al. 1
+Art. 83
+Art. 83 al. 1
+Art. 83 al. 2
+Art. 83 al. 3
+Art. 83 al. 4
+Art. 83 al. 5
+Art. 84
+Art. 84 al. 1
+Art. 84 al. 1, a
+Art. 84 al. 1, b
+Art. 84 al. 2
+Art. 84 al. 3
+Art. 84 al. 4
+Art. 85
+Art. 85 al. 1
+
+introduit
+introduit
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+modifié
+titre modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+titre modifié
 modifié
 
 12-94
@@ -3553,8 +3476,7 @@ Décision
 17.10.2012
 
 48
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
@@ -3606,94 +3528,94 @@ Modification
 
 Référence ROB
 
-Art. 78 al. 3
-Art. 78 al. 4
-Titre 8.2.4.4
-Art. 79 al. 3
-Art. 79a
-Titre 8.2.4.5
-Art. 79b
-Titre 8.2.4.6
-Art. 80
-Art. 80
-Art. 80a
-Art. 80a al. 1
-Art. 80b
-Art. 80c
-Art. 80d
-Art. 80e
-Art. 80f
-Art. 80g
-Titre 8.2.5
-Art. 80h
-Titre 8.2.5a
-Art. 81 al. 1
-Art. 81 al. 2
-Art. 81 al. 3
-Art. 81 al. 3, a
-Art. 81 al. 3, b
-Art. 81 al. 4
-Art. 81a
-Art. 82 al. 1
-Art. 83
-Art. 83 al. 1
-Art. 83 al. 2
-Art. 83 al. 3
-Art. 83 al. 4
-Art. 83 al. 5
-Art. 84
-Art. 84 al. 1
-Art. 84 al. 1, a
-Art. 84 al. 1, b
-Art. 84 al. 2
-Art. 84 al. 3
-Art. 84 al. 4
-Art. 85
-Art. 85 al. 1
+Art. 85 al. 2
+Art. 85 al. 3
+Art. 85a al. 2
+Art. 85a al. 3
+Art. 85a al. 4
+Art. 85a al. 5
+Art. 85a al. 5, a
+Art. 85a al. 5, b
+Art. 85a al. 5, c
+Art. 85a al. 5, d
+Art. 85a al. 5, e
+Art. 85b al. 1
+Art. 88a
+Titre 8.2.8
+Art. 92 al. 1
+Art. 92 al. 2
+Art. 92 al. 3
+Art. 93
+Art. 93 al. 1
+Art. 93 al. 2
+Art. 93 al. 3
+Art. 94 al. 2
+Titre 8.2.10
+Art. 95
+Art. 95 al. 2
+Art. 95 al. 3
+Art. 95 al. 4
+Titre 8.2.11
+Art. 97
+Art. 97 al. 1
+Art. 97 al. 1, a
+Art. 97 al. 1, b
+Art. 97 al. 1, c
+Art. 97 al. 2
+Art. 97 al. 3
+Art. 100 al. 1
+Art. 100 al. 2, a
+Art. 100 al. 2, c
+Art. 106 al. 1
+Art. 107 al. 1, b
+Art. 110
+Art. 110 al. 1
+Art. 110 al. 2
+Art. 111 al. 1
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 abrogé
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
-introduit
+modifié
 modifié
 titre modifié
 modifié
 modifié
-introduit
-introduit
-introduit
-titre modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-titre modifié
 modifié
 
 12-94
@@ -3767,266 +3689,29 @@ Décision
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.10.2013
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
 
 170.111
-Entrée en
-vigueur
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 85 al. 2
-Art. 85 al. 3
-Art. 85a al. 2
-Art. 85a al. 3
-Art. 85a al. 4
-Art. 85a al. 5
-Art. 85a al. 5, a
-Art. 85a al. 5, b
-Art. 85a al. 5, c
-Art. 85a al. 5, d
-Art. 85a al. 5, e
-Art. 85b al. 1
-Art. 88a
-Titre 8.2.8
-Art. 92 al. 1
-Art. 92 al. 2
-Art. 92 al. 3
-Art. 93
-Art. 93 al. 1
-Art. 93 al. 2
-Art. 93 al. 3
-Art. 94 al. 2
-Titre 8.2.10
-Art. 95
-Art. 95 al. 2
-Art. 95 al. 3
-Art. 95 al. 4
-Titre 8.2.11
-Art. 97
-Art. 97 al. 1
-Art. 97 al. 1, a
-Art. 97 al. 1, b
-Art. 97 al. 1, c
-Art. 97 al. 2
-Art. 97 al. 3
-Art. 100 al. 1
-Art. 100 al. 2, a
-Art. 100 al. 2, c
-Art. 106 al. 1
-Art. 107 al. 1, b
-Art. 110
-Art. 110 al. 1
-Art. 110 al. 2
-Art. 111 al. 1
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-
-170.111
-Décision
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.10.2013
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-
-50
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4213,10 +3898,10 @@ modifié
 16-026
 16-026
 
-51
+170.111
 Décision
 
-170.111
+50
 Elément
 
 Modification
@@ -4259,8 +3944,7 @@ Référence ROB
 16.03.2016
 16.03.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.05.2016
 01.05.2016
 01.05.2016
@@ -4371,12 +4055,30 @@ Annexe 1
 
 16.03.2016
 16.03.2016
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 01.05.2016
 01.05.2016
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Annexe 2
 Annexe 3
+Art. 3 al. 2
+Art. 60 al. 2
+Art. 64 al. 5
+Art. 66 al. 1
+Art. 66 al. 5
+Art. 67 al. 2
 
 modifié
 introduit
@@ -4416,9 +4118,91 @@ Titre et contenu
 modifiés
 Contenu modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 16-026
 16-026
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+
+51
+Décision
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
+
+170.111
+Entrée en vigueur
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 71 al. 2
+Art. 79b al. 3
+Art. 80f al. 1
+Art. 95 al. 4
+Art. 114 al. 1
+Art. 116 al. 2
+Art. 122 al. 1, b
+Art. 122 al. 4
+Art. 126a al. 4
+Art. 141 al. 3
+Annexe 2
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+Contenu modifié
+
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
+20-091
 
 170.111
 
@@ -4443,6 +4227,7 @@ Art. 2 al. 4
 Art. 3
 Art. 3 al. 1
 Art. 3 al. 1
+Art. 3 al. 2
 Art. 3 al. 2
 Art. 3 al. 3
 Art. 3 al. 3
@@ -4469,7 +4254,6 @@ Art. 57 al. 2, d
 Art. 57 al. 2, e
 Art. 57 al. 2, f
 Art. 57 al. 2, g
-Art. 57 al. 2, h
 
 16.12.1998
 17.10.2012
@@ -4486,6 +4270,7 @@ Art. 57 al. 2, h
 23.02.2005
 16.10.2013
 16.10.2013
+02.09.2020
 23.02.2005
 16.10.2013
 14.10.2009
@@ -4511,10 +4296,8 @@ Art. 57 al. 2, h
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.1999
 01.01.2013
 01.01.2014
@@ -4530,6 +4313,7 @@ vigueur
 01.05.2005
 01.01.2014
 01.01.2014
+01.11.2020
 01.05.2005
 01.01.2014
 01.01.2010
@@ -4549,7 +4333,6 @@ vigueur
 01.01.2011
 01.01.2007
 01.01.2011
-01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -4581,6 +4364,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 modifié
 modifié
@@ -4600,7 +4384,6 @@ modifié
 modifié
 modifié
 modifié
-introduit
 introduit
 
 99-7
@@ -4618,6 +4401,7 @@ introduit
 05-22
 13-82
 13-82
+20-091
 05-22
 13-82
 09-119
@@ -4643,7 +4427,6 @@ introduit
 12-94
 12-94
 12-94
-12-94
 
 53
 
@@ -4653,6 +4436,7 @@ Elément
 
 Décision
 
+Art. 57 al. 2, h
 Art. 59
 Art. 59
 Art. 59 al. 1
@@ -4671,6 +4455,7 @@ Art. 60 al. 1
 Art. 60 al. 1
 Art. 60 al. 2
 Art. 60 al. 2
+Art. 60 al. 2
 Art. 60 al. 4
 Art. 60 al. 4
 Art. 61 al. 1
@@ -4682,6 +4467,7 @@ Art. 64 al. 1
 Art. 64 al. 2
 Art. 64 al. 4
 Art. 64 al. 5
+Art. 64 al. 5
 Art. 64a
 Art. 64a al. 2
 Art. 64a al. 2
@@ -4692,12 +4478,10 @@ Art. 65 al. 3
 Art. 65 al. 4
 Art. 65 al. 4, d
 Art. 66 al. 1
+Art. 66 al. 1
 Art. 66 al. 3
-Art. 66 al. 4
-Art. 66 al. 5
-Titre 8.2.3
-Art. 67 al. 1
 
+17.10.2012
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4716,6 +4500,7 @@ Art. 67 al. 1
 17.10.2012
 23.02.2005
 17.10.2012
+02.09.2020
 23.02.2005
 17.10.2012
 23.02.2005
@@ -4727,6 +4512,7 @@ Art. 67 al. 1
 25.08.2010
 23.02.2005
 23.02.2005
+02.09.2020
 23.02.2005
 17.10.2012
 16.03.2016
@@ -4737,14 +4523,11 @@ Art. 67 al. 1
 23.02.2005
 17.10.2012
 23.02.2005
+02.09.2020
 17.10.2012
-14.10.2009
-23.02.2005
-17.10.2012
-23.02.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2013
 01.05.2005
 01.01.2013
 01.01.2013
@@ -4763,6 +4546,7 @@ vigueur
 01.01.2013
 01.05.2005
 01.01.2013
+01.11.2020
 01.05.2005
 01.01.2013
 01.05.2005
@@ -4774,6 +4558,7 @@ vigueur
 01.11.2010
 01.05.2005
 01.05.2005
+01.11.2020
 01.05.2005
 01.01.2013
 01.05.2016
@@ -4784,16 +4569,14 @@ vigueur
 01.05.2005
 01.01.2013
 01.05.2005
+01.11.2020
 01.01.2013
-01.01.2010
-01.05.2005
-01.01.2013
-01.05.2005
 
 Modification
 
 Référence ROB
 
+introduit
 titre modifié
 titre modifié
 modifié
@@ -4812,18 +4595,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 introduit
-introduit
-introduit
-introduit
+modifié
 modifié
 modifié
 modifié
@@ -4831,14 +4605,23 @@ modifié
 modifié
 modifié
 introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+modifié
 modifié
 modifié
 
+12-94
 05-22
 12-94
 12-94
@@ -4857,6 +4640,7 @@ modifié
 12-94
 05-22
 12-94
+20-091
 05-22
 12-94
 05-22
@@ -4868,6 +4652,7 @@ modifié
 10-68
 05-22
 05-22
+20-091
 05-22
 12-94
 16-026
@@ -4878,11 +4663,8 @@ modifié
 05-22
 12-94
 05-22
+20-091
 12-94
-09-119
-05-22
-12-94
-05-22
 
 170.111
 
@@ -4892,7 +4674,13 @@ Elément
 
 Décision
 
+Art. 66 al. 4
+Art. 66 al. 5
+Art. 66 al. 5
+Titre 8.2.3
 Art. 67 al. 1
+Art. 67 al. 1
+Art. 67 al. 2
 Art. 67 al. 2
 Art. 67 al. 2
 Art. 68 al. 1
@@ -4916,6 +4704,7 @@ Art. 71 al. 1, d
 Art. 71 al. 1, e
 Art. 71 al. 2
 Art. 71 al. 2
+Art. 71 al. 2
 Art. 71 al. 3
 Art. 71 al. 3
 Titre 8.2.4.2
@@ -4929,17 +4718,16 @@ Art. 77
 Art. 78
 Art. 78 al. 1
 Art. 78 al. 2
-Art. 78 al. 3
-Art. 78 al. 4
-Art. 78 al. 4, e
-Art. 78 al. 4, f
-Art. 78 al. 4, g
-Titre 8.2.4.4
-Art. 79 al. 1
 
+14.10.2009
+23.02.2005
+02.09.2020
 17.10.2012
 23.02.2005
 17.10.2012
+23.02.2005
+17.10.2012
+02.09.2020
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4961,6 +4749,7 @@ Art. 79 al. 1
 17.10.2012
 23.02.2005
 17.10.2012
+02.09.2020
 23.02.2005
 17.10.2012
 17.10.2012
@@ -4974,19 +4763,17 @@ Art. 79 al. 1
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-16.03.2016
-16.03.2016
-17.10.2012
-23.02.2005
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2010
+01.05.2005
+01.11.2020
 01.01.2013
 01.05.2005
 01.01.2013
+01.05.2005
+01.01.2013
+01.11.2020
 01.05.2005
 01.01.2013
 01.01.2013
@@ -5008,6 +4795,7 @@ vigueur
 01.01.2013
 01.05.2005
 01.01.2013
+01.11.2020
 01.05.2005
 01.01.2013
 01.01.2013
@@ -5021,13 +4809,6 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2005
 
 Modification
 
@@ -5039,6 +4820,12 @@ modifié
 modifié
 modifié
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5056,6 +4843,7 @@ introduit
 modifié
 introduit
 introduit
+modifié
 modifié
 introduit
 modifié
@@ -5070,17 +4858,16 @@ abrogé
 titre modifié
 modifié
 modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
 
+09-119
+05-22
+20-091
 12-94
 05-22
 12-94
+05-22
+12-94
+20-091
 05-22
 12-94
 12-94
@@ -5102,6 +4889,7 @@ modifié
 12-94
 05-22
 12-94
+20-091
 05-22
 12-94
 12-94
@@ -5115,13 +4903,6 @@ modifié
 12-94
 12-94
 12-94
-12-94
-12-94
-16-026
-16-026
-16-026
-12-94
-05-22
 
 55
 
@@ -5131,11 +4912,19 @@ Elément
 
 Décision
 
+Art. 78 al. 3
+Art. 78 al. 4
+Art. 78 al. 4, e
+Art. 78 al. 4, f
+Art. 78 al. 4, g
+Titre 8.2.4.4
+Art. 79 al. 1
 Art. 79 al. 3
 Art. 79a
 Art. 79a al. 1
 Titre 8.2.4.5
 Art. 79b
+Art. 79b al. 3
 Titre 8.2.4.6
 Art. 80
 Art. 80
@@ -5147,6 +4936,7 @@ Art. 80c
 Art. 80d
 Art. 80e
 Art. 80f
+Art. 80f al. 1
 Art. 80g
 Titre 8.2.5
 Art. 80h
@@ -5166,21 +4956,20 @@ Art. 83
 Art. 83 al. 1
 Art. 83 al. 2
 Art. 83 al. 3
-Art. 83 al. 4
-Art. 83 al. 5
-Art. 83 al. 5
-Art. 84
-Art. 84 al. 1
-Art. 84 al. 1
-Art. 84 al. 1
-Art. 84 al. 1, a
-Art. 84 al. 1, b
 
 17.10.2012
 17.10.2012
 16.03.2016
+16.03.2016
+16.03.2016
+17.10.2012
+23.02.2005
 17.10.2012
 17.10.2012
+16.03.2016
+17.10.2012
+17.10.2012
+02.09.2020
 17.10.2012
 17.10.2012
 17.10.2012
@@ -5192,6 +4981,7 @@ Art. 84 al. 1, b
 17.10.2012
 17.10.2012
 17.10.2012
+02.09.2020
 17.10.2012
 17.10.2012
 17.10.2012
@@ -5209,25 +4999,23 @@ Art. 84 al. 1, b
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-23.02.2005
-17.10.2012
-16.03.2016
 17.10.2012
 17.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2005
 01.01.2013
 01.01.2013
 01.05.2016
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5239,6 +5027,7 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
+01.11.2020
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5256,15 +5045,6 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2016
 01.01.2013
 01.01.2013
 
@@ -5272,56 +5052,64 @@ Modification
 
 Référence ROB
 
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
 abrogé
 introduit
 modifié
 introduit
 introduit
-introduit
 modifié
-titre modifié
 introduit
 titre modifié
 modifié
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-introduit
-modifié
 titre modifié
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
 modifié
 introduit
 introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
 introduit
 modifié
 titre modifié
 modifié
 modifié
-modifié
-introduit
 introduit
 
 12-94
 12-94
 16-026
+16-026
+16-026
+12-94
+05-22
 12-94
 12-94
+16-026
+12-94
+12-94
+20-091
 12-94
 12-94
 12-94
@@ -5333,6 +5121,7 @@ introduit
 12-94
 12-94
 12-94
+20-091
 12-94
 12-94
 12-94
@@ -5350,15 +5139,6 @@ introduit
 12-94
 12-94
 12-94
-12-94
-12-94
-12-94
-12-94
-16-026
-12-94
-05-22
-12-94
-16-026
 12-94
 12-94
 
@@ -5370,6 +5150,15 @@ Elément
 
 Décision
 
+Art. 83 al. 4
+Art. 83 al. 5
+Art. 83 al. 5
+Art. 84
+Art. 84 al. 1
+Art. 84 al. 1
+Art. 84 al. 1
+Art. 84 al. 1, a
+Art. 84 al. 1, b
 Art. 84 al. 1a
 Art. 84 al. 2
 Art. 84 al. 3
@@ -5405,16 +5194,16 @@ Art. 92 al. 2
 Art. 92 al. 3
 Art. 93
 Art. 93 al. 1
-Art. 93 al. 2
-Art. 93 al. 3
-Art. 94 al. 2
-Art. 94 al. 2
-Titre 8.2.10
-Art. 95
-Art. 95
-Art. 95 al. 2
-Art. 95 al. 2
 
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+23.02.2005
+17.10.2012
+16.03.2016
+17.10.2012
+17.10.2012
 16.03.2016
 17.10.2012
 17.10.2012
@@ -5450,18 +5239,17 @@ Art. 95 al. 2
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-23.02.2005
-17.10.2012
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2016
+01.01.2013
+01.01.2013
 01.05.2016
 01.01.2013
 01.01.2013
@@ -5497,21 +5285,21 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2005
-01.01.2013
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
 modifié
 modifié
 introduit
@@ -5545,17 +5333,17 @@ modifié
 modifié
 modifié
 titre modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-titre modifié
-titre modifié
-modifié
 modifié
 
+12-94
+12-94
+16-026
+12-94
+05-22
+12-94
+16-026
+12-94
+12-94
 16-026
 12-94
 12-94
@@ -5591,15 +5379,6 @@ modifié
 12-94
 12-94
 12-94
-12-94
-12-94
-05-22
-12-94
-12-94
-12-94
-16-026
-05-22
-12-94
 
 57
 
@@ -5609,8 +5388,18 @@ Elément
 
 Décision
 
+Art. 93 al. 2
+Art. 93 al. 3
+Art. 94 al. 2
+Art. 94 al. 2
+Titre 8.2.10
+Art. 95
+Art. 95
+Art. 95 al. 2
+Art. 95 al. 2
 Art. 95 al. 3
 Art. 95 al. 3
+Art. 95 al. 4
 Art. 95 al. 4
 Titre 8.2.11
 Art. 96
@@ -5643,6 +5432,200 @@ Art. 109 al. 2
 Art. 109 al. 3
 Art. 110
 Art. 110 al. 1
+
+17.10.2012
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+02.09.2020
+17.10.2012
+23.02.2005
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+23.02.2005
+17.10.2012
+23.02.2005
+17.10.2012
+16.03.2016
+23.02.2005
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+23.02.2005
+23.02.2005
+23.02.2005
+17.10.2012
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+16.03.2016
+17.10.2012
+17.10.2012
+
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.11.2020
+01.01.2013
+01.05.2005
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2005
+01.01.2013
+01.05.2016
+01.05.2005
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2005
+01.05.2005
+01.05.2005
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.01.2013
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+
+12-94
+12-94
+05-22
+12-94
+12-94
+12-94
+16-026
+05-22
+12-94
+05-22
+12-94
+12-94
+20-091
+12-94
+05-22
+05-22
+12-94
+05-22
+12-94
+12-94
+12-94
+12-94
+05-22
+12-94
+05-22
+12-94
+16-026
+05-22
+10-68
+12-94
+12-94
+12-94
+16-026
+05-22
+05-22
+05-22
+12-94
+12-94
+16-026
+16-026
+16-026
+16-026
+12-94
+12-94
+
+170.111
+
+58
+
+Elément
+
+Décision
+
 Art. 110 al. 2
 Art. 111 al. 1
 Art. 111 al. 3
@@ -5653,210 +5636,17 @@ Art. 112 al. 2
 Art. 112 al. 3
 Art. 113
 Art. 113
-
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-23.02.2005
-17.10.2012
-23.02.2005
-17.10.2012
-16.03.2016
-23.02.2005
-25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-23.02.2005
-23.02.2005
-23.02.2005
-17.10.2012
-17.10.2012
-16.03.2016
-16.03.2016
-16.03.2016
-16.03.2016
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-25.08.2010
-17.10.2012
-17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-
-Entrée en
-vigueur
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2005
-01.01.2013
-01.05.2016
-01.05.2005
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2005
-01.05.2005
-01.05.2005
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.11.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-
-Modification
-
-Référence ROB
-
-introduit
-modifié
-introduit
-modifié
-abrogé
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-titre modifié
-
-05-22
-12-94
-12-94
-12-94
-05-22
-05-22
-12-94
-05-22
-12-94
-12-94
-12-94
-12-94
-05-22
-12-94
-05-22
-12-94
-16-026
-05-22
-10-68
-12-94
-12-94
-12-94
-16-026
-05-22
-05-22
-05-22
-12-94
-12-94
-16-026
-16-026
-16-026
-16-026
-12-94
-12-94
-12-94
-12-94
-12-94
-12-94
-10-68
-12-94
-12-94
-12-94
-12-94
-16-026
-
-170.111
-
-58
-
-Elément
-
-Décision
-
 Art. 113 al. 1
 Art. 113 al. 1
 Art. 113 al. 2
 Art. 113 al. 2
 Art. 114 al. 1
+Art. 114 al. 1
 Art. 115 al. 2
 Art. 115 al. 2
 Art. 116 al. 1
 Art. 116 al. 1
+Art. 116 al. 2
 Art. 116 al. 2
 Art. 117
 Art. 117 al. 1
@@ -5872,12 +5662,208 @@ Art. 119
 Art. 119 al. 1
 Art. 120
 Art. 121 al. 1
+Art. 122 al. 1, b
+Art. 122 al. 4
 Art. 122 al. 4
 Art. 123
 Art. 123 al. 1
 Art. 123 al. 2
 Art. 123 al. 2
 Art. 124 al. 1
+
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+25.08.2010
+17.10.2012
+17.10.2012
+17.10.2012
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+23.02.2005
+02.09.2020
+25.06.2003
+17.10.2012
+25.06.2003
+23.02.2005
+23.02.2005
+02.09.2020
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+17.10.2012
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+25.06.2003
+02.09.2020
+23.02.2005
+02.09.2020
+16.03.2016
+16.03.2016
+17.10.2012
+16.03.2016
+17.10.2012
+
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.11.2010
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2005
+01.11.2020
+01.09.2003
+01.01.2013
+01.09.2003
+01.05.2005
+01.05.2005
+01.11.2020
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.01.2013
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.09.2003
+01.11.2020
+01.05.2005
+01.11.2020
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
+01.01.2013
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+
+12-94
+12-94
+12-94
+12-94
+10-68
+12-94
+12-94
+12-94
+12-94
+16-026
+12-94
+16-026
+12-94
+16-026
+05-22
+20-091
+03-70
+12-94
+03-70
+05-22
+05-22
+20-091
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+12-94
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+03-70
+20-091
+05-22
+20-091
+16-026
+16-026
+12-94
+16-026
+12-94
+
+59
+
+170.111
+
+Elément
+
+Décision
+
 Art. 125 al. 1
 Art. 125 al. 3
 Art. 126 al. 1
@@ -5891,202 +5877,8 @@ Art. 126a al. 2
 Art. 126a al. 3
 Art. 126a al. 4
 Art. 126a al. 4
+Art. 126a al. 4
 Titre 9
-
-17.10.2012
-16.03.2016
-17.10.2012
-16.03.2016
-23.02.2005
-25.06.2003
-17.10.2012
-25.06.2003
-23.02.2005
-23.02.2005
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-17.10.2012
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-23.02.2005
-16.03.2016
-16.03.2016
-17.10.2012
-16.03.2016
-17.10.2012
-17.10.2012
-16.03.2016
-17.10.2012
-25.08.2010
-25.08.2010
-17.10.2012
-16.03.2016
-17.10.2012
-16.03.2016
-16.03.2016
-16.03.2016
-17.10.2012
-16.03.2016
-04.11.2009
-
-Entrée en
-vigueur
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2005
-01.09.2003
-01.01.2013
-01.09.2003
-01.05.2005
-01.05.2005
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.01.2013
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.09.2003
-01.05.2005
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2013
-01.01.2013
-01.05.2016
-01.01.2013
-01.11.2010
-01.11.2010
-01.01.2013
-01.05.2016
-01.01.2013
-01.05.2016
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-01.01.2010
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-titre modifié
-modifié
-abrogé
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-introduit
-titre modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-
-12-94
-16-026
-12-94
-16-026
-05-22
-03-70
-12-94
-03-70
-05-22
-05-22
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-12-94
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-03-70
-05-22
-16-026
-16-026
-12-94
-16-026
-12-94
-12-94
-16-026
-12-94
-10-68
-10-68
-12-94
-16-026
-12-94
-16-026
-16-026
-16-026
-12-94
-16-026
-09-137
-
-59
-
-170.111
-
-Elément
-
-Décision
-
 Art. 128
 Art. 129
 Art. 130
@@ -6100,6 +5892,7 @@ Art. 136
 Art. 137
 Art. 138
 Art. 141 al. 1
+Art. 141 al. 3
 Art. 142 al. 1
 Art. 143
 Art. 143 al. 1
@@ -6115,13 +5908,22 @@ Art. T1-1
 Titre T2
 Art. T2-1
 Art. T2-2
-Art. T2-3
-Art. T2-4
-Art. T2-4 al. 2, 1.
-Art. T2-4 al. 2, 1a
-Annexe 1
-Annexe 1
 
+17.10.2012
+16.03.2016
+17.10.2012
+25.08.2010
+25.08.2010
+17.10.2012
+16.03.2016
+17.10.2012
+16.03.2016
+16.03.2016
+16.03.2016
+17.10.2012
+16.03.2016
+02.09.2020
+04.11.2009
 04.11.2009
 04.11.2009
 25.10.2000
@@ -6135,6 +5937,7 @@ Annexe 1
 04.11.2009
 04.11.2009
 14.10.2009
+02.09.2020
 25.08.2010
 25.08.2010
 23.02.2005
@@ -6150,15 +5953,23 @@ Annexe 1
 17.10.2012
 17.10.2012
 17.10.2012
-17.10.2012
-17.10.2012
-16.03.2016
-16.03.2016
-17.10.2012
-16.03.2016
 
-Entrée en
-vigueur
+Entrée en vigueur
+01.01.2013
+01.05.2016
+01.01.2013
+01.11.2010
+01.11.2010
+01.01.2013
+01.05.2016
+01.01.2013
+01.05.2016
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
+01.11.2020
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2001
@@ -6172,6 +5983,7 @@ vigueur
 01.01.2010
 01.01.2010
 01.01.2010
+01.11.2020
 01.11.2010
 01.11.2010
 01.05.2005
@@ -6187,29 +5999,26 @@ vigueur
 01.01.2013
 01.01.2013
 01.01.2013
-01.01.2013
-01.01.2013
-01.05.2016
-01.05.2016
-01.01.2013
-01.05.2016
-
-Annexe 2
-Annexe 2
-Annexe 3
-
-17.10.2012
-16.03.2016
-16.03.2016
-
-01.01.2013
-01.05.2016
-01.05.2016
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+modifié
+modifié
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 modifié
@@ -6222,6 +6031,7 @@ abrogé
 abrogé
 abrogé
 abrogé
+modifié
 modifié
 modifié
 titre modifié
@@ -6237,18 +6047,23 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-Titre et contenu
-modifiés
-introduit
-Contenu modifié
 introduit
 
+12-94
+16-026
+12-94
+10-68
+10-68
+12-94
+16-026
+12-94
+16-026
+16-026
+16-026
+12-94
+16-026
+20-091
+09-137
 09-137
 09-137
 00-113
@@ -6262,6 +6077,7 @@ introduit
 09-137
 09-137
 09-119
+20-091
 10-68
 10-68
 05-22
@@ -6277,6 +6093,68 @@ introduit
 12-94
 12-94
 12-94
+
+170.111
+
+60
+
+Elément
+
+Décision
+
+Art. T2-3
+Art. T2-4
+Art. T2-4 al. 2, 1.
+Art. T2-4 al. 2, 1a
+Annexe 1
+Annexe 1
+
+17.10.2012
+17.10.2012
+16.03.2016
+16.03.2016
+17.10.2012
+16.03.2016
+
+Entrée en vigueur
+01.01.2013
+01.01.2013
+01.05.2016
+01.05.2016
+01.01.2013
+01.05.2016
+
+Annexe 2
+Annexe 2
+Annexe 2
+Annexe 3
+
+17.10.2012
+16.03.2016
+02.09.2020
+16.03.2016
+
+01.01.2013
+01.05.2016
+01.11.2020
+01.05.2016
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+modifié
+introduit
+introduit
+Titre et contenu
+modifiés
+introduit
+Contenu modifié
+Contenu modifié
+introduit
+
 12-94
 12-94
 16-026
@@ -6285,6 +6163,7 @@ introduit
 16-026
 12-94
 16-026
+20-091
 16-026
 
 1
@@ -6391,7 +6270,7 @@ Pour autant qu’ils ne relèvent pas du chiffre 7.
 170.111-A2
 
 Annexe 2 à l'article 83, alinéa 2
-(état au 01.05.2016)
+(état au 01.11.2020)
 
 Tableau des catégories d’immobilisations et des durées
 d’utilisation (taux d’amortissement)
@@ -6424,23 +6303,8 @@ Routes
 1402 Aménagement
 des eaux
 
-Ouvrages
-de génie civil
-
 Aménagement
 des eaux
-
-1403 Ouvrages de
-génie civil
-(alimentation
-en eau)
-
-Ouvrages
-de génie civil
-
-Ouvrages de génie
-civil (alimentation
-en eau)
 
 Routes
 Chemins naturels
@@ -6448,8 +6312,7 @@ Installations routières
 Ouvrages en pierre ou en
 béton
 50
-Ouvrages en bois ou
-stabilisation végétale
+Ouvrages en bois ou stabilisation végétale
 20
 Captages
 50
@@ -6465,11 +6328,19 @@ Conduites et hydrantes
 Réservoirs
 66 2/3
 Installations de mesure,
-de commande et de
-régulation
+de commande et de régulation
 20
 Sommes des rachats à
 d’autres services des eaux 33 1/3
+
+Ouvrages
+de génie civil
+
+1403 Ouvrages de gé- Ouvrages
+nie civil
+de génie civil
+(alimentation
+en eau)
 
 1403 Ouvrages
 de génie civil
@@ -6488,8 +6359,7 @@ de génie civil
 Durée
 AmorRemard’utilisa- tisseques
 tion
-ment
-en années linéaire
+ment lien années néaire
 Taux en %
 Aucune
 Aucun
@@ -6527,6 +6397,48 @@ d’amortissement
 
 *
 
+80
+50
+33 1/3
+
+1,25
+2
+3
+
+*
+*
+*
+
+Ouvrages de génie
+Canalisations
+80
+civil, participation
+Ouvrages spéciaux
+50
+à des installations ré- Stations d’épuration
+33 1/3
+gionales
+Autres ouvrages
+Ouvrages spéciaux
+25
+de génie civil
+Ouvrages d’aménagement 15
+des eaux
+Autres
+40
+
+1,25
+2
+3
+
+*
+*
+*
+
+Ouvrages de génie
+civil (alimentation
+en eau)
+
 Ouvrages de génie
 civil, installations
 communales
@@ -6534,48 +6446,6 @@ communales
 Canalisations
 Ouvrages spéciaux
 Stations d’épuration
-
-80
-50
-33 1/3
-
-1,25
-2
-3
-
-*
-*
-*
-
-Ouvrages de génie
-civil, participation
-à des installations
-régionales
-Autres ouvrages
-de génie civil
-
-Canalisations
-Ouvrages spéciaux
-Stations d’épuration
-
-80
-50
-33 1/3
-
-1,25
-2
-3
-
-*
-*
-*
-
-Ouvrages spéciaux
-25
-Ouvrages d’aménagement 15
-des eaux
-Autres
-40
 
 4
 6,66
@@ -6630,8 +6500,7 @@ Déchetterie
 40
 Eglise, cure
 40
-Bâtiments culturels,
-monuments
+Bâtiments culturels, monuments
 33 1/3
 Salles de concert, théâtres 25
 Funérarium, crématoire
@@ -6643,8 +6512,7 @@ Pas de spécification
 Meubles, machines,
 véhicules
 10
-Véhicules spéciaux et
-camion tonne-pompe
+Véhicules spéciaux et camion tonne-pompe
 20
 Pas de spécification
 Aucune
@@ -6657,6 +6525,18 @@ Aucune
 2,5
 2,5
 2,5
+
+Divers
+
+10
+
+10
+
+5
+Aucune
+
+20
+Aucun
 
 1405 Forêts
 1406 Biens
@@ -6668,11 +6548,37 @@ Meubles, machines, Meubles, machines,
 véhicules
 véhicules
 
+1407 Immobilisations Immobilisations en
+en cours de
+cours de construcconstruction PA tion PA
+
+Immobilisations en
+cours de construction
+PA
+
+1409 Autres immobili- Autres immobilisasations
+tions corporelles
+corporelles
+
+Autres immobilisations corporelles
+
+1420 Informatique
+Informatique
+Logiciels, matériel
+Pas de spécification
+1427 Immobilisations Immobilisations in- Immobilisations incor- Pas de spécification
+incorporelles en corporelles en cours porelles en cours
+cours
+
+1429 Autres immobili- Autres immobilisasations incorpo- tions incorporelles
+relles
+
+Autres immobilisations incorporelles
+
 Durée
 AmorRemard’utilisa- tisseques
 tion
-ment
-en années linéaire
+ment lien années néaire
 Taux en %
 25
 4
@@ -6693,6 +6599,10 @@ Taux en %
 33 1/3
 3
 
+Aménagement local et ré- 10
+gional, autres plans et
+études
+
 3
 4
 2,5
@@ -6702,73 +6612,27 @@ Taux en %
 5
 Aucun
 
-1407 Immobilisations Immobilisations en
-en cours de
-cours de construcconstruction PA tion PA
-
-Immobilisations en
-cours de construction
-PA
-
-1409 Autres immobilisations
-corporelles
-
-Autres immobilisations corporelles
-
-Autres immobilisations corporelles
-
-Divers
-
 10
-
-10
-
-1420 Informatique
-1427 Immobilisations
-incorporelles en
-cours
-
-Informatique
-Immobilisations
-incorporelles en
-cours
-
-Logiciels, matériel
-Immobilisations
-incorporelles en
-cours
-
-Pas de spécification
-Pas de spécification
-
-5
-Aucune
-
-20
-Aucun
 
 Le début
-de la
-durée
-d’utilisation est
+de la durée d’utilisation est
 déterminant pour
 l’amortissement.
 Sert à
 l’évaluation des
 postes
-non
-attribuables
+non attribuables
 aux
 comptes
 du bilan
 1401 à
 1407.
 Le début
-de la
-durée
-d’utilisation est
+de la durée d’utilisation est
 déterminant pour
 l’amortissement.
+PGEE et
+PGA compris
 
 3
 Compte MCH2
@@ -6778,47 +6642,33 @@ Catégorie
 d’immobilisations
 du PA
 
-1429 Autres immobili- Autres immobilisasations incorpo- tions incorporelles
-relles
-
 Type (PA)
 
 Spécification
 détaillée (PA)
 
-Autres immobilisations incorporelles
-
-Aménagement local et
-régional, autres plans et
-études
-Autres immobilisations
-incorporelles
-
 Durée
 AmorRemard’utilisa- tisseques
 tion
-ment
-en années linéaire
+ment lien années néaire
 Taux en %
-10
-10
-PGEE et
-PGA
-compris
-5
+Autres immobilisations in- 5
 20
+corporelles
 
 Remarques:
-– Pour les subventions d’investissement, il convient de tenir compte de la
-durée d’utilisation de chacune des catégories d’immobilisations concernées.
+– Pour les subventions d’investissement, il convient de tenir compte de la durée
+d’utilisation de chacune des catégories d’immobilisations concernées.
 – En cas de disparition d’un élément du PA = amortissement immédiat.
 – En l’absence de dispositions fédérales ou cantonales supérieures, les règles
-spécifiques à la branche s’appliquent aux tâches des entreprises communales (approvisionnement en gaz, centrale électrique, entreprise de chauffage à distance, etc.) ainsi qu’aux homes pour personnes âgées et aux établissements médico-sociaux.
+spécifiques à la branche s’appliquent aux tâches des entreprises communales
+(approvisionnement en gaz, centrale électrique, entreprise de chauffage à distance, etc.) ainsi qu’aux homes pour personnes âgées et aux établissements
+médico-sociaux.
 Remarque concernant les astérisques (*)
-– Dans les domaines de l’alimentation en eau et du traitement des eaux
-usées, il convient de se référer aux tableaux actualisés de la TTE sur les
-coûts de maintien de la valeur et les attributions au financement spécial
-«maintien de la valeur».
+– Dans les domaines de l’alimentation en eau et du traitement des eaux usées,
+il convient de se référer aux tableaux actualisés de la DTT sur les coûts de
+maintien de la valeur et les attributions au financement spécial «maintien de
+la valeur».
 
 1
 
