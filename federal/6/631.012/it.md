@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201001-it-pdf-a.pdf"
+version: "2020-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2020)
+del 4 aprile 2007 (Stato 1° novembre 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -774,8 +774,9 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), dal n. 1 dell’O del DFF del 9
-ago. 2019 (RU 2019 2569), dai n. I delle O della DGD del 19 ago. 2020 (RU 2020 3591)
-e del 22 sett. 2020, in vigore dal 1° ott. 2020 (RU 2020 3867).
+ago. 2019 (RU 2019 2569), dai n. I delle O della DGD del 19 ago. 2020 (RU 2020 3591),
+del 22 sett. 2020 (RU 2020 3867) e del 20 ott. 2020, in vigore dal 1° nov. 2020
+(RU 2020 4363).
 
 11
 
@@ -1206,6 +1207,10 @@ per usi tecnici
 
 1008.
 
+1008.
+
+1008.
+
 90 29
 
 10 29
@@ -1215,6 +1220,10 @@ per usi tecnici
 29 29
 
 30 20
+
+40 29
+
+50 29
 
 1008.
 
@@ -1227,34 +1236,29 @@ Miglio
 Scagliola
 
 Fonio (Digitaria spp.)
-40 29
-
-1008.
 
 Quinoa (Chenopodium quinoa)
-50 29
-
-1008.
 
 Triticale
 60 39
 
 1008.
 
-Altri cereali
-90 27
+1102.
+1102.
+1102.
+1103.
+1103.
 
-1102.
-1102.
-1102.
-1103.
-1103.
+90 27
 
 20 10
 90 51
 90 61
 11 19
 11 19
+
+Altri cereali
 
 Farina di granturco
 Farina di riso
@@ -1278,13 +1282,13 @@ esente
 
 2.––
 
-6.50
+5.50
 
-6.50
+5.50
 
 6.––
 
-6.50
+5.50
 
 20.—
 20.—
@@ -1467,18 +1471,6 @@ per usi tecnici
 1104.
 
 1104.
-1104.
-
-1104.
-1104.
-1104.
-1104.
-1104.
-1107.
-1107.
-
-1107.
-1107.
 
 23 90
 
@@ -1488,18 +1480,8 @@ per usi tecnici
 29 22
 
 29 22
-29 32
 
-29 32
-29 99
-30 89
-30 89
-30 89
-10 12
-10 12
-
-10 12
-10 93
+1104.
 
 Altri cereali lavorati di spelta, monda- per usi tecnici
 ti o perlati
@@ -1512,6 +1494,29 @@ di derrate alimentari,
 con residui per il foraggiamento
 Altri cereali lavorati di miglio
 Altri cereali lavorati, di orzo
+
+29 32
+1104.
+1104.
+1104.
+1104.
+1104.
+1107.
+1107.
+
+1107.
+1107.
+
+29 32
+29 99
+30 89
+30 89
+30 89
+10 12
+10 12
+
+10 12
+10 93
 
 Altri cereali lavorati di orzo
 
@@ -1565,7 +1570,7 @@ peso lordo
 ––.85
 
 10.—
-12.60
+12.––
 
 10.—
 10.—
