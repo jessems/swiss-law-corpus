@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.318"
 title: "Verordnung über die Zusammenarbeit der kommunalen Dienste mit den Kindes- und Erwachsenenschutzbehörden und die Abgeltung der den Gemeinden anfallenden Aufwendungen"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/133358/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201967/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23764"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance
 sur la collaboration des services communaux avec les autorités de
 protection de l'enfant et de l'adulte et l'indemnisation des communes
 (OCInd)
-du 19.09.2012 (état au 01.01.2018)
+du 19.09.2012 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 22, alinéa 4, 35, alinéa 4 et 75 de la loi du 1 er février 2012 sur la
@@ -209,8 +209,9 @@ Le recensement des mandats en cours à une date déterminante permet d'établir 
 (al. 1, lit. c et d). Si l'Office des mineurs (OM) ne fixe aucune date déterminante, le nombre de curatelles et de tutelles est comptabilisé au 31 décembre. *
 5
 
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques adapte chaque année les forfaits prévus à l’alinéa 1 à la progression des
-traitements décidée pour le personnel cantonal. *
+La Direction de l’intérieur et de la justice adapte chaque année les forfaits
+prévus à l’alinéa 1 à la progression des traitements décidée pour le personnel
+cantonal. *
 Art. 8
 Fixation de l'indemnisation *
 1
@@ -254,19 +255,11 @@ Stagiaires *
 L'indemnisation pour les frais de traitement des stagiaires est régie par l'article 35 de l'ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc) 1). Les
 coûts à la charge du canton sont répartis à parts égales entre les Directions
 concernées. *
-2
+2–3
 
 …*
 
-3
-
-…*
-
-Art. 11 *
-
-…
-
-Art. 12 *
+Art. 11–12 *
 
 …
 
@@ -286,15 +279,7 @@ frais de traitement, sur le nombre de personnes actives dans le domaine de la
 protection de l'enfant et de l'adulte ainsi que sur les qualifications professionnelles et le taux d’occupation de chacune d’elles. *
 Art. 14 *
 
-1)
-
 …
-
-RSB 860.111
-
-7
-
-213.318
 
 Art. 15
 Rémunération en cas de curatelle professionnelle
@@ -305,11 +290,19 @@ personne concernée, elle échoit au canton qui se substitue à l’employeur (a
 2
 
 Le droit d’exiger un remboursement de la part d’une personne dont la situation économique s’est améliorée échoit au canton.
+1)
+
+RSB 860.111
+
+7
+
+213.318
+
 Art. 16
 Responsabilité budgétaire
 1
-Les montants versés aux communes en application de la présente ordonnance grèvent le compte de fonctionnement de la Direction de la justice, des
-affaires communales et des affaires ecclésiastiques.
+Les montants versés aux communes en application de la présente ordonnance grèvent le compte de fonctionnement de la Direction de l’intérieur et de
+la justice. *
 
 4 Indemnisation des communes par les communes bourgeoises
 Art. 17
@@ -320,9 +313,8 @@ engendrées par les tâches qu’elles leur confient.
 
 L’indemnité est calculée en application de l’article 7. *
 
-a* …
-b* …
 3
+
 Les montants sont facturés à l’APEA bourgeoisiale.
 
 5 Dispositions transitoires et dispositions finales
@@ -340,11 +332,6 @@ estimations faites à partir de données empiriques.
 
 L’OAS peut retourner pour rectification les plans des postes qui ne respectent
 pas les consignes
-
-213.318
-
-8
-
 Art. 19
 Modification d’un acte législatif
 1
@@ -354,6 +341,16 @@ Art. 20
 Entrée en vigueur
 1
 La présente ordonnance entre en vigueur le 1er janvier 2013.
+
+1)
+2)
+
+RSB 860.111
+ROB 11–132
+
+213.318
+
+8
 
 T1 Dispositions transitoires de la modification du 19.10.2016 *
 Art. T1-1 * Fixation du montant de l'indemnisation pour 2017
@@ -369,16 +366,12 @@ l’ordre de 5,9 millions de francs, résultant de l’augmentation des forfaits
 selon l’article 7, alinéa 1 est imputé à la compensation des charges à compter
 de l’entrée en vigueur de la présente modification, conformément à l’article 29b
 de la loi du 27 novembre 2000 sur la péréquation financière et la compensation
-des charges (LPFC)3).
+des charges (LPFC)1).
 
 Berne, le 19 septembre 2012
 
 1)
-2)
-3)
 
-RSB 860.111
-ROB 11–132
 RSB 631.1
 
 Au nom du Conseil-exécutif,
@@ -633,6 +626,9 @@ Décision
 18.10.2017
 18.10.2017
 18.10.2017
+02.09.2020
+02.09.2020
+02.09.2020
 
 10
 Entrée en vigueur
@@ -659,6 +655,9 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2018
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -689,6 +688,9 @@ Art. 17 al. 2, a
 Art. 17 al. 2, b
 Titre T2
 Art. T2-1
+Art. 7 al. 1, l
+Art. 7 al. 5
+Art. 16 al. 1
 
 modifié
 modifié
@@ -713,6 +715,9 @@ abrogé
 abrogé
 introduit
 introduit
+modifié
+modifié
+modifié
 
 16-062
 16-062
@@ -737,6 +742,9 @@ introduit
 17-051
 17-051
 17-051
+20-088
+20-088
+20-088
 
 11
 
@@ -778,16 +786,16 @@ Art. 7 al. 1, k
 Art. 7 al. 1, k
 Art. 7 al. 1, l
 Art. 7 al. 1, l
+Art. 7 al. 1, l
 Art. 7 al. 1, m
 Art. 7 al. 1, m
 Art. 7 al. 2
 Art. 7 al. 3
 Art. 7 al. 4
 Art. 7 al. 5
+Art. 7 al. 5
 Art. 8
 Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 3
 
 19.09.2012
 19.10.2016
@@ -820,14 +828,14 @@ Art. 8 al. 3
 18.10.2017
 19.10.2016
 18.10.2017
+02.09.2020
 19.10.2016
 18.10.2017
 19.10.2016
 19.10.2016
 19.10.2016
 19.10.2016
-19.10.2016
-19.10.2016
+02.09.2020
 19.10.2016
 19.10.2016
 
@@ -863,14 +871,14 @@ Entrée en vigueur
 01.01.2018
 01.01.2017
 01.01.2018
+01.11.2020
 01.01.2017
 01.01.2018
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
+01.11.2020
 01.01.2017
 01.01.2017
 
@@ -909,16 +917,16 @@ introduit
 modifié
 introduit
 modifié
+modifié
 introduit
 modifié
 introduit
 introduit
 introduit
 introduit
+modifié
 titre modifié
 modifié
-modifié
-introduit
 
 12-78
 16-062
@@ -951,14 +959,14 @@ introduit
 17-051
 16-062
 17-051
+20-088
 16-062
 17-051
 16-062
 16-062
 16-062
 16-062
-16-062
-16-062
+20-088
 16-062
 16-062
 
@@ -970,6 +978,8 @@ Elément
 
 Décision
 
+Art. 8 al. 2
+Art. 8 al. 3
 Art. 8 al. 4
 Art. 9
 Art. 9 al. 1
@@ -986,6 +996,7 @@ Art. 13 al. 1
 Art. 13 al. 2
 Art. 13 al. 3
 Art. 14
+Art. 16 al. 1
 Art. 17 al. 2
 Art. 17 al. 2, a
 Art. 17 al. 2, b
@@ -1010,6 +1021,9 @@ Art. T2-1
 19.10.2016
 19.10.2016
 19.10.2016
+19.10.2016
+19.10.2016
+02.09.2020
 18.10.2017
 18.10.2017
 18.10.2017
@@ -1035,6 +1049,9 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.01.2017
+01.01.2017
+01.01.2017
+01.11.2020
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1047,6 +1064,8 @@ Modification
 
 Référence ROB
 
+modifié
+introduit
 introduit
 titre modifié
 modifié
@@ -1063,6 +1082,7 @@ modifié
 modifié
 modifié
 abrogé
+modifié
 modifié
 abrogé
 abrogé
@@ -1087,6 +1107,9 @@ introduit
 16-062
 16-062
 16-062
+16-062
+16-062
+20-088
 17-051
 17-051
 17-051
