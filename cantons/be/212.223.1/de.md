@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "212.223.1"
 title: "Verordnung über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121969/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22022"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen
 (ASVV)
-vom 21.10.2009 (Stand 01.01.2012)
+vom 21.10.2009 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 52 Schlusstitel des Schweizerischen Zivilgesetzbuches vom
@@ -197,8 +197,8 @@ a*
 b*
 
 die Bernische BVG- und Stiftungsaufsicht für Stiftungen, die unter der Aufsicht einer Gemeinde stehen,
-die Justiz-, Gemeinde- und Kirchendirektion für Stiftungen, die unter der
-Aufsicht der Bernischen BVG- und Stiftungsaufsicht stehen.
+die Direktion für Inneres und Justiz für Stiftungen, die unter der Aufsicht
+der Bernischen BVG- und Stiftungsaufsicht stehen.
 
 Art. 13
 2. Aufgaben im Aufhebungs- und Liquidationsverfahren
@@ -343,11 +343,11 @@ dem gleichzeitigen Gesuch um Zustimmung zur Löschung aus steuerrechtlicher Sich
 Art. 20 *
 1
 Die Gebühren der Bernischen BVG- und Stiftungsaufsicht richten sich nach
-dem Gebührenreglement vom 21. Oktober 2011 der Bernischen BVG- und Stiftungsaufsicht1) .
+dem Gebührenreglement vom 20. August 2014 der Bernischen BVG- und Stiftungsaufsicht (GebR BBSA)1). *
 2
 
-Die Gebühren der Justiz-, Gemeinde- und Kirchendirektion richten sich nach
-der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV2)).
+Die Gebühren der Direktion für Inneres und Justiz richten sich nach der Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
+(Gebührenverordnung, GebV)2). *
 3
 
 Die Gebühren der Gemeindebehörden werden von den Gemeinden durch
@@ -367,7 +367,7 @@ Folgende Erlasse werden geändert:
 3)
 4)
 
-Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV) 3):
+Verordnung vom 11. August 1993 über die Amtsanzeiger (AnzV)3):
 Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion (Organisationsverordnung JGK, OrV JGK4)):
 BSG 212.223.3
 BSG 154.21
@@ -423,6 +423,9 @@ Beschluss
 26.10.2011
 26.10.2011
 26.10.2011
+02.09.2020
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2010
@@ -436,6 +439,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.11.2020
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -449,9 +455,15 @@ Art. 17 Abs. 1
 Art. 17 Abs. 2
 Art. 19 Abs. 1
 Art. 20
+Art. 12 Abs. 1, b
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -475,6 +487,9 @@ BAG-Fundstelle
 11-129
 11-129
 11-129
+20-088
+20-088
+20-088
 
 212.223.1
 
@@ -486,6 +501,7 @@ Erlass
 Art. 10 Abs. 2
 Art. 12 Abs. 1, a
 Art. 12 Abs. 1, b
+Art. 12 Abs. 1, b
 Art. 13 Abs. 1, b
 Art. 17 Abs. 1
 Art. 17 Abs. 2
@@ -493,12 +509,15 @@ Art. 17 Abs. 2, g
 Art. 17 Abs. 2, h
 Art. 19 Abs. 1
 Art. 20
+Art. 20 Abs. 1
+Art. 20 Abs. 2
 
 Beschluss
 21.10.2009
 26.10.2011
 26.10.2011
 26.10.2011
+02.09.2020
 25.08.2010
 26.10.2011
 26.10.2011
@@ -506,12 +525,15 @@ Beschluss
 25.08.2010
 26.10.2011
 26.10.2011
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2010
 01.01.2012
 01.01.2012
 01.01.2012
+01.11.2020
 01.11.2010
 01.01.2012
 01.01.2012
@@ -519,9 +541,14 @@ Inkrafttreten
 01.11.2010
 01.01.2012
 01.01.2012
+01.11.2020
+01.11.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -538,6 +565,7 @@ BAG-Fundstelle
 11-129
 11-129
 11-129
+20-088
 10-68
 11-129
 11-129
@@ -545,3 +573,5 @@ BAG-Fundstelle
 10-68
 11-129
 11-129
+20-088
+20-088
