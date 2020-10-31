@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.341.4"
 title: "Einführungsverordnung zur eidgenössischen Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/133546/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23808"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 portant introduction de l’ordonnance fédérale sur le cadastre des
 restrictions de droit public à la propriété foncière (OiOCRDP)
-du 18.09.2013 (état au 01.01.2019)
+du 18.09.2013 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, 8, 14, 17 et 28 de l’ordonnance fédérale du 2 septembre 2009
@@ -40,9 +40,8 @@ que l’annexe 2 OCGéo définit en tant qu’objet du cadastre.
 Art. 2
 Organisme responsable selon l’article 17, alinéa 2 OCRDP
 1
-L’Office de l’information géographique de la Direction des travaux publics, des
-transports et de l’énergie est désigné organisme responsable de la gestion du
-cadastre conformément à l’article 17, alinéa 2 OCRDP.
+L’Office de l’information géographique de la Direction de l'intérieur et de la
+justce est désigné organisme responsable de la gestion du cadastre conformément à l’article 17, alinéa 2 OCRDP. *
 2
 
 Il met en place l’infrastructure dédiée au cadastre, inscrit au cadastre les données fournies par les services visés à l’article 8, alinéa 1 de la loi fédérale du 5
@@ -71,11 +70,7 @@ L’Office de l’information géographique est chargé de la production et de l
 2
 
 Aucune certification a posteriori n’est produite pour les restitutions de géodonnées de base du cadastre.
-Art. 4 *
-
-…
-
-Art. 5 *
+Art. 4–5 *
 
 …
 
@@ -141,8 +136,8 @@ Les textes législatifs suivants sont modifiés:
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction des travaux publics, des transports et de l’énergie (Ordonnance
 d’organisation TTE, OO TTE)2):
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (Ordonnance sur les émoluments; OEmo)3):
-Ordonnance du 6 mai 1985 sur les constructions (OC)4):
+cantonale (Ordonnance sur les émoluments; OEmo) 3):
+Ordonnance du 6 mai 1985 sur les constructions (OC) 4):
 
 Art. 10
 Entrée en vigueur
@@ -182,6 +177,7 @@ Décision
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
 
 Entrée en vigueur
 01.01.2014
@@ -195,6 +191,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 
 Elément
 
@@ -213,6 +210,7 @@ Art. 4
 Art. 5
 Art. 6 al. 1
 Art. 8 al. 2
+Art. 2 al. 1
 
 première version
 introduit
@@ -223,6 +221,7 @@ introduit
 introduit
 abrogé
 abrogé
+modifié
 modifié
 modifié
 
@@ -237,6 +236,7 @@ modifié
 18-098
 18-098
 18-098
+20-088
 
 5
 
@@ -252,6 +252,7 @@ Préambule
 Art. 1 al. 1
 Art. 1 al. 1, a
 Art. 1 al. 1, b
+Art. 2 al. 1
 Art. 4
 Art. 5
 Art. 6 al. 1
@@ -264,6 +265,7 @@ Art. 8 al. 4
 21.11.2018
 21.11.2018
 21.11.2018
+02.09.2020
 21.11.2018
 21.11.2018
 21.11.2018
@@ -277,6 +279,7 @@ Entrée en vigueur
 01.01.2019
 01.01.2019
 01.01.2019
+01.11.2020
 01.01.2019
 01.01.2019
 01.01.2019
@@ -293,6 +296,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 abrogé
 abrogé
 modifié
@@ -305,6 +309,7 @@ introduit
 18-098
 18-098
 18-098
+20-088
 18-098
 18-098
 18-098
