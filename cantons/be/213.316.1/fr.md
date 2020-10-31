@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/133393/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/191760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur la protection de l’enfant et de l’adulte (OPEA)
-du 24.10.2012 (état au 01.04.2017)
+du 24.10.2012 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 3, alinéa 4, 4, alinéa 2, 12, alinéa 3, 21, alinéa 3, 23, alinéa 3,
@@ -109,8 +109,10 @@ francs pour les personnes exerçant une activité lucrative indépendante et de
 Art. 4
 Autorité compétente
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques (JCE) pilote et surveille la conduite des APEA dans les domaines administratif et organisationnel en application des principes énoncés par l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration
-décentralisée de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (OOPAD)1).
+La Direction de l’intérieur et de la justice (DIJ) pilote et surveille la conduite
+des APEA dans les domaines administratif et organisationnel en application
+des principes énoncés par l’ordonnance du 9 septembre 2009 sur l’organisation et le pilotage de l’administration décentralisée de la Direction de l’intérieur
+et de la justice (OOPAD)1). *
 
 1)
 
@@ -122,8 +124,8 @@ RSB 152.322.1
 
 2
 
-Au sein de la JCE, l’Office des mineurs (OM) est compétent pour instruire les
-procédures de surveillance et préparer les mesures relevant du droit de la surveillance.
+Au sein de la DIJ, l’Office des mineurs (OM) est compétent pour instruire les
+procédures de surveillance et préparer les mesures relevant du droit de la surveillance. *
 3
 
 L’OM accomplit les tâches suivantes sous sa propre responsabilité:
@@ -198,7 +200,7 @@ préfectures soutiennent les APEA dans l’accomplissement de leurs tâches.
 3
 
 Le président ou la présidente de l’APEA et le préfet ou la préfète fixent les
-modalités de l’exécution commune de tâches dans une convention qui est portée à la connaissance des comités des deux directoires et des services compétents de la JCE.
+modalités de l’exécution commune de tâches dans une convention qui est portée à la connaissance des comités des deux directoires et des services compétents de la DIJ. *
 
 5 Obligations d’informer *
 Art. 8 *
@@ -207,8 +209,8 @@ Lorsqu’elle place une personne mineure sous tutelle ou lève une tutelle,
 l’APEA en informe la commune de domicile compétente.
 2
 
-Elle annonce à l’Office cantonal des mineurs tout enfant que ses parents
-confient à l’adoption.
+Elle annonce à l’Office des mineurs tout enfant que ses parents confient à
+l’adoption. *
 
 5a Annonce des cas de troubles liés à l'addiction *
 Art. 8a *
@@ -362,6 +364,7 @@ Les actes législatifs suivants sont modifiés:
 7.
 8.
 9.
+
 1)
 2)
 3)
@@ -370,7 +373,6 @@ Les actes législatifs suivants sont modifiés:
 6)
 7)
 8)
-9)
 
 Ordonnance du 1er mars 2006 sur la procédure de naturalisation et d’admission au droit de cité (Ordonnance sur la naturalisation, ONat) 1):
 Ordonnance du 18 juin 1986 sur l’établissement et le séjour des Suisses
@@ -382,7 +384,7 @@ Direction de la santé publique et de la prévoyance sociale (Ordonnance
 d’organisation SAP, OO SAP)4):
 Ordonnance du 18 octobre 1995 sur l’organisation et les tâches de la Direction de la justice, des affaires communales et des affaires ecclésiastiques (Ordonnance d’organisation JCE, OO JCE)5):
 Ordonnance du 22 février 1995 fixant les émoluments de l’administration
-cantonale (ordonnance sur les émoluments, OEmo)6):
+cantonale (ordonnance sur les émoluments, OEmo) 6):
 Ordonnance du 25 février 1942 concernant la perception et la mise en
 compte d’émoluments et de frais par les autorités administratives
 (OPEA)7):
@@ -397,7 +399,6 @@ RSB 152.221.131
 RSB 154.21
 RSB 154.61
 RSB 212.121
-Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions d'en-
 
 213.316.1
 
@@ -415,7 +416,7 @@ de Berne et dans ses corporations bourgeoises1):
 et adolescents (OSPE)6):
 16. Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF) 7):
 17. Ordonnance du 23 octobre 2002 sur les droits et les devoirs des patients
-et patientes et des professionnels et professionnelles de la santé (Ordonnance sur les patients et les professionnels de la santé, OPat) 8):
+et patientes et des professionnels et professionnelles de la santé (Ordon nance sur les patients et les professionnels de la santé, OPat) 8):
 18. Ordonnance du 22 mai 1979 portant exécution de la législation fédérale
 sur les épidémies et la tuberculose9)
 Art. 16
@@ -424,6 +425,8 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2013.
 
 Berne, le 24 octobre 2012
+
+9)
 
 1)
 2)
@@ -439,7 +442,7 @@ Au nom du Conseil-exécutif,
 le président: Rickenbacher
 le chancelier: Nuspliger
 
-tretien (OARCE); RSB 213.221
+Abrogée par O du 29. 10. 2014 sur l'aide au recouvrement et les avances de contributions d'entretien (OARCE); RSB 213.221
 RSB 213.321
 RSB 214.431.1
 RSB 213.223
@@ -467,6 +470,10 @@ Décision
 15.02.2017
 15.02.2017
 15.02.2017
+02.09.2020
+02.09.2020
+02.09.2020
+02.09.2020
 
 Entrée en vigueur
 01.01.2013
@@ -480,6 +487,10 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
+01.11.2020
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -498,6 +509,10 @@ Art. 10 al. 3
 Art. 10 al. 4
 Art. 12 al. 1
 Art. 12 al. 2
+Art. 4 al. 1
+Art. 4 al. 2
+Art. 7 al. 3
+Art. 8 al. 2
 
 première version
 introduit
@@ -510,6 +525,10 @@ modifié
 introduit
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
 
 12-97
 13-52
@@ -522,6 +541,10 @@ introduit
 17-011
 17-011
 17-011
+20-088
+20-088
+20-088
+20-088
 
 213.316.1
 
@@ -533,9 +556,13 @@ Elément
 Décision
 
 Texte législatif
+Art. 4 al. 1
+Art. 4 al. 2
 Art. 7 al. 2
+Art. 7 al. 3
 Titre 5
 Art. 8
+Art. 8 al. 2
 Titre 5a
 Art. 8a
 Art. 9 al. 1
@@ -545,9 +572,13 @@ Art. 12 al. 1
 Art. 12 al. 2
 
 24.10.2012
+02.09.2020
+02.09.2020
 15.02.2017
+02.09.2020
 18.12.2013
 18.12.2013
+02.09.2020
 29.05.2013
 29.05.2013
 15.02.2017
@@ -558,9 +589,13 @@ Art. 12 al. 2
 
 Entrée en vigueur
 01.01.2013
+01.11.2020
+01.11.2020
 01.04.2017
+01.11.2020
 01.03.2014
 01.03.2014
+01.11.2020
 01.08.2013
 01.08.2013
 01.04.2017
@@ -574,7 +609,11 @@ Modification
 Référence ROB
 
 première version
+modifié
+modifié
 abrogé
+modifié
+modifié
 modifié
 modifié
 introduit
@@ -586,9 +625,13 @@ modifié
 introduit
 
 12-97
+20-088
+20-088
 17-011
+20-088
 14-17
 14-17
+20-088
 13-52
 13-52
 17-011
