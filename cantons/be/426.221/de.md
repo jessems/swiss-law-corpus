@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.221"
 title: "Verordnung über die Kommission zur Pflege der Orts- und Landschaftsbilder"
 lang: "de"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/117240/de"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201993/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21338"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kommission zur Pflege der Orts- und Landschaftsbilder (OLKV)
-vom 27.10.2010 (Stand 01.04.2017)
+vom 27.10.2010 (Stand 01.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 144 Absatz 3 Buchstabe c des Baugesetzes vom 9. Juni
@@ -29,7 +29,7 @@ Grundsatz *
 1
 Die Kommission zur Pflege der Orts- und Landschaftsbilder (OLK) nimmt auf
 Anfrage hin Stellung zu Fragen des Ortsbild- und Landschaftsschutzes bei Voranfragen sowie in Baubewilligungs-, Planungs-, Konzessions- und Rechtsmittelverfahren (Art. 10 BauG und Art. 22a des Dekrets vom 22.3.1994 über das
-Baubewilligungsverfahren [Baubewilligungsdekret, BewD] 2)). *
+Baubewilligungsverfahren [Baubewilligungsdekret, BewD]2)). *
 Art. 1a *
 Voranfrage
 1
@@ -71,14 +71,10 @@ Art. 2
 Baubewilligungsverfahren *
 1
 Die OLK nimmt zu Baugesuchen Stellung, die ihr von den Baubewilligungsbehörden gestützt auf Artikel 22a BewD unterbreitet werden. *
-a* …
-b* …
-c* …
-d* …
-e* …
-f* …
 2
+
 …*
+
 Art. 3
 Planungs- und Konzessionsverfahren *
 1
@@ -108,17 +104,16 @@ Ortsbild- und Landschaftsschutzes unterbreitet werden. *
 Sie hat sich bei ihrer Beurteilung mit allfälligen, durch die Vorinstanz eingeholten, Gutachten der Eidgenössischen Natur- und Heimatschutzkommission
 (ENHK), der Kantonalen Denkmalpflege (KDP) oder einer leistungsfähigen örtlichen Fachstelle auseinanderzusetzen. *
 2
+3
 
 …*
+
+Wurde das Geschäft im vorinstanzlichen Verfahren bereits durch die zuständige OLK-Gruppe beurteilt, ist für die erneute Beurteilung im Rahmen des
+Rechtsmittelverfahrens ein aus den Präsidien der OLK-Gruppen sowie der Präsidentin oder dem Präsidenten der OLK gebildeter Ausschuss zuständig. *
 
 3
 
 426.221
-
-3
-
-Wurde das Geschäft im vorinstanzlichen Verfahren bereits durch die zuständige OLK-Gruppe beurteilt, ist für die erneute Beurteilung im Rahmen des
-Rechtsmittelverfahrens ein aus den Präsidien der OLK-Gruppen sowie der Präsidentin oder dem Präsidenten der OLK gebildeter Ausschuss zuständig. *
 
 2 Organisation
 Art. 5
@@ -157,6 +152,11 @@ Kantonsverwaltung (Gebührenverordnung, GebV)1). *
 2
 
 Die Entschädigungen der Kommissionsmitglieder richten sich nach besonderen Vorschriften des Regierungsrates. *
+Art. 9
+Wahl, Amtszeitbeschränkung
+1
+Die Präsidentin oder der Präsident sowie die übrigen Mitglieder der OLK werden vom Regierungsrat auf Vorschlag der Direktion für Inneres und Justiz für
+eine Amtsdauer von vier Jahren gewählt. *
 1)
 
 BSG 154.21
@@ -165,10 +165,6 @@ BSG 154.21
 
 4
 
-Art. 9
-Wahl, Amtszeitbeschränkung
-1
-Die Präsidentin oder der Präsident sowie die übrigen Mitglieder der OLK werden vom Regierungsrat auf Vorschlag der Justiz-, Gemeinde- und Kirchendirektion für eine Amtsdauer von vier Jahren gewählt.
 2
 
 Die Amtszeit der Mitglieder ist beschränkt auf zwölf Jahre, diejenige der Präsidentinnen und Präsidenten auf sechzehn Jahre. Die Amtsdauern als Mitglieder
@@ -204,16 +200,17 @@ Fragen des Ortsbild- und Landschaftsschutzes. *
 Die auftragserteilende Behörde kann mit der OLK eine Frist für die Erstellung
 der Berichte vereinbaren. *
 
-5
-
-426.221
-
 4 Schlussbestimmungen
 Art. 12
 Weisungen
 1
-Die Justiz-, Gemeinde- und Kirchendirektion regelt das Nähere durch Weisung, insbesondere die Verfahrensabläufe aller Stufen, die Obliegenheiten der
-Geschäftsleitung und der Gruppenpräsidien, die Arbeitsweise und die Organisation der Gruppen sowie die Vorgaben für das Abfassen der Berichte.
+Die Direktion für Inneres und Justiz regelt das Nähere durch Weisung, insbesondere die Verfahrensabläufe aller Stufen, die Obliegenheiten der Geschäftsleitung und der Gruppenpräsidien, die Arbeitsweise und die Organisation der
+Gruppen sowie die Vorgaben für das Abfassen der Berichte. *
+
+5
+
+426.221
+
 Art. 13
 Aufhebung eines Erlasses
 1
@@ -271,6 +268,8 @@ Beschluss
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
+02.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -307,6 +306,8 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
+01.11.2020
 
 Element
 Erlass
@@ -343,6 +344,8 @@ Art. 10 Abs. 3
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
+Art. 9 Abs. 1
+Art. 12 Abs. 1
 
 Änderung
 Erstfassung
@@ -379,6 +382,8 @@ aufgehoben
 Titel geändert
 geändert
 eingefügt
+geändert
+geändert
 
 BAG-Fundstelle
 10-94
@@ -415,6 +420,8 @@ BAG-Fundstelle
 17-006
 17-006
 17-006
+20-089
+20-089
 
 7
 
@@ -450,12 +457,14 @@ Art. 5 Abs. 2
 Art. 6 Abs. 2
 Art. 8 Abs. 1
 Art. 8 Abs. 2
+Art. 9 Abs. 1
 Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 3
 Art. 11
 Art. 11 Abs. 1
 Art. 11 Abs. 2
+Art. 12 Abs. 1
 
 Beschluss
 27.10.2010
@@ -486,12 +495,14 @@ Beschluss
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
 
 Inkrafttreten
 01.01.2011
@@ -522,12 +533,14 @@ Inkrafttreten
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
 
 Änderung
 Erstfassung
@@ -560,10 +573,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 10-94
@@ -594,9 +609,11 @@ BAG-Fundstelle
 17-006
 17-006
 17-006
+20-089
 17-006
 17-006
 17-006
 17-006
 17-006
 17-006
+20-089

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "426.221"
 title: "Verordnung über die Kommission zur Pflege der Orts- und Landschaftsbilder"
 lang: "fr"
-version: "2017-04-01"
-source: "https://www.lexfind.ch/tolv/117240/fr"
+version: "2020-11-01"
+source: "https://www.lexfind.ch/tolv/201993/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21338"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 concernant la Commission de protection des sites et du paysage (OCPS)
-du 27.10.2010 (état au 01.04.2017)
+du 27.10.2010 (état au 01.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu l’article 144 de la loi du 9 juin 1985 sur les constructions (LC) 1), ainsi que les
@@ -78,14 +78,10 @@ Procédures d’octroi du permis de construire *
 La CPS prend position sur les demandes de permis de construire qui lui sont
 soumises par les autorités d’octroi du permis de construire selon l'article
 22a DPC. *
-a* …
-b* …
-c* …
-d* …
-e* …
-f* …
 2
+
 …*
+
 Art. 3
 Procédures d’aménagement et d’octroi de concession *
 1
@@ -109,10 +105,6 @@ lorsqu’ils ont suscité des réserves ou des objections de nature esthétique
 qui n’apparaissent pas manifestement injustifiées lors de la procédure de
 participation ou dans le cadre d’oppositions.
 
-3
-
-426.221
-
 Art. 4
 Procédures de recours *
 1
@@ -120,6 +112,11 @@ La CPS traite en outre de toutes les affaires relatives à la construction et à
 l’aménagement que les autorités de justice administrative ou d'autres autorités
 de justice lui soumettent afin qu’elle se prononce sur les questions concernant
 la protection des sites et du paysage. *
+
+3
+
+426.221
+
 1a
 
 Dans son évaluation, elle doit tenir compte des éventuels avis rendus par la
@@ -133,7 +130,7 @@ compétent sur demande de l’instance précédente. *
 3
 
 Si une affaire au sujet de laquelle un groupe de la CPS a déjà pris position
-dans une précédente instance fait l’objet d’une procédure en instance supérieure, un comité composé des présidents ou présidentes des autres groupes
+dans une précédente instance fait l’objet d’une procédure en instance supé rieure, un comité composé des présidents ou présidentes des autres groupes
 ainsi que du président ou de la présidente de la CPS est compétent pour réexaminer l’affaire dans le cadre de la procédure de recours. *
 
 2 Organisation
@@ -159,15 +156,15 @@ Un directoire coordonne le travail des quatre groupes.
 
 Le directoire se compose du président ou de la présidente de la CPS, des
 présidents ou présidentes des quatre groupes et de deux représentants ou représentantes de l’Office des affaires communales et de l’organisation du territoire (OACOT). *
+Art. 7
+Secrétariat et comptabilité
+1
+Le secrétariat et la comptabilité de la CPS sont assurés par l’OACOT.
 
 426.221
 
 4
 
-Art. 7
-Secrétariat et comptabilité
-1
-Le secrétariat et la comptabilité de la CPS sont assurés par l’OACOT.
 Art. 8
 Emoluments, indemnités
 1
@@ -181,9 +178,8 @@ Art. 9
 Nomination, reconduction des mandats
 1
 Le président ou la présidente ainsi que les autres membres de la CPS sont
-nommés par le Conseil-exécutif sur proposition de la Direction de la justice,
-des affaires communales et des affaires ecclésiastiques pour un mandat de
-quatre ans.
+nommés par le Conseil-exécutif sur proposition de la Direction de l’intérieur et
+de la justice pour un mandat de quatre ans. *
 2
 
 Les mandats peuvent être reconduits pour une durée totale de douze ans
@@ -209,19 +205,20 @@ présents. Dans les affaires n'ayant qu'une influence minime sur le site et le
 paysage, le président ou la présidente du groupe concerné peut rendre une décision sans faire appel à d’autres membres du groupe. *
 3
 
+…*
+
+Art. 11
+Rapports *
+1
+La CPS établit des rapports écrits traitant des questions concernant la protection des sites et du paysage pour toutes les affaires qui lui sont soumises. *
 1)
 
-…*
 RSB 154.21
 
 5
 
 426.221
 
-Art. 11
-Rapports *
-1
-La CPS établit des rapports écrits traitant des questions concernant la protection des sites et du paysage pour toutes les affaires qui lui sont soumises. *
 2
 
 L’autorité qui confie le mandat peut convenir avec la CPS d’un délai pour
@@ -231,9 +228,9 @@ l’établissement du rapport. *
 Art. 12
 Instructions
 1
-La Direction de la justice, des affaires communales et des affaires ecclésiastiques règle dans des instructions les modalités de détail, notamment le déroulement des procédures à tous les niveaux, les obligations du directoire et des
-présidents ou présidentes des groupes, le mode de travail et l’organisation des
-groupes, ainsi que la rédaction des rapports.
+La Direction de l’intérieur et de la justice règle dans des instructions les mo dalités de détail, notamment le déroulement des procédures à tous les niveaux,
+les obligations du directoire et des présidents ou présidentes des groupes, le
+mode de travail et l’organisation des groupes, ainsi que la rédaction des rap ports. *
 Art. 13
 Abrogation d’un acte législatif
 1
@@ -289,6 +286,8 @@ Décision
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
+02.09.2020
 
 Entrée en vigueur
 01.01.2011
@@ -325,6 +324,8 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
+01.11.2020
 
 Elément
 
@@ -366,6 +367,8 @@ Art. 10 al. 3
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 2
+Art. 9 al. 1
+Art. 12 al. 1
 
 première version
 modifié
@@ -401,6 +404,8 @@ abrogé
 titre modifié
 modifié
 introduit
+modifié
+modifié
 
 10-94
 17-006
@@ -436,6 +441,8 @@ introduit
 17-006
 17-006
 17-006
+20-089
+20-089
 
 7
 
@@ -474,12 +481,14 @@ Art. 5 al. 2
 Art. 6 al. 2
 Art. 8 al. 1
 Art. 8 al. 2
+Art. 9 al. 1
 Art. 10 al. 1
 Art. 10 al. 2
 Art. 10 al. 3
 Art. 11
 Art. 11 al. 1
 Art. 11 al. 2
+Art. 12 al. 1
 
 27.10.2010
 08.02.2017
@@ -509,12 +518,14 @@ Art. 11 al. 2
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
 08.02.2017
+02.09.2020
 
 Entrée en vigueur
 01.01.2011
@@ -545,12 +556,14 @@ Entrée en vigueur
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
 01.04.2017
+01.11.2020
 
 Modification
 
@@ -586,10 +599,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 titre modifié
 modifié
 introduit
+modifié
 
 10-94
 17-006
@@ -619,9 +634,11 @@ introduit
 17-006
 17-006
 17-006
+20-089
 17-006
 17-006
 17-006
 17-006
 17-006
 17-006
+20-089
