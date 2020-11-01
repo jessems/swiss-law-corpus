@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-10-22"
-source: "https://www.lexfind.ch/tolv/191690/fr"
+version: "2020-11-02"
+source: "https://www.lexfind.ch/tolv/191907/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -40,6 +40,11 @@ Terminologie
 Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
 personnes s’appliquent indifféremment aux femmes et aux hommes.
 
+Etat de nécessité
+
+Art. 2a8) L’état de nécessité, au sens de l’article 60 de la Constitution
+cantonale3), est décrété.
+
 Cellule de
 coordination
 et de suivi
@@ -50,30 +55,23 @@ responsabilité du Département de l'économie et de la santé.
 
 l'emploi, dont l'hygiéniste du travail, le Service de la santé publique, l'Office de
 la culture et l'Office des sports.
-3 Elle est chargée de :
-
-a) coordonner l'information donnée au public;
 1
 
 818.101.26
-b)
-c)
-d)
+3 Elle est chargée de :
 
-e)
-f)
-
-renseigner les responsables de manifestations et d'établissements quant
+a) coordonner l'information donnée au public;
+b) renseigner les responsables de manifestations et d'établissements quant
 aux mesures de protection à mettre en œuvre;
-procéder à des contrôles;
-en cas de constat de non-respect des règles édictées par la Confédération
+c) procéder à des contrôles;
+d) en cas de constat de non-respect des règles édictées par la Confédération
 ou figurant dans la présente ordonnance, rédiger des rapports de
 dénonciation ou des rapports en vue de prendre des mesures appropriées,
 et prononcer des avertissements;
-fournir le soutien requis par les autorités cantonales mentionnées à
+e) fournir le soutien requis par les autorités cantonales mentionnées à
 l'article 4;
+f)
 instruire les demandes d'autorisation pour les grandes manifestations.
-
 4 Elle collabore étroitement avec la Police cantonale et les polices communales
 
 ainsi qu'avec les unités administratives concernées par les activités en
@@ -94,76 +92,19 @@ Obligation
 d'annonce des
 manifestations
 
-Art. 5 Toutes les manifestations réunissant plus de 30 personnes doivent être
-annoncées par écrit à la cellule de coordination et de suivi au moins 5 jours
-avant leur tenue. Un formulaire est disponible sur le site internet de la
-République et canton du Jura.
+Art. 511)
 
 Grandes
 manifestations
 
-Art. 6 1 Les demandes d’autorisation pour les manifestations comptant plus de
-1000 visiteurs ou personnes impliquées (grandes manifestations) doivent être
-adressées à la cellule de coordination et de suivi au moins 30 jours avant leur
-tenue.
-Elles doivent être accompagnées d’un plan de protection contenant les
-éléments figurant aux articles 4, 6a, alinéa 3, lettre c, 6b (pour les matchs des
-ligues professionnelles), et dans l’annexe, en particulier au chiffre 6, de
-l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de
-COVID-19 en situation particulière2).
-2
+Art. 611)
 
-2
-
-818.101.26
-3 L’organisateur doit prévoir dans son plan de protection que les participants ou
-
-les spectateurs ont l’obligation de porter un masque, sauf lorsqu’ils sont assis
-pour consommer des aliments ou des boissons; les exemptions prévues à
-l’article 3b, alinéa 2, lettres a, b, e et f, de l’ordonnance fédérale sur les mesures
-destinées à lutter contre l’épidémie de COVID-19 en situation particulière2)
-s’appliquent.
 Manifestations
 publiques de
 plus de
 15 personnes
 
-Art. 7 1 En complément aux dispositions figurant dans l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2), les règles supplémentaires suivantes s’appliquent aux
-manifestations publiques réunissant de 16 à 1000 personnes :
-a) les participants ou les spectateurs ont l’obligation de porter un masque, sauf
-lorsqu’ils sont assis pour consommer des aliments ou des boissons; les
-exemptions prévues à l’article 3b, alinéa 2, lettres a, b, e et f, de
-l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie
-de COVID-19 en situation particulière2) s’appliquent;
-b) dans les espaces de la manifestation où les clients peuvent consommer des
-aliments ou des boissons, la disposition des tables doit respecter
-scrupuleusement les distances requises figurant au chiffre 3.3 de l’annexe
-à l’ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie
-de COVID-19 en situation particulière2) ou une paroi de séparation doit être
-installée entre les tables;
-c) les cordonnées de tous les participants ou spectateurs sont collectées par
-table dans les espaces de la manifestation où les clients peuvent
-consommer des aliments ou des boissons; la collecte des coordonnées peut
-toutefois être limitée à une personne par table ou par groupe de personnes
-dans les espaces où les clients consomment principalement des aliments.
-2 La cellule de coordination et de suivi peut, sur demande de l’organisateur,
-
-accepter un plan de protection comprenant des modalités de consommation
-des aliments ou des boissons ainsi que de collecte des coordonnées différentes
-de celles prévues à l’alinéa 1, lettres b et c, dans la mesure où elles permettent
-d’assurer un niveau de protection équivalent.
-3 Pour
-
-les manifestations soumises à l’obligation d’annonce, la cellule de
-coordination et de suivi peut, pour le surplus, exiger la collecte des
-coordonnées des participants ou des spectateurs dans tous les espaces de la
-manifestation.
-
-3
-
-818.101.26
+Art. 711)
 
 Collecte de
 coordonnées
@@ -177,6 +118,10 @@ contre l’épidémie de COVID-19 en situation particulière2) sont tenus de
 conserver les coordonnées des personnes présentes regroupées par jour, de
 les traiter et les détruire conformément à l’article 5, alinéa 3, de l’ordonnance
 précitée.
+
+2
+
+818.101.26
 2 Lors
 
 de l’annonce de la manifestation, l’organisateur doit communiquer
@@ -193,116 +138,157 @@ manière regroupée par jour sous forme électronique.
 Etablissements
 publics
 
-Art. 9 1 Les établissements de restauration, y compris les bars, les boîtes de
-nuit, les discothèques et les salles de danse, dans lesquels des aliments ou
-des boissons peuvent être consommés doivent respecter scrupuleusement les
-distances requises figurant au chiffre 3.3 de l’annexe à l’ordonnance fédérale
-sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2) ou installer une paroi de séparation entre les tables.
-2 En complément aux dispositions figurant dans l’ordonnance fédérale sur les
+Art. 911)
 
+Mesures
+Art. 9a6)9) 1 Les manifestations et rassemblements, publics ou privés, y compris
+supplémentaires
+à titre temporaire dans le cercle familial, à l’intérieur comme à l’extérieur, réunissant plus de 5
+a) Manifestations participants sont interdits.
+et rassemblements
+2 Sont exceptés :
+
+a) les ménages de plus de 5 personnes;
+b) les services religieux et autres manifestations religieuses ainsi que les
+funérailles, moyennant la collecte des coordonnées des participants
+conformément à l’article 8;
+c) les assemblées législatives au niveau cantonal et communal ainsi que les
+séances des exécutifs;
+d) les assemblées de corporations de droit public ne pouvant être reportées;
+e) les manifestations politiques ou de la société civile, les récoltes de
+signatures et les activités officielles nécessaires à la tenue d'élections et
+votations.
+3 Ne
+
+sont notamment pas considérés comme des manifestations et des
+rassemblements au sens de l’alinéa premier :
+a) les rassemblements s’inscrivant dans l’activité professionnelle, à l’exclusion
+de ceux à caractère essentiellement social;
+b) les rassemblements dans le cadre des écoles et des établissements de
+formation;
+c) les audiences en justice et séances de conciliation tenues devant des
+autorités cantonales et communales.
+4 Est réservé l’article 9c pour le sport de haut niveau.
+
+3
+
+818.101.26
+
+b) Fermeture
+d’infrastructures
+
+Art. 9b10) 1 Les infrastructures d'accès public suivantes sont fermées au public :
+a) musées et salles d’exposition;
+b) salles de lecture, notamment celles des bibliothèques et des archives;
+c) cinémas;
+d) salles de concert;
+e) théâtres;
+f) casinos et salles de jeu;
+g) centres de sports, piscines, patinoires, fitness et toutes autres installations
+destinées aux activités sportives à l’intérieur;
+h) établissements de loisirs;
+i) centres de bien-être, à moins qu’ils n’appartiennent à un hôtel et qu’ils ne
+soient accessibles qu’à la clientèle de l’hôtel;
+j) restaurants, bars, discothèques, établissements de divertissement et autres
+établissements analogues;
+k) établissements à caractère érotique.
+2 Sont exceptés :
+
+a) la confection, la vente à l’emporter et la livraison de repas et de boissons;
+b) les cantines d’entreprises, d’établissements de formation et de structures
+d’accueil.
+3 Est réservé l’article 9c pour le sport de haut niveau.
+
+c) Sport
+
+Art. 9c10) Dans le domaine du sport, les matchs, les compétitions et les
+entraînements sont interdits, sous réserve :
+a) de l'article 6e, alinéa 1, lettres c et d, de l’ordonnance fédérale sur les
 mesures destinées à lutter contre l’épidémie de COVID-19 en situation
-particulière2), le plan de protection des établissements publics doit prévoir les
-dispositions suivantes :
-a) dans les établissements de restauration où les clients consomment
-principalement des aliments, la collecte des coordonnées d’au moins une
-personne par table ou par groupe de personnes;
-b) dans les autres établissements (p. ex. bars, boîtes de nuit, discothèques,
-salles de danse, etc.), la collecte des coordonnées de tous les clients;
-c) le dispositif d’identification doit permettre, de manière électronique :
- d’identifier formellement les clients;
- de vérifier l’exactitude des numéros de téléphone portable, ou à défaut des
-numéros de téléphone fixe, donnés par les clients;
- de collecter les heures d’arrivée et de départ des clients, ainsi que le
-numéro de table.
+particulière2);
+b) des entrainements individuels ou en groupe de 5 personnes au plus en
+extérieur moyennant le respect des distances et l'absence de contacts.
+
+d) Port
+obligatoire du
+masque
+
+Art. 9d10) 1 Le port du masque est obligatoire en permanence sur les lieux de
+travail clos (y compris dans les véhicules), notamment dans les bureaux des
+administrations publiques et des entreprises privées.
+Cette obligation ne s’applique pas pour les personnes pouvant attester
+qu’elles ne peuvent pas porter de masque pour des raisons particulières,
+notamment médicales, ainsi que pour les activités pour lesquelles le port d’un
+masque est impossible pour des raisons de sécurité ou à cause du type
+d’activité concernée, auquel cas la distanciation doit être respectée ou une
+paroi de séparation doit être installée.
+2
 
 4
 
 818.101.26
-3
+3 Elle ne s’applique également pas aux personnes travaillant seules dans un
 
-Les coordonnées vérifiées et les autres données collectées doivent être
-regroupées par jour, conservées sous format électronique, traitées et détruites
-conformément à l’article 5, alinéa 3, de l’ordonnance fédérale sur les mesures
-destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-4 Les exploitants doivent veiller à ce qu'une personne de contact soit joignable
+local ou se déplaçant seules dans un véhicule.
+e) Visite dans les
+établissements
 
-chaque jour entre 8h00 à 20h00.
-5 Ils doivent être en mesure de transmettre les listes de coordonnées au Service
-
-de la santé publique deux heures au plus tard après une demande de sa part,
-de manière regroupée par jour sous forme électronique.
-Mesures
-supplémentaires
-à titre temporaire
-
-Art. 9a6) 1 Les mesures supplémentaires suivantes sont ordonnées pour la
-période allant du 23 octobre 2020 à 17h au 15 novembre 2020 à minuit :
-a) le port du masque est obligatoire en permanence sur les lieux de travail clos
-(y compris dans les véhicules), notamment dans les bureaux des
-administrations publiques et des entreprises privées, sauf pour des raisons
-médicales ou des impératifs de sécurité, auquel cas la distanciation doit être
-respectée; les personnes travaillant seules dans un local ou se déplaçant
-seules dans un véhicule ne sont pas soumises à cette obligation;
-b) tous les rassemblements, rencontres et manifestations, publics ou privés,
-de plus de 15 personnes sont interdits; le Gouvernement peut octroyer, suite
-à une demande adressée à la cellule de coordination et de suivi au moins
-cinq jours avant la tenue de la manifestation, des dérogations s’il existe un
-intérêt public prépondérant et que l’organisateur présente un plan de
-protection adéquat; sont en outre autorisées sans limitation du nombre de
-participants les cérémonies funéraires et religieuses moyennant l'obligation
-du port du masque et la collecte des coordonnées des participants
-conformément à l'article 8;
-c) les visites dans les établissements hospitaliers, les établissements médicosociaux, les unités de vie psycho-gériatrique, les appartements protégés et
-les institutions sociales, de caractère public ou privé, sont réglementées
-comme il suit, sous réserve de mesures plus strictes adoptées par ces
-institutions :
-- chaque résident peut désigner jusqu’à deux personnes habilitées à lui
+Art. 9e10) Les visites dans les établissements hospitaliers, les établissements
+médico-sociaux, les unités de vie psycho-gériatrique, les appartements
+protégés et les institutions sociales, de caractère public ou privé, sont
+réglementées comme il suit, sous réserve de mesures plus strictes adoptées
+par ces institutions :
+a) chaque résident peut désigner jusqu’à deux personnes habilitées à lui
 rendre visite;
-- un résident peut recevoir au plus la visite d’une de ces deux personnes
-par jour durant une heure, moyennant le respect de mesures de
-précaution strictes;
-- toutes les autres visites sont interdites;
-- dans des cas de rigueur (p. ex. situations de fin de vie), la direction de
-l’institution peut, sous sa propre responsabilité, autoriser des
-dérogations;
-d) les établissements de divertissement au sens de l’article 10, lettre d, de la
-loi sur les auberges7), les établissements à caractère érotique et les autres
-établissements analogues sont fermés;
-5
+b) un résident peut recevoir au plus la visite d’une de ces deux personnes par
+jour durant une heure, moyennant le respect de mesures de précaution
+strictes;
+c) toutes les autres visites sont interdites;
+d) dans des cas de rigueur (p. ex. situations de fin de vie), la direction de
+l’institution peut, sous sa propre responsabilité, autoriser des dérogations
+.
 
-818.101.26
-e) les autres établissements publics, notamment les bars et restaurants, sont
-fermés tous les jours à 22h au plus tard;
-f) dans les établissements indiqués à la lettre e, quatre personnes au
-maximum peuvent être assises à la même table, à l’exception des
-personnes vivant dans le même ménage;
-g) les fitness sont fermés;
-h) les centres de bien-être (wellness) ne peuvent rester ouverts que
-moyennant le respect de plans de protection validés par la cellule de
-coordination et de suivi;
-i) les sports d’équipe et les sports de contact sont interdits, à l’exception de la
-pratique à huis clos à titre professionnel ainsi que de l’entraînement à titre
-individuel;
-j) les répétitions et les concerts de chorales sont interdits;
-k) dans les marchés et les foires, le port du masque est obligatoire; les
-exemptions prévues à l’article 3b, alinéa 2, lettres a, b et e, de l’ordonnance
-fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19
-en situation particulière2) s’appliquent; la consommation de boissons et
-d'aliments est interdite;
-l) dans le périmètre des écoles secondaires et des écoles postobligatoires, le
-port du masque est obligatoire pour les élèves et les étudiants lorsque ceuxci ne sont pas assis en classe.
-2 La cellule de coordination et de suivi peut octroyer des dérogations à l’alinéa 1,
+f) Dispositions
+particulières pour
+les écoles et
+établissements
+de formation
 
-lettre b, pour la période comprise entre le 23 octobre 2020 à 17h et le 25 octobre
-2020 à minuit si l’organisateur en fait la demande en présentant un plan de
-protection qui prévoit des mesures spécifiques pour empêcher la propagation
-de l’épidémie de COVID-19 et interrompre les chaînes de transmission.
+Art. 9f10) 1 Dans le périmètre des écoles du secondaire I, les élèves, le corps
+enseignant et les autres membres du personnel de ces écoles sont tenus de
+porter un masque lors d’activités présentielles. Font exceptions :
+a) les situations où le port du masque compliquerait considérablement
+l’enseignement;
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+pour des raisons particulières, notamment médicales.
+2 Dans les écoles du secondaire I et II, l’éducation physique ne peut avoir lieu
+
+qu’à l’extérieur, moyennant le port du masque et le respect des distances.
+
+Suspension du
+régime ordinaire
+
+Art. 9g10) Durant la période de validité des articles 9a à 9f de la présente
+ordonnance, l’application des articles 5 à 9 est suspendue.
+
+Dérogations
+
+Art. 9h8) Sur demande motivée, la cellule de coordination et de suivi peut
+accorder des dérogations aux mesures cantonales allant au-delà du droit
+fédéral s’il existe un intérêt public prépondérant et si un plan de protection
+prévoyant des mesures spécifiques et suffisantes pour empêcher la
+propagation de la COVID-19 et interrompre les chaînes de transmission est
+présenté.
+
 Abrogation
 
 Art. 10 L’ordonnance du 30 juin 2020 portant introduction de l'ordonnance
 fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 situation particulière est abrogée.
+
+5
+
+818.101.26
 
 Entrée en
 vigueur et durée
@@ -312,14 +298,10 @@ Art. 11 1 La présente ordonnance entre en vigueur le 22 octobre 2020.
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-
-6
-
-818.101.26
-
 3 Les articles 6, alinéa 3, et 7, alinéa 1, lettre a, déploient leurs effets jusqu’au
 
 6 décembre 2020.
+
 Delémont, le 20 octobre 2020
 
 AU NOM DU GOUVERNEMENT DE LA
@@ -328,25 +310,22 @@ Le président : Martial Courtet
 La chancelière : Gladys Winkler Docourt
 
 1)
-2)
-3)
-4)
-5)
-6)
-
-7)
 
 RS 818.101
 RS 818.101.26
-RSJU 101
-RSJU 521.1
-RSJU 810.01
-Introduit par le ch. I de l’ordonnance du 22 octobre 2020, en vigueur depuis le 23 octobre
+3) RSJU 101
+4) RSJU 521.1
+5) RSJU 810.01
+6) Introduit par le ch. I de l’ordonnance du 22 octobre 2020, en vigueur depuis le 23 octobre
 2020 à 17h00. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
-RSJU 935.11
+7) RSJU 935.11
+8) Introduit par le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2 novembre
+2020.
+9) Nouvelle teneur selon le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2
+novembre 2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
+10) Introduit par le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2 novembre
+2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
+11) Cette disposition est suspendue jusqu'au 15 novembre à minuit
+2)
 
-7
-
-818.101.26
-
-8
+6
