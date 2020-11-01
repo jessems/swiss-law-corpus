@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-fr-pdf-a.pdf"
+version: "2020-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 29 octobre 2020)
+du 19 juin 2020 (Etat le 2 novembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -381,6 +381,34 @@ Lutte contre les maladies
 civile ni aux récoltes de signatures. Les participants sont tenus de porter un masque
 facial; les exceptions prévues à l’art. 3b, al. 2, let. a et b, s’appliquent toutefois.
 Art. 6d19
+
+Dispositions particulières pour les établissements de formation
+
+1 Les activités présentielles sont interdites dans les établissements de formation. Sont
+
+exemptés de cette règle:
+a.
+
+les écoles obligatoires et les établissements du degré secondaire II;
+
+b.
+
+les activités didactiques indispensables pour la filière de formation et pour
+lesquelles la présence sur place est nécessaire;
+
+c.
+
+les leçons particulières.
+
+2 Les enfants et les adolescents du degré secondaire II ainsi que le corps enseignant
+
+et les autres membres du personnel de ces écoles sont tenus de porter un masque
+facial lors d’activités présentielles. Font exception les situations où le port du
+masque compliquerait considérablement l’enseignement.
+3 Pour les activités culturelles et sportives des adolescents du degré secondaire II, les
+
+règles applicables à la partie non professionnelle des art. 6e et 6f s’appliquent, à
+l’exception de la limitation de la taille du groupe.
 Art. 6e20
 
 Dispositions particulières pour le domaine du sport
@@ -388,6 +416,13 @@ Dispositions particulières pour le domaine du sport
 1 Dans le domaine du sport, les activités sportives suivantes, notamment les activités
 
 d’entraînement et les compétitions, sont autorisées dans les installations et les établissements accessibles au public ainsi qu’en plein air:
+
+19
+
+20
+
+6
+
 a.
 
 les activités sportives d’enfants et d’adolescents de moins de 16 ans, à
@@ -408,9 +443,17 @@ c.
 
 les activités d’entraînement et les compétitions de sportifs de haut niveau
 appartenant à l’un des cadres nationaux d’une fédération sportive nationale
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+O COVID-19 situation particulière
+
+818.101.26
+
 et s’entraînant à titre individuel, en groupes d’au maximum 15 personnes ou
 dans des équipes de compétition fixes;
-
 d.
 
 les activités d’entraînement et matches d’équipes appartenant à une ligue
@@ -429,23 +472,6 @@ Dispositions particulières pour le domaine de la culture
 des musées et des galeries, des bibliothèques, des archives et
 d’institutions culturelles comparables ne requiert que le plan de protection prévu à
 l’art. 4.
-
-19
-20
-
-21
-
-6
-
-Entre en vigueur le 2 nov. 2020 (RO 2020 4503).
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-
-O COVID-19 situation particulière
-
-818.101.26
 
 2 Dans le domaine de la culture, les activités suivantes, y compris l’utilisation des
 
@@ -484,7 +510,17 @@ protection spécifiques.
 4 Pour les manifestations en groupes d’au maximum 5 personnes au sens de l’al. 2,
 let. a, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas obligatoire.
 
+21
+
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+7
+
+818.101.26
 Art. 7
+
+Lutte contre les maladies
 
 Allégements accordés par les cantons
 
@@ -508,19 +544,6 @@ Mesures supplémentaires des cantons
 
 LEp augmente de telle manière que cette mesure n’est pas réalisable, le canton peut
 prévoir de limiter temporairement et de manière plus stricte que prescrit dans la
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
-concernant les installations et établissements accessibles au public et les manifestations
-ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-
-7
-
-818.101.26
-
-Lutte contre les maladies
-
 présente ordonnance le nombre de clients, de visiteurs ou de participants dans les
 installations, dans les établissements et dans les manifestations.
 2 Si le nombre d’infections est élevé localement ou menace de le devenir, le canton
@@ -561,6 +584,18 @@ doivent être prévues et mises en œuvre.
 1bis Dans les espaces clos, tous les employés sont tenus de porter un masque facial;
 
 cette obligation ne s’applique pas:
+22
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+
+O COVID-19 situation particulière
+
+818.101.26
+
 a.
 
 dans les espaces de travail où la distance entre les postes de travail peut être
@@ -578,22 +613,6 @@ aux personnes pouvant attester qu’elles ne peuvent pas porter de masque facial
 technique, organisation, personnel), notamment la mise en place de séparations
 physiques, la séparation des équipes ou le port d’un masque facial dans les espaces
 extérieurs et les véhicules.24
-23
-
-24
-
-8
-
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
-concernant les installations et établissements accessibles au public et les manifestations
-ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-
-O COVID-19 situation particulière
-
-818.101.26
-
 3 L’employeur respecte les recommandations de l’OFSP concernant la possibilité
 pour les employés de remplir leurs obligations professionnelles à domicile25.26
 
@@ -615,11 +634,9 @@ et aux lieux.
 
 compétentes doivent être appliquées sans délai.
 
-Section 5
-Obligation des cantons d’informer à propos des capacités sanitaires
-Art. 12
-Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
-coordonné les informations suivantes:
+23
+
+24
 
 25
 
@@ -627,6 +644,29 @@ coordonné les informations suivantes:
 27
 28
 
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
+épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
+Voici comment nous protéger.
+Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+RS 822.11
+RS 832.20
+
+9
+
+818.101.26
+
+Lutte contre les maladies
+
+Section 5
+Obligation des cantons d’informer à propos des capacités sanitaires
+Art. 12
+Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
+coordonné les informations suivantes:
 a.
 
 le nombre total et le taux d’occupation des lits d’hôpitaux;
@@ -651,19 +691,7 @@ e.
 les données concernant la disponibilité du personnel médical et du personnel
 soignant dans les hôpitaux;
 
-Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
-épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
-Voici comment nous protéger.
-Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-RS 822.11
-RS 832.20
-
-9
-
-818.101.26
 f.
-
-Lutte contre les maladies
 
 la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
@@ -693,7 +721,22 @@ Modification d’autres actes
 
 Les ordonnances suivantes sont modifiées comme suit:
 ...30
+29
+
+30
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Les mod. peuvent être consultées au RO 2020 2213.
+
+O COVID-19 situation particulière
+
 Art. 15
+
+818.101.26
 
 Entrée en vigueur et durée de validité
 
@@ -706,20 +749,11 @@ l’al. 2.
 
 5 ...33
 
-29
-
-30
 31
 32
 
 33
 
-10
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
-concernant les installations et établissements accessibles au public et les manifestations
-ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Les mod. peuvent être consultées au RO 2020 2213.
 Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
 grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
 Introduit par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs; grandes manifestations) (RO 2020 3547). Abrogé par le ch. I de l’O du 28 oct. 2020
@@ -730,9 +764,12 @@ Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 202
 Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
 installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
 
-O COVID-19 situation particulière
+11
 
 818.101.26
+
+Lutte contre les maladies
+
 Annexe34
 (art. 4, al. 3, et 5, al. 1)
 
@@ -778,17 +815,17 @@ d’un secteur à un autre de la manifestation.
 
 34
 
+12
+
 Mise à jour selon le ch. II des O du 2 sept. 2020 (Grandes manifestations)
 (RO 2020 3679), du 18 oct. 2020 (Obligation de porter un masque; recommandation du
 travail à domicile) (RO 2020 4159) et du 28 oct. 2020 (Mesures visant les personnes,
 concernant les installations et établissements accessibles au public et les manifestations
 ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
 
-11
+O COVID-19 situation particulière
 
 818.101.26
-
-Lutte contre les maladies
 
 2
 
@@ -856,12 +893,11 @@ entre chacun d’entre eux soit respectée.
 
 Les flux de personnes doivent être gérés de manière à pouvoir maintenir la
 distance requise entre toutes les personnes.
-
-12
-
-O COVID-19 situation particulière
+13
 
 818.101.26
+
+Lutte contre les maladies
 
 3.5
 
@@ -915,10 +951,4 @@ nuit, les coordonnées d’un seul membre de la famille ou du groupe suffisent.
 
 L’exploitant ou l’organisateur doit garantir la confidentialité des coordonnées qu’il collecte et la sécurité des données, notamment durant leur conservation.
 
-13
-
-818.101.26
-
 14
-
-Lutte contre les maladies
