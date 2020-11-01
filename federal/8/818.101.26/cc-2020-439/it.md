@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-it-pdf-a.pdf"
+version: "2020-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 29 ottobre 2020)
+del 19 giugno 2020 (Stato 2 novembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -374,7 +374,31 @@ RS 192.12
 
 Lotta contro le malattie
 
-Art. 6d 19
+Art. 6d19
+1 Le attività presenziali negli istituti di formazione sono vietate. Sono escluse dal
+
+divieto:
+a.
+
+le scuole dell’obbligo e le scuole del livello secondario II;
+
+b.
+
+le attività didattiche che sono una componente indispensabile di un corso di
+formazione e per lo svolgimento delle quali è richiesta la presenza sul posto;
+
+c.
+
+le lezioni individuali.
+
+2 Gli allievi e i docenti delle scuole del livello secondario II nonché il personale che
+
+lavora in queste scuole devono portare una mascherina facciale durante le attività
+presenziali. Sono fatte salve le situazioni in cui portare la mascherina complica
+notevolmente lo svolgimento della lezione.
+3 Alle attività sportive e culturali svolte con gli allievi delle classi del livello secon-
+
+dario II si applicano le prescrizioni per il settore non professionale di cui agli articoli 6e e 6f, fatta salva la limitazione della dimensione dei gruppi.
 Art. 6e20
 
 Disposizioni particolari per il settore dello sport
@@ -408,7 +432,25 @@ una lega prevalentemente professionistica.
 2 Per le attività sportive in gruppi fino a cinque persone di cui al capoverso 1 lette-
 
 re a e b non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
+
+19
+
+20
+
+6
+
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+
+Ordinanza COVID-19 situazione particolare
+
 Art. 6f 21
+
+818.101.26
 
 Disposizioni particolari per il settore culturale
 
@@ -420,31 +462,13 @@ delle necessarie strutture:
 
 a.
 
-19
-20
-
-21
-
-6
-
 nel settore non professionale:
 1. le attività di bambini e giovani fino al compimento dei 16 anni,
 2. le prove individuali di persone a partire dai 16 anni,
 3. le esibizioni individuali di persone e le prove ed esibizioni di gruppi fino a 15 persone a partire dai 16 anni, se le persone interessate portano
-una mascherina facciale e se è mantenuta la distanza obbligatoria; in loIn vigore il 2 nov. 2020 (RU 2020 4503).
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
-cali grandi si può rinunciare all’uso della mascherina facciale se vigono
+una mascherina facciale e se è mantenuta la distanza obbligatoria; in locali grandi si può rinunciare all’uso della mascherina facciale se vigono
 prescrizioni supplementari sul distanziamento e limitazioni della capienza;
+
 b.
 
 nel settore professionale: le prove e le esibizioni di artisti o corpi di artisti.
@@ -470,6 +494,11 @@ Art. 7
 Agevolazioni da parte dei Cantoni
 
 L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 5–6f se:22
+
+21
+
+22
+
 a.
 
 lo impongono interessi pubblici preponderanti; e
@@ -479,7 +508,18 @@ b.
 l’organizzatore o il gestore presentano un piano di protezione secondo
 l’articolo 4, che comprenda provvedimenti specifici per impedire la diffusione del coronavirus (COVID-19) e interrompere le catene di trasmissione.
 
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+
+7
+
+818.101.26
 Art. 8
+
+Lotta contro le malattie
 
 Provvedimenti supplementari dei Cantoni
 
@@ -500,20 +540,10 @@ Controllo e obblighi di collaborazione
 
 a.
 
-22
-
 su richiesta, presentare il loro piano di protezione alle autorità cantonali
 competenti;
 
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
-persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-
-7
-
-818.101.26
 b.
-
-Lotta contro le malattie
 
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
@@ -550,7 +580,19 @@ di natura medica, non possono portare mascherine facciali. 23
 
 2 I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP
 
-(sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine
+(sostituzione, misure tecniche, misure organizzative, misure di protezione indivi23
+
+8
+
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
+duale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine
 all’esterno e sui veicoli.24
 3 I datori di lavoro rispettano le raccomandazioni dell’UFSP sulla possibilità di
 adempiere da casa gli obblighi lavorativi25.26
@@ -562,32 +604,6 @@ Esecuzione, controlli e obblighi di collaborazione
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
 della legge del 13 marzo 196427 sul lavoro, l’esecuzione dell’articolo 10 compete
-
-23
-
-24
-
-25
-26
-27
-
-8
-
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
-persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
-pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
-Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-RS 822.11
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
 198128 sull’assicurazione contro gli infortuni.
 2 Le autorità esecutive
@@ -608,6 +624,11 @@ Art. 12
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
 
+24
+
+25
+26
+27
 28
 
 a.
@@ -628,6 +649,21 @@ d.
 
 numero totale e occupazione degli apparecchi per l’ossigenazione extracorporea a membrana (ECMO);
 
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
+pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+RS 822.11
+RS 832.20
+
+9
+
+818.101.26
+
+Lotta contro le malattie
+
 e.
 
 indicazioni sulla disponibilità di personale medico e infermieristico negli
@@ -638,14 +674,6 @@ f.
 capacità massima, segnatamente numero totale di tutti i pazienti e numero
 totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
-
-RS 832.20
-
-9
-
-818.101.26
-
-Lotta contro le malattie
 
 Sezione 6: Disposizioni penali
 Art. 1329
@@ -678,7 +706,6 @@ alle ore 00.00.
 4 ...32
 
 5 ...33
-
 29
 
 30

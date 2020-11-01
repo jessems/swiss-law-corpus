@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-de-pdf-a.pdf"
+version: "2020-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bekämpfung der Covid-19-Epidemie
 818.101.26
 
 (Covid-19-Verordnung besondere Lage)
-vom 19. Juni 2020 (Stand am 29. Oktober 2020)
+vom 19. Juni 2020 (Stand am 2. November 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 2 Buchstaben a und b des Epidemiengesetzes
@@ -360,7 +360,57 @@ notwendig sind.
 sammlungen sind die Artikel 4–6 nicht anwendbar. Die Teilnehmerinnen und Teilnehmer müssen eine Gesichtsmaske tragen; es gelten jedoch die Ausnahmen nach
 Artikel 3b Absatz 2 Buchstaben a und b.
 Art. 6d19
+
+Besondere Bestimmungen für Bildungseinrichtungen
+
+1 Präsenzveranstaltungen
+
+in Bildungseinrichtungen sind verboten. Vom Verbot
+
+ausgenommen sind:
+a.
+
+die obligatorischen Schulen und die Schulen der Sekundarstufe II;
+
+b.
+
+Unterrichtsaktivitäten, die notwendiger Bestandteil eines Bildungsgangs sind
+und für deren Durchführung eine Präsenz vor Ort erforderlich ist;
+
+c.
+
+Einzellektionen.
+
+2 Jugendliche in Schulen der Sekundarstufe II sowie deren Lehrpersonen und weite-
+
+res in diesen Schulen tätiges Personal müssen bei Präsenzveranstaltungen eine
+Gesichtsmaske tragen. Ausgenommen sind Situationen, in denen das Tragen einer
+Maske den Unterricht wesentlich erschwert.
+3 Für Aktivitäten in den Bereichen Sport und Kultur mit Jugendlichen in Klassen der
+
+Sekundarstufe II gelten die Vorgaben für den nichtprofessionellen Bereich der
+Artikel 6e und 6f mit Ausnahme der Beschränkung der Gruppengrösse.
+
+17
+
+18
+19
+
+6
+
+Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+SR 192.12
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 2. Nov. 2020 (AS 2020 4503).
+
+Covid-19-Verordnung besondere Lage
+
 Art. 6e20
+
+818.101.26
 
 Besondere Bestimmungen für den Sportbereich
 
@@ -368,15 +418,6 @@ Besondere Bestimmungen für den Sportbereich
 
 täten und Wettkämpfe, in öffentlich zugänglichen Einrichtungen und Betrieben
 sowie im Freien zulässig:
-
-17
-
-18
-19
-20
-
-6
-
 a.
 
 Sportaktivitäten von Kindern und Jugendlichen vor ihrem 16. Geburtstag,
@@ -394,23 +435,9 @@ Abstand eingehalten wird.
 c.
 
 Trainingsaktivitäten und Wettkämpfe von Leistungssportlerinnen und
--sportlern, die Angehörige eines nationalen Kaders eines nationalen Sport-
-
-Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-SR 192.12
-Tritt am 2. Nov. 2020 in Kraft (AS 2020 4503).
-Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
-
-verbands sind und die als Einzelpersonen, in Gruppen bis zu 15 Personen
+-sportlern, die Angehörige eines nationalen Kaders eines nationalen Sportverbands sind und die als Einzelpersonen, in Gruppen bis zu 15 Personen
 oder als beständige Wettkampfteams trainieren;
+
 d.
 
 Trainingsaktivitäten und Wettkampfspiele von Teams, die einer Liga mit
@@ -430,10 +457,30 @@ baren Kulturinstitutionen gilt einzig die Schutzkonzeptpflicht nach Artikel 4.
 
 a.
 
+20
+
+21
+
 im nichtprofessionellen Bereich:
 1. Aktivitäten von Kindern und Jugendlichen vor ihrem 16. Geburtstag,
 2. Proben von Einzelpersonen ab 16 Jahren,
-3. Auftritte von Einzelpersonen sowie Proben und Auftritte in Gruppen
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+
+7
+
+818.101.26
+
+Krankheitsbekämpfung
+
+3.
+
+Auftritte von Einzelpersonen sowie Proben und Auftritte in Gruppen
 bis zu 15 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen
 und der erforderliche Abstand eingehalten wird; auf das Tragen einer
 Gesichtsmaske kann verzichtet werden in grossen Räumlichkeiten,
@@ -461,19 +508,7 @@ Sängern nur zulässig, wenn das Schutzkonzept spezifische Schutzmassnahmen vors
 4 Veranstaltungen in Gruppen bis zu 5 Personen nach Absatz 2 Buchstabe a sind von
 
 der Pflicht zur Erarbeitung eines Schutzkonzepts nach Artikel 4 ausgenommen.
-
-21
-
-Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-
-7
-
-818.101.26
 Art. 7
-
-Krankheitsbekämpfung
 
 Erleichterungen durch die Kantone
 
@@ -504,7 +539,19 @@ solche unmittelbar, so kann der Kanton für eine begrenzte Zeit regional geltend
 Massnahmen nach Artikel 40 EpG treffen. Er hört vorgängig das BAG an und
 informiert dieses über die getroffene Massnahme.
 
+22
+
+8
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+
+Covid-19-Verordnung besondere Lage
+
 Art. 9
+
+818.101.26
 
 Kontrolle und Mitwirkungspflichten
 
@@ -521,18 +568,6 @@ den zuständigen kantonalen Behörden den Zutritt zu den Einrichtungen, Betriebe
 2 Stellen die zuständigen kantonalen Behörden fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht umgesetzt wird, so treffen sie die geeigneten
 Massnahmen. Sie können einzelne Einrichtungen oder Betriebe schliessen oder
 einzelne Veranstaltungen verbieten oder auflösen.
-
-22
-
-8
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
 
 4. Abschnitt:
 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
@@ -562,6 +597,24 @@ Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere
 
 tion, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die physische Trennung, getrennte Teams oder das Tragen
 von Gesichtsmasken in Aussenbereichen oder in Fahrzeugen.24
+
+23
+
+24
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+
+9
+
+818.101.26
+
+Krankheitsbekämpfung
+
 3 Die Arbeitgeber beachten die Empfehlungen des BAG betreffend die Erfüllung der
 
 Arbeitsverpflichtungen von zu Hause aus25.26
@@ -579,36 +632,8 @@ jederzeit unangemeldet Kontrollen durchführen.
 3 Die Arbeitgeber müssen den zuständigen Vollzugsbehörden den Zutritt zu den
 
 Räumlichkeiten und Örtlichkeiten gewähren.
-23
-
-24
-
-25
-
-26
-27
-28
-
-Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
-Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
-So schützen wir uns.
-Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
-SR 822.11
-SR 832.20
-
-9
-
-818.101.26
-
-Krankheitsbekämpfung
-
 4 Die Anordnungen der zuständigen Vollzugsbehörden bei deren Kontrollen vor Ort
+
 sind unverzüglich umzusetzen.
 
 5. Abschnitt:
@@ -616,6 +641,15 @@ Meldepflicht der Kantone betreffend die Kapazitäten in der
 Gesundheitsversorgung
 Art. 12
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
+
+25
+
+26
+27
+28
+
+10
+
 a.
 
 Gesamtzahl und Auslastung der Spitalbetten;
@@ -640,16 +674,22 @@ Angaben zur Verfügbarkeit von Medizinal- und Pflegepersonal in Spitälern;
 
 f.
 
-maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
+maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihAbrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
+Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
+So schützen wir uns.
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+SR 822.11
+SR 832.20
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
+ren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
 6. Abschnitt: Strafbestimmungen
 Art. 1329
 Mit Busse wird bestraft, wer:
-
-29
-
-10
-
 a.
 
 als Betreiber oder Organisator vorsätzlich seine Verpflichtungen nach Artikel 4 Absätze 1 und 2 sowie nach den Artikeln 5a und 6d–6f nicht einhält;
@@ -657,14 +697,6 @@ als Betreiber oder Organisator vorsätzlich seine Verpflichtungen nach Artikel 4
 b.
 
 eine nach Artikel 6 Absatz 1 verbotene Veranstaltung durchführt.
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -686,12 +718,17 @@ Kraft.
 4 ...32
 5 ...33
 
+29
+
 30
 31
 32
 
 33
 
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
 Die Änderungen können unter AS 2020 2213 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
