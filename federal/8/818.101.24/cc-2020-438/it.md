@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201019-it-pdf-a.pdf"
+version: "2020-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 19 ottobre 2020)
+del 19 giugno 2020 (Stato 2 novembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201,2
@@ -500,6 +500,71 @@ essere usate negli ospedali o negli studi medici per il contatto diretto con i p
 particolare gli obblighi di raccolta e di notifica degli eventi gravi.
 Art. 2416
 
+Analisi immunologiche degli antigeni SARS-CoV-2 mediante test
+rapidi
+
+1 Le analisi immunologiche degli antigeni SARS-CoV-2 mediante test rapidi posso-
+
+no essere eseguite unicamente nelle seguenti strutture:
+a.
+
+laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre
+201217 sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
+
+b.
+
+studi medici, farmacie e ospedali nonché centri di test gestiti dal Cantone o
+su suo incarico.
+
+2 I test possono essere eseguiti solo su persone che soddisfano i criteri di sospetto, di
+
+prelievo di campioni e di dichiarazione dell’UFSP del 28 ottobre 202018.
+15
+16
+17
+18
+
+8
+
+RS 812.213
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2),
+in vigore dal 2 nov. 2020 (RU 2020 4495).
+RS 818.101
+Consultabili su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
+obbligatoria > Formulari per la dichiarazione.
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
+3 Le strutture di cui al capoverso 1 lettera b possono eseguire i test senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano le
+seguenti condizioni:
+
+a.
+
+devono essere previsti e rispettati provvedimenti di sicurezza e piani di protezione adeguati per la protezione dell’uomo, degli animali, dell’ambiente e
+della diversità biologica;
+
+b.
+
+possono essere impiegati solo sistemi di test la cui affidabilità e prestazione
+soddisfano standard riconosciuti a livello internazionale;
+
+c.
+
+i test possono essere eseguiti solo da personale appositamente formato e secondo le istruzioni del produttore del test. L’interpretazione dei risultati deve
+avvenire sotto la sorveglianza di persone con le conoscenze tecniche specifiche necessarie; a tal fine è anche possibile rivolgersi a specialisti esterni;
+
+d.
+
+le strutture devono tenere una documentazione che dimostri la tracciabilità e
+la qualità dei sistemi di test impiegati. La documentazione deve essere conservata.
+
+4 I Cantoni sono competenti per i controlli del rispetto e l’applicazione delle presenti
+
+disposizioni nelle strutture di cui al capoverso 1 lettera b.
+
 Capitolo 3: Assistenza sanitaria
 Art. 25
 
@@ -514,22 +579,10 @@ vista medico, in particolare nei reparti di cure intense e di medicina interna g
 
 a.
 
-15
-16
-
-8
-
 mettere a disposizione o tenere a disposizione su richiesta le loro capacità
 nel settore stazionario; e
-RS 812.213
-Abrogato dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), con effetto dal
-18 set. 2020 (RU 2020 3695).
-
-Ordinanza 3 COVID-19
 
 b.
-
-818.101.24
 
 limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
@@ -537,60 +590,18 @@ limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
 stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti
 da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
-Art. 2617
+Art. 2619
 
-Assunzione delle spese per le analisi di biologia molecolare e
-sierologiche
+Assunzione delle spese per le analisi per il SARS-CoV-2
 
-1 La Confederazione assume le spese per le analisi di biologia molecolare e sierolo-
+1 La Confederazione assume le spese per le analisi di biologia molecolare per il
 
-giche per il SARS-CoV-2 effettuate in regime ambulatoriale dietro prescrizione
-medica su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di
-dichiarazione dell’UFSP del 24 giugno 202018.
-2 Per
+SARS-CoV-2, le analisi immunologiche degli antigeni SARS-CoV-2 e le analisi
+immunologiche per gli anticorpi contro il SARS-CoV-2 eseguite in regime ambulatoriale su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di
+19
 
-le analisi di biologia molecolare per il SARS-CoV-2 assume al massimo
-156 franchi. Questo importo è ripartito come segue:
-a.
-
-per il prelievo del campione compresi il colloquio medico-paziente, lo striscio nasofaringeo e il materiale di protezione nonché l’invio del risultato del
-test alla persona testata e all’UFSP, al massimo 50 franchi;
-
-b.
-
-per le analisi di biologia molecolare:
-1. se effettuate da laboratori su incarico di un altro fornitore di prestazioni
-autorizzato, al massimo 106 franchi, ossia 82 franchi per l’analisi e
-24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione,
-2. se effettuate da laboratori d’ospedale per i bisogni dell’ospedale, al
-massimo 87 franchi, ossia 82 franchi per l’analisi e 5 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
-
-3 Per le analisi sierologiche per il SARS-CoV-2 assume al massimo 99 franchi.
-
-Questo importo è ripartito come segue:
-
-17
-18
-
-a.
-
-per il prelievo del campione compresi il colloquio medico-paziente, il prelievo di sangue e il materiale di protezione nonché l’invio del risultato del
-test alla persona testata e all’UFSP, al massimo 50 franchi;
-
-b.
-
-per le analisi sierologiche:
-1. se effettuate da laboratori su incarico di un altro fornitore di prestazioni
-autorizzato, al massimo 49 franchi, ossia 25 franchi per l’analisi e
-24 franchi per il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione,
-2. se effettuate da laboratori d’ospedale per i bisogni dell’ospedale, al
-massimo 30 franchi, ossia 25 franchi per l’analisi e 5 franchi per il di-
-
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
-18 set. 2020 (RU 2020 3695).
-Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
-obbligatoria > Formulari per la dichiarazione
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2),
+in vigore dal 2 nov. 2020 (RU 2020 4495).
 
 9
 
@@ -598,86 +609,93 @@ obbligatoria > Formulari per la dichiarazione
 
 Lotta contro le malattie
 
-sbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione.
-4 Se lo stesso giorno sulla stessa persona sono effettuate un’analisi sierologica e una
-di biologia molecolare per il SARS-CoV-2, la Confederazione assume una tantum
-l’importo secondo i capoversi 2 lettera a e 3 lettera a nonché quello per il disbrigo
-dell’incarico, i costi generali e il materiale necessario per il prelievo del campione
-secondo i capoversi 2 lettera b e 3 lettera b.
-5 Assume le spese soltanto se le prestazioni di cui ai capoversi 1–4 sono fornite dai
+dichiarazione dell’UFSP del 28 ottobre 202020. Le prestazioni di cui sono assunte le
+spese e gli importi massimi per prestazione sono fissati nell’allegato 6. Il DFI può
+adeguare gli importi massimi all’evoluzione dei costi effettivi.
+2 La Confederazione assume le spese soltanto se le prestazioni secondo l’allegato 6
 
-seguenti fornitori di prestazioni:
+sono fornite dai seguenti fornitori di prestazioni:
 a.
 
 i seguenti fornitori di prestazioni secondo la legge federale del 18 marzo
-199419 sull’assicurazione malattie (LAMal):
+199421 sull’assicurazione malattie (LAMal):
 1. medici,
-2. ospedali,
-3. laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 199520 sull’assicurazione malattie (OAMal) e laboratori d’ospedale
-di cui all’articolo 54 capoverso 2 OAMal, che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 della legge del 28 settembre 201221 sulle epidemie;
+2. farmacisti,
+3. ospedali,
+4. laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 199522 sull’assicurazione malattie (OAMal) e laboratori d’ospedale
+di cui all’articolo 54 capoverso 2 OAMal, che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp23;
 
 b.
 
 centri di test gestiti dal Cantone o su suo incarico.
 
-6 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201422 sulla
+3 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201424 sulla
 
-vigilanza sull’assicurazione malattie (LVAMal) e l’assicurazione militare sono
-debitrici nei confronti dei fornitori di prestazioni secondo il capoverso 5 della rimunerazione della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo
-42 capoverso 2 LAMal.
-7 Per le prestazioni di cui ai capoversi 1–4 non è dovuta nessuna partecipazione ai
+vigilanza sull’assicurazione malattie e l’assicurazione militare sono debitrici nei
+confronti dei fornitori di prestazioni secondo il capoverso 2 della rimunerazione
+della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal.
+4 Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi
+secondo l’articolo 64 LAMal.
+5 Nel quadro delle prestazioni secondo l’allegato 6, i fornitori di prestazioni secondo
 
-costi secondo l’articolo 64 LAMal.
-8 I fornitori di prestazioni secondo il capoverso 5 non possono fatturare ulteriori
+il capoverso 2 non possono fatturare ulteriori spese alle persone sottoposte al test.
+Devono inoltre far usufruire il debitore della rimunerazione di sconti diretti o indiretti sugli importi secondo l’allegato 6 numeri 1–3.
+Art. 26a25
 
-spese alle persone sottoposte al test nel quadro delle prestazioni di cui ai capoversi
-1–4. Devono inoltre far usufruire il debitore della rimunerazione di sconti diretti o
-indiretti sugli importi secondo i capoversi 2 e 3.
-Art. 26a23
+Procedura per l’assunzione delle spese per le analisi per il SARSCoV-2
 
-Procedura per l’assunzione delle spese per le analisi
+1 I fornitori di prestazioni secondo l’articolo 26 capoverso 2 inviano all’assicuratore
 
-1 I fornitori di prestazioni secondo l’articolo 26 capoverso 5 inviano all’assicuratore
+la fattura per le prestazioni secondo l’allegato 6. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
 
-la fattura per le prestazioni di cui all’articolo 26 capoversi 1–4. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
-19
 20
+
 21
 22
 23
+24
+25
 
 10
 
+Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
+obbligatoria > Formulari per la dichiarazione
 RS 832.10
 RS 832.102
 RS 818.101
 RS 832.12
 Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I
-dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal 18 set. 2020 (RU 2020
-3695).
+dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in vigore dal 2 nov. 2020
+(RU 2020 4495).
 
 Ordinanza 3 COVID-19
 
 818.101.24
 
-2 I fornitori di prestazioni secondo l’articolo 26 capoverso 5 non possono fatturare le
+2 I fornitori di prestazioni secondo l’articolo 26 capoverso 2 non possono fatturare
 
-prestazioni di cui all’articolo 26 capoversi 1–4 applicando la posizione 3186.00
-dell’allegato 3 dell’ordinanza del 29 settembre 199524 sulle prestazioni.
-3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 6 presso il quale la
-persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal25.
-4 Gli assicuratori controllano le fatture e verificano se le prestazioni di cui all’arti-
+le prestazioni secondo l’allegato 6 numero 1 applicando la posizione 3186.00
+dell’allegato 3 dell’ordinanza del 29 settembre 199526 sulle prestazioni.
+3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 3 presso il quale la
+persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal27.
+4 Gli assicuratori controllano le fatture e verificano se le prestazioni secondo l’alle-
 
-colo 26 capoversi 2–5 sono state conteggiate correttamente. Nell’elaborazione dei
-dati osservano gli articoli 84–84b LAMal.
+gato 6 sono state conteggiate correttamente da un fornitore di prestazioni secondo
+l’articolo 26 capoverso 2. Nell’elaborazione dei dati osservano gli articoli 84–84b
+LAMal.
 5 Comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di
-prestazioni secondo l’articolo 26 capoverso 5 e l’importo rimunerato all’inizio di
-gennaio, aprile, luglio e ottobre, la prima volta all’inizio di ottobre del 2020. Gli
-uffici esterni di revisione degli assicuratori e dell’istituzione comune effettuano
-controlli ogni anno e fanno rapporto all’UFSP.
+prestazioni secondo l’articolo 26 capoverso 2 e l’importo rimunerato all’inizio di
+gennaio, aprile, luglio e ottobre. Annualmente, gli uffici esterni di revisione degli
+assicuratori e dell’istituzione comune controllano le dichiarazioni e fanno rapporto
+all’UFSP.
 6 La Confederazione rimborsa agli assicuratori le prestazioni da loro rimunerate a
 
 cadenza trimestrale.
+7 In caso di violazione dell’obbligo di dichiarazione di cui all’articolo 12 LEp28 da
+
+parte del fornitore di prestazioni, la Confederazione può esigere la restituzione della
+rimunerazione.
 
 Capitolo 4: Assemblee di società
 Art. 27
@@ -696,33 +714,32 @@ mediante un rappresentante indipendente designato dall’organizzatore.
 2 L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La
 
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
-più tardi quattro giorni prima della manifestazione.26
+più tardi quattro giorni prima della manifestazione.29
+
+26
+27
+28
+29
+
+RS 832.112.31
+RS 832.10
+RS 818.101
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+14 set. 2020 (RU 2020 3695).
+
+11
+
+818.101.24
+
+Lotta contro le malattie
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202027 è abrogata.
-
-24
-25
-26
-27
-
-RS 832.112.31
-RS 832.10
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
-14 set. 2020 (RU 2020 3695).
-[RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
-
-11
-
-818.101.24
-Art. 28a28
-
-Lotta contro le malattie
+L’ordinanza 2 COVID-19 del 13 marzo 202030 è abrogata.
+Art. 28a31
 
 Disposizione transitoria della modifica dell’11 settembre 2020
 
@@ -733,19 +750,22 @@ Art. 29
 Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
-2 Si applica fino al 13 settembre 2020.29
-3 ...30
+2 Si applica fino al 13 settembre 2020.32
+3 ...33
 4 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
-2021.31
+2021.34
 
-28
-29
 30
 31
+32
+33
+34
 
 12
 
+[RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
 Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
 18 set. 2020 (RU 2020 3695).
 Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli
@@ -758,13 +778,13 @@ Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 132
+Allegato 135
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen, tranne:
 
-32
+35
 
 –
 
@@ -851,9 +871,9 @@ Nuovo testo giusta il n. I dell’O del DFGP del 13 ago. 2020, in vigore dal 16 
 
 Lotta contro le malattie
 
-Allegato 233
+Allegato 236
 
-33
+36
 
 14
 
@@ -875,7 +895,7 @@ Restrizioni del traffico transfrontaliero delle persone
 
 Lotta contro le malattie
 
-Allegato 434
+Allegato 437
 (art. 11 cpv. 1, 19 cpv. 1 e 21 cpv. 2)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
@@ -910,7 +930,7 @@ i principi attivi elencati
 23. Desametasone
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
-34
+37
 
 16
 
@@ -945,7 +965,7 @@ Ordinanza 3 COVID-19
 
 2.
 
-Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 200135
+Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 200138
 relativa ai dispositivi medici
 
 1. Respiratori
@@ -958,7 +978,7 @@ preanalitici e gli strumenti)
 7. Soluzioni per infusioni
 8. Set per i prelievi (tubi e tamponi)
 
-35
+38
 
 RS 812.213
 
@@ -973,7 +993,7 @@ Lotta contro le malattie
 
 Dispositivi di protezione individuale e altri dispositivi
 Dispositivi di protezione individuale ai sensi dell’ordinanza
-del 25 ottobre 201736 sui DPI
+del 25 ottobre 201739 sui DPI
 
 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 2. Camici protettivi
@@ -991,7 +1011,7 @@ Altri dispositivi
 4. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
 
-36
+39
 
 18
 
@@ -1000,14 +1020,14 @@ RS 930.115
 Ordinanza 3 COVID-19
 
 818.101.24
-Allegato 537
+Allegato 540
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
 Elenco dei principi attivi per il trattamento del COVID-19
 1. Remdesivir
 2. Tocilizumab
 
-37
+40
 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 19 ott. 2020 (Elenco del materiale medico
 importante e elenco dei principi attivi per il trattamento del COVID-19), in vigore dal 19
@@ -1017,6 +1037,249 @@ ott. 2020 (RU 2020 4129).
 
 818.101.24
 
+Lotta contro le malattie
+
+Allegato 641
+(art. 26 e 26a)
+
+Prestazioni assunte e importi massimi per le analisi
+per il SARS-CoV-2
+1.
+
+Analisi di biologia molecolare per il SARS-CoV-2
+
+1.1
+
+Per le analisi di biologia molecolare per il SARS-CoV-2 la Confederazione
+assume al massimo 156 franchi.
+
+1.2.
+
+L’importo di cui al numero 1.1 comprende le prestazioni e i costi seguenti:
+a. per il prelievo del campione:
+Prestazione
+
+Importo massimo
+
+Colloquio con il paziente e prelievo del campione, 25 fr.
+compreso il materiale di protezione, da parte del
+medico, in laboratorio, in ospedale, nell’officina di
+un farmacista o in un centro di test
+Invio del risultato del test da parte del medico, del 2,50 fr.
+laboratorio, dell’ospedale, del farmacista o del
+centro di test alla persona testata e alle autorità
+competenti secondo l’articolo 12 capoverso 1 LEp42
+Colloquio medico-paziente dettagliato per stabilire 22,50 fr.
+l’indicazione da parte del medico, se del caso
+b.
+
+per l’analisi di biologia molecolare:
+Prestazione
+
+Importo massimo
+
+106 fr.
+Se eseguita da laboratori su incarico di un altro
+fornitore di prestazioni autorizzato, di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo del
+campione
+87 fr.
+Se eseguita da laboratori per i propri bisogni,
+di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
+41
+42
+
 20
+
+82 fr.
+24 fr.
+
+82 fr.
+5 fr.
+
+Introdotto dal n. II dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in
+vigore dal 2 nov. 2020 (RU 2020 4495).
+RS 818.101
+
+818.101.24
+
+Ordinanza 3 COVID-19
+
+e il materiale necessario per il prelievo del
+campione
+1.3
+
+Se a causa di un esaurimento temporaneo delle capacità di esecuzione con
+apparecchiature ad alte prestazioni l’analisi di biologia molecolare per il
+SARS-CoV-2 è eseguita mediante un metodo di biologia molecolare rapido,
+in aggiunta all’importo massimo di cui al numero 1.2 lettera b è concesso un
+supplemento di 22 franchi, a condizione che si tratti di un metodo con un
+tempo tecnico di analisi inferiore a 90 minuti e che le analisi siano eseguite
+singolarmente (non analisi multiple simultanee per lotto).
+
+2
+
+Analisi per gli anticorpi contro il SARS-CoV-2
+
+2.1
+
+Per le analisi per gli anticorpi contro il SARS-CoV-2, la Confederazione
+assume al massimo 99 franchi.
+
+2.2
+
+L’importo di cui al numero 2.1 comprende le prestazioni e i costi seguenti:
+a. per il prelievo del campione:
+Prestazione
+
+Importo massimo
+
+Colloquio medico-paziente dettagliato per stabilire
+l’indicazione da parte del medico
+
+22,50 fr.
+
+Prelievo del campione, compreso il materiale di prote- 25 fr.
+zione, da parte del medico, in laboratorio o in ospedale
+Invio del risultato del test alla persona testata e alle
+2,50 fr.
+autorità competenti secondo l’articolo 12 capoverso 1
+LEp
+b.
+
+per l’analisi per gli anticorpi contro il SARS-CoV-2:
+Prestazione
+
+Importo massimo
+
+49 fr.
+Se eseguita da laboratori su incarico di un altro
+fornitore di prestazioni autorizzato, di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo del
+campione
+30 fr.
+Se eseguita da laboratori d’ospedale per i bisogni
+dell’ospedale, di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo del
+campione
+
+25 fr.
+24 fr.
+
+25 fr.
+5 fr.
+
+21
+
+818.101.24
+
+Lotta contro le malattie
+
+3
+
+Analisi immunologiche degli antigeni SARS-CoV-2
+
+3.1
+
+Per le analisi immunologiche degli antigeni SARS-CoV-2, la Confederazione assume al massimo 99 franchi.
+
+3.2
+
+L’importo di cui al numero 3.1 comprende le prestazioni e i costi seguenti:
+a. per il prelievo del campione:
+Prestazione
+
+Importo massimo
+
+Colloquio con il paziente e prelievo del campione, 25 fr.
+compreso il materiale di protezione, da parte del
+medico, in laboratorio, in ospedale, nell’officina di
+un farmacista o in un centro di test
+Invio del risultato del test da parte del medico, del
+laboratorio, dell’ospedale, del farmacista o del
+centro di test alla persona testata e alle autorità
+competenti secondo l’articolo 12 capoverso 1 LEp
+
+2,50 fr.
+
+Colloquio medico-paziente dettagliato per stabilire 22,50 fr.
+l’indicazione da parte del medico, se del caso
+b.
+
+per l’analisi immunologica degli antigeni SARS-CoV-2:
+Prestazione
+
+Importo massimo
+
+Se eseguita da laboratori per i propri bisogni nonché 30 fr.
+nel laboratorio di uno studio medico, nell’officina di
+un farmacista o in un centro di test, di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico
+49 fr.
+Se eseguita da laboratori su incarico di un altro
+fornitore di prestazioni autorizzato, di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo
+del campione
+
+22
+
+25 fr.
+5 fr.
+
+25 fr.
+24 fr.
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
+4
+
+Assunzione dei costi in caso di più analisi su una persona
+lo stesso giorno
+
+4.1
+
+Se su una persona sono eseguite lo stesso giorno un’analisi di biologia
+molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi per gli anticorpi contro il SARS-CoV-2 secondo il numero 2, la Confederazione assume una tantum l’importo per il prelievo del campione secondo i numeri
+1.2 lettera a e 2.2 lettera a nonché quello per il disbrigo dell’incarico, i costi
+generali e il materiale necessario per il prelievo del campione secondo i numeri 1.2 lettera b e 2.2 lettera b.
+
+4.2
+
+Se su una persona sono eseguite lo stesso giorno un’analisi di biologia
+molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi degli antigeni SARS-CoV-2 secondo il numero 3, la Confederazione assume una tantum l’importo per il prelievo del campione secondo i numeri 1.2 lettera a e
+3.2 lettera a nonché quello per il disbrigo dell’incarico, i costi generali e il
+materiale necessario per il prelievo del campione o solo per il disbrigo
+dell’incarico secondo i numeri 1.2 lettera b e 3.2 lettera b.
+
+23
+
+818.101.24
+
+24
 
 Lotta contro le malattie
