@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "en"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201029/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201029-en-pdf-a.pdf"
+version: "2020-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Ordinance
 on Measures during the Special Situation
 to combat the COVID-19 Epidemic
 (COVID-19 Special Situation Ordinance)
-of 19 June 2020 (Status as of 29 October 2020)
+of 19 June 2020 (Status as of 2 November 2020)
 
 The Swiss Federal Council,
 on the basis of Article 6 paragraph 2 letters a and b of the Epidemics Act
@@ -385,10 +385,36 @@ SR 192.12
 5
 
 818.101.26
+Art. 6d19
 
 Disease Control
 
-Art. 6d19
+Special provisions for educational and training institutions
+
+1 Events
+
+requiring physical presence in educational and training institutions are
+prohibited. The following are exempt from this prohibition:
+a.
+
+primary and lower and upper secondary schools;
+
+b.
+
+teaching activities that are an essential part of the teaching programme and
+for which classroom presence is required;
+
+c.
+
+one-on-one lessons.
+
+2 Students, teaching staff and all other staff in upper secondary schools must wear a
+
+face mask in situations requiring physical presence. An exception to this requirement is situations in which wearing a face mask would significantly impede teaching.
+3 For sporting and cultural activities with classes of students in upper secondary
+
+schools, the provisions in Articles 6e and 6f relating to the non-professional sector
+apply with the exception of restrictions on group size
 Art. 6e20
 
 Special provisions that apply to the sports sector
@@ -404,9 +430,9 @@ b.
 
 sports activities that do not involve physical contact for individuals and
 groups of up to 15 persons over the age of 16:
-1. indoors: provided participants wear face masks and maintain the required distancing; face masks are not required in spacious premises
-provided additional distancing requirements and restrictions on numbers apply,
-2. outdoors: provided participants wear face masks or maintain the required distancing;
+1. indoors: provided participants wear face masks and maintain the required distance; face masks are not required in spacious premises provided additional distancing requirements and restrictions on numbers
+apply,
+2. outdoors: provided participants wear face masks or maintain the required distance;
 
 c.
 
@@ -422,7 +448,23 @@ a predominantly professional league.
 
 exempted from the requirement to draw up a precautionary measures plan under
 Article 4.
+
+19
+
+20
+
+6
+
+Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 2 Nov. 2020 (AS 2020 4503).
+Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+
+COVID-19 Ordinance Special Situation
+
 Art. 6f21
+
+818.101.26
 
 Special Provisions for the cultural sector
 
@@ -436,30 +478,14 @@ Article 4.
 required establishments and businesses:
 a.
 
-19
-20
-
-21
-
-6
-
 in the non-professional sector:
 1. activities for children and young persons under the age of 16,
 2. rehearsing or practising by individuals over the age of 16,
 3. performing by individuals, rehearsing, practising and performing in
 groups of up to 15 persons over the age of 16, provided participants
-Comes into force on 2 Nov. 2020 (AS 2020 4503).
-Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
-accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
-accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+wear face masks and maintain the required distance; face masks are not
+required in spacious premises provided additional distancing requirements and restrictions on numbers apply;
 
-COVID-19 Ordinance Special Situation
-
-818.101.26
-
-wear face masks and maintain the required distancing; face masks are
-not required in spacious premises provided additional distancing requirements and restrictions on numbers apply;
 b.
 
 in the professional sector: rehearsing, practising and performing by artists or
@@ -475,19 +501,23 @@ b.
 
 In the professional sector:
 1. performances involving choirs are prohibited;
-2. practising and performing that involves singers are only permitted if the
+2. practising and performing that involves singers is only permitted if the
 precautionary measures plan includes relevant protective measures.
 
 4 Events involving groups of up to 5 persons under paragraph 2 letter a are exempt
 
-from the requirement to draw up a precautionary measures plan under Article 4
-except.
+from the requirement to draw up a precautionary measures plan under Article 4.
 Art. 7
 
 Relaxation of requirements by the cantons
 
 The competent cantonal authority may authorise a relaxation of the requirements
 under Article 4 paragraphs 2–4 and Articles 5–6f provided:22
+
+21
+
+22
+
 a.
 
 overriding public interests so require; and
@@ -497,7 +527,17 @@ b.
 the organiser or operator submits a precautionary measures plan under Article 4 that includes specific measures to prevent the spread of the coronavirus
 (COVID-19) and to break transmission chains.
 
+Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+
+7
+
+818.101.26
 Art. 8
+
+Disease Control
 
 Additional measures by the cantons
 
@@ -507,6 +547,7 @@ EpidA increases to the extent that this measure is not practicable, the canton m
 a limited time introduce restrictions that exceed the requirements of this Ordinance
 on the number of guests, persons in attendance or participants in establishments and
 businesses and at events.
+
 2 If a high number of infections occur or are imminent in a localised area, the canton
 
 may introduce regionally applicable measures for a limited time under Article 40
@@ -517,17 +558,6 @@ Art. 9
 Inspections and obligations to cooperate
 
 1 The operator and organisers must:
-
-22
-
-Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
-accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-
-7
-
-818.101.26
-
-Disease Control
 
 a.
 
@@ -555,6 +585,11 @@ implement related measures.
 1bis All employees must wear face masks indoors. This requirement does not apply
 
 to:
+
+23
+
+8
+
 a.
 
 working areas in which the distancing between workplaces can be maintained, in particular where employees work in separate rooms;
@@ -567,6 +602,12 @@ because of the nature of the activity;
 c.
 
 persons who can prove that they are unable to wear face masks for compelling reasons, in particular medical reasons.23
+Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+
+COVID-19 Ordinance Special Situation
+
+818.101.26
 
 2 Employers shall take further measures in accordance with the STOP Principle
 
@@ -577,33 +618,9 @@ outdoors or in vehicles.24
 
 home25.26
 
-23
-
-24
-
-25
-
-26
-
-8
-
-shall observe the FOPH recommendations regarding working from
-
-Inserted by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
-accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
-accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
-Available at www.bag.admin.ch > Diseases > Infections diseases: outbreaks, Epidemics,
-Pandemics > Current outbreaks and epidemics > New coronavirus > Protect yourself and
-others
-Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work
-from home), in force since 19 Oct. 2020 (AS 2020 4159).
-
-COVID-19 Ordinance Special Situation
-
 Art. 11
 
-818.101.26
+shall observe the FOPH recommendations regarding working from
 
 Implementation, inspections and obligations to cooperate
 
@@ -630,6 +647,11 @@ Provision of Healthcare
 Art. 12
 The cantons are required to report the following to the Coordinated Medical Services regularly:
 
+24
+
+25
+
+26
 27
 28
 
@@ -648,8 +670,22 @@ c.
 the total number and occupancy of hospital beds in intensive care and the
 number of patients with COVID-19 currently being treated and ventilated in
 intensive care;
+Amended by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly
+accessible Establishments and Businesses and Events, and for the Protection of Employees), in force since 29 Oct. 2020 (AS 2020 4503).
+Available at www.bag.admin.ch > Diseases > Infections diseases: outbreaks, Epidemics,
+Pandemics > Current outbreaks and epidemics > New coronavirus > Protect yourself and
+others
+Inserted by No I of the O of 18 Oct. 2020 (Mandatory masks; Recommendation to work
+from home), in force since 19 Oct. 2020 (AS 2020 4159).
+SR 822.11
+SR 832.20
 
+9
+
+818.101.26
 d.
+
+Disease Control
 
 the total number and occupancy of devices for extracorporeal membrane oxygenation (ECMO);
 
@@ -663,16 +699,7 @@ the maximum numbers, i.e. the total number of patients and total number of
 COVID-19 patients, that can be treated by their hospitals, taking account of
 the available beds and the available staff.
 
-SR 822.11
-SR 832.20
-
-9
-
-818.101.26
-
 Section 6
-
-Disease Control
 
 Criminal Provisions
 
@@ -685,7 +712,7 @@ imposed on them in Article 4 paragraphs 1 and 2 or in Articles 5a and 6d–6f;
 
 b.
 
-holding a large-scale event under Article 6 paragraph 1.
+holding a large-scale event prohibited under Article 6 paragraph 1.
 
 Section 7
 
@@ -710,14 +737,11 @@ Commencement and duration
 3 ...31
 4 ...32
 5 ...33
-
 29
 
 30
 31
 32
-
-33
 
 10
 
@@ -731,8 +755,6 @@ Large-Scale Events) (AS 2020 3547). Repealed by No I of the O of 28 Oct. 2020
 (Measures that apply to Persons, publicly accessible Establishments and Businesses and
 Events, and for the Protection of Employees), with effect from 29 Oct 2020 (AS 2020
 4503).
-Inserted by No I of the O of 2. Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees),
-with effect from 29 Oct 2020 (AS 2020 4503).
 
 818.101.26
 
@@ -783,8 +805,12 @@ The operator or organiser shall inform the persons present (guests, participants
 the recording of contact details or the ban on moving from one sector of the
 event to another.
 
+33
+
 34
 
+Inserted by No I of the O of 2. Sept. 2020 (Large-Scale Events) (AS 2020 3679). Repealed by No I of the O of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and Businesses and Events, and for the Protection of Employees),
+with effect from 29 Oct 2020 (AS 2020 4503).
 Revised by No II of the O of 2 Sept. 2020 (Large-Scale Events) (AS 2020 3679), of 18
 Oct. 2020 (Mandatory masks; Recommendation to work from home) (AS 2020 4159) and
 of 28 Oct. 2020 (Measures that apply to Persons, publicly accessible Establishments and
@@ -900,8 +926,7 @@ systems or by using a contact form.
 The following details must be recorded:
 a. surname, first name, address and telephone number;
 b. in the case of businesses, in particular restaurant-type establishments
-and cinemas, and in the case of events with seats: the relevant seat or
-table number;
+and cinemas, and in the case of events with seats: the seat or table number;
 
 4.4bis
 
