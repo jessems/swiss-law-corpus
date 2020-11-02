@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.16"
-title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2020/21"
+title: "Verordnung über die Zulassungsbeschränkungen zum Master of Medicine (MMed) der Universität Freiburg im akademischen Jahr 2021/22"
 lang: "de"
-version: "2019-11-26"
-source: "https://www.lexfind.ch/tolv/32630/de"
+version: "2020-11-03"
+source: "https://www.lexfind.ch/tolv/191941/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6688"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 431.1.16
 Verordnung über die Zulassungsbeschränkungen
 zum Master of Medicine (MMed) der Universität Freiburg
-im akademischen Jahr 2020/21
-vom 26.11.2019 (Fassung in Kraft getreten am 26.11.2019)
+im akademischen Jahr 2021/22
+vom 03.11.2020 (Fassung in Kraft getreten am 03.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
@@ -22,14 +22,14 @@ Der Grosse Rat des Kantons Freiburg hat am 7. September 2016 die Einführung ein
 der Universität Freiburg, in Partnerschaft mit dem Freiburger Spital, genehmigt.
 Der Studiengang hat im Herbstsemester 2019 begonnen. Die Anzahl Studienplätze ist dabei insbesondere wegen der Anforderungen an die klinische Ausbildung beschränkt. Da zu erwarten ist, dass die Aufnahmekapazitäten überschritten werden, müssen die Kriterien für die Zuteilung der Studienplätze
 festgelegt werden.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 25. November 2019 dieser Verordnung zugestimmt.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 28 September 2020 dieser Verordnung zugestimmt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
 Geltungsbereich
 1
-Diese Verordnung gilt für Studierende, die ab dem Herbstsemester 2020 den
+Diese Verordnung gilt für Studierende, die ab dem Herbstsemester 2021 den
 Masterstudiengang Humanmedizin (Master of Medicine – MMed) an der
 Universität Freiburg absolvieren möchten.
 Art. 2
@@ -39,7 +39,7 @@ Die Anzahl Studienplätze ist auf 40 beschränkt.
 
 1
 
-Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2020/21 – V
+Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2021/22 – V
 
 431.1.16
 
@@ -61,24 +61,29 @@ d) zuletzt an Bewerberinnen und Bewerber, die an einer anerkannten ausländische
 erworben wurde, zum Masterstudium berechtigt (Studienplatznachweis); diesen gleichgestellt sind Inhaberinnen und Inhaber eines von der
 Universität Freiburg als äquivalent anerkannten ausländischen universitären Abschlusses in Humanmedizin.
 2
+Falls es aufgrund einer Vereinbarung zwischen der Universität Freiburg und
+einer anderen Universität über die Zuteilung von Studienplätzen nötig ist,
+darf von der Zuteilung gemäss Absatz 1 abgewichen werden.
+3
 Die Abschlüsse gemäss Absatz 1 Bst. b–d dürfen grundsätzlich nicht mehr
 als fünf Jahre alt sein.
-3
+4
 Sind innerhalb einer Kategorie gemäss Absatz 1 Bst. a–d mehr Bewerbungen vorhanden, als freie Studienplätze zur Verfügung stehen, so werden die
 Studienplätze nach den Noten, den Gründen der Studienwahl und in Ausnahmefällen den persönlichen Verhältnissen der Bewerberinnen und Bewerber
 zugeteilt.
-4
+5
 Die Studienplätze werden gemäss den von der Mathematisch-Naturwissenschaftlichen und Medizinischen Fakultät erlassenen Richtlinien zugeteilt.
+
+2
+
+Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2021/22 – V
+
+431.1.16
+
 Art. 4
 Vorbehaltene Bestimmungen
 1
 Die Bestimmungen über die Zulassung an die Universität Freiburg, die Zulassung zum Masterstudium und die Bestimmungen über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg bleiben vorbehalten.
-2
-
-Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2020/21 – V
-
-431.1.16
-
 Art. 5
 Zulassungsentscheid
 1
@@ -101,13 +106,13 @@ Universität Freiburg kann bei der Rekurskommission der Universität Freiburg Be
 
 3
 
-Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2020/21 – V
+Universität, Zulassungsbeschränkungen zum Master of Medicine im Jahr 2021/22 – V
 
 431.1.16
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-26.11.2019
+03.11.2020
 
 Berührtes Element
 Erlass
@@ -116,8 +121,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-26.11.2019
-2019_092
+03.11.2020
+2020_142
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -127,10 +132,10 @@ Erlass
 Grunderlass
 
 Beschluss
-26.11.2019
+03.11.2020
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-26.11.2019
-2019_092
+03.11.2020
+2020_142
