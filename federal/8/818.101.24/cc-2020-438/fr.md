@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordonnance 3 du 19 juin 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) (Ordonnance 3 COVID-19)"
 lang: "fr"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201102-fr-pdf-a.pdf"
+version: "2020-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance 3
 sur les mesures destinées à lutter contre le coronavirus
 (COVID-19)
 (Ordonnance 3 COVID-19)
-du 19 juin 2020 (Etat le 19 octobre 2020)
+du 19 juin 2020 (Etat le 3 novembre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 3 et 8 de la loi COVID-19 du 25 septembre 20201,2
@@ -820,10 +820,6 @@ Bulgarie
 
 –
 
-Canada
-
-–
-
 Chypre
 
 –
@@ -833,10 +829,6 @@ Corée (Sud)
 –
 
 Croatie
-
-–
-
-Géorgie
 
 –
 
@@ -872,18 +864,18 @@ Saint-Siège
 
 –
 
-Thaïlande
+Singapour
 
 –
 
-Tunisie
+Thaïlande
 
 –
 
 Uruguay
 
-Nouvelle teneur selon le ch. I de l’O du DFJP du 13 août 2020, en vigueur depuis le
-16 août 2020 (RO 2020 3553).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 29 oct. 2020, en vigueur depuis le
+3 nov. 2020 (RO 2020 4521).
 
 13
 
@@ -1106,11 +1098,20 @@ compétentes selon l’art. 12, al. 2, LEp
 pour le traitement du mandat, les frais
 24 Fr.
 généraux et le matériel de prélèvement
-
+Pour la réalisation par des laboratoires pour leurs
+besoins propres, à savoir:
+pour l’analyse et l’annonce aux autorités
+compétentes selon l’art. 12, al. 2, LEp
+pour le traitement du mandat, les frais
+généraux et le matériel de prélèvement
 41
 42
 
 20
+
+87 Fr.
+82 Fr.
+5 Fr.
 
 Introduite par le ch. II de l’O du 28 oct. 2020 (Tests rapides de l’antigène SARS-CoV-2),
 en vigueur depuis le 2 nov. 2020 (RO 2020 4495).
@@ -1119,18 +1120,6 @@ RS 818.101
 818.101.24
 
 O 3 COVID-19
-
-87 Fr.
-
-Pour la réalisation par des laboratoires pour leurs
-besoins propres, à savoir:
-pour l’analyse et l’annonce aux autorités
-compétentes selon l’art. 12, al. 2, LEp
-pour le traitement du mandat, les frais
-généraux et le matériel de prélèvement
-
-82 Fr.
-5 Fr.
 
 1.3
 
@@ -1191,16 +1180,6 @@ pour l’analyse et l’annonce aux autorités
 compétentes selon l’art. 12, al. 2, LEp
 pour le traitement du mandat, les frais
 généraux et le matériel de prélèvement
-
-25 Fr.
-24 Fr.
-
-21
-
-818.101.24
-
-Lutte contre les maladies
-
 Pour la réalisation par des laboratoires hospitaliers
 pour les besoins propres de l’hôpital , à savoir:
 pour l’analyse et l’annonce aux autorités
@@ -1208,9 +1187,18 @@ compétentes selon l’art. 12, al. 2, LEp
 pour le traitement du mandat, les frais
 généraux et le matériel de prélèvement
 
+25 Fr.
+24 Fr.
+
 30 Fr.
 25 Fr.
 5 Fr.
+
+21
+
+818.101.24
+
+Lutte contre les maladies
 
 3.
 
@@ -1264,17 +1252,11 @@ compétentes selon l’art. 12, al. 2, LEp
 pour le traitement du mandat, les frais
 généraux et le matériel de prélèvement
 
-22
-
 25 Fr.
 5 Fr.
 
 25 Fr.
 24 Fr.
-
-O 3 COVID-19
-
-818.101.24
 
 4
 
@@ -1287,9 +1269,16 @@ Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1 et
 une analyse des anticorps contre le SARS-CoV-2 selon le ch. 2 sont réalisées
 le même jour sur une personne, la Confédération prend en charge une seule
 fois le montant pour le prélèvement de l’échantillon selon les ch. 1.2, let. a,
-et 2.2, let. a, et une seule fois le montant comprenant le traitement du mandat, les frais généraux et le matériel de prélèvement visé aux ch. 1.2, let. b, et
-2.2, let. b.
+et 2.2, let. a, et une seule fois le montant comprenant le traitement du man-
 
+22
+
+O 3 COVID-19
+
+818.101.24
+
+dat, les frais généraux et le matériel de prélèvement visé aux ch. 1.2, let. b, et
+2.2, let. b.
 4.2
 
 Si une analyse de biologie moléculaire pour le SARS-CoV-2 selon le ch. 1 et

@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201102-it-pdf-a.pdf"
+version: "2020-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 2 novembre 2020)
+del 19 giugno 2020 (Stato 3 novembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201,2
@@ -782,11 +782,10 @@ Allegato 135
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
-Tutti gli Stati al di fuori dello spazio Schengen, tranne:
+Tutti gli Stati al di fuori dello spazio Schengen, tranne
+–
 
 35
-
-–
 
 Andorra
 
@@ -800,10 +799,6 @@ Bulgaria
 
 –
 
-Canada
-
-–
-
 Cipro
 
 –
@@ -813,10 +808,6 @@ Corea (Sud)
 –
 
 Croazia
-
-–
-
-Georgia
 
 –
 
@@ -852,18 +843,18 @@ Santa Sede
 
 –
 
-Thailandia
+Singapore
 
 –
 
-Tunisia
+Thailandia
 
 –
 
 Uruguay
 
-Nuovo testo giusta il n. I dell’O del DFGP del 13 ago. 2020, in vigore dal 16 ago. 2020
-(RU 2020 3553).
+Nuovo testo giusta il n. I dell’O del DFGP del 29 ott. 2020, in vigore dal 3 nov. 2020
+(RU 2020 4521).
 
 13
 
@@ -1087,13 +1078,7 @@ competenti secondo l’articolo 12 capoverso
 per il disbrigo dell’incarico, i costi generali
 e il materiale necessario per il prelievo del
 campione
-87 fr.
-Se eseguita da laboratori per i propri bisogni,
-di cui:
-per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
-per il disbrigo dell’incarico, i costi generali
+
 41
 42
 
@@ -1101,9 +1086,6 @@ per il disbrigo dell’incarico, i costi generali
 
 82 fr.
 24 fr.
-
-82 fr.
-5 fr.
 
 Introdotto dal n. II dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in
 vigore dal 2 nov. 2020 (RU 2020 4495).
@@ -1113,8 +1095,19 @@ RS 818.101
 
 Ordinanza 3 COVID-19
 
+87 fr.
+Se eseguita da laboratori per i propri bisogni,
+di cui:
+per l’analisi e la dichiarazione alle autorità
+competenti secondo l’articolo 12 capoverso
+2 LEp
+per il disbrigo dell’incarico, i costi generali
 e il materiale necessario per il prelievo del
 campione
+
+82 fr.
+5 fr.
+
 1.3
 
 Se a causa di un esaurimento temporaneo delle capacità di esecuzione con
@@ -1169,6 +1162,16 @@ competenti secondo l’articolo 12 capoverso
 per il disbrigo dell’incarico, i costi generali
 e il materiale necessario per il prelievo del
 campione
+
+25 fr.
+24 fr.
+
+21
+
+818.101.24
+
+Lotta contro le malattie
+
 30 fr.
 Se eseguita da laboratori d’ospedale per i bisogni
 dell’ospedale, di cui:
@@ -1180,16 +1183,7 @@ e il materiale necessario per il prelievo del
 campione
 
 25 fr.
-24 fr.
-
-25 fr.
 5 fr.
-
-21
-
-818.101.24
-
-Lotta contro le malattie
 
 3
 
@@ -1234,6 +1228,16 @@ per l’analisi e la dichiarazione alle autorità
 competenti secondo l’articolo 12 capoverso
 2 LEp
 per il disbrigo dell’incarico
+
+22
+
+25 fr.
+5 fr.
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 49 fr.
 Se eseguita da laboratori su incarico di un altro
 fornitore di prestazioni autorizzato, di cui:
@@ -1244,17 +1248,8 @@ per il disbrigo dell’incarico, i costi generali
 e il materiale necessario per il prelievo
 del campione
 
-22
-
-25 fr.
-5 fr.
-
 25 fr.
 24 fr.
-
-Ordinanza 3 COVID-19
-
-818.101.24
 
 4
 
