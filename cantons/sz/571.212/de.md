@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-26"
-source: "https://www.lexfind.ch/tolv/191661/de"
+version: "2020-11-03"
+source: "https://www.lexfind.ch/tolv/191856/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie 1
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf Art. 40 des Bundesgesetzes über die Bekämpfung übertragbarer
 Krankheiten des Menschen vom 28. September 2012 (Epidemiengesetz, EpG) 2
-und Art. 8 der Verordnung über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung besondere
-Lage) 3,
+sowie Art. 2 und 8 der Verordnung über Massnahmen in der besonderen Lage zur
+Bekämpfung der Covid-19-Epidemie vom 19. Juni 2020 (Covid-19-Verordnung
+besondere Lage) 3,
 
-beschliesst:
+beschliesst 4:
 §1
 
 Gegenstand und Zweck
@@ -31,22 +32,10 @@ Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu
 verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Personen zu schützen.
 1
 
-§24
+§25
+§36
 
-Maskentragepflicht
-a) an Veranstaltungen
-
-Veranstalter und teilnehmende Personen nach § 5 Abs. 3 haben eine Maske zu
-tragen.
-2
-Von der Maskentragepflicht ausgenommen sind Personen, die:
-a) nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
-b) eine Rede halten.
-1
-
-§35
-
-b) Arbeitsplatz
+Maskentragepflicht am Arbeitsplatz
 
 In Innenräumen muss jede arbeitende Person eine Gesichtsmaske tragen.
 Von der Maskentragepflicht ausgenommen sind Personen, die:
@@ -54,34 +43,32 @@ a) allein in einem geschlossenen Raum arbeiten, namentlich in einem Einzelbüro;
 b) nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können;
 c) Tätigkeiten ausüben, bei welchen aus Sicherheitsgründen oder aufgrund der
 Art der Tätigkeit keine Maske getragen werden kann.
-
+3
+Im Übrigen gelten die weiteren Präventionsmassnahmen nach Art. 10 Covid-19Verordnung besondere Lage.
 1
 2
 
-§46
+§47
 
 Schulen
 
 An den Schulen gelten die Vorgaben des Bildungsdepartementes.
+§58
+
+Veranstaltungen
+
+Es ist verboten, Veranstaltungen mit über 30 Personen durchzuführen. Nicht
+mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen.
+
+1
+
 1
 
 SRSZ 1.2.2021
 
-§57
+Für Versammlungen politischer Körperschaften, politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen gilt Art. 6c Covid-19-Verordnung besondere Lage.
 
-Veranstaltungen
-
-An Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen),
-die in nicht öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen höchstens zehn Personen teilnehmen.
 2
-Es ist verboten, Veranstaltungen mit über 30 Personen durchzuführen. Nicht
-mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mitwirken.
-3
-Von der Beschränkung der Personenzahl ausgenommen sind:
-a) politische Versammlungen der Legislativen auf kantonaler und kommunaler
-Ebene;
-b) politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen.
-1
 
 §6
 
@@ -93,29 +80,32 @@ Art. 83 Abs. 1 Bst. j und Abs. 2 EpG strafrechtlich geahndet werden.
 
 Inkrafttreten und Veröffentlichung
 
-Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 8
+Diese Verordnung tritt am 16. Oktober 2020 in Kraft. 9
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
 1
 2
 
-GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22) und vom 25. Oktober 2020 (GS
-26-23).
+GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623) und vom 30. Oktober 2020 (GS 26-24).
 SR 818.101.
 3
 SR 818.101.26.
 4
-Überschrift in der Fassung vom 20. Oktober 2020; Abs. 1 in der Fassung vom und Abs. 2 neu
-eingefügt am 25. Oktober 2020.
+Ingress in der Fassung vom 30. Oktober 2020
 5
-Überschrift, Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. Oktober 2020.
+Aufgehoben am 30. Oktober 2020.
 6
-Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
+Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. Oktober 2020; Überschrift in der
+Fassung vom und Abs. 3 neu eingefügt am 30. Oktober 2020.
 7
-Überschrift, Abs. 1 bis 3 in der Fassung vom 25. Oktober 2020.
+Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
 8
-Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610) und vom 25. Oktober
-2020 am 26. Oktober 2020 (Abl 2020 2674) in Kraft getreten.
+Überschrift in der Fassung vom 25. Oktober 2020; Abs. 1 und 2 in der Fassung vom, Abs. 3
+aufgehoben am 30. Oktober 2020.
+9
+Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
+2020 am 26. Oktober 2020 (Abl 2020 2674) und vom 30. Oktober 2020 am 3. November 2020
+(Abl 2020 2722) in Kraft getreten.
 1
 
 2
