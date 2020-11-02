@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201102-de-pdf-a.pdf"
+version: "2020-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201103/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung 3
 über Massnahmen zur Bekämpfung des Coronavirus
 (Covid-19)
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 2. November 2020)
+vom 19. Juni 2020 (Stand am 3. November 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 20201,2
@@ -788,10 +788,6 @@ Bulgarien
 
 –
 
-Georgien
-
-–
-
 Heiliger Stuhl
 
 –
@@ -801,10 +797,6 @@ Irland
 –
 
 Japan
-
-–
-
-Kanada
 
 –
 
@@ -836,11 +828,11 @@ San Marino
 
 –
 
-Thailand
+Singapur
 
 –
 
-Tunesien
+Thailand
 
 –
 
@@ -850,8 +842,8 @@ Uruguay
 
 Zypern
 
-Fassung gemäss Ziff. I der V des EJPD vom 13. Aug. 2020, in Kraft seit 16. Aug. 2020
-(AS 2020 3553).
+Fassung gemäss Ziff. I der V des EJPD vom 29. Okt. 2020, in Kraft seit 3. Nov. 2020
+(AS 2020 4521).
 
 13
 
@@ -1079,6 +1071,7 @@ Overheadkosten und das
 Probenentnahmematerial
 
 106 Fr.
+
 82 Fr.
 24 Fr.
 
@@ -1159,8 +1152,10 @@ eines anderen zugelassenen Leistungserbringers,
 davon:
 für die Analyse und die Meldung an die
 Behörden nach Artikel 12 Absatz 2 EpG
+für die Auftragsabwicklung, die
 
 49 Fr.
+
 25 Fr.
 
 21
@@ -1173,7 +1168,6 @@ Leistung
 
 Höchstbetrag
 
-für die Auftragsabwicklung, die
 Overheadkosten und das
 Probenentnahmematerial
 
@@ -1233,6 +1227,7 @@ oder in einem Testzentrum: davon:
 für die Analyse und die Meldung an die
 Behörden nach Artikel 12 Absatz 2 EpG
 für die Auftragsabwicklung
+
 22
 
 25 Fr.
