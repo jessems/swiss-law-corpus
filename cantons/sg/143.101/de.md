@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "143.101"
-title: "Verordnung über die Lohnfortzahlung bei Leistung von Assistenzdienst für die Bewältigung der Corona-Krise"
+title: "Verordnung über die Lohnfortzahlung bei Leistung von Assistenzdienst für die Bewältigung der Corona-Krise in der zweiten Pandemiewelle"
 lang: "de"
-version: "2020-03-06"
-source: "https://www.lexfind.ch/tolv/187900/de"
+version: "2020-11-04"
+source: "https://www.lexfind.ch/tolv/193491/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32500"
 format: "pdf"
 ---
@@ -15,8 +15,8 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Lohnfortzahlung bei Leistung von Assistenzdienst für
-die Bewältigung der Corona-Krise
-vom 21. April 2020 (Stand 6. März 2020)
+die Bewältigung der Corona-Krise in der zweiten Pandemiewelle
+vom 22. Dezember 2020 (Stand 4. November 2020)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -36,8 +36,8 @@ Vollständige Lohnfortzahlung
 
 Abweichend von Art. 51 Abs. 1 Bst. b des Personalgesetzes vom 25. Januar
 20114 beträgt die Lohnfortzahlung bei der Leistung von Assistenzdienst und
-gleichwertigen Einsätzen zwischen dem 6. März und dem 30. Juni 2020 zur Unterstützung der zivilen Behörden bei der Bewältigung der Corona-Krise stets 100
-Prozent des Lohns.
+gleichwertigen Einsätzen zwischen dem 4. November 2020 und dem 31. März
+2021 zur Unterstützung der zivilen Behörden bei der Bewältigung der CoronaKrise stets 100 Prozent des Lohns.
 1
 
 1
@@ -46,11 +46,11 @@ Prozent des Lohns.
 4
 
 sGS 111.1.
-Rückwirkend in Vollzug ab 6. März 2020 bis 31. Dezember 2020.
+Rückwirkend in Vollzug ab 4. November 2020 bis 31. März 2021.
 sGS 143.1.
 sGS 143.1.
 
-nGS 2020-026
+nGS 2020-118
 
 143.101
 
@@ -62,16 +62,16 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-026
+2020-118
 
 Erlassdatum Vollzugsbeginn
-21.04.2020
-06.03.2020
+22.12.2020
+04.11.2020
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-21.04.2020
-06.03.2020
+22.12.2020
+04.11.2020
 Erlass
 
 2
@@ -80,4 +80,4 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2020-026
+2020-118
