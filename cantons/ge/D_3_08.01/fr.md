@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08.01"
 title: "Règlement d'application de la loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2019-11-13"
-source: "https://www.lexfind.ch/tolv/190369/fr"
+version: "2020-11-04"
+source: "https://www.lexfind.ch/tolv/191865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31843"
 format: "pdf"
 ---
@@ -392,7 +392,7 @@ Dîner
 
 Souper Pension complète
 
-jour
+Jour
 
 3,50 fr.
 
@@ -402,7 +402,7 @@ jour
 
 21,50 fr.
 
-mois
+Mois
 
 105 fr.
 
@@ -416,24 +416,24 @@ mois
 
 7 740 fr.
 
-an
+An
 
 b) logement
 
 Adultes Logement Pension et logement
-jour
+Jour
 
 11,50 fr.
 
 33 fr.
 
-mois
+Mois
 
 345 fr.
 
 990 fr.
 
-an
+An
 
 4 140 fr.
 
@@ -663,14 +663,14 @@ le marché immobilier entre le 1er janvier de l’année précédant l’année 
 notamment lorsque le nombre de transactions constatées durant la période est très faible ou que certaines d'entre elles présentent un caractère exceptionnel.(4)
 2 Demeure réservée la catégorie des immeubles HBM, HLM, HCM et HM, soumis au régime institué par la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977, pour lesquels le taux de capitalisation est fondé sur le taux de rendement moyen admis, durant l’année fiscale, par l’office cantonal du logement et de la planification foncière. (6)
-Année fiscale 2019
+Année fiscale 2020
 
-3 Pour l'année fiscale 2019, les taux de capitalisation des immeubles locatifs sont les suivants :
-a) 3,91% pour les immeubles de logements;
+3 Pour l'année fiscale 2020, les taux de capitalisation des immeubles locatifs sont les suivants :
+a) 4,05% pour les immeubles de logements;
 b) 5,35% pour les immeubles HBM, HLM, HCM et HM;
-c) 3,04% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
-d) 4,01% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
-e) 4,54% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (15)
+c) 3,25% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 1;
+d) 3,86% pour les immeubles commerciaux et autres immeubles locatifs situés dans la zone d'affectation du sol 2;
+e) 4,50% pour les immeubles commerciaux et autres immeubles locatifs situés dans les autres zones. (16)
 Commission d'experts
 
 4 La commission d'experts visée à l'article 50, lettre a, LIPP est composée de 8 membres désignés par le Conseil d'Etat. Elle comprend :
@@ -740,12 +740,14 @@ Entrée en vigueur
 04.09.2018
 31.10.2018
 06.11.2019
+28.10.2020
 
 14.12.2016
 22.11.2017
 04.09.2018
 07.11.2018
 13.11.2019
+04.11.2020
 
 Modifications :
 1. n.t. : 20/2
@@ -767,3 +769,4 @@ a. : 2°cons.
 13. n.t. : rectification selon 7C/1, B 2 05 (22/8, 25/4b)
 14. n.t. : 25/3
 15. n.t. : 25/3
+16. n.t. : 25/3
