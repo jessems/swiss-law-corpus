@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-fr-pdf-a.pdf"
+version: "2020-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 12 septembre 2020)
+du 18 novembre 2015 (Etat le 5 novembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -255,9 +255,10 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689), du 19 déc. 2019
 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020 (RO 2020 35), du
 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1 de l’O de
-l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020 (RO
-2020 2921), du 4 août 2020 (RO 2020 3505) et du 13 août 2020 (RO 2020 3555) et du
-10 sept. 2020, en vigueur depuis le 12 sept. 2020 (RO 2020 3709).
+l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020
+(RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 13 août 2020 (RO 2020 3555), du
+10 sept. 2020 (RO 2020 3709) et du 3 nov. 2020, en vigueur depuis le 5 nov. 2020
+(RO 2020 4575) .
 
 4
 
@@ -1007,13 +1008,14 @@ l’Union d’envois de certains animaux et biens destinés à la consommation h
 d’exécution (UE)
 2019/626
 
-Règlement d’exécution (UE) 2019/626 de la Commission du 5 mars
-2019 concernant les listes des pays tiers ou régions de pays tiers en
-provenance desquels l’entrée dans l’Union européenne de certains
-animaux et biens destinés à la consommation humaine est autorisée,
-modifiant le règlement d’exécution (UE) 2016/759 en ce qui concerne
-ces listes, JO L 131 du 17.5.2019, p. 31; modifié par le règlement
-d’exécution (UE) 2019/1981, JO L 308 du 29.11.2019, p. 72
+Règlement d’exécution (UE) 2019/626 de la Commission
+du 5 mars 2019 concernant les listes des pays tiers ou régions
+de pays tiers en provenance desquels l’entrée dans l’Union européenne
+de certains animaux et biens destinés à la consommation humaine est
+autorisée, modifiant le règlement d’exécution (UE) 2016/759 en ce qui
+concerne ces listes, JO L 131 du 17.5.2019, p. 31; modifié en dernier
+lieu par le règlement d’exécution (UE) 2020/1572, JO L 359 du
+29.10.2020, p. 5
 
 94. Règlement
 d’exécution (UE)
