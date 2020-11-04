@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-de-pdf-a.pdf"
+version: "2020-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 12. September 2020)
+vom 18. November 2015 (Stand am 5. November 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -248,8 +248,8 @@ vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
 (AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom
 8. April 2020 (AS 2020 1205), Ziff. I Abs. 1 der V des BLV vom 13. Juli 2020
 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020 (AS 2020 2921), vom
-4. Aug. 2020 (AS 2020 3505), vom 13. Aug. 2020 (AS 2020 3555) und vom
-10. Sept. 2020, in Kraft seit 12. Sept. 2020 (AS 2020 3709).
+4. Aug. 2020 (AS 2020 3505), vom 13. Aug. 2020 (AS 2020 3555), vom 10. Sept. 2020
+(AS 2020 3709) und vom 3. Nov. 2020, in Kraft seit 5. Nov. 2020 (AS 2020 4575).
 
 4
 
@@ -985,13 +985,13 @@ ABl. L 131 vom 17.5.2019, S. 18.
 93. Durchführungsverordnung (EU)
 2019/626
 
-Durchführungsverordnung (EU) 2019/626 der Kommission
-vom 5. März 2019 betreffend die Listen der Drittländer oder Drittlandsgebiete, aus denen der Eingang bestimmter für den menschlichen
+Durchführungsverordnung (EU) 2019/626 der Kommission vom
+5. März 2019 betreffend die Listen der Drittländer oder Drittlandsgebiete, aus denen der Eingang bestimmter für den menschlichen
 Verzehr bestimmter Tiere und Waren in die Europäische Union
 zugelassen ist, zur Änderung der Durchführungsverordnung (EU)
 2016/759 in Bezug auf diese Listen, ABl. L 131 vom 17.5.2019, S. 31;
-geändert durch Durchführungsverordnung (EU) 2019/1981,
-ABl. L 308 vom 29.11.2019, S. 72.
+zuletzt geändert durch Durchführungsverordnung (EU) 2020/1572,
+ABl. L 359 vom 29.10.2020, S. 5.
 
 13
 
