@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-09-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20200912/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20200912-it-pdf-a.pdf"
+version: "2020-11-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 12 settembre 2020)
+del 18 novembre 2015 (Stato 5 novembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -250,8 +250,9 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
 (RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), dal n. I
 cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal n. I dell’O dell’USAV del
-15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020
-(RU 2020 3555) e del 10 set. in vigore dal 12 set. 2020 (RU 2020 3709).
+15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020 (RU
+2020 3555), del 10 set. 2020 (RU 2020 3709) e del 3 nov. 2020, in vigore dal 5 nov. 2020
+(RU 2020 4575).
 
 4
 
@@ -964,8 +965,8 @@ del 5 marzo 2019, relativo agli elenchi di paesi terzi o loro regioni da
 cui è autorizzato l’ingresso nell’Unione europea di determinati animali
 e merci destinati al consumo umano che modifica il regolamento di
 esecuzione (UE) 2016/759 per quanto riguarda tali elenchi, GU L 131
-del 17.5.2019, pag. 31, modificato dal regolamento di esecuzione
-(UE) 2019/1981, GU L 308 del 29.11.2019, pag. 72.
+del 17.5.2019, pag. 31, modificato da ultimo dal regolamento
+di esecuzione (UE) 2020/1572, GU L 359 del 29.10.2020, pag. 5.
 
 94. Regolamento di
 esecuzione (UE)
