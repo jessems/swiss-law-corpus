@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-10-24"
-source: "https://www.lexfind.ch/tolv/191655/de"
+version: "2020-11-05"
+source: "https://www.lexfind.ch/tolv/191880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -14,169 +14,200 @@ format: "pdf"
 815.123
 
 Verordnung
-über Massnahmen zur Bekämpfung der Covid-19-Epidemie * (Covid-19Massnahmen-Verordnung)
-vom 09.07.2020 (Stand 24.10.2020)
+über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
+vom 04.11.2020 (Stand 05.11.2020)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 33 und 40 Absatz 1 und Absatz 2 Buchstabe c des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) 1) sowie Artikel 8 und Artikel 9
-Absatz 2 der Verordnung des Bundesrates vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid19-Verordnung besondere Lage)2),
-auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion, *
+gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
+Krankheiten des Menschen (Epidemiengesetz, EpG) 1), Artikel 2, Artikel 7, Artikel 8 und Artikel 9 Absatz 2 der eidgenössischen Verordnung vom 19. Juni
+2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid19-Epidemie (Covid-19-Verordnung besondere Lage)2) sowie Artikel 25 Absatz
+1 und 2 der eidgenössischen Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19-Verordnung 3)3),
+auf Antrag der Staatskanzlei,
 beschliesst:
 
-1. Gegenstand und Zweck *
+1 Gegenstand und Zweck
 Art. 1
-*
 1
-Diese Verordnung regelt kantonale Massnahmen in der besonderen Lage zur
-Bekämpfung der Covid-19-Epidemie. *
+Diese Verordnung regelt kantonale Massnahmen zur Bekämpfung der Covid19-Epidemie. Die Massnahmen ergänzen jene des Bundes.
 2
 
-Die Massnahmen in dieser Verordnung bezwecken, die Ausbreitung des Coronavirus (Sars-CoV-2) einzudämmen. *
+Sie legt die Zuständigkeiten fest und regelt den Vollzug.
 
-2. Massnahmen *
-2.1 Massnahmen in Restaurationsbetrieben *
-2.1.1 Beschränkung der Anzahl Gäste und Sitzpflicht *
-Art. 1a *
+3
+
+Die Massnahmen in dieser Verordnung bezwecken, die Ausbreitung des Coronavirus (Sars-CoV-2) einzudämmen.
+
+2 Kantonale Massnahmen
+2.1 Restaurationsbetriebe
+Art. 2
 Beschränkung der Anzahl Gäste
 1
 In einem Restaurationsbetrieb dürfen sich höchstens 100 Gäste gleichzeitig
-aufhalten. *
-
+aufhalten.
 1)
 
 SR 818.101
 SR 818.101.26
+3)
+SR 818.101.24
 * Änderungstabellen am Schluss des Erlasses
-20-069
+20-113
 2)
 
 815.123
 
 2
 
-Art. 1b *
-Sitzpflicht
-1
-Für Gäste von Restaurationsbetrieben gilt eine generelle Sitzpflicht. *
-Art. 1c *
-Beschränkung der Grösse von Gästegruppen
-1
-Gästegruppen, die zusammen an einem Tisch sitzen, dürfen nicht mehr als 4
-Personen umfassen, es sei denn, alle Personen wohnen im gleichen Haushalt.
-
-2.1.2 Beschränkung der Öffnungszeiten *
-Art. 1d *
-1
-Restaurationsbetriebe müssen zwischen 23.00 Uhr und 06.00 Uhr geschlossen bleiben.
-Art. 2 *
-
-…
-
-Art. 3 *
-
-…
-
-Art. 4 *
-
-…
-
-2.1.3 Erhebung von Kontaktdaten in Restaurationsbetrieben *
-3. … *
-Art. 4a *
+Art. 3
 Kontaktdaten von Gästen
 1
-Die Betreiberinnen und Betreiber von Restaurationsbetrieben sind verpflichtet, pro Gästegruppe die Kontaktdaten von mindestens einer Person und die
-Kontaktdaten von Einzelpersonen zu erheben. Nicht erhoben werden müssen
-sie bei Gästegruppen, die sich ausschliesslich im Aussenbereich aufhalten. *
+Die Erhebung von Kontaktdaten richtet sich grundsätzlich nach Artikel 5 sowie
+Anhang Ziffer 4 der Covid-19-Verordnung besondere Lage.
 2
 
-Es sind folgende Angaben zu erheben: *
+Es sind folgende Angaben zu erheben:
 
-a * Name und Vorname,
-b * vollständige Adresse,
-c * Telefonnummer,
-d * Geburtsdatum,
-e * Tisch- oder Sitzplatznummer.
+a
+b
+c
+d
+e
+
+Name und Vorname,
+vollständige Adresse,
+Telefonnummer,
+Geburtsdatum,
+Tisch- oder Sitzplatznummer.
 3
 Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen geführten elektronischen Gästeliste aufzubewahren.
-Art. 4b *
+Art. 4
 Kontaktdaten von im Betrieb arbeitenden Personen
 1
-Die Betreiberinnen und Betreiber von Restaurationsbetrieben müssen ebenfalls eine Liste der im jeweiligen Betrieb arbeitenden Personen führen.
+Die Betreiberinnen und Betreiber von Restaurationsbetrieben müssen eine
+Liste der im jeweiligen Betrieb arbeitenden Personen führen.
+2
+
+Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen geführten elektronischen Liste mit den jeweiligen Einsatzzeiten im Betrieb aufzubewahren.
+Art. 5
+Empfehlung der Verwendung der SwissCovid-App
+1
+Die Betreiberinnen und Betreiber von Restaurationsbetrieben müssen auf die
+Empfehlung zur Verwendung der SwissCovid-App mittels Aushang, Flyern oder
+anderen geeigneten Medien hinweisen.
+
+2.2 Veranstaltungen
+Art. 6
+Höchstzahl
+1
+In Abweichung von Artikel 6 Absatz 1 der Covid-19-Verordnung besondere
+Lage beträgt die zulässige Höchstzahl für Veranstaltungen 15 Personen.
+2
+
+a
+b
+
+Der Begrenzung gemäss Absatz 1 unterliegen nicht
+Versammlungen von Vertretungen staatlicher Behörden, wie namentlich
+Zusammenkünfte von Vertretungen kantonaler Exekutivbehörden,
+Prüfungen, die notwendiger Bestandteil eines Bildungsgangs oder dessen
+Abschlusses sind und für deren Durchführung eine Präsenz vor Ort erforderlich ist.
 
 3
 
 815.123
 
+Art. 7
+Messen und Gewerbeausstellungen
+1
+In Ergänzung zu Artikel 6 Absatz 3 der Covid-19-Verordnung besondere Lage
+sind Messen auch im Aussenbereich verboten.
 2
 
-Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen geführten elektronischen Liste mit den jeweiligen Einsatzzeiten im Betrieb aufzubewahren.
-Art. 4c *
-Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten
-1
-Für die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten gilt Artikel 5 Absatz 3 der Covid-19-Verordnung besondere Lage.
+Gewerbeausstellungen sind verboten.
 
-2.1a Anlässe mit Einzelbewilligung *
-Art. 4c1 *
+Art. 8
+Märkte
 1
-Für Anlässe, für die eine Einzelbewilligung nach Artikel 7 des Gastgewerbegesetzes vom 11. November 1993 (GGG) 1) erteilt wird, gelten Abschnitt 2.1 sowie die Kapitel 4 und 5 sinngemäss.
+An Märkten dürfen keine Speisen und Getränke zur Konsumation vor Ort
+angeboten werden.
 
-2.2 Massnahmen gegenüber der Bevölkerung, Organisationen und
-Institutionen *
-2.2.1 Veranstaltungen *
-Art. 4c2 * Grundsatz
+2.3 Bildungseinrichtungen
+Art. 9
+Grundsatz
 1
-Veranstaltungen mit über 15 Zuschauerinnen und Zuschauern oder Besucherinnen und Besuchern sind, unter Vorbehalt von Artikel 4c3 Absatz 1, verboten.
+In Ergänzung zu Artikel 3b der Covid-19-Verordnung besondere Lage muss
+jede Person in allen Innenräumen von Schulen eine Gesichtsmaske tragen.
+Art. 10
+Geltungsbereich
+1
+Diese Pflicht gilt in Schulen gemäss der Volksschulgesetzgebung, der Mittelschulgesetzgebung, der Gesetzgebung über die Berufsbildung, die Weiterbildung und die Berufsberatung sowie der Musikschulgesetzgebung.
 2
 
-Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen)
-mit mehr als 15 Personen sind, unter Vorbehalt von Artikel 4c3 Absatz 2, verboten.
-3
+a
+b
 
-Betriebliche Veranstaltungen, die in erster Linie geselligen Charakter haben,
-mit mehr als 15 Personen sind verboten.
-Art. 4c3 * Ausnahmen
+c
+
+Diese Pflicht gilt nicht
+für Schülerinnen und Schüler im Kindergarten und auf der Primarstufe,
+für Personen, die nachweisen können, dass sie aus besonderen Gründen,
+insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
+für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
+
+Art. 11
+Sportunterricht
 1
-Gemeindeversammlungen und Sitzungen von Parlamenten dürfen stattfinden,
-wenn ein Schutzkonzept besteht und umgesetzt wird.
-2
+Im Sportunterricht auf der Sekundarstufe I und II dürfen nur Aktivitäten ohne
+Körperkontakt ausgeübt werden, wobei
+a
 
-Für Beerdigungen gilt die Beschränkung von 15 Personen nicht. Alle daran
-teilnehmenden Personen müssen eine Maske tragen und die Abstände einhalten. Zudem muss eine Liste mit den Kontaktdaten erstellt werden.
+b
 
-1)
-
-BSG 935.11
+in Innenräumen eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten werden muss; auf das Tragen einer Gesichtsmaske
+kann verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben eingehalten werden können,
+im Freien eine Gesichtsmaske getragen oder der erforderliche Abstand
+eingehalten werden muss.
 
 815.123
 
 4
 
-Art. 4c4 * Märkte und Messen
+Art. 12
+Unterricht im Bereich Künste bzw. Kultur
 1
-Die Durchführung von Messen und Gewerbeausstellungen ist verboten.
-2
+Im Unterricht im Bereich Künste bzw. Kultur auf der Sekundarstufe I und II
+dürfen Proben stattfinden, wenn eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten wird; auf das Tragen einer Gesichtsmaske kann
+verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten.
 
-An Märkten dürfen keine Speisen und Getränke zur Konsumation vor Ort
-angeboten werden.
-
-2.2.2 Betriebe und Angebote *
-Art. 4c5 *
+2.4 Sport
+Art. 13
+Mannschaftssportarten
 1
-Die folgenden öffentlich zugängliche Einrichtungen sind für das Publikum geschlossen:
+Wettkampfspiele und Trainingsbetrieb von Mannschaftssportarten sind mit
+Ausnahme der beiden obersten Ligen in den Sportarten Fussball, Eishockey,
+Handball, Volleyball und Unihockey verboten.
+Art. 14
+Kinder und Jugendliche
+1
+In Abweichung von Artikel 6e Absatz 1 Buchstabe a der Covid-19-Verordnung
+besondere Lage sind für Kinder und Jugendliche vor ihrem 16. Geburtstag zudem die Ausübung von Sportarten, deren Durchführung einen dauernden engen Körperkontakt bedingt, namentlich Tanzsportarten, Schwingen, Ringen,
+American Football, Rugby sowie Kampfsportarten wie Judo und Karate verboten.
+Art. 15
+Trainings ohne Körperkontakt
+1
+Erlaubt sind Trainings ohne Körperkontakt sowie der geleitete Trainingsbetrieb in Kleingruppen von höchstens 15 Personen unter Einhaltung der bundesrechtlichen Vorschriften.
+
+2.5 Öffentlich zugängliche Einrichtungen
+Art. 16
+1
+Die folgenden öffentlich zugänglichen Einrichtungen sind, unter Vorbehalt von
+Absatz 2, für das Publikum geschlossen:
 a
 b
 c
 d
 e
 f
-g
-h
-i
-k
-l
-m
-n
 
 Museen,
 Lesesäle, namentlich von Bibliotheken und Archiven,
@@ -184,771 +215,243 @@ Kinos,
 Konzerthäuser,
 Theater,
 Casinos und Spielhallen,
-Sportzentren,
-Fitnesszentren,
-Schwimmbäder,
-Wellnesszentren, ausser sie gehören zu einem Hotel und stehen nur für
-die Hotelgäste zur Verfügung,
-Bar- und Clubbetriebe,
-Diskotheken und Tanzlokale,
-Erotikbetriebe.
-
-2.2.3 Sport *
-Art. 4c6 *
-1
-Wettkampfspiele und Trainingsbetrieb von Mannschaftssportarten sind, unter
-Vorbehalt von Absatz 2, verboten.
-2
-
-Wettkampfspiele und Trainingsbetrieb von Mannschaften der beiden obersten
-Ligen in den Sportarten Fussball, Eishockey, Handball, Volleyball und Unihockey dürfen ohne Publikum stattfinden.
-3
-
-Die Ausübung von Sportarten, deren Durchführung einen dauernden engen
-Körperkontakt bedingt, namentlich Tanzsportarten, Schwingen, Ringen, American Football, Rugby sowie Kampfsportarten wie Judo und Karate sind verboten. Vom Verbot nicht betroffen sind Personen, die eine solche Sportart professionell betreiben.
 
 5
 
 815.123
 
-4. Empfehlung der Verwendung der SwissCovid-App *
-Art. 4d *
-1
-Die Betreiberinnen und Betreiber von Restaurationsbetrieben sowie die Organisatoren von Veranstaltungen müssen auf die Empfehlung zur Verwendung
-der SwissCovid-App mittels Aushang, Flyern oder anderen geeigneten Medien
-hinweisen. *
+g
 
-5. Strafbestimmung *
-Art. 5
-*
-1
-Widerhandlungen gegen die Vorschriften dieser Verordnung können nach Artikel 83 Absatz 1 Buchstabe j EpG strafrechtlich geahndet werden.
+Sport- und Fitnesszentren, einschliesslich Kletterhallen, Eissportanlagen,
+Leichtathletikstadien und dergleichen,
+h
+Schwimmbäder,
+i
+Wellnesszentren, ausser sie gehören zu einem Hotel und stehen nur für
+die Hotelgäste zur Verfügung,
+k
+Bar- und Clubbetriebe,
+l
+Erotikbetriebe.
+2
+Einrichtungen nach Absatz 1 Buchstaben g und h können im Rahmen von Artikel 13 Absatz 1 und unter Einhaltung der Vorschriften des Bundes für den geleiteten Trainingsbetrieb in Kleingruppen von höchstens 15 Personen genutzt
+werden. Sowohl der Personenkreis als auch die Trainingszeit müssen im Voraus festgelegt werden.
 
-6. Inkrafttreten, Befristung, ausserordentliche Veröffentlichung *
-Art. 6
-*
+3 Zuständigkeiten und Vollzug
+3.1 Allgemeines
+Art. 17
+Kontrolle
 1
-Diese Verordnung tritt am 10. Juli 2020 in Kraft.
+Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben sowie bei öffentlichen Veranstaltungen.
 2
 
-Die Artikel 1a, 1c, 1d, 4c2 bis 4c6 gelten bis zum 23. November 2020. Die üb rigen Artikel gelten bis zum 31. Januar 2021. *
+Unter Vorbehalt von Artikel 11 Absatz 1 der Covid-19-Verordnung besondere
+Lage ist der Fachbereich Sicherheit und Gesundheit am Arbeitsplatz der
+Wirtschafts-, Energie- und Umweltdirektion verantwortlich für die Kontrollen in
+nichtöffentlichen Betrieben.
 3
 
-Sie ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18.
-Januar 1993 (PuG)1) amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Vorbehalten bleiben die Zuständigkeiten der Gesundheits-, Sozial- und Integrationsdirektion im Gesundheitswesen sowie weiterer kantonaler Stellen.
+4
 
-T1 Übergangsbestimmung der Änderung vom 23.10.2020 *
-Art. T1-1 * Beschränkungen nach Artikel 4c2
-1
-Die Beschränkung der Anzahl Personen nach Artikel 4c2 Absatz 2 gilt nicht
-für Veranstaltungen, die bis zum 25. Oktober 2020 stattfinden, sofern vor dem
-23. Oktober 2020 Verpflichtungen für die Durchführung der Veranstaltung eingegangen wurden.
-Art. T1-2 * Anwendbarkeit von Artikel 1c
-1
-Artikel 1c ist ab 26. Oktober 2020 anwendbar.
+Die kantonalen Vollzugsstellen können jederzeit unangemeldet Kontrollen
+durchführen und soweit erforderlich Zutritt zu den Räumlichkeiten und Örtlichkeiten verlangen.
+5
 
-1)
-
-BSG 103.1
+Die Regierungsstatthalterinnen und Regierungsstatthalter koordinieren die
+Kontrolle der Umsetzung der Massnahmen zur Bekämpfung der Covid-19 Epidemie in Zusammenarbeit mit der Kantonspolizei, der Wirtschafts-, Energieund Umweltdirektion, der Gesundheits- Sozial- und Integrationsdirektion sowie
+weiteren kantonalen Stellen und den Gemeinden.
 
 815.123
-Bern, 9. Juli 2020
 
 6
-Im Namen des Regierungsrates
-Der Präsident: Schnegg
-Der Staatsschreiber: Auer
+
+Art. 18
+Erleichterungen
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig, über Gesuche um Erleichterungen gestützt auf Artikel 7 der Covid-19-Verordnung besondere Lage zu beschliessen.
+Art. 19
+Anordnung zusätzlicher Massnahmen
+1
+Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
+Artikel 8 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten:
+a
+b
+
+das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
+sowie zeitlich befristet sind,
+der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
+Sozial- und Integrationsdirektion.
+
+Art. 20
+
+Sicherstellung ausreichender Kapazitäten in Spitälern und Kliniken
+1
+Für Anordnungen zur Sicherstellung ausreichender Kapazitäten in Spitälern
+und Kliniken für Covid-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen nach Artikel 25
+Absatz 1 und 2 der Covid-19-Verordnung 3 gelten die folgenden Zuständigkeiten:
+a
+
+b
+
+Das Spitalamt ist zuständig, einzelne Spitäler und Kliniken zu verpflichten,
+1. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen
+oder auf Abruf bereitzuhalten, und
+2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
+Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
+1. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen
+oder auf Abruf bereitzuhalten, und
+2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
+
+3.2 Gemeinden
+Art. 21
+Unterstützung
+1
+Die Gemeinden unterstützen die kantonalen Behörden bei der Kontrolle der
+Massnahmen zur Bekämpfung der Covid-19-Epidemie, namentlich betreffend
+a
+
+den Erlass der Schutzkonzepte,
 
 7
 
 815.123
 
-Änderungstabelle - nach Beschluss
-Beschluss
-09.07.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-07.10.2020
-07.10.2020
-07.10.2020
-07.10.2020
-16.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
+b
+c
+d
 
-Inkrafttreten
-10.07.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-12.10.2020
-12.10.2020
-12.10.2020
-12.10.2020
-16.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
+die Umsetzung und Einhaltung der Schutzkonzepte,
+die Einhaltung der Maskentragpflicht,
+die Einhaltung weiterer rechtlicher Vorgaben zur Bekämpfung der Covid19-Epidemie.
 
-Element
-Erlass
-Erlasstitel
-Ingress
-Titel 1.
-Art. 1
-Art. 1 Abs. 1
-Titel 2.
-Art. 3 Abs. 1, b
-Art. 3 Abs. 1, c
-Art. 3 Abs. 1, d
-Titel 3.
-Art. 4a
-Art. 4b
-Art. 4c
-Titel 4.
-Art. 4d
-Titel 5.
-Art. 5
-Titel 6.
-Art. 6
-Titel 2.
-Art. 1a
-Art. 1b
-Art. 6 Abs. 2
-Art. 1a Abs. 1
-Erlasstitel
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Titel 2.1
-Titel 2.1.1
-Art. 1a Abs. 1
-Art. 1b Abs. 1
-Art. 1c
-Titel 2.1.2
-Art. 1d
-Art. 2
-Art. 3
-Art. 4
-Titel 2.1.3
-Titel 3.
-Art. 4a Abs. 1
-Art. 4a Abs. 2
+Art. 22
+Umfang
+1
+Die Kontrolltätigkeit der Gemeinden erfolgt freiwillig.
+2
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-aufgehoben
-geändert
-geändert
+Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
+weiteren Kontrollbehörden ab.
+Art. 23
+Kontrolltätigkeit
+1
+Die Gemeinden sind berechtigt, gemäss Artikel 11 Absatz 2 der Covid-19 Verordnung besondere Lage jederzeit unangemeldet zwecks Kontrollen der Massnahmen alle öffentlich zugänglichen Betriebsräume zu betreten, die Umsetzung der rechtlichen Vorgaben zu überprüfen und die relevanten Kontaktdaten
+einzusehen.
+2
 
-BAG-Fundstelle
-20-069
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-076
-20-101
-20-101
-20-101
-20-101
-20-102
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
+Stellen die Gemeinden fest, dass Massnahmen zur Bekämpfung der Covid19-Epidemie nicht umgesetzt oder eingehalten werden, weisen sie die betroffenen oder verantwortlichen Personen auf die geltenden Vorschriften hin und fordern diese auf, die Massnahmen korrekt umzusetzen. Hierzu setzen sie eine
+kurze Frist an.
+3
+
+Werden die Massnahmen trotz erfolgtem Hinweis der Gemeinde innert Frist
+nicht korrekt umgesetzt, verständigt die Gemeinde die Kantonspolizei.
+Art. 24
+Meldung
+1
+Die Gemeinden melden der Kantonspolizei wöchentlich die durchgeführten
+Kontrollen und allfällige Beanstandungen.
+2
+
+Die Kantonspolizei leitet der Geschäftsstelle der Regierungsstatthalterämter
+die Meldungen der Gemeinden weiter und meldet dieser die von ihr durchgeführten Kontrollen und allfällige Beanstandungen.
+3
+
+Die Geschäftsstelle der Regierungsstatthalterämter zieht diese Berichte zusammen und informiert die Gemeinden, die Kantonspolizei sowie die Gesundheits-, Sozial- und Integrationsdirektion über die Erkenntnisse.
 
 815.123
-Beschluss
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
 
 8
-Inkrafttreten
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
 
-Element
-Art. 4a Abs. 2, a
-Art. 4a Abs. 2, b
-Art. 4a Abs. 2, c
-Art. 4a Abs. 2, d
-Art. 4a Abs. 2, e
-Titel 2.1a
-Art. 4c1
-Titel 2.2
-Titel 2.2.1
-Art. 4c2
-Art. 4c3
-Art. 4c4
-Titel 2.2.2
-Art. 4c5
-Titel 2.2.3
-Art. 4c6
-Art. 4d Abs. 1
-Titel 5.
-Art. 6 Abs. 2
-Titel T1
-Art. T1-1
-Art. T1-2
+4 Strafbestimmungen
+Art. 25
+1
+Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
+Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
 
-Änderung
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
+5 Schlussbestimmungen
+Art. 26
+Aufhebung von Erlassen
+1
+Die folgenden Erlasse werden aufgehoben:
+a
+b
 
-BAG-Fundstelle
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
+Verordnung vom 9. Juli 2020 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19-Massnahmen-Verordnung)1),
+Verordnung vom 7. Oktober 2020 über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie (Maskentragpflichtverordnung) 2).
+
+Art. 27
+Aufhebung eines Regierungsratsbeschlusses
+1
+Der Regierungsratsbeschluss Nr. 1082 vom 24. September 2020 wird aufgehoben.
+Art. 28
+Inkrafttreten und Befristung
+1
+Diese Verordnung tritt am 5. November 2020 um 0.00 Uhr in Kraft.
+2
+
+Die Artikel 2 sowie 6 bis 16 gelten bis am 23. November 2020.
+
+3
+
+Die Artikel 3 bis 5 gelten bis am 31. Januar 2021.
+
+Art. 29
+Ausserordentliche Veröffentlichung
+1
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
+Veröffentlichung).
+
+Bern, 4. November 2020
+
+1)
+2)
+3)
+
+BSG 815.123
+BSG 815.124
+BSG 103.1
+
+Im Namen des Regierungsrates
+Der Präsident: Schnegg
+Der Staatsschreiber: Auer
 
 9
 
 815.123
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-Erlasstitel
-Erlasstitel
-Ingress
-Titel 1.
-Art. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 1
-Art. 1 Abs. 2
-Titel 2.
-Titel 2.
-Titel 2.1
-Titel 2.1.1
-Art. 1a
-Art. 1a Abs. 1
-Art. 1a Abs. 1
-Art. 1b
-Art. 1b Abs. 1
-Art. 1c
-Titel 2.1.2
-Art. 1d
-Art. 2
-Art. 3
-Art. 3 Abs. 1, b
-Art. 3 Abs. 1, c
-Art. 3 Abs. 1, d
-Art. 4
-Titel 2.1.3
-Titel 3.
-Titel 3.
-Art. 4a
-Art. 4a Abs. 1
-Art. 4a Abs. 2
-Art. 4a Abs. 2, a
-Art. 4a Abs. 2, b
-Art. 4a Abs. 2, c
-Art. 4a Abs. 2, d
-Art. 4a Abs. 2, e
-Art. 4b
-Art. 4c
-Titel 2.1a
-Art. 4c1
-
+Änderungstabelle - nach Beschluss
 Beschluss
-09.07.2020
-12.08.2020
-23.10.2020
-12.08.2020
-12.08.2020
-12.08.2020
-12.08.2020
-23.10.2020
-23.10.2020
-12.08.2020
-07.10.2020
-23.10.2020
-23.10.2020
-07.10.2020
-16.10.2020
-23.10.2020
-07.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-12.08.2020
-12.08.2020
-12.08.2020
-23.10.2020
-23.10.2020
-12.08.2020
-23.10.2020
-12.08.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-12.08.2020
-12.08.2020
-23.10.2020
-23.10.2020
+04.11.2020
 
 Inkrafttreten
-10.07.2020
-17.08.2020
-24.10.2020
-17.08.2020
-17.08.2020
-17.08.2020
-17.08.2020
-24.10.2020
-24.10.2020
-17.08.2020
-12.10.2020
-24.10.2020
-24.10.2020
-12.10.2020
-16.10.2020
-24.10.2020
-12.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-17.08.2020
-17.08.2020
-17.08.2020
-24.10.2020
-24.10.2020
-17.08.2020
-24.10.2020
-17.08.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-17.08.2020
-17.08.2020
-24.10.2020
-24.10.2020
+05.11.2020
+
+Element
+Erlass
 
 Änderung
 Erstfassung
-geändert
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 
 BAG-Fundstelle
-20-069
-20-076
-20-108
-20-076
-20-076
-20-076
-20-076
-20-108
-20-108
-20-076
-20-101
-20-108
-20-108
-20-101
-20-102
-20-108
-20-101
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-076
-20-076
-20-076
-20-108
-20-108
-20-076
-20-108
-20-076
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-076
-20-076
-20-108
-20-108
+20-113
 
 815.123
-Element
-Titel 2.2
-Titel 2.2.1
-Art. 4c2
-Art. 4c3
-Art. 4c4
-Titel 2.2.2
-Art. 4c5
-Titel 2.2.3
-Art. 4c6
-Titel 4.
-Art. 4d
-Art. 4d Abs. 1
-Titel 5.
-Titel 5.
-Art. 5
-Titel 6.
-Art. 6
-Art. 6 Abs. 2
-Art. 6 Abs. 2
-Titel T1
-Art. T1-1
-Art. T1-2
 
 10
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
 Beschluss
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-12.08.2020
-12.08.2020
-23.10.2020
-12.08.2020
-23.10.2020
-12.08.2020
-12.08.2020
-12.08.2020
-07.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
-23.10.2020
+04.11.2020
 
 Inkrafttreten
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-17.08.2020
-17.08.2020
-24.10.2020
-17.08.2020
-24.10.2020
-17.08.2020
-17.08.2020
-17.08.2020
-12.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
-24.10.2020
+05.11.2020
 
 Änderung
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-Titel geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
+Erstfassung
 
 BAG-Fundstelle
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-108
-20-076
-20-076
-20-108
-20-076
-20-108
-20-076
-20-076
-20-076
-20-101
-20-108
-20-108
-20-108
-20-108
+20-113
