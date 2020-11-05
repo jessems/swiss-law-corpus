@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.100"
 title: "Dekret über den Verfassungsrat"
 lang: "fr"
-version: "2018-07-06"
-source: "https://www.lexfind.ch/tolv/101029/fr"
+version: "2020-11-06"
+source: "https://www.lexfind.ch/tolv/244847/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19708"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Décret
 sur la constituante
-du 14.06.2018 (état 06.07.2018)
+du 14.06.2018 (état 06.11.2020)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 lettre a, 32 alinéa 2 et 42 alinéa 3 de la Constitution cantonale;
@@ -22,7 +22,7 @@ vu la loi sur l’organisation des Conseils et les rapports entre les pouvoirs d
 28 mars 1996 (LOCRP);
 vu les résultats de la votation cantonale du 4 mars 2018 approuvant la révision totale de la Constitution cantonale et confiant cette tâche à une constituante élue par le peuple;
 sur la proposition du Conseil d'Etat,
-décrète: 1)
+décrète:1)
 
 1 Dispositions générales
 Art. 1
@@ -41,15 +41,13 @@ Indépendance de la constituante
 
 La constituante exerce ses attributions de manière indépendante.
 
-Elle s'organise elle-même, dans le cadre de la Constitution, du présent
-décret et des ressources financières allouées par le Grand Conseil.
+Elle s'organise elle-même, dans le cadre de la Constitution, du présent décret et des ressources financières allouées par le Grand Conseil.
 2
-
-1)
 
 Dans le présent décret, toute désignation de personne, de statut ou de fonction vise
 indifféremment l’homme ou la femme.
 * Tableaux des modifications à la fin du document
+1)
 
 1
 
@@ -58,9 +56,8 @@ Art. 3
 
 Délai
 
-Au plus tard quatre ans après la séance constitutive, la constituante remet
-au Conseil d’Etat un projet de nouvelle Constitution. En cas de non-respect
-de ce délai, la révision totale a échoué.
+Au plus tard quatre ans et demi après la séance constitutive, la constituante remet au Conseil d’Etat un projet de nouvelle Constitution. En cas de
+non-respect de ce délai, la révision totale a échoué. *
 1
 
 Le Conseil d’Etat soumet au vote du peuple le projet de nouvelle Constitution.
@@ -76,15 +73,16 @@ quatrième lundi qui suit l’élection de ses membres.
 1
 
 Il présente un rapport sur le déroulement et sur le résultat des élections
-ainsi que sur les recours. Il tient à disposition de la commission de validation de la constituante les dossiers électoraux.
+ainsi que sur les recours. Il tient à disposition de la commission de validation
+de la constituante les dossiers électoraux.
 2
 
 Art. 5
 
 Bureau provisoire
 
-Le bureau provisoire de la constituante est composé du doyen d'âge, qui
-le préside, et de six scrutateurs désignés ainsi:
+Le bureau provisoire de la constituante est composé du doyen d'âge, qui le
+préside, et de six scrutateurs désignés ainsi:
 1
 
 a)
@@ -95,12 +93,12 @@ après le doyen d'âge;
 le membre le plus jeune de chacune des trois régions constitutionnelles.
 
 D’entente avec le Service des affaires intérieures et communales, le bureau provisoire planifie les séances nécessaires à l'entrée en fonction de la
-constituante. Jusqu’à la nomination des organes de la constituante, le Service des affaires intérieures et communales assure le secrétariat de celleci.
+constituante. Jusqu’à la nomination des organes de la constituante, le Service des affaires intérieures et communales assure le secrétariat de celle-ci.
 2
 
 Immédiatement après la publication par le Conseil d'Etat des résultats des
-élections, le bureau provisoire nomme le président et les douze membres
-de la commission de validation au sein de laquelle tous les partis et groupements doivent en principe être représentés.
+élections, le bureau provisoire nomme le président et les douze membres de
+la commission de validation au sein de laquelle tous les partis et groupements doivent en principe être représentés.
 3
 
 2
@@ -130,7 +128,8 @@ Art. 8
 
 Vérification des mandats
 
-Après constatation des présences, la constituante délibère sur les rapports de la commission de validation et du Conseil d'Etat et valide les élections reconnues régulières.
+Après constatation des présences, la constituante délibère sur les rapports
+de la commission de validation et du Conseil d'Etat et valide les élections reconnues régulières.
 1
 
 Elle statue sur les recours déposés contre ces élections, dans l'ordre de
@@ -154,18 +153,17 @@ La constituante ne peut se constituer que si la majorité des deux tiers au
 moins des mandats est validée.
 1
 
-Elle procède alors à l'assermentation de ses membres dont l’élection a
-été validée, puis à la nomination du président et des douze membres du
-bureau transitoire au sein duquel tous les partis et groupements doivent en
-principe être représentés.
+Elle procède alors à l'assermentation de ses membres dont l’élection a été
+validée, puis à la nomination du président et des douze membres du bureau
+transitoire au sein duquel tous les partis et groupements doivent en principe
+être représentés.
 2
 
 Art. 10
 
 Bureau transitoire
 
-Le bureau transitoire accomplit les formalités préparatoires en vue des
-travaux de la constituante.
+Le bureau transitoire accomplit les formalités préparatoires en vue des travaux de la constituante.
 1
 
 3
@@ -199,8 +197,8 @@ l’exécution de ses travaux. Elle élit son secrétaire général.
 
 Elle s’assure le concours d’un ou d’experts.
 
-Le Grand Conseil vote annuellement, dans le cadre du budget de l’Etat,
-les moyens nécessaires au fonctionnement de la constituante.
+Le Grand Conseil vote annuellement, dans le cadre du budget de l’Etat, les
+moyens nécessaires au fonctionnement de la constituante.
 4
 
 Les membres de la constituante ont droit aux mêmes indemnités que les
@@ -264,9 +262,8 @@ La constituante informe régulièrement le Grand Conseil, le Conseil d'Etat
 et le Tribunal cantonal sur l'avancement de ses travaux.
 1
 
-Ces autorités informent de même la constituante des projets ou activités
-en cours pouvant avoir des conséquences sur la révision totale de la
-Constitution.
+Ces autorités informent de même la constituante des projets ou activités en
+cours pouvant avoir des conséquences sur la révision totale de la Constitution.
 2
 
 Art. 18
@@ -298,8 +295,8 @@ une délégation de ces autorités.
 2
 
 Les commissions de la constituante peuvent requérir la participation de
-membres du Conseil d'Etat. Ceux-ci peuvent se faire accompagner ou,
-avec l'accord du président de la commission, représenter.
+membres du Conseil d'Etat. Ceux-ci peuvent se faire accompagner ou, avec
+l'accord du président de la commission, représenter.
 3
 
 5
@@ -318,8 +315,8 @@ La constituante informe régulièrement le public sur l’avancement de ses
 travaux.
 1
 
-Les associations et institutions actives dans la vie valaisanne peuvent
-faire connaître leurs souhaits et propositions à la constituante.
+Les associations et institutions actives dans la vie valaisanne peuvent faire
+connaître leurs souhaits et propositions à la constituante.
 2
 
 5 Fin des travaux
@@ -356,25 +353,25 @@ Il peut, au besoin, édicter des prescriptions d'exécution complémentaires.
 101.100
 
 Tableau des modifications par date de décision
-Décision
+Adoption
 14.06.2018
+06.11.2020
 
-Entrée en
-vigueur
+Entrée en vigueur
 06.07.2018
+06.11.2020
 
 Elément
+Acte législatif
+Art. 3 al. 1
 
 Modification
+première version
+modifié
 
 Source publication
-
-Acte législatif
-
-première
-version
-
 BO/Abl. 27/2018
+RO/AGS 2021-010
 
 7
 
@@ -382,24 +379,23 @@ BO/Abl. 27/2018
 
 Tableau des modifications par disposition
 Elément
-
-Décision
-
 Acte législatif
-
-14.06.2018
+Art. 3 al. 1
 
 8
 
-Entrée en
-vigueur
+Adoption
+14.06.2018
+06.11.2020
+
+Entrée en vigueur
 06.07.2018
+06.11.2020
 
 Modification
+première version
+modifié
 
 Source publication
-
-première
-version
-
 BO/Abl. 27/2018
+RO/AGS 2021-010

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.100"
 title: "Dekret über den Verfassungsrat"
 lang: "de"
-version: "2018-07-06"
-source: "https://www.lexfind.ch/tolv/101029/de"
+version: "2020-11-06"
+source: "https://www.lexfind.ch/tolv/244847/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19708"
 format: "pdf"
 ---
@@ -13,20 +13,19 @@ format: "pdf"
 
 Dekret
 über den Verfassungsrat
-vom 14.06.2018 (Stand 06.07.2018)
+vom 14.06.2018 (Stand 06.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 Buchstabe a, 32 Absatz 2 und 42 Absatz
 3 der Kantonsverfassung;
-eingesehen das Gesetz über die politischen Rechte vom 13. Mai 2004
-(kGPR);
+eingesehen das Gesetz über die politischen Rechte vom 13. Mai 2004 (kGPR);
 eingesehen das Gesetz über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996 (GORBG);
 eingesehen die Ergebnisse der kantonalen Abstimmung vom 4. März 2018,
 wonach die Totalrevision der Kantonsverfassung angenommen und diese
 Aufgabe einem durch das Volk zu wählenden Verfassungsrat anvertraut
 wurde;
 auf Antrag des Staatsrates,
-verordnet: 1)
+verordnet:1)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -48,10 +47,9 @@ Im Rahmen der Verfassung, des vorliegenden Dekrets und der durch den
 Grossen Rat bewilligten finanziellen Mittel organisiert er sich selbst.
 2
 
-1)
-
 Im vorliegenden Dekret gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
@@ -60,13 +58,13 @@ Art. 3
 
 Frist
 
-Spätestens vier Jahre nach der konstituierenden Session übergibt der
-Verfassungsrat dem Staatsrat einen Entwurf der neuen Verfassung. Bei
-Nichteinhaltung dieser Frist gilt die Totalrevision als gescheitert.
+Spätestens viereinhalb Jahre nach der konstituierenden Session übergibt
+der Verfassungsrat dem Staatsrat einen Entwurf der neuen Verfassung. Bei
+Nichteinhaltung dieser Frist gilt die Totalrevision als gescheitert. *
 1
 
-Der Staatsrat unterbreitet dem Volk den Entwurf der neuen Verfassung
-zur Abstimmung.
+Der Staatsrat unterbreitet dem Volk den Entwurf der neuen Verfassung zur
+Abstimmung.
 2
 
 2 Amtsantritt des Verfassungsrates
@@ -96,14 +94,12 @@ das älteste Mitglied jeder der drei verfassungsmässigen Regionen
 nach dem Alterspräsidenten;
 das jüngste Mitglied jeder der drei verfassungsmässigen Regionen.
 
-In Absprache mit der Dienststelle für innere und kommunale Angelegenheiten plant das provisorische Büro die notwendigen Sitzungen für den
-Amtsantritt des Verfassungsrates. Bis zur Ernennung der Organe des Verfassungsrates führt die Dienststelle für innere und kommunale Angelegenheiten dessen Sekretariat.
+In Absprache mit der Dienststelle für innere und kommunale Angelegenheiten plant das provisorische Büro die notwendigen Sitzungen für den Amtsantritt des Verfassungsrates. Bis zur Ernennung der Organe des Verfassungsrates führt die Dienststelle für innere und kommunale Angelegenheiten dessen Sekretariat.
 2
 
 Unverzüglich nach der Veröffentlichung der Wahlresultate durch den
-Staatsrat ernennt das provisorische Büro den Präsidenten und die zwölf
-Mitglieder der Validierungskommission, in der grundsätzlich alle Parteien
-und Gruppierungen vertreten sein müssen.
+Staatsrat ernennt das provisorische Büro den Präsidenten und die zwölf Mitglieder der Validierungskommission, in der grundsätzlich alle Parteien und
+Gruppierungen vertreten sein müssen.
 3
 
 2
@@ -134,8 +130,7 @@ Art. 8
 Prüfung der Mandate
 
 Nach Feststellung der Präsenz berät der Verfassungsrat über die Berichte
-der Validierungskommission und des Staatsrates und validiert die als
-rechtsgültig anerkannten Wahlen.
+der Validierungskommission und des Staatsrates und validiert die als rechtsgültig anerkannten Wahlen.
 1
 
 Er entscheidet über die gegen diese Wahlen hinterlegten Beschwerden,
@@ -166,7 +161,8 @@ Art. 10
 
 Übergangsbüro
 
-Im Hinblick auf die Arbeiten des Verfassungsrates trifft das Übergangsbüro die vorbereitenden Massnahmen.
+Im Hinblick auf die Arbeiten des Verfassungsrates trifft das Übergangsbüro
+die vorbereitenden Massnahmen.
 1
 
 3
@@ -177,8 +173,7 @@ Art. 11
 
 Reglement
 
-Der Verfassungsrat erlässt ein Reglement, das seine Organisation und
-seinen Betrieb regelt.
+Der Verfassungsrat erlässt ein Reglement, das seine Organisation und seinen Betrieb regelt.
 1
 
 2
@@ -208,9 +203,8 @@ Die Mitglieder des Verfassungsrates erhalten dieselben Entschädigungen
 wie die Mitglieder des Grossen Rates.
 5
 
-Allfällige weitere Entschädigungen der Mitglieder des Verfassungsrates
-bilden Gegenstand eines vom Grossen Rat zu genehmigenden Anhangs
-zum Reglement des Verfassungsrates.
+Allfällige weitere Entschädigungen der Mitglieder des Verfassungsrates bilden Gegenstand eines vom Grossen Rat zu genehmigenden Anhangs zum
+Reglement des Verfassungsrates.
 6
 
 Art. 13
@@ -290,36 +284,32 @@ Art. 19
 Gesuch des Verfassungsrates
 
 Auf Anfrage des Verfassungsrates oder seines Büros kann die Mitwirkung
-einer Delegation des Grossen Rates, des Staatsrates und des Kantonsgerichts an den Sitzungen des Verfassungsrates verlangt werden, wenn es
-um Geschäfte geht, die überwiegend in den Zuständigkeitsbereich dieser
-Behörden fallen.
+einer Delegation des Grossen Rates, des Staatsrates und des Kantonsgerichts an den Sitzungen des Verfassungsrates verlangt werden, wenn es um
+Geschäfte geht, die überwiegend in den Zuständigkeitsbereich dieser Behörden fallen.
 1
 
-Das Büro des Verfassungsrates kann jederzeit um ein Treffen mit einer
-Delegation dieser Behörden ersuchen.
+Das Büro des Verfassungsrates kann jederzeit um ein Treffen mit einer Delegation dieser Behörden ersuchen.
 2
 
-Die Kommissionen des Verfassungsrates können die Teilnahme der Mitglieder des Staatsrates verlangen. Diese können sich begleiten oder, mit
-Zustimmung des Kommissionspräsidenten, vertreten lassen.
+Die Kommissionen des Verfassungsrates können die Teilnahme der Mitglieder des Staatsrates verlangen. Diese können sich begleiten oder, mit Zustimmung des Kommissionspräsidenten, vertreten lassen.
 3
 
 5
 
 101.100
 Ein solches Gesuch kann ebenfalls an das Büro des Grossen Rates und
-das Kantonsgericht gestellt werden. Diese Behörden entsenden diesfalls
-eine Delegation.
+das Kantonsgericht gestellt werden. Diese Behörden entsenden diesfalls eine Delegation.
 4
 
 Art. 20
 
 Beziehungen zur Öffentlichkeit
 
-Der Verfassungsrat informiert die Öffentlichkeit regelmässig über den
-Fortschritt seiner Arbeiten.
+Der Verfassungsrat informiert die Öffentlichkeit regelmässig über den Fortschritt seiner Arbeiten.
 1
 
-Die in der Walliser Gesellschaft aktiven Verbände und Institutionen können dem Verfassungsrat ihre Wünsche und Vorschläge mitteilen.
+Die in der Walliser Gesellschaft aktiven Verbände und Institutionen können
+dem Verfassungsrat ihre Wünsche und Vorschläge mitteilen.
 2
 
 5 Abschluss der Arbeiten
@@ -358,18 +348,23 @@ Er kann bei Bedarf zusätzliche Vollzugsbestimmungen erlassen.
 Änderungstabelle - Nach Beschluss
 Beschluss
 14.06.2018
+06.11.2020
 
 Inkrafttreten
 06.07.2018
+06.11.2020
 
 Element
 Erlass
+Art. 3 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 27/2018
+RO/AGS 2021-010
 
 7
 
@@ -378,17 +373,22 @@ BO/Abl. 27/2018
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3 Abs. 1
 
 8
 
 Beschluss
 14.06.2018
+06.11.2020
 
 Inkrafttreten
 06.07.2018
+06.11.2020
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 BO/Abl. 27/2018
+RO/AGS 2021-010
