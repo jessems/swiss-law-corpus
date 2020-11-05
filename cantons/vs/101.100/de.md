@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.100"
 title: "Dekret über den Verfassungsrat"
 lang: "de"
-version: "2018-07-06"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.100/versions/2455/show_as_json"
+version: "2020-11-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.100/versions/2839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19708"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über den Verfassungsrat
 
-vom 14.06.2018 (Stand 06.07.2018)
+vom 14.06.2018 (Stand 06.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -43,7 +43,7 @@ verordnet:[^1]
 
 ###### Art. 3 Frist
 
-<sup>1</sup> Spätestens vier Jahre nach der konstituierenden Session übergibt der Verfassungsrat dem Staatsrat einen Entwurf der neuen Verfassung. Bei Nichteinhaltung dieser Frist gilt die Totalrevision als gescheitert.
+<sup>1</sup> Spätestens viereinhalb Jahre nach der konstituierenden Session übergibt der Verfassungsrat dem Staatsrat einen Entwurf der neuen Verfassung. Bei Nichteinhaltung dieser Frist gilt die Totalrevision als gescheitert. \*
 
 <sup>2</sup> Der Staatsrat unterbreitet dem Volk den Entwurf der neuen Verfassung zur Abstimmung.
 
@@ -195,11 +195,13 @@ CSW BO/Abl. 27/2018
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 14.06.2018 | 06.07.2018 | Erlass | Erstfassung | BO/Abl. 27/2018 |
+| 06.11.2020 | 06.11.2020 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-010 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 14.06.2018 | 06.07.2018 | Erstfassung | BO/Abl. 27/2018 |
+| Art. 3 Abs. 1 | 06.11.2020 | 06.11.2020 | geändert | RO/AGS 2021-010 |
 
 [^1]: Im vorliegenden Dekret gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
