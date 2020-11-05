@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.100"
 title: "Dekret über den Verfassungsrat"
 lang: "fr"
-version: "2018-07-06"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.100/versions/2455/show_as_json"
+version: "2020-11-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.100/versions/2839/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19708"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Décret<br>sur la constituante
 
-du 14.06.2018 (état 06.07.2018)
+du 14.06.2018 (état 06.11.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -43,7 +43,7 @@ décrète:[^1]
 
 ###### Art. 3 Délai
 
-<sup>1</sup> Au plus tard quatre ans après la séance constitutive, la constituante remet au Conseil d’Etat un projet de nouvelle Constitution. En cas de non-respect de ce délai, la révision totale a échoué.
+<sup>1</sup> Au plus tard quatre ans et demi après la séance constitutive, la constituante remet au Conseil d’Etat un projet de nouvelle Constitution. En cas de non-respect de ce délai, la révision totale a échoué. \*
 
 <sup>2</sup> Le Conseil d’Etat soumet au vote du peuple le projet de nouvelle Constitution.
 
@@ -195,11 +195,13 @@ RCV BO/Abl. 27/2018
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 14.06.2018 | 06.07.2018 | Acte législatif | première version | BO/Abl. 27/2018 |
+| 06.11.2020 | 06.11.2020 | Art. 3 al. 1 | modifié | RO/AGS 2021-010 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 14.06.2018 | 06.07.2018 | première version | BO/Abl. 27/2018 |
+| Art. 3 al. 1 | 06.11.2020 | 06.11.2020 | modifié | RO/AGS 2021-010 |
 
 [^1]: Dans le présent décret, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
