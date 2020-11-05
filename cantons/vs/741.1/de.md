@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.1"
 title: "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr"
 lang: "de"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.1/versions/2032/show_as_json"
+version: "2020-11-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.1/versions/2840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr
 
 (AGSVG)
 
-vom 30.09.1987 (Stand 01.01.2013)
+vom 30.09.1987 (Stand 06.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -111,6 +111,20 @@ beschliesst:
 <sup>1</sup> Unter Vorbehalt des nachstehenden Absatzes 3 wird die Verkehrspolizei von den Agenten der Kantonspolizei und der Gemeindepolizei ausgeübt. Ihre Aufgaben sind im Bundesrecht umschrieben; eine besondere Aufmerksamkeit ist jedoch der Verhütung von Widerhandlungen zu schenken.
 
 <sup>2</sup> Die Untersuchungen von Unfällen im Strassenverkehr werden von der Kantonspolizei durchgeführt. Nötigenfalls sind die Agenten der Gemeindepolizei gehalten, ihre Mitarbeit zur Verfügung zu stellen, die sich als notwendig erweisenden Massnahmen zu treffen und Bericht zu erstatten.
+
+<sup>2<sup>bis</sup></sup> Mit Zustimmung der Strafverfolgungsbehörden kann die Kantonspolizei den Gemeindepolizeien mittels Vereinbarung die Befugnis übertragen, auf ihrem Gemeindegebiet nachstehende Widerhandlungen zu verfolgen: \*
+
+- a) Übertretungen des SVG;
+- b) nachstehende SVG-Delikte:
+  -  Überschreitung der Höchstgeschwindigkeit (Art. 90 Abs. 2 SVG),
+  -  Trunkenheit am Steuer, vorausgesetzt, dass der Beschuldigte das Alkoholmessverfahren akzeptiert und eine Blutentnahme nicht erforderlich ist,
+  -  mangelhafter Zustand der Fahrzeuge,
+  -  Fahren ohne Bewilligung, ohne erforderlichen Führerausweis oder ohne die entsprechende Führerausweiskategorie (auch ausländische),
+  -  Fahren trotz Entzug des Führerausweises oder der entsprechenden Führerausweiskategorie, oder Fahren trotz Fahrverbot in der Schweiz,
+  -  abgelaufener Lernfahrausweis,
+  -  Begleiter eines Fahrschülers, der die Bedingungen nicht erfüllt,
+  -  Fahren ohne Motorfahrzeug-Haftpflichtversicherung,
+  -  Missbrauch von Ausweisen und Kontrollschildern.
 
 <sup>3</sup> Die Geschwindigkeits- und Lärmkontrollen werden von der Kantonspolizei durchgeführt. Auf Verlangen der Gemeindebehörde und sofern die vorgeschriebenen Bedingungen eingehalten sind, muss die Kantonspolizei, aufgrund einer Abmachung, die Zuständigkeit, innerorts solche Kontrollen durchzuführen, an die Gemeindepolizei delegieren. Im weiteren bleibt das Ausführungsreglement zum Gesetz über die Kantonspolizei vorbehalten. \*
 
@@ -271,6 +285,7 @@ CSW RO/AGS 1989 f 1, 175 | d 1, 178
 | 23.11.1995 | 01.05.1996 | Art. 10 Abs. 3 | geändert | RO/AGS 1996 f 77 \| d 76 |
 | 14.09.2006 | 01.01.2007 | Art. 7 Abs. 2 | geändert | BO/Abl. 38/2006 |
 | 13.09.2012 | 01.01.2013 | Art. 15 | totalrevidiert | BO/Abl. 39/2012 |
+| 06.11.2020 | 06.11.2020 | Art. 10 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2021-011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -278,5 +293,6 @@ CSW RO/AGS 1989 f 1, 175 | d 1, 178
 |---|---|---|---|---|
 | Erlass | 30.09.1987 | 01.01.1990 | Erstfassung | RO/AGS 1989 f 1, 175 \| d 1, 178 |
 | Art. 7 Abs. 2 | 14.09.2006 | 01.01.2007 | geändert | BO/Abl. 38/2006 |
+| Art. 10 Abs. 2<sup>bis</sup> | 06.11.2020 | 06.11.2020 | eingefügt | RO/AGS 2021-011 |
 | Art. 10 Abs. 3 | 23.11.1995 | 01.05.1996 | geändert | RO/AGS 1996 f 77 \| d 76 |
 | Art. 15 | 13.09.2012 | 01.01.2013 | totalrevidiert | BO/Abl. 39/2012 |

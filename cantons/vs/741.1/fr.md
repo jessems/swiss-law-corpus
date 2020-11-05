@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.1"
 title: "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.1/versions/2032/show_as_json"
+version: "2020-11-06"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.1/versions/2840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18742"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application de la législation fédérale sur la circulation routière
 
 (LALCR)
 
-du 30.09.1987 (état 01.01.2013)
+du 30.09.1987 (état 06.11.2020)
 
 Le Grand Conseil du canton du Valais
 
@@ -111,6 +111,20 @@ arrête:
 <sup>1</sup> Sous réserve de l'alinéa 3 ci-après, la police de la circulation est exercée par les agents de la police cantonale et des polices municipales. Leurs missions sont définies par le droit fédéral; toutefois, une attention particulière sera portée à la prévention des infractions.
 
 <sup>2</sup> Les enquêtes au sujet des accidents de la circulation sont faites par la police cantonale. En cas de nécessité, les agents des polices municipales sont tenus de prêter leur concours, de prendre les mesures indiquées par les circonstances et de faire rapport.
+
+<sup>2<sup>bis</sup></sup> Avec l’accord des autorités de poursuite pénale, la police cantonale peut déléguer, par convention, aux polices municipales la compétence de traiter sur leur territoire communal: \*
+
+- a) les contraventions à la LCR;
+- b) les infractions à la LCR suivantes:
+  -  excès de vitesse (art. 90 al. 2 LCR),
+  -  conduite en état d’ébriété, pour autant que le prévenu accepte la procédure de mesure à l’éthylomètre et que la prise de sang ne soit pas requise,
+  -  état défectueux des véhicules,
+  -  conduite sans autorisation, sans être titulaire du permis de conduire requis ou sans la catégorie de permis correspondante (y compris étrangers),
+  -  conduite malgré un retrait du permis de conduire ou de la catégorie de permis correspondant, ou conduite malgré une interdiction de conduire en Suisse,
+  -  permis d’élève conducteur échu,
+  -  accompagnant d’un élève conducteur ne répondant pas aux critères requis,
+  -  conduite sans assurance responsabilité civile,
+  -  usage abusif de permis et de plaques de contrôle.
 
 <sup>3</sup> Les contrôles de vitesse et de bruit sont effectués par la police cantonale. Sur requête de l'autorité communale et pour autant que les conditions prescrites soient remplies, la police cantonale doit, par convention, déléguer aux polices municipales la compétence de procéder également à de tels contrôles à l'intérieur des localités. Pour le surplus, le règlement d'exécution de la loi sur la police cantonale demeure réservé. \*
 
@@ -271,6 +285,7 @@ RCV RO/AGS 1989 f 1, 175 | d 1, 178
 | 23.11.1995 | 01.05.1996 | Art. 10 al. 3 | modifié | RO/AGS 1996 f 77 \| d 76 |
 | 14.09.2006 | 01.01.2007 | Art. 7 al. 2 | modifié | BO/Abl. 38/2006 |
 | 13.09.2012 | 01.01.2013 | Art. 15 | révisé totalement | BO/Abl. 39/2012 |
+| 06.11.2020 | 06.11.2020 | Art. 10 al. 2<sup>bis</sup> | introduit | RO/AGS 2021-011 |
 
 # Tableau des modifications par disposition
 
@@ -278,5 +293,6 @@ RCV RO/AGS 1989 f 1, 175 | d 1, 178
 |---|---|---|---|---|
 | Acte législatif | 30.09.1987 | 01.01.1990 | première version | RO/AGS 1989 f 1, 175 \| d 1, 178 |
 | Art. 7 al. 2 | 14.09.2006 | 01.01.2007 | modifié | BO/Abl. 38/2006 |
+| Art. 10 al. 2<sup>bis</sup> | 06.11.2020 | 06.11.2020 | introduit | RO/AGS 2021-011 |
 | Art. 10 al. 3 | 23.11.1995 | 01.05.1996 | modifié | RO/AGS 1996 f 77 \| d 76 |
 | Art. 15 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012 |
