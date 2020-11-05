@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.1"
 title: "Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/94485/de"
+version: "2020-11-06"
+source: "https://www.lexfind.ch/tolv/244261/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18742"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ausführungsgesetz über die
 Bundesgesetzgebung betreffend den
 Strassenverkehr
 (AGSVG)
-vom 30.09.1987 (Stand 01.01.2013)
+vom 30.09.1987 (Stand 06.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen den Artikel 30 Ziffer 3 der Kantonsverfassung;
@@ -81,18 +81,18 @@ a)
 
 b)
 
-über vollständige Verbote oder zeitlich begrenzte Verkehrsbeschränkungen auf den dem allgemeinen Durchgangsverkehr nicht geöffneten Kantonsstrassen sowie auf den kantonalen Wegen (Art. 3 Abs. 3
+über vollständige Verbote oder zeitlich begrenzte Verkehrsbeschränkungen auf den dem allgemeinen Durchgangsverkehr nicht geöffneten
+Kantonsstrassen sowie auf den kantonalen Wegen (Art. 3 Abs. 3
 SVG);
 Massnahmen betreffend die übrigen Kategorien von Fahrzeugen und
-die übrigen Benützer von kantonalen Strassen und Wegen gemäss
-Artikel 3 Absatz 5 SVG.
+die übrigen Benützer von kantonalen Strassen und Wegen gemäss Artikel 3 Absatz 5 SVG.
 
 Art. 3
 
 Kommission für Strassensignalisation
 
-Der Staatsrat ernennt eine Kommission für die Strassensignalisation, die
-in besonderen Fällen beauftragt ist:
+Der Staatsrat ernennt eine Kommission für die Strassensignalisation, die in
+besonderen Fällen beauftragt ist:
 1
 
 a)
@@ -111,9 +111,8 @@ und über die Werbung in nächster Umgebung der Strassen.
 2
 
 Die Befugnis zur Regelung des Verkehrs in besonderen Fällen betrifft nur
-die Verkehrsprobleme auf den öffentlichen Strassen, und zwar aus der
-Sicht der vom SVG angestrebten Ziele, nicht aber inbezug auf den Bau,
-den Unterhalt und die Benutzung der Strassen.
+die Verkehrsprobleme auf den öffentlichen Strassen, und zwar aus der Sicht
+der vom SVG angestrebten Ziele, nicht aber inbezug auf den Bau, den Unterhalt und die Benutzung der Strassen.
 3
 
 2
@@ -127,8 +126,9 @@ Der Staatsrat bezeichnet eine beratende Kommission, die mit der Prüfung
 der den Strassenverkehr betreffenden wichtigen Fragen beauftragt ist.
 1
 
-Diese Kommission setzt sich aus den Vertretern der davon betroffenen
-Departemente, der Gerichtsbehörden sowie der hauptsächlichsten Verbände der Strassenbenützer und der hauptsächlichen Verbände für Umweltschutz zusammen.
+Diese Kommission setzt sich aus den Vertretern der davon betroffenen Departemente, der Gerichtsbehörden sowie der hauptsächlichsten Verbände
+der Strassenbenützer und der hauptsächlichen Verbände für Umweltschutz
+zusammen.
 2
 
 Art. 5
@@ -158,7 +158,8 @@ Mit der Verfolgung und Aburteilung von Widerhandlungen beauftragte Strafbehörde
 Der Untersuchungsrichter, beziehungsweise der Jugendrichter ist die zuständige Strafbehörde für die Verfolgung und Aburteilung von Widerhandlungen, die mit Gefängnis oder kumulativ mit Haft und Busse bestraft sind.
 1
 
-Der Jugendrichter ist für alle Widerhandlungen, die von Jugendlichen unter 15 Jahren verübt wurden, zuständig. *
+Der Jugendrichter ist für alle Widerhandlungen, die von Jugendlichen unter
+15 Jahren verübt wurden, zuständig. *
 2
 
 Unter Vorbehalt des nachstehenden Artikels 15 beurteilt das Departement
@@ -179,7 +180,6 @@ der Genehmigung durch den Staatsrat beschliessen:
 a)
 
 b)
-
 c)
 
 d)
@@ -187,19 +187,18 @@ d)
 die Bestimmungen betreffend die vollständigen Fahrverbote oder die
 zeitlich begrenzten Beschränkungen des Verkehrs auf den Gemeindestrassen und -wegen (Art. 3 Abs. 3 SVG);
 die Bestimmungen betreffend die funktionellen Beschränkungen des
-Verkehrs auf den Gemeindestrassen und -wegen (Art. 3 Abs. 4,
-SVG);
+Verkehrs auf den Gemeindestrassen und -wegen (Art. 3 Abs. 4, SVG);
 die Bestimmungen betreffend den Verkehr von Motorfahrzeugen auf
 dem kommunalen öffentlichen Eigentum ausserhalb der öffentlichen
 Strassen, unter Vorbehalt der kantonalen Gesetzgebung;
-den Ansatz der Kosten und Gebühren, die von demjenigen zu entrichten sind, der in Vollzug des SVG oder des vorliegenden Gesetzes
-eine Amtshandlung veranlasst oder verlangt.
+den Ansatz der Kosten und Gebühren, die von demjenigen zu entrichten sind, der in Vollzug des SVG oder des vorliegenden Gesetzes eine
+Amtshandlung veranlasst oder verlangt.
 
 Art. 9
 
 Gemeinderat
 
-Der Gemeinderat verfügt in konkreten Fällen und unter Vorbehalt der Ge nehmigung durch die kantonale Kommission für die Strassensignalisation:
+Der Gemeinderat verfügt in konkreten Fällen und unter Vorbehalt der Genehmigung durch die kantonale Kommission für die Strassensignalisation:
 1
 
 a)
@@ -218,10 +217,8 @@ c)
 
 4
 
-vollständige Verbote oder zeitlich begrenzte Beschränkungen des
-Verkehrs auf den Gemeindestrassen und -wegen (Art. 3 Abs. 3 SVG);
-die funktionellen Beschränkungen auf den Gemeindestrassen und
--wegen (Art. 3 Abs. 4 SVG);
+vollständige Verbote oder zeitlich begrenzte Beschränkungen des Verkehrs auf den Gemeindestrassen und -wegen (Art. 3 Abs. 3 SVG);
+die funktionellen Beschränkungen auf den Gemeindestrassen und wegen (Art. 3 Abs. 4 SVG);
 Massnahmen betreffend die übrigen Fahrzeugkategorien und die übrigen Benützer der Gemeindestrassen und -wege (Art. 3 Abs. 5 SVG).
 Die Beschwerde an den Staatsrat bleibt vorbehalten.
 für die Erteilung von Bewilligungen betreffend die Stationierung von
@@ -238,13 +235,47 @@ Art. 10
 Verkehrspolizei
 
 Unter Vorbehalt des nachstehenden Absatzes 3 wird die Verkehrspolizei
-von den Agenten der Kantonspolizei und der Gemeindepolizei ausgeübt.
-Ihre Aufgaben sind im Bundesrecht umschrieben; eine besondere Aufmerksamkeit ist jedoch der Verhütung von Widerhandlungen zu schenken.
+von den Agenten der Kantonspolizei und der Gemeindepolizei ausgeübt. Ihre Aufgaben sind im Bundesrecht umschrieben; eine besondere Aufmerksamkeit ist jedoch der Verhütung von Widerhandlungen zu schenken.
 1
 
 Die Untersuchungen von Unfällen im Strassenverkehr werden von der
-Kantonspolizei durchgeführt. Nötigenfalls sind die Agenten der Gemeindepolizei gehalten, ihre Mitarbeit zur Verfügung zu stellen, die sich als notwendig erweisenden Massnahmen zu treffen und Bericht zu erstatten.
+Kantonspolizei durchgeführt. Nötigenfalls sind die Agenten der Gemeindepolizei gehalten, ihre Mitarbeit zur Verfügung zu stellen, die sich als notwendig
+erweisenden Massnahmen zu treffen und Bericht zu erstatten.
 2
+
+Mit Zustimmung der Strafverfolgungsbehörden kann die Kantonspolizei
+den Gemeindepolizeien mittels Vereinbarung die Befugnis übertragen, auf
+ihrem Gemeindegebiet nachstehende Widerhandlungen zu verfolgen: *
+2bis
+
+a)
+b)
+
+Übertretungen des SVG;
+nachstehende SVG-Delikte:
+1.
+Überschreitung der Höchstgeschwindigkeit (Art. 90 Abs. 2 SVG),
+2.
+Trunkenheit am Steuer, vorausgesetzt, dass der Beschuldigte
+das Alkoholmessverfahren akzeptiert und eine Blutentnahme
+nicht erforderlich ist,
+3.
+mangelhafter Zustand der Fahrzeuge,
+4.
+Fahren ohne Bewilligung, ohne erforderlichen Führerausweis
+oder ohne die entsprechende Führerausweiskategorie (auch
+ausländische),
+5.
+Fahren trotz Entzug des Führerausweises oder der entsprechenden Führerausweiskategorie, oder Fahren trotz Fahrverbot in der
+Schweiz,
+6.
+abgelaufener Lernfahrausweis,
+7.
+Begleiter eines Fahrschülers, der die Bedingungen nicht erfüllt,
+8.
+Fahren ohne Motorfahrzeug-Haftpflichtversicherung,
+9.
+Missbrauch von Ausweisen und Kontrollschildern.
 
 Die Geschwindigkeits- und Lärmkontrollen werden von der Kantonspolizei
 durchgeführt. Auf Verlangen der Gemeindebehörde und sofern die vorgeschriebenen Bedingungen eingehalten sind, muss die Kantonspolizei, aufgrund einer Abmachung, die Zuständigkeit, innerorts solche Kontrollen
@@ -255,13 +286,14 @@ Ausführungsreglement zum Gesetz über die Kantonspolizei vorbehalten. *
 Ein Drittel der vom Kanton, aufgrund einer von der Gemeindepolizei erfolgten Anzeige, eingezogenen Bussen geht an die interessierte Gemeinde.
 4
 
+5
+
+741.1
 Art. 11
 
 Kompetenzdelegation
 
-Durch öffentlich gemachten Beschluss kann der zuständige Departementsvorsteher die ihm aufgrund des vorliegenden Gesetzes zustehenden
-Befugnisse ganz oder teilweise einem Dienstchef oder dessen Adjunkt
-übertragen.
+Durch öffentlich gemachten Beschluss kann der zuständige Departementsvorsteher die ihm aufgrund des vorliegenden Gesetzes zustehenden Befugnisse ganz oder teilweise einem Dienstchef oder dessen Adjunkt übertragen.
 1
 
 2 Administrativ- und Strafmassnahmen
@@ -273,12 +305,12 @@ Die vom Departement verfügten administrativen Massnahmen können gemäss der im
 werden (nachstehend: VVRG).
 1
 
-Der Staatsrat kann dem Vorsteher der Automobilkontrolle und dem Vorsteher des Rechtsdienstes der Staatskanzlei und ihren mit der Untersuchung beauftragten Stellvertretern die Berechtigung zuerkennen, Zeugenaussagen im Sinne von Artikel 309 des Strafgesetzbuches entgegenzunehmen; Artikel 28 VVRG bleibt vorbehalten.
+Der Staatsrat kann dem Vorsteher der Automobilkontrolle und dem Vorsteher des Rechtsdienstes der Staatskanzlei und ihren mit der Untersuchung
+beauftragten Stellvertretern die Berechtigung zuerkennen, Zeugenaussagen
+im Sinne von Artikel 309 des Strafgesetzbuches entgegenzunehmen; Artikel
+28 VVRG bleibt vorbehalten.
 2
 
-5
-
-741.1
 Art. 13
 
 Strafmassnahmen
@@ -293,16 +325,24 @@ b)
 
 in Anwendung der Strafprozessordnung, wenn sie in die Zuständigkeit
 des Untersuchungs- oder des Jugendrichters fallen;
-in Anwendung des VVRG, wenn sie in der Zuständigkeit des Departe mentes sind.
+in Anwendung des VVRG, wenn sie in der Zuständigkeit des Departementes sind.
 
-Der Staatsrat kann dem Vorsteher der Automobilkontrolle und dem Vorsteher des Rechtsdienstes der Staatskanzlei sowie ihren mit der Untersuchung beauftragten Stellvertretern die Berechtigung zuerkennen, Zeugenaussagen im Sinne von Artikel 309 des Strafgesetzbuches entgegenzunehmen.
+Der Staatsrat kann dem Vorsteher der Automobilkontrolle und dem Vorsteher des Rechtsdienstes der Staatskanzlei sowie ihren mit der Untersuchung
+beauftragten Stellvertretern die Berechtigung zuerkennen, Zeugenaussagen
+im Sinne von Artikel 309 des Strafgesetzbuches entgegenzunehmen.
 2
 
+6
+
+741.1
 Art. 14
 
 b) Einspracheverfahren
 
-Sofern es sich über die Umstände des Falles als genügend informiert er achtet und sich eine administrative Massnahme nicht als notwendig erweist, ist das Departement nicht gehalten, den Betroffenen vor der Eröffnung der Strafmassnahme anzuhören, die er sich wegen einer Widerhandlung der Strassenverkehrsregeln zugezogen hat.
+Sofern es sich über die Umstände des Falles als genügend informiert erachtet und sich eine administrative Massnahme nicht als notwendig erweist,
+ist das Departement nicht gehalten, den Betroffenen vor der Eröffnung der
+Strafmassnahme anzuhören, die er sich wegen einer Widerhandlung der
+Strassenverkehrsregeln zugezogen hat.
 1
 
 Die aufgrund des vorstehenden Absatzes getroffene Verfügung ist in tatsächlicher und rechtlicher Hinsicht summarisch zu begründen; sie ist nicht
@@ -320,15 +360,13 @@ Die Artikel 7, 8, 11, 12, 13, 14 und 15 des VVRG sind überdies im Einsprachever
 Im Falle einer Einsprache wird die Verfügung hinfällig und die Angelegenheit wird nach dem ordentlichen Verfahren weiterverfolgt. Einzig die Einspracheverfügung kann weitergezogen werden.
 5
 
-6
-
-741.1
 Art. 15 *
 
 Ordnungsbussen
 
 Die uniformierten Agenten der Kantonspolizei sind für den Einzug der
-durch Bundesrecht vorgesehenen Ordnungsbussen zuständig. Das Verfahren wird durch das Bundesgesetz über Ordnungsbussen im Strassenverkehr geregelt.
+durch Bundesrecht vorgesehenen Ordnungsbussen zuständig. Das Verfahren wird durch das Bundesgesetz über Ordnungsbussen im Strassenverkehr
+geregelt.
 1
 
 Die gleiche Befugnis wird den Agenten der Gemeindepolizei für die auf ihrem Gebiet begangenen Widerhandlungen zuerkannt. Der Betrag dieser
@@ -344,6 +382,9 @@ b)
 das Departement, im Falle einer Verzeigung durch die Kantonspolizei;
 der Präsident oder ein Mitglied des Polizeigerichts im Falle einer Verzeigung durch die Gemeindepolizei.
 
+7
+
+741.1
 Die Einsprache gegen den Strafbefehl wird gemäss den besonderen Bestimmungen der Schweizerischen Strafprozessordnung behandelt; der Bezirksrichter ist in erster Instanz zuständig.
 4
 
@@ -369,15 +410,10 @@ Art. 18
 
 Auskunftspflicht
 
-Der Halter eines Motorfahrzeuges oder eines Fahrrades ist verpflichtet,
-der Behörde die notwendigen Auskünfte zu erteilen, um den Täter einer mit
-seinem Fahrzeug begangenen Widerhandlung gegen das SVG ausfindig
-machen zu können.
+Der Halter eines Motorfahrzeuges oder eines Fahrrades ist verpflichtet, der
+Behörde die notwendigen Auskünfte zu erteilen, um den Täter einer mit seinem Fahrzeug begangenen Widerhandlung gegen das SVG ausfindig machen zu können.
 1
 
-7
-
-741.1
 Vorbehalten bleiben die von der Strafprozessordnung vorgesehenen Befreiungen von der Zeugnispflicht. Die einvernommene Person ist ausdrücklich auf diese Bestimmungen aufmerksam zu machen.
 2
 
@@ -391,18 +427,21 @@ sind sinngemäss auf die motorlosen Fahrzeuge anwendbar, die auf den öffentlich
 Strassen verkehren.
 1
 
+8
+
+741.1
 Art. 20
 
 Fahrverbot während des Sonntags und der Nacht
 
-Das in Artikel 91 der Verordnung über die Strassenverkehrsregeln vom
-13. November 1962 vorgesehene Fahrverbot kommt auf dem Gebiete des
+Das in Artikel 91 der Verordnung über die Strassenverkehrsregeln vom 13.
+November 1962 vorgesehene Fahrverbot kommt auf dem Gebiete des
 Kantons Wallis an allen kantonalen Feiertagen zur Anwendung.
 1
 
 Für die Führer der ausserhalb des Kantons stationierten Fahrzeuge wird
-das für die öffentlichen kantonalen Feiertage bestehende Fahrverbot auf
-den Hauptstrassen bekannt gemacht; es gilt nicht für den Durchgangsverkehr.
+das für die öffentlichen kantonalen Feiertage bestehende Fahrverbot auf den
+Hauptstrassen bekannt gemacht; es gilt nicht für den Durchgangsverkehr.
 2
 
 Die Hin- und Rückfahrt der im Wallis eingetragenen, sich aus beruflichen
@@ -418,17 +457,14 @@ und anderen sportlichen Veranstaltungen mit Autos, Motorrädern und Fahrräder a
 betreffenden Gemeinde(n) erteilt werden.
 1
 
-8
-
-741.1
 Art. 22
 
 Beschlagnahme von Fahrzeugen
 
 Unabhängig von den in Artikel 54 Absatz 1 SVG vorgesehenen Fällen ist
 das Departement ermächtigt, Fahrzeuge, die in einen Unfall verwickelt sind
-und einer technischen Kontrolle unterzogen werden müssen, in Beschlag
-zu nehmen.
+und einer technischen Kontrolle unterzogen werden müssen, in Beschlag zu
+nehmen.
 1
 
 Die Aufrechterhaltung der Beschlagnahme muss innert fünf Tagen Gegenstand einer Verfügung bilden.
@@ -440,15 +476,14 @@ Polizeiliche Unterbringung der Fahrzeuge
 
 Die Organe der Kantons- und Gemeindepolizei können die Unterbringung
 jener Fahrzeuge anordnen, deren unerlaubte Stationierung eine Gefahr für
-die übrigen Strassenbenützer oder eine schwere Behinderung des
-Strassenverkehrs darstellt, wenn ihr Halter oder Führer nicht innert kurzer
-Frist erreicht werden kann oder sich weigert, den ihm erteilten Anordnungen nachzukommen. Der polizeilichen Unterbringung muss im Rahmen des
-Möglichen die Warnung vorausgehen, dass eine solche Massnahme ins
-Auge gefasst wird. In allen diesen Fällen bleiben jedoch die Grundsätze der
-Verhältnismässigkeit und des öffentlichen Interesses vorbehalten.
+die übrigen Strassenbenützer oder eine schwere Behinderung des Strassenverkehrs darstellt, wenn ihr Halter oder Führer nicht innert kurzer Frist erreicht werden kann oder sich weigert, den ihm erteilten Anordnungen nachzukommen. Der polizeilichen Unterbringung muss im Rahmen des Möglichen die Warnung vorausgehen, dass eine solche Massnahme ins Auge gefasst wird. In allen diesen Fällen bleiben jedoch die Grundsätze der Verhältnismässigkeit und des öffentlichen Interesses vorbehalten.
 1
 
-Die aus diesem Verfahren erwachsenen Kosten sind dem fehlbaren Führer oder Halter aufzuerlegen.
+9
+
+741.1
+Die aus diesem Verfahren erwachsenen Kosten sind dem fehlbaren Führer
+oder Halter aufzuerlegen.
 2
 
 Art. 24
@@ -477,9 +512,6 @@ Wer haupt- oder nebenberuflich als Fahrlehrer tätig sein will, muss dazu
 über einen vom Departement abgegebenen Ausweis verfügen.
 1
 
-9
-
-741.1
 Die Gesuche um Abgabe des Ausweises als Fahrlehrer sind an die kantonale Automobilkontrolle zu richten. Dies klärt ab, ob der Kandidat die vom
 Gesetz vorgeschriebenen Anforderungen erfüllt, und unterzieht ihn vorgängig einer Prüfung.
 2
@@ -504,8 +536,11 @@ sofern keine andere Strafbestimmung anwendbar ist, mit Haft oder mit Busse bestr
 
 2
 
+10
+
 Das Gesetz über die Übertretungen von Polizeivorschriften ist anwendbar.
 
+741.1
 Art. 28
 
 Aufhebung
@@ -528,14 +563,11 @@ Die im Zeitpunkt der Inkraftsetzung des vorliegenden Gesetzes hängigen
 Verfahren werden nach dem bisherigen Recht behandelt.
 1
 
-10
-
-741.1
 Art. 30
 
 Ansatz der Gebühren und Kosten
 
-Der Ansatz der in Vollzug von Artikel 1 Buchstabe g und Artikel 8 Buchstabe d des vorliegenden Gesetzes vorgesehene Gebühren und Kosten wird
+Der Ansatz der in Vollzug von Artikel 1 Buchstabe g und Artikel 8 Buchsta be d des vorliegenden Gesetzes vorgesehene Gebühren und Kosten wird
 wie folgt berechnet:
 1
 
@@ -549,8 +581,9 @@ e)
 gemäss dem Grundsatz der Kostendeckung und des Äquivalenzprinzips;
 gemäss dem Dekret betreffend den Tarif der Kosten und Entschädigungen in Verwaltungssachen;
 aufgrund der Ausweis- und Fahrzeugkategorien;
-aufgrund eines Ansatzes von höchstens 80 Franken pro Stunde für
-die besonderen Amtshandlungen, der jedoch einmal jährlich am 1. Januar dem Schweizerischen Lebenskostenindex des vorangegangenen Dezembermonats angepasst werden kann;
+aufgrund eines Ansatzes von höchstens 80 Franken pro Stunde für die
+besonderen Amtshandlungen, der jedoch einmal jährlich am 1. Januar
+dem Schweizerischen Lebenskostenindex des vorangegangenen Dezembermonats angepasst werden kann;
 in Berücksichtigung einer vollständigen Übernahme des auf den
 Betroffenen entfallenen Kostenanteils für die von der Behörde angeordneten ärztlichen, psychologischen oder psychotechnischen Untersuchungen.
 
@@ -577,87 +610,77 @@ Das vorliegende Gesetz unterliegt der Volksabstimmung.
 Änderungstabelle - Nach Beschluss
 Beschluss
 30.09.1987
-
-Inkrafttreten
-01.01.1990
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 23.11.1995
-
-01.05.1996
-
-Art. 10 Abs. 3
-
-geändert
-
 14.09.2006
 13.09.2012
-
-01.01.2007
-01.01.2013
-
-Art. 7 Abs. 2
-Art. 15
-
-geändert
-totalrevidiert
+06.11.2020
 
 12
 
+Inkrafttreten
+01.01.1990
+01.05.1996
+01.01.2007
+01.01.2013
+06.11.2020
+
+Element
+Erlass
+Art. 10 Abs. 3
+Art. 7 Abs. 2
+Art. 15
+Art. 10 Abs. 2bis
+
+Änderung
+Erstfassung
+geändert
+geändert
+totalrevidiert
+eingefügt
+
 Quelle Publikation
-RO/AGS 1989 f 1, 175 |
-d 1, 178
-RO/AGS 1996 f 77 | d
-76
+RO/AGS 1989 f 1, 175 | d 1, 178
+RO/AGS 1996 f 77 | d 76
 BO/Abl. 38/2006
 BO/Abl. 39/2012
+RO/AGS 2021-011
 
 741.1
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 7 Abs. 2
+Art. 10 Abs. 2bis
+Art. 10 Abs. 3
+Art. 15
 
 Beschluss
 30.09.1987
+14.09.2006
+06.11.2020
+23.11.1995
+13.09.2012
 
 Inkrafttreten
 01.01.1990
+01.01.2007
+06.11.2020
+01.05.1996
+01.01.2013
 
 Änderung
 Erstfassung
-
-Art. 7 Abs. 2
-Art. 10 Abs. 3
-
-14.09.2006
-23.11.1995
-
-01.01.2007
-01.05.1996
-
 geändert
+eingefügt
 geändert
-
-Art. 15
-
-13.09.2012
-
-01.01.2013
-
 totalrevidiert
 
 Quelle Publikation
-RO/AGS 1989 f 1, 175 |
-d 1, 178
+RO/AGS 1989 f 1, 175 | d 1, 178
 BO/Abl. 38/2006
-RO/AGS 1996 f 77 | d
-76
+RO/AGS 2021-011
+RO/AGS 1996 f 77 | d 76
 BO/Abl. 39/2012
 
 13
