@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "611.11"
 title: "Finanzhaushaltverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/611.11/versions/2016/show_as_json"
+version: "2020-11-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/611.11/versions/2157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21641"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 
 (FHV)
 
-Vom 21. November 2017 (Stand 1. Januar 2018)
+Vom 21. November 2017 (Stand 7. November 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -29,7 +29,7 @@ beschliesst:
 
 <sup>2</sup> Sie gilt für Behörden, Körperschaften und Organisationen, soweit sie dem Finanzhaushaltgesetz unterstellt sind.
 
-<sup>3</sup> §§ 10–17 gelten nicht für die Einwohner-, Bürger- und Kirchgemeinden sowie für die richterlichen Behörden.
+<sup>3</sup> §§ 10–18 gelten nicht für die Einwohner-, Bürger- und Kirchgemeinden sowie für die richterlichen Behörden. \*
 
 ###### § 2 Ausnahmen zum Finanzhaushaltgesetz für Bürger- und Kirchgemeinden
 
@@ -253,6 +253,17 @@ beschliesst:
 
 <sup>4</sup> Die Finanzdirektion regelt das Weitere in einer Weisung.
 
+###### § 18 \* Interne Kontrollsysteme
+
+<sup>1</sup> Die Direktionen und die Staatskanzlei sorgen in ihrem Verantwortungsbereich für zweckmässige interne Kontrollsysteme, mindestens mit dem Reifegrad «Standardisiert», um:
+
+- a) die Einhaltung der relevanten Gesetze und Normen sicherzustellen;
+- b) das Vermögen des Kantons zu schützen;
+- c) die Zweckmässigkeit der relevanten Prozesse sicherzustellen;
+- d) die ordnungsgemässe Rechnungslegung und die verlässliche Berichterstattung zu gewährleisten.
+
+<sup>2</sup> Die Finanzdirektion erlässt die erforderlichen Weisungen.
+
 GS 2017/072
 
 # Änderungstabelle - Nach Beschluss
@@ -261,13 +272,17 @@ GS 2017/072
 |---|---|---|---|---|
 | 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2017/072 |
 | 22.10.2019 | 01.01.2018 | § 13 Abs. 1 | geändert | GS 2019/057 |
+| 03.11.2020 | 07.11.2020 | § 1 Abs. 3 | geändert | GS 2020/066 |
+| 03.11.2020 | 07.11.2020 | § 18 | eingefügt | GS 2020/066 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | GS 2017/072 |
+| § 1 Abs. 3 | 03.11.2020 | 07.11.2020 | geändert | GS 2020/066 |
 | § 13 Abs. 1 | 22.10.2019 | 01.01.2018 | geändert | GS 2019/057 |
+| § 18 | 03.11.2020 | 07.11.2020 | eingefügt | GS 2020/066 |
 
 [^1]: BGS 611.1
 [^2]: SR 832.10
