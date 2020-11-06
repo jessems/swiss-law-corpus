@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2020-10-29"
-source: "https://www.lexfind.ch/tolv/191889/de"
+version: "2020-11-07"
+source: "https://www.lexfind.ch/tolv/208872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -14,7 +14,8 @@ BGS 711.31
 Kantonaler Richtplan
 Richtplantext
 Kantonsratsbeschlüsse bis: 29. Oktober 2020
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Oktober 2020
+(Ausnahme: das Genehmigungsverfahren für das Vorhaben E 11.2.1 Nr. 12 ist sistiert)
 
 Amt für Raum und Verkehr
 
@@ -29,8 +30,12 @@ info.arv@zg.ch
 
 Stand der Nachführung:
 Kantonsratsbeschlüsse bis: 29. Oktober 2020
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
-Erstellt am 2. November 2020
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Oktober 2020
+Genehmigungsvorbehalt: Das Genehmigungsverfahren betreffend die Richtplananpassung zum Vorhaben E 11.2.1
+Nr. 12 «Hatwil/Hubletzen» (Kiesabbaustandort) wird sistiert, bis die dagegen erhobene Beschwerde der Gemeinde
+Cham (Verfahrensnummer 1C_687/2020) vom Bundesgericht entschieden sein wird.
+
+Erstellt am 18. August 2021
 
 Vorwort
 Im Januar 2004 beschloss der Zuger Kantonsrat den kantonalen Richtplan (Kantonsratsbeschluss
@@ -1084,7 +1089,7 @@ Planungsgrundsätze
 
 S 9.1.1
 Bund, Kanton und Gemeinden stimmen ihre Standortentscheide für öffentliche Bauten und
-Anlagen mit Publikumsverkehr auf die räumlichen Ziele des Richtplanes ab.
+Anlagen mit Publikumsverkehr auf die räumlichen Ziele des Richtplans ab.
 S 9.1.2
 Öffentliche Bauten und Anlagen sind gut mit dem öffentlichen Verkehr sowie Rad- und Fusswegen zu erschliessen.
 S 9.2
@@ -3509,7 +3514,7 @@ stärken. Die typischen Feldgehölze mit grossen Bäumen und Baumreihen sowie di
 erhalten und zu fördern;
 e. Der Erschliessungskorridor zwischen Abbau-/Auffüllgebiet und Werkareal Boden ist entlang des westlichen Grubenrandes Äbnetwald und in Tieflage zu führen;
 f. Die bestehende Grundwasserfassung Nr. 1352 ist zu erhalten. Massnahmen zur Grundwasseranreicherung sind vorzusehen;
-g. Aufrechterhalten der bestehenden Wanderwegbeziehungen wärend des Betriebs;
+g. Aufrechterhalten der bestehenden Wanderwegbeziehungen während des Betriebs;
 h. Aufrechterhalten der regionalen Bewegungsachse für Wildtiere.
 
 E 12
