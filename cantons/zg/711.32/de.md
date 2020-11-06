@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2020-10-29"
-source: "https://www.lexfind.ch/tolv/191890/de"
+version: "2020-11-07"
+source: "https://www.lexfind.ch/tolv/208873/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -83,9 +83,11 @@ Naherholungsgebiet
 Kantonaler Richtplan
 Richtplankarte
 Kantonsratsbeschlüsse bis: 29. Oktober 2020
-Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 6. September 2018
+Vom Bundesrat genehmigt sind Kantonsratsbeschlüsse bis: 29. Oktober 2020
 
 C
+
+(Ausnahme: das Genehmigungsverfahren für das Vorhaben E 11.2.1 Nr. 12 ist sistiert)
 
 D
 D
@@ -188,6 +190,10 @@ S2
 
 Siedlungsbegrenzung (ohne / mit Handlungsspielraum)
 
+S4
+
+Verkehrsintensive Einrichtungen ohne Richtplaneintrag
+
 S5
 
 Gebiet für Verdichtung I / Gebiet für Verdichtung II
@@ -199,10 +205,6 @@ Zentrumsgebiet
 S6
 
 Zone mit speziellen Vorschriften
-
-S7
-
-Zuger Ortsbild
 
 S9
 
@@ -507,7 +509,7 @@ V
 
 1000
 
-© Amt für Raum und Verkehr | Druckdatum 3. November2020 | wa
+© Amt für Raum und Verkehr | Druckdatum 23. August 2021| wa
 
 680000
 
