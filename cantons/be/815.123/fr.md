@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-11-05"
-source: "https://www.lexfind.ch/tolv/191880/fr"
+version: "2020-11-07"
+source: "https://www.lexfind.ch/tolv/191881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 05.11.2020)
+du 04.11.2020 (état au 07.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -107,15 +107,18 @@ En dérogation à l’article 6, alinéa 1 de l’ordonnance COVID-19 situation 
 3
 2
 
-a
-b
-
 815.123
 Ne sont pas soumis à la restriction prévue à l'alinéa 1
+
+a
+b*
+c*
+
 les assemblées de représentations d'autorités cantonales, telles que les
 rencontres de représentations d'autorités exécutives cantonales,
 les examens indispensables pour la filière de formation et pour lesquels la
-présence sur place est nécessaire.
+présence sur place est nécessaire,
+les enterrements.
 
 Art. 7
 Foires et salons
@@ -429,9 +432,13 @@ le chancelier: Auer
 Tableau des modifications par date de décision
 Décision
 04.11.2020
+06.11.2020
+06.11.2020
 
 Entrée en vigueur
 05.11.2020
+07.11.2020
+07.11.2020
 
 Elément
 
@@ -440,10 +447,16 @@ Modification
 Référence ROB
 
 Texte législatif
+Art. 6 al. 2, b
+Art. 6 al. 2, c
 
 première version
+modifié
+introduit
 
 20-113
+20-116
+20-116
 
 11
 
@@ -455,16 +468,26 @@ Elément
 Décision
 
 Texte législatif
+Art. 6 al. 2, b
+Art. 6 al. 2, c
 
 04.11.2020
+06.11.2020
+06.11.2020
 
 Entrée en vigueur
 05.11.2020
+07.11.2020
+07.11.2020
 
 Modification
 
 Référence ROB
 
 première version
+modifié
+introduit
 
 20-113
+20-116
+20-116
