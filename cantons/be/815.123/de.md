@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-05"
-source: "https://www.lexfind.ch/tolv/191880/de"
+version: "2020-11-07"
+source: "https://www.lexfind.ch/tolv/191881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 05.11.2020)
+vom 04.11.2020 (Stand 07.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -103,14 +103,17 @@ In Abweichung von Artikel 6 Absatz 1 der Covid-19-Verordnung besondere
 Lage beträgt die zulässige Höchstzahl für Veranstaltungen 15 Personen.
 2
 
-a
-b
-
 Der Begrenzung gemäss Absatz 1 unterliegen nicht
+
+a
+b*
+c*
+
 Versammlungen von Vertretungen staatlicher Behörden, wie namentlich
 Zusammenkünfte von Vertretungen kantonaler Exekutivbehörden,
 Prüfungen, die notwendiger Bestandteil eines Bildungsgangs oder dessen
-Abschlusses sind und für deren Durchführung eine Präsenz vor Ort erforderlich ist.
+Abschlusses sind und für deren Durchführung eine Präsenz vor Ort erforderlich ist,
+Beerdigungen.
 
 3
 
@@ -423,18 +426,28 @@ Der Staatsschreiber: Auer
 Änderungstabelle - nach Beschluss
 Beschluss
 04.11.2020
+06.11.2020
+06.11.2020
 
 Inkrafttreten
 05.11.2020
+07.11.2020
+07.11.2020
 
 Element
 Erlass
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-113
+20-116
+20-116
 
 815.123
 
@@ -443,15 +456,25 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 6 Abs. 2, b
+Art. 6 Abs. 2, c
 
 Beschluss
 04.11.2020
+06.11.2020
+06.11.2020
 
 Inkrafttreten
 05.11.2020
+07.11.2020
+07.11.2020
 
 Änderung
 Erstfassung
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-113
+20-116
+20-116
