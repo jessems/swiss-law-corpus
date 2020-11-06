@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20200625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20200625-fr-pdf-a.pdf"
+version: "2020-11-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201107/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201107-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 25 juin 2020)
+du 16 janvier 2020 (Etat le 7 novembre 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -120,16 +120,15 @@ Acte législatif de l’UE
 Titre et date de publication du texte législatif et de l’acte modificateur
 
 Décision d’exécution
-(UE) 2020/47
+(UE) 2020/1606
 
-Décision d’exécution (UE) 2020/47 de la Commission du
-20 janvier 2020 concernant des mesures de protection motivées par
-la détection de l’influenza aviaire hautement pathogène de sous-type
-H5N8 dans certains États membres, JO L 16 du 21.1.2020, p. 31;
-modifiée en dernier lieu par la décision d’exécution (UE) 2020/798,
-JO L 194 du 18.6.2020, p. 6
+Décision d’exécution (UE) 2020/1606 de la Commission du
+30 octobre 2020 concernant des mesures de protection provisoires
+motivées par la détection de l’influenza aviaire hautement pathogène
+de sous-type H5N8 aux Pays-Bas, version du JO L 363 du 3.11.2020,
+p. 9
 
-Dans son annexe, la décision d’exécution (UE) 2020/47 énumère les zones de protection et les zones de surveillance comme suit:
+Dans son annexe, la décision d’exécution (UE) 2020/1606 énumère les zones de protection et les zones de surveillance comme suit:
 Partie A
 
 Zones de protection
@@ -143,15 +142,13 @@ Zones de surveillance
 États membres de l’UE concernés
 
 Les zones de protection et les zones de surveillance inscrites dans la décision
-d’exécution (UE) 2020/47 ont été délimitées dans les États membres de l’UE suivants:
-Bulgarie
-Hongrie
-Roumanie
+d’exécution (UE) 2020/1606 ont été délimitées dans l’État membre de l’UE suivant:
+Pays-Bas
 
 6
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 23 juin 2020, en vigueur depuis le
-25 juin 2020 (RO 2020 2561).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 5 nov. 2020, en vigueur depuis le
+7 nov. 2020 (RO 2020 4577).
 
 3
 
