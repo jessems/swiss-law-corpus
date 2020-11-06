@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.19"
 title: "Verordnung über Massnahmen zur Bekämpfung der COVID-19-Epidemie"
 lang: "de"
-version: "2020-10-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2143/show_as_json"
+version: "2020-11-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.19/versions/2158/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32720"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der COVID-19-Epidemie
 
 (COVID-19-Verordnung Bekämpfungsmassnahmen)
 
-Vom 10. Juli 2020 (Stand 10. Oktober 2020)
+Vom 10. Juli 2020 (Stand 7. November 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -27,23 +27,17 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ordnet ergänzend zu den bundesrechtlichen Erlassen Massnahmen zur Bekämpfung der COVID-19-Epidemie an.
 
-###### § 2 Massnahmen betreffend öffentlich zugängliche Einrichtungen und Betriebe
-
-<sup>1</sup> In Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, in denen die Konsumation nicht ausschliesslich sitzend an Tischen erfolgt, sowie in Diskotheken und Tanzlokalen dürfen gleichzeitig höchstens 100 Gäste anwesend sein. \*
-
-<sup>2</sup> … \*
-
-<sup>3</sup> Es sind die Kontaktdaten zu erfassen. Bei der Erhebung muss der Name anhand eines amtlichen Ausweises überprüft und die Telefonnummer auf geeignete Weise verifiziert werden. \*
+###### § 2 \* …
 
 ###### § 3 Massnahmen betreffend Veranstaltungen
 
-<sup>1</sup> Veranstaltungen mit über 100 Anwesenden dürfen nur durchgeführt werden, wenn der erforderliche Abstand eingehalten wird oder wenn Schutzmassnahmen wie das Tragen einer Maske getroffen werden. \*
+<sup>1</sup> Es ist verboten, Veranstaltungen mit über 50 Personen durchzuführen. Die im Bundesrecht vorgesehenen Ausnahmen und besonderen Bestimmungen gelten sinngemäss. \*
 
-<sup>2</sup> Können bei Veranstaltungen mit höchstens 100 Anwesenden weder der erforderliche Abstand eingehalten noch Schutzmassnahmen getroffen werden, so müssen die Kontaktdaten erhoben werden. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Für höchstens 100 Mitwirkende, die während ihrer Tätigkeit weder den erforderlichen Abstand einhalten noch Schutzmassnahmen treffen können, können im Schutzkonzept Ausnahmen vorgesehen werden. Es müssen die Kontaktdaten erhoben werden und es darf im Rahmen der Veranstaltung ohne Schutzmassnahmen kein Kontakt mit den übrigen Anwesenden stattfinden. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Für politische und zivilgesellschaftliche Kundgebungen gelten einzig die bundesrechtlichen Vorgaben. \*
+<sup>4</sup> Für politische und zivilgesellschaftliche Kundgebungen, Unterschriftensammlungen sowie politische Versammlungen der Legislativen gelten die bundesrechtlichen Vorgaben. \*
 
 ###### § 3a \* Maskentragepflicht
 
@@ -51,14 +45,15 @@ beschliesst:
 
 - a) \* alle Personen während Dienstleistungen, bei denen es zu Körperkontakt kommt;
 - b) \* alle Personen während Dienstleistungen, bei denen der erforderliche Mindestabstand fortgesetzt nicht eingehalten wird;
-- c) \* alle Personen in öffentlich zugänglichen Innenräumen von Verkaufslokalen und Einkaufszentren;
-- d) \* Mitarbeitende im Gästebereich von Restaurationsbetrieben einschliesslich Bar- und Clubbetrieben, sowie von Diskotheken und Tanzlokalen.
+- c) \* …
+- d) \* …
 
 <sup>2</sup> Davon ausgenommen sind:
 
 - a) Kinder vor ihrem 12. Geburtstag;
 - b) \* Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Maske tragen können;
-- c) \* Personen, die durch eine zweckmässige Abschrankung geschützt sind.
+- c) \* Personen, die durch eine zweckmässige Abschrankung geschützt sind;
+- d) \* Personen, die eine medizinische oder kosmetische Dienstleistung im Gesicht in Anspruch nehmen.
 
 <sup>3</sup> Masken müssen aus geeignetem Vlies- oder Textilmaterial bestehen und sowohl den Mund als auch die Nase bedecken.
 
@@ -99,6 +94,15 @@ GS 2020/042
 | 06.10.2020 | 10.10.2020 | § 3a Abs. 1, d) | eingefügt | GS 2020/056 |
 | 06.10.2020 | 10.10.2020 | § 3a Abs. 2, b) | geändert | GS 2020/056 |
 | 06.10.2020 | 10.10.2020 | § 3a Abs. 2, c) | eingefügt | GS 2020/056 |
+| 03.11.2020 | 07.11.2020 | § 2 | aufgehoben | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3 Abs. 1 | geändert | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3 Abs. 2 | aufgehoben | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3 Abs. 3 | aufgehoben | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3 Abs. 4 | geändert | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3a Abs. 1, c) | aufgehoben | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3a Abs. 1, d) | aufgehoben | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3a Abs. 2, c) | geändert | GS 2020/067 |
+| 03.11.2020 | 07.11.2020 | § 3a Abs. 2, d) | eingefügt | GS 2020/067 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -106,21 +110,30 @@ GS 2020/042
 |---|---|---|---|---|
 | Erlass | 10.07.2020 | 13.07.2020 | Erstfassung | GS 2020/042 |
 | Ingress | 22.09.2020 | 26.09.2020 | geändert | GS 2020/053 |
+| § 2 | 03.11.2020 | 07.11.2020 | aufgehoben | GS 2020/067 |
 | § 2 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 2 Abs. 2 | 18.08.2020 | 22.08.2020 | aufgehoben | GS 2020/048 |
 | § 2 Abs. 3 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 3 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
+| § 3 Abs. 1 | 03.11.2020 | 07.11.2020 | geändert | GS 2020/067 |
 | § 3 Abs. 2 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
+| § 3 Abs. 2 | 03.11.2020 | 07.11.2020 | aufgehoben | GS 2020/067 |
 | § 3 Abs. 3 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
+| § 3 Abs. 3 | 03.11.2020 | 07.11.2020 | aufgehoben | GS 2020/067 |
 | § 3 Abs. 4 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
+| § 3 Abs. 4 | 03.11.2020 | 07.11.2020 | geändert | GS 2020/067 |
 | § 3a | 18.08.2020 | 22.08.2020 | eingefügt | GS 2020/048 |
 | § 3a Abs. 1 | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
 | § 3a Abs. 1, a) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
 | § 3a Abs. 1, b) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
 | § 3a Abs. 1, c) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
+| § 3a Abs. 1, c) | 03.11.2020 | 07.11.2020 | aufgehoben | GS 2020/067 |
 | § 3a Abs. 1, d) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
+| § 3a Abs. 1, d) | 03.11.2020 | 07.11.2020 | aufgehoben | GS 2020/067 |
 | § 3a Abs. 2, b) | 06.10.2020 | 10.10.2020 | geändert | GS 2020/056 |
 | § 3a Abs. 2, c) | 06.10.2020 | 10.10.2020 | eingefügt | GS 2020/056 |
+| § 3a Abs. 2, c) | 03.11.2020 | 07.11.2020 | geändert | GS 2020/067 |
+| § 3a Abs. 2, d) | 03.11.2020 | 07.11.2020 | eingefügt | GS 2020/067 |
 | § 4 Abs. 1 | 18.08.2020 | 22.08.2020 | geändert | GS 2020/048 |
 | § 4 Abs. 2 | 18.08.2020 | 22.08.2020 | aufgehoben | GS 2020/048 |
 | § 4 Abs. 3 | 22.09.2020 | 26.09.2020 | eingefügt | GS 2020/053 |
