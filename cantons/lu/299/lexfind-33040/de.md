@@ -1,0 +1,44 @@
+---
+jurisdiction: "LU"
+number: "299"
+title: "Beschluss über die Genehmigung der Vereinigung der Betreibungskreise Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim zu einem Betreibungskreis"
+lang: "de"
+version: "2020-11-08"
+source: "https://srl.lu.ch/api/de/texts_of_law/299/versions/3642/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33040"
+format: "lexwork"
+---
+
+299
+
+Beschluss<br>über die Genehmigung der Vereinigung der Betreibungskreise Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim zu einem Betreibungskreis
+
+vom 20.10.2020 (Stand 08.11.2020)
+
+Der Regierungsrat des Kantons Luzern,
+
+gestützt auf § 1 Absatz 2 des Einführungsgesetzes zum Bundesgesetz über Schuldbetreibung und Konkurs vom 22. Oktober 1996[^1],
+
+auf Antrag des Justiz- und Sicherheitsdepartementes,
+
+beschliesst:
+
+###### Ziff. 1
+
+<sup>1</sup> Der Beschluss der Gemeinderäte von Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim über die Vereinigung der Betreibungskreise Doppleschwand, Entlebuch, Escholzmatt-Marbach, Flühli, Hasle, Romoos und Schüpfheim per 1. Januar 2021 zu einem Betreibungskreis wird genehmigt.
+
+G 2020-078
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 20.10.2020 | 08.11.2020 | Erstfassung | G 2020-078 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 20.10.2020 | 08.11.2020 | Erlass | Erstfassung | G 2020-078 |
+
+[^1]: SRL Nr. 290
