@@ -1,175 +1,215 @@
 ---
 jurisdiction: "FR"
 number: "821.40.73"
-title: "Verordnung über kantonale Massnahmen in der besonderen Lage zur Bekämpfung der COVID-19-Epidemie"
+title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-10-17"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6609/show_as_json"
+version: "2020-11-10"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
 
 821.40.73
 
-Ordonnance relative aux mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière
+Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 17.08.2020 (version entrée en vigueur le 17.10.2020)
+du 10.11.2020 (version entrée en vigueur le 10.11.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
 
-Vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière);
+Vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance fédérale COVID-19 situation particulière);
 
-Vu l'article 111 al. 2 de la Constitution du canton de Fribourg du 16 mai 2004 (Cst.);
+Vu les articles 123a et suivants de la loi du 16 novembre 1999 sur la santé (LSan);
 
-Vu la loi du 16 novembre 1999 sur la santé (LSan);
+Vu l'article 10 de la loi du 13 décembre 2007 sur la protection de la population (LProtPop);
 
-Vu la loi du 13 décembre 2007 sur la protection de la population (LProtPop);
+Vu l'ordonnance du 28 octobre 2020 déclarant la situation extraordinaire à l'échelon cantonal;
 
-Vu l'arrêté du 19 juin 2020 de dissolution de l'Organe cantonal de conduite ad hoc (OCC) et plan de reprise;
+Vu l'arrêté du 28 octobre 2020 relatif à la mise en place de l'Organe cantonal de conduite 2 COVID-19 (OCC 2 COVID-19);
 
 Considérant:
 
-L'évolution de la situation sanitaire liée à l'épidémie de coronavirus est actuellement préoccupante.
+Lors de sa séance extraordinaire du 28 octobre 2020, le Conseil fédéral a fixé de nouvelles mesures pour freiner la propagation du coronavirus.
 
-En outre, la reprise de l'activité économique et sociale ainsi que l'arrivée de l'automne sont des facteurs constituant de manière générale un contexte propice à la propagation des virus.
+La Suisse se trouvant en situation particulière au sens de la loi sur les épidémies, les cantons peuvent au surplus prendre des mesures cantonales si le nombre de cas sur leur territoire augmente ou menace d'augmenter.
 
-Sur la proposition de la Direction de la santé et des affaires sociales et de la Direction de la sécurité et de la justice,
+Compte tenu de la détérioration de la situation sanitaire dans le canton de Fribourg, le Conseil d'Etat a adopté, le 3 novembre 2020, des mesures complémentaires par voie d'arrêté, qu'il convient de transposer dans une ordonnance.
+
+Sur la proposition de la Direction de la sécurité et de la justice et de la Direction de la santé et des affaires sociales,
 
 Arrête:
 
-###### Art. 1 Objet
+###### Art. 1 Objet et but
 
-<sup>1</sup> La présente ordonnance règle les mesures cantonales destinées à lutter contre l'épidémie de COVID-19 en situation particulière.
+<sup>1</sup> La présente ordonnance détermine des mesures visant la population, les organisations, les institutions et les communes dans le but de lutter contre l'épidémie de COVID-19.
 
-###### Art. 2 …
+<sup>2</sup> Les mesures visent à:
 
-###### Art. 3 …
+- a) inverser rapidement la courbe épidémiologique;
+- b) protéger la population la plus à risque;
+- c) prévenir un engorgement du système sanitaire et hospitalier;
+- d) prévenir la propagation du coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
-###### Art. 4 …
+###### Art. 2 Rassemblements et manifestations
 
-###### Art. 5 Collecte de données dans le cadre des manifestations publiques et dans les établissements publics
+<sup>1</sup> Les rassemblements et manifestations, publics ou privés, de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les parcs, sont interdits.
 
-<sup>1</sup> Lorsque des données doivent être collectées au sens de l'article 4 al. 2 let. b de l'ordonnance fédérale COVID-19 situation particulière du 19 juin 2020, la personne exploitant l'établissement public ou la personne organisatrice de la manifestation est tenue de garantir des listes de données fiables et lisibles.
+<sup>2</sup> Ces interdictions ne s'appliquent pas aux manifestations suivantes:
 
-<sup>2</sup> Les établissements publics et les organisateurs de manifestations publiques visés à l'alinéa 1 tiennent les listes de données en tout temps à la disposition des autorités compétentes pour une durée de quatorze jours, puis se chargent de les détruire.
+- a) les cérémonies civiles ou religieuses de mariage jusqu'à 10 participants et participantes, en sus des officiants;
+- b) les célébrations religieuses, en fonction de l'espace, jusqu'à 30 personnes, en sus des personnes rattachées à l'office religieux;
+- c) les enterrements accessibles au public, jusqu'à 30 participants et participantes, en sus des personnes rattachées à l'office religieux ou au service des pompes funèbres;
+- d) les assemblées statutaires de corporations de droit public ne pouvant être reportées ou ne pouvant être tenues à distance, sur autorisation du préfet;
+- e) les séances du Grand Conseil et de ses commissions ainsi que les séances des conseils communaux et généraux, assemblées communales et de leurs commissions, des conseils paroissiaux et synodaux, assemblées paroissiales ou synodales et de leurs commissions;
+- f) les séances officielles et assemblées qui ne peuvent être reportées, organisées en visioconférence ou par voie de circulation, telles que des partis politiques, associations, fondations et groupements, en vue de la détermination d'une prise de position en cas de votation ou de la présentation d'une liste de candidatures pour une élection, jusqu'à 30 participants et participantes;
+- g) les assemblées et comités de droit privé jusqu'à 30 participants et participantes, si elles ne peuvent être reportées, organisées en visioconférence ou par voie de circulation;
+- h) les assemblées des organisations syndicales et patronales et les assemblées du personnel, jusqu'à 30 participants et participantes, si elles ne peuvent être reportées, organisées en visioconférence ou par voie de circulation;
+- i) les distributions gratuites de biens de nécessité à la population dans le cadre d'une action sociale;
+- j) les manifestations politiques jusqu'à 30 participants et participantes, sur autorisation du préfet;
+- k) les récoltes de signatures jusqu'à 10 personnes.
 
-<sup>2a</sup> Les responsables d'établissements publics et les organisateurs de manifestations publiques assurent une traçabilité ciblée des personnes présentes lorsqu'ils accueillent une clientèle partiellement ou entièrement debout. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
+<sup>3</sup> Les événements visés à l'alinéa 2 doivent avoir un plan de protection, agréé par le préfet, qui prévoit notamment le port du masque facial et la distance interpersonnelle en permanence entre les participants et participantes ainsi que la désinfection obligatoire des mains. L'organisateur doit garantir l'élaboration et la mise en œuvre du plan de protection et collecter de manière électronique les coordonnées des participants et participantes, les conserver durant quatorze jours, puis les détruire.
 
-<sup>3</sup> Les modalités de la mise en œuvre de la collecte des données peuvent être précisées par voie d'ordonnance de la Direction de la santé et des affaires sociales ou de la Direction de la sécurité et de la justice, conformément à l'article 5 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration.
+<sup>4</sup> Dans des cas exceptionnels, une dérogation peut être accordée par le préfet, en coordination avec le Service du médecin cantonal et la Police cantonale, notamment en cas d'impossibilité absolue de report et de réunion en non-présentiel et à la condition que la manifestation réponde à un intérêt prépondérant.
 
-###### Art. 5a Obligation de port du masque
+<sup>5</sup> Le comité d'une association de communes peut, par décision notifiée par écrit ou sous forme électronique au plus tard quatre jours avant l'assemblée de délégué‑e‑s, quel que soit le nombre prévu de participants et participantes, sans respecter le délai de convocation et à la condition que l'objet s'y prête, imposer aux délégué‑e‑s d'exercer leurs droits exclusivement:
 
-<sup>1</sup> Le port du masque est obligatoire:
+- a) par écrit ou sous forme électronique, ou
+- b) par l'intermédiaire d'un ou d'une délégué‑e unique assurant la représentation des voix de la commune.
 
-- a) pour les personnes fréquentant les lieux fermés accessibles au public, notamment les lieux suivants: commerces, supermarchés, gares et sous-gares, y compris quais, musées, salles d'expositions, de concerts, de spectacles, de sport et de loisirs, théâtres, cinémas, bibliothèques, lieux de culte, espaces communs des hôtels, banques, offices de poste et espaces d'accueil des administrations publiques (guichets); cette obligation vaut également pour le personnel de ces lieux s'il n'est pas protégé par un dispositif vitré ou équivalent;
-- b) pour le personnel de service dans les lieux de consommation, notamment la restauration, les manifestations avec service, les bars et les discothèques.
+<sup>6</sup> Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale COVID-19 situation particulière, dans lesquelles le port du masque facial est obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les horaires auxquels cette obligation s'applique, en coordination avec la Police cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
 
-<sup>2</sup> …
+###### Art. 3 Etablissements et installations accessibles au public
 
-###### Art. 5b Dérogation au port du masque obligatoire
+<sup>1</sup> Les établissements et installations accessibles au public, à savoir les établissements publics, tels que cafés, restaurants, bars et discothèques, les installations et établissements de divertissement et de loisirs, théâtres, musées, galeries d'art, cinémas, les clubs et espaces de bien-être, tels que patinoires, piscines, bains thermaux, fitness et wellness, sont fermés. L'exercice de la prostitution et d'activités assimilées est interdit.
 
-<sup>1</sup> Sont exemptés de l'obligation visée à l'article 5a:
+<sup>2</sup> Font exception à l'obligation de fermeture résultant de l'alinéa 1 les établissements et installations suivants:
 
-- a) les enfants de moins de 12 ans révolus;
-- b) les personnes pouvant attester qu'elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales;
-- c) les personnes sur scène telles que les artistes;
-- d) les personnes qui pratiquent une activité dans une salle de sport.
+- a) les commerces;
+- b) les activités de services à la personne, telles que coiffeurs, esthéticiens, barbiers et tatoueurs;
+- c) les établissements en libre-service accessibles au public, notamment les stations-service, les installations à utiliser soi-même, les installations automatisées dans une large mesure;
+- d) les installations sportives en plein air et les infrastructures sportives d'intérieur, dans les limites des activités autorisées à l'article 12, ainsi que les installations et établissements dans le domaine culturel, dans les limites des activités autorisées à l'article 13;
+- e) les institutions de santé et les locaux où exercent les professionnels de la santé au sens des droits fédéral et cantonal, comme notamment les cabinets médicaux et dentaires, les cabinets vétérinaires, les laboratoires médicaux, les cabinets de chiropraticiens, de physiothérapeutes, d'ostéopathes, de podologues, d'ergothérapeutes, de diététiciens, de logopédistes, de psychologues et de sages-femmes;
+- f) les bibliothèques et les ludothèques;
+- g) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
+- h) les cantines d'entreprises, d'établissements de formation ouverts et de structures d'accueil, moyennant le respect d'un plan de protection;
+- i) les services à emporter et de livraison, moyennant le respect d'un plan de protection.
 
-<sup>2</sup> Le port du masque n'est pas obligatoire:
+###### Art. 4 Etablissements de soins
 
-- a) dans les lieux de consommation tels que les lieux de restauration, les bars et les discothèques, sous réserve de l'article 5a al. 1 let. b; lorsque le restaurant ou le bar est situé dans un commerce, cette règle ne s'applique qu'aux personnes assises;
-- b) dans les écoles primaires et les écoles du cycle d'orientation, sous réserve de l'application des plans de protection adoptés.
+<sup>1</sup> Dans les établissements de soins, notamment les hôpitaux et les établissements médico-sociaux, les visites sont interdites. Demeurent réservées les situations particulières, notamment les accouchements ou les fins de vie et situations de détresse.
 
-###### Art. 6 Autorisations pour les rassemblements, les événements et les manifestations non politiques et non commerciaux
+###### Art. 5 Structures d'accueil extrafamilial de jour
 
-<sup>1</sup> Les rassemblements, les événements ou les manifestations non politiques et non commerciaux réunissant plus de 300 personnes sont soumis à autorisation du préfet.
+<sup>1</sup> Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un plan de protection.
 
-<sup>2</sup> La demande de rassemblements, d'événements et de manifestations non politiques et non commerciaux comprend un plan de protection renforcé.
+###### Art. 6 Enseignement – Dispositions générales (pour tous les degrés d'enseignement)
 
-<sup>3</sup> Les célébrations religieuses et, plus spécialement, les enterrements font l'objet d'un plan de protection particulier.
+<sup>1</sup> Le port d'un masque facial est obligatoire pour tous les étudiants et étudiantes ainsi que pour tous les élèves dès le niveau du cycle d'orientation sur tout le périmètre de l'établissement de formation, y compris pendant les pauses, ainsi que lors des déplacements entre l'arrêt de transport public et l'établissement de formation lorsque la distance interpersonnelle ne peut pas être respectée.
 
-<sup>4</sup> L'autorisation pour les grandes manifestations (plus de 1000 personnes), au sens de l'article 6a de l'ordonnance fédérale COVID-19 situation particulière du 19 juin 2020, est délivrée par le préfet du district concerné, sur le préavis de la Police cantonale et en coordination avec le Service du médecin cantonal.
+<sup>2</sup> L'ensemble du personnel (enseignant, pédago-thérapeutique, administratif, technique et d'intendance) ou toute autre personne intervenant ponctuellement dans l'établissement de formation doit porter un masque facial et respecter les règles en matière de distance interpersonnelle dans la mesure du possible, sur tout le périmètre de l'établissement de formation, y compris pendant les pauses.
 
-###### Art. 7 Mesures dans le domaine de l'enseignement
+<sup>3</sup> Les mesures de protection spécifiques de chaque degré voire filière d'enseignement sont fixées par des concepts de protection élaborés et adoptés par la Direction compétente, après consultation du bureau de l'Organe cantonal de conduite (OCC). Les procédures à suivre en cas de suspicion ou de constatation de cas de maladie figurent également dans ces concepts.
 
-<sup>1</sup> En principe, l'enseignement est dispensé en présentiel par classes complètes. Sur ordre des autorités sanitaires, notamment en raison d'un foyer ou d'une vague épidémique, les Directions compétentes peuvent organiser l'enseignement sous une autre forme, par exemple en divisant les classes ou en dispensant l'enseignement partiellement ou totalement à distance.
+<sup>4</sup> Les voyages à l'étranger, autres que les voyages individuels d'échange, sont interdits jusqu'à la fin de l'année scolaire 2020/21. Les stages professionnels individuels à l'étranger peuvent être maintenus.
 
-<sup>2</sup> Les dispositions légales et réglementaires en vigueur relatives aux évaluations, aux procédures de qualification et aux examens restent applicables. En cas de dérogation commandée par une mesure sanitaire particulière prise à l'école obligatoire, au secondaire supérieur ou au degré tertiaire professionnel, envisagée à l'alinéa 1, la Direction compétente décide, le cas échéant, des modalités spécifiques des évaluations et des examens. Les hautes écoles décident pour ce qui les concerne.
+###### Art. 7 Enseignement – Scolarité obligatoire et enseignement secondaire supérieur (S2 et formation professionnelle, y compris cours interentreprises)
 
-<sup>3</sup> Les mesures de protection spécifiques de chaque filière d'enseignement sont fixées par des concepts de protection élaborés et adoptés par la Direction compétente, après consultation du Service du médecin cantonal. Les procédures à suivre en cas de suspicion ou de constatation de cas de maladie figurent également dans ces concepts. Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport ainsi qu'aux camps sportifs sont publiées sur le site Internet du Service du sport.
+<sup>1</sup> L'enseignement présentiel est maintenu, moyennant un plan de protection, au sens de l'article 4 de l'ordonnance fédérale COVID-19 situation particulière.
 
-<sup>4</sup> Lorsque la distance interpersonnelle de 1,5 m ne peut être garantie, le port d'un masque de protection homologué par les autorités sanitaires (ci-après: le masque) est obligatoire pour:
+<sup>2</sup> Sur la proposition des autorités sanitaires, les Directions compétentes peuvent organiser l'enseignement sous une autre forme, notamment en divisant les classes ou en dispensant l'enseignement partiellement ou totalement à distance.
 
-- a) les élèves du degré secondaire II (formation professionnelle, y compris cours interentreprises et formation générale) sur tout le périmètre scolaire;
-- b) les élèves ayant terminé leur scolarité obligatoire et suivant des cours dans un périmètre du Conservatoire, sauf cas particuliers;
-- c) les étudiants et étudiantes du degré tertiaire de la formation professionnelle supérieure (tertiaire B: offres de formation brevet/diplôme et écoles supérieures ES et formation professionnelle continue) sur tout le périmètre scolaire;
-- d) les étudiants et étudiantes du degré tertiaire des hautes écoles (tertiaire A: HES-SO//FR, HEP-PH FR, UNI-FR) dans les salles de cours, les laboratoires et les salles de séminaires ainsi que dans le périmètre immédiat de ces locaux;
-- e) tout le personnel enseignant, y compris le personnel pédago-thérapeutique, le personnel administratif et technique, toute personne intervenant ponctuellement dans le cadre de l'enseignement ou de la formation ainsi que les parents devant se rendre à un entretien individuel sur le périmètre scolaire; dans certaines situations d'enseignement spécifiques, le masque peut être remplacé par un matériel autre.
+<sup>3</sup> Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
 
-<sup>5</sup> Les voyages scolaires en groupe à l'étranger, autres que les voyages individuels d'échange, sont interdits pour tous les degrés d'enseignement, obligatoire et post-obligatoire, jusqu'à la fin de l'année scolaire 2020/21. Les déplacements d'étudiants et d'étudiantes ou de professeur‑e‑s pour des activités académiques (enseignement et/ou recherche) seront autorisés de cas en cas par les instances compétentes des hautes écoles, en observant les restrictions éventuelles imposées par la Confédération ou le canton, ou celles des pays en question.
+<sup>4</sup> Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 
-###### Art. 8 Transports scolaires
+<sup>5</sup> Dans les transports scolaires organisés par les communes, le port du masque facial est obligatoire dès 12 ans. Selon les circonstances, les communes peuvent rendre le port du masque facial obligatoire pour des élèves plus jeunes.
 
-<sup>1</sup> Conformément à l'article 3a de l'ordonnance fédérale COVID-19 situation particulière du 19 juin 2020, les élèves âgés de 12 ans et plus doivent porter le masque lorsqu'ils utilisent les transports publics pour se rendre à l'école.
+###### Art. 8 Enseignement – Tertiaire
 
-<sup>2</sup> Dans les transports scolaires organisés par les communes, le port du masque n'est en principe pas obligatoire; selon les circonstances, les communes peuvent toutefois rendre le port du masque obligatoire.
+<sup>1</sup> L'enseignement de niveau tertiaire s'effectue conformément aux modalités fixées à l'article 6d de l'ordonnance fédérale COVID-19 situation particulière.
 
-###### Art. 9 Fourniture et prise en charge des masques dans le cadre de l'enseignement
+###### Art. 9 Enseignement – Au sein du Conservatoire
 
-<sup>1</sup> A l'exception du personnel enseignant, administratif et technique, toutes les personnes pour lesquelles le port d'un masque est obligatoire selon l'article 7 al. 4 se procurent les masques à leurs propres frais. Sont réservées certaines situations d'enseignement spécifiques (p. ex. pour les étudiants et étudiantes de la Haute Ecole de santé ou pour des travaux en laboratoire ou en atelier) pour lesquelles les masques ou un autre matériel sont fournis par l'école.
+<sup>1</sup> Le port du masque facial est obligatoire pour l'ensemble du personnel (enseignant, administratif, technique et d'intendance) et les élèves dès 12 ans sur tout le périmètre du Conservatoire, sauf cas particuliers.
 
-<sup>2</sup> Les élèves devant porter le masque dans les transports publics se procurent les masques à leurs propres frais.
+###### Art. 10 Enseignement – Fourniture et prise en charge des masques faciaux
 
-<sup>3</sup> Les directions d'école ou le service de la formation professionnelle sont responsables de la commande des masques et, le cas échéant, de tout autre matériel pour le personnel enseignant, administratif et technique ainsi que pour les situations d'enseignement spécifiques prévues par l'alinéa 1 auprès du fournisseur désigné pour elles. En cas de montant insuffisant à leur budget, elles transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
+<sup>1</sup> Les élèves, ou leurs parents, ainsi que les étudiants et étudiantes se procurent les masques faciaux, qui sont des effets personnels, à leurs propres frais.
 
-###### Art. 10 Durée de validité
+<sup>2</sup> Sont réservées certaines situations d'enseignement spécifique (p. ex. au sein de la Haute Ecole de santé ou pour des travaux en laboratoire ou en atelier) pour lesquelles les masques faciaux ou tout autre matériel de protection sont fournis par l'école.
 
-<sup>1</sup> La présente ordonnance porte effet jusqu'à l'abrogation de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière ou jusqu'à son abrogation par le Conseil d'Etat.
+<sup>3</sup> Les masques faciaux sont fournis gratuitement au personnel (enseignant, pédago-thérapeutique, administratif, technique et d'intendance).
 
-<sup>2</sup> …
+<sup>4</sup> Les Directions concernées ou le Service de la formation professionnelle sont responsables de la commande des masques faciaux et, le cas échéant, de tout autre matériel de protection pour le personnel ainsi que pour les situations d'enseignement spécifiques au sens de l'alinéa 2 auprès du fournisseur désigné pour elles. En cas de montant insuffisant à leur budget, elles transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
 
-2020_090
+###### Art. 11 Autres formations et cours
+
+<sup>1</sup> Conformément à l'ordonnance fédérale COVID-19 situation particulière, l'enseignement en présentiel est interdit pour les personnes de plus de 12 ans, y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
+
+<sup>2</sup> En cas d'impossibilité d'assurer un enseignement à distance et si les activités didactiques sont indispensables à la filière de formation certifiante et considérées comme essentielles (sécurité et secours, santé, social et intégration), l'enseignement peut se dérouler en présentiel avec 30 participants et participantes au maximum et moyennant le port du masque facial et le respect de la distance interpersonnelle.
+
+<sup>3</sup> Les leçons particulières et individuelles demeurent autorisées.
+
+<sup>4</sup> Des dérogations peuvent être octroyées en application de l'article 7 de l'ordonnance fédérale COVID-19 situation particulière.
+
+###### Art. 12 Mesures relatives aux activités sportives et de danse
+
+<sup>1</sup> Les personnes de moins de 12 ans peuvent pratiquer la danse et tous les types d'activités sportives, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, incluant le personnel encadrant.
+
+<sup>2</sup> Pour les personnes de plus de 12 ans, les activités sportives et de danse impliquant un contact physique (p. ex. football, hockey, basketball, sports de combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés dans le respect des alinéas 3 à 5 du présent article.
+
+<sup>3</sup> Les activités sportives d'entraînement sans contact physique, à l'exclusion des compétitions, sont autorisées aux conditions suivantes:
+
+- a) les participants et participantes sont répartis au sein d'infrastructures sportives séparées en groupes d'au maximum 10 personnes incluant le personnel encadrant, et
+- b) les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
+
+<sup>4</sup> Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur ou dans de grands locaux aérés (p. ex. halles de tennis).
+
+<sup>5</sup> Les activités sportives, notamment les activités d'entraînement et les compétitions, sont autorisées pour:
+
+- a) les sportifs et sportives de haut niveau appartenant à l'un des cadres nationaux ou l'une des équipes nationales d'une fédération sportive nationale et s'entraînant à titre individuel, en groupes d'au maximum 15 personnes ou dans des équipes de compétition fixes;
+- b) les équipes appartenant à une ligue majoritairement professionnelle.
+
+<sup>6</sup> Les alinéas 3 à 5 ne s'appliquent pas aux cours d'éducation physique dispensés dans le cadre scolaire, sous réserve de l'article 6 al. 1 concernant le port du masque facial et des règles relatives aux sports de contact. Toutefois, un plan de protection est obligatoire.
+
+<sup>7</sup> Les leçons particulières et individuelles demeurent autorisées.
+
+<sup>8</sup> Les activités sportives individuelles à l'extérieur sont autorisées.
+
+###### Art. 13 Mesures relatives aux activités dans le domaine de la culture (musique, chant et théâtre)
+
+<sup>1</sup> Les personnes de moins de 12 ans peuvent pratiquer toutes les activités culturelles, sauf le chant, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, y compris le personnel encadrant.
+
+<sup>2</sup> Dans le domaine de la culture, les activités suivantes, y compris l'utilisation des installations et établissements nécessaires à cette fin, sont autorisées:
+
+- a) dans le domaine non professionnel:
+  -  les répétitions effectuées à titre individuel après 12 ans;
+  -  les répétitions en groupe d'au maximum 10 personnes de plus de 12 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au masque facial dans de grands locaux, à condition que des règles supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
+- b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles, à l'exception de tout concert ou toute représentation.
+
+<sup>3</sup> Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des mesures de protection spécifiques sont mises en place.
+
+<sup>4</sup> Les leçons particulières et individuelles demeurent autorisées, sauf pour le chant.
+
+###### Art. 14 Durée de validité
+
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 30 novembre 2020. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
+
+<sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
+
+2020_145
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 17.08.2020 | Acte | acte de base | 24.08.2020 | 2020_090 |
-| 25.08.2020 | Art. 5a | introduit | 28.08.2020 | 2020_102 |
-| 10.09.2020 | Art. 3 al. 3 | introduit | 01.10.2020 | 2020_113 |
-| 10.09.2020 | Art. 6 | titre modifié | 01.10.2020 | 2020_113 |
-| 10.09.2020 | Art. 6 al. 1 | modifié | 01.10.2020 | 2020_113 |
-| 10.09.2020 | Art. 6 al. 2 | modifié | 01.10.2020 | 2020_113 |
-| 10.09.2020 | Art. 6 al. 4 | introduit | 01.10.2020 | 2020_113 |
-| 15.10.2020 | Art. 2 | abrogé | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 3 | abrogé | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 4 | abrogé | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 5 al. 2a | introduit | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 5 al. 3 | modifié | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 5a al. 1, a) | modifié | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 5a al. 2 | abrogé | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 5b | introduit | 17.10.2020 | 2020_129 |
-| 15.10.2020 | Art. 10 al. 2 | abrogé | 17.10.2020 | 2020_129 |
+| 10.11.2020 | Acte | acte de base | 10.11.2020 | 2020_145 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 17.08.2020 | 24.08.2020 | 2020_090 |
-| Art. 2 | abrogé | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 3 | abrogé | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 3 al. 3 | introduit | 10.09.2020 | 01.10.2020 | 2020_113 |
-| Art. 4 | abrogé | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 5 al. 2a | introduit | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 5 al. 3 | modifié | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 5a | introduit | 25.08.2020 | 28.08.2020 | 2020_102 |
-| Art. 5a al. 1, a) | modifié | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 5a al. 2 | abrogé | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 5b | introduit | 15.10.2020 | 17.10.2020 | 2020_129 |
-| Art. 6 | titre modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
-| Art. 6 al. 1 | modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
-| Art. 6 al. 2 | modifié | 10.09.2020 | 01.10.2020 | 2020_113 |
-| Art. 6 al. 4 | introduit | 10.09.2020 | 01.10.2020 | 2020_113 |
-| Art. 10 al. 2 | abrogé | 15.10.2020 | 17.10.2020 | 2020_129 |
+| Acte | acte de base | 10.11.2020 | 10.11.2020 | 2020_145 |
