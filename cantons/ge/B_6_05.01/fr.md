@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/190270/fr"
+version: "2020-11-11"
+source: "https://www.lexfind.ch/tolv/191916/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -52,6 +52,18 @@ en fonction, en principe, le 1er juin.
 Art. 5 Séance extraordinaire
 Le conseil administratif ou le maire informe le département lorsque le conseil municipal est convoqué en séance extraordinaire. Il lui fait parvenir l’ordre du jour de la séance dans le
 délai prévu par la loi.
+Art. 5A (6) Vidéoconférence
+1 Si des circonstances exceptionnelles telles qu'une crise sanitaire ou une catastrophe majeures l'imposent, le bureau du conseil municipal, en concertation avec l'exécutif, peut décider
+que les séances plénières ou les séances de commission se tiennent intégralement par vidéoconférence.
+2 Les séances plénières et les séances de commission tenues par vidéoconférence respectent les conditions suivantes :
+a) elles utilisent une solution réputée sûre au sens de la protection des données, reconnue comme telle par le département après consultation de l'Association des communes
+genevoises, et hébergée en Suisse ou dans un Etat offrant un niveau de protection adéquat pour les personnes physiques selon l’article 6, alinéa 1, de la loi fédérale sur la
+protection des données, du 19 juin 1992;
+b) les objets traités à huis clos au sens de l'article 18 de la loi ne peuvent pas être débattus par vidéoconférence;
+c) le vote par vidéoconférence est nominal.
+3 Les séances plénières tenues par vidéoconférence sont diffusées en direct sur Internet.
+4 Si le recours à la vidéoconférence est envisagé, le bureau du conseil municipal s'assure au préalable que chaque membre du conseil municipal dispose du matériel informatique et
+des connexions nécessaires au bon fonctionnement de celle-ci.
 Art. 6 Règlement du conseil municipal
 Le conseil administratif ou le maire transmet au département le règlement fixant la procédure des délibérations du conseil municipal.
 Art. 6A (1) Titre des délibérations
@@ -77,6 +89,7 @@ Clause d’urgence
 
 2 Lorsque la délibération est munie de la clause d’urgence, elle est exécutoire le jour de l’approbation de cette clause par le Conseil d’Etat.
 3 Les délibérations que la loi soumet à l’approbation du Conseil d’Etat ou du département sont exécutoires dès la date de la décision d’approbation.
+
 Art. 12 Fonctions consultatives
 Lorsque le conseil municipal exerce ses fonctions consultatives, son vote s’exprime par un avis ou une proposition qui n’est soumis ni à affichage, ni au référendum.
 
@@ -88,7 +101,6 @@ Art. 14 Désignation du maire
 2 Le président du conseil prend le titre de maire.
 Art. 15 Délégation de compétences
 Dans les communes jusqu’à 3 000 habitants, le maire transmet au département le procès-verbal fixant la répartition des fonctions entre lui-même et ses adjoints.
-
 Art. 15A(2) Traitement et indemnités alloués aux magistrats communaux
 1 En application de l'article 47A de la loi, les montants bruts mensuels minimum impératifs du traitement ou de l'indemnité des magistrats communaux, sur une base de 12 versements
 par année, sont les suivants :
@@ -154,6 +166,7 @@ b) sous l'angle qualitatif, par une sensible augmentation de la durée d'existen
 Art. 26 Contenu du compte des investissements
 1 Le compte des investissements comprend les natures fixées par le plan comptable MCH2.
 2 Le solde du compte des investissements (investissements nets) modifie l'actif du patrimoine administratif au bilan.
+
 3 Le compte des investissements constitue la base du calcul du flux de trésorerie provenant des investissements et des désinvestissements dans le tableau des flux de trésorerie.
 Art. 27 Tableau des flux de trésorerie
 1 Le tableau des flux de trésorerie renseigne sur l'origine et l’utilisation des fonds.
@@ -166,7 +179,6 @@ a) indique les règles régissant la présentation des comptes et justifie les d
 b) offre une vue d'ensemble des principes relatifs à la présentation des comptes, y compris des principes les plus importants régissant l’établissement du bilan et l'évaluation (en
 particulier les méthodes et taux d’amortissement);
 c) contient l'état du capital propre;
-
 d) contient le tableau des provisions;
 e) contient le tableau des participations et des garanties;
 f) présente, dans un tableau des immobilisations, des informations détaillées sur les placements de capitaux;
@@ -239,6 +251,7 @@ Art. 37 Etablissement du bilan
 1 Les actifs du patrimoine financier et du patrimoine administratif sont portés au bilan.
 2 Les engagements sont portés au bilan lorsqu'ils entraînent vraisemblablement une sortie de fonds et que leur valeur peut être déterminée de manière fiable.
 3 Des provisions sont constituées en vue de couvrir des engagements existants dont la date d'exécution ou le montant des sorties de fonds qu'ils entraînent sont incertains.
+
 Art. 38 Evaluation du patrimoine financier
 1 Les immobilisations corporelles du patrimoine financier sont évaluées au coût d'acquisition lors de l'entrée au bilan. En l’absence d'un coût d'acquisition, l'établissement du bilan se fait
 à la juste valeur. Les évaluations s'effectuent en application de la méthode de la valeur de remplacement.
@@ -250,7 +263,6 @@ appliquant la méthode de la valeur de remplacement.
 n'apportant pas de plus-value, la valeur portée au bilan est dépréciée.
 Art. 39 Seuil d'activation des investissements du patrimoine administratif
 1 Un investissement tel que défini à l'article 25 doit être inscrit à l'actif dans le patrimoine administratif, en transitant par le compte des investissements.
-
 2 Une dépense d'investissement jusqu'à 100 000 francs pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
 réalisation d’installations de vidéosurveillance.
 Art. 40 Evaluation et amortissement du patrimoine administratif
@@ -323,6 +335,7 @@ Art. 46 Présentation du budget
 1 Le budget suit la classification fonctionnelle et la classification par nature du plan comptable MCH2.
 2 Lors du vote par le conseil municipal, le budget doit être approuvé en présentant des rubriques à 2 positions de fonction et 2 positions de nature, au minimum.
 3 Le projet de budget comprend les postes du budget de l’année en cours et ceux des derniers comptes annuels; les différences importantes entre le budget en vigueur et le projet
+
 doivent être justifiées.
 Art. 47 Contenu
 1 Le budget comprend toutes les charges devant être approuvées et les revenus estimés dans le compte de résultats.
@@ -335,7 +348,6 @@ Définition
 
 Un crédit budgétaire est une autorisation annuelle d’utiliser, dans un but précis, un certain montant inscrit au budget de fonctionnement.
 Art. 49 Crédit supplémentaire
-
 1 Si un crédit budgétaire est insuffisant pour remplir la tâche prévue, un crédit supplémentaire doit être demandé.
 2 L’article 51 demeure réservé.
 Art. 50 Charges liées
@@ -402,6 +414,7 @@ Art. 58 Montant brut
 Art. 59 But et mode de financement
 La délibération ouvrant un crédit d’engagement doit faire mention du but de celui-ci et de son mode de financement dans le dispositif.
 Art. 60 Crédit complémentaire
+
 1 Lorsqu’un crédit d’engagement est insuffisant, un crédit complémentaire doit être demandé avant de pouvoir engager des dépenses supplémentaires.
 2 Selon les circonstances et l’importance du dépassement, le crédit complémentaire peut être appouvé par le conseil municipal au moment du bouclement du crédit d’engagement si
 une information a été faite au préalable au conseil municipal ou à la commission concernée.
@@ -413,7 +426,6 @@ Art. 61 Bouclement
 3 Tout crédit qui n'est pas bouclé dans un délai de 5 ans à compter de son ouverture doit faire l'objet d'une justification figurant dans l'annexe aux comptes annuels.
 Art. 62 Emprunts
 Pour permettre la réalisation de projets financés par des crédits d’engagement, le conseil administratif, le maire après consultation de ses adjoints ou un adjoint dans le cadre de ses
-
 fonctions déléguées, peuvent émettre à titre provisoire auprès d’établissements de crédits, des emprunts à court terme à concurrence des crédits votés, pour autant que le conseil
 municipal ait approuvé le recours à l'emprunt en application de l'article 30, alinéa 1, lettre g, de la loi.
 
@@ -479,6 +491,7 @@ Art. 76 Clause abrogatoire
 Le règlement d’application de la loi sur l’administration des communes, du 31 octobre 1984, est abrogé.
 Art. 77 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2018.
+
 Art. 78 Dispositions transitoires
 1 Les dispositions du présent règlement sont applicables au budget 2018.
 2 Les dispositions du présent règlement ne sont pas applicables aux comptes annuels 2017.
@@ -504,12 +517,14 @@ Entrée en vigueur
 04.09.2018
 15.11.2018
 14.05.2019
+04.11.2020
 
 05.08.2017
 01.01.2019
 04.09.2018
 15.11.2018
 14.05.2019
+11.11.2020
 
 Modifications :
 1. n. : 1/3i, 6A
@@ -517,3 +532,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (44/1, 63/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+6. n. : 5A
