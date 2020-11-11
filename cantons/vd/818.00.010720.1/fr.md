@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.010720.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-11-04"
-source: "https://www.lexfind.ch/tolv/191887/fr"
+version: "2020-11-12"
+source: "https://www.lexfind.ch/tolv/191937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32721"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 04.11.2020 (Actuelle)
-Document généré le : 06.11.2020
+Entrée en vigueur dès le 12.11.2020 (Actuelle)
+Document généré le : 12.11.2020
 
 ARRÊTÉ
 818.00.010720.1
@@ -120,14 +120,6 @@ du sport et le Département de la santé et de l'action sociale sont compétents
 directives, les mesures nécessaires pour empêcher la propagation de maladies transmissibles au sein
 de la population ou dans certains groupes de personnes, conformément à l'article 40 LEp.
 
-Art. 4a
-
-Manifestations 3
-
-1 Les manifestations publiques ou privées, y compris politiques, de plus de cinq personnes sont
-
-interdites.
-
 2
 3
 
@@ -135,6 +127,14 @@ Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
 
 2
+
+Art. 4a
+
+Manifestations 3, 4
+
+1 Les manifestations publiques ou privées, y compris politiques, de plus de cinq personnes sont
+
+interdites.
 
 2 Sont exceptées :
 
@@ -180,6 +180,20 @@ i.
 
 les cours et formations privés des enfants jusqu'à 16 ans, qui sont limités à 30 personnes.
 
+j.
+
+les assemblées de partis politiques locaux visant à désigner leurs candidats pour les élections
+communales 2021, ainsi que les assemblées de communes visant à informer la population sur ces
+élections, qui sont limitées à 30 personnes;
+
+k.
+
+la chasse au cerf et au sanglier pour laquelle les groupes sont limités à 10 personnes;
+
+l.
+
+les examens théoriques en vue de l'obtention du permis de conduire, qui sont limités à 30 personnes.
+
 3 Pour toutes les manifestations prévues à l'alinéa 2, le port du masque et le respect des distances et
 
 des normes d'hygiène sont obligatoires. Les organisateurs doivent en outre tenir une liste des
@@ -197,6 +211,15 @@ Réunions professionnelles et audiences 3
 1 Les réunions professionnelles et les audiences des tribunaux et autres autorités sont autorisées
 
 jusqu'à 30 personnes moyennant :
+
+3
+4
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+
+3
+
 a.
 
 le port du masque obligatoire;
@@ -218,19 +241,13 @@ visioconférence.
 travail et qui sont nécessaires à l'accomplissement des missions de l'entité considérée. En sont
 notamment exclus les séminaires et formations, qui sont soumis à l'article 4a du présent arrêté.
 
-3
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-
-3
-
 4 Le Chef de l'EMCC est compétent pour octroyer des dérogations au nombre limite fixé à l'alinéa 1er si
 
 la tenue de la réunion en présentiel est indispensable à l'activité de l'entité considérée.
 
 Art. 4c
 
-pratique du sport 3
+pratique du sport 3, 4
 
 1 Les enfants jusqu'à 16 ans peuvent pratiquer le sport librement. Les compétitions sont interdites. Les
 
@@ -272,24 +289,36 @@ b.
 les entraînement et matches d'équipes appartenant à une ligue majoritairement professionnelle. Les
 compétitions doivent se dérouler à huis clos.
 
+4 Le Chef du Département de l'économie, de l'innovation et du sport est compétent pour autoriser au
+
+cas par cas d'autres pratiques sportives. Il consulte préalablement la Cheffe du Département de la
+santé et de l'action sociale.
+
 Art. 4d
 
 Rassemblements dans l'espace public 3
 
 1 Les rassemblements de plus de cinq personnes dans l'espace public sont interdits.
 
+3
+4
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+
+4
+
 Art. 4e
 
-Établissements publics 3
+Établissements publics 3, 4
 
 1 Doivent être fermés les établissements accessibles au publics suivants :
-
-3
 
 a.
 
 les restaurants, cafés, bars et buvettes. Ces établissements demeurent autorisés à pratiquer la vente
-à l'emporter de 11 à 22 heures;
+à l'emporter depuis l'heure fixée par la commune pour l'ouverture des commerces le matin jusqu'à 22
+heures;
 
 b.
 
@@ -297,7 +326,7 @@ les casinos et salons de jeux;
 
 c.
 
-les musées;
+les musées, à l'exception des boutiques, qui peuvent demeurer ouvertes;
 
 d.
 
@@ -315,17 +344,14 @@ g.
 
 les salles de concerts et de spectacles;
 
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-
-4
-
 h.
 
 les théâtres;
 
 i.
 
-les fitness, piscines, saunas et établissements similaires, y compris dans les hôtels;
+les fitness, piscines, saunas et établissements similaires, hormis dans les hôtels pour les clients qui
+y séjournent effectivement;
 
 j.
 
@@ -337,6 +363,9 @@ les clubs érotiques et établissements similaires non soumis à la loi du 30 ma
 la prostitution.
 
 2 Peuvent notamment demeurer ouverts :
+
+3
+4
 
 a.
 
@@ -366,11 +395,21 @@ espaces de restauration, qui doivent être fermés;
 
 g.
 
-les centres sportifs, pour les activités des enfants de moins de 16 ans et des sportifs de haut niveau.
+les centres sportifs, pour les activités des enfants de moins de 16 ans et des sportifs de haut niveau;
+
+h.
+
+les manèges pour la pratique équestre, mais ils ne peuvent accueillir plus de deux personnes à la
+fois.
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+
+5
 
 Art. 4f
 
-Marchés 3
+Marchés 3, 4
 
 1 Les marchés en milieu ouvert exclusivement peuvent être organisés aux conditions suivantes :
 
@@ -401,7 +440,7 @@ la désinfection des surfaces des stands doit être garantie;
 
 g.
 
-les clients ne doivent pas toucher la marchandise;
+les clients ne doivent pas toucher la marchandise présentée, s'il s'agit de produits alimentaires;
 
 h.
 
@@ -413,14 +452,8 @@ doivent être dûment signalées.
 suivants à l'autorité communale compétente :
 a.
 
-3
-
 un concept général décrivant les jours et heures d'ouverture ainsi que les mesures mises en place
 afin de respecter les recommandations de l'OFSP;
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-
-5
 
 b.
 
@@ -452,6 +485,14 @@ de cette disposition, ainsi que les horaires auxquels cette obligation s'appliqu
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
+
+3
+4
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+
+6
 
 Art. 4h
 
@@ -491,14 +532,6 @@ Autorités pénales compétentes
 
 de l'ordonnance COVID-19 situation particulière.
 
-3
-2
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
-
-6
-
 Art. 7
 
 Validité des permis de construire
@@ -532,6 +565,15 @@ Entrée en vigueur et validité
 
 1 Le présent arrêté entre en vigueur le 22 juin 2020.
 2 Il demeure valable tant que l'ordonnance COVID-19 situation particulière l'est également.
+
+3
+2
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
+
+7
+
 3 L'article 7 est valable jusqu'à l'entrée en vigueur du décret sur la prolongation de la validité des permis
 
 de construire en raison de la pandémie de COVID-19.
@@ -540,4 +582,4 @@ de construire en raison de la pandémie de COVID-19.
 
 pendant la phase de lutte contre le coronavirus (COVID-19).
 
-7
+8
