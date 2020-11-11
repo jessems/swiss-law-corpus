@@ -3,465 +3,320 @@ jurisdiction: "BS"
 number: "RiE 786.100"
 title: "Ordnung der Abfallbehandlung in der Gemeinde Riehen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/187350/de"
+version: "2020-11-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20786.100/versions/5033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4806"
-format: "pdf"
+format: "lexwork"
 ---
 
 RiE 786.100
 
-Abfallordnung
+Ordnung der Abfallbehandlung in der Gemeinde Riehen[^1]
 
-Ordnung der Abfallbehandlung in der Gemeinde Riehen
 (Abfallordnung)
 
-1)
+Vom 27. Januar 1993 (Stand 12. November 2020)
 
-Vom 27. Januar 1993 (Stand 1. Juli 2008)
 Der Einwohnerrat der Einwohnergemeinde Riehen,
-auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 2)
-und §§ 21 Abs. 3 lit. b und 34 Abs. 2 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27.
-Februar 2002 3), erlässt folgende Ordnung der Abfallbehandlung in der Gemeinde Riehen, wobei Personen- und Funktionsbezeichnungen, soweit erforderlich, beide Geschlechter einschliessen: 4)
 
-I. Allgemeines
-§ 1
+auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^2] und §§ 21 Abs. 3 lit. b und 34 Abs. 2 der Gemeindeordnung der Einwohnergemeinde Riehen vom 27. Februar 2002[^3], erlässt folgende Ordnung der Abfallbehandlung in der Gemeinde Riehen, wobei Personen- und Funktionsbezeichnungen, soweit erforderlich, beide Geschlechter einschliessen: \*
 
-Zweck
+# I. Allgemeines
 
-Die Ordnung regelt im Rahmen der gesetzlichen Vorschriften von Bund und Kanton die Erfassung,
-Behandlung und Entsorgung der festen und flüssigen Abfälle.
-1
+###### § 1 Zweck
 
-§ 2
+<sup>1</sup> Die Ordnung regelt im Rahmen der gesetzlichen Vorschriften von Bund und Kanton die Erfassung, Behandlung und Entsorgung der festen und flüssigen Abfälle.
 
-Grundsätze
+###### § 2 Grundsätze
 
-Das Entstehen von Abfällen ist möglichst zu vermeiden.
-Wiederverwertbare Abfälle müssen getrennt gesammelt und der Wiederverwertung zugeführt werden, wenn dies ökologisch sinnvoll ist.
-3
-Nicht wiederverwertbare Abfälle sind einer umweltschonenden Behandlung und Endlagerung zuzuführen.
-1
-2
-
-§ 3
-
-Geltungsbereich
-
-Siedlungsabfälle und Sonderabfälle von Kleinverbrauchern auf Gemeindegebiet sind nach dieser
-Ordnung zu behandeln, soweit dem keine eidgenössischen oder kantonalen Vorschriften entgegen stehen.
-2
-Als Siedlungsabfälle gelten Kehricht und Sperrgut sowie Gartenabfälle und andere wiederverwertba re Abfälle aus Haushaltungen, sowie in Menge und Zusammensetzung gleichartige Abfälle aus Industrie, Handel, Gewerbe und Dienstleistungsbetrieben.
-3
-Die Entsorgung der übrigen Abfälle, insbesondere betriebsspezifischer Abfälle aus Industrie und
-Gewerbe, obliegt dem Inhaber gemäss der eidgenössischen und kantonalen Gesetzgebung.
-1
+<sup>1</sup> Das Entstehen von Abfällen ist möglichst zu vermeiden.
 
-§ 4
+<sup>2</sup> Wiederverwertbare Abfälle müssen getrennt gesammelt und der Wiederverwertung zugeführt werden, wenn dies ökologisch sinnvoll ist.
 
-Kompostierung
+<sup>3</sup> Nicht wiederverwertbare Abfälle sind einer umweltschonenden Behandlung und Endlagerung zuzuführen.
 
-Organische Haus-, Garten- und Gewerbeabfälle werden nach Möglichkeit wieder verwertet. 5)
-2
-Die Gemeinde fördert die private Kompostierung mit geeigneten Massnahmen.
-3
-Der Gemeinderat kann bei der Neuerstellung oder beim tiefgreifenden Umbau von Wohnbauten die
-Einrichtung von Kompostierplätzen vorschreiben.
-1
+###### § 3 Geltungsbereich
 
-§ 5
-1
-
-1)
-2)
-3)
-4)
-5)
-
-Benützungspflicht
+<sup>1</sup> Siedlungsabfälle und Sonderabfälle von Kleinverbrauchern auf Gemeindegebiet sind nach dieser Ordnung zu behandeln, soweit dem keine eidgenössischen oder kantonalen Vorschriften entgegen stehen.
 
-Alle Abfälle sind den dafür zugewiesenen Sammeleinrichtungen zuzuführen.
-Vom Regierungsrat genehmigt am 30. 3. 1993 und vom Gemeinderat am 11. 5. 1993 auf den 1. 7. 1993 wirksam erklärt.
-SG 170.100.
-RiE 111.100.
-Ingress geändert durch GRB vom 25. 4. 2007 (wirksam seit 1. 7. 2008).
-§ 4 Abs. 1 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
+<sup>2</sup> Als Siedlungsabfälle gelten Kehricht und Sperrgut sowie Gartenabfälle und andere wiederverwertbare Abfälle aus Haushaltungen, sowie in Menge und Zusammensetzung gleichartige Abfälle aus Industrie, Handel, Gewerbe und Dienstleistungsbetrieben.
 
-1
+<sup>3</sup> Die Entsorgung der übrigen Abfälle, insbesondere betriebsspezifischer Abfälle aus Industrie und Gewerbe, obliegt dem Inhaber gemäss der eidgenössischen und kantonalen Gesetzgebung.
 
-RiE 786.100
+###### § 4 Kompostierung
 
-Abfallordnung
+<sup>1</sup> Organische Haus-, Garten- und Gewerbeabfälle werden nach Möglichkeit wieder verwertet. \*
 
-§ 6
+<sup>2</sup> Die Gemeinde fördert die private Kompostierung mit geeigneten Massnahmen.
 
-Beseitigungsverbote
+<sup>3</sup> Der Gemeinderat kann bei der Neuerstellung oder beim tiefgreifenden Umbau von Wohnbauten die Einrichtung von Kompostierplätzen vorschreiben.
 
-Jede Beseitigung von Siedlungsabfällen ausser auf die vorgeschriebene Art ist verboten. Insbesondere ist untersagt:
-a)
-Abfälle der Kanalisation und Gewässern zu übergeben;
-b) Abfälle abzulagern, zu vergraben oder versickern zu lassen;
-c)
-Abfälle, vorbehältlich besonderer Regelungen, im Freien oder in Feuerungsanlagen zu verbrennen;
-d) Haushaltabfälle oder sperrige Güter in den Abfallbehältern auf Strassen, Plätzen und in den
-öffentlichen Anlagen zu deponieren. Diese öffentlichen Abfallbehälter dienen der Aufnahme
-von Kleinabfällen.
-1
+###### § 5 Benützungspflicht
 
-2
+<sup>1</sup> Alle Abfälle sind den dafür zugewiesenen Sammeleinrichtungen zuzuführen.
 
-… 6)
+###### § 6 Beseitigungsverbote
 
-II. Abfuhren
-1. Gemeinsame Bestimmungen
-§ 7
+<sup>1</sup> Jede Beseitigung von Siedlungsabfällen ausser auf die vorgeschriebene Art ist verboten. Insbesondere ist untersagt:
 
-Bediente Liegenschaften
+- a) Abfälle der Kanalisation und Gewässern zu übergeben;
+- b) Abfälle abzulagern, zu vergraben oder versickern zu lassen;
+- c) Abfälle, vorbehältlich besonderer Regelungen, im Freien oder in Feuerungsanlagen zu verbrennen;
+- d) Haushaltabfälle oder sperrige Güter in den Abfallbehältern auf Strassen, Plätzen und in den öffentlichen Anlagen zu deponieren. Diese öffentlichen Abfallbehälter dienen der Aufnahme von Kleinabfällen.
 
-Die Abfuhren werden regelmässig bei allen Wohn- und Gewerbeliegenschaften durchgeführt, in welchen entsprechende Siedlungsabfälle anfallen. Zusätzlich können für Abfälle zentrale Sammelstellen
-eingerichtet werden. 7)
-2
-Für abgelegene oder schwer zugängliche Liegenschaften oder Ortsteile kann die Gemeindeverwal tung einen speziellen Bereitstellungsort festlegen.
-1
-
-§ 8
-
-Bereitstellung
-
-Die Abfälle sind auf oder unmittelbar an der für die Kehrichtfahrzeuge befahrbaren Allmend so bereitzustellen, dass weder Fussgänger noch der Verkehr behindert oder gefährdet werden.
-2
-Das Abfuhrgut ist frühestens am Vorabend des Abfuhrtages bei der Herkunftsadresse oder an der zu gewiesenen Stelle bereitzustellen.
-3
-Abfallbehälter sind nach der Entleerung von der Allmend zu entfernen. 8)
-4
-Der Gemeinderat kann die Bereitstellung der Abfälle ausschliesslich in Sammelcontainern vorschreiben bei 9)
-a)
-Mehrfamilienhäusern mit neun oder mehr Wohnungen;
-b) Einfamilienhaus-Siedlungen;
-c)
-Gewerbebetrieben.
-1
-
-... 10)
-Für das Bereitstellen der Container sind Abstellplätze auf Privatareal in unmittelbarer Nähe der be fahrbaren Allmend einzurichten. 11)
-5
-6
+<sup>2</sup> … \*
 
-6)
+# II. Abfuhren
 
-7)
+## 1. Gemeinsame Bestimmungen
 
-8)
+###### § 7 Bediente Liegenschaften
 
-9)
+<sup>1</sup> Die Abfuhren werden regelmässig bei allen Wohn- und Gewerbeliegenschaften durchgeführt, in welchen entsprechende Siedlungsabfälle anfallen. Zusätzlich können für Abfälle zentrale Sammelstellen eingerichtet werden. \*
 
-10)
-11)
-
-§ 6 Abs. 2 aufgehoben durch ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 7 Abs. 1 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 8 Abs. 3 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 8 Abs. 4 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 8 Abs. 5 gestrichen durch ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008).
-§ 8 Abs. 6 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008).
+<sup>1<sup>bis</sup></sup> Bei Freizeit-, Pflanz-, und Kleingärten werden Grünabfuhren durchgeführt, sofern ein geeigneter Bereitstellungsort zur Verfügung steht. \*
 
-2
+<sup>2</sup> Für abgelegene oder schwer zugängliche Liegenschaften oder Ortsteile sowie für Freizeit-, Pflanz- und Kleingärten kann die Gemeindeverwaltung einen speziellen Bereitstellungsort festlegen. \*
 
-RiE 786.100
+###### § 8 Bereitstellung
 
-Abfallordnung
+<sup>1</sup> Die Abfälle sind auf oder unmittelbar an der für die Kehrichtfahrzeuge befahrbaren Allmend so bereitzustellen, dass weder Fussgänger noch der Verkehr behindert oder gefährdet werden.
 
-§ 9
+<sup>2</sup> Das Abfuhrgut ist frühestens am Vorabend des Abfuhrtages bei der Herkunftsadresse oder an der zugewiesenen Stelle bereitzustellen.
 
-Gepresste Abfälle
+<sup>3</sup> Abfallbehälter sind nach der Entleerung von der Allmend zu entfernen. \*
 
-Für die maschinelle Pressung der Abfälle ist bei der Gemeindeverwaltung eine Bewilligung einzuholen.
-1
+<sup>4</sup> Der Gemeinderat kann die Bereitstellung der Abfälle ausschliesslich in Sammelcontainern vorschreiben bei \*
 
-§ 10
+- a) Mehrfamilienhäusern mit neun oder mehr Wohnungen;
+- b) Einfamilienhaus-Siedlungen;
+- c) \* Gewerbebetrieben;
+- d) \* Freizeit-, Pflanz- und Kleingartenarealen mit mehr als 20 Gärten.
 
-Abfuhrtage und weitere Bestimmungen
+<sup>5</sup> ... \*
 
-Die Abfuhrtage für die Kehricht-, Sperrgut- und Separatabfuhren sowie weitere Bestimmungen über
-die Art der zugelassenen Materialien und deren Bereitstellung werden jährlich in einem Abfallmerk blatt bekanntgegeben.
-1
+<sup>6</sup> Für das Bereitstellen der Container sind Abstellplätze auf Privatareal in unmittelbarer Nähe der befahrbaren Allmend einzurichten. \*
 
-2. Kehricht und organische Abfälle 12)
-§ 11
+###### § 9 Gepresste Abfälle
 
-Zugelassene Abfälle
+<sup>1</sup> Für die maschinelle Pressung der Abfälle ist bei der Gemeindeverwaltung eine Bewilligung einzuholen.
 
-Als Kehricht gelten alle gemischten Abfälle aus Haushaltungen, Büros, Gewerbebetrieben usw., deren einzelne Komponenten nicht durch andere Sammeleinrichtungen erfasst werden, und die im Interesse von Hygiene und Ordnung regelmässig vernichtet werden müssen.
-2
-Gartenabfälle und organische Küchenabfälle werden zusammen abgeführt. Sie sind getrennt vom
-Kehricht bereitzustellen. 13)
-1
+###### § 10 Abfuhrtage und weitere Bestimmungen
 
-§ 12
-1
+<sup>1</sup> Die Abfuhrtage für die Kehricht-, Sperrgut- und Separatabfuhren sowie weitere Bestimmungen über die Art der zugelassenen Materialien und deren Bereitstellung werden jährlich in einem Abfallmerkblatt bekanntgegeben.
 
-Von der Abfuhr ausgeschlossen sind:
-a) 14) …
-b) gewerbliche und industrielle Abfälle, sofern sie nicht dem Hauskehricht in Zusammensetzung
-und Menge gleichgestellt sind;
-c)
-flüssige, teigige, stark durchnässte, pulverige, feuergefährliche, explosive, stark korrosive
-und übelriechende Abfälle;
-d) Sonderabfälle, sowie Abfälle, die das Abfuhrpersonal gefährden;
-e)
-Aushubmaterial, Schnee, Eis, Mist, Steine, Fensterglas;
-f)
-Abfälle, die wegen ihrer Beschaffenheit nicht in der Kehrichtverbrennungsanlage vernichtet
-werden können;
-g) Abfälle, die nicht in den zugelassenen Abfallbehältnissen Platz haben;
-h) Tierkadaver.
+## 2. Kehricht und organische Abfälle \*
 
-§ 13 15)
-1
+###### § 11 Zugelassene Abfälle
 
-Von der Abfuhr ausgeschlossene Abfälle
+<sup>1</sup> Als Kehricht gelten alle gemischten Abfälle aus Haushaltungen, Büros, Gewerbebetrieben usw., deren einzelne Komponenten nicht durch andere Sammeleinrichtungen erfasst werden, und die im Interesse von Hygiene und Ordnung regelmässig vernichtet werden müssen.
 
-Zugelassene Gebinde und Behälter
+<sup>2</sup> Gartenabfälle und organische Küchenabfälle werden zusammen abgeführt. Sie sind getrennt vom Kehricht bereitzustellen. \*
 
-Für die Bereitstellung von Kehricht sind ausschliesslich zugelassen:
-a)
-Kehrichtsäcke mit 17, 35 oder 60 Liter Inhalt mit entsprechenden Gebührenklebern.
-b) Container, die mit gebührenpflichtigen Kehrichtsäcken gefüllt bereitgestellt werden.
-c)
-Container, die mit offenem, nicht in gebührenpflichtigen Säcken abgepacktem Kehricht gefüllt sind. Diese Container müssen mit einer gebührenpflichtigen Marke verschlossen sein.
+###### § 12 Von der Abfuhr ausgeschlossene Abfälle
 
-Die Bereitstellung von organischen Abfällen ist nur in Containern oder als Ast- und Zweigbündel zugelassen.
-2
+<sup>1</sup> Von der Abfuhr ausgeschlossen sind:
 
-12)
+- a) \* …
+- b) gewerbliche und industrielle Abfälle, sofern sie nicht dem Hauskehricht in Zusammensetzung und Menge gleichgestellt sind;
+- c) flüssige, teigige, stark durchnässte, pulverige, feuergefährliche, explosive, stark korrosive und übelriechende Abfälle;
+- d) Sonderabfälle, sowie Abfälle, die das Abfuhrpersonal gefährden;
+- e) Aushubmaterial, Schnee, Eis, Mist, Steine, Fensterglas;
+- f) Abfälle, die wegen ihrer Beschaffenheit nicht in der Kehrichtverbrennungsanlage vernichtet werden können;
+- g) Abfälle, die nicht in den zugelassenen Abfallbehältnissen Platz haben;
+- h) Tierkadaver.
 
-13)
+###### § 13 \* Zugelassene Gebinde und Behälter
 
-14)
+<sup>1</sup> Für die Bereitstellung von Kehricht sind ausschliesslich zugelassen:
 
-15)
+- a) Kehrichtsäcke mit 17, 35 oder 60 Liter Inhalt mit entsprechenden Gebührenklebern.
+- b) Container, die mit gebührenpflichtigen Kehrichtsäcken gefüllt bereitgestellt werden.
+- c) Container, die mit offenem, nicht in gebührenpflichtigen Säcken abgepacktem Kehricht gefüllt sind. Diese Container müssen mit einer gebührenpflichtigen Marke verschlossen sein.
 
-Titel 2 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung: Für
-die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und Sperr gut auf dem bisherigen Stand.
-§ 11 Abs. 2 beigefügt durch ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 12 Abs. 1 lit. a aufgehoben durch ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestim mung: Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht
-und Sperrgut auf dem bisherigen Stand.
-§ 13 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung: Für die
-Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und Sperrgut
-auf dem bisherigen Stand.
+<sup>2</sup> Die Bereitstellung von organischen Abfällen ist nur in Containern oder als Ast- und Zweigbündel zugelassen.
 
-3
+<sup>3</sup> Zulässig sind Container mit 140 bis 800 Liter Inhalt. Sie müssen einen Deckel haben und mit der Kippvorrichtung der gemeindeeigenen Kehrichtfahrzeuge ohne Schwierigkeiten geleert werden können.
 
-RiE 786.100
+## 3. Sperrgutabfuhr
 
-Abfallordnung
+###### § 14 Zugelassene Abfälle
 
-Zulässig sind Container mit 140 bis 800 Liter Inhalt. Sie müssen einen Deckel haben und mit der
-Kippvorrichtung der gemeindeeigenen Kehrichtfahrzeuge ohne Schwierigkeiten geleert werden können.
-3
+<sup>1</sup> Als Sperrgut gelten brennbare, dem Kehricht gleichgestellte Abfälle, die nicht in den genormten Kehrichtsäcken Platz finden.
 
-3. Sperrgutabfuhr
-§ 14
+<sup>2</sup> Industrielle und gewerbliche Abfälle gelten nicht als Sperrgut im Sinne dieser Ordnung.
 
-Zugelassene Abfälle
+###### § 15 Bereitstellung
 
-Als Sperrgut gelten brennbare, dem Kehricht gleichgestellte Abfälle, die nicht in den genormten Kehrichtsäcken Platz finden.
-2
-Industrielle und gewerbliche Abfälle gelten nicht als Sperrgut im Sinne dieser Ordnung.
-1
+<sup>1</sup> Sperrgut ist wie folgt bereitzustellen:
 
-§ 15
-1
+- a) mehrere kleinere Gegenstände zu handlichen Bündeln verschnürt und mit einer offiziellen Sperrgutmarke pro Bündel versehen;
+- b) als einzelne Gegenstände mit einer offiziellen Sperrgutmarke versehen;
+- c) in den zugelassenen Containern mit einer offiziellen Containermarke versehen.
 
-Bereitstellung
+<sup>2</sup> Das Höchstgewicht pro Gegenstand oder Bündel darf 30 Kilogramm nicht übersteigen; die Aussenmasse dürfen 2 × 1 × 0,5 Meter nicht überschreiten.
 
-Sperrgut ist wie folgt bereitzustellen:
-a)
-mehrere kleinere Gegenstände zu handlichen Bündeln verschnürt und mit einer offiziellen
-Sperrgutmarke pro Bündel versehen;
-b) als einzelne Gegenstände mit einer offiziellen Sperrgutmarke versehen;
-c)
-in den zugelassenen Containern mit einer offiziellen Containermarke versehen.
+## 4. Separatabfuhren
 
-Das Höchstgewicht pro Gegenstand oder Bündel darf 30 Kilogramm nicht übersteigen; die Aussenmasse dürfen 2 × 1 × 0,5 Meter nicht überschreiten.
-2
+###### § 16
 
-4. Separatabfuhren
-§ 16
-Die Gemeinde führt regelmässig Separatabfuhren für wiederverwertbare Abfälle durch, welche in
-grosser Menge anfallen.
-2
-… 16)
-1
+<sup>1</sup> Die Gemeinde führt regelmässig Separatabfuhren für wiederverwertbare Abfälle durch, welche in grosser Menge anfallen.
 
-III. Sammelstellen
-§ 17
+<sup>2</sup> … \*
 
-Unterhalt
+# III. Sammelstellen
 
-Die Gemeinde unterhält öffentliche Sammelstellen für verwertbare oder andere Abfälle von Kleinverbrauchern. Die Benützung der Sammelstellen für wiederverwertbare Abfälle ist kostenlos.
-1
+###### § 17 Unterhalt
 
-§ 18
+<sup>1</sup> Die Gemeinde unterhält öffentliche Sammelstellen für verwertbare oder andere Abfälle von Kleinverbrauchern. Die Benützung der Sammelstellen für wiederverwertbare Abfälle ist kostenlos.
 
-Abgabe der bezeichneten Abfälle
+###### § 18 Abgabe der bezeichneten Abfälle
 
-Die im Abfallmerkblatt und an den Sammelstellen bezeichneten Abfälle müssen getrennt, unvermischt und sauber entsorgt werden. 17)
-2
-Die Abgabe der bezeichneten Abfälle ausserhalb der Abgabezeiten sowie das Deponieren anderer,
-nicht bezeichneter Abfälle ist verboten. 18)
-3
-Das Abgeben der bezeichneten Abfälle aus Handel, Gewerbe und Dienstleistungsbetrieben ist untersagt, wenn haushaltübliche Mengen überschritten werden.
-1
+<sup>1</sup> Die im Abfallmerkblatt und an den Sammelstellen bezeichneten Abfälle müssen getrennt, unvermischt und sauber entsorgt werden. \*
 
-16)
+<sup>2</sup> Die Abgabe der bezeichneten Abfälle ausserhalb der Abgabezeiten sowie das Deponieren anderer, nicht bezeichneter Abfälle ist verboten. \*
 
-17)
+<sup>3</sup> Das Abgeben der bezeichneten Abfälle aus Handel, Gewerbe und Dienstleistungsbetrieben ist untersagt, wenn haushaltübliche Mengen überschritten werden.
 
-18)
+###### § 19 \* Orte und Abgabezeiten
 
-§ 16 Abs. 2 aufgehoben durch ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 18 Abs. 1 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
-§ 18 Abs. 2 in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung:
-Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und
-Sperrgut auf dem bisherigen Stand.
+<sup>1</sup> Die Orte der öffentlichen Sammelstellen und die Abgabezeiten werden jährlich in einem Abfallmerkblatt publiziert.
 
-4
+# IV. Sonderabfälle
 
-RiE 786.100
+###### § 20 Begriffe
 
-Abfallordnung
+<sup>1</sup> Als Sonderabfälle gelten feste, flüssige oder gasförmige Abfälle, welche umweltgefährdende Stoffe enthalten. Aus Haushaltungen kommen vor allem vor:
 
-§ 19 19)
-
-Orte und Abgabezeiten
-
-Die Orte der öffentlichen Sammelstellen und die Abgabezeiten werden jährlich in einem Abfallmerkblatt publiziert.
-1
-
-IV. Sonderabfälle
-§ 20
-
-Begriffe
-
-Als Sonderabfälle gelten feste, flüssige oder gasförmige Abfälle, welche umweltgefährdende Stoffe
-enthalten. Aus Haushaltungen kommen vor allem vor:
 – Farben und Lacke mit Lösungsmitteln und Schwermetallanteilen,
+
 – Lösungsmittel (Verdünner, Pinselreiniger),
+
 – Leime,
+
 – Holzschutzmittel,
+
 – Pflanzenbehandlungs- und Pflanzenschutzmittel,
+
 – Reinigungsmittel und Pflegemittel,
+
 – Chemikalien wie Säuren, Laugen und Photochemikalien,
+
 – Medikamente und Kosmetika,
+
 – Batterien, Akkumulatoren,
+
 – Thermometer,
+
 – Altöle (Speise- und Motorenöle),
+
 – Leuchtstofflampen,
+
 – Geräte und Verpackungen, die Sonderabfälle enthalten.
-1
 
-§ 21
+###### § 21 Rückgabe- und Rücknahmepflicht
 
-Rückgabe- und Rücknahmepflicht
+<sup>1</sup> Die Inhaber von umweltgefährdenden Stoffen sind verpflichtet, nicht verwendete Reste einer Verkaufsstelle oder einer Sammelstelle für Sonderabfälle zu übergeben.
 
-Die Inhaber von umweltgefährdenden Stoffen sind verpflichtet, nicht verwendete Reste einer Verkaufsstelle oder einer Sammelstelle für Sonderabfälle zu übergeben.
-2
-Verkaufsstellen müssen Sonderabfälle im Rahmen der eidgenössischen und kantonalen Gesetzesvorschriften zurücknehmen.
-1
+<sup>2</sup> Verkaufsstellen müssen Sonderabfälle im Rahmen der eidgenössischen und kantonalen Gesetzesvorschriften zurücknehmen.
 
-§ 22
+###### § 22 Annahmestelle der Gemeinde
 
-Annahmestelle der Gemeinde
+<sup>1</sup> Die Gemeinde betreibt eine beaufsichtigte Annahmestelle für Sonderabfälle von Kleinverbrauchern, die nicht einer Verkaufsstelle zurückgegeben werden können.
 
-Die Gemeinde betreibt eine beaufsichtigte Annahmestelle für Sonderabfälle von Kleinverbrauchern,
-die nicht einer Verkaufsstelle zurückgegeben werden können.
-1
+# V. Gebühren und Ausführungsbestimmungen \*
 
-V. Gebühren und Ausführungsbestimmungen 20)
-§ 23 21)
+###### § 23 \* Gebühren
 
-Gebühren
+<sup>1</sup> Für die Abfuhr des Hauskehrichts und des Sperrguts werden Gebühren erhoben. Die Abfuhr oder das Sammeln von wiederverwertbaren Abfällen und von Sonderabfällen ist kostenlos.
 
-Für die Abfuhr des Hauskehrichts und des Sperrguts werden Gebühren erhoben. Die Abfuhr oder das
-Sammeln von wiederverwertbaren Abfällen und von Sonderabfällen ist kostenlos.
-2
-Die Höhe der Gebühren wird vom Gemeinderat festgelegt und richtet sich nach der bereitgestellten
-Abfallmenge und den Kosten der kommunalen Abfallbewirtschaftung. Die Gebühren werden in der
-Regel mittels Gebührenmarken erhoben.
-3
-Die Kosten für eine besonders aufwändige oder speziell bestellte Sammlung und Entsorgung von Abfällen werden den Verursachern in Rechnung gestellt.
-1
+<sup>2</sup> Die Höhe der Gebühren wird vom Gemeinderat festgelegt und richtet sich nach der bereitgestellten Abfallmenge und den Kosten der kommunalen Abfallbewirtschaftung. Die Gebühren werden in der Regel mittels Gebührenmarken erhoben.
 
-19)
+<sup>3</sup> Die Kosten für eine besonders aufwändige oder speziell bestellte Sammlung und Entsorgung von Abfällen werden den Verursachern in Rechnung gestellt.
 
-20)
+# VI. Aufsicht
 
-21)
+###### § 24
 
-§ 19 samt Titel in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung: Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht
-und Sperrgut auf dem bisherigen Stand.
-Titel V in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung: Für
-die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht und Sperr gut auf dem bisherigen Stand.
-§ 23 samt Titel in der Fassung des ERB vom 25. 4. 2007 (wirksam seit 1. 7. 2008); Abschn. II. dieses ERB enthält folgende Übergangsbestimmung: Für die Dauer eines Jahres ab Wirksamwerden dieser Änderung bleiben die Gebühren für die Abfuhr und Vernichtung von Hauskehricht
-und Sperrgut auf dem bisherigen Stand.
+<sup>1</sup> Die Massnahmen der Abfallbewirtschaftung im Sinne dieser Ordnung unterstehen der Aufsicht des Gemeinderates.
 
-5
+<sup>2</sup> Abfallsäcke und andere Gebinde, deren Bereitstellung gegen die Abfallordnung oder das Gebührenreglement verstösst, dürfen zur Ermittlung der Verantwortlichen geöffnet werden.
 
-RiE 786.100
+<sup>3</sup> Die Auskunftspflicht gegenüber den Behörden und den Mitarbeitern der Gemeindeverwaltung sowie deren Schweigepflicht richten sich nach Art. 46 und 47 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983.
 
-Abfallordnung
+# VII. Schlussbestimmungen
 
-VI. Aufsicht
-§ 24
-Die Massnahmen der Abfallbewirtschaftung im Sinne dieser Ordnung unterstehen der Aufsicht des
-Gemeinderates.
-2
-Abfallsäcke und andere Gebinde, deren Bereitstellung gegen die Abfallordnung oder das Gebührenreglement verstösst, dürfen zur Ermittlung der Verantwortlichen geöffnet werden.
-3
-Die Auskunftspflicht gegenüber den Behörden und den Mitarbeitern der Gemeindeverwaltung sowie
-deren Schweigepflicht richten sich nach Art. 46 und 47 des Bundesgesetzes über den Umweltschutz
-vom 7. Oktober 1983.
-1
+###### § 25 Übertretungen
 
-VII. Schlussbestimmungen
-§ 25
+<sup>1</sup> Mit Busse wird bestraft, wer den Vorschriften dieser Ordnung zuwiderhandelt, soweit nicht andere eidgenössische und kantonale Strafbestimmungen zur Anwendung gelangen. \*
 
-Übertretungen
+###### § 26 Aufhebung bisherigen Rechts; Inkrafttreten
 
-Zuwiderhandlungen gegen die Bestimmungen dieser Ordnung werden, vorbehältlich anderer eidgenössischer und kantonaler Strafbestimmungen, nach §§ 25 und 54 lit. b des Kantonalen Übertretungsstrafgesetzes vom 15. Juni 1978 mit Haft oder Busse bestraft.
-1
+<sup>1</sup> Die Ordnung ersetzt das Reglement über die Kehrichtabfuhr in der Gemeinde Riehen vom 17. März 1971.
 
-§ 26
+<sup>2</sup> Diese Ordnung ist zu publizieren; sie unterliegt der Genehmigung durch den Regierungsrat des Kantons Basel-Stadt und dem Referendum. Nach Eintreten der Rechtskraft bestimmt der Gemeinderat den Zeitpunkt der Wirksamkeit.[^4]
 
-Aufhebung bisherigen Rechts; Inkrafttreten
+KB 07.04.1993
 
-Die Ordnung ersetzt das Reglement über die Kehrichtabfuhr in der Gemeinde Riehen vom 17. März
-1971.
-2
-Diese Ordnung ist zu publizieren; sie unterliegt der Genehmigung durch den Regierungsrat des
-Kantons Basel-Stadt und dem Referendum. Nach Eintreten der Rechtskraft bestimmt der Gemeinderat
-den Zeitpunkt der Wirksamkeit. 22)
-1
+# Änderungstabelle - Nach Beschluss
 
-22)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.01.1993 | 01.07.1993 | Erlass | Erstfassung | KB 07.04.1993 |
+| 25.04.2007 | 01.07.2008 | Ingress | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 4 Abs. 1 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 6 Abs. 2 | aufgehoben | - |
+| 25.04.2007 | 01.07.2008 | § 7 Abs. 1 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 8 Abs. 3 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 8 Abs. 4 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 8 Abs. 5 | aufgehoben | - |
+| 25.04.2007 | 01.07.2008 | § 8 Abs. 6 | geändert | - |
+| 25.04.2007 | 01.07.2008 | Titel 2. | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 11 Abs. 2 | eingefügt | - |
+| 25.04.2007 | 01.07.2008 | § 12 Abs. 1, lit. a) | aufgehoben | - |
+| 25.04.2007 | 01.07.2008 | § 13 | totalrevidiert | - |
+| 25.04.2007 | 01.07.2008 | § 16 Abs. 2 | aufgehoben | - |
+| 25.04.2007 | 01.07.2008 | § 18 Abs. 1 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 18 Abs. 2 | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 19 | totalrevidiert | - |
+| 25.04.2007 | 01.07.2008 | Titel V. | geändert | - |
+| 25.04.2007 | 01.07.2008 | § 23 | totalrevidiert | - |
+| 24.09.2020 | 12.11.2020 | § 7 Abs. 1<sup>bis</sup> | eingefügt | KB 30.09.2020 |
+| 24.09.2020 | 12.11.2020 | § 7 Abs. 2 | geändert | KB 30.09.2020 |
+| 24.09.2020 | 12.11.2020 | § 8 Abs. 4, lit. c) | geändert | KB 30.09.2020 |
+| 24.09.2020 | 12.11.2020 | § 8 Abs. 4, lit. d) | eingefügt | KB 30.09.2020 |
+| 24.09.2020 | 12.11.2020 | § 25 Abs. 1 | geändert | KB 30.09.2020 |
 
-Wirksam seit 1. 7. 1993.
+# Änderungstabelle - Nach Artikel
 
-6
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.01.1993 | 01.07.1993 | Erstfassung | KB 07.04.1993 |
+| Ingress | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 4 Abs. 1 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 6 Abs. 2 | 25.04.2007 | 01.07.2008 | aufgehoben | - |
+| § 7 Abs. 1 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 7 Abs. 1<sup>bis</sup> | 24.09.2020 | 12.11.2020 | eingefügt | KB 30.09.2020 |
+| § 7 Abs. 2 | 24.09.2020 | 12.11.2020 | geändert | KB 30.09.2020 |
+| § 8 Abs. 3 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 8 Abs. 4 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 8 Abs. 4, lit. c) | 24.09.2020 | 12.11.2020 | geändert | KB 30.09.2020 |
+| § 8 Abs. 4, lit. d) | 24.09.2020 | 12.11.2020 | eingefügt | KB 30.09.2020 |
+| § 8 Abs. 5 | 25.04.2007 | 01.07.2008 | aufgehoben | - |
+| § 8 Abs. 6 | 25.04.2007 | 01.07.2008 | geändert | - |
+| Titel 2. | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 11 Abs. 2 | 25.04.2007 | 01.07.2008 | eingefügt | - |
+| § 12 Abs. 1, lit. a) | 25.04.2007 | 01.07.2008 | aufgehoben | - |
+| § 13 | 25.04.2007 | 01.07.2008 | totalrevidiert | - |
+| § 16 Abs. 2 | 25.04.2007 | 01.07.2008 | aufgehoben | - |
+| § 18 Abs. 1 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 18 Abs. 2 | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 19 | 25.04.2007 | 01.07.2008 | totalrevidiert | - |
+| Titel V. | 25.04.2007 | 01.07.2008 | geändert | - |
+| § 23 | 25.04.2007 | 01.07.2008 | totalrevidiert | - |
+| § 25 Abs. 1 | 24.09.2020 | 12.11.2020 | geändert | KB 30.09.2020 |
+
+[^1]: Vom Regierungsrat genehmigt am 30. 3. 1993 und vom Gemeinderat am 11. 5. 1993 auf den 1. 7. 1993 wirksam erklärt.
+[^2]: SG 170.100.
+[^3]: RiE 111.100.
+[^4]: Wirksam seit 1. 7. 1993.
