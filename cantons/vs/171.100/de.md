@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2019-06-13"
-source: "https://www.lexfind.ch/tolv/95920/de"
+version: "2020-11-12"
+source: "https://www.lexfind.ch/tolv/192046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -14,15 +14,13 @@ format: "pdf"
 Reglement
 des Grossen Rates
 (RGR)
-vom 13.09.2001 (Stand 13.06.2019)
+vom 13.09.2001 (Stand 12.11.2020)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die parlamentarischen Initiativen, die zur Änderung der
-Kantonsverfassung am 24. September 2000 und zur Änderung des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den
-Gewalten (GORBG) am 28. Juni 2001 führten;
-nach Anhörung des Staatsrates;
-auf Antrag seiner Kommission,
-beschliesst:
+eingesehen Artikel 2 Absatz 1 des Gesetzes über die Organisation der Räte
+und die Beziehungen zwischen den Gewalten vom 28. März1996;
+auf Antrag seiner Kommission, *
+verordnet:
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -65,14 +63,9 @@ Art. 4 *
 
 …
 
-Art. 5
+Art. 5 *
 
-Grunddokumentation
-
-Die Grunddokumentation enthält zumindest ein Exemplar der Kantonsverfassung, das Gesetz über die Organisation der Räte und Beziehungen zwischen den Gewalten vom 28. März 1996, das Reglement des Grossen Rates, das Gesetz über die Wahlen und Abstimmungen und das Gesetz über
-die Geschäftsführung und den Finanzhaushalt des Kantons und deren
-Kontrolle.
-1
+…
 
 Art. 6
 
@@ -95,20 +88,20 @@ a)
 b)
 c)
 
-2
-
 ein Sitzungsgeld;
 eine Reiseentschädigung;
 eine Zulage für spezielle Funktionen und Aufgaben oder für andere
 Aufwendungen.
 
-171.100
 Im Jahr, das der Erneuerung der Kantonsbehörden vorausgeht, legt der
 Grosse Rat vor Verabschiedung des Voranschlags für das folgende Jahr
 die Entschädigungen der Abgeordneten und der Fraktionen für die Dauer
 der nächsten Legislaturperiode fest. Dabei stützt er sich auf einen Vorschlag des Büros, das den Staatsrat darüber informiert. *
 2
 
+2
+
+171.100
 Art. 8
 
 Kommissionsspesen
@@ -155,9 +148,6 @@ Abgeordneten können die Berichtigung der Präsenzliste verlangen.
 Wird die Präsenz auf herkömmliche Weise erfasst, muss jeder Abgeordnete die Präsenzliste unterschreiben. Diese wird eine Stunde nach Sitzungsbeginn eingezogen. *
 2
 
-3
-
-171.100
 Sofern keine gerechtfertigte und vom Präsidium angenommene Entschuldigung vorliegt, verlieren die nicht in der Präsenzliste eingetragenen Abgeordneten ihren Anspruch auf das Taggeld. *
 3
 
@@ -165,6 +155,9 @@ Abgeordnete, die länger als drei Monate abwesend sind, müssen dies
 dem Präsidium melden. *
 4
 
+3
+
+171.100
 Art. 11a * Quorum
 Der Grosse Rat kann nur in Anwesenheit der absoluten Mehrheit seiner
 Mitglieder gültig beraten (Art. 47 Abs. 1 KV).
@@ -209,18 +202,17 @@ eintragen zu lassen. *
 Der Parlamentsdienst erstellt das Register über die von den Abgeordneten gemäss den Weisungen des Büros gemachten Angaben. Dieses Register wird auf der offiziellen Website des Kantons Wallis veröffentlicht. *
 4
 
-4
-
-171.100
 Art. 14 *
 
 …
 
 2.3 … *
 Art. 15 *
+4
 
 …
 
+171.100
 3 Organisation des Grossen Rates
 3.1 Führungsorgane
 3.1.1 Präsidium
@@ -255,6 +247,9 @@ c)
 d)
 e)
 f)
+g)
+h)
+i)
 
 er leitet die Verhandlungen, eröffnet und schliesst die Sitzungen und
 überwacht das Quorum;
@@ -264,19 +259,15 @@ er sorgt für Ordnung und Disziplin im Rat und in dem der Öffentlichkeit und de
 er beruft das Präsidium und das Büro ein und leitet diese Sitzungen;
 er unterschreibt zusammen mit dem Chef des Parlamentsdienstes
 alle Dokumente, die vom Grossen Rat stammen;
-5
-
-171.100
-g)
-h)
-i)
-
 er nimmt die an den Grossen Rat gerichtete Korrespondenz und die
 Petitionen in Empfang und leitet sie zur Behandlung weiter;
 er vertritt den Grossen Rat;
 er unterzeichnet alle Verpflichtungen der Führungsorgane des
 Grossen Rates.
 
+5
+
+171.100
 Wenn nötig, kann der Präsident die Vorbereitung eines Geschäfts an ein
 anderes Organ des Grossen Rates delegieren. *
 2
@@ -330,9 +321,6 @@ bilden das Büro. Fraktionen mit mehr als 20 Abgeordneten haben Anspruch
 auf einen zweiten Vertreter im Büro. *
 1
 
-6
-
-171.100
 Die verhinderten Fraktionspräsidenten werden grundsätzlich durch ihren
 Vizepräsidenten ersetzt.
 2
@@ -341,6 +329,9 @@ Der Präsident lädt den Staatsratspräsidenten sowie den Staatskanzler
 ein, den Sitzungen für die Organisation der Sessionen und für die Geschäfte, die beide Gewalten betreffen, mit beratender Stimme beizuwohnen.
 3
 
+6
+
+171.100
 Bei Bedarf können der Präsident des Kantonsgerichts, der Generalstaatsanwalt und die Kommissionspräsidenten eingeladen werden, mit beratender Stimme an den Sitzungen teilzunehmen. *
 4
 
@@ -348,7 +339,7 @@ Bei Bedarf können der Präsident des Kantonsgerichts, der Generalstaatsanwalt u
 
 Das Sitzungsprotokoll wird dem Staatsratspräsidium zugestellt.
 
-Das Sitzungsprotokoll kann ebenfalls von den Abgeordneten beim Parlamentsdienst eingesehen werden.
+Das Sitzungsprotokoll kann auch von den Abgeordneten beim Parlamentsdienst eingesehen werden. Überdies wird auf der Website des Parlaments ein Beschlussprotokoll veröffentlicht. *
 6
 
 Art. 19
@@ -388,6 +379,7 @@ f)
 es behandelt jede andere Frage, die ihm der Grosse Rat anvertraut
 oder die nicht ausdrücklich in die Zuständigkeit eines anderen Organs
 fällt.
+
 7
 
 171.100
@@ -490,21 +482,23 @@ Alle Ausgabenverpflichtungen werden vom Kommissionspräsidenten unterzeichnet. D
 2
 
 Art. 28
-1
 
 Berichterstatter
 
+1
+
 Die Kommission bezeichnet ihren Berichterstatter selber. *
 
-Die Kommission kann beschliessen, dass der Präsident ebenfalls als Berichterstatter amtet.
 2
+
+…*
+
+Die Oberaufsichtskommissionen können zwei Berichterstatter mit unterschiedlicher Muttersprache ernennen. *
+3
 
 9
 
 171.100
-Die Oberaufsichtskommissionen können zwei Berichterstatter mit unterschiedlicher Muttersprache ernennen. *
-3
-
 Art. 29
 
 Einberufung
@@ -530,6 +524,10 @@ beschliessen, das sie dem Büro zur Genehmigung unterbreiten.
 Die Kommissionen setzen während der Sessionen keine ordentlichen Sitzungen an. Sie können allerdings zur Prüfung der eingereichten Abänderungsanträge zusammentreten, wenn das Geschäft während derselben
 Session behandelt werden muss. *
 3
+
+Im Falle von höherer Gewalt kann eine Sitzung ohne physische Präsenz
+durchgeführt werden. *
+4
 
 Art. 31
 
@@ -731,15 +729,16 @@ Art. 43
 
 Justizkommission
 
-Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Sie bereitet nach Anhören der nicht vertretenen Fraktionen die
-Wahlen der Gerichtsbehörden und der Staatsanwaltschaft vor.
+Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Gestützt auf den Bericht des Justizrates unterbreitet sie dem
+Grossen Rat ihre Vorschläge hinsichtlich der Wahl der Kantonsrichter und
+der Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind. *
 1
 
 2
 
 Die Justizkommission prüft und begutachtet unter anderem:
 
-a) * die Berichte der Gerichtsbehörden und der Staatsanwaltschaft;
+a) * die Berichte des Justizrates;
 b)
 die Begnadigungs- und Einbürgerungsgesuche gemäss der einschlägigen Gesetzgebung;
 c)
@@ -1197,16 +1196,16 @@ vereidigte Person stehend und mit erhobener Hand: "Ich schwöre es" oder
 Die abwesenden Abgeordneten und Suppleanten leisten den Eid oder legen das Gelöbnis zu Beginn der ersten Sitzung ab, an der sie teilnehmen.
 4
 
-22
-
-171.100
 Art. 67
+1
+
+22
 
 Legitimationskarte
 
-Jeder vereidigte Abgeordnete erhält eine Legitimationskarte. Demissioniert er während der Legislatur, muss er sie am Ende seines Mandates zurückgeben.
-1
+Jeder vereidigte Abgeordnete erhält eine Legitimationskarte. *
 
+171.100
 4.1.2 Ordentliche und ausserordentliche Sessionen
 Art. 68
 
@@ -1258,9 +1257,6 @@ In der Regel tagt der Grosse Rat am Dienstag- und Mittwochmorgen sowie am Donner
 Der Dienstagnachmittag ist den Fraktionssitzungen reserviert, der Mittwochnachmittag der Arbeit in den Kommissionen.
 2
 
-23
-
-171.100
 Der Grosse Rat beschliesst, wann er Sitzungen vertagen oder schliessen
 will. *
 3
@@ -1269,6 +1265,9 @@ will. *
 
 …*
 
+23
+
+171.100
 Art. 72
 
 Stundenplan der Sitzungen
@@ -1323,19 +1322,18 @@ Art. 74
 
 Tagesordnung
 
-Am Schluss jeder Sitzung, wird die Tagesordnung der folgenden Sitzung
-angeschlagen und auf der offiziellen Internetseite des Kantons Wallis veröffentlicht. *
+Die Tagesordnung der Sitzungen des Grossen Rates wird auf der offiziellen Website des Kantons Wallis veröffentlicht. *
 1
 
-24
-
-171.100
 Die Versammlung behandelt bei jeder Sitzung nur die Geschäfte, die auf
 der Tagesordnung stehen. Von dieser Regel kann nur durch ausdrücklichen
 Beschluss des Grossen Rates gemäss Artikel 64 Absatz 2 GORBG oder
 um eine Mitteilung des Präsidiums oder des Staatsrates entgegenzunehmen abgewichen werden. *
 2
 
+24
+
+171.100
 3
 
 …*
@@ -1378,9 +1376,6 @@ Angestellten, für den die Beratung wegen seiner Funktion von Interesse ist,
 die Anwesenheit erlauben.
 4
 
-25
-
-171.100
 Art. 77 *
 
 Publikum
@@ -1389,6 +1384,9 @@ Unter Vorbehalt von geheimen Beratungen sind die Sitzungen des
 Grossen Rates öffentlich.
 1
 
+25
+
+171.100
 Dem Publikum steht hierfür eine Tribüne zur Verfügung. Jede Kundgebung ist dort untersagt. Nach Aufruf zur Ordnung lässt der Präsident, wenn
 notwendig gewaltsam, jene, die weiterhin stören, wegweisen. Die Sitzung
 wird bis zum Vollzug dieser Anordnung unterbrochen.
@@ -1439,9 +1437,6 @@ Der Präsident der Kommission, ihr Berichterstatter und der zuständige
 Staatsrat können jederzeit das Wort erhalten, um Erläuterungen oder Berichtigungen anzubringen.
 3
 
-26
-
-171.100
 Wird ein Abgeordneter persönlich angegriffen, kann er replizieren. Seine
 Redezeit ist auf drei Minuten beschränkt und im Rat wird keine Diskussion
 eröffnet. *
@@ -1450,6 +1445,9 @@ eröffnet. *
 Das gleiche Recht steht den Fraktionen und den Mitgliedern des Staatsrates zu. *
 5
 
+26
+
+171.100
 Art. 80
 
 Sonderfälle
@@ -1499,21 +1497,22 @@ Art. 82
 
 Redezeit
 
-Die Redezeit der Präsidenten und Berichterstatter der Kommissionen sowie der Mitglieder des Staatsrates ist nicht beschränkt. In der Regel soll sie
-20 Minuten nicht überschreiten. *
+Die Redezeit der Präsidenten und Berichterstatter der Kommissionen sowie der Mitglieder des Staatsrates ist nicht beschränkt. In der Regel darf
+sie 15 Minuten nicht überschreiten. *
 1
 
-27
-
-171.100
 2
 
 Im Übrigen beträgt die Redezeit höchstens:
 
-a) * zehn Minuten für die Sprecher der Fraktionen während der Eintretensdebatte;
+a) * acht Minuten für die Sprecher der Fraktionen während der Eintretensdebatte;
 b) * …
 c)
 fünf Minuten für die übrigen Interventionen.
+
+27
+
+171.100
 Wer ein zweites Mal zum gleichen Gegenstand spricht, hat nur auf die
 halbe Redezeit Anspruch.
 3
@@ -1555,9 +1554,6 @@ aus dem Saal ausgeschlossen. Er erhält für diese Zeit weder Sitzungsgeld
 noch Reiseentschädigung. *
 4
 
-28
-
-171.100
 Art. 85
 
 Tumult
@@ -1567,6 +1563,9 @@ an. Hält der Tumult an, unterbricht er die Sitzung während einer Stunde.
 Danach wird die Beratung wieder aufgenommen.
 1
 
+28
+
+171.100
 4.2.3 Beratungen
 Art. 86
 
@@ -1616,9 +1615,6 @@ gesamthaft diskutiert wird.
 Die als Diskussionsgrundlage dienenden Texte werden in der Versammlung nicht verlesen, ausser der Grosse Rat beschliesse es anders.
 3
 
-29
-
-171.100
 Art. 89
 
 Anträge der Kommissionen
@@ -1632,6 +1628,9 @@ Minderheit sowie der Vertreter des Staatsrates verteidigen die Anträge der
 Kommission beziehungsweise der Minderheit und der Regierung. *
 2
 
+29
+
+171.100
 3
 
 …*
@@ -1677,14 +1676,11 @@ b)
 c)
 d)
 
-30
-
 dem Berichterstatter der Minderheit;
 dem Berichterstatter der Kommission;
 dem Kommissionspräsidenten;
 dem Vertreter des Staatsrates.
 
-171.100
 Anschliessend kann das Wort nur mehr verlangt werden, um sachliche
 Berichtigungen zu den Voten der vorgenannten Personen anzubringen. Die
 Redezeit der Abgeordneten ist in diesem Fall auf drei Minuten beschränkt.
@@ -1702,6 +1698,9 @@ Er begründet kurz seinen Antrag und die Versammlung entscheidet ohne
 Beratung.
 2
 
+30
+
+171.100
 Wird der Antrag angenommen, wird die Diskussion über den betreffenden
 Artikel oder das betreffende Geschäft wieder aufgenommen.
 3
@@ -1738,9 +1737,6 @@ Varianten
 Bei Verfassungsentwürfen entscheidet der Grosse Rat vor Ende der Beratungen in zweiter Lesung, ob das Volk über Varianten zu befragen ist.
 1
 
-31
-
-171.100
 Wenn ja wird die Diskussion über die Variantenvorschläge eröffnet. Der
 Grosse Rat kann auch die Rückweisung an die Kommission oder an den
 Staatsrat zwecks Ausarbeitung und Formulierung der Varianten beschliessen.
@@ -1756,6 +1752,9 @@ Gesetze und Dekrete
 Die dem fakultativen Referendum unterstellten Geschäfte bilden Gegenstand von zwei Lesungen.
 1
 
+31
+
+171.100
 Für Gesetze finden die zwei Lesungen in verschiedenen Sessionen und
 aufgrund von Berichten von zwei verschiedenen Kommissionen statt.
 2
@@ -1796,9 +1795,6 @@ namentlich wenn der Entwurf anlässlich der letzten Lesung stark umgestaltet wur
 muss.
 1
 
-32
-
-171.100
 Das Präsidium muss dem Büro eine zusätzliche Lesung vorschlagen,
 wenn es Widersprüche feststellt, die nicht rein formeller oder redaktioneller
 Art sind.
@@ -1816,6 +1812,9 @@ Nach der Schlussabstimmung der ersten Lesung entscheidet der Grosse
 Rat über einen Verzicht auf die zweite Lesung.
 2
 
+32
+
+171.100
 3
 
 Dieser Entscheid muss mit einer 2/3-Mehrheit getroffen werden. *
@@ -1848,9 +1847,6 @@ Die Abstimmung wird elektronisch vorgenommen. Das System speichert
 die anlässlich sämtlicher Wahlgänge abgegebenen Stimmen mit Ja-NeinEnthaltung.
 1
 
-33
-
-171.100
 Bei einem Ausfall des elektronischen Abstimmungssystems oder auf Beschluss des Präsidiums wird die Abstimmung folgendermassen durchgeführt:
 2
 
@@ -1872,6 +1868,9 @@ Der Präsident stimmt nicht ab. Bei Stimmengleichheit gibt der Präsident
 den Ausschlag; in diesem Fall kann er seine Stimme begründen. *
 1
 
+33
+
+171.100
 Bei geheimer Abstimmung stimmt der Präsident ab, gibt jedoch nicht den
 Stichentscheid. Eine erneute Stimmengleichheit nach einer zweiten Abstimmung kommt einer Ablehnung gleich. *
 2
@@ -1901,8 +1900,6 @@ c)
 
 2
 
-34
-
 Geheime Abstimmung
 
 für die Begnadigungsgesuche und die Gesuche um Aufhebung der
@@ -1912,7 +1909,6 @@ auf Beschluss des Grossen Rates namentlich für die Wahrung wichtiger öffentlic
 
 Artikel 121 ist analog anwendbar.
 
-171.100
 Art. 108
 
 Ordnungsmotion
@@ -1932,6 +1928,9 @@ Vor jeder Abstimmung fasst der Präsident die verschiedenen Anträge zusammen. E
 Abstimmung für jeden Teil getrennt statt.
 1
 
+34
+
+171.100
 Im Bestreitungsfall entscheidet die Versammlung unverzüglich und ohne
 Beratung.
 2
@@ -1967,9 +1966,6 @@ kleinsten inhaltlichen Differenz schrittweise bis zu denjenigen mit der grösste
 mehreren Zahlen zu wählen hat, so stellt sie die beiden Extreme gegenüber. Der Vorschlag der Kommission wird zuletzt zur Abstimmung gebracht. *
 1
 
-35
-
-171.100
 Liegen mehr als zwei gleichgeordnete Anträge vor, werden zuerst die Anträge der Abgeordneten, dann jene des Staatsrates und jene der Kommissionsminderheit in vorläufigen Abstimmungen einander gegenüber gestellt.
 Das Resultat der letzten Abstimmung wird dann dem Antrag der Kommissionsmehrheit gegenüber gestellt.
 2
@@ -1983,6 +1979,9 @@ Die Kandidatenvorschläge müssen vor Eröffnung des Wahlganges durch
 jeden Abgeordneten oder jede Fraktion angemeldet werden.
 1
 
+35
+
+171.100
 Die Kandidaturen können von den Abgeordneten oder Fraktionen, die sie
 angemeldet haben, oder von den Kandidaten selber zurückgezogen werden, dies unter Vorbehalt des Amtszwanges.
 2
@@ -2017,9 +2016,6 @@ Muss der Grosse Rat verschiedene analoge Wahlen vornehmen, kann er
 beschliessen, dass diese in einer Einzigen abgewickelt werden.
 2
 
-36
-
-171.100
 Art. 115
 
 Stille Wahl
@@ -2042,6 +2038,9 @@ aus. Der Präsident gibt der Versammlung die Zahl der ausgeteilten
 Stimmzettel bekannt und lässt diese in das Protokoll eintragen. *
 1
 
+36
+
+171.100
 Der Abgeordnete stimmt, indem er seinen Stimmzettel persönlich in die
 Urne legt. *
 2
@@ -2079,9 +2078,6 @@ Die absolute Mehrheit wird durch die ganze Zahl, die unmittelbar auf die
 Hälfte der gültigen Stimmzettel folgt, berechnet.
 1
 
-37
-
-171.100
 Art. 119
 
 Leere und ungültige Stimmzettel
@@ -2106,6 +2102,9 @@ Im übrigen sind die Bestimmungen des Gesetzes über die Wahlen und
 Abstimmungen analog anwendbar.
 3
 
+37
+
+171.100
 Art. 120
 
 Sonderfälle
@@ -2142,9 +2141,6 @@ eingesehen werden können. Ist das Beschwerderecht bei Ablauf der Frist
 nicht ausgeübt worden, werden sie in Gegenwart des Präsidiums vernichtet.
 4
 
-38
-
-171.100
 5 Berichte des Staatsrates
 Art. 122 * …
 Art. 123
@@ -2158,6 +2154,9 @@ Wochen, die Berichte für den Voranschlag und die integrierte Mehrjahresplanung 
 Die Mitglieder der Oberaufsichtskommissionen erhalten Kopien dieser Unterlagen zwei Wochen vorher.
 2
 
+38
+
+171.100
 Art. 124
 
 Befreiung von einer Botschaft - Vertagung
@@ -2184,9 +2183,6 @@ vom Freitag vor der Session bis um 10 Uhr des ersten Sessionstags zukommen. *
 Sobald das Präsidium sie formell als zulässig erklärt, werden die Vorstös se, die begründet und mit einem den Inhalt zusammenfassenden Titel versehen sein müssen, dem Grossen Rat und dem Staatsrat zur Kenntnis gebracht.
 2
 
-39
-
-171.100
 Die von Kommissionen oder Fraktionen eingereichten Vorstösse tragen
 die Unterschrift ihrer Präsidenten, gegebenenfalls ihrer Stellvertreter.
 3
@@ -2206,6 +2202,9 @@ Dringliche Vorstösse müssen innert 12 Monaten nach ihrer Annahme
 durch den Grossen Rat verwirklicht werden. *
 3
 
+39
+
+171.100
 Art. 127
 
 Zulässigkeit
@@ -2245,9 +2244,6 @@ Rückzug
 Der Urheber kann seinen Vorstoss bis zu dessen Begründung zurückziehen. Nach Eröffnung der Diskussion ist der Rückzug nicht mehr möglich. *
 1
 
-40
-
-171.100
 Vor Begründung des Vorstosses haben die Mitunterzeichner das Recht,
 ihre Unterschrift zurückzuziehen.
 2
@@ -2265,12 +2261,15 @@ b)
 c)
 d)
 
+40
+
 die parlamentarische Initiative in eine Motion, ein Postulat oder eine
 Interpellation;
 die Motion in ein Postulat oder eine Interpellation;
 das Postulat in eine Interpellation;
 die Interpellation in eine einfache Anfrage.
 
+171.100
 6.2 Parlamentarische Initiative
 Art. 131
 
@@ -2304,10 +2303,6 @@ Postulat oder eine Interpellation.
 Die Kommission kann in diesem Rahmen: *
 
 a) * die Initiative zurückweisen;
-
-41
-
-171.100
 b) * Ziel, Tragweite und Text der Initiative mit der Zustimmung ihres Urhebers abändern;
 c) * einen Gegenentwurf unterbreiten.
 5
@@ -2321,6 +2316,9 @@ Vor Abschluss ihrer Beratungen unterbreitet die Kommission das Ergebnis
 ihrer Arbeiten dem Staatsrat zur Stellungnahme. *
 6
 
+41
+
+171.100
 Art. 132
 
 Anträge und Bericht
@@ -2357,9 +2355,6 @@ In den Verhandlungen nimmt der Staatsrat zum Gegenstand der Initiative
 und den Anträgen der Kommission Stellung.
 2
 
-42
-
-171.100
 6.3 Motion
 Art. 135
 
@@ -2382,6 +2377,9 @@ Der Grosse Rat kann die Motion nach ihrer Entwicklung abschreiben. *
 
 …*
 
+42
+
+171.100
 Art. 136
 
 Antwort des Staatsrates
@@ -2413,15 +2411,18 @@ der Motion beschliesst, kann er ausnahmsweise die Ansicht einer Kommission einho
 angehört.
 2
 
+Falls die Motion bereits verwirklicht ist, kann der Staatsrat dem Grossen
+Rat deren Abschreibung vorschlagen. *
+3
+
 Art. 138
+
+Abgelehnte oder abgeschriebene Motion *
+
+Eine vom Grossen Rat abgelehnte oder abgeschriebene Motion wird vom
+Register gestrichen. *
 1
 
-Abgelehnte Motion
-
-Eine vom Grossen Rat abgelehnte Motion wird vom Register gestrichen.
-43
-
-171.100
 Art. 139
 
 Angenommene Motion - Verwirklichung
@@ -2434,6 +2435,9 @@ Gesuch hin kann der Grosse Rat diese Frist um höchstens 18 Monate verlängern. 
 Motion einer Kommission anvertrauen. *
 2
 
+43
+
+171.100
 Die Motion ist verwirklicht, sobald der Staatsrat, gegebenenfalls die Kommission, einen Bericht oder einen Entwurf unterbreitet. Anlässlich der Behandlung dieser letzteren beschliesst der Grosse Rat, ob die Motion
 abzuschreiben oder mit einem neuen Auftrag an den Staatsrat oder an die
 Kommission zu überweisen ist.
@@ -2450,24 +2454,20 @@ Postulat anwendbar.
 
 6.5 Interpellation
 Art. 141
-Die Interpellation wird innerhalb von sechs Monaten nach ihrer Hinterlegung durch den Urheber mündlich begründet. *
+Die Interpellation wird innerhalb von sechs Monaten nach ihrer Einreichung im Grossen Rat behandelt. *
 1
 
-Der Staatsrat antwortet mündlich und kurz am gleichen Tag oder in der
-folgenden Session; der Interpellant hat darauf das Recht, sich befriedigt
-oder nicht befriedigt zu erklären; seine Redezeit ist auf drei Minuten beschränkt.
+Der Staatsrat beantwortet sie schriftlich. Die Antwort wird dem Grossen
+Rat mit den Sessionsunterlagen übermittelt. *
 2
 
-Der Staatsrat kann seiner Antwort einen Text beifügen, der an alle Abgeordnete verteilt wird.
+Der Urheber kann das Wort nur ergreifen, um vom Staatsrat Präzisierun gen zu verlangen; seine Redezeit ist auf drei Minuten beschränkt. *
 3
 
 4
 
-44
-
 Eine Diskussion findet nur statt, wenn es der Grosse Rat beschliesst.
 
-171.100
 6.6 Resolution
 Art. 142
 Der Resolutionsvorschlag wird innerhalb von sechs Monaten nach seiner
@@ -2479,8 +2479,11 @@ Wird die Resolution bekämpft, wird die allgemeine Diskussion für alle Abgeordn
 
 3
 
+44
+
 Danach wird die Resolution der Abstimmung unterbreitet.
 
+171.100
 6.7 Schriftliche Anfrage
 Art. 143
 
@@ -2517,13 +2520,17 @@ Die Fragen werden vor Sitzungsbeginn den Abgeordneten ausgeteilt und
 nicht mündlich vorgetragen.
 3
 
-Der Vertreter des Staatsrates antwortet kurz. Auf Fragen zum gleichen
-Thema kann eine globale Antwort abgegeben werden. *
+Alle Abgeordneten erhalten die schriftliche Antwort des Staatsrates in
+elektronischer Form spätestens am letzten Sessionstag um 11 Uhr. Der
+Vertreter des Staatsrates antwortet kurz darauf. Auf Fragen zum gleichen
+Thema kann eine globale Antwort gegeben werden. *
 4
 
+Die Diskussion wird nicht eröffnet, aber der Fragesteller hat das Recht,
+einmal kurz das Wort zu ergreifen, um infolge der Antwort des Vertreters
+des Staatsrates und falls die Informationen als unbefriedigend erachtet
+werden, materielle Berichtigungen anzubringen. *
 5
-
-Die Diskussion wird nicht eröffnet.
 
 Das Büro des Grossen Rates ist beauftragt, eine ausgewogene Behandlung der Fragen zu organisieren.
 6
@@ -2614,15 +2621,7 @@ Es wird anstelle der aufgehobenen Bestimmungen und der sich in Kraft
 befindlichen Gesetzgebung angewandt.
 2
 
-Art. 151
-
-Übergangsbestimmung
-
-Die zum Zeitpunkt des Inkrafttretens dieses Reglements amtierenden
-Oberaufsichts- und Spezialkommissionen bleiben bis zum Ablauf ihres
-Mandats im Amt.
-1
-
+Art. 151 * …
 Art. 152
 1
 
@@ -4000,9 +3999,49 @@ Inkrafttreten
 
 11.09.2015
 13.06.2019
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
 
 01.11.2015
 13.06.2019
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
 
 Element
 Art. 84 Abs. 3
@@ -4032,6 +4071,26 @@ Art. A2-1 Abs. 1,
 e), 1.
 Art. A2-1 Abs. 1, f)
 Art. 129 Abs. 1
+Ingress
+Art. 5
+Art. 18 Abs. 6
+Art. 28 Abs. 2
+Art. 30 Abs. 4
+Art. 43 Abs. 1
+Art. 43 Abs. 2, a)
+Art. 67 Abs. 1
+Art. 74 Abs. 1
+Art. 82 Abs. 1
+Art. 82 Abs. 2, a)
+Art. 137 Abs. 3
+Art. 138
+Art. 138 Abs. 1
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 141 Abs. 3
+Art. 144 Abs. 4
+Art. 144 Abs. 5
+Art. 151
 
 Änderung
 geändert
@@ -4087,9 +4146,49 @@ BO/Abl. 41/2015
 
 eingefügt
 geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 BO/Abl. 41/2015
 RO/AGS 2019-058
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
 
 55
 
@@ -4108,15 +4207,20 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Ingress
 Art. 3
 
+12.11.2020
 11.02.2009
 
+12.11.2020
 01.01.2011
 
+geändert
 aufgehoben
 
 Art. 4
+Art. 5
 Art. 6 Abs. 1
 Art. 7 Abs. 1
 Art. 7 Abs. 1
@@ -4154,17 +4258,16 @@ Art. 17 Abs. 3, g)
 Art. 17 Abs. 3, h)
 Art. 18 Abs. 1
 Art. 18 Abs. 4
+Art. 18 Abs. 6
 Art. 20 Abs. 1, b)
 Art. 20 Abs. 1, d)
 Art. 24 Abs. 4
 Art. 25 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 3
-Art. 26 Abs. 1
-Art. 28 Abs. 1
-Art. 28 Abs. 3
 
 11.09.2015
+12.11.2020
 11.09.2015
 09.10.2008
 11.09.2015
@@ -4202,17 +4305,16 @@ Art. 28 Abs. 3
 11.09.2015
 11.09.2015
 11.09.2015
+12.11.2020
 09.10.2008
 11.09.2015
 11.09.2015
 09.10.2008
 11.09.2015
-09.10.2008
-11.09.2015
-09.10.2008
 09.10.2008
 
 01.11.2015
+12.11.2020
 01.11.2015
 01.03.2009
 01.11.2015
@@ -4250,16 +4352,15 @@ Art. 28 Abs. 3
 01.11.2015
 01.03.2017
 01.11.2015
+12.11.2020
 01.03.2009
 01.11.2015
 01.11.2015
 01.03.2009
 01.11.2015
-01.03.2009
-01.11.2015
-01.03.2009
 01.03.2009
 
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -4305,17 +4406,17 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 56
 
 Quelle Publikation
 RO/AGS 2001 f 216 | d
 221
+RO/AGS 2020-115
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
@@ -4353,20 +4454,23 @@ BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
 BO/Abl. 8/2009
 
 171.100
 Element
+Art. 26 Abs. 1
+Art. 28 Abs. 1
+Art. 28 Abs. 2
+Art. 28 Abs. 3
 Art. 29 Abs. 1
 Art. 30 Abs. 3
+Art. 30 Abs. 4
 Art. 33 Abs. 2
 Art. 34 Abs. 1
 Art. 34 Abs. 3
@@ -4379,6 +4483,8 @@ Art. 38 Abs. 4, a)
 Art. 38 Abs. 4, b)
 Art. 38 Abs. 5
 Art. 42 Abs. 2
+Art. 43 Abs. 1
+Art. 43 Abs. 2, a)
 Art. 43 Abs. 2, a)
 Art. 44 Abs. 2, c)
 Art. 44 Abs. 3
@@ -4414,28 +4520,15 @@ Art. 59 Abs. 1, h)
 Art. 59 Abs. 1, i)
 Art. 59 Abs. 2
 Art. 63 Abs. 1
-Art. 65 Abs. 1, b)
-Art. 65 Abs. 1, d)
-Art. 68 Abs. 1
-Art. 69 Abs. 1
-Art. 69 Abs. 1, a)
-Art. 69 Abs. 1, b)
-Art. 69 Abs. 1, c)
 
 Beschluss
 11.09.2015
-11.09.2015
-11.09.2015
 09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
+12.11.2020
 09.10.2008
 11.09.2015
 11.09.2015
-11.09.2015
-11.09.2015
-11.09.2015
+12.11.2020
 11.09.2015
 09.10.2008
 09.10.2008
@@ -4444,29 +4537,17 @@ Beschluss
 09.10.2008
 11.09.2015
 11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
 11.09.2015
 11.09.2015
 11.09.2015
 11.09.2015
+12.11.2020
 09.10.2008
-11.09.2015
-11.09.2015
+12.11.2020
 09.10.2008
-11.09.2015
+09.10.2008
+09.10.2008
+09.10.2008
 11.09.2015
 11.09.2015
 09.10.2008
@@ -4476,24 +4557,36 @@ Beschluss
 09.10.2008
 09.10.2008
 09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+11.09.2015
+09.10.2008
+09.10.2008
+09.10.2008
+11.09.2015
+11.09.2015
+11.09.2015
+11.09.2015
+09.10.2008
+11.09.2015
+11.09.2015
+09.10.2008
+11.09.2015
+11.09.2015
+11.09.2015
 09.10.2008
 09.10.2008
 09.10.2008
 
 Inkrafttreten
 01.11.2015
-01.11.2015
-01.11.2015
 01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
+12.11.2020
 01.03.2009
 01.11.2015
 01.11.2015
-01.11.2015
-01.11.2015
-01.11.2015
+12.11.2020
 01.11.2015
 01.03.2009
 01.03.2009
@@ -4502,29 +4595,17 @@ Inkrafttreten
 01.03.2009
 01.11.2015
 01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
 01.11.2015
 01.11.2015
 01.11.2015
 01.11.2015
+12.11.2020
 01.03.2009
-01.11.2015
-01.11.2015
+12.11.2020
 01.03.2009
-01.11.2015
+01.03.2009
+01.03.2009
+01.03.2009
 01.11.2015
 01.11.2015
 01.03.2009
@@ -4534,12 +4615,35 @@ Inkrafttreten
 01.03.2009
 01.03.2009
 01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.11.2015
+01.03.2009
+01.03.2009
+01.03.2009
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.03.2009
+01.11.2015
+01.11.2015
+01.03.2009
+01.11.2015
+01.11.2015
+01.11.2015
 01.03.2009
 01.03.2009
 01.03.2009
 
 Änderung
 geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -4557,33 +4661,26 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 geändert
-aufgehoben
 geändert
 geändert
 geändert
-aufgehoben
 geändert
-aufgehoben
 geändert
+eingefügt
 geändert
 aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -4595,21 +4692,17 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
 
 Quelle Publikation
 BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4618,29 +4711,17 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
-BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
@@ -4650,6 +4731,24 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4658,6 +4757,14 @@ BO/Abl. 8/2009
 
 171.100
 Element
+Art. 65 Abs. 1, b)
+Art. 65 Abs. 1, d)
+Art. 67 Abs. 1
+Art. 68 Abs. 1
+Art. 69 Abs. 1
+Art. 69 Abs. 1, a)
+Art. 69 Abs. 1, b)
+Art. 69 Abs. 1, c)
 Art. 70 Abs. 2
 Art. 71
 Art. 71 Abs. 1
@@ -4670,6 +4777,7 @@ Art. 73 Abs. 4
 Art. 73 Abs. 5
 Art. 73a
 Art. 73a Abs. 2
+Art. 74 Abs. 1
 Art. 74 Abs. 1
 Art. 74 Abs. 2
 Art. 74 Abs. 2
@@ -4687,6 +4795,8 @@ Art. 78 Abs. 4
 Art. 79 Abs. 4
 Art. 79 Abs. 5
 Art. 82 Abs. 1
+Art. 82 Abs. 1
+Art. 82 Abs. 2, a)
 Art. 82 Abs. 2, a)
 Art. 82 Abs. 2, b)
 Art. 84 Abs. 2
@@ -4703,22 +4813,19 @@ Art. 90 Abs. 3
 Art. 92
 Art. 101 Abs. 1
 Art. 101 Abs. 3
-Titel 4.2.5
-Art. 103 Abs. 1
-Art. 103 Abs. 2
-Art. 105 Abs. 1
-Art. 105 Abs. 2
-Art. 106 Abs. 1
-Art. 106 Abs. 2
-Art. 106 Abs. 2
-Art. 108 Abs. 1
-Art. 110 Abs. 2
-Art. 110 Abs. 2
 
 58
 
 Beschluss
 09.10.2008
+09.10.2008
+12.11.2020
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
 11.09.2015
 09.10.2008
 09.10.2008
@@ -4731,6 +4838,7 @@ Beschluss
 09.10.2008
 11.09.2015
 09.10.2008
+12.11.2020
 09.10.2008
 11.09.2015
 09.10.2008
@@ -4747,36 +4855,35 @@ Beschluss
 11.09.2015
 11.09.2015
 09.10.2008
+12.11.2020
+09.10.2008
+12.11.2020
+09.10.2008
+09.10.2008
+11.09.2015
+11.09.2015
+09.10.2008
+09.10.2008
 09.10.2008
 09.10.2008
 09.10.2008
 11.09.2015
 11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-11.09.2015
-11.09.2015
 11.09.2015
 09.10.2008
 11.09.2015
 09.10.2008
-11.09.2015
-09.10.2008
-11.09.2015
-09.10.2008
-09.10.2008
-11.09.2015
-09.10.2008
-11.09.2015
-09.10.2008
-09.10.2008
-11.09.2015
 
 Inkrafttreten
 01.03.2009
+01.03.2009
+12.11.2020
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
 01.11.2015
 01.03.2009
 01.03.2009
@@ -4789,6 +4896,7 @@ Inkrafttreten
 01.03.2009
 01.11.2015
 01.03.2009
+12.11.2020
 01.03.2009
 01.11.2015
 01.03.2009
@@ -4805,35 +4913,34 @@ Inkrafttreten
 01.11.2015
 01.11.2015
 01.03.2009
+12.11.2020
+01.03.2009
+12.11.2020
+01.03.2009
+01.03.2009
+01.11.2015
+01.11.2015
+01.03.2009
+01.03.2009
 01.03.2009
 01.03.2009
 01.03.2009
 01.11.2015
 01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.11.2015
-01.11.2015
 01.11.2015
 01.03.2009
 01.11.2015
 01.03.2009
-01.11.2015
-01.03.2009
-01.11.2015
-01.03.2009
-01.03.2009
-01.11.2015
-01.03.2009
-01.11.2015
-01.03.2009
-01.03.2009
-01.11.2015
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 Titel geändert
 geändert
@@ -4849,6 +4956,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
@@ -4862,6 +4970,8 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -4879,20 +4989,17 @@ aufgehoben
 Titel geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Quelle Publikation
 BO/Abl. 8/2009
+BO/Abl. 8/2009
+RO/AGS 2020-115
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4905,6 +5012,7 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
@@ -4921,36 +5029,38 @@ BO/Abl. 14/2011
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
+RO/AGS 2020-115
+BO/Abl. 8/2009
+RO/AGS 2020-115
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
 
 171.100
 Element
+Titel 4.2.5
+Art. 103 Abs. 1
+Art. 103 Abs. 2
+Art. 105 Abs. 1
+Art. 105 Abs. 2
+Art. 106 Abs. 1
+Art. 106 Abs. 2
+Art. 106 Abs. 2
+Art. 108 Abs. 1
+Art. 110 Abs. 2
+Art. 110 Abs. 2
 Art. 110 Abs. 3
 Art. 110 Abs. 3
 Art. 110 Abs. 4
@@ -4996,19 +5106,19 @@ Art. 135 Abs. 4
 Art. 136 Abs. 2
 Art. 136 Abs. 2bis
 Art. 136 Abs. 3
-Art. 139 Abs. 2
-Art. 139 Abs. 4
-Art. 141 Abs. 1
-Art. 142 Abs. 1
-Art. 142 Abs. 2
-Art. 143 Abs. 1
-Art. 143 Abs. 2
-Art. 144 Abs. 2
-Art. 144 Abs. 4
-Art. A1-1 Abs. 1,
-a), 4.
 
 Beschluss
+11.09.2015
+09.10.2008
+11.09.2015
+09.10.2008
+09.10.2008
+11.09.2015
+09.10.2008
+11.09.2015
+09.10.2008
+09.10.2008
+11.09.2015
 09.10.2008
 11.09.2015
 09.10.2008
@@ -5054,18 +5164,19 @@ Beschluss
 09.10.2008
 11.09.2015
 09.10.2008
-11.09.2015
-11.09.2015
-09.10.2008
-09.10.2008
-11.09.2015
-09.10.2008
-09.10.2008
-11.09.2015
-11.09.2015
-11.02.2009
 
 Inkrafttreten
+01.11.2015
+01.03.2009
+01.11.2015
+01.03.2009
+01.03.2009
+01.11.2015
+01.03.2009
+01.11.2015
+01.03.2009
+01.03.2009
+01.11.2015
 01.03.2009
 01.11.2015
 01.03.2009
@@ -5111,19 +5222,20 @@ Inkrafttreten
 01.03.2009
 01.11.2015
 01.03.2009
-01.11.2015
-01.11.2015
-01.03.2009
-01.03.2009
-01.11.2015
-01.03.2009
-01.03.2009
-01.11.2015
-01.11.2015
-23.03.2009
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 aufgehoben
 eingefügt
 geändert
@@ -5168,18 +5280,19 @@ aufgehoben
 geändert
 eingefügt
 aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 
 Quelle Publikation
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
@@ -5225,21 +5338,31 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 13/2009
 
 59
 
 171.100
 Element
+Art. 137 Abs. 3
+Art. 138
+Art. 138 Abs. 1
+Art. 139 Abs. 2
+Art. 139 Abs. 4
+Art. 141 Abs. 1
+Art. 141 Abs. 1
+Art. 141 Abs. 2
+Art. 141 Abs. 3
+Art. 142 Abs. 1
+Art. 142 Abs. 2
+Art. 143 Abs. 1
+Art. 143 Abs. 2
+Art. 144 Abs. 2
+Art. 144 Abs. 4
+Art. 144 Abs. 4
+Art. 144 Abs. 5
+Art. 151
+Art. A1-1 Abs. 1,
+a), 4.
 Art. A1-1 Abs. 1,
 a), 4.
 Art. A1-1 Abs. 1,
@@ -5271,15 +5394,95 @@ Art. A2-1 Abs. 1, f)
 60
 
 Beschluss
-14.06.2012
+12.11.2020
+12.11.2020
+12.11.2020
+11.09.2015
+11.09.2015
+09.10.2008
+12.11.2020
+12.11.2020
+12.11.2020
+09.10.2008
+11.09.2015
+09.10.2008
+09.10.2008
+11.09.2015
+11.09.2015
+12.11.2020
+12.11.2020
+12.11.2020
+11.02.2009
 
 Inkrafttreten
-25.03.2013
+12.11.2020
+12.11.2020
+12.11.2020
+01.11.2015
+01.11.2015
+01.03.2009
+12.11.2020
+12.11.2020
+12.11.2020
+01.03.2009
+01.11.2015
+01.03.2009
+01.03.2009
+01.11.2015
+01.11.2015
+12.11.2020
+12.11.2020
+12.11.2020
+23.03.2009
 
 Änderung
+eingefügt
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 geändert
 
 Quelle Publikation
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+BO/Abl. 13/2009
+
+14.06.2012
+
+25.03.2013
+
+geändert
+
 BO/Abl. 9/2013
 
 11.02.2009

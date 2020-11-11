@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2019-06-13"
-source: "https://www.lexfind.ch/tolv/95920/fr"
+version: "2020-11-12"
+source: "https://www.lexfind.ch/tolv/192046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "pdf"
 ---
@@ -14,14 +14,13 @@ format: "pdf"
 Règlement
 du Grand Conseil
 (RGC)
-du 13.09.2001 (état 13.06.2019)
+du 13.09.2001 (état 12.11.2020)
 
 Le Grand Conseil du canton du Valais
-vu les initiatives parlementaires qui ont vu l'aboutissement de la modification constitutionnelle le 24 septembre 2000 et de la loi sur l'organisation des
-Conseils et les rapports entre les pouvoirs (LOCRP) le 28 juin 2001;
-le Conseil d'Etat entendu;
-sur la proposition de sa commission,
-décide:
+vu l'article 2 alinéa 1 de la loi sur l'organisation des Conseils et les rapports
+entre les pouvoirs du 28 mars 1996 (LOCRP);
+sur la proposition de sa commission, *
+ordonne:
 
 1 Dispositions générales
 Art. 1
@@ -63,15 +62,9 @@ Art. 4 *
 
 …
 
-Art. 5
+Art. 5 *
 
-Documentation de base
-
-La documentation de base renferme au moins un exemplaire de la Constitution cantonale, de la loi sur l'organisation des Conseils et les rapports
-entre les pouvoirs du 28 mars 1996, du règlement du Grand Conseil, de la
-loi sur les élections et les votations et de la loi sur la gestion et le contrôle
-administratifs et financiers du canton.
-1
+…
 
 Art. 6
 
@@ -95,19 +88,19 @@ a)
 b)
 c)
 
-2
-
 une indemnité de présence;
 une indemnité de déplacement;
 une indemnité supplémentaire pour des fonctions, des tâches particulières ou pour d'autres frais.
 
-171.100
 Lors de l'année précédant le renouvellement des autorités cantonales, le
 Grand Conseil fixe avant le vote du budget de l'année suivante, pour la durée de la législature suivante, les indemnités dues aux députés et aux
 groupes politiques. Il se prononce sur la base d'une proposition du bureau,
 qui en informe le Conseil d'Etat. *
 2
 
+2
+
+171.100
 Art. 8
 
 Frais de commissions
@@ -158,9 +151,6 @@ séance, cette liste est retirée. *
 Sans excuse justifiée et approuvée par la présidence, le député ne figurant pas sur la liste des présences n'a pas droit à son indemnité. *
 3
 
-3
-
-171.100
 Les députés ont l'obligation d'annoncer à la présidence les absences
 d'une durée supérieure à trois mois. *
 4
@@ -170,6 +160,9 @@ Le Grand Conseil ne peut délibérer que si la majorité absolue de ses
 membres sont présents (art. 47 al. 1 Cst. cant.).
 1
 
+3
+
+171.100
 Le président procède au contrôle du quorum lorsque sa vérification est
 demandée.
 2
@@ -212,16 +205,16 @@ sur le site officiel du canton du Valais. *
 
 Art. 14 *
 
+…
+
+2.3 … *
+Art. 15 *
+
 4
 
 …
 
 171.100
-2.3 … *
-Art. 15 *
-
-…
-
 3 Organisation du Grand Conseil
 3.1 Organes de direction
 3.1.1 Présidence
@@ -257,6 +250,7 @@ e)
 f)
 g)
 h)
+i)
 
 il dirige les débats, ouvre et clôt les séances, vérifie que le quorum
 est atteint;
@@ -270,19 +264,16 @@ il signe avec le chef du service parlementaire tous les actes qui
 il reçoit les correspondances et pétitions adressées au Grand Conseil
 et les transmet pour traitement;
 il représente le Grand Conseil;
-
-5
-
-171.100
-i)
-
 il signe tous les engagements des organes de direction du Grand
 Conseil.
 
 En cas de nécessité, le président peut déléguer la préparation d'une affaire à un autre organe du Grand Conseil. *
 2
 
-a) *
+a) * …
+5
+
+171.100
 b) *
 c) *
 d) *
@@ -292,7 +283,6 @@ g) *
 h) *
 3
 
-…
 …
 …
 …
@@ -333,9 +323,6 @@ En cas d'empêchement, les présidents des groupes politiques sont en
 principe remplacés par leur vice-président.
 2
 
-6
-
-171.100
 Le président invite le président du Conseil d'Etat ainsi que le chancelier
 d'Etat à assister aux séances pour l'organisation des sessions et pour les
 affaires qui touchent aux deux pouvoirs avec voix consultative.
@@ -346,11 +333,15 @@ présidents de commission peuvent être invités à participer aux séances
 avec voix consultative. *
 4
 
+6
+
+171.100
 Le procès-verbal de la séance est adressé à la présidence du Conseil
 d'Etat.
 5
 
-Le procès-verbal peut également être consulté par chaque député au service parlementaire.
+Le procès-verbal peut également être consulté par chaque député au Service parlementaire. En outre, un procès-verbal décisionnel est publié sur le
+site internet du Parlement. *
 6
 
 Art. 19
@@ -493,22 +484,23 @@ règlement en la matière, au service parlementaire.
 2
 
 Art. 28
-1
 
 Rapporteur
 
+1
+
 La commission désigne elle-même son rapporteur. *
 
-La commission peut décider que le président remplit également la fonction
-de rapporteur.
 2
+
+…*
+
+Les commissions de haute surveillance peuvent nommer deux rapporteurs de langue maternelle différente. *
+3
 
 9
 
 171.100
-Les commissions de haute surveillance peuvent nommer deux rapporteurs de langue maternelle différente. *
-3
-
 Art. 29
 
 Convocation
@@ -538,6 +530,9 @@ Les commissions ne fixent pas de séances ordinaires durant les sessions.
 Elles peuvent toutefois se réunir pour examiner les amendements déposés
 si l'objet doit être traité au cours de cette même session. *
 3
+
+En cas de force majeure, une séance en non présentiel peut être organisée. *
+4
 
 Art. 31
 
@@ -751,15 +746,16 @@ Art. 43
 Commission de justice
 
 La commission de justice, composée de 13 membres, contrôle, dans le
-cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle prépare l'élection des autorités judiciaires et du Ministère
-public, les groupes politiques non représentés entendus.
+cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle soumet au Grand Conseil, après rapport du Conseil de
+la magistrature, ses propositions quant à l'élection des juges cantonaux et
+des procureurs membres du Bureau du Ministère public. *
 1
 
 2
 
 La commission de justice examine et préavise en outre:
 
-a) * les rapports des autorités judiciaires et du Ministère public;
+a) * les rapports du Conseil de la magistrature;
 b)
 les recours en grâce et les demandes de naturalisation conformément
 aux législations y relatives;
@@ -1216,13 +1212,13 @@ Les députés et les députés-suppléants absents font le serment ou la promess
 4
 
 Art. 67
-
-Carte de légitimation
-
-Chaque député assermenté reçoit une carte de légitimation qu'il doit restituer à la fin de son mandat s'il démissionne en cours de législature.
 1
 
 22
+
+Carte de légitimation
+
+Chaque député assermenté reçoit une carte de légitimation. *
 
 171.100
 4.1.2 Sessions ordinaires ou extraordinaires
@@ -1341,8 +1337,8 @@ Art. 74
 
 Ordre du jour
 
-A la clôture de chaque séance, l'ordre du jour de la séance suivante est
-affiché et publié sur le site officiel du canton du Valais. *
+L'ordre du jour des séances du Grand Conseil est publié sur le site officiel
+du canton du Valais. *
 1
 
 L'assemblée ne traite à chaque séance que les objets figurant à son ordre
@@ -1516,14 +1512,14 @@ Temps de parole
 
 Le temps de parole des présidents et des rapporteurs de commissions et
 des membres du Conseil d'Etat n'est pas limité. En règle générale, il ne doit
-pas excéder 20 minutes. *
+pas excéder 15 minutes. *
 1
 
 2
 
 Pour le surplus, le temps de parole est au plus de:
 
-a) * dix minutes pour les porte-parole des groupes dans les débats d'entrée en matière;
+a) * huit minutes pour les porte-parole des groupes dans les débats d'entrée en matière;
 b) * …
 c)
 cinq minutes pour les autres interventions.
@@ -2447,15 +2443,18 @@ Si la motion est combattue, une discussion générale est ouverte à tous
 les députés. Avant de se prononcer sur l'acceptation ou le refus de la motion, le Grand Conseil peut requérir exceptionnellement l'avis d'une commission. Celle-ci entend l'auteur de la motion s'il n'en est pas membre.
 2
 
+Si la motion est déjà réalisée, le Conseil d’État peut proposer son classement au Grand Conseil. *
+3
+
 Art. 138
 1
 
-La motion rejetée par le Grand Conseil est rayée du registre.
+La motion rejetée ou classée par le Grand Conseil est rayée du registre. *
 
 Art. 139
 1
 
-Motion rejetée
+Motion rejetée ou classée *
 
 Motion acceptée - Réalisation
 
@@ -2484,16 +2483,16 @@ La procédure relative à la motion (art. 135 à 139) est applicable par analogi
 171.100
 6.5 Interpellation
 Art. 141
-L'interpellation est développée oralement par son auteur dans les six mois
-qui suivent son dépôt. *
+L'interpellation est traitée au Grand Conseil dans les six mois qui suivent
+son dépôt. *
 1
 
-Le Conseil d'Etat répond oralement et brièvement le même jour ou à la
-session suivante; l'interpellateur a ensuite le droit de déclarer s'il est satisfait ou non; son temps de parole est limité à trois minutes.
+Le Conseil d'Etat y répond par écrit. La réponse est transmise au Grand
+Conseil avec les documents de session. *
 2
 
-Le Conseil d'Etat peut adjoindre à sa réponse un texte distribué à tous les
-députés.
+Une prise de parole par l'auteur est possible uniquement pour demander
+des précisions au Conseil d'Etat, son temps de parole est limité à trois mi nutes. *
 3
 
 4
@@ -2549,12 +2548,16 @@ Les questions sont distribuées aux députés avant le début de la séance.
 Elles ne sont pas développées.
 3
 
-Le représentant du Conseil d'Etat y répond brièvement. Une réponse globale peut être donnée pour des questions portant sur un même sujet. *
+L'ensemble des députés reçoit la réponse écrite du Conseil d’Etat sous
+forme électronique au plus tard le dernier jour de la session à 11h00. Le représentant du Conseil d'Etat y répond brièvement. Une réponse globale
+peut être donnée pour des questions portant sur un même sujet. *
 4
 
+La discussion n'est pas ouverte, mais le dépositaire a le droit de prendre
+la parole, une seule fois et brièvement, pour des corrections matérielles à
+la suite de la réponse donnée par le représentant du Conseil d'Etat, si les
+informations ne sont pas jugées satisfaisantes. *
 5
-
-La discussion n'est pas ouverte.
 
 Le bureau du Grand Conseil est chargé d'organiser le traitement équitable
 des questions
@@ -2576,6 +2579,9 @@ Les pétitions visant un objet qui ne relève pas de la compétence du Grand
 Conseil sont transmises à l'autorité compétente en informant les pétitionnaires.
 2
 
+45
+
+171.100
 Art. 146
 
 Irrecevabilité
@@ -2588,9 +2594,6 @@ par le bureau qui en informe le Grand Conseil.
 Ces pétitions ne sont pas lues à l'assemblée mais peuvent être consultées par chaque député.
 2
 
-45
-
-171.100
 Art. 147
 
 Notification
@@ -2631,6 +2634,9 @@ conformément à la loi sur la responsabilité des collectivités publiques et d
 leurs agents.
 2
 
+46
+
+171.100
 8 Dispositions finales et transitoires
 Art. 150
 
@@ -2639,22 +2645,11 @@ Abrogation
 Le présent règlement abroge le règlement du Grand Conseil du 18 novembre 1996.
 1
 
-46
-
-171.100
 Il s'applique en lieu et place des dispositions qu'il abroge et auxquelles la
 législation en vigueur se réfère.
 2
 
-Art. 151
-
-Disposition transitoire
-
-Les commissions de haute surveillance et les commissions spéciales en
-fonction lors de l'entrée en vigueur du présent règlement le restent jusqu'à
-la fin de leur mandat.
-1
-
+Art. 151 * …
 Art. 152
 1
 
@@ -2697,12 +2692,11 @@ deuxième vice-président du Grand Conseil:
 une indemnité annuelle de 4'000 francs,
 2.
 une indemnité de 200 francs par demi-journée de session,
-3.
-une indemnité de 250 francs par représentation officielle, y compris les frais de chauffeur, mais pour un maximum de 500 francs
-par jour;
 47
 
 171.100
+3.
+
 d)
 e)
 f)
@@ -2720,6 +2714,8 @@ l)
 
 48
 
+une indemnité de 250 francs par représentation officielle, y compris les frais de chauffeur, mais pour un maximum de 500 francs
+par jour;
 Présidents de groupe:
 1. * une indemnité annuelle de 3'000 francs;
 bureau:
@@ -4045,9 +4041,49 @@ Art. 78
 
 11.09.2015
 13.06.2019
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
 
 01.11.2015
 13.06.2019
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
+12.11.2020
 
 Art. 79 al. 4
 Art. 79 al. 5
@@ -4078,6 +4114,26 @@ Art. A2-1 al. 1, e),
 1.
 Art. A2-1 al. 1, f)
 Art. 129 al. 1
+Préambule
+Art. 5
+Art. 18 al. 6
+Art. 28 al. 2
+Art. 30 al. 4
+Art. 43 al. 1
+Art. 43 al. 2, a)
+Art. 67 al. 1
+Art. 74 al. 1
+Art. 82 al. 1
+Art. 82 al. 2, a)
+Art. 137 al. 3
+Art. 138
+Art. 138 al. 1
+Art. 141 al. 1
+Art. 141 al. 2
+Art. 141 al. 3
+Art. 144 al. 4
+Art. 144 al. 5
+Art. 151
 
 révisé
 totalement
@@ -4116,9 +4172,49 @@ BO/Abl. 41/2015
 
 introduit
 modifié
+modifié
+abrogé
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 
 BO/Abl. 41/2015
 RO/AGS 2019-058
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
 
 BO/Abl. 41/2015
 BO/Abl. 41/2015
@@ -4165,13 +4261,17 @@ Entrée en
 vigueur
 01.05.2002
 
+Préambule
 Art. 3
 
+12.11.2020
 11.02.2009
 
+12.11.2020
 01.01.2011
 
 Art. 4
+Art. 5
 Art. 6 al. 1
 Art. 7 al. 1
 Art. 7 al. 1
@@ -4179,6 +4279,7 @@ Art. 7 al. 2
 Art. 11
 
 11.09.2015
+12.11.2020
 11.09.2015
 09.10.2008
 11.09.2015
@@ -4186,6 +4287,7 @@ Art. 11
 11.09.2015
 
 01.11.2015
+12.11.2020
 01.11.2015
 01.03.2009
 01.11.2015
@@ -4224,13 +4326,11 @@ Art. 17 al. 3, g)
 Art. 17 al. 3, h)
 Art. 18 al. 1
 Art. 18 al. 4
+Art. 18 al. 6
 Art. 20 al. 1, b)
 Art. 20 al. 1, d)
 Art. 24 al. 4
 Art. 25 al. 1
-Art. 25 al. 1
-Art. 25 al. 3
-Art. 26 al. 1
 
 09.10.2008
 09.10.2008
@@ -4264,13 +4364,11 @@ Art. 26 al. 1
 11.09.2015
 11.09.2015
 11.09.2015
+12.11.2020
 09.10.2008
 11.09.2015
 11.09.2015
 09.10.2008
-11.09.2015
-09.10.2008
-11.09.2015
 
 01.03.2009
 01.03.2009
@@ -4304,13 +4402,11 @@ Art. 26 al. 1
 01.11.2015
 01.03.2017
 01.11.2015
+12.11.2020
 01.03.2009
 01.11.2015
 01.11.2015
 01.03.2009
-01.11.2015
-01.03.2009
-01.11.2015
 
 56
 
@@ -4320,19 +4416,23 @@ Source publication
 
 première
 version
+modifié
 abrogé
 
 RO/AGS 2001 f 216 | d
 221
+RO/AGS 2020-115
 BO/Abl. 13/2009,
 26/2010
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 
+abrogé
 abrogé
 modifié
 modifié
@@ -4377,8 +4477,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
 
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4412,23 +4510,26 @@ BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 41/2015
 
 171.100
 Elément
 
 Décision
 
+Art. 25 al. 1
+Art. 25 al. 3
+Art. 26 al. 1
 Art. 28 al. 1
+Art. 28 al. 2
 Art. 28 al. 3
 Art. 29 al. 1
 Art. 30 al. 3
+Art. 30 al. 4
 Art. 33 al. 2
 Art. 34 al. 1
 Art. 34 al. 3
@@ -4441,6 +4542,8 @@ Art. 38 al. 4, a)
 Art. 38 al. 4, b)
 Art. 38 al. 5
 Art. 42 al. 2
+Art. 43 al. 1
+Art. 43 al. 2, a)
 Art. 43 al. 2, a)
 Art. 44 al. 2, c)
 Art. 44 al. 3
@@ -4473,29 +4576,16 @@ Art. 59 al. 1, e)
 Art. 59 al. 1, e)
 Art. 59 al. 1, g)
 Art. 59 al. 1, h)
-Art. 59 al. 1, i)
-Art. 59 al. 2
-Art. 63 al. 1
-Art. 65 al. 1, b)
-Art. 65 al. 1, d)
-Art. 68 al. 1
-Art. 69 al. 1
 
-09.10.2008
-09.10.2008
-11.09.2015
-11.09.2015
 11.09.2015
 09.10.2008
+11.09.2015
 09.10.2008
-09.10.2008
-09.10.2008
+12.11.2020
 09.10.2008
 11.09.2015
 11.09.2015
-11.09.2015
-11.09.2015
-11.09.2015
+12.11.2020
 11.09.2015
 09.10.2008
 09.10.2008
@@ -4504,29 +4594,17 @@ Art. 69 al. 1
 09.10.2008
 11.09.2015
 11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
 11.09.2015
 11.09.2015
 11.09.2015
 11.09.2015
+12.11.2020
 09.10.2008
-11.09.2015
-11.09.2015
+12.11.2020
 09.10.2008
-11.09.2015
+09.10.2008
+09.10.2008
+09.10.2008
 11.09.2015
 11.09.2015
 09.10.2008
@@ -4536,24 +4614,36 @@ Art. 69 al. 1
 09.10.2008
 09.10.2008
 09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+11.09.2015
+09.10.2008
+09.10.2008
+09.10.2008
+11.09.2015
+11.09.2015
+11.09.2015
+11.09.2015
+09.10.2008
+11.09.2015
+11.09.2015
+09.10.2008
+11.09.2015
+11.09.2015
+11.09.2015
 
 Entrée en
 vigueur
-01.03.2009
-01.03.2009
-01.11.2015
-01.11.2015
 01.11.2015
 01.03.2009
+01.11.2015
 01.03.2009
-01.03.2009
-01.03.2009
+12.11.2020
 01.03.2009
 01.11.2015
 01.11.2015
-01.11.2015
-01.11.2015
-01.11.2015
+12.11.2020
 01.11.2015
 01.03.2009
 01.03.2009
@@ -4562,29 +4652,17 @@ vigueur
 01.03.2009
 01.11.2015
 01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
 01.11.2015
 01.11.2015
 01.11.2015
 01.11.2015
+12.11.2020
 01.03.2009
-01.11.2015
-01.11.2015
+12.11.2020
 01.03.2009
-01.11.2015
+01.03.2009
+01.03.2009
+01.03.2009
 01.11.2015
 01.11.2015
 01.03.2009
@@ -4594,31 +4672,37 @@ vigueur
 01.03.2009
 01.03.2009
 01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.11.2015
+01.03.2009
+01.03.2009
+01.03.2009
+01.11.2015
+01.11.2015
+01.11.2015
+01.11.2015
+01.03.2009
+01.11.2015
+01.11.2015
+01.03.2009
+01.11.2015
+01.11.2015
+01.11.2015
 
 Modification
 
 Source publication
 
 modifié
-introduit
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
 abrogé
-abrogé
 introduit
 modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 introduit
 modifié
 modifié
@@ -4626,6 +4710,25 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 abrogé
@@ -4647,29 +4750,16 @@ modifié
 modifié
 abrogé
 abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
+BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4678,29 +4768,17 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
+RO/AGS 2020-115
 BO/Abl. 8/2009
-BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
@@ -4710,6 +4788,24 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
 
 57
 
@@ -4718,6 +4814,14 @@ Elément
 
 Décision
 
+Art. 59 al. 1, i)
+Art. 59 al. 2
+Art. 63 al. 1
+Art. 65 al. 1, b)
+Art. 65 al. 1, d)
+Art. 67 al. 1
+Art. 68 al. 1
+Art. 69 al. 1
 Art. 69 al. 1, a)
 Art. 69 al. 1, b)
 Art. 69 al. 1, c)
@@ -4734,6 +4838,7 @@ Art. 73 al. 5
 Art. 73a
 Art. 73a al. 2
 Art. 74 al. 1
+Art. 74 al. 1
 Art. 74 al. 2
 Art. 74 al. 2
 Art. 74 al. 3
@@ -4743,6 +4848,14 @@ Art. 75
 09.10.2008
 09.10.2008
 09.10.2008
+09.10.2008
+12.11.2020
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
 11.09.2015
 09.10.2008
 09.10.2008
@@ -4755,6 +4868,7 @@ Art. 75
 09.10.2008
 11.09.2015
 09.10.2008
+12.11.2020
 09.10.2008
 11.09.2015
 09.10.2008
@@ -4766,6 +4880,14 @@ vigueur
 01.03.2009
 01.03.2009
 01.03.2009
+01.03.2009
+12.11.2020
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
 01.11.2015
 01.03.2009
 01.03.2009
@@ -4778,6 +4900,7 @@ vigueur
 01.03.2009
 01.11.2015
 01.03.2009
+12.11.2020
 01.03.2009
 01.11.2015
 01.03.2009
@@ -4816,6 +4939,8 @@ Art. 78 al. 4
 Art. 79 al. 4
 Art. 79 al. 5
 Art. 82 al. 1
+Art. 82 al. 1
+Art. 82 al. 2, a)
 Art. 82 al. 2, a)
 Art. 82 al. 2, b)
 Art. 84 al. 2
@@ -4824,17 +4949,6 @@ Art. 84 al. 4
 Art. 86 al. 1
 Art. 86 al. 2
 Art. 89 al. 1
-Art. 89 al. 2
-Art. 89 al. 3
-Art. 90 al. 1
-Art. 90 al. 2
-Art. 90 al. 3
-Art. 92
-Art. 101 al. 1
-Art. 101 al. 3
-Titre 4.2.5
-Art. 103 al. 1
-Art. 103 al. 2
 
 09.10.2008
 09.10.2008
@@ -4842,25 +4956,16 @@ Art. 103 al. 2
 11.09.2015
 11.09.2015
 09.10.2008
+12.11.2020
 09.10.2008
-09.10.2008
-09.10.2008
-11.09.2015
-11.09.2015
-09.10.2008
-09.10.2008
-09.10.2008
+12.11.2020
 09.10.2008
 09.10.2008
 11.09.2015
 11.09.2015
-11.09.2015
 09.10.2008
-11.09.2015
 09.10.2008
-11.09.2015
 09.10.2008
-11.09.2015
 
 01.03.2009
 01.03.2009
@@ -4868,25 +4973,16 @@ Art. 103 al. 2
 01.11.2015
 01.11.2015
 01.03.2009
+12.11.2020
 01.03.2009
-01.03.2009
-01.03.2009
-01.11.2015
-01.11.2015
-01.03.2009
-01.03.2009
-01.03.2009
+12.11.2020
 01.03.2009
 01.03.2009
 01.11.2015
 01.11.2015
-01.11.2015
 01.03.2009
-01.11.2015
 01.03.2009
-01.11.2015
 01.03.2009
-01.11.2015
 
 58
 
@@ -4895,6 +4991,14 @@ Modification
 Source publication
 
 abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 abrogé
@@ -4912,6 +5016,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 abrogé
 révisé
 totalement
@@ -4931,21 +5036,12 @@ introduit
 introduit
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 abrogé
 modifié
 modifié
-abrogé
-titre modifié
 modifié
-introduit
 modifié
 modifié
 modifié
@@ -4954,6 +5050,14 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+BO/Abl. 8/2009
+RO/AGS 2020-115
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
@@ -4966,6 +5070,7 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
@@ -4982,31 +5087,33 @@ BO/Abl. 14/2011
 BO/Abl. 41/2015
 BO/Abl. 41/2015
 BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
+RO/AGS 2020-115
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
-BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
 BO/Abl. 8/2009
-BO/Abl. 41/2015
 
 171.100
 Elément
 
 Décision
 
+Art. 89 al. 2
+Art. 89 al. 3
+Art. 90 al. 1
+Art. 90 al. 2
+Art. 90 al. 3
+Art. 92
+Art. 101 al. 1
+Art. 101 al. 3
+Titre 4.2.5
+Art. 103 al. 1
+Art. 103 al. 2
 Art. 105 al. 1
 Art. 105 al. 2
 Art. 106 al. 1
@@ -5051,18 +5158,18 @@ Art. 131 al. 4, b)
 Art. 131 al. 4, c)
 Art. 131 al. 5
 Art. 131 al. 5, a)
-Art. 131 al. 5, b)
-Art. 131 al. 6
-Art. 135 al. 1
-Art. 135 al. 2
-Art. 135 al. 3
-Art. 135 al. 4
-Art. 136 al. 2
-Art. 136 al. 2bis
-Art. 136 al. 3
-Art. 139 al. 2
-Art. 139 al. 4
 
+09.10.2008
+09.10.2008
+11.09.2015
+11.09.2015
+11.09.2015
+09.10.2008
+11.09.2015
+09.10.2008
+11.09.2015
+09.10.2008
+11.09.2015
 09.10.2008
 09.10.2008
 11.09.2015
@@ -5107,20 +5214,20 @@ Art. 139 al. 4
 09.10.2008
 09.10.2008
 09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-09.10.2008
-11.09.2015
-09.10.2008
-11.09.2015
-11.09.2015
 
 Entrée en
 vigueur
+01.03.2009
+01.03.2009
+01.11.2015
+01.11.2015
+01.11.2015
+01.03.2009
+01.11.2015
+01.03.2009
+01.11.2015
+01.03.2009
+01.11.2015
 01.03.2009
 01.03.2009
 01.11.2015
@@ -5165,23 +5272,23 @@ vigueur
 01.03.2009
 01.03.2009
 01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.03.2009
-01.11.2015
-01.03.2009
-01.11.2015
-01.11.2015
 
 Modification
 
 Source publication
 
 modifié
+abrogé
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -5223,20 +5330,20 @@ modifié
 modifié
 modifié
 introduit
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-abrogé
 modifié
 introduit
 
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
@@ -5281,17 +5388,6 @@ BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 8/2009
-BO/Abl. 41/2015
-BO/Abl. 41/2015
 
 59
 
@@ -5300,13 +5396,33 @@ Elément
 
 Décision
 
+Art. 131 al. 5, b)
+Art. 131 al. 6
+Art. 135 al. 1
+Art. 135 al. 2
+Art. 135 al. 3
+Art. 135 al. 4
+Art. 136 al. 2
+Art. 136 al. 2bis
+Art. 136 al. 3
+Art. 137 al. 3
+Art. 138
+Art. 138 al. 1
+Art. 139 al. 2
+Art. 139 al. 4
 Art. 141 al. 1
+Art. 141 al. 1
+Art. 141 al. 2
+Art. 141 al. 3
 Art. 142 al. 1
 Art. 142 al. 2
 Art. 143 al. 1
 Art. 143 al. 2
 Art. 144 al. 2
 Art. 144 al. 4
+Art. 144 al. 4
+Art. 144 al. 5
+Art. 151
 Art. A1-1 al. 1, a),
 4.
 Art. A1-1 al. 1, a),
@@ -5341,24 +5457,78 @@ Source publication
 
 09.10.2008
 09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+09.10.2008
+11.09.2015
+09.10.2008
+12.11.2020
+12.11.2020
+12.11.2020
+11.09.2015
+11.09.2015
+09.10.2008
+12.11.2020
+12.11.2020
+12.11.2020
+09.10.2008
 11.09.2015
 09.10.2008
 09.10.2008
 11.09.2015
 11.09.2015
+12.11.2020
+12.11.2020
+12.11.2020
 11.02.2009
 
 Entrée en
 vigueur
 01.03.2009
 01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.03.2009
+01.11.2015
+01.03.2009
+12.11.2020
+12.11.2020
+12.11.2020
+01.11.2015
+01.11.2015
+01.03.2009
+12.11.2020
+12.11.2020
+12.11.2020
+01.03.2009
 01.11.2015
 01.03.2009
 01.03.2009
 01.11.2015
 01.11.2015
+12.11.2020
+12.11.2020
+12.11.2020
 23.03.2009
 
+introduit
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+abrogé
+introduit
+titre modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -5366,15 +5536,41 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
 modifié
 
 BO/Abl. 8/2009
 BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 8/2009
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+BO/Abl. 41/2015
+BO/Abl. 41/2015
+BO/Abl. 8/2009
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
+BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 8/2009
 BO/Abl. 8/2009
 BO/Abl. 41/2015
 BO/Abl. 41/2015
+RO/AGS 2020-115
+RO/AGS 2020-115
+RO/AGS 2020-115
 BO/Abl. 13/2009
 
 14.06.2012
