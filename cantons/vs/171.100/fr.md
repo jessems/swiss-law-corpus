@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "fr"
-version: "2019-06-13"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2541/show_as_json"
+version: "2020-11-12"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,17 +15,15 @@ Règlement<br>du Grand Conseil
 
 (RGC)
 
-du 13.09.2001 (état 13.06.2019)
+du 13.09.2001 (état 12.11.2020)
 
 Le Grand Conseil du canton du Valais
 
-vu les initiatives parlementaires qui ont vu l'aboutissement de la modification constitutionnelle le 24 septembre 2000 et de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs (LOCRP) le 28 juin 2001;
+vu l'article 2 alinéa 1 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
 
-le Conseil d'Etat entendu;
+sur la proposition de sa commission, \*
 
-sur la proposition de sa commission,
-
-décide:
+ordonne:
 
 # 1 Dispositions générales
 
@@ -51,9 +49,7 @@ décide:
 
 ###### Art. 4 \* …
 
-###### Art. 5 Documentation de base
-
-<sup>1</sup> La documentation de base renferme au moins un exemplaire de la Constitution cantonale, de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996, du règlement du Grand Conseil, de la loi sur les élections et les votations et de la loi sur la gestion et le contrôle administratifs et financiers du canton.
+###### Art. 5 \* …
 
 ###### Art. 6 Renseignements
 
@@ -195,7 +191,7 @@ décide:
 
 <sup>5</sup> Le procès-verbal de la séance est adressé à la présidence du Conseil d'Etat.
 
-<sup>6</sup> Le procès-verbal peut également être consulté par chaque député au service parlementaire.
+<sup>6</sup> Le procès-verbal peut également être consulté par chaque député au Service parlementaire. En outre, un procès-verbal décisionnel est publié sur le site internet du Parlement. \*
 
 ###### Art. 19 Organisation
 
@@ -274,7 +270,7 @@ décide:
 
 <sup>1</sup> La commission désigne elle-même son rapporteur. \*
 
-<sup>2</sup> La commission peut décider que le président remplit également la fonction de rapporteur.
+<sup>2</sup> … \*
 
 <sup>3</sup> Les commissions de haute surveillance peuvent nommer deux rapporteurs de langue maternelle différente. \*
 
@@ -291,6 +287,8 @@ décide:
 <sup>2</sup> Pour le surplus, les commissions de haute surveillance peuvent adopter leur propre règlement qu'elles soumettent à l'approbation du bureau.
 
 <sup>3</sup> Les commissions ne fixent pas de séances ordinaires durant les sessions. Elles peuvent toutefois se réunir pour examiner les amendements déposés si l'objet doit être traité au cours de cette même session. \*
+
+<sup>4</sup> En cas de force majeure, une séance en non présentiel peut être organisée. \*
 
 ###### Art. 31 Propositions des députés
 
@@ -392,11 +390,11 @@ décide:
 
 ###### Art. 43 Commission de justice
 
-<sup>1</sup> La commission de justice, composée de 13 membres, contrôle, dans le cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle prépare l'élection des autorités judiciaires et du Ministère public, les groupes politiques non représentés entendus.
+<sup>1</sup> La commission de justice, composée de 13 membres, contrôle, dans le cadre de la haute surveillance, la gestion des autorités judiciaires et du Ministère public. Elle soumet au Grand Conseil, après rapport du Conseil de la magistrature, ses propositions quant à l'élection des juges cantonaux et des procureurs membres du Bureau du Ministère public. \*
 
 <sup>2</sup> La commission de justice examine et préavise en outre:
 
-- a) \* les rapports des autorités judiciaires et du Ministère public;
+- a) \* les rapports du Conseil de la magistrature;
 - b) les recours en grâce et les demandes de naturalisation conformément aux législations y relatives;
 - c) les demandes de levée de l'immunité, les cas d'incompatibilité, d'inéligibilité, de récusation ou d'action en responsabilité relevant du Grand Conseil;
 - d) les affaires qui, de manière générale, touchent les droits politiques (élections, votations, validité des initiatives populaires, constitutionnalité des actes législatifs) et les contestations y relatives;
@@ -622,7 +620,7 @@ décide:
 
 ###### Art. 67 Carte de légitimation
 
-<sup>1</sup> Chaque député assermenté reçoit une carte de légitimation qu'il doit restituer à la fin de son mandat s'il démissionne en cours de législature.
+<sup>1</sup> Chaque député assermenté reçoit une carte de légitimation. \*
 
 ### 4.1.2 Sessions ordinaires ou extraordinaires
 
@@ -686,7 +684,7 @@ décide:
 
 ###### Art. 74 Ordre du jour
 
-<sup>1</sup> A la clôture de chaque séance, l'ordre du jour de la séance suivante est affiché et publié sur le site officiel du canton du Valais. \*
+<sup>1</sup> L'ordre du jour des séances du Grand Conseil est publié sur le site officiel du canton du Valais. \*
 
 <sup>2</sup> L'assemblée ne traite à chaque séance que les objets figurant à son ordre du jour. Il ne peut être dérogé à cette règle que par une décision expresse du Grand Conseil au sens de l'article 64 alinéa 2 LOCRP ou pour recevoir une communication de la présidence ou du Conseil d'Etat. \*
 
@@ -769,11 +767,11 @@ décide:
 
 ###### Art. 82 Temps de parole
 
-<sup>1</sup> Le temps de parole des présidents et des rapporteurs de commissions et des membres du Conseil d'Etat n'est pas limité. En règle générale, il ne doit pas excéder 20 minutes. \*
+<sup>1</sup> Le temps de parole des présidents et des rapporteurs de commissions et des membres du Conseil d'Etat n'est pas limité. En règle générale, il ne doit pas excéder 15 minutes. \*
 
 <sup>2</sup> Pour le surplus, le temps de parole est au plus de:
 
-- a) \* dix minutes pour les porte-parole des groupes dans les débats d'entrée en matière;
+- a) \* huit minutes pour les porte-parole des groupes dans les débats d'entrée en matière;
 - b) \* …
 - c) cinq minutes pour les autres interventions.
 
@@ -1223,9 +1221,11 @@ décide:
 
 <sup>2</sup> Si la motion est combattue, une discussion générale est ouverte à tous les députés. Avant de se prononcer sur l'acceptation ou le refus de la motion, le Grand Conseil peut requérir exceptionnellement l'avis d'une commission. Celle-ci entend l'auteur de la motion s'il n'en est pas membre.
 
-###### Art. 138 Motion rejetée
+<sup>3</sup> Si la motion est déjà réalisée, le Conseil d’État peut proposer son classement au Grand Conseil. \*
 
-<sup>1</sup> La motion rejetée par le Grand Conseil est rayée du registre.
+###### Art. 138 Motion rejetée ou classée \*
+
+<sup>1</sup> La motion rejetée ou classée par le Grand Conseil est rayée du registre. \*
 
 ###### Art. 139 Motion acceptée - Réalisation
 
@@ -1247,11 +1247,11 @@ décide:
 
 ###### Art. 141
 
-<sup>1</sup> L'interpellation est développée oralement par son auteur dans les six mois qui suivent son dépôt. \*
+<sup>1</sup> L'interpellation est traitée au Grand Conseil dans les six mois qui suivent son dépôt. \*
 
-<sup>2</sup> Le Conseil d'Etat répond oralement et brièvement le même jour ou à la session suivante; l'interpellateur a ensuite le droit de déclarer s'il est satisfait ou non; son temps de parole est limité à trois minutes.
+<sup>2</sup> Le Conseil d'Etat y répond par écrit. La réponse est transmise au Grand Conseil avec les documents de session. \*
 
-<sup>3</sup> Le Conseil d'Etat peut adjoindre à sa réponse un texte distribué à tous les députés.
+<sup>3</sup> Une prise de parole par l'auteur est possible uniquement pour demander des précisions au Conseil d'Etat, son temps de parole est limité à trois minutes. \*
 
 <sup>4</sup> Un débat n'a lieu que si le Grand Conseil le décide.
 
@@ -1283,9 +1283,9 @@ décide:
 
 <sup>3</sup> Les questions sont distribuées aux députés avant le début de la séance. Elles ne sont pas développées.
 
-<sup>4</sup> Le représentant du Conseil d'Etat y répond brièvement. Une réponse globale peut être donnée pour des questions portant sur un même sujet. \*
+<sup>4</sup> L'ensemble des députés reçoit la réponse écrite du Conseil d’Etat sous forme électronique au plus tard le dernier jour de la session à 11h00. Le représentant du Conseil d'Etat y répond brièvement. Une réponse globale peut être donnée pour des questions portant sur un même sujet. \*
 
-<sup>5</sup> La discussion n'est pas ouverte.
+<sup>5</sup> La discussion n'est pas ouverte, mais le dépositaire a le droit de prendre la parole, une seule fois et brièvement, pour des corrections matérielles à la suite de la réponse donnée par le représentant du Conseil d'Etat, si les informations ne sont pas jugées satisfaisantes. \*
 
 <sup>6</sup> Le bureau du Grand Conseil est chargé d'organiser le traitement équitable des questions
 
@@ -1337,9 +1337,7 @@ décide:
 
 <sup>2</sup> Il s'applique en lieu et place des dispositions qu'il abroge et auxquelles la législation en vigueur se réfère.
 
-###### Art. 151 Disposition transitoire
-
-<sup>1</sup> Les commissions de haute surveillance et les commissions spéciales en fonction lors de l'entrée en vigueur du présent règlement le restent jusqu'à la fin de leur mandat.
+###### Art. 151 \* …
 
 ###### Art. 152 Entrée en vigueur
 
@@ -1647,14 +1645,36 @@ RCV RO/AGS 2001 f 216 | d 221
 | 11.09.2015 | 01.11.2015 | Art. A2-1 al. 1, e), 1. | modifié | BO/Abl. 41/2015 |
 | 11.09.2015 | 01.11.2015 | Art. A2-1 al. 1, f) | introduit | BO/Abl. 41/2015 |
 | 13.06.2019 | 13.06.2019 | Art. 129 al. 1 | modifié | RO/AGS 2019-058 |
+| 12.11.2020 | 12.11.2020 | Préambule | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 5 | abrogé | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 18 al. 6 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 28 al. 2 | abrogé | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 30 al. 4 | introduit | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 43 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 43 al. 2, a) | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 67 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 74 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 82 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 82 al. 2, a) | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 137 al. 3 | introduit | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 138 | titre modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 138 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 al. 1 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 al. 2 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 al. 3 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 144 al. 4 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 144 al. 5 | modifié | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 151 | abrogé | RO/AGS 2020-115 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.09.2001 | 01.05.2002 | première version | RO/AGS 2001 f 216 \| d 221 |
+| Préambule | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 3 | 11.02.2009 | 01.01.2011 | abrogé | BO/Abl. 13/2009, 26/2010 |
 | Art. 4 | 11.09.2015 | 01.11.2015 | abrogé | BO/Abl. 41/2015 |
+| Art. 5 | 12.11.2020 | 12.11.2020 | abrogé | RO/AGS 2020-115 |
 | Art. 6 al. 1 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 7 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 7 al. 1 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
@@ -1692,6 +1712,7 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 17 al. 3, h) | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 18 al. 1 | 11.09.2015 | 01.03.2017 | modifié | BO/Abl. 41/2015 |
 | Art. 18 al. 4 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
+| Art. 18 al. 6 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 20 al. 1, b) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 20 al. 1, d) | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 24 al. 4 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
@@ -1700,9 +1721,11 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 25 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 26 al. 1 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 28 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 28 al. 2 | 12.11.2020 | 12.11.2020 | abrogé | RO/AGS 2020-115 |
 | Art. 28 al. 3 | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 8/2009 |
 | Art. 29 al. 1 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 30 al. 3 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
+| Art. 30 al. 4 | 12.11.2020 | 12.11.2020 | introduit | RO/AGS 2020-115 |
 | Art. 33 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 34 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 34 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
@@ -1715,7 +1738,9 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 38 al. 4, b) | 11.09.2015 | 01.11.2015 | abrogé | BO/Abl. 41/2015 |
 | Art. 38 al. 5 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 42 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
+| Art. 43 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 43 al. 2, a) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 43 al. 2, a) | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 44 al. 2, c) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 44 al. 3 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 45 al. 2, c) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
@@ -1752,6 +1777,7 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 63 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 65 al. 1, b) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 65 al. 1, d) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 67 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 68 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 69 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 69 al. 1, a) | 09.10.2008 | 01.03.2009 | abrogé | BO/Abl. 8/2009 |
@@ -1770,6 +1796,7 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 73a | 09.10.2008 | 01.03.2009 | introduit | BO/Abl. 8/2009 |
 | Art. 73a al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 74 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 74 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 74 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 74 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 74 al. 3 | 09.10.2008 | 01.03.2009 | abrogé | BO/Abl. 8/2009 |
@@ -1786,7 +1813,9 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 79 al. 4 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 79 al. 5 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 82 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 82 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 82 al. 2, a) | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 82 al. 2, a) | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 82 al. 2, b) | 09.10.2008 | 01.03.2009 | abrogé | BO/Abl. 8/2009 |
 | Art. 84 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 84 al. 3 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
@@ -1858,15 +1887,24 @@ RCV RO/AGS 2001 f 216 | d 221
 | Art. 136 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 136 al. 2<sup>bis</sup> | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 136 al. 3 | 09.10.2008 | 01.03.2009 | abrogé | BO/Abl. 8/2009 |
+| Art. 137 al. 3 | 12.11.2020 | 12.11.2020 | introduit | RO/AGS 2020-115 |
+| Art. 138 | 12.11.2020 | 12.11.2020 | titre modifié | RO/AGS 2020-115 |
+| Art. 138 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 139 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 139 al. 4 | 11.09.2015 | 01.11.2015 | introduit | BO/Abl. 41/2015 |
 | Art. 141 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
+| Art. 141 al. 1 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
+| Art. 141 al. 2 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
+| Art. 141 al. 3 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
 | Art. 142 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 142 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 143 al. 1 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 143 al. 2 | 09.10.2008 | 01.03.2009 | modifié | BO/Abl. 8/2009 |
 | Art. 144 al. 2 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
 | Art. 144 al. 4 | 11.09.2015 | 01.11.2015 | modifié | BO/Abl. 41/2015 |
+| Art. 144 al. 4 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
+| Art. 144 al. 5 | 12.11.2020 | 12.11.2020 | modifié | RO/AGS 2020-115 |
+| Art. 151 | 12.11.2020 | 12.11.2020 | abrogé | RO/AGS 2020-115 |
 | Art. A1-1 al. 1, a), 4. | 11.02.2009 | 23.03.2009 | modifié | BO/Abl. 13/2009 |
 | Art. A1-1 al. 1, a), 4. | 14.06.2012 | 25.03.2013 | modifié | BO/Abl. 9/2013 |
 | Art. A1-1 al. 1, b), 2. | 11.02.2009 | 23.03.2009 | modifié | BO/Abl. 13/2009 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "171.100"
 title: "Reglement des Grossen Rates"
 lang: "de"
-version: "2019-06-13"
-source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2541/show_as_json"
+version: "2020-11-12"
+source: "https://lex.vs.ch/api/fr/texts_of_law/171.100/versions/2766/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18942"
 format: "lexwork"
 ---
@@ -15,17 +15,15 @@ Reglement<br>des Grossen Rates
 
 (RGR)
 
-vom 13.09.2001 (Stand 13.06.2019)
+vom 13.09.2001 (Stand 12.11.2020)
 
 Der Grosse Rat des Kantons Wallis
 
-eingesehen die parlamentarischen Initiativen, die zur Änderung der Kantonsverfassung am 24. September 2000 und zur Änderung des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten (GORBG) am 28. Juni 2001 führten;
+eingesehen Artikel 2 Absatz 1 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März1996;
 
-nach Anhörung des Staatsrates;
+auf Antrag seiner Kommission, \*
 
-auf Antrag seiner Kommission,
-
-beschliesst:
+verordnet:
 
 # 1 Allgemeine Bestimmungen
 
@@ -51,9 +49,7 @@ beschliesst:
 
 ###### Art. 4 \* …
 
-###### Art. 5 Grunddokumentation
-
-<sup>1</sup> Die Grunddokumentation enthält zumindest ein Exemplar der Kantonsverfassung, das Gesetz über die Organisation der Räte und Beziehungen zwischen den Gewalten vom 28. März 1996, das Reglement des Grossen Rates, das Gesetz über die Wahlen und Abstimmungen und das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle.
+###### Art. 5 \* …
 
 ###### Art. 6 Auskünfte
 
@@ -195,7 +191,7 @@ beschliesst:
 
 <sup>5</sup> Das Sitzungsprotokoll wird dem Staatsratspräsidium zugestellt.
 
-<sup>6</sup> Das Sitzungsprotokoll kann ebenfalls von den Abgeordneten beim Parlamentsdienst eingesehen werden.
+<sup>6</sup> Das Sitzungsprotokoll kann auch von den Abgeordneten beim Parlamentsdienst eingesehen werden. Überdies wird auf der Website des Parlaments ein Beschlussprotokoll veröffentlicht. \*
 
 ###### Art. 19 Organisation
 
@@ -274,7 +270,7 @@ beschliesst:
 
 <sup>1</sup> Die Kommission bezeichnet ihren Berichterstatter selber. \*
 
-<sup>2</sup> Die Kommission kann beschliessen, dass der Präsident ebenfalls als Berichterstatter amtet.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Oberaufsichtskommissionen können zwei Berichterstatter mit unterschiedlicher Muttersprache ernennen. \*
 
@@ -291,6 +287,8 @@ beschliesst:
 <sup>2</sup> Die Oberaufsichtskommissionen können zudem ihr eigenes Reglement beschliessen, das sie dem Büro zur Genehmigung unterbreiten.
 
 <sup>3</sup> Die Kommissionen setzen während der Sessionen keine ordentlichen Sitzungen an. Sie können allerdings zur Prüfung der eingereichten Abänderungsanträge zusammentreten, wenn das Geschäft während derselben Session behandelt werden muss. \*
+
+<sup>4</sup> Im Falle von höherer Gewalt kann eine Sitzung ohne physische Präsenz durchgeführt werden. \*
 
 ###### Art. 31 Anträge der Abgeordneten
 
@@ -392,11 +390,11 @@ beschliesst:
 
 ###### Art. 43 Justizkommission
 
-<sup>1</sup> Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Sie bereitet nach Anhören der nicht vertretenen Fraktionen die Wahlen der Gerichtsbehörden und der Staatsanwaltschaft vor.
+<sup>1</sup> Die aus 13 Mitgliedern bestehende Justizkommission kontrolliert als Oberaufsicht die Geschäftsführung der Gerichtsbehörden und der Staatsanwaltschaft. Gestützt auf den Bericht des Justizrates unterbreitet sie dem Grossen Rat ihre Vorschläge hinsichtlich der Wahl der Kantonsrichter und der Staatsanwälte, die Mitglied des Büros der Staatsanwaltschaft sind. \*
 
 <sup>2</sup> Die Justizkommission prüft und begutachtet unter anderem:
 
-- a) \* die Berichte der Gerichtsbehörden und der Staatsanwaltschaft;
+- a) \* die Berichte des Justizrates;
 - b) die Begnadigungs- und Einbürgerungsgesuche gemäss der einschlägigen Gesetzgebung;
 - c) die Gesuche um Aufhebung der Immunität, die Unvereinbarkeits-, Nichtwählbarkeits- und Ausstandsfälle oder Verantwortlichkeitsklagen, die in die Zuständigkeit des Grossen Rates fallen;
 - d) die Geschäfte, die im Allgemeinen die politischen Rechte (Wahlen, Abstimmungen, Validierung von Volksinitiativen, Verfassungsmässigkeit der gesetzgeberischen Erlasse) betreffen und die diesbezüglichen Rechtsstreitigkeiten;
@@ -622,7 +620,7 @@ beschliesst:
 
 ###### Art. 67 Legitimationskarte
 
-<sup>1</sup> Jeder vereidigte Abgeordnete erhält eine Legitimationskarte. Demissioniert er während der Legislatur, muss er sie am Ende seines Mandates zurückgeben.
+<sup>1</sup> Jeder vereidigte Abgeordnete erhält eine Legitimationskarte. \*
 
 ### 4.1.2 Ordentliche und ausserordentliche Sessionen
 
@@ -686,7 +684,7 @@ beschliesst:
 
 ###### Art. 74 Tagesordnung
 
-<sup>1</sup> Am Schluss jeder Sitzung, wird die Tagesordnung der folgenden Sitzung angeschlagen und auf der offiziellen Internetseite des Kantons Wallis veröffentlicht. \*
+<sup>1</sup> Die Tagesordnung der Sitzungen des Grossen Rates wird auf der offiziellen Website des Kantons Wallis veröffentlicht. \*
 
 <sup>2</sup> Die Versammlung behandelt bei jeder Sitzung nur die Geschäfte, die auf der Tagesordnung stehen. Von dieser Regel kann nur durch ausdrücklichen Beschluss des Grossen Rates gemäss Artikel 64 Absatz 2 GORBG oder um eine Mitteilung des Präsidiums oder des Staatsrates entgegenzunehmen abgewichen werden. \*
 
@@ -769,11 +767,11 @@ beschliesst:
 
 ###### Art. 82 Redezeit
 
-<sup>1</sup> Die Redezeit der Präsidenten und Berichterstatter der Kommissionen sowie der Mitglieder des Staatsrates ist nicht beschränkt. In der Regel soll sie 20 Minuten nicht überschreiten. \*
+<sup>1</sup> Die Redezeit der Präsidenten und Berichterstatter der Kommissionen sowie der Mitglieder des Staatsrates ist nicht beschränkt. In der Regel darf sie 15 Minuten nicht überschreiten. \*
 
 <sup>2</sup> Im Übrigen beträgt die Redezeit höchstens:
 
-- a) \* zehn Minuten für die Sprecher der Fraktionen während der Eintretensdebatte;
+- a) \* acht Minuten für die Sprecher der Fraktionen während der Eintretensdebatte;
 - b) \* …
 - c) fünf Minuten für die übrigen Interventionen.
 
@@ -1223,9 +1221,11 @@ beschliesst:
 
 <sup>2</sup> Wird die Motion bekämpft, wird eine allgemeine Diskussion für alle Abgeordneten eröffnet. Bevor der Grosse Rat über Annahme oder Ablehnung der Motion beschliesst, kann er ausnahmsweise die Ansicht einer Kommission einholen. Diese hört den Urheber der Motion an, sofern er ihr nicht angehört.
 
-###### Art. 138 Abgelehnte Motion
+<sup>3</sup> Falls die Motion bereits verwirklicht ist, kann der Staatsrat dem Grossen Rat deren Abschreibung vorschlagen. \*
 
-<sup>1</sup> Eine vom Grossen Rat abgelehnte Motion wird vom Register gestrichen.
+###### Art. 138 Abgelehnte oder abgeschriebene Motion \*
+
+<sup>1</sup> Eine vom Grossen Rat abgelehnte oder abgeschriebene Motion wird vom Register gestrichen. \*
 
 ###### Art. 139 Angenommene Motion - Verwirklichung
 
@@ -1247,11 +1247,11 @@ beschliesst:
 
 ###### Art. 141
 
-<sup>1</sup> Die Interpellation wird innerhalb von sechs Monaten nach ihrer Hinterlegung durch den Urheber mündlich begründet. \*
+<sup>1</sup> Die Interpellation wird innerhalb von sechs Monaten nach ihrer Einreichung im Grossen Rat behandelt. \*
 
-<sup>2</sup> Der Staatsrat antwortet mündlich und kurz am gleichen Tag oder in der folgenden Session; der Interpellant hat darauf das Recht, sich befriedigt oder nicht befriedigt zu erklären; seine Redezeit ist auf drei Minuten beschränkt.
+<sup>2</sup> Der Staatsrat beantwortet sie schriftlich. Die Antwort wird dem Grossen Rat mit den Sessionsunterlagen übermittelt. \*
 
-<sup>3</sup> Der Staatsrat kann seiner Antwort einen Text beifügen, der an alle Abgeordnete verteilt wird.
+<sup>3</sup> Der Urheber kann das Wort nur ergreifen, um vom Staatsrat Präzisierungen zu verlangen; seine Redezeit ist auf drei Minuten beschränkt. \*
 
 <sup>4</sup> Eine Diskussion findet nur statt, wenn es der Grosse Rat beschliesst.
 
@@ -1283,9 +1283,9 @@ beschliesst:
 
 <sup>3</sup> Die Fragen werden vor Sitzungsbeginn den Abgeordneten ausgeteilt und nicht mündlich vorgetragen.
 
-<sup>4</sup> Der Vertreter des Staatsrates antwortet kurz. Auf Fragen zum gleichen Thema kann eine globale Antwort abgegeben werden. \*
+<sup>4</sup> Alle Abgeordneten erhalten die schriftliche Antwort des Staatsrates in elektronischer Form spätestens am letzten Sessionstag um 11 Uhr. Der Vertreter des Staatsrates antwortet kurz darauf. Auf Fragen zum gleichen Thema kann eine globale Antwort gegeben werden. \*
 
-<sup>5</sup> Die Diskussion wird nicht eröffnet.
+<sup>5</sup> Die Diskussion wird nicht eröffnet, aber der Fragesteller hat das Recht, einmal kurz das Wort zu ergreifen, um infolge der Antwort des Vertreters des Staatsrates und falls die Informationen als unbefriedigend erachtet werden, materielle Berichtigungen anzubringen. \*
 
 <sup>6</sup> Das Büro des Grossen Rates ist beauftragt, eine ausgewogene Behandlung der Fragen zu organisieren.
 
@@ -1337,9 +1337,7 @@ beschliesst:
 
 <sup>2</sup> Es wird anstelle der aufgehobenen Bestimmungen und der sich in Kraft befindlichen Gesetzgebung angewandt.
 
-###### Art. 151 Übergangsbestimmung
-
-<sup>1</sup> Die zum Zeitpunkt des Inkrafttretens dieses Reglements amtierenden Oberaufsichts- und Spezialkommissionen bleiben bis zum Ablauf ihres Mandats im Amt.
+###### Art. 151 \* …
 
 ###### Art. 152 Inkrafttreten
 
@@ -1647,14 +1645,36 @@ CSW RO/AGS 2001 f 216 | d 221
 | 11.09.2015 | 01.11.2015 | Art. A2-1 Abs. 1, e), 1. | geändert | BO/Abl. 41/2015 |
 | 11.09.2015 | 01.11.2015 | Art. A2-1 Abs. 1, f) | eingefügt | BO/Abl. 41/2015 |
 | 13.06.2019 | 13.06.2019 | Art. 129 Abs. 1 | geändert | RO/AGS 2019-058 |
+| 12.11.2020 | 12.11.2020 | Ingress | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 5 | aufgehoben | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 18 Abs. 6 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 28 Abs. 2 | aufgehoben | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 30 Abs. 4 | eingefügt | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 43 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 43 Abs. 2, a) | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 67 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 74 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 82 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 82 Abs. 2, a) | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 137 Abs. 3 | eingefügt | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 138 | Titel geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 138 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 Abs. 1 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 Abs. 2 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 141 Abs. 3 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 144 Abs. 4 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 144 Abs. 5 | geändert | RO/AGS 2020-115 |
+| 12.11.2020 | 12.11.2020 | Art. 151 | aufgehoben | RO/AGS 2020-115 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.09.2001 | 01.05.2002 | Erstfassung | RO/AGS 2001 f 216 \| d 221 |
+| Ingress | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 3 | 11.02.2009 | 01.01.2011 | aufgehoben | BO/Abl. 13/2009, 26/2010 |
 | Art. 4 | 11.09.2015 | 01.11.2015 | aufgehoben | BO/Abl. 41/2015 |
+| Art. 5 | 12.11.2020 | 12.11.2020 | aufgehoben | RO/AGS 2020-115 |
 | Art. 6 Abs. 1 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 7 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 7 Abs. 1 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
@@ -1692,6 +1712,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 17 Abs. 3, h) | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 18 Abs. 1 | 11.09.2015 | 01.03.2017 | geändert | BO/Abl. 41/2015 |
 | Art. 18 Abs. 4 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
+| Art. 18 Abs. 6 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 20 Abs. 1, b) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 20 Abs. 1, d) | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 24 Abs. 4 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
@@ -1700,9 +1721,11 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 25 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 26 Abs. 1 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 28 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 28 Abs. 2 | 12.11.2020 | 12.11.2020 | aufgehoben | RO/AGS 2020-115 |
 | Art. 28 Abs. 3 | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 8/2009 |
 | Art. 29 Abs. 1 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 30 Abs. 3 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
+| Art. 30 Abs. 4 | 12.11.2020 | 12.11.2020 | eingefügt | RO/AGS 2020-115 |
 | Art. 33 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 34 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 34 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
@@ -1715,7 +1738,9 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 38 Abs. 4, b) | 11.09.2015 | 01.11.2015 | aufgehoben | BO/Abl. 41/2015 |
 | Art. 38 Abs. 5 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 42 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
+| Art. 43 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 43 Abs. 2, a) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 43 Abs. 2, a) | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 44 Abs. 2, c) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 44 Abs. 3 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 45 Abs. 2, c) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
@@ -1752,6 +1777,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 63 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 65 Abs. 1, b) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 65 Abs. 1, d) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 67 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 68 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 69 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 69 Abs. 1, a) | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
@@ -1770,6 +1796,7 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 73a | 09.10.2008 | 01.03.2009 | eingefügt | BO/Abl. 8/2009 |
 | Art. 73a Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 74 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 74 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 74 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 74 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 74 Abs. 3 | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
@@ -1786,7 +1813,9 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 79 Abs. 4 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 79 Abs. 5 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 82 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 82 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 82 Abs. 2, a) | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 82 Abs. 2, a) | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 82 Abs. 2, b) | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
 | Art. 84 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 84 Abs. 3 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
@@ -1858,15 +1887,24 @@ CSW RO/AGS 2001 f 216 | d 221
 | Art. 136 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 136 Abs. 2<sup>bis</sup> | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 136 Abs. 3 | 09.10.2008 | 01.03.2009 | aufgehoben | BO/Abl. 8/2009 |
+| Art. 137 Abs. 3 | 12.11.2020 | 12.11.2020 | eingefügt | RO/AGS 2020-115 |
+| Art. 138 | 12.11.2020 | 12.11.2020 | Titel geändert | RO/AGS 2020-115 |
+| Art. 138 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 139 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 139 Abs. 4 | 11.09.2015 | 01.11.2015 | eingefügt | BO/Abl. 41/2015 |
 | Art. 141 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
+| Art. 141 Abs. 1 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
+| Art. 141 Abs. 2 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
+| Art. 141 Abs. 3 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
 | Art. 142 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 142 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 143 Abs. 1 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 143 Abs. 2 | 09.10.2008 | 01.03.2009 | geändert | BO/Abl. 8/2009 |
 | Art. 144 Abs. 2 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
 | Art. 144 Abs. 4 | 11.09.2015 | 01.11.2015 | geändert | BO/Abl. 41/2015 |
+| Art. 144 Abs. 4 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
+| Art. 144 Abs. 5 | 12.11.2020 | 12.11.2020 | geändert | RO/AGS 2020-115 |
+| Art. 151 | 12.11.2020 | 12.11.2020 | aufgehoben | RO/AGS 2020-115 |
 | Art. A1-1 Abs. 1, a), 4. | 11.02.2009 | 23.03.2009 | geändert | BO/Abl. 13/2009 |
 | Art. A1-1 Abs. 1, a), 4. | 14.06.2012 | 25.03.2013 | geändert | BO/Abl. 9/2013 |
 | Art. A1-1 Abs. 1, b), 2. | 11.02.2009 | 23.03.2009 | geändert | BO/Abl. 13/2009 |
