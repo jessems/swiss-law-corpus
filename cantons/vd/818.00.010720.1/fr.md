@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.010720.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-11-12"
-source: "https://www.lexfind.ch/tolv/191937/fr"
+version: "2020-11-13"
+source: "https://www.lexfind.ch/tolv/191950/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32721"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 12.11.2020 (Actuelle)
-Document généré le : 12.11.2020
+Entrée en vigueur dès le 13.11.2020 (Actuelle)
+Document généré le : 13.11.2020
 
 ARRÊTÉ
 818.00.010720.1
@@ -216,7 +216,7 @@ jusqu'à 30 personnes moyennant :
 4
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
 
 3
 
@@ -304,7 +304,7 @@ Rassemblements dans l'espace public 3
 4
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
 
 4
 
@@ -403,7 +403,7 @@ les manèges pour la pratique équestre, mais ils ne peuvent accueillir plus de 
 fois.
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
 
 5
 
@@ -490,7 +490,7 @@ signalées.
 4
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 12.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
 
 6
 
