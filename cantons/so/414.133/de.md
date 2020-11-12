@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.133"
 title: "Promotionsreglement für die Fachmittelschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/77268/de"
+version: "2020-11-13"
+source: "https://www.lexfind.ch/tolv/191928/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15500"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.133
 Promotionsreglement für die
 Fachmittelschule
-Vom 17. Mai 2004 (Stand 1. Januar 2009)
+Vom 17. Mai 2004 (Stand 13. November 2020)
 
 Gestützt auf § 9 des Gesetzes über die Fachmittelschule 1) vom 26. November 19892) wird
 verfügt:
@@ -276,6 +276,16 @@ Rektorein regelt die Einzelheiten.
 Inkraftsetzung
 1
 Dieses Reglement tritt auf den 1. August 2004 in Kraft.
+§ 25*
+
+Spezialbestimmung für die Beurteilung des Faches Sport im Schuljahr 2020/2021 aufgrund von Covid-19
+1
+In Abweichung zu den Bestimmungen dieses Reglements gilt für die Beurteilung des Faches Sport im Schuljahr 2020/2021 Folgendes:
+a)
+Sport zählt im ersten und zweiten Jahr der Fachmittelschule nicht als
+Promotionsfach und wird nicht benotet;
+b)
+im Zeugnis wird an Stelle einer Note die Bemerkung "besucht" eingetragen.
 Publiziert im Amtsblatt vom 4. Juni 2004.
 
 1)
@@ -285,47 +295,55 @@ GS 92, 116 (BGS 414.133.1).
 5
 
 414.133
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 12.09.2007
 11.03.2009
+04.11.2020
 
 6
 
 Inkrafttreten
 01.08.2007
 01.01.2009
+13.11.2020
 
 Element
 §2
 § 21
+§ 25
 
 Änderung
 totalrevidiert
 totalrevidiert
+eingefügt
 
 GS Fundstelle
--
+GS 2020, 70
 
 414.133
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §2
 § 21
+§ 25
 
 Beschluss
 12.09.2007
 11.03.2009
+04.11.2020
 
 Inkrafttreten
 01.08.2007
 01.01.2009
+13.11.2020
 
 Änderung
 totalrevidiert
 totalrevidiert
+eingefügt
 
 GS Fundstelle
--
+GS 2020, 70
 
 7
