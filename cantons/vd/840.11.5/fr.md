@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.5"
 title: "RÈGLEMENT sur les prêts et les cautionnements pour les logements"
 lang: "fr"
-version: "2020-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/01112019-0826-0580-1234-716734387677/html"
+version: "2020-11-13"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ce337d31-8c9e-49be-94f2-cdf25a90774b/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20659"
 format: "portal-html"
 ---
@@ -13,7 +13,7 @@ RÈGLEMENT
 
 sur les prêts et les cautionnements pour les logements
 
-(RPCL)
+(RPCLo)
 
 du 9 octobre 2019
 
@@ -58,7 +58,7 @@ arrête
 
 ###### Art. 5 Autorité compétente
 
-<sup>1</sup> Le service cantonal en charge du logement (ci-après : le service) exerce les compétences dévolues par la loi sur le logement[^1] et les délégations de compétences.
+<sup>1</sup> Le service cantonal en charge du logement (ci-après : le service)[^3] exerce les compétences dévolues par la loi sur le logement[^1] et les délégations de compétences.
 
 ###### Art. 6 Cumul des aides cantonales
 
@@ -86,11 +86,13 @@ arrête
 
 ### Section I Conditions financières et techniques
 
-###### Art. 9 Financement de l'opération immobilière[^3]
+###### Art. 9 Fonds propres[^4]
 
 <sup>1</sup> Lorsque l'Etat accorde un prêt ou un cautionnement, le montant des fonds propres doit s'élever au moins à 10 % du coût de l'opération immobilière et ne pas dépasser 30 % de celui-ci.
 
 <sup>2</sup> Pour les LCIP, le montant des fonds propres doit s'élever au moins à 12 % du coût de l'opération immobilière.
+
+<sup>3</sup> Lorsque le financement de l'opération comprend des aides financières accordées par un Fonds de roulement alimenté par la Confédération ou cautionné par celle-ci, le pourcentage de fonds propres des alinéas 1 et 2 peut être réduit en conséquence. Dans tous les cas, les fonds propres du maître de l'ouvrage ne seront pas inférieurs à 5 %.
 
 ###### Art. 10 Coût de l'opération immobilière
 
@@ -125,7 +127,7 @@ arrête
 - a. l'attestation de l'Office fédéral en charge du logement certifiant que les statuts de la coopérative respectent les critères d'utilité publique ;
 - b. la preuve de son adhésion à la charte vaudoise pour la promotion des logements coopératifs innovants et participatifs.
 
-###### Art. 15 Conditions d'occupation[^4]
+###### Art. 15 Conditions d'occupation[^5]
 
 <sup>1</sup> Les LP dont le financement est facilité par l'octroi d'un prêt ou d'un cautionnement de l'Etat doivent être occupés par des locataires dont la candidature a été admise par la commission d'attribution instituée par la convention d'exploitation que le service en charge de la cohésion sociale signe avec le maître de l'ouvrage.
 
@@ -153,11 +155,11 @@ arrête
 
 <sup>6</sup> En cas de périodes conjoncturelles particulièrement défavorables et après analyse des comptes d'exploitation des logements concernés, le service peut prolonger la période de remboursement de 5 ans au maximum. Cette exception n'est pas applicable aux LZP.
 
-###### Art. 17 Modalités du cautionnement de l'Etat[^5]
+###### Art. 17 Modalités du cautionnement de l'Etat[^6]
 
 <sup>1</sup> Le cautionnement de l'Etat prend la forme d'un cautionnement solidaire et est accordé sans contrepartie. Il ne peut pas dépasser, pour chaque construction ou rénovation, 25 % du coût des substances locatives admises par le service.
 
-<sup>2</sup> Le remboursement des montants payés au titre du cautionnement cantonal est garanti par une hypothèque inscrite en 2e rang. Exceptionnellement, elle peut être positionnée en rang inférieur pour autant que la somme des fonds étrangers pour le financement n'excède pas une part de 90 % du coût déterminant.
+<sup>2</sup> Le remboursement des montants payés au titre du cautionnement cantonal est garanti par une hypothèque inscrite en 2e rang. Exceptionnellement, elle peut être positionnée en rang inférieur pour autant que la somme des fonds étrangers pour le financement n'excède pas une part de 95 % du coût déterminant.
 
 <sup>3</sup> Le plan d'amortissement doit prévoir que l'Etat soit libéré du cautionnement après 20 ans dès la décision d'octroi. En cas de périodes conjoncturelles particulièrement défavorables et après analyse des comptes d'exploitation des logements concernés, le service peut prolonger la période de cautionnement de 5 ans supplémentaires. Le cautionnement de l'Etat ne peut pas être prolongé au-delà de 25 ans dès la décision d'octroi.
 
@@ -193,9 +195,9 @@ arrête
 
 ## Chapitre V Contrôle et obligations du bénéficiaire
 
-###### Art. 21 Principe[^6]
+###### Art. 21 Principe[^7]
 
-<sup>1</sup> Les LP, LE et LZP pour lesquels un prêt ou un cautionnement de l'Etat est accordé au sens du présent règlement sont assujettis au plafonnement du revenu locatif au sens du règlement d'application de la loi sur la préservation et la promotion du parc locatif (ci-après : RLPPPL)[^7].
+<sup>1</sup> Les LP, LE, LCIP et LZP pour lesquels un prêt ou un cautionnement de l'Etat est accordé au sens du présent règlement sont assujettis au plafonnement du revenu locatif au sens du règlement d'application de la loi sur la préservation et la promotion du parc locatif (ci-après : RLPPPL)[^8].
 
 ###### Art. 22 Décompte final de l'opération immobilière
 
@@ -232,11 +234,11 @@ arrête
 - e. que l'immeuble est aliéné et que le nouveau propriétaire ne reprend pas les engagements du bénéficiaire du prêt ;
 - f. que l'entretien de l'immeuble est négligé et que le bénéficiaire refuse de procéder aux réfections nécessaires ;
 - g. que le bénéficiaire du prêt, nonobstant un avertissement, ne s'acquitte pas de l'annuité de remboursement dans l'ultime délai qui lui a été fixé ;
-- h. que le bénéficiaire du prêt ne respecte pas les limites des loyers fixées par le RLPPPL[^7] ou s'écarte des revenus locatifs fixés par le service.
+- h. que le bénéficiaire du prêt ne respecte pas les limites des loyers fixées par le RLPPPL[^8] ou s'écarte des revenus locatifs fixés par le service.
 
 ###### Art. 27 Dénonciation du cautionnement
 
-<sup>1</sup> L'Etat peut se libérer de ses engagements découlant du cautionnement conformément aux articles 509 ss CO.
+<sup>1</sup> L'Etat peut se libérer de ses engagements découlant du cautionnement conformément aux articles 509 ss CO[^9].
 
 <sup>2</sup> Si les travaux ne débutent pas dans les deux ans dès la décision d'octroi, l'Etat dénonce son cautionnement.
 
@@ -264,10 +266,10 @@ arrête
 
 [^1]: Loi du 09.09.1975 sur le logement (BLV 840.11)
 [^2]: Loi du 10.05.2016 sur la préservation et la promotion du parc locatif (BLV 840.15
-[^3]: Historique: Modif. 1 du 04.11.2020 (Modification tArt; entrée en vigueur au 13.11.2020; Introduction Al. 3; entrée en vigueur au 13.11.2020)
-[^4]: Historique: Modif. 2 du 18.11.2026 (Modification Al. 2; entrée en vigueur au 18.11.2026)
-[^5]: Historique: Modif. 1 du 04.11.2020 (Introduction Art. 9, Al. 3; entrée en vigueur au 13.11.2020; Modification Al. 2; entrée en vigueur au 13.11.2020)
-[^6]: Historique: Modif. 1 du 04.11.2020 (Introduction Art. 9, Al. 3; entrée en vigueur au 13.11.2020; Modification Al. 1; entrée en vigueur au 13.11.2020)
-[^7]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
-[^8]: Code des obligations du 30 mars 1911, RS 220
-[^9]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 1 du 04.11.2020 (Modification tArt; entrée en vigueur au 13.11.2020; Introduction Al. 3; entrée en vigueur au 13.11.2020)
+[^5]: Historique: Modif. 2 du 18.11.2026 (Modification Al. 2; entrée en vigueur au 18.11.2026)
+[^6]: Historique: Modif. 1 du 04.11.2020 (Modification Al. 2; entrée en vigueur au 13.11.2020)
+[^7]: Historique: Modif. 1 du 04.11.2020 (Modification Al. 1; entrée en vigueur au 13.11.2020)
+[^8]: Règlement du 25.10.2017 d'application de la loi du 10 mai 2016 sur la préservation et la promotion du parc locatif (BLV 840.15.1)
+[^9]: Code des obligations du 30 mars 1911, RS 220
