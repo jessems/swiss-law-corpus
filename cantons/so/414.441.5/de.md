@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2019-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4802/show_as_json"
+version: "2020-11-13"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4991/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitä
 
 (Promotionsreglement Maturitätsschulen)
 
-Vom 30.03.1998 (Stand 01.08.2019)
+Vom 30.03.1998 (Stand 13.11.2020)
 
 Das Erziehungs-Departement[^1] des Kantons Solothurn
 
@@ -319,6 +319,13 @@ verfügt:
 
 ###### § 40\* …
 
+###### § 41\* Spezialbestimmung für die Beurteilung des Faches Sport im Schuljahr 2020/2021 aufgrund von Covid-19
+
+<sup>1</sup> In Abweichung zu den Bestimmungen dieses Reglements gilt für die Beurteilung des Faches Sport im Schuljahr 2020/2021 Folgendes:
+
+- a) Sport zählt im ersten, zweiten und dritten Jahr der regulären Maturitätslehrgänge und im ersten, zweiten, dritten und vierten Jahr der Sonderklasse nicht als Promotionsfach und wird nicht benotet;
+- b) im Zeugnis wird an Stelle einer Note die Bemerkung "besucht" eingetragen.
+
 Publiziert im Amtsblatt vom 11. April 1998.
 
 GS 94, 440
@@ -423,6 +430,7 @@ GS 94, 440
 | 10.12.2018 | 01.08.2019 | § 27 Abs. 1, p) | eingefügt | GS 2018, 31 |
 | 10.12.2018 | 01.08.2019 | § 31 Abs. 2 | geändert | GS 2018, 31 |
 | 10.12.2018 | 01.08.2019 | § 33 Abs. 1 | geändert | GS 2018, 31 |
+| 04.11.2020 | 13.11.2020 | § 41 | eingefügt | GS 2020, 70 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -524,6 +532,7 @@ GS 94, 440
 | § 39<sup>ter</sup> | 21.05.2012 | 01.08.2012 | eingefügt | GS 2012, 33 |
 | § 39<sup>ter</sup> | 16.03.2015 | 01.08.2015 | aufgehoben | GS 2015, 9 |
 | § 40 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
+| § 41 | 04.11.2020 | 13.11.2020 | eingefügt | GS 2020, 70 |
 
 [^1]: Ab 1. August 2000 Bezeichnung: Departement für Bildung und Kultur.
 [^2]: BGS 414.111.
