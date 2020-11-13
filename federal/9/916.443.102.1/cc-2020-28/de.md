@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-11-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201107/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201107-de-pdf-a.pdf"
+version: "2020-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201114-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 7. November 2020)
+vom 16. Januar 2020 (Stand am 14. November 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -112,7 +112,7 @@ Schutzzonen und Überwachungszonen in den betroffenen
 Mitgliedstaaten der EU
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Schutzzonen und
-Überwachungszonen werden im folgenden Durchführungsbeschluss festgelegt:
+Überwachungszonen werden in folgenden Durchführungsbeschlüssen festgelegt:
 EU-Grunderlass
 
 Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse
@@ -121,12 +121,23 @@ mit Publikationsdaten
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1606 der Kommission vom
 (EU) 2020/1606
 30. Oktober 2020 betreffend bestimmte vorläufige Massnahmen
-zum Schutz vor der hochpathogenen Aviären Influenza des
-Subtyps H5N8 in den Niederlanden, Fassung gemäss ABl. L 363
-vom 3.11.2020, S. 9
+zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps
+H5N8 in den Niederlanden, Fassung gemäss ABl. L 363 vom
+3.11.2020, S. 9
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1654 der Kommission vom
+(EU) 2020/1654
+6. November 2020 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps
+H5N8 im Vereinigten Königreich, Fassung gemäss ABl. L 372 vom
+9.11.2020, S. 52
+Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1664 der Kommission vom
+(EU) 2020/1664
+9. November 2020 betreffend bestimmte vorläufige Massnahmen
+zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps
+H5N8 in Deutschland, Fassung gemäss ABl. L 374 vom 10.11.2020,
+S. 11
 
-Der Durchführungsbeschluss (EU) 2020/1606 listet im Anhang die Schutzzonen und
-Überwachungszonen folgendermassen auf:
+Die Durchführungsbeschlüsse listen im Anhang die Schutzzonen und Überwachungszonen folgendermassen auf:
 Teil A
 
 Schutzzonen
@@ -139,14 +150,17 @@ Teil B
 
 Betroffene Mitgliedstaaten der EU
 
-In folgendem Mitgliedstaat der EU bestehen Schutzzonen und Überwachungszonen
-nach dem Durchführungsbeschluss (EU) 2020/1606:
+In folgenden Mitgliedstaaten der EU bestehen Schutzzonen und Überwachungszonen:
+Deutschland
 Niederlande
-
+Vereinigtes Königreich7
 6
+7
 
-Fassung gemäss Ziff. I der V des BLV vom 5. Nov. 2020, in Kraft seit 7. Nov. 2020
-(AS 2020 4577).
+Fassung gemäss Ziff. I der V des BLV vom 12. Nov. 2020, in Kraft seit 14. Nov. 2020
+(AS 2020 4669).
+Bis zum 31.12.2020 wird das Vereinigte Königreich noch wie ein EU-Mitgliedstaat
+behandelt.
 
 3
 
