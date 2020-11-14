@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185649/de"
+version: "2020-11-15"
+source: "https://www.lexfind.ch/tolv/191956/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ Versicherungspflicht.
 2 Sie kann von den Antragstellenden, ihren Arbeitgebern, den Versicherern und den kantonalen und kommunalen Behörden Auskunft und
 Belege verlangen über die Personalien, die Meldeverhältnisse, den Zivilstand, die berufliche Tätigkeit, den Aufenthaltszweck, die Versicherungsverhältnisse und den Gesundheitszustand der Antragstellenden.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 1
 
@@ -61,6 +61,8 @@ erheblichen Budgetabweichung kann er den Eigenanteil im Anspruchsjahr neu festle
 oder Partner.
 4 Personen, die sich freiwillig für Leistungen der obligatorischen
 Krankenpflegeversicherung versichern lassen, erhalten keine Prämienverbilligung.
+5 Kein Anspruch auf Prämienverbilligung besteht, wenn die vom
+Regierungsrat festgelegten Vermögensgrenzen überschritten werden.11
 
 b. Referenzprämie
 
@@ -79,10 +81,6 @@ einer allfälligen Steuerausscheidung. Hinzugerechnet werden
 a. Verluste aus der Nutzung von Liegenschaften im Privatvermögen,
 b. freiwillige Beiträge an die berufliche Vorsorge (Säule 2) und Beiträge an die gebundene Selbstvorsorge (Säule 3a),
 c. Zuwendungen an gemeinnützige Organisationen,
-d. 10% des steuerbaren Gesamtvermögens nach Abzug folgender Freibeträge:
-1. Fr. 150 000 bei Verheirateten und Personen mit Kindern im gleichen Haushalt,
-2. Fr. 75000 bei den übrigen Personen.
-2 Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
 2
 
@@ -90,6 +88,10 @@ Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
 
+d. 10% des steuerbaren Gesamtvermögens nach Abzug folgender Freibeträge:
+1. Fr. 150 000 bei Verheirateten und Personen mit Kindern im gleichen Haushalt,
+2. Fr. 75000 bei den übrigen Personen.
+2 Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 § 6. 1 Für folgende Personengruppen wird die Höhe der Prämien- Gemeinsame
 Bestimmung
 verbilligung gemeinsam bestimmt:
@@ -119,18 +121,19 @@ eines günstigen Versicherungsmodells bei einer günstigen Versicherung.
 gemäss Art. 65 Abs. 1bis KVG fest. Die Grenzen für Familien mit Kindern in Ausbildung gemäss § 6 Abs. 1 lit. e sind um einen Drittel höher
 als die Grenzen für Familien mit ausschliesslich minderjährigen Kindern.
 
-B. Berechnungsgrundlagen
-§ 8. Richten sich die Prämienverbilligungsbeiträge nach dem Al- Alter
-ter der anspruchsberechtigten Person, ist für das ganze Jahr das Alter
-am Ende des Vorjahres massgebend.
-
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 3
 
 832.01
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
+B. Berechnungsgrundlagen
+Alter
+
+§ 8. Richten sich die Prämienverbilligungsbeiträge nach dem Alter der anspruchsberechtigten Person, ist für das ganze Jahr das Alter
+am Ende des Vorjahres massgebend.
 
 Einkommen
 a. im
@@ -170,23 +173,20 @@ Prämienverbilligung
 § 12. 1 Verändern sich die Grundlagen zur Berechnung der Prämienverbilligung einer Person, sodass sie eine wesentlich tiefere Prämienverbilligung zugute hätte, meldet sie dies nach Eintritt der Veränderung der SVA.
 2 Die SVA passt die Prämienverbilligung rückwirkend auf der Grundlage der Steuererklärung des betreffenden Jahres oder ersatzweise anderer Ausweise an.
 
-c. gemeinsame
-Bestimmungen
+4
 
-§ 13. 1 Die SVA teilt den Anspruchsberechtigten mit, von welchen
-Grundlagen sie bei der Berechnung der Prämienverbilligung ausgeht. Sie
+Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
+832.01
+
+§ 13. 1 Die SVA teilt den Anspruchsberechtigten mit, von welchen c. gemeinsame
+Grundlagen sie bei der Berechnung der Prämienverbilligung ausgeht. Sie Bestimmungen
 weist sie auf das Melderecht (§ 11 Abs. 1) und die Meldepflicht (§ 12
 Abs. 1) sowie bei Personen mit Anspruch auf Sozialhilfe (§ 15 Abs. 1)
 auf die Möglichkeit der Prämienübernahme hin.
 2 Der Regierungsrat regelt die Einzelheiten in der Verordnung. Er
 legt insbesondere die Wesentlichkeitsgrenzen gemäss § 11 Abs. 1 und
 § 12 Abs. 1 fest.
-
-4
-
-Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
-
-832.01
 
 C. Einzelne Versichertengruppen
 § 14. 1 Bei Personen mit Anspruch auf Ergänzungsleistungen ge- Personen mit
@@ -211,19 +211,21 @@ den Voraussetzungen von §§ 26–30 des Sozialhilfegesetzes vom 14. Juni
 Personen
 chende massgebende Einkommen gemäss § 5 umgerechnet.
 2 Der Regierungsrat regelt die Einzelheiten in der Verordnung.
-§ 17. 1 Der Kanton entrichtet an Personen mit Wohnsitz im Aus- Versicherte
-land eine Prämienverbilligung, wenn sie verpflichtet sind, sich in der mit Wohnsitz
-Schweiz für Krankenpflege zu versichern. Der Anspruch auf Prämien- im Ausland
-verbilligung gegenüber dem Bund bleibt vorbehalten.
-2 Das für die Höhe der Prämienverbilligung massgebende Einkommen wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 5
 
 832.01
+Versicherte
+mit Wohnsitz
+im Ausland
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
+§ 17. 1 Der Kanton entrichtet an Personen mit Wohnsitz im Ausland eine Prämienverbilligung, wenn sie verpflichtet sind, sich in der
+Schweiz für Krankenpflege zu versichern. Der Anspruch auf Prämienverbilligung gegenüber dem Bund bleibt vorbehalten.
+2 Das für die Höhe der Prämienverbilligung massgebende Einkommen wird an das Preisniveau im Wohnsitzstaat der anspruchsberechtigten Person angepasst.
 
 D. Verfahren
 Antrag und
@@ -265,22 +267,18 @@ Jahres gestellt werden.
 sie begründenden Tatsachen bekannt geworden sind, spätestens jedoch
 nach fünf Jahren seit Ausrichtung der Beiträge.
 
-Erheblichkeitsgrenze
-
-§ 22. 1 Prämienverbilligungen in geringer Höhe werden nicht ausbezahlt oder zurückgefordert.
-2 Der Regierungsrat legt die Grenze in der Verordnung fest.
-
-Ergänzende
-Regelungen
-
-§ 23. Der Regierungsrat regelt die Einzelheiten des Verfahrens in
-der Verordnung.
-
 6
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
+
+§ 22. 1 Prämienverbilligungen in geringer Höhe werden nicht aus- Erheblichkeitsgrenze
+bezahlt oder zurückgefordert.
+2 Der Regierungsrat legt die Grenze in der Verordnung fest.
+§ 23. Der Regierungsrat regelt die Einzelheiten des Verfahrens in Ergänzende
+Regelungen
+der Verordnung.
 
 E. Finanzierung und Vollzug
 § 24. 1 Die Prämienverbilligungen werden durch den Bundesbei- Bundes- und
@@ -302,19 +300,20 @@ die Daten der im Kanton versicherten Personen gemäss Art. 105 g der von Persone
 2 Sie ist berechtigt, Daten im Abrufverfahren aus nationalen, kantonalen und kommunalen Registern, insbesondere den Steuerregistern,
 der kantonalen Einwohnerdatenplattform und dem Familienzulagenregister, sowie aus Veranlagungssystemen der Steuerbehörden zu beziehen und zu bearbeiten, soweit sie die Daten für die Durchführung der
 Prämienverbilligungen benötigt.
-3 Sie kann im Einzelfall von den Antragstellenden, den Gemeinden,
-den Ausbildungsstätten und den Versicherern Angaben und Belege verlangen über die Personalien, die AHV-Versichertennummer, die Meldeverhältnisse, die Ausbildungssituation, die Versicherungsverhältnisse
-sowie die persönlichen und wirtschaftlichen Verhältnisse der Antragstellenden.
-4 Bei jungen Erwachsenen in Ausbildung kann sie zudem Angaben
-und Belege verlangen über die unterhaltspflichtigen Personen, insbesondere über deren Einkommen und Vermögen und deren AHV-Versichertennummer.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 7
 
 832.01
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
+3 Sie kann im Einzelfall von den Antragstellenden, den Gemeinden,
+den Ausbildungsstätten und den Versicherern Angaben und Belege verlangen über die Personalien, die AHV-Versichertennummer, die Meldeverhältnisse, die Ausbildungssituation, die Versicherungsverhältnisse
+sowie die persönlichen und wirtschaftlichen Verhältnisse der Antragstellenden.
+4 Bei jungen Erwachsenen in Ausbildung kann sie zudem Angaben
+und Belege verlangen über die unterhaltspflichtigen Personen, insbesondere über deren Einkommen und Vermögen und deren AHV-Versichertennummer.
 
 Verlustscheine
 für unbezahlte
@@ -354,20 +353,6 @@ Anwendbares
 Verfahrensrecht
 
 § 32. 1 Für die Ausrichtung von Prämienverbilligungen gilt das Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)6.
-2 In Abweichung von Art. 58 Abs. 1 ATSG ist das Sozialversicherungsgericht dann zur Beurteilung von Beschwerden zuständig, wenn
-der Kanton für die Ausrichtung der Prämienverbilligung zuständig ist.
-
-Strafbestimmungen
-
-§ 33. Mit Busse wird bestraft, wer
-a. vorsätzlich die Meldepflicht gemäss § 12 Abs. 1 verletzt,
-b. vorsätzlich durch falsche Angaben eine zu hohe Prämienverbilligung
-erwirkt.
-
-Aufhebung bisherigen Rechts
-
-§ 34. Das Einführungsgesetz zum Krankenversicherungsgesetz
-vom 13. Juni 1999 wird aufgehoben.
 
 8
 
@@ -375,6 +360,16 @@ Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
 
+2 In Abweichung von Art. 58 Abs. 1 ATSG ist das Sozialversicherungsgericht dann zur Beurteilung von Beschwerden zuständig, wenn
+der Kanton für die Ausrichtung der Prämienverbilligung zuständig ist.
+
+§ 33. Mit Busse wird bestraft, wer
+Strafbestimmungen
+a. vorsätzlich die Meldepflicht gemäss § 12 Abs. 1 verletzt,
+b. vorsätzlich durch falsche Angaben eine zu hohe Prämienverbilligung
+erwirkt.
+§ 34. Das Einführungsgesetz zum Krankenversicherungsgesetz Aufhebung bisherigen Rechts
+vom 13. Juni 1999 wird aufgehoben.
 § 35. Die nachfolgenden Gesetze werden wie folgt geändert:
 Änderung bisa. Das Sozialhilfegesetz vom 14. Juni 19815 wird wie folgt geändert: . . .10 herigen Rechts
 b. Das Gesetz über das Sozialversicherungsgericht vom 7. März 19934
@@ -392,8 +387,10 @@ Inkrafttreten: 1. April 2020.
 8 SR 832.10.
 9 SR 832.102.
 10 Text siehe OS 75, 174.
+11 Eingefügt durch G vom 2. November 2020 (OS 75, 473; ABl 2020-08-28). In
+Kraft seit 15. November 2020.
 2
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 9
