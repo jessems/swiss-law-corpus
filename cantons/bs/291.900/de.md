@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "291.900"
 title: "Reglement über das Anwaltsexamen"
 lang: "de"
-version: "2008-10-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.900/versions/3350/show_as_json"
+version: "2020-11-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.900/versions/5035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3321"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über das Anwaltsexamen
 
-Vom 27. Februar 2003 (Stand 2. Oktober 2008)
+Vom 27. Februar 2003 (Stand 16. November 2020)
 
 Das Appellationsgericht,
 
@@ -41,7 +41,7 @@ beschliesst:
 
 <sup>2</sup> Der schriftliche Teil umfasst eine fünftägige Hausarbeit und zwei Klausuren von je 11 Stunden Dauer. \*
 
-<sup>3</sup> Die Examinatorinnen und Examinatoren, welche vierzehntägige Hausarbeiten erteilt haben, sind berechtigt, in Ergänzung dazu jeweils im Einzelfall mit der betreffenden Kandidatin oder dem Kandidaten ein Kolloquium darüber von maximal 20 Minuten Dauer durchzuführen. Auf ein solches Kolloquium besteht auch im Falle einer ungenügenden Bewertung der Hausarbeit kein Anspruch.
+<sup>3</sup> Die Examinatorinnen und Examinatoren, welche fünftägige Hausarbeiten erteilt haben, sind berechtigt, in Ergänzung dazu jeweils im Einzelfall mit der betreffenden Kandidatin oder dem Kandidaten ein Kolloquium darüber von maximal 20 Minuten Dauer durchzuführen. Auf ein solches Kolloquium besteht auch im Falle einer ungenügenden Bewertung der Hausarbeit kein Anspruch. \*
 
 <sup>4</sup> Der mündliche Teil umfasst fünf mündliche Prüfungen mit einer Prüfungsdauer von je 30 Minuten. Wird eine Kandidatin oder ein Kandidat bei den mündlichen Prüfungen allein geprüft, beträgt die Prüfungsdauer 20 Minuten.
 
@@ -153,6 +153,7 @@ KB 15.03.2003
 | 25.08.2008 | 02.10.2008 | § 9 Abs. 4 | geändert | - |
 | 25.08.2008 | 02.10.2008 | § 14 Abs. 1 | geändert | - |
 | 25.08.2008 | 02.10.2008 | § 14 Abs. 3 | geändert | - |
+| 30.10.2020 | 16.11.2020 | § 4 Abs. 3 | geändert | KB 11.11.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -160,6 +161,7 @@ KB 15.03.2003
 |---|---|---|---|---|
 | Erlass | 27.02.2003 | 16.03.2003 | Erstfassung | KB 15.03.2003 |
 | § 4 Abs. 2 | 25.08.2008 | 02.10.2008 | geändert | - |
+| § 4 Abs. 3 | 30.10.2020 | 16.11.2020 | geändert | KB 11.11.2020 |
 | § 5 | 25.08.2008 | 02.10.2008 | totalrevidiert | - |
 | § 6 Abs. 2 | 25.08.2008 | 02.10.2008 | geändert | - |
 | § 9 Abs. 2 | 25.08.2008 | 02.10.2008 | geändert | - |
