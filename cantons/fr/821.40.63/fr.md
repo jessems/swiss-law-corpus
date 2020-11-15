@@ -1,528 +1,517 @@
 ---
 jurisdiction: "FR"
 number: "821.40.63"
-title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge an Miet- und Pachtzinsen von Gewerbeflächen"
+title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190976/fr"
+version: "2020-11-16"
+source: "https://www.lexfind.ch/tolv/192007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
 
 821.40.63
 Ordonnance sur les mesures économiques destinées à lutter
-contre les effets du coronavirus par un soutien aux loyers
-ou fermages de locaux commerciaux (OMEB COVID-19)
-du 21.04.2020 (version entrée en vigueur le 11.09.2020)
+contre les effets du coronavirus par un soutien aux cas de
+rigueur (OMECR COVID-19)
+du 16.11.2020 (version entrée en vigueur le 16.11.2020)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
-(Cst.);
-Vu l'ordonnance du 6 avril 2020 sur les mesures économiques à la suite du
-coronavirus (OME COVID-19);
+Vu l'article 12 de la loi fédérale du 25 septembre 2020 sur les bases légales
+des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID19 (Loi COVID-19);
+Vu les articles 6 et 7 de la loi du 14 octobre 2020 approuvant les mesures ur gentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19;
+Vu la loi du 17 novembre 1999 sur les subventions (LSub);
 Considérant:
-Par le biais d'une ordonnance-cadre, le Conseil d'Etat a décidé des mesures
-d'urgence sous la forme d'une enveloppe financière globale, de modalités
-d'application différées en matière de fiscalité cantonale, de modalités d'application facilitées des instruments de soutien économique existants et d'aides
-spécifiques à divers secteurs économiques particulièrement touchés par la
-crise. Ces mesures ciblées de soutien sont ordonnées en complément et de
-manière subsidiaire à celles qui sont ordonnées par la Confédération.
-Les mesures sanitaires ordonnées à ce jour par les autorités ont directement
-touché bon nombre de propriétaires et de locataires de locaux commerciaux.
-Certains ont dû immédiatement fermer leur établissement et réduire leur activité à zéro. D'autres, malgré le maintien de l'ouverture de leur commerce, ont
-vu leur chiffre d'affaires chuter considérablement en raison de la forte réduction de leur clientèle.
-Le Conseil d'Etat a la volonté de compenser une partie des pertes financières
-subies par les petites entreprises et les indépendants en prenant en charge une
-partie de leur loyer, ou de leur fermage, aux conditions fixées par la présente
-ordonnance.
+Les Chambres fédérales ont introduit à l'article 12 Loi COVID-19 la possibilité pour la Confédération, dans des cas de rigueur, à la demande d'un ou de
+plusieurs cantons, de soutenir financièrement les entreprises particulièrement
+touchées par les conséquences de l'épidémie de COVID-19 en raison de la
+nature même de leur activité économique, en particulier les entreprises actives dans la chaîne de création de valeur du secteur évènementiel, les forains, les prestataires du secteur des voyages ainsi que les entreprises touristiques pour autant que les cantons participent pour moitié au financement.
+La Loi COVID-19 prévoit qu'un cas de rigueur existe si le chiffre d'affaires
+annuel est inférieur à 60 % de la moyenne pluriannuelle, que la situation patrimoniale et la dotation en capital globales doivent être prises en considération, que le soutien n'est accordé que si les entreprises étaient rentables ou
+viables avant le début de la crise du COVID-19 et à condition qu'elles n'aient
+pas déjà bénéficié d'autres soutiens financiers de la Confédération à l'exclusion des indemnités en cas de réduction de l'horaire de travail, des allocations
+pour perte de gains et des crédits selon l'ordonnance sur les cautionnements
+solidaires liés au COVID-19 du 25 mars 2020. Elle permet d'octroyer des
+contributions à fonds perdu aux entreprises concernées.
+En étroite collaboration avec les cantons, le Département fédéral des finances
+(DFF) et le Secrétariat d'Etat à l'économie (SECO) ont développé un projet
+d'ordonnance fédérale sur les cas de rigueur pour les entreprises en relation
+avec l'épidémie COVID-19 (ordonnance sur les cas de rigueur COVID-19)
+1
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+afin de régler les conditions de participation de la Confédération aux mesures
+cantonales en la matière, ordonnance dont l'entrée en vigueur est prévue pour
+fin 2020.
+Dans la mesure où de fortes incertitudes demeurent encore quant aux incidences économiques du COVID-19 et à la meilleure manière d'y faire face, le
+Conseil d'Etat et le Grand Conseil ont jugé opportun, en complément des mesures urgentes et des mesures accompagnant le plan de relance, mesures
+avant tout sectorielles, de pouvoir accorder rapidement un soutien approprié
+aux situations particulières et individuelles qui pourraient se présenter.
+Afin de bénéficier du soutien fédéral et ainsi renforcer l'aide prévue par le
+Grand Conseil, le Conseil d'Etat a développé une ordonnance d'exécution répondant aux exigences fédérales.
 Sur la proposition de la Direction de l'économie et de l'emploi,
 
 Arrête:
-
-1
-
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
-
-821.40.63
-
+1 But et définitions
 Art. 1
 But
 1
-La présente ordonnance vise à atténuer les conséquences de la pandémie de
-coronavirus (COVID-19) principalement sur les petites entreprises et les indépendants, acteurs du tissu économique fribourgeois, par l'octroi d'une
-contribution individuelle au sens de l'article 5 de la loi du 17 novembre 1999
-sur les subventions (LSub) sous la forme d'une prise en charge d'une partie du
-loyer ou du fermage dû ou de l'intérêt dû sur les fonds étrangers (crédits hypothécaires).
+La présente ordonnance régit les conditions dans lesquelles l'Etat peut octroyer un soutien financier aux entreprises qualifiées de «cas de rigueur» en
+raison de la crise du coronavirus.
+2
+Les mesures de soutien en faveur des cas de rigueur peuvent prendre la
+forme de contributions non remboursables (ci-après: soutiens à fonds perdu),
+de prêts, de cautionnements ou de garanties.
+3
+Ces mesures de soutien sont assimilées à des contributions individuelles au
+sens de l'article 5 LSub et à des subventions au sens du droit fiscal.
 Art. 2
-Financement
+Moyens financiers
 1
-Un montant de 20 millions de francs est alloué à cette fin.
+Un montant maximum de 15 millions de francs est alloué à ces fins confor mément à l'article 6 al. 1 de la loi du 14 octobre 2020 approuvant les mesures
+urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19.
 2
-Il est prélevé sur l'enveloppe globale mise à disposition par le Conseil d'Etat
-conformément à l'article 2 OME COVID-19.
+En cas de traitement des demandes par un tiers mandaté, les frais sont couverts par le montant prévu à l'alinéa 1.
+3
+Ce montant sera augmenté des montants provenant de l'ordonnance fédérale
+sur les cas de rigueur pour les entreprises en relation avec l'épidémie COVID19 (ordonnance sur les cas de rigueur COVID-19), sous réserve de l'approbation par le SECO.
+2
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
 Art. 3
-Conditions d'octroi de l'aide à fonds perdu
+Entreprises
 1
-Les conditions d'octroi de l'aide au loyer ou au fermage accordée en vertu
-de la présente ordonnance sont les suivantes:
-a) bénéficiaires de l'aide: peuvent déposer une demande les entreprises et
-les indépendants au sens de l'article 12 de la loi fédérale du 6 octobre
-2000 sur la partie générale des assurances sociales, dont l'activité économique a été touchée de manière significative par les effets du COVID-19, et les établissements publics au bénéfice d'une patente de type
-A, B, C, D, F ou H au sens de l'article 14 de la loi du 24 septembre
-1991 sur les établissements publics;
-b) objet de l'aide: l'aide porte sur la prise en charge de tout ou partie du
-loyer ou du fermage des locaux consacrés à l'activité économique du
-bénéficiaire afférent au mois de juillet 2020; sont exclus de l'aide:
-1.
-les loyers ou fermages faisant déjà l'objet d'un soutien au travers
-des aides particulières dans le domaine du tourisme en application
-de l'ordonnance sur les mesures économiques destinées à lutter
-contre les effets du coronavirus dans le domaine du tourisme
-(MET COVID-19);
-2.
-les loyers ou fermages conclus par des collectivités publiques;
-c) renonciation du bailleur: le bailleur renonce, sous forme d'abandon de
-créance, à percevoir les loyers ou fermages de juin et juillet 2020, hors
-charges, jusqu'à concurrence des montants prévus aux lettres d ou e ou
-à hauteur du montant forfaitaire de l'alinéa 2 s'il s'agit d'un bail d'habitation;
-
+Sont considérées comme entreprise au sens de la présente ordonnance les
+sociétés en raison individuelle, les sociétés de personnes et les personnes morales au sens du droit suisse.
 2
-
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
-
-d)
-
-e)
-
-f)
-
-g)
-
-h)
-i)
-
-j)
-
-k)
-
-l)
-
-m)
-n)
-
-821.40.63
-
-étendue de la prise en charge: l'Etat prend en charge le loyer ou le fermage du mois de juillet 2020, hors charges, à hauteur de celui auquel le
-bailleur aura renoncé; le montant de l'aide ne peut toutefois excéder
-5000 francs;
-établissements publics: le montant de l'aide portant sur le loyer ou le
-fermage de locaux soumis à une patente au sens de la lettre a correspond à celui auquel le bailleur aura renoncé; en dérogation à la lettre d,
-le montant de l'aide ne peut toutefois excéder 7000 francs;
-clause résolutoire: l'octroi de l'aide par l'Etat, sous forme d'un remboursement au bailleur, rend effectif l'abandon de créances prévu à la
-lettre c;
-ayants droit économiques: le propriétaire et le locataire peuvent être une
-seule et même personne juridique et représenter le même ayant droit
-économique;
-limitation des demandes: pas de limite;
-absence de mise en demeure et de résiliation de bail: le bailleur atteste
-qu'aucune mise en demeure pour des loyers ou fermages impayés et
-qu'aucune résiliation de bail n'a été notifiée au locataire ou au fermier ni
-n'est prévue;
-obligation de renseigner: la Promotion économique du canton de Fribourg (ci-après: la PromFR) est autorisée à exiger du requérant qu'il lui
-fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande; si le requérant ne fournit
-pas les renseignements demandés dans le délai imparti, il est présumé
-retirer sa demande;
-charges sociales: le bénéficiaire atteste qu'il a régulièrement payé les
-charges sociales lui incombant et celles qu'il doit verser pour le compte
-de ses employés;
-impôts: le bénéficiaire atteste qu'il est à jour s'agissant de sa situation
-fiscale, notamment en ce qui concerne le respect des délais de dépôt de
-ses déclarations fiscales, le paiement de ses impôts et les retenues de
-l'impôt à la source de ses employés;
-délai de dépôt des demandes: jusqu'au 31 juillet 2020;
-rétroactivité: les demandes soumises à l'Etat sont continuellement reconsidérées en fonction des modifications de la présente ordonnance.
-
-3
-
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
-
-821.40.63
-
-Les conditions d'octroi de l'aide à l'intérêt dû sur les fonds étrangers accordée en vertu de la présente ordonnance sont identiques à celles de l'alinéa 1
-du présent article, à l'exception des modifications suivantes:
-a) objet de l'aide: l'aide porte sur la prise en charge de tout ou partie de
-l'intérêt dû sur les fonds étrangers permettant de financer les locaux
-consacrés à l'activité économique du bénéficiaire (crédits hypothécaires); sont exclus de l'aide:
-1.
-les intérêts dus sur des fonds étrangers faisant déjà l'objet d'un
-soutien au travers des aides particulières dans le domaine du tourisme en application de l'ordonnance sur les mesures économiques
-destinées à lutter contre les effets du coronavirus dans le domaine
-du tourisme (MET COVID-19);
-b) étendue de la prise en charge: l'Etat prend en charge l'intérêt effectif dû
-pour les mois de juin et juillet 2020; le montant total de l'aide ne peut
-toutefois excéder 5000 francs;
-c) établissements publics: le montant de l'aide portant sur l'intérêt dû lié au
-financement de locaux soumis à une patente au sens de l'alinéa 1 let. a,
-en dérogation à l'alinéa 1a let. b, du présent article ne peut toutefois excéder 7000 francs;
-d) délai de dépôt des demandes: jusqu'au 31 juillet 2020.
-2
-Lorsque la surface consacrée à l'activité commerciale du bénéficiaire est
-soumise à un bail d'habitation, le montant pris en charge est forfaitairement
-fixé à 500 francs. L'aide financière accordée en vertu du présent alinéa est
-soumise à la condition que l'activité concernée procure au bénéficiaire sa
-source de revenu principale, en sus des conditions mentionnées à l'alinéa 1.
-2a
-Lorsque la surface consacrée à l'activité commerciale du bénéficiaire est
-partie intégrante d'un immeuble à usage d'habitation par ledit bénéficiaire, le
-montant pris en charge équivaut à 30 % de l'intérêt effectif dû pour deux
-mois; le montant de l'aide ne peut toutefois excéder 1000 francs. Au surplus,
-la condition de l'alinéa 2 du présent article s'applique.
-3
-Le montant de l'aide octroyée par l'Etat au sens du présent article fera partie
-intégrante de la comptabilité commerciale de l'entité bénéficiaire.
-1a
-
+Sont exclues des mesures de soutien au sens de la présente ordonnance les
+entreprises:
+a) dans lesquelles la Confédération, le canton ou les communes détiennent
+au total plus de 10 % du capital, de manière directe ou indirecte;
+b) qui, dans le canton, n'exercent pas d'activité commerciale, n'emploient
+pas de personnel ou n'ont pas de locaux propres;
+c) qui ont déjà bénéficié d'un soutien financier de l'Etat ou de la Confédération au sens de l'article 10 de la présente ordonnance.
 Art. 4
-Modalités
+Cas de rigueur
 1
-Les modalités de dépôt et de traitement des demandes d'aide en vertu de
-l'article 3 al. 1 de la présente ordonnance sont les suivantes:
-a) formule cosignée: la demande est adressée à la PromFR par le biais
-d'une formule dûment complétée et cosignée par le locataire, ou le fermier, et par le bailleur; à cette fin, la PromFR met à disposition ladite
-formule sur son site Internet: www.promfr.ch;
-4
+Sont considérées comme «cas de rigueur» les entreprises particulièrement
+touchées par les conséquences de l'épidémie de COVID-19 en raison de la
+nature même de leur activité économique, en particulier les entreprises actives dans la chaîne de création de valeur du secteur évènementiel, les forains, les prestataires du secteur des voyages ainsi que les entreprises touristiques.
+2
+Un cas de rigueur existe si le chiffre d'affaires annuel de l'entreprise est inférieur à 60 % de la moyenne pluriannuelle (chiffre d'affaires de référence) en
+raison des effets des mesures prises par les autorités afin de lutter contre la
+pandémie.
+3
+La situation patrimoniale et la dotation en capital globales doivent être
+prises en considération.
+2
 
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
+Conditions relatives aux entreprises
+
+Art. 5
+Date de création, siège et chiffre d'affaires
+1
+La demanderesse atteste que:
+a) elle a été inscrite au registre du commerce avant le 1 er mars 2020 ou, en
+cas de défaut de cette inscription, a été créée avant le 1er mars 2020;
+b) elle a comptabilisé un chiffre d'affaires d'au minimum 50'000 francs
+pour l'année 2019;
+c) elle a son siège et sa direction effective dans le canton de Fribourg et y
+exerce une activité commerciale;
+2
+Elle dispose d'un numéro d'identification d'entreprise (IDE) actif.
+3
 
 821.40.63
 
-b)
+COVID-19, soutien aux cas de rigueur – O
 
-documents complémentaires: la formule est accompagnée d'une copie
-du contrat de bail, ou de fermage; au besoin, la PromFR peut demander
-une copie des derniers comptes et/ou de la dernière déclaration fiscale
-du requérant;
-c) demande d'aide forfaitaire: pour une demande d'aide au sens de l'article
-3 al. 2 de la présente ordonnance, la remise du dernier avis de taxation
-est obligatoire;
-d) ayant droit unique: lorsque propriétaire et locataire sont une seule et
-même personne juridique, une copie des derniers comptes est exigée.
-2
-En cas d'absence de régie, le requérant s'adresse directement à son propriétaire.
-2a
-Les modalités de dépôt et de traitement des demandes d'aide en vertu de
-l'article 3 al. 1a de la présente ordonnance sont les suivantes:
-a) formule signée: la demande est adressée à la PromFR par le biais d'une
-formule dûment complétée et signée; à cette fin, la PromFR met à disposition ladite formule sur son site Internet: www.promfr.ch;
-b) documents complémentaires: la formule est accompagnée d'une copie
-des pièces justifiant l'endettement bancaire; au besoin, la PromFR peut
-demander une copie des derniers comptes et/ou de la dernière déclaration fiscale du requérant.
+Si l'entreprise a commencé son activité commerciale le 1er janvier 2020 ou
+plus tard, ou si elle a été créée en 2019 et présente ainsi un exercice supérieur
+à une année, le chiffre d'affaires visé à l'alinéa 1 let. b est celui qui a été réalisé entre le 1er janvier 2019 et le 29 février 2020, calculé sur douze mois.
 3
-En remplissant la formule de demande, les requérants autorisent la PromFR
-à échanger toutes les données contenues dans leurs demandes avec d'autres
-autorités publiques (fédérales, cantonales et communales) qu'ils délient de
-leur secret de fonction, bancaire et fiscal, en relation avec le traitement de ces
-données. Des contrôles seront effectués.
-4
-Si une aide fédérale extraordinaire doit être accordée pour la période couverte par la présente ordonnance, le montant de l'aide fédérale sera déduit de
-celui de l'aide cantonale perçu pour cette même période.
-Art. 5
-Divers
+
+Art. 6
+Situation patrimoniale et dotation en capital
 1
-Il n'existe pas de droit à l'obtention de l'aide financière.
+La demanderesse atteste que:
+a) elle était rentable ou viable avant le début de la crise du COVID-19;
+b) elle a pris des mesures d'assainissement, respectivement d'autofinancement pouvant raisonnablement être exigées d'elle;
+c) elle n'a pas déjà bénéficié d'autres soutiens financiers COVID de l'Etat
+ou de la Confédération, à l'exception de ceux admis à l'article 10 al. 2.
+Art. 7
+Viabilité ou rentabilité
+1
+Est considérée comme rentable ou viable en vertu de l'article 6 al. 1 let. a,
+l'entreprise qui atteste que:
+a) elle n'est pas surendettée au moment du dépôt de la demande et n'était
+pas surendettée entre le 1er janvier 2019 et le dépôt de la demande;
+b) elle ne fait pas l'objet d'une procédure de faillite, d'une procédure
+concordataire ou d'une liquidation au moment du dépôt de la demande;
+c) elle n'avait pas, le 15 mars 2020, d'arriérés d'impôts envers la Confédération, les cantons ou les communes ni d'arriérés de cotisations sociales;
+d) elle a établi un plan financier à moyen terme montrant de manière crédible que le financement de l'entreprise au moyen de la mesure pour les
+cas de rigueur peut être assuré pendant toute la durée du plan financier.
 2
-La PromFR traite les demandes en conformité avec l'article 36 al. 1 LSub.
-3
-Conformément à l'article 37 LSub, l'Etat exige du bénéficiaire la restitution
-totale ou partielle de l'aide versée indûment.
+Les conditions de l'alinéa 1 du présent article s'appliquent de manière alternative ou cumulative selon la nature juridique de la demanderesse et les
+règles de la loi fédérale du 30 mars 1911 complétant le Code civil suisse
+(Livre cinquième: Droit des obligations) y liées.
+Art. 8
+Mesures d'assainissement, respectivement d'autofinancement
+1
+A pris des mesures d'assainissement, respectivement d'autofinancement raisonnablement exigibles en vertu de l'article 6 al. 1 let. b, l'entreprise qui atteste que:
+a) elle a pris les mesures nécessaires pour protéger les liquidités et la base
+de capital de l'entreprise;
+b) elle a épuisé un éventuel crédit COVID-19 fédéral contracté sous la
+forme d'une limite en compte courant.
+
 4
-Les dispositions pénales de l'article 41 LSub sont applicables au demeurant.
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+L'entreprise doit attester qu'elle utilisera le soutien financier obtenu en vertu
+de la présente ordonnance pour son propre usage.
+2
+
+Art. 9
+Restriction d'utilisation
+1
+La demanderesse atteste que:
+a) elle ne distribue aucun dividende ou tantième
+1.
+pendant au moins 5 ans à compter de l'octroi du soutien à fonds
+perdu;
+2.
+pendant toute la durée du prêt, du cautionnement ou de la garantie.
+b) elle utilisera le soutien obtenu en vertu de la présente ordonnance pour
+son propre usage.
+Art. 10
+Interdiction du cumul de subventions
+1
+Il n'est pas alloué de soutien financier au sens des cas de rigueur si l'entreprise a bénéficié d'un ou de plusieurs soutiens financiers dans le cadre des
+mesures prises par les autorités pour lutter contre les effets de la pandémie
+dans les domaines de la culture, du sport, des transports publics ou des médias.
+2
+Ne tombe pas sous le coup de l'interdiction du cumul de subventions:
+a) les soutiens financiers ordinaires aux entreprises prévus en dehors de la
+crise COVID-19, notamment dans le domaine de la politique régionale,
+de la promotion économique et de l'énergie;
+b) les indemnités pour réduction d'horaire de travail (RHT) et les allocations pour perte de gain (APG) ainsi que leurs pendants cantonaux introduit par la loi du 14 octobre 2020 complétant les mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes (LMEI
+COVID-19);
+c) les soutiens prévus par l'ordonnance du 21 avril 2020 sur les mesures
+économiques destinées à lutter contre les effets du coronavirus par un
+soutien aux loyers ou fermages de locaux commerciaux (OMEB COVID-19) et par l'ordonnance du 16 novembre 2020 sur les mesures d'accompagnement pour les établissements contraints à la fermeture sur décision des autorités lors de la deuxième vague de coronavirus (OMAF
+COVID-19).
 
 5
 
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
-
 821.40.63
 
-Art. 6
-Durée de validité
+COVID-19, soutien aux cas de rigueur – O
+
+Il en va de même pour les bénéficiaires du soutien obtenu en vertu de l'ordonnance du 14 avril 2020 sur les mesures économiques destinées à lutter
+contre les effets du coronavirus dans le domaine du tourisme (MET COVID19). En cas d'éligibilité, la contribution perçue sera déduite du montant de la
+présente contribution.
+3
+
+Art. 11
+Perte de chiffre d'affaires
 1
-Pour autant qu'elle est approuvée par le Grand Conseil, la présente ordonnance reste en vigueur aussi longtemps que des mesures d'exécution sont nécessaires à sa mise en œuvre. Le Conseil d'Etat procède à son abrogation formelle dès que cette mise en œuvre est achevée.
+La demanderesse atteste également une perte de chiffre d'affaires en 2020
+d'au moins 40 % en comparaison au chiffre d'affaires moyen des années 2018
+et 2019 en raison des mesures ordonnées par les autorités aux fins de la lutte
+contre l'épidémie de COVID-19.
 2
-A défaut d'approbation par le Grand Conseil, elle expire au terme du délai
-d'une année prévu par l'article 117 Cst.
+Le chiffre d'affaires 2020 déterminant pour la perte de chiffre d'affaires est
+calculé sur la base de la valeur des biens vendus et des services fournis, à laquelle s'ajoutent les indemnités reçues en 2020 en cas de réduction de l'horaire de travail (RHT) et de perte de gain (APG) liées au COVID-19, ainsi
+que leurs pendants cantonaux en vertu de la LMEI COVID-19 perçus pour la
+période 2020.
+3
+Pour les entreprises créées après le 31 décembre 2017, le chiffre d'affaires
+2019 calculé conformément à l'article 5 al. 3 est réputé chiffre d'affaires
+moyen des années 2018 et 2019.
+3
+
+Calcul, montant maximal et durée du soutien
+
+Art. 12
+Principe
+1
+Le calcul et la forme du soutien financier au sens de la présente ordonnance
+tiennent compte des coûts fixes et des fonds propres, respectivement de la situation patrimoniale de l'entreprise et de ses principaux ayants droit économiques.
+2
+La situation patrimoniale d'un ayant droit économique est prise en considération dès lors que sa participation au capital de la société atteint au moins un
+tiers dudit capital.
+Art. 13
+Prise en charge des coûts fixes
+1
+Le soutien financier aux cas de rigueur consiste en la prise en charge partielle des coûts fixes de l'entreprise, au maximum à hauteur d'un pourcentage
+équivalent à la perte de chiffre d'affaires.
+2
+Les coûts fixes pris en considération comprennent:
+a) les salaires versés par l'entreprise, après déduction de l'indemnité RHT
+ou des APG et de leurs pendants cantonaux prévus par la LMEI;
 
 6
 
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+b)
+
+50 % des coûts liés aux frais de publicité et de représentation et frais
+analogues;
+c) les autres coûts fixes directement liés à l'exploitation (loyer, électricité,
+etc.), après déduction des contributions y liées déjà versées dans le
+cadre d'une mesure visant à contrer les effets de la crise due au coronavirus (notamment le soutien cantonal perçu par le biais de l'OMEB COVID-19 et le renoncement à la perception du loyer accordé par le
+bailleur dans ce cadre et de l'OMAF COVID-19).
+3
+Sont pris en compte les coûts correspondant à la période pour laquelle le
+soutien est demandé.
+Art. 14
+
+Prise en compte de la situation patrimoniale de l'entreprise et de
+ses principaux ayants droit économiques
+1
+La fixation de la contribution tient compte de la situation de fortune de l'entreprise et de son ou de ses principaux ayants droit économiques.
+2
+Pour les sociétés de capitaux, la contribution est réduite de la somme des
+fonds propres disponibles au 31 décembre 2019, soit les réserves et les bénéfices reportés, à laquelle est ajoutée le tiers de la valeur du capital-actions ou
+du capital social et des comptes-courants actionnaire au passif. Sont réservés
+les comptes-courants actionnaire liés à l'exploitation de la société.
+3
+Pour les demanderesses en raison individuelle ou société de personnes, la
+réduction correspond au maximum à 50 % de leur fortune privée et commerciale au 31 décembre 2019.
+4
+La réduction de la contribution par le biais de l'imputation sur la fortune se
+fait pour l'une moitié sur la contribution versée en 2020 et pour l'autre moitié
+sur la contribution versée en 2021.
+5
+En cas d'existence avérée de réserves latentes excédant le calcul de la
+contribution, celle-ci prend la forme d'un prêt sans intérêt ou d'un cautionnement.
+6
+Dans la mesure où la situation fiscale du ou des principaux ayants droit économiques détenant plus du tiers de la fortune de la société démontre une capacité financière qui excède le calcul de la contribution, celle-ci prend la
+forme d'un prêt sans intérêt ou d'un cautionnement.
+Art. 15
+Montant maximal
+1
+Le montant maximal de la contribution par demanderesse, quelle qu'en soit
+la forme au sens de l'article 1 al. 2, est plafonné à 10 % du chiffre d'affaires
+de la demanderesse au sens de l'article 10 mais au maximum à 500'000 francs
+pour l'entier de la période au sens de l'article 16.
+
+7
 
 821.40.63
 
+COVID-19, soutien aux cas de rigueur – O
+
+Art. 16
+Durée
+1
+Les mesures prévues par la présente ordonnance s'étendent du 1er avril 2020
+au 30 avril 2021.
+4
+
+Procédure
+
+Art. 17
+Demande
+1
+Les entreprises qui s'estiment éligibles à la mesure de soutien aux cas de rigueur déposent leur demande au moyen du formulaire officiel, auprès du Secrétariat général de la Direction de l'économie et de l'emploi (ci-après: le Service), avec la mention «cas de rigueur – demande de soutien». En cas de mise
+à disposition d'un dispositif électronique sur le site www.promfr.ch, celui-ci
+sera privilégié.
+2
+Elles annexent à leur demande:
+a) les états financiers, soit au minimum leur bilan et comptes de pertes et
+profits des années 2018 et 2019;
+b) le document attestant de leur chiffre d'affaires pour l'année 2020, respectivement pour les 3 premiers trimestres 2020 si la demande est déposée jusqu'au 31 décembre 2020;
+c) le document attestant de leurs charges de personnel pour la période relative à la demande;
+d) le décompte des indemnités RHT ou des APG touchées et leurs pendants cantonaux prévus par la LMEI pour la période relative à la demande, le cas échéant le décompte des soutiens touchés sur la base de
+l'OMEB et de l'OMAF;
+e) l'attestation que l'entreprise a régulièrement payé les charges sociales à
+sa charge et celles qu'elle doit verser pour le compte de ses employé-e-s;
+f)
+l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale,
+notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à
+la source de ses employé-e-s;
+g) un extrait récent du registre des poursuites;
+h) un plan financier à moyen terme montrant de manière crédible que le financement de l'entreprise au moyen de la mesure pour les cas de rigueur peut être assuré pendant toute la durée du plan financier.
+3
+En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 2 let. b, c, et d doivent être produits à nouveau.
+
+8
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+Le Service est autorisé à exiger de l'entreprise requérante qu'elle lui fournisse, dans des délais raisonnables, les compléments et/ou clarifications nécessaires au traitement de la demande. Si celle-ci ne fournit pas les renseignements demandés dans le délai imparti, elle est présumée retirer sa demande.
+Cette obligation de renseigner s'étend également au-delà de la période de soutien, dans la mesure où des contrôles sont nécessaires.
+5
+Par le dépôt de sa demande, l'entreprise requérante autorise le Service à
+échanger toutes les données contenues dans celle-ci avec d'autres autorités
+publiques (fédérales, cantonales et communales), qu'elle délie de leur secret
+de fonction et fiscal, en relation avec le traitement de sa demande.
+6
+Le Service peut s'adjoindre les services d'un tiers mandaté afin de traiter les
+demandes, en collaboration avec le Service cantonal des contributions (SCC).
+7
+L'article 7 de la loi du 14 octobre 2020 approuvant les mesures urgentes du
+Conseil d'Etat visant à surmonter l'épidémie de COVID-19 demeure réservé.
+4
+
+Art. 18
+Délais
+1
+La demande est introduite comme suit:
+a) jusqu'au 31 janvier 2021 pour la période de soutien comprise entre le 1 er
+avril et le 30 septembre 2020;
+b) le 31 janvier 2021 pour le 4e trimestre 2020; l'entreprise peut introduire
+une seule demande pour l'ensemble du soutien portant sur 2020;
+c) le 30 avril 2021 pour le 1er trimestre 2021.
+2
+Une première demande au sens de l'article 17 al. 1 peut être introduite à partir de n'importe laquelle des périodes mentionnées dans le précédent alinéa.
+Art. 19
+Compétences décisionnelle et financières
+1
+Toute décision d'octroi ne peut intervenir que dans les limites des disponibilités financières, au sens de l'article 2.
+2
+La Direction de l'économie et de l'emploi (DEE), respectivement le Conseil
+d'Etat, statuent par voie de décision.
+3
+Pour l'octroi des contributions au sens de la présente ordonnance, les compétences financières sont fixées comme suit:
+a) jusqu'à 100'000 francs pour la DEE;
+b) au-delà, pour le Conseil d'Etat.
+
+9
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+5
+
+Divers
+
+Art. 20
+Comptabilisation
+1
+Les contributions versées au titre de la présente ordonnance doivent être
+identifiées de manière spécifique dans les comptes de l'Etat.
+2
+L'Administration des finances fournit les instructions nécessaires à cet effet.
+Art. 21
+Contrôles
+1
+Le Service assure le suivi du traitement des demandes et de l'allocation des
+contributions en conformité avec l'article 36 al. 1 LSub.
+2
+Conformément à l'article 37 LSub, l'Etat exige du bénéficiaire la restitution
+totale ou partielle des contributions versées indûment.
+3
+Les dispositions pénales de l'article 41 LSub sont en outre applicables.
+4
+Des contrôles peuvent être effectués en tout temps par l'Inspection des finances, y compris après l'allocation des contributions.
+Art. 22
+Droit au soutien financier
+1
+Il n'existe aucun droit à l'obtention du soutien financier prévu par la présente
+ordonnance.
+Art. 23
+Protection des données
+1
+Les données sont collectées par le Service dans le cadre de l'article 17.
+2
+Les données collectées conformément à l'alinéa 1 peuvent être communiquées à d'autres autorités publiques dans le cadre de l'accomplissement de
+leur(s) tâche(s) légale(s) respective(s), sous réserve de l'existence d'une disposition légale pour l'utilisation des données. Des contrôles seront effectués.
+3
+Le Service est responsable du traitement des données. Il peut déléguer cette
+tâche à un tiers externe à l'administration.
+4
+Tout traitement de données effectué directement par le Service ou par un
+tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
+Art. 24
+
+Obligations de l'entreprise bénéficiaire, révocation de la décision
+et restitution de la contribution
+1
+Les obligations de l'entreprise bénéficiaire, la révocation de la décision et la
+restitution de la contribution sont réglées conformément aux dispositions de
+la LSub.
+10
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
+
+6
+
+Dispositions finales
+
+Art. 25
+Droit fédéral
+1
+En cas de modification des conditions de l'ordonnance fédérale sur les cas
+de rigueur COVID-19, celles-ci s'appliquent de suite si elles sont plus favorables à la demanderesse dans l'attente des modifications de la présente ordonnance.
+2
+La participation de la Confédération aux mesures cantonales prévues par la
+présente ordonnance est conditionnée à l'approbation de celle-ci par le Secrétariat d'Etat à l'économie (SECO).
+Art. 26
+Durée de validité
+1
+La présente ordonnance reste en vigueur jusqu'au 30 juin 2021. Selon l'évolution de la situation, sa durée de validité peut être prolongée.
+
+11
+
+821.40.63
+
+COVID-19, soutien aux cas de rigueur – O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-21.04.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-01.09.2020
+16.11.2020
 
 Acte
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 3 al. 1, a)
-Art. 3 al. 1, g)
-Art. 3 al. 1, h)
-Art. 3 al. 1, m)
-Art. 3 al. 1a
-Art. 3 al. 2a
-Art. 4 al. 1
-Art. 4 al. 1, c)
-Art. 4 al. 1, d)
-Art. 4 al. 2a
-Art. 4 al. 4
-Art. 3 al. 1, d)
-Art. 3 al. 1, e)
-Art. 3 al. 1, m)
-Art. 3 al. 1, n)
-Art. 3 al. 1a, b)
-Art. 3 al. 1a, c)
-Art. 3 al. 1a, d)
-Art. 6
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
 
 Entrée en
 vigueur
-24.04.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-09.06.2020
-11.09.2020
+16.11.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-24.04.2020
-08.05.2020
-08.05.2020
-08.05.2020
-09.06.2020
-09.06.2020
-08.05.2020
-08.05.2020
-08.05.2020
-09.06.2020
-09.06.2020
-08.05.2020
-09.06.2020
-09.06.2020
-09.06.2020
-08.05.2020
-08.05.2020
-08.05.2020
-08.05.2020
+16.11.2020
 
 Source (ROF depuis 2002)
 
-2020_041
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_049
-2020_076
-2020_076
-2020_076
-2020_076
-2020_076
-2020_076
-2020_076
-2020_106
+2020_148
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 1 al. 1
-Art. 2 al. 1
-Art. 3 al. 1, a)
-Art. 3 al. 1, d)
-Art. 3 al. 1, e)
-Art. 3 al. 1, g)
-Art. 3 al. 1, h)
-Art. 3 al. 1, m)
-Art. 3 al. 1, m)
-Art. 3 al. 1, n)
-Art. 3 al. 1a
-Art. 3 al. 1a, b)
-Art. 3 al. 1a, c)
-Art. 3 al. 1a, d)
-Art. 3 al. 2a
-Art. 4 al. 1
-Art. 4 al. 1, c)
-Art. 4 al. 1, d)
 
 Type de
 modification
 acte de base
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
 
 Adoption
-21.04.2020
-05.05.2020
-05.05.2020
-05.05.2020
-09.06.2020
-09.06.2020
-05.05.2020
-05.05.2020
-05.05.2020
-09.06.2020
-09.06.2020
-05.05.2020
-09.06.2020
-09.06.2020
-09.06.2020
-05.05.2020
-05.05.2020
-05.05.2020
-05.05.2020
+16.11.2020
 
-7
+12
 
-2020_041
-2020_049
-2020_049
-2020_049
-2020_076
-2020_076
-2020_049
-2020_049
-2020_049
-2020_076
-2020_076
-2020_049
-2020_076
-2020_076
-2020_076
-2020_049
-2020_049
-2020_049
-2020_049
-
-COVID-19, soutien aux loyers ou fermages de locaux commerciaux - O
-Elément touché
-Art. 4 al. 2a
-Art. 4 al. 4
-Art. 6
-
-Type de
-modification
-introduit
-introduit
-introduit
-
-Adoption
-05.05.2020
-05.05.2020
-01.09.2020
-
-8
-
-Entrée en
-vigueur
-08.05.2020
-08.05.2020
-11.09.2020
-
-821.40.63
-
-Source (ROF depuis 2002)
-2020_049
-2020_049
-2020_106
+2020_148
