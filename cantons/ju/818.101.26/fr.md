@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-11-02"
-source: "https://www.lexfind.ch/tolv/191907/fr"
+version: "2020-11-16"
+source: "https://www.lexfind.ch/tolv/192010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID19
 vu l'article 90, alinéa 2, de la Constitution cantonale3),
 vu l'article 5, alinéa 2, lettre e, de la loi du 13 décembre 2006 sur la protection
 de la population et la protection civile4),
-vu l'article 23 de la loi sanitaire du 14 décembre 1990 5),
+vu l'article 23 de la loi sanitaire du 14 décembre 19905),
 arrête :
 
 But
@@ -245,7 +245,7 @@ jour durant une heure, moyennant le respect de mesures de précaution
 strictes;
 c) toutes les autres visites sont interdites;
 d) dans des cas de rigueur (p. ex. situations de fin de vie), la direction de
-l’institution peut, sous sa propre responsabilité, autoriser des dérogations
+l’institution peut, sous sa propre responsabilité, autoriser des dérogations.
 .
 
 f) Dispositions
@@ -263,13 +263,13 @@ b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
 pour des raisons particulières, notamment médicales.
 2 Dans les écoles du secondaire I et II, l’éducation physique ne peut avoir lieu
 
-qu’à l’extérieur, moyennant le port du masque et le respect des distances.
+qu’à l’extérieur, moyennant le port du masque ou le respect des distances.12)
 
 Suspension du
 régime ordinaire
 
-Art. 9g10) Durant la période de validité des articles 9a à 9f de la présente
-ordonnance, l’application des articles 5 à 9 est suspendue.
+Art. 9g10)12) Durant la période de validité des articles 9a à 9f de la présente
+ordonnance, l’application des articles 5, 6, 7 et 9 est suspendue.
 
 Dérogations
 
@@ -280,15 +280,21 @@ prévoyant des mesures spécifiques et suffisantes pour empêcher la
 propagation de la COVID-19 et interrompre les chaînes de transmission est
 présenté.
 
+Engins
+pyrotechniques
+de divertissement
+
+Art. 9i13) La vente d’engins pyrotechniques de divertissement est interdite.
+
+5
+
+818.101.26
+
 Abrogation
 
 Art. 10 L’ordonnance du 30 juin 2020 portant introduction de l'ordonnance
 fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 situation particulière est abrogée.
-
-5
-
-818.101.26
 
 Entrée en
 vigueur et durée
@@ -298,9 +304,7 @@ Art. 11 1 La présente ordonnance entre en vigueur le 22 octobre 2020.
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-3 Les articles 6, alinéa 3, et 7, alinéa 1, lettre a, déploient leurs effets jusqu’au
-
-6 décembre 2020.
+3 …14)
 
 Delémont, le 20 octobre 2020
 
@@ -323,9 +327,19 @@ RS 818.101.26
 2020.
 9) Nouvelle teneur selon le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2
 novembre 2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
+Cette disposition est prorogée jusqu’au 29 novembre 2020 à minuit selon le ch. 2 de
+l’ordonnance du 12 novembre 2020.
 10) Introduit par le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2 novembre
-2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
-11) Cette disposition est suspendue jusqu'au 15 novembre à minuit
+2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit. Cette
+disposition est prorogée jusqu’au 29 novembre 2020 à minuit selon le ch. 2 de l’ordonnance
+du 12 novembre 2020.
+11) Cette disposition est suspendue jusqu'au 29 novembre à minuit.
+12) Nouvelle teneur selon le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le
+16 novembre 2020. Cette disposition déploie ses effets jusqu’au 29 novembre 2020 à minuit.
+13) Introduit par le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le
+16 novembre 2020.
+14) Abrogé par le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le 16 novembre
+2020.
 2)
 
 6
