@@ -4,8 +4,8 @@ sr: "0.672.951.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/176"
 title: "Convenzione del 27 maggio 2002 tra il Consiglio federale svizzero e il Governo della Repubblica di Lituania per evitare le doppie imposizioni in materia d'imposte sul reddito e sul patrimonio (con prot.)"
 lang: "it"
-version: "2002-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/176/20021218/it/xml/fedlex-data-admin-ch-eli-cc-2003-176-20021218-it-xml-1.xml"
+version: "2020-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/176/20201116/it/xml/fedlex-data-admin-ch-eli-cc-2003-176-20201116-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RU **2003** 986; FF **2002**6258
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione
 
@@ -21,17 +21,19 @@ tra il Consiglio federale svizzero <br>e il Governo della Repubblica di Lituania
 
 Conclusa il 27 maggio 2002
 
-Approvata dall’Assemblea federale il 9 dicembre 2002[^2]
+Approvata dall’Assemblea federale il 9 dicembre 2002[^1]
 
 Entrata in vigore mediante scambio di note il 18 dicembre 2002
 
-(Stato 18 dicembre 2002)
+(Stato 16 novembre 2020)
 
 Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica di Lituania,
 
 desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
 
-hanno convenuto quanto segue:
+nell’intento di eliminare la doppia imposizione con riferimento alle imposte oggetto della presente Convenzione senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti in Stati e Giurisdizioni terzi),
+
+hanno convenuto quanto segue:*[^2]*
 
 ###### Art. 1 Soggetti
 
@@ -173,7 +175,7 @@ Nonostante le precedenti disposizioni del presente articolo non si considera che
 
 e, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni commerciali o finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che sarebbero convenute tra imprese indipendenti, gli utili che in mancanza di tali condizioni sarebbero stati realizzati da una delle imprese, ma che a causa di dette condizioni non lo sono stati, possono essere inclusi negli utili di questa impresa e tassati in conseguenza.
 
-<sup>2.</sup> Quando utili in base ai quali un’impresa di uno Stato contraente è stata imposta in questo Stato sono inclusi anche negli utili di un’impresa dell’altro Stato contraente e tassati in conseguenza, e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa dell’altro Stato contraente se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, le autorità competenti degli Stati contraenti possono consultarsi in vista di raggiungere un accordo sugli adeguamenti da apportare agli utili in uno Stato contraente o in entrambi gli Stati contraenti.
+<sup>2.</sup> Quando uno Stato contraente include negli utili di un’impresa di detto Stato, e tassa di conseguenza, gli utili sui quali un’impresa dell’altro Stato contraente è stata tassata in detto altro Stato e gli utili così inclusi sono utili che sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra le due imprese fossero state quelle che sarebbero state fissate tra imprese indipendenti, l’altro Stato procede a una rettifica appropriata dell’ammontare d’imposta prelevato su questi utili. Nel determinare tale rettifica, occorre tener conto delle altre disposizioni della presente Convenzione; se necessario, le autorità competenti degli Stati contraenti si consultano.[^3]
 
 ###### Art. 10 Dividendi
 
@@ -361,7 +363,7 @@ Per quanto concerne la Svizzera, la doppia imposizione è evitata nel modo segue
 
 ###### Art. 25 Procedura amichevole
 
-<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di tali Stati contraenti, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente di uno dei due Stati contraenti.[^4] Il caso deve essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 
 <sup>2.</sup> L’autorità competente, se il reclamo le appare fondato e se essa non è in grado di giungere a una soluzione soddisfacente, si adopera per regolare il caso in via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare un’imposizione non conforme alla Convenzione.
 
@@ -388,6 +390,10 @@ Nonostante le disposizioni dell’articolo 4, ogni persona fisica che è membro 
 
 <sup>3.</sup> La presente Convenzione non si applica alle organizzazioni internazionali, ai loro organi o ai loro funzionari, né ai membri di una missione diplomatica, di una rappresentanza consolare o di una delegazione permanente di uno Stato terzo, che soggiornano sul territorio di uno Stato contraente e non sono trattati in materia d’imposta sul reddito o sul patrimonio come residenti dell’uno o dell’altro Stato contraente.
 
+###### Art. 27a[^5] Diritto ai benefici
+
+Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
+
 ###### Art. 28 Entrata in vigore
 
 <sup>1.</sup> I Governi degli Stati contraenti si notificheranno vicendevolmente l’adempimen-to dei presupposti costituzionali necessari per l’entrata in vigore della presente Convenzione.
@@ -410,9 +416,8 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 
 Fatto in duplice esemplare a Berna, il 27 maggio 2002, nelle lingue tedesca, lituana e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Repubblica di Lituania: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il <br>Governo della Repubblica di Lituania: Petras Cesna |
 |---|---|
-| Pascal Couchepin | Petras Cesna |
 
 Protocollo
 
@@ -450,9 +455,20 @@ Qualora, dopo la firma della presente Convenzione, la Lituania dovesse convenire
 
 Fatto in duplice esemplare a Berna, il 27 maggio 2002, nelle lingue tedesca, lituana e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione prevarrà il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il <br>Governo della Repubblica di Lituania: |
+| Per il <br>Consiglio federale svizzero: Pascal Couchepin | Per il <br>Governo della Repubblica di Lituania: Petras Cesna |
 |---|---|
-| Pascal Couchepin | Petras Cesna |
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RU 2003 985
+# N. 5 dell’Accordo amichevole del 16 novembre 2020[^6]
+
+5. L’Accordo amichevole si applica:
+
+- a) con riferimento alle imposte trattenute alla fonte sulle somme pagate o accreditate, quando il fatto generatore di tali imposte si verifica il, o successivamente al 1° gennaio 2022;
+- b) con riferimento a tutte le altre imposte, per le imposte prelevate con riferimento ai periodi d’imposta che iniziano dopo il 17 luglio 2021 (alla conclusione di un periodo di sei mesi di calendario e 30 giorni dopo la data di ricezione da parte del Depositario della Convenzione BEPS della notifica dell’autorità competente svizzera);
+- c) nonostante le lettere a) e b), le disposizioni del paragrafo 1 dell’articolo 25 (Procedura amichevole) della Convenzione entrano in vigore per le richieste formulate il, o successivamente al 17 gennaio 2021 (30 giorni dopo la data di ricezione da parte del Depositario della Convenzione BEPS della notifica dell’autorità competente svizzera).
+
+[^1]: RU 2003 985
+[^2]: Nuovo testo giusta l’all. 1 n. I dell’Acc. amichevole del 16 nov. 2020, in vigore dal 16 nov. 2020 (RU 2021 28).
+[^3]: Nuovo testo giusta l’all. 1 n. II dell’Acc. amichevole del 16 nov. 2020, in vigore dal 16 nov. 2020 (RU 2021 28).
+[^4]: Nuovo testo giusta l’all. 1 n. III dell’Acc. amichevole del 16 nov. 2020, in vigore dal 16 nov. 2020 (RU 2021 28).
+[^5]: Introdotto dall’all. 1 n. IV dell’Acc. amichevole del 16 nov. 2020, in vigore dal 16 nov. 2020 (RU 2021 28).
+[^6]: RU 2021 28

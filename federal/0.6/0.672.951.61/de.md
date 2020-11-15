@@ -4,8 +4,8 @@ sr: "0.672.951.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/176"
 title: "Abkommen vom 27. Mai 2002 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (mit Protokoll)"
 lang: "de"
-version: "2002-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/176/20021218/de/xml/fedlex-data-admin-ch-eli-cc-2003-176-20021218-de-xml-1.xml"
+version: "2020-11-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/176/20201116/de/xml/fedlex-data-admin-ch-eli-cc-2003-176-20201116-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -21,13 +21,15 @@ zwischen dem Schweizerischen Bundesrat und der Regierung <br>der Republik Litaue
 
 Abgeschlossen am 27. Mai 2002 <br>Von der Bundesversammlung genehmigt am 9. Dezember 2002[^1] <br>In Kraft getreten durch Notenaustausch am 18. Dezember 2002
 
-(Stand am 18. Dezember 2002)
+(Stand am 16. November 2020)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Republik Litauen,
 
-vom Wunsche geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen,
+von dem Wunsche geleitet, ein Abkommen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen abzuschliessen,
 
-haben Folgendes vereinbart:
+in der Absicht, in Bezug auf die unter dieses Abkommen fallenden Steuern eine Doppelbesteuerung zu beseitigen, ohne Möglichkeiten zur Nichtbesteuerung oder reduzierten Besteuerung durch Steuerhinterziehung oder -umgehung (unter anderem durch missbräuchliche Gestaltungen mit dem Ziel des Erhalts von in diesem Abkommen vorgesehenen Erleichterungen zum mittelbaren Nutzen von in Drittstaaten oder ‑gebieten ansässigen Personen) zu schaffen,
+
+haben Folgendes vereinbart:*[^2]*
 
 ###### Art. 1 Persönlicher Geltungsbereich
 
@@ -167,7 +169,7 @@ Ungeachtet der vorstehenden Bestimmungen dieses Artikels gelten nicht als Betrie
 
 und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die zwischen unabhängigen Unternehmen vereinbart würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
 
-<sup>2.</sup> Werden Gewinne, für die ein Unternehmen eines Vertragsstaates in diesem Staat besteuert worden ist, auch den Gewinnen eines Unternehmens des anderen Vertragsstaates zugerechnet und entsprechend besteuert und handelt es sich dabei um Gewinne, die das Unternehmen des anderes Vertragsstaates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, wie sie zwischen unabhängigen Unternehmen vereinbart würden, so können sich die zuständigen Behörden der Vertragsstaaten zur Herbeiführung einer Einigung über die Berichtigung der Gewinne in einem Vertragsstaat oder in beiden Vertragsstaaten gegenseitig konsultieren.
+<sup>2.</sup> Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen dieses Abkommens zu berücksichtigen; soweit erforderlich, konsultieren sich die zuständigen Behörden der Vertragsstaaten.[^3]
 
 ###### Art. 10 Dividenden
 
@@ -353,7 +355,7 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 ###### Art. 25 Verständigungsverfahren
 
-<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaates oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaates, in dem sie ansässig ist, oder, sofern ihr Fall von Artikel 24 Absatz 1 erfasst wird, der zuständigen Behörde des Vertragsstaates unterbreiten, dessen Staatsangehörigkeit sie besitzt. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
+<sup>1.</sup> Ist eine Person der Auffassung, dass Massnahmen eines Vertragsstaats oder beider Vertragsstaaten für sie zu einer Besteuerung führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie ungeachtet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen Rechtsmittel ihren Fall der zuständigen Behörde eines der beiden Vertragsstaaten unterbreiten.[^4] Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 
 <sup>2.</sup> Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
 
@@ -378,6 +380,10 @@ In der Schweiz wird die Doppelbesteuerung wie folgt vermieden:
 
 <sup>3.</sup> Das Abkommen gilt nicht für internationale Organisationen, deren Organe oder Beamten und für Personen, die Mitglieder einer diplomatischen Mission, einer konsularischen Vertretung oder einer ständigen Vertretung eines dritten Staates sind und die sich in einem Vertragsstaat aufhalten und in keinem der Vertragsstaaten für die Zwecke der Steuern vom Einkommen oder Vermögen als ansässig gelten.
 
+###### Art. 27a[^5] Anspruch auf Vorteile
+
+Ungeachtet der anderen Bestimmungen dieses Abkommens wird eine Vergünstigung nach diesem Abkommen nicht für bestimmte Einkünfte oder Vermögenswerte gewährt, wenn unter Berücksichtigung aller massgebenden Tatsachen und Umstände die Feststellung gerechtfertigt ist, dass der Erhalt dieser Vergünstigung einer der Hauptzwecke einer Gestaltung oder Transaktion war, die unmittelbar oder mittelbar zu dieser Vergünstigung geführt hat, es sei denn, es wird nachgewiesen, dass die Gewährung dieser Vergünstigung unter diesen Umständen mit dem Ziel und Zweck der einschlägigen Bestimmungen dieses Abkommens im Einklang steht.
+
 ###### Art. 28 Inkrafttreten
 
 <sup>1.</sup> Die Regierungen der Vertragsstaaten notifizieren einander die Erfüllung der für das Inkrafttreten dieses Abkommens erforderlichen verfassungsrechtlichen Voraussetzungen.
@@ -400,9 +406,8 @@ Dieses Abkommen bleibt in Kraft, solange es nicht von einem Vertragsstaat gekün
 
 Geschehen zu Bern am 27. Mai 2002 im Doppel in deutscher, litauischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich ist. Bei unterschiedlicher Auslegung soll der englische Wortlaut massgebend sein.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Regierung der Republik Litauen: |
+| Für den <br>Schweizerischen Bundesrat: Pascal Couchepin | Für die <br>Regierung der Republik Litauen: Petras Cesna |
 |---|---|
-| Pascal Couchepin | Petras Cesna |
 
 Protokoll
 
@@ -440,8 +445,20 @@ Sollte Litauen in einem nach der Unterzeichnung dieses Abkommens mit einem Dritt
 
 Geschehen zu Bern am 27. Mai 2002 im Doppel in deutscher, litauischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Bei unterschiedlicher Auslegung soll der englische Wortlaut massgebend sein.
 
-| Für den <br>Schweizerischen Bundesrat: | Für die <br>Regierung der Republik Litauen: |
+| Für den <br>Schweizerischen Bundesrat: Pascal Couchepin | Für die <br>Regierung der Republik Litauen: Petras Cesna |
 |---|---|
-| Pascal Couchepin | Petras Cesna |
+
+# Ziff. 5 der Verständigungsvereinbarung vom 16. Nov. 2020[^6]
+
+5. Die Verständigungsvereinbarung findet Anwendung:
+
+- a) bei an der Quelle erhobenen Steuern auf Beträge, die gezahlt oder gutgeschrieben werden, wenn das Ereignis, das zu diesen Steuern führt, am oder nach dem 1. Januar 2022 eintritt;
+- b) bei allen anderen Steuern für Steuern, die für Veranlagungszeiträume erhoben werden, die nach dem 17. Juli 2021 beginnen (nach Ablauf eines Zeitabschnitts von sechs Kalendermonaten und dreissig Tagen nach Eingang der Notifikation der schweizerischen zuständigen Behörde beim Depositar des BEPS-Übereinkommens);
+- c) ungeachtet der Buchstaben a und b tritt Absatz 1 von Artikel 25 (Verständigungsverfahren) des Abkommens für Gesuche in Kraft, die ab dem 17. Januar 2021 gestellt werden (dreissig Tage nach Eingang der Notifikation der schweizerischen zuständigen Behörde beim Depositar des BEPS-Übereinkommens).
 
 [^1]: AS 2003 985
+[^2]: Fassung gemäss Anhang 1 Ziff. I der Verständigungsvereinbarung vom 16. Nov. 2020, in Kraft seit 16. Nov. 2020 (AS 2021 28).
+[^3]: Fassung gemäss Anhang 1 Ziff. II der Verständigungsvereinbarung vom 16. Nov. 2020, in Kraft seit 16. Nov. 2020 (AS 2021 28).
+[^4]: Fassung gemäss Anhang 1 Ziff. III der Verständigungsvereinbarung vom 16. Nov. 2020, in Kraft seit 16. Nov. 2020 (AS 2021 28).
+[^5]: Eingefügt durch Anhang 1 Ziff. IV der Verständigungsvereinbarung vom 16. Nov. 2020, in Kraft seit 16. Nov. 2020 (AS 2021 28).
+[^6]: AS 2021 28
