@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-11"
-source: "https://www.lexfind.ch/tolv/191906/de"
+version: "2020-11-17"
+source: "https://www.lexfind.ch/tolv/191964/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie (Covid-19 Vo BL)
-Vom 10. November 2020 (Stand 11. November 2020)
+Vom 10. November 2020 (Stand 17. November 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -105,8 +105,8 @@ Schutzkonzepte der Einrichtungen der Kinderbetreuung fest.
 § 5
 Öffnungszeiten von Verkaufsgeschäften
 1
-Zwischen 23.00 Uhr und 06.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft
-werden können, geschlossen bleiben.
+Zwischen 23.00 Uhr und 05.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft
+werden können, geschlossen bleiben. *
 § 6
 Besondere Bestimmung für den Sportbereich
 1
@@ -158,6 +158,16 @@ Erstfassung
 
 GS 2020.085
 
+17.11.2020
+
+17.11.2020
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2020.089
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
@@ -186,6 +196,16 @@ Erlass
 Erstfassung
 
 GS 2020.085
+
+§ 5 Abs. 1
+
+17.11.2020
+
+17.11.2020
+
+geändert
+
+GS 2020.089
 
 * Änderungstabellen am Schluss des Erlasses
 
