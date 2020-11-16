@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-11"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2753/show_as_json"
+version: "2020-11-17"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2826/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 11.11.2020)
+Vom 10.11.2020 (Stand 17.11.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -70,7 +70,7 @@ beschliesst:
 
 ###### § 5 Öffnungszeiten von Verkaufsgeschäften
 
-<sup>1</sup> Zwischen 23.00 Uhr und 06.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft werden können, geschlossen bleiben.
+<sup>1</sup> Zwischen 23.00 Uhr und 05.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft werden können, geschlossen bleiben. \*
 
 ###### § 6 Besondere Bestimmung für den Sportbereich
 
@@ -87,12 +87,14 @@ GS 2020.085
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.11.2020 | 11.11.2020 | Erlass | Erstfassung | GS 2020.085 |
+| 17.11.2020 | 17.11.2020 | § 5 Abs. 1 | geändert | GS 2020.089 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.11.2020 | 11.11.2020 | Erstfassung | GS 2020.085 |
+| § 5 Abs. 1 | 17.11.2020 | 17.11.2020 | geändert | GS 2020.089 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
