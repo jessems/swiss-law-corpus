@@ -1,67 +1,84 @@
 ---
 jurisdiction: "FR"
 number: "821.40.15"
-title: "Parlamentsverordnung über die Teilnahme an den Debatten und die Abstimmung von zuhause aus während der COVID-19-Pandemie"
+title: "Gesetz über die Teilnahme an den Arbeiten des Grossen Rates von zuhause aus während der COVID-19-Pandemie"
 lang: "de"
-version: "2020-05-27"
-source: "https://www.lexfind.ch/tolv/188666/de"
+version: "2020-11-17"
+source: "https://www.lexfind.ch/tolv/191966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32655"
 format: "pdf"
 ---
 
 821.40.15
-Parlamentsverordnung über die Teilnahme an den Debatten
-und die Abstimmung von zuhause aus während der COVID19-Pandemie
-vom 27.05.2020 (Fassung in Kraft getreten am 27.05.2020)
+Gesetz über die Teilnahme an den Arbeiten des Grossen
+Rates von zuhause aus während der COVID-19-Pandemie
+vom 17.11.2020 (Fassung in Kraft getreten am 17.11.2020)
 
 Der Grosse Rat des Kantons Freiburg
-gestützt auf das Grossratsgesetz vom 6. September 2006 (GRG), insbesondere auf Artikel 209 und auf Artikel 174, der sinngemäss gilt;
-in Erwägung:
-Angesichts der ausserordentlichen Umstände im Zusammenhang mit der Coronavirus-Epidemie muss den Mitgliedern des Grossen Rates das Recht erteilt werden, von zuhause aus an den Debatten teilzunehmen und abzustimmen, wenn ihr Gesundheitszustand es ihnen nicht erlaubt, an den Sessionen
-in Anwesenheit ihrer Kolleginnen und Kollegen zu tagen, ohne dass sie befürchten müssen, dass ihr Leben durch eine Ansteckung mit dem COVID-19Virus gefährdet wird.
-Auf Antrag des Büros vom 15. Mai 2020,
+nach Einsicht in die Stellungnahme des Staatsrats vom 6. November 2020;
+auf Antrag des Büros des Grossen Rates vom 6. November 2020,
 
 beschliesst:
 Art. 1
-Grundsatz
+Teilnahme an den Sessionen von zuhause aus – Grundsätze
 1
-Die Mitglieder des Grossen Rates, die als gefährdete Personen im Sinne von
-Artikel 10b der Verordnung 2 des Bundesrats vom 13. März 2020 über Massnahmen zur Bekämpfung des Coronavirus (COVID-19-Verordnung 2) gelten
-oder auf ärztliche Anordnung in Quarantäne sind und deshalb nicht physisch
-an den Sessionen teilnehmen können (gefährdete Grossrätinnen und Grossräte), haben das Recht, von zuhause aus an den Debatten teilzunehmen und
-abzustimmen.
+Während der Coronavirus-Pandemie haben die Mitglieder des Grossen Rates, die imstande sind, zu debattieren und abzustimmen, aber aus bestätigten
+gesundheitlichen Gründen nicht physisch an den Sessionen teilnehmen können oder ein Risiko für andere darstellen, das Recht, von zuhause aus an den
+Debatten teilzunehmen und abzustimmen.
 2
-Das Büro bestimmt für jede Session, ob die Anwendung dieser Rechte aufgrund der Gefahr einer Ansteckung mit dem COVID-19-Virus gerechtfertigt
-ist.
-
-1
-
-821.40.15
-Das Recht, von zuhause aus an den Debatten teilzunehmen, und das Recht,
-von zuhause aus abzustimmen, werden nur den gefährdeten Grossrätinnen
-und Grossräten gewährt.
+Das Recht von zuhause aus abzustimmen gilt nicht, wenn durch Sitzenbleiben und Aufstehen oder geheim abgestimmt wird.
 3
-
+Die Mitglieder des Grossen Rates, die von zuhause aus an der Session teilnehmen, werden beim Quorum nicht berücksichtigt.
 Art. 2
-Modalitäten
+Teilnahme an den Sessionen von zuhause aus – Modalitäten
 1
-Die Teilnahme an den Debatten von zuhause aus für die gefährdeten Grossrätinnen und Grossräte und die Abstimmung von zuhause aus werden mit
-Hilfe eines Verfahrens und eines Informatiksystems, das vom Büro geprüft
-wird, durchgeführt; beide müssen die Authentifizierung der betreffenden Personen und die Sicherheit der Stimmabgabe sicherstellen.
+Das Büro bestimmt für jede Session, ob die Anwendung dieser Rechte aufgrund der gesundheitlichen Situation gerechtfertigt ist.
 2
-Die gefährdeten Grossrätinnen und Grossräte müssen sich eine Woche vor
-Beginn der Session über ein System anmelden.
+Mitglieder des Grossen Rates, die vom Recht Gebrauch machen möchten,
+von zuhause aus an einer Session teilzunehmen, müssen sich rechtzeitig anmelden.
 Art. 3
-Gültigkeit
+Sitzungen der parlamentarischen Kommissionen
 1
-Diese Verordnung bleibt bis zur Aufhebung durch das Büro gültig.
-
+Wenn die Umstände es erfordern, kann das Büro erlauben, dass die Kommissionssitzungen oder einige von ihnen ausschliesslich per Videokonferenz
+abgehalten werden.
 2
+Bei Kommissionssitzungen, die in physischer Präsenz abgehalten werden,
+ist eine Teilnahme von zuhause aus nicht gestattet.
+
+1
+
+COVID-19, Teilnahme an den Arbeiten des Grossen Rates von zuhause – G
 
 821.40.15
+
+Art. 4
+Verfahren und Informatiksystem
+1
+Die Teilnahme an Sessionen von zuhause aus und die Abhaltung von Kommissionssitzungen per Videokonferenz erfolgt mit einem Verfahren und einem Informatiksystem, das die Authentifizierung der betroffenen Personen
+und die Sicherheit der Abstimmungen sowie gegebenenfalls die Vertraulichkeit der geheimen Beratung gewährleisten muss.
+2
+Das Verfahren und das Informatiksystem müssen vorab vom Büro genehmigt werden.
+Art. 5
+Schlussbestimmungen
+1
+Dieses Gesetz wird gemäss Artikel 92 der Verfassung des Kantons Freiburg
+vom 16. Mai 2004 dringlich erklärt und tritt ungeachtet eines allfälligen Referendumsbegehrens sofort in Kraft.
+2
+Es bleibt solange in Kraft, wie es aufgrund der besonderen Umstände der
+COVID-19-Pandemie erforderlich ist.
+3
+Das Büro des Grossen Rates prüft die Situation regelmässig und hebt dieses
+Gesetz nach Ablauf seiner Geltungsdauer formell auf.
+
+2
+
+COVID-19, Teilnahme an den Arbeiten des Grossen Rates von zuhause – G
+
+821.40.15
+
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-27.05.2020
+17.11.2020
 
 Berührtes Element
 Erlass
@@ -70,8 +87,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-27.05.2020
-2020_059
+17.11.2020
+2020_146
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -81,10 +98,10 @@ Erlass
 Grunderlass
 
 Beschluss
-27.05.2020
+17.11.2020
 
 3
 
 Inkrafttreten Quelle (ASF seit 2002)
-27.05.2020
-2020_059
+17.11.2020
+2020_146
