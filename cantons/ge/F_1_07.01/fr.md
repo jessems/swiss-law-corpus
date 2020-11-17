@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2020-01-15"
-source: "https://www.lexfind.ch/tolv/190471/fr"
+version: "2020-11-18"
+source: "https://www.lexfind.ch/tolv/191969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -92,7 +92,7 @@ l) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'applicat
 m) loi sur l'énergie, du 18 septembre 1986; (13)
 
 n) règlement d’application de la loi sur la police rurale, du 25 avril 2018; (14)
-o) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (13)
+o) règlement d'application de la loi fédérale sur les épizooties, du 11 novembre 2020; (17)
 p) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990; (13)
 q) règlement sur la conservation de la végétation arborée, du 27 octobre 1999, en ce qui concerne les chenilles processionnaires; (13)
 r) règlement de la plage publique des Eaux-Vives, du 29 mai 2019. (15)
@@ -189,6 +189,7 @@ Entrée en vigueur
 25.04.2018
 29.05.2019
 06.11.2019
+11.11.2020
 
 01.06.2010
 30.08.2011
@@ -206,6 +207,7 @@ Entrée en vigueur
 01.05.2018
 22.06.2019
 15.01.2020
+18.11.2020
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
@@ -224,3 +226,4 @@ Modifications :
 14. n.t. : 8/n
 15. n. : 8/r
 16. n.t. : 8/f
+17. n.t. : 8/o
