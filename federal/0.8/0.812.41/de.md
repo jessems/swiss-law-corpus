@@ -4,1203 +4,496 @@ sr: "0.812.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/87"
 title: "Übereinkommen des Europarats vom 28. Oktober 2011 über die Fälschung von Arzneimitteln und Medizinprodukten und über ähnliche die öffentliche Gesundheit gefährdende Straftaten (Medicrime-Konvention)"
 lang: "de"
-version: "2019-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20190201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2019-87-20190201-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/87/20201118/de/xml/fedlex-data-admin-ch-eli-cc-2019-87-20201118-de-xml-2.xml"
+format: "akn"
 ---
+
+0.812.41
+
+AS **2019** 497; BBl **2017** 3135
 
 Übersetzung
 
-0.812.41
+Übereinkommen des Europarats <br>über die Fälschung von Arzneimitteln und Medizinprodukten und über ähnliche die öffentliche Gesundheit gefährdende Straftaten
 
-Übereinkommen des Europarats
-über die Fälschung von Arzneimitteln und
-Medizinprodukten und über ähnliche die öffentliche
-Gesundheit gefährdende Straftaten
 (Medicrime-Konvention)
+
 Abgeschlossen in Moskau am 28. Oktober 2011
-Von der Bundesversammlung genehmigt am 29. September 20171
+
+Von der Bundesversammlung genehmigt am 29. September 2017[^1]
+
 Schweizerische Ratifikationsurkunde hinterlegt am 25. Oktober 2018
+
 In Kraft getreten für die Schweiz am 1. Februar 2019
 
-(Stand am 1. Februar 2019)
+(Stand am 18. November 2020)
 
-Präambel
-Die Mitgliedstaaten des Europarats und
-die anderen Unterzeichner dieses Übereinkommens,
+*Präambel*
+
+Die Mitgliedstaaten des Europarats und<br>die anderen Unterzeichner dieses Übereinkommens,
+
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen;
-in Anbetracht dessen, dass die Fälschung von Arzneimitteln und Medizinprodukten
-und ähnliche Straftaten schon ihrem Wesen nach die öffentliche Gesundheit ernstlich gefährden;
-unter Hinweis auf den anlässlich des Dritten Gipfels der Staats- und Regierungschefs des Europarats (Warschau, 16.–17. Mai 2005) verabschiedeten Aktionsplan, in
-dem die Entwicklung von Massnahmen zur Stärkung der Sicherheit der Bürger
-Europas empfohlen wird;
-eingedenk der am 10. Dezember 1948 von der Generalversammlung der Vereinten
-Nationen verkündeten Allgemeinen Erklärung der Menschenrechte, der Konvention
-zum Schutz der Menschenrechte und Grundfreiheiten (1950, SEV Nr. 5)2, der Europäischen Sozialcharta (1961, SEV Nr. 35), des Übereinkommens über die Ausarbeitung eines Europäischen Arzneibuchs (1964, SEV Nr. 50)3 und seines Protokolls
-(1989, SEV Nr. 134)4, des Übereinkommens zum Schutz der Menschenrechte und
-der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin:
-Übereinkommen über Menschenrechte und Biomedizin (1997, SEV Nr. 164)5 und
-seiner Zusatzprotokolle (1998, SEV Nr. 1686; 2002, SEV Nr. 1867; 2005, SEV
 
-AS 2019 497; BBl 2017 3135
-1
-AS 2018 4771
-2
-SR 0.101
-3
-SR 0.812.21
-4
-SR 0.812.211
-5
-SR 0.810.2
-6
-SR 0.810.21
-7
-SR 0.810.22
+in Anbetracht dessen, dass die Fälschung von Arzneimitteln und Medizinprodukten und ähnliche Straftaten schon ihrem Wesen nach die öffentliche Gesundheit ernstlich gefährden;
 
-1
+unter Hinweis auf den anlässlich des Dritten Gipfels der Staats- und Regierungschefs des Europarats (Warschau, 16.–17. Mai 2005) verabschiedeten Aktionsplan, in dem die Entwicklung von Massnahmen zur Stärkung der Sicherheit der Bürger Europas empfohlen wird;
 
-0.812.41
+eingedenk der am 10. Dezember 1948 von der Generalversammlung der Vereinten Nationen verkündeten Allgemeinen Erklärung der Menschenrechte, der Konvention zum Schutz der Menschenrechte und Grundfreiheiten (1950, SEV Nr. 5)[^2], der Europäischen Sozialcharta (1961, SEV Nr. 35), des Übereinkommens über die Ausarbeitung eines Europäischen Arzneibuchs (1964, SEV Nr. 50)[^3] und seines Protokolls (1989, SEV Nr. 134)[^4], des Übereinkommens zum Schutz der Menschenrechte und der Menschenwürde im Hinblick auf die Anwendung von Biologie und Medizin: Übereinkommen über Menschenrechte und Biomedizin (1997, SEV Nr. 164)[^5] und seiner Zusatzprotokolle (1998, SEV Nr. 168[^6]; 2002, SEV Nr. 186[^7]; 2005, SEV Nr. 195; 2008, SEV Nr. 203) sowie des Übereinkommens über Computerkriminalität (2001, SEV Nr. 185)[^8];
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+eingedenk ferner der sonstigen einschlägigen Arbeit des Europarats, insbesondere der Beschlüsse des Ministerkomitees und der Arbeit der Parlamentarischen Versammlung, vor allem der Entschliessung ResAP(2001)2 über die Rolle des Apothekers als Sicherheitsfaktor im Gesundheitsbereich[^9], der vom Ministerkomitee am 6. April 2005 beziehungsweise am 26. September 2007 verabschiedeten Antworten, zum einen auf die Empfehlung 1673 (2004) der Parlamentarischen Versammlung betreffend «Produktfälschungen: Probleme und Lösungen», zum anderen auf die Empfehlung 1794 (2007) der Parlamentarischen Versammlung betreffend «Die Qualität der Medizin in Europa», sowie einschlägiger Programme des Europarats;
 
-Nr. 195; 2008, SEV Nr. 203) sowie des Übereinkommens über Computerkriminalität (2001, SEV Nr. 185)8;
-eingedenk ferner der sonstigen einschlägigen Arbeit des Europarats, insbesondere
-der Beschlüsse des Ministerkomitees und der Arbeit der Parlamentarischen Versammlung, vor allem der Entschliessung ResAP(2001)2 über die Rolle des Apothekers als Sicherheitsfaktor im Gesundheitsbereich9, der vom Ministerkomitee am
-6. April 2005 beziehungsweise am 26. September 2007 verabschiedeten Antworten,
-zum einen auf die Empfehlung 1673 (2004) der Parlamentarischen Versammlung
-betreffend «Produktfälschungen: Probleme und Lösungen», zum anderen auf die
-Empfehlung 1794 (2007) der Parlamentarischen Versammlung betreffend «Die
-Qualität der Medizin in Europa», sowie einschlägiger Programme des Europarats;
-unter gebührender Berücksichtigung anderer einschlägiger völkerrechtlicher Übereinkünfte und internationaler Programme, die vor allem von der Weltgesundheitsorganisation, insbesondere in der Arbeit der Internationalen Arbeitsgruppe zur Bekämpfung gefälschter Arzneimittel (IMPACT), und von der Europäischen Union
-sowie im Rahmen der G-8 vorangebracht wurden;
-entschlossen, einen wirksamen Beitrag zur Verwirklichung des gemeinsamen Ziels
-zu leisten, Straftaten im Zusammenhang mit der Fälschung von Arzneimitteln und
-Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten
-insbesondere durch die Schaffung neuer Straftatbestände und entsprechender strafrechtlicher Sanktionen zu bekämpfen;
-im Hinblick darauf, dass es Zweck dieses Übereinkommens ist, Gefährdungen der
-öffentlichen Gesundheit zu verhüten und zu bekämpfen, sollen die Bestimmungen
-des Übereinkommens über das materielle Strafrecht umgesetzt werden, indem dieser
-Zweck und der Verhältnismässigkeitsgrundsatz berücksichtigt werden;
-im Hinblick darauf, dass dieses Übereinkommen nicht darauf abzielt, Fragen der
-Rechte des geistigen Eigentums zu behandeln;
-unter Berücksichtigung der Notwendigkeit, eine umfassende völkerrechtliche Übereinkunft zu entwickeln, in deren Mittelpunkt Gesichtspunkte der Prävention, des
-Opferschutzes sowie des Strafrechts bei der Bekämpfung aller Formen der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die öffentliche
-Gesundheit gefährdender Straftaten stehen, und mit der ein besonderer Folgemechanismus eingerichtet wird;
-in der Erkenntnis, dass zur wirksamen Bekämpfung der weltweiten Gefährdung
-durch die Fälschung von Arzneimitteln und Medizinprodukten und durch ähnliche
-Straftaten eine enge internationale Zusammenarbeit zwischen Mitgliedstaaten des
-Europarats und Nichtmitgliedstaaten gefördert werden soll,
+unter gebührender Berücksichtigung anderer einschlägiger völkerrechtlicher Übereinkünfte und internationaler Programme, die vor allem von der Weltgesundheitsorganisation, insbesondere in der Arbeit der Internationalen Arbeitsgruppe zur Bekämpfung gefälschter Arzneimittel (IMPACT), und von der Europäischen Union sowie im Rahmen der G-8 vorangebracht wurden;
+
+entschlossen, einen wirksamen Beitrag zur Verwirklichung des gemeinsamen Ziels zu leisten, Straftaten im Zusammenhang mit der Fälschung von Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten insbesondere durch die Schaffung neuer Straftatbestände und entsprechender strafrechtlicher Sanktionen zu bekämpfen;
+
+im Hinblick darauf, dass es Zweck dieses Übereinkommens ist, Gefährdungen der öffentlichen Gesundheit zu verhüten und zu bekämpfen, sollen die Bestimmungen des Übereinkommens über das materielle Strafrecht umgesetzt werden, indem dieser Zweck und der Verhältnismässigkeitsgrundsatz berücksichtigt werden;
+
+im Hinblick darauf, dass dieses Übereinkommen nicht darauf abzielt, Fragen der Rechte des geistigen Eigentums zu behandeln;
+
+unter Berücksichtigung der Notwendigkeit, eine umfassende völkerrechtliche Übereinkunft zu entwickeln, in deren Mittelpunkt Gesichtspunkte der Prävention, des Opferschutzes sowie des Strafrechts bei der Bekämpfung aller Formen der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die öffentliche Gesundheit gefährdender Straftaten stehen, und mit der ein besonderer Folgemechanismus eingerichtet wird;
+
+in der Erkenntnis, dass zur wirksamen Bekämpfung der weltweiten Gefährdung durch die Fälschung von Arzneimitteln und Medizinprodukten und durch ähnliche Straftaten eine enge internationale Zusammenarbeit zwischen Mitgliedstaaten des Europarats und Nichtmitgliedstaaten gefördert werden soll,
+
 sind wie folgt übereingekommen:
 
-8
-9
+# Kapitel I: Ziel und Zweck, Nichtdiskriminierungsgrundsatz, Geltungsbereich, Begriffsbestimmungen
 
-2
+###### Art. 1 Ziel und Zweck
 
-SR 0.311.43
-Für Österreich: Entschliessung ResAP(2001)2 über die Rolle des Apothekers im Rahmen
-der Gesundheitssicherheit
+<sup>1</sup>
 
-Medicrime-Konvention
+Zweck dieses Übereinkommens ist es, Gefährdungen der öffentlichen Gesundheit zu verhüten und zu bekämpfen, indem:
 
-0.812.41
+- a) die Kriminalisierung bestimmter Handlungen vorgesehen wird;
+- b) die Rechte der Opfer von in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten geschützt werden;
+- c) die nationale und die internationale Zusammenarbeit gefördert werden.
 
-Kapitel I:
-Ziel und Zweck, Nichtdiskriminierungsgrundsatz, Geltungsbereich,
-Begriffsbestimmungen
-Art. 1
+<sup>2</sup> Um die wirksame Durchführung dieses Übereinkommens durch die Vertragsparteien zu gewährleisten, wird durch dieses Übereinkommen ein besonderer Folgemechanismus eingerichtet.
 
-Ziel und Zweck
+###### Art. 2 Nichtdiskriminierungsgrundsatz
 
-1 Zweck dieses Übereinkommens ist es, Gefährdungen der öffentlichen Gesundheit
+Die Durchführung dieses Übereinkommens durch die Vertragsparteien, insbesondere die Inanspruchnahme von Massnahmen zum Schutz der Rechte der Opfer, ist ohne Diskriminierung insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der Sprache, des Alters, der Religion, der politischen oder sonstigen Anschauung, der nationalen oder sozialen Herkunft, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, der sexuellen Ausrichtung, des Gesundheitszustands, einer Behinderung oder eines sonstigen Status zu gewährleisten.
 
-zu verhüten und zu bekämpfen, indem:
-a)
+###### Art. 3 Geltungsbereich
 
-die Kriminalisierung bestimmter Handlungen vorgesehen wird;
+Dieses Übereinkommen betrifft Arzneimittel und Medizinprodukte, unabhängig davon, ob sie durch Rechte des geistigen Eigentums geschützt sind und ob es sich um Generika handelt; dazu gehören das für die Verwendung mit einem Medizinprodukt bestimmte Zubehör sowie die für die Herstellung von Arzneimitteln und Medizinprodukten bestimmten Wirkstoffe, Hilfsstoffe, Teile und Materialien.
 
-b)
-
-die Rechte der Opfer von in Übereinstimmung mit diesem Übereinkommen
-umschriebenen Straftaten geschützt werden;
-
-c)
-
-die nationale und die internationale Zusammenarbeit gefördert werden.
-
-2 Um die wirksame Durchführung dieses Übereinkommens durch die Vertragspar-
-
-teien zu gewährleisten, wird durch dieses Übereinkommen ein besonderer Folgemechanismus eingerichtet.
-Art. 2
-
-Nichtdiskriminierungsgrundsatz
-
-Die Durchführung dieses Übereinkommens durch die Vertragsparteien, insbesondere die Inanspruchnahme von Massnahmen zum Schutz der Rechte der Opfer, ist
-ohne Diskriminierung insbesondere wegen des Geschlechts, der Rasse, der Hautfarbe, der Sprache, des Alters, der Religion, der politischen oder sonstigen Anschauung, der nationalen oder sozialen Herkunft, der Zugehörigkeit zu einer nationalen
-Minderheit, des Vermögens, der Geburt, der sexuellen Ausrichtung, des Gesundheitszustands, einer Behinderung oder eines sonstigen Status zu gewährleisten.
-Art. 3
-
-Geltungsbereich
-
-Dieses Übereinkommen betrifft Arzneimittel und Medizinprodukte, unabhängig
-davon, ob sie durch Rechte des geistigen Eigentums geschützt sind und ob es sich
-um Generika handelt; dazu gehören das für die Verwendung mit einem Medizinprodukt bestimmte Zubehör sowie die für die Herstellung von Arzneimitteln und Medizinprodukten bestimmten Wirkstoffe, Hilfsstoffe, Teile und Materialien.
-Art. 4
-
-Begriffsbestimmungen
+###### Art. 4 Begriffsbestimmungen
 
 Im Sinne dieses Übereinkommens gelten die folgenden Begriffsbestimmungen:
-a)
 
-Der Begriff «Arzneimittel und Medizinprodukte» bedeutet sowohl Arzneimittel als auch Medizinprodukte.
+- a) Der Begriff «Arzneimittel und Medizinprodukte» bedeutet sowohl Arzneimittel als auch Medizinprodukte.
+- b)
+  Der Begriff «Arzneimittel» bedeutet Human- und Tierarzneimittel, das heisst:
+  - i) Stoffe oder Kombinationen von Stoffen, denen Eigenschaften zugeschrieben werden, die zur Behandlung oder Verhütung von Krankheiten bei Menschen oder Tieren geeignet sind;
+  - ii) Stoffe oder Kombinationen von Stoffen, die im oder am menschlichen oder tierischen Körper angewendet oder einem Menschen oder einem Tier verabreicht werden können, um entweder die physiologischen Funktionen durch eine pharmakologische, immunologische oder metabolische Wirkung wiederherzustellen, zu korrigieren oder zu beeinflussen oder eine medizinische Diagnose zu erstellen;
+  - iii) Prüfpräparate.
+- c) Der Begriff «Wirkstoff» bedeutet alle Stoffe oder Mischungen von Stoffen, die dazu bestimmt sind, bei der Herstellung eines Arzneimittels verwendet zu werden, und die bei ihrer Verwendung in der Arzneimittelherstellung zu arzneilich wirksamen Bestandteilen des Arzneimittels werden.
+- d) Der Begriff «Hilfsstoff» bedeutet alle Stoffe, die weder Wirkstoff noch Fertigarzneimittel sind, aber in der Zusammensetzung eines Arzneimittels für die Anwendung bei Menschen oder Tieren enthalten und wesentlich für die Integrität des Fertigprodukts sind.
+- e)
+  Der Begriff «Medizinprodukt» bedeutet alle einzeln oder miteinander verbunden verwendeten Instrumente, Apparate, Vorrichtungen, Softwares, Materialien[^10] oder anderen Gegenstände, einschliesslich der vom Hersteller speziell zur Anwendung für diagnostische und/oder therapeutische Zwecke bestimmten und für ein einwandfreies Funktionieren des Medizinprodukts eingesetzten Software, die vom Hersteller zur Anwendung für Menschen für folgende Zwecke bestimmt sind:
+  - i) Erkennung, Verhütung, Überwachung, Behandlung oder Linderung von Krankheiten;
+  - ii) Erkennung, Überwachung, Behandlung, Linderung oder Kompensierung von Verletzungen oder Behinderungen;
+  - iii) Untersuchung, Ersatz oder Veränderung des anatomischen Aufbaus oder eines physiologischen Vorgangs;
+  - iv) Empfängnisregelung;
+- und deren bestimmungsgemässe Hauptwirkung im oder am menschlichen Körper weder durch pharmakologische oder immunologische Mittel noch metabolisch erreicht wird, deren Wirkungsweise aber durch solche Mittel unterstützt werden kann.
+- f) Der Begriff «Zubehör» bedeutet einen Gegenstand, der selbst kein Medizinprodukt ist, sondern nach seiner vom Hersteller speziell festgelegten Zweckbestimmung zusammen mit einem Medizinprodukt zu verwenden ist, damit dieses entsprechend der vom Hersteller des Medizinprodukts festgelegten Zweckbestimmung des Medizinprodukts angewendet werden kann.
+- g) Die Begriffe «Teile» und «Materialien» bedeuten alle Teile und Materialien, die für die Verwendung in Medizinprodukten entwickelt und bestimmt sind und die wesentlich für deren Integrität sind.
+- h) Der Begriff «Dokument» bedeutet alle Dokumente, die sich auf ein Arzneimittel, ein Medizinprodukt, einen Wirkstoff, einen Hilfsstoff, ein Teil, auf Material oder auf Zubehör beziehen, einschliesslich der Verpackung, der Kennzeichnung, der Gebrauchsanweisung, des Ursprungszeugnisses oder sonstiger Begleitdokumente, oder die anderweitig unmittelbar mit der Herstellung und/oder dem Vertrieb des Produkts in Zusammenhang stehen.
+- i)
+  Der Begriff «Herstellung» bedeutet:
+  - i) bei einem Arzneimittel jeden Schritt des Prozesses der Produktion des Arzneimittels oder eines Wirkstoffs oder eines Hilfsstoffs eines Arzneimittels oder jeden Schritt des Prozesses der Fertigstellung des Arzneimittels, des Wirkstoffs oder des Hilfsstoffs;
+  - ii) bei einem Medizinprodukt jeden Schritt des Prozesses der Produktion des Medizinprodukts sowie der Teile oder Materialien eines Medizinprodukts, einschliesslich der Auslegung des Medizinprodukts, der Teile oder Materialien, oder jeden Schritt des Prozesses der Fertigstellung des Medizinprodukts, der Teile oder der Materialien;
+  - iii) bei Zubehör jeden Schritt des Prozesses der Produktion des Zubehörs, einschliesslich der Auslegung des Zubehörs, oder jeden Schritt des Prozesses der Fertigstellung des Zubehörs.
+- j) Der Begriff «Fälschung» bedeutet eine falsche Darstellung im Hinblick auf Identität und/oder Herkunft.
+- k) Der Begriff «Opfer» bedeutet jede natürliche Person, die unter körperlichen oder seelischen Beeinträchtigungen leidet als Folge der Verwendung eines gefälschten Arzneimittels oder Medizinprodukts oder eines Arzneimittels oder Medizinprodukts, das, wie in Artikel 8 beschrieben, ohne Zulassung beziehungsweise ohne Erfüllung der Konformitätsanforderungen hergestellt, abgegeben oder in Verkehr gebracht wurde.
 
-b)
+# Kapitel II: Materielles Strafrecht
 
-Der Begriff «Arzneimittel» bedeutet Human- und Tierarzneimittel, das
-heisst:
-i) Stoffe oder Kombinationen von Stoffen, denen Eigenschaften zugeschrieben werden, die zur Behandlung oder Verhütung von Krankheiten
-bei Menschen oder Tieren geeignet sind;
+###### Art. 5 Herstellung von Fälschungen
 
-3
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die vorsätzliche Herstellung von gefälschten Arzneimitteln und Medizinprodukten, von gefälschten Wirkstoffen, Hilfsstoffen, Teilen und Materialien sowie von gefälschtem Zubehör nach ihrem internen Recht als Straftaten zu umschreiben.
 
-0.812.41
+<sup>2</sup> In Bezug auf Arzneimittel und gegebenenfalls Medizinprodukte, Wirkstoffe und Hilfsstoffe findet Absatz 1 auch auf jede Art ihrer Verfälschung Anwendung.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>3</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in Bezug auf Hilfsstoffe, Teile und Materialien sowie Absatz 2 in Bezug auf Hilfsstoffe nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
 
-ii)
+###### Art. 6 Abgabe[^11] und Angebot zur Abgabe[^12]von Fälschungen sowie Handel mit Fälschungen
 
-Stoffe oder Kombinationen von Stoffen, die im oder am menschlichen
-oder tierischen Körper angewendet oder einem Menschen oder einem
-Tier verabreicht werden können, um entweder die physiologischen
-Funktionen durch eine pharmakologische, immunologische oder metabolische Wirkung wiederherzustellen, zu korrigieren oder zu beeinflussen oder eine medizinische Diagnose zu erstellen;
-iii) Prüfpräparate.
-c)
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Abgabe[^13] oder das Angebot zur Abgabe[^14], einschliesslich der Vermittlung, von gefälschten Arzneimitteln und Medizinprodukten, von gefälschten Wirkstoffen, Hilfsstoffen, Teilen und Materialien und von gefälschtem Zubehör sowie den Handel mit diesen, einschliesslich ihrer Bevorratung, Ein- und Ausfuhr, wenn vorsätzlich begangen, nach ihrem internen Recht als Straftaten zu umschreiben.
 
-Der Begriff «Wirkstoff» bedeutet alle Stoffe oder Mischungen von Stoffen,
-die dazu bestimmt sind, bei der Herstellung eines Arzneimittels verwendet
-zu werden, und die bei ihrer Verwendung in der Arzneimittelherstellung zu
-arzneilich wirksamen Bestandteilen des Arzneimittels werden.
+<sup>2</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in Bezug auf Hilfsstoffe, Teile und Materialien nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
 
-d)
+###### Art. 7 Fälschung von Dokumenten
 
-Der Begriff «Hilfsstoff» bedeutet alle Stoffe, die weder Wirkstoff noch Fertigarzneimittel sind, aber in der Zusammensetzung eines Arzneimittels für
-die Anwendung bei Menschen oder Tieren enthalten und wesentlich für die
-Integrität des Fertigprodukts sind.
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Erstellung falscher Dokumente oder die Verfälschung von Dokumenten, wenn vorsätzlich begangen, nach ihrem internen Recht als Straftaten zu umschreiben.
 
-e)
+<sup>2</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in Bezug auf Dokumente, die sich auf Hilfsstoffe, Teile und Materialien beziehen, nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
 
-Der Begriff «Medizinprodukt» bedeutet alle einzeln oder miteinander verbunden verwendeten Instrumente, Apparate, Vorrichtungen, Softwares, Materialien10 oder anderen Gegenstände, einschliesslich der vom Hersteller
-speziell zur Anwendung für diagnostische und/oder therapeutische Zwecke
-bestimmten und für ein einwandfreies Funktionieren des Medizinprodukts
-eingesetzten Software, die vom Hersteller zur Anwendung für Menschen für
-folgende Zwecke bestimmt sind:
-i) Erkennung, Verhütung, Überwachung, Behandlung oder Linderung von
-Krankheiten;
-ii) Erkennung, Überwachung, Behandlung, Linderung oder Kompensierung von Verletzungen oder Behinderungen;
-iii) Untersuchung, Ersatz oder Veränderung des anatomischen Aufbaus oder eines physiologischen Vorgangs;
-iv) Empfängnisregelung;
-und deren bestimmungsgemässe Hauptwirkung im oder am menschlichen
-Körper weder durch pharmakologische oder immunologische Mittel noch
-metabolisch erreicht wird, deren Wirkungsweise aber durch solche Mittel
-unterstützt werden kann.
+###### Art. 8 Ähnliche die öffentliche Gesundheit gefährdende Straftaten
 
-f)
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen und soweit sie nicht unter die Artikel 5, 6 und 7 fallen, nach ihrem internen Recht als Straftaten zu umschreiben:
 
-10
+- a)
+  die Herstellung, die Vorratshaltung für die Abgabe[^15], die Einfuhr, die Ausfuhr, die Abgabe[^16], das Angebot zur Abgabe[^17] oder das Inverkehrbringen von:
+  - i) Arzneimitteln ohne Zulassung, wenn eine solche Zulassung nach dem internen Recht der Vertragspartei erforderlich ist, oder
+  - ii) Medizinprodukten, die die Konformitätsanforderungen nicht erfüllen, wenn eine solche Konformität nach dem internen Recht der Vertragspartei erforderlich ist;
+- b) die gewerbsmässige Nutzung von Originaldokumenten ausserhalb der für sie vorgesehenen Nutzung in der legalen Versorgungskette für Arzneimittel und Medizinprodukte, wie sie im internen Recht der Vertragspartei festgelegt ist.
 
-4
+###### Art. 9 Beihilfe oder Anstiftung und Versuch
 
-Der Begriff «Zubehör» bedeutet einen Gegenstand, der selbst kein Medizinprodukt ist, sondern nach seiner vom Hersteller speziell festgelegten Zweckbestimmung zusammen mit einem Medizinprodukt zu verwenden ist, damit
-dieses entsprechend der vom Hersteller des Medizinprodukts festgelegten
-Zweckbestimmung des Medizinprodukts angewendet werden kann.
-Zur Wahrung der sprachlichen Einheitlichkeit wird im Rahmen dieses Übereinkommens
-der englische Begriff «material» durchgehend mit «Materialien» übersetzt. Es wird darauf
-hingewiesen, dass in der Definition des Begriffs «Medizinprodukt» in der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte dem Begriff «material» in ihrer englischen Fassung der Begriff «Stoffe» in ihrer deutschen Fassung gegenübersteht.
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Beihilfe oder Anstiftung zur Begehung einer der in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten, wenn vorsätzlich begangen, als Straftat zu umschreiben.
 
-Medicrime-Konvention
+<sup>2</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um den vorsätzlichen Versuch der Begehung einer der in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten als Straftat zu umschreiben.
 
-0.812.41
+<sup>3</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 2 in Bezug auf in Übereinstimmung mit den Artikeln 7 und 8 umschriebene Straftaten nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
 
-g)
+###### Art. 10 Gerichtsbarkeit
 
-Die Begriffe «Teile» und «Materialien» bedeuten alle Teile und Materialien,
-die für die Verwendung in Medizinprodukten entwickelt und bestimmt sind
-und die wesentlich für deren Integrität sind.
+<sup>1</sup>
 
-h)
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass die Straftat wie folgt begangen wird:
 
-Der Begriff «Dokument» bedeutet alle Dokumente, die sich auf ein Arzneimittel, ein Medizinprodukt, einen Wirkstoff, einen Hilfsstoff, ein Teil, auf
-Material oder auf Zubehör beziehen, einschliesslich der Verpackung, der
-Kennzeichnung, der Gebrauchsanweisung, des Ursprungszeugnisses oder
-sonstiger Begleitdokumente, oder die anderweitig unmittelbar mit der Herstellung und/oder dem Vertrieb des Produkts in Zusammenhang stehen.
+- a) in ihrem Hoheitsgebiet;
+- b) an Bord eines Schiffes, das die Flagge dieser Vertragspartei führt;
+- c) an Bord eines Luftfahrzeugs, das nach dem Recht dieser Vertragspartei eingetragen ist; oder
+- d) von einem ihrer Staatsangehörigen oder von einer Person, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet hat.
 
-i)
+<sup>2</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass das Opfer der Straftat einer ihrer Staatsangehörigen oder eine Person ist, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet hat.
 
-Der Begriff «Herstellung» bedeutet:
-i) bei einem Arzneimittel jeden Schritt des Prozesses der Produktion des
-Arzneimittels oder eines Wirkstoffs oder eines Hilfsstoffs eines Arzneimittels oder jeden Schritt des Prozesses der Fertigstellung des Arzneimittels, des Wirkstoffs oder des Hilfsstoffs;
-ii) bei einem Medizinprodukt jeden Schritt des Prozesses der Produktion
-des Medizinprodukts sowie der Teile oder Materialien eines Medizinprodukts, einschliesslich der Auslegung des Medizinprodukts, der Teile
-oder Materialien, oder jeden Schritt des Prozesses der Fertigstellung des
-Medizinprodukts, der Teile oder der Materialien;
-iii) bei Zubehör jeden Schritt des Prozesses der Produktion des Zubehörs,
-einschliesslich der Auslegung des Zubehörs, oder jeden Schritt des Prozesses der Fertigstellung des Zubehörs.
+<sup>3</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass der Verdächtige sich in ihrem Hoheitsgebiet befindet und aufgrund seiner Staatsangehörigkeit nicht an eine andere Vertragspartei ausgeliefert werden kann.
 
-j)
+<sup>4</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, die in Absatz 1 Buchstabe d und Absatz 2 enthaltenen Vorschriften in Bezug auf die Gerichtsbarkeit nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
 
-Der Begriff «Fälschung» bedeutet eine falsche Darstellung im Hinblick auf
-Identität und/oder Herkunft.
+<sup>5</sup> Wird die Gerichtsbarkeit für eine mutmassliche in Übereinstimmung mit diesem Übereinkommen umschriebene Straftat von mehr als einer Vertragspartei geltend gemacht, so konsultieren die betreffenden Vertragsparteien einander, soweit angebracht, um die für die Strafverfolgung am besten geeignete Gerichtsbarkeit zu bestimmen.
 
-k)
+<sup>6</sup> Unbeschadet der allgemeinen Regeln des Völkerrechts schliesst dieses Übereinkommen die Ausübung einer Strafgerichtsbarkeit durch eine Vertragspartei nach ihrem internen Recht nicht aus.
 
-Der Begriff «Opfer» bedeutet jede natürliche Person, die unter körperlichen
-oder seelischen Beeinträchtigungen leidet als Folge der Verwendung eines
-gefälschten Arzneimittels oder Medizinprodukts oder eines Arzneimittels
-oder Medizinprodukts, das, wie in Artikel 8 beschrieben, ohne Zulassung
-beziehungsweise ohne Erfüllung der Konformitätsanforderungen hergestellt,
-abgegeben oder in Verkehr gebracht wurde.
+###### Art. 11 Verantwortlichkeit juristischer Personen
 
-Kapitel II: Materielles Strafrecht
-Art. 5
+<sup>1</sup>
 
-Herstellung von Fälschungen
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass juristische Personen für die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten verantwortlich gemacht werden können, die zu ihren Gunsten von einer natürlichen Person begangen werden, die entweder allein oder als Mitglied eines Organs der juristischen Person handelt und die eine Führungsposition innerhalb der juristischen Person innehat aufgrund:
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+- a) einer Vertretungsmacht für die juristische Person;
+- b) einer Befugnis, Entscheidungen im Namen der juristischen Person zu treffen;
+- c) einer Kontrollbefugnis innerhalb der juristischen Person.
 
-nahmen, um die vorsätzliche Herstellung von gefälschten Arzneimitteln und Medizinprodukten, von gefälschten Wirkstoffen, Hilfsstoffen, Teilen und Materialien
-sowie von gefälschtem Zubehör nach ihrem internen Recht als Straftaten zu umschreiben.
-2 In Bezug auf Arzneimittel und gegebenenfalls Medizinprodukte, Wirkstoffe und
+<sup>2</sup> Neben den in Absatz 1 vorgesehenen Fällen trifft jede Vertragspartei die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass eine juristische Person verantwortlich gemacht werden kann, wenn mangelnde Überwachung oder Kontrolle durch eine in Absatz 1 genannte natürliche Person die Begehung einer in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftat zu Gunsten der juristischen Person durch eine ihr unterstellte natürliche Person ermöglicht hat.
 
-Hilfsstoffe findet Absatz 1 auch auf jede Art ihrer Verfälschung Anwendung.
+<sup>3</sup> Vorbehaltlich der Rechtsgrundsätze der Vertragspartei kann die Verantwortlichkeit einer juristischen Person straf‑, zivil- oder verwaltungsrechtlicher Art sein.
 
-5
+<sup>4</sup> Diese Verantwortlichkeit berührt nicht die strafrechtliche Verantwortlichkeit der natürlichen Personen, welche die Straftat begangen haben.
 
-0.812.41
+###### Art. 12 Sanktionen und Massnahmen
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten mit wirksamen, angemessenen und abschreckenden Sanktionen bedroht werden, einschliesslich strafrechtlicher oder nicht strafrechtlicher Geldsanktionen, die ihrer Schwere Rechnung tragen. Diese schliessen für in Übereinstimmung mit den Artikeln 5 und 6 umschriebene und von natürlichen Personen begangene Straftaten freiheitsentziehende Massnahmen ein, die zur Auslieferung führen können.
 
-3 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
+<sup>2</sup>
 
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in
-Bezug auf Hilfsstoffe, Teile und Materialien sowie Absatz 2 in Bezug auf Hilfsstoffe
-nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
-Art. 6
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass juristische Personen, die nach Artikel 11 verantwortlich gemacht werden, wirksamen, angemessenen und abschreckenden Sanktionen, einschliesslich strafrechtlicher oder nicht strafrechtlicher Geldsanktionen, unterliegen; hierzu können auch andere Massnahmen gehören, beispielsweise:
 
-Abgabe11 und Angebot zur Abgabe12von Fälschungen sowie Handel
-mit Fälschungen
+- a) das vorübergehende oder dauerhafte Verbot der Ausübung einer gewerblichen Tätigkeit;
+- b) die gerichtliche Aufsicht;
+- c) die gerichtlich angeordnete Liquidation.
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+<sup>3</sup>
 
-nahmen, um die Abgabe13 oder das Angebot zur Abgabe14, einschliesslich der
-Vermittlung, von gefälschten Arzneimitteln und Medizinprodukten, von gefälschten
-Wirkstoffen, Hilfsstoffen, Teilen und Materialien und von gefälschtem Zubehör
-sowie den Handel mit diesen, einschliesslich ihrer Bevorratung, Ein- und Ausfuhr,
-wenn vorsätzlich begangen, nach ihrem internen Recht als Straftaten zu umschreiben.
-2 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen:
 
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in
-Bezug auf Hilfsstoffe, Teile und Materialien nicht oder nur in bestimmten Fällen
-oder unter bestimmten Bedingungen anzuwenden.
-Art. 7
+- a)
+  um die Beschlagnahme und Einziehung in Bezug auf Folgendes zu gestatten:
+  - i) Arzneimittel und Medizinprodukte, Wirkstoffe, Hilfsstoffe, Teile, Materialien und Zubehör sowie Gegenstände, Dokumente oder andere Tatwerkzeuge, die verwendet wurden, um in Übereinstimmung mit diesem Übereinkommen umschriebene Straftaten zu begehen oder ihre Begehung zu erleichtern,
+  - ii) Erträge aus solchen Straftaten oder Vermögensgegenstände, deren Wert demjenigen solcher Erträge entspricht;
+- b) um die Vernichtung von eingezogenen Arzneimitteln und Medizinprodukten, von eingezogenen Wirkstoffen, Hilfsstoffen, Teilen und Materialien sowie von eingezogenem Zubehör, die Gegenstand einer in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftat sind, zu gestatten;
+- c) um zur Verhütung künftiger Straftaten alle sonstigen angemessenen Massnahmen als Reaktion auf eine Straftat zu treffen.
 
-Fälschung von Dokumenten
+###### Art. 13 Strafschärfungsgründe[^18]
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die folgenden Umstände, soweit sie nicht bereits Tatbestandsmerkmale darstellen, im Einklang mit den einschlägigen Bestimmungen des internen Rechts bei der Festsetzung des Strafmasses für die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten als erschwerend berücksichtigt werden können:
 
-nahmen, um die Erstellung falscher Dokumente oder die Verfälschung von Dokumenten, wenn vorsätzlich begangen, nach ihrem internen Recht als Straftaten zu
-umschreiben.
-2 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
+- a) Die Straftat verursachte den Tod des Opfers oder schädigte dessen körperliche oder geistige Gesundheit.
+- b) Die Straftat wurde von Personen begangen, die das in sie gesetzte Vertrauen in ihrer Eigenschaft als Fachkräfte missbrauchten.
+- c) Die Straftat wurde von Personen begangen, die das in sie gesetzte Vertrauen in ihrer Eigenschaft als Hersteller sowie als Lieferanten missbrauchten.
+- d) Die Straftaten der Abgabe[^19] und des Angebots zur Abgabe[^20] wurden unter Zugriff auf Möglichkeiten des Grossvertriebs, zum Beispiel von Informationssystemen einschliesslich des Internets, begangen.
+- e) Die Straftat wurde im Rahmen einer kriminellen Vereinigung begangen.
+- f) Der Täter ist bereits wegen gleichartiger Straftaten verurteilt worden.
 
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 1 in
-Bezug auf Dokumente, die sich auf Hilfsstoffe, Teile und Materialien beziehen,
-nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
+###### Art. 14 Vorstrafen
 
-11
-12
-13
-14
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Möglichkeit vorzusehen, bei der Festsetzung des Strafmasses die von einer anderen Vertragspartei wegen gleichartiger Straftaten erlassenen rechtskräftigen Strafurteile zu berücksichtigen.
 
-6
+# Kapitel III: Ermittlungen, Strafverfolgung und Verfahrensrecht
 
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
+###### Art. 15 Einleitung und Fortführung von Verfahren
 
-Medicrime-Konvention
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die Ermittlungen wegen oder die Strafverfolgung von in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten nicht von einer Anzeige abhängig gemacht werden und dass das Verfahren fortgeführt werden kann, selbst wenn die Anzeige zurückgezogen wird.
 
-Art. 8
+###### Art. 16 Strafrechtliche Ermittlungen
 
-0.812.41
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen, dass die für die strafrechtlichen Ermittlungen zuständigen Personen, Einheiten oder Dienste auf dem Gebiet der Bekämpfung der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die öffentliche Gesundheit gefährdender Straftaten spezialisiert sind oder dass Personen zu diesem Zweck geschult werden; hierzu gehören auch Finanzermittlungen. Diese Dienste oder Einheiten müssen angemessene finanzielle Mittel erhalten.
 
-Ähnliche die öffentliche Gesundheit gefährdende Straftaten
+<sup>2</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um in Übereinstimmung mit den Grundsätzen ihres internen Rechts wirksame strafrechtliche Ermittlungen wegen und eine wirksame Strafverfolgung von in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten zu gewährleisten, die, soweit angemessen, für ihre zuständigen Behörden auch die Möglichkeit der Durchführung von Finanzermittlungen, verdeckten Ermittlungen, kontrollierten Lieferungen und sonstigen besonderen Ermittlungsmethoden umfassen.
 
-Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um folgende Handlungen, wenn vorsätzlich begangen und soweit sie nicht
-unter die Artikel 5, 6 und 7 fallen, nach ihrem internen Recht als Straftaten zu umschreiben:
-a)
+# Kapitel IV: Zusammenarbeit der Behörden und Informationsaustausch
 
-die Herstellung, die Vorratshaltung für die Abgabe15, die Einfuhr, die Ausfuhr, die Abgabe16, das Angebot zur Abgabe17 oder das Inverkehrbringen
-von:
-i) Arzneimitteln ohne Zulassung, wenn eine solche Zulassung nach dem
-internen Recht der Vertragspartei erforderlich ist, oder
-ii) Medizinprodukten, die die Konformitätsanforderungen nicht erfüllen,
-wenn eine solche Konformität nach dem internen Recht der Vertragspartei erforderlich ist;
+###### Art. 17 Innerstaatliche Massnahmen zur Zusammenarbeit und zum Informationsaustausch
 
-b)
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass Vertreter der Gesundheitsbehörden, des Zolls, der Polizei und sonstiger zuständiger Behörden in Übereinstimmung mit dem internen Recht Informationen austauschen und zusammenarbeiten, um die Fälschung von Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten wirksam zu verhüten und zu bekämpfen.
 
-die gewerbsmässige Nutzung von Originaldokumenten ausserhalb der für sie
-vorgesehenen Nutzung in der legalen Versorgungskette für Arzneimittel und
-Medizinprodukte, wie sie im internen Recht der Vertragspartei festgelegt ist.
+<sup>2</sup> Jede Vertragspartei bemüht sich, die Zusammenarbeit zwischen ihren zuständigen Behörden und dem gewerblichen und industriellen Sektor im Hinblick auf das Risikomanagement bei der Fälschung von Arzneimitteln und Medizinprodukten und ähnlichen die öffentliche Gesundheit gefährdenden Straftaten sicherzustellen.
 
-Art. 9
+<sup>3</sup>
 
-Beihilfe oder Anstiftung und Versuch
+Unter gebührender Beachtung der Erfordernisse des Schutzes personenbezogener Daten trifft jede Vertragspartei die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um Mechanismen für Folgendes einzuführen oder zu stärken:
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+- a) die Entgegennahme und die Erfassung von Informationen und Daten, auch über Kontaktstellen, auf nationaler oder lokaler Ebene und in Zusammenarbeit mit dem privaten Sektor und der Zivilgesellschaft, um die Fälschung von Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten zu verhüten und zu bekämpfen;
+- b) die Bereitstellung der Informationen und Daten, die von den Gesundheitsbehörden, dem Zoll, der Polizei und anderen zuständigen Behörden erfasst wurden, für die Zwecke der Zusammenarbeit dieser Behörden untereinander.
 
-nahmen, um die Beihilfe oder Anstiftung zur Begehung einer der in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten, wenn vorsätzlich
-begangen, als Straftat zu umschreiben.
-2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+<sup>4</sup> Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen, dass die für die Zusammenarbeit und den Informationsaustausch zuständigen Personen, Einheiten oder Dienste zu diesem Zweck geschult werden. Diese Einheiten oder Dienste müssen angemessene finanzielle Mittel erhalten.
 
-nahmen, um den vorsätzlichen Versuch der Begehung einer der in Übereinstimmung
-mit diesem Übereinkommen umschriebenen Straftaten als Straftat zu umschreiben.
-3 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
+# Kapitel V: Massnahmen zur Prävention
 
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, Absatz 2 in
-Bezug auf in Übereinstimmung mit den Artikeln 7 und 8 umschriebene Straftaten
-nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
-Art. 10
+###### Art. 18 Präventive Massnahmen
 
-Gerichtsbarkeit
+<sup>1</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen zur Festlegung der Qualitäts- und Sicherheitsanforderungen für Arzneimittel und Medizinprodukte.
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+<sup>2</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen zur Gewährleistung eines sicheren Vertriebs von Arzneimitteln und Medizinprodukten.
 
-nahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass die Straftat wie
-folgt begangen wird:
+<sup>3</sup>
 
-15
-16
-17
+Mit dem Ziel, die Fälschung von Arzneimitteln und Medizinprodukten, Wirkstoffen, Hilfsstoffen, Teilen, Materialien und Zubehör zu verhüten trifft jede Vertragspartei die erforderlichen Massnahmen, um unter anderem für Folgendes zu sorgen:
 
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
+- a) die Schulung von Angehörigen der Gesundheitsberufe, von Lieferanten, der Polizei und der Zollbehörden sowie der zuständigen Regulierungsbehörden;
+- b) die Förderung von Sensibilisierungskampagnen zur Aufklärung der Öffentlichkeit über gefälschte Arzneimittel und Medizinprodukte;
+- c) die Verhütung der illegalen Abgabe[^21] von gefälschten Arzneimitteln und Medizinprodukten, von gefälschten Wirkstoffen, Hilfsstoffen, Teilen und Materialien sowie von gefälschtem Zubehör.
 
-7
+# Kapitel VI: Schutzmassnahmen
 
-0.812.41
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-a)
-
-in ihrem Hoheitsgebiet;
-
-b)
-
-an Bord eines Schiffes, das die Flagge dieser Vertragspartei führt;
-
-c)
-
-an Bord eines Luftfahrzeugs, das nach dem Recht dieser Vertragspartei eingetragen ist; oder
-
-d)
-
-von einem ihrer Staatsangehörigen oder von einer Person, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet hat.
-
-2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass das Opfer der
-Straftat einer ihrer Staatsangehörigen oder eine Person ist, die ihren gewöhnlichen
-Aufenthalt in ihrem Hoheitsgebiet hat.
-3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um ihre Gerichtsbarkeit über die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten für den Fall zu begründen, dass der Verdächtige
-sich in ihrem Hoheitsgebiet befindet und aufgrund seiner Staatsangehörigkeit nicht
-an eine andere Vertragspartei ausgeliefert werden kann.
-4 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
-
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde durch eine an den Generalsekretär des Europarats gerichtete Erklärung mitteilen, dass er beziehungsweise sie sich das Recht vorbehält, die in Absatz 1
-Buchstabe d und Absatz 2 enthaltenen Vorschriften in Bezug auf die Gerichtsbarkeit
-nicht oder nur in bestimmten Fällen oder unter bestimmten Bedingungen anzuwenden.
-5 Wird die Gerichtsbarkeit für eine mutmassliche in Übereinstimmung mit diesem
-
-Übereinkommen umschriebene Straftat von mehr als einer Vertragspartei geltend
-gemacht, so konsultieren die betreffenden Vertragsparteien einander, soweit angebracht, um die für die Strafverfolgung am besten geeignete Gerichtsbarkeit zu bestimmen.
-6 Unbeschadet der allgemeinen Regeln des Völkerrechts schliesst dieses Überein-
-
-kommen die Ausübung einer Strafgerichtsbarkeit durch eine Vertragspartei nach
-ihrem internen Recht nicht aus.
-Art. 11
-
-Verantwortlichkeit juristischer Personen
-
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um sicherzustellen, dass juristische Personen für die in Übereinstimmung
-mit diesem Übereinkommen umschriebenen Straftaten verantwortlich gemacht
-werden können, die zu ihren Gunsten von einer natürlichen Person begangen werden, die entweder allein oder als Mitglied eines Organs der juristischen Person
-handelt und die eine Führungsposition innerhalb der juristischen Person innehat
-aufgrund:
-
-8
-
-Medicrime-Konvention
-
-0.812.41
-
-a)
-
-einer Vertretungsmacht für die juristische Person;
-
-b)
-
-einer Befugnis, Entscheidungen im Namen der juristischen Person zu treffen;
-
-c)
-
-einer Kontrollbefugnis innerhalb der juristischen Person.
-
-2 Neben den in Absatz 1 vorgesehenen Fällen trifft jede Vertragspartei die erforder-
-
-lichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass eine
-juristische Person verantwortlich gemacht werden kann, wenn mangelnde Überwachung oder Kontrolle durch eine in Absatz 1 genannte natürliche Person die Begehung einer in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftat
-zu Gunsten der juristischen Person durch eine ihr unterstellte natürliche Person
-ermöglicht hat.
-3 Vorbehaltlich der Rechtsgrundsätze der Vertragspartei kann die Verantwortlichkeit
-
-einer juristischen Person straf-, zivil- oder verwaltungsrechtlicher Art sein.
-4 Diese Verantwortlichkeit berührt nicht die strafrechtliche Verantwortlichkeit der
-
-natürlichen Personen, welche die Straftat begangen haben.
-Art. 12
-
-Sanktionen und Massnahmen
-
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um sicherzustellen, dass die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten mit wirksamen, angemessenen und abschreckenden
-Sanktionen bedroht werden, einschliesslich strafrechtlicher oder nicht strafrechtlicher Geldsanktionen, die ihrer Schwere Rechnung tragen. Diese schliessen für in
-Übereinstimmung mit den Artikeln 5 und 6 umschriebene und von natürlichen
-Personen begangene Straftaten freiheitsentziehende Massnahmen ein, die zur Auslieferung führen können.
-2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um sicherzustellen, dass juristische Personen, die nach Artikel 11 verantwortlich gemacht werden, wirksamen, angemessenen und abschreckenden Sanktionen, einschliesslich strafrechtlicher oder nicht strafrechtlicher Geldsanktionen,
-unterliegen; hierzu können auch andere Massnahmen gehören, beispielsweise:
-a)
-
-das vorübergehende oder dauerhafte Verbot der Ausübung einer gewerblichen Tätigkeit;
-
-b)
-
-die gerichtliche Aufsicht;
-
-c)
-
-die gerichtlich angeordnete Liquidation.
-
-3 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen:
-a)
-
-um die Beschlagnahme und Einziehung in Bezug auf Folgendes zu gestatten:
-i) Arzneimittel und Medizinprodukte, Wirkstoffe, Hilfsstoffe, Teile, Materialien und Zubehör sowie Gegenstände, Dokumente oder andere
-Tatwerkzeuge, die verwendet wurden, um in Übereinstimmung mit die-
-
-9
-
-0.812.41
-
-ii)
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-sem Übereinkommen umschriebene Straftaten zu begehen oder ihre
-Begehung zu erleichtern,
-Erträge aus solchen Straftaten oder Vermögensgegenstände, deren Wert
-demjenigen solcher Erträge entspricht;
-
-b)
-
-um die Vernichtung von eingezogenen Arzneimitteln und Medizinprodukten, von eingezogenen Wirkstoffen, Hilfsstoffen, Teilen und Materialien sowie von eingezogenem Zubehör, die Gegenstand einer in Übereinstimmung
-mit diesem Übereinkommen umschriebenen Straftat sind, zu gestatten;
-
-c)
-
-um zur Verhütung künftiger Straftaten alle sonstigen angemessenen Massnahmen als Reaktion auf eine Straftat zu treffen.
-
-Art. 13
-
-Strafschärfungsgründe18
-
-Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die folgenden Umstände, soweit sie nicht bereits
-Tatbestandsmerkmale darstellen, im Einklang mit den einschlägigen Bestimmungen
-des internen Rechts bei der Festsetzung des Strafmasses für die in Übereinstimmung
-mit diesem Übereinkommen umschriebenen Straftaten als erschwerend berücksichtigt werden können:
-a)
-
-Die Straftat verursachte den Tod des Opfers oder schädigte dessen körperliche oder geistige Gesundheit.
-
-b)
-
-Die Straftat wurde von Personen begangen, die das in sie gesetzte Vertrauen
-in ihrer Eigenschaft als Fachkräfte missbrauchten.
-
-c)
-
-Die Straftat wurde von Personen begangen, die das in sie gesetzte Vertrauen
-in ihrer Eigenschaft als Hersteller sowie als Lieferanten missbrauchten.
-
-d)
-
-Die Straftaten der Abgabe19 und des Angebots zur Abgabe20 wurden unter
-Zugriff auf Möglichkeiten des Grossvertriebs, zum Beispiel von Informationssystemen einschliesslich des Internets, begangen.
-
-e)
-
-Die Straftat wurde im Rahmen einer kriminellen Vereinigung begangen.
-
-f)
-
-Der Täter ist bereits wegen gleichartiger Straftaten verurteilt worden.
-
-Art. 14
-
-Vorstrafen
-
-Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Möglichkeit vorzusehen, bei der Festsetzung des Strafmasses die
-von einer anderen Vertragspartei wegen gleichartiger Straftaten erlassenen rechtskräftigen Strafurteile zu berücksichtigen.
-
-18
-19
-20
-
-10
-
-Für Österreich: Erschwerende Umstände, für die Schweiz: Strafverschärfungsgründe
-Für die Schweiz: Lieferung
-Für die Schweiz: Lieferung
-
-Medicrime-Konvention
-
-0.812.41
-
-Kapitel III: Ermittlungen, Strafverfolgung und Verfahrensrecht
-Art. 15
-
-Einleitung und Fortführung von Verfahren
-
-Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die Ermittlungen wegen oder die Strafverfolgung
-von in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten
-nicht von einer Anzeige abhängig gemacht werden und dass das Verfahren fortgeführt werden kann, selbst wenn die Anzeige zurückgezogen wird.
-Art. 16
-
-Strafrechtliche Ermittlungen
-
-1 Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen, dass
-
-die für die strafrechtlichen Ermittlungen zuständigen Personen, Einheiten oder
-Dienste auf dem Gebiet der Bekämpfung der Fälschung von Arzneimitteln und
-Medizinprodukten und ähnlicher die öffentliche Gesundheit gefährdender Straftaten
-spezialisiert sind oder dass Personen zu diesem Zweck geschult werden; hierzu
-gehören auch Finanzermittlungen. Diese Dienste oder Einheiten müssen angemessene finanzielle Mittel erhalten.
-2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um in Übereinstimmung mit den Grundsätzen ihres internen Rechts wirksame strafrechtliche Ermittlungen wegen und eine wirksame Strafverfolgung von in
-Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten zu gewährleisten, die, soweit angemessen, für ihre zuständigen Behörden auch die Möglichkeit
-der Durchführung von Finanzermittlungen, verdeckten Ermittlungen, kontrollierten
-Lieferungen und sonstigen besonderen Ermittlungsmethoden umfassen.
-
-Kapitel IV: Zusammenarbeit der Behörden und Informationsaustausch
-Art. 17
-
-Innerstaatliche Massnahmen zur Zusammenarbeit und zum
-Informationsaustausch
-
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen, um sicherzustellen, dass Vertreter der Gesundheitsbehörden, des Zolls, der
-Polizei und sonstiger zuständiger Behörden in Übereinstimmung mit dem internen
-Recht Informationen austauschen und zusammenarbeiten, um die Fälschung von
-Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten wirksam zu verhüten und zu bekämpfen.
-2 Jede Vertragspartei bemüht sich, die Zusammenarbeit zwischen ihren zuständigen
-
-Behörden und dem gewerblichen und industriellen Sektor im Hinblick auf das
-Risikomanagement bei der Fälschung von Arzneimitteln und Medizinprodukten und
-ähnlichen die öffentliche Gesundheit gefährdenden Straftaten sicherzustellen.
-3 Unter gebührender Beachtung der Erfordernisse des Schutzes personenbezogener
-
-Daten trifft jede Vertragspartei die erforderlichen gesetzgeberischen und sonstigen
-Massnahmen, um Mechanismen für Folgendes einzuführen oder zu stärken:
-
-11
-
-0.812.41
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-a)
-
-die Entgegennahme und die Erfassung von Informationen und Daten, auch
-über Kontaktstellen, auf nationaler oder lokaler Ebene und in Zusammenarbeit mit dem privaten Sektor und der Zivilgesellschaft, um die Fälschung
-von Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten zu verhüten und zu bekämpfen;
-
-b)
-
-die Bereitstellung der Informationen und Daten, die von den Gesundheitsbehörden, dem Zoll, der Polizei und anderen zuständigen Behörden erfasst
-wurden, für die Zwecke der Zusammenarbeit dieser Behörden untereinander.
-
-4 Jede Vertragspartei trifft die erforderlichen Massnahmen, um sicherzustellen, dass
-
-die für die Zusammenarbeit und den Informationsaustausch zuständigen Personen,
-Einheiten oder Dienste zu diesem Zweck geschult werden. Diese Einheiten oder
-Dienste müssen angemessene finanzielle Mittel erhalten.
-
-Kapitel V: Massnahmen zur Prävention
-Art. 18
-
-Präventive Massnahmen
-
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen zur Festlegung der Qualitäts- und Sicherheitsanforderungen für Arzneimittel und Medizinprodukte.
-2 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
-
-nahmen zur Gewährleistung eines sicheren Vertriebs von Arzneimitteln und Medizinprodukten.
-3 Mit dem Ziel, die Fälschung von Arzneimitteln und Medizinprodukten, Wirkstof-
-
-fen, Hilfsstoffen, Teilen, Materialien und Zubehör zu verhüten trifft jede Vertragspartei die erforderlichen Massnahmen, um unter anderem für Folgendes zu sorgen:
-a)
-
-die Schulung von Angehörigen der Gesundheitsberufe, von Lieferanten, der
-Polizei und der Zollbehörden sowie der zuständigen Regulierungsbehörden;
-
-b)
-
-die Förderung von Sensibilisierungskampagnen zur Aufklärung der Öffentlichkeit über gefälschte Arzneimittel und Medizinprodukte;
-
-c)
-
-die Verhütung der illegalen Abgabe21 von gefälschten Arzneimitteln und
-Medizinprodukten, von gefälschten Wirkstoffen, Hilfsstoffen, Teilen und
-Materialien sowie von gefälschtem Zubehör.
-
-Kapitel VI: Schutzmassnahmen
-Art. 19
-
-Opferschutz
+###### Art. 19 Opferschutz
 
 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Rechte und Interessen der Opfer zu schützen, indem sie insbesondere:
-21
 
-12
+- a) für den Zugang der Opfer zu Informationen sorgt, die für ihren Fall einschlägig und für den Schutz ihrer Gesundheit erforderlich sind;
+- b) die Opfer bei ihrer körperlichen, seelischen und sozialen Genesung unterstützt;
+- c) sicherstellt, dass in ihrem internen Recht das Recht der Opfer auf Entschädigung durch die Täter vorgesehen ist.
 
-Für die Schweiz: Lieferung
+###### Art. 20 Stellung der Opfer in strafrechtlichen Ermittlungen und Verfahren
 
-Medicrime-Konvention
+<sup>1</sup>
 
-0.812.41
+Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um die Rechte und Interessen der Opfer in allen Abschnitten der strafrechtlichen Ermittlungen und Verfahren zu schützen, indem sie insbesondere:
 
-a)
+- a) diese über ihre Rechte und die ihnen zur Verfügung stehenden Dienste und – ausser wenn sie dies nicht wünschen – über die aufgrund ihrer Anzeige veranlassten Massnahmen, die möglichen Anklagepunkte, den allgemeinen Stand der Ermittlungen oder des Verfahrens und ihre Rolle hierin sowie die in ihrem Fall ergangene Entscheidung unterrichtet;
+- b) ihnen in Übereinstimmung mit den Verfahrensvorschriften des internen Rechts die Möglichkeit gibt, gehört zu werden, Beweismittel vorzulegen und die Mittel zu wählen, mit Hilfe derer ihre Ansichten, Bedürfnisse und Sorgen unmittelbar oder über einen Vermittler vorgetragen und geprüft werden;
+- c) ihnen geeignete Hilfsdienste zur Verfügung stellt, damit ihre Rechte und Interessen in gebührender Weise vorgetragen und berücksichtigt werden;
+- d) für wirksame Massnahmen sorgt, damit sie und ihre Familien sowie Belastungszeugen vor Einschüchterung und Vergeltung sicher sind.
 
-für den Zugang der Opfer zu Informationen sorgt, die für ihren Fall einschlägig und für den Schutz ihrer Gesundheit erforderlich sind;
+<sup>2</sup> Jede Vertragspartei stellt sicher, dass die Opfer bereits von ihrem ersten Kontakt mit den zuständigen Behörden an Zugang zu Informationen über die einschlägigen Gerichts- und Verwaltungsverfahren haben.
 
-b)
+<sup>3</sup> Jede Vertragspartei stellt sicher, dass die Opfer, sofern gerechtfertigt unentgeltlich, einen Rechtsbeistand erhalten, wenn sie als Partei in dem Strafverfahren auftreten können.
 
-die Opfer bei ihrer körperlichen, seelischen und sozialen Genesung unterstützt;
+<sup>4</sup> Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Massnahmen, um sicherzustellen, dass die Opfer einer in Übereinstimmung mit diesem Übereinkommen umschriebenen und im Hoheitsgebiet einer Vertragspartei, das nicht das Hoheitsgebiet ist, in dem die Opfer ihren Wohnsitz haben, begangenen Straftat bei den zuständigen Behörden des Wohnsitzstaats Anzeige erstatten können.
 
-c)
+<sup>5</sup> Jede Vertragspartei sieht durch gesetzgeberische oder sonstige Massnahmen nach Massgabe ihres internen Rechts für Gruppen, Stiftungen, Vereinigungen oder staatliche oder nichtstaatliche Organisationen die Möglichkeit vor, in Strafverfahren wegen der in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten den Opfern beizustehen und/oder sie zu unterstützen, wenn diese einwilligen.
 
-sicherstellt, dass in ihrem internen Recht das Recht der Opfer auf Entschädigung durch die Täter vorgesehen ist.
+# Kapitel VII: Internationale Zusammenarbeit
 
-Art. 20
+###### Art. 21 Internationale Zusammenarbeit in Strafsachen
 
-Stellung der Opfer in strafrechtlichen Ermittlungen und Verfahren
+<sup>1</sup> Die Vertragsparteien arbeiten untereinander im Einklang mit diesem Übereinkommen sowie nach Massgabe der einschlägigen anzuwendenden völkerrechtlichen und regionalen Übereinkünfte, der auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften getroffenen Vereinbarungen und ihres internen Rechts für Zwecke der Ermittlungen oder Verfahren, einschliesslich Beschlagnahmen und Einziehungen, in Bezug auf die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten im grösstmöglichen Umfang zusammen.
 
-1 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+<sup>2</sup> Die Vertragsparteien arbeiten nach Massgabe der einschlägigen anzuwendenden völkerrechtlichen, regionalen und zweiseitigen Verträge über Auslieferung und Rechtshilfe in Strafsachen in Bezug auf die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten im grösstmöglichen Umfang zusammen.
 
-nahmen, um die Rechte und Interessen der Opfer in allen Abschnitten der strafrechtlichen Ermittlungen und Verfahren zu schützen, indem sie insbesondere:
-a)
+<sup>3</sup> Erhält eine Vertragspartei, welche die Auslieferung oder die Rechtshilfe in Strafsachen vom Bestehen eines Vertrags abhängig macht, ein Auslieferungsersuchen oder ein Rechtshilfeersuchen in Strafsachen von einer Vertragspartei, mit der sie keinen entsprechenden Vertrag hat, so kann sie unter vollständiger Einhaltung ihrer völkerrechtlichen Verpflichtungen und nach Massgabe der im internen Recht der ersuchten Vertragspartei vorgesehenen Bedingungen dieses Übereinkommen als Rechtsgrundlage für die Auslieferung oder die Rechtshilfe in Strafsachen in Bezug auf die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten ansehen.
 
-diese über ihre Rechte und die ihnen zur Verfügung stehenden Dienste und –
-ausser wenn sie dies nicht wünschen – über die aufgrund ihrer Anzeige veranlassten Massnahmen, die möglichen Anklagepunkte, den allgemeinen
-Stand der Ermittlungen oder des Verfahrens und ihre Rolle hierin sowie die
-in ihrem Fall ergangene Entscheidung unterrichtet;
+###### Art. 22 Internationale Zusammenarbeit bei der Prävention und bei anderen administrativen Massnahmen
 
-b)
+<sup>1</sup> Die Vertragsparteien arbeiten beim Schutz und bei der Unterstützung von Opfern zusammen.
 
-ihnen in Übereinstimmung mit den Verfahrensvorschriften des internen
-Rechts die Möglichkeit gibt, gehört zu werden, Beweismittel vorzulegen und
-die Mittel zu wählen, mit Hilfe derer ihre Ansichten, Bedürfnisse und Sorgen unmittelbar oder über einen Vermittler vorgetragen und geprüft werden;
+<sup>2</sup> Unbeschadet ihrer internen Meldesysteme benennen die Vertragsparteien eine nationale Kontaktstelle, die für die Übermittlung und Entgegennahme von Auskunftsersuchen und/oder Ersuchen um Zusammenarbeit in Zusammenhang mit der Bekämpfung der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die öffentliche Gesundheit gefährdender Straftaten zuständig ist.
 
-c)
+<sup>3</sup> Jede Vertragspartei bemüht sich, soweit angemessen, die Verhütung und Bekämpfung der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die öffentliche Gesundheit gefährdender Straftaten in Unterstützungs- oder Entwicklungsprogramme zu Gunsten von Drittstaaten aufzunehmen.
 
-ihnen geeignete Hilfsdienste zur Verfügung stellt, damit ihre Rechte und Interessen in gebührender Weise vorgetragen und berücksichtigt werden;
+# Kapitel VIII: Folgemechanismus
 
-d)
+###### Art. 23 Ausschuss der Vertragsparteien
 
-für wirksame Massnahmen sorgt, damit sie und ihre Familien sowie Belastungszeugen vor Einschüchterung und Vergeltung sicher sind.
+<sup>1</sup> Der Ausschuss der Vertragsparteien besteht aus den Vertretern der Vertragsparteien des Übereinkommens.
 
-2 Jede Vertragspartei stellt sicher, dass die Opfer bereits von ihrem ersten Kontakt
+<sup>2</sup> Der Ausschuss der Vertragsparteien wird vom Generalsekretär des Europarats einberufen. Seine erste Sitzung findet innerhalb eines Jahres nach Inkrafttreten dieses Übereinkommens für den zehnten Unterzeichner, der es ratifiziert hat, statt. Danach tritt der Ausschuss immer dann zusammen, wenn mindestens ein Drittel der Vertragsparteien oder der Generalsekretär dies beantragt.
 
-mit den zuständigen Behörden an Zugang zu Informationen über die einschlägigen
-Gerichts- und Verwaltungsverfahren haben.
-3 Jede Vertragspartei stellt sicher, dass die Opfer, sofern gerechtfertigt unentgeltlich,
+<sup>3</sup> Der Ausschuss der Vertragsparteien gibt sich eine Geschäftsordnung.
 
-einen Rechtsbeistand erhalten, wenn sie als Partei in dem Strafverfahren auftreten
-können.
-4 Jede Vertragspartei trifft die erforderlichen gesetzgeberischen und sonstigen Mass-
+<sup>4</sup> Der Ausschuss der Vertragsparteien wird bei der Wahrnehmung seiner Aufgaben vom Sekretariat des Europarats unterstützt.
 
-nahmen, um sicherzustellen, dass die Opfer einer in Übereinstimmung mit diesem
-Übereinkommen umschriebenen und im Hoheitsgebiet einer Vertragspartei, das
-nicht das Hoheitsgebiet ist, in dem die Opfer ihren Wohnsitz haben, begangenen
-Straftat bei den zuständigen Behörden des Wohnsitzstaats Anzeige erstatten können.
-5 Jede Vertragspartei sieht durch gesetzgeberische oder sonstige Massnahmen nach
+<sup>5</sup> Eine Vertragspartei, die kein Mitglied des Europarats ist, trägt zur Finanzierung des Ausschusses der Vertragsparteien auf eine Weise bei, über die das Ministerkomitee nach Konsultierung dieser Vertragspartei entscheidet.
 
-Massgabe ihres internen Rechts für Gruppen, Stiftungen, Vereinigungen oder staatliche oder nichtstaatliche Organisationen die Möglichkeit vor, in Strafverfahren
-wegen der in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten den Opfern beizustehen und/oder sie zu unterstützen, wenn diese einwilligen.
+###### Art. 24 Andere Vertreter
 
-13
+<sup>1</sup> Die Parlamentarische Versammlung des Europarats, der Europäische Ausschuss für Strafrechtsfragen (CDPC) sowie weitere einschlägige zwischenstaatliche oder wissenschaftliche Ausschüsse des Europarats benennen jeweils einen Vertreter für den Ausschuss der Vertragsparteien, um zu einem sektor- und fachübergreifenden Ansatz beizutragen.
 
-0.812.41
+<sup>2</sup> Das Ministerkomitee kann weitere Organe des Europarats auffordern, einen Vertreter für den Ausschuss der Vertragsparteien zu benennen, nachdem es diese konsultiert hat.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+<sup>3</sup> Vertreter einschlägiger internationaler Organe können nach dem durch die einschlägigen Vorschriften des Europarats festgelegten Verfahren im Ausschuss der Vertragsparteien als Beobachter zugelassen werden.
 
-Kapitel VII: Internationale Zusammenarbeit
-Art. 21
+<sup>4</sup> Vertreter einschlägiger offizieller Organe der Vertragsparteien können nach dem durch die einschlägigen Vorschriften des Europarats festgelegten Verfahren im Ausschuss der Vertragsparteien als Beobachter zugelassen werden.
 
-Internationale Zusammenarbeit in Strafsachen
+<sup>5</sup> Vertreter der Zivilgesellschaft und insbesondere nichtstaatlicher Organisationen können nach dem durch die einschlägigen Vorschriften des Europarats festgelegten Verfahren im Ausschuss der Vertragsparteien als Beobachter zugelassen werden.
 
-1 Die
+<sup>6</sup> Bei der Benennung von Vertretern nach den Absätzen 2 bis 5 ist eine ausgewogene Vertretung der unterschiedlichen Sektoren und Disziplinen zu gewährleisten.
 
-Vertragsparteien arbeiten untereinander im Einklang mit diesem Übereinkommen sowie nach Massgabe der einschlägigen anzuwendenden völkerrechtlichen
-und regionalen Übereinkünfte, der auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender Rechtsvorschriften getroffenen Vereinbarungen und ihres
-internen Rechts für Zwecke der Ermittlungen oder Verfahren, einschliesslich Beschlagnahmen und Einziehungen, in Bezug auf die in Übereinstimmung mit diesem
-Übereinkommen umschriebenen Straftaten im grösstmöglichen Umfang zusammen.
+<sup>7</sup> Die nach den Absätzen 1 bis 5 benannten Vertreter nehmen an den Sitzungen des Ausschusses der Vertragsparteien ohne Stimmrecht teil.
 
-2 Die Vertragsparteien arbeiten nach Massgabe der einschlägigen anzuwendenden
+###### Art. 25 Aufgaben des Ausschusses der Vertragsparteien
 
-völkerrechtlichen, regionalen und zweiseitigen Verträge über Auslieferung und
-Rechtshilfe in Strafsachen in Bezug auf die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten im grösstmöglichen Umfang zusammen.
-3 Erhält eine Vertragspartei, welche die Auslieferung oder die Rechtshilfe in Straf-
+<sup>1</sup> Der Ausschuss der Vertragsparteien überwacht die Durchführung dieses Übereinkommens. In der Geschäftsordnung des Ausschusses der Vertragsparteien ist das Verfahren zur Bewertung der Durchführung des Übereinkommens unter Nutzung eines sektor- und fachübergreifenden Ansatzes festzulegen.
 
-sachen vom Bestehen eines Vertrags abhängig macht, ein Auslieferungsersuchen
-oder ein Rechtshilfeersuchen in Strafsachen von einer Vertragspartei, mit der sie
-keinen entsprechenden Vertrag hat, so kann sie unter vollständiger Einhaltung ihrer
-völkerrechtlichen Verpflichtungen und nach Massgabe der im internen Recht der
-ersuchten Vertragspartei vorgesehenen Bedingungen dieses Übereinkommen als
-Rechtsgrundlage für die Auslieferung oder die Rechtshilfe in Strafsachen in Bezug
-auf die in Übereinstimmung mit diesem Übereinkommen umschriebenen Straftaten
-ansehen.
-Art. 22
+<sup>2</sup> Der Ausschuss der Vertragsparteien erleichtert ferner die Sammlung, Analyse und den Austausch von Informationen, Erfahrungen und bewährten Verfahren zwischen den Staaten, um ihre Fähigkeit zu verbessern, die Fälschung von Arzneimitteln und Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten zu verhüten und zu bekämpfen. Der Ausschuss kann vom Sachverstand anderer einschlägiger Ausschüsse und Organe des Europarats Gebrauch machen.
 
-Internationale Zusammenarbeit bei der Prävention und bei anderen
-administrativen Massnahmen
+<sup>3</sup>
 
-1 Die Vertragsparteien arbeiten beim Schutz und bei der Unterstützung von Opfern
+Der Ausschuss der Vertragsparteien wird gegebenenfalls auch:
 
-zusammen.
-2 Unbeschadet
+- a) die wirksame Anwendung und Durchführung dieses Übereinkommens erleichtern, einschliesslich der Feststellung aller damit zusammenhängenden Probleme sowie der Auswirkungen aller Erklärungen oder Vorbehalte zu diesem Übereinkommen;
+- b) eine Stellungnahme zu allen Fragen, welche die Anwendung dieses Übereinkommens betreffen, abgeben und den Informationsaustausch über wichtige rechtliche, politische oder technische Entwicklungen erleichtern;
+- c) den Vertragsparteien bestimmte Empfehlungen betreffend die Durchführung dieses Übereinkommens unterbreiten.
 
-ihrer internen Meldesysteme benennen die Vertragsparteien eine
-nationale Kontaktstelle, die für die Übermittlung und Entgegennahme von Auskunftsersuchen und/oder Ersuchen um Zusammenarbeit in Zusammenhang mit der
-Bekämpfung der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher
-die öffentliche Gesundheit gefährdender Straftaten zuständig ist.
+<sup>4</sup> Der CDPC wird in regelmässigen Zeitabständen über die Tätigkeiten nach den Absätzen 1, 2 und 3 unterrichtet.
 
-3 Jede Vertragspartei bemüht sich, soweit angemessen, die Verhütung und Bekämp-
+# Kapitel IX: Verhältnis zu anderen völkerrechtlichen Übereinkünften
 
-fung der Fälschung von Arzneimitteln und Medizinprodukten und ähnlicher die
-öffentliche Gesundheit gefährdender Straftaten in Unterstützungs- oder Entwicklungsprogramme zu Gunsten von Drittstaaten aufzunehmen.
+###### Art. 26 Verhältnis zu anderen völkerrechtlichen Übereinkünften
 
-14
+<sup>1</sup> Dieses Übereinkommen lässt die Rechte und Pflichten aus anderen völkerrechtlichen Übereinkünften unberührt, denen die Vertragsparteien dieses Übereinkommens jetzt oder künftig als Vertragsparteien angehören und die Bestimmungen zu Fragen enthalten, die durch dieses Übereinkommen geregelt sind.
 
-Medicrime-Konvention
+<sup>2</sup> Die Vertragsparteien des Übereinkommens können untereinander zwei- oder mehrseitige Übereinkünfte über Fragen schliessen, die in diesem Übereinkommen geregelt sind, um seine Bestimmungen zu ergänzen oder zu verstärken oder die Anwendung der darin enthaltenen Grundsätze zu erleichtern.
 
-0.812.41
+# Kapitel X: Änderungen des Übereinkommens
 
-Kapitel VIII: Folgemechanismus
-Art. 23
+###### Art. 27 Änderungen
 
-Ausschuss der Vertragsparteien
+<sup>1</sup> Jeder Änderungsvorschlag einer Vertragspartei zu diesem Übereinkommen wird an den Generalsekretär des Europarats übermittelt, der ihn an die Vertragsparteien, die Mitgliedstaaten des Europarats, die Nichtmitgliedstaaten, die sich an der Ausarbeitung des Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben, die Europäische Union und jeden zur Unterzeichnung des Übereinkommens eingeladenen Staat weiterleitet.
 
-1 Der Ausschuss der Vertragsparteien besteht aus den Vertretern der Vertragspartei-
+<sup>2</sup> Jede von einer Vertragspartei vorgeschlagene Änderung wird dem CDPC sowie weiteren einschlägigen zwischenstaatlichen oder wissenschaftlichen Ausschüssen des Europarats übermittelt, die dem Ausschuss der Vertragsparteien ihre Stellungnahmen zu dem Änderungsvorschlag unterbreiten.
 
-en des Übereinkommens.
-2 Der Ausschuss der Vertragsparteien wird vom Generalsekretär des Europarats
-einberufen. Seine erste Sitzung findet innerhalb eines Jahres nach Inkrafttreten
-dieses Übereinkommens für den zehnten Unterzeichner, der es ratifiziert hat, statt.
-Danach tritt der Ausschuss immer dann zusammen, wenn mindestens ein Drittel der
-Vertragsparteien oder der Generalsekretär dies beantragt.
-3 Der Ausschuss der Vertragsparteien gibt sich eine Geschäftsordnung.
-4 Der Ausschuss der Vertragsparteien wird bei der Wahrnehmung seiner Aufgaben
+<sup>3</sup> Das Ministerkomitee kann nach Prüfung des Änderungsvorschlags und der vom Ausschuss der Vertragsparteien unterbreiteten Stellungnahme die Änderung beschliessen.
 
-vom Sekretariat des Europarats unterstützt.
-5 Eine Vertragspartei, die kein Mitglied des Europarats ist, trägt zur Finanzierung
+<sup>4</sup> Der Wortlaut jeder vom Ministerkomitee nach Absatz 3 beschlossenen Änderung wird den Vertragsparteien zur Annahme übermittelt.
 
-des Ausschusses der Vertragsparteien auf eine Weise bei, über die das Ministerkomitee nach Konsultierung dieser Vertragspartei entscheidet.
-Art. 24
+<sup>5</sup> Jede nach Absatz 3 beschlossene Änderung tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem alle Vertragsparteien dem Generalsekretär mitgeteilt haben, dass sie die Änderung angenommen haben.
 
-Andere Vertreter
+# Kapitel XI: Schlussbestimmungen
 
-1 Die Parlamentarische Versammlung des Europarats, der Europäische Ausschuss
+###### Art. 28 Unterzeichnung und Inkrafttreten
 
-für Strafrechtsfragen (CDPC) sowie weitere einschlägige zwischenstaatliche oder
-wissenschaftliche Ausschüsse des Europarats benennen jeweils einen Vertreter für
-den Ausschuss der Vertragsparteien, um zu einem sektor- und fachübergreifenden
-Ansatz beizutragen.
-2 Das Ministerkomitee kann weitere Organe des Europarats auffordern, einen Ver-
+<sup>1</sup> Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, die Europäische Union sowie für die Nichtmitgliedstaaten, die sich an seiner Ausarbeitung beteiligt oder beim Europarat Beobachterstatus haben, zur Unterzeichnung auf. Es liegt auch für jeden anderen Nichtmitgliedstaat des Europarats zur Unterzeichnung auf, der vom Ministerkomitee hierzu eingeladen wurde. Der Beschluss, einen Nichtmitgliedstaat zur Unterzeichnung des Übereinkommens einzuladen, wird mit der in Artikel 20 Buchstabe d der Satzung des Europarats vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben, gefasst. Dieser Beschluss wird mit einhelliger Zustimmung der anderen Staaten/der Europäischen Union gefasst, die ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 
-treter für den Ausschuss der Vertragsparteien zu benennen, nachdem es diese konsultiert hat.
-3 Vertreter einschlägiger internationaler Organe können nach dem durch die einschlägigen Vorschriften des Europarats festgelegten Verfahren im Ausschuss der
-Vertragsparteien als Beobachter zugelassen werden.
-4 Vertreter einschlägiger offizieller Organe der Vertragsparteien können nach dem
+<sup>2</sup> Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung. Die Ratifikations‑, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
 
-durch die einschlägigen Vorschriften des Europarats festgelegten Verfahren im
-Ausschuss der Vertragsparteien als Beobachter zugelassen werden.
-5 Vertreter der Zivilgesellschaft und insbesondere nichtstaatlicher Organisationen
+<sup>3</sup> Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem fünf Unterzeichner, darunter mindestens drei Mitgliedstaaten des Europarats, nach Absatz 2 ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
 
-können nach dem durch die einschlägigen Vorschriften des Europarats festgelegten
-Verfahren im Ausschuss der Vertragsparteien als Beobachter zugelassen werden.
-6 Bei der Benennung von Vertretern nach den Absätzen 2 bis 5 ist eine ausgewogene
+<sup>4</sup> Drückt ein Staat oder die Europäische Union seine beziehungsweise ihre Zustimmung, durch das Übereinkommen gebunden zu sein, später aus, so tritt es für ihn beziehungsweise sie am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde folgt.
 
-Vertretung der unterschiedlichen Sektoren und Disziplinen zu gewährleisten.
-7 Die nach den Absätzen 1 bis 5 benannten Vertreter nehmen an den Sitzungen des
+###### Art. 29 Räumlicher Geltungsbereich
 
-Ausschusses der Vertragsparteien ohne Stimmrecht teil.
+<sup>1</sup> Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der Hinterlegung seiner beziehungsweise ihrer Ratifikations‑, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses Übereinkommen Anwendung findet.
 
-15
+<sup>2</sup> Jede Vertragspartei kann jederzeit danach durch eine an den Generalsekretär des Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, für dessen internationale Beziehungen sie verantwortlich ist oder in dessen Namen Verpflichtungen einzugehen sie ermächtigt ist. Das Übereinkommen tritt für dieses Hoheitsgebiet am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Erklärung beim Generalsekretär folgt.
 
-0.812.41
-Art. 25
+<sup>3</sup> Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
+###### Art. 30 Vorbehalte
 
-Aufgaben des Ausschusses der Vertragsparteien
+<sup>1</sup> Mit Ausnahme der ausdrücklich vorgesehenen Vorbehalte sind Vorbehalte zu diesem Übereinkommen nicht zulässig.
 
-1 Der Ausschuss der Vertragsparteien überwacht die Durchführung dieses Überein-
+<sup>2</sup> Jede Vertragspartei, die einen Vorbehalt angebracht hat, kann ihn jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim Generalsekretär wirksam.
 
-kommens. In der Geschäftsordnung des Ausschusses der Vertragsparteien ist das
-Verfahren zur Bewertung der Durchführung des Übereinkommens unter Nutzung
-eines sektor- und fachübergreifenden Ansatzes festzulegen.
-2 Der Ausschuss der Vertragsparteien erleichtert ferner die Sammlung, Analyse und
+###### Art. 31 Gütliche Beilegung
 
-den Austausch von Informationen, Erfahrungen und bewährten Verfahren zwischen
-den Staaten, um ihre Fähigkeit zu verbessern, die Fälschung von Arzneimitteln und
-Medizinprodukten und ähnliche die öffentliche Gesundheit gefährdende Straftaten
-zu verhüten und zu bekämpfen. Der Ausschuss kann vom Sachverstand anderer
-einschlägiger Ausschüsse und Organe des Europarats Gebrauch machen.
-3 Der Ausschuss der Vertragsparteien wird gegebenenfalls auch:
+Der Ausschuss der Vertragsparteien begleitet in enger Zusammenarbeit mit dem CDPC sowie anderen einschlägigen zwischenstaatlichen oder wissenschaftlichen Ausschüssen des Europarats die Anwendung dieses Übereinkommens und erleichtert nötigenfalls die gütliche Beilegung aller mit seiner Anwendung in Zusammenhang stehenden Schwierigkeiten.
 
-a)
+###### Art. 32 Kündigung
 
-die wirksame Anwendung und Durchführung dieses Übereinkommens erleichtern, einschliesslich der Feststellung aller damit zusammenhängenden
-Probleme sowie der Auswirkungen aller Erklärungen oder Vorbehalte zu
-diesem Übereinkommen;
+<sup>1</sup> Jede Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den Generalsekretär des Europarats gerichtete Notifikation kündigen.
 
-b)
+<sup>2</sup> Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
 
-eine Stellungnahme zu allen Fragen, welche die Anwendung dieses Übereinkommens betreffen, abgeben und den Informationsaustausch über wichtige
-rechtliche, politische oder technische Entwicklungen erleichtern;
+###### Art. 33 Notifikation
 
-c)
+Der Generalsekretär des Europarats notifiziert den Vertragsparteien, den Mitgliedstaaten des Europarats, den Nichtmitgliedstaaten, die sich an der Ausarbeitung des Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben, der Europäischen Union und jedem nach Artikel 28 zur Unterzeichnung des Übereinkommens eingeladenen Staat:
 
-den Vertragsparteien bestimmte Empfehlungen betreffend die Durchführung
-dieses Übereinkommens unterbreiten.
+- a) jede Unterzeichnung;
+- b) jede Hinterlegung einer Ratifikations‑, Annahme- oder Genehmigungsurkunde;
+- c) jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 28;
+- d) jede nach Artikel 27 beschlossene Änderung sowie den Zeitpunkt, zu dem sie in Kraft tritt;
+- e) jeden Vorbehalt nach den Artikeln 5, 6, 7, 9 und 10 und jede Rücknahme eines Vorbehalts nach Artikel 30;
+- f) jede Kündigung nach Artikel 32;
+- g) jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit dem Übereinkommen.
 
-4 Der CDPC wird in regelmässigen Zeitabständen über die Tätigkeiten nach den
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 
-Absätzen 1, 2 und 3 unterrichtet.
+Geschehen zu Moskau am 28. Oktober 2011 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den Nichtmitgliedstaaten, die sich an der Ausarbeitung dieses Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben, der Europäischen Union und allen zur Unterzeichnung des Übereinkommens eingeladenen Staaten beglaubigte Abschriften.
 
-Kapitel IX: Verhältnis zu anderen völkerrechtlichen Übereinkünften
-Art. 26
-
-Verhältnis zu anderen völkerrechtlichen Übereinkünften
-
-1 Dieses Übereinkommen lässt die Rechte und Pflichten aus anderen völkerrechtli-
-
-chen Übereinkünften unberührt, denen die Vertragsparteien dieses Übereinkommens
-jetzt oder künftig als Vertragsparteien angehören und die Bestimmungen zu Fragen
-enthalten, die durch dieses Übereinkommen geregelt sind.
-2 Die
-
-Vertragsparteien des Übereinkommens können untereinander zwei- oder
-mehrseitige Übereinkünfte über Fragen schliessen, die in diesem Übereinkommen
-geregelt sind, um seine Bestimmungen zu ergänzen oder zu verstärken oder die
-Anwendung der darin enthaltenen Grundsätze zu erleichtern.
-
-16
-
-Medicrime-Konvention
-
-0.812.41
-
-Kapitel X: Änderungen des Übereinkommens
-Art. 27
-
-Änderungen
-
-1 Jeder Änderungsvorschlag einer Vertragspartei zu diesem Übereinkommen wird an
-
-den Generalsekretär des Europarats übermittelt, der ihn an die Vertragsparteien, die
-Mitgliedstaaten des Europarats, die Nichtmitgliedstaaten, die sich an der Ausarbeitung des Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben,
-die Europäische Union und jeden zur Unterzeichnung des Übereinkommens eingeladenen Staat weiterleitet.
-2 Jede von einer Vertragspartei vorgeschlagene Änderung wird dem CDPC sowie
-
-weiteren einschlägigen zwischenstaatlichen oder wissenschaftlichen Ausschüssen
-des Europarats übermittelt, die dem Ausschuss der Vertragsparteien ihre Stellungnahmen zu dem Änderungsvorschlag unterbreiten.
-3 Das Ministerkomitee kann nach Prüfung des Änderungsvorschlags und der vom
-
-Ausschuss der Vertragsparteien unterbreiteten Stellungnahme die Änderung beschliessen.
-4 Der Wortlaut jeder vom Ministerkomitee nach Absatz 3 beschlossenen Änderung
-
-wird den Vertragsparteien zur Annahme übermittelt.
-5 Jede nach Absatz 3 beschlossene Änderung tritt am ersten Tag des Monats in
-
-Kraft, der auf einen Zeitabschnitt von einem Monat nach dem Tag folgt, an dem alle
-Vertragsparteien dem Generalsekretär mitgeteilt haben, dass sie die Änderung
-angenommen haben.
-
-Kapitel XI: Schlussbestimmungen
-Art. 28
-
-Unterzeichnung und Inkrafttreten
-
-1 Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarats, die Europäi-
-
-sche Union sowie für die Nichtmitgliedstaaten, die sich an seiner Ausarbeitung
-beteiligt oder beim Europarat Beobachterstatus haben, zur Unterzeichnung auf. Es
-liegt auch für jeden anderen Nichtmitgliedstaat des Europarats zur Unterzeichnung
-auf, der vom Ministerkomitee hierzu eingeladen wurde. Der Beschluss, einen
-Nichtmitgliedstaat zur Unterzeichnung des Übereinkommens einzuladen, wird mit
-der in Artikel 20 Buchstabe d der Satzung des Europarats vorgesehenen Mehrheit
-und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf
-einen Sitz im Ministerkomitee haben, gefasst. Dieser Beschluss wird mit einhelliger
-Zustimmung der anderen Staaten/der Europäischen Union gefasst, die ihre Zustimmung ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
-2 Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung. Die
-
-Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-3 Dieses Übereinkommen tritt am ersten Tag des Monats in Kraft, der auf einen Zeit-
-
-abschnitt von drei Monaten nach dem Tag folgt, an dem fünf Unterzeichner, darun17
-
-0.812.41
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-ter mindestens drei Mitgliedstaaten des Europarats, nach Absatz 2 ihre Zustimmung
-ausgedrückt haben, durch das Übereinkommen gebunden zu sein.
-4 Drückt ein Staat oder die Europäische Union seine beziehungsweise ihre Zustim-
-
-mung, durch das Übereinkommen gebunden zu sein, später aus, so tritt es für ihn
-beziehungsweise sie am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
-von drei Monaten nach Hinterlegung seiner beziehungsweise ihrer Ratifikations-,
-Annahme- oder Genehmigungsurkunde folgt.
-Art. 29
-
-Räumlicher Geltungsbereich
-
-1 Jeder Staat oder die Europäische Union kann bei der Unterzeichnung oder bei der
-
-Hinterlegung seiner beziehungsweise ihrer Ratifikations-, Annahme- oder Genehmigungsurkunde einzelne oder mehrere Hoheitsgebiete bezeichnen, auf die dieses
-Übereinkommen Anwendung findet.
-2 Jede Vertragspartei kann jederzeit danach durch eine an den Generalsekretär des
-
-Europarats gerichtete Erklärung die Anwendung dieses Übereinkommens auf jedes
-weitere in der Erklärung bezeichnete Hoheitsgebiet erstrecken, für dessen internationale Beziehungen sie verantwortlich ist oder in dessen Namen Verpflichtungen
-einzugehen sie ermächtigt ist. Das Übereinkommen tritt für dieses Hoheitsgebiet am
-ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach
-Eingang der Erklärung beim Generalsekretär folgt.
-3 Jede nach den Absätzen 1 und 2 abgegebene Erklärung kann in Bezug auf jedes
-
-darin bezeichnete Hoheitsgebiet durch eine an den Generalsekretär des Europarats
-gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird am ersten
-Tag des Monats wirksam, der auf einen Zeitabschnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-Art. 30
-
-Vorbehalte
-
-1 Mit
-
-Ausnahme der ausdrücklich vorgesehenen Vorbehalte sind Vorbehalte zu
-diesem Übereinkommen nicht zulässig.
-
-2 Jede Vertragspartei, die einen Vorbehalt angebracht hat, kann ihn jederzeit durch
-
-eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation beim
-Generalsekretär wirksam.
-Art. 31
-
-Gütliche Beilegung
-
-Der Ausschuss der Vertragsparteien begleitet in enger Zusammenarbeit mit dem
-CDPC sowie anderen einschlägigen zwischenstaatlichen oder wissenschaftlichen
-Ausschüssen des Europarats die Anwendung dieses Übereinkommens und erleichtert nötigenfalls die gütliche Beilegung aller mit seiner Anwendung in Zusammenhang stehenden Schwierigkeiten.
-
-18
-
-Medicrime-Konvention
-
-Art. 32
-
-0.812.41
-
-Kündigung
-
-1 Jede
-
-Vertragspartei kann dieses Übereinkommen jederzeit durch eine an den
-Generalsekretär des Europarats gerichtete Notifikation kündigen.
-
-2 Die Kündigung wird am ersten Tag des Monats wirksam, der auf einen Zeitab-
-
-schnitt von drei Monaten nach Eingang der Notifikation beim Generalsekretär folgt.
-Art. 33
-
-Notifikation
-
-Der Generalsekretär des Europarats notifiziert den Vertragsparteien, den Mitgliedstaaten des Europarats, den Nichtmitgliedstaaten, die sich an der Ausarbeitung des
-Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben, der Europäischen Union und jedem nach Artikel 28 zur Unterzeichnung des Übereinkommens eingeladenen Staat:
-a)
-
-jede Unterzeichnung;
-
-b)
-
-jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
-
-c)
-
-jeden Zeitpunkt des Inkrafttretens dieses Übereinkommens nach Artikel 28;
-
-d)
-
-jede nach Artikel 27 beschlossene Änderung sowie den Zeitpunkt, zu dem
-sie in Kraft tritt;
-
-e)
-
-jeden Vorbehalt nach den Artikeln 5, 6, 7, 9 und 10 und jede Rücknahme
-eines Vorbehalts nach Artikel 30;
-
-f)
-
-jede Kündigung nach Artikel 32;
-
-g)
-
-jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
-dem Übereinkommen.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
-Geschehen zu Moskau am 28. Oktober 2011 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats, den Nichtmitgliedstaaten, die sich an der
-Ausarbeitung dieses Übereinkommens beteiligt oder beim Europarat Beobachterstatus haben, der Europäischen Union und allen zur Unterzeichnung des Übereinkommens eingeladenen Staaten beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-19
+Geltungsbereich am 18. November 2020
 
-0.812.41
-
-Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Geltungsbereich am 28. Januar 2019
-Vertragsstaaten
-
-Ratifikation
-
-Inkrafttreten
-
-Albanien
-Armenien
-Belgien
-Benin
-Burkina Faso
-Frankreich*
-Guinea
-Moldau
-Portugal
-Russland*
-Schweiz*
-Spanien*
-Türkei*
-Ukraine
-Ungarn*
-
-6. Juni
-2016
-5. Februar
-2016
-1. August
-2016
-29. Mai
-2018
-27. Juli
-2017
-21. September 2016
-24. September 2015
-14. August
-2014
-18. Dezember 2018
-20. März
-2018
-25. Oktober
-2018
-5. August
-2013
-21. September 2017
-20. August
-2012
-9. Januar
-2014
-
-1. Oktober
-2016
-1. Juni
-2016
-1. November 2016
-1. September 2018
-1. November 2017
-1. Januar
-2017
-1. Januar
-2016
-1. Januar
-2016
-1. April
-2019
-1. Juli
-2018
-1. Februar
-2019
-1. Januar
-2016
-1. Januar
-2018
-1. Januar
-2016
-1. Januar
-2016
-
-*
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des
-Europarates https://www.coe.int/fr/web/conventions eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+| Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Albanien | 6. Juni | 2016 | 1. Oktober | 2016 |
+| Armenien | 5. Februar | 2016 | 1. Juni | 2016 |
+| Belarus | 28. September | 2020 | 1. Januar | 2021 |
+| Belgien | 1. August | 2016 | 1. November | 2016 |
+| Benin | 29. Mai | 2018 | 1. September | 2018 |
+| Bosnien und Herzegowina | 18. September | 2020 | 1. Januar | 2021 |
+| Burkina Faso | 27. Juli | 2017 | 1. November | 2017 |
+| Frankreich* | 21. September | 2016 | 1. Januar | 2017 |
+| Guinea | 24. September | 2015 | 1. Januar | 2016 |
+| Kroatien* | 20. September | 2019 | 1. Januar | 2020 |
+| Moldau | 14. August | 2014 | 1. Januar | 2016 |
+| Portugal | 18. Dezember | 2018 | 1. April | 2019 |
+| Russland* | 20. März | 2018 | 1. Juli | 2018 |
+| Schweiz* | 25. Oktober | 2018 | 1. Februar | 2019 |
+| Spanien* | 5. August | 2013 | 1. Januar | 2016 |
+| Türkei* | 21. September | 2017 | 1. Januar | 2018 |
+| Ukraine | 20. August | 2012 | 1. Januar | 2016 |
+| Ungarn* | 9. Januar | 2014 | 1. Januar | 2016 |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalt
-Schweiz
-Die Schweiz hat gestützt auf Artikel 10 Absatz 4 des Übereinkommens bei der
-Ratifikation folgenden Vorbehalt angebracht:
-Vorbehalt zu Artikel 10:
-Die Schweiz behält sich das Recht vor, ihre Gerichtsbarkeit nach Artikel 10 Absätze 1 Buchstabe d und 2 nur in den Fällen zu begründen, in denen die Straftat von
-einem ihrer Staatsangehörigen (Abs. 1 Bst. d) oder gegen einen ihrer Staatsangehörigen (Abs. 2) begangen wurde.
-Nationale Kontaktstelle gemäss Artikel 22:
-Das Schweizerische Heilmittelinstitut (Swissmedic),
-Hallerstrasse 7, CH-3000 Bern 9,
-ist die zuständige nationale Kontaktstelle nach Artikel 22 Absatz 2.
 
-20
+**Schweiz**
+
+Die Schweiz hat gestützt auf Artikel 10 Absatz 4 des Übereinkommens bei der Ratifikation folgenden Vorbehalt angebracht:
+
+Vorbehalt zu Artikel 10:
+
+Die Schweiz behält sich das Recht vor, ihre Gerichtsbarkeit nach Artikel 10 Absätze 1 Buchstabe d und 2 nur in den Fällen zu begründen, in denen die Straftat von einem ihrer Staatsangehörigen (Abs. 1 Bst. d) oder gegen einen ihrer Staatsangehörigen (Abs. 2) begangen wurde.
+
+Nationale Kontaktstelle gemäss Artikel 22:
+
+Das Schweizerische Heilmittelinstitut (Swissmedic), <br>Hallerstrasse 7, CH-3000 Bern 9, <br>ist die zuständige nationale Kontaktstelle nach Artikel 22 Absatz 2.
+
+[^1]: AS 2018 4771
+[^2]: SR 0.101
+[^3]: SR 0.812.21
+[^4]: SR 0.812.211
+[^5]: SR 0.810.2
+[^6]: SR 0.810.21
+[^7]: SR 0.810.22
+[^8]: SR 0.311.43
+[^9]: Für Österreich: Entschliessung ResAP(2001)2 über die Rolle des Apothekers im Rahmen der Gesundheitssicherheit
+[^10]: Zur Wahrung der sprachlichen Einheitlichkeit wird im Rahmen dieses Übereinkommens der englische Begriff «material» durchgehend mit «Materialien» übersetzt. Es wird darauf hingewiesen, dass in der Definition des Begriffs «Medizinprodukt» in der Richtlinie 93/42/EWG des Rates vom 14. Juni 1993 über Medizinprodukte dem Begriff «material» in ihrer englischen Fassung der Begriff «Stoffe» in ihrer deutschen Fassung gegenübersteht.
+[^11]: Für die Schweiz: Lieferung
+[^12]: Für die Schweiz: Lieferung
+[^13]: Für die Schweiz: Lieferung
+[^14]: Für die Schweiz: Lieferung
+[^15]: Für die Schweiz: Lieferung
+[^16]: Für die Schweiz: Lieferung
+[^17]: Für die Schweiz: Lieferung
+[^18]: Für Österreich: Erschwerende Umstände, für die Schweiz: Strafverschärfungsgründe
+[^19]: Für die Schweiz: Lieferung
+[^20]: Für die Schweiz: Lieferung
+[^21]: Für die Schweiz: Lieferung
