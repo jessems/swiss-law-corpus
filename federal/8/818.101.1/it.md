@@ -5,2467 +5,1136 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordinanza del 29 aprile 2015 concernente la lotta contro le malattie trasmissibili dell'essere umano (Ordinanza sulle epidemie, OEp)"
 short: "OEp"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20190301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20190301-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20201119/it/xml/fedlex-data-admin-ch-eli-cc-2015-298-20201119-it-xml-1.xml"
+format: "akn"
 ---
 
 818.101.1
-Ordinanza
-concernente la lotta contro le malattie trasmissibili
-dell’essere umano
+
+Ordinanza<br>concernente la lotta contro le malattie trasmissibili <br>dell’essere umano
+
 (Ordinanza sulle epidemie, OEp)
-del 29 aprile 2015 (Stato 1° marzo 2019)
+
+del 29 aprile 2015 (Stato 19 novembre 2020) (Stato 19 novembre 2020)
 
 Il Consiglio federale svizzero,
-vista la legge del 28 settembre 20121 sulle epidemie (LEp),
+
+vista la legge del 28 settembre 2012[^1] sulle epidemie (LEp),
+
 ordina:
 
-Capitolo 1: Definizioni e piani di emergenza
-Art. 1
+# Capitolo 1: Definizioni e piani di emergenza
 
-Definizioni
+###### Art. 1 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
 
-diagnostica primaria: prima analisi di un campione allo scopo di rivelare la
-presenza di agenti patogeni;
+- a. *diagnostica primaria:* prima analisi di un campione allo scopo di rivelare la presenza di agenti patogeni;
+- b. *diagnostica di riferimento:* analisi di un campione confrontato ai campioni o ai metodi di riferimento allo scopo di verificare risultati, caratterizzare tipi, varianti o resistenze a un agente patogeno oppure di convalidare metodi e standard;
+- c. *diagnostica di conferma:* l’analisi seguente alla diagnostica primaria di un campione allo scopo di confermare un risultato ottenuto con la diagnostica primaria.
 
-b.
+###### Art. 2 Piani di emergenza
 
-diagnostica di riferimento: analisi di un campione confrontato ai campioni o
-ai metodi di riferimento allo scopo di verificare risultati, caratterizzare tipi,
-varianti o resistenze a un agente patogeno oppure di convalidare metodi e
-standard;
+<sup>1</sup> L’Ufficio federale della sanità pubblica (UFSP) e i Cantoni elaborano piani di emergenza per proteggere la salute pubblica da pericoli particolari.
 
-c.
+<sup>2</sup> Per l’elaborazione dei loro piani i Cantoni si basano su quelli dell’UFSP. Coordinano la loro pianificazione con i Cantoni limitrofi e, se possibile, con i Paesi confinanti.
 
-diagnostica di conferma: l’analisi seguente alla diagnostica primaria di un
-campione allo scopo di confermare un risultato ottenuto con la diagnostica
-primaria.
+<sup>3</sup> L’UFSP e i Cantoni pubblicano i loro piani in forma appropriata.
 
-Art. 2
+<sup>4</sup> Verificano periodicamente la loro pianificazione.
 
-Piani di emergenza
+# Capitolo 2: Individuazione e sorveglianza
 
-1 L’Ufficio federale della sanità pubblica (UFSP) e i Cantoni elaborano piani di
+## Sezione 1: Sistemi di individuazione precoce e di sorveglianza
 
-emergenza per proteggere la salute pubblica da pericoli particolari.
-2 Per l’elaborazione dei loro piani i Cantoni si basano su quelli dell’UFSP. Coordi-
+###### Art. 3
 
-nano la loro pianificazione con i Cantoni limitrofi e, se possibile, con i Paesi confinanti.
-3 L’UFSP e i Cantoni pubblicano i loro piani in forma appropriata.
-4 Verificano periodicamente la loro pianificazione.
+L’UFSP gestisce in particolare i seguenti sistemi di individuazione precoce e di sorveglianza:
 
-RU 2015 1463
-1
-RS 818.101
+- a. un sistema di dichiarazione per rilevare i referti clinici e i risultati delle analisi di laboratorio;
+- b. un sistema di sorveglianza delle malattie trasmissibili più frequenti (sistema di dichiarazione Sentinella);
+- c. un sistema di rilevamento delle malattie trasmissibili rare nei bambini ricoverati in ospedale (Swiss Pediatric Surveillance Unit);
+- d. sistemi di sorveglianza di infezioni associate alle cure e resistenze agli agenti patogeni.
 
-1
+## Sezione 2: Obbligo di dichiarazione
 
-818.101.1
+###### Art. 4 Oggetto dell’obbligo di dichiarazione
 
-Lotta contro le malattie
+<sup>1</sup> L’obbligo di dichiarazione riguarda le osservazioni di cui all’articolo 12 capoverso 6 LEp effettuate durante l’esercizio dell’attività professionale.
 
-Capitolo 2: Individuazione e sorveglianza
-Sezione 1: Sistemi di individuazione precoce e di sorveglianza
-Art. 3
-L’UFSP gestisce in particolare i seguenti sistemi di individuazione precoce e di
-sorveglianza:
-a.
+<sup>2</sup> Gli ospedali e le altre istituzioni pubbliche o private del settore sanitario nonché i laboratori sono tenuti a garantire l’attività di dichiarazione al loro interno.
 
-un sistema di dichiarazione per rilevare i referti clinici e i risultati delle analisi di laboratorio;
+###### Art. 5 Termine della dichiarazione nel caso di pericoli per la salute pubblica
 
-b.
+Se le autorità cantonali soggette all’obbligo di dichiarazione di cui all’articolo 12 capoverso 4 LEp o i conduttori di navi o i piloti di aeromobili sul traffico internazionale di linea o charter effettuano un’osservazione che indica un pericolo per la salute pubblica, dichiarano immediatamente tale osservazione.
 
-un sistema di sorveglianza delle malattie trasmissibili più frequenti (sistema
-di dichiarazione Sentinella);
+## Sezione 3: Contenuto delle dichiarazioni
 
-c.
+###### Art. 6 Dichiarazioni di referti clinici
 
-un sistema di rilevamento delle malattie trasmissibili rare nei bambini ricoverati in ospedale (Swiss Pediatric Surveillance Unit);
+La dichiarazione di referti clinici di medici, ospedali e altre istituzioni pubbliche o private del settore sanitario contiene, a seconda dell’agente patogeno, le seguenti informazioni:
 
-d.
+- a. diagnosi e comparsa;
+- b. in merito alla diagnostica di laboratorio: motivo dell’analisi, data del prelievo, materiale di analisi e metodo;
+- c. in merito al decorso: indicazioni su complicanze, ricoveri in ospedale e decessi;
+- d. in merito all’esposizione: indicazioni su luogo, ora, via di trasmissione e contesto;
+- e. stato delle vaccinazioni e stato immunitario;
+- f. appartenenza a un gruppo di persone a rischio elevato d’infezione;
+- g. informazioni su comportamenti a rischio o fattori di rischio;
+- h. provvedimenti adottati;
+- i. referto delle analisi di laboratorio;
+- j. informazioni sull’aumento di osservazioni o su osservazioni straordinarie;
+- k.
+  in merito alla persona in questione:
+  - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non è domiciliata in Svizzera, il luogo di dimora,
+  - 2. data di nascita,
+  - 3. sesso,
+  - 4. cittadinanza,
+  - 5. professione,
+  - 6. Paese di origine;
+- l. i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore sanitario.
 
-sistemi di sorveglianza di infezioni associate alle cure e resistenze agli agenti
-patogeni.
+###### Art. 7 Dichiarazione complementare di referti clinici
 
-Sezione 2: Obbligo di dichiarazione
-Art. 4
+<sup>1</sup> La dichiarazione complementare di referti clinici di medici, ospedali o altre istituzioni pubbliche o private del settore sanitario è effettuata per fornire informazioni sul decorso di una malattia trasmissibile e sui provvedimenti adottati.
 
-Oggetto dell’obbligo di dichiarazione
+<sup>2</sup>
 
-1 L’obbligo di dichiarazione riguarda le osservazioni di cui all’articolo 12 capo-
+Contiene, a seconda dell’agente patogeno, le seguenti informazioni:
 
-verso 6 LEp effettuate durante l’esercizio dell’attività professionale.
-2 Gli ospedali e le altre istituzioni pubbliche o private del settore sanitario nonché i
+- a. diagnosi e comparsa;
+- b. in merito al decorso: indicazioni su complicanze, ricoveri ospedalieri e decessi;
+- c. risultati della cura;
+- d. provvedimenti adottati;
+- e.
+  in merito alla persona in questione:
+  - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non è domiciliata in Svizzera, il luogo di dimora,
+  - 2. data di nascita,
+  - 3. sesso;
+- f. i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore sanitario.
 
-laboratori sono tenuti a garantire l’attività di dichiarazione al loro interno.
-Art. 5
+###### Art. 8 Dichiarazioni di referti delle analisi di laboratorio
 
-Termine della dichiarazione nel caso di pericoli per la salute
-pubblica
+<sup>1</sup>
 
-Se le autorità cantonali soggette all’obbligo di dichiarazione di cui all’articolo 12
-capoverso 4 LEp o i conduttori di navi o i piloti di aeromobili sul traffico internazionale di linea o charter effettuano un’osservazione che indica un pericolo per la salute
-pubblica, dichiarano immediatamente tale osservazione.
+La dichiarazione di referti delle analisi condotte da laboratori pubblici o privati contiene, a seconda dell’agente patogeno, le seguenti informazioni:
 
-Sezione 3: Contenuto delle dichiarazioni
-Art. 6
+- a. in merito al risultato: prova di laboratorio con un’interpretazione e una caratterizzazione dell’agente patogeno compreso tipo, sottotipo e profilo di resistenza;
+- b. in merito all’analisi: materiale di analisi, data della prova, data del prelievo e metodo seguito nel test;
+- c. data del decesso e dell’autopsia;
+- d. luogo del prelievo in caso di un campione ambientale;
+- e.
+  in merito alla persona in questione:
+  - 1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio,
+  - 2. data di nascita,
+  - 3. sesso;
+- f. i dati di contatto del medico committente;
+- g. i dati di contatto del laboratorio.
 
-Dichiarazioni di referti clinici
+<sup>2</sup> I laboratori comunicano periodicamente all’UFSP una statistica di tutti i risultati delle osservazioni soggette all’obbligo di dichiarazione. Il Dipartimento federale dell’interno (DFI) stabilisce il contenuto della statistica in riferimento ai singoli agenti patogeni.
 
-La dichiarazione di referti clinici di medici, ospedali e altre istituzioni pubbliche o
-private del settore sanitario contiene, a seconda dell’agente patogeno, le seguenti
-informazioni:
+###### Art. 9 Dichiarazioni di referti epidemiologici
 
-2
+La dichiarazione di referti epidemiologici di medici, ospedali e altre istituzioni pubbliche o private del settore sanitario contiene, a seconda dell’agente patogeno, le seguenti informazioni:
 
-a.
+- a.
+  in merito alle infezioni associate alle cure:
+  - 1. identificazione dell’agente patogeno ed eventuali profili di resistenza,
+  - 2. numero d’infezioni per giorni di degenza ospedaliera o per intervento medico in ogni ospedale su un determinato periodo,
+  - 3. prevalenza delle infezioni in determinati giorni;
+- b.
+  in merito alle epidemie di infezioni associate alle cure:
+  - 1. caratteristiche epidemiologiche (p. es. agenti patogeni, tipizzazioni),
+  - 2. numero dei pazienti interessati,
+  - 3. probabile via di trasmissione e indicazioni sul rischio di trasmissione,
+  - 4. data delle singole diagnosi,
+  - 5. provvedimenti adottati,
+  - 6. nome e indirizzo della struttura interessata;
+- c. i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore sanitario.
 
-diagnosi e comparsa;
+## Sezione 4: Trattamento delle dichiarazioni
 
-b.
+###### Art. 10 Accettazione e controllo delle dichiarazioni
 
-in merito alla diagnostica di laboratorio: motivo dell’analisi, data del prelievo, materiale di analisi e metodo;
+<sup>1</sup> I medici cantonali sono preposti all’accettazione delle dichiarazioni secondo gli articoli 6–8. Controllano che le dichiarazioni siano complete e, se necessario, richiedono i dati necessari. Per l’esercito, il medico in capo è preposto all’accettazione e al controllo delle dichiarazioni.
 
-818.101.1
+<sup>2</sup> Se dopo il ricevimento della dichiarazione di referti delle analisi di laboratorio (art. 8) non è pervenuta alcuna dichiarazione di referti clinici (art. 6) il medico cantonale o il medico in capo dell’esercito la richiede. Chiede inoltre le dichiarazioni complementari di referti clinici (art. 7).
 
-O sulle epidemie
+###### Art. 11 Inoltro delle dichiarazioni
 
-c.
+<sup>1</sup> I medici cantonali inoltrano all’UFSP le dichiarazioni entro i termini previsti e, se necessario, informano i medici cantonali di altri Cantoni.
 
-in merito al decorso: indicazioni su complicanze, ricoveri in ospedale e decessi;
+<sup>2</sup> Nel loro Cantone provvedono al reciproco scambio di osservazioni con il chimico cantonale, il veterinario cantonale, il farmacista cantonale e altre autorità cantonali nell’ambito della protezione della popolazione o dei servizi di salvataggio.
 
-d.
+###### Art. 12 Informazioni concernenti le osservazioni soggette all’obbligo di dichiarazione
 
-in merito all’esposizione: indicazioni su luogo, ora, via di trasmissione e
-contesto;
+<sup>1</sup> Le persone e le istituzioni soggette all’obbligo di dichiarazione devono, su richiesta, fornire al medico cantonale e all’UFSP informazioni concernenti le osservazioni soggette all’obbligo di dichiarazione.
 
-e.
+<sup>2</sup> Gli ospedali, altre istituzioni pubbliche o private del settore sanitario e gli esercenti di aeroporti e di impianti portuali designano un organo preposto alla fornitura di informazioni.
 
-stato delle vaccinazioni e stato immunitario;
+<sup>3</sup> L’UFSP e i medici cantonali o il medico in capo dell’esercito assicurano il reciproco scambio di informazioni.
 
-f.
+<sup>4</sup> L’UFSP può incaricare i laboratori di fornire alle persone e alle istituzioni soggette all’obbligo di dichiarazione uno speciale modulo relativo al referto clinico con il risultato dell’analisi.
 
-appartenenza a un gruppo di persone a rischio elevato d’infezione;
+###### Art. 13 Informazione concernente i provvedimenti di cui agli articoli 33–38 e 40 LEp
 
-g.
+<sup>1</sup> In caso di eventi importanti i medici cantonali informano l’UFSP in merito ai provvedimenti di cui agli articoli 33–38 e 40 LEp. Verificano l’attuazione dei provvedimenti e informano l’UFSP.
 
-informazioni su comportamenti a rischio o fattori di rischio;
+<sup>2</sup> I medici interessati, gli ospedali, le altre istituzioni pubbliche o private del settore sanitario, i laboratori, gli esercenti di aeroporti e di impianti portuali sono tenuti a informare i medici cantonali in merito all’attuazione dei provvedimenti di cui agli articoli 33–38 e 40 LEp.
 
-h.
+###### Art. 14 Rielaborazione dei dati per le dichiarazioni
 
-provvedimenti adottati;
+L’UFSP elabora i dati rilevati secondo gli articoli 6–9, mette a disposizione del pubblico in forma elettronica le statistiche anonimizzate e pubblica regolarmente rilevamenti, analisi e commenti.
 
-i.
+## Sezione 5: Indagini epidemiologiche e trattamento dei dati delle dichiarazioni
 
-referto delle analisi di laboratorio;
+###### Art. 15 Compiti dei medici cantonali
 
-j.
+<sup>1</sup> I medici cantonali svolgono, nel loro ambito di competenza, indagini epidemiologiche in particolare su tipo, causa, fonte di contagio e propagazione di una malattia accertata o supposta. Possono coinvolgere l’UFSP.
 
-informazioni sull’aumento di osservazioni o su osservazioni straordinarie;
+<sup>2</sup> Se necessario coordinano le loro indagini con il veterinario cantonale, il chimico cantonale, il farmacista cantonale, con altre autorità cantonali o istituzioni interessate e con altri Cantoni.
 
-k.
+###### Art. 16 Compiti dell’UFSP
 
-in merito alla persona in questione:
-1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei
-provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non
-è domiciliata in Svizzera, il luogo di dimora,
-2. data di nascita,
-3. sesso,
-4. cittadinanza,
-5. professione,
-6. Paese di origine;
+<sup>1</sup>
 
-l.
+L’UFSP presta assistenza nelle indagini epidemiologiche ai Cantoni che la richiedono, fornendo:
 
-i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale
-secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del
-settore sanitario.
+- a. fondamenti tecnici, tra cui campionatura, liste di controllo e altri strumenti di rilevamento per indagare sulla comparsa della malattia;
+- b. supporto a livello di personale.
 
-Art. 7
+<sup>2</sup> Garantisce il coordinamento con altri uffici federali, specialisti esperti, autorità estere e organizzazioni internazionali.
 
-Dichiarazione complementare di referti clinici
+<sup>3</sup> Coordina all’occorrenza le indagini intercantonali.
 
-1 La dichiarazione complementare di referti clinici di medici, ospedali o altre istitu-
+###### Art. 17 Indagini epidemiologiche dell’UFSP
 
-zioni pubbliche o private del settore sanitario è effettuata per fornire informazioni
-sul decorso di una malattia trasmissibile e sui provvedimenti adottati.
-2 Contiene, a seconda dell’agente patogeno, le seguenti informazioni:
+<sup>1</sup>
 
-a.
+L’UFSP svolge direttamente indagini epidemiologiche, in particolare:
 
-diagnosi e comparsa;
+- a. in una situazione particolare in vista della prescrizione di provvedimenti di cui agli articoli 33–38 e 40 LEp;
+- b. se è necessario, un coordinamento intercantonale dei provvedimenti di prevenzione delle malattie trasmissibili e di lotta contro di esse; oppure
+- c. se necessari, provvedimenti nel trasporto internazionale di viaggiatori.
 
-b.
+<sup>2</sup> L’UFSP informa i medici cantonali delle sue analisi epidemiologiche, in particolare dei risultati e dei provvedimenti adottati.
 
-in merito al decorso: indicazioni su complicanze, ricoveri ospedalieri e decessi;
+<sup>3</sup> L’UFSP può incaricare un medico cantonale di un’indagine epidemiologica se sussiste un grave pericolo per la salute pubblica.
 
-c.
+###### Art. 18 Trattamento dei dati delle dichiarazioni
 
-risultati della cura;
+L’UFSP e le autorità cantonali competenti possono trattare i dati delle dichiarazioni secondo gli scopi previsti dall’articolo 58 capoverso 1 LEp, in particolare valutarli, rielaborarli o utilizzarli per chiarire la comparsa di malattie. Possono affidare il trattamento a terzi.
 
-d.
+## Sezione 6: Disposizioni di delega
 
-provvedimenti adottati;
+###### Art. 19 Regolamentazioni specifiche del DFI
 
-e.
+<sup>1</sup> Il DFI stabilisce le singole osservazioni soggette all’obbligo di dichiarazione e per ogni osservazione il contenuto della dichiarazione, i criteri, i termini, le modalità di dichiarazione e le modalità di trasmissione della dichiarazione.
 
-in merito alla persona in questione:
-1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei
-provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio; se la persona non
-è domiciliata in Svizzera, il luogo di dimora,
-3
+<sup>2</sup>
 
-818.101.1
-2.
-3.
-f.
+Disciplina per quali osservazioni:
 
-Art. 8
+- a. siano necessarie indicazioni per identificare le persone affinché possano essere ordinati i provvedimenti di cui agli articoli 15 e 33–38 LEp;
+- b. debbano essere inviati campioni e risultati delle analisi ai laboratori designati dall’UFSP (art. 23 e 24);
+- c. debbano essere dichiarati sia i risultati positivi sia i risultati negativi delle analisi.
 
-Lotta contro le malattie
+###### Art. 20 Decisioni dell’UFSP
 
-data di nascita,
-sesso;
+Di fronte alla minaccia immediata o in presenza di un particolare pericolo per la salute pubblica, l’UFSP può decidere che:
 
-i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore
-sanitario.
-Dichiarazioni di referti delle analisi di laboratorio
+- a. le dichiarazioni debbano contenere le informazioni necessarie per identificare le persone affinché possano essere ordinati i provvedimenti di cui agli articoli 15 e 33–38 LEp;
+- b. i medici, gli ospedali e le altre istituzioni pubbliche o private del settore sanitario o i laboratori selezionati e soggetti all’obbligo di dichiarazione siano tenuti a dichiarare determinate informazioni;
+- c. i campioni e i risultati delle analisi debbano essere inviati ai laboratori designati dall’UFSP (art. 23 e 24).
 
-1 La dichiarazione di referti delle analisi condotte da laboratori pubblici o privati
+## Sezione 7: Dichiarazioni concernenti la sorveglianza epidemiologica e gli scopi di ricerca
 
-contiene, a seconda dell’agente patogeno, le seguenti informazioni:
-a.
+###### Art. 21 Valutazione
 
-in merito al risultato: prova di laboratorio con un’interpretazione e una caratterizzazione dell’agente patogeno compreso tipo, sottotipo e profilo di resistenza;
+<sup>1</sup> L’UFSP rileva e valuta le dichiarazioni concernenti la sorveglianza epidemiologica e gli scopi di ricerca fornitegli in base ad una convenzione con medici, laboratori, ospedali o altre istituzioni pubbliche o private del settore sanitario.
 
-b.
+<sup>2</sup> Nella convenzione, l’UFSP stabilisce le modalità di rilevamento delle osservazioni alla base delle dichiarazioni. A tal fine può costituire un’apposita commissione.
 
-in merito all’analisi: materiale di analisi, data della prova, data del prelievo e
-metodo seguito nel test;
-
-c.
-
-data del decesso e dell’autopsia;
-
-d.
-
-luogo del prelievo in caso di un campione ambientale;
-
-e.
-
-in merito alla persona in questione:
-1. nome, cognome, indirizzo e numero di telefono, se necessari ai fini dei
-provvedimenti di cui agli articoli 15 e 33–38 LEp, altrimenti solo le iniziali del nome e del cognome e il luogo di domicilio,
-2. data di nascita,
-3. sesso;
-
-f.
-
-i dati di contatto del medico committente;
-
-g.
-
-i dati di contatto del laboratorio.
-
-2 I laboratori comunicano periodicamente all’UFSP una statistica di tutti i risultati
-
-delle osservazioni soggette all’obbligo di dichiarazione. Il Dipartimento federale
-dell’interno (DFI) stabilisce il contenuto della statistica in riferimento ai singoli
-agenti patogeni.
-Art. 9
-
-Dichiarazioni di referti epidemiologici
-
-La dichiarazione di referti epidemiologici di medici, ospedali e altre istituzioni
-pubbliche o private del settore sanitario contiene, a seconda dell’agente patogeno, le
-seguenti informazioni:
-
-4
-
-a.
-
-in merito alle infezioni associate alle cure:
-1. identificazione dell’agente patogeno ed eventuali profili di resistenza,
-2. numero d’infezioni per giorni di degenza ospedaliera o per intervento
-medico in ogni ospedale su un determinato periodo,
-3. prevalenza delle infezioni in determinati giorni;
-
-b.
-
-in merito alle epidemie di infezioni associate alle cure:
-1. caratteristiche epidemiologiche (p. es. agenti patogeni, tipizzazioni),
-
-818.101.1
-
-O sulle epidemie
-
-2.
-3.
-4.
-5.
-6.
-c.
-
-numero dei pazienti interessati,
-probabile via di trasmissione e indicazioni sul rischio di trasmissione,
-data delle singole diagnosi,
-provvedimenti adottati,
-nome e indirizzo della struttura interessata;
-
-i dati di contatto del medico, dell’ospedale, dell’organo dell’ospedale secondo l’articolo 12 capoverso 2 o dell’istituzione pubblica o privata del settore
-sanitario.
-
-Sezione 4: Trattamento delle dichiarazioni
-Art. 10
-
-Accettazione e controllo delle dichiarazioni
-
-1 I medici cantonali sono preposti all’accettazione delle dichiarazioni secondo gli
-
-articoli 6–8. Controllano che le dichiarazioni siano complete e, se necessario, richiedono i dati necessari. Per l’esercito, il medico in capo è preposto all’accettazione e al
-controllo delle dichiarazioni.
-2 Se dopo il ricevimento della dichiarazione di referti delle analisi di laboratorio
-
-(art. 8) non è pervenuta alcuna dichiarazione di referti clinici (art. 6) il medico
-cantonale o il medico in capo dell’esercito la richiede. Chiede inoltre le dichiarazioni
-complementari di referti clinici (art. 7).
-Art. 11
-
-Inoltro delle dichiarazioni
-
-1 I medici cantonali inoltrano all’UFSP le dichiarazioni entro i termini previsti e, se
-
-necessario, informano i medici cantonali di altri Cantoni.
-2 Nel loro Cantone provvedono al reciproco scambio di osservazioni con il chimico
-
-cantonale, il veterinario cantonale, il farmacista cantonale e altre autorità cantonali
-nell’ambito della protezione della popolazione o dei servizi di salvataggio.
-Art. 12
-
-Informazioni concernenti le osservazioni soggette all’obbligo di
-dichiarazione
-
-1 Le persone e le istituzioni soggette all’obbligo di dichiarazione devono, su richie-
-
-sta, fornire al medico cantonale e all’UFSP informazioni concernenti le osservazioni
-soggette all’obbligo di dichiarazione.
-2 Gli ospedali, altre istituzioni pubbliche o private del settore sanitario e gli esercenti
-
-di aeroporti e di impianti portuali designano un organo preposto alla fornitura di
-informazioni.
-3 L’UFSP e i medici cantonali o il medico in capo dell’esercito assicurano il reci-
-
-proco scambio di informazioni.
-4 L’UFSP può incaricare i laboratori di fornire alle persone e alle istituzioni soggette
-
-all’obbligo di dichiarazione uno speciale modulo relativo al referto clinico con il
-risultato dell’analisi.
-5
-
-818.101.1
-Art. 13
-
-Lotta contro le malattie
-
-Informazione concernente i provvedimenti di cui agli articoli 33–38
-e 40 LEp
-
-1 In caso di eventi importanti i medici cantonali informano l’UFSP in merito ai
-
-provvedimenti di cui agli articoli 33–38 e 40 LEp. Verificano l’attuazione dei provvedimenti e informano l’UFSP.
-2 I medici interessati, gli ospedali, le altre istituzioni pubbliche o private del settore
-sanitario, i laboratori, gli esercenti di aeroporti e di impianti portuali sono tenuti a
-informare i medici cantonali in merito all’attuazione dei provvedimenti di cui agli
-articoli 33–38 e 40 LEp.
-
-Art. 14
-
-Rielaborazione dei dati per le dichiarazioni
-
-L’UFSP elabora i dati rilevati secondo gli articoli 6–9, mette a disposizione del
-pubblico in forma elettronica le statistiche anonimizzate e pubblica regolarmente
-rilevamenti, analisi e commenti.
-
-Sezione 5:
-Indagini epidemiologiche e trattamento dei dati delle dichiarazioni
-Art. 15
-
-Compiti dei medici cantonali
-
-1 I medici cantonali svolgono, nel loro ambito di competenza, indagini epidemiolo-
-
-giche in particolare su tipo, causa, fonte di contagio e propagazione di una malattia
-accertata o supposta. Possono coinvolgere l’UFSP.
-2 Se necessario coordinano le loro indagini con il veterinario cantonale, il chimico
-
-cantonale, il farmacista cantonale, con altre autorità cantonali o istituzioni interessate e con altri Cantoni.
-Art. 16
-
-Compiti dell’UFSP
-
-1 L’UFSP presta assistenza nelle indagini epidemiologiche ai Cantoni che la richie-
-
-dono, fornendo:
-a.
-
-fondamenti tecnici, tra cui campionatura, liste di controllo e altri strumenti di
-rilevamento per indagare sulla comparsa della malattia;
-
-b.
-
-supporto a livello di personale.
-
-2 Garantisce il coordinamento con altri uffici federali, specialisti esperti, autorità
-
-estere e organizzazioni internazionali.
-3 Coordina all’occorrenza le indagini intercantonali.
-
-Art. 17
-
-Indagini epidemiologiche dell’UFSP
-
-1 L’UFSP svolge direttamente indagini epidemiologiche, in particolare:
-
-a.
-
-6
-
-in una situazione particolare in vista della prescrizione di provvedimenti di
-cui agli articoli 33–38 e 40 LEp;
-
-818.101.1
-
-O sulle epidemie
-
-b.
-
-se è necessario, un coordinamento intercantonale dei provvedimenti di prevenzione delle malattie trasmissibili e di lotta contro di esse; oppure
-
-c.
-
-se necessari, provvedimenti nel trasporto internazionale di viaggiatori.
-
-2 L’UFSP informa i medici cantonali delle sue analisi epidemiologiche, in particola-
-
-re dei risultati e dei provvedimenti adottati.
-3 L’UFSP può incaricare un medico cantonale di un’indagine epidemiologica se
-
-sussiste un grave pericolo per la salute pubblica.
-Art. 18
-
-Trattamento dei dati delle dichiarazioni
-
-L’UFSP e le autorità cantonali competenti possono trattare i dati delle dichiarazioni
-secondo gli scopi previsti dall’articolo 58 capoverso 1 LEp, in particolare valutarli,
-rielaborarli o utilizzarli per chiarire la comparsa di malattie. Possono affidare il
-trattamento a terzi.
-
-Sezione 6: Disposizioni di delega
-Art. 19
-
-Regolamentazioni specifiche del DFI
-
-1 Il DFI stabilisce le singole osservazioni soggette all’obbligo di dichiarazione e per
-
-ogni osservazione il contenuto della dichiarazione, i criteri, i termini, le modalità di
-dichiarazione e le modalità di trasmissione della dichiarazione.
-2 Disciplina per quali osservazioni:
-
-a.
-
-siano necessarie indicazioni per identificare le persone affinché possano essere ordinati i provvedimenti di cui agli articoli 15 e 33–38 LEp;
-
-b.
-
-debbano essere inviati campioni e risultati delle analisi ai laboratori designati dall’UFSP (art. 23 e 24);
-
-c.
-
-debbano essere dichiarati sia i risultati positivi sia i risultati negativi delle
-analisi.
-
-Art. 20
-
-Decisioni dell’UFSP
-
-Di fronte alla minaccia immediata o in presenza di un particolare pericolo per la
-salute pubblica, l’UFSP può decidere che:
-a.
-
-le dichiarazioni debbano contenere le informazioni necessarie per identificare le persone affinché possano essere ordinati i provvedimenti di cui agli
-articoli 15 e 33–38 LEp;
-
-b.
-
-i medici, gli ospedali e le altre istituzioni pubbliche o private del settore
-sanitario o i laboratori selezionati e soggetti all’obbligo di dichiarazione
-siano tenuti a dichiarare determinate informazioni;
-
-c.
-
-i campioni e i risultati delle analisi debbano essere inviati ai laboratori designati dall’UFSP (art. 23 e 24).
-
-7
-
-818.101.1
-
-Lotta contro le malattie
-
-Sezione 7:
-Dichiarazioni concernenti la sorveglianza epidemiologica e gli scopi di
-ricerca
-Art. 21
-
-Valutazione
-
-1 L’UFSP rileva e valuta le dichiarazioni concernenti la sorveglianza epidemiologica
-
-e gli scopi di ricerca fornitegli in base ad una convenzione con medici, laboratori,
-ospedali o altre istituzioni pubbliche o private del settore sanitario.
-2 Nella convenzione, l’UFSP stabilisce le modalità di rilevamento delle osservazioni
-alla base delle dichiarazioni. A tal fine può costituire un’apposita commissione.
-
-Art. 22
-
-Pubblicazione dei risultati
+###### Art. 22 Pubblicazione dei risultati
 
 L’UFSP mette i risultati della valutazione a disposizione delle persone e delle istituzioni che partecipano alla dichiarazione nonché dei medici cantonali e, se necessario, li pubblica.
 
-Sezione 8: Laboratori
-Art. 23
+## Sezione 8: Laboratori
 
-Compiti dei centri nazionali di riferimento
+###### Art. 23 Compiti dei centri nazionali di riferimento
 
-1 I centri nazionali di riferimento designati dall’UFSP assolvono in particolare i
+<sup>1</sup>
 
-seguenti compiti:
-a.
+I centri nazionali di riferimento designati dall’UFSP assolvono in particolare i seguenti compiti:
 
-diagnostica di riferimento inclusa la caratterizzazione degli agenti patogeni o
-del loro effetto;
+- a. diagnostica di riferimento inclusa la caratterizzazione degli agenti patogeni o del loro effetto;
+- b. gestione di una raccolta di riferimento o garanzia dell’accesso a una raccolta di questo tipo;
+- c. sviluppo della metodologia e ricerca;
+- d. consulenza e formazione delle autorità e degli specialisti;
+- e. collaborazione internazionale e istituzione di reti;
+- f. assistenza dell’UFSP nell’individuazione e nella sorveglianza delle malattie trasmissibili.
 
-b.
+<sup>2</sup>
 
-gestione di una raccolta di riferimento o garanzia dell’accesso a una raccolta
-di questo tipo;
+Se necessario, i centri nazionali di riferimento possono essere incaricati di eseguire i seguenti compiti supplementari:
 
-c.
+- a. supporto dell’UFSP e dei Cantoni nelle indagini epidemiologiche;
+- b. attuazione di specifici modelli diagnostici della Confederazione;
+- c. supporto nell’esecuzione dei provvedimenti;
+- d. predisposizione di materiale che serve al prelievo e all’invio di campioni;
+- e. trasferimento della metodologia ad altri laboratori;
+- f. garanzia della diagnostica primaria in caso di offerta insufficiente sul mercato.
 
-sviluppo della metodologia e ricerca;
+###### Art. 24 Trasferimento di compiti ai laboratori nazionali di conferma
 
-d.
+L’UFSP può incaricare i laboratori nazionali di conferma di svolgere alcuni compiti di cui all’articolo 23.
 
-consulenza e formazione delle autorità e degli specialisti;
+# Capitolo 3: Prevenzione
 
-e.
+## Sezione 1: Provvedimenti di prevenzione
 
-collaborazione internazionale e istituzione di reti;
+###### Art. 25 Prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici
 
-f.
+<sup>1</sup>
 
-assistenza dell’UFSP nell’individuazione e nella sorveglianza delle malattie
-trasmissibili.
+Per ridurre il rischio di trasmissione di tutte le forme della malattia di Creutzfeldt-Jakob negli ospedali e nelle cliniche, prima di ogni impiego, i dispositivi medici invasivi riutilizzabili, che devono essere utilizzati allo stato sterile, in particolare gli strumenti chirurgici, devono essere:
 
-2 Se necessario, i centri nazionali di riferimento possono essere incaricati di eseguire
+- a. decontaminati e disinfettati secondo lo stato della scienza e tenendo conto delle indicazioni fornite dal fabbricante; e
+- b. sterilizzati a 134 °C con vapore acqueo saturo sotto pressione per 18 minuti.
 
-i seguenti compiti supplementari:
+<sup>2</sup> Non possono essere riutilizzati dispositivi medici che, secondo le indicazioni del fabbricante, possono essere danneggiati dalla procedura di sterilizzazione, se è possibile sostituirli con dispositivi medici analoghi resistenti a questa procedura.
 
-8
+<sup>3</sup> Altre strutture sanitarie diverse da ospedali e cliniche, in particolare gli studi medici, devono trattare conformemente ai capoversi 1 e 2 i dispositivi medici che sono stati impiegati per interventi neurochirurgici, oftalmologici, otorinolaringoiatrici o per interventi di chirurgia maxillofacciale.
 
-a.
-
-supporto dell’UFSP e dei Cantoni nelle indagini epidemiologiche;
-
-b.
-
-attuazione di specifici modelli diagnostici della Confederazione;
-
-c.
-
-supporto nell’esecuzione dei provvedimenti;
-
-d.
-
-predisposizione di materiale che serve al prelievo e all’invio di campioni;
-
-e.
-
-trasferimento della metodologia ad altri laboratori;
-
-818.101.1
-
-O sulle epidemie
-
-f.
-
-garanzia della diagnostica primaria in caso di offerta insufficiente sul mercato.
-
-Art. 24
-
-Trasferimento di compiti ai laboratori nazionali di conferma
-
-L’UFSP può incaricare i laboratori nazionali di conferma di svolgere alcuni compiti
-di cui all’articolo 23.
-
-Capitolo 3: Prevenzione
-Sezione 1: Provvedimenti di prevenzione
-Art. 25
-
-Prevenzione della malattia di Creutzfeldt-Jakob negli interventi
-chirurgici e medici
-
-1 Per ridurre il rischio di trasmissione di tutte le forme della malattia di CreutzfeldtJakob negli ospedali e nelle cliniche, prima di ogni impiego, i dispositivi medici
-invasivi riutilizzabili, che devono essere utilizzati allo stato sterile, in particolare gli
-strumenti chirurgici, devono essere:
-
-a.
-
-decontaminati e disinfettati secondo lo stato della scienza e tenendo conto
-delle indicazioni fornite dal fabbricante; e
-
-b.
-
-sterilizzati a 134 °C con vapore acqueo saturo sotto pressione per 18 minuti.
-
-2 Non possono essere riutilizzati dispositivi medici che, secondo le indicazioni del
-
-fabbricante, possono essere danneggiati dalla procedura di sterilizzazione, se è
-possibile sostituirli con dispositivi medici analoghi resistenti a questa procedura.
-3 Altre strutture sanitarie diverse da ospedali e cliniche, in particolare gli studi medi-
-
-ci, devono trattare conformemente ai capoversi 1 e 2 i dispositivi medici che sono
-stati impiegati per interventi neurochirurgici, oftalmologici, otorinolaringoiatrici o
-per interventi di chirurgia maxillofacciale.
-Art. 26
-
-Divieto di trapianto di dura madre
+###### Art. 26 Divieto di trapianto di dura madre
 
 È vietato il trapianto eterologo di dura madre di origine umana.
-Art. 27
 
-Messa a disposizione di materiale d’informazione e di prevenzione
-da parte delle aziende e degli organizzatori di manifestazioni
+###### Art. 27 Messa a disposizione di materiale d’informazione e di prevenzione da parte delle aziende e degli organizzatori di manifestazioni
 
-Chi gestisce un’azienda nella quale sono offerte prestazioni sessuali dietro compenso oppure svolge manifestazioni, nell’ambito delle quali sono offerti o consentiti
-contatti sessuali, deve mettere gratuitamente a disposizione per la prevenzione
-dell’infezione da HIV/Aids e di altre malattie sessualmente trasmissibili:
-a.
+Chi gestisce un’azienda nella quale sono offerte prestazioni sessuali dietro compenso oppure svolge manifestazioni, nell’ambito delle quali sono offerti o consentiti contatti sessuali, deve mettere gratuitamente a disposizione per la prevenzione dell’infezione da HIV/Aids e di altre malattie sessualmente trasmissibili:
 
-materiale d’informazione appropriato; e
+- a. materiale d’informazione appropriato; e
+- b. preservativi e lubrificanti idrosolubili.
 
-b.
+###### Art. 28 Provvedimenti di prevenzione nelle scuole e nelle strutture di custodia collettiva diurna
 
-preservativi e lubrificanti idrosolubili.
+<sup>1</sup> Le autorità scolastiche provvedono affinché al momento dell’entrata del bambino alla scuola per l’infanzia o elementare la rappresentanza legale sia informata su morbillo, vaccinazione contro il morbillo e su provvedimenti che le autorità cantonali possono adottare in caso di epidemia di morbillo.
 
-9
+<sup>2</sup> Il capoverso 1 si applica per analogia alle strutture di custodia collettiva diurna.
 
-818.101.1
-Art. 28
+<sup>3</sup> Le autorità scolastiche e le strutture di custodia collettiva diurna provvedono affinché la rappresentanza legale riceva informazioni ai sensi del capoverso 1 in caso di comparsa di malattie con effetti gravi come quelli del morbillo.
 
-Lotta contro le malattie
+###### Art. 29 Provvedimenti di prevenzione nelle istituzioni del settore sanitario
 
-Provvedimenti di prevenzione nelle scuole e nelle strutture di
-custodia collettiva diurna
+Le istituzioni del settore sanitario, in particolare ospedali, case di ricovero e studi medici, devono adottare i seguenti provvedimenti di prevenzione:
 
-1 Le autorità scolastiche provvedono affinché al momento dell’entrata del bambino
+- a. informano gli impiegati e le persone che operano in queste aziende sulla prevenzione delle infezioni associate alle cure e delle resistenze agli antibiotici nonché sui provvedimenti adottati all’interno dell’istituzione;
+- b. informano le persone che vengono a contatto con i pazienti all’interno delle istituzioni sulla prevenzione delle infezioni associate alle cure e delle resistenze agli antibiotici;
+- c. mettono a disposizione appropriato materiale di prevenzione e informazione sulla prevenzione delle infezioni associate alle cure e delle resistenze agli antibiotici;
+- d. adottano i necessari provvedimenti organizzativi per ridurre il rischio di trasmissione di malattie.
 
-alla scuola per l’infanzia o elementare la rappresentanza legale sia informata su
-morbillo, vaccinazione contro il morbillo e su provvedimenti che le autorità cantonali possono adottare in caso di epidemia di morbillo.
-2 Il capoverso 1 si applica per analogia alle strutture di custodia collettiva diurna.
-3 Le
+###### Art. 30 Provvedimenti di prevenzione negli istituti di pena
 
-autorità scolastiche e le strutture di custodia collettiva diurna provvedono
-affinché la rappresentanza legale riceva informazioni ai sensi del capoverso 1 in
-caso di comparsa di malattie con effetti gravi come quelli del morbillo.
-Art. 29
+<sup>1</sup> Gli istituti di pena devono garantire a tutte le persone in loro custodia l’accesso a provvedimenti di prevenzione adeguate. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e contagio. La situazione epidemiologica, lo stato di salute e il comportamento delle persone interessate, la durata della custodia e le condizioni di detenzione devono essere adeguatamente considerati.
 
-Provvedimenti di prevenzione nelle istituzioni del settore sanitario
+<sup>2</sup>
 
-Le istituzioni del settore sanitario, in particolare ospedali, case di ricovero e studi
-medici, devono adottare i seguenti provvedimenti di prevenzione:
-a.
+Gli istituti di pena provvedono in particolare affinché le persone in loro custodia:
 
-informano gli impiegati e le persone che operano in queste aziende sulla
-prevenzione delle infezioni associate alle cure e delle resistenze agli antibiotici nonché sui provvedimenti adottati all’interno dell’istituzione;
+- a. dopo l’entrata nell’istituto siano interrogate in tempo utile, se possibile da parte di personale medico specializzato, sui rischi di esposizione e sui possibili sintomi di malattie infettive, in particolare HIV/Aids, di altre malattie trasmissibili sessualmente o attraverso il sangue nonché di tubercolosi e, se necessario, sia loro offerta una visita medica;
+- b. dopo l’entrata nell’istituto siano informate in tempo utile in una lingua a loro comprensibile sulle malattie infettive e sui possibili sintomi, in particolare HIV/Aids, su altre malattie trasmissibili sessualmente o attraverso il sangue nonché sulla tubercolosi;
+- c. abbiano accesso a mezzi e terapie appropriati alle esigenze e alla situazione per prevenire malattie trasmissibili sessualmente o attraverso il sangue, in particolare a preservativi, materiale da iniezione sterile e cure basate sulla prescrizione di stupefacenti;
+- d. abbiano accesso a cure mediche appropriate e a vaccinazioni secondo il piano nazionale di vaccinazione.
 
-b.
+###### Art. 31 Provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo[^2]
 
-informano le persone che vengono a contatto con i pazienti all’interno delle
-istituzioni sulla prevenzione delle infezioni associate alle cure e delle resistenze agli antibiotici;
+<sup>1</sup> I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo devono garantire a tutte le persone in loro custodia l’accesso a provvedimenti di prevenzione appropriati. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.[^3]
 
-c.
+<sup>2</sup>
 
-mettono a disposizione appropriato materiale di prevenzione e informazione
-sulla prevenzione delle infezioni associate alle cure e delle resistenze agli
-antibiotici;
+I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per richiedenti l’asilo provvedono in particolare affinché le persone in loro custodia:[^4]
 
-d.
+- a. dopo l’entrata nell’alloggio collettivo siano informate in tempo utile, in una lingua che sia loro comprensibile, sulle malattie infettive e sui possibili sintomi, in particolare HIV/Aids, su altre malattie trasmissibili sessualmente o attraverso il sangue e sulla tubercolosi nonché sull’accesso all’assistenza sanitaria;
+- b. ricevano mezzi appropriati per prevenire le malattie trasmissibili sessualmente o attraverso il sangue, in particolare preservativi;
+- c. abbiano accesso a cure mediche appropriate e a vaccinazioni in base al piano nazionale di vaccinazione in considerazione delle raccomandazioni dell’UFSP specifiche per i richiedenti l’asilo.
 
-adottano i necessari provvedimenti organizzativi per ridurre il rischio di trasmissione di malattie.
+<sup>3</sup> La Confederazione e i Cantoni coordinano l’attuazione dei provvedimenti di cui al capoverso 2. Con il coinvolgimento della Segreteria di Stato della migrazione (SEM) e delle autorità cantonali competenti, l’UFSP definisce le procedure tecniche e amministrative e verifica periodicamente l’efficacia dei provvedimenti di prevenzione.
 
-Art. 30
+<sup>4</sup> L’UFSP emana d’intesa con la SEM raccomandazioni concernenti i provvedimenti di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per richiedenti l’asilo. Mette altresì a disposizione il materiale informativo necessario.[^5]
 
-Provvedimenti di prevenzione negli istituti di pena
+## Sezione 2: Vaccinazioni
 
-1 Gli istituti di pena devono garantire a tutte le persone in loro custodia l’accesso a
+###### Art. 32 Piano nazionale di vaccinazione
 
-provvedimenti di prevenzione adeguate. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e contagio. La situazione epidemiologica, lo stato
-di salute e il comportamento delle persone interessate, la durata della custodia e le
-condizioni di detenzione devono essere adeguatamente considerati.
-2 Gli istituti di pena provvedono in particolare affinché le persone in loro custodia:
+<sup>1</sup> Il piano nazionale di vaccinazione contiene raccomandazioni a tutela dell’intera popolazione, di determinati gruppi di persone con un rischio elevato di infezione, trasmissione o complicanze nonché a tutela di singole persone.
 
-10
+<sup>2</sup>
 
-a.
+Le raccomandazioni del piano nazionale di vaccinazione:
 
-dopo l’entrata nell’istituto siano interrogate in tempo utile, se possibile da
-parte di personale medico specializzato, sui rischi di esposizione e sui possibili sintomi di malattie infettive, in particolare HIV/Aids, di altre malattie
-trasmissibili sessualmente o attraverso il sangue nonché di tubercolosi e, se
-necessario, sia loro offerta una visita medica;
+- a. descrivono le vaccinazioni e gli schemi di vaccinazione e contengono informazioni sull’età appropriata per la vaccinazione, sul numero di dosi di vaccino, sugli intervalli tra una vaccinazione e l’altra e su eventuali vaccinazioni di recupero;
+- b.
+  sono suddivise in diverse categorie di vaccinazioni, segnatamente:
+  - 1. vaccinazioni raccomandate di base, che servono a proteggere la salute individuale e pubblica,
+  - 2. vaccinazioni raccomandate complementari, che offrono una protezione individualizzata contro rischi sanitari definiti,
+  - 3. vaccinazioni raccomandate per gruppi a rischio, per i quali la vaccinazione viene classificata come utile.
 
-b.
+<sup>3</sup> Il piano nazionale di vaccinazione viene periodicamente adeguato alle nuove scoperte scientifiche e ai requisiti per la salute pubblica.
 
-dopo l’entrata nell’istituto siano informate in tempo utile in una lingua a loro
-comprensibile sulle malattie infettive e sui possibili sintomi, in particolare
-HIV/Aids, su altre malattie trasmissibili sessualmente o attraverso il sangue
-nonché sulla tubercolosi;
+<sup>4</sup> È pubblicato dall’UFSP una volta all’anno.
 
-O sulle epidemie
+###### Art. 33 Compiti dei medici
 
-818.101.1
+<sup>1</sup> Nell’esercizio della loro attività i medici collaborano all’attuazione del piano nazionale di vaccinazione.
 
-c.
+<sup>2</sup>
 
-abbiano accesso a mezzi e terapie appropriati alle esigenze e alla situazione
-per prevenire malattie trasmissibili sessualmente o attraverso il sangue, in
-particolare a preservativi, materiale da iniezione sterile e cure basate sulla
-prescrizione di stupefacenti;
+Assolvono i seguenti compiti:
 
-d.
+- a. informano le persone interessate dalle raccomandazioni di vaccinazione o i loro rappresentanti legali in base al loro stato vaccinale sul piano nazionale di vaccinazione e sui rischi di trasmissione e di malattia per le persone non vaccinate;
+- b. mettono i mezzi ufficiali d’informazione della Confederazione o dei Cantoni a disposizione delle persone interessate dalle raccomandazioni di vaccinazione o dei loro rappresentanti legali.
 
-abbiano accesso a cure mediche appropriate e a vaccinazioni secondo il
-piano nazionale di vaccinazione.
+###### Art. 34 Compiti dei farmacisti e di altro personale sanitario
 
-Art. 31
+<sup>1</sup> I farmacisti, il personale di cura, le levatrici, gli ostetrici e il personale paramedico contribuiscono all’attuazione del piano nazionale di vaccinazione nell’esercizio della loro attività.
 
-Provvedimenti di prevenzione nei centri della Confederazione
-e negli alloggi collettivi cantonali per richiedenti l’asilo2
+<sup>2</sup> Informano le persone interessate dalle raccomandazioni di vaccinazione o i loro rappresentanti legali sul piano nazionale di vaccinazione oppure li esortano a rivolgersi a un medico.
 
-1 I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per
+###### Art. 35 Obbligo d’informazione dei Cantoni
 
-richiedenti l’asilo devono garantire a tutte le persone in loro custodia l’accesso a
-provvedimenti di prevenzione appropriati. L’attuazione dei provvedimenti è commisurata ai rischi esistenti di infezione e di trasmissione.3
-2 I gerenti dei centri della Confederazione e degli alloggi collettivi cantonali per
+Le autorità cantonali competenti informano in particolare le seguenti persone e istituzioni, attive o residenti nel rispettivo territorio cantonale, sul piano nazionale di vaccinazione:
 
-richiedenti l’asilo provvedono in particolare affinché le persone in loro custodia:4
-a.
+- a. medici;
+- b. farmacisti, personale di cura, levatrici, ostetrici e personale paramedico;
+- c. istituzioni che si occupano della formazione nel settore sanitario;
+- d. istituzioni che seguono persone con un elevato rischio di complicanze, infezioni invasive, esposizione o trasmissione.
 
-dopo l’entrata nell’alloggio collettivo siano informate in tempo utile, in una
-lingua che sia loro comprensibile, sulle malattie infettive e sui possibili sintomi, in particolare HIV/Aids, su altre malattie trasmissibili sessualmente o
-attraverso il sangue e sulla tubercolosi nonché sull’accesso all’assistenza sanitaria;
+###### Art. 36 Controllo dello stato vaccinale di fanciulli e adolescenti
 
-b.
+<sup>1</sup> Le autorità cantonali competenti verificano lo stato vaccinale dei fanciulli e adolescenti almeno due volte, all’inizio e verso la fine della scuola dell’obbligo.
 
-ricevano mezzi appropriati per prevenire le malattie trasmissibili sessualmente o attraverso il sangue, in particolare preservativi;
+<sup>2</sup> Raccomandano ai rappresentanti legali di fanciulli non completamente vaccinati la vaccinazione in base al piano nazionale di vaccinazione. Nel caso di adolescenti non completamente vaccinati indirizzano le raccomandazioni alle persone interessate o ai loro rappresentanti legali.
 
-c.
+<sup>3</sup> Indirizzano le persone che decidono di farsi vaccinare o per le quali la rappresentanza legale ne faccia richiesta ad un centro di vaccinazione adeguato o propongono esse stesse la vaccinazione. Si assicurano che la vaccinazione possa essere effettuata con tutte le dosi previste dal piano nazionale di vaccinazione.
 
-abbiano accesso a cure mediche appropriate e a vaccinazioni in base al piano
-nazionale di vaccinazione in considerazione delle raccomandazioni
-dell’UFSP specifiche per i richiedenti l’asilo.
+###### Art. 37 Vaccinazioni di massa
 
-3 La Confederazione e i Cantoni coordinano l’attuazione dei provvedimenti di cui al
+I Cantoni assicurano la possibilità di effettuare vaccinazioni di massa in caso di necessità. Mettono a disposizione l’infrastruttura necessaria.
 
-capoverso 2. Con il coinvolgimento della Segreteria di Stato della migrazione
-(SEM) e delle autorità cantonali competenti, l’UFSP definisce le procedure tecniche
-e amministrative e verifica periodicamente l’efficacia dei provvedimenti di prevenzione.
-4 L’UFSP emana d’intesa con la SEM raccomandazioni concernenti i provvedimenti
+###### Art. 38 Vaccinazioni obbligatorie
 
-di prevenzione nei centri della Confederazione e negli alloggi collettivi cantonali per
-richiedenti l’asilo. Mette altresì a disposizione il materiale informativo necessario.5
+<sup>1</sup>
 
-2
-3
-4
-5
+Al fine di determinare l’esistenza di un pericolo considerevole (art. 22 LEp) le autorità cantonali competenti valutano i fattori seguenti:
 
-Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
-Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019
-(RU 2018 2857).
+- a. gravità di una possibile malattia e il rischio di una sua propagazione;
+- b. pericolo per persone particolarmente vulnerabili;
+- c. situazione epidemiologica a livello cantonale, nazionale e internazionale, coinvolgendo l’UFSP;
+- d. efficacia attesa di un eventuale obbligo di vaccinazione;
+- e. idoneità ed efficacia di altre misure per limitare il rischio sanitario.
 
-11
+<sup>2</sup> L’obbligo di vaccinazione per le persone che svolgono determinate attività, in particolare nelle istituzioni sanitarie, deve essere limitato agli ambiti nei quali il rischio di una propagazione della malattia è elevato o nei quali sono esposte a pericoli persone particolarmente vulnerabili.
 
-818.101.1
+<sup>3</sup> L’obbligo di vaccinazione deve essere limitato nel tempo. La vaccinazione non deve essere imposta con forme di coercizione fisica.
 
-Lotta contro le malattie
+###### Art. 39 Sorveglianza e valutazione dei provvedimenti di vaccinazione
 
-Sezione 2: Vaccinazioni
-Art. 32
+Al fine di verificare l’adeguatezza e l’efficacia dei provvedimenti di vaccinazione l’UFSP assolve i seguenti compiti:
 
-Piano nazionale di vaccinazione
+- a. stabilisce gli indicatori per valutare i provvedimenti volti a promuovere le vaccinazioni;
+- b. rileva periodicamente dati in considerazione degli indicatori sui provvedimenti cantonali rispetto al raggiungimento degli obiettivi stabiliti;
+- c. coordina i rilevamenti cantonali per determinare la quota di persone vaccinate.
 
-1 Il piano nazionale di vaccinazione contiene raccomandazioni a tutela dell’intera
+###### Art. 40 Rilevamento cantonale per determinare la quota di persone vaccinate
 
-popolazione, di determinati gruppi di persone con un rischio elevato di infezione,
-trasmissione o complicanze nonché a tutela di singole persone.
-2 Le raccomandazioni del piano nazionale di vaccinazione:
+Per determinare la quota di persone vaccinate l’UFSP stabilisce previo accordo con i Cantoni:
 
-a.
+- a. le vaccinazioni da rilevare;
+- b. i gruppi di età nei quali sono rilevate le quote delle persone vaccinate;
+- c. il metodo da utilizzare;
+- d. le prove a campione rappresentative da rilevare;
+- e. la frequenza dei rilevamenti.
 
-descrivono le vaccinazioni e gli schemi di vaccinazione e contengono informazioni sull’età appropriata per la vaccinazione, sul numero di dosi di vaccino, sugli intervalli tra una vaccinazione e l’altra e su eventuali vaccinazioni di recupero;
+## Sezione 3: Obbligo di autorizzazione per la vaccinazione contro la febbre gialla
 
-b.
-
-sono suddivise in diverse categorie di vaccinazioni, segnatamente:
-1. vaccinazioni raccomandate di base, che servono a proteggere la salute
-individuale e pubblica,
-2. vaccinazioni raccomandate complementari, che offrono una protezione
-individualizzata contro rischi sanitari definiti,
-3. vaccinazioni raccomandate per gruppi a rischio, per i quali la vaccinazione viene classificata come utile.
-
-3 Il
-
-piano nazionale di vaccinazione viene periodicamente adeguato alle nuove
-scoperte scientifiche e ai requisiti per la salute pubblica.
-
-4 È pubblicato dall’UFSP una volta all’anno.
-
-Art. 33
-
-Compiti dei medici
-
-1 Nell’esercizio
-
-della loro attività i medici collaborano all’attuazione del piano
-nazionale di vaccinazione.
-
-2 Assolvono i seguenti compiti:
-
-a.
-
-informano le persone interessate dalle raccomandazioni di vaccinazione o i
-loro rappresentanti legali in base al loro stato vaccinale sul piano nazionale
-di vaccinazione e sui rischi di trasmissione e di malattia per le persone non
-vaccinate;
-
-b.
-
-mettono i mezzi ufficiali d’informazione della Confederazione o dei Cantoni
-a disposizione delle persone interessate dalle raccomandazioni di vaccinazione o dei loro rappresentanti legali.
-
-Art. 34
-
-Compiti dei farmacisti e di altro personale sanitario
-
-1 I farmacisti, il personale di cura, le levatrici, gli ostetrici e il personale paramedico
-
-contribuiscono all’attuazione del piano nazionale di vaccinazione nell’esercizio della
-loro attività.
-2 Informano le persone interessate dalle raccomandazioni di vaccinazione o i loro
-
-rappresentanti legali sul piano nazionale di vaccinazione oppure li esortano a rivolgersi a un medico.
-12
-
-818.101.1
-
-O sulle epidemie
-
-Art. 35
-
-Obbligo d’informazione dei Cantoni
-
-Le autorità cantonali competenti informano in particolare le seguenti persone e
-istituzioni, attive o residenti nel rispettivo territorio cantonale, sul piano nazionale di
-vaccinazione:
-a.
-
-medici;
-
-b.
-
-farmacisti, personale di cura, levatrici, ostetrici e personale paramedico;
-
-c.
-
-istituzioni che si occupano della formazione nel settore sanitario;
-
-d.
-
-istituzioni che seguono persone con un elevato rischio di complicanze, infezioni invasive, esposizione o trasmissione.
-
-Art. 36
-
-Controllo dello stato vaccinale di fanciulli e adolescenti
-
-1 Le autorità cantonali competenti verificano lo stato vaccinale dei fanciulli e adole-
-
-scenti almeno due volte, all’inizio e verso la fine della scuola dell’obbligo.
-2 Raccomandano ai rappresentanti legali di fanciulli non completamente vaccinati la
-
-vaccinazione in base al piano nazionale di vaccinazione. Nel caso di adolescenti non
-completamente vaccinati indirizzano le raccomandazioni alle persone interessate o ai
-loro rappresentanti legali.
-3 Indirizzano le persone che decidono di farsi vaccinare o per le quali la rappresen-
-
-tanza legale ne faccia richiesta ad un centro di vaccinazione adeguato o propongono
-esse stesse la vaccinazione. Si assicurano che la vaccinazione possa essere effettuata
-con tutte le dosi previste dal piano nazionale di vaccinazione.
-Art. 37
-
-Vaccinazioni di massa
-
-I Cantoni assicurano la possibilità di effettuare vaccinazioni di massa in caso di
-necessità. Mettono a disposizione l’infrastruttura necessaria.
-Art. 38
-
-Vaccinazioni obbligatorie
-
-1 Al fine di determinare l’esistenza di un pericolo considerevole (art. 22 LEp) le
-
-autorità cantonali competenti valutano i fattori seguenti:
-a.
-
-gravità di una possibile malattia e il rischio di una sua propagazione;
-
-b.
-
-pericolo per persone particolarmente vulnerabili;
-
-c.
-
-situazione epidemiologica a livello cantonale, nazionale e internazionale,
-coinvolgendo l’UFSP;
-
-d.
-
-efficacia attesa di un eventuale obbligo di vaccinazione;
-
-e.
-
-idoneità ed efficacia di altre misure per limitare il rischio sanitario.
-
-2 L’obbligo di vaccinazione per le persone che svolgono determinate attività, in
-
-particolare nelle istituzioni sanitarie, deve essere limitato agli ambiti nei quali il
-rischio di una propagazione della malattia è elevato o nei quali sono esposte a pericoli persone particolarmente vulnerabili.
-
-13
-
-818.101.1
-
-Lotta contro le malattie
-
-3 L’obbligo di vaccinazione deve essere limitato nel tempo. La vaccinazione non
-
-deve essere imposta con forme di coercizione fisica.
-Art. 39
-
-Sorveglianza e valutazione dei provvedimenti di vaccinazione
-
-Al fine di verificare l’adeguatezza e l’efficacia dei provvedimenti di vaccinazione
-l’UFSP assolve i seguenti compiti:
-a.
-
-stabilisce gli indicatori per valutare i provvedimenti volti a promuovere le
-vaccinazioni;
-
-b.
-
-rileva periodicamente dati in considerazione degli indicatori sui provvedimenti cantonali rispetto al raggiungimento degli obiettivi stabiliti;
-
-c.
-
-coordina i rilevamenti cantonali per determinare la quota di persone vaccinate.
-
-Art. 40
-
-Rilevamento cantonale per determinare la quota di persone vaccinate
-
-Per determinare la quota di persone vaccinate l’UFSP stabilisce previo accordo con i
-Cantoni:
-a.
-
-le vaccinazioni da rilevare;
-
-b.
-
-i gruppi di età nei quali sono rilevate le quote delle persone vaccinate;
-
-c.
-
-il metodo da utilizzare;
-
-d.
-
-le prove a campione rappresentative da rilevare;
-
-e.
-
-la frequenza dei rilevamenti.
-
-Sezione 3:
-Obbligo di autorizzazione per la vaccinazione contro la febbre gialla
-Art. 41
-
-Obbligo di autorizzazione
+###### Art. 41 Obbligo di autorizzazione
 
 I medici che praticano vaccinazioni contro la febbre gialla necessitano di un’autorizzazione dell’UFSP.
-Art. 42
 
-Requisiti per ottenere l’autorizzazione
+###### Art. 42 Requisiti per ottenere l’autorizzazione
 
 L’autorizzazione è rilasciata a chi:
 
-6
+- a. possiede un diploma federale o estero riconosciuto di medico secondo la legge del 23 giugno 2006[^6] sulle professioni mediche (LPMed); e
+- b. possiede un titolo federale o estero riconosciuto di perfezionamento in medicina tropicale e di viaggio secondo la LPMed.
 
-14
+###### Art. 43 Eccezione
 
-a.
+Per garantire una sufficiente disponibilità a livello regionale della vaccinazione contro la febbre gialla l’UFSP può rilasciare un’autorizzazione ai medici che:
 
-possiede un diploma federale o estero riconosciuto di medico secondo la
-legge del 23 giugno 20066 sulle professioni mediche (LPMed); e
+- a. hanno seguito una formazione di almeno tre mesi in medicina tropicale e sono titolari di un diploma in materia;
+- b. hanno maturato almeno un anno di esperienza professionale in un servizio riconosciuto dalla Società svizzera di medicina tropicale e di viaggio FMH, di cui almeno sei mesi in un centro di vaccinazioni per viaggiatori; e
+- c. sono in grado di dimostrare la partecipazione regolare ai corsi di aggiornamento in medicina tropicale e di viaggio riconosciuti dalla Società svizzera di medicina tropicale e di viaggio FMH.
 
-b.
+###### Art. 44 Domanda per il rilascio o il rinnovo dell’autorizzazione
 
-possiede un titolo federale o estero riconosciuto di perfezionamento in
-medicina tropicale e di viaggio secondo la LPMed.
+<sup>1</sup> La domanda per il rilascio o il rinnovo dell’autorizzazione deve essere presentata all’UFSP.
 
-RS 811.11
+<sup>2</sup> La domanda deve contenere i dati sulla qualifica di cui all’articolo 42 o 43.
 
-818.101.1
+<sup>3</sup> L’UFSP inoltra la domanda al competente medico cantonale per una presa di posizione.
 
-O sulle epidemie
+<sup>4</sup> Informa il Cantone della decisione in merito all’autorizzazione.
 
-Art. 43
+###### Art. 45 Validità dell’autorizzazione
 
-Eccezione
+<sup>1</sup> L’autorizzazione è valida per quattro anni.
 
-Per garantire una sufficiente disponibilità a livello regionale della vaccinazione
-contro la febbre gialla l’UFSP può rilasciare un’autorizzazione ai medici che:
-a.
+<sup>2</sup> Può essere rinnovata su richiesta. La domanda di rinnovo dell’autorizzazione deve essere presentata all’UFSP almeno sei mesi prima della scadenza. Deve contenere o confermare i dati di cui all’articolo 42 o 43.
 
-hanno seguito una formazione di almeno tre mesi in medicina tropicale e
-sono titolari di un diploma in materia;
+###### Art. 46 Portata dell’autorizzazione
 
-b.
+Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la febbre gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del 23 maggio 2005[^7] (RSI).
 
-hanno maturato almeno un anno di esperienza professionale in un servizio
-riconosciuto dalla Società svizzera di medicina tropicale e di viaggio FMH,
-di cui almeno sei mesi in un centro di vaccinazioni per viaggiatori; e
+###### Art. 47 Doveri del titolare dell’autorizzazione
 
-c.
+<sup>1</sup>
 
-sono in grado di dimostrare la partecipazione regolare ai corsi di aggiornamento in medicina tropicale e di viaggio riconosciuti dalla Società svizzera
-di medicina tropicale e di viaggio FMH.
+Il titolare dell’autorizzazione a eseguire vaccinazioni contro la febbre gialla è tenuto a:
 
-Art. 44
+- a. rilasciare il certificato internazionale di vaccinazione conforme al modello di cui all’allegato 6 RSI[^8], firmato e provvisto del timbro ufficiale;
+- b. notificare all’UFSP qualunque cambiamento d’indirizzo e dell’attività.
 
-Domanda per il rilascio o il rinnovo dell’autorizzazione
+<sup>2</sup> L’UFSP informa del cambiamento d’indirizzo e dell’attività il medico cantonale competente.
 
-1 La domanda per il rilascio o il rinnovo dell’autorizzazione deve essere presentata
+###### Art. 48 Informazione al pubblico
 
-all’UFSP.
-2 La domanda deve contenere i dati sulla qualifica di cui all’articolo 42 o 43.
-3 L’UFSP inoltra la domanda al competente medico cantonale per una presa di
-posizione.
-4 Informa il Cantone della decisione in merito all’autorizzazione.
+L’UFSP pubblica l’elenco dei medici autorizzati a eseguire vaccinazioni contro la febbre gialla.
 
-Art. 45
+# Capitolo 4: Lotta
 
-Validità dell’autorizzazione
+## Sezione 1: Provvedimenti nell’ambito del trasporto internazionale di viaggiatori
 
-1 L’autorizzazione è valida per quattro anni.
-2 Può essere rinnovata su richiesta. La domanda di rinnovo dell’autorizzazione deve
+###### Art. 49 Schede di contatto
 
-essere presentata all’UFSP almeno sei mesi prima della scadenza. Deve contenere o
-confermare i dati di cui all’articolo 42 o 43.
-Art. 46
+I dati di contatto e l’itinerario che devono essere dichiarati al momento dell’entrata in Svizzera devono essere indicati in una scheda di contatto. Questa comprende le seguenti informazioni:
 
-Portata dell’autorizzazione
+- a. nome, cognome e data di nascita;
+- b. indirizzo, numero di telefono e indirizzo elettronico;
+- c. indirizzi e numeri di telefono durante il soggiorno in Svizzera o durante gli spostamenti successivi;
+- d. informazioni sugli spostamenti avvenuti e sui prossimi spostamenti, in particolare dati relativi a viaggio, itinerario, luoghi di soggiorno, aeroporti di transito;
+- e. in caso di viaggio aereo, numero del volo e del posto a sedere.
 
-Il titolare dell’autorizzazione è abilitato a eseguire vaccinazioni contro la febbre
-gialla secondo l’allegato 7 del Regolamento sanitario internazionale (2005) del 23
-maggio 20057 (RSI).
-Art. 47
+###### Art. 50 Certificato di vaccinazione o di profilassi
 
-Doveri del titolare dell’autorizzazione
+Per il certificato di vaccinazione o di profilassi occorre seguire il modello dell’allegato 6 RSI[^9].
 
-1 Il titolare dell’autorizzazione a eseguire vaccinazioni contro la febbre gialla è
+###### Art. 51 Questionario sullo stato di salute
 
-tenuto a:
+Lo stato di salute è rilevato tramite un questionario. Questo contiene le seguenti informazioni:
 
-7
-8
+- a. nome, cognome e data di nascita;
+- b. indirizzo, numero di telefono e indirizzo elettronico;
+- c. indirizzo e numero di telefono durante il soggiorno in Svizzera o durante gli spostamenti successivi;
+- d. informazioni sugli spostamenti avvenuti e sui prossimi spostamenti, in particolare dati relativi a viaggio, itinerario, luoghi di soggiorno, aeroporti di transito;
+- e. in caso di viaggio aereo, numero del volo e del posto a sedere;
+- f. eventuali sintomi tipici di una malattia infettiva;
+- g. eventuale esposizione che potrebbe avere causato un contagio.
 
-a.
+###### Art. 52 Prova di una visita medica
 
-rilasciare il certificato internazionale di vaccinazione conforme al modello di
-cui all’allegato 6 RSI8, firmato e provvisto del timbro ufficiale;
+<sup>1</sup>
 
-b.
+Con la prova di una visita medica sono rilevate le seguenti informazioni:
 
-notificare all’UFSP qualunque cambiamento d’indirizzo e dell’attività.
+- a. nome, cognome e data di nascita;
+- b. indirizzo, numero di telefono e indirizzo elettronico;
+- c. data della visita medica;
+- d. dati di contatto e firma del medico che rilascia il certificato;
+- e. risultati della visita medica.
 
-RS 0.818.103
-RS 0.818.103
+<sup>2</sup> La prova deve essere esibita in una lingua ufficiale della Confederazione o in inglese.
 
-15
-
-818.101.1
-
-Lotta contro le malattie
-
-2 L’UFSP informa del cambiamento d’indirizzo e dell’attività il medico cantonale
-
-competente.
-Art. 48
-
-Informazione al pubblico
-
-L’UFSP pubblica l’elenco dei medici autorizzati a eseguire vaccinazioni contro la
-febbre gialla.
-
-Capitolo 4: Lotta
-Sezione 1:
-Provvedimenti nell’ambito del trasporto internazionale di viaggiatori
-Art. 49
-
-Schede di contatto
-
-I dati di contatto e l’itinerario che devono essere dichiarati al momento dell’entrata
-in Svizzera devono essere indicati in una scheda di contatto. Questa comprende le
-seguenti informazioni:
-a.
-
-nome, cognome e data di nascita;
-
-b.
-
-indirizzo, numero di telefono e indirizzo elettronico;
-
-c.
-
-indirizzi e numeri di telefono durante il soggiorno in Svizzera o durante gli
-spostamenti successivi;
-
-d.
-
-informazioni sugli spostamenti avvenuti e sui prossimi spostamenti, in particolare dati relativi a viaggio, itinerario, luoghi di soggiorno, aeroporti di
-transito;
-
-e.
-
-in caso di viaggio aereo, numero del volo e del posto a sedere.
-
-Art. 50
-
-Certificato di vaccinazione o di profilassi
-
-Per il certificato di vaccinazione o di profilassi occorre seguire il modello
-dell’allegato 6 RSI9.
-Art. 51
-
-Questionario sullo stato di salute
-
-Lo stato di salute è rilevato tramite un questionario. Questo contiene le seguenti
-informazioni:
-
-9
-
-16
-
-a.
-
-nome, cognome e data di nascita;
-
-b.
-
-indirizzo, numero di telefono e indirizzo elettronico;
-
-c.
-
-indirizzo e numero di telefono durante il soggiorno in Svizzera o durante gli
-spostamenti successivi;
-
-RS 0.818.103
-
-818.101.1
-
-O sulle epidemie
-
-d.
-
-informazioni sugli spostamenti avvenuti e sui prossimi spostamenti, in particolare dati relativi a viaggio, itinerario, luoghi di soggiorno, aeroporti di
-transito;
-
-e.
-
-in caso di viaggio aereo, numero del volo e del posto a sedere;
-
-f.
-
-eventuali sintomi tipici di una malattia infettiva;
-
-g.
-
-eventuale esposizione che potrebbe avere causato un contagio.
-
-Art. 52
-
-Prova di una visita medica
-
-1 Con la prova di una visita medica sono rilevate le seguenti informazioni:
-
-a.
-
-nome, cognome e data di nascita;
-
-b.
-
-indirizzo, numero di telefono e indirizzo elettronico;
-
-c.
-
-data della visita medica;
-
-d.
-
-dati di contatto e firma del medico che rilascia il certificato;
-
-e.
-
-risultati della visita medica.
-
-2 La prova deve essere esibita in una lingua ufficiale della Confederazione o in
-
-inglese.
-Art. 53
-
-Visita medica
+###### Art. 53 Visita medica
 
 La visita medica non è invasiva. Comprende in particolare:
-a.
 
-la misurazione della temperatura;
+- a. la misurazione della temperatura;
+- b. la diagnosi a vista;
+- c. l’esame cutaneo superficiale;
+- d. lo striscio faringeo.
 
-b.
+###### Art. 54 Ordinanza dell’Ufficio
 
-la diagnosi a vista;
+L’UFSP può ordinare le misure secondo l’articolo 41 capoverso 2 LEp oppure stabilirle in un’apposita ordinanza.
 
-c.
+###### Art. 55 Preparazione aziendale dei Porti Renani Svizzeri
 
-l’esame cutaneo superficiale;
+I Porti Renani Svizzeri sono tenuti ad approntare le risorse aziendali e di personale necessarie all’attuazione dei provvedimenti di cui all’articolo 41 LEp. I provvedimenti preparatori sono adottati nel quadro delle possibilità dell’azienda.
 
-d.
+###### Art. 56 Preparazione aziendale degli esercenti di aeroporti
 
-lo striscio faringeo.
+<sup>1</sup> Gli esercenti di aeroporti con traffico internazionale di linea e charter sono tenuti ad approntare le risorse aziendali e di personale necessarie all’attuazione dei provvedimenti di cui all’articolo 41 LEp. I provvedimenti preparatori sono adottati nel quadro delle possibilità dell’azienda.
 
-Art. 54
+<sup>2</sup> Le risorse riportate all’allegato 1 B RSI[^10] devono essere approntate dagli aeroporti nazionali di Zurigo e Ginevra.
 
-Ordinanza dell’Ufficio
+###### Art. 57 Rete di aeroporti
 
-L’UFSP può ordinare le misure secondo l’articolo 41 capoverso 2 LEp oppure
-stabilirle in un’apposita ordinanza.
-Art. 55
+<sup>1</sup> L’UFSP gestisce una rete di aeroporti in collaborazione con le cerchie interessate per impedire la propagazione di malattie trasmissibili negli aeroporti con traffico internazionale di linea e charter. L’UFSP coordina le misure.
 
-Preparazione aziendale dei Porti Renani Svizzeri
+<sup>2</sup>
 
-I Porti Renani Svizzeri sono tenuti ad approntare le risorse aziendali e di personale
-necessarie all’attuazione dei provvedimenti di cui all’articolo 41 LEp. I provvedimenti preparatori sono adottati nel quadro delle possibilità dell’azienda.
-Art. 56
+La rete di aeroporti è costituita in particolare da rappresentanti:
 
-Preparazione aziendale degli esercenti di aeroporti
+- a. di aeroporti con traffico internazionale di linea e charter;
+- b. di organizzazioni o aziende rilevanti per il traffico aereo internazionale;
+- c. dell’UFSP e dell’Ufficio federale dell’aviazione civile.
 
-1 Gli esercenti di aeroporti con traffico internazionale di linea e charter sono tenuti
+<sup>3</sup> La rete di aeroporti elabora direttive destinate agli aeroporti con traffico internazionale di linea e charter per l’approntamento di piani d’emergenza.
 
-ad approntare le risorse aziendali e di personale necessarie all’attuazione dei provvedimenti di cui all’articolo 41 LEp. I provvedimenti preparatori sono adottati nel
-quadro delle possibilità dell’azienda.
-17
+###### Art. 58 Medico aeroportuale di confine
 
-818.101.1
+<sup>1</sup> Negli aeroporti con traffico internazionale di linea e charter l’UFSP impiega un medico aeroportuale di confine.
 
-Lotta contro le malattie
+<sup>2</sup> Il medico aeroportuale di confine è responsabile dell’accettazione delle dichiarazioni concernenti le osservazioni che segnalano un pericolo per la salute pubblica (art. 12 cpv. 5 LEp), dell’inoltro di queste dichiarazioni all’UFSP e dell’attuazione dei provvedimenti ordinati dall’UFSP.
 
-2 Le risorse riportate all’allegato 1 B RSI10 devono essere approntate dagli aeroporti
+<sup>3</sup> Nel caso specifico dispone, per i viaggiatori in arrivo o in partenza che sono malati, sospetti malati, contagiati o sospetti contagiati o che espellono agenti patogeni, i provvedimenti necessari di cui all’articolo 41 capoversi 2–4 LEp oppure garantisce il trasporto in un ospedale o in un altro istituto adeguato.
 
-nazionali di Zurigo e Ginevra.
-Art. 57
+<sup>4</sup> Coordina i provvedimenti con i servizi aeroportuali e il medico cantonale competenti.
 
-Rete di aeroporti
+###### Art. 59 Obblighi di collaborare
 
-1 L’UFSP gestisce una rete di aeroporti in collaborazione con le cerchie interessate
+<sup>1</sup> L’UFSP può obbligare le aziende che trasportano persone nel traffico internazionale per ferrovia, autobus, via navigabile o aerea, gli esercenti di aeroporti, di impianti portuali, di stazioni ferroviarie e di autobus nonché gli organizzatori di viaggi a informare le persone in entrata e in uscita dalla Svizzera dei provvedimenti per prevenire le malattie trasmissibili e lottare contro di esse.
 
-per impedire la propagazione di malattie trasmissibili negli aeroporti con traffico
-internazionale di linea e charter. L’UFSP coordina le misure.
-2 La rete di aeroporti è costituita in particolare da rappresentanti:
+<sup>2</sup> Può obbligare le aziende che trasportano persone nel traffico internazionale per ferrovia, autobus, via navigabile o aerea e gli esercenti di aeroporti a distribuire schede di contatto o questionari sullo stato di salute, ritirare i documenti compilati e inoltrarli a un organo designato dall’UFSP.
 
-a.
+<sup>3</sup> Può esigere dalle aziende che trasportano persone nel traffico internazionale per ferrovia, autobus, via navigabile o aerea nonché dagli organizzatori di viaggi la consegna di elenchi dei passeggeri.
 
-di aeroporti con traffico internazionale di linea e charter;
+<sup>4</sup>
 
-b.
+Può obbligare gli esercenti di aeroporti e quelli di impianti portuali:
 
-di organizzazioni o aziende rilevanti per il traffico aereo internazionale;
+- a. a mettere a disposizione l’infrastruttura adeguata per sottoporre a visita medica le persone in entrata e in uscita dalla Svizzera e ad adottare le necessarie misure organizzative;
+- b. a organizzare il trasporto di persone in un ospedale o in un altro istituto adeguato.
 
-c.
+## Sezione 2: Agenti terapeutici
 
-dell’UFSP e dell’Ufficio federale dell’aviazione civile.
-
-3 La rete di aeroporti elabora direttive destinate agli aeroporti con traffico interna-
-
-zionale di linea e charter per l’approntamento di piani d’emergenza.
-Art. 58
-
-Medico aeroportuale di confine
-
-1 Negli aeroporti con traffico internazionale di linea e charter l’UFSP impiega un
-
-medico aeroportuale di confine.
-2 Il medico aeroportuale di confine è responsabile dell’accettazione delle dichiara-
-
-zioni concernenti le osservazioni che segnalano un pericolo per la salute pubblica
-(art. 12 cpv. 5 LEp), dell’inoltro di queste dichiarazioni all’UFSP e dell’attuazione
-dei provvedimenti ordinati dall’UFSP.
-3 Nel caso specifico dispone, per i viaggiatori in arrivo o in partenza che sono mala-
-
-ti, sospetti malati, contagiati o sospetti contagiati o che espellono agenti patogeni, i
-provvedimenti necessari di cui all’articolo 41 capoversi 2–4 LEp oppure garantisce
-il trasporto in un ospedale o in un altro istituto adeguato.
-4 Coordina i provvedimenti con i servizi aeroportuali e il medico cantonale compe-
-
-tenti.
-Art. 59
-
-Obblighi di collaborare
-
-1 L’UFSP può obbligare le aziende che trasportano persone nel traffico internaziona-
-
-le per ferrovia, autobus, via navigabile o aerea, gli esercenti di aeroporti, di impianti
-portuali, di stazioni ferroviarie e di autobus nonché gli organizzatori di viaggi a
-informare le persone in entrata e in uscita dalla Svizzera dei provvedimenti per
-prevenire le malattie trasmissibili e lottare contro di esse.
-2 Può obbligare le aziende che trasportano persone nel traffico internazionale per
-
-ferrovia, autobus, via navigabile o aerea e gli esercenti di aeroporti a distribuire
-schede di contatto o questionari sullo stato di salute, ritirare i documenti compilati e
-inoltrarli a un organo designato dall’UFSP.
-
-10
-
-18
-
-RS 0.818.103
-
-818.101.1
-
-O sulle epidemie
-
-3 Può esigere dalle aziende che trasportano persone nel traffico internazionale per
-
-ferrovia, autobus, via navigabile o aerea nonché dagli organizzatori di viaggi la
-consegna di elenchi dei passeggeri.
-4 Può obbligare gli esercenti di aeroporti e quelli di impianti portuali:
-
-a.
-
-a mettere a disposizione l’infrastruttura adeguata per sottoporre a visita
-medica le persone in entrata e in uscita dalla Svizzera e ad adottare le necessarie misure organizzative;
-
-b.
-
-a organizzare il trasporto di persone in un ospedale o in un altro istituto adeguato.
-
-Sezione 2: Agenti terapeutici
-Art. 60
-
-Approvvigionamento con agenti terapeutici
+###### Art. 60 Approvvigionamento con agenti terapeutici
 
 Il Consiglio federale assicura la disponibilità in particolare dei seguenti agenti terapeutici:
-a.
 
-vaccino contro l’influenza pandemica;
+- a. vaccino contro l’influenza pandemica;
+- b. vaccino contro il vaiolo;
+- c. antitossina difterica;
+- d. antitossina botulinica;
+- e. immunoglobulina contro la rabbia.
 
-b.
+###### Art. 61 Attribuzione degli agenti terapeutici
 
-vaccino contro il vaiolo;
+<sup>1</sup> In presenza di un particolare pericolo per la salute pubblica e in una situazione di limitata disponibilità degli agenti terapeutici di cui all’articolo 60, il DFI può disciplinarne l’attribuzione con una lista di priorità.
 
-c.
+<sup>2</sup> La lista di priorità è allestita in collaborazione con i Cantoni sulla base di criteri medici ed etici riconosciuti. Le esigenze dell’economia nel suo complesso e della società devono essere opportunamente considerate.
 
-antitossina difterica;
+<sup>3</sup>
 
-d.
+Possono essere considerati con priorità in particolare:
 
-antitossina botulinica;
+- a. il personale medico e sanitario;
+- b. le persone per le quali una malattia comporta il pericolo di un decorso grave o un accresciuto rischio di complicanze;
+- c. le persone che operano nel settore della fornitura di beni di pubblica utilità, della salute, della sicurezza interna o esterna, dei trasporti, delle comunicazioni o della fornitura di energia, acqua potabile o generi alimentari.
 
-e.
+###### Art. 62 Determinazione delle quote
 
-immunoglobulina contro la rabbia.
+<sup>1</sup> L’UFSP stabilisce in collaborazione con i Cantoni la quota degli agenti terapeutici di cui all’articolo 60 da attribuire a ogni Cantone.
 
-Art. 61
+<sup>2</sup> Nel farlo, tiene conto dell’entità della minaccia e dell’effettivo fabbisogno dei Cantoni.
 
-Attribuzione degli agenti terapeutici
+###### Art. 63 Trasporto e distribuzione degli agenti terapeutici
 
-1 In presenza di un particolare pericolo per la salute pubblica e in una situazione di
+<sup>1</sup> La Farmacia dell’esercito provvede alla fornitura degli agenti terapeutici di cui all’articolo 60 ai Cantoni.
 
-limitata disponibilità degli agenti terapeutici di cui all’articolo 60, il DFI può disciplinarne l’attribuzione con una lista di priorità.
-2 La lista di priorità è allestita in collaborazione con i Cantoni sulla base di criteri
+<sup>2</sup> I Cantoni designano i servizi di consegna e li comunicano alla Confederazione.
 
-medici ed etici riconosciuti. Le esigenze dell’economia nel suo complesso e della
-società devono essere opportunamente considerate.
-3 Possono essere considerati con priorità in particolare:
+<sup>3</sup> I Cantoni provvedono al tempestivo inoltro degli agenti terapeutici forniti.
 
-a.
+###### Art. 64 Costi del trasporto e della distribuzione degli agenti terapeutici
 
-il personale medico e sanitario;
+<sup>1</sup> La Confederazione si assume i costi della fornitura degli agenti terapeutici di cui all’articolo 60 ai Cantoni.
 
-b.
+<sup>2</sup> I Cantoni si assumono i costi della distribuzione al loro interno.
 
-le persone per le quali una malattia comporta il pericolo di un decorso grave
-o un accresciuto rischio di complicanze;
+## Sezione 3: Trasporto di merci
 
-c.
+###### Art. 65
 
-le persone che operano nel settore della fornitura di beni di pubblica utilità,
-della salute, della sicurezza interna o esterna, dei trasporti, delle comunicazioni o della fornitura di energia, acqua potabile o generi alimentari.
+<sup>1</sup>
 
-Art. 62
+Per impedire la propagazione transfrontaliera di una malattia l’UFSP può in particolare:
 
-Determinazione delle quote
+- a. ordinare provvedimenti protettivi per il trasporto di determinate merci;
+- b. ordinare analisi sulle merci per accertare la presenza di determinati agenti patogeni nonché definire i metodi di analisi;
+- c. limitare o vietare l’importazione, il transito e l’esportazione di merci, che potrebbero essere portatrici di un agente patogeno.
 
-1 L’UFSP stabilisce in collaborazione con i Cantoni la quota degli agenti terapeutici
+<sup>2</sup> Le disposizioni devono avere una durata limitata.
 
-di cui all’articolo 60 da attribuire a ogni Cantone.
-19
+<sup>3</sup> Il DFI può incaricare i Cantoni o l’Amministrazione federale delle dogane di eseguire i provvedimenti.
 
-818.101.1
+<sup>4</sup> L’Amministrazione federale delle dogane fornisce all’UFSP, su richiesta, informazioni su tutte le circostanze determinanti per l’attuazione dei provvedimenti di cui al capoverso 1. Consente all’UFSP di consultare gli atti e lo mette immediatamente al corrente di fatti osservati al momento dell’importazione, del transito o dell’esportazione di merci.
 
-Lotta contro le malattie
+## Sezione 4: Preparazione e trasporto di cadaveri
 
-2 Nel farlo, tiene conto dell’entità della minaccia e dell’effettivo fabbisogno dei
+###### Art. 66 Provvedimenti igienici
 
-Cantoni.
-Art. 63
+<sup>1</sup> Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguenza di una malattia trasmissibile, la persona incaricata di preparare, seppellire o esumare il cadavere deve osservare misure precauzionali appropriate in materia di igiene.
 
-Trasporto e distribuzione degli agenti terapeutici
+<sup>2</sup> La persona incaricata di preparare, seppellire o esumare i cadaveri deve in particolare adottare i necessari provvedimenti igienici per impedire la trasmissione di una malattia.
 
-1 La Farmacia dell’esercito provvede alla fornitura degli agenti terapeutici di cui
+###### Art. 67 Messa in bara e imbalsamazione
 
-all’articolo 60 ai Cantoni.
-2 I Cantoni designano i servizi di consegna e li comunicano alla Confederazione.
-3 I Cantoni provvedono al tempestivo inoltro degli agenti terapeutici forniti.
+<sup>1</sup> Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguenza di una pericolosa malattia trasmissibile, il cadavere deve essere avvolto in un lenzuolo imbevuto di soluzione disinfettante e deposto nella bara. Quest’ultima deve essere subito chiusa.
 
-Art. 64
+<sup>2</sup> Il cadavere deve essere imbalsamato se lo prescrive il Paese di destinazione.
 
-Costi del trasporto e della distribuzione degli agenti terapeutici
+###### Art. 68 Obbligo di informazione da parte dei medici
 
-1 La Confederazione si assume i costi della fornitura degli agenti terapeutici di cui
+Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguenza di una pericolosa malattia trasmissibile, il medico curante o il medico che constata il decesso informa il medico cantonale competente.
 
-all’articolo 60 ai Cantoni.
-2 I Cantoni si assumono i costi della distribuzione al loro interno.
+###### Art. 69 Disposizioni in caso di pericoli particolari
 
-Sezione 3: Trasporto di merci
-Art. 65
-1 Per impedire la propagazione transfrontaliera di una malattia l’UFSP può in parti-
+<sup>1</sup>
 
-colare:
-a.
+In presenza di un particolare pericolo per la salute pubblica la competente autorità cantonale può in particolare:
 
-ordinare provvedimenti protettivi per il trasporto di determinate merci;
+- a. ordinare provvedimenti igienici specifici;
+- b. ordinare o vietare l’autopsia di un cadavere;
+- c. limitare o vietare i riti di sepoltura e i funerali;
+- d. limitare o vietare il trasporto del cadavere;
+- e. ordinare la cremazione di un cadavere.
 
-b.
+<sup>2</sup> Se risulta necessario adottare misure unitarie in tutta la Svizzera, l’UFSP può emanare istruzioni tecniche.
 
-ordinare analisi sulle merci per accertare la presenza di determinati agenti
-patogeni nonché definire i metodi di analisi;
+###### Art. 70 Autorità competente per l’autorizzazione al trasporto
 
-c.
+<sup>1</sup> Ogni Cantone designa un’autorità responsabile di rilasciare la necessaria autorizzazione al trasporto internazionale (carta di passo per cadavere) e la comunica all’UFSP.
 
-limitare o vietare l’importazione, il transito e l’esportazione di merci, che
-potrebbero essere portatrici di un agente patogeno.
+<sup>2</sup> L’UFSP tiene un elenco accessibile al pubblico di queste autorità.
 
-2 Le disposizioni devono avere una durata limitata.
-3 Il DFI può incaricare i Cantoni o l’Amministrazione federale delle dogane di
+###### Art. 71 Trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera
 
-eseguire i provvedimenti.
-4 L’Amministrazione federale delle dogane fornisce all’UFSP, su richiesta, informa-
+<sup>1</sup> Il trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera avviene conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
 
-zioni su tutte le circostanze determinanti per l’attuazione dei provvedimenti di cui al
-capoverso 1. Consente all’UFSP di consultare gli atti e lo mette immediatamente al
-corrente di fatti osservati al momento dell’importazione, del transito o
-dell’esportazione di merci.
+<sup>2</sup> Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del 10 febbraio 1937[^11] concernente il trasporto dei cadaveri è applicabile ai trasporti dei cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di passo.
 
-Sezione 4: Preparazione e trasporto di cadaveri
-Art. 66
+###### Art. 72 Trasporto di cadaveri all’estero
 
-Provvedimenti igienici
+<sup>1</sup> Il trasporto di cadaveri all’estero avviene conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
 
-1 Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguen-
+<sup>2</sup> Per il trasporto di cadaveri verso o attraverso Paesi con i quali non sussiste alcun accordo particolare, oltre alla carta di passo per cadavere occorre l’autorizzazione della rappresentanza diplomatica o consolare del Paese in questione o una carta di passo per cadavere rilasciata dalla competente autorità locale.
 
-za di una malattia trasmissibile, la persona incaricata di preparare, seppellire o
-20
+###### Art. 73 Autorità competente per il controllo delle carte di passo per cadavere
 
-818.101.1
+<sup>1</sup> Il controllo delle carte di passo per i cadaveri importati in Svizzera o in transito dalla Svizzera incombe agli uffici doganali; ove si tratti di un’importazione, il controllo incombe inoltre alla competente autorità di polizia mortuaria.
 
-O sulle epidemie
+<sup>2</sup> In casi dubbi, gli uffici doganali si rivolgono alla competente autorità mortuaria.
 
-esumare il cadavere deve osservare misure precauzionali appropriate in materia di
-igiene.
-2 La persona incaricata di preparare, seppellire o esumare i cadaveri deve in particolare adottare i necessari provvedimenti igienici per impedire la trasmissione di una
-malattia.
+# Capitolo 5: Aiuti finanziari a organizzazioni pubbliche e private
 
-Art. 67
+###### Art. 74 Ambiti di promozione
 
-Messa in bara e imbalsamazione
+Gli aiuti finanziari secondo l’articolo 50 LEp possono essere concessi in particolare per sostenere progetti che contribuiscono all’attuazione degli obbiettivi, delle strategie e dei programmi nazionali negli ambiti della scienza, della ricerca e della cooperazione internazionale.
 
-1 Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguen-
+###### Art. 75 Domande di aiuti finanziari
 
-za di una pericolosa malattia trasmissibile, il cadavere deve essere avvolto in un
-lenzuolo imbevuto di soluzione disinfettante e deposto nella bara. Quest’ultima deve
-essere subito chiusa.
-2 Il cadavere deve essere imbalsamato se lo prescrive il Paese di destinazione.
+<sup>1</sup> Le domande di aiuti finanziari devono essere presentate all’UFSP.
 
-Art. 68
+<sup>2</sup>
 
-Obbligo di informazione da parte dei medici
+Alla domanda devono essere allegati:
 
-Se è accertato o presunto che il decesso di una persona sia avvenuto in conseguenza
-di una pericolosa malattia trasmissibile, il medico curante o il medico che constata il
-decesso informa il medico cantonale competente.
-Art. 69
+- a. i documenti concernenti l’organizzazione, l’attività e la situazione finanziaria dell’organizzazione pubblica o privata da sostenere;
+- b. una descrizione del progetto da sostenere, in particolare le informazioni sullo scopo e sull’utilità nonché un piano di finanziamento con le indicazioni concernenti le prestazioni proprie che l’organizzazione è tenuta a fornire.
 
-Disposizioni in caso di pericoli particolari
+<sup>3</sup> Se necessario l’UFSP può richiedere altri documenti.
 
-1 In presenza di un particolare pericolo per la salute pubblica la competente autorità
+###### Art. 76 Concessione degli aiuti finanziari
 
-cantonale può in particolare:
-a.
+<sup>1</sup> L’UFSP concede aiuti finanziari sotto forma di contributi forfettari.
 
-ordinare provvedimenti igienici specifici;
+<sup>2</sup> Accorda gli aiuti finanziari sotto forma di decisione o di contratto di diritto pubblico.
 
-b.
+# Capitolo 6: Organizzazione e procedura
 
-ordinare o vietare l’autopsia di un cadavere;
+## Sezione 1: Medici cantonali
 
-c.
-
-limitare o vietare i riti di sepoltura e i funerali;
-
-d.
-
-limitare o vietare il trasporto del cadavere;
-
-e.
-
-ordinare la cremazione di un cadavere.
-
-2 Se risulta necessario adottare misure unitarie in tutta la Svizzera, l’UFSP può
-
-emanare istruzioni tecniche.
-Art. 70
-
-Autorità competente per l’autorizzazione al trasporto
-
-1 Ogni Cantone designa un’autorità responsabile di rilasciare la necessaria autorizza-
-
-zione al trasporto internazionale (carta di passo per cadavere) e la comunica
-all’UFSP.
-2 L’UFSP tiene un elenco accessibile al pubblico di queste autorità.
-
-Art. 71
-
-Trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera
-
-1 Il trasporto di cadaveri dall’estero in Svizzera o attraverso la Svizzera avviene
-
-conformemente alle convenzioni internazionali sul trasporto di cadaveri cui la Svizzera ha aderito.
-
-21
-
-818.101.1
-
-Lotta contro le malattie
-
-2 Il disciplinamento previsto negli articoli 1–11 della Convenzione internazionale del
-
-10 febbraio 193711 concernente il trasporto dei cadaveri è applicabile ai trasporti dei
-cadaveri provenienti dai Paesi con i quali la Svizzera non ha concluso una convenzione di cui al capoverso 1. In tali casi, la carta di passo per cadavere prescritta
-nell’articolo 1 di tale convenzione è allestita dall’autorità competente del Paese di
-partenza e deve essere vidimata dalla rappresentanza diplomatica o consolare svizzera in detto Paese. Quest’ultima rappresentanza può parimenti allestire la carta di
-passo.
-Art. 72
-
-Trasporto di cadaveri all’estero
-
-1 Il trasporto di cadaveri all’estero avviene conformemente alle convenzioni interna-
-
-zionali sul trasporto di cadaveri cui la Svizzera ha aderito.
-2 Per il trasporto di cadaveri verso o attraverso Paesi con i quali non sussiste alcun
-
-accordo particolare, oltre alla carta di passo per cadavere occorre l’autorizzazione
-della rappresentanza diplomatica o consolare del Paese in questione o una carta di
-passo per cadavere rilasciata dalla competente autorità locale.
-Art. 73
-
-Autorità competente per il controllo delle carte di passo per cadavere
-
-1 Il controllo delle carte di passo per i cadaveri importati in Svizzera o in transito
-
-dalla Svizzera incombe agli uffici doganali; ove si tratti di un’importazione, il controllo incombe inoltre alla competente autorità di polizia mortuaria.
-2 In casi dubbi, gli uffici doganali si rivolgono alla competente autorità mortuaria.
-
-Capitolo 5: Aiuti finanziari a organizzazioni pubbliche e private
-Art. 74
-
-Ambiti di promozione
-
-Gli aiuti finanziari secondo l’articolo 50 LEp possono essere concessi in particolare
-per sostenere progetti che contribuiscono all’attuazione degli obbiettivi, delle strategie e dei programmi nazionali negli ambiti della scienza, della ricerca e della cooperazione internazionale.
-Art. 75
-
-Domande di aiuti finanziari
-
-1 Le domande di aiuti finanziari devono essere presentate all’UFSP.
-2 Alla domanda devono essere allegati:
-
-a.
-
-i documenti concernenti l’organizzazione, l’attività e la situazione finanziaria dell’organizzazione pubblica o privata da sostenere;
-
-b.
-
-una descrizione del progetto da sostenere, in particolare le informazioni sullo
-scopo e sull’utilità nonché un piano di finanziamento con le indicazioni concernenti le prestazioni proprie che l’organizzazione è tenuta a fornire.
-
-3 Se necessario l’UFSP può richiedere altri documenti.
-11
-
-22
-
-RS 0.818.61
-
-818.101.1
-
-O sulle epidemie
-
-Art. 76
-
-Concessione degli aiuti finanziari
-
-1 L’UFSP concede aiuti finanziari sotto forma di contributi forfettari.
-2 Accorda gli aiuti finanziari sotto forma di decisione o di contratto di diritto pub-
-
-blico.
-
-Capitolo 6: Organizzazione e procedura
-Sezione 1: Medici cantonali
-Art. 77
-
-Presupposti per l’esercizio delle funzioni
+###### Art. 77 Presupposti per l’esercizio delle funzioni
 
 Chi funge da medico cantonale secondo la legge sulle epidemie deve possedere:
-a.
 
-un diploma federale o estero riconosciuto di medico secondo la LPMed12; e
+- a. un diploma federale o estero riconosciuto di medico secondo la LPMed[^12]; e
+- b. un titolo federale o estero riconosciuto di perfezionamento secondo la LPMed o un perfezionamento equivalente.
 
-b.
+###### Art. 78 Obblighi
 
-un titolo federale o estero riconosciuto di perfezionamento secondo la
-LPMed o un perfezionamento equivalente.
+Il medico cantonale partecipa alle formazioni organizzate dall’UFSP e dall’Associazione dei medici cantonali della Svizzera (AMCS) nell’ambito delle malattie trasmissibili.
 
-Art. 78
-
-Obblighi
-
-Il medico cantonale partecipa alle formazioni organizzate dall’UFSP e
-dall’Associazione dei medici cantonali della Svizzera (AMCS) nell’ambito delle
-malattie trasmissibili.
-Art. 79
-
-Ufficio comune dei medici cantonali
+###### Art. 79 Ufficio comune dei medici cantonali
 
 Se alcuni Cantoni gestiscono in comune un ufficio dei medici cantonali lo comunicano all’UFSP.
 
-Sezione 2: Organo di coordinamento
-Art. 80
+## Sezione 2: Organo di coordinamento
 
-Presidenza e regolamento
+###### Art. 80 Presidenza e regolamento
 
-1 L’UFSP presiede l’organo di coordinamento per la promozione della collaborazio-
+<sup>1</sup> L’UFSP presiede l’organo di coordinamento per la promozione della collaborazione tecnica nell’ambito della lotta contro le malattie trasmissibili dell’essere umano (organo di coordinamento della legge sulle epidemie). La segreteria è assunta dall’UFSP.
 
-ne tecnica nell’ambito della lotta contro le malattie trasmissibili dell’essere umano
-(organo di coordinamento della legge sulle epidemie). La segreteria è assunta
-dall’UFSP.
-2 L’organo di coordinamento della legge sulle epidemie si dota di un regolamento
+<sup>2</sup> L’organo di coordinamento della legge sulle epidemie si dota di un regolamento organizzativo.
 
-organizzativo.
+###### Art. 81 Sostegno degli organi competenti della Confederazione e dei Cantoni
 
-12
+L’organo di coordinamento per la legge sulle epidemie sostiene gli organi competenti della Confederazione e dei Cantoni nell’attuazione delle misure, in particolar modo per le situazioni particolari o straordinarie.
 
-RS 811.11
-
-23
-
-818.101.1
-Art. 81
-
-Lotta contro le malattie
-
-Sostegno degli organi competenti della Confederazione e dei
-Cantoni
-
-L’organo di coordinamento per la legge sulle epidemie sostiene gli organi competenti della Confederazione e dei Cantoni nell’attuazione delle misure, in particolar
-modo per le situazioni particolari o straordinarie.
-Art. 82
-
-Composizione dell’organo di coordinamento per la legge sulle
-epidemie
+###### Art. 82 Composizione dell’organo di coordinamento per la legge sulle epidemie
 
 L’organo di coordinamento per la legge sulle epidemie si compone di:
-a.
 
-due rappresentanti dell’UFSP;
+- a. due rappresentanti dell’UFSP;
+- b. sei medici cantonali;
+- c. due rappresentanti dell’Ufficio federale della sicurezza alimentare e di veterinaria (USAV);
+- d. un medico in capo dell’esercito;
+- e. un rappresentante dell’Ufficio federale della protezione della popolazione;
+- f. un chimico cantonale, un farmacista cantonale e un veterinario cantonale;
+- g. un rappresentante della Conferenza svizzera delle direttrici e dei direttori cantonali della sanità (CDS);
+- h.
+  se necessario e caso per caso, specialisti e un rappresentante ciascuno di altre istituzioni interessate, in particolare:
+  - 1. dell’Ufficio federale dell’ambiente (UFAM), dell’Ufficio federale per l’approvvigionamento economico del Paese e dell’Istituto svizzero per gli agenti terapeutici,
+  - 2. della piattaforma intercantonale di coordinamento ABC,
+  - 3. di istituzioni del settore sanitario e dei medici,
+  - 4. dell’AMCS;
+- i. se necessario e caso per caso, dei coordinatori regionali designati dai Cantoni.
 
-b.
+###### Art. 83 Organo sussidiario «One Health»
 
-sei medici cantonali;
+<sup>1</sup> Per aiutare i competenti uffici federali a individuare, sorvegliare, prevenire e lottare contro le zoonosi e i vettori delle malattie nonché elaborare e coordinare altre tematiche intersettoriali, l’organo di coordinamento per la legge sulle epidemie costituisce un organo sussidiario permanente (organo sussidiario «One Health»).
 
-c.
+<sup>2</sup> La presidenza dell’organo sussidiario One Health è assunta da un membro permanente dell’organo di coordinamento. La segreteria è assunta dall’USAV.
 
-due rappresentanti dell’Ufficio federale della sicurezza alimentare e di veterinaria (USAV);
-
-d.
-
-un medico in capo dell’esercito;
-
-e.
-
-un rappresentante dell’Ufficio federale della protezione della popolazione;
-
-f.
-
-un chimico cantonale, un farmacista cantonale e un veterinario cantonale;
-
-g.
-
-un rappresentante della Conferenza svizzera delle direttrici e dei direttori
-cantonali della sanità (CDS);
-
-h.
-
-se necessario e caso per caso, specialisti e un rappresentante ciascuno di altre
-istituzioni interessate, in particolare:
-1. dell’Ufficio federale dell’ambiente (UFAM), dell’Ufficio federale per
-l’approvvigionamento economico del Paese e dell’Istituto svizzero per
-gli agenti terapeutici,
-2. della piattaforma intercantonale di coordinamento ABC,
-3. di istituzioni del settore sanitario e dei medici,
-4. dell’AMCS;
-
-i.
-
-se necessario e caso per caso, dei coordinatori regionali designati dai Cantoni.
-
-Art. 83
-
-Organo sussidiario «One Health»
-
-1 Per
-
-aiutare i competenti uffici federali a individuare, sorvegliare, prevenire e
-lottare contro le zoonosi e i vettori delle malattie nonché elaborare e coordinare altre
-tematiche intersettoriali, l’organo di coordinamento per la legge sulle epidemie
-costituisce un organo sussidiario permanente (organo sussidiario «One Health»).
-
-2 La presidenza dell’organo sussidiario One Health è assunta da un membro perma-
-
-nente dell’organo di coordinamento. La segreteria è assunta dall’USAV.
-
-24
-
-818.101.1
-
-O sulle epidemie
-
-Art. 84
-
-Composizione dell’organo sussidiario «One Health»
+###### Art. 84 Composizione dell’organo sussidiario «One Health»
 
 L’organo sussidiario «One Health» si compone di:
-a.
 
-un rappresentante dell’UFSP, uno dell’USAV, uno dell’UFAM e uno
-dell’Ufficio federale dell’agricoltura;
+- a. un rappresentante dell’UFSP, uno dell’USAV, uno dell’UFAM e uno dell’Ufficio federale dell’agricoltura;
+- b. un medico cantonale, un chimico cantonale, un farmacista cantonale e un veterinario cantonale;
+- c. un capo del servizio veterinario dell’esercito;
+- d. se necessario e caso per caso, specialisti e rappresentanti di altre istituzioni interessate.
 
-b.
+## Sezione 3: Commissione federale per le vaccinazioni
 
-un medico cantonale, un chimico cantonale, un farmacista cantonale e un
-veterinario cantonale;
+###### Art. 85 Composizione
 
-c.
+<sup>1</sup>
 
-un capo del servizio veterinario dell’esercito;
+I membri della Commissione federale per le vaccinazioni (CFV) devono disporre in particolare di conoscenze scientifiche o pratiche in uno dei seguenti ambiti:
 
-d.
+- a. vaccinologia, immunologia;
+- b. epidemiologia, salute pubblica;
+- c. medicina generale, pediatria, medicina di viaggio, malattie infettive, medicina preventiva, servizio di medicina scolastica;
+- d. microbiologia.
 
-se necessario e caso per caso, specialisti e rappresentanti di altre istituzioni
-interessate.
+<sup>2</sup> I membri della CFV esercitano la propria funzione a titolo personale e in modo indipendente.
 
-Sezione 3: Commissione federale per le vaccinazioni
-Art. 85
+###### Art. 86 Criteri per stabilire il nesso tra vaccino e danno dovuto alla vaccinazione
 
-Composizione
+<sup>1</sup> La CFV sviluppa criteri medici per determinare con maggiore precisione la causalità tra un vaccino e un danno. Tiene conto di criteri scientifici riconosciuti a livello internazionale e dei criteri utilizzati dall’Istituto svizzero per gli agenti terapeutici al fine di valutare gli effetti indesiderati dei farmaci.
 
-1 I membri della Commissione federale per le vaccinazioni (CFV) devono disporre
+<sup>2</sup>
 
-in particolare di conoscenze scientifiche o pratiche in uno dei seguenti ambiti:
-a.
+La CFV tiene un elenco accessibile al pubblico comprendente in particolare i seguenti elementi:
 
-vaccinologia, immunologia;
+- a. effetti indesiderati già riconosciuti di una vaccinazione;
+- b. criteri per stabilire il legame di causalità fra una vaccinazione e un danno;
+- c. criteri per determinare il livello di gravità degli effetti indesiderati di una vaccinazione, in particolare se il danno ha provocato il ricovero in ospedale, l’invalidità, il decesso, un altro evento o un’altra limitazione;
 
-b.
+<sup>3</sup> La CFV aggiorna l’elenco regolarmente tenendo conto delle conoscenze scientifiche attuali.
 
-epidemiologia, salute pubblica;
+###### Art. 87 Organizzazione e segreteria
 
-c.
+<sup>1</sup> La CFV stabilisce la propria organizzazione e il proprio metodo operativo in un regolamento.
 
-medicina generale, pediatria, medicina di viaggio, malattie infettive, medicina preventiva, servizio di medicina scolastica;
+<sup>2</sup> Dal punto di vista amministrativo la CFV è aggregata all’UFSP. La segreteria è assunta dall’UFSP.
 
-d.
+## Sezione 4: Conservazione di documenti e dati
 
-microbiologia.
+###### Art. 88
 
-2 I membri della CFV esercitano la propria funzione a titolo personale e in modo
+<sup>1</sup> L’UFSP e le competenti autorità cantonali devono anonimizzare o distruggere i documenti e i dati necessari all’identificazione delle persone non appena non sono più necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, ma al più tardi dopo dieci anni.
 
-indipendente.
-Art. 86
+<sup>2</sup> Distruggono i moduli per le dichiarazioni di cui agli articoli 6–9 dopo la registrazione elettronica e la revisione dei dati, ma al più tardi dopo dieci anni.
 
-Criteri per stabilire il nesso tra vaccino e danno dovuto alla
-vaccinazione
+<sup>3</sup>
 
-1 La CFV sviluppa criteri medici per determinare con maggiore precisione la causa-
+Distruggono i seguenti documenti e dati dopo la valutazione, ma al più tardi dopo due anni:
 
-lità tra un vaccino e un danno. Tiene conto di criteri scientifici riconosciuti a livello
-internazionale e dei criteri utilizzati dall’Istituto svizzero per gli agenti terapeutici al
-fine di valutare gli effetti indesiderati dei farmaci.
-2 La CFV tiene un elenco accessibile al pubblico comprendente in particolare i
+- a. i dati rilevati per identificare le persone nell’ambito delle indagini epidemiologiche (art. 15–17)
+- b. le schede di contatto (art. 49);
+- c. i questionari sullo stato di salute (art. 51);
+- d. gli elenchi dei passeggeri (art. 59 cpv. 3).
 
-seguenti elementi:
-a.
+## Sezione 5: Sistema d’informazione
 
-effetti indesiderati già riconosciuti di una vaccinazione;
+###### Art. 89 Responsabilità per il sistema
 
-b.
+<sup>1</sup> L’UFSP provvede all’esercizio del sistema d’informazione di cui all’articolo 60 LEp e ne garantisce la disponibilità.
 
-criteri per stabilire il legame di causalità fra una vaccinazione e un danno;
+<sup>2</sup> È responsabile del sistema d’informazione. In un regolamento per il trattamento dei dati stabilisce in particolare i provvedimenti necessari a garantire la protezione e la sicurezza dei dati.
 
-c.
+<sup>3</sup> Le autorità esecutive che utilizzano il sistema d’informazione sono responsabili nel loro ambito dell’attuazione dei provvedimenti di cui al capoverso 2. I Cantoni adottano provvedimenti organizzativi e tecnici per impedire ogni trattamento non autorizzato nonché la sottrazione dei dati.
 
-criteri per determinare il livello di gravità degli effetti indesiderati di una
-vaccinazione, in particolare se il danno ha provocato il ricovero in ospedale,
-l’invalidità, il decesso, un altro evento o un’altra limitazione;
+###### Art. 90 Struttura del sistema d’informazione e contenuto delle raccolte di dati
 
-3 La CFV aggiorna l’elenco regolarmente tenendo conto delle conoscenze scientifi-
+<sup>1</sup>
 
-che attuali.
+Il sistema d’informazione si compone:
 
-25
+- a. del sistema «dichiarazioni»;
+- b. del modulo «gestione dei contatti».
 
-818.101.1
-Art. 87
+<sup>2</sup> Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35 dell’ordinanza del 16 dicembre 2009[^13] sui sistemi d’informazione militari.
 
-Lotta contro le malattie
+<sup>3</sup> Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di dichiarazione.
 
-Organizzazione e segreteria
+<sup>4</sup> Il modulo «gestione dei contatti» contiene i dati di persone che sono malate, sospette malate, contagiate o sospette contagiate o che espellono agenti patogeni; contiene inoltre i dati delle persone con cui sono venute a contatto.
 
-1 La CFV stabilisce la propria organizzazione e il proprio metodo operativo in un
+###### Art. 91 Registrazione dei dati nel sistema «dichiarazioni»
 
-regolamento.
-2 Dal punto di vista amministrativo la CFV è aggregata all’UFSP. La segreteria è
+<sup>1</sup> Nel sistema «dichiarazioni» l’UFSP registra tutti i dati rilevati secondo gli articoli 6–8 e comunicati all’UFSP.
 
-assunta dall’UFSP.
+<sup>2</sup> Può registrare anche i risultati delle indagini epidemiologiche (art. 17) e i dati sulla diagnostica di riferimento (art. 23 e 24).
 
-Sezione 4: Conservazione di documenti e dati
-Art. 88
-1 L’UFSP e le competenti autorità cantonali devono anonimizzare o distruggere i
+<sup>3</sup>
 
-documenti e i dati necessari all’identificazione delle persone non appena non sono
-più necessari ai fini dei provvedimenti di cui agli articoli 15 e 33–38 LEp, ma al più
-tardi dopo dieci anni.
-2 Distruggono i moduli per le dichiarazioni di cui agli articoli 6–9 dopo la registra-
+I medici cantonali registrano nel sistema «dichiarazioni» i seguenti dati sulle persone che sono malate, sospette malate, contagiate o sospette contagiate oppure che espellono agenti patogeni:
 
-zione elettronica e la revisione dei dati, ma al più tardi dopo dieci anni.
-3 Distruggono i seguenti documenti e dati dopo la valutazione, ma al più tardi dopo
+- a. i provvedimenti adottati per la prevenzione delle malattie trasmissibili e la lotta contro di esse (art. 13);
+- b. i risultati delle indagini epidemiologiche (art. 15);
+- c. le aggiunte e le modifiche dei dati di cui all’articolo 12.
 
-due anni:
-a.
+###### Art. 92 Registrazione dei dati nel modulo «gestione dei contatti»
 
-i dati rilevati per identificare le persone nell’ambito delle indagini epidemiologiche (art. 15–17)
+<sup>1</sup>
 
-b.
+Nel modulo «gestione dei contatti», l’UFSP e i medici cantonali registrano le informazioni epidemiologiche e i dati seguenti concernenti le persone malate, sospette malate, contagiate o sospette contagiate o che espellono agenti patogeni nonché le persone con cui sono venute a contatto:
 
-le schede di contatto (art. 49);
+- a. nome e cognome;
+- b. data di nascita;
+- c. sesso;
+- d. indirizzo;
+- e professione e, se rilevante, luogo di lavoro;
+- f. stato vaccinale o stato immunitario;
+- g. informazioni su itinerari, luoghi di soggiorno, alimenti ingeriti e contatti con persone, animali e oggetti;
+- h. risultati degli esami medici;
+- i. contatti da parte delle autorità competenti e altri provvedimenti adottati;
+- j. per le persone malate o sospette malate: la prima comparsa dei sintomi.
 
-c.
+<sup>2</sup>
 
-i questionari sullo stato di salute (art. 51);
+La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti condizioni sono adempiute:
 
-d.
+- a. la dichiarazione del referto clinico contiene l’indicazione del nome e del cognome nonché dell’indirizzo e del numero di telefono della persona interessata;
+- b. sono necessarie misure nei confronti di persone venute a contatto con la persona interessata;
+- c. la salute pubblica è minacciata.
 
-gli elenchi dei passeggeri (art. 59 cpv. 3).
+###### Art. 93 Accesso al sistema «dichiarazioni»
 
-Sezione 5: Sistema d’informazione
-Art. 89
+<sup>1</sup>
 
-Responsabilità per il sistema
+Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al sistema «dichiarazioni»:
 
-1 L’UFSP provvede all’esercizio del sistema d’informazione di cui all’articolo 60
+- a. i collaboratori della divisione Malattie trasmissibili dell’UFSP;
+- a<sup>bis</sup>.[^14] mediante procedura di richiamo, limitatamente alle dichiarazioni concernenti il coronavirus SARS-CoV-2 e al solo scopo di generare il codice di attivazione: i collaboratori della linea telefonica di cui all’articolo 7 capoverso 1 lettera c dell’ordinanza del 24 giugno 2020[^15] sul sistema di tracciamento della prossimità per il coronavirus SARS-CoV-2;
+- b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
 
-LEp e ne garantisce la disponibilità.
-2 È responsabile del sistema d’informazione. In un regolamento per il trattamento
+<sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel sistema «dichiarazioni».
 
-dei dati stabilisce in particolare i provvedimenti necessari a garantire la protezione e
-la sicurezza dei dati.
-3 Le autorità esecutive che utilizzano il sistema d’informazione sono responsabili nel
+<sup>3</sup> L’UFSP rilascia i personali diritti di accesso e disciplina la relativa autenticazione.
 
-loro ambito dell’attuazione dei provvedimenti di cui al capoverso 2. I Cantoni adottano provvedimenti organizzativi e tecnici per impedire ogni trattamento non autorizzato nonché la sottrazione dei dati.
+###### Art. 94 Accesso al modulo «gestione dei contatti»
 
-26
+<sup>1</sup>
 
-818.101.1
+Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti persone hanno accesso al modulo «gestione dei contatti»:
 
-O sulle epidemie
+- a. i collaboratori della Divisione malattie trasmissibili dell’UFSP;
+- b. mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali;
+- c. mediante procedura di richiamo: l’incaricato del Consiglio federale per il Servizio sanitario coordinato, i collaboratori dell’ufficio Servizio sanitario coordinato e il Servizio medico militare.
 
-Art. 90
+<sup>2</sup> Le persone con diritto di accesso possono leggere, registrare, modificare e cancellare dati nel modulo «gestione dei contatti».
 
-Struttura del sistema d’informazione e contenuto delle raccolte di
-dati
+<sup>3</sup> L’UFSP rilascia i diritti di accesso personali e disciplina la relativa autenticazione.
 
-1 Il sistema d’informazione si compone:
+###### Art. 95 Accesso al sistema d’informazione da parte di terzi incaricati
 
-a.
+<sup>1</sup> Se per lo svolgimento dei propri compiti prescritti dalla LEp l’autorità competente incarica terzi di elaborare determinati dati, l’UFSP può concedere loro l’accesso mediante procedura di richiamo ai dati personali, compresi i dati sullo stato di salute, di cui necessitano per adempiere i compiti loro assegnati.
 
-del sistema «dichiarazioni»;
+<sup>2</sup> I diritti di accesso e i provvedimenti necessari a garantire la protezione dei dati devono essere stabiliti nell’ambito del mandato.
 
-b.
+###### Art. 96 Sicurezza dei dati
 
-del modulo «gestione dei contatti».
+Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del 14 giugno 1993[^16] relativa alla legge federale sulla protezione dei dati.
 
-2 Il modulo «gestione dei contatti» è integrato come modulo a sé stante nel Sistema
-
-d’informazione e d’impiego del Servizio sanitario coordinato di cui all’articolo 35
-dell’ordinanza del 16 dicembre 200913 sui sistemi d’informazione militari.
-3 Il sistema «dichiarazioni» contiene i dati sulle osservazioni soggette all’obbligo di
-
-dichiarazione.
-4 Il modulo «gestione dei contatti» contiene i dati di persone che sono malate, so-
-
-spette malate, contagiate o sospette contagiate o che espellono agenti patogeni;
-contiene inoltre i dati delle persone con cui sono venute a contatto.
-Art. 91
-
-Registrazione dei dati nel sistema «dichiarazioni»
-
-1 Nel sistema «dichiarazioni» l’UFSP registra tutti i dati rilevati secondo gli arti-
-
-coli 6–8 e comunicati all’UFSP.
-2 Può registrare anche i risultati delle indagini epidemiologiche (art. 17) e i dati sulla
-
-diagnostica di riferimento (art. 23 e 24).
-3I
-
-medici cantonali registrano nel sistema «dichiarazioni» i seguenti dati sulle
-persone che sono malate, sospette malate, contagiate o sospette contagiate oppure
-che espellono agenti patogeni:
-a.
-
-i provvedimenti adottati per la prevenzione delle malattie trasmissibili e la
-lotta contro di esse (art. 13);
-
-b.
-
-i risultati delle indagini epidemiologiche (art. 15);
-
-c.
-
-le aggiunte e le modifiche dei dati di cui all’articolo 12.
-
-Art. 92
-
-Registrazione dei dati nel modulo «gestione dei contatti»
-
-1 Nel modulo «gestione dei contatti», l’UFSP e i medici cantonali registrano le
-
-informazioni epidemiologiche e i dati seguenti concernenti le persone malate, sospette malate, contagiate o sospette contagiate o che espellono agenti patogeni
-nonché le persone con cui sono venute a contatto:
-
-13
-
-a.
-
-nome e cognome;
-
-b.
-
-data di nascita;
-
-c.
-
-sesso;
-
-d.
-
-indirizzo;
-
-e
-
-professione e, se rilevante, luogo di lavoro;
-RS 510.911
-
-27
-
-818.101.1
-
-Lotta contro le malattie
-
-f.
-
-stato vaccinale o stato immunitario;
-
-g.
-
-informazioni su itinerari, luoghi di soggiorno, alimenti ingeriti e contatti con
-persone, animali e oggetti;
-
-h.
-
-risultati degli esami medici;
-
-i.
-
-contatti da parte delle autorità competenti e altri provvedimenti adottati;
-
-j.
-
-per le persone malate o sospette malate: la prima comparsa dei sintomi.
-
-2 La registrazione dei dati di cui al capoverso 1 si effettua solo se le seguenti condi-
-
-zioni sono adempiute:
-a.
-
-la dichiarazione del referto clinico contiene l’indicazione del nome e del cognome nonché dell’indirizzo e del numero di telefono della persona interessata;
-
-b.
-
-sono necessarie misure nei confronti di persone venute a contatto con la persona interessata;
-
-c.
-
-la salute pubblica è minacciata.
-
-Art. 93
-
-Accesso al sistema «dichiarazioni»
-
-1 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti
-
-persone hanno accesso al sistema «dichiarazioni»:
-a.
-
-i collaboratori della divisione Malattie trasmissibili dell’UFSP;
-
-b.
-
-mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali.
-
-2 Le persone con diritto di accesso possono leggere, registrare, modificare e cancel-
-
-lare dati nel sistema «dichiarazioni».
-3 L’UFSP rilascia i personali diritti di accesso e disciplina la relativa autenticazione.
-
-Art. 94
-
-Accesso al modulo «gestione dei contatti»
-
-1 Se necessario all’adempimento dei loro compiti prescritti dalla LEp, le seguenti
-
-persone hanno accesso al modulo «gestione dei contatti»:
-a.
-
-i collaboratori della Divisione malattie trasmissibili dell’UFSP;
-
-b.
-
-mediante procedura di richiamo: i medici cantonali e i collaboratori dei servizi medici cantonali;
-
-c.
-
-mediante procedura di richiamo: l’incaricato del Consiglio federale per il
-Servizio sanitario coordinato, i collaboratori dell’ufficio Servizio sanitario
-coordinato e il Servizio medico militare.
-
-2 Le persone con diritto di accesso possono leggere, registrare, modificare e cancel-
-
-lare dati nel modulo «gestione dei contatti».
-3 L’UFSP rilascia i diritti di accesso personali e disciplina la relativa autenticazione.
-
-28
-
-818.101.1
-
-O sulle epidemie
-
-Art. 95
-
-Accesso al sistema d’informazione da parte di terzi incaricati
-
-1 Se per lo svolgimento dei propri compiti prescritti dalla LEp l’autorità competente
-
-incarica terzi di elaborare determinati dati, l’UFSP può concedere loro l’accesso
-mediante procedura di richiamo ai dati personali, compresi i dati sullo stato di salute,
-di cui necessitano per adempiere i compiti loro assegnati.
-2 I diritti di accesso e i provvedimenti necessari a garantire la protezione dei dati
-
-devono essere stabiliti nell’ambito del mandato.
-Art. 96
-
-Sicurezza dei dati
-
-Per garantire la sicurezza dei dati si applicano gli articoli 20 e 21 dell’ordinanza del
-14 giugno 199314 relativa alla legge federale sulla protezione dei dati.
-Art. 97
-
-Verbalizzazione
+###### Art. 97 Verbalizzazione
 
 Gli accessi al sistema d’informazione sono costantemente verbalizzati. Le verbalizzazioni sono conservate per un anno.
-Art. 98
 
-Conservazione dei dati per l’identificazione delle persone
+###### Art. 98 Conservazione dei dati per l’identificazione delle persone
 
-1 I dati personali nel sistema «dichiarazioni» e nel modulo «gestione dei contatti»
+<sup>1</sup> I dati personali nel sistema «dichiarazioni» e nel modulo «gestione dei contatti» sono resi anonimi o cancellati appena non occorrono più ai fini dei provvedimenti nei confronti di singole persone di cui agli articoli 33–38 LEp, al più tardi comunque dieci anni dopo il loro rilevamento.
 
-sono resi anonimi o cancellati appena non occorrono più ai fini dei provvedimenti
-nei confronti di singole persone di cui agli articoli 33–38 LEp, al più tardi comunque
-dieci anni dopo il loro rilevamento.
-2 Se le peculiarità di una malattia comportano la necessità di una conservazione
+<sup>2</sup> Se le peculiarità di una malattia comportano la necessità di una conservazione prolungata, i dati di cui al capoverso 1 vengono cancellati al più tardi dopo 30 anni. La conservazione prolungata è giustificata in particolare per le malattie croniche e le malattie con tempi lunghi di incubazione.
 
-prolungata, i dati di cui al capoverso 1 vengono cancellati al più tardi dopo 30 anni.
-La conservazione prolungata è giustificata in particolare per le malattie croniche e le
-malattie con tempi lunghi di incubazione.
-Art. 99
+###### Art. 99 Elaborazione a fini statistici
 
-Elaborazione a fini statistici
+<sup>1</sup>
 
-1 L’UFSP può elaborare i seguenti dati personali nel sistema «dichiarazioni» a fini
+L’UFSP può elaborare i seguenti dati personali nel sistema «dichiarazioni» a fini statistici:
 
-statistici:
+- a. numero del Comune dell’Ufficio federale di statistica;
+- b. Cantone e Stato di domicilio;
+- c. anno di nascita;
+- d. mese di nascita, se la persona ha meno di due anni;
+- e. sesso;
+- f. cittadinanza;
+- g. professione;
+- h. Paese di origine.
 
-14
+<sup>2</sup> I dati devono essere anonimizzati non appena lo scopo della statistica è raggiunto se, nella loro combinazione, consentono di risalire all’identità della persona in questione.
 
-a.
+## Sezione 6: Richiesta d’indennizzo o di riparazione morale per danni dovuti a vaccinazioni
 
-numero del Comune dell’Ufficio federale di statistica;
+###### Art. 100 Richiedente
 
-b.
+Una richiesta d’indennizzo secondo l’articolo 64 LEp o di riparazione morale secondo l’articolo 65 LEp può essere presentata dalla persona che ha subito il danno o dalla sua rappresentanza legale.
 
-Cantone e Stato di domicilio;
+###### Art. 101 Informazioni e giustificativi necessari
 
-c.
+<sup>1</sup>
 
-anno di nascita;
+La domanda deve contenere le informazioni e i giustificativi necessari alla valutazione, in particolare:
 
-d.
+- a. un modulo per la domanda compilato in modo completo e veritiero;
+- b. un certificato medico che documenti i danni dovuti alla vaccinazione e contenga le informazioni sul vaccino;
+- c. un’autorizzazione a richiedere informazioni presso il medico curante;
+- d. informazioni importanti per stabilire l’ammontare dell’indennizzo o della riparazione morale, informazioni su indennizzi o riparazioni morali già ricevuti nonché un elenco dettagliato del danno non ancora coperto.
 
-mese di nascita, se la persona ha meno di due anni;
+<sup>2</sup> Il DFI mette a disposizione il modulo per la domanda in forma appropriata.
 
-e.
+# Capitolo 7: Esecuzione
 
-sesso;
+## Sezione 1: Cantoni
 
-f.
+###### Art. 102 Compiti delle autorità esecutive cantonali
 
-cittadinanza;
+<sup>1</sup>
 
-g.
+I Cantoni sorvegliano l’osservanza:
 
-professione;
+- a. dell’obbligo di dichiarazione di cui all’articolo 12 LEp;
+- b. della procedura di sterilizzazione di cui all’articolo 25 capoverso 1;
+- c. dei provvedimenti di prevenzione di cui agli articoli 27–30 e dei provvedimenti di cui all’articolo 31 negli alloggi collettivi cantonali per richiedenti l’asilo;
+- d. dell’elenco delle priorità di cui all’articolo 61 nell’attribuzione degli agenti terapeutici;
+- e. dei provvedimenti igienici di cui all’articolo 66.
 
-h.
+<sup>2</sup> Eseguono i provvedimenti che il Consiglio federale prescrive in una situazione particolare secondo l’articolo 6 LEp e in una situazione straordinaria secondo l’articolo 7 LEp, se esso non dispone altrimenti.
 
-Paese di origine.
+<sup>3</sup> Designano le autorità e le istituzioni che, negli ambiti delle competenze cantonali, sono responsabili dell’esecuzione della legge sulle epidemie e della presente ordinanza.
 
-RS 235.11
+###### Art. 103 Collaborazione tra le autorità esecutive cantonali e federali
 
-29
+<sup>1</sup> Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro competenze, in particolare negli ambiti della preparazione, dell’informazione, dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto internazionale di viaggiatori e della collaborazione internazionale.
 
-818.101.1
+<sup>2</sup> La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI[^17].
 
-Lotta contro le malattie
+###### Art. 104 Rapporto
 
-2 I dati devono essere anonimizzati non appena lo scopo della statistica è raggiunto
+<sup>1</sup> Se necessario, l’UFSP può chiedere ai Cantoni di redigere un rapporto sull’esecuzione della LEp, su eventi particolari e sull’attuazione degli obiettivi, delle strategie e dei programmi nazionali.
 
-se, nella loro combinazione, consentono di risalire all’identità della persona in
-questione.
+<sup>2</sup> L’UFSP stabilisce il momento e il tipo di rapporto e mette a disposizione dei Cantoni i relativi strumenti sotto forma di questionari o tabelle.
 
-Sezione 6:
-Richiesta d’indennizzo o di riparazione morale per danni dovuti a
-vaccinazioni
-Art. 100
+## Sezione 2: Confederazione
 
-Richiedente
+###### Art. 105 Compiti dell’UFSP
 
-Una richiesta d’indennizzo secondo l’articolo 64 LEp o di riparazione morale secondo l’articolo 65 LEp può essere presentata dalla persona che ha subito il danno o
-dalla sua rappresentanza legale.
-Art. 101
+<sup>1</sup>
 
-Informazioni e giustificativi necessari
+L’UFSP vigila sull’osservanza:
 
-1 La domanda deve contenere le informazioni e i giustificativi necessari alla valuta-
+- a. del divieto di trapianto eterologo di dura madre di origine umana di cui all’articolo 26;
+- b. dell’obbligo di autorizzazione per la vaccinazione contro la febbre gialla di cui all’articolo 41;
+- c. dell’obbligo della preparazione aziendale di cui agli articoli 55 e 56.
 
-zione, in particolare:
-a.
+<sup>2</sup> Nel singolo caso può trasferire ai Cantoni i compiti di cui al capoverso 1.
 
-un modulo per la domanda compilato in modo completo e veritiero;
+###### Art. 106 Collaborazione dell’UFSP con altre autorità
 
-b.
+<sup>1</sup>
 
-un certificato medico che documenti i danni dovuti alla vaccinazione e contenga le informazioni sul vaccino;
+L’UFSP collabora con le competenti autorità della Confederazione e dei Cantoni:
 
-c.
+- a. nella sorveglianza delle malattie trasmissibili provenienti da animali o alimenti oppure trasmesse da vettori;
+- b. nella prescrizione di provvedimenti.
 
-un’autorizzazione a richiedere informazioni presso il medico curante;
+<sup>2</sup> Se ha disposto il divieto provvisorio di lasciare la Svizzera (art. 41 cpv. 4 LEp), l’UFSP informa la SEM sul tipo e sulla durata dei provvedimenti adottati. Con la SEM e le competenti autorità cantonali l’UFSP scambia informazioni concernenti l’esecuzione del divieto di lasciare la Svizzera.
 
-d.
+# Capitolo 8: Disposizioni finali
 
-informazioni importanti per stabilire l’ammontare dell’indennizzo o della
-riparazione morale, informazioni su indennizzi o riparazioni morali già ricevuti nonché un elenco dettagliato del danno non ancora coperto.
-
-2 Il DFI mette a disposizione il modulo per la domanda in forma appropriata.
-
-Capitolo 7: Esecuzione
-Sezione 1: Cantoni
-Art. 102
-
-Compiti delle autorità esecutive cantonali
-
-1 I Cantoni sorvegliano l’osservanza:
-
-30
-
-a.
-
-dell’obbligo di dichiarazione di cui all’articolo 12 LEp;
-
-b.
-
-della procedura di sterilizzazione di cui all’articolo 25 capoverso 1;
-
-c.
-
-dei provvedimenti di prevenzione di cui agli articoli 27–30 e dei provvedimenti di cui all’articolo 31 negli alloggi collettivi cantonali per richiedenti
-l’asilo;
-
-d.
-
-dell’elenco delle priorità di cui all’articolo 61 nell’attribuzione degli agenti
-terapeutici;
-
-e.
-
-dei provvedimenti igienici di cui all’articolo 66.
-
-818.101.1
-
-O sulle epidemie
-
-2 Eseguono i provvedimenti che il Consiglio federale prescrive in una situazione
-
-particolare secondo l’articolo 6 LEp e in una situazione straordinaria secondo
-l’articolo 7 LEp, se esso non dispone altrimenti.
-3 Designano le autorità e le istituzioni che, negli ambiti delle competenze cantonali,
-
-sono responsabili dell’esecuzione della legge sulle epidemie e della presente ordinanza.
-Art. 103
-
-Collaborazione tra le autorità esecutive cantonali e federali
-
-1 Le autorità esecutive cantonali e federali collaborano tra loro nell’ambito delle loro
-
-competenze, in particolare negli ambiti della preparazione, dell’informazione,
-dell’individuazione e della sorveglianza di malattie, dei provvedimenti nel trasporto
-internazionale di viaggiatori e della collaborazione internazionale.
-2 La Confederazione e i Cantoni provvedono all’adozione delle necessarie misure
-
-organizzative affinché siano soddisfatti gli obblighi della Svizzera a livello internazionale secondo il RSI15.
-Art. 104
-
-Rapporto
-
-1 Se
-
-necessario, l’UFSP può chiedere ai Cantoni di redigere un rapporto
-sull’esecuzione della LEp, su eventi particolari e sull’attuazione degli obiettivi, delle
-strategie e dei programmi nazionali.
-
-2 L’UFSP stabilisce il momento e il tipo di rapporto e mette a disposizione dei
-
-Cantoni i relativi strumenti sotto forma di questionari o tabelle.
-
-Sezione 2: Confederazione
-Art. 105
-
-Compiti dell’UFSP
-
-1 L’UFSP vigila sull’osservanza:
-
-a.
-
-del divieto di trapianto eterologo di dura madre di origine umana di cui
-all’articolo 26;
-
-b.
-
-dell’obbligo di autorizzazione per la vaccinazione contro la febbre gialla di
-cui all’articolo 41;
-
-c.
-
-dell’obbligo della preparazione aziendale di cui agli articoli 55 e 56.
-
-2 Nel singolo caso può trasferire ai Cantoni i compiti di cui al capoverso 1.
-
-Art. 106
-
-Collaborazione dell’UFSP con altre autorità
-
-1 L’UFSP collabora con le competenti autorità della Confederazione e dei Cantoni:
-
-15
-
-a.
-
-nella sorveglianza delle malattie trasmissibili provenienti da animali o alimenti oppure trasmesse da vettori;
-
-b.
-
-nella prescrizione di provvedimenti.
-
-RS 0.818.103
-
-31
-
-818.101.1
-
-Lotta contro le malattie
-
-2 Se ha disposto il divieto provvisorio di lasciare la Svizzera (art. 41 cpv. 4 LEp),
-l’UFSP informa la SEM sul tipo e sulla durata dei provvedimenti adottati. Con la
-SEM e le competenti autorità cantonali l’UFSP scambia informazioni concernenti
-l’esecuzione del divieto di lasciare la Svizzera.
-
-Capitolo 8: Disposizioni finali
-Art. 107
-
-Abrogazione di altri atti normativi
+###### Art. 107 Abrogazione di altri atti normativi
 
 Sono abrogate le seguenti ordinanze:
-1.
 
-ordinanza del 20 novembre 200216 concernente la prevenzione della malattia
-di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 1. ordinanza del 20 novembre 2002[^18] concernente la prevenzione della malattia di Creutzfeldt-Jakob negli interventi chirurgici e medici (OMCJ);
+- 2. ordinanza del 27 aprile 2005[^19] sulla pandemia d’influenza;
+- 3. ordinanza del 17 giugno 1974[^20] concernente il Servizio sanitario di confine;
+- 4. ordinanza del DFI del 9 dicembre 2005[^21] concernente i provvedimenti del Servizio sanitario di confine;
+- 5. ordinanza del DFI del 15 dicembre 2003[^22] per impedire l’introduzione di malattie infettive emergenti;
+- 6. ordinanza del 22 dicembre 1976[^23] sulle vaccinazioni gratuite;
+- 7. ordinanza del 13 gennaio 1999[^24] sulla dichiarazione;
+- 8. ordinanza del 2 dicembre 1985[^25] concernente l’assegnazione di sussidi per la lotta contro le malattie;
+- 9. ordinanza del 17 giugno 1974[^26] concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri in provenienza dall’estero e a destinazione di quest’ultimo.
 
-2.
+###### Art. 108 Disposizioni transitorie
 
-ordinanza del 27 aprile 200517 sulla pandemia d’influenza;
+<sup>1</sup> I medici cantonali che esercitavano il loro mandato secondo il diritto anteriore rimangono autorizzati a esercitare tale mandato.
 
-3.
+<sup>2</sup> Le precedenti autorizzazioni a eseguire vaccinazioni contro la febbre gialla rimangono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore della presente ordinanza.
 
-ordinanza del 17 giugno 197418 concernente il Servizio sanitario di confine;
-
-4.
-
-ordinanza del DFI del 9 dicembre 200519 concernente i provvedimenti del
-Servizio sanitario di confine;
-
-5.
-
-ordinanza del DFI del 15 dicembre 200320 per impedire l’introduzione di
-malattie infettive emergenti;
-
-6.
-
-ordinanza del 22 dicembre 197621 sulle vaccinazioni gratuite;
-
-7.
-
-ordinanza del 13 gennaio 199922 sulla dichiarazione;
-
-8.
-
-ordinanza del 2 dicembre 198523 concernente l’assegnazione di sussidi per la
-lotta contro le malattie;
-
-9.
-
-ordinanza del 17 giugno 197424 concernente il trasporto e la sepoltura di cadaveri presentanti pericolo di contagio, come anche il trasporto di cadaveri
-in provenienza dall’estero e a destinazione di quest’ultimo.
-
-Art. 108
-
-Disposizioni transitorie
-
-1 I medici cantonali che esercitavano il loro mandato secondo il diritto anteriore
-
-rimangono autorizzati a esercitare tale mandato.
-2 Le precedenti autorizzazioni a eseguire vaccinazioni contro la febbre gialla riman-
-
-gono valide fino alla scadenza, tuttavia al massimo due anni dall’entrata in vigore
-della presente ordinanza.
-
-16
-17
-18
-19
-20
-21
-22
-23
-24
-
-32
-
-[RU 2002 3902]
-[RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
-[RU 1974 1103, 2003 4837]
-[RU 2005 6643]
-[RU 2003 4839, 2009 2805]
-[RU 1976 2820]
-[RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
-[RU 1985 1997, 1986 326, 2006 4705 n. II 83]
-[RU 1974 1106, 1991 370 all. n. 12]
-
-818.101.1
-
-O sulle epidemie
-
-Art. 109
-
-Entrata in vigore
+###### Art. 109 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2016.
 
-33
-
-818.101.1
-
-34
-
-Lotta contro le malattie
+[^1]: RS 818.101
+[^2]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^3]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^4]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^5]: Nuovo testo giusta il n. III 2 dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^6]: RS 811.11
+[^7]: RS 0.818.103
+[^8]: RS 0.818.103
+[^9]: RS 0.818.103
+[^10]: RS 0.818.103
+[^11]: RS 0.818.61
+[^12]: RS 811.11
+[^13]: RS 510.911
+[^14]: Introdotta dal n. III dell’O del 18 nov. 2020, in vigore dal 19 nov. 2020 al 30 giu. 2022 (RU 2020 4733).
+[^15]: RS 818.101.25
+[^16]: RS 235.11
+[^17]: RS 0.818.103
+[^18]: [RU 2002 3902]
+[^19]: [RU 2005 2137, 2007 2941, 2011 5227 n. I 2.9]
+[^20]: [RU 1974 1103, 2003 4837]
+[^21]: [RU 2005 6643]
+[^22]: [RU 2003 4839, 2009 2805]
+[^23]: [RU 1976 2820]
+[^24]: [RU 1999 1092, 2001 3294 n. II 12, 2003 4841, 2013 3041 n. I 10]
+[^25]: [RU 1985 1997, 1986 326, 2006 4705 n. II 83]
+[^26]: [RU 1974 1106, 1991 370 all. n. 12]
