@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.010720.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-11-13"
-source: "https://www.lexfind.ch/tolv/191950/fr"
+version: "2020-11-19"
+source: "https://www.lexfind.ch/tolv/192080/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32721"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 13.11.2020 (Actuelle)
-Document généré le : 13.11.2020
+Entrée en vigueur dès le 19.11.2020 jusqu'au 30.11.2020 (Actuelle)
+Document généré le : 28.11.2020
 
 ARRÊTÉ
 818.00.010720.1
@@ -47,11 +47,6 @@ Grandes manifestations 1, 2
 1 Les manifestations publiques de plus de 1'000 personnes sont interdites sur l'ensemble du territoire
 
 vaudois.
-
-3
-1
-2
-
 a.
 
 ...
@@ -64,13 +59,18 @@ c.
 
 ...
 
+2 ...
+
+3
+1
+2
+
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
 Modifié par le arrêté du 14.09.2020 entré en vigueur le 01.10.2020
 Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
 
 1
 
-2 ...
 3 ...
 4 ...
 5 ...
@@ -120,14 +120,6 @@ du sport et le Département de la santé et de l'action sociale sont compétents
 directives, les mesures nécessaires pour empêcher la propagation de maladies transmissibles au sein
 de la population ou dans certains groupes de personnes, conformément à l'article 40 LEp.
 
-2
-3
-
-Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-
-2
-
 Art. 4a
 
 Manifestations 3, 4
@@ -137,6 +129,16 @@ Manifestations 3, 4
 interdites.
 
 2 Sont exceptées :
+
+2
+3
+4
+
+Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+
+2
 
 a.
 
@@ -211,15 +213,6 @@ Réunions professionnelles et audiences 3
 1 Les réunions professionnelles et les audiences des tribunaux et autres autorités sont autorisées
 
 jusqu'à 30 personnes moyennant :
-
-3
-4
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-
-3
-
 a.
 
 le port du masque obligatoire;
@@ -235,6 +228,11 @@ l'aération régulière des locaux.
 2 Les réunions professionnelles doivent néanmoins dans toute la mesure du possible avoir lieu par
 
 visioconférence.
+3
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+
+3
 
 3 Sont considérées comme réunions professionnelles celles qui s'inscrivent dans le cadre ordinaire du
 
@@ -247,16 +245,27 @@ la tenue de la réunion en présentiel est indispensable à l'activité de l'ent
 
 Art. 4c
 
-pratique du sport 3, 4
+Pratique du sport 3, 4, 5
 
 1 Les enfants jusqu'à 16 ans peuvent pratiquer le sport librement. Les compétitions sont interdites. Les
 
-enfants entre 12 et 16 ans doivent porter le masque pour pratiquer le sport en salle.
-2 Concernant le sport amateur pour les plus de 16 ans :
+enfants entre 12 et 16 ans doivent porter le masque pour pratiquer le sport collectif en salle.
+2 Concernant le sport amateur dès 16 ans :
 
 a.
 
-le sport individuel est autorisé;
+La pratique du sport individuel est autorisée. A l'intérieur, cette pratique est soumise aux conditions
+suivantes :
+1.
+
+l'espace doit être aménagé de telle sorte que chaque personne dispose d'une surface d'au
+moins 15 mètres carrés pour son usage exclusif, ou de 4 mètre carrés s'il s'agit d'un sport qui
+n'implique pas un effort physique important et si les personnes présentes ne quittent pas la
+place qui leur est attribuée;
+
+2.
+
+les vestiaires et les douches sont fermés.
 
 b.
 
@@ -294,23 +303,25 @@ compétitions doivent se dérouler à huis clos.
 cas par cas d'autres pratiques sportives. Il consulte préalablement la Cheffe du Département de la
 santé et de l'action sociale.
 
+3
+4
+5
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+
+4
+
 Art. 4d
 
 Rassemblements dans l'espace public 3
 
 1 Les rassemblements de plus de cinq personnes dans l'espace public sont interdits.
 
-3
-4
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-
-4
-
 Art. 4e
 
-Établissements publics 3, 4
+Établissements publics 3, 4, 5
 
 1 Doivent être fermés les établissements accessibles au publics suivants :
 
@@ -350,8 +361,8 @@ les théâtres;
 
 i.
 
-les fitness, piscines, saunas et établissements similaires, hormis dans les hôtels pour les clients qui
-y séjournent effectivement;
+les piscines, saunas et établissements similaires, hormis dans les hôtels pour les clients qui y
+séjournent effectivement;
 
 j.
 
@@ -366,6 +377,7 @@ la prostitution.
 
 3
 4
+5
 
 a.
 
@@ -395,17 +407,18 @@ espaces de restauration, qui doivent être fermés;
 
 g.
 
-les centres sportifs, pour les activités des enfants de moins de 16 ans et des sportifs de haut niveau;
-
-h.
-
-les manèges pour la pratique équestre, mais ils ne peuvent accueillir plus de deux personnes à la
-fois.
+les centres sportifs et fitness, pour les activités des enfants de moins de 16 ans, la pratique du sport
+individuel et les sportifs de haut niveau;
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
 Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
 
 5
+
+h.
+
+...
 
 Art. 4f
 
@@ -510,6 +523,33 @@ Télétravail 3
 
 télétravail est imposé partout où cela est possible.
 
+Art. 4j
+
+Activités culturelles professionnelles 5
+
+1 Les répétitions en groupes d'au maximum 30 personnes dans le domaine professionnel du spectacle
+
+sont autorisées moyennant le respect des normes d'hygiène et pour autant que :
+a.
+
+les participants portent un masque et respectent la distance sociale ;
+
+b.
+
+chaque personne dispose d'un espace d'au moins 4 mètres carrés pour son usage exclusif, ou d'une
+surface d'au moins 15 mètres carrés en cas d'activité physique importante ou si les personnes
+quittent la place qui leur est attribuée ;
+
+c.
+
+le local de répétition dispose d'une aération efficace.
+
+2 L'organisation de répétitions impliquant des chanteurs (chœurs ou solistes) n'est admise que si le
+
+plan de protection prévoit des mesures de protection spécifiques.
+
+3 Les organisateurs doivent tenir une liste des personnes présentes.
+
 Art. 5
 
 Surveillance et sanctions 2
@@ -541,6 +581,16 @@ Validité des permis de construire
 sur l'aménagement du territoire et les constructions qui viennent à échéance entre le 1er avril et le 30
 novembre 2020 sont automatiquement prolongés jusqu'à cette dernière date.
 
+3
+5
+2
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
+
+7
+
 Art. 8
 
 Visites dans les établissements sanitaires
@@ -565,15 +615,6 @@ Entrée en vigueur et validité
 
 1 Le présent arrêté entre en vigueur le 22 juin 2020.
 2 Il demeure valable tant que l'ordonnance COVID-19 situation particulière l'est également.
-
-3
-2
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
-
-7
-
 3 L'article 7 est valable jusqu'à l'entrée en vigueur du décret sur la prolongation de la validité des permis
 
 de construire en raison de la pandémie de COVID-19.
