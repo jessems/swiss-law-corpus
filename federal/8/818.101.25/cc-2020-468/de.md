@@ -4,388 +4,231 @@ sr: "818.101.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/468"
 title: "Verordnung vom 24. Juni 2020 über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2 (VPTS)"
 lang: "de"
-version: "2020-06-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20200625/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-468-20200625-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/468/20201119/de/xml/fedlex-data-admin-ch-eli-cc-2020-468-20201119-de-xml-1.xml"
+format: "akn"
 ---
 
 818.101.25
-Verordnung
-über das Proximity-Tracing-System für das Coronavirus
-Sars-CoV-2
+
+Verordnung <br>über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2
+
 (VPTS)
-vom 24. Juni 2020 (Stand am 25. Juni 2020)
+
+vom 24. Juni 2020 (Stand am 19. November 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 60a Absatz 7 des Epidemiengesetzes vom 28. September 20121
-(EpG),
+
+gestützt auf Artikel 60*a* Absatz 7 des Epidemiengesetzes vom 28. September 2012[^1] (EpG),
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+Diese Verordnung regelt die Einzelheiten der Organisation, des Betriebs und der Datenbearbeitung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 nach Artikel 60*a* EpG (PT-System).
 
-Diese Verordnung regelt die Einzelheiten der Organisation, des Betriebs und der
-Datenbearbeitung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2
-nach Artikel 60a EpG (PT-System).
-Art. 2
+###### Art. 2 Aufbau
 
-Aufbau
+<sup>1</sup>
 
-1 Das PT-System umfasst folgende Komponenten:
+Das PT-System umfasst folgende Komponenten:
 
-a.
+- a. ein System zur Verwaltung von Annäherungsdaten (VA-System), bestehend aus einer Software, die von den teilnehmenden Personen auf ihren Mobiltelefonen installiert wird (SwissCovid-App), und einem Backend (VA-Backend);
+- b. ein System zur Verwaltung von Codes zur Freischaltung der Benachrichtigungen (Codeverwaltungssystem), bestehend aus einem webbasierten Frontend und einem Backend.
+- [tab] <sup>2</sup> Das VA-Backend und das Codeverwaltungssystem werden als zentrale Server vom Bundesamt für Gesundheit (BAG) betrieben.
 
-ein System zur Verwaltung von Annäherungsdaten (VA-System), bestehend
-aus einer Software, die von den teilnehmenden Personen auf ihren Mobiltelefonen installiert wird (SwissCovid-App), und einem Backend (VABackend);
+###### Art. 3 Freiwilligkeit
 
-b.
+<sup>1</sup> Die Installation und der Einsatz der SwissCovid-App sind freiwillig.
 
-ein System zur Verwaltung von Codes zur Freischaltung der Benachrichtigungen (Codeverwaltungssystem), bestehend aus einem webbasierten Frontend und einem Backend.
+<sup>2</sup> Die Benachrichtigung der teilnehmenden Personen, die potenziell dem Coronavirus ausgesetzt waren, erfolgt nur mit der ausdrücklichen Einwilligung der infizierten Person.
 
-2 Das VA-Backend und das Codeverwaltungssystem werden als zentrale Server vom
-
-Bundesamt für Gesundheit (BAG) betrieben.
-Art. 3
-
-Freiwilligkeit
-
-1 Die Installation und der Einsatz der SwissCovid-App sind freiwillig.
-2 Die Benachrichtigung der teilnehmenden Personen, die potenziell dem Coronavirus ausgesetzt waren, erfolgt nur mit der ausdrücklichen Einwilligung der infizierten
-Person.
-
-AS 2020 2553
-1
-SR 818.101
-
-1
-
-818.101.25
-Art. 4
-
-Krankheitsbekämpfung
-
-Verantwortliches Bundesorgan
+###### Art. 4 Verantwortliches Bundesorgan
 
 Das BAG ist für alle Komponenten des PT-Systems das datenschutzrechtlich verantwortliche Bundesorgan.
-Art. 5
 
-Funktionsweise im Grundbetrieb
+###### Art. 5 Funktionsweise im Grundbetrieb
 
-1 Das VA-Backend stellt im Grundbetrieb den SwissCovid-Apps seinen Inhalt im
+<sup>1</sup>
 
-Abrufverfahren zur Verfügung. Dieser besteht aus einer Liste mit folgenden Daten:
-a.
+Das VA-Backend stellt im Grundbetrieb den SwissCovid-Apps seinen Inhalt im Abrufverfahren zur Verfügung. Dieser besteht aus einer Liste mit folgenden Daten:
 
-den privaten Schlüsseln der infizierten teilnehmenden Personen, die in dem
-Zeitraum aktuell waren, in dem andere teilnehmende Personen potenziell
-dem Coronavirus ausgesetzt waren (relevanter Zeitraum);
+- a. den privaten Schlüsseln der infizierten teilnehmenden Personen, die in dem Zeitraum aktuell waren, in dem andere teilnehmende Personen potenziell dem Coronavirus ausgesetzt waren (relevanter Zeitraum);
+- b. dem Datum jedes Schlüssels.
 
-b.
+<sup>2</sup>
 
-dem Datum jedes Schlüssels.
+Die SwissCovid-App erfüllt unter Verwendung einer Schnittstelle zum Betriebssystem des Mobiltelefons folgende Funktionen:
 
-2 Die SwissCovid-App erfüllt unter Verwendung einer Schnittstelle zum Betriebs-
+- a. Sie generiert mindestens jeden Tag einen neuen privaten Schlüssel, der keine Rückschlüsse auf die SwissCovid-App, das Mobiltelefon und die teilnehmende Person ermöglicht.
+- b. Sie tauscht einen mindestens halbstündlich wechselnden Identifizierungscode mit allen kompatiblen Apps innerhalb der Reichweite von Bluetooth aus; der Identifizierungscode wird aus dem aktuellen privaten Schlüssel abgeleitet, kann aber nicht auf diesen Schlüssel zurückgeführt werden und ermöglicht keine Rückschlüsse auf die SwissCovid-App, das Mobiltelefon und die teilnehmende Person.
+- c. Die SwissCovid-App speichert die empfangenen Identifizierungscodes, die Signalstärke, das Datum und die geschätzte Dauer der Annäherung*.*
+- d. Sie ruft vom VA-Backend periodisch die Liste der privaten Schlüssel der infizierten teilnehmenden Personen ab und prüft, ob ihre lokal gespeicherten Identifizierungscodes mit einem privaten Schlüssel der Liste generiert wurden.
+- e.[^2] Stellt sie fest, dass mindestens ein lokal gespeicherter Identifizierungscode mit einem privaten Schlüssel der Liste generiert wurde, und sind die Annäherungsbedingungen nach dem Anhang Ziffer 1 erfüllt, so gibt die App die Benachrichtigung aus; der Abstand der Annäherung wird anhand der Stärke der empfangenen Signale geschätzt.
 
-system des Mobiltelefons folgende Funktionen:
-a.
+<sup>3</sup> Die über die Schnittstelle genutzten Funktionen der Betriebssysteme müssen die Vorgaben von Artikel 60*a* EpG und dieser Verordnung erfüllen; davon ausgenommen ist die Regelung betreffend den Quellcode nach Artikel 60*a* Absatz 5 Buchstabe e EpG. Das BAG vergewissert sich, dass diese Vorgaben eingehalten werden, insbesondere indem es entsprechende Zusicherungen einholt.
 
-Sie generiert mindestens jeden Tag einen neuen privaten Schlüssel, der keine
-Rückschlüsse auf die SwissCovid-App, das Mobiltelefon und die teilnehmende Person ermöglicht.
+<sup>4</sup> ...[^3]
 
-b.
+###### Art. 6 Funktionsweise nach einer Infektion
 
-Sie tauscht einen mindestens halbstündlich wechselnden Identifizierungscode mit allen kompatiblen Apps innerhalb der Reichweite von Bluetooth
-aus; der Identifizierungscode wird aus dem aktuellen privaten Schlüssel abgeleitet, kann aber nicht auf diesen Schlüssel zurückgeführt werden und ermöglicht keine Rückschlüsse auf die SwissCovid-App, das Mobiltelefon und
-die teilnehmende Person.
+<sup>1</sup> Ist eine Infektion nachgewiesen, so kann eine berechtigte Stelle mit der Einwilligung der infizierten Person beim Codeverwaltungssystem einen einmaligen und zeitlich begrenzt gültigen Freischaltcode anfordern; dabei übermittelt sie dem Codeverwaltungssystem das Datum des Auftretens der ersten Symptome oder, falls die infizierte Person keine Symptome zeigt, das Testdatum.[^4]
 
-c.
+<sup>2</sup> Die berechtigte Stelle gibt den Freischaltcode der infizierten Person bekannt.[^5] Diese kann den Freischaltcode in ihre SwissCovid-App eingeben.
 
-Die SwissCovid-App speichert die empfangenen Identifizierungscodes, die
-Signalstärke, das Datum und die geschätzte Dauer der Annäherung.
+<sup>3</sup> Das Codeverwaltungs-Backend bestätigt gegenüber der SwissCovid-App die Gültigkeit des eingegebenen Codes. Vom erfassten Datum zieht es die Anzahl Tage nach dem Anhang Ziffer 2 ab.[^6] Das resultierende Datum gilt als Beginn des relevanten Zeitraums. Das Codeverwaltungs-Backend übermittelt dieses Datum der SwissCovid-App der infizierten Person.
 
-d.
+<sup>4</sup> Die SwissCovid-App der infizierten Person übermittelt dem VA-Backend die privaten Schlüssel, die im relevanten Zeitraum aktuell waren, mit dem jeweiligen Datum.
 
-Sie ruft vom VA-Backend periodisch die Liste der privaten Schlüssel der
-infizierten teilnehmenden Personen ab und prüft, ob ihre lokal gespeicherten
-Identifizierungscodes mit einem privaten Schlüssel der Liste generiert wurden.
+<sup>5</sup> Das VA-Backend setzt die erhaltenen privaten Schlüssel mit ihrem jeweiligen Datum auf seine Liste.
 
-e.
+<sup>6</sup> Die SwissCovid-App erzeugt nach der Übermittlung der privaten Schlüssel einen neuen privaten Schlüssel. Von diesem kann nicht auf frühere private Schlüssel zurückgeschlossen werden.
 
-Stellt sie fest, dass mindestens ein lokal gespeicherter Identifizierungscode
-mit einem privaten Schlüssel der Liste generiert wurde, und sind die Annäherungsbedingungen nach dem Anhang erfüllt, so gibt die App die Benachrichtigung aus; der Abstand der Annäherung wird anhand der Stärke der
-empfangenen Signale geschätzt.
+###### Art. 7 Inhalt der Benachrichtigung
 
-3 Die über die Schnittstelle genutzten Funktionen der Betriebssysteme müssen die
+<sup>1</sup>
 
-Vorgaben von Artikel 60a EpG und dieser Verordnung erfüllen; davon ausgenommen ist die Regelung betreffend den Quellcode nach Artikel 60a Absatz 5 Buchstabe e EpG. Das BAG vergewissert sich, dass diese Vorgaben eingehalten werden,
-insbesondere indem es entsprechende Zusicherungen einholt.
-4 Das Eidgenössische Departement des Innern (EDI) führt den Anhang entsprechend
+Die Benachrichtigung umfasst:
 
-dem aktuellen Stand der Wissenschaften nach.
+- a. die Information, dass die teilnehmende Person potenziell dem Coronavirus ausgesetzt war;
+- b.[^7] die Angabe, an welchen Tagen dies der Fall war;
+- c. den Hinweis, dass das BAG eine Infoline zur kostenlosen Beratung betreibt;
+- d. Verhaltensempfehlungen des BAG.
 
-2
+<sup>2</sup> Das PT-System erteilt den teilnehmenden Personen keine Anweisungen.
 
-Proximity-Tracing-System für das Coronavirus Sars-CoV-2. V
+###### Art. 8 Inhalt des Codeverwaltungssystems
 
-Art. 6
+<sup>1</sup>
 
-818.101.25
+Das Codeverwaltungssystem enthält folgende Daten:
 
-Funktionsweise nach einer Infektion
+- a. die Freischaltcodes;
+- b. das Datum, an dem die ersten Symptome aufgetreten sind, oder, falls die infizierte Person keine Symptome zeigt, das Testdatum;
+- c. den Zeitpunkt der Vernichtung der Daten nach den Buchstaben a und b.
 
-1 Ist eine Infektion nachgewiesen, so generiert die zugriffsberechtigte Fachperson im
+<sup>2</sup> Diese Daten lassen keine Rückschlüsse auf die teilnehmenden Personen zu.
 
-Codeverwaltungssystem einen einmaligen und zeitlich begrenzt gültigen Freischaltcode. Zusätzlich erfasst sie im Codeverwaltungssystem das Datum des Auftretens
-der ersten Symptome oder, falls die infizierte Person keine Symptome zeigt, das
-Testdatum.
-2 Die Fachperson gibt den Freischaltcode der infizierten Person bekannt. Diese kann
+###### Art. 8a[^8] Art des Zugriffs auf das Codeverwaltungssystem
 
-den Freischaltcode in ihre SwissCovid-App eingeben.
-3 Das
+Der Zugriff auf das Codeverwaltungssystem kann erfolgen über:
 
-Codeverwaltungs-Backend bestätigt gegenüber der SwissCovid-App die
-Gültigkeit des eingegebenen Codes. Vom Datum, das die Fachperson eingegeben
-hat, zieht es zwei Tage ab. Das resultierende Datum gilt als Beginn des relevanten
-Zeitraums. Das Codeverwaltungs-Backend übermittelt dieses Datum der SwissCovid-App der infizierten Person.
+- a. eine Fachperson der berechtigten Stelle über das Frontend; oder
+- b. eine Schnittstelle zwischen dem Codeverwaltungssystem und einem System der berechtigten Stelle.
 
-4 Die
+###### Art. 9 Zugriff auf das Codeverwaltungssystem über das Frontend[^9]
 
-SwissCovid-App der infizierten Person übermittelt dem VA-Backend die
-privaten Schlüssel, die im relevanten Zeitraum aktuell waren, mit dem jeweiligen
-Datum.
+<sup>1</sup>
 
-5 Das VA-Backend setzt die erhaltenen privaten Schlüssel mit ihrem jeweiligen
+Den Freischaltcode können folgende Personen, die für die jeweilige berechtigte Stelle handeln, über das Frontend anfordern:[^10]
 
-Datum auf seine Liste.
-6 Die SwissCovid-App erzeugt nach der Übermittlung der privaten Schlüssel einen
+- a. Kantonsärztinnen und Kantonsärzte;
+- b. der Oberfeldarzt der Armee;
+- c. andere Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste oder des militärärztlichen Dienstes der Armee;
+- d. die von den kantonsärztlichen Diensten oder vom militärärztlichen Dienst der Armee beauftragten Dritten;
+- e.[^11] Mitarbeiterinnen und Mitarbeiter von Arztpraxen;
+- f.[^12] Mitarbeiterinnen und Mitarbeiter von Laboratorien mit einer Bewilligung nach Artikel 16 EpG;
+- g.[^13] Mitarbeiterinnen und Mitarbeiter von Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b der Covid-19-Verordnung 3 vom 19. Juni 2020[^14];
+- h.[^15] Mitarbeiterinnen und Mitarbeiter der Infoline nach Artikel 7 Absatz 1 Buchstabe c.
 
-neuen privaten Schlüssel. Von diesem kann nicht auf frühere private Schlüssel
-zurückgeschlossen werden.
-Art. 7
+<sup>2</sup> Die Anmeldung im Codeverwaltungssystem erfolgt über das zentrale Zugriffs- und Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 2016[^16] über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes sind anwendbar.
 
-Inhalt der Benachrichtigung
+<sup>3</sup> Das BAG erteilt und verwaltet die Zugriffsrechte für das Codeverwaltungssystem. Es kann die Kantonsärztinnen und Kantonsärzte sowie den Oberfeldarzt der Armee oder einzelne ihrer Hilfspersonen dazu berechtigen, die Zugriffsrechte an Hilfspersonen zu vergeben.
 
-1 Die Benachrichtigung umfasst:
+###### Art. 9a[^17] Zugriff auf das Codeverwaltungssystem über die Schnittstelle
 
-a.
+Das BAG ermöglicht den berechtigten Stellen nach Artikel 9 Absatz 1, ihr System über die Schnittstelle an das Codeverwaltungssystem anzuschliessen, sofern das betreffende System ein angemessenes Sicherheitsniveau aufweist.
 
-die Information, dass die teilnehmende Person potenziell dem Coronavirus
-ausgesetzt war;
+###### Art. 10 Leistungen Dritter
 
-b.
+<sup>1</sup> Das BAG kann Dritte beauftragen, den SwissCovid-Apps die Liste der für die Benachrichtigungen erforderlichen Daten im Abrufverfahren zur Verfügung zu stellen.
 
-die Angabe, an welchem Tag dies zum letzten Mal der Fall war;
+<sup>2</sup> Es kann die Vergabe der Zugriffsberechtigungen auf das Codeverwaltungssystem an Dritte übertragen. Der beauftragte Dritte muss Gewähr für eine zuverlässige und rechtlich korrekte Überprüfung der Berechtigung der Fachpersonen bieten.
 
-c.
+<sup>3</sup> Die Dritten müssen vertraglich verpflichtet sein, die Vorgaben nach Artikel 60*a* EpG und dieser Verordnung einzuhalten; davon ausgenommen ist die Regelung betreffend den Quellcode nach Artikel 60*a* Absatz 5 Buchstabe e EpG. Das BAG kontrolliert die Einhaltung der Vorgaben.
 
-den Hinweis, dass das BAG eine Infoline zur kostenlosen Beratung betreibt;
+###### Art. 11 Protokoll über Zugriffe
 
-d.
+<sup>1</sup> Auf die Speicherung und die Auswertung der Protokolle über die Zugriffe auf das VA-Backend und das Codeverwaltungssystem sowie die Liste nach Artikel 10 Absatz 1 sind die Artikel 57*i*–57*q* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^18] und die Verordnung vom 22. Februar 2012[^19] über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, anwendbar.
 
-Verhaltensempfehlungen des BAG.
+<sup>2</sup> Über diese Protokolle und die Aufzeichnung von Annäherungen hinaus zeichnet das PT-System keine Protokolle von Aktivitäten des Frontends des Codeverwaltungssystems und der SwissCovid-Apps auf.
 
-2 Das PT-System erteilt den teilnehmenden Personen keine Anweisungen.
+###### Art. 12 Bekanntgabe zu Statistikzwecken
 
-Art. 8
+Das BAG stellt dem Bundesamt für Statistik (BFS) periodisch den aktuellen Bestand der in den beiden Backends vorhandenen Daten in vollständig anonymisierter Form für statistische Auswertungen zur Verfügung.
 
-Inhalt des Codeverwaltungssystems
+###### Art. 13 Vernichtung der Daten
 
-1 Das Codeverwaltungssystem enthält folgende Daten:
+<sup>1</sup> Die Daten des VA-Systems werden sowohl auf den Mobiltelefonen als auch im VA-Backend 14 Tage nach ihrer Erfassung vernichtet.
 
-a.
+<sup>2</sup> Die Daten des Codeverwaltungssystems werden 24 Stunden nach ihrer Erfassung vernichtet.
 
-die Freischaltcodes;
+<sup>3</sup> Die Protokolldaten von nach Artikel 10 Absatz 1 beauftragten Dritten werden 7 Tage nach ihrer Erfassung vernichtet.
 
-b.
+<sup>4</sup> Im Übrigen richtet sich die Vernichtung der Protokolldaten nach Artikel 4 Absatz 1 Buchstabe b der Verordnung vom 22. Februar 2012[^20] über die Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen.
 
-das Datum, an dem die ersten Symptome aufgetreten sind, oder, falls die infizierte Person keine Symptome zeigt, das Testdatum;
+<sup>5</sup> Die dem BFS zur Verfügung gestellten Daten werden ebenfalls gemäss diesem Artikel vernichtet.
 
-c.
+###### Art. 14 Überprüfung des Quellcodes
 
-den Zeitpunkt der Vernichtung der Daten nach den Buchstaben a und b.
+<sup>1</sup> Das BAG veröffentlicht die Daten, die dazu dienen, zu überprüfen, ob die maschinenlesbaren Programme aller Komponenten des PT-Systems aus dem veröffentlichten Quellcode erstellt worden sind.
 
-2 Diese Daten lassen keine Rückschlüsse auf die teilnehmenden Personen zu.
+<sup>2</sup> Es nimmt die Überprüfung auch selber vor.
 
-3
+###### Art. 15 Deaktivierung der SwissCovid-App und Berichterstattung
 
-818.101.25
-Art. 9
+<sup>1</sup> Beim Ausserkrafttreten dieser Verordnung deaktiviert das BAG die SwissCovid-App und fordert die teilnehmenden Personen auf, die SwissCovid-App auf dem Mobiltelefon zu deinstallieren.
 
-Krankheitsbekämpfung
+<sup>2</sup> Bis spätestens sechs Monate nach dem Ausserkrafttreten erstattet das BAG dem Bundesrat Bericht.
 
-Zugriffsberechtigungen auf das Codeverwaltungssystem
+###### Art. 16 Aufhebung eines anderen Erlasses
 
-1 Den Freischaltcode können folgende Personen ausgeben:
+Die Covid-19-Verordnung Pilotversuch Proximity-Tracing vom 13. Mai 2020[^21] wird aufgehoben.
 
-a.
+###### Art. 16a[^22] Nachführung des Anhangs
 
-Kantonsärztinnen und Kantonsärzte;
+Das Eidgenössische Departement des Innern (EDI) führt den Anhang zu dieser Verordnung entsprechend dem aktuellen Stand der Wissenschaften nach.
 
-b.
+###### Art. 17 Inkrafttreten und Geltungsdauer
 
-der Oberfeldarzt der Armee;
-
-c.
-
-andere Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste oder
-des militärärztlichen Dienstes der Armee;
-
-d.
-
-die von den kantonsärztlichen Diensten oder vom militärärztlichen Dienst
-der Armee beauftragten Dritten;
-
-e.
-
-die behandelnde Ärztin oder der behandelnde Arzt und deren Hilfspersonen.
-
-2 Die Anmeldung im Codeverwaltungssystem erfolgt über das zentrale Zugriffs- und
-
-Berechtigungssystem der Bundesverwaltung für Webapplikationen. Die Bestimmungen der Verordnung vom 19. Oktober 20162 über IdentitätsverwaltungsSysteme und Verzeichnisdienste des Bundes sind anwendbar.
-3 Das BAG erteilt und verwaltet die Zugriffsrechte für das Codeverwaltungssystem.
-
-Es kann die Kantonsärztinnen und Kantonsärzte sowie den Oberfeldarzt der Armee
-oder einzelne ihrer Hilfspersonen dazu berechtigen, die Zugriffsrechte an Hilfspersonen zu vergeben.
-Art. 10
-
-Leistungen Dritter
-
-1 Das BAG kann Dritte beauftragen, den SwissCovid-Apps die Liste der für die
-
-Benachrichtigungen erforderlichen Daten im Abrufverfahren zur Verfügung zu
-stellen.
-2 Es kann die Vergabe der Zugriffsberechtigungen auf das Codeverwaltungssystem
-an Dritte übertragen. Der beauftragte Dritte muss Gewähr für eine zuverlässige und
-rechtlich korrekte Überprüfung der Berechtigung der Fachpersonen bieten.
-3 Die
-
-Dritten müssen vertraglich verpflichtet sein, die Vorgaben nach Artikel 60a EpG und dieser Verordnung einzuhalten; davon ausgenommen ist die Regelung betreffend den Quellcode nach Artikel 60a Absatz 5 Buchstabe e EpG. Das
-BAG kontrolliert die Einhaltung der Vorgaben.
-Art. 11
-
-Protokoll über Zugriffe
-
-1 Auf die Speicherung und die Auswertung der Protokolle über die Zugriffe auf das
-
-VA-Backend und das Codeverwaltungssystem sowie die Liste nach Artikel 10
-Absatz 1 sind die Artikel 57i–57q des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19973 und die Verordnung vom 22. Februar 20124 über die
-Bearbeitung von Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes anfallen, anwendbar.
-
-2
-3
-4
-
-4
-
-SR 172.010.59
-SR 172.010
-SR 172.010.442
-
-Proximity-Tracing-System für das Coronavirus Sars-CoV-2. V
-
-818.101.25
-
-2 Über diese Protokolle und die Aufzeichnung von Annäherungen hinaus zeichnet
-
-das PT-System keine Protokolle von Aktivitäten des Frontends des Codeverwaltungssystems und der SwissCovid-Apps auf.
-Art. 12
-
-Bekanntgabe zu Statistikzwecken
-
-Das BAG stellt dem Bundesamt für Statistik (BFS) periodisch den aktuellen Bestand
-der in den beiden Backends vorhandenen Daten in vollständig anonymisierter Form
-für statistische Auswertungen zur Verfügung.
-Art. 13
-
-Vernichtung der Daten
-
-1 Die Daten des VA-Systems werden sowohl auf den Mobiltelefonen als auch im
-
-VA-Backend 14 Tage nach ihrer Erfassung vernichtet.
-2 Die Daten des Codeverwaltungssystems werden 24 Stunden nach ihrer Erfassung
-vernichtet.
-3 Die Protokolldaten von nach Artikel 10 Absatz 1 beauftragten Dritten werden 7
-Tage nach ihrer Erfassung vernichtet.
-4 Im Übrigen richtet sich die Vernichtung der Protokolldaten nach Artikel 4 Ab-
-
-satz 1 Buchstabe b der Verordnung vom 22. Februar 20125 über die Bearbeitung von
-Personendaten, die bei der Nutzung der elektronischen Infrastruktur des Bundes
-anfallen.
-5 Die dem BFS zur Verfügung gestellten Daten werden ebenfalls gemäss diesem
-
-Artikel vernichtet.
-Art. 14
-
-Überprüfung des Quellcodes
-
-1 Das BAG veröffentlicht die Daten, die dazu dienen, zu überprüfen, ob die maschi-
-
-nenlesbaren Programme aller Komponenten des PT-Systems aus dem veröffentlichten Quellcode erstellt worden sind.
-2 Es nimmt die Überprüfung auch selber vor.
-
-Art. 15
-
-Deaktivierung der SwissCovid-App und Berichterstattung
-
-1 Beim Ausserkrafttreten dieser Verordnung deaktiviert das BAG die SwissCovid-
-
-App und fordert die teilnehmenden Personen auf, die SwissCovid-App auf dem
-Mobiltelefon zu deinstallieren.
-2 Bis spätestens sechs Monate nach dem Ausserkrafttreten erstattet das BAG dem
-Bundesrat Bericht.
-
-5
-
-SR 172.010.442
-
-5
-
-818.101.25
-Art. 16
-
-Krankheitsbekämpfung
-
-Aufhebung eines anderen Erlasses
-
-Die Covid-19-Verordnung Pilotversuch Proximity-Tracing vom 13. Mai 20206 wird
-aufgehoben.
-Art. 17
-
-Inkrafttreten und Geltungsdauer
-
-Diese Verordnung tritt am 25. Juni 2020 um 00.00 Uhr in Kraft und gilt bis zum
-30. Juni 2022.
-
-6
-
-6
-
-[AS 2020 1589]
-
-818.101.25
-
-Proximity-Tracing-System für das Coronavirus Sars-CoV-2. V
+Diese Verordnung tritt am 25. Juni 2020 um 00.00 Uhr in Kraft und gilt bis zum 30. Juni 2022.
 
 Anhang
-(Art. 5 Abs. 2 Bst. e und 4)
 
-Epidemiologische Annäherungsbedingungen
-Die epidemiologischen Annäherungsbedingungen sind erfüllt, wenn die folgenden
-Voraussetzungen erfüllt sind:
-a.
+(Art. 5 Abs. 2 Bst. e und 6 Abs. 3)
 
-Es bestand zu mindestens einem Mobiltelefon einer infizierten teilnehmenden Person eine räumliche Annäherung von 1,5 Metern oder weniger.
+# Epidemiologische Annäherungsbedingungen und relevanter Zeitraum
 
-b.
+## 1. Epidemiologische Annäherungsbedingungen
 
-Die Summe der Dauer aller Annäherungen nach Buchstabe a innerhalb eines
-Tages erreicht oder übersteigt fünfzehn Minuten.
+Die epidemiologischen Annäherungsbedingungen sind erfüllt, wenn die folgenden Voraussetzungen erfüllt sind:
 
-7
+- a. Es bestand zu mindestens einem Mobiltelefon einer infizierten teilnehmenden Person eine räumliche Annäherung von 1,5 Metern oder weniger.
+- b. Die Summe der Dauer aller Annäherungen nach Buchstabe a innerhalb eines Tages erreicht oder übersteigt 15 Minuten.
 
-818.101.25
+## 2. Beginn des epidemiologisch relevanten Zeitraums
 
-8
+Anzahl abzuziehender Tage: zwei.
 
-Krankheitsbekämpfung
+[^1]: SR 818.101
+[^2]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^3]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 19. Nov. 2020 (AS 2020 4733).
+[^4]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^5]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^6]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^7]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^8]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^9]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^10]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^11]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^12]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^13]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^14]: SR 818.101.24
+[^15]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^16]: SR 172.010.59
+[^17]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
+[^18]: SR 172.010
+[^19]: SR 172.010.442
+[^20]: SR 172.010.442
+[^21]: [AS 2020 1589]
+[^22]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 19. Nov. 2020 (AS 2020 4733).
