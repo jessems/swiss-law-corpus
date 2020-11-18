@@ -5,2458 +5,1136 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20190301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-298-20190301-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-11-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20201119/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20201119-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Bekämpfung übertragbarer Krankheiten
-des Menschen
-
 818.101.1
+
+Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
-vom 29. April 2015 (Stand am 1. März 2019)
+
+vom 29. April 2015 (Stand am 19. November 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf das Epidemiengesetz vom 28. September 20121 (EpG),
+
+gestützt auf das Epidemiengesetz vom 28. September 2012[^1] (EpG),
+
 verordnet:
 
-1. Kapitel: Begriffe und Notfallpläne
-Art. 1
+# 1. Kapitel: Begriffe und Notfallpläne
 
-Begriffe
+###### Art. 1 Begriffe
 
 In dieser Verordnung gelten als:
-a.
 
-Primärdiagnostik: erste Untersuchung einer Probe, um Krankheitserreger
-nachzuweisen;
+- a. *Primärdiagnostik*: erste Untersuchung einer Probe, um Krankheitserreger nachzuweisen;
+- b. *Referenzdiagnostik*: Untersuchung einer Probe im Vergleich zu Referenzproben oder Referenzmethoden, um Resultate zu verifizieren, Typen, Varianten oder Resistenzen eines Krankheitserregers zu charakterisieren oder Methoden und Standards zu validieren;
+- c. *Bestätigungsdiagnostik*: die einer Primärdiagnostik folgende Untersuchung einer Probe, um ein primärdiagnostisches Resultat zu bestätigen.
 
-b.
+###### Art. 2 Notfallpläne
 
-Referenzdiagnostik: Untersuchung einer Probe im Vergleich zu Referenzproben oder Referenzmethoden, um Resultate zu verifizieren, Typen, Varianten oder Resistenzen eines Krankheitserregers zu charakterisieren oder
-Methoden und Standards zu validieren;
+<sup>1</sup> Das Bundesamt für Gesundheit (BAG) und die Kantone erarbeiten Notfallpläne zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit.
 
-c.
+<sup>2</sup> Die Kantone stützen sich bei der Erarbeitung ihrer Pläne auf die Pläne des BAG ab. Sie koordinieren ihre Planung mit ihren Nachbarkantonen und soweit möglich mit dem grenznahen Ausland.
 
-Bestätigungsdiagnostik: die einer Primärdiagnostik folgende Untersuchung
-einer Probe, um ein primärdiagnostisches Resultat zu bestätigen.
+<sup>3</sup> Das BAG und die Kantone veröffentlichen ihre Pläne in geeigneter Form.
 
-Art. 2
+<sup>4</sup> Sie überprüfen ihre Planung regelmässig.
 
-Notfallpläne
+# 2. Kapitel: Erkennung und Überwachung
 
-1 Das Bundesamt für Gesundheit (BAG) und die Kantone erarbeiten Notfallpläne
+## 1. Abschnitt: Früherkennungs- und Überwachungssysteme
 
-zum Schutz vor besonderen Gefährdungen der öffentlichen Gesundheit.
-2 Die Kantone stützen sich bei der Erarbeitung ihrer Pläne auf die Pläne des BAG
+###### Art. 3
 
-ab. Sie koordinieren ihre Planung mit ihren Nachbarkantonen und soweit möglich
-mit dem grenznahen Ausland.
-3 Das BAG und die Kantone veröffentlichen ihre Pläne in geeigneter Form.
-4 Sie überprüfen ihre Planung regelmässig.
-
-AS 2015 1463
-1
-SR 818.101
-
-1
-
-818.101.1
-
-Krankheitsbekämpfung
-
-2. Kapitel: Erkennung und Überwachung
-1. Abschnitt: Früherkennungs- und Überwachungssysteme
-Art. 3
 Das BAG betreibt insbesondere folgende Früherkennungs- und Überwachungssysteme:
-a.
 
-ein Meldesystem zur Erfassung von klinischen und laboranalytischen Befunden;
+- a. ein Meldesystem zur Erfassung von klinischen und laboranalytischen Befunden;
+- b. ein System zur Überwachung von häufigen übertragbaren Krankheiten (Sentinella-Meldesystem);
+- c. ein System zur Erfassung von seltenen übertragbaren Krankheiten bei hospitalisierten Kindern (Swiss Pediatric Surveillance Unit);
+- d. Systeme zur Überwachung von therapieassoziierten Infektionen und Resistenzen bei Krankheitserregern.
+
+## 2. Abschnitt: Meldepflicht
 
-b.
+###### Art. 4 Gegenstand der Meldepflicht
 
-ein System zur Überwachung von häufigen übertragbaren Krankheiten (Sentinella-Meldesystem);
+<sup>1</sup> Unter die Meldepflicht fallen Beobachtungen nach Artikel 12 Absatz 6 EpG, die in Ausübung der beruflichen Tätigkeit gemacht werden.
 
-c.
+<sup>2</sup> Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens sowie Laboratorien sind verpflichtet, innerhalb ihrer Institution die Meldetätigkeit sicherzustellen.
 
-ein System zur Erfassung von seltenen übertragbaren Krankheiten bei hospitalisierten Kindern (Swiss Pediatric Surveillance Unit);
+###### Art. 5 Meldefrist bei Gefahren für die öffentliche Gesundheit
 
-d.
+Machen meldepflichtige kantonale Behörden nach Artikel 12 Absatz 4 EpG oder Führerinnen und Führer von Schiffen oder von Luftfahrzeugen im internationalen Linien- und Charterverkehr Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen, so melden sie die Beobachtungen unverzüglich.
 
-Systeme zur Überwachung von therapieassoziierten Infektionen und Resistenzen bei Krankheitserregern.
+## 3. Abschnitt: Inhalt der Meldungen
 
-2. Abschnitt: Meldepflicht
-Art. 4
+###### Art. 6 Meldungen von klinischen Befunden
 
-Gegenstand der Meldepflicht
+Die Meldung von klinischen Befunden von Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens beinhaltet je nach Krankheitserreger die folgenden Angaben:
 
-1 Unter die Meldepflicht fallen Beobachtungen nach Artikel 12 Absatz 6 EpG, die in
+- a. Diagnose und Manifestation;
+- b. zur Labordiagnostik: Grund der Untersuchung; Datum der Probenentnahme, Untersuchungsmaterial und Methode;
+- c. zum Verlauf: Angaben zu Komplikationen, Hospitalisierung und Todesfällen;
+- d. zur Exposition: Angaben zu Ort, Zeit, Übertragungsweg und Umfeld;
+- e. Impfstatus und Immunstatus;
+- f. Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko;
+- g. Informationen zu Risikoverhalten oder Risikofaktoren;
+- h. getroffene Massnahmen;
+- i. laboranalytischer Befund;
+- j. Informationen zu Häufungen von Beobachtungen oder aussergewöhnliche Beobachtungen;
+- k.
+  zur betroffenen Person:
+  - 1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort; falls die Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
+  - 2. Geburtsdatum,
+  - 3. Geschlecht,
+  - 4. Staatsangehörigkeit,
+  - 5. berufliche Tätigkeit,
+  - 6. Herkunftsland;
+- l. Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des Gesundheitswesens.
 
-Ausübung der beruflichen Tätigkeit gemacht werden.
-2 Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens
+###### Art. 7 Ergänzungsmeldungen von klinischen Befunden
 
-sowie Laboratorien sind verpflichtet, innerhalb ihrer Institution die Meldetätigkeit
-sicherzustellen.
-Art. 5
+<sup>1</sup> Die Ergänzungsmeldung von klinischen Befunden von Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens erfolgt im Hinblick auf Informationen zum Verlauf einer übertragbaren Krankheit und zu den getroffenen Massnahmen.
 
-Meldefrist bei Gefahren für die öffentliche Gesundheit
+<sup>2</sup>
 
-Machen meldepflichtige kantonale Behörden nach Artikel 12 Absatz 4 EpG oder
-Führerinnen und Führer von Schiffen oder von Luftfahrzeugen im internationalen
-Linien- und Charterverkehr Beobachtungen, die auf eine Gefahr für die öffentliche
-Gesundheit hinweisen, so melden sie die Beobachtungen unverzüglich.
+Sie beinhaltet je nach Krankheitserreger die folgenden Angaben:
 
-3. Abschnitt: Inhalt der Meldungen
-Art. 6
+- a. Diagnose und Manifestation;
+- b. zum Verlauf: Angaben zu Komplikationen, Hospitalisierung und Todesfällen;
+- c. Behandlungsresultate;
+- d. getroffene Massnahmen;
+- e.
+  zur betroffenen Person:
+  - 1. Vorname, Name sowie Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort; falls die Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
+  - 2. das Geburtsdatum,
+  - 3. das Geschlecht;
+- f. Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des Gesundheitswesens.
 
-Meldungen von klinischen Befunden
+###### Art. 8 Meldungen von laboranalytischen Befunden
 
-Die Meldung von klinischen Befunden von Ärztinnen und Ärzten, Spitälern und
-anderen öffentlichen oder privaten Institutionen des Gesundheitswesens beinhaltet je
-nach Krankheitserreger die folgenden Angaben:
+<sup>1</sup>
 
-2
+Die Meldung von laboranalytischen Befunden von öffentlichen oder privaten Laboratorien beinhaltet je nach Krankheitserreger die folgenden Angaben:
 
-a.
+- a. zum Resultat: Labornachweis mit einer Interpretation und einer Charakterisierung des Krankheitserregers einschliesslich seines Typs oder Subtyps sowie seines Resistenzprofils;
+- b. zur Untersuchung: Untersuchungsmaterial, Datum des Nachweises, Entnahmedatum und Testmethode;
+- c. Todes- und Autopsiedatum;
+- d. Ort der Entnahme bei einer Umweltprobe;
+- e.
+  zur betroffenen Person:
+  - 1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst nur die Initialen des Vor- und Nachnamens und den Wohnort,
+  - 2. Geburtsdatum,
+  - 3. Geschlecht;
+- f. Kontaktdaten der auftraggebenden Ärztin oder des auftraggebenden Arztes;
+- g. Kontaktdaten des Laboratoriums.
 
-Diagnose und Manifestation;
+<sup>2</sup> Die Laboratorien melden dem BAG periodisch eine Statistik aller Resultate zu meldepflichtigen Beobachtungen. Das Eidgenössische Departement des Innern (EDI) legt den Inhalt der Statistik in Bezug auf die einzelnen Krankheitserreger fest.
 
-b.
+###### Art. 9 Meldungen von epidemiologischen Befunden
 
-zur Labordiagnostik: Grund der Untersuchung; Datum der Probenentnahme,
-Untersuchungsmaterial und Methode;
+Die Meldung von epidemiologischen Befunden von Ärztinnen und Ärzten, Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens beinhaltet je nach Krankheitserreger die folgenden Angaben:
 
-Epidemienverordnung
+- a.
+  zu den therapieassoziierten Infektionen:
+  - 1. Identifizierung des Krankheitserregers und allfällige Resistenzprofile,
+  - 2. Anzahl der Infektionen pro Spitaltag beziehungsweise pro medizinischem Eingriff für jedes Spital über einen bestimmten Zeitraum,
+  - 3. Prävalenz der Infektionen an bestimmten Tagen;
+- b.
+  zu den Ausbrüchen therapieassoziierter Infektionen:
+  - 1. epidemiologische Merkmale (z. B. Krankheitserreger, Typisierungen),
+  - 2. Anzahl der betroffenen Patientinnen und Patienten,
+  - 3. wahrscheinlicher Übertragungsweg sowie Angaben zum Übertragungsrisiko,
+  - 4. Datum der einzelnen Diagnosen,
+  - 5. getroffene Massnahmen,
+  - 6. Name und Adresse der betroffenen Einrichtung;
+- c. Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des Gesundheitswesens.
 
-818.101.1
+## 4. Abschnitt: Bearbeitung der Meldungen
 
-c.
+###### Art. 10 Entgegennahme und Kontrolle der Meldungen
 
-zum Verlauf: Angaben zu Komplikationen, Hospitalisierung und Todesfällen;
+<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte nehmen die Meldungen nach den Artikeln 6–8 entgegen. Sie kontrollieren, ob die Meldungen vollständig sind, und fordern bei Bedarf die nötigen Angaben ein. Für die Armee nimmt die Oberfeldärztin oder der Oberfeldarzt die Meldungen entgegen und kontrolliert sie.
 
-d.
+<sup>2</sup> Geht nach Eingang der Meldung zu einem laboranalytischen Befund (Art. 8) keine Meldung zu einem klinischen Befund (Art. 6) ein, so fordert die Kantonsärztin oder der Kantonsarzt beziehungsweise die Oberfeldärztin oder der Oberfeldarzt diese ein. Er oder sie fordert zusätzlich die Ergänzungsmeldung zu einem klinischen Befund (Art. 7) ein.
 
-zur Exposition: Angaben zu Ort, Zeit, Übertragungsweg und Umfeld;
+###### Art. 11 Weiterleitung der Meldungen
 
-e.
+<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte leiten die Meldungen innerhalb der Meldefrist an das BAG weiter und informieren bei Bedarf die Kantonsärztinnen und Kantonsärzte anderer Kantone.
 
-Impfstatus und Immunstatus;
+<sup>2</sup> Sie sorgen in ihrem Kanton für den gegenseitigen Austausch von Beobachtungen mit der Kantonschemikerin oder dem Kantonschemiker, der Kantonstierärztin oder dem Kantonstierarzt, der Kantonsapothekerin oder dem Kantonsapotheker sowie weiteren kantonalen Behörden im Bereich des Bevölkerungsschutzes oder der Rettungsdienste.
 
-f.
+###### Art. 12 Auskünfte zu meldepflichtigen Beobachtungen
 
-Zugehörigkeit zu einer Personengruppe mit erhöhtem Infektionsrisiko;
+<sup>1</sup> Die meldepflichtigen Personen und Institutionen müssen der Kantonsärztin oder dem Kantonsarzt sowie dem BAG auf Anfrage Auskünfte zu meldepflichtigen Beobachtungen geben.
 
-g.
+<sup>2</sup> Spitäler, andere öffentliche oder private Institutionen des Gesundheitswesens, Flughafenhalter und Betreiber von Hafenanlagen bezeichnen eine für die Erteilung der Auskünfte zuständige Stelle.
 
-Informationen zu Risikoverhalten oder Risikofaktoren;
+<sup>3</sup> Das BAG und die Kantonsärztinnen und Kantonsärzte beziehungsweise die Oberfeldärztin oder der Oberfeldarzt stellen den gegenseitigen Informationsaustausch sicher.
 
-h.
+<sup>4</sup> Das BAG kann die Laboratorien beauftragen, den meldepflichtigen Personen und Institutionen zusammen mit dem Untersuchungsergebnis ein Meldeformular zum klinischen Befund zuzustellen.
 
-getroffene Massnahmen;
+###### Art. 13 Information über Massnahmen nach den Artikeln 33–38 und 40 EpG
 
-i.
+<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte informieren das BAG bei wichtigen Ereignissen über die Massnahmen nach den Artikeln 33–38 und 40 EpG. Sie überprüfen die Umsetzung der Massnahmen und informieren das BAG.
 
-laboranalytischer Befund;
+<sup>2</sup> Die betroffenen Ärztinnen und Ärzte, Spitäler, anderen öffentlichen oder privaten Institutionen des Gesundheitswesens, Laboratorien, Flughafenhalter und Betreiber von Hafenanlagen sind verpflichtet den Kantonsärztinnen und Kantonsärzten Auskunft über die Umsetzung der Massnahmen nach den Artikeln 33–38 und 40 EpG zu erteilen.
 
-j.
+###### Art. 14 Aufbereitung der Meldedaten
 
-Informationen zu Häufungen von Beobachtungen oder aussergewöhnliche
-Beobachtungen;
+Das BAG bearbeitet die Daten, die nach den Artikeln 6–9 erhoben werden, stellt der Öffentlichkeit anonymisierte Statistiken elektronisch zur Verfügung und veröffentlicht regelmässig Zusammenstellungen, Analysen und Kommentare.
 
-k.
+## 5. Abschnitt: Epidemiologische Abklärungen und Bearbeitung der Meldedaten
 
-zur betroffenen Person:
-1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst
-nur die Initialen des Vor- und Nachnamens und den Wohnort; falls die
-Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
-2. Geburtsdatum,
-3. Geschlecht,
-4. Staatsangehörigkeit,
-5. berufliche Tätigkeit,
-6. Herkunftsland;
+###### Art. 15 Aufgaben der Kantonsärztinnen und Kantonsärzte
 
-l.
+<sup>1</sup> Die Kantonsärztinnen und Kantonsärzte führen in ihrem Zuständigkeitsbereich epidemiologische Abklärungen durch, insbesondere über die Art, die Ursache, die Ansteckungsquelle und die Ausbreitung einer festgestellten oder vermuteten Krankheit. Sie können dazu das BAG beiziehen.
 
-Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals
-nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des
-Gesundheitswesens.
+<sup>2</sup> Sie koordinieren ihre Abklärungen bei Bedarf mit der Kantonstierärztin oder dem Kantonstierarzt, der Kantonschemikerin oder dem Kantonschemiker, der Kantonsapothekerin oder dem Kantonsapotheker, mit anderen betroffenen kantonalen Behörden oder Institutionen sowie mit anderen Kantonen.
 
-Art. 7
+###### Art. 16 Aufgaben des BAG
 
-Ergänzungsmeldungen von klinischen Befunden
+<sup>1</sup>
 
-1 Die
+Das BAG gewährt den Kantonen auf Anfrage Unterstützung bei epidemiologischen Abklärungen, indem es Folgendes anbietet:
 
-Ergänzungsmeldung von klinischen Befunden von Ärztinnen und Ärzten,
-Spitälern und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens erfolgt im Hinblick auf Informationen zum Verlauf einer übertragbaren Krankheit und zu den getroffenen Massnahmen.
+- a. fachliche Grundlagen wie Stichprobenziehung, Checklisten und weitere Erhebungsinstrumente zur Durchführung von Ausbruchsabklärungen;
+- b. personelle Unterstützung.
 
-2 Sie beinhaltet je nach Krankheitserreger die folgenden Angaben:
+<sup>2</sup> Es stellt die Koordination mit anderen Bundesstellen, Fachexpertinnen und Fachexperten, ausländischen Behörden sowie mit internationalen Organisationen sicher.
 
-a.
+<sup>3</sup> Es koordiniert bei Bedarf die kantonsübergreifenden Abklärungen.
 
-Diagnose und Manifestation;
+###### Art. 17 Epidemiologische Abklärungen durch das BAG
 
-b.
+<sup>1</sup>
 
-zum Verlauf: Angaben zu Komplikationen, Hospitalisierung und Todesfällen;
+Das BAG kann selber epidemiologische Abklärungen durchführen, insbesondere:
 
-c.
+- a. in einer besonderen Lage im Hinblick auf die Anordnung von Massnahmen nach den Artikeln 33–38 und 40 EpG;
+- b. wenn eine kantonsübergreifende Koordination der Verhütungs- und Bekämpfungsmassnahmen notwendig ist; oder
+- c. wenn Massnahmen im internationalen Personenverkehr notwendig sind.
 
-Behandlungsresultate;
+<sup>2</sup> Es informiert die Kantonsärztinnen und Kantonsärzte über seine epidemiologischen Untersuchungen, insbesondere über Resultate und getroffene Massnahmen.
 
-d.
+<sup>3</sup> Es kann eine Kantonsärztin oder einen Kantonsarzt mit einer epidemiologischen Abklärung beauftragen, soweit eine erhebliche Gefährdung der öffentlichen Gesundheit besteht.
 
-getroffene Massnahmen;
+###### Art. 18 Bearbeitung der Meldedaten
 
-e.
+Das BAG und die zuständigen kantonalen Behörden können die Meldedaten zu den Zwecken nach Artikel 58 Absatz 1 EpG bearbeiten, insbesondere auswerten, aufbereiten oder sie zur Abklärung von Krankheitsausbrüchen verwenden. Sie können die Bearbeitung Dritten übertragen.
 
-zur betroffenen Person:
-1. Vorname, Name sowie Adresse und Telefonnummer, wenn dies für
-Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist,
+## 6. Abschnitt: Delegationsbestimmungen
 
-3
+###### Art. 19 Weiterführende Regelungen durch das EDI
 
-818.101.1
+<sup>1</sup> Das EDI legt die einzelnen meldepflichtigen Beobachtungen und für jede Beobachtung den Inhalt der Meldung, die Meldekriterien, die Meldefristen, die Meldewege und die Art der Übermittlung fest.
 
-Krankheitsbekämpfung
+<sup>2</sup>
 
-2.
-3.
+Es regelt, bei welchen Beobachtungen:
 
-sonst nur die Initialen des Vor- und Nachnamens und den Wohnort;
-falls die Person nicht in der Schweiz wohnhaft ist, den Aufenthaltsort,
-das Geburtsdatum,
-das Geschlecht;
+- a. Angaben zur Identifizierung von Personen notwendig sind, damit Massnahmen nach den Artikeln 15 sowie 33–38 EpG angeordnet werden können;
+- b. Proben und Untersuchungsergebnisse an die vom BAG bezeichneten Laboratorien (Art. 23 und 24) gesendet werden müssen;
+- c. sowohl positive als auch negative Untersuchungsergebnisse zu melden sind.
 
-f.
+###### Art. 20 Verfügungen des BAG
 
-Art. 8
+Wenn eine besondere Gefährdung der öffentlichen Gesundheit unmittelbar droht oder besteht, kann das BAG verfügen, dass:
 
-Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals
-nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des
-Gesundheitswesens.
-Meldungen von laboranalytischen Befunden
+- a. Meldungen Angaben zur Identifizierung von Personen enthalten müssen, damit Massnahmen nach den Artikeln 15 sowie 33–38 EpG angeordnet werden können;
+- b. ausgewählte meldepflichtige Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens und Laboratorien bestimmte Angaben melden müssen;
+- c. Proben und Untersuchungsergebnisse an die vom BAG bezeichneten Laboratorien (Art. 23 und 24) gesendet werden müssen.
 
-1 Die
+## 7. Abschnitt: Meldungen zur epidemiologischen Überwachung und zu Forschungszwecken
 
-Meldung von laboranalytischen Befunden von öffentlichen oder privaten
-Laboratorien beinhaltet je nach Krankheitserreger die folgenden Angaben:
-a.
+###### Art. 21 Auswertung
 
-zum Resultat: Labornachweis mit einer Interpretation und einer Charakterisierung des Krankheitserregers einschliesslich seines Typs oder Subtyps sowie seines Resistenzprofils;
+<sup>1</sup> Das BAG erfasst Meldungen zur epidemiologischen Überwachung und zu Forschungszwecken, die ihm aufgrund einer Vereinbarung mit Ärztinnen oder Ärzten, Laboratorien, Spitälern oder anderen öffentlichen oder privaten Institutionen des Gesundheitswesens zugestellt wurden, und wertet sie aus.
 
-b.
+<sup>2</sup> Es legt in der Vereinbarung fest, wie die den Meldungen zugrunde liegenden Beobachtungen zu erfassen sind. Zu diesem Zweck kann es eine Programmkommission einsetzen.
 
-zur Untersuchung: Untersuchungsmaterial, Datum des Nachweises, Entnahmedatum und Testmethode;
+###### Art. 22 Veröffentlichung der Resultate
 
-c.
+Das BAG stellt die Resultate der Auswertung den teilnehmenden Personen und Institutionen sowie den Kantonsärztinnen und Kantonsärzten zur Verfügung und veröffentlicht sie nach Bedarf.
 
-Todes- und Autopsiedatum;
+## 8. Abschnitt: Laboratorien
 
-d.
+###### Art. 23 Aufgaben der nationalen Referenzzentren
 
-Ort der Entnahme bei einer Umweltprobe;
+<sup>1</sup>
 
-e.
+Die vom BAG bezeichneten nationalen Referenzzentren haben insbesondere die folgenden Aufgaben:
 
-zur betroffenen Person:
-1. Vorname, Name, Adresse und Telefonnummer, wenn dies für Massnahmen nach den Artikeln 15 sowie 33–38 EpG notwendig ist, sonst
-nur die Initialen des Vor- und Nachnamens und den Wohnort,
-2. Geburtsdatum,
-3. Geschlecht;
+- a. Referenzdiagnostik inklusive der Charakterisierung der Krankheitserreger oder ihrer Wirkung;
+- b. Verwaltung einer Referenzsammlung oder Sicherstellung des Zugangs zu einer solchen Sammlung;
+- c. Methodenentwicklung und Forschung;
+- d. Beratung und Schulung von Behörden und Fachpersonen;
+- e. internationale Zusammenarbeit und Vernetzung;
+- f. Unterstützung des BAG bei der Erkennung und der Überwachung übertragbarer Krankheiten.
 
-f.
+<sup>2</sup>
 
-Kontaktdaten der auftraggebenden Ärztin oder des auftraggebenden Arztes;
+Bei Bedarf können die nationalen Referenzzentren zusätzlich insbesondere mit den folgenden Aufgaben betraut werden:
 
-g.
+- a. Unterstützung des BAG und der Kantone bei epidemiologischen Abklärungen;
+- b. Umsetzung spezifischer Diagnostikkonzepte des Bundes;
+- c. Unterstützung des Massnahmenvollzugs;
+- d. Bereitstellung von Material, das der Entnahme und dem Versand von Proben dient;
+- e. Methodentransfer an andere Laboratorien;
+- f. Sicherstellung der Primärdiagnostik bei ungenügendem Marktangebot.
 
-Kontaktdaten des Laboratoriums.
+###### Art. 24 Übertragung von Aufgaben an die nationalen Bestätigungslaboratorien
 
-2 Die Laboratorien melden dem BAG periodisch eine Statistik aller Resultate zu
+Das BAG kann die nationalen Bestätigungslaboratorien mit einzelnen Aufgaben nach Artikel 23 betrauen.
 
-meldepflichtigen Beobachtungen. Das Eidgenössische Departement des Innern
-(EDI) legt den Inhalt der Statistik in Bezug auf die einzelnen Krankheitserreger fest.
-Art. 9
+# 3. Kapitel: Verhütung
 
-Meldungen von epidemiologischen Befunden
+## 1. Abschnitt: Verhütungsmassnahmen
 
-Die Meldung von epidemiologischen Befunden von Ärztinnen und Ärzten, Spitälern
-und anderen öffentlichen oder privaten Institutionen des Gesundheitswesens beinhaltet je nach Krankheitserreger die folgenden Angaben:
+###### Art. 25 Verhütung der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen
 
-4
+<sup>1</sup>
 
-a.
+Zur Verringerung des Übertragungsrisikos aller Formen der Creutzfeldt-Jakob-Krankheit müssen Spitäler und Kliniken wiederverwendbare invasive Medizinprodukte, die in sterilem Zustand zu verwenden sind, insbesondere chirurgische Instrumente, vor jeder Anwendung:
 
-zu den therapieassoziierten Infektionen:
-1. Identifizierung des Krankheitserregers und allfällige Resistenzprofile,
-2. Anzahl der Infektionen pro Spitaltag beziehungsweise pro medizinischem Eingriff für jedes Spital über einen bestimmten Zeitraum,
-3. Prävalenz der Infektionen an bestimmten Tagen;
+- a. nach dem Stand der Wissenschaft und unter Berücksichtigung der Angaben des Herstellers dekontaminieren und desinfizieren; und
+- b. bei 134°C im gesättigten gespannten Wasserdampf 18 Minuten lang sterilisieren.
 
-b.
+<sup>2</sup> Medizinprodukte, die gemäss den Angaben des Herstellers durch das Sterilisationsverfahren Schaden nehmen, dürfen nicht wiederverwendet werden, wenn sie durch vergleichbare Medizinprodukte ersetzt werden können, die dem Verfahren standhalten.
 
-zu den Ausbrüchen therapieassoziierter Infektionen:
+<sup>3</sup> Andere Gesundheitseinrichtungen als Spitäler und Kliniken, insbesondere Arztpraxen, müssen Medizinprodukte, die für neurochirurgische, ophthalmologische, otorhinolaryngologische oder kieferchirurgische Eingriffe verwendet wurden, nach den Absätzen 1 und 2 behandeln.
 
-Epidemienverordnung
-
-1.
-2.
-3.
-4.
-5.
-6.
-c.
-
-818.101.1
-
-epidemiologische Merkmale (z. B. Krankheitserreger, Typisierungen),
-Anzahl der betroffenen Patientinnen und Patienten,
-wahrscheinlicher Übertragungsweg sowie Angaben zum Übertragungsrisiko,
-Datum der einzelnen Diagnosen,
-getroffene Massnahmen,
-Name und Adresse der betroffenen Einrichtung;
-
-Kontaktdaten der Ärztin oder des Arztes, des Spitals, der Stelle des Spitals
-nach Artikel 12 Absatz 2 oder der öffentlichen oder privaten Institution des
-Gesundheitswesens.
-
-4. Abschnitt: Bearbeitung der Meldungen
-Art. 10
-
-Entgegennahme und Kontrolle der Meldungen
-
-1 Die Kantonsärztinnen und Kantonsärzte nehmen die Meldungen nach den Artikeln
-
-6–8 entgegen. Sie kontrollieren, ob die Meldungen vollständig sind, und fordern bei
-Bedarf die nötigen Angaben ein. Für die Armee nimmt die Oberfeldärztin oder der
-Oberfeldarzt die Meldungen entgegen und kontrolliert sie.
-2 Geht nach Eingang der Meldung zu einem laboranalytischen Befund (Art. 8) keine
-
-Meldung zu einem klinischen Befund (Art. 6) ein, so fordert die Kantonsärztin oder
-der Kantonsarzt beziehungsweise die Oberfeldärztin oder der Oberfeldarzt diese ein.
-Er oder sie fordert zusätzlich die Ergänzungsmeldung zu einem klinischen Befund
-(Art. 7) ein.
-Art. 11
-
-Weiterleitung der Meldungen
-
-1 Die Kantonsärztinnen und Kantonsärzte leiten die Meldungen innerhalb der Mel-
-
-defrist an das BAG weiter und informieren bei Bedarf die Kantonsärztinnen und
-Kantonsärzte anderer Kantone.
-2 Sie sorgen in ihrem Kanton für den gegenseitigen Austausch von Beobachtungen
-
-mit der Kantonschemikerin oder dem Kantonschemiker, der Kantonstierärztin oder
-dem Kantonstierarzt, der Kantonsapothekerin oder dem Kantonsapotheker sowie
-weiteren kantonalen Behörden im Bereich des Bevölkerungsschutzes oder der Rettungsdienste.
-Art. 12
-
-Auskünfte zu meldepflichtigen Beobachtungen
-
-1 Die meldepflichtigen Personen und Institutionen müssen der Kantonsärztin oder
-
-dem Kantonsarzt sowie dem BAG auf Anfrage Auskünfte zu meldepflichtigen
-Beobachtungen geben.
-2 Spitäler,
-
-andere öffentliche oder private Institutionen des Gesundheitswesens,
-Flughafenhalter und Betreiber von Hafenanlagen bezeichnen eine für die Erteilung
-der Auskünfte zuständige Stelle.
-5
-
-818.101.1
-
-Krankheitsbekämpfung
-
-3 Das BAG und die Kantonsärztinnen und Kantonsärzte beziehungsweise die Ober-
-
-feldärztin oder der Oberfeldarzt stellen den gegenseitigen Informationsaustausch
-sicher.
-4 Das BAG kann die Laboratorien beauftragen, den meldepflichtigen Personen und
-
-Institutionen zusammen mit dem Untersuchungsergebnis ein Meldeformular zum
-klinischen Befund zuzustellen.
-Art. 13
-
-Information über Massnahmen nach den Artikeln 33–38 und 40 EpG
-
-1 Die Kantonsärztinnen und Kantonsärzte informieren das BAG bei wichtigen Er-
-
-eignissen über die Massnahmen nach den Artikeln 33–38 und 40 EpG. Sie überprüfen die Umsetzung der Massnahmen und informieren das BAG.
-2 Die betroffenen Ärztinnen und Ärzte, Spitäler, anderen öffentlichen oder privaten
-
-Institutionen des Gesundheitswesens, Laboratorien, Flughafenhalter und Betreiber
-von Hafenanlagen sind verpflichtet den Kantonsärztinnen und Kantonsärzten Auskunft über die Umsetzung der Massnahmen nach den Artikeln 33–38 und 40 EpG zu
-erteilen.
-Art. 14
-
-Aufbereitung der Meldedaten
-
-Das BAG bearbeitet die Daten, die nach den Artikeln 6–9 erhoben werden, stellt der
-Öffentlichkeit anonymisierte Statistiken elektronisch zur Verfügung und veröffentlicht regelmässig Zusammenstellungen, Analysen und Kommentare.
-
-5. Abschnitt:
-Epidemiologische Abklärungen und Bearbeitung der Meldedaten
-Art. 15
-
-Aufgaben der Kantonsärztinnen und Kantonsärzte
-
-1 Die
-
-Kantonsärztinnen und Kantonsärzte führen in ihrem Zuständigkeitsbereich
-epidemiologische Abklärungen durch, insbesondere über die Art, die Ursache, die
-Ansteckungsquelle und die Ausbreitung einer festgestellten oder vermuteten Krankheit. Sie können dazu das BAG beiziehen.
-
-2 Sie koordinieren ihre Abklärungen bei Bedarf mit der Kantonstierärztin oder dem
-
-Kantonstierarzt, der Kantonschemikerin oder dem Kantonschemiker, der Kantonsapothekerin oder dem Kantonsapotheker, mit anderen betroffenen kantonalen
-Behörden oder Institutionen sowie mit anderen Kantonen.
-Art. 16
-
-Aufgaben des BAG
-
-1 Das BAG gewährt den Kantonen auf Anfrage Unterstützung bei epidemiologi-
-
-schen Abklärungen, indem es Folgendes anbietet:
-
-6
-
-a.
-
-fachliche Grundlagen wie Stichprobenziehung, Checklisten und weitere Erhebungsinstrumente zur Durchführung von Ausbruchsabklärungen;
-
-b.
-
-personelle Unterstützung.
-
-Epidemienverordnung
-
-818.101.1
-
-2 Es stellt die Koordination mit anderen Bundesstellen, Fachexpertinnen und Fach-
-
-experten, ausländischen Behörden sowie mit internationalen Organisationen sicher.
-3 Es koordiniert bei Bedarf die kantonsübergreifenden Abklärungen.
-
-Art. 17
-
-Epidemiologische Abklärungen durch das BAG
-
-1 Das BAG kann selber epidemiologische Abklärungen durchführen, insbesondere:
-
-a.
-
-in einer besonderen Lage im Hinblick auf die Anordnung von Massnahmen
-nach den Artikeln 33–38 und 40 EpG;
-
-b.
-
-wenn eine kantonsübergreifende Koordination der Verhütungs- und Bekämpfungsmassnahmen notwendig ist; oder
-
-c.
-
-wenn Massnahmen im internationalen Personenverkehr notwendig sind.
-
-2 Es informiert die Kantonsärztinnen und Kantonsärzte über seine epidemiologi-
-
-schen Untersuchungen, insbesondere über Resultate und getroffene Massnahmen.
-3 Es kann eine Kantonsärztin oder einen Kantonsarzt mit einer epidemiologischen
-
-Abklärung beauftragen, soweit eine erhebliche Gefährdung der öffentlichen Gesundheit besteht.
-Art. 18
-
-Bearbeitung der Meldedaten
-
-Das BAG und die zuständigen kantonalen Behörden können die Meldedaten zu den
-Zwecken nach Artikel 58 Absatz 1 EpG bearbeiten, insbesondere auswerten, aufbereiten oder sie zur Abklärung von Krankheitsausbrüchen verwenden. Sie können die
-Bearbeitung Dritten übertragen.
-
-6. Abschnitt: Delegationsbestimmungen
-Art. 19
-
-Weiterführende Regelungen durch das EDI
-
-1 Das EDI legt die einzelnen meldepflichtigen Beobachtungen und für jede Be-
-
-obachtung den Inhalt der Meldung, die Meldekriterien, die Meldefristen, die Meldewege und die Art der Übermittlung fest.
-2 Es regelt, bei welchen Beobachtungen:
-
-a.
-
-Angaben zur Identifizierung von Personen notwendig sind, damit Massnahmen nach den Artikeln 15 sowie 33–38 EpG angeordnet werden können;
-
-b.
-
-Proben und Untersuchungsergebnisse an die vom BAG bezeichneten Laboratorien (Art. 23 und 24) gesendet werden müssen;
-
-c.
-
-sowohl positive als auch negative Untersuchungsergebnisse zu melden sind.
-
-Art. 20
-
-Verfügungen des BAG
-
-Wenn eine besondere Gefährdung der öffentlichen Gesundheit unmittelbar droht
-oder besteht, kann das BAG verfügen, dass:
-7
-
-818.101.1
-
-Krankheitsbekämpfung
-
-a.
-
-Meldungen Angaben zur Identifizierung von Personen enthalten müssen,
-damit Massnahmen nach den Artikeln 15 sowie 33–38 EpG angeordnet werden können;
-
-b.
-
-ausgewählte meldepflichtige Ärztinnen und Ärzte, Spitäler und andere öffentliche oder private Institutionen des Gesundheitswesens und Laboratorien
-bestimmte Angaben melden müssen;
-
-c.
-
-Proben und Untersuchungsergebnisse an die vom BAG bezeichneten Laboratorien (Art. 23 und 24) gesendet werden müssen.
-
-7. Abschnitt:
-Meldungen zur epidemiologischen Überwachung und zu
-Forschungszwecken
-Art. 21
-
-Auswertung
-
-1 Das BAG erfasst Meldungen zur epidemiologischen Überwachung und zu For-
-
-schungszwecken, die ihm aufgrund einer Vereinbarung mit Ärztinnen oder Ärzten,
-Laboratorien, Spitälern oder anderen öffentlichen oder privaten Institutionen des
-Gesundheitswesens zugestellt wurden, und wertet sie aus.
-2 Es legt in der Vereinbarung fest, wie die den Meldungen zugrunde liegenden
-
-Beobachtungen zu erfassen sind. Zu diesem Zweck kann es eine Programmkommission einsetzen.
-Art. 22
-
-Veröffentlichung der Resultate
-
-Das BAG stellt die Resultate der Auswertung den teilnehmenden Personen und
-Institutionen sowie den Kantonsärztinnen und Kantonsärzten zur Verfügung und
-veröffentlicht sie nach Bedarf.
-
-8. Abschnitt: Laboratorien
-Art. 23
-
-Aufgaben der nationalen Referenzzentren
-
-1 Die vom BAG bezeichneten nationalen Referenzzentren haben insbesondere die
-
-folgenden Aufgaben:
-
-8
-
-a.
-
-Referenzdiagnostik inklusive der Charakterisierung der Krankheitserreger
-oder ihrer Wirkung;
-
-b.
-
-Verwaltung einer Referenzsammlung oder Sicherstellung des Zugangs zu
-einer solchen Sammlung;
-
-c.
-
-Methodenentwicklung und Forschung;
-
-d.
-
-Beratung und Schulung von Behörden und Fachpersonen;
-
-e.
-
-internationale Zusammenarbeit und Vernetzung;
-
-Epidemienverordnung
-
-f.
-
-818.101.1
-
-Unterstützung des BAG bei der Erkennung und der Überwachung übertragbarer Krankheiten.
-
-2 Bei Bedarf können die nationalen Referenzzentren zusätzlich insbesondere mit den
-
-folgenden Aufgaben betraut werden:
-a.
-
-Unterstützung des BAG und der Kantone bei epidemiologischen Abklärungen;
-
-b.
-
-Umsetzung spezifischer Diagnostikkonzepte des Bundes;
-
-c.
-
-Unterstützung des Massnahmenvollzugs;
-
-d.
-
-Bereitstellung von Material, das der Entnahme und dem Versand von Proben
-dient;
-
-e.
-
-Methodentransfer an andere Laboratorien;
-
-f.
-
-Sicherstellung der Primärdiagnostik bei ungenügendem Marktangebot.
-
-Art. 24
-
-Übertragung von Aufgaben an die nationalen Bestätigungslaboratorien
-
-Das BAG kann die nationalen Bestätigungslaboratorien mit einzelnen Aufgaben
-nach Artikel 23 betrauen.
-
-3. Kapitel: Verhütung
-1. Abschnitt: Verhütungsmassnahmen
-Art. 25
-
-Verhütung der Creutzfeldt-Jakob-Krankheit bei chirurgischen und
-medizinischen Eingriffen
-
-1 Zur Verringerung des Übertragungsrisikos aller Formen der Creutzfeldt-Jakob-
-
-Krankheit müssen Spitäler und Kliniken wiederverwendbare invasive Medizinprodukte, die in sterilem Zustand zu verwenden sind, insbesondere chirurgische Instrumente, vor jeder Anwendung:
-a.
-
-nach dem Stand der Wissenschaft und unter Berücksichtigung der Angaben
-des Herstellers dekontaminieren und desinfizieren; und
-
-b.
-
-bei 134°C im gesättigten gespannten Wasserdampf 18 Minuten lang sterilisieren.
-
-2 Medizinprodukte, die gemäss den Angaben des Herstellers durch das Sterilisati-
-
-onsverfahren Schaden nehmen, dürfen nicht wiederverwendet werden, wenn sie
-durch vergleichbare Medizinprodukte ersetzt werden können, die dem Verfahren
-standhalten.
-3 Andere Gesundheitseinrichtungen als Spitäler und Kliniken, insbesondere Arzt-
-
-praxen, müssen Medizinprodukte, die für neurochirurgische, ophthalmologische,
-otorhinolaryngologische oder kieferchirurgische Eingriffe verwendet wurden, nach
-den Absätzen 1 und 2 behandeln.
-
-9
-
-818.101.1
-Art. 26
-
-Krankheitsbekämpfung
-
-Verbot der Transplantation von Dura mater
+###### Art. 26 Verbot der Transplantation von Dura mater
 
 Die heterologe Transplantation von menschlicher Dura mater ist verboten.
-Art. 27
 
-Bereitstellung von Informations- und Präventionsmaterial durch
-Betriebe und Veranstalter
+###### Art. 27 Bereitstellung von Informations- und Präventionsmaterial durch Betriebe und Veranstalter
 
-Wer einen Betrieb führt, in dem sexuelle Dienstleistungen gegen Entgelt angeboten
-werden, oder wer Veranstaltungen durchführt, bei denen sexuelle Kontakte angeboten oder ermöglicht werden, muss zur Verhütung von HIV/Aids und anderen sexuell
-übertragbaren Krankheiten Folgendes kostenlos bereitstellen:
-a.
+Wer einen Betrieb führt, in dem sexuelle Dienstleistungen gegen Entgelt angeboten werden, oder wer Veranstaltungen durchführt, bei denen sexuelle Kontakte angeboten oder ermöglicht werden, muss zur Verhütung von HIV/Aids und anderen sexuell übertragbaren Krankheiten Folgendes kostenlos bereitstellen:
 
-geeignetes Informationsmaterial; und
+- a. geeignetes Informationsmaterial; und
+- b. Präservative und wasserlösliche Gleitmittel.
 
-b.
+###### Art. 28 Verhütungsmassnahmen in Schulen und Kindertagesstätten
 
-Präservative und wasserlösliche Gleitmittel.
+<sup>1</sup> Die Schulbehörden sorgen dafür, dass die gesetzliche Vertretung beim Eintritt des Kindes in den Kindergarten oder in die Schule über Masern, die Masernimpfung und die Massnahmen, die die kantonalen Behörden bei Masernausbrüchen ergreifen können, informiert ist.
 
-Art. 28
+<sup>2</sup> Absatz 1 gilt sinngemäss für Kindertagesstätten.
 
-Verhütungsmassnahmen in Schulen und Kindertagesstätten
+<sup>3</sup> Die Schulbehörden und Kindertagesstätten sorgen dafür, dass die gesetzliche Vertretung bei Krankheitsausbrüchen mit ähnlich gravierenden Auswirkungen wie bei Masern Informationen nach Absatz 1 erhält.
 
-1 Die Schulbehörden sorgen dafür, dass die gesetzliche Vertretung beim Eintritt des
+###### Art. 29 Verhütungsmassnahmen in Institutionen des Gesundheitswesens
 
-Kindes in den Kindergarten oder in die Schule über Masern, die Masernimpfung und
-die Massnahmen, die die kantonalen Behörden bei Masernausbrüchen ergreifen
-können, informiert ist.
-2 Absatz 1 gilt sinngemäss für Kindertagesstätten.
-3 Die
+Institutionen des Gesundheitswesens, insbesondere Spitäler, Heime und Arztpraxen, müssen folgende Verhütungsmassnahmen treffen:
 
-Schulbehörden und Kindertagesstätten sorgen dafür, dass die gesetzliche
-Vertretung bei Krankheitsausbrüchen mit ähnlich gravierenden Auswirkungen wie
-bei Masern Informationen nach Absatz 1 erhält.
-Art. 29
+- a. Sie informieren die Angestellten und die Personen, die in diesen Betrieben tätig sind, über die Verhütung von therapieassoziierten Infektionen und Antibiotikaresistenzen sowie die innerhalb der Institution getroffenen Massnahmen.
+- b. Sie informieren Personen, die mit Patientinnen und Patienten innerhalb der Institution in Kontakt kommen, über die Verhütung von therapieassoziierten Infektionen und Antibiotikaresistenzen.
+- c. Sie stellen geeignetes Präventions- und Informationsmaterial zur Verhütung von therapieassoziierten Infektionen und Antibiotikaresistenzen bereit.
+- d. Sie treffen die notwendigen organisatorischen Massnahmen, um das Risiko von Krankheitsübertragungen zu verringern.
 
-Verhütungsmassnahmen in Institutionen des Gesundheitswesens
+###### Art. 30 Verhütungsmassnahmen in Institutionen des Freiheitsentzugs
 
-Institutionen des Gesundheitswesens, insbesondere Spitäler, Heime und Arztpraxen,
-müssen folgende Verhütungsmassnahmen treffen:
-a.
+<sup>1</sup> Institutionen des Freiheitsentzugs müssen allen Personen in ihrer Obhut den Zugang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken. Die epidemiologische Lage, der Gesundheitszustand und das Risikoverhalten der betroffenen Personen sowie die Aufenthaltsdauer und die Haftbedingungen sind angemessen zu berücksichtigen.
 
-Sie informieren die Angestellten und die Personen, die in diesen Betrieben
-tätig sind, über die Verhütung von therapieassoziierten Infektionen und Antibiotikaresistenzen sowie die innerhalb der Institution getroffenen Massnahmen.
+<sup>2</sup>
 
-b.
+Die Institutionen des Freiheitsentzugs sorgen insbesondere dafür, dass die Personen in ihrer Obhut:
 
-Sie informieren Personen, die mit Patientinnen und Patienten innerhalb der
-Institution in Kontakt kommen, über die Verhütung von therapieassoziierten
-Infektionen und Antibiotikaresistenzen.
+- a. nach dem Eintritt in die Institution innert nützlicher Frist, wenn möglich durch medizinisches Fachpersonal, zu Expositionsrisiken und möglichen Symptomen von Infektionskrankheiten, insbesondere von HIV/Aids, von anderen sexuell oder durch Blut übertragbaren Krankheiten sowie von Tuberkulose, befragt werden und dass ihnen bei Bedarf eine medizinische Untersuchung angeboten wird;
+- b. nach dem Eintritt in die Institution innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut übertragbare Krankheiten und über Tuberkulose, informiert werden;
+- c. bedarfs- und situationsgerecht Zugang zu geeigneten Mitteln und Therapien zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten erhalten, insbesondere zu Präservativen, sterilem Injektionsmaterial und zu einer betäubungsmittelgestützten Behandlung;
+- d. Zugang zu einer geeigneten medizinischen Versorgung und zu Impfungen nach dem nationalen Impfplan erhalten.
 
-c.
+###### Art. 31 Verhütungsmassnahmen in Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende[^2]
 
-Sie stellen geeignetes Präventions- und Informationsmaterial zur Verhütung
-von therapieassoziierten Infektionen und Antibiotikaresistenzen bereit.
+<sup>1</sup> Die Betreiber von Zentren des Bundes und von kantonalen Kollektivunterkünften für Asylsuchende müssen allen Personen in ihrer Obhut den Zugang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.[^3]
 
-d.
+<sup>2</sup>
 
-Sie treffen die notwendigen organisatorischen Massnahmen, um das Risiko
-von Krankheitsübertragungen zu verringern.
+Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:[^4]
 
-Art. 30
+- a. nach dem Eintritt in die Unterkunft innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut übertragbaren Krankheiten und über Tuberkulose, sowie über den Zugang zur medizinischen Versorgung informiert werden;
+- b. die geeigneten Mittel zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten, insbesondere Präservative, erhalten;
+- c. Zugang zu einer geeigneten medizinischen Versorgung und zu Impfungen nach dem nationalen Impfplan unter Berücksichtigung der spezifischen Empfehlungen des BAG für Asylsuchende erhalten.
 
-Verhütungsmassnahmen in Institutionen des Freiheitsentzugs
+<sup>3</sup> Bund und Kantone koordinieren die Umsetzung der Massnahmen nach Absatz 2. Das BAG legt unter Einbezug des Staatssekretariats für Migration (SEM) und der zuständigen kantonalen Behörden die fachlichen und administrativen Abläufe fest und überprüft periodisch die Wirksamkeit der Verhütungsmassnahmen.
 
-1 Institutionen des Freiheitsentzugs müssen allen Personen in ihrer Obhut den Zu-
+<sup>4</sup> Das BAG erlässt nach Absprache mit dem SEM Empfehlungen zu den Verhütungsmassnahmen in den Zentren des Bundes sowie in den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.[^5]
 
-gang zu geeigneten Verhütungsmassnahmen gewährleisten. Die Durchführung der
-Massnahmen richtet sich nach den bestehenden Infektions- und Übertragungsrisiken.
-10
+## 2. Abschnitt: Impfungen
 
-Epidemienverordnung
+###### Art. 32 Nationaler Impfplan
 
-818.101.1
+<sup>1</sup> Der nationale Impfplan enthält Impfempfehlungen zum Schutz der Gesamtbevölkerung, bestimmter Personengruppen mit einem erhöhten Infektions-, Übertragungs- oder Komplikationsrisiko sowie zum Schutz einzelner Personen.
 
-Die epidemiologische Lage, der Gesundheitszustand und das Risikoverhalten der
-betroffenen Personen sowie die Aufenthaltsdauer und die Haftbedingungen sind
-angemessen zu berücksichtigen.
-2 Die Institutionen des Freiheitsentzugs sorgen insbesondere dafür, dass die Perso-
+<sup>2</sup>
 
-nen in ihrer Obhut:
-a.
+Die Impfempfehlungen des nationalen Impfplans:
 
-nach dem Eintritt in die Institution innert nützlicher Frist, wenn möglich
-durch medizinisches Fachpersonal, zu Expositionsrisiken und möglichen
-Symptomen von Infektionskrankheiten, insbesondere von HIV/Aids, von
-anderen sexuell oder durch Blut übertragbaren Krankheiten sowie von Tuberkulose, befragt werden und dass ihnen bei Bedarf eine medizinische Untersuchung angeboten wird;
+- a. beschreiben die Impfungen und Impfschemas und enthalten Informationen zum für die Durchführung der Impfung geeigneten Alter, zur Anzahl Impfdosen, zu den Zeitintervallen der Impfungen sowie zu Nachholimpfungen;
+- b.
+  sind in verschiedene Kategorien von Impfungen unterteilt, namentlich:
+  - 1. empfohlene Basisimpfungen, die dem Schutz der individuellen und öffentlichen Gesundheit dienen,
+  - 2. empfohlene ergänzende Impfungen, die einen individuellen Schutz gegen definierte Gesundheitsrisiken bieten,
+  - 3. empfohlene Impfungen für Risikogruppen, für welche die Impfung als nutzbringend eingestuft wird.
 
-b.
+<sup>3</sup> Der nationale Impfplan wird regelmässig an neue wissenschaftliche Erkenntnisse und Anforderungen der öffentlichen Gesundheit angepasst.
 
-nach dem Eintritt in die Institution innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut
-übertragbare Krankheiten und über Tuberkulose, informiert werden;
+<sup>4</sup> Er wird einmal jährlich vom BAG publiziert.
 
-c.
+###### Art. 33 Aufgaben von Ärztinnen und Ärzten
 
-bedarfs- und situationsgerecht Zugang zu geeigneten Mitteln und Therapien
-zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten erhalten, insbesondere zu Präservativen, sterilem Injektionsmaterial und zu einer
-betäubungsmittelgestützten Behandlung;
+<sup>1</sup> Ärztinnen und Ärzte wirken im Rahmen ihrer Tätigkeit an der Umsetzung des nationalen Impfplans mit.
 
-d.
+<sup>2</sup>
 
-Zugang zu einer geeigneten medizinischen Versorgung und zu Impfungen
-nach dem nationalen Impfplan erhalten.
+Sie nehmen folgende Aufgaben wahr:
 
-Art. 31
+- a. Sie informieren basierend auf dem Impfstatus die von den Impfempfehlungen betroffenen Personen beziehungsweise die gesetzliche Vertretung über den nationalen Impfplan sowie über die Übertragungs- und Krankheitsrisiken für Personen, die nicht geimpft sind.
+- b. Sie stellen die offiziellen Informationsmittel des Bundes oder der Kantone den von den Impfempfehlungen betroffenen Personen beziehungsweise der gesetzlichen Vertretung zur Verfügung.
 
-Verhütungsmassnahmen in Zentren des Bundes und kantonalen
-Kollektivunterkünften für Asylsuchende2
+###### Art. 34 Aufgaben von Apothekerinnen und Apothekern und weiteren Gesundheitsfachpersonen
 
-1 Die Betreiber von Zentren des Bundes und von kantonalen Kollektivunterkünften
+<sup>1</sup> Apothekerinnen und Apotheker, Pflegefachpersonen, Hebammen, Entbindungspfleger sowie medizinisches Hilfspersonal tragen im Rahmen ihrer Tätigkeit zur Umsetzung des nationalen Impfplans bei.
 
-für Asylsuchende müssen allen Personen in ihrer Obhut den Zugang zu geeigneten
-Verhütungsmassnahmen gewährleisten. Die Durchführung der Massnahmen richtet
-sich nach den bestehenden Infektions- und Übertragungsrisiken.3
-2 Die Betreiber von Zentren des Bundes und kantonalen Kollektivunterkünften für
+<sup>2</sup> Sie informieren die von den Impfempfehlungen betroffenen Personen beziehungsweise die gesetzliche Vertretung über den nationalen Impfplan oder verweisen sie an eine Ärztin oder einen Arzt.
 
-Asylsuchende sorgen insbesondere dafür, dass die Personen in ihrer Obhut:4
+###### Art. 35 Informationspflicht der Kantone
 
-2
-3
-4
+Die zuständigen kantonalen Behörden informieren insbesondere folgende Personen und Institutionen, die in ihrem Kantonsgebiet tätig oder ansässig sind, über den nationalen Impfplan:
 
-a.
+- a. Ärztinnen und Ärzte;
+- b. Apothekerinnen und Apotheker, Pflegefachpersonen, Hebammen und Entbindungspfleger sowie das medizinische Hilfspersonal;
+- c. die Ausbildungsinstitutionen im Bereich der Gesundheit;
+- d. Institutionen, die Personen mit einem erhöhten Risiko für eine Komplikation, eine invasive Infektion, eine Exposition oder eine Übertragung betreuen.
 
-nach dem Eintritt in die Unterkunft innert nützlicher Frist in einer ihnen verständlichen Sprache über Infektionskrankheiten und ihre möglichen Symptome, insbesondere über HIV/Aids, über andere sexuell oder durch Blut
-übertragbaren Krankheiten und über Tuberkulose, sowie über den Zugang
-zur medizinischen Versorgung informiert werden;
+###### Art. 36 Überprüfung des Impfstatus von Kindern und Jugendlichen
 
-b.
+<sup>1</sup> Die zuständigen kantonalen Behörden überprüfen den Impfstatus von Kindern und Jugendlichen mindestens zweimal, zu Beginn und gegen Ende der obligatorischen Schulzeit.
 
-die geeigneten Mittel zur Verhütung von sexuell oder durch Blut übertragbaren Krankheiten, insbesondere Präservative, erhalten;
+<sup>2</sup> Sie empfehlen der gesetzlichen Vertretung von unvollständig geimpften Kindern die Impfung nach dem nationalen Impfplan. Im Falle von unvollständig geimpften Jugendlichen richten sie die Empfehlung an die betroffene Person oder an die gesetzliche Vertretung.
 
-Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2857).
-Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2857).
-Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2857).
+<sup>3</sup> Sie verweisen diejenigen Personen, die sich für eine Impfung entscheiden beziehungsweise deren gesetzliche Vertretung eine solche verlangt, an eine geeignete Impfstelle oder bieten bei Bedarf die Impfung selber an. Sie stellen sicher, dass die Impfung mit allen vorgesehenen Dosen nach dem nationalen Impfplan erfolgen kann.
 
-11
+###### Art. 37 Massenimpfungen
 
-818.101.1
-c.
+Die Kantone stellen sicher, dass bei Bedarf Massenimpfungen durchgeführt werden können. Sie stellen die dazu notwendige Infrastruktur bereit.
 
-Krankheitsbekämpfung
+###### Art. 38 Obligatorische Impfungen
 
-Zugang zu einer geeigneten medizinischen Versorgung und zu Impfungen
-nach dem nationalen Impfplan unter Berücksichtigung der spezifischen
-Empfehlungen des BAG für Asylsuchende erhalten.
+<sup>1</sup>
 
-3 Bund und Kantone koordinieren die Umsetzung der Massnahmen nach Absatz 2.
+Zur Feststellung, ob eine erhebliche Gefahr besteht (Art. 22 EpG), beurteilen die zuständigen kantonalen Behörden folgende Faktoren:
 
-Das BAG legt unter Einbezug des Staatssekretariats für Migration (SEM) und der
-zuständigen kantonalen Behörden die fachlichen und administrativen Abläufe fest
-und überprüft periodisch die Wirksamkeit der Verhütungsmassnahmen.
-4 Das BAG erlässt nach Absprache mit dem SEM Empfehlungen zu den Verhü-
+- a. Schweregrad einer möglichen Erkrankung sowie das Risiko einer Weiterverbreitung der Krankheit;
+- b. Gefährdung besonders verletzbarer Personen;
+- c. epidemiologische Situation auf kantonaler, nationaler und internationaler Ebene unter Einbezug des BAG;
+- d. zu erwartende Wirksamkeit eines allfälligen Impfobligatoriums;
+- e. Eignung und Wirksamkeit anderer Massnahmen zur Eindämmung der Gesundheitsgefahr.
 
-tungsmassnahmen in den Zentren des Bundes sowie in den kantonalen Kollektivunterkünften für Asylsuchende. Es stellt das nötige Informationsmaterial bereit.5
+<sup>2</sup> Ein Impfobligatorium für Personen, die bestimmte Tätigkeiten ausüben, insbesondere in Gesundheitseinrichtungen, ist auf diejenigen Bereiche zu beschränken, in welchen das Risiko einer Weiterverbreitung der Krankheit erhöht ist oder in welchen besonders verletzbare Personen gefährdet sind.
 
-2. Abschnitt: Impfungen
-Art. 32
+<sup>3</sup> Ein Impfobligatorium muss zeitlich befristet sein. Die Impfung darf nicht mittels physischem Zwang erfolgen.
 
-Nationaler Impfplan
+###### Art. 39 Überwachung und Evaluation der Impfmassnahmen
 
-1 Der nationale Impfplan enthält Impfempfehlungen zum Schutz der Gesamtbevöl-
+Das BAG nimmt bei der Überprüfung der Zweckmässigkeit und Wirksamkeit der Impfmassnahmen folgende Aufgaben wahr:
 
-kerung, bestimmter Personengruppen mit einem erhöhten Infektions-, Übertragungsoder Komplikationsrisiko sowie zum Schutz einzelner Personen.
-2 Die Impfempfehlungen des nationalen Impfplans:
+- a. Es legt die Indikatoren zur Überprüfung der Massnahmen zur Förderung von Impfungen fest.
+- b. Es erhebt unter Berücksichtigung der Indikatoren regelmässig Daten zu den kantonalen Massnahmen in Bezug auf die Erreichung der festgelegten Ziele.
+- c. Es koordiniert kantonale Erhebungen zur Feststellung des Anteils geimpfter Personen.
 
-a.
+###### Art. 40 Kantonale Erhebungen zur Feststellung des Anteils geimpfter <br>Personen
 
-beschreiben die Impfungen und Impfschemas und enthalten Informationen
-zum für die Durchführung der Impfung geeigneten Alter, zur Anzahl Impfdosen, zu den Zeitintervallen der Impfungen sowie zu Nachholimpfungen;
+Das BAG legt zur Feststellung des Anteils geimpfter Personen nach Absprache mit den Kantonen Folgendes fest:
 
-b.
+- a. zu erhebende Impfungen;
+- b. Altersgruppen, in denen die Anteile der geimpften Personen erhoben werden;
+- c. zu verwendende Methodik;
+- d. zu erhebende repräsentative Stichproben;
+- e. Häufigkeit der Erhebungen.
 
-sind in verschiedene Kategorien von Impfungen unterteilt, namentlich:
-1. empfohlene Basisimpfungen, die dem Schutz der individuellen und öffentlichen Gesundheit dienen,
-2. empfohlene ergänzende Impfungen, die einen individuellen Schutz gegen definierte Gesundheitsrisiken bieten,
-3. empfohlene Impfungen für Risikogruppen, für welche die Impfung als
-nutzbringend eingestuft wird.
+## 3. Abschnitt: Bewilligungspflicht für die Gelbfieberimpfung
 
-3 Der nationale Impfplan wird regelmässig an neue wissenschaftliche Erkenntnisse
+###### Art. 41 Bewilligungspflicht
 
-und Anforderungen der öffentlichen Gesundheit angepasst.
-4 Er wird einmal jährlich vom BAG publiziert.
+Ärztinnen und Ärzte, die Impfungen gegen Gelbfieber durchführen, brauchen dazu eine Bewilligung des BAG.
 
-Art. 33
-
-Aufgaben von Ärztinnen und Ärzten
-
-1 Ärztinnen und Ärzte wirken im Rahmen ihrer Tätigkeit an der Umsetzung des
-
-nationalen Impfplans mit.
-2 Sie nehmen folgende Aufgaben wahr:
-
-a.
-5
-
-12
-
-Sie informieren basierend auf dem Impfstatus die von den Impfempfehlungen betroffenen Personen beziehungsweise die gesetzliche Vertretung über
-Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019
-(AS 2018 2857).
-
-Epidemienverordnung
-
-818.101.1
-
-den nationalen Impfplan sowie über die Übertragungs- und Krankheitsrisiken für Personen, die nicht geimpft sind.
-b.
-
-Sie stellen die offiziellen Informationsmittel des Bundes oder der Kantone
-den von den Impfempfehlungen betroffenen Personen beziehungsweise der
-gesetzlichen Vertretung zur Verfügung.
-
-Art. 34
-
-Aufgaben von Apothekerinnen und Apothekern und weiteren
-Gesundheitsfachpersonen
-
-1 Apothekerinnen
-
-und Apotheker, Pflegefachpersonen, Hebammen, Entbindungspfleger sowie medizinisches Hilfspersonal tragen im Rahmen ihrer Tätigkeit zur
-Umsetzung des nationalen Impfplans bei.
-
-2 Sie informieren die von den Impfempfehlungen betroffenen Personen beziehungs-
-
-weise die gesetzliche Vertretung über den nationalen Impfplan oder verweisen sie an
-eine Ärztin oder einen Arzt.
-Art. 35
-
-Informationspflicht der Kantone
-
-Die zuständigen kantonalen Behörden informieren insbesondere folgende Personen
-und Institutionen, die in ihrem Kantonsgebiet tätig oder ansässig sind, über den
-nationalen Impfplan:
-a.
-
-Ärztinnen und Ärzte;
-
-b.
-
-Apothekerinnen und Apotheker, Pflegefachpersonen, Hebammen und Entbindungspfleger sowie das medizinische Hilfspersonal;
-
-c.
-
-die Ausbildungsinstitutionen im Bereich der Gesundheit;
-
-d.
-
-Institutionen, die Personen mit einem erhöhten Risiko für eine Komplikation, eine invasive Infektion, eine Exposition oder eine Übertragung betreuen.
-
-Art. 36
-
-Überprüfung des Impfstatus von Kindern und Jugendlichen
-
-1 Die zuständigen kantonalen Behörden überprüfen den Impfstatus von Kindern und
-
-Jugendlichen mindestens zweimal, zu Beginn und gegen Ende der obligatorischen
-Schulzeit.
-2 Sie empfehlen der gesetzlichen Vertretung von unvollständig geimpften Kindern
-
-die Impfung nach dem nationalen Impfplan. Im Falle von unvollständig geimpften
-Jugendlichen richten sie die Empfehlung an die betroffene Person oder an die gesetzliche Vertretung.
-3 Sie verweisen diejenigen Personen, die sich für eine Impfung entscheiden bezie-
-
-hungsweise deren gesetzliche Vertretung eine solche verlangt, an eine geeignete
-Impfstelle oder bieten bei Bedarf die Impfung selber an. Sie stellen sicher, dass die
-Impfung mit allen vorgesehenen Dosen nach dem nationalen Impfplan erfolgen
-kann.
-
-13
-
-818.101.1
-Art. 37
-
-Krankheitsbekämpfung
-
-Massenimpfungen
-
-Die Kantone stellen sicher, dass bei Bedarf Massenimpfungen durchgeführt werden
-können. Sie stellen die dazu notwendige Infrastruktur bereit.
-Art. 38
-
-Obligatorische Impfungen
-
-1 Zur Feststellung, ob eine erhebliche Gefahr besteht (Art. 22 EpG), beurteilen die
-
-zuständigen kantonalen Behörden folgende Faktoren:
-a.
-
-Schweregrad einer möglichen Erkrankung sowie das Risiko einer Weiterverbreitung der Krankheit;
-
-b.
-
-Gefährdung besonders verletzbarer Personen;
-
-c.
-
-epidemiologische Situation auf kantonaler, nationaler und internationaler
-Ebene unter Einbezug des BAG;
-
-d.
-
-zu erwartende Wirksamkeit eines allfälligen Impfobligatoriums;
-
-e.
-
-Eignung und Wirksamkeit anderer Massnahmen zur Eindämmung der Gesundheitsgefahr.
-
-2 Ein Impfobligatorium für Personen, die bestimmte Tätigkeiten ausüben, insbeson-
-
-dere in Gesundheitseinrichtungen, ist auf diejenigen Bereiche zu beschränken, in
-welchen das Risiko einer Weiterverbreitung der Krankheit erhöht ist oder in welchen
-besonders verletzbare Personen gefährdet sind.
-3 Ein Impfobligatorium muss zeitlich befristet sein. Die Impfung darf nicht mittels
-
-physischem Zwang erfolgen.
-Art. 39
-
-Überwachung und Evaluation der Impfmassnahmen
-
-Das BAG nimmt bei der Überprüfung der Zweckmässigkeit und Wirksamkeit der
-Impfmassnahmen folgende Aufgaben wahr:
-a.
-
-Es legt die Indikatoren zur Überprüfung der Massnahmen zur Förderung von
-Impfungen fest.
-
-b.
-
-Es erhebt unter Berücksichtigung der Indikatoren regelmässig Daten zu den
-kantonalen Massnahmen in Bezug auf die Erreichung der festgelegten Ziele.
-
-c.
-
-Es koordiniert kantonale Erhebungen zur Feststellung des Anteils geimpfter
-Personen.
-
-Art. 40
-
-Kantonale Erhebungen zur Feststellung des Anteils geimpfter
-Personen
-
-Das BAG legt zur Feststellung des Anteils geimpfter Personen nach Absprache mit
-den Kantonen Folgendes fest:
-
-14
-
-a.
-
-zu erhebende Impfungen;
-
-b.
-
-Altersgruppen, in denen die Anteile der geimpften Personen erhoben werden;
-
-Epidemienverordnung
-
-c.
-
-zu verwendende Methodik;
-
-d.
-
-zu erhebende repräsentative Stichproben;
-
-e.
-
-Häufigkeit der Erhebungen.
-
-818.101.1
-
-3. Abschnitt: Bewilligungspflicht für die Gelbfieberimpfung
-Art. 41
-
-Bewilligungspflicht
-
-Ärztinnen und Ärzte, die Impfungen gegen Gelbfieber durchführen, brauchen dazu
-eine Bewilligung des BAG.
-Art. 42
-
-Bewilligungsvoraussetzungen
+###### Art. 42 Bewilligungsvoraussetzungen
 
 Die Bewilligung erhält, wer:
-a.
 
-über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als
-Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 20066
-(MedBG) verfügt; und
+- a. über ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem Medizinalberufegesetz vom 23. Juni 2006[^6] (MedBG) verfügt; und
+- b. über einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel in Tropen- und Reisemedizin nach dem MedBG verfügt.
 
-b.
+###### Art. 43 Ausnahme
 
-über einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel in Tropen- und Reisemedizin nach dem MedBG verfügt.
+Das BAG kann zur Sicherstellung einer ausreichenden regionalen Verfügbarkeit der Impfung gegen Gelbfieber eine Bewilligung auch an Ärztinnen und Ärzte erteilen, die:
 
-Art. 43
+- a. über eine mindestens dreimonatige Ausbildung in Tropenmedizin und ein entsprechendes Diplom verfügen;
+- b. über mindestens ein Jahr Berufserfahrung in einem von der Schweizerischen Fachgesellschaft für Tropen- und Reisemedizin FMH anerkannten Dienst, davon mindestens sechs Monate in einer Impfstelle für Reisende, verfügen; und
+- c. die regelmässige Teilnahme an Fortbildungen in Tropen- und Reisemedizin, die von der Schweizerischen Fachgesellschaft für Tropen- und Reisemedizin FMH anerkannt sind, nachweisen können.
 
-Ausnahme
+###### Art. 44 Gesuch um Erteilung oder Erneuerung der Bewilligung
 
-Das BAG kann zur Sicherstellung einer ausreichenden regionalen Verfügbarkeit der
-Impfung gegen Gelbfieber eine Bewilligung auch an Ärztinnen und Ärzte erteilen,
-die:
-a.
+<sup>1</sup> Das Gesuch um Erteilung oder Erneuerung der Bewilligung ist dem BAG einzureichen.
 
-über eine mindestens dreimonatige Ausbildung in Tropenmedizin und ein
-entsprechendes Diplom verfügen;
+<sup>2</sup> Das Gesuch muss die Angaben über die Qualifikation nach Artikel 42 oder 43 enthalten.
 
-b.
+<sup>3</sup> Das BAG leitet das Gesuch zur Stellungnahme an die zuständige Kantonsärztin oder den zuständigen Kantonsarzt weiter.
 
-über mindestens ein Jahr Berufserfahrung in einem von der Schweizerischen
-Fachgesellschaft für Tropen- und Reisemedizin FMH anerkannten Dienst,
-davon mindestens sechs Monate in einer Impfstelle für Reisende, verfügen;
-und
+<sup>4</sup> Es informiert den Kanton über den Bewilligungsentscheid.
 
-c.
+###### Art. 45 Geltungsdauer der Bewilligung
 
-die regelmässige Teilnahme an Fortbildungen in Tropen- und Reisemedizin,
-die von der Schweizerischen Fachgesellschaft für Tropen- und Reisemedizin
-FMH anerkannt sind, nachweisen können.
+<sup>1</sup> Die Bewilligung ist vier Jahre gültig.
 
-Art. 44
+<sup>2</sup> Sie kann auf Antrag erneuert werden. Das Gesuch um Erneuerung der Bewilligung ist spätestens sechs Monate vor deren Ablauf dem BAG einzureichen. Es muss die Angaben nach Artikel 42 oder 43 enthalten oder bestätigen.
 
-Gesuch um Erteilung oder Erneuerung der Bewilligung
+###### Art. 46 Sachlicher Umfang der Bewilligung
 
-1 Das Gesuch um Erteilung oder Erneuerung der Bewilligung ist dem BAG einzu-
+Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen Gelbfieber nach Anlage 7 der Internationalen Gesundheitsvorschriften (2005) vom 23. Mai 2005[^7] (IGV) durchzuführen.
 
-reichen.
-2 Das Gesuch muss die Angaben über die Qualifikation nach Artikel 42 oder 43
+###### Art. 47 Pflichten der Inhaberin oder des Inhabers der Bewilligung
 
-enthalten.
+<sup>1</sup>
 
-6
+Die Inhaberin oder der Inhaber der Bewilligung zur Durchführung einer Gelbfieberimpfung ist verpflichtet:
 
-SR 811.11
+- a. die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV[^8] auszustellen, zu unterschreiben und mit dem amtlichen Stempel zu versehen;
+- b. jede Adressänderung und jede Änderung der Tätigkeit dem BAG zu melden.
 
-15
+<sup>2</sup> Das BAG informiert die zuständige Kantonsärztin oder den zuständigen Kantonsarzt über die Adressänderungen und die Änderungen der Tätigkeit.
 
-818.101.1
-
-Krankheitsbekämpfung
-
-3 Das BAG leitet das Gesuch zur Stellungnahme an die zuständige Kantonsärztin
-
-oder den zuständigen Kantonsarzt weiter.
-4 Es informiert den Kanton über den Bewilligungsentscheid.
-
-Art. 45
-
-Geltungsdauer der Bewilligung
-
-1 Die Bewilligung ist vier Jahre gültig.
-2 Sie kann auf Antrag erneuert werden. Das Gesuch um Erneuerung der Bewilligung
-
-ist spätestens sechs Monate vor deren Ablauf dem BAG einzureichen. Es muss die
-Angaben nach Artikel 42 oder 43 enthalten oder bestätigen.
-Art. 46
-
-Sachlicher Umfang der Bewilligung
-
-Die Inhaberin oder der Inhaber der Bewilligung ist berechtigt, Impfungen gegen
-Gelbfieber nach Anlage 7 der Internationalen Gesundheitsvorschriften (2005) vom
-23. Mai 20057 (IGV) durchzuführen.
-Art. 47
-
-Pflichten der Inhaberin oder des Inhabers der Bewilligung
-
-1 Die Inhaberin oder der Inhaber der Bewilligung zur Durchführung einer Gelbfie-
-
-berimpfung ist verpflichtet:
-a.
-
-die internationale Impfbescheinigung nach dem Muster der Anlage 6 IGV8
-auszustellen, zu unterschreiben und mit dem amtlichen Stempel zu versehen;
-
-b.
-
-jede Adressänderung und jede Änderung der Tätigkeit dem BAG zu melden.
-
-2 Das BAG informiert die zuständige Kantonsärztin oder den zuständigen Kantons-
-
-arzt über die Adressänderungen und die Änderungen der Tätigkeit.
-Art. 48
-
-Information der Öffentlichkeit
+###### Art. 48 Information der Öffentlichkeit
 
 Das BAG veröffentlicht die Liste der Ärztinnen und Ärzte, die über eine Bewilligung zur Durchführung einer Gelbfieberimpfung verfügen.
 
-4. Kapitel: Bekämpfung
-1. Abschnitt: Massnahmen im internationalen Personenverkehr
-Art. 49
+# 4. Kapitel: Bekämpfung
 
-Kontaktkarten
+## 1. Abschnitt: Massnahmen im internationalen Personenverkehr
 
-Die Kontaktdaten und die Reiseroute, die bei der Einreise anzugeben sind, sind auf
-einer Kontaktkarte anzugeben. Diese umfasst folgende Angaben:
+###### Art. 49 Kontaktkarten
 
-7
-8
+Die Kontaktdaten und die Reiseroute, die bei der Einreise anzugeben sind, sind auf einer Kontaktkarte anzugeben. Diese umfasst folgende Angaben:
 
-16
+- a. Vorname, Name und Geburtsdatum;
+- b. Adresse, Telefonnummer und E-Mail-Adresse;
+- c. Adressen und Telefonnummern während des Aufenthalts in der Schweiz beziehungsweise während der weiteren Reise;
+- d. Informationen zur bisherigen und zur weiteren Reise, insbesondere die Reisedaten, die Reiseroute, die Aufenthaltsorte und die Transitflughäfen;
+- e. bei Flugreisen Flug- und Sitznummer.
 
-a.
+###### Art. 50 Impf- oder Prophylaxebescheinigung
 
-Vorname, Name und Geburtsdatum;
+Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV[^9] zu verwenden.
 
-b.
-
-Adresse, Telefonnummer und E-Mail-Adresse;
-
-SR 0.818.103
-SR 0.818.103
-
-Epidemienverordnung
-
-818.101.1
-
-c.
-
-Adressen und Telefonnummern während des Aufenthalts in der Schweiz beziehungsweise während der weiteren Reise;
-
-d.
-
-Informationen zur bisherigen und zur weiteren Reise, insbesondere die Reisedaten, die Reiseroute, die Aufenthaltsorte und die Transitflughäfen;
-
-e.
-
-bei Flugreisen Flug- und Sitznummer.
-
-Art. 50
-
-Impf- oder Prophylaxebescheinigung
-
-Für die Impf- oder Prophylaxebescheinigung ist das Muster nach Anlage 6 IGV9 zu
-verwenden.
-Art. 51
-
-Fragebogen zum Gesundheitszustand
+###### Art. 51 Fragebogen zum Gesundheitszustand
 
 Der Gesundheitszustand wird mit einem Fragebogen erhoben. Dieser umfasst folgende Angaben:
-a.
 
-Vorname, Name und Geburtsdatum;
+- a. Vorname, Name und Geburtsdatum;
+- b. Adresse, Telefonnummer und E-Mail-Adresse;
+- c. Adresse und Telefonnummer während des Aufenthalts in der Schweiz beziehungsweise während der weiteren Reise;
+- d. Informationen zur bisherigen und zur weiteren Reise, insbesondere die Reisedaten, die Reiseroute, die Aufenthaltsorte und die Transitflughäfen;
+- e. bei Flugreisen die Flug- und die Sitznummer;
+- f. mögliche für eine Infektionskrankheit typische Symptome;
+- g. eine mögliche Exposition, die zu einer Ansteckung geführt haben könnte.
 
-b.
+###### Art. 52 Nachweis einer ärztlichen Untersuchung
 
-Adresse, Telefonnummer und E-Mail-Adresse;
+<sup>1</sup>
 
-c.
+Mit dem Nachweis der ärztlichen Untersuchung werden folgende Angaben erhoben:
 
-Adresse und Telefonnummer während des Aufenthalts in der Schweiz beziehungsweise während der weiteren Reise;
+- a. Vorname, Name und Geburtsdatum;
+- b. Adresse, Telefonnummer und E-Mail-Adresse;
+- c. Datum der ärztlichen Untersuchung;
+- d. Kontaktdaten und Unterschrift der ausstellenden Ärztin oder des ausstellenden Arztes;
+- e. Ergebnis der ärztlichen Untersuchung.
 
-d.
+<sup>2</sup> Der Nachweis ist in einer Amtssprache des Bundes oder in Englisch vorzulegen.
 
-Informationen zur bisherigen und zur weiteren Reise, insbesondere die Reisedaten, die Reiseroute, die Aufenthaltsorte und die Transitflughäfen;
-
-e.
-
-bei Flugreisen die Flug- und die Sitznummer;
-
-f.
-
-mögliche für eine Infektionskrankheit typische Symptome;
-
-g.
-
-eine mögliche Exposition, die zu einer Ansteckung geführt haben könnte.
-
-Art. 52
-
-Nachweis einer ärztlichen Untersuchung
-
-1 Mit dem Nachweis der ärztlichen Untersuchung werden folgende Angaben erho-
-
-ben:
-a.
-
-Vorname, Name und Geburtsdatum;
-
-b.
-
-Adresse, Telefonnummer und E-Mail-Adresse;
-
-c.
-
-Datum der ärztlichen Untersuchung;
-
-d.
-
-Kontaktdaten und Unterschrift der ausstellenden Ärztin oder des ausstellenden Arztes;
-
-e.
-
-Ergebnis der ärztlichen Untersuchung.
-
-2 Der Nachweis ist in einer Amtssprache des Bundes oder in Englisch vorzulegen.
-
-9
-
-SR 0.818.103
-
-17
-
-818.101.1
-Art. 53
-
-Krankheitsbekämpfung
-
-Ärztliche Untersuchung
+###### Art. 53 Ärztliche Untersuchung
 
 Die ärztliche Untersuchung ist nicht-invasiv. Sie umfasst insbesondere:
-a.
 
-eine Temperaturmessung;
+- a. eine Temperaturmessung;
+- b. eine Sichtdiagnose;
+- c. eine oberflächliche Hautuntersuchung;
+- d. einen Rachenabstrich.
 
-b.
+###### Art. 54 Amtsverordnung
 
-eine Sichtdiagnose;
+Das BAG kann die Massnahmen nach Artikel 41 Absatz 2 EpG verfügen oder in einer Amtsverordnung festlegen.
 
-c.
+###### Art. 55 Betriebliche Vorbereitung der Schweizerischen Rheinhäfen
 
-eine oberflächliche Hautuntersuchung;
+Die Schweizerischen Rheinhäfen sind verpflichtet, die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41 EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
 
-d.
+###### Art. 56 Betriebliche Vorbereitung der Flughafenhalter
 
-einen Rachenabstrich.
+<sup>1</sup> Die Halter von Flughäfen mit internationalem Linien- und Charterverkehr sind verpflichtet, die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41 EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
 
-Art. 54
+<sup>2</sup> Die in Anlage 1 B IGV[^10] aufgeführten Kapazitäten sind von den Landesflughäfen Zürich und Genf bereitzustellen.
 
-Amtsverordnung
+###### Art. 57 Flughafennetzwerk
 
-Das BAG kann die Massnahmen nach Artikel 41 Absatz 2 EpG verfügen oder in
-einer Amtsverordnung festlegen.
-Art. 55
+<sup>1</sup> Das BAG betreibt zur Verhinderung der Verbreitung übertragbarer Krankheiten an den Flughäfen mit internationalem Linien- und Charterverkehr in Zusammenarbeit mit den betroffenen Kreisen ein Flughafennetzwerk. Es koordiniert die Massnahmen.
 
-Betriebliche Vorbereitung der Schweizerischen Rheinhäfen
+<sup>2</sup>
 
-Die Schweizerischen Rheinhäfen sind verpflichtet, die notwendigen betrieblichen
-und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41
-EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
-Art. 56
+Zum Flughafennetzwerk gehören insbesondere Vertreterinnen und Vertreter:
 
-Betriebliche Vorbereitung der Flughafenhalter
+- a. von Flughäfen mit internationalem Linien- und Charterverkehr;
+- b. von Organisationen oder Unternehmen, die für den internationalen Flugverkehr wichtig sind;
+- c. des BAG und des Bundesamtes für Zivilluftfahrt.
 
-1 Die Halter von Flughäfen mit internationalem Linien- und Charterverkehr sind
+<sup>3</sup> Das Flughafennetzwerk erarbeitet für Flughäfen mit internationalem Linien- und Charterverkehr Leitlinien für die Erstellung von Notfallplänen.
 
-verpflichtet, die notwendigen betrieblichen und personellen Kapazitäten zur Durchführung der Massnahmen nach Artikel 41 EpG bereitzustellen. Die Vorbereitungsmassnahmen erfolgen im Rahmen der betrieblichen Möglichkeiten.
-2 Die in Anlage 1 B IGV10 aufgeführten Kapazitäten sind von den Landesflughäfen
-Zürich und Genf bereitzustellen.
+###### Art. 58 Flughafengrenzärztin oder Flughafengrenzarzt
 
-Art. 57
+<sup>1</sup> Das BAG setzt an Flughäfen mit internationalem Linien- und Charterverkehr eine Flughafengrenzärztin oder einen Flughafengrenzarzt ein.
 
-Flughafennetzwerk
+<sup>2</sup> Die Flughafengrenzärztin oder der Flughafengrenzarzt ist zuständig für die Entgegennahme der Meldungen zu Beobachtungen, die auf eine Gefahr für die öffentliche Gesundheit hinweisen (Art. 12 Abs. 5 EpG), die Weiterleitung dieser Meldungen an das BAG sowie die Umsetzung der vom BAG angeordneten Massnahmen.
 
-1 Das BAG betreibt zur Verhinderung der Verbreitung übertragbarer Krankheiten an
+<sup>3</sup> Sie oder er ordnet im Einzelfall bei ein- oder ausreisenden Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden, die notwendigen Massnahmen nach Artikel 41 Absätze 2–4 EpG an oder stellt den Transport in ein Spital oder eine andere geeignete Institution sicher.
 
-den Flughäfen mit internationalem Linien- und Charterverkehr in Zusammenarbeit
-mit den betroffenen Kreisen ein Flughafennetzwerk. Es koordiniert die Massnahmen.
-2 Zum Flughafennetzwerk gehören insbesondere Vertreterinnen und Vertreter:
+<sup>4</sup> Sie oder er koordiniert die Massnahmen mit den zuständigen Diensten des Flughafens und mit der zuständigen Kantonsärztin oder dem zuständigen Kantonsarzt.
 
-a.
+###### Art. 59 Mitwirkungspflichten
 
-von Flughäfen mit internationalem Linien- und Charterverkehr;
+<sup>1</sup> Das BAG kann die Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschreitend Personen befördern, die Flughafenhalter, die Betreiber von Hafenanlagen, Bahnhöfen und Busstationen und die Reiseveranstalter verpflichten, ein- oder ausreisende Personen über die Massnahmen zur Verhütung und Bekämpfung von übertragbaren Krankheiten zu informieren.
 
-b.
+<sup>2</sup> Es kann die Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschreitend Personen befördern, und die Flughafenhalter verpflichten, Kontaktkarten oder Fragebogen zum Gesundheitszustand zu verteilen, die ausgefüllten Dokumente wieder einzusammeln und sie an die vom BAG bezeichnete Stelle weiterzuleiten.
 
-von Organisationen oder Unternehmen, die für den internationalen Flugverkehr wichtig sind;
+<sup>3</sup> Es kann von den Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr grenzüberschreitend Personen befördern, und von den Reiseveranstaltern die Herausgabe von Passagierlisten verlangen.
 
-c.
+<sup>4</sup>
 
-des BAG und des Bundesamtes für Zivilluftfahrt.
+Es kann die Flughafenhalter und die Betreiber von Hafenanlagen verpflichten:
 
-3 Das Flughafennetzwerk erarbeitet für Flughäfen mit internationalem Linien- und
+- a. für die Durchführung von ärztlichen Untersuchungen ein- oder ausreisender Personen die geeignete Infrastruktur zur Verfügung zu stellen sowie die notwendigen organisatorischen Vorkehrungen zu treffen;
+- b. den Transport von Personen in ein Spital oder in eine andere geeignete Institution zu organisieren.
 
-Charterverkehr Leitlinien für die Erstellung von Notfallplänen.
-10
+## 2. Abschnitt: Heilmittel
 
-18
-
-SR 0.818.103
-
-Epidemienverordnung
-
-Art. 58
-
-818.101.1
-
-Flughafengrenzärztin oder Flughafengrenzarzt
-
-1 Das BAG setzt an Flughäfen mit internationalem Linien- und Charterverkehr eine
-
-Flughafengrenzärztin oder einen Flughafengrenzarzt ein.
-2 Die Flughafengrenzärztin oder der Flughafengrenzarzt ist zuständig für die Entge-
-
-gennahme der Meldungen zu Beobachtungen, die auf eine Gefahr für die öffentliche
-Gesundheit hinweisen (Art. 12 Abs. 5 EpG), die Weiterleitung dieser Meldungen an
-das BAG sowie die Umsetzung der vom BAG angeordneten Massnahmen.
-3 Sie oder er ordnet im Einzelfall bei ein- oder ausreisenden Personen, die krank,
-
-krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder Krankheitserreger ausscheiden, die notwendigen Massnahmen nach Artikel 41 Absätze 2–4
-EpG an oder stellt den Transport in ein Spital oder eine andere geeignete Institution
-sicher.
-4 Sie oder er koordiniert die Massnahmen mit den zuständigen Diensten des Flugha-
-
-fens und mit der zuständigen Kantonsärztin oder dem zuständigen Kantonsarzt.
-Art. 59
-
-Mitwirkungspflichten
-
-1 Das BAG kann die Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugver-
-
-kehr grenzüberschreitend Personen befördern, die Flughafenhalter, die Betreiber von
-Hafenanlagen, Bahnhöfen und Busstationen und die Reiseveranstalter verpflichten,
-ein- oder ausreisende Personen über die Massnahmen zur Verhütung und Bekämpfung von übertragbaren Krankheiten zu informieren.
-2 Es kann die Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr
-
-grenzüberschreitend Personen befördern, und die Flughafenhalter verpflichten,
-Kontaktkarten oder Fragebogen zum Gesundheitszustand zu verteilen, die ausgefüllten Dokumente wieder einzusammeln und sie an die vom BAG bezeichnete Stelle
-weiterzuleiten.
-3 Es kann von den Unternehmen, die im Eisenbahn-, Bus-, Schiffs- oder Flugverkehr
-
-grenzüberschreitend Personen befördern, und von den Reiseveranstaltern die Herausgabe von Passagierlisten verlangen.
-4 Es kann die Flughafenhalter und die Betreiber von Hafenanlagen verpflichten:
-
-a.
-
-für die Durchführung von ärztlichen Untersuchungen ein- oder ausreisender
-Personen die geeignete Infrastruktur zur Verfügung zu stellen sowie die
-notwendigen organisatorischen Vorkehrungen zu treffen;
-
-b.
-
-den Transport von Personen in ein Spital oder in eine andere geeignete Institution zu organisieren.
-
-2. Abschnitt: Heilmittel
-Art. 60
-
-Versorgung mit Heilmitteln
+###### Art. 60 Versorgung mit Heilmitteln
 
 Der Bundesrat stellt die Verfügbarkeit insbesondere folgender Heilmittel sicher:
-a.
 
-Impfstoff gegen pandemische Influenza;
-19
+- a. Impfstoff gegen pandemische Influenza;
+- b. Pockenimpfstoff;
+- c. Diphtherie-Antitoxin;
+- d. Botulismus-Antitoxin;
+- e. Tollwut-Immunoglobulin.
 
-818.101.1
+###### Art. 61 Zuteilung der Heilmittel
 
-Krankheitsbekämpfung
+<sup>1</sup> Bei einer besonderen Gefährdung der öffentlichen Gesundheit und einer beschränkten Verfügbarkeit der Heilmittel nach Artikel 60 kann das EDI deren Zuteilung mit einer Prioritätenliste regeln.
 
-b.
+<sup>2</sup> Die Prioritätenliste wird aufgrund von anerkannten medizinischen und ethischen Kriterien in Zusammenarbeit mit den Kantonen erstellt. Gesamtwirtschaftliche und gesellschaftliche Anliegen sind angemessen zu berücksichtigen.
 
-Pockenimpfstoff;
+<sup>3</sup>
 
-c.
+Insbesondere folgende Personen können prioritär berücksichtigt werden:
 
-Diphtherie-Antitoxin;
+- a. Medizinalpersonen oder Pflegefachpersonen;
+- b. Personen, für die eine Erkrankung mit der Gefahr eines schweren Krankheitsverlaufs oder einem erhöhten Komplikationsrisiko verbunden ist;
+- c. Personen, die im Bereich der Bereitstellung von öffentlichen Gütern, der Gesundheit, der inneren oder äusseren Sicherheit, des Transports, der Kommunikation oder der Versorgung mit Energie, Trinkwasser oder Nahrungsmitteln tätig sind.
 
-d.
+###### Art. 62 Festlegung der Anteile
 
-Botulismus-Antitoxin;
+<sup>1</sup> Das BAG legt in Zusammenarbeit mit den Kantonen den Anteil der Heilmittel nach Artikel 60 fest, der jedem Kanton zugeteilt wird.
 
-e.
+<sup>2</sup> Es berücksichtigt dabei die Bedrohungslage und den tatsächlichen Bedarf der Kantone.
 
-Tollwut-Immunoglobulin.
+###### Art. 63 Transport und Verteilung der Heilmittel
 
-Art. 61
+<sup>1</sup> Die Armeeapotheke sorgt für die Lieferung der Heilmittel nach Artikel 60 an die Kantone.
 
-Zuteilung der Heilmittel
+<sup>2</sup> Die Kantone bezeichnen kantonale Anlieferstellen und melden diese dem Bund.
 
-1 Bei
+<sup>3</sup> Sie sorgen für die rechtzeitige Weiterverteilung der angelieferten Heilmittel.
 
-einer besonderen Gefährdung der öffentlichen Gesundheit und einer beschränkten Verfügbarkeit der Heilmittel nach Artikel 60 kann das EDI deren Zuteilung mit einer Prioritätenliste regeln.
+###### Art. 64 Kosten für den Transport und die Verteilung der Heilmittel
 
-2 Die Prioritätenliste wird aufgrund von anerkannten medizinischen und ethischen
+<sup>1</sup> Der Bund trägt die Kosten für die Lieferung der Heilmittel nach Artikel 60 an die Kantone.
 
-Kriterien in Zusammenarbeit mit den Kantonen erstellt. Gesamtwirtschaftliche und
-gesellschaftliche Anliegen sind angemessen zu berücksichtigen.
-3 Insbesondere folgende Personen können prioritär berücksichtigt werden:
+<sup>2</sup> Die Kantone tragen die Kosten für die Weiterverteilung innerhalb des Kantons.
 
-a.
+## 3. Abschnitt: Warenverkehr
 
-Medizinalpersonen oder Pflegefachpersonen;
+###### Art. 65
 
-b.
+<sup>1</sup>
 
-Personen, für die eine Erkrankung mit der Gefahr eines schweren Krankheitsverlaufs oder einem erhöhten Komplikationsrisiko verbunden ist;
+Um die grenzüberschreitende Verbreitung einer Krankheit zu verhindern, kann das EDI:
 
-c.
+- a. Schutzmassnahmen für den Transport bestimmter Waren vorschreiben;
+- b. die Untersuchung von Waren auf bestimmte Krankheitserreger sowie die Untersuchungsmethoden vorschreiben;
+- c. die Ein-, Durch- oder Ausfuhr von Waren, die Träger des Krankheitserregers sein können, einschränken oder verbieten.
 
-Personen, die im Bereich der Bereitstellung von öffentlichen Gütern, der
-Gesundheit, der inneren oder äusseren Sicherheit, des Transports, der Kommunikation oder der Versorgung mit Energie, Trinkwasser oder Nahrungsmitteln tätig sind.
+<sup>2</sup> Die Vorschriften sind zeitlich zu befristen.
 
-Art. 62
+<sup>3</sup> Das EDI kann die Kantone oder die Eidgenössische Zollverwaltung mit dem Vollzug der Massnahmen beauftragen.
 
-Festlegung der Anteile
+<sup>4</sup> Die Eidgenössische Zollverwaltung erteilt dem BAG auf Verlangen Auskunft über alle Tatsachen, die für den Vollzug der Massnahmen nach Absatz 1 wesentlich sind. Sie gewährt dem BAG Einsicht in die Akten und informiert es umgehend über die bei der Ein-, Durch- oder Ausfuhr beobachteten Vorkommnisse.
 
-1 Das BAG legt in Zusammenarbeit mit den Kantonen den Anteil der Heilmittel
+## 4. Abschnitt: Umgang mit Leichen und Leichentransporte
 
-nach Artikel 60 fest, der jedem Kanton zugeteilt wird.
-2 Es
+###### Art. 66 Hygienemassnahmen
 
-berücksichtigt dabei die Bedrohungslage und den tatsächlichen Bedarf der
-Kantone.
-Art. 63
+<sup>1</sup> Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusammenhang mit einer übertragbaren Krankheit, so muss die Person, die mit dem Umgang, der Beisetzung oder der Exhumierung der Leichen beauftragt ist, geeignete Vorsichtsmassnahmen im Bereich der Hygiene beachten.
 
-Transport und Verteilung der Heilmittel
+<sup>2</sup> Die mit dem Umgang, der Beisetzung oder der Exhumierung der Leichen beauftragte Person muss insbesondere die notwendigen hygienischen Massnahmen zur Verhinderung der Übertragung einer Krankheit durchführen.
 
-1 Die Armeeapotheke sorgt für die Lieferung der Heilmittel nach Artikel 60 an die
+###### Art. 67 Einsargung und Einbalsamierung
 
-Kantone.
-2 Die Kantone bezeichnen kantonale Anlieferstellen und melden diese dem Bund.
-3 Sie sorgen für die rechtzeitige Weiterverteilung der angelieferten Heilmittel.
+<sup>1</sup> Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusammenhang mit einer gefährlichen übertragbaren Krankheit, so ist die Leiche in ein mit einer Desinfektionslösung durchtränktes Leintuch einzuhüllen und in den Sarg zu legen. Der Sarg ist unverzüglich zu verschliessen.
 
-Art. 64
+<sup>2</sup> Die Leiche ist einzubalsamieren, wenn dies vom Bestimmungsland vorgeschrieben ist.
 
-Kosten für den Transport und die Verteilung der Heilmittel
+###### Art. 68 Informationspflicht der Ärztinnen und Ärzte
 
-1 Der Bund trägt die Kosten für die Lieferung der Heilmittel nach Artikel 60 an die
+Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusammenhang mit einer gefährlichen übertragbaren Krankheit, so informiert die behandelnde Ärztin oder der behandelnde Arzt beziehungsweise die den Tod feststellende Ärztin oder der den Tod feststellende Arzt die zuständige Kantonsärztin oder den zuständigen Kantonsarzt.
 
-Kantone.
-2 Die Kantone tragen die Kosten für die Weiterverteilung innerhalb des Kantons.
+###### Art. 69 Anordnungen bei besonderer Gefährdung
 
-20
+<sup>1</sup>
 
-Epidemienverordnung
+Die zuständige kantonale Behörde kann bei einer besonderen Gefährdung der öffentlichen Gesundheit insbesondere:
 
-818.101.1
+- a. spezifische Hygienemassnahmen anordnen;
+- b. die Autopsie einer Leiche anordnen oder verbieten;
+- c. Bestattungsrituale und Trauerfeiern einschränken oder verbieten;
+- d. den Leichentransport einschränken oder verbieten;
+- e. die Kremation einer Leiche anordnen.
 
-3. Abschnitt: Warenverkehr
-Art. 65
-1 Um die grenzüberschreitende Verbreitung einer Krankheit zu verhindern, kann das
+<sup>2</sup> Falls einheitliche Massnahmen in der ganzen Schweiz notwendig sind, kann das BAG technische Weisungen erlassen.
 
-EDI:
-a.
+###### Art. 70 Zuständige Behörde für die Transportbewilligung
 
-Schutzmassnahmen für den Transport bestimmter Waren vorschreiben;
+<sup>1</sup> Jeder Kanton bezeichnet eine Behörde, die für die Ausstellung der erforderlichen internationalen Transportbewilligung (Leichenpass) zuständig ist, und meldet diese dem BAG.
 
-b.
+<sup>2</sup> Das BAG führt eine öffentlich zugängliche Liste dieser Behörden.
 
-die Untersuchung von Waren auf bestimmte Krankheitserreger sowie die
-Untersuchungsmethoden vorschreiben;
+###### Art. 71 Leichentransport vom Ausland in oder durch die Schweiz
 
-c.
+<sup>1</sup> Der Leichentransport vom Ausland in die Schweiz oder durch die Schweiz richtet sich nach den internationalen Abkommen über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 
-die Ein-, Durch- oder Ausfuhr von Waren, die Träger des Krankheitserregers
-sein können, einschränken oder verbieten.
+<sup>2</sup> Leichentransporte aus Ländern, mit denen die Schweiz kein Abkommen nach Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen Abkommens vom 10. Februar 1937[^11] über Leichenbeförderung. Dabei muss der in Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser Vertretung ausgestellt werden.
 
-2 Die Vorschriften sind zeitlich zu befristen.
-3 Das
+###### Art. 72 Leichentransport ins Ausland
 
-EDI kann die Kantone oder die Eidgenössische Zollverwaltung mit dem
-Vollzug der Massnahmen beauftragen.
+<sup>1</sup> Der Leichentransport ins Ausland richtet sich nach den internationalen Abkommen über die Leichenbeförderung, denen die Schweiz beigetreten ist.
 
-4 Die Eidgenössische Zollverwaltung erteilt dem BAG auf Verlangen Auskunft über
+<sup>2</sup> Bei Leichentransporten nach Ländern oder durch solche, mit denen kein besonderer Vertrag besteht, ist zusätzlich zum Leichenpass die Bewilligung der diplomatischen oder konsularischen Vertretung des betreffenden Landes oder ein von der dortigen zuständigen Behörde ausgestellter Leichenpass einzuholen.
 
-alle Tatsachen, die für den Vollzug der Massnahmen nach Absatz 1 wesentlich sind.
-Sie gewährt dem BAG Einsicht in die Akten und informiert es umgehend über die
-bei der Ein-, Durch- oder Ausfuhr beobachteten Vorkommnisse.
+###### Art. 73 Zuständige Behörden für die Kontrolle der Leichenpässe
 
-4. Abschnitt: Umgang mit Leichen und Leichentransporte
-Art. 66
+<sup>1</sup> Bei der Ein- und Durchfuhr von Leichen obliegt die Kontrolle der Leichenpässe den Zollämtern, bei der Einfuhr ausserdem den zuständigen Bestattungsbehörden.
 
-Hygienemassnahmen
+<sup>2</sup> Bei Unklarheiten wenden sich die Zollämter an die zuständige Bestattungsbehörde.
 
-1 Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusam-
+# 5. Kapitel: Finanzhilfen an öffentliche und private Organisationen
 
-menhang mit einer übertragbaren Krankheit, so muss die Person, die mit dem Umgang, der Beisetzung oder der Exhumierung der Leichen beauftragt ist, geeignete
-Vorsichtsmassnahmen im Bereich der Hygiene beachten.
-2 Die mit dem Umgang, der Beisetzung oder der Exhumierung der Leichen beauf-
+###### Art. 74 Förderungsbereiche
 
-tragte Person muss insbesondere die notwendigen hygienischen Massnahmen zur
-Verhinderung der Übertragung einer Krankheit durchführen.
-Art. 67
+Finanzhilfen nach Artikel 50 EpG können insbesondere gewährt werden, um Vorhaben zu unterstützen, die einen Beitrag zur Umsetzung der nationalen Ziele, Strategien und Programme in den Bereichen Wissenschaft, Forschung und internationale Zusammenarbeit leisten.
 
-Einsargung und Einbalsamierung
+###### Art. 75 Gesuche um Finanzhilfen
 
-1 Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusam-
+<sup>1</sup> Gesuche um Finanzhilfen sind dem BAG einzureichen.
 
-menhang mit einer gefährlichen übertragbaren Krankheit, so ist die Leiche in ein mit
-einer Desinfektionslösung durchtränktes Leintuch einzuhüllen und in den Sarg zu
-legen. Der Sarg ist unverzüglich zu verschliessen.
-2 Die Leiche ist einzubalsamieren, wenn dies vom Bestimmungsland vorgeschrieben
+<sup>2</sup>
 
-ist.
-Art. 68
+Dem Gesuch müssen beigelegt werden:
 
-Informationspflicht der Ärztinnen und Ärzte
+- a. Unterlagen über die Organisation, die Tätigkeit und die finanziellen Verhältnisse der zu unterstützenden öffentlichen oder privaten Organisation;
+- b. eine Beschreibung des zu unterstützenden Projekts, insbesondere Informationen über Ziel und Nutzen sowie ein Finanzierungsplan mit Angaben zu den zu erbringenden Eigenleistungen der Organisation.
 
-Steht der Eintritt des Todes einer Person nachweislich oder vermutlich im Zusammenhang mit einer gefährlichen übertragbaren Krankheit, so informiert die behan21
+<sup>3</sup> Das BAG kann bei Bedarf weitere Unterlagen anfordern.
 
-818.101.1
+###### Art. 76 Gewährung der Finanzhilfen
 
-Krankheitsbekämpfung
+<sup>1</sup> Das BAG gewährt Finanzhilfen als Pauschalbeitrag.
 
-delnde Ärztin oder der behandelnde Arzt beziehungsweise die den Tod feststellende
-Ärztin oder der den Tod feststellende Arzt die zuständige Kantonsärztin oder den
-zuständigen Kantonsarzt.
-Art. 69
+<sup>2</sup> Es spricht die Finanzhilfen in Form einer Verfügung oder eines öffentlich-rechtlichen Vertrags zu.
 
-Anordnungen bei besonderer Gefährdung
+# 6. Kapitel: Organisation und Verfahren
 
-1 Die
+## 1. Abschnitt: Kantonsärztinnen und Kantonsärzte
 
-zuständige kantonale Behörde kann bei einer besonderen Gefährdung der
-öffentlichen Gesundheit insbesondere:
-a.
+###### Art. 77 Voraussetzungen für das Amt
 
-spezifische Hygienemassnahmen anordnen;
+Wer als Kantonsärztin oder als Kantonsarzt Aufgaben nach dem Epidemiengesetz ausübt, muss verfügen über:
 
-b.
+- a. ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin oder Arzt nach dem MedBG[^12]; und
+- b. einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung.
 
-die Autopsie einer Leiche anordnen oder verbieten;
+###### Art. 78 Pflichten
 
-c.
+Die Kantonsärztin oder der Kantonsarzt nimmt an den vom BAG und der Vereinigung der Kantonsärztinnen und Kantonsärzte der Schweiz (VKS) organisierten Fortbildungen im Bereich der übertragbaren Krankheiten teil.
 
-Bestattungsrituale und Trauerfeiern einschränken oder verbieten;
-
-d.
-
-den Leichentransport einschränken oder verbieten;
-
-e.
-
-die Kremation einer Leiche anordnen.
-
-2 Falls einheitliche Massnahmen in der ganzen Schweiz notwendig sind, kann das
-
-BAG technische Weisungen erlassen.
-Art. 70
-
-Zuständige Behörde für die Transportbewilligung
-
-1 Jeder Kanton bezeichnet eine Behörde, die für die Ausstellung der erforderlichen
-
-internationalen Transportbewilligung (Leichenpass) zuständig ist, und meldet diese
-dem BAG.
-2 Das BAG führt eine öffentlich zugängliche Liste dieser Behörden.
-
-Art. 71
-
-Leichentransport vom Ausland in oder durch die Schweiz
-
-1 Der Leichentransport vom Ausland in die Schweiz oder durch die Schweiz richtet
-
-sich nach den internationalen Abkommen über die Leichenbeförderung, denen die
-Schweiz beigetreten ist.
-2 Leichentransporte
-
-aus Ländern, mit denen die Schweiz kein Abkommen nach
-Absatz 1 abgeschlossen hat, richten sich nach den Artikeln 1–11 des Internationalen
-Abkommens vom 10. Februar 193711 über Leichenbeförderung. Dabei muss der in
-Artikel 1 dieses Abkommens vorgeschriebene und von der zuständigen Behörde des
-Abgangsstaates ausgestellte Leichenpass von der dortigen schweizerischen diplomatischen oder konsularischen Vertretung visiert werden. Er kann auch von dieser
-Vertretung ausgestellt werden.
-Art. 72
-
-Leichentransport ins Ausland
-
-1 Der Leichentransport ins Ausland richtet sich nach den internationalen Abkommen
-
-über die Leichenbeförderung, denen die Schweiz beigetreten ist.
-2 Bei Leichentransporten nach Ländern oder durch solche, mit denen kein besonde-
-
-rer Vertrag besteht, ist zusätzlich zum Leichenpass die Bewilligung der diplomati11
-
-22
-
-SR 0.818.61
-
-Epidemienverordnung
-
-818.101.1
-
-schen oder konsularischen Vertretung des betreffenden Landes oder ein von der
-dortigen zuständigen Behörde ausgestellter Leichenpass einzuholen.
-Art. 73
-
-Zuständige Behörden für die Kontrolle der Leichenpässe
-
-1 Bei der Ein- und Durchfuhr von Leichen obliegt die Kontrolle der Leichenpässe
-
-den Zollämtern, bei der Einfuhr ausserdem den zuständigen Bestattungsbehörden.
-2 Bei Unklarheiten wenden sich die Zollämter an die zuständige Bestattungsbehörde.
-
-5. Kapitel: Finanzhilfen an öffentliche und private Organisationen
-Art. 74
-
-Förderungsbereiche
-
-Finanzhilfen nach Artikel 50 EpG können insbesondere gewährt werden, um Vorhaben zu unterstützen, die einen Beitrag zur Umsetzung der nationalen Ziele, Strategien und Programme in den Bereichen Wissenschaft, Forschung und internationale
-Zusammenarbeit leisten.
-Art. 75
-
-Gesuche um Finanzhilfen
-
-1 Gesuche um Finanzhilfen sind dem BAG einzureichen.
-2 Dem Gesuch müssen beigelegt werden:
-
-a.
-
-Unterlagen über die Organisation, die Tätigkeit und die finanziellen Verhältnisse der zu unterstützenden öffentlichen oder privaten Organisation;
-
-b.
-
-eine Beschreibung des zu unterstützenden Projekts, insbesondere Informationen über Ziel und Nutzen sowie ein Finanzierungsplan mit Angaben zu den
-zu erbringenden Eigenleistungen der Organisation.
-
-3 Das BAG kann bei Bedarf weitere Unterlagen anfordern.
-
-Art. 76
-
-Gewährung der Finanzhilfen
-
-1 Das BAG gewährt Finanzhilfen als Pauschalbeitrag.
-2 Es
-
-spricht die Finanzhilfen in Form einer Verfügung oder eines öffentlichrechtlichen Vertrags zu.
-
-6. Kapitel: Organisation und Verfahren
-1. Abschnitt: Kantonsärztinnen und Kantonsärzte
-Art. 77
-
-Voraussetzungen für das Amt
-
-Wer als Kantonsärztin oder als Kantonsarzt Aufgaben nach dem Epidemiengesetz
-ausübt, muss verfügen über:
-
-23
-
-818.101.1
-
-Krankheitsbekämpfung
-
-a.
-
-ein eidgenössisches oder ein anerkanntes ausländisches Diplom als Ärztin
-oder Arzt nach dem MedBG12; und
-
-b.
-
-einen eidgenössischen oder einen anerkannten ausländischen Weiterbildungstitel nach dem MedBG oder eine vergleichbare Weiterbildung.
-
-Art. 78
-
-Pflichten
-
-Die Kantonsärztin oder der Kantonsarzt nimmt an den vom BAG und der Vereinigung der Kantonsärztinnen und Kantonsärzte der Schweiz (VKS) organisierten
-Fortbildungen im Bereich der übertragbaren Krankheiten teil.
-Art. 79
-
-Gemeinsame Kantonsarztämter
+###### Art. 79 Gemeinsame Kantonsarztämter
 
 Führen Kantone ein gemeinsames Kantonsarztamt, so melden sie dies dem BAG.
 
-2. Abschnitt: Koordinationsorgan
-Art. 80
+## 2. Abschnitt: Koordinationsorgan
 
-Vorsitz und Reglement
+###### Art. 80 Vorsitz und Reglement
 
-1 Der Vorsitz des Koordinationsorgans zur Förderung der fachlichen Zusammenar-
+<sup>1</sup> Der Vorsitz des Koordinationsorgans zur Förderung der fachlichen Zusammenarbeit im Bereich der Bekämpfung übertragbarer Krankheiten des Menschen (Koordinationsorgan Epidemiengesetz) wird vom BAG ausgeübt. Das Sekretariat wird vom BAG geführt.
 
-beit im Bereich der Bekämpfung übertragbarer Krankheiten des Menschen (Koordinationsorgan Epidemiengesetz) wird vom BAG ausgeübt. Das Sekretariat wird vom
-BAG geführt.
-2 Das Koordinationsorgan Epidemiengesetz gibt sich ein Organisationsreglement.
+<sup>2</sup> Das Koordinationsorgan Epidemiengesetz gibt sich ein Organisationsreglement.
 
-Art. 81
+###### Art. 81 Unterstützung der zuständigen Organe von Bund und Kantonen
 
-Unterstützung der zuständigen Organe von Bund und Kantonen
+Das Koordinationsorgan Epidemiengesetz unterstützt die zuständigen Organe von Bund und Kantonen bei der Umsetzung von Massnahmen, insbesondere bei der Bewältigung von besonderen oder ausserordentlichen Lagen.
 
-Das Koordinationsorgan Epidemiengesetz unterstützt die zuständigen Organe von
-Bund und Kantonen bei der Umsetzung von Massnahmen, insbesondere bei der
-Bewältigung von besonderen oder ausserordentlichen Lagen.
-Art. 82
-
-Zusammensetzung des Koordinationsorgans Epidemiengesetz
+###### Art. 82 Zusammensetzung desKoordinationsorgans Epidemiengesetz
 
 Das Koordinationsorgan Epidemiengesetz setzt sich zusammen aus:
 
-12
+- a. zwei Vertreterinnen oder Vertretern des BAG;
+- b. sechs Kantonsärztinnen oder Kantonsärzten;
+- c. zwei Vertreterinnen oder Vertretern des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV);
+- d. einer Oberfeldärztin oder einem Oberfeldarzt;
+- e. einer Vertreterin oder einem Vertreter des Bundesamtes für Bevölkerungsschutz;
+- f. je einer Kantonschemikerin oder einem Kantonschemiker, einer Kantonsapothekerin oder einem Kantonsapotheker und einer Kantonstierärztin oder einem Kantonstierarzt;
+- g. einer Vertreterin oder einem Vertreter der schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren (GDK);
+- h.
+  bei Bedarf und fallweise aus Fachleuten und je einer Vertreterin oder einem Vertreter weiterer betroffener Institutionen, insbesondere:
+  - 1. des Bundesamtes für Umwelt (BAFU), des Bundesamtes für wirtschaftliche Landesversorgung und des Schweizerischen Heilmittelinstituts,
+  - 2. der Koordinationsplattform ABC der Kantone,
+  - 3. von Institutionen im Gesundheitswesen sowie der Ärzteschaft,
+  - 4. des VKS;
+- i. bei Bedarf und fallweise aus regionalen Koordinatorinnen und Koordinatoren der Kantone.
 
-24
+###### Art. 83 Unterorgan «One Health»
 
-a.
+<sup>1</sup> Um die zuständigen Bundesämter bei der Erkennung, Überwachung, Verhütung und Bekämpfung von Zoonosen und Vektoren sowie bei der Bearbeitung und Koordination von weiteren bereichsübergreifenden Themen zu unterstützen, setzt das Koordinationsorgan Epidemiengesetz ein ständiges Unterorgan (Unterorgan «One Health») ein.
 
-zwei Vertreterinnen oder Vertretern des BAG;
+<sup>2</sup> Der Vorsitz wird von einem ständigen Mitglied des Koordinationsorgans Epidemiengesetz ausgeübt. Das Sekretariat wird vom BLV geführt.
 
-b.
-
-sechs Kantonsärztinnen oder Kantonsärzten;
-
-c.
-
-zwei Vertreterinnen oder Vertretern des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (BLV);
-
-d.
-
-einer Oberfeldärztin oder einem Oberfeldarzt;
-
-e.
-
-einer Vertreterin oder einem Vertreter des Bundesamtes für Bevölkerungsschutz;
-
-SR 811.11
-
-Epidemienverordnung
-
-818.101.1
-
-f.
-
-je einer Kantonschemikerin oder einem Kantonschemiker, einer Kantonsapothekerin oder einem Kantonsapotheker und einer Kantonstierärztin
-oder einem Kantonstierarzt;
-
-g.
-
-einer Vertreterin oder einem Vertreter der schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren (GDK);
-
-h.
-
-bei Bedarf und fallweise aus Fachleuten und je einer Vertreterin oder einem
-Vertreter weiterer betroffener Institutionen, insbesondere:
-1. des Bundesamtes für Umwelt (BAFU), des Bundesamtes für wirtschaftliche Landesversorgung und des Schweizerischen Heilmittelinstituts,
-2. der Koordinationsplattform ABC der Kantone,
-3. von Institutionen im Gesundheitswesen sowie der Ärzteschaft,
-4. des VKS;
-
-i.
-
-bei Bedarf und fallweise aus regionalen Koordinatorinnen und Koordinatoren der Kantone.
-
-Art. 83
-
-Unterorgan «One Health»
-
-1 Um die zuständigen Bundesämter bei der Erkennung, Überwachung, Verhütung
-
-und Bekämpfung von Zoonosen und Vektoren sowie bei der Bearbeitung und Koordination von weiteren bereichsübergreifenden Themen zu unterstützen, setzt das
-Koordinationsorgan Epidemiengesetz ein ständiges Unterorgan (Unterorgan «One
-Health») ein.
-2 Der Vorsitz wird von einem ständigen Mitglied des Koordinationsorgans Epidemi-
-
-engesetz ausgeübt. Das Sekretariat wird vom BLV geführt.
-Art. 84
-
-Zusammensetzung des Unterorgans «One Health»
+###### Art. 84 Zusammensetzung desUnterorgans «One Health»
 
 Das Unterorgan «One Health» setzt sich zusammen aus:
-a.
 
-je einer Vertreterin oder einem Vertreter des BAG, des BLV, des BAFU und
-des Bundesamtes für Landwirtschaft;
+- a. je einer Vertreterin oder einem Vertreter des BAG, des BLV, des BAFU und des Bundesamtes für Landwirtschaft;
+- b. je einer Kantonsärztin oder einem Kantonsarzt, einer Kantonschemikerin oder einem Kantonschemiker, einer Kantonsapothekerin oder einem Kantonsapotheker und einer Kantonstierärztin oder einem Kantonstierarzt;
+- c. der Chefin oder dem Chef Veterinärdienst der Armee;
+- d. bei Bedarf und fallweise aus Fachleuten und Vertreterinnen oder Vertretern weiterer betroffener Institutionen.
 
-b.
+## 3. Abschnitt: Eidgenössische Kommission für Impffragen
 
-je einer Kantonsärztin oder einem Kantonsarzt, einer Kantonschemikerin
-oder einem Kantonschemiker, einer Kantonsapothekerin oder einem Kantonsapotheker und einer Kantonstierärztin oder einem Kantonstierarzt;
+###### Art. 85 Zusammensetzung
 
-c.
+<sup>1</sup>
 
-der Chefin oder dem Chef Veterinärdienst der Armee;
+Die Mitglieder der Eidgenössischen Kommission für Impffragen (EKIF) müssen insbesondere in einem der folgenden Bereiche über wissenschaftliche oder praktische Kenntnisse verfügen:
 
-d.
+- a. Vakzinologie, Immunologie;
+- b. Epidemiologie, öffentliche Gesundheit;
+- c. Allgemeinmedizin, Pädiatrie, Reisemedizin, Infektiologie, Präventivmedizin, schulärztlicher Dienst;
+- d. Mikrobiologie.
 
-bei Bedarf und fallweise aus Fachleuten und Vertreterinnen oder Vertretern
-weiterer betroffener Institutionen.
+<sup>2</sup> Die Mitglieder der EKIF üben ihr Amt persönlich und unabhängig aus.
 
-25
+###### Art. 86 Kriterien zur Feststellung eines Zusammenhangs zwischen einer Impfung und einem Impfschaden
 
-818.101.1
+<sup>1</sup> Die EKIF entwickelt medizinische Kriterien, mit denen der Zusammenhang zwischen einer Impfung und einem Schaden näher bestimmt werden kann. Sie berücksichtigt dabei international anerkannte wissenschaftliche Kriterien sowie die vom Schweizerischen Heilmittelinstitut zur Beurteilung unerwünschter Arzneimittelwirkungen verwendeten Kriterien.
 
-Krankheitsbekämpfung
+<sup>2</sup>
 
-3. Abschnitt: Eidgenössische Kommission für Impffragen
-Art. 85
+Sie führt eine öffentlich zugängliche Liste insbesondere mit:
 
-Zusammensetzung
+- a. bereits anerkannten unerwünschten Impferscheinungen;
+- b. Kriterien zur Beurteilung des Zusammenhangs zwischen einer Impfung und einem Schaden;
+- c. Kriterien zur Festsetzung des Schweregrads unerwünschter Impferscheinungen, insbesondere wenn der Schaden zu einer Hospitalisierung, zu Invalidität, zum Tod oder zu einem anderen Ereignis oder einer Einschränkung geführt hat.
 
-1 Die Mitglieder der Eidgenössischen Kommission für Impffragen (EKIF) müssen
+<sup>3</sup> Die EKIF passt die Liste periodisch an und berücksichtigt dabei bestehende wissenschaftliche Erkenntnisse.
 
-insbesondere in einem der folgenden Bereiche über wissenschaftliche oder praktische Kenntnisse verfügen:
-a.
+###### Art. 87 Organisation und Sekretariat
 
-Vakzinologie, Immunologie;
+<sup>1</sup> Die EKIF bestimmt ihre Organisation und Arbeitsweise in einem Reglement.
 
-b.
+<sup>2</sup> Sie ist administrativ dem BAG angegliedert. Das BAG führt das Sekretariat.
 
-Epidemiologie, öffentliche Gesundheit;
+## 4. Abschnitt: Aufbewahrung von Dokumenten und Daten
 
-c.
+###### Art. 88
 
-Allgemeinmedizin, Pädiatrie, Reisemedizin, Infektiologie, Präventivmedizin, schulärztlicher Dienst;
+<sup>1</sup> Das BAG und die zuständigen kantonalen Behörden müssen die zur Identifizierung von Personen notwendigen Dokumente und Daten anonymisieren oder vernichten, sobald sie nicht mehr für Massnahmen nach den Artikeln 15 sowie 33–38 EpG benötigt werden, spätestens jedoch nach zehn Jahren.
 
-d.
+<sup>2</sup> Sie vernichten die Meldeformulare der Meldungen nach den Artikeln 6–9 nach der elektronischen Erfassung und der Datenbereinigung, spätestens jedoch nach zehn Jahren.
 
-Mikrobiologie.
+<sup>3</sup>
 
-2 Die Mitglieder der EKIF üben ihr Amt persönlich und unabhängig aus.
+Sie vernichten folgende Dokumente und Daten nach der Auswertung, spätestens jedoch nach zwei Jahren:
 
-Art. 86
+- a. die zur Identifizierung von Personen erhobenen Daten im Rahmen von epidemiologischen Abklärungen (Art. 15–17);
+- b. die Kontaktkarten (Art. 49);
+- c. die Fragebogen zum Gesundheitszustand (Art. 51);
+- d. die Passagierlisten (Art. 59 Abs. 3).
 
-Kriterien zur Feststellung eines Zusammenhangs zwischen einer
-Impfung und einem Impfschaden
+## 5. Abschnitt: Informationssystem
 
-1 Die EKIF entwickelt medizinische Kriterien, mit denen der Zusammenhang zwi-
+###### Art. 89 Systemverantwortung
 
-schen einer Impfung und einem Schaden näher bestimmt werden kann. Sie berücksichtigt dabei international anerkannte wissenschaftliche Kriterien sowie die vom
-Schweizerischen Heilmittelinstitut zur Beurteilung unerwünschter Arzneimittelwirkungen verwendeten Kriterien.
-2 Sie führt eine öffentlich zugängliche Liste insbesondere mit:
+<sup>1</sup> Das BAG sorgt für den Betrieb des Informationssystems nach Artikel 60 EpG und stellt die Verfügbarkeit des Systems sicher.
 
-a.
+<sup>2</sup> Es trägt die Verantwortung für das Informationssystem. Es legt in einem Bearbeitungsreglement insbesondere die Massnahmen fest, die zur Gewährleistung des Datenschutzes und der Datensicherheit notwendig sind.
 
-bereits anerkannten unerwünschten Impferscheinungen;
+<sup>3</sup> Die Vollzugsbehörden, die das Informationssystem benutzen, sind in ihrem Bereich dafür verantwortlich, dass die Massnahmen nach Absatz 2 vollzogen werden. Die Kantone treffen organisatorische und technische Massnahmen gegen unbefugtes Bearbeiten und Entwenden der Daten.
 
-b.
+###### Art. 90 Struktur des Informationssystems und Inhalt der Datensammlungen
 
-Kriterien zur Beurteilung des Zusammenhangs zwischen einer Impfung und
-einem Schaden;
+<sup>1</sup>
 
-c.
+Das Informationssystem besteht aus:
 
-Kriterien zur Festsetzung des Schweregrads unerwünschter Impferscheinungen, insbesondere wenn der Schaden zu einer Hospitalisierung, zu Invalidität, zum Tod oder zu einem anderen Ereignis oder einer Einschränkung geführt hat.
+- a. dem System «Meldungen»;
+- b. dem Modul «Kontaktmanagement».
 
-3 Die EKIF passt die Liste periodisch an und berücksichtigt dabei bestehende wis-
+<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^13] über die militärischen Informationssysteme integriert.
 
-senschaftliche Erkenntnisse.
-Art. 87
+<sup>3</sup> Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtungen.
 
-Organisation und Sekretariat
+<sup>4</sup> Das Modul «Kontaktmanagement» enthält die Daten von Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder die Krankheitserreger ausscheiden; es enthält zudem die Daten von Personen, mit denen die betroffene Person Kontakt hatte.
 
-1 Die EKIF bestimmt ihre Organisation und Arbeitsweise in einem Reglement.
-2 Sie ist administrativ dem BAG angegliedert. Das BAG führt das Sekretariat.
+###### Art. 91 Datenerfassung im System «Meldungen»
 
-26
+<sup>1</sup> Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–8 erhoben und dem BAG gemeldet werden.
 
-Epidemienverordnung
+<sup>2</sup> Es kann zusätzlich die Ergebnisse von epidemiologischen Abklärungen (Art. 17) sowie die Daten zur Referenzdiagnostik (Art. 23 und 24) erfassen.
 
-818.101.1
+<sup>3</sup>
 
-4. Abschnitt: Aufbewahrung von Dokumenten und Daten
-Art. 88
-1 Das BAG und die zuständigen kantonalen Behörden müssen die zur Identifizierung
-von Personen notwendigen Dokumente und Daten anonymisieren oder vernichten,
-sobald sie nicht mehr für Massnahmen nach den Artikeln 15 sowie 33–38 EpG
-benötigt werden, spätestens jedoch nach zehn Jahren.
-2 Sie vernichten die Meldeformulare der Meldungen nach den Artikeln 6–9 nach der
+Die Kantonsärztinnen und Kantonsärzte erfassen im System «Meldungen» folgende Daten zu Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder die Krankheitserreger ausscheiden:
 
-elektronischen Erfassung und der Datenbereinigung, spätestens jedoch nach zehn
-Jahren.
-3 Sie vernichten folgende Dokumente und Daten nach der Auswertung, spätestens
+- a. die getroffenen Massnahmen zur Verhütung und Bekämpfung übertragbarer Krankheiten (Art. 13);
+- b. die Ergebnisse von epidemiologischen Abklärungen (Art. 15);
+- c. die Ergänzungen und Änderungen von Daten nach Artikel 12.
 
-jedoch nach zwei Jahren:
-a.
+###### Art. 92 Datenerfassung im Modul «Kontaktmanagement»
 
-die zur Identifizierung von Personen erhobenen Daten im Rahmen von epidemiologischen Abklärungen (Art. 15–17);
+<sup>1</sup>
 
-b.
+Das BAG und die Kantonsärztinnen und Kantonsärzte erfassen im Modul «Kontaktmanagement» die folgenden epidemiologischen Informationen und Daten zu Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder die Krankheitserreger ausscheiden, sowie zu Personen, mit denen die betroffene Person Kontakt hatte:
 
-die Kontaktkarten (Art. 49);
+- a. Vorname und Name;
+- b. Geburtsdatum;
+- c. Geschlecht;
+- d. Adresse;
+- e. berufliche Tätigkeit und, sofern relevant, Arbeitsort;
+- f. Impf- oder Immunstatus;
+- g. Angaben über Reisewege, Aufenthaltsorte, eingenommene Nahrungsmittel und Kontakte mit Personen, Tieren und Gegenständen;
+- h. Ergebnisse von medizinischen Untersuchungen;
+- i. erfolgte Kontaktaufnahme durch die zuständige Behörde und weitere getroffene Massnahmen;
+- j. bei Personen, die krank oder krankheitsverdächtig sind: den Manifestationsbeginn.
 
-c.
+<sup>2</sup>
 
-die Fragebogen zum Gesundheitszustand (Art. 51);
+Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen erfüllt sind:
 
-d.
+- a. Die Meldung des klinischen Befunds enthält die Angabe des Vornamens und Namens sowie der Adresse und der Telefonnummer der betroffenen Person.
+- b. Es sind Massnahmen gegenüber Personen erforderlich, mit denen die betroffene Person Kontakt hatte.
+- c. Die öffentliche Gesundheit ist gefährdet.
 
-die Passagierlisten (Art. 59 Abs. 3).
+###### Art. 93 Zugriff auf das System «Meldungen»
 
-5. Abschnitt: Informationssystem
-Art. 89
+<sup>1</sup>
 
-Systemverantwortung
+Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
-1 Das BAG sorgt für den Betrieb des Informationssystems nach Artikel 60 EpG und
+- a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
+- a<sup>bis</sup>.[^14] im Abrufverfahren, beschränkt auf Meldungen zum Coronavirus Sars-<br> CoV-2 und nur zum Zweck der Generierung des Freischaltcodes: die Mitarbeiterinnen und Mitarbeiter der Infoline nach Artikel 7 Absatz 1 Buchstabe c der Verordnung vom 24. Juni 2020[^15] über das Proximity-Tracing-System für das Coronavirus Sars-CoV-2;
+- b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
-stellt die Verfügbarkeit des Systems sicher.
-2 Es trägt die Verantwortung für das Informationssystem. Es legt in einem Bearbei-
+<sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
 
-tungsreglement insbesondere die Massnahmen fest, die zur Gewährleistung des
-Datenschutzes und der Datensicherheit notwendig sind.
-3 Die Vollzugsbehörden, die das Informationssystem benutzen, sind in ihrem Be-
+<sup>3</sup> Das BAG erteilt die individuellen Zugriffsrechte und regelt die entsprechende Authentifizierung.
 
-reich dafür verantwortlich, dass die Massnahmen nach Absatz 2 vollzogen werden.
-Die Kantone treffen organisatorische und technische Massnahmen gegen unbefugtes
-Bearbeiten und Entwenden der Daten.
-Art. 90
+###### Art. 94 Zugriff auf das Modul «Kontaktmanagement»
 
-Struktur des Informationssystems und Inhalt der Datensammlungen
+<sup>1</sup>
 
-1 Das Informationssystem besteht aus:
+Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das Modul «Kontaktmanagement»:
 
-a.
+- a. Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
+- b. im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
+- c. im Abrufverfahren: die oder der Beauftragte des Bundesrates für den Koordinierten Sanitätsdienst, Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
 
-dem System «Meldungen»;
+<sup>2</sup> Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement» lesen, erfassen, mutieren und löschen.
 
-b.
+<sup>3</sup> Das BAG erteilt die individuellen Zugriffsrechte und regelt die entsprechende Authentifizierung.
 
-dem Modul «Kontaktmanagement».
+###### Art. 95 Zugriff auf das Informationssystem durch beauftragte Dritte
 
-2 Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations-
+<sup>1</sup> Erteilt die zuständige Behörde für die Erfüllung ihrer Aufgaben nach dem EpG Dritten den Auftrag, bestimmte Daten zu bearbeiten, so kann das BAG ihnen den Zugriff im Abrufverfahren auf diejenigen Personendaten, einschliesslich der Daten über die Gesundheit, gewähren, welche die Dritten für die ihnen übertragene Aufgabe benötigen.
 
-und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verord-
+<sup>2</sup> Die Zugriffsrechte sowie die zur Gewährleistung des Datenschutzes erforderlichen Massnahmen sind im Rahmen des Auftrags festzulegen.
 
-27
+###### Art. 96 Datensicherheit
 
-818.101.1
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^16] zum Bundesgesetz über den Datenschutz.
 
-Krankheitsbekämpfung
-
-nung vom 16. Dezember 200913 über die militärischen Informationssysteme integriert.
-3 Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtun-
-
-gen.
-4 Das Modul «Kontaktmanagement» enthält die Daten von Personen, die krank,
-
-krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder die Krankheitserreger ausscheiden; es enthält zudem die Daten von Personen, mit denen die
-betroffene Person Kontakt hatte.
-Art. 91
-
-Datenerfassung im System «Meldungen»
-
-1 Das BAG erfasst im System «Meldungen» alle Daten, die nach den Artikeln 6–8
-
-erhoben und dem BAG gemeldet werden.
-2 Es kann zusätzlich die Ergebnisse von epidemiologischen Abklärungen (Art. 17)
-
-sowie die Daten zur Referenzdiagnostik (Art. 23 und 24) erfassen.
-3 Die Kantonsärztinnen und Kantonsärzte erfassen im System «Meldungen» folgen-
-
-de Daten zu Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig sind oder die Krankheitserreger ausscheiden:
-a.
-
-die getroffenen Massnahmen zur Verhütung und Bekämpfung übertragbarer
-Krankheiten (Art. 13);
-
-b.
-
-die Ergebnisse von epidemiologischen Abklärungen (Art. 15);
-
-c.
-
-die Ergänzungen und Änderungen von Daten nach Artikel 12.
-
-Art. 92
-
-Datenerfassung im Modul «Kontaktmanagement»
-
-1 Das BAG und die Kantonsärztinnen und Kantonsärzte erfassen im Modul «Kon-
-
-taktmanagement» die folgenden epidemiologischen Informationen und Daten zu
-Personen, die krank, krankheitsverdächtig, angesteckt oder ansteckungsverdächtig
-sind oder die Krankheitserreger ausscheiden, sowie zu Personen, mit denen die
-betroffene Person Kontakt hatte:
-
-13
-
-28
-
-a.
-
-Vorname und Name;
-
-b.
-
-Geburtsdatum;
-
-c.
-
-Geschlecht;
-
-d.
-
-Adresse;
-
-e.
-
-berufliche Tätigkeit und, sofern relevant, Arbeitsort;
-
-f.
-
-Impf- oder Immunstatus;
-
-g.
-
-Angaben über Reisewege, Aufenthaltsorte, eingenommene Nahrungsmittel
-und Kontakte mit Personen, Tieren und Gegenständen;
-
-h.
-
-Ergebnisse von medizinischen Untersuchungen;
-
-SR 510.911
-
-Epidemienverordnung
-
-818.101.1
-
-i.
-
-erfolgte Kontaktaufnahme durch die zuständige Behörde und weitere getroffene Massnahmen;
-
-j.
-
-bei Personen, die krank oder krankheitsverdächtig sind: den Manifestationsbeginn.
-
-2 Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzun-
-
-gen erfüllt sind:
-a.
-
-Die Meldung des klinischen Befunds enthält die Angabe des Vornamens und
-Namens sowie der Adresse und der Telefonnummer der betroffenen Person.
-
-b.
-
-Es sind Massnahmen gegenüber Personen erforderlich, mit denen die betroffene Person Kontakt hatte.
-
-c.
-
-Die öffentliche Gesundheit ist gefährdet.
-
-Art. 93
-
-Zugriff auf das System «Meldungen»
-
-1 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG
-
-notwendig ist, Zugriff auf das System «Meldungen»:
-a.
-
-die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-
-b.
-
-im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
-
-2 Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen,
-
-erfassen, mutieren und löschen.
-3 Das BAG erteilt die individuellen Zugriffsrechte und regelt die entsprechende
-
-Authentifizierung.
-Art. 94
-
-Zugriff auf das Modul «Kontaktmanagement»
-
-1 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG
-
-notwendig ist, Zugriff auf das Modul «Kontaktmanagement»:
-a.
-
-Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten
-des BAG;
-
-b.
-
-im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
-
-c.
-
-im Abrufverfahren: die oder der Beauftragte des Bundesrates für den Koordinierten Sanitätsdienst, Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
-
-2 Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement»
-
-lesen, erfassen, mutieren und löschen.
-3 Das BAG erteilt die individuellen Zugriffsrechte und regelt die entsprechende
-
-Authentifizierung.
-
-29
-
-818.101.1
-Art. 95
-
-Krankheitsbekämpfung
-
-Zugriff auf das Informationssystem durch beauftragte Dritte
-
-1 Erteilt die zuständige Behörde für die Erfüllung ihrer Aufgaben nach dem EpG
-
-Dritten den Auftrag, bestimmte Daten zu bearbeiten, so kann das BAG ihnen den
-Zugriff im Abrufverfahren auf diejenigen Personendaten, einschliesslich der Daten
-über die Gesundheit, gewähren, welche die Dritten für die ihnen übertragene Aufgabe benötigen.
-2 Die Zugriffsrechte sowie die zur Gewährleistung des Datenschutzes erforderlichen
-
-Massnahmen sind im Rahmen des Auftrags festzulegen.
-Art. 96
-
-Datensicherheit
-
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 199314 zum Bundesgesetz über den Datenschutz.
-Art. 97
-
-Protokollierung
+###### Art. 97 Protokollierung
 
 Die Zugriffe auf das Informationssystem werden laufend protokolliert. Die Protokollierungen werden ein Jahr lang aufbewahrt.
-Art. 98
 
-Aufbewahrung von Daten zur Identifizierung von Personen
+###### Art. 98 Aufbewahrung von Daten zur Identifizierung von Personen
 
-1 Personendaten im System «Meldungen» und im Modul «Kontaktmanagement»
+<sup>1</sup> Personendaten im System «Meldungen» und im Modul «Kontaktmanagement» werden anonymisiert oder gelöscht, sobald sie nicht mehr für Massnahmen gegenüber einzelnen Personen nach den Artikeln 33–38 EpG benötigt werden, spätestens aber zehn Jahre nach ihrer Erhebung.
 
-werden anonymisiert oder gelöscht, sobald sie nicht mehr für Massnahmen gegenüber einzelnen Personen nach den Artikeln 33–38 EpG benötigt werden, spätestens
-aber zehn Jahre nach ihrer Erhebung.
-2 Erfordern die Besonderheiten einer Krankheit eine längere Aufbewahrungsdauer,
+<sup>2</sup> Erfordern die Besonderheiten einer Krankheit eine längere Aufbewahrungsdauer, so werden die Daten nach Absatz 1 spätestens nach 30 Jahren gelöscht. Eine längere Aufbewahrungsdauer ist insbesondere bei chronischen Krankheiten und bei Krankheiten mit einer langen Inkubationszeit gerechtfertigt.
 
-so werden die Daten nach Absatz 1 spätestens nach 30 Jahren gelöscht. Eine längere
-Aufbewahrungsdauer ist insbesondere bei chronischen Krankheiten und bei Krankheiten mit einer langen Inkubationszeit gerechtfertigt.
-Art. 99
+###### Art. 99 Bearbeitung zu statistischen Zwecken
 
-Bearbeitung zu statistischen Zwecken
+<sup>1</sup>
 
-1 Das BAG kann die folgenden Daten von Personen im System «Meldungen» zu
+Das BAG kann die folgenden Daten von Personen im System «Meldungen» zu Zwecken der Statistik bearbeiten:
 
-Zwecken der Statistik bearbeiten:
+- a. Gemeindenummer des Bundesamtes für Statistik;
+- b. Wohnkanton und Wohnsitzland;
+- c. Geburtsjahr;
+- d. Geburtsmonat, wenn die Person jünger ist als 2 Jahre;
+- e. Geschlecht;
+- f. Staatsangehörigkeit;
+- g. berufliche Tätigkeit;
+- h. Herkunftsland.
 
-14
+<sup>2</sup> Lassen die Daten in ihrer Kombination Rückschlüsse auf die Identität der betreffenden Person zu, so sind die Daten zu anonymisieren, sobald der Zweck der Statistik erreicht ist.
 
-30
+## 6. Abschnitt: Gesuch für eine Entschädigung oder eine Genugtuung <br>bei Schäden aus Impffolgen
 
-a.
+###### Art. 100 Gesuchstellerin oder Gesuchsteller
 
-Gemeindenummer des Bundesamtes für Statistik;
+Ein Gesuch für eine Entschädigung nach Artikel 64 EpG oder eine Genugtuung nach Artikel 65 EpG kann von der geschädigten Person oder ihrer gesetzlichen Vertretung gestellt werden.
 
-b.
+###### Art. 101 Erforderliche Angaben und Belege
 
-Wohnkanton und Wohnsitzland;
+<sup>1</sup>
 
-c.
+Das Gesuch muss die zur Beurteilung notwendigen Angaben und Belege enthalten, insbesondere:
 
-Geburtsjahr;
+- a. ein vollständig und wahrheitsgetreu ausgefülltes Gesuchsformular;
+- b. eine ärztliche Bescheinigung, die den Impfschaden dokumentiert und Angaben zum Impfstoff enthält;
+- c. eine Ermächtigung zum Einholen von Auskünften bei der behandelnden Ärztin oder dem behandelnden Arzt;
+- d. Angaben, die für die Höhe der Entschädigung oder Genugtuung massgeblich sind, wie Angaben über bereits erhaltene Entschädigungen oder Genugtuungen sowie eine detaillierte Auflistung des noch nicht gedeckten Schadens.
 
-d.
+<sup>2</sup> Das EDI stellt das Gesuchsformular in geeigneter Form zur Verfügung.
 
-Geburtsmonat, wenn die Person jünger ist als 2 Jahre;
+# 7. Kapitel: Vollzug
 
-e.
+## 1. Abschnitt: Kantone
 
-Geschlecht;
+###### Art. 102 Aufgaben der kantonalen Vollzugsbehörden
 
-f.
+<sup>1</sup>
 
-Staatsangehörigkeit;
+Die Kantone überwachen die Einhaltung:
 
-g.
+- a. der Meldepflicht nach Artikel 12 EpG;
+- b. des Sterilisationsverfahrens nach Artikel 25 Absatz 1;
+- c. der Präventionsmassnahmen nach den Artikeln 27–30 sowie der Massnahmen nach Artikel 31 in den kantonalen Kollektivunterkünften für Asylsuchende;
+- d. der Prioritätenliste nach Artikel 61 bei der Zuteilung von Heilmitteln;
+- e. der Hygienemassnahmen nach Artikel 66.
 
-berufliche Tätigkeit;
+<sup>2</sup> Sie vollziehen die Massnahmen, die der Bundesrat in einer besonderen Lage nach Artikel 6 EpG oder einer ausserordentlichen Lage nach Artikel 7 EpG anordnet, soweit er keine anderweitige Regelung trifft.
 
-h.
+<sup>3</sup> Sie bezeichnen die Behörden und Institutionen, die im kantonalen Aufgabenbereich für den Vollzug des Epidemiengesetzes und dieser Verordnung zuständig sind.
 
-Herkunftsland.
+###### Art. 103 Zusammenarbeit zwischen den kantonalen und den eidgenössischen Vollzugsbehörden
 
-SR 235.11
+<sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-Epidemienverordnung
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^17] erfüllt werden.
 
-818.101.1
+###### Art. 104 Berichterstattung
 
-2 Lassen die Daten in ihrer Kombination Rückschlüsse auf die Identität der betref-
+<sup>1</sup> Das BAG kann von den Kantonen bei Bedarf verlangen, dass sie über den Vollzug des EpG, über besondere Ereignisse sowie über die Umsetzung der nationalen Ziele, Strategien und Programme Bericht erstatten.
 
-fenden Person zu, so sind die Daten zu anonymisieren, sobald der Zweck der Statistik erreicht ist.
+<sup>2</sup> Es legt Zeitpunkt und Art der Berichterstattung fest und stellt den Kantonen entsprechende Hilfsmittel in Form von Fragebogen oder Tabellen zur Verfügung.
 
-6. Abschnitt:
-Gesuch für eine Entschädigung oder eine Genugtuung
-bei Schäden aus Impffolgen
-Art. 100
+## 2. Abschnitt: Bund
 
-Gesuchstellerin oder Gesuchsteller
+###### Art. 105 Aufgaben des BAG
 
-Ein Gesuch für eine Entschädigung nach Artikel 64 EpG oder eine Genugtuung nach
-Artikel 65 EpG kann von der geschädigten Person oder ihrer gesetzlichen Vertretung
-gestellt werden.
-Art. 101
+<sup>1</sup>
 
-Erforderliche Angaben und Belege
+Das BAG überwacht die Einhaltung:
 
-1 Das Gesuch muss die zur Beurteilung notwendigen Angaben und Belege enthalten,
+- a. des Verbots der heterologen Transplantation von menschlicher Dura mater nach Artikel 26;
+- b. der Bewilligungspflicht für die Gelbfieberimpfung nach Artikel 41;
+- c. der Pflicht zur betrieblichen Vorbereitung nach den Artikeln 55 und 56.
 
-insbesondere:
-a.
+<sup>2</sup> Es kann die Aufgaben nach Absatz 1 im Einzelfall an die Kantone übertragen.
 
-ein vollständig und wahrheitsgetreu ausgefülltes Gesuchsformular;
+###### Art. 106 Zusammenarbeit des BAG mit anderen Behörden
 
-b.
+<sup>1</sup>
 
-eine ärztliche Bescheinigung, die den Impfschaden dokumentiert und Angaben zum Impfstoff enthält;
+Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusammen bei:
 
-c.
+- a. der Überwachung von übertragbaren Krankheiten, die von Tieren oder Lebensmitteln stammen oder die durch Vektoren übertragen werden;
+- b. der Anordnung von Massnahmen.
 
-eine Ermächtigung zum Einholen von Auskünften bei der behandelnden
-Ärztin oder dem behandelnden Arzt;
+<sup>2</sup> Es informiert bei der Anordnung eines vorübergehenden Ausreiseverbots (Art. 41 Abs. 4 EpG) das SEM über Art und Dauer der getroffenen Massnahmen. Es tauscht mit dem SEM und den zuständigen kantonalen Behörden Informationen zum Vollzug des Ausreiseverbots aus.
 
-d.
+# 8. Kapitel: Schlussbestimmungen
 
-Angaben, die für die Höhe der Entschädigung oder Genugtuung massgeblich
-sind, wie Angaben über bereits erhaltene Entschädigungen oder Genugtuungen sowie eine detaillierte Auflistung des noch nicht gedeckten Schadens.
-
-2 Das EDI stellt das Gesuchsformular in geeigneter Form zur Verfügung.
-
-7. Kapitel: Vollzug
-1. Abschnitt: Kantone
-Art. 102
-
-Aufgaben der kantonalen Vollzugsbehörden
-
-1 Die Kantone überwachen die Einhaltung:
-
-a.
-
-der Meldepflicht nach Artikel 12 EpG;
-
-b.
-
-des Sterilisationsverfahrens nach Artikel 25 Absatz 1;
-
-c.
-
-der Präventionsmassnahmen nach den Artikeln 27–30 sowie der Massnahmen nach Artikel 31 in den kantonalen Kollektivunterkünften für Asylsuchende;
-
-d.
-
-der Prioritätenliste nach Artikel 61 bei der Zuteilung von Heilmitteln;
-
-e.
-
-der Hygienemassnahmen nach Artikel 66.
-31
-
-818.101.1
-
-Krankheitsbekämpfung
-
-2 Sie vollziehen die Massnahmen, die der Bundesrat in einer besonderen Lage nach
-
-Artikel 6 EpG oder einer ausserordentlichen Lage nach Artikel 7 EpG anordnet,
-soweit er keine anderweitige Regelung trifft.
-3 Sie bezeichnen die Behörden und Institutionen, die im kantonalen Aufgabenbe-
-
-reich für den Vollzug des Epidemiengesetzes und dieser Verordnung zuständig sind.
-Art. 103
-
-Zusammenarbeit zwischen den kantonalen und den eidgenössischen
-Vollzugsbehörden
-
-1 Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen
-
-ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung,
-der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
-2 Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen,
-
-damit die internationalen Verpflichtungen der Schweiz nach den IGV15 erfüllt
-werden.
-Art. 104
-
-Berichterstattung
-
-1 Das BAG kann von den Kantonen bei Bedarf verlangen, dass sie über den Vollzug
-
-des EpG, über besondere Ereignisse sowie über die Umsetzung der nationalen Ziele,
-Strategien und Programme Bericht erstatten.
-2 Es legt Zeitpunkt und Art der Berichterstattung fest und stellt den Kantonen ent-
-
-sprechende Hilfsmittel in Form von Fragebogen oder Tabellen zur Verfügung.
-
-2. Abschnitt: Bund
-Art. 105
-
-Aufgaben des BAG
-
-1 Das BAG überwacht die Einhaltung:
-
-a.
-
-des Verbots der heterologen Transplantation von menschlicher Dura mater
-nach Artikel 26;
-
-b.
-
-der Bewilligungspflicht für die Gelbfieberimpfung nach Artikel 41;
-
-c.
-
-der Pflicht zur betrieblichen Vorbereitung nach den Artikeln 55 und 56.
-
-2 Es kann die Aufgaben nach Absatz 1 im Einzelfall an die Kantone übertragen.
-
-Art. 106
-
-Zusammenarbeit des BAG mit anderen Behörden
-
-1 Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone
-
-zusammen bei:
-a.
-
-15
-
-32
-
-der Überwachung von übertragbaren Krankheiten, die von Tieren oder Lebensmitteln stammen oder die durch Vektoren übertragen werden;
-SR 0.818.103
-
-Epidemienverordnung
-
-b.
-
-818.101.1
-
-der Anordnung von Massnahmen.
-
-2 Es informiert bei der Anordnung eines vorübergehenden Ausreiseverbots (Art. 41
-
-Abs. 4 EpG) das SEM über Art und Dauer der getroffenen Massnahmen. Es tauscht
-mit dem SEM und den zuständigen kantonalen Behörden Informationen zum Vollzug des Ausreiseverbots aus.
-
-8. Kapitel: Schlussbestimmungen
-Art. 107
-
-Aufhebung anderer Erlasse
+###### Art. 107 Aufhebung anderer Erlasse
 
 Folgende Verordnungen werden aufgehoben:
-1.
 
-Verordnung vom 20. November 200216 über die Prävention der CreutzfeldtJakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 1. Verordnung vom 20. November 2002[^18] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^19];
+- 3. Verordnung vom 17. Juni 1974[^20] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^21] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^22] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^23] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^24];
+- 8. Verordnung vom 2. Dezember 1985[^25] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^26] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
-2.
+###### Art. 108 Übergangsbestimmungen
 
-Influenza-Pandemieverordnung vom 27. April 200517;
+<sup>1</sup> Kantonsärztinnen und Kantonsärzte, die ihr Amt nach dem bisherigen Recht ausüben, sind dazu weiterhin berechtigt.
 
-3.
+<sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
-Verordnung vom 17. Juni 197418 über den Grenzsanitätsdienst;
-
-4.
-
-Verordnung des EDI vom 9. Dezember 200519 über grenzsanitätsdienstliche
-Massnahmen;
-
-5.
-
-Verordnung des EDI vom 15. Dezember 200320 zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-
-6.
-
-Verordnung vom 22. Dezember 197621 über die kostenlosen Impfungen;
-
-7.
-
-Melde-Verordnung vom 13. Januar 199922;
-
-8.
-
-Verordnung vom 2. Dezember 198523 über Beiträge an die Bekämpfung von
-Krankheiten;
-
-9.
-
-Verordnung vom 17. Juni 197424 über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
-
-Art. 108
-
-Übergangsbestimmungen
-
-1 Kantonsärztinnen und Kantonsärzte, die ihr Amt nach dem bisherigen Recht ausü-
-
-ben, sind dazu weiterhin berechtigt.
-2 Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis
-
-zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten
-dieser Verordnung gültig.
-16
-17
-18
-19
-20
-21
-22
-23
-24
-
-[AS 2002 3902]
-[AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9]
-[AS 1974 1102, 2003 4837]
-[AS 2005 6643]
-[AS 2003 4839, 2009 2805]
-[AS 1976 2820]
-[AS 1999 1092, 2001 3294 Ziff. II 12, 2003 4841, 2013 3041 Ziff. I 10]
-[AS 1985 1997, 2006 4705 Ziff. II 83]
-[AS 1974 1105, 1991 370 Anhang Ziff. 12, 2007 1469 Anhang 4 Ziff. 48]
-
-33
-
-818.101.1
-Art. 109
-
-Krankheitsbekämpfung
-
-Inkrafttreten
+###### Art. 109 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2016 in Kraft.
 
-34
+[^1]: SR 818.101
+[^2]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^3]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^4]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^5]: Fassung gemäss Ziff. III 2 der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^6]: SR 811.11
+[^7]: SR 0.818.103
+[^8]: SR 0.818.103
+[^9]: SR 0.818.103
+[^10]: SR 0.818.103
+[^11]: SR 0.818.61
+[^12]: SR 811.11
+[^13]: SR 510.911
+[^14]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft vom 19. Nov. 2020 bis zum 30. Juni 2022 (AS 2020 4733).
+[^15]: SR 818.101.25
+[^16]: SR 235.11
+[^17]: SR 0.818.103
+[^18]: [AS 2002 3902]
+[^19]: [AS 2005 2137, 2007 2941, 2011 5227 Ziff. I 2.9]
+[^20]: [AS 1974 1102, 2003 4837]
+[^21]: [AS 2005 6643]
+[^22]: [AS 2003 4839, 2009 2805]
+[^23]: [AS 1976 2820]
+[^24]: [AS 1999 1092, 2001 3294 Ziff. II 12, 2003 4841, 2013 3041 Ziff. I 10]
+[^25]: [AS 1985 1997, 2006 4705 Ziff. II 83]
+[^26]: [AS 1974 1105, 1991 370 Anhang Ziff. 12, 2007 1469 Anhang 4 Ziff. 48]
