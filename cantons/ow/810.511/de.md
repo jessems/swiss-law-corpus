@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.511"
 title: "Ausführungsbestimmungen über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-02"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.511/versions/1465/show_as_json"
+version: "2020-11-20"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.511/versions/1468/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
-vom 30.10.2020 (Stand 02.11.2020)
+vom 30.10.2020 (Stand 20.11.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -35,6 +35,14 @@ beschliesst:
 
 <sup>2</sup> Für Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die nicht in öffentlich-zugänglichen Einrichtungen und Betrieben stattfinden, gelten die bundesrechtlichen Bestimmungen (höchstens 10 teilnehmende Personen).
 
+###### Art. 2a \* Kontaktdaten von Gästen in Restaurations-, Bar- und Clubbetrieben
+
+<sup>1</sup> Restaurations-, Bar- und Clubbetriebe sind verpflichtet, die Kontaktdaten aller Gäste zu erheben. Bei Familien oder anderen Gruppen mit untereinander bekannten Personen genügt die Erhebung der Kontaktdaten einer Person pro Familie bzw. Gästegruppe. Sitzt eine Gästegruppe an mehreren Tischen, so sind die Kontaktdaten einer Person pro Tisch zu erheben.
+
+<sup>2</sup> Die Kontaktdaten sind nach Möglichkeit mittels eines elektronischen Erfassungssystems zu erheben.
+
+<sup>3</sup> Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen geführten elektronischen Liste aufzubewahren. Die Betriebe gewährleisten, dass die elektronische Liste der Kontaktdaten dem Gesundheitsamt auf dessen Anfrage hin innerhalb von zwei Stunden übermittelt wird.
+
 ###### Art. 3 Sanktionen
 
 <sup>1</sup> Widerhandlungen gegen diese Ausführungsbestimmungen werden nach den Strafbestimmungen des Epidemienrechts des Bundes bestraft.
@@ -45,6 +53,20 @@ beschliesst:
 
 <sup>2</sup> Diese Ausführungsbestimmungen treten am 2. November 2020 in Kraft.
 
+**Informationen zum Erlass:**
+
+Ursprüngliche Fundstelle: OGS 2020, 46
+
+Ursprüngliches Inkrafttreten: 2. November 2020
+
+aufgehobener Erlass:
+
+- Ausführungsbestimmungen über die Massnahmen zur Bekämpfung der Covid-19-Epidemie vom 16. Oktober 2020 (OGS 2020, 40)
+
+geändert durch:
+
+- Nachtrag vom 17. November 2020, in Kraft seit 20. November 2020 (OGS 2020, 47)
+
 OGS 2020, 45
 
 # Änderungstabelle - Nach Beschluss
@@ -52,12 +74,14 @@ OGS 2020, 45
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.10.2020 | 02.11.2020 | Erlass | Erstfassung | OGS 2020, 45 |
+| 17.11.2020 | 20.11.2020 | Art. 2a | eingefügt | OGS 2020, 47 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.2020 | 02.11.2020 | Erstfassung | OGS 2020, 45 |
+| Art. 2a | 17.11.2020 | 20.11.2020 | eingefügt | OGS 2020, 47 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
