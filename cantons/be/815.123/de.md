@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-07"
-source: "https://www.lexfind.ch/tolv/191881/de"
+version: "2020-11-20"
+source: "https://www.lexfind.ch/tolv/191986/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 07.11.2020)
+vom 04.11.2020 (Stand 20.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -393,7 +393,7 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt am 5. November 2020 um 0.00 Uhr in Kraft.
 2
 
-Die Artikel 2 sowie 6 bis 16 gelten bis am 23. November 2020.
+Die Artikel 2 sowie 6 bis 16 gelten bis am 7. Dezember 2020. *
 
 3
 
@@ -428,26 +428,31 @@ Beschluss
 04.11.2020
 06.11.2020
 06.11.2020
+19.11.2020
 
 Inkrafttreten
 05.11.2020
 07.11.2020
 07.11.2020
+20.11.2020
 
 Element
 Erlass
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
+Art. 28 Abs. 2
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 20-113
 20-116
 20-116
+20-120
 
 815.123
 
@@ -458,23 +463,28 @@ Element
 Erlass
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
+Art. 28 Abs. 2
 
 Beschluss
 04.11.2020
 06.11.2020
 06.11.2020
+19.11.2020
 
 Inkrafttreten
 05.11.2020
 07.11.2020
 07.11.2020
+20.11.2020
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 20-113
 20-116
 20-116
+20-120
