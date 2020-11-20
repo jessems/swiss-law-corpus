@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.716"
 title: "Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie"
 lang: "de"
-version: "2019-12-21"
-source: "https://www.lexfind.ch/tolv/115787/de"
+version: "2020-11-21"
+source: "https://www.lexfind.ch/tolv/192006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21182"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verfügung über die Delegation von Befugnissen der
 Direktion des Innern im Bereich des Denkmalschutzes und
 der Archäologie an das Amt für Denkmalpflege und
 Archäologie
-Vom 27. Mai 2008 (Stand 21. Dezember 2019)
+Vom 27. Mai 2008 (Stand 21. November 2020)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -25,19 +25,17 @@ Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
 verfügt:
 Ziff. 1
 1
-Die Befugnis der Direktion des Innern zur Zustimmung bei archäologischen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1 sowie zur
-Festlegung und Unterbreitung des Zeitplans gemäss § 18 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 19902) wird wie folgt delegiert: *
+Die Befugnis der Direktion des Innern zur Zustimmung bei archäologischen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1, ferner zur
+Anordnung von Abklärungen sowie zur Festlegung und Unterbreitung des
+Zeitplans gemäss § 18 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 19902)
+wird wie folgt delegiert: *
 a) * für archäologische Ausgrabungen im Bereich der Ur- und Frühgeschichte an die Leiterin oder den Leiter der Abteilung Ur- und Frühgeschichte;
 b) * für Bauuntersuchungen und archäologische Ausgrabungen im Bereich
 des Mittelalters und der Neuzeit an die Leiterin oder den Leiter der
 Abteilung Bauforschung und Mittelalterarchäologie.
 2
 …*
-Ziff. 2
-1
-Die Befugnis der Direktion des Innern zur Einleitung des Verfahrens für
-die Unterschutzstellung gemäss § 24 Denkmalschutzgesetz wird an die
-Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. *
+
 1)
 2)
 
@@ -49,11 +47,16 @@ GS 29, 747
 1
 
 153.716
+Ziff. 2
+1
+Die Befugnis der Direktion des Innern zur Einleitung des Verfahrens für
+die Unterschutzstellung gemäss § 24 Denkmalschutzgesetz wird an die
+Leiterin oder den Leiter der Abteilung Denkmalpflege und Bauberatung delegiert. *
 Ziff. 3
 1
 Die Befugnis der Direktion des Innern zur Ausrichtung von kantonalen
 Beiträgen an die Restaurierung von geschützten Denkmälern nach § 4 Abs.
-1 Ziff. 3 der Delegationsverordnung (DelV) 3) in Verbindung mit
+1 Ziff. 3 der Delegationsverordnung (DelV) 1) in Verbindung mit
 §§ 11 Abs. 5 Bst. d und 34 des Denkmalschutzgesetzes wird, sofern der
 Kantonsbeitrag an die Restaurierung den Betrag von 50’000 Franken nicht
 übersteigt, an die Leiterin oder den Leiter der Abteilung Denkmalpflege und
@@ -67,7 +70,7 @@ Ziff. 5 *
 1
 Diese Verfügung tritt am 1. Juli 2008 in Kraft.
 
-3)
+1)
 
 2
 
@@ -132,6 +135,10 @@ Inkrafttreten
 
 21.12.2019
 
+13.11.2020
+
+21.11.2020
+
 Element
 Erlass
 Ziff. 2 Abs.
@@ -160,6 +167,8 @@ Ziff. 1 Abs.
 2
 Ziff. 3 Abs.
 1
+Ziff. 1 Abs.
+1
 
 Änderung
 Erstfassung
@@ -217,6 +226,10 @@ geändert
 
 GS 2019/092
 
+geändert
+
+GS 2020/069
+
 3
 
 153.716
@@ -224,6 +237,7 @@ GS 2019/092
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1
 Ziff. 1 Abs. 1, a)
@@ -245,6 +259,7 @@ Beschluss
 27.05.2008
 07.07.2014
 17.12.2019
+13.11.2020
 07.07.2014
 07.07.2014
 07.07.2014
@@ -262,6 +277,7 @@ Inkrafttreten
 01.07.2008
 07.07.2014
 21.12.2019
+21.11.2020
 07.07.2014
 07.07.2014
 07.07.2014
@@ -277,6 +293,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 eingefügt
@@ -296,6 +313,7 @@ GS Fundstelle
 GS 29, 747
 GS 2014/039
 GS 2019/092
+GS 2020/069
 GS 2014/039
 GS 2014/039
 GS 2014/039
