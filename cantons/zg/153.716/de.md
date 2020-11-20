@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.716"
 title: "Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie"
 lang: "de"
-version: "2019-12-21"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.716/versions/2063/show_as_json"
+version: "2020-11-21"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.716/versions/2159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21182"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Befugnissen der Direktion des Innern im Bereich des Denkmalschutzes und der Archäologie an das Amt für Denkmalpflege und Archäologie
 
-Vom 27. Mai 2008 (Stand 21. Dezember 2019)
+Vom 27. Mai 2008 (Stand 21. November 2020)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -23,7 +23,7 @@ verfügt:
 
 ###### Ziff. 1
 
-<sup>1</sup> Die Befugnis der Direktion des Innern zur Zustimmung bei archäologischen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1 sowie zur Festlegung und Unterbreitung des Zeitplans gemäss § 18 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^2] wird wie folgt delegiert: \*
+<sup>1</sup> Die Befugnis der Direktion des Innern zur Zustimmung bei archäologischen Grabungen und Bauuntersuchungen gemäss § 18 Abs. 1, ferner zur Anordnung von Abklärungen sowie zur Festlegung und Unterbreitung des Zeitplans gemäss § 18 Abs. 2 des Gesetzes über Denkmalpflege, Archäologie und Kulturgüterschutz (Denkmalschutzgesetz) vom 26. April 1990[^2] wird wie folgt delegiert: \*
 
 - a) \* für archäologische Ausgrabungen im Bereich der Ur- und Frühgeschichte an die Leiterin oder den Leiter der Abteilung Ur- und Frühgeschichte;
 - b) \* für Bauuntersuchungen und archäologische Ausgrabungen im Bereich des Mittelalters und der Neuzeit an die Leiterin oder den Leiter der Abteilung Bauforschung und Mittelalterarchäologie.
@@ -67,6 +67,7 @@ GS 29, 747
 | 17.12.2019 | 21.12.2019 | Ziff. 1 Abs. 1 | geändert | GS 2019/092 |
 | 17.12.2019 | 21.12.2019 | Ziff. 1 Abs. 2 | aufgehoben | GS 2019/092 |
 | 17.12.2019 | 21.12.2019 | Ziff. 3 Abs. 1 | geändert | GS 2019/092 |
+| 13.11.2020 | 21.11.2020 | Ziff. 1 Abs. 1 | geändert | GS 2020/069 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -75,6 +76,7 @@ GS 29, 747
 | Erlass | 27.05.2008 | 01.07.2008 | Erstfassung | GS 29, 747 |
 | Ziff. 1 Abs. 1 | 07.07.2014 | 07.07.2014 | geändert | GS 2014/039 |
 | Ziff. 1 Abs. 1 | 17.12.2019 | 21.12.2019 | geändert | GS 2019/092 |
+| Ziff. 1 Abs. 1 | 13.11.2020 | 21.11.2020 | geändert | GS 2020/069 |
 | Ziff. 1 Abs. 1, a) | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
 | Ziff. 1 Abs. 1, b) | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
 | Ziff. 1 Abs. 2 | 07.07.2014 | 07.07.2014 | eingefügt | GS 2014/039 |
