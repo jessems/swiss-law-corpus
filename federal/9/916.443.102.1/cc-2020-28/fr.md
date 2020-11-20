@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201118-fr-pdf-a.pdf"
+version: "2020-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 18 novembre 2020)
+du 16 janvier 2020 (Etat le 21 novembre 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -126,8 +126,8 @@ Décision d’exécution (UE) 2020/1606 de la Commission du
 30 octobre 2020 concernant des mesures de protection provisoires
 motivées par la détection de l’influenza aviaire hautement pathogène
 de sous-type H5N8 aux Pays-Bas, JO L 363 du 3.11.2020, p. 9;
-modifiée par la décision d’exécution (UE) 2020/1670, JO L 377
-du 11.11.2020, p. 13
+modifiée en dernier lieu par la décision d’exécution (UE) 2020/1715,
+JO L 384 du 17.11.2020, p. 14
 
 Décision d’exécution
 (UE) 2020/1654
@@ -147,7 +147,7 @@ provisoires motivées par la détection de l’influenza aviaire hautement
 pathogène de sous-type H5N8 en Allemagne, version du JO L 374
 du 10.11.2020, p. 11
 
-Dans leures annexes, les décisions d’exécution énumèrent les zones de protection et
+Dans leurs annexes, les décisions d’exécution énumèrent les zones de protection et
 les zones de surveillance comme suit:
 Partie A
 
@@ -167,10 +167,12 @@ Allemagne
 Pays-Bas
 Royaume-Uni7
 6
+
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 nov. 2020, en vigueur depuis le
-18 nov. 2020 (RO 2020 4731).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 nov. 2020 (RO 2020 4731). Mise à
+jour par le ch. I de l’O de l’OSAV du 19 nov. 2020, en vigueur depuis le 21 nov. 2020
+(RO 2020 4741).
 Le Royaume-Uni est traité comme un État membre de l’UE jusqu’au 31.12.2020.
 
 3

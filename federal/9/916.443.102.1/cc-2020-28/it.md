@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201118-it-pdf-a.pdf"
+version: "2020-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 18 novembre 2020)
+del 16 gennaio 2020 (Stato 21 novembre 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -125,9 +125,9 @@ Decisione di esecuzione Decisione di esecuzione (UE) 2020/1606 della Commissione
 (UE) 2020/1606
 30 ottobre 2020 relativa ad alcune misure provvisorie di protezione
 contro l’influenza aviaria ad alta patogenicità del sottotipo H5N8 nei
-Paesi Bassi, GU L 363 del 3.11.2020, pag. 9; modificata dalla
-decisione di esecuzione (UE) 2020/1670, GU L 377 dell’11.11.2020,
-pag. 13
+Paesi Bassi, GU L 363 del 3.11.2020, pag. 9; modificata da ultimo
+dalla decisione di esecuzione (UE) 2020/1715, GU L 384 del
+17.11.2020, pag. 14
 Decisione di esecuzione Decisione di esecuzione (UE) 2020/1654 della Commissione del
 (UE) 2020/1654
 6 novembre 2020 relativa ad alcune misure provvisorie di protezione
@@ -159,10 +159,12 @@ Paesi Bassi
 Regno Unito7
 
 6
+
 7
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 16 nov. 2020, in vigore dal 18 nov. 2020
-(RU 2020 4731).
+Nuovo testo giusta il n. I dell’O dell’USAV del 16 nov. 2020 (RU 2020 4731).
+Aggiornato dal n. I dell’O dell’USAV del 19 nov. 2020, in vigore dal 21 nov. 2020
+(RU 2020 4741).
 Il Regno Unito è trattato come uno Stato membro dell’UE fino al 31.12.2020.
 
 3

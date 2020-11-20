@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Verordnung des BLV vom 16. Januar 2020 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2020-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201118-de-pdf-a.pdf"
+version: "2020-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201121/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Aviären Influenza aus bestimmten Mitgliedstaaten
 der Europäischen Union
-vom 16. Januar 2020 (Stand am 18. November 2020)
+vom 16. Januar 2020 (Stand am 21. November 2020)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes
@@ -122,8 +122,9 @@ Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1606 der Kommission vo
 (EU) 2020/1606
 30. Oktober 2020 betreffend bestimmte vorläufige Massnahmen
 zum Schutz vor der hochpathogenen Aviären Influenza des Subtyps
-H5N8 in den Niederlanden, ABl. L 363 vom 3.11.2020, S. 9; geändert durch Durchführungsbeschluss (EU) 2020/1670, ABl. L 377
-vom 11.11.2020, S. 13
+H5N8 in den Niederlanden, ABl. L 363 vom 3.11.2020, S. 9; zuletzt
+geändert durch Durchführungsbeschluss (EU) 2020/1715,
+ABl. L 384 vom 17.11.2020, S. 14
 Durchführungsbeschluss Durchführungsbeschluss (EU) 2020/1654 der Kommission vom
 (EU) 2020/1654
 6. November 2020 betreffend bestimmte vorläufige Massnahmen
@@ -148,8 +149,9 @@ Teil B
 
 6
 
-Fassung gemäss Ziff. I der V des BLV vom 16. Nov. 2020, in Kraft seit 18. Nov. 2020
-(AS 2020 4731).
+Fassung gemäss Ziff. I der V des BLV vom 16. Nov. 2020 (AS 2020 4731). Bereinigt
+gemäss Ziff. I der V des BLV vom 19. Nov. 2020, in Kraft seit 21. Nov. 2020
+(AS 2020 4741).
 
 3
 
