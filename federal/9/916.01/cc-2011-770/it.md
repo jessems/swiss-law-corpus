@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201101-it-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° novembre 2020)
+del 26 ottobre 2011 (Stato 23 novembre 2020)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9176,10 +9176,10 @@ dic. 2016 (RU 2016 4947), dal n. II dell’O del 18 ott. 2017 (RU 2017 6107), da
 dell’O del 18 ott. 2017 (RU 2017 6113), dal n. II dell’O del 31 ott. 2018 (RU 2018 4191),
 dai n. I delle O dell’UFAG del 13 gen. 2020 (RU 2020 175), del 3 feb. 2020 (RU 2020
 483), del 23 mar. 2020 (RU 2020 1119), dal n. I 1 dell’O COVID-19 agricoltura del
-1° apr. 2020, in vigore dal 2 apr. al 31 dic. 2020 (RU 2020 1141) e dai n. I delle O
-dell’UFAG del 14 apr. 2020, in vigore dal 1° mag. 2020 (RU 2020 1319), del
-15 mag. 2020 (RU 2020 1779) e del 6 ago. 2020, in vigore dal 1° set. 2020
-(RU 2020 3573).
+1° apr. 2020, in vigore dal 2 apr. al 31 dic. 2020 (RU 2020 1141), dai n. I delle O
+dell’UFAG del 14 apr. 2020 (RU 2020 1319), del 15 mag. 2020 (RU 2020 1779),
+del 6 ago. 2020 (RU 2020 3573) e del n. I dell’ O dell’11 nov. 2020, in vigore dal
+23 nov. 2020 (RU 2020 4705).
 
 O sulle importazioni agricole
 
@@ -9366,6 +9366,8 @@ Aumento temporaneo del contingente doganale parziale
 per il 2020: dal 1° giugno fino al 31 dicembre
 Aumento temporaneo del contingente doganale parziale
 per il 2020: dal 1° settembre fino al 31 dicembre
+Aumento temporaneo del contingente doganale parziale
+per il 2020: dal 23 novembre fino al 31 dicembre 2020
 
 Volume del contingente doganale
 (tonnellate)
@@ -9379,6 +9381,7 @@ Volume del contingente doganale
 (tonnellate)
 
 07.4.2
+07.4.3
 
 66
 
@@ -9387,6 +9390,7 @@ Volume del contingente doganale
 100
 1000
 1800
+2000
 
 O sulle importazioni agricole
 
@@ -9445,9 +9449,10 @@ Uova di volatili, in guscio, di cui
 Uova di consumo
 Aumento temporaneo del contingente doganale parziale
 per il 2020: dal 1° luglio al 31 dicembre 2020
-Uova di trasformazione destinate all’industria alimentare
+Aumento temporaneo del contingente doganale parziale
+per il 2020: dal 23 novembre fino al 31 dicembre 2020
 
-09.2
+09.1.2
 
 Volume del contingente doganale
 (tonnellate lorde)
@@ -9456,7 +9461,12 @@ Volume del contingente doganale
 33 735
 17 428
 1 000
-16 307
+
+2000
+
+09.2
+
+Uova di trasformazione destinate all’industria alimentare
 
 10
 
@@ -9471,6 +9481,8 @@ Prodotti diversi da quelli di uova essiccate
 
 6866
 [2]
+
+16 307
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in
