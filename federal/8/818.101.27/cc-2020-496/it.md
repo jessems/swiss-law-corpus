@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201029/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201029-it-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201123/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201123-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 202 (Stato 29 ottobre 2020)
+del 2 luglio 202 (Stato 23 novembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -208,32 +208,32 @@ Allegato11
 Elenco degli Stati e delle regioni con rischio elevato di contagio
 1. Stati e regioni12
 Andorra
-Armenia
-Belgio
 Cechia
+Lussemburgo
+Montenegro
 
 2. Regioni degli Stati limitrofi
 Regioni in Francia:
 –
 
-11
+Regione d’oltremare Polinesia Francese
 
+Regioni in Austria:
+
+11
 12
 
 4
 
-Regione Alta Francia
+–
+
+Land Alta Austria
 
 –
 
-Regione Isola di Francia
+Land Salisburgo
 
-–
-
-Regione d’oltremare Polinesia Francese
-
-Nuovo testo giusta il n. II dell’O del 28 ott. 2020 (Ridefinizione degli Stati e delle regioni
-con rischio elevato di contagio; deroghe all’obbligo di quarantena), in vigore dal
-29 ott. 2020 (RU 2020 4513).
+Nuovo testo giusta il n. I dell’O del DFI del 18 nov. 2020, in vigore dal 23 nov. 2020
+(RU 2020 4737).
 Legenda dell’elenco: uno Stato che figura nell’elenco comprende tutte le sue regioni,
 isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
