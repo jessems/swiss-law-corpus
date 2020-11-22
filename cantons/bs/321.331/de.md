@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-04"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5030/show_as_json"
+version: "2020-11-23"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5037/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 4. November 2020)
+Vom 3. November 2020 (Stand 23. November 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -33,11 +33,41 @@ beschliesst:
 
 <sup>1</sup> Bei der Erhebung von Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage hat die Betreiberin bzw. der Betreiber oder die Organisatorin bzw. der Organisator mittels Kontrolle des Identitätsausweises oder anderweitig die Richtigkeit der erhobenen Daten zu gewährleisten.
 
-###### § 3 Restaurationsbetriebe
+###### § 3 Schliessung von Restaurationsbetrieben \*
 
-<sup>1</sup> In allen Restaurationsbetrieben sind gleichzeitig höchstens 100 Personen in einem Raum zulässig und es sind Kontaktdaten gemäss Art. 5 Covid-19-Verordnung besondere Lage zu erheben.
+<sup>1</sup> Restaurationsbetriebe sind für das Publikum geschlossen. \*
 
-<sup>2</sup> Ein Restaurationsbetrieb kann mehrere getrennte Räume betreiben.
+<sup>2</sup> Davon ausgenommen sind: \*
+
+- a) \* Betriebs- und Schulkantinen;
+- b) \* Gassenküchen und ähnliche Angebote;
+- c) \* an Hotels angeschlossene Restaurants für Hotelgäste;
+- d) \* Lieferdienste für Mahlzeiten;
+- e) \* Take-Away einschliesslich Foodtrucks.
+
+<sup>3</sup> Das Take-Away-Angebot muss zwischen 23.00 Uhr und 05.00 Uhr eingestellt werden. \*
+
+###### § 3a \* Schliessung von Einrichtungen im Sportbereich
+
+<sup>1</sup> Turnhallen, Hallenbäder, Tanzstudios, Fitness- und Wellnesszentren, Eissportanlagen und Innenräume von sonstigen Sportanlagen und Sportstadien, jeweils einschliesslich der Garderoben, sind geschlossen.
+
+<sup>2</sup> Zulässig ist die Nutzung von Turnhallen und Hallenbädern einschliesslich der Garderoben für Schülerinnen und Schüler der Primarstufe für den obligatorischen und freiwilligen Schulsport sowie die Nutzung von Turnhallen ohne Garderoben für Schülerinnen und Schüler der Sekundarstufe für alternativen Unterricht.
+
+<sup>3</sup> Abs. 1 gilt nicht für professionelle Trainingsaktivitäten und Wettkämpfe gemäss Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage.
+
+###### § 3b \* Schliessung von weiteren Einrichtungen und Betrieben
+
+<sup>1</sup> Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das Publikum geschlossen:
+
+- a) Spielsalons und Casinos;
+- b ) Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Jugendtreffpunkte oder Bowling- und Billiardcenter);
+- c) Erotikbetriebe.
+
+###### § 3c \* Veranstaltungen
+
+<sup>1</sup> Für Veranstaltungen gemäss Art. 6 Abs. 1 Covid-19-Verordung besondere Lage gilt eine Obergrenze von 15 Personen.
+
+<sup>2</sup> Vorbehalten bleiben die Ausnahmen in Art. 6c Covid-19-Verordnung besondere Lage.
 
 ###### § 4 Maskenpflicht in Bildungseinrichtungen
 
@@ -50,11 +80,11 @@ beschliesst:
 
 ###### § 5 Strafbestimmung
 
-<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 - 3 verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft.
+<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 3 – 3c verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. \*
 
 *Schlussbestimmung*
 
-Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. § 4 gilt befristet bis zum 17. Januar 2021.
+Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020.[^5] § 4 gilt befristet bis zum 17. Januar 2021.
 
 KB 04.11.2020
 
@@ -63,14 +93,41 @@ KB 04.11.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | KB 04.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 | Titel geändert | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3 Abs. 3 | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3a | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3b | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 3c | eingefügt | KB 21.11.2020 |
+| 19.11.2020 | 23.11.2020 | § 5 Abs. 1 | geändert | KB 21.11.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | KB 04.11.2020 |
+| § 3 | 19.11.2020 | 23.11.2020 | Titel geändert | KB 21.11.2020 |
+| § 3 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
+| § 3 Abs. 2 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
+| § 3 Abs. 2, lit. a) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 Abs. 2, lit. b) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 Abs. 2, lit. c) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 Abs. 2, lit. d) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 Abs. 2, lit. e) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 Abs. 3 | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3a | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3b | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3c | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 5 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
+[^5]: § 3 neu befristet bis 13. Dezember 2020, Beschluss vom 19. November 2020 (KB 21.11.2020)
