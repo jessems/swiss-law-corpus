@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201029/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201029-fr-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 29 octobre 2020)
+du 2 juillet 2020 (Etat le 23 novembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -205,32 +205,32 @@ Annexe11
 Liste des États et zones présentant un risque élevé d’infection
 1. États et zones12
 Andorre
-Arménie
-Belgique
+Luxembourg
+Monténégro
 Tchéquie
 
 2. Zones des pays voisins
 Zones en France:
+–
+
+Territoire d’outre-mer Polynésie française
+
+Zones en Autriche:
 
 11
-
 12
 
 4
 
 –
 
-Région Hauts-de-France
+Land Oberösterreich
 
 –
 
-Région Île de France
+Land Salzburg
 
-–
-
-Territoire d’outre-mer Polynésie française
-
-Nouvelle teneur selon le ch. II de l’O du 28 oct. 2020 (Redéfinition des États et zones
-présentant un risque élevé d’infection; exemptions de l’obligation de quarantaine), en vigueur depuis le 29 oct. 2020 (RO 2020 4513).
+Nouvelle teneur selon le ch. I de l’O du DFI du 18 nov. 2020, en vigueur depuis le
+23 nov. 2020 (RO 2020 4737).
 Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont
-concernés, même s’ils ne sont pas mentionnés séparément.
+concernés, même s’ils n’y sont pas nommés séparément.

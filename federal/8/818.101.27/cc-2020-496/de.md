@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201029/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201029-de-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 29. Oktober 2020)
+vom 2. Juli 2020 (Stand am 23. November 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -224,31 +224,31 @@ Anhang11
 Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
 1. Staaten und Gebiete12
 Andorra
-Armenien
-Belgien
+Luxemburg
+Montenegro
 Tschechien
 
 2. Gebiete der Nachbarstaaten
 Gebiete in Frankreich:
+–
+
+Überseegebiet Französisch-Polynesien
+
+Gebiete in Österreich:
 
 11
-
 12
 
 –
 
-Region Hauts-de-France
+Land Oberösterreich
 
 –
 
-Region Île de France
+Land Salzburg
 
-–
-
-Überseegebiet Polynésie française
-
-Fassung gemäss Ziff. II der V vom 28. Okt. 2020 (Neudefinition von Staaten und Gebieten mit erhöhtem Ansteckungsrisiko; Ausnahmen von der Quarantänepflicht), in Kraft
-seit 29. Okt. 2020 (AS 2020 4513).
+Fassung gemäss Ziff. I der V des EDI vom 18. Nov 2020, in Kraft seit 23. Nov. 2020
+(AS 2020 4737).
 Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete
 ein, auch wenn diese nicht separat aufgeführt sind.
 
