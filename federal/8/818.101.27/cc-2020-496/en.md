@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201029/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201029-en-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201123/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201123-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 29 October 2020)
+of 2 July 2020 (Status as of 23 November 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -216,31 +216,31 @@ Annex11
 List of the states and areas with an increased risk of infection
 1. States and areas12
 Andorra
-Armenia
-Belgium
+Luxembourg
+Montenegro
 Czech Republic
 
 2. Areas in neighbouring countries
 Areas in France:
-
-11
-
-12
-
-–
-
-Hauts-de-France Region
-
-–
-
-Île de France Region
-
 –
 
 Overseas territory of French Polynesia
 
-Amended by No II of the O of 28 Oct. 2020 (Redefining States and Areas with an Increased Rate of Infection; Exceptions from the Quarantine Requirement), in force since
-29 Oct. 2020 (AS 2020 4513).
+Areas in Austria:
+
+11
+12
+
+–
+
+State of Oberösterreich
+
+–
+
+State of Salzburg
+
+Amended by No I of the FDHA O of 18 Nov. 2020, in force since 23 Nov. 2020
+(AS 2020 4737).
 If a state is on the list, this includes all its areas, islands and overseas territories, even if
 these are not separately listed.
 
