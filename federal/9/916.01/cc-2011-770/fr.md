@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201101-fr-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201123-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er novembre 2020)
+du 26 octobre 2011 (Etat le 23 novembre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -8937,9 +8937,10 @@ Mise à jour par le ch. I de l’O du 20 mai 2015 (RO 2015 1759), le ch. I al. 1
 9 déc. 2016 (RO 2016 4947), le ch II de l’O du 18 oct. 2017 (RO 2017 6107), le ch. I de
 l’O du 18 oct. 2017 (RO 2017 6113), le ch. II de l’O du 31 oct. 2018 (RO 2018 4191) et
 le ch. I des O de l’OFAG du 13 janv. 2020 (RO 2020 175), du 3 fév. 2020
-(RO 2020 483), du 23 mars 2020 (RO 2020 1119), le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 31 déc. 2020 (RO 2020 1141), le ch. I des O
-de l’OFAG du 14 avr. 2020 (RO 2020 1319), du 15 mai 2020 (RO 2020 1779) et du
-6 août 2020, en vigueur depuis le 1er sept. 2020 (RO 2020 3573).
+(RO 2020 483), du 23 mars 2020 (RO 2020 1119), le ch. I 1 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 31 déc. 2020 (RO 2020 1141), le ch. I des
+O de l’OFAG du 14 avr. 2020 (RO 2020 1319), du 15 mai 2020 (RO 2020 1779), du
+6 août 2020 (RO 2020 3573) et le ch. I de l’O du 11 nov. 2020, en vigueur depuis le
+23 nov. 2020 (RO 2020 4705).
 
 63
 
@@ -9101,7 +9102,8 @@ tarif général [2], en équivalents lait dont:
 
 [1]
 
-Contingent tarifaire
+Contingent
+tarifaire
 (en tonnes)
 [1]
 
@@ -9126,11 +9128,12 @@ Lait provenant des zones franches
 Poudre de lait
 Divers produits laitiers
 Beurre et autres matières grasses du lait
-Augmentation temporaire du contingent tarifaire
-partiel pour 2020: dès le 1 juin et jusqu’au 31 décembre
-Augmentation temporaire du contingent tarifaire
-partiel pour 2020: dès le 1er septembre et jusqu’au
-31 décembre
+Augmentation temporaire du contingent tarifaire partiel
+pour 2020: dès le 1 juin et jusqu’au 31 décembre
+Augmentation temporaire du contingent tarifaire partiel
+pour 2020: dès le 1er septembre et jusqu’au 31 décembre
+Augmentation temporaire du contingent tarifaire partiel
+pour 2020: du 23 novembre au 31 décembre 2020
 «Contingent de fontal»
 
 07.6
@@ -9140,12 +9143,14 @@ Autres produits laitiers
 Caséine
 
 07.4.2
+07.4.3
 
 300
 210
 100
 1000
 1800
+2000
 2624
 [4]
 [5]
@@ -9158,7 +9163,6 @@ l’importation et l’exportation de produits agricoles transformés; RS 632.11
 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019, 0405.1099,
 0405.2091, 0405.2099, 0405.9090
 [3] En équivalents de lait: 23 360 tonnes par an
-[4] En équivalents de lait: 26 240 tonnes
 
 65
 
@@ -9170,12 +9174,15 @@ Numéro du contingent tarifaire
 Production agricole
 
 Désignation de la marchandise
-[1]
 
-Contingent tarifaire
+Contingent
+tarifaire
 (en tonnes)
 [1]
 
+[1]
+
+[4] En équivalents de lait: 26 240 tonnes
 [5] Le contingent tarifaire peut être dépassé.
 
 5. Marché des œufs et des produits à base d’œufs
@@ -9187,12 +9194,15 @@ Désignation de la marchandise
 09
 09.1
 09.1.1
+
 09.2
 
 Œufs d’oiseaux, en coquille, dont:
 Œufs de consommation
-Augmentation temporaire du contingent tarifaire
-partiel pour 2020: du 1er juillet au 31 décembre 2020
+Augmentation temporaire du contingent tarifaire partiel
+pour 2020: du 1er juillet au 31 décembre 2020
+Augmentation temporaire du contingent tarifaire partiel
+pour 2020: du 23 novembre au 31 décembre 2020
 Œufs de fabrication destinés à l’industrie alimentaire
 
 10
@@ -9209,15 +9219,19 @@ Produits d’œufs autres que séchés
 6866
 [2]
 
+09.1.2
+
+Contingent
+tarifaire (en
+tonnes)
 [1]
 
-Contingent tarifaire
-(en tonnes)
 [1]
 
 33 735
 17 428
 1 000
+2000
 16 307
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9235,13 +9249,19 @@ Désignation de la marchandise
 
 Fleurs coupées
 
+[1] Le contingent tarifaire peut être dépassé.
+
+66
+
 Contingent tarifaire
 (en tonnes)
 
 4590
 [1]
 
-[1] Le contingent tarifaire peut être dépassé.
+O sur les importations agricoles
+
+916.01
 
 7. Marché des pommes de terre et produits à base de pommes de terre
 Numéro du contingent tarifaire
@@ -9250,30 +9270,6 @@ Numéro du contingent tarifaire
 14
 14.1
 14.1.1
-
-66
-
-Désignation de la marchandise
-[1]
-
-Pommes de terre et produits à base de pommes de terre,
-dont
-Pommes de terre de semence
-Augmentation temporaire du contingent tarifaire
-partiel pour 2020:
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-23 750
-4 000
-
-O sur les importations agricoles
-
-Numéro du contingent tarifaire
-[1]
-
 14.2
 14.2.1
 14.3
@@ -9284,6 +9280,11 @@ Numéro du contingent tarifaire
 Désignation de la marchandise
 [1]
 
+Pommes de terre et produits à base de pommes de terre,
+dont
+Pommes de terre de semence
+Augmentation temporaire du contingent tarifaire
+partiel pour 2020:
 dès le 1er mars et jusqu’au 31 décembre
 Pommes de terre destinées à la transformation
 Augmentation temporaire du contingent tarifaire
@@ -9295,12 +9296,12 @@ Augmentation temporaire du contingent tarifaire
 partiel pour 2020: dès le 1er mai et jusqu’au 15 juillet
 Produits de pommes de terre
 
-916.01
-
 Contingent tarifaire
 (en tonnes)
 [1]
 
+23 750
+4 000
 2 500
 9 250
 18 000
@@ -9350,6 +9351,12 @@ Contingent tarifaire
 
 4500
 
+67
+
+916.01
+
+Production agricole
+
 10. Marché des fruits frais
 Numéro du contingent tarifaire
 
@@ -9358,23 +9365,6 @@ Désignation de la marchandise
 17
 
 Pommes, poires et coings, frais
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-15 800
-[2]
-
-67
-
-916.01
-
-Production agricole
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
 
 18
 
@@ -9389,6 +9379,8 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
+15 800
+[2]
 16 340
 [2]
 13 360
@@ -9454,6 +9446,18 @@ Céréales panifiables
 70 000
 [2]
 
+68
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+O sur les importations agricoles
+
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
 27.1
 
 Augmentation temporaire du contingent tarifaire
@@ -9462,7 +9466,7 @@ Céréales secondaire destinées à l’alimentation humaine
 
 28
 
-68
+916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9471,18 +9475,6 @@ Contingent tarifaire
 30 000
 70 000
 [2]
-
-O sur les importations agricoles
-
-Numéro du contingent tarifaire
-
-Désignation de la marchandise
-
-916.01
-
-Contingent tarifaire
-(en tonnes)
-[1]
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
 L’importation à partir de zones franches conformément au règlement du

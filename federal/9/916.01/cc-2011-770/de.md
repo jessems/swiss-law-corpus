@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201101-de-pdf-a.pdf"
+version: "2020-11-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201123/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201123-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. November 2020)
+vom 26. Oktober 2011 (Stand am 23. November 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8872,29 +8872,9 @@ Samen von Stieren (Dosen/Anwendungseinheiten)
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
 
-3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
-Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
-Nummer des
-Zollkontingents
-[1]
-
-05
-
 62
 
 62
-
-Erzeugnis
-[1]
-
-Tiere zum Schlachten,
-Fleisch vorwiegend auf der Basis von Raufutter produziert,
-von Rind, Pferd, Schaf und Ziege:
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-22 500
 
 Bereinigt gemäss Ziff. I der V vom 20. Mai 2015 (AS 2015 1759), Ziff. I Abs. 1 der V
 vom 9. Dez. 2016 (AS 2016 4947), Ziff. II der V vom 18. Okt. 2017 (AS 2017 6107),
@@ -8902,15 +8882,21 @@ Ziff. I der V vom 18. Okt. 2017 (AS 2017 6113), Ziff. II der V vom 31. Okt. 2018
 (AS 2018 4191), Ziff. I der V des BLW vom 13. Jan. 2020 (AS 2020 175), vom
 3. Febr. 2020 (AS 2020 483), vom 23. März 2020 (AS 2020 1119), Ziff. I 1 der COVID19-Verordnung Landwirtschaft vom 1. April 2020, in Kraft vom 2. April 2020 bis zum
 31. Dez. 2020 (AS 2020 1141), Ziff. I der V des BLW vom 14. April 2020, in Kraft seit
-1. Mai 2020 (AS 2020 1319), vom 15. Mai 2020 (AS 2020 1779) und vom 6. Aug. 2020,
-in Kraft seit 1. Sept. 2020 (AS 2020 3573).
+1. Mai 2020 (AS 2020 1319), vom 15. Mai 2020 (AS 2020 1779), vom 6. Aug. 2020
+(AS 2020 3573) und Ziff. I der V vom 11. Nov. 2020, in Kraft seit 23. Nov. 2020
+(AS 2020 4705).
+
+916.01
 
 Agrareinfuhrverordnung
 
+3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
+Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
 Nummer des
 Zollkontingents
 [1]
 
+05
 05.1
 
 05.2
@@ -8934,11 +8920,12 @@ Zollkontingents
 06.2
 06.3
 
-06.4
-
 Erzeugnis
 [1]
 
+Tiere zum Schlachten,
+Fleisch vorwiegend auf der Basis von Raufutter produziert,
+von Rind, Pferd, Schaf und Ziege:
 Luftgetrocknetes Trockenfleisch
 Inbegriffen im präferenziellen Zollkontingent Nr. 102 von
 200 t netto gemäss Freihandelsverordnung 1 vom
@@ -8977,16 +8964,11 @@ Blasen- und Lachsschinken
 Inbegriffen im präferenziellen Zollkontingent 301 von
 3715 t netto gemäss Freihandelsverordnung 1 vom 18. Juni
 2008
-Übriges Fleisch vorwiegend auf der Basis
-von Kraftfutter produziert:
-von Geflügel, inklusive Geflügelkonserven und
-Schlachtnebenprodukte von Geflügel
-
-916.01
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+22 500
 187
 
 770
@@ -9012,10 +8994,6 @@ Umfang des Zollkontingents (Tonnen)
 71
 3148
 
-50 698
-42 200
-[2]
-
 63
 
 916.01
@@ -9024,6 +9002,8 @@ Nummer des
 Zollkontingents
 [1]
 
+06.4
+
 Landwirtschaftliche Produktion
 
 Erzeugnis
@@ -9031,6 +9011,15 @@ Erzeugnis
 
 Umfang des Zollkontingents (Tonnen)
 [1]
+
+Übriges Fleisch vorwiegend auf der Basis
+von Kraftfutter produziert:
+von Geflügel, inklusive Geflügelkonserven und
+Schlachtnebenprodukte von Geflügel
+
+50 698
+42 200
+[2]
 
 vom Schwein, inklusive Pâté und Fleischgranulat
 zur Suppenherstellung sowie Schlachtschweine
@@ -9050,25 +9039,38 @@ Nummer des
 Zollkontingents
 [1]
 
+07
+
 Erzeugnis
 [1]
-
-07
 
 Milch und Milchprodukte der Unterkapitel 0401 bis 0406
 des Generaltarifs [2], in Milchäquivalenten
 davon:
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
+527 000
+(Liter je Tag)
+
 07.1
 
 Milch aus den Freizonen
+
+62 128
+[3]
+(Tonnen)
 
 07.2
 07.3
 07.4
 07.4.1
-
+07.4.2
+07.4.3
 07.5
+
+64
 
 Milchpulver
 Verschiedene Milchprodukte
@@ -9077,7 +9079,29 @@ Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1 Juni bis 31. Dezember 2020
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. September bis 31. Dezember 2020
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2020: ab 23. November bis 31. Dezember 2020
 «Fontalkontingent»
+
+300
+210
+100
+1000
+1800
+2000
+2624
+[4]
+
+916.01
+
+Agrareinfuhrverordnung
+
+Nummer des
+Zollkontingents
+[1]
+
+Erzeugnis
+[1]
 
 07.6
 08
@@ -9088,22 +9112,6 @@ Kasein
 Umfang des Zollkontingents (Tonnen)
 [1]
 
-527 000
-(Liter je Tag)
-
-62 128
-[3]
-(Tonnen)
-
-07.4.2
-
-300
-210
-100
-1000
-1800
-2624
-[4]
 [5]
 697
 [5]
@@ -9116,12 +9124,6 @@ Landwirtschaftsprodukten; SR 632.111.72), 0403.1099, 0403.9049, 0403.9059,
 [3] in Milchäquivalenten: 23 360 Tonnen pro Jahr
 [4] in Milchäquivalenten: 26 240 Tonnen
 [5] Die Überschreitung der Zollkontingentsmenge ist möglich
-
-64
-
-916.01
-
-Agrareinfuhrverordnung
 
 5. Marktordnung Eier und Eiprodukte
 Nummer des
@@ -9148,6 +9150,8 @@ Vogeleier in der Schale, davon
 Konsumeier
 Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. Juli bis 31. Dezember 2020
+Vorübergehende Erhöhung des Teilzollkontingents
+für 2020: ab 23. November bis 31. Dezember 2020
 Verarbeitungseier für die Nahrungsmittelindustrie
 Eiprodukte getrocknet
 
@@ -9157,8 +9161,11 @@ Eiprodukte andere
 
 6866
 
+09.1.2
+
 17 428
 1 000
+2000
 16 307
 977
 [2]
@@ -9190,6 +9197,12 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+65
+
+916.01
+
+Landwirtschaftliche Produktion
+
 7. Marktordnung Kartoffeln und Kartoffelprodukte
 Nummer des
 Zollkontingents
@@ -9208,6 +9221,9 @@ Zollkontingents
 Erzeugnis
 [1]
 
+Umfang des Zollkontingents (Tonnen)
+[1]
+
 Kartoffeln und Kartoffelprodukte, davon:
 Saatkartoffeln
 Vorübergehende Erhöhung des Teilzollkontingents
@@ -9222,9 +9238,6 @@ Vorübergehende Erhöhung des Teilzollkontingents
 für 2020: ab 1. Mai bis 15. Juli 2020
 Kartoffelprodukte
 
-Umfang des Zollkontingents (Tonnen)
-[1]
-
 23 750
 4 000
 2 500
@@ -9234,22 +9247,6 @@ Umfang des Zollkontingents (Tonnen)
 8 000
 9500
 4 000
-
-65
-
-916.01
-
-Nummer des
-Zollkontingents
-[1]
-
-Landwirtschaftliche Produktion
-
-Erzeugnis
-[1]
-
-Umfang des Zollkontingents (Tonnen)
-[1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
@@ -9287,9 +9284,15 @@ Erzeugnis
 
 Tiefkühlgemüse
 
+66
+
 Umfang des Zollkontingents (Tonnen)
 
 4500
+
+916.01
+
+Agrareinfuhrverordnung
 
 10. Marktordnung Frisches Obst
 Nummer des
@@ -9313,15 +9316,6 @@ Andere Früchte, frisch
 Umfang des Zollkontingents (Tonnen)
 [1]
 
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
-Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
-an die zu verteilende Kontingentsmenge angerechnet.
-[2] Die Überschreitung der Zollkontingentsmenge ist möglich
-[3] Ohne Produkte zur industriellen Weiterverarbeitung
-
-66
-
 15 800
 [2]
 16 340
@@ -9329,9 +9323,12 @@ an die zu verteilende Kontingentsmenge angerechnet.
 13 360
 [2] [3]
 
-Agrareinfuhrverordnung
-
-916.01
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
+Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
+Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
+an die zu verteilende Kontingentsmenge angerechnet.
+[2] Die Überschreitung der Zollkontingentsmenge ist möglich
+[3] Ohne Produkte zur industriellen Weiterverarbeitung
 
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
@@ -9395,6 +9392,20 @@ Umfang des Zollkontingents (Tonnen)
 70 000
 [2]
 
+67
+
+916.01
+
+Nummer des
+Zollkontingents
+
+Landwirtschaftliche Produktion
+
+Erzeugnis
+
+Umfang des Zollkontingents (Tonnen)
+[1]
+
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
 nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der Erzeugnisse der
 Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende
@@ -9428,11 +9439,11 @@ Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilen
 Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 
-67
+68
 
 916.01
 
-Landwirtschaftliche Produktion
+Agrareinfuhrverordnung
 
 Anhang 463
 (Art. 31 Abs. 2)
@@ -9458,26 +9469,27 @@ Periode für die Einfuhr zum Kontingentszollansatz
 
 63
 
-68
-
 Fassung gemäss Ziff. I der V des BLW vom 6. Nov. 2017, in Kraft seit 1. Jan. 2018
 (AS 2017 6417).
-
-Agrareinfuhrverordnung
-
-916.01
-Anhang 564
-
-64
-
-Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
-(AS 2014 979).
 
 69
 
 916.01
 
 Landwirtschaftliche Produktion
+
+Anhang 564
+
+64
+
+70
+
+Aufgehoben durch Anhang der V vom 2. April 2014, mit Wirkung seit 1. Juli 2014
+(AS 2014 979).
+
+916.01
+
+Agrareinfuhrverordnung
 
 Anhang 665
 (Art. 50)
@@ -9504,11 +9516,6 @@ h. Weiss- und Rotwein sowie Traubensaft
 
 65
 
-70
-
-Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 3617).
-
 5.–
 5.–
 5.–
@@ -9518,9 +9525,15 @@ Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
 5.–
 3.–
 
-Agrareinfuhrverordnung
+Bereinigt gemäss Ziff. II der V vom 23. Okt. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3617).
+
+71
 
 916.01
+
+Landwirtschaftliche Produktion
+
 Anhang 7
 (Art. 53)
 
@@ -9530,12 +9543,6 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 
 66
 
-Die Änderungen können unter AS 2011 5325 konsultiert werden.
-
-71
-
-916.01
-
 72
 
-Landwirtschaftliche Produktion
+Die Änderungen können unter AS 2011 5325 konsultiert werden.
