@@ -1,35 +1,33 @@
 ---
 jurisdiction: "FR"
 number: "821.40.53"
-title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der lokalen Wirtschaft"
+title: "Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels"
 lang: "de"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6582/show_as_json"
+version: "2020-11-24"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.53/versions/6647/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32657"
 format: "lexwork"
 ---
 
 821.40.53
 
-Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der lokalen Wirtschaft
+Verordnung zur Unterstützung der Wiederankurbelung des lokalen Handels
 
-(ULWV-COVID-19)
-
-vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 24.11.2020)
 
 Der Staatsrat des Kantons Freiburg
 
-gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV);
+gestützt auf das Gesetz vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie;
 
-gestützt auf die Verordnung vom 6. April 2020 über die wirtschaftlichen Massnahmen infolge des Coronavirus (WMV-COVID-19), insbesondere auf Artikel 6;
+gestützt auf das Dekret vom 13. Oktober 2020 zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus im Kanton Freiburg;
 
 in Erwägung:
 
-Der Staatsrat hat in einer Rahmenverordnung Sofortmassnahmen beschlossen, die aus einem Globalbetrag, Zahlungserleichterungen bei den kantonalen Steuern, erleichterten Anwendungsmodalitäten für die bereits bestehenden Wirtschaftsförderungsinstrumente und aus einer spezifischen Unterstützung für verschiedene Wirtschaftszweige bestehen, die besonders von der Krise betroffen sind. Diese gezielten Sofortmassnahmen werden ergänzend und subsidiär zu den vom Bund getroffenen Massnahmen verordnet.
+Der Staatsrat hat in der Rahmenverordnung vom 6. April 2020 Sofortmassnahmen beschlossen, die aus einem Globalbetrag, Zahlungserleichterungen bei den kantonalen Steuern, erleichterten Anwendungsmodalitäten für die bereits bestehenden Wirtschaftsförderungsinstrumente und aus einer spezifischen Unterstützung für verschiedene Wirtschaftszweige bestehen, die besonders von der Krise betroffen sind.
 
-Die bisher getroffenen Massnahmen zum Schutz der Gesundheit hatten und haben weiterhin erhebliche Auswirkungen auf die Kaufkraft. Zudem wirken sie sich auf bestimmte wirtschaftliche Tätigkeiten aus, darunter namentlich lokale Geschäfte und Dienstleistungsanbieter, die zur Schliessung gezwungen waren. In diesem Zusammenhang müssen Sofortmassnahmen ergriffen werden, um den Konsum bei den betroffenen Freiburger Wirtschaftsakteuren durch die Förderung des lokalen Konsums und kurzer Transportwege zu stützen.
+Am 3. Juni 2020 hat der Staatsrat eine Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch die Unterstützung der lokalen Wirtschaft (ULWV-COVID-19) erlassen. Diese Unterstützung wurde durch die Schaffung der Online-Plattform kariyon.ch konkretisiert. Auf dieser Plattform konnten Gutscheine mit einem Rabatt von 20 %, der vom Staat übernommen wurde, erworben werden. Der dafür bereitgestellte Betrag von 4'000'000 Franken war am 27. September 2020 aufgebraucht.
 
-Mit dieser Verordnung will der Staatsrat den lokalen Konsum anhand von kurzen Transportwegen fördern und unterstützen.
+In seiner Sitzung vom 13. Oktober 2020 hat der Grosse Rat die Massnahme Nr. 21 des Wiederankurbelungsplans angenommen, die unter anderem die Entwicklung einer Folgemassnahme zur ULWV-COVID-19 vorsah. Er hat zudem beschlossen, die Wiederankurbelung des lokalen Handels mit neuen Konsumgutscheinen zu unterstützen. Mit dieser Verordnung will der Staatsrat diese neuen Massnahmen umsetzen.
 
 Auf Antrag der Direktion der Institutionen und der Land- und Forstwirtschaft und der Volkswirtschaftsdirektion,
 
@@ -37,79 +35,81 @@ beschliesst:
 
 ###### Art. 1 Zweck
 
-<sup>1</sup> Mit dieser Verordnung soll der lokale Konsum durch die Ausrichtung eines Individualbeitrags im Sinne von Artikel 5 des Subventionsgesetzes vom 17. November 1999 (SubG) in Form eines Beitrags an Gutscheine – prozentuale Rabatte oder Sonderangebote – unterstützt und gefördert werden, um die Folgen der COVID-19-Pandemie für die am stärksten betroffenen lokalen Geschäfte und Dienstleistungsanbieter abzuschwächen.
+<sup>1</sup> Mit dieser Verordnung soll die Wiederankurbelung des lokalen Handels durch die Ausrichtung eines Individualbeitrags im Sinne von Artikel 5 des Subventionsgesetzes vom 17. November 1999 (SubG) unterstützt werden; dieser hat die Form eines Beitrags an Gutscheine, die auf der Online-Plattform mit dem Namen «kariyon.ch» erworben werden können.
 
 ###### Art. 2 Finanzierung
 
-<sup>1</sup> Zu diesem Zweck wird ein Betrag von 4'195'000 Franken bereitgestellt, davon 195'000 Franken für das Betreiben einer Online-Plattform für die Vergabe von Gutscheinen.
+<sup>1</sup> Zu diesem Zweck wird ein Betrag von 2'000'000 Franken bereitgestellt. Dieser Betrag deckt die Kosten des staatlichen Beitrags an die Gutscheine sowie die Verwaltungs- und Betriebskosten der Online-Plattform.
 
-<sup>2</sup> Dieser Betrag wird dem vom Staatsrat gestützt auf Artikel 2 WMV-COVID-19 vorgesehenen Globalbetrag entnommen.
+<sup>2</sup> Für die Weiterentwicklung der Online-Plattform wird ab dem 1. Januar 2022 ein zusätzlicher einmaliger Betrag von 160'000 Franken bereitgestellt. Er wird dem Betrag von 1'000'000 Franken entnommen, der ursprünglich für die Massnahme Nr.° 21 des Wiederankurbelungsplans vorgesehen war. Die Direktion der Institutionen und der Land- und Forstwirtschaft und die Volkswirtschaftsdirektion entscheiden über die Art der Unterstützung.
 
-###### Art. 3 Partner
+<sup>3</sup> Die erwähnten Beträge sind Teil der Massnahme zur Unterstützung der Wiederaufnahme von touristischen Veranstaltungen und des lokalen Handels (Art. 3 Abs. 3 des Dekrets vom 13. Oktober 2020 zum Wiederankurbelungsplan).
 
-<sup>1</sup> Nur die auf der Online-Plattform im Sinne von Artikel 7 dieser Verordnung angemeldeten Geschäfte und Dienstleistungsanbieter gelten als Partner des Projekts.
+###### Art. 3 Berechtigte Geschäfte und Dienstleistungsanbieter
 
-<sup>2</sup> Als Partner auf der Online-Plattform anmelden können sich:
+<sup>1</sup> Anrecht auf eine staatliche Förderung haben lokale Geschäfte und Dienstleistungsanbieter mit Geschäfts- oder Wohnsitz im Kanton, die ihre Tätigkeit im Kanton ausüben und auf der Online-Plattform im Sinne von Artikel 6 dieser Verordnung angemeldet sind.
 
-- a) Freiburger Geschäfte, die auf Anordnung der Behörden während der ganzen Krise oder eines Teils davon vollständig schliessen mussten;
-- b) Mitglieder der Vereinigung «Terroir Fribourg».
+<sup>2</sup> Ausgeschlossen sind:
 
-<sup>3</sup> Die Wirtschaftsförderung Kanton Freiburg (WIF) ist für die Bearbeitung der Partnerschaftsgesuche zuständig.
+- a) Tochterfirmen oder Zweigstellen von Firmen mit Hauptsitz ausserhalb des Kantons;
+- b) Geschäfte und Dienstleistungsanbieter, die ihre Tätigkeit nur online anbieten;
+- c) Geschäfte oder Franchisenehmer, welche die allgemeinen Bedingungen für die Registrierung auf der Online-Plattform nicht erfüllen.
 
-<sup>4</sup> Die Liste der Partner wird auf der Online-Plattform laufend aktualisiert.
+<sup>3</sup> Die Wirtschaftsförderung Kanton Freiburg (die WIF) entscheidet darüber, welche Geschäfte und Dienstleistungsanbieter Anrecht auf staatliche Förderung haben.
 
-###### Art. 4 Gutschein – Konsumenten
+<sup>4</sup> Die Liste der Geschäfte und Dienstleistungsanbieter wird auf der Online-Plattform laufend aktualisiert.
 
-<sup>1</sup> Bis 31. Dezember 2020 und im Rahmen der verfügbaren Beträge kann über die Online-Plattform ein Gutschein zu einem Höchstwert von 100 Franken erworben werden.
+###### Art. 4 Gutscheine – Konsumenten
 
-<sup>2</sup> Konsumentinnen und Konsumenten bezahlen 80 % des Werts des Gutscheins. Der Gutschein kann bei allen Partnern im Sinne von Artikel 3 Abs. 1 dieser Verordnung eingelöst werden.
+<sup>1</sup> Bis 31. Dezember 2020 und im Rahmen der verfügbaren Beträge können volljährige Personen über die Online-Plattform Gutscheine erwerben. Die Gutscheine haben einen Höchstwert von 500 Franken.
 
-<sup>3</sup> Die Gutscheine sind entweder neutral oder werden direkt auf den Namen eines bestimmten Partners ausgestellt.
+<sup>2</sup> Konsumentinnen und Konsumenten bezahlen 90 % des Werts des Gutscheins.
 
-<sup>4</sup> Zudem erhält, im Rahmen der verfügbaren Mittel, jede Person, die bis 31. Mai 2021 mindestens eine Übernachtung im Kanton Freiburg verbringt, über die Anmeldung auf der Plattform Check-In FR einen Gutschein im Wert von 20 Franken, der bei einem der Partner im Sinne von Artikel 3 Abs. 1 dieser Verordnung eingelöst werden kann.
+<sup>3</sup> Die Gutscheine sind neutral und können für alle Geschäfte und Dienstleistungsanbieter im Sinne von Artikel 3 Abs. 1 und 2 dieser Verordnung verwendet werden.
 
-###### Art. 5 Gutschein – Dauer und Beschränkungen
+<sup>4</sup> Der Gesamtwert der Gutscheine, die eine erwachsene Person erwirbt, darf 2000 Franken nicht übersteigen.
 
-<sup>1</sup> Jeder Gutschein ist bis 30. Juni 2021 gültig.
+<sup>5</sup> Es besteht kein Anspruch auf Gutscheine.
 
-<sup>2</sup> Die Gutscheine gelten nicht für Online-Einkäufe.
+###### Art. 5 Gutscheine – Dauer und Beschränkungen
 
-<sup>3</sup> Es können nicht mehr als fünf Gutscheine pro Einkauf bei ein und demselben Partner eingelöst werden.
+<sup>1</sup> Die Gutscheine sind gültig bis am 30. Juni 2021.
 
-###### Art. 6 Gutschein – Begünstigte
+<sup>2</sup> Sie gelten nicht für:
 
-<sup>1</sup> Um die Rückerstattung zu erhalten, müssen die Partner die eingegangenen Gutscheine bis spätestens 30. September 2021 bei der Online-Plattform einreichen.
+- a) Online-Einkäufe;
+- b) Leistungen auf ärztliche Verordnung, die von der Krankenversicherung rückerstattet werden.
 
-###### Art. 7 Betreiben der Online-Plattform
+<sup>3</sup> Der Staatsrat kann beschliessen, die Gültigkeitsdauer der Gutscheine bis längstens am 31. Dezember 2021 zu verlängern.
 
-<sup>1</sup> Der Betrieb und die Verwaltung der Online-Plattform werden anhand eines Leistungsauftrags einem Dritten übertragen.
+###### Art. 6 Betreiben der Online-Plattform
+
+<sup>1</sup> Die Verwaltung und der Betrieb der für den Verkauf der Gutscheine genutzten Online-Plattform werden anhand eines Leistungsauftrags einem Dritten übertragen.
 
 <sup>2</sup> Das Amt für Landwirtschaft und die WIF nehmen gemeinsam die Aufsicht wahr.
 
-###### Art. 8 Datenbearbeitung und ‑übermittlung
+###### Art. 7 Datenbearbeitung und ‑übermittlung
 
 <sup>1</sup> Mit dem Ausfüllen des Kaufformulars willigt die Käuferin oder der Käufer ein, dass ihre oder seine Personendaten im Rahmen des Zwecks dieser Verordnung bearbeitet und dem Staat übermittelt werden.
 
+###### Art. 8 Übergangsbestimmungen
+
+<sup>1</sup> Die Gutscheine, die auf der Online-Plattform vor dem 30. September 2020 mit einem Rabatt von 20 % erworben wurden, bleiben bis 30. Juni 2021 gültig.
+
 ###### Art. 9 Geltungsdauer
 
-<sup>1</sup> Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird, bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
+<sup>1</sup> Diese Verordnung gilt bis 31. Dezember 2022.
 
-<sup>2</sup> Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist von einem Jahr nach Artikel 117 KV aus.
-
-2020_070
+2020_158
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 03.06.2020 | Erlass | Grunderlass | 03.06.2020 | 2020_070 |
-| 01.09.2020 | Art. 9 Abs. 1 | geändert | 11.09.2020 | 2020_106 |
-| 01.09.2020 | Art. 9 Abs. 2 | eingefügt | 11.09.2020 | 2020_106 |
+| 16.11.2020 | Erlass | Grunderlass | 24.11.2020 | 2020_158 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 03.06.2020 | 03.06.2020 | 2020_070 |
-| Art. 9 Abs. 1 | geändert | 01.09.2020 | 11.09.2020 | 2020_106 |
-| Art. 9 Abs. 2 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
+| Erlass | Grunderlass | 16.11.2020 | 24.11.2020 | 2020_158 |
