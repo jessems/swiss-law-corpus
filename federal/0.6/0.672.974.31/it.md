@@ -4,8 +4,8 @@ sr: "0.672.974.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/961_961_961"
 title: "Convenzione del 4 dicembre 1995 tra il Consiglio federale svizzero e il Governo della Repubblica Ceca per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo)"
 lang: "it"
-version: "2013-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/961_961_961/20131011/it/xml/fedlex-data-admin-ch-eli-cc-1997-961_961_961-20131011-it-xml-1.xml"
+version: "2020-11-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/961_961_961/20201124/it/xml/fedlex-data-admin-ch-eli-cc-1997-961_961_961-20201124-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,27 @@ format: "akn"
 
 RU **1997** 961; FF **1996** I 973
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>tra il Consiglio federale svizzero e il Governo <br>della Repubblica Ceca per evitare le doppie imposizioni <br>in materia di imposte sul reddito e sul patrimonio
 
-Conclusa il 4 dicembre 1995 <br>Approvata dall’Assemblea federale il 23 settembre 1996[^2] <br>Ratificata con strumenti scambiati il 23 ottobre 1996 <br>Entrata in vigore il 23 ottobre 1996
+Conclusa il 4 dicembre 1995
 
-(Stato 11 ottobre 2013)
+Approvata dall’Assemblea federale il 23 settembre 1996[^1]
 
-Il Consiglio federale svizzero <br>e <br>il Governo della Repubblica Ceca
+Ratificata con strumenti scambiati il 23 ottobre 1996
+
+Entrata in vigore il 23 ottobre 1996
+
+(Stato 24 novembre 2020) (Stato 24 novembre 2020)
+
+Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica Ceca,
 
 desiderosi di concludere una convenzione per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio,
 
-hanno convenuto quanto segue:
+nell’intento di eliminare la doppia imposizione con riferimento alle imposte oggetto della presente Convenzione senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate a ottenere i benefici previsti dalla presente Convenzione a beneficio indiretto di residenti in Stati o Giurisdizioni terzi),
+
+hanno convenuto quanto segue:*[^2]*
 
 ###### Art. 1 Soggetti
 
@@ -109,7 +117,7 @@ L’espressione «stabile organizzazione» comprende in particolare:
 - e) un laboratorio e
 - f) una miniera, un pozzo di petrolio o di gas, una cava o qualsiasi altro luogo di estrazione di risorse naturali.
 
-3.[^4] Un cantiere di costruzione o una catena di montaggio o un’attività di sorveglianza connessa costituiscono una stabile organizzazione solo quando la loro durata oltrepassa i dodici mesi.
+<sup>3.</sup> Un cantiere di costruzione o una catena di montaggio o un’attività di sorveglianza connessa costituiscono una stabile organizzazione solo quando la loro durata oltrepassa i dodici mesi.[^4]
 
 <sup>4.</sup>
 
@@ -204,13 +212,13 @@ Nonostante il paragrafo 2, lo Stato contraente di cui è residente la società c
 
 <sup>1.</sup> Gli interessi provenienti da uno Stato contraente pagati ad un residente dell’altro Stato contraente sono imponibili soltanto in detto altro Stato se questo residente ne è il beneficiario effettivo.
 
-2.[^8] Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da crediti di qualsivoglia natura, garantiti o no da ipoteca ovvero portanti o no un diritto di partecipazione agli utili del debitore e, segnatamente i redditi provenienti da prestiti pubblici e obbligazioni di prestiti compresi i premi ed altri frutti relativi a detti titoli. Le penalità per pagamento tardivo non sono considerate interessi ai sensi del presente articolo. Il termine «interessi» non comprende i redditi considerati dividendi giusta il paragrafo 5 dell’articolo 10.
+<sup>2.</sup> Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da crediti di qualsivoglia natura, garantiti o no da ipoteca ovvero portanti o no un diritto di partecipazione agli utili del debitore e, segnatamente i redditi provenienti da prestiti pubblici e obbligazioni di prestiti compresi i premi ed altri frutti relativi a detti titoli. Le penalità per pagamento tardivo non sono considerate interessi ai sensi del presente articolo. Il termine «interessi» non comprende i redditi considerati dividendi giusta il paragrafo 5 dell’articolo 10.[^8]
 
 <sup>3.</sup> Le disposizioni del paragrafo 1 non si applicano nel caso in cui il beneficiario degli interessi, residente di uno Stato contraente, eserciti nell’altro Stato contraente dal quale provengono gli interessi, sia un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata, sia una libera professione mediante una base fissa ivi situata, ed il credito generatore degli interessi si ricolleghi effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi, trovano applicazione le disposizioni dell’articolo 7 o dell’articolo 14, a seconda dei casi.
 
-4.[^9] Gli interessi si considerano provenienti da uno Stato contraente anche quando il debitore è una persona residente di detto Stato. Tuttavia, quando il debitore degli interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione o una base fissa per la quale è stato contratto il debito sul quale sono pagati gli interessi e questi sono a carico della stabile organizzazione o della base fissa, gli interessi si considerano provenienti dallo Stato contraente in cui è situata la stabile organizzazione o la base fissa.
+<sup>4.</sup> Gli interessi si considerano provenienti da uno Stato contraente anche quando il debitore è una persona residente di detto Stato. Tuttavia, quando il debitore degli interessi, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione o una base fissa per la quale è stato contratto il debito sul quale sono pagati gli interessi e questi sono a carico della stabile organizzazione o della base fissa, gli interessi si considerano provenienti dallo Stato contraente in cui è situata la stabile organizzazione o la base fissa.[^9]
 
-5.[^10] Se, in conseguenza di particolari relazioni esistenti tra debitori e beneficiario effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.
+<sup>5.</sup> Se, in conseguenza di particolari relazioni esistenti tra debitori e beneficiario effettivo o tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto del credito per il quale sono pagati, eccede quello che sarebbe stato convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, le disposizioni del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la parte eccedente dei pagamenti è imponibile in conformità della legislazione di ciascuno Stato contraente e tenuto conto delle altre disposizioni della presente Convenzione.[^10]
 
 ###### Art. 12 Canoni
 
@@ -266,7 +274,7 @@ Le partecipazioni agli utili, i gettoni di presenza e le altre retribuzioni anal
 
 <sup>2.</sup> Quando il reddito proveniente da prestazioni personali esercitate da un artista dello spettacolo o da uno sportivo in tale qualità è attribuito ad una persona diversa dall’artista o dallo sportivo medesimo, detto reddito può essere tassato nello Stato contraente dove dette prestazioni sono svolte, nonostante le disposizioni degli articoli 7, 14 e 15.
 
-3.[^12] I paragrafi 1 e 2 non si applicano ai redditi provenienti da attività esercitate in uno Stato contraente da artisti o sportivi residenti dell’altro Stato contraente, se queste attività sono finanziate interamente o per la maggior parte da fondi pubblici dell’altro Stato contraente, di una sua suddivisione politica o di un suo ente locale. In tal caso i redditi sono imponibili soltanto in detto altro Stato.
+<sup>3.</sup> I paragrafi 1 e 2 non si applicano ai redditi provenienti da attività esercitate in uno Stato contraente da artisti o sportivi residenti dell’altro Stato contraente, se queste attività sono finanziate interamente o per la maggior parte da fondi pubblici dell’altro Stato contraente, di una sua suddivisione politica o di un suo ente locale. In tal caso i redditi sono imponibili soltanto in detto altro Stato.[^12]
 
 ###### Art. 18 Pensioni
 
@@ -307,11 +315,13 @@ Fatte salve le disposizioni del paragrafo 2 dell’articolo 19, le pensioni e le
 
 ###### Art. 23 Eliminazione delle doppie imposizioni
 
-1.[^13] Per quanto concerne la Repubblica Ceca, la doppia imposizione sarà evitata nel modo seguente:
+<sup>1.</sup>
+
+Per quanto concerne la Repubblica Ceca, la doppia imposizione sarà evitata nel modo seguente:
 
 - a) Per l’imposizione delle persone residenti nella Repubblica Ceca, quest’ultima può comprendere nella base imponibile il reddito o il patrimonio che, giusta la presente Convenzione, è imponibile anche in Svizzera, ma concede sull’imposta che preleva sul reddito o sul patrimonio di detti residenti una deduzione pari all’imposta sul reddito o sul patrimonio pagata in Svizzera. Questa deduzione non può tuttavia eccedere la frazione dell’imposta ceca, calcolata prima della deduzione, corrispondente al reddito o al patrimonio imponibile in Svizzera giusta la presente Convenzione.
 - b) Qualora un residente della Repubblica Ceca ritragga redditi o possieda un patrimonio che, giusta le disposizioni della presente Convenzione, sono imponibili soltanto in Svizzera, la Repubblica Ceca esenta detti redditi dall’imposta e può, per determinare l’imposta afferente al rimanente reddito o al rimanente patrimonio di questo residente, tener conto dei redditi o del patrimonio esenti dall’imposta.
-- c) Nonostante le disposizioni della lettera a) del presente paragrafo, la Repubblica Ceca può anche applicare il metodo dell’esenzione, nella misura in cui ciò è previsto dalla sua legislazione nazionale e conformemente a tale diritto.
+- c) Nonostante le disposizioni della lettera a) del presente paragrafo, la Repubblica Ceca può anche applicare il metodo dell’esenzione, nella misura in cui ciò è previsto dalla sua legislazione nazionale e conformemente a tale diritto.[^13]
 
 <sup>2.</sup>
 
@@ -339,19 +349,23 @@ La Svizzera determina il tipo di sgravio applicabile e regola la procedura confo
 
 <sup>5.</sup> Le disposizioni del presente articolo si applicano, nonostante le disposizioni dell’articolo 2, alle imposte di ogni natura o denominazione.
 
-6.[^18] I contributi pagati da o per conto di una persona che esercita un’attività dipendente in uno Stato contraente, a un’istituzione di previdenza istituita e riconosciuta ai fini fiscali nell’altro Stato contraente, sono trattati, per la determinazione dell’imposta dovuta da tale persona fisica in questo primo Stato menzionato e per la determinazione degli utili aziendali ivi imponibili, secondo le stesse condizioni e limitazioni dei contributi pagati a un’istituzione di previdenza riconosciuta ai fini fiscali nel primo Stato contraente, se:
+<sup>6.</sup>
+
+I contributi pagati da o per conto di una persona che esercita un’attività dipendente in uno Stato contraente, a un’istituzione di previdenza istituita e riconosciuta ai fini fiscali nell’altro Stato contraente, sono trattati, per la determinazione dell’imposta dovuta da tale persona fisica in questo primo Stato menzionato e per la determinazione degli utili aziendali ivi imponibili, secondo le stesse condizioni e limitazioni dei contributi pagati a un’istituzione di previdenza riconosciuta ai fini fiscali nel primo Stato contraente, se:
 
 - a) la persona fisica non era residente di questo Stato immediatamente prima di iniziarvi la sua attività e già allora era affiliata a questa istituzione di previdenza; e
-- b) l’autorità competente di questo Stato ha constatato che l’istituzione di previdenza corrisponde in linea di principio a un’istituzione di previdenza del primo Stato menzionato riconosciuta ai fini fiscali.
+- b) l’autorità competente di questo Stato ha constatato che l’istituzione di previdenza corrisponde in linea di principio a un’istituzione di previdenza del primo Stato menzionato riconosciuta ai fini fiscali.[^18]
 
-7.[^19] Ai fini del paragrafo 6:
+<sup>7.</sup>
+
+Ai fini del paragrafo 6:
 
 - a) l’espressione «istituzione di previdenza» designa un’istituzione presso cui una persona fisica è affiliata al fine di beneficiare delle prestazioni di previdenza; e
-- b) un’istituzione di previdenza è riconosciuta fiscalmente in uno Stato contraente se i contributi versati a tale istituzione permettono di beneficiare di un’agevolazione fiscale in detto Stato.
+- b) un’istituzione di previdenza è riconosciuta fiscalmente in uno Stato contraente se i contributi versati a tale istituzione permettono di beneficiare di un’agevolazione fiscale in detto Stato.[^19]
 
 ###### Art. 25 Procedura amichevole
 
-<sup>1.</sup> Quando ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alla presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente dello Stato contraente di cui è residente o, se il suo caso ricade nell’ambito di applicazione del paragrafo 1 dell’articolo 24, a quella dello Stato contraente di cui possiede la cittadinanza. Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
+<sup>1.</sup> Se ritiene che le misure adottate da uno o da entrambi gli Stati contraenti comportano o comporteranno per lei un’imposizione non conforme alle disposizioni della presente Convenzione, una persona può, indipendentemente dai mezzi giuridici previsti dalla legislazione nazionale di detti Stati, sottoporre il suo caso all’autorità competente di uno dei due Stati contraenti.[^20] Il caso dovrà essere sottoposto entro i tre anni che seguono la prima notificazione della misura che comporta un’imposizione non conforme alle disposizioni della presente Convenzione.
 
 <sup>2.</sup> L’autorità competente, se il reclamo le appare fondato e se essa non è in grado di giungere ad una soluzione soddisfacente, farà del suo meglio per regolare il caso per via di amichevole composizione con l’autorità competente dell’altro Stato contraente, al fine di evitare una tassazione non conforme alla Convenzione.
 
@@ -359,7 +373,7 @@ La Svizzera determina il tipo di sgravio applicabile e regola la procedura confo
 
 <sup>4.</sup> Le autorità competenti degli Stati contraenti potranno comunicare direttamente fra di loro al fine di pervenire ad un accordo ai sensi dei paragrafi precedenti. Qualora uno scambio orale di opinioni possa facilitare tale accordo, è possibile ricorrere ad un colloquio nell’ambito di una commissione composta da rappresentanti delle autorità competenti degli Stati contraenti.
 
-###### Art. 26[^20] Scambio di informazioni
+###### Art. 26[^21] Scambio di informazioni
 
 <sup>1.</sup> Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente Convenzione oppure per l’applicazione o l’esecuzione del diritto interno relativo alle imposte di ogni natura e denominazione riscosse per conto degli Stati contraenti, delle loro suddivisioni politiche o dei loro enti locali nella misura in cui l’imposizione prevista non sia contraria alla Convenzione. Lo scambio di informazioni non è limitato dagli articoli 1 e 2.
 
@@ -401,7 +415,7 @@ La presente Convenzione entrerà in vigore alla data dello scambio degli strumen
 - a) con riferimento alle imposte trattenute alla fonte, agli importi pagati o accreditati il primo giorno, o dopo il primo giorno, del secondo mese successivo alla data d’entrata in vigore della Convenzione;
 - b) con riferimento alle altre imposte, ai periodi fiscali che iniziano il, o dopo il, 1° gennaio dell’anno in cui la Convenzione è entrata in vigore.
 
-<sup>3.</sup> Le disposizioni contenute nello scambio di note diplomatiche del 26 aprile 1960[^21] tra la Cecoslovacchia e la Svizzera concernente l’imposizione delle imprese di navigazione aerea non saranno più applicabili nelle relazioni tra la Repubblica Ceca e la Svizzera a decorrere dal giorno in cui la presente Convenzione sarà applicabile.
+<sup>3.</sup> Le disposizioni contenute nello scambio di note diplomatiche del 26 aprile 1960[^22] tra la Cecoslovacchia e la Svizzera concernente l’imposizione delle imprese di navigazione aerea non saranno più applicabili nelle relazioni tra la Repubblica Ceca e la Svizzera a decorrere dal giorno in cui la presente Convenzione sarà applicabile.
 
 ###### Art. 29 Denuncia
 
@@ -414,9 +428,8 @@ La presente Convenzione rimarrà in vigore sino alla denuncia da parte di uno de
 
 Fatto in duplice esemplare a Praga, il 4 dicembre 1995, nelle lingue tedesca, ceca e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo tedesco e ceco, fa stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il Governo <br>della Repubblica Ceca: |
+| Per il <br>Consiglio federale svizzero: Sylvia Pauli | Per il Governo <br>della Repubblica Ceca: Ivan Koucárník |
 |---|---|
-| Sylvia Pauli | Ivan Koucárník |
 
 Protocollo
 
@@ -471,20 +484,27 @@ Se dopo la firma della presente Convenzione, la Repubblica Ceca conviene l’int
 - c) Resta inteso che, sulla base dell’articolo 26 della Convenzione, gli Stati contraenti non sono tenuti a procedere a uno scambio di informazioni spontaneo o automatico.
 - d) Resta inteso che nel caso di uno scambio di informazioni si applicano nello Stato richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
 
-8. Resta inteso che, ai fini della Convenzione, l’autorità competente di uno Stato contraente, dopo essersi consultata con l’autorità competente dell’altro Stato contraente, può privare dei vantaggi della Convenzione una persona in quanto tale o in relazione a una transazione, se ritiene che la concessione dei vantaggi della Convenzione possa condurre a un abuso.
+8. Nonostante le altre disposizioni della presente Convenzione, un beneficio ai sensi della presente Convenzione non è concesso in relazione a un elemento di reddito o di patrimonio, se è ragionevole concludere, tenuto conto di tutti i fatti e di tutte le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni della presente Convenzione.
 
 Fatto in duplice esemplare a Praga, il 4 dicembre 1995, nelle lingue tedesca, ceca e inglese, ciascun testo facente egualmente fede. In caso di divergenza d’interpretazione fra il testo tedesco e ceco, fa stato il testo inglese.
 
-| Per il <br>Consiglio federale svizzero: | Per il Governo <br>della Repubblica Ceca: |
+| Per il <br>Consiglio federale svizzero: Sylvia Pauli | Per il Governo <br>della Repubblica Ceca: Ivan Koucárník |
 |---|---|
-| Sylvia Pauli | Ivan Koucárník |
 
-**Art. XII terzo per. del Prot. di mod. dell’11 settembre 2012**[^22]
+**Art. XII terzo per. del Prot. di mod. dell’11 settembre 2012**[^23]
 
 Le sue disposizioni si applicheranno agli anni fiscali che iniziano il 1° gennaio dell’anno successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data.
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’edizione ted. della presente Raccolta.
-[^2]: RU 1997 960
+# N. 4 dell’Accordo amichevole del 24 novembre 2020[^24]
+
+4. L’Accordo amichevole si applica:
+
+- a) con riferimento alle imposte trattenute alla fonte sulle somme pagate o accreditate, quando il fatto generatore di tali imposte si verifica il, o successivamente al 1° gennaio 2022;
+- b) con riferimento a tutte le altre imposte, per le imposte prelevate con riferimento ai periodi d’imposta che iniziano dopo il 17 luglio 2021;
+- c) nonostante le lettere a) e b), le disposizioni del paragrafo 1 dell’articolo 25 (Procedura amichevole) della Convenzione entrano in vigore per le richieste formulate il, o successivamente al 17 gennaio 2021, salvo per i casi che non potevano essere sottoposti a tale data ai sensi dell’Accordo fiscale coperto prima delle modifiche apportate dalla Convenzione BEPS, a prescindere dal periodo d’imposta al quale si riferisce il caso.
+
+[^1]: RU 1997 960
+[^2]: Nuovo testo giusta l’all. 1 n. I dell’Acc. amichevole del 24 nov. 2020, in vigore dal 24 nov. 2020 (RU 2021 29).
 [^3]: Nuovo testo giusta l’art. I del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
 [^4]: Nuovo testo giusta l’art. II cpv. 1 del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
 [^5]: Nuovo testo giusta l’art. II cpv. 2 del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
@@ -502,6 +522,8 @@ Le sue disposizioni si applicheranno agli anni fiscali che iniziano il 1° genna
 [^17]: Nuova espr. giusta l’art. IX cpv. 2 del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
 [^18]: Introdotto dall’art. IX cpv. 3 del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
 [^19]: Introdotto dall’art. IX cpv. 3 del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
-[^20]: Nuovo testo giusta l’art. X del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
-[^21]: RU 1960 538
-[^22]: RU 2013 3605 3603; FF 2012 8407
+[^20]: Nuovo testo giusta l’all. 1 n. II dell’Acc. amichevole del 24 nov. 2020, in vigore dal 24 nov. 2020 (RU 2021 29).
+[^21]: Nuovo testo giusta l’art. X del Prot. dell’11 set. 2012, approvato dall’AF il 21 giu. 2013 ed in vigore dall’11 ott. 2013 (RU 2013 3605 3603; FF 2012 8407).
+[^22]: RU 1960 538
+[^23]: RU 2013 3605 3603; FF 2012 8407
+[^24]: RU 2021 29
