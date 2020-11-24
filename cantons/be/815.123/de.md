@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-20"
-source: "https://www.lexfind.ch/tolv/191986/de"
+version: "2020-11-25"
+source: "https://www.lexfind.ch/tolv/192051/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 20.11.2020)
+vom 04.11.2020 (Stand 25.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -240,12 +240,35 @@ Erotikbetriebe.
 Einrichtungen nach Absatz 1 Buchstaben g und h können im Rahmen von Artikel 13 Absatz 1 und unter Einhaltung der Vorschriften des Bundes für den geleiteten Trainingsbetrieb in Kleingruppen von höchstens 15 Personen genutzt
 werden. Sowohl der Personenkreis als auch die Trainingszeit müssen im Voraus festgelegt werden.
 
+2.6 Boden- und Waldverbesserungsgenossenschaften *
+Art. 16a * Statutarische Versammlungen und Abstimmungsversammlungen
+1
+In Abweichung der Gesetzgebung über das Verfahren bei Boden- und Waldverbesserungen erfolgen statutarische Versammlungen von Körperschaften
+und Abstimmungsversammlungen nicht körperschaftlich organisierter Personen
+gemäss Artikel 21 der Verordnung vom 5. November 1997 über das Verfahren
+bei Boden- und Waldverbesserungen (VBWV) 1) auf dem Schriftweg. Die Bestimmungen des Gemeindegesetzes vom 16. März 1998 (GG) 2) bleiben vorbehalten.
+2
+
+Anstelle einer Orientierungsversammlung gemäss Artikel 19 VBWV informiert
+die Gemeinde die Einwohnerinnen und Einwohner sowie die bekannten Grundeigentümerinnen und -eigentümer im Beizugsgebiet auf schriftlichem Weg.
+
 3 Zuständigkeiten und Vollzug
 3.1 Allgemeines
 Art. 17
 Kontrolle
 1
 Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben sowie bei öffentlichen Veranstaltungen.
+
+1)
+2)
+
+BSG 913.111
+BSG 170.11
+
+815.123
+
+6
+
 2
 
 Unter Vorbehalt von Artikel 11 Absatz 1 der Covid-19-Verordnung besondere
@@ -264,11 +287,10 @@ durchführen und soweit erforderlich Zutritt zu den Räumlichkeiten und Örtlich
 Die Regierungsstatthalterinnen und Regierungsstatthalter koordinieren die
 Kontrolle der Umsetzung der Massnahmen zur Bekämpfung der Covid-19 Epidemie in Zusammenarbeit mit der Kantonspolizei, der Wirtschafts-, Energieund Umweltdirektion, der Gesundheits- Sozial- und Integrationsdirektion sowie
 weiteren kantonalen Stellen und den Gemeinden.
-
-815.123
-
 6
 
+Sie sind zuständig für die Anordnung von Massnahmen nach Artikel 9 Absatz
+2 der Covid-19-Verordnung besondere Lage. *
 Art. 18
 Erleichterungen
 1
@@ -285,6 +307,10 @@ das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzügli
 sowie zeitlich befristet sind,
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
+
+7
+
+815.123
 
 Art. 20
 
@@ -313,17 +339,11 @@ Unterstützung
 Die Gemeinden unterstützen die kantonalen Behörden bei der Kontrolle der
 Massnahmen zur Bekämpfung der Covid-19-Epidemie, namentlich betreffend
 a
-
-den Erlass der Schutzkonzepte,
-
-7
-
-815.123
-
 b
 c
 d
 
+den Erlass der Schutzkonzepte,
 die Umsetzung und Einhaltung der Schutzkonzepte,
 die Einhaltung der Maskentragpflicht,
 die Einhaltung weiterer rechtlicher Vorgaben zur Bekämpfung der Covid19-Epidemie.
@@ -336,6 +356,11 @@ Die Kontrolltätigkeit der Gemeinden erfolgt freiwillig.
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
+
+815.123
+
+8
+
 Art. 23
 Kontrolltätigkeit
 1
@@ -362,15 +387,15 @@ die Meldungen der Gemeinden weiter und meldet dieser die von ihr durchgeführten
 
 Die Geschäftsstelle der Regierungsstatthalterämter zieht diese Berichte zusammen und informiert die Gemeinden, die Kantonspolizei sowie die Gesundheits-, Sozial- und Integrationsdirektion über die Erkenntnisse.
 
-815.123
-
-8
-
 4 Strafbestimmungen
 Art. 25
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
+
+9
+
+815.123
 
 5 Schlussbestimmungen
 Art. 26
@@ -397,7 +422,7 @@ Die Artikel 2 sowie 6 bis 16 gelten bis am 7. Dezember 2020. *
 
 3
 
-Die Artikel 3 bis 5 gelten bis am 31. Januar 2021.
+Die Artikel 3 bis 5 sowie 16a gelten bis am 31. Januar 2021. *
 
 Art. 29
 Ausserordentliche Veröffentlichung
@@ -419,9 +444,9 @@ Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-9
-
 815.123
+
+10
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -429,22 +454,38 @@ Beschluss
 06.11.2020
 06.11.2020
 19.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Inkrafttreten
 05.11.2020
 07.11.2020
 07.11.2020
 20.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Element
 Erlass
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
 Art. 28 Abs. 2
+Titel 2.6
+Art. 16a
+Art. 17 Abs. 6
+Art. 28 Abs. 3
 
 Änderung
 Erstfassung
 geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
 eingefügt
 geändert
 
@@ -453,38 +494,62 @@ BAG-Fundstelle
 20-116
 20-116
 20-120
+20-123
+20-123
+20-123
+20-123
+
+11
 
 815.123
-
-10
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
+Titel 2.6
+Art. 16a
+Art. 17 Abs. 6
 Art. 28 Abs. 2
+Art. 28 Abs. 3
 
 Beschluss
 04.11.2020
 06.11.2020
 06.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 19.11.2020
+25.11.2020
 
 Inkrafttreten
 05.11.2020
 07.11.2020
 07.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 20.11.2020
+25.11.2020
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 
 BAG-Fundstelle
 20-113
 20-116
 20-116
+20-123
+20-123
+20-123
 20-120
+20-123

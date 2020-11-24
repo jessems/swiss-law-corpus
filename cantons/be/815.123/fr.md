@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-11-20"
-source: "https://www.lexfind.ch/tolv/191986/fr"
+version: "2020-11-25"
+source: "https://www.lexfind.ch/tolv/192051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 20.11.2020)
+du 04.11.2020 (état au 25.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -243,6 +243,29 @@ des prescriptions de la Confédération, pour l'entraînement sous supervision d
 petits groupes de 15 personnes au maximum. L'horaire des entraînements et le
 cercle des personnes participantes doivent être définis à l'avance.
 
+2.6 Syndicats d'améliorations foncières et forestières *
+Art. 16a * Assemblées statutaires et assemblées constitutives
+1
+Par dérogation à la législation sur la procédure des améliorations foncières et
+forestières, les assemblées statutaires de collectivités et les assemblées
+constitutives de personnes non organisées en collectivité en vertu de l'article
+21 de l'ordonnance du 5 novembre 1997 sur la procédure des améliorations
+foncières et forestières (OPAF)1) se déroulent par écrit. Les dispositions de la
+loi du 16 mars 1998 sur les communes (LCo)2) restent réservées.
+2
+
+En lieu et place d'une séance d'information au sens de l'article 19 OPAF, la
+commune informe par écrit les habitants et habitantes ainsi que les propriétaires connus des immeubles dans le périmètre.
+1)
+2)
+
+RSB 913.111
+RSB 170.11
+
+815.123
+
+6
+
 3 Compétences et exécution
 3.1 Généralités
 Art. 17
@@ -258,11 +281,6 @@ dans les établissements non publics.
 3
 
 Les compétences de la Direction de la santé, des affaires sociales et de l’intégration dans le domaine de la santé ainsi que celles d'autres services cantonaux sont réservées.
-
-815.123
-
-6
-
 4
 
 Les services cantonaux chargés de l'exécution peuvent en tout temps effectuer des contrôles sans préavis et, si nécessaire, exiger d'accéder aux locaux
@@ -274,6 +292,10 @@ mesures visant à lutter contre l'épidémie de COVID-19 en collaboration avec l
 Police cantonale, la Direction de l'économie, de l'énergie et de l'environnement,
 la Direction de la santé, des affaires sociales et de l'intégration ainsi que
 d’autres services et les communes.
+6
+
+Ils sont compétents pour ordonner des mesures au titre de l'article 9, alinéa 2
+de l'ordonnance COVID-19 situation particulière. *
 Art. 18
 Allégements
 1
@@ -284,10 +306,16 @@ Prescription de mesures supplémentaires
 Sont compétents pour préparer et prescrire des mesures supplémentaires au
 titre de l’article 8 de l'ordonnance COVID-19 situation particulière:
 a
-b
 
 l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et
 limitées dans le temps;
+
+7
+
+815.123
+
+b
+
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
 
 Art. 20
@@ -308,10 +336,6 @@ Le Conseil-exécutif peut obliger tous les hôpitaux et toutes les cliniques
 1. à mettre à disposition leurs capacités dans le domaine hospitalier ou
 à les libérer sur demande, et
 2. à limiter ou suspendre les examens et traitements non urgents.
-
-7
-
-815.123
 
 3.2 Communes
 Art. 21
@@ -335,6 +359,11 @@ Les communes effectuent les contrôles sur une base volontaire.
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
+
+815.123
+
+8
+
 Art. 23
 Contrôles
 1
@@ -358,11 +387,6 @@ effectués et les éventuelles contestations.
 La Police cantonale transmet les déclarations des communes au secrétariat
 général des préfectures et lui déclare les contrôles qu’elle a effectués et les
 éventuelles contestations.
-
-815.123
-
-8
-
 3
 
 Le secrétariat général des préfectures rassemble ces rapports et communique ses conclusions aux communes, à la Police cantonale ainsi qu'à la Direction de la santé, des affaires sociales et de l’intégration.
@@ -379,13 +403,23 @@ Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
-b
+
+1)
 
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
+
+RSB 815.123
+
+9
+
+815.123
+
+b
+
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
-obligatoire)2).
+obligatoire)1).
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -401,26 +435,22 @@ Les articles 2 ainsi que 6 à 16 sont valables jusqu'au 7 décembre 2020. *
 
 3
 
-Les articles 3 à 5 sont valables jusqu'au 31 janvier 2021.
+Les articles 3 à 5 ainsi que 16a sont valables jusqu'au 31 janvier 2021. *
 
 Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
+
+Berne, le 4 novembre 2020
 
 1)
 2)
-3)
 
-RSB 815.123
 RSB 815.124
 RSB 103.1
 
-9
-Berne, le 4 novembre 2020
-
-815.123
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
@@ -435,12 +465,20 @@ Décision
 06.11.2020
 06.11.2020
 19.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Entrée en vigueur
 05.11.2020
 07.11.2020
 07.11.2020
 20.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Elément
 
@@ -452,9 +490,17 @@ Texte législatif
 Art. 6 al. 2, b
 Art. 6 al. 2, c
 Art. 28 al. 2
+Titre 2.6
+Art. 16a
+Art. 17 al. 6
+Art. 28 al. 3
 
 première version
 modifié
+introduit
+modifié
+introduit
+introduit
 introduit
 modifié
 
@@ -462,6 +508,10 @@ modifié
 20-116
 20-116
 20-120
+20-123
+20-123
+20-123
+20-123
 
 11
 
@@ -475,18 +525,30 @@ Décision
 Texte législatif
 Art. 6 al. 2, b
 Art. 6 al. 2, c
+Titre 2.6
+Art. 16a
+Art. 17 al. 6
 Art. 28 al. 2
+Art. 28 al. 3
 
 04.11.2020
 06.11.2020
 06.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 19.11.2020
+25.11.2020
 
 Entrée en vigueur
 05.11.2020
 07.11.2020
 07.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 20.11.2020
+25.11.2020
 
 Modification
 
@@ -495,9 +557,17 @@ Référence ROB
 première version
 modifié
 introduit
+introduit
+introduit
+introduit
+modifié
 modifié
 
 20-113
 20-116
 20-116
+20-123
+20-123
+20-123
 20-120
+20-123
