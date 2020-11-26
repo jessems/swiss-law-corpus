@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.130"
 title: "Regolamento sugli impianti calorici a combustione"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/110409/it"
+version: "2020-11-27"
+source: "https://www.lexfind.ch/tolv/192073/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20635"
 format: "pdf"
 ---
@@ -17,14 +17,14 @@ sugli impianti calorici a combustione
 (del 26 ottobre 2016)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visto l’art. 41f della legge edilizia cantonale del 13 marzo 1991;
+visto l’art. 41f della legge edilizia cantonale del 13 marzo 1991,
 decreta:
 Principio e campo di applicazione
-1Gli impianti calorici a combustione, costituiti da aggregato di combustione e impianto
+1Gli impianti calorici a combustione, costituiti da aggregato di combustione e impianto di
 Art. 1
-di evacuazione dei gas combusti (in seguito: impianti), devono essere oggetto di un regolare
-controllo visivo e, se necessario, di un’adeguata pulizia allo scopo di prevenire pericolosi
-malfunzionamenti e/o l’innesco di incendi.
+evacuazione dei gas combusti (in seguito: impianti), devono essere oggetto di un regolare controllo
+visivo e, se necessario, di un’adeguata pulizia allo scopo di prevenire pericolosi malfunzionamenti
+e/o l’innesco di incendi.
 2Il presente regolamento non si applica agli impianti d’incenerimento di rifiuti solidi urbani e di rifiuti
 speciali.
 Obblighi del proprietario
@@ -47,64 +47,64 @@ un tempo di utilizzo ordinario ed in condizioni di insudiciamento normalmente pr
 3Qualora siano richieste due pulizie all’anno, almeno una deve essere eseguita nel periodo in cui
 l’impianto è in funzione.
 b) spazzacamini abilitati
-1I controlli visivi e la pulizia degli impianti possono essere eseguiti soltanto da imprese
+1I controlli visivi e la pulizia degli impianti devono essere svolti da persone in possesso
 Art. 4
-di spazzacamino iscritte nell’apposito albo ai sensi della legge sulle imprese artigianali del 24
-marzo 2015 (LIA). In tale contesto i lavori devono essere svolti da persone in possesso di un
-attestato federale di capacità (AFC) di spazzacamino.
+di un attestato federale di capacità (AFC) di spazzacamino.1
 2Per le persone che eseguono materialmente i controlli visivi e la pulizia degli impianti alimentati
 automaticamente con combustibili solidi, quali ad esempio pellets, trucioli e cippato, è inoltre
 richiesto il relativo certificato rilasciato dalla Società Cantonale Spazzacamini Ticino (SCST).
-3I controlli visivi e la pulizia degli impianti alimentati a gas sono subordinati, oltre che alle
-condizioni di cui al capoverso 1, pure al possesso dell’apposito certificato rilasciato dalla Società
-Svizzera dell’industria del Gas e delle Acque (SSIGA).
-4L’elenco degli spazzacamini in possesso di AFC come pure di quelli abilitati ai sensi dei
-capoversi 2 e 3, con l’indicazione degli impianti sui quali essi possono operare, è allestito e tenuto
-a giorno dai Servizi generali del Dipartimento del territorio ed è pubblicato su internet.
-L’inserimento di un nominativo nell’elenco ha luogo su richiesta dell’interessato e previa
-presentazione degli attestati e dei certificati richiesti. Ogni cambiamento dev’essere notificato
-entro il termine di un mese.
+3I controlli visivi e la pulizia degli impianti alimentati a gas sono subordinati, oltre che alle condizioni
+di cui al capoverso 1, pure al possesso dell’apposito certificato rilasciato dalla Società Svizzera
+dell’industria del Gas e delle Acque (SSIGA).
+4L’elenco degli spazzacamini in possesso di AFC come pure di quelli abilitati ai sensi dei capoversi
+2 e 3, con l’indicazione degli impianti sui quali essi possono operare, è allestito e tenuto a giorno dai
+Servizi generali del Dipartimento del territorio ed è pubblicato su internet. L’inserimento di un
+nominativo nell’elenco ha luogo su richiesta dell’interessato e previa presentazione degli attestati e
+dei certificati richiesti. Ogni cambiamento dev’essere notificato entro il termine di un mese.
 c) modalità di esecuzione dei controlli
 1Lo spazzacamino abilitato controlla visivamente il mantenimento del buono stato di
 Art. 5
 pulizia dell’impianto e se del caso procede con la sua pulizia.
 1
 
+Cpv. modificato dal R 25.11.2020; in vigore dal 27.11.2020 - BU 2020, 344.
+1
+
 835.130
 2Qualora riscontrasse delle inosservanze dal profilo della protezione antincendio egli le segnala al
-
 proprietario e al municipio.
 3Le acque risultanti dalla pulizia delle caldaie devono essere smaltite come rifiuti speciali
-conformemente all’ordinanza sul traffico dei rifiuti del 22 giugno 2005 (OTRif) oppure devono
-essere pretrattate; in tal caso il loro scarico nella canalizzazione pubblica può avvenire solo previa
+conformemente all’ordinanza sul traffico dei rifiuti del 22 giugno 2005 (OTRif) oppure devono essere
+pretrattate; in tal caso il loro scarico nella canalizzazione pubblica può avvenire solo previa
 autorizzazione della Sezione protezione aria, acqua e suolo (SPAAS).
 4Per lo smaltimento dei rifiuti speciali o altri rifiuti soggetti a controllo conformemente ai disposti
 dell’OTRif deve essere richiesta l’assegnazione di un numero di esercizio VEVA alla SPAAS.
-5Al termine di ogni intervento lo spazzacamino è tenuto ad inserire la relativa attestazione
-nell’apposito registro di controllo accessibile su internet e gestito dalla SCST.
+5Al termine di ogni intervento e al più tardi entro 30 giorni, lo spazzacamino trasmette al municipio
+la relativa attestazione mediante l’apposito registro di controllo accessibile su internet e gestito dalla
+SCST oppure per scritto mediante invio postale.2
+
 d) tariffa
 Art. 6
 Per le prestazioni dello spazzacamino la tariffa massima applicabile è stabilita
 nell’allegato 2.
 Compiti dei municipi
-1Il municipio vigila sulla corretta esecuzione dei controlli visivi e della pulizia degli
+1Il municipio vigila sulla corretta esecuzione dei controlli visivi e della pulizia degli impianti
 Art. 7
-impianti accedendo al registro di controllo di cui all’art. 5 cpv. 5.
-2Qualora, malgrado richiamo, il proprietario di un impianto non si attenesse agli obblighi di cui
-all’art. 2, il municipio gli ordina l’esecuzione dei necessari provvedimenti di controllo e pulizia.
+sulla base dell’attestazione rilasciata dallo spazzacamino di cui all’art. 5 cpv. 5.3
+2Qualora, malgrado richiamo, il proprietario di un impianto non si attenesse agli obblighi di cui all’art.
+2, il municipio gli ordina l’esecuzione dei necessari provvedimenti di controllo e pulizia.
 3Restano riservate le ulteriori competenze del municipio stabilite dalla legislazione edilizia.
 Norma transitoria
 Art. 8
 Gli spazzacamini già attivi al momento dell’entrata in vigore di questo regolamento
-devono inoltrare la richiesta di cui all’art. 4 cpv. 4, corredata dei certificati, entro un anno
-dall’entrata in vigore del presente regolamento.
+devono inoltrare la richiesta di cui all’art. 4 cpv. 4, corredata dei certificati, entro un anno dall’entrata
+in vigore del presente regolamento.
 Disposizioni finali
 1Il regolamento concernente la pulizia periodica degli impianti calorici a combustione
 Art. 9
 dell’11 settembre 2013 è abrogato.
 2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed entra in vigore il 1°
 gennaio 2017.
-
 Pubblicato nel BU 2016, 433.
 Allegato 1
 Numero minimo di controlli o pulizie
@@ -122,6 +122,9 @@ cottura di cibi (esclusi i fornelli a gas)
 3.2
 3.3
 4
+
+2
+3
 
 2
 
@@ -153,10 +156,14 @@ una volta ogni due anni
 I termini d’intervento indicati alle
 cifre I.1, I.2 e I.3 sono applicabili
 per analogia, in funzione della
+
+Cpv. modificato dal R 25.11.2020; in vigore dal 27.11.2020 - BU 2020, 344.
+Cpv. modificato dal R 25.11.2020; in vigore dal 27.11.2020 - BU 2020, 344.
+
+835.130
 durata di esercizio per ciascun
 combustibile.
 
-835.130
 *In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il suo
 rappresentante o l’usufruttuario dell’impianto.
 II Impianti a combustione professionali ed industriali
