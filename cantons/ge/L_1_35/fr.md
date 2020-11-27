@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/190743/fr"
+version: "2020-11-28"
+source: "https://www.lexfind.ch/tolv/192096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -30,7 +30,7 @@ Art. 2 (19) Conditions de l’autorisation
 ou provisoires, à l’approbation préalable par le Conseil d’Etat :
 a) d’un plan localisé de quartier au sens de l’article 3, assorti d’un règlement;
 b) des conditions particulières applicables au projet, conformément aux articles 3A, 4 et 5, sauf pour des demandes portant sur des objets à édifier dans les périmètres de
-développement de la 5e zone résidentielle. (43)
+développement de la 5e zone résidentielle. L’article 59, alinéas 4 et 5, de la loi sur les constructions et les installations diverses, du 14 avril 1988, est toutefois réservé. (50)
 2 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan localisé de
 quartier :
 a) dans les périmètres de développement de la 5 e zone résidentielle;
@@ -356,6 +356,9 @@ délivrées après leur entrée en vigueur, ainsi qu’aux autorisations déjà 
 7 Les montants perçus au titre de la taxe d’équipement avant l’entrée en vigueur de la modification du 1 er septembre 2016 sont versés au Fonds s’ils n’ont pas fait l’objet d’une
 demande d’allocation dans un délai de 5 ans à compter de leur perception. Sont déterminantes à cet effet les demandes de rétrocession assorties de toutes les pièces justificatives
 requises. (43)
+Modification du 1 er octobre 2020
+
+8 L’article 2, alinéa 1, lettre b, dans sa teneur du 1 er octobre 2020 s’applique aux demandes d’autorisation déposées après son entrée en vigueur. (50)
 
 RSG
 
@@ -587,9 +590,12 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 30.06.2018
 
 49. n.t. : rectification selon 7C/1, B 2 05 (2/2e, 3/1g, 3/5, 3C/2, 4A/5, 5/2, 5A (note), 5A/1, 5A/2, 5A/3, 6/3, 6/4, 6/5, 6/6, 6/13, 7)
+50. n. : 12/8; n.t. : 2/1b
 
 04.09.2018
+01.10.2020
 
 04.09.2018
+28.11.2020
 
 Modifications et commentaire :
