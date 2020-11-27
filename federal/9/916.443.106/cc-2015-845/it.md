@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-it-pdf-a.pdf"
+version: "2020-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 5 novembre 2020)
+del 18 novembre 2015 (Stato 28 novembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -251,8 +251,8 @@ del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 202
 (RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), dal n. I
 cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal n. I dell’O dell’USAV del
 15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020 (RU
-2020 3555), del 10 set. 2020 (RU 2020 3709) e del 3 nov. 2020, in vigore dal 5 nov. 2020
-(RU 2020 4575).
+2020 3555), del 10 set. 2020 (RU 2020 3709), del 3 nov. 2020 (RU 2020 4575) e del 26
+nov. 2020, in vigore dal 28 nov. 2020 (RU 2020 4931).
 
 4
 
@@ -309,11 +309,11 @@ che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazion
 e preparazioni di carni e che abroga la decisione 97/29/CE, GU L 240
 del 23.9.2000, pag. 19; modificata da ultimo dalla decisione di esecuzione (UE) 2017/622, GU L 89 del 1.4.2017, pag. 11.
 
-13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e del Consin. 999/2001
-glio, del 22 maggio 2001, recante disposizioni per la prevenzione,
-il controllo e l’eradicazione di alcune encefalopatie spongiformi
+13. Regolamento (CE) Regolamento (CE) n. 999/2001 del Parlamento europeo e
+n. 999/2001
+del Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi
 trasmissibili, GU L 147 del 31.5.2001, pag. 1; modificato da ultimo
-dal regolamento (UE) 2020/772, GU L 184 del 12.6.2020, pag. 43
+dal regolamento (UE) 2020/1593, GU L 360 del 30.10.2020, pag. 13
 14. Regolamento (CE) Regolamento (CE) n. 178/2002 del Parlamento europeo e del Consin. 178/2002
 glio, del 28 gennaio 2002, che stabilisce i principi e i requisiti generali
 della legislazione alimentare, istituisce l’Autorità europea per la
@@ -718,8 +718,8 @@ recante norme sanitarie relative ai sottoprodotti di origine animale e
 ai prodotti derivati non destinati al consumo umano, e della direttiva
 97/78/CE del Consiglio per quanto riguarda taluni campioni e articoli
 non sottoposti a controlli veterinari alla frontiera, GU L 54 del
-26.2.2011, pag. 1, modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/797, GU L 194 del 18.6.2020, pag. 1
+26.2.2011, pag. 1, modificato da ultimo dal regolamento (UE)
+2020/1720, GU L 386 del 18.11.2020, pag. 6
 65. Decisione
 2011/163/UE
 
@@ -977,6 +977,16 @@ dell’8 aprile 2019, relativo a modelli di certificati ufficiali per determinat
 e il regolamento di esecuzione (UE) 2016/759 per quanto riguarda tali
 modelli di certificati, versione della GU L 131 del 17.5.2019,
 pag. 101.
+
+95. Regolamento di
+esecuzione (UE)
+2020/1641
+
+Regolamento di esecuzione (UE) 2020/1641 della Commissione,
+del 5 novembre 2020, relativo alle importazioni dagli Stati Uniti
+d’America di molluschi bivalvi, echinodermi, tunicati e gasteropodi
+marini vivi, refrigerati, congelati o trasformati destinati al consumo
+umano, versione della GU L 370 del 6.11.2020, pag. 4
 
 13
 

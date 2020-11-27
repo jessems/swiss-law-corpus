@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-de-pdf-a.pdf"
+version: "2020-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201128-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 5. November 2020)
+vom 18. November 2015 (Stand am 28. November 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -249,7 +249,8 @@ vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
 8. April 2020 (AS 2020 1205), Ziff. I Abs. 1 der V des BLV vom 13. Juli 2020
 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020 (AS 2020 2921), vom
 4. Aug. 2020 (AS 2020 3505), vom 13. Aug. 2020 (AS 2020 3555), vom 10. Sept. 2020
-(AS 2020 3709) und vom 3. Nov. 2020, in Kraft seit 5. Nov. 2020 (AS 2020 4575).
+(AS 2020 3709), vom 3. Nov. 2020 (AS 2020 4575) und vom 26. Nov. 2020, in Kraft seit
+28. Nov. 2020 (AS 2020 4931).
 
 4
 
@@ -308,10 +309,12 @@ S. 11.
 13. Verordnung (EG)
 Nr. 999/2001
 
-Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und des
-Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle
-und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert durch
-Verordnung (EU) 2020/772, ABl. L 184 vom 12.6.2020, S. 43.
+Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments und
+des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung,
+Kontrolle und Tilgung bestimmter transmissibler spongiformer
+Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1; zuletzt geändert
+durch Verordnung (EU) 2020/1593, ABl. L 360 vom 30.10.2020,
+S. 13.
 
 14. Verordnung (EG)
 Nr. 178/2002
@@ -768,7 +771,7 @@ Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie
 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten
 Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und
-Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/797, ABl. L 194 vom 18.6.2020, S. 1.
+Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
 
 65. Beschluss
 2011/163/EU
@@ -1012,8 +1015,15 @@ bestimmte Tiere und Waren und zur Änderung der Verordnung (EG)
 Nr. 2074/2005 und der Durchführungsverordnung (EU) 2016/759 in
 Bezug auf diese Musterbescheinigungen, Fassung gemäss ABl. L 131
 vom 17.5.2019, S. 101.
+95. Durchführungsverordnung (EU)
+2020/1641
 
 14
+
+Durchführungsverordnung (EU) 2020/1641 der Kommission vom
+5. November 2020 über die Einfuhr lebender, gekühlter, tiefgefrorener
+oder verarbeiteter Muscheln, Stachelhäuter, Manteltiere und Meeresschnecken für den menschlichen Verzehr aus den Vereinigten Staaten
+von Amerika, Fassung gemäss ABl. L 370 vom 6.11.2020, S. 4.
 
 916.443.106
 

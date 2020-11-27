@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-11-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201105-fr-pdf-a.pdf"
+version: "2020-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 5 novembre 2020)
+du 18 novembre 2015 (Etat le 28 novembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -257,8 +257,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1 de l’O de
 l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020
 (RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 13 août 2020 (RO 2020 3555), du
-10 sept. 2020 (RO 2020 3709) et du 3 nov. 2020, en vigueur depuis le 5 nov. 2020
-(RO 2020 4575) .
+10 sept. 2020 (RO 2020 3709), du 3 nov. 2020 (RO 2020 4575) et du 26 nov. 2020, en
+vigueur depuis le 28 nov. 2020 (RO 2020 4931).
 
 4
 
@@ -318,7 +318,7 @@ no 999/2001
 Règlement (CE) no 999/2001 du Parlement européen et du Conseil
 du 22 mai 2001 fixant des règles pour la prévention, le contrôle
 et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1; modifié en dernier lieu par le
-règlement (UE) 2020/772, JO L 184 du 12.6.2020, p. 43
+règlement (UE) 2020/1593, JO L 360 du 30.10.2020, p. 13
 
 14. Règlement (CE)
 no 178/2002
@@ -761,7 +761,7 @@ sous-produits animaux et produits dérivés non destinés à la consommation hum
 Conseil en ce qui concerne certains échantillons et articles exemptés
 des contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
-règlement (UE) 2020/797, JO L 194 du 18.6.2020, p. 1
+règlement (UE) 2020/1720, JO L 386 du 18.11.2020, p. 6
 
 65. Décision
 2011/163/UE
@@ -1026,6 +1026,17 @@ Règlement d’exécution (UE) 2019/628 de la Commission du 8 avril
 animaux et biens et modifiant le règlement (CE) n° 2074/2005 et le
 règlement d’exécution (UE) 2016/759 en ce qui concerne ces modèles
 de certificats, version du JO L 131 du 17.5.2019, p. 101
+
+95. Règlement
+d’exécution (UE)
+2020/1641
+
+Règlement d’exécution (UE) 2020/1641 de la Commission
+du 5 novembre 2020 relatif aux importations de mollusques bivalves,
+échinodermes, tuniciers et gastéropodes marins vivants, réfrigérés,
+congelés ou transformés destinés à la consommation humaine en
+provenance des États-Unis d’Amérique, version du JO L 370 du
+6.11.2020, p. 4
 
 13
 
