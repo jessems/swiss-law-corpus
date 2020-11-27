@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordonnance de l'OSAV du 16 janvier 2020 instituant des mesures destinées à prévenir l'introduction de l'influenza aviaire présente dans certains États membres de l'Union européenne"
 lang: "fr"
-version: "2020-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201121-fr-pdf-a.pdf"
+version: "2020-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201128-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance de l’OSAV
 instituant des mesures destinées à prévenir l’introduction
 de l’influenza aviaire présente dans certains États membres
 de l’Union européenne
-du 16 janvier 2020 (Etat le 21 novembre 2020)
+du 16 janvier 2020 (Etat le 28 novembre 2020)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 vu l’art. 24, al. 3, let. a, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -130,22 +130,23 @@ modifiée en dernier lieu par la décision d’exécution (UE) 2020/1715,
 JO L 384 du 17.11.2020, p. 14
 
 Décision d’exécution
-(UE) 2020/1654
-
-Décision d’exécution (UE) 2020/1654 de la Commission
-du 6 novembre 2020 concernant des mesures de protection provisoires
-motivées par la détection de l’influenza aviaire hautement pathogène
-de sous-type H5N8 au Royaume-Uni, version du JO L 372
-du 9.11.2020, p. 52
-
-Décision d’exécution
 (UE) 2020/1664
 
 Décision d’exécution (UE) 2020/1664 de la Commission
 du 9 novembre 2020 concernant certaines mesures de protection
 provisoires motivées par la détection de l’influenza aviaire hautement
-pathogène de sous-type H5N8 en Allemagne, version du JO L 374
-du 10.11.2020, p. 11
+pathogène de sous-type H5N8 en Allemagne, JO L 374
+du 10.11.2020, p. 11; modifiée par la décision d’exécution (UE)
+2020/1725, JO L 386 du 18.11.2020, p. 38
+
+Décision d’exécution
+(UE) 2020/1742
+
+Décision d’exécution (UE) 2020/1742 de la Commission
+du 20 novembre 2020 concernant certaines mesures de protection
+motivées par la détection de l’influenza aviaire hautement pathogène
+de sous-type H5N8 en Royaume-Uni, version du JO L 392
+du 23.11.2020, p. 60
 
 Dans leurs annexes, les décisions d’exécution énumèrent les zones de protection et
 les zones de surveillance comme suit:
@@ -167,12 +168,10 @@ Allemagne
 Pays-Bas
 Royaume-Uni7
 6
-
 7
 
-Nouvelle teneur selon le ch. I de l’O de l’OSAV du 16 nov. 2020 (RO 2020 4731). Mise à
-jour par le ch. I de l’O de l’OSAV du 19 nov. 2020, en vigueur depuis le 21 nov. 2020
-(RO 2020 4741).
+Nouvelle teneur selon le ch. I de l’O de l’OSAV du 26 nov. 2020, en vigueur depuis le
+28 nov. 2020 (RO 2020 4929).
 Le Royaume-Uni est traité comme un État membre de l’UE jusqu’au 31.12.2020.
 
 3
