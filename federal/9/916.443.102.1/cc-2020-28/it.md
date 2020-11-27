@@ -4,8 +4,8 @@ sr: "916.443.102.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/28"
 title: "Ordinanza dell'USAV del 16 gennaio 2020 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria da taluni Stati membri dell'Unione europea"
 lang: "it"
-version: "2020-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201121/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201121-it-pdf-a.pdf"
+version: "2020-11-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/28/20201128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-28-20201128-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza dell’USAV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria da taluni Stati membri
 dell’Unione europea
-del 16 gennaio 2020 (Stato 21 novembre 2020)
+del 16 gennaio 2020 (Stato 28 novembre 2020)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -121,23 +121,25 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori
 con date di pubblicazione
 
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/1606 della Commissione del
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/1606 della Commissione, del
 (UE) 2020/1606
-30 ottobre 2020 relativa ad alcune misure provvisorie di protezione
+30 ottobre 2020, relativa ad alcune misure provvisorie di protezione
 contro l’influenza aviaria ad alta patogenicità del sottotipo H5N8 nei
 Paesi Bassi, GU L 363 del 3.11.2020, pag. 9; modificata da ultimo
 dalla decisione di esecuzione (UE) 2020/1715, GU L 384 del
 17.11.2020, pag. 14
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/1654 della Commissione del
-(UE) 2020/1654
-6 novembre 2020 relativa ad alcune misure provvisorie di protezione
-contro l’influenza aviaria ad alta patogenicità del sottotipo H5N8 nel
-Regno Unito, versione della GU L 372 del 9.11.2020, pag. 52
-Decisione di esecuzione Decisione di esecuzione (UE) 2020/1664 della Commissione del
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/1664 della Commissione, del
 (UE) 2020/1664
-9 novembre 2020 relativa ad alcune misure provvisorie di protezione
-contro l’influenza aviaria ad alta patogenicità del sottotipo H5N8 in
-Germania, versione della GU L 374 del 10.11.2020, pag. 11
+9 novembre 2020, relativa ad alcune misure provvisorie di
+protezione contro l’influenza aviaria ad alta patogenicità del
+sottotipo H5N8 in Germania, GU L 374 del 10.11.2020, pag. 11;
+modificata dalla decisione di esecuzione (UE) 2020/1725, GU L 386
+del 18.11.2020, pag. 38
+Decisione di esecuzione Decisione di esecuzione (UE) 2020/1742 della Commissione, del
+(UE) 2020/1742
+20 novembre 2020, relativa ad alcune misure di protezione contro
+l’influenza aviaria ad alta patogenicità del sottotipo H5N8 nel Regno
+Unito, versione della GU L 392 del 23.11.2020, pag. 60
 
 Gli allegati delle decisioni di esecuzione elencano le zone di protezione e le zone di
 sorveglianza come segue:
@@ -157,14 +159,11 @@ Nei seguenti Stati membri dell’UE vi sono zone di protezione e zone di sorvegl
 Germania
 Paesi Bassi
 Regno Unito7
-
 6
-
 7
 
-Nuovo testo giusta il n. I dell’O dell’USAV del 16 nov. 2020 (RU 2020 4731).
-Aggiornato dal n. I dell’O dell’USAV del 19 nov. 2020, in vigore dal 21 nov. 2020
-(RU 2020 4741).
+Nuovo testo giusta il n. I dell’O dell’USAV del 26 nov. 2020, in vigore dal 28 nov. 2020
+(RU 2020 4929).
 Il Regno Unito è trattato come uno Stato membro dell’UE fino al 31.12.2020.
 
 3
