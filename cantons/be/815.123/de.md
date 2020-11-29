@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-25"
-source: "https://www.lexfind.ch/tolv/192051/de"
+version: "2020-11-30"
+source: "https://www.lexfind.ch/tolv/192155/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 25.11.2020)
+vom 04.11.2020 (Stand 30.11.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -42,8 +42,8 @@ Die Massnahmen in dieser Verordnung bezwecken, die Ausbreitung des Coronavirus (
 Art. 2
 Beschränkung der Anzahl Gäste
 1
-In einem Restaurationsbetrieb dürfen sich höchstens 100 Gäste gleichzeitig
-aufhalten.
+In einem Restaurationsbetrieb dürfen sich höchstens 50 Gäste gleichzeitig
+aufhalten. *
 1)
 
 SR 818.101
@@ -58,6 +58,14 @@ SR 818.101.24
 
 2
 
+Art. 2a *
+Beschränkung der Öffnungszeiten
+1
+In Abweichung von Artikel 5a Absatz 1 Buchstabe b Covid-19-Verordnung besondere Lage müssen Restaurationsbetriebe zwischen 21.00 Uhr und 06.00
+Uhr geschlossen bleiben.
+2
+
+Absatz 1 gilt nicht für Imbiss-Betriebe (Take-away), Betriebskantinen, Lieferdienste für Mahlzeiten und Restaurationsbetriebe für Hotelgäste.
 Art. 3
 Kontaktdaten von Gästen
 1
@@ -101,8 +109,11 @@ Höchstzahl
 1
 In Abweichung von Artikel 6 Absatz 1 der Covid-19-Verordnung besondere
 Lage beträgt die zulässige Höchstzahl für Veranstaltungen 15 Personen.
+
+3
 2
 
+815.123
 Der Begrenzung gemäss Absatz 1 unterliegen nicht
 
 a
@@ -114,10 +125,6 @@ Zusammenkünfte von Vertretungen kantonaler Exekutivbehörden,
 Prüfungen, die notwendiger Bestandteil eines Bildungsgangs oder dessen
 Abschlusses sind und für deren Durchführung eine Präsenz vor Ort erforderlich ist,
 Beerdigungen.
-
-3
-
-815.123
 
 Art. 7
 Messen und Gewerbeausstellungen
@@ -157,6 +164,10 @@ für Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
 für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
 
+815.123
+
+4
+
 Art. 11
 Sportunterricht
 1
@@ -170,10 +181,6 @@ in Innenräumen eine Gesichtsmaske getragen und der erforderliche Abstand eingeh
 kann verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben eingehalten werden können,
 im Freien eine Gesichtsmaske getragen oder der erforderliche Abstand
 eingehalten werden muss.
-
-815.123
-
-4
 
 Art. 12
 Unterricht im Bereich Künste bzw. Kultur
@@ -200,6 +207,10 @@ Trainings ohne Körperkontakt
 1
 Erlaubt sind Trainings ohne Körperkontakt sowie der geleitete Trainingsbetrieb in Kleingruppen von höchstens 15 Personen unter Einhaltung der bundesrechtlichen Vorschriften.
 
+5
+
+815.123
+
 2.5 Öffentlich zugängliche Einrichtungen
 Art. 16
 1
@@ -211,6 +222,7 @@ c
 d
 e
 f
+g
 
 Museen,
 Lesesäle, namentlich von Bibliotheken und Archiven,
@@ -218,13 +230,6 @@ Kinos,
 Konzerthäuser,
 Theater,
 Casinos und Spielhallen,
-
-5
-
-815.123
-
-g
-
 Sport- und Fitnesszentren, einschliesslich Kletterhallen, Eissportanlagen,
 Leichtathletikstadien und dergleichen,
 h
@@ -251,14 +256,6 @@ bei Boden- und Waldverbesserungen (VBWV) 1) auf dem Schriftweg. Die Bestimmungen
 
 Anstelle einer Orientierungsversammlung gemäss Artikel 19 VBWV informiert
 die Gemeinde die Einwohnerinnen und Einwohner sowie die bekannten Grundeigentümerinnen und -eigentümer im Beizugsgebiet auf schriftlichem Weg.
-
-3 Zuständigkeiten und Vollzug
-3.1 Allgemeines
-Art. 17
-Kontrolle
-1
-Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben sowie bei öffentlichen Veranstaltungen.
-
 1)
 2)
 
@@ -269,6 +266,12 @@ BSG 170.11
 
 6
 
+3 Zuständigkeiten und Vollzug
+3.1 Allgemeines
+Art. 17
+Kontrolle
+1
+Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben sowie bei öffentlichen Veranstaltungen.
 2
 
 Unter Vorbehalt von Artikel 11 Absatz 1 der Covid-19-Verordnung besondere
@@ -301,16 +304,18 @@ Anordnung zusätzlicher Massnahmen
 Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
 Artikel 8 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten:
 a
-b
 
 das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
 sowie zeitlich befristet sind,
-der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
-Sozial- und Integrationsdirektion.
 
 7
 
 815.123
+
+b
+
+der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
+Sozial- und Integrationsdirektion.
 
 Art. 20
 
@@ -418,7 +423,7 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt am 5. November 2020 um 0.00 Uhr in Kraft.
 2
 
-Die Artikel 2 sowie 6 bis 16 gelten bis am 7. Dezember 2020. *
+Die Artikel 2 und 2a sowie 6 bis 16 gelten bis am 14. Dezember 2020. *
 
 3
 
@@ -458,6 +463,9 @@ Beschluss
 25.11.2020
 25.11.2020
 25.11.2020
+27.11.2020
+27.11.2020
+27.11.2020
 
 Inkrafttreten
 05.11.2020
@@ -468,6 +476,9 @@ Inkrafttreten
 25.11.2020
 25.11.2020
 25.11.2020
+30.11.2020
+30.11.2020
+30.11.2020
 
 Element
 Erlass
@@ -478,6 +489,9 @@ Titel 2.6
 Art. 16a
 Art. 17 Abs. 6
 Art. 28 Abs. 3
+Art. 2 Abs. 1
+Art. 2a
+Art. 28 Abs. 2
 
 Änderung
 Erstfassung
@@ -486,6 +500,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 geändert
 
@@ -498,6 +515,9 @@ BAG-Fundstelle
 20-123
 20-123
 20-123
+20-128
+20-128
+20-128
 
 11
 
@@ -506,50 +526,65 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Art. 2 Abs. 1
+Art. 2a
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
 Titel 2.6
 Art. 16a
 Art. 17 Abs. 6
 Art. 28 Abs. 2
+Art. 28 Abs. 2
 Art. 28 Abs. 3
 
 Beschluss
 04.11.2020
+27.11.2020
+27.11.2020
 06.11.2020
 06.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 19.11.2020
+27.11.2020
 25.11.2020
 
 Inkrafttreten
 05.11.2020
+30.11.2020
+30.11.2020
 07.11.2020
 07.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 20.11.2020
+30.11.2020
 25.11.2020
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 geändert
 geändert
 
 BAG-Fundstelle
 20-113
+20-128
+20-128
 20-116
 20-116
 20-123
 20-123
 20-123
 20-120
+20-128
 20-123
