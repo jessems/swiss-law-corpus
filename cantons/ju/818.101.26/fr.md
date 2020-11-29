@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "818.101.26"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en situation particulière"
 lang: "fr"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192010/fr"
+version: "2020-11-30"
+source: "https://www.lexfind.ch/tolv/192150/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32710"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordonnance
 portant introduction de l'ordonnance fédérale sur les mesures
 destinées à lutter contre l’épidémie de COVID-19 en situation
 particulière
-du 20 octobre 2020
+du 25 novembre 2020
 
 Le Gouvernement de la République et Canton du Jura,
 vu la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies
@@ -23,7 +23,7 @@ transmissibles de l'homme (Loi sur les épidémies, LEp)1), en particulier les
 articles 6, alinéa 2, lettre b, et 40,
 vu l'ordonnance fédérale du 19 juin 2020 sur les mesures destinées à lutter
 contre l’épidémie de COVID-19 en situation particulière (Ordonnance COVID19 situation particulière)2),
-vu l'article 90, alinéa 2, de la Constitution cantonale3),
+vu les articles 60 et 90, alinéa 2, de la Constitution cantonale3),
 vu l'article 5, alinéa 2, lettre e, de la loi du 13 décembre 2006 sur la protection
 de la population et la protection civile4),
 vu l'article 23 de la loi sanitaire du 14 décembre 19905),
@@ -42,14 +42,14 @@ personnes s’appliquent indifféremment aux femmes et aux hommes.
 
 Etat de nécessité
 
-Art. 2a8) L’état de nécessité, au sens de l’article 60 de la Constitution
-cantonale3), est décrété.
+Art. 3 L’état de nécessité, au sens de l’article 60 de la Constitution cantonale 3),
+est décrété.
 
 Cellule de
-coordination
-et de suivi
+coordination et
+de suivi
 
-Art. 3 1 Une cellule de coordination et de suivi est créée et placée sous la
+Art. 4 1 Une cellule de coordination et de suivi est créée et placée sous la
 responsabilité du Département de l'économie et de la santé.
 2 Elle comprend des collaborateurs représentant le Service de l'économie et de
 
@@ -60,104 +60,75 @@ la culture et l'Office des sports.
 818.101.26
 3 Elle est chargée de :
 
-a) coordonner l'information donnée au public;
-b) renseigner les responsables de manifestations et d'établissements quant
+a)
+b)
+c)
+d)
+
+e)
+
+coordonner l'information donnée au public;
+renseigner les responsables de manifestations et d'établissements quant
 aux mesures de protection à mettre en œuvre;
-c) procéder à des contrôles;
-d) en cas de constat de non-respect des règles édictées par la Confédération
+procéder à des contrôles;
+en cas de constat de non-respect des règles édictées par la Confédération
 ou figurant dans la présente ordonnance, rédiger des rapports de
 dénonciation ou des rapports en vue de prendre des mesures appropriées,
 et prononcer des avertissements;
-e) fournir le soutien requis par les autorités cantonales mentionnées à
-l'article 4;
-f)
-instruire les demandes d'autorisation pour les grandes manifestations.
+fournir le soutien requis par les autorités cantonales mentionnées à
+l'article 5.
+
 4 Elle collabore étroitement avec la Police cantonale et les polices communales
 
 ainsi qu'avec les unités administratives concernées par les activités en
 question, et peut leur confier certaines de ses tâches.
+5 Sur demande motivée, la cellule de coordination et de suivi peut accorder des
+
+dérogations aux mesures cantonales allant au-delà du droit fédéral s’il existe
+un intérêt public prépondérant et si un plan de protection prévoyant des
+mesures spécifiques et suffisantes pour empêcher la propagation de la COVID19 et interrompre les chaînes de transmission est présenté.
 Autorités
 cantonales
 compétentes
 
-Art. 4 Les autorités cantonales compétentes au sens des dispositions
+Art. 5 Les autorités cantonales compétentes au sens des dispositions
 suivantes de l'ordonnance fédérale sur les mesures destinées à lutter contre
 l’épidémie de COVID-19 en situation particulière2) sont définies comme il suit :
-a) article 5, alinéa 2 : Service de la santé publique;
-b) articles 6a, alinéas 1 et 5, et 9, alinéa 2 : Département de l'économie et de
-la santé;
-c) articles 7 et 8 : Gouvernement.
+a)
+b)
+c)
 
-Obligation
-d'annonce des
-manifestations
-
-Art. 511)
-
-Grandes
-manifestations
-
-Art. 611)
-
-Manifestations
-publiques de
-plus de
-15 personnes
-
-Art. 711)
-
-Collecte de
-coordonnées
-dans les
-manifestations
-
-Art. 8 1 Les organisateurs de manifestations publiques ou privées pour
-lesquelles les coordonnées doivent être collectées en application de la présente
-ordonnance ou de l’ordonnance fédérale sur les mesures destinées à lutter
-contre l’épidémie de COVID-19 en situation particulière2) sont tenus de
-conserver les coordonnées des personnes présentes regroupées par jour, de
-les traiter et les détruire conformément à l’article 5, alinéa 3, de l’ordonnance
-précitée.
-
-2
-
-818.101.26
-2 Lors
-
-de l’annonce de la manifestation, l’organisateur doit communiquer
-l’adresse de courrier électronique et le numéro de téléphone portable d’au
-moins une personne de contact.
-3 Il doit veiller à ce que la personne de contact selon l’alinéa 2 soit joignable
-
-chaque jour entre 8h00 et 20h00 durant les 14 jours suivant la fin de la
-manifestation.
-4 Il doit être en mesure de transmettre les listes de coordonnées au Service de
-
-la santé publique deux heures au plus tard après une demande de sa part, de
-manière regroupée par jour sous forme électronique.
-Etablissements
-publics
-
-Art. 911)
+article 5, alinéa 2 : Service de la santé publique;
+articles 7 et 8 : Gouvernement;
+article 9, alinéa 2 : Département de l'économie et de la santé.
 
 Mesures
-Art. 9a6)9) 1 Les manifestations et rassemblements, publics ou privés, y compris
-supplémentaires
-à titre temporaire dans le cercle familial, à l’intérieur comme à l’extérieur, réunissant plus de 5
-a) Manifestations participants sont interdits.
+Art. 6 1 Sous réserve des dispositions qui suivent, les manifestations et
+cantonales
+supplémentaires rassemblements, publics ou privés, y compris dans le cercle familial, à
+a) Manifestations l’intérieur comme à l’extérieur, réunissant plus de 5 participants sont interdits.
 et rassemblements
 2 Sont exceptés :
 
 a) les ménages de plus de 5 personnes;
 b) les services religieux et autres manifestations religieuses ainsi que les
-funérailles, moyennant la collecte des coordonnées des participants
-conformément à l’article 8;
+funérailles, moyennant la collecte des coordonnées des participants;
 c) les assemblées législatives au niveau cantonal et communal ainsi que les
 séances des exécutifs;
 d) les assemblées de corporations de droit public ne pouvant être reportées;
 e) les manifestations politiques ou de la société civile, les récoltes de
-signatures et les activités officielles nécessaires à la tenue d'élections et
-votations.
+signatures et les activités officielles nécessaires à la tenue d'élections et de
+votations;
+2
+
+818.101.26
+f) les activités dans le domaine du sport selon les règles fixées par l’article 6e,
+alinéa 1, lettres a, c et d, de l’ordonnance fédérale sur les mesures destinées
+à lutter contre l’épidémie de COVID-19 en situation particulière2);
+g) les activités d’enfants et d’adolescents de moins de 16 ans dans le domaine
+de la culture (art. 6f, al. 2, lettre a, chiffre 1, de l’ordonnance fédérale sur les
+mesures destinées à lutter contre l’épidémie de COVID-19 en situation
+particulière2)).
 3 Ne
 
 sont notamment pas considérés comme des manifestations et des
@@ -168,16 +139,10 @@ b) les rassemblements dans le cadre des écoles et des établissements de
 formation;
 c) les audiences en justice et séances de conciliation tenues devant des
 autorités cantonales et communales.
-4 Est réservé l’article 9c pour le sport de haut niveau.
-
-3
-
-818.101.26
-
 b) Fermeture
 d’infrastructures
 
-Art. 9b10) 1 Les infrastructures d'accès public suivantes sont fermées au public :
+Art. 7 1 Les infrastructures d'accès public suivantes sont fermées au public :
 a) musées et salles d’exposition;
 b) salles de lecture, notamment celles des bibliothèques et des archives;
 c) cinémas;
@@ -197,25 +162,133 @@ k) établissements à caractère érotique.
 a) la confection, la vente à l’emporter et la livraison de repas et de boissons;
 b) les cantines d’entreprises, d’établissements de formation et de structures
 d’accueil.
-3 Est réservé l’article 9c pour le sport de haut niveau.
+3 L’ouverture de certaines infrastructures pour la pratique des activités prévues
 
-c) Sport
+aux articles 8, lettre a, 10 et 11 est réservée.
 
-Art. 9c10) Dans le domaine du sport, les matchs, les compétitions et les
+3
+
+818.101.26
+
+c) Pratique du
+sport par les
+personnes à
+partir de 16 ans
+
+Art. 8 Dans le domaine du sport, les matchs, les compétitions et les
 entraînements sont interdits, sous réserve :
+
+d) Pratique du
+sport à titre privé
+par les enfants et
+les adolescents
+de moins de 16
+ans
+
+Art. 9 En complément aux dispositions figurant dans l’ordonnance fédérale sur
+les mesures destinées à lutter contre l’épidémie de COVID-19 en situation
+particulière2), les règles suivantes s’appliquent à la pratique du sport à titre
+individuel, dans le cadre d'associations ou clubs sportifs ou de cours organisés,
+par les enfants et les adolescents :
+
 a) de l'article 6e, alinéa 1, lettres c et d, de l’ordonnance fédérale sur les
 mesures destinées à lutter contre l’épidémie de COVID-19 en situation
 particulière2);
 b) des entrainements individuels ou en groupe de 5 personnes au plus en
 extérieur moyennant le respect des distances et l'absence de contacts.
 
-d) Port
+a) pour les enfants de moins de 12 ans, les groupes doivent être constitués
+d’au maximum 15 personnes, y compris les personnes chargées de
+l’encadrement;
+b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
+ les groupes doivent être constitués d’au maximum 15 personnes, y compris
+les personnes chargées de l’encadrement;
+ les sports de contact sont interdits;
+ une distance de 1,5 m est maintenue entre les participants; à défaut, ceuxci portent un masque.
+e) Utilisation des
+infrastructures
+sportives par les
+enfants et les
+adolescents de
+moins de 16 ans
+
+Art. 10 1 Les infrastructures sportives (piscines, patinoires et toutes autres
+installations destinées aux activités sportives à l’intérieur) peuvent être ouvertes
+pour la pratique du sport à titre individuel, dans le cadre d'associations ou clubs
+sportifs ou de cours organisés, par les enfants et les adolescents de moins de
+16 ans.
+2 Dans ce cadre, en complément aux dispositions figurant dans l’ordonnance
+
+fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+situation particulière2), les règles suivantes s’appliquent :
+a) un maximum de 15 personnes peut être accueilli simultanément dans le
+même espace ou local;
+b) les douches ne peuvent pas être utilisées;
+c) dans les vestiaires, le port du masque est obligatoire pour les personnes
+dès 12 ans (sous réserve des cas de dispense pour motifs médicaux) et la
+distance requise entre les personnes doit être respectée.
+
+4
+
+818.101.26
+
+f) Activités
+Art. 11 1 Dans le domaine de la culture, les activités d’enfants et d’adolescents
+d’enfants et
+d’adolescents de de moins de 16 ans, y compris l’utilisation des installations et établissements
+moins de 16 ans nécessaires à cette fin, sont autorisées.
+dans le domaine
+de la culture
+2 Dans ce cadre, en complément aux dispositions figurant dans l’ordonnance
+
+fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+situation particulière2), les règles suivantes s’appliquent :
+a) pour les enfants de moins de 12 ans, les groupes doivent être constitués
+d’au maximum 15 personnes, y compris les personnes chargées de
+l’encadrement;
+b) pour les adolescents dont l’âge est compris entre 12 et 15 ans :
+ les groupes doivent être constitués d’au maximum 15 personnes, y compris
+les personnes chargées de l’encadrement;
+ une distance de 1,5 m est maintenue entre les participants; à défaut, ceuxci portent un masque.
+
+g) Dispositions
+particulières pour
+les écoles et
+établissements
+de formation
+
+Art. 12 1 Dans le périmètre des écoles du secondaire I, les élèves, le corps
+enseignant et les autres membres du personnel de ces écoles sont tenus de
+porter un masque lors d’activités présentielles. Font exceptions :
+a) les situations où le port du masque compliquerait considérablement
+l’enseignement;
+b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
+pour des raisons particulières, notamment médicales.
+2 Dans les écoles du secondaire I, les règles suivantes s’appliquent aux leçons
+
+d’éducation physique :
+a) les leçons peuvent avoir lieu à l’intérieur;
+b) les sports de contact sont interdits;
+c) une distance de 1,5 m est maintenue entre les élèves; à défaut, ceux-ci
+portent un masque.
+3 Dans les écoles du secondaire II, les règles suivantes s’appliquent aux leçons
+
+d’éducation physique :
+a) les leçons peuvent avoir lieu à l’intérieur;
+b) les sports de contact sont interdits;
+c) une distance de 1,5 m est maintenue entre les étudiants;
+d) si les leçons ont lieu à l’intérieur, le port du masque est en outre obligatoire.
+h) Port
 obligatoire du
 masque
 
-Art. 9d10) 1 Le port du masque est obligatoire en permanence sur les lieux de
+Art. 13 1 Le port du masque est obligatoire en permanence sur les lieux de
 travail clos (y compris dans les véhicules), notamment dans les bureaux des
 administrations publiques et des entreprises privées.
+
+5
+
+818.101.26
 Cette obligation ne s’applique pas pour les personnes pouvant attester
 qu’elles ne peuvent pas porter de masque pour des raisons particulières,
 notamment médicales, ainsi que pour les activités pour lesquelles le port d’un
@@ -224,16 +297,13 @@ d’activité concernée, auquel cas la distanciation doit être respectée ou u
 paroi de séparation doit être installée.
 2
 
-4
-
-818.101.26
 3 Elle ne s’applique également pas aux personnes travaillant seules dans un
 
 local ou se déplaçant seules dans un véhicule.
-e) Visite dans les
+i) Visite dans les
 établissements
 
-Art. 9e10) Les visites dans les établissements hospitaliers, les établissements
+Art. 14 Les visites dans les établissements hospitaliers, les établissements
 médico-sociaux, les unités de vie psycho-gériatrique, les appartements
 protégés et les institutions sociales, de caractère public ou privé, sont
 réglementées comme il suit, sous réserve de mesures plus strictes adoptées
@@ -246,53 +316,16 @@ strictes;
 c) toutes les autres visites sont interdites;
 d) dans des cas de rigueur (p. ex. situations de fin de vie), la direction de
 l’institution peut, sous sa propre responsabilité, autoriser des dérogations.
-.
 
-f) Dispositions
-particulières pour
-les écoles et
-établissements
-de formation
-
-Art. 9f10) 1 Dans le périmètre des écoles du secondaire I, les élèves, le corps
-enseignant et les autres membres du personnel de ces écoles sont tenus de
-porter un masque lors d’activités présentielles. Font exceptions :
-a) les situations où le port du masque compliquerait considérablement
-l’enseignement;
-b) les personnes pouvant attester qu’elles ne peuvent pas porter de masque
-pour des raisons particulières, notamment médicales.
-2 Dans les écoles du secondaire I et II, l’éducation physique ne peut avoir lieu
-
-qu’à l’extérieur, moyennant le port du masque ou le respect des distances.12)
-
-Suspension du
-régime ordinaire
-
-Art. 9g10)12) Durant la période de validité des articles 9a à 9f de la présente
-ordonnance, l’application des articles 5, 6, 7 et 9 est suspendue.
-
-Dérogations
-
-Art. 9h8) Sur demande motivée, la cellule de coordination et de suivi peut
-accorder des dérogations aux mesures cantonales allant au-delà du droit
-fédéral s’il existe un intérêt public prépondérant et si un plan de protection
-prévoyant des mesures spécifiques et suffisantes pour empêcher la
-propagation de la COVID-19 et interrompre les chaînes de transmission est
-présenté.
-
-Engins
+j) Engins
 pyrotechniques
 de divertissement
 
-Art. 9i13) La vente d’engins pyrotechniques de divertissement est interdite.
-
-5
-
-818.101.26
+Art. 15 La vente d’engins pyrotechniques de divertissement est interdite.
 
 Abrogation
 
-Art. 10 L’ordonnance du 30 juin 2020 portant introduction de l'ordonnance
+Art. 16 L’ordonnance du 20 octobre 2020 portant introduction de l'ordonnance
 fédérale sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
 situation particulière est abrogée.
 
@@ -300,13 +333,17 @@ Entrée en
 vigueur et durée
 de validité
 
-Art. 11 1 La présente ordonnance entre en vigueur le 22 octobre 2020.
+Art. 17 1 La présente ordonnance entre en vigueur le 30 novembre 2020.
 2 Sa durée de validité est liée à celle de l'ordonnance fédérale sur les mesures
 
 destinées à lutter contre l’épidémie de COVID-19 en situation particulière2).
-3 …14)
 
-Delémont, le 20 octobre 2020
+6
+
+818.101.26
+3 Les articles 6 à 14 déploient leurs effets jusqu’au 9 décembre 2020 à minuit.
+
+Delémont, le 25 novembre 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
@@ -320,26 +357,10 @@ RS 818.101.26
 3) RSJU 101
 4) RSJU 521.1
 5) RSJU 810.01
-6) Introduit par le ch. I de l’ordonnance du 22 octobre 2020, en vigueur depuis le 23 octobre
-2020 à 17h00. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
-7) RSJU 935.11
-8) Introduit par le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2 novembre
-2020.
-9) Nouvelle teneur selon le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2
-novembre 2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit.
-Cette disposition est prorogée jusqu’au 29 novembre 2020 à minuit selon le ch. 2 de
-l’ordonnance du 12 novembre 2020.
-10) Introduit par le ch. I de l’ordonnance du 29 octobre 2020, en vigueur depuis le 2 novembre
-2020. Cette disposition déploie ses effets jusqu’au 15 novembre 2020 à minuit. Cette
-disposition est prorogée jusqu’au 29 novembre 2020 à minuit selon le ch. 2 de l’ordonnance
-du 12 novembre 2020.
-11) Cette disposition est suspendue jusqu'au 29 novembre à minuit.
-12) Nouvelle teneur selon le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le
-16 novembre 2020. Cette disposition déploie ses effets jusqu’au 29 novembre 2020 à minuit.
-13) Introduit par le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le
-16 novembre 2020.
-14) Abrogé par le ch. I de l’ordonnance du 12 novembre 2020, en vigueur depuis le 16 novembre
-2020.
 2)
 
-6
+7
+
+818.101.26
+
+8
