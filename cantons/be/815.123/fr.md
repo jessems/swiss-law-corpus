@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-11-25"
-source: "https://www.lexfind.ch/tolv/192051/fr"
+version: "2020-11-30"
+source: "https://www.lexfind.ch/tolv/192155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 25.11.2020)
+du 04.11.2020 (état au 30.11.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -60,8 +60,17 @@ RS 818.101.24
 Art. 2
 Limitation du nombre de clients et clientes
 1
-Un maximum de 100 personnes peuvent être accueillies simultanément dans
-un établissement de restauration.
+Un maximum de 50 personnes peuvent être accueillies simultanément dans
+un établissement de restauration. *
+Art. 2a *
+Limitation des heures d'ouverture
+1
+En dérogation à l'article 5a, alinéa 1, lettre b de l'ordonannce COVID-19 situation particulière, les établissements de restauration doivent demeurer fermés
+entre 21h00 et 6h00.
+2
+
+L'alinéa 1 ne s'applique pas aux services de petite restauration à l’emporter,
+cantines d’entreprises, services de livraison de repas et services de restauration pour les clients des hôtels.
 Art. 3
 Coordonnées de la clientèle
 1
@@ -92,6 +101,11 @@ Les exploitants et exploitantes sont tenus de recenser les personnes qui travail
 
 Les coordonnées doivent être conservées dans une liste électronique ordonnée indiquant les heures de présence dans l'établissement et regroupées par
 jour.
+
+3
+
+815.123
+
 Art. 5
 Recommandation de l'utilisation de l'application SwissCovid
 1
@@ -103,11 +117,8 @@ Art. 6
 Restriction
 1
 En dérogation à l’article 6, alinéa 1 de l’ordonnance COVID-19 situation particulière, les manifestations peuvent réunir un maximum de 15 personnes.
-
-3
 2
 
-815.123
 Ne sont pas soumis à la restriction prévue à l'alinéa 1
 
 a
@@ -145,11 +156,15 @@ Champ d'application
 Cette obligation s’applique aux écoles visées par la législation sur l’école obligatoire, la législation sur les écoles moyennes, la législation sur la formation
 continue, la formation professionnelle et l’orientation professionnelle ainsi que
 la législation sur les écoles de musique.
+
+815.123
 2
 
 a
 b
 c
+
+4
 
 Cette obligation ne vaut pas pour
 les élèves de l’école enfantine et du degré primaire;
@@ -159,10 +174,6 @@ que d’autres mesures de protection appropriées soient prises;
 toutes les personnes se trouvant dans une situation dans laquelle le port
 d'un masque facial entrave considérablement l’enseignement, pour autant
 que d’autres mesures de protection appropriées soient prises.
-
-815.123
-
-4
 
 Art. 11
 Enseignement du sport
@@ -190,6 +201,11 @@ Sport collectif
 1
 Les matchs et les entraînements dans le cadre de sports collectifs sont interdits, à l’exception des équipes appartenant aux deux ligues supérieures de
 football, hockey sur glace, handball, volleyball et unihockey.
+
+5
+
+815.123
+
 Art. 14
 Enfants et adolescents
 1
@@ -203,10 +219,6 @@ Entraînements sans contact physique
 1
 Sont autorisés les entraînements qui n’impliquent pas de contact physique et
 l'entraînement sous supervision de petits groupes de 15 personnes au maximum dans le respect des prescriptions de la Confédération.
-
-5
-
-815.123
 
 2.5 Infrastructures d'accès public
 Art. 16
@@ -243,6 +255,10 @@ des prescriptions de la Confédération, pour l'entraînement sous supervision d
 petits groupes de 15 personnes au maximum. L'horaire des entraînements et le
 cercle des personnes participantes doivent être définis à l'avance.
 
+815.123
+
+6
+
 2.6 Syndicats d'améliorations foncières et forestières *
 Art. 16a * Assemblées statutaires et assemblées constitutives
 1
@@ -256,15 +272,6 @@ loi du 16 mars 1998 sur les communes (LCo)2) restent réservées.
 
 En lieu et place d'une séance d'information au sens de l'article 19 OPAF, la
 commune informe par écrit les habitants et habitantes ainsi que les propriétaires connus des immeubles dans le périmètre.
-1)
-2)
-
-RSB 913.111
-RSB 170.11
-
-815.123
-
-6
 
 3 Compétences et exécution
 3.1 Généralités
@@ -292,6 +299,16 @@ mesures visant à lutter contre l'épidémie de COVID-19 en collaboration avec l
 Police cantonale, la Direction de l'économie, de l'énergie et de l'environnement,
 la Direction de la santé, des affaires sociales et de l'intégration ainsi que
 d’autres services et les communes.
+1)
+2)
+
+RSB 913.111
+RSB 170.11
+
+7
+
+815.123
+
 6
 
 Ils sont compétents pour ordonner des mesures au titre de l'article 9, alinéa 2
@@ -306,16 +323,10 @@ Prescription de mesures supplémentaires
 Sont compétents pour préparer et prescrire des mesures supplémentaires au
 titre de l’article 8 de l'ordonnance COVID-19 situation particulière:
 a
+b
 
 l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et
 limitées dans le temps;
-
-7
-
-815.123
-
-b
-
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
 
 Art. 20
@@ -344,11 +355,16 @@ Soutien des communes
 Les communes soutiennent les autorités cantonales dans le contrôle du respect des mesures de lutte contre l'épidémie de COVID-19, notamment quant à
 a
 b
-c
-d
 
 l’édiction des plans de protection,
 la mise en œuvre et le respect des plans de protection,
+
+815.123
+c
+d
+
+8
+
 le respect de l’obligation du port du masque,
 le respect d’autres prescriptions légales destinées à lutter contre l’épidémie de COVID-19.
 
@@ -359,11 +375,6 @@ Les communes effectuent les contrôles sur une base volontaire.
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
-
-815.123
-
-8
-
 Art. 23
 Contrôles
 1
@@ -397,29 +408,23 @@ Art. 25
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
 
+9
+
+815.123
+
 5 Dispositions finales
 Art. 26
 Abrogation d'actes législatifs
 1
 Les actes législatifs suivants sont abrogés:
 a
-
-1)
+b
 
 ordonnance du 9 juillet 2020 sur les mesures destinées à lutter contre
 l’épidémie de COVID-191),
-
-RSB 815.123
-
-9
-
-815.123
-
-b
-
 ordonnance du 7 octobre 2020 sur le port du masque obligatoire visant à
 lutter contre l'épidémie de COVID-19 (ordonnance sur le port du masque
-obligatoire)1).
+obligatoire)2).
 
 Art. 27
 Abrogation d'un arrêté du Conseil-exécutif
@@ -431,8 +436,8 @@ Entrée en vigueur et durée de validité limitée
 La présente ordonnance entre en vigueur le 5 novembre 2020 à 0h00.
 2
 
-Les articles 2 ainsi que 6 à 16 sont valables jusqu'au 7 décembre 2020. *
-
+Les articles 2 et 2a ainsi que 6 à 16 sont valables jusqu'au 14 décembre
+2020. *
 3
 
 Les articles 3 à 5 ainsi que 16a sont valables jusqu'au 31 janvier 2021. *
@@ -441,13 +446,15 @@ Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 2) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
 
 Berne, le 4 novembre 2020
 
 1)
 2)
+3)
 
+RSB 815.123
 RSB 815.124
 RSB 103.1
 
@@ -469,6 +476,9 @@ Décision
 25.11.2020
 25.11.2020
 25.11.2020
+27.11.2020
+27.11.2020
+27.11.2020
 
 Entrée en vigueur
 05.11.2020
@@ -479,6 +489,9 @@ Entrée en vigueur
 25.11.2020
 25.11.2020
 25.11.2020
+30.11.2020
+30.11.2020
+30.11.2020
 
 Elément
 
@@ -494,6 +507,9 @@ Titre 2.6
 Art. 16a
 Art. 17 al. 6
 Art. 28 al. 3
+Art. 2 al. 1
+Art. 2a
+Art. 28 al. 2
 
 première version
 modifié
@@ -501,6 +517,9 @@ introduit
 modifié
 introduit
 introduit
+introduit
+modifié
+modifié
 introduit
 modifié
 
@@ -512,6 +531,9 @@ modifié
 20-123
 20-123
 20-123
+20-128
+20-128
+20-128
 
 11
 
@@ -523,31 +545,40 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 1
+Art. 2a
 Art. 6 al. 2, b
 Art. 6 al. 2, c
 Titre 2.6
 Art. 16a
 Art. 17 al. 6
 Art. 28 al. 2
+Art. 28 al. 2
 Art. 28 al. 3
 
 04.11.2020
+27.11.2020
+27.11.2020
 06.11.2020
 06.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 19.11.2020
+27.11.2020
 25.11.2020
 
 Entrée en vigueur
 05.11.2020
+30.11.2020
+30.11.2020
 07.11.2020
 07.11.2020
 25.11.2020
 25.11.2020
 25.11.2020
 20.11.2020
+30.11.2020
 25.11.2020
 
 Modification
@@ -557,17 +588,23 @@ Référence ROB
 première version
 modifié
 introduit
+modifié
 introduit
 introduit
 introduit
+introduit
+modifié
 modifié
 modifié
 
 20-113
+20-128
+20-128
 20-116
 20-116
 20-123
 20-123
 20-123
 20-120
+20-128
 20-123
