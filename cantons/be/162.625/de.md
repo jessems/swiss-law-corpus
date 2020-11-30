@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.625"
 title: "Geschäftsreglement der Rekurskommission für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132883/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192146/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23671"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Geschäftsreglement der Rekurskommission für Massnahmen gegenüber
 Fahrzeugführerinnen und Fahrzeugführern (GeschR RKMF)
-vom 01.10.2010 (Stand 01.01.2011)
+vom 16.09.2020 (Stand 01.12.2020)
 
 Die Rekurskommission des Kantons Bern für Massnahmen gegenüber Fahrzeugführerinnen und Fahrzeugführern,
-in Ausführung von Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 1) ,
+in Ausführung von Artikel 12 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG) 1),
 beschliesst:
 
 1 Zuständigkeit, Stellung und Sitz
@@ -46,50 +46,38 @@ Der Sitz der RKMF befindet sich in Bern.
 Art. 3
 Präsidentin oder Präsident
 1
-Die Präsidentin oder der Präsident leitet die RKMF und hat die Aufsicht über
-die Geschäftsstelle.
+Die Präsidentin oder der Präsident führt die RKMF und erledigt die ihr oder
+ihm durch Gesetz oder Reglement übertragenen Aufgaben.
 2
 
-Sie oder er ist ständiges Mitglied des Spruchkörpers.
-
-3
-
-Sie oder er ist zuständig für die Instruktion des Verfahrens und entscheidet
-namentlich über
 a
+b
+c
 1)
 
-die Durchführung von Beweismassnahmen,
+Ihr oder ihm obliegen insbesondere
+die Leitung des Instruktionsverfahrens,
+der Vorsitz an den Verhandlungen,
+die Verabschiedung von Vernehmlassungen an das Bundesgericht,
 
 BSG 161.1
 * Änderungstabellen am Schluss des Erlasses
-11-15
+20-109
 
 162.625
+d
+3
 
 2
 
-b
-c
+das Erstellen von Vernehmlassungen zu gesetzgeberischen Vorlagen.
+Sie oder er ist ständiges Mitglied des Spruchkörpers.
 
-vorsorgliche Massnahmen,
-die Erteilung oder Verweigerung der aufschiebenden Wirkung einer Beschwerde,
-d
-die Sistierung von Beschwerdeverfahren,
-e
-Kostenvorschüsse,
-f
-Abschreibungen gegenstandslos gewordener Beschwerden, soweit sich
-nicht bereits die Kommission mit dem Beschwerdefall befasst hat.
-4
-Sie oder er kann die Gerichtsschreiberin oder den Gerichtsschreiber zur Vorbereitung von Entscheiden und zur Mithilfe bei der Instruktion beiziehen.
-5
-
-Sie oder er ist zuständig für allfällige Vernehmlassungen an das Bundesgericht.
 Art. 4
 Vizepräsidentin oder Vizepräsident
 1
-Die Vizepräsidentin oder der Vizepräsident nimmt bei Abwesenheit der Präsidentin oder des Präsidenten deren oder dessen Aufgaben wahr.
+Die Vizepräsidentin oder der Vizepräsident vertritt die Präsidentin oder den
+Präsidenten und unterstützt sie oder ihn bei der Aufgabenerfüllung.
 2
 
 Sie oder er ist ständiges Mitglied des Spruchkörpers.
@@ -107,74 +95,92 @@ Antrag und begründen diesen.
 Sie entscheiden in den ihnen als Referentinnen und Referenten zugeteilten
 Fällen sowie in den übrigen Fällen, soweit sie dem Spruchkörper angehören.
 Art. 6
-Gerichtsschreiberin oder Gerichtsschreiber
+Gerichtsschreiberinnen und Gerichtsschreiber
 1
-Die Gerichtsschreiberin oder der Gerichtsschreiber leitet die Geschäftsstelle.
+Den Gerichtsschreiberinnen und Gerichtsschreibern obliegen insbesondere
+a
+b
+c
+d
+e
+f
+
+die Verfahrensinstruktion im Auftrag der Präsidentin oder des Präsidenten,
+die Teilnahme an den Sitzungen mit beratender Stimme,
+die Protokollführung an den Sitzungen und Verhandlungen,
+die Begründung der Entscheide,
+das Verfassen von Vernehmlassungen an das Bundesgericht,
+das Ausstellen von Rechtskraftbescheinigungen.
 2
-
-Sie oder er wird von der RKMF ernannt.
-
-3
-
-Sie oder er nimmt an den Sitzungen der RKMF mit beratender Stimme teil,
-führt die Sitzungsprotokolle und motiviert die Entscheide.
-4
-
-Sie oder er bereitet zuhanden der Präsidentin oder des Präsidenten allfällige
-Vernehmlassungen an das Bundesgericht vor.
-5
+Sie können von der Präsidentin oder dem Präsidenten mit weiteren Aufgaben
+betraut werden.
+Art. 7
+Leiterin oder Leiter der Geschäftsstelle
+1
+Die Präsidentin oder der Präsident bestimmt eine Gerichtsschreiberin oder
+einen Gerichtsschreiber als Leiterin oder Leiter der Geschäftsstelle.
+2
 
 a
 b
 c
+d
 
-Ihr oder ihm obliegen zudem folgende Aufgaben:
-Führung der Geschäftskontrolle,
-Durchführung des Schriftenwechsels,
-Vorbereitung der einzelrichterlichen Entscheide,
+Ihr oder ihm obliegen insbesondere
+die Führung der Geschäftsstelle,
+die Geschäftskontrolle und die Archivierung,
+die Überwachung des Inkassos der Verfahrenskosten, wobei sie oder er
+in begründeten Fällen Stundung oder ratenweise Abzahlung bewilligen
+kann,
+die Abrechnung der Entschädigungen,
 
 3
 
 162.625
 
-d
 e
 
-Ausstellen von Rechtskraftbescheinigungen,
-Überwachen des Inkassos der Verfahrenskosten, wobei sie oder er in begründeten Fällen Stundung oder ratenweise Abzahlung bewilligen kann,
-halbjährliche Erstellung der Honorar- und Spesenabrechnung und Auslösung der Auszahlung,
-Erledigung aller ihr oder ihm von der Präsidentin oder dem Präsidenten
-übertragenen Aufgaben.
-
-f
-g
-
-3 Organisation und Verfahren
-Art. 7
-Geschäftsverteilung
-1
-Die Präsidentin oder der Präsident teilt die zu behandelnden Geschäfte den
-Mitgliedern der RKMF zum Referat zu.
-2
-
-Dabei berücksichtigt sie oder er die Fachkenntnisse der Mitglieder und sorgt
-für eine ausgeglichene Geschäftslast der Mitglieder.
-Art. 8
-Bildung des Spruchkörpers
-1
-Die RKMF urteilt gewöhnlich in Dreierbesetzung, in Fällen von grundsätzlicher Bedeutung entscheidet sie in Fünferbesetzung.
-2
-
-Die Präsidentin oder der Präsident bestimmt die Zusammensetzung des
-Spruchkörpers.
+die Verwaltung der Bibliothek.
+Sie oder er kann von der Präsidentin oder dem Präsidenten mit weiteren Aufgaben betraut werden.
 3
 
-Sie oder er bezeichnet die Mitglieder des Spruchkörpers nach den zu behandelnden Fachfragen.
 4
 
-Tagt die RKMF in Dreierbesetzung und stellt sich heraus, dass der Fall von
-grundsätzlicher Bedeutung ist, kann sie beschliessen, dass er in Fünferbesetzung behandelt wird.
+Sie oder er kann einzelfallweise eine Stellvertretung bestimmen und für
+administrative Arbeiten Dritte beiziehen.
+
+3 Organisation und Verfahren
+Art. 8
+Geschäftsverteilung und Bildung des Spruchkörpers
+1
+Die Präsidentin oder der Präsident teilt die zu behandelnden Geschäfte den
+Kommissionsmitgliedern zum Referat zu und bestimmt die Zusammensetzung
+des Spruchkörpers.
+2
+
+Dabei berücksichtigt sie oder er die zu behandelnden Fachfragen sowie die
+Fachkenntnisse der Kommissionsmitglieder und sorgt für eine ausgeglichene
+Geschäftslast.
 Art. 9
+Spruchkörper
+1
+Die RKMF urteilt gewöhnlich in Dreierbesetzung.
+2
+
+Über Streitigkeiten von grundsätzlicher Bedeutung entscheidet die RKMF in
+Fünferbesetzung.
+3
+
+Die Präsidentin oder der Präsident behandelt als Einzelrichterin oder Einzelrichter Beschwerden
+a
+b
+
+die zurückgezogen oder gegenstandslos werden,
+gegen vorsorgliche Massnahmen.
+4
+Sie oder er kann für die Behandlung von Beschwerden nach Absatz 3 eine
+Besetzung nach Absatz 1 oder 2 festlegen, wenn die rechtlichen oder tatbeständlichen Verhältnisse es rechtfertigen.
+Art. 10
 Sitzungen
 1
 Die RKMF tagt, sooft es der Geschäftsgang erfordert, in der Regel einmal im
@@ -193,164 +199,132 @@ Die Präsidentin oder der Präsident leitet die Sitzung.
 
 4
 
-Art. 10
-Abstimmung
+Art. 11
+Entscheid
 1
 Die RKMF entscheidet mit der Mehrheit der Stimmen.
 2
 
 Stimmenthaltung ist nicht zulässig.
 
-Art. 11
+3
+
+Einfache und klare Fälle können auf dem Zirkulationsweg erledigt werden.
+Stimmt ein Mitglied des Spruchkörpers nicht zu oder wünscht es eine Beratung, so setzt die Präsidentin oder der Präsident eine Sitzung an.
+Art. 12
 Protokoll
 1
-Die Gerichtsschreiberin oder der Gerichtsschreiber führt das Protokoll. Dieses
-enthält Nummer, Zeit und Ort der Sitzung, die Zusammensetzung des Spruch körpers, die Personalien der beschwerdeführenden Partei, die zu beurteilende
-Administrativmassnahme, die Referentin oder den Referenten sowie den Entscheid.
-Art. 12
-Verfahren
-1
-Das Verfahren vor der RKMF richtet sich nach den Vorschriften des Gesetzes
-vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)1).
+Die Sitzungen der RKMF werden protokolliert. In der Regel wird ein Beschlussprotokoll geführt.
 Art. 13
-Geschäftsleitung
+Unterschriftsregelung
 1
-Die Präsidentin oder der Präsident nimmt die Geschäftsleitung der RKMF
-wahr.
+Verfügungen und Entscheide sind von der Präsidentin oder vom Präsidenten
+und von der mitwirkenden Gerichtsschreiberin oder dem mitwirkenden Gerichtsschreiber zu unterzeichnen.
+2
+
+Instruktionsverfügungen werden in der Regel im Auftrag der Präsidentin oder
+des Präsidenten durch eine Gerichtsschreiberin oder einen Gerichtsschreiber
+unterzeichnet.
 Art. 14
 Geschäftskontrolle
 1
-Die Geschäftsstelle führt die Geschäftskontrolle.
+Die Geschäftskontrolle liefert die zur Steuerung der Leistungserbringung notwendigen Daten.
+Art. 15
+Geschäftsleitung
+1
+Die Präsidentin oder der Präsident und die Leiterin oder der Leiter der Geschäftsstelle bilden die Geschäftsleitung.
 2
 
-Die eingehenden Beschwerden werden in der Geschäftskontrolle fortlaufend
-nummeriert. Diese umfasst
-a
-b
-c
-d
-e
-f
-g
-h
-
-die Personalien der beschwerdeführenden Partei,
-die zu beurteilende Administrativmassnahme,
-das Datum der angefochtenen Verfügung,
-das Eingangsdatum der Beschwerde,
-allfällige Vor- oder Endentscheide,
-die Sitzungsnummer,
-den Endentscheid mit Datum des eröffneten Motivs,
-den allfälligen Weiterzug ans Bundesgericht und dessen Entscheid.
-
-Art. 15
-Geschäftsbericht
-1
 Die Geschäftsleitung verfasst jährlich einen Geschäftsbericht zuhanden des
 Verwaltungsgerichts.
+3
 
+Sie schliesst mit dem Verwaltungsgericht jährlich eine Ressourcenvereinbarung ab (Art. 14 GSOG).
+Art. 16
+Entschädigungen
+1
+Die Entschädigungen der Kommissionsmitglieder richtet sich nach dem Dekret vom 9. Juni 2010 über die Entschädigung der nebenamtlichen Richterinnen und Richter (EnRD)1).
 1)
 
-BSG 155.21
+BSG 166.1
 
 5
 
 162.625
 
-Art. 16
-Ressourcenvereinbarung
-1
-Zwischen dem Verwaltungsgericht und der Präsidentin oder dem Präsidenten
-der RKMF wird in Absprache mit der Gerichtsschreiberin oder dem Gerichtsschreiber jährlich eine Ressourcenvereinbarung getroffen.
-2
-
-Planung und Datenerhebung werden mit dem Verwaltungsgericht als Aufsichtsbehörde abgesprochen.
 Art. 17
-Entschädigungen
-1
-Die Entschädigungen der Richterinnen und Richter richtet sich nach dem Dekret vom 9. Juni 2010 über die Entschädigung der nebenamtlichen Richterinnen und Richter (EnRD)1).
-Art. 18
 Archivierung
 1
-Die Rekurskommission bewahrt ihre Akten während höchstens zehn Jahren
-auf. Ältere Akten werden dem Staatsarchiv angeboten.
-2
-
-Im Übrigen gelten die Bestimmungen des Gesetzes vom 31. März 2009 über
-die Archivierung (ArchG)2) sowie die dazu gehörige Ausführungsgesetzgebung.
+Die Archivierung der Akten richtet sich nach den Bestimmungen des Gesetzes vom 31. März 2009 über die Archivierung (ArchG) 1) und der dazu gehörigen Ausführungsgesetzgebung.
 
 4 Personalangelegenheiten
-Art. 19
+Art. 18
 1
-Für Personalentscheide bezüglich der Geschäftsstelle ist die Präsidentin oder
-der Präsident zuständig. Sie oder er kann die Geschäftsstelle bei hoher Geschäftslast personell verstärken.
+Für Personalentscheide bezüglich der Leiterin oder des Leiters der Geschäftsstelle ist die Präsidentin oder der Präsident zuständig.
 2
+
+Für Personalentscheide bezüglich des weiteren Personals der Geschäftsstelle ist die Geschäftsleitung zuständig. Diese Aufgabe kann der Leiterin oder
+dem Leiter der Geschäftsstelle übertragen werden.
+3
 
 Im Übrigen werden Personalangelegenheiten nach Vorgabe der Justizleitung
 und des Verwaltungsgerichts geregelt.
 
 5 Information und Öffentlichkeit
-Art. 20
+Art. 19
 Öffentlichkeit der Urteile
 1
 Urteile von grundsätzlicher Bedeutung können in anonymisierter Form veröffentlicht werden. Über die Veröffentlichung entscheidet die Präsidentin oder der
-Präsident der RKMF.
+Präsident.
 2
 
-Urteile können in anonymisierter Form und gegen Gebühr herausgegeben
-werden.
+Urteile können auf Gesuch hin in anonymisierter Form und gegen Gebühr
+herausgegeben werden.
+Art. 20
+Öffentlichkeit der Kommissionssitzungen
+1
+Die RKMF berät und entscheidet unter Ausschluss der Parteien und der Öffentlichkeit.
+2
+
+Mündliche Schlussverhandlungen im Sinne von Artikel 6 Ziffer 1 der Konvention vom 4. November 1950 zum Schutze der Menschenrechte und Grundfreiheiten (EMRK)2) sind unter Vorbehalt der konventionsrechtlichen Ausschlussgründe öffentlich.
+
 1)
 2)
 
-BSG 166.1
 BSG 108.1
+SR 0.101
 
 162.625
 
 6
 
-Art. 21
-Öffentlichkeit der Kommissionssitzungen
-1
-Die RKMF berät und entscheidet unter Ausschluss der Öffentlichkeit.
-2
-
-Bei Beschwerden gegen Warnungsentzüge kann die Öffentlichkeit der Verhandlung beantragt werden.
-Art. 22
-Akteneinsicht
-1
-Die Akteneinsicht in hängige Geschäfte richtet sich nach dem VRPG.
-2
-
-Die Akteneinsicht in erledigte Geschäfte richtet sich nach der Datenschutzgesetzgebung.
-Art. 23
-Bild- und Tonaufnahmen
-1
-Ohne Bewilligung der Präsidentin, des Präsidenten, der Vizepräsidentin oder
-des Vizepräsidenten sind Bild- und Tonaufzeichnungen im Gerichtsgebäude
-und bei dessen Zugängen untersagt.
-
 6 Schlussbestimmungen
-Art. 24
+Art. 21
 Aufhebung eines Erlasses
 1
-Das Geschäftsreglement der RKMF vom 17. September 2008 wird aufgehoben.
-Art. 25
+Das Geschäftsreglement der Rekurskommission für Massnahmen gegenüber
+Fahrzeugführerinnen und Fahrzeugführern vom 1. Oktober 2010 (GeschR
+RKMF)2) wird aufgehoben.
+Art. 22
 Inkrafttreten und Veröffentlichung
 1
-Dieses Reglement tritt am 1. Januar 2011 in Kraft.
+Dieses Reglement tritt am 1. Dezember 2020 in Kraft.
 2
 
-Es wird in die Gesetzessammlung aufgenommen.
+Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
 
-Bern, den 1. Oktober 2010
+Bern, 16. September 2020
 
 Im Namen der Rekurskommission des
 Kantons Bern für Massnahmen gegenüber
 Fahrzeugführerinnen und Fahrzeugführern
-Der Präsident: Reusser
+Der Präsident: Wollmann
 
-Genehmigt durch das Verwaltungsgericht am 13. Januar 2011
+Genehmigt durch das Verwaltungsgericht am 17. September 2020
+
+2)
+
+BSG 162.625
 
 7
 
@@ -358,10 +332,10 @@ Genehmigt durch das Verwaltungsgericht am 13. Januar 2011
 
 Änderungstabelle - nach Beschluss
 Beschluss
-01.10.2010
+16.09.2020
 
 Inkrafttreten
-01.01.2011
+01.12.2020
 
 Element
 Erlass
@@ -370,7 +344,7 @@ Erlass
 Erstfassung
 
 BAG-Fundstelle
-11-15
+20-109
 
 162.625
 
@@ -381,13 +355,13 @@ Element
 Erlass
 
 Beschluss
-01.10.2010
+16.09.2020
 
 Inkrafttreten
-01.01.2011
+01.12.2020
 
 Änderung
 Erstfassung
 
 BAG-Fundstelle
-11-15
+20-109
