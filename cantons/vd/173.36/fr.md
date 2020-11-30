@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "173.36"
 title: "LOI sur la procédure administrative"
 lang: "fr"
-version: "2018-04-01"
-source: "https://www.lexfind.ch/tolv/183278/fr"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/251748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19203"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.04.2018 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 01.12.2020 (Actuelle)
+Document généré le : 12.04.2025
 
 LOI
 sur la procédure administrative
@@ -21,7 +21,6 @@ sur la procédure administrative
 du 28 octobre 2008
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu le projet de loi présenté par le Conseil d'Etat
-
 décrète
 
 Chapitre I
@@ -146,6 +145,8 @@ la loi sur la juridiction constitutionnelle [A] .
 
 [A] Loi du 05.10.2004 sur la juridiction constitutionnelle (BLV 173.32)
 
+2
+
 Sous-section III
 Art. 9
 
@@ -154,8 +155,6 @@ Récusation
 Motifs
 
 1 Toute personne appelée à rendre ou à préparer une décision ou un jugement doit se récuser :
-
-2
 
 a.
 
@@ -219,6 +218,8 @@ l'instruction.
 
 réexamen et sur la révision sont applicables.
 
+3
+
 Section III
 Art. 13
 
@@ -230,8 +231,6 @@ Qualité de partie
 a.
 
 les personnes susceptibles d'être atteintes par la décision à rendre et qui participent à la procédure ;
-
-3
 
 b.
 
@@ -285,21 +284,26 @@ justifient de leur pouvoir s'ils en sont requis.
 
 Art. 17
 
-Election de domicile
+Election de domicile 7
 
 1 La partie domiciliée à l'étranger doit élire en Suisse un domicile où les notifications peuvent lui être
 
-adressées.
+adressées. L'élection de domicile en Suisse n'est pas requise lorsque l'autorité peut s'adresser à la
+partie par voie électronique.
 
 2 A ce défaut, elle est réputée avoir élu domicile à l'adresse de l'autorité, ce dont cette dernière l'avise.
+
+7
+
+Modifié par la loi du 06.11.2018 entrée en vigueur le 01.12.2020
+
+4
 
 Art. 18
 
 Assistance judiciaire 1
 
 1 L'assistance judiciaire est accordée, sur requête, à toute partie à la procédure :
-
-1
 
 -
 
@@ -309,10 +313,6 @@ elle et sa famille ;
 -
 
 dont les prétentions ou les moyens de défense ne sont pas manifestement mal fondés.
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-
-4
 
 2 Si les circonstances de la cause le justifient, l'autorité peut désigner un avocat d'office pour assister
 
@@ -346,12 +346,16 @@ ouvrable suivant.
 
 Art. 20
 
-Observation
+Observation 7
 
 1 Le délai est réputé observé lorsque l'écrit est remis à l'autorité, à un bureau de poste suisse ou à une
 
 représentation diplomatique ou consulaire suisse, au plus tard le dernier jour du délai.
 
+1bis En cas de communication par voie électronique, le moment déterminant pour l'observation du délai
+
+est celui où est établi l'accusé de réception qui confirme que la partie ou son mandataire ont accompli
+toutes les étapes nécessaires à la transmission.
 2 Lorsqu'une partie s'adresse en temps utile à une autorité incompétente, le délai est réputé
 
 sauvegardé. Dans ce cas, l'autorité saisie à tort atteste la date de réception.
@@ -364,6 +368,14 @@ Prolongation
 2 Les délais impartis par l'autorité peuvent être prolongés pour des motifs suffisants, si la partie en fait
 
 la demande avant l'expiration.
+
+1
+7
+
+Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 06.11.2018 entrée en vigueur le 01.12.2020
+
+5
 
 3 Lorsque l'autorité refuse de prolonger un délai, le requérant dispose d'un délai de trois jours dès la
 
@@ -381,8 +393,6 @@ de sa part, d'agir dans le délai fixé.
 
 l'empêchement a cessé. Dans ce même délai, le requérant doit accomplir l'acte omis. Sur requête, un
 délai supplémentaire lui est accordé pour compléter cet acte, si des motifs suffisants le justifient.
-
-5
 
 Chapitre II
 Art. 23
@@ -433,6 +443,8 @@ officiellement.
 3 Lorsqu'elle procède à une audition, l'autorité peut, si nécessaire, faire appel à un interprète.
 4 Les frais de traduction et d'interprète peuvent être mis à la charge des parties.
 
+6
+
 Art. 27
 
 Forme 6
@@ -443,16 +455,32 @@ Forme 6
 4 L'autorité renvoie les écrits peu clairs, incomplets, prolixes, inconvenants ou qui ne satisfont pas aux
 
 conditions de forme posées par la loi.
-6
-
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-
-6
 
 5 Elle impartit un bref délai à leurs auteurs pour les corriger. Les écrits qui ne sont pas produits à
 
 nouveau dans ce délai, ou dont les vices ne sont pas corrigés, sont réputés retirés. L'autorité
 informe les auteurs de ces conséquences.
+
+Art. 27a
+
+Communication par voie électronique 7
+
+1 L'autorité peut, d'office ou sur requête, autoriser les parties à communiquer avec elle par voie
+
+électronique. Elle renseigne alors sur les canaux et formats de communication qu'elle admet, parmi
+ceux reconnus sur la base de l'alinéa 3.
+2 Les parties qui s'adressent à l'autorité par voie électronique sont présumées accepter que les
+
+communications de cette autorité leur soient également faites par voie électronique. Elles peuvent en
+tout temps révoquer leur accord ou en limiter la portée, par déclaration écrite à l'autorité.
+3 Le Conseil d'Etat et le Tribunal cantonal pour les procédures de son ressort déterminent les canaux et
+
+formats de communication électronique reconnus.
+
+4 Les communications autorisées selon les alinéas 1 à 3 sont assimilées à des écrits.
+5 Une communication électronique autorisée selon les alinéas 1 à 3 est réputée reçue au plus
+
+tard 7 jours après avoir été rendue accessible à son destinataire.
 
 Section III
 Art. 28
@@ -469,6 +497,9 @@ Moyens de preuve
 
 1 L'autorité peut recourir aux moyens de preuve suivants :
 
+6
+7
+
 a.
 
 audition des parties ;
@@ -480,6 +511,11 @@ inspection locale ;
 c.
 
 expertises ;
+
+Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
+Modifié par la loi du 06.11.2018 entrée en vigueur le 01.12.2020
+
+7
 
 d.
 
@@ -522,8 +558,6 @@ droits.
 
 faits, l'autorité peut statuer en l'état du dossier.
 
-7
-
 Art. 31
 
 Coopération des autorités
@@ -536,19 +570,23 @@ renseignements nécessaires à l'établissement des faits.
 
 justifier d'un intérêt public ou privé prépondérant.
 
-3 La loi sur l'information n'est pas applicable à la transmission d'informations entre autorités en
+3 La loi sur l'information[B] n'est pas applicable à la transmission d'informations entre autorités en
 
 procédure.
+
+[B] Loi du 24.09.2002 sur l'information (BLV 170.21)
 
 Art. 32
 
 Dispositions complémentaires
 
-1 Pour le surplus, les dispositions de la législation sur la procédure civile [B] sont applicables par
+1 Pour le surplus, les dispositions de la législation sur la procédure civile[C] sont applicables par
 
 analogie à la procédure probatoire.
 
-[B] Voir l'ensemble de la section RSV 270
+[C] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+
+8
 
 Section IV
 Art. 33
@@ -603,17 +641,14 @@ Art. 35
 Consultation du dossier
 
 1 Les parties et leurs mandataires peuvent en tout temps consulter le dossier de la procédure.
-
-8
-
-2 La loi sur l'information [C] n'est pas applicable à la consultation des dossiers en cours de procédure.
+2 La loi sur l'information [B] n'est pas applicable à la consultation des dossiers en cours de procédure.
 3 La consultation a lieu au siège de l'autorité appelée à statuer. Sauf motifs particuliers, le dossier est
 
 adressé pour consultation aux mandataires professionnels.
 
 4 L'autorité doit délivrer copie des pièces. Elle peut prélever un émolument.
 
-[C] Loi du 24.09.2002 sur l'information (BLV 170.21)
+[B] Loi du 24.09.2002 sur l'information (BLV 170.21)
 
 Art. 36
 
@@ -626,6 +661,8 @@ de la cause ou un intérêt public ou privé prépondérant l'exige.
 2 Dès que le motif justifiant la restriction disparaît, l'autorité en informe les parties et leur donne accès
 
 aux pièces soustraites.
+
+9
 
 3 Une pièce dont la consultation a été refusée à une partie ne peut être utilisée contre elle que si
 
@@ -650,9 +687,9 @@ Rapports de l'autorité avec la presse
 
 informations aux médias. Elle consulte les parties au préalable.
 
-2 La loi sur l'information [C] n'est pas applicable aux rapports avec la presse en cours de procédure.
+2 La loi sur l'information [B] n'est pas applicable aux rapports avec la presse en cours de procédure.
 
-[C] Loi du 24.09.2002 sur l'information (BLV 170.21)
+[B] Loi du 24.09.2002 sur l'information (BLV 170.21)
 
 Section VI
 Art. 39
@@ -674,8 +711,6 @@ Expulsion
 
 expulsé par la personne chargée de présider l'audience, avec le concours de la police si nécessaire.
 
-9
-
 Section VII
 Art. 41
 
@@ -691,6 +726,8 @@ Contenu 4
 
 1 La décision contient les indications suivantes, exprimées en termes clairs et précis :
 
+4
+
 a.
 
 le nom de l'autorité qui a statué et sa composition s'il s'agit d'une autorité collégiale ;
@@ -698,6 +735,10 @@ le nom de l'autorité qui a statué et sa composition s'il s'agit d'une autorit�
 b.
 
 le nom des parties et de leurs mandataires ;
+
+Modifié par la loi du 01.11.2016 entrée en vigueur le 01.02.2017
+
+10
 
 c.
 
@@ -744,9 +785,6 @@ intervenir par écrit.
 3 L'autorité peut notifier ses décisions par voie de publication du dispositif dans la Feuille des avis
 
 officiels :
-
-4
-
 a.
 
 à une partie dont le lieu de séjour est inconnu ;
@@ -755,9 +793,23 @@ b.
 
 à un grand nombre de participants qui ne peuvent pas être identifiés sans frais excessifs.
 
-Modifié par la loi du 01.11.2016 entrée en vigueur le 01.02.2017
+Art. 44a
 
-10
+Notification par voie électronique 7
+
+1 L'autorité peut notifier ses décisions par voie électronique aux parties qui ont donné leur accord
+
+explicite à cette communication.
+
+2 Les décisions notifiées par voie électronique comportent une signature électronique. Le Conseil d'Etat
+
+et le Tribunal cantonal pour les décisions de son ressort en déterminent la forme.
+
+7
+
+Modifié par la loi du 06.11.2018 entrée en vigueur le 01.12.2020
+
+11
 
 Section VIII
 
@@ -834,7 +886,7 @@ partiellement déboutée, les frais sont réduits en conséquence.
 
 par un comportement fautif ou en violation des règles de procédure.
 
-11
+12
 
 Art. 50
 
@@ -902,7 +954,7 @@ administrative.
 
 Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
 
-12
+13
 
 Art. 56
 
@@ -960,7 +1012,7 @@ Décisions pécuniaires
 
 exécutées par la voie de la poursuite. Elles sont assimilées, une fois passées en force, à un jugement
 exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [E] .
-[E] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[E] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 61
 
@@ -982,7 +1034,7 @@ b.
 
 Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
 
-13
+14
 
 3 Avant de recourir à un moyen de contrainte, l'autorité en menace l'obligé et lui impartit un délai
 
@@ -1056,7 +1108,7 @@ doit déposer sa demande dans les nonante jours dès la découverte dudit moyen.
 
 par dix ans dès la notification de la décision.
 
-14
+15
 
 3 Les demandes fondées sur d'autres motifs peuvent être déposées en tout temps.
 4 La demande de réexamen n'a pas d'effet suspensif, sauf décision contraire de l'autorité.
@@ -1122,7 +1174,7 @@ Dispositions complémentaires
 
 procédure de réclamation.
 
-15
+16
 
 Chapitre IV
 Art. 73
@@ -1205,7 +1257,7 @@ Délais
 
 attaquée.
 
-16
+17
 
 Art. 78
 
@@ -1222,12 +1274,13 @@ motivée. Elle statue sur les frais et dépens.
 
 Art. 79
 
-Contenu du mémoire
+Contenu et forme du mémoire 7
 
-1 L'acte de recours doit être signé et indiquer les conclusions et motifs du recours. La décision
+1 L'acte de recours doit être signé, ou, si l'autorité de recours permet le dépôt de recours par voie
 
-attaquée est jointe au recours.
-
+électronique, respecter les canaux et formats de communication qu'elle admet, parmi ceux reconnus au
+sens de l'article 27a. L'acte de recours doit indiquer les motifs et les conclusions du recours. La
+décision attaquée est jointe au recours.
 2 Le recourant ne peut pas prendre des conclusions qui sortent du cadre fixé par la décision attaquée. Il
 
 peut en revanche présenter des allégués et moyens de preuve qui n'ont pas été invoqués jusque là.
@@ -1261,6 +1314,16 @@ apporte des éléments nouveaux dans ses déterminations.
 
 prolongés si des motifs suffisants sont invoqués. L'article 21, alinéa 3 de la présente loi est applicable.
 
+7
+3
+5
+
+Modifié par la loi du 06.11.2018 entrée en vigueur le 01.12.2020
+Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
+Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
+
+18
+
 Art. 82
 
 Décision immédiate
@@ -1272,13 +1335,6 @@ lorsque le recours paraît manifestement irrecevable, bien ou mal fondé.
 2 Dans ces cas, elle rend à bref délai une décision d'irrecevabilité, d'admission ou de rejet
 
 sommairement motivée.
-3
-5
-
-Modifié par la loi du 14.12.2010 entrée en vigueur le 01.01.2011
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-
-17
 
 Art. 83
 
@@ -1342,6 +1398,8 @@ Garantie
 astreindre le requérant à déposer une garantie. Au plus tard lors de la décision finale, l'autorité statue
 sur le sort de la garantie.
 
+19
+
 Art. 89
 
 Maxime d'office
@@ -1351,8 +1409,6 @@ Maxime d'office
 3 Dans ce dernier cas, elle l'en informe et lui impartit un délai pour se déterminer ou pour retirer son
 
 recours.
-
-18
 
 Art. 90
 
@@ -1395,6 +1451,8 @@ Compétences dans le domaine des assurances sociales
 
 1 Dans le domaine des assurances sociales, le Tribunal cantonal connaît :
 
+6
+
 a.
 
 des recours conformément à l'article 57 de la loi fédérale sur la partie générale du droit des
@@ -1415,8 +1473,12 @@ d.
 
 des contestations et prétentions en partage de la prestation de sortie en cas de divorce ou de
 dissolution du partenariat enregistré.
-[F] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 
+Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
+
+20
+
+[F] Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
 [G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 94
@@ -1424,14 +1486,6 @@ Art. 94
 Composition 2, 6
 
 1 Un membre du Tribunal cantonal statue en tant que juge unique :
-
-6
-2
-
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-Modifié par la loi du 29.06.2010 entrée en vigueur le 01.09.2010
-
-19
 
 a.
 
@@ -1496,6 +1550,14 @@ Publicité des débats
 1 Les audiences de débats ordonnées par le Tribunal cantonal sont publiques.
 2 L'autorité peut, d'office ou sur requête, ordonner le huis clos.
 
+2
+6
+
+Modifié par la loi du 29.06.2010 entrée en vigueur le 01.09.2010
+Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
+
+21
+
 Art. 98
 
 Motifs
@@ -1509,8 +1571,6 @@ la violation du droit, y compris l'excès ou l'abus du pouvoir d'appréciation ;
 b.
 
 la constatation inexacte ou incomplète des faits pertinents.
-
-20
 
 Art. 98a
 
@@ -1574,18 +1634,18 @@ Autorité compétente
 
 1 L'autorité ayant rendu la décision ou le jugement visé statue sur la demande de révision.
 
+6
+
+Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
+
+22
+
 Art. 103
 
 Effet suspensif
 
 1 La demande de révision ne suspend pas l'exécution de la décision ou du jugement visé.
 2 Si les circonstances l'exigent, l'autorité peut octroyer l'effet suspensif à la demande.
-
-6
-
-Modifié par la loi du 05.12.2017 entrée en vigueur le 01.04.2018
-
-21
 
 Art. 104
 
@@ -1643,11 +1703,11 @@ Dispositions applicables
 
 procédure d'action.
 
-2 Pour le surplus, les dispositions de la législation sur la procédure civile [B] sont applicables.
+2 Pour le surplus, les dispositions de la législation sur la procédure civile[C] sont applicables.
 
-[B] Voir l'ensemble de la section RSV 270
+[C] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-22
+23
 
 Section III
 
@@ -1677,11 +1737,11 @@ un délai pour produire leurs déterminations et formuler des réquisitions.
 
 l'autre et aux institutions de prévoyance professionnelle concernées en leur fixant un délai pour
 produire leurs déterminations et formuler des réquisitions.
-[H] Code civil suisse du 10.12.1907 (RS 210)
+[H] Code civil suisse du 10 décembre 1907, RS 210
 
-[I] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS
+[I] Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS
 
-211.231)
+211.231
 
 Art. 111
 
@@ -1716,13 +1776,13 @@ Compétence
 
 1 La compétence du Tribunal arbitral des assurances est fondée exclusivement par le droit fédéral.
 
+24
+
 Art. 114
 
 Composition
 
 1 Le Tribunal arbitral des assurances est composé
-
-23
 
 a.
 
@@ -1742,7 +1802,6 @@ cas où l'un ou l'autre des arbitres n'accepterait pas sa nomination, serait emp
 LAA [J] , respectivement de l'assurance militaire ou de l'assurance-invalidité, d'une part, des fournisseurs
 de prestations concernés, d'autre part.
 [G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
 [J] Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 
 Art. 115
@@ -1787,6 +1846,8 @@ Abrogation
 1 La loi du 18 décembre 1989 sur la juridiction et la procédure administratives est abrogée.
 2 La loi du 2 décembre 1959 sur le Tribunal des assurances est abrogée.
 
+25
+
 Art. 119
 
 Disposition finale
@@ -1796,4 +1857,4 @@ Disposition finale
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
 
-24
+26
