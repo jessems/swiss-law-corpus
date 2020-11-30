@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "fr"
-version: "2020-10-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6617/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance déclarant la situation extraordinaire à l'échelon cantonal
 
-du 28.10.2020 (version entrée en vigueur le 30.10.2020)
+du 28.10.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -72,7 +72,7 @@ Arrête:
 
 ###### Art. 5
 
-<sup>1</sup> Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur jusqu'au 30 novembre 2020.
+<sup>1</sup> Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur jusqu'au 19 janvier 2021, à minuit.
 
 <sup>2</sup> Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -83,9 +83,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 28.10.2020 | Acte | acte de base | 30.10.2020 | 2020_135 |
+| 24.11.2020 | Art. 5 al. 1 | modifié | 01.12.2020 | 2020_160 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 28.10.2020 | 30.10.2020 | 2020_135 |
+| Art. 5 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |

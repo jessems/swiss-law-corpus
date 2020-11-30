@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "de"
-version: "2020-10-30"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6617/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.22/versions/6651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene
 
-vom 28.10.2020 (Fassung in Kraft getreten am 30.10.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -72,7 +72,7 @@ beschliesst:
 
 ###### Art. 5
 
-<sup>1</sup> Unter Vorbehalt von Artikel 117 KV bleibt diese Verordnung bis 30. November 2020 in Kraft.
+<sup>1</sup> Diese Verordnung bleibt bis 19. Januar 2021 um Mitternacht in Kraft; Artikel 117 KV bleibt vorbehalten.
 
 <sup>2</sup> Wenn es die gesundheitliche Lage erfordert, kann ihre Geltungsdauer verlängert werden.
 
@@ -83,9 +83,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.10.2020 | Erlass | Grunderlass | 30.10.2020 | 2020_135 |
+| 24.11.2020 | Art. 5 Abs. 1 | geändert | 01.12.2020 | 2020_160 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.10.2020 | 30.10.2020 | 2020_135 |
+| Art. 5 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
