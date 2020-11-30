@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/188788/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zur Arbeitszeit
-Vom 4. Januar 2000 (Stand 1. Januar 2018)
+Vom 4. Januar 2000 (Stand 1. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 39 Abs. 2 des Gesetzes vom 25. September 19971) über die
@@ -135,6 +135,10 @@ Die Differenz zwischen effektiv geleisteter Arbeitszeit und Sollarbeitszeit ergi
 Der Zeitsaldo am Jahresende darf um maximal 80 Plusstunden oder 20 Minusstunden von der jährlichen Sollarbeitszeit abweichen. *
 4
 Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
+4bis
+Im Jahr 2020 wird keine Kappung der Stunden vorgenommen, die per
+Jahresende 80 Plusstunden übersteigen. Ende August 2021 verfällt der über
+80 Plusstunden hinausgehende Teil des Zeitsaldos entschädigungslos. *
 5
 …*
 6
@@ -153,16 +157,16 @@ Die Anstellungsbehörden stellen dem Personalamt die kommentierten Angaben aus i
 Ampelsteuerung
 1
 Während des Jahres erfolgt die Bewirtschaftung des Zeitkontos mit dem System der Ampelsteuerung.
-2
-Das Nähere regelt das Personalamt in einer Richtlinie.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
 
-4
-
 153.11
+
+4
+2
+
+Das Nähere regelt das Personalamt in einer Richtlinie.
 
 § 7c *
 Kompensation Zeitsaldo
@@ -172,8 +176,7 @@ Absprache mit der vorgesetzten Person.
 2
 Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
 3
-Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant
-ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit kompensiert werden.
+…*
 § 8
 Arbeitstage
 1
@@ -1451,6 +1454,26 @@ geändert
 
 GS 2017.076
 
+08.12.2020
+
+01.12.2020
+
+§ 7 Abs. 4bis
+
+eingefügt
+
+GS 2020.108
+
+08.12.2020
+
+01.12.2020
+
+§ 7c Abs. 3
+
+aufgehoben
+
+GS 2020.108
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1033
@@ -1600,6 +1623,16 @@ geändert
 
 GS 37.1039
 
+§ 7 Abs. 4bis
+
+08.12.2020
+
+01.12.2020
+
+eingefügt
+
+GS 2020.108
+
 § 7 Abs. 5
 
 27.01.2015
@@ -1669,6 +1702,16 @@ GS 37.664
 eingefügt
 
 GS 2015.002
+
+§ 7c Abs. 3
+
+08.12.2020
+
+01.12.2020
+
+aufgehoben
+
+GS 2020.108
 
 § 8 Abs. 3
 
@@ -1830,6 +1873,23 @@ totalrevidiert
 
 GS 37.1039
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+153.11
+
+17
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 18
 
 12.12.2017
@@ -1849,23 +1909,6 @@ GS 2017.076
 geändert
 
 GS 37.1253
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1033
-
-153.11
-
-17
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 18 Abs. 1
 
@@ -2258,5 +2301,13 @@ eingefügt
 GS 2015.002
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 33.1033
+
+18
+
+* Änderungstabellen am Schluss des Erlasses
+
+153.11
 
 GS 33.1033
