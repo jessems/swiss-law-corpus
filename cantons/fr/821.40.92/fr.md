@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.92"
 title: "Verordnung über die Begleitmassnahmen für Angestellte der Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "fr"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192009/fr"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures d'accompagnement pour les
 employé-e-s des établissements contraints à la fermeture lors
 de la deuxième vague de coronavirus (OMAE COVID-19)
-du 16.11.2020 (version entrée en vigueur le 16.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -63,7 +63,8 @@ LSub et à des subventions au sens du droit fiscal.
 Art. 2
 Moyens financiers
 1
-Un montant maximum de 1 million de francs est alloué à cette fin.
+Un montant maximal de 1,3 million de francs est alloué à cette fin pour les
+mois de novembre et décembre 2020.
 2
 L'Etat rembourse à la Caisse publique de chômage (ci-après: la Caisse publique) les dépenses effectives liées aux aides octroyées sur la base de la présente ordonnance.
 3
@@ -102,27 +103,17 @@ ont bénéficié d'indemnités pour réduction d'horaire de travail
 (RHT) au sens de l'article 31 de la loi fédérale du 25 juin 1982 sur
 l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (loi sur l'assurance-chômage, LACI);
 4.
-comptabilisent un pourcentage minimum de 90 % de la perte de
-travail pour des raisons économiques durant la période énoncée à
-la lettre d du présent alinéa;
+…
 b) objet: la contribution porte sur l'indemnité pour réduction d'horaire de
 travail (RHT);
 c) étendue de la prise en charge: la contribution versée correspond à la
-moitié des 20 % non-indemnisés de RHT, afin que le pourcentage total
-du soutien perçu corresponde à 90 %. Dès lors, la contribution correspond à 10 % de la somme des salaires pour les heures perdues validée
-par la caisse de chômage;
+moitié des 20 % non indemnisés de RHT;
 d) période de droit: sont pris en compte les décomptes établis par la caisse
 de chômage pour la période de contrôle de novembre 2020.
 2
 Le soutien prévu par la présente ordonnance est exclu pour l'entreprise qui
 n'a pas eu de prestations validées pour cette période au sens de la LACI.
-
 3
-
-COVID-19, mesures pour les employé-e-s d'établissements – O
-
-821.40.92
-
 La Caisse publique est autorisée à exiger de l'entreprise qu'elle lui fournisse,
 dans des délais raisonnables, les compléments et/ou clarifications nécessaires
 au traitement du dossier. Si celle-ci ne fournit pas les renseignements demandés dans le délai imparti, le soutien ne sera pas accordé. Cette obligation de
@@ -133,19 +124,59 @@ Le montant de la contribution octroyée par l'Etat au sens du présent article
 fera partie intégrante de la comptabilité commerciale de l'entité bénéficiaire.
 3
 
+COVID-19, mesures pour les employé-e-s d'établissements – O
+
+821.40.92
+
 Art. 4
 Modalités
 1
 L'octroi de la contribution ne fait l'objet d'aucune demande spécifique de la
 part des entreprises bénéficiaires selon l'article 3 al. 1 let. a.
 2
-Toutes les caisses de chômage dont les assuré-e-s sont des bénéficiaires potentiels au sens de la présente ordonnance livrent à la Caisse publique les documents suivants:
-a) le formulaire «demande et décompte d'indemnité en cas de réduction de
-l'horaire de travail»;
-b) le décompte fédéral de prestation établi par la caisse de chômage;
-c) une copie du Registre du commerce ou document équivalant attestant
-que la bénéficiaire de la contribution a son siège, respectivement son
-domicile dans le canton de Fribourg.
+Les données nécessaires pour déterminer les bénéficiaires et les montants à
+verser seront transmises par les caisses de chômage concernées à la Caisse
+publique, via une requête spécifique autorisée par le Secrétariat d'Etat à l'économie (SECO). Les données transmises sont les suivantes:
+a) …
+b) …
+c) …
+d) la raison sociale et l'adresse de l'entreprise;
+e) les coordonnées de la personne de contact au sein de l'entreprise;
+f)
+le numéro du Registre des entreprises et établissements (REE);
+g) la période de décompte;
+h) la somme des salaires pour les heures perdues;
+i)
+le montant net d'indemnités RHT versées par la caisse de chômage;
+j)
+la date du versement de la prestation fédérale;
+k) le pourcentage de perte de travail;
+l)
+les coordonnées bancaires et adresse de l'établissement bancaire de l'entreprise.
+Art. 4a
+Prolongation de la contribution à fonds perdu
+1
+La mesure prévue par la présente ordonnance est prolongée jusqu'au 31 décembre 2020 compris.
+2
+En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement du dossier en raison de la prolongation sont les suivantes:
+a) bénéficiaires de la contribution: seule une entreprise dont l'aide a été reconnue durant le mois de novembre 2020 peut bénéficier de la prolongation de l'aide;
+b) étendue de la prise en charge: la contribution versée correspond à la
+moitié des 20 % non indemnisés au titre de la RHT du 1 er au 9, respectivement au 31 décembre 2020;
+c) période de droit: sont pris en compte les décomptes établis par la caisse
+de chômage pour la période de contrôle à laquelle la prolongation est
+rattachée;
+
+4
+
+COVID-19, mesures pour les employé-e-s d'établissements – O
+
+d)
+
+821.40.92
+
+modalités de renouvellement: aucune nouvelle demande ne doit être déposée; le montant calculé selon la lettre précédente est versé en fin de
+mois.
+
 Art. 5
 Compétences décisionnelles et financières
 1
@@ -169,18 +200,11 @@ et restitution de la contribution
 Les obligations de l'entreprise bénéficiaire, la révocation de la décision et la
 restitution de la contribution sont réglées conformément aux dispositions de
 la LSub.
-4
-
-COVID-19, mesures pour les employé-e-s d'établissements – O
-
-821.40.92
-
+2
 L'entreprise bénéficiaire est notamment tenue d'informer immédiatement la
 Caisse publique de toute modification du décompte fédéral rendu par sa
 caisse de chômage au sens de l'article 4 al. 1 let. c de la présente ordonnance
 afin que la contribution cantonale puisse être révisée.
-2
-
 Art. 8
 Remboursement du solde par la Caisse publique
 1
@@ -195,13 +219,20 @@ Droit au soutien financier
 1
 Il n'existe aucun droit à l'obtention du soutien financier prévu par la présente
 ordonnance.
+
+5
+
+COVID-19, mesures pour les employé-e-s d'établissements – O
+
+821.40.92
+
 Art. 11
 Durée de validité
 1
 La présente ordonnance reste en vigueur jusqu'au 31 janvier 2021. Selon
 l'évolution de la situation, sa durée de validité peut être prolongée.
 
-5
+6
 
 821.40.92
 
@@ -212,38 +243,218 @@ Adoption
 Elément touché
 
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Acte
+Art. 2 al. 1
+Art. 3 al. 1, a)
+Art. 3 al. 1, a), 4.
+Art. 3 al. 1, c)
+Art. 4 al. 2
+Art. 4 al. 2, a)
+Art. 4 al. 2, b)
+Art. 4 al. 2, c)
+Art. 4 al. 2, d)
+Art. 4 al. 2, e)
+Art. 4 al. 2, f)
+Art. 4 al. 2, g)
+Art. 4 al. 2, h)
+Art. 4 al. 2, i)
+Art. 4 al. 2, j)
+Art. 4 al. 2, k)
+Art. 4 al. 2, l)
+Art. 4a
 
 Type de
 modification
 acte de base
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 2020_150
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
+Art. 3 al. 1, a)
+Art. 3 al. 1, a), 4.
+Art. 3 al. 1, c)
+Art. 4 al. 2
+Art. 4 al. 2, a)
+Art. 4 al. 2, b)
+Art. 4 al. 2, c)
+Art. 4 al. 2, d)
+Art. 4 al. 2, e)
+Art. 4 al. 2, f)
+Art. 4 al. 2, g)
+Art. 4 al. 2, h)
+Art. 4 al. 2, i)
+Art. 4 al. 2, j)
+Art. 4 al. 2, k)
+Art. 4 al. 2, l)
+Art. 4a
 
 Type de
 modification
 acte de base
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 
 Adoption
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
-6
+7
 
 2020_150
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172

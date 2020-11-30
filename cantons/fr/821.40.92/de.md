@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.92"
 title: "Verordnung über die Begleitmassnahmen für Angestellte der Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192009/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192154/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33044"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Begleitmassnahmen für Angestellte
 der Einrichtungen, deren Schliessung infolge der zweiten
 Coronavirus-Welle angeordnet wurde (BMAV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 16.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -67,7 +67,8 @@ Subvention im Sinne des Steuerrechts gleichgestellt.
 Art. 2
 Finanzierung
 1
-Zu diesem Zweck wird ein Betrag von 1 Million Franken bereitgestellt.
+Zu diesem Zweck wird ein Maximalbetrag von 1,3 Millionen Franken für
+November und Dezember 2020 bereitgestellt.
 2
 Der Staat erstattet der Öffentlichen Arbeitslosenkasse des Kantons Freiburg
 (die öffentliche Kasse) die tatsächlichen Kosten in Zusammenhang mit den
@@ -87,7 +88,7 @@ Art. 3
 Bedingungen für A-fonds-perdu-Beiträge
 1
 Für den Beitrag gemäss dieser Verordnung gelten die folgenden Bedingungen:
-a) Empfängerkreis: Zugang zu den Beitrag haben Unternehmen, die:
+a) Empfängerkreis: Zugang zum Beitrag haben Unternehmen, die:
 1.
 in Artikel 2 Abs. 1 des Staatsratsbeschlusses vom 3. November
 2020 erwähnt werden und deren wirtschaftliche Tätigkeit einer
@@ -107,11 +108,9 @@ für den Arbeitsmarkt mitgeteilte Adresse im Kanton Freiburg;
 Kurzarbeitsentschädigung (KAE) im Sinne von Artikel 31 des
 Bundesgesetzes vom 25. Juni 1982 über die Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz, AVIG) erhalten haben;
 4.
-aus wirtschaftlichen Gründen einen Arbeitsausfall von mindestens
-90 % im Zeitraum nach Buchstabe d verzeichnen;
+…
 b) Gegenstand des Beitrags: Der Beitrag bezieht sich auf die Kurzarbeitsentschädigung;
-c) Umfang des Beitrags: Der Beitrag entspricht der Hälfte der 20 Lohnprozente, die nicht von der Kurzarbeitsentschädigung abgedeckt werden, damit die gesamte Entschädigung auf 90 % angehoben wird. Der
-Beitrag entspricht somit 10 % der Lohnsumme für die von der öffentlichen Kasse validierten Ausfallstunden;
+c) Umfang des Beitrags: Der Beitrag entspricht der Hälfte der 20 Lohnprozente, die nicht von der Kurzarbeitsentschädigung abgedeckt werden.
 d) Unterstützungszeitraum: Berücksichtigt werden die von der Arbeitslosenkasse erstellten Abrechnungen für die Kontrollperiode vom November 2020.
 2
 Unternehmen, die für diesen Zeitraum keine bestätigten Leistungen im Sinne des AVIG bezogen haben, erhalten keine finanzielle Unterstützung gestützt auf diese Verordnung.
@@ -133,10 +132,49 @@ Modalitäten
 1
 Um den Beitrag zu erhalten muss das gemäss Artikel 3 Abs. 1 Bst. a anspruchsberechtigte Unternehmen kein spezifisches Gesuch einreichen.
 2
-Alle Arbeitslosenkassen händigen der öffentlichen Kasse die folgenden Unterlagen für die bei ihnen angeschlossenen potenziellen Leistungsempfängerinnen und Leistungsempfänger aus:
-a) das Formular «Antrag und Abrechnung von Kurzarbeitsentschädigung»;
-b) die von der Arbeitslosenkasse ausgestellte Abrechnung der Bundesleistungen;
-c) eine Kopie des Handelsregistereintrags oder ein gleichwertiges Dokument, das bestätigt, dass die Leistungsempfängerin oder der Leistungsempfänger seinen Sitz bzw. Wohnsitz im Kanton Freiburg hat.
+Die betroffenen Arbeitslosenkassen leiten der öffentlichen Arbeitslosenkasse die für die Festlegung der Empfängerinnen und Empfänger sowie der Beträge erforderlichen Daten weiter. Das Staatssekretariat für Wirtschaft
+(SECO) erlaubt ihnen dafür eine spezifische Datenabfrage. Die folgenden
+Daten werden übermittelt:
+a) …
+b) …
+c) …
+d) Name und Adresse der Firma;
+e) die Kontaktangaben der Ansprechperson der Firma;
+f)
+die Betriebs- und Unternehmensregisternummer (BUR);
+g) die Abrechnungsperiode;
+h) die Lohnsumme für die ausgefallenen Stunden;
+i)
+der Nettobetrag der von der Arbeitslosenkasse ausgezahlten Kurzarbeitsentschädigung;
+j)
+das Auszahlungsdatum der Leistungen des Bundes;
+k) der prozentuale Arbeitsausfall;
+l)
+die Zahlungsverbindung mit der Kontonummer des Unternehmens und
+der Adresse des Bankinstituts.
+Art. 4a
+Verlängerung der A-fonds-perdu-Beiträge
+1
+Die in der vorliegenden Verordnung vorgesehene Massnahme wird bis am
+31. Dezember 2020 verlängert.
+
+4
+
+COVID-19, Massnahmen für Angestellte der Einrichtungen – V
+
+821.40.92
+
+In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die
+Dossierbearbeitung infolge der Verlängerung:
+a) Empfängerkreis: Nur Unternehmen, denen im November 2020 ein Beitrag gewährt wurde, können eine Beitragsverlängerung erhalten;
+b) Umfang des Beitrags: Der Beitrag entspricht der Hälfte der 20 Lohnprozente, die vom 1. bis 9. respektive bis 31. Dezember 2020 nicht von
+der Kurzarbeitsentschädigung abgedeckt werden;
+c) Unterstützungszeitraum: Berücksichtigt werden die von der Arbeitslosenkasse erstellten Abrechnungen für die Kontrollperiode, in der die
+Schliessung verlängert wird.
+d) Modalitäten der Verlängerung: Es muss kein neues Gesuch gestellt werden. Der nach vorstehendem Buchstabe berechnete Betrag wird Ende
+Monat ausgezahlt.
+2
+
 Art. 5
 Entscheid- und Finanzkompetenzen
 1
@@ -152,13 +190,6 @@ Ausserdem gelten die Strafbestimmungen gemäss Artikel 41 SubG.
 3
 Die öffentliche Kasse und das Finanzinspektorat können jederzeit, auch
 nach der Zahlung der Beiträge, Kontrollen durchführen.
-
-4
-
-COVID-19, Massnahmen für Angestellte der Einrichtungen – V
-
-821.40.92
-
 Art. 7
 
 Pflichten des begünstigten Unternehmens, Widerruf des Entscheids und Rückerstattung des Beitrags
@@ -172,6 +203,13 @@ Art. 8
 Rückerstattung des Restbetrags durch die öffentliche Kasse
 1
 Bleibt ein Restbetrag, so erstattet die öffentliche Kasse diesen zurück.
+
+5
+
+COVID-19, Massnahmen für Angestellte der Einrichtungen – V
+
+821.40.92
+
 Art. 9
 Datenschutz
 1
@@ -187,7 +225,7 @@ Geltungsdauer
 Diese Verordnung gilt bis am 30. Januar 2021. Je nach Entwicklung der
 Lage kann ihre Geltungsdauer verlängert werden.
 
-5
+6
 
 COVID-19, Massnahmen für Angestellte der Einrichtungen – V
 
@@ -196,29 +234,213 @@ COVID-19, Massnahmen für Angestellte der Einrichtungen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a), 4.
+Art. 3 Abs. 1, c)
+Art. 4 Abs. 2
+Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 2, c)
+Art. 4 Abs. 2, d)
+Art. 4 Abs. 2, e)
+Art. 4 Abs. 2, f)
+Art. 4 Abs. 2, g)
+Art. 4 Abs. 2, h)
+Art. 4 Abs. 2, i)
+Art. 4 Abs. 2, j)
+Art. 4 Abs. 2, k)
+Art. 4 Abs. 2, l)
+Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
 2020_150
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+
+Inkrafttreten
+16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
+2020_150
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
+2020_172
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 3 Abs. 1, a)
+Art. 3 Abs. 1, a), 4.
+Art. 3 Abs. 1, c)
+Art. 4 Abs. 2
+Art. 4 Abs. 2, a)
+Art. 4 Abs. 2, b)
+Art. 4 Abs. 2, c)
+Art. 4 Abs. 2, d)
+Art. 4 Abs. 2, e)
+Art. 4 Abs. 2, f)
+Art. 4 Abs. 2, g)
+Art. 4 Abs. 2, h)
+Art. 4 Abs. 2, i)
+Art. 4 Abs. 2, j)
+Art. 4 Abs. 2, k)
+Art. 4 Abs. 2, l)
+Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
-6
-
-Inkrafttreten Quelle (ASF seit 2002)
-16.11.2020
-2020_150
+7
