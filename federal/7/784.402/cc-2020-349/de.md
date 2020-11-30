@@ -4,156 +4,64 @@ sr: "784.402"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/349"
 title: "Verordnung vom 20. Mai 2020 über Übergangsmassnahmen zugunsten der elektronischen Medien im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung elektronische Medien)"
 lang: "de"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-349-20201008-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/349/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2020-349-20201201-de-xml-1.xml"
+format: "akn"
 ---
 
 784.402
-Verordnung
-über Übergangsmassnahmen zugunsten der elektronischen
-Medien im Zusammenhang mit dem Coronavirus
+
+Verordnung<br>über Übergangsmassnahmen zugunsten der elektronischen Medien im Zusammenhang mit dem Coronavirus
+
 (Covid-19-Verordnung elektronische Medien)
-vom 20. Mai 2020 (Stand am 8. Oktober 2020)
+
+vom 20. Mai 2020 (Stand am 1. Dezember 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 14 des Covid-19-Gesetzes vom 25. September 20201,2
+
+gestützt auf Artikel 14 des Covid-19-Gesetzes vom 25. September 2020[^1],[^2]
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+<sup>1</sup>
 
-1 Diese Verordnung regelt folgende durch die ausserordentliche Lage im Zusam-
+Diese Verordnung regelt folgende durch die ausserordentliche Lage im Zusammenhang mit dem Coronavirus (Covid-19) bedingten Beiträge für die Jahre 2020 und 2021:[^3]
 
-menhang mit dem Coronavirus (Covid-19) bedingten einmaligen Beiträge für das
-Jahr 2020:
-a.
+- a.[^4] …
+- b. die Finanzierung der Basisdienste der nationalen Nachrichtenagentur Keystone-SDA zur Entlastung der Anbieter elektronischer Medien.
 
-eine Zahlung an Radio- und Fernsehveranstalter;
+<sup>2</sup> Die Massnahmen nach dieser Verordnung ergänzen die Unterstützungsmassnahmen nach dem Bundesgesetz vom 24. März 2006[^5] über Radio und Fernsehen (RTVG).
 
-b.
+###### Art. 2[^6]
 
-die Finanzierung der Basisdienste der nationalen Nachrichtenagentur Keystone-SDA zur Entlastung der Anbieter elektronischer Medien.
+###### Art. 3 Agenturleistungen
 
-2 Die Massnahmen nach dieser Verordnung ergänzen die Unterstützungsmassnah-
+<sup>1</sup> Für die Zeit vom 1. Juni 2020 bis zum 31. Dezember 2021 übernimmt das Bundesamt für Kommunikation (BAKOM) im Rahmen der verfügbaren Mittel die Abonnementskosten der Basisdienste Text der Nachrichtenagentur Keystone-SDA in Bezug auf die Nutzungsrechte für elektronische Medien.[^7]
 
-men nach dem Bundesgesetz vom 24. März 20063 über Radio und Fernsehen
-(RTVG).
-Art. 2
+<sup>2</sup> Das BAKOM vergütet die Abonnementskosten, die von den Anbietern elektronischer Medien gemäss Vertrag und bestehenden Tarifen zu tragen sind, direkt der Nachrichtenagentur Keystone-SDA. Diese reduziert die Rechnungen an die Anbieter in diesem Umfang.
 
-Einmalige Zahlung an Radio- und Fernsehveranstalter
+###### Art. 4 Finanzierung und Höhe der Beiträge
 
-1 Auf Gesuch hin leistet das Bundesamt für Kommunikation (BAKOM) einmalig
+<sup>1–3</sup> ...[^8]
 
-eine Zahlung an folgende Radio- und Fernsehveranstalter:
-a.
+<sup>4</sup> Für die Finanzierung der Übergangsmassnahmen nach Artikel 3 stehen höchstens 10 Millionen Franken aus bisher nicht verwendetem Ertrag aus der Abgabe für Radio und Fernsehen nach Artikel 40 Absatz 3 RTVV zur Verfügung.
 
-kommerzielle Radioveranstalter mit einer UKW-Funkkonzession für die
-Verbreitung ihres Radioprogramms in einem Versorgungsgebiet nach Anhang 1 der Radio- und Fernsehverordnung vom 9. März 20074 (RTVV);
+###### Art. 5 Inkrafttreten und Geltungsdauer
 
-b.
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2020 in Kraft.
 
-komplementäre nicht gewinnorientierte Radioveranstalter mit einer Konzession nach Artikel 38 Absatz 1 Buchstabe b RTVG5 in einem Versorgungsgebiet nach Anhang 1 RTVV;
+<sup>2</sup> Sie gilt für die Dauer von sechs Monaten ab Inkrafttreten.
 
-c.
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlängert.[^9]
 
-Fernsehveranstalter mit einer Konzession nach Artikel 38 Absatz 1 Buchstabe a RTVG in einem Versorgungsgebiet nach Anhang 2 RTVV;
-
-AS 2020 1769
-1
-SR 818.102
-2
-Fassung gemäss Ziff. I 5 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
-3
-SR 784.40
-4
-SR 784.401
-5
-SR 784.40
-
-1
-
-784.402
-d.
-
-Fernmeldeverkehr
-
-regionale, dem BAKOM nach Artikel 3 RTVG gemeldete Fernsehveranstalter mit einem ausgewiesenen tagesaktuellen Informationsangebot, mit einer
-erheblichen Publikumsreichweite und einem Betriebsaufwand von mehr als
-einer Million Franken.
-
-2 Innerhalb der drei Kategorien nach Absatz 1 Buchstabe a, nach Absatz 1 Buchstabe b sowie nach Absatz 1 Buchstaben c und d erhält jeder Veranstalter im Rahmen
-der verfügbaren Mittel dieselbe Summe.
-
-Art. 3
-
-Agenturleistungen
-
-1 Für
-
-die Zeit vom 1. Juni 2020 bis zum 30. November 2020 übernimmt das
-BAKOM im Rahmen der verfügbaren Mittel die Abonnementskosten der Basisdienste Text der Nachrichtenagentur Keystone-SDA in Bezug auf die Nutzungsrechte für elektronische Medien.
-2 Das BAKOM vergütet die Abonnementskosten, die von den Anbietern elektroni-
-
-scher Medien gemäss Vertrag und bestehenden Tarifen zu tragen sind, direkt der
-Nachrichtenagentur Keystone-SDA. Diese reduziert die Rechnungen an die Anbieter
-in diesem Umfang.
-Art. 4
-
-Finanzierung und Höhe der Beiträge
-
-1 Für die Finanzierung der Übergangsmassnahmen nach Artikel 2 Absatz 1 steht
-
-bisher nicht verwendeter Ertrag aus der Abgabe für Radio und Fernsehen nach
-Artikel 40 Absatz 3 RTVV6 im Umfang von 30 Millionen Franken zur Verfügung.
-2 Die Mittel werden wie folgt verwendet:
-
-a.
-
-für kommerzielle Radioveranstalter mit oder ohne Abgabenanteil nach Artikel 2 Absatz 1 Buchstabe a: 487 128 Franken pro Veranstalter;
-
-b
-
-für komplementäre nicht gewinnorientierte Radioveranstalter nach Artikel 2
-Absatz 1 Buchstabe b: 145 132 Franken pro Veranstalter;
-
-c.
-
-für Fernsehveranstalter nach Artikel 2 Absatz 1 Buchstaben c und d:
-901 327 Franken pro Veranstalter.
-
-3 Die Veranstalter reichen dem BAKOM bis zum 30. April 2021 die Jahresrechnung
-
-2020 und den Revisionsbericht ein. Geht daraus hervor, dass ein Gewinn erzielt
-wurde, so werden die Beiträge nach Absatz 2 im Umfang des Gewinns gekürzt, und
-die entsprechenden Beträge sind zurückzuzahlen.
-4 Für die Finanzierung der Übergangsmassnahmen nach Artikel 3 stehen höchstens
-
-10 Millionen Franken aus bisher nicht verwendetem Ertrag aus der Abgabe für
-Radio und Fernsehen nach Artikel 40 Absatz 3 RTVV zur Verfügung.
-
-6
-
-2
-
-SR 784.401
-
-Covid-19-Verordnung elektronische Medien
-
-Art. 5
-
-784.402
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 1. Juni 2020 in Kraft.
-2 Sie gilt für die Dauer von sechs Monaten ab Inkrafttreten.
-
-3
-
-784.402
-
-4
-
-Fernmeldeverkehr
+[^1]: SR 818.102
+[^2]: Fassung gemäss Ziff. I 5 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
+[^3]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4673).
+[^4]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Dez. 2020 (AS 2020 4673).
+[^5]: SR 784.40
+[^6]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Dez. 2020 (AS 2020 4673).
+[^7]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4673).
+[^8]: Aufgehoben durch Ziff. I der V vom 11. Nov. 2020, mit Wirkung seit 1. Dez. 2020 (AS 2020 4673).
+[^9]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4673).
