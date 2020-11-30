@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.010720.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-11-19"
-source: "https://www.lexfind.ch/tolv/192080/fr"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32721"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 19.11.2020 jusqu'au 30.11.2020 (Actuelle)
-Document généré le : 28.11.2020
+Entrée en vigueur dès le 01.12.2020 jusqu'au 09.12.2020 (Actuelle)
+Document généré le : 01.12.2020
 
 ARRÊTÉ
 818.00.010720.1
@@ -122,23 +122,25 @@ de la population ou dans certains groupes de personnes, conformément à l'artic
 
 Art. 4a
 
-Manifestations 3, 4
+Manifestations 3, 4, 6
 
 1 Les manifestations publiques ou privées, y compris politiques, de plus de cinq personnes sont
 
 interdites.
 
-2 Sont exceptées :
-
 2
 3
 4
+6
 
 Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
 Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
 
 2
+
+2 Sont exceptées :
 
 a.
 
@@ -161,11 +163,13 @@ démocratique;
 
 e.
 
-les funérailles qui doivent se dérouler dans la stricte intimité de la famille;
+les cérémonies religieuses, qui sont limitées à 30 personnes, ainsi que les funérailles qui doivent se
+dérouler dans la stricte intimité de la famille. Les personnes assistant aux cérémonies doivent
+demeurer assises. Les mariages et les baptêmes demeurent limités à 5 personnes;
 
 f.
 
-les réunions d'organismes internationaux au sens de l'art. 6c, alinéa 1er, let. c de l'ordonnance
+les réunions d'organismes internationaux au sens de l'article 6c, alinéa 1er, lettre c de l'ordonnance
 COVID-19 situation particulière;
 
 g.
@@ -180,7 +184,7 @@ personnes;
 
 i.
 
-les cours et formations privés des enfants jusqu'à 16 ans, qui sont limités à 30 personnes.
+les cours et formations privés des enfants jusqu'à 16 ans, qui sont limités à 30 personnes;
 
 j.
 
@@ -213,6 +217,9 @@ Réunions professionnelles et audiences 3
 1 Les réunions professionnelles et les audiences des tribunaux et autres autorités sont autorisées
 
 jusqu'à 30 personnes moyennant :
+
+3
+
 a.
 
 le port du masque obligatoire;
@@ -221,6 +228,10 @@ b.
 
 le respect d'une distance de 1.5 mètre au minimum entre les participants;
 
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+
+3
+
 c.
 
 l'aération régulière des locaux.
@@ -228,11 +239,6 @@ l'aération régulière des locaux.
 2 Les réunions professionnelles doivent néanmoins dans toute la mesure du possible avoir lieu par
 
 visioconférence.
-3
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-
-3
 
 3 Sont considérées comme réunions professionnelles celles qui s'inscrivent dans le cadre ordinaire du
 
@@ -302,7 +308,6 @@ compétitions doivent se dérouler à huis clos.
 
 cas par cas d'autres pratiques sportives. Il consulte préalablement la Cheffe du Département de la
 santé et de l'action sociale.
-
 3
 4
 5
@@ -321,15 +326,13 @@ Rassemblements dans l'espace public 3
 
 Art. 4e
 
-Établissements publics 3, 4, 5
+Établissements publics 3, 4, 5, 6
 
 1 Doivent être fermés les établissements accessibles au publics suivants :
 
 a.
 
-les restaurants, cafés, bars et buvettes. Ces établissements demeurent autorisés à pratiquer la vente
-à l'emporter depuis l'heure fixée par la commune pour l'ouverture des commerces le matin jusqu'à 22
-heures;
+les bars, discothèques et night clubs;
 
 b.
 
@@ -337,15 +340,16 @@ les casinos et salons de jeux;
 
 c.
 
-les musées, à l'exception des boutiques, qui peuvent demeurer ouvertes;
+...
 
 d.
 
-les centres de bien-être, y compris ceux des hôtels,
+les saunas, centres de bien-être et établissements similaires, hormis dans les hôtels pour les clients
+qui y séjournent effectivement;
 
 e.
 
-les galeries d'exposition;
+...
 
 f.
 
@@ -361,8 +365,16 @@ les théâtres;
 
 i.
 
-les piscines, saunas et établissements similaires, hormis dans les hôtels pour les clients qui y
-séjournent effectivement;
+les piscines, hormis pour les entraînements des enfants de moins de 16 ans pratiquant la natation
+en club, qui sont autorisés aux conditions suivantes :
+1.
+
+les vestiaires sont accessibles, mais les douches demeurent fermées;
+
+2.
+
+chaque personne, entraîneur compris, doit disposer d'une surface minimale de 15 mètres carré
+pour son usage exclusif.
 
 j.
 
@@ -378,6 +390,7 @@ la prostitution.
 3
 4
 5
+6
 
 a.
 
@@ -394,11 +407,18 @@ ne peuvent servir des personnes externes;
 
 d.
 
-les bibliothèques;
+les bibliothèques, musées et galeries d'exposition;
 
 e.
 
-les hôtels, y compris les espaces restauration pour les repas de leurs clients uniquement,
+les hôtels, y compris les espaces restauration pour les repas de leurs clients uniquement;
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
+
+5
 
 f.
 
@@ -409,12 +429,6 @@ g.
 
 les centres sportifs et fitness, pour les activités des enfants de moins de 16 ans, la pratique du sport
 individuel et les sportifs de haut niveau;
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
-
-5
 
 h.
 
@@ -487,6 +501,14 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 5 Les communes sont responsables du contrôle et du respect de l'application du présent article.
 
+3
+4
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+
+6
+
 Art. 4g
 
 Zones à forte affluence 3
@@ -498,14 +520,6 @@ de cette disposition, ainsi que les horaires auxquels cette obligation s'appliqu
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
-
-3
-4
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-
-6
 
 Art. 4h
 
@@ -525,20 +539,20 @@ télétravail est imposé partout où cela est possible.
 
 Art. 4j
 
-Activités culturelles professionnelles 5
+Activités culturelles 5, 6
 
 1 Les répétitions en groupes d'au maximum 30 personnes dans le domaine professionnel du spectacle
 
 sont autorisées moyennant le respect des normes d'hygiène et pour autant que :
 a.
 
-les participants portent un masque et respectent la distance sociale ;
+les participants portent un masque et respectent la distance sociale;
 
 b.
 
 chaque personne dispose d'un espace d'au moins 4 mètres carrés pour son usage exclusif, ou d'une
 surface d'au moins 15 mètres carrés en cas d'activité physique importante ou si les personnes
-quittent la place qui leur est attribuée ;
+quittent la place qui leur est attribuée;
 
 c.
 
@@ -549,20 +563,51 @@ le local de répétition dispose d'une aération efficace.
 plan de protection prévoit des mesures de protection spécifiques.
 
 3 Les organisateurs doivent tenir une liste des personnes présentes.
+4 La Cheffe du Département de la formation, de la jeunesse et de la culture est compétente pour
+
+autoriser au cas par cas d'autres activités culturelles. Elle consulte préalablement la Cheffe du
+Département de la santé et de l'action sociale.
+
+Art. 4k
+
+Stations de ski 6
+
+1 Les stations de ski peuvent fonctionner moyennant un plan de protection prévoyant des mesures
+
+aptes à éviter dans toute la mesure du possible les regroupements de personnes.
+
+2 Les plans de protection doivent être préalablement approuvés par l'EMCC, après consultation du
+
+Médecin cantonal.
+
+3
+5
+6
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
+
+7
+
+3 Les cafés, restaurants et buvettes situés sur les pistes de ski doivent fermer à la même heure que les
+
+installations de remontée mécanique.
 
 Art. 5
 
-Surveillance et sanctions 2
+Surveillance et sanctions 2, 6
 
-1 Sous la supervision de l'EMCC, les services de de l'Etat et les communes, ainsi que les polices
+1 Sous la supervision de l'EMCC, les services de l'Etat et les communes, ainsi que les polices cantonale
 
-cantonale et communales effectuent les contrôles requis pour assurer la bonne exécution de
-l'ordonnance COVID-19 situation particulière et du présent arrêté..
+et communales effectuent les contrôles requis pour assurer la bonne exécution de l'ordonnance COVID19 situation particulière et du présent arrêté. Les communes et associations de communes sont
+tenues de fournir à cet effet tout le personnel nécessaire à l'EMCC et à la Police cantonale du
+commerce, sur réquisition de ces derniers.
+2 Si l'EMCC constate qu'il n'existe pas de plan de protection suffisant ou que ce plan n'est pas mis en
 
-2 Le Département de l'économie, de l'innovation et du sport et la Police cantonale sont les autorités
-
-compétentes pour prendre les mesures prévues par l'article 9, alinéa 2 de l'ordonnance COVID-19
-situation particulière.
+oeuvre, ou que le présent arrêté ou ses dispositions d'application sont violés, il prend des mesures
+appropriées. Il peut fermer des installations et des établissements et interdire ou disperser des
+manifestations
 
 Art. 6
 
@@ -574,22 +619,9 @@ de l'ordonnance COVID-19 situation particulière.
 
 Art. 7
 
-Validité des permis de construire
+Validité des permis de construire 6
 
-1 Les délais de péremption de permis de construire au sens de l'article 118 de la loi du 4 décembre 1985
-
-sur l'aménagement du territoire et les constructions qui viennent à échéance entre le 1er avril et le 30
-novembre 2020 sont automatiquement prolongés jusqu'à cette dernière date.
-
-3
-5
-2
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
-Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
-
-7
+1 ...
 
 Art. 8
 
@@ -609,12 +641,29 @@ Abrogation
 coronavirus (COVID-19) et sur les mesures de protection de la population et de soutien aux entreprises
 face à la propagation du coronavirus (COVID-19) est abrogé.
 
+Art. 9a
+
+Disposition transitoire de l'arrêté du 25 novembre 2020
+
+1 En dérogation à l'article 4a, alinéa 1er du présent arrêté, les rassemblements dans le cercle familial
+
+sont autorisés jusqu'à 10 personnes entre le 18 décembre 2020 et le 3 janvier 2021.
+
 Art. 10
 
 Entrée en vigueur et validité
 
 1 Le présent arrêté entre en vigueur le 22 juin 2020.
 2 Il demeure valable tant que l'ordonnance COVID-19 situation particulière l'est également.
+
+2
+6
+
+Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
+Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
+
+8
+
 3 L'article 7 est valable jusqu'à l'entrée en vigueur du décret sur la prolongation de la validité des permis
 
 de construire en raison de la pandémie de COVID-19.
@@ -623,4 +672,4 @@ de construire en raison de la pandémie de COVID-19.
 
 pendant la phase de lutte contre le coronavirus (COVID-19).
 
-8
+9
