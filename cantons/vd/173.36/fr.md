@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.36"
 title: "LOI sur la procédure administrative"
 lang: "fr"
-version: "2018-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7aa8181b-2289-4b9a-920e-a12dc713a126/html"
+version: "2020-12-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5d522938-9e11-4791-97e6-f3ef99f972be/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19203"
 format: "portal-html"
 ---
@@ -154,7 +154,7 @@ décrète
 
 ###### Art. 17 Election de domicile[^2]
 
-<sup>1</sup> La partie domiciliée à l'étranger doit élire en Suisse un domicile où les notifications peuvent lui être adressées.
+<sup>1</sup> La partie domiciliée à l'étranger doit élire en Suisse un domicile où les notifications peuvent lui être adressées. L'élection de domicile en Suisse n'est pas requise lorsque l'autorité peut s'adresser à la partie par voie électronique.
 
 <sup>2</sup> A ce défaut, elle est réputée avoir élu domicile à l'adresse de l'autorité, ce dont cette dernière l'avise.
 
@@ -184,6 +184,8 @@ décrète
 ###### Art. 20 Observation[^5]
 
 <sup>1</sup> Le délai est réputé observé lorsque l'écrit est remis à l'autorité, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse, au plus tard le dernier jour du délai.
+
+<sup>1bis</sup> En cas de communication par voie électronique, le moment déterminant pour l'observation du délai est celui où est établi l'accusé de réception qui confirme que la partie ou son mandataire ont accompli toutes les étapes nécessaires à la transmission.
 
 <sup>2</sup> Lorsqu'une partie s'adresse en temps utile à une autorité incompétente, le délai est réputé sauvegardé. Dans ce cas, l'autorité saisie à tort atteste la date de réception.
 
@@ -243,6 +245,18 @@ décrète
 
 <sup>5</sup> Elle impartit un bref délai à leurs auteurs pour les corriger. Les écrits qui ne sont pas produits à nouveau dans ce délai, ou dont les vices ne sont pas corrigés, sont réputés retirés. L'autorité informe les auteurs de ces conséquences.
 
+###### Art. 27a Communication par voie électronique[^7]
+
+<sup>1</sup> L'autorité peut, d'office ou sur requête, autoriser les parties à communiquer avec elle par voie électronique. Elle renseigne alors sur les canaux et formats de communication qu'elle admet, parmi ceux reconnus sur la base de l'alinéa 3.
+
+<sup>2</sup> Les parties qui s'adressent à l'autorité par voie électronique sont présumées accepter que les communications de cette autorité leur soient également faites par voie électronique. Elles peuvent en tout temps révoquer leur accord ou en limiter la portée, par déclaration écrite à l'autorité.
+
+<sup>3</sup> Le Conseil d'Etat et le Tribunal cantonal pour les procédures de son ressort déterminent les canaux et formats de communication électronique reconnus.
+
+<sup>4</sup> Les communications autorisées selon les alinéas 1 à 3 sont assimilées à des écrits.
+
+<sup>5</sup> Une communication électronique autorisée selon les alinéas 1 à 3 est réputée reçue au plus tard 7 jours après avoir été rendue accessible à son destinataire.
+
 ## Section III Établissement des faits
 
 ###### Art. 28 Principes
@@ -284,11 +298,11 @@ décrète
 
 <sup>2</sup> L'autorité requise ne peut refuser son concours que si une disposition légale s'y oppose ou si elle peut justifier d'un intérêt public ou privé prépondérant.
 
-<sup>3</sup> La loi sur l'information n'est pas applicable à la transmission d'informations entre autorités en procédure.
+<sup>3</sup> La loi sur l'information[^8] n'est pas applicable à la transmission d'informations entre autorités en procédure.
 
 ###### Art. 32 Dispositions complémentaires
 
-<sup>1</sup> Pour le surplus, les dispositions de la législation sur la procédure civile[^7] sont applicables par analogie à la procédure probatoire.
+<sup>1</sup> Pour le surplus, les dispositions de la législation sur la procédure civile[^9] sont applicables par analogie à la procédure probatoire.
 
 ## Section IV Droits des parties
 
@@ -362,7 +376,7 @@ décrète
 
 <sup>1</sup> L'autorité applique le droit d'office.
 
-###### Art. 42 Contenu[^9]
+###### Art. 42 Contenu[^10]
 
 <sup>1</sup> La décision contient les indications suivantes, exprimées en termes clairs et précis :
 
@@ -392,6 +406,12 @@ décrète
 - a. à une partie dont le lieu de séjour est inconnu ;
 - b. à un grand nombre de participants qui ne peuvent pas être identifiés sans frais excessifs.
 
+###### Art. 44a Notification par voie électronique[^11]
+
+<sup>1</sup> L'autorité peut notifier ses décisions par voie électronique aux parties qui ont donné leur accord explicite à cette communication.
+
+<sup>2</sup> Les décisions notifiées par voie électronique comportent une signature électronique. Le Conseil d'Etat et le Tribunal cantonal pour les décisions de son ressort en déterminent la forme.
+
 ## Section VIII Frais et dépens
 
 ### Sous-section I Frais
@@ -406,7 +426,7 @@ décrète
 
 <sup>2</sup> Les communes édictent les règlements nécessaires à la perception des frais dus en procédure devant elles.
 
-<sup>3</sup> Un règlement du Tribunal cantonal[^10] fixe les frais dus en procédure devant lui.
+<sup>3</sup> Un règlement du Tribunal cantonal[^12] fixe les frais dus en procédure devant lui.
 
 ###### Art. 47 Avance
 
@@ -458,7 +478,7 @@ décrète
 
 ### Sous-section II Dépens
 
-###### Art. 55 Principe[^11]
+###### Art. 55 Principe[^13]
 
 <sup>1</sup> En procédure de recours et de révision, l'autorité alloue une indemnité à la partie qui obtient totalement ou partiellement gain de cause, en remboursement des frais qu'elle a engagés pour défendre ses intérêts.
 
@@ -468,7 +488,7 @@ décrète
 
 <sup>4</sup> Le Tribunal cantonal fixe le tarif des dépens pour les procédures ouvertes devant lui.
 
-###### Art. 56 Exclusion et réduction[^12]
+###### Art. 56 Exclusion et réduction[^14]
 
 <sup>1</sup> Si la partie a inutilement prolongé ou compliqué la procédure, ses dépens peuvent être réduits ou supprimés.
 
@@ -498,7 +518,7 @@ décrète
 
 ###### Art. 60 Décisions pécuniaires
 
-<sup>1</sup> Les décisions portant obligation de payer une somme d'argent ou de fournir des sûretés sont exécutées par la voie de la poursuite. Elles sont assimilées, une fois passées en force, à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^13] .
+<sup>1</sup> Les décisions portant obligation de payer une somme d'argent ou de fournir des sûretés sont exécutées par la voie de la poursuite. Elles sont assimilées, une fois passées en force, à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^15] .
 
 ###### Art. 61 Décisions non pécuniaires
 
@@ -643,13 +663,13 @@ décrète
 
 <sup>3</sup> Si le recours n'est pas retiré, l'autorité peut rendre une décision d'irrecevabilité sommairement motivée. Elle statue sur les frais et dépens.
 
-###### Art. 79 Contenu du mémoire[^14]
+###### Art. 79 Contenu et forme du mémoire[^16]
 
-<sup>1</sup> L'acte de recours doit être signé et indiquer les conclusions et motifs du recours. La décision attaquée est jointe au recours.
+<sup>1</sup> L'acte de recours doit être signé, ou, si l'autorité de recours permet le dépôt de recours par voie électronique, respecter les canaux et formats de communication qu'elle admet, parmi ceux reconnus au sens de l'article 27a. L'acte de recours doit indiquer les motifs et les conclusions du recours. La décision attaquée est jointe au recours.
 
 <sup>2</sup> Le recourant ne peut pas prendre des conclusions qui sortent du cadre fixé par la décision attaquée. Il peut en revanche présenter des allégués et moyens de preuve qui n'ont pas été invoqués jusque là.
 
-###### Art. 80 Effet suspensif[^15]
+###### Art. 80 Effet suspensif[^17]
 
 <sup>1</sup> Le recours administratif a effet suspensif.
 
@@ -657,7 +677,7 @@ décrète
 
 <sup>3</sup> Sauf disposition contraire expresse, l'effet suspensif retiré par la loi ne peut pas être restitué.
 
-###### Art. 81 Echange d'écritures[^16]
+###### Art. 81 Echange d'écritures[^18]
 
 <sup>1</sup> L'autorité notifie le recours à l'autorité intimée et aux autres parties à la procédure, et leur impartit un délai pour se déterminer.
 
@@ -715,7 +735,7 @@ décrète
 
 <sup>3</sup> Dans ce dernier cas, elle l'en informe et lui impartit un délai pour se déterminer ou pour retirer son recours.
 
-###### Art. 90 Décision sur recours[^17]
+###### Art. 90 Décision sur recours[^19]
 
 <sup>1</sup> En cas d'admission du recours, l'autorité réforme en principe la décision attaquée. Elle peut également l'annuler.
 
@@ -737,12 +757,12 @@ décrète
 
 <sup>1</sup> Dans le domaine des assurances sociales, le Tribunal cantonal connaît :
 
-- a. des recours conformément à l'article 57 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA)[^18] ;
-- b. des recours relatifs aux hospitalisations hors canton et des contestations entre assureurs, au sens de la LAMal[^19] ;
+- a. des recours conformément à l'article 57 de la loi fédérale sur la partie générale du droit des assurances sociales (LPGA)[^20] ;
+- b. des recours relatifs aux hospitalisations hors canton et des contestations entre assureurs, au sens de la LAMal[^21] ;
 - c. des contestations et prétentions en matière de responsabilité relatives à la prévoyance professionnelle opposant institutions de prévoyance et de libre passage, employeurs et ayants droit, ainsi que
 - d. des contestations et prétentions en partage de la prestation de sortie en cas de divorce ou de dissolution du partenariat enregistré.
 
-###### Art. 94 Composition[^20]
+###### Art. 94 Composition[^22]
 
 <sup>1</sup> Un membre du Tribunal cantonal statue en tant que juge unique :
 
@@ -784,7 +804,7 @@ décrète
 - a. la violation du droit, y compris l'excès ou l'abus du pouvoir d'appréciation ;
 - b. la constatation inexacte ou incomplète des faits pertinents.
 
-###### Art. 98a Délai pour statuer[^21]
+###### Art. 98a Délai pour statuer[^23]
 
 <sup>1</sup> Le Tribunal cantonal statue dans un délai maximal d'une année à compter du dépôt du recours.
 
@@ -851,7 +871,7 @@ décrète
 
 <sup>1</sup> Les articles 14 à 22, 24 à 42, 44 à 57, 59, 60, 75, 82, 94 et 100 à 105 sont applicables par analogie à la procédure d'action.
 
-<sup>2</sup> Pour le surplus, les dispositions de la législation sur la procédure civile[^7] sont applicables.
+<sup>2</sup> Pour le surplus, les dispositions de la législation sur la procédure civile[^9] sont applicables.
 
 ## Section III Procédures particulières en matière d'assurances sociales
 
@@ -859,7 +879,7 @@ décrète
 
 ###### Art. 110 Procédure
 
-<sup>1</sup> Lorsque le juge instructeur est saisi en application de l'article 142, alinéa 2, du Code civil ou de l'article 33 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe[^22] , il fixe d'office à chacune des institutions de prévoyance professionnelle concernées un délai pour produire un relevé des avoirs déterminants courus durant le mariage ou le partenariat enregistré, complété par une attestation confirmant que le partage de la prestation de sortie de l'ex-époux ou de l'ex-partenaire concerné est réalisable.
+<sup>1</sup> Lorsque le juge instructeur est saisi en application de l'article 142, alinéa 2, du Code civil[^24] ou de l'article 33 de la loi fédérale sur le partenariat enregistré entre personnes du même sexe[^25] , il fixe d'office à chacune des institutions de prévoyance professionnelle concernées un délai pour produire un relevé des avoirs déterminants courus durant le mariage ou le partenariat enregistré, complété par une attestation confirmant que le partage de la prestation de sortie de l'ex-époux ou de l'ex-partenaire concerné est réalisable.
 
 <sup>2</sup> Le juge instructeur transmet d'office ces documents aux ex-époux ou aux ex-partenaires en leur fixant un délai pour produire leurs déterminations et formuler des réquisitions.
 
@@ -896,7 +916,7 @@ décrète
 
 <sup>3</sup> Le président du Tribunal arbitral des assurances désigne les arbitres ainsi que les suppléants pour le cas où l'un ou l'autre des arbitres n'accepterait pas sa nomination, serait empêché ou récusé.
 
-<sup>4</sup> Les arbitres sont, en nombre égal, des représentants des assureurs au sens de la LAMal[^19] ou de la LAA[^23] , respectivement de l'assurance militaire ou de l'assurance-invalidité, d'une part, des fournisseurs de prestations concernés, d'autre part.
+<sup>4</sup> Les arbitres sont, en nombre égal, des représentants des assureurs au sens de la LAMal[^21] ou de la LAA[^26] , respectivement de l'assurance militaire ou de l'assurance-invalidité, d'une part, des fournisseurs de prestations concernés, d'autre part.
 
 ###### Art. 115 Conciliation
 
@@ -927,29 +947,31 @@ décrète
 <sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte, conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
 [^1]: Loi du 05.10.2004 sur la juridiction constitutionnelle (BLV 173.32)
-[^2]: Historique: Modif. 7 du 06.11.2018 (Modification Al. 1; entrée en vigueur au 01.12.2020; Introduction Art. 20, Al. 1bis; entrée en vigueur au 01.12.2020; Introduction Art. 27a; entrée en vigueur au 01.12.2020; Introduction Art. 44a; entrée en vigueur au 01.12.2020; Introduction Art. 79, tArt; entrée en vigueur au 01.12.2020)
+[^2]: Historique: Modif. 7 du 06.11.2018 (Modification Al. 1; entrée en vigueur au 01.12.2020)
 [^3]: Historique: Modif. 1 du 16.12.2009 (Modification Al. 4,5; entrée en vigueur au 01.01.2011)
 [^4]: Historique: Modif. 8 du 10.06.2025 (Introduction Al. 1bis; entrée en vigueur au 01.09.2025)
-[^5]: Historique: Modif. 7 du 06.11.2018 (Introduction Al. 1bis; entrée en vigueur au 01.12.2020; Introduction Art. 27a; entrée en vigueur au 01.12.2020; Introduction Art. 44a; entrée en vigueur au 01.12.2020; Introduction Art. 79, tArt; entrée en vigueur au 01.12.2020)
+[^5]: Historique: Modif. 7 du 06.11.2018 (Introduction Al. 1bis; entrée en vigueur au 01.12.2020)
 [^6]: Historique: Modif. 6 du 05.12.2017 (Modification Al. 2,3; entrée en vigueur au 01.04.2018)
-[^7]: Voir l'ensemble de la section RSV 270
+[^7]: Historique: Modif. 7 du 06.11.2018 (Introduction Art. 27a; entrée en vigueur au 01.12.2020)
 [^8]: Loi du 24.09.2002 sur l'information (BLV 170.21)
-[^9]: Historique: Modif. 4 du 01.11.2016 (Modification Al. 1; entrée en vigueur au 01.02.2017)
-[^10]: Tarif du 11.12.2007 des frais judiciaires en matière de droit administratif et public ( BLV 173.36.5.1)
-[^11]: Historique: Modif. 6 du 05.12.2017 (Introduction Al. 3,4; entrée en vigueur au 01.04.2018)
-[^12]: Historique: Modif. 6 du 05.12.2017 (Abrogation Al. 3; entrée en vigueur au 01.04.2018)
-[^13]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^14]: Historique: Modif. 7 du 06.11.2018 (Introduction Art. 20, Al. 1bis; entrée en vigueur au 01.12.2020; Introduction Art. 27a; entrée en vigueur au 01.12.2020; Introduction Art. 44a; entrée en vigueur au 01.12.2020; Introduction tArt; entrée en vigueur au 01.12.2020; Modification Al. 1; entrée en vigueur au 01.12.2020; Modification Art. 79; entrée en vigueur au 01.12.2020)
-[^15]: Historique: Modif. 3 du 14.12.2010 (Introduction Al. 3; entrée en vigueur au 01.01.2011)
-[^16]: Historique: Modif. 5 du 05.12.2017 (Modification Al. 3; entrée en vigueur au 01.04.2018; Introduction Al. 5; entrée en vigueur au 01.04.2018)
-[^17]: Historique: Modif. 6 du 05.12.2017 (Modification Al. 1; entrée en vigueur au 01.04.2018; Introduction Al. 2; entrée en vigueur au 01.04.2018)
-[^18]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
-[^19]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^20]: Historique: Modif. 2 du 29.06.2010 (Modification Al. 2; entrée en vigueur au 01.09.2010) / Modif. 6 du 05.12.2017 (Introduction Al. 1 d; entrée en vigueur au 01.04.2018)
-[^21]: Historique: Modif. 6 du 05.12.2017 (Introduction Art. 98a; entrée en vigueur au 01.04.2018)
-[^22]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
-[^23]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^24]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^9]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^10]: Historique: Modif. 4 du 01.11.2016 (Modification Al. 1; entrée en vigueur au 01.02.2017)
+[^11]: Historique: Modif. 7 du 06.11.2018 (Introduction Art. 44a; entrée en vigueur au 01.12.2020)
+[^12]: Tarif du 11.12.2007 des frais judiciaires en matière de droit administratif et public ( BLV 173.36.5.1)
+[^13]: Historique: Modif. 6 du 05.12.2017 (Introduction Al. 3,4; entrée en vigueur au 01.04.2018)
+[^14]: Historique: Modif. 6 du 05.12.2017 (Abrogation Al. 3; entrée en vigueur au 01.04.2018)
+[^15]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^16]: Historique: Modif. 7 du 06.11.2018 (Introduction tArt; entrée en vigueur au 01.12.2020; Modification Al. 1; entrée en vigueur au 01.12.2020; Modification Art. 79; entrée en vigueur au 01.12.2020)
+[^17]: Historique: Modif. 3 du 14.12.2010 (Introduction Al. 3; entrée en vigueur au 01.01.2011)
+[^18]: Historique: Modif. 5 du 05.12.2017 (Modification Al. 3; entrée en vigueur au 01.04.2018; Introduction Al. 5; entrée en vigueur au 01.04.2018)
+[^19]: Historique: Modif. 6 du 05.12.2017 (Modification Al. 1; entrée en vigueur au 01.04.2018; Introduction Al. 2; entrée en vigueur au 01.04.2018)
+[^20]: Loi fédérale du 06.10.2000 sur la partie générale du droit des assurances sociales (RS 830.1)
+[^21]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^22]: Historique: Modif. 2 du 29.06.2010 (Modification Al. 2; entrée en vigueur au 01.09.2010) / Modif. 6 du 05.12.2017 (Introduction Al. 1 d; entrée en vigueur au 01.04.2018)
+[^23]: Historique: Modif. 6 du 05.12.2017 (Introduction Art. 98a; entrée en vigueur au 01.04.2018)
+[^24]: Code civil suisse du 10 décembre 1907, RS 210
 [^25]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
-[^26]: Code civil suisse du 10 décembre 1907, RS 210
-[^27]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^26]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
+[^27]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe (RS 211.231)
+[^28]: Voir l'ensemble de la section RSV 270
+[^29]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
