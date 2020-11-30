@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2020-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201123/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201123-fr-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20201201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20201201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 23 novembre 2020)
+du 26 octobre 2011 (Etat le 1er décembre 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7835,8 +7835,8 @@ Annexe 261
 Droits de douane applicables aux marchés des semences
 des céréales, des aliments pour animaux, des oléagineux,
 des marchandises dont les sous-produits de transformation
-servent à l’alimentation des animaux et des céréales secondaires pour
-l’alimentation humaine
+servent à l’alimentation des animaux et des céréales secondaires
+pour l’alimentation humaine
 Numéro
 tarifaire
 
@@ -7878,8 +7878,6 @@ tarifaire
 1103.1912
 1103.1993
 1104.1220
-1104.1929
-1104.2320
 61
 
 60
@@ -7907,29 +7905,27 @@ douane par tarifaire
 1.70
 4.70
 0.00
-1.10 *
-1.10 *
+1.00 *
+1.00 *
 1.10
-2.75 *
+2.75
 42.00
 0.50
-11.00 *
-12.00 *
-12.00 *
+10.00 *
+12.00
+12.00
 0.25
-12.00 *
+12.00
 4.00
-0.35 *
+0.30 *
 57.00
-12.00 *
-22.00 *
-17.00
+12.00
 21.00 *
+17.00
+20.00 *
 20.00
-19.00 *
+18.00 *
 21.00
-23.95 *
-10.00
 
 0508.0091
 0708.9010
@@ -7969,8 +7965,6 @@ douane par tarifaire
 1103.1922
 1103.2012
 1104.1290
-1104.1993
-1104.2390
 
 Droit de Numéro
 douane par tarifaire
@@ -7998,26 +7992,24 @@ douane par tarifaire
 40.00
 55.00
 51.50
-12.00 *
+12.00
 0.35
 43.00
-1.10 *
+1.00 *
 1.00
 1.00
-12.00 *
+12.00
 0.00
 0.10
-12.00 *
-12.00 *
-11.00 *
-23.95 *
+12.00
+12.00
+10.00 *
+23.55 *
 15.00
-19.00 *
-20.00
 18.00 *
+20.00
+17.00 *
 20.60
-19.00 *
-27.65 *
 
 0511.9110
 0709.9991
@@ -8057,8 +8049,6 @@ douane par tarifaire
 1103.1929
 1103.2022
 1104.1912
-1104.2220
-1104.2912
 
 Droit de Numéro
 douane par tarifaire
@@ -8067,7 +8057,7 @@ douane par tarifaire
 [1]
 
 0.00
-11.00 *
+10.00 *
 8.00
 9.00
 0.90
@@ -8082,30 +8072,28 @@ douane par tarifaire
 0.00
 0.00
 0.00
-12.00 *
-12.00 *
-12.00 *
-6.00 *
-12.00 *
-12.00 *
-2.75 *
-12.00 *
-12.00 *
-12.00 *
+12.00
+12.00
+12.00
+6.00
+12.00
+12.00
+2.50 *
+12.00
+12.00
+12.00
 4.00
 0.00
-12.00 *
-11.00 *
 12.00
-0.35 *
-17.00 *
+10.00 *
+12.00
+0.30 *
+16.00 *
 2.70
-18.00 *
+17.00 *
 20.55
 17.00
-19.00 *
-20.55
-19.00 *
+18.00 *
 
 0511.9911
 0712.9070
@@ -8145,8 +8133,6 @@ douane par tarifaire
 1103.1932
 1103.2092
 1104.1922
-1104.2230
-1104.2923
 
 Droit de
 douane par
@@ -8155,7 +8141,7 @@ douane par
 [1]
 
 4.70
-11.00 *
+10.00 *
 8.00
 0.90
 9.00
@@ -8170,33 +8156,31 @@ douane par
 0.00
 0.00
 4.70
-11.00 *
-11.00 *
+10.00 *
+10.00 *
 11.00
-0.35 *
-1.80 *
+0.35
+1.80
 2.00
-12.00 *
+12.00
 1.00
 1.00
 8.00
 0.10
-12.00 *
-11.00 *
-0.35 *
+12.00
+10.00 *
+0.30 *
 1.20
-18.00 *
+17.00 *
 23.00
-22.00 *
-25.50 *
-0.70
-18.00 *
 21.00 *
-20.00
-1.70
+25.00 *
+0.70
+17.00 *
+21.00
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 19 oct. 2020, en vigueur depuis le
-1er nov. 2020 (RO 2020 4389).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 16 nov. 2020, en vigueur depuis le
+1er déc. 2020 (RO 2020 4813).
 
 916.01
 
@@ -8205,6 +8189,8 @@ O sur les importations agricoles
 Numéro
 tarifaire
 
+1104.1929
+1104.2320
 1104.2932
 1104.3081
 1106.1010
@@ -8257,8 +8243,6 @@ tarifaire
 1509.9010
 1511.9091
 1512.2110
-1513.1991
-1514.1110
 
 Droit de Numéro
 douane par tarifaire
@@ -8266,7 +8250,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-23.95 *
+23.95
+10.00
+23.95
 3.70
 11.00
 2.70
@@ -8318,9 +8304,9 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00
-0.00
 
+1104.1993
+1104.2390
 1104.2933
 1104.3093
 1106.2010
@@ -8373,8 +8359,6 @@ douane par tarifaire
 1510.0010
 1512.1110
 1512.2910
-1513.2110
-1514.1910
 
 Droit de Numéro
 douane par tarifaire
@@ -8382,7 +8366,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-20.00 *
+18.00 *
+26.95 *
+20.00
 0.00
 0.00
 2.70
@@ -8434,9 +8420,9 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00
-0.00
 
+1104.2220
+1104.2912
 1104.2993
 1105.1021
 1106.3010
@@ -8489,8 +8475,6 @@ douane par tarifaire
 1511.1010
 1512.1911
 1513.1110
-1513.2911
-1514.9110
 
 Droit de Numéro
 douane par tarifaire
@@ -8498,7 +8482,9 @@ douane par tarifaire
 (CHF)
 [1]
 
-17.00 *
+20.55
+18.00 *
+16.00 *
 9.70
 20.70
 2.70
@@ -8550,9 +8536,9 @@ douane par tarifaire
 0.00
 0.00
 0.00
-0.00
-0.00
 
+1104.2230
+1104.2923
 1104.3070
 1105.2021
 1107.1013
@@ -8605,8 +8591,6 @@ douane par tarifaire
 1511.9011
 1512.1991
 1513.1911
-1513.2991
-1514.9910
 
 Droit de
 douane par
@@ -8614,6 +8598,8 @@ douane par
 (CHF)
 [1]
 
+20.00
+1.70
 3.70
 11.70
 2.70
@@ -8666,8 +8652,6 @@ douane par
 0.00
 0.00
 0.00
-0.00
-0.00
 
 61
 
@@ -8676,6 +8660,8 @@ douane par
 Numéro
 tarifaire
 
+1513.1991
+1514.1110
 1515.1110
 1515.3010
 1515.9021
@@ -8694,9 +8680,6 @@ tarifaire
 2309.9041
 3505.1010
 3823.1210
-[1]
-
-62
 
 Production agricole
 
@@ -8715,16 +8698,20 @@ douane par tarifaire
 0.00
 0.00
 0.00
+0.00
+0.00
 16.00
 0.00
 0.00
-0.00 *
+0.00
 12.70
 9.70
 0.00
 0.00
 4.70
 
+1513.2110
+1514.1910
 1515.1910
 1515.5011
 1515.9031
@@ -8756,19 +8743,23 @@ douane par tarifaire
 0.00
 0.00
 0.00
+0.00
+0.00
 1.00
 9.70
 16.00
 0.00
 7.00
 0.70
-0.00 *
+0.00
 0.00
 9.00
-162.30 *
+162.25 *
 12.70
 0.00
 
+1513.2911
+1514.9110
 1515.2110
 1515.5020
 1515.9091
@@ -8801,6 +8792,8 @@ douane par tarifaire
 0.00
 0.00
 0.00
+0.00
+0.00
 15.00
 0.00
 0.00
@@ -8808,9 +8801,11 @@ douane par tarifaire
 0.00
 3.70
 0.00
-7.80 *
+7.30 *
 18.70
 
+1513.2991
+1514.9910
 1515.2910
 1515.9011
 1516.1010
@@ -8840,6 +8835,8 @@ douane par
 0.00
 0.00
 0.00
+0.00
+0.00
 10.00
 0.00
 0.00
@@ -8849,12 +8846,14 @@ douane par
 0.00
 0.00
 0.00
-7.80 *
-7.80 *
+7.30 *
+7.30 *
 0.00
 
-Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
+[1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
 sont signalés par un astérisque («*»).
+
+62
 
 916.01
 
