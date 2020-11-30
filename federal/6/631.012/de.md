@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201101-de-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. November 2020)
+vom 4. April 2007 (Stand am 1. Dezember 2020)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -767,8 +767,9 @@ gemäss Ziff. I der V des EFD vom 12. Aug. 2016 (AS 2016 2947), vom 28. Okt. 201
 (AS 2016 4031), vom 28. Okt. 2016 (AS 2016 4033), der OZD vom 11. Nov. 2016 (AS
 2016 4035), des EFD vom 11. Aug. 2017 (AS 2017 4889), vom 1. Nov. 2017 (AS 2017
 6665), der OZD vom 4. Dez. 2018 (AS 2018 4947), des EFD vom 9. Aug. 2019 (AS 2019
-2569), der OZD vom 19. Aug. 2020 (AS 2020 3591), vom 22. Sept. (AS 2020 3867) und
-vom 20. Okt. 2020, in Kraft seit 1. Nov. 2020 (AS 2020 4363).
+2569), der OZD vom 22. Sept. (AS 2020 3867), vom 20. Okt. 2020 (AS 2020 4363) und
+vom 17. Nov. 2020, in Kraft seit 1. Dez. 2020
+(AS 2020 4807).
 
 631.012
 
@@ -1192,12 +1193,13 @@ zu technischen Zwecken
 40 29
 50 29
 
+1008.
+
 Kanariensaat
 Fonio (Digitaria spp.)
 Quinoa (Chenopodium quinoa)
 Triticale
 
-1008.
 60 39
 1008.
 1102.
@@ -1238,10 +1240,10 @@ brutto
 
 frei
 2.––
-5.50
-5.50
+5.––
+5.––
 6.––
-5.50
+5.––
 20.—
 20.—
 20.—

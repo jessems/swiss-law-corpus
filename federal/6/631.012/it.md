@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201101-it-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20201201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20201201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° novembre 2020)
+del 4 aprile 2007 (Stato 1° dicembre 2020)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -774,9 +774,9 @@ dai n. I delle O del DFF del 12 ago. 2016 (RU 2016 2947), del 28 ott. 2016 (RU 2
 4031), del 28 ott. 2016 (RU 2016 4033), dell’O della DGD dell’11 nov. 2016 (RU 2016
 4035), delle O del DFF dell’11 ago. 2017 (RU 2017 4889), del 1° nov. 2017 (RU 2017
 6665), delle O della DGD del 4 dic. 2018 (RU 2018 4947), dal n. 1 dell’O del DFF del 9
-ago. 2019 (RU 2019 2569), dai n. I delle O della DGD del 19 ago. 2020 (RU 2020 3591),
-del 22 sett. 2020 (RU 2020 3867) e del 20 ott. 2020, in vigore dal 1° nov. 2020
-(RU 2020 4363).
+ago. 2019 (RU 2019 2569), dai n. I delle O della DGD del 22 sett. 2020 (RU 2020 3867),
+del 20 ott. 2020 (RU 2020 4363) e del 17 nov. 2020, in vigore dal 1° dic. 2020 (RU 2020
+4807).
 
 11
 
@@ -1176,16 +1176,19 @@ di derrate alimentari,
 con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
+per la fabbricazione
+di derrate alimentari,
+con residui per il
+foraggiamento
 per la fabbricazione
 di derrate alimentari,
 con residui per il foraggiamento
 per la fabbricazione
 di derrate alimentari,
-con residui per il foraggiamento
-per la fabbricazione
-di derrate alimentari,
-con residui per il foraggiamento
+con residui per il
+foraggiamento
 per l’alimentazione
 umana, senza residui per il
 foraggiamento
@@ -1282,13 +1285,13 @@ esente
 
 2.––
 
-5.50
+5.––
 
-5.50
+5.––
 
 6.––
 
-5.50
+5.––
 
 20.—
 20.—
