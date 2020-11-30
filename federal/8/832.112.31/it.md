@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-it-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° ottobre 2020)
+del 29 settembre 1995 (Stato 1° dicembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
@@ -124,8 +124,8 @@ L’assicurazione assume al massimo i costi di 40 sedute d’accertamento e di t
 Art. 3a9
 Art. 3b10
 
-Procedura per l’assunzione dei costi per una terapia che duri più di
-40 sedute
+Procedura per l’assunzione dei costi per una terapia che duri più
+di 40 sedute
 
 1 Affinché dopo 40 sedute la cura continui ad essere rimunerata, il medico curante
 
@@ -305,20 +305,14 @@ d.
 
 assistenza prescritta dal medico per l’assunzione di un medicamento.
 
-2 L’assicurazione può assumere, nell’ambito di una convenzione tariffale, i costi di pre-
+2 L’assicurazione può assumere, nell’ambito di una convenzione tariffale, i costi di
 
-stazioni più estese atte a contenere i costi, fornite a favore di un gruppo di assicurati.
+prestazioni più estese atte a contenere i costi, fornite a favore di un gruppo di assicurati.
 
-Sezione 5:27
-Prestazioni di medicina complementare forniteda un medico
-Art. 4b
-L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se sono
-soddisfatte le condizioni esposte qui di seguito:
 23
 24
 25
 26
-27
 
 Nuovo testo giusta il n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020
 (RU 2020 2539).
@@ -328,14 +322,27 @@ Introdotta dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 201
 (RU 2009 3527 6849 n. I).
 Introdotta dal n. I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
-Introdotta dal n. I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017
-(RU 2017 3689).
 
 5
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
+
+Sezione 5:27
+Prestazioni di medicina complementare forniteda un medico
+Art. 4b
+L’assicurazione assume i costi delle prestazioni nelle discipline seguenti se sono
+soddisfatte le condizioni esposte qui di seguito:
+
+27
+28
+29
+30
+31
+32
+
+6
 
 a.
 
@@ -365,6 +372,23 @@ fitoterapia, se il medico è titolare di un attestato di perfezionamento rilasci
 conformemente al programma di formazione complementare del 1° luglio
 2011 «Fitoterapia (SSFM)» dell’ISFM, riveduto il 5 novembre 201532.
 
+Introdotta dal n. I dellʼO del DFI del 16 giu. 2017, in vigore dal 1° ago. 2017
+(RU 2017 3689).
+Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
+francese).
+
+O sulle prestazioni
+
+832.112.31
+
 Capitolo 2:
 Prestazioni effettuate da persone che dispensano cure previa
 prescrizione o mandato medico
@@ -377,30 +401,8 @@ previa prescrizione medica e nell’ambito del trattamento di malattie del siste
 muscoloscheletrico o neurologico o di malattie dei sistemi degli organi interni e dei
 sistemi vascolari, sempreché possano essere trattate con la fisioterapia:33
 a.
-28
-29
-30
-31
-32
-33
-
-6
 
 misure di esame e valutazione fisioterapici;
-Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
-francese).
-Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
-francese).
-Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
-francese).
-Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
-francese).
-Il documento può essere consultato allʼindirizzo: www.ufsp.admin.ch/rif (in tedesco e
-francese).
-Nuovo testo giusta il n. I dellʼO del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6083).
-
-O sulle prestazioni
 
 b.
 
@@ -426,8 +428,6 @@ misure fisiche:
 5. idroterapia,
 6. massaggio muscolare e massaggio del tessuto connettivo.34
 
-832.112.31
-
 1bis Le misure terapeutiche di cui all’articolo 5 capoverso 1 numeri 1, 3–5, 7 e 9
 
 possono essere eseguite individualmente o in gruppi.35
@@ -435,6 +435,23 @@ possono essere eseguite individualmente o in gruppi.35
 
 macchine e si conclude al massimo tre mesi dopo tale introduzione. È preceduta da
 un trattamento fisioterapico individuale.36
+33
+34
+35
+
+Nuovo testo giusta il n. I dellʼO del DFI del 27 ott. 2009, in vigore dal 1° gen. 2010
+(RU 2009 6083).
+Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2821).
+Introdotto dal n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2821).
+
+7
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 2 L’assicurazione assume al massimo, per ogni prescrizione medica, i costi di nove
 
 sedute, fermo restando che il primo trattamento deve avvenire entro cinque settimane
@@ -447,27 +464,6 @@ ca.
 equivalente a 36 sedute, il medico curante deve informarne il medico di fiducia e
 trasmettergli una proposta debitamente motivata in merito alla continuazione della
 terapia. Il medico di fiducia la esamina e propone se, in quale misura e per quale
-
-34
-35
-36
-37
-
-Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2821).
-Introdotto dal n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2821).
-Introdotto dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il
-n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2821).
-
-7
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 durata fino al prossimo rapporto la terapia può essere continuata a carico dell’assicurazione.38
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
@@ -491,6 +487,35 @@ b.41 siano effettuate nell’ambito di una cura psichiatrica.
 
 sedute, fermo restando che il primo trattamento deve avvenire entro otto settimane
 dalla prescrizione medica.42
+
+36
+37
+38
+39
+40
+41
+42
+
+8
+
+Introdotto dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il
+n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2821).
+Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
+il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+RS 831.20
+Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
+il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
+Nuovo testo giusta il n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997
+(RU 1997 564).
+Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
+(RU 2009 2821).
+
+O sulle prestazioni
+
+832.112.31
+
 3 Per la rimunerazione di ulteriori sedute è necessaria una nuova prescrizione medi-
 
 ca.
@@ -503,34 +528,6 @@ durata fino al prossimo rapporto la terapia può essere continuata a carico dell
 5 Per gli assicurati che fino al compimento dei 20 anni hanno diritto a prestazioni
 
 secondo l’articolo 13 della legge federale del 19 giugno 195944 su l’assicurazione per
-
-38
-39
-40
-41
-42
-43
-44
-
-8
-
-Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
-il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
-RS 831.20
-Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
-il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
-Nuovo testo giusta il n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997
-(RU 1997 564).
-Nuovo testo giusta il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2821).
-Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
-il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
-RS 831.20
-
-O sulle prestazioni
-
-832.112.31
-
 l’invalidità, i costi per la continuazione di una ergoterapia già iniziata sono assunti,
 dopo il compimento dei 20 anni, in virtù del capoverso 4.45
 
@@ -562,13 +559,8 @@ malattie; LAMal).48
 a.49 valutazione, consigli e coordinamento:50
 1.51 valutazione dei bisogni del paziente e dell’ambiente in cui vive e piano
 dei provvedimenti necessari,
-2. consigli al paziente ed eventualmente agli ausiliari non professionisti
-per l’effettuazione delle cure, segnatamente per il riconoscimento dei
-sintomi della malattia, la somministrazione dei medicamenti o l’impiego
-d’apparecchi medici come pure i controlli necessari,
-3.52 coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
-b.
-
+43
+44
 45
 46
 47
@@ -576,12 +568,10 @@ b.
 49
 50
 51
-52
 
-esami e cure:
-1. controllo dei segni vitali (polso, pressione sanguigna, temperatura, respirazione, peso),
-2. test semplice dello zucchero nel sangue e nell’urina,
-
+Introdotto dal n. I dellʼO del DFI del 9 dic. 2002 (RU 2002 4253). Nuovo testo giusta
+il n. I dellʼO del DFI del 10 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6493).
+RS 831.20
 Introdotto dal n. I dellʼO del DFI del 10 dic. 2008 (RU 2008 6493). Nuovo testo giusta
 il n. I dellʼO del DFI del 5 giu. 2009, in vigore dal 1° lug. 2009 (RU 2009 2821).
 Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
@@ -595,8 +585,6 @@ Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° ge
 (RU 2011 6487).
 Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
 (RU 2019 2145).
-Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6487).
 
 9
 
@@ -604,11 +592,28 @@ Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
 
 Assicurazione contro le malattie e gli infortuni
 
-3.
-4.
+2.
 
-prelievo di materiale per esame di laboratorio,
-provvedimenti inerenti la terapia respiratoria (quali somministrazione di
+consigli al paziente ed eventualmente agli ausiliari non professionisti
+per l’effettuazione delle cure, segnatamente per il riconoscimento dei
+sintomi della malattia, la somministrazione dei medicamenti o l’impiego
+d’apparecchi medici come pure i controlli necessari,
+3.52 coordinamento dei provvedimenti nonché interventi di infermieri specializzati in caso di complicazioni in situazioni di cura complesse e instabili;
+
+52
+53
+54
+55
+
+10
+
+b.
+
+esami e cure:
+1. controllo dei segni vitali (polso, pressione sanguigna, temperatura, respirazione, peso),
+2. test semplice dello zucchero nel sangue e nell’urina,
+3. prelievo di materiale per esame di laboratorio,
+4. provvedimenti inerenti la terapia respiratoria (quali somministrazione di
 ossigeno, inalazioni, esercizi respiratori semplici, aspirazione),
 5. posa di sonde e di cateteri come pure le cure corrispettive,
 6. cure in caso di emodialisi o di dialisi peritoneale,
@@ -628,38 +633,33 @@ per i casi di aggressione, paura e psicosi deliranti,
 14.55sostegno alle persone malate psichicamente in situazioni di crisi, volto
 segnatamente a impedire attacchi acuti pericolosi per loro stesse e per
 gli altri;
+
 c.
 
-53
-54
-55
-56
-
-10
-
 cure di base:
-1. cure di base generali per i pazienti dipendenti quali: bendare le gambe,
-infilare le calze compressive, rifacimento del letto, installazione del paziente, esercizi di mobilizzazione, prevenzione antidecubito, prevenzione e cure delle lesioni cutanee conseguenti a una terapia; aiuto alle
-cure d’igiene corporale e della bocca, a vestire e svestire il paziente e a
-nutrirlo,
-2.56 provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali:
-l’elaborazione e l’attuazione di un ritmo di vita strutturato adeguato, una
-pratica mirata alla creazione e all’incoraggiamento di contatti sociali e
-l’assistenza nell’ambito dell’aiuto all’orientamento e dell’applicazione
-di misure di sicurezza.
+Introdotto dal n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6487).
 Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6487).
 Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5769).
 Introdotto dal n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007
 (RU 2006 5769).
-Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007
-(RU 2006 5769).
 
 O sulle prestazioni
 
 832.112.31
 
+1.
+
+cure di base generali per i pazienti dipendenti quali: bendare le gambe,
+infilare le calze compressive, rifacimento del letto, installazione del paziente, esercizi di mobilizzazione, prevenzione antidecubito, prevenzione e cure delle lesioni cutanee conseguenti a una terapia; aiuto alle
+cure d’igiene corporale e della bocca, a vestire e svestire il paziente e a
+nutrirlo,
+2.56 provvedimenti volti a sorvegliare e assistere persone malate psichicamente nel quadro delle attività fondamentali quotidiane, quali: l’elaborazione e l’attuazione di un ritmo di vita strutturato adeguato, una
+pratica mirata alla creazione e all’incoraggiamento di contatti sociali e
+l’assistenza nell’ambito dell’aiuto all’orientamento e dell’applicazione
+di misure di sicurezza.
 2bis Devono essere soddisfatte le seguenti condizioni:
 
 a.
@@ -693,8 +693,32 @@ l’assicurazione versa, per le prestazioni secondo l’articolo 7 capoverso 2, 
 seguenti:
 a.
 
+56
+57
+58
+59
+
+60
+
 per le prestazioni di cui all’articolo 7 capoverso 2 lettera a: 76.90 franchi
 all’ora;
+Nuovo testo giusta il n. I dellʼO del DFI del 20 dic. 2006, in vigore dal 1° gen. 2007
+(RU 2006 5769).
+Introdotto dal n. I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta il
+n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849 n. I).
+Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
+il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
+6849 n. I).
+Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849 n. I).
+
+11
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
 
 b.
 
@@ -713,14 +737,6 @@ all’ora.61
 
 l’assicurazione versa, al giorno e per le prestazioni secondo l’articolo 7 capoverso 2,
 i contributi seguenti:
-
-57
-58
-59
-
-60
-61
-
 a.
 
 per bisogni di cure fino a 20 minuti: 9.60 franchi;
@@ -728,24 +744,6 @@ per bisogni di cure fino a 20 minuti: 9.60 franchi;
 b.
 
 per bisogni di cure da 21 a 40 minuti: 19.20 franchi;
-
-Introdotto dal n. I dellʼO del DFI del 20 dic. 2006 (RU 2006 5769). Nuovo testo giusta il
-n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849 n. I).
-Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
-il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011 (RU 2009 3527
-6849 n. I).
-Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849 n. I).
-Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
-(RU 2019 2145).
-
-11
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
 
 c.
 
@@ -806,6 +804,23 @@ ammonta almeno al 55 per cento.
 
 zioni. Le modalità vengono concordate tra il fornitore di prestazioni e il Cantone di
 domicilio. L’assicuratore e il Cantone di domicilio possono convenire che il Cantone
+61
+62
+63
+
+12
+
+Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2145).
+Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2145).
+Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849).
+
+O sulle prestazioni
+
+832.112.31
+
 paghi la sua quotaparte all’assicuratore e che quest’ultimo versi entrambe le quoteparti al fornitore di prestazioni. La fatturazione tra il fornitore di prestazioni e
 l’assicuratore è disciplinata dall’articolo 42 LAMal64.
 Art. 865
@@ -818,27 +833,6 @@ zioni secondo l’articolo 7 capoverso 2 o di cure acute e transitorie secondo l
 25a capoverso 2 LAMal66. Nella prescrizione o nel mandato il medico può dichiarare
 necessarie determinate prestazioni secondo l’articolo 7 capoverso 2.
 2 La durata della prescrizione o del mandato medico non può superare:
-
-62
-63
-64
-65
-66
-
-12
-
-Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
-(RU 2019 2145).
-Introdotto dal n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849).
-RS 832.10
-Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
-(RU 2019 2145).
-RS 832.10
-
-O sulle prestazioni
-
-832.112.31
 
 a.67 nove mesi per le prestazioni di cui all’articolo 7 capoverso 2;
 b.
@@ -873,6 +867,28 @@ mandato.
 secondo la valutazione dei bisogni, occorre l’esplicito consenso del medico. Se
 quest’ultimo non accorda esplicitamente il consenso, occorre effettuare una nuova
 valutazione dei bisogni. La nuova valutazione dei bisogni avviene con il coinvolgimento del medico qualora quest’ultimo lo ritenga necessario.
+
+64
+65
+66
+67
+68
+
+RS 832.10
+Nuovo testo giusta il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2145).
+RS 832.10
+Correzione del 24 set. 2019 (RU 2019 3039).
+Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
+il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
+Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
+
+13
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 3 La
 
 valutazione dei bisogni comprende anche l’analisi dello stato generale del
@@ -890,23 +906,7 @@ dei bisogni concernenti le prestazioni di cui all’articolo 7 capoverso 2.
 7 Dopo una proroga o un rinnovo di un mandato medico o di una prescrizione medi-
 
 ca, è necessaria una nuova valutazione dei bisogni.
-67
-68
-
-69
-
-Correzione del 24 set. 2019 (RU 2019 3039).
-Introdotto dal n. I dellʼO del DFI del 3 lug. 1997 (RU 1997 2039). Nuovo testo giusta
-il n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020 (RU 2019 2145).
-Vedi anche la disp. fin. mod. 2 lug. 2019 alla fine del presente testo.
-RS 832.10
-
-13
-
-832.112.31
 Art. 8b70
-
-Assicurazione contro le malattie e gli infortuni
 
 Valutazione dei bisogni nelle case di cura
 
@@ -930,6 +930,11 @@ tempi.
 
 2 Gli studi dei tempi di cui al capoverso 1 lettera b devono:
 
+69
+70
+
+14
+
 a.
 
 basarsi su una metodologia uniforme per tutta la Svizzera concordata tra assicuratori, fornitori di prestazioni e Cantoni, che:
@@ -946,7 +951,15 @@ c.
 essere sufficientemente rappresentativi della totalità dei pazienti delle case di
 cura ai quali è applicato lo strumento.
 
+RS 832.10
+Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2145).
+
+O sulle prestazioni
+
 Art. 8c71
+
+832.112.31
 
 Procedura di controllo
 
@@ -964,25 +977,6 @@ Fatturazione
 
 nizzazioni di cure e d’aiuto a domicilio devono essere fatturate secondo il tipo di
 prestazione fornita.
-70
-71
-72
-73
-
-14
-
-Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
-(RU 2019 2145).
-Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
-(RU 2019 2145).
-RS 832.10
-Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
-(RU 2009 3527 6849 n. I).
-
-O sulle prestazioni
-
-832.112.31
-
 2 Le prestazioni di cui all’articolo 7 capoverso 2 effettuate nelle case di cura devono
 
 essere fatturate secondo il bisogno di cure.
@@ -996,6 +990,42 @@ prestano consulenza, previa prescrizione medica o su mandato medico, ai pazienti
 affetti dalle malattie seguenti:77
 a.78 turbe del metabolismo;
 b.79 obesità (indice di massa corporea [IMC] superiore a 30) e malattie conseguenti al sovrappeso e concomitanti;
+
+71
+72
+73
+74
+
+75
+76
+77
+78
+79
+
+Introdotto dal n. I dellʼO del DFI del 2 lug. 2019, in vigore dal 1° gen. 2020
+(RU 2019 2145).
+RS 832.10
+Nuovo testo giusta il n. I dellʼO del DFI del 24 giu. 2009, in vigore dal 1° gen. 2011
+(RU 2009 3527 6849 n. I).
+Introdotto dal n. I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato
+dal n. I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527
+6849 n. I).
+Introdotta dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997
+(RU 1997 564).
+Originario art. 9a.
+Nuovo testo giusta il n. I dellʼO del DFI del 16 ott. 2012, in vigore dal 1° gen. 2013
+(RU 2012 5829).
+Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999
+(RU 1999 528).
+Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
+(RU 2014 1251).
+
+15
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 bbis.80 obesità e sovrappeso nel quadro di una «terapia individuale multiprofessionale ambulatoriale strutturata per bambini e adolescenti affetti da sovrappeso
 o obesità » di cui all’allegato 1 numero 4;
 c.
@@ -1025,35 +1055,6 @@ ulteriori consultazioni.
 3 Affinché la cura continui ad essere rimunerata dopo 12 consultazioni, il medico
 curante deve trasmettere al medico di fiducia una proposta debitamente motivata. Il
 medico di fiducia propone all’assicuratore se e in quale misura la consulenza nutrizionale può essere continuata a carico dell’assicurazione.
-74
-
-75
-76
-77
-78
-79
-80
-
-Introdotto dal n. I dellʼO del DFI del 18 set. lug. 1997 (RU 1997 2436). Abrogato
-dal n. I dellʼO del DFI del 24 giu. 2009, con effetto dal 1° gen. 2011 (RU 2009 3527
-6849 n. I).
-Introdotta dal n. I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° lug. 1997
-(RU 1997 564).
-Originario art. 9a.
-Nuovo testo giusta il n. I dellʼO del DFI del 16 ott. 2012, in vigore dal 1° gen. 2013
-(RU 2012 5829).
-Nuovo testo giusta il n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999
-(RU 1999 528).
-Nuovo testo giusta il n. I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1251).
-Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014
-(RU 2013 5329).
-
-15
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
 
 Sezione 3b:81 Consulenza ai diabetici
 Art. 9c
@@ -1083,6 +1084,22 @@ la consulenza può essere continuata a carico dell’assicurazione.82
 4 I dietisti (art. 50a OAMal) che operano in centri di consulenza dell’Associazione
 
 svizzera per il diabete possono effettuare le prestazioni di cui all’articolo 9b capoverso 1 lettera a e capoversi 2 e 3.
+80
+81
+82
+
+16
+
+Introdotta dal n. I dellʼO del DFI del 6 dic. 2013, in vigore dal 1° gen. 2014
+(RU 2013 5329).
+Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999
+(RU 1999 528).
+Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003
+(RU 2002 4253).
+
+O sulle prestazioni
+
+832.112.31
 
 Sezione 4: Logopedia
 Art. 1083
@@ -1092,13 +1109,6 @@ Principio
 I logopedisti o l’organizzazione della logopedia curano, previa prescrizione medica, i
 pazienti affetti da turbe del linguaggio, dell’articolazione, della voce, della dizione e
 della deglutizione conseguenti a:
-
-81
-82
-83
-
-16
-
 a.
 
 affezioni neurologiche di origine infettiva, traumatica, postoperatoria, tossica, tumorale, vascolare, ipossica o degenerativa;
@@ -1109,18 +1119,7 @@ affezioni foniatriche (in particolare malformazione parziale o totale delle
 labbra, della lingua, del palato, della mascella o della laringe; disturbi della
 muscolatura orofacciale o della funzione laringea di origine infettiva, traumatica, postoperatoria, tumorale o funzionale).
 
-Introdotta dal n. I dellʼO del DFI del 18 nov. 1998, in vigore dal 1° gen. 1999
-(RU 1999 528).
-Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2002, in vigore dal 1° gen. 2003
-(RU 2002 4253).
-Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020
-(RU 2020 519).
-
-O sulle prestazioni
-
 Art. 11
-
-832.112.31
 
 Condizioni
 
@@ -1141,6 +1140,20 @@ merito al decorso e all’ulteriore indicazione della terapia.
 5 I rapporti trasmessi al medico di fiducia in applicazione dei capoversi 3 e 4 possono
 contenere unicamente le indicazioni necessarie a stabilire la rimunerazione obbligatoria dell’assicuratore.
 
+83
+84
+
+Nuovo testo giusta il n. I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° apr. 2020
+(RU 2020 519).
+Nuovo testo giusta il n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2537).
+
+17
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
 Sezione 5:85 Neuropsicologia
 Art. 11a
 1 L’assicurazione assume i costi delle prestazioni diagnostiche effettuate da neuro-
@@ -1157,12 +1170,6 @@ Principio
 
 L’assicurazione assume i costi delle misure di medicina preventiva seguenti (art. 26
 LAMal87):
-
-84
-85
-86
-87
-
 a.
 
 vaccinazioni profilattiche (art. 12a);
@@ -1174,19 +1181,6 @@ misure di profilassi di malattie (art. 12b);
 c.
 
 esami sullo stato di salute generale (art. 12c);
-Nuovo testo giusta il n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2537).
-Introdotta dal n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017
-(RU 2016 4933).
-Nuovo testo giusta il n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6839).
-RS 832.10
-
-17
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
 
 d.
 
@@ -1213,10 +1207,36 @@ difterite, tetano, pertosse,
 poliomielite; vaccinazione contro
 morbillo, orecchioni, rosolia
 
+85
+
+Introdotta dal n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° lug. 2017
+(RU 2016 4933).
+Nuovo testo giusta il n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6839).
+RS 832.10
+Introdotto dal n. I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta il
+n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+
+86
+87
+88
+89
+
+18
+
 Secondo il «Calendario vaccinale svizzero 2020» (Calendario vaccinale
 2020)89 curato dall’Ufficio federale
 della sanità pubblica (UFSP) e dalla
 Commissione federale per le vaccinazioni (CFV).
+
+832.112.31
+
+O sulle prestazioni
+
+Misura
+
+Condizione
 
 b.
 
@@ -1256,27 +1276,7 @@ e.
 Vaccinazione passiva con Epatite
 B-Immunglobuline
 
-88
-
-Introdotto dal n. I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta il
-n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Vedi l’O del 29 apr. 2015 sulle epidemie (RS 818.101.1).
-
-89
-90
-
-18
-
 Per i neonati di madri HBsAg-positive.
-
-832.112.31
-
-O sulle prestazioni
-
-Misura
-
-Condizione
 
 f.
 
@@ -1319,6 +1319,24 @@ Vaccinazione contro la varicella
 
 Secondo il Calendario vaccinale 2020.
 
+90
+
+Vedi l’O del 29 apr. 2015 sulle epidemie (RS 818.101.1).
+
+Se effettuata per motivi professionali,
+i costi non sono assunti
+dall’assicurazione.
+
+19
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Misura
+
+Condizione
+
 k.
 
 Vaccinazione contro i virus del
@@ -1336,28 +1354,13 @@ donne dal compimento del
 c. vaccinazione complementare dei
 ragazzi e degli uomini dal compimento dell’11° anno di età al
 compimento del 27° anno di età.
-
-Se effettuata per motivi professionali,
-i costi non sono assunti
-dall’assicurazione.
-
 2. Vaccinazione nel quadro di programmi cantonali di vaccinazione
 che devono soddisfare i seguenti
 requisiti minimi:
 a. l’informazione ai giovani appartenenti ai gruppi target e ai loro
 genitori (o rappresentanti legali)
 in merito alla disponibilità della
-vaccinazione e alle raccomandazioni dell’UFSP e della CFV se19
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-Misura
-
-Condizione
-
-condo il numero 1 è garantita;
+vaccinazione e alle raccomandazioni dell’UFSP e della CFV secondo il numero 1 è garantita;
 b. la completezza delle vaccinazioni
 è ricercata;
 c. le prestazioni e gli obblighi dei
@@ -1371,7 +1374,18 @@ ad alcuna franchigia. Per la vaccinazione, compreso il vaccino, viene concordato
 4. L’assunzione dei costi del vaccino
 nonavalente è in fase di valutazione
 fino al 31 dicembre 2022.
+
+20
+
+832.112.31
+
+O sulle prestazioni
+
+Misura
+
 l.
+
+Condizione
 
 Vaccinazione contro l’epatite A
 
@@ -1384,8 +1398,7 @@ un’endemicità media o elevata che
 vivono in Svizzera e che ritornano al
 loro Paese d’origine per un soggiorno temporaneo
 – per persone che si iniettano droghe
-– per uomini che hanno contatti
-sessuali con altri uomini al di fuori di
+– per uomini che hanno contatti sessuali con altri uomini al di fuori di
 una relazione stabile.
 Vaccinazione post-esposizione entro
 sette giorni dall’esposizione.
@@ -1393,17 +1406,7 @@ Se effettuata per motivi professionali o
 di medicina di viaggio, i costi non sono
 assunti dall’assicurazione.
 
-20
-
-832.112.31
-
-O sulle prestazioni
-
-Misura
-
 m.
-
-Condizione
 
 Vaccinazione contro la rabbia
 
@@ -1444,6 +1447,21 @@ dell’UFSP n. 48, 2014)93.
 Se effettuato per motivi professionali, i
 costi non sono assunti dall’assicurazione.
 
+91
+
+Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6839).
+
+21
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Misura
+
+Condizione
+
 d94 Immunizzazione passiva postesposizione
 
 Secondo le raccomandazioni dell’UFSP
@@ -1451,50 +1469,33 @@ e della CFV (direttive e raccomandazioni «immunizzazione passiva postesposizion
 Se effettuato per motivi professionali, i
 costi non sono assunti dall’assicurazione.
 
-e.96 Mastectomia e/o annessectomia profi- Per le portatrici di mutazioni o delezioni
-lattica
-del gene BRCA1 o BRCA2.
-
-91
-92
-93
-94
-95
-96
-
-Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6839).
-Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
-I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
-Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
-Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
-I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
-I documenti possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione
-malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
-Introdotta dal n. I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n.
-I dellʼO del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
-
-21
-
-832.112.31
+e.96 Mastectomia e/o annessectomia
+profilattica
 Art. 12c97
 
-Assicurazione contro le malattie e gli infortuni
+Per le portatrici di mutazioni o delezioni
+del gene BRCA1 o BRCA2.
 
 Esami sullo stato di salute generale
 
 L’assicurazione assume i costi dei seguenti esami sullo stato di salute generale:
 Misura
 
+a.98
+
 Condizione
 
-a.98 Esame dello stato di salute e delSecondo le liste di controllo «Esami
-lo sviluppo del fanciullo in età presco- preventivi» della Società svizzera di
-lare
+Esame dello stato di salute e
+dello sviluppo del fanciullo in età
+prescolare
+
+Art. 12d100
+
+Secondo le liste di controllo «Esami
+preventivi» della Società svizzera di
 pediatria (4a edizione, Berna 201199).
 L’assunzione dei costi è prevista per al
 massimo otto esami.
-Art. 12d100
 
 Misure per l’individuazione precoce di malattie in determinati gruppi
 a rischio
@@ -1502,11 +1503,47 @@ a rischio
 1 L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce
 
 di malattie in determinati gruppi a rischio alle condizioni elencate:
+
+92
+
+Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
+I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
+93
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+94
+Introdotta dal n. I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta il n.
+I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
+95
+I documenti possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione
+malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
+96
+Introdotta dal n. I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta il n.
+I dellʼO del DFI del 12 giu. 2012, in vigore dal 1° lug. 2012 (RU 2012 3553).
+97
+Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6839).
+98
+Nuovo testo giusta il n. I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4639).
+99
+Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione
+tedesca o francese).
+100 Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6839).
+
+22
+
+832.112.31
+
+O sulle prestazioni
+
 Misura
+
+a.101
 
 Condizione
 
-a.101 Test HIV
+Test HIV
 
 Per i neonati di madri sieropositive.
 Per le altre persone, secondo la direttiva
@@ -1536,41 +1573,7 @@ RMN mammaria
 1. Per le donne con un rischio familiare
 di cancro del seno medio o molto
 elevato o con rischio individuale
-comparabile. Classificazione del rischio secondo i documenti di riferi-
-
-97
-98
-99
-100
-101
-102
-103
-
-22
-
-Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6839).
-Nuovo testo giusta il n. I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4639).
-Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione
-tedesca o francese).
-Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6839).
-Nuovo testo giusta il n. I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019
-(RU 2019 439).
-Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
-Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
-(RU 2015 2197).
-
-832.112.31
-
-O sulle prestazioni
-
-Misura
-
-Condizione
-
-mento dell’UFSP «Stima del rischio»
+comparabile. Classificazione del rischio secondo i documenti di riferimento dell’UFSP «Stima del rischio»
 (stato 02/2015)104.
 La condizione per la classificazione
 nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza
@@ -1579,27 +1582,19 @@ di riferimento dell’UFSP «Protocollo
 di monitoraggio» (stato al
 02/2015)105. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.
 2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati
-anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità
-per la certificazione dei centri di senologia» della Lega svizzera contro
-il cancro e della Società svizzera di
-senologia, dell’ottobre 2014106, secondo le raccomandazioni «The requirements of a specialist Breast
-Centre» della European Society of
-Breast Cancer Specialists
-(EUSOMA), pubblicate il 19 agosto
-2013107, o secondo i criteri contenuti
-nell’«Erhebungsbogen Brustkrebszentren» della Deutsche
-Krebsgesellschaft e della Deutsche
-Gesellschaft für Senologie del 14 luglio 2016108.
-A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su
+anomali da parte di un centro di senologia certificato che soddisfi i re-
+
+101
+102
+103
 104
 105
-106
-107
-108
 
+Nuovo testo giusta il n. I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019
+(RU 2019 439).
 Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
-Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
-Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Nuovo testo giusta il n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2197).
 Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
 
@@ -1613,6 +1608,18 @@ Misura
 
 Condizione
 
+quisiti secondo i «Criteri di qualità
+per la certificazione dei centri di senologia» della Lega svizzera contro
+il cancro e della Società svizzera di
+senologia, dell’ottobre 2014106, secondo le raccomandazioni «The requirements of a specialist Breast
+Centre» della European Society of
+Breast Cancer Specialists
+(EUSOMA), pubblicate il 19 agosto
+2013107, o secondo i criteri contenuti
+nell’«Erhebungsbogen Brustkrebszentren» della Deutsche
+Krebsgesellschaft e della Deutsche
+Gesellschaft für Senologie del 14 luglio 2016108.
+A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su
 base contrattuale con un centro di
 senologia certificato.
 Se l’esame deve essere eseguito in
@@ -1633,14 +1640,34 @@ maligna.
 In un centro riconosciuto dall’European
 Malignant Hyperthermia Group.
 
+106
+107
+108
+
+24
+
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+Il documento può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif.
+
+832.112.31
+
+O sulle prestazioni
+
+Misura
+
+Condizione
+
 f.109 Consulenza genetica, indicazione per A pazienti e familiari di primo grado di
-le analisi genetiche e prescrizione del- pazienti affetti da:
-le relative analisi di laboratorio in con-– una sindrome ereditaria di cancro al
-formità dell’elenco delle analisi (EA),
+le analisi genetiche e prescrizione
+pazienti affetti da:
+delle relative analisi di laboratorio in – una sindrome ereditaria di cancro al
+conformità dell’elenco delle analisi
 seno e dell’ovaia
-in caso di sospetta predisposizione a – poliposi del colon/forma attenuata di
-una malattia cancerogena ereditaria
+(EA), in caso di sospetta predisposi- – poliposi del colon/forma attenuata di
+zione a una malattia cancerogena
 poliposi del colon
+ereditaria
 – sindrome ereditaria del carcinoma
 non poliposo del colon (hereditary
 non polypotic colon cancer HNPCC)
@@ -1658,23 +1685,6 @@ g.110 Consulenza genetica, indicazione
 I familiari delle persone affette da una
 per le analisi genetiche e prescrizione malattia sintomatica e comprovata che
 delle relative analisi di laboratorio in presentano un rischio quantomeno del
-109
-
-Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6487).
-110 Introdotta dal n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
-(RU 2016 2537).
-
-24
-
-832.112.31
-
-O sulle prestazioni
-
-Misura
-
-Condizione
-
 conformità con l’elenco delle analisi 12,5 per cento di ereditare questa malat(EA), in caso di sospetta predisposi- tia genetica.
 zione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria)
 2 Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di
@@ -1687,35 +1697,16 @@ generale
 
 L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce di
 malattie nella popolazione in generale alle condizioni elencate:
-Misura
+109
 
-Condizione
-
-a.113 Screening di: fenilchetonuria, galatto- Per i neonati.
-semia, deficit in biotinidasi, sindrome Analisi di laboratorio secondo l’Elenco
-adrenogenitale, ipotiroidismo congeni- delle analisi (EL).
-to, carenza di acil-CoA deidrogenasi a
-catena media (MCAD), fibrosi cistica,
-aciduria glutarica di tipo 1, malattia
-delle urine a sciroppo d’acero, gravi
-deficienze immunitarie congenite.
-b.114 Esame ginecologico preventivo,
-compreso lo striscio
-
-I primi due esami, compreso lo striscio,
-con frequenza annuale, successivamente
-ogni tre anni; questa frequenza è valevole se i risultati sono normali, altrimenti
-frequenza degli esami secondo la valutazione clinica.
-
-111
-
-Introdotto dal n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
+Nuovo testo giusta il n. I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6487).
+110 Introdotta dal n. I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016
+(RU 2016 2537).
+111 Introdotto dal n. I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015
 (RU 2015 2197).
 112 Introdotto dal n. I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6839).
-113 Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 5085).
-114 Correzione del 19 giu. 2018 (RU 2018 2419).
 
 25
 
@@ -1726,6 +1717,21 @@ Assicurazione contro le malattie e gli infortuni
 Misura
 
 Condizione
+
+a.113 Screening di: fenilchetonuria, galatto- Per i neonati.
+semia, deficit in biotinidasi, sindrome Analisi di laboratorio secondo l’Elenco
+adrenogenitale, ipotiroidismo conge- delle analisi (EL).
+nito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1,
+malattia delle urine a sciroppo
+d’acero, gravi deficienze immunitarie
+congenite.
+b.114 Esame ginecologico preventivo,
+compreso lo striscio
+
+I primi due esami, compreso lo striscio,
+con frequenza annuale, successivamente
+ogni tre anni; questa frequenza è valevole se i risultati sono normali, altrimenti
+frequenza degli esami secondo la valutazione clinica.
 
 c.115 Mammografia di diagnosi precoce
 
@@ -1754,25 +1760,37 @@ di esito positivo, oppure
 Se l’esame si svolge nel quadro dei
 programmi nei Cantoni di Basilea Città,
 Friburgo, Ginevra, dei Grigioni, del
+
+113
+114
+115
+116
+117
+
+26
+
+Nuovo testo giusta il n. I dellʼO del DFI del 30 nov. 2018, in vigore dal 1° gen. 2019
+(RU 2018 5085).
+Correzione del 19 giu. 2018 (RU 2018 2419).
+Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016
+(RU 2015 5125).
+RS 832.102.4
+Introdotta dal n. I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il
+n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+
+832.112.31
+
+O sulle prestazioni
+
+Misura
+
+Condizione
+
 Giura, di Neuchâtel, San Gallo, Uri,
 Vaud, del Vallese o nella regione
 amministrativa del Giura bernese per la
 prestazione non è riscossa nessuna
 franchigia.
-
-115
-
-Nuovo testo giusta il n. I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016
-(RU 2015 5125).
-116 RS 832.102.4
-117 Introdotta dal n. I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta il
-n. I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-
-26
-
-832.112.31
-
-O sulle prestazioni
 
 Capitolo 4: Prestazioni specifiche di maternità
 Art. 13
@@ -1824,7 +1842,9 @@ Misura
 
 Condizione
 
-b.120 Controllo agli ultrasuoni
+b.120
+
+Controllo agli ultrasuoni
 1.121 In caso di gravidanza normale: Dopo approfondito colloquio, con
 un esame di routine tra la 12a e spiegazioni e consulenza, che
 la 14a settimana di gravidanza; dev’essere documentato.
@@ -1838,6 +1858,7 @@ attestato di capacità per gli esami ecografici in gravidanza.
 Solo da parte di medici titolari di un
 attestato di capacità per gli ultrasuoni in
 gravidanza (SSUM)
+
 b.bis 123 Test del primo trimestre
 
 120
@@ -1865,6 +1886,7 @@ Prescrizione solo da parte di medici
 titolari di un attestato di capacità per gli
 ultrasuoni in gravidanza della SSUM e
 di un’ulteriore certificazione per la
+misurazione della translucenza nucale.
 
 Nuovo testo giusta il n. I dellʼO del DFI del 26 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3553).
@@ -1883,7 +1905,6 @@ Misura
 
 Condizione
 
-misurazione della translucenza nucale.
 Misurazione della translucenza nucale
 solo da parte di medici titolari di un
 attestato di capacità per gli ultrasuoni in
@@ -1915,6 +1936,7 @@ concessione del diritto di autodeterminazione secondo l’articolo 18 LEGU.
 Prescrizione solo da parte di medici
 specializzati in ginecologia e ostetricia
 con formazione approfondita in medicina feto-materna, medici specializzati
+in medicina genetica o medici titolari di
 125
 
 Introdotta dal n. I dellʼO del DFI del 17 giu. 2015 (RU 2015 2197). Nuovo testo giusta il
@@ -1931,7 +1953,6 @@ Misura
 
 Condizione
 
-in medicina genetica o medici titolari di
 un attestato di capacità per ultrasuoni in
 gravidanza della SSUM.
 Analisi di laboratorio secondo l’elenco
@@ -1941,8 +1962,11 @@ del feto, questa informazione non può
 essere comunicata prima del termine di
 dodici settimane dall’inizio dell’ultima
 mestruazione.
-c.127 Esami preparto mediante cardiotoco- In caso di gravidanza a rischio
-grafia
+127
+In
+caso di gravidanza a rischio
+c.
+Esami preparto mediante cardiotocografia
 d.128 Amniocentesi, prelievo di villi coriali, Dopo approfondito colloquio con spiecordocentesi
 gazioni e consulenza che dev’essere
 documentato nei casi seguenti:
@@ -1964,7 +1988,7 @@ complicazione insorta nella gravidanza, di una malattia della madre o
 di una malattia di origine non genetica o di un disturbo dello sviluppo del
 feto.
 Prescrizione di esami genetici solo da
-parte di medici specializzati in ginecologia e ostetricia con formazione appro127
+parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna, medi127
 
 Nuovo testo giusta il n. I dellʼO del DFI del 26 giu. 2008, in vigore dal 1° ago. 2008
 (RU 2008 3553).
@@ -1982,7 +2006,7 @@ Misura
 
 Condizione
 
-fondita in medicina feto-materna, medici specializzati in medicina genetica o
+ci specializzati in medicina genetica o
 medici titolari di un attestato di capacità
 per gli ultrasuoni in gravidanza della
 SSUM.
@@ -2026,19 +2050,7 @@ per un colloquio di consulenza con la levatrice o con l’organizzazione delle
 levatrici in vista del parto, della pianificazione e dell’organizzazione del
 puerperio a domicilio e della preparazione all’allattamento.
 
-130
-
-Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
-(RU 2019 1931).
-131 Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-
-31
-
-832.112.31
 Art. 15
-
-Assicurazione contro le malattie e gli infortuni
 
 Consulenza per l’allattamento
 
@@ -2047,6 +2059,22 @@ Consulenza per l’allattamento
 consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal132) è assunta
 dall’assicurazione se dispensata da una levatrice, un’organizzazione delle levatrici o
 un infermiere con relativa formazione speciale.133
+
+130
+
+Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
+(RU 2019 1931).
+131 Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+132 RS 832.10
+133 Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
+(RU 2016 4933).
+
+31
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
 
 2 La rimunerazione è limitata a tre sedute.
 
@@ -2071,8 +2099,7 @@ gravidanza indicata dal profilo medico a partire dalla 13a settimana di gravidan
 l’organizzazione delle levatrici possono effettuare al massimo dieci visite a domicilio,
 2. per visite a domicilio supplementari è necessaria una prescrizione medica.
 
-132
-133
+134
 
 b.
 
@@ -2088,11 +2115,14 @@ come segue:
 1. nei 56 giorni successivi al parto la levatrice o l’organizzazione delle levatrici può effettuare al massimo 16 visite a domicilio dopo un parto
 prematuro, un parto plurigemellare, alle primipare e dopo un taglio cesareo; in tutti gli altri casi la levatrice può effettuare al massimo dieci
 visite a domicilio,
+2. nei primi dieci giorni successivi al parto, oltre alle visite a domicilio
+menzionate nel numero 1, la levatrice o l’organizzazione delle levatrici
+può effettuare una seconda visita nello stesso giorno per un massimo di
+cinque volte,
+3. il limite massimo di visite a domicilio nei 56 giorni successivi al parto
+secondo i numeri 1 e 2 può essere superato e visite a domicilio dopo il
 
-RS 832.10
 Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4933).
-134 Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017
 (RU 2016 4933).
 135 Introdotta dal n. I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019
 (RU 2019 1931).
@@ -2101,20 +2131,9 @@ Nuovo testo giusta il n. I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° ge
 
 O sulle prestazioni
 
-2.
-
-3.
-
 832.112.31
 
-nei primi dieci giorni successivi al parto, oltre alle visite a domicilio
-menzionate nel numero 1, la levatrice o l’organizzazione delle levatrici
-può effettuare una seconda visita nello stesso giorno per un massimo di
-cinque volte,
-il limite massimo di visite a domicilio nei 56 giorni successivi al parto
-secondo i numeri 1 e 2 può essere superato e visite a domicilio dopo il
 56° giorno successivo al parto sono consentite soltanto previa prescrizione medica.
-
 2 Le levatrici o le organizzazioni delle levatrici possono prescrivere le necessarie
 analisi di laboratorio per le prestazioni di cui all’articolo 13 lettere a ed e secondo
 una designazione separata nell’elenco delle analisi.
@@ -2162,14 +2181,6 @@ malattie dell’articolazione temporo-mandibolare e dell’apparato motorio:
 2. anchilosi,
 3. lussazione del condilo e del disco articolare;
 
-RS 832.10
-
-33
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 e.
 
 malattie del seno mascellare:
@@ -2179,18 +2190,26 @@ malattie del seno mascellare:
 f.
 
 disgrazie che provocano affezioni considerate come malattie, quali:
-1. sindrome dell’apnea del sonno,
-2. turbe gravi di deglutizione,
-3. asimmetrie cranio-facciali gravi.
+RS 832.10
 
+33
+
+832.112.31
+1.
+2.
+3.
 Art. 18
 
+Assicurazione contro le malattie e gli infortuni
+
+sindrome dell’apnea del sonno,
+turbe gravi di deglutizione,
+asimmetrie cranio-facciali gravi.
 Malattie sistemiche137
 
-1 L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi siste-
-
-miche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31
+1 L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi sistemiche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31
 cpv. 1 lett. b LAMal138):
+
 a.139 malattie del sistema sanguigno:
 1. neutropenia, agranulocitosi,
 2. anemia aplastica grave,
@@ -2201,9 +2220,6 @@ a.139 malattie del sistema sanguigno:
 7. granulocitopenia cronica,
 8. sindrome del «lazy-leucocyte»,
 9. diatesi emorragiche;
-
-137
-
 b.
 
 malattie del metabolismo:
@@ -2221,6 +2237,14 @@ altre malattie:
 4. sindrome di Papillon-Lefèvre,
 5. sclerodermia,
 6. AIDS,
+7. psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
+
+d.
+
+malattie delle ghiandole salivari;
+
+e.140 ...
+137
 
 Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999
 (RU 1998 2923).
@@ -2232,16 +2256,8 @@ Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° ge
 
 O sulle prestazioni
 
-7.
-d.
-
 832.112.31
 
-psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
-
-malattie delle ghiandole salivari;
-
-e.140 ...
 2 L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia spe-
 
 ciale dell’assicuratore il quale tiene conto della raccomandazione del medico di
@@ -2288,8 +2304,6 @@ LAMal148 ma non all’assicurazione federale per l’invalidità (AI).
 
 2 Sono infermità congenite ai sensi del capoverso 1:
 
-1.
-
 140
 141
 142
@@ -2300,7 +2314,18 @@ LAMal148 ma non all’assicurazione federale per l’invalidità (AI).
 147
 148
 
+1.
+
 displasia ectodermale;
+
+2.
+
+malattie bullose congenite della pelle (epidermolisi bullosa ereditaria, acrodermatite enteropatica e pemfigo cronico benigno familiare);
+
+3.
+
+condrodistrofia (per es.: acondroplasia, ipocondroplasia, displasia epifisaria
+multipla);
 
 Abrogata dal n. I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999
 (RU 1998 2923).
@@ -2324,15 +2349,6 @@ RS 832.10
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
-
-2.
-
-malattie bullose congenite della pelle (epidermolisi bullosa ereditaria, acrodermatite enteropatica e pemfigo cronico benigno familiare);
-
-3.
-
-condrodistrofia (per es.: acondroplasia, ipocondroplasia, displasia epifisaria
-multipla);
 
 4.
 
@@ -2377,6 +2393,9 @@ cura o se:
 – l’esame craniometrico rivela una discrepanza dei rapporti sagittali della
 mascella misurata con un angolo ANB di 9° o più (rispettivamente con
 un angolo di almeno 7° combinato con un angolo mascellobasale di almeno 37°);
+– i denti permanenti, ad esclusione dei denti del giudizio, presentano una
+nonocclusione di almeno tre paia di denti antagonisti nei segmenti laterali per metà di mascella;
+
 149
 
 Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal
@@ -2388,12 +2407,7 @@ Nuovo testo giusta il n. I dellʼO del DFI del 9 lug. 1998, in vigore retroattiv
 
 O sulle prestazioni
 
-–
-
 832.112.31
-
-i denti permanenti, ad esclusione dei denti del giudizio, presentano una
-nonocclusione di almeno tre paia di denti antagonisti nei segmenti laterali per metà di mascella;
 
 21. mordex apertus congenito, se provoca una beanza verticale dopo la crescita
 degli incisivi permanenti e se l’esame craniometrico rivela un angolo mascello-basale di 40° e più (rispettivamente di almeno 37° combinato con un angolo ANB di 7° e più).
@@ -2418,6 +2432,7 @@ quando esiste una divergenza di +1° e meno combinato con un angolo mascello-bas
 31. linfangioma congenito, se è necessaria un’operazione;
 32. coagulopatie e trombocipatie congenite (emofilie ed altri difetti dei fattori di
 coagulazione);
+33. istiocitosi (granuloma eosinofilo, morbo di Hand-Schüller-Christian e Letterer-Siwe);
 
 151
 
@@ -2432,7 +2447,6 @@ il n. I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 21
 
 Assicurazione contro le malattie e gli infortuni
 
-33. istiocitosi (granuloma eosinofilo, morbo di Hand-Schüller-Christian e Letterer-Siwe);
 34. malformazioni del sistema nervoso centrale e del suo rivestimento (encefalocele, ciste aracnoide, mielomeningocele ed idromielia, meningocele, megaloencefalia, porencefalia, diastematomielia);
 35. affezioni eredodegenerative del sistema nervoso (per es.: atassia di Friedreich, leucodistrofie ed affezioni progressive della materia grigia, atrofie muscolari di origine spinale o neurale, disautonomia familiare, analgesia congenita);
 36. epilessia congenita;
@@ -3036,8 +3050,6 @@ Unità C:
 11. oftalmologici medicina complementare (61),
 12. otorinolaringologici medicina complementare (62).200
 
-2 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
-
 199
 
 Abrogata dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
@@ -3050,6 +3062,8 @@ Abrogata dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 20
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
+
+2 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
 
 a.201 dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del
 prezzo in base a un’estensione dell’indicazione oppure a una modificazione o
@@ -3089,15 +3103,6 @@ all’UFSP, per tutte le forme di commercio della medesima sostanza attiva, la c
 Svizzera. L’UFSP può esigere le cifre in questione.
 4 ...203
 
-Art. 34f204
-
-Riesame delle condizioni di ammissione ogni tre anni: confronto
-terapeutico trasversale
-
-1 Nel confronto terapeutico trasversale secondo l’articolo 65b capoverso 2 lettera b
-
-OAMal si tiene conto dei preparati originali che al momento del riesame figurano
-
 201
 
 Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017
@@ -3106,16 +3111,21 @@ Nuovo testo giusta il n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° 
 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 203 Abrogato dal n. I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017
 (RU 2017 633).
-204 Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
-n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).Vedi anche
-le disp. trans. di detta mod. alla fine del presente testo.
 
 48
 
 O sulle prestazioni
 
+Art. 34f204
+
 832.112.31
 
+Riesame delle condizioni di ammissione ogni tre anni: confronto
+terapeutico trasversale
+
+1 Nel confronto terapeutico trasversale secondo l’articolo 65b capoverso 2 lettera b
+
+OAMal si tiene conto dei preparati originali che al momento del riesame figurano
 nell’elenco delle specialità e che sono utilizzati per il trattamento della stessa malattia.
 2 Il
 
@@ -3136,9 +3146,6 @@ dell’economicità dei generici
 Nel quadro del riesame secondo l’articolo 34d capoverso 1, un generico è considerato economico se il suo prezzo di fabbrica per la consegna è inferiore almeno dei
 seguenti tassi percentuali al prezzo di fabbrica per la consegna del corrispondente
 preparato originale praticato il 1° dicembre dell’anno del riesame:
-
-205
-
 a.
 
 10 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
@@ -3165,18 +3172,25 @@ media tra 16 e 25 milioni di franchi all’anno;
 e.
 
 35 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
-volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico con il medesimo principio attivo per
-ogni forma di commercio supera in media 25 milioni di franchi all’anno.
+volume del mercato svizzero del preparato originale, del relativo medica-
+
+204
 
 Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
+n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).Vedi anche
+le disp. trans. di detta mod. alla fine del presente testo.
+205 Introdotto dal n. I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta il
 n. I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
 
 49
 
 832.112.31
-Art. 34h206
 
 Assicurazione contro le malattie e gli infortuni
+
+mento in co-marketing e del generico con il medesimo principio attivo per
+ogni forma di commercio supera in media 25 milioni di franchi all’anno.
+Art. 34h206
 
 Riesame delle condizioni di ammissione ogni tre anni: portata e
 momento della riduzione del prezzo di fabbrica per la consegna
@@ -3197,6 +3211,7 @@ Art. 36
 Riesame dell’economicità durante i primi 15 anni212
 
 1 L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al
+
 fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 2 OAMal.213
 2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
 
@@ -4007,7 +4022,9 @@ Elenco dei mezzi e degli apparecchi
 Non pubblicato nella RU (RU 2009 2821 6083, 2010 2755 5837, 2011 2669 n. II cpv. 2
 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251, 2015 2197 5125, 2016
 2537 4639, 2017 3487 7151, 2018 2361 2375 5085, 2019 439 1931 4387, 2020 519 e
-2539). Lʼelenco delle mod. può essere consultato all’indirizzo: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazione mediche > Allegato 1a dell’OPre
+2539). Lʼelenco delle mod. può essere consultato all’indirizzo: www.ufsp.admin.ch >
+Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Prestazione mediche >
+Allegato 1a dell’OPre
 
 O sulle prestazioni
 
@@ -4021,8 +4038,9 @@ Elenco delle analisi
 
 Non pubblicato nella RU (RU 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 n. II
 cpv. 3 6491, 2012 3553 4347 6587, 2013 1925 5329, 2014 1251 3487, 2015 2197 5125,
-2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439 1931, 2020 519 629 1409 2539).
-L’elenco delle mod. può essere consultato all’indirizzo: www.bag.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
+2016 2537 4639, 2017 3487, 2018 2361 5085, 2019 439 1931, 2020 519 629 1409 2539
+4139). L’elenco delle mod. può essere consultato all’indirizzo: www.bag.admin.ch >
+Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA).
 
 65
 
