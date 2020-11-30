@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Legge federale del 25 settembre 2020 sulle basi legali delle ordinanze del Consiglio federale volte a far fronte all'epidemia di COVID-19 (Legge COVID-19)"
 lang: "it"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201101/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201101-it-xml-1.xml"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201201/it/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Legge federale<br>sulle basi legali delle ordinanze del Consiglio federale <br>v
 
 (Legge COVID-19)
 
-del 25 settembre 2020 (Stato 1° novembre 2020)
+del 25 settembre 2020 (Stato 1° dicembre 2020)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -216,14 +216,16 @@ Per permettere loro di sormontare problemi di liquidità, il Consiglio federale 
 Il Consiglio federale può emanare disposizioni che deroghino alla legge del 25 giugno 1982[^15] sull’assicurazione contro la disoccupazione (LADI) con riguardo a:
 
 - a. il diritto all’indennità per lavoro ridotto dei formatori professionali che si occupano di apprendisti e il versamento di tale indennità;
-- b. la non considerazione dei periodi di conteggio compresi tra il 1° marzo e il 31 agosto 2020 nei quali la perdita di lavoro è ammontata a oltre l’85 per cento dell’orario normale di lavoro dell’azienda (art. 35 cpv. 1<sup>bis</sup> LADI);
+- b.[^16] la non considerazione dei periodi di conteggio a partire dal 1° marzo 2020 nei quali la perdita di lavoro è ammontata a oltre l’85 per cento dell’orario normale di lavoro dell’azienda (art. 35 cpv. 1<sup>bis</sup> LADI);
 - c. il prolungamento del termine quadro per la riscossione della prestazione e per il periodo di contribuzione degli assicurati che, tra il 1° marzo e il 31 agosto 2020, hanno avuto diritto a un massimo di 120 indennità giornaliere supplementari;
 - d. lo svolgimento della procedura relativa al preannuncio di lavoro ridotto e al versamento dell’indennità per lavoro ridotto nonché la forma di tale versamento;
-- e. il diritto all’indennità per lavoro ridotto dei lavoratori su chiamata con un rapporto di lavoro di durata indeterminata e il versamento di tale indennità.
+- e. il diritto all’indennità per lavoro ridotto dei lavoratori su chiamata con un rapporto di lavoro di durata indeterminata e il versamento di tale indennità;
+- f. [^17] ...
+- g.[^18] il periodo d’attesa di cui all’articolo 32 capoverso 2 LADI.
 
-###### Art. 17a[^16] Calcolo dell’indennità per lavoro ridotto per i redditi modesti
+###### Art. 17a[^19] Calcolo dell’indennità per lavoro ridotto per i redditi modesti
 
-In deroga alla LADI[^17], l’indennità per lavoro ridotto è determinata come segue:
+In deroga alla LADI[^20], l’indennità per lavoro ridotto è determinata come segue:
 
 - a.
   in caso di occupazione a tempo pieno:
@@ -232,9 +234,9 @@ In deroga alla LADI[^17], l’indennità per lavoro ridotto è determinata come 
   - 3. per i redditi mensili pari almeno a 4340 franchi, l’indennità è determinata conformemente all’articolo 34 capoverso 1 LADI;
 - b. in caso di occupazione a tempo parziale, il reddito e l’importo minimo dell’indennità per lavoro ridotto sono determinati conformemente alla lettera a in proporzione alla percentuale lavorativa.
 
-###### Art. 17b[^18] Preannuncio, durata e concessione retroattiva del lavoro ridotto
+###### Art. 17b[^21] Preannuncio, durata e concessione retroattiva del lavoro ridotto
 
-<sup>1</sup> In deroga all’articolo 36 capoverso 1 LADI[^19], per il lavoro ridotto non è previsto alcun termine di preannuncio. Il preannuncio deve essere rinnovato se il lavoro ridotto dura più di sei mesi. Dal 1° luglio 2021, il lavoro ridotto di durata superiore a tre mesi può essere autorizzato al massimo sino al 31 dicembre 2021. La modifica retroattiva di un preannuncio deve essere chiesta al servizio cantonale entro il 30 aprile 2021.
+<sup>1</sup> In deroga all’articolo 36 capoverso 1 LADI[^22], per il lavoro ridotto non è previsto alcun termine di preannuncio. Il preannuncio deve essere rinnovato se il lavoro ridotto dura più di sei mesi. Dal 1° luglio 2021, il lavoro ridotto di durata superiore a tre mesi può essere autorizzato al massimo sino al 31 dicembre 2021. La modifica retroattiva di un preannuncio deve essere chiesta al servizio cantonale entro il 30 aprile 2021.
 
 <sup>2</sup> e <sup>3 ...</sup>
 
@@ -250,7 +252,7 @@ Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla
 
 ###### Art. 20 Modifica di un altro atto normativo
 
-...[^20]
+...[^23]
 
 ###### Art. 21 Referendum, entrata in vigore e durata di validità
 
@@ -279,8 +281,11 @@ Il Consiglio federale disciplina l’esecuzione dei provvedimenti previsti dalla
 [^13]: RS 783.0
 [^14]: RS 830.1
 [^15]: RS 837.0
-[^16]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 30 giu. 2021 (RU 2020 5821; 2021 153; FF 2020 7713; 2021 285).
-[^17]: RS 837.0
-[^18]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° set. 2020 al 31 dic. 2021, cpv. 2 e 3 dal 20 mar. 2021 al 31. dic. 2021 (RU 2021 153; FF 2021 285).
-[^19]: RS 837.0
-[^20]: La mod. può essere consultata alla RU 2020 3835.
+[^16]: Nuovo testo giusta il n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2023 (RU 2020 5821; FF 2020 7713).
+[^17]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 19 dic. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^18]: Introdotta dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° set. 2020 al 31 dic. 2021 (RU 2020 5821; FF 2020 7713).
+[^19]: Introdotto dal n. I della LF del 18 dic. 2020 (Cultura, casi di rigore, sport, assicurazione contro la disoccupazione, multe disciplinari), in vigore dal 1° dic. 2020 al 30 giu. 2021 (RU 2020 5821; 2021 153; FF 2020 7713; 2021 285).
+[^20]: RS 837.0
+[^21]: Introdotto dal n. I della LF del 19 mar. 2021 (Casi di rigore, assicurazione contro la disoccupazione, custodia di bambini complementare alla famiglia, operatori culturali, eventi), in vigore dal 1° set. 2020 al 31 dic. 2021, cpv. 2 e 3 dal 20 mar. 2021 al 31 dic. 2021 (RU 2021 153; FF 2021 285).
+[^22]: RS 837.0
+[^23]: La mod. può essere consultata alla RU 2020 3835.
