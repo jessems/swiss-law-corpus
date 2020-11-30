@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.311"
 title: "Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188832/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192378/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1641"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die wirkungsorientierte Steuerung von Aufgaben und
 Finanzen (VAF)
-Vom 5. Dezember 2012 (Stand 1. Juli 2020)
+Vom 5. Dezember 2012 (Stand 1. Dezember 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 36 Abs. 2, 42 Abs. 2, 44 und 45 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1), die
@@ -147,17 +147,17 @@ Vorgaben für die Führung der Kosten- und Leistungsrechnung inklusive Berechnun
 c)
 Liquiditätsbewirtschaftung und die Vornahme des Zahlungsverkehrs mit den
 Finanzinstituten,
+d)
+Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 
 4
 
 612.311
-d)
 e)
 f)
 
 g)
 
-Herausgabe von Handbüchern zur Rechnungslegung und zum Rechnungswesen inklusive der Überwachung deren Anwendung,
 Koordination und Unterstützung der zuständigen Instanzen in den Bereichen
 Rechnungslegung und Rechnungswesen,
 Eröffnung von Post- und Bankkonten der Bilanz sowie Verfügung über diese
@@ -180,10 +180,10 @@ Einhaltung der Kontierung und der Buchungstexte gemäss Handbücher,
 f) * Führen von analogen und elektronischen Verzeichnissen über die Berechtigungen für die Belegprüfung, die Anweisung sowie die elektronische Bestellfreigabe,
 g)
 Verbuchung und Auslösung der Bezahlung.
-2
-Die zuständige Instanz kann diese Aufgaben delegieren. Bei einer Delegation
+2 Die zuständige Instanz kann diese Aufgaben delegieren. Bei einer Delegation
 überwacht die zentrale Stelle für das Rechnungswesen die Aufgabenerfüllung.
-3 Die zentrale Stelle für das Rechnungswesen ist die Ansprechstelle gegenüber dem
+3
+Die zentrale Stelle für das Rechnungswesen ist die Ansprechstelle gegenüber dem
 DFR und der Finanzkontrolle.
 § 13
 Vergaben und Ausgaben *
@@ -404,9 +404,8 @@ der Wert der Zuwendung Fr. 250'000.– übersteigt.
 Verwaltung und Verfügungskompetenzen von Fonds, Legaten, Stiftungen
 1 Die Führung von Fonds, Legaten und Stiftungen gemäss § 32 DAF erfolgt durch
 die dafür zuständigen Instanzen.
-2 Der Verwendungszweck sowie die Verfügungskompetenzen bei den einzelnen
-Fonds und Legaten sind in einem Reglement festzuhalten. Diese Reglemente sind
-vom Regierungsrat zu genehmigen.
+2 Der Verwendungszweck und die Verfügungskompetenz betreffend die einzelnen
+Fonds und Legate sind in Anhang 4 geregelt. *
 3 Die Vermögen der Fonds, Legate und Stiftungen werden in der Regel zentral durch
 das DFR verwaltet.
 § 31
@@ -459,7 +458,8 @@ Risikomanagement. Dieses soll mögliche künftige Ereignisse und Entwicklungen
 sowie deren finanzielle und nichtfinanzielle Auswirkungen auf die Erreichung der
 Ziele voraussehen.
 2 Chancen und Risiken sollen frühzeitig identifiziert, analysiert und bewertet werden. Aufgrund der Bewertung sind Massnahmen zur Chancennutzung beziehungsweise zur Risikoverminderung zu ergreifen. Die Entwicklung der Chancen und Risiken wird mit einem adäquaten Controlling abgebildet.
-3 Ein internes Kontrollsystem (IKS) ist insbesondere für die Buchführung und die
+3
+Ein internes Kontrollsystem (IKS) ist insbesondere für die Buchführung und die
 finanzielle Berichterstattung zu führen. Es soll mit geeigneten und angemessenen
 Massnahmen das Vermögen des Kantons schützen, die zweckmässige Verwendung
 der Mittel sicherstellen, ordnungsgemässe und sichere Geschäftsprozesse bewirken
@@ -471,8 +471,7 @@ Technische Führungssysteme
 1 Für die Systemadministration der zentralen Rechnungswesenapplikation und des
 Management-Informations-Systems ist das DFR zuständig. *
 2…*
-3
-Die zentrale Systemadministration der technischen Führungssysteme hat folgende
+3 Die zentrale Systemadministration der technischen Führungssysteme hat folgende
 Rechte und Pflichten: *
 a)
 Sicht- und Mutationsrecht auf alle Stamm- und Bewegungsdaten,
@@ -575,6 +574,8 @@ Anhang 02
 22.04.2020
 22.04.2020
 22.04.2020
+04.11.2020
+04.11.2020
 
 01.01.2015
 01.01.2015
@@ -631,6 +632,8 @@ Anhang 02
 01.07.2020
 01.07.2020
 01.07.2020
+01.12.2020
+01.12.2020
 
 Anhang 03
 Anhang 03
@@ -687,6 +690,8 @@ Anhang 03
 § 4 Abs. 3
 Anhang 02
 Anhang 03
+§ 30 Abs. 2
+Anhang 04
 
 14
 
@@ -749,6 +754,8 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2014/1-2
@@ -808,6 +815,8 @@ AGS 2020/9-06
 AGS 2020/9-06
 AGS 2020/9-06
 AGS 2020/9-06
+AGS 2020/15-18
+AGS 2020/15-18
 
 612.311
 
@@ -841,6 +850,7 @@ Element
 § 14 Abs. 8
 § 17 Abs. 1
 § 17 Abs. 2
+§ 30 Abs. 2
 § 32 Abs. 1
 § 32 Abs. 2, lit. a)
 § 32 Abs. 2, lit. d)
@@ -885,6 +895,7 @@ Beschluss
 12.06.2019
 06.11.2019
 06.11.2019
+04.11.2020
 06.11.2019
 06.11.2019
 06.11.2019
@@ -929,6 +940,7 @@ Inkrafttreten
 01.07.2019
 01.01.2020
 01.01.2020
+01.12.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -959,6 +971,7 @@ Anhang 03
 Anhang 03
 Anhang 03
 Anhang 03
+Anhang 04
 
 22.06.2016
 28.06.2017
@@ -975,6 +988,7 @@ Anhang 03
 23.01.2019
 06.11.2019
 22.04.2020
+04.11.2020
 
 01.01.2017
 01.01.2018
@@ -991,6 +1005,7 @@ Anhang 03
 01.01.2019
 01.01.2020
 01.07.2020
+01.12.2020
 
 Änderung
 geändert
@@ -1024,6 +1039,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -1051,6 +1067,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2020/9-06
@@ -1081,6 +1098,7 @@ AGS 2019/3-18
 AGS 2019/3-18
 AGS 2020/1-07
 AGS 2020/1-07
+AGS 2020/15-18
 AGS 2020/1-07
 AGS 2020/1-07
 AGS 2020/1-07
@@ -1110,6 +1128,7 @@ AGS 2018/1-11
 AGS 2019/1-07
 AGS 2020/1-07
 AGS 2020/9-06
+AGS 2020/15-18
 
 15
 
@@ -2107,3 +2126,496 @@ Staatsanwaltschaft
 Verrechnung Anklagegebühr
 
 4
+
+612.311
+Anhang 4 1 (Stand 1. Dezember 2020)
+Verwendungszweck und Verfügungskompetenz Fonds (§ 30 Abs. 2)
+Aufgabenbereich 315 Sonderschulung, Heime und Werkstätte
+Bezeichnung
+Behindertenfonds
+
+1
+
+Verwendungszweck
+Unterstützung und Förderung, für die keine
+gesetzliche Verpflichtung besteht, von
+Institutionen und
+Interessensgemeinschaften im
+Behindertenbereich.
+
+Verfügungskompetenz
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 20'000.– pro Jahr, die
+Abteilung Sonderschulung, Heime und
+Werkstätten, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Sonderschulung,
+Heime und Werkstätten.
+
+Anhang 4 zur Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012 (SAR 612.311).
+
+1
+
+612.311
+Aufgabenbereich 320 Berufsbildung und Mittelschulen
+
+2
+
+Bezeichnung
+Aargauischer
+Berufsbildungsfonds
+
+Verwendungszweck
+Finanzielle Unterstützung von innovativen
+Projekten zu Gunsten der aargauischen
+Berufsbildung.
+
+Alte Kantonsschule
+Aarau
+Jubiläumsabgabe
+Aargauische
+Kantonalbank
+Alte Kantonsschule
+Aarau Fonds Läuppi
+
+Finanzierung von ausserordentlichen
+Weiterbildungen der Lehrpersonen, von
+ausserordentlichen Anschaffungen von
+Lehr- und Demonstrationsmaterial sowie
+von Fachexkursionen.
+Finanzierung von wünschbaren
+Anschaffungen der Schule ausserhalb des
+staatlichen Budgets und der Auszeichnung
+für Schülerinnen und Schüler oder
+Schülergruppen mit herausragenden
+Leistungen.
+
+Verfügungskompetenz
+Bis Fr. 20'000.– im Einzelfall, insgesamt
+höchstens Fr. 50'000.– pro Jahr, die
+Abteilung Berufsbildung und Mittelschulen,
+in allen anderen Fällen das Departement
+Bildung, Kultur und Sport auf Antrag der
+Abteilung Berufsbildung und Mittelschulen.
+Ausgaben, die für denselben Zweck
+bestimmt sind, dürfen nicht in Teilbeträge
+aufgeteilt werden.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+
+612.311
+Bezeichnung
+Alte Kantonsschule
+Aarau Fonds Pfiffner
+Aeppli
+
+Alte Kantonsschule
+Aarau Fonds Robert
+Roth
+
+Verwendungszweck
+Finanzierung der unterrichtsbezogenen,
+fachspezifischen, pädagogischen und
+didaktischen Weiterbildung der
+Lehrpersonen der Alten Kantonsschule
+Aarau.
+Finanzierung von nicht gedeckten
+Ausbildungskosten sowie Kosten von
+Schulprojekten für Schülerinnen und
+Schüler.
+
+Alte Kantonsschule
+Aarau Kulturfonds
+
+Finanzielle Unterstützung von kulturellen
+Tätigkeiten wie Theateraufführungen,
+Konzerte und ähnliche Anlässe.
+
+Alte Kantonsschule
+Aarau
+Kunstarchivfonds
+
+Finanzielle Förderung der Kunstbetrachtung
+an der Alten Kantonsschule Aarau.
+
+Alte Kantonsschule
+Aarau Orgelfonds
+
+Finanzierung Anschaffung, Unterhalt und
+Stimmung von Orgeln und Cembali an der
+Alten Kantonsschule Aarau.
+
+Verfügungskompetenz
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr 100'000.– im Einzelfall der Rektor
+zusammen mit Prorektor oder Leitung
+Schulverwaltung auf Antrag Fachschaft
+Schulmusik. In allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+
+3
+
+612.311
+Bezeichnung
+Alte Kantonsschule
+Aarau Reisefonds
+
+Verwendungszweck
+Finanzierung von Schulreisen,
+Veranstaltungen, Klassenlagern, Skilagern
+sowie Exkursionen.
+
+Alte Kantonsschule
+Aarau
+Stipendienfonds
+
+Finanzierung von Stipendien und von
+Unterstützungsbeiträgen an Schülerinnen
+und Schüler sowie ausserordentlichen
+Anschaffungen von Lehr- und
+Demonstrationsmaterial.
+Finanzielle Unterstützung von Studierenden
+der Alten Kantonsschule Aarau in Form von
+Stipendien. Vorzugsweise Schüler und
+Schülerinnen aus dem Kanton Solothurn,
+welche die Wirtschaftsmittelschule
+besuchen.
+Finanzierung von ausserordentlichen
+Weiterbildungen der Lehrpersonen, von
+ausserordentlichen Anschaffungen von
+Lehr- und Demonstrationsmaterial sowie
+von Fachexkursionen
+Finanzierung von kulturellen Anlässen,
+Ankäufen von Kunstwerken sowie Reisen
+mit kultureller Zielsetzung, wie Theater,
+Kunstausstellungen, historisch-geografische
+Exkursionen von Angehörigen der Schule.
+
+Alte Kantonsschule
+Aarau
+Stipendienfonds
+Arthur Hilfiker
+
+Kantonsschule Baden
+Jubiläumsabgabe
+Aargauische
+Kantonalbank
+Kantonsschule
+Wettingen Kultur- und
+Reisefonds
+
+4
+
+Verfügungskompetenz
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 20'000.– pro Jahr, die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Schulleitung.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+
+612.311
+Bezeichnung
+Kantonsschule
+Wettingen
+Stipendienfonds
+
+Kantonsschule
+Wohlen Fonds
+Dreyfuss
+
+Kantonsschule
+Wohlen Reisefonds
+
+Neue Kantonsschule
+Aarau Reisefonds
+
+Verwendungszweck
+Finanzierung von Stipendien und von
+Unterstützungsbeiträgen an Schülerinnen
+und Schüler sowie ausserordentlichen
+Anschaffungen von Lehr- und
+Demonstrationsmaterial.
+Finanzielle Unterstützung von finanziell
+schwachen Schülern bei obligatorischen
+Ausflügen, Lagern etc. sowie bei
+zweckgebundenen Projekten.
+Finanzierung von kulturellen Anlässen und
+Projekten, von Lagern und Exkursionen mit
+kultureller Zielsetzung sowie von
+Unterstützungsbeiträgen an finanziell
+bedürftige Schülerinnen und Schüler für
+Lager und Exkursionen.
+Finanzierung von Schulreisen,
+Veranstaltungen, Klassenlagern, Skilagern,
+Exkursionen sowie von
+Unterstützungsbeiträgen an finanziell
+bedürftige Schülerinnen und Schüler für
+Schulreisen, Klassenlager, Skilager und
+Exkursionen.
+
+Verfügungskompetenz
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 20'000.– pro Jahr, die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Schulleitung.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+
+5
+
+612.311
+Bezeichnung
+Neue Kantonsschule
+Aarau
+Stipendienfonds
+
+Unterstützungsfonds
+Aargauische
+Maturitätsschule für
+Erwachsene (AME)
+
+Verwendungszweck
+Finanzielle Unterstützung für Schülerinnen
+und Schüler im Zusammenhang mit
+obligatorischen Schulveranstaltungen wie
+Abteilungswochen und mobile
+Projektwochen bei Vorliegen von familiären
+finanziellen Schwierigkeiten.
+Finanzielle Unterstützung von Studierenden
+der AME, die sich durch eine grosse
+Leistungsbereitschaft auszeichnen und sich
+in einer finanziellen Notlage befinden.
+
+Verfügungskompetenz
+Bis Fr. 100'000.– im Einzelfall die
+Schulleitung, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Berufsbildung und
+Mittelschulen.
+Bis Fr. 3'000. – im Einzelfall (maximal pro
+Gesuch) abschliessend zwei Mitglieder der
+Schulleitung der AME und einem Mitglied
+der Schulkommission der AME. Auf Antrag
+der Studierenden ab dem zweiten Semester
+nach Eintritt in die AME.
+
+Aufgabenbereich 325 Hochschulen
+Bezeichnung
+Fonds Alice
+Weiersmüller
+
+6
+
+Verwendungszweck
+Ausrichtung von Stipendien an Studierende
+an Hochschulen aus dem Aargau.
+
+Verfügungskompetenz
+Bis Fr. 17'000.– im Einzelfall (maximal pro
+Gesuch); abschliessend die Sektion
+Stipendien des Departements Bildung.
+Kultur und Sport
+
+612.311
+Aufgabenbereich 340 Kultur
+Bezeichnung
+Aargauischer
+Kulturfonds
+
+Verwendungszweck
+Finanzierung von ausserordentlichen
+Anschaffungen von Kulturgütern der
+kantonalen Museen.
+
+Denkmalpflege-Fonds
+Ruth Häfeli
+
+Finanzierung von denkmalpflegerische
+Themen.
+
+Schloss Hallwyl
+Wasserrad-Fonds
+
+Finanzierung von Rekonstruktion, Einbau
+und Betrieb der Wasserräder für den
+Antrieb der Mühle, von Einbau und Betrieb
+einer Wasserkraftanlage für die
+Stromproduktion sowie von Ausstellungen
+im Schloss.
+
+Verfügungskompetenz
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 20'000.– pro Jahr, die
+Abteilung Kultur, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Kultur.
+Bis Fr. 100'000.– im Einzelfall die Abteilung
+Kultur. In allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Kultur.
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 30'000.– pro Jahr, die
+Abteilung Kultur, in allen anderen Fällen das
+Departement Bildung, Kultur und Sport auf
+Antrag der Abteilung Kultur.
+
+7
+
+612.311
+Aufgabenbereich 510 Soziale Sicherheit
+Bezeichnung
+Aargauischer
+Sozialfonds
+
+8
+
+Verwendungszweck
+Unterstützung und Förderung im
+Sozialbereich, für die keine gesetzliche
+Verpflichtung besteht, an im Kanton
+wohnhafte Einzelpersonen
+beziehungsweise an Institutionen und
+Interessengemeinschaften mit Sitz im
+Kanton.
+
+Verfügungskompetenz
+Bis Fr. 10'000.– im Einzelfall, insgesamt
+höchstens Fr. 20'000.– pro Jahr, der
+Kantonale Sozialdienst, in allen anderen
+Fällen das Departement Gesundheit und
+Soziales auf Antrag des Kantonalen
+Sozialdiensts.
+
+612.311
+Aufgabenbereich 535 Gesundheit
+Bezeichnung
+Fonds Hugo und Elsa
+Isler
+
+Verwendungszweck
+Förderung von Behandlungsmethoden und
+Massnahmen, die dem direkten Wohl der
+Patientinnen und Patienten in den
+öffentlichen beziehungsweise öffentlich
+subventionierten Spitälern gemäss
+Spitalliste dienen. Insbesondere sollen sie
+die Anschaffung von medizinischen
+Geräten, die Einführung neuer Therapieformen sowie Massnahmen der
+patientenbezogenen Qualitätssicherung
+ermöglichen. Anschaffungen oder
+Massnahmen müssen im Rahmen des
+Leistungsauftrags des jeweiligen Spitals
+liegen.
+
+Verfügungskompetenz
+Bis Fr. 200'000.– im Einzelfall, insgesamt
+höchstens Fr. 500'000.– pro Jahr, die
+Vorsteherin beziehungsweise der Vorsteher
+des Departements Gesundheit und
+Soziales.
+
+9
+
+612.311
+Aufgabenbereich 540 Militär und Bevölkerungsschutz
+Bezeichnung
+Aargauischer
+Winkelriedfonds
+
+10
+
+Verwendungszweck
+a. Im Militärdienst erkrankte oder
+verunglückte Menschen mit Wohnsitz im
+Kanton sowie im Todesfall deren
+Angehörige finanziell zu unterstützen, wenn
+diese dadurch in eine Notlage geraten oder
+aus anderen Gründen infolge einer
+Militärdienstleistung vorübergehend oder
+dauerhaft in finanzielle Bedrängnis geraten
+sind.
+b. Dem Kanton kraft Bundesrecht für
+besondere Aufgaben zugeteilte militärische
+Formationen für Leistungen zu unterstützen,
+die für den Kanton eine hohe Bedeutung
+haben, nicht durch ein militärisches Budget
+gedeckt werden können und die den
+Vorgaben der Armee entsprechen.
+c. Nicht wiederkehrende kleinere Projekte
+oder Anlässe zu unterstützen, die für den
+Kanton eine Bedeutung haben und die im
+Zusammenhang mit der Militärdienstpflicht
+stehen.
+
+Verfügungskompetenz
+Über Zuwendungen bis zu Fr. 5'000.– pro
+Einzelfall entscheidet die Abteilung Militär
+und Bevölkerungsschutz. Über
+Zuwendungen darüber hinaus entscheidet
+der Regierungsrat. Für Zuwendungen
+werden grundsätzlich die Fondserträge
+verwendet. Im Bedarfsfall kann auch das
+Kapital des Fonds verwendet werden.
