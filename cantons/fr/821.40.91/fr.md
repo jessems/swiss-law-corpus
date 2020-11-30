@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "fr"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192008/fr"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192156/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance sur les mesures d'accompagnement pour les
 établissements contraints à la fermeture lors de la deuxième
 vague de coronavirus (OMAF COVID-19)
-du 16.11.2020 (version entrée en vigueur le 16.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -68,7 +68,8 @@ LSub et à des subventions au sens du droit fiscal.
 Art. 2
 Moyens financiers
 1
-Un montant maximum de 7 millions de francs est alloué à cette fin.
+Un montant maximal de 12 millions de francs est alloué à cette fin pour les
+mois de novembre et décembre 2020.
 2
 En cas de traitement des demandes par un tiers mandaté et/ou d'engagement
 de personnel supplémentaire pour une durée déterminée, les frais y liés sont
@@ -85,18 +86,19 @@ Les conditions d'octroi de la contribution accordée en vertu de la présente
 ordonnance sont les suivantes:
 a) bénéficiaires de la contribution: peut déposer une demande toute personne qui, en tant que locataire, fermier ou propriétaire, exploite un établissement ou une installation accessible au public et ayant fait l'objet
 d'une fermeture sur décision des autorités au sens de l'article 1;
-b) objet de la contribution: la contribution porte sur le loyer hors charges
-ou les intérêts de la dette hypothécaire des locaux consacrés à l'activité
-économique du bénéficiaire au prorata de la durée de fermeture;
+
 2
 
 COVID-19, mesures d'accompagnement pour les établissements – O
 
-c)
+b)
 
 821.40.91
 
-étendue de la prise en charge pour le mois de novembre: les montants
+objet de la contribution: la contribution porte sur le loyer hors charges
+ou les intérêts de la dette hypothécaire des locaux consacrés à l'activité
+économique du bénéficiaire au prorata de la durée de fermeture;
+c) étendue de la prise en charge pour le mois de novembre: les montants
 indemnisés représentent pour les établissements ou installations ayant
 dû fermer:
 1.
@@ -129,10 +131,6 @@ Le soutien financier prévu par la présente ordonnance est exclu pour:
 a) les établissements qui doivent cesser une partie de leur activité mais qui
 peuvent poursuivre du fait de l'autorisation de leur activité principale
 (ex. institut de beauté avec une partie dédiée au bien-être ou les commerces d'alimentation exploitant un établissement avec patente G);
-b) les établissements qui ont déjà bénéficié d'un soutien de 100 % sur la
-base de l'ordonnance du 14 avril 2020 sur les mesures économiques
-destinées à lutter contre les effets du coronavirus dans le domaine du
-tourisme (MET COVID-19);
 
 3
 
@@ -140,9 +138,13 @@ COVID-19, mesures d'accompagnement pour les établissements – O
 
 821.40.91
 
-c)
+b)
 
-les établissements à vocation culturelle, soit les musées, théâtres et cinémas qui bénéficient d'une aide similaire octroyée sur la base du décret du 13 octobre 2020 relatif au plan de cantonal de relance en vue de
+les établissements qui ont déjà bénéficié d'un soutien de 100 % sur la
+base de l'ordonnance du 14 avril 2020 sur les mesures économiques
+destinées à lutter contre les effets du coronavirus dans le domaine du
+tourisme (MET COVID-19);
+c) les établissements à vocation culturelle, soit les musées, théâtres et cinémas qui bénéficient d'une aide similaire octroyée sur la base du décret du 13 octobre 2020 relatif au plan de cantonal de relance en vue de
 contrer les effets de la crise sanitaire et économique due au coronavirus
 dans le canton de Fribourg, sauf recommandation expresse de la Direction de l'instruction publique, de la culture et du sport (ci-après: la
 DICS);
@@ -176,12 +178,6 @@ numéro d'identification d'entreprise (IDE) actif;
 montant du loyer mensuel sans les charges ou des charges hypothécaires mensuelles;
 5.
 coordonnées de paiement;
-c) documents complémentaires: le formulaire doit être accompagné des
-documents suivants qui sont à télécharger:
-1.
-contrat de bail ou
-2.
-attestation de dette hypothécaire.
 
 4
 
@@ -189,13 +185,52 @@ COVID-19, mesures d'accompagnement pour les établissements – O
 
 821.40.91
 
+c)
+
+documents complémentaires: le formulaire doit être accompagné des
+documents suivants qui sont à télécharger:
+1.
+contrat de bail ou
+2.
+attestation de dette hypothécaire.
+2
 En remplissant le formulaire, la personne qui a déposé la demande autorise
 le Service à échanger toutes les données contenues dans sa demande avec
 d'autres autorités publiques (fédérales, cantonales et communales) qu'elle délie de leur secret de fonction ou fiscal, en relation avec le traitement de la de mande.
 3
 Le Service peut s'adjoindre les services d'un tiers mandaté afin de traiter les
 demandes.
+Art. 4a
+Prolongation de la contribution à fonds perdu
+1
+En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contribution en raison de la prolongation sont les suivantes:
+a) bénéficiaires de la contribution: toute personne bénéficiaire de l'aide
+prévue pour le mois de novembre 2020 et dont l'établissement ou l'installation fait l'objet d'une fermeture en application de l'ordonnance du
+10 novembre 2020 du Conseil d'Etat relative aux mesures cantonales
+pour freiner la propagation du coronavirus;
+b) étendue de la prise en charge pour le mois de décembre: les montants
+indemnisés représentent pour les établissements ou installations ayant
+dû fermer:
+1.
+jusqu'au 9 décembre 2020 compris: 30 % du loyer mensuel hors
+charges ou des intérêts mensuels de la dette;
+2.
+jusqu'au 19 décembre 2020 compris: 60 % du loyer mensuel hors
+charges ou des intérêts mensuels de la dette;
+3.
+jusqu'au 31 décembre 2020 compris: 100 % du loyer mensuel hors
+charges ou des intérêts mensuels de la dette;
+c) modalité de renouvellement: aucune nouvelle demande ne doit être déposée; le montant calculé selon la lettre précédente est versé en fin de
+mois.
 2
+Les exigences sanitaires de l'ordonnance du 10 novembre 2020 relative aux
+mesures cantonales pour freiner la propagation du coronavirus demeurent réservées.
+
+5
+
+COVID-19, mesures d'accompagnement pour les établissements – O
+
+821.40.91
 
 Art. 5
 Compétences décisionnelle et financières
@@ -233,18 +268,18 @@ Art. 8
 Divers
 1
 Il n'existe pas de droit à l'obtention de ce soutien financier.
-5
+2
+Le Service traite les demandes en conformité avec l'article 36 al. 1 LSub.
+3
+Les obligations de la personne qui a déposé la demande, la révocation de la
+décision et la restitution de la contribution sont réglées conformément aux
+dispositions de la LSub.
+
+6
 
 COVID-19, mesures d'accompagnement pour les établissements – O
 
 821.40.91
-
-Le Service traite les demandes en conformité avec l'article 36 al. 1 LSub.
-Les obligations de la personne qui a déposé la demande, la révocation de la
-décision et la restitution de la contribution sont réglées conformément aux
-dispositions de la LSub.
-2
-3
 
 Art. 9
 Durée de validité
@@ -252,7 +287,7 @@ Durée de validité
 La présente ordonnance reste en vigueur jusqu'au 31 janvier 2021. Selon
 l'évolution de la situation, sa durée de validité peut être prolongée.
 
-6
+7
 
 821.40.91
 
@@ -263,38 +298,58 @@ Adoption
 Elément touché
 
 16.11.2020
+01.12.2020
+01.12.2020
 
 Acte
+Art. 2 al. 1
+Art. 4a
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Entrée en
 vigueur
 16.11.2020
+01.12.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 16.11.2020
+01.12.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 2020_149
+2020_171
+2020_171
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
+Art. 4a
 
 Type de
 modification
 acte de base
+modifié
+introduit
 
 Adoption
 16.11.2020
+01.12.2020
+01.12.2020
 
-7
+8
 
 2020_149
+2020_171
+2020_171

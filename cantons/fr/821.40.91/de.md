@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192008/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192156/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Begleitmassnahmen für
 Einrichtungen, deren Schliessung infolge der zweiten
 Coronavirus-Welle angeordnet wurde (BMSV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 16.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -64,7 +64,8 @@ Subvention im Sinne des Steuerrechts gleichgestellt.
 Art. 2
 Finanzierung
 1
-Zu diesem Zweck wird ein Maximalbetrag von 7 Millionen Franken bereitgestellt.
+Zu diesem Zweck wird ein Maximalbetrag von 12 Millionen Franken für
+November und Dezember 2020 bereitgestellt.
 2
 Werden die Gesuche durch einen beauftragten Dritten und/oder durch zusätzlich befristet angestelltes Personal bearbeitet, werden die damit verbundenen Kosten über den in Absatz 1 erwähnten Betrag finanziert.
 3
@@ -184,12 +185,41 @@ mit der Bearbeitung des Gesuches.
 Das Amt kann für die Bearbeitung der Gesuche einen Dritten beauftragen.
 2
 
+Art. 4a
+Verlängerung der A-fonds-perdu-Beiträge
+1
+In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die
+Bearbeitung der Gesuche infolge der Verlängerung:
+a) Empfängerkreis: alle Personen, die den für November 2020 vorgesehenen Beitrag erhalten haben und deren Einrichtung oder Betrieb in Anwendung der Verordnung vom 10. November 2020 über kantonale
+Massnahmen zur Eindämmung der Ausbreitung des Coronavirus geschlossen wurde;
+b) Umfang des Beitrags für Dezember: Der Beitrag an Einrichtungen und
+Betriebe, die auf behördliche Anordnung geschlossen wurden, entspricht den folgenden Werten:
+1.
+Schliessung bis am 9. Dezember 2020: 30 % des monatlichen
+Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+2.
+Schliessung bis am 19. Dezember 2020: 60 % des monatlichen
+Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+3.
+Schliessung bis am 31. Dezember 2020: 100 % des monatlichen
+Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+c) Modalitäten der Verlängerung: Es muss kein neues Gesuch gestellt werden. Der nach vorstehendem Buchstabe berechnete Betrag wird Ende
+Monat ausgezahlt.
+2
+Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom
+10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
 Art. 5
 Entscheid- und Finanzkompetenzen
 1
 Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
 2
 Die Volkswirtschaftsdirektion erlässt einen Entscheid über das Gesuch.
+5
+
+COVID-19, Begleitmassnahmen für Einrichtungen – V
+
+821.40.91
+
 Art. 6
 Kontrollen
 1
@@ -220,18 +250,11 @@ Art. 8
 Verschiedenes
 1
 Es besteht kein Anspruch auf diese finanzielle Unterstützung.
-5
-
-COVID-19, Begleitmassnahmen für Einrichtungen – V
-
-821.40.91
-
+2
 Die VWD bearbeitet die Gesuche gestützt auf Artikel 36 Abs. 1 SubG.
+3
 Die Pflichten der gesuchstellenden Personen, der Widerruf des Entscheids
 und die Rückerstattung des Beitrags richten sich nach dem SubG.
-2
-3
-
 Art. 9
 Geltungsdauer
 1
@@ -239,36 +262,59 @@ Diese Verordnung bleibt gültig bis am 31. Januar 2021. Je nach Entwicklung der 
 
 6
 
-COVID-19, Begleitmassnahmen für Einrichtungen – V
-
 821.40.91
 
+COVID-19, Begleitmassnahmen für Einrichtungen – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 16.11.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
 2020_149
+2020_171
+2020_171
+
+Inkrafttreten
+16.11.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
+2020_149
+2020_171
+2020_171
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 4a
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
 
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
 
 7
-
-Inkrafttreten Quelle (ASF seit 2002)
-16.11.2020
-2020_149
