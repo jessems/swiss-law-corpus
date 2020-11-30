@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-fr-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des soins en cas de maladie
 832.112.31
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)1
-du 29 septembre 1995 (Etat le 1er octobre 2020)
+du 29 septembre 1995 (Etat le 1er décembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 33, 36, al. 1, 54, al. 2 à 4, 59a, 62, 65, al. 3, 65b, al. 3, 65f, al. 5, 65g, al. 3,
@@ -1882,7 +1882,9 @@ prescription des analyses de laboratoire nécessaires conformément
 troubles liés à la grossesse.
 – Si les contrôles ont été faits exclusivement par des médecins, ceuxci informent l’assurée que
 l’entretien de conseil avec une
-sage-femme visé à l’art. 14 est judicieux durant le deuxième trimestre.
+sage-femme visé à l’art. 14 est
+judicieux durant le deuxième
+trimestre.
 2.
 lors d’une grossesse à risque
 renouvellement des examens selon
@@ -4184,7 +4186,7 @@ Liste des analyses
 Cette annexe n’est pas publiée au RO (RO 2009 1669 3173 6083, 2010 2755 5837,
 2011 2669 6487, 2012 3553 4347 6587, 2013 5329, 2014 1251 3487 4393, 2015 2197
 5125, 2016 2537 4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931, 2020 519 629
-1409). La liste peut être consultée sur le site de l’OFSP à l’adresse suivante:
+1409 4139). La liste peut être consultée sur le site de l’OFSP à l’adresse suivante:
 www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et Tarifs > Liste
 des analyses (LA).
 

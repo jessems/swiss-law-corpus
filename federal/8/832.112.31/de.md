@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2020-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201001-de-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20201201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20201201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Krankenpflegeversicherung1
 832.112.31
 
 (Krankenpflege-Leistungsverordnung, KLV)
-vom 29. September 1995 (Stand am 1. Oktober 2020)
+vom 29. September 1995 (Stand am 1. Dezember 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 33, 36 Absatz 1, 54 Absätze 2–4, 59a, 62, 65 Absatz 3,
@@ -226,9 +226,7 @@ Art. 3d16
 Von Chiropraktoren und Chiropraktorinnen verordnete Leistungen
 Art. 4
 Die Versicherung übernimmt die Kosten der folgenden von Chiropraktoren und
-Chiropraktorinnen verordneten Analysen, Arzneimittel, der Untersuchung oder
-Behandlung dienenden Mittel und Gegenstände, bildgebenden Verfahren sowie
-physiotherapeutischen Leistungen:17
+Chiropraktorinnen verordneten Analysen, Arzneimittel, der Untersuchung oder Behandlung dienenden Mittel und Gegenstände, bildgebenden Verfahren sowie physiotherapeutischen Leistungen:17
 a.18 Analysen: die Analysen sind gestützt auf Artikel 62 Absatz 1 Buchstabe b
 KVV in der Analysenliste separat bezeichnet;
 b.19 Arzneimittel:
@@ -239,14 +237,8 @@ verabreichte),
 2.21 04.99 (Gastroenterologica, Varia: nur Mittel zur Hemmung der Magensäuresekretion oder zum Schutz der Magenschleimhaut),
 3. 07.02.10 (Mineralia), 07.02.20 (kombinierte Mineralien), 07.02.30 (einfache Vitamine), 7.07.02.40 (kombinierte Vitamine), 07.02.50 (andere
 Kombinationen),
-4.22 07.10.10 (einfache entzündungshemmende Mittel), 07.10.20 (kombinierte entzündungshemmende Mittel ohne Corticosteroide: nur Kombinationen von entzündungshemmenden Mitteln und Mitteln zur Hemmung
-der
-Magensäuresekretion
-oder
-zum
-Schutz
-der
-Magenschleimhaut), 07.10.40 (kutane Mittel: nur solche mit entzündungshemmenden Wirkstoffen),
+4.22 07.10.10 (einfache entzündungshemmende Mittel), 07.10.20 (kombinierte entzündungshemmende Mittel ohne Corticosteroide: nur Kombinationen von entzündungshemmenden Mitteln und Mitteln zur Hemmung der Magensäuresekretion oder zum Schutz der Magenschleimhaut), 07.10.40 (kutane Mittel: nur solche mit entzündungshemmenden
+Wirkstoffen),
 5. 57.10.10 (Komplementärmedizin: einfache entzündungshemmende
 Mittel);
 16
@@ -1382,8 +1374,7 @@ a. Die Information der Zielgruppen
 und von deren Eltern/gesetzlicher
 Vertretung über die Verfügbarkeit
 der Impfung und die Empfehlungen
-des BAG und der EKIF nach Ziffer
-1 ist sichergestellt.
+des BAG und der EKIF nach Ziffer 1 ist sichergestellt.
 b. Die Vollständigkeit der Impfung
 wird angestrebt.
 c. Die Leistungen und Pflichten der
@@ -1393,8 +1384,8 @@ d. Datenerhebung, Abrechnung, Informations- und Finanzflüsse sind
 geregelt.
 3. Auf dieser Leistung wird keine Franchise erhoben. Für die Impfung inklusive Impfstoff wird eine pauschale
 Vergütung vereinbart.
-4. Die Kostenübernahme des nonavalenten Impfstoffes ist in Evaluation bis 31.
-Dezember 2022.
+4. Die Kostenübernahme des nonavalenten Impfstoffes ist in Evaluation bis
+31. Dezember 2022.
 
 21
 
@@ -1652,17 +1643,13 @@ In einem Zentrum, das von der
 «European Malignant Hyperthermia
 Group» anerkannt ist.
 
-f.116 Genetische Beratung, Indikations- Bei Patienten und Patientinnen und Angestellung für genetische Unterhörigen ersten Grades von
 113
 114
 115
-116
 
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
-Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6487).
 
 25
 
@@ -1670,21 +1657,20 @@ Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 20
 
 Massnahme
 
-suchungen und Veranlassen der
-dazugehörigen Laboranalysen
-gemäss Analysenliste (AL) bei
-Verdacht auf das Vorliegen einer
-Prädisposition für eine familiäre
-Krebskrankheit
-
 Kranken- und Unfallversicherung
 
 Voraussetzung
 
-Patienten und Patientinnen mit:
-– hereditärem Brust- oder Ovarialkrebssyndrom
-– Polyposis Coli/attenuierter Form der
+f.116 Genetische Beratung, Indikations- Bei Patienten und Patientinnen und Angehörigen ersten Grades von
+stellung für genetische UnterPatienten und Patientinnen mit:
+suchungen und Veranlassen der
+dazugehörigen Laboranalysen
+– hereditärem Brust- oder Ovarialgemäss Analysenliste (AL) bei
+krebssyndrom
+Verdacht auf das Vorliegen einer – Polyposis Coli/attenuierter Form der
+Prädisposition für eine familiäre
 Polyposis Coli
+Krebskrankheit
 – hereditärem Coloncarcinom-Syndrom
 ohne Polyposis (hereditary non polypotic colon cancer HNPCC)
 – Retinoblastom
@@ -1693,7 +1679,6 @@ Durch Fachärzte und Fachärztinnen medizinische Genetik oder Mitglieder des
 Arbeitsgemeinschaft für Klinische Krebsforschung (SAKK), die den Nachweis einer
 fachlichen Zusammenarbeit mit einem
 Facharzt oder einer Fachärztin medizinische Genetik erbringen können.
-
 g.117 Genetische Beratung, Indikations- Bei Familienangehörigen von Personen mit
 symptomatischer nachgewiesener Erkranstellung für genetische Unterkung, die ein Risiko von mindestens
 suchungen und Veranlassen der
@@ -1705,9 +1690,11 @@ variegata oder hereditäre Koproporphyrie)
 schaft mit einer oder mehreren erkrankten Personen vorausgesetzt, so ist dieser
 Verwandtschaftsgrad aufgrund anamnestischer Angaben im medizinisch-biologischen Sinne zu ermitteln.118
 
-117
+116
 
-Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2016, in Kraft seit 1. Aug. 2016
+Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6487).
+117 Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2016, in Kraft seit 1. Aug. 2016
 (AS 2016 2537).
 118 Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015, in Kraft seit 15. Juli 2015
 (AS 2015 2197).
@@ -1808,15 +1795,13 @@ Kontrolluntersuchungen
 Die Versicherung übernimmt bei Mutterschaft die folgenden Kontrolluntersuchungen (Art. 29 Abs. 2 Bst. a KVG125):
 Massnahme
 
-a.
+a. Kontrollen
+1.126 In der normalen Schwangerschaft sieben Untersuchungen
 
 125
 126
 
 28
-
-Kontrollen
-1.126 In der normalen Schwangerschaft sieben Untersuchungen
 
 Voraussetzung
 
@@ -1871,13 +1856,6 @@ Ermessen.
 Nur durch Ärzte oder Ärztinnen mit Fähigkeitsausweis Schwangerschaftsultraschall (SGUM).
 bbis.130
 
-127
-128
-129
-130
-
-131
-
 Ersttrimestertest
 
 Pränatale Abklärung des Risikos von
@@ -1886,17 +1864,18 @@ Bestimmung von PAPP-A und freiem
 ß-HCG im mütterlichen Blut und weiterer
 mütterlicher und fötaler Faktoren.
 Nach einer Information nach Artikel 16
-und der Gewährung des Selbstbestimmungsrechts nach Artikel 18 des Bundesgesetzes vom 8. Oktober 2004131 über
+und der Gewährung des Selbstbestimmungsrechts nach Artikel 18 des Bundes-
+
+127
 
 Fassung gemäss Ziff. I der V des EDI vom 26. Juni 2008, in Kraft seit 1. Aug. 2008
 (AS 2008 3553).
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016
+128 Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5125).
-Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref.
-Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015 (AS 2015 2197). Fassung
+129 Die Dokumente sind einsehbar unter: www.bag.admin.ch/ref.
+130 Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015 (AS 2015 2197). Fassung
 gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016
 (AS 2015 5125).
-SR 810.12
 
 29
 
@@ -1908,6 +1887,7 @@ Kranken- und Unfallversicherung
 
 Voraussetzung
 
+gesetzes vom 8. Oktober 2004131 über
 genetische Untersuchungen beim Menschen (GUMG).
 Anordnung nur durch Ärzte und Ärztinnen
 mit Fähigkeitsausweis Schwangerschaftsultraschall der SGUM und Zusatzzertifizierung für die NackentransparenzMessung.
@@ -1935,11 +1915,12 @@ NIPT mittels Microarray oder Single
 Nucleotide Polymorphism (SNP) von der
 Kostenübernahme durch die Versicherung
 ausgeschlossen.
-Nach einem umfassenden Aufklärungsund Beratungsgespräch nach den Artikeln 14 und 15 GUMG sowie nach Erteilung der schriftlichen Zustimmung durch
-die Schwangere unter Gewährung des
+Nach einem umfassenden Aufklärungsund Beratungsgespräch nach den Artikeln 14 und 15 GUMG sowie nach Ertei-
 
+131
 132
 
+SR 810.12
 Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015 (AS 2015 2197). Fassung gemäss Ziff. I der V des EDI vom 16. Jan. 2019, in Kraft seit 1. März 2019 (AS 2019 439).
 133 Das Dokument ist einsehbar unter: www.bag.admin.ch/ref.
 
@@ -1953,6 +1934,8 @@ Massnahme
 
 Voraussetzung
 
+lung der schriftlichen Zustimmung durch
+die Schwangere unter Gewährung des
 Selbstbestimmungsrechts nach Artikel 18
 GUMG.
 Anordnung nur durch Fachärzte und
@@ -1982,8 +1965,6 @@ oder höher besteht, dass beim Fötus eine Trisomie 21, 18 oder 13 vorliegt;
 des Ultraschallbefundes, der Familienanamnese oder aus einem andern
 Grund ein Risiko von 1:380 oder höher
 besteht, dass beim Fötus eine ausschliesslich genetisch bedingte Erkrankung vorliegt;
-– bei Gefährdung des Fötus durch eine
-Schwangerschaftskomplikation, eine
 
 134
 
@@ -2004,6 +1985,8 @@ Massnahme
 
 Voraussetzung
 
+– bei Gefährdung des Fötus durch eine
+Schwangerschaftskomplikation, eine
 Erkrankung der Mutter oder eine nicht
 genetisch bedingte Erkrankung oder
 Entwicklungsstörung des Fötus.
@@ -2128,9 +2111,7 @@ durchführen.
 In den ersten 10 Tagen nach der Geburt kann die Hebamme oder die
 Organisation der Hebammen zusätzlich zu den Hausbesuchen nach Ziffer 1 höchstens 5 weitere Zweitbesuche am gleichen Tag durchführen.
 Für Hausbesuche, die in den 56 Tagen nach der Geburt zusätzlich zu
-den Hausbesuchen nach den Ziffern 1 und 2 oder die nach den
-56 Tagen nach der Geburt durchgeführt werden sollen, ist eine ärztliche
-Anordnung erforderlich.
+den Hausbesuchen nach den Ziffern 1 und 2 oder die nach den 56 Tagen nach der Geburt durchgeführt werden sollen, ist eine ärztliche Anordnung erforderlich.
 
 2 Die Hebammen oder die Organisationen der Hebammen können gemäss separater
 
@@ -3097,7 +3078,8 @@ Referenzländer sowie aktualisierte Daten mit Angabe der gegenüber der vorherge
 lagen einreichen:
 a.
 
-die von einer zeichnungsberechtigten Person im Ausland, einer Behörde oder einem Verband bestätigten, am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer;
+die von einer zeichnungsberechtigten Person im Ausland, einer Behörde
+oder einem Verband bestätigten, am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer;
 
 b.
 
@@ -3138,8 +3120,7 @@ Krankheit eingesetzt werden.
 2 Die Zulassungsinhaberin muss dem BAG bis zum 15. Februar des Überprüfungs-
 
 jahres das Ergebnis des therapeutischen Quervergleichs mit den am 1. Januar des
-Überprüfungsjahres gültigen Fabrikabgabepreisen und alle für diesen Vergleich
-verwendeten Daten bekannt geben.
+Überprüfungsjahres gültigen Fabrikabgabepreisen und alle für diesen Vergleich verwendeten Daten bekannt geben.
 3 Das BAG berücksichtigt Änderungen der für den therapeutischen Quervergleich
 notwendigen Daten sowie der gültigen Fabrikabgabepreise der Vergleichspräparate
 bis zum 1. Juli des Überprüfungsjahres.
@@ -4006,7 +3987,7 @@ In der AS nicht veröffentlicht. Die Liste kann eingesehen werden unter
 www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife >
 Analysenliste (AL) (AS 2009 1669 3173 6083, 2010 2755 5837, 2011 2669 6487, 2012
 3553 4347 6587, 2013 1925 5329, 2014 1251 3487 4393, 2015 2197 5125, 2016 2537
-4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931, 2020 519 629 1409).
+4639, 2017 3487 7151, 2018 2361 5085, 2019 439 1931, 2020 519 629 1409 4139).
 
 67
 
