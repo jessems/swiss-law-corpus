@@ -4,8 +4,8 @@ sr: "814.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 lang: "en"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20201101-en-pdf-a.pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201201/en/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20201201-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ on the Reduction of Risks relating to
 the Use of Certain Particularly Dangerous
 Substances, Preparations and Articles
 (Chemical Risk Reduction Ordinance, ORRChem)
-of 18 May 2005 (Status as of 1 November 2020)
+of 18 May 2005 (Status as of 1 December 2020)
 
 The Swiss Federal Council,
 on the basis of Articles 2 paragraph 4, 19, 22 paragraph 2, 24, 38, 39 paragraph 2,
@@ -3689,7 +3689,7 @@ Special labelling
 
 1 The packaging of substances and preparations subject to the prohibition specified
 
-in Number 1 must be marked as follows: «Restricted to professional users».
+in Number 1 must be marked as follows: “For professional users only”.
 
 2 This marking must appear in at least two official languages, be clearly legible and
 
@@ -4445,17 +4445,63 @@ of the previous year. The first report must also include the name of the fire-fi
 foam, the name of the manufacturer and available data on the concentration of
 PFOS, by mass, in the fire-fighting foam.
 
+2104
+
+...
+
+3105
+3.1
+
+Fluoroalkylsilanols and their derivatives
+Definitions
+
+1 Fluoroalkylsilanols and their derivatives are substances with the structural element
+
+C6F13(C2H4)Si(OH)n(OX)3–n with 0 ≤ n ≤ 3, where X means any alkyl group.
+2 Spray dispensers are aerosol dispensers, pump sprays und atomisers.
+
+3.2
+
+Prohibitions
+
+1 It is prohibited to supply to the general public organic solvents containing prepara-
+
+tions in spray dispensers containing fluoroalkylsilanols or their derivatives in a
+concentration equal to or greater than 0.0000002 % (2 ppb) by mass.
+2 The prohibition in paragraph 1 also applies to preparations intended to refill spray
+
+dispensers.
+
+3.3
+
+Special labelling
+
+1 Packaging
+
+for preparations subject to the prohibition in Number 4.2 must be
+marked as follows: «For professional users only» and «May cause death if inhaled».
+
+2 This marking must appear in at least two official languages, be clearly legible and
+
+indelible.
+
+104
+105
+
+In force from 1 June 2021 (AS 2019 1495).
+In force since 1 Dec. 2020 (AS 2019 1495).
+
 67
 
 814.81
 
 Protection of the Ecological Balance
 
-Annex 1.17104
+Annex 1.17106
 (Art. 3)
 
 Substances listed in Annex XIV to Regulation (EC)
-No 1907/2006105
+No 1907/2006107
 1
 
 Prohibitions
@@ -4470,11 +4516,11 @@ Exemptions
 
 1 The prohibitions specified in Number 1 do not apply to use:
 
-104
+106
 
 a.
 
-as an intermediate as defined in Article 2 paragraph 2 letter j of the Chemicals Ordinance of 5 June 2015106 (ChemO);
+as an intermediate as defined in Article 2 paragraph 2 letter j of the Chemicals Ordinance of 5 June 2015108 (ChemO);
 
 b.
 
@@ -4518,12 +4564,12 @@ Inserted by No II para. 1 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by No 
 correction of 26 Feb. 2019 (AS 2019 759), No I of the O of 17 April 2019 (AS 2019
 1495) and No I of the FOEN Ordinance of 29 Sept. 2020, in force since 1 Nov. 2020
 (AS 2020 4315).
-105 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
+107 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
 of Chemicals (REACH), establishing a European Chemicals Agency, amending Directive
 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1;
 last amended by Regulation (EU) No 2017/999, OJ L 150, 14.6.2017, p. 7.
-106 SR 813.11
+108 SR 813.11
 
 68
 
@@ -4539,13 +4585,13 @@ in scientific research and development;
 k.
 
 of substances present in preparations below a concentration limit of 0.1 % by
-mass and included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006107;
+mass and included in the list under Number 5 on the basis of Article 57 letters d, e or f of Regulation (EC) No 1907/2006109;
 
 l.
 
 of substances present in preparations below the lowest of the concentration
 limits specified in Annex I number 1.1.2.2 of Regulation (EC)
-No 1272/2008108 which result in the classification of the mixture as dangerous, and not included in the list under Number 5 on the basis of Article 57
+No 1272/2008110 which result in the classification of the mixture as dangerous, and not included in the list under Number 5 on the basis of Article 57
 letters d, e or f of Regulation (EC) No 1907/2006.
 
 2 In addition, a prohibition specified in Number 1 does not apply:
@@ -4582,8 +4628,8 @@ the requirements for the granting of an authorisation in accordance with Article
 
 4bis The Notification Authority may, with the agreement with the assessment authorities of the FOEN, FOPH and SECO, avoid the presentation of certain information as
 specified in Paragraph 4 if appropriate.
-107
-108
+109
+110
 
 See footnote on the title of this Annex.
 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of 16
@@ -4823,11 +4869,11 @@ Uses in the immediate packaging of
 medicinal products
 covered under
 Regulation (EC)
-No 726/2004109,
+No 726/2004111,
 Directive
-2001/82/EC110
+2001/82/EC112
 and/or Directive
-2001/83/EC111
+2001/83/EC113
 
 5.
 
@@ -4918,7 +4964,7 @@ Carcinogenic
 
 -
 
-109
+111
 
 Review
 periods
@@ -4927,11 +4973,11 @@ Regulation (EC) No 726/2004 of the European Parliament and of the Council of
 31 March 2004 laying down Community procedures for the authorisation and supervision
 of medicinal products for human and veterinary use and establishing a European Medicines Agency, OJ L 136, 30.4.2004, p. 1; last amended by Regulation (EU)
 No 1027/2012, OJ L 316, 14.11.2012, p. 38.
-110 Directive 2001/82/EC of the European Parliament and of the Council of 6 November
+112 Directive 2001/82/EC of the European Parliament and of the Council of 6 November
 2001 on the Community code relating to veterinary medicinal products, OJ L 311,
 28.11.2001, p. 1; last amended by Regulation (EC) No 596/2009, OJ L 188, 18.7.2009,
 p. 14.
-111 Directive 2001/83/EC of the European Parliament and of the Council of 6 November
+113 Directive 2001/83/EC of the European Parliament and of the Council of 6 November
 2001 on the Community code relating to medicinal products for human use, OJ L 311,
 28.11.2001, p. 67; last amended by Directive 2017/745, OJ L 117, 5.5.2017, p. 1.
 
@@ -5868,6 +5914,24 @@ uses
 Review
 periods
 
+1bis For substances in entry numbers 4–7, 10–12, 14 and 15, a transitional period also
+applies until 1 May 2021 for the following uses:
+
+a.
+
+manufacture of a replacement part in order to repair a product where the
+substance concerned is or was used in the manufacture of the product and
+the product will not function properly without this replacement part;
+
+b.
+
+repair of a product where the substance concerned is or was used in the
+manufacture of the product and the product can only be repaired by using the
+substance concerned.
+
+2 The FOEN, with the agreement of the FOPH and SECO, shall adapt the provisions
+specified in paragraph 1, taking into account any amendments to Annex XIV to
+Regulation (EC) No 1907/2006114 and the entries in Annex 3 ChemO.
 1ter For substances in entry numbers 32–46, a transitional period also applies until 2
 
 July 2026 for the following uses:
@@ -5885,9 +5949,8 @@ substance concerned.
 
 2 The FOEN, with the agreement of the FOPH and SECO, shall adapt the provisions
 specified in paragraph 1, taking into account any amendments to Annex XIV to
-Regulation (EC) No 1907/2006112 and the entries in Annex 3 ChemO.
-
-112
+Regulation (EC) No 1907/2006115 and the entries in Annex 3 ChemO.
+114
 
 See footnote to the title of this Annex.
 
@@ -5897,7 +5960,7 @@ See footnote to the title of this Annex.
 
 Protection of the Ecological Balance
 
-Annex 1.18113
+Annex 1.18116
 (Art. 3)
 
 Phthalates
@@ -5947,22 +6010,24 @@ minutes duration or intermittent contact over a period of 30 minutes, per day, w
 an article containing phthalate.
 5 For the purposes of Number 5 letter a No 1 and 3, an aircraft means:
 
-113
-114
+115
+116
+117
 
 a.
 
 a civil aircraft produced in accordance with a type certificate issued under
-Regulation (EU) 2018/1139114 or with a design approval issued under the
+Regulation (EU) 2018/1139117 or with a design approval issued under the
 national regulations of a contracting state to the Convention on International
-Civil Aviation of 7 December 1944115 of the International Civil Aviation
+Civil Aviation of 7 December 1944118 of the International Civil Aviation
 Organization (ICAO), or for which a certificate of airworthiness has been
-issued by an ICAO contracting state under Annex 8 to the Convention116;
+issued by an ICAO contracting state under Annex 8 to the Convention119;
 
 b.
 
 a military aircraft.
 
+See footnote to the title of this Annex.
 Inserted by No I of the O of 17 April 2019, in force since 1 June 2019 (AS 2019 1495).
 Regulation (EU) 2018/1139 of the European Parliament and of the Council of 4 July 2018
 on common rules in the field of civil aviation and establishing a European Union Aviation
@@ -5970,8 +6035,8 @@ Safety Agency, and amending Regulations (EC) No 2111/2005, (EC) No 1008/2008,
 (EU) No 996/2010, (EU) No 376/2014 and Directives 2014/30/EU and 2014/53/EU of the
 European Parliament and of the Council, and repealing Regulations (EC) No 552/2004
 and (EC) No 216/2008 of the European Parliament and of the Council and Council Regulation (EEC) No 3922/91, version in accordance with OJ L 212 of 22.8.2018, p. 1.
-115 SR 0.748.0
-116 The list of states can be found on the ICAO website at www.icao.int > About ICAO >
+118 SR 0.748.0
+119 The list of states can be found on the ICAO website at www.icao.int > About ICAO >
 List Member States.
 
 80
@@ -5983,7 +6048,7 @@ Chemical Risk Reduction Ordinance
 6 For the purposes of Number 5 letter a No 2 and 4, a motor vehicle means a
 
 category M, N or O vehicle as defined in Annex II Section A number 1 of Directive
-2007/46/EC117.
+2007/46/EC120.
 
 2
 
@@ -5997,7 +6062,7 @@ applies.
 3
 
 Relationship to the Foodstuffs and Utility Articles Ordinance of
-16 December 2016118 (FUAO)
+16 December 2016121 (FUAO)
 
 For the placing on the market of phthalate-containing consumer articles, toys and
 utility articles for infants and small children, the FUAO applies.
@@ -6008,16 +6073,16 @@ Exemptions
 
 1 Exempted from the prohibition specified in Number 2 paragraph 1 are:
 
-117
-
-118
-119
-
 120
 
 121
-
 122
+
+123
+
+124
+
+125
 
 a.
 
@@ -6026,13 +6091,13 @@ measuring devices for laboratory purposes and parts of such devices;
 b.
 
 the immediate packaging of medicinal products within the scope of
-Regulation (EC) No 726/2004119, Directive 2001/82/EC120 and/or Directive
-2001/83/EC121;
+Regulation (EC) No 726/2004122, Directive 2001/82/EC123 and/or Directive
+2001/83/EC124;
 
 c.
 
 medical devices within the scope of the Medical Devices Ordinance of
-17 October 2011122 and components for such devices;
+17 October 2011125 and components for such devices;
 
 Directive 2007/46/EC of the European Parliament and of the Council of 5 September
 2007 establishing a framework for the approval of motor vehicles and their trailers, and of
@@ -6103,7 +6168,7 @@ Chemical Risk Reduction Ordinance
 Annex 2
 
 Provisions relating to groups of preparations and articles
-Annex 2.1123
+Annex 2.1126
 (Art. 3)
 
 Laundry detergents
@@ -6157,7 +6222,7 @@ Prohibitions
 
 gents containing:
 
-123
+126
 
 a.
 
@@ -6202,8 +6267,8 @@ surfactants for which the level of ultimate biodegradability is less than 60%
 
 h.
 
-surfactants listed in Annex VI to Regulation (EC) No 648/2004 of the European Parliament and of the Council of 31 March 2004124 on detergents:
-Name (IUPAC125
+surfactants listed in Annex VI to Regulation (EC) No 648/2004 of the European Parliament and of the Council of 31 March 2004127 on detergents:
+Name (IUPAC128
 nomenclature)
 
 EINECS or
@@ -6228,7 +6293,7 @@ Special labelling
 
 content is more than 0.2% by mass:
 
-124
+127
 
 a.
 
@@ -6274,7 +6339,7 @@ OJ L 104 of 8.4.2004, p.1, last amended by Commission Regulation (EC) No 907/200
 20 June 2006 (OJ. L 168 of 21.6.2006, p. 5).The texts of the European Union legal documents mentioned in this Annex may be obtained against payment or consulted free of
 charge at the Chemicals Notification Authority, 3003 Bern; they may also be accessed on
 the Internet at www.cheminfo.ch.
-125 International Union of Pure and Applied Chemistry.
+128 International Union of Pure and Applied Chemistry.
 
 84
 
@@ -6337,35 +6402,35 @@ e.
 
 perfumes.
 
-3bis If an INCI designation126 exists, preservation agents are to be indicated accord-
+3bis If an INCI designation129 exists, preservation agents are to be indicated accord-
 
 ingly.
 
 4 If added, as such, at concentrations exceeding 0.01 by weight, allergenic fragrances
 
 that are included in the list of substances in Annex III to Regulation (EC) No
-1223/2009127 in column a with the reference numbers 45, 67, or 69 to 92 shall be
+1223/2009130 in column a with the reference numbers 45, 67, or 69 to 92 shall be
 listed using the nomenclature of that Regulation.
 4bis In the case of laundry detergents, the product name must be indicated as well as
 the manufacturer’s name, address and telephone number. If the laundry detergent is
 imported from an EEA Member State, the name address and telephone number of
 the party responsible for the first placing of the product on the market in the EEA
 may be indicated. This does not apply to imports of dangerous laundry detergents
-within the meaning of Article 3 of the Chemicals Ordinance of 5 June 2015128
+within the meaning of Article 3 of the Chemicals Ordinance of 5 June 2015131
 (ChemO) which are intended for supply to the general public.
 5 Also to be indicated in the case of laundry detergents are the address, e-mail ad-
 
 dress (where available) and telephone number from which the ingredient data sheet
 specified in Number 5 can be obtained.
 
-126
-127
+129
+130
 
 International Nomenclature of Cosmetic Ingredients.
 Regulation (EC) No 1223/2009 of the European Parliament and of the Council of
 30 November 2009 on cosmetic products, OJ L 342, 22.12.2009, p. 59; last amended by
 Regulation (EU) No 358/2014, OJ L 107, 10.4.2014, p. 5.
-128 SR 813.11
+131 SR 813.11
 
 85
 
@@ -6410,7 +6475,7 @@ staff who are bound by professional confidentiality.
 available to them as confidential and use it solely for medical purposes.
 4 The ingredient data sheet must include the following information:
 
-129
+132
 
 86
 
@@ -6435,7 +6500,7 @@ the following mass percentage ranges:
 d.
 
 for each ingredient, the common chemical name or IUPAC name, the CAS
-number and, where available, the INCI129 name and the Swiss or European
+number and, where available, the INCI132 name and the Swiss or European
 Pharmacopoeia name shall be given. Impurities are not considered to be ingredients.
 
 International Nomenclature of Cosmetic Ingredients.
@@ -6455,7 +6520,7 @@ re-exported in their entirety.
 
 2 Number 2 paragraph 1 letters e–h does not apply to surfactants which are active
 
-ingredients of disinfectants approved under the OBP130. In addition, Numbers 4 and
+ingredients of disinfectants approved under the OBP133. In addition, Numbers 4 and
 5 do not apply to such disinfectants.
 3 The prohibition specified in Number 2 paragraph 1 letter g does not apply to the
 
@@ -6507,7 +6572,7 @@ produced for personal use or placed on the market until 7 October 2007 at the la
 produced for personal use or placed on the market if:
 a.
 
-130
+133
 
 evidence has been presented to the FOEN showing that a request for an exemption for the area of use concerned was submitted in an EU member state
 before this date in accordance with the procedure specified in Regulation
@@ -6534,7 +6599,7 @@ relevant authority on the application for approval of an exemption.
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.2131
+Annex 2.2134
 (Art. 3)
 
 Cleaning and deodorising products
@@ -6613,7 +6678,7 @@ Prohibitions
 
 ucts containing:
 
-131
+134
 
 Revised by No I 3 of the O of 15 Dec. 2006 (AS 2007 111), No I of the O of 13 Feb. 2008
 (AS 2008 561), Annex No 2 of the O of 14 Jan. 2009 (AS 2009 401), No I of the FOEN
@@ -6655,8 +6720,8 @@ surfactants for which the level of ultimate biodegradability is less than 60%
 f.
 
 surfactants listed in Annex VI to Regulation (EC) 648/2004 of the European
-Parliament and of the Council of 31 March 2004132 on detergents:
-Name (IUPAC133
+Parliament and of the Council of 31 March 2004135 on detergents:
+Name (IUPAC136
 nomenclature)
 
 EINECS or
@@ -6690,12 +6755,12 @@ Special labelling
 1 In the case of cleaning products, the following ingredients shall be listed if the
 
 content is more than 0.2% by mass:
-132
+135
 
 OJ L 104 of 8.4.2004, p.1, last amended by Regulation (EC) No 551/2009 of the Commission of 25 June 2009 (OJ L 164 of 26.6.2009, p. 3). The texts of the European Union
 legal documents mentioned in this Annex may be obtained against payment or consulted
 free of charge at the Chemicals Notification Authority, 3003 Bern; they may also be accessed on the Internet at www.cheminfo.ch.
-133 International Union of Pure and Applied Chemistry.
+136 International Union of Pure and Applied Chemistry.
 
 90
 
@@ -6806,7 +6871,7 @@ d.
 
 perfumes.
 
-3bis If an INCI designation134 exists, preservation agents are to be indicated accord-
+3bis If an INCI designation137 exists, preservation agents are to be indicated accord-
 
 ingly.
 
@@ -6814,7 +6879,7 @@ ingly.
 
 that are included in the list of substances in Annex III of Regulation (EC) No
 
-134
+137
 
 International Nomenclature of Cosmetic Ingredients.
 
@@ -6824,13 +6889,13 @@ International Nomenclature of Cosmetic Ingredients.
 
 Protection of the Ecological Balance
 
-1223/2009135 in column a with the reference numbers 45, 67, or 69 to 92 shall be
+1223/2009138 in column a with the reference numbers 45, 67, or 69 to 92 shall be
 listed using the nomenclature of that Regulation.
 4bis In the case of cleaning, the product name must be indicated as well as the manufacturer’s name, address and telephone number. If the cleaning product is imported
 from an EEA Member State, the name address and telephone number of the party
 responsible for first placing the product on the market in the EEA may be indicated.
 This does not apply to imports of dangerous cleaning products within the meaning of
-Article 3 of the Chemicals Ordinance of 5 June 2015136 (ChemO), which are intended for supply to the general public.
+Article 3 of the Chemicals Ordinance of 5 June 2015139 (ChemO), which are intended for supply to the general public.
 5 Also to be indicated in the case of cleaning products are the address, e-mail address
 
 (where available) and telephone number from which the ingredient data sheet specified in Number 5 can be obtained.
@@ -6875,12 +6940,12 @@ staff who are bound by professional confidentiality.
 
 available to them as confidential and use it solely for medical purposes.
 
-135
+138
 
 Regulation (EC) No 1223/2009 of the European Council and of the Council of
 30 November 2009 on cosmetic products, OJ L 342, 22.12.2009, p. 59; last amended by
 Regulation (EU) No 358/2014, OJ L 107, 10.4.2014, p. 5.
-136 SR 813.11
+139 SR 813.11
 
 92
 
@@ -6911,7 +6976,7 @@ the following mass percentage ranges:
 d.
 
 for each ingredient, the common chemical name or IUPAC name, the CAS
-number and, where available, the INCI137 name and the Swiss or European
+number and, where available, the INCI140 name and the Swiss or European
 Pharmacopoeia name shall be given. Impurities are not considered to be ingredients.
 
 6
@@ -6935,16 +7000,16 @@ the quantity of the substances used is no greater than is required for the inten
 
 3 Number 2 paragraph 1 letters c–f do not apply to surfactants which are active
 
-ingredients of disinfectants that are approved under the OBP138 or comply with the
-requirements of the Medical Devices Ordinance of 17 October 2001139. In addition,
+ingredients of disinfectants that are approved under the OBP141 or comply with the
+requirements of the Medical Devices Ordinance of 17 October 2001142. In addition,
 Numbers 4 and 5 are not applicable to such disinfectants.
 4 The prohibition specified in Number 2 paragraph 1 letter e does not apply to the
 
 following surfactants listed in Annex V to Regulation (EC) 648/2004:
 
-137
-138
-139
+140
+141
+142
 
 International Nomenclature of Cosmetic Ingredients.
 SR 813.12
@@ -7051,7 +7116,7 @@ per washing cycle does not exceed 2.5g.
 
 Protection of the Ecological Balance
 
-Annex 2.3140
+Annex 2.3143
 (Art. 3)
 
 Solvents
@@ -7104,7 +7169,7 @@ Special labelling
 
 concentration of 0.1% or more by mass and intended for supply to the general public
 
-140
+143
 
 96
 
@@ -7198,7 +7263,7 @@ Exemptions
 1 The prohibition specified in Number 4.1 letter a does not apply to substances stable
 
 in the atmosphere, or preparations containing such substances, which are used in
-surface treatment installations as specified in Annex 2 Number 87 of the Air Pollution Control Ordinance of 16 December 1985141.
+surface treatment installations as specified in Annex 2 Number 87 of the Air Pollution Control Ordinance of 16 December 1985144.
 2 On receipt of a justified request, the FOEN may grant temporary exemptions to the
 prohibitions specified in Number 4.1 for further uses if:
 
@@ -7224,7 +7289,7 @@ Special labelling
 
 1 Containers containing or designed to contain substances which are listed in An-
 
-nex I to Regulation (EU) No 517/2014142 must be labelled with the following information:
+nex I to Regulation (EU) No 517/2014145 must be labelled with the following information:
 a.
 
 the text: «Contains fluorinated greenhouse gases»;
@@ -7252,8 +7317,8 @@ Definitions
 Halogenated solvents are solvents containing in total more than 1% of the following
 substances by weight:
 a.
-141
-142
+144
+145
 
 98
 
@@ -7354,9 +7419,9 @@ Transitional provisions
 
 1 For paints, contact adhesives and paint strippers, labelling as specified in Numbers
 
-1.2, 2.1 and 3.2 of the ORRChem in the version of 7 November 2012143 remains
+1.2, 2.1 and 3.2 of the ORRChem in the version of 7 November 2012146 remains
 permitted until 31 May 2020.
-143
+146
 
 AS 2012 6161
 
@@ -7369,11 +7434,11 @@ Protection of the Ecological Balance
 2 For containers containing substances stable in the atmosphere which are listed in
 
 Annex A to the Kyoto Protocol to the United Nations Framework Convention on
-Climate Change of 11 December 1997144 (Kyoto Protocol), labelling as specified in
+Climate Change of 11 December 1997147 (Kyoto Protocol), labelling as specified in
 Number 4.3 of the ORRChem in the version of 7 November 2012 remains permitted
 until 31 May 2020.
 
-144
+147
 
 100
 
@@ -7383,7 +7448,7 @@ SR 0.814.011
 
 Chemical Risk Reduction Ordinance
 
-Annex 2.4145
+Annex 2.4148
 (Art. 3)
 
 Biocidal products
@@ -7394,7 +7459,7 @@ Wood preservatives
 Definitions
 
 1 Wood preservatives are biocidal products of product type 8 as defined in Annex 10
-to the OBP146.
+to the OBP149.
 2 Tar oils refers in particular to:
 
 a.
@@ -7476,12 +7541,12 @@ b.
 
 in Annex 1 List I or Annex 2 List IA OBP and complies with the requirements specified therein.
 
-145
+148
 
 Revised by No I 6 of the O of 10 Dec. 2010 (AS 2011 113), No II para. 3 of the O of
 7 Nov. 2012 (AS 2012 6161), No II para. 2 of the O of 1 July 2015 (AS 2015 2367), Annex No 2 of the O of 4 Nov. 2015 (AS 2015 4791) and No I of the O of 17 April 2019, in
 force since 1 June 2019 (AS 2019 1495).
-146 SR 813.12
+149 SR 813.12
 
 101
 
@@ -7520,7 +7585,7 @@ and which is used for railway track installations:
 
 of wood which is only finished or repackaged in Switzerland and then re-exported in
 its entirety.
-5 The Notification Authority (Art. 77 of the Chemicals Ordinance of 5 June 2015147)
+5 The Notification Authority (Art. 77 of the Chemicals Ordinance of 5 June 2015150)
 
 may grant exceptions from the prohibition specified in Number 1.2 paragraph 3. It
 shall make its decision with the agreement of the competent assessment authorities
@@ -7556,7 +7621,7 @@ Definitions
 Preservatives also refers to:
 a.
 
-147
+150
 
 102
 
@@ -7645,7 +7710,51 @@ specified in Annex 1.14 apply.
 
 Protection of the Ecological Balance
 
-4bis 148 …
+4bis 151 Biocidal products used to control algae and mosses
+4bis.1 Definitions
+Biocidal products used to control algae and mosses are:
+a.
+
+algaecides for the remedial treatment of construction materials that belong to
+Product Type 2 in accordance with Annex 10 OBP;
+
+b.
+
+products used for preservation of masonry, composite materials or other
+construction materials other than wood by the control of microbiological and
+algal attack that belong to Product Type 10 (construction material preservatives) in accordance with Annex 10 OBP, provided they are used to protect
+against or control algae or mosses.
+
+4bis.2 Prohibitions
+Biocidal products used to control algae and mosses may not be used:
+a.
+
+on roofs and terraces;
+
+b.
+
+on storage sites;
+
+c.
+
+on and along roads, paths and squares;
+
+d.
+
+on embankments and verges along roads and railway lines.
+
+4bis.3 Special labelling
+1 The holders of authorisation under Article 7 paragraph 1 OPB must inform pur-
+
+chasers of biocidal products used to control algae and mosses about the prohibitions
+specified in Number 4bis.2 by means of labelling or in an equivalent written form.
+2 The information in accordance with paragraph 1 must contain the following state-
+
+ment: «Use is prohibited on roofs and terraces, on storage sites, on or along roads,
+paths and squares, and on embankments and verges along roads and railways». It
+must appear in at least two official languages and be clearly visible, legible and
+indelible.
+
 5
 
 Bring-back obligation
@@ -7663,14 +7772,24 @@ development purposes
 
 The prohibitions specified in this Annex do not apply to the placing on the market of
 biocidal products for research and development purposes.
+151
+
+104
+
+In force from 1 Dec. 2020 (AS 2019 1495).
+
+Chemical Risk Reduction Ordinance
 
 7
+
+814.81
 
 Transitional provision
 
 1 The prohibition on use specified in Number 1.2 paragraph 2 does not apply to
 
 wood supplied by 31 December 2001 and used by 31 December 2011.
+
 2 The prohibition on use specified in Number 1.2 paragraph 2 does not apply to
 
 wood treated with wood preservatives that do not meet the requirements specified in
@@ -7720,16 +7839,6 @@ c.
 
 path and road reinforcement structures outside residential areas;
 
-148
-
-104
-
-In force from 1 Dec. 2020 (AS 2019 1495).
-
-Chemical Risk Reduction Ordinance
-
-814.81
-
 d.
 
 utility pole and pylon bases;
@@ -7746,7 +7855,7 @@ issue recommendations for enforcement authorities after consulting the relevant 
 
 Protection of the Ecological Balance
 
-Annex 2.5149
+Annex 2.5152
 (Art. 3)
 
 Plant protection products
@@ -7778,10 +7887,10 @@ in forests and in a 3m-wide strip alongside the stand of trees;
 e.
 
 in surface waters and in a 3m-wide strip alongside surface waters, whereby
-the strip alongside watercourses for which a space for waters has been specified in accordance with Article 41a WPO150 or for which a space for waters
+the strip alongside watercourses for which a space for waters has been specified in accordance with Article 41a WPO153 or for which a space for waters
 has been expressly dispensed with under 41a paragraph 5 WPO is measured
 from the shore line, and in the case of other watercourses and standing waters from the top edge of the bank in accordance with the buffer strip information sheet «Measuring and managing buffers strips correctly»,
-KIP/PIOCH 2009151;
+KIP/PIOCH 2009154;
 
 f.
 
@@ -7804,15 +7913,15 @@ on storage sites;
 
 c.
 
-on or alongside roads, paths and squares;
+on or along roads, paths and squares;
 
 d.
 
-on embankments and verges alongside roads and railways.
+on embankments and verges along roads and railways.
 
 3 The use of plant protection products in groundwater protection zones S2 and S
 
-governed by the Ordinance of 12 May 2010152 on Plant Protection Products.
+governed by the Ordinance of 12 May 2010155 on Plant Protection Products.
 
 h is
 
@@ -7821,15 +7930,15 @@ h is
 u
 
 and Zo, the cantons, taking account of the exemptions specified in Number 1.2
-paragraphs 2, 4 and 5, shall specify restrictions going beyond those listed in para149
+paragraphs 2, 4 and 5, shall specify restrictions going beyond those listed in para152
 
 Revised by No I 3 of the O of 29 June 2011 (AS 2011 3379), No II para. 3 of the O of
 7 Nov. 2012 (AS 2012 6161), Annex 9 No 1 of the Direct Payments Ordinance of 23 Oct.
 2013 (AS 2013 4145) and Annex No 2 of the O of 4 Nov. 2015, in force since 1 Jan. 2016
 (AS 2015 4791).
-150 SR 814.201
-151 The information sheet may be obtained (not in English) from Agridea, 8315 Lindau.
-152 SR 916.161
+153 SR 814.201
+154 The information sheet may be obtained (not in English) from Agridea, 8315 Lindau.
+155 SR 916.161
 
 106
 
@@ -7936,9 +8045,10 @@ of labelling or in an equivalent written form, about the prohibitions specified 
 Number 1.1 paragraph 2.
 3 The labelling specified in paragraph 1 and the information specified in paragraph 2
 
-must include the following details: «Use is prohibited on roofs and terraces, on
-storage sites, on or alongside roads, paths and squares, and on embankments and
-verges alongside roads and railways». It must appear in at least two official languages and be visible, clearly legible and indelible.
+must include the following details: “Use is prohibited on roofs and terraces, on
+storage sites, on or along roads, paths and squares, and on embankments and verges
+along roads and railways”. It must appear in at least two official languages and be
+clearly visible, legible and indelible.
 
 3
 
@@ -7956,7 +8066,7 @@ at an appropriate collection centre.
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.6153
+Annex 2.6156
 (Art. 3)
 
 Fertilisers
@@ -7964,7 +8074,7 @@ Fertilisers
 
 Definitions
 
-1 The terms used in this Annex are defined in the Ordinance of 10 January 2001154
+1 The terms used in this Annex are defined in the Ordinance of 10 January 2001157
 
 on Fertilisers.
 2 Forage areas are meadows and pastures, and vegetated farmland producing crops
@@ -8012,7 +8122,7 @@ Mercury (Hg)
 
 1
 
-153
+156
 
 Revised by Annex of the O of 14 Nov. 2007 (AS 2007 6295), Annex 9 No 1 of the Direct
 Payments Ordinance of 23 Oct. 2013 (AS 2013 4145), Annexe No 2 of the O of
@@ -8020,7 +8130,7 @@ Payments Ordinance of 23 Oct. 2013 (AS 2013 4145), Annexe No 2 of the O of
 4 Dec. 2015 (AS 2015 5699) and Annex No 2 of the O of 31 Oct. 2018, in force since
 1 Jan. 2019 (AS 2018 4205). The correction of 7 May 2019 relates to the French text only
 (AS 2019 1339)
-154 SR 916.171
+157 SR 916.171
 
 109
 
@@ -8301,10 +8411,10 @@ in hedges and copses and in a 3m-wide strip alongside hedges and copses;
 d.
 
 in surface waters and in a 3m-wide strip alongside surface waters, whereby
-the strip alongside watercourses for which a space for waters has been specified in accordance with Article 41a WPO155 or for which a space for waters
+the strip alongside watercourses for which a space for waters has been specified in accordance with Article 41a WPO158 or for which a space for waters
 has been expressly dispensed with under 41a paragraph 5 WPO is measured
 from the shore line, and in the case of other watercourses and standing waters from the top edge of the bank in accordance with the buffer strip information sheet «Measuring and managing buffers strips correctly»,
-KIP/PIOCH 2009156;
+KIP/PIOCH 2009159;
 
 e.
 
@@ -8314,8 +8424,8 @@ in groundwater protection zone S1.
 
 protection zones S2 and Sh.
 
-155
-156
+158
+159
 
 SR 814.201
 The information sheet may be obtained (not in English) from Agridea, 8315 Lindau.
@@ -8384,7 +8494,7 @@ are not supplied if their use could endanger soil fertility.
 
 Chemical Risk Reduction Ordinance
 
-Annex 2.7157
+Annex 2.7160
 (Art. 3)
 
 De-icing products
@@ -8445,7 +8555,7 @@ to be used at airfields and on footpaths that border green areas.
 to be used as brine additives and only:
 a.
 
-157
+160
 
 on motorways, if:
 1. the brine is spread mechanically using brine or pre-wetted salt technology, and
@@ -8504,7 +8614,7 @@ must be used to combat ice and slippery snow.
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.8158
+Annex 2.8161
 (Art. 3)
 
 Paints and varnishes
@@ -8558,7 +8668,7 @@ articles treated with paints or varnishes as specified in letter a.
 
 graph 2 does not apply to:
 
-158
+161
 
 a.
 
@@ -8601,7 +8711,7 @@ treated with such paints and varnishes until 31 July 2006.
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.9159
+Annex 2.9162
 (Art. 3)
 
 Plastics and additives
@@ -8620,17 +8730,17 @@ categories:
 a.
 
 category M, N or O as defined in Annex II, Section A of Directive
-2007/46/EC160;
+2007/46/EC163;
 
 b.
 
 category T, R or S as defined in Annex II, Chapter A of Directive
-2003/37/EC161;
+2003/37/EC164;
 
 c.
 
 categories L1e – L7e as defined in Article 1 paragraphs 2 and 3 of Directive
-2002/24/EC162.
+2002/24/EC165.
 
 2
 
@@ -8643,24 +8753,24 @@ a.
 to manufacture or for the manufacturer to place on the market cadmiumcontaining plastics if the concentration of cadmium is 0.01% or more by
 mass of the plastic material;
 
-159
+162
 
 Revised by No I 3 of the O of 15 Dec. 2005 (AS 2007 111), No I 6 of the O of 10 Dec.
 2010 (AS 2011 113), No II para. 3 of the O of 7 Nov. 2012 (AS 2012 6161), No II para. 2
 of the O of 1 July 2015 (AS 2015 2367), Annex No 3 of the Ordinance on Foodstuffs and
 Utility Articles of 16 Dec. 2016 (AS 2017 283) and No I of the O of 25 Oct. 2017, in
 force since 1 Jan. 2018 (AS 2017 5963).
-160 Directive 2007/46/EC of the European Parliament and of the Council of 5 September
+163 Directive 2007/46/EC of the European Parliament and of the Council of 5 September
 2007 establishing a framework for the approval of motor vehicles and their trailers, and of
 systems, components and separate technical units intended for such vehicles (Framework
 Directive), OJ L 263, 9.10.2007, p. 1; last amended by Regulation (EU) No 65/2012,
 OJ L 28, 31.1.2012, p. 24. The texts of the European Union legal documents mentioned in
 this Annex may be accessed at: http://eur-lex.europa.eu/
-161 Directive 2003/37/EC of the European Parliament and of the Council of 26 May 2003 on
+164 Directive 2003/37/EC of the European Parliament and of the Council of 26 May 2003 on
 type-approval of agricultural or forestry tractors, their trailers and interchangeable towed
 machinery, together with their systems, components and separate technical units and repealing Directive 74/150/EEC, OJ L 171, 9.7.2003, p. 1; last amended by Directive
 2010/62/EU, OJ L 238, 9.9.2010, p. 7.
-162 Directive 2002/24/EC of the European Parliament and of the Council of 18 March 2002
+165 Directive 2002/24/EC of the European Parliament and of the Council of 18 March 2002
 relating to the type-approval of two or three-wheel motor vehicles and repealing Council
 Directive 92/61/EEC, OJ L 124, 9.5.2002, p. 1; last amended by Regulation (EC)
 No 1137/2008, OJ L 311, 21.11.2008, p. 1.
@@ -8728,13 +8838,13 @@ Chemical Risk Reduction Ordinance
 1bis The test and analytical methods for determining the limits specified in Paragraph
 
 1 letters d and e are based on entry 50 of Annex XVII to Regulation (EC)
-No 1907/2006163.
+No 1907/2006166.
 2 For aerosol dispensers used to produce foams, Annex 2.12 applies.
 3 For cadmium-containing plastic packaging, Annex 2.16 Number 4 applies.
 4 For toys and articles for infants and small children that contain polycyclic aromatic
 
 hydrocarbons as specified in paragraph 1 letter d number 2, the Foodstuffs and
-Utility Articles Ordinance of 16 December 2016164 applies.
+Utility Articles Ordinance of 16 December 2016167 applies.
 
 3
 
@@ -8777,7 +8887,7 @@ c.
 emissions of substances stable in the atmosphere are kept as low as possible
 throughout the life cycle of the intended use, in particular during the disposal
 
-163
+166
 
 Regulation (EC) No 1907/2006 of the European Parliament and of the Council of
 18 December 2006 concerning the Registration, Evaluation, Authorisation and Restriction
@@ -8785,7 +8895,7 @@ of Chemicals (REACH), establishing a European Chemicals Agency, amending Directi
 1999/45/EC and repealing Council Regulation (EEC) No 793/93 and Commission Regulation (EC) No 1488/94 as well as Council Directive 76/769/EEC and Commission Directives 91/155/EEC, 93/67/EEC, 93/105/EC and 2000/21/EC, OJ L 396, 30.12.2006, p. 1;
 last amended by Regulation (EU) No 412/2012, OJ L 128, 16.5.2012, p. 1; last amended
 by Regulation (EU) 2015/326, OJ L 58, 3.3.2015, p. 43.
-164 SR 817.02
+167 SR 817.02
 
 121
 
@@ -8865,7 +8975,7 @@ The packaging of a preparation containing methylenediphenyl diisocyanate in a
 concentration of 0.1% or more by mass and intended for supply to the general public
 must contain protective gloves which comply with the requirements specified in
 Article 13 paragraph 2 in conjunction with Article 12 paragraph 2 of the Ordinance
-on Product Safety of 19 May 2010165. This does not apply to packaging for hot melt
+on Product Safety of 19 May 2010168. This does not apply to packaging for hot melt
 adhesives.
 
 5
@@ -8921,7 +9031,7 @@ from 1 January 2010.
 
 placing on the market of tyres and treads for retreading which were manufactured
 before 1 January 2010.
-165
+168
 
 SR 930.111
 
@@ -8941,7 +9051,7 @@ placing on the market of articles which were first placed on the market before
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.10166
+Annex 2.10169
 (Art. 3)
 
 Refrigerants
@@ -8976,20 +9086,20 @@ than as systems.
 7 Medium
 
 temperature cooling is the cooling of foodstuffs or perishable goods
-where the working temperature is not lower than 0 °C or if no freezing occurs.167
+where the working temperature is not lower than 0 °C or if no freezing occurs.170
 
 8 Low temperature cooling is the cooling of foodstuffs or perishable goods where the
-working temperature is not lower than –25 °C.168
+working temperature is not lower than –25 °C.171
 9 Deep cooling is the cooling of foodstuffs or perishable goods where the working
-temperature is lower than –25 °C.169
-10 The cooling capacity of a system is its effective cooling capacity at peak consumption where the system design corresponds to the state of the art.170
+temperature is lower than –25 °C.172
+10 The cooling capacity of a system is its effective cooling capacity at peak consumption where the system design corresponds to the state of the art.173
 
-166
-
-167
-168
 169
+
 170
+171
+172
+173
 
 Revised by No I 6 of the O of 10 Dec. 2010 (AS 2011 113), No II para. 3 of the O of
 7 Nov. 2012 (AS 2012 6161), No II para. 2 of the O of 1 July 2015 (AS 2015 2367) and
@@ -9104,7 +9214,7 @@ warming potential of more than 2100;
 
 e.
 
-ice rinks, except for temporary systems.171
+ice rinks, except for temporary systems.174
 
 4 It is prohibited to place on the market systems for using cold air which are operated
 
@@ -9115,7 +9225,7 @@ a.
 use at least three evaporator units and have a cooling capacity of more than
 80kW; or
 
-b.172 use more than 40 evaporator units.
+b.175 use more than 40 evaporator units.
 5 It is prohibited to place on the market systems featuring an air-cooled condenser
 
 which contain a refrigerant stable in the atmosphere with a global warming potential
@@ -9126,8 +9236,8 @@ potentials specified in Number 2.1 paragraph 3.
 
 which have a cooling capacity of more than 100kW if they:
 
-171
-172
+174
+175
 
 a
 
@@ -9227,7 +9337,7 @@ according to the state of the art, the refrigerant that is stable in the atmosph
 
 d.
 
-state-of-the-art measures have been taken to prevent refrigerant emissions.173
+state-of-the-art measures have been taken to prevent refrigerant emissions.176
 
 5 Existing systems lawfully placed on the market, which require authorisation to
 
@@ -9245,7 +9355,7 @@ b.
 
 the refrigerant has an ozone depletion potential of not more than 0.0005; and
 
-173
+176
 
 128
 
@@ -9281,7 +9391,7 @@ tion specified in Number 2.1 paragraph 3 if:
 a.
 
 according to the state of the art, it would not be possible to comply with the
-standards SN EN 378-1:2017, SN EN 378-2:2017 und SN EN 378-3:2017174
+standards SN EN 378-1:2017, SN EN 378-2:2017 und SN EN 378-3:2017177
 without the use of a refrigerant which is stable in the atmosphere;
 
 b.
@@ -9303,7 +9413,7 @@ Operator and information obligations relating to exemptions
 
 1 A system, which may only be placed on the market if an exemption has been
 
-granted for it as specified in Number 2.2 paragraph 8175, may only be operated if the
+granted for it as specified in Number 2.2 paragraph 8178, may only be operated if the
 operator of this system has first ascertained that this authorisation is available.
 2 Any person who places such a system on the market shall provide the operator of
 
@@ -9318,18 +9428,18 @@ Special labelling for professionals
 a clear indication of the types and quantities of refrigerants used.
 2 For appliances and systems containing or designed to contain refrigerants which
 
-are listed in Annex I to Regulation (EU) No 517/2014176 , the labelling must include the following information:
+are listed in Annex I to Regulation (EU) No 517/2014179 , the labelling must include the following information:
 a.
 
 the text «Contains fluorinated greenhouse gases»;
 
-174
+177
 
 These standards may be viewed free of charge at or obtained for a fee from the
 Schweizerische Normenvereinigung (SNV), Sulzerallee 70, 8404 Winterthur;
 www.snv.ch.
-175 The reference was modified on 1 June 2019 in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
-176 Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April
+178 The reference was modified on 1 June 2019 in application of Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+179 Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April
 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006, version in accordance with OJ L 150 of 20.5.2014, p. 195.
 
 129
@@ -9420,7 +9530,7 @@ Chemical Risk Reduction Ordinance
 2 Provided that it supports the safety of a nuclear power plant or another particularly
 
 complex system, an exemption granted under Annex 2.10 Number 3.2.2 of the
-ORRChem in the version of 1 July 2015177 may be extended if:
+ORRChem in the version of 1 July 2015180 may be extended if:
 a.
 
 for technical, operational or economic reasons, it is not possible to comply
@@ -9430,10 +9540,7 @@ b.
 
 the applicant acquired the volume of refrigerant with regenerated partly halogenated chlorofluorocarbons for possible refilling before 1 January 2015.
 
-3.3
-
-Refilling systems with refrigerants stable in the atmosphere
-
+3.3181 Refilling systems with refrigerants stable in the atmosphere
 The refilling of systems with a filling capacity of 40 tonnes or more of CO2 equivalent with refrigerants that are stable in the atmosphere that have a global warming
 potential of 2500 or more is prohibited.
 
@@ -9479,7 +9586,8 @@ log.
 each intervention or service, the specialist carrying out the work on the
 appliance or system must record the following information in the maintenance log:
 
-177
+180
+181
 
 a.
 
@@ -9497,21 +9605,24 @@ d.
 
 the quantity and type of refrigerant removed;
 
-e.
-
-the quantity and type of refrigerant used for refilling;
 AS 2015 2367
+In force since 1 Jan. 2020 (AS 2019 1495).
 
 131
 
 814.81
-f.
-
-4
 
 Protection of the Ecological Balance
 
+e.
+
+the quantity and type of refrigerant used for refilling;
+
+f.
+
 the name of the company and the specialist's own name and signature.
+
+4
 
 Disposal
 
@@ -9528,6 +9639,7 @@ Principle
 
 stationary system containing more than 3kg of refrigerants must report this to the
 FOEN.
+
 2 The report must contain the following information:
 
 a.
@@ -9553,12 +9665,10 @@ in the case of decommissioning: the person receiving the refrigerant.
 3 Specialist companies shall take appropriate measures to draw their clients’ atten-
 
 tion to the reporting requirements.
-
 4 The FOEN specifies a number for each system and notifies it to the person obliged
 
 to file a report, who has initiated the operation or operates a stationary system with
 more than 3kg of refrigerants.
-
 5 The person obliged to file a report must immediately display the number notified
 
 by the FOEN in a visible, legible and permanent way.
@@ -9601,31 +9711,33 @@ Transitional provisions
 
 the market and import on a private basis do not apply to household refrigerators and
 freezers, dehumidifiers or air conditioners manufactured before 1 January 2005.
-2 If as specified in Number 3.3 in the version of 18 May 2005178, authorisation was
+2 If as specified in Number 3.3 in the version of 18 May 2005182, authorisation was
 granted for the construction of a stationary system with over 3kg of refrigerants
 which are stable in the atmosphere before 1 December 2013, the corresponding
 system may only be constructed until 31 December 2016.
 3 For appliances and systems containing or designed to contain refrigerants stable in
 
 the atmosphere which are listed in Annex A to the Kyoto Protocol to the United
-Nations Framework Convention on Climate Change of 11 December 1997179 (Kyoto
+Nations Framework Convention on Climate Change of 11 December 1997183 (Kyoto
 Protocol), labelling as specified in Number 2.3bis of the ORRChem in the version of
-10 December 2010180 remains permitted until 31 May 2020.
+10 December 2010184 remains permitted until 31 May 2020.
 4 Systems and appliances to which Number 2.2 paragraphs 2–4 and 6 do not apply
 
 because a change in the state of the art means that a substitute now exists may continue to be manufactured and imported for professional or commercial purposes for
 a period of six months and supplied to third parties for a further six-month period.
 5 Until 31 December 2029, the prohibition specified in Number 3.3 does not apply to
 
-the refilling of systems with regenerated refrigerants that are stable in the atmosphere with a global warming potential of 2500 or more.
+the refilling of systems with regenerated refrigerants that are stable in the atmosphere with a global warming potential of 2500 or more.185
 
-178
-179
-180
+182
+183
+184
+185
 
 AS 2005 2917
 SR 0.814.011
 AS 2011 113
+In force since 1 Jan. 2020 (AS 2019 1495).
 
 133
 
@@ -9633,7 +9745,7 @@ AS 2011 113
 
 Protection of the Ecological Balance
 
-Annex 2.11181
+Annex 2.11186
 (Art. 3)
 
 Extinguishing agents
@@ -9692,7 +9804,7 @@ c.
 to the re-import of extinguishing agents for which there is proof that they
 were exported for recycling;
 
-181
+186
 
 134
 
@@ -9756,7 +9868,7 @@ mass exceeding 20 kg must apply to the FOEN for an export licence.
 
 2 The application must contain:
 
-182
+187
 
 a.
 
@@ -9773,7 +9885,7 @@ is to be exported:
 1. the chemical name in accordance with an internationally recognised
 nomenclature,
 2. the customs tariff number in accordance with the annexes to the
-CTA182,
+CTA187,
 3. the name and address of the previous holder,
 4. the intended export quantity in kilogrammes,
 5. confirmation in accordance with paragraph 3 letter b.
@@ -9789,9 +9901,9 @@ Protection of the Ecological Balance
 
 a.
 
-the export is to states that comply with the provisions of the Montreal Protocol of 16 September 1987183 on Substances that Deplete the Ozone Layer
-and the Amendments to the Protocol of 29 June 1990184, 25 November
-1992185, 17 September 1997186 and 3 December 1999187 (Montreal Protocol), as approved by Switzerland; and
+the export is to states that comply with the provisions of the Montreal Protocol of 16 September 1987188 on Substances that Deplete the Ozone Layer
+and the Amendments to the Protocol of 29 June 1990189, 25 November
+1992190, 17 September 1997191 and 3 December 1999192 (Montreal Protocol), as approved by Switzerland; and
 
 b.
 
@@ -9833,11 +9945,11 @@ Recommendations
 The FOEN shall issue recommendations for the enforcement authorities concerning
 the export and appropriate disposal of ozone-depleting extinguishing agents.
 
-183
-184
-185
-186
-187
+188
+189
+190
+191
+192
 
 136
 
@@ -9957,7 +10069,7 @@ Special labelling
 
 1 Extinguishing appliances and systems containing or designed to contain extin-
 
-guishing agents listed in Annex I to Regulation (EU) No 517/2014188 must be labelled by manufacturers with the following information:
+guishing agents listed in Annex I to Regulation (EU) No 517/2014193 must be labelled by manufacturers with the following information:
 a.
 
 the text: «Contains fluorinated greenhouse gases»;
@@ -9983,25 +10095,25 @@ Transitional provision
 
 For extinguishing appliances and systems containing or designed to contain extinguishing agents stable in the atmosphere which are listed in Annex A to the Kyoto
 Protocol to the United Nations Framework Convention on Climate Change of 11
-December 1997189 (Kyoto Protocol), labelling as specified in Number 8 of the
-ORRChem in the version of 10 December 2010190 remains permitted until 31 May
+December 1997194 (Kyoto Protocol), labelling as specified in Number 8 of the
+ORRChem in the version of 10 December 2010195 remains permitted until 31 May
 2020.
 
-188
+193
 
 Regulation (EU) No 517/2014 of the European Parliament and of the Council of 16 April
 2014 on fluorinated greenhouse gases and repealing Regulation (EC) No 842/2006 of the
 European Parliament and of the Council, version in accordance with OJ L 150 of
 20.5.2014, p. 195.
-189 SR 0.814.011
-190 AS 2011 113
+194 SR 0.814.011
+195 AS 2011 113
 
 138
 
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.12191
+Annex 2.12196
 (Art. 3)
 
 Aerosol dispensers
@@ -10065,7 +10177,7 @@ substances stable in the atmosphere (Annex 1.5).
 use aerosol dispensers if they contain:
 a.
 
-191
+196
 
 vinyl chloride; or
 
@@ -10081,7 +10193,7 @@ b.
 Protection of the Ecological Balance
 
 bases or acids in liquid phase, or solvents, and must be labelled as follows in
-accordance with Annex III to Directive 67/548/EEC192 or Annex III to Regulation (EC) No 1272/2008193:
+accordance with Annex III to Directive 67/548/EEC197 or Annex III to Regulation (EC) No 1272/2008198:
 1. R23, R26, or
 2. H330, H331.
 
@@ -10136,13 +10248,13 @@ atmosphere being used are no greater than is required for the intended purpose a
 
 may grant a manufacturer a temporary exemption from the prohibition specified in
 Number 2 paragraph 1 letter b if:
-192
+197
 
 Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations
 and administrative provisions relating to the classification, packaging and labelling of
 dangerous substances, OJ L 196, 16.8.1967, p. 1, last amended by Directive 2009/2/EC,
 OJ L 11, 16.1.2009, p. 6.
-193 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
+198 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; in the version referred to Annex 2,
 No 1, of the Chemicals Ordinance of 5 June 2015 (ChemO).
@@ -10167,7 +10279,7 @@ atmosphere being used are no greater than is required for the intended purpose a
 3 The prohibition on supply to the general public specified in Number 2 paragraph 3
 
 does not apply to aerosol dispensers which are referred to in Article 8 paragraph 1
-letter a of Directive 75/324/EEC194 and which meet the requirements specified
+letter a of Directive 75/324/EEC199 and which meet the requirements specified
 therein.
 
 4
@@ -10176,7 +10288,7 @@ Special labelling
 
 1 Aerosol dispensers as specified in Number 2 paragraph 3 must be labelled as
 
-follows: «For professional users only».
+follows: “For professional users only”.
 2 The labelling must appear in at least two official languages and be visible, clearly
 
 legible and indelible.
@@ -10189,7 +10301,7 @@ Any persons who themselves fill or import aerosol dispensers with substances sta
 in the atmosphere must inform the FOEN, if so requested, of the quantities of the
 various substances used during the past three years; the information must be classified by import, consumption in Switzerland and export, as well as by intended use.
 
-194
+199
 
 Council Directive 75/324/EEC of 20 May 1975 on the approximation of the laws of the
 Member States relating to aerosol dispensers, OJ L 147, 9.6.1975, p. 40; last amended by
@@ -10237,9 +10349,9 @@ legible and indelible.
 Addition to thermal fuels
 
 For the addition of additives to thermal fuels, the requirements specified in Annex 5
-to the Air Pollution Control Ordinance of 16 December 1985195 apply.
+to the Air Pollution Control Ordinance of 16 December 1985200 apply.
 
-195
+200
 
 142
 
@@ -10249,7 +10361,7 @@ SR 814.318.142.1
 
 Chemical Risk Reduction Ordinance
 
-Annex 2.14196
+Annex 2.14201
 (Art. 3)
 
 Capacitors and transformers
@@ -10298,7 +10410,7 @@ Monitoring
 
 1 The inspection bodies specified in Article 26 paragraph 1 of the Ordinance of
 
-7 November 2001197 on Low-Voltage Electrical Installations shall also check, as
+7 November 2001202 on Low-Voltage Electrical Installations shall also check, as
 part of the enforcement responsibilities assigned to them, whether pollutantcontaining capacitors with a total mass in excess of 1kg are being used.
 2 If the inspection bodies suspect or determine that such capacitors are being used,
 
@@ -10312,8 +10424,8 @@ their disposal.
 
 the installation.
 
-196
-197
+201
+202
 
 Revised by No I 6 of the O of 10 Dec. 2010, in force since 1 Feb. 2011 (AS 2011 113).
 SR 734.27
@@ -10324,7 +10436,7 @@ SR 734.27
 
 Protection of the Ecological Balance
 
-Annex 2.15198
+Annex 2.15203
 (Art. 3)
 
 Batteries
@@ -10366,7 +10478,7 @@ uses or for powering any type of electrical vehicle, or other batteries not clas
 portable or automotive batteries.
 6 Appliances are electrical and electronic equipment, as defined in Article 3 letter a
 
-of Directive 2002/96/EC199, which is fully or partly powered by batteries or is capable of being so.
+of Directive 2002/96/EC204, which is fully or partly powered by batteries or is capable of being so.
 
 2
 
@@ -10380,12 +10492,12 @@ market if they contain more than 5 mg mercury per kilogram.
 
 on the market if they contain more than 20 mg cadmium per kilogram.
 
-198
+203
 
 Amended by No I 5 of the O of 10 Dec. 2010 (AS 2011 113). Revised by No II para. 3 of
 the O of 7 Nov. 2012 (AS 2012 6161), No II para. 2 of the O of 1 July 2015 (AS 2015
 2367) and No I of the O of 17 April 2019, in force since 1 June 2019 (AS 2019 1495).
-199 Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003
+204 Directive 2002/96/EC of the European Parliament and of the Council of 27 January 2003
 on waste electrical and electronic equipment, OJ L 37, 13.2.2003, p. 24. The texts of the
 European Union legal documents mentioned in this Annex may be accessed at:
 www.cheminfo.ch
@@ -10430,7 +10542,7 @@ mg mercury, more than 20 mg cadmium, or more than 40 mg lead per kilogram must
 also be marked with the chemical symbol Hg, Cd or Pb for the metal concerned.
 2 The markings required in accordance with paragraph 1 must take the form speci-
 
-fied in Article 21 of Directive 2006/66/EC200.
+fied in Article 21 of Directive 2006/66/EC205.
 3 Manufacturers of automotive batteries and portable rechargeable batteries, and of
 
 vehicles or appliances containing such batteries, must ensure that the automotive and
@@ -10438,7 +10550,7 @@ portable batteries are provided with labelling indicating their capacity in a vi
 clearly legible and indelible form.
 4 Paragraph 3 does not apply to the portable rechargeable batteries specified in
 
-Annex I to Regulation (EU) No 1103/2010201.
+Annex I to Regulation (EU) No 1103/2010206.
 5 The determination of capacity as specified in paragraph 3 and the capacity label
 
 design are governed by Articles 2–4 of Regulation (EU) No 1103/2010.
@@ -10455,13 +10567,13 @@ a.
 batteries must be handed over to a sales point for disposal or disposed of via
 a battery collection scheme or collection point;
 
-200
+205
 
 Directive 2006/66/EC of the European Parliament and of the Council of 6 September
 2006 on batteries and accumulators and waste batteries and accumulators and repealing
 Directive 91/157/EEC, OJ L 266, 26.9.2006, p. 1; last amended by Directive
 2008/103/EC, OJ L 327, 5.12.2008, p. 7.
-201 Commission Regulation (EU) No 1103/2010 of 29 November 2010 establishing, pursuant
+206 Commission Regulation (EU) No 1103/2010 of 29 November 2010 establishing, pursuant
 to Directive 2006/66/EC of the European Parliament and of the Council, rules as regards
 capacity labelling of portable secondary (rechargeable) and automotive batteries and accumulators, OJ L 313, 30.11.2010, p. 3.
 
@@ -10494,7 +10606,7 @@ Consumers must hand over batteries to a trader or manufacturer with a take-back
 obligation or dispose of them via a battery collection scheme or collection point.
 Automotive batteries may also be submitted to disposal companies that are entitled
 to receive batteries on the basis of an authorisation granted under Article 10 of the
-Ordinance of 22 June 2005202 on the Movement of Wastes, provided that these
+Ordinance of 22 June 2005207 on the Movement of Wastes, provided that these
 disposal companies agree to accept them.
 
 5.2
@@ -10543,7 +10655,7 @@ paragraph 1.
 trial batteries and of vehicles and appliances incorporating automotive or industrial
 batteries from liability for the fee if they:
 
-202
+207
 
 146
 
@@ -10803,7 +10915,7 @@ ing more than 5kg placed on the market before 1 January 2012.
 Chemical Risk Reduction Ordinance
 
 814.81
-Annex 2.16203
+Annex 2.16208
 (Art. 3)
 
 Special provisions relating to metals
@@ -10835,11 +10947,11 @@ and cement-containing preparations which contain more than 0.0002%
 soluble chromium(VI) of the total dry mass of the cement must be labelled as follows: «Contains chromium(VI). May produce an allergic reaction».
 
 2 Paragraph 1 does not apply to cement or cement-containing preparations which are
-classified as sensitising in accordance with the criteria specified in Annex I to Regulation (EC) No 1272/2008204 or in Part A of Annex II to Directive 1999/45/EC205 and must
+classified as sensitising in accordance with the criteria specified in Annex I to Regulation (EC) No 1272/2008209 or in Part A of Annex II to Directive 1999/45/EC210 and must
 be labelled with H317 in accordance with Annex III to Regulation (EC) No 1272/2008 or
-with R43 in accordance with Annex III to Directive 67/548/EEC206.
+with R43 in accordance with Annex III to Directive 67/548/EEC211.
 
-203
+208
 
 Revised by No I 3 of the O of 15 Dec. 2006 (AS 2007 111), No I 6 of the O of
 10 Dec. 2010 (AS 2011 113), No II para 3 of the O of 7 Nov. 2012 (AS 2012 6161), No II
@@ -10847,16 +10959,16 @@ para. 2 of the O of 1 July 2015 (AS 2015 2367), No 1 of the FOEN Ordinance of
 27 Oct. 2016 (AS 2016 4051), No I of the O of 25 Oct. 2017 (AS 2017 5963), No I of the
 FOEN Ordinance of 27 Sept. 2018 (AS 2018 3519) and No I of the FOEN Ordinance of
 29 Sept. 2020, in force since 1 Nov. 2020 (AS 2020 4315).
-204 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
+209 Regulation (EC) No 1272/2008 of the European Parliament and of the Council of
 16 December 2008 on classification, labelling and packaging of substances and mixtures,
 amending and repealing Directives 67/548/EEC and 1999/45/EC and amending Regulation (EC) No 1907/2006, OJ L 353, 31.12.2008, p. 1; last amended by Regulation (EU)
 No 618/2012, OJ L 179, 11.7.2012, p. 3.
-205 Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on
+210 Directive 1999/45/EC of the European Parliament and of the Council of 31 May 1999 on
 the approximation of the laws, regulations and administrative provisions of the Member
 States relating to the classification, packaging and labelling of dangerous preparations,
 OJ L 200, 30.7.1999, p. 1; last amended by Regulation (EC) No 1272/2008, OJ L 353,
 31.12.2008, p. 1.
-206 Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations
+211 Council Directive 67/548/EEC of 27 June 1967 on the approximation of laws, regulations
 and administrative provisions relating to the classification, packaging and labelling of
 
 151
@@ -11043,13 +11155,13 @@ varnishes, wood-based materials and electrical and electronic equipment that con
 lead or compounds, Number 4 and Annexes 2.8, 2.17 and 2.18 apply.
 
 3ter.3 Relationship to the Foodstuffs and Utility Articles Ordinance of
-16 December 2016207 (FUAO)
+16 December 2016212 (FUAO)
 For the placing on the market of consumer articles, toys, jewellery and candle wicks
 containing lead or lead compounds, intended for sale to the general public and
 which, or their accessible parts, can be put into the mouth by children under normal
 or reasonably foreseeable conditions of use, the FUAO applies.
 
-207
+212
 
 154
 
@@ -11065,7 +11177,7 @@ Chemical Risk Reduction Ordinance
 a.
 
 crystal glass in accordance with Annex I (crystal glass types 1, 2, 3 and 4)
-under Directive 69/493/ EEC208;
+under Directive 69/493/ EEC213;
 
 b.
 
@@ -11127,7 +11239,7 @@ um(VI).
 to be used for the containment, protection, handling, delivery or presentation of
 goods.
 
-208
+213
 
 Council Directive 69/493/EEC of 15 December 1969 on the approximation of the laws of
 the Member States relating to crystal glass, OJ L 326 of 29.12.1969, p. 36; last amended
@@ -11182,7 +11294,7 @@ exceed 20% by mass, and
 
 grant exemptions for other packaging. It shall take account of decisions made by the
 European Commission in accordance with Article 11 paragraph 3 of European
-Parliament and Council Directive 94/62/EC of 20 December 1994209 on packaging
+Parliament and Council Directive 94/62/EC of 20 December 1994214 on packaging
 and packaging waste, and the state of the art.
 
 5
@@ -11192,16 +11304,16 @@ Heavy metals in vehicles
 Definition
 
 Vehicles are cars and light duty vehicles in accordance with Directive
-2000/53/EC210, covered by the categories M1 or N1 of Annex II A number 1 to
-Directive 2007/46/EC211.
-209
+2000/53/EC215, covered by the categories M1 or N1 of Annex II A number 1 to
+Directive 2007/46/EC216.
+214
 
 OJ L 365 of 31.12.1994, p. 10. The texts of the European Union legal documents mentioned in this Annex may be obtained against payment or consulted free of charge at the
 Chemicals Notification Authority, 3003 Bern; they may also be accessed on the Internet
 at www.cheminfo.ch.
-210 Directive 2000/53/EC of the European Parliament and of the Council of 18 September
+215 Directive 2000/53/EC of the European Parliament and of the Council of 18 September
 2000 on end-of-life vehicles, version in accordance with OJ L 269, 21.10.2000, p. 34.
-211 Directive 2007/46/EC of the European Parliament and of the Council of 5 September
+216 Directive 2007/46/EC of the European Parliament and of the Council of 5 September
 2007 establishing a framework for the approval of motor vehicles and their trailers, and of
 systems, components and separate technical units intended for such vehicles (Framework
 Directive), OJ L 263, 9.10.2007, p. 1; last amended by Commission Regulation (EU)
@@ -11236,7 +11348,7 @@ Exemptions
 a.
 
 the vehicle materials and components listed without an exemption expiry
-date in Annex II to the Directive 2000/53/EC212, subject to the conditions
+date in Annex II to the Directive 2000/53/EC217, subject to the conditions
 stated in this Annex;
 
 b.
@@ -11255,7 +11367,7 @@ which contain materials or components that may be placed on the market in accord
 Special labelling
 
 Vehicle materials and components must be labelled or made identifiable by other
-means in accordance with Annex II to Directive 2000/53/EC213.
+means in accordance with Annex II to Directive 2000/53/EC218.
 
 5.5
 
@@ -11263,7 +11375,7 @@ Adaptation of the exemptions and labelling
 
 1 On receipt of a justified request, with the agreement of the FOPH, the FOEN may
 
-adapt Number 5.3 paragraph 1, Number 5.4 and Number 7 paragraph 2 to the version of Annex II to Directive 2000/53/EC214 in force.
+adapt Number 5.3 paragraph 1, Number 5.4 and Number 7 paragraph 2 to the version of Annex II to Directive 2000/53/EC219 in force.
 2 If the expiry date of an original material or component specified in Annex II to
 
 Directive 2000/53/EC is before 1 August 2006, the provision specified in Number
@@ -11273,13 +11385,13 @@ Directive 2000/53/EC is before 1 August 2006, the provision specified in Number
 
 …
 
-212
+217
 
 Directive 2000/53/EC of the European Parliament and of the Council of 18 September
 2000 on end-of-life vehicles, OJ L 269, 21.10.2000, p. 34; last amended by Directive
 (EU) 2020/363, OJ L 67, 5.11.2020, p. 119.
-213 See footnote to No 5.3 para. 1.
-214 See footnote to No 5.3 para. 1.
+218 See footnote to No 5.3 para. 1.
+219 See footnote to No 5.3 para. 1.
 
 157
 
@@ -11300,7 +11412,7 @@ the first time before 1 September 2016.
 that are placed on the market for the first time before 1 January 2019.
 2 The prohibition specified in Number 5.2 paragraph 1 does not apply to vehicles
 
-and components, if they are listed in Annex II to Directive 2000/53/EC215 and were
+and components, if they are listed in Annex II to Directive 2000/53/EC220 and were
 placed on the market for the first time within the dates specified in this Annex and
 under the conditions specified there.
 3 The prohibition specified in Number 5.2 paragraph 2 does not apply to vehicles
@@ -11309,7 +11421,7 @@ placed on the market for the first time in Switzerland or a Member State of the 
 or EFTA, which contain materials or components that may be placed on the market
 in accordance with Paragraph 2.
 
-215
+220
 
 158
 
@@ -11319,7 +11431,7 @@ See footnote to No 5.3 para. 1.
 
 Chemical Risk Reduction Ordinance
 
-Annex 2.17216
+Annex 2.17221
 (Art. 3)
 
 Wood-based materials
@@ -11382,7 +11494,7 @@ in their entirety.
 
 grant exemptions to the prohibitions specified in Number 2 if:
 
-216
+221
 
 a.
 
@@ -11414,7 +11526,7 @@ The prohibitions specified in Number 2 come into force on 1 August 2006.
 
 Chemical Risk Reduction Ordinance
 
-Annex 2.18217
+Annex 2.18222
 (Art. 3)
 
 Electrical and electronic equipment
@@ -11425,7 +11537,7 @@ Definitions
 1 Electrical
 
 and electronic equipment means equipment as defined in Article 3
-point 1 in conjunction with point 2 of Directive 2011/65/EU218, if it falls within the
+point 1 in conjunction with point 2 of Directive 2011/65/EU223, if it falls within the
 categories listed in Annex I to this Directive. Electrical and electronic equipment
 does not include equipment which is necessary for the protection of the essential
 interests of the security of Switzerland, including arms, munitions and war material
@@ -11458,12 +11570,12 @@ electrical or electronic equipment from another country on the Swiss market.
 facturer or the importer, who makes electrical or electronic equipment available on
 the market.
 
-217
+222
 
 Inserted by No II para. 1 of the O of 7 Nov. 2012 (AS 2012 6161). Revised by No 1 of the
 FOEN Ordinances of 27 Oct. 2016, (AS 2016 4051) and of 29 Sept. 2020, in force since
 1 Nov. 2020 (AS 2020 4315).
-218 Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on
+223 Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on
 the restriction of the use of certain hazardous substances in electrical and electronic
 equipment, OJ L 174, 1.7.2011, p. 88; last amended by Directive (EU) 2017/2102 of the
 European Parliament and of the Council, OJ L 305 of 21.11.2017, p. 8.
@@ -11501,7 +11613,7 @@ Prohibitions
 
 1 It is prohibited to place on the market electrical and electronic equipment, cables or
 
-spare parts if the concentration by mass of the following substances listed in Annex II to Directive 2011/65/EU219 exceeds the specified maximum concentration
+spare parts if the concentration by mass of the following substances listed in Annex II to Directive 2011/65/EU224 exceeds the specified maximum concentration
 value in the homogeneous material:
 No
 
@@ -11543,7 +11655,7 @@ CAS no: 84-69-5
 9.
 10.
 
-219
+224
 
 162
 
@@ -11569,7 +11681,7 @@ Exemptions
 
 The prohibitions specified in Number 2 do not apply to electrical and electronic
 equipment, cables and spare parts which contain substances included in Annexes III
-and IV to Directive 2011/65/EU220 in the applications listed therein.
+and IV to Directive 2011/65/EU225 in the applications listed therein.
 
 4
 4.1
@@ -11583,7 +11695,7 @@ electronic equipment on the market must ensure that it has been designed and man
 
 2 The manufacturer must draw up the required technical documentation; he must
 
-carry out the internal production control procedure in line with module A of Annex II to Decision No 768/2008/EC221 or have it carried out.
+carry out the internal production control procedure in line with module A of Annex II to Decision No 768/2008/EC226 or have it carried out.
 3 Where compliance of electrical or electronic equipment with the requirements
 
 specified in Number 2 has been demonstrated by the procedure referred to in paragraph 2, the manufacturer shall draw up a declaration of conformity in accordance
@@ -11592,7 +11704,7 @@ conformity assessment procedure which is at least as stringent, compliance with 
 requirements of Number 2 may be demonstrated within the context of that procedure. A single technical documentation may be drawn up.
 4 The declaration of conformity shall have the model structure and shall contain the
 
-elements specified in Annex VI to Directive 2011/65/EU222 and shall be updated. It
+elements specified in Annex VI to Directive 2011/65/EU227 and shall be updated. It
 must be written in an official language of Switzerland or in English.
 5 The manufacturer must ensure that procedures are in place to ensure that, with
 
@@ -11600,16 +11712,16 @@ series production, the requirements specified in this Annex are complied with.
 Changes in product design or characteristics and changes in the harmonised standards or in technical specifications by reference to which conformity of the electrical
 or electronic equipment is declared shall be adequately taken into account.
 
-220
+225
 
 Directive 2011/65/EU of the European Parliament and of the Council of 8 June 2011 on
 the restriction of the use of certain hazardous substances in electrical and electronic
 equipment, OJ L 174, 1.7.2011, p. 88; last amended by Commission Delegated Directive
 (EU) 2020/366, OJ L 67, 5.3.2020, p. 129.
-221 Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008
+226 Decision No 768/2008/EC of the European Parliament and of the Council of 9 July 2008
 on a common framework for the marketing of products, and repealing Council Decision
 93/465/EEC, OJ L 218, 13.8.2008, p. 82.
-222 See footnote to No 1 para. 1.
+227 See footnote to No 1 para. 1.
 
 163
 
@@ -11794,7 +11906,7 @@ SECO, shall adapt the provisions of this Annex as follows:
 a.
 
 Number 2 in accordance with amendments of Annex II to Directive
-2011/65/EU223;
+2011/65/EU228;
 
 b.
 
@@ -11811,7 +11923,7 @@ where the standards may be obtained.
 Batteries
 
 For batteries in electrical and electronic equipment, Annex 2.15 applies.
-223
+228
 
 166
 
@@ -11841,8 +11953,8 @@ monitoring and control instruments
 in vitro diagnostic medical devices
 industrial monitoring and control instruments
 equipment not falling within the scope of
-Directive 2002/95/EC224 and which would not comply
-with the requirements of Directive 2011/65/EU225
+Directive 2002/95/EC229 and which would not comply
+with the requirements of Directive 2011/65/EU230
 (Art. 2 para. 2 Directive 2011/65/EU)
 
 22 July 2014
@@ -11890,13 +12002,13 @@ recovered from electrical and electronic equipment placed on the market
 before 1 July 2006 and used in electrical and electronic equipment placed on
 the market before 1 July 2016;
 
-224
+229
 
 Directive 2002/95/EC of the European Parliament and of the Council of 27 January 2003
 on the restriction of the use of certain hazardous substances in electrical and electronic
 equipment, OJ L 37, 13.2.2003, p. 19; last amended by Decision 2011/534/EU, OJ L 234,
 10.9.2011, p. 44; repealed by Directive 2011/65/EU, OJ L 174, 1.7.2011, p. 88.
-225 See footnote to No 1 para. 1.
+230 See footnote to No 1 para. 1.
 
 167
 
