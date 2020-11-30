@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.21"
 title: "Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/123637/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192119/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22241"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ durch Namensaufruf erwahrt die Kirchensynode aufgrund des Antrags Erneuerungswah
 und Berichts des Kirchenrates die Gesamterneuerungswahl der Kirchensynode.
 2 Ein Mitglied, dessen Wahl angefochten ist, hat sich bei der Behandlung der Wahleinsprache in den Ausstand zu begeben.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 1
 
@@ -141,7 +141,7 @@ und deren Reihenfolge zum Beschluss vor.
 3 Den seit der letzten Versammlung verstorbenen Mitgliedern wird
 ein kurzer Nachruf gewidmet.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 3
 
@@ -234,7 +234,7 @@ sen. Im Rathaus in Zürich steht ihnen die Tribüne zur Verfügung.
 des Beifalls oder der Missbilligung. Die Präsidentin oder der Präsident
 der Kirchensynode ist befugt, Zuwiderhandelnde aus dem Versammlungssaal wegzuweisen.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 5
 
@@ -328,7 +328,7 @@ regelt das Verfahren und bestimmt die für die Redaktion des Protokolls zuständ
 gerechnet, gegen dessen Richtigkeit Einwendungen erheben. Das Büro
 entscheidet über solche Einwendungen.9
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 7
 
@@ -428,7 +428,7 @@ Antrag ist der Präsidentin oder dem Präsidenten der Kirchensynode
 unter Angabe der zu behandelnden Themen spätestens 14 Tage vor
 der Versammlung schriftlich einzureichen.6
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 9
 
@@ -516,7 +516,7 @@ auf Nichteintreten oder Rückweisung gestellt werden.
 2 Eintreten ist obligatorisch bei Initiativen gemäss Art. 203 KO, bei
 der Überweisung von Motionen und Postulaten, beim Budget und beim
 Jahresbericht der Landeskirche sowie bei Rechnungen.
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 11
 
@@ -610,7 +610,7 @@ Beratungen nur mit Zustimmung des erstunterzeichnenden Mitglieds
 der Kirchensynode abgeändert werden. Dieses ist berechtigt, eine
 Motion in ein Postulat umzuwandeln.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 13
 
@@ -717,7 +717,7 @@ der Gründe zu verweigern. Über die Stichhaltigkeit der Weigerungsgründe entsc
 Auskunft befriedigt ist oder nicht. Eine weitere Diskussion findet nur
 statt, wenn die Kirchensynode dies beschliesst.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 15
 
@@ -809,7 +809,7 @@ b. Mitgliederzahl
 § 75. 1 Die Mitglieder einer ständigen Kommission dürfen dieser c. Amtszeitbeschränkung
 ununterbrochen während längstens acht Jahren angehören.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 17
 
@@ -904,7 +904,7 @@ synode teil. Über Ausnahmen entscheiden die Kommissionen.
 Beratungen der ständigen Kommissionen erfolgt auf Einladung der
 betreffenden Kommission.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 19
 
@@ -992,7 +992,7 @@ und den beiden Vizepräsidentinnen und Vizepräsidenten der Kirchensynode sowie 
 der Kirchensynode über das betreffende Geschäft der Geheimhaltung.6
 4 Abs. 1–3 gelten sinngemäss für weitere Unterlagen der Kommissionen.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 21
 
@@ -1082,7 +1082,7 @@ die Behandlung des Antrags oder die Abstimmung getrennt erfolgen, Anträgen und
 wenn die Präsidentin, der Präsident oder ein Mitglied der Kirchen- Abstimmungsfragen
 synode dies verlangt und die Versammlung zustimmt.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 23
 
@@ -1168,10 +1168,13 @@ zwei Vizepräsidentinnen oder Vizepräsidenten,
 zwei Sekretärinnen oder Sekretäre,
 vier Stimmenzählerinnen oder Stimmenzähler und zwei Ersatzleute,
 zuerst einzeln die Präsidentin oder den Präsidenten und anschliessend die weiteren Mitglieder des Kirchenrates,
-f. die Mitglieder der Rekurskommission,
+f.
+die Mitglieder der Rekurskommission,
 g. die Mitglieder sowie unter Vorbehalt von § 75 Abs. 2 die Präsidentinnen oder Präsidenten der ständigen Kommissionen,
-h. die Vertretung für die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes sowie zwei Ersatzleute,
-i. die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
+h.11 die Synodalen für die Synode der Evangelisch-reformierten Kirche
+Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
+i.
+die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
 2 Die Kirchensynode wählt überdies die Synodalpredigerin oder den
 Synodalprediger innerhalb oder ausserhalb ihrer Mitte. Für die konstituierende Versammlung bestimmt der Kirchenrat die Synodalpredigerin oder den Synodalprediger.
 a.
@@ -1180,7 +1183,7 @@ c.
 d.
 e.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 25
 
@@ -1256,11 +1259,10 @@ protokoll. Die Wahlzettel werden vom Wahlbüro verschlossen sowie Bekanntgabe
 von der 2. Sekretärin oder vom 2. Sekretär bis zum Eintritt der Rechtskraft aufbewahrt und anschliessend vernichtet.
 2 Mit der Zustimmung der Kirchensynode kann die Auszählung der
 Stimmen auch ausserhalb des Ratssaals erfolgen.
-3 Die Präsidentin oder der Präsident der Kirchensynode gibt die
-Zahl der anwesenden Mitglieder, die Zahl der ausgeteilten und der
-eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Die
-Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und
-der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.
+3 Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl
+der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Sie oder er
+nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten
+haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.11
 4 Übersteigt die Zahl der eingegangenen Wahlzettel jene der anwesenden Mitglieder oder der ausgeteilten Wahlzettel, so ist der Wahlgang nichtig und wird wiederholt.
 
 13. Abschnitt: Revisions- und Schlussbestimmung
@@ -1272,7 +1274,7 @@ zuhanden des Büros einzureichen. Für die Behandlung solche Motionen binnen ein
 § 120. Diese Verordnung ersetzt die Geschäftsordnung der Evan- Aufhebung bisgelisch-reformierten Kirchensynode des Kantons Zürich vom 29. No- herigen Rechts
 vember 2005.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 27
 
@@ -1304,6 +1306,8 @@ seit 1. Juli 2015.
 1. Oktober 2019.
 10 Aufgehoben durch B vom 25. Juni 2019 (OS 74, 484; ABl 2019-06-28). In Kraft
 seit 1. Oktober 2019.
+11 Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit
+1. Dezember 2020.
 2
 
 28
