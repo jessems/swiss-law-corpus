@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "de"
-version: "2020-11-16"
-source: "https://www.lexfind.ch/tolv/192007/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192153/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über wirtschaftliche Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Beiträge für Härtefälle (WMHV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 16.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 12 des Bundesgesetzes vom 25. September 2020 über die
@@ -74,6 +74,8 @@ Ein Betrag von 15 Millionen Franken wird zu diesem Zweck gemäss Artikel
 Werden die Gesuche durch einen beauftragten Dritten bearbeitet, so werden
 die damit verbundenen Kosten über diesen Betrag finanziert.
 2
+Werden die Gesuche durch einen beauftragten Dritten bearbeitet, werden
+die Kosten über den in Absatz 1 vorgesehenen Betrag finanziert.
 
 2
 
@@ -81,8 +83,8 @@ die damit verbundenen Kosten über diesen Betrag finanziert.
 
 COVID-19, Beiträge für Härtefälle – V
 
-Dieser Betrag wird um die Mittel erhöht, die gestützt auf die Bundesverordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der
-Covid-19-Epidemie (COVID-19-Härtefallverordnung) gewährt werden, sofern das SECO die vorliegende Verordnung genehmigt.
+Dieser Betrag wird um die Mittel erhöht, die gestützt auf die Bundesverordnung vom 25. November 2020 über Härtefallmassnahmen für Unternehmen
+in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) gewährt werden, sofern das SECO die vorliegende Verordnung genehmigt.
 3
 
 Art. 3
@@ -94,10 +96,10 @@ Recht.
 2
 Von den Härtefallmassnahmen nach dieser Verordnung ausgeschlossen sind
 Unternehmen,
-a) an deren Kapital Bund, Kantone oder Gemeinden insgesamt zu mehr als
-10 Prozent direkt oder indirekt beteiligt sind;
-b) die im Kanton weder eine Geschäftstätigkeit ausüben, noch Personal
-beschäftigen, noch eigene Räumlichkeiten haben;
+a) an deren Kapital Bund, Kantone oder Gemeinden mit mehr als 12'000
+Einwohnerinnen und Einwohnern insgesamt zu mehr als 10 % direkt
+oder indirekt beteiligt sind;
+b) die im Kanton weder eine Geschäftstätigkeit ausüben noch eigenes Personal beschäftigen;
 c) die bereits eine finanzielle Unterstützung des Staats Freiburg oder des
 Bundes im Sinne von Artikel 10 dieser Verordnung erhalten haben.
 Art. 4
@@ -119,48 +121,47 @@ Das gesuchstellende Unternehmen weist nach, dass es
 a) vor dem 1. März 2020 im Handelsregister eingetragen worden ist oder,
 bei fehlendem Handelsregistereintrag, vor dem 1. März 2020 gegründet
 worden ist;
-b) im Jahr 2019 einen Umsatz von mindestens 50'000 Franken erzielt hat;
-c) seinen Sitz und seine tatsächliche Unternehmensleitung im Kanton
-Freiburg hat und dort seine Geschäftstätigkeit ausübt;
+
 3
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 
+b)
+
+im Durchschnitt der Jahre 2018 und 2019 einen Umsatz von mindestens
+50'000 Franken erzielt hat;
+c) seinen Sitz und seine tatsächliche Unternehmensleitung im Kanton
+Freiburg hat und dort seine Geschäftstätigkeit ausübt;
+d) seine Löhne überwiegend in der Schweiz bezahlt.
+2
 Das Unternehmen verfügt über eine aktive Unternehmensidentifikationsnummer (UID);
 3
 Nahm das Unternehmen die Geschäftstätigkeit auf den 1. Januar 2020 oder
-später auf oder wurde es 2019 gegründet und ist darum das Geschäftsjahr
-überlang, so gilt als Umsatz nach Absatz 1 Buchstabe b der Umsatz, der zwischen dem 1. Januar 2019 und dem 29. Februar 2020 erzielt wurde und auf
-12 Monate berechnet wird.
-2
-
+später auf oder wurde es 2019 oder 2018 gegründet und sind darum die Geschäftsjahre 2019 oder 2018 überlang, so gilt als durchschnittlicher Umsatz
+nach Absatz 1 Bst. b der Umsatz, der zwischen dem 1. Januar 2018 und dem
+29. Februar 2020 erzielt wurde, berechnet auf 12 Monate.
 Art. 6
 Vermögens- und Kapitalsituation
 1
 Das gesuchstellende Unternehmen belegt, dass es
-a) vor Beginn der COVID-19-Krise profitabel oder überlebensfähig war;
-b) die zumutbaren Selbsthilfe- bzw. Selbstfinanzierungsmassnahmen ergriffen hat;
-c) keinen COVID-Beitrag des Staats oder des Bundes mit Ausnahme der
-Massnahmen nach Artikel 10 Abs. 2 bezogen hat.
+a) profitabel oder überlebensfähig ist;
+b) die Massnahmen, die zum Schutz seiner Liquidität und seiner Kapitalbasis nötig sind, ergriffen hat;
+c) keinen Anspruch auf branchenspezifische Covid-19-Finanzhilfen des
+Bundes in den Bereichen Kultur, Sport, öffentlicher Verkehr oder Medien hat und keine anderen Covid-19-Beiträge des Staats Freiburg mit
+Ausnahme der Massnahmen nach Artikel 10 Abs. 2 bezogen hat.
 Art. 7
 Überlebensfähigkeit und Profitabilität
 1
 Als profitabel oder überlebensfähig gemäss Artikel 6 Abs. 1 Bst. a gilt ein
 Unternehmen, das nachweist, dass es
-a) zum Zeitpunkt der Gesuchstellung nicht überschuldet ist und zwischen
-dem 1. Januar 2019 und der Einreichung des Gesuchs nicht überschuldet war;
+a) zwischen dem 1. Januar 2019 und dem 31. Dezember 2019 nicht überschuldet war;
 b) sich zum Zeitpunkt der Einreichung des Gesuchs nicht in einem
-Konkurs- oder Nachlassverfahren oder in Liquidation befindet;
-c) am 15. März 2020 keine Rückstände bei der Bezahlung von Steuerschulden gegenüber Bund, Kanton oder Gemeinden oder Rückstände
-bei der Bezahlung der Sozialabgaben hatte;
-d) über eine mittelfristige Finanzplanung verfügt, die glaubhaft aufzeigt,
-dass die Finanzierung des Unternehmens mit der Härtefallmassnahme
-für die Dauer der Finanzplanung gesichert werden kann.
-2
-Die Bedingungen nach Absatz 1 gelten alternativ oder kumulativ je nach
-Rechtsform des gesuchstellenden Unternehmens und den dafür geltenden Bestimmungen des Bundesgesetzes vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht).
+Konkursverfahren oder in Liquidation befindet;
+c) sich am 15. März 2020 nicht in einem Betreibungsverfahren für Sozialversicherungsbeiträge befand;
+d) über einen Nachweis der Überlebensfähigkeit verfügt, der glaubhaft
+aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme gesichert werden kann.
 
 4
 
@@ -168,28 +169,30 @@ Rechtsform des gesuchstellenden Unternehmens und den dafür geltenden Bestimmung
 
 COVID-19, Beiträge für Härtefälle – V
 
-Art. 8
-Selbsthilfe- bzw. Selbstfinanzierungsmassnahmen
-1
-Zumutbare Selbsthilfe- bzw. Selbstfinanzierungsmassnahmen gemäss Artikel 6 Abs. 1 Bst. b hat das Unternehmen getroffen, wenn es nachweist, dass
-es:
-a) die Massnahmen getroffen hat, die zum Schutz der Liquidität und der
-Kapitalbasis des Unternehmens nötig sind;
-b) einen allfälligen COVID-19-Kredit des Bundes in der Form einer Kontokorrentlimite vollständig ausgeschöpft hat.
+Die Bedingungen nach Absatz 1 gelten alternativ oder kumulativ je nach
+Rechtsform des gesuchstellenden Unternehmens und den dafür geltenden Bestimmungen des Bundesgesetzes vom 30. März 1911 betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht).
 2
-Das Unternehmen muss bestätigen, dass es die gestützt auf diese Verordnung erhaltene finanzielle Unterstützung zum eigenen Gebrauch nutzt.
+
+Art. 8
+
+…
+
 Art. 9
 Einschränkung der Verwendung
 1
 Das gesuchstellende Unternehmen belegt, dass es
-a) keine Dividenden oder Tantiemen ausschüttet:
+a) keine Dividenden oder Tantiemen ausschüttet oder Kapitaleinlagen
+rückerstattet und keine Darlehen an seine Eigentümer vergibt:
 1.
-während mindestens fünf Jahren nach Erhalt eines A-fonds-perduBeitrags;
+während fünf Jahren nach Erhalt eines nicht rückzahlbaren Beitrags oder bis zu dessen freiwilliger Rückzahlung an den Kanton;
 2.
 während der gesamten Laufzeit des Darlehens, der Bürgschaft
 oder der Garantie;
-b) die gestützt auf diese Verordnung erhaltene finanzielle Unterstützung
-zum eigenen Gebrauch nutzt.
+b) …
+c) die ihm gewährten Mittel nicht an eine mit ihm direkt oder indirekt verbundene Gruppengesellschaft, die ihren Sitz nicht in der Schweiz hat,
+überträgt; zulässig ist jedoch insbesondere das Erfüllen vorbestehender
+ordentlicher Zins- und Amortisationszahlungspflichten innerhalb einer
+Gruppenstruktur.
 Art. 10
 Verbot der Kumulierung von Subventionen
 1
@@ -198,7 +201,7 @@ oder mehrere finanzielle Unterstützungen der Behörden zur Abfederung der
 Auswirkungen der Pandemie in den Bereichen Kultur, Sport, öffentlicher
 Verkehr oder Medien bezogen hat.
 2
-Das Verbot der Kumulierung von Subventionen gilt nicht für:
+Das Verbot der Kumulierung von Subventionen gilt nicht für
 a) die ordentlichen finanziellen Unterstützungen für Unternehmen, die unabhängig von der COVID-19-Krise insbesondere im Bereich der Regionalpolitik, der Wirtschaftsförderung und der Energie gewährt werden;
 b) die Kurzarbeitsentschädigung, die Erwerbsausfallentschädigung und die
 kantonalen Ergänzungsbeiträge gemäss Gesetz vom 14. Oktober 2020
@@ -226,16 +229,15 @@ Härtefall anerkannt, wird der entsprechende Beitrag vom Härtefallbeitrag abgez
 Art. 11
 Umsatzrückgang
 1
-Das Unternehmen belegt, dass sein Jahresumsatz 2020 infolge von behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie
-40 % oder mehr unter dem durchschnittlichen Jahresumsatz der Jahre 2018
+Das Unternehmen belegt, dass sein Jahresumsatz 2020 im Zusammenhang
+mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19Epidemie unter 60 % des durchschnittlichen Jahresumsatzes der Jahre 2018
 und 2019 liegt.
 2
-Der für die Berechnung des Umsatzrückgangs verwendete Umsatz 2020 berechnet sich aus dem Wert der verkauften Waren und der erbrachten Dienstleistungen zuzüglich der Kurzarbeitsentschädigung, des COVID-19Erwerbsersatzes und der kantonalen Ergänzungsbeiträge gestützt auf das
-MUSG-COVID-19, die für das Jahr 2020 bezogen wurden.
+…
 3
-Bei Unternehmen, die nach dem 31. Dezember 2017 gegründet wurden,
-wird der Umsatz 2019 gemäss Artikel 5 Abs. 3 dieser Verordnung berechnet
-und gilt als durchschnittlicher Umsatz für die Jahre 2018 und 2019.
+Für Unternehmen, die nach dem 31. Dezember 2017 gegründet worden
+sind, gilt der nach Artikel 5 Abs. 3 berechnete Umsatz als durchschnittlicher
+Jahresumsatz 2018 und 2019.
 3 Berechnung, Höchstbetrag und Dauer der finanziellen Unterstützung
 Art. 12
 Grundsatz
@@ -246,6 +248,11 @@ wirtschaftlichen Berechtigten berücksichtigt.
 2
 Die Vermögenssituation eines wirtschaftlich Berechtigten wird berücksichtigt, sobald seine Beteiligung am Kapital der Gesellschaft mindestens einen
 Drittel erreicht.
+Art. 13
+Finanzierung der Fixkosten
+1
+Der Härtefallbeitrag besteht in der Übernahme eines Teils der Fixkosten des
+Unternehmens zu einem prozentualen Anteil, der höchstens der Umsatzeinbusse entspricht.
 
 6
 
@@ -253,12 +260,6 @@ Drittel erreicht.
 
 COVID-19, Beiträge für Härtefälle – V
 
-Art. 13
-Finanzierung der Fixkosten
-1
-Der Härtefallbeitrag besteht in der Übernahme eines Teils der Fixkosten des
-Unternehmens zu einem prozentualen Anteil, der höchstens der Umsatzeinbusse entspricht.
-2
 Die berücksichtigten Fixkosten beinhalten:
 a) Die vom Unternehmen bezahlten Löhne nach Abzug der Kurzarbeitsentschädigung, der COVID-19-Erwerbsausfallentschädigung und der
 kantonalen Ergänzungsbeiträge nach MUSG;
@@ -270,6 +271,8 @@ die bereits im Rahmen einer Massnahme zur Abfederung der Auswirkungen der Corona
 des Staats und vom Vermieter erlassene Mietzinsen nach WMMVCOVID-19 und Beiträge nach BMSV-COVID-19).
 3
 Berücksichtigt werden die Kosten des Zeitraums, für den die finanzielle Unterstützung beantragt wird.
+2
+
 Art. 14
 
 Berücksichtigung der Vermögens- und Kapitalsituation des Unternehmens und seiner wichtigsten wirtschaftlich Berechtigten
@@ -290,6 +293,11 @@ Die Kürzung des Beitrags aufgrund des Vermögens erfolgt je hälftig auf den
 Beitrag für 2020 und den Beitrag für 2021.
 5
 Falls die nachweislich vorhandenen stillen Reserven den berechneten Beitrag übersteigen, wird der Beitrag in Form eines zinslosen Darlehens oder einer Bürgschaft gewährt.
+6
+Falls die steuerliche Situation der wichtigsten wirtschaftlich Berechtigten,
+die mehr als einen Drittel der Vermögenswerte der Gesellschaft halten, eine
+Finanzkraft belegt, die über dem berechneten Beitrag liegt, wird der Beitrag
+in Form eines zinslosen Darlehens oder einer Bürgschaft gewährt.
 
 7
 
@@ -297,18 +305,13 @@ Falls die nachweislich vorhandenen stillen Reserven den berechneten Beitrag übe
 
 COVID-19, Beiträge für Härtefälle – V
 
-Falls die steuerliche Situation der wichtigsten wirtschaftlich Berechtigten,
-die mehr als einen Drittel der Vermögenswerte der Gesellschaft halten, eine
-Finanzkraft belegt, die über dem berechneten Beitrag liegt, wird der Beitrag
-in Form eines zinslosen Darlehens oder einer Bürgschaft gewährt.
-6
-
 Art. 15
 Höchstbetrag
 1
 Der Beitrag beläuft sich pro Unternehmen unabhängig von seiner Form gemäss Artikel 1 Abs. 2 auf höchstens 10 % des durchschnittlichen Umsatzes
-gemäss Artikel 10, höchstens jedoch auf 500'000 Franken für die gesamte
-Dauer gemäss Artikel 16.
+der Jahre 2018 und 2019, höchstens jedoch auf 500'000 Franken für die gesamte Dauer gemäss Artikel 16.
+2
+Er kann in mehreren Etappen zugesichert und ausgezahlt werden.
 Art. 16
 Dauer
 1
@@ -329,13 +332,18 @@ Website www.promfr.ch zur Verfügung gestellt wird, ist dieses vorzuziehen.
 Sie legen ihrem Gesuch die folgenden Unterlagen bei:
 a) die Jahresabschlüsse, das heisst mindestens ihre Bilanz und ihre Erfolgsrechnung für die Jahre 2018 und 2019;
 b) den Beleg ihres Umsatzes 2020 beziehungsweise für die drei ersten
-Quartale 2020 falls das Gesuch bis am 31. Dezember 2020 eingereicht
+Quartale 2020 falls das Gesuch bis am 31. Januar 2021 eingereicht
 wird;
 c) den Beleg ihrer Personalkosten für den Zeitraum, für den das Gesuch
 gestellt wird;
 d) die Abrechnung der bezogenen Kurzarbeitsentschädigung, der Erwerbsausfallentschädigung, der kantonalen Ergänzungsbeiträge nach MUSG
 und gegebenenfalls der Beiträge gemäss WMMV und BMSV im Zeitraum, für den das Gesuch gestellt wird;
-e) die Bestätigung, dass das Unternehmen regelmässig die von ihm geschuldeten und im Namen der Angestellten zu bezahlenden Sozialversicherungsbeiträge gezahlt hat;
+e) die Bestätigung, dass sich das Unternehmen am 15. März 2020 nicht in
+einem Betreibungsverfahren für Sozialversicherungsbeiträge befand;
+f)
+die Bestätigung, dass das Unternehmen bei den Steuern auf dem aktuellen Stand ist, insbesondere was die Einhaltung der Frist für die Abgabe
+der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern seiner Angestellten betrifft;
+g) einen aktueller Betreibungsregisterauszug;
 
 8
 
@@ -343,12 +351,11 @@ e) die Bestätigung, dass das Unternehmen regelmässig die von ihm geschuldeten 
 
 COVID-19, Beiträge für Härtefälle – V
 
-f)
+h)
 
-die Bestätigung, dass das Unternehmen bei den Steuern auf dem aktuellen Stand ist, insbesondere was die Einhaltung der Frist für die Abgabe
-der Steuererklärung, die Steuerzahlungen und das Inkasso der Quellensteuern seiner Angestellten betrifft;
-g) einen aktueller Betreibungsregisterauszug;
-h) eine mittelfristige Finanzplanung, die glaubhaft aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme für die Dauer der Finanzplanung gesichert werden kann.
+eine mittelfristige Finanzplanung, die glaubhaft aufzeigt, dass die Finanzierung des Unternehmens mit der Härtefallmassnahme für die Dauer der Finanzplanung gesichert werden kann;
+i)
+die Steuerveranlagung der wirtschaftlich Berechtigten, deren Beteiligung am Kapital der Gesellschaft im Sinne von Artikel 12 Abs. 2 mindestens einen Drittel erreicht.
 3
 Bei Erneuerung des Gesuchs müssen nur die Belege nach Absatz 2 Bst. b, c
 und d erneut eingereicht werden.
@@ -381,24 +388,24 @@ c) 30. April 2021 für das erste Quartal 2021;
 2
 Ein Erstgesuch im Sinne von Artikel 17 Abs. 1 kann für jeden Zeitraum
 nach vorangehendem Absatz eingereicht werden.
-
+Art. 19
+Entscheid- und Finanzkompetenzen
+1
+Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
 9
 
 821.40.63
 
 COVID-19, Beiträge für Härtefälle – V
 
-Art. 19
-Entscheid- und Finanzkompetenzen
-1
-Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
-2
 Die Volkswirtschaftsdirektion beziehungsweise der Staatsrat erlässt einen
 Entscheid über das Gesuch.
 3
 Für die Gewährung der Beiträge im Sinne dieser Verordnung werden die Finanzkompetenzen wie folgt festgelegt:
 a) bis 100'000 Franken ist die Volkswirtschaftsdirektion zuständig;
 b) für höhere Beträge ist der Staatsrat zuständig.
+2
+
 5
 
 Verschiedenes
@@ -435,6 +442,7 @@ Die gemäss Absatz 1 gesammelten Daten können an andere öffentliche
 Dienststellen zur Ausübung ihrer gesetzlichen Aufgaben weitergegeben werden, falls eine Gesetzesbestimmung ihnen die Verwendung dieser Daten erlaubt. Kontrollen werden vorgenommen.
 3
 Das Amt ist für die Bearbeitung der Daten zuständig. Es kann diese Aufgabe einem verwaltungsexternen Dritten übertragen.
+
 10
 
 821.40.63
@@ -443,6 +451,11 @@ COVID-19, Beiträge für Härtefälle – V
 
 Die Datenbearbeitung durch das Amt oder durch einen beauftragten Dritten
 untersteht der Gesetzgebung über den Datenschutz, die namentlich die Verwendung und Aufbewahrung von Daten, die technischen und organisatorischen Massnahmen, die Weitergabe und das Hosting von Daten regelt.
+5
+Der Entscheid über die Gewährung eines Härtefallbeitrags sieht vor, dass
+der Kanton bei anderen Amtsstellen von Bund und Kantonen Daten zum
+betreffenden Unternehmen einholen oder diesen Amtsstellen Daten zu dem
+Unternehmen bekannt geben kann, soweit dies für die Beurteilung der Gesuche, die Bewirtschaftung der Unterstützungen und die Missbrauchsbekämpfung nötig ist.
 4
 
 Art. 24
@@ -474,29 +487,348 @@ COVID-19, Beiträge für Härtefälle – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Berührtes Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 3
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, c)
+Art. 7 Abs. 1, a)
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 8
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, a), 1.
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 17 Abs. 2, b)
+Art. 17 Abs. 2, e)
+Art. 17 Abs. 2, h)
+Art. 17 Abs. 2, i)
+Art. 23 Abs. 5
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
 2020_148
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+
+Inkrafttreten
+16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
+2020_148
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 2
+Art. 2 Abs. 3
+Art. 3 Abs. 2, a)
+Art. 3 Abs. 2, b)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 3
+Art. 6 Abs. 1, a)
+Art. 6 Abs. 1, b)
+Art. 6 Abs. 1, c)
+Art. 7 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Beschluss
 16.11.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 12
 
-Inkrafttreten Quelle (ASF seit 2002)
-16.11.2020
-2020_148
+821.40.63
+
+COVID-19, Beiträge für Härtefälle – V
+Berührtes Element
+Art. 7 Abs. 1, b)
+Art. 7 Abs. 1, c)
+Art. 7 Abs. 1, d)
+Art. 8
+Art. 9 Abs. 1, a)
+Art. 9 Abs. 1, a), 1.
+Art. 9 Abs. 1, b)
+Art. 9 Abs. 1, c)
+Art. 10 Abs. 2
+Art. 11 Abs. 1
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 15 Abs. 1
+Art. 15 Abs. 2
+Art. 17 Abs. 2, b)
+Art. 17 Abs. 2, e)
+Art. 17 Abs. 2, h)
+Art. 17 Abs. 2, i)
+Art. 23 Abs. 5
+
+Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+
+Beschluss
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+13
+
+Inkrafttreten
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Quelle (ASF seit 2002)
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
+2020_170
