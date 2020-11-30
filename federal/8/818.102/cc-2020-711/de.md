@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Bundesgesetz vom 25. September 2020 über die gesetzlichen Grundlagen für Verordnungen des Bundesrates zur Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz)"
 lang: "de"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201101/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201101-de-xml-1.xml"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz<br>über die gesetzlichen Grundlagen <br>für Verordnungen des Bund
 
 (Covid-19-Gesetz)
 
-vom 25. September 2020 (Stand am 1. November 2020)
+vom 25. September 2020 (Stand am 1. Dezember 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -217,16 +217,27 @@ Der Bundesrat kann zur Überbrückung von Liquiditätsengpässen vorsehen, dass 
 Der Bundesrat kann vom Arbeitslosenversicherungsgesetz vom 25. Juni 1982[^15] (AVIG) abweichende Bestimmungen erlassen über:
 
 - a. den Anspruch und die Auszahlung der Kurzarbeitsentschädigung für Berufsbildnerinnen und Berufsbildner, die sich um Lernende kümmern;
-- b. die Nichtberücksichtigung der Abrechnungsperioden, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) im Zeitraum zwischen dem 1. März 2020 und dem 31. August 2020 überschritten hat;
+- b.[^16] die Nichtberücksichtigung der Abrechnungsperioden ab dem 1. März 2020, für die der Arbeitsausfall 85 Prozent der betrieblichen Arbeitszeit (Art. 35 Abs. 1<sup>bis</sup> AVIG) überschritten hat;
 - c. die Verlängerung der Rahmenfrist für den Leistungsbezug und für die Beitragszeit für Versicherte, die zwischen dem 1. März 2020 und dem 31. August 2020 Anspruch auf maximal 120 zusätzliche Taggelder gehabt haben;
 - d. den Ablauf des Verfahrens zur Voranmeldung von Kurzarbeit und zur Ausrichtung der Kurzarbeitsentschädigung sowie die Form von deren Auszahlung;
-- e. Anspruch und Auszahlung von Kurzarbeitsentschädigung für Mitarbeiterinnen und Mitarbeiter auf Abruf in unbefristeten Arbeitsverhältnissen.
+- e. Anspruch und Auszahlung von Kurzarbeitsentschädigung für Mitarbeiterinnen und Mitarbeiter auf Abruf in unbefristeten Arbeitsverhältnissen;
+- f.[^17] ...
+- g.[^18] die Karenzzeit nach Artikel 32 Absatz 2 AVIG.
 
-###### Art. 17a[^16]
+###### Art. 17a[^19] Bemessung der Kurzarbeitsentschädigung bei tiefen Einkommen
 
-###### Art. 17b[^17] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
+In Abweichung des AVIG[^20] bemisst sich die Kurzarbeitsentschädigung wie folgt:
 
-<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^18] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
+- a.
+  bei einem monatlichen Einkommen für ein Vollzeitpensum:
+  - 1. bis zu 3470 Franken beträgt die Kurzarbeitsentschädigung 100 Prozent des anrechenbaren Verdienstausfalls,
+  - 2. zwischen 3470 und 4340 Franken beträgt die Kurzarbeitsentschädigung 3470 Franken bei einem vollständigen Verdienstausfall, teilweise Verdienstausfälle werden anteilig berechnet,
+  - 3. ab 4340 Franken ist Artikel 34 Absatz 1 AVIG unverändert anwendbar;
+- b. bei einem Teilzeitpensum werden das Einkommen und der Mindestbetrag für die Kurzarbeitsentschädigung gemäss Buchstabe a im Verhältnis zum Arbeitspensum berechnet.
+
+###### Art. 17b[^21] Voranmeldung, Dauer und rückwirkende Gewährung der Kurzarbeit
+
+<sup>1</sup> In Abweichung von Artikel 36 Absatz 1 AVIG[^22] ist keine Voranmeldefrist für Kurzarbeit einzuhalten. Die Voranmeldung ist zu erneuern, wenn die Kurzarbeit länger als sechs Monate dauert. Ab dem 1. Juli 2021 darf Kurzarbeit mit einer Dauer von mehr als drei Monaten längstens bis zum 31. Dezember 2021 bewilligt werden. Für rückwirkende Anpassungen einer bestehenden Voranmeldung ist ein entsprechendes Gesuch bis am 30. April 2021 bei der kantonalen Amtsstelle einzureichen.
 
 <sup>2</sup> und <sup>3</sup> ...
 
@@ -242,7 +253,7 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 
 ###### Art. 20 Änderung eines anderen Erlasses
 
-...[^19]
+...[^23]
 
 ###### Art. 21 Referendum, Inkrafttreten und Geltungsdauer
 
@@ -271,7 +282,11 @@ Der Bundesrat regelt den Vollzug der Massnahmen nach diesem Gesetz.
 [^13]: SR 783.0
 [^14]: SR 830.1
 [^15]: SR 837.0
-[^16]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 30. Juni 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
-[^17]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021, Abs. 2 und 3 in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
-[^18]: SR 837.0
-[^19]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
+[^16]: Fassung gemäss Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2023 (AS 2020 5821; BBl 2020 8819).
+[^17]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^18]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^19]: Eingefügt durch Ziff. I des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 1. Dez. 2020 bis zum 30. Juni 2021 (AS 2020 5821, 2021 153; BBl 2020 8819, 2021 285).
+[^20]: SR 837.0
+[^21]: Eingefügt durch Ziff. I des BG vom 19. März 2021 (Härtefälle, Arbeitslosenversicherung, familienergänzende Kinderbetreuung, Kulturschaffende, Veranstaltungen), in Kraft vom 1. Sept. 2020 bis zum 31. Dez. 2021, Abs. 2 und 3 in Kraft vom 20. März 2021 bis zum 31. Dez. 2021 (AS 2021 153; BBl 2021 285).
+[^22]: SR 837.0
+[^23]: Die Änd. kann unter AS 2020 3835 konsultiert werden.
