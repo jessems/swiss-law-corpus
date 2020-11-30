@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.21"
 title: "Geschäftsordnung der Evangelisch-reformierten Kirchensynode des Kantons Zürich"
 lang: "de"
-version: "2019-10-01"
-source: "https://zh.odat.ch/cc/181.21-106.html"
+version: "2020-12-01"
+source: "https://zh.odat.ch/cc/181.21-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22241"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -832,7 +832,7 @@ Die Präsidentin oder der Präsident der Kirchensynode stimmt nicht mit. Bei Sti
 - e. zuerst einzeln die Präsidentin oder den Präsidenten und anschliessend die weiteren Mitglieder des Kirchenrates,
 - f. die Mitglieder der Rekurskommission,
 - g. die Mitglieder sowie unter Vorbehalt von § 75 Abs. 2 die Präsidentinnen oder Präsidenten der ständigen Kommissionen,
-- h. die Vertretung für die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes sowie zwei Ersatzleute,
+- h. [^11] die Synodalen für die Synode der Evangelisch-reformierten Kirche Schweiz und so viele Ersatzleute, wie die Kirchensynode Fraktionen zählt,
 - i. die Vertretung der Kirchensynode im Trägerverein reformiert.zürich.
 
 <sup>2</sup> Die Kirchensynode wählt überdies die Synodalpredigerin oder den Synodalprediger innerhalb oder ausserhalb ihrer Mitte. Für die konstituierende Versammlung bestimmt der Kirchenrat die Synodalpredigerin oder den Synodalprediger.
@@ -894,7 +894,7 @@ Die Präsidentin oder der Präsident der Kirchensynode stimmt nicht mit. Bei Sti
 
 <sup>2</sup> Mit der Zustimmung der Kirchensynode kann die Auszählung der Stimmen auch ausserhalb des Ratssaals erfolgen.
 
-<sup>3</sup> Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.
+<sup>3</sup> Die Präsidentin oder der Präsident der Kirchensynode gibt die Zahl der anwesenden Mitglieder, die Zahl der ausgeteilten und der eingegangenen Wahlzettel sowie das Ergebnis der Wahl bekannt. Sie oder er nennt mindestens jene Personen, die zehn und mehr Stimmen erhalten haben. Die Wahl der Kirchenratspräsidentin oder des Kirchenratspräsidenten und der weiteren Mitglieder des Kirchenrates wird amtlich publiziert.[^11]
 
 <sup>4</sup> Übersteigt die Zahl der eingegangenen Wahlzettel jene der anwesenden Mitglieder oder der ausgeteilten Wahlzettel, so ist der Wahlgang nichtig und wird wiederholt.
 
@@ -924,3 +924,4 @@ Diese Geschäftsordnung tritt am 1. September 2011 in Kraft.
 [^8]: LS 181.25.
 [^9]: LS 181.13.
 [^10]: Eingefügt durch B vom 24. März 2015 (OS 70, 139; ABl 2015-04-17). In Kraft seit 1. Juli 2015.
+[^11]: Fassung gemäss B vom 7. Juli 2020 (OS 75, 459; ABl 2020-07-10). In Kraft seit 1. Dezember 2020.
