@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.63"
 title: "Verordnung über wirtschaftliche Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Beiträge für Härtefälle"
 lang: "fr"
-version: "2020-11-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6637/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.63/versions/6662/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32489"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMECR COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 16.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -57,7 +57,7 @@ Arrête:
 
 <sup>2</sup> En cas de traitement des demandes par un tiers mandaté, les frais sont couverts par le montant prévu à l'alinéa 1.
 
-<sup>3</sup> Ce montant sera augmenté des montants provenant de l'ordonnance fédérale sur les cas de rigueur pour les entreprises en relation avec l'épidémie COVID-19 (ordonnance sur les cas de rigueur COVID-19), sous réserve de l'approbation par le SECO.
+<sup>3</sup> Ce montant sera augmenté des montants provenant de l'ordonnance fédérale du 25 novembre 2020 concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec l'épidémie de COVID-19 (Ordonnance COVID-19 cas de rigueur), sous réserve de l'approbation par le SECO.
 
 ###### Art. 3 Entreprises
 
@@ -65,8 +65,8 @@ Arrête:
 
 <sup>2</sup> Sont exclues des mesures de soutien au sens de la présente ordonnance les entreprises:
 
-- a) dans lesquelles la Confédération, le canton ou les communes détiennent au total plus de 10 % du capital, de manière directe ou indirecte;
-- b) qui, dans le canton, n'exercent pas d'activité commerciale, n'emploient pas de personnel ou n'ont pas de locaux propres;
+- a) dans lesquelles la Confédération, le canton ou les communes de plus de 12'000 habitants détiennent au total plus de 10 % du capital, de manière directe ou indirecte;
+- b) qui, dans le canton, n'exercent pas d'activité commerciale et n'emploient pas de personnel;
 - c) qui ont déjà bénéficié d'un soutien financier de l'Etat ou de la Confédération au sens de l'article 10 de la présente ordonnance.
 
 ###### Art. 4 Cas de rigueur
@@ -84,55 +84,50 @@ Arrête:
 <sup>1</sup> La demanderesse atteste que:
 
 - a) elle a été inscrite au registre du commerce avant le 1<sup>er</sup> mars 2020 ou, en cas de défaut de cette inscription, a été créée avant le 1<sup>er</sup> mars 2020;
-- b) elle a comptabilisé un chiffre d'affaires d'au minimum 50'000 francs pour l'année 2019;
+- b) elle a réalisé en 2018 et en 2019 un chiffre d'affaires moyen d'au moins 50'000 francs;
 - c) elle a son siège et sa direction effective dans le canton de Fribourg et y exerce une activité commerciale;
+- d) elle paie la plus grande partie de ses charges salariales en Suisse.
 
 <sup>2</sup> Elle dispose d'un numéro d'identification d'entreprise (IDE) actif.
 
-<sup>3</sup> Si l'entreprise a commencé son activité commerciale le 1<sup>er</sup> janvier 2020 ou plus tard, ou si elle a été créée en 2019 et présente ainsi un exercice supérieur à une année, le chiffre d'affaires visé à l'alinéa 1 let. b est celui qui a été réalisé entre le 1<sup>er</sup> janvier 2019 et le 29 février 2020, calculé sur douze mois.
+<sup>3</sup> Si l'entreprise a commencé son activité commerciale le 1<sup>er</sup> janvier 2020 ou plus tard, ou si elle a été créée en 2018 ou en 2019 et présente ainsi un exercice d'une durée supérieure à une année civile, le chiffre d'affaires moyen visé à l'alinéa 1 let. b est celui qui a été réalisé entre le 1<sup>er</sup> janvier 2018 et le 29 février 2020, calculé sur douze mois.
 
 ###### Art. 6 Situation patrimoniale et dotation en capital
 
 <sup>1</sup> La demanderesse atteste que:
 
-- a) elle était rentable ou viable avant le début de la crise du COVID-19;
-- b) elle a pris des mesures d'assainissement, respectivement d'autofinancement pouvant raisonnablement être exigées d'elle;
-- c) elle n'a pas déjà bénéficié d'autres soutiens financiers COVID de l'Etat ou de la Confédération, à l'exception de ceux admis à l'article 10 al. 2.
+- a) elle est rentable ou viable;
+- b) elle a pris les mesures qui s'imposent pour protéger ses liquidités et sa base de capital;
+- c) elle n'a pas droit aux aides financières au titre du COVID-19 accordées spécifiquement par la Confédération aux domaines de la culture, du sport, des transports publics ou des médias ni n'a déjà bénéficié d'autres soutiens financiers COVID de l'Etat de Fribourg, à l'exception de ceux qui sont admis à l'article 10 al. 2.
 
 ###### Art. 7 Viabilité ou rentabilité
 
 <sup>1</sup> Est considérée comme rentable ou viable en vertu de l'article 6 al. 1 let. a, l'entreprise qui atteste que:
 
-- a) elle n'est pas surendettée au moment du dépôt de la demande et n'était pas surendettée entre le 1<sup>er</sup> janvier 2019 et le dépôt de la demande;
-- b) elle ne fait pas l'objet d'une procédure de faillite, d'une procédure concordataire ou d'une liquidation au moment du dépôt de la demande;
-- c) elle n'avait pas, le 15 mars 2020, d'arriérés d'impôts envers la Confédération, les cantons ou les communes ni d'arriérés de cotisations sociales;
-- d) elle a établi un plan financier à moyen terme montrant de manière crédible que le financement de l'entreprise au moyen de la mesure pour les cas de rigueur peut être assuré pendant toute la durée du plan financier.
+- a) elle n'était pas surendettée entre le 1<sup>er</sup> janvier 2019 et le 31 décembre 2019;
+- b) elle ne fait pas l'objet d'une procédure de faillite ou d'une liquidation au moment du dépôt de la demande;
+- c) elle ne faisait pas, le 15 mars 2020, l'objet d'une procédure de poursuite relative à des cotisations sociales;
+- d) elle peut présenter une preuve de viabilité montrant de manière crédible que son financement peut être assuré au moyen de la mesure pour les cas de rigueur.
 
 <sup>2</sup> Les conditions de l'alinéa 1 du présent article s'appliquent de manière alternative ou cumulative selon la nature juridique de la demanderesse et les règles de la loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations) y liées.
 
-###### Art. 8 Mesures d'assainissement, respectivement d'autofinancement
-
-<sup>1</sup> A pris des mesures d'assainissement, respectivement d'autofinancement raisonnablement exigibles en vertu de l'article 6 al. 1 let. b, l'entreprise qui atteste que:
-
-- a) elle a pris les mesures nécessaires pour protéger les liquidités et la base de capital de l'entreprise;
-- b) elle a épuisé un éventuel crédit COVID-19 fédéral contracté sous la forme d'une limite en compte courant.
-
-<sup>2</sup> L'entreprise doit attester qu'elle utilisera le soutien financier obtenu en vertu de la présente ordonnance pour son propre usage.
+###### Art. 8 …
 
 ###### Art. 9 Restriction d'utilisation
 
 <sup>1</sup> La demanderesse atteste que:
 
-- a) elle ne distribue aucun dividende ou tantième
-  -  pendant au moins 5 ans à compter de l'octroi du soutien à fonds perdu;
+- a) elle ne distribue aucun dividende ou tantième, ne rembourse pas d'apports de capital et n'octroie pas de prêts à ses propriétaires
+  -  pendant les cinq années suivant l'obtention d'une contribution non remboursable ou jusqu'à restitution volontaire de cette contribution au canton;
   -  pendant toute la durée du prêt, du cautionnement ou de la garantie.
-- b) elle utilisera le soutien obtenu en vertu de la présente ordonnance pour son propre usage.
+- b) …
+- c) elle ne transfère pas les fonds accordés à une société du groupe qui lui est liée directement ou indirectement et n'a pas son siège en Suisse; il lui est toutefois permis en particulier de s'acquitter des obligations préexistantes de paiement d'intérêts et d'amortissements à l'intérieur d'un groupe.
 
 ###### Art. 10 Interdiction du cumul de subventions
 
 <sup>1</sup> Il n'est pas alloué de soutien financier au sens des cas de rigueur si l'entreprise a bénéficié d'un ou de plusieurs soutiens financiers dans le cadre des mesures prises par les autorités pour lutter contre les effets de la pandémie dans les domaines de la culture, du sport, des transports publics ou des médias.
 
-<sup>2</sup> Ne tombe pas sous le coup de l'interdiction du cumul de subventions:
+<sup>2</sup> Ne tombent pas sous le coup de l'interdiction du cumul de subventions:
 
 - a) les soutiens financiers ordinaires aux entreprises prévus en dehors de la crise COVID-19, notamment dans le domaine de la politique régionale, de la promotion économique et de l'énergie;
 - b) les indemnités pour réduction d'horaire de travail (RHT) et les allocations pour perte de gain (APG) ainsi que leurs pendants cantonaux introduit par la loi du 14 octobre 2020 complétant les mesures économiques destinées à lutter contre les effets du coronavirus pour les entrepreneurs et entrepreneuses et les indépendants et indépendantes (LMEI COVID-19);
@@ -142,11 +137,11 @@ Arrête:
 
 ###### Art. 11 Perte de chiffre d'affaires
 
-<sup>1</sup> La demanderesse atteste également une perte de chiffre d'affaires en 2020 d'au moins 40 % en comparaison au chiffre d'affaires moyen des années 2018 et 2019 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l'épidémie de COVID-19.
+<sup>1</sup> La demanderesse atteste également que son chiffre d'affaires 2020 est inférieur à 60 % du chiffre d'affaires moyen des exercices 2018 et 2019 en raison des mesures ordonnées par les autorités aux fins de la lutte contre l'épidémie de COVID-19.
 
-<sup>2</sup> Le chiffre d'affaires 2020 déterminant pour la perte de chiffre d'affaires est calculé sur la base de la valeur des biens vendus et des services fournis, à laquelle s'ajoutent les indemnités reçues en 2020 en cas de réduction de l'horaire de travail (RHT) et de perte de gain (APG) liées au COVID-19, ainsi que leurs pendants cantonaux en vertu de la LMEI COVID-19 perçus pour la période 2020.
+<sup>2</sup> …
 
-<sup>3</sup> Pour les entreprises créées après le 31 décembre 2017, le chiffre d'affaires 2019 calculé conformément à l'article 5 al. 3 est réputé chiffre d'affaires moyen des années 2018 et 2019.
+<sup>3</sup> Pour les entreprises créées après le 31 décembre 2017, le chiffre d'affaires calculé conformément à l'article 5 al. 3 est réputé chiffre d'affaires moyen des exercices 2018 et 2019.
 
 # 3 Calcul, montant maximal et durée du soutien
 
@@ -184,7 +179,9 @@ Arrête:
 
 ###### Art. 15 Montant maximal
 
-<sup>1</sup> Le montant maximal de la contribution par demanderesse, quelle qu'en soit la forme au sens de l'article 1 al. 2, est plafonné à 10 % du chiffre d'affaires de la demanderesse au sens de l'article 10 mais au maximum à 500'000 francs pour l'entier de la période au sens de l'article 16.
+<sup>1</sup> Le montant maximal de la contribution par demanderesse, quelle qu'en soit la forme au sens de l'article 1 al. 2, est plafonné à 10 % du chiffre d'affaires moyen des exercices 2018 et 2019 mais au maximum à 500'000 francs par entreprise pour l'entier de la période au sens de l'article 16.
+
+<sup>2</sup> Il peut être décidé et versé en plusieurs étapes.
 
 ###### Art. 16 Durée
 
@@ -199,13 +196,14 @@ Arrête:
 <sup>2</sup> Elles annexent à leur demande:
 
 - a) les états financiers, soit au minimum leur bilan et comptes de pertes et profits des années 2018 et 2019;
-- b) le document attestant de leur chiffre d'affaires pour l'année 2020, respectivement pour les 3 premiers trimestres 2020 si la demande est déposée jusqu'au 31 décembre 2020;
+- b) le document attestant de leur chiffre d'affaires pour l'année 2020, ou pour les trois premiers trimestres 2020 si la demande est déposée jusqu'au 31 janvier 2021;
 - c) le document attestant de leurs charges de personnel pour la période relative à la demande;
 - d) le décompte des indemnités RHT ou des APG touchées et leurs pendants cantonaux prévus par la LMEI pour la période relative à la demande, le cas échéant le décompte des soutiens touchés sur la base de l'OMEB et de l'OMAF;
-- e) l'attestation que l'entreprise a régulièrement payé les charges sociales à sa charge et celles qu'elle doit verser pour le compte de ses employé‑e‑s;
+- e) l'attestation que l'entreprise ne faisait pas, le 15 mars 2020, l'objet d'une procédure de poursuite relative à des cotisations sociales;
 - f) l'attestation que l'entreprise est à jour s'agissant de sa situation fiscale, notamment en ce qui concerne le respect des délais de dépôt de ses déclarations fiscales, le paiement de ses impôts et les retenues de l'impôt à la source de ses employé‑e‑s;
 - g) un extrait récent du registre des poursuites;
-- h) un plan financier à moyen terme montrant de manière crédible que le financement de l'entreprise au moyen de la mesure pour les cas de rigueur peut être assuré pendant toute la durée du plan financier.
+- h) un plan financier à moyen terme montrant de manière crédible que le financement de l'entreprise au moyen de la mesure pour les cas de rigueur peut être assuré pendant toute la durée du plan financier;
+- i) l'avis de taxation du ou des ayants droit économiques dont la participation au capital de la société atteint au moins un tiers dudit capital au sens l'article 12 al. 2.
 
 <sup>3</sup> En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 2 let. b, c, et d doivent être produits à nouveau.
 
@@ -270,6 +268,8 @@ Arrête:
 
 <sup>4</sup> Tout traitement de données effectué directement par le Service ou par un tiers mandaté est soumis à la législation sur la protection des données, notamment en matière d'utilisation, de conservation des données d'accès, de mesures techniques et organisationnelles, de transferts de données et d'hébergement.
 
+<sup>5</sup> La décision d'octroi de l'aide prévoit que le canton peut se procurer des données sur l'entreprise concernée auprès d'autres services de la Confédération et des cantons ou qu'il peut communiquer à ces services des données sur l'entreprise, dans la mesure où celles-ci sont nécessaires à l'examen des demandes, à la gestion des aides et à la lutte contre les abus.
+
 ###### Art. 24 Obligations de l'entreprise bénéficiaire, révocation de la décision et restitution de la contribution
 
 <sup>1</sup> Les obligations de l'entreprise bénéficiaire, la révocation de la décision et la restitution de la contribution sont réglées conformément aux dispositions de la LSub.
@@ -293,9 +293,69 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.11.2020 | Acte | acte de base | 16.11.2020 | 2020_148 |
+| 01.12.2020 | Art. 2 al. 2 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 2 al. 3 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 3 al. 2, a) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 3 al. 2, b) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 5 al. 1, b) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 5 al. 1, d) | introduit | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 5 al. 3 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 6 al. 1, a) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 6 al. 1, b) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 6 al. 1, c) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 7 al. 1, a) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 7 al. 1, b) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 7 al. 1, c) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 7 al. 1, d) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 8 | abrogé | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 9 al. 1, a) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 9 al. 1, a), 1. | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 9 al. 1, b) | abrogé | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 9 al. 1, c) | introduit | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 10 al. 2 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 11 al. 1 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 11 al. 2 | abrogé | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 11 al. 3 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 15 al. 1 | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 15 al. 2 | introduit | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 17 al. 2, b) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 17 al. 2, e) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 17 al. 2, h) | modifié | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 17 al. 2, i) | introduit | 01.12.2020 | 2020_170 |
+| 01.12.2020 | Art. 23 al. 5 | introduit | 01.12.2020 | 2020_170 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.2020 | 16.11.2020 | 2020_148 |
+| Art. 2 al. 2 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 2 al. 3 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 3 al. 2, a) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 3 al. 2, b) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 5 al. 1, b) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 5 al. 1, d) | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 5 al. 3 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 6 al. 1, a) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 6 al. 1, b) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 6 al. 1, c) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 7 al. 1, a) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 7 al. 1, b) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 7 al. 1, c) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 7 al. 1, d) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 8 | abrogé | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 9 al. 1, a) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 9 al. 1, a), 1. | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 9 al. 1, b) | abrogé | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 9 al. 1, c) | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 10 al. 2 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 11 al. 1 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 11 al. 2 | abrogé | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 11 al. 3 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 15 al. 1 | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 15 al. 2 | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 17 al. 2, b) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 17 al. 2, e) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 17 al. 2, h) | modifié | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 17 al. 2, i) | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
+| Art. 23 al. 5 | introduit | 01.12.2020 | 01.12.2020 | 2020_170 |
