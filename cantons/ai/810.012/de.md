@@ -3,124 +3,62 @@ jurisdiction: "AI"
 number: "810.012"
 title: "Standeskommissionsbeschluss über die Entschädigung der Organe des Gesundheitszentrums Appenzell"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/6356/de"
+version: "2020-12-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/810.012/versions/2099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1678"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 810.012
 
-Standeskommissionsbeschluss über die
-Entschädigung der Organe des
-Gesundheitszentrums Appenzell
+Standeskommissionsbeschluss über die Entschädigung der Organe des Gesundheitszentrums Appenzell
+
 (StKB Entschädigung GGZ)
-vom 18. Dezember 2018 (Stand 1. Januar 2019)
+
+vom 18.12.2018 (Stand 01.12.2020)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-in Ausführung von Art. 5 lit. b des Gesetzes über das Gesundheitszentrum
-Appenzell vom 29. April 2018 (GGZ),
+
+in Ausführung von Art. 5 lit. b des Gesetzes über das Gesundheitszentrum Appenzell vom 29. April 2018 (GGZ),
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Dieser Beschluss regelt die Entschädigung der Mitglieder des Verwaltungsrates und der Geschäftsleitung des Gesundheitszentrums Appenzell.
-1
+<sup>1</sup> Dieser Beschluss regelt die Entschädigung der Mitglieder des Verwaltungsrates und der Geschäftsleitung des Gesundheitszentrums Appenzell.
 
-Art. 2
-1
+###### Art. 2 Entschädigung Verwaltungsrat
 
-Entschädigung Verwaltungsrat
+<sup>1</sup> Es werden folgende jährliche Entschädigungen ausbezahlt:
 
-Es werden folgende jährliche Entschädigungen ausbezahlt:
+- a Präsidium
+- b Mitglied mit Vorsitz in einem Ausschuss
+- c Mitglied
 
-a
-b
-c
+<sup>2</sup> Zusätzlich werden nach Massgabe der Behördenverordnung Sitzungsgelder, Spesen und Entschädigungen für besondere Beanspruchungen bezahlt; letztere müssen durch die Präsidentin oder den Präsidenten visiert werden. \*
 
-Präsidium
-Mitglied mit Vorsitz in einem Ausschuss
-Mitglied
+<sup>3</sup> Auf weitere Entschädigungen besteht kein Anspruch.
 
-Fr. 24'000.-Fr. 9'000.-Fr. 7'000.--
+###### Art. 3 Entschädigung Geschäftsleitung
 
-Es werden Sitzungsgelder und Spesen gemäss Behördenverordnung bezahlt.
-2
+<sup>1</sup> Der Verwaltungsrat legt die Löhne der Geschäftsleitungsmitglieder fest.
 
-3
+<sup>2</sup> Die Anfangslöhne und strukturelle Lohnanpassungen unterliegen der Genehmigung der Standeskommission.
 
-Auf weitere Entschädigungen besteht kein Anspruch.
+<sup>3</sup> Die Löhne orientieren sich an den Kriterien und den Lohnstrukturen der entsprechenden Funktionsstufen der kantonalen Verwaltung sowie an der Marktüblichkeit.
 
-Art. 3
-1
+cGS -
 
-Entschädigung Geschäftsleitung
+# Änderungstabelle – Nach Beschluss
 
-Der Verwaltungsrat legt die Löhne der Geschäftsleitungsmitglieder fest.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 18.12.2018 | 01.01.2019 | Erlass | Erstfassung | - |
+| 02.02.2021 | 01.12.2020 | Art. 2 Abs. 2 | geändert | 2021-4 |
 
-Die Anfangslöhne und strukturelle Lohnanpassungen unterliegen der Genehmigung der Standeskommission.
-2
+# Änderungstabelle – Nach Artikel
 
-Die Löhne orientieren sich an den Kriterien und den Lohnstrukturen der
-entsprechenden Funktionsstufen der kantonalen Verwaltung sowie an der
-Marktüblichkeit.
-1
-3
-
-* vgl. Änderungstabelle am Schluss des Erlasses
-
-810.012
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-18.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
-
--
-
-2
-
-810.012
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-18.12.2018
-
-01.01.2019
-
-Erstfassung
-
--
-
-3
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 18.12.2018 | 01.01.2019 | Erstfassung | - |
+| Art. 2 Abs. 2 | 02.02.2021 | 01.12.2020 | geändert | 2021-4 |
