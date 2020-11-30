@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-11-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6635/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung inf
 
 (BMSV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 16.11.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### Art. 2 Finanzierung
 
-<sup>1</sup> Zu diesem Zweck wird ein Maximalbetrag von 7 Millionen Franken bereitgestellt.
+<sup>1</sup> Zu diesem Zweck wird ein Maximalbetrag von 12 Millionen Franken für November und Dezember 2020 bereitgestellt.
 
 <sup>2</sup> Werden die Gesuche durch einen beauftragten Dritten und/oder durch zusätzlich befristet angestelltes Personal bearbeitet, werden die damit verbundenen Kosten über den in Absatz 1 erwähnten Betrag finanziert.
 
@@ -103,6 +103,19 @@ beschliesst:
 
 <sup>3</sup> Das Amt kann für die Bearbeitung der Gesuche einen Dritten beauftragen.
 
+###### Art. 4a Verlängerung der A-fonds-perdu-Beiträge
+
+<sup>1</sup> In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die Bearbeitung der Gesuche infolge der Verlängerung:
+
+- a) Empfängerkreis: alle Personen, die den für November 2020 vorgesehenen Beitrag erhalten haben und deren Einrichtung oder Betrieb in Anwendung der Verordnung vom 10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus geschlossen wurde;
+- b) Umfang des Beitrags für Dezember: Der Beitrag an Einrichtungen und Betriebe, die auf behördliche Anordnung geschlossen wurden, entspricht den folgenden Werten:
+  -  Schliessung bis am 9. Dezember 2020: 30 % des monatlichen Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+  -  Schliessung bis am 19. Dezember 2020: 60 % des monatlichen Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+  -  Schliessung bis am 31. Dezember 2020: 100 % des monatlichen Miet- oder Pachtzinses ohne Nebenkosten oder des monatlich geschuldeten Hypothekarzinses;
+- c) Modalitäten der Verlängerung: Es muss kein neues Gesuch gestellt werden. Der nach vorstehendem Buchstabe berechnete Betrag wird Ende Monat ausgezahlt.
+
+<sup>2</sup> Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom 10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
+
 ###### Art. 5 Entscheid- und Finanzkompetenzen
 
 <sup>1</sup> Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
@@ -148,9 +161,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.11.2020 | Erlass | Grunderlass | 16.11.2020 | 2020_149 |
+| 01.12.2020 | Art. 2 Abs. 1 | geändert | 01.12.2020 | 2020_171 |
+| 01.12.2020 | Art. 4a | eingefügt | 01.12.2020 | 2020_171 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.11.2020 | 16.11.2020 | 2020_149 |
+| Art. 2 Abs. 1 | geändert | 01.12.2020 | 01.12.2020 | 2020_171 |
+| Art. 4a | eingefügt | 01.12.2020 | 01.12.2020 | 2020_171 |

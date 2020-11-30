@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "fr"
-version: "2020-11-16"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6635/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6663/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures d'accompagnement pour les établissements contraints 
 
 (OMAF COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 16.11.2020)
+du 16.11.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -51,7 +51,7 @@ Arrête:
 
 ###### Art. 2 Moyens financiers
 
-<sup>1</sup> Un montant maximum de 7 millions de francs est alloué à cette fin.
+<sup>1</sup> Un montant maximal de 12 millions de francs est alloué à cette fin pour les mois de novembre et décembre 2020.
 
 <sup>2</sup> En cas de traitement des demandes par un tiers mandaté et/ou d'engagement de personnel supplémentaire pour une durée déterminée, les frais y liés sont couverts par le montant prévu à l'alinéa 1.
 
@@ -105,6 +105,19 @@ Arrête:
 
 <sup>3</sup> Le Service peut s'adjoindre les services d'un tiers mandaté afin de traiter les demandes.
 
+###### Art. 4a Prolongation de la contribution à fonds perdu
+
+<sup>1</sup> En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contribution en raison de la prolongation sont les suivantes:
+
+- a) bénéficiaires de la contribution: toute personne bénéficiaire de l'aide prévue pour le mois de novembre 2020 et dont l'établissement ou l'installation fait l'objet d'une fermeture en application de l'ordonnance du 10 novembre 2020 du Conseil d'Etat relative aux mesures cantonales pour freiner la propagation du coronavirus;
+- b) étendue de la prise en charge pour le mois de décembre: les montants indemnisés représentent pour les établissements ou installations ayant dû fermer:
+  -  jusqu'au 9 décembre 2020 compris: 30 % du loyer mensuel hors charges ou des intérêts mensuels de la dette;
+  -  jusqu'au 19 décembre 2020 compris: 60 % du loyer mensuel hors charges ou des intérêts mensuels de la dette;
+  -  jusqu'au 31 décembre 2020 compris: 100 % du loyer mensuel hors charges ou des intérêts mensuels de la dette;
+- c) modalité de renouvellement: aucune nouvelle demande ne doit être déposée; le montant calculé selon la lettre précédente est versé en fin de mois.
+
+<sup>2</sup> Les exigences sanitaires de l'ordonnance du 10 novembre 2020 relative aux mesures cantonales pour freiner la propagation du coronavirus demeurent réservées.
+
 ###### Art. 5 Compétences décisionnelle et financières
 
 <sup>1</sup> Toute décision d'octroi ne peut intervenir que dans les limites des disponibilités financières, au sens de l'article 2.
@@ -150,9 +163,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 16.11.2020 | Acte | acte de base | 16.11.2020 | 2020_149 |
+| 01.12.2020 | Art. 2 al. 1 | modifié | 01.12.2020 | 2020_171 |
+| 01.12.2020 | Art. 4a | introduit | 01.12.2020 | 2020_171 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.11.2020 | 16.11.2020 | 2020_149 |
+| Art. 2 al. 1 | modifié | 01.12.2020 | 01.12.2020 | 2020_171 |
+| Art. 4a | introduit | 01.12.2020 | 01.12.2020 | 2020_171 |
