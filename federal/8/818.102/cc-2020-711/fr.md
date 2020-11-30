@@ -4,8 +4,8 @@ sr: "818.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/711"
 title: "Loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi COVID-19)"
 lang: "fr"
-version: "2020-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201101-fr-xml-1.xml"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/711/20201201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-711-20201201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Loi fédérale <br>sur les bases légales des ordonnances du Conseil fédéral v
 
 (Loi COVID-19)
 
-du 25 septembre 2020 (Etat le 1<sup>er</sup> novembre 2020)
+du 25 septembre 2020 (Etat le 1<sup>er</sup> décembre 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -215,16 +215,27 @@ Le Conseil fédéral peut prévoir que, pour surmonter des manques de liquidité
 Le Conseil fédéral peut édicter des dispositions dérogeant à la loi du 25 juin 1982 sur l’assurance-chômage (LACI)[^15] sur:
 
 - a. le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les formateurs qui s’occupent d’apprentis;
-- b. la non-prise en compte des périodes de décompte pour lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise (art. 35, al. 1<sup>bis</sup>, LACI) entre le 1<sup>er</sup> mars et le 31 août 2020;
+- b.[^16] la non-prise en compte des périodes de décompte durant lesquelles la perte de travail a été supérieure à 85 % de l’horaire normal de l’entreprise (art. 35, al. 1<sup>bis</sup>, LACI), à partir du 1<sup>er</sup> mars 2020;
 - c. la prolongation des délais-cadres applicables à la période d’indemnisation et à la période de cotisation des assurés qui ont eu droit à 120 indemnités journalières au plus entre le 1<sup>er</sup> mars et le 31 août 2020;
 - d. le déroulement de la procédure de préavis et d’indemnisation de la réduction de l’horaire de travail ainsi que sur la forme du versement de l’indemnité;
-- e. le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les travailleurs sur appel qui ont un contrat de travail à durée indéterminée.
+- e. le droit à l’indemnité et le versement de l’indemnité en cas de réduction de l’horaire de travail pour les travailleurs sur appel qui ont un contrat de travail à durée indéterminée;
+- f. [^17] ...
+- g.[^18] le délai d’attente visé à l’art. 32, al. 2, LACI.
 
-###### Art. 17a[^16]
+###### Art. 17a[^19] Calcul de l’indemnité en cas de réduction de l’horaire de travail pour les revenus modestes
 
-###### Art. 17b[^17] Préavis, durée et octroi rétroactif de la réduction de l’horaire de travail
+En dérogation à la LACI[^20], l’indemnité en cas de réduction de l’horaire de travail se calcule comme suit:
 
-<sup>1</sup> En dérogation à l’art. 36, al. 1, LACI[^18], aucun délai de préavis ne doit être observé pour la réduction de l’horaire de travail. Le préavis doit être renouvelé lorsque la réduction de l’horaire de travail dure plus de six mois. À partir du 1<sup>er</sup> juillet 2021, une réduction de l’horaire de travail pour une durée de plus de trois mois ne peut être autorisée que jusqu’au 31 décembre 2021 au plus tard. Toute modification rétroactive d’un préavis existant doit faire l’objet d’une demande auprès de l’autorité cantonale jusqu’au 30 avril 2021 au plus tard.
+- a.
+  en cas d’occupation à plein temps:
+  - 1. pour un revenu mensuel jusqu’à 3470 francs, l’indemnité en cas de réduction de l’horaire de travail s’élève à 100 % de la perte de gain prise en considération,
+  - 2. pour un revenu mensuel entre 3470 et 4340 francs, l’indemnité en cas de réduction de l’horaire de travail s’élève à 3470 francs pour une perte de gain totale; les pertes de gain partielles sont calculées au prorata,
+  - 3. pour un revenu mensuel à partir de 4340 francs, l’art. 34, al. 1, LACI est applicable sans changement;
+- b. en cas d’occupation à temps partiel, le revenu et le montant minimum de l’indemnité en cas de réduction de l’horaire de travail, en vertu de la let. a, sont calculés proportionnellement au taux d’occupation.
+
+###### Art. 17b[^21] Préavis, durée et octroi rétroactif de la réduction de l’horaire de travail
+
+<sup>1</sup> En dérogation à l’art. 36, al. 1, LACI[^22], aucun délai de préavis ne doit être observé pour la réduction de l’horaire de travail. Le préavis doit être renouvelé lorsque la réduction de l’horaire de travail dure plus de six mois. À partir du 1<sup>er</sup> juillet 2021, une réduction de l’horaire de travail pour une durée de plus de trois mois ne peut être autorisée que jusqu’au 31 décembre 2021 au plus tard. Toute modification rétroactive d’un préavis existant doit faire l’objet d’une demande auprès de l’autorité cantonale jusqu’au 30 avril 2021 au plus tard.
 
 <sup>2</sup> ...
 
@@ -242,7 +253,7 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 
 ###### Art. 20 Modification d’un autre acte
 
-...[^19]
+...[^23]
 
 ###### Art. 21 Référendum, entrée en vigueur et durée de validité
 
@@ -271,7 +282,11 @@ Le Conseil fédéral règle l’exécution des mesures prévues par la présente
 [^13]: RS 783.0
 [^14]: RS 830.1
 [^15]: RS 837.0
-[^16]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 30 juin 2021 (RO 2020 5821; 2021 153; FF 2020 8505; 2021 285).
-[^17]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er sept. 2020 au 31 déc. 2021, al. 2 et 3 en vigueur du 20 mars 2021 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
-[^18]: RS 837.0
-[^19]: La mod. peut-être consultée au RO 2020 3835.
+[^16]: Nouvelle teneur selon le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2023 (RO 2020 5821; FF 2020 8505).
+[^17]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 19 déc. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^18]: Introduite par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er sept. 2020 au 31 déc. 2021 (RO 2020 5821; FF 2020 8505).
+[^19]: Introduit par le ch. I de la LF du 18 déc. 2020 (Culture, cas de rigueur, sport, assurance-chômage, amendes d’ordre), en vigueur du 1er déc. 2020 au 30 juin 2021 (RO 2020 5821; 2021 153; FF 2020 8505; 2021 285).
+[^20]: RS 837.0
+[^21]: Introduit par le ch. I de la LF du 19 mars 2021 (Cas de rigueur, assurance-chômage, accueil extra-familial pour enfants, acteurs culturels, manifestations), en vigueur du 1er sept. 2020 au 31 déc. 2021, al. 2 et 3 en vigueur du 20 mars 2021 au 31 déc. 2021 (RO 2021 153; FF 2021 285).
+[^22]: RS 837.0
+[^23]: La mod. peut-être consultée au RO 2020 3835.
