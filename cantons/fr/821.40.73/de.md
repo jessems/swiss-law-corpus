@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-11-10"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6623/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 10.11.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 01.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -99,7 +99,7 @@ beschliesst:
 
 ###### Art. 4 Einrichtungen des Gesundheitswesens
 
-<sup>1</sup> Besuche in Einrichtungen des Gesundheitswesens, namentlich in Spitälern und Pflegeheimen, sind verboten. Besondere Situationen, namentlich Geburten sowie Sterbe- oder Notsituationen, bleiben vorbehalten.
+<sup>1</sup> In Gesundheitseinrichtungen sind Besuche strikt eingeschränkt und geregelt. Die Spitäler und Geburtshäuser halten sich an die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle. Die übrigen Einrichtungen und insbesondere die Pflegeheime halten sich an die Richtlinien des Kantonsarztes. Ab zwei positiv getesteten Bewohnerinnen oder Bewohnern können Pflegeheime auf Anweisung des Kantonsarztes für Besuche geschlossen werden.
 
 ###### Art. 5 Familienergänzende Tagesbetreuungseinrichtungen
 
@@ -194,9 +194,13 @@ beschliesst:
 
 <sup>4</sup> Privat- und Einzellektionen sind weiterhin erlaubt, mit Ausnahme von Gesangsstunden.
 
+###### Art. 13a Abweichungen
+
+<sup>1</sup> Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen vom Sicherheits- und Justizdirektor beschlossen.
+
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 30. November 2020. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden.
+<sup>1</sup> Diese Massnahmen gelten bis 9. Dezember 2020 um Mitternacht. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -207,9 +211,15 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 10.11.2020 | Erlass | Grunderlass | 10.11.2020 | 2020_145 |
+| 24.11.2020 | Art. 4 Abs. 1 | geändert | 01.12.2020 | 2020_160 |
+| 24.11.2020 | Art. 13a | eingefügt | 01.12.2020 | 2020_160 |
+| 24.11.2020 | Art. 14 Abs. 1 | geändert | 01.12.2020 | 2020_160 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.11.2020 | 10.11.2020 | 2020_145 |
+| Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 13a | eingefügt | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 14 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-11-10"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6623/show_as_json"
+version: "2020-12-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 10.11.2020)
+du 10.11.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -99,7 +99,7 @@ Arrête:
 
 ###### Art. 4 Etablissements de soins
 
-<sup>1</sup> Dans les établissements de soins, notamment les hôpitaux et les établissements médico-sociaux, les visites sont interdites. Demeurent réservées les situations particulières, notamment les accouchements ou les fins de vie et situations de détresse.
+<sup>1</sup> Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements médico-sociaux, se conforment aux directives du médecin cantonal. En présence de deux résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent, sur avis du médecin cantonal, être interdits aux visites.
 
 ###### Art. 5 Structures d'accueil extrafamilial de jour
 
@@ -194,9 +194,13 @@ Arrête:
 
 <sup>4</sup> Les leçons particulières et individuelles demeurent autorisées, sauf pour le chant.
 
+###### Art. 13a Dérogations
+
+<sup>1</sup> Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par le Directeur de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et de la Direction ou des Directions concernées.
+
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> Les présentes mesures portent effet jusqu'au 30 novembre 2020. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 9 décembre 2020, à minuit. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
 
@@ -207,9 +211,15 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 10.11.2020 | Acte | acte de base | 10.11.2020 | 2020_145 |
+| 24.11.2020 | Art. 4 al. 1 | modifié | 01.12.2020 | 2020_160 |
+| 24.11.2020 | Art. 13a | introduit | 01.12.2020 | 2020_160 |
+| 24.11.2020 | Art. 14 al. 1 | modifié | 01.12.2020 | 2020_160 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.11.2020 | 10.11.2020 | 2020_145 |
+| Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 13a | introduit | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 14 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
