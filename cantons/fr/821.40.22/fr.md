@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.22"
 title: "Verordnung über die Erklärung der ausserordentlichen Lage auf kantonaler Ebene"
 lang: "fr"
-version: "2020-10-30"
-source: "https://www.lexfind.ch/tolv/191692/fr"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33016"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.22
 Ordonnance déclarant la situation extraordinaire à l'échelon
 cantonal
-du 28.10.2020 (version entrée en vigueur le 30.10.2020)
+du 28.10.2020 (version entrée en vigueur le 01.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -74,7 +74,7 @@ autres organes impliqués dans la gestion de l'épidémie et y précise, pour au
 Art. 5
 1
 Sous réserve de l'article 117 Cst., la présente ordonnance reste en vigueur
-jusqu'au 30 novembre 2020.
+jusqu'au 19 janvier 2021, à minuit.
 2
 Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -89,38 +89,48 @@ Adoption
 Elément touché
 
 28.10.2020
+24.11.2020
 
 Acte
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 30.10.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 30.10.2020
+01.12.2020
 
 Source (ROF depuis 2002)
 
 2020_135
+2020_160
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 28.10.2020
+24.11.2020
 
 3
 
 2020_135
+2020_160
