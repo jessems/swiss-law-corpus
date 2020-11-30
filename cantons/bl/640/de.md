@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189567/de"
+version: "2020-12-01"
+source: "https://www.lexfind.ch/tolv/192085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 640
 
 Bildungsgesetz
-Vom 6. Juni 2002 (Stand 1. August 2020)
+Vom 6. Juni 2002 (Stand 1. Dezember 2020)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Grundlegende Bestimmungen
@@ -2001,6 +2001,19 @@ Beiträge an Einwohnergemeinden
 ... *
 3
 Der Kanton kann ausserordentliche Beiträge an Schulversuche leisten, welche in Schulen von Einwohnergemeinden durchgeführt werden.
+§ 97a * Beiträge zur Erfüllung des Bildungsauftrags
+1
+Der Kanton und die Gemeinden können Beiträge an Dritte zur Erfüllung und
+Vertiefung einzelner Aspekte des Bildungsauftrags leisten.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+38
+
+640
+
 § 98 *
 Beiträge an die Berufsbildung
 1
@@ -2011,18 +2024,7 @@ nach der Beitragsgewährung des Bundes richten; vorbehalten bleiben
 Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 b.
 an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-38
-
-640
-
-c. *
-
-an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte
+c. * an die Kosten von Überbetrieblichen Kursen durch um 100 % erhöhte
 Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 20061) definierten Ansätzen.
 d. * …
 2
@@ -2052,14 +2054,7 @@ a.
 zwischen Kanton und Schule ein entsprechender Vertrag mit Leistungsauftrag besteht;
 b.
 die von Erziehungsberechtigten als Alternative zu den öffentlichen Volksschulen gewählte Schule über eine Betriebsbewilligung des Standortkantons verfügt.
-2
-Auf Gesuch der Erziehungsberechtigten gemäss Abs. 1 Bst. b gewährt der
-Kanton für Schüler und Schülerinnen mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in
-der Höhe von maximal CHF 2'500.–. Die Gewährung erfolgt stufenweise und
-ist an Einkommen und Vermögen geknüpft. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen. *
-3
-Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichti gen Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen
-gewähren.
+
 1) GS 36.0854, SGS 681.22
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2067,12 +2062,20 @@ gewähren.
 GS 34.0637
 
 39
-4
 
 640
 
-Das Nähere regelt die Verordnung.
+2
 
+Auf Gesuch der Erziehungsberechtigten gemäss Abs. 1 Bst. b gewährt der
+Kanton für Schüler und Schülerinnen mit Wohnsitz im Kanton Basel-Landschaft einen jährlichen Beitrag an die Kosten zum Besuch einer Privatschule in
+der Höhe von maximal CHF 2'500.–. Die Gewährung erfolgt stufenweise und
+ist an Einkommen und Vermögen geknüpft. Der Regierungsrat kann die Beiträge bis höchstens zum Ausgleich der aufgelaufenen Teuerung anpassen. *
+3
+Der Landrat kann zum Erhalt einer für den gesamten Bildungssektor wichti gen Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen
+gewähren.
+4
+Das Nähere regelt die Verordnung.
 6.3 Schulbauten und -anlagen
 § 101
 Aufgaben der Trägerschaft
@@ -2106,15 +2109,6 @@ bei teilzeitlicher Nutzung: Mietwert, Mietflächenquotient, Belegungsquotient, R
 Bei Vertragsverlängerung, spätestens jedoch nach 5 Jahren, erfolgt eine Anpassung an die Teuerung im Umfang von 80 % des veränderten Landesindexes für Konsumentenpreise.
 3
 Die Korrektur des Zustandsquotienten erfolgt bei Vertragsverlängerung, spätestens jedoch alle 5 Jahre.
-4
-Die Berechnung des Mietzinses für Aussensportanlagen erfolgt pauschal auf
-der Basis eines Drittels der jährlichen Betriebskosten.
-§ 102b * Ausserschulische Nutzung
-1
-Der Kanton verlangt von den Gemeinden für ausserschulische Nutzungen der
-Schulanlagen eine nicht kostendeckende Gebühr.
-2
-Die Verordnung regelt die Modalitäten, die Gebührenhöhe sowie die Ausnahmen.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -2123,6 +2117,16 @@ GS 34.0637
 
 640
 
+4
+
+Die Berechnung des Mietzinses für Aussensportanlagen erfolgt pauschal auf
+der Basis eines Drittels der jährlichen Betriebskosten.
+§ 102b * Ausserschulische Nutzung
+1
+Der Kanton verlangt von den Gemeinden für ausserschulische Nutzungen der
+Schulanlagen eine nicht kostendeckende Gebühr.
+2
+Die Verordnung regelt die Modalitäten, die Gebührenhöhe sowie die Ausnahmen.
 § 102c * Bewirtschaftung
 1
 Der Kanton kann den Standortgemeinden die Bewirtschaftung der Sekundarschulanlagen mit einer Leistungsvereinbarung übertragen.
@@ -2153,10 +2157,6 @@ c.
 Der Wert der Umgebung ergibt sich aus den ursprünglichen Erstellungskosten, allfälligen Anschlussgebühren und dem Zinseszins abzüglich allfälliger Subventionen und der ordentlichen Altersentwertung.
 d.
 Der Wert von Betriebseinrichtungen ergibt sich aus den Anschaffungskosten für lose Ausstattung und Ausbauten abzüglich der ordentlichen Altersentwertung.
-e.
-Der Wert des Betriebsinventars ergibt sich aus den Anschaffungskosten
-der dazugehörigen Gegenstände in gebrauchstauglichem Zustand abzüglich der ordentlichen Altersentwertung.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -2164,6 +2164,11 @@ GS 34.0637
 41
 
 640
+
+e.
+
+Der Wert des Betriebsinventars ergibt sich aus den Anschaffungskosten
+der dazugehörigen Gegenstände in gebrauchstauglichem Zustand abzüglich der ordentlichen Altersentwertung.
 
 7 Schlussbestimmungen
 7.1 Änderungen bisherigen Rechts
@@ -4637,6 +4642,26 @@ Inhalt geändert
 
 GS 2020.002
 
+11.06.2020
+
+01.12.2020
+
+§ 97a
+
+eingefügt
+
+GS 2020.086
+
+11.06.2020
+
+01.12.2020
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2020.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -6227,6 +6252,16 @@ aufgehoben
 
 GS 37.759
 
+§ 97a
+
+11.06.2020
+
+01.12.2020
+
+eingefügt
+
+GS 2020.086
+
 § 98
 
 11.09.2008
@@ -6307,16 +6342,6 @@ eingefügt
 
 GS 37.505
 
-§ 102b
-
-10.02.2011
-
-01.08.2011
-
-eingefügt
-
-GS 37.505
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -6333,6 +6358,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 102b
+
+10.02.2011
+
+01.08.2011
+
+eingefügt
+
+GS 37.505
 
 § 102c
 
@@ -6734,16 +6769,6 @@ Inhalt geändert
 
 GS 2016.049
 
-Anhang 1
-
-06.04.2017
-
-01.08.2017
-
-Inhalt geändert
-
-GS 2017.066
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -6760,6 +6785,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+Anhang 1
+
+06.04.2017
+
+01.08.2017
+
+Inhalt geändert
+
+GS 2017.066
 
 Anhang 1
 
@@ -6841,6 +6876,16 @@ Inhalt geändert
 
 GS 2020.002
 
+Anhang 1
+
+11.06.2020
+
+01.12.2020
+
+Inhalt geändert
+
+GS 2020.086
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -6874,6 +6919,13 @@ GS-Nr.
 
 In Kraft seit Bemerkungen
 
+11.06.2020
+
+2020.086
+
+01.12.2020 LRV 2020/123, Beiträge an Dritte für
+Erfüllung Bildungsauftrag
+
 31.10.2019
 
 2020.003
@@ -6887,6 +6939,13 @@ In Kraft seit Bemerkungen
 01.05.2020 LRV 2019/166, Umsetzung «Stopp
 dem Verheizen von Schüler/-innen:
 Ausstieg Passepartout»
+
+21.03.2019
+
+2019.034
+
+01.08.2020 LRV 2018/813, Neupositionierung
+Brückenangebote
 
 31.01.2019
 
@@ -7027,6 +7086,8 @@ Kindes- und Erwachsenenschutz
 
 01.08.2009 LRV 2008/100, Initiative «Ja, Bildungsvielfalt für alle» mit Gegenvorschlag
 
+LRV 2009/351, Harmonisierung Bildungswesen (Konkordat Sonderpädagogik, HarmoS-Konkordat, Bildungsraum Nordwestschweiz)
+
 11.09.2008
 
 36.848
@@ -7045,8 +7106,6 @@ Umwandlung DMS 3
 36.555
 
 01.01.2008 LRV 2007/154, Disziplinarmassnahmen
-
-LRV 2009/351, Harmonisierung Bildungswesen (Konkordat Sonderpädagogik, HarmoS-Konkordat, Bildungsraum Nordwestschweiz)
 
 21.06.2007
 
