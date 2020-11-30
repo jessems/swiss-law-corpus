@@ -3,149 +3,217 @@ jurisdiction: "ZH"
 number: "415.438"
 title: "Habilitationsordnung der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/415.438-062.html"
+version: "2020-12-01"
+source: "https://zh.odat.ch/cc/415.438-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21803"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Habilitationsordnung der Medizinischen Fakultät der Universität Zürich
+Habilitationsordnung der Medizinischen Fakultät der Universität Zürich (HabilO MeF)
 
-(vom 30. August 2004)[^1]
+(vom 13. Mai 2020)[^1]
 
-Der Universitätsrat beschliesst:
+Die Fakultätsversammlung,
 
-###### § 1 Bedeutung der Habilitation
+gestützt auf § 34 Abs. 3 Ziff. 2 des Universitätsgesetzes vom 15. März 1998 (UniG)[^2] und § 27 Abs. 1 der Rahmenverordnung über die Habilitation der Universität Zürich vom 16. Dezember 2019 (RVO Habil)[^3],
 
-Wissenschaftlich ausgewiesene Personen werden mit der Habilitation zu Privatdozentinnen oder Privatdozenten ernannt. Sie erhalten damit die Lehrbefugnis (Venia Legendi).
+beschliesst:
 
-###### § 2 Ziel des Habilitationsverfahrens
+# A. Allgemeine Bestimmungen
 
-<sup>1</sup> Das Habilitationsverfahren dient der Prüfung der Befähigung, ein Fachgebiet oder ein Teilgebiet eines Faches in Forschung und Lehre an der Universität zu vertreten.
+###### § 1 Regelungsbereich
 
-<sup>2</sup> Das Habilitationsverfahren ist in der Regel spätestens ein Jahr nach Einreichen des Habilitationsgesuches abzuschliessen.
+<sup>1</sup> Diese Habilitationsordnung setzt die Rahmenverordnung über die Habilitation an der Universität Zürich vom 16. Dezember 2019 (RVO Habil) für die Medizinische Fakultät um.
 
-###### § 3 Grundlagen für die Habilitation
+<sup>2</sup> Sie regelt die spezifischen Voraussetzungen zur Erlangung der Venia Legendi für ein bestimmtes Lehrgebiet an der Medizinischen Fakultät.
 
-Grundlagen der Beurteilung bilden die Habilitationsschrift, die Originalpublikationen, die fachliche Kompetenz sowie eine Probevorlesung vor der Fakultätsversammlung mit anschliessender Diskussion.
+<sup>3</sup> Soweit diese Habilitationsordnung keine Bestimmungen enthält, gilt unmittelbar die RVO Habil.
 
-###### § 4 Habilitationsschrift
+###### § 2 Zweck der Habilitation
 
-<sup>1</sup> Die Habilitationsschrift dokumentiert einen selbstständigen wissenschaftlichen Beitrag im Fachgebiet oder eines Teiles des Fachgebietes, für das die Venia Legendi erteilt werden soll. In der Habilitationsschrift sollen hauptsächlich eigene Forschungsergebnisse dargestellt werden. Die Habilitationsleistung sollte innovative Ansätze erkennen lassen.
+<sup>1</sup> Die Habilitation dient der Förderung des wissenschaftlichen Nachwuchses im Hinblick auf dessen Qualifikation für leitende wissenschaftliche und klinisch-wissenschaftliche Positionen an Hochschulen, Spitälern und wissenschaftlichen Forschungseinrichtungen des In- und Auslands.
 
-<sup>2</sup> Der wissenschaftliche Beitrag muss einem internationalen Vergleich standhalten und neue Ergebnisse und Erkenntnisse enthalten, die durch adäquate Methoden erarbeitet wurden.
+<sup>2</sup> Die Medizinische Fakultät legt besonderen Wert auf die Chancengleichheit, insbesondere auf die Förderung des weiblichen wissenschaftlichen Nachwuchses, und bekennt sich zur Gleichstellungspolitik der Universität Zürich.
 
-<sup>3</sup> Die Habilitationsschrift kann in Form einer Monographie abgefasst sein oder aus einer Reihe wissenschaftlicher Originalpublikationen bestehen. Diese Originalpublikationen sollen in einen gemeinsamen thematischen Rahmen gestellt und zusammenfassend eingeführt sowie diskutiert werden. Beide Formen der Habilitationsschrift werden als gleichwertig betrachtet.
+<sup>3</sup> Mit der Habilitation erhalten wissenschaftlich ausgewiesene Personen eine Lehrbefugnis (Venia Legendi) für ein bestimmtes Lehrgebiet an der Medizinischen Fakultät und werden zu Privatdozentinnen oder Privatdozenten ernannt.
 
-###### § 5 Qualifikationen der Habilitandin oder des Habilitanden
+###### § 3 Rechtsstellung der Privatdozentinnen und Privatdozenten
 
-Die Habilitandin oder der Habilitand hat sich durch folgende Qualifikationen und Leistungen auszuzeichnen:
+<sup>1</sup> Die Venia Legendi wird auf Dauer erteilt.
 
-- a. in der Krankenversorgung tätige Habilitandinnen oder Habilitanden sollen sich über eine hochgradige und anerkannte klinische Kompetenz in ihrem Spezialgebiet auszeichnen,
-- b. die Habilitandin oder der Habilitand muss ihre oder seine Eigenleistung in Wissenschaft, Lehre, Vortragstätigkeit und gegebenenfalls Krankenversorgung darlegen,
-- c. [^2] mindestens fünfzehn Originalpublikationen müssen in ausgewiesenen Zeitschriften erschienen oder zur Publikation angenommen sein. Falls weniger als fünfzehn Publikationen vorgelegt werden, müssen sich diese durch eine besondere Qualität auszeichnen. «Case reports» können nur in Ausnahmefällen als Originalarbeiten angerechnet werden, wenn es sich um einen innovativen Beitrag handelt. Bei mindestens sechs der Publikationen muss die Habilitandin bzw. der Habilitand Erst- oder Letztautorin bzw. Erst- oder Letztautor sein,
-- d. die Habilitandin oder der Habilitand muss eine Schulung in Didaktik nachweisen,
-- e. [^2] die Habilitandin oder der Habilitand muss den Nachweis erbringen, dass sie oder er in den letzten drei Jahren Lehrveranstaltungen von insgesamt mindestens 14 Stunden im Rahmen der Aus-, Weiter- oder Fortbildung der Humanmedizin erbracht hat,
-- f. das Habilitationsgesuch ist in der Regel vor Vollendung des 40. Altersjahres einzureichen.
+<sup>2</sup> Die Lehrtätigkeit von Privatdozentinnen und Privatdozenten richtet sich nach §§ 12 und 12 a der Universitätsordnung der Universität Zürich vom 4. Dezember 1998 (UniO)[^4].
 
-###### § 6 Habilitationsgesuch
+<sup>3</sup> Die Fakultät sorgt dafür, dass die Privatdozentinnen und Privatdozenten, die in Institutionen der Universitären Medizin Zürich (UMZH) akademisch tätig sind, angemessen an der Lehre im Rahmen der Studienprogramme in Human-, Zahn- oder Chiropraktischer Medizin beteiligt werden.
 
-Die Habilitandin oder der Habilitand reicht der zuständigen Fachvertreterin oder dem zuständigen Fachvertreter die Habilitationsschrift, das Curriculum vitae und die Publikationsliste zuhanden der Fachbereichsversammlung ein. Die Fachbereichsversammlung nimmt unter Beizug des Antrages der Fachvertreterin oder des Fachvertreters Stellung zu den eingereichten Unterlagen zuhanden der Beförderungskommission.
+# B. Habilitation
 
-###### § 7 Habilitationsunterlagen
+###### § 4 Allgemeine Voraussetzungen
 
-Nach Stellungnahme der Fachbereichsversammlung hat die Habilitandin oder der Habilitand dem Dekanat der Medizinischen Fakultät einzureichen:
+Voraussetzungen für die Habilitation sind:
 
-- a. je vier Exemplare der Habilitationsschrift,
-- b. [^2] die Zusammenfassung der Habilitationsschrift auf maximal drei A4-Seiten (13-fach),
-- c. [^2] eine Auswahl von drei Arbeiten hoher wissenschaftlicher Qualität (3-fach in Kopien). Bei einer kumulativen Habilitationsschrift dürfen diese nicht identisch mit denen der kumulativen Habilitationsschrift sein und müssen entsprechend markiert werden,
-- d. die Publikationsliste (13-fach),
-- e. bei kumulativen Habilitationsschriften müssen die verwendeten Arbeiten in der Publikationsliste gekennzeichnet sein. Die besten drei Orginalpublikationen der kumulativen Habilitationsschrift sind zusätzlich zu markieren,
-- f. das Curriculum vitae (13-fach),
-- g. drei Themenvorschläge für die Probevorlesung, von denen nur eines aus dem engeren Gebiet der Habilitationsschrift stammen darf,
-- h. einen ausführlichen Antrag der Fachvertreterin oder des Fachvertreters (13-fach).
+- a. erfolgreicher Abschluss auf der Doktoratsstufe an der Universität Zürich oder an einer anderen in- oder ausländischen universitären Hochschule oder wissenschaftlichen Forschungseinrichtung mit der Befugnis zur Führung des entsprechenden Titels,
+- b. ausgewiesene akademische und bei entsprechenden Lehrgebieten klinische Qualifikation im Fachgebiet der Habilitation,
+- c. wissenschaftliche Publikationstätigkeit,
+- d. nachgewiesene Lehrtätigkeit und pädagogisch-didaktische Fähigkeiten.
 
-###### § 8 Gutachtervorschläge
+###### § 5 Publikationstätigkeit
 
-Der Habilitandin oder dem Habilitanden ist es freigestellt, mit dem Habilitationsgesuch eine Liste mit Vorschlägen für vier Gutachterinnen oder Gutachter einzureichen, wobei zwei der vorgeschlagenen Gutachterinnen oder Gutachter Mitglieder auswärtiger wissenschaftlicher Institutionen sein sollen.
+<sup>1</sup> Die Habilitandin oder der Habilitand muss eine fortlaufende wissenschaftliche Leistung nachweisen, die sich in der Publikationsliste widerspiegelt.
 
-###### § 9 Ergänzungen
+<sup>2</sup> Mindestens 15 Originalpublikationen müssen in international anerkannten peer-reviewed Fachzeitschriften erschienen oder zur Publikation angenommen worden sein.
 
-Nach Einreichen der Habilitationsunterlagen dürfen keine weiteren Ergänzungen nachgereicht werden.
+<sup>3</sup> Bei mindestens acht Originalpublikationen muss die Erst- oder Letztautorschaft der Habilitandin oder des Habilitanden vorliegen. Davon darf bei höchstens drei dieser Publikationen eine Co-Erst- oder Co-Letztautorschaft vorliegen.
 
-###### § 10 Bestellung von Gutachterinnen oder Gutachtern
+<sup>4</sup> Die Beförderungskommission entscheidet über die Erfüllung der Anforderungen. Dabei kann sie in begründeten Ausnahmefällen, insbesondere bei Publikationen in herausragenden, fachübergreifenden Zeitschriften, auf die Erfüllung einzelner Anforderungen verzichten.
 
-Falls die formalen Voraussetzungen erfüllt sind, bestimmt die Beförderungskommission als Habilitationskommission in der Regel zwei Gutachterinnen oder zwei Gutachter, wovon mindestens eine oder einer von einer auswärtigen wissenschaftlichen Institution sein muss, sowie den Titel der Probevorlesung.
+<sup>5</sup> In den von der Habilitandin oder vom Habilitanden ausgewählten fünf besten Arbeiten muss der geleistete Beitrag sowie die Bedeutung der Arbeit summarisch skizziert werden.
 
-###### § 11 Gutachten
+<sup>6</sup> «Case reports» sowie Kommentare und weitere kurze Mitteilungen an die Redaktionsleitung werden nicht als Originalpublikationen angerechnet.
 
-<sup>1</sup> Nach Eintreffen der Gutachten, welche zu der Habilitationsschrift und den weiteren eingereichten Unterlagen Stellung nehmen, wird deren Ergebnis durch die Beförderungskommission besprochen und eine schriftliche Empfehlung an die Fakultät verfasst.
+###### § 6 Lehrtätigkeit
 
-<sup>2</sup> Bei Annahme unter Vorbehalt oder Ablehnung teilt dies die Beförderungskommission der Fachvertreterin oder dem Fachvertreter der Habilitandin oder des Habilitanden mit.[^2]
+<sup>1</sup> Die Habilitandin oder der Habilitand hat nachzuweisen, dass sie oder er in den letzten drei Jahren Lehrveranstaltungen und/oder Lehrtätigkeiten von mindestens 28 Stunden im Rahmen der Studienprogramme in Human-, Zahn- oder Chiropraktischer Medizin an der Medizinischen Fakultät der Universität Zürich durchgeführt hat.
 
-###### § 12 Überarbeitung der Habilitationsschrift
+<sup>2</sup> Die Prodekanin oder der Prodekan Lehre kann in fachlich begründeten Ausnahmefällen auf Antrag der Gesuchstellerin oder des Gesuchstellers die Lehrleistung im gleichen Umfang an anderen Fakultäten der Universität Zürich oder an einer anderen Universität innerhalb des Bildungsnetzwerks Medizin anerkennen.
 
-Eine einmalige Überarbeitung der Habilitationsschrift bei insgesamt nicht grundlegend ins Gewicht fallenden Mängeln ist nach Rücksprache der Beförderungskommission mit der Habilitandin oder dem Habilitanden möglich. Eine eingehende inhaltliche Überarbeitung oder Ergänzung der Habilitationsschrift im Rahmen des eingeleiteten Verfahrens ist jedoch ausgeschlossen.
+<sup>3</sup> Als Teil der erforderlichen Lehrleistung werden von der Habilitandin oder dem Habilitanden betreute abgeschlossene Masterarbeiten angerechnet.
 
-###### § 13 Rückzug des Habilitationsgesuchs
+<sup>4</sup> Das Studiendekanat der Medizinischen Fakultät legt fest, welche Lehrveranstaltungen und Lehrtätigkeiten im Sinne von Abs. 1–3 anrechenbar sind.
 
-Ein Rückzug des Habilitationsgesuchs muss schriftlich durch die Habilitandin oder den Habilitanden erfolgen. Es ist danach nur ein Neuantrag möglich.
+###### § 7 Weitere Anforderungen
 
-###### § 14 Probevorlesung
+<sup>1</sup> Die Habilitandin oder der Habilitand legt ihre oder seine Eigenständigkeit in Lehre, Forschung und gegebenenfalls in der Gesundheits- und Patientenversorgung im Rahmen des Habilitationsgesuchs dar.
 
-<sup>1</sup> Die Habilitandin oder der Habilitand hat vor der Fakultätsversammlung eine Probevorlesung zu halten. Gleichzeitig ist über deren Inhalt eine Zusammenfassung abzugeben.
+<sup>2</sup> Die Fähigkeit, das Fachgebiet angemessen universitär zu vertreten, wird in erster Linie mittels akademischer Kriterien erfasst. Dazu gehören die Einwerbung von kompetitiven Drittmitteln, Patentanmeldungen, Auslandaufenthalte, internationale Vernetzung, Vortragstätigkeit an internationalen wissenschaftlichen Tagungen, Auszeichnungen, Preise sowie weitere akademische Leistungen.
 
-<sup>2</sup> Die Beförderungskommission bestimmt in Absprache mit der Dekanin oder dem Dekan den Zeitpunkt der Probevorlesung.
+<sup>3</sup> Will die Kandidatin oder der Kandidat in einem klinischen Fach habilitieren, verfügt sie oder er über eine abgeschlossene fachärztliche Weiterbildung im Fachgebiet der Habilitation und weist, wo vorhanden, einen entsprechenden, in der Schweiz anerkannten Titel als Fachärztin oder Facharzt vor.
 
-<sup>3</sup> Die Kommissionspräsidentin oder der Kommissionspräsident informiert die Habilitandin oder den Habilitanden zwei Wochen vor der entsprechenden Fakultätsversammlung über Thema und Ablauf der Probevorlesung.
+<sup>4</sup> Die Beförderungskommission entscheidet über die Erfüllung der Anforderungen. Dabei kann sie in begründeten Ausnahmefällen auf einzelne Anforderungen verzichten.
 
-<sup>4</sup> Der Vortrag soll frei in deutscher oder englischer Sprache gehalten werden und höchstens zehn Minuten dauern. Zur Illustration des Vortrages können Hilfsmittel wie Hellraum- oder Diaprojektor und Notebook benutzt werden, wobei die Bilddarstellungen angemessen sein sollen. Anschliessend an den Vortrag erfolgt eine 5-minütige Diskussion mit der Habilitandin oder dem Habilitanden.
+###### § 8 Habilitationsschrift
 
-###### § 15 Entscheid über das Habilitationsgesuch
+<sup>1</sup> Die Habilitationsschrift besteht in der Regel aus einer kumulativen Habilitation, die nach thematischen Schwerpunkten gegliedert ist, sowie einer allgemeinen Einführung und Schlussdiskussion. Sie kann auf Deutsch oder Englisch verfasst werden.
 
-<sup>1</sup> Auf den Termin der Probevorlesung werden den Fakultätsmitgliedern Curriculum vitae, Publikationsliste, Fachvertretergutachten sowie die Expertengutachten zugesandt. Die vollständigen Habilitationsakten liegen im Dekanat zur Einsicht für die Fakultätsmitglieder auf.
+<sup>2</sup> Die Habilitationsschrift kann nach vorgängiger Erlaubnis durch die Präsidentin oder den Präsidenten der Beförderungskommission als Monografie eingereicht werden.
 
-<sup>2</sup> An der Fakultätsversammlung erfolgt, unter Berücksichtigung der eingereichten Habilitationsunterlagen, nach Probevorlesung und Diskussion die Abstimmung. Hat die Fakultätsversammlung sowohl die schriftliche als auch die mündliche Habilitationsleistung als genügend beurteilt, so stellt sie der Erweiterten Universitätsleitung Antrag auf Erteilung der Venia Legendi in den von ihr bezeichneten Fachgebieten. Andernfalls lautet der Antrag auf Abweisung des Habilitationsgesuchs.
+<sup>3</sup> Die Habilitationsschrift darf nur Publikationen umfassen, die nicht bereits für andere wissenschaftliche Qualifikationsarbeiten (z.B. Dissertation) verwendet wurden.
 
-###### § 16 Umhabilitation
+<sup>4</sup> Der wissenschaftliche Beitrag der Habilitationsschrift muss einem internationalen Vergleich im Fachgebiet standhalten und neue Ergebnisse und Erkenntnisse enthalten, die durch wissenschaftlich anerkannte Methoden erarbeitet wurden.
 
-<sup>1</sup> Umhabilitieren können sich Personen, die bereits an einer anderen Hochschule erfolgreich habilitiert haben.
+<sup>5</sup> Die Originalität und Relevanz der erarbeiteten Ergebnisse und Erkenntnisse müssen in der Schlussdiskussion der Habilitationsschrift hervorgehoben werden.
 
-<sup>2</sup> Das Verfahren der Umhabilitation verläuft mit den folgenden Modifikationen analog dem Habilitationsverfahren:
+###### § 9 Mündliche Habilitationsleistung
 
-- a. Die verantwortliche Fachvertreterin oder der verantwortliche Fachvertreter gibt gegenüber der Beförderungskommission eine kurze schriftliche Beurteilung der Persönlichkeit der Habilitandin oder des Habilitanden ab.
-- b. Die Beförderungskommission bestimmt zwei bis drei ihrer Mitglieder als Gutachterinnen oder Gutachter, welche die Unterlagen der Habilitandin oder des Habilitanden prüfen, wobei keine externe Gutachterin oder kein externer Gutachter herbeigezogen werden muss. Das Ergebnis der Begutachtung wird in der Beförderungskommission besprochen, und es wird eine schriftliche Empfehlung an die Fakultät verfasst.
+<sup>1</sup> Die mündliche Habilitationsleistung besteht aus einem öffentlichen Probevortrag von in der Regel mindestens zehn Minuten. Die Probevorträge werden im Rahmen von Habilitationssymposien, die durch die Medizinische Fakultät organisiert werden, gehalten.
 
-###### § 17 Akteneinsichtsrecht
+<sup>2</sup> Die Habilitandin oder der Habilitand soll ein abgegrenztes Thema auf wissenschaftlichem Niveau verständlich darlegen und ihre oder seine didaktischen Fähigkeiten unter Beweis stellen.
 
-<sup>1</sup> Gesuche um Akteneinsicht sind an die zuständige Instanz zu richten. Bis zur Antragstellung an die Erweiterte Universitätsleitung auf Nichterteilung oder Erteilung der Venia Legendi ist die Fakultät, danach die Erweiterte Universitätsleitung zuständig.
+<sup>3</sup> Im Anschluss an den öffentlichen Probevortrag findet eine Diskussion darüber statt.
 
-<sup>2</sup> Die Akteneinsicht wird in der Regel erst nach Eröffnung des Entscheides der Erweiterten Universitätsleitung gewährt.
+<sup>4</sup> Bei Ablehnung der mündlichen Habilitationsleistung kann sie einmal wiederholt werden.
 
-<sup>3</sup> Die zuständige Instanz kann bei Vorliegen von wichtigen Gründen die Akteneinsicht beschränken und die Bekanntgabe der Namen der Gutachterinnen und Gutachter verweigern.
+# C. Habilitationsverfahren
 
-###### § 18 Pflichtexemplare
+###### § 10 Zweck
 
-<sup>1</sup> Nach Erteilung der Venia Legendi müssen innert Jahresfrist sieben Exemplare der Habilitationsschrift an die folgenden Institutionen abgeliefert werden: sechs Exemplare an die Zentralbibliothek Zürich sowie ein Exemplar an die Klinik der Habilitandin oder des Habilitanden.
+Das Habilitationsverfahren dient der Prüfung der Befähigung, ein Fachgebiet in Forschung und Lehre selbstständig an der Universität zu vertreten.
 
-<sup>2</sup> Wenn die Habilitation aus einer oder mehreren Publikationen besteht, muss dazu eine Titelseite erstellt und daran anschliessend die Zusammenfassung mit eingebunden werden.
+###### § 11 Anforderungen an das Habilitationsgesuch
 
-###### § 19[^3] Lehrtätigkeit
+Das Habilitationsgesuch muss folgende Unterlagen umfassen:
 
-Die Privatdozentinnen und Privatdozenten sind verpflichtet, jährlich Lehrveranstaltungen von mindestens 14 Stunden im Rahmen der human- oder zahnmedizinischen Ausbildung durchzuführen. In fachlich begründeten und von der Prodekanin oder dem Prodekan Lehre anerkannten Ausnahmefällen kann die Lehrverpflichtung im gleichen Umfang in der ärztlichen Weiter- und Fortbildung und an anderen Fakultäten der Universität Zürich erfolgen. Die Dekanin oder der Dekan kann die Privatdozentinnen und Privatdozenten von der Lehrverpflichtung auf begründetes Gesuch hin entbinden.
+- a. Habilitationsschrift mit einer Zusammenfassung im Umfang von höchstens 300 Worten sowie eine Selbstdeklaration, dass die Arbeit eigenständig, in eigenen Worten und ohne unerlaubte Hilfe verfasst wurde,
+- b. Curriculum Vitae, mit Angaben zu allfälligen Preisen und Auszeichnungen,
+- c. Publikationsverzeichnis, mit Bezeichnung der fünf besten Arbeiten gemäss § 5 Abs. 5,
+- d. Drittmittelverzeichnis, mit Angabe der Rolle (haupt- oder mitantragstellend),
+- e. Liste von höchstens vier infrage kommenden Gutachterinnen oder Gutachtern (in der Regel geschlechtsparitätisch), je zwei interne (Universität Zürich) und zwei externe; die Beziehungen zu den Genannten sind offenzulegen mit einer Erklärung der Habilitandin oder des Habilitanden, dass kein Ausstandsgrund vorliegt,
+- f. Nachweis über bisherige Lehrtätigkeit und pädagogisch-didaktische Fähigkeiten sowie Angaben zu betreuten Bachelor- oder Masterarbeiten und Dissertationen,
+- g. Doktoratsurkunde; bei klinisch tätigen Personen zusätzlich Facharzttitel gemäss § 7 Abs. 3,
+- h. Erklärung, ob bereits ein Habilitationsverfahren an einer anderen Hochschule eröffnet wurde,
+- i. Nachweis und Erläuterung der Verbindung zur Universität Zürich, zu einem der universitären Spitäler oder der Lehr- und Partnerspitäler der Medizinischen Fakultät,
+- j. das Gutachten der Fachvertreterin oder des Fachvertreters.
 
-<sup>2</sup> Bei wiederholter qualitativ oder quantitativ unzureichender Lehrtätigkeit kann die Fakultätsversammlung Antrag auf Entzug der Venia Legendi zuhanden der Erweiterten Universitätsleitung stellen.[^4]
+###### § 12 Einleitung des Verfahrens
 
-###### § 20 Antrittsvorlesung
+<sup>1</sup> Das vollständige Habilitationsgesuch wird der Dekanin oder dem Dekan eingereicht.
 
-Innerhalb eines Jahres nach Erteilung der Venia Legendi sind die Privatdozentinnen und Privatdozenten verpflichtet, eine öffentliche Antrittsvorlesung zu halten.
+<sup>2</sup> Die Dekanin oder der Dekan prüft das Gesuch auf Vollständigkeit der Unterlagen und leitet es an den zuständigen Fachbereich mit einer Empfehlung über das Eintreten weiter.
 
-###### § 21 Schlussbestimmung
+<sup>3</sup> Die Fachvertreterin oder der Fachvertreter des zuständigen Fachbereichs vertritt das Gesuch vor den Mitgliedern des Fachbereichs.
 
-Diese Habilitationsordnung tritt am 1. September 2004 in Kraft.
+<sup>4</sup> Fällt die Prüfung der eingereichten Unterlagen durch die Mitglieder des Fachbereichs positiv aus, wird das Habilitationsgesuch an die Beförderungskommission weitergeleitet.
 
-[^1]: OS 59, 435.
-[^2]: Fassung gemäss URB vom 25. August 2008 (OS 63, 513). In Kraft seit 1. Oktober 2008.
-[^3]: Fassung gemäss URB vom 23. Oktober 2006 (OS 61, 383). In Kraft seit 1. November 2006.
-[^4]: Eingefügt durch URB vom 25. August 2008 (OS 63, 513). In Kraft seit 1. Oktober 2008.
+<sup>5</sup> Sind die Anforderungen für die Durchführung des Habilitationsverfahrens offensichtlich nicht erfüllt, stellt der Fachbereich einen begründeten Antrag an die Dekanin oder den Dekan auf Nichteintreten. Die Dekanin oder der Dekan erlässt eine begründete Verfügung. Eine Wiedereinreichung zu einem späteren Zeitpunkt ist möglich.
+
+###### § 13 Begutachtung der Habilitationsschrift
+
+<sup>1</sup> Die Beförderungskommission prüft die Habilitationsschrift und beauftragt die Gutachterinnen und Gutachter.
+
+<sup>2</sup> Die Habilitationsschrift wird von mindestens zwei Personen begutachtet, die Fakultätsmitglieder oder emeritierte Professorinnen oder Professoren sind. Eine Gutachterin oder ein Gutachter muss einer anderen in- oder ausländischen universitären Hochschule oder wissenschaftlichen Forschungseinrichtung angehören.
+
+<sup>3</sup> Die Gutachterinnen und Gutachter beurteilen die Eigenständigkeit und die akademische Qualifikation der Habilitandin oder des Habilitanden sowie die Qualität der Forschung, die wissenschaftliche Relevanz, Originalität und Sorgfalt, die in der Habilitationsschrift zum Ausdruck kommen.
+
+<sup>4</sup> Die Beförderungskommission entscheidet gestützt auf die eingeholten Gutachten über die Annahme oder Ablehnung der Habilitationsschrift zuhanden der Fakultätsversammlung.
+
+<sup>5</sup> Bei leichten Mängeln kann die Habilitationsschrift zur Überarbeitung zurückgegeben werden.
+
+###### § 14 Prüfung der mündlichen Habilitationsleistung
+
+<sup>1</sup> Die mündliche Habilitationsleistung besteht aus einem mindestens zehnminütigen öffentlichen Probevortrag mit anschliessender Diskussion.
+
+<sup>2</sup> Für die Prüfung der mündlichen Habilitationsleistung muss ein Gremium aus Fakultätsmitgliedern, Mitgliedern der Beförderungskommission und Ständevertretungen anwesend sein. Ständevertretungen, die nicht habilitiert sind, nehmen mit beratender Stimme am Probevortrag teil.
+
+<sup>3</sup> Das Prüfgremium teilt der Beförderungskommission die Annahme oder Ablehnung der mündlichen Habilitationsleistung mit.
+
+###### § 15 Fakultätsentscheid
+
+<sup>1</sup> Die Fakultätsversammlung beschliesst auf Antrag der Beförderungskommission über die Erteilung der Venia Legendi zuhanden der Erweiterten Universitätsleitung.
+
+<sup>2</sup> Über die Nichterteilung der Venia Legendi entscheidet die Fakultätsversammlung in eigener Kompetenz.
+
+###### § 16 Umhabilitierung
+
+<sup>1</sup> Personen, die sich bereits an einer anderen Hochschule unter vergleichbaren Bedingungen habilitiert haben, können sich umhabilitieren, wenn sie die Voraussetzungen von § 4 erfüllen.
+
+<sup>2</sup> Die Dekanin oder der Dekan prüft das Gesuch auf Vollständigkeit der Unterlagen und leitet es an den zuständigen Fachbereich sowie die Beförderungskommission mit einer Empfehlung über das Eintreten weiter.
+
+<sup>3</sup> Der Fachbereich prüft das Gesuch unter Rücksprache mit der Fachvertreterin oder dem Fachvertreter und gibt eine Empfehlung zuhanden der Beförderungskommission ab.
+
+<sup>4</sup> Die Beförderungskommission bestimmt zwei bis drei ihrer Mitglieder als Gutachterinnen oder Gutachter, welche die eingereichten Unterlagen prüfen. Sie stellt gestützt auf das Ergebnis der Begutachtung Antrag an die Fakultätsversammlung.
+
+<sup>5</sup> Die mündliche Habilitationsleistung entfällt.
+
+<sup>6</sup> Die Fakultätsversammlung beschliesst auf Antrag der Beförderungskommission über die Erteilung der Venia Legendi zuhanden der Erweiterten Universitätsleitung.
+
+<sup>7</sup> Über die Nichterteilung der Venia Legendi entscheidet die Fakultätsversammlung in eigener Kompetenz.
+
+###### § 17 Antrittsvorlesung
+
+Die Privatdozentin oder der Privatdozent kann in der Regel innerhalb eines Jahres nach Erteilung der Venia Legendi eine öffentliche Antrittsvorlesung halten, sofern sie oder er noch keine Antrittsvorlesung an der Universität Zürich gehalten hat.
+
+###### § 18 Publikation der Habilitationsschrift
+
+Soweit die Habilitationsschrift nicht aus bereits publizierten Beiträgen besteht, ist sie innert zweier Jahre nach Abschluss des Habilitationsverfahrens zu veröffentlichen.
+
+# D. Schlussbestimmungen
+
+###### § 19 Weitere Bestimmungen
+
+Für den Entzug der Venia Legendi und das weitere Vorgehen zum Einsichtsrecht und Rechtsschutz gelten §§ 21–26 RVO Habil.
+
+###### § 20 Inkrafttreten
+
+<sup>1</sup> Diese Habilitationsordnung tritt unter Vorbehalt der Genehmigung[^5] durch die Erweiterte Universitätsleitung am 1. Dezember 2020 in Kraft.
+
+<sup>2</sup> Für die vor dem Datum des Inkrafttretens eingereichten Habilitationsgesuche gilt die Habilitationsordnung der Medizinischen Fakultät der Universität Zürich vom 30. August 2004.
+
+<sup>3</sup> Für bis zwölf Monate nach Inkrafttreten dieser Habilitationsordnung an der Medizinischen Fakultät der Universität Zürich eingereichte Habilitationen genügen die nach der früheren Habilitationsordnung geltenden Anforderungen an die Publikationen gemäss § 5 und die Lehrleistungen gemäss § 6.
+
+<sup>4</sup> Vorbehalten bleibt die RVO Habil.
+
+[^1]: OS 75, 509; Begründung siehe ABl 2020-09-11.
+[^2]: LS 415.11.
+[^3]: LS 415.23.
+[^4]: LS 415.111.
+[^5]: Von der Erweiterten Universitätsleitung genehmigt am 1. September 2020.
