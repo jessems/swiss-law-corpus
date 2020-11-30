@@ -4,154 +4,102 @@ sr: "783.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/348"
 title: "Verordnung vom 20. Mai 2020 über Übergangsmassnahmen zugunsten der Printmedien im Zusammenhang mit dem Coronavirus (Covid-19-Verordnung Printmedien)"
 lang: "de"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-348-20201008-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/348/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2020-348-20201201-de-xml-1.xml"
+format: "akn"
 ---
 
 783.03
-Verordnung
-über Übergangsmassnahmen zugunsten der Printmedien
-im Zusammenhang mit dem Coronavirus
+
+Verordnung<br>über Übergangsmassnahmen zugunsten der Printmedien im Zusammenhang mit dem Coronavirus
+
 (Covid-19-Verordnung Printmedien)
-vom 20. Mai 2020 (Stand am 8. Oktober 2020)
+
+vom 20. Mai 2020 (Stand am 1. Dezember 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 14 des Covid-19-Gesetzes vom 25. September 20201,2
+
+gestützt auf Artikel 14 des Covid-19-Gesetzes vom 25. September 2020[^1],[^2]
+
 verordnet:
 
-Art. 1
+###### Art. 1 Gegenstand
 
-Gegenstand
+Diese Verordnung regelt die finanzielle Unterstützung von abonnierten Tages- und Wochenzeitungen infolge der ausserordentlichen Lage im Zusammenhang mit dem Coronavirus (Covid-19).
 
-Diese Verordnung regelt die finanzielle Unterstützung von abonnierten Tages- und
-Wochenzeitungen infolge der ausserordentlichen Lage im Zusammenhang mit dem
-Coronavirus (Covid-19).
-Art. 2
-
-Geltungsbereich
+###### Art. 2 Geltungsbereich
 
 Diese Verordnung gilt für folgende abonnierte Zeitungen:
-a.
 
-Zeitungen nach Artikel 16 Absatz 4 Buchstabe a des Postgesetzes vom
-17. Dezember 20103 (PG) in Verbindung mit Artikel 36 Absätze 1 und 2 der
-Postverordnung vom 29. August 20124 (VPG);
+- a. Zeitungen nach Artikel 16 Absatz 4 Buchstabe a des Postgesetzes vom 17. Dezember 2010[^3] (PG) in Verbindung mit Artikel 36 Absätze 1 und 2 der Postverordnung vom 29. August 2012[^4] (VPG);
+- b. Tages- und Wochenzeitungen, die die Anforderungen nach Artikel 36 Absätze 1 und 2 VPG erfüllen, mit Ausnahme der Anforderung, dass die von einer unabhängigen und anerkannten Prüfstelle beglaubigte Auflage nicht mehr als 40 000 Exemplare pro Ausgabe aufweist.
 
-b.
+###### Art. 3 Höhe der Unterstützung und Verwendungszweck
 
-Tages- und Wochenzeitungen, die die Anforderungen nach Artikel 36 Absätze 1 und 2 VPG erfüllen, mit Ausnahme der Anforderung, dass die von
-einer unabhängigen und anerkannten Prüfstelle beglaubigte Auflage nicht
-mehr als 40 000 Exemplare pro Ausgabe aufweist.
+<sup>1</sup>
 
-Art. 3
+Der Bund leistet zur Unterstützung der abonnierten Tages- und Wochenzeitungen bis zum 30. November 2020 folgende einmalige Beiträge:[^5]
 
-Höhe der Unterstützung und Verwendungszweck
+- a. 12,5 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe a;
+- b. 5 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe b.
 
-1 Der Bund leistet zur Unterstützung der abonnierten Tages- und Wochenzeitungen
+<sup>1bis</sup>
 
-folgende einmalige Beiträge:
-a.
+Er leistet zur Unterstützung der abonnierten Tages- und Wochenzeitungen vom 1. Dezember 2020 bis zum 30. Juni 2021 folgende einmalige Beiträge:
 
-12,5 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe a;
+- a. 14,585 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe a;
+- b. 5,835 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe b.[^6]
 
-b.
+<sup>1ter</sup> Tritt diese Verordnung vor dem 30. Juni 2021 ausser Kraft, so werden die Beträge nach Absatz 1<sup>bis</sup> *pro rata temporis* gekürzt.[^7]
 
-5 Millionen Franken für die Zeitungen nach Artikel 2 Buchstabe b.
+<sup>2</sup> Die Beiträge werden zur Finanzierung von befristeten Übergangsmassnahmen und unabhängig von der Zustellermässigung nach Artikel 16 Absatz 4 Buchstabe a PG[^8] geleistet.
 
-AS 2020 1765
-1
-SR 818.102
-2
-Fassung gemäss Ziff. I 4 der V vom 7. Okt. 2020 über die Abstützung der Covid-19Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
-3
-SR 783.0
-4
-SR 783.01
+<sup>3</sup> Sie werden nur geleistet, wenn sich die betreffende Herausgeberin oder der betreffende Herausgeber gegenüber dem Bundesamt für Kommunikation (BAKOM) schriftlich verpflichtet, für die Geschäftsjahre 2020 und 2021 keine Dividende auszuschütten.[^9]
 
-1
+###### Art. 4 Übergangsmassnahmen
 
-783.03
+<sup>1</sup> Die Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen nach Artikel 2 Buchstabe a durch die Schweizerische Post werden vollständig vom Bund getragen.
 
-Post
+<sup>2</sup> An den Kosten für die Tageszustellung durch die Schweizerische Post von abonnierten Zeitungen nach Artikel 2 Buchstabe b beteiligt sich der Bund mit 27 Rappen pro zugestelltem Zeitungsexemplar.
 
-2 Die Beiträge werden zur Finanzierung von befristeten Übergangsmassnahmen und
+<sup>3</sup> Nicht zu den vom Bund getragenen Kosten nach den Absätzen 1 und 2 zählen die Kosten für Fremdbeilagen.
 
-unabhängig von der Zustellermässigung nach Artikel 16 Absatz 4 Buchstabe a PG5
-geleistet.
-3 Sie werden nur geleistet, wenn sich die betreffende Herausgeberin oder der betreffende Herausgeber gegenüber dem Bundesamt für Kommunikation (BAKOM)
-schriftlich verpflichtet, für das Geschäftsjahr 2020 keine Dividende auszuschütten.
+<sup>4</sup> Übersteigt die Anzahl Exemplare einer Zeitung in der Tageszustellung nach Artikel 2 Buchstabe a oder b in einem Rechnungsmonat den Durchschnitt der Vorjahresmenge um mehr als 10 Prozent, so werden im Rahmen dieser Verordnung die entsprechenden Kosten nicht vom Bund getragen.
 
-Art. 4
+###### Art. 5 Verfahren
 
-Übergangsmassnahmen
+<sup>1</sup> Die Herausgeberinnen und Herausgeber von Zeitungen nach Artikel 2 Buchstabe b reichen dem BAKOM ein schriftliches Gesuch um Unterstützung nach dieser Verordnung ein.
 
-1 Die Kosten für die Tageszustellung von abonnierten Tages- und Wochenzeitungen
+<sup>2</sup> Heisst das BAKOM das Gesuch gut, so hat die Herausgeberin oder der Herausgeber rückwirkend ab Inkrafttreten dieser Verordnung Anspruch auf Leistungen nach dieser Verordnung.
 
-nach Artikel 2 Buchstabe a durch die Schweizerische Post werden vollständig vom
-Bund getragen.
-2 An den Kosten für die Tageszustellung durch die Schweizerische Post von abon-
+<sup>3</sup> Das BAKOM meldet der Schweizerischen Post die anspruchsberechtigten Titel nach Artikel 2.
 
-nierten Zeitungen nach Artikel 2 Buchstabe b beteiligt sich der Bund mit 27 Rappen
-pro zugestelltem Zeitungsexemplar.
-3 Nicht zu den vom Bund getragenen Kosten nach den Absätzen 1 und 2 zählen die
-Kosten für Fremdbeilagen.
-4 Übersteigt die Anzahl Exemplare einer Zeitung in der Tageszustellung nach Artikel 2 Buchstabe a oder b in einem Rechnungsmonat den Durchschnitt der Vorjahresmenge um mehr als 10 Prozent, so werden im Rahmen dieser Verordnung die
-entsprechenden Kosten nicht vom Bund getragen.
+<sup>4</sup> Die Schweizerische Post meldet dem BAKOM die Zustellkosten nach Artikel 4 für die Tageszustellung der Zeitungen nach Artikel 2. Die allfällige Zustellermässigung nach Artikel 16 Absatz 4 Buchstabe a PG[^10] ist separat auszuweisen.
 
-Art. 5
+<sup>5</sup> Das BAKOM überweist der Schweizerischen Post die Beiträge nach dieser Verordnung. Die Schweizerische Post schreibt diese Beiträge den Herausgeberinnen und Herausgebern von Zeitungen nach Artikel 2 auf der nächsten Rechnung gut.
 
-Verfahren
+###### Art. 6 Vollzug
 
-1 Die Herausgeberinnen und Herausgeber von Zeitungen nach Artikel 2 Buchstabe b
+<sup>1</sup> Das BAKOM vollzieht diese Verordnung.
 
-reichen dem BAKOM ein schriftliches Gesuch um Unterstützung nach dieser Verordnung ein.
-2 Heisst das BAKOM das Gesuch gut, so hat die Herausgeberin oder der Herausge-
+<sup>2</sup> Es prüft, ob die Herausgeberin oder der Herausgeber die Bedingung nach Artikel 3 Absatz 3 einhält. Hält sie oder er die Bedingung nicht ein, so verpflichtet das BAKOM die Herausgeberin oder den Herausgeber, die nach dieser Verordnung erhaltenen Beiträge zurückzuzahlen.
 
-ber rückwirkend ab Inkrafttreten dieser Verordnung Anspruch auf Leistungen nach
-dieser Verordnung.
-3 Das BAKOM meldet der Schweizerischen Post die anspruchsberechtigten Titel
-nach Artikel 2.
-4 Die Schweizerische Post meldet dem BAKOM die Zustellkosten nach Artikel 4 für
+###### Art. 7 Inkrafttreten und Geltungsdauer
 
-die Tageszustellung der Zeitungen nach Artikel 2. Die allfällige Zustellermässigung
-nach Artikel 16 Absatz 4 Buchstabe a PG6 ist separat auszuweisen.
-5 Das BAKOM überweist der Schweizerischen Post die Beiträge nach dieser Verordnung. Die Schweizerische Post schreibt diese Beiträge den Herausgeberinnen
-und Herausgebern von Zeitungen nach Artikel 2 auf der nächsten Rechnung gut.
+<sup>1</sup> Diese Verordnung tritt am 1. Juni 2020 in Kraft.
 
-5
-6
+<sup>2</sup> Sie gilt für die Dauer von sechs Monaten ab Inkrafttreten.
 
-2
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2021 verlängert.[^11]
 
-SR 783.0
-SR 783.0
-
-Covid-19-Verordnung Printmedien
-
-Art. 6
-
-783.03
-
-Vollzug
-
-1 Das BAKOM vollzieht diese Verordnung.
-2 Es prüft, ob die Herausgeberin oder der Herausgeber die Bedingung nach Artikel 3
-Absatz 3 einhält. Hält sie oder er die Bedingung nicht ein, so verpflichtet das
-BAKOM die Herausgeberin oder den Herausgeber, die nach dieser Verordnung
-erhaltenen Beiträge zurückzuzahlen.
-
-Art. 7
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 1. Juni 2020 in Kraft.
-2 Sie gilt für die Dauer von sechs Monaten ab Inkrafttreten.
-
-3
-
-783.03
-
-4
-
-Post
+[^1]: SR 818.102
+[^2]: Fassung gemäss Ziff. I 4 der V vom 7. Okt. 2020 über die Abstützung der Covid-19-Verordnungen auf das Covid-19-Gesetz, in Kraft seit 8. Okt. 2020 (AS 2020 3971).
+[^3]: SR 783.0
+[^4]: SR 783.01
+[^5]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4671).
+[^6]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4671).
+[^7]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4671).
+[^8]: SR 783.0
+[^9]: Fassung gemäss Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4671).
+[^10]: SR 783.0
+[^11]: Eingefügt durch Ziff. I der V vom 11. Nov. 2020, in Kraft seit 1. Dez. 2020 (AS 2020 4671).
