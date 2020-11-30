@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.11"
 title: "Verordnung zur Arbeitszeit"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2693/show_as_json"
+version: "2020-12-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.11/versions/2844/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3044"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Arbeitszeit
 
-Vom 04.01.2000 (Stand 01.01.2018)
+Vom 04.01.2000 (Stand 01.12.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -94,6 +94,8 @@ beschliesst:
 
 <sup>4</sup> Abweichungen von mehr als 80 Plusstunden am Jahresende verfallen entschädigungslos.
 
+<sup>4<sup>bis</sup></sup> Im Jahr 2020 wird keine Kappung der Stunden vorgenommen, die per Jahresende 80 Plusstunden übersteigen. Ende August 2021 verfällt der über 80 Plusstunden hinausgehende Teil des Zeitsaldos entschädigungslos. \*
+
 <sup>5</sup> … \*
 
 <sup>6</sup> Bei Auflösung des Arbeitsverhältnisses ist ein positiver Zeitsaldo abzutragen, wobei die Anstellungsbehörde im Ausnahmefall auf Antrag der oder des Vorgesetzten eine Barvergütung ausrichten kann. Bei Mitarbeitenden in den Lohnklassen 1-7 legt der oder die Vorgesetzte dem Antrag eine Stellungnahme des Personalamts bei. \*
@@ -118,7 +120,7 @@ beschliesst:
 
 <sup>2</sup> Der Zeitsaldo ist in der Regel stundenweise innerhalb der Gleitzeit zu kompensieren.
 
-<sup>3</sup> Solange der jährliche Ferienanspruch nicht vollständig bezogen oder geplant ist, darf pro Woche zudem maximal 1 Arbeitstag in Höhe der täglichen Sollarbeitszeit kompensiert werden. In derselben Woche darf keine Überzeit kompensiert werden.
+<sup>3</sup> … \*
 
 ###### § 8 Arbeitstage
 
@@ -508,6 +510,8 @@ GS 33.1033
 | 12.12.2017 | 01.01.2018 | § 18 | Titel geändert | GS 2017.076 |
 | 12.12.2017 | 01.01.2018 | § 18 Abs. 1 | geändert | GS 2017.076 |
 | 12.12.2017 | 01.01.2018 | § 18 Abs. 2 | geändert | GS 2017.076 |
+| 08.12.2020 | 01.12.2020 | § 7 Abs. 4<sup>bis</sup> | eingefügt | GS 2020.108 |
+| 08.12.2020 | 01.12.2020 | § 7c Abs. 3 | aufgehoben | GS 2020.108 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -526,6 +530,7 @@ GS 33.1033
 | § 7 | 25.10.2011 | 01.01.2012 | totalrevidiert | GS 37.664 |
 | § 7 Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
+| § 7 Abs. 4<sup>bis</sup> | 08.12.2020 | 01.12.2020 | eingefügt | GS 2020.108 |
 | § 7 Abs. 5 | 27.01.2015 | 01.03.2015 | aufgehoben | GS 2015.002 |
 | § 7 Abs. 6 | 27.01.2015 | 01.03.2015 | geändert | GS 2015.002 |
 | § 7 Abs. 7 | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
@@ -533,6 +538,7 @@ GS 33.1033
 | § 7a Abs. 2 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 7b | 25.10.2011 | 01.01.2012 | eingefügt | GS 37.664 |
 | § 7c | 27.01.2015 | 01.03.2015 | eingefügt | GS 2015.002 |
+| § 7c Abs. 3 | 08.12.2020 | 01.12.2020 | aufgehoben | GS 2020.108 |
 | § 8 Abs. 3 | 18.09.2012 | 01.01.2013 | geändert | GS 37.1039 |
 | § 9 Abs. 1 | 10.07.2001 | 01.01.2002 | geändert | GS 34.228 |
 | § 9 Abs. 3 | 18.09.2012 | 01.01.2013 | eingefügt | GS 37.1039 |
