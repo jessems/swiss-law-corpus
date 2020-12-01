@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.05.151220.5"
 title: "DÉCRET sur les mesures économiques destinées à lutter contre les effets du coronavirus (COVID-19) par un soutien aux entreprises, dans des cas de rigueur"
 lang: "fr"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/200643/fr"
+version: "2020-12-02"
+source: "https://www.lexfind.ch/tolv/210484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33414"
 format: "pdf"
 ---
 
 Entrée en vigueur dès le 02.12.2020 (Actuelle)
-Document généré le : 16.03.2021
+Document généré le : 10.11.2021
 
 DÉCRET
 900.05.151220.5
@@ -21,13 +21,21 @@ du 15 décembre 2020
 LE GRAND CONSEIL DU CANTON DE VAUD
 vu l'ordonnance du 25 novembre 2020 concernant les mesures pour les cas de rigueur
 destinées aux entreprises en lien avec l'épidémie de COVID-19 (ordonnance sur les cas de
-rigueur COVID-19)
-vu l'ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID19 en situation particulière (ordonnance COVID-19 situation particulière)
-vu l'article 125 de la Constitution du Canton de Vaud
-vu l'article 26a de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat
+rigueur COVID-19) [A]
+vu l'ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID19 en situation particulière (ordonnance COVID-19 situation particulière) [B]
+vu l'article 125 de la Constitution du Canton de Vaud [C]
+vu l'article 26a de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat [D]
 vu le préavis du Département de l'économie, de l'innovation et du sport (ci-après le
 département)
 décrète
+[A] Ordonnance du 25.11.2020 concernant les mesures pour les cas de rigueur destinées aux
+
+entreprises en lien avec l’épidémie de COVID-19 (RS 951.262)
+[B] Ordonnance du 19.06.2020 sur les mesures destinées à lutter contre l’épidémie de COVID-19 en
+
+situation particulière (RS 818.101.26)
+[C] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[D] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
 
 Section I
 Art. 1
@@ -45,6 +53,8 @@ perdu ») ou de cautionnements de crédits bancaires.
 
 3 Il n'existe aucun droit à l'obtention du soutien financier prévu par le présent décret.
 
+1
+
 Art. 2
 
 Moyens financiers
@@ -56,9 +66,7 @@ décret.
 2 Le Conseil d'Etat est compétent pour porter ce montant à un maximum de 50 millions de francs, si
 
 l'entier des moyens prévus pour l'aide aux établissements contraints à la fermeture au cours de la
-deuxième vague de coronavirus selon l'arrêté du 25 novembre 2020 n'est pas utilisé.
-
-1
+deuxième vague de coronavirus selon l'arrêté du 25 novembre 2020[E] n'est pas utilisé.
 
 3 En cas de délégation du traitement des demandes d'aide à un tiers mandaté par l'Etat, les frais sont
 
@@ -66,7 +74,14 @@ couverts par les montants prévus aux alinéas 1 et 2.
 
 4 Les montants prévus aux alinéas 1 et 2 seront augmentés des montants fondés sur ordonnance sur
 
-les cas de rigueur COVID-19, sous réserve de l'approbation du présent décret par le SECO.
+les cas de rigueur COVID-19[A], sous réserve de l'approbation du présent décret par le SECO.
+
+[A] Ordonnance du 25.11.2020 concernant les mesures pour les cas de rigueur destinées aux
+
+entreprises en lien avec l’épidémie de COVID-19 (RS 951.262)
+[E] Arrêté du 25.11.2020 sur l'aide aux établissements contraints à la fermeture au cours de la
+
+deuxième vague de coronavirus (COVID-19) (BLV 900.05.251120.1)
 
 Art. 3
 
@@ -84,7 +99,8 @@ au total plus de 10 % du capital, de manière directe ou indirecte; ou
 
 b.
 
-qui a déjà bénéficié d'un soutien financier de l'Etat ou de la Confédération au sens de l'article 8 al. 1.
+qui a déjà bénéficié d'un soutien financier de l'Etat ou de la Confédération au sens de l'article 8,
+alinéa 1.
 
 Art. 4
 
@@ -111,6 +127,8 @@ Date de création, siège et chiffre d'affaires de référence
 
 1 L'entreprise doit remplir les conditions suivantes et en attester :
 
+2
+
 a.
 
 elle a été inscrite au registre du commerce avant le 1er mars 2020 ou, en cas de défaut de cette
@@ -130,9 +148,8 @@ et occupe la plus grande partie de ses salariés dans le canton de Vaud.
 3 Si l'entreprise a commencé son activité commerciale le 1er janvier 2020 ou plus tard, ou si elle a été
 
 créée en 2018 ou en 2019 et présente ainsi un exercice d'une durée supérieure à une année civile, le
-chiffre d'affaires moyen visé à l'article 5 al. 1 let. b), est celui qui a été réalisé entre le 1er janvier 2018
-et le 29 février 2020, calculé sur douze mois.
-2
+chiffre d'affaires moyen visé à l'article 5, alinéa 1, lettre b, est celui qui a été réalisé entre le 1er janvier
+2018 et le 29 février 2020, calculé sur douze mois.
 
 Art. 6
 
@@ -151,11 +168,11 @@ elle a pris des mesures qui s'imposent pour protéger ses liquidités et sa base
 c.
 
 elle n'a pas déjà bénéficié d'autres soutiens financiers COVID de l'Etat ou de la Confédération, à
-l'exception de ceux admis à l'article 8 al. 2.
+l'exception de ceux admis à l'article 8, alinéa 2.
 
-2 Est considérée comme rentable ou viable en vertu de l'article 6 al. 1 let. a, l'entreprise qui remplit les
+2 Est considérée comme rentable ou viable en vertu de l'article 6, alinéa 1, lettre a, l'entreprise qui
 
-conditions suivantes et en atteste :
+remplit les conditions suivantes et en atteste :
 a.
 
 elle n'était pas surendettée entre le 1er janvier 2019 et le 31 décembre 2019, après prise en compte
@@ -191,17 +208,17 @@ Restriction quant à l'utilisation de l'aide cas de rigueur
 
 a.
 
-b.
-
-Art. 8
-
 elle ne distribuera aucun dividende ou tantième, ne remboursera pas d'apports de capital et
 n'octroiera pas de prêts à ses propriétaires :
 1.
 
 pendant toute la durée du cautionnement ou de la garantie ;
 
+3
+
 2.
+
+b.
 
 pendant les 5 années suivant l'obtention d'une contribution non remboursable ou jusqu'à la
 restitution volontaire de cette contribution au canton.
@@ -210,6 +227,8 @@ elle ne transférera pas les fonds accordés à une société du groupe qui lui 
 indirectement et n'a pas son siège en Suisse ; il lui est toutefois permis en particulier de s'acquitter
 d'obligation préexistantes de paiement d'intérêts et d'amortissement à l'intérieur d'un groupe.
 
+Art. 8
+
 Interdiction du cumul des aides
 
 1 Il n'est pas alloué de soutien financier au sens du présent décret si l'entreprise a bénéficié d'un ou de
@@ -217,9 +236,6 @@ Interdiction du cumul des aides
 plusieurs soutiens financiers dans le cadre des mesures prises par les autorités fédérales et
 cantonales pour lutter contre les effets de la pandémie dans les domaines de la culture, du sport, des
 transports publics ou des médias.
-
-3
-
 2 Ne tombent pas sous le coup de l'interdiction du cumul des aides :
 
 a.
@@ -264,7 +280,7 @@ dans la limite des plafonds fixés à l'article 11.
 3 Le calcul et la forme du soutien financier dépend du montant du chiffre d'affaires de référence au
 
 sens de l'article 5, des charges d'exploitation au sens de l'article 10, et des aides COVID-19 au sens de
-l'article 8 al. 2 let. d :
+l'article 8, alinéa 2, lettre d :
 a.
 
 les entreprises dont le chiffre d'affaires de référence se situe entre 100'000 francs et 500'000 francs
@@ -280,11 +296,16 @@ l'entreprise reconnues selon l'article 10, à hauteur d'un pourcentage équivale
 d'affaires 2020 ; le soutien peut prendre la forme d'une aide à fonds perdu, d'un cautionnement ou
 des deux à la fois.
 
-4 Le montant calculé selon les dispositions de l'article 9 al. 3 let. a et b prend en considération le
+4
 
-montant versé au titre de l'arrêté du 25 novembre 2020 d'aide aux établissements contraints à la
-fermeture au cours de la deuxième vague de coronavirus, qui est considéré comme un acompte versé
+4 Le montant calculé selon les dispositions de l'article 9, alinéa 3, lettres a et b prend en considération
+
+le montant versé au titre de l'arrêté du 25 novembre 2020 d'aide aux établissements contraints à la
+fermeture au cours de la deuxième vague de coronavirus[E], qui est considéré comme un acompte versé
 au titre des cas de rigueur.
+[E] Arrêté du 25.11.2020 sur l'aide aux établissements contraints à la fermeture au cours de la
+
+deuxième vague de coronavirus (COVID-19) (BLV 900.05.251120.1)
 
 Art. 10
 
@@ -300,8 +321,6 @@ APG ;
 b.
 
 le loyer hors charges, le fermage ou les intérêts hypothécaires ;
-
-4
 
 c.
 
@@ -347,9 +366,11 @@ Demande
 
 1 L'entreprise qui s'estime éligible à la mesure de soutien dans des cas de rigueur dépose sa demande
 
-auprès du Service de la promotion de l'économie et de l'innovation (ci-après: "le Service") au moyen du
-formulaire en ligne dédié.
+auprès du Service de la promotion de l'économie et de l'innovation (ci-après: "le Service")[F] au moyen
+du formulaire en ligne dédié.
 2 Elle annexe à sa demande :
+
+5
 
 a.
 
@@ -384,8 +405,6 @@ sanitaires.
 
 3 L'entreprise qui dépose une demande au moyen du formulaire en ligne dédié :
 
-5
-
 a.
 
 s'engage sur l'honneur à respecter toutes les conditions prévues par le présent décret ;
@@ -405,6 +424,8 @@ les renseignements demandés dans le délai imparti, la demande est réputée re
 contrôles sont nécessaires.
 
 6 Le Service peut s'adjoindre les services de tiers mandatés afin de traiter les demandes.
+
+[F] Voir l'organigramme de l'Etat de Vaud
 
 Art. 14
 
@@ -432,12 +453,18 @@ Voies de droit
 
 30 jours dès leur notification.
 
+6
+
 2 La réclamation doit être écrite, brièvement motivée et adressée à l'autorité qui a statué, laquelle rend
 
 une nouvelle décision.
 
 3 La procédure est gratuite ; il n'est pas alloué de dépens.
-4 Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative s'appliquent.
+4 Au surplus, les dispositions de la loi du 28 octobre 2008 sur la procédure administrative[G]
+
+s'appliquent.
+
+[G] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 17
 
@@ -449,12 +476,11 @@ Suivi et contrôle
 au contrôle du respect des conditions d'octroi, notamment leurs pièces comptables et tout autre
 document jugé pertinent.
 
-3 Au surplus, les dispositions de la loi du 22 février 2005 sur les subventions relatives à leur suivi, leur
+3 Au surplus, les dispositions de la loi du 22 février 2005 sur les subventions[H] relatives à leur suivi, leur
 
 contrôle et leur révocation, ainsi qu'à la prescription et aux dispositions pénales, sont applicables par
 analogie aux aides octroyées en application du présent décret.
-
-6
+[H] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 18
 
@@ -474,12 +500,18 @@ Délégation du pouvoir d'adaptation du décret
 
 1 Le Conseil d'Etat peut adapter le présent dispositif afin de tenir compte d'une éventuelle modification
 
-de la loi Covid-19 et/ou de l'ordonnance fédérale sur les cas de rigueur.
+de la loi Covid-19[I] et/ou de l'ordonnance fédérale sur les cas de rigueur[A].
 
 2 A l'exception des articles 1, 2, 3 et 20 du présent décret, le Conseil d'Etat est compétent pour pouvoir
 
 adapter, si nécessaire, le dispositif d'aide, afin, notamment, de réduire les effets de seuil découlant du
 droit fédéral.
+[A] Ordonnance du 25.11.2020 concernant les mesures pour les cas de rigueur destinées aux
+
+entreprises en lien avec l’épidémie de COVID-19 (RS 951.262)
+[I] Loi fédérale du 25.09.2020 sur les bases légales des ordonnances du Conseil fédéral visant à
+
+surmonter l’épidémie de COVID-19 (RS 818.102)
 
 Art. 20
 
@@ -489,14 +521,17 @@ Durée de validité
 
 alinéas 2 et 3.
 
+7
+
 2 Les demandes d'aide pendantes au 30 juin 2021 restent soumises aux dispositions du présent décret
 
 jusqu'à l'issue de la procédure.
 
 3 Les articles 17 et 18 restent applicables tant que le droit de l'Etat de réclamer le remboursement de
 
-l'aide, au sens de l'article 34 de la loi du 25 février 2005 sur les subventions, respectivement de statuer
-sur la taxation de la période concernée par l'aide, ne sont pas prescrits.
+l'aide, au sens de l'article 34 de la loi du 25 février 2005 sur les subventions[H], respectivement de
+statuer sur la taxation de la période concernée par l'aide, ne sont pas prescrits.
+[H] Loi du 22.02.2005 sur les subventions (BLV 610.15)
 
 Art. 21
 1 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à
@@ -504,4 +539,4 @@ Art. 21
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
 conformément à l'article 20, alinéa 1 ci-dessus.
 
-7
+8
