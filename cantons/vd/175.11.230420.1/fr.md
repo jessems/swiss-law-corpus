@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "175.11.230420.1"
 title: "ARRÊTÉ relatif à l'adaptation de certaines règles en matière communale dans le cadre de la lutte contre le coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-10-28"
-source: "https://www.lexfind.ch/tolv/191884/fr"
+version: "2020-12-03"
+source: "https://www.lexfind.ch/tolv/192177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32504"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 28.10.2020 (Actuelle)
-Document généré le : 06.11.2020
+Entrée en vigueur dès le 03.12.2020 (Actuelle)
+Document généré le : 04.12.2020
 
 ARRÊTÉ
 175.11.230420.1
@@ -98,25 +98,42 @@ Section II
 Art. 9
 
 Autorités communales
-Séances des conseils généraux et communaux 1
+Séances des conseils généraux et communaux 1, 2
 
 1 Les conseils généraux et communaux sont autorisés à se réunir, pour autant que les
 
 recommandations de l'Office fédéral de la santé publique (OFSP) en matière de distance sociale et
 d'hygiène soient respectées. Le port du masque est obligatoire durant toute la séance, hormis pour
-l'orateur, si celui-ci se trouve à plus d'1.5 mètre des autres personnes présentes.
+l'orateur, si celui-ci se trouve à plus d'1.5 mètre des autres personnes présentes. Les séances sont
+accessibles à la presse, mais pas au public.
 2 Les conseils généraux ou communaux qui entendent se réunir en informent le préfet qui examine si
 
 les recommandations de l'OFSP sont respectées. Si tel n'est pas le cas, il peut interdire la tenue de la
 séance.
 3 Si un conseil général ou communal ne peut se réunir en raison du non-respect des recommandations
 
-de l'OFSP, il peut requérir du Conseil d'Etat qu'il l'autorise à prendre des décisions sans se réunir. Le
-Conseil d'Etat fixe par voie de directive les conditions de cette autorisation.
+de l'OFSP, il peut requérir du Département des institutions et du territoire qu'il l'autorise à prendre des
+décisions sans se réunir. Le Conseil d'Etat fixe par voie de directive les conditions de cette autorisation.
+3bis Lorsqu'il est à craindre que, en raison du nombre de personnes malades ou en quarantaine, le
+
+quorum ne pourra être atteint lors d'une séance, le bureau du conseil général ou communal peut
+requérir du Département des institutions et du territoie qu'il l'autorise à utiliser des moyens techniques
+permettant aux personnes malades et en quarantaine de participer aux débats et de voter à distance.
+L'autorisation ne peut être délivrée que si la participation aux débats et le droit de parole des personnes
+non présentes, ainsi que la sécurité du vote, sont garantis. Le Conseil d'Etat fixe au surplus par voie de
+directive les conditions de cette autorisation.
 4 Les commissions des conseils et les groupes politiques peuvent également se réunir, moyennant
 
 respect des recommandations de l'OFSP en matière de distance sociale et d'hygiène. Le port du
 masque est obligatoire pour toute la séance.
+
+1
+2
+
+Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
+Modifié par le arrêté du 02.12.2020 entré en vigueur le 03.12.2020
+
+2
 
 Art. 10
 
@@ -129,12 +146,6 @@ Art. 11
 Modification du nombre de membres d'un conseil communal 1
 
 1 ...
-
-1
-
-Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
-
-2
 
 Art. 12
 
@@ -189,6 +200,12 @@ Choix du mode de scrutin pour l'élection du conseil communal 1
 
 1 ...
 
+1
+
+Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
+
+3
+
 Section V
 Art. 17
 
@@ -204,4 +221,4 @@ en vigueur le 24 avril 2020.
 
 Modifié par le arrêté du 28.10.2020 entré en vigueur le 28.10.2020
 
-3
+4
