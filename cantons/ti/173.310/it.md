@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2020-11-13"
-source: "https://www.lexfind.ch/tolv/191938/it"
+version: "2020-12-04"
+source: "https://www.lexfind.ch/tolv/192192/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1305,6 +1305,7 @@ Psicopedagogista
 Docente di scuola comunale
 Docente per unità scolastiche differenziate senza titolo accademico
 Capo servizio III
+Docente di lingua e integrazione
 Docente di scuola comunale senza refezione
 Segretario/a II
 Sezione dell’insegnamento medio
@@ -1315,7 +1316,6 @@ Aggiunto/a al capo sezione II
 Capo gruppo sostegno pedagogico
 Esperto/a della scuola dell’obbligo
 Psicologo/a I
-Vicedirettore/trice SME
 
 5
 5
@@ -1385,6 +1385,7 @@ FD
 6
 6
 6
+6
 5
 4
 
@@ -1397,19 +1398,20 @@ FD
 11
 10
 10
-9
 
 FD
 
 9
 
 173.310
+Vicedirettore/trice SME
 Psicologo/a II
 Docente SME
 Docente di sostegno pedagogico SME
 Bibliotecario/a I
 Educatore/trice (con diploma)
 Operatore/trice della differenziazione curricolare
+Docente di lingua e integrazione
 Segretario/a II
 Custode
 Sezione dell’insegnamento medio superiore
@@ -1476,14 +1478,14 @@ Capo settore II
 Docente SP con titolo terziario B
 Ispettore/trice di formazione con titolo terziario B
 Docente SSS senza titolo
-Docente SP senza titolo
-Ispettore/trice di formazione senza titolo
 
 10
 
 9
+9
 8
 8
+6
 6
 6
 6
@@ -1556,12 +1558,12 @@ FD
 8
 8
 8
-7
-7
 
 FD
 
 173.310
+Docente SP senza titolo
+Ispettore/trice di formazione senza titolo
 Ispettore/trice del tirocinio (docente)
 Bibliotecario/a I
 Bibliotecario/a II
@@ -1634,9 +1636,9 @@ Scuole medico-tecniche
 Scuola per operatori sociosanitari
 Capo sezione II
 Direttore/trice di centro professionale con SSS
-Direttore/trice di centro professionale
-Vicedirettore/trice di centro professionale con SSS
 
+7
+7
 secondo funzione di nomina
 6
 5
@@ -1697,16 +1699,15 @@ FD
 
 FD
 FD
-FD
 
 14
 12
-11
-11
 
 11
 
 173.310
+Direttore/trice di centro professionale
+Vicedirettore/trice di centro professionale con SSS
 Vicedirettore/trice di centro professionale
 Docente SSS con titolo accademico (BA o MA)
 Capo settore I
@@ -1776,11 +1777,13 @@ Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
 Collaboratore/trice di direzione
-Segretario/a aggiunto/a
-Collaboratore/trice amministrativo/a
 
 12
 
+FD
+
+11
+11
 10
 10
 10
@@ -1795,6 +1798,7 @@ Collaboratore/trice amministrativo/a
 4
 3
 2
+
 FD *
 
 17
@@ -1859,11 +1863,10 @@ FD *
 19
 contratto speciale
 6
-3
-2
 
 173.310
-
+Segretario/a aggiunto/a
+Collaboratore/trice amministrativo/a
 SERVIZI GENERALI
 Ufficio giuridico
 Ufficio del controlling e dei servizi centrali
@@ -1934,8 +1937,9 @@ Ufficio del coordinamento e dell’informazione
 Capo ufficio III
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
-Collaboratore/trice tecnico/a
-Collaboratore/trice tecnico-amministrativo/a
+
+3
+2
 
 FD *
 FD
@@ -2016,12 +2020,12 @@ FD
 12
 10
 9
-9
-7
 
 13
 
 173.310
+Collaboratore/trice tecnico/a
+Collaboratore/trice tecnico-amministrativo/a
 Specialista di produzione
 Operatore/trice di produzione
 Museo cantonale di storia naturale
@@ -2091,11 +2095,11 @@ Ufficio della pianificazione della mobilità
 Ufficio della mobilità lenta e del supporto
 Ufficio dei trasporti pubblici
 Capo sezione II
-Capo ufficio III
-Responsabile di settore
 
 14
 
+9
+7
 6
 5
 FD
@@ -2163,13 +2167,12 @@ FD *
 4
 
 FD
-FD
 
 14
-12
-11
 
 173.310
+Capo ufficio III
+Responsabile di settore
 Collaboratore/trice scientifico/a I
 Capo settore I
 Collaboratore/trice scientifico/a II
@@ -2242,9 +2245,11 @@ Capo servizio III
 Tecnico/a disegnatore/trice
 Tecnico/a assistente
 Assistente
-Capo operai/e
-Disegnatore/trice
 
+FD
+
+12
+11
 10
 10
 9
@@ -2319,12 +2324,12 @@ FD
 5
 5
 4
-4
-3
 
 15
 
 173.310
+Capo operai/e
+Disegnatore/trice
 Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
@@ -2396,11 +2401,11 @@ DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
 Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
-Collaboratore/trice di direzione
-Segretario/a aggiunto/a
 
 16
 
+4
+3
 3
 3
 2
@@ -2480,10 +2485,10 @@ FD *
 
 19
 contratto speciale
-6
-3
 
 173.310
+Collaboratore/trice di direzione
+Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 DIVISIONE DELLE RISORSE
 Ufficio della difesa contro gli incendi
@@ -2554,9 +2559,9 @@ Webmaster
 Analista programmatore/trice
 Consulente informatico/a III
 Perito/a organizzatore/trice III
-Pianificatore/trice di architetture III
-Progettista III
 
+6
+3
 2
 
 FD *
@@ -2633,12 +2638,12 @@ FD
 7
 7
 7
-7
-7
 
 17
 
 173.310
+Pianificatore/trice di architetture III
+Progettista III
 Relationship manager III
 Sistemista III
 Capo settore produzione
@@ -2712,11 +2717,11 @@ Tecnico/a assistente
 Segretario/a I
 Segretario/a II
 Capo operai/e
-Disegnatore/trice
-Operaio/a specialista
 
 18
 
+7
+7
 7
 7
 7
@@ -2790,10 +2795,10 @@ FD
 5
 4
 4
-3
-3
 
 173.310
+Disegnatore/trice
+Operaio/a specialista
 Operaio/a
 Addetto/a alle pulizie
 DIVISIONE DELLE CONTRIBUZIONI
@@ -2863,9 +2868,9 @@ Ispettore/trice cantonale del lavoro II
 Segretario/a II
 Ufficio dell’ispettorato del lavoro
 Capo ufficio III
-Collaboratore/trice scientifico/a I
-Collaboratore/trice scientifico/a II
 
+3
+3
 2
 1
 
@@ -2942,12 +2947,12 @@ FD
 FD
 
 12
-10
-9
 
 19
 
 173.310
+Collaboratore/trice scientifico/a I
+Collaboratore/trice scientifico/a II
 Ispettore/trice cantonale del lavoro I
 Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice cantonale del lavoro II
@@ -3018,10 +3023,11 @@ Capo settore (Controllo cantonale finanze)
 Perito/a revisore/a
 Revisore/a
 Segretario/a II
-SERVIZI DEL GRAN CONSIGLIO
 
 20
 
+10
+9
 9
 7
 6
@@ -3100,6 +3106,8 @@ FD *
 4
 
 173.310
+
+SERVIZI DEL GRAN CONSIGLIO
 Segretario/a generale del Gran Consiglio
 Consulente giuridico del Gran Consiglio
 Collaboratore/trice scientifico/a I
@@ -3237,29 +3245,25 @@ Segretario/a II
 6
 4
 
-PRETURA PENALE
-Cancelliere/a Pretura penale
-
-FD
-
-12
-
 21
 
 173.310
+PRETURA PENALE
+Cancelliere/a Pretura penale
 Vice-cancelliere/a I
 Vice-cancelliere/a II
 Segretario/a II
-
-11
-10
-4
-
 TRIBUNALE DI ESPROPRIAZIONE
 Vice-cancelliere/a I
 Vice-cancelliere/a II
 Segretario/a Tribunale di espropriazione
 
+FD
+
+12
+11
+10
+4
 11
 10
 6
@@ -3280,6 +3284,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226 e 324.
+142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324 e 380.
 
 22
