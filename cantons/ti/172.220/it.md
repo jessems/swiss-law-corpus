@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2020-06-05"
-source: "https://www.lexfind.ch/tolv/188545/it"
+version: "2020-12-04"
+source: "https://www.lexfind.ch/tolv/192272/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -39,16 +39,17 @@ la competenza di decisione o del suo sostituto;
 b) con firma individuale del funzionario dirigente responsabile dell'unità cui è attribuita la competenza di decisione, o del suo sostituto se lo stesso
 funzionario ha istruito la pratica o in altri casi stabiliti dal Dipartimento per giustificati motivi;
 
-Adesso R sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
-Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
+1
+
+Adesso regolamento sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
+
+2 Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
+
 regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono considerati
 mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie, progettazioni, pareri e
 consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
 3 Cpv. modificato dal R 21.12.2004; in vigore dal 4.1.2005 - BU 2005, 8; precedente modifica: BU 2004, 254.
 4 Art. modificato dal R 5.7.1995; in vigore dal 18.7.1995 - BU 1995, 361.
-1
-2
-
 1
 
 172.220
@@ -4607,6 +4608,21 @@ costruzioni
 
 no
 
+R
+
+730.110
+
+13a cpv. 1
+
+autorizzazione a svolgere la commessa nella forma
+dell’appalto generale o dell’appalto totale
+
+CdS
+
+Divisione delle costruzioni
+
+no
+
 L
 
 752.100
@@ -4661,19 +4677,24 @@ L
 
 29
 
+CdS
+
+Sezione forestale
+
+no
+
 L
 
 833.100
 
 3 cpv. 4
 
-L
+CdS
 
-833.100
+Sezione della protezione dell’aria
+dell’acqua e del suolo
 
-L
-
-833.100
+sì
 
 32
 
@@ -4682,18 +4703,10 @@ a 500 franchi (1000 franchi per la recidiva)
 addebito al perturbatore dei costi d’intervento in caso
 d’inquinamento
 
-CdS
+172.220
+L
 
-Sezione forestale
-
-no
-
-CdS
-
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
-sì
+833.100
 
 4 lett. b
 
@@ -4707,18 +4720,18 @@ dell’acqua e del suolo
 
 no
 
+L
+
+833.100
+
 20
 
 approvazione PGS
 
 DT
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
-
 no
 
-172.220
 L
 
 833.100
@@ -4728,6 +4741,8 @@ L
 approvazione piani di protezione delle captazioni acqua DT
 potabile
 
+Sezione della protezione dell’aria
+dell’acqua e del suolo
 Ufficio della protezione delle acque
 e dell’approvigionamento idrico
 
@@ -4760,25 +4775,6 @@ approvazione impianti comunali o consortili per
 l’evacuazione o depurazione delle acque
 
 DA
-
-Sezione della protezione dell’aria
-no
-dell’acqua e del suolo
-Ufficio competente della Sezione
-no
-della protezione dell’aria dell’acqua
-e del suolo
-a) Ufficio della protezione delle
-no
-acque e dell’approvigionamento
-idrico per singoli collettori quali
-elementi di un Piano generale di
-smaltimento approvato;
-b) SPAAS per collettori al di fuori
-del criterio a), per impianti di
-depurazione pubblici, e per progetti
-generali consortili equiparabili ad un
-Piano generale di smaltimento
 
 L
 
@@ -4870,8 +4866,37 @@ ordine di rimozione discariche
 
 DT
 
+Sezione della protezione dell’aria
+dell’acqua e del suolo
+
 sì
 
+Dipartimento
+
+no
+
+Sezione della protezione dell’aria
+no
+dell’acqua e del suolo
+Ufficio competente della Sezione
+no
+della protezione dell’aria dell’acqua
+e del suolo
+a) Ufficio della protezione delle
+no
+acque e dell’approvigionamento
+idrico per singoli collettori quali
+elementi di un Piano generale di
+smaltimento approvato;
+b) SPAAS per collettori al di fuori
+del criterio a), per impianti di
+depurazione pubblici, e per progetti
+generali consortili equiparabili ad un
+Piano generale di smaltimento
+
+33
+
+172.220
 L
 
 833.100
@@ -4883,19 +4908,10 @@ l’eliminazione o il riciclaggio rifiuti
 
 DT
 
-Sezione della protezione dell’aria
-dell’acqua e del suolo
 DA
 
-Dipartimento
-
 no
 
-no
-
-33
-
-172.220
 L
 
 833.100
@@ -5080,6 +5096,9 @@ Ufficio della caccia e della pesca
 
 no
 
+34
+
+172.220
 L
 
 922.100
@@ -5108,9 +5127,6 @@ DA
 
 no
 
-34
-
-172.220
 L
 
 922.100
@@ -5239,14 +5255,6 @@ Art.
 
 Oggetto
 
-Competenza
-originaria
-CdS
-
-Delega a
-
-Reclamo
-
 L
 
 173.100
@@ -5262,12 +5270,6 @@ autorizzazione alla supplenza (interna, con colleghi) e
 relative retribuzioni e alla sostituzione (esterna, con
 personale ausiliario) degli impiegati
 
-SRU,
-Direzione IAS e
-Direzione OSC
-
-no
-
 L
 
 173.100
@@ -5278,12 +5280,29 @@ riduzione del grado di occupazione su richiesta del
 dipendente e con l’accordo del funzionario dirigente
 responsabile
 
+Competenza
+originaria
+CdS
+
+Delega a
+
+Reclamo
+
+SRU,
+Direzione IAS e
+Direzione OSC
+
+no
+
 CdS
 
 SRU e Direzione IAS
 
 no
 
+35
+
+172.220
 L
 
 173.100
@@ -5300,9 +5319,6 @@ SRU e Direzione IAS
 
 sì
 
-35
-
-172.220
 L
 
 173.100
@@ -5462,8 +5478,11 @@ CdS
 
 SRU e Direzione IAS
 
+36
+
 sì
 
+172.220
 L
 
 173.170
@@ -5481,9 +5500,6 @@ Area di gestione
 
 no
 
-36
-
-172.220
 L
 
 173.300
@@ -5493,18 +5509,6 @@ L
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
 
-L
-
-173.300
-
-22 cpv. 2
-
-L
-
-173.300
-
-L
-
 CdS
 
 SRU / Ufficio degli stipendi e delle
@@ -5512,12 +5516,22 @@ assicurazioni e Direzione IAS
 
 sì
 
+L
+
+173.300
+
+22 cpv. 2
+
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
 
 DR
 
 no
+
+L
+
+173.300
 
 22 cpv. 2
 
@@ -5529,6 +5543,8 @@ SRU / Ufficio degli stipendi e delle
 assicurazioni e Direzione IAS
 
 sì
+
+L
 
 173.300
 
@@ -5576,7 +5592,7 @@ L
 
 L
 
-L
+600.100
 
 decisione di restituzione delle trattenute salariali (3%) e CdS
 rideterminazione della carriera; correzione della
@@ -5615,20 +5631,25 @@ no
 
 no
 
-600.100
-
 acquisto macchine, attrezzature tecniche,
 equipaggiamento personale, materiale di consumo e
 relative prestazioni di manutenzione / contratti di
 noleggio
-
-CdS
 
 - fino a fr. 10’000: Area di gestione
 - fino a fr. 50’000: SL
 - fino a fr. 100’000: DR
 
 no
+
+DFE
+
+CdS
+
+37
+
+172.220
+L
 
 600.100
 
@@ -5643,11 +5664,6 @@ SL e CSI
 - fino a fr. 100'000: (valore
 d’acquisto) DR
 
-DFE
-
-37
-
-172.220
 L
 
 600.100
@@ -5655,15 +5671,15 @@ L
 fissazione dei tassi d’interesse per depositi presso lo
 Stato
 
-L
-
-600.100
-
-L
+CdS
 
 DR
 
 sì
+
+L
+
+600.100
 
 accettazione o rinuncia all’eredità per successioni senza CdS
 eredi
@@ -5671,6 +5687,8 @@ eredi
 - fino a fr. 30’000: SF, oltre DR
 
 sì
+
+L
 
 600.100
 
@@ -5743,6 +5761,9 @@ degli stipendi e delle assicurazioni
 
 no
 
+38
+
+172.220
 L
 
 600.100
@@ -5755,15 +5776,10 @@ prestazioni di manutenzione e di riparazione e
 attribuzione di mandati di consulenza tecnica per i Corpi
 pompieri, la lotta contro gli incendi e la polizia del fuoco
 
-38
-
-CdS
-
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
-172.220
 L
 
 600.100
@@ -5863,6 +5879,9 @@ SL
 
 no
 
+39
+
+172.220
 L
 
 600.100
@@ -5906,9 +5925,6 @@ SF
 
 no
 
-39
-
-172.220
 L
 
 721.100
@@ -6077,21 +6093,27 @@ L
 
 5
 
+applicazione delle prescrizioni sulla prevenzione degli
+infortuni e delle malattie professionali previste dal titolo
+sesto della LAINF
+
 DFE
 
 Ufficio dell’ispettorato del lavoro
 
 no
 
+40
+
+no
+
+172.220
 DL
 
 901.200
 
 3 cpv. 2
 
-applicazione delle prescrizioni sulla prevenzione degli
-infortuni e delle malattie professionali previste dal titolo
-sesto della LAINF
 pagamento dei contributi agli Enti regionali per lo
 sviluppo
 
@@ -6117,16 +6139,21 @@ controlling
 
 no
 
-40
-
-no
-
-172.220
 DL
 
 901.200
 
 4
+
+pagamento acconti e liquidazioni in relazione agli aiuti
+concessi
+
+CdS
+
+Ufficio dell’amministrazione e del
+controlling
+
+no
 
 L
 
@@ -6139,16 +6166,6 @@ sui cani del
 (abrogato
 BU 2009,
 121)
-
-pagamento acconti e liquidazioni in relazione agli aiuti
-concessi
-
-CdS
-
-Ufficio dell’amministrazione e del
-controlling
-
-no
 
 contravvenzioni
 
@@ -6174,6 +6191,6 @@ BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 10
 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453;
-BU 2020, 80; BU 2020, 192.
+BU 2020, 80; BU 2020, 192; BU 2020, 385.
 
 41
