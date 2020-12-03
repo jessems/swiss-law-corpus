@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201128-it-pdf-a.pdf"
+version: "2020-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 28 novembre 2020)
+del 18 novembre 2015 (Stato 4 dicembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -251,8 +251,8 @@ del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 202
 (RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), dal n. I
 cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal n. I dell’O dell’USAV del
 15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020 (RU
-2020 3555), del 10 set. 2020 (RU 2020 3709), del 3 nov. 2020 (RU 2020 4575) e del 26
-nov. 2020, in vigore dal 28 nov. 2020 (RU 2020 4931).
+2020 3555), del 10 set. 2020 (RU 2020 3709), del 3 nov. 2020 (RU 2020 4575), del 26
+nov. 2020 (RU 2020 4931) )e dal 2 dic. 2020, in vigore dal 4 dic. 2020 (RU 2020 5181).
 
 4
 
@@ -604,7 +604,7 @@ zone o compartimenti da cui sono consentiti le importazioni e
 il transito nella Comunità di pollame e prodotti a base di pollame e
 che definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/1166, GU L 258 del 7.8.2020, pag. 11.
+(UE) 2020/1752, GU L 394 del 24.11.2020, pag. 5.
 50. ...
 51. Decisione
 2008/946/CE
