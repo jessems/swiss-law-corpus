@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201128-fr-pdf-a.pdf"
+version: "2020-12-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 28 novembre 2020)
+du 18 novembre 2015 (Etat le 4 décembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -256,9 +256,8 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 (RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020 (RO 2020 35), du
 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1 de l’O de
 l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020
-(RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 13 août 2020 (RO 2020 3555), du
-10 sept. 2020 (RO 2020 3709), du 3 nov. 2020 (RO 2020 4575) et du 26 nov. 2020, en
-vigueur depuis le 28 nov. 2020 (RO 2020 4931).
+(RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 10 sept. 2020 (RO 2020 3709), du
+3 nov. 2020 (RO 2020 4575), du 26 nov. 2020 (RO 2020 4931) et du 2 déc. 2020, en vigueur depuis le 4 déc. 2020 (RO 2020 5181).
 
 4
 
@@ -629,10 +628,11 @@ no 798/2008
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments
-en provenance desquels les volailles et les produits de volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi
-que les règles en matière de certification vétérinaire, JO L 226 du
-23.8.2008, p. 1; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/1166, JO L 258 du 7.8.2020, p. 11
+en provenance desquels les volailles et les produits de volailles
+peuvent être importés dans la Communauté et transiter par celle-ci
+ainsi que les règles en matière de certification vétérinaire, JO L 226
+du 23.8.2008, p. 1; modifié en dernier lieu par le règlement
+d’exécution (UE) 2020/1752, JO L 394 du 24.11.2020, p. 5
 
 50. ...
 51. Décision
