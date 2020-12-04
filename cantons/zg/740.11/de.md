@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "740.11"
 title: "Verordnung zum Energiegesetz"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/111528/de"
+version: "2020-12-05"
+source: "https://www.lexfind.ch/tolv/192201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20745"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Energiegesetz
-Vom 12. Juli 2005 (Stand 1. Juli 2012)
+Vom 12. Juli 2005 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 2 des Energiegesetzes vom 1. Juni 20041),
@@ -78,6 +78,9 @@ Heizungen im Freien
 1
 Die Beheizung von Anlagen im Freien ist nur dann gestattet, wenn wenigstens zwei Drittel der benötigten Energie aus erneuerbaren Quellen stammen
 und die Energieverwendung bedarfsabhängig gesteuert ist.
+1a
+Die Branchen Gastronomie, Hotellerie, Kultur, Detailhandel und ähnliche
+sind befristet bis Ende April 2021 von den Vorgaben gemäss Abs. 1 befreit. *
 2
 Vorbehalten bleiben Erleichterungen aus Sicherheitsgründen.
 § 3
@@ -87,7 +90,6 @@ Abwärme, insbesondere jene aus Kälteerzeugung sowie aus gewerblichen
 und industriellen Prozessen, ist zu nutzen, soweit dies technisch und
 betrieblich möglich und unter Berücksichtigung eines kalkulatorischen
 Energiepreiszuschlages von mindestens 5 Rp./kWh (Erdöl, Erdgas, Elektrizität) wirtschaftlich tragbar ist.
-
 2
 
 740.11
@@ -168,7 +170,7 @@ Für Bauvorhaben Dritter innerhalb des nach Art. 26 Abs. 2 Bst. a der Eidgenöss
 einer Rohrleitungsanlage mit einem Betriebsdruck über 5 bar hat die
 gemeindliche Baubehörde die Zustimmung der Baudirektion einzuholen.
 Liegt der Betriebsdruck zwischen 1 und 5 bar, gilt für Bauvorhaben die
-Pflicht zur Bauanzeige an die gemeindliche Baubehörde5).
+Pflicht zur Bauanzeige an die gemeindliche Baubehörde 5).
 
 1)
 2)
@@ -189,7 +191,8 @@ BGS 721.11, § 44 Abs. 2
 § 9
 Zuständigkeiten
 1
-Der erste Abschnitt dieser Verordnung wird grundsätzlich von den Einwohnergemeinden, der zweite von der Baudirektion mit ihrer Energiefachstelle vollzogen.
+Der erste Abschnitt dieser Verordnung wird grundsätzlich von den
+Einwohnergemeinden, der zweite von der Baudirektion mit ihrer Energiefachstelle vollzogen.
 2
 Die Baudirektion koordiniert den Informations- und Beratungsdienst mit
 den Einwohnergemeinden. Im Übrigen kann sie Dritte mit dem Vollzug betrauen.
@@ -234,6 +237,7 @@ Beschluss
 11.11.2008
 19.06.2012
 19.06.2012
+01.12.2020
 
 6
 
@@ -246,6 +250,7 @@ Inkrafttreten
 01.01.2009
 01.07.2012
 01.07.2012
+05.12.2020
 
 Element
 Erlass
@@ -256,6 +261,7 @@ Erlass
 § 12
 §1
 § 1a
+§ 2 Abs. 1a
 
 Änderung
 Erstfassung
@@ -265,6 +271,7 @@ geändert
 totalrevidiert
 eingefügt
 Titel geändert
+eingefügt
 eingefügt
 
 GS Fundstelle
@@ -276,6 +283,7 @@ GS 29, 967
 GS 29, 967
 GS 29, 539
 GS 29, 539
+GS 2020/085
 
 740.11
 
@@ -285,6 +293,7 @@ Erlass
 §1
 §1
 § 1a
+§ 2 Abs. 1a
 §5
 § 5 Abs. 2
 § 11
@@ -295,6 +304,7 @@ Beschluss
 11.11.2008
 19.06.2012
 19.06.2012
+01.12.2020
 11.11.2008
 11.11.2008
 11.11.2008
@@ -305,6 +315,7 @@ Inkrafttreten
 01.01.2009
 01.07.2012
 01.07.2012
+05.12.2020
 01.01.2009
 01.01.2009
 01.01.2009
@@ -314,6 +325,7 @@ Inkrafttreten
 Erstfassung
 totalrevidiert
 Titel geändert
+eingefügt
 eingefügt
 Titel geändert
 geändert
@@ -325,6 +337,7 @@ GS 28, 383
 GS 29, 967
 GS 29, 539
 GS 29, 539
+GS 2020/085
 GS 29, 967
 GS 29, 967
 GS 29, 967
