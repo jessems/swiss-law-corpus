@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.11"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2019-08-31"
-source: "https://www.lexfind.ch/tolv/119424/de"
+version: "2020-12-05"
+source: "https://www.lexfind.ch/tolv/236636/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21647"
 format: "pdf"
 ---
@@ -15,17 +15,18 @@ Kanton Zug
 
 Justizvollzugsverordnung
 (JVV)
-Vom 20. März 2018 (Stand 31. August 2019)
+Vom 20. März 2018 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf Art. 123 Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 19991), Art. 66a ff. und 372 ff. des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 19372), Art. 439 ff. der
-Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007 3),
-Art. 4 Abs. 2 des Bundesgesetzes zum Internationalen Übereinkommen zum
-Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember
-20154), Art 212 Militärstrafprozess (MStP) vom 23. März 19795), § 115 des
-Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz; GOG) vom 26. August 20106) sowie auf die Bestimmungen des Konkordats der Kantone der Nordwest- und Innerschweiz über den
+gestützt auf Art. 123 Abs. 2 der Bundesverfassung der Schweizerischen
+Eidgenossenschaft vom 18. April 19991), Art. 55a, 66a ff. und 372 ff. des
+Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937 2),
+Art. 439 ff. der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 20073), Art. 4 Abs. 2 des Bundesgesetzes zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom
+18. Dezember 20154), Art. 192 Militärstrafgesetz (MStG) vom 13. Juni
+19275), Art 212 Militärstrafprozess (MStP) vom 23. März 1979 6), § 115 des
+Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz; GOG) vom 26. August 20107) sowie auf die Bestimmungen des Konkordats der Kantone der Nordwest- und Innerschweiz über den
 Vollzug von Strafen und Massnahmen (Strafvollzugskonkordat) vom 5. Mai
-20067),
+20068), *
 beschliesst:
 
 1)
@@ -35,11 +36,13 @@ beschliesst:
 5)
 6)
 7)
+8)
 
 SR 101
 SR 311.0
 SR 312.0
-SR 0.103.3
+SR 150.2
+SR 321.0
 SR 322.1
 BGS 161.1
 BGS 332.33
@@ -61,8 +64,8 @@ b) die vollzugsrechtliche Sicherheitshaft;
 c) die Ersatzmassnahmen;
 d) die Bewährungshilfe;
 e) die Weisungen;
-f)
-die soziale Betreuung.
+f) * die soziale Betreuung;
+g) * die Lernprogramme.
 2
 Das Amt für Justizvollzug führt den Fonds für Schutzaufsicht und Entlassenenfürsorge.
 3
@@ -110,7 +113,8 @@ Er kann Regress auf die schadensverursachenden Personen nehmen.
 § 5
 Datenbearbeitung
 1
-Der Vollzugs- und Bewährungsdienst und die Strafanstalt betreiben zur Erfüllung ihrer Aufgaben je ein Datenbearbeitungssystem.
+Der Vollzugs- und Bewährungsdienst und die Strafanstalt betreiben zur
+Erfüllung ihrer Aufgaben je ein Datenbearbeitungssystem.
 2
 Für jedes Geschäft wird ein Aktendossier angelegt. Dieses beinhaltet namentlich:
 a) die Personalien der verurteilten bzw. beschuldigten Person;
@@ -124,9 +128,10 @@ a) erstatten den zuständigen Stellen im Amt für Justizvollzug auf begründete 
 Therapie, das Erreichen oder Nichterreichen von Therapiezielen, festgestellte Veränderungen oder die Notwendigkeit der Fortsetzung der
 Therapie;
 b) informieren die zuständigen Stellen im Amt für Justizvollzug unaufgefordert über aussergewöhnliche Vorkommnisse, welche die Fortführung der Therapie in Frage stellen;
-c) dürfen in die Vollzugsakten Einsicht nehmen, soweit dies für ihre Aufgabenerfüllung erforderlich ist;
-d) dürfen von den zuständigen Stellen im Amt für Justizvollzug Auskünfte verlangen, soweit dies für ihre Aufgabenerfüllung erforderlich ist.
-
+c) dürfen in die Vollzugsakten Einsicht nehmen, soweit dies für ihre
+Aufgabenerfüllung erforderlich ist;
+d) dürfen von den zuständigen Stellen im Amt für Justizvollzug Auskünfte verlangen, soweit dies für ihre Aufgabenerfüllung erforderlich
+ist.
 3
 
 331.11
@@ -175,7 +180,8 @@ BGS 821.1
 3
 
 Der Vollzugs- und Bewährungsdienst kann im Zusammenhang mit der
-Gewährung eines Aufschubs oder Unterbruchs des Sanktionenvollzugs Weisungen erlassen.
+Gewährung eines Aufschubs oder Unterbruchs des Sanktionenvollzugs
+Weisungen erlassen.
 4
 Beruft sich die verurteilte Person auf gesundheitliche Gründe, hat sie ein
 aktuelles und begründetes Zeugnis einer zur Berufsausübung zugelassenen
@@ -188,41 +194,40 @@ Bewährungshilfe, Weisung, ambulanten Behandlung oder Ersatzmassnahme
 belegt sind, fallspezifische Interventionen mit dem Ziel der strafrechtlichen
 Bewährung und der sozialen Integration.
 2
-Alle weiteren Personen können freiwillig für die Dauer des Strafverfahrens oder des Strafvollzugs die Bewährungshilfe gemäss Abs. 1 in Anspruch
-nehmen.
+Alle weiteren Personen können freiwillig für die Dauer des Strafverfahrens oder des Strafvollzugs die Bewährungshilfe gemäss Abs. 1 in Anspruch nehmen.
 § 10
-Vollzugseinrichtung und Therapiestelle
+
+Vollzugseinrichtung, Therapiestelle und Ausgestaltung von
+Therapien *
 1
 Der Vollzugs- und Bewährungsdienst bestimmt die Einrichtung für den
-Vollzug von Strafen und Massnahmen sowie die behandelnde Stelle für die
-Durchführung von angeordneten Therapien.
+Vollzug von Strafen und Massnahmen. *
+2
+Er bestimmt die behandelnde Stelle für die Durchführung sowie Art, Umfang und Ausgestaltung von angeordneten Therapien. *
 
 4. Strafanstalt
 4.1. Allgemeiner Teil
 § 11
 Zweck der Anstalt
 1
-Die Strafanstalt vollzieht vorläufige Festnahmen, Untersuchungs- und Sicherheitshaften, Auslieferungshaften, Freiheits- und Ersatzfreiheitsstrafen
-sowie ausländerrechtliche Haften.
+Die Strafanstalt vollzieht vorläufige Festnahmen, Untersuchungs- und Sicherheitshaften, Auslieferungshaften, Freiheits- und Ersatzfreiheitsstrafen,
+ausländerrechtliche Haften sowie Arreststrafen nach Militärstrafgesetz. *
 2
 Die maximale Dauer der Strafvollzüge liegt in der Regel bei einem Jahr.
 3
 Die Strafanstalt kann stationäre Massnahmen und ambulante Behandlungen vorübergehend zu deren Einleitung oder Überprüfung vollziehen.
+
+5
+
+331.11
 § 12
 Abteilungen
 1
 Die Strafanstalt führt folgende Abteilungen:
 a) Eintritt und vorläufige Festnahmen
 b) Untersuchungs- und Sicherheitshaft
-5
-
-331.11
-c)
-d)
-
-Vollzug
-Administrativhaft
-
+c) Vollzug
+d) Administrativhaft
 § 13
 Leitung
 1
@@ -248,22 +253,23 @@ a) die Personalien erfasst und die Person in der Regel fotografiert;
 b) in der Regel eine Leibesvisitation durchgeführt;
 c) die Effekten und persönlichen Gegenstände kontrolliert; und
 d) ein von der inhaftierten Person zu unterzeichnendes Effektenverzeichnis erstellt.
+1a
+Bei Personen mit Arreststrafen nach Militärstrafgesetz wird der Eintritt
+gemäss Abs. 1 durch die Strafanstalt durchgeführt. *
 2
 Die Anstalt sortiert die Effekten gemäss Merkblatt und deponiert sie im
 Effektenlager. Sie kann die Annahme von Effekten verweigern.
 3
 Die Anstalt übernimmt keine Haftung für persönliche Gegenstände der Inhaftierten, welche nicht im Effektenlager deponiert sind.
+6
+
+331.11
 § 16
 Eintrittsgespräch
 1
 Mit jeder inhaftierten Person wird ein formalisiertes Eintrittsgespräch
 durchgeführt.
-
-6
-
-331.11
 2
-
 Die Anstalt gibt der inhaftierten Person die Verordnung und die dazugehörigen Merkblätter ab.
 3
 Die Anstalt stellt sicher, dass die inhaftierte Person die abgegeben Dokumente sprachlich versteht.
@@ -302,14 +308,13 @@ Auf ärztliche Anordnung wird spezielle Kost abgegeben.
 Kiosk, Hygieneartikel
 1
 Die Strafanstalt bietet Kioskwaren und Hygieneartikel des täglichen Gebrauchs zum Verkauf an.
-2
-Die Hygieneartikel des täglichen Gebrauchs werden mittellosen Inhaftierten kostenlos abgegeben.
-
 7
 
 331.11
-3
+2
 
+Die Hygieneartikel des täglichen Gebrauchs werden mittellosen Inhaftierten kostenlos abgegeben.
+3
 Tabak kann mittellosen Inhaftierten kostenlos abgegeben werden, wird ihnen jedoch belastet, sobald ihre finanziellen Verhältnisse es erlauben.
 § 21
 Gesundheitsdienst
@@ -351,9 +356,7 @@ Den Inhaftierten stehen neben den Zellen die Stockwerke sowie die Spazierhöfe z
 Den Inhaftierten der Abteilung Vollzug stehen ein Fitnessraum sowie ein
 Aufenthaltsraum zur Verfügung.
 3
-Die Inhaftierten der anderen Abteilungen können Zugang zum Fitnessraum
-erhalten, wenn es die betrieblichen Abläufe der Anstalt erlauben.
-
+Die Inhaftierten der anderen Abteilungen können Zugang zum Fitnessraum erhalten, wenn es die betrieblichen Abläufe der Anstalt erlauben.
 8
 
 331.11
@@ -380,7 +383,7 @@ Das Bildungsangebot wird über externe Leistungserbringer abgedeckt.
 § 29
 Arbeitsentgelt
 1
-Das Arbeitsentgelt der Inhaftierten der Abteilung Vollzug wird anteilsmässig dem Frei- und dem Sperrkonto gutgeschrieben.
+Das Arbeitsentgelt der Inhaftierten der Abteilung Vollzug wird anteilsmässig dem Frei- und den Sperrkonten gutgeschrieben. *
 2
 Bei den Inhaftierten der anderen Abteilungen besteht einzig ein Freikonto.
 § 30
@@ -429,20 +432,20 @@ a) Notfall- und Sicherheitsinterventionen durchzuführen;
 b) Videoüberwachungen ausserhalb der Betriebszeiten wahrzunehmen;
 c) die Begleitung und Aufsicht des Transports von Inhaftierten zu organisieren und zu koordinieren.
 § 34
-Unerlaubte Gegenstände
+Erlaubte Gegenstände *
 1
 Der Besitz von Waren und Gegenständen, welche die Ruhe, Ordnung oder
 Sicherheit der Anstalt gefährden, ist verboten.
 2
-Die Anstaltsleitung bestimmt die unerlaubten Waren und Gegenstände.
+Die Anstaltsleitung bestimmt die erlaubten Waren und Gegenstände. *
 § 35
 Kontrollen
 1
 Personen-, Zellen-, Waren-, Alkohol- und Drogenkontrollen können vom
 Personal jederzeit unangemeldet durchgeführt werden.
 2
-Die nichtamtliche Korrespondenz der Inhaftierten wird bei Verdacht auf
-strafbare Handlungen geöffnet und kontrolliert.
+Die ein- und ausgehende nichtamtliche Korrespondenz der Inhaftierten
+kann inhaltlich kontrolliert werden. *
 3
 Bei Verschiebungen und Zuführungen durchlaufen die inhaftierten Personen den Detektionsbogen oder werden detektiert.
 § 36
@@ -596,46 +599,166 @@ und Entlassenenfürsorge gemäss § 1 Abs. 2 überwiesen.
 Beschluss
 20.03.2018
 27.08.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 14
 
 Inkrafttreten
 24.03.2018
 31.08.2019
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
 
 Element
 Erlass
 § 1 Abs. 5
+Ingress
+§ 1 Abs. 1, f)
+§ 1 Abs. 1, g)
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11 Abs. 1
+§ 15 Abs. 1a
+§ 29 Abs. 1
+§ 34
+§ 34 Abs. 2
+§ 35 Abs. 2
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/011
 GS 2019/047
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
 
 331.11
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
+§ 1 Abs. 1, f)
+§ 1 Abs. 1, g)
 § 1 Abs. 5
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11 Abs. 1
+§ 15 Abs. 1a
+§ 29 Abs. 1
+§ 34
+§ 34 Abs. 2
+§ 35 Abs. 2
 
 Beschluss
 20.03.2018
+24.11.2020
+24.11.2020
+24.11.2020
 27.08.2019
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
+24.11.2020
 
 Inkrafttreten
 24.03.2018
+05.12.2020
+05.12.2020
+05.12.2020
 31.08.2019
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
 eingefügt
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/011
+GS 2020/079
+GS 2020/079
+GS 2020/079
 GS 2019/047
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
+GS 2020/079
 
 15
