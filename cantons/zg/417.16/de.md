@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2020-02-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2069/show_as_json"
+version: "2020-12-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.16/versions/2173/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Sportfonds \*
 
-Vom 4. Oktober 2005 (Stand 1. Februar 2020)
+Vom 4. Oktober 2005 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>2</sup> Die Gesundheitsdirektion erlässt für den Vollzug von einzelnen Bereichen Richtlinien und legt die Kriterien und die Höhe der einzelnen Beiträge fest. \*
 
-<sup>3</sup> Das Amt für Sport verwaltet den Sportfonds. \*
+<sup>3</sup> Das Amt für Sport und Gesundheitsförderung verwaltet den Sportfonds. \*
 
 <sup>4</sup> Es veröffentlicht regelmässig auf seiner Homepage eine Zusammenstellung sämtlicher gesprochener Beiträge. \*
 
@@ -174,7 +174,7 @@ beschliesst:
 
 ###### § 15 Zuständigkeit
 
-<sup>1</sup> Beitragsgesuche sind beim Amt für Sport einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. \*
+<sup>1</sup> Beitragsgesuche sind beim Amt für Sport und Gesundheitsförderung einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. \*
 
 ###### § 16 Jahresbeiträge
 
@@ -203,8 +203,8 @@ beschliesst:
 
 <sup>3</sup> Beiträge an Sportinfrastrukturvorhaben können nur ausgerichtet werden, wenn \*
 
-- a) das kantonale Amt für Sport frühzeitig und vor Einreichung des Baugesuches bei der Planung und Konzeptionierung der Bauten und Anlagen miteinbezogen wird oder
-- b) vor Beginn der Bauarbeiten eine Beitragszusicherung oder das Eintreten auf das Gesuch durch das kantonale Amt für Sport bestätigt worden ist.
+- a) \* das kantonale Amt für Sport und Gesundheitsförderung frühzeitig und vor Einreichung des Baugesuches bei der Planung und Konzeptionierung der Bauten und Anlagen miteinbezogen wird oder
+- b) \* vor Beginn der Bauarbeiten eine Beitragszusicherung oder das Eintreten auf das Gesuch durch das kantonale Amt für Sport und Gesundheitsförderung bestätigt worden ist.
 
 ###### § 20 Verfall und Rückzahlung von Beiträgen
 
@@ -305,6 +305,10 @@ GS 28, 497
 | 14.01.2020 | 01.02.2020 | § 6 Abs. 2 | geändert | GS 2020/003 |
 | 14.01.2020 | 01.02.2020 | § 13 Abs. 2 | geändert | GS 2020/003 |
 | 14.01.2020 | 01.02.2020 | § 15 Abs. 1 | geändert | GS 2020/003 |
+| 01.12.2020 | 05.12.2020 | § 3 Abs. 3 | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 15 Abs. 1 | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 19 Abs. 3, a) | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 19 Abs. 3, b) | geändert | GS 2020/081 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -334,6 +338,7 @@ GS 28, 497
 | § 3 Abs. 2 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
 | § 3 Abs. 3 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
 | § 3 Abs. 3 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
+| § 3 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 3 Abs. 4 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
 | § 4 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 4 Abs. 1, a) | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
@@ -380,11 +385,14 @@ GS 28, 497
 | § 15 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 15 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018/065 |
 | § 15 Abs. 1 | 14.01.2020 | 01.02.2020 | geändert | GS 2020/003 |
+| § 15 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 | § 17 | 27.01.2015 | 01.01.2015 | Titel geändert | GS 2015/003 |
 | § 17 Abs. 1 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 17 Abs. 2 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
 | § 19 Abs. 2 | 27.01.2015 | 01.01.2015 | geändert | GS 2015/003 |
 | § 19 Abs. 3 | 27.01.2015 | 01.01.2015 | eingefügt | GS 2015/003 |
+| § 19 Abs. 3, a) | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 19 Abs. 3, b) | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 
 [^1]: BGS 417.1
 [^2]: BGS 611.1
