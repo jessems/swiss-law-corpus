@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.1"
 title: "Sportgesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/1924/show_as_json"
+version: "2020-12-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/2176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20950"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportgesetz
 
-Vom 29. August 2002 (Stand 1. Januar 2019)
+Vom 29. August 2002 (Stand 5. Dezember 2020)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann Kantonsbeiträge von Eigenleistungen und von Leistungen Dritter abhängig machen.
 
-<sup>2</sup> Das Amt für Sport kann in besonderen Fällen Sportmaterialien zur Vermietung anschaffen.
+<sup>2</sup> Das zuständige Amt[^4] kann in besonderen Fällen Sportmaterialien zur Vermietung anschaffen. \*
 
 ###### § 10 Sport-Toto-Anteil
 
@@ -82,16 +82,16 @@ beschliesst:
 
 ###### § 11 Sportkommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Sportkommission als beratendes Organ.[^4] \*
+<sup>1</sup> Der Regierungsrat wählt eine Sportkommission als beratendes Organ.[^5] \*
 
 <sup>2</sup> Ihr Aufgabenbereich umfasst insbesondere:
 
 - a) Beratung des Regierungsrates, der zuständigen Direktion und des Amts für Sport in wichtigen Geschäften;
 - b) Empfehlungen an den Regierungsrat zur Verwendung des Sport-Toto-Anteils.
 
-###### § 12 Amt für Sport
+###### § 12 Zuständiges Amt \*
 
-<sup>1</sup> Das Amt für Sport ist die kantonale Dienstleistungsstelle für den Sport.
+<sup>1</sup> Das zuständige Amt[^6] ist die kantonale Dienstleistungsstelle für den Sport. \*
 
 <sup>2</sup> Sein Aufgabenbereich umfasst insbesondere:
 
@@ -107,7 +107,7 @@ beschliesst:
 
 ###### § 13 Änderung bisherigen Rechts
 
-<sup>1</sup> Das Schulgesetz vom 27. September 1990[^5] wird wie folgt geändert:[^6]
+<sup>1</sup> Das Schulgesetz vom 27. September 1990[^7] wird wie folgt geändert:[^8]
 
 ###### § 14 Inkrafttreten
 
@@ -124,6 +124,9 @@ GS 27, 547
 | 02.06.2005 | 01.08.2006 | § 4 Abs. 3 | aufgehoben | GS 28, 415 |
 | 28.11.2017 | 01.01.2018 | § 11 Abs. 1 | geändert | GS 2017/075 |
 | 18.12.2018 | 01.01.2019 | § 11 Abs. 1 | geändert | GS 2018/065 |
+| 01.12.2020 | 05.12.2020 | § 9 Abs. 2 | geändert | GS 2020/082 |
+| 01.12.2020 | 05.12.2020 | § 12 | Titel geändert | GS 2020/082 |
+| 01.12.2020 | 05.12.2020 | § 12 Abs. 1 | geändert | GS 2020/082 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -132,12 +135,17 @@ GS 27, 547
 | Erlass | 29.08.2002 | 01.01.2003 | Erstfassung | GS 27, 547 |
 | § 4 Abs. 2 | 02.06.2005 | 01.08.2006 | geändert | GS 28, 415 |
 | § 4 Abs. 3 | 02.06.2005 | 01.08.2006 | aufgehoben | GS 28, 415 |
+| § 9 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/082 |
 | § 11 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 11 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018/065 |
+| § 12 | 01.12.2020 | 05.12.2020 | Titel geändert | GS 2020/082 |
+| § 12 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/082 |
 
 [^1]: BGS 111.1
 [^2]: SR 415.0
 [^3]: SR 415.01
-[^4]: Delegation an die Gesundheitsdirektion für die Wahl der Sportkommission (§ 12 Abs. 1 Ziff. 4 Bst. d der Delegationsverordnung [DelV] vom 28. November 2017, BGS 153.3).
-[^5]: GS 23, 693 (BGS 412.11)
-[^6]: Die Änderung wurde im entsprechenden Erlass publiziert.
+[^4]: Zuständig ist das Amt für Sport und Gesundheitsförderung (ASG)
+[^5]: Delegation an die Gesundheitsdirektion für die Wahl der Sportkommission (§ 12 Abs. 1 Ziff. 4 Bst. d der Delegationsverordnung [DelV] vom 28. November 2017, BGS 153.3).
+[^6]: Zuständig ist das Amt für Sport und Gesundheitsförderung (ASG)
+[^7]: GS 23, 693 (BGS 412.11)
+[^8]: Die Änderung wurde im entsprechenden Erlass publiziert.
