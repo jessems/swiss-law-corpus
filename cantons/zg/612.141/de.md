@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2020-05-19"
-source: "https://www.lexfind.ch/tolv/188519/de"
+version: "2020-12-05"
+source: "https://www.lexfind.ch/tolv/192200/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zur Beurteilung von Gesuchen zu
 Unterstützungsmassnahmen im Bereich Sport gemäss
 Verordnung zur Äufnung des Lotteriefonds und des
 Sportfonds in Folge des Coronavirus (COVID-19-Lotterieund Sportfondsverordnung)
-Vom 18. Mai 2020 (Stand 19. Mai 2020)
+Vom 18. Mai 2020 (Stand 5. Dezember 2020)
 
 Die Gesundheitsdirektion des Kantons Zug,
 gestützt auf § 5 der Verordnung zur Äufnung des Lotteriefonds und des
@@ -68,18 +68,24 @@ Inhalt des Gesuchs
 1
 Gesuche müssen vollständig ausgefüllt eingereicht werden. Es sind unaufgefordert sämtliche relevanten Informationen anzugeben sowie die im Gesuchformular geforderten Unterlagen einzureichen.
 2
-Unvollständige Gesuche sind innert der vom Amt für Sport angegebenen
-Frist zu vervollständigen. Verstreicht diese Frist, ohne dass das Gesuch vervollständigt wurde, wird auf das Gesuch nicht eingetreten.
+Unvollständige Gesuche sind innert der vom Amt für Sport und Gesundheitsförderung angegebenen Frist zu vervollständigen. Verstreicht diese
+Frist, ohne dass das Gesuch vervollständigt wurde, wird auf das Gesuch
+nicht eingetreten. *
 § 6
 Verfahren
 1
-Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport (Anlaufstelle). Die Gesuche werden in einem ersten Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere, ob die beantragte Summe plausibel und nachvollziehbar ist.
+Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport und Gesundheitsförderung (Anlaufstelle). Die Gesuche werden in einem ersten
+Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden
+formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere,
+ob die beantragte Summe plausibel und nachvollziehbar ist. *
 2
 Es kann eine maximale Finanzhilfe von 100 000 Franken pro Antragsteller
 bzw. Antragstellerin ausgerichtet werden.
 3
 Erfüllt der Gesuchsteller die formalen und inhaltlichen Kriterien, beantragt
-das Amt für Sport 80 Prozent der anrechenbaren Schadenssumme via Sportfonds (GD3300.0001 «Massnahmen Coronavirus (COVID-19)» als Soforthilfe bei der zuständigen Instanz.
+das Amt für Sport und Gesundheitsförderung 80 Prozent der anrechenbaren
+Schadenssumme via Sportfonds (GD3300.0001 «Massnahmen Coronavirus
+(COVID-19)» als Soforthilfe bei der zuständigen Instanz. *
 4
 Zuständig für Beiträge bis zu 20 000 Franken ist der Direktionsvorsteher.
 Zuständig für Beiträge über 20 000 Franken ist der Regierungsrat.
@@ -96,9 +102,10 @@ Zug; sofern
 b) die Organisation einen finanziellen Schaden erlitten hat und glaubhaft
 machen kann, dass ein Kausalzusammenhang zwischen den fehlenden
 Mitteln und den Massnahmen des Bundes zur Bekämpfung des Coronavirus besteht;
-c) die Organisation innerhalb der vergangenen fünf Jahre mindestens
+c) * die Organisation innerhalb der vergangenen fünf Jahre mindestens
 einmal einen Unterstützungsbeitrag der öffentlichen Hand erhalten hat
-(Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport); und
+(Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport und
+Gesundheitsförderung); und
 d) der Finanzbedarf mindestens 1000 Franken beträgt.
 2
 Grundsätzlich gelten für alle Anträge von Sportvereinen und -verbänden,
@@ -121,14 +128,16 @@ der aktuellen Situation nicht nachgekommen werden.
 § 9
 Prozess
 1
-Das Amt für Sport kontrolliert die eingereichten Unterlagen und plausibilisiert die beantragte Summe. Bei komplexen Buchhaltungen kann es eine externe fachliche Unterstützung hinzuziehen.
+Das Amt für Sport und Gesundheitsförderung kontrolliert die eingereichten Unterlagen und plausibilisiert die beantragte Summe. Bei komplexen
+Buchhaltungen kann es eine externe fachliche Unterstützung hinzuziehen. *
+
+3
+
+612.141
 § 10
 Allgemeines
 1
 Es besteht kein Rechtsanspruch auf Beiträge.
-3
-
-612.141
 § 11
 Vollzug
 1
@@ -141,18 +150,48 @@ Für den Vollzug ist die Gesundheitsdirektion zuständig.
 Änderungstabelle - Nach Beschluss
 Beschluss
 18.05.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Inkrafttreten
 19.05.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+
+01.12.2020
+
+05.12.2020
 
 Element
 Erlass
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 7 Abs. 1,
+c)
+§ 9 Abs. 1
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2020/026
+GS 2020/081
+GS 2020/081
+GS 2020/081
+GS 2020/081
+
+geändert
+
+GS 2020/081
 
 5
 
@@ -161,17 +200,42 @@ GS 2020/026
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 5 Abs. 2
+§ 6 Abs. 1
+§ 6 Abs. 3
+§ 7 Abs. 1, c)
+§ 9 Abs. 1
 
 6
 
 Beschluss
 18.05.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
 
 Inkrafttreten
 19.05.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2020/026
+GS 2020/081
+GS 2020/081
+GS 2020/081
+GS 2020/081
+GS 2020/081
