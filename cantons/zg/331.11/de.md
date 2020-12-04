@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.11"
 title: "Justizvollzugsverordnung"
 lang: "de"
-version: "2019-08-31"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.11/versions/2003/show_as_json"
+version: "2020-12-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.11/versions/2169/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21647"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Justizvollzugsverordnung
 
 (JVV)
 
-Vom 20. März 2018 (Stand 31. August 2019)
+Vom 20. März 2018 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf Art. 123 Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999[^1], Art. 66a ff. und 372 ff. des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^2], Art. 439 ff. der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3], Art. 4 Abs. 2 des Bundesgesetzes zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^4], Art 212 Militärstrafprozess (MStP) vom 23. März 1979[^5], § 115 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz; GOG) vom 26. August 2010[^6] sowie auf die Bestimmungen des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen (Strafvollzugskonkordat) vom 5. Mai 2006[^7],
+gestützt auf Art. 123 Abs. 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999[^1], Art. 55a, 66a ff. und 372 ff. des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^2], Art. 439 ff. der Schweizerischen Strafprozessordnung (StPO) vom 5. Oktober 2007[^3], Art. 4 Abs. 2 des Bundesgesetzes zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^4], Art. 192 Militärstrafgesetz (MStG) vom 13. Juni 1927[^5], Art 212 Militärstrafprozess (MStP) vom 23. März 1979[^6], § 115 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz; GOG) vom 26. August 2010[^7] sowie auf die Bestimmungen des Konkordats der Kantone der Nordwest- und Innerschweiz über den Vollzug von Strafen und Massnahmen (Strafvollzugskonkordat) vom 5. Mai 2006[^8], \*
 
 beschliesst:
 
@@ -34,13 +34,14 @@ beschliesst:
 - c) die Ersatzmassnahmen;
 - d) die Bewährungshilfe;
 - e) die Weisungen;
-- f) die soziale Betreuung.
+- f) \* die soziale Betreuung;
+- g) \* die Lernprogramme.
 
 <sup>2</sup> Das Amt für Justizvollzug führt den Fonds für Schutzaufsicht und Entlassenenfürsorge.
 
 <sup>3</sup> Das Amt für Migration vollzieht die strafrechtlichen Landesverweisungen.
 
-<sup>4</sup> Der Vollzugs- und Bewährungsdienst ist kantonale Koordinationsstelle gemäss Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^8].
+<sup>4</sup> Der Vollzugs- und Bewährungsdienst ist kantonale Koordinationsstelle gemäss Bundesgesetz zum Internationalen Übereinkommen zum Schutz aller Personen vor dem Verschwindenlassen vom 18. Dezember 2015[^9].
 
 <sup>5</sup> Im Übrigen ist die Sicherheitsdirektion für den Straf- und Massnahmenvollzug gegenüber Erwachsenen zuständig. \*
 
@@ -83,11 +84,11 @@ beschliesst:
 - c) dürfen in die Vollzugsakten Einsicht nehmen, soweit dies für ihre Aufgabenerfüllung erforderlich ist;
 - d) dürfen von den zuständigen Stellen im Amt für Justizvollzug Auskünfte verlangen, soweit dies für ihre Aufgabenerfüllung erforderlich ist.
 
-<sup>4</sup> Der Vollzugs- und Bewährungsdienst informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinne der interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^9].
+<sup>4</sup> Der Vollzugs- und Bewährungsdienst informiert die ViCLAS-Zentralstelle auf Anfrage hin über den Beginn und das Ende einer Freiheitsstrafe oder einer stationären Massnahme im Sinne der interkantonalen Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat)[^10].
 
 ###### § 6 Hungerstreik
 
-<sup>1</sup> Erfolgt ein Hungerstreik, ordnen die zuständigen Behörden keine Zwangsernährung an. Die Anordnung von medizinischen und pflegerischen Zwangsmassnahmen richtet sich nach dem Gesetz über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz; GesG)[^10].
+<sup>1</sup> Erfolgt ein Hungerstreik, ordnen die zuständigen Behörden keine Zwangsernährung an. Die Anordnung von medizinischen und pflegerischen Zwangsmassnahmen richtet sich nach dem Gesetz über das Gesundheitswesen im Kanton Zug (Gesundheitsgesetz; GesG)[^11].
 
 <sup>2</sup> Das Amt für Justizvollzug stellt sicher, dass die inhaftierte Person von einer Ärztin oder einem Arzt über die gesundheitlichen Konsequenzen ihres Hungerstreiks aufgeklärt wird. Der im Hungerstreik stehenden Person wird täglich Nahrung angeboten.
 
@@ -115,9 +116,11 @@ beschliesst:
 
 <sup>2</sup> Alle weiteren Personen können freiwillig für die Dauer des Strafverfahrens oder des Strafvollzugs die Bewährungshilfe gemäss Abs. 1 in Anspruch nehmen.
 
-###### § 10 Vollzugseinrichtung und Therapiestelle
+###### § 10 Vollzugseinrichtung, Therapiestelle und Ausgestaltung von Therapien \*
 
-<sup>1</sup> Der Vollzugs- und Bewährungsdienst bestimmt die Einrichtung für den Vollzug von Strafen und Massnahmen sowie die behandelnde Stelle für die Durchführung von angeordneten Therapien.
+<sup>1</sup> Der Vollzugs- und Bewährungsdienst bestimmt die Einrichtung für den Vollzug von Strafen und Massnahmen. \*
+
+<sup>2</sup> Er bestimmt die behandelnde Stelle für die Durchführung sowie Art, Umfang und Ausgestaltung von angeordneten Therapien. \*
 
 # 4. Strafanstalt
 
@@ -125,7 +128,7 @@ beschliesst:
 
 ###### § 11 Zweck der Anstalt
 
-<sup>1</sup> Die Strafanstalt vollzieht vorläufige Festnahmen, Untersuchungs- und Sicherheitshaften, Auslieferungshaften, Freiheits- und Ersatzfreiheitsstrafen sowie ausländerrechtliche Haften.
+<sup>1</sup> Die Strafanstalt vollzieht vorläufige Festnahmen, Untersuchungs- und Sicherheitshaften, Auslieferungshaften, Freiheits- und Ersatzfreiheitsstrafen, ausländerrechtliche Haften sowie Arreststrafen nach Militärstrafgesetz. \*
 
 <sup>2</sup> Die maximale Dauer der Strafvollzüge liegt in der Regel bei einem Jahr.
 
@@ -164,6 +167,8 @@ beschliesst:
 - b) in der Regel eine Leibesvisitation durchgeführt;
 - c) die Effekten und persönlichen Gegenstände kontrolliert; und
 - d) ein von der inhaftierten Person zu unterzeichnendes Effektenverzeichnis erstellt.
+
+<sup>1a</sup> Bei Personen mit Arreststrafen nach Militärstrafgesetz wird der Eintritt gemäss Abs. 1 durch die Strafanstalt durchgeführt. \*
 
 <sup>2</sup> Die Anstalt sortiert die Effekten gemäss Merkblatt und deponiert sie im Effektenlager. Sie kann die Annahme von Effekten verweigern.
 
@@ -269,7 +274,7 @@ beschliesst:
 
 ###### § 29 Arbeitsentgelt
 
-<sup>1</sup> Das Arbeitsentgelt der Inhaftierten der Abteilung Vollzug wird anteilsmässig dem Frei- und dem Sperrkonto gutgeschrieben.
+<sup>1</sup> Das Arbeitsentgelt der Inhaftierten der Abteilung Vollzug wird anteilsmässig dem Frei- und den Sperrkonten gutgeschrieben. \*
 
 <sup>2</sup> Bei den Inhaftierten der anderen Abteilungen besteht einzig ein Freikonto.
 
@@ -307,17 +312,17 @@ beschliesst:
 - b) Videoüberwachungen ausserhalb der Betriebszeiten wahrzunehmen;
 - c) die Begleitung und Aufsicht des Transports von Inhaftierten zu organisieren und zu koordinieren.
 
-###### § 34 Unerlaubte Gegenstände
+###### § 34 Erlaubte Gegenstände \*
 
 <sup>1</sup> Der Besitz von Waren und Gegenständen, welche die Ruhe, Ordnung oder Sicherheit der Anstalt gefährden, ist verboten.
 
-<sup>2</sup> Die Anstaltsleitung bestimmt die unerlaubten Waren und Gegenstände.
+<sup>2</sup> Die Anstaltsleitung bestimmt die erlaubten Waren und Gegenstände. \*
 
 ###### § 35 Kontrollen
 
 <sup>1</sup> Personen-, Zellen-, Waren-, Alkohol- und Drogenkontrollen können vom Personal jederzeit unangemeldet durchgeführt werden.
 
-<sup>2</sup> Die nichtamtliche Korrespondenz der Inhaftierten wird bei Verdacht auf strafbare Handlungen geöffnet und kontrolliert.
+<sup>2</sup> Die ein- und ausgehende nichtamtliche Korrespondenz der Inhaftierten kann inhaltlich kontrolliert werden. \*
 
 <sup>3</sup> Bei Verschiebungen und Zuführungen durchlaufen die inhaftierten Personen den Detektionsbogen oder werden detektiert.
 
@@ -422,21 +427,46 @@ GS 2018/011
 |---|---|---|---|---|
 | 20.03.2018 | 24.03.2018 | Erlass | Erstfassung | GS 2018/011 |
 | 27.08.2019 | 31.08.2019 | § 1 Abs. 5 | eingefügt | GS 2019/047 |
+| 24.11.2020 | 05.12.2020 | Ingress | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 1 Abs. 1, f) | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 1 Abs. 1, g) | eingefügt | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 10 | Titel geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 10 Abs. 1 | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 10 Abs. 2 | eingefügt | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 11 Abs. 1 | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 15 Abs. 1a | eingefügt | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 29 Abs. 1 | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 34 | Titel geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 34 Abs. 2 | geändert | GS 2020/079 |
+| 24.11.2020 | 05.12.2020 | § 35 Abs. 2 | geändert | GS 2020/079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.03.2018 | 24.03.2018 | Erstfassung | GS 2018/011 |
+| Ingress | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 1 Abs. 1, f) | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 1 Abs. 1, g) | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
 | § 1 Abs. 5 | 27.08.2019 | 31.08.2019 | eingefügt | GS 2019/047 |
+| § 10 | 24.11.2020 | 05.12.2020 | Titel geändert | GS 2020/079 |
+| § 10 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 10 Abs. 2 | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
+| § 11 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 15 Abs. 1a | 24.11.2020 | 05.12.2020 | eingefügt | GS 2020/079 |
+| § 29 Abs. 1 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 34 | 24.11.2020 | 05.12.2020 | Titel geändert | GS 2020/079 |
+| § 34 Abs. 2 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
+| § 35 Abs. 2 | 24.11.2020 | 05.12.2020 | geändert | GS 2020/079 |
 
 [^1]: SR 101
 [^2]: SR 311.0
 [^3]: SR 312.0
-[^4]: SR 0.103.3
-[^5]: SR 322.1
-[^6]: BGS 161.1
-[^7]: BGS 332.33
-[^8]: SR 0.103.3
-[^9]: BGS 511.2
-[^10]: BGS 821.1
+[^4]: SR 150.2
+[^5]: SR 321.0
+[^6]: SR 322.1
+[^7]: BGS 161.1
+[^8]: BGS 332.33
+[^9]: SR 0.103.3
+[^10]: BGS 511.2
+[^11]: BGS 821.1
