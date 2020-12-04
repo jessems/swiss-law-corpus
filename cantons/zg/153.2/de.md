@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung betreffend die Organisation und die Zuständigkeiten der Staatsverwaltung des Kantons Zug"
 lang: "de"
-version: "2020-10-24"
-source: "https://www.lexfind.ch/tolv/191620/de"
+version: "2020-12-05"
+source: "https://www.lexfind.ch/tolv/192180/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 betreffend die Organisation und die Zuständigkeiten der
 Staatsverwaltung des Kantons Zug
 (Organisationsverordnung, OV)
-Vom 2. Oktober 2018 (Stand 24. Oktober 2020)
+Vom 2. Oktober 2018 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 1 und 5 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 1), § 15 Abs. 2
@@ -197,8 +197,7 @@ Amt für Verbraucherschutz (AVS);
 Rettungsdienst Zug (RDZ);
 4.
 Amt für Gesundheit (AFG);
-5.
-Amt für Sport (SPORT).
+5. * Amt für Sport und Gesundheitsförderung (ASG).
 2
 Administrativ zugeordnet sind der Gesundheitsdirektion:
 1.
@@ -247,20 +246,27 @@ Kommunikationsstelle des Regierungsrats (KOMM).
 Beschluss
 02.10.2018
 20.10.2020
+01.12.2020
 
 Inkrafttreten
 01.01.2019
 24.10.2020
+05.12.2020
 
 Element
-Änderung
 Erlass
+§ 7 Abs. 2, 2.
+§ 8 Abs. 1, 5.
+
+Änderung
 Erstfassung
-§ 7 Abs. 2, 2. geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2018/060
 GS 2020/059
+GS 2020/081
 
 5
 
@@ -270,21 +276,26 @@ GS 2020/059
 Element
 Erlass
 § 7 Abs. 2, 2.
+§ 8 Abs. 1, 5.
 
 6
 
 Beschluss
 02.10.2018
 20.10.2020
+01.12.2020
 
 Inkrafttreten
 01.01.2019
 24.10.2020
+05.12.2020
 
 Änderung
 Erstfassung
+geändert
 geändert
 
 GS Fundstelle
 GS 2018/060
 GS 2020/059
+GS 2020/081
