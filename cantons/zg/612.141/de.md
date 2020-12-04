@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.141"
 title: "Reglement zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)"
 lang: "de"
-version: "2020-05-19"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2104/show_as_json"
+version: "2020-12-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.141/versions/2174/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32620"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>zur Beurteilung von Gesuchen zu Unterstützungsmassnahmen im Bereich Sport gemäss Verordnung zur Äufnung des Lotteriefonds und des Sportfonds in Folge des Coronavirus (COVID-19-Lotterie- und Sportfondsverordnung)
 
-Vom 18. Mai 2020 (Stand 19. Mai 2020)
+Vom 18. Mai 2020 (Stand 5. Dezember 2020)
 
 Die Gesundheitsdirektion des Kantons Zug,
 
@@ -46,15 +46,15 @@ beschliesst:
 
 <sup>1</sup> Gesuche müssen vollständig ausgefüllt eingereicht werden. Es sind unaufgefordert sämtliche relevanten Informationen anzugeben sowie die im Gesuchformular geforderten Unterlagen einzureichen.
 
-<sup>2</sup> Unvollständige Gesuche sind innert der vom Amt für Sport angegebenen Frist zu vervollständigen. Verstreicht diese Frist, ohne dass das Gesuch vervollständigt wurde, wird auf das Gesuch nicht eingetreten.
+<sup>2</sup> Unvollständige Gesuche sind innert der vom Amt für Sport und Gesundheitsförderung angegebenen Frist zu vervollständigen. Verstreicht diese Frist, ohne dass das Gesuch vervollständigt wurde, wird auf das Gesuch nicht eingetreten. \*
 
 ###### § 6 Verfahren
 
-<sup>1</sup> Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport (Anlaufstelle). Die Gesuche werden in einem ersten Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere, ob die beantragte Summe plausibel und nachvollziehbar ist.
+<sup>1</sup> Zuständig für die Bearbeitung der Gesuche ist das Amt für Sport und Gesundheitsförderung (Anlaufstelle). Die Gesuche werden in einem ersten Schritt formal auf die Anspruchsberechtigung geprüft. Im Anschluss werden formal zugelassene Gesuche inhaltlich geprüft. Geprüft wird insbesondere, ob die beantragte Summe plausibel und nachvollziehbar ist. \*
 
 <sup>2</sup> Es kann eine maximale Finanzhilfe von 100 000 Franken pro Antragsteller bzw. Antragstellerin ausgerichtet werden.
 
-<sup>3</sup> Erfüllt der Gesuchsteller die formalen und inhaltlichen Kriterien, beantragt das Amt für Sport 80 Prozent der anrechenbaren Schadenssumme via Sportfonds (GD3300.0001 «Massnahmen Coronavirus (COVID-19)» als Soforthilfe bei der zuständigen Instanz.
+<sup>3</sup> Erfüllt der Gesuchsteller die formalen und inhaltlichen Kriterien, beantragt das Amt für Sport und Gesundheitsförderung 80 Prozent der anrechenbaren Schadenssumme via Sportfonds (GD3300.0001 «Massnahmen Coronavirus (COVID-19)» als Soforthilfe bei der zuständigen Instanz. \*
 
 <sup>4</sup> Zuständig für Beiträge bis zu 20 000 Franken ist der Direktionsvorsteher. Zuständig für Beiträge über 20 000 Franken ist der Regierungsrat.
 
@@ -64,7 +64,7 @@ beschliesst:
 
 - a) Sportvereine und Sportverbände mit Sitz und Tätigkeit im Kanton Zug; sofern
 - b) die Organisation einen finanziellen Schaden erlitten hat und glaubhaft machen kann, dass ein Kausalzusammenhang zwischen den fehlenden Mitteln und den Massnahmen des Bundes zur Bekämpfung des Coronavirus besteht;
-- c) die Organisation innerhalb der vergangenen fünf Jahre mindestens einmal einen Unterstützungsbeitrag der öffentlichen Hand erhalten hat (Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport); und
+- c) \* die Organisation innerhalb der vergangenen fünf Jahre mindestens einmal einen Unterstützungsbeitrag der öffentlichen Hand erhalten hat (Sportfonds- bzw. Lotteriefondsbeiträge durch das Amt für Sport und Gesundheitsförderung); und
 - d) der Finanzbedarf mindestens 1000 Franken beträgt.
 
 <sup>2</sup> Grundsätzlich gelten für alle Anträge von Sportvereinen und -verbänden, dass sie – analog zum Unterstützungsprogramm für Zuger Unternehmen im Zusammenhang mit dem Coronavirus – vor Ausbruch der Krise nicht bereits in finanziellen Schwierigkeiten waren.
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### § 9 Prozess
 
-<sup>1</sup> Das Amt für Sport kontrolliert die eingereichten Unterlagen und plausibilisiert die beantragte Summe. Bei komplexen Buchhaltungen kann es eine externe fachliche Unterstützung hinzuziehen.
+<sup>1</sup> Das Amt für Sport und Gesundheitsförderung kontrolliert die eingereichten Unterlagen und plausibilisiert die beantragte Summe. Bei komplexen Buchhaltungen kann es eine externe fachliche Unterstützung hinzuziehen. \*
 
 ###### § 10 Allgemeines
 
@@ -97,11 +97,21 @@ GS 2020/026
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 18.05.2020 | 19.05.2020 | Erlass | Erstfassung | GS 2020/026 |
+| 01.12.2020 | 05.12.2020 | § 5 Abs. 2 | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 6 Abs. 1 | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 6 Abs. 3 | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 7 Abs. 1, c) | geändert | GS 2020/081 |
+| 01.12.2020 | 05.12.2020 | § 9 Abs. 1 | geändert | GS 2020/081 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.05.2020 | 19.05.2020 | Erstfassung | GS 2020/026 |
+| § 5 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 6 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 6 Abs. 3 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 7 Abs. 1, c) | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
+| § 9 Abs. 1 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/081 |
 
 [^1]: BGS 612.14
