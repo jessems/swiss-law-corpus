@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182539/de"
+version: "2020-12-05"
+source: "https://www.lexfind.ch/tolv/192183/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Sportfonds *
-Vom 4. Oktober 2005 (Stand 1. Februar 2020)
+Vom 4. Oktober 2005 (Stand 5. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 10 Abs. 2 des Sportgesetzes vom 29. August 2002 1) und § 9
@@ -61,7 +61,7 @@ Die Gesundheitsdirektion erlässt für den Vollzug von einzelnen Bereichen
 Richtlinien und legt die Kriterien und die Höhe der einzelnen Beiträge
 fest. *
 3
-Das Amt für Sport verwaltet den Sportfonds. *
+Das Amt für Sport und Gesundheitsförderung verwaltet den Sportfonds. *
 4
 Es veröffentlicht regelmässig auf seiner Homepage eine Zusammenstellung sämtlicher gesprochener Beiträge. *
 § 4
@@ -239,9 +239,8 @@ e) * Landkauf.
 § 15
 Zuständigkeit
 1
-Beitragsgesuche sind beim Amt für Sport einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten des Sportfonds-Anteils sowie
-über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall
-Fr. 20 000.– nicht übersteigt. *
+Beitragsgesuche sind beim Amt für Sport und Gesundheitsförderung einzureichen. Die Gesundheitsdirektion entscheidet über Gesuche zu Lasten
+des Sportfonds-Anteils sowie über Gesuche zu Lasten des Sportfonds, sofern der Beitrag im Einzelfall Fr. 20 000.– nicht übersteigt. *
 § 16
 Jahresbeiträge
 1
@@ -280,8 +279,9 @@ oder Eigentümer ist, muss eine Bestätigung vorliegen, wonach die unterstützte
 3
 Beiträge an Sportinfrastrukturvorhaben können nur ausgerichtet werden,
 wenn *
-a) das kantonale Amt für Sport frühzeitig und vor Einreichung des Baugesuches bei der Planung und Konzeptionierung der Bauten und Anlagen miteinbezogen wird oder
-b) vor Beginn der Bauarbeiten eine Beitragszusicherung oder das Eintreten auf das Gesuch durch das kantonale Amt für Sport bestätigt worden ist.
+a) * das kantonale Amt für Sport und Gesundheitsförderung frühzeitig und
+vor Einreichung des Baugesuches bei der Planung und Konzeptionierung der Bauten und Anlagen miteinbezogen wird oder
+b) * vor Beginn der Bauarbeiten eine Beitragszusicherung oder das Eintreten auf das Gesuch durch das kantonale Amt für Sport und Gesundheitsförderung bestätigt worden ist.
 § 20
 Verfall und Rückzahlung von Beiträgen
 1
@@ -718,6 +718,39 @@ GS 2020/003
 GS 2020/003
 
 417.16
+Beschluss
+01.12.2020
+01.12.2020
+01.12.2020
+01.12.2020
+
+Inkrafttreten
+05.12.2020
+05.12.2020
+05.12.2020
+05.12.2020
+
+Element
+§ 3 Abs. 3
+§ 15 Abs. 1
+§ 19 Abs. 3, a)
+§ 19 Abs. 3, b)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2020/081
+GS 2020/081
+GS 2020/081
+GS 2020/081
+
+11
+
+417.16
 
 Änderungstabelle - Nach Artikel
 Element
@@ -745,6 +778,7 @@ Ingress
 § 3 Abs. 2
 § 3 Abs. 3
 § 3 Abs. 3
+§ 3 Abs. 3
 § 3 Abs. 4
 § 4 Abs. 1
 § 4 Abs. 1, a)
@@ -756,7 +790,8 @@ Ingress
 § 4 Abs. 2
 § 4 Abs. 3
 § 5 Abs. 1
-§ 5 Abs. 1, a)
+
+12
 
 Beschluss
 04.10.2005
@@ -783,6 +818,7 @@ Beschluss
 14.01.2020
 27.01.2015
 14.01.2020
+01.12.2020
 27.01.2015
 27.01.2015
 27.01.2015
@@ -791,7 +827,6 @@ Beschluss
 27.01.2015
 14.01.2020
 14.01.2020
-27.01.2015
 27.01.2015
 27.01.2015
 27.01.2015
@@ -821,6 +856,7 @@ Inkrafttreten
 01.02.2020
 01.01.2015
 01.02.2020
+05.12.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -829,7 +865,6 @@ Inkrafttreten
 01.01.2015
 01.02.2020
 01.02.2020
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -859,18 +894,18 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 eingefügt
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
-aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 28, 497
@@ -897,6 +932,7 @@ GS 2015/003
 GS 2020/003
 GS 2015/003
 GS 2020/003
+GS 2020/081
 GS 2015/003
 GS 2015/003
 GS 2015/003
@@ -908,12 +944,10 @@ GS 2020/003
 GS 2015/003
 GS 2015/003
 GS 2015/003
-GS 2015/003
-
-11
 
 417.16
 Element
+§ 5 Abs. 1, a)
 § 5 Abs. 1, b)
 § 5 Abs. 1, c)
 § 5 Abs. 1, d)
@@ -948,13 +982,10 @@ Titel 3.
 § 15 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1
+§ 15 Abs. 1
 § 17
 § 17 Abs. 1
 § 17 Abs. 2
-§ 19 Abs. 2
-§ 19 Abs. 3
-
-12
 
 Beschluss
 27.01.2015
@@ -966,6 +997,7 @@ Beschluss
 27.01.2015
 27.01.2015
 27.01.2015
+27.01.2015
 14.01.2020
 27.01.2015
 27.01.2015
@@ -991,8 +1023,7 @@ Beschluss
 27.01.2015
 18.12.2018
 14.01.2020
-27.01.2015
-27.01.2015
+01.12.2020
 27.01.2015
 27.01.2015
 27.01.2015
@@ -1007,6 +1038,7 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2015
+01.01.2015
 01.02.2020
 01.01.2015
 01.01.2015
@@ -1032,8 +1064,7 @@ Inkrafttreten
 01.01.2015
 01.01.2019
 01.02.2020
-01.01.2015
-01.01.2015
+05.12.2020
 01.01.2015
 01.01.2015
 01.01.2015
@@ -1042,6 +1073,7 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 geändert
 Titel geändert
@@ -1073,9 +1105,8 @@ eingefügt
 geändert
 geändert
 geändert
-Titel geändert
 geändert
-eingefügt
+Titel geändert
 geändert
 eingefügt
 
@@ -1089,6 +1120,7 @@ GS 2015/003
 GS 2015/003
 GS 2015/003
 GS 2015/003
+GS 2015/003
 GS 2020/003
 GS 2015/003
 GS 2015/003
@@ -1114,12 +1146,42 @@ GS 2015/003
 GS 2015/003
 GS 2018/065
 GS 2020/003
+GS 2020/081
 GS 2015/003
 GS 2015/003
 GS 2015/003
-GS 2015/003
-GS 2015/003
-
-417.16
 
 13
+
+417.16
+Element
+§ 19 Abs. 2
+§ 19 Abs. 3
+§ 19 Abs. 3, a)
+§ 19 Abs. 3, b)
+
+14
+
+Beschluss
+27.01.2015
+27.01.2015
+01.12.2020
+01.12.2020
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+05.12.2020
+05.12.2020
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 2015/003
+GS 2015/003
+GS 2020/081
+GS 2020/081
