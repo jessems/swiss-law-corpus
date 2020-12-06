@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410.3"
 title: "Weisung zur Benutzung der Bibliotheken der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2019-09-01"
-source: "https://www.lexfind.ch/tolv/133971/de"
+version: "2020-12-07"
+source: "https://www.lexfind.ch/tolv/194803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23926"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ zur Benutzung der Bibliotheken der Pädagogischen
 Hochschule Zürich4
 (vom 24. Oktober 2012)1
 Die Hochschulleitung,
-gestützt auf § 24 Abs. 2 und § 32 Abs. 1 des Fachhochschulgesetzes vom
-2. April 20072 sowie § 29 Abs. 1 der Hochschulordnung der Pädagogischen Hochschule Zürich vom 7. April 20083,
+gestützt auf §§ 24 Abs. 2 und 32 Abs. 1 des Fachhochschulgesetzes vom
+2. April 20072 sowie § 34 der Hochschulordnung der Pädagogischen
+Hochschule Zürich vom 22. November 20173,6
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -36,7 +37,7 @@ die Einzelheiten.
 § 2. Die Öffnungszeiten werden von der Hochschulleitung fest- Öffnungszeiten
 gelegt und öffentlich bekannt gegeben.
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 1
 
@@ -60,36 +61,28 @@ Bibliothek Alarm aus.
 2 Die Bestände der Forschungsbibliothek sind magaziniert. Sie werden bestellt und persönlich übergeben.
 
 B. Benutzung und Ausleihe
-Einschreibung
+Benutzungskonto
 
-§ 5. 1 Die Einschreibung erfolgt bei der ersten Ausleihe gegen
-Vorweisung eines amtlichen Ausweises oder des Studierenden- und
-Personalausweises (CampusCard) der PHZH.
-2 Mit der Einschreibung wird ein persönliches Benutzungskonto eingerichtet (www.nebis.ch).4
+§ 5.6 1 Für die Erstellung eines Benutzungskontos sind eine Switchedu-ID (switch.ch) sowie eine Registration im Bibliothekssystem der
+SLSP (registration.slsp.ch) notwendig.
+2 Mit der Registration wird ein persönliches Benutzungskonto eingerichtet, das die Benutzung sämtlicher der SLSP angeschlossenen Bibliotheken ermöglicht.
 
 Benutzungsausweis
 
-§ 6. 1 Als Benutzungsausweis können dienen:
+§ 6.6 1 Als Benutzungsausweis können dienen:
 a. die CampusCard,
 b. ein Legitimationsausweis einer anderen Hochschule,
 c. ein von der Bibliothek abgegebener persönlicher Benutzungsausweis.
-2 Der Benutzungsausweis ist nicht übertragbar und verliert nach
-fünf Jahren ohne Ausleihe seine Gültigkeit.
-3 Änderungen der Personalien, Postanschrift oder der E-MailAdresse müssen im Benutzungskonto selbst vorgenommen werden.4
-4 Der Verlust eines Benutzungsausweises ist umgehend zu melden.
+2 Der Benutzungsausweis ist nicht übertragbar.
+3 Änderungen der Personalien, der Postanschrift oder der E-MailAdresse müssen bei der Switch-edu-ID selbst vorgenommen werden.
+4 Bei Verlust eines Benutzungsausweises ist dieser umgehend selbst
+im Bibliothekssystem zu löschen (registration.slsp.ch/register/librarycard/).
 5 Für Schäden, die aus dem Verlust des Benutzungsausweises, insbesondere durch Missbrauch Dritter entstehen, haften die Benutzenden.
 
 Medienlimite
 
-§ 7. Angehörige der PHZH können bis zu 50 Medien ausleihen.
-Für andere Benutzende ist die Anzahl auf 30 Medien beschränkt.
-
-Ausleihe und
-Rückgabe
-
-§ 8.4 1 Die Ausleihe von Medien erfordert einen gültigen Benutzungsausweis.
-2 Die Benutzung von Medien in den Einzelarbeitsräumen setzt eine
-Ausleihe voraus.
+§ 7.6 Es dürfen bis zu 50 Medien ausgeliehen werden. Die Benutzenden sind selbst für die Einhaltung der Medienlimite zuständig und
+tragen das Risiko bei Überschreitung der Limite.
 
 2
 
@@ -97,22 +90,22 @@ Benutzung der Bibliotheken der PHZH – Weisung
 
 414.410.3
 
+§ 8.4 1 Die Ausleihe von Medien erfordert einen gültigen Benut- Ausleihe und
+Rückgabe
+zungsausweis.
+2 Die Benutzung von Medien in den Einzelarbeitsräumen setzt eine
+Ausleihe voraus.
 3 Medien können kostenpflichtig per Post versandt werden. Lieferungen ins Ausland erfolgen nur an Bibliotheken.
 4 Benutzende entnehmen die Leihfristen der ausgeliehenen Medien
 ihrem Benutzungskonto und sind für die fristgerechte Rückgabe verantwortlich.
-
-§ 9. 1 Die erste feste Ausleihfrist beträgt 28 Tage, für Mitarbei- Ausleihfristen
-tende der PHZH 56 Tage. Ein Rückruf aufgrund einer Reservation ist
-jeweils nach Ablauf der Frist möglich.
-2 Die Ausleihfrist wird, sofern keine Reservation vorliegt und es sich
-nicht um Zeitschriften der Forschungsbibliothek Pestalozzianum handelt,
-zweimal um jeweils 28 Tage, für Mitarbeitende der PHZH einmal um
-56 Tage automatisch verlängert. Danach kann sie, sofern weiterhin keine
-Reservation vorliegt, auf dem Benutzungskonto dreimal um 28 Tage,
-von Mitarbeitenden der PHZH einmal um 56 Tage verlängert werden.4
-§ 10.4 Bei Ausbleiben der fristgerechten Rückgabe ergehen im Ab- Mahnung
-stand von jeweils 14 Tagen drei Mahnungen. Anschliessend erfolgt eine und ErsatzErsatzbeschaffung der ausstehenden Medien auf Kosten der säumigen beschaffung
-Benutzerin oder des säumigen Benutzers.
+§ 9.6 1 Die erste feste Ausleihfrist beträgt 28 Tage.
+Ausleihfristen
+2 Die Ausleihfrist wird, sofern keine Reservation vorliegt und es
+sich nicht um Zeitschriften der Forschungsbibliothek Pestalozzianum
+handelt, fünfmal um jeweils 28 Tage automatisch verlängert.
+§ 10.6 Bei Ausbleiben der fristgerechten Rückgabe ergehen im Ab- Mahnungen
+stand von jeweils sieben Tagen drei Mahnungen. Anschliessend erfolgt und Ersatzeine Ersatzbeschaffung der ausstehenden Medien auf Kosten der säu- beschaffung
+migen Benutzerin oder des säumigen Benutzers.
 § 11.4 1 Bei der Ausleihe sind die Medien auf ihre Vollständigkeit Haftung
 und ihren Zustand zu prüfen. Missstände sind den Bibliotheksmitarbeitenden umgehend zu melden.
 2 Die Benutzenden sind für eine sorgfältige, sachgemässe Benutzung
@@ -126,7 +119,7 @@ den Verlust von persönlichen Gegenständen, die in der Bibliothek, insbesondere
 5 Benutzende sind selbst für die Einhaltung der urheberrechtlichen
 Bestimmungen verantwortlich. Im Falle etwaiger Urheberrechtsverletzungen lehnt die PHZH jegliche Haftung ab.
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 3
 
@@ -163,8 +156,7 @@ Bearbeitungsgebühren
 erhoben:
 a. Ersatzbeschaffung von Medien,
 b. Bestellung im Interbibliothekarischen Leihverkehr,
-c.4 Rechnungstellung bei nicht bar oder vorgängig per Überweisung
-bezahlten Gebühren und Kosten,
+c.7
 d.4 Postversand sowie Rücksendungskosten aufgrund falscher oder unvollständiger Adressangabe,
 e. Mahnung.
 2 Die Bearbeitungsgebühren für Ersatzanschaffungen werden gesenkt, wenn die Benutzenden selber Ersatz für beschädigte oder verlorene Medien leisten.
@@ -182,18 +174,17 @@ Partnerbibliothek in der Regel enthalten. Besondere Gebühren der
 Partnerbibliothek werden an die Benutzenden weiterverrechnet.
 
 § 17. Der Anhang regelt die Höhe der Kosten und Gebühren.
-4
+6
 
 Bemessung
 
 1
 
 § 18.
-Kosten und Gebühren sind in der Regel bar oder als Zahlung
-Vorauskasse mittels Banküberweisung zu bezahlen. Der Postversand
-von Medien erfolgt gegen Rechnung.
-2 Als Barzahlungsmittel akzeptiert sind von der Bibliothek der PHZH
-die CampusCard und Debitkarten. In der Forschungsbibliothek Pestalozzianum ist nur die Barzahlung möglich.
+Kosten und Gebühren sind in der Regel bar zu bezahlen. Zahlung
+2 Als Zahlungsmittel akzeptiert sind von der Bibliothek der PHZH
+Bargeld und Debitkarten. In der Forschungsbibliothek Pestalozzianum
+ist nur die Barzahlung möglich.
 
 E. Schlussbestimmung
 § 19. 1 Diese Weisung ersetzt die Weisung zur Benutzung des Infor- Inkrafttreten
@@ -201,17 +192,28 @@ mationszentrums und der Forschungsbibliothek Pestalozzianum der
 Pädagogischen Hochschule Zürich (PHZH) vom 20. September 2004.
 2 Sie tritt auf den 1. Januar 2013 in Kraft und wird in der kantonalen
 Gesetzessammlung und im Intranet publiziert.
+§ 20.5 Die Geltung der Ausleihfristen und Bearbeitungsgebühren Übergangsbestimmung zur
+richtet sich nach dem Datum der Ausleihe.
+Änderung vom
+18. November
+2020
 
 1
 
-OS 68, 1. Begründung siehe ABl 2012-11-09.
+OS 68, 1; Begründung siehe ABl 2012-11-09.
 LS 414.10.
 3 LS 414.410.
-4 Fassung gemäss B vom 29. Mai 2019 (OS 74, 461; ABl 2019-06-14). In Kraft seit
-1. September 2019.
+4 Fassung gemäss B vom 29. Mai 2019 (OS 74, 461; ABl 2019-06-14). In Kraft
+seit 1. September 2019.
+5 Eingefügt durch B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In
+Kraft seit 7. Dezember 2020.
+6 Fassung gemäss B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In
+Kraft seit 7. Dezember 2020.
+7 Aufgehoben durch B vom 18. November 2020 (OS 76, 9; ABl 2020-11-27). In
+Kraft seit 7. Dezember 2020.
 2
 
-1. 10. 19 - 106
+1. 4. 21 - 112
 
 5
 
@@ -219,7 +221,7 @@ LS 414.10.
 
 Benutzung der Bibliotheken der PHZH – Weisung
 
-Anhang: Kosten und Gebühren4
+Anhang: Kosten und Gebühren6
 Fr.
 A. Kosten bei fehlender Wiederbeschaffungsmöglichkeit
 (pro Medium)
@@ -236,40 +238,40 @@ oder den Benutzer
 2. Bestellung im Interbibliothekarischen Leihverkehr
 2.1 Bestellung von Büchern und Zeitschriften (pro Medium)
 a) Schweiz
-b) Zusatzgebühr bei Bestellungen von Medien, die im
-Informationsverbund Deutschschweiz durch
-Benutzende selber online bestellt werden können
+b)7
 c) Europa
 d) Spezialbestellungen:
 Interkontinental (Mindestpreis)
-2.2 Bestellung von Artikeln aus Zeitschriften
-a) Schweiz: pro 20 abgebildete Seiten
-b) Europa: bis 20 abgebildete Seiten
-pro weitere 10 Seiten
-c) Spezialbestellungen:
-Interkontinental (Mindestpreis)
-3. Rechnungstellung bei nicht bar oder als Vorauskasse
-mittels Banküberweisung bezahlten Gebühren und Kosten
-
-6
 
 35
 25
 50
 15
 
-50
-20
-
-10
-
-5
-20
 40
-5
 20
-10
-25
+
+12
+24
+36
+
+2.2 Bestellung von Artikeln aus Zeitschriften
+a) Schweiz: digitale Kopien pro 20 abgebildete Seiten
+5
+Schweiz: Papierkopien pro 20 abgebildete Seiten
+7.50
+b) Ausland: digitale Kopien pro 20 abgebildete Seiten
+8
+Ausland: Papierkopien pro 20 abgebildete Seiten
+10.50
+Digitale Kopien oder Papierkopien
+an ausländische Bibliotheken
+pro 20 abgebildete Seiten
+1 IFLA-Voucher oder 12
+3. Rechnungstellung bei nicht bar oder als Vorauskasse
+mittels Banküberweisung bezahlten Gebühren und Kosten
+
+6
 
 20
 
@@ -280,17 +282,26 @@ Benutzung der Bibliotheken der PHZH – Weisung
 Fr.
 4. Postversand (pro Medium)
 a) Inland
-10
-b) Ausland
-1 IFLA Voucher oder 20
+12
+b) Europa
+2 IFLA-Voucher oder 24
+c) UK oder interkontinental
+3 IFLA-Voucher oder 36
 Beim Postversand von Medienpaketen mit einem Gewicht
 von mehr als 2 Kilogramm entspricht die Bearbeitungsgebühr der Posttaxe.
-5. Mahnung (pro Medium) bei Ausbleiben der fristgerechten Rückgabe
-a) erste Mahnung (am 14. Tag nach Ablauf der Rückgabefrist)
-10
-b) zweite Mahnung (am 14. Tag nach der ersten Mahnung) 20
-c) dritte Mahnung (am 14. Tag nach der zweiten Mahnung) 35
+5. Mahnung (pro Medium) bei Ausbleiben
+der fristgerechten Rückgabe
+a) erste Mahnung
+(7 Tage nach Ablauf der Leihfrist)
+b) zweite Mahnung
+(14 Tage nach Ablauf der Leihfrist)
+c) dritte Mahnung
+(21 Tage nach Ablauf der Leihfrist)
 
-1. 10. 19 - 106
+1. 4. 21 - 112
+
+5
+5 (total 10)
+10 (total 20)
 
 7
