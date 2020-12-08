@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.879"
 title: "Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/192030/de"
+version: "2020-12-09"
+source: "https://www.lexfind.ch/tolv/192432/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33023"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 Verordnung betreffend Unterstützungsprogramm insbesondere für
 Hotellerie und Gastronomie
 (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie)
-Vom 27. Oktober 2020 (Stand 1. November 2020)
+Vom 27. Oktober 2020 (Stand 9. Dezember 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 4 Abs. 1 lit. d und § 5 des Gesetzes betreffend den Fonds zur Bekämpfung der
 Arbeitslosigkeit vom 6. Dezember 1995 1), unter Verweis auf seine Erläuterungen Nr. P201433,
@@ -93,6 +93,10 @@ Beitragsberechtigt sind Schaustellerinnen und Schausteller, welche über eine en
 8
 Beitragsberechtigt sind Markthändlerinnen und Markthändler, die mindestens 80 % ihres Umsatzes
 mit dem Verkauf an Märkten erzielen und mehrwertsteuerpflichtig sind. 12)
+9
+Beitragsberechtigt sind professionelle Kongressorganisationsunternehmen, welche regelmässig wissenschaftliche oder fachbezogene Veranstaltungen mit mindestens 50 Teilnehmerinnen und Teilnehmern planen oder durchführen und mehrwertsteuerpflichtig sind. 13)
+10
+Beitragsberechtigt sind Messeunternehmen, Messebau- und Standbauunternehmen sowie Mediaund Eventtechnikunternehmen, die mindestens 80 % ihres Umsatzes im Ausstellungs- und Veranstaltungsbereich erzielen und mehrwertsteuerpflichtig sind. 14)
 6
 
 § 3
@@ -121,25 +125,13 @@ sowie die Beiträge an Vermieterinnen und Vermieter von Geschäftsräumlichkeite
 Der Anspruch auf Ausrichtung eines Beitrags ist an die Bedingung geknüpft, dass das Unternehmen
 per 15. März 2020 seinen Verpflichtungen gegenüber der öffentlichen Hand (insbesondere Mehrwert-,
 Gewinn- und Kapitalsteuern), den Sozialversicherungen sowie seinen Arbeitnehmerinnen und Arbeitnehmern nachgekommen ist, seine Zahlungsverpflichtungen auch gegenüber Privaten erfüllt hat und
-es sich zudem nicht in einem Konkurs- oder Nachlassverfahren oder in Liquidation befindet. 13)
+es sich zudem nicht in einem Konkurs- oder Nachlassverfahren oder in Liquidation befindet. 15)
 4
 Der Anspruch auf Ausrichtung eines Beitrags besteht unter dem Vorbehalt, dass das Unternehmen
 während den drei folgenden Monaten ab Datum der Gesuchstellung bezüglich Auszahlung der kantonalen Beiträge Arbeitnehmerinnen und Arbeitnehmern aus wirtschaftlichen Gründen weder kündigt
 noch zu schlechteren Konditionen weiterbeschäftigt.
 5
 Die Überprüfung der Voraussetzungen erfolgt auf der Grundlage eines Reglements, welches vom Regierungsrat genehmigt wird.
-1
-
-§ 5
-
-Berechnung und Umfang des Anspruchs
-
-Der Unterstützungsbeitrag wird anhand der Lohnsumme des Jahres 2019 gemäss Bundesgesetz über
-die Unfallversicherung (UVG) vom 20. März 1981 berechnet. Bei Betrieben, die in verschiedenen
-Sparten tätig sind (z.B. Detailhandelsbetriebe mit Restauration, Busunternehmen) wird nur auf die
-UVG-Lohnsumme 2019 von Mitarbeiterinnen und Mitarbeitern abgestellt, die mehrheitlich in der beitragsberechtigten Sparte tätig sind. 14)
-2
-Pro beitragsberechtigtem Betrieb wird ein Basisbeitrag von 2.3 % der UVG-Lohnsumme 2019 ausbezahlt, mindestens jedoch Fr. 3’000. 15)
 1
 
 10)
@@ -152,34 +144,47 @@ Pro beitragsberechtigtem Betrieb wird ein Basisbeitrag von 2.3 % der UVG-Lohnsum
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
+Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 
 2
 
 Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 
+§ 5
+
 819.879
 
-Beherbergungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 16)
+Berechnung und Umfang des Anspruchs
+
+Der Unterstützungsbeitrag wird anhand der Lohnsumme des Jahres 2019 gemäss Bundesgesetz über
+die Unfallversicherung (UVG) vom 20. März 1981 berechnet. Bei Betrieben, die in verschiedenen
+Sparten tätig sind (z.B. Detailhandelsbetriebe mit Restauration, Busunternehmen) wird nur auf die
+UVG-Lohnsumme 2019 von Mitarbeiterinnen und Mitarbeitern abgestellt, die mehrheitlich in der beitragsberechtigten Sparte tätig sind. 16)
+2
+Pro beitragsberechtigtem Betrieb wird ein Basisbeitrag von 2.3 % der UVG-Lohnsumme 2019 ausbezahlt, mindestens jedoch Fr. 3’000. 17)
+3
+Beherbergungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 18)
 4
 Saalbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der UVG-Lohnsumme
 2019. Als Saalbetriebe gelten Restaurationsbetriebe, die über vom Restaurationsbetrieb getrennte Flächen von Mindestens 100 m² verfügen, welche regelmässig für Bankette oder Tagungen verwendet
-werden. 17)
+werden. 19)
 5
 Unterhaltungsbetriebe erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.2 % der UVG-Lohnsumme 2019. Als Unterhaltungsbetriebe gelten Restaurationsbetriebe, die gemeinhin als Bar, Dancing
 oder Club bezeichnet werden, typischerweise stark getränkegeprägt sind und den Schwerpunkt ihres
-Geschäfts am Abend und in der Nacht haben. 18)
+Geschäfts am Abend und in der Nacht haben. 20)
 6
 Veranstalterinnen und Veranstalter von Busreisen erhalten zusätzlich zum Basisbeitrag eine Zulage
-von 1.6 % der UVG-Lohnsumme 2019. 19)
+von 1.6 % der UVG-Lohnsumme 2019. 21)
 7
 Schaustellerinnen und Schausteller erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der
-UVG-Lohnsumme 2019. 20)
-3
+UVG-Lohnsumme 2019. 22)
+8
+Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. 23)
+1
 
-§ 5a 21)
+§ 5a 24)
 
 Zweite Ausschüttung
 
@@ -198,7 +203,7 @@ Art. 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen d
 Bewältigung der Covid-19-Epidemie (Covid-19-Gesetz) vom 25. September 2020 erfüllt, meldet das
 zuständige Departement dem Bund alle bewilligten Unterstützungsbeiträge.
 2
-Diejenigen Betriebe, welche die in Abs. 1 genannten Voraussetzungen erfüllen, erhalten einen Zuschlag von 50 % der ausgerichteten kantonalen Unterstützungsleistung, sofern der Bund eine Beteiligung an den kantonalen Leistungen zusichert. 22)
+Diejenigen Betriebe, welche die in Abs. 1 genannten Voraussetzungen erfüllen, erhalten einen Zuschlag von 50 % der ausgerichteten kantonalen Unterstützungsleistung, sofern der Bund eine Beteiligung an den kantonalen Leistungen zusichert. 25)
 1
 
 § 7
@@ -207,19 +212,6 @@ Einreichen des Gesuchs
 
 Die Gesuchstellerin oder der Gesuchsteller reicht mit dem Gesuch auch die weiteren notwendigen
 Unterlagen ein.
-2
-Die notwendigen Unterlagen werden in einem Reglement aufgeführt, welches vom Regierungsrat genehmigt wird.
-3
-Mit dem Gesuchformular ermächtigen die Gesuchstellerinnen und Gesuchsteller das zuständige Departement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
-4
-Das Gesuch ist beim zuständigen Departement bis spätestens 31. März 2021 einzureichen. 23)
-1
-
-§ 8
-
-Prüfung der Gesuche
-
-Über ordnungsgemäss und vollständig eingereichte Gesuche entscheidet ein vom Regierungsrat eingesetztes Fachgremium von vier bis sechs Personen abschliessend.
 1
 
 16)
@@ -230,15 +222,19 @@ Prüfung der Gesuche
 21)
 22)
 23)
+24)
+25)
 
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
-Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 8. Dezember 2020, in Kraft seit 9. Dezember 2020 (KB 12.12.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
+Eingefügt am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 
 3
 
@@ -246,6 +242,19 @@ Covid-19 Unterstützung Hotellerie Gastronomie: Verordnung
 
 819.879
 
+Die notwendigen Unterlagen werden in einem Reglement aufgeführt, welches vom Regierungsrat genehmigt wird.
+3
+Mit dem Gesuchformular ermächtigen die Gesuchstellerinnen und Gesuchsteller das zuständige Departement, sämtliche im Gesuch enthaltenen Daten mit anderen Behörden (Bund, Kanton) auszutauschen. Zu diesem Zweck entbinden sie diese von ihrem Amts-, Bank- und Steuergeheimnis im Zusammenhang mit der Bearbeitung dieser Daten.
+4
+Das Gesuch ist beim zuständigen Departement bis spätestens 31. März 2021 einzureichen. 26)
+2
+
+§ 8
+
+Prüfung der Gesuche
+
+Über ordnungsgemäss und vollständig eingereichte Gesuche entscheidet ein vom Regierungsrat eingesetztes Fachgremium von vier bis sechs Personen abschliessend.
+2
 Mindestens drei Vertreterinnen bzw. Vertreter in diesem Fachgremium gehören der öffentlichen Ver waltung des Kantons Basel-Stadt an.
 3
 Der Vorsitz wird von einer der drei Personen gemäss Abs. 2 wahrgenommen. Der Vorsitz hat bei
@@ -253,9 +262,9 @@ Stimmengleichheit den Stichentscheid.
 4
 Die Mitglieder des Fachgremiums unterzeichnen eine Vertraulichkeitserklärung, wonach sie über die
 Gesuche, die Gesuchstellerinnen und Gesuchsteller sowie die Entscheide über die Unterstützungsleis tungen Stillschweigen wahren.
-2
+1
 
-§ 9 24)
+§ 9 27)
 
 Akontozahlungen
 
@@ -279,8 +288,10 @@ oder nur zu schlechteren Konditionen weiterbeschäftigt.
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. November 2020 in Kraft.
 
-24)
+26)
+27)
 
+Fassung vom 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 Aufgehoben am 17. November 2020, in Kraft seit 1. November 2020 (KB 21.11.2020)
 
 4
