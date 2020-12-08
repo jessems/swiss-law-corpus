@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "819.879"
 title: "Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und Gastronomie"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5036/show_as_json"
+version: "2020-12-09"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.879/versions/5108/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33023"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Unterstützungsprogramm insbesondere für Hotellerie und G
 
 (COVID-19-Verordnung Unterstützung Hotellerie Gastronomie)
 
-Vom 27. Oktober 2020 (Stand 1. November 2020)
+Vom 27. Oktober 2020 (Stand 9. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -49,6 +49,10 @@ beschliesst:
 
 <sup>8</sup> Beitragsberechtigt sind Markthändlerinnen und Markthändler, die mindestens 80 % ihres Umsatzes mit dem Verkauf an Märkten erzielen und mehrwertsteuerpflichtig sind. \*
 
+<sup>9</sup> Beitragsberechtigt sind professionelle Kongressorganisationsunternehmen, welche regelmässig wissenschaftliche oder fachbezogene Veranstaltungen mit mindestens 50 Teilnehmerinnen und Teilnehmern planen oder durchführen und mehrwertsteuerpflichtig sind. \*
+
+<sup>10</sup> Beitragsberechtigt sind Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen, die mindestens 80 % ihres Umsatzes im Ausstellungs- und Veranstaltungsbereich erzielen und mehrwertsteuerpflichtig sind. \*
+
 ###### § 3 Finanzierung
 
 <sup>1</sup> Die Finanzierung der Unterstützungsbeiträge über den Fonds zur Bekämpfung der Arbeitslosigkeit ist auf Fr. 15 Mio. begrenzt. Davon werden mindestens 80 Prozent für die Unternehmen im Bereich von Hotellerie und Gastronomie eingesetzt.
@@ -80,6 +84,8 @@ beschliesst:
 <sup>6</sup> Veranstalterinnen und Veranstalter von Busreisen erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der UVG-Lohnsumme 2019. \*
 
 <sup>7</sup> Schaustellerinnen und Schausteller erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.6 % der UVG-Lohnsumme 2019. \*
+
+<sup>8</sup> Messeunternehmen, Messebau- und Standbauunternehmen sowie Media- und Eventtechnikunternehmen erhalten zusätzlich zum Basisbeitrag eine Zulage von 1.8 % der UVG-Lohnsumme 2019. \*
 
 ###### § 5a \* Zweite Ausschüttung
 
@@ -157,6 +163,9 @@ KB 31.10.2020
 | 17.11.2020 | 01.11.2020 | § 6 Abs. 2 | eingefügt | KB 21.11.2020 |
 | 17.11.2020 | 01.11.2020 | § 7 Abs. 4 | geändert | KB 21.11.2020 |
 | 17.11.2020 | 01.11.2020 | § 9 | aufgehoben | KB 21.11.2020 |
+| 08.12.2020 | 09.12.2020 | § 2 Abs. 9 | eingefügt | KB 12.12.2020 |
+| 08.12.2020 | 09.12.2020 | § 2 Abs. 10 | eingefügt | KB 12.12.2020 |
+| 08.12.2020 | 09.12.2020 | § 5 Abs. 8 | eingefügt | KB 12.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -174,6 +183,8 @@ KB 31.10.2020
 | § 2 Abs. 6 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 2 Abs. 7 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 2 Abs. 8 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
+| § 2 Abs. 9 | 08.12.2020 | 09.12.2020 | eingefügt | KB 12.12.2020 |
+| § 2 Abs. 10 | 08.12.2020 | 09.12.2020 | eingefügt | KB 12.12.2020 |
 | § 4 Abs. 3 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
 | § 5 Abs. 1 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
 | § 5 Abs. 2 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
@@ -182,6 +193,7 @@ KB 31.10.2020
 | § 5 Abs. 5 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 5 Abs. 6 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 5 Abs. 7 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
+| § 5 Abs. 8 | 08.12.2020 | 09.12.2020 | eingefügt | KB 12.12.2020 |
 | § 5a | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 6 Abs. 2 | 17.11.2020 | 01.11.2020 | eingefügt | KB 21.11.2020 |
 | § 7 Abs. 4 | 17.11.2020 | 01.11.2020 | geändert | KB 21.11.2020 |
