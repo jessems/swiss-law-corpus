@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordinanza del 19 giugno 2020 sui provvedimenti per combattere l'epidemia di COVID-19 nella situazione particolare (Ordinanza COVID-19 situazione particolare)"
 lang: "it"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-it-pdf-a.pdf"
+version: "2020-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 sui provvedimenti per combattere l’epidemia di COVID-19
 nella situazione particolare
 (Ordinanza COVID-19 situazione particolare)
-del 19 giugno 2020 (Stato 2 novembre 2020)
+del 19 giugno 2020 (Stato 9 dicembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 6 capoverso 2 lettere a e b della legge del 28 settembre 20121
@@ -80,25 +80,23 @@ di natura medica, non possono portare mascherine facciali.
 
 2 Per veicoli del trasporto pubblico di cui al capoverso 1 s’intendono:
 
-a.
-
-i veicoli di imprese titolari di una concessione secondo l’articolo 6 o di
-un’autorizzazione secondo l’articolo 8 della legge del 20 marzo 20095 sul
-trasporto di viaggiatori, escluse le sciovie e le seggiovie; a queste si applicano i provvedimenti stabiliti dal gestore nel piano di protezione;
-
+a.5 i veicoli di imprese titolari di una concessione secondo l’articolo 6 o di
+un’autorizzazione secondo l’articolo 7 o 8 della legge del 20 marzo 20096
+sul trasporto di viaggiatori;
 b.
 
 aeromobili di imprese titolari di un’autorizzazione di esercizio secondo
-l’articolo 27 o 29 della legge federale del 21 dicembre 19486 sulla navigazione aerea, utilizzati nel traffico di linea o charter.
+l’articolo 27 o 29 della legge federale del 21 dicembre 19487 sulla navigazione aerea, utilizzati nel traffico di linea o charter.
 
-Art. 3b7
+Art. 3b8
 
 Persone in settori accessibili al pubblico di strutture e in settori di
 accesso dei trasporti pubblici
 
 1 Chi si trova in luoghi chiusi e aree esterne accessibili al pubblico di strutture,
-compresi i mercati, nonché in aree di attesa delle ferrovie e delle linee di autobus e
-tram, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasporti pubblici deve portare una mascherina facciale.
+compresi i mercati, nonché in aree di attesa delle ferrovie, delle linee di autobus e
+tram e degli impianti a fune, in stazioni ferroviarie, aeroporti o in altri settori di
+accesso dei trasporti pubblici deve portare una mascherina facciale.9
 2 Sono esentati da questo obbligo:
 
 4
@@ -106,6 +104,9 @@ tram, in stazioni ferroviarie, aeroporti o in altri settori di accesso dei trasp
 5
 6
 7
+8
+
+9
 
 2
 
@@ -130,45 +131,48 @@ gli ospiti di strutture della ristorazione, bar e club, se sono seduti al tavolo
 e.
 
 le persone che seguono un trattamento medico o cosmetico al viso;
-
-f.
-
-le persone che si esibiscono, segnatamente gli oratori, nonché gli sportivi e
-gli artisti secondo gli articoli 6e e 6f.
 Introdotto dal n. I dell’O del 2 lug. 2020 (RU 2020 2735). Nuovo testo giusta il n. I dell’O
 del 12 ago. 2020 (Obbligo della mascherina negli aeromobili; grandi manifestazioni), in
 vigore dal 15 ago. 2020 (RU 2020 3547).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 RS 745.1
 RS 748.0
 Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
 del telelavoro)(RU 2020 4159). Nuovo testo giusta il n. I dell’O del 28 ott. 2020
 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico
-e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020
-(RU 2020 4503).
+e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU
+2020 4503).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 
 Ordinanza COVID-19 situazione particolare
 
-Art. 3c8
+f.
 
 818.101.26
 
-Provvedimenti nello spazio pubblico9
+le persone che si esibiscono, segnatamente gli oratori, nonché gli sportivi e
+gli artisti secondo gli articoli 6e e 6f.
 
-1 Sono vietati gli assembramenti di più di 15 persone nello spazio pubblico, segnatamente in piazze pubbliche, luoghi di passeggio e parchi.
+Art. 3c10
+
+Provvedimenti nello spazio pubblico11
+
+1 Sono vietati gli assembramenti di più di 15 persone nello spazio pubblico, segna-
+
+tamente in piazze pubbliche, luoghi di passeggio e parchi.
 2 Chiunque deve portare una mascherina facciale nei seguenti settori dello spazio
 
 pubblico:
-a.
-
-nelle aree pedonali animate dei centri urbani e dei nuclei di paesi;
-
+a.12 nelle aree pedonali animate dei centri urbani, dei nuclei di paesi e delle località di sport invernali;
 b.
 
-in altri settori dello spazio pubblico, non appena la concentrazione di persone non permette più il rispetto della distanza obbligatoria.10
+in altri settori dello spazio pubblico, non appena la concentrazione di persone non permette più il rispetto della distanza obbligatoria.13
 
 3 All’obbligo di cui al capoverso 2 si applicano le deroghe di cui all’articolo 3b
 
-capoverso 2 lettere a e b.11
+capoverso 2 lettere a e b.14
 
 Sezione 3:
 Provvedimenti concernenti le strutture accessibili al pubblico e le
@@ -182,12 +186,13 @@ Piano di protezione
 organizzatori di manifestazioni devono elaborare e attuare un piano di protezione.
 2 Al piano di protezione si applicano le seguenti prescrizioni:
 
-8
-9
-
 10
-
 11
+
+12
+13
+
+14
 
 a.
 
@@ -202,17 +207,12 @@ c.
 
 deve prevedere provvedimenti che limitino l’accesso alla struttura o alla manifestazione in modo da garantire il rispetto della distanza obbligatoria. La
 prescrizione non si applica all’accesso ai veicoli dei trasporti pubblici;
-
-d.
-
-se sono presenti persone esentate dall’obbligo della mascherina facciale in
-virtù dell’articolo 3b capoverso 2 o dell’articolo 6e o 6f, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo
-di attività o delle circostanze locali questo non è possibile, occorre prevedere
-
 Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
 del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
 Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
 persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
 concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
 dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
@@ -223,11 +223,16 @@ dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 3
 
 818.101.26
+d.
 
 Lotta contro le malattie
 
+se sono presenti persone esentate dall’obbligo della mascherina facciale in
+virtù dell’articolo 3b capoverso 2 o dell’articolo 6e o 6f, deve essere mantenuta la distanza obbligatoria o devono essere adottate ulteriori misure di protezione idonee, quale l’installazione di barriere efficaci. Se a causa del tipo
+di attività o delle circostanze locali questo non è possibile, occorre prevedere
 la registrazione dei dati di contatto delle persone presenti secondo l’articolo
-5.12
+5.15
+
 3 Le prescrizioni di cui al capoverso 2 sono precisate nell’allegato. Il Dipartimento
 
 federale dell’interno (DFI) le aggiorna d’intesa con il Dipartimento federale
@@ -250,11 +255,11 @@ all’impiego.
 2 Su richiesta, i dati di contatto devono essere trasmessi senza indugio in forma
 
 elettronica ai servizi cantonali competenti per l’identificazione e l’informazione
-delle persone sospette contagiate conformemente all’articolo 33 LEp.13
+delle persone sospette contagiate conformemente all’articolo 33 LEp.16
 3 I dati di contatto rilevati non possono essere trattati per nessun altro scopo e devono essere conservati fino a 14 giorni dopo la partecipazione a una manifestazione o
 la visita di una struttura e in seguito immediatamente cancellati.
 
-Art. 5a14
+Art. 5a17
 
 Disposizioni particolari per le strutture della ristorazione, i bar,
 i club, le discoteche e le sale da ballo
@@ -262,28 +267,18 @@ i club, le discoteche e le sale da ballo
 1 Oltre al piano di protezione secondo l’articolo 4, alle strutture della ristorazione, ai
 
 bar e ai club si applica quanto segue:
+a.
 
-12
+15
 
-13
+16
 
-14
+17
 
 4
 
-a.
-
 per gli ospiti vige l’obbligo di stare seduti; segnatamente gli alimenti e le
 bevande possono essere consumati soltanto stando seduti;
-
-b.
-
-tra le ore 23.00 e le ore 06.00 le strutture devono rimanere chiuse;
-
-c.
-
-la dimensione dei gruppi di ospiti può comprendere al massimo quattro persone per tavolo; questa limitazione non si applica ai genitori con figli nonché
-alle mense e alle offerte delle strutture diurne delle scuole dell’obbligo;
 
 Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
 persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
@@ -297,20 +292,185 @@ e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott
 
 Ordinanza COVID-19 situazione particolare
 
-d.
-
 818.101.26
+
+b.18 tra le ore 23.00 e le ore 06.00 le strutture devono rimanere chiuse; nella notte
+tra il 31 dicembre e il 1° gennaio possono tenere aperto fino alle ore 01.00;
+c.
+
+la dimensione dei gruppi di ospiti può comprendere al massimo quattro persone per tavolo; questa limitazione non si applica ai genitori con figli nonché
+alle mense e alle offerte delle strutture diurne delle scuole dell’obbligo;
+
+cbis.19 tra i gruppi di ospiti deve essere mantenuta la distanza obbligatoria o devono essere installate barriere efficaci;
+cter.20 i gestori devono registrare i dati di contatto di almeno un ospite per ogni
+gruppo di ospiti;
+d.
 
 nelle mense aziendali possono essere servite esclusivamente le persone che
 lavorano nell’azienda interessata e nelle mense e per le offerte delle strutture
 diurne delle scuole dell’obbligo esclusivamente gli allievi, i docenti e i dipendenti della scuola.
 
+1bis Nei comprensori sciistici secondo l’articolo 5c capoverso 1 gli ospiti possono
+essere ammessi fino alle ore 17.30 in locali chiusi di strutture della ristorazione
+soltanto se è disponibile un tavolo per loro.21
 2 L’esercizio di discoteche e sale da ballo e lo svolgimento di manifestazioni di ballo
 
 sono vietati.
-Art. 615
+Art. 5b22
 
-Disposizioni particolari per le manifestazioni
+Disposizioni particolari per le località di sport invernali
+
+1 I Comuni con comprensori sciistici e numerosi ospiti che praticano sport invernali
+
+(località di sport invernali) devono elaborare e attuare un piano di protezione che
+preveda misure per garantire il rispetto delle prescrizioni sul distanziamento e per
+evitare assembramenti di persone nello spazio pubblico.
+2 Il piano di protezione deve prevedere segnatamente quanto segue:
+
+18
+19
+20
+21
+22
+
+a.
+
+il coordinamento degli orari di apertura di negozi e strutture della ristorazione nonché l’organizzazione dei settori di accesso e delle aree di attesa adiacenti dello spazio pubblico;
+
+b.
+
+l’incanalamento del flusso di persone, segnatamente alle fermate dei trasporti pubblici e nei posteggi, in coordinamento con le misure del gestore del
+comprensorio sciistico;
+
+c.
+
+l’indicazione dei luoghi in cui possono essere effettuati i test COVID-19;
+
+d.
+
+l’impiego di personale per sorvegliare il rispetto delle misure.
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+5
+
+818.101.26
+Art. 5c23
+
+Lotta contro le malattie
+
+Disposizioni particolari per i gestori di comprensori sciistici
+
+1 Per comprensorio sciistico s’intende l’insieme degli impianti di trasporto di un
+
+gestore, compresi le piste da sci e da slitta e altri impianti per sport sulla neve.
+2I
+
+gestori di comprensori sciistici necessitano di un’autorizzazione dell’autorità
+cantonale competente.
+3 L’autorizzazione è concessa se:
+
+a.
+
+nel Cantone o nella regione interessata la situazione epidemiologica, che deve essere valutata segnatamente in base agli indicatori di cui all’articolo 8
+capoverso 1 lettera a, lo consente;
+
+b.
+
+il Cantone dispone delle capacità necessarie per identificare e informare le
+persone sospette contagiate secondo l’articolo 33 LEp ed è garantito il relativo scambio di dati tra i Cantoni;
+
+c.
+
+nelle strutture dell’assistenza sanitaria ambulatoriale e stazionaria del Cantone o della regione interessata sono disponibili capacità sufficienti per curare sia le persone ammalate di COVID-19 sia altre persone, segnatamente
+quelle vittime di infortuni sportivi;
+
+d.
+
+nella località di sport invernale o nella regione interessata il Cantone mette
+a disposizione capacità sufficienti per testare persone con sintomi di
+COVID-19; e
+
+e.
+
+il gestore presenta un piano di protezione.
+
+4 Oltre alle prescrizioni secondo l’articolo 4, il piano di protezione del gestore deve
+
+prevedere quanto segue:
+
+23
+
+6
+
+a.
+
+i veicoli chiusi possono essere occupati soltanto per due terzi della loro capienza;
+
+b.
+
+il flusso di persone nelle vie di accesso dalle fermate dei trasporti pubblici e
+dai posteggi agli impianti di trasporto, nonché nelle aree di attesa e nei settori di accesso di questi impianti deve essere organizzato in modo da consentire il rispetto della distanza obbligatoria; il flusso di persone nelle vie di accesso deve essere organizzato in coordinamento con le località di sport
+invernali e le imprese di trasporto;
+
+c.
+
+durante gli spostamenti con gli impianti di trasporto e nelle file di attesa davanti a questi impianti deve essere portata la mascherina facciale. Nelle file
+di attesa deve inoltre essere rispettata la distanza obbligatoria;
+
+d.
+
+le persone ammalate di COVID-19 o che presentano sintomi di COVID-19
+non possono essere ammesse nel comprensorio sciistico; a tal fine devono
+essere adottate misure adeguate, quali segnatamente l’obbligo di autocertificazione per i visitatori e l’istruzione al personale di non trasportare ospiti
+che presentano sintomi manifesti;
+
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
+e.
+
+il piano di protezione deve essere coordinato con i piani di protezione delle
+località di sport invernali e dei gestori di strutture della ristorazione situate
+nel comprensorio sciistico;
+
+f.
+
+il rispetto delle misure previste dal piano di protezione deve essere sorvegliato; deve essere segnatamente controllato il rispetto della distanza obbligatoria nei settori di accesso e nelle aree di attesa degli impianti di trasporto;
+
+g.
+
+i visitatori che nonostante ripetuti richiami non si attengono alle misure del
+piano di protezione devono essere allontanati dal comprensorio sciistico.
+
+5 I Cantoni verificano regolarmente se il piano di protezione è attuato in modo
+corretto. Revocano un’autorizzazione o emanano prescrizioni supplementari se:
+
+a.
+
+dopo una prima ingiunzione, il gestore non attua correttamente il piano di
+protezione;
+
+b.
+
+non è più adempiuta una delle condizioni di cui al capoverso 3 lettere a–d.
+
+Art. 624
+
+Disposizioni particolari per le manifestazioni, le fiere e i mercati25
 
 1 È vietato lo svolgimento di manifestazioni con più di 50 persone. Nel computo
 
@@ -322,8 +482,8 @@ zioni private) in strutture non accessibili al pubblico possono partecipare al m
 dieci persone. Non vige l’obbligo di elaborare e attuare un piano di protezione.
 3 Lo svolgimento di fiere e mercati in luoghi chiusi è vietato.
 
-Art. 6a e 6b16
-Art. 6c17
+Art. 6a e 6b26
+Art. 6c27
 
 Disposizioni particolari per le assemblee di enti politici,
 le manifestazioni politiche e della società civile e la raccolta di firme
@@ -332,32 +492,19 @@ le manifestazioni politiche e della società civile e la raccolta di firme
 
 persone:
 a.
+24
+
+25
+26
+
+27
 
 le assemblee degli organi legislativi federali, cantonali e comunali;
 
-b.
-
-le assemblee inderogabili di enti di diritto pubblico;
-
-c.
-
-le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 200718 sullo Stato ospite.
-
-2 Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono
-
-applicabili gli articoli 4–6. I partecipanti devono portare una mascherina facciale; si
-applicano tuttavia le deroghe di cui all’articolo 3b capoverso 2 lettere a e b.
-
-15
-
-16
-
-17
-
-18
-
 Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
 persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 Introdotti dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679).
 Abrogati dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
 concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
@@ -366,31 +513,48 @@ Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 367
 testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
 concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
 dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-RS 192.12
 
-5
+7
 
 818.101.26
 
 Lotta contro le malattie
 
-Art. 6d19
+b.
+
+le assemblee inderogabili di enti di diritto pubblico;
+
+c.
+
+le assemblee necessarie al funzionamento dei beneficiari istituzionali secondo l’articolo 2 capoverso 1 della legge del 22 giugno 200728 sullo Stato ospite.
+
+2 Alle manifestazioni politiche e della società civile e alla raccolta di firme non sono
+
+applicabili gli articoli 4–6. I partecipanti devono portare una mascherina facciale; si
+applicano tuttavia le deroghe di cui all’articolo 3b capoverso 2 lettere a e b.
+Art. 6d29
 1 Le attività presenziali negli istituti di formazione sono vietate. Sono escluse dal
 
 divieto:
 a.
 
-le scuole dell’obbligo e le scuole del livello secondario II;
+le scuole dell’obbligo e le scuole del livello secondario II, compresi i pertinenti esami;
 
 b.
 
-le attività didattiche che sono una componente indispensabile di un corso di
-formazione e per lo svolgimento delle quali è richiesta la presenza sul posto;
+le lezioni individuali;
 
 c.
 
-le lezioni individuali.
+le seguenti attività se per il loro svolgimento è richiesta la presenza sul posto:
+1. le attività didattiche che sono una componente indispensabile di un
+corso di formazione;
+2. gli esami svolti nel quadro di cicli di formazione, nell’ambito della
+formazione professionale superiore o per conseguire un attestato ufficiale.30
 
+1bis In casi motivati, agli esami di cui al capoverso 1 possono partecipare più di
+
+50 persone.31
 2 Gli allievi e i docenti delle scuole del livello secondario II nonché il personale che
 
 lavora in queste scuole devono portare una mascherina facciale durante le attività
@@ -399,7 +563,29 @@ notevolmente lo svolgimento della lezione.
 3 Alle attività sportive e culturali svolte con gli allievi delle classi del livello secon-
 
 dario II si applicano le prescrizioni per il settore non professionale di cui agli articoli 6e e 6f, fatta salva la limitazione della dimensione dei gruppi.
-Art. 6e20
+
+28
+29
+
+30
+31
+
+8
+
+RS 192.12
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+Ordinanza COVID-19 situazione particolare
+
+Art. 6e32
+
+818.101.26
 
 Disposizioni particolari per il settore dello sport
 
@@ -432,25 +618,7 @@ una lega prevalentemente professionistica.
 2 Per le attività sportive in gruppi fino a cinque persone di cui al capoverso 1 lette-
 
 re a e b non vige l’obbligo di elaborare un piano di protezione secondo l’articolo 4.
-
-19
-
-20
-
-6
-
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 2 nov. 2020 (RU 2020 4503).
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-
-Ordinanza COVID-19 situazione particolare
-
-Art. 6f 21
-
-818.101.26
+Art. 6f 33
 
 Disposizioni particolari per il settore culturale
 
@@ -462,23 +630,37 @@ delle necessarie strutture:
 
 a.
 
+32
+
+33
+
 nel settore non professionale:
 1. le attività di bambini e giovani fino al compimento dei 16 anni,
 2. le prove individuali di persone a partire dai 16 anni,
 3. le esibizioni individuali di persone e le prove ed esibizioni di gruppi fino a 15 persone a partire dai 16 anni, se le persone interessate portano
 una mascherina facciale e se è mantenuta la distanza obbligatoria; in locali grandi si può rinunciare all’uso della mascherina facciale se vigono
 prescrizioni supplementari sul distanziamento e limitazioni della capienza;
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 
+9
+
+818.101.26
 b.
+
+Lotta contro le malattie
 
 nel settore professionale: le prove e le esibizioni di artisti o corpi di artisti.
 
-3 Alle attività di cori e con cantanti si applica quanto segue:
+3 Alle attività di canto si applica quanto segue:34
 
-a.
-
-nel settore non professionale, le prove e le esibizioni sono vietate;
-
+a.35 nel settore non professionale sono vietati:
+1. il canto in comune all’infuori della cerchia familiare,
+2. le prove e le esibizioni di cori o con cantanti;
 b.
 
 nel settore professionale:
@@ -493,44 +675,77 @@ Art. 7
 
 Agevolazioni da parte dei Cantoni
 
-L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 5–6f se:22
-
-21
-
-22
-
+L’autorità cantonale competente può autorizzare agevolazioni rispetto alle prescrizioni di cui all’articolo 4 capoversi 2–4 e agli articoli 6–6f se:36
 a.
 
-lo impongono interessi pubblici preponderanti; e
+lo impongono interessi pubblici preponderanti;
 
-b.
+abis.37 nel Cantone o nella regione interessata la situazione epidemiologica lo
+consente in base agli indicatori di cui all’articolo 8 capoverso 1 lettera a; e
+b.38
 
-l’organizzatore o il gestore presentano un piano di protezione secondo
-l’articolo 4, che comprenda provvedimenti specifici per impedire la diffusione del coronavirus (COVID-19) e interrompere le catene di trasmissione.
+l’organizzatore o il gestore presenta un piano di protezione secondo
+l’articolo 4, che comprenda misure specifiche per impedire la diffusione del
+COVID-19 e interrompere le catene di trasmissione.
 
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
-persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-
-7
-
-818.101.26
-Art. 8
-
-Lotta contro le malattie
+Art. 839
 
 Provvedimenti supplementari dei Cantoni
 
-1 Se il numero di persone che devono essere identificate e informate conformemente
+1 Il Cantone prende provvedimenti supplementari secondo l’articolo 40 LEp se:
 
-all’articolo 33 LEp aumenta al punto che questo provvedimento non è praticabile, il
-Cantone può, per un periodo limitato, prevedere una limitazione del numero di
-ospiti, visitatori nelle strutture o di partecipanti alle manifestazioni al di là delle
-prescrizioni della presente ordinanza.
-2 Se in un luogo circoscritto si verifica un numero elevato di infezioni o vi è un
-pericolo imminente che si verifichi, il Cantone può, per un periodo limitato, prendere provvedimenti conformemente all’articolo 40 LEp a livello regionale. Preliminarmente sente l’UFSP e lo informa dei provvedimenti presi.
+a.
+
+34
+35
+36
+37
+38
+39
+
+10
+
+nel Cantone o nella regione interessata la situazione epidemiologica lo richiede; valuta la situazione segnatamente in base agli indicatori seguenti e
+alla loro evoluzione:
+1. incidenza (su 7 giorni, su 14 giorni),
+2. numero di nuove infezioni (al giorno, alla settimana),
+
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+Ordinanza COVID-19 situazione particolare
+
+3.
+4.
+5.
+6.
+b.
+
+818.101.26
+
+percentuale di test positivi rispetto al numero totale di test effettuati
+(tasso di positività),
+numero di test effettuati (al giorno, alla settimana),
+numero di riproduzione,
+capacità nel settore stazionario e numero di nuove ospedalizzazioni (al
+giorno, alla settimana), incluso nelle cure intense;
+
+a causa della situazione epidemiologica non è più in grado di mettere a disposizione le capacità necessarie per identificare e informare le persone sospette contagiate secondo l’articolo 33 LEp.
+
+2 Garantisce segnatamente l’esercizio dei diritti politici e la libertà di credo e di
+
+coscienza.
+3 Sente prima l’UFSP e lo informa dei provvedimenti presi.
 
 Art. 9
 
@@ -548,8 +763,16 @@ b.
 concedere alle autorità cantonali competenti l’accesso alle strutture e alle
 manifestazioni.
 
-2 Se constatano che non è disponibile o non è rispettato un piano di protezione adeguato, le autorità cantonali competenti prendono opportuni provvedimenti. Possono
-chiudere singole strutture oppure vietare o disperdere singole manifestazioni.
+1bis Le autorità cantonali competenti controllano regolarmente il rispetto dei piani di
+
+protezione, segnatamente nelle località di sport invernali e nei comprensori sciistici.40
+2 Se constatano che non è disponibile un piano di protezione adeguato oppure che il
+
+piano non è rispettato o è rispettato soltanto parzialmente, prendono immediatamente i provvedimenti opportuni. Possono emettere ingiunzioni, chiudere strutture
+oppure vietare o disperdere manifestazioni.41
+3 I capoversi 1 lettera a e 2 primo periodo si applicano anche ai piani di protezione
+
+delle località di sport invernali.42
 
 Sezione 4: Provvedimenti di protezione dei lavoratori
 Art. 10
@@ -560,6 +783,23 @@ Provvedimenti di prevenzione
 
 re che i lavoratori possano rispettare le raccomandazioni dell’UFSP concernenti
 l’igiene e il distanziamento.
+40
+41
+42
+
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Nuovo testo giusta il n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni
+festivi e le località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+11
+
+818.101.26
+
+Lotta contro le malattie
+
 1bis Nei locali chiusi tutti i lavoratori devono portare una mascherina facciale. Questo
 
 obbligo non vige per:
@@ -576,26 +816,14 @@ dell’attività, non può essere portata una mascherina;
 c.
 
 le persone che possono dimostrare che per motivi particolari, segnatamente
-di natura medica, non possono portare mascherine facciali. 23
+di natura medica, non possono portare mascherine facciali. 43
 
 2 I datori di lavoro prendono ulteriori provvedimenti secondo il principio STOP
 
-(sostituzione, misure tecniche, misure organizzative, misure di protezione indivi23
-
-8
-
-Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
-concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
-dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-
-Ordinanza COVID-19 situazione particolare
-
-818.101.26
-
-duale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine
-all’esterno e sui veicoli.24
+(sostituzione, misure tecniche, misure organizzative, misure di protezione individuale), segnatamente la separazione fisica, squadre separate o l’uso di mascherine
+all’esterno e sui veicoli.44
 3 I datori di lavoro rispettano le raccomandazioni dell’UFSP sulla possibilità di
-adempiere da casa gli obblighi lavorativi25.26
+adempiere da casa gli obblighi lavorativi45.46
 
 Art. 11
 
@@ -603,9 +831,9 @@ Esecuzione, controlli e obblighi di collaborazione
 
 1 In applicazione delle disposizioni sulla protezione della salute di cui all’articolo 6
 
-della legge del 13 marzo 196427 sul lavoro, l’esecuzione dell’articolo 10 compete
+della legge del 13 marzo 196447 sul lavoro, l’esecuzione dell’articolo 10 compete
 alle autorità di esecuzione della legge sul lavoro e della legge federale del 20 marzo
-198128 sull’assicurazione contro gli infortuni.
+198148 sull’assicurazione contro gli infortuni.
 2 Le autorità esecutive
 
 competenti possono effettuare in ogni momento e senza
@@ -618,19 +846,38 @@ tive competenti.
 
 no essere attuate immediatamente.
 
+43
+
+44
+
+45
+46
+47
+48
+
+12
+
+Introdotto dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
+concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
+dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
+pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
+Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
+del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
+RS 822.11
+RS 832.20
+
+Ordinanza COVID-19 situazione particolare
+
+818.101.26
+
 Sezione 5:
 Obbligo dei Cantoni di notificare le capacità nell’assistenza sanitaria
 Art. 12
 I Cantoni sono tenuti a notificare regolarmente al Servizio sanitario coordinato
 quanto segue:
-
-24
-
-25
-26
-27
-28
-
 a.
 
 numero totale e occupazione dei posti letto ospedalieri;
@@ -649,21 +896,6 @@ d.
 
 numero totale e occupazione degli apparecchi per l’ossigenazione extracorporea a membrana (ECMO);
 
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
-persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
-Consultabili su www.ufsp.admin.ch > Malattie > Malattie infettive: insorgenze, epidemie,
-pandemie > Insorgenze e epidemie attuali > Nuovo coronavirus > Così ci proteggiamo.
-Introdotto dal n. I dell’O del 18 ott. 2020 (Obbligo della mascherina; raccomandazione
-del telelavoro), in vigore dal 19 ott. 2020 (RU 2020 4159).
-RS 822.11
-RS 832.20
-
-9
-
-818.101.26
-
-Lotta contro le malattie
-
 e.
 
 indicazioni sulla disponibilità di personale medico e infermieristico negli
@@ -676,22 +908,65 @@ totale di pazienti affetti da COVID-19 che possono essere trattati dai loro
 ospedali, tenendo conto della disponibilità di posti letto e di personale.
 
 Sezione 6: Disposizioni penali
-Art. 1329
+Art. 1349
 È punito con la multa chi:
 a.
 
 in qualità di gestore o organizzatore intenzionalmente non rispetta i suoi obblighi di cui all’articolo 4 capoversi 1 e 2 e agli articoli 5a e 6d–6f;
 
+abis.50gestisce un comprensorio sciistico senza la necessaria autorizzazione o derogando al piano di protezione approvato;
+
+49
+
+50
+51
+
 b.
 
-svolge una manifestazione vietata secondo l’articolo 6 capoverso 1.
+svolge una manifestazione vietata secondo l’articolo 6 capoverso 1;
+
+c.51
+
+svolge fiere o mercati il cui svolgimento è vietato secondo l’articolo 6 capoverso 3.
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
+persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
+Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+Introdotta dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
+
+13
+
+818.101.26
+
+Lotta contro le malattie
 
 Sezione 7: Disposizioni finali
 Art. 14
 
 Modifica di altri atti normativi
 
-...30
+...52
+Art. 14a53
+
+Disposizioni transitorie della modifica del 4 dicembre 2020
+
+1 I gestori di comprensori sciistici che hanno iniziato la loro attività prima del
+
+9 dicembre 2020 e intendono proseguirla o che intendono iniziarla prima del
+22 dicembre 2020 devono inoltrare entro l’11 dicembre 2020 all’autorità cantonale
+competente il piano di protezione secondo l’articolo 5c capoverso 4.
+2 Se il piano di protezione non è inoltrato entro questo termine, l’esercizio è ammes-
+
+so soltanto dopo il rilascio dell’autorizzazione da parte dell’autorità cantonale competente.
+3 L’autorità cantonale competente decide entro 10 giorni dall’inoltro del piano di
+
+protezione.
+4 Le località di sport invernali devono essere in grado di presentare i loro piani di
+
+protezione secondo l’articolo 5b il 18 dicembre 2020 e attuarlo a partire da questa
+data.
 Art. 15
 
 Entrata in vigore e durata di validità
@@ -702,30 +977,30 @@ alle ore 00.00.
 2 L’articolo 6 capoverso 4 e l’articolo 14 numero 2 entrano in vigore il 20 giugno
 
 2020 alle ore 00.00.
-3 ...31
-4 ...32
+3 ...54
+4 ...55
 
-5 ...33
-29
+5 ...56
 
-30
-31
-32
+52
+53
+54
+55
 
-33
+56
 
-10
+14
 
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle
-persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore dal 29 ott. 2020 (RU 2020 4503).
 Le mod. possono essere consultate alla RU 2020 2213.
+Introdotto dal n. I dell’O del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le
+località di sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 Abrogato dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
 Introdotto dal n. I dell’O del 12 ago. 2020 (Obbligo della mascherina negli aeromobili;
 grandi manifestazioni)(RU 2020 3547). Abrogato dal n. I dell’O del 28 ott. 2020
 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico
-e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020
-(RU 2020 4503).
+e le manifestazioni, nonché la protezione dei lavoratori), con effetto dal 29 ott. 2020 (RU
+2020 4503).
 Introdotto dal n. I dell’O del 2 set. 2020 (Grandi manifestazioni)(RU 2020 3679).
 Abrogato dal n. I dell’O del 28 ott. 2020 (Provvedimenti nei confronti delle persone,
 concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione
@@ -734,7 +1009,7 @@ dei lavoratori), con effetto dal 29 ott. 2020 (RU 2020 4503).
 Ordinanza COVID-19 situazione particolare
 
 818.101.26
-Allegato34
+Allegato57
 (art. 4 cpv. 3 e 5 cpv. 1)
 
 Prescrizioni relative ai piani di protezione
@@ -777,15 +1052,15 @@ visitatori) in merito ai provvedimenti applicabili alla struttura o alla manifes
 la registrazione dei dati di contatto o il divieto di spostarsi da un settore
 all’altro.
 
-34
+57
 
 Aggiornato dai n. II delle O del 2 set. 2020 (Grandi manifestazioni) (RU 2020 3679), del
-18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro)(RU 2020 4159)
-e del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture
-accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori), in vigore
-dal 29 ott. 2020 (RU 2020 4503).
+18 ott. 2020 (Obbligo della mascherina; raccomandazione del telelavoro) (RU 2020
+4159), del 28 ott. 2020 (Provvedimenti nei confronti delle persone, concernenti le strutture accessibili al pubblico e le manifestazioni, nonché la protezione dei lavoratori (RU
+2020 4503) e del 4 dic. 2020 (Disposizioni particolari per i giorni festivi e le località di
+sport invernali), in vigore dal 9 dic. 2020 (RU 2020 5189).
 
-11
+15
 
 818.101.26
 
@@ -822,8 +1097,9 @@ Tra le persone deve essere rispettata una distanza di almeno 1,5 metri (distanza
 L’accesso a settori chiusi e settori esterni accessibili al pubblico di strutture
 e a manifestazioni deve essere limitato come segue:
 a. nelle superfici in cui le persone possono muoversi liberamente, segnatamente le superfici di vendita e i settori di accesso, in presenza di più
-persone deve essere a disposizione una superficie di almeno 4 metri
-quadrati per persona;
+persone deve essere a disposizione una superficie di almeno 10 metri
+quadrati per persona. In strutture con una superficie fino a 30 metri
+quadrati, la superficie minima per persona deve essere di 4 metri quadrati.
 b. nelle file di sedie o nei posti a sedere ordinati in modo analogo, segnatamente nei teatri, nelle sale per concerti e nelle sale cinematografiche,
 può essere occupato soltanto un posto su due o posti a sedere con una
 distanza equivalente.
@@ -851,16 +1127,16 @@ Nelle strutture della ristorazione, nei bar e nei club, i gruppi di ospiti devon
 essere disposti ai singoli tavoli in modo da rispettare la distanza obbligatoria
 tra i singoli gruppi.
 
-3.4
-
-Il flusso di persone va incanalato in modo da consentire il rispetto della
-distanza obbligatoria tra tutte le persone.
-
-12
+16
 
 Ordinanza COVID-19 situazione particolare
 
 818.101.26
+
+3.4
+
+Il flusso di persone va incanalato in modo da consentire il rispetto della
+distanza obbligatoria tra tutte le persone.
 
 3.5
 
@@ -914,10 +1190,10 @@ contatto di un solo membro della famiglia o del gruppo.
 Il gestore o l’organizzatore deve garantire la riservatezza dei dati di contatto
 registrati e la sicurezza dei dati, segnatamente nell’ambito della loro conservazione.
 
-13
+17
 
 818.101.26
 
-14
+18
 
 Lotta contro le malattie

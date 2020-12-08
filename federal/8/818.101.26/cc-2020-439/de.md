@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Verordnung vom 19. Juni 2020 über Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage)"
 lang: "de"
-version: "2020-11-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201102/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201102-de-pdf-a.pdf"
+version: "2020-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bekämpfung der Covid-19-Epidemie
 818.101.26
 
 (Covid-19-Verordnung besondere Lage)
-vom 19. Juni 2020 (Stand am 2. November 2020)
+vom 19. Juni 2020 (Stand am 9. Dezember 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 Absatz 2 Buchstaben a und b des Epidemiengesetzes
@@ -81,19 +81,15 @@ Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere
 
 2 Als Fahrzeuge des öffentlichen Verkehrs nach Absatz 1 gelten:
 
-a.
-
-Fahrzeuge von Unternehmen mit einer Konzession nach Artikel 6 oder einer
-Bewilligung nach Artikel 8 des Personenbeförderungsgesetzes vom
-20. März 20095; davon ausgenommen sind Skilifte und Sesselbahnen; für
-diese gelten die Massnahmen, die der Betreiber im Schutzkonzept festlegt;
-
+a.5 Fahrzeuge von Unternehmen mit einer Konzession nach Artikel 6 oder einer
+Bewilligung nach Artikel 7 oder 8 des Personenbeförderungsgesetzes vom
+20. März 20096;
 b.
 
 Luftfahrzeuge von Unternehmen mit einer Betriebsbewilligung nach Artikel
-27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 19486, die im Linienoder Charterverkehr eingesetzt werden.
+27 oder 29 des Luftfahrtgesetzes vom 21. Dezember 19487, die im Linienoder Charterverkehr eingesetzt werden.
 
-Art. 3b7
+Art. 3b8
 
 Personen in öffentlich zugänglichen Bereichen von Einrichtungen
 und Betrieben und in Zugangsbereichen des öffentlichen Verkehrs
@@ -101,7 +97,8 @@ und Betrieben und in Zugangsbereichen des öffentlichen Verkehrs
 1 Jede Person muss in öffentlich zugänglichen Innenräumen und Aussenbereichen
 
 von Einrichtungen und Betrieben, einschliesslich Märkten, sowie in Wartebereichen
-von Bahn, Bus und Tram und in Bahnhöfen, Flughäfen und anderen Zugangsbereichen des öffentlichen Verkehrs eine Gesichtsmaske tragen.
+von Bahn, Bus, Tram und Seilbahnen und in Bahnhöfen, Flughäfen und anderen
+Zugangsbereichen des öffentlichen Verkehrs eine Gesichtsmaske tragen.9
 2 Folgende Personen sind von dieser Pflicht ausgenommen:
 
 4
@@ -109,6 +106,9 @@ von Bahn, Bus und Tram und in Bahnhöfen, Flughäfen und anderen Zugangsbereiche
 5
 6
 7
+8
+
+9
 
 2
 
@@ -132,10 +132,14 @@ Gäste in Restaurations-, Bar- und Clubbetrieben, wenn sie am Tisch sitzen;
 Eingefügt durch Ziff. I der V vom 2. Juli 2020 (AS 2020 2735). Fassung gemäss Ziff. I
 der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in
 Kraft seit 15. Aug. 2020 (AS 2020 3547).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
 SR 745.1
 SR 748.0
 Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020
 (AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
 
 Covid-19-Verordnung besondere Lage
 
@@ -151,9 +155,9 @@ f.
 auftretende Personen, namentlich Rednerinnen und Redner, sowie Sportlerinnen und Sportler und Künstlerinnen und Künstler nach den Artikeln 6e
 und 6f.
 
-Art. 3c8
+Art. 3c10
 
-Massnahmen im öffentlichen Raum9
+Massnahmen im öffentlichen Raum11
 
 1 Menschenansammlungen von mehr als 15 Personen im öffentlichen Raum, na-
 
@@ -161,15 +165,12 @@ mentlich auf öffentlichen Plätzen, auf Spazierwegen und in Parkanlagen, sind v
 2 Jede Person muss im öffentlichen Raum in folgenden Bereichen eine Gesichts-
 
 maske tragen:
-a.
-
-in belebten Fussgängerbereichen von urbanen Zentren und Dorfkernen;
-
+a.12 in belebten Fussgängerbereichen von urbanen Zentren, Dorfkernen und Wintersportorten;
 b.
 
-in weiteren Bereichen des öffentlichen Raums, sobald es zu einer Konzentration von Personen kommt, bei welcher der erforderliche Abstand nicht eingehalten werden kann.10
+in weiteren Bereichen des öffentlichen Raums, sobald es zu einer Konzentration von Personen kommt, bei welcher der erforderliche Abstand nicht eingehalten werden kann.13
 
-3 Auf die Pflicht nach Absatz 2 sind die Ausnahmen nach Artikel 3b Absatz 2 Buchstaben a und b anwendbar.11
+3 Auf die Pflicht nach Absatz 2 sind die Ausnahmen nach Artikel 3b Absatz 2 Buchstaben a und b anwendbar.14
 
 3. Abschnitt:
 Massnahmen betreffend öffentlich zugängliche Einrichtungen und
@@ -184,21 +185,20 @@ Bildungseinrichtungen, sowie Organisatoren von Veranstaltungen müssen ein
 Schutzkonzept erarbeiten und umsetzen.
 2 Für das Schutzkonzept gelten folgende Vorgaben:
 
-a.
-
-8
-9
-
 10
-
 11
 
-Es muss für die Einrichtung, den Betrieb oder die Veranstaltung Massnahmen betreffend Hygiene und Abstand vorsehen.
+12
+13
+
+14
 
 Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
 Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
 betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
 zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
 Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
 betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
 zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
@@ -211,6 +211,10 @@ zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
 818.101.26
 
 Krankheitsbekämpfung
+
+a.
+
+Es muss für die Einrichtung, den Betrieb oder die Veranstaltung Massnahmen betreffend Hygiene und Abstand vorsehen.
 
 b.
 
@@ -225,7 +229,7 @@ d.
 Sind Personen anwesend, die nach Artikel 3b Absatz 2 oder nach Artikel 6e
 oder 6f von der Pflicht zum Tragen einer Gesichtsmaske ausgenommen sind,
 so muss entweder der erforderliche Abstand eingehalten oder es müssen andere wirksame Schutzmassnahmen wie das Anbringen geeigneter Abschrankungen ergriffen werden. Ist dies aufgrund der Art der Aktivität oder wegen
-örtlicher Gegebenheiten nicht möglich, so muss die Erhebung von Kontaktdaten der anwesenden Personen nach Artikel 5 vorgesehen werden.12
+örtlicher Gegebenheiten nicht möglich, so muss die Erhebung von Kontaktdaten der anwesenden Personen nach Artikel 5 vorgesehen werden.15
 
 3 Die Vorgaben nach Absatz 2 werden im Anhang näher ausgeführt. Das Eidgenössische Departement des Innern (EDI) führt diesen im Einvernehmen mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF) entsprechend dem aktuellen Stand der Wissenschaften nach.
 4 Im Schutzkonzept muss eine für die Umsetzung des Konzepts und für den Kontakt
@@ -243,7 +247,7 @@ privaten Anlässen, so muss über den Verwendungszweck informiert werden.
 2 Die
 
 Kontaktdaten müssen zwecks Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG der zuständigen kantonalen Stelle
-auf deren Anfrage hin unverzüglich in elektronischer Form weitergeleitet werden.13
+auf deren Anfrage hin unverzüglich in elektronischer Form weitergeleitet werden.16
 
 3 Die erhobenen Kontaktdaten dürfen zu keinen anderen Zwecken bearbeitet wer-
 
@@ -251,9 +255,9 @@ den, müssen bis 14 Tage nach der Teilnahme an der Veranstaltung oder dem Besuch
 der Einrichtung oder des Betriebs aufbewahrt und anschliessend sofort vernichtet
 werden.
 
-12
+15
 
-13
+16
 
 4
 
@@ -266,7 +270,7 @@ zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
 
 Covid-19-Verordnung besondere Lage
 
-Art. 5a14
+Art. 5a17
 
 818.101.26
 
@@ -281,29 +285,215 @@ a.
 Für die Gäste gilt eine Sitzpflicht; namentlich dürfen Speisen und Getränke
 nur sitzend konsumiert werden.
 
-b.
-
-Zwischen 23.00 Uhr und 06.00 Uhr müssen die Betriebe geschlossen bleiben.
-
+b.18 Zwischen 23.00 Uhr und 06.00 Uhr müssen die Betriebe geschlossen bleiben; in der Nacht vom 31. Dezember auf den 1. Januar dürfen sie jedoch bis
+01.00 Uhr geöffnet sein.
 c.
 
 Die Grösse der Gästegruppen darf höchstens vier Personen pro Tisch betragen; dies gilt nicht für Eltern mit Kindern sowie für die Mensen und Tagesstrukturangebote der obligatorischen Schulen.
 
+cbis.19 Zwischen den Gästegruppen muss entweder der erforderliche Abstand eingehalten oder müssen wirksame Abschrankungen angebracht werden.
+cter.20 Die Betreiber müssen die Kontaktdaten von mindestens einem Gast pro
+Gästegruppe erheben.
 d.
 
 In Betriebskantinen dürfen ausschliesslich im betreffenden Betrieb arbeitende Personen und in Mensen oder Tagesstrukturangeboten der obligatorischen Schulen ausschliesslich Schülerinnen und Schüler, Lehrpersonen
 sowie die Angestellten der Schule verköstigt werden.
 
+1bis In Skigebieten nach Artikel 5c Absatz 1 dürfen Gäste bis 17.30 Uhr in Innenräume von Restaurationsbetrieben nur dann eingelassen werden, wenn für sie ein
+Tisch frei ist.21
 2 Der Betrieb von Diskotheken und Tanzlokalen sowie die Durchführung von Tanzveranstaltungen ist verboten.
 
-Art. 615
+Art. 5b22
 
-Besondere Bestimmungen für Veranstaltungen
+Besondere Bestimmungen für Wintersportorte
+
+1 Gemeinden mit Skigebieten und zahlreichen Wintersportgästen (Wintersportorte)
+
+müssen ein Schutzkonzept erarbeiten und umsetzen, das Massnahmen zur Gewähr-
+
+17
+
+18
+19
+20
+21
+22
+
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020
+(AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+5
+
+818.101.26
+
+Krankheitsbekämpfung
+
+leistung der Abstandsvorgaben und zur Vermeidung von Menschenansammlungen
+im öffentlichen Raum vorsieht.
+2 Das Schutzkonzept muss namentlich Folgendes vorsehen:
+
+a.
+
+die Koordination der Öffnungszeiten von Geschäften und Restaurationsbetrieben sowie die Ausgestaltung der davor liegenden Zugangs- und Wartebereiche im öffentlichen Raum;
+
+b.
+
+die Lenkung des Personenflusses, namentlich im Bereich von Haltestellen
+des öffentlichen Verkehrs und bei Parkplätzen, in Koordination mit den
+Massnahmen des Betreibers des Skigebiets;
+
+c.
+
+die Angabe der Lokalitäten, in denen Covid-19-Tests durchgeführt werden
+können;
+
+d.
+
+den Einsatz von Personal, das die Einhaltung der Massnahmen überwacht.
+
+Art. 5c23
+
+Besondere Bestimmungen für Betreiber von Skigebieten
+
+1 Als Skigebiet gilt die Gesamtheit der Beförderungsanlagen eines Betreibers, ein-
+
+schliesslich der zugehörigen Skipisten, Schlittelwege und anderen Schneesportanlagen.
+2 Betreiber von Skigebieten benötigen eine Bewilligung der zuständigen kantonalen
+Behörde.
+3 Die Bewilligung wird erteilt, wenn:
+
+a.
+
+die epidemiologische Lage im Kanton oder in der betreffenden Region dies
+erlaubt, wobei die Lage namentlich aufgrund der Indikatoren nach Artikel 8
+Absatz 1 Buchstabe a zu beurteilen ist;
+
+b.
+
+der Kanton über die notwendigen Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG verfügt und der entsprechende interkantonale Datenaustausch
+gewährleistet ist;
+
+c.
+
+in den Einrichtungen der ambulanten und der stationären Gesundheitsversorgung im Kanton oder in der betreffenden Region hinreichende Kapazitäten für die Behandlung sowohl von an Covid-19 erkrankten Personen als
+auch von anderen Personen, namentlich solchen mit Sportverletzungen, zur
+Verfügung stehen;
+
+d.
+
+der Kanton im betreffenden Wintersportort oder in der betreffenden Region
+genügende Testkapazitäten für Personen mit Symptomen von Covid-19 zur
+Verfügung stellt; und
+
+e.
+
+der Betreiber ein Schutzkonzept vorlegt.
+
+4 Das Schutzkonzept des Betreibers muss zusätzlich zu den Vorgaben nach Artikel 4
+
+Folgendes vorsehen:
+23
+
+6
+
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
+a.
+
+Geschlossene Fahrzeuge dürfen nur zu zwei Dritteln ihrer Kapazität besetzt
+werden.
+
+b.
+
+Der Personenfluss auf den Zugangswegen von den Haltestellen des öffentlichen Verkehrs und den Parkplätzen zu den Beförderungsanlagen sowie in
+den Zugangs- und Wartebereichen dieser Anlagen muss so gestaltet werden,
+dass der erforderliche Abstand eingehalten werden kann; auf den Zugangswegen ist der Personenfluss in Koordination mit den Wintersportorten und
+den Verkehrsbetrieben zu gestalten.
+
+c.
+
+Während der Fahrt mit den Beförderungsanlagen und beim Anstehen vor
+diesen Anlagen muss eine Gesichtsmaske getragen werden. Beim Anstehen
+muss zudem der erforderliche Abstand eingehalten werden.
+
+d.
+
+Personen, die an Covid-19 erkrankt sind oder Symptome einer Covid-19Erkrankung aufweisen, dürfen nicht in das Skigebiet eingelassen werden; es
+sind hierzu geeignete Vorkehren zu treffen, namentlich die Verpflichtung
+der Besucherinnen und Besucher zur Selbstdeklaration und die Anweisung
+an das Personal, Gäste mit offensichtlichen Symptomen nicht zu befördern.
+
+e.
+
+Das Schutzkonzept ist zu koordinieren mit den Schutzkonzepten der Wintersportorte und der Betreiber von Restaurationsbetrieben im Skigebiet.
+
+f.
+
+Die Einhaltung der im Schutzkonzept vorgesehenen Massnahmen ist zu
+überwachen; namentlich muss die Einhaltung des erforderlichen Abstands in
+den Zugangs- und Wartebereichen der Beförderungsanlagen kontrolliert
+werden.
+
+g.
+
+Besucherinnen und Besucher, die sich trotz wiederholter Mahnung nicht an
+die Massnahmen gemäss Schutzkonzept halten, sind aus dem Skigebiet zu
+weisen.
+
+5 Die Kantone prüfen regelmässig, ob das Schutzkonzept korrekt umgesetzt wird.
+
+Sie widerrufen eine Bewilligung oder erlassen zusätzliche Vorgaben, wenn:
+a.
+
+der Betreiber das Schutzkonzept trotz einmaliger Mahnung nicht korrekt
+umsetzt;
+
+b.
+
+eine der Voraussetzungen nach Absatz 3 Buchstaben a–d nicht mehr erfüllt
+ist.
+
+Art. 624
+
+Besondere Bestimmungen für Veranstaltungen sowie für Messen
+und Märkte25
 
 1 Es ist verboten, Veranstaltungen mit über 50 Personen durchzuführen. Nicht mit-
 
 zuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken,
 und Personen, die bei der Durchführung der Veranstaltung mithelfen.
+
+24
+
+25
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+7
+
+818.101.26
+
+Krankheitsbekämpfung
+
 2 An Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die
 
 nicht in öffentlich zugänglichen Einrichtungen und Betrieben stattfinden, dürfen
@@ -311,30 +501,8 @@ höchstens 10 Personen teilnehmen. Die Pflicht zur Erarbeitung und Umsetzung ein
 Schutzkonzepts gilt nicht.
 3 Die Durchführung von Messen und Märkten in Innenräumen ist verboten.
 
-Art. 6a und 6b16
-
-14
-
-15
-
-16
-
-Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung) (AS 2020 4159). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020
-(AS 2020 4503).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679).
-Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
-
-5
-
-818.101.26
-Art. 6c17
-
-Krankheitsbekämpfung
+Art. 6a und 6b26
+Art. 6c27
 
 Besondere Bestimmungen für Versammlungen politischer
 Körperschaften, politische und zivilgesellschaftliche Kundgebungen
@@ -352,52 +520,45 @@ unaufschiebbare Versammlungen öffentlich-rechtlicher Körperschaften;
 
 c.
 
-Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 200718
+Versammlungen, die für die Funktionsfähigkeit von institutionellen Begünstigten nach Artikel 2 Absatz 1 des Gaststaatgesetzes vom 22. Juni 200728
 notwendig sind.
 
 2 Für politische und zivilgesellschaftliche Kundgebungen und für Unterschriften-
 
 sammlungen sind die Artikel 4–6 nicht anwendbar. Die Teilnehmerinnen und Teilnehmer müssen eine Gesichtsmaske tragen; es gelten jedoch die Ausnahmen nach
 Artikel 3b Absatz 2 Buchstaben a und b.
-Art. 6d19
+Art. 6d29
 
 Besondere Bestimmungen für Bildungseinrichtungen
 
-1 Präsenzveranstaltungen
+1 Präsenzveranstaltungen in Bildungseinrichtungen sind verboten. Vom Verbot aus-
 
-in Bildungseinrichtungen sind verboten. Vom Verbot
+genommen sind:
 
-ausgenommen sind:
+26
+
+27
+
+28
+29
+
+8
+
 a.
 
-die obligatorischen Schulen und die Schulen der Sekundarstufe II;
+die obligatorischen Schulen und die Schulen der Sekundarstufe II, einschliesslich der damit verbundenen Prüfungen;
 
 b.
 
-Unterrichtsaktivitäten, die notwendiger Bestandteil eines Bildungsgangs sind
-und für deren Durchführung eine Präsenz vor Ort erforderlich ist;
+Einzellektionen;
 
 c.
 
-Einzellektionen.
-
-2 Jugendliche in Schulen der Sekundarstufe II sowie deren Lehrpersonen und weite-
-
-res in diesen Schulen tätiges Personal müssen bei Präsenzveranstaltungen eine
-Gesichtsmaske tragen. Ausgenommen sind Situationen, in denen das Tragen einer
-Maske den Unterricht wesentlich erschwert.
-3 Für Aktivitäten in den Bereichen Sport und Kultur mit Jugendlichen in Klassen der
-
-Sekundarstufe II gelten die Vorgaben für den nichtprofessionellen Bereich der
-Artikel 6e und 6f mit Ausnahme der Beschränkung der Gruppengrösse.
-
-17
-
-18
-19
-
-6
-
+folgende Aktivitäten, sofern für ihre Durchführung eine Präsenz vor Ort erforderlich ist:
+Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679).
+Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
 Eingefügt durch Ziff. I der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020 3679).
 Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
 zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
@@ -408,9 +569,27 @@ zum Arbeitnehmerschutz), in Kraft seit 2. Nov. 2020 (AS 2020 4503).
 
 Covid-19-Verordnung besondere Lage
 
-Art. 6e20
+1.
+2.
 
 818.101.26
+
+Unterrichtsaktivitäten, die notwendiger Bestandteil eines Bildungsgangs sind,
+Prüfungen im Zusammenhang mit Bildungsgängen, im Bereich der höheren Berufsbildung oder zum Erwerb eines amtlichen Ausweises.30
+
+1bis An Prüfungen nach Absatz 1 können in begründeten Fällen mehr als 50 Personen
+
+teilnehmen.31
+2 Jugendliche in Schulen der Sekundarstufe II sowie deren Lehrpersonen und weite-
+
+res in diesen Schulen tätiges Personal müssen bei Präsenzveranstaltungen eine
+Gesichtsmaske tragen. Ausgenommen sind Situationen, in denen das Tragen einer
+Maske den Unterricht wesentlich erschwert.
+3 Für Aktivitäten in den Bereichen Sport und Kultur mit Jugendlichen in Klassen der
+
+Sekundarstufe II gelten die Vorgaben für den nichtprofessionellen Bereich der
+Artikel 6e und 6f mit Ausnahme der Beschränkung der Gruppengrösse.
+Art. 6e32
 
 Besondere Bestimmungen für den Sportbereich
 
@@ -418,6 +597,11 @@ Besondere Bestimmungen für den Sportbereich
 
 täten und Wettkämpfe, in öffentlich zugänglichen Einrichtungen und Betrieben
 sowie im Freien zulässig:
+
+30
+31
+32
+
 a.
 
 Sportaktivitäten von Kindern und Jugendlichen vor ihrem 16. Geburtstag,
@@ -443,10 +627,24 @@ d.
 Trainingsaktivitäten und Wettkampfspiele von Teams, die einer Liga mit
 überwiegend professionellem Spielbetrieb angehören.
 
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+
+9
+
+818.101.26
+
+Krankheitsbekämpfung
+
 2 Sportaktivitäten in Gruppen bis zu 5 Personen nach Absatz 1 Buchstaben a und b
 sind von der Pflicht zur Erarbeitung eines Schutzkonzepts nach Artikel 4 ausgenommen.
 
-Art. 6f21
+Art. 6f33
 
 Besondere Bestimmungen für den Kulturbereich
 
@@ -457,30 +655,10 @@ baren Kulturinstitutionen gilt einzig die Schutzkonzeptpflicht nach Artikel 4.
 
 a.
 
-20
-
-21
-
 im nichtprofessionellen Bereich:
 1. Aktivitäten von Kindern und Jugendlichen vor ihrem 16. Geburtstag,
 2. Proben von Einzelpersonen ab 16 Jahren,
-
-Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-
-7
-
-818.101.26
-
-Krankheitsbekämpfung
-
-3.
-
-Auftritte von Einzelpersonen sowie Proben und Auftritte in Gruppen
+3. Auftritte von Einzelpersonen sowie Proben und Auftritte in Gruppen
 bis zu 15 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen
 und der erforderliche Abstand eingehalten wird; auf das Tragen einer
 Gesichtsmaske kann verzichtet werden in grossen Räumlichkeiten,
@@ -492,12 +670,12 @@ b.
 im professionellen Bereich: Proben und Auftritte von Künstlerinnen und
 Künstlern oder Ensembles.
 
-3 Für Aktivitäten von Chören und mit Sängerinnen und Sängern gilt Folgendes:
+3 Für Aktivitäten mit Gesang gilt Folgendes:34
 
-a.
-
-Im nichtprofessionellen Bereich ist die Durchführung von Proben und Aufführungen verboten.
-
+a.35 Im nichtprofessionellen Bereich sind verboten:
+1. das gemeinsame Singen ausserhalb des Familienkreises,
+2. die Durchführung von Proben und Aufführungen von Chören oder mit
+Sängerinnen und Sängern.
 b.
 
 Im professionellen Bereich ist:
@@ -508,54 +686,96 @@ Sängern nur zulässig, wenn das Schutzkonzept spezifische Schutzmassnahmen vors
 4 Veranstaltungen in Gruppen bis zu 5 Personen nach Absatz 2 Buchstabe a sind von
 
 der Pflicht zur Erarbeitung eines Schutzkonzepts nach Artikel 4 ausgenommen.
+
+33
+
+34
+35
+
+10
+
+Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+Covid-19-Verordnung besondere Lage
+
 Art. 7
+
+818.101.26
 
 Erleichterungen durch die Kantone
 
 Die zuständige kantonale Behörde kann Erleichterungen gegenüber den Vorgaben
-nach Artikel 4 Absätze 2–4 sowie nach den Artikeln 5–6f bewilligen, wenn:22
+nach Artikel 4 Absätze 2–4 sowie nach den Artikeln 6–6f bewilligen, wenn:36
 a.
 
-überwiegende öffentliche Interessen dies gebieten; und
+überwiegende öffentliche Interessen dies gebieten;
 
-b.
+abis.37 die epidemiologische Lage im Kanton oder in der betreffenden Region dies
+aufgrund der Indikatoren nach Artikel 8 Absatz 1 Buchstabe a zulässt; und
+b.38
 
 vom Veranstalter oder Betreiber ein Schutzkonzept nach Artikel 4 vorgelegt
 wird, das spezifische Massnahmen umfasst, welche die Verbreitung des
-Coronavirus (Covid-19) verhindern und Übertragungsketten unterbrechen.
+Coronavirus verhindern und Übertragungsketten unterbrechen.
 
-Art. 8
+Art. 839
 
 Zusätzliche Massnahmen der Kantone
 
-1 Erhöht sich die Anzahl Personen, die nach Artikel 33 EpG identifiziert und be-
+1 Der Kanton trifft zusätzliche Massnahmen nach Artikel 40 EpG, wenn:
 
-nachrichtigt werden müssen, derart, dass diese Massnahme nicht praktikabel ist, so
-kann der Kanton für eine begrenzte Zeit vorsehen, dass die Anzahl Gäste, Besucherinnen und Besucher oder Teilnehmerinnen und Teilnehmer in Einrichtungen und
-Betrieben sowie an Veranstaltungen über die Vorgaben dieser Verordnung hinaus
-beschränkt wird.
-2 Kommt es örtlich begrenzt zu einer hohen Anzahl von Infektionen oder droht eine
-solche unmittelbar, so kann der Kanton für eine begrenzte Zeit regional geltende
-Massnahmen nach Artikel 40 EpG treffen. Er hört vorgängig das BAG an und
-informiert dieses über die getroffene Massnahme.
+a.
 
-22
+die epidemiologische Lage im Kanton oder in einer Region dies erfordert; er
+beurteilt die Lage namentlich aufgrund folgender Indikatoren und ihrer Entwicklung:
+1. Inzidenz (7-Tage, 14-Tage),
+2. Anzahl Neuinfektionen (pro Tag, pro Woche),
+3. Anteil positiver Tests an der Gesamtzahl durchgeführter Tests (Positivitätsrate),
+4. Anzahl durchgeführter Tests (pro Tag, pro Woche),
+5. Reproduktionszahl,
+6. Kapazitäten im stationären Bereich sowie Anzahl neu hospitalisierter
+Personen (pro Tag, pro Woche), einschliesslich solcher in der Intensivpflege;
 
-8
+b.
 
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+er aufgrund der epidemiologischen Lage nicht mehr die notwendigen Kapazitäten für die erforderliche Identifizierung und Benachrichtigung ansteckungsverdächtiger Personen nach Artikel 33 EpG bereitstellen kann.
 
-Covid-19-Verordnung besondere Lage
+2 Er gewährleistet dabei namentlich die Ausübung der politischen Rechte sowie der
 
+Glaubens- und Gewissensfreiheit.
+3 Er hört vorgängig das BAG an und informiert dieses über die getroffenen Mass-
+
+nahmen.
 Art. 9
-
-818.101.26
 
 Kontrolle und Mitwirkungspflichten
 
 1 Die Betreiber und Organisatoren müssen:
+36
+37
+38
+39
+
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+11
+
+818.101.26
+
+Krankheitsbekämpfung
 
 a.
 
@@ -565,9 +785,16 @@ b.
 
 den zuständigen kantonalen Behörden den Zutritt zu den Einrichtungen, Betrieben und Veranstaltungen gewähren.
 
-2 Stellen die zuständigen kantonalen Behörden fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht umgesetzt wird, so treffen sie die geeigneten
-Massnahmen. Sie können einzelne Einrichtungen oder Betriebe schliessen oder
-einzelne Veranstaltungen verbieten oder auflösen.
+1bis Die zuständigen kantonalen Behörden kontrollieren regelmässig die Einhaltung
+der Schutzkonzepte, namentlich in den Wintersportorten und den Skigebieten.40
+2 Stellen sie fest, dass kein ausreichendes Schutzkonzept vorliegt oder dieses nicht
+
+oder nicht vollständig umgesetzt wird, so treffen sie umgehend die geeigneten
+Massnahmen. Sie können Mahnungen aussprechen, Einrichtungen oder Betriebe
+schliessen oder Veranstaltungen verbieten oder auflösen.41
+3 Die Absätze 1 Buchstabe a sowie 2 erster Satz gelten auch für die Schutzkonzepte
+
+der Wintersportorte.42
 
 4. Abschnitt:
 Massnahmen zum Schutz von Arbeitnehmerinnen und Arbeitnehmern
@@ -591,40 +818,45 @@ Tätigkeiten, bei denen aus Sicherheitsgründen oder aufgrund der Art der Tätig
 
 c.
 
-Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.23
+Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmasken tragen können.43
 
 2 Die Arbeitgeber treffen weitere Massnahmen gemäss dem STOP-Prinzip (Substitu-
 
-tion, technische Massnahmen, organisatorische Massnahmen, persönliche Schutzausrüstung), namentlich die physische Trennung, getrennte Teams oder das Tragen
-von Gesichtsmasken in Aussenbereichen oder in Fahrzeugen.24
+tion, technische Massnahmen, organisatorische Massnahmen, persönliche Schutz-
 
-23
+40
+41
+42
+43
 
-24
+12
 
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Fassung gemäss Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
 Eingefügt durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
 betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
 zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
 
-9
+Covid-19-Verordnung besondere Lage
 
 818.101.26
 
-Krankheitsbekämpfung
-
+ausrüstung), namentlich die physische Trennung, getrennte Teams oder das Tragen
+von Gesichtsmasken in Aussenbereichen oder in Fahrzeugen.44
 3 Die Arbeitgeber beachten die Empfehlungen des BAG betreffend die Erfüllung der
 
-Arbeitsverpflichtungen von zu Hause aus25.26
+Arbeitsverpflichtungen von zu Hause aus45.46
 Art. 11
 
 Vollzug, Kontrollen und Mitwirkungspflichten
 
 1 In Anwendung der Gesundheitsschutzbestimmungen von Artikel 6 des Arbeitsge-
 
-setzes vom 13. März 196427 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 198128 über die
+setzes vom 13. März 196447 obliegt der Vollzug von Artikel 10 den Vollzugsbehörden des Arbeitsgesetzes und des Bundesgesetzes vom 20. März 198148 über die
 Unfallversicherung.
 2 Die zuständigen Vollzugsbehörden können in den Betrieben und an Örtlichkeiten
 
@@ -642,13 +874,13 @@ Gesundheitsversorgung
 Art. 12
 Die Kantone sind verpflichtet, dem Koordinierten Sanitätsdienst regelmässig Folgendes zu melden:
 
-25
+44
 
-26
-27
-28
+45
 
-10
+46
+47
+48
 
 a.
 
@@ -664,7 +896,22 @@ c.
 Gesamtzahl und Auslastung der Spitalbetten der Intensivpflege sowie Anzahl der aktuell in Intensivpflege behandelten und beatmeten Patientinnen
 und Patienten mit einer Covid-19-Erkrankung;
 
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
+Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
+So schützen wir uns.
+Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
+SR 822.11
+SR 832.20
+
+13
+
+818.101.26
 d.
+
+Krankheitsbekämpfung
 
 Gesamtzahl und Auslastung von Geräten zur extrakorporalen Membranoxygenierung (ECMO);
 
@@ -674,29 +921,23 @@ Angaben zur Verfügbarkeit von Medizinal- und Pflegepersonal in Spitälern;
 
 f.
 
-maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihAbrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten: Ausbrüche,
-Epidemien, Pandemien > Aktuelle Ausbrüche und Epidemien > Neues Coronavirus >
-So schützen wir uns.
-Eingefügt durch Ziff. I der V vom 18. Okt. 2020 (Maskentragpflicht; HomeofficeEmpfehlung), in Kraft seit 19. Okt. 2020 (AS 2020 4159).
-SR 822.11
-SR 832.20
-
-Covid-19-Verordnung besondere Lage
-
-818.101.26
-
-ren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
+maximale Kapazität, namentlich Gesamtzahl aller Patientinnen und Patienten und Gesamtzahl von Covid-19-Patientinnen und -Patienten, die von ihren Spitälern unter Berücksichtigung der verfügbaren Betten und des verfügbaren Personals behandelt werden können.
 
 6. Abschnitt: Strafbestimmungen
-Art. 1329
+Art. 1349
 Mit Busse wird bestraft, wer:
 a.
 
 als Betreiber oder Organisator vorsätzlich seine Verpflichtungen nach Artikel 4 Absätze 1 und 2 sowie nach den Artikeln 5a und 6d–6f nicht einhält;
 
+abis.50 ein Skigebiet ohne die erforderliche Bewilligung oder abweichend vom
+bewilligten Schutzkonzept betreibt;
 b.
 
-eine nach Artikel 6 Absatz 1 verbotene Veranstaltung durchführt.
+eine nach Artikel 6 Absatz 1 verbotene Veranstaltung durchführt;
+
+c.51 Messen oder Märkte durchführt, deren Durchführung nach Artikel 6 Absatz
+3 verboten ist.
 
 7. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -704,7 +945,51 @@ Art. 14
 Änderung anderer Erlasse
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-...30
+...52
+Art. 14a53
+
+Übergangsbestimmungen zur Änderung vom 4. Dezember 2020
+
+1 Betreiber von Skigebieten, die den Betrieb bereits vor dem 9. Dezember 2020
+
+aufgenommen haben und weiterführen wollen oder die den Betrieb vor dem
+22. Dezember 2020 aufnehmen wollen, müssen das Schutzkonzept nach Artikel 5c
+49
+
+50
+51
+52
+53
+
+14
+
+Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
+betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
+zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+Die Änderungen können unter AS 2020 2213 konsultiert werden.
+Eingefügt durch Ziff. I der V vom 4. Dez. 2020 (Besondere Regelungen für die Festtage
+und die Wintersportorte), in Kraft seit 9. Dez. 2020 (AS 2020 5189).
+
+Covid-19-Verordnung besondere Lage
+
+818.101.26
+
+Absatz 4 bis zum 11. Dezember 2020 bei der zuständigen kantonalen Behörde
+einreichen.
+2 Wird das Schutzkonzept nicht rechtzeitig eingereicht, so ist der Betrieb erst mit
+
+Bewilligung der zuständigen kantonalen Behörde zulässig.
+3 Die
+
+kantonale Behörde entscheidet innert zehn Tagen nach Einreichung des
+Schutzkonzepts.
+
+4 Die Wintersportorte müssen ihre Schutzkonzepte nach Artikel 5b am 18. Dezember 2020 vorweisen können und ab diesem Datum umsetzen.
+
 Art. 15
 
 Inkrafttreten und Geltungsdauer
@@ -714,22 +999,15 @@ Inkrafttreten und Geltungsdauer
 00.00 Uhr in Kraft.
 2 Artikel 6 Absatz 4 und Artikel 14 Ziffer 2 treten am 20. Juni 2020 um 00.00 Uhr in
 Kraft.
-3 ...31
-4 ...32
-5 ...33
+3 ...54
+4 ...55
+5 ...56
 
-29
+54
+55
 
-30
-31
-32
+56
 
-33
-
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen,
-betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
-zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
-Die Änderungen können unter AS 2020 2213 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
 Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
 Eingefügt durch Ziff. I der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
@@ -740,13 +1018,13 @@ Aufgehoben durch Ziff. I der V vom 28. Okt. 2020 (Massnahmen gegenüber Personen
 betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie
 zum Arbeitnehmerschutz), mit Wirkung seit 29. Okt. 2020 (AS 2020 4503).
 
-11
+15
 
 818.101.26
 
 Krankheitsbekämpfung
 
-Anhang34
+Anhang57
 (Art. 4 Abs. 3 und 5 Abs. 1)
 
 Vorgaben für Schutzkonzepte
@@ -790,14 +1068,15 @@ beispielsweise über eine allfällige Pflicht zum Tragen einer Gesichtsmaske,
 die Erhebung von Kontaktdaten oder ein Verbot, sich von einem Sektor der
 Veranstaltung in einen anderen zu begeben.
 
-34
+57
 
-12
+16
 
-Bereinigt gemäss Ziff. II der V vom 2. Sept. 2020 (Grossveranstaltungen)
-(AS 2020 3679), vom 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung
-(AS 2020 4159) und vom 28. Okt. 2020 (Massnahmen gegenüber Personen, betreffend
-öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz), in Kraft seit 29. Okt. 2020 (AS 2020 4503).
+Bereinigt gemäss Ziff. II der V vom 2. Sept. 2020 (Grossveranstaltungen) (AS 2020
+3679), 18. Okt. 2020 (Maskentragpflicht; Homeoffice-Empfehlung) (AS 2020 4159), 28.
+Okt. 2020 (Massnahmen gegenüber Personen, betreffend öffentlich zugängliche Einrichtungen und Betriebe und Veranstaltungen sowie zum Arbeitnehmerschutz) (AS 2020
+4503) und 4. Dez. 2020 (Besondere Regelungen für die Festtage und die Wintersportorte),
+in Kraft seit 9. Dez. 2020 (AS 2020 5189).
 
 Covid-19-Verordnung besondere Lage
 
@@ -835,8 +1114,9 @@ Der Abstand, der zwischen den Personen mindestens einzuhalten ist, beträgt
 Der Zugang zu öffentlich zugänglichen Innenräumen und Aussenbereichen
 von Einrichtungen und Betrieben sowie zu Veranstaltungen ist wie folgt zu
 beschränken:
-a. Bei Flächen, in denen sich die Personen frei bewegen können, namentlich Ladenflächen und Zugangsbereichen, müssen bei mehreren anwesenden Personen für jede dieser Personen mindestens 4 Quadratmeter
-Fläche zur Verfügung stehen.
+a. Bei Flächen, in denen sich die Personen frei bewegen können, namentlich Ladenflächen und Zugangsbereichen, müssen bei mehreren anwesenden Personen für jede dieser Personen mindestens 10 Quadratmeter
+Fläche zur Verfügung stehen, für Einrichtungen und Betriebe mit einer
+Fläche bis zu 30 Quadratmetern gilt eine Mindestfläche von 4 Quadratmetern für jede Person.
 b. Bei in Reihen oder in ähnlicher Weise angeordneten Sitzplätzen, namentlich in Theatern, Konzertsälen und Kinos, darf nur jeder zweite
 Sitz oder dürfen nur Sitzplätze mit einem gleichwertigen Abstand besetzt werden.
 
@@ -855,17 +1135,17 @@ b. Die Räumlichkeit muss über eine wirksame Lüftung verfügen.
 
 Im Sitzplatzbereich sind in Abweichung von Ziffer 3.1 die Plätze so anzuordnen oder zu belegen, dass mindestens ein Platz freigehalten oder zwischen den Sitzplätzen ein gleichwertiger Abstand eingehalten wird.
 
+17
+
+818.101.26
+
+Krankheitsbekämpfung
+
 3.3
 
 In Restaurations-, Bar- und Clubbetrieben sind die Gästegruppen an den
 einzelnen Tischen so zu platzieren, dass der erforderliche Abstand zwischen
 den einzelnen Gruppen eingehalten wird.
-
-13
-
-818.101.26
-
-Krankheitsbekämpfung
 
 3.4
 
@@ -926,4 +1206,4 @@ Der Betreiber oder Organisator muss die Vertraulichkeit der Kontaktdaten
 bei der Erhebung und die Datensicherheit namentlich bei der Aufbewahrung
 der Daten gewährleisten.
 
-14
+18
