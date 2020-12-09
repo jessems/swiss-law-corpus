@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6650/show_as_json"
+version: "2020-12-10"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 01.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 10.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -47,24 +47,24 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu:
 
-- a) die Infektionskurve rasch abzuflachen;
+- a) die Zahl der Neuansteckungen mit dem Coronavirus (COVID-19) zu verringern;
 - b) den am stärksten gefährdeten Teil der Bevölkerung zu schützen;
 - c) eine Überlastung des Gesundheitssystems zu verhindern;
 - d) die Ausbreitung des Coronavirus (COVID-19) zu verhindern und die Übertragungsketten zu unterbrechen.
 
 ###### Art. 2 Versammlungen und Veranstaltungen
 
-<sup>1</sup> Private und öffentliche Versammlungen und Veranstaltungen von mehr als 10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie in Parks, sind verboten.
+<sup>1</sup> Private und öffentliche Versammlungen und Veranstaltungen von mehr als 10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie in Parks, sind verboten, einschliesslich solcher mit kommerziellem Zweck.
 
 <sup>2</sup> Von diesem Verbot ausgenommen sind folgende Veranstaltungen:
 
-- a) zivile und religiöse Hochzeitszeremonien mit bis zu 10 Teilnehmenden, zusätzlich zu den Amtsträgerinnen und Amtsträgern;
-- b) öffentliche Gottesdienste mit bis zu 30 Teilnehmenden, je nach Platzverhältnissen, zusätzlich zu den Personen, die den Gottesdienst leiten;
-- c) öffentliche Beerdigungen mit bis zu 30 Teilnehmenden, zusätzlich zu den Personen, die den Gottesdienst leiten oder dem Bestattungsunternehmen angehören;
+- a) zivile und religiöse Hochzeits- und Taufzeremonien mit bis zu 10 Teilnehmenden, zusätzlich zu den Amtsträgerinnen und Amtsträgern;
+- b) öffentliche Gottesdienste mit bis zu 50 Personen und unter Einhaltung einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den Gottesdienst leiten;
+- c) öffentliche Beerdigungen mit bis zu 50 Personen und unter Einhaltung einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den Gottesdienst leiten oder dem Bestattungsunternehmen angehören;
 - d) statutarische Versammlungen von öffentlich-rechtlichen Körperschaften, die nicht verschoben oder virtuell abgehalten werden können, mit Bewilligung der Oberamtsperson;
 - e) die Sitzungen des Grossen Rates und seiner Kommissionen sowie die Sitzungen der Gemeinde- und Generalräte, der Gemeindeversammlungen und ihrer Kommissionen, der Pfarrei- und Synodalräte, der Pfarrei- und Synodalversammlungen und ihrer Kommissionen;
 - f) offizielle Sitzungen und Versammlungen mit bis zu 30 Teilnehmenden, die nicht verschoben, als Videokonferenz durchgeführt oder auf dem Zirkularweg organisiert werden können, wie solche von politischen Parteien, Vereinigungen, Stiftungen und Gruppierungen im Hinblick auf die Fassung einer Abstimmungsparole oder die Präsentation einer Kandidatenliste für Wahlen;
-- g) Sitzungen privatrechtlicher Versammlungen und Ausschüsse mit bis zu 30 Teilnehmenden, die nicht verschoben, als Videokonferenz durchgeführt oder auf dem Zirkularweg organisiert werden können;
+- g) privatrechtliche Versammlungen und Ausschüsse mit bis zu 30 Teilnehmenden, die nicht verschoben, als Videokonferenz durchgeführt oder auf dem Zirkularweg organisiert werden können;
 - h) Versammlungen von Gewerkschaften und Arbeitgeberorganisationen und Personalversammlungen mit bis zu 30 Teilnehmenden, die nicht verschoben, als Videokonferenz durchgeführt oder auf dem Zirkularweg organisiert werden können;
 - i) die Gratisverteilungen von Bedarfsgütern an die Bevölkerung im Rahmen von Hilfsaktionen;
 - j) politische Veranstaltungen mit bis zu 30 Teilnehmenden, mit Bewilligung der Oberamtsperson;
@@ -81,25 +81,44 @@ beschliesst:
 
 <sup>6</sup> Wenn die Präventionsmassnahmen im öffentlichen Raum und in Situationen mit hohem Personenaufkommen nicht eingehalten werden, können die Gemeinden Zonen mit hohem Personenaufkommen im Sinne von Artikel 3c Abs. 2 der COVID-19-Verordnung besondere Lage des Bundes definieren, in denen das Tragen einer Gesichtsmaske gemäss dieser Bestimmung obligatorisch ist. Sie legen in Absprache mit der Polizei den Perimeter und den Zeitraum fest, in dem die Maskenpflicht gilt. Die betreffenden Zonen und die Pflicht zum Tragen einer Gesichtsmaske werden angemessen signalisiert.
 
-###### Art. 3 Öffentlich zugängliche Einrichtungen und Betriebe
+###### Art. 3 …
 
-<sup>1</sup> Öffentlich zugängliche Einrichtungen und Betriebe, das heisst öffentliche Gaststätten wie Cafés, Restaurants, Bars und Diskotheken, Vergnügungs- und Freizeiteinrichtungen und ‑betriebe, Theater, Museen, Kunstgalerien und Kinos sowie Klubs und Einrichtungen für das Wohlbefinden wie Eisbahnen, Hallenbäder, Thermalbäder, Fitness-Studios und Wellnesseinrichtungen sind geschlossen. Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist verboten.
+###### Art. 3a Öffentliche Gaststätten
 
-<sup>2</sup> Folgende Einrichtungen und Betriebe sind von der aus Absatz 1 resultierenden Pflicht zur Schliessung ausgenommen:
+<sup>1</sup> Betriebe mit einem Patent D für eine Diskothek oder ein Kabarett sind geschlossen.
 
-- a) Geschäfte;
+<sup>2</sup> Die übrigen öffentlichen Gaststätten müssen um 23 Uhr schliessen, ausser in der Nacht vom 31. Dezember 2020 auf den 1. Januar 2021, wo sie bis 1 Uhr geöffnet bleiben dürfen. Sie dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken die Zahl der Sitzplätze auf vier Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern zwischen den Tischen oder ergreifen andere effiziente Schutzmassnahmen (zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung des Bundes ist obligatorisch.
+
+<sup>3</sup> Die Verantwortlichen der öffentlichen Gaststätten sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu den Daten laut Bundesrecht für jede Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
+
+<sup>4</sup> Für Kantinen von Unternehmen, Orientierungsschulen und Einrichtungen der nachobligatorischen Bildung gelten die Regeln der Absätze 2 und 3.
+
+<sup>5</sup> Die Einzelheiten für die Umsetzung der Datenerhebung können gemäss Artikel 5 Abs. 2 des Gesetzes über die Organisation des Staatsrates und der Verwaltung vom 16. Oktober 2001 von der Direktion für Gesundheit und Soziales oder von der Sicherheits- und Justizdirektion auf dem Verordnungsweg ausgeführt werden.
+
+###### Art. 3b Andere öffentlich zugängliche Einrichtungen und Betriebe
+
+<sup>1</sup> Unter Einhaltung eines Schutzkonzepts öffnen dürfen:
+
+- a) Geschäfte, bei Einhaltung einer Fläche von 10 m² pro Person, beziehungsweise von 4 m² pro Person für Räume von weniger als 30 m²;
 - b) Anbieter von persönlichen Dienstleistungen wie Coiffeursalons, Barbier-, Kosmetik- oder Tattoo-Studios;
 - c) öffentlich zugängliche Selbstbedienungseinrichtungen, namentlich Tankstellen, selbstbediente Anlagen und weitgehend automatisierte Anlagen;
 - d) Innen- und Aussensportanlagen im Rahmen der nach Artikel 12 erlaubten Aktivitäten sowie Einrichtungen und Betriebe im Kulturbereich im Rahmen der nach Artikel 13 erlaubten Aktivitäten;
-- e) Institutionen des Gesundheitswesens und Räumlichkeiten, in denen Gesundheitsfachpersonen nach eidgenössischem oder kantonalem Recht praktizieren, wie namentlich Arzt- und Zahnarztpraxen, Tierarztpraxen, medizinische Laboratorien, Praxen von Chiropraktorinnen und Chiropraktoren, Physiotherapeutinnen und Physiotherapeuten, Osteopathinnen und Osteopathen, Podologinnen und Podologen, Ergotherapeutinnen und Ergotherapeuten, Ernährungsberaterinnen und Ernährungsberatern, Logopädinnen und Logopäden, Psychologinnen und Psychologen sowie von Hebammen und Entbindungspflegern;
-- f) Bibliotheken und Ludotheken;
-- g) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkünften;
-- h) Kantinen von Unternehmen, offenen Bildungseinrichtungen und Betreuungseinrichtungen, unter Einhaltung eines Schutzkonzepts;
-- i) Take-Away- und Lieferdienste, unter Einhaltung eines Schutzkonzepts.
+- e) Skigebiete, unter Vorbehalt der Regeln der COVID-19-Verordnung besondere Lage des Bundes;
+- f) Institutionen des Gesundheitswesens und Räumlichkeiten, in denen Gesundheitsfachpersonen nach eidgenössischem oder kantonalem Recht praktizieren, wie namentlich Arzt- und Zahnarztpraxen, Tierarztpraxen, medizinische Laboratorien, Praxen von Chiropraktorinnen und Chiropraktoren, Physiotherapeutinnen und Physiotherapeuten, Osteopathinnen und Osteopathen, Podologinnen und Podologen, Ergotherapeutinnen und Ergotherapeuten, Ernährungsberaterinnen und Ernährungsberatern, Logopädinnen und Logopäden, Psychologinnen und Psychologen sowie von Hebammen und Entbindungspflegern;
+- g) Bibliotheken und Ludotheken;
+- h) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkünften;
+- i) Take-Away- und Lieferdienste;
+- j) Museen und Kunstgalerien, unter Einhaltung einer Fläche von 10 m² pro Person.
+
+<sup>2</sup> Die übrigen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, insbesondere Vergnügungs- und Freizeiteinrichtungen und ‑betriebe, Klubs und Einrichtungen für das Wohlbefinden wie Hallenbäder, Thermalbäder, Fitness-Studios und Wellnesseinrichtungen.
+
+<sup>3</sup> Fitness-Studios dürfen ausnahmsweise für Patientinnen und Patienten, die von Gesundheitsfachpersonen im Sinne des Gesundheitsgesetzes begleitet werden, öffnen.
+
+<sup>4</sup> Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist verboten.
 
 ###### Art. 4 Einrichtungen des Gesundheitswesens
 
-<sup>1</sup> In Gesundheitseinrichtungen sind Besuche strikt eingeschränkt und geregelt. Die Spitäler und Geburtshäuser halten sich an die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle. Die übrigen Einrichtungen und insbesondere die Pflegeheime halten sich an die Richtlinien des Kantonsarztes. Ab zwei positiv getesteten Bewohnerinnen oder Bewohnern können Pflegeheime auf Anweisung des Kantonsarztes für Besuche geschlossen werden.
+<sup>1</sup> In Gesundheitseinrichtungen sind Besuche strikt eingeschränkt und geregelt. Die Spitäler und Geburtshäuser halten sich an die vom Kantonsarztamt genehmigten Richtlinien der Spitalkoordinierungsstelle. Die übrigen Einrichtungen und insbesondere die Pflegeheime halten sich an die Richtlinien des Kantonsarztes. Werden in einem Pflegeheim Bewohnerinnen oder Bewohner positiv getestet, so kann das Pflegeheim auf Anweisung des Kantonsarztes für Besuche geschlossen werden.
 
 ###### Art. 5 Familienergänzende Tagesbetreuungseinrichtungen
 
@@ -166,7 +185,7 @@ beschliesst:
 - a) die Teilnehmenden sind in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen verteilt, und
 - b) die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich an den Raum von 15 m² pro Person und tragen eine Gesichtsmaske.
 
-<sup>4</sup> Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die sportliche Aktivität im Freien oder in grossen, durchlüfteten Räumen (z. B. Tennishalle) stattfindet.
+<sup>4</sup> Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die sportliche Aktivität im Freien oder in grossen, durchlüfteten Räumen (z. B. Tennishalle) stattfindet. Die Schutzkonzepte für Skigebiete und Wintersportarten bleiben vorbehalten.
 
 <sup>5</sup> Sportliche Aktivitäten, namentlich Trainings und Wettkämpfe, sind erlaubt für:
 
@@ -188,19 +207,23 @@ beschliesst:
 - a) im nichtprofessionellen Bereich:
   -  Proben von Einzelpersonen ab 12 Jahren;
   -  Proben in Gruppen bis zu 10 Personen ab 12 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen eingehalten wird; auf das Tragen einer Gesichtsmaske kann in grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
-- b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern oder Ensembles mit Ausnahme aller Konzerte und Aufführungen.
+- b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern oder Ensembles und alle Konzerte und Aufführungen.
 
 <sup>3</sup> Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für professionelle Künstlerinnen und Künstler zulässig und nur, wenn spezifische Schutzmassnahmen umgesetzt werden.
 
-<sup>4</sup> Privat- und Einzellektionen sind weiterhin erlaubt, mit Ausnahme von Gesangsstunden.
+<sup>4</sup> Privat- und Einzellektionen sind weiterhin erlaubt.
+
+<sup>5</sup> In den Primarklassen der 1H bis 8H ist Singen erlaubt.
 
 ###### Art. 13a Abweichungen
 
-<sup>1</sup> Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen vom Sicherheits- und Justizdirektor beschlossen.
+<sup>1</sup> Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen von der Sicherheits- und Justizdirektion beschlossen.
+
+<sup>2</sup> Wenn es überwiegende Interessen erfordern, kann die Sicherheits- und Justizdirektion nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser Verordnung genehmigen.
 
 ###### Art. 14 Geltungsdauer
 
-<sup>1</sup> Diese Massnahmen gelten bis 9. Dezember 2020 um Mitternacht. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden.
+<sup>1</sup> Diese Massnahmen gelten bis 19. Januar 2021 um Mitternacht. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre Gültigkeitsdauer verlängert werden.
 
 <sup>2</sup> Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
 
@@ -214,12 +237,46 @@ beschliesst:
 | 24.11.2020 | Art. 4 Abs. 1 | geändert | 01.12.2020 | 2020_160 |
 | 24.11.2020 | Art. 13a | eingefügt | 01.12.2020 | 2020_160 |
 | 24.11.2020 | Art. 14 Abs. 1 | geändert | 01.12.2020 | 2020_160 |
+| 04.12.2020 | Art. 1 Abs. 2, a) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 Abs. 2, a) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 Abs. 2, b) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 Abs. 2, c) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 Abs. 2, g) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3 | aufgehoben | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3a | eingefügt | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b | eingefügt | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 4 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 12 Abs. 4 | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 Abs. 2, b) | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 Abs. 4 | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 Abs. 5 | eingefügt | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13a Abs. 1 | geändert | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13a Abs. 2 | eingefügt | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 14 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.11.2020 | 10.11.2020 | 2020_145 |
+| Art. 1 Abs. 2, a) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 2, a) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 2, b) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 2, c) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 2, g) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3 | aufgehoben | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3b | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 12 Abs. 4 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 Abs. 2, b) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 Abs. 4 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 Abs. 5 | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a | eingefügt | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 13a Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13a Abs. 2 | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 14 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 14 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |

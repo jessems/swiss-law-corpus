@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6650/show_as_json"
+version: "2020-12-10"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6665/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 01.12.2020)
+du 10.11.2020 (version entrée en vigueur le 10.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -47,24 +47,24 @@ Arrête:
 
 <sup>2</sup> Les mesures visent à:
 
-- a) inverser rapidement la courbe épidémiologique;
+- a) diminuer le nombre de nouvelles contaminations de coronavirus (COVID-19);
 - b) protéger la population la plus à risque;
 - c) prévenir un engorgement du système sanitaire et hospitalier;
 - d) prévenir la propagation du coronavirus (COVID-19) et interrompre les chaînes de transmission.
 
 ###### Art. 2 Rassemblements et manifestations
 
-<sup>1</sup> Les rassemblements et manifestations, publics ou privés, de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les parcs, sont interdits.
+<sup>1</sup> Les rassemblements et manifestations, publics ou privés, de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les parcs, sont interdits, y compris lorsqu'ils revêtent un caractère commercial.
 
 <sup>2</sup> Ces interdictions ne s'appliquent pas aux manifestations suivantes:
 
-- a) les cérémonies civiles ou religieuses de mariage jusqu'à 10 participants et participantes, en sus des officiants;
-- b) les célébrations religieuses, en fonction de l'espace, jusqu'à 30 personnes, en sus des personnes rattachées à l'office religieux;
-- c) les enterrements accessibles au public, jusqu'à 30 participants et participantes, en sus des personnes rattachées à l'office religieux ou au service des pompes funèbres;
+- a) les cérémonies civiles ou religieuses de mariage et de baptême jusqu'à 10 participants et participantes, en sus des officiants;
+- b) les célébrations religieuses, en fonction de l'espace et moyennant le respect d'un espace de 4 m² par personne, jusqu'à 50 personnes, en sus des personnes rattachées à l'office religieux;
+- c) les enterrements accessibles au public, jusqu'à 50 personnes et moyennant le respect d'un espace de 4 m² par personne, en sus des personnes rattachées à l'office religieux ou au service des pompes funèbres;
 - d) les assemblées statutaires de corporations de droit public ne pouvant être reportées ou ne pouvant être tenues à distance, sur autorisation du préfet;
 - e) les séances du Grand Conseil et de ses commissions ainsi que les séances des conseils communaux et généraux, assemblées communales et de leurs commissions, des conseils paroissiaux et synodaux, assemblées paroissiales ou synodales et de leurs commissions;
 - f) les séances officielles et assemblées qui ne peuvent être reportées, organisées en visioconférence ou par voie de circulation, telles que des partis politiques, associations, fondations et groupements, en vue de la détermination d'une prise de position en cas de votation ou de la présentation d'une liste de candidatures pour une élection, jusqu'à 30 participants et participantes;
-- g) les assemblées et comités de droit privé jusqu'à 30 participants et participantes, si elles ne peuvent être reportées, organisées en visioconférence ou par voie de circulation;
+- g) les assemblées et comités de droit privé jusqu'à 30 participants et participantes, s'ils ne peuvent être reportés, organisés en visioconférence ou par voie de circulation;
 - h) les assemblées des organisations syndicales et patronales et les assemblées du personnel, jusqu'à 30 participants et participantes, si elles ne peuvent être reportées, organisées en visioconférence ou par voie de circulation;
 - i) les distributions gratuites de biens de nécessité à la population dans le cadre d'une action sociale;
 - j) les manifestations politiques jusqu'à 30 participants et participantes, sur autorisation du préfet;
@@ -81,25 +81,44 @@ Arrête:
 
 <sup>6</sup> Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale COVID-19 situation particulière, dans lesquelles le port du masque facial est obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les horaires auxquels cette obligation s'applique, en coordination avec la Police cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
 
-###### Art. 3 Etablissements et installations accessibles au public
+###### Art. 3 …
 
-<sup>1</sup> Les établissements et installations accessibles au public, à savoir les établissements publics, tels que cafés, restaurants, bars et discothèques, les installations et établissements de divertissement et de loisirs, théâtres, musées, galeries d'art, cinémas, les clubs et espaces de bien-être, tels que patinoires, piscines, bains thermaux, fitness et wellness, sont fermés. L'exercice de la prostitution et d'activités assimilées est interdit.
+###### Art. 3a Etablissements publics
 
-<sup>2</sup> Font exception à l'obligation de fermeture résultant de l'alinéa 1 les établissements et installations suivants:
+<sup>1</sup> Les établissements au bénéfice d'une patente D de discothèque ou de cabaret sont fermés.
 
-- a) les commerces;
-- b) les activités de services à la personne, telles que coiffeurs, esthéticiens, barbiers et tatoueurs;
+<sup>2</sup> Les autres établissements publics doivent fermer à 23 heures, excepté dans la nuit du 31 décembre 2020 au 1<sup>er</sup> janvier 2021 où ils peuvent rester ouverts jusqu'à 1 heure. Ils ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de l'ordonnance fédérale COVID-19 est obligatoire.
+
+<sup>3</sup> Les responsables d'établissements publics assurent une traçabilité individuelle des personnes présentes. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
+
+<sup>4</sup> Les cantines d'entreprises, des cycles d'orientation et des établissements de formation post-obligatoire sont soumises aux règles des alinéas 2 et 3.
+
+<sup>5</sup> Les modalités de la mise en œuvre de la collecte des données peuvent être précisées par voie d'ordonnance de la Direction de la santé et des affaires sociales ou de la Direction de la sécurité et de la justice, conformément à l'article 5 al. 2 de la loi du 16 octobre 2001 sur l'organisation du Conseil d'Etat et de l'administration.
+
+###### Art. 3b Autres établissements et installations accessibles au public
+
+<sup>1</sup> Peuvent rester ouverts, moyennant le respect d'un plan de protection:
+
+- a) les commerces, moyennant le respect d'un espace de 10 m² par personne, ou de 4 m² par personne pour les locaux de moins de 30 m²;
+- b) les activités de services à la personne telles que coiffeurs, esthéticiens, barbiers et tatoueurs;
 - c) les établissements en libre-service accessibles au public, notamment les stations-service, les installations à utiliser soi-même, les installations automatisées dans une large mesure;
 - d) les installations sportives en plein air et les infrastructures sportives d'intérieur, dans les limites des activités autorisées à l'article 12, ainsi que les installations et établissements dans le domaine culturel, dans les limites des activités autorisées à l'article 13;
-- e) les institutions de santé et les locaux où exercent les professionnels de la santé au sens des droits fédéral et cantonal, comme notamment les cabinets médicaux et dentaires, les cabinets vétérinaires, les laboratoires médicaux, les cabinets de chiropraticiens, de physiothérapeutes, d'ostéopathes, de podologues, d'ergothérapeutes, de diététiciens, de logopédistes, de psychologues et de sages-femmes;
-- f) les bibliothèques et les ludothèques;
-- g) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
-- h) les cantines d'entreprises, d'établissements de formation ouverts et de structures d'accueil, moyennant le respect d'un plan de protection;
-- i) les services à emporter et de livraison, moyennant le respect d'un plan de protection.
+- e) les domaines skiables, sous réserve des règles de l'ordonnance fédérale COVID-19 situation particulière;
+- f) les institutions de santé et les locaux où exercent les professionnels de la santé au sens des droits fédéral et cantonal, comme notamment les cabinets médicaux et dentaires, les cabinets vétérinaires, les laboratoires médicaux, les cabinets de chiropraticiens, de physiothérapeutes, d'ostéopathes, de podologues, d'ergothérapeutes, de diététiciens, de logopédistes, de psychologues et de sages-femmes;
+- g) les bibliothèques et les ludothèques;
+- h) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
+- i) les services à emporter et de livraison;
+- j) les musées et les galeries d'art, moyennant le respect d'un espace de 10 m² par personne.
+
+<sup>2</sup> Les autres établissements et installations accessibles au public sont fermés, en particulier les installations et établissements de divertissement et de loisirs, clubs et espaces de bien-être, piscines, bains thermaux, fitness et wellness.
+
+<sup>3</sup> L'ouverture exceptionnelle d'un fitness pour l'accueil de patients et patientes accompagnés d'un ou d'une thérapeute professionnel‑le de la santé au sens de la loi sur la santé est admise.
+
+<sup>4</sup> L'exercice de la prostitution et d'activités assimilées est interdit.
 
 ###### Art. 4 Etablissements de soins
 
-<sup>1</sup> Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements médico-sociaux, se conforment aux directives du médecin cantonal. En présence de deux résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent, sur avis du médecin cantonal, être interdits aux visites.
+<sup>1</sup> Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
 
 ###### Art. 5 Structures d'accueil extrafamilial de jour
 
@@ -166,7 +185,7 @@ Arrête:
 - a) les participants et participantes sont répartis au sein d'infrastructures sportives séparées en groupes d'au maximum 10 personnes incluant le personnel encadrant, et
 - b) les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
 
-<sup>4</sup> Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur ou dans de grands locaux aérés (p. ex. halles de tennis).
+<sup>4</sup> Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur ou dans de grands locaux aérés (p. ex. halles de tennis). Sont réservés les plans de protection relatifs aux domaines skiables et aux sports de neige.
 
 <sup>5</sup> Les activités sportives, notamment les activités d'entraînement et les compétitions, sont autorisées pour:
 
@@ -188,19 +207,23 @@ Arrête:
 - a) dans le domaine non professionnel:
   -  les répétitions effectuées à titre individuel après 12 ans;
   -  les répétitions en groupe d'au maximum 10 personnes de plus de 12 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au masque facial dans de grands locaux, à condition que des règles supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
-- b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles, à l'exception de tout concert ou toute représentation.
+- b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles ainsi que les concerts et représentations.
 
 <sup>3</sup> Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des mesures de protection spécifiques sont mises en place.
 
-<sup>4</sup> Les leçons particulières et individuelles demeurent autorisées, sauf pour le chant.
+<sup>4</sup> Les leçons particulières et individuelles demeurent autorisées.
+
+<sup>5</sup> La pratique du chant dans les classes primaires de 1H à 8H est autorisée.
 
 ###### Art. 13a Dérogations
 
-<sup>1</sup> Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par le Directeur de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et de la Direction ou des Directions concernées.
+<sup>1</sup> Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par la Direction de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et des Directions concernées.
+
+<sup>2</sup> Lorsque des intérêts prépondérants l'exigent, des dérogations aux mesures prévues par la présente ordonnance peuvent être octroyées par la Direction de la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de conduite et des Directions concernées.
 
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> Les présentes mesures portent effet jusqu'au 9 décembre 2020, à minuit. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 19 janvier 2021 à minuit. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
 
@@ -214,12 +237,46 @@ Arrête:
 | 24.11.2020 | Art. 4 al. 1 | modifié | 01.12.2020 | 2020_160 |
 | 24.11.2020 | Art. 13a | introduit | 01.12.2020 | 2020_160 |
 | 24.11.2020 | Art. 14 al. 1 | modifié | 01.12.2020 | 2020_160 |
+| 04.12.2020 | Art. 1 al. 2, a) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 al. 1 | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 al. 2, a) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 al. 2, b) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 al. 2, c) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 2 al. 2, g) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3 | abrogé | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3a | introduit | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b | introduit | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 4 al. 1 | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 12 al. 4 | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 al. 2, b) | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 al. 4 | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13 al. 5 | introduit | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13a al. 1 | modifié | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 13a al. 2 | introduit | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 14 al. 1 | modifié | 10.12.2020 | 2020_173 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 10.11.2020 | 10.11.2020 | 2020_145 |
+| Art. 1 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, c) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, g) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3 | abrogé | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 4 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 12 al. 4 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 al. 4 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 al. 5 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a | introduit | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 13a al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13a al. 2 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 14 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
+| Art. 14 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
