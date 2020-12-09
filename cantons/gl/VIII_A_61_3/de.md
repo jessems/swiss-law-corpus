@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-10-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2182/show_as_json"
+version: "2020-12-10"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 01.10.2020)
+Vom 31.03.2020 (Stand 10.12.2020)
 
 Der Regierungsrat,
 
@@ -71,14 +71,23 @@ erlässt:
 
 <sup>2</sup> … \*
 
-###### Art. 5b \* Bewilligung von Grossveranstaltungen
+###### Art. 5b \* …
 
-<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Veranstaltungen mit mehr als 1000 Besucherinnen und Besucher beziehungsweise mehr als 1000 Mitwirkenden (Grossveranstaltungen) gemäss Artikel 6a COVID-19-Verordnung besondere Lage ist:
+###### Art. 5c \* Skigebiete
 
-- a. der Regierungsrat für politische Veranstaltungen;
-- b. das Departement Volkswirtschaft und Inneres für alle übrigen Veranstaltungen.
+<sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-<sup>2</sup> Gesuche für die Bewilligung einer Grossveranstaltung sind mindestens 30 Tage vor Durchführung der Veranstaltung schriftlich und unter Beilage der notwendigen Unterlagen im Sinne von Artikel 6a COVID-19-Verordnung besondere Lage und deren Anhang bei der zuständigen kantonalen Behörde einzureichen.
+###### Art. 5d \* Zusätzliche Massnahmen für Veranstaltungen
+
+<sup>1</sup> In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
+
+<sup>2</sup> Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
+
+<sup>3</sup> Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+
+###### Art. 5e \* Zusätzliche Massnahmen im öffentlichen Raum
+
+<sup>1</sup> In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
 
 ###### Art. 6 Erleichterungen \*
 
@@ -133,6 +142,8 @@ erlässt:
 <sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020. \*
 
 <sup>2</sup> … \*
+
+<sup>3</sup> Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember 2020. \*
 
 SBE 2020 06
 
@@ -194,6 +205,11 @@ SBE 2020 06
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 1 | geändert | SBE 2020 22 |
 | 02.07.2020 | 06.07.2020 | Art. 15 Abs. 2 | aufgehoben | SBE 2020 22 |
 | 15.09.2020 | 01.10.2020 | Art. 5b | eingefügt | SBE 2020 29 |
+| 08.12.2020 | 10.12.2020 | Art. 5b | aufgehoben | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5c | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5d | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
+| 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -215,6 +231,10 @@ SBE 2020 06
 | Art. 5a Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 5a Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 5b | 15.09.2020 | 01.10.2020 | eingefügt | SBE 2020 29 |
+| Art. 5b | 08.12.2020 | 10.12.2020 | aufgehoben | SBE 2020 36 |
+| Art. 5c | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 5d | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 5e | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 | Art. 6 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 |
 | Art. 6 Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
@@ -253,6 +273,7 @@ SBE 2020 06
 | Art. 15 Abs. 2 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
+| Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 
 [^1]: GS I A/1/1
 [^2]: GS V G/1
