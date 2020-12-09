@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.010720.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192143/fr"
+version: "2020-12-10"
+source: "https://www.lexfind.ch/tolv/192257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32721"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.12.2020 jusqu'au 09.12.2020 (Actuelle)
-Document généré le : 01.12.2020
+Entrée en vigueur dès le 10.12.2020 jusqu'au 18.12.2020 (Actuelle)
+Document généré le : 11.12.2020
 
 ARRÊTÉ
 818.00.010720.1
@@ -251,7 +251,7 @@ la tenue de la réunion en présentiel est indispensable à l'activité de l'ent
 
 Art. 4c
 
-Pratique du sport 3, 4, 5
+Pratique du sport 3, 4, 5, 7
 
 1 Les enfants jusqu'à 16 ans peuvent pratiquer le sport librement. Les compétitions sont interdites. Les
 
@@ -285,13 +285,40 @@ personnes au maximum, moyennant le respect des distances ou le port du masque;
 
 d.
 
-la pratique du sport en groupe à l'intérieur est interdite;
+la pratique du sport (notamment gymnastique, yoga, pilates, tennis) et de la danse à l'intérieur est
+autorisée en groupes de cinq personnes au maximum, aux conditions suivantes :
 
 e.
+
+1.
+
+elle ne doit impliquer aucun contact interpersonnel.
+
+2.
+
+chaque personne doit disposer d'une surface d'au moins 4 mètres carrés pour un usage
+exclusif, voire 15 mètres carrés si l'activité suppose que les participants quittent la place qui
+leur est attribuée. A défaut, le port du masque est obligatoire durant toute l'activité.
+
+3.
+
+les vestiaires et les douches sont fermés.
 
 les compétitions de sport amateur sont interdites.
 
 3 Sont autorisés :
+
+3
+4
+5
+7
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+Modifié par le arrêté du 02.12.2020 entré en vigueur le 04.12.2020
+
+4
 
 a.
 
@@ -308,15 +335,6 @@ compétitions doivent se dérouler à huis clos.
 
 cas par cas d'autres pratiques sportives. Il consulte préalablement la Cheffe du Département de la
 santé et de l'action sociale.
-3
-4
-5
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
-
-4
 
 Art. 4d
 
@@ -326,7 +344,7 @@ Rassemblements dans l'espace public 3
 
 Art. 4e
 
-Établissements publics 3, 4, 5, 6
+Établissements publics 3, 4, 5, 6, 7, 8
 
 1 Doivent être fermés les établissements accessibles au publics suivants :
 
@@ -365,8 +383,18 @@ les théâtres;
 
 i.
 
-les piscines, hormis pour les entraînements des enfants de moins de 16 ans pratiquant la natation
-en club, qui sont autorisés aux conditions suivantes :
+les piscines, hormis pour les entraînements personnes pratiquant la natation en club, qui sont
+autorisés aux conditions suivantes :
+
+j.
+
+3
+4
+5
+6
+7
+8
+
 1.
 
 les vestiaires sont accessibles, mais les douches demeurent fermées;
@@ -376,21 +404,77 @@ les vestiaires sont accessibles, mais les douches demeurent fermées;
 chaque personne, entraîneur compris, doit disposer d'une surface minimale de 15 mètres carré
 pour son usage exclusif.
 
-j.
+3.
 
-les lieux clos des parcs zoologiques et botaniques;
+l'exploitation de la piscine est soumise à l'approbation préalable d'un plan de protection par
+l'EMCC, après consultation du Médecin cantonal.
+
+...
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
+Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
+Modifié par le arrêté du 02.12.2020 entré en vigueur le 04.12.2020
+Modifié par le arrêté du 09.12.2020 entré en vigueur le 10.12.2020
+
+5
 
 k.
 
 les clubs érotiques et établissements similaires non soumis à la loi du 30 mars 2004 sur l'exercice de
 la prostitution.
 
-2 Peuvent notamment demeurer ouverts :
+1bis Les restaurants, cafés, espaces de restauration d'autres établissements (notamment tea-rooms) et
 
-3
-4
-5
-6
+buvettes (y compris dans les stations de ski) peuvent être ouverts aux conditions suivantes :
+a.
+
+ils doivent rester fermés de 23h à 6h;
+
+b.
+
+le service au comptoir est interdit, sauf dans les établissements pratiquant exclusivement le selfservice;
+
+c.
+
+l'utilisation de jeux est interdite. La diffusion de musique ne doit pas excéder 75 décibels;
+
+d.
+
+la vente à l'emporter dans des emballages et récipients fermés est possible. Le gérant de
+l'établissement doit prévoir un endroit défini pour le retrait des commandes.
+
+e.
+
+la consommation de mets et boissons à l'emporter aux abords immédiats de l'établissement est
+interdite.
+
+f.
+
+un dispositif d'identification de la clientèle (applications numériques ou papier) doit être utilisé
+systématiquement. Ce dispositif doit être homologué par la faîtière de la branche, en concertation
+avec l'office du Médecin cantonal.
+
+g.
+
+le gérant de l'établissement doit mettre à disposition de la solution hydro -alcoolique à l'entrée de
+l'établissement et s'assurer que les clients l'utilisent.
+
+h.
+
+les dispositions de l'article 5a de l'Ordonnance COVID -19 Situation particulière, dans sa teneur au 9
+décembre 2020, sont au surplus applicables;
+
+i.
+
+la consommation en terrasse est autorisée aux conditions prévues aux lettres a à h ci-dessus. En
+dérogation à l'article 51 du règlement d'application de la loi du 16 mai 2006 sur l'énergie, les
+chauffages électriques en plein air sont admis à titre exceptionnel sur les terrasses. Leur installation
+n'est pas soumise à autorisation communale mais à une annonce auprès de la municipalité au
+moyen d'un formulaire mis à disposition par le service en charge de l'énergie
+
+2 Peuvent notamment demeurer ouverts :
 
 a.
 
@@ -411,14 +495,8 @@ les bibliothèques, musées et galeries d'exposition;
 
 e.
 
-les hôtels, y compris les espaces restauration pour les repas de leurs clients uniquement;
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
-Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
-
-5
+les hôtels. Les espaces de restauration de ces derniers sont soumis aux conditions posées par
+l'alinéa 1bis.
 
 f.
 
@@ -433,6 +511,8 @@ individuel et les sportifs de haut niveau;
 h.
 
 ...
+
+6
 
 Art. 4f
 
@@ -501,14 +581,6 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 5 Les communes sont responsables du contrôle et du respect de l'application du présent article.
 
-3
-4
-
-Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
-Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
-
-6
-
 Art. 4g
 
 Zones à forte affluence 3
@@ -520,6 +592,14 @@ de cette disposition, ainsi que les horaires auxquels cette obligation s'appliqu
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
+
+3
+4
+
+Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
+Modifié par le arrêté du 11.11.2020 entré en vigueur le 13.11.2020
+
+7
 
 Art. 4h
 
@@ -570,29 +650,28 @@ Département de la santé et de l'action sociale.
 
 Art. 4k
 
-Stations de ski 6
+Stations de ski 6, 8
 
-1 Les stations de ski peuvent fonctionner moyennant un plan de protection prévoyant des mesures
+1 ...
+2 Le Chef de l'EMCC est l'autorité compétente pour autoriser l'exploitation d'un domaine skiable,
 
-aptes à éviter dans toute la mesure du possible les regroupements de personnes.
+conformément à l'article 5c de l'Ordonnance COVID-19 Situation particulière. Il consulte préalablement
+le Médecin cantonal.
+3 Les cafés, restaurants et buvettes situés sur les pistes de ski doivent fermer à la même heure que les
 
-2 Les plans de protection doivent être préalablement approuvés par l'EMCC, après consultation du
-
-Médecin cantonal.
+installations de remontée mécanique.
 
 3
 5
 6
+8
 
 Modifié par le arrêté du 03.11.2020 entré en vigueur le 04.11.2020
 Modifié par le arrêté du 18.11.2020 entré en vigueur le 19.11.2020
 Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
+Modifié par le arrêté du 09.12.2020 entré en vigueur le 10.12.2020
 
-7
-
-3 Les cafés, restaurants et buvettes situés sur les pistes de ski doivent fermer à la même heure que les
-
-installations de remontée mécanique.
+8
 
 Art. 5
 
@@ -655,6 +734,9 @@ Entrée en vigueur et validité
 
 1 Le présent arrêté entre en vigueur le 22 juin 2020.
 2 Il demeure valable tant que l'ordonnance COVID-19 situation particulière l'est également.
+3 L'article 7 est valable jusqu'à l'entrée en vigueur du décret sur la prolongation de la validité des permis
+
+de construire en raison de la pandémie de COVID-19.
 
 2
 6
@@ -662,14 +744,10 @@ Entrée en vigueur et validité
 Modifié par le arrêté du 21.10.2020 entré en vigueur le 25.10.2020
 Modifié par le arrêté du 25.11.2020 entré en vigueur le 01.12.2020
 
-8
-
-3 L'article 7 est valable jusqu'à l'entrée en vigueur du décret sur la prolongation de la validité des permis
-
-de construire en raison de la pandémie de COVID-19.
+9
 
 4 L'article 8 est valable jusqu'à l'entrée en vigueur du décret sur l'organisation du système de soins
 
 pendant la phase de lutte contre le coronavirus (COVID-19).
 
-9
+10
