@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageurs par rail et par route (avec annexes et acte final)"
 lang: "fr"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20191213/fr/xml/fedlex-data-admin-ch-eli-cc-2002-257-20191213-fr-xml-1.xml"
+version: "2020-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20201211/fr/xml/fedlex-data-admin-ch-eli-cc-2002-257-20201211-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 16 octobre 2000
 
 Entré en vigueur le 1<sup>er</sup> juin 2002
 
-(Etat le 13 décembre 2019)
+(Etat le 11 décembre 2020)
 
 La Confédération suisse,
 
@@ -77,7 +77,7 @@ Aux fins du présent Accord, on entend par:
 - – *véhicule:* véhicule à moteur immatriculé dans une Partie contractante ou ensemble de véhicules dont au moins le véhicule moteur est immatriculé dans une Partie contractante, destiné exclusivement au transport de marchandises, ou tout véhicule à moteur qui d’après son type de construction et son équipement est apte à transporter plus de 9 personnes, le conducteur compris, et destiné à cet effet;
 - – *transport international:* déplacement d’un véhicule dont le point de départ se trouve sur le territoire d’une Partie contractante et dont la destination est située sur le territoire de l’autre Partie contractante ou dans un pays tiers et vice-versa, ainsi que le déplacement à vide lié au parcours précité; dans le cas où le point de départ ou de destination du déplacement est situé dans un pays tiers, le transport doit être effectué par un véhicule immatriculé dans la Partie contractante où le point de départ ou de destination du déplacement est situé;
 - – *transit:* le transport de marchandises ou de voyageurs (effectué sans chargement ou déchargement), ainsi que le déplacement à vide à travers le territoire d’une Partie contractante;
-- – *grand cabotage pour la Suisse:* tout transport de marchandises pour compte d’autrui effectué au départ d’un Etat membre de la Communauté vers un autre Etat membre, par un véhicule immatriculé en Suisse, que le véhicule, au cours du même voyage et selon l’itinéraire normal, transite ou non par la Suisse;
+- – *grand cabotage pour la Suisse:* tout transport de marchandises pour compte d’autrui effectué au départ d’un État membre de la Communauté vers un autre État membre, par un véhicule immatriculé en Suisse, que le véhicule, au cours du même voyage et selon l’itinéraire normal, transite ou non par la Suisse;
 - – *opérations de transport triangulaire avec des pays tiers:* tout transport de marchandises ou de voyageurs effectué au départ d’une Partie contractante vers un pays tiers, et vice-versa, par un véhicule immatriculé dans l’autre Partie contractante, que le véhicule transite ou non, au cours du même voyage et selon l’itinéraire normal, par le pays dans lequel il est immatriculé;
 - – *autorisation:* autorisation, licence ou concession exigible selon la législation de la Partie contractante.
 
@@ -86,7 +86,7 @@ Aux fins du présent Accord, on entend par:
 Aux fins du présent Accord, on entend par:
 
 - – *entreprise ferroviaire:* toute entreprise à statut privé ou public dont l’activité principale est la fourniture de prestations de transport de marchandises et/ou de voyageurs par chemin de fer, la traction devant obligatoirement être assurée par cette entreprise; la traction peut être effectuée avec du matériel qui n’est pas la propriété de l’entreprise ferroviaire concernée et en ayant recours à du personnel qui n’est pas le propre personnel de l’entreprise ferroviaire concernée;
-- – *regroupement international:* toute association d’au moins deux entreprises ferroviaires établies dans des Etats membres différents de la Communauté ou, pour l’une d’entre elles, en Suisse en vue de fournir des prestations de transports internationaux entre la Communauté et la Suisse;
+- – *regroupement international:* toute association d’au moins deux entreprises ferroviaires établies dans des États membres différents de la Communauté ou, pour l’une d’entre elles, en Suisse en vue de fournir des prestations de transports internationaux entre la Communauté et la Suisse;
 - – *gestionnaire de l’infrastructure:* toute entité publique ou entreprise chargée notamment de l’établissement et de l’entretien de l’infrastructure ferroviaire, ainsi que de la gestion des systèmes de régulation et de sécurité;
 - – *licence:* une autorisation accordée par l’autorité compétente d’une Partie contractante à une entreprise à laquelle la qualité d’entreprise ferroviaire est reconnue. Cette qualité peut être limitée à l’exploitation de certains types de services de transport;
 - – *autorité responsable des licences:* les organismes chargés par chaque Partie contractante de délivrer les licences;
@@ -128,9 +128,9 @@ Les dispositions applicables en matière sociale figurent dans la section 2 de l
 
 <sup>2.</sup> La Suisse dispose d’une période transitoire de 2 ans à dater de l’entrée en vigueur du présent Accord pour rendre sa législation relative au contrôle technique des véhicules équivalente au droit communautaire.
 
-<sup>3.</sup> A partir du 1<sup>er</sup> janvier 2001, la limite de poids total effectif en charge pour les véhicules articulés et les trains routiers appliquée par la Suisse est de 34 tonnes pour tous les types de trafic.
+<sup>3.</sup> À partir du 1<sup>er</sup> janvier 2001, la limite de poids total effectif en charge pour les véhicules articulés et les trains routiers appliquée par la Suisse est de 34 tonnes pour tous les types de trafic.
 
-A partir du 1<sup>er</sup> janvier 2005, la Suisse rend sa législation en matière de poids maximaux autorisés en trafic international pour ces véhicules équivalente à celle en vigueur dans la Communauté au moment de la signature de l’accord.
+À partir du 1<sup>er</sup> janvier 2005, la Suisse rend sa législation en matière de poids maximaux autorisés en trafic international pour ces véhicules équivalente à celle en vigueur dans la Communauté au moment de la signature de l’accord.
 
 <sup>4.</sup> La mise en place des redevances routières définies à l’art. 40 s’effectue en parallèle avec l’augmentation progressive de la limite de poids prévue au par. 3.
 
@@ -148,7 +148,7 @@ A partir du 1<sup>er</sup> janvier 2005, la Suisse rend sa législation en mati�
 
 <sup>5.</sup> L’utilisation des autorisations prévues aux par. 2, 3 et 4 est soumise, pour chaque opérateur, suisse ou communautaire, à l’acquittement d’une redevance pour l’utilisation de l’infrastructure suisse, calculée et perçue selon les modalités reprises à l’annexe 2.
 
-<sup>6.</sup> A partir du 1<sup>er</sup> janvier 2005, les véhicules répondant aux normes techniques prévues à l’art. 7 (3), second alinéa, sont exemptés, conformément à l’art. 32, de tout régime de contingent ou d’autorisations.
+<sup>6.</sup> À partir du 1<sup>er</sup> janvier 2005, les véhicules répondant aux normes techniques prévues à l’art. 7 (3), second alinéa, sont exemptés, conformément à l’art. 32, de tout régime de contingent ou d’autorisations.
 
 ## B. Transports internationaux routiers de marchandises
 
@@ -156,7 +156,7 @@ A partir du 1<sup>er</sup> janvier 2005, la Suisse rend sa législation en mati�
 
 <sup>1.</sup> Les transports internationaux de marchandises par route pour compte d’autrui ainsi que les voyages à vide effectués entre les territoires des Parties contractantes sont exécutés sous le couvert de la licence communautaire pour les transporteurs communautaires établie dans le Règlement (CEE) n<sup>o</sup> 881/92[^4], dont le modèle figure à l’annexe 3, et sous le couvert d’une autorisation similaire suisse pour les transporteurs suisses.
 
-<sup>2.</sup> Les licences ainsi délivrées remplacent, pour les transports qui tombent dans le champ d’application du présent Accord, les autorisations bilatérales échangées entre les Etats membres de la Communauté et la Suisse et qui étaient nécessaires jusqu’à l’entrée en vigueur du présent Accord.
+<sup>2.</sup> Les licences ainsi délivrées remplacent, pour les transports qui tombent dans le champ d’application du présent Accord, les autorisations bilatérales échangées entre les États membres de la Communauté et la Suisse et qui étaient nécessaires jusqu’à l’entrée en vigueur du présent Accord.
 
 <sup>3.</sup> Les transports mentionnés à l’annexe 4 sont libérés de tout régime de licence et de toute autorisation de transport.
 
@@ -179,7 +179,7 @@ Un système d’écopoints équivalent à celui prévu par l’art. 11 du Protoc
 Dès l’an 2001, le grand cabotage pour la Suisse est admis dans les conditions suivantes:
 
 - – ces transports sont effectués sous couvert de la licence suisse visée à l’art. 9, par. 1;
-- – ils sont limités à une opération de transport, sur la route de retour, consécutive à un transport de marchandises entre la Suisse et un Etat membre de la Communauté.
+- – ils sont limités à une opération de transport, sur la route de retour, consécutive à un transport de marchandises entre la Suisse et un État membre de la Communauté.
 
 <sup>2.</sup> Jusqu’à cette date, toutefois, les droits existants découlant des accords bilatéraux en vigueur continuent à pouvoir être exercés. Une liste de ces droits est reprise à l’annexe 5 du présent Accord.
 
@@ -189,13 +189,13 @@ Dès l’an 2001, le grand cabotage pour la Suisse est admis dans les conditions
 
 <sup>1.</sup> Le régime régissant les transports triangulaires avec des pays tiers sera déterminé d’un commun accord après la conclusion de l’accord nécessaire entre, d’une part, la Communauté et le pays tiers en question, ainsi que d’autre part, la Suisse et le pays tiers en question. Ce régime sera destiné à assurer la réciprocité de traitement entre les opérateurs communautaires et suisses pour ces transports triangulaires.
 
-<sup>2.</sup> Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers concernés, le présent Accord n’affecte pas les dispositions relatives à ces transports triangulaires et qui figurent dans des accords bilatéraux conclus entre les Etats membres de la Communauté et la Suisse concernant le transport avec les pays tiers. Une liste de ces droits est reprise à l’annexe 5 du présent Accord.
+<sup>2.</sup> Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers concernés, le présent Accord n’affecte pas les dispositions relatives à ces transports triangulaires et qui figurent dans des accords bilatéraux conclus entre les États membres de la Communauté et la Suisse concernant le transport avec les pays tiers. Une liste de ces droits est reprise à l’annexe 5 du présent Accord.
 
 <sup>3.</sup> Suite à la définition du régime visé au par. 1, la Suisse conclut ou adapte dans la mesure nécessaire les accords bilatéraux avec ces pays tiers.
 
-###### Art. 14 Transport entre deux points situés sur le territoire d’un Etat membre de la Communauté ou entre deux points situés sur le territoire de la Suisse
+###### Art. 14 Transport entre deux points situés sur le territoire d’un État membre de la Communauté ou entre deux points situés sur le territoire de la Suisse
 
-Les transports entre deux points situés sur le territoire d’un Etat membre de la Communauté et effectués par un véhicule immatriculé en Suisse, ainsi que les transports entre deux points situés sur le territoire de la Suisse et effectués par un véhicule immatriculé dans un Etat membre de la Communauté ne sont pas autorisés en vertu du présent Accord.
+Les transports entre deux points situés sur le territoire d’un État membre de la Communauté et effectués par un véhicule immatriculé en Suisse, ainsi que les transports entre deux points situés sur le territoire de la Suisse et effectués par un véhicule immatriculé dans un État membre de la Communauté ne sont pas autorisés en vertu du présent Accord.
 
 ###### Art. 15 Interdiction de circuler la nuit et le dimanche et exemptions à la limite de poids
 
@@ -217,14 +217,14 @@ Les dispositions de l’annexe 6, II, points 3 et 4, de l’accord de 1992 ne se
 
 Tout transporteur pour compte d’autrui est admis à effectuer les services de transport définis à l’art. 1 de l’annexe 7 sans discrimination en raison de sa nationalité ou de son lieu d’établissement, à condition:
 
-- – d’être habilité dans l’Etat membre de la Communauté où le transporteur est établi ou en Suisse à effectuer des transports par autocars et autobus, sous forme de services réguliers, y compris les services réguliers spécialisés, ou de services occasionnels,
+- – d’être habilité dans l’État membre de la Communauté où le transporteur est établi ou en Suisse à effectuer des transports par autocars et autobus, sous forme de services réguliers, y compris les services réguliers spécialisés, ou de services occasionnels,
 - – de satisfaire aux réglementations en matière de sécurité routière en ce qui concerne les normes applicables aux conducteurs et aux véhicules.
 
 <sup>2.</sup>
 
 Tout transporteur pour compte propre est admis à effectuer les services de transport visés à l’art. 1, point 3, de l’annexe 7 sans discrimination en raison de la nationalité ou du lieu d’établissement, à condition:
 
-- – d’être habilité dans l’Etat membre de la Communauté où le transporteur est établi ou en Suisse à effectuer des transports par autocars et autobus d’après les conditions d’accès au marché fixées par la législation nationale,
+- – d’être habilité dans l’État membre de la Communauté où le transporteur est établi ou en Suisse à effectuer des transports par autocars et autobus d’après les conditions d’accès au marché fixées par la législation nationale,
 - – de satisfaire aux réglementations en matière de sécurité routière en ce qui concerne les normes applicables aux conducteurs et aux véhicules.
 
 <sup>3.</sup> En vue de l’exécution de transports internationaux de voyageurs effectués par autocars et autobus, tout transporteur qui répond aux critères établis au par. 1, doit être en possession d’une licence communautaire pour les transporteurs communautaires ou d’une licence similaire suisse pour les transporteurs suisses.
@@ -251,7 +251,7 @@ En Suisse, de tels services sont exemptés de toute autorisation.
 
 <sup>1.</sup> Le régime régissant les transports triangulaires avec des pays tiers sera déterminé d’un commun accord après la conclusion de l’accord nécessaire entre, d’une part, la Communauté et le pays tiers en question, ainsi que d’autre part, la Suisse et le pays tiers en question. Ce régime sera destiné à assurer la réciprocité de traitement entre les opérateurs communautaires et suisses pour ces transports triangulaires.
 
-<sup>2.</sup> Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers concernés, le présent Accord n’affecte pas les dispositions relatives au transport visé au par. 1 qui figurent dans des accords bilatéraux conclus entre les Etats membres de la Communauté et la Suisse concernant le transport avec les pays tiers. Une liste de ces droits est reprise à l’annexe 8 du présent Accord.
+<sup>2.</sup> Dans l’attente de la conclusion d’accords entre la Communauté et les pays tiers concernés, le présent Accord n’affecte pas les dispositions relatives au transport visé au par. 1 qui figurent dans des accords bilatéraux conclus entre les États membres de la Communauté et la Suisse concernant le transport avec les pays tiers. Une liste de ces droits est reprise à l’annexe 8 du présent Accord.
 
 <sup>3.</sup> Suite à la définition du régime visé au par. 1, la Suisse conclut ou adapte dans la mesure nécessaire les accords bilatéraux avec ces pays tiers.
 
@@ -259,7 +259,7 @@ En Suisse, de tels services sont exemptés de toute autorisation.
 
 <sup>1.</sup> Les opérations de transport entre deux points situés sur le territoire d’une même Partie contractante effectuées par des transporteurs établis dans l’autre Partie contractante ne sont pas autorisées en vertu du présent Accord.
 
-<sup>2.</sup> Toutefois, les droits existants découlant des accords bilatéraux conclus entre les Etats membres de la Communauté et la Suisse et en vigueur continuent à pouvoir être exercés, à condition qu’aucune discrimination ne soit exercée entre des transporteurs communautaires et qu’il n’y ait pas de distorsions de concurrence. Une liste de ces droits est reprise à l’annexe 8 du présent Accord.
+<sup>2.</sup> Toutefois, les droits existants découlant des accords bilatéraux conclus entre les États membres de la Communauté et la Suisse et en vigueur continuent à pouvoir être exercés, à condition qu’aucune discrimination ne soit exercée entre des transporteurs communautaires et qu’il n’y ait pas de distorsions de concurrence. Une liste de ces droits est reprise à l’annexe 8 du présent Accord.
 
 ###### Art. 21 Procédures
 
@@ -290,7 +290,7 @@ Les Parties contractantes s’engagent à:
 
 <sup>1.</sup> L’octroi d’une licence appropriée au type de service ferroviaire en question est un préalable à toute demande d’accès ou de transit de l’infrastructure ferroviaire et, donc, au droit d’exploiter des services de transport. Cette licence ne donne pas droit par elle-même à l’accès à l’infrastructure ferroviaire.
 
-<sup>2.</sup> Une entreprise ferroviaire a le droit de demander une licence en Suisse ou dans l’Etat membre de la Communauté où elle est établie. Les licences ne sont ni accordées ni prorogées par les Parties contractantes lorsque les exigences du présent Accord ne sont pas réunies.
+<sup>2.</sup> Une entreprise ferroviaire a le droit de demander une licence en Suisse ou dans l’État membre de la Communauté où elle est établie. Les licences ne sont ni accordées ni prorogées par les Parties contractantes lorsque les exigences du présent Accord ne sont pas réunies.
 
 <sup>3.</sup> Les licences sont délivrées par l’autorité responsable des licences spécialement désignées aux entreprises existantes et nouvelles sous la responsabilité des Parties contractantes.
 
@@ -336,7 +336,7 @@ La Communauté et la Suisse peuvent prendre les mesures nécessaires pour assure
 
 ###### Art. 28 Comptes et redevances d’utilisation
 
-<sup>1.</sup> Les comptes du gestionnaire d’une infrastructure doivent présenter au moins un équilibre considéré sur une période de temps raisonnable entre, d’une part, les recettes tirées de ces redevances et des contributions éventuelles de l’Etat et, d’autre part, les dépenses d’infrastructure.
+<sup>1.</sup> Les comptes du gestionnaire d’une infrastructure doivent présenter au moins un équilibre considéré sur une période de temps raisonnable entre, d’une part, les recettes tirées de ces redevances et des contributions éventuelles de l’État et, d’autre part, les dépenses d’infrastructure.
 
 <sup>2.</sup> Le gestionnaire de l’infrastructure applique une redevance d’utilisation de l’infrastructure ferroviaire dont il assure la gestion à payer par les entreprises ferroviaires ou les regroupements internationaux qui empruntent cette infrastructure.
 
@@ -400,7 +400,7 @@ Sous réserve des dispositions de l’art. 47, les mesures reprises à l’art. 
 
 <sup>2.</sup>
 
-A cette fin, les Parties contractantes:
+À cette fin, les Parties contractantes:
 
 - – prennent dans la limite de leurs compétences, des mesures infrastructurelles et opérationnelles, tant en Suisse que sur territoire communautaire, de manière à garantir la viabilité à long terme, la cohérence et l’intégration de l’offre suisse dans un système ferroviaire à longue distance;
 - – s’engagent également à développer l’interconnexion et l’interopérabilité de leurs réseaux ferroviaire et de transport combiné. Elles assurent la collaboration nécessaire à cet effet avec les organisations internationales et les institutions concernées et chargent le Comité mixte de suivre ces aspects.
@@ -413,13 +413,13 @@ A cette fin, les Parties contractantes:
 
 <sup>2.</sup> Pour la Communauté, les mesures d’infrastructure visées au par. 1 s’inscrivent parmi celles prises dans le cadre de, et dans les conditions prévues à, la décision 1692/96/CE du Parlement européen et du Conseil sur les orientations communautaires pour le développement du réseau transeuropéen de transport incluant les axes ferroviaires et de transport combiné à travers les Alpes, et notamment les voies d’accès aux infrastructures ferroviaires suisses, ainsi que les installations de transport combiné.
 
-<sup>3.</sup> Les deux Parties contractantes travaillent de concert afin de permettre à leurs autorités compétentes respectives de planifier et de réaliser de manière coordonnée les mesures d’infrastructure ferroviaire et de transport combiné nécessaires à la satisfaction des engagements posés aux par. 1 et 2 et d’harmoniser l’échéancier des travaux en fonction des capacités requises. Elles feront cela en poursuivant l’objectif de rentabiliser les investissements effectués. A cet effet, elles prennent toutes mesures utiles au sein du Comité mixte.
+<sup>3.</sup> Les deux Parties contractantes travaillent de concert afin de permettre à leurs autorités compétentes respectives de planifier et de réaliser de manière coordonnée les mesures d’infrastructure ferroviaire et de transport combiné nécessaires à la satisfaction des engagements posés aux par. 1 et 2 et d’harmoniser l’échéancier des travaux en fonction des capacités requises. Elles feront cela en poursuivant l’objectif de rentabiliser les investissements effectués. À cet effet, elles prennent toutes mesures utiles au sein du Comité mixte.
 
-<sup>4.</sup> Le Comité mixte peut instaurer un Sous-Comité chargé de surveiller la coordination des projets d’infrastructure dans la région alpine. Le Sous-Comité se compose de représentants de la Suisse, de la Communauté et des Etats membres de la Communauté, situés dans la région alpine.
+<sup>4.</sup> Le Comité mixte peut instaurer un Sous-Comité chargé de surveiller la coordination des projets d’infrastructure dans la région alpine. Le Sous-Comité se compose de représentants de la Suisse, de la Communauté et des États membres de la Communauté, situés dans la région alpine.
 
 ###### Art. 35 Paramètres économiques
 
-<sup>1.</sup> Les Parties contractantes prennent toutes les mesures nécessaires pour la réalisation de l’objectif fixé à l’art. 33. A cet effet, elles veillent à ce que le transport ferroviaire de marchandises et le transport combiné à travers la Suisse restent, y compris pour le transport combiné accompagné, compétitifs, à niveau comparable de prix et de qualité de service, avec le transport routier sur le même itinéraire, tout en respectant la garantie d’autonomie des entreprises ferroviaires.
+<sup>1.</sup> Les Parties contractantes prennent toutes les mesures nécessaires pour la réalisation de l’objectif fixé à l’art. 33. À cet effet, elles veillent à ce que le transport ferroviaire de marchandises et le transport combiné à travers la Suisse restent, y compris pour le transport combiné accompagné, compétitifs, à niveau comparable de prix et de qualité de service, avec le transport routier sur le même itinéraire, tout en respectant la garantie d’autonomie des entreprises ferroviaires.
 
 <sup>2.</sup> Afin de mettre en place une offre ferroviaire et de transport combiné adaptée, les Parties contractantes peuvent soutenir financièrement les investissements dans l’infrastructure ferroviaire, les équipements fixes ou mobiles nécessaires au transbordement entre modes terrestres, les matériels de transport spécifiquement adaptés au transport combiné et utilisés pour le transport combiné et, dans la limite permise par leur législation respective, les coûts d’exploitation pour les services de transport combiné transitant par le territoire suisse, pour autant que ces mesures contribuent à l’accroissement du niveau de qualité et de la compétitivité en termes de prix de l’offre ferroviaire et de transport combiné et ne créent pas de distorsion disproportionnée de concurrence entre opérateurs. La fixation des prix pour le trajet ferroviaire reste du ressort des autorités ou entités compétentes.
 
@@ -431,7 +431,7 @@ A cette fin, les Parties contractantes:
 
 ###### Art. 36 Paramètres de qualité
 
-<sup>1.</sup> Les Parties contractantes conviennent de prendre toutes les mesures nécessaires pour la réalisation de l’objectif fixé à l’art. 33. A cet effet, elles s’engagent à promouvoir le transport combiné.
+<sup>1.</sup> Les Parties contractantes conviennent de prendre toutes les mesures nécessaires pour la réalisation de l’objectif fixé à l’art. 33. À cet effet, elles s’engagent à promouvoir le transport combiné.
 
 <sup>2.</sup> Dans la phase de régime transitoire visé à l’art. 8, la Suisse s’engage également, conformément au titre II de l’accord de 1992, à mettre en place une offre de transport combiné accompagné («route roulante») qui soit compétitive avec la route, en termes de qualité et prix.
 
@@ -440,7 +440,7 @@ A cette fin, les Parties contractantes:
 Pour promouvoir le transport combiné, les Parties contractantes prennent toutes les mesures nécessaires. Elles veillent en particulier à l’application des dispositions suivantes:
 
 - – respect des réglementations en matière de normes techniques et sociales pour le transport routier, notamment en ce qui concerne les temps de conduite et de repos, les limitations de vitesse, les normes de poids et de dimensions maximaux;
-- – réduction des contrôles aux frontières pour les transports ferroviaires et report de ces contrôles au lieu d’embarquement ou de débarquement, conformément à la Convention du 20 mai 1987 entre la Communauté et la Suisse ainsi qu’entre les Etats de l’AELE relative à un régime de transit commun[^5];
+- – réduction des contrôles aux frontières pour les transports ferroviaires et report de ces contrôles au lieu d’embarquement ou de débarquement, conformément à la Convention du 20 mai 1987 entre la Communauté et la Suisse ainsi qu’entre les États de l’AELE relative à un régime de transit commun[^5];
 - – facilitation de l’organisation de la chaîne de transport combiné par la simplification des conditions réglementaires et administratives régissant chacune des Parties contractantes;
 - – incitation des opérateurs de transport combiné et des entreprises ferroviaires à améliorer leur qualité de service.
 
@@ -468,7 +468,7 @@ Conformément aux objectifs du Titre III de l’accord de 1992, les Parties cont
 
 <sup>5.</sup> Les dispositions de ce chapitre s’appliquent aux véhicules ayant un poids maximal autorisé («PMA») figurant sur le certificat d’immatriculation égal ou supérieur à 12 tonnes. Toutefois, le présent Accord n’empêche pas l’adoption par chaque Partie contractante, sur son territoire, de mesures visant les véhicules ayant un PMA inférieur à 12 tonnes.
 
-<sup>6.</sup> Les Parties contractantes n’octroient pas, directement ou indirectement, d’aide d’Etat aux entreprises, notamment de transport, en vue de remédier à l’impact sur celles-ci de l’imputation des coûts sur les opérations de transport, à travers les redevances prévues par le présent Accord.
+<sup>6.</sup> Les Parties contractantes n’octroient pas, directement ou indirectement, d’aide d’État aux entreprises, notamment de transport, en vue de remédier à l’impact sur celles-ci de l’imputation des coûts sur les opérations de transport, à travers les redevances prévues par le présent Accord.
 
 ###### Art. 39 Interopérabilité des instruments
 
@@ -501,7 +501,7 @@ Au cas où, pendant la période entre la date de signature du présent Accord et
 
 <sup>2.</sup>
 
-A partir du 1<sup>er</sup> janvier 2007, le Comité mixte peut, à la demande d’une des Parties contractantes, réexaminer les niveaux maximaux des redevances déterminés à l’art. 40, par. 4, en vue d’une décision, prise d’un commun accord pour les ajuster. Cet examen se fait en fonction des critères suivants:
+À partir du 1<sup>er</sup> janvier 2007, le Comité mixte peut, à la demande d’une des Parties contractantes, réexaminer les niveaux maximaux des redevances déterminés à l’art. 40, par. 4, en vue d’une décision, prise d’un commun accord pour les ajuster. Cet examen se fait en fonction des critères suivants:
 
 - – le niveau et la structure des redevances fiscales dans les deux Parties contractantes, et notamment portant sur des passages transalpins comparables;
 - – la répartition du trafic entre les passages transalpins comparables;
@@ -522,7 +522,7 @@ A partir du 1<sup>er</sup> janvier 2007, le Comité mixte peut, à la demande d�
 
 <sup>2.</sup> Les Parties contractantes se consultent régulièrement lors de la préparation de ces normes.
 
-<sup>3.</sup> La catégorie d’émission (EURO) des véhicules lourds (telle que définie par la législation communautaire), si elle n’est pas mentionnée sur le certificat d’immatriculation du véhicule, est vérifiée à partir de la date de première mise en circulation figurant sur ce certificat ou, le cas échéant, à partir d’un document additionnel spécial établi par les autorités compétentes de l’Etat de délivrance.
+<sup>3.</sup> La catégorie d’émission (EURO) des véhicules lourds (telle que définie par la législation communautaire), si elle n’est pas mentionnée sur le certificat d’immatriculation du véhicule, est vérifiée à partir de la date de première mise en circulation figurant sur ce certificat ou, le cas échéant, à partir d’un document additionnel spécial établi par les autorités compétentes de l’État de délivrance.
 
 ###### Art. 45 Observatoire des trafics
 
@@ -578,7 +578,7 @@ Si une Partie contractante constate que l’autre Partie contractante ne respect
 
 ###### Art. 51 Comité mixte
 
-<sup>1.</sup> Il est institué un Comité mixte, dénommé «Comité des transports terrestres Communauté/Suisse», composé de représentants des Parties contractantes, qui est responsable de la gestion et de la bonne application du présent Accord. A cet effet, il formule des recommandations. Il prend des décisions dans les cas prévus à l’accord; l’exécution de ces décisions est effectuée par les Parties contractantes selon leurs règles propres. Le Comité mixte se prononce d’un commun accord.
+<sup>1.</sup> Il est institué un Comité mixte, dénommé «Comité des transports terrestres Communauté/Suisse», composé de représentants des Parties contractantes, qui est responsable de la gestion et de la bonne application du présent Accord. À cet effet, il formule des recommandations. Il prend des décisions dans les cas prévus à l’accord; l’exécution de ces décisions est effectuée par les Parties contractantes selon leurs règles propres. Le Comité mixte se prononce d’un commun accord.
 
 <sup>2.</sup> En particulier, le Comité mixte assure le suivi et l’application des dispositions du présent Accord et notamment des art. 27 § 6, 33, 34, 35, 36, 39, 40, 42, 45, 46, 47 et 54. Il met en œuvre les clauses d’adaptation et de révision visées aux art. 52 et 55.
 
@@ -596,9 +596,9 @@ Si une Partie contractante constate que l’autre Partie contractante ne respect
 
 <sup>1.</sup> Le présent Accord ne préjuge pas le droit de chaque Partie contractante de modifier, sous réserve du respect du principe de la non-discrimination et des dispositions du présent Accord, sa législation interne de façon autonome dans les domaines couverts par le présent Accord.
 
-<sup>2.</sup> Dès qu’une Partie contractante élabore une nouvelle législation dans un domaine couvert par le présent Accord, elle sollicite de manière informelle l’avis d’experts de l’autre Partie contractante. Pendant la période précédant l’adoption formelle de cette nouvelle législation, les Parties contractantes se tiennent informées et engagent des consultations autant que de besoin. A la demande d’une des Parties contractantes, un échange de vues préliminaire a lieu au sein du Comité mixte, en particulier sur les conséquences qu’une telle modification entraîne sur le fonctionnement de l’accord.
+<sup>2.</sup> Dès qu’une Partie contractante élabore une nouvelle législation dans un domaine couvert par le présent Accord, elle sollicite de manière informelle l’avis d’experts de l’autre Partie contractante. Pendant la période précédant l’adoption formelle de cette nouvelle législation, les Parties contractantes se tiennent informées et engagent des consultations autant que de besoin. À la demande d’une des Parties contractantes, un échange de vues préliminaire a lieu au sein du Comité mixte, en particulier sur les conséquences qu’une telle modification entraîne sur le fonctionnement de l’accord.
 
-<sup>3.</sup> Dès l’adoption de la législation modifiée, et au plus tard huit jours après sa publication au Journal officiel des Communautés Européennes ou dans le Recueil officiel des lois fédérales, la Partie contractante concernée notifie à l’autre Partie contractante le texte de ces nouvelles dispositions. A la demande d’une des Parties contractantes, il est procédé à un échange de vues au sein du Comité mixte sur les conséquences de l’amendement quant au fonctionnement du présent Accord au plus tard dans un délai de deux mois après la date de la demande.
+<sup>3.</sup> Dès l’adoption de la législation modifiée, et au plus tard huit jours après sa publication au Journal officiel des Communautés Européennes ou dans le Recueil officiel des lois fédérales, la Partie contractante concernée notifie à l’autre Partie contractante le texte de ces nouvelles dispositions. À la demande d’une des Parties contractantes, il est procédé à un échange de vues au sein du Comité mixte sur les conséquences de l’amendement quant au fonctionnement du présent Accord au plus tard dans un délai de deux mois après la date de la demande.
 
 <sup>4.</sup>
 
@@ -618,7 +618,7 @@ Les représentants, experts et autres agents de Parties contractantes sont tenus
 
 ###### Art. 54 Règlement des différends
 
-Chaque Partie contractante peut soumettre un différend relatif à l’interprétation ou à l’application du présent Accord au Comité mixte. Celui-ci s’efforce de régler le différend. Tous les éléments d’information utiles pour permettre un examen approfondi de la situation en vue de trouver une solution acceptable sont fournis au Comité mixte. A cet effet, le Comité mixte examine toutes les possibilités permettant de maintenir le bon fonctionnement du présent Accord.
+Chaque Partie contractante peut soumettre un différend relatif à l’interprétation ou à l’application du présent Accord au Comité mixte. Celui-ci s’efforce de régler le différend. Tous les éléments d’information utiles pour permettre un examen approfondi de la situation en vue de trouver une solution acceptable sont fournis au Comité mixte. À cet effet, le Comité mixte examine toutes les possibilités permettant de maintenir le bon fonctionnement du présent Accord.
 
 ###### Art. 55 Révision de l’accord
 
@@ -727,7 +727,7 @@ Aux fins du présent Accord:
 
 Règlement (CE) n<sup>o</sup> 1073/2009 du Parlement européen et du Conseil du 21 octobre 2009 établissant des règles communes pour l’accès au marché international des services de transport par autocar et autobus, et modifiant le règlement (CE) n<sup>o</sup> 561/2006 (JO L 300 du 14.11.2009, p. 88), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1).
 
-Aux fins du présent Accord, les dispositions du chap. V du règlement (CE) n<sup>o</sup> 1073/2009 (relatives au cabotage) ne s’appliquent pas.
+Aux fins du présent Accord, les dispositions du chap. V du règlement (CE) n<sup>o</sup> 1073/<br>2009 (relatives au cabotage) ne s’appliquent pas.
 
 Décision 2009/992/UE de la Commission du 17 décembre 2009 concernant les exigences minimales relatives aux données qui doivent figurer dans le registre électronique national des entreprises de transport routier (JO L 339 du 22.12.2009, p. 36).
 
@@ -779,7 +779,7 @@ Directive 2000/30/CE du Parlement européen et du Conseil du 6 juin 2000 relativ
 
 Directive 2005/55/CEE du Parlement européen et du Conseil du 28 septembre 2005 concernant le rapprochement des législations des États membres relatives aux mesures à prendre contre les émissions de gaz polluants et de particules polluantes provenant des moteurs à allumage par compression destinés à la propulsion des véhicules et les émissions de gaz polluants provenant des moteurs à allumage commandé fonctionnant au gaz naturel ou au gaz de pétrole liquéfié et destinés à la propulsion des véhicules (JO L 275 du 20.10.2005, p. 1), modifiée en dernier lieu par la directive 2008/74/CE de la Commission du 18 juillet 2008 (JO L 192 du 19.7.2008, p. 51).
 
-Règlement (CE) n<sup>o</sup> 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement (CE) n<sup>o</sup> 715/2007 et la directive 2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/78/CE (JO L 188 du 18.7.2009, p. 1), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 133/2014 de la Commission du 31 janvier 2014 (JO L 47 du 18.2.2014, p. 1).
+Règlement (CE) n<sup>o</sup> 595/2009 du Parlement européen et du Conseil du 18 juin 2009 relatif à la réception des véhicules à moteur et des moteurs au regard des émissions des véhicules utilitaires lourds (Euro VI) et à l’accès aux informations sur la réparation et l’entretien des véhicules, et modifiant le règlement (CE) n<sup>o</sup> 715/2007 et la directive 2007/46/CE, et abrogeant les directives 80/1269/CEE, 2005/55/CE et 2005/<br>78/CE (JO L 188 du 18.7.2009, p. 1), modifié en dernier lieu par le règlement (UE) n<sup>o</sup> 133/2014 de la Commission du 31 janvier 2014 (JO L 47 du 18.2.2014, p. 1).
 
 Règlement (CE) n<sup>o</sup> 661/2009 du Parlement européen et du Conseil du 13 juillet 2009 concernant les prescriptions pour l’homologation relatives à la sécurité générale des véhicules à moteur, de leurs remorques et des systèmes, composants et entités techniques distinctes qui leur sont destinés (JO L 200 du 31.7.2009, p. 1), modifié en dernier lieu par le règlement (UE) 2016/1004 de la Commission du 22 juin 2016 (JO L 165 du 23.6.2016, p. 1).
 
@@ -799,7 +799,7 @@ Aux fins du présent Accord, les dérogations suivantes à la directive 2008/68/
 
 1. Transport routier
 
-Dérogations pour la Suisse fondées sur l’art. 6, par. 2, point a), de la directive 2008/68/CE:
+Dérogations pour la Suisse fondées sur l’art. 6, par. 2, point a), de la directive 2008/<br>68/CE:
 
 RO-a-CH-1
 
@@ -959,70 +959,59 @@ Règlement (UE) n<sup>o</sup> 1169/2010 de la Commission du 10 décembre 2010 re
 
 Règlement (UE) n<sup>o</sup> 201/2011 du 1<sup>er</sup> mars 2011 relatif au modèle de déclaration de conformité avec un type autorisé de véhicule ferroviaire (JO L 57 du 2.3.2011, p. 8).
 
-Décision 2011/275/UE de la Commission du 26 avril 2011 concernant une spécification technique d’interopérabilité relative au sous-système «infrastructure» du système ferroviaire transeuropéen conventionnel (JO L 126 du 14.5.2011, p. 53), modifiée par la décision 2012/464/UE de la Commission du 23 juillet 2012 (JO L 217 du 14.8.2012, p. 20).
-
 Règlement (UE) n<sup>o</sup> 445/2011 de la Commission du 10 mai 2011 concernant un système de certification des entités chargées de l’entretien des wagons de fret et modifiant le règlement (CE) n<sup>o</sup> 653/2007 (JO L 122 du 11.5.2011, p. 22).
 
 Règlement (UE) n<sup>o</sup> 454/2011 de la Commission du 5 mai 2011 relatif à la spécification technique d’interopérabilité concernant le sous-système «Applications télématiques au service des voyageurs» du système ferroviaire transeuropéen (JO L 123 du 12.5.2011, p. 11), modifié en dernier lieu par le règlement d’exécution (UE) 2019/775 de la Commission du 16 mai 2019 (JO L 139 I du 27.05.2019, p. 103).
 
-Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés (JO L 264 du 8.10.2011, p. 32).
+Décision d’exécution 2011/665/UE de la Commission du 4 octobre 2011 relative au registre européen des types de véhicules ferroviaires autorisés (JO L 264 du 8.10.2011, p. 32), modifiée par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
 
 Décision 2011/765/UE de la Commission du 22 novembre 2011 concernant les critères de reconnaissance des centres de formation dispensant des formations de conducteur de train, les critères de reconnaissance des examinateurs chargés d’évaluer les conducteurs de train et les critères relatifs à l’organisation des examens conformément à la directive 2007/59/CE du Parlement européen et du Conseil (JO L 314 du 29.11.2011, p. 36).
 
-Décision 2012/88/UE de la Commission du 25 janvier 2012 relative à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande et signalisation» du système ferroviaire transeuropéen (JO L 51 du 23.2.2012, p. 1), modifiée en dernier lieu par la décision (UE) 2015/14 de la Commission du 5 janvier 2015 (JO L 3 du 7.1.2015, p. 44).
-
-Décision 2012/757/UE de la Commission du 14 novembre 2012 concernant la spécification technique d’interopérabilité relative au sous-système «Exploitation et gestion du trafic» du système ferroviaire de l’Union européenne et modifiant la décision 2007/756/CE (JO L 345 du 15.12.2012, p. 1), modifiée par la décision 2013/710/UE de la Commission du 2 décembre 2013 (JO L 323 du 4.12.2013, p. 35); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
-
-- – CH-TSI OPE-001: Processus d’exploitation ferroviaire: enregistrement de la communication orale (ETF-GI) (règle potentiellement non compatible avec la décision 2012/757/UE, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI OPE-002: Processus d’exploitation ferroviaire: méthode de communication (règle potentiellement non compatible avec la décision 2012/757/UE, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI OPE-003: Processus d’exploitation ferroviaire: langue «opérationnelle» (règle potentiellement non compatible avec la décision 2012/757/UE, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI OPE-004: Processus d’exploitation ferroviaire: appel d’urgence (règle potentiellement non compatible avec la décision 2012/757/UE, la règle est à réexaminer avant le 31 décembre 2020).
-
 Règlement (UE) n<sup>o</sup> 1078/2012 de la Commission du 16 novembre 2012 concernant une méthode de sécurité commune aux fins du contrôle que doivent exercer les entreprises ferroviaires et les gestionnaires d’infrastructure après l’obtention d’un certificat de sécurité ou d’un agrément de sécurité, ainsi que les entités chargées de l’entretien (JO L 320 du 17.11.2012, p. 8).
 
-Règlement (UE) n<sup>o</sup> 321/2013 de la Commission du 13 mars 2013 relatif à la spécification technique d’interopérabilité concernant le sous-système «matériel roulant – wagons pour le fret» du système ferroviaire dans l’Union européenne et abrogeant la décision 2006/861/CE (JO L 104 du 12.4.2013, p. 1), modifié en dernier lieu par le règlement (UE) 2015/924 de la Commission du 8 juin 2015 (JO L 150 du 17.06.2015, p. 10).
+Règlement (UE) n<sup>o</sup> 321/2013 de la Commission du 13 mars 2013 relatif à la spécification technique d’interopérabilité concernant le sous-système «matériel roulant – wagons pour le fret» du système ferroviaire dans l’Union européenne et abrogeant la décision 2006/861/CE (JO L 104 du 12.4.2013, p. 1), modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
 
 Règlement d’exécution (UE) n<sup>o</sup> 402/2013 de la Commission du 30 avril 2013 concernant la méthode de sécurité commune relative à l’évaluation et à l’appréciation des risques et abrogeant le règlement (CE) n<sup>o</sup> 352/2009 (JO L 121 du 3.5.2013, p. 8), modifié par le règlement d’exécution (UE) 2015/1136 de la Commission du 13 juillet 2015 (JO L 185 du 14.7.2015, p. 6).
 
-Décision d’exécution 2014/880/UE de la Commission du 26 novembre 2014 relative aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2011/633/UE (JO L 356 du 12.12.2014, p. 489).
+Règlement (UE) n<sup>o</sup> 1299/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «Infrastructure» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 1), modifié par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
 
-Règlement (UE) n<sup>o</sup> 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite (JO L 356 du 12.12.2014, p. 110); modifié en dernier lieu par le règlement d’exécution (UE) 2019/772 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 1).
+Règlement (UE) n<sup>o</sup> 1300/2014 de la Commission du 18 novembre 2014 sur les spécifications techniques d’interopérabilité relatives à l’accessibilité du système ferroviaire de l’Union pour les personnes handicapées et les personnes à mobilité réduite (JO L 356 du 12.12.2014, p. 110); modifié par le règlement d’exécution (UE) 2019/772 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 1); la règle nationale suivante visée à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’applique en Suisse:
 
-Règlement (UE) n<sup>o</sup> 1301/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «énergie» du système ferroviaire de l’Union (JO L 356 du 12.12.2014, p. 179); modifié en dernier lieu par le règlement d’exécution (UE) 2018/868 de la Commission du 13 juin 2018 (JO L 149 du 14.6.2018, p. 16).
+- – CH-TSI PRM-001 (version 2.0 de novembre 2020): Accès autonome aux trains (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1300/<br> 2014, la règle est à réexaminer avant le 30 juin 2021).
 
-Règlement (UE) n<sup>o</sup> 1302/2014 de la Commission du 18 novembre 2014 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» – «Locomotives et matériel roulant destiné au transport de passagers» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 228); modifié en dernier lieu par le règlement d’exécution (UE) 2018/868 de la Commission du 13 juin 2018 (JO L 149 du 14.6.2018, p. 16); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+Règlement (UE) n<sup>o</sup> 1301/2014 de la Commission du 18 novembre 2014 concernant les spécifications techniques d’interopérabilité relatives au sous-système «énergie» du système ferroviaire de l’Union (JO L 356 du 12.12.2014, p. 179); modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
 
-- – CH-TSI LOC&PAS-001: Largeur de l’archet du pantographe;
-- – CH-TSI LOC&PAS-002: Diagonale étroite / attestations de conduite sur aiguillages;
-- – CH-TSI LOC&PAS-003: Petits rayons r < 250 m;
-- – CH-TSI LOC&PAS-004: Force de ripage;
-- – CH-TSI LOC&PAS 005: Insuffisance de dévers;
-- – CH-TSI LOC&PAS-006: Homologation de véhicules pendulaires successeurs de la série N;
-- – CH-TSI LOC&PAS-007: Dispositif de graissage de boudin;
-- – CH-TSI LOC&PAS-009: Emissions de gaz d’échappement des véhicules à moteur thermique (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-010: Signal optique d’avertissement en tête des trains: 3 x rouge;
-- – CH-TSI LOC&PAS-011: Limitation de la prestation de traction;
-- – CH-TSI LOC&PAS-012: Admittance;
-- – CH-TSI LOC&PAS 013: Interaction pantographe / ligne de contact;
-- – CH-TSI LOC&PAS-014: Compatibilité avec les équipements de contrôle de l’état libre de la voie;
-- – CH-TSI LOC&PAS-017: Profil d’espace libre;
-- – CH-TSI LOC&PAS-018: Rayon de courbure minimal;
-- – CH-TSI LOC&PAS-019: Signal «non leading input» pour le véhicule de tête (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-020: Signal «sleeping input» en conduite multiple (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-022: Réinitialisation du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-025: Sécurisation du dispositif de déconnexion de l’équipement ETCS embarqué (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-026: Interdiction de SIGNUM/ZUB sur les véhicules équipés de l’ERTMS/ETCS Baseline 3;
-- – CH-TSI LOC&PAS-027: Radiocommande manuelle lors des manœuvres (mode d’exploitation «shunting») (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-028: Profil d’espace libre, portes;
-- – CH-TSI LOC&PAS-029: Sécurité au déraillement Y/Q;
-- – CH-TSI LOC&PAS-030: Utilisation de systèmes de freinage n’agissant pas sur l’adhérence;
-- – CH-TSI LOC&PAS-031: Coupure de la traction en toute sécurité (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-035: Puissance suffisante du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI LOC&PAS-037: Frein de service (service brake) ETCS (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 31 décembre 2020).
+Règlement (UE) n<sup>o</sup> 1302/2014 de la Commission du 18 novembre 2014 concernant une spécification technique d’interopérabilité relative au sous-système «matériel roulant» – «Locomotives et matériel roulant destiné au transport de passagers» du système ferroviaire dans l’Union européenne (JO L 356 du 12.12.2014, p. 228); modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-Règlement (UE) n<sup>o</sup> 1303/2014 de la Commission du 18 novembre 2014 concernant la spécification technique d’interopérabilité relative à la sécurité dans les tunnels ferroviaires du système ferroviaire de l’Union européenne (JO L 356 du 12.12.2014, p. 394).
+- – CH-TSI LOC&PAS-001 (version 1.0 de juin 2015): Largeur de l’archet du pantographe;
+- – CH-TSI LOC&PAS-002 (version 1.0 de juillet 2016): Diagonale étroite / attestations de conduite sur aiguillages (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-003 (version 1.0 de juillet 2016): Petits rayons r < 250 m (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-004 (version 1.0 de juillet 2016): Force de ripage (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS 005 (version 1.0 de juillet 2016): Insuffisance de dévers (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/<br> 2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-006 (version 1.0 de juillet 2016): Homologation de véhicules pendulaires selon catégorie N (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-007 (version 1.0 de juin 2015): Dispositif de graissage de boudin (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-009 (version 1.0 de juin 2015): Émissions de gaz d’échappement des véhicules à moteur thermique (règle potentiellement non compatible avec le règlement (EU) 2016/1628, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-011 (version 1.0 de juillet 2016): Limitation de la prestation de traction (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-012 (version 1.0 de juillet 2016): Admittance;
+- – CH-TSI LOC&PAS 013 (version 1.0 de juillet 2016): Interaction pantographe / ligne de contact;
+- – CH-TSI LOC&PAS-014 (version 1.0 de juillet 2016): Compatibilité avec les équipements de contrôle de l’état libre de la voie (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-017 (version 1.0 de juillet 2016): Profil d’espace libre (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-019 (version 2.0 de juin 2019): Signal «non leading input» pour le véhicule de tête (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-020 (version 2.0 de juin 2019): Signal «sleeping input» en conduite multiple (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-022 (version 2.1 de novembre 2020): Réinitialisation du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-025 (version 2.0 de juin 2019): Sécurisation du dispositif de déconnexion de l’équipement ETCS embarqué (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-026 (version 2.0 de juin 2019): Interdiction de SIGNUM/<br> ZUB sur les véhicules équipés de l’ERTMS/ETCS Baseline 3;
+- – CH-TSI LOC&PAS-027 (version 2.0 de juin 2019): Radiocommande manuelle lors des manœuvres (mode d’exploitation «shunting») (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-028 (version 1.0 de juillet 2016): Profil d’espace libre, portes (règle potentiellement non compatible avec le règlement (UE) n° 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-030 (version 1.0 de juillet 2016): Utilisation de systèmes de freinage n’agissant pas sur l’adhérence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-031 (version 2.1 de novembre 2020): Coupure de la traction en toute sécurité (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-035 (version 2.1 de novembre 2020): Puissance suffisante du freinage d’urgence (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI LOC&PAS-036 (version 2.0 de juin 2019): Véhicules dotés d’un pupitre de commande pour les deux sens de marche (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021)
+- – CH-TSI LOC&PAS-037: (version 1.0 de juin 2019): Frein de service (service brake) ETCS (règle potentiellement non compatible avec le règlement (UE) n<sup>o</sup> 1302/2014, la règle est à réexaminer avant le 30 juin 2021).
 
-Règlement (UE) n<sup>o</sup> 1304/2014 de la Commission du 26 novembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Matériel roulant – bruit», modifiant la décision 2008/232/CE et abrogeant la décision 2011/229/UE (JO L 356 du 12.12.2014, p. 421).
+Règlement (UE) n<sup>o</sup> 1303/2014 de la Commission du 18 novembre 2014 concernant la spécification technique d’interopérabilité relative à la sécurité dans les tunnels ferroviaires du système ferroviaire de l’Union européenne (JO L 356 du 12.12.2014, p. 394), modifié en dernier lieu par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108).
+
+Règlement (UE) n<sup>o</sup> 1304/2014 de la Commission du 26 novembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Matériel roulant – bruit», modifiant la décision 2008/232/CE et abrogeant la décision 2011/229/<br>UE (JO L 356 du 12.12.2014, p. 421).
 
 Règlement (UE) n<sup>o</sup> 1305/2014 de la Commission du 11 décembre 2014 relatif à la spécification technique d’interopérabilité concernant le sous-système «Applications télématiques au service du fret» du système ferroviaire de l’Union européenne et abrogeant le règlement (CE) n<sup>o</sup> 62/2006 (JO L 356 du 12.12.2014, p. 438), modifié en dernier lieu par le règlement d’exécution (UE) 2019/778 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 356).
 
@@ -1034,30 +1023,32 @@ Directive (UE) 2016/797 du Parlement européen et du Conseil du 11 mai 2016 rela
 
 Directive (UE) 2016/798 du Parlement européen et du Conseil du 11 mai 2016 relative à la sécurité ferroviaire (JO L 138 du 26.5.2016, p. 102); seules les dispositions suivantes s’appliquent en Suisse: art. 9, 10 (sans par. 7), 13, 14 et 17, ainsi que l’annexe III.
 
-Règlement (UE) 2016/919 de la Commission du 27 mai 2016 relatif à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande et signalisation» du système ferroviaire dans l’Union européenne (JO L 158 du 15.6.2016, p. 1); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+Règlement (UE) 2016/919 de la Commission du 27 mai 2016 relatif à la spécification technique d’interopérabilité concernant les sous-systèmes «contrôle-commande et signalisation» du système ferroviaire dans l’Union européenne (JO L 158 du 15.6.2016, p. 1), modifié par le règlement d’exécution (UE) 2019/776 de la Commission du 16 mai 2019 (JO L 139 I du 27.5.2019, p. 108); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
 
-- – CH-TSI CCS-003: Activation / désactivation de la transmission du paquet 44 aux systèmes ZUB / SIGNUM;
-- – CH-TSI CCS-005: Certificat Quality of Service pour la transmission de données GSM-R (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-006: Perte du signal «non leading permitted» en mode d’exploitation «Non Leading» (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-007: Règle sur les courbes de freinage pour ERTMS/ETCS Baseline 2;
-- – CH-TSI CCS-008: Implémentation minimale des Change Requests (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-011: Fonction Euroloop;
-- – CH-TSI CCS-015: Gestion simultanée de deux canaux de données GSM-R;
-- – CH-TSI CCS-016: Utilisation de paramètres et de fonctions spécifiques au pays (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-018: Interdiction des Levels STM/NTC pour ZUB/SIGNUM;
-- – CH-TSI CCS-019: Reprise et affichage automatiques des données du train (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-022: Marche arrière en mode d’exploitation «Unfitted»;
-- – CH-TSI CCS-023: Affichage des messages texte;
-- – CH-TSI CCS-024: Données de train: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-026: Monitoring en ligne de l’équipement de voie à partir du véhicule;
-- – CH-TSI CCS-032: Saisie du numéro de train unique pour l’équipement ETCS embarqué et la radio cabine GSM-R (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-033: Fonctionnalités GSM-R Voice (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-034: Mode d’exploitation «Non Leading»;
-- – CH-TSI CCS-035: Textes à afficher sur le DMI (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-TSI CCS-038: Message signalant un élargissement important de l’intervalle de confiance en odométrie (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 31 décembre 2020);
-- – CH-CSM-RA-001: Concept de dossier de sécurité pour l’obtention de l’homologation ETCS en Suisse;
-- – CH-CSM-RA-002: Exigences pour les vitesses supérieures à 200 km/h;
-- – CH-CSM-RA-003: Qualité des données du train.
+- – CH-TSI CCS-003 (version 2.0 de juin 2019): Activation / désactivation de la transmission du paquet 44 aux systèmes ZUB / SIGNUM;
+- – CH-TSI CCS-005 (version 2.0 de juin 2019): Certificat Quality of Service pour la transmission de données GSM-R (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-006 (version 2.1 de novembre 2020): Perte du signal «non leading permitted» en mode d’exploitation «Non Leading» (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-007 (version 3.0 de novembre 2020): Règle sur les courbes de freinage pour ERTMS/ETCS Baseline 2;
+- – CH-TSI CCS-008 (version 3.0 de novembre 2020): Implémentation minimale des Change Requests (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-011 (version 2.0 de juin 2019): Fonction Euroloop;
+- – CH-TSI CCS-015 (version 2.0 de juin 2019): Gestion simultanée de deux canaux de données GSM-R;
+- – CH-TSI CCS-016 (version 3.0 de novembre 2020): Utilisation de paramètres et de fonctions spécifiques au pays (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-018 (version 2.0 de juin 2019): Interdiction des Levels STM/NTC pour ZUB/SIGNUM;
+- – CH-TSI CCS-019 (version 3.0 de novembre 2020): Reprise et affichage automatiques des données du train (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-022 (version 2.0 de juin 2019): Marche arrière en mode d’exploitation «Unfitted»;
+- – CH-TSI CCS-023 (version 2.0 de juin 2019): Affichage des messages texte;
+- – CH-TSI CCS-024 (version 2.0 de juin 2019): Données de train: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN;
+- – CH-TSI CCS-026 (version 2.1 de novembre 2020): Monitoring en ligne de l’équipement de voie à partir du véhicule (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-032 (version 2.1 de novembre 2020): Saisie du numéro de train unique pour l’équipement ETCS embarqué et la radio cabine GSM-R (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-033 (version 1.1 de novembre 2020): Fonctionnalités GSM-R Voice (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-034 (version 1.0 de juin 2019): Mode d’exploitation «Non Leading»;
+- – CH-TSI CCS-035 (version 1.0 de juin 2019): Textes à afficher sur le DMI (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-036 (version 2.0 de novembre 2020): Immunité du GSM-R aux perturbations (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-037 (version 1.1 de novembre 2020): SIL2 DMI (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-TSI CCS-038 (version 1.1 de novembre 2020): Message signalant un élargissement important de l’intervalle de confiance en odométrie (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-CSM-RA-001 001 (version 1.0 de juin 2019): Concept de dossier de sécurité pour l’obtention de l’homologation ETCS en Suisse (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-CSM-RA-002 (version 1.0 de juin 2019): Exigences pour les vitesses supérieures à 200 km/h (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021);
+- – CH-CSM-RA-003 (version 1.0 de juin 2019): Qualité des données du train (règle potentiellement non compatible avec le règlement (UE) 2016/919, la règle est à réexaminer avant le 30 juin 2021).
 
 Règlement d’exécution (UE) 2018/545 de la Commission du 4 avril 2018 établissant les modalités pratiques du processus d’autorisation des véhicules ferroviaires et d’autorisation par type de véhicule ferroviaire conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil (JO L 90 du 6.4.2018, p. 66).
 
@@ -1068,6 +1059,14 @@ Règlement délégué (UE) 2018/762 de la Commission du 8 mars 2018 établissant
 Règlement d’exécution (UE) 2018/763 de la Commission du 9 avril 2018 établissant les modalités pratiques de la délivrance des certificats de sécurité uniques aux entreprises ferroviaires en application de la directive (UE) 2016/798 du Parlement européen et du Conseil, et abrogeant le règlement (CE) n<sup>o</sup> 653/2007 de la Commission (JO L 129 du 25.5.2018, p. 49).
 
 Règlement d’exécution (UE) 2019/250 de la Commission du 12 février 2019 sur les modèles de déclarations «CE» et de certificats pour les constituants d’interopérabilité et sous-systèmes ferroviaires, sur le modèle de déclaration de conformité à un type autorisé de véhicule ferroviaire et sur les procédures de vérification «CE» des sous-systèmes conformément à la directive (UE) 2016/797 du Parlement européen et du Conseil, et abrogeant le règlement (UE) n<sup>o</sup> 201/2011 de la Commission (JO L 42 du 13.2.2019, p. 9).
+
+Règlement d’exécution (UE) 2019/773 de la Commission du 16 mai 2019 concernant la spécification technique d’interopérabilité relative au sous-système «Exploitation et gestion du trafic» du système ferroviaire au sein de l’Union européenne et abrogeant la décision 2012/757/UE (JO L 139 I du 27.5.2019, p. 5); les règles nationales suivantes visées à l’art. 6 de la décision n<sup>o</sup> 2/2019 du Comité mixte s’appliquent en Suisse:
+
+- – CH-TSI OPE-006 (version 1.0 de juillet 2020): Processus d’exploitation ferroviaire: concepts de communication;
+- – CH-TSI OPE-007 (version 1.0 de juillet 2020): Processus d’exploitation ferroviaire, sans base dans la STI OPE;
+- – CH-TSI OPE-008 (version 1.0 de juillet 2020): Règlements qui concernent exclusivement les GI ou qui concernent exclusivement les ETF.
+
+Règlement d’exécution (UE) 2019/777 de la Commission du 16 mai 2019 relatif aux spécifications communes du registre de l’infrastructure ferroviaire et abrogeant la décision d’exécution 2014/880/UE (JO L 139 I du 27.5.2019, p. 312).
 
 Recommandation (UE) 2019/780 de la Commission du 16 mai 2019 sur les modalités pratiques de la délivrance d’agréments de sécurité aux gestionnaires de l’infrastructure (JO L 139 I du 27.5.2019, p. 390).
 
@@ -1102,12 +1101,12 @@ Annexe 3
 
 (Première page de la licence)
 
-(Texte libellé dans la, les ou une des langues officielles de l’Etat membre qui délivre la licence)
+(Texte libellé dans la, les ou une des langues officielles de l’État membre qui délivre la licence)
 
-| Signe distinctif de l’Etat membre[^15] qui délivre la licence |  | Dénomination de l’autorité ou de l’organisme compétent |
+| Signe distinctif de l’État membre[^15] qui délivre la licence |  | Dénomination de l’autorité ou de l’organisme compétent |
 |---|---|---|
 
-**Licence n° …<br>****ou<br>****copie certifiée conforme n° …**
+**Licence n° ...<br>****ou<br>****copie certifiée conforme n° ...**
 
 pour le transport international de marchandises par route pour compte d’autrui
 
@@ -1129,7 +1128,7 @@ La présente licence autorise[^16]………………………………...……�
 
 (Seconde page de la licence)
 
-(Texte libellé dans la, les ou une des langues officielles de l’Etat membre qui délivre la licence)
+(Texte libellé dans la, les ou une des langues officielles de l’État membre qui délivre la licence)
 
 **Dispositions générales**
 
@@ -1137,28 +1136,28 @@ La présente licence est délivrée en vertu du règlement (CE) n° 1072/2009.
 
 Elle autorise son titulaire à effectuer, sur toutes les relations de trafic, pour les trajets effectués sur le territoire de la Communauté et, le cas échéant, dans les conditions qu’elle fixe, des transports internationaux de marchandises par route pour compte d’autrui:
 
-- – dont le point de départ et le point d’arrivée se trouvent dans deux Etats membres différents, avec ou sans transit par un ou plusieurs Etats membres ou pays tiers,
-- – au départ d’un Etat membre et à destination d’un pays tiers et vice versa, avec ou sans transit par un ou plusieurs Etats membres ou pays tiers,
-- – entre pays tiers traversant en transit le territoire d’un ou plusieurs Etats membres,
+- – dont le point de départ et le point d’arrivée se trouvent dans deux États membres différents, avec ou sans transit par un ou plusieurs États membres ou pays tiers,
+- – au départ d’un État membre et à destination d’un pays tiers et vice versa, avec ou sans transit par un ou plusieurs États membres ou pays tiers,
+- – entre pays tiers traversant en transit le territoire d’un ou plusieurs États membres,
 
 ainsi que les déplacements à vide en relation avec ces transports.
 
-Dans le cas d’un transport au départ d’un Etat membre et à destination d’un pays tiers et vice versa, la présente licence est valable pour le trajet effectué sur le territoire de la Communauté. Elle n’est valable dans l’Etat membre de chargement ou de déchargement qu’après la conclusion de l’accord nécessaire entre la Communauté et le pays tiers en question conformément au règlement (CE) n° 1072/2009.
+Dans le cas d’un transport au départ d’un État membre et à destination d’un pays tiers et vice versa, la présente licence est valable pour le trajet effectué sur le territoire de la Communauté. Elle n’est valable dans l’État membre de chargement ou de déchargement qu’après la conclusion de l’accord nécessaire entre la Communauté et le pays tiers en question conformément au règlement (CE) n° 1072/2009.
 
 Elle est personnelle et ne peut être transférée à un tiers.
 
-Elle peut être retirée par l’autorité compétente de l’Etat membre qui l’a délivrée lorsque le titulaire a notamment:
+Elle peut être retirée par l’autorité compétente de l’État membre qui l’a délivrée lorsque le titulaire a notamment:
 
 - – omis de respecter toutes les conditions auxquelles l’utilisation de la licence était soumise,
 - – fourni des informations inexactes au sujet de données qui étaient nécessaires pour la délivrance ou le renouvellement de la licence.
 
 L’original de la licence doit être conservé par l’entreprise de transport.
 
-Une copie certifiée conforme de la licence doit être conservée à bord du véhicule [^18](<sup>4</sup>). Elle doit, dans le cas d’un ensemble de véhicules couplés, accompagner le véhicule à moteur. Elle couvre l’ensemble des véhicules couplés même si la remorque ou la semi-remorque ne sont pas immatriculées ou admises à la circulation au nom du titulaire de la licence ou qu’elles sont immatriculées ou admises à la circulation dans un autre Etat.
+Une copie certifiée conforme de la licence doit être conservée à bord du véhicule [^18](<sup>4</sup>). Elle doit, dans le cas d’un ensemble de véhicules couplés, accompagner le véhicule à moteur. Elle couvre l’ensemble des véhicules couplés même si la remorque ou la semi-remorque ne sont pas immatriculées ou admises à la circulation au nom du titulaire de la licence ou qu’elles sont immatriculées ou admises à la circulation dans un autre État.
 
 La licence doit être présentée sur réquisition des agents chargés du contrôle.
 
-Le titulaire est tenu de respecter sur le territoire de chaque Etat membre les dispositions législatives, réglementaires et administratives en vigueur dans cet Etat, notamment en matière de transport et de circulation.
+Le titulaire est tenu de respecter sur le territoire de chaque État membre les dispositions législatives, réglementaires et administratives en vigueur dans cet État, notamment en matière de transport et de circulation.
 
 Annexe 4
 
@@ -1183,12 +1182,12 @@ Annexe 4
 
 Annexe 5
 
-# Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus par la Suisse avec les différents Etats membres de la Communauté relatives au transport de marchandises en trafic triangulaire
+# Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus par la Suisse avec les différents États membres de la Communauté relatives au transport de marchandises en trafic triangulaire
 
 | Pays | Accord signé le | Entrée en vigueur le | Conditions |
 |---|---|---|---|
 | Allemagne | 17.12.1953[^20] | 1.2.1954 | *art. 7* selon le droit national: trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
-| Autriche | 22.10.1958[^21] | 4.4.1959 | *art. 8* Les entrepreneurs ayant le droit d’effectuer des transports de marchandises sont autorisés à transporter, au moyen de véhicules immatriculés dans l’un des Etats contractants:a. Des marchandises à destination ou en provenance d’un des Etats. Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
+| Autriche | 22.10.1958[^21] | 4.4.1959 | *art. 8* Les entrepreneurs ayant le droit d’effectuer des transports de marchandises sont autorisés à transporter, au moyen de véhicules immatriculés dans l’un des États contractants:a. Des marchandises à destination ou en provenance d’un des États. Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
 | Belgique | 25.2.1975[^22] | 24.7.1975 | *art. 4, ch. 1, let. b* Trafic triangulaire proprement dit autorisé; trafic triangulaire improprement dit interdit. |
 | Danemark | 27.8.1981[^23] | 25.3.1982 | *art. 4, ch. 2* Les transports au départ d’un pays tiers à destination de l’autre Partie contractante ou au départ de l’autre Partie contractante à destination d’un pays tiers sont soumis à autorisation délivrée au cas par cas par l’autre Partie contractante. |
 | Espagne | 23.1.1963[^24] | 21.8.1963 | *Protocole du 29 octobre 1971* Transport triangulaire proprement dit admis; transport triangulaire improprement dit interdit. |
@@ -1264,7 +1263,7 @@ Aux fins du présent Accord, les définitions figurant ci-après s’appliquent:
 - L’organisation de services parallèles ou temporaires comparables aux services réguliers existants et captant la même clientèle que ces derniers est soumise à autorisation selon la procédure établie à la section I.
 - 2.2. Les services visés au présent point 2 ne perdent pas le caractère de services occasionnels par le fait qu’ils sont effectués avec une certaine fréquence.
 - 2.3. Les services occasionnels peuvent être exploités par un groupe de transporteurs agissant pour compte du même donneur d’ordre.
-- Les noms de ces transporteurs ainsi que, le cas échéant, les points de correspondance en cours de route sont communiqués aux autorités compétentes des Etats membres de l’Union européenne concernés et de la Suisse, selon les modalités à déterminer par le Comité mixte.
+- Les noms de ces transporteurs ainsi que, le cas échéant, les points de correspondance en cours de route sont communiqués aux autorités compétentes des États membres de l’Union européenne concernés et de la Suisse, selon les modalités à déterminer par le Comité mixte.
 - 3. *Transport pour compte propre*
 -
   Les transports pour compte propre sont les transports effectués, à des fins non lucratives et non commerciales, par une personne physique ou morale, lorsque:
@@ -1312,9 +1311,9 @@ Dans ce cas, le transporteur doit assurer que les documents suivants se trouvent
 
 ###### Art. 4 Procédure d’autorisation
 
-<sup>1.</sup> L’autorisation est délivrée en accord avec les autorités compétentes des Parties contractantes sur le territoire desquelles des voyageurs sont pris en charge ou déposés. L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des Etats membres de l’Union européenne dont le territoire est traversé sans prise en charge ni dépose de voyageurs – en même temps que son appréciation, une copie de la demande et de tous autres documents utiles.
+<sup>1.</sup> L’autorisation est délivrée en accord avec les autorités compétentes des Parties contractantes sur le territoire desquelles des voyageurs sont pris en charge ou déposés. L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des États membres de l’Union européenne dont le territoire est traversé sans prise en charge ni dépose de voyageurs – en même temps que son appréciation, une copie de la demande et de tous autres documents utiles.
 
-<sup>2.</sup> Les autorités compétentes de la Suisse et des Etats membres de l’Union européenne dont l’accord a été demandé font connaître leur décision à l’autorité délivrante dans un délai de deux mois. Ce délai est calculé à partir de la date de réception de la demande d’accord qui figure dans l’accusé de réception. Si l’autorité délivrante n’a pas reçu de réponse dans ce délai, les autorités consultées sont réputées avoir donné leur accord et l’autorité délivrante accorde l’autorisation. Si la décision reçue des autorités compétentes des Parties contractantes dont l’accord a été demandé est négative, elle est dûment motivée.
+<sup>2.</sup> Les autorités compétentes de la Suisse et des États membres de l’Union européenne dont l’accord a été demandé font connaître leur décision à l’autorité délivrante dans un délai de deux mois. Ce délai est calculé à partir de la date de réception de la demande d’accord qui figure dans l’accusé de réception. Si l’autorité délivrante n’a pas reçu de réponse dans ce délai, les autorités consultées sont réputées avoir donné leur accord et l’autorité délivrante accorde l’autorisation. Si la décision reçue des autorités compétentes des Parties contractantes dont l’accord a été demandé est négative, elle est dûment motivée.
 
 <sup>3.</sup> Sous réserve des par. 7 et 8, l’autorité délivrante prend une décision dans un délai de quatre mois à compter de la date d’introduction de la demande par le transporteur.
 
@@ -1334,7 +1333,7 @@ L’autorisation est accordée à moins que:
 
 <sup>6.</sup> Si la procédure de formation de l’accord visé au par. 1 n’aboutit pas, le Comité mixte peut être saisi.
 
-<sup>7.</sup> Le Comité mixte, prend, dans les meilleurs délais, une décision qui prend effet dans un délai de trente jours après notification à la Suisse et aux Etats membres de l’Union européenne intéressés.
+<sup>7.</sup> Le Comité mixte, prend, dans les meilleurs délais, une décision qui prend effet dans un délai de trente jours après notification à la Suisse et aux États membres de l’Union européenne intéressés.
 
 <sup>8.</sup> Une fois accomplie la procédure prévue au présent article, l’autorité délivrante en informe toutes les autorités visées au par. 1 et leur envoie, les cas échéant, une copie de l’autorisation.
 
@@ -1358,7 +1357,7 @@ La procédure à suivre en matière de caducité de l’autorisation est conform
 
 <sup>2.</sup> Le transporteur est tenu de publier l’itinéraire du service, les arrêts, les horaires, les tarifs et les autres conditions d’exploitation, de façon à ce que ces informations soient facilement accessibles à tous les usagers.
 
-<sup>3.</sup> La Suisse et les Etats membres de l’Union européenne concernés ont la faculté d’apporter, d’un commun accord et en accord avec le titulaire de l’autorisation, des modifications aux conditions d’exploitation d’un service régulier.
+<sup>3.</sup> La Suisse et les États membres de l’Union européenne concernés ont la faculté d’apporter, d’un commun accord et en accord avec le titulaire de l’autorisation, des modifications aux conditions d’exploitation d’un service régulier.
 
 ## Section II: Services occasionnels et autres services exemptés d’autorisation
 
@@ -1368,7 +1367,7 @@ La procédure à suivre en matière de caducité de l’autorisation est conform
 
 <sup>2.</sup> Les transporteurs effectuant des services occasionnels doivent remplir la feuille de route avant chaque voyage.
 
-<sup>3.</sup> Les carnets de feuilles de route sont délivrés par les autorités compétentes de la Suisse et de l’Etat membre de l’Union européenne dans lequel le transporteur est établi ou par des organismes désignés par elles.
+<sup>3.</sup> Les carnets de feuilles de route sont délivrés par les autorités compétentes de la Suisse et de l’État membre de l’Union européenne dans lequel le transporteur est établi ou par des organismes désignés par elles.
 
 <sup>4.</sup> Le modèle du document de contrôle ainsi que les modalités de son utilisation sont déterminés par le règlement (UE) n° 361/2014.
 
@@ -1376,7 +1375,7 @@ La procédure à suivre en matière de caducité de l’autorisation est conform
 
 ###### Art. 9 Attestation
 
-L’attestation prévue à l’art. 18, par. 6 de l’accord est délivrée par l’autorité compétente de la Suisse ou de l’Etat membre de l’Union européenne où le véhicule est immatriculé.
+L’attestation prévue à l’art. 18, par. 6 de l’accord est délivrée par l’autorité compétente de la Suisse ou de l’État membre de l’Union européenne où le véhicule est immatriculé.
 
 Elle est conforme au modèle fixé par le règlement (UE) n° 361/2014.
 
@@ -1410,7 +1409,7 @@ Dans le cas d’un transport pour compte propre, l’attestation (ou une copie c
 
 Les autorités compétentes de la Partie contractante d’établissement du transporteur retirent la licence communautaire pour les transporteurs de l’Union européenne ou la licence similaire suisse pour les transporteurs suisses lorsque le titulaire:
 
-- a) ne remplit plus les conditions prévues à l’art. 17, par. 1, de l’accord; ou
+- a) ne remplit plus les conditions prévues à l’art. 17, par. 1, de l’accord, ou
 - b) a fourni des informations inexactes au sujet de données qui étaient nécessaires pour la délivrance de la licence communautaire pour les transporteurs de l’Union européenne ou de la licence similaire suisse pour les transporteurs suisses.
 
 <sup>3.</sup> L’autorité délivrante retire l’autorisation lorsque le titulaire ne remplit plus les conditions qui ont déterminé la délivrance de cette autorisation en vertu du présent Accord, et notamment lorsque les autorités compétentes de la Partie contractante où le transporteur est établi en fait la demande. Elle en avise immédiatement les autorités compétentes de l’autre Partie contractante.
@@ -1435,11 +1434,11 @@ Les autorités compétentes de la Partie contractantes d’accueil peuvent deman
 
 ###### Art. 13 Inscriptions aux registres électroniques nationaux
 
-Les Parties contractantes font en sorte que les infractions graves à la législation dans le domaine des transports par route qui sont imputables à des transporteurs établis sur leur territoire et qui ont donné lieu à l’application d’une sanction par les autorités compétentes d’un Etat membre de l’Union européenne ou de la Suisse, ainsi que les retraits temporaires ou définitifs de la licence communautaire pour les transporteurs de l’Union européenne ou de la licence similaire suisse pour les transporteurs suisses ou de la copie conforme de la licence communautaire ou de la licence similaire suisse soient consignés dans le registre électronique national des entreprises de transport par route. Les inscriptions au registre qui portent sur le retrait temporaire ou définitif d’une licence communautaire pour les transporteurs de l’Union européenne ou d’une licence similaire suisse pour les transporteurs suisses sont conservées dans la base de données pendant deux ans au minimum à compter de la date d’expiration du retrait en cas de retrait temporaire, ou à compter de la date du retrait en cas de retrait définitif.
+Les Parties contractantes font en sorte que les infractions graves à la législation dans le domaine des transports par route qui sont imputables à des transporteurs établis sur leur territoire et qui ont donné lieu à l’application d’une sanction par les autorités compétentes d’un État membre de l’Union européenne ou de la Suisse, ainsi que les retraits temporaires ou définitifs de la licence communautaire pour les transporteurs de l’Union européenne ou de la licence similaire suisse pour les transporteurs suisses ou de la copie conforme de la licence communautaire ou de la licence similaire suisse soient consignés dans le registre électronique national des entreprises de transport par route. Les inscriptions au registre qui portent sur le retrait temporaire ou définitif d’une licence communautaire pour les transporteurs de l’Union européenne ou d’une licence similaire suisse pour les transporteurs suisses sont conservées dans la base de données pendant deux ans au minimum à compter de la date d’expiration du retrait en cas de retrait temporaire, ou à compter de la date du retrait en cas de retrait définitif.
 
 Annexe 8
 
-# Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus par la Suisse avec les différents Etats membres de la Communauté relatives à l’octroi des autorisations au transport de voyageurs en trafic triangulaire
+# Inventaire des dispositions contenues dans les accords bilatéraux routiers conclus par la Suisse avec les différents États membres de la Communauté relatives à l’octroi des autorisations au transport de voyageurs en trafic triangulaire
 
 | Pays | Accord signé le | Entrée en vigueur le | Conditions |
 |---|---|---|---|

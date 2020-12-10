@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto di merci e di passeggeri su strada e per ferrovia (con allegati e atto finale)"
 lang: "it"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20191213/it/xml/fedlex-data-admin-ch-eli-cc-2002-257-20191213-it-xml-1.xml"
+version: "2020-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20201211/it/xml/fedlex-data-admin-ch-eli-cc-2002-257-20201211-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati il 16 ottobre 2000
 
 Entrato in vigore il 1° giugno 2002
 
-(Stato 13 dicembre 2019)
+(Stato 11 dicembre 2020)
 
 La Confederazione Svizzera,
 
@@ -798,7 +798,7 @@ Direttiva 2008/68/CE del Parlamento europeo e del Consiglio, del 24 settembre 20
 
 Ai fini del presente Accordo, in Svizzera si applicano le seguenti deroghe alla direttiva 2008/68/CE:
 
-### 1. Trasporto su strada
+1. Trasporto su strada
 
 Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della direttiva 2008/68/CE:
 
@@ -896,9 +896,9 @@ Continuano ad applicarsi le disposizioni di cui ai punti 1.3 e 8.2.3.
 
 Data di scadenza: 1° gennaio 2023.
 
-### 2. Trasporto per ferrovia
+2. Trasporto per ferrovia
 
-Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della direttiva 2008/68/CE, del 24 settembre 2008, relativa al trasporto interno di merci pericolose:
+Deroghe per la Svizzera a norma dell’articolo 6, paragrafo 2, lettera a), della direttiva 2008/68/CE:
 
 RA-a-CH-1
 
@@ -960,68 +960,57 @@ Regolamento (UE) n. 1169/2010 della Commissione, del 10 dicembre 2010, concernen
 
 Regolamento (UE) n. 201/2011 della Commissione, del 1° marzo 2011, relativo al modello di dichiarazione di conformità a un tipo autorizzato di veicolo ferroviario (GU L 57 del 2.3.2011, pag. 8).
 
-Decisione 2011/275/UE della Commissione, del 26 aprile 2011, relativa a una specifica tecnica di interoperabilità per il sottosistema «infrastruttura» del sistema ferroviario transeuropeo convenzionale (GU L 126 del 14.5.2011, pag. 53), modificata dalla decisione 2012/464/UE della Commissione, del 23 luglio 2012 (GU L 217 del 14.8.2012, pag. 20).
-
 Regolamento (UE) n. 445/2011 della Commissione, del 10 maggio 2011, relativo ad un sistema di certificazione dei soggetti responsabili della manutenzione di carri merci e che modifica il regolamento (CE) n. 653/2007 (GU L 122 dell’11.5.2011, pag. 22).
 
 Regolamento (UE) n. 454/2011 della Commissione, del 5 maggio 2011, relativo alle specifiche tecniche di interoperabilità per il sottosistema «applicazioni telematiche per i passeggeri» del sistema ferroviario transeuropeo (GU L 123 del 12.5.2011, pag. 11), modificato da ultimo dal regolamento di esecuzione (UE) 2019/775 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 103).
 
-Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre 2011, relativa al registro europeo dei tipi di veicoli ferroviari autorizzati (GU L 264 dell’8.10.2011, pag. 32).
+Decisione di esecuzione 2011/665/UE della Commissione, del 4 ottobre 2011, relativa al registro europeo dei tipi di veicoli ferroviari autorizzati (GU L 264 dell’8.10.2011, pag. 32), modificata dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
 Decisione 2011/765/UE della Commissione, del 22 novembre 2011, relativa ai criteri per il riconoscimento dei centri di formazione coinvolti nella formazione dei macchinisti addetti alla guida di locomotori e treni, nonché ai criteri per il riconoscimento degli esaminatori dei macchinisti e ai criteri per l’organizzazione degli esami a norma della direttiva 2007/59/CE del Parlamento europeo e del Consiglio (GU L 314 del 29.11.2011, pag. 36).
 
-Decisione 2012/88/UE della Commissione, del 25 gennaio 2012, relativa alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario transeuropeo (GU L 51 del 23.2.2012, pag. 1), modificata da ultimo dalla decisione (UE) 2015/14 della Commissione, del 5 gennaio 2015 (GU L 3 del 7.1.2015, pag. 44).
-
-Decisione 2012/757/UE della Commissione, del 14 novembre 2012, relativa alla specifica tecnica di interoperabilità per il sottosistema «esercizio e gestione del traffico» del sistema ferroviario nell’Unione europea e che modifica la decisione 2007/756/CE (GU L 345 del 15.12.2012, pag. 1), modificata dalla decisione 2013/710/UE della Commissione, del 2 dicembre 2013 (GU L 323 del 4.12.2013, pag. 35); in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
-
-- – CH-TSI OPE-001: Processi legati all’esercizio ferroviario: registrazione della comunicazione verbale (ITF-GI) (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
-- – CH-TSI OPE-002: Processi legati all’esercizio ferroviario: metodologia per le comunicazioni (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
-- – CH-TSI OPE-003: Processi legati all’esercizio ferroviario: lingua da utilizzare nell’esercizio (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020);
-- – CH-TSI OPE-004: Processi legati all’esercizio ferroviario: chiamata d’emergenza (norma potenzialmente incompatibile con la decisione 2012/757/UE, da verificare entro il 31 dicembre 2020).
-
 Regolamento (UE) n. 1078/2012 della Commissione, del 16 novembre 2012, relativo a un metodo di sicurezza comune per il monitoraggio che devono applicare le imprese ferroviarie, i gestori dell’infrastruttura che hanno ottenuto un certificato di sicurezza o un’autorizzazione di sicurezza e i soggetti responsabili della manutenzione (GU L 320 del 17.11.2012, pag. 8).
 
-Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri merci» del sistema ferroviario nell’Unione europea e che abroga la decisione 2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1), modificato da ultimo dal regolamento (UE) 2015/924 della Commissione, dell’8 giugno 2015 (GU L 150 del 17.6.2015, pag. 10).
+Regolamento (UE) n. 321/2013 della Commissione, del 13 marzo 2013, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – carri merci» del sistema ferroviario nell’Unione europea e che abroga la decisione 2006/861/CE della Commissione (GU L 104 del 12.4.2013, pag. 1), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
 Regolamento di esecuzione (UE) n. 402/2013 della Commissione, del 30 aprile 2013, relativo al metodo comune di sicurezza per la determinazione e valutazione dei rischi e che abroga il regolamento (CE) n. 352/2009 (GU L 121 del 3.5.2013, pag. 8), modificato dal regolamento di esecuzione (UE) 2015/1136 della Commissione, del 13 luglio 2015 (GU L 185 del 14.7.2015, pag. 6).
 
-Decisione di esecuzione 2014/880/UE della Commissione, del 26 novembre 2014, concernente le specifiche comuni del registro dell’infrastruttura ferroviaria e che abroga la decisione di esecuzione 2011/633/UE (GU L 356 del 12.12.2014, pag. 489).
+Regolamento (UE) n. 1299/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «infrastruttura» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 1*),* modificato dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
-Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta (GU L 356 del 12.12.2014, pag. 1), modificato da ultimo dal regolamento di esecuzione (UE) 2019/772 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 1).
+Regolamento (UE) n. 1300/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per l’accessibilità del sistema ferroviario dell’Unione per le persone con disabilità e le persone a mobilità ridotta (GU L 356 del 12.12.2014, pag. 1), modificato dal regolamento di esecuzione (UE) 2019/772 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 1); in Svizzera si applica la seguente disposizione nazionale di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
 
-Regolamento (UE) n. 1301/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «energia» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 179), modificato da ultimo dal regolamento di esecuzione (UE) 2018/868 della Commissione, del 13 giugno 2018 (GU L 149 del 14.6.2018, pag. 16).
+- – CH-TSI PRM-001 (versione 2.0, novembre 2020): Accesso autonomo ai veicoli (norma potenzialmente incompatibile con il regolamento (UE) n. 1300/2014; da verificare entro il 30 giugno 2021).
 
-Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228), modificato da ultimo dal regolamento di esecuzione (UE) 2018/868 della Commissione, del 13 giugno 2018 (GU L 149 del 14.6.2018, pag. 16); in Svizzera si applicano le seguenti disposizioni nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+Regolamento (UE) n. 1301/2014 della Commissione, del 18 novembre 2014, relativo alle specifiche tecniche di interoperabilità per il sottosistema «energia» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 179), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
-- – CH-TSI LOC&PAS-001: Larghezza dell’archetto del pantografo;
-- – CH-TSI LOC&PAS-002: Tracciato degli scambi stretto / prove per la circolazione sugli scambi;
-- – CH-TSI LOC&PAS-003: Raggi di curvatura stretti r < 250 m;
-- – CH-TSI LOC&PAS-004: Sforzo di spostamento del binario;
-- – CH-TSI LOC&PAS 005: Difetto di sopraelevazione;
-- – CH-TSI LOC&PAS-006: Approvazione di veicoli con tecnica d’inclinazione secondo la categoria N;
-- – CH-TSI LOC&PAS-007: Ungibordini;
-- – CH-TSI LOC&PAS-009: Emissioni dei gas di scarico dei veicoli termici (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-010: Segnale d’allarme ottico in testa al treno: 3 luci rosse;
-- – CH-TSI LOC&PAS-011: Limitazione della potenza di trazione;
-- – CH-TSI LOC&PAS-012: Ammettenza;
-- – CH-TSI LOC&PAS 013: Interazione pantografo/linea di contatto;
-- – CH-TSI LOC&PAS-014: Compatibilità con dispositivi d’annuncio di binario libero;
-- – CH-TSI LOC&PAS-017: Sagoma - in generale;
-- – CH-TSI LOC&PAS-018: Raggio minimo di curvature;
-- – CH-TSI LOC&PAS-019: Il «non leading input signal» (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-020: Il «sleeping input signal» in comando multiplo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-022: Richiamo della frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-025: Azionamento impedito per la separazione dell’equipaggiamento ETCS di bordo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-026: Divieto di SIGNUM/ZUB su veicoli con ERTMS/ETCS Baseline 3
-- – CH-TSI LOC&PAS-027: Radiotelecomando manuale nel servizio di manovra (regime d’esercizio «Shunting») (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-028: Sagoma, zona delle porte;
-- – CH-TSI LOC&PAS-029: Sicurezza contro il deragliamento Y/Q;
-- – CH-TSI LOC&PAS-030: Impiego di sistemi di frenatura che non generano forze di aderenza;
-- – CH-TSI LOC&PAS-031: Disinserimento sicuro della trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-035: Sufficienti prestazioni di frenatura in caso di frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020);
-- – CH-TSI LOC&PAS-037: ETCS Service Brake (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 31 dicembre 2020).
+Regolamento (UE) n. 1302/2014 della Commissione, del 18 novembre 2014, relativo a una specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – Locomotive e materiale rotabile per il trasporto di passeggeri» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 228), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108); in Svizzera si applicano le seguenti disposizioni nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
 
-Regolamento (UE) n. 1303/2014 della Commissione, del 18 novembre 2014, relativo alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 394).
+- – CH-TSI LOC&PAS-001 (versione 1.0, giugno 2015): Larghezza dell’archetto del pantografo;
+- – CH-TSI LOC&PAS-002 (versione 1.0, luglio 2016): Tracciato degli scambi stretto / prove per la circolazione sugli scambi (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-003 (versione 1.0, luglio 2016): Raggi di curvatura stretti r < 250 m (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-004 (versione 1.0, luglio 2016): Sforzo di spostamento del binario (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS 005 (versione 1.0, luglio 2016): Difetto di sopraelevazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-006 (versione 1.0, luglio 2016): Approvazione di veicoli con tecnica d’inclinazione secondo la categoria N (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-007 (versione 1.0, giugno 2015): Ungibordini (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-009 (versione 1.0, giugno 2015): Emissioni dei gas di scarico dei veicoli termici (norma potenzialmente incompatibile con il regolamento (UE) 2016/1628, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-011 (versione 1.0, luglio 2016): Limitazione della potenza di trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-012 (versione 1.0, luglio 2016): Ammettenza;
+- – CH-TSI LOC&PAS 013 (versione 1.0, luglio 2016): Interazione pantografo/linea di contatto;
+- – CH-TSI LOC&PAS-014 (versione 1.0, luglio 2016): Compatibilità con dispositivi d’annuncio di binario libero (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-017 (versione 1.0, luglio 2016): Sagoma - in generale (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-019 (versione 2.0, giugno 2019): Il «non leading input signal» (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-020 (versione 2.0, giugno 2019): Segnale «sleeping input» in comando multiplo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-022 (versione 2.1, novembre 2020): Richiamo della frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-025 (versione 2.0, giugno 2019): Azionamento impedito per la separazione dell’equipaggiamento ETCS di bordo (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-026 (versione 2.0, giugno 2019): Divieto di SIGNUM/<br> ZUB su veicoli con ERTMS/ETCS Baseline 3;
+- – CH-TSI LOC&PAS-027 (versione 2.0, giugno 2019): Radiotelecomando manuale nel servizio di manovra (regime d’esercizio «Shunting») (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-028 (versione 1.0, luglio 2016): Sagoma, zona delle porte (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-030 (versione 1.0, luglio 2016): Impiego di sistemi di frenatura che non generano forze di aderenza (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-031 (versione 2.1, novembre 2020): Disinserimento sicuro della trazione (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-035 (versione 2.1, novembre 2020): Sufficienti prestazioni di frenatura in caso di frenatura imposta (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-036 (versione 2.0, giugno 2019): Veicoli con banco di guida per entrambe le direzioni di marcia (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021);
+- – CH-TSI LOC&PAS-037 (versione 1.0, giugno 2019): ETCS Service Brake (norma potenzialmente incompatibile con il regolamento (UE) n. 1302/2014, da verificare entro il 30 giugno 2021).
+
+Regolamento (UE) n. 1303/2014 della Commissione, del 18 novembre 2014, relativo alla specifica tecnica di interoperabilità concernente la «sicurezza nelle gallerie ferroviarie» del sistema ferroviario dell’Unione europea (GU L 356 del 12.12.2014, pag. 394), modificato da ultimo dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108).
 
 Regolamento (UE) n. 1304/2014 della Commissione, del 26 novembre 2014, relativo alla specifica tecnica di interoperabilità per il sottosistema «materiale rotabile – rumore», che modifica la decisione 2008/232/CE e abroga la decisione 2011/229/UE (GU L 356 del 12.12.2014, pag. 421).
 
@@ -1031,34 +1020,36 @@ Regolamento di esecuzione (UE) 2015/171 della Commissione, del 4 febbraio 2015, 
 
 Regolamento di esecuzione (UE) 2015/909 della Commissione, del 12 giugno 2015, relativo alle modalità di calcolo dei costi direttamente legati alla prestazione del servizio ferroviario (GU L 148 del 13.6.2015, pag. 17).
 
-Direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, relativa all’interoperabilità del sistema ferroviario dell’Unione europea (GU L 138 del 26.5.2016, pag. 44); in Svizzera si applicano soltanto le seguenti disposizioni: articoli 7 (paragrafi da 1 a 3), da 8 a 10, 12, 15, 17, 21 (senza il paragrafo 7), da 22 a 25, da 27 a 42, 44, 45 e 49, nonché gli allegati II, III e IV.
+Direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, relativa all’interoperabilità del sistema ferroviario dell’Unione europea (GU L 138 del 26.5.2016, pag. 44); in Svizzera si applicano soltanto le seguenti disposizioni: articoli 7 (paragrafi da 1 a 3), da 8 a 10, 12, 15, 17, 21 (senza paragrafo 7), da 22 a 25, da 27 a 42, 44, 45 e 49, nonché gli allegati II, III e IV.
 
 Direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio, dell’11 maggio 2016, sulla sicurezza delle ferrovie (GU L 138 del 26.5.2016, pag. 102); in Svizzera si applicano soltanto le seguenti disposizioni: articoli 9, 10 (senza paragrafo 7), 13, 14 e 17, nonché l’allegato III.
 
-Regolamento (UE) 2016/919 della Commissione, del 27 maggio 2016, relativo alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario nell’Unione europea (GU L 158 del 15.6.2016, pag. 1); in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+Regolamento (UE) 2016/919 della Commissione, del 27 maggio 2016, relativo alla specifica tecnica di interoperabilità per i sottosistemi «controllo-comando e segnalamento» del sistema ferroviario nell’Unione europea (GU L 158 del 15.6.2016, pag. 1), modificato dal regolamento di esecuzione (UE) 2019/776 della Commissione, del 16 maggio 2019 (GU L 139 I del 27.5.2019, pag. 108); in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
 
-- – CH-TSI CCS-003: Attivazione / disattivazione della trasmissione del pacchetto 44 al sistema SIGNUM/ZUB;
-- – CH-TSI CCS-005: Attestazione Quality of Service per la radiocomunicazione di dati GSM-R (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-006: Perdita «non leading permitted» nel regime d’esercizio «Non Leading» (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-007: Norme concernenti le curve di frenatura per ERTMS/ETCS Baseline 2;
-- – CH-TSI CCS-008: Implementazione minima di Change Request (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-011: Funzionalità degli Euroloop;
-- – CH-TSI CCS-015: Controllo contemporaneo di due canali dati GSM-R;
-- – CH-TSI CCS-016: Impiego di una progettazione specifica del paese (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-018: Divieto del Level STM/NTC per SIGNUM/ZUB;
-- – CH-TSI CCS-019: Ripresa e visualizzazione automatica di dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-022: Circolazione a ritroso nel regime d’esercizio «Unfitted»;
-- – CH-TSI CCS-023: Visualizzazione di messaggi di testo;
-- – CH-TSI CCS-024: Dati del treno: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-026: Online Monitoring dell’equipaggiamento della tratta sul veicolo;
-- – CH-TSI CCS-032: Immissione unica del numero di treno per l’equipaggiamento ETCS di bordo e la GSM-RCabRadio (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-033: Funzionalità GSM-R Voice (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-034: Regime d’esercizio «Non Leading»;
-- – CH-TSI CCS-035: Testi da visualizzare sulla DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-TSI CCS-038: Rivelazione in caso di notevole ampliamento dell’intervallo di confidenza dell’odometria (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 31 dicembre 2020);
-- – CH-CSM-RA-001: Programma di attestazione della sicurezza per l’ottenimento di un’omologazione ETCS in Svizzera;
-- – CH-CSM-RA-002: Requisiti in caso di velocità superiori a 200 km/h;
-- – CH-CSM-RA-003: Qualità dei dati treno.
+- – CH-TSI CCS-003 (versione 2.0, giugno 2019): Attivazione / disattivazione della trasmissione del pacchetto 44 al sistema SIGNUM/ZUB;
+- – CH-TSI CCS-005 (versione 2.0, giugno 2019): Attestazione Quality of Service per la radiocomunicazione di dati GSM-R (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-006 (versione 2.1, novembre 2020): Perdita «non leading permitted» nel regime d’esercizio «Non Leading» (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-007 (versione 3.0, novembre 2020): Norme concernenti le curve di frenatura per ERTMS/ETCS Baseline 2;
+- – CH-TSI CCS-008 (versione 3.0, novembre 2020): Implementazione minima di Change Request (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-011 (versione 2.0, giugno 2019): Funzionalità degli Euroloop;
+- – CH-TSI CCS-015 (versione 2.0, giugno 2019): Controllo contemporaneo di due canali dati GSM-R;
+- – CH-TSI CCS-016 (versione 3.0, novembre 2020): Impiego di una progettazione specifica del paese (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-018 (versione 2.0, giugno 2019): Divieto del Level STM/NTC per SIGNUM/ZUB;
+- – CH-TSI CCS-019 (versione 3.0, novembre 2020): Ripresa e visualizzazione automatica di dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-022 (versione 2.0, giugno 2019): Circolazione a ritroso nel regime d’esercizio «Unfitted»;
+- – CH-TSI CCS-023 (versione 2.0, giugno 2019): Visualizzazione di messaggi di testo;
+- – CH-TSI CCS-024 (versione 2.0, giugno 2019): Dati del treno: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN;
+- – CH-TSI CCS-026 (versione 2.1, novembre 2020): Online Monitoring dell’equipaggiamento della tratta sul veicolo (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-032 (versione 2.1, novembre 2020): Immissione unica del numero di treno per l’equipaggiamento ETCS di bordo e la GSM-RCabRadio (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-033 (versione 1.1, novembre 2020): Funzionalità GSM-R Voice (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-034 (versione 1.0, giugno 2019): Regime d’esercizio «Non Leading»;
+- – CH-TSI CCS-035 (versione 1.0, giugno 2019): Testi da visualizzare sulla DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/<br> 919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-036 (versione 2.0, novembre 2020): Immunità alle interferenze GSM-R (norma potenzialmente incompatibile con il regolamento (UE) 2016/<br> 919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-037 (versione 1.1, novembre 2020): SIL2 DMI (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-TSI CCS-038 (versione 1.1, novembre 2020): Rivelazione in caso di notevole ampliamento dell’intervallo di confidenza dell’odometria (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-CSM-RA-001 (versione 1.0, giugno 2019): Programma di attestazione della sicurezza per l’ottenimento di un’omologazione ETCS in Svizzera (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-CSM-RA-002 (versione 1.0, giugno 2019): Requisiti in caso di velocità superiori a 200 km/h (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021);
+- – CH-CSM-RA-003 (versione 1.0, giugno 2019): Qualità dei dati treno (norma potenzialmente incompatibile con il regolamento (UE) 2016/919, da verificare entro il 30 giugno 2021).
 
 Regolamento di esecuzione (UE) 2018/545 della Commissione, del 4 aprile 2018, che stabilisce modalità pratiche per la procedura di autorizzazione dei veicoli ferroviari e la procedura di autorizzazione dei tipi di veicoli ferroviari a norma della direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio (GU L 90 del 6.4.2018, pag. 66).
 
@@ -1068,7 +1059,15 @@ Regolamento delegato (UE) 2018/762 della Commissione, dell’8 marzo 2018, che s
 
 Regolamento di esecuzione (UE) 2018/763 della Commissione, del 9 aprile 2018, che stabilisce le modalità pratiche per il rilascio dei certificati di sicurezza unici alle imprese ferroviarie a norma della direttiva (UE) 2016/798 del Parlamento europeo e del Consiglio e che abroga il regolamento (CE) n. 653/2007 della Commissione (GU L 129 del 25.5.2018, pag. 49).
 
-Regolamento di esecuzione (UE) 2019/250 della Commissione, del 12 febbraio 2019, relativo ai modelli di dichiarazioni e di certificati «CE» per i sottosistemi e i componenti di interoperabilità ferroviari, relativo al modello di dichiarazione di conformità a un tipo di veicolo ferroviario autorizzato e alle procedure «CE» di verifica dei sottosistemi conformemente alla direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 201/2011 (GU L 42 del 13.2.2019, pag. 9)
+Regolamento di esecuzione (UE) 2019/250 della Commissione, del 12 febbraio 2019, relativo ai modelli di dichiarazioni e di certificati «CE» per i sottosistemi e i componenti di interoperabilità ferroviari, relativo al modello di dichiarazione di conformità a un tipo di veicolo ferroviario autorizzato e alle procedure «CE» di verifica dei sottosistemi conformemente alla direttiva (UE) 2016/797 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 201/2011 (GU L 42 del 13.2.2019, pag. 9).
+
+Regolamento di esecuzione (UE) 2019/773 della Commissione, del 16 maggio 2019, relativo alla specifica tecnica di interoperabilità per il sottosistema «Esercizio e gestione del traffico» del sistema ferroviario nell’Unione europea e che abroga la decisione 2012/757/UE (GU L 139 I del 27.5.2019, pag. 5)*;*in Svizzera si applicano le seguenti norme nazionali di cui all’articolo 6 della decisione n. 2/2019 del Comitato misto:
+
+- – CH-TSI OPE-006 (versione 1.0, luglio 2020): Processi legati all’esercizio ferroviario: concetti di comunicazione;
+- – CH-TSI OPE-007 (versione 1.0, luglio 2020): Processi legati all’esercizio ferroviario, senza basi nella STI OPE;
+- – CH-TSI OPE-008 (versione 1.0, luglio 2020): Norme che interessano soltanto GI o soltanto ITF.
+
+Regolamento di esecuzione (UE) 2019/777 della Commissione, del 16 maggio 2019, relativo alle specifiche comuni per il registro dell’infrastruttura ferroviaria e che abroga la decisione di esecuzione 2014/880/UE (GU L 139 I del 27.5.2019, pag. 312).
 
 Raccomandazione (UE) 2019/780 della Commissione, del 16 maggio 2019, sulle modalità pratiche per il rilascio delle autorizzazioni di sicurezza ai gestori delle infrastrutture (GU L 139 I del 27.5.2019, pag. 390).
 
