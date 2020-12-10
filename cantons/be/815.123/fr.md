@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-11-30"
-source: "https://www.lexfind.ch/tolv/192155/fr"
+version: "2020-12-11"
+source: "https://www.lexfind.ch/tolv/192233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 30.11.2020)
+du 04.11.2020 (état au 11.12.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -69,8 +69,8 @@ En dérogation à l'article 5a, alinéa 1, lettre b de l'ordonannce COVID-19 sit
 entre 21h00 et 6h00.
 2
 
-L'alinéa 1 ne s'applique pas aux services de petite restauration à l’emporter,
-cantines d’entreprises, services de livraison de repas et services de restauration pour les clients des hôtels.
+L'alinéa 1 ne s'applique pas aux services de petite restauration à l'emporter,
+cantines d'entreprises, services de livraison de repas et services de restauration pour la clientèle des hôtels. *
 Art. 3
 Coordonnées de la clientèle
 1
@@ -278,8 +278,7 @@ commune informe par écrit les habitants et habitantes ainsi que les propriétai
 Art. 17
 Contrôle
 1
-La Police cantonale contrôle les infrastructures et les établissements publics
-ainsi que les manifestations publiques.
+La Police cantonale effectue les contrôles dans les infrastructures et les établissements publics, lors des manifestations publiques ainsi que dans les stations de sports d'hiver et les domaines skiables. *
 2
 
 Sous réserve de l’article 11, alinéa 1 de l’ordonnance COVID-19 situation particulière, le domaine spécialisé Sécurité et santé au travail de la Direction de
@@ -312,7 +311,7 @@ RSB 170.11
 6
 
 Ils sont compétents pour ordonner des mesures au titre de l'article 9, alinéa 2
-de l'ordonnance COVID-19 situation particulière. *
+de l'ordonnance COVID-19 situation particulière. Les compétences du Conseilexécutif définies aux articles 20b et 20c sont réservées. *
 Art. 18
 Allégements
 1
@@ -348,6 +347,45 @@ Le Conseil-exécutif peut obliger tous les hôpitaux et toutes les cliniques
 à les libérer sur demande, et
 2. à limiter ou suspendre les examens et traitements non urgents.
 
+Art. 20a * Autorisation pour les exploitants de domaines skiables
+1
+Les préfets et les préfètes sont compétents pour octroyer l'autorisation prévue
+à l’article 5c, alinéa 2 de l'ordonnance COVID-19 situation particulière et pour
+la révoquer ou pour édicter des règles supplémentaires selon l'article 5c, alinéa 5 de l’ordonnance COVID-19 situation particulière.
+
+815.123
+
+8
+
+2
+
+Les compétences des Directions et du Conseil-exécutif selon les articles 20b
+et 20c sont réservées.
+Art. 20b * Situation épidémiologique
+1
+La Direction de la santé, des affaires sociales et de l'intégration évalue en
+continu la situation épidémiologique au sens de l'article 8, alinéa 1, lettre a de
+l'ordonnance COVID-19 situation particulière. Elle gère et communique les
+conclusions de son évaluation au moyen d'un système de feux tricolores.
+2
+
+Le préfet ou la préfète doit se tenir à l'évaluation, faite par la Direction de la
+santé, des affaires sociales et de l'intégration, de la situation épidémiologique,
+des capacités de traçage des contacts et de couverture en soins ainsi que des
+capacités de tests (art. 5c, al. 3, lit. a à d ordonnance COVID-19 situation particulière).
+3
+
+Le Conseil-exécutif décide de la fermeture de domaines skiables en raison de
+la situation épidémiologique sur proposition de la Direction de la santé, des affaires sociales et de l’intégration (art. 5c, al. 5, lit. b ordonnance COVID-19 situation particulière).
+Art. 20c * Plans de protection dans les domaines skiables
+1
+Le préfet ou la préfète surveille le respect des plans de protection dans les
+domaines skiables. Si le plan de protection n’est pas respecté malgré avertissement, il ou elle en rend compte à la Direction de l'intérieur et de la justice.
+2
+
+Si le plan de protection n'est pas respecté, le Conseil-exécutif statue sur la révocation de l'autorisation sur proposition de la Direction de l'intérieur et de la
+justice (art. 5c, al. 5, lit. a ordonnance COVID-19 situation particulière).
+
 3.2 Communes
 Art. 21
 Soutien des communes
@@ -355,23 +393,22 @@ Soutien des communes
 Les communes soutiennent les autorités cantonales dans le contrôle du respect des mesures de lutte contre l'épidémie de COVID-19, notamment quant à
 a
 b
-
-l’édiction des plans de protection,
-la mise en œuvre et le respect des plans de protection,
-
-815.123
 c
 d
 
-8
-
+l’édiction des plans de protection,
+la mise en œuvre et le respect des plans de protection,
 le respect de l’obligation du port du masque,
 le respect d’autres prescriptions légales destinées à lutter contre l’épidémie de COVID-19.
+
+9
+
+815.123
 
 Art. 22
 Etendue
 1
-Les communes effectuent les contrôles sur une base volontaire.
+Les communes effectuent les contrôles sur une base volontaire, sauf disposition contraire du droit fédéral. *
 2
 
 Elles conviennent de leurs contrôles avec la Police cantonale et les autres autorités de contrôle.
@@ -401,16 +438,49 @@ général des préfectures et lui déclare les contrôles qu’elle a effectués
 3
 
 Le secrétariat général des préfectures rassemble ces rapports et communique ses conclusions aux communes, à la Police cantonale ainsi qu'à la Direction de la santé, des affaires sociales et de l’intégration.
+Art. 24a * Stations de sports d'hiver avec plan de protection
+1
+Les communes suivantes doivent disposer d'un plan de protection tel que défini à l'article 5b de l'ordonnance COVID-19 situation particulière:
+a
+b
+c
+d
+e
+
+Adelboden,
+Grindelwald,
+Hasliberg,
+Kandersteg,
+Lauterbrunnen,
+
+815.123
+
+10
+
+f
+g
+h
+i
+
+la Lenk,
+Meiringen,
+Saanen,
+Zweisimmen.
+2
+Les stations de sports d'hiver doivent disposer de suffisamment de capacités
+de tests pour les personnes présentant des symptômes de COVID-19 (art. 5,
+al. 3, lit. d ordonnance COVID-19 situation particulière).
+3
+
+En complément à l'article 5b, alinéa 2 de l’ordonnance COVID-19 situation
+particulière, le plan de protection doit notamment comporter des indications sur
+les capacités de transport et d'hébergement des malades de COVID-19.
 
 4 Dispositions pénales
 Art. 25
 1
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
-
-9
-
-815.123
 
 5 Dispositions finales
 Art. 26
@@ -440,7 +510,17 @@ Les articles 2 et 2a ainsi que 6 à 16 sont valables jusqu'au 14 décembre
 2020. *
 3
 
+1)
+2)
+
 Les articles 3 à 5 ainsi que 16a sont valables jusqu'au 31 janvier 2021. *
+
+RSB 815.123
+RSB 815.124
+
+11
+
+815.123
 
 Art. 29
 Publication extraordinaire
@@ -450,12 +530,8 @@ du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extrao
 
 Berne, le 4 novembre 2020
 
-1)
-2)
 3)
 
-RSB 815.123
-RSB 815.124
 RSB 103.1
 
 Au nom du Conseil-exécutif,
@@ -464,7 +540,7 @@ le chancelier: Auer
 
 815.123
 
-10
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -479,6 +555,14 @@ Décision
 27.11.2020
 27.11.2020
 27.11.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
 
 Entrée en vigueur
 05.11.2020
@@ -492,6 +576,14 @@ Entrée en vigueur
 30.11.2020
 30.11.2020
 30.11.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 
 Elément
 
@@ -510,6 +602,14 @@ Art. 28 al. 3
 Art. 2 al. 1
 Art. 2a
 Art. 28 al. 2
+Art. 2a al. 2
+Art. 17 al. 1
+Art. 17 al. 6
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 22 al. 1
+Art. 24a
 
 première version
 modifié
@@ -522,6 +622,14 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
 
 20-113
 20-116
@@ -534,8 +642,16 @@ modifié
 20-128
 20-128
 20-128
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
 
-11
+13
 
 815.123
 
@@ -547,11 +663,19 @@ Décision
 Texte législatif
 Art. 2 al. 1
 Art. 2a
+Art. 2a al. 2
 Art. 6 al. 2, b
 Art. 6 al. 2, c
 Titre 2.6
 Art. 16a
+Art. 17 al. 1
 Art. 17 al. 6
+Art. 17 al. 6
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 22 al. 1
+Art. 24a
 Art. 28 al. 2
 Art. 28 al. 2
 Art. 28 al. 3
@@ -559,11 +683,19 @@ Art. 28 al. 3
 04.11.2020
 27.11.2020
 27.11.2020
+10.12.2020
 06.11.2020
 06.11.2020
 25.11.2020
 25.11.2020
+10.12.2020
 25.11.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
 19.11.2020
 27.11.2020
 25.11.2020
@@ -572,11 +704,19 @@ Entrée en vigueur
 05.11.2020
 30.11.2020
 30.11.2020
+11.12.2020
 07.11.2020
 07.11.2020
 25.11.2020
 25.11.2020
+11.12.2020
 25.11.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 20.11.2020
 30.11.2020
 25.11.2020
@@ -589,9 +729,17 @@ première version
 modifié
 introduit
 modifié
+modifié
 introduit
 introduit
 introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
 introduit
 modifié
 modifié
@@ -600,11 +748,19 @@ modifié
 20-113
 20-128
 20-128
+20-134
 20-116
 20-116
 20-123
 20-123
+20-134
 20-123
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
 20-120
 20-128
 20-123
