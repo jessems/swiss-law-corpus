@@ -4,8 +4,8 @@ sr: "0.740.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/257"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und Strasse (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2019-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20191213/de/xml/fedlex-data-admin-ch-eli-cc-2002-257-20191213-de-xml-1.xml"
+version: "2020-12-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/257/20201211/de/xml/fedlex-data-admin-ch-eli-cc-2002-257-20201211-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Abkommen <br>zwischen der Schweizerischen Eidgenossenschaft <br>und der Europäi
 
 Abgeschlossen am 21. Juni 1999 <br>Von der Bundesversammlung genehmigt am 8. Oktober 1999[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000 <br>In Kraft getreten am 1. Juni 2002
 
-(Stand am 13. Dezember 2019)
+(Stand am 11. Dezember 2020)
 
 Die Schweizerische Eidgenossenschaft,
 
@@ -707,7 +707,7 @@ Für die Zwecke dieses Abkommens:
 - b) kann die Schweizerische Eidgenossenschaft Angehörige anderer als der unter Buchstabe a) genannten Staaten von der Verpflichtung zur Mitführung der Fahrerbescheinigung nur nach vorheriger Konsultation und mit Zustimmung der Europäischen Union befreien;
 - c) gelten die Bestimmungen des Kapitels III der Verordnung (EG) Nr. 1072/<br> 2009 (bezüglich Kabotage) nicht;
 
-Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
+Verordnung (EG) Nr. 1073/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum grenzüberschreitenden Personenkraftverkehrsmarkt und zur Änderung der Verordnung (EG) Nr. 561/<br>2006, ABl. L 300 vom 14.11.2009, S. 88; zuletzt geändert durch Verordnung (EU) Nr. 517/2013 des Rates vom 13. Mai 2013, ABl. L 158 vom 10.6.2013, S. 1.
 
 Für die Zwecke dieses Abkommens gelten die Bestimmungen des Kapitels V der Verordnung (EG) Nr. 1073/2009 (bezüglich Kabotage) nicht.
 
@@ -725,7 +725,7 @@ Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2
 
 Richtlinie 2003/59/EG des Europäischen Parlaments und des Rates vom 15. Juli 2003 über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- oder Personenkraftverkehr und zur Änderung der Verordnung (EWG) Nr. 3820/85 des Rates und der Richtlinie 91/439/EWG des Rates sowie zur Aufhebung der Richtlinie 76/914/EWG des Rates, ABl. L 226 vom 10.9.2003, S. 4.
 
-Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates, ABl. L 102 vom 11.4.2006, S. 1; zuletzt geändert durch die Verordnung (EU) Nr. 165/2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014, ABl. L 60 vom 28.2.2014, S. 1.
+Verordnung (EG) Nr. 561/2006 des Europäischen Parlaments und des Rates vom 15. März 2006 zur Harmonisierung bestimmter Sozialvorschriften im Strassenverkehr und zur Änderung der Verordnungen (EWG) Nr. 3821/85 und (EG) Nr. 2135/98 <br>des Rates sowie zur Aufhebung der Verordnung (EWG) Nr. 3820/85 des Rates, ABl. L 102 vom 11.4.2006, S. 1; zuletzt geändert durch die Verordnung (EU) Nr. 165/<br>2014 des Europäischen Parlaments und des Rates vom 4. Februar 2014, ABl. L 60 vom 28.2.2014, S. 1.
 
 Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. L 102 vom 11.4.2006, S. 35; zuletzt geändert durch die Verordnung (EU) 2016/403 der Kommission vom 18. März 2016, ABl. L 74 vom 19.3.2016, S. 8.
 
@@ -763,7 +763,7 @@ Richtlinie 2005/55/EG des Europäischen Parlaments und des Rates vom 28. Septemb
 
 Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates vom 18. Juni 2009 über die Typgenehmigung von Kraftfahrzeugen und Motoren hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Verordnung (EG) Nr. 715/2007 und der Richtlinie 2007/46/EG sowie zur Aufhebung der Richtlinien 80/1269/EWG, 2005/55/EG und 2005/78/EG. ABl. L 188 vom 18.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 133/2014 der Kommission vom 31. Januar 2014, ABl. L 47 vom 18.2.2014, S. 1.
 
-Verordnung (EG) 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbständigen technischen Einheiten <br>für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2016/1004 der Kommission vom 22. Juni 2016, ABl. L 165 vom 23.6.2016, S. 1.
+Verordnung (EG) 661/2009 des Europäischen Parlaments und des Rates vom 13. Juli 2009 über die Typgenehmigung von Kraftfahrzeugen, Kraftfahrzeuganhängern und von Systemen, Bauteilen und selbständigen technischen Einheiten für diese Fahrzeuge hinsichtlich ihrer allgemeinen Sicherheit, ABl. L 200 vom 31.7.2009, S. 1; zuletzt geändert durch Verordnung (EU) 2016/1004 der Kommission vom 22. Juni 2016, ABl. L 165 vom 23.6.2016, S. 1.
 
 Verordnung (EU) Nr. 582/2011 der Kommission vom 25. Mai 2011 zur Durchführung und Änderung der Verordnung (EG) Nr. 595/2009 des Europäischen Parlaments und des Rates hinsichtlich der Emissionen von schweren Nutzfahrzeugen (Euro VI) und zur Änderung der Anhänge I und III der Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates, ABl. L 167 vom 25.6.2011, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 627/2014 der Kommission vom 12. Juni 2014, ABl. L 174 vom 13.6.2014, S. 28.
 
@@ -779,7 +779,7 @@ Richtlinie 2008/68/EG des Europäischen Parlaments und des Rates vom 24. Septemb
 
 Für die Zwecke dieses Abkommens gelten in Bezug auf die Richtlinie 2008/68/EG für die Schweiz folgende Ausnahmeregelungen:
 
-1. Strassenverkehr
+### 1. Strassenverkehr
 
 Ausnahmeregelungen für die Schweiz auf der Grundlage von Artikel 6 Absatz 2 Buchstabe a der Richtlinie 2008/68/EG:
 
@@ -877,7 +877,7 @@ Die Vorschriften unter 1.3 und 8.2.3 finden weiter Anwendung.
 
 Ablauf der Geltungsdauer: 1. Januar 2023.
 
-2. Schienenverkehr
+### 2. Schienenverkehr
 
 Ausnahmeregelungen für die Schweiz auf der Grundlage von Artikel 6 Absatz 2 Buchstabe a der Richtlinie 2008/68/EG:
 
@@ -909,7 +909,7 @@ Ursprüngliche Bezugnahme auf die nationalen Rechtsvorschriften: Anhang der Vero
 
 Ablauf der Geltungsdauer: 1. Januar 2023.
 
-Richtlinie 2010/35/EU des Europäischen Parlaments und des Rates vom 16. Juni 2010 über ortsbewegliche Druckgeräte und zur Aufhebung der Richtlinien des Rates 76/767/EWG, 84/525/EWG, 84/526/EWG, 84/527/EWG und 1999/36/EG, ABl. L 165 vom 30.6.2010, S. 1.
+Richtlinie 2010/35/EU des Europäischen Parlaments und des Rates vom 16. Juni 2010 über ortsbewegliche Druckgeräte und zur Aufhebung der Richtlinien des Rates 76/<br>767/EWG, 84/525/EWG, 84/526/EWG, 84/527/EWG und 1999/36/EG, ABl. L 165 vom 30.6.2010, S. 1.
 
 ## Abschnitt 4: Zugangs- und Transitrechte im Eisenbahnverkehr
 
@@ -919,7 +919,7 @@ Richtlinie 95/18/EG des Rates vom 19. Juni 1995 über die Erteilung von Genehmig
 
 Richtlinie 95/19/EG des Rates vom 19. Juni 1995 über die Zuweisung von Fahrwegkapazität der Eisenbahn und die Berechnung von Wegeentgelten, ABl. L 143 vom 27.6.1995, S. 75.
 
-Richtlinie 2004/49/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazitäten der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung («Richtlinie über die Eisenbahnsicherheit»), ABl. L 164 vom 30.4.2004, S. 44; zuletzt geändert durch Richtlinie 2014/<br>88/EU der Kommission vom 9. Juli 2014, ABl. L 201 vom 10.7.2014, S. 9.
+Richtlinie 2004/49/EG des Europäischen Parlaments und des Rates vom 29. April 2004 über Eisenbahnsicherheit in der Gemeinschaft und zur Änderung der Richtlinie 95/18/EG des Rates über die Erteilung von Genehmigungen an Eisenbahnunternehmen und der Richtlinie 2001/14/EG über die Zuweisung von Fahrwegkapazitäten der Eisenbahn, die Erhebung von Entgelten für die Nutzung von Eisenbahninfrastruktur und die Sicherheitsbescheinigung («Richtlinie über die Eisenbahnsicherheit»), ABl. L 164 vom 30.4.2004, S. 44; zuletzt geändert durch Richtlinie 2014/88/<br>EU der Kommission vom 9. Juli 2014, ABl. L 201 vom 10.7.2014, S. 9.
 
 Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates vom 23. Oktober 2007 über die Zertifizierung von Triebfahrzeugführern, die Lokomotiven und Züge im Eisenbahnsystem in der Gemeinschaft führen, ABl. L 315 vom 3.12.2007, S. 51; zuletzt geändert durch Richtlinie (EU) 2016/882 der Kommission vom 1. Juni 2016, ABl. L 146 vom 3.6.2016, S. 22.[^14]
 
@@ -941,68 +941,57 @@ Verordnung (EU) Nr. 1169/2010 der Kommission vom 10. Dezember 2010 über eine ge
 
 Verordnung (EU) Nr. 201/2011 der Kommission vom 1. März 2011 über das Muster der Konformitätserklärung für genehmigte Schienenfahrzeugtypen, ABl. L 57 vom 2.3.2011, S. 8.
 
-Beschluss 2011/275/EU der Kommission vom 26. April 2011 über die technische Spezifikation für die Interoperabilität des Teilsystems «Infrastruktur» des konventionellen transeuropäischen Eisenbahnsystems, ABl. L 126 vom 14.5.2011, S. 53; geändert durch Beschluss 2012/464/EU der Kommission vom 23. Juli 2012, ABl. L 217 vom 14.8.2012, S. 20.
-
 Verordnung (EU) Nr. 445/2011 der Kommission vom 10. Mai 2011 über ein System zur Zertifizierung von für die Instandhaltung von Güterwagen zuständigen Stellen und zur Änderung der Verordnung (EG) Nr. 653/2007, ABl. L 122 vom 11.5.2011, S. 22.
 
 Verordnung (EU) Nr. 454/2011 der Kommission vom 5. Mai 2011 über die technische Spezifikation für die Interoperabilität (TSI) zum Teilsystem «Telematikanwendungen für den Personenverkehr» des transeuropäischen Eisenbahnsystems, ABl. L 123 vom 12.5.2011, S. 11; zuletzt geändert durch Durchführungsverordnung (EU) 2019/775 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 103.
 
-Durchführungsbeschluss 2011/665/EU der Kommission vom 4. Oktober 2011 über das Europäische Register genehmigter Schienenfahrzeugtypen, ABl. L 264 vom 8.10.2011, S. 32.
+Durchführungsbeschluss 2011/665/EU der Kommission vom 4. Oktober 2011 über das Europäische Register genehmigter Schienenfahrzeugtypen, ABl. L 264 vom 8.10.2011, S. 32; geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
 Beschluss 2011/765/EU der Kommission vom 22. November 2011 zu den Kriterien der Anerkennung von Ausbildungseinrichtungen, die an der Ausbildung von Triebfahrzeugführern beteiligt sind, den Kriterien der Anerkennung von Triebfahrzeugführer-Prüfern und den Kriterien für die Organisation von Prüfungen gemäss der Richtlinie 2007/59/EG des Europäischen Parlaments und des Rates, ABl. L 314 vom 29.11.2011, S. 36.
 
-Beschluss 2012/88/EU der Kommission vom 25. Januar 2012 über die technische Spezifikation für die Interoperabilität der Teilsysteme «Zugsteuerung, Zugsicherung und Signalgebung» des transeuropäischen Eisenbahnsystems, ABl. L 51 vom 23.2.2012, S. 1; zuletzt geändert durch Beschluss 2015/14/EU der Kommission vom 5. Januar 2015, ABl. L 3 vom 7.1.2015, S. 44.
-
-Beschluss 2012/757/EU der Kommission vom 14. November 2012 über die technische Spezifikation für die Interoperabilität des Teilsystems «Verkehrsbetrieb und Verkehrssteuerung» des Eisenbahnsystems in der Europäischen Union und zur Änderung der Entscheidung 2007/756/EG, ABl. L 345 vom 15.12.2012, S. 1; geändert durch Beschluss 2013/710/EU der Kommission vom 2. Dezember 2013, ABl. L 323 vom 4.12.2013, S. 35); in der Schweiz gelten die folgenden nationalen Bestimmungen nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
-
-- – CH-TSI OPE-001: Eisenbahnbetriebsprozesse: Aufzeichnung mündliche Kommunikation (EVU-ISB) (Vorschrift, die möglicherweise nicht mit dem Beschluss 2012/757/EU vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI OPE-002: Eisenbahnbetriebsprozesse: Kommunikationsmethodik (Vorschrift, die möglicherweise nicht mit dem Beschluss 2012/757/EU vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI OPE-003: Eisenbahnbetriebsprozesse: Betriebssprache (Vorschrift, die möglicherweise nicht mit dem Beschluss 2012/757/EU vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI OPE-004: Eisenbahnbetriebsprozesse: Notruf (Vorschrift, die möglicherweise nicht mit dem Beschluss 2012/757/EU vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen).
-
 Verordnung (EU) Nr. 1078/2012 der Kommission vom 16. November 2012 über eine gemeinsame Sicherheitsmethode für die Kontrolle, die von Eisenbahnunternehmen und Fahrwegbetreibern, denen eine Sicherheitsbescheinigung beziehungsweise Sicherheitsgenehmigung erteilt wurde, sowie von den für die Instandhaltung zuständigen Stellen anzuwenden ist, ABl. L 320 vom 17.11.2012, S. 8.
 
-Verordnung (EU) Nr. 321/2013 der Kommission vom 13. März 2013 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Güterwagen» des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der Entscheidung 2006/861/EG der Kommission, ABl. L 104 vom 12.4.2013, S. 1; zuletzt geändert durch Verordnung (EU) 2015/924 der Kommission vom 8. Juni 2015, ABl. L 150 vom 17.6.2015, S. 10.
+Verordnung (EU) Nr. 321/2013 der Kommission vom 13. März 2013 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Güterwagen» des Eisenbahnsystems in der Europäischen Union und zur Aufhebung der Entscheidung 2006/861/EG der Kommission, ABl. L 104 vom 12.4.2013, S. 1; zuletzt geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
 Durchführungsverordnung (EU) Nr. 402/2013 der Kommission vom 30. April 2013 über die gemeinsame Sicherheitsmethode für die Evaluierung und Bewertung von Risiken und zur Aufhebung der Verordnung (EG) Nr. 352/2009, ABl. L 121 vom 3.5.2013, S. 8; geändert durch Durchführungsverordnung (EU) 2015/1136 der Kommission vom 13. Juli 2015, ABl. L 185 vom 14.7.2015, S. 6.
 
-Durchführungsbeschluss 2014/880/EU der Kommission vom 26. November 2014 zu gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des Durchführungsbeschlusses 2011/633/EU der Kommission, ABl. L 356 vom 12.12.2014, S. 489.
+Verordnung (EU) Nr. 1299/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Infrastruktur» des Eisenbahnsystems in der Europäischen Union; ABl. L 356 vom 12.12.2014, S. 1; geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
-Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; zuletzt geändert durch Durchführungsverordnung (EU) 2019/772 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 1.
+Verordnung (EU) Nr. 1300/2014 der Kommission vom 18. November 2014 über die technischen Spezifikationen für die Interoperabilität bezüglich der Zugänglichkeit des Eisenbahnsystems der Union für Menschen mit Behinderungen und Menschen mit eingeschränkter Mobilität, ABl. L 356 vom 12.12.2014, S. 110; geändert durch Durchführungsverordnung (EU) 2019/772 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 1; in der Schweiz gilt die folgende nationale Vorschrift nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
 
-Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Energie» des Eisenbahnsystems in der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 179; zuletzt geändert durch Durchführungsverordnung (EU) 2018/868 der Kommission vom 13. Juni 2018, ABl. L 149 vom 14.6.2018, S. 16.
+- – CH-TSI PRM-001 (Version 2.0, November 2020): Autonomer Zugang in die Fahrzeuge (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1300/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen).
 
-Verordnung (EU) Nr. 1302/2014 der Kommission vom 18. November 2014 über eine technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge –Lokomotiven und Personenwagen» des Eisenbahnsystems in der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 228; zuletzt geändert durch Durchführungsverordnung (EU) 2018/868 der Kommission vom 13. Juni 2018, ABl. L 149 vom 14.6.2018, S. 16; in der Schweiz gelten die folgenden nationalen Bestimmungen nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
+Verordnung (EU) Nr. 1301/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Energie» des Eisenbahnsystems in der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 179; zuletzt geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
-- – CH-TSI LOC&PAS-001: Stromabnehmer Wippenbreite;
-- – CH-TSI LOC&PAS-002: Enge Weichenstrasse / Nachweise Weichenfahrten;
-- – CH-TSI LOC&PAS-003: Enge Radien r < 250 m;
-- – CH-TSI LOC&PAS-004: Gleisverschiebekraft;
-- – CH-TSI LOC&PAS 005: Überhöhungsfehlbetrag;
-- – CH-TSI LOC&PAS-006: Zulassung von Fahrzeugen mit Neigeeinrichtung nach Reihe N;
-- – CH-TSI LOC&PAS-007: Spurkranzschmierung;
-- – CH-TSI LOC&PAS-009: Abgasemissionen thermischer Fahrzeuge (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-010: Optisches Warnsignal an der Zugspitze: 3 x rot;
-- – CH-TSI LOC&PAS-011: Traktionsleistungsbegrenzung;
-- – CH-TSI LOC&PAS-012: Admittanz;
-- – CH-TSI LOC&PAS 013: Stromabnehmer/Fahrleitung-Interaktion;
-- – CH-TSI LOC&PAS-014: Kompatibilität mit Gleisfreimeldeeinrichtungen;
-- – CH-TSI LOC&PAS-017: Lichtraumprofil allgemein;
-- – CH-TSI LOC&PAS-018: Minimaler Bogenhalbmesser;
-- – CH-TSI LOC&PAS-019: Das «non leading input signal» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-020: Das «sleeping input signal» bei Vielfachsteuerung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-022: Rückstellung der Zwangsbremse (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-025: Gehemmte Bedienbarkeit zum Abtrennen der ETCS-Fahrzeugausrüstung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-026: Verbot von SIGNUM/ZUB auf Fahrzeugen mit ERTMS/ETCS Baseline 3;
-- – CH-TSI LOC&PAS-027: Manuelle Funkfernsteuerung im Rangierbetrieb (Betriebsart «Shunting») (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-028: Lichtraumprofil, Türbereich
-- – CH-TSI LOC&PAS-029: Entgleisungssicherheit Y/Q;
-- – CH-TSI LOC&PAS-030: Einsatz haftreibungsfreier Bremssysteme;
-- – CH-TSI LOC&PAS-031: Sichere Traktionsabschaltung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-035: Ausreichende Bremsleistung bei Zwangsbremsung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI LOC&PAS-037: ETCS Service Brake (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen).
+Verordnung (EU) Nr. 1302/2014 der Kommission vom 18. November 2014 über eine technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge –Lokomotiven und Personenwagen» des Eisenbahnsystems in der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 228; zuletzt geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108; in der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
 
-Verordnung (EU) Nr. 1303/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität bezüglich der «Sicherheit in Eisenbahntunneln» im Eisenbahnsystem der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 394.
+- – CH-TSI LOC&PAS-001 (Version 1.0, Juni 2015): Stromabnehmer Wippenbreite;
+- – CH-TSI LOC&PAS-002 (Version 1.0, Juli 2016): Enge Weichenstrasse / Nachweise Weichenfahrten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-003 (Version 1.0, Juli 2016): Enge Radien r < 250 m (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-004 (Version 1.0, Juli 2016): Gleisverschiebekraft (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS 005 (Version 1.0, Juli 2016): Überhöhungsfehlbetrag (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-006 (Version 1.0, Juli 2016): Zulassung von Fahrzeugen mit Neigeeinrichtung nach Reihe N (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-007 (Version 1.0, Juni 2015): Spurkranzschmierung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-009 (Version 1.0, Juni 2015): Abgasemissionen thermischer Fahrzeuge (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 2016/1628 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-011 (Version 1.0, Juli 2016): Traktionsleistungsbegrenzung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-012 (Version 1.0, Juli 2016): Admittanz;
+- – CH-TSI LOC&PAS 013 (Version 1.0, Juli 2016): Stromabnehmer /Fahrleitung-Interaktion;
+- – CH-TSI LOC&PAS-014 (Version 1.0, Juli 2016): Kompatibilität mit Gleisfreimeldeeinrichtungen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-017 (Version 1.0, Juli 2016): Lichtraumprofil allgemein (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/<br> 2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-019 (Version 2.0, Juni 2019): Das «non leading input signal» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-020 (Version 2.0, Juni 2019): Das «sleeping input signal» bei Vielfachsteuerung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-022 (Version 2.1, November 2020): Rückstellung der Zwangsbremse (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-025 (Version 2.0, Juni 2019): Gehemmte Bedienbarkeit zum Abtrennen der ETCS-Fahrzeugausrüstung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-026 (Version 2.0, Juni 2019): Verbot von SIGNUM/<br> ZUB auf Fahrzeugen mit ERTMS/ETCS Baseline 3;
+- – CH-TSI LOC&PAS-027 (Version 2.0, Juni 2019): Manuelle Funkfernsteuerung im Rangierbetrieb (Betriebsart «Shunting») (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-028 (Version 1.0, Juli 2016): Lichtraumprofil, Türbereich (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-030 (Version 1.0, Juli 2016): Einsatz haftreibungsfreier Bremssysteme (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-031 (Version 2.1, November 2020): Sichere Traktionsabschaltung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-035 (Version 2.1, November 2020): Ausreichende Bremsleistung bei Zwangsbremsung (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-036 (Version 2.0, Juni 2019): Fahrzeuge mit einem Führerpult für beide Fahrrichtungen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI LOC&PAS-037 (Version 1.0, Juni 2019): ETCS Service Brake (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) Nr. 1302/2014 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen).
+
+Verordnung (EU) Nr. 1303/2014 der Kommission vom 18. November 2014 über die technische Spezifikation für die Interoperabilität bezüglich der «Sicherheit in Eisenbahntunneln» im Eisenbahnsystem der Europäischen Union, ABl. L 356 vom 12.12.2014, S. 394; zuletzt geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108.
 
 Verordnung (EU) Nr. 1304/2014 der Kommission vom 26. November 2014 über die technische Spezifikation für die Interoperabilität des Teilsystems «Fahrzeuge – Lärm» sowie zur Änderung der Entscheidung 2008/232/EG und Aufhebung des Beschlusses 2011/229/EU, ABl. L 356 vom 12.12.2014, S. 421.
 
@@ -1016,30 +1005,32 @@ Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates vom 11. Mai 
 
 Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates vom 11. Mai 2016 über Eisenbahnsicherheit, ABl. L 138 vom 26.5.2016, S. 102; nur die folgenden Bestimmungen finden in der Schweiz Anwendung: Artikel 9, Artikel 10 (ohne Abs. 7), Artikel 13, Artikel 14 und Artikel 17 sowie Anhang III.
 
-Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Spezifikation für die Interoperabilität der Teilsysteme «Zugsteuerung, Zugsicherung und Signalgebung» des Eisenbahnsystems in der Europäischen Union, ABl. L 158 vom 15.6.2016, S. 1; in der Schweiz gelten die folgenden nationalen Bestimmungen nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
+Verordnung (EU) 2016/919 der Kommission vom 27. Mai 2016 über die technische Spezifikation für die Interoperabilität der Teilsysteme «Zugsteuerung, Zugsicherung und Signalgebung» des Eisenbahnsystems in der Europäischen Union, ABl. L 158 vom 15.6.2016, S. 1; geändert durch Durchführungsverordnung (EU) 2019/776 der Kommission vom 16. Mai 2019, ABl. L 139 I vom 27.5.2019, S. 108; in der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
 
-- – CH-TSI CCS-003: Aktivierung / Deaktivierung der Weiterleitung des Pakets 44 an SIGNUM/ZUB;
-- – CH-TSI CCS-005: Nachweis der Quality of Service für den GSM-R Datenfunk (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-006: Verlust «non leading permitted» in der Betriebsart «Non Leading» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-007: Bremskurvenvorgabe für ERTMS/ETCS Baseline 2;
-- – CH-TSI CCS-008: Minimal implementierte Change Requests (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-011: Euroloop-Funktionalität;
-- – CH-TSI CCS-015: Gleichzeitiges Beherrschen von zwei GSM-R-Datenkanälen;
-- – CH-TSI CCS-016: Verwendung länderspezifischer Projektierung und Funktionen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-018: Verbot von Level STM/NTC für SIGNUM/ZUB;
-- – CH-TSI CCS-019: Übernahme und Anzeige von Zugdaten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-022: Rückwärtsfahren in der Betriebsart «Unfitted»;
-- – CH-TSI CCS-023: Anzeige von Textmeldungen;
-- – CH-TSI CCS-024: Zugdaten: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-026: Online-Monitoring der Streckenausrüstung auf Fahrzeugen;
-- – CH-TSI CCS-032: Einmalige Zugnummerneingabe für die ETCS-Fahrzeugausrüstung und das GSM-R-CabRadio (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-033: GSM-R-Voice: Funktionalitäten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-034: Betriebsart «Non Leading»;
-- – CH-TSI CCS-035: Am DMI anzuzeigende Texte (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-TSI CCS-038: Offenbarung bei grosser Aufweitung des Odometrie-Vertrauensintervalls (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 31. Dezember 2020 zu überprüfen);
-- – CH-CSM-RA-001: Sicherheitsnachweiskonzept für die Erlangung einer ETCS-Zulassung in der Schweiz;
-- – CH-CSM-RA-002: Anforderungen bei Geschwindigkeiten grösser 200 km/h;
-- – CH-CSM-RA-003: Qualität der Zugdaten.
+- – CH-TSI CCS-003 (Version 2.0, Juni 2019): Aktivierung / Deaktivierung der Weiterleitung des Pakets 44 an SIGNUM/ZUB;
+- – CH-TSI CCS-005 (Version 2.0, Juni 2019): Nachweis der Quality of Service für den GSM-R Datenfunk (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-006 (Version 2.1, November 2020): Verlust «non leading permitted» in der Betriebsart «Non Leading» (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-007 (Version 3.0, November 2020): Bremskurvenvorgabe für ERTMS/ETCS Baseline 2;
+- – CH-TSI CCS-008 (Version 3.0, November 2020): Minimal implementierte Change Requests (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-011 (Version 2.0, Juni 2019): Euroloop-Funktionalität;
+- – CH-TSI CCS-015 (Version 2.0, Juni 2019): Gleichzeitiges Beherrschen von zwei GSM-R-Datenkanälen;
+- – CH-TSI CCS-016 (Version 3.0, November 2020): Verwendung länderspezifischer Projektierung und Funktionen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-018 (Version 2.0, Juni 2019): Verbot von Level STM/NTC für SIGNUM/ZUB;
+- – CH-TSI CCS-019 (Version 3.0, November 2020): Übernahme und Anzeige von Zugdaten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-022 (Version 2.0, Juni 2019): Rückwärtsfahren in der Betriebsart «Unfitted»;
+- – CH-TSI CCS-023 (Version 2.0, Juni 2019): Anzeige von Textmeldungen;
+- – CH-TSI CCS-024 (Version 2.0, Juni 2019): Zugdaten: NC_TRAIN, M_AXLELOAD, V_MAXTRAIN;
+- – CH-TSI CCS-026 (Version 2.1, November 2020): Online-Monitoring der Streckenausrüstung auf Fahrzeugen (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-032 (Version 2.1, November 2020): Einmalige Zugnummerneingabe für die ETCS-Fahrzeugausrüstung und das GSM-R-CabRadio (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-033 (Version 1.1, November 2020): GSM-R Voice Funktionalitäten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-034 (Version 1.0, Juni 2019): Betriebsart «Non Leading»;
+- – CH-TSI CCS-035 (Version 1.0, Juni 2019): Am DMI anzuzeigende Texte (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-036 (Version 2.0, November 2020): GSM-R Störfestigkeit (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-037 (Version 1.1, November 2020): SIL2 DMI (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-TSI CCS-038 (Version 1.1, November 2020): Offenbarung bei grosser Aufweitung des Odometrie-Vertrauensintervalls (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-CSM-RA-001 (Version 1.0, Juni 2019): Sicherheitsnachweiskonzept für die Erlangung einer ETCS-Zulassung in der Schweiz (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-CSM-RA-002 (Version 1.0, Juni 2019): Anforderungen bei Geschwindigkeiten grösser 200 km/h (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen);
+- – CH-CSM-RA-003 (Version 1.0, Juni 2019): Qualität der Zugdaten (Vorschrift, die möglicherweise nicht mit der Verordnung (EU) 2016/919 vereinbar ist; sie ist vor dem 30. Juni 2021 zu überprüfen).
 
 Durchführungsverordnung (EU) 2018/545 der Kommission vom 4. April 2018 über die praktischen Modalitäten für die Genehmigung für das Inverkehrbringen von Schienenfahrzeugen und die Genehmigung von Schienenfahrzeugtypen gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates, ABl. L 90 vom 6.4.2018, S. 66.
 
@@ -1047,9 +1038,17 @@ Delegierte Verordnung (EU) 2018/761 der Kommission vom 16. Februar 2018 über ge
 
 Delegierte Verordnung (EU) 2018/762 der Kommission vom 8. März 2018 über gemeinsame Sicherheitsmethoden in Bezug auf die Anforderungen für Sicherheitsmanagementsysteme gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnungen (EU) Nr. 1158/2010 und (EU) Nr. 1169/2010, ABl. L 129 vom 25.5.2018, S. 26.
 
-Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheitsbescheinigungen an Eisenbahnunternehmen gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/2007 der Kommission, ABl. L 129 vom 25.5.2018, S. 49.
+Durchführungsverordnung (EU) 2018/763 der Kommission vom 9. April 2018 über die praktischen Festlegungen für die Erteilung von einheitlichen Sicherheitsbescheinigungen an Eisenbahnunternehmen gemäss der Richtlinie (EU) 2016/798 des Europäischen Parlaments und des Rates und zur Aufhebung der Verordnung (EG) Nr. 653/<br>2007 der Kommission, ABl. L 129 vom 25.5.2018, S. 49.
 
 Durchführungsverordnung (EU) 2019/250 der Kommission vom 12. Februar 2019 über die Muster der EG-Erklärungen und -Bescheinigungen für Eisenbahn-Interoperabilitätskomponenten und -Teilsysteme, das Muster der Typenkonformitätserklärung für Schienenfahrzeuge und über die EG-Prüfverfahren für Teilsysteme gemäss der Richtlinie (EU) 2016/797 des Europäischen Parlaments und des Rates sowie zur Aufhebung der Verordnung (EU) Nr. 201/2011 der Kommission, ABl. L 42 vom 13.2.2019, S. 9.
+
+Durchführungsverordnung (EU) 2019/773 der Kommission vom 16. Mai 2019 über die technische Spezifikation für die Interoperabilität des Teilsystems «Verkehrsbetrieb und Verkehrssteuerung» des Eisenbahnsystems in der Europäischen Union und zur Aufhebung des Beschlusses 2012/757/EU, ABl. L 139 I vom 27.5.2019, S. 5; in der Schweiz gelten die folgenden nationalen Vorschriften nach Artikel 6 des Beschlusses Nr. 2/2019 des Gemischten Ausschusses:
+
+- – CH-TSI OPE-006 (Version 1.0, Juli 2020): Eisenbahnbetriebsprozesse: Kommunikationsbegrifflichkeiten;
+- – CH-TSI OPE-007 (Version 1.0, Juli 2020): Eisenbahnbetriebsprozesse, ohne Grundlagen in der TSI OPE;
+- – CH-TSI OPE-008 (Version 1.0, Juli 2020): Regelungen, welche ausschliesslich ISB betreffen oder welche ausschliesslich EVU betreffen.
+
+Durchführungsverordnung (EU) 2019/777 der Kommission vom 16. Mai 2019 zu gemeinsamen Spezifikationen für das Eisenbahn-Infrastrukturregister und zur Aufhebung des Durchführungsbeschlusses 2014/880/EU der Kommission, ABl. L 139 I vom 27.5.2019, S. 312.
 
 Empfehlung (EU) 2019/780 der Kommission vom 16. Mai 2019 über praktische Festlegungen für die Ausstellung von Sicherheitsgenehmigungen für Infrastrukturbetreiber, ABl. L 139 I vom 27.5.2019, S. 390.
 
@@ -1097,11 +1096,11 @@ Diese Lizenz berechtigt[^16]
 
 auf allen Verkehrsverbindungen für die Wegstrecken in der Gemeinschaft zum grenzüberschreitenden gewerblichen Güterkraftverkehr im Sinne der Verordnung (EG) Nr. 1072/2009 des Europäischen Parlaments und des Rates vom 21. Oktober 2009 über gemeinsame Regeln für den Zugang zum Markt des grenzüberschreitenden Güterkraftverkehrs und der allgemeinen Bestimmungen dieser Lizenz.
 
-| Besondere Anmerkungen: ……………………………………........................................................................................... ……………………………………........................................................................................... ……………………………………........................................................................................... |  |
+| Besondere Anmerkungen: ..................................................................................................................................... ..................................................................................................................................... ..................................................................................................................................... |  |
 |---|---|
-| Dieses Lizenz ist gültig vom ....................................................................... | <br>bis ………………………………………....... |
-| Erteilt in ………….......................................... | am …………………….................................... |
-| ………………………………………………………………………..[^17] |  |
+| Dieses Lizenz ist gültig vom ....................................................................... | <br>bis .................................................... |
+| Erteilt in ...................................................... | am ............................................................ |
+| ...................................................................................[^17] |  |
 
 (b)
 
