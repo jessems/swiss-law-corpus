@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-30"
-source: "https://www.lexfind.ch/tolv/192155/de"
+version: "2020-12-11"
+source: "https://www.lexfind.ch/tolv/192233/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 30.11.2020)
+vom 04.11.2020 (Stand 11.12.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -65,7 +65,7 @@ In Abweichung von Artikel 5a Absatz 1 Buchstabe b Covid-19-Verordnung besondere 
 Uhr geschlossen bleiben.
 2
 
-Absatz 1 gilt nicht für Imbiss-Betriebe (Take-away), Betriebskantinen, Lieferdienste für Mahlzeiten und Restaurationsbetriebe für Hotelgäste.
+Absatz 1 gilt nicht für Imbiss-Betriebe (Take-away), Betriebskantinen, Lieferdienste für Mahlzeiten und Restaurationsbetriebe für Hotelgäste. *
 Art. 3
 Kontaktdaten von Gästen
 1
@@ -271,7 +271,8 @@ BSG 170.11
 Art. 17
 Kontrolle
 1
-Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben sowie bei öffentlichen Veranstaltungen.
+Die Kantonspolizei ist zuständig für die Kontrollen in öffentlichen Einrichtungen und Betrieben, bei öffentlichen Veranstaltungen sowie in Wintersportorten
+und Skigebieten. *
 2
 
 Unter Vorbehalt von Artikel 11 Absatz 1 der Covid-19-Verordnung besondere
@@ -293,27 +294,26 @@ weiteren kantonalen Stellen und den Gemeinden.
 6
 
 Sie sind zuständig für die Anordnung von Massnahmen nach Artikel 9 Absatz
-2 der Covid-19-Verordnung besondere Lage. *
+2 Covid-19-Verordnung besondere Lage. Vorbehalten bleiben die Zuständigkeiten des Regierungsrates gemäss den Artikeln 20b und 20c. *
 Art. 18
 Erleichterungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig, über Gesuche um Erleichterungen gestützt auf Artikel 7 der Covid-19-Verordnung besondere Lage zu beschliessen.
+
+7
+
+815.123
+
 Art. 19
 Anordnung zusätzlicher Massnahmen
 1
 Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
 Artikel 8 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten:
 a
+b
 
 das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
 sowie zeitlich befristet sind,
-
-7
-
-815.123
-
-b
-
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
 
@@ -337,6 +337,44 @@ Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
 
+Art. 20a * Bewilligung für Betreiber von Skigebieten
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
+die Erteilung der Bewilligung gemäss Artikel 5c Absatz 2 der Covid-19-Verordnung besondere Lage sowie für den Widerruf einer erteilten Bewilligung oder
+den Erlass zusätzlicher Vorgaben gemäss Artikel 5c Absatz 5 der Covid-19Verordnung besondere Lage.
+2
+
+Vorbehalten bleiben die Zuständigkeiten der Fachdirektionen und des Regierungsrates gemäss den Artikeln 20b und 20c.
+
+815.123
+
+8
+
+Art. 20b * Epidemiologische Lage
+1
+Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig für die laufende Einschätzung der epidemiologischen Lage im Sinne von Artikel 8 Absatz
+1 Buchstabe a der Covid-19-Verordnung besondere Lage. Sie steuert und
+kommuniziert das Ergebnis ihrer Einschätzung mit einem Ampelsystem.
+2
+
+Die Regierungsstatthalterin oder der Regierungsstatthalter ist an die Beurteilung der aktuellen epidemiologischen Lage, der Kapazitäten für das ContactTracing und in der Gesundheitsversorgung sowie der Testkapazitäten durch die
+Gesundheits-, Sozial- und Integrationsdirektion gebunden (Art. 5c Abs. 3 Bst. a
+bis d Covid-19-Verordnung besondere Lage).
+3
+
+Der Regierungsrat entscheidet auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion über die Schliessung von Skigebieten aufgrund der epidemiologischen Lage (Art. 5c Abs. 5 Bst. b der Covid-19-Verordnung besondere
+Lage).
+Art. 20c * Schutzkonzepte in den Skigebieten
+1
+Die Regierungsstatthalterin oder der Regierungsstatthalter nimmt die Aufsicht
+über die Einhaltung der Schutzkonzepte in den Skigebieten wahr. Wird ein
+Schutzkonzept trotz Mahnung nicht eingehalten, erstattet sie oder er der Direktion für Inneres und Justiz Bericht.
+2
+
+Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
+über den Widerruf der Bewilligung wegen Nichteinhaltung des Schutzkonzepts
+(Art. 5c Abs. 5 Bst. a der Covid-19-Verordnung besondere Lage).
+
 3.2 Gemeinden
 Art. 21
 Unterstützung
@@ -356,16 +394,17 @@ die Einhaltung weiterer rechtlicher Vorgaben zur Bekämpfung der Covid19-Epidemi
 Art. 22
 Umfang
 1
-Die Kontrolltätigkeit der Gemeinden erfolgt freiwillig.
+Die Kontrolltätigkeit der Gemeinden erfolgt freiwillig, soweit das Bundesrecht
+nichts anderes vorsieht. *
+
+9
+
+815.123
+
 2
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
-
-815.123
-
-8
-
 Art. 23
 Kontrolltätigkeit
 1
@@ -391,16 +430,51 @@ die Meldungen der Gemeinden weiter und meldet dieser die von ihr durchgeführten
 3
 
 Die Geschäftsstelle der Regierungsstatthalterämter zieht diese Berichte zusammen und informiert die Gemeinden, die Kantonspolizei sowie die Gesundheits-, Sozial- und Integrationsdirektion über die Erkenntnisse.
+Art. 24a * Wintersportorte mit Schutzkonzept
+1
+Folgende Gemeinden müssen über ein Schutzkonzept gemäss Artikel 5b der
+Covid-19-Verordnung besondere Lage verfügen:
+a
+b
+c
+d
+e
+f
+g
+h
+
+Adelboden,
+Grindelwald,
+Hasliberg,
+Kandersteg,
+Lauterbrunnen,
+Lenk,
+Meiringen,
+Saanen,
+
+815.123
+
+10
+
+i
+
+Zweisimmen.
+In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
+Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
+zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
+2
+
+3
+
+In Ergänzung zu Artikel 5b Absatz 2 der Covid-19 Verordnung besondere
+Lage muss das Schutzkonzept namentlich Angaben zu Kapazitäten für den
+Transport und die Unterbringung von Covid-19 Patientinnen und Patienten umfassen.
 
 4 Strafbestimmungen
 Art. 25
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
-
-9
-
-815.123
 
 5 Schlussbestimmungen
 Art. 26
@@ -429,6 +503,16 @@ Die Artikel 2 und 2a sowie 6 bis 16 gelten bis am 14. Dezember 2020. *
 
 Die Artikel 3 bis 5 sowie 16a gelten bis am 31. Januar 2021. *
 
+1)
+2)
+
+BSG 815.123
+BSG 815.124
+
+11
+
+815.123
+
 Art. 29
 Ausserordentliche Veröffentlichung
 1
@@ -437,12 +521,8 @@ Veröffentlichung).
 
 Bern, 4. November 2020
 
-1)
-2)
 3)
 
-BSG 815.123
-BSG 815.124
 BSG 103.1
 
 Im Namen des Regierungsrates
@@ -451,7 +531,7 @@ Der Staatsschreiber: Auer
 
 815.123
 
-10
+12
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -466,6 +546,14 @@ Beschluss
 27.11.2020
 27.11.2020
 27.11.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
 
 Inkrafttreten
 05.11.2020
@@ -479,6 +567,14 @@ Inkrafttreten
 30.11.2020
 30.11.2020
 30.11.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 
 Element
 Erlass
@@ -492,6 +588,14 @@ Art. 28 Abs. 3
 Art. 2 Abs. 1
 Art. 2a
 Art. 28 Abs. 2
+Art. 2a Abs. 2
+Art. 17 Abs. 1
+Art. 17 Abs. 6
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 22 Abs. 1
+Art. 24a
 
 Änderung
 Erstfassung
@@ -505,6 +609,14 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 
 BAG-Fundstelle
 20-113
@@ -518,8 +630,16 @@ BAG-Fundstelle
 20-128
 20-128
 20-128
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
 
-11
+13
 
 815.123
 
@@ -528,11 +648,19 @@ Element
 Erlass
 Art. 2 Abs. 1
 Art. 2a
+Art. 2a Abs. 2
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
 Titel 2.6
 Art. 16a
+Art. 17 Abs. 1
 Art. 17 Abs. 6
+Art. 17 Abs. 6
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 22 Abs. 1
+Art. 24a
 Art. 28 Abs. 2
 Art. 28 Abs. 2
 Art. 28 Abs. 3
@@ -541,11 +669,19 @@ Beschluss
 04.11.2020
 27.11.2020
 27.11.2020
+10.12.2020
 06.11.2020
 06.11.2020
 25.11.2020
 25.11.2020
+10.12.2020
 25.11.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
 19.11.2020
 27.11.2020
 25.11.2020
@@ -554,11 +690,19 @@ Inkrafttreten
 05.11.2020
 30.11.2020
 30.11.2020
+11.12.2020
 07.11.2020
 07.11.2020
 25.11.2020
 25.11.2020
+11.12.2020
 25.11.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 20.11.2020
 30.11.2020
 25.11.2020
@@ -568,9 +712,17 @@ Erstfassung
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
@@ -580,11 +732,19 @@ BAG-Fundstelle
 20-113
 20-128
 20-128
+20-134
 20-116
 20-116
 20-123
 20-123
+20-134
 20-123
+20-134
+20-134
+20-134
+20-134
+20-134
+20-134
 20-120
 20-128
 20-123
