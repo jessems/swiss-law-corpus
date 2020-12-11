@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-10"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6665/show_as_json"
+version: "2020-12-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6675/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 10.12.2020)
+du 10.11.2020 (version entrée en vigueur le 12.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,13 +81,27 @@ Arrête:
 
 <sup>6</sup> Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale COVID-19 situation particulière, dans lesquelles le port du masque facial est obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les horaires auxquels cette obligation s'applique, en coordination avec la Police cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
 
+###### Art. 2a Extension cantonale des heures d'ouverture
+
+<sup>1</sup> Tant que les conditions de l'article 7 al. 2 de l'ordonnance fédérale COVID-19 situation particulière sont remplies, les heures d'ouverture pour les établissements de la restauration ainsi que les installations et établissements visés à l'article 5abis de ladite ordonnance sont étendues comme il suit:
+
+- a) les établissements publics, y compris sur les domaines skiables, peuvent ouvrir tous les jours jusqu'à 23 heures, y compris le di-manche et les jours fériés;
+- b) les commerces autorisés à ouvrir le dimanche, tels les boulangeries, les fromageries ou les shops, restent ouverts le dimanche ainsi que les jours fériés;
+- c) les horaires actuels des nocturnes hebdomadaires restent valables;
+- d) les installations et établissements de divertissement et de loisirs, y compris les casinos, peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
+- e) les fitness peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
+- f) l'exercice de la prostitution et d'activités assimilées est autorisé jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
+- g) les musées et attractions touristiques, galeries, bibliothèques, ludothèques et archives peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels.
+
+<sup>2</sup> Lorsque les conditions d'extension ne sont plus remplies, l'Etat communique la fin de l'extension cantonale des heures d'ouverture. Les heures d'ouverture de l'ordonnance fédérale COVID-19 situation particulière s'appliquent le jour suivant.
+
 ###### Art. 3 …
 
 ###### Art. 3a Etablissements publics
 
 <sup>1</sup> Les établissements au bénéfice d'une patente D de discothèque ou de cabaret sont fermés.
 
-<sup>2</sup> Les autres établissements publics doivent fermer à 23 heures, excepté dans la nuit du 31 décembre 2020 au 1<sup>er</sup> janvier 2021 où ils peuvent rester ouverts jusqu'à 1 heure. Ils ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de l'ordonnance fédérale COVID-19 est obligatoire.
+<sup>2</sup> Sous réserve du droit fédéral, les autres établissements publics doivent fermer à 23 heures, excepté dans la nuit du 24 au 25 décembre 2020 et dans celle du 31 décembre 2020 au 1er janvier 2021 où ils peuvent rester ouverts jusqu'à 1 heure. Ils ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de l'ordonnance fédérale COVID-19 est obligatoire.
 
 <sup>3</sup> Les responsables d'établissements publics assurent une traçabilité individuelle des personnes présentes. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
 
@@ -254,6 +268,8 @@ Arrête:
 | 04.12.2020 | Art. 13a al. 1 | modifié | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13a al. 2 | introduit | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 14 al. 1 | modifié | 10.12.2020 | 2020_173 |
+| 14.12.2020 | Art. 2a | introduit | 12.12.2020 | ROF 2020_180 |
+| 14.12.2020 | Art. 3a al. 2 | modifié | 12.12.2020 | ROF 2020_180 |
 
 # Tableau des modifications – Par article
 
@@ -266,8 +282,10 @@ Arrête:
 | Art. 2 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, c) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, g) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2a | introduit | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3 | abrogé | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a al. 2 | modifié | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
