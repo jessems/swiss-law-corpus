@@ -4,8 +4,8 @@ sr: "818.101.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/439"
 title: "Ordonnance du 19 juin 2020 sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière (Ordonnance COVID-19 situation particulière)"
 lang: "fr"
-version: "2020-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201209-fr-pdf-a.pdf"
+version: "2020-12-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/439/20201212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-439-20201212-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de
 COVID-19 en situation particulière
 (Ordonnance COVID-19 situation particulière)
-du 19 juin 2020 (Etat le 9 décembre 2020)
+du 19 juin 2020 (Etat le 12 décembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 6, al. 2, let. a et b, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -304,8 +304,15 @@ a.
 les clients sont tenus de s’asseoir; les aliments et les boissons, en particulier,
 ne peuvent être consommés qu’aux places assises;
 
-b.18 les établissements doivent demeurer fermés entre 23 h 00 et 6 h 00; ils peuvent néanmoins être ouverts jusqu’à 1 h 00 la nuit du 31 décembre au
-1er janvier;
+b.18 les règles concernant les heures d’ouverture sont les suivantes:
+1. les établissements doivent demeurer fermés entre 19 h 00 et 6 h 00; les
+dispositions des ch. 2 et 3 sont réservées,
+2. les établissements de restauration dans les hôtels qui sont réservés aux
+clients de l’hôtel peuvent rester ouverts entre 6 h 00 et 23 h 00, de
+même que les services de livraison de repas à domicile et les services
+de petite restauration à l’emporter,
+3. les établissements peuvent rester ouverts jusqu’à 1 h 00 la nuit du 24 au
+25 décembre et celle du 31 décembre au 1er janvier;
 c.
 
 la taille des groupes ne peut excéder 4 clients par table; cette règle ne
@@ -323,10 +330,6 @@ les restaurants d’entreprises peuvent servir exclusivement le personnel travai
 1bis Sur les domaines skiables au sens de l’art. 5c, al. 1, jusqu’à 17 h 30, les clients
 ne sont autorisés à entrer dans les espaces clos des établissements de restauration
 qu’à condition qu’il y ait une table à leur disposition.21
-2 L’exploitation de discothèques et de salles de danse ainsi que l’organisation de
-
-spectacles de danse sont interdites.
-
 17
 
 18
@@ -340,9 +343,9 @@ spectacles de danse sont interdites.
 Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile) (RO 2020 4159). Nouvelle teneur selon le ch. I de l’O du
 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements
 accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
 Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
 fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
 (RO 2020 5189).
@@ -356,9 +359,49 @@ fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis
 5
 
 818.101.26
-Art. 5b22
 
 Lutte contre les maladies
+
+2 L’exploitation de discothèques et de salles de danse ainsi que l’organisation de
+
+spectacles de danse sont interdites.
+Art. 5abis 22
+
+Heures d’ouverture des installations et des établissements
+accessibles au public
+
+Les installations et les établissements accessibles au public suivants doivent demeurer fermés entre 19 h 00 et 6 h 00, ainsi que le dimanche, les 25 et 26 décembre et le
+1er janvier:
+a.
+
+les magasins, à l’exception des pharmacies, et les marchés à l’extérieur;
+
+b.
+
+les commerces et les établissements qui proposent des services comme les
+bureaux de poste, les banques, les agences de voyage et les coiffeurs, à
+l’exception des services du domaine social (centres de conseil);
+
+c.
+
+les institutions culturelles et les établissements de divertissement et de loisirs
+comme les musées et les galeries, les bibliothèques et les archives, les jardins botaniques et les zoos, les casinos et les salles de jeu, à l’exception des
+installations prévues pour les activités culturelles sans public visées à
+l’art. 6f, al. 2, let. b;
+
+d.
+
+les installations sportives, y compris les salles de fitness, à l’exception:
+1. des domaines skiables et autres installations en plein air,
+2. des installations prévues pour les activités sans public visées à l’art. 6e,
+al. 1, let. c et d,
+3. des installations d’équitation,
+
+4.
+
+des installations des hôtels destinées à leurs clients.
+
+Art. 5b23
 
 Dispositions particulières pour les stations de sports d’hiver
 
@@ -368,6 +411,12 @@ Dispositions particulières pour les stations de sports d’hiver
 qui prévoit des mesures visant à garantir le respect des règles en matière de distance
 et à éviter les rassemblements dans l’espace public.
 2 Le plan de protection doit prévoir notamment les éléments suivants:
+
+22
+
+23
+
+6
 
 a.
 
@@ -380,6 +429,16 @@ la gestion des flux de personnes, notamment aux arrêts de transports publics
 et aux places de stationnement, en coordination avec les mesures de
 l’exploitant du domaine skiable;
 
+Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation
+des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
+fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
+(RO 2020 5189).
+
+O COVID-19 situation particulière
+
+818.101.26
+
 c.
 
 l’adresse des locaux où les tests COVID-19 peuvent être effectués;
@@ -388,7 +447,7 @@ d.
 
 le déploiement de personnel qui surveille le respect des mesures.
 
-Art. 5c23
+Art. 5c24
 
 Dispositions particulières pour les exploitants de domaines skiables
 
@@ -402,12 +461,6 @@ exploitant d’un domaine skiable doit être titulaire d’une autorisation de
 l’autorité cantonale compétente.
 
 3 L’autorisation est délivrée si:
-
-22
-
-23
-
-6
 
 a.
 
@@ -432,24 +485,16 @@ le canton dispose de suffisamment de capacités de tests pour les personnes
 présentant des symptômes du COVID-19 dans la station de sports d’hiver ou
 la région concernée, et que
 
-Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
-fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
-(RO 2020 5189).
-Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
-fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
-(RO 2020 5189).
-
-O COVID-19 situation particulière
-
 e.
-
-818.101.26
 
 l’exploitant présente un plan de protection.
 
 4 Le plan de protection de l’exploitant doit prévoir, en plus des prescriptions visées à
 
 l’art. 4, les éléments suivants:
+
+24
+
 a.
 
 les véhicules fermés ne peuvent être remplis qu’aux 2/3 de leur capacité;
@@ -472,10 +517,20 @@ d.
 
 les personnes atteintes du COVID-19 ou présentant des symptômes d’une
 infection au COVID-19 ne peuvent être admises sur le domaine skiable; des
+
+Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
+fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
+(RO 2020 5189).
+
+7
+
+818.101.26
+
+Lutte contre les maladies
+
 dispositions appropriées doivent être prises à cet effet, telles que l’obligation
 d’autodéclaration pour les visiteurs et la consigne adressée au personnel de
 refuser de transporter les personnes qui présentent des symptômes manifestes de la maladie;
-
 e.
 
 le plan de protection doit être coordonné avec les plans de protection des stations de sports d’hiver et des exploitants d’établissements de restauration situés sur le domaine skiable;
@@ -504,20 +559,69 @@ b.
 
 l’une des conditions visées à l’al. 3, let. a à d, n’est plus remplie.
 
-7
-
-818.101.26
-Art. 624
-
-Lutte contre les maladies
+Art. 625
 
 Dispositions particulières pour les manifestations, les foires et les
-marchés25
+marchés26
 
-1 Il est interdit d’organiser des manifestations de plus de 50 personnes. Ne sont pas
+1 Les manifestations sont interdites. Sont exceptées:
 
-incluses dans ce nombre ni les personnes qui participent à la manifestation dans le
-cadre de leur activité professionnelle ni celles qui contribuent à son organisation.
+25
+
+26
+
+27
+
+8
+
+a.
+
+les manifestations prévues à l’art. 6c;
+
+b.
+
+les manifestations visant la libre formation de l’opinion politique jusqu’à
+50 personnes;
+
+c.
+
+les procédures des autorités judiciaires et des autorités de conciliation;
+
+d.
+
+les manifestations religieuses jusqu’à 50 personnes;
+
+e.
+
+les funérailles dans le cercle familial et dans le cercle amical restreint;
+
+f.
+
+les manifestations autorisées en vertu de l’art 6d;
+
+g.
+
+les manifestations sans public dans les domaines du sport et de la culture au
+sens des art. 6e et 6f, al. 2 et 3;
+
+h.
+
+les manifestations dans le cercle familial et entre amis au sens de l’al. 2.27
+
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
+concernant les installations et établissements accessibles au public et les manifestations
+ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
+concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
+9 déc. 2020 (RO 2020 5189).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+
+O COVID-19 situation particulière
+
+818.101.26
+
 2 Les manifestations organisées dans le cercle familial et entre amis (manifestations
 
 privées) qui n’ont pas lieu dans des installations et des établissements accessibles au
@@ -525,8 +629,8 @@ public sont limitées à 10 personnes. L’obligation d’élaborer et de mettre
 un plan de protection ne s’applique pas.
 3 L’organisation de foires et de marchés dans des espaces clos est interdite.
 
-Art. 6a et 6b26
-Art. 6c27
+Art. 6a et 6b28
+Art. 6c29
 
 Dispositions particulières pour les assemblées de corporations
 politiques, les manifestations politiques ou de la société civile et
@@ -546,50 +650,27 @@ c.
 
 les assemblées nécessaires à l’accomplissement des fonctions officielles des
 bénéficiaires institutionnels visés à l’art. 2, al. 1, de la loi du 22 juin 2007 sur
-l’État hôte28.
+l’État hôte30.
 
 2 Les art. 4 à 6 ne s’appliquent ni aux manifestations politiques ou de la société
 
 civile ni aux récoltes de signatures. Les participants sont tenus de porter un masque
 facial; les exceptions prévues à l’art. 3b, al. 2, let. a et b, s’appliquent toutefois.
-
-24
-
-25
-
-26
-
-27
-
-28
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
-concernant les installations et établissements accessibles au public et les manifestations
-ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
-Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
-Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
-Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi
-que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-RS 192.12
-
-O COVID-19 situation particulière
-
-Art. 6d29
-
-818.101.26
+Art. 6d31
 
 Dispositions particulières pour les établissements de formation
 
 1 Les activités présentielles sont interdites dans les établissements de formation. Sont
 
 exemptés de cette règle:
+
+28
+
+29
+
+30
+31
+
 a.
 
 les écoles obligatoires et les écoles du niveau secondaire II, y compris les
@@ -603,13 +684,32 @@ c.
 
 les activités suivantes si la présence sur place est nécessaire:
 1. les activités didactiques qui sont indispensables pour la filière de formation,
-2. les examens en lien avec les filières de formation, dans le domaine de la
+
+Introduits par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
+Abrogés par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
+Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 2020 3679).
+Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les installations et établissements accessibles au public et les manifestations ainsi
+que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+RS 192.12
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
+
+9
+
+818.101.26
+
+Lutte contre les maladies
+
+2.
+
+les examens en lien avec les filières de formation, dans le domaine de la
 formation professionnelle supérieure ou pour l’obtention d’un certificat
-officiel.30
+officiel.32
 
 1bis Dans des cas dûment fondés, le nombre des participants aux examens visés
 
-l’al. 1 peut être supérieur à 50.31
+l’al. 1 peut être supérieur à 50.33
 2 Les enfants et les adolescents du degré secondaire II ainsi que le corps enseignant
 
 et les autres membres du personnel de ces écoles sont tenus de porter un masque
@@ -619,48 +719,34 @@ masque compliquerait considérablement l’enseignement.
 
 règles applicables à la partie non professionnelle des art. 6e et 6f s’appliquent, à
 l’exception de la limitation de la taille du groupe.
-Art. 6e32
+Art. 6e34
 
 Dispositions particulières pour le domaine du sport
 
 1 Dans le domaine du sport, les activités sportives suivantes, notamment les activités
 
 d’entraînement et les compétitions, sont autorisées dans les installations et les établissements accessibles au public ainsi qu’en plein air:
-a.
-
-29
-
-30
-
-31
 
 32
+
+33
+
+34
+
+35
+
+10
+
+a.
 
 les activités sportives d’enfants et d’adolescents de moins de 16 ans, à
 l’exception des compétitions;
 
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 2 nov. 2020 (RO 2020 4503).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
-Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
-fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
-(RO 2020 5189).
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-
-9
-
-818.101.26
-
-Lutte contre les maladies
-
 b.
 
 les activités sportives qui n’impliquent pas de contact physique exercées à
-titre individuel et en groupes d’au maximum 15 personnes ayant plus de 16
-ans:
+titre individuel ou en groupes d’au maximum 5 personnes à partir de 16
+ans:35
 1. dans les lieux clos: si les personnes concernées portent un masque facial et respectent la distance requise; elles peuvent renoncer au masque
 dans de grands locaux, pour autant que des règles supplémentaires en
 matière de distance et la limitation des capacités soient appliquées,
@@ -674,7 +760,23 @@ appartenant à l’un des cadres nationaux d’une fédération sportive nationa
 et s’entraînant à titre individuel, en groupes d’au maximum 15 personnes ou
 dans des équipes de compétition fixes;
 
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
+concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
+9 déc. 2020 (RO 2020 5189).
+Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
+fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
+(RO 2020 5189).
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+
+O COVID-19 situation particulière
+
 d.
+
+818.101.26
 
 les activités d’entraînement et matches d’équipes appartenant à une ligue
 majoritairement professionnelle.
@@ -683,54 +785,73 @@ majoritairement professionnelle.
 
 l’al. 1, let. a et b, l’élaboration d’un plan de protection au sens de l’art. 4 n’est pas
 obligatoire.
-Art. 6f33
+Art. 6f36
 
 Dispositions particulières pour le domaine de la culture
 
-1 L’exploitation
+1 L’exploitation des musées et des galeries, des bibliothèques, des archives et d’insti-
 
-des musées et des galeries, des bibliothèques, des archives et
-d’institutions culturelles comparables ne requiert que le plan de protection prévu à
-l’art. 4.
-
+tutions culturelles comparables est soumise uniquement aux prescriptions des art. 4
+et 5abis.37
 2 Dans le domaine de la culture, les activités suivantes, y compris l’utilisation des
 
 installations et établissements nécessaires à cette fin, sont autorisées:
-
-33
-
-10
-
 a.
 
 dans le domaine non professionnel:
 1. les activités d’enfants et d’adolescents de moins de 16 ans,
-2. les répétitions effectuées à titre individuel après 16 ans,
-3. les spectacles individuels ainsi que les répétitions et les spectacles en
-groupes d’au maximum 15 personnes de plus de 16 ans si les personnes
-concernées portent un masque facial et respectent la distance requise;
-elles peuvent renoncer au masque dans de grands locaux, pour autant
-que des règles supplémentaires en matière de distance et la limitation
-des capacités soient appliquées;
+2.38 les activités exercées à titre individuel à partir de 16 ans,
+3.39 les activités exercées en groupes d’au maximum 5 personnes à partir de
+16 ans si celles-ci portent un masque facial et respectent la distance
+requise; elles peuvent renoncer au masque dans de grands locaux, pour
+autant que des règles supplémentaires en matière de distance et la limitation des capacités soient appliquées;
 
 b.
 
 dans le domaine professionnel: les répétitions et spectacles d’artistes ou
 d’ensembles.
 
-Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
-installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+3 Les activités de chant sont soumises aux règles suivantes:40
 
-O COVID-19 situation particulière
-
-818.101.26
-
-3 Les activités de chant sont soumises aux règles suivantes:34
-
-a.35 dans le domaine non professionnel, il est interdit:
+a.41 dans le domaine non professionnel, il est interdit:
 1. de chanter en groupe en dehors du cercle familial,
 2. d’organiser des répétitions et des représentations de chœurs ou impliquant des chanteurs;
+36
+
+37
+
+38
+
+39
+
+40
+
+41
+
+Introduit par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
+installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
+concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
+9 déc. 2020 (RO 2020 5189).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
+concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
+9 déc. 2020 (RO 2020 5189).
+
+11
+
+818.101.26
 b.
+
+Lutte contre les maladies
 
 dans le domaine professionnel:
 1. l’organisation de représentations impliquant des chœurs est interdite,
@@ -744,32 +865,53 @@ Art. 7
 
 Allégements accordés par les cantons
 
-L’autorité cantonale compétente peut autoriser des allègements par rapport aux
-règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6f si:36
+1 L’autorité cantonale compétente peut autoriser des allègements par rapport aux
+
+règles visées à l’art. 4, al. 2 à 4, et aux art. 6 à 6f si:42
 a.
 
 des intérêts publics prépondérants l’exigent;
 
-abis.37 la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
-b.38 l’organisateur ou l’exploitant présente un plan de protection au sens de
+abis.43 la situation épidémiologique dans le canton ou la région concernée le permet, en fonction des indicateurs visés à l’art. 8, al. 1, let. a, et que
+b.44
+
+l’organisateur ou l’exploitant présente un plan de protection au sens de
 l’art. 4 qui comprend des mesures spécifiques permettant d’empêcher la propagation du COVID-19 et de casser les chaînes de transmission.
 
-34
+2 Tout canton peut étendre les heures d’ouverture fixées aux art. 5a, al. 1, let. b,
+ch. 1, et 5abis si les conditions suivantes sont remplies sur son territoire:
 
-35
+a.
 
-36
+les capacités prévues à l’art. 5c, al. 3, let. b et c, sont garanties;
 
-37
+b.
 
-38
+le taux de reproduction est inférieur à 1 durant au moins 7 jours consécutifs;
+sont déterminantes les données du Theoretical Biology Group de l’Institut de
+biologie intégrative de l’École polytechnique fédérale de Zurich45;
 
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
+c.
+
+le nombre de nouvelles infections par 100 000 personnes est inférieur à la
+moyenne suisse au cours des 7 derniers jours; sont déterminantes les données publiées par l’OFSP46.47
+
+3 Le cas échéant, il peut décider que les établissements de restauration, les bars et les
+boîtes de nuit peuvent rester ouverts au plus tard jusqu’à 23 h 00.48
+42
+
+43
+
+44
+
+45
+46
+47
+
+48
+
+12
+
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
 concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
 9 déc. 2020 (RO 2020 5189).
@@ -779,13 +921,22 @@ fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
 concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
 9 déc. 2020 (RO 2020 5189).
+Consultables sous https://ibz-shiny.ethz.ch/covid-19-re/
+Consultables sous www.covid19.admin.ch
+Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation
+des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation
+des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
 
-11
+O COVID-19 situation particulière
 
 818.101.26
-Art. 839
 
-Lutte contre les maladies
+4 S’il entend étendre les heures d’ouverture, il se concerte avec les cantons limitrophes. Il informe l’OFSP de sa décision.49
+5 Si le taux de reproduction est supérieur à 1 durant 3 jours consécutifs ou si l’une
+des conditions prévues à l’al. 2, let. a et c, n’est plus remplie, le canton doit immédiatement annuler l’extension des heures d’ouverture.50
+
+Art. 851
 
 Mesures supplémentaires des cantons
 
@@ -820,6 +971,12 @@ Contrôles et obligations de collaborer
 
 1 Les exploitants et les organisateurs doivent:
 
+49
+
+50
+
+51
+
 a.
 
 présenter leur plan de protection aux autorités cantonales compétentes qui en
@@ -829,39 +986,30 @@ b.
 
 garantir aux autorités cantonales compétentes l’accès aux installations, établissements et manifestations.
 
-1bis Les
-
-autorités cantonales compétentes vérifient régulièrement si les plans de
-protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.40
-
-2 Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan
-n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les
-mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.41
-
-39
-
-40
-
-41
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
-concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
-9 déc. 2020 (RO 2020 5189).
-Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
-fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
-(RO 2020 5189).
+Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation
+des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
+Introduit par le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et limitation
+des heures d’ouverture des restaurants et d’autres installations et établissements accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
 Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
 concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
 9 déc. 2020 (RO 2020 5189).
 
-O COVID-19 situation particulière
+13
 
 818.101.26
 
+Lutte contre les maladies
+
+1bis Les
+
+autorités cantonales compétentes vérifient régulièrement si les plans de
+protection sont respectés, notamment dans les stations de sports d’hiver et les domaines skiables.52
+
+2 Si elles constatent qu’il n’y a pas de plan de protection suffisant ou que ce plan
+n’est pas ou pas complètement mis en œuvre, elles prennent immédiatement les
+mesures appropriées. Elles peuvent émettre un avertissement, fermer des installations ou des exploitations et interdire des manifestations ou y mettre fin.53
 3 Les al. 1, let. a, et 2, 1re phrase, s’appliquenr aussi aux plans de protection des
-stations de sports d’hiver.42
+stations de sports d’hiver.54
 
 Section 4
 
@@ -889,34 +1037,31 @@ aux activités pour lesquelles le port d’un masque est impossible pour des rai
 
 c.
 
-aux personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales.43
+aux personnes pouvant attester qu’elles ne peuvent pas porter de masque facial pour des raisons particulières, notamment médicales.55
 
 2 L’employeur prend d’autres mesures en vertu du principe STOP (substitution,
 technique, organisation, personnel), notamment la mise en place de séparations
 physiques, la séparation des équipes ou le port d’un masque facial dans les espaces
-extérieurs et les véhicules.44
-3 L’employeur respecte les recommandations de l’OFSP concernant la possibilité
-pour les employés de remplir leurs obligations professionnelles à domicile45.46
+extérieurs et les véhicules.56
 
-Art. 11
+52
 
-Exécution, contrôles et obligations de collaborer
+53
 
-1 En application des dispositions relatives à la protection de la santé fixées à l’art. 6
+54
 
-de la loi du 13 mars 1964 sur le travail47, l’exécution de l’art. 10 incombe aux auto-
+55
 
-42
+56
 
-43
+14
 
-44
-
-45
-
-46
-47
-
+Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
+fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
+(RO 2020 5189).
+Nouvelle teneur selon le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
+concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le
+9 déc. 2020 (RO 2020 5189).
 Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
 fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
 (RO 2020 5189).
@@ -925,20 +1070,22 @@ installations et établissements accessibles au public et les manifestations ain
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
 concernant les installations et établissements accessibles au public et les manifestations
 ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
-Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
-épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
-Voici comment nous protéger.
-Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
-RS 822.11
 
-13
+O COVID-19 situation particulière
 
 818.101.26
 
-Lutte contre les maladies
+3 L’employeur respecte les recommandations de l’OFSP concernant la possibilité
+pour les employés de remplir leurs obligations professionnelles à domicile57.58
 
-rités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
-l’assurance-accidents48.
+Art. 11
+
+Exécution, contrôles et obligations de collaborer
+
+1 En application des dispositions relatives à la protection de la santé fixées à l’art. 6
+
+de la loi du 13 mars 1964 sur le travail59, l’exécution de l’art. 10 incombe aux autorités d’exécution de la loi sur le travail et de la loi fédérale du 20 mars 1981 sur
+l’assurance-accidents60.
 2 Les autorités d’exécution peuvent en tout temps effectuer des contrôles sans préa-
 
 vis dans les établissements et dans des lieux.
@@ -955,9 +1102,11 @@ Art. 12
 Les cantons ont l’obligation de communiquer régulièrement au Service sanitaire
 coordonné les informations suivantes:
 
-48
+57
 
-14
+58
+59
+60
 
 a.
 
@@ -983,35 +1132,38 @@ e.
 les données concernant la disponibilité du personnel médical et du personnel
 soignant dans les hôpitaux;
 
+Consultables sous www.ofsp.admin.ch > Maladies > Maladies infectieuses: flambées,
+épidémies, pandémies > Flambées et épidémies actuelles > Nouveau coronavirus >
+Voici comment nous protéger.
+Introduit par le ch. I de l’O du 18 oct. 2020 (Obligation de porter un masque; recommandation du travail à domicile), en vigueur depuis le 19 oct. 2020 (RO 2020 4159).
+RS 822.11
+RS 832.20
+
+15
+
+818.101.26
 f.
+
+Lutte contre les maladies
 
 la capacité maximale, en particulier le nombre total de patients et le nombre
 total de patients infectés par le COVID-19 pouvant être traités dans leurs
 hôpitaux en prenant en compte les lits et le personnel disponibles.
 
-RS 832.20
-
-O COVID-19 situation particulière
-
 Section 6
-
-818.101.26
 
 Dispositions pénales
 
-Art. 1349
+Art. 1361
 Est puni de l’amende quiconque:
-a.
-
-en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5a et 6d à 6f;
-
-abis.50 exploite un domaine skiable sans l’autorisation requise ou en dérogeant au
+a.62 en tant qu’exploitant ou organisateur enfreint intentionnellement les obligations qui lui incombent en vertu des art. 4, al. 1 et 2, 5a, 5abis et 6d à 6f;
+abis.63 exploite un domaine skiable sans l’autorisation requise ou en dérogeant au
 plan de protection approuvé;
 b.
 
 organise une manifestation interdite en vertu de l’art. 6, al. 1;
 
-c.51 organise une foire ou un marché interdits en vertu de l’art. 6, al. 3.
+c.64 organise une foire ou un marché interdits en vertu de l’art. 6, al. 3.
 
 Section 7
 
@@ -1022,8 +1174,8 @@ Art. 14
 Modification d’autres actes
 
 Les ordonnances suivantes sont modifiées comme suit:
-...52
-Art. 14a53
+...65
+Art. 14a66
 
 Dispositions transitoires de la modification du 4 décembre 2020
 
@@ -1033,27 +1185,25 @@ Dispositions transitoires de la modification du 4 décembre 2020
 activité avant le 22 décembre 2020 doivent déposer le plan de protection visé à
 l’art. 5c, al. 4, auprès de l’autorité cantonale compétente jusqu’au 11 décembre
 2020.
-2 Si le plan de protection n’est pas déposé à temps, l’exploitation n’est admise
+61
 
-qu’après que l’autorité cantonale compétente a donné son autorisation.
-3 L’autorité cantonale prend sa décision dans les 10 jours suivant le dépôt du plan de
+62
 
-protection.
-4 Les stations de sports d’hiver doivent pouvoir présenter le plan de protection visé à
+63
 
-l’art. 5b le 18 décembre 2020 et le mettre en œuvre dès cette date.
-49
+64
 
-50
+65
+66
 
-51
-
-52
-53
+16
 
 Nouvelle teneur selon le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes,
 concernant les installations et établissements accessibles au public et les manifestations
 ainsi que la protection des employés), en vigueur depuis le 29 oct. 2020 (RO 2020 4503).
+Nouvelle teneur selon le ch. I de l’O du 11 déc. 2020 (Restrictions des manifestations et
+limitation des heures d’ouverture des restaurants et d’autres installations et établissements
+accessibles au public), en vigueur du 12 déc. 2020 au 22 janv. 2021 (RO 2020 5377).
 Introduite par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières concernant les
 fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
 (RO 2020 5189).
@@ -1065,12 +1215,20 @@ Introduit par le ch. I de l’O du 4 déc. 2020 (Réglementations particulières
 fêtes de fin d’année et les stations de sports d’hiver), en vigueur depuis le 9 déc. 2020
 (RO 2020 5189).
 
-15
+O COVID-19 situation particulière
 
 818.101.26
-Art. 15
 
-Lutte contre les maladies
+2 Si le plan de protection n’est pas déposé à temps, l’exploitation n’est admise
+
+qu’après que l’autorité cantonale compétente a donné son autorisation.
+3 L’autorité cantonale prend sa décision dans les 10 jours suivant le dépôt du plan de
+
+protection.
+4 Les stations de sports d’hiver doivent pouvoir présenter le plan de protection visé à
+
+l’art. 5b le 18 décembre 2020 et le mettre en œuvre dès cette date.
+Art. 15
 
 Entrée en vigueur et durée de validité
 
@@ -1078,17 +1236,15 @@ Entrée en vigueur et durée de validité
 
 l’al. 2.
 2 Les art. 6, al. 4, et 14, ch. 2, entrent en vigueur le 20 juin 2020 à 0 h 00.
-3 ...54
-4 ...55
+3 ...67
+4 ...68
 
-5 ...56
+5 ...69
 
-54
-55
+67
+68
 
-56
-
-16
+69
 
 Abrogé par le ch. I de l’O du 12 août 2020 (Port du masque obligatoire dans les aéronefs;
 grandes manifestations), avec effet au 15 août 2020 (RO 2020 3547).
@@ -1100,10 +1256,13 @@ Introduit par le ch. I de l’O du 2 sept. 2020 (Grandes manifestations) (RO 202
 Abrogé par le ch. I de l’O du 28 oct. 2020 (Mesures visant les personnes, concernant les
 installations et établissements accessibles au public et les manifestations ainsi que la protection des employés), avec effet au 29 oct. 2020 (RO 2020 4503).
 
-O COVID-19 situation particulière
+17
 
 818.101.26
-Annexe57
+
+Lutte contre les maladies
+
+Annexe70
 (art. 4, al. 3, et 5, al. 1)
 
 Prescriptions pour les plans de protection
@@ -1146,7 +1305,9 @@ l’établissement ou pour la manifestation, comme l’obligation de porter un
 masque facial, la collecte des coordonnées ou l’interdiction de se déplacer
 d’un secteur à un autre de la manifestation.
 
-57
+70
+
+18
 
 Mise à jour par le ch. II des O du 2 sept. 2020 (Grandes manifestations)
 (RO 2020 3679), du 18 oct. 2020 (Obligation de porter un masque; recommandation du
@@ -1154,11 +1315,9 @@ travail à domicile) (RO 2020 4159), du 28 oct. 2020 (Mesures visant les personn
 que la protection des employés) (RO 2020 4503) et du 4 déc. 2020 (Réglementations particulières concernant les fêtes de fin d’année et les stations de sports d’hiver), en vigueur
 depuis le 9 déc. 2020 (RO 2020 5189).
 
-17
+O COVID-19 situation particulière
 
 818.101.26
-
-Lutte contre les maladies
 
 2
 
@@ -1224,11 +1383,11 @@ Dans les établissements de restauration, les bars et les boîtes de nuit, les
 groupes doivent être placés aux tables de façon à ce que la distance requise
 entre chacun d’entre eux soit respectée.
 
-18
-
-O COVID-19 situation particulière
+19
 
 818.101.26
+
+Lutte contre les maladies
 
 3.4
 
@@ -1287,10 +1446,4 @@ nuit, les coordonnées d’un seul membre de la famille ou du groupe suffisent.
 
 L’exploitant ou l’organisateur doit garantir la confidentialité des coordonnées qu’il collecte et la sécurité des données, notamment durant leur conservation.
 
-19
-
-818.101.26
-
 20
-
-Lutte contre les maladies
