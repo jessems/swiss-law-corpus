@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-10"
-source: "https://www.lexfind.ch/tolv/192234/fr"
+version: "2020-12-12"
+source: "https://www.lexfind.ch/tolv/192289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 10.12.2020)
+du 10.11.2020 (version entrée en vigueur le 12.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -124,9 +124,40 @@ horaires auxquels cette obligation s'applique, en coordination avec la Police
 cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
 6
 
+Art. 2a
+Extension cantonale des heures d'ouverture
+1
+Tant que les conditions de l'article 7 al. 2 de l'ordonnance fédérale COVID19 situation particulière sont remplies, les heures d'ouverture pour les établissements de la restauration ainsi que les installations et établissements visés à
+l'article 5abis de ladite ordonnance sont étendues comme il suit:
+a) les établissements publics, y compris sur les domaines skiables, peuvent
+ouvrir tous les jours jusqu'à 23 heures, y compris le di-manche et les
+jours fériés;
+b) les commerces autorisés à ouvrir le dimanche, tels les boulangeries, les
+fromageries ou les shops, restent ouverts le dimanche ainsi que les jours
+fériés;
+c) les horaires actuels des nocturnes hebdomadaires restent valables;
+d) les installations et établissements de divertissement et de loisirs, y compris les casinos, peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche
+dans le respect de leurs horaires habituels;
+e) les fitness peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans
+le respect de leurs horaires habituels;
+f)
+l'exercice de la prostitution et d'activités assimilées est autorisé jusqu'à
+23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
+g) les musées et attractions touristiques, galeries, bibliothèques, ludothèques et archives peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels.
+2
+Lorsque les conditions d'extension ne sont plus remplies, l'Etat communique
+la fin de l'extension cantonale des heures d'ouverture. Les heures d'ouverture
+de l'ordonnance fédérale COVID-19 situation particulière s'appliquent le jour
+suivant.
 Art. 3
 
 …
+
+4
+
+821.40.73
+
+COVID-19, mesures cantonales – O
 
 Art. 3a
 Etablissements publics
@@ -134,8 +165,8 @@ Etablissements publics
 Les établissements au bénéfice d'une patente D de discothèque ou de cabaret
 sont fermés.
 2
-Les autres établissements publics doivent fermer à 23 heures, excepté dans
-la nuit du 31 décembre 2020 au 1er janvier 2021 où ils peuvent rester ouverts
+Sous réserve du droit fédéral, les autres établissements publics doivent fermer à 23 heures, excepté dans la nuit du 24 au 25 décembre 2020 et dans
+celle du 31 décembre 2020 au 1er janvier 2021 où ils peuvent rester ouverts
 jusqu'à 1 heure. Ils ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de
 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces
 (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de
@@ -156,16 +187,7 @@ Autres établissements et installations accessibles au public
 1
 Peuvent rester ouverts, moyennant le respect d'un plan de protection:
 a) les commerces, moyennant le respect d'un espace de 10 m² par personne, ou de 4 m² par personne pour les locaux de moins de 30 m²;
-
-4
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
-b)
-
-les activités de services à la personne telles que coiffeurs, esthéticiens,
+b) les activités de services à la personne telles que coiffeurs, esthéticiens,
 barbiers et tatoueurs;
 c) les établissements en libre-service accessibles au public, notamment les
 stations-service, les installations à utiliser soi-même, les installations
@@ -174,7 +196,16 @@ d) les installations sportives en plein air et les infrastructures sportives
 d'intérieur, dans les limites des activités autorisées à l'article 12, ainsi
 que les installations et établissements dans le domaine culturel, dans les
 limites des activités autorisées à l'article 13;
-e) les domaines skiables, sous réserve des règles de l'ordonnance fédérale
+
+5
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
+e)
+
+les domaines skiables, sous réserve des règles de l'ordonnance fédérale
 COVID-19 situation particulière;
 f)
 les institutions de santé et les locaux où exercent les professionnels de
@@ -203,17 +234,18 @@ Etablissements de soins
 1
 Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements
 médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
-5
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
 Art. 5
 Structures d'accueil extrafamilial de jour
 1
 Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
 plan de protection.
+
+6
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
 Art. 6
 
 Enseignement – Dispositions générales (pour tous les degrés
@@ -249,20 +281,20 @@ peuvent organiser l'enseignement sous une autre forme, notamment en divisant les
 distance.
 3
 Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
+4
+Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 
-6
+7
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
-Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
-5
 Dans les transports scolaires organisés par les communes, le port du masque
 facial est obligatoire dès 12 ans. Selon les circonstances, les communes
 peuvent rendre le port du masque facial obligatoire pour des élèves plus
 jeunes.
-4
+5
 
 Art. 8
 Enseignement – Tertiaire
@@ -298,7 +330,8 @@ Autres formations et cours
 Conformément à l'ordonnance fédérale COVID-19 situation particulière,
 l'enseignement en présentiel est interdit pour les personnes de plus de 12 ans,
 y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
-7
+
+8
 
 821.40.73
 
@@ -337,7 +370,7 @@ Les activités sportives, notamment les activités d'entraînement et les compé
 a) les sportifs et sportives de haut niveau appartenant à l'un des cadres nationaux ou l'une des équipes nationales d'une fédération sportive nationale et s'entraînant à titre individuel, en groupes d'au maximum 15 personnes ou dans des équipes de compétition fixes;
 b) les équipes appartenant à une ligue majoritairement professionnelle.
 
-8
+9
 
 821.40.73
 
@@ -385,7 +418,7 @@ Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situ
 sur le préavis du bureau de l'Organe cantonal de conduite et des Directions
 concernées.
 
-9
+10
 
 821.40.73
 
@@ -408,7 +441,7 @@ Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020,
 publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures
 cantonales pour freiner la propagation du coronavirus.
 
-10
+11
 
 821.40.73
 
@@ -439,6 +472,8 @@ Elément touché
 04.12.2020
 04.12.2020
 04.12.2020
+14.12.2020
+14.12.2020
 
 Acte
 Art. 4 al. 1
@@ -461,6 +496,8 @@ Art. 13 al. 5
 Art. 13a al. 1
 Art. 13a al. 2
 Art. 14 al. 1
+Art. 2a
+Art. 3a al. 2
 
 Type de
 modification
@@ -485,6 +522,8 @@ introduit
 modifié
 introduit
 modifié
+introduit
+modifié
 
 Entrée en
 vigueur
@@ -509,6 +548,8 @@ vigueur
 10.12.2020
 10.12.2020
 10.12.2020
+12.12.2020
+12.12.2020
 
 Source (ROF depuis 2002)
 
@@ -521,19 +562,17 @@ vigueur
 10.12.2020
 10.12.2020
 10.12.2020
+12.12.2020
 10.12.2020
 10.12.2020
-10.12.2020
-01.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
+12.12.2020
 10.12.2020
 01.12.2020
 10.12.2020
 10.12.2020
-01.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
 
 Source (ROF depuis 2002)
 
@@ -558,6 +597,8 @@ Source (ROF depuis 2002)
 2020_173
 2020_173
 2020_173
+ROF 2020_180
+ROF 2020_180
 
 Tableau des modifications – Par article
 Elément touché
@@ -568,8 +609,10 @@ Art. 2 al. 2, a)
 Art. 2 al. 2, b)
 Art. 2 al. 2, c)
 Art. 2 al. 2, g)
+Art. 2a
 Art. 3
 Art. 3a
+Art. 3a al. 2
 Art. 3b
 Art. 4 al. 1
 Art. 4 al. 1
@@ -577,10 +620,6 @@ Art. 12 al. 4
 Art. 13 al. 2, b)
 Art. 13 al. 4
 Art. 13 al. 5
-Art. 13a
-Art. 13a al. 1
-Art. 13a al. 2
-Art. 14 al. 1
 
 Type de
 modification
@@ -591,19 +630,17 @@ modifié
 modifié
 modifié
 modifié
+introduit
 abrogé
 introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
 modifié
 introduit
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Adoption
 10.11.2020
@@ -613,21 +650,19 @@ Adoption
 04.12.2020
 04.12.2020
 04.12.2020
+14.12.2020
 04.12.2020
 04.12.2020
-04.12.2020
-24.11.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
+14.12.2020
 04.12.2020
 24.11.2020
 04.12.2020
 04.12.2020
-24.11.2020
+04.12.2020
+04.12.2020
+04.12.2020
 
-11
+12
 
 2020_145
 2020_173
@@ -636,38 +671,56 @@ Adoption
 2020_173
 2020_173
 2020_173
+ROF 2020_180
 2020_173
 2020_173
-2020_173
-2020_160
-2020_173
-2020_173
-2020_173
-2020_173
+ROF 2020_180
 2020_173
 2020_160
 2020_173
 2020_173
-2020_160
+2020_173
+2020_173
+2020_173
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 Elément touché
+Art. 13a
+Art. 13a al. 1
+Art. 13a al. 2
+Art. 14 al. 1
 Art. 14 al. 1
 
 Type de
 modification
+introduit
+modifié
+introduit
+modifié
 modifié
 
 Adoption
+24.11.2020
+04.12.2020
+04.12.2020
+24.11.2020
 04.12.2020
 
-12
+13
 
 Entrée en
 vigueur
+01.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
 10.12.2020
 
 Source (ROF depuis 2002)
+2020_160
+2020_173
+2020_173
+2020_160
 2020_173
