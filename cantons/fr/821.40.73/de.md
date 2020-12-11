@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-10"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6665/show_as_json"
+version: "2020-12-12"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6675/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 10.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 12.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -81,13 +81,27 @@ beschliesst:
 
 <sup>6</sup> Wenn die Präventionsmassnahmen im öffentlichen Raum und in Situationen mit hohem Personenaufkommen nicht eingehalten werden, können die Gemeinden Zonen mit hohem Personenaufkommen im Sinne von Artikel 3c Abs. 2 der COVID-19-Verordnung besondere Lage des Bundes definieren, in denen das Tragen einer Gesichtsmaske gemäss dieser Bestimmung obligatorisch ist. Sie legen in Absprache mit der Polizei den Perimeter und den Zeitraum fest, in dem die Maskenpflicht gilt. Die betreffenden Zonen und die Pflicht zum Tragen einer Gesichtsmaske werden angemessen signalisiert.
 
+###### Art. 2a Kantonale Ausweitung der Öffnungszeiten
+
+<sup>1</sup> Solange die Bedingungen von Artikel 7 Abs. 2 der COVID-19-Verordnung besondere Lage des Bundes erfüllt sind, werden die Öffnungszeiten von Restaurationsbetrieben sowie von Einrichtungen und Betrieben nach Artikel 5abis dieser Verordnung wie folgt erweitert:
+
+- a) öffentliche Gaststätten, einschliesslich der Betriebe in den Skigebieten, dürfen jeden Tag bis 23 Uhr geöffnet haben, auch an Sonn- und Feiertagen;
+- b) Geschäfte, die am Sonntag öffnen dürfen, wie Bäckereien, Käserei-en oder Tankstellenshops, sind an Sonn- und Feiertagen weiterhin geöffnet;
+- c) die aktuellen Öffnungszeiten der wöchentlichen Abendverkäufe gelten weiterhin;
+- d) Vergnügungs- und Freizeiteinrichtungen und betriebe, einschliesslich Casinos, dürfen im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr und am Sonntag geöffnet haben;
+- e) Fitness-Studios dürfen im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr und am Sonntag geöffnet haben;
+- f) die Ausübung von Prostitution und ähnlichen Tätigkeiten ist im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr und am Sonntag erlaubt;
+- g) Museen, Galerien, Touristenattraktionen, Bibliotheken, Ludotheken und Archive dürfen im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr und am Sonntag geöffnet haben.
+
+<sup>2</sup> Wenn die Ausweitungsbedingungen nicht mehr erfüllt sind, gibt der Staat das Ende der kantonalen Ausweitung der Öffnungszeiten bekannt. Ab dem folgenden Tag gelten die Öffnungszeiten gemäss COVID-19-Verordnung besondere Lage des Bundes.
+
 ###### Art. 3 …
 
 ###### Art. 3a Öffentliche Gaststätten
 
 <sup>1</sup> Betriebe mit einem Patent D für eine Diskothek oder ein Kabarett sind geschlossen.
 
-<sup>2</sup> Die übrigen öffentlichen Gaststätten müssen um 23 Uhr schliessen, ausser in der Nacht vom 31. Dezember 2020 auf den 1. Januar 2021, wo sie bis 1 Uhr geöffnet bleiben dürfen. Sie dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken die Zahl der Sitzplätze auf vier Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern zwischen den Tischen oder ergreifen andere effiziente Schutzmassnahmen (zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung des Bundes ist obligatorisch.
+<sup>2</sup> Unter Vorbehalt des Bundesrechts müssen die übrigen öffentlichen Gaststätten um 23 Uhr schliessen, ausser in der Nacht vom 24. auf den 25. Dezember 2020 und in der Nacht vom 31. Dezember 2020 auf den 1. Januar 2021, wo sie bis 1 Uhr geöffnet bleiben dürfen. Sie dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken die Zahl der Sitzplätze auf 4 Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern zwischen den Tischen oder ergreifen andere effiziente Schutzmassnahmen (zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes ist obligatorisch.
 
 <sup>3</sup> Die Verantwortlichen der öffentlichen Gaststätten sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden. Zu diesem Zweck verwenden sie ein einfaches und sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang zusätzlich zu den Daten laut Bundesrecht für jede Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
 
@@ -254,6 +268,8 @@ beschliesst:
 | 04.12.2020 | Art. 13a Abs. 1 | geändert | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13a Abs. 2 | eingefügt | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 14 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
+| 14.12.2020 | Art. 2a | eingefügt | 12.12.2020 | ROF 2020_180 |
+| 14.12.2020 | Art. 3a Abs. 2 | geändert | 12.12.2020 | ROF 2020_180 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -266,8 +282,10 @@ beschliesst:
 | Art. 2 Abs. 2, b) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 2, c) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 2, g) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2a | eingefügt | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3 | aufgehoben | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
