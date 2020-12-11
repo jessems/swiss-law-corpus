@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "810.511"
 title: "Ausführungsbestimmungen über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-20"
-source: "https://gdb.ow.ch/api/de/texts_of_law/810.511/versions/1468/show_as_json"
+version: "2020-12-12"
+source: "https://gdb.ow.ch/api/de/texts_of_law/810.511/versions/1476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33008"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
-vom 30.10.2020 (Stand 20.11.2020)
+vom 30.10.2020 (Stand 12.12.2020)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -29,11 +29,16 @@ beschliesst:
 
 <sup>2</sup> Die Massnahmen dienen dazu, die Verbreitung des Coronavirus (Covid-19) zu verhindern und Übertragungsketten zu unterbrechen.
 
-###### Art. 2 Veranstaltungen
+###### Art. 1a \* Öffnungszeiten
 
-<sup>1</sup> In Abweichung von Art. 6 Abs. 1 der Covid-19-Verordnung besondere Lage[^5] wird die maximale Anzahl Personen an Veranstaltungen auf 30 Personen begrenzt. Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen.
+<sup>1</sup> In Abweichung von Art. 5a Abs. 1 Bst. b Ziff. 1 und Art. 5abis der Covid-19-Verordnung besondere Lage gilt:
 
-<sup>2</sup> Für Veranstaltungen im Familien- und Freundeskreis (private Veranstaltungen), die nicht in öffentlich-zugänglichen Einrichtungen und Betrieben stattfinden, gelten die bundesrechtlichen Bestimmungen (höchstens 10 teilnehmende Personen).
+- a. Restaurations-, Bar- und Clubbetriebe dürfen bis 22.00 Uhr geöffnet bleiben;
+- b. Einkaufsläden können an Sonntagen geöffnet bleiben.
+
+<sup>2</sup> Die Abweichungen gelten, solange die Voraussetzungen gemäss Art. 7 Abs. 2 der Covid-19-Verordnung besondere Lage erfüllt sind.
+
+###### Art. 2 \* …
 
 ###### Art. 2a \* Kontaktdaten von Gästen in Restaurations-, Bar- und Clubbetrieben
 
@@ -49,7 +54,7 @@ beschliesst:
 
 ###### Art. 4 Publikation und Inkrafttreten
 
-<sup>1</sup> Die Publikation dieser Ausführungsbestimmungen erfolgt über die geeigneten Kanäle (Homepage, Medien, soziale Medien; Art. 10 Publikationsgesetz[^6]) sowie im nächsten Amtsblatt. Sie werden in der elektronischen Gesetzesdatenbank aufgenommen.
+<sup>1</sup> Die Publikation dieser Ausführungsbestimmungen erfolgt über die geeigneten Kanäle (Homepage, Medien, soziale Medien; Art. 10 Publikationsgesetz[^5]) sowie im nächsten Amtsblatt. Sie werden in der elektronischen Gesetzesdatenbank aufgenommen.
 
 <sup>2</sup> Diese Ausführungsbestimmungen treten am 2. November 2020 in Kraft.
 
@@ -65,7 +70,8 @@ aufgehobener Erlass:
 
 geändert durch:
 
-- Nachtrag vom 17. November 2020, in Kraft seit 20. November 2020 (OGS 2020, 47)
+- Nachtrag vom 17. November 2020, in Kraft seit 20. November 2020 (OGS 2020, 47),
+- Nachtrag vom 11. Dezember 2020, in Kraft seit 12. Dezember 2020 (OGS 2020, 55)
 
 OGS 2020, 45
 
@@ -75,17 +81,20 @@ OGS 2020, 45
 |---|---|---|---|---|
 | 30.10.2020 | 02.11.2020 | Erlass | Erstfassung | OGS 2020, 45 |
 | 17.11.2020 | 20.11.2020 | Art. 2a | eingefügt | OGS 2020, 47 |
+| 11.12.2020 | 12.12.2020 | Art. 1a | eingefügt | OGS 2020, 55 |
+| 11.12.2020 | 12.12.2020 | Art. 2 | aufgehoben | OGS 2020, 55 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.10.2020 | 02.11.2020 | Erstfassung | OGS 2020, 45 |
+| Art. 1a | 11.12.2020 | 12.12.2020 | eingefügt | OGS 2020, 55 |
+| Art. 2 | 11.12.2020 | 12.12.2020 | aufgehoben | OGS 2020, 55 |
 | Art. 2a | 17.11.2020 | 20.11.2020 | eingefügt | OGS 2020, 47 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: GDB 810.1
 [^4]: GDB 133.11
-[^5]: SR 818.101.26
-[^6]: GDB 131.1
+[^5]: GDB 131.1
