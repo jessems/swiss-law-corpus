@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-11"
-source: "https://www.lexfind.ch/tolv/192233/de"
+version: "2020-12-12"
+source: "https://www.lexfind.ch/tolv/192264/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 11.12.2020)
+vom 04.11.2020 (Stand 12.12.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -55,17 +55,11 @@ SR 818.101.24
 2)
 
 815.123
-
-2
-
 Art. 2a *
-Beschränkung der Öffnungszeiten
-1
-In Abweichung von Artikel 5a Absatz 1 Buchstabe b Covid-19-Verordnung besondere Lage müssen Restaurationsbetriebe zwischen 21.00 Uhr und 06.00
-Uhr geschlossen bleiben.
-2
 
-Absatz 1 gilt nicht für Imbiss-Betriebe (Take-away), Betriebskantinen, Lieferdienste für Mahlzeiten und Restaurationsbetriebe für Hotelgäste. *
+2
+…
+
 Art. 3
 Kontaktdaten von Gästen
 1
@@ -104,42 +98,23 @@ Empfehlung zur Verwendung der SwissCovid-App mittels Aushang, Flyern oder
 anderen geeigneten Medien hinweisen.
 
 2.2 Veranstaltungen
-Art. 6
-Höchstzahl
-1
-In Abweichung von Artikel 6 Absatz 1 der Covid-19-Verordnung besondere
-Lage beträgt die zulässige Höchstzahl für Veranstaltungen 15 Personen.
+Art. 6 *
 
-3
-2
+…
 
-815.123
-Der Begrenzung gemäss Absatz 1 unterliegen nicht
+Art. 7 *
 
-a
-b*
-c*
-
-Versammlungen von Vertretungen staatlicher Behörden, wie namentlich
-Zusammenkünfte von Vertretungen kantonaler Exekutivbehörden,
-Prüfungen, die notwendiger Bestandteil eines Bildungsgangs oder dessen
-Abschlusses sind und für deren Durchführung eine Präsenz vor Ort erforderlich ist,
-Beerdigungen.
-
-Art. 7
-Messen und Gewerbeausstellungen
-1
-In Ergänzung zu Artikel 6 Absatz 3 der Covid-19-Verordnung besondere Lage
-sind Messen auch im Aussenbereich verboten.
-2
-
-Gewerbeausstellungen sind verboten.
+…
 
 Art. 8
 Märkte
 1
 An Märkten dürfen keine Speisen und Getränke zur Konsumation vor Ort
 angeboten werden.
+
+3
+
+815.123
 
 2.3 Bildungseinrichtungen
 Art. 9
@@ -164,10 +139,6 @@ für Personen, die nachweisen können, dass sie aus besonderen Gründen,
 insbesondere medizinischen, keine Gesichtsmasken tragen können, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind,
 für alle Personen in Situationen, in denen das Tragen einer Gesichtsmaske den Unterricht wesentlich erschwert, wobei andere, geeignete Massnahmen zum Schutz vor Ansteckung zu treffen sind.
 
-815.123
-
-4
-
 Art. 11
 Sportunterricht
 1
@@ -189,61 +160,44 @@ Im Unterricht im Bereich Künste bzw. Kultur auf der Sekundarstufe I und II
 dürfen Proben stattfinden, wenn eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten wird; auf das Tragen einer Gesichtsmaske kann
 verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten.
 
-2.4 Sport
-Art. 13
-Mannschaftssportarten
-1
-Wettkampfspiele und Trainingsbetrieb von Mannschaftssportarten sind mit
-Ausnahme der beiden obersten Ligen in den Sportarten Fussball, Eishockey,
-Handball, Volleyball und Unihockey verboten.
-Art. 14
-Kinder und Jugendliche
-1
-In Abweichung von Artikel 6e Absatz 1 Buchstabe a der Covid-19-Verordnung
-besondere Lage sind für Kinder und Jugendliche vor ihrem 16. Geburtstag zudem die Ausübung von Sportarten, deren Durchführung einen dauernden engen Körperkontakt bedingt, namentlich Tanzsportarten, Schwingen, Ringen,
-American Football, Rugby sowie Kampfsportarten wie Judo und Karate verboten.
-Art. 15
-Trainings ohne Körperkontakt
-1
-Erlaubt sind Trainings ohne Körperkontakt sowie der geleitete Trainingsbetrieb in Kleingruppen von höchstens 15 Personen unter Einhaltung der bundesrechtlichen Vorschriften.
-
-5
-
 815.123
+
+4
+
+2.4 … *
+Art. 13 *
+
+…
+
+Art. 14 *
+
+…
+
+Art. 15 *
+
+…
 
 2.5 Öffentlich zugängliche Einrichtungen
 Art. 16
 1
-Die folgenden öffentlich zugänglichen Einrichtungen sind, unter Vorbehalt von
-Absatz 2, für das Publikum geschlossen:
-a
-b
-c
-d
-e
-f
-g
-
-Museen,
-Lesesäle, namentlich von Bibliotheken und Archiven,
-Kinos,
-Konzerthäuser,
-Theater,
-Casinos und Spielhallen,
-Sport- und Fitnesszentren, einschliesslich Kletterhallen, Eissportanlagen,
-Leichtathletikstadien und dergleichen,
-h
-Schwimmbäder,
-i
-Wellnesszentren, ausser sie gehören zu einem Hotel und stehen nur für
-die Hotelgäste zur Verfügung,
-k
-Bar- und Clubbetriebe,
-l
-Erotikbetriebe.
+Die folgenden öffentlich zugänglichen Einrichtungen sind für das Publikum geschlossen: *
+a* …
+b* …
+c* …
+d* …
+e* …
+f* …
+g* …
+h* …
+i* …
+k * Bar- und Clubbetriebe.
+l* …
 2
-Einrichtungen nach Absatz 1 Buchstaben g und h können im Rahmen von Artikel 13 Absatz 1 und unter Einhaltung der Vorschriften des Bundes für den geleiteten Trainingsbetrieb in Kleingruppen von höchstens 15 Personen genutzt
-werden. Sowohl der Personenkreis als auch die Trainingszeit müssen im Voraus festgelegt werden.
+…*
+
+5
+
+815.123
 
 2.6 Boden- und Waldverbesserungsgenossenschaften *
 Art. 16a * Statutarische Versammlungen und Abstimmungsversammlungen
@@ -256,15 +210,6 @@ bei Boden- und Waldverbesserungen (VBWV) 1) auf dem Schriftweg. Die Bestimmungen
 
 Anstelle einer Orientierungsversammlung gemäss Artikel 19 VBWV informiert
 die Gemeinde die Einwohnerinnen und Einwohner sowie die bekannten Grundeigentümerinnen und -eigentümer im Beizugsgebiet auf schriftlichem Weg.
-1)
-2)
-
-BSG 913.111
-BSG 170.11
-
-815.123
-
-6
 
 3 Zuständigkeiten und Vollzug
 3.1 Allgemeines
@@ -291,6 +236,16 @@ durchführen und soweit erforderlich Zutritt zu den Räumlichkeiten und Örtlich
 Die Regierungsstatthalterinnen und Regierungsstatthalter koordinieren die
 Kontrolle der Umsetzung der Massnahmen zur Bekämpfung der Covid-19 Epidemie in Zusammenarbeit mit der Kantonspolizei, der Wirtschafts-, Energieund Umweltdirektion, der Gesundheits- Sozial- und Integrationsdirektion sowie
 weiteren kantonalen Stellen und den Gemeinden.
+1)
+2)
+
+BSG 913.111
+BSG 170.11
+
+815.123
+
+6
+
 6
 
 Sie sind zuständig für die Anordnung von Massnahmen nach Artikel 9 Absatz
@@ -299,11 +254,6 @@ Art. 18
 Erleichterungen
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig, über Gesuche um Erleichterungen gestützt auf Artikel 7 der Covid-19-Verordnung besondere Lage zu beschliessen.
-
-7
-
-815.123
-
 Art. 19
 Anordnung zusätzlicher Massnahmen
 1
@@ -337,6 +287,10 @@ Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
 
+7
+
+815.123
+
 Art. 20a * Bewilligung für Betreiber von Skigebieten
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
@@ -345,11 +299,6 @@ den Erlass zusätzlicher Vorgaben gemäss Artikel 5c Absatz 5 der Covid-19Verord
 2
 
 Vorbehalten bleiben die Zuständigkeiten der Fachdirektionen und des Regierungsrates gemäss den Artikeln 20b und 20c.
-
-815.123
-
-8
-
 Art. 20b * Epidemiologische Lage
 1
 Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig für die laufende Einschätzung der epidemiologischen Lage im Sinne von Artikel 8 Absatz
@@ -375,6 +324,10 @@ Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
 über den Widerruf der Bewilligung wegen Nichteinhaltung des Schutzkonzepts
 (Art. 5c Abs. 5 Bst. a der Covid-19-Verordnung besondere Lage).
 
+815.123
+
+8
+
 3.2 Gemeinden
 Art. 21
 Unterstützung
@@ -396,11 +349,6 @@ Umfang
 1
 Die Kontrolltätigkeit der Gemeinden erfolgt freiwillig, soweit das Bundesrecht
 nichts anderes vorsieht. *
-
-9
-
-815.123
-
 2
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
@@ -427,6 +375,11 @@ Kontrollen und allfällige Beanstandungen.
 
 Die Kantonspolizei leitet der Geschäftsstelle der Regierungsstatthalterämter
 die Meldungen der Gemeinden weiter und meldet dieser die von ihr durchgeführten Kontrollen und allfällige Beanstandungen.
+
+9
+
+815.123
+
 3
 
 Die Geschäftsstelle der Regierungsstatthalterämter zieht diese Berichte zusammen und informiert die Gemeinden, die Kantonspolizei sowie die Gesundheits-, Sozial- und Integrationsdirektion über die Erkenntnisse.
@@ -442,6 +395,7 @@ e
 f
 g
 h
+i
 
 Adelboden,
 Grindelwald,
@@ -451,19 +405,11 @@ Lauterbrunnen,
 Lenk,
 Meiringen,
 Saanen,
-
-815.123
-
-10
-
-i
-
 Zweisimmen.
+2
 In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
 Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
 zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
-2
-
 3
 
 In Ergänzung zu Artikel 5b Absatz 2 der Covid-19 Verordnung besondere
@@ -476,16 +422,21 @@ Art. 25
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
 
+815.123
+
+10
+
 5 Schlussbestimmungen
 Art. 26
 Aufhebung von Erlassen
 1
 Die folgenden Erlasse werden aufgehoben:
 a
-b
 
 Verordnung vom 9. Juli 2020 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19-Massnahmen-Verordnung)1),
 Verordnung vom 7. Oktober 2020 über die Maskentragpflicht zur Bekämpfung der Covid-19-Epidemie (Maskentragpflichtverordnung) 2).
+
+b
 
 Art. 27
 Aufhebung eines Regierungsratsbeschlusses
@@ -497,21 +448,15 @@ Inkrafttreten und Befristung
 Diese Verordnung tritt am 5. November 2020 um 0.00 Uhr in Kraft.
 2
 
-Die Artikel 2 und 2a sowie 6 bis 16 gelten bis am 14. Dezember 2020. *
+…*
 
+2a
+
+Die Artikel 2, 8 und 16 Absatz 1 Buchstabe k gelten bis zum 22. Januar
+2021. *
 3
 
-Die Artikel 3 bis 5 sowie 16a gelten bis am 31. Januar 2021. *
-
-1)
-2)
-
-BSG 815.123
-BSG 815.124
-
-11
-
-815.123
+Die Artikel 3 bis 5, 9 bis 12 sowie 16a gelten bis am 31. Januar 2021. *
 
 Art. 29
 Ausserordentliche Veröffentlichung
@@ -521,17 +466,21 @@ Veröffentlichung).
 
 Bern, 4. November 2020
 
+1)
+2)
 3)
 
+BSG 815.123
+BSG 815.124
 BSG 103.1
 
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-815.123
+11
 
-12
+815.123
 
 Änderungstabelle - nach Beschluss
 Beschluss
@@ -554,6 +503,29 @@ Beschluss
 10.12.2020
 10.12.2020
 10.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 
 Inkrafttreten
 05.11.2020
@@ -575,6 +547,29 @@ Inkrafttreten
 11.12.2020
 11.12.2020
 11.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
 
 Element
 Erlass
@@ -596,6 +591,29 @@ Art. 20b
 Art. 20c
 Art. 22 Abs. 1
 Art. 24a
+Art. 2a
+Art. 6
+Art. 7
+Titel 2.4
+Art. 13
+Art. 14
+Art. 15
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a
+Art. 16 Abs. 1, b
+Art. 16 Abs. 1, c
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, e
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, g
+Art. 16 Abs. 1, h
+Art. 16 Abs. 1, i
+Art. 16 Abs. 1, k
+Art. 16 Abs. 1, l
+Art. 16 Abs. 2
+Art. 28 Abs. 2
+Art. 28 Abs. 2a
+Art. 28 Abs. 3
 
 Änderung
 Erstfassung
@@ -617,6 +635,29 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 
 BAG-Fundstelle
 20-113
@@ -638,19 +679,62 @@ BAG-Fundstelle
 20-134
 20-134
 20-134
-
-13
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
 
 815.123
+
+12
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. 2 Abs. 1
 Art. 2a
+Art. 2a
 Art. 2a Abs. 2
+Art. 6
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
+Art. 7
+Titel 2.4
+Art. 13
+Art. 14
+Art. 15
+Art. 16 Abs. 1
+Art. 16 Abs. 1, a
+Art. 16 Abs. 1, b
+Art. 16 Abs. 1, c
+Art. 16 Abs. 1, d
+Art. 16 Abs. 1, e
+Art. 16 Abs. 1, f
+Art. 16 Abs. 1, g
+Art. 16 Abs. 1, h
+Art. 16 Abs. 1, i
+Art. 16 Abs. 1, k
+Art. 16 Abs. 1, l
+Art. 16 Abs. 2
 Titel 2.6
 Art. 16a
 Art. 17 Abs. 1
@@ -663,15 +747,38 @@ Art. 22 Abs. 1
 Art. 24a
 Art. 28 Abs. 2
 Art. 28 Abs. 2
+Art. 28 Abs. 2
+Art. 28 Abs. 2a
+Art. 28 Abs. 3
 Art. 28 Abs. 3
 
 Beschluss
 04.11.2020
 27.11.2020
 27.11.2020
+11.12.2020
 10.12.2020
+11.12.2020
 06.11.2020
 06.11.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
 25.11.2020
 25.11.2020
 10.12.2020
@@ -684,15 +791,38 @@ Beschluss
 10.12.2020
 19.11.2020
 27.11.2020
+11.12.2020
+11.12.2020
 25.11.2020
+11.12.2020
 
 Inkrafttreten
 05.11.2020
 30.11.2020
 30.11.2020
+12.12.2020
 11.12.2020
+12.12.2020
 07.11.2020
 07.11.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
+12.12.2020
 25.11.2020
 25.11.2020
 11.12.2020
@@ -705,19 +835,42 @@ Inkrafttreten
 11.12.2020
 20.11.2020
 30.11.2020
+12.12.2020
+12.12.2020
 25.11.2020
+12.12.2020
 
 Änderung
 Erstfassung
 geändert
 eingefügt
+aufgehoben
 geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -725,6 +878,9 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 
@@ -732,9 +888,29 @@ BAG-Fundstelle
 20-113
 20-128
 20-128
+20-136
 20-134
+20-136
 20-116
 20-116
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
+20-136
 20-123
 20-123
 20-134
@@ -747,4 +923,11 @@ BAG-Fundstelle
 20-134
 20-120
 20-128
+20-136
+20-136
 20-123
+20-136
+
+13
+
+815.123
