@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "fr"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6589/show_as_json"
+version: "2020-12-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures économiques destinées à lutter contre les effets d
 
 (OMEP COVID-19)
 
-du 03.06.2020 (version entrée en vigueur le 11.09.2020)
+du 03.06.2020 (version entrée en vigueur le 14.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,9 +54,11 @@ Arrête:
 
 ###### Art. 2 Financement
 
-<sup>1</sup> Un montant de 1'000'000 de francs est attribué à la Direction de la santé et des affaires sociales (DSAS), Service de l'action sociale (SASoc), à charge pour ce dernier de redistribuer ce montant sous forme d'aide à fonds perdu aux institutions et réseaux d'entraide au sens de l'article 3 de la présente ordonnance.
+<sup>1</sup> Un montant de 1'000'000 de francs est attribué à la Direction de la santé et des affaires sociales (DSAS), Service de l'action sociale (SASoc), à charge pour ce dernier de redistribuer ce montant sous forme d'aide à fonds perdu aux institutions et réseaux d'entraide au sens des articles 3, 4 et 5 de la présente ordonnance.
 
-###### Art. 3 Modalités – Distribution des aides alimentaires
+<sup>2</sup> L'aide spéciale COVID peut comprendre des compléments à la dotation nécessaire à sa mise en œuvre.
+
+###### Art. 3 Modalités – Distribution des aides de première nécessité
 
 <sup>1</sup> Les institutions et réseaux d'entraide partenaires sont notamment: Banc Public, Caritas Fribourg, Cartons du Cœur Fribourg, Croix-Rouge fribourgeoise, REPER, SOS Futures mamans, St-Bernard du Cœur.
 
@@ -66,13 +68,13 @@ Arrête:
 
 <sup>1</sup> La tâche d'octroi et de contrôle des aides financières spéciales COVID accordées aux personnes précarisées est confiée à Caritas Fribourg en complément de son mandat ordinaire, conformément à la convention du 28 novembre 2006 avec le Conseil d'Etat, et à l'association Fri-Santé Espace de soins et d'orientation, pour des dépenses de santé, en complément de son mandat ordinaire conformément à la convention du 1<sup>er</sup> janvier 2016.
 
-<sup>2</sup> L'aide spéciale COVID doit permettre de compléter la dotation assujettie à Caritas Fribourg à hauteur de 0,8 équivalents plein-temps (EPT) dès l'entrée en vigueur de la présente ordonnance et jusqu'au 30 septembre 2020.
+<sup>2</sup> L'aide spéciale COVID doit permettre de compléter la dotation de diverses associations jusqu'au 30 avril 2021 au plus tard.
 
 ###### Art. 5 Modalités – Orientation des personnes en situation de précarité
 
 <sup>1</sup> Le conseil aux personnes concernées ainsi que l'information et l'orientation vers les services et associations fournissant des aides spécialisées sont assurés, principalement, par Fribourg pour tous (FpT) dont le SASoc assure la conduite.
 
-<sup>2</sup> L'aide spéciale COVID doit permettre de compléter la dotation assujettie notamment à FpT jusqu'à hauteur de 0,5 EPT au maximum à partir de l'entrée en vigueur de la présente ordonnance, dès que le nombre de sollicitations dépasse la moyenne mensuelle, et jusqu'au 30 septembre 2020.
+<sup>2</sup> …
 
 ###### Art. 6 Collaboration avec la HETS-FR – Veille et enquête
 
@@ -92,10 +94,20 @@ Arrête:
 |---|---|---|---|---|
 | 03.06.2020 | Acte | acte de base | 01.06.2020 | 2020_074 |
 | 01.09.2020 | Art. 7 | introduit | 11.09.2020 | 2020_106 |
+| 14.12.2020 | Art. 2 al. 1 | modifié | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 2 al. 2 | introduit | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 3 | titre modifié | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 4 al. 2 | modifié | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 5 al. 2 | abrogé | 14.12.2020 | 2020_182 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 03.06.2020 | 01.06.2020 | 2020_074 |
+| Art. 2 al. 1 | modifié | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 2 al. 2 | introduit | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 3 | titre modifié | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 4 al. 2 | modifié | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 5 al. 2 | abrogé | 14.12.2020 | 14.12.2020 | 2020_182 |
 | Art. 7 | introduit | 01.09.2020 | 11.09.2020 | 2020_106 |
