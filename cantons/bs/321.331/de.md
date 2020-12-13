@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-23"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5037/show_as_json"
+version: "2020-12-14"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5077/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 23. November 2020)
+Vom 3. November 2020 (Stand 14. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>2</sup> Zulässig ist die Nutzung von Turnhallen und Hallenbädern einschliesslich der Garderoben für Schülerinnen und Schüler der Primarstufe für den obligatorischen und freiwilligen Schulsport sowie die Nutzung von Turnhallen ohne Garderoben für Schülerinnen und Schüler der Sekundarstufe für alternativen Unterricht.
 
-<sup>3</sup> Abs. 1 gilt nicht für professionelle Trainingsaktivitäten und Wettkämpfe gemäss Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage.
+<sup>3</sup> Abs. 1 gilt nicht für Trainingsaktivitäten und Wettkämpfe beziehungsweise Wettkampfspiele gemäss Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage sowie für Prüfungen zur Erlangung eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit. \*
 
 ###### § 3b \* Schliessung von weiteren Einrichtungen und Betrieben
 
@@ -93,41 +93,43 @@ KB 04.11.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | KB 04.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 | Titel geändert | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3 Abs. 3 | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3a | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3b | eingefügt | KB 21.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 3c | eingefügt | KB 21.11.2020 |
 | 19.11.2020 | 23.11.2020 | § 5 Abs. 1 | geändert | KB 21.11.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 | Titel geändert | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3 Abs. 3 | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3a | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3a Abs. 3 | geändert | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3b | eingefügt | KB 16.12.2020 |
+| 08.12.2020 | 23.11.2020 | § 3c | eingefügt | KB 16.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | KB 04.11.2020 |
-| § 3 | 19.11.2020 | 23.11.2020 | Titel geändert | KB 21.11.2020 |
-| § 3 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
-| § 3 Abs. 2 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
-| § 3 Abs. 2, lit. a) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. b) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. c) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. d) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 2, lit. e) | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3 Abs. 3 | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3a | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3b | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
-| § 3c | 19.11.2020 | 23.11.2020 | eingefügt | KB 21.11.2020 |
+| § 3 | 08.12.2020 | 23.11.2020 | Titel geändert | KB 16.12.2020 |
+| § 3 Abs. 1 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
+| § 3 Abs. 2 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
+| § 3 Abs. 2, lit. a) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3 Abs. 2, lit. b) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3 Abs. 2, lit. c) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3 Abs. 2, lit. d) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3 Abs. 2, lit. e) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3 Abs. 3 | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3a | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3a Abs. 3 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
+| § 3b | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
+| § 3c | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
 | § 5 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: § 3 neu befristet bis 13. Dezember 2020, Beschluss vom 19. November 2020 (KB 21.11.2020)
+[^5]: Die Befristung wird neu bis 20. Dezember 2020 festgelegt (RRB vom 8.12.2020, KB 16.12.2020)
