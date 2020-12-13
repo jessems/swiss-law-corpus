@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2020-10-29"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6614/show_as_json"
+version: "2020-12-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6697/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheits
 
 (VMWKG)
 
-vom 28.10.2020 (Fassung in Kraft getreten am 29.10.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 14.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -63,7 +63,7 @@ beschliesst:
 
 ###### Art. 6 Geltungsdauer
 
-<sup>1</sup> Unter Vorbehalt von Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt diese Verordnung bis 31. Dezember 2020 in Kraft.
+<sup>1</sup> Diese Verordnung bleibt bis 19. Januar 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
 
 <sup>2</sup> Sollte die gesundheitliche Lage dies erfordern, kann die Geltungsdauer verlängert werden.
 
@@ -74,9 +74,11 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 28.10.2020 | Erlass | Grunderlass | 29.10.2020 | 2020_136 |
+| 14.12.2020 | Art. 6 Abs. 1 | geändert | 14.12.2020 | 2020_182 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.10.2020 | 29.10.2020 | 2020_136 |
+| Art. 6 Abs. 1 | geändert | 14.12.2020 | 14.12.2020 | 2020_182 |
