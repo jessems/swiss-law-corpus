@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201123/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201123-en-pdf-a.pdf"
+version: "2020-12-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201214/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201214-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 23 November 2020)
+of 2 July 2020 (Status as of 14 December 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -81,6 +81,7 @@ c.
 In the past four weeks, there have been repeated instances of infected persons who have stayed in the country or area concerned entering Switzerland.
 
 1bis Areas on the border with Switzerland with which close economic, social and
+
 cultural exchanges take place may be exempted from inclusion on the list mentioned
 in paragraph 2 even if they meet the requirements set out in paragraph 1.4
 2 The list of countries or areas with an increased risk of infection is set out in the
@@ -159,9 +160,11 @@ which could not be postponed.
 2 The employer shall verify and certify that entering Switzerland is essential in terms
 
 of paragraph 1 letter b.
+
 3 The competent cantonal authority may in justified cases permit further exceptions
 
 from the quarantine requirement or relax certain conditions.
+
 4 For persons who display the symptoms of COVID-19, paragraph 1 does not apply
 
 unless the symptoms have a different cause.
@@ -216,9 +219,20 @@ Annex11
 List of the states and areas with an increased risk of infection
 1. States and areas12
 Andorra
+Croatia
+Georgia
+Hungary
+Jordan
+Lithuania
 Luxembourg
 Montenegro
-Czech Republic
+North Macedonia
+Poland
+Portugal
+San Marino
+Serbia
+Slovenia
+United States of American
 
 2. Areas in neighbouring countries
 Areas in France:
@@ -226,10 +240,35 @@ Areas in France:
 
 Overseas territory of French Polynesia
 
-Areas in Austria:
+Areas in Italy:
+–
 
+Region of Emilia Romagna
+
+–
+
+Region of Friuli Venezia Giulia
+
+–
+
+Region of Veneto
+
+Areas in Austria:
+–
 11
 12
+
+State of Kärnten
+Amended by No I of the FDHA O of 4 Dec. 2020, in force since 14 Dec. 2020
+(AS 2020 5299).
+If a state is on the list, this includes all its areas, islands and overseas territories, even if
+these are not separately listed.
+
+5
+
+818.101.27
+
+6
 
 –
 
@@ -239,15 +278,8 @@ State of Oberösterreich
 
 State of Salzburg
 
-Amended by No I of the FDHA O of 18 Nov. 2020, in force since 23 Nov. 2020
-(AS 2020 4737).
-If a state is on the list, this includes all its areas, islands and overseas territories, even if
-these are not separately listed.
+–
 
-5
-
-818.101.27
-
-6
+State of Steiermark
 
 Disease Control
