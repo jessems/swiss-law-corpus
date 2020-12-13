@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-23"
-source: "https://www.lexfind.ch/tolv/192029/de"
+version: "2020-12-14"
+source: "https://www.lexfind.ch/tolv/192288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Covid-19 zusätzliche Massnahmen: Verordnung
 Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur
 Bekämpfung der Covid-19-Epidemie
 (Covid-19-Verordnung zusätzliche Massnahmen)
-Vom 3. November 2020 (Stand 23. November 2020)
+Vom 3. November 2020 (Stand 14. Dezember 2020)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 40 und 75 des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten
 des Menschen (Epidemiengesetz, EpG) vom 28. September 2012 1), Art. 2 und 8 der Verordnung über
@@ -67,21 +67,6 @@ Take-Away einschliesslich Foodtrucks.
 Das Take-Away-Angebot muss zwischen 23.00 Uhr und 05.00 Uhr eingestellt werden. 13)
 
 1)
-
-SR 818.101
-SR 818.101.26
-SR 818.101.1
-SG 300.100
-Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-
 2)
 3)
 4)
@@ -94,6 +79,20 @@ Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet b
 11)
 12)
 13)
+
+SR 818.101
+SR 818.101.26
+SR 818.101.1
+SG 300.100
+Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
 
 1
 
@@ -110,11 +109,12 @@ Turnhallen, Hallenbäder, Tanzstudios, Fitness- und Wellnesszentren, Eissportanl
 Zulässig ist die Nutzung von Turnhallen und Hallenbädern einschliesslich der Garderoben für Schülerinnen und Schüler der Primarstufe für den obligatorischen und freiwilligen Schulsport sowie die
 Nutzung von Turnhallen ohne Garderoben für Schülerinnen und Schüler der Sekundarstufe für alternativen Unterricht.
 3
-Abs. 1 gilt nicht für professionelle Trainingsaktivitäten und Wettkämpfe gemäss Art. 6e Abs. 1 lit. c
-und d Covid-19-Verordnung besondere Lage.
+Abs. 1 gilt nicht für Trainingsaktivitäten und Wettkämpfe beziehungsweise Wettkampfspiele gemäss
+Art. 6e Abs. 1 lit. c und d Covid-19-Verordnung besondere Lage sowie für Prüfungen zur Erlangung
+eines Studien- oder Lehrabschlusses bei Bildungsgängen im Bereich Sport, Tanz, Bewegung und Gesundheit. 15)
 1
 
-§ 3b 15)
+§ 3b 16)
 1
 
 Schliessung von weiteren Einrichtungen und Betrieben
@@ -128,7 +128,7 @@ oder Bowling- und Billiardcenter);
 c)
 Erotikbetriebe.
 
-§ 3c 16)
+§ 3c 17)
 
 Veranstaltungen
 
@@ -156,23 +156,24 @@ Personen, die aus besonderen Gründen, insbesondere aus medizinischen, keine Ges
 Strafbestimmung
 
 Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 3 – 3c verletzt, wird
-gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 17)
+gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. 18)
 1
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 4. November 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
-der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. 18) § 4 gilt befristet bis zum 17. Januar 2021.
-
+der Covid-19-Epidemie (Covid-19-Verordnung zusätzliche Massnahmen) vom 15. Oktober 2020 aufgehoben. § 3 gilt befristet bis zum 31. Dezember 2020. 19) § 4 gilt befristet bis zum 17. Januar 2021.
 14)
 15)
 16)
 17)
 18)
+19)
 
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
-Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 13. Dezember 2020 (KB 21.11.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Fassung vom 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
+Eingefügt am 19. November 2020, in Kraft seit 23. November 2020 und befristet bis 20. Dezember 2020 (RRB vom 8. 12.2020, KB 16.12.2020)
 Fassung vom 19. November 2020, in Kraft seit 23. November 2020 (KB 21.11.2020)
-§ 3 neu befristet bis 13. Dezember 2020, Beschluss vom 19. November 2020 (KB 21.11.2020)
+Die Befristung wird neu bis 20. Dezember 2020 festgelegt (RRB vom 8.12.2020, KB 16.12.2020)
 
 2
