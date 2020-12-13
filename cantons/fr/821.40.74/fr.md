@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "fr"
-version: "2020-10-29"
-source: "https://www.lexfind.ch/tolv/191685/fr"
+version: "2020-12-14"
+source: "https://www.lexfind.ch/tolv/192309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures de préservation de la
 capacité sanitaire dans le cadre de la lutte contre le
 coronavirus (OMPCS)
-du 28.10.2020 (version entrée en vigueur le 29.10.2020)
+du 28.10.2020 (version entrée en vigueur le 14.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 al. 4 de la loi fédérale du 25 septembre 2020 sur les bases lé gales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de
@@ -79,8 +79,8 @@ Art. 6
 Durée de validité
 1
 Sous réserve de l'article 117 de la Constitution du canton de Fribourg du
-16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 31 décembre
-2020.
+16 mai 2004, la présente ordonnance reste en vigueur jusqu'au 19 janvier
+2021, à minuit.
 2
 Si la situation sanitaire l'exige, sa durée de validité peut être prolongée.
 
@@ -95,38 +95,48 @@ Adoption
 Elément touché
 
 28.10.2020
+14.12.2020
 
 Acte
+Art. 6 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Entrée en
 vigueur
 29.10.2020
+14.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 29.10.2020
+14.12.2020
 
 Source (ROF depuis 2002)
 
 2020_136
+2020_182
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1
 
 Type de
 modification
 acte de base
+modifié
 
 Adoption
 28.10.2020
+14.12.2020
 
 3
 
 2020_136
+2020_182
