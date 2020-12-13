@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "de"
-version: "2020-09-11"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6589/show_as_json"
+version: "2020-12-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.72/versions/6696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen
 
 (WMPA-COVID-19)
 
-vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 14.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,9 +54,11 @@ beschliesst:
 
 ###### Art. 2 Finanzierung
 
-<sup>1</sup> Der Direktion für Gesundheit und Soziales (GSD) werden 1'000'000 Franken zugesprochen, d. h. dem Kantonalen Sozialamt (KSA), das dafür zuständig ist, diesen Betrag in Form von A-fonds-perdu-Hilfe an die Einrichtungen und Netzwerke für gegenseitige Hilfe im Sinne von Artikel 3 dieser Verordnung zu verteilen.
+<sup>1</sup> Der Direktion für Gesundheit und Soziales (GSD) werden 1'000'000 Franken zugesprochen, d. h. dem Kantonalen Sozialamt (KSA), das dafür zuständig ist, diesen Betrag in Form von A-fonds-perdu-Hilfe an die Einrichtungen und Netzwerke für gegenseitige Hilfe im Sinne der Artikel 3, 4 und 5 dieser Verordnung zu verteilen.
 
-###### Art. 3 Modalitäten – Verteilung der Nahrungsmittelhilfe
+<sup>2</sup> Die Corona-Sonderhilfe kann Aufstockungen der nötigen Dotation für ihre Umsetzung beinhalten.
+
+###### Art. 3 Modalitäten – Verteilung der lebensnotwendigen Hilfe
 
 <sup>1</sup> Zu den Einrichtungen und Netzwerken der gegenseitigen Hilfe gehören namentlich: Banc Public, Caritas Freiburg, Cartons du Cœur Fribourg, Freiburgisches Rotes Kreuz, REPER, SOS futures mamans, St-Bernard du Cœur.
 
@@ -66,13 +68,13 @@ beschliesst:
 
 <sup>1</sup> Für die Gewährung und die Kontrolle der Corona-Sonderfinanzhilfen zugunsten von Personen in prekären Verhältnissen ist Caritas Freiburg zuständig, zusätzlich zum ordentlichen Auftrag gemäss Vereinbarung vom 28. November 2006 mit dem Staatsrat, sowie – wenn es sich um Gesundheitsausgaben handelt – der Verein Fri-Santé Raum für Beratung und Behandlung, zusätzlich zum ordentlichen Auftrag gemäss Vereinbarung vom 1. Januar 2016.
 
-<sup>2</sup> Die Corona-Sonderhilfe soll es ermöglichen, die Dotation von Caritas Freiburg ab Inkrafttreten der vorliegenden Verordnung und bis zum 30. September 2020 um 0,8 VZÄ aufzustocken.
+<sup>2</sup> Die Corona-Sonderhilfe soll es ermöglichen, die Dotation von verschiedenen Vereinen bis spätestens zum 30. April 2021 aufzustocken.
 
 ###### Art. 5 Modalitäten – Weiterleitung von Personen in prekären Verhältnissen
 
 <sup>1</sup> Für die Beratung der Betroffenen sowie die Information und die Weiterleitung an die spezialisierten Hilfsdienste und -vereine ist hauptsächlich die Anlaufstelle «Freiburg für alle» (FfA) zuständig, deren Leitung das KSA sicherstellt.
 
-<sup>2</sup> Die Corona-Sonderhilfe soll es ermöglichen, namentlich die Dotation von FfA ab Inkrafttreten der vorliegenden Verordnung und bis zum 30. September 2020 um höchstens 0,5 VZÄ aufzustocken, sobald die Zahl der Anfragen den Monatsdurchschnitt überschritten hat.
+<sup>2</sup> …
 
 ###### Art. 6 Zusammenarbeit mit der HSA-FR – Aufsicht und Erhebung
 
@@ -92,10 +94,20 @@ beschliesst:
 |---|---|---|---|---|
 | 03.06.2020 | Erlass | Grunderlass | 01.06.2020 | 2020_074 |
 | 01.09.2020 | Art. 7 | eingefügt | 11.09.2020 | 2020_106 |
+| 14.12.2020 | Art. 2 Abs. 1 | geändert | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 2 Abs. 2 | eingefügt | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 3 | Titel geändert | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 4 Abs. 2 | geändert | 14.12.2020 | 2020_182 |
+| 14.12.2020 | Art. 5 Abs. 2 | aufgehoben | 14.12.2020 | 2020_182 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 03.06.2020 | 01.06.2020 | 2020_074 |
+| Art. 2 Abs. 1 | geändert | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 2 Abs. 2 | eingefügt | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 3 | Titel geändert | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 4 Abs. 2 | geändert | 14.12.2020 | 14.12.2020 | 2020_182 |
+| Art. 5 Abs. 2 | aufgehoben | 14.12.2020 | 14.12.2020 | 2020_182 |
 | Art. 7 | eingefügt | 01.09.2020 | 11.09.2020 | 2020_106 |
