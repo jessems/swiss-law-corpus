@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "fr"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190970/fr"
+version: "2020-12-14"
+source: "https://www.lexfind.ch/tolv/192307/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance sur les mesures économiques destinées à lutter
 contre les effets du coronavirus par un soutien aux
 personnes nouvellement précarisées et à risque de pauvreté
 (OMEP COVID-19)
-du 03.06.2020 (version entrée en vigueur le 11.09.2020)
+du 03.06.2020 (version entrée en vigueur le 14.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 117 de la Constitution du canton de Fribourg du 16 mai 2004
@@ -70,20 +70,23 @@ Financement
 Un montant de 1'000'000 de francs est attribué à la Direction de la santé et
 des affaires sociales (DSAS), Service de l'action sociale (SASoc), à charge
 pour ce dernier de redistribuer ce montant sous forme d'aide à fonds perdu
-aux institutions et réseaux d'entraide au sens de l'article 3 de la présente ordonnance.
+aux institutions et réseaux d'entraide au sens des articles 3, 4 et 5 de la présente ordonnance.
+2
+L'aide spéciale COVID peut comprendre des compléments à la dotation nécessaire à sa mise en œuvre.
 Art. 3
-Modalités – Distribution des aides alimentaires
+Modalités – Distribution des aides de première nécessité
 1
 Les institutions et réseaux d'entraide partenaires sont notamment: Banc Public, Caritas Fribourg, Cartons du Cœur Fribourg, Croix-Rouge fribourgeoise, REPER, SOS Futures mamans, St-Bernard du Cœur.
-2
-Dans le cadre de l'aide spéciale COVID, la coordination des distributions et
-des sollicitations financières est assurée par le SASoc.
 
 2
 
 COVID-19, personnes nouvellement précarisées et à risque de pauvreté – O
 
 821.40.72
+
+Dans le cadre de l'aide spéciale COVID, la coordination des distributions et
+des sollicitations financières est assurée par le SASoc.
+2
 
 Art. 4
 Modalités – Octroi et contrôle des aides financières accordées
@@ -92,9 +95,8 @@ La tâche d'octroi et de contrôle des aides financières spéciales COVID accor
 soins et d'orientation, pour des dépenses de santé, en complément de son
 mandat ordinaire conformément à la convention du 1er janvier 2016.
 2
-L'aide spéciale COVID doit permettre de compléter la dotation assujettie à
-Caritas Fribourg à hauteur de 0,8 équivalents plein-temps (EPT) dès l'entrée
-en vigueur de la présente ordonnance et jusqu'au 30 septembre 2020.
+L'aide spéciale COVID doit permettre de compléter la dotation de diverses
+associations jusqu'au 30 avril 2021 au plus tard.
 Art. 5
 Modalités – Orientation des personnes en situation de précarité
 1
@@ -102,9 +104,7 @@ Le conseil aux personnes concernées ainsi que l'information et l'orientation
 vers les services et associations fournissant des aides spécialisées sont assurés, principalement, par Fribourg pour tous (FpT) dont le SASoc assure la
 conduite.
 2
-L'aide spéciale COVID doit permettre de compléter la dotation assujettie
-notamment à FpT jusqu'à hauteur de 0,5 EPT au maximum à partir de l'entrée
-en vigueur de la présente ordonnance, dès que le nombre de sollicitations dépasse la moyenne mensuelle, et jusqu'au 30 septembre 2020.
+…
 Art. 6
 Collaboration avec la HETS-FR – Veille et enquête
 1
@@ -132,47 +132,97 @@ Elément touché
 
 03.06.2020
 01.09.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 
 Acte
 Art. 7
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3
+Art. 4 al. 2
+Art. 5 al. 2
 
 Type de
 modification
 acte de base
 introduit
+modifié
+introduit
+titre modifié
+modifié
+abrogé
 
 Entrée en
 vigueur
 01.06.2020
 11.09.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.06.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 11.09.2020
 
 Source (ROF depuis 2002)
 
 2020_074
 2020_106
+2020_182
+2020_182
+2020_182
+2020_182
+2020_182
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 2 al. 1
+Art. 2 al. 2
+Art. 3
+Art. 4 al. 2
+Art. 5 al. 2
 Art. 7
 
 Type de
 modification
 acte de base
+modifié
+introduit
+titre modifié
+modifié
+abrogé
 introduit
 
 Adoption
 03.06.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 01.09.2020
 
 4
 
 2020_074
+2020_182
+2020_182
+2020_182
+2020_182
+2020_182
 2020_106

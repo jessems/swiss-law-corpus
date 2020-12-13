@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.72"
 title: "Verordnung über die wirtschaftlichen Massnahmen zur Abfederung der Auswirkungen des Coronavirus durch Unterstützung von Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind"
 lang: "de"
-version: "2020-09-11"
-source: "https://www.lexfind.ch/tolv/190970/de"
+version: "2020-12-14"
+source: "https://www.lexfind.ch/tolv/192307/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32660"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die wirtschaftlichen Massnahmen zur
 Abfederung der Auswirkungen des Coronavirus durch
 Unterstützung von Personen, die erstmals von Prekarität
 betroffen und armutsgefährdet sind (WMPA-COVID-19)
-vom 03.06.2020 (Fassung in Kraft getreten am 11.09.2020)
+vom 03.06.2020 (Fassung in Kraft getreten am 14.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -68,37 +68,39 @@ Art. 2
 Finanzierung
 1
 Der Direktion für Gesundheit und Soziales (GSD) werden 1'000'000 Franken zugesprochen, d. h. dem Kantonalen Sozialamt (KSA), das dafür zuständig ist, diesen Betrag in Form von A-fonds-perdu-Hilfe an die Einrichtungen
-und Netzwerke für gegenseitige Hilfe im Sinne von Artikel 3 dieser Verordnung zu verteilen.
-Art. 3
-Modalitäten – Verteilung der Nahrungsmittelhilfe
-1
-Zu den Einrichtungen und Netzwerken der gegenseitigen Hilfe gehören namentlich: Banc Public, Caritas Freiburg, Cartons du Cœur Fribourg, Freiburgisches Rotes Kreuz, REPER, SOS futures mamans, St-Bernard du Cœur.
+und Netzwerke für gegenseitige Hilfe im Sinne der Artikel 3, 4 und 5 dieser
+Verordnung zu verteilen.
+2
+Die Corona-Sonderhilfe kann Aufstockungen der nötigen Dotation für ihre
+Umsetzung beinhalten.
+
 2
 
 COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind – V
 
 821.40.72
 
+Art. 3
+Modalitäten – Verteilung der lebensnotwendigen Hilfe
+1
+Zu den Einrichtungen und Netzwerken der gegenseitigen Hilfe gehören namentlich: Banc Public, Caritas Freiburg, Cartons du Cœur Fribourg, Freiburgisches Rotes Kreuz, REPER, SOS futures mamans, St-Bernard du Cœur.
+2
 Im Rahmen der Corona-Sonderhilfe koordiniert das KSA die Verteilung der
 Hilfe und die finanziellen Anfragen.
-2
-
 Art. 4
 
 Modalitäten – Gewährung und Kontrolle der gesprochenen Finanzhilfen
 1
 Für die Gewährung und die Kontrolle der Corona-Sonderfinanzhilfen zugunsten von Personen in prekären Verhältnissen ist Caritas Freiburg zuständig, zusätzlich zum ordentlichen Auftrag gemäss Vereinbarung vom 28. November 2006 mit dem Staatsrat, sowie – wenn es sich um Gesundheitsausgaben handelt – der Verein Fri-Santé Raum für Beratung und Behandlung, zusätzlich zum ordentlichen Auftrag gemäss Vereinbarung vom 1. Januar 2016.
 2
-Die Corona-Sonderhilfe soll es ermöglichen, die Dotation von Caritas Freiburg ab Inkrafttreten der vorliegenden Verordnung und bis zum 30. September 2020 um 0,8 VZÄ aufzustocken.
+Die Corona-Sonderhilfe soll es ermöglichen, die Dotation von verschiedenen Vereinen bis spätestens zum 30. April 2021 aufzustocken.
 Art. 5
 
 Modalitäten – Weiterleitung von Personen in prekären Verhältnissen
 1
 Für die Beratung der Betroffenen sowie die Information und die Weiterleitung an die spezialisierten Hilfsdienste und -vereine ist hauptsächlich die Anlaufstelle «Freiburg für alle» (FfA) zuständig, deren Leitung das KSA sicherstellt.
 2
-Die Corona-Sonderhilfe soll es ermöglichen, namentlich die Dotation von
-FfA ab Inkrafttreten der vorliegenden Verordnung und bis zum 30. September 2020 um höchstens 0,5 VZÄ aufzustocken, sobald die Zahl der Anfragen
-den Monatsdurchschnitt überschritten hat.
+…
 Art. 6
 Zusammenarbeit mit der HSA-FR – Aufsicht und Erhebung
 1
@@ -111,10 +113,18 @@ Geltungsdauer
 1
 Vorausgesetzt, dass diese Verordnung vom Grossen Rat genehmigt wird,
 bleibt sie so lange in Kraft, wie für ihre Umsetzung Durchführungsmassnahmen erforderlich sind. Der Staatsrat hebt sie formell auf, sobald diese Umsetzung abgeschlossen ist.
-2
+
+3
+
+COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind – V
+
+821.40.72
+
 Wird sie vom Grossen Rat nicht genehmigt, so läuft sie am Ende der Frist
 von einem Jahr nach Artikel 117 KV aus.
-3
+2
+
+4
 
 COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet sind – V
 
@@ -124,38 +134,92 @@ COVID-19, Personen, die erstmals von Prekarität betroffen und armutsgefährdet 
 Beschluss
 03.06.2020
 01.09.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 
 Berührtes Element
 Erlass
 Art. 7
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4 Abs. 2
+Art. 5 Abs. 2
 
 Änderungstyp
 Grunderlass
 eingefügt
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.06.2020
-2020_074
 11.09.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+
+Quelle (ASF seit 2002)
+2020_074
+2020_106
+2020_182
+2020_182
+2020_182
+2020_182
+2020_182
+
+Inkrafttreten
+01.06.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+11.09.2020
+
+Quelle (ASF seit 2002)
+2020_074
+2020_182
+2020_182
+2020_182
+2020_182
+2020_182
 2020_106
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 2
+Art. 3
+Art. 4 Abs. 2
+Art. 5 Abs. 2
 Art. 7
 
 Änderungstyp
 Grunderlass
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
 eingefügt
 
 Beschluss
 03.06.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 01.09.2020
 
-4
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.06.2020
-2020_074
-11.09.2020
-2020_106
+5
