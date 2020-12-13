@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "441.310"
 title: "Ordnung für das Wissenschaftliche Personal an der Universität Basel"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/186429/de"
+version: "2020-12-14"
+source: "https://www.lexfind.ch/tolv/223127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2848"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Wissenschaftl. Personal: Ordnung
 441.310
 
 Ordnung für das Wissenschaftliche Personal an der Universität Basel
-Vom 25. April 2013 (Stand 1. Januar 2020)
+Vom 25. April 2013 (Stand 14. Dezember 2020)
 Der Universitätsrat der Universität Basel,
 gestützt auf § 25 lit. i des Vertrags zwischen den Kantonen Basel-Landschaft und Basel-Stadt über
 die gemeinsame Trägerschaft der Universität Basel vom 27. Juni 2006 1),
@@ -37,26 +37,33 @@ ab)
 Klinische Professorinnen und Professoren;
 ac)
 Associate Professorinnen und Professoren;
-ad) 2) Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track (TT AP).
-b) Professorinnen und Professoren ohne Tenure:
+ad)
+Assistenzprofessorinnen und Assistenzprofessoren mit Tenure Track (TT AP).
+b)
+Professorinnen und Professoren ohne Tenure:
 ba)
 SNF Förderprofessorinnen und SNF Förderprofessoren;
 bb)
 Assistenzprofessorinnen und Assistenzprofessoren.
 c)
 Titularprofessorinnen und Titularprofessoren;
-d) Privatdozierenden;
+d)
+Privatdozierenden;
 e)
 Assistierenden und Hilfsassistierenden;
 f)
 Universitätsdozierenden;
-g) Wissenschaftlichen Mitarbeitenden;
-h) 3) Lehrbeauftragten;
-i) 4) Gäste.
+g)
+Wissenschaftlichen Mitarbeitenden;
+2)
+h)
+Lehrbeauftragten;
+i) 3)
+Gäste.
 1
 
-… 5)
-Für die Einhaltung der Bestimmungen dieser Ordnung sind die Fakultäten bzw. das Rektorat zuständig, soweit nichts anderes festgelegt ist. Die Fakultäten können im Rahmen dieser Ordnung Ausfüh rungsbestimmungen erlassen. 6)
+… 4)
+Für die Einhaltung der Bestimmungen dieser Ordnung sind die Fakultäten bzw. das Rektorat zuständig, soweit nichts anderes festgelegt ist. Die Fakultäten können im Rahmen dieser Ordnung Ausfüh rungsbestimmungen erlassen. 5)
 3
 4
 
@@ -78,10 +85,8 @@ an der Universität. Das Recht, den Titel zu führen, erlischt beim Ausscheiden 
 3)
 4)
 5)
-6)
 
 SG 442.400.
-Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Eingefügt am 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Aufgehoben am 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
@@ -106,7 +111,8 @@ Universitäre Grade
 Folgende Grade können an der Universität Basel erworben werden:
 a)
 durch Habilitation: Dr. habil. gemäss der Habilitationsordnung;
-b) durch Promotion: Doktor gemäss den fakultären Promotionsordnungen;
+b)
+durch Promotion: Doktor gemäss den fakultären Promotionsordnungen;
 c)
 durch Bachelor- bzw. Masterabschluss: Bachelor bzw. Master gemäss den fakultären Studien- und Prüfungsordnungen.
 
@@ -151,30 +157,32 @@ Ferien sind grundsätzlich während der vorlesungsfreien Zeit zu nehmen.
 
 § 8
 
-Forschungssemester 7)
+Forschungssemester 6)
 
 Professorinnen und Professoren gemäss § 1 Abs. 2 lit. a) haben erstmals nach acht Semestern und
 nach dem Forschungssemester jeweils nach weiteren acht Semestern Anspruch auf Gewährung eines
 Forschungssemesters. Davon ausgenommen sind Assistenzprofessorinnen und -professoren mit
-Tenure Track. Über eine allfällige teilweise Anrechnung der Tenure-Track-Phase bei der ersten Beantragung eines Forschungssemesters entscheidet das Rektorat. 8)
+Tenure Track. Über eine allfällige teilweise Anrechnung der Tenure-Track-Phase bei der ersten Beantragung eines Forschungssemesters entscheidet das Rektorat. 7)
 2
 Professorinnen und Professoren, die nicht an der Universität Basel angestellt sind, benötigen zudem
 die Zustimmung ihrer Anstellungsbehörde.
 3
 Anträge auf Forschungssemester sind mit einer Stellungnahme der zuständigen Fakultät rechtzeitig
-beim Rektorat einzureichen, so dass ein Entscheid im vorangehenden Semester erfolgen kann. 9)
+beim Rektorat einzureichen, so dass ein Entscheid im vorangehenden Semester erfolgen kann. 8)
 4
 Die Gesuche müssen folgenden Erfordernissen genügen:
-a) 10) Angabe des genauen Zeitraums des gewünschten Forschungssemesters;
-b) Eingehende Begründung des Gesuchs;
+a) 9)
+Angabe des genauen Zeitraums des gewünschten Forschungssemesters;
+b)
+Eingehende Begründung des Gesuchs;
 c)
 Darlegung des Forschungsprojekts und -programms;
 1
 
+6)
 7)
 8)
 9)
-10)
 
 Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
 Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
@@ -185,22 +193,25 @@ Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
 
 Wissenschaftl. Personal: Ordnung
 
+d)
+e)
+f)
+g) 10)
+
 441.310
 
-d)
-
-Nachweis der Stellvertretungsregelung in Bezug auf Lehre und Betreuung von Studierenden
-und Doktorierenden;
-e)
-Hinweis auf allfällige aktuelle fakultätsinterne bzw. gesamtuniversitäre Funktionen der Gesuchstellerin oder des Gesuchstellers und die entsprechende Stellvertretungsregelung;
-f)
+Nachweis der Stellvertretungsregelung in Bezug auf Lehre und Betreuung von Studierenden und Doktorierenden;
+Hinweis auf allfällige aktuelle fakultätsinterne bzw. gesamtuniversitäre Funktionen der
+Gesuchstellerin oder des Gesuchstellers und die entsprechende Stellvertretungsregelung;
 Angaben über allfällige Kostenfolgen für Stellvertretungen in der Lehre;
-g) 11) Angaben zu den bisherigen Forschungssemestern der Gesuchstellerin oder des Gesuchstellers.
+Angaben zu den bisherigen Forschungssemestern der Gesuchstellerin oder des Gesuchstellers.
+
 Tritt die Gesuchstellerin oder der Gesuchsteller vor Ablauf von zwei Jahren nach Beendigung des
-Forschungssemesters von der Professur zurück, kann das Rektorat das während des Forschungssemesters bezogene Gehalt wie folgt zurückverlangen: 12)
+Forschungssemesters von der Professur zurück, kann das Rektorat das während des Forschungssemesters bezogene Gehalt wie folgt zurückverlangen: 11)
 a)
 bei Rücktritt innert eines Jahres seit Abschluss: 100% des bezogenen Gehalts;
-b) bei Rücktritt nach einem Jahr, aber innert zwei Jahren seit Abschluss: 50% des bezogenen
+b)
+bei Rücktritt nach einem Jahr, aber innert zwei Jahren seit Abschluss: 50% des bezogenen
 Gehalts.
 5
 
@@ -231,7 +242,8 @@ Das Berufungsverfahren wird in der Berufungsordnung geregelt.
 Die Anstellung setzt voraus:
 a)
 Forschungskompetenz;
-b) Lehrkompetenz;
+b)
+Lehrkompetenz;
 c)
 Sozial- und Führungskompetenz.
 Die Wahrnehmung familiärer Betreuungspflichten wird dabei angemessen berücksichtigt.
@@ -243,7 +255,8 @@ Anstellung
 Die Anstellung erfolgt unbefristet oder befristet.
 Jede Professur ist in der Regel einer Fakultät zugeordnet. In begründeten Fällen sind Doppelprofessuren mit Anbindung an zwei Fakultäten oder an zwei Hochschulen möglich.
 3
-TTAP sind unabhängig vom Beschäftigungsgrad in der Regel auf fünf Jahre befristet, wobei bei Vorliegen triftiger Gründe die Dauer um maximal zwei Jahre verlängert werden kann.
+TTAP sind unabhängig vom Beschäftigungsgrad in der Regel auf fünf Jahre befristet, wobei in begründeten Fällen die Dauer durch die Fakultät und mit Zustimmung des Rektorats um maximal zwei
+Jahre verlängert werden kann. 12)
 1
 2
 
@@ -254,11 +267,13 @@ Aufgaben
 Professorinnen und Professoren geniessen Freiheit in Forschung und Lehre. Sie nehmen ihre Aufgaben im Rahmen der universitären Vorgaben in Lehre inkl. Prüfungswesen, Forschung, Dienstleistungen, Nachwuchsförderung und Selbstverwaltung wahr.
 1
 
+10)
 11)
 12)
 
 Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
 Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
+Fassung vom 19. Oktober 2020, in Kraft seit 14. Dezember 2020 (KB 09.12.2020)
 
 3
 
@@ -296,18 +311,21 @@ Das Rektorat regelt das Evaluationsverfahren.
 4
 Die Evaluation prüft die Kriterien Forschung, Lehre, Sozial- und Führungskompetenz sowie Selbstverwaltung, insbesondere:
 a)
-Wissenschaftliche Aktivitäten im akademischen, gesellschaftlichen und wirtschaftlichen Umfeld sowie deren Niederschlag in Publikations- und Vortragstätigkeit sowie in Kooperationen
-mit Dritten;
-b) Lehrtätigkeit und deren Qualität;
+Wissenschaftliche Aktivitäten im akademischen, gesellschaftlichen und wirtschaftlichen
+Umfeld sowie deren Niederschlag in Publikations- und Vortragstätigkeit sowie in Kooperationen mit Dritten;
+b)
+Lehrtätigkeit und deren Qualität;
 c)
 Betreuung von Studierenden und Doktorierenden sowie deren Arbeiten;
-d) Eingebrachte Forschungsmittel;
+d)
+Eingebrachte Forschungsmittel;
 e)
 Internationale Kontakte;
 f)
 Engagement in der akademischen Selbstverwaltung;
-g) Akademische und gesellschaftliche Relevanz und Potenzial der Aktivitäten mit Bezug auf die
-strategische Ausrichtung der Universität.
+g)
+Akademische und gesellschaftliche Relevanz und Potenzial der Aktivitäten mit Bezug auf
+die strategische Ausrichtung der Universität.
 1
 
 Die Evaluation der Forschungsleistung erfolgt durch den Einbezug externer Gutachten. Die Evaluation der Lehrleistung wird durch die zuständige universitäre Stelle beurteilt.
@@ -350,11 +368,12 @@ Voraussetzungen
 Die Anstellung als Assistenzprofessorin oder Assistenzprofessor setzt voraus:
 a)
 eine Promotion;
-b) mehrjährige ausgewiesene Forschungstätigkeit mit hochrangigen Publikationen im In- oder
-Ausland;
+b)
+mehrjährige ausgewiesene Forschungstätigkeit mit hochrangigen Publikationen im Inoder Ausland;
 c)
 Nachweis didaktischer und pädagogischer Fähigkeiten und Lehrerfahrung;
-d) in der Regel internationale wissenschaftliche Vernetzung;
+d)
+in der Regel internationale wissenschaftliche Vernetzung;
 e)
 Sozialkompetenz.
 
@@ -372,8 +391,8 @@ Die zu besetzende Assistenzprofessur ist durch die Fakultät auszuschreiben.
 Die Anstellung erfolgt für fünf Jahre befristet, voll- oder teilzeitlich auf Antrag der Fakultät durch
 das Rektorat.
 3
-Eine Assistenzprofessur kann in begründeten Fällen durch die Fakultät und mit der Zustimmung des
-Rektorats um höchstens ein Jahr verlängert werden. Dabei wird insbesondere die Wahrnehmung familiärer Verpflichtungen berücksichtigt.
+Eine Assistenzprofessur kann in begründeten Fällen durch die Fakultät und mit Zustimmung des
+Rektorats um maximal zwei Jahre verlängert werden. Dabei wird unter anderem die Wahrnehmung familiärer Verpflichtungen berücksichtigt. 13)
 1
 2
 
@@ -408,7 +427,12 @@ Kategorien
 Assistierende sind
 a)
 Doktorierende;
-b) Postdoktorierende.
+b)
+Postdoktorierende.
+
+13)
+
+Fassung vom 19. Oktober 2020, in Kraft seit 14. Dezember 2020 (KB 09.12.2020)
 
 5
 
@@ -424,7 +448,8 @@ Voraussetzungen
 Die Anstellung als Assistentin oder Assistent setzt voraus:
 a)
 Mastergrad bzw. ein Äquivalent;
-b) Bereitschaft zur didaktischen und wissenschaftlichen Weiterbildung;
+b)
+Bereitschaft zur didaktischen und wissenschaftlichen Weiterbildung;
 c)
 Sozialkompetenz.
 
@@ -433,9 +458,9 @@ Sozialkompetenz.
 Anstellung
 
 Die Anstellung von Assistierenden erfolgt in der Regel mittels Ausschreibung durch die zuständige
-Gliederungseinheit in Zusammenarbeit mit dem Personaldienst. 13)
+Gliederungseinheit in Zusammenarbeit mit dem Personaldienst. 14)
 2
-Der Beschäftigungsgrad beträgt mindestens 60 Stellenprozente, wobei Ausnahmen bei Wahrnehmung familiärer Verpflichtungen oder einer gleichzeitig anderen Anstellung mit vergleichbarer Quali fizierungsmöglichkeit möglich sind. 14)
+Der Beschäftigungsgrad beträgt mindestens 60 Stellenprozente, wobei Ausnahmen bei Wahrnehmung familiärer Verpflichtungen oder einer gleichzeitig anderen Anstellung mit vergleichbarer Quali fizierungsmöglichkeit möglich sind. 15)
 1
 
 § 23
@@ -447,17 +472,17 @@ mit Möglichkeit auf Verlängerung um drei Jahre. Bei negativer Beurteilung der 
 Leistungen des ersten Jahres oder bei fehlenden Erfolgsaussichten des Promotionsprojektes wird die
 Anstellung nicht verlängert. In begründeten Fällen kann die Anstellung um höchstens ein weiteres Jahr
 verlängert werden, insbesondere falls es für die wissenschaftliche Ausbildung zwingend notwendig ist
-oder bei Wahrnehmung familiärer Verpflichtungen. 15)
+oder bei Wahrnehmung familiärer Verpflichtungen. 16)
 2
 Eine Assistenz mit Promotion und Stellenziel Habilitation ist befristet auf zwei Jahre mit Möglichkeit
 auf Verlängerung um vier Jahre. Eine Assistenz mit Promotion ohne Habilitationsziel ist befristet auf
 zwei Jahre mit der Möglichkeit auf zweimalige Verlängerung um jeweils zwei Jahre. Bei negativer
 Beurteilung der wissenschaftlichen Leistungen der ersten beiden Jahre entfällt die Möglichkeit auf
 Verlängerung der Anstellung. In begründeten Fällen kann die Anstellung um höchstens ein weiteres
-Jahr verlängert werden, insbesondere falls es für die wissenschaftliche Ausbildung zwingend notwendig ist oder bei Wahrnehmung familiärer Verpflichtungen. 16)
+Jahr verlängert werden, insbesondere falls es für die wissenschaftliche Ausbildung zwingend notwendig ist oder bei Wahrnehmung familiärer Verpflichtungen. 17)
 3
 Projektassistenzen sind entsprechend der in der Post-/Doktoratsvereinbarung festgelegten Laufzeit
-befristet. Dabei dürfen sie die maximale Anstellungsdauer gemäss Abs. 1 bzw. Abs. 2 nicht überschreiten. 17)
+befristet. Dabei dürfen sie die maximale Anstellungsdauer gemäss Abs. 1 bzw. Abs. 2 nicht überschreiten. 18)
 1
 
 § 24
@@ -466,10 +491,10 @@ Aufgaben
 
 Der Schwerpunkt der Tätigkeit der Assistierenden liegt in der Forschung und der Lehre. Sie beteiligen sich auch in der Dienstleistung und Selbstverwaltung.
 2
-Die Lehrverpflichtung von Assistierenden mit Master oder Äquivalent und mit Doktorat beträgt während des Semesters maximal 20% des Beschäftigungsgrades. 18)
+Die Lehrverpflichtung von Assistierenden mit Master oder Äquivalent und mit Doktorat beträgt während des Semesters maximal 20% des Beschäftigungsgrades. 19)
 3
 Über die gesamte Dauer der Anstellung müssen mindestens 60% des Beschäftigungsgrades für die
-eigene Forschungsarbeit zur Verfügung stehen. 19)
+eigene Forschungsarbeit zur Verfügung stehen. 20)
 4
 Die Aufgaben von Assistierenden müssen innerhalb der Anstellungszeit die Erreichung der nächst
 höheren wissenschaftlichen Qualifikation ermöglichen.
@@ -477,13 +502,13 @@ höheren wissenschaftlichen Qualifikation ermöglichen.
 Der Aufgabenbereich und die Zuständigkeit werden von der zuständigen Gliederungseinheit in Zusammenarbeit mit dem Personaldienst in einer Stellenbeschreibung festgelegt.
 1
 
-13)
 14)
 15)
 16)
 17)
 18)
 19)
+20)
 
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Fassung vom 20. Januar 2016, wirksam seit 1. Februar 2017 (KB 10.02.2016)
@@ -504,7 +529,7 @@ Wissenschaftl. Personal: Ordnung
 Hilfsassistierende
 
 Studierende können als Hilfsassistierende für eine maximale Arbeitszeit von durchschnittlich 12 Wochenstunden (624 Stunden pro Jahr bzw. 28 Stellenprozente) angestellt werden. Eine Anstellung darf
-insgesamt fünf Jahre nicht überschreiten. 20)
+insgesamt fünf Jahre nicht überschreiten. 21)
 2
 Sie können im Rahmen von Tutoriaten in die Lehre einbezogen werden.
 3
@@ -521,7 +546,7 @@ Aufgabe der Universitätsdozierenden ist die Aufrechterhaltung einer hohen Quali
 2
 Der Schwerpunkt der Tätigkeit der Universitätsdozierenden liegt in der Lehre. Dabei umfasst eine
 Vollzeitstelle in der Regel 12 Semesterwochenstunden. Das Lehrpensum kann von den Fakultäten unter Berücksichtigung der Art der Lehrtätigkeit, der Forschungstätigkeit, der studentischen Betreuungsaufgaben und anderer ihr bzw. ihm anvertrauter besonderer organisatorischer Aufgaben im Rahmen
-von 10 bis 16 Wochenstunden flexibel festgesetzt werden. Das Lehrpensum ist in der Stellenbeschreibung festzuhalten. Der Beschäftigungsgrad beträgt mindestens vier Semesterwochenstunden. 21)
+von 10 bis 16 Wochenstunden flexibel festgesetzt werden. Das Lehrpensum ist in der Stellenbeschreibung festzuhalten. Der Beschäftigungsgrad beträgt mindestens vier Semesterwochenstunden. 22)
 3
 Die Universitätsdozierenden beteiligen sich in der Selbstverwaltung.
 4
@@ -534,7 +559,8 @@ Der Aufgabenbereich und die Zuständigkeit werden von der zuständigen Gliederun
 Universitätsdozentinnen und Universitätsdozenten werden in folgenden Kategorien unterteilt:
 a)
 befristete Universitätsdozenturen;
-b) unbefristete Universitätsdozenturen.
+b)
+unbefristete Universitätsdozenturen.
 
 § 28
 1
@@ -546,10 +572,12 @@ Voraussetzungen
 Die Anstellung als Universitätsdozentin oder Universitätsdozent setzt voraus:
 a)
 in der Regel eine Promotion;
-b) ausgewiesene didaktische Fähigkeiten und Lehrerfahrung;
+b)
+ausgewiesene didaktische Fähigkeiten und Lehrerfahrung;
 c)
 wissenschaftliche Kompetenz;
-d) Bereitschaft zur stetigen (didaktischen und wissenschaftlichen) Weiterbildung;
+d)
+Bereitschaft zur stetigen (didaktischen und wissenschaftlichen) Weiterbildung;
 e)
 Sozialkompetenz.
 
@@ -565,8 +593,8 @@ wiederholenden Lehrbereich eines Curriculums, der in der Regel subsidiären Char
 Ist keine regelmässige curriculare Einbindung vorgesehen, wird ein Lehrauftrag vergeben.
 1
 
-20)
 21)
+22)
 
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
@@ -607,10 +635,12 @@ Die Anstellung als Wissenschaftliche Mitarbeiterin oder Wissenschaftlicher Mitar
 Regel voraus:
 a)
 einen Universitätsabschluss;
-b) spezielle wissenschaftliche Kompetenzen und Erfahrungen entsprechend dem Arbeitsschwerpunkt;
+b)
+spezielle wissenschaftliche Kompetenzen und Erfahrungen entsprechend dem Arbeitsschwerpunkt;
 c)
 Bereitschaft zur wissenschaftlichen Weiterbildung;
-d) Sozialkompetenz.
+d)
+Sozialkompetenz.
 1
 
 § 33
@@ -699,7 +729,7 @@ Die Titularprofessorinnen bzw. Titularprofessoren verpflichten sich, wissenschaf
 Überprüfung der wissenschaftlichen Voraussetzungen
 
 Die Fakultät prüft alle fünf Jahre, ob die wissenschaftlichen Voraussetzungen für die Titularprofessur
-noch gegeben sind und erstattet dem Regenzausschuss Bericht. 22)
+noch gegeben sind und erstattet dem Regenzausschuss Bericht. 23)
 2
 Werden die mit der Titularprofessur verbundenen und von der Fakultät festgelegten Verpflichtungen
 nicht oder nur teilweise erfüllt, so beantragt sie der Regenz Entzug des Titels.
@@ -729,14 +759,14 @@ Die Privatdozierenden verpflichten sich, wissenschaftlich tätig zu bleiben.
 Überprüfung der wissenschaftlichen Voraussetzungen
 
 Die Fakultät prüft alle fünf Jahre, ob die wissenschaftlichen Voraussetzungen für die Privatdozentur
-noch gegeben sind und erstattet dem Regenzausschuss Bericht. 23)
+noch gegeben sind und erstattet dem Regenzausschuss Bericht. 24)
 2
 Werden die mit der Privatdozentur verbundenen und von der Fakultät festgelegten Verpflichtungen
 nicht oder nur teilweise erfüllt, so wird der Regenz der Entzug des Titels beantragt.
 1
 
-22)
 23)
+24)
 
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Fassung vom 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
@@ -756,8 +786,8 @@ Privatdozierende sowie Titularprofessorinnen und Titularprofessoren ohne Anstell
 Diese wird vom Rektorat festgesetzt.
 1
 
-IX. Gäste 24)
-§ 45 25)
+IX. Gäste 25)
+§ 45 26)
 
 Zuständigkeit
 
@@ -769,7 +799,7 @@ Die Einladung, Betreuung und Administration erfolgen durch die jeweilige Gastgeb
 erstatten.
 1
 
-§ 46 26)
+§ 46 27)
 
 Dauer und Status
 
@@ -781,7 +811,7 @@ Gäste sind keine Angehörigen der Universität Basel und stehen mit ihr in kein
 Für die Dauer des Aufenthalts an der Universität Basel unterstehen Gäste den Regelungen der Universität, insbesondere den Bestimmungen zur wissenschaftlichen und persönlichen Integrität.
 1
 
-§ 47 27)
+§ 47 28)
 
 Finanzierung
 
@@ -792,14 +822,14 @@ Gastgeberin resp. des jeweiligen Gastgebers.
 1
 
 Schlussbestimmung
-Diese Ordnung ist zu publizieren; sie wird sofort wirksam. 28) Auf den gleichen Zeitpunkt wird die
+Diese Ordnung ist zu publizieren; sie wird sofort wirksam. 29) Auf den gleichen Zeitpunkt wird die
 Ordnung für das Wissenschaftliche Personal vom 22. März 2007 aufgehoben.
 
-24)
 25)
 26)
 27)
 28)
+29)
 
 Eingefügt am 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
 Eingefügt am 19. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 01.02.2020)
