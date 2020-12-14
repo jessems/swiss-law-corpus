@@ -4,417 +4,147 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte"
 lang: "de"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20140201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20140201-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20201215/de/xml/fedlex-data-admin-ch-eli-cc-2004-60-20201215-de-xml-2.xml"
+format: "akn"
 ---
 
 842.4
 
-Verordnung des BWO
-über die Kostenlimiten und Darlehensbeträge
-für Miet- und Eigentumsobjekte
-vom 27. Januar 2004 (Stand am 1. Februar 2014)
+Verordnung des BWO <br>über die Kostenlimiten und Darlehensbeträge <br>für Miet- und Eigentumsobjekte
+
+vom 27. Januar 2004 (Stand am 15. Dezember 2020)
 
 Das Bundesamt für Wohnungswesen (BWO),
-gestützt auf die Artikel 8 Absatz 2, 16 Absatz 2 und 24 Absatz 4 des Bundesgesetzes
-vom 21. März 20031 über die Förderung von preisgünstigem Wohnraum (WFG),
+
+gestützt auf die Artikel 8 Absatz 2, 16 Absatz 2 und 24 Absatz 4 des Bundesgesetzes vom 21. März 2003[^1] über die Förderung von preisgünstigem Wohnraum (WFG),
+
 verordnet:
 
-1. Abschnitt: Kostenlimiten
-Art. 1
+# 1. Abschnitt: Kostenlimiten
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Das BWO teilt den Standort eines Wohnobjektes auf Grund der Standortqualität in
-eine Kostenstufe ein. Es überprüft die Einteilung periodisch.
-Art. 2
+Das BWO teilt den Standort eines Wohnobjektes auf Grund der Standortqualität in eine Kostenstufe ein. Es überprüft die Einteilung periodisch.
 
-Berechnung der Zimmerzahl
+###### Art. 2 Berechnung der Zimmerzahl
 
-Für die Berechnung der Zimmerzahl einer Wohnung werden Küche und Bad nicht
-berücksichtigt.
-Art. 3
+Für die Berechnung der Zimmerzahl einer Wohnung werden Küche und Bad nicht berücksichtigt.
 
-Kostenlimiten für Mietwohnungen
+###### Art. 3 Kostenlimiten für Mietwohnungen
 
-1 Bei neu erstellten Mietwohnungen sowie für die Erneuerung von Mietwohnungen
+<sup>1</sup> Bei neu erstellten Mietwohnungen sowie für die Erneuerung von Mietwohnungen können für Direktdarlehen, Fonds-de-Roulement-Darlehen und Bürgschaften je nach Kostenstufe höchstens folgende Anlage- beziehungsweise Erneuerungskosten geltend gemacht werden:
 
-können für Direktdarlehen, Fonds-de-Roulement-Darlehen und Bürgschaften je nach
-Kostenstufe höchstens folgende Anlage- beziehungsweise Erneuerungskosten geltend gemacht werden:
-Wohnungsgrösse
+| Wohnungsgrösse | Stufe I | Stufe II | Stufe III | Stufe IV | Stufe V | Stufe VI |
+|---|---|---|---|---|---|---|
+| 1-Zimmerwohnung | 180 000 | 195 000 | 210 000 | 225 000 | 255 000 | 280 000 |
+| 2-Zimmerwohnung | 240 000 | 265 000 | 280 000 | 300 000 | 340 000 | 380 000 |
+| 3-Zimmerwohnung | 305 000 | 335 000 | 360 000 | 380 000 | 435 000 | 480 000 |
+| 4-Zimmerwohnung | 380 000 | 420 000 | 450 000 | 475 000 | 540 000 | 600 000 |
+| 5-Zimmerwohnung | 450 000 | 495 000 | 530 000 | 565 000 | 640 000 | 715 000 |
+| 6-Zimmerwohnung | 515 000 | 565 000 | 605 000 | 640 000 | 730 000 | 810 000 |
+| 7-Zimmerwohnung | 625 000 | 690 000 | 735 000 | 780 000 | 890 000 | 990 000.[^2] |
 
-Stufe I
+<sup>2</sup> Innerhalb der Kostenlimiten nach Absatz 1 ist der am jeweiligen Standort für vergleichbare Wohnungen erzielbare Mietzins für die Anerkennung der Kosten massgebend.
 
-Stufe II
+###### Art. 4[^3] Kostenlimiten für Eigentumsobjekte
 
-Stufe III
+<sup>1</sup> Bei Stockwerkeigentum können für Direktdarlehen und Fonds-de-Roulement-Darlehen je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht werden:
 
-Stufe IV
+| Wohnungsgrösse | Stufe I | Stufe II | Stufe III | Stufe IV | Stufe V | Stufe VI |
+|---|---|---|---|---|---|---|
+| 2-Zimmerwohnung | 270 000 | 300 000 | 325 000 | 345 000 | 395 000 | 440 000 |
+| 3-Zimmerwohnung | 345 000 | 385 000 | 415 000 | 440 000 | 505 000 | 560 000 |
+| 4-Zimmerwohnung | 430 000 | 480 000 | 520 000 | 550 000 | 630 000 | 700 000 |
+| 5-Zimmerwohnung | 515 000 | 570 000 | 620 000 | 655 000 | 745 000 | 30 000 |
+| 6-Zimmerwohnung | 585 000 | 645 000 | 705 000 | 745 000 | 850 000 | 945 000 |
+| 7-Zimmerwohnung | 710 000 | 785 000 | 855 000 | 905 000 | 1 035 000 | 1 150 000.[^4] |
 
-Stufe V
+<sup>2</sup> Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds-de-Roulement-Darlehen höchstens folgende Anlagekosten geltend gemacht werden:
 
-Stufe VI
+| Wohnungsgrösse | Stufe I | Stufe II | Stufe III | Stufe IV | Stufe V | Stufe VI |
+|---|---|---|---|---|---|---|
+| 3-Zimmerwohnung | 485 000 | 505 000 | 540 000 | 570 000 | 615 000 | 685 000 |
+| 4-Zimmerwohnung | 600 000 | 630 000 | 675 000 | 710 000 | 765 000 | 850 000 |
+| 5-Zimmerwohnung | 715 000 | 745 000 | 795 000 | 845 000 | 910 000 | 1 010 000 |
+| 6-Zimmerwohnung | 815 000 | 850 000 | 910 000 | 960 000 | 1 040 000 | 1 155 000 |
+| 7-Zimmerwohnung | 990 000 | 1 030 000 | 1 105 000 | 1 100 000 | 1 260 000 | 1 400 000.[^5] |
 
-1-Zimmerwohnung
-2-Zimmerwohnung
-3-Zimmerwohnung
-4-Zimmerwohnung
-5-Zimmerwohnung
+<sup>3</sup>
 
-175 000
-225 000
-300 000
-375 000
-455 000
+Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kosten bei ordentlich unterhaltenen Objekten wie folgt reduziert:
 
-185 000
-250 000
-325 000
-405 000
-495 000
+- a. 0,7 Prozent der Kostenlimite pro Jahr für die Jahre 0 bis 10;
+- b. 0,9 Prozent der Kostenlimite pro Jahr für die Jahre 11 bis 20; und
+- c. 1,2 Prozent der Kostenlimite pro Jahr für jedes weitere Jahr.
 
-200 000
-275 000
-355 000
-440 000
-530 000
+<sup>4</sup> Für Objekte, die mit Bürgschaften der Hypothekar‑Bürgschaftsgenossenschaften gefördert werden, kann das BWO die Kostenlimiten um bis zu 15 Prozent erhöhen.
 
-220 000
-300 000
-385 000
-475 000
-570 000
+###### Art. 5 Kostenlimiten für Abstellplätze und Nebenräume
 
-240 000
-325 000
-415 000
-510 000
-610 000
+<sup>1</sup> Für Abstellplätze und Nebenräume bei Miet- und Eigentumsobjekten können je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht werden:
 
-260 000
-350 000
-450 000
-545 000
-650 000.2
+|  | Stufe I + II | Stufe III + IV | Stufe V + VI |
+|---|---|---|---|
+| Garagenplatz, Einstellhallenplatz oder Innenabstellplatz für zehn Zweiräder | 34 000 | 38 000 | 42 000 |
+| gedeckter Parkplatz oder gedeckter <br>Abstellplatz für zehn Zweiräder | 19 000 | 21 000 | 23 000 |
+| Parkplatz oder Abstellplatz für zehn <br>Zweiräder im Freien | 12 000 | 13 000 | 14 000 |
+| Nebenraum | 22 000 | 23 000 | 24 000.[^6] |
 
-AS 2004 659
-1
-SR 842
-2
-Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014
-(AS 2014 197).
+<sup>2</sup> Für Mietwohnungen können in der Regel für jede Wohnung die Kosten für einen Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Parkplatz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum geltend gemacht werden. Ein wesentlich davon abweichendes Angebot muss mit Stockwerkeigentumsbegründung ausgeschieden und separat finanziert werden.
 
-1
+<sup>3</sup> Für Eigentumsobjekte können die Kosten für einen Garagen-, einen Einstellhallenplatz oder einen gedeckten Parkplatz und entweder einen Parkplatz im Freien oder einen Nebenraum geltend gemacht werden.
 
-842.4
+###### Art. 6[^7] Erhöhung der Kostenlimiten für spezielle Massnahmen
 
-Wohnverhältnisse
+<sup>1</sup>
 
-2 Innerhalb der Kostenlimiten nach Absatz 1 ist der am jeweiligen Standort für ver-
+Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 10 Prozent erhöht für:
 
-gleichbare Wohnungen erzielbare Mietzins für die Anerkennung der Kosten massgebend.
-Kostenlimiten für Eigentumsobjekte
+- a. spezielle energietechnische Massnahmen;
+- b. spezielle ökologische Massnahmen;
+- c. spezielle alters- und behindertengerechte bauliche Massnahmen.[^8]
 
-Art. 43
-1 Bei
+<sup>2</sup> Für spezielle bauliche Massnahmen wegen ungünstiger Bauverhältnisse kann ein Zuschlag gewährt werden.
 
-Stockwerkeigentum können für Direktdarlehen und Fonds-de-RoulementDarlehen je nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht
-werden:
+# 2. Abschnitt: Darlehensbeträge
 
-Wohnungsgrösse
+###### Art. 7 Darlehen für Mietwohnungen
 
-Stufe I
+<sup>1</sup> Für neu erstellte Mietwohnungen werden folgende Beträge als Darlehen ausgerichtet:
 
-Stufe II
+| a. 2-Zimmerwohnung | 70 000 |
+|---|---|
+| b. 3-Zimmerwohnung | 90 000 |
+| c. 4-Zimmerwohnung | 115 000 |
+| d. 5-Zimmerwohnung | 135 000 |
 
-Stufe III
+<sup>2</sup> Für 1-Zimmerwohnungen werden nur in Ausnahmefällen Darlehen ausgerichtet. Das Darlehen beträgt höchstens 50 000 Franken.
 
-Stufe IV
+<sup>3</sup> Bei der Erneuerung von Mietwohnungen beträgt das Darlehen höchstens 75 Prozent der von der zuständigen Stelle anerkannten wertvermehrenden Investitionen. Als Obergrenze gelten die Darlehensbeträge nach Absatz 1.
 
-Stufe V
+###### Art. 8 Darlehen für Eigentumsobjekte
 
-Stufe VI
+<sup>1</sup> Für neu erstellte Eigentumsobjekte werden folgende Beträge als Darlehen ausgerichtet:
 
-2-Zimmerwohnung
-3-Zimmerwohnung
-4-Zimmerwohnung
-5-Zimmerwohnung
+| a. 2- und 3-Zimmerwohnungen | 40 000 |
+|---|---|
+| b. 4-Zimmerwohnung | 60 000 |
+| c. 5-Zimmerwohnung | 80 000 |
 
-285 000
-355 000
-430 000
-505 000
+<sup>2</sup> Bei der Erneuerung von Eigentumsobjekten beträgt das Darlehen maximal 50 Prozent der von der zuständigen Stelle anerkannten wertvermehrenden Investitionen. Als Obergrenze gelten die Darlehensbeträge nach Absatz 1.
 
-315 000
-390 000
-470 000
-560 000
+# 3. Abschnitt: Inkrafttreten
 
-345 000
-420 000
-510 000
-595 000
+###### Art. 9
 
-375 000
-455 000
-555 000
-650 000
-
-405 000
-490 000
-590 000
-695 000
-
-430 000
-525 000
-630 000
-735 000.4
-
-2 Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds-de-
-
-Roulement-Darlehen höchstens folgende Anlagekosten geltend gemacht werden:
-Wohnungsgrösse
-
-Stufe I
-
-Stufe II
-
-Stufe III
-
-Stufe IV
-
-Stufe V
-
-Stufe VI
-
-3-Zimmerwohnung
-4-Zimmerwohnung
-5-Zimmerwohnung
-
-455 000
-510 000
-620 000
-
-500 000
-570 000
-680 000
-
-545 000
-625 000
-740 000
-
-590 000
-690 000
-810 000
-
-625 000
-735 000
-855 000
-
-670 000
-790 000
-920 000.5
-
-3 Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kosten
-
-bei ordentlich unterhaltenen Objekten wie folgt reduziert:
-a.
-
-0,7 Prozent der Kostenlimite pro Jahr für die Jahre 0 bis 10;
-
-b.
-
-0,9 Prozent der Kostenlimite pro Jahr für die Jahre 11 bis 20; und
-
-c.
-
-1,2 Prozent der Kostenlimite pro Jahr für jedes weitere Jahr.
-
-4 Für Objekte, die mit Bürgschaften der Hypothekar-Bürgschaftsgenossenschaften
-
-gefördert werden, kann das BWO die Kostenlimiten um bis zu 15 Prozent erhöhen.
-
-3
-4
-5
-
-2
-
-Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007, in Kraft seit 1. März 2007
-(AS 2007 679).
-Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014
-(AS 2014 197).
-Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014
-(AS 2014 197).
-
-Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte. V des BWO
-
-Art. 5
-
-842.4
-
-Kostenlimiten für Abstellplätze und Nebenräume
-
-1 Für Abstellplätze und Nebenräume bei Miet- und Eigentumsobjekten können je
-
-nach Kostenstufe höchstens folgende Anlagekosten geltend gemacht werden:
-
-Garagenplatz, Einstellhallenplatz oder
-Innenabstellplatz für zehn Zweiräder
-gedeckter Parkplatz oder gedeckter
-Abstellplatz für zehn Zweiräder
-Parkplatz oder Abstellplatz für zehn
-Zweiräder im Freien
-Nebenraum
-
-Stufe I + II
-
-Stufe III + IV
-
-Stufe V + VI
-
-27 000
-
-30 000
-
-33 000
-
-18 000
-
-19 000
-
-22 000
-
-6 000
-16 000
-
-8 000
-18 000
-
-10 000
-20 000.6
-
-2 Für Mietwohnungen können in der Regel für jede Wohnung die Kosten für einen
-
-Garagenplatz, einen Einstellhallenplatz, einen gedeckten Parkplatz oder einen Parkplatz im Freien und für jeweils drei Wohnungen die Kosten für einen Nebenraum
-geltend gemacht werden. Ein wesentlich davon abweichendes Angebot muss mit
-Stockwerkeigentumsbegründung ausgeschieden und separat finanziert werden.
-3 Für Eigentumsobjekte können die Kosten für einen Garagen-, einen Einstellhallen-
-
-platz oder einen gedeckten Parkplatz und entweder einen Parkplatz im Freien oder
-einen Nebenraum geltend gemacht werden.
-Art. 67
-
-Erhöhung der Kostenlimiten für spezielle Massnahmen
-
-1 Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 10 Prozent
-
-erhöht für:
-a.
-
-spezielle energietechnische Massnahmen;
-
-b.
-
-spezielle ökologische Massnahmen;
-
-c.
-
-spezielle alters- und behindertengerechte bauliche Massnahmen.8
-
-2 Für spezielle bauliche Massnahmen wegen ungünstiger Bauverhältnisse kann ein
-
-Zuschlag gewährt werden.
-
-6
-7
-8
-
-Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014
-(AS 2014 197).
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
-Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014
-(AS 2014 197).
-
-3
-
-842.4
-
-Wohnverhältnisse
-
-2. Abschnitt: Darlehensbeträge
-Art. 7
-
-Darlehen für Mietwohnungen
-
-1 Für neu erstellte Mietwohnungen werden folgende Beträge als Darlehen ausge-
-
-richtet:
-a.
-
-2-Zimmerwohnung
-
-70 000
-
-b.
-
-3-Zimmerwohnung
-
-90 000
-
-c.
-
-4-Zimmerwohnung
-
-115 000
-
-d.
-
-5-Zimmerwohnung
-
-135 000
-
-2 Für 1-Zimmerwohnungen werden nur in Ausnahmefällen Darlehen ausgerichtet.
-
-Das Darlehen beträgt höchstens 50 000 Franken.
-3 Bei der Erneuerung von Mietwohnungen beträgt das Darlehen höchstens 75 Pro-
-
-zent der von der zuständigen Stelle anerkannten wertvermehrenden Investitionen.
-Als Obergrenze gelten die Darlehensbeträge nach Absatz 1.
-Art. 8
-
-Darlehen für Eigentumsobjekte
-
-1 Für neu erstellte Eigentumsobjekte werden folgende Beträge als Darlehen aus-
-
-gerichtet:
-a.
-
-2- und 3-Zimmerwohnungen
-
-40 000
-
-b.
-
-4-Zimmerwohnung
-
-60 000
-
-c.
-
-5-Zimmerwohnung
-
-80 000
-
-2 Bei
-
-der Erneuerung von Eigentumsobjekten beträgt das Darlehen maximal
-50 Prozent der von der zuständigen Stelle anerkannten wertvermehrenden Investitionen. Als Obergrenze gelten die Darlehensbeträge nach Absatz 1.
-
-3. Abschnitt: Inkrafttreten
-Art. 9
 Diese Verordnung tritt am 1. Februar 2004 in Kraft.
 
-4
+[^1]: SR 842
+[^2]: Fassung gemäss ZIff. I der V des BWO vom 12. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5163).
+[^3]: Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007, in Kraft seit 1. März 2007 (AS 2007 679).
+[^4]: Fassung gemäss ZIff. I der V des BWO vom 12. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5163).
+[^5]: Fassung gemäss ZIff. I der V des BWO vom 12. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5163).
+[^6]: Fassung gemäss ZIff. I der V des BWO vom 12. Nov. 2020, in Kraft seit 15. Dez. 2020 (AS 2020 5163).
+[^7]: Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6147).
+[^8]: Fassung gemäss Ziff. I der V des BWO vom 14. Jan. 2014, in Kraft seit 1. Febr. 2014 (AS 2014 197).
