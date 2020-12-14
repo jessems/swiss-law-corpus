@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "1.1101"
 title: "VERFASSUNG des Kantons Uri"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/193482/de"
+version: "2020-12-15"
+source: "https://www.lexfind.ch/tolv/225535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 1.1101
 VERFASSUNG
 des Kantons Uri
-(vom 28. Oktober 19841; Stand am 1. Oktober 2019)
+(vom 28. Oktober 19841; Stand am 15. Dezember 2020)
 
 Im Namen Gottes!
 Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
@@ -648,8 +648,13 @@ Artikel 49
 
 Schutz der Umwelt und des Lebensraumes
 
-Der Kanton und die Gemeinden sorgen bei ihrer Tätigkeit für den Schutz
+1 Der Kanton und die Gemeinden sorgen bei ihrer Tätigkeit für den Schutz
+
 des Menschen, seiner Umwelt und seines Lebensraumes.
+
+2 Der Kanton erlässt Vorschriften zum Schutz vor Grossraubtieren und zur
+
+Beschränkung und Regulierung des Bestands. Die Förderung des Grossraubtierbestands ist verboten.17
 Artikel 50
 
 Öffentliche Sachen
@@ -664,6 +669,13 @@ Artikel 50
 
 werden, wenn sich der Kanton am Unternehmen des Beliehenen erheblich
 beteiligen kann.
+
+VA vom 10. Februar 2019; in Kraft gesetzt auf den 11. Februar 2019; von der Bundesversammlung gewährleistet am 11. März 2020.
+17
+
+12
+
+1.1101
 6. Abschnitt:
 
 Wirtschaft
@@ -680,9 +692,6 @@ aller Bereiche der urnerischen Volkswirtschaft.
 
 an.
 
-12
-
-1.1101
 Artikel 52
 
 Rahmenbedingungen
@@ -694,7 +703,7 @@ Artikel 53
 Gesetzgebung
 
 Der Kanton erlässt Vorschriften für eine geordnete Ausübung der wirtschaftlichen Tätigkeiten.
-Artikel 5417
+Artikel 5418
 
 Kantonalbank
 
@@ -718,6 +727,14 @@ b) Salz-, Jagd- und Fischereiregal
 
 Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal
 zu.
+
+Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
+2003 (AB vom 26. Oktober 2001).
+18
+
+13
+
+1.1101
 Artikel 57
 
 c) Bergregal
@@ -730,13 +747,6 @@ Ausbeutung von Erzgruben und zur Ausbeutung von Gesteinen im Tagbau
 (Steinbrüche).
 3 Die Gesetzgebungshoheit über das Bergregal verbleibt dem Kanton.
 
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
-2003 (AB vom 26. Oktober 2001).
-17
-
-13
-
-1.1101
 7. Abschnitt:
 
 Finanzordnung
@@ -779,16 +789,15 @@ Grundsätze der Steuererhebung
 
 fähigkeit der Steuerpflichtigen auszurichten.
 
+14
+
+1.1101
 2 Sie sind so zu bemessen, dass die gesamte Belastung der Steuer-
 
 pflichtigen mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommensund Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
 3 Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind
 
 mit wirksamen Sanktionen zu verfolgen.
-
-14
-
-1.1101
 Artikel 61
 
 Finanzausgleich
@@ -836,6 +845,10 @@ a) die Einwohnergemeinde, die alle in einer Gemeinde ansässigen
 Personen umfasst;
 b) die Kirchgemeinde, die alle in einer Gemeinde ansässigen Angehörigen
 einer Landeskirche umfasst;
+
+15
+
+1.1101
 c) die Ortsbürgergemeinde, die alle in einer Gemeinde ansässigen Ortsbürger umfasst;
 d) die Korporationsbürgergemeinde (Allmendbürgergemeinde), die alle in
 einer Gemeinde ansässigen Korporationsbürger umfasst.
@@ -847,21 +860,18 @@ Artikel 65
 Rechtsnatur
 
 Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
-15
-
-1.1101
 Artikel 66
 
-Gebietsveränderungen und Grenzbereinigungen 18
+Gebietsveränderungen und Grenzbereinigungen 19
 
 1 Gebietsveränderungen und Grenzbereinigungen richten sich nach dem
 
-Gemeindegesetz19.
+Gemeindegesetz20.
 
 2 Für die Kirchgemeinden gilt das Organisationsstatut der Landeskirche, für
 
 die Korporationsbürgergemeinden das Recht der Korporationen.
-Artikel 6720
+Artikel 6721
 
 Einwohnergemeinden
 
@@ -882,6 +892,20 @@ Artikel 69
 Ortsbürgergemeinde
 
 1 Die Einwohnergemeinden können Ortsbürgergemeinden ausscheiden.
+
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+20
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+21
+Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
+2015.
+19
+
+16
+
+1.1101
 2 Die Ausscheidungsdekrete, die vom Regierungsrat zu genehmigen sind,
 
 müssen die Grundzüge der Organisation und die Aufgaben der Ortsbürgergemeinde umschreiben.
@@ -891,31 +915,14 @@ Sie sind innert fünf Jahren seit dem Inkrafttreten der Kantonsverfassung anzupa
 Nach Ablauf dieser Frist kann der Regierungsrat die Ausscheidungsdekrete ersatzweise anpassen.
 3 Wird eine Einwohnergemeinde aufgehoben oder schliesst sie sich mit
 
-einer anderen zusammen, gilt das auch für die Ortsbürgergemeinde. 21
-
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-19
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-20
-Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
-2015.
-21
-Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
-2015.
-18
-
-16
-
-1.1101
+einer anderen zusammen, gilt das auch für die Ortsbürgergemeinde. 22
 Artikel 70
 
 Korporationsbürgergemeinde
 
 Die Korporationsbürgergemeinden begründen und organisieren sich nach
 dem Recht der Korporationen.
-Artikel 7122
+Artikel 7123
 
 Zweckverbände
 
@@ -942,6 +949,16 @@ Beschlüsse sind dem Regierungsrat mitzuteilen.
 Übergangsbestimmung
 Die bestehenden Korporationsbürgergemeinden werden anerkannt. Die entsprechenden Ausscheidungsdekrete sind innert fünf Jahren seit dem Inkrafttreten der Verfassung anzupassen.
 
+Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
+2015.
+23
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+22
+
+17
+
+1.1101
 Artikel 73
 
 Korporationsvermögen
@@ -953,14 +970,6 @@ Zusammenarbeit
 
 Die Korporationen unterstützen den Kanton und die Gemeinden in deren
 Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
-
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-22
-
-17
-
-1.1101
 7. Kapitel:
 
 ORGANISATION UND ZUSTÄNDIGKEITEN DES
@@ -987,41 +996,39 @@ Richter darf gleichzeitig Mitglied zweier ordentlicher Gerichte sein.
 
 a) Mitglied einer Gemeindebehörde zu sein;
 b) dem Engeren Rat einer Korporation anzugehören;
-c) vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein; 23
+c) vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein; 24
 d) als Rechtsanwalt vor einem urnerischen Gericht aufzutreten.
 3 Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als
 
-Mitglied anzugehören.24
+Mitglied anzugehören.25
+
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+25
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+24
+
+18
+
+1.1101
 Artikel 77
 
 Verwandtenausschluss
 
 1 Es dürfen nicht der gleichen Kantons- oder Gemeindebehörde ange-
 
-hören25
+hören26
 a) Ehegatten, eingetragene Partnerinnen oder Partner und Personen, die
-zusammen in dauernder Lebensgemeinschaft leben;
-b) Verwandte im ersten und zweiten Grad;
+zusammen in dauernder Lebensgemeinschaft leben;;
+b) Verwandte im ersten und zweiten Grad;;
 c) Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene
 Partnerinnen und Partner von Verwandten im ersten und zweiten Grad
 sowie Personen, die mit Verwandten im ersten und zweiten Grad in
-dauernder Lebensgemeinschaft leben.
+dauernder Lebensgemeinschaft leben..
 2 Die Bestimmung gilt nicht für den Landrat.
 
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-24
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-25
-Fassung gemäss VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 20. Oktober 2007).
-23
-
-18
-
-1.1101
-Artikel 7826
+Artikel 7827
 
 Ausstand
 
@@ -1048,7 +1055,21 @@ aber drei Mitglieder anwesend sind.
 
 2 Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsge-
 
-setzes und die Fälle des gesetzlichen Ausstandes.27
+setzes und die Fälle des gesetzlichen Ausstandes.28
+
+Fassung gemäss VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
+(AB vom 20. Oktober 2007).
+27
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+28
+Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
+16. April 1992).
+26
+
+19
+
+1.1101
 Artikel 81
 
 Beschlussfassung
@@ -1060,38 +1081,22 @@ zu ihrer Gültigkeit der absoluten Mehrheit der Stimmenden.
 2 Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den
 
 Stichentscheid. Bei Wahlen entscheidet das Los.
-Artikel 8228
+Artikel 8229
 
 Vereidigung
 
 Behörden und Angestellte des Kantons sind in der Regel zu vereidigen.
-Artikel 8329
+Artikel 8330
 
 Amtsdauer
 
 1 Die Amtsdauer für kantonale Behörden beträgt vier Jahre, jene für den
 
 Landammann und den Landesstatthalter zwei Jahre. Für Angestellte des
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-27
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-28
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-29
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-26
-
-19
-
-1.1101
 Kantons, die vom Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat nicht abweichende Bestimmungen dazu erlässt.
 2 Für Behörden und Angestellte der Gemeinden gilt die zweijährige Amts-
 
-dauer, wenn die Gemeindeordnung30 nichts anderes bestimmt. Diese kann
+dauer, wenn die Gemeindeordnung31 nichts anderes bestimmt. Diese kann
 für bestimmte Angestelltengruppen insbesondere auf die periodische
 Wiederwahl verzichten.
 3 Disziplinarmassnahmen bleiben vorbehalten.
@@ -1107,13 +1112,29 @@ Sitzung der Bundesversammlung.
 
 2 Die Gemeindebehörden treten ihr Amt am 1. Januar an, wenn die Gemein-
 
-deordnung31 nichts anderes bestimmt.
+deordnung32 nichts anderes bestimmt.
 
 3 Wahlen für den Rest der Amtsdauer werden sofort wirksam.
 4 Die Wahlen sind so anzusetzen, dass der rechtzeitige Amtsantritt gewähr-
 
 leistet ist.
 
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+30
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+31
+Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
+21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
+32
+Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
+21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
+29
+
+20
+
+1.1101
 Artikel 85
 
 Amtszwang
@@ -1125,17 +1146,6 @@ Information der Öffentlichkeit
 
 Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme,
 Vorhaben und Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
-
-Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
-21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
-31
-Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
-21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
-30
-
-20
-
-1.1101
 2. Abschnitt:
 
 Der Kanton
@@ -1161,7 +1171,7 @@ Wahl
 
 Gemeinden, denen fünf oder mehr Landräte zustehen, gilt das System der
 Verhältniswahl, für die übrigen das System der Mehrheitswahl. Das Nähere
-regelt das Gesetz32
+regelt das Gesetz33
 2 Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer
 
 schweizerischen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es gelten folgende Regeln:
@@ -1174,23 +1184,20 @@ verteilt, indem die schweizerische Bevölkerungszahl dieser Gemeinden
 durch die Zahl der verbleibenden Landratssitze geteilt wird. Jede dieser
 Gemeinden erhält soviel Sitze, als die sich ergebende Ziffer in ihrer
 Bevölkerungszahl aufgeht.
-Übergangsbestimmung zu Artikel 88 Absatz 133
+
+Fassung gemäss VA vom 19. Mai 2019, in Kraft gesetzt auf den 1. Oktober 2019 (AB
+vom 22. Februar 2019); von der Bundesversammlung gewährleistet am 13. Mai 2020.
+33
+
+21
+
+1.1101
+Übergangsbestimmung zu Artikel 88 Absatz 134
 Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
 Landrat nach dem System der Mehrheitswahl gewählt.
 
 c) Die übrigbleibenden Sitze fallen der Reihe nach an die Gemeinden mit
 den grössten Restzahlen.
-
-Fassung gemäss VA vom 19. Mai 2019, in Kraft gesetzt auf den 1. Oktober 2019 (AB
-vom 22. Februar 2019); von der Bundesversammlung gewährleistet am 13. Mai 2020.
-33
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
-1989 (AB vom 21. April 1989).
-32
-
-21
-
-1.1101
 Artikel 89
 
 Verfahrensordnung
@@ -1218,6 +1225,11 @@ aller oder der meisten Bürger festlegen.
 2 Für andere Vorschriften erlässt der Landrat Verordnungen, soweit die
 
 Gesetzgebung in der Sache nicht einer anderen Behörde zusteht.
+
+3 Der Regierungsrat erlässt zeitlich befristete Noterlasse; diese sind sobald
+
+als möglich dem Landrat zu unterbreiten, der über ihre weitere Geltung und
+Befristung entscheidet.35
 Artikel 91
 
 b) Finanzbeschlüsse
@@ -1228,6 +1240,16 @@ Ausgaben;
 b) beschliesst den jährlichen Voranschlag;
 c) nimmt die Staatsrechnung, die Rechnung der Urner Kantonalbank und
 jene des Kantonsspitals ab.
+
+Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
+1989 (AB vom 21. April 1989).
+35
+Eingefügt durch VA vom 29. November 2020, in Kraft gesetzt auf den 15. Dezember 2020 (AB vom 9. Oktober 2020).
+34
+
+22
+
+1.1101
 Artikel 92
 
 c) Wahlen
@@ -1236,20 +1258,10 @@ Der Landrat wählt:
 a) die Vorsteher und Stellvertreter der regierungsrätlichen Direktionen, auf
 Vorschlag des Regierungsrates;
 b) den Erziehungsrat, ausser dem Präsidenten;
-c) ...34
+c) ...36
 d) den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
-e) die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist;35
-Aufgehoben durch VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Juni 2000 (AB vom
-14. April 2000).
-35
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-34
-
-22
-
-1.1101
-f) den Bankrat.36
+e) die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist;37
+f) den Bankrat.38
 Artikel 93
 
 d) weitere Zuständigkeiten
@@ -1258,14 +1270,33 @@ Der Landrat:
 a) genehmigt rechtsetzende Konkordate;
 b) genehmigt die Rechenschaftsberichte des Regierungsrates und des
 Obergerichtes;
-c) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung37);
-d) 38
+c) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung39);
+d) 40
 e) übt das Begnadigungsrecht aus;
 f) entscheidet Kompetenzkonflikte, soweit dafür nicht das Obergericht
 zuständig ist;
 g) nimmt von regierungsrätlichen Planungen Kenntnis;
 h) bewilligt Anleihen;
 i) erfüllt weitere Aufgaben, die ihm die Gesetzgebung überträgt.
+
+Aufgehoben durch VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Juni 2000 (AB vom
+14. April 2000).
+37
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+38
+Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
+2003 (AB vom 26. Oktober 2001).
+39
+SR 101
+40
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
+36
+
+23
+
+1.1101
 2. Unterabschnitt:
 
 Artikel 94
@@ -1292,18 +1323,6 @@ b) Wahl
 
 bestellt.
 
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
-2003 (AB vom 26. Oktober 2001).
-37
-SR 101
-38
-Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-36
-
-23
-
-1.1101
 2 Bei der Wahl ist auf die verschiedenen Landesteile billige Rücksicht zu
 
 nehmen. Aus einer Gemeinde dürfen höchstens drei Mitglieder gewählt
@@ -1333,7 +1352,11 @@ pflegen;
 d) im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende
 Konkordate abzuschliessen;
 e) Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen sind;
-f) im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen; 39
+
+24
+
+1.1101
+f) im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen; 41
 g) dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den
 Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit
 vorzulegen;
@@ -1346,14 +1369,6 @@ Vorbereitung der Rechtsetzung
 
 Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen,
 Gesetzen und Verordnungen vor.
-
-Fassung gemäss VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-39
-
-24
-
-1.1101
 Artikel 99
 
 Leitung der Verwaltung
@@ -1393,6 +1408,13 @@ durch die Mitglieder des Regierungsrates geleitet.
 Gemeinden, Zweckverbänden, interkantonalen Organisationen oder
 gemischtwirtschaftlichen Unternehmungen übertragen werden.
 
+Fassung gemäss VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
+41
+
+25
+
+1.1101
 3 Ausnahmsweise können privatrechtliche Organisationen mit der Erfüllung
 
 öffentlicher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der
@@ -1402,7 +1424,7 @@ sichergestellt sind.
 
 Die richterlichen Behörden
 
-Artikel 10240 Grundsatz
+Artikel 10242 Grundsatz
 1 Die richterlichen Behörden sind unabhängig und dem Gesetz und Recht
 
 verpflichtet.
@@ -1411,18 +1433,11 @@ verpflichtet.
 
 dem Landrat regelmässig einen Rechenschaftsbericht über die Rechtspflege im Kanton Uri.
 
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-40
-
-25
-
-1.1101
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung, soweit
 
 die Gesetzgebung ihnen solche überträgt.
 
-Artikel 10341 Organisation, Aufgaben und Verfahren
+Artikel 10343 Organisation, Aufgaben und Verfahren
 1 Das Gesetz regelt die Organisation und die Zusammensetzung der richter-
 
 lichen Behörden. Es kann für einzelne Gerichte Abteilungen und
@@ -1430,46 +1445,43 @@ Kommissionen vorsehen.
 
 2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständig-
 
-keiten und Verfahren in einer Verordnung zu regeln.42
-Artikel 10443 Zivilgerichtsbarkeit
+keiten und Verfahren in einer Verordnung zu regeln.44
+Artikel 10445 Zivilgerichtsbarkeit
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 a) die Schlichtungsbehörde;
 b) die Landgerichtspräsidien Uri und Ursern;
 c) die Landgerichte Uri und Ursern;
 d) das Obergericht.
-2 Das Gesetz kann bestimmte Zivilstreitigkeiten besonderen Organen
-
-zuweisen.
-
-Artikel 10544 Strafgerichtsbarkeit
-1 Die Strafgerichtsbarkeit wird ausgeübt durch: 45
-
-a) die Staatsanwaltschaft im Strafbefehlsverfahren;
-b) das Landgerichtsvizepräsidium Uri;
-c) das Landgerichtspräsidium Ursern;
-d) die Landgerichte Uri und Ursern;
-e) das Obergericht.
 
 Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
 16. April 1992).
-42
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
 43
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-44
 Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
 16. April 1992).
+44
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
 45
 Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
-41
+42
 
 26
 
 1.1101
+2 Das Gesetz kann bestimmte Zivilstreitigkeiten besonderen Organen
+
+zuweisen.
+
+Artikel 10546 Strafgerichtsbarkeit
+1 Die Strafgerichtsbarkeit wird ausgeübt durch: 47
+
+a) die Staatsanwaltschaft im Strafbefehlsverfahren;;
+b) das Landgerichtsvizepräsidium Uri;;
+c) das Landgerichtspräsidium Ursern;;
+d) die Landgerichte Uri und Ursern;;
+e) das Obergericht..
 2 Organe der Jugendstrafrechtspflege sind:
 
 a) der Jugendanwalt;
@@ -1479,7 +1491,7 @@ c) die Jugendgerichtskommission des Obergerichts.
 
 Verwaltungsstellen ermächtigen, geringfügige Bussen auszufällen. Der
 Weiterzug an ein Gericht bleibt gewährleistet.
-Artikel 105a46 Verwaltungsgerichtsbarkeit
+Artikel 105a48 Verwaltungsgerichtsbarkeit
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 a) das Obergericht;
 b) weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der
@@ -1498,7 +1510,21 @@ Selbständigkeit
 1 Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden
 
 befugt, sich selbst zu organisieren, ihre Behörden und Angestellten zu
-wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.47
+
+Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
+16. April 1992).
+47
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+48
+Eingefügt durch VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
+16. April 1992).
+46
+
+27
+
+1.1101
+wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.49
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 Artikel 107
@@ -1507,25 +1533,12 @@ Aufgaben
 
 1 Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeinde-
 
-gesetz.48
+gesetz.50
 
 2 Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde,
 
 wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.
 
-Eingefügt durch VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-47
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-48
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-46
-
-27
-
-1.1101
 3 Die Ortsbürgergemeinden erfüllen die Aufgaben, die ihnen im Ausschei-
 
 dungsdekret übertragen sind.
@@ -1538,20 +1551,40 @@ Recht der Korporationen.
 
 vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche
 Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich
-nicht um gleichartige Gemeinden handelt.49
+nicht um gleichartige Gemeinden handelt.51
 Artikel 108
 
 Organisation
 
-1 Oberstes Organ der Gemeinde sind die Stimmberechtigten. 50
+1 Oberstes Organ der Gemeinde sind die Stimmberechtigten. 52
 2 Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde
 
 einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu
 wählen. Für besondere Aufgaben können weitere Behörden, insbesondere
-ein Schulrat und ein Sozialrat51, gewählt werden.
+ein Schulrat und ein Sozialrat53, gewählt werden.
 3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem
 
 Recht der Korporationen.
+
+Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
+vom 14. April 2000).
+50
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+51
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+52
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+53
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+49
+
+28
+
+1.1101
 Artikel 109
 
 Zuständigkeit
@@ -1559,25 +1592,8 @@ Zuständigkeit
 Soweit weder die Verfassung noch die Gesetzgebung etwas anderes
 bestimmt, ist der Gemeinderat beziehungsweise der Kirchenrat oder der
 Ortsbürgerrat zuständig, für die Gemeinde zu handeln.
-Artikel 109a52 Ausführungsrecht
+Artikel 109a54 Ausführungsrecht
 Das Nähere bestimmt das Gemeindegesetz.
-
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-50
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-51
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-52
-Eingefügt durch VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-49
-
-28
-
-1.1101
 2. Unterabschnitt:
 Artikel 110
 
@@ -1585,13 +1601,13 @@ Die Einwohnergemeinde
 
 Zuständigkeit der Stimmberechtigten
 
-1 Die Stimmberechtigten sind zuständig53:
+1 Die Stimmberechtigten sind zuständig55:
 
 a) Rechtsvorschriften zu beschliessen;
 b) den Voranschlag und die Rechnung der Gemeinde zu verabschieden;
 c) die Abgaben der Gemeinde festzulegen;
-d) 54
-e) die Landräte, den Gemeinderat, den Schulrat und den Sozialrat 55 und,
+d) 56
+e) die Landräte, den Gemeinderat, den Schulrat und den Sozialrat 57 und,
 sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 f) Ausscheidungsdekrete zu beschliessen;
 g) Verträge über die Aufgabenteilung und die Vermögensausscheidung
@@ -1599,17 +1615,36 @@ nach Artikel 107 zu beschliessen.
 2 Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die beson-
 
 dere Gesetzgebung nichts anderes bestimmt.
-Artikel 11156 Gemeinderat
+Artikel 11158 Gemeinderat
 
 1 Der Gemeinderat besteht aus dem Präsidium und mindestens vierweiteren
 
 Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
+Eingefügt durch VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+55
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+56
+Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 10. September 2010).
+57
+Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
+(AB vom 22. August 1997).
+58
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+54
+
+29
+
+1.1101
 2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzge-
 
 bung.
 
-Artikel 11257 Schulrat
+Artikel 11259 Schulrat
 1 Sofern die Gemeinde einen Schulrat einsetzt, besteht er aus dem Präsi-
 
 dium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung
@@ -1619,26 +1654,7 @@ bestimmt die Zahl der Mitglieder.
 
 bung.
 
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-54
-Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-55
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-56
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-57
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-53
-
-29
-
-1.1101
-Artikel 11358 Sozialrat
+Artikel 11360 Sozialrat
 1 Sofern die Gemeinde einen Sozialrat einsetzt, besteht er aus dem Präsi-
 
 dium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung
@@ -1652,7 +1668,7 @@ bung.
 
 Die Kirchgemeinde
 
-Artikel 11459 Zuständigkeit der Stimmberechtigten
+Artikel 11461 Zuständigkeit der Stimmberechtigten
 1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der
 
 Einwohnergemeinde, jedoch beschränkt auf kirchliche Angelegenheiten.
@@ -1668,11 +1684,24 @@ Verwalter und mindestens zwei Mitgliedern.
 
 2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
 
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+60
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+61
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+59
+
+30
+
+1.1101
 4. Unterabschnitt:
 
 Die Ortsbürgergemeinde
 
-Artikel 11660 Zuständigkeiten der Stimmberechtigten
+Artikel 11662 Zuständigkeiten der Stimmberechtigten
 1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der
 
 Einwohnergemeinde, jedoch beschränkt auf die Angelegenheiten der Ortsbürgergemeinde.
@@ -1686,19 +1715,6 @@ Ortsbürgerrat
 
 dem Verwalter und zwei bis vier Mitgliedern.
 
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-59
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-60
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-58
-
-30
-
-1.1101
 2 Er erfüllt die ihm durch das Ausscheidungsdekret zugewiesenen
 
 Aufgaben.
@@ -1737,6 +1753,13 @@ durch Volksinitiative der obligatorischen Volksabstimmung unterbreitet.
 Übergangsbestimmung
 Der Regierungsrat kann Volksinitiativen, die zur Zeit des Inkrafttretens dieser Verfassung hängig sind, redaktionell dem Text der neuen Verfassung anpassen.
 
+Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
+7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
+62
+
+31
+
+1.1101
 Artikel 121
 
 Totalrevision
@@ -1753,10 +1776,6 @@ Mitglieder des Landrates und des Regierungsrates sind wählbar.
 3 Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine
 
 Anwendung.
-
-31
-
-1.1101
 9. Kapitel:
 
 SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
@@ -1765,13 +1784,13 @@ Artikel 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 188861 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 188863 wird aufgehoben.
 Artikel 123
 
 Inkrafttreten
 
 Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der
-Gewährleistung durch die Bundesversammlung62.
+Gewährleistung durch die Bundesversammlung64.
 Artikel 124
 
 Weitergeltung bisherigen Rechts
@@ -1796,8 +1815,8 @@ laufenden Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 
 stützen können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 
-61
-62
+63
+64
 
 RB 1.1101
 Von der Bundesversammlung gewährleistet am 3. Oktober 1985.
