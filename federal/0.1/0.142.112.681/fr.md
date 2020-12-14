@@ -2,11 +2,11 @@
 jurisdiction: "CH"
 sr: "0.142.112.681"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
-title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses Etats membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
+title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-243-20190101-fr-xml-2.xml"
+version: "2020-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20201215/fr/xml/fedlex-data-admin-ch-eli-cc-2002-243-20201215-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ RO **2002** 1529; FF **1999** 5440
 
 Texte original
 
-Accord<br>entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes
+Accord<br>entre la Confédération suisse, d’une part, et la Communauté européenne et ses États membres, d’autre part, sur la libre circulation des personnes
 
 Conclu le 21 juin 1999
 
@@ -26,7 +26,7 @@ Instrument de ratification suisse déposé le 16 octobre 2000
 
 Entré en vigueur le 1<sup>er</sup> juin 2002
 
-(Etat le 1<sup>er</sup> janvier 2019)
+(État le 15 décembre 2020)
 
 La Confédération suisse,
 
@@ -36,7 +36,7 @@ et
 
 l’Union européenne,
 
-le Royaume de Belgique, la République de Bulgarie, la République tchèque, le Royaume de Danemark, la République fédérale d’Allemagne, la République d’Estonie, l’Irlande, la République hellénique, le Royaume d’Espagne, la République française, la République de Croatie, la République italienne, la République de Chypre, la République de Lettonie, la République de Lituanie, le Grand-duché de Luxembourg, la Hongrie, la République de Malte, le Royaume des Pays-Bas, la République d’Autriche, la République de Pologne, la République portugaise, la Roumanie, la République de Slovénie, la République slovaque, la République de Finlande, le Royaume de Suède, et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,<br>ci-après dénommés «Etats membres»,<br>d’autre part,*[^2]*
+le Royaume de Belgique, la République de Bulgarie, la République tchèque, le Royaume de Danemark, la République fédérale d’Allemagne, la République d’Estonie, l’Irlande, la République hellénique, le Royaume d’Espagne, la République française, la République de Croatie, la République italienne, la République de Chypre, la République de Lettonie, la République de Lituanie, le Grand-duché de Luxembourg, la Hongrie, la République de Malte, le Royaume des Pays-Bas, la République d’Autriche, la République de Pologne, la République portugaise, la Roumanie, la République de Slovénie, la République slovaque, la République de Finlande, le Royaume de Suède, et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,<br>ci-après dénommés «États membres»,<br>d’autre part,[^2]
 
 ci-après dénommés «parties contractantes»,
 
@@ -50,7 +50,7 @@ sont convenus de conclure l’accord suivant:
 
 ###### Art. 1 Objectif
 
-L’objectif de cet accord, en faveur des ressortissants des Etats membres de la Communauté européenne et de la Suisse, est:
+L’objectif de cet accord, en faveur des ressortissants des États membres de la Communauté européenne et de la Suisse, est:
 
 - a) d’accorder un droit d’entrée, de séjour, d’accès à une activité économique salariée, d’établissement en tant qu’indépendant et le droit de demeurer sur le territoire des parties contractantes;
 - b) de faciliter la prestation de services sur le territoire des parties contractantes, en particulier de libéraliser la prestation de services de courte durée;
@@ -80,7 +80,7 @@ Un prestataire de services bénéficie du droit d’entrée et de séjour sur le
 - a) si le prestataire de services bénéficie du droit de fournir un service selon le par. 1 ou en vertu des dispositions d’un accord visé au par. 1;
 - b) ou, lorsque les conditions mentionnées sous point a) ne sont pas réunies, si l’autorisation de fournir un service lui a été accordée par les autorités compétentes de la partie contractante concernée.
 
-<sup>(3)</sup> Des personnes physiques ressortissantes d’un Etat membre de la Communauté européenne ou de la Suisse qui ne se rendent sur le territoire d’une des parties contractantes qu’en tant que destinataires de services bénéficient du droit d’entrée et de séjour.
+<sup>(3)</sup> Des personnes physiques ressortissantes d’un État membre de la Communauté européenne ou de la Suisse qui ne se rendent sur le territoire d’une des parties contractantes qu’en tant que destinataires de services bénéficient du droit d’entrée et de séjour.
 
 <sup>(4)</sup> Les droits visés par le présent article sont garantis conformément aux dispositions des annexes I, II et III. Les limites quantitatives de l’art. 10 ne sont pas opposables aux personnes visées dans le présent article.
 
@@ -93,7 +93,7 @@ Le droit de séjour sur le territoire d’une partie contractante est garanti au
 Les parties contractantes règlent, conformément à l’annexe I, notamment les droits mentionnés ci-dessous liés à la libre circulation des personnes:
 
 - a) le droit à l’égalité de traitement avec les nationaux en ce qui concerne l’accès à une activité économique et son exercice ainsi que les conditions de vie, d’emploi et de travail;
-- b) le droit à une mobilité professionnelle et géographique, qui permet aux ressortissants des parties contractantes de se déplacer librement sur le territoire de l’Etat d’accueil et d’exercer la profession de leur choix;
+- b) le droit à une mobilité professionnelle et géographique, qui permet aux ressortissants des parties contractantes de se déplacer librement sur le territoire de l’État d’accueil et d’exercer la profession de leur choix;
 - c) le droit de demeurer sur le territoire d’une partie contractante après la fin d’une activité économique;
 - d) le droit au séjour des membres de la famille, quelle que soit leur nationalité;
 - e) le droit d’exercer une activité économique pour les membres de la famille, quelle que soit leur nationalité;
@@ -112,7 +112,7 @@ Les parties contractantes règlent, conformément à l’annexe II, la coordinat
 
 ###### Art. 9 Diplômes, certificats et autres titres
 
-Afin de faciliter aux ressortissants des Etats membres de la Communauté européenne et de la Suisse l’accès aux activités salariées et indépendantes et leur exercice, ainsi que la prestation de services, les parties contractantes prennent les mesures nécessaires, conformément à l’annexe III, concernant la reconnaissance mutuelle des diplômes, certificats et autres titres et la coordination des dispositions législatives, réglementaires et administratives des parties contractantes concernant l’accès aux activités salariées et non salariées et l’exercice de celles-ci ainsi que la prestation de services.
+Afin de faciliter aux ressortissants des États membres de la Communauté européenne et de la Suisse l’accès aux activités salariées et indépendantes et leur exercice, ainsi que la prestation de services, les parties contractantes prennent les mesures nécessaires, conformément à l’annexe III, concernant la reconnaissance mutuelle des diplômes, certificats et autres titres et la coordination des dispositions législatives, réglementaires et administratives des parties contractantes concernant l’accès aux activités salariées et non salariées et l’exercice de celles-ci ainsi que la prestation de services.
 
 # II. D Dispositions générales et finales
 
@@ -120,51 +120,49 @@ Afin de faciliter aux ressortissants des Etats membres de la Communauté europé
 
 <sup>(1)</sup> Pendant les cinq ans suivant l’entrée en vigueur de l’accord, la Suisse peut maintenir des limites quantitatives concernant l’accès à une activité économique pour les deux catégories de séjour suivants: pour une durée supérieure à quatre mois et inférieure à une année et pour une durée égale ou supérieure à une année. Les séjours inférieurs à quatre mois ne sont pas limités.
 
-A partir du début de la sixième année, toutes les limites quantitatives à l’égard des ressortissants des Etats membres de la Communauté européenne seront abandonnées.
+À partir du début de la sixième année, toutes les limites quantitatives à l’égard des ressortissants des États membres de la Communauté européenne seront abandonnées.
 
 (1a) La Suisse peut maintenir jusqu’au 31 mai 2007 des limites quantitatives concernant l’accès des travailleurs salariés occupant un emploi en Suisse et des indépendants, qui sont ressortissants de la République tchèque, de la République d’Estonie, de la République de Hongrie, de la République de Lettonie, de la République de Lituanie, de la République de Pologne, de la République de Slovénie et de la République slovaque pour les deux catégories de séjour suivants: pour une durée supérieure à quatre mois et inférieure à une année et pour une durée égale ou supérieure à une année. Les séjours inférieurs à quatre mois ne sont pas limités.
 
-Avant la fin de la période transitoire susmentionnée, le Comité mixte examine le fonctionnement de la période transitoire appliquée aux ressortissants des nouveaux Etats membres sur la base d’un rapport de la Suisse. A l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’au 31 mai 2009[^3]. En l’absence de notification, la période transitoire prend fin le 31 mai 2007.
+Avant la fin de la période transitoire susmentionnée, le Comité mixte examine le fonctionnement de la période transitoire appliquée aux ressortissants des nouveaux États membres sur la base d’un rapport de la Suisse. À l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’au 31 mai 2009[^3]. En l’absence de notification, la période transitoire prend fin le 31 mai 2007.
 
-A la fin de la période transitoire définie dans le présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la République tchèque, de la République d’Estonie, de la République de Hongrie, de la République de Lettonie, de la République de Lituanie, de la République de Pologne, de la République de Slovénie et de la République slovaque sont supprimées. Ces Etats membres sont habilités à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^4]
+À la fin de la période transitoire définie dans le présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la République tchèque, de la République d’Estonie, de la République de Hongrie, de la République de Lettonie, de la République de Lituanie, de la République de Pologne, de la République de Slovénie et de la République slovaque sont supprimées. Ces États membres sont habilités à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^4]
 
 (1b) Jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, la Suisse peut maintenir des limites quantitatives à l’accès des travailleurs salariés occupant un emploi en Suisse et des indépendants, qui sont ressortissants de la République de Bulgarie et de la Roumanie, pour les deux catégories de séjour suivantes: pour une durée supérieure à quatre mois et inférieure à une année et pour une durée égale ou supérieure à une année. Les séjours inférieurs à quatre mois ne sont pas limités.
 
-Avant la fin de la période susmentionnée, le Comité mixte examine, sur la base d’un rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux ressortissants des nouveaux Etats membres. A l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée à l’al. 1. [^5]
+Avant la fin de la période susmentionnée, le Comité mixte examine, sur la base d’un rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux ressortissants des nouveaux États membres. À l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée à l’al. 1.[^5]
 
-A la fin de la période transitoire définie au présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la République de Bulgarie et de la Roumanie sont supprimées. Ces Etats membres sont habilités à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^6]
+À la fin de la période transitoire définie au présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la République de Bulgarie et de la Roumanie sont supprimées. Ces États membres sont habilités à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^6]
 
 (1c) Jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, la Suisse peut maintenir des limites quantitatives à l’accès des travailleurs salariés occupant un emploi en Suisse et des indépendants, qui sont ressortissants de la Croatie, pour les deux catégories de séjour suivantes: pour une durée supérieure à quatre mois et inférieure à une année et pour une durée égale ou supérieure à une année. Les séjours inférieurs à quatre mois ne font pas l’objet de limites quantitatives.
 
-Avant la fin de la période susmentionnée, le comité mixte examine, sur la base d’un rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux ressortissants de la Croatie. A l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée au premier alinéa.
+Avant la fin de la période susmentionnée, le comité mixte examine, sur la base d’un rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux ressortissants de la Croatie. À l’issue de cet examen, et au plus tard à la fin de la période susmentionnée, la Suisse notifie au comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée au premier alinéa.
 
-A la fin de la période transitoire définie au présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la Croatie sont supprimées. La Croatie est habilitée à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^7]
+À la fin de la période transitoire définie au présent paragraphe, toutes les limites quantitatives applicables aux ressortissants de la Croatie sont supprimées. La Croatie est habilitée à introduire les mêmes limites quantitatives à l’égard des ressortissants suisses pour les mêmes périodes.[^7]
 
 <sup>(2)</sup> Les parties contractantes peuvent, pendant une période maximale de deux ans, maintenir les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail pour les ressortissants de l’autre partie contractante, y compris les personnes prestataires de services visées à l’art. 5. Avant la fin de la première année, le Comité mixte examinera la nécessité du maintien de ces restrictions. Il peut raccourcir la période maximale de deux ans. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs au marchés publics pour autant qu’il couvre la prestation de service) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail.
 
-(2a) La Suisse et la République tchèque, la République d’Estonie, la République de Lettonie, la République de Lituanie, la République de Hongrie, la République de Pologne, la République de Slovénie et la République slovaque peuvent maintenir, jusqu’au 31 mai 2007, à l’égard des travailleurs de l’une de ces parties contractantes employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail applicables aux ressortissants de la partie contractante concernée. Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de services dans les quatre secteurs suivants: services annexes à la culture et aménagement des paysages; construction, y compris les domaines liés; enquêtes et sécurité; activités de nettoyage (NACE[^8] codes 01.41; 45.1 à 4; 74.60; 74.70 respectivement), visés à l’art. 5, par. 1, de l’accord. Pendant les périodes transitoires mentionnées aux par. 1a, 2a, 3a et 4a, la Suisse donne la préférence aux travailleurs qui sont ressortissants des nouveaux Etats membres par rapport aux travailleurs qui sont ressortissants de pays hors UE et hors AELE en ce qui concerne l’accès au marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs aux marchés publics pour autant qu’il couvre la prestation de services) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour la même période, des conditions de qualification peuvent être maintenues, pour des titres de séjour d’une durée inférieure à quatre mois[^9] et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de l’accord.
+(2a) La Suisse et la République tchèque, la République d’Estonie, la République de Lettonie, la République de Lituanie, la République de Hongrie, la République de Pologne, la République de Slovénie et la République slovaque peuvent maintenir, jusqu’au 31 mai 2007, à l’égard des travailleurs de l’une de ces parties contractantes employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail applicables aux ressortissants de la partie contractante concernée. Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de services dans les quatre secteurs suivants: services annexes à la culture et aménagement des paysages; construction, y compris les domaines liés; enquêtes et sécurité; activités de nettoyage (NACE[^8] codes 01.41; 45.1 à 4; 74.60; 74.70 respectivement), visés à l’art. 5, par. 1, de l’accord. Pendant les périodes transitoires mentionnées aux par. 1a, 2a, 3a et 4a, la Suisse donne la préférence aux travailleurs qui sont ressortissants des nouveaux États membres par rapport aux travailleurs qui sont ressortissants de pays hors UE et hors AELE en ce qui concerne l’accès au marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs aux marchés publics pour autant qu’il couvre la prestation de services) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour la même période, des conditions de qualification peuvent être maintenues, pour des titres de séjour d’une durée inférieure à quatre mois[^9] et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de l’accord.
 
-Avant le 31 mai 2007, le Comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus tard le 31 mai 2007, la partie contractante qui a appliqué les mesures transitoires prévues dans le présent paragraphe et qui a notifié au Comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’au 31 mai 2009[^10]. En l’absence de notification, la période transitoire prend fin le 31 mai 2007.
+Avant le 31 mai 2007, le Comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. À l’issue de cet examen, et au plus tard le 31 mai 2007, la partie contractante qui a appliqué les mesures transitoires prévues dans le présent paragraphe et qui a notifié au Comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’au 31 mai 2009[^10]. En l’absence de notification, la période transitoire prend fin le 31 mai 2007.
 
-A la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.[^11]
+À la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.[^11]
 
-(2b) La Suisse, la République de Bulgarie et la Roumanie peuvent, jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, maintenir, à l’égard des travailleurs de l’une de ces parties contractantes employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail applicables aux ressortissants de l’autre partie contractante en question. Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants: services dans le domaine de l’horticulture; construction et branches connexes; activités dans le domaine de la sécurité et nettoyage industriel
+(2b) La Suisse, la République de Bulgarie et la Roumanie peuvent, jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, maintenir, à l’égard des travailleurs de l’une de ces parties contractantes employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail applicables aux ressortissants de l’autre partie contractante en question. Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants: services dans le domaine de l’horticulture; construction et branches connexes; activités dans le domaine de la sécurité et nettoyage industriel (codes NACE[^12] 01.41; 45.1 à 4; 74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées aux par. 1b, 2b, 3b et 4c, la Suisse donne la préférence aux travailleurs ressortissants des nouveaux États membres par rapport aux travailleurs ressortissants de pays hors UE et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y compris l’accord sur certains aspects relatifs aux marchés publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour la même période, des conditions de qualification peuvent être maintenues pour les titres de séjour d’une durée inférieure à quatre mois[^13] et pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs susmentionnés.
 
-(codes NACE[^12] 01.41; 45.1 à 4; 74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées aux par. 1b, 2b, 3b et 4c, la Suisse donne la préférence aux travailleurs ressortissants des nouveaux Etats membres par rapport aux travailleurs ressortissants de pays hors UE et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y compris l’accord sur certains aspects relatifs aux marchés publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour la même période, des conditions de qualification peuvent être maintenues pour les titres de séjour d’une durée inférieure à quatre mois[^13] et pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs susmentionnés.
+Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, le Comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par chacune des parties contractantes qui les appliquent. À l’issue de cet examen, et au plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et qui a notifié au Comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée à l’al. 1. [^14]
 
-Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, le Comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par chacune des parties contractantes qui les appliquent. A l’issue de cet examen, et au plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et qui a notifié au Comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée à l’al. 1. [^14]
-
-A la fin de la période transitoire définie au présent paragraphe, toutes les restrictions visées ci-dessus au présent paragraphe sont supprimées.[^15]
+À la fin de la période transitoire définie au présent paragraphe, toutes les restrictions visées ci-dessus au présent paragraphe sont supprimées.[^15]
 
 (2c) La Suisse et la Croatie peuvent, jusqu’à la fin de la deuxième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, maintenir, à l’égard des travailleurs de l’une de ces parties contractantes employés sur leur territoire, les contrôles de la priorité du travailleur intégré dans le marché régulier du travail et des conditions de salaire et de travail applicables aux ressortissants de l’autre partie contractante en question. Les mêmes contrôles peuvent être maintenus pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs suivants: services dans le domaine de l’horticulture; construction et branches connexes; activités dans le domaine de la sécurité et nettoyage industriel (codes NACE[^16] 01.41; 45.1 à 4; 74.60 et 74.70 respectivement). Pendant les périodes transitoires mentionnées aux par. 1c, 2c, 3c et 4d, la Suisse donne la préférence aux travailleurs ressortissants de la Croatie par rapport aux travailleurs ressortissants de pays hors UE et hors AELE en ce qui concerne l’accès à son marché du travail. Les prestataires de services libéralisés par un accord spécifique relatif à la prestation de services entre les parties contractantes (y compris l’accord sur certains aspects relatifs aux marchés publics dans la mesure où il couvre la prestation de services) ne sont pas soumis au contrôle de la priorité du travailleur intégré dans le marché régulier du travail. Pour la même période, des conditions de qualification peuvent être maintenues pour les titres de séjour d’une durée inférieure à quatre mois[^17] et pour les personnes prestataires de services, visées à l’art. 5, par. 1, du présent accord, dans les quatre secteurs susmentionnés.
 
-Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, le comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par chacune des parties contractantes qui les appliquent. A l’issue de cet examen, et au plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et qui a notifié au comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée au premier alinéa.
+Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, le comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par chacune des parties contractantes qui les appliquent. À l’issue de cet examen, et au plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et qui a notifié au comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de notification, la période transitoire prend fin au terme de la période de deux ans visée au premier alinéa.
 
-A la fin de la période transitoire définie au présent paragraphe, toutes les restrictions visées ci‑dessus au présent paragraphe sont supprimées.[^18]
+À la fin de la période transitoire définie au présent paragraphe, toutes les restrictions visées ci‑dessus au présent paragraphe sont supprimées.[^18]
 
 <sup>(3)</sup> Dès l’entrée en vigueur du présent accord et pour une période allant jusqu’à la fin de la cinquième année, la Suisse réserve, à l’intérieur de ses contingents globaux, les minima suivants de nouveaux titres de séjour à des travailleurs salariés et indépendants de la Communauté européenne: titres de séjour d’une durée égale ou supérieure à une année: 15 000 par année; titres de séjour d’une durée supérieure à quatre mois et inférieure à une année: 115 500 par année.
 
-(3a) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux Etats membres mentionnés ci‑dessous, et jusqu’à la fin de la période décrite au par. 1a, la Suisse réserve, sur une base annuelle *(pro rata temporis)*, à l’intérieur de ses contingents globaux pour les pays tiers, pour les travailleurs salariés occupant un emploi en Suisse et pour les indépendants, qui sont ressortissants de la République tchèque, de la République d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Pologne, de la République de Slovénie et de la République slovaque, un nombre minimum de nouveaux titres de séjour[^19] conformément au calendrier suivant:
+(3a) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux États membres mentionnés ci‑dessous, et jusqu’à la fin de la période décrite au par. 1a, la Suisse réserve, sur une base annuelle *(pro rata temporis)*, à l’intérieur de ses contingents globaux pour les pays tiers, pour les travailleurs salariés occupant un emploi en Suisse et pour les indépendants, qui sont ressortissants de la République tchèque, de la République d’Estonie, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Pologne, de la République de Slovénie et de la République slovaque, un nombre minimum de nouveaux titres de séjour[^19] conformément au calendrier suivant:
 
 | Jusqu’au | Nombre de titres d’une durée égale ou supérieure à une année | Nombre de titres d’une durée supérieure à quatre mois et inférieure à une année |
 |---|---|---|
@@ -174,7 +172,7 @@ A la fin de la période transitoire définie au présent paragraphe, toutes les 
 | 31 mai 2008 | 2200 | 19 200 |
 | 31 mai 2009 | 2600 | 22 600 .[^20] |
 
-(3b) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie et jusqu’à la fin de la période décrite au par. 1b, la Suisse réserve, sur une base annuelle (*pro rata temporis*) et dans les limites de ses contingents globaux pour les pays tiers, un nombre minimum de nouveaux titres de séjour[^21] aux travailleurs salariés occupant un emploi en Suisse et aux indépendants, qui sont ressortissants de ces nouveaux Etats membres, conformément au calendrier suivant:
+(3b) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie et jusqu’à la fin de la période décrite au par. 1b, la Suisse réserve, sur une base annuelle (*pro rata temporis*) et dans les limites de ses contingents globaux pour les pays tiers, un nombre minimum de nouveaux titres de séjour[^21] aux travailleurs salariés occupant un emploi en Suisse et aux indépendants, qui sont ressortissants de ces nouveaux États membres, conformément au calendrier suivant:
 
 | Jusqu’à la fin de la | Nombre de titres de séjour d’une durée égale ou supérieure à une année | Nombre de titres de séjour d’une durée supérieure à quatre mois et inférieure à une année |
 |---|---|---|
@@ -184,7 +182,7 @@ A la fin de la période transitoire définie au présent paragraphe, toutes les 
 | quatrième année | 885 | 7 722 |
 | cinquième année | 1046 | 9 090 .[^22] |
 
-(3c) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie et jusqu’à la fin de la période décrite au par. 1c, la Suisse réserve, sur une base annuelle (*pro rata temporis*) et dans les limites de ses contingents globaux pour les pays tiers, un nombre minimum de nouveaux titres de séjour[^23] aux travailleurs salariés occupant un emploi en Suisse et aux indépendants, qui sont ressortissants de la Croatie, conformément au calendrier suivant:
+(3c) Dès l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie et jusqu’à la fin de <br><br><br><br><br><br>la période décrite au par. 1c, la Suisse réserve, sur une base annuelle (*pro rata temporis*) et dans les limites de ses contingents globaux pour les pays tiers, un nombre minimum de nouveaux titres de séjour[^23] aux travailleurs salariés occupant un emploi en Suisse et aux indépendants, qui sont ressortissants de la Croatie, conformément au calendrier suivant:
 
 | Jusqu’à la fin de la | Nombre de titres de séjour d’une durée égale ou supérieure à une année | Nombre de titres de séjour d’une durée supérieure à quatre mois et inférieure à une année |
 |---|---|---|
@@ -207,29 +205,29 @@ Sur la base de cette notification, le comité mixte sera chargé de décider si 
 
 Nonobstant les dispositions de l’alinéa précédent, le nombre de nouveaux titres de séjour délivrés à des travailleurs salariés ou indépendants de la Communauté européenne ne peut pas être limité à moins de 15 000 par année pour les nouveaux titres de séjour d’une durée égale ou supérieure à une année et à 115 500 par année pour les titres de séjour d’une durée supérieure à quatre mois et inférieure à une année.
 
-(4a) A la fin de la période décrite au par. 1a et dans le présent paragraphe et jusqu’à 12 années après l’entrée en vigueur de l’accord, les dispositions de l’art. 10, par. 4, de l’accord sont applicables.
+(4a) À la fin de la période décrite au par. 1a et dans le présent paragraphe et jusqu’à 12 années après l’entrée en vigueur de l’accord, les dispositions de l’art. 10, par. 4, de l’accord sont applicables.
 
-En cas de perturbations graves ou de menace de perturbations graves de son marché de l’emploi, la Suisse et chacun des nouveaux Etats membres qui a appliqué des mesures transitoires notifient ces circonstances au Comité mixte pour le 31 mai 2009. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son territoire les mesures décrites aux par. 1a, 2a et 3a jusqu’au 30 avril 2011[^26]. Dans ce cas, le nombre annuel de titres de séjour visé au par. 1a est le suivant:
+En cas de perturbations graves ou de menace de perturbations graves de son marché de l’emploi, la Suisse et chacun des nouveaux États membres qui a appliqué des mesures transitoires notifient ces circonstances au Comité mixte pour le 31 mai 2009. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son territoire les mesures décrites aux par. 1a, 2a et 3a jusqu’au 30 avril 2011[^26]. Dans ce cas, le nombre annuel de titres de séjour visé au par. 1a est le suivant:
 
 | Jusqu’au | Nombre de titres d’une durée égale ou supérieure à une année | Nombre de titres d’une durée supérieure à quatre mois et inférieure à une année |
 |---|---|---|
 | 31 mai 2010 | 2800 | 26 000 |
 | 30 avril 2011 | 3000 | 29 000 .[^27] |
 
-(4b) Lorsque Malte connaît ou prévoit des perturbations de son marché de l’emploi de nature à menacer gravement le niveau de vie ou le niveau de l’emploi dans une région ou profession donnée, et décide d’invoquer les dispositions contenues dans la section 2 «Libre circulation des personnes» de l’annexe XI de l’acte d’adhésion, les mesures restrictives prises par Malte envers le reste des Etats membres de l’UE peuvent être appliquées également à la Suisse. Dans ce cas, la Suisse a le droit de prendre des mesures réciproques équivalentes vis-à-vis de Malte.
+(4b) Lorsque Malte connaît ou prévoit des perturbations de son marché de l’emploi de nature à menacer gravement le niveau de vie ou le niveau de l’emploi dans une région ou profession donnée, et décide d’invoquer les dispositions contenues dans la section 2 «Libre circulation des personnes» de l’annexe XI de l’acte d’adhésion, les mesures restrictives prises par Malte envers le reste des États membres de l’UE peuvent être appliquées également à la Suisse. Dans ce cas, la Suisse a le droit de prendre des mesures réciproques équivalentes vis-à-vis de Malte.
 
 Malte et la Suisse peuvent recourir à cette procédure jusqu’au 30 avril 2011.[^28]
 
-(4c) A la fin de la période décrite au par. 1b et au présent paragraphe et jusqu’à la fin de la dixième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent accord sont applicables aux ressortissants de ces nouveaux Etats membres.
+(4c) À la fin de la période décrite au par. 1b et au présent paragraphe et jusqu’à la fin de la dixième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, de la République de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent accord sont applicables aux ressortissants de ces nouveaux États membres.
 
-En cas de perturbations graves ou de menace de perturbations graves de leur marché du travail, la Suisse et chacun des nouveaux Etats membres ayant appliqué des mesures transitoires notifient ces circonstances au Comité mixte avant la fin de la période transitoire de cinq ans précisée au par. 2b, al. 2. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son territoire les mesures décrites aux par. 1b, 2b et 3b jusqu’à la fin de la septième année à compter de l’entrée en vigueur du protocole susmentionné. Dans ce cas, le nombre annuel de titres de séjour visé au par. 1b est le suivant:
+En cas de perturbations graves ou de menace de perturbations graves de leur marché du travail, la Suisse et chacun des nouveaux États membres ayant appliqué des mesures transitoires notifient ces circonstances au Comité mixte avant la fin de la période transitoire de cinq ans précisée au par. 2b, al. 2. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son territoire les mesures décrites aux par. 1b, 2b et 3b jusqu’à la fin de la septième année à compter de l’entrée en vigueur du protocole susmentionné. Dans ce cas, le nombre annuel de titres de séjour visé au par. 1b est le suivant:
 
 | Jusqu’à la fin de la | Nombre de titres de séjour d’une durée égale ou supérieure à une année | Nombre de titres de séjour d’une durée supérieure à quatre mois et inférieure à une année |
 |---|---|---|
 | sixième année | 1126 | 10 457 |
 | septième année | 1207 | 11 664 .[^29] |
 
-(4d) A la fin de la période décrite aux par. 1c et 3d, et jusqu’à la fin de la dixième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, les modalités suivantes sont applicables: si, pour une année de référence, le nombre de nouveaux titres de séjour d’une des catégories visées au par. 1c délivrés à des travailleurs salariés et indépendants de la Croatie est supérieur de plus de 10 % à la moyenne des trois années qui précèdent l’année de référence, la Suisse peut unilatéralement limiter, pour l’année d’application, le nombre des nouveaux titres de séjour d’une durée égale ou supérieure à une année pour des travailleurs salariés et indépendants de la Croatie à 5 % de plus que la moyenne des trois années qui précèdent l’année d’application et le nombre des nouveaux titres de séjour d’une durée supérieure à quatre mois et inférieure à une année à 10 % de plus que la moyenne des trois années qui précèdent l’année d’application. Pour l’année qui suit l’année d’application, le nombre peut être limité au même niveau.
+(4d) À la fin de la période décrite aux par. 1c et 3d, et jusqu’à la fin de la dixième année à compter de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que partie contractante, de la République de Croatie, les modalités suivantes sont applicables: si, pour une année de référence, le nombre de nouveaux titres de séjour d’une des catégories visées au par. 1c délivrés à des travailleurs salariés et indépendants de la Croatie est supérieur de plus de 10 % à la moyenne des trois années qui précèdent l’année de référence, la Suisse peut unilatéralement limiter, pour l’année d’application, le nombre des nouveaux titres de séjour d’une durée égale ou supérieure à une année pour des travailleurs salariés et indépendants de la Croatie à 5 % de plus que la moyenne des trois années qui précèdent l’année d’application et le nombre des nouveaux titres de séjour d’une durée supérieure à quatre mois et inférieure à une année à 10 % de plus que la moyenne des trois années qui précèdent l’année d’application. Pour l’année qui suit l’année d’application, le nombre peut être limité au même niveau.
 
 Par dérogation à l’alinéa précédent, les modalités suivantes sont applicables à la fin de la sixième et de la septième année de référence: si le nombre de nouveaux titres de séjour d’une des catégories visées au paragraphe 1c délivrés à des travailleurs salariés et indépendants de la Croatie est supérieur de plus de 10 % au nombre correspondant à l’année qui précède l’année de référence, la Suisse peut unilatéralement limiter, pour l’année d’application, le nombre des nouveaux titres de séjour d’une durée égale ou supérieure à une année pour des travailleurs salariés et indépendants de la Croatie à 5 % de plus que la moyenne des trois années qui précèdent l’année d’application et le nombre des nouveaux titres de séjour d’une durée supérieure à quatre mois et inférieure à une année à 10 % de plus que la moyenne des trois années qui précèdent l’année d’application. Pour l’année qui suit l’année d’application, le nombre peut être limité au même niveau.[^30]
 
@@ -240,7 +238,7 @@ Par dérogation à l’alinéa précédent, les modalités suivantes sont applic
 
 <sup>(5)</sup> Les dispositions transitoires des par. 1 à 4, et en particulier celles du par. 2 concernant la priorité du travailleur intégré dans le marché régulier du travail et le contrôle des conditions de salaire et de travail, ne s’appliquent pas aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du présent accord, sont autorisés à exercer une activité économique sur le territoire des parties contractantes. Ces derniers jouissent notamment de la mobilité géographique et professionnelle. Les titulaires d’un titre de séjour d’une durée inférieure à un an ont le droit au renouvellement de leur titre de séjour; l’épuisement des limites quantitatives ne leur est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure à un an ont automatiquement le droit à la prolongation de leur titre de séjour; ces travailleurs salariés et indépendants auront en conséquence à partir de l’entrée en vigueur de l’accord les droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord et spécialement de son art. 7.
 
-(5a) Les dispositions transitoires des par. 1a, 2a, 3a, 4a et 4b, et en particulier celles du par. 2a concernant la priorité des travailleurs intégrés dans le marché régulier du travail et les contrôles des conditions de salaire et de travail, ne s’appliquent pas aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux Etats membres mentionnés aux paragraphes précités, sont autorisés à exercer une activité économique sur le territoire des parties contractantes. Ces travailleurs jouissent notamment de la mobilité géographique et professionnelle.
+(5a) Les dispositions transitoires des par. 1a, 2a, 3a, 4a et 4b, et en particulier celles du par. 2a concernant la priorité des travailleurs intégrés dans le marché régulier du travail et les contrôles des conditions de salaire et de travail, ne s’appliquent pas aux travailleurs salariés et indépendants qui, au moment de l’entrée en vigueur du protocole au présent accord concernant la participation, en tant que parties contractantes, des nouveaux États membres mentionnés aux paragraphes précités, sont autorisés à exercer une activité économique sur le territoire des parties contractantes. Ces travailleurs jouissent notamment de la mobilité géographique et professionnelle.
 
 Les titulaires d’un titre de séjour d’une durée inférieure à une année ont droit au renouvellement de leur titre de séjour; l’épuisement des limites quantitatives ne leur est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure à un an ont automatiquement droit à la prolongation de leur titre de séjour; ces travailleurs salariés et indépendants auront en conséquence à partir de l’entrée en vigueur de l’accord les droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord et notamment de son art. 7.[^32]
 
@@ -276,7 +274,7 @@ Les parties contractantes s’engagent à ne pas adopter de nouvelles mesures re
 
 ###### Art. 14 Comité mixte
 
-<sup>(1)</sup> Il est établi un Comité mixte, composé de représentants des parties contractantes, qui est responsable de la gestion et de la bonne application de l’accord. A cet effet, il formule des recommandations. Il prend des décisions dans les cas prévus à l’accord. Le Comité mixte se prononce d’un commun accord.
+<sup>(1)</sup> Il est établi un Comité mixte, composé de représentants des parties contractantes, qui est responsable de la gestion et de la bonne application de l’accord. À cet effet, il formule des recommandations. Il prend des décisions dans les cas prévus à l’accord. Le Comité mixte se prononce d’un commun accord.
 
 <sup>(2)</sup> En cas de difficultés sérieuses d’ordre économique ou social, le Comité mixte se réunit, à la demande d’une des parties contractantes, afin d’examiner les mesures appropriées pour remédier à la situation. Le Comité mixte peut décider des mesures à prendre dans un délai de 60 jours à compter de la date de la demande. Ce délai peut être prolongé par le Comité mixte. Ces mesures sont limitées, dans leur champ d’application et leur durée, à ce qui est strictement indispensable pour remédier à la situation. Devront être choisies les mesures qui perturbent le moins le fonctionnement du présent accord.
 
@@ -312,23 +310,23 @@ Si une partie contractante désire une révision du présent accord, elle soumet
 
 <sup>(1)</sup> Les parties contractantes peuvent soumettre tout différend relatif à l’interprétation ou à l’application du présent accord au Comité mixte.
 
-<sup>(2)</sup> Le Comité mixte peut régler le différend. Tous les éléments d’information utiles pour permettre un examen approfondi de la situation en vue de trouver une solution acceptable sont fournis au Comité mixte. A cet effet, le Comité mixte examine toutes les possibilités permettant de maintenir le bon fonctionnement du présent accord.
+<sup>(2)</sup> Le Comité mixte peut régler le différend. Tous les éléments d’information utiles pour permettre un examen approfondi de la situation en vue de trouver une solution acceptable sont fournis au Comité mixte. À cet effet, le Comité mixte examine toutes les possibilités permettant de maintenir le bon fonctionnement du présent accord.
 
 ###### Art. 20 Relation avec les accords bilatéraux en matière de sécurité sociale
 
-Sauf disposition contraire découlant de l’annexe II, les accords de sécurité sociale bilatéraux entre la Suisse et les Etats membres de la Communauté européenne sont suspendus dès l’entrée en vigueur du présent accord, dans la mesure où la même matière est régie par le présent accord.
+Sauf disposition contraire découlant de l’annexe II, les accords de sécurité sociale bilatéraux entre la Suisse et les États membres de la Communauté européenne sont suspendus dès l’entrée en vigueur du présent accord, dans la mesure où la même matière est régie par le présent accord.
 
 ###### Art. 21 Relation avec les accords bilatéraux en matière de double imposition
 
-<sup>(1)</sup> Les dispositions des accords bilatéraux entre la Suisse et les Etats membres de la Communauté européenne en matière de double imposition ne sont pas affectées par les dispositions du présent accord. En particulier les dispositions du présent accord ne doivent pas affecter la définition du travailleur frontalier selon les accords de double imposition.
+<sup>(1)</sup> Les dispositions des accords bilatéraux entre la Suisse et les États membres de la Communauté européenne en matière de double imposition ne sont pas affectées par les dispositions du présent accord. En particulier les dispositions du présent accord ne doivent pas affecter la définition du travailleur frontalier selon les accords de double imposition.
 
 <sup>(2)</sup> Aucune disposition du présent accord ne peut être interprétée de manière à empêcher les parties contractantes d’établir une distinction, dans l’application des dispositions pertinentes de leur législation fiscale, entre les contribuables qui ne se trouvent pas dans des situations comparables, en particulier en ce qui concerne leur lieu de résidence.
 
-<sup>(3)</sup> Aucune disposition du présent accord ne fait obstacle à l’adoption ou l’application par les parties contractantes d’une mesure destinée à assurer l’imposition, le paiement et le recouvrement effectif des impôts ou à éviter l’évasion fiscale conformément aux dispositions de la législation fiscale nationale d’une partie contractante ou aux accords visant à éviter la double imposition liant la Suisse, d’une part, et un ou plusieurs Etats membres de la Communauté européenne, d’autre part, ou d’autres arrangements fiscaux.
+<sup>(3)</sup> Aucune disposition du présent accord ne fait obstacle à l’adoption ou l’application par les parties contractantes d’une mesure destinée à assurer l’imposition, le paiement et le recouvrement effectif des impôts ou à éviter l’évasion fiscale conformément aux dispositions de la législation fiscale nationale d’une partie contractante ou aux accords visant à éviter la double imposition liant la Suisse, d’une part, et un ou plusieurs États membres de la Communauté européenne, d’autre part, ou d’autres arrangements fiscaux.
 
 ###### Art. 22 Relation avec les accords bilatéraux dans les matières autres que la sécurité sociale et la double imposition
 
-<sup>(1)</sup> Nonobstant les dispositions des art. 20 et 21, le présent accord n’affecte pas les accords liant la Suisse, d’une part, et un ou plusieurs Etats membres de la Communauté européenne, d’autre part, tels les accords concernant les particuliers, les agents économiques, la coopération transfrontalière ou le petit trafic frontalier, dans la mesure où ils sont compatibles avec le présent accord.
+<sup>(1)</sup> Nonobstant les dispositions des art. 20 et 21, le présent accord n’affecte pas les accords liant la Suisse, d’une part, et un ou plusieurs États membres de la Communauté européenne, d’autre part, tels les accords concernant les particuliers, les agents économiques, la coopération transfrontalière ou le petit trafic frontalier, dans la mesure où ils sont compatibles avec le présent accord.
 
 <sup>(2)</sup> En cas d’incompatibilité entre ces accords et le présent accord, ce dernier prévaut.
 
@@ -386,9 +384,9 @@ Le passeport doit être valable au moins pour toutes les parties contractantes e
 
 <sup>(1)</sup> Sans préjudice des dispositions de la période transitoire arrêtée à l’art. 10 du présent accord et au chap. VII de la présente annexe, les ressortissants d’une partie contractante ont le droit de séjourner et d’exercer une activité économique sur le territoire de l’autre partie contractante selon les modalités prévues aux chap. II à IV. Ce droit est constaté par la délivrance d’un titre de séjour ou spécifique pour les frontaliers.
 
-Les ressortissants des parties contractantes ont aussi le droit de se rendre dans une autre partie contractante ou d’y rester après la fin d’un emploi d’une durée inférieure à un an pour y chercher un emploi et y séjourner pendant un délai raisonnable, qui peut être de six mois qui leur permette de prendre connaissance des offres d’emplois correspondant à leurs qualifications professionnelles et de prendre, le cas échéant, les mesures nécessaires aux fins d’être engagés. Les chercheurs d’emploi ont le droit, sur le territoire de la partie contractante concernée, de recevoir la même assistance que celle que les bureaux d’emploi de cet Etat accordent à ses propres ressortissants. Ils peuvent être exclus de l’aide sociale pendant la durée de ce séjour.
+Les ressortissants des parties contractantes ont aussi le droit de se rendre dans une autre partie contractante ou d’y rester après la fin d’un emploi d’une durée inférieure à un an pour y chercher un emploi et y séjourner pendant un délai raisonnable, qui peut être de six mois qui leur permette de prendre connaissance des offres d’emplois correspondant à leurs qualifications professionnelles et de prendre, le cas échéant, les mesures nécessaires aux fins d’être engagés. Les chercheurs d’emploi ont le droit, sur le territoire de la partie contractante concernée, de recevoir la même assistance que celle que les bureaux d’emploi de cet État accordent à ses propres ressortissants. Ils peuvent être exclus de l’aide sociale pendant la durée de ce séjour.
 
-<sup>(2)</sup> Les ressortissants des parties contractantes n’exerçant pas d’activité économique dans l’Etat d’accueil et qui ne bénéficient pas d’un droit de séjour en vertu d’autres dispositions du présent accord ont, pour autant qu’ils remplissent les conditions préalables requises dans le chap. V, un droit de séjour. Ce droit est constaté par la délivrance d’un titre de séjour.
+<sup>(2)</sup> Les ressortissants des parties contractantes n’exerçant pas d’activité économique dans l’État d’accueil et qui ne bénéficient pas d’un droit de séjour en vertu d’autres dispositions du présent accord ont, pour autant qu’ils remplissent les conditions préalables requises dans le chap. V, un droit de séjour. Ce droit est constaté par la délivrance d’un titre de séjour.
 
 <sup>(3)</sup> Le titre de séjour ou spécifique accordé aux ressortissants des parties contractantes est délivré et renouvelé à titre gratuit ou contre le versement d’une somme ne dépassant pas les droits et taxes exigés pour la délivrance des cartes d’identité aux nationaux. Les parties contractantes prennent les mesures nécessaires pour simplifier au maximum les formalités et les procédures d’obtention de ces documents.
 
@@ -413,14 +411,14 @@ Les parties contractantes favorisent l’admission de tout membre de la famille 
 Pour la délivrance du titre de séjour aux membres de la famille d’un ressortissant d’une partie contractante, les parties contractantes ne peuvent demander que les documents énumérés ci-dessous:
 
 - a. le document sous le couvert duquel ils ont pénétré sur leur territoire;
-- b. un document délivré par l’autorité compétente de l’Etat d’origine ou de provenance prouvant leur lien de parenté;
-- c. pour les personnes à charge, un document délivré par l’autorité compétente de l’Etat d’origine ou de provenance attestant qu’ils sont à la charge de la personne visée au par. 1 ou qu’ils vivent sous son toit dans cet Etat.
+- b. un document délivré par l’autorité compétente de l’État d’origine ou de provenance prouvant leur lien de parenté;
+- c. pour les personnes à charge, un document délivré par l’autorité compétente de l’État d’origine ou de provenance attestant qu’ils sont à la charge de la personne visée au par. 1 ou qu’ils vivent sous son toit dans cet État.
 
 <sup>(4)</sup> La validité du titre de séjour délivré à un membre de la famille est la même que celle de celui qui a été délivré à la personne dont il dépend.
 
 <sup>(5)</sup> Le conjoint et les enfants de moins de 21 ans ou à charge d’une personne ayant un droit de séjour, quelle que soit leur nationalité, ont le droit d’accéder à une activité économique.
 
-<sup>(6)</sup> Les enfants d’un ressortissant d’une partie contractante qui exerce ou non, ou qui a exercé une activité économique sur le territoire de l’autre partie contractante sont admis aux cours d’enseignement général, d’apprentissage et de formation professionnelle dans les mêmes conditions que les ressortissants de l’Etat d’accueil, si ces enfants résident sur son territoire.
+<sup>(6)</sup> Les enfants d’un ressortissant d’une partie contractante qui exerce ou non, ou qui a exercé une activité économique sur le territoire de l’autre partie contractante sont admis aux cours d’enseignement général, d’apprentissage et de formation professionnelle dans les mêmes conditions que les ressortissants de l’État d’accueil, si ces enfants résident sur son territoire.
 
 Les parties contractantes encouragent les initiatives permettant à ces enfants de suivre les cours précités dans les meilleures conditions.
 
@@ -440,9 +438,9 @@ Les parties contractantes encouragent les initiatives permettant à ces enfants 
 
 ###### Art. 6 Réglementation du séjour
 
-<sup>(1)</sup> Le travailleur salarié ressortissant d’une partie contractante (ci-après nommé travailleur salarié) qui occupe un emploi d’une durée égale ou supérieure à un an au service d’un employeur de l’Etat d’accueil reçoit un titre de séjour d’une durée de cinq ans au moins à dater de sa délivrance. Il est automatiquement prolongé pour une durée de cinq ans au moins. Lors du premier renouvellement, sa durée de validité peut être limitée, sans pouvoir être inférieure à un an, lorsque son détenteur se trouve dans une situation de chômage involontaire depuis plus de douze mois consécutifs.
+<sup>(1)</sup> Le travailleur salarié ressortissant d’une partie contractante (ci-après nommé travailleur salarié) qui occupe un emploi d’une durée égale ou supérieure à un an au service d’un employeur de l’État d’accueil reçoit un titre de séjour d’une durée de cinq ans au moins à dater de sa délivrance. Il est automatiquement prolongé pour une durée de cinq ans au moins. Lors du premier renouvellement, sa durée de validité peut être limitée, sans pouvoir être inférieure à un an, lorsque son détenteur se trouve dans une situation de chômage involontaire depuis plus de douze mois consécutifs.
 
-<sup>(2)</sup> Le travailleur salarié qui occupe un emploi d’une durée supérieure à trois mois et inférieure à un an au service d’un employeur de l’Etat d’accueil reçoit un titre de séjour d’une durée égale à celle prévue dans le contrat.
+<sup>(2)</sup> Le travailleur salarié qui occupe un emploi d’une durée supérieure à trois mois et inférieure à un an au service d’un employeur de l’État d’accueil reçoit un titre de séjour d’une durée égale à celle prévue dans le contrat.
 
 Le travailleur salarié qui occupe un emploi d’une durée ne dépassant pas trois mois n’a pas besoin d’un titre de séjour.
 
@@ -453,7 +451,7 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 - a) le document sous le couvert duquel il a pénétré sur le territoire;
 - b) une déclaration d’engagement de l’employeur ou une attestation de travail.
 
-<sup>(4)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(4)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 <sup>(5)</sup> Les interruptions de séjour ne dépassant pas six mois consécutifs ainsi que les absences motivées par l’accomplissement d’obligations militaires n’affectent pas la validité du titre de séjour.
 
@@ -467,17 +465,17 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 
 <sup>(2)</sup> Les travailleurs frontaliers n’ont pas besoin d’un titre de séjour.
 
-Cependant, l’autorité compétente de l’Etat d’emploi peut doter le travailleur frontalier salarié d’un titre spécifique pour une durée de cinq ans au moins ou pour la durée de son emploi si celle-ci est supérieure à trois mois et inférieure à un an. Il est prolongé pour cinq ans au moins pour autant que le travailleur frontalier produise la preuve qu’il exerce une activité économique.
+Cependant, l’autorité compétente de l’État d’emploi peut doter le travailleur frontalier salarié d’un titre spécifique pour une durée de cinq ans au moins ou pour la durée de son emploi si celle-ci est supérieure à trois mois et inférieure à un an. Il est prolongé pour cinq ans au moins pour autant que le travailleur frontalier produise la preuve qu’il exerce une activité économique.
 
-<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 ###### Art. 8 Mobilité professionnelle et géographique
 
-<sup>(1)</sup> Les travailleurs salariés ont le droit à la mobilité professionnelle et géographique sur l’ensemble du territoire de l’Etat d’accueil.
+<sup>(1)</sup> Les travailleurs salariés ont le droit à la mobilité professionnelle et géographique sur l’ensemble du territoire de l’État d’accueil.
 
 <sup>(2)</sup> La mobilité professionnelle comprend le changement d’employeur, d’emploi, de profession et le passage d’une activité salariée à une activité indépendante. La mobilité géographique comprend le changement de lieu de travail et de séjour.
 
-###### Art. 9 Egalité de traitement
+###### Art. 9 Égalité de traitement
 
 <sup>(1)</sup> Un travailleur salarié ressortissant d’une partie contractante ne peut, sur le territoire de l’autre partie contractante, être, en raison de sa nationalité, traité différemment des travailleurs nationaux salariés en ce qui concerne les conditions d’emploi et de travail, notamment en matière de rémunération, de licenciement, et de réintégration professionnelle ou de réemploi s’il est tombé au chômage.
 
@@ -489,17 +487,17 @@ Cependant, l’autorité compétente de l’Etat d’emploi peut doter le travai
 
 <sup>(5)</sup> Un travailleur salarié ressortissant d’une partie contractante, occupé sur le territoire de l’autre partie contractante, bénéficie de l’égalité de traitement en matière d’affiliation aux organisations syndicales et d’exercice des droits syndicaux, y compris le droit de vote et l’accès aux postes d’administration ou de direction d’une organisation syndicale; il peut être exclu de la participation à la gestion d’organismes de droit public et de l’exercice d’une fonction de droit public. Il bénéficie, en outre, du droit d’éligibilité aux organes de représentation des travailleurs salariés dans l’entreprise.
 
-Ces dispositions ne portent pas atteinte aux législations ou réglementations qui, dans l’Etat d’accueil, accordent des droits plus étendus aux travailleurs salariés en provenance de l’autre partie contractante.
+Ces dispositions ne portent pas atteinte aux législations ou réglementations qui, dans l’État d’accueil, accordent des droits plus étendus aux travailleurs salariés en provenance de l’autre partie contractante.
 
 <sup>(6)</sup> Sans préjudice des dispositions de l’art. 26 de la présente annexe, un travailleur salarié ressortissant d’une partie contractante, occupé sur le territoire de l’autre partie contractante, bénéficie de tous les droits et de tous les avantages accordés aux travailleurs salariés nationaux en matière de logement, y compris l’accès à la propriété du logement dont il a besoin.
 
 Ce travailleur peut, au même titre que les nationaux, s’inscrire dans la région où il est employé, sur les listes des demandeurs de logements dans les lieux où telles listes sont tenues, et il bénéficie des avantages et priorités qui en découlent.
 
-Sa famille restée dans l’Etat de provenance est considérée, à cette fin, comme résidente de ladite région, dans la mesure où les travailleurs nationaux bénéficient d’une présomption analogue.
+Sa famille restée dans l’État de provenance est considérée, à cette fin, comme résidente de ladite région, dans la mesure où les travailleurs nationaux bénéficient d’une présomption analogue.
 
 ###### Art. 10 Emploi dans l’administration publique
 
-Le ressortissant d’une partie contractante exerçant une activité salariée peut se voir refuser le droit d’occuper un emploi dans l’administration publique lié à l’exercice de la puissance publique et destiné à sauvegarder les intérêts généraux de l’Etat ou d’autres collectivités publiques.
+Le ressortissant d’une partie contractante exerçant une activité salariée peut se voir refuser le droit d’occuper un emploi dans l’administration publique lié à l’exercice de la puissance publique et destiné à sauvegarder les intérêts généraux de l’État ou d’autres collectivités publiques.
 
 ###### Art. 11 Collaboration dans le domaine de placement
 
@@ -520,7 +518,7 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 - a) du document sous le couvert duquel il a pénétré sur le territoire;
 - b) de la preuve visée aux par. 1 et 2.
 
-<sup>(4)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(4)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 <sup>(5)</sup> Les interruptions de séjour ne dépassant pas six mois consécutifs ainsi que les absences motivées par l’accomplissement d’obligations militaires n’affectent pas la validité du titre de séjour.
 
@@ -532,17 +530,17 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 
 <sup>(2)</sup> Les frontaliers indépendants n’ont pas besoin d’un titre de séjour.
 
-Cependant, l’autorité compétente de l’Etat concerné peut doter le frontalier indépendant d’un titre spécifique pour une durée de cinq ans au moins pour autant qu’il produise la preuve aux autorités nationales compétentes qu’il exerce ou veut exercer une activité indépendante. Il est prolongé pour cinq ans au moins pour autant que le frontalier produise la preuve qu’il exerce une activité indépendante.
+Cependant, l’autorité compétente de l’État concerné peut doter le frontalier indépendant d’un titre spécifique pour une durée de cinq ans au moins pour autant qu’il produise la preuve aux autorités nationales compétentes qu’il exerce ou veut exercer une activité indépendante. Il est prolongé pour cinq ans au moins pour autant que le frontalier produise la preuve qu’il exerce une activité indépendante.
 
-<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 ###### Art. 14 Mobilité professionnelle et géographique
 
-<sup>(1)</sup> L’indépendant a le droit à la mobilité professionnelle et géographique sur l’ensemble du territoire de l’Etat d’accueil.
+<sup>(1)</sup> L’indépendant a le droit à la mobilité professionnelle et géographique sur l’ensemble du territoire de l’État d’accueil.
 
 <sup>(2)</sup> La mobilité professionnelle comprend le changement de profession et le passage d’une activité indépendante à une activité salariée. La mobilité géographique comprend le changement de lieu de travail et de séjour.
 
-###### Art. 15 Egalité de traitement
+###### Art. 15 Égalité de traitement
 
 <sup>(1)</sup> L’indépendant reçoit dans le pays d’accueil, en ce qui concerne l’accès à une activité non salariée et à son exercice, un traitement non moins favorable que celui accordé à ses propres ressortissants.
 
@@ -560,16 +558,16 @@ Est interdite dans le cadre de la prestation de services, selon l’art. 5 du pr
 
 - a) toute restriction à une prestation de services transfrontalière sur le territoire d’une partie contractante ne dépassant pas 90 jours de travail effectif par année civile.
 - b) toute restriction relative à l’entrée et au séjour dans les cas visés à l’art. 5 par. 2 du présent accord en ce qui concerne
-  - i) les ressortissants des Etats membres de la Communauté européenne ou de la Suisse qui sont des prestataires de services et sont établis sur le territoire d’une des parties contractantes, autre que celui du destinataire de services;
+  - i) les ressortissants des États membres de la Communauté européenne ou de la Suisse qui sont des prestataires de services et sont établis sur le territoire d’une des parties contractantes, autre que celui du destinataire de services;
   - ii) les travailleurs salariés, indépendamment de leur nationalité, d’un prestataire de services intégrés dans le marché régulier du travail d’une partie contractante et qui sont détachés pour la prestation d’un service sur le territoire d’une autre partie contractante, sans préjudice de l’art. 1.
 
 ###### Art. 18
 
-Les dispositions de l’art. 17 de la présente annexe s’appliquent à des sociétés qui sont constituées en conformité de la législation d’un Etat membre de la Communauté européenne ou de la Suisse et ayant leur siège statuaire, leur administration centrale ou leur établissement principal sur le territoire d’une partie contractante.
+Les dispositions de l’art. 17 de la présente annexe s’appliquent à des sociétés qui sont constituées en conformité de la législation d’un État membre de la Communauté européenne ou de la Suisse et ayant leur siège statuaire, leur administration centrale ou leur établissement principal sur le territoire d’une partie contractante.
 
 ###### Art. 19
 
-Le prestataire de services ayant le droit ou ayant été autorisé à fournir un service peut, pour l’exécution de sa prestation, exercer, à titre temporaire, son activité dans l’Etat où la prestation est fournie dans les mêmes conditions que celles que cet Etat impose à ses propres ressortissants, conformément aux dispositions de la présente annexe et des annexes II et III.
+Le prestataire de services ayant le droit ou ayant été autorisé à fournir un service peut, pour l’exécution de sa prestation, exercer, à titre temporaire, son activité dans l’État où la prestation est fournie dans les mêmes conditions que celles que cet État impose à ses propres ressortissants, conformément aux dispositions de la présente annexe et des annexes II et III.
 
 ###### Art. 20
 
@@ -577,7 +575,7 @@ Le prestataire de services ayant le droit ou ayant été autorisé à fournir un
 
 <sup>(2)</sup> Les personnes visées à l’art. 17, point b), de la présente annexe ayant le droit de fournir un service d’une durée supérieure à 90 jours ou ayant été autorisées à fournir un service reçoivent, pour constater ce droit, un titre de séjour d’une durée égale à celle de la prestation.
 
-<sup>(3)</sup> Le droit de séjour s’étend à tout le territoire de la Suisse ou de l’Etat membre concerné de la Communauté européenne.
+<sup>(3)</sup> Le droit de séjour s’étend à tout le territoire de la Suisse ou de l’État membre concerné de la Communauté européenne.
 
 <sup>(4)</sup>
 
@@ -609,7 +607,7 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 
 <sup>(1)</sup> Le destinataire de services visé à l’art. 5, par. 3, du présent accord n’a pas besoin de titre de séjour pour des séjours inférieurs ou égaux à trois mois. Pour des séjours supérieurs à trois mois, le destinataire de services reçoit un titre de séjour d’une durée égale à celle de la prestation. Il peut être exclu de l’aide sociale pendant la durée de son séjour.
 
-<sup>(2)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(2)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 ## V. Personnes n’exerçant pas une activité économique
 
@@ -617,24 +615,24 @@ Pour la délivrance des titres de séjour, les parties contractantes ne peuvent 
 
 <sup>(1)</sup>
 
-Une personne ressortissante d’une partie contractante n’exerçant pas d’activité économique dans l’Etat de résidence et qui ne bénéficie pas d’un droit de séjour en vertu d’autres dispositions du présent accord reçoit un titre de séjour d’une durée de cinq ans au moins, à condition qu’elle prouve aux autorités nationales compétentes qu’elle dispose pour elle-même et les membres de sa famille:
+Une personne ressortissante d’une partie contractante n’exerçant pas d’activité économique dans l’État de résidence et qui ne bénéficie pas d’un droit de séjour en vertu d’autres dispositions du présent accord reçoit un titre de séjour d’une durée de cinq ans au moins, à condition qu’elle prouve aux autorités nationales compétentes qu’elle dispose pour elle-même et les membres de sa famille:
 
 - a) de moyens financiers suffisants pour ne devoir faire appel à l’aide sociale pendant leur séjour;
 - b) d’une assurance-maladie couvrant l’ensemble des risques[^48].
 
 Les parties contractantes peuvent, quand elles l’estiment nécessaire, demander la revalidation du titre de séjour au terme des deux premières années de séjour.
 
-<sup>(2)</sup> Sont considérés comme suffisants les moyens financiers nécessaires qui dépassent le montant en dessous duquel les nationaux, eu égard à leur situation personnelle et, le cas échéant, et à celle des membres de leur famille, peuvent prétendre à des prestations d’assistance. Lorsque cette condition ne peut s’appliquer, les moyens financiers du demandeur sont considérés comme suffisants lorsqu’ils sont supérieurs au niveau de la pension minimale de sécurité sociale versée par l’Etat d’accueil.
+<sup>(2)</sup> Sont considérés comme suffisants les moyens financiers nécessaires qui dépassent le montant en dessous duquel les nationaux, eu égard à leur situation personnelle et, le cas échéant, et à celle des membres de leur famille, peuvent prétendre à des prestations d’assistance. Lorsque cette condition ne peut s’appliquer, les moyens financiers du demandeur sont considérés comme suffisants lorsqu’ils sont supérieurs au niveau de la pension minimale de sécurité sociale versée par l’État d’accueil.
 
 <sup>(3)</sup> Les personnes qui ont occupé un emploi d’une durée inférieure à un an sur le territoire d’une partie contractante, peuvent y séjourner, pourvu qu’ils répondent aux conditions prévues au par. 1 du présent article. Les allocations de chômage auxquelles ils ont droit conformément aux dispositions de la législation nationale, le cas échéant complétée par les dispositions de l’annexe II, sont à considérer comme des moyens financiers au sens des par. 1 (a) et 2 du présent article.
 
-<sup>(4)</sup> Un titre de séjour, d’une durée limitée à celle de la formation ou à un an si la durée de la formation dépasse un an, est délivré à l’étudiant qui ne dispose pas d’un droit de séjour sur le territoire de l’autre partie contractante sur la base d’une autre disposition du présent accord et qui par déclaration ou au choix de l’étudiant par tout autre moyen au moins équivalent, assure l’autorité nationale concernée de disposer de moyens financiers afin que lui, son conjoint et leurs enfants à charge, ne fassent appel, pendant leur séjour, à l’aide sociale de l’Etat d’accueil, et à condition qu’il soit inscrit dans un établissement agréé pour y suivre, à titre principal, une formation professionnelle et qu’il dispose d’une assurance-maladie couvrant l’ensemble des risques. Le présent accord ne règle ni l’accès à la formation professionnelle, ni l’aide accordée pour leur entretien aux étudiants visés par le présent article.
+<sup>(4)</sup> Un titre de séjour, d’une durée limitée à celle de la formation ou à un an si la durée de la formation dépasse un an, est délivré à l’étudiant qui ne dispose pas d’un droit de séjour sur le territoire de l’autre partie contractante sur la base d’une autre disposition du présent accord et qui par déclaration ou au choix de l’étudiant par tout autre moyen au moins équivalent, assure l’autorité nationale concernée de disposer de moyens financiers afin que lui, son conjoint et leurs enfants à charge, ne fassent appel, pendant leur séjour, à l’aide sociale de l’État d’accueil, et à condition qu’il soit inscrit dans un établissement agréé pour y suivre, à titre principal, une formation professionnelle et qu’il dispose d’une assurance-maladie couvrant l’ensemble des risques. Le présent accord ne règle ni l’accès à la formation professionnelle, ni l’aide accordée pour leur entretien aux étudiants visés par le présent article.
 
 <sup>(5)</sup> Le titre de séjour est automatiquement prolongé pour cinq ans au moins, tant que les conditions d’admission sont toujours remplies. Pour l’étudiant, le titre de séjour est prolongé annuellement pour une durée correspondant à la durée résiduelle de la formation.
 
 <sup>(6)</sup> Les interruptions de séjour ne dépassant pas six mois consécutifs ainsi que les absences motivées par l’accomplissement d’obligations militaires n’affectent pas la validité du titre de séjour.
 
-<sup>(7)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
+<sup>(7)</sup> Le titre de séjour est valable pour l’ensemble du territoire de l’État qui l’a délivré.
 
 <sup>(8)</sup> Le droit de séjour demeure tant que les bénéficiaires de ce droit répondent aux conditions prévues au par. 1.
 
@@ -642,11 +640,11 @@ Les parties contractantes peuvent, quand elles l’estiment nécessaire, demande
 
 ###### Art. 25[^49]
 
-<sup>(1)</sup> Le ressortissant d’une partie contractante qui a un droit de séjour et qui constitue sa résidence principale dans l’Etat d’accueil bénéficie des mêmes droits qu’un ressortissant national dans le domaine de l’acquisition d’immeubles. Il peut à tout moment établir sa résidence principale dans l’Etat d’accueil, selon les règles nationales, indépendamment de la durée de son emploi. Le départ hors de l’Etat d’accueil n’implique aucune obligation d’aliénation.
+<sup>(1)</sup> Le ressortissant d’une partie contractante qui a un droit de séjour et qui constitue sa résidence principale dans l’État d’accueil bénéficie des mêmes droits qu’un ressortissant national dans le domaine de l’acquisition d’immeubles. Il peut à tout moment établir sa résidence principale dans l’État d’accueil, selon les règles nationales, indépendamment de la durée de son emploi. Le départ hors de l’État d’accueil n’implique aucune obligation d’aliénation.
 
-<sup>(2)</sup> Le ressortissant d’une partie contractante qui a un droit de séjour et qui ne constitue pas sa résidence principale dans l’Etat d’accueil bénéficie des mêmes droits qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être autorisé à acquérir une résidence secondaire ou un logement de vacances. Pour cette catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur concernant le placement pur de capitaux et le commerce de terrains non bâtis et de logements.
+<sup>(2)</sup> Le ressortissant d’une partie contractante qui a un droit de séjour et qui ne constitue pas sa résidence principale dans l’État d’accueil bénéficie des mêmes droits qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’État d’accueil. Il peut également être autorisé à acquérir une résidence secondaire ou un logement de vacances. Pour cette catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur concernant le placement pur de capitaux et le commerce de terrains non bâtis et de logements.
 
-<sup>(3)</sup> Un frontalier bénéficie des mêmes droits qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique et d’une résidence secondaire; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être autorisé à acquérir un logement de vacances. Pour cette catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur dans l’Etat d’accueil concernant le placement pur de capitaux et le commerce de terrains non bâtis et de logements.
+<sup>(3)</sup> Un frontalier bénéficie des mêmes droits qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique et d’une résidence secondaire; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’État d’accueil. Il peut également être autorisé à acquérir un logement de vacances. Pour cette catégorie de ressortissants, le présent accord n’affecte pas les règles en vigueur dans l’État d’accueil concernant le placement pur de capitaux et le commerce de terrains non bâtis et de logements.
 
 ## VII. Dispositions transitoires et développement de l’accord
 
@@ -662,14 +660,14 @@ Les parties contractantes peuvent, quand elles l’estiment nécessaire, demande
 
 <sup>(2)</sup> Pendant la période visée à l’art. 10, par. 2b, 2c, 4c et 4d, du présent accord, une partie contractante peut, pour la délivrance d’un titre de séjour initial, exiger un contrat écrit ou une proposition de contrat.
 
-- (3) a) Les personnes qui ont occupé précédemment des emplois temporaires sur le territoire de l’Etat d’accueil pendant au moins 30 mois ont automatiquement le droit de prendre un emploi de durée non limitée[^50]. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
-- b) Les personnes qui ont occupé précédemment un emploi saisonnier sur le territoire de l’Etat d’accueil d’une durée totale non inférieure à 50 mois durant les 15 dernières années et qui ne remplissent pas les conditions pour avoir droit à un titre de séjour selon les dispositions du point a) du présent paragraphe ont automatiquement le droit de prendre un emploi de durée non limitée.
+- (3) a) Les personnes qui ont occupé précédemment des emplois temporaires sur le territoire de l’État d’accueil pendant au moins 30 mois ont automatiquement le droit de prendre un emploi de durée non limitée[^50]. Un épuisement éventuel du nombre des titres de séjour garanti ne leur est pas opposable.
+- b) Les personnes qui ont occupé précédemment un emploi saisonnier sur le territoire de l’État d’accueil d’une durée totale non inférieure à 50 mois durant les 15 dernières années et qui ne remplissent pas les conditions pour avoir droit à un titre de séjour selon les dispositions du point a) du présent paragraphe ont automatiquement le droit de prendre un emploi de durée non limitée.
 
 ###### Art. 28 Travailleurs frontaliers salariés
 
-<sup>(1)</sup> Le travailleur frontalier salarié est un ressortissant d’une partie contractante qui a son domicile régulier dans les zones frontalières de la Suisse ou de ses Etats limitrophes et qui exerce une activité salariée dans les zones frontalières de l’autre partie contractante en retournant à sa résidence principale en principe chaque jour, ou pour le moins une fois par semaine. Sont considérées comme zones frontalières au sens du présent accord les zones définies par les accords conclus entre la Suisse et ses Etats limitrophes relatifs à la circulation frontalière.
+<sup>(1)</sup> Le travailleur frontalier salarié est un ressortissant d’une partie contractante qui a son domicile régulier dans les zones frontalières de la Suisse ou de ses États limitrophes et qui exerce une activité salariée dans les zones frontalières de l’autre partie contractante en retournant à sa résidence principale en principe chaque jour, ou pour le moins une fois par semaine. Sont considérées comme zones frontalières au sens du présent accord les zones définies par les accords conclus entre la Suisse et ses États limitrophes relatifs à la circulation frontalière.
 
-<sup>(2)</sup> Le titre spécifique est valable pour l’ensemble de la zone frontalière de l’Etat qui l’a délivré.
+<sup>(2)</sup> Le titre spécifique est valable pour l’ensemble de la zone frontalière de l’État qui l’a délivré.
 
 ###### Art. 29 Droit au retour des salariés
 
@@ -683,7 +681,7 @@ Les parties contractantes peuvent, quand elles l’estiment nécessaire, demande
 
 <sup>(1)</sup> Le travailleur salarié détenteur d’un titre de séjour de moins d’une année a, pendant les 12 mois qui suivent le début de son emploi, un droit à la mobilité professionnelle et géographique. Le passage d’une activité salariée à une activité indépendante est possible eu égard au respect des dispositions de l’art. 10 du présent accord.
 
-<sup>(2)</sup> Les titres spécifiques délivrés aux travailleurs frontaliers salariés donnent un droit à la mobilité professionnelle et géographique à l’intérieur de l’ensemble des zones frontalières de la Suisse ou des ses Etats limitrophes.
+<sup>(2)</sup> Les titres spécifiques délivrés aux travailleurs frontaliers salariés donnent un droit à la mobilité professionnelle et géographique à l’intérieur de l’ensemble des zones frontalières de la Suisse ou des ses États limitrophes.
 
 ###### Art. 31 Réglementation du séjour des indépendants
 
@@ -691,15 +689,15 @@ Le ressortissant d’une partie contractante désirant s’établir sur le terri
 
 ###### Art. 32 Frontaliers indépendants
 
-<sup>(1)</sup> Le frontalier indépendant est un ressortissant d’une partie contractante qui a son domicile régulier dans les zones frontalières de la Suisse ou de ses Etats limitrophes et qui exerce une activité non salariée dans les zones frontalières de l’autre partie contractante en retournant à sa résidence principale en principe chaque jour, ou pour le moins une fois par semaine. Sont considérées comme zones frontalières au sens du présent accord les zones définies par les accords conclus entre la Suisse et ses Etats limitrophes relatifs à la circulation frontalière.
+<sup>(1)</sup> Le frontalier indépendant est un ressortissant d’une partie contractante qui a son domicile régulier dans les zones frontalières de la Suisse ou de ses États limitrophes et qui exerce une activité non salariée dans les zones frontalières de l’autre partie contractante en retournant à sa résidence principale en principe chaque jour, ou pour le moins une fois par semaine. Sont considérées comme zones frontalières au sens du présent accord les zones définies par les accords conclus entre la Suisse et ses États limitrophes relatifs à la circulation frontalière.
 
-<sup>(2)</sup> Le ressortissant d’une partie contractante désirant exercer en tant que frontalier et à titre indépendant une activité dans les zones frontalières de la Suisse ou de ses Etats limitrophes reçoit un titre spécifique préalable d’une durée de six mois. Il reçoit un titre spécifique d’une durée de cinq ans au moins pour autant qu’il produise, avant la fin de la période de 6 mois, aux autorités nationales compétentes la preuve qu’il exerce une activité indépendante. Cette période de 6 mois peut au besoin être prolongée de deux mois au maximum si celui-ci a de réelles chances de présenter cette preuve.
+<sup>(2)</sup> Le ressortissant d’une partie contractante désirant exercer en tant que frontalier et à titre indépendant une activité dans les zones frontalières de la Suisse ou de ses États limitrophes reçoit un titre spécifique préalable d’une durée de six mois. Il reçoit un titre spécifique d’une durée de cinq ans au moins pour autant qu’il produise, avant la fin de la période de 6 mois, aux autorités nationales compétentes la preuve qu’il exerce une activité indépendante. Cette période de 6 mois peut au besoin être prolongée de deux mois au maximum si celui-ci a de réelles chances de présenter cette preuve.
 
-<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble de la zone frontalière de l’Etat qui l’a délivré.
+<sup>(3)</sup> Le titre spécifique est valable pour l’ensemble de la zone frontalière de l’État qui l’a délivré.
 
 ###### Art. 33 Droit au retour des indépendants
 
-<sup>(1)</sup> L’indépendant qui a été détenteur d’un titre de séjour d’une durée de cinq ans au moins, qui a quitté l’Etat d’accueil, a droit à un nouveau titre de séjour dans un délai de six ans suivant son départ, pour autant qu’il ait déjà travaillé dans le pays d’accueil pendant une durée ininterrompue de trois ans et qu’il produise la preuve aux autorités nationales compétentes qu’il peut exercer une activité économique.
+<sup>(1)</sup> L’indépendant qui a été détenteur d’un titre de séjour d’une durée de cinq ans au moins, qui a quitté l’État d’accueil, a droit à un nouveau titre de séjour dans un délai de six ans suivant son départ, pour autant qu’il ait déjà travaillé dans le pays d’accueil pendant une durée ininterrompue de trois ans et qu’il produise la preuve aux autorités nationales compétentes qu’il peut exercer une activité économique.
 
 <sup>(2)</sup> Le frontalier indépendant a droit à un nouveau titre spécifique dans un délai de six ans suivant la fin de son activité précédente d’une durée ininterrompue de quatre ans, et pour autant qu’il produise la preuve aux autorités nationales compétentes qu’il peut exercer une activité économique.
 
@@ -707,7 +705,7 @@ Le ressortissant d’une partie contractante désirant s’établir sur le terri
 
 ###### Art. 34 Mobilité géographique et professionnelle des indépendants
 
-Les titres spécifiques délivrés aux frontaliers indépendants donnent un droit à la mobilité professionnelle et géographique à l’intérieur des zones frontalières de la Suisse ou des ses Etats limitrophes. Les titres de séjour (pour les frontaliers: les titres spécifiques) préalables d’une durée de six mois ne donnent un droit qu’à la mobilité géographique.
+Les titres spécifiques délivrés aux frontaliers indépendants donnent un droit à la mobilité professionnelle et géographique à l’intérieur des zones frontalières de la Suisse ou des ses États limitrophes. Les titres de séjour (pour les frontaliers: les titres spécifiques) préalables d’une durée de six mois ne donnent un droit qu’à la mobilité géographique.
 
 ## Mesures transitoires relatives à l’acquisition de terrains et de résidences secondaires
 
@@ -715,7 +713,7 @@ Les titres spécifiques délivrés aux frontaliers indépendants donnent un droi
 
 a. La République tchèque peut maintenir en vigueur pendant cinq ans à compter de son adhésion à l’UE les règles prévues dans la loi n<sup>o</sup> 219/1995 Sb. sur le contrôle des changes, modifiée, concernant l’acquisition de résidences secondaires par des ressortissants suisses qui ne résident pas dans la République tchèque et par des sociétés constituées conformément à la législation suisse qui ne sont pas établies sur le territoire de la République tchèque et qui n’y ont ni succursale ni représentation.
 
-b. La République tchèque peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE les règles prévues dans la loi n<sup>o</sup> 219/1995 Sb. sur le contrôle des changes, modifiée, dans la loi n<sup>o</sup> 229/1991 Sb. sur le régime de propriété des terrains et autres immeubles agricoles, et dans la loi n<sup>o</sup> 95/1999 Sb. sur les conditions relatives au transfert de la propriété de terres agricoles et de forêts de l’Etat à d’autres entités concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses et par des sociétés constituées conformément à la législation suisse qui ne sont ni établies ni immatriculées sur le territoire de la République tchèque. Sans préjudice d’une autre disposition du présent point 1, un ressortissant suisse ne peut en aucun cas être traité, en ce qui concerne l’acquisition de terres agricoles et de forêts, moins favorablement qu’à la date de signature du protocole, ni être traité d’une manière plus restrictive qu’un ressortissant d’un pays tiers.
+b. La République tchèque peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE les règles prévues dans la loi n<sup>o</sup> 219/1995 Sb. sur le contrôle des changes, modifiée, dans la loi n<sup>o</sup> 229/1991 Sb. sur le régime de propriété des terrains et autres immeubles agricoles, et dans la loi n<sup>o</sup> 95/1999 Sb. sur les conditions relatives au transfert de la propriété de terres agricoles et de forêts de l’État à d’autres entités concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses et par des sociétés constituées conformément à la législation suisse qui ne sont ni établies ni immatriculées sur le territoire de la République tchèque. Sans préjudice d’une autre disposition du présent point 1, un ressortissant suisse ne peut en aucun cas être traité, en ce qui concerne l’acquisition de terres agricoles et de forêts, moins favorablement qu’à la date de signature du protocole, ni être traité d’une manière plus restrictive qu’un ressortissant d’un pays tiers.
 
 c. Les agriculteurs indépendants qui sont des ressortissants suisses et qui souhaitent s’établir et résider dans la République tchèque ne sont pas soumis aux dispositions du point b ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République tchèque.
 
@@ -731,7 +729,7 @@ a. L’Estonie peut maintenir en vigueur pendant sept ans à compter de son adh�
 
 b. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants et résider en Estonie et qui y ont légalement résidé et exercé une activité agricole pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point a ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République d’Estonie.
 
-c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République d’Estonie à l’UE. A cet effet, la Commission des Communautés européennes (dénommée ci-après «la Commission») soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période de transition prévue au point a.
+c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République d’Estonie à l’UE. À cet effet, la Commission des Communautés européennes (dénommée ci-après «la Commission») soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période de transition prévue au point a.
 
 d. S’il existe, à l’expiration de la période de transition, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole estonien, le Comité mixte, à la demande de la République d’Estonie, peut décider de proroger la période transitoire de trois ans au maximum.
 
@@ -751,7 +749,7 @@ La loi susmentionnée a été modifiée par la loi n° 54(I)/2003 de 2003 sur le
 
 a. La Lettonie peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE les règles prévues dans sa législation modifiant la loi sur la privatisation des terres agricoles (en vigueur depuis le 14 avril 2003) concernant l’acquisition de terres agricoles et de forêts par des ressortissants suisses et par des sociétés constituées conformément à la législation suisse qui ne sont ni établies ni immatriculées sur le territoire de la République de Lettonie et qui n’y ont ni succursale ni représentation. Un ressortissant suisse ne peut en aucun cas être traité, en ce qui concerne l’acquisition de terres agricoles et de forêts, moins favorablement qu’à la date de signature du présent protocole, ni être traité d’une manière plus restrictive qu’un ressortissant d’un pays tiers.
 
-b. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la troisième année suivant l’adhésion de la République de Lettonie à l’UE. A cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
+b. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la troisième année suivant l’adhésion de la République de Lettonie à l’UE. À cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
 
 c. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole letton, le Comité mixte, à la demande de la Lettonie, peut décider de proroger la période transitoire de trois ans au maximum.
 
@@ -761,7 +759,7 @@ a. La Lituanie peut maintenir en vigueur pendant sept ans à compter de son adh�
 
 b. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants et résider en Lituanie et qui y ont légalement résidé et exercé une activité agricole pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point a ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République de Lituanie.
 
-c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Lituanie à l’UE. A cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
+c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Lituanie à l’UE. À cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
 
 d. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole lituanien, le Comité mixte, à la demande de la République de Lituanie, peut décider de proroger la période transitoire de trois ans au maximum.
 
@@ -775,7 +773,7 @@ c. La Hongrie peut maintenir en vigueur pendant sept ans à compter de son adhé
 
 d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Hongrie et qui y ont légalement résidé et exercé une activité agricole pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point c ni à des règles et procédures autres que celles auxquelles sont soumis les ressortissants de la République de Hongrie.
 
-e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Hongrie à l’UE. A cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point c.
+e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Hongrie à l’UE. À cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point c.
 
 f. Si la Hongrie applique des procédures d’autorisation pour l’acquisition de résidences secondaires pendant la période transitoire, ces procédures sont fondées sur des critères transparents, objectifs, stables et publics. Ces critères sont appliqués de manière non discriminatoire.
 
@@ -799,7 +797,7 @@ c. La Pologne peut maintenir en vigueur pendant douze ans à compter de son adh�
 
 d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Pologne et qui y ont légalement résidé et loué des terres en tant que personnes physiques ou morales pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point c ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République de Pologne en ce qui concerne l’acquisition de terres agricoles et de forêts à compter de l’adhésion à l’UE. Dans les régions de Warminsko-Mazurskie, Pomorskie, Kujawsko-Pomorskie, Zachodniopomorskie, Lubuskie, Dolnoślasskie, Opolskie et Wielkopolskie, la période de résidence et de location indiquée dans la phrase précédente est portée à sept années. La période de location précédant l’acquisition de terres est calculée individuellement pour chaque ressortissant suisse qui a loué des terres en Pologne à compter de la date certifiée du contrat de location original. Les agriculteurs indépendants qui ont loué des terres non pas en tant que personnes physiques mais en tant que personnes morales peuvent transférer les droits des personnes morales en vertu du contrat de location à eux-mêmes en tant que personnes physiques. Pour calculer la période de location précédant le droit d’acquisition, la période de location en tant que personnes morales est comptée. Les contrats de location par des personnes physiques peuvent être fournis avec une date certifiée rétroactivement et la période de location entière des contrats certifiés est comptée. Le droit des agriculteurs indépendants de transformer leur contrat de location actuel en contrat conclu en tant que personnes physiques ou en contrat écrit portant une date certifiée n’est soumis à aucune limite de temps. La procédure de transformation des contrats de location est transparente et ne constitue en aucun cas un nouvel obstacle.
 
-e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Pologne à l’UE. A cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
+e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la troisième année suivant l’adhésion de la République de Pologne à l’UE. À cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
 
 f. Pendant la période transitoire, la Pologne applique une procédure d’autorisation prévue par la loi qui assure que l’octroi de l’autorisation pour l’acquisition d’immeubles en Pologne est fondé sur des critères transparents, objectifs, stables et publics. Ces critères sont appliqués de manière non discriminatoire.
 
@@ -807,7 +805,7 @@ f. Pendant la période transitoire, la Pologne applique une procédure d’autor
 
 a. Si, jusqu’à la fin d’une période de sept ans maximum après l’adhésion de la Slovénie à l’UE, des difficultés surviennent, qui sont graves et qui menacent de persister sur le marché immobilier ou qui pourraient entraîner une grave détérioration du marché immobilier d’une région donnée, la Slovénie peut demander l’autorisation de prendre des mesures de protection pour redresser la situation sur ce marché.
 
-b. A la demande de la Slovénie, le Comité mixte détermine d’urgence les mesures de protection qu’il considère comme nécessaires, en précisant les conditions et modalités de leur mise en œuvre.
+b. À la demande de la Slovénie, le Comité mixte détermine d’urgence les mesures de protection qu’il considère comme nécessaires, en précisant les conditions et modalités de leur mise en œuvre.
 
 c. En cas de graves difficultés sur le marché immobilier et à la demande expresse de la Slovénie, le Comité mixte agit dans les cinq jours ouvrables suivant la réception de la demande accompagnée des informations nécessaires. Les mesures ainsi décidées sont immédiatement applicables et tiennent compte des intérêts de toutes les parties concernées.
 
@@ -821,7 +819,7 @@ b. Un ressortissant suisse ne peut en aucun cas être traité, en ce qui concern
 
 c. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs indépendants en Slovaquie et qui y ont légalement résidé et exercé une activité agricole pendant au moins trois années sans interruption ne sont pas soumis aux dispositions du point b ni à des règles et procédures autres que celles auxquelles sont soumis les ressortissants de la République slovaque.
 
-d. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la troisième année suivant l’adhésion. A cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
+d. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la troisième année suivant l’adhésion. À cet effet, la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période transitoire prévue au point a.
 
 e. Si la République slovaque soumet l’acquisition d’immeubles en Slovaquie par des non-résidents à une procédure d’autorisation pendant la période transitoire, cette procédure est fondée sur des critères transparents, objectifs, stables et publics. Ces critères sont appliqués d’une manière non discriminatoire et n’établissent pas de distinction entre les ressortissants slovaques et suisses.
 
@@ -835,7 +833,7 @@ Annexe II
 
 <sup>1.</sup> Les parties contractantes conviennent d’appliquer entre elles, dans le domaine de la coordination des systèmes de sécurité sociale, les actes juridiques de l’Union européenne auxquels il est fait référence dans la section A de la présente annexe, tels que modifiés par celle-ci, ou des règles équivalentes à ceux-ci.
 
-<sup>2.</sup> Le terme «Etat(s) membre(s)» figurant dans les actes juridiques auxquels il est fait référence à la section A de la présente annexe est réputé s’appliquer, outre les Etats couverts par les actes juridiques pertinents de l’Union européenne, à la Suisse.
+<sup>2.</sup> Le terme «État(s) membre(s)» figurant dans les actes juridiques auxquels il est fait référence à la section A de la présente annexe est réputé s’appliquer, outre les États couverts par les actes juridiques pertinents de l’Union européenne, à la Suisse.
 
 ###### Art. 2
 
@@ -845,9 +843,15 @@ Annexe II
 
 ###### Art. 3
 
-<sup>1.</sup> Des dispositions spéciales concernant le régime transitoire d’assurance chômage applicable aux ressortissants de certains Etats membres de l’Union européenne bénéficiant d’un titre de séjour suisse d’une durée inférieure à un an, les allocations suisses pour impotents et les prestations de la prévoyance professionnelle viellesse, survivants et invalidité sont exposées dans le protocole joint à la présente annexe.
+<sup>1.</sup> Des dispositions spéciales concernant le régime transitoire d’assurance chômage applicable aux ressortissants de certains États membres de l’Union européenne bénéficiant d’un titre de séjour suisse d’une durée inférieure à un an, les allocations suisses pour impotents et les prestations de la prévoyance professionnelle viellesse, survivants et invalidité sont exposées dans le protocole I joint à la présente annexe.
 
-<sup>2.</sup> Le protocole fait partie intégrante de la présente annexe.
+<sup>2.</sup> Le protocole I fait partie intégrante de la présente annexe.
+
+###### Art. 4
+
+<sup>1.</sup> Les modalités relatives à la protection des droits acquis par les particuliers au titre du présent accord du fait du retrait du Royaume-Uni de l’Union européenne sont prévues dans le protocole II joint à la présente annexe.
+
+<sup>2.</sup> Le protocole II fait partie intégrante de la présente annexe.».
 
 ## Section A Actes juridiques auxquels il est fait référence
 
@@ -858,19 +862,19 @@ Annexe II
 - – le règlement (UE) n<sup>o</sup> 1224/2012 de la Commission du 18 décembre 2012 modifiant le règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil fixant les modalités d’application du règlement (CE) n<sup>o</sup> 883/2004[^55];
 - – le règlement (UE) n° 517/2013 du Conseil du 13 mai 2013 (JO L 158 du 10.6.2013, p. 1) portant adaptation de certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la concurrence, de l’agriculture, de la sécurité sanitaire des aliments, de la politique vétérinaire et phytosanitaire, de la politique des transports, de l’énergie, de la fiscalité, des statistiques, des réseaux transeuropéens, du pouvoir judiciaire et des droits fondamentaux, de la justice, de la liberté et de la sécurité, de l’environnement, de l’union douanière, des relations extérieures, de la politique étrangère, de sécurité et de défense et des institutions, du fait de l’adhésion de la République de Croatie.
 
-a) A l’annexe I, section I, le texte suivant est ajouté:
+a) À l’annexe I, section I, le texte suivant est ajouté:
 
 «Suisse
 
 Législations cantonales relatives aux avances sur pensions alimentaires fondées sur les art. 131, al. 2, et 293, al. 2, du code civil suisse.»;
 
-b) A l’annexe I, section II, le texte suivant est ajouté:
+b) À l’annexe I, section II, le texte suivant est ajouté:
 
 «Suisse
 
 Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes, qui se fondent sur l’art. 3, al. 2, de la loi fédérale sur les allocations familiales.»;
 
-c) A l’annexe II, le texte suivant est ajouté:
+c) À l’annexe II, le texte suivant est ajouté:
 
 «Allemagne-Suisse
 
@@ -890,29 +894,29 @@ Italie-Suisse
 
 L’art. 9, par. 1, de la convention de sécurité sociale du 14 décembre 1962[^63], modifiée par la convention complémentaire n<sup>o</sup> 1 du 18 décembre 1963[^64], l’accord complémentaire du 4 juillet 1969[^65], le protocole supplémentaire du 25 février 1974[^66] et l’accord complémentaire n<sup>o</sup> 2 du 2 avril 1980[^67].»;
 
-d) A l’annexe IV, le texte suivant est ajouté:
+d) À l’annexe IV, le texte suivant est ajouté:
 
 «Suisse»;
 
-e) A l’annexe VIII, partie 1, le texte suivant est ajouté:
+e) À l’annexe VIII, partie 1, le texte suivant est ajouté:
 
 «Suisse
 
 Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au titre du régime de base (loi fédérale sur l’assurance vieillesse et survivants et loi fédérale sur l’assurance invalidité) ainsi que les rentes de vieillesse au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»;
 
-f) A l’annexe VIII, partie 2, le texte suivant est ajouté:
+f) À l’annexe VIII, partie 2, le texte suivant est ajouté:
 
 «Suisse
 
 Les rentes de vieillesse, de survivants et d’invalidité au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»;
 
-g) A l’annexe IX, partie II, le texte suivant est ajouté:
+g) À l’annexe IX, partie II, le texte suivant est ajouté:
 
 «Suisse
 
 Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»;
 
-h) A l’annexe X, le texte suivant est ajouté:
+h) À l’annexe X, le texte suivant est ajouté:
 
 «Suisse
 
@@ -924,13 +928,13 @@ h) A l’annexe X, le texte suivant est ajouté:
 
 4. Les rentes extraordinaires non contributives en faveur d’invalides (art. 39 de la loi fédérale sur l’assurance invalidité du 19 juin 1959) qui n’ont pas été soumis, avant leur incapacité de travail, à la législation suisse sur la base d’une activité salariée ou non salariée.»;
 
-i) A l’annexe XI, le texte suivant est ajouté:
+i) À l’annexe XI, le texte suivant est ajouté:
 
 «Suisse
 
-1. L’art. 2 de la loi fédérale sur l’assurance vieillesse et survivants ainsi que l’art. 1 de la loi fédérale sur l’assurance invalidité, qui régissent l’assurance facultative dans ces branches d’assurance pour les ressortissants suisses résidant dans un Etat auquel le présent accord ne s’applique pas, sont applicables aux personnes résidant hors de Suisse qui sont des ressortissants des autres Etats auxquels le présent accord s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats, lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard une année à compter du jour où elles ont cessé d’être couvertes par l’assurance vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans.
+1. L’art. 2 de la loi fédérale sur l’assurance vieillesse et survivants ainsi que l’art. 1 de la loi fédérale sur l’assurance invalidité, qui régissent l’assurance facultative dans ces branches d’assurance pour les ressortissants suisses résidant dans un État auquel le présent accord ne s’applique pas, sont applicables aux personnes résidant hors de Suisse qui sont des ressortissants des autres États auxquels le présent accord s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces États, lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard une année à compter du jour où elles ont cessé d’être couvertes par l’assurance vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans.
 
-2. Lorsqu’une personne cesse d’être couverte par l’assurance vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans, elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle travaille dans un Etat auquel le présent accord ne s’applique pas pour le compte d’un employeur en Suisse et si elle en fait la demande dans un délai de 6 mois à compter du jour où elle cesse d’être assurée.
+2. Lorsqu’une personne cesse d’être couverte par l’assurance vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans, elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle travaille dans un État auquel le présent accord ne s’applique pas pour le compte d’un employeur en Suisse et si elle en fait la demande dans un délai de 6 mois à compter du jour où elle cesse d’être assurée.
 
 3. Assurance obligatoire dans l’assurance maladie suisse et possibilités d’exemptions:
 
@@ -939,22 +943,22 @@ i) A l’annexe XI, le texte suivant est ajouté:
   - i) les personnes soumises aux dispositions juridiques suisses en vertu du titre II du règlement;
   - ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
   - iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
-  - iv) les membres de la famille des personnes visées aux points i) et iii) ou d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré au titre du régime d’assurance maladie suisse, sauf si ces membres de la famille résident dans l’un des Etats suivants: le Danemark, l’Espagne, la Hongrie, le Portugal, la Suède ou le Royaume-Uni;
-  - v) les membres de la famille des personnes visées au point ii) ou d’un titulaire de pension résidant en Suisse qui est assuré au titre du régime d’assurance maladie suisse, sauf si ces membres de la famille résident dans l’un des Etats suivants: le Danemark, le Portugal, la Suède ou le Royaume-Uni.
-- On entend par «membres de la famille», les personnes qui sont des membres de la famille au sens de la législation de l’Etat de résidence.
-- b) Les personnes visées au point a) peuvent, à leur demande, être exemptées de l’assurance obligatoire tant qu’elles résident dans l’un des Etats suivants et qu’elles prouvent qu’elles y bénéficient d’une couverture en cas de maladie: l’Allemagne, l’Autriche, la France et l’Italie et, en ce qui concerne les personnes visées au point a) iv) et v), la Finlande et, en ce qui concerne les personnes visées au point a) ii), le Portugal.
+  - iv) les membres de la famille des personnes visées aux points i) et iii) ou d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré au titre du régime d’assurance maladie suisse, sauf si ces membres de la famille résident dans l’un des États suivants: le Danemark, l’Espagne, la Hongrie, le Portugal, la Suède ou le Royaume-Uni;
+  - v) les membres de la famille des personnes visées au point ii) ou d’un titulaire de pension résidant en Suisse qui est assuré au titre du régime d’assurance maladie suisse, sauf si ces membres de la famille résident dans l’un des États suivants: le Danemark, le Portugal, la Suède ou le Royaume-Uni.
+- On entend par «membres de la famille», les personnes qui sont des membres de la famille au sens de la législation de l’État de résidence.
+- b) Les personnes visées au point a) peuvent, à leur demande, être exemptées de l’assurance obligatoire tant qu’elles résident dans l’un des États suivants et qu’elles prouvent qu’elles y bénéficient d’une couverture en cas de maladie: l’Allemagne, l’Autriche, la France et l’Italie et, en ce qui concerne les personnes visées au point a) iv) et v), la Finlande et, en ce qui concerne les personnes visées au point a) ii), le Portugal.
 -
   Cette demande:
   - aa) doit être déposée dans les trois mois qui suivent la survenance de l’obligation de s’assurer en Suisse; lorsque, dans des cas justifiés, la demande est déposée après ce délai, l’exemption entre en vigueur dès le début de l’assujettissement à l’obligation d’assurance;
-  - bb) vaut pour l’ensemble des membres de la famille résidant dans le même Etat.
+  - bb) vaut pour l’ensemble des membres de la famille résidant dans le même État.
 
-4. Lorsqu’une personne soumise à la législation suisse en vertu du titre II du règlement est assujettie, pour l’assurance maladie, conformément au point 3, let. b), aux dispositions juridiques d’un autre Etat relevant du champ d’application du présent accord, les coûts des prestations en nature en cas d’accident non professionnel sont répartis pour moitié entre l’organisme d’assurance suisse couvrant les accidents professionnels et non professionnels et les maladies professionnelles et l’organisme d’assurance maladie compétent de l’autre Etat, lorsqu’il existe un droit à prestations de la part des deux organismes. L’assureur suisse compétent pour les accidents professionnels et non professionnels et les maladies professionnelles prend à sa charge l’intégralité des coûts en cas d’accident professionnel, d’accident sur le chemin du travail ou de maladie professionnelle, même s’il existe un droit à prestations de la part d’un organisme d’assurance maladie du pays de résidence.
+4. Lorsqu’une personne soumise à la législation suisse en vertu du titre II du règlement est assujettie, pour l’assurance maladie, conformément au point 3, let. b), aux dispositions juridiques d’un autre État relevant du champ d’application du présent accord, les coûts des prestations en nature en cas d’accident non professionnel sont répartis pour moitié entre l’organisme d’assurance suisse couvrant les accidents professionnels et non professionnels et les maladies professionnelles et l’organisme d’assurance maladie compétent de l’autre État, lorsqu’il existe un droit à prestations de la part des deux organismes. L’assureur suisse compétent pour les accidents professionnels et non professionnels et les maladies professionnelles prend à sa charge l’intégralité des coûts en cas d’accident professionnel, d’accident sur le chemin du travail ou de maladie professionnelle, même s’il existe un droit à prestations de la part d’un organisme d’assurance maladie du pays de résidence.
 
-5. Les personnes qui travaillent en Suisse, mais qui n’y résident pas, et qui sont couvertes par une assurance obligatoire dans leur Etat de résidence en vertu du point 3, let. b), ainsi que les membres de leur famille, bénéficient des dispositions de l’art. 19 du règlement pendant leur séjour en Suisse.
+5. Les personnes qui travaillent en Suisse, mais qui n’y résident pas, et qui sont couvertes par une assurance obligatoire dans leur État de résidence en vertu du point 3, let. b), ainsi que les membres de leur famille, bénéficient des dispositions de l’art. 19 du règlement pendant leur séjour en Suisse.
 
 6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse, l’assureur compétent prend en charge la totalité des coûts facturés.
 
-7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance d’un autre Etat auquel le présent accord s’applique sont prises en compte pour réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en cas de maternité ou de maladie lorsque la personne s’assure auprès d’un assureur suisse dans les trois mois après sa sortie de l’assurance étrangère.
+7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance d’un autre État auquel le présent accord s’applique sont prises en compte pour réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en cas de maternité ou de maladie lorsque la personne s’assure auprès d’un assureur suisse dans les trois mois après sa sortie de l’assurance étrangère.
 
 8. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non salariée couvrant ses besoins vitaux a dû cesser son activité suite à un accident ou une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance invalidité, elle est considérée comme couverte par cette assurance pour l’octroi de mesures de réadaptation jusqu’au paiement d’une rente d’invalidité ainsi que durant la période pendant laquelle elle bénéficie de ces mesures, à condition qu’elle n’ait pas repris une nouvelle activité hors de Suisse.».
 
@@ -965,18 +969,18 @@ i) A l’annexe XI, le texte suivant est ajouté:
 - – le règlement (UE) n<sup>o</sup> 1224/2012 de la Commission du 18 décembre 2012 modifiant le règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil portant sur la coordination des systèmes de sécurité sociale et le règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil fixant les modalités d’application du règlement (CE) n<sup>o</sup> 883/2004[^71].
 - Aux fins du présent accord, le règlement (CE) n<sup>o</sup> 987/2009 est adapté comme suit:
 
-A l’annexe 1, le texte suivant est ajouté:
+À l’annexe 1, le texte suivant est ajouté:
 
 «L’accord franco-suisse du 26 octobre 2004[^72] fixant les modalités particulières de règlement des créances de soin de santé.»
 
-- 3. Règlement (CEE) n<sup>o</sup> 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté[^73], modifié en dernier lieu par le règlement (CE) n<sup>o</sup> 592/2008 du Parlement européen et du Conseil du 17 juin 2008[^74], tel qu’applicable entre la Suisse et les Etats membres avant l’entrée en vigueur de la présente décision, dans la mesure où le règlement (CE) n<sup>o</sup> 883/2004 ou (CE) n<sup>o</sup> 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par le passé sont concernées.
-- 4. Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) n<sup>o</sup> 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté[^75], modifié en dernier lieu par le règlement (CE) n<sup>o</sup> 120/2009 du 9 février 2009[^76], tel qu’applicable entre la Suisse et les Etats membres avant l’entrée en vigueur de la présente décision, dans la mesure où le règlement (CE) n<sup>o</sup> 883/2004 ou (CE) n<sup>o</sup> 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par le passé sont concernées.
+- 3. Règlement (CEE) n<sup>o</sup> 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté[^73], modifié en dernier lieu par le règlement (CE) n<sup>o</sup> 592/2008 du Parlement européen et du Conseil du 17 juin 2008[^74], tel qu’applicable entre la Suisse et les États membres avant l’entrée en vigueur de la présente décision, dans la mesure où le règlement (CE) n<sup>o</sup> 883/2004 ou (CE) n<sup>o</sup> 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par le passé sont concernées.
+- 4. Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) n<sup>o</sup> 1408/71 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté[^75], modifié en dernier lieu par le règlement (CE) n<sup>o</sup> 120/2009 du 9 février 2009[^76], tel qu’applicable entre la Suisse et les États membres avant l’entrée en vigueur de la présente décision, dans la mesure où le règlement (CE) n<sup>o</sup> 883/2004 ou (CE) n<sup>o</sup> 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par le passé sont concernées.
 - 5. Directive 98/49/CE du Conseil du 29 juin 1998 relative à la sauvegarde des droits à pension complémentaire des travailleurs salariés et non salariés qui se déplacent à l’intérieur de la Communauté[^77].
 
 ## Section B Actes juridiques que les parties contractantes prennent en considération
 
 - 1. Décision A1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’établissement d’une procédure de dialogue et de conciliation relative à la validité des documents, à la détermination de la législation applicable et au service des prestations au titre du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil[^78].
-- 2. Décision A2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de l’art. 12 du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil relatif à la législation applicable aux travailleurs salariés détachés et aux travailleurs non salariés qui exercent temporairement une activité en dehors de l’Etat compétent[^79].
+- 2. Décision A2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de l’art. 12 du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil relatif à la législation applicable aux travailleurs salariés détachés et aux travailleurs non salariés qui exercent temporairement une activité en dehors de l’État compétent[^79].
 - 3. Décision A3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 17 décembre 2009 concernant la totalisation des périodes de détachement ininterrompues accomplies conformément au règlement (CEE) n<sup>o</sup> 1408/71 du Conseil et au règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil[^80].
 - 4. Décision E1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 établissant les modalités pratiques concernant la période transitoire aux fins de l’échange de données par voie électronique visé à l’art. 4 du règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^81].
 - 5. Décision F1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de l’art. 68 du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil relatif aux règles de priorité en cas de cumul de prestations familiales[^82].
@@ -991,10 +995,10 @@ A l’annexe 1, le texte suivant est ajouté:
 - 14. Décision S3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 définissant les prestations visées par l’art. 19, par. 1, et l’art. 27, par. 1, du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil ainsi que par l’art. 25, section A, par. 3, du règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^91].
 - 15. Décision S4 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant les modalités de remboursement aux fins de l’application des art. 35 et 41 du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil[^92].
 - 16. Décision S5 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant l’interprétation de la notion de «prestations en nature» définie à l’art. 1, point v bis), du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil en cas de maladie ou de maternité et visée aux art. 17, 19, 20 et 22, à l’art. 24, par. 1, aux art. 25 et 26, à l’art. 27, par. 1, 3, 4 et 5, aux art. 28 et 34 et à l’art. 36, par. 1 et 2, du règlement (CE) n<sup>o</sup> 883/2004, et concernant la détermination des montants à rembourser en vertu des art. 62, 63 et 64 du règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^93].
-- 17. Décision n<sup>o</sup> S6 de la commission administrative pour la coordination des systèmes de sécurité sociale du 22 décembre 2009 concernant l’inscription dans l’Etat membre de résidence prévue à l’art. 24 du règlement (CE) n<sup>o</sup> 987/2009 et l’établissement des inventaires prévus à l’art. 64, par. 4, dudit règlement[^94].
+- 17. Décision n<sup>o</sup> S6 de la commission administrative pour la coordination des systèmes de sécurité sociale du 22 décembre 2009 concernant l’inscription dans l’État membre de résidence prévue à l’art. 24 du règlement (CE) n<sup>o</sup> 987/2009 et l’établissement des inventaires prévus à l’art. 64, par. 4, dudit règlement[^94].
 - 18. Décision n<sup>o</sup> S7 de la commission administrative pour la coordination des systèmes de sécurité sociale du 22 décembre 2009 concernant la transition des règlements (CEE) n<sup>o</sup> 1408/71 et (CEE) n<sup>o</sup> 574/72 aux règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/2009 et l’application des procédures de remboursement[^95].
 - 19. Décision U1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’art. 54, par. 3, du règlement (CE) nº 987/2009 du Parlement européen et du Conseil relatif aux majorations des prestations de chômage pour charge de famille[^96].
-- 20. Décision U2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant la portée de l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et du Conseil, relatif au droit aux prestations de chômage des personnes en chômage complet autres que les travailleurs frontaliers qui résidaient sur le territoire d’un Etat membre autre que l’Etat compétent au cours de leur dernière période d’emploi ou d’activité non salariée[^97].
+- 20. Décision U2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant la portée de l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et du Conseil, relatif au droit aux prestations de chômage des personnes en chômage complet autres que les travailleurs frontaliers qui résidaient sur le territoire d’un État membre autre que l’État compétent au cours de leur dernière période d’emploi ou d’activité non salariée[^97].
 - 21. Décision U3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 relative à la portée de la notion de «chômage partiel» applicable aux chômeurs visés à l’art. 65, par. 1, du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil[^98].
 - 22. Décision n<sup>o</sup> E2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 3 mars 2010 concernant la mise en place d’une procédure de gestion de la modification des informations relatives aux organismes définis à l’article premier du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil et figurant dans le répertoire électronique faisant partie intégrante de l’EESSI[^99].
 - 23. Décision n<sup>o</sup> E3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 19 octobre 2011 concernant la période transitoire définie à l’art. 95 du règlement (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil[^100].
@@ -1004,11 +1008,11 @@ A l’annexe 1, le texte suivant est ajouté:
 
 ## Section C Actes juridiques dont les parties contractantes prennent acte
 
-- 1. Recommandation U1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 relative à la législation applicable aux chômeurs exerçant une activité professionnelle à temps réduit dans un Etat membre autre que l’Etat de résidence[^104].
-- 2. Recommandation U2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’application de l’art. 64, par. 1, point a), du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil aux chômeurs qui accompagnent leur conjoint ou partenaire exerçant une activité professionnelle dans un Etat membre autre que l’Etat compétent[^105].
+- 1. Recommandation U1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 relative à la législation applicable aux chômeurs exerçant une activité professionnelle à temps réduit dans un État membre autre que l’État de résidence[^104].
+- 2. Recommandation U2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’application de l’art. 64, par. 1, point a), du règlement (CE) n<sup>o</sup> 883/2004 du Parlement européen et du Conseil aux chômeurs qui accompagnent leur conjoint ou partenaire exerçant une activité professionnelle dans un État membre autre que l’État compétent[^105].
 - 3. Recommandation S1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 15 mars 2012 relative aux aspects financiers des dons transfrontaliers d’organes de donneurs vivants[^106].
 
-## Protocole <br>à l’annexe II de l’accord
+## Protocole I<br>à l’annexe II de l’accord
 
 ### I. Assurance chômage
 
@@ -1016,13 +1020,13 @@ Les dispositions suivantes s’appliqueront aux travailleurs ressortissants de l
 
 - 1. En ce qui concerne l’assurance chômage des travailleurs salariés au bénéfice d’un titre de séjour d’une durée inférieure à un an, le régime suivant est applicable:
 - 1.1 Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale exigée par la loi fédérale sur l’assurance chômage obligatoire et l’indemnité en cas d’insolvabilité (LACI)[^107] et qui remplissent, en outre, les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de l’assurance chômage dans les conditions prévues par la loi.
-- 1.2 Une partie du produit des cotisations perçues pour les travailleurs ayant cotisé pendant une période trop courte pour avoir le droit à l’indemnité de chômage en Suisse conformément au point 1.1 est rétrocédée à leurs Etats d’origine selon les modalités prévues au point 1.3, à titre de contribution aux coûts des prestations versées à ces travailleurs en cas de chômage complet; ces travailleurs n’ont dès lors pas droit aux prestations de l’assurance chômage en cas de chômage complet en Suisse. Cependant, ils ont droit aux indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat d’origine à condition que les travailleurs s’y mettent à la disposition des services de l’emploi. Les périodes d’assurance accomplies en Suisse sont prises en compte comme si elles avaient été accomplies dans l’Etat d’origine.
+- 1.2 Une partie du produit des cotisations perçues pour les travailleurs ayant cotisé pendant une période trop courte pour avoir le droit à l’indemnité de chômage en Suisse conformément au point 1.1 est rétrocédée à leurs États d’origine selon les modalités prévues au point 1.3, à titre de contribution aux coûts des prestations versées à ces travailleurs en cas de chômage complet; ces travailleurs n’ont dès lors pas droit aux prestations de l’assurance chômage en cas de chômage complet en Suisse. Cependant, ils ont droit aux indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’État d’origine à condition que les travailleurs s’y mettent à la disposition des services de l’emploi. Les périodes d’assurance accomplies en Suisse sont prises en compte comme si elles avaient été accomplies dans l’État d’origine.
 - 1.3
   La partie des cotisations perçues pour les travailleurs visés au point 1.2 est remboursée annuellement conformément aux dispositions ci-après:
   - a) Le produit des cotisations de ces travailleurs est calculé, par pays, sur la base du nombre annuel des travailleurs occupés et de la moyenne des cotisations annuelles versées pour chaque travailleur (cotisations de l’employeur et du travailleur).
-  - b) Du montant ainsi calculé, une partie correspondant au pourcentage des indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux Etats d’origine des travailleurs et une partie sera retenue par la Suisse à titre de réserve pour les prestations ultérieures[^108].
-  - c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande, les bases de calcul et le montant des rétrocessions. Les Etats d’origine communiquent annuellement à la Suisse le nombre des bénéficiaires de prestations de chômage visés au point 1.2.
-- 2. En cas de difficulté pour un Etat membre, en raison de la fin du système des rétrocessions, ou pour la Suisse, en raison du système de la totalisation, le comité mixte peut être saisi par l’une des parties contractantes.
+  - b) Du montant ainsi calculé, une partie correspondant au pourcentage des indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux États d’origine des travailleurs et une partie sera retenue par la Suisse à titre de réserve pour les prestations ultérieures[^108].
+  - c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux États d’origine, si ceux-ci en font la demande, les bases de calcul et le montant des rétrocessions. Les États d’origine communiquent annuellement à la Suisse le nombre des bénéficiaires de prestations de chômage visés au point 1.2.
+- 2. En cas de difficulté pour un État membre, en raison de la fin du système des rétrocessions, ou pour la Suisse, en raison du système de la totalisation, le comité mixte peut être saisi par l’une des parties contractantes.
 
 ### II. Allocations pour impotents
 
@@ -1032,6 +1036,86 @@ Les allocations pour impotents prévues par la loi fédérale du 19 juin 1959 su
 
 Nonobstant l’art. 10, par. 2, du règlement (CEE) n<sup>o</sup> 1408/71 du Conseil, la prestation de sortie prévue par la loi fédérale suisse sur le libre passage dans la prévoyance professionnelle vieillesse, survivants et invalidité du 17 décembre 1993 sera versée, sur demande à un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du titre II du règlement, à la condition que cette personne quitte la Suisse dans les 5 ans suivant l’entrée en vigueur du présent accord.
 
+## Protocole II <br>joint à l’annexe II de l’accord sur la libre circulation des personnes
+
+«Considérant que l’art. 33 de l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique[^109] (ci-après dénommé «accord de retrait») stipule que le titre III de la deuxième partie de l’accord de retrait s’applique aux ressortissants de l’Islande, de la Principauté de Liechtenstein, du Royaume de Norvège et de la Confédération suisse, à condition que ces pays aient conclu et appliquent des accords correspondants avec le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord qui s’appliquent aux citoyens de l’Union, ainsi que des accords correspondants avec l’Union européenne qui s’appliquent aux ressortissants du Royaume-Uni,
+
+considérant que l’art. 26*b* de l’accord entre le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord et la Confédération suisse relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne[^110] et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes prévoit que les dispositions de la partie III de cet accord s’appliquent aux citoyens de l’Union, à condition que l’Union ait conclu et applique des accords correspondants avec le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord qui s’appliquent aux ressortissants de la Suisse, ainsi que des accords correspondants avec la Suisse qui s’appliquent aux ressortissants du Royaume-Uni,
+
+reconnaisant qu’il est nécessaire d’offrir une protection réciproque des droits de sécurité sociale aux ressortissants du Royaume-Uni, ainsi qu’aux membres de leur famille et à leurs survivants qui, à la fin de la période de transition, se trouvent ou se sont trouvés dans une situation transfrontière impliquant à la fois une ou plusieurs des Parties contractantes de l’accord sur la libre circulation des personnes et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord,
+
+###### Art. 1 Définitions et références
+
+<sup>1.</sup>
+
+Aux fins du présent protocole, on entend par:
+
+- a) «accord de retrait»: l’accord sur le retrait du Royaume-Uni de Grande-Bretagne et d’Irlande du Nord de l’Union européenne et de la Communauté européenne de l’énergie atomique;
+- b) «accord sur les droits des citoyens»: l’accord entre le Royaume-Uni de Grande‑Bretagne et d’Irlande du Nord et la Confédération suisse relatif aux droits des citoyens à la suite du retrait du Royaume-Uni de l’Union européenne et de la fin de l’applicabilité de l’accord sur la libre circulation des personnes;
+- c) «États couverts»: les États membres de l’Union et la Suisse;
+- d) «période de transition»: la période de transition visée à l’art. 126 de l’accord de retrait;
+- e) les définitions figurant à l’art. 1<sup>er</sup> du règlement (CE) n<sup>o</sup> 883/2004[^111] et à l’art. 1<sup>er</sup> du règlement (CE) n<sup>o</sup> 987/2009[^112] s’appliquent.
+
+<sup>2.</sup> Aux fins du présent protocole, toutes les références aux États membres et aux autorités compétentes des États membres dans les dispositions du droit de l’Union rendues applicables par le présent protocole s’entendent comme incluant le Royaume-Uni et ses autorités compétentes.
+
+###### Art. 2 Personnes concernées
+
+<sup>1.</sup>
+
+Le présent protocole s’applique aux personnes suivantes:
+
+- a) les ressortissants du Royaume-Uni qui sont soumis à la législation de l’un des États couverts à la fin de la période de transition, ainsi que les membres de leur famille et leurs survivants;
+- b) les ressortissants du Royaume-Uni qui séjournent dans l’un des États couverts et sont soumis à la législation du Royaume-Uni à la fin de la période de transition, ainsi que les membres de leur famille et leurs survivants;
+- c) les personnes qui ne relèvent pas du point a) ou b), mais qui sont des ressortissants du Royaume-Uni qui exercent une activité salariée ou non salariée dans un ou plusieurs des États couverts à la fin de la période de transition et qui, sur la base du titre II du règlement (CE) n<sup>o</sup> 883/2004, sont soumis à la législation du Royaume-Uni, ainsi que les membres de leur famille et leurs survivants;
+- d) les apatrides et les réfugiés, résidant dans l’un des États couverts ou au Royaume-Uni, qui se trouvent dans l’une des situations décrites aux points a) à c), ainsi que les membres de leur famille et leurs survivants.
+
+<sup>2.</sup> Les personnes visées au par. 1 sont couvertes aussi longtemps qu’elles continuent à se trouver sans interruption dans l’une des situations énoncées audit paragraphe concernant à la fois l’un des États couverts et le Royaume-Uni.
+
+<sup>3.</sup> Le présent protocole s’applique également aux ressortissants du Royaume-Uni qui ne relèvent pas ou qui ne relèvent plus de l’une des situations énoncées au par. 1 du présent article, mais qui relèvent de l’art. 10 de l’accord de retrait ou de l’art. 10 de l’accord sur les droits des citoyens, ainsi qu’aux membres de leur famille et à leurs survivants.
+
+<sup>4.</sup> Les personnes visées au par. 3 sont couvertes aussi longtemps qu’elles continuent de bénéficier du droit de séjourner dans l’un des États couverts en vertu de l’art. 13 de l’accord de retrait ou de l’art. 12 de l’accord sur les droits des citoyens, ou du droit de travailler dans leur État de travail en vertu de l’art. 24 ou 25 de l’accord de retrait ou de l’art. 20 de l’accord sur les droits des citoyens.
+
+<sup>5.</sup> Lorsque le présent article fait référence aux membres de la famille et aux survivants, ces personnes ne sont couvertes par le présent protocole que dans la seule mesure où elles tirent leurs droits et obligations en cette qualité en vertu du règlement (CE) n<sup>o</sup> 883/2004.
+
+###### Art. 3 Règles de coordination de la sécurité sociale
+
+<sup>1.</sup> Les règles et les objectifs énoncés à l’art. 8 de l’accord et dans la présente annexe de l’accord sur la libre circulation des personnes, les règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/2009 du Parlement européen et du Conseil s’appliquent aux personnes couvertes par le présent protocole.
+
+<sup>2.</sup> Les États couverts prennent en considération les décisions et recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale, instituée auprès de la Commission européenne par le règlement (CE) n<sup>o</sup> 883/2004 (ci-après dénommée «commission administrative»), dont la liste figure aux sections B et C de la présente annexe.
+
+###### Art. 4 Situations particulières couvertes
+
+<sup>1.</sup>
+
+Les règles ci-après s’appliquent dans les situations suivantes, dans les limites énoncées au présent article et dans la mesure où elles concernent des personnes qui ne sont pas ou ne sont plus couvertes par l’art. 2:
+
+- a) les ressortissants du Royaume-Uni, ainsi que les apatrides et les réfugiés résidant au Royaume-Uni qui ont été soumis à la législation de l’un des États couverts avant la fin de la période de transition, ainsi que les membres de leur famille et leurs survivants, sont couverts par le présent protocole aux fins de l’utilisation et de la totalisation des périodes d’assurance, d’emploi, d’activité non salariée ou de résidence, y compris les droits et obligations découlant de ces périodes conformément au règlement (CE) n<sup>o</sup> 883/2004; aux fins de la totalisation des périodes, les périodes accomplies avant et après la fin de la période de transition sont prises en compte conformément au règlement (CE) n<sup>o</sup> 883/2004;
+- b) les règles énoncées aux art. 20 et 27 du règlement (CE) n<sup>o</sup> 883/2004 continuent de s’appliquer aux ressortissants du Royaume-Uni, ainsi qu’aux apatrides et aux réfugiés résidant au Royaume-Uni qui, avant la fin de la période de transition, avaient demandé l’autorisation de recevoir un traitement médical planifié conformément au règlement (CE) n<sup>o</sup> 883/2004, et ce jusqu’à la fin du traitement. Les procédures de remboursement correspondantes s’appliquent également, même après la fin du traitement. Ces personnes et celles qui les accompagnent jouissent du droit d’entrer dans l’État de traitement et d’en sortir conformément à l’art. 14 de l’accord de retrait, *mutatis mutandis*, et à l’art. 13 de l’accord sur les droits des citoyens, *mutatis mutandis*;
+- c) les règles énoncées aux art. 19 et 27 du règlement (CE) n<sup>o</sup> 883/2004 continuent de s’appliquer aux ressortissants du Royaume-Uni, ainsi qu’aux apatrides et aux réfugiés résidant au Royaume-Uni couverts par le règlement (CE) n<sup>o</sup> 883/2004 et qui, à la fin de la période de transition, séjournent dans l’un des États couverts ou au Royaume-Uni, et ce jusqu’à la fin de leur séjour. Les procédures de remboursement correspondantes s’appliquent également, même après la fin du séjour ou du traitement;
+- d) les règles énoncées aux art. 67, 68 et 69 du règlement (CE) n<sup>o</sup> 883/2004 continuent de s’appliquer, tant que les conditions sont remplies, aux prestations familiales auxquelles ont droit, à la fin de la période de transition, les ressortissants du Royaume-Uni, ainsi que les apatrides et les réfugiés résidant au Royaume-Uni qui sont soumis à la législation du Royaume-Uni et dont des membres de la famille résident dans l’un des États couverts à la fin de la période de transition;
+- e) dans les situations énoncées au point d) du présent paragraphe, pour toute personne qui a des droits en tant que membre de la famille à la fin de la période de transition en vertu du règlement (CE) n<sup>o</sup> 883/2004, tels que des droits dérivés pour les prestations de maladie en nature, ledit règlement et les dispositions correspondantes du règlement (CE) n<sup>o</sup> 987/2009 continuent de s’appliquer aussi longtemps que les conditions qui y sont énoncées sont remplies.
+
+<sup>2.</sup> Les dispositions du titre III, chapitre 1, du règlement (CE) n<sup>o</sup> 883/2004 se rapportant aux prestations de maladie s’appliquent aux personnes bénéficiant des prestations visées au par. 1, point a), du présent article.
+
+Le présent paragraphe s’applique *mutatis mutandis* en ce qui concerne les prestations familiales fondées sur les art. 67, 68 et 69 du règlement (CE) n<sup>o</sup> 883/2004.
+
+###### Art. 5 Remboursement, recouvrement et compensation
+
+Les dispositions des règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/2009 sur le remboursement, le recouvrement et la compensation continuent de s’appliquer pour ce qui est des événements qui, dans la mesure où ils concernent des personnes non couvertes par l’art. 2:
+
+- a) se sont produits avant la fin de la période de transition, ou
+- b) se produisent après la fin de la période de transition et concernent des personnes qui étaient couvertes par l’art. 2 ou 4 lorsque l’événement s’est produit.
+
+###### Art. 6 Évolution du droit et adaptations
+
+<sup>1.</sup> Nonobstant le par. 3, les références aux règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/2009 ou à des dispositions de ceux-ci dans le présent protocole s’entendent comme des références aux actes ou dispositions intégrés dans l’accord, tels qu’applicables le dernier jour de la période de transition.
+
+<sup>2.</sup> Si les règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/2009 sont modifiés ou remplacés après la fin de la période de transition, les références à ces règlements dans le présent protocole s’entendent comme faisant référence auxdits règlements tels que modifiés ou remplacés, conformément aux actes énumérés à l’annexe I, partie II, de l’accord de retrait, en ce qui concerne l’Union, et à l’annexe I, partie II, de l’accord sur les droits des citoyens, en ce qui concerne la Suisse.
+
+<sup>3.</sup> Aux fins du présent protocole, les règlements (CE) n<sup>o</sup> 883/2004 et (CE) n<sup>o</sup> 987/<br>2009 s’entendent comme comprenant les adaptations énumérées à l’annexe I, partie III, de l’accord de retrait, en ce qui concerne l’Union, et à l’annexe I, partie III, de l’accord sur les droits des citoyens, en ce qui concerne la Suisse.
+
+<sup>4.</sup> Aux fins du présent protocole, les modifications et adaptations visées aux par. 2 et 3 prennent effet le jour suivant celui où les modifications et adaptations correspondantes de l’annexe I de l’accord de retrait ou de l’annexe I de l’accord sur les droits des citoyens prennent effet, la date la plus tardive étant retenue.
+
 Annexe III
 
 # Reconnaissance mutuelle des qualifications professionnelles
@@ -1040,7 +1124,7 @@ Annexe III
 
 1. Les parties contractantes conviennent d’appliquer entre elles, dans le domaine de la reconnaissance mutuelle des qualifications professionnelles, les actes juridiques et communications de l’Union européenne (UE) auxquels il est fait référence à la section A de la présente annexe, conformément au champ d’application de l’accord.
 
-2. Sauf disposition contraire, le terme «Etat(s) membre(s)» figurant dans les actes auxquels il est fait référence à la section A de la présente annexe est considéré s’appliquer à la Suisse, en plus des Etats couverts par les actes juridiques de l’Union européenne en question.
+2. Sauf disposition contraire, le terme «État(s) membre(s)» figurant dans les actes auxquels il est fait référence à la section A de la présente annexe est considéré s’appliquer à la Suisse, en plus des États couverts par les actes juridiques de l’Union européenne en question.
 
 3. Aux fins de l’application de la présente annexe, les parties contractantes prennent acte des actes juridiques de l’Union européenne auxquels il est fait référence à la section B de la présente annexe.
 
@@ -1080,12 +1164,12 @@ Actes auxquels il est fait référence:
   - – la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 301 du 17 octobre 2013, p. 1),
   - – l’acte d’adhésion de la République de Croatie (JO L 112 du 24.4.2012, p. 10), annexe III (Liste visée à l’art. 15 de l’acte d’adhésion de la République de Croatie: adaptations des actes adoptés par les institutions – JO L 112 du 24.4.2012, p. 41),
   -
-    A l’art. 23 de la directive 2005/36/CE, le par. 5 est remplacé par le texte suivant:
+    À l’art. 23 de la directive 2005/36/CE, le par. 5 est remplacé par le texte suivant:
     - [tab]
-      «5. Sans préjudice de l’art. 43<sup>ter</sup>, chaque Etat membre reconnaît les titres de formation de médecin, donnant accès aux activités professionnelles de médecin avec formation de base et de médecin spécialiste et les titres de formation d’infirmier responsable de soins généraux, de praticien de l’art dentaire, de praticien de l’art dentaire spécialiste, de vétérinaire, de sage-femme, de pharmacien et d’architecte détenus par les ressortissants des Etats membres et qui ont été délivrés par l’ex-Yougoslavie ou dont la formation a commencé:
+      «5. Sans préjudice de l’art. 43<sup>ter</sup>, chaque État membre reconnaît les titres de formation de médecin, donnant accès aux activités professionnelles de médecin avec formation de base et de médecin spécialiste et les titres de formation d’infirmier responsable de soins généraux, de praticien de l’art dentaire, de praticien de l’art dentaire spécialiste, de vétérinaire, de sage-femme, de pharmacien et d’architecte détenus par les ressortissants des États membres et qui ont été délivrés par l’ex-Yougoslavie ou dont la formation a commencé:
       - a) pour la Slovénie, avant le 25 juin 1991, et
       - b) pour la Croatie, avant le 8 octobre 1991,
-    - lorsque les autorités des Etats membres précités attestent que ces titres ont, sur leur territoire, la même validité sur le plan juridique que les titres qu’elles délivrent et, pour les architectes, que les titres visés pour ces Etats membres à l’annexe VI, point 6, pour ce qui est de l’accès aux activités professionnelles de médecin avec formation de base, de médecin spécialiste, d’infirmier responsable de soins généraux, de praticien de l’art dentaire, de praticien de l’art dentaire spécialiste, de vétérinaire, de sage-femme, de pharmacien pour ce qui concerne les activités visées à l’art. 45, par. 2, et d’architecte pour ce qui concerne les activités visées à l’art. 48, ainsi que de leur exercice.
+    - lorsque les autorités des États membres précités attestent que ces titres ont, sur leur territoire, la même validité sur le plan juridique que les titres qu’elles délivrent et, pour les architectes, que les titres visés pour ces États membres à l’annexe VI, point 6, pour ce qui est de l’accès aux activités professionnelles de médecin avec formation de base, de médecin spécialiste, d’infirmier responsable de soins généraux, de praticien de l’art dentaire, de praticien de l’art dentaire spécialiste, de vétérinaire, de sage-femme, de pharmacien pour ce qui concerne les activités visées à l’art. 45, par. 2, et d’architecte pour ce qui concerne les activités visées à l’art. 48, ainsi que de leur exercice.
     - Cette attestation doit être accompagnée d’un certificat délivré par ces mêmes autorités déclarant que ces personnes ont effectivement et licitement exercé les activités en cause sur leur territoire pendant au moins trois années consécutives au cours des cinq années précédant la date de délivrance du certificat.»
     - [tab] L’art. 43<sup>ter</sup> suivant est inséré dans la directive 2005/36/CE:
     - «Les droits acquis concernant les sages-femmes ne s’appliquent pas aux titres ci-après qui ont été obtenus en Croatie avant le 1<sup>er</sup> juillet 2013: viša medicinska sestra ginekološko‑opstetričkog smjera (infirmière senior en gynécologie-obstétrique), medicinska sestra ginekološko-opstetričkog smjera (infirmière en gynécologie-obstétrique), viša medicinska sestra primaljskog smjera (infirmière senior ayant un diplôme de sage-femme), medicinska sestra primaljskog smjera (infirmière ayant un diplôme de sage-femme), ginekološko-opstetrička primalja (sage-femme en gynécologie-obstétrique) et primalja (sage‑femme).»
@@ -1112,9 +1196,9 @@ Actes auxquels il est fait référence:
     - – l’art. 44, par. 2, al. 2 – procédure d’actualisation de la formation de pharmacien,
     - – l’art. 46, par. 2 – procédure d’actualisation des connaissances et des compétences relatives au métier d’architecte,
     - – l’art. 61 – clause de dérogation.
-  - 2. A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
-  - La Commission communique aux Etats membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
-  - 3. A l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
+  - 2. À l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
+  - La Commission communique aux États membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+  - 3. À l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
   - Le coordonnateur désigné par la Suisse informe la Commission en mettant le Comité mixte en copie.
   - 4. L’art. 63 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base des actes juridiques et des communications visés au point 1 a. Les art. 58 et 64 ne s’appliquent pas.
 - c. L’annexe II, point 1, de la directive est complétée par le texte suivant:
@@ -1264,13 +1348,13 @@ Actes auxquels il est fait référence:
 
 | Pays | Titre de formation | Organisme qui délivre le titre de formation | Titre professionnel | Date de référence |
 |---|---|---|---|---|
-| Suisse | Infirmière diplômée et infirmier diplômé | Ecoles qui proposent des filières de formation reconnues par l’Etat | Infirmière, <br>infirmier | 1<sup>er</sup> juin 2002 |
+| Suisse | Infirmière diplômée et infirmier diplômé | Écoles qui proposent des filières de formation reconnues par l’État | Infirmière, <br>infirmier | 1<sup>er</sup> juin 2002 |
 |  | 1. Diplomierte Pflegefachfrau, diplomierter Pflegefachmann | Schulen, die staatlich anerkannte Bildungsgänge durchführen | Pflegefachfrau, Pflegefachmann |  |
 |  | Infermiera <br>diplomata e infermiere diplomato | Scuole che propongono dei cicli di formazione riconosciuti dallo Stato | Infermiera, infermiere |  |
-|  | 2. Bachelor of Science en soins infirmiers | Ecoles qui proposent des filières de formation reconnues par l’Etat | Infirmière, <br>infirmier | 30 septembre 2011 |
+|  | 2. Bachelor of Science en soins infirmiers | Écoles qui proposent des filières de formation reconnues par l’État | Infirmière, <br>infirmier | 30 septembre 2011 |
 |  |  | Schulen, die staatlich anerkannte Bildungsgänge durchführen | Pflegefachfrau, Pflegefachmann |  |
 |  |  | Scuole che propongono dei cicli di formazione riconosciuti dallo Stato | Infermiera, infermiere |  |
-| Suisse | 3. Infirmière diplômée ES, infirmier diplômé ES | Ecoles supérieures qui proposent des filières de formation reconnues par l’Etat | Infirmière, infirmier | 1<sup>er</sup> juin 2002 |
+| Suisse | 3. Infirmière diplômée ES, infirmier diplômé ES | Écoles supérieures qui proposent des filières de formation reconnues par l’État | Infirmière, infirmier | 1<sup>er</sup> juin 2002 |
 |  | Diplomierte Pflegefachfrau HF, diplomierter Pflegefachmann HF | Höhere Fachschulen, die staatlich anerkannte Bildungsgänge durchführen | Pflegefachfrau, Pflegefachmann |  |
 |  | Infermiera diplomata SSS, infermiere diplomato SSS | Scuole specializzate superiori che propongono dei cicli di formazione riconosciuti dallo Stato | Infermiera, infermiere |  |
 
@@ -1326,10 +1410,10 @@ Actes auxquels il est fait référence:
 
 | Pays | Titre de formation | Organisme qui délivre le titre de formation | Titre professionnel | Date de référence |
 |---|---|---|---|---|
-| Suisse | 1. Sage-femme diplômée | Ecoles qui proposent des filières de formation reconnues par l’Etat | Sage-femme | 1<sup>er</sup> juin 2002 |
+| Suisse | 1. Sage-femme diplômée | Écoles qui proposent des filières de formation reconnues par l’État | Sage-femme | 1<sup>er</sup> juin 2002 |
 |  | Diplomierte Hebamme | Schulen, die staatlich anerkannte Bildungsgänge durchführen | Hebamme |  |
 |  | Levatrice diplomata | Scuole che propongono dei cicli di formazione riconosciuti dallo Stato | Levatrice |  |
-|  | 2. [Bachelor of Science [Name of the UAS] in Midwifery] «Bachelor of Science HES-SO de Sage-femme» (Bachelor of Science HES-SO in Midwifery) | Ecoles qui proposent des filières de formation reconnues par l’Etat | Sage-femme | 1<sup>er</sup> juin 2002 |
+|  | 2. [Bachelor of Science [Name of the UAS] in Midwifery] «Bachelor of Science HES-SO de Sage-femme» (Bachelor of Science HES-SO in Midwifery) | Écoles qui proposent des filières de formation reconnues par l’État | Sage-femme | 1<sup>er</sup> juin 2002 |
 |  | «Bachelor of Science BFH Hebamme» (Bachelor of Science BFH in Midwifery) | Schulen, die staatlich anerkannte Bildungsgänge durchführen | Hebamme |  |
 |  | «Bachelor of Science ZFH Hebamme» (Bachelor of Science ZHAW in Midwifery) | Scuole che propongono dei cicli di formazione riconosciuti dallo Stato | Levatrice |  |
 
@@ -1359,7 +1443,7 @@ Actes auxquels il est fait référence:
 |  | Master of Arts FHNW in Architektur | Fachhochschule Nordwestschweiz FHNW | – | 2007–2008 |
 |  | Master of Arts FHZ in Architektur | Fachhochschule Zentralschweiz (FHZ) | – | 2007–2008 |
 |  | Master of Arts ZFH in Architektur | Zürcher Fachhochschule (ZFH), Zürcher Hochschule für Angewandte Wissenschaften (ZHAW), Departement Architektur, Gestaltung und Bauingenieurwesen | – | 2007–2008 |
-|  | Master of Science MSc in Architecture, Architecte (arch. dipl. EPF) | Ecole Polytechnique Fédérale de Lausanne |  | 2007–2008 |
+|  | Master of Science MSc in Architecture, Architecte (arch. dipl. EPF) | École Polytechnique Fédérale de Lausanne |  | 2007–2008 |
 |  | Master of Science ETH in Architektur, «MSc ETH Arch» | Eidgenössische Technische Hochschule Zürich |  | 2007–2008 |
 
 »
@@ -1381,7 +1465,7 @@ Actes auxquels il est fait référence:
   modifiée par:
   - – 1 79 H: acte relatif aux conditions d’adhésion de la République hellénique et aux adaptations des traités (JO L 291 du 19.11.1979, p. 91),
   - – 185 I: acte relatif aux conditions d’adhésion du Royaume d’Espagne et de la République portugaise et aux adaptations des traités (JO L 302 du 15.11.1985, p. 160),
-  - – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1<sup>er</sup> janvier 1995, portant adaptation des instruments relatifs à l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1 du 1.1.1995, p. 1),
+  - – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1<sup>er</sup> janvier 1995, portant adaptation des instruments relatifs à l’adhésion de nouveaux États membres à l’Union Européenne (JO L 1 du 1.1.1995, p. 1),
   - – **1 2003 T**: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du 23.9.2003, p. 33),
   - – la directive 2006/100/CE du Conseil du 20 novembre 2006 portant adaptation de certaines directives dans le domaine de la libre circulation des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 141),
   - – la directive 2013/25/UE du Conseil du 13 mai 2013 portant adaptation de certaines directives dans le domaine du droit d’établissement et de la libre prestation de services, du fait de l’adhésion de la République de Croatie (JO L 158 du 10.6.2013, p. 368), annexe, partie B, point 1).
@@ -1393,7 +1477,7 @@ Actes auxquels il est fait référence:
   - Avocat
   - Avvocato.».
   - 2. L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base de la directive 77/249/CEE.
-- 3 a. **398 L 0005:** directive 98/5/CE du Parlement européen et du Conseil du 16 février 1998 visant à faciliter l’exercice permanent de la profession d’avocat dans un Etat membre autre que celui où la qualification a été acquise (JO L 77 du 14.3.1998, p. 36),
+- 3 a. **398 L 0005:** directive 98/5/CE du Parlement européen et du Conseil du 16 février 1998 visant à faciliter l’exercice permanent de la profession d’avocat dans un État membre autre que celui où la qualification a été acquise (JO L 77 du 14.3.1998, p. 36),
 -
   modifiée par:
   - – **1 2003 T**: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du 23.9.2003, p. 33),
@@ -1401,24 +1485,24 @@ Actes auxquels il est fait référence:
   - – la directive 2013/25/UE du Conseil du 13 mai 2013 portant adaptation de certaines directives dans le domaine du droit d’établissement et de la libre prestation de services, du fait de l’adhésion de la République de Croatie (JO L 158 du 10.6.2013, p. 368), annexe, partie B, point 2).
 - b.
   Aux fins du présent accord, la directive 98/5/CE est adaptée comme suit:
-  - 1. A l’art. 1, par. 2, le point a) est complété par le texte suivant:
+  - 1. À l’art. 1, par. 2, le point a) est complété par le texte suivant:
   - «Suisse:
   - Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
   - Avocat
   - Avvocato.».
   - 2. Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base de la directive 98/5/CE.
   - 3. L’art. 14 est mis en œuvre comme suit:
-  - La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+  - La Commission communique aux États membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
 - 4 a. **374 L 0556:** directive 74/556/CEE du Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires (JO L 307 du 18.11.1974, p. 1).
 - b.
   Aux fins du présent accord, la directive 74/566/CEE est adaptée comme suit:
-  - 1. A l’art. 4, le par. 3 est mis en œuvre comme suit:
-  - La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+  - 1. À l’art. 4, le par. 3 est mis en œuvre comme suit:
+  - La Commission communique aux États membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
   - 2. L’art. 7 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base de la directive 74/566/CEE.
 - 5 a. **374 L 0557:**directive 74/557/CEE du Conseil du 4 juin 1974 concernant la réalisation de la liberté d’établissement et la libre prestation des services pour les activités non salariées et les activités d’intermédiaires relevant du commerce et de la distribution des produits toxiques (JO L 307 du 18.11.1974, p. 5),
 -
   modifiée par:
-  - – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1<sup>er</sup> janvier 1995 portant adaptation des instruments relatifs à l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1 du 1.1.1995, p. 1),
+  - – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1<sup>er</sup> janvier 1995 portant adaptation des instruments relatifs à l’adhésion de nouveaux États membres à l’Union Européenne (JO L 1 du 1.1.1995, p. 1),
   - – **1 2003 T**: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du 23.9.2003, p. 33),
   - – la directive 2006/101/CE du Conseil du 20 novembre 2006 portant adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE dans le domaine de la libre prestation de services, en raison de l’adhésion de la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 238),
   - – la directive 2013/25/UE du Conseil du 13 mai 2013 portant adaptation de certaines directives dans le domaine du droit d’établissement et de la libre prestation de services, du fait de l’adhésion de la République de Croatie (JO L 158 du 10.6.2013, p. 368), annexe, partie C.
@@ -1426,10 +1510,10 @@ Actes auxquels il est fait référence:
   Aux fins du présent accord, la directive 74/557/CEE est adaptée comme suit:
   - 1. en Suisse:
   - Tous les produits et substances toxiques visés dans la loi sur les toxiques [compilation classifiée de la législation fédérale (RS *813.1*)], et notamment ceux figurant dans les ordonnances y afférentes (RS *813*) et les substances toxiques pour l’environnement (RS *814.812.31*, *814.812.32* et *814.812.33*).
-  - 2. A l’art. 7, le par. 5 est mis en œuvre comme suit:
-  - La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+  - 2. À l’art. 7, le par. 5 est mis en œuvre comme suit:
+  - La Commission communique aux États membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
   - 3. L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base de la directive 74/557/CEE.
-- 6 a. **386 L 0653:**directive 86/653/CEE du Conseil du 18 décembre 1986 relative à la coordination des droits des Etats membres concernant les agents commerciaux indépendants (JO L 382 du 31.12.1986, p. 17).
+- 6 a. **386 L 0653:**directive 86/653/CEE du Conseil du 18 décembre 1986 relative à la coordination des droits des États membres concernant les agents commerciaux indépendants (JO L 382 du 31.12.1986, p. 17).
 - b. Aux fins du présent accord, la directive 86/653/CEE est adaptée comme suit:
 - L’art. 22 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la Commission, en mettant le Comité mixte en copie, de la législation adoptée sur la base de la directive 86/653/CEE.
 
@@ -1451,7 +1535,7 @@ Les Parties contractantes conviennent que le Protocole n<sup>o</sup> 2 de l’Ac
 
 Les plénipotentiaires<br>de la Confédération suisse, d’une part et<br>du Royaume de Belgique, du Royaume du Danemark, de la République fédérale d’Allemagne, de la République hellénique, du Royaume d’Espagne,<br>de la République française, de l’Irlande, de la République italienne,<br>du Grand-Duché de Luxembourg, du Royaume des Pays-Bas, de la République d’Autriche, de la République portugaise, de la République de Finlande,<br>du Royaume de Suède, du Royaume de Grande-Bretagne et d’Irlande du Nord,<br>et de la Communauté européenne, d’autre part,
 
-réunis le vingt et un juin de l’an mil neuf cent quatre-vingt dix-neuf à Luxembourg pour la signature de l’accord entre la Communauté européenne et ses Etats membres, d’une part, la Confédération suisse, d’autre part, sur la libre circulation des personnes ont adopté les déclarations communes mentionnées ci-après et jointes au présent acte final:
+réunis le vingt et un juin de l’an mil neuf cent quatre-vingt dix-neuf à Luxembourg pour la signature de l’accord entre la Communauté européenne et ses États membres, d’une part, la Confédération suisse, d’autre part, sur la libre circulation des personnes ont adopté les déclarations communes mentionnées ci-après et jointes au présent acte final:
 
 Déclaration commune sur une libéralisation générale de la prestation de services,
 
@@ -1469,7 +1553,7 @@ Déclaration de la Suisse sur la politique de migration et d’asile,
 
 Déclaration de la Suisse sur la reconnaissance des diplômes d’architecte,
 
-Déclaration de la CE et de ses Etats membres concernant les art. 1 et 17 de l’annexe I,
+Déclaration de la CE et de ses États membres concernant les art. 1 et 17 de l’annexe I,
 
 Déclaration relative à la participation de la Suisse aux Comités,
 
@@ -1495,7 +1579,7 @@ Les parties contractantes prendront les dispositions nécessaires afin d’appli
 
 ## Déclaration commune relative à des futures négociations additionnelles
 
-La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt commun tels que la mise à jour du Protocole 2[^109] de l’Accord de libre-échange de 1972, la participation suisse à certains programmes communautaires pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
+La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt commun tels que la mise à jour du Protocole 2[^113] de l’Accord de libre-échange de 1972, la participation suisse à certains programmes communautaires pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
 ## Déclaration de la Suisse sur la reconduction de l’accord
 
@@ -1503,15 +1587,15 @@ La Suisse déclare qu’elle se déterminera, sur base de ses procédures intern
 
 ## Déclaration de la Suisse sur la politique de migration et d’asile
 
-La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses Etats membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en matière de demandes d’asile et propose l’engagement de négociations pour la conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres des Communautés européennes, signée à Dublin le 15 juin 1990).
+La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses États membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en matière de demandes d’asile et propose l’engagement de négociations pour la conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’État responsable de l’examen d’une demande d’asile présentée dans l’un des États membres des Communautés européennes, signée à Dublin le 15 juin 1990).
 
 ## Déclaration de la Suisse sur la reconnaissance des diplômes d’architectes
 
 La Suisse proposera au Comité mixte de l’accord sur la libre circulation des personnes, immédiatement dès sa constitution, l’inclusion, dans l’annexe III de l’accord sur la libre circulation des personnes, des diplômes d’architecte délivrés par les Hautes écoles spécialisées suisses, conformément aux dispositions de la directive 85/384/CEE du 10 juin 1986.
 
-## Déclaration de la CE et de ses Etats membres concernant les art. 1 et 17 de l’annexe I
+## Déclaration de la CE et de ses États membres concernant les art. 1 et 17 de l’annexe I
 
-La Communauté européenne et ses Etats membres déclarent que les art. 1 et 17 de l’annexe I de l’accord ne préjugent pas l’acquis communautaire concernant les conditions de détachement des travailleurs ressortissants d’un pays tiers dans le cadre d’une prestation de services transfrontalière.
+La Communauté européenne et ses États membres déclarent que les art. 1 et 17 de l’annexe I de l’accord ne préjugent pas l’acquis communautaire concernant les conditions de détachement des travailleurs ressortissants d’un pays tiers dans le cadre d’une prestation de services transfrontalière.
 
 ## Déclaration relative à la participation de la Suisse aux Comités
 
@@ -1524,11 +1608,11 @@ Le Conseil convient que les représentants de la Suisse participent en qualité 
 
 Ces Comités se réunissent sans la présence des représentants de la Suisse lors des votes.
 
-En ce qui concerne les autres Comités traitant des domaines couverts par les présents accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la formule de l’art. 100 de l’accord EEE[^110].
+En ce qui concerne les autres Comités traitant des domaines couverts par les présents accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la formule de l’art. 100 de l’accord EEE[^114].
 
-## Déclaration de la Suisse sur les mesures autonomes à la date de la signature[^111]
+## Déclaration de la Suisse sur les mesures autonomes à la date de la signature[^115]
 
-La Suisse donne provisoirement accès à son marché de l’emploi aux citoyens de la République de Croatie, sur la base de sa législation, avant l’entrée en vigueur des dispositions provisoires prévues par le présent protocole. A cette fin, la Suisse ouvrira des contingents spécifiques pour des permis de travail de courte et de longue durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens de la République de Croatie, à compter de la date de signature du présent protocole. Ces contingents sont de 50 permis de longue durée et de 450 permis de courte durée par an. En outre, 1000 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
+La Suisse donne provisoirement accès à son marché de l’emploi aux citoyens de la République de Croatie, sur la base de sa législation, avant l’entrée en vigueur des dispositions provisoires prévues par le présent protocole. À cette fin, la Suisse ouvrira des contingents spécifiques pour des permis de travail de courte et de longue durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens de la République de Croatie, à compter de la date de signature du présent protocole. Ces contingents sont de 50 permis de longue durée et de 450 permis de courte durée par an. En outre, 1000 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
 
 [^1]: Art. 1 al. 1 let. g de l’AF du 8 oct. 1999 (RO 2002 1527 1528)
 [^2]: Nouvelle teneur selon l’art. 2 let. a du Prot. du 4 mars 2016 (Participation de la Croatie à la suite de son adhésion à l’UE), approuvé par l’Ass. féd. le 17 juin 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 5251 5233; FF 2016 2059).
@@ -1638,6 +1722,10 @@ La Suisse donne provisoirement accès à son marché de l’emploi aux citoyens 
 [^106]: JO C 240 du 10.8.2012, p. 3.
 [^107]: Qui est de 12 mois.
 [^108]: Cotisations rétrocédées pour des travailleurs qui exercent leur droit à l’assurance chômage en Suisse après avoir cotisé pendant 12 mois au moins - en plusieurs séjours - en l’espace de deux ans.
-[^109]: RS 0.632.401.2
-[^110]: FF 1992 IV 655
-[^111]: RO 2016 5251; FF 2016 2059
+[^109]: JO L 29 du 31.1.2020, p. 7.
+[^110]: RS 0.142.113.672
+[^111]: Règlement (CE) no 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale (JO L 166 du 30.4.2004, p. 1, rectifié au JO L 200 du 7.6.2004, p. 1).
+[^112]: Règlement (CE) no 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale (JO L 284 du 30.10.2009, p. 1).
+[^113]: RS 0.632.401.2
+[^114]: FF 1992 IV 655
+[^115]: RO 2016 5251; FF 2016 2059

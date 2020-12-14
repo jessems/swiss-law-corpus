@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2002-243-20190101-de-xml-2.xml"
+version: "2020-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20201215/de/xml/fedlex-data-admin-ch-eli-cc-2002-243-20201215-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -26,7 +26,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Januar 2019)
+(Stand am 15. Dezember 2020)
 
 Die Schweizerische Eidgenossenschaft
 
@@ -844,9 +844,15 @@ Anhang II
 
 ###### Art. 3
 
-<sup>1.</sup> Besondere Übergangsregelungen, die die Arbeitslosenversicherung für Staatsangehörige bestimmter Mitgliedstaaten der Europäischen Union mit einer schweizerischen Aufenthaltsgenehmigung für einen Zeitraum von weniger als einem Jahr, die schweizerischen Hilflosenentschädigungen oder Leistungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge betreffen, sind in dem Protokoll zu diesem Anhang enthalten.
+<sup>1.</sup> Besondere Übergangsregelungen, die die Arbeitslosenversicherung für Staatsangehörige bestimmter Mitgliedstaaten der Europäischen Union mit einer schweizerischen Aufenthaltsgenehmigung für einen Zeitraum von weniger als einem Jahr, die schweizerischen Hilflosenentschädigungen oder Leistungen der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge betreffen, sind in Protokoll I zu diesem Anhang enthalten.
 
-<sup>2.</sup> Das Protokoll ist Bestandteil dieses Anhangs.
+<sup>2.</sup> Protokoll I ist Bestandteil dieses Anhangs.
+
+###### Art. 4
+
+<sup>(1)</sup> Die Regelungen zum Schutz der Ansprüche, die Einzelne aufgrund dieses Abkommens infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union erwerben, sind in Protokoll II zu diesem Anhang festgelegt.
+
+<sup>(2)</sup> Protokoll II ist Bestandteil dieses Anhangs.
 
 ## Abschnitt A: Rechtsakte, auf die Bezug genommen wird
 
@@ -1011,7 +1017,7 @@ Anhang 1 wird wie folgt ergänzt:
 - 2. Empfehlung Nr. U2 der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit vom 12. Juni 2009[^107] zur Anwendung des Artikels 64 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates auf Arbeitslose, die ihren Ehepartner oder Partner begleiten, der in einem anderen Mitgliedstaat als dem zuständigen Staat eine Erwerbstätigkeit ausübt.
 - 3. Empfehlung Nr. S1 der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit vom 15. März 2012 über die finanziellen Aspekte grenzübergreifender Lebendorganspenden[^108].
 
-## Protokoll <br>zu Anhang II des Abkommens
+## Protokoll I <br>zu Anhang II des Abkommens
 
 ### I. Arbeitslosenversicherung
 
@@ -1034,6 +1040,86 @@ Die Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959 üb
 ### III. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die Austrittsleistung nach dem schweizerischen Bundesgesetz vom 17. Dezember 1993 über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge auf Antrag einem Arbeitnehmer oder Selbständigen, der beabsichtigt, die Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist, ausgezahlt, sofern diese Person die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens verlässt.
+
+## Protokoll II <br>zu Anhang II des Abkommens über die Freizügigkeit
+
+In der Erwägung, dass nach Artikel 33 des Abkommens über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft[^111] (im Folgenden «Austrittsabkommen») Titel III von Teil Zwei des Austrittsabkommens für Staatsangehörige Islands, des Fürstentums Liechtenstein, des Königreichs Norwegen und der Schweiz gilt, sofern diese Länder entsprechende Abkommen mit dem Vereinigten Königreich Grossbritannien und Nordirland, die auf Unionsbürger anwendbar sind, sowie mit der Europäischen Union, die auf Staatsangehörige des Vereinigten Königreichs anwendbar sind, geschlossen haben und anwenden.
+
+In der Erwägung, dass nach Artikel 26*b* des Abkommens zwischen dem Vereinigten Königreich Grossbritannien und Nordirland und der Schweizerischen Eidgenossenschaft über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens[^112] die Bestimmungen von Teil III dieses Abkommens für Unionsbürger gelten, sofern die Union entsprechende Abkommen mit dem Vereinigten Königreich Grossbritannien und Nordirland, die für Schweizer Staatsangehörige gelten, sowie mit der Schweiz, die für Staatsangehörige des Vereinigten Königreichs gelten, geschlossen hat und anwendet.
+
+In der Erkenntnis, dass es notwendig ist, den gegenseitigen Schutz der Sozialversicherungsansprüche für Staatsangehörige des Vereinigten Königreichs sowie ihre Familienangehörigen und Hinterbliebenen vorzusehen, die sich am Ende des Übergangszeitraums in einer grenzüberschreitenden Situation befinden oder befunden haben, die eine oder mehrere Vertragsparteien des Freizügigkeitsabkommens und das Vereinigte Königreich Grossbritannien und Nordirland gleichzeitig betrifft.
+
+###### Art. 1 Begriffsbestimmungen und Bezugnahmen
+
+<sup>(1)</sup>
+
+Für die Zwecke dieses Protokolls gelten folgende Begriffsbestimmungen:
+
+- a) «Austrittsabkommen» ist das Abkommen über den Austritt des Vereinigten Königreichs Grossbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft;
+- b) «Abkommen über die Rechte der Bürgerinnen und Bürger» ist das Abkommen zwischen dem Vereinigten Königreich Grossbritannien und Nordirland und der Schweizerischen Eidgenossenschaft über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens;
+- c) «erfasste Staaten» sind die Mitgliedstaaten der Union und die Schweiz;
+- d) «Übergangszeitraum» ist der Übergangszeitraum nach Artikel 126 des Austrittsabkommens;
+- e) die Begriffsbestimmungen in Artikel 1 der Verordnung (EG) Nr. 883/2004[^113] und Artikel 1 der Verordnung (EG) Nr. 987/2009[^114].
+
+<sup>(2)</sup> Für die Zwecke dieses Protokolls sind alle Bezugnahmen in Bestimmungen des aufgrund dieses Protokolls anwendbaren Unionsrechts auf Mitgliedstaaten und die zuständigen Behörden von Mitgliedstaaten auch als Bezugnahmen auf das Vereinigte Königreich und seine zuständigen Behörden zu verstehen.
+
+###### Art. 2 Erfasste Personen
+
+<sup>(1)</sup>
+
+Dieses Protokoll gilt für die folgenden Personen:
+
+- a) Staatsangehörige des Vereinigten Königreichs, die am Ende des Übergangszeitraums den Rechtsvorschriften eines der erfassten Staaten unterliegen, sowie ihre Familienangehörigen und Hinterbliebenen;
+- b) Staatsangehörige des Vereinigten Königreichs, die am Ende des Übergangszeitraums in einem der erfassten Staaten wohnen und den Rechtsvorschriften des Vereinigten Königreichs unterliegen, sowie ihre Familienangehörigen und Hinterbliebenen;
+- c) Personen, die nicht unter Buchstabe a oder b fallen, jedoch Staatsangehörige des Vereinigten Königreichs sind, die am Ende des Übergangszeitraums in einem oder mehreren der erfassten Staaten eine Beschäftigung oder eine selbstständige Erwerbstätigkeit ausüben und die auf der Grundlage des Titels II der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates den Rechtsvorschriften des Vereinigten Königreichs unterliegen, sowie ihre Familienangehörigen und Hinterbliebenen;
+- d) Staatenlose und Flüchtlinge, die in einem der erfassten Staaten oder im Vereinigten Königreich wohnen und die sich in einer der unter den Buchstaben a bis c beschriebenen Situationen befinden, sowie ihre Familienangehörigen und Hinterbliebenen.
+
+<sup>(2)</sup> Die in Absatz 1 genannten Personen sind erfasst, solange sie sich ohne Unterbrechung in einer der in dem genannten Absatz aufgeführten Situationen befinden, die gleichzeitig einen der erfassten Staaten und das Vereinigte Königreich betreffen.
+
+<sup>(3)</sup> Dieses Protokoll gilt auch für Staatsangehörige des Vereinigten Königreichs, die sich nicht oder nicht mehr in einer der in Absatz 1 genannten Situationen befinden, jedoch unter Artikel 10 des Austrittsabkommens oder Artikel 10 des Abkommens über die Rechte der Bürgerinnen und Bürger fallen, sowie für ihre Familienangehörigen und Hinterbliebenen.
+
+<sup>(4)</sup> Die in Absatz 3 genannten Personen sind erfasst, solange sie weiterhin das Recht haben, in einem von Artikel 13 des Austrittsabkommens oder Artikel 12 des Abkommens über die Rechte der Bürgerinnen und Bürger erfassten Staaten zu wohnen, oder nach Artikel 24 oder Artikel 25 des Austrittsabkommens oder Artikel 20 des Abkommens über die Rechte der Bürgerinnen und Bürger das Recht haben, in ihrem Arbeitsstaat zu arbeiten.
+
+<sup>(5)</sup> Wird in diesem Artikel auf Familienangehörige und Hinterbliebene Bezug genommen, so fallen diese Personen nur soweit unter dieses Protokoll, als sie aus dieser Eigenschaft Rechte und Pflichten nach der Verordnung (EG) Nr. 883/2004 ableiten.
+
+###### Art. 3 Vorschriften für die Koordinierung der Systeme <br>der sozialen Sicherheit
+
+<sup>(1)</sup> Auf die unter dieses Protokoll fallenden Personen finden die Vorschriften und Ziele des Artikels 8 des Abkommens und dieses Anhangs des Abkommens über die Freizügigkeit sowie die Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates Anwendung.
+
+<sup>(2)</sup> Die erfassten Staaten berücksichtigen in gebührender Weise die Beschlüsse und Empfehlungen der nach der Verordnung (EG) Nr. 883/2004 bei der Europäischen Kommission eingesetzten Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit (im Folgenden «Verwaltungskommission»), die in den Abschnitten B und C dieses Anhangs aufgeführt sind.
+
+###### Art. 4 Erfasste Sonderfälle
+
+<sup>(1)</sup>
+
+Die folgenden Vorschriften gelten für die folgenden Fälle in dem in diesem Artikel festgelegten Umfang, soweit sie Personen betreffen, die nicht oder nicht mehr unter Artikel 2 fallen:
+
+- a) Staatsangehörige des Vereinigten Königreichs sowie Staatenlose und Flüchtlinge mit Wohnsitz im Vereinigten Königreich, die vor Ablauf des Übergangszeitraums den Rechtsvorschriften eines der erfassten Staaten unterlagen, sowie ihre Familienangehörigen und Hinterbliebenen fallen unter dieses Protokoll für die Zwecke der Geltendmachung und Zusammenrechnung von Versicherungszeiten, Beschäftigungszeiten, Zeiten einer selbstständigen Erwerbstätigkeit oder Wohnzeiten, einschliesslich der Rechte und Pflichten, die sich aus diesen Zeiten gemäss der Verordnung (EG) Nr. 883/2004 ergeben; für die Zwecke der Zusammenrechnung von Zeiten werden die Zeiten, die vor und nach Ende des Übergangszeitraums zurückgelegt wurden, nach der Verordnung (EG) Nr. 883/2004 berücksichtigt;
+- b) die Bestimmungen der Artikel 20 und 27 der Verordnung (EG) Nr. 883/2004 finden auf Staatsangehörige des Vereinigten Königreichs sowie auf im Vereinigten Königreich wohnhafte Staatenlose und Flüchtlinge, die vor Ende des Übergangszeitraums nach der Verordnung (EG) Nr. 883/2004 die Genehmigung beantragt hatten, eine geplante medizinische Behandlung zu erhalten, bis zum Ende der Behandlung weiter Anwendung. Die entsprechenden Erstattungsverfahren finden auch nach Ende der Behandlung Anwendung. Diese Personen und begleitende Personen haben nach entsprechender Anwendung des Artikels 14 des Austrittsabkommens und des Artikels 13 des Abkommens über die Rechte der Bürgerinnen und Bürger das Recht, in den Behandlungsstaat einzureisen und aus dem Behandlungsstaat auszureisen;
+- c) die Bestimmungen der Artikel 19 und 27 der Verordnung (EG) Nr. 883/2004 finden auf Staatsangehörige des Vereinigten Königreichs sowie auf im Vereinigten Königreich wohnhafte Staatenlose und Flüchtlinge, die unter die Verordnung (EG) Nr. 883/2004 fallen und die sich am Ende des Übergangszeitraums in einem der erfassten Staaten oder im Vereinigten Königreich aufhalten, bis zum Ende ihres Aufenthalts weiter Anwendung. Die entsprechenden Erstattungsverfahren finden auch nach Ende des Aufenthalts oder der Behandlung Anwendung;
+- d) die Bestimmungen der Artikel 67, 68 und 69 der Verordnung (EG) Nr. 883/<br> 2004 gelten weiterhin für die Gewährung von Familienleistungen, auf die am Ende des Übergangszeitraums Anspruch besteht, für Staatsangehörige des Vereinigten Königreichs sowie für im Vereinigten Königreich wohnhafte Staatenlose und Flüchtlinge, die den Rechtsvorschriften des Vereinigten Königreichs unterliegen und deren Familienangehörige am Ende des Übergangszeitraums in einem der erfassten Staaten wohnen, solange die Voraussetzungen erfüllt sind;
+- e) in den unter Buchstabe d dieses Absatzes aufgeführten Situationen finden auf Personen, die am Ende des Übergangszeitraums Rechte als Familienangehörige nach der Verordnung (EG) Nr. 883/2004 – wie etwa abgeleitete Ansprüche auf Sachleistungen bei Krankheit – haben, die genannte Verordnung und die entsprechenden Bestimmungen der Verordnung (EG) Nr. 987/2009 weiter Anwendung, solange die darin festgelegten Voraussetzungen erfüllt sind.
+
+<sup>(2)</sup> Auf Personen, die Leistungen nach Absatz 1 Buchstabe a des vorliegenden Artikels erhalten, finden die Bestimmungen des Titels III Kapitel 1 der Verordnung (EG) Nr. 883/2004 in Bezug auf Leistungen bei Krankheit Anwendung.
+
+Auf Familienleistungen auf der Grundlage der Artikel 67, 68 und 69 der Verordnung (EG) Nr. 883/2004 findet dieser Absatz sinngemäss Anwendung.
+
+###### Art. 5 Rückerstattung, Beitreibung und Ausgleich
+
+Die Bestimmungen der Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 über Rückerstattung, Beitreibung und Ausgleich finden weiter Anwendung auf Ereignisse – soweit sie sich auf Personen beziehen, die nicht unter Artikel 2 fallen –, und
+
+- a) vor Ende des Übergangszeitraums aufgetreten sind; oder
+- b) nach Ende des Übergangszeitraums aufgetreten sind und sich auf Personen beziehen, die zum Zeitpunkt des Ereignisses unter Artikel 2 oder Artikel 4 fielen.
+
+###### Art. 6 Fortentwicklung des Rechts und Anpassungen von Rechtsakten
+
+<sup>(1)</sup> Ungeachtet des Absatzes 3 sind Bezugnahmen auf die Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 oder deren Bestimmungen in diesem Protokoll als Bezugnahmen auf die Rechtsakte oder Bestimmungen zu verstehen, die bis zum letzten Tag des Übergangszeitraums in das Abkommen aufgenommen wurden.
+
+<sup>(2)</sup> Werden die Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 nach Ende des Übergangszeitraums geändert oder ersetzt, so sind Bezugnahmen in diesem Protokoll auf die genannten Verordnungen als Bezugnahmen auf die genannten Verordnungen in ihrer geänderten Fassung oder in der Fassung, durch die er ersetzt wird, zu verstehen, die sie für die Union durch die in Teil II des Anhangs I des Austrittsabkommens aufgeführten Rechtsakte und für die Schweiz durch die in Teil II des Anhangs I des Abkommens über die Rechte der Bürgerinnen und Bürger aufgeführten Rechtsakte erhalten haben.
+
+<sup>(3)</sup> Die Verordnungen (EG) Nr. 883/2004 und (EG) Nr. 987/2009 gelten für die Zwecke dieses Protokolls als die Anpassungen, die in Bezug auf die Union in Anhang I Teil III des Austrittsabkommens und in Bezug auf die Schweiz in Anhang I Teil III des Abkommens über die Rechte der Bürgerinnen und Bürger aufgeführt sind.
+
+<sup>(4)</sup> Für die Zwecke dieses Protokolls werden die in den Absätzen 2 und 3 genannten Änderungen und Anpassungen an dem Tag wirksam, der auf den Tag folgt, an dem die entsprechenden Änderungen und Anpassungen des Anhangs I des Austrittsabkommens oder des Anhangs I des Abkommens über die Rechte der Bürgerinnen und Bürger wirksam werden, je nachdem, welcher Zeitpunkt der spätere ist.
 
 Anhang III
 
@@ -1469,7 +1555,7 @@ Die Vertragsparteien treffen die erforderlichen Vorkehrungen für die Anwendung 
 
 ## Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 
-Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären, dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung des Protokolls 2[^111] des Freihandelsabkommens von 1972 und der Beteiligung der Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung, Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
+Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären, dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung des Protokolls 2[^115] des Freihandelsabkommens von 1972 und der Beteiligung der Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung, Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
 
 ## Erklärung der Schweiz über die Verlängerung des Abkommens
 
@@ -1498,9 +1584,9 @@ Der Rat kommt überein, dass die Vertreter der Schweiz für die sie betreffenden
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen[^112] konsultieren.
+Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100 EWR-Abkommen[^116] konsultieren.
 
-## Erklärung der Schweiz <br>zu autonomen Massnahmen ab dem Tag der Unterzeichnung des Prot. zur Aufnahme von Kroatien als Vertragspartei zum Abkommen über die Freizügigkeit[^113]
+## Erklärung der Schweiz <br>zu autonomen Massnahmen ab dem Tag der Unterzeichnung des Prot. zur Aufnahme von Kroatien als Vertragspartei zum Abkommen über die Freizügigkeit[^117]
 
 Vor Inkrafttreten der in diesem Protokoll festgelegten Übergangsregelungen gewährt die Schweiz auf der Grundlage ihrer Rechtsvorschriften Staatsangehörigen der Republik Kroatien vorläufigen Zugang zu ihrem Arbeitsmarkt. Zu diesem Zweck legt die Schweiz für kurzfristige und langfristige Arbeitserlaubnisse im Sinne des Artikels 10 Absatz 1 des Abkommens für die Staatsangehörigen der Republik Kroatien Höchstzahlen fest, die ab dem Tag der Unterzeichnung dieses Protokolls gelten. Gewährt werden jährlich 50 langfristige und 450 kurzfristige Arbeitserlaubnisse. Darüber hinaus werden jährlich 1000 Arbeitnehmer für Aufenthalte von weniger als 4 Monaten zugelassen.
 
@@ -1614,6 +1700,10 @@ Vor Inkrafttreten der in diesem Protokoll festgelegten Übergangsregelungen gew�
 [^108]: ABl. C 240 vom 10.8.2012, S. 3
 [^109]: Derzeit 12 Monate.
 [^110]: Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate lang Beiträge gezahlt haben.
-[^111]: SR 0.632.401.2
-[^112]: BBl 1992 IV 668
-[^113]: AS 2016 5251; BBl 2016 2223
+[^111]: ABl. L 29 vom 31.1.2020, S. 7.
+[^112]: SR 0.142.113.672
+[^113]: Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates vom 29. April 2004 zur Koordinierung der Systeme der sozialen Sicherheit (ABl. L 166 vom 30.4.2004, S. 1, berichtigt in ABl. L 200 vom 7.6.2004, S. 1).
+[^114]: Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates vom 16. September 2009 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit (ABl. L 284 vom 30.10.2009, S. 1).
+[^115]: SR 0.632.401.2
+[^116]: BBl 1992 IV 668
+[^117]: AS 2016 5251; BBl 2016 2223
