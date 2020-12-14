@@ -1,138 +1,91 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2020"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2021"
 lang: "de"
-version: "2019-12-17"
-source: "https://www.lexfind.ch/tolv/181330/de"
+version: "2020-12-15"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/133.211/versions/633/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
-format: "pdf"
+format: "lexwork"
 ---
 
 133.211
-Regierungsratsbeschluss
-über die Festlegung der Quorumszahlen für das Jahr
-2020
-vom 17. Dezember 20191
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung und
-in Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)2,
-s te l lt f es t:
-1.
-In den Gemeinden sind im Jahre 2020 für das Begehren um Einberufung
-einer ausserordentlichen Gemeindeversammlung, für das Begehren um
-Anordnung einer Urnenabstimmung sowie für das Referendum die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten
-Stimmberechtigten erforderlich:
-Politische Gemeinden und Schulgemeinden
-Stans
-Ennetmoos
-Dallenwil
-Stansstad
-Oberdorf
-Buochs
-Ennetbürgen
-Wolfenschiessen
-Beckenried
-Hergiswil
-Emmetten
+Regierungsratsbeschluss<br>über die Festlegung der Quorumszahlen für das Jahr 2021
 
-Stand: 15. Januar 2020
+vom 15.12.2020 (Stand 15.12.2020)
 
-Stimmberechtigte Quorum 1/20
-5‘959
-298
-1‘601
-81
-1‘377
-69
-3‘261
-164
-2‘342
-118
-3‘739
-187
-3‘404
-171
-1‘477
-74
-2‘652
-133
-3‘943
-198
-1‘024
-52
+Der Regierungsrat von Nidwalden,
 
-1
+gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung, in Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)[^1],
 
-133.211
-Kirchgemeinden
-a)
+stellt fest:
 
-römisch-katholische Kirch- und Kapellgemeinden
+###### Ziff. 1
 
-Stans-Oberdorf
-Dallenwil
-Buochs
-Ennetbürgen
-Wolfenschiessen
-Beckenried
-Hergiswil
-Emmetten
-Stansstad
-Obbürgen
-Ennetmoos
-Kehrsiten
-Büren / Niederrickenbach
-Oberrickenbach
+<sup>1</sup> In den Gemeinden sind im Jahre 2021 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
 
-5’445
-1’077
-2’619
-2’246
-1’097
-1’926
-2’347
-653
-1’564
-324
-1’153
-104
-648
-132
+<sup>2</sup> Politische Gemeinden und Schulgemeinden:
 
-273
-54
-131
-113
-55
-97
-118
-33
-79
-17
-58
-6
-33
-7
+| Politische Gemeinden und Schulgemeinden | Stimmberechtigte | Quorum 1/20 |
+|---|---|---|
+| Stans | 5'902 | 296 |
+| Ennetmoos | 1'638 | 82 |
+| Dallenwil | 1'393 | 70 |
+| Stansstad | 3'293 | 165 |
+| Oberdorf | 2'316 | 116 |
+| Buochs | 3'761 | 189 |
+| Ennetbürgen | 3'454 | 173 |
+| Wolfenschiessen | 1'511 | 76 |
+| Beckenried | 2'666 | 134 |
+| Hergiswil | 3'967 | 199 |
+| Emmetten | 1'059 | 53 |
 
-b)
+<sup>3</sup> Römisch-katholische Kirch- und Kapellgemeinden:
 
-3’252
+| Römisch-katholische Kirch- und Kapellgemeinden | Stimmberechtigte | Quorum 1/20 |
+|---|---|---|
+| Stans-Oberdorf | 5'333 | 267 |
+| Dallenwil | 1'070 | 54 |
+| Buochs | 2'578 | 129 |
+| Ennetbürgen | 2'248 | 113 |
+| Wolfenschiessen | 1'115 | 56 |
+| Beckenried | 1'901 | 96 |
+| Hergiswil | 2'332 | 117 |
+| Emmetten | 655 | 33 |
+| Stansstad | 1'541 | 78 |
+| Obbürgen | 324 | 17 |
+| Ennetmoos | 1'159 | 58 |
+| Kehrsiten | 103 | 6 |
+| Büren / Niederrickenbach | 630 | 32 |
+| Oberrickenbach | 128 | 7 |
 
-163
+<sup>4</sup> Evangelisch-reformierte Kirchgemeinden:
 
-evangelisch-reformierte Kirchgemeinden
+| Evangelisch-reformierte Kirchgemeinden | Stimmberechtigte | Quorum 1/20 |
+|---|---|---|
+| Evangelisch-reformierte Kirchgemeinden | 3'218 | 161 |
 
-2.
-Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens geltende Quorum.
-3.
-Dieser Beschluss tritt sofort in Kraft.
-______________________
-1
-2
+###### Ziff. 2
 
-2
+<sup>1</sup> Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens geltende Quorum.
 
-A 2020, 10
-NG 171.1
+###### Ziff. 3
+
+<sup>1</sup> Dieser Beschluss tritt sofort in Kraft.
+
+A 2020, 2513
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 15.12.2020 | 15.12.2020 | Erlass | Erstfassung | A 2020, 2513 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 15.12.2020 | 15.12.2020 | Erstfassung | A 2020, 2513 |
+
+[^1]: NG 171.1
