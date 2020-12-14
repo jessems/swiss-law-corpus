@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "133.211"
-title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2020"
+title: "Regierungsratsbeschluss über die Festlegung der Quorumszahlen für das Jahr 2021"
 lang: "de"
-version: "2019-12-17"
-source: "https://www.lexfind.ch/tolv/181330/de"
+version: "2020-12-15"
+source: "https://www.lexfind.ch/tolv/209602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32139"
 format: "pdf"
 ---
@@ -12,127 +12,267 @@ format: "pdf"
 133.211
 Regierungsratsbeschluss
 über die Festlegung der Quorumszahlen für das Jahr
-2020
-vom 17. Dezember 20191
+2021
+vom 15. Dezember 2020 (Stand 15. Dezember 2020)
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung und
-in Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG)2,
-s te l lt f es t:
-1.
-In den Gemeinden sind im Jahre 2020 für das Begehren um Einberufung
-einer ausserordentlichen Gemeindeversammlung, für das Begehren um
-Anordnung einer Urnenabstimmung sowie für das Referendum die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten
-Stimmberechtigten erforderlich:
-Politische Gemeinden und Schulgemeinden
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 75 Abs. 2 und Art. 77 Abs. 1 der Kantonsverfassung, in
+Ausführung von Art. 21 des Gesetzes vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 1),
+stellt fest:
+Ziff. 1
+In den Gemeinden sind im Jahre 2021 für das Begehren um Einberufung einer ausserordentlichen Gemeindeversammlung, für das Begehren um Anordnung einer Urnenabstimmung sowie für das Referendum
+die nachstehende Anzahl Unterschriften von in Gemeindeangelegenheiten Stimmberechtigten erforderlich:
+1
+
+2
+
+Politische Gemeinden und Schulgemeinden:
+
+Politische Gemeinden und Schul- Stimmberechtigte Quorum 1/20
+gemeinden
 Stans
+
+5'902
+
+296
+
 Ennetmoos
+
+1'638
+
+82
+
 Dallenwil
+
+1'393
+
+70
+
 Stansstad
+
+3'293
+
+165
+
 Oberdorf
+
+2'316
+
+116
+
 Buochs
+
+3'761
+
+189
+
 Ennetbürgen
+
+3'454
+
+173
+
 Wolfenschiessen
+
+1'511
+
+76
+
 Beckenried
-Hergiswil
-Emmetten
 
-Stand: 15. Januar 2020
+2'666
 
-Stimmberechtigte Quorum 1/20
-5‘959
-298
-1‘601
-81
-1‘377
-69
-3‘261
-164
-2‘342
-118
-3‘739
-187
-3‘404
-171
-1‘477
-74
-2‘652
-133
-3‘943
-198
-1‘024
-52
+134
+
+1)
+
+NG 171.1
+
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 133.211
-Kirchgemeinden
-a)
+Politische Gemeinden und Schul- Stimmberechtigte Quorum 1/20
+gemeinden
+Hergiswil
 
-römisch-katholische Kirch- und Kapellgemeinden
+3'967
+
+199
+
+Emmetten
+
+1'059
+
+53
+
+3
+
+Römisch-katholische Kirch- und Kapellgemeinden:
+
+Römisch-katholische Kirch- und
+Kapellgemeinden
+
+Stimmberechtigte Quorum 1/20
 
 Stans-Oberdorf
+
+5'333
+
+267
+
 Dallenwil
+
+1'070
+
+54
+
 Buochs
+
+2'578
+
+129
+
 Ennetbürgen
+
+2'248
+
+113
+
 Wolfenschiessen
+
+1'115
+
+56
+
 Beckenried
+
+1'901
+
+96
+
 Hergiswil
+
+2'332
+
+117
+
 Emmetten
+
+655
+
+33
+
 Stansstad
+
+1'541
+
+78
+
 Obbürgen
+
+324
+
+17
+
 Ennetmoos
+
+1'159
+
+58
+
 Kehrsiten
+
+103
+
+6
+
 Büren / Niederrickenbach
+
+630
+
+32
+
 Oberrickenbach
 
-5’445
-1’077
-2’619
-2’246
-1’097
-1’926
-2’347
-653
-1’564
-324
-1’153
-104
-648
-132
+128
 
-273
-54
-131
-113
-55
-97
-118
-33
-79
-17
-58
-6
-33
 7
 
-b)
+4
 
-3’252
+Evangelisch-reformierte Kirchgemeinden:
 
-163
+Evangelisch-reformierte Kirchge- Stimmberechtigte Quorum 1/20
+meinden
+Evangelisch-reformierte Kirchgemeinden
 
-evangelisch-reformierte Kirchgemeinden
+3'218
 
-2.
-Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens geltende Quorum.
-3.
-Dieser Beschluss tritt sofort in Kraft.
-______________________
+161
+
+Ziff. 2
+Massgebend ist das zum Zeitpunkt der Einreichung des Begehrens
+geltende Quorum.
 1
-2
 
 2
 
-A 2020, 10
-NG 171.1
+133.211
+Ziff. 3
+1
+
+Dieser Beschluss tritt sofort in Kraft.
+
+3
+
+133.211
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+15.12.2020
+
+15.12.2020
+
+Erlass
+
+Erstfassung
+
+A 2020, 2513
+
+4
+
+133.211
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+15.12.2020
+
+15.12.2020
+
+Erstfassung
+
+A 2020, 2513
+
+5
