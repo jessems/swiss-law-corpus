@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201201/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20201201-de-xml-1.xml"
+version: "2020-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201215/de/xml/fedlex-data-admin-ch-eli-cc-2005-478-20201215-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>zur Reduktion von Risiken beim Umgang <br>mit bestimmten besonders
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
 
-vom 18. Mai 2005 (Stand am 1. Dezember 2020)
+vom 18. Mai 2005 (Stand am 15. Dezember 2020)
 
 Der Schweizerische Bundesrat,
 
@@ -1529,6 +1529,12 @@ Anhang 1.10
 - c. Motorkraftstoffe;
 - d. Mineralölerzeugnisse als Brennstoffe in beweglichen oder ortsfesten Feuerungsanlagen sowie Brennstoffe in geschlossenen Systemen;
 - e. in Anhang XVII Anlage 11 Spalte 1 der Verordnung (EG) Nr. 1907/2006[^71] aufgeführte Stoffe mit den dort in Spalte 2 aufgeführten Anwendungen und etwaigen Befristungen.
+
+<sup>1bis</sup> Das Verbot nach Ziffer 1 Absatz 3 gilt nicht für Thermopapier, das für Spezialanwendungen eingesetzt wird, die zusätzliche technische Spezifikationen erfordern. Dazu gehören insbesondere die folgenden Anwendungen:
+
+- a. Anwendungen im Medizinal- und Laborbereich;
+- b. Selbstklebeetiketten;
+- c. Eintritts- und Fahrkarten mit Zusatzfunktion.
 
 <sup>2</sup> Das BAG passt im Einvernehmen mit dem BAFU sowie dem SECO Absatz 1 Buchstabe e an Änderungen von Anhang XVII Anlage 11 der Verordnung (EG) Nr. 1907/2006 an.
 
@@ -3326,9 +3332,19 @@ Das Nachfüllen von ozonschichtabbauenden Kältemitteln in Geräte oder Anlagen 
 - a. technische, betriebliche und wirtschaftliche Gründe die fristgerechte Einhaltung des Verbots verunmöglichen; und
 - b. die Gesuchstellerin die zum Nachfüllen vorgesehene Menge an Kältemitteln mit regenerierten teilhalogenierten Fluorchlorkohlenwasserstoffen vor dem 1. Januar 2015 erworben hat.
 
-### 3.3[^151] Nachfüllen von in der Luft stabilen Kältemitteln
+### 3.3 Nachfüllen von in der Luft stabilen Kältemitteln
+
+#### 3.3.1 Verbot
 
 Das Nachfüllen von in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr in Anlagen mit einer Füllmenge von 40 Tonnen CO<sub>2</sub>-Äquivalenten oder mehr ist verboten.
+
+#### 3.3.2[^151] Ausnahmen
+
+Das Verbot nach Ziffer. 3.3.1 gilt nicht für das Nachfüllen:
+
+- a. von regenerierten in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr;
+- b. von nicht regenerierten in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr in Anlagen mit einer Nutzungstemperatur tiefer als –50°C, wenn regenerierte Kältemittel für solche Anlagen auf dem Markt nicht verfügbar sind;
+- c. von nicht regenerierten in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr in Anlagen, die aufgrund einer Ausnahmebewilligung gemäss Ziffer 2.2 Absatz 8 in Verkehr gebracht worden sind, wenn regenerierte Kältemittel auf dem Markt nicht verfügbar sind.
 
 ### 3.4 Dichtigkeitskontrolle
 
@@ -3401,8 +3417,6 @@ Das BAFU erlässt Empfehlungen:
 
 <sup>4</sup> Anlagen und Geräte, für die Ziffer 2.2 Absätze 2–4 und 6 nicht anzuwenden sind, weil wegen einer Änderung des Standes der Technik ein Ersatz besteht, dürfen noch während 6 Monate hergestellt, zu beruflichen oder gewerblichen Zwecken eingeführt sowie während weiterer 6 Monate an Dritte abgegeben werden.
 
-<sup>5</sup> Das Verbot nach Ziffer 3.3 gilt nicht für das Nachfüllen von regenerierten in der Luft stabilen Kältemitteln mit einem Treibhauspotenzial von 2500 oder mehr bis zum 31. Dezember 2029.[^155]
-
 Anhang 2.11
 
 (Art. 3)
@@ -3467,14 +3481,14 @@ Verboten ist die Ausfuhr von:
 - c.
   zu jedem ozonschichtabbauenden Löschmittel, das ausgeführt werden soll:
   - 1. den chemischen Namen nach einer international anerkannten Nomenklatur,
-  - 2. die Zolltarifnummer gemäss den Anhängen des ZTB[^156],
+  - 2. die Zolltarifnummer gemäss den Anhängen des ZTB[^155],
   - 3. den Namen und die Adresse der vorherigen Inhaberin,
   - 4. die vorgesehene Ausfuhrmenge in Kilogramm,
   - 5. die Bestätigung nach Absatz 3 Buchstabe b.
 
 <sup>3</sup> Eine Ausfuhrbewilligung wird erteilt, wenn:
 
-- a. die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987[^157] über Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990[^158], 25. November 1992[^159], 17. September 1997[^160] und 3. Dezember 1999[^161] (Montrealer Protokoll) halten; und
+- a. die Ausfuhr in Staaten erfolgt, die sich an die von der Schweiz genehmigten Bestimmungen des Montrealer Protokolls vom 16. September 1987[^156] über Stoffe, die zu einem Abbau der Ozonschicht führen, und seiner Änderungen vom 29. Juni 1990[^157], 25. November 1992[^158], 17. September 1997[^159] und 3. Dezember 1999[^160] (Montrealer Protokoll) halten; und
 - b. wenn die Empfängerin der Exporteurin bestätigt hat, dass sie die Löschmittel ausschliesslich für eine in Ziffer 3.2 Absatz 1 genannte Verwendung einsetzt, für die im Empfängerstaat nach dem Stand der Technik der Brandverhütung kein Ersatz verfügbar ist. Die Bestätigung muss Angaben enthalten über Standort, Art und Verwendungszweck der Anlage, in der das Löschmittel eingesetzt werden soll.
 
 <sup>4</sup> Das BAFU kann weitere Angaben über Herkunft und Bestimmung der ozonschichtabbauenden Löschmittel verlangen. Es entscheidet über das vollständige Gesuch innerhalb von zwei Monaten.
@@ -3534,7 +3548,7 @@ Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in de
 
 ## 8 Besondere Kennzeichnung
 
-<sup>1</sup> Herstellerinnen müssen Löschgeräte und -anlagen, die Löschmittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^162] aufgeführt sind, mit folgenden Angaben versehen:
+<sup>1</sup> Herstellerinnen müssen Löschgeräte und -anlagen, die Löschmittel enthalten oder enthalten werden, die in Anhang I der Verordnung (EU) Nr. 517/2014[^161] aufgeführt sind, mit folgenden Angaben versehen:
 
 - a. Aufschrift: «Enthält fluorierte Treibhausgase»;
 - b. die abgekürzten chemischen Bezeichnungen der fluorierten Treibhausgase, die enthalten sind oder sein werden, wobei die für den Anwendungsbereich anerkannte Industrienomenklatur verwendet wird;
@@ -3544,7 +3558,7 @@ Die Inhaberinnen von Geräten, die mehr als 8 kg ozonschichtabbauende oder in de
 
 ## 9 Übergangsbestimmung
 
-Für Löschgeräte und -anlagen, die in der Luft stabile Löschmittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^163] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010[^164] zulässig.
+Für Löschgeräte und -anlagen, die in der Luft stabile Löschmittel enthalten oder enthalten werden, die in Anhang A des Protokolls von Kyoto vom 11. Dezember 1997[^162] zum Rahmenübereinkommen der Vereinten Nationen über Klimaänderungen (Kyoto-Protokoll) aufgeführt sind, ist bis zum 31. Mai 2020 auch eine Kennzeichnung nach Ziffer 8 zur ChemRRV in der Fassung vom 10. Dezember 2010[^163] zulässig.
 
 Anhang 2.12
 
@@ -3577,7 +3591,7 @@ Anhang 2.12
 
 - a. Vinylchlorid enthalten; oder
 - b.
-  Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG[^165] oder Anhang III der Verordnung (EG) Nr. 1272/2008[^166] wie folgt gekennzeichnet werden müssen:
+  Basen oder Säuren in flüssiger Phase oder Lösungsmittel enthalten und gemäss Anlage III der Richtlinie 67/548/EWG[^164] oder Anhang III der Verordnung (EG) Nr. 1272/2008[^165] wie folgt gekennzeichnet werden müssen:
   - 1. R23, R26, oder
   - 2. H330, H331.
 
@@ -3604,7 +3618,7 @@ Anhang 2.12
 - a. nach dem Stand der Technik ein Ersatz für die in der Luft stabilen Stoffe oder für die solche Stoffe enthaltenden Zubereitungen und Gegenstände fehlt; und;
 - b. die Menge und das Treibhauspotential der eingesetzten in der Luft stabilen Stoffe nicht grösser sind, als nach dem Stand der Technik für den angestrebten Zweck nötig ist.
 
-<sup>3</sup> Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt nicht für Aerosolpackungen, die in Artikel 8 Absatz 1*a* der Richtlinie 75/324/<br>EWG[^167] genannt sind und die den dort aufgeführten Anforderungen entsprechen.
+<sup>3</sup> Das Verbot der Abgabe an die breite Öffentlichkeit nach Ziffer 2 Absatz 3 gilt nicht für Aerosolpackungen, die in Artikel 8 Absatz 1*a* der Richtlinie 75/324/<br>EWG[^166] genannt sind und die den dort aufgeführten Anforderungen entsprechen.
 
 ## 4 Besondere Kennzeichnung
 
@@ -3637,7 +3651,7 @@ Brennstoffzusätze sind Stoffe oder Zubereitungen, die den Brennstoffen, namentl
 
 ## 3 Beigabe zu Brennstoffen
 
-Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^168].
+Für die Beigabe von Brennstoffzusätzen zu Brennstoffen gelten die Anforderungen nach Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^167].
 
 Anhang 2.14
 
@@ -3665,7 +3679,7 @@ Anhang 2.14
 
 ## 3 Überwachung
 
-<sup>1</sup> Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001[^169] über elektrische Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige Kondensatoren mit mehr als 1 kg Gesamtgewicht verwendet werden.
+<sup>1</sup> Die in Artikel 26 Absatz 1 der Verordnung vom 7. November 2001[^168] über elektrische Niederspannungsinstallationen bezeichneten Kontrollorgane überprüfen im Rahmen der ihnen zugewiesenen Vollzugsaufgaben auch, ob schadstoffhaltige Kondensatoren mit mehr als 1 kg Gesamtgewicht verwendet werden.
 
 <sup>2</sup> Haben die Kontrollorgane den Verdacht oder stellen sie fest, dass solche Kondensatoren verwendet werden, so informieren sie den Eigentümer der Installation und die Behörde des Kantons, auf dessen Gebiet sich die Installation befindet.
 
@@ -3696,7 +3710,7 @@ Anhang 2.15
 
 <sup>5</sup> Als Industriebatterien gelten Batterien, die ausschliesslich für industrielle oder gewerbliche Zwecke oder für den Antrieb von Elektrofahrzeugen jeder Art bestimmt sind sowie andere Batterien, die nicht als Gerätebatterien oder als Fahrzeugbatterien gelten.
 
-<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Buchstabe a der Richtlinie 2002/96/EG[^170], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
+<sup>6</sup> Als Geräte gelten elektrische und elektronische Geräte im Sinne des Artikels 3 Buchstabe a der Richtlinie 2002/96/EG[^169], die vollständig oder teilweise mit Batterien betrieben werden oder betrieben werden können.
 
 ## 2 Verbote
 
@@ -3720,11 +3734,11 @@ Anhang 2.15
 
 <sup>1</sup> Herstellerinnen von Batterien und von Fahrzeugen oder Geräten, die Batterien enthalten, müssen sicherstellen, dass auf den Batterien ein Hinweis zum Entsorgungsweg über eine getrennte Sammlung sichtbar, gut lesbar und dauerhaft angebracht ist. Auf Batterien, die mehr als 5 mg Quecksilber, mehr als 20 mg Cadmium oder mehr als 40 mg Blei pro kg enthalten, muss zusätzlich das chemische Zeichen Hg, Cd oder Pb für das betreffende Metall angegeben sein.
 
-<sup>2</sup> Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Artikel 21 der Richtlinie 2006/66/EG[^171].
+<sup>2</sup> Wie die Angaben nach Absatz 1 gemacht werden müssen, richtet sich nach Artikel 21 der Richtlinie 2006/66/EG[^170].
 
 <sup>3</sup> Herstellerinnen von Fahrzeugbatterien und von wiederaufladbaren Gerätebatterien sowie von Fahrzeugen und Geräten, die solche Batterien enthalten, müssen sicherstellen, dass auf den Fahrzeug- und Gerätebatterien deren Kapazität sichtbar, gut lesbar und dauerhaft angegeben ist.
 
-<sup>4</sup> Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010[^172] aufgeführten wiederaufladbaren Gerätebatterien.
+<sup>4</sup> Absatz 3 gilt nicht für die in Anhang I der Verordnung (EU) Nr. 1103/2010[^171] aufgeführten wiederaufladbaren Gerätebatterien.
 
 <sup>5</sup> Die Bestimmung der Kapazität nach Absatz 3 und die Gestaltung des Kennzeichens zur Angabe der Kapazität richten sich nach den Artikeln 2–4 der Verordnung (EU) Nr. 1103/2010.
 
@@ -3742,7 +3756,7 @@ Anhang 2.15
 
 ### 5.1 Rückgabepflicht
 
-Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni 2005[^173] über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
+Verbraucherinnen müssen Batterien zur Entsorgung einer rücknahmepflichtigen Händlerin oder Herstellerin oder einer für Batterien vorgesehenen Sammlung oder Sammelstelle übergeben. Fahrzeugbatterien dürfen auch an Entsorgungsunternehmen, die aufgrund einer Bewilligung nach Artikel 10 der Verordnung vom 22. Juni 2005[^172] über den Verkehr mit Abfällen zur Entgegennahme von Batterien berechtigt sind, übergeben werden, sofern diese Entsorgungsunternehmen der Annahme zustimmen.
 
 ### 5.2 Rücknahmepflicht
 
@@ -3887,7 +3901,7 @@ Die Verbote nach Ziffer 1.1 gelten nicht für das Inverkehrbringen zum Zwecke de
 
 <sup>1</sup> Zement und zementhaltige Zubereitungen, die einen auf die Trockenmasse des Zements bezogenen Massengehalt von mehr als 0,0002 Prozent an löslichem Chrom(VI) enthalten, müssen mit folgender Aufschrift versehen sein: «Enthält Chrom(VI). Kann allergische Reaktionen hervorrufen.».
 
-<sup>2</sup> Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008[^174] oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG[^175] als sensibilisierend eingestuft und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43 gemäss Anlage III der Richtlinie 67/548/EWG[^176] zu kennzeichnen sind.
+<sup>2</sup> Absatz 1 gilt nicht für Zement und zementhaltige Zubereitungen, die nach den Kriterien in Anhang I der Verordnung (EG) Nr. 1272/2008[^173] oder nach den Kriterien in Anhang II Teil A der Richtlinie 1999/45/EG[^174] als sensibilisierend eingestuft und mit H317 gemäss Anhang III der Verordnung (EG) Nr. 1272/2008 oder mit R43 gemäss Anlage III der Richtlinie 67/548/EWG[^175] zu kennzeichnen sind.
 
 <sup>3</sup> Bei Zementen und zementhaltigen Zubereitungen, die Reduktionsmittel enthalten, ist auf der Verpackung anzugeben:
 
@@ -3983,7 +3997,7 @@ Die Verbote nach Ziffer 3<sup>bis</sup>.2 gelten nicht für Hartlote, die in Ver
 
 <sup>2</sup> Für das Inverkehrbringen von Verpackungen, mit Anstrichfarben und Lacken behandelten Gegenständen, Holzwerkstoffen sowie Elektro- und Elektronikgeräten, die Blei oder Bleiverbindungen enthalten, gelten Ziffer 4 sowie die Anhänge 2.8, 2.17 und 2.18.
 
-### 3<sup>ter</sup>.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^177] (LGV)
+### 3<sup>ter</sup>.3 Verhältnis zur Lebensmittel- und Gebrauchsgegenständeverordnung vom 16. Dezember 2016[^176] (LGV)
 
 Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgegenständen, Spielzeugen, Schmuckwaren und Kerzendochten, die zur Abgabe an die breite Öffentlichkeit bestimmt sind und die oder deren zugängliche Teile unter normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen von Kindern in den Mund genommen werden können, gilt die LGV.
 
@@ -3991,7 +4005,7 @@ Für das Inverkehrbringen von Blei oder Bleiverbindungen enthaltenden Bedarfsgeg
 
 <sup>1</sup> Vom Verbot nach Ziffer 3<sup>ter</sup>.2 ausgenommen sind:
 
-- a. Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/ EWG[^178];
+- a. Kristallglas gemäss Anhang I (Kristallglasarten 1, 2, 3 und 4) der Richtlinie 69/493/ EWG[^177];
 - b. nichtsynthetische oder rekonstituierte Edel- und Schmucksteine (Zolltarif-Nummer 7103), sofern sie nicht mit Blei oder Bleiverbindungen oder Zubereitungen, die diese Stoffe enthalten, behandelt wurden;
 - c. Email, definiert als verglasbare Gemische aus dem Schmelzen, Verglasen oder Sintern von Mineralien bei Temperaturen von mindestens 500 °C;
 - d. Schlüssel und Schlösser einschliesslich Vorhängeschlösser;
@@ -4032,13 +4046,13 @@ Verpackungen oder Verpackungsbestandteile dürfen durch eine Herstellerin nicht 
   - 3. die Zugabe von anderen als in Ziffer 2 dieses Buchstabens genannten Stoffen sich auf das technisch notwendige Mindestmass, höchstens jedoch auf einen Massengehalt von 20 % beschränkt, und
   - 4. während des Recyclings Schwermetalle nicht bewusst zugegeben worden sind.
 
-<sup>2</sup> Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994[^179] über Verpackungen und Verpackungsabfälle gestützten Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
+<sup>2</sup> Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Ausnahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates vom 20. Dezember 1994[^178] über Verpackungen und Verpackungsabfälle gestützten Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
 ## 5 Schwermetalle in Fahrzeugen
 
 ### 5.1 Begriffe
 
-Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 2000/53/EG[^180], die unter die Klassen M<sub>1</sub> oder N<sub>1</sub> von Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^181] fallen.
+Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 2000/53/EG[^179], die unter die Klassen M<sub>1</sub> oder N<sub>1</sub> von Anhang II Teil A Ziffer 1 der Richtlinie 2007/46/EG[^180] fallen.
 
 ### 5.2 Verbote
 
@@ -4050,7 +4064,7 @@ Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 
 
 <sup>1</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für:
 
-- a. in Anhang II der Richtlinie 2000/53/EG[^182] ohne Befristung aufgeführte Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
+- a. in Anhang II der Richtlinie 2000/53/EG[^181] ohne Befristung aufgeführte Fahrzeugwerkstoffe und -bauteile unter den dort genannten Bedingungen;
 - b.
   Ersatzteile für Fahrzeuge, die vor dem 1. August 2006 erstmals in Verkehr gebracht worden sind, mit Ausnahme von:
   - 1. Auswuchtgewichten,
@@ -4061,11 +4075,11 @@ Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie 
 
 ### 5.4 Besondere Kennzeichnung
 
-Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^183] zu kennzeichnen oder auf andere Weise kenntlich zu machen.
+Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^182] zu kennzeichnen oder auf andere Weise kenntlich zu machen.
 
 ### 5.5 Anpassung der Ausnahmen und Kennzeichnung
 
-<sup>1</sup> Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4 und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG[^184] anpassen.
+<sup>1</sup> Das BAFU kann im Einvernehmen mit dem BAG Ziffer 5.3 Absatz 1, Ziffer 5.4 und Ziffer 7 Absatz 2 an die jeweils geltende Fassung von Anhang II der Richtlinie 2000/53/EG[^183] anpassen.
 
 <sup>2</sup> Liegt in Anhang II der Richtlinie 2000/53/EG die Ablauffrist eines originalen Fahrzeugwerkstoffs oder -bauteils vor dem 1. August 2006, so gilt für deren Inverkehrbringen als Ersatzteile die Bestimmung von Ziffer 5.3 Absatz 1 Buchstabe b.
 
@@ -4077,7 +4091,7 @@ Fahrzeugwerkstoffe und -bauteile sind nach Anhang II der Richtlinie 2000/53/EG[^
 
 <sup>1bis</sup> Das Verbot nach Ziffer 3<sup>ter</sup>.2 Absatz 1 gilt nicht für Gegenstände, die vor dem 1. Januar 2019 erstmals in Verkehr gebracht worden sind.
 
-<sup>2</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und <br>-bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG[^185] aufgeführt sind und innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten Bedingungen erstmals in Verkehr gebracht werden.
+<sup>2</sup> Das Verbot nach Ziffer 5.2 Absatz 1 gilt nicht für Fahrzeugwerkstoffe und <br>-bauteile, wenn diese in Anhang II der Richtlinie 2000/53/EG[^184] aufgeführt sind und innerhalb der in diesem Anhang genannten Fristen und unter den dort genannten Bedingungen erstmals in Verkehr gebracht werden.
 
 <sup>3</sup> Das Verbot nach Ziffer 5.2 Absatz 2 gilt nicht für in der Schweiz oder in einem Mitgliedstaat der EU oder EFTA erstmals in Verkehr gebrachte Fahrzeuge, die Werkstoffe oder Bauteile enthalten, die nach Absatz 2 in Verkehr gebracht werden dürfen.
 
@@ -4127,7 +4141,7 @@ Anhang 2.18
 
 ## 1 Begriffe
 
-<sup>1</sup> Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung mit Nummer 2 der Richtlinie 2011/65/EU[^186], wenn sie unter die in Anhang I dieser Richtlinie aufgeführten Kategorien fallen. Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial für militärische Zwecke, sowie die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln gemäss den Definitionen nach Artikel 3 dieser Richtlinie gelten nicht als Elektro- und Elektronikgeräte.
+<sup>1</sup> Elektro- und Elektronikgeräte sind Geräte nach Artikel 3 Nummer 1 in Verbindung mit Nummer 2 der Richtlinie 2011/65/EU[^185], wenn sie unter die in Anhang I dieser Richtlinie aufgeführten Kategorien fallen. Geräte, die für den Schutz der wesentlichen Sicherheitsinteressen der Schweiz erforderlich sind, einschliesslich Waffen, Munition und Kriegsmaterial für militärische Zwecke, sowie die unter Artikel 2 Absatz 4 Buchstaben b bis k der Richtlinie 2011/65/EU aufgeführten Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen, Photovoltaikmodule und Pfeifenorgeln gemäss den Definitionen nach Artikel 3 dieser Richtlinie gelten nicht als Elektro- und Elektronikgeräte.
 
 <sup>2</sup> Kabel sind alle Kabel mit einer Nennspannung von weniger als 250 Volt, die als Verbindungs- oder Verlängerungskabel zum Anschluss von Elektro- oder Elektronikgeräten an eine Steckdose oder zur Verbindung von zwei oder mehr Elektro- oder Elektronikgeräten dienen.
 
@@ -4155,7 +4169,7 @@ Anhang 2.18
 
 ## 2 Verbote
 
-<sup>1</sup> Elektro- und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie 2011/65/EU[^187] aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
+<sup>1</sup> Elektro- und Elektronikgeräte, Kabel und Ersatzteile dürfen nicht in Verkehr gebracht werden, wenn der Massengehalt folgender in Anhang II der Richtlinie 2011/65/EU[^186] aufgelisteten Stoffe die nachstehend aufgeführten Konzentrationshöchstwerte im homogenen Werkstoff übersteigt:
 
 | Nr. | Stoffe | Konzentrationshöchstwerte (Massengehalte) |
 |---|---|---|
@@ -4174,7 +4188,7 @@ Anhang 2.18
 
 ## 3 Ausnahmen
 
-Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU[^188] aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
+Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabel und Ersatzteile, die in den Anhängen III und IV der Richtlinie 2011/65/EU[^187] aufgeführte Stoffe für die dort genannten Verwendungen enthalten.
 
 ## 4 Vorschriften für die Wirtschaftsakteure
 
@@ -4182,11 +4196,11 @@ Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabe
 
 <sup>1</sup> Die Herstellerin, die ein Elektro- oder Elektronikgerät in Verkehr bringt, hat, vorbehältlich der Ziffern 3 und 8, zu gewährleisten, dass dieses gemäss den Anforderungen von Ziffer 2 entworfen und hergestellt wurde.
 
-<sup>2</sup> Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG[^189] durchführen oder sie durchführen lassen.
+<sup>2</sup> Die Herstellerin muss die erforderlichen technischen Unterlagen erstellen; sie muss eine interne Fertigungskontrolle in Übereinstimmung mit dem Modul A in Anhang II des Beschlusses Nr. 768/2008/EG[^188] durchführen oder sie durchführen lassen.
 
 <sup>3</sup> Wurde mit dem in Absatz 2 genannten Verfahren nachgewiesen, dass das Elektro- oder Elektronikgerät den Anforderungen von Ziffer 2 entspricht, so stellt die Herstellerin eine Konformitätserklärung gemäss Absatz 4 aus. Ist nach den Rechtsvorschriften der Schweiz oder der EU die Durchführung eines Konformitätsbewertungsverfahrens erforderlich, bei dem mindestens ebenso strenge Kriterien angewandt werden, so kann die Einhaltung der Anforderungen gemäss Ziffer 2 im Rahmen dieses Verfahrens nachgewiesen werden. Es können einheitliche technische Unterlagen erstellt werden.
 
-<sup>4</sup> Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI der Richtlinie 2011/65/EU[^190] entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
+<sup>4</sup> Die Konformitätserklärung muss in ihrem Aufbau dem Muster nach Anhang VI der Richtlinie 2011/65/EU[^189] entsprechen, hat die in diesem Anhang VI angegebenen Elemente zu enthalten und ist ständig zu aktualisieren. Sie ist in einer schweizerischen Amtssprache oder in englischer Sprache abzufassen.
 
 <sup>5</sup> Die Herstellerin hat zu gewährleisten, dass Verfahren existieren, die sicherstellen, dass bei Serienfertigung die Anforderungen nach diesem Anhang eingehalten werden. Änderungen an der Gestaltung des Geräts oder an seinen Merkmalen sowie Änderungen der harmonisierten Normen oder der technischen Spezifikationen, auf die bei Erklärung der Konformität des Elektro- oder Elektronikgeräts verwiesen wird, sind angemessen zu berücksichtigen.
 
@@ -4252,7 +4266,7 @@ Die Verbote nach Ziffer 2 gelten nicht für Elektro- und Elektronikgeräte, Kabe
 
 <sup>1</sup> Das BAFU passt im Einvernehmen mit dem Bundesamt für Gesundheit (BAG) und dem SECO die Bestimmungen dieses Anhangs wie folgt an:
 
-- a. Ziffer 2 gemäss den Änderungen von Anhang II der Richtlinie 2011/65/<br> EU[^191];
+- a. Ziffer 2 gemäss den Änderungen von Anhang II der Richtlinie 2011/65/<br> EU[^190];
 - b. Ziffer 3 an die jeweils gültige Fassung der Anhänge III und IV der Richtlinie 2011/65/EU.
 
 <sup>2</sup> Das BAFU bezeichnet Titel sowie Fundstelle oder Bezugsquelle der harmonisierten Normen nach Ziffer 5 Absatz 2 Buchstabe b im Bundesblatt.
@@ -4273,7 +4287,7 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 | Überwachungs- und Kontrollinstrumente | 22. Juli 2014 |
 | In-vitro-Diagnostika | 22. Juli 2016 |
 | industrielle Überwachungs- und Kontrollinstrumente, die ausschliesslich für industrielle und gewerbliche Zwecke bestimmt sind | 22. Juli 2017 |
-| sonstige Geräte, die nicht unter den Geltungsbereich der Richtlinie 2002/95/EG[^192] gefallen sind (Art. 4 Abs. 3 der Richtlinie 2011/65/EU[^193]) | 22. Juli 2019 |
+| sonstige Geräte, die nicht unter den Geltungsbereich der Richtlinie 2002/95/EG[^191] gefallen sind (Art. 4 Abs. 3 der Richtlinie 2011/65/EU[^192]) | 22. Juli 2019 |
 
 - b. für die übrigen Elektro- und Elektronikgeräte, die in der Schweiz oder einem Mitgliedsstaat der EU oder der EFTA vor dem 1. Juli 2006 in Verkehr gebracht worden sind.
 
@@ -4447,46 +4461,45 @@ Für Batterien in Elektro- und Elektronikgeräten gilt Anhang 2.15.
 [^148]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juni 2019 angepasst.
 [^149]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006, Fassung gemäss ABl. L 150 vom 20.5.2014, S. 195.
 [^150]: AS 2015 2367
-[^151]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
+[^151]: Gilt bis zum 31. Dez. 2029 (AS 2020 5125).
 [^152]: AS 2005 2917
 [^153]: SR 0.814.011
 [^154]: AS 2011 113
-[^155]: In Kraft seit 1. Jan. 2020 (AS 2019 1495).
-[^156]: SR 632.10
-[^157]: SR 0.814.021
-[^158]: SR 0.814.021.1
-[^159]: SR 0.814.021.2
-[^160]: SR 0.814.021.3
-[^161]: SR 0.814.021.4
-[^162]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006 des Europäischen Parlaments und des Rates, Fassung gemäss ABl L 150 vom 20.5.2014, S. 195.
-[^163]: SR 0.814.011
-[^164]: AS 2011 113
-[^165]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-[^166]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV) genannten Fassung.
-[^167]: Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
-[^168]: SR 814.318.142.1
-[^169]: SR 734.27
-[^170]: Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
-[^171]: Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
-[^172]: Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates – von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren) Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren, ABl. L 313 vom 30.11.2010, S. 3.
-[^173]: SR 814.610
-[^174]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012, S. 3.
-[^175]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
-[^176]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
-[^177]: SR 817.02
-[^178]: Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
-[^179]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
-[^180]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
-[^181]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
-[^182]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2020/363, ABl. L 67 vom 5.3.2020, S. 119.
+[^155]: SR 632.10
+[^156]: SR 0.814.021
+[^157]: SR 0.814.021.1
+[^158]: SR 0.814.021.2
+[^159]: SR 0.814.021.3
+[^160]: SR 0.814.021.4
+[^161]: Verordnung (EU) Nr. 517/2014 des Europäischen Parlaments und des Rates vom 16. April 2014 über fluorierte Treibhausgase und zur Aufhebung der Verordnung (EG) Nr. 842/2006 des Europäischen Parlaments und des Rates, Fassung gemäss ABl L 150 vom 20.5.2014, S. 195.
+[^162]: SR 0.814.011
+[^163]: AS 2011 113
+[^164]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1, zuletzt geändert durch Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
+[^165]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; in der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015 (ChemV) genannten Fassung.
+[^166]: Richtlinie 75/324/EWG des Rates vom 20. Mai 1975 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über Aerosolpackungen, ABl. L 147 vom 9.6.1975, S. 40; zuletzt geändert durch Verordnung (EG) Nr. 219/2009, ABl. L 87 vom 31.3.2009, S. 109.
+[^167]: SR 814.318.142.1
+[^168]: SR 734.27
+[^169]: Richtlinie 2002/96/EG des europäischen Parlaments und des Rates vom 27. Jan. 2003 über Elektro- und Elektronik-Altgeräte, ABl. L 37 vom 13.2.2003, S. 24. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^170]: Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates vom 6. Sept. 2006 über Batterien und Akkumulatoren sowie Altbatterien und Altakkumulatoren und zur Aufhebung der Richtlinie 91/157/EWG, ABl. L 266 vom 26.9.2006, S. 1; zuletzt geändert durch Richtlinie 2008/103/EG, ABl. L 327 vom 5.12.2008, S. 7.
+[^171]: Verordnung (EU) Nr. 1103/2010 der Kommission vom 29. November 2010 zur Festlegung – gemäss der Richtlinie 2006/66/EG des Europäischen Parlaments und des Rates – von Vorschriften für die Angabe der Kapazität auf sekundären (wiederaufladbaren) Gerätebatterien und -akkumulatoren sowie auf Fahrzeugbatterien und -akkumulatoren, ABl. L 313 vom 30.11.2010, S. 3.
+[^172]: SR 814.610
+[^173]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dez. 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom 31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 618/2012, ABl. L 179 vom 11.7.2012, S. 3.
+[^174]: Richtlinie 1999/45/EG des Europäischen Parlaments und des Rates vom 31. Mai 1999 zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten für die Einstufung, Verpackung und Kennzeichnung gefährlicher Zubereitungen, ABl. L 200 vom 30.7.1999, S. 1; zuletzt geändert durch Verordnung (EG) Nr. 1272/2008, ABl. L 353 vom 31.12.2008, S. 1.
+[^175]: Richtlinie 67/548/EWG des Rates vom 27. Juni 1967 zur Angleichung der Rechts- und Verwaltungsvorschriften für die Einstufung, Verpackung und Kennzeichnung gefährlicher Stoffe, ABl. L 196 vom 16.8.1967, S. 1; zuletzt geändert durch die Richtlinie 2009/2/EG, ABl. L 11 vom 16.1.2009, S. 6.
+[^176]: SR 817.02
+[^177]: Richtlinie 69/493/EWG des Rates vom 15. Dezember 1969 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für Kristallglas, ABl. L 326 vom 29.12.1969, S. 36; zuletzt geändert durch Richtlinie 2006/96/EG, ABl. L 363 vom 20.12.2006, S. 81.
+[^178]: ABl. L 365 vom 31.12.1994, S. 10. Die Texte der in diesem Anhang erwähnten Rechtsakte der EU sind unter www.cheminfo.ch abrufbar.
+[^179]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, Fassung gemäss ABl. L 269 vom 21.10.2000, S. 34.
+[^180]: Richtlinie 2007/46/EG des Europäischen Parlaments und des Rates vom 5. September 2007 zur Schaffung eines Rahmens für die Genehmigung von Kraftfahrzeugen und Kraftfahrzeuganhängern sowie von Systemen, Bauteilen und selbstständigen technischen Einheiten für diese Fahrzeuge (Rahmenrichtlinie), ABl. L 263 vom 9.10.2007, S. 1; zuletzt geändert durch Verordnung (EU) 2015/45, ABl. L 9 vom 15.1.2015, S. 1.
+[^181]: Richtlinie 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September 2000 über Altfahrzeuge, ABl. L 269 vom 21.10.2000, S. 34; zuletzt geändert durch Richtlinie (EU) 2020/363, ABl. L 67 vom 5.3.2020, S. 119.
+[^182]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 [^183]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
 [^184]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
-[^185]: Siehe Fussnote zu Ziffer 5.3 Absatz 1.
-[^186]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017, S. 8.
-[^187]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
-[^188]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2020/366, ABl. L 67 vom 5.3.2020, S. 129.
-[^189]: Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
+[^185]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Richtlinie (EU) 2017/2102 des Europäischen Parlaments und des Rates, ABl. L 305 vom 21.11.2017, S. 8.
+[^186]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2015/863, ABl. L 137 vom 4.6.2015, S. 10.
+[^187]: Richtlinie 2011/65/EU des Europäischen Parlaments und des Rates vom 8. Juni 2011 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 174 vom 1.7.2011, S. 88; zuletzt geändert durch Delegierte Richtlinie (EU) 2020/366, ABl. L 67 vom 5.3.2020, S. 129.
+[^188]: Beschluss Nr. 768/2008/EG des Europäischen Parlaments und des Rates vom 9. Juli 2008 über einen gemeinsamen Rechtsrahmen für die Vermarktung von Produkten und zur Aufhebung des Beschlusses 93/465/EWG des Rates, ABl. L 218 vom 13.8.2008, S. 82.
+[^189]: Siehe Fussnote zu Ziffer 1 Absatz 1.
 [^190]: Siehe Fussnote zu Ziffer 1 Absatz 1.
-[^191]: Siehe Fussnote zu Ziffer 1 Absatz 1.
-[^192]: Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
-[^193]: Siehe Fussnote zu Ziffer 1 Absatz 1.
+[^191]: Richtlinie 2002/95/EG des Europäischen Parlaments und des Rates vom 27. Januar 2003 zur Beschränkung der Verwendung bestimmter gefährlicher Stoffe in Elektro- und Elektronikgeräten, ABl. L 37 vom 13.2.2003, S. 19; zuletzt geändert durch Beschluss 2011/534/EU, ABl. L 234 vom 10.9.2011, S. 44; aufgehoben durch Richtlinie 2011/65/EU, ABl. L 174 vom 1.7.2011, S. 88.
+[^192]: Siehe Fussnote zu Ziffer 1 Absatz 1.
