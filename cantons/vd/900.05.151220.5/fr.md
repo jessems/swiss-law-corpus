@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "900.05.151220.5"
 title: "DÉCRET sur les mesures économiques destinées à lutter contre les effets du coronavirus (COVID-19) par un soutien aux entreprises, dans des cas de rigueur"
 lang: "fr"
-version: "2020-12-02"
-source: "https://www.lexfind.ch/tolv/210484/fr"
+version: "2020-12-15"
+source: "https://www.lexfind.ch/tolv/211075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33414"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 02.12.2020 (Actuelle)
-Document généré le : 10.11.2021
+Entrée en vigueur dès le 15.12.2020 (Actuelle)
+Document généré le : 06.12.2021
 
 DÉCRET
 900.05.151220.5
@@ -57,31 +57,30 @@ perdu ») ou de cautionnements de crédits bancaires.
 
 Art. 2
 
-Moyens financiers
+Moyens financiers 1
 
-1 Un montant maximum de 42 millions de francs est alloué aux mesures d'aide prévues par le présent
+1 Des montants de 72 millions de francs pour l'année 2020 et de 86 millions de francs pour l'année
 
-décret.
+2021 sont alloués pour financer la part cantonale aux mesures d'aides prévues par l'ordonnance
+fédérale concernant les mesures pour les cas de rigueur destinées aux entreprises en lien avec
+l'épidémie de COVID-19 et le présent décret.
 
-2 Le Conseil d'Etat est compétent pour porter ce montant à un maximum de 50 millions de francs, si
+2 Le Conseil d'Etat est compétent, avec l'approbation de la Commission des finances, pour augmenter
 
-l'entier des moyens prévus pour l'aide aux établissements contraints à la fermeture au cours de la
-deuxième vague de coronavirus selon l'arrêté du 25 novembre 2020[E] n'est pas utilisé.
+l'enveloppe financière correspondant à la part cantonale aux mesures d'aides pour les cas de rigueur
+au-delà des montants prévus à l'alinéa 1.
+2bis Un contrat de droit public est conclu avec la Confédération pour le financement fédéral des
 
-3 En cas de délégation du traitement des demandes d'aide à un tiers mandaté par l'Etat, les frais sont
+mesures fondées sur l'ordonnance COVID-19 et les montants mis à disposition par la Confédération
+financeront les mesures prévues par le présent décret.
+3 En cas de délégation du traitement des demandes d'aides à un tiers mandaté par l'Etat, le Conseil
 
-couverts par les montants prévus aux alinéas 1 et 2.
+d'Etat est compétent, avec l'approbation de la Commission des finances, pour adopter un crédit
+spécifique, destiné à payer les prestations du mandataire.
+4 En cas d'adaptation du dispositif par le Conseil d'Etat, selon l'article 19, et dans la mesure où
 
-4 Les montants prévus aux alinéas 1 et 2 seront augmentés des montants fondés sur ordonnance sur
-
-les cas de rigueur COVID-19[A], sous réserve de l'approbation du présent décret par le SECO.
-
-[A] Ordonnance du 25.11.2020 concernant les mesures pour les cas de rigueur destinées aux
-
-entreprises en lien avec l’épidémie de COVID-19 (RS 951.262)
-[E] Arrêté du 25.11.2020 sur l'aide aux établissements contraints à la fermeture au cours de la
-
-deuxième vague de coronavirus (COVID-19) (BLV 900.05.251120.1)
+l'adaptation n'est pas financée par les alinéas 1 et 2, le Conseil d'Etat est compétent, avec l'approbation
+de la Commission des finances, pour adopter un crédit spécifique.
 
 Art. 3
 
@@ -119,6 +118,12 @@ décret.
 
 valeur des biens vendus et des services fournis durant l'année civile concernée.
 
+1
+
+Modifié par le décret du 24.08.2021 entré en vigueur le 15.12.2020
+
+2
+
 Section II
 Art. 5
 
@@ -126,8 +131,6 @@ Conditions d'éligibilité
 Date de création, siège et chiffre d'affaires de référence
 
 1 L'entreprise doit remplir les conditions suivantes et en attester :
-
-2
 
 a.
 
@@ -200,6 +203,8 @@ elle est à jour s'agissant de sa situation fiscale au 15 mars 2020, notamment s
 des délais de dépôt de ses déclarations fiscales, du respect de ses plans de paiements, du paiement
 de ses impôts et des retenues de l'impôt à la source de ses employés.
 
+3
+
 Art. 7
 
 Restriction quant à l'utilisation de l'aide cas de rigueur
@@ -208,17 +213,15 @@ Restriction quant à l'utilisation de l'aide cas de rigueur
 
 a.
 
+b.
+
 elle ne distribuera aucun dividende ou tantième, ne remboursera pas d'apports de capital et
 n'octroiera pas de prêts à ses propriétaires :
 1.
 
 pendant toute la durée du cautionnement ou de la garantie ;
 
-3
-
 2.
-
-b.
 
 pendant les 5 années suivant l'obtention d'une contribution non remboursable ou jusqu'à la
 restitution volontaire de cette contribution au canton.
@@ -281,6 +284,9 @@ dans la limite des plafonds fixés à l'article 11.
 
 sens de l'article 5, des charges d'exploitation au sens de l'article 10, et des aides COVID-19 au sens de
 l'article 8, alinéa 2, lettre d :
+
+4
+
 a.
 
 les entreprises dont le chiffre d'affaires de référence se situe entre 100'000 francs et 500'000 francs
@@ -295,8 +301,6 @@ allouer un soutien financier correspondant à la prise en charge partielle des c
 l'entreprise reconnues selon l'article 10, à hauteur d'un pourcentage équivalent à la perte de chiffre
 d'affaires 2020 ; le soutien peut prendre la forme d'une aide à fonds perdu, d'un cautionnement ou
 des deux à la fois.
-
-4
 
 4 Le montant calculé selon les dispositions de l'article 9, alinéa 3, lettres a et b prend en considération
 
@@ -358,6 +362,8 @@ Période de couverture
 
 2020 au 31 mars 2021.
 
+5
+
 Section IV
 Art. 13
 
@@ -369,8 +375,6 @@ Demande
 auprès du Service de la promotion de l'économie et de l'innovation (ci-après: "le Service")[F] au moyen
 du formulaire en ligne dédié.
 2 Elle annexe à sa demande :
-
-5
 
 a.
 
@@ -433,6 +437,8 @@ Délai de dépôt des demandes
 
 1 Les demandes d'aides pour cas de rigueur peuvent être déposées jusqu'au 30 juin 2021.
 
+6
+
 Art. 15
 
 Compétences décisionnelles
@@ -452,8 +458,6 @@ Voies de droit
 1 Les décisions rendues sur la base du présent décret peuvent faire l'objet d'une réclamation dans les
 
 30 jours dès leur notification.
-
-6
 
 2 La réclamation doit être écrite, brièvement motivée et adressée à l'autorité qui a statué, laquelle rend
 
@@ -492,40 +496,36 @@ bénéficiaires, car ils influencent notamment la détermination du résultat im
 données du Service sur les aides octroyées peuvent en outre être requises par l'Administration
 cantonale des impôts.
 
+7
+
 Section V
 Art. 19
 
 Dispositions finales
-Délégation du pouvoir d'adaptation du décret
+Délégation du pouvoir d'adaptation du décret 1
 
 1 Le Conseil d'Etat peut adapter le présent dispositif afin de tenir compte d'une éventuelle modification
 
-de la loi Covid-19[I] et/ou de l'ordonnance fédérale sur les cas de rigueur[A].
+de la loi COVID ou de l'ordonnance COVID-19. Il est en particulier compétent, avec l'approbation de la
+Commission de finances, pour augmenter l'enveloppe financière cantonale dédiée aux cas de rigueur
+aux conditions de l'article 2.
 
 2 A l'exception des articles 1, 2, 3 et 20 du présent décret, le Conseil d'Etat est compétent pour pouvoir
 
 adapter, si nécessaire, le dispositif d'aide, afin, notamment, de réduire les effets de seuil découlant du
 droit fédéral.
-[A] Ordonnance du 25.11.2020 concernant les mesures pour les cas de rigueur destinées aux
-
-entreprises en lien avec l’épidémie de COVID-19 (RS 951.262)
-[I] Loi fédérale du 25.09.2020 sur les bases légales des ordonnances du Conseil fédéral visant à
-
-surmonter l’épidémie de COVID-19 (RS 818.102)
 
 Art. 20
 
-Durée de validité
+Durée de validité 1
 
-1 Le présent décret entre en vigueur le 2 décembre 2020 et échoit le 30 juin 2021, sous réserve des
+1 Le Département est chargé de l'exécution du présent décret qui entre en vigueur le 15 décembre 2020
 
-alinéas 2 et 3.
+et échoit le 31 décembre 2021, sous réserve des alinéas 2 et 3.
 
-7
+2 Les demandes d'aide pendantes au 31 décembre 2021 restent soumises aux dispositions du présent
 
-2 Les demandes d'aide pendantes au 30 juin 2021 restent soumises aux dispositions du présent décret
-
-jusqu'à l'issue de la procédure.
+décret jusqu'à l'issue de la procédure.
 
 3 Les articles 17 et 18 restent applicables tant que le droit de l'Etat de réclamer le remboursement de
 
@@ -538,5 +538,9 @@ Art. 21
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et la mettra en vigueur, par voie d'arrêté,
 conformément à l'article 20, alinéa 1 ci-dessus.
+
+1
+
+Modifié par le décret du 24.08.2021 entré en vigueur le 15.12.2020
 
 8
