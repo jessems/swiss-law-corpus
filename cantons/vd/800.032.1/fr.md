@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "800.032.1"
 title: "ARRÊTÉ fixant les émoluments prévus par le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques lourds"
 lang: "fr"
-version: "2015-12-15"
-source: "https://www.lexfind.ch/tolv/183772/fr"
+version: "2020-12-15"
+source: "https://www.lexfind.ch/tolv/200726/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24340"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 15.12.2015 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 15.12.2020 (Actuelle)
+Document généré le : 26.03.2021
 
 ARRÊTÉ
 800.032.1
@@ -23,7 +23,6 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 vu le décret du 29 septembre 2015 sur la régulation des équipements médico-techniques
 lourds
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 Art. 1
 
@@ -47,10 +46,14 @@ d'autorisation.
 
 Art. 3
 
-Mise en vigueur
+Mise en vigueur 1
 
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent arrêté qui entre
 
-en vigueur le 15 décembre 2015 pour une durée de cinq ans.
+en vigueur le 15 décembre 2015 pour une durée de dix ans.
+
+1
+
+Modifié par le arrêté du 17.03.2021 entré en vigueur le 15.12.2020
 
 1
