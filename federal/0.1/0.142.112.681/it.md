@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2002-243-20190101-it-xml-2.xml"
+version: "2020-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2002-243-20201215-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ RU **2002** 1529; FF **1999** 5092
 
 Testo originale
 
-Accordo<br>tra la Confederazione Svizzera, da una parte,<br>e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone
+Accordo <br>tra la Confederazione Svizzera, da una parte, <br>e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone
 
-Concluso il 21 giugno 1999<br>Approvato dall’Assemblea federale l’8 ottobre 1999[^1]<br>Ratificato con strumenti depositati il 16 ottobre 2000<br>Entrato in vigore il 1° giugno 2002
+Concluso il 21 giugno 1999 <br>Approvato dall’Assemblea federale l’8 ottobre 1999[^1] <br>Ratificato con strumenti depositati il 16 ottobre 2000 <br>Entrato in vigore il 1° giugno 2002
 
-(Stato 1° gennaio 2019)
+(Stato 15 dicembre 2020)
 
 La Confederazione svizzera
 
@@ -843,9 +843,15 @@ Allegato II
 
 ###### Art. 3
 
-<sup>1.</sup> Disposizioni speciali relative agli accordi transitori riguardanti l’assicurazione contro la disoccupazione per i cittadini di taluni Stati membri dell’Unione europea in possesso di un titolo di soggiorno svizzero di durata inferiore a un anno, agli assegni svizzeri per i grandi invalidi e alle prestazioni previste dal regime di previdenza professionale riguardanti le pensioni di vecchiaia, per i superstiti e d’invalidità figurano nel protocollo annesso al presente allegato.
+<sup>1.</sup> Disposizioni speciali relative agli accordi transitori riguardanti l’assicurazione contro la disoccupazione per i cittadini di taluni Stati membri dell’Unione europea in possesso di un titolo di soggiorno svizzero di durata inferiore a un anno, agli assegni svizzeri per i grandi invalidi e alle prestazioni previste dal regime di previdenza professionale riguardanti le pensioni di vecchiaia, per i superstiti e d’invalidità figurano nel protocollo I annesso al presente allegato.
 
-<sup>2.</sup> Il protocollo costituisce parte integrante del presente allegato.
+<sup>2.</sup> Il protocollo I costituisce parte integrante del presente allegato.
+
+###### Art. 4
+
+<sup>1.</sup> Le disposizioni relative alla tutela dei diritti acquisiti dai privati ai sensi del presente Accordo a seguito del recesso del Regno Unito dall’Unione europea sono stabilite nel protocollo II del presente allegato.
+
+<sup>2.</sup> Il protocollo II costituisce parte integrante del presente allegato.
 
 ## Sezione A Atti giuridici cui si fa riferimento
 
@@ -1010,7 +1016,7 @@ all’allegato 1 è aggiunto il testo seguente:
 - 2. Raccomandazione U2 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 12 giugno 2009[^105], riguardante l’applicazione dell’articolo 64, paragrafo 1, lettera a), del regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio a persone disoccupate che accompagnano il coniuge o il partner che esercita un’attività professionale o commerciale in uno Stato membro diverso dallo Stato competente.
 - 3. Raccomandazione S1 della Commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale, del 15 marzo 2012, concernente gli aspetti finanziari delle donazioni transfrontaliere di organi da viventi[^106].
 
-## Protocollo <br>dell’allegato II dell’accordo
+## Protocollo I<br>dell’allegato II dell’accordo
 
 ### I. Assicurazione contro la disoccupazione
 
@@ -1033,6 +1039,86 @@ Gli assegni per grandi invalidi previsti dalla legge federale del 19 giugno 1959
 ### III. Previdenza professionale per la vecchiaia, i superstiti e l’invalidità
 
 Fatto salvo l’articolo 10, paragrafo 2 del regolamento (CEE) n. 1408/71, la prestazione di uscita prevista dalla legge federale del 17 dicembre 1993 sul libero passaggio nella previdenza professionale per la vecchiaia, i superstiti e l’invalidità è versata a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitivamente la Svizzera e che non sarà più soggetto alla legislazione svizzera in forza del titolo II del regolamento, a condizione che detta persona lasci la Svizzera entro cinque anni dall’entrata in vigore del presente accordo.
+
+## Protocollo II<br>dell’allegato II dell’Accordo sulla libera circolazione delle persone
+
+Considerando che l’articolo 33 dell’Accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica[^109] («Accordo di recesso») stabilisce che la parte seconda, titolo III, dell’Accordo di recesso si applica ai cittadini dell’Islanda, del Principato del Liechtenstein, del Regno di Norvegia e della Confederazione Svizzera a condizione che tali Paesi abbiano concluso e applichino accordi corrispondenti con il Regno Unito di Gran Bretagna e Irlanda del Nord applicabili ai cittadini dell’Unione, nonché accordi corrispondenti con l’Unione europea applicabili ai cittadini del Regno Unito;
+
+considerando che l’articolo 26*b* dell’Accordo tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone[^110] stabilisce che le disposizioni della parte III di tale Accordo si applicano ai cittadini dell’Unione a condizione che l’Unione abbia concluso e applichi accordi corrispondenti con il Regno Unito di Gran Bretagna e Irlanda del Nord applicabili ai cittadini svizzeri, nonché accordi corrispondenti con la Svizzera applicabili ai cittadini del Regno Unito;
+
+riconoscendo che occorre fornire una tutela reciproca dei diritti di sicurezza sociale ai cittadini del Regno Unito, nonché ai loro familiari e superstiti che, alla fine del periodo di transizione, si trovano o si sono trovati in una situazione transfrontaliera che coinvolge, nel contempo, una o più parti contraenti dell’Accordo sulla libera circolazione delle persone e il Regno Unito di Gran Bretagna e Irlanda del Nord,
+
+###### Art. 1 Definizioni e riferimenti
+
+<sup>1.</sup>
+
+Ai fini del presente protocollo si applicano le seguenti definizioni:
+
+- a) per «Accordo di recesso» si intende l’Accordo sul recesso del Regno Unito di Gran Bretagna e Irlanda del Nord dall’Unione europea e dalla Comunità europea dell’energia atomica;
+- b) per «Accordo sui diritti dei cittadini» si intende l’Accordo tra il Regno Unito di Gran Bretagna e Irlanda del Nord e la Confederazione Svizzera sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone;
+- c) per «Stati interessati» si intendono gli Stati membri dell’Unione e la Svizzera;
+- d) per «periodo di transizione» si intende il periodo di transizione di cui all’articolo 126 dell’Accordo di recesso;
+- e) le definizioni di cui all’articolo 1 del regolamento (CE) n. 883/2004[^111] e all’articolo 1 del regolamento (CE) n. 987/2009[^112].
+
+<sup>2.</sup> Ai fini del presente protocollo tutti i riferimenti agli Stati membri e alle autorità competenti degli Stati membri contenuti nelle disposizioni del diritto dell’Unione rese applicabili dal presente protocollo si intendono fatti anche al Regno Unito e alle sue autorità competenti.
+
+###### Art. 2 Ambito d’applicazione ratione personae
+
+<sup>1.</sup>
+
+Il presente protocollo si applica alle persone seguenti:
+
+- a) cittadini del Regno Unito che sono soggetti alla legislazione di uno degli Stati interessati alla fine del periodo di transizione, nonché loro familiari e superstiti;
+- b) cittadini del Regno Unito che risiedono in uno degli Stati interessati e sono soggetti alla legislazione del Regno Unito alla fine del periodo di transizione, nonché loro familiari e superstiti;
+- c) persone che non rientrano nella lettera a) o b), ma sono cittadini del Regno Unito che esercitano un’attività subordinata o autonoma in uno o più Stati interessati alla fine del periodo di transizione e che, a norma del titolo II del regolamento (CE) n. 883/2004, sono soggetti alla legislazione del Regno Unito, nonché loro familiari e superstiti;
+- d) apolidi e rifugiati residenti in uno degli Stati interessati o nel Regno Unito che si trovano in una delle situazioni di cui alle lettere da a) a c), nonché loro familiari e superstiti.
+
+<sup>2.</sup> Il presente protocollo si applica alle persone di cui al paragrafo 1 fintantoché queste continuano a trovarsi senza interruzione in una delle situazioni di cui a tale paragrafo, laddove siano coinvolti uno degli Stati interessati e il Regno Unito nel contempo.
+
+<sup>3.</sup> Il presente protocollo si applica altresì ai cittadini del Regno Unito che non rientrano o non rientrano più nel disposto del paragrafo 1 del presente articolo ma che rientrano nell’articolo 10 dell’Accordo di recesso o nell’articolo 10 dell’Accordo sui diritti dei cittadini, nonché ai loro familiari e superstiti.
+
+<sup>4.</sup> Il presente protocollo si applica alle persone di cui al paragrafo 3 fintantoché queste mantengono il diritto di soggiornare in uno degli Stati interessati ai sensi dell’articolo 13 dell’Accordo di recesso o dell’articolo 12 dell’Accordo sui diritti dei cittadini o il diritto di lavorare nello Stato sede di lavoro ai sensi dell’articolo 24 o 25 dell’Accordo di recesso o dell’articolo 20 dell’Accordo sui diritti dei cittadini.
+
+<sup>5.</sup> Il presente protocollo si applica ai familiari e superstiti quando il presente articolo fa riferimento a dette persone purché queste derivino diritti e obblighi da tale loro situazione a norma del regolamento (CE) n. 883/2004.
+
+###### Art. 3 Norme di coordinamento in materia di sicurezza sociale
+
+<sup>1.</sup> Alle persone contemplate dal presente protocollo si applicano le norme e gli obiettivi di cui all’articolo 8 dell’Accordo e al presente allegato sulla libera circolazione delle persone, e ai regolamenti (CE) n. 883/2004 e (CE) n. 987/2009 del Parlamento europeo e del Consiglio.
+
+<sup>2.</sup> Gli Stati interessati tengono debitamente conto delle decisioni e delle raccomandazioni della commissione amministrativa per il coordinamento dei sistemi di sicurezza sociale facente capo alla Commissione europea e istituita con regolamento (CE) n. 883/2004 («commissione amministrativa»), elencate nelle sezioni B e C del presente allegato.
+
+###### Art. 4 Situazioni particolari
+
+<sup>1.</sup>
+
+Le norme seguenti si applicano alle situazioni seguenti nella misura prevista nel presente articolo, qualora riferite a persone che non rientrano o non rientrano più nel disposto dell’articolo 2:
+
+- a) ai fini del riconoscimento e della totalizzazione dei periodi di assicurazione, di occupazione, di attività lavorativa autonoma o di residenza, compresi i diritti e gli obblighi derivanti da tali periodi a norma del regolamento (CE) n. 883/2004, rientrano nel presente protocollo i cittadini del Regno Unito, nonché apolidi e rifugiati residenti nel Regno Unito, soggetti alla legislazione di uno degli Stati interessati prima della fine del periodo di transizione, nonché loro familiari e superstiti; ai fini della totalizzazione dei periodi sono presi in considerazione i periodi maturati sia prima che dopo la fine del periodo di transizione, a norma del regolamento (CE) n. 883/2004;
+- b) le norme di cui agli articoli 20 e 27 del regolamento (CE) n. 883/2004 continuano ad applicarsi ai cittadini del Regno Unito, nonché ad apolidi e rifugiati residenti nel Regno Unito che, prima della fine del periodo di transizione, hanno chiesto un’autorizzazione a sottoporsi a cure programmate conformemente al regolamento (CE) n. 883/2004, fino al termine delle cure. Le procedure di rimborso corrispondenti si applicano anche dopo il termine delle cure. Tali persone, unitamente alle persone che le accompagnano, godono del diritto di entrare e uscire dallo Stato in cui sono somministrate le cure, ai sensi dell’articolo 14 dell’Accordo di recesso, *mutatis mutandis*, e dell’articolo 13 dell’Accordo sui diritti dei cittadini, *mutatis mutandis*;
+- c) le norme di cui agli articoli 19 e 27 del regolamento (CE) n. 883/2004 continuano ad applicarsi ai cittadini del Regno Unito, nonché ad apolidi e rifugiati residenti nel Regno Unito che rientrano nell’ambito di applicazione di detto regolamento e che, al termine del periodo di transizione, dimorano in uno degli Stati interessati o nel Regno Unito, fino al termine della loro dimora. Le procedure di rimborso corrispondenti si applicano anche dopo il termine della dimora o delle cure;
+- d) le norme di cui agli articoli 67, 68 e 69 del regolamento (CE) n. 883/2004 continuano ad applicarsi, fintantoché ne sussistano le condizioni, alle prestazioni familiari cui hanno diritto alla fine del periodo di transizione i cittadini del Regno Unito, nonché apolidi e rifugiati residenti nel Regno Unito che sono soggetti alla legislazione del Regno Unito e hanno familiari residenti in uno degli Stati interessati alla fine del periodo di transizione;
+- e) nelle situazioni di cui alla lettera d) del presente paragrafo, alle persone che alla fine del periodo di transizione sono titolari di diritti in quanto familiari in virtù del regolamento (CE) n. 883/2004, quali i diritti derivati per le prestazioni di malattia in natura, continuano ad applicarsi detto regolamento e le disposizioni corrispondenti del regolamento (CE) n. 987/2009, fintantoché sono soddisfatte le condizioni in essi stabilite.
+
+<sup>2.</sup> Alle persone che beneficiano di prestazioni di cui al paragrafo 1, lettera a), si applicano le disposizioni del titolo III, capo 1, del regolamento (CE) n. 883/2004 riguardanti le prestazioni di malattia.
+
+Il presente paragrafo si applica, *mutatis mutandis*, per quanto riguarda le prestazioni familiari basate sugli articoli 67, 68 e 69 del regolamento (CE) n. 883/2004.
+
+###### Art. 5 Rimborso, recupero e compensazione
+
+Le disposizioni dei regolamenti (CE) n. 883/2004 e (CE) n. 987/2009 in materia di rimborso, recupero e compensazione continuano ad applicarsi, in quanto l’evento riguardi persone non contemplate dall’articolo 2, quando:
+
+- a) l’evento si verifica prima della fine del periodo di transizione; o
+- b) l’evento si verifica dopo la fine del periodo di transizione e riguarda una persona cui, alla data dell’evento, si applicava l’articolo 2 o 4.
+
+###### Art. 6 Evoluzione normativa e adeguamenti
+
+<sup>1.</sup> Nonostante il paragrafo 3, i riferimenti nel presente protocollo ai regolamenti (CE) n. 883/2004 e (CE) n. 987/2009 o a loro disposizioni si intendono fatti ad atti o disposizioni integrati nell’Accordo, come applicabili l’ultimo giorno del periodo di transizione.
+
+<sup>2.</sup> Qualora i regolamenti (CE) n. 883/2004 e (CE) n. 987/2009 siano modificati o sostituiti dopo la fine del periodo di transizione, i riferimenti a tali regolamenti contenuti nel presente protocollo si intendono fatti agli stessi come modificati o sostituiti, conformemente agli atti elencati nell’allegato I, parte II, dell’Accordo di recesso per quanto riguarda l’Unione e nell’allegato I, parte II, dell’Accordo sui diritti dei cittadini per quanto riguarda la Svizzera.
+
+<sup>3.</sup> Ai fini del presente protocollo i regolamenti (CE) n. 883/2004 e (CE) n. 987/2009 si intendono comprensivi degli adeguamenti elencati nell’allegato I, parte III, dell’Accordo di recesso per quanto riguarda l’Unione e nell’allegato I, parte III, dell’Accordo sui diritti dei cittadini per quanto riguarda la Svizzera.
+
+<sup>4.</sup> Ai fini del presente protocollo le modifiche e gli adeguamenti di cui ai paragrafi 2 e 3 hanno effetto il giorno successivo a quello in cui hanno effetto le modifiche e gli adeguamenti corrispondenti dell’allegato I dell’Accordo di recesso o dell’allegato I dell’Accordo sui diritti dei cittadini, se questa seconda data è posteriore.
 
 Allegato III
 
@@ -1466,7 +1552,7 @@ Le Parti contraenti prenderanno le disposizioni necessarie per applicare l’«a
 
 ## Dichiarazione comune in merito a futuri negoziati supplementari
 
-La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^109] dell’accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
+La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^113] dell’accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
 ## Dichiarazione della Svizzera sul rinnovo dell’accordo
 
@@ -1495,16 +1581,16 @@ Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di
 
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
 
-Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’accordo SEE[^110].
+Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti accordi, per i quali la Svizzera ha ripreso l’«acquis comunitario» o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’accordo SEE[^114].
 
-## Dichiarazione della svizzera relativa a misure autonome a decorrere dalla data della firma[^111]
+## Dichiarazione della svizzera relativa a misure autonome a decorrere dalla data della firma[^115]
 
 La Svizzera darà provvisoriamente accesso, in base alla sua legislazione nazionale, al suo mercato del lavoro ai cittadini della Repubblica di Croazia prima dell’entrata in vigore delle disposizioni transitorie contenute nel presente protocollo. A tal fine la Svizzera aprirà specifici contingenti per permessi di lavoro a breve e a lungo termine, ai sensi dell’articolo 10, paragrafo 1 dell’accordo, a favore dei cittadini della Repubblica di Croazia, a decorrere dalla data della firma del presente protocollo. I contingenti riguarderanno 50 permessi a lungo termine e 450 permessi a breve termine all’anno. Inoltre, saranno ammessi 1000 lavoratori a breve termine all’anno per un soggiorno inferiore a 4 mesi.
 
 [^1]: Art. 1 cpv. 1 lett. g del DF del 8 ott. 1999 (RU 2002 1527 1528).
 [^2]: Nuovo testo giusta l’art. 2 lett. a del Prot. del 4 mar. 2016 (partecipazione della Croazia a seguito della sua adesione all’UE), approvato dall’AF il 17 giu. 2016 e in vigore dal 1° gen. 2017 (RU 2016 5251 5233; FF 2016 1899).
 [^3]: Prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
-[^4]: Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il 17 dic. 2004 ed in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 20045203 5863).
+[^4]: Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il 17 dic. 2004 ed in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
 [^5]: Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del 27 mag. 2011 (RU 2011 4127) e fino al 31 mag. 2016 dalla comunicazione della Svizzera del 28 mag. 2014 (RU 2014 1893).
 [^6]: Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 [^7]: Introdotto dall’art. 2 lett. b del Prot. del 4 mar. 2016 (partecipazione della Croazia a seguito della sua adesione all’UE), approvato dall’AF il 17 giu. 2016 e in vigore dal 1° gen. 2017 (RU 2016 5251 5233; FF 2016 1899). Con notifica del 20 dic. 2018, la Svizzera ha comunicato al Comitato misto Svizzera-UE che continuerà ad applicare le misure transitorie previste dall’art. 10 1c, emendato dal Prot. firmato a Bruxelles il 4 mar. 2016, ai cittadini della Repubblica di Croazia fino al 31 dic. 2021 (RU 2019 203).
@@ -1609,6 +1695,10 @@ La Svizzera darà provvisoriamente accesso, in base alla sua legislazione nazion
 [^106]: GU C 240 del 10.8.2012, pag. 3.
 [^107]: Dodici mesi.
 [^108]: Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione contro la disoccupazione in Svizzera dopo aver versato contributi per un periodo di almeno dodici mesi – durante soggiorni ripetuti – nell’arco di due anni.
-[^109]: RS 0.632.401.2
-[^110]: FF 1992 IV 481
-[^111]: RU 2016 5251; FF 2016 1899
+[^109]: GU L 29 del 31.1.2020, pag. 7.
+[^110]: RS 0.142.113.672
+[^111]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale (GU L 166 del 30.4.2004, pag. 1, rettificato nella GU L 200 del 7.6.2004, pag. 1).
+[^112]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (GU L 284 del 30.10.2009, pag. 1).
+[^113]: RS 0.632.401.2
+[^114]: FF 1992 IV 481
+[^115]: RU 2016 5251; FF 2016 1899
