@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.032"
 title: "DÉCRET sur la régulation des équipements médico-techniques lourds"
 lang: "fr"
-version: "2015-12-15"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d4c64053-05d0-42e6-9e19-a7a61276778a/html"
+version: "2020-12-16"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bed35c63-61b1-4450-98dc-0007c57cf19e/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24339"
 format: "portal-html"
 ---
@@ -37,7 +37,7 @@ décrète
 
 ###### Art. 3 Liste des équipements lourds[^1]
 
-<sup>1</sup> Le Grand Conseil établit la liste des équipements lourds soumis à régulation. Cette liste déploie ses effets dès l'entrée en vigueur du présent décret pour une durée de cinq ans.
+<sup>1</sup> Le Grand Conseil établit la liste des équipements lourds soumis à régulation. Cette liste déploie ses effets dès l'entrée en vigueur du présent décret pour une durée de dix ans.
 
 <sup>2</sup> Les équipements concernés sont les suivants :
 
@@ -46,10 +46,10 @@ décrète
 - PET (Positron Emission Tomography, PET-scan et PET-IRM) ;
 - SPECT (Single Photon Emission Computed Tomography) ;
 - Lithotripteur ;
-- Angiographie digitalisée (y compris salle de cathétérisme) ;
+- Angiographie digitalisée (équipements fixes destinés essentiellement à une activité diagnostique et thérapeutique);
 - Tout appareil de radiothérapie d'un coût égal ou supérieur à un million de francs (prix catalogue) ;
 - Tout appareil de chirurgie robotique d'un coût égal ou supérieur à un million de francs (prix catalogue) ;
-- Centre de chirurgie ambulatoire d'un coût égal ou supérieur à deux millions de francs (prix catalogue).
+- ...
 
 ###### Art. 4 Commission cantonale d'évaluation
 
@@ -129,7 +129,7 @@ décrète
 
 ###### Art. 13 Durée et évaluation[^6]
 
-<sup>1</sup> Le présent décret est valable pour une durée de cinq ans à compter de son entrée en vigueur.
+<sup>1</sup> Le présent décret est valable pour une durée de dix ans à compter de son entrée en vigueur.
 
 <sup>2</sup> Une année avant son terme, le Conseil d'Etat soumet au Grand Conseil un rapport sur l'évaluation du dispositif, sur proposition de la Commission.
 
