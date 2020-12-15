@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "800.032"
 title: "DÉCRET sur la régulation des équipements médico-techniques lourds"
 lang: "fr"
-version: "2015-12-15"
-source: "https://www.lexfind.ch/tolv/199304/fr"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/206411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24339"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 15.12.2015 (Actuelle)
-Document généré le : 15.02.2021
+Entrée en vigueur dès le 16.12.2020 (Actuelle)
+Document généré le : 03.05.2021
 
 DÉCRET
 800.032
@@ -49,12 +49,14 @@ l'assurance obligatoire des soins durant toute leurs durées de vie ne sont pas 
 
 Art. 3
 
-Liste des équipements lourds
+Liste des équipements lourds 1
 
 1 Le Grand Conseil établit la liste des équipements lourds soumis à régulation. Cette liste déploie ses
 
-effets dès l'entrée en vigueur du présent décret pour une durée de cinq ans.
+effets dès l'entrée en vigueur du présent décret pour une durée de dix ans.
 2 Les équipements concernés sont les suivants :
+
+1
 
 -
 
@@ -68,6 +70,10 @@ CT-scan (scanner à rayon X) ;
 
 PET (Positron Emission Tomography, PET-scan et PET-IRM) ;
 
+Modifié par le décret du 24.11.2020 entré en vigueur le 16.12.2020
+
+1
+
 -
 
 SPECT (Single Photon Emission Computed Tomography) ;
@@ -76,11 +82,10 @@ SPECT (Single Photon Emission Computed Tomography) ;
 
 Lithotripteur ;
 
-1
-
 -
 
-Angiographie digitalisée (y compris salle de cathétérisme) ;
+Angiographie digitalisée (équipements fixes destinés essentiellement à une activité diagnostique et
+thérapeutique);
 
 -
 
@@ -93,8 +98,7 @@ catalogue) ;
 
 -
 
-Centre de chirurgie ambulatoire d'un coût égal ou supérieur à deux millions de francs (prix
-catalogue).
+...
 
 Art. 4
 
@@ -155,6 +159,8 @@ consultative.
 
 3 Pour le surplus, la Commission s'organise librement.
 
+2
+
 Art. 6
 
 Mission et rôle de la Commission
@@ -163,9 +169,6 @@ Mission et rôle de la Commission
 
 santé (ci-après : le département) dans la mise en œuvre du dispositif de régulation des équipements
 lourds.
-
-2
-
 2 Elle a un rôle de préavis pour la modification de la liste des équipements lourds ainsi que pour les
 
 demandes d'autorisations de mise en service d'équipements lourds figurant sur la liste. Elle peut
@@ -230,6 +233,7 @@ entend s'en écarter, il saisit le Conseil d'Etat.
 compter de la transmission du dossier à la Commission (art. 8, al. 3) ; à défaut, la demande est réputée
 acceptée. Ces décisions sont susceptibles d'un recours de droit administratif auprès du Tribunal
 cantonal.
+3
 
 Art. 10
 
@@ -238,9 +242,6 @@ Emoluments
 1 L'examen de la requête et le refus ou la délivrance d'une autorisation donnent lieu à la perception d'un
 
 émolument à la charge du requérant, dont le montant est fixé par le Conseil d'Etat[A] .
-
-3
-
 [A] Pas encore adopté par le Conseil d'Etat
 
 Art. 11
@@ -271,9 +272,9 @@ public et des réseaux de soins (BLV 810.01)
 
 Art. 13
 
-Durée et évaluation
+Durée et évaluation 1
 
-1 Le présent décret est valable pour une durée de cinq ans à compter de son entrée en vigueur.
+1 Le présent décret est valable pour une durée de dix ans à compter de son entrée en vigueur.
 2 Une année avant son terme, le Conseil d'Etat soumet au Grand Conseil un rapport sur l'évaluation du
 
 dispositif, sur proposition de la Commission.
@@ -299,9 +300,16 @@ Exécution et entrée en vigueur
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
+
+1
+
+Modifié par le décret du 24.11.2020 entré en vigueur le 16.12.2020
+
+4
+
 2 En cas de requête contre le présent décret auprès de la Cour constitutionnelle, la requête n'aura pas
 
 d'effet suspensif, en dérogation à l'article 7 de la loi du 5 octobre 2004 sur la juridiction
 constitutionnelle[D] .
 
-4
+5
