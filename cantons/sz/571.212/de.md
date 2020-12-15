@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "571.212"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-03"
-source: "https://www.lexfind.ch/tolv/191856/de"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/192311/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33006"
 format: "pdf"
 ---
@@ -33,6 +33,7 @@ verhindern, Übertragungsketten zu unterbrechen und besonders gefährdete Person
 1
 
 §25
+
 §36
 
 Maskentragepflicht am Arbeitsplatz
@@ -53,22 +54,12 @@ Im Übrigen gelten die weiteren Präventionsmassnahmen nach Art. 10 Covid-19Vero
 Schulen
 
 An den Schulen gelten die Vorgaben des Bildungsdepartementes.
+
 §58
-
-Veranstaltungen
-
-Es ist verboten, Veranstaltungen mit über 30 Personen durchzuführen. Nicht
-mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen.
-
-1
-
-1
 
 SRSZ 1.2.2021
 
-Für Versammlungen politischer Körperschaften, politische und zivilgesellschaftliche Kundgebungen sowie Unterschriftensammlungen gilt Art. 6c Covid-19-Verordnung besondere Lage.
-
-2
+1
 
 §6
 
@@ -86,26 +77,19 @@ Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlu
 1
 2
 
-GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623) und vom 30. Oktober 2020 (GS 26-24).
+GS 26-21 mit Änderungen vom 20. Oktober 2020 (GS 26-22), vom 25. Oktober 2020 (GS 2623), vom 30. Oktober 2020 (GS 26-24) und vom 15. Dezember 2020 (GS 26-34).
 SR 818.101.
-3
-SR 818.101.26.
-4
-Ingress in der Fassung vom 30. Oktober 2020
-5
-Aufgehoben am 30. Oktober 2020.
-6
-Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. Oktober 2020; Überschrift in der
+3 SR 818.101.26.
+4 Ingress in der Fassung vom 30. Oktober 2020
+5 Aufgehoben am 30. Oktober 2020.
+6 Abs. 1 in der Fassung vom und Abs. 2 neu eingefügt am 25. Oktober 2020; Überschrift in der
 Fassung vom und Abs. 3 neu eingefügt am 30. Oktober 2020.
-7
-Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
-8
-Überschrift in der Fassung vom 25. Oktober 2020; Abs. 1 und 2 in der Fassung vom, Abs. 3
-aufgehoben am 30. Oktober 2020.
-9
-Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
-2020 am 26. Oktober 2020 (Abl 2020 2674) und vom 30. Oktober 2020 am 3. November 2020
-(Abl 2020 2722) in Kraft getreten.
+7 Überschrift und Abs. 1 in der Fassung vom 20. Oktober 2020.
+8 Aufgehoben am 15. Dezember 2020.
+9 Änderungen vom 20. Oktober 2020 am 21. Oktober 2020 (Abl 2020 2610), vom 25. Oktober
+2020 am 26. Oktober 2020 (Abl 2020 2674), vom 30. Oktober 2020 am 3. November 2020 (Abl
+2020 2722) und vom 15. Dezember 2020 am 16. Dezember 2020 (Abl 2020 3154) in Kraft
+getreten.
 1
 
 2
