@@ -3,17 +3,18 @@ jurisdiction: "JU"
 number: "171.21"
 title: "Loi d’organisation du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2015-08-01"
-source: "https://www.lexfind.ch/tolv/47880/fr"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/192292/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9017"
 format: "pdf"
 ---
 
 171.21
 
-Loi d’organisation du Parlement
-de la République et Canton du Jura (LOP)
-du 9 décembre 1998
+Loi
+d’organisation du Parlement de la République et Canton du
+Jura (LOP)
+du 30 septembre 2020
 
 Le Parlement de la République et Canton du Jura,
 vu les articles 82 à 88 de la Constitution cantonale1),
@@ -22,126 +23,71 @@ arrête :
 CHAPITRE PREMIER : Dispositions générales
 Objet
 
-Article premier 1 La présente loi règle le statut des députés et des
-suppléants, l’organisation et le fonctionnement du Parlement ainsi que les
-relations extérieures de ce dernier.
-2 Les termes qui désignent des personnes comprennent indifféremment des
+Article premier La présente loi règle le statut des députés et des suppléants,
+l’organisation et le fonctionnement du Parlement ainsi que les relations
+extérieures de ce dernier.
 
-femmes et des hommes.
+Terminologie
+
+Art. 2 Les termes utilisés dans la présente loi pour désigner des personnes
+s’appliquent indifféremment aux femmes et aux hommes.
+
 Rôle du
-Parlement
-
-Art. 2 1 Le Parlement est le principal représentant du peuple.
-2 Il détermine la politique du Canton, en particulier par la planification.
-3 Il exerce le pouvoir législatif, sous réserve des droits du peuple. A ce titre, il
-
-est indépendant des pouvoirs exécutif et judiciaire.5)
-4 Il exerce la haute surveillance sur le Gouvernement, l’administration et les
-
-autorités judiciaires.
-5 Il assume les tâches administratives et judiciaires qui lui sont assignées par
-
-la Constitution ou par la loi.
-Attributions du
 Parlement
 
 Art. 3 1 Le Parlement a les attributions que lui confèrent la Constitution et la
 loi.
-2 En particulier :
-
-a) il élabore et adopte les dispositions constitutionnelles, les lois et les
-décrets;
-1
-
-171.21
-b) il approuve des traités, concordats et autres conventions;
-c) il adopte des plans et des programmes cantonaux et définit leur portée;
-d)9) il adopte les plans financiers, arrête le budget sous réserve des
-compétences du peuple en matière de frein à l'endettement et approuve
-les comptes;
-e) il procède aux élections qui relèvent de sa compétence;
-f) il exerce la haute surveillance sur le Gouvernement, l’administration et
-les tribunaux;
-g) il prend les décisions administratives et judiciaires qui relèvent de sa
-compétence;
-h) il se prononce sur la réponse donnée par le Gouvernement aux
-consultations fédérales touchant les objets reconnus importants par le
-Bureau;
-i) il prend d’autres mesures dans l’exercice de ses attributions.
-Composition du
-Parlement
-
-Art. 4 Le Parlement compte soixante députés.
-
-Siège du
-Parlement
-
-Art. 5 Le siège du Parlement est à Delémont.
+2 Il prend toutes les mesures nécessaires dans l’exercice de ses attributions.
 
 Séances
 
-Art. 6 1 Le Parlement tient des séances ordinaires et, en cas de besoin, des
-séances extraordinaires. Il se réunit en séance constitutive au début de
-chaque législature.
-2 Il siège en principe dans la salle de séance du Parlement aménagée à cet
+Art. 4 1 Le Parlement se réunit en séance constitutive au début de chaque
+législature.
+2
 
-effet.
+Il tient des séances ordinaires et, en cas de besoin, des séances
+extraordinaires.
+Convocation
+
+Art. 5 1 Le président du Parlement et le secrétaire général convoquent les
+séances ordinaires du Parlement selon le calendrier arrêté par le Bureau.
+2 Ils convoquent les séances extraordinaires à la demande du Parlement, du
+
+Gouvernement ou de douze députés.
+3 Le Gouvernement convoque la séance constitutive du Parlement en début de
+
+législature.
+
+1
+
+171.21
+
+Invitation aux
+hôtes et
+observateurs
+
+Art. 6 Le Bureau peut inviter ses hôtes et des observateurs à assister aux
+séances du Parlement et à s'y exprimer.
+
 Publicité des
 débats
 
-Art. 7 1 Les débats du plenum sont publics.
-2 Les débats au sein du Bureau et des commissions ne sont pas publics.
+Art. 7 1 Les débats du plénum sont publics.
+2 Les résultats détaillés des votes du plénum sont publics. Le règlement peut
 
-Secrétariat du
-Parlement
+prévoir des exceptions.
+3 Les débats au sein du Bureau et des commissions ne sont pas publics.
 
-Art. 86) 1 Le Parlement est doté d'un secrétariat placé sous la responsabilité
-du Secrétaire du Parlement.
-2 Le Secrétariat du Parlement :
+CHAPITRE II : Droits et obligations des députés
+Indépendance
 
-a) organise les séances du Parlement, du Bureau et des commissions,
-d’entente avec les présidents respectifs;
-b) assiste aux séances et en tient le procès-verbal;
-c) exécute les tâches qui lui sont attribuées par le Bureau;
-d) expédie les affaires administratives du Parlement;
-e) réunit la documentation et les informations nécessaires au Bureau, aux
-commissions ainsi qu’aux députés dans la mesure où l’exige le travail
-parlementaire;
-2
+Art. 8 1 Les députés représentent l’ensemble du peuple.
+2 Ils ne peuvent recevoir de mandat impératif.
 
-171.21
-f) veille à la conservation des archives du Parlement;
-g) rédige et signe, avec le président, le procès-verbal des séances du
-Parlement ainsi que tous les actes qui émanent de ce dernier;
-h) prépare le projet de budget du Parlement à l'intention du Bureau et tient la
-comptabilité du Parlement;
-i) exerce toute autre attribution conférée par la législation.
-3 Sur proposition du Bureau, le Parlement élit, pour la législature, le Secrétaire
+Immunité
 
-du Parlement selon la procédure prévue par l'article 36 de la présente loi et
-l'article 66, alinéas 1 à 8, du règlement du Parlement 14). Le Secrétaire du
-Parlement est rééligible.
-4 La période de fonction du Secrétaire du Parlement débute le premier janvier
-
-de l'année qui suit l'élection et se termine le 31 décembre de la dernière
-année de la législature. En cas de vacance, le poste est repourvu pour le
-reste de la période.
-Pour l’accomplissement des tâches relatives au fonctionnement du
-Parlement, le Secrétaire ne reçoit d’instructions que du Parlement et des
-organes de celui-ci et en est responsable devant eux.
-5
-
-6
-
-Le Secrétariat du Parlement est rattaché administrativement à la
-Chancellerie d’Etat. Il bénéficie du concours d’autres services de l’Etat pour
-l’accomplissement de ses tâches.
-CHAPITRE II : Statut du député
-Début et fin du
-mandat
-
-Art. 9 Le début et la fin du mandat de député sont régis par la loi sur les
-droits politiques2).
+Art. 9 La loi d’introduction du Code de procédure pénale suisse 2) définit
+l’immunité dont bénéficient les députés.
 
 Droits
 
@@ -153,68 +99,56 @@ propositions;
 c) de prendre part aux votes;
 d) d’intervenir sous l’une des formes suivantes : l’initiative parlementaire, la
 motion, le postulat, l’interpellation, la question écrite, la question orale, la
-résolution et la motion interne;
+résolution, l’intervention cantonale en matière fédérale et la motion interne;
 e) de toucher des indemnités de séance et de déplacement ainsi que, le cas
-échéant, d’autres indemnités pour l’accomplissement de tâches
-particulières;
+échéant, d’autres indemnités pour l’accomplissement de tâches particulières;
 f) de consulter les documents du Parlement, du Bureau et des commissions.
-3
+
+Devoirs
+généraux
+
+Art. 11 1 Avant de commencer son mandat, le député doit faire la promesse
+solennelle. Celui qui refuse ne peut siéger.
+2 Le député a le devoir d’assister aux séances du Parlement ou de se faire
+
+remplacer par un suppléant. Le président en est alors averti.
+
+2
 
 171.21
 
-Groupes
-parlementaires
+Secret de
+fonction
 
-Art. 11 1 Trois députés au moins peuvent constituer un groupe. Ils en
-informent le président.
-2 Les députés élus sous la même dénomination de liste ou d’un même parti
+Art. 12 1 Le député doit garder le secret :
+a) à l’égard du public, sur les informations et documents issus des organes du
+Parlement dont les séances ne sont pas publiques;
+b) absolu sur les informations traitées au sein du Bureau et d’une commission
+pour autant que ces informations soient expressément et clairement
+qualifiées de confidentielles.
+Peuvent en tous les cas faire l’objet d’une communication publique les
+propositions sur lesquelles le plénum doit se prononcer ainsi que les décisions
+des organes du Parlement.
+2
 
-cantonal ne peuvent former qu’un seul groupe.
-3 Les
+3 Le Bureau est l’autorité compétente pour relever un député du secret de
 
-groupes étudient les affaires que doit traiter le Parlement. Ils sont
-indemnisés pour cette activité.
-Indépendance
-
-Art. 12 1 Les députés représentent l’ensemble du peuple.
-2 Ils ne peuvent recevoir de mandat impératif.
-
-Immunité
-
-Art. 13 1 Le député ne peut être poursuivi pour les propos tenus au sein du
-Parlement, du Bureau et des commissions ainsi qu’en délégation officielle.
-2 Il ne peut être poursuivi pour une infraction en rapport direct avec l’activité
-
-ou la situation officielle du député, à moins que le Parlement n’autorise la
-poursuite pénale, civile ou administrative de l’infraction.
-Devoirs
-
-Art. 14 1 Avant de commencer son mandat, le député doit faire la promesse
-solennelle. Le député qui refuse ne peut siéger.
-2 Il a le devoir d’assister aux séances du Parlement ou de se faire remplacer
-
-par un suppléant. Le président en est alors averti.
-3 Il doit garder le secret sur les informations traitées au sein du Bureau ou
-
-d’une commission pour autant que ces informations soient expressément et
-clairement qualifiées confidentielles.
+fonction.
 Obligation de
-signaler les
+signaler ses
 intérêts
 
-Art. 14a11) 1 Avant son assermentation, chaque député indique au Secrétariat
-du Parlement :
-a) son activité professionnelle;
-b) ses fonctions au sein d'organes de direction ou de surveillance de
-fondations, de sociétés et d'établissements importants, suisses ou
-étrangers, de droit public ou de droit privé;
+Art. 13 1 Avant son assermentation, chaque député indique au Secrétariat du
+Parlement :
+a) ses activités professionnelles;
+b) ses fonctions dirigeantes ou ses fonctions au sein d'organes de direction ou
+de surveillance d’associations, de fondations, de sociétés et
+d'établissements, suisses ou étrangers, de droit public ou de droit privé;
 c) ses fonctions permanentes de direction ou de consultation pour le compte
-de groupes d'intérêts importants, suisses ou étrangers.
-
-4
-
-171.21
-
+de groupes d'intérêts importants, suisses ou étrangers;
+d) ses fonctions de membre d'un organe ou ses fonctions dirigeantes au sein
+d’une collectivité ou d’une autre institution de droit public, y compris une
+commune municipale, bourgeoise ou mixte.
 2 Le Secrétariat du Parlement tient un registre des intérêts indiqués par les
 
 membres du Parlement, conformément aux instructions du Bureau.
@@ -223,83 +157,89 @@ membres du Parlement, conformément aux instructions du Bureau.
 Récusation
 a) Cas
 
-Art. 14b11) Lors des séances du Parlement et de ses organes, le député qui,
-pour lui-même, ses ascendants, descendants, frères, sœurs, conjoint,
-partenaire enregistré, ou alliés au même degré que les précédents, une
-personne physique dont il est le représentant légal, le curateur ou le
-mandataire, a un intérêt personnel direct à l'objet soumis à la discussion, ne
-peut ni intervenir ni participer au vote, à l'exception des délibérations et des
-votes d'ensemble sur le budget et les comptes.
+Art. 14 Lors des séances du Parlement et de ses organes, le député a
+l’obligation de se récuser lors de l’examen et du vote d’un arrêté de crédit, d’une
+décision liée à une subvention, d’une demande de grâce ou d’amnistie, d’une
+demande de levée d’immunité qui concerne directement :
+a) le député lui-même;
+b) la personne à laquelle il est marié ou avec laquelle il vit en partenariat
+enregistré ou en concubinage, ses ascendants, descendants, frères, sœurs,
+ou alliés au même degré que les précédents;
+c) une personne physique dont il est le représentant légal, le curateur ou le
+mandataire;
 
+3
+
+171.21
+d) une personne morale, une collectivité ou une autre institution de droit privé
+ou de droit public, à l’exclusion d’une commune municipale, bourgeoise ou
+mixte, envers laquelle il est lié en particulier parce qu’il en est le conseil, qu’il
+siège dans un de ses organes ou qu’il y exerce une fonction dirigeante.
 b) Procédure
 
-Art. 14c11) 1 La personne qui se trouve dans un cas de récusation avise sans
-retard le président du Parlement ou de la commission. Elle quitte la salle de
-séance pour la durée de l'examen de l'objet concerné, après l'annonce de la
-présidence à ce sujet.
+Art. 15 1 La personne qui se trouve dans un cas de récusation avise sans
+retard la présidence du Parlement ou de la commission. Elle cesse de siéger
+pour la durée de l'examen de l'objet concerné, après l'annonce de la présidence
+à ce sujet.
 2 La récusation est consignée au procès-verbal.
-3
+3 Les contestations surgissant en séance plénière sont soulevées par motion
+
+d'ordre.
+4
 
 En cas de contestation surgissant au sein d'une commission, le Bureau
 tranche définitivement la question.
-4 Les contestations surgissant en séance plénière sont soulevées par motion
-
-d'ordre.
 c) Effet
 
-Art. 14d11) 1 Un défaut de récusation n'entraîne pas l'invalidité de la décision
-prise par le Parlement.
+Art. 16 1 Un défaut de récusation n'entraîne pas l'invalidité de la décision prise
+par le Parlement.
 2 Toutefois, s'il estime qu'un défaut de récusation a pu fausser le résultat d'un
 
 vote, le Parlement peut décider de revoter tant que la séance au cours de
 laquelle a eu lieu le vote final n'a pas été levée.
-Discipline
-
-Art. 15 1 Lors des séances du plenum, le président veille au bon déroulement
-des débats.
-Les députés s’expriment sans faire de digression et en observant les
-convenances parlementaires.
-2
-
-5
-
-171.21
-
-3 Le président rappelle à l’ordre le député qui ne respecte pas ses devoirs. En
-
-cas de récidive, il lui retire la parole.
-4 Si les délibérations sont troublées, le président avertit le perturbateur et, au
-
-besoin, suspend la séance.
-Election des
-suppléants
-
-Art. 16 L’élection des suppléants est réglée par les articles 47 à 50 de la loi
-sur les droits politiques.
-
+CHAPITRE III : Députés suppléants
 Droits et devoirs
 des suppléants
 
-Art. 17 1 Les suppléants ont les mêmes droits et devoirs que les titulaires.
-Toutefois, ils ne peuvent être ni président du Parlement, ni vice-président, ni
-scrutateur, ni scrutateur suppléant, ni président d’une commission
-permanente.
-2 Ils remplacent les membres du Parlement lors des séances plénières. Ils ne
+Art. 17 1 Sous réserve des alinéas qui suivent, les suppléants ont les mêmes
+droits et devoirs que les députés.
+2 Ils ne peuvent pas occuper les fonctions de :
 
-peuvent remplacer que les députés du district dans lequel ils ont été élus.
-3 Ils peuvent représenter leur groupe dans les commissions.
-4 Ils participent aux séances de groupe.
-5
+
+
+
+
+
+président et vice-président du Parlement;
+scrutateur et scrutateur suppléant;
+président d’une commission permanente;
+président de groupe.
+
+3 Ils remplacent les membres du Parlement lors des séances plénières. Ils ne
+
+peuvent remplacer que les députés de la liste sur laquelle ils ont été élus.
+4 Ils peuvent représenter leur groupe dans les commissions.
+5 Ils participent aux séances de groupe.
+
+4
+
+171.21
+6 Toute intervention parlementaire écrite, nécessitant un développement à la
+
+tribune, déposée par un suppléant doit être cosignée par un député.
+7 Les suppléants ne sont pas habilités à demander la convocation d’une séance
+
+extraordinaire.
+8
 
 Ils reçoivent la même documentation et les mêmes indemnités que les
 titulaires.
-CHAPITRE III : Organisation et fonctionnement du Parlement
-SECTION 1 : Organes du Parlement
-Président et viceprésidents
+CHAPITRE IV : Organisation
+Présidence
 
 Art. 18 1 Le président et les deux vice-présidents sont élus par le Parlement
-en décembre pour la durée d’une année. Le président n’est pas
-immédiatement rééligible.
+en décembre pour la durée d’une année. Le président n’est pas immédiatement
+rééligible.
 2 Le président veille à la stricte application de la présente loi et du règlement.
 3 Il préside les séances du Parlement et du Bureau, dont il dirige les débats.
 4 Si le président est empêché, sa fonction est exercée par le premier vice-
@@ -307,280 +247,603 @@ immédiatement rééligible.
 président ou, à défaut, par le deuxième. S’ils sont empêchés tous les trois, la
 présidence est assumée par le dernier président du Parlement ou l’un de ses
 prédécesseurs.
-6
-
-171.21
 5 Pour accomplir sa tâche, le président bénéficie de l'appui du Secrétariat du
 
-Parlement.7)
-Bureau
-
-Art. 19 1 Le Bureau du Parlement se compose du président, des deux viceprésidents et des présidents des groupes; ces derniers peuvent se faire
-représenter.
-2 Il est chargé de la planification des séances et des objets à traiter par le
-
-plenum; il fixe le calendrier des séances ordinaires du Parlement.
-3
-
-Il veille au bon fonctionnement des commissions parlementaires. Il leur
-attribue, ou à lui-même, les projets soumis aux délibérations du Parlement.
-4
-
-Il nomme les membres, proposés par les groupes, des commissions
-spéciales, ainsi que le président et le vice-président de chacune d’elles.
-5 Il traite toute question que lui soumettent le Parlement et ses commissions,
-
-le Gouvernement ou les autorités judiciaires.
-6 Il
-
-s’assure de la présentation au Parlement et à ses organes des objets
-relevant de leurs compétences.
-7
-
-Il se détermine dans les procédures administratives et judiciaires qui
-impliquent le Parlement. Il répond aux plaintes portées contre les décisions du
 Parlement.
-8 Il gère les finances du Parlement et en adopte le projet de budget, qui est
+Bureau
+a) Composition
 
-inscrit au projet de budget de l'Etat. Au surplus, il décide de tout ce qui touche
-à l'organisation structurelle du Secrétariat du Parlement. 5)
-9
+Art. 19 Le Bureau du Parlement se compose du président, des deux viceprésidents et des présidents des groupes; ces derniers peuvent se faire
+représenter.
 
-En cas de requête à la Cour constitutionnelle (art. 177 et 190 Cpa), le
-Bureau remet à cette dernière le message gouvernemental de l’acte législatif
-attaqué, les procès-verbaux de la commission parlementaire, dans la mesure
-où ils concernent le problème soulevé par la requête, ainsi que la transcription
-des débats relatifs à la norme contestée.5)
-10
+b) Attributions
+générales
 
-Il peut proposer au Parlement une revision de la présente loi et des
-dispositions qui en découlent.
-11 Il exerce d’autres attributions fixées par le règlement du Parlement de la
+Art. 20 1 Le Bureau veille au bon fonctionnement du Parlement et des
+commissions parlementaires.
+2 A cet effet, il exerce les attributions suivantes :
 
-République et Canton du Jura.
+a) il fixe le calendrier des séances ordinaires du Parlement et planifie les objets
+à traiter au cours de celles-ci;
+b) il s’assure de la présentation au Parlement et à ses organes des objets
+relevant de leurs compétences;
+c) il décide de tout ce qui touche à l'organisation structurelle du Secrétariat du
+Parlement;
+d) il attribue aux commissions ou à lui-même les projets soumis aux
+délibérations du Parlement.
 
-7
+5
 
 171.21
+3 En cas de circonstances extraordinaires compromettant le fonctionnement
+
+habituel du Parlement, le Bureau est compétent pour définir temporairement
+les modalités de fonctionnement du Parlement et de ses organes en dérogeant
+si nécessaire à des dispositions de la loi et du règlement.
+c) Attributions
+spécifiques
+
+Art. 21 Le Bureau exerce en outre les compétences suivantes :
 
 Commissions
 
-Art. 20 1 Le Parlement peut créer des commissions permanentes et
-spéciales.
-2 Il peut, par voie d’arrêté, créer en son sein une commission d’enquête dont il
+Art. 22 1 Le Parlement peut créer des commissions permanentes et spéciales.
 
-définit le mandat, les compétences et la composition.
-3 Les membres d’une commission peuvent se faire remplacer par un membre
+a) il adopte, en début de chaque législature, la proposition d’alternance entre
+les groupes parlementaires pour l’accession à la présidence du Parlement;
+dans ce cadre, il tient compte d’une répartition équitable entre les groupes
+parlementaires proportionnellement à leur nombre de sièges;
+b) il détermine les consultations fédérales touchant des objets importants dont
+la réponse du Gouvernement est traitée par le Parlement;
+c) il gère les finances du Parlement et en adopte le projet de budget, qui est
+inscrit au projet de budget de l'Etat;
+d) il nomme les membres, proposés par les groupes, des commissions
+spéciales ainsi que le président et le vice-président de chacune d’elles;
+e) il traite toute question que lui soumettent le Parlement et ses commissions,
+le Gouvernement ou les autorités judiciaires;
+f) il se détermine dans les procédures administratives et judiciaires qui
+impliquent le Parlement;
+g) il peut proposer au Parlement une révision de la présente loi et des
+dispositions qui en découlent;
+h) à moins qu’une loi n’attribue cette compétence à un autre organe, le Bureau
+du Parlement assume le rôle d’autorité d’engagement, au sens de la loi sur
+le personnel de l’Etat9), à l’égard des magistrats élus par le Parlement et
+cités à l’article 4, lettres b à f, de la loi sur le personnel de l’Etat9); il peut, au
+besoin, demander un préavis à une commission permanente;
+i) il traite des affaires relatives au fonctionnement du Parlement qui ne
+relèvent pas d’un autre organe, à moins que le plénum n’en soit saisi par
+une motion interne;
+j) il exerce les attributions fixées par d’autres dispositions légales.
+
+2 Les membres d’une commission peuvent se faire remplacer par un membre
 
 de leur groupe, élu ou nommé pour la durée du mandat de la commission.
-4
+3
 
 Le règlement définit la composition, le mandat et les attributions des
 commissions.
-Art. 20a7)
-SECTION 2 : Séances
-Convocation,
-ajournement et
-clôture
+Commission
+d’enquête
+parlementaire
+a) Création
 
-Art. 21 1 Le président et le secrétaire du Parlement convoquent les séances
-ordinaires du Parlement selon le calendrier arrêté par le Bureau.
-2 Ils convoquent les séances extraordinaires à la demande du Parlement, du
+Art. 23 1 Dans l’exercice des attributions qui lui sont conférées en matière de
+haute surveillance, le Parlement peut, par voie d’arrêté, créer en son sein une
+commission d’enquête dont il définit le mandat, les compétences et la
+composition.
+6
 
-Gouvernement ou de douze députés.
-3 Le Gouvernement convoque la séance constitutive du Parlement en début
+171.21
+2 Le mandat de la commission d’enquête précise les faits ou la situation à
 
-de législature.
-Hôtes et
-observateurs
+l’origine de la création de celle-ci ainsi que les objectifs visés.
+b) Compétences
 
-Art. 225) Le Bureau peut inviter ses hôtes et des observateurs à assister aux
-séances du Parlement et à s'y exprimer.
-SECTION 3 : Initiative parlementaire
+Art. 24 1 En conformité avec son mandat, la commission d’enquête détermine
+les mesures de procédure nécessaires à ses investigations.
+2 Elle peut notamment auditionner toute personne susceptible de lui fournir des
 
-Objet
+renseignements utiles à l’enquête, demander des renseignements et des
+documents aux autorités, aux membres d'autorités, aux services administratifs,
+aux entités exerçant des tâches publiques déléguées par l'Etat, aux
+établissements autonomes, aux collaborateurs de l'Etat ainsi qu'aux
+particuliers.
+3 Elle peut procéder à des visites de lieux.
 
-Art. 23 Tout député a le droit de proposer, par le dépôt d’une initiative
-parlementaire rédigée de toutes pièces, l’adoption, la modification ou
-l’abrogation d’un article constitutionnel, d’une loi ou d’un décret.
+La commission d’enquête peut confier à l’un de ses membres le soin
+d’administrer les preuves. Celui-ci agit conformément au mandat et aux
+instructions de la commission.
+4
 
-Procédure
-devant la
-commission
+5 Elle peut s’adjoindre les services du Contrôle des finances et, si elle le juge
 
-Art. 24 L’initiative parlementaire est renvoyée à une commission si le
-Parlement décide de lui donner suite. En cas de vote négatif, l’initiative est
-éliminée.
+nécessaire et avec l’accord du Bureau, mandater un expert ou un enquêteur.
+6 Les personnes interrogées par l’enquêteur peuvent refuser de répondre aux
+
+questions posées par l’enquêteur ou de lui remettre certains documents. Le cas
+échéant, elles sont interrogées par la commission.
+7 Les principaux actes de procédure font l’objet d’un procès-verbal.
+
+c) Obligation de
+renseigner et de
+produire
+
+Art. 25 1 Les membres du Gouvernement, les employés de l’Etat et les
+représentants de l’Etat au sein d’institutions paraétatiques sont tenus, sur
+demande, de donner à la commission d’enquête, avec véracité, tout
+renseignement sur les constatations se rapportant à leurs obligations et faites
+en raison de leur fonction ou dans l’accomplissement de leur service.
+2
+
+Ils sont également tenus de produire ou de signaler les documents
+susceptibles de faire l’objet de l’enquête.
+3 Celui qui, sans motif légal, refuse de faire une déclaration ou de remettre des
+
+documents est punissable des peines prévues à l’article 292 du Code pénal
+suisse3).
+
+7
+
+171.21
+
+d) Droits du
+Gouvernement
+
+Art. 26 1 Le Gouvernement a le droit d’être présent à l’audition des personnes
+appelées à fournir des renseignements, de leur poser des questions
+complémentaires et de consulter les documents remis à la commission ainsi
+que les rapports d’expertises et les procès-verbaux d’audition qu’elle a établis.
+2 Le Gouvernement peut commenter les conclusions de l’enquête devant la
+
+commission et produire un rapport au Parlement.
+3 Le Gouvernement charge l’un de ses membres de le représenter devant la
+
+commission.
+e) Droits des
+personnes
+concernées
+
+Art. 27 1 La commission d’enquête identifie les personnes dont les intérêts sont
+directement concernés par l’enquête et les en informe sans délai. Elles
+jouissent des droits visés à l’article 26, alinéa 1.
+2 La
+
+commission peut refuser, entièrement ou partiellement, à la personne
+concernée le droit d’être présente aux auditions et de consulter les documents
+si l’enquête en cours ou la protection de tiers l’exige. Dans ce cas, elle lui
+communique, oralement ou par écrit, l’essentiel du contenu de ces auditions ou
+de ces documents et lui donne la possibilité de s’exprimer ou de faire valoir
+d’autres moyens de preuve.
+3 Les moyens de preuve qui n’ont pas été portés à la connaissance de la
+
+personne concernée ne peuvent être utilisés contre elle.
+4 La personne concernée peut se faire assister par un tiers.
+5 Une fois les investigations achevées et avant que le rapport ne soit présenté
+
+au Parlement, les personnes auxquelles des reproches sont adressés sont
+autorisées à consulter les passages du rapport qui les concernent. La
+commission leur donne la possibilité, dans un délai approprié, de s’exprimer,
+oralement ou par écrit, sur ces passages.
+6 Le rapport de la commission rend compte des commentaires, oraux ou écrits,
+
+faits par les personnes mises en cause.
+f) Confidentialité
+
+Art. 28 1 Tant que le rapport adressé au Parlement n’a pas été publié, toutes
+les personnes qui ont pris part aux séances ou aux auditions d’une commission
+d’enquête sont soumises à l’obligation de garder le secret. Les personnes
+interrogées ont notamment l’interdiction d’informer leurs supérieurs des
+questions qui leur ont été posées ou des documents qui leur ont été demandés.
+2
+
+Les procès-verbaux de la commission sont confidentiels et accessibles
+uniquement aux membres et remplaçants de la commission ainsi qu’aux
+membres du Gouvernement.
 
 8
 
 171.21
+3 Après publication du rapport, les dispositions relatives à la confidentialité des
 
-Consultation du
-Gouvernement
+séances de commission restent applicables.
+Le président et le vice-président de la commission ou, s’ils ont quitté le
+Parlement, le Bureau du Parlement, statuent sur les demandes de consultation
+des dossiers faites pendant les délais de protection prévus à l’article 22 de la
+loi sur l'archivage4).
+4
 
-Art. 25
+g) Autres
+procédures
+
+Art. 29 1 Aucune autre commission parlementaire n’est autorisée à procéder à
+des investigations sur les événements qui font l’objet du mandat confié à une
+commission d’enquête.
+L’institution d’une commission d’enquête parlementaire n’empêche pas
+l’engagement ou la poursuite d’une procédure judiciaire civile ou administrative,
+d’une enquête pénale préliminaire ou d’une procédure pénale.
+2
+
+3 La commission d’enquête parlementaire doit être informée de toute ouverture
+
+de procédure administrative ou pénale liée à l’enquête ainsi que des décisions
+prises dans le cadre de ces procédures.
+h) Clôture des
+travaux
+
+Art. 30 1 La commission d’enquête établit un rapport final et, le cas échéant,
+des recommandations et des propositions à l’intention du Parlement.
+2 Le rapport est remis au Bureau qui, après avoir entendu la commission, en
+
+arrête les modalités de publication et de traitement.
+Le Parlement, par voie d’arrêté, met fin au mandat de la commission
+d’enquête et adopte, si nécessaire, des recommandations à l’intention des
+organes concernés.
+3
+
+Groupes
+parlementaires
+a) Constitution
+
+Art. 31 1 Les groupes parlementaires sont constitués au début de la législature.
+Le président du Parlement est informé de leur composition.
+2 Un groupe parlementaire est constitué de trois députés au moins.
+3 Les députés d’un même parti cantonal ou élus sous la même dénomination
+
+de liste appartiennent obligatoirement au même groupe.
+4 Ils peuvent s’associer avec les députés d’un autre parti ou d’une autre liste
+
+pour former un groupe.
+5 La composition des groupes parlementaires est irrévocable pour la durée de
+
+la législature, sous réserve de l’article 33
+
+9
+
+171.21
+
+b) Rôle
+
+Art. 32 Les groupes étudient les affaires que doit traiter le Parlement. Ils sont
+indemnisés pour cette activité.
+
+c) Sortie du
+groupe
+
+Art. 33 1 Le député qui quitte son groupe siège en qualité de député
+indépendant jusqu’à la fin de la législature.
+2 Il en va de même du député exclu de son parti ou de la liste sur laquelle il a
+
+été élu en application des règles propres à ceux-ci.
+3 Le député devenu indépendant est considéré comme démissionnaire de tous
+
+les organes dans lesquels il représente son groupe. Le Bureau le constate et
+fait procéder à l’élection de nouveaux représentants.
+4 Dans les cas prévus ci-dessus, le député indépendant ne peut être remplacé
+
+par un suppléant en cas d’absence en séance du Parlement.
+Secrétariat du
+Parlement
+
+Art. 34 1 Le Parlement est doté d'un secrétariat placé sous la responsabilité du
+secrétaire général du Parlement.
+2 Le Secrétariat du Parlement :
+
+a) organise les séances du Parlement, du Bureau et des commissions,
+d’entente avec les présidents respectifs;
+b) assiste aux séances et en tient le procès-verbal;
+c) exécute les tâches qui lui sont attribuées par le Bureau;
+d) expédie les affaires administratives du Parlement;
+e) réunit la documentation et les informations nécessaires au Bureau, aux
+commissions ainsi qu’aux députés dans la mesure où l’exige le travail
+parlementaire;
+f) veille à la conservation des archives du Parlement;
+g) rédige et signe, avec le président, le procès-verbal des séances du
+Parlement ainsi que tous les actes qui émanent de ce dernier;
+h) prépare le projet de budget du Parlement à l'intention du Bureau et tient la
+comptabilité du Parlement;
+i) exerce toute autre attribution conférée par la législation.
+3 Sur proposition du Bureau, le Parlement élit, pour la législature, le secrétaire
+
+général du Parlement selon la procédure prévue par l'article 50 de la présente
+loi et les articles 77 et 78 du règlement du Parlement de la République et
+Canton du Jura5). Le secrétaire général du Parlement est rééligible.
+4 La période de fonction du secrétaire général du Parlement débute le 1er janvier
+
+de l'année qui suit l'élection et se termine le 31 décembre de la dernière année
+de la législature. En cas de vacance, le poste est repourvu pour le reste de la
+période.
+
+10
+
+171.21
+Pour l’accomplissement des tâches relatives au fonctionnement du
+Parlement, le secrétaire général ne reçoit d’instructions que du Parlement et
+des organes de celui-ci et en est responsable devant eux.
+5
+
+6 Le Secrétariat du Parlement est rattaché administrativement à la Chancellerie
+
+d’Etat. Il bénéficie du concours
+l’accomplissement de ses tâches.
+
+d’autres
+
+services
+
+de
+
+l’Etat
+
+pour
+
+CHAPITRE V : Fonctionnement
+SECTION 1 : Interventions parlementaires
+Initiative
+parlementaire
+a) Objet
+
+Art. 35 Tout député a le droit de proposer, par le dépôt d’une initiative
+parlementaire rédigée de toutes pièces, l’adoption, la modification ou
+l’abrogation d’une disposition constitutionnelle, d’une loi ou d’un décret.
+
+b) Procédure
+devant la
+commission
+
+Art. 36 Si le Parlement décide de donner suite à l’initiative parlementaire,
+l’examen de cette dernière est confié à une commission par le Bureau. En cas
+de vote négatif, l’initiative est éliminée.
+
+c) Consultation
+du Gouvernement
+
+Art. 37
 La commission soumet le résultat de ses délibérations au
 Gouvernement, qui peut lui proposer des amendements et lui soumettre un
 contre-projet.
 
-Consultation des
-milieux
+d) Consultation
+des milieux
 intéressés
 
-Art. 26 En règle générale, la commission consulte les milieux intéressés.
+Art. 38 En règle générale, la commission consulte les milieux intéressés.
 
-Procédure
+e) Procédure
 devant le
 Parlement
 
-Art. 27 1 La commission propose au Parlement l’adoption du projet, son refus
+Art. 39 1 La commission propose au Parlement l’adoption du projet, son refus
 ou l’adoption d’un projet modifié, dans les deux ans qui suivent la décision du
 Parlement de donner suite à l’initiative parlementaire.
-2
+2 La procédure devant le Parlement est la même que pour les projets de lois
 
-La procédure devant le Parlement est la même que pour les projets
-d’articles constitutionnels, de lois ou de décrets élaborés par le
-Gouvernement.
-SECTION 4 : Autres interventions parlementaires
+élaborés par le Gouvernement.
 Motion
 
-Art. 28 La motion charge le Gouvernement de présenter un projet de
-disposition constitutionnelle, de loi ou de décret, ou lui donne des instructions
-impératives au sujet de mesures à prendre ou de propositions à soumettre.
+Art. 40 La motion charge le Gouvernement de présenter un projet de
+disposition constitutionnelle, de loi ou de décret, lui donne des instructions
+impératives au sujet de mesures à prendre ou de propositions à soumettre ou
+lui adresse des recommandations sur des mesures à prendre dans un domaine
+de sa compétence.
+
+11
+
+171.21
 
 Postulat
 
-Art. 29 Le postulat invite le Gouvernement à faire une étude sur une question
+Art. 41 Le postulat invite le Gouvernement à faire une étude sur une question
 déterminée et à déposer un rapport et des propositions.
 
 Interpellation
 
-Art. 30
+Art. 42
 L’interpellation est une demande d’explication adressée au
 Gouvernement sur n’importe quel objet ressortissant à la politique ou à
 l’administration du Canton.
 
 Question écrite
 
-Art. 31 La question écrite porte sur toute matière qui peut faire l’objet d’une
+Art. 43 La question écrite porte sur toute matière qui peut faire l’objet d’une
 interpellation.
 
 Question orale
 
-Art. 32 La question orale porte sur n’importe quel objet ressortissant à la
-politique du Canton.
+Art. 44 La question orale porte sur n’importe quel objet d’actualité ressortissant
+à la politique du Canton.
 
 Résolution
 
-Art. 33 La résolution est une déclaration sans effet obligatoire et consiste
+Art. 45 La résolution est une déclaration sans effet obligatoire et consiste
 notamment en un vœu, une protestation ou un message.
 
-9
+Intervention
+cantonale en
+matière fédérale
+
+Art. 46 1 Tout député, par la voie de l’intervention cantonale en matière
+fédérale, peut déposer un projet d’initiative cantonale en matière fédérale, une
+demande de référendum en matière fédérale ou la convocation d’une séance
+extraordinaire des Chambres fédérales.
+2
+
+Si une intervention cantonale en matière fédérale visant à user du droit
+d’initiative en matière fédérale est adoptée par le Parlement, elle est transmise
+aux Chambres fédérales compétentes à l’issue du délai référendaire ou dès
+son adoption par le peuple.
+Motion interne
+
+Art. 47 Tout député a le droit de demander, sous forme de motion interne,
+qu’un objet concernant exclusivement le Parlement soit mis en discussion.
+SECTION 2 : Pétition
+Art. 48 1 Toute pétition adressée au Parlement est examinée par une
+commission permanente compétente à raison de la matière.
+2 Si la commission accepte de donner suite à la pétition, elle la soumet au
+
+plénum du Parlement.
+3 Si la commission refuse de donner suite à la pétition, elle demande au Bureau
+
+d'en prendre acte et de ne pas la soumettre au plénum du Parlement.
+
+12
 
 171.21
 
-Motion interne
-
-Art. 34 Tout député a le droit de demander, sous forme de motion interne,
-qu’un objet concernant exclusivement le Parlement soit mis en discussion.
-SECTION 4BIS : Pétition7)
-
-Pétition
-
-Art. 34a7) 1 Toute pétition adressée au Parlement est examinée par une
-commission permanente compétente à raison de la matière.
-2
-
-L'avis de la commission ainsi que la décision éventuelle du Parlement
-relatifs à une pétition sont adressés au(x) pétitionnaire(s).
-3 Si la commission accepte de donner suite à la pétition, elle la soumet au
-
-plénum du Parlement.
 4
 
-Si la commission refuse de donner suite à la pétition, elle demande au
-Bureau d'en prendre acte et de ne pas la soumettre au plénum du Parlement.
-SECTION 5 : Procédure parlementaire
+La suite apportée à une pétition est communiquée aux pétitionnaires,
+respectivement à leurs représentants désignés lors du dépôt.
+SECTION 3 : Procédure parlementaire
 Quorum et
 majorité absolue
 
-Art. 35 1 Les délibérations et les décisions du Parlement, du Bureau et des
+Art. 49 1 Les délibérations et les décisions du Parlement, du Bureau et des
 commissions ne sont valables que si la majorité des membres sont présents.
-2 Les décisions sont prises à la majorité absolue des votants.
-3 Toutefois, elles sont prises à la majorité des deux tiers des soixante députés
+2 Sous réserve des alinéas 3 et 4, les décisions sont prises à la majorité absolue
 
-en application de l'article 123a de la Constitution cantonale 1).10)
+des votants, les abstentions n’étant pas prises en compte.
+3 Elles
+
+sont prises à la majorité des deux tiers des soixante députés en
+application de l'article 123a de la Constitution cantonale1).
+4 Le règlement peut prévoir une majorité qualifiée pour l’adoption de certains
+
+objets.
 Elections
 
-Art. 36 Les élections ont lieu au scrutin secret selon le système majoritaire.
+Art. 50 Les élections ont lieu au scrutin secret selon le système majoritaire.
 
 Langue
 
-Art. 37 Les députés s’expriment en français.
+Art. 51 Les députés s’expriment en français.
 
 Deuxième
 lecture
 
-Art. 38 1 Les projets de dispositions constitutionnelles, de lois et de décrets
+Art. 52 1 Les projets de dispositions constitutionnelles, de lois et de décrets
 font l’objet de deux lectures.
 2 Le texte adopté est publié au Journal officiel après chaque lecture.
 3 Un intervalle d’une semaine au moins doit séparer les deux lectures.
+4 Lorsque le Parlement accepte l’entrée en matière lors de la première lecture,
 
-10
+celle-ci est acquise pour la deuxième lecture.
+5 Lorsqu’un projet fait l’objet d’un refus d’entrée en matière en première lecture,
+
+il doit être soumis à un nouveau vote portant sur l’entrée en matière lors d’une
+séance ultérieure.
+SECTION 4 : Discipline
+Art. 53 1 Lors des séances du plénum, le président veille au bon déroulement
+des débats et à la bienséance des députés.
+Les députés s’expriment sans faire de digression et en observant les
+convenances parlementaires.
+2
+
+13
 
 171.21
+3 Le président rappelle à l’ordre le député qui ne respecte pas ses devoirs. En
 
+cas de récidive, il lui retire la parole.
+4 Si les délibérations sont troublées, le président avertit le perturbateur et, au
+
+besoin, suspend la séance.
+SECTION 5 :
+
+Responsabilité
+disciplinaire des
+magistrats élus
+par le Parlement
+
+Procédure disciplinaire à l’égard des magistrats élus par le
+Parlement
+
+Art. 54 1 Les magistrats élus par le Parlement auxquels la loi d’organisation
+judiciaire6) n’est pas applicable sont passibles de sanctions disciplinaires lorsqu’ils se rendent coupables de violations graves des devoirs de leur charge.
+2 Sont notamment réputés violations graves des devoirs de la charge :
+
+a) l’omission répétée, intentionnellement ou par négligence grave, d’accomplir
+un acte que la loi ordonne;
+b) l’abus manifeste ou répété du pouvoir de la charge, commis
+intentionnellement ou par négligence grave;
+c) l’atteinte grave à la dignité de la charge.
+3
+
+Le pouvoir disciplinaire à leur égard est exercé par une commission
+disciplinaire composée du président et du premier vice-président du Parlement,
+du président de la commission parlementaire chargée de la gestion, du
+président du Gouvernement et du président du Tribunal cantonal. Le président
+du Parlement la préside. Une procédure disciplinaire pendante à la fin de
+l'année civile est traitée jusqu'à son terme par la commission dans la
+composition qui était la sienne lors de l'introduction de la procédure.
+4 Les sanctions disciplinaires sont les suivantes :
+
+a) la menace de destitution, infligée sous forme d’avertissement;
+b) l'amende jusqu'à 5 000 francs;
+c) le transfert dans une classe inférieure de traitement;
+d) la destitution.
+5 Pour le surplus, les articles 68 à 70 de la loi d’organisation judiciaire 6) sont
+
+applicables par analogie.
 SECTION 6 : Financement
 Frais de
 fonctionnement
 
-Art. 39 1 L’Etat assume les frais de fonctionnement du Parlement dans le
-cadre du budget de l’Etat.
+Art. 55 1 L’Etat assume les frais de fonctionnement du Parlement dans le cadre
+du budget de l’Etat.
+
+14
+
+171.21
 2 Les frais de fonctionnement comprennent notamment :
 
-a) les indemnités de séance et de déplacement versées aux députés;
+a) les indemnités de séance et de déplacement versées aux députés ainsi que
+d’autres compensations de frais;
 b) les indemnités supplémentaires pour l’exercice de charges particulières
 (présidence, scrutateurs, etc.);
-c) les indemnités annuelles en faveur des groupes en couverture de leurs
-frais de secrétariat et en faveur des députés qui ne font partie d’aucun
-groupe;
+c) les indemnités annuelles en faveur des groupes en couverture de leurs frais
+de secrétariat et en faveur des députés qui ne font partie d’aucun groupe;
 d) les honoraires et les autres indemnités versés à des experts;
-e) les frais du Secrétariat du Parlement;
+e) les frais du Secrétariat du Parlement, y compris les investissements
+nécessaires à l’équipement des salles de séance;
 f) les frais des organismes ou des associations interparlementaires dont le
 Parlement fait partie.
 3 Le Parlement fixe, par voie d’arrêté, le montant des différentes indemnités.
 
-CHAPITRE IV : Relations extérieures du Parlement
+CHAPITRE VI : Relations extérieures du Parlement
 SECTION 1 : Relations avec le Gouvernement
 Présence aux
 séances
 
-Art. 40 1 Le Gouvernement assiste aux séances du Parlement et rapporte sur
-tous les objets qu’il lui soumet ou sur lesquels il est requis de donner son
-avis. Cette même faculté appartient à chacun de ses membres. La présence
-d’employés de l’administration cantonale dans la salle des débats est
-autorisée lorsqu’elle est souhaitée par un ministre.15)
+Art. 56 1 Le Gouvernement assiste aux séances du Parlement et rapporte sur
+tous les objets qu’il lui soumet ou sur lesquels il est requis de donner son avis.
+Cette même faculté appartient à chacun de ses membres. La présence
+d’employés de l’administration cantonale dans la salle des débats est autorisée
+lorsqu’elle est souhaitée par un ministre.
 2 Le président du Gouvernement assiste aux séances du Bureau avec voix
 
-consultative. Il peut se faire représenter par un autre ministre.
-3 Les membres du Gouvernement peuvent assister avec voix consultative aux
+consultative. Il peut se faire représenter par un autre ministre et assister du
+chancelier d’Etat.
+3 Les membres du Gouvernement peuvent assister, avec voix consultative, aux
 
-séances des commissions. Ils peuvent se faire représenter.
+séances des commissions. Ils peuvent s’y faire représenter.
+4 Le Bureau
+
+et les commissions peuvent toutefois décider de siéger hors de la
+présence du Gouvernement.
 Surveillance
 
-Art. 41 1 Dans le cadre de ses attributions de haute surveillance sur le
-Gouvernement et l’administration, le Parlement a droit à toutes les
-informations nécessaires de la part du Gouvernement ou du chef de
-département désigné par lui. Seul un intérêt public ou privé prépondérant peut
-s’opposer à la révélation d’une information.
-
-11
-
-171.21
+Art. 57 1 Dans le cadre de ses attributions de haute surveillance sur le
+Gouvernement et l’administration, le Parlement a droit à toutes les informations
+nécessaires de la part du Gouvernement ou du chef de département désigné
+par lui. Seul un intérêt public ou privé prépondérant peut s’opposer à la
+révélation d’une information. Au besoin, une information peut être donnée sous
+le sceau de la confidentialité à un organe du Parlement.
 2 Le président du Parlement a en tout temps le droit de prendre connaissance
 
 du résultat des délibérations du Gouvernement.
+15
+
+171.21
 3
 
 Le Parlement, le Bureau ou la commission compétente peut charger le
@@ -590,57 +853,59 @@ réponses aux interventions ni aux différents rapports et programmes d’activi
 présentés par le Gouvernement au Parlement.
 4
 
-5 Le rapport d’activité du Contrôle des finances est soumis à l’approbation du
+5 Le droit du Parlement d’accéder aux informations appartient au plénum et aux
+
+organes du Parlement mais pas individuellement aux députés, sous réserve
+des réponses à leurs interventions.
+6 Le rapport d’activité du Contrôle des finances est soumis à l’approbation du
 
 Parlement.
 SECTION 2 : Relations avec les autorités judiciaires
 Rapport d’activité
 
-Art. 42 Le Tribunal cantonal soumet à l’approbation du Parlement un rapport
+Art. 58 Le Tribunal cantonal soumet à l’approbation du Parlement un rapport
 annuel qui rend compte de la gestion des affaires traitées par les autorités
 judiciaires du Canton.
 
 Autres mesures
 de surveillance
 
-Art. 43 1 Le Parlement, par le Bureau ou la commission compétente, peut
+Art. 59 1 Le Parlement, par le Bureau ou la commission compétente, peut
 prendre d’autres mesures en vue de l’examen de la gestion des affaires des
 autorités judiciaires; il peut notamment demander à une autorité judiciaire des
 informations sur l’avancement d’un dossier ou sur son fonctionnement.
 Il n’appartient pas au Parlement de vérifier l’application du droit par les
-autorités judiciaires ni de leur donner des instructions ou des directives dans
-ce domaine.
+autorités judiciaires ni de leur donner des instructions ou des directives dans ce
+domaine.
 2
 
-3 A la demande de la commission concernée, le Tribunal cantonal indique la
+3
+
+La commission concernée auditionne au moins une fois par année les
+représentants des différentes instances judiciaires.
+4 A la demande de la commission concernée, le Tribunal cantonal indique la
 
 pratique des autorités judiciaires en matière d’application de certaines normes
 édictées par le Parlement.
-Cour
-constitutionnelle
-
-Art. 44 Le Parlement tranche les conflits de compétence dans lesquels la
-Cour constitutionnelle est partie.
 SECTION 3 : Relations avec les établissements cantonaux autonomes
-
 Rapports
 d’activité
 
-Art. 455) Les rapports d’activité des établissements cantonaux autonomes
-(Caisse de pensions, Etablissement cantonal d'assurance immobilière et de
+Art. 60 Les rapports d’activité des établissements cantonaux autonomes (Caisse de pensions, Etablissement cantonal d'assurance immobilière et de
 prévention, Hôpital du Jura) sont soumis à l’approbation du Parlement.
-12
+
+16
 
 171.21
 
 Autres mesures
 de surveillance
 
-Art. 46 1 Le Parlement ou le Bureau ou la commission compétente peut
-prendre d’autres mesures en vue de l’examen de la gestion des affaires des
-établissements cantonaux autonomes mentionnés à l’article 45; il peut
-notamment demander à un établissement cantonal autonome des
-renseignements sur un aspect particulier de ses activités.
+Art. 61 1 Le Parlement, le Bureau ou la commission compétente peut prendre
+d’autres mesures en vue de l’examen de la gestion des affaires des
+établissements cantonaux autonomes mentionnés à l’article 60; des
+renseignements sur un aspect particulier de ses activités peuvent notamment
+être demandés à un établissement cantonal autonome.
 Le Parlement peut établir des recommandations à l’intention de ces
 établissements cantonaux autonomes mais il n’est pas compétent pour leur
 donner des instructions ou des directives.
@@ -649,23 +914,24 @@ donner des instructions ou des directives.
 SECTION 4 : Relations avec le public
 Séances
 
-Art. 47 1 Des places sont réservées au public dans la salle du Parlement.
-2 Toute manifestation est interdite dans l’enceinte du Parlement.
+Art. 62 1 Des places sont réservées au public dans la salle du Parlement.
+2 Les manifestations sont interdites dans la salle du Parlement.
+3 Toute manifestation dans l’enceinte du Parlement est soumise à autorisation
 
+du Secrétariat du Parlement et peut être soumise à certaines conditions.
 SECTION 5 : Relations avec la presse
 Séances
 
-Art. 48 1 Les représentants de la presse disposent de places réservées.
+Art. 63 1 Les représentants de la presse disposent de places réservées.
 2 Durant les débats, les prises de vue et de son ainsi que les retransmissions
 
-sont autorisées.3)
-3 …4)
-
+sont autorisées. Les représentants des médias doivent se conformer aux
+consignes données par le président.
 Documentation
 et information
 
-Art. 49 1 Le Secrétariat du Parlement adresse aux représentants des médias
-les documents remis à l’ensemble des députés.
+Art. 64 1 Le Secrétariat du Parlement adresse aux représentants des médias
+les documents publics remis à l’ensemble des députés.
 2 Le Bureau informe le public et les représentants des médias sur des objets
 
 particuliers.
@@ -673,157 +939,79 @@ particuliers.
 
 le public de manière appropriée sur les travaux en cours et les décisions des
 commissions.
-CHAPITRE V : Dispositions finales
-Dispositions
-d’application
-
-Art. 50 Le Parlement édicte les dispositions d’application de la présente loi.
-
-13
-
-171.21
-
-Référendum
-
-Art. 51 La présente loi est soumise au référendum facultatif.
-
-Entrée en
-vigueur
-
-Art. 52 La présente loi entre en vigueur le 1er mars 1999.
-Delémont, le 9 décembre 1998
-
-AU NOM DU PARLEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : André Henzelin
-Le vice-chancelier : Jean-Claude Montavon
-
-1)
-
-RSJU 101
-RSJU 161.1
-3) Nouvelle teneur selon l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information
-et l'accès aux documents officiels, en vigueur depuis le 1er mars 2003 RSJU 170.801
-4) Abrogé par l'article 23, alinéa 2, de la loi du 4 décembre 2002 sur l'information et l'accès
-aux documents officiels, en vigueur depuis le 1er mars 2003 (RSJU 170.801)
-5) Nouvelle teneur selon le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars
-2007
-6) Abrogé par le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars 2007.
-Introduit par le ch. I de la loi du 17 décembre 2014 modifiant les actes législatifs liés au
-rattachement administratif du Secrétariat du Parlement à la Chancellerie d'Etat, en vigueur
-depuis le 1er août 2015
-7) Introduit(e) par le ch. l de la loi du 13 décembre 2006, en vigueur depuis le 1 er mars 2007.
-Abrogé par le ch. I de la loi du 17 décembre 2014 modifiant les actes législatifs liés au
-rattachement administratif du Secrétariat du Parlement à la Chancellerie d'Etat, en vigueur
-depuis le 1er août 2015
-8) Nouvelle teneur selon le ch. IIl de la loi du 1 er septembre 2010 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1 er décembre 2010
-9) Nouvelle teneur selon le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
-1er janvier 2011
-10) Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
-11) Introduit par le ch. l de la loi du 8 décembre 2010, en vigueur depuis le 1 er août 2011
-12) Nouvelle teneur selon le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1 er juillet
-2012
-13) Introduit par le ch. I de la loi du 28 mars 2012, en vigueur depuis le 1 er juillet 2012
-14) RSJU 171.211
-15) Nouvelle teneur selon le ch. II de la loi du 1 er octobre 2014 portant modification des actes
-législatifs liés au changement de statut des magistrats, fonctionnaires, employés de l’Etat
-et des enseignants, en vigueur depuis le 1er janvier 2015
-2)
-
-14
-
-171.21
-
-TABLE DES MATIERES
-Article
-CHAPITRE PREMIER : Dispositions générales
-Objet .............................................................................................................................. 1
-Rôle du Parlement ......................................................................................................... 2
-Attributions du Parlement .............................................................................................. 3
-Composition du Parlement............................................................................................. 4
-Siège du Parlement ....................................................................................................... 5
-Séances ......................................................................................................................... 6
-Publicité des débats ....................................................................................................... 7
-Secrétariat du Parlement ............................................................................................... 8
-CHAPITRE II : Statut du député
-Début et fin du mandat .................................................................................................. 9
-Droits ........................................................................................................................... 10
-Groupes parlementaires .............................................................................................. 11
-Indépendance .............................................................................................................. 12
-Immunité ...................................................................................................................... 13
-Devoirs ........................................................................................................................ 14
-Obligation de signaler les intérêts .............................................................................. 14a
-Récusation
-a) Cas ........................................................................................................................ 14b
-b) Procédure ............................................................................................................... 14c
-c) Effet ....................................................................................................................... 14d
-Discipline ..................................................................................................................... 15
-Election des suppléants ............................................................................................... 16
-Droits et devoirs des suppléants .................................................................................. 17
-CHAPITRE III : Organisation et fonctionnement du Parlement
-SECTION 1 : Organes du Parlement
-Président et vice-présidents......................................................................................... 18
-Bureau ......................................................................................................................... 19
-Commissions ............................................................................................................... 20
-(article 20a abrogé)
-
-15
-
-171.21
-Article
-SECTION 2 : Séances
-Convocation, ajournement et clôture ............................................................................ 21
-Hôtes et observateurs .................................................................................................. 22
-SECTION 3 : Initiative parlementaire
-Objet ............................................................................................................................ 23
-Procédure devant la commission ................................................................................. 24
-Consultation du Gouvernement.................................................................................... 25
-Consultation des milieux intéressés ............................................................................. 26
-Procédure devant le Parlement .................................................................................... 27
-SECTION 4 : Autres interventions parlementaires
-Motion .......................................................................................................................... 28
-Postulat ........................................................................................................................ 29
-Interpellation................................................................................................................. 30
-Question écrite ............................................................................................................. 31
-Question orale .............................................................................................................. 32
-Résolution .................................................................................................................... 33
-Motion interne .............................................................................................................. 34
-Pétition ....................................................................................................................... 34a
-SECTION 5 : Procédure parlementaire
-Quorum et majorité absolue ......................................................................................... 35
-Elections ...................................................................................................................... 36
-Langue ......................................................................................................................... 37
-Deuxième lecture ......................................................................................................... 38
-SECTION 6 : Financement
-Frais de fonctionnement ............................................................................................... 39
-CHAPITRE IV : Relations extérieures du Parlement
-SECTION 1 : Relations avec le Gouvernement
-Présence aux séances ................................................................................................. 40
-Surveillance.................................................................................................................. 41
-SECTION 2 : Relations avec les autorités judiciaires
-Rapport d’activité ......................................................................................................... 42
-16
-
-171.21
-Article
-Autres mesures de surveillance ................................................................................... 43
-Cour constitutionnelle .................................................................................................. 44
-SECTION 3 : Relations avec les établissements cantonaux autonomes
-Rapports d’activité ....................................................................................................... 45
-Autres mesures de surveillance ................................................................................... 46
-SECTION 4 : Relations avec le public
-Séances ....................................................................................................................... 47
-SECTION 5 : Relations avec la presse
-Séances ....................................................................................................................... 48
-Documentation et information ...................................................................................... 49
-CHAPITRE V : Dispositions finales
-Dispositions d’application ............................................................................................ 50
-Référendum ................................................................................................................. 51
-Entrée en vigueur ........................................................................................................ 52
 
 17
 
 171.21
 
+CHAPITRE VII : Dispositions finales
+Modifications du
+droit en vigueur
+
+Art. 65 1 La loi sur les droits politiques7) est modifiée comme il suit :
+Article 47, alinéas 3 et 4
+…8)
+La loi d’introduction du Code de procédure pénale suisse (LiCPP) 2) est
+modifiée comme il suit :
+2
+
+Articles 23a à 23c
+…8)
+3 La loi d’organisation judiciaire (LOJ)6) est modifiée comme il suit :
+
+Article 11a
+Abrogé.
+Dispositions
+d’application
+
+Art. 66 Le Parlement édicte les dispositions d’application de la présente loi.
+
+Référendum
+
+Art. 67 La présente loi est soumise au référendum facultatif.
+
+Abrogation
+
+Art. 68 La loi d’organisation du Parlement de la République et Canton du Jura
+du 9 décembre 1998 est abrogée.
+
+Entrée en
+vigueur
+
+Art. 69 La présente loi entre en vigueur le 16 décembre 2020.
+Delémont, le 30 septembre 2020
+
+AU NOM DU PARLEMENT DE LA
+REPUBLIQUE ET CANTON DU JURA
+Le président : Eric Dobler
+Le secrétaire : Jean-Baptiste Maître
+
 18
+
+171.21
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+9)
+
+RSJU 101
+RSJU 321.1
+RS 311.0
+RSJU 441.21
+RSJU 171.211
+RSJU 181.1
+RSJU 161.1
+Texte inséré dans ladite loi
+RSJU 173.11
+
+19
+
+171.21
+
+20
