@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.03.1"
 title: "RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6f858361-5825-45ff-8f41-7386eb008ae4/html"
+version: "2020-12-16"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bb1a5a85-7a7e-4e39-8215-654b2002b238/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22167"
 format: "portal-html"
 ---
@@ -41,9 +41,9 @@ arrête
 
 ###### Art. 2 Autorités compétentes
 
-<sup>1</sup> Le Département de la santé et de l'action sociale (ci-après : le département) est l'autorité compétente pour octroyer, renouveler, limiter ou retirer toute autorisation d'exploiter et de diriger ainsi que pour exercer la surveillance des établissements.
+<sup>1</sup> Le Département de la santé et de l'action sociale (ci-après : le département)[^6] est l'autorité compétente pour octroyer, renouveler, limiter ou retirer toute autorisation d'exploiter et de diriger ainsi que pour exercer la surveillance des établissements.
 
-<sup>2</sup> Pour l'exécution de ses tâches, il dispose du service en charge de la santé publique (ci-après : le service) ainsi que du service en charge des assurances sociales et de l'hébergement. Ces services peuvent faire appel à des experts.
+<sup>2</sup> Pour l'exécution de ses tâches, il dispose du service en charge de la santé publique (ci-après : le service)[^6] ainsi que du service en charge des assurances sociales et de l'hébergement. Ces services peuvent faire appel à des experts.
 
 <sup>3</sup> Les articles 15b à 15g LSP[^3] sont réservés, notamment en ce qui concerne les compétences des commissions d'examen des plaintes.
 
@@ -182,7 +182,7 @@ arrête
 
 <sup>2</sup> Elle veille notamment au respect des directives du département concernant la prévention, la surveillance et le contrôle des maladies transmissibles.
 
-###### Art. 18 Responsabilité infirmière[^6]
+###### Art. 18 Responsabilité infirmière[^7]
 
 <sup>1</sup> La personne assumant la responsabilité des soins infirmiers au sens de l'article 149b LSP[^3] doit justifier d'une activité de 80 % au moins sous réserve d'une autre organisation agréée par le département.
 
@@ -203,7 +203,7 @@ arrête
 
 <sup>1</sup> Les personnes assumant les responsabilités médicales et infirmières sont subordonnées au responsable d'exploitation de l'établissement.
 
-###### Art. 20 Autres personnes responsables[^7]
+###### Art. 20 Autres personnes responsables[^8]
 
 <sup>1</sup> Le cas échéant, l'établissement désigne les personnes qualifiées pour assumer la responsabilité :
 
@@ -256,7 +256,7 @@ arrête
 
 ###### Art. 26 Transmission des données personnelles
 
-<sup>1</sup> L'établissement est tenu de fournir les données requises à l'élaboration des statistiques fédérales et cantonales ainsi que les données nécessaires aux activités et aux études relatives à la politique sanitaire vaudoise, à moins qu'elles ne soient disponibles par ailleurs. Les dispositions des lois fédérales[^8] et cantonales[^9] sur la protection des données sont réservées.
+<sup>1</sup> L'établissement est tenu de fournir les données requises à l'élaboration des statistiques fédérales et cantonales ainsi que les données nécessaires aux activités et aux études relatives à la politique sanitaire vaudoise, à moins qu'elles ne soient disponibles par ailleurs. Les dispositions des lois fédérales[^9] et cantonales[^10] sur la protection des données sont réservées.
 
 # Titre IV Médicaments, stockage de sang et de produits sanguins
 
@@ -274,15 +274,15 @@ arrête
 
 <sup>5</sup> Les dispositions des articles 27 à 33 sont applicables par analogie aux autres établissements mentionnés à l'article 117 LSP[^3] .
 
-###### Art. 28 Responsable[^10]
+###### Art. 28 Responsable[^11]
 
-<sup>1</sup> La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer dont le nom est transmis au service. Son taux d'activité et son cahier des charges sont fixés par écrit.
+<sup>1</sup> La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer et titulaire d'une formation postgrade en pharmacie hospitalière ou d'une formation jugée équivalente. Son nom est transmis au service.
 
 <sup>2</sup> Les établissements qui détiennent des médicaments pour les patients ou résidents au sens de l'article 27, alinéa 4 désignent un professionnel de la santé ayant les connaissances requises comme responsable du stockage des médicaments et l'annoncent au service. Son taux d'activité et son cahier des charges doivent être fixés par écrit.
 
 <sup>3</sup> Le responsable du stockage des médicaments au sens de l'article 28, alinéa 2 réfère au médecin pour les questions relatives à la prescription médicamenteuse et au pharmacien fournisseur des médicaments pour les questions relatives à leur remise et à leur administration.
 
-###### Art. 29 Locaux et équipements[^11]
+###### Art. 29 Locaux et équipements[^12]
 
 <sup>1</sup> Les locaux où sont stockés des médicaments doivent être adaptés aux activités effectuées et inaccessibles aux personnes non autorisées.
 
@@ -290,7 +290,7 @@ arrête
 
 <sup>3</sup> La pharmacie est pourvue des équipements adéquats afin de garantir le respect des règles de qualité des médicaments, d'hygiène et de sécurité.
 
-<sup>4</sup> L'étiquetage, le conditionnement et les conditions de conservation des médicaments doivent être conformes aux exigences de la Pharmacopée Helvétique.
+<sup>4</sup> L'étiquetage, le conditionnement et les conditions de conservation des médicaments doivent être conformes aux exigences de la pharmacopée.
 
 <sup>5</sup> Les locaux et réfrigérateurs doivent faire l'objet d'un contrôle de la température.
 
@@ -314,9 +314,9 @@ arrête
 
 <sup>1</sup> La législation fédérale et les dispositions cantonales d'exécution sont applicables.
 
-###### Art. 32 Stupéfiants[^12]
+###### Art. 32 Stupéfiants[^13]
 
-<sup>1</sup> La législation fédérale sur les stupéfiants[^13] et les dispositions cantonales d'exécution[^14] sont applicables . En particulier :
+<sup>1</sup> La législation fédérale sur les stupéfiants[^14] et les dispositions cantonales d'exécution[^15] sont applicables . En particulier :
 
 - les stupéfiants doivent être détenus sous clé séparément des autres médicaments ;
 - une comptabilité des stupéfiants doit être tenue ;
@@ -509,7 +509,7 @@ arrête
 
 ## Chapitre V Etablissements médico-sociaux
 
-###### Art. 60 Définition[^15]
+###### Art. 60 Définition[^16]
 
 <sup>1</sup> Les EMS sont des établissements destinés à soigner, héberger et accompagner des personnes dont la dépendance ou la perte d'autonomie nécessite de l'aide, une surveillance ou des soins mais non une hospitalisation.
 
@@ -519,7 +519,7 @@ arrête
 
 <sup>3</sup> Les séjours peuvent être de courte ou de longue durée.
 
-###### Art. 60a Missions des EPSM[^16]
+###### Art. 60a Missions des EPSM[^17]
 
 <sup>1</sup> Chaque EPSM se choisit l'une des trois missions spécifiques suivantes :
 
@@ -539,7 +539,7 @@ arrête
 
 <sup>2</sup> Ce projet doit être validé par le service.
 
-###### Art. 63 Personnel[^17]
+###### Art. 63 Personnel[^18]
 
 <sup>1</sup> Le département fixe la dotation minimale en personnel soignant dans l'EMS en tenant compte du financement des soins requis évalués au moyen de l'outil reconnu.
 
@@ -557,7 +557,7 @@ arrête
 
 <sup>1</sup> Le département édicte des recommandations relatives aux conditions de délégations d'actes médicaux après avoir consulté les associations professionnelles concernées.
 
-###### Art. 66 Architecture et équipement[^18]
+###### Art. 66 Architecture et équipement[^19]
 
 <sup>1</sup> Le département fixe des exigences minimales en matière architecturale, d'équipement, d'organisation des locaux et des circulations.
 
@@ -621,7 +621,7 @@ arrête
 
 <sup>3</sup> Une procédure ordinaire est introduite sans délai.
 
-<sup>4</sup> Au surplus, la loi sur la procédure administrative[^19] est applicable.
+<sup>4</sup> Au surplus, la loi sur la procédure administrative[^20] est applicable.
 
 ###### Art. 72 Instruction
 
@@ -647,13 +647,17 @@ arrête
 
 <sup>1</sup> Les hôpitaux et les cliniques disposent d'un délai d'une année dès l'entrée en vigueur du présent règlement pour satisfaire aux conditions de l'article 43, alinéas 2 et 4. Le département peut prolonger ce délai de six mois au maximum.
 
-###### Art. 75a Dispositions transitoires du règlement modifiant du 27.06.2018[^20]
+###### Art. 75a Dispositions transitoires du règlement modifiant du 27.06.2018[^21]
 
 <sup>1</sup> Pour une période transitoire allant du 1er janvier 2018 au 31 décembre 2022, les EPSM doivent solliciter l'attribution de mandats annuels de prestations par le département, portant sur les éléments suivants :
 
 - a. indication de la mission de l'EPSM ;
 - b. dotation et niveau de formation du personnel de soins et socio-éducatif, en fonction de la mission ;
 - c. engagement de l'EPSM à fournir des informations permettant de vérifier le respect de la législation, notamment en matière d'affectation des ressources allouées et de règles comptables et financières.
+
+###### Art. 75b Dispositions transitoires du règlement modifiant du 16 décembre 2020[^22]
+
+<sup>1</sup> Les pharmaciens responsables au sein des pharmacies d'établissement qui ne remplissent pas les conditions de l'article 28 alinéa 1 à l'entrée en vigueur de cette disposition peuvent continuer à exercer leur activité.
 
 ###### Art. 76 Abrogation
 
@@ -668,20 +672,21 @@ arrête
 [^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^4]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 [^5]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
-[^6]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.01.2018; Introduction Al. 4bis; entrée en vigueur au 01.01.2018)
-[^7]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
-[^8]: Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
-[^9]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
-[^10]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
-[^11]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 4; entrée en vigueur au 16.12.2020; Introduction Art. 75b; entrée en vigueur au 16.12.2020)
-[^12]: Historique: Modif. 3 du 13.08.2025 (Modification Al. 1, Tiret 1; entrée en vigueur au 01.10.2025)
-[^13]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
-[^14]: Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
-[^15]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
-[^16]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 60a; entrée en vigueur au 01.01.2018)
-[^17]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 3; entrée en vigueur au 01.01.2018)
-[^18]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
-[^19]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^20]: Correspond à l'article 2 du réglement modifiant du 27.06.2018
-[^21]: Voir les sections RS et RSV 812.1
-[^22]: Voir l'organigramme de l'Etat de Vaud
+[^6]: Voir l'organigramme de l'Etat de Vaud
+[^7]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 2,3,4; entrée en vigueur au 01.01.2018; Introduction Al. 4bis; entrée en vigueur au 01.01.2018)
+[^8]: Historique: Modif. 1 du 27.06.2018 (Modification Al. 1; entrée en vigueur au 01.01.2018)
+[^9]: Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
+[^10]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+[^11]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 16.12.2020)
+[^12]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 4; entrée en vigueur au 16.12.2020)
+[^13]: Historique: Modif. 3 du 13.08.2025 (Modification Al. 1, Tiret 1; entrée en vigueur au 01.10.2025)
+[^14]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[^15]: Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
+[^16]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
+[^17]: Historique: Modif. 1 du 27.06.2018 (Introduction Art. 60a; entrée en vigueur au 01.01.2018)
+[^18]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 3; entrée en vigueur au 01.01.2018)
+[^19]: Historique: Modif. 1 du 27.06.2018 (Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^20]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^21]: Correspond à l'article 2 du réglement modifiant du 27.06.2018
+[^22]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 75b; entrée en vigueur au 16.12.2020)
+[^23]: Voir les sections RS et RSV 812.1
