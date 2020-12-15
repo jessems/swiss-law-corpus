@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V F/1"
 title: "Gesetz über den Zivilschutz"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/1652/show_as_json"
+version: "2020-12-16"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20F/1/versions/2208/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7129"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V F/1
 
 Gesetz über den Zivilschutz
 
-Vom 05.05.2013 (Stand 01.09.2014)
+Vom 05.05.2013 (Stand 16.12.2020)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -164,6 +164,14 @@ Vom 05.05.2013 (Stand 01.09.2014)
 
 ###### Art. 22 \* …
 
+# 7. Übergangsbestimmung \*
+
+###### Art. 23 \* Befristete Verlängerung der Schutzdienstpflicht
+
+<sup>1</sup> Die Schutzdienstpflicht für Schutzdienstpflichtige, die bei Inkrafttreten des Bundesgesetzes über den Bevölkerungsschutz und den Zivilschutz bereits zwölf Jahre schutzdienstpflichtig waren oder 245 Diensttage geleistet haben, wird bis zum Ende des Jahres, in dem diese 40 Jahre alt werden, verlängert.
+
+<sup>2</sup> Die Verlängerung der Schutzdienstpflicht gilt bis zum 31. Dezember 2025.
+
 SBE 2013 23
 
 # Änderungstabelle - Nach Beschluss
@@ -183,6 +191,8 @@ SBE 2013 23
 | 04.05.2014 | 01.09.2014 | Art. 20 | Sachüberschrift geänd. | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 20 Abs. 1 | geändert | SBE 2014 41 |
 | 04.05.2014 | 01.09.2014 | Art. 22 | aufgehoben | SBE 2014 41 |
+| 16.12.2020 | 16.12.2020 | Titel 7. | eingefügt | SBE 2020 46 |
+| 16.12.2020 | 16.12.2020 | Art. 23 | eingefügt | SBE 2020 46 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -201,3 +211,5 @@ SBE 2013 23
 | Art. 20 | 04.05.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 41 |
 | Art. 20 Abs. 1 | 04.05.2014 | 01.09.2014 | geändert | SBE 2014 41 |
 | Art. 22 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 41 |
+| Titel 7. | 16.12.2020 | 16.12.2020 | eingefügt | SBE 2020 46 |
+| Art. 23 | 16.12.2020 | 16.12.2020 | eingefügt | SBE 2020 46 |
