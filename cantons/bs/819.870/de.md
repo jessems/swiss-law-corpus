@@ -1,37 +1,37 @@
 ---
 jurisdiction: "BS"
 number: "819.870"
-title: "Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus"
+title: "Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit der COVID-19-Pandemie"
 lang: "de"
-version: "2020-03-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.870/versions/4905/show_as_json"
+version: "2020-12-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/819.870/versions/5094/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32373"
 format: "lexwork"
 ---
 
 819.870
 
-Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus
+Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit der COVID-19-Pandemie
 
 (COVID-19 Bürgschaftsverordnung)
 
-Vom 24. März 2020 (Stand 25. März 2020)
+Vom 15. Dezember 2020 (Stand 16. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf den Grossratsbeschluss betreffend Gewährung von Bürgschaften im Interesse der Schaffung oder Erhaltung produktiver, die Wohnlichkeit nicht beeinträchtigender Arbeitsplätze in Basel vom 19. November 1975[^1], unter Verweis auf seine Erläuterungen Nr. P200398
+gestützt auf § 5b des Standortförderungsgesetzes vom 29. Juni 2006 [^1], unter Verweis auf seine Erläuterungen Nr. P201785
 
 beschliesst:
 
 ###### § 1 Gegenstand und Zweck
 
-<sup>1</sup> Aufgrund der schwierigen wirtschaftlichen Situation für die Unternehmen im Kanton Basel-Stadt startet der Regierungsrat gestützt auf den Grossratsbeschluss vom 19. November 1975 ein Programm zur Gewährung von Bürgschaften.
+<sup>1</sup> Aufgrund der schwierigen wirtschaftlichen Situation für die Unternehmen im Kanton Basel-Stadt als Folge der COVID-19-Pandemie sieht der Regierungsrat die Gewährung von Bürgschaften zur Sicherung von Bankkrediten vor.
 
-<sup>2</sup> Diese Verordnung regelt in Abweichung zum Reglement betreffend Gewährung von Bürgschaften vom 2. März 1976 die Gewährung von Bürgschaften in Zusammenhang mit dem COVID-19-Virus.
+<sup>2</sup> Von der Gewährung von Bürgschaften nach dieser Verordnung ausgenommen sind Start-up-Unternehmen, die gestützt auf die Verordnung 2 betreffend Gewährung von kantonalen Start-up-Bürgschaften infolge COVID-19-Pandemie (COVID-19 Start-up-Bürgschafts-verordnung 2) vom 1. Dezember 2020 Bürgschaften beantragen können.
 
 ###### § 2 Zuständigkeiten
 
-<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt (WSU) prüft die eingegangenen Bürgschaftsgesuche der Kreditgebenden und stellt hierauf dem Regierungsrat Antrag. Das Finanzdepartement erstellt zeitgleich zum Antrag einen Mitbericht zu Handen des Regierungsrates.
+<sup>1</sup> Das Departement für Wirtschaft, Soziales und Umwelt (WSU) prüft die eingegangenen Bürgschaftsgesuche der Kreditgebenden und stellt hierauf dem Regierungsrat Antrag.
 
 <sup>2</sup> Gesuche sind von den Kreditgebenden mit den erforderlichen Unterlagen beim Generalsekretariat des WSU einzureichen.
 
@@ -40,20 +40,19 @@ beschliesst:
 <sup>1</sup> Die Gewährung einer Bürgschaft setzt voraus, dass:
 
 - a) die oder der Kreditnehmende den Sitz des Geschäftsbetriebs im Kanton Basel-Stadt hat;
-- b) der Ausbruch des COVID-19-Virus ursächlich für den existenzgefährdenden Liquiditätsengpass der oder des Kreditnehmenden ist;
-- c) die oder der Kreditnehmende ohne Ausbruch des COVID-19-Virus finanziell überlebensfähig gewesen wäre;
-- d) die oder der Kreditnehmende keinen anderen Kredit mit staatlicher Bürgschaft in gleicher Sache erhalten hat;
-- e) die oder der Kreditgebende das Risiko für den vom Kanton nicht verbürgten Teil des Kredits selbst trägt.
+- b) die COVID-19-Pandemie ursächlich für einen existenzgefährdenden Liquiditätsengpass der oder des Kreditnehmenden ist;
+- c) die oder der Kreditnehmende ohne Ausbruch der COVID-19-Pandemie finanziell überlebensfähig gewesen wäre;
+- d) die oder der Kreditgebende das Risiko für den vom Kanton nicht verbürgten Teil des Kredits selbst trägt.
+
+<sup>2</sup> Bei der Gewährung einer Bürgschaft wird berücksichtigt, in welchem Ausmass die oder der Kreditnehmende bereits andere Kredite mit staatlicher Bürgschaft in gleicher Sache erhalten hat.
 
 ###### § 4 Eckwerte der Bürgschaft
 
-<sup>1</sup> Die Bürgschaft deckt maximal 80% der Kreditsumme. Zinsen und Nebenkosten sind von der Bürgschaft ausgeschlossen.
+<sup>1</sup> Bis zu einem Betrag von Fr. 50‘000 deckt die Bürgschaft 100% der Kreditsumme. Ansonsten deckt die Bürgschaft 90% der Kreditsumme.
 
-<sup>2</sup> Die Laufzeit der Bürgschaft ist in der Regel nicht länger als drei Jahre. Ausnahmsweise kann die Laufzeit bis zu fünf Jahre betragen.
+<sup>2</sup> Die Laufzeit der Bürgschaft beträgt fünf Jahre.
 
 <sup>3</sup> Der Kanton stellt die Bürgschaft unentgeltlich zur Verfügung.
-
-<sup>4</sup> Es besteht kein Rechtsanspruch auf eine Bürgschaft.
 
 ###### § 5 Rahmenvertrag mit der oder dem Kreditgebenden
 
@@ -73,22 +72,22 @@ beschliesst:
 
 ###### § 8 Befristung
 
-<sup>1</sup> Das Programm zur Gewährung von Bürgschaften ist zeitlich befristet. Gesuche um Gewährung von Bürgschaften können im Zeitraum vom 25. März 2020 bis zum 31. Juli 2020 eingereicht werden.
+<sup>1</sup> Die Gewährung von Bürgschaften nach dieser Verordnung ist befristet. Bürgschaftsgesuche können im Zeitraum vom 16. Dezember 2020 bis zum 31. Dezember 2021 eingereicht werden.
 
-Diese Verordnung ist zu publizieren; sie tritt am 25. März 2020 in Kraft.
+Diese Verordnung ist zu publizieren; sie tritt am 16. Dezember 2020 in Kraft. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Gewährung von Bürgschaften im Zusammenhang mit dem COVID-19-Virus (COVID-19 Bürgschaftsverordnung) vom 24. März 2020 aufgehoben.
 
-KB 28.03.2020
+KB 19.12.2020
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 24.03.2020 | 25.03.2020 | Erlass | Erstfassung | KB 28.03.2020 |
+| 15.12.2020 | 16.12.2020 | Erlass | Erstfassung | KB 19.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 24.03.2020 | 25.03.2020 | Erstfassung | KB 28.03.2020 |
+| Erlass | 15.12.2020 | 16.12.2020 | Erstfassung | KB 19.12.2020 |
 
-[^1]: Dieser GRB ist aufgehoben. Massgebend ist § 5b Standortförderungsgesetz vom 29. Juni 2006.
+[^1]: SG 910.200
