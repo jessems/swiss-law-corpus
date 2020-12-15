@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "161.1"
 title: "Loi sur les droits politiques"
 lang: "fr"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/47106/fr"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/206543/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8856"
 format: "pdf"
 ---
@@ -119,9 +119,9 @@ registre
 
 Art. 5 1 La personne qui n'est pas enregistrée et qui estime qu'elle devrait
 l'être peut demander au préposé de compléter le registre.
-2 La
+2
 
-décision du préposé peut être attaquée dans les dix jours auprès du
+La décision du préposé peut être attaquée dans les dix jours auprès du
 conseil communal. Celui-ci statue sans retard.
 3
 
@@ -137,9 +137,9 @@ de portée générale ou par un mandat pour cause d'inaptitude.36)
 
 commissions communales.8)
 3 …9)
-4 Les étrangers ayant l'exercice des droits
+4 Les étrangers ayant
 
-civils et politiques sont éligibles
+l'exercice des droits civils et politiques sont éligibles
 dans les commissions communales et aux postes de fonctionnaires
 communaux.10)
 5 Les étrangers ayant l’exercice des droits civils et politiques sont éligibles :
@@ -222,9 +222,9 @@ conseil communal; il est composé d'au moins trois électeurs domiciliés dans
 son ressort, et d'au moins cinq lors d'élections; dans ce dernier cas, les forces
 politiques y sont équitablement représentées; plusieurs communes peuvent
 former un bureau électoral.8)
-2 La
+2
 
-participation au bureau électoral est un devoir auquel nul ne peut se
+La participation au bureau électoral est un devoir auquel nul ne peut se
 soustraire sans justes motifs.
 3
 
@@ -600,9 +600,9 @@ complémentaire
 
 Art. 45 1 Si un seul siège est vacant, l'élection complémentaire a lieu à la
 majorité relative.
-2 Si plusieurs sièges
+2
 
-sont vacants, l'élection a lieu selon le système de la
+Si plusieurs sièges sont vacants, l'élection a lieu selon le système de la
 représentation proportionnelle.
 Défaut de liste
 
@@ -621,11 +621,10 @@ Les suppléants remplacent les membres du Parlement lors des séances
 plénières.
 3
 
-Les suppléants ont les mêmes droits et obligations que les titulaires. Ils
-peuvent être désignés pour représenter leur groupe dans les commissions.
-4 Toutefois, ils ne peuvent être ni président du Parlement, ni vice-président, ni
+Pour le surplus, la loi d'organisation du Parlement de la République et
+Canton du Jura45) définit leurs droits et obligations.43)
+4 …44)
 
-scrutateur.18)
 Listes
 
 Art. 48 Il sera établi une seule liste pour l'élection des députés et des
@@ -642,6 +641,7 @@ quatre suppléants.
 3 En cas de vacance concernant les suppléants, sont applicables les mêmes
 
 règles que pour les députés.
+
 12
 
 161.1
@@ -1022,7 +1022,7 @@ dessus, est supérieur à trois, le conseil communal peut ne distribuer qu'un
 bulletin officiel blanc et la liste des candidatures déposées.
 4
 
-Les dispositions du décret sur la protection des minorités 21) demeurent
+Les dispositions du décret sur la protection des minorités21) demeurent
 réservées.
 Actes de
 candidature,
@@ -1138,8 +1138,11 @@ b) Initiative
 conçue en
 termes généraux
 
-Art. 90a11)28) 1 Le Parlement traite une initiative conçue en termes généraux
+Art. 90a11)28)
 valable :
+
+1 Le Parlement traite une initiative conçue en termes généraux
+
 a) en élaborant des dispositions constitutionnelles ou légales;
 b) en opposant à l'initiative un contre-projet conçu en termes généraux;
 c) ou encore en décidant de n'édicter aucune norme constitutionnelle ou
@@ -1155,9 +1158,9 @@ toutes pièces
 Art. 90b11)28)
 valable :
 
-1 Le
+1
 
-Parlement traite une initiative rédigée de toutes pièces
+Le Parlement traite une initiative rédigée de toutes pièces
 
 a) en acceptant l'initiative;
 21
@@ -1567,7 +1570,7 @@ Nouvelle teneur selon le ch. I de l’annexe à la loi d’organisation judiciai
 nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
 1999
 6) RS 161.5
-7) Nouvelle teneur selon le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1er septembre
+7) Nouvelle teneur selon le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre
 1994
 8) Nouvelle teneur selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre
 1984
@@ -1579,15 +1582,15 @@ vigueur depuis le 1er janvier 2001
 janvier 1983 (RSJU 170.31)
 13) Introduit par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984;
 abrogé par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
-14) Introduit par le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1 er septembre 1994
-15) Nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1er mai
+14) Introduit par le ch. I de la loi du 8 juin 1994, en vigueur depuis le 1er septembre 1994
+15) Nouvelle teneur selon le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai
 1999
 16) Abrogé(e) par le ch. I de la loi du 9 décembre 1998, en vigueur depuis le 1 er mai 1999
 17) Abrogé par le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
-18) Introduit par le ch. I de la loi du 15 février 1990, en vigueur depuis le 1er mai 1990
-19) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1 er
+18) Introduit par le ch. I de la loi du 15 février 1990, en vigueur depuis le 1 er mai 1990
+19) Nouvelle teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le 1er
 octobre 1984. Les titres VIII à X sont supprimés.
-20) Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000, en vigueur depuis le 1er
+20) Nouvelle teneur selon le ch. I de la loi du 13 septembre 2000, en vigueur depuis le 1 er
 octobre 2000
 21) RSJU 192.222
 22) RSJU 190.11
@@ -1596,27 +1599,25 @@ octobre 2000
 29
 
 161.1
+
 23) Nouvelle
 
 teneur du titre selon le ch. I de la loi du 5 juillet 1984, en vigueur depuis le
 1er octobre 1984
-
 24) RS 311.0
 25) RSJU 325.1
-26) Entrée en vigueur le 13 novembre 1978 : art. 1er, al. 2; art. 2, al. 1 et
-
-5; art. 4; art. 5; art. 6,
+26) Entrée en vigueur le 13 novembre 1978 : art. 1er, al. 2; art. 2, al. 1 et 5; art. 4; art. 5; art. 6,
 al. 1 et 2; art. 7 à 80; art. 108; art. 109; art. 111; art. 113 à 117.
 Entrée en vigueur le 1er janvier 1979 : les autres dispositions.
 27) Abrogé par le ch. l de la loi du 5 juillet 1984, en vigueur depuis le 1 er octobre 1984
 28) Nouvelle teneur selon le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre
 2006
-29) Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
-30) Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
+29) Introduit(e) par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1 er septembre 2006
+30) Abrogé par le ch. l de la loi du 24 mai 2006, en vigueur depuis le 1er septembre 2006
 31) Introduit par le ch. l de la loi du 17 septembre 2008, en vigueur depuis le 1 er janvier 2009
-32) Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er décembre
+32) Introduit par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le 1 er décembre
 2010
-33) Nouvelle teneur selon le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le
+33) Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
 1er décembre 2010
 34) Abrogé(e) par le ch. l de la loi du 1 er septembre 2010, en vigueur depuis le 1 er décembre
 2010
@@ -1626,13 +1627,20 @@ Entrée en vigueur le 1er janvier 1979 : les autres dispositions.
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
 l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
 37) Nouvelle teneur selon le ch. l de la loi du 23 avril 2014, en vigueur depuis le 1 er novembre
-2011
+2014
 38) Introduit par le ch. l de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars 2016
 39) Nouvelle teneur selon le ch. l de la loi du 9 décembre 2015, en vigueur depuis le 1 er mars
 2016
-40) Introduit par le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1er avril 2019
+40) Introduit par le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1 er avril 2019
 41) Nouvelle teneur selon le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1 er avril
 2019
 42) Abrogé par le ch. l de la loi du 19 décembre 2018, en vigueur depuis le 1 er avril 2019
+43) Nouvelle teneur selon l'article 65, alinéa 1, de la loi d'organisation du Parlement de la
+République et Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le
+16 décembre 2020
+44) Abrogé par l'article 65, alinéa 1, de la loi d'organisation du Parlement de la République et
+Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le 16 décembre
+2020
+45) RSJU 171.21
 
 30
