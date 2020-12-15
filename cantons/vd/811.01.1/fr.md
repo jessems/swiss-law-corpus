@@ -3,1521 +3,819 @@ jurisdiction: "VD"
 number: "811.01.1"
 title: "RÈGLEMENT sur l'exercice des professions de la santé"
 lang: "fr"
-version: "2020-10-28"
-source: "https://www.lexfind.ch/tolv/191883/fr"
+version: "2020-12-16"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/811.01.1?id=6f8a5cdd-59d2-4f19-9b17-ebc4dde6fc11"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19904"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 28.10.2020 (Actuelle)
-Document généré le : 06.11.2020
-
 RÈGLEMENT
+
 sur l'exercice des professions de la santé
+
 (REPS)
 
-811.01.1
-
 du 26 janvier 2011
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu la loi fédérale du 23 juin 2006 sur les professions médicales universitaires [A]
-vu la loi fédérale du 18mars 1994 sur l'assurance maladie (LAMal) [B]
-vu la loi fédérale du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur
-les produits thérapeutiques, LPTh) [C]
-vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les
-préparations dangereuses (loi sur les produits chimiques, LChim) [D]
-vu la loi du 29 mai 1985 sur la santé publique (LSP) [E]
+
+vu la loi fédérale du 23 juin 2006 sur les professions médicales universitaires[^1]
+
+vu la loi fédérale du 18mars 1994 sur l'assurance maladie (LAMal)[^2]
+
+vu la loi fédérale du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)[^3]
+
+vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques, LChim)[^4]
+
+vu la loi du 29 mai 1985 sur la santé publique (LSP)[^5]
+
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
+
 arrête
-[A] Actuellement loi fédérale du 23.06.2006 sur les professions médicales
 
-universitaires (RS 811.11)
-[B] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+# Titre I Champ d'application
 
-dangereuses (RS 813.1)
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+###### Art. 1 Objet
 
-Titre I
-Art. 1
+<sup>1</sup> Le présent règlement :
 
-Champ d'application
-Objet
+- a. régit les activités des professionnels de la santé ;
+- b. précise les conditions et la procédure d'octroi des autorisations cantonales de fabrication, de mise sur le marché et de commerce de produits thérapeutiques ;
+- c. précise l'organisation du Conseil de santé ;
+- d. précise la procédure applicable en matière de sanctions et de retraits d'autorisations par le département en l'absence d'une procédure spéciale.
 
-1 Le présent règlement :
+# Titre II Professions de la santé
 
-a.
+## Chapitre I Régime de l'autorisation
 
-régit les activités des professionnels de la santé ;
+###### Art. 2 Assujettissement[^6]
 
-b.
+<sup>1</sup> Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier, assistant en soins et en santé communautaire, chiropraticien, diététicien, droguiste, ergothérapeute, hygiéniste dentaire, infirmier, infirmier assistant, infirmier praticien spécialisé, logopédiste-orthophoniste, masseur médical, médecin, médecin-dentiste, opticien ou optométriste, orthoptiste, ostéopathe, pharmacien, physiothérapeute, podologue, psychologue psychothérapeute, sage-femme, technicien ambulancier, technicien en analyses biomédicales, technicien en radiologie médicale, technicien de salle d'opération, thérapeute de la psychomotricité.
 
-précise les conditions et la procédure d'octroi des autorisations cantonales de fabrication, de mise
-sur le marché et de commerce de produits thérapeutiques ;
+<sup>2</sup> Ces professions sont désignées par leur appellation usuelle sans égard au fait qu'elles sont exercées par des hommes ou des femmes.
 
-c.
+<sup>3</sup> La profession de médecin vétérinaire fait l'objet d'une réglementation particulière.
 
-précise l'organisation du Conseil de santé ;
+###### Art. 3 Demande d'autorisation ou annonce[^7]
 
-1
+<sup>1</sup> La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP ou l'annonce au sens de l'article 75, alinéa 7 LSP est adressée au service en charge de la santé (ci-après : le service). Un formulaire détermine l'ensemble des renseignements professionnels et personnels requis ainsi que les documents qui doivent y être joints.
 
-d.
+###### Art. 4 Instruction
 
-précise la procédure applicable en matière de sanctions et de retraits d'autorisations par le
-département en l'absence d'une procédure spéciale.
+<sup>1</sup> Le service peut exiger du requérant tout document justificatif utile à la délivrance de l'autorisation. Dans le même but, il peut se renseigner auprès de ses employeurs et des autres autorités sanitaires.
 
-Titre II
+<sup>2</sup> Le service peut en outre exiger du requérant qu'il se soumette à un examen médical.
 
-Professions de la santé
+<sup>3</sup> Le service peut vérifier en tout temps que les conditions d'octroi de l'autorisation sont toujours remplies.
 
-Chapitre I
+###### Art. 5 Délivrance de l'autorisation ou remise d'une attestation
 
-Régime de l'autorisation
+<sup>1</sup> Lorsque les conditions légales sont remplies, le département délivre l'autorisation sur préavis du service.
 
-Art. 2
+<sup>2</sup> Lorsqu'il s'agit d'une demande fondée sur l'article 75, alinéa 7 LSP[^5] , le service délivre une attestation.
 
-Assujettissement
+<sup>3</sup> Des émoluments sont perçus conformément à la réglementation en vigueur.
 
-1 Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier,
+###### Art. 6 Equivalence des titres[^8]
 
-assistante en soins et en santé communautaire, chiropraticien, diététicien, droguiste, ergothérapeute,
-hygiéniste dentaire, infirmière, infirmière assistante, logopédiste-orthophoniste, masseur médical,
-médecin, médecin-dentiste, opticien ou optométriste, orthoptiste, ostéopathe, pharmacien,
-physiothérapeute, podologue, psychothérapeute non médecin ou psychologue-psychothérapeute, sagefemme, technicienne en analyses biomédicales, technicien en radiologie médicale, technicien de salle
-d'opération, thérapeute de la psychomotricité.
-2 Ces professions sont désignées par leur appellation usuelle sans égard au fait qu'elles sont exercées
+<sup>1</sup> Lorsque la reconnaissance des titres est du ressort d'une autorité ou organisation tierce reconnue par le département, les titres reconnus par ces instances sont admis dans le canton.
 
-par des hommes ou des femmes.
+<sup>2</sup> ...
 
-3 La profession de médecin vétérinaire fait l'objet d'une réglementation particulière.
+###### Art. 7 Expérience pratique
 
-Art. 3
+<sup>1</sup> Une expérience pratique de deux ans à temps plein peut être exigée du candidat à l'autorisation de pratiquer, au sens des articles 75 et 76, alinéa 3 LSP[^5] , notamment si cette durée est requise pour être reconnu comme fournisseur de prestations à la charge de l'assurance obligatoire des soins.
 
-Demande d'autorisation ou annonce
+## Chapitre II Droits et devoirs
 
-1 La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP [E] ou l'annonce au sens de
+###### Art. 8 Locaux et installations – a) Principe
 
-l'article 75, alinéa 7 LSP est adressée par écrit au service en charge de la santé publique (ci-après : le
-service)[F] . Un formulaire fixe l'ensemble des renseignements professionnels et personnels requis ainsi
-que les documents qui doivent y être joints.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+<sup>1</sup> Les locaux, les installations et les appareils utilisés par les professionnels de la santé doivent être conformes aux exigences de la loi et du présent règlement. Ils doivent répondre aux besoins de la pratique et aux exigences d'hygiène, de qualité et de sécurité. Ils doivent être régulièrement entretenus et, au besoin, requalifiés.
 
-Art. 4
+###### Art. 9 b) Contrôles
 
-Instruction
+<sup>1</sup> Le service peut procéder en tout temps et sans préavis aux contrôles ou expertises nécessaires pour vérifier l'adéquation aux exigences de la santé publique et de la sécurité des patients.
 
-1 Le service peut exiger du requérant tout document justificatif utile à la délivrance de l'autorisation.
+<sup>2</sup> Le département peut déléguer à d'autres organes de l'administration cantonale ou à des organismes privés la compétence d'effectuer les contrôles et les expertises.
 
-Dans le même but, il peut se renseigner auprès de ses employeurs et des autres autorités sanitaires.
-2 Le service peut en outre exiger du requérant qu'il se soumette à un examen médical.
-3 Le service peut vérifier en tout temps que les conditions d'octroi de l'autorisation sont toujours
+###### Art. 10 Formation continue
 
-remplies.
+<sup>1</sup> La formation continue permet la mise à jour des connaissances et des compétences nécessaires au bon exercice de la profession. Le minimum exigé est de cinq jours par période de trois ans.
 
-Art. 5
+<sup>2</sup> Elle est en principe assurée par la participation aux programmes mis sur pied par les écoles et les associations professionnelles. Elle peut toutefois revêtir d'autres formes.
 
-Délivrance de l'autorisation ou remise d'une attestation
+<sup>3</sup> Le service est habilité à prendre toutes les informations nécessaires sur la nature, le contenu, et la qualité de la formation continue suivie.
 
-1 Lorsque les conditions légales sont remplies, le département délivre l'autorisation sur préavis du
+<sup>4</sup> La législation fédérale est réservée.
 
-service.
+###### Art. 11 Interruption de la pratique professionnelle
 
-2 Lorsqu'il s'agit d'une demande fondée sur l'article 75, alinéa 7 LSP [E] , le service délivre une
+<sup>1</sup> Lorsqu'une personne a interrompu sa pratique professionnelle pendant 10 ans ou plus, le département peut exiger qu'elle procède à un bilan de compétences auprès d'une école professionnelle ou d'une association professionnelle reconnue. Ce bilan peut aboutir à l'exigence que la personne suive un cours de recyclage ou un stage de réinsertion.
 
-attestation.
+###### Art. 12 Informations subséquentes[^9]
 
-2
+<sup>1</sup> Tout professionnel de la santé autorisé à pratiquer est tenu d'informer le service en cas notamment de :
 
-3 Des émoluments sont perçus conformément à la réglementation en vigueur.
+- changement de nom ;
+- changement d'adresse privée et professionnelle ;
+- ouverture ou fermeture de cabinet ;
+- cessation d'activité provisoire ou définitive ;
+- reprise d'activité provisoire ou définitive ;
+- départ du canton, même si une activité professionnelle y est maintenue ;
+- activité en dehors du canton ;
+- acquisition de la nationalité suisse ou modification du titre de séjour.
+- changement du taux d'activité par lieu d'exercice professionnel.
 
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>2</sup> Ces informations doivent être transmises dans un délai de 15 jours. A défaut, le service peut prendre des mesures au sens de la loi sur la santé publique. S'il doit procéder à des investigations, il peut facturer des frais jusqu'à 250 francs.
 
-Art. 6
+###### Art. 12a Personne responsable[^10]
 
-Equivalence des titres
+<sup>1</sup> Le nom et le titre du professionnel de la santé doivent être mentionnés, cas échéant, sur toute publication, quel qu'en soit le support. Les dispositions particulières du présent règlement concernant certaines professions de la santé sont réservées.
 
-1 Lorsque la reconnaissance des titres est du ressort d'une autorité ou organisation tierce reconnue par
+###### Art. 13 Sort des dossiers en cas de cessation d'activité ou de décès
 
-le département, les titres reconnus par ces instances sont admis dans le canton.
+<sup>1</sup> Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses patients qui peuvent se faire remettre leur dossier au sens de l'article 24 LSP[^5] ou le faire transmettre aux professionnels de la santé qu'ils désignent à cet effet.
 
-2 Le département peut soumettre la délivrance d'une autorisation au sens de l'article 93, alinéa 2 LSP [E]
+<sup>2</sup> Il peut procéder à sa destruction lorsque le patient, dûment invité par des moyens appropriés à prendre possession de son dossier ou à désigner une personne à cet effet, ne s'est pas manifesté dans les 3 ans.
 
-à une période probatoire de 6 mois sous la responsabilité d'un employeur ou d'un professionnel de la
-santé dûment autorisé lorsque l'assistant n'est pas porteur d'un diplôme fédéral ou jugé équivalent ou
-d'un diplôme d'une université suisse. Au terme de la période probatoire, l'employeur et le superviseur
-adressent au service un rapport d'évaluation des compétences professionnelles.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>3</sup> En cas de décès du professionnel de la santé, les héritiers, la justice de paix ou le successeur procèdent selon les alinéas 1 et 2.
 
-Art. 7
+###### Art. 14 ...[^11]
 
-Expérience pratique
+...
 
-1 Une expérience pratique de deux ans à temps plein peut être exigée du candidat à l'autorisation de
+# Titre III Dispositions particulières concernant certaines professions de la santé
 
-pratiquer, au sens des articles 75 et 76, alinéa 3 LSP [E] , notamment si cette durée est requise pour être
-reconnu comme fournisseur de prestations à la charge de l'assurance obligatoire des soins.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+## Chapitre I ...[^12]
 
-Chapitre II
-Art. 8
+###### Art. 15 ...[^13]
 
-Droits et devoirs
+...
 
-Locaux et installations
+## Chapitre II Droguiste
 
-a) Principe
+###### Art. 16 Locaux
 
-1 Les locaux, les installations et les appareils utilisés par les professionnels de la santé doivent être
+<sup>1</sup> Chaque droguerie doit comprendre des locaux et posséder des équipements adaptés à la vente et à la conservation des médicaments et produits proposés dans ces commerces. Elle doit notamment disposer d'une cave ou d'un local frais, d'un local pour les produits inflammables ou, lorsque la quantité stockée ne dépasse pas 100 litres, d'une armoire incombustible avec bac de rétention.
 
-conformes aux exigences de la loi et du présent règlement. Ils doivent répondre aux besoins de la
-pratique et aux exigences d'hygiène, de qualité et de sécurité. Ils doivent être régulièrement entretenus
-et, au besoin, requalifiés.
+<sup>2</sup> Le local de vente doit avoir un accès direct sur une voie ouverte au public.
 
-Art. 9
+<sup>3</sup> Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et tout accident, en respectant notamment les exigences de la LPTh[^3] , de la législation fédérale sur les produits chimiques[^4] et celles de la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^14] .
 
-b) Contrôles
+<sup>4</sup> Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
 
-1 Le service peut procéder en tout temps et sans préavis aux contrôles ou expertises nécessaires pour
+###### Art. 17 Droguiste responsable
 
-vérifier l'adéquation aux exigences de la santé publique et de la sécurité des patients.
+<sup>1</sup> Le nom du droguiste responsable doit être inscrit visiblement sur la devanture de la droguerie. Les étiquettes et les factures doivent mentionner la raison sociale et le nom du droguiste responsable.
 
-2 Le département peut déléguer à d'autres organes de l'administration cantonale ou à des
+<sup>2</sup> Le droguiste dirige personnellement la droguerie. Il ne peut être responsable que d'une seule droguerie.
 
-organismes privés la compétence d'effectuer les contrôles et les expertises.
+<sup>3</sup> Le département doit être immédiatement informé lorsque le droguiste responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^5] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste responsable.
 
-Art. 10
+<sup>4</sup> Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité du droguiste responsable, par un droguiste titulaire du certificat fédéral de capacité.
 
-Formation continue
+###### Art. 18 Interdiction
 
-1 La formation continue permet la mise à jour des connaissances et des compétences nécessaires au
+<sup>1</sup> Sont interdits en droguerie :
 
-bon exercice de la profession. Le minimum exigé est de cinq jours par période de trois ans.
+- l'exécution des ordonnances de médicaments des médecins, vétérinaires, médecins-dentistes et sages-femmes ;
+- la fabrication de préparations magistrales ;
 
-2 Elle est en principe assurée par la participation aux programmes mis sur pied par les écoles et les
+###### Art. 19 Médicaments et produits chimiques
 
-associations professionnelles. Elle peut toutefois revêtir d'autres formes.
+<sup>1</sup> La LPTh[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise de médicaments ainsi que pour la publicité.
 
-3
+<sup>2</sup> La LChim[^4] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
 
-3 Le service est habilité à prendre toutes les informations nécessaires sur la nature, le contenu, et la
+<sup>3</sup> Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées conformément aux articles 51 et ss du présent règlement.
 
-qualité de la formation continue suivie.
-4 La législation fédérale est réservée.
+###### Art. 20 Surveillance
 
-Art. 11
+<sup>1</sup> Le département ou un autre organe conformément à l'article 9 du présent règlement exerce une surveillance sur les drogueries. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession (notamment la pharmacopée) sont respectés. Il vérifie si les médicaments (matières médicamenteuses, drogues médicinales et préparations) sont de bonne qualité et si les préparations sont faites conformément aux dispositions légales en vigueur.
 
-Interruption de la pratique professionnelle
+<sup>2</sup> Le département peut prélever des échantillons de médicaments et de toxiques, afin de les faire analyser par un laboratoire officiel. Ces prélèvements se font en deux exemplaires et sont inscrits aux procès-verbaux d'inspection.
 
-1 Lorsqu'une personne a interrompu sa pratique professionnelle pendant 10 ans ou plus, le
+<sup>3</sup> Les procès-verbaux d'inspection et de prélèvement sont communiqués au droguiste qui peut y inscrire ses observations. Un double de ce procès-verbal lui est remis.
 
-département peut exiger qu'elle procède à un bilan de compétences auprès d'une école professionnelle
-ou d'une association professionnelle reconnue. Ce bilan peut aboutir à l'exigence que la personne suive
-un cours de recyclage ou un stage de réinsertion.
+<sup>4</sup> Les frais des analyses des produits reconnus non conformes sont mis à la charge du droguiste.
 
-Art. 12
+## Chapitre III Logopédiste-orthophoniste
 
-Informations subséquentes
+###### Art. 21 Titre requis
 
-1 Tout professionnel de la santé autorisé à pratiquer est tenu d'informer le service en cas notamment
+<sup>1</sup> L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent par le département qui consulte le cas échéant les associations professionnelles et le département en charge de la formation[^15].
 
-de :
--
+<sup>2</sup> L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
 
-changement de nom ;
+<sup>3</sup> La procédure d'autorisation est simplifiée pour les logopédistes-orthophonistes qui ont obtenu l'autorisation d'exercer à la charge de l'assurance invalidité et qui ont déjà satisfait aux exigences posées par le département en charge de la formation.
 
--
+## Chapitre IV Opticien
 
-changement d'adresse ;
+###### Art. 22 Obligations professionnelles
 
--
+<sup>1</sup> L'opticien titulaire du diplôme fédéral de formation supérieure (optométriste) ou l'opticien titulaire d'un certificat fédéral de capacités n'est pas autorisé à modifier les ordonnances médicales sans le consentement de l'ophtalmologue, ni à formuler un diagnostic.
 
-ouverture ou fermeture de cabinet ;
+<sup>2</sup> L'emploi et la prescription de médicaments sont interdits à l'opticien, à l'exception des produits usuels servant à l'adaptation des verres de contact.
 
--
+###### Art. 23 Locaux et équipements
 
-cessation d'activité provisoire ou définitive ;
+<sup>1</sup> Le candidat à l'autorisation d'exploiter doit disposer de locaux et d'installations reconnus adéquats, notamment :
 
--
+- a. un atelier convenablement équipé pour procéder au montage et à la réparation des lunettes ;
+- b. un magasin pour conseiller la clientèle et fournir les lunettes qui soit séparé et agencé de manière à assurer un service de qualité.
 
-reprise d'activité provisoire ou définitive ;
+<sup>2</sup> Si l'opticien procède à des examens de la vue, il devra disposer d'un local séparé réservé à cet usage et équipé en conséquence. Il en va de même pour l'adaptation des verres de contact.
 
--
+<sup>3</sup> Le département peut établir la liste de l'équipement minimum d'un commerce d'optique.
 
-départ du canton, même si une activité professionnelle y est maintenue ;
+###### Art. 24 Opticien responsable
 
--
+<sup>1</sup> Le nom et le titre du ou des opticiens responsables d'un commerce d'optique doivent être inscrits lisiblement sur la devanture du magasin.
 
-activité en dehors du canton ;
+<sup>2</sup> Le département doit être immédiatement informé lorsque l'opticien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément aux articles 85 et 138 LSP[^5] .
 
--
+###### Art. 25 Contrôle[^16]
 
-acquisition de la nationalité suisse ou modification du titre de séjour.
+<sup>1</sup> Le département ou un autre organe désigné par lui veille à ce que les exigences liées notamment aux qualifications professionnelles des opticiens responsables ainsi qu'aux locaux et installations soient respectées.
 
-2 Ces informations doivent être transmises dans un délai de 15 jours. A défaut et si le service doit
+## Chapitre V Ostéopathe
 
-procéder à des investigations, il peut facturer des frais jusqu'à cent francs.
+###### Art. 26 Formation reconnue[^17]
 
-Art. 13
+<sup>1</sup> L'autorisation de pratiquer la profession d'ostéopathe est subordonnée à l'obtention du diplôme intercantonal décerné par la Conférence des directrices et directeurs cantonaux de la santé.
 
-Sort des dossiers en cas de cessation d'activité ou de décès
+<sup>2</sup> Le département peut délivrer des autorisations provisoires de pratiquer aux candidats ayant terminé leur formation dans l'attente de leur admission à l'examen intercantonal. Cette autorisation se fonde sur le contenu et la durée de la formation.
 
-1 Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses
+<sup>3</sup> Les porteurs du diplôme intercantonal ont seuls le droit d'utiliser la mention "titulaire du diplôme reconnu au niveau suisse".
 
-patients qui peuvent se faire remettre leur dossier au sens de l'article 24 LSP [E] ou le faire transmettre
-aux professionnels de la santé qu'ils désignent à cet effet.
-2 Il peut procéder à sa destruction lorsque le patient, dûment invité par des moyens appropriés à
+## Chapitre VI Pharmacien
 
-prendre possession de son dossier ou à désigner une personne à cet effet, ne s'est pas manifesté dans
-les 3 ans.
-3 En cas de décès du professionnel de la santé, les héritiers, la justice de paix ou le
+###### Art. 27 Exercice de la profession[^18]
 
-successeur procèdent selon les alinéas 1 et 2.
+<sup>1</sup> Le pharmacien responsable d'une pharmacie doit en surveiller l'exploitation personnellement et de façon effective. Lui ou son remplaçant doit être présent durant les heures d'ouverture.
 
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>2</sup> Le pharmacien ne peut être responsable que d'une seule pharmacie.
 
-4
+<sup>3</sup> Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^5] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du pharmacien responsable.
 
-Art. 14
+<sup>4</sup> Le département fixe, après consultation des associations professionnelles concernées, les conditions pour la suppléance d'une durée limitée et sous la responsabilité du pharmacien responsable, par un pharmacien titulaire d'une autorisation de pratiquer sous supervision ou par un titulaire de l'attestation d'examen d'assistant pharmacien délivrée par l'Office fédéral de la santé publique.
 
-Publicité
+###### Art. 28 Installation et tenue des pharmacies[^19]
 
-1 Les professionnels de la santé, autorisés à pratiquer, peuvent rendre publiques, par voie de presse,
-
-médias électroniques ou autres supports similaires, les informations objectives et véridiques se
-rapportant à leur activité, notamment :
--
-
-leurs qualifications professionnelles et titres obtenus ;
-
--
-
-leur parcours professionnel ;
-
--
-
-les formes de collaboration professionnelles ou les partenaires réguliers ;
-
--
-
-les horaires d'ouverture ou de consultation ;
-
--
-
-les prestations spécifiques délivrées, telles que notamment les visites à domicile, les opérations
-effectuées en cabinet médical ou les installations radiologiques. L'article 82, alinéa 4 LSP [E] est
-réservé.
-
--
-
-les labels de qualité obtenus par la structure au sein de laquelle ils pratiquent.
-
-2 Les indications de l'alinéa 1 peuvent figurer dans les annuaires officiels ou privés, exception faite du
-
-type de prestations délivrées et du parcours professionnel et sous réserve des précisions suivantes en
-ce qui concerne les médecins et les médecins dentistes :
-a.
-
-l'inscription sous la rubrique "médecins" doit se limiter à l'indication du nom ou de la raison sociale
-de l'entreprise sous réserve de l'alinéa 3 ;
-
-b.
-
-le médecin titulaire d'un titre de spécialiste peut être inscrit sous la rubrique spécifique, de
-même que sous la rubrique d'un titre qu'il serait en droit de porter s'il ne faisait pas déjà état d'un
-autre titre de spécialiste ; ces inscriptions supplémentaires ne peuvent excéder le nombre de deux.
-
-c.
-
-le médecin non spécialiste peut figurer sous la rubrique correspondant à son activité, son nom étant
-alors accompagné de la mention "médecin diplômé".
-
-3 La mention d'une raison sociale est subordonnée à l'existence d'un lien objectif entre l'indication et
-
-les prestations offertes. Elle est admise de manière restrictive.
-
-4 La diffusion à large échelle et de façon systématique ou l'envoi indistinct de feuillets publicitaires sur
-
-format papier ou électronique est interdite. Il en va de même des pseudo-reportages (publireportages).
-5 L'exploitation d'une pharmacie, d'une droguerie et d'un commerce d'optique est soumise aux
-
-mêmes règles, à l'exception de l'alinéa 2. Les articles 19, alinéa 1 et 30, alinéa 1 du présent règlement
-concernant la publicité pour les médicaments sont réservés.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-5
-
-Titre III
-
-Dispositions particulières concernant certaines
-professions de la santé
-
-Chapitre I
-
-Ambulancier
-
-Art. 15
-
-Titre requis
-
-1 L'octroi d'une autorisation de pratiquer pour l'ambulancier est subordonné à un préavis de la
-
-Commission pour les mesures sanitaires d'urgence (CMSU).
-
-Chapitre II
-Art. 16
-
-Droguiste
-
-Locaux
-
-1 Chaque droguerie doit comprendre des locaux et posséder des équipements adaptés à la vente et à la
-
-conservation des médicaments et produits proposés dans ces commerces. Elle doit notamment
-disposer d'une cave ou d'un local frais, d'un local pour les produits inflammables ou, lorsque la quantité
-stockée ne dépasse pas 100 litres, d'une armoire incombustible avec bac de rétention.
-2 Le local de vente doit avoir un accès direct sur une voie ouverte au public.
-3 Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et
-
-tout accident, en respectant notamment les exigences de la LPTh [C] , de la législation fédérale sur les
-produits chimiques[D] et celles de la législation en matière de prévention des incendies et des dangers
-résultant des éléments naturels[G] .
-4 Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
-
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
-
-dangereuses (RS 813.1)
-[G] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
-
-naturels (BLV 963.11)
-
-Art. 17
-
-Droguiste responsable
-
-1 Le nom du droguiste responsable doit être inscrit visiblement sur la devanture de la droguerie. Les
-
-étiquettes et les factures doivent mentionner la raison sociale et le nom du droguiste responsable.
-2 Le droguiste dirige personnellement la droguerie. Il ne peut être responsable que d'une seule
-
-droguerie.
-
-3 Le département doit être immédiatement informé lorsque le droguiste responsable est empêché
-
-d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP [E] . Le
-remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste responsable.
-
-4 Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité
-
-du droguiste responsable, par un droguiste titulaire du certificat fédéral de capacité.
-
-6
-
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 18
-
-Interdiction
-
-1 Sont interdits en droguerie :
-
--
-
-l'exécution des ordonnances de médicaments des médecins, vétérinaires, médecins-dentistes et
-sages-femmes ;
-
--
-
-la fabrication de préparations magistrales ;
-
-Art. 19
-
-Médicaments et produits chimiques
-
-1 La LPTh [C] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
-
-et la remise de médicaments ainsi que pour la publicité.
-
-2 La LChim [D] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
-
-et la remise des produits chimiques et techniques.
-
-3 Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont
-
-délivrées conformément aux articles 51 et ss du présent règlement.
-
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
-
-dangereuses (RS 813.1)
-
-Art. 20
-
-Surveillance
-
-1 Le département ou un autre organe conformément à l'article 9 du présent règlement exerce une
-
-surveillance sur les drogueries. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés,
-règlements et autres textes relatifs à la profession (notamment la pharmacopée) sont respectés. Il
-vérifie si les médicaments (matières médicamenteuses, drogues médicinales et préparations) sont de
-bonne qualité et si les préparations sont faites conformément aux dispositions légales en vigueur.
-2 Le département peut prélever des échantillons de médicaments et de toxiques, afin de les faire
-
-analyser par un laboratoire officiel. Ces prélèvements se font en deux exemplaires et sont inscrits aux
-procès-verbaux d'inspection.
-3 Les procès-verbaux d'inspection et de prélèvement sont communiqués au droguiste qui peut y inscrire
-
-ses observations. Un double de ce procès-verbal lui est remis.
-
-4 Les frais des analyses des produits reconnus non conformes sont mis à la charge du droguiste.
-
-Chapitre III
-Art. 21
-
-Logopédiste-orthophoniste
-
-Titre requis
-
-1 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en
-
-possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent
-par le département qui consulte le cas échéant les associations professionnelles et le département en
-charge de la formation[F].
-7
-
-2 L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
-3 La procédure d'autorisation est simplifiée pour les logopédistes-orthophonistes qui ont obtenu
-
-l'autorisation d'exercer à la charge de l'assurance invalidité et qui ont déjà satisfait aux exigences
-posées par le département en charge de la formation.
-[F] Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
-
-Chapitre IV
-Art. 22
-
-Opticien
-
-Obligations professionnelles
-
-1 L'opticien titulaire du diplôme fédéral de formation supérieure (optométriste) ou l'opticien titulaire
-
-d'un certificat fédéral de capacités n'est pas autorisé à modifier les ordonnances médicales sans le
-consentement de l'ophtalmologue, ni à formuler un diagnostic.
-2 L'emploi et la prescription de médicaments sont interdits à l'opticien, à l'exception des produits usuels
-
-servant à l'adaptation des verres de contact.
-
-Art. 23
-
-Locaux et équipements
-
-1 Le candidat à l'autorisation d'exploiter doit disposer de locaux et d'installations reconnus adéquats,
-
-notamment :
-a.
-
-un atelier convenablement équipé pour procéder au montage et à la réparation des lunettes ;
-
-b.
-
-un magasin pour conseiller la clientèle et fournir les lunettes qui soit séparé et agencé de manière à
-assurer un service de qualité.
-
-2 Si l'opticien procède à des examens de la vue, il devra disposer d'un local séparé réservé à cet usage
-
-et équipé en conséquence. Il en va de même pour l'adaptation des verres de contact.
-
-3 Le département peut établir la liste de l'équipement minimum d'un commerce d'optique.
-
-Art. 24
-
-Opticien responsable
-
-1 Le nom et le titre du ou des opticiens responsables d'un commerce d'optique doivent être inscrits
-
-lisiblement sur la devanture du magasin.
-
-2 Le département doit être immédiatement informé lorsque l'opticien responsable est empêché
-
-d'exercer ses fonctions. Ce dernier doit être remplacé conformément aux articles 85 et 138 LSP [E] .
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 25
-
-Surveillance des commerces d'optique
-
-1 Le département ou un autre organe désigné par lui veille à ce que les exigences liées notamment aux
-
-qualifications professionnelles des opticiens responsables ainsi qu'aux locaux et installations soient
-respectées.
-
-8
-
-Chapitre V
-Art. 26
-
-Ostéopathe
-
-Formation reconnue
-
-1 L'autorisation de pratiquer la profession d'ostéopathe est subordonnée à l'obtention du
-
-diplôme intercantonal décerné par la Conférence des directrices et directeurs cantonaux de la santé.
-2 Le département se prononce sur l'équivalence des autres titres. Il peut délivrer des autorisations
-
-provisoires de pratiquer aux candidats ayant terminé leur formation dans l'attente de leur admission à
-l'examen intercantonal. Cette autorisation se fonde sur le contenu et la durée de la formation.
-3 Les porteurs du diplôme intercantonal ont seuls le droit d'utiliser la mention "titulaire du
-
-diplôme reconnu au niveau suisse".
-
-Chapitre VI
-Art. 27
-
-Pharmacien
-
-Exercice de la profession
-
-1 Le pharmacien responsable d'une pharmacie doit en surveiller l'exploitation personnellement et de
-
-façon effective. Lui ou son remplaçant doit être présent durant les heures d'ouverture.
-2 Le pharmacien ne peut être responsable que d'une seule pharmacie.
-
-3 Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché
-
-d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP [E] . Le
-remplaçant doit être titulaire d'un diplôme équivalent à celui du pharmacien responsable.
-
-4 Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité
-
-du pharmacien responsable, par un assistant pharmacien titulaire de l'attestation d'examen d'assistant
-pharmacien délivrée par l'Office fédéral de la santé publique.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 28
-
-Installation et tenue des pharmacies 1
-
-1 L'installation d'une pharmacie est subordonnée aux conditions suivantes :
+<sup>1</sup> L'installation d'une pharmacie est subordonnée aux conditions suivantes :
 
 Toute pharmacie doit comprendre :
 
-1
+- a. une zone destinée à la vente des médicaments avec accès direct sur une voie ouverte au public comme une rue ou une galerie marchande ;
+- b. un laboratoire fermé pourvu des équipements et du matériel adéquat pour la préparation des médicaments ;
+- c. des locaux de stockage d'une surface suffisante ;
+- d. un local aménagé pour recevoir les produits inflammables respectant la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^14]. Lorsque la quantité stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible avec bac de rétention ;
+- e. un emplacement permettant de conserver en toute sécurité les médicaments stupéfiants au sens de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes, de manière à ce qu'ils ne soient pas accessibles aux personnes non autorisées.
 
-a.
+<sup>1bis</sup> Le local de la pharmacie et les activités qui s'y déroulent doivent être clairement séparés de tout autre commerce. Sont notamment interdits les échanges de données, l'encaissement commun et les accords liés au chiffre d'affaires. Le département fixe les détails par directive.
 
-une zone destinée à la vente des médicaments avec accès direct sur une voie ouverte au public
-comme une rue ou une galerie marchande ;
+<sup>2</sup> Les locaux destinés à la préparation, à la conservation et à la vente des médicaments doivent être aérés, bien éclairés et rigoureusement propres. Ils doivent permettre la conservation des médicaments dans les conditions de température prescrites par la pharmacopée. Ils ne doivent pas communiquer avec des locaux où s'exerce une activité incompatible avec la pharmacie. Si une pharmacie et une droguerie sont exploitées dans des locaux adjacents, les surfaces affectées à chacune doivent être délimités de manière à éviter toute confusion pour le public et lors de l'exploitation.
 
-b.
+<sup>2bis</sup> Dans les locaux mentionnés à l'alinéa 2, ne peut être fait d'autre commerce que celui des médicaments, des dispositifs médicaux, des produits chimiques techniques, des articles de santé et d'hygiène, des cosmétiques, de la parapharmacie ainsi que des denrées alimentaires au sens de l'ordonnance du 16 décembre 2016 du DFI sur les denrées alimentaires destinées aux personnes ayant des besoins nutritionnels particuliers. Le commerce d'autres produits est toutefois autorisé si la surface allouée pour les exposer ne dépasse pas 20% de la surface de l'officine consacrée à la vente. Une dérogation peut être accordée par le département, sur demande motivée et sur préavis des associations professionnelles concernées, en particulier pour répondre aux besoins d'une région périphérique isolée.
 
-un laboratoire fermé pourvu des équipements et du matériel adéquat pour la préparation des
-médicaments ;
+<sup>2ter</sup> Les activités exercées par d'autres professionnels de la santé au sens de la loi sur la santé publique sont autorisées dans la pharmacie si elles satisfont aux exigences suivantes :
 
-c.
+- a. un local fermé est dédié à cette activité ;
+- b. ce local est accessible depuis la zone de vente, sans devoir traverser un autre local ou une autre zone dédiée à une activité propre à la pharmacie.
 
-des locaux de stockage d'une surface suffisante ;
+<sup>3</sup> Dans la pharmacie, les informations de la Pharmacopée Helvétique en vigueur doivent être accessibles en tout temps. Les pharmaciens titulaires d'une autorisation de fabrication doivent en outre disposer des monographies de la Pharmacopée Européenne en vigueur nécessaires à leur activité.
 
-Modifié par le règlement du 28.10.2020 entré en vigueur le 28.10.2020
+<sup>4</sup> Le nom du pharmacien doit être inscrit visiblement sur l'officine, les étiquettes et les factures.
 
-9
+<sup>5</sup> L'adjonction du mot "droguerie" n'est admise que s'il existe une droguerie dans des locaux adjacents, dirigée par un droguiste responsable. Toutefois, les pharmaciens peuvent indiquer qu'ils vendent des articles de droguerie. Le mot "articles" doit être inscrit en toutes lettres et avec les mêmes caractères que le mot "droguerie".
 
-d.
+###### Art. 29 Pharmacies sans accès direct sur une voie accessible au public
 
-un local aménagé pour recevoir les produits inflammables respectant la législation en matière de
-prévention des incendies et des dangers résultant des éléments naturels[G]. Lorsque la quantité
-stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible
-avec bac de rétention ;
+<sup>1</sup> Les pharmacies qui fournissent des médicaments exclusivement aux établissements sanitaires et aux personnes hébergées dans ceux-ci ne sont pas tenues d'avoir un accès direct sur une voie accessible au public.
 
-e.
+<sup>2</sup> Dans le cadre des missions confiées à la Policlinique médicale universitaire, sa pharmacie n'est pas tenue d'avoir un accès direct sur une voie accessible au public.
 
-un emplacement permettant de conserver en toute sécurité les médicaments stupéfiants au sens de
-la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes, de manière à ce
-qu'ils ne soient pas accessibles aux personnes non autorisées.
+###### Art. 30 Médicaments et produits chimiques
 
-1bis Le local de la pharmacie et les activités qui s'y déroulent doivent être clairement séparés de tout
+<sup>1</sup> La LPTh[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché, l'importation, l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
 
-autre commerce. Sont notamment interdits les échanges de données, l'encaissement commun et les
-accords liés au chiffre d'affaires. Le département fixe les détails par directive.
-2 Les locaux destinés à la préparation, à la conservation et à la vente des médicaments doivent être
+<sup>2</sup> La LChim[^4] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
 
-aérés, bien éclairés et rigoureusement propres. Ils doivent permettre la conservation des médicaments
-dans les conditions de température prescrites par la pharmacopée. Ils ne doivent pas communiquer
-avec des locaux où s'exerce une activité incompatible avec la pharmacie. Si une pharmacie et une
-droguerie sont exploitées dans des locaux adjacents, les surfaces affectées à chacune doivent être
-délimités de manière à éviter toute confusion pour le public et lors de l'exploitation.
-2bis Dans les locaux mentionnés à l'alinéa 2, ne peut être fait d'autre commerce que celui des
+<sup>3</sup> Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées conformément aux articles 51 et ss du présent règlement.
 
-médicaments, des dispositifs médicaux, des produits chimiques techniques, des articles de santé et
-d'hygiène, des cosmétiques, de la parapharmacie ainsi que des denrées alimentaires au sens de
-l'ordonnance du 16 décembre 2016 du DFI sur les denrées alimentaires destinées aux personnes ayant
-des besoins nutritionnels particuliers. Le commerce d'autres produits est toutefois autorisé si la
-surface allouée pour les exposer ne dépasse pas 20% de la surface de l'officine consacrée à la vente.
-Une dérogation peut être accordée par le département, sur demande motivée et sur préavis des
-associations professionnelles concernées, en particulier pour répondre aux besoins d'une région
-périphérique isolée.
-2ter Les activités exercées par d'autres professionnels de la santé au sens de la loi sur la santé publique
+###### Art. 31 Ordonnances médicales
 
-sont autorisées dans la pharmacie si elles satisfont aux exigences suivantes :
-a.
+<sup>1</sup> Lorsqu'une ordonnance n'est pas clairement rédigée, lisible, datée et signée, ou si la dose prescrite s'écarte de la dose usuelle, ou si elle paraît contenir une erreur, le pharmacien est tenu, avant de l'exécuter, d'en avertir l'auteur.
 
-un local fermé est dédié à cette activité ;
+<sup>2</sup> Le pharmacien remet au client qui le demande l'ordonnance originale. Il y appose son timbre avec la date d'exécution.
 
-b.
+<sup>3</sup> Les ordonnances originales non réclamées par le client doivent être conservées trois ans au moins par le pharmacien. Celles prescrivant des stupéfiants le sont pendant dix ans conformément à la législation fédérale.
 
-ce local est accessible depuis la zone de vente, sans devoir traverser un autre local ou une autre
-zone dédiée à une activité propre à la pharmacie.
+<sup>4</sup> Le pharmacien doit retenir une ordonnance originale présentant un caractère douteux et la faire parvenir au pharmacien cantonal. Il en délivre au client sur demande une copie timbrée, datée et signée.
 
-3 Dans la pharmacie, les informations de la Pharmacopée Helvétique en vigueur doivent être
+<sup>5</sup> Les ordonnances magistrales et leur répétition sont enregistrées sous numéro d'ordre dans un registre ad hoc tenu constamment à jour. Le numéro d'ordre est transcrit sur l'ordonnance.
 
-accessibles en tout temps. Les pharmaciens titulaires d'une autorisation de fabrication doivent en
-outre disposer des monographies de la Pharmacopée Européenne en vigueur nécessaires à leur
-activité.
-4 Le nom du pharmacien doit être inscrit visiblement sur l'officine, les étiquettes et les factures.
-5 L'adjonction du mot "droguerie" n'est admise que s'il existe une droguerie dans des locaux adjacents,
+<sup>6</sup> L'article 33 est réservé.
 
-dirigée par un droguiste responsable. Toutefois, les pharmaciens peuvent indiquer qu'ils vendent des
-articles de droguerie. Le mot "articles" doit être inscrit en toutes lettres et avec les mêmes caractères
-que le mot "droguerie".
-[G] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
+###### Art. 32 Validation des ordonnances médicales
 
-naturels (BLV 963.11)
-10
+<sup>1</sup> Le pharmacien est tenu de valider les ordonnances. La validation porte à tout le moins sur les éléments suivants :
 
-Art. 29
+- l'identification du patient ;
+- la vérification de l'authenticité et de la validité de l'ordonnance ;
+- la vérification du dosage, de la posologie, des limitations éventuelles et des contre-indications ;
+- le contrôle des interactions ;
+- la prise de contact avec l'auteur de l'ordonnance en cas de nécessité.
 
-Pharmacies sans accès direct sur une voie accessible au public
+<sup>2</sup> Le pharmacien doit en outre s'assurer que le patient est clairement informé sur les médicaments prescrits, leur posologie, leur mode d'emploi et leurs conditions de conservation.
 
-1 Les pharmacies qui fournissent des médicaments exclusivement aux établissements sanitaires et
+<sup>3</sup> Il est tenu de viser l'ordonnance après validation et de conserver les données y relatives dans le dossier patient.
 
-aux personnes hébergées dans ceux-ci ne sont pas tenues d'avoir un accès direct sur une voie
-accessible au public.
+###### Art. 33 Ordonnances prescrivant des stupéfiants
 
-2 Dans le cadre des missions confiées à la Policlinique médicale universitaire, sa pharmacie n'est pas
+<sup>1</sup> Toutes les délivrances de stupéfiants prescrites sur les formules d'ordonnances officielles sont enregistrées sous numéro d'ordre dans un registre ad hoc, tenu constamment à jour. Le numéro d'ordre est transcrit sur l'ordonnance.
 
-tenue d'avoir un accès direct sur une voie accessible au public.
+<sup>2</sup> Le service peut demander l'inscription de stupéfiants partiellement soustraits au contrôle.
 
-Art. 30
+<sup>3</sup> Les ordonnances originales sont conservées pendant 10 ans. Des copies datées et timbrées sont remises aux clients ou aux assureurs-maladie.
 
-Médicaments et produits chimiques
+###### Art. 34 Dispensation de médicaments
 
-1 La LPTh [C] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché,
+<sup>1</sup> L'étiquetage des préparations magistrales doit respecter les prescriptions de la pharmacopée.
 
-l'importation, l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
+<sup>2</sup> Les médicaments délivrés sur ordonnance sont munis d'une étiquette portant le nom du patient, le mode d'emploi, la date et le numéro d'ordre pour les stupéfiants et les préparations magistrales.
 
-2 La LChim [D] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché
+###### Art. 35 Vente en libre service de médicaments
 
-et la remise des produits chimiques et techniques.
+<sup>1</sup> Les médicaments dont la vente avec ou sans ordonnance médicale est réservée aux pharmacies (catégorie de remise A à C) ne sont pas admis à la vente en libre service.
 
-3 Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées
+<sup>2</sup> Les médicaments dont la vente est autorisée en pharmacie et droguerie (catégorie de remise D) peuvent être vendus en libre service si le conseil par la personne compétente est assuré et s'ils ne font pas l'objet de restriction de publicité de l'Institut suisse des produits thérapeutiques en raison d'un risque d'accoutumance, de dépendance ou d'usage abusif.
 
-conformément aux articles 51 et ss du présent règlement.
+<sup>3</sup> Les médicaments dont la vente est autorisée dans tous les commerces (catégorie de remise E) peuvent être vendus en libre service.
 
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[D] Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations
+###### Art. 36 Vente par correspondance de médicaments
 
-dangereuses (RS 813.1)
+<sup>1</sup> Sous réserve de l'alinéa 2 ou d'une autorisation cantonale au sens de l'alinéa 3 ci-après, il est interdit de prendre commande ou de vendre par téléphone, par courrier postal ou électronique des médicaments des catégories de remise A, B, C et D.
 
-Art. 31
+<sup>2</sup> La livraison à domicile et l'envoi postal occasionnels de médicaments à des patients ne sont pas considérés comme de la vente par correspondance.
 
-Ordonnances médicales
+<sup>3</sup> La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh[^3] et à l'ordonnance sur les médicaments (OMéd)[^20] doit être déposée, accompagnée des pièces justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
 
-1 Lorsqu'une ordonnance n'est pas clairement rédigée, lisible, datée et signée, ou si la dose prescrite
+<sup>4</sup> L'autorisation est délivrée par le département après inspection. Elle est limitée à la durée de validité de l'autorisation d'exploiter de la pharmacie qui présente la requête. Elle peut être renouvelée, après inspection, sur demande formulée six mois avant l'échéance.
 
-s'écarte de la dose usuelle, ou si elle paraît contenir une erreur, le pharmacien est tenu, avant de
-l'exécuter, d'en avertir l'auteur.
+###### Art. 37 Pharmacie d'hospitalisation à domicile
 
-2 Le pharmacien remet au client qui le demande l'ordonnance originale. Il y appose son timbre avec la
+<sup>1</sup> Une pharmacie d'hospitalisation à domicile est une pharmacie qui a pour mission de fournir les produits thérapeutiques pour un traitement de type hospitalier au domicile du patient. Elle fabrique notamment des médicaments et garantit leur dispensation pour la durée du traitement.
 
-date d'exécution.
+<sup>2</sup> Une pharmacie d'hospitalisation à domicile ne peut pas être dans le même temps une pharmacie au sens de l'article 28.
 
-3 Les ordonnances originales non réclamées par le client doivent être conservées trois ans au moins
+###### Art. 38 Activité et devoirs
 
-par le pharmacien. Celles prescrivant des stupéfiants le sont pendant dix ans conformément à la
-législation fédérale.
+<sup>1</sup> Une pharmacie d'hospitalisation à domicile doit :
 
-4 Le pharmacien doit retenir une ordonnance originale présentant un caractère douteux et la faire
+- a. assurer une permanence 24 heures par jour et 7 jours par semaine ;
+- b. fabriquer ses médicaments en respectant les règles de bonnes pratiques de fabrication en vigueur en Suisse et applicables aux préparations en petites quantités ;
+- c. dispenser aux seuls patients au bénéfice d'une prescription d'hospitalisation à domicile, uniquement les produits thérapeutiques prescrits par le médecin et nécessaires au traitement justifiant l'hospitalisation à domicile ;
+- d. assurer le suivi thérapeutique chez ces patients dans les limites des compétences des pharmaciens telles que fixées par la loi.
 
-parvenir au pharmacien cantonal. Il en délivre au client sur demande une copie timbrée, datée et
-signée.
-5 Les ordonnances magistrales et leur répétition sont enregistrées sous numéro d'ordre dans un
+<sup>2</sup> Le pharmacien responsable doit être autorisé à pratiquer et posséder l'expérience appropriée en pharmacie hospitalière.
 
-registre ad hoc tenu constamment à jour. Le numéro d'ordre est transcrit sur l'ordonnance.
-6 L'article 33 est réservé.
+<sup>3</sup> La permanence et la dispensation des médicaments doivent être assurées par un pharmacien autorisé à pratiquer.
 
-Art. 32
+###### Art. 39 Locaux
 
-Validation des ordonnances médicales
+<sup>1</sup> Une pharmacie d'hospitalisation à domicile doit posséder des locaux bien éclairés, ventilés, rigoureusement propres et séparés de tout autre local destiné à d'autres activités :
 
-1 Le pharmacien est tenu de valider les ordonnances. La validation porte à tout le moins sur les
+- a. un local de fabrication équipé d'un ou de plusieurs flux laminaires destinés à préparer des produits stériles ou à manipuler des substances dangereuses ;
+- b. un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis ;
+- c. un ou plusieurs locaux administratifs.
 
-éléments suivants :
--
+###### Art. 40 Renvoi aux règles concernant l'exploitation des pharmacies
 
-l'identification du patient ;
+<sup>1</sup> L'ensemble des dispositions prévues pour l'exploitation des pharmacies s'applique à l'exploitation des pharmacies d'hospitalisation à domicile, à l'exception de celle exigeant que l'officine dispose d'un accès direct à une voie ouverte au public.
 
-11
+###### Art. 41 Surveillance[^21]
 
--
+<sup>1</sup> Les pharmacies sont placées sous la surveillance du département. Celui-ci peut les faire inspecter aussi souvent qu'il le juge nécessaire.
 
-la vérification de l'authenticité et de la validité de l'ordonnance ;
+<sup>2</sup> L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont respectés. Il vérifie si les médicaments, drogues médicinales et préparations sont de bonne qualité, si les médicaments sont confectionnés conformément à la pharmacopée et à la LPTh[^3] et si les prescriptions concernant les ordonnances et la vente des médicaments sont observées.
 
--
+<sup>3</sup> L'inspecteur peut prélever des échantillons de médicaments et les faire analyser par un laboratoire officiel de contrôle des médicaments. Ces prélèvements se font en deux échantillons et sont inscrits au procès-verbal d'inspection.
 
-la vérification du dosage, de la posologie, des limitations éventuelles et des contre-indications ;
+<sup>4</sup> Le rapport d'inspection est communiqué au pharmacien.
 
--
+<sup>5</sup> Les frais des analyses des produits reconnus non conformes sont mis à la charge du pharmacien.
 
-le contrôle des interactions ;
+## Chapitre VII Physiothérapeute
 
--
+###### Art. 42 Soins aux malades
 
-la prise de contact avec l'auteur de l'ordonnance en cas de nécessité.
+<sup>1</sup> Le physiothérapeute est seul admis à pratiquer la physiothérapie auprès des malades.
 
-2 Le pharmacien doit en outre s'assurer que le patient est clairement informé sur les médicaments
+<sup>2</sup> Dans ce cadre, il n'intervient que sur prescription médicale. Par ses propres évaluations, il détermine lui-même les moyens qu'il juge adéquats pour atteindre les objectifs du traitement en l'absence d'indications du prescripteur.
 
-prescrits, leur posologie, leur mode d'emploi et leurs conditions de conservation.
+###### Art. 43 Prestations aux personnes présumées en bonne santé
 
-3 Il est tenu de viser l'ordonnance après validation et de conserver les données y relatives dans le
+<sup>1</sup> Le physiothérapeute est autorisé à faire bénéficier de ses compétences toute personne présumée en bonne santé dans un but préventif, esthétique ou sportif.
 
-dossier patient.
+<sup>2</sup> En cas de doute sur la santé d'une personne faisant directement appel à lui, il l'invite à consulter un médecin.
 
-Art. 33
+###### Art. 44 Dénomination
 
-Ordonnances prescrivant des stupéfiants
+<sup>1</sup> Le département peut autoriser un physiothérapeute à faire publiquement état de compétences thérapeutiques particulières. Il peut en déterminer la liste sur proposition des associations professionnelles.
 
-1 Toutes les délivrances de stupéfiants prescrites sur les formules d'ordonnances officielles sont
+<sup>2</sup> Ces compétences s'inscrivent notamment dans les domaines de l'appareil locomoteur, respiratoire et cardio-vasculaire, urogynécologique et coloproctologique, neurologique et neuro-pédiatrique et médico-sportif.
 
-enregistrées sous numéro d'ordre dans un registre ad hoc, tenu constamment à jour. Le numéro d'ordre
-est transcrit sur l'ordonnance.
-2 Le service peut demander l'inscription de stupéfiants partiellement soustraits au contrôle.
-3 Les ordonnances originales sont conservées pendant 10 ans. Des copies datées et timbrées sont
+## Chapitre VIII Podologue
 
-remises aux clients ou aux assureurs-maladie.
+###### Art. 45 Publicité
 
-Art. 34
+<sup>1</sup> Le nom du podologue exerçant dans des instituts, établissements ou commerces doit être inscrit visiblement sur leur devanture.
 
-Dispensation de médicaments
+<sup>2</sup> La personne ne portant que le titre de pédicure doit clairement informer le public que ses compétences se limitent aux soins esthétiques ou cosmétiques.
 
-1 L'étiquetage des préparations magistrales doit respecter les prescriptions de la pharmacopée.
-2 Les médicaments délivrés sur ordonnance sont munis d'une étiquette portant le nom du patient, le
+## Chapitre IX Psychologue psychothérapeute[^22]
 
-mode d'emploi, la date et le numéro d'ordre pour les stupéfiants et les préparations magistrales.
+###### Art. 46 Titre requis[^23]
 
-Art. 35
+<sup>1</sup> Le candidat à l'autorisation de pratiquer produit un titre de base en psychologie ainsi qu'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international ou au droit fédéral.
 
-Vente en libre service de médicaments
+- ...
+- ...
 
-1 Les médicaments dont la vente avec ou sans ordonnance médicale est réservée aux pharmacies
+<sup>2</sup> Le candidat transmet les autres documents requis dont la liste est établie par le département.
 
-(catégorie de remise A à C) ne sont pas admis à la vente en libre service.
+###### Art. 47 Assistants[^24]
 
-2 Les médicaments dont la vente est autorisée en pharmacie et droguerie (catégorie de remise D)
+<sup>1</sup> La fonction d'assistant d'un psychologue psychothérapeute a pour but d'assurer la formation postgrade en psychothérapie de l'intéressé, conformément aux exigences du département.
 
-peuvent être vendus en libre service si le conseil par la personne compétente est assuré et s'ils ne font
-pas l'objet de restriction de publicité de l'Institut suisse des produits thérapeutiques en raison d'un
-risque d'accoutumance, de dépendance ou d'usage abusif.
-3 Les médicaments dont la vente est autorisée dans tous les commerces (catégorie de remise E)
+<sup>2</sup> L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un psychologue psychothérapeute.
 
-peuvent être vendus en libre service.
+<sup>3</sup> Le psychologue psychothérapeute qui désire s'adjoindre un assistant doit en aviser le département. Un psychologue psychothérapeute ne peut pas avoir plusieurs assistants simultanément.
 
-Art. 36
+<sup>4</sup> La fonction d'assistant est limitée dans le temps aux besoins de la formation postgrade.
 
-Vente par correspondance de médicaments
+## Chapitre X Sage-femme
 
-1 Sous réserve de l'alinéa 2 ou d'une autorisation cantonale au sens de l'alinéa 3 ci-après, il est interdit
+###### Art. 48 Avis obligatoires
 
-de prendre commande ou de vendre par téléphone, par courrier postal ou électronique des
-médicaments des catégories de remise A, B, C et D.
+<sup>1</sup> La sage-femme est tenue de déclarer, dans les trois jours, à l'officier de l'état civil de l'arrondissement où elle a eu lieu, toute naissance, à terme ou prématurée, d'un enfant vivant, lorsque cette déclaration n'a pas été faite par les personnes qui y sont légalement tenues.
 
-2 La livraison à domicile et l'envoi postal occasionnels de médicaments à des patients ne sont pas
+<sup>2</sup> Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le sixième mois de la grossesse, la sage-femme doit appeler un médecin pour constater le décès.
 
-considérés comme de la vente par correspondance.
+###### Art. 49 ...[^25]
 
-12
+...
 
-3 La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh [C]
+## Chapitre Xbis Infirmier[^26]
 
-et à l'ordonnance sur les médicaments (OMéd) [H] doit être déposée, accompagnée des pièces
-justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
+###### Art. 49a Infirmier exerçant pour son propre compte[^27]
 
-4 L'autorisation est délivrée par le département après inspection. Elle est limitée à la durée de validité
+<sup>1</sup> Lorsque le nombre d'heures effectuées par l'infirmier exerçant pour son propre compte dépasse un certain seuil d'heures par jour défini par le département, des mesures peuvent être prises par le service si la qualité des prestations ou la sécurité des patients sont menacées. Le département émet des directives.
 
-de l'autorisation d'exploiter de la pharmacie qui présente la requête. Elle peut être renouvelée, après
-inspection, sur demande formulée six mois avant l'échéance.
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[H] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+## Chapitre Xter Infirmier praticien spécialisé (IPS)[^28]
 
-Art. 37
+###### Art. 49b Commission professionnelle des infirmiers praticiens spécialisés[^29]
 
-Pharmacie d'hospitalisation à domicile
+<sup>1</sup> Le département institue une commission professionnelle des infirmiers praticiens spécialisés (CP-IPS) compétente notamment pour :
 
-1 Une pharmacie d'hospitalisation à domicile est une pharmacie qui a pour mission de fournir les
+- a. tenir un registre cantonal dédié aux IPS ;
+- b. reconnaître l'équivalence des titres ;
+- c. déterminer le point fort clinique à inscrire au registre cantonal ;
+- d. valider les conventions et les cahiers des charges établis sur la base de modèles mis à disposition par la commission ;
+- e. contrôler périodiquement les conventions et les cahiers des charges en vue d'une éventuelle adaptation à l'évolution de la profession ;
+- f. s'assurer du suivi des formations continues ;
+- g. tenir un rôle consultatif auprès des autorités et des partenaires.
 
-produits thérapeutiques pour un traitement de type hospitalier au domicile du patient. Elle fabrique
-notamment des médicaments et garantit leur dispensation pour la durée du traitement.
-2 Une pharmacie d'hospitalisation à domicile ne peut pas être dans le même temps une pharmacie au
+<sup>2</sup> Le département fixe la composition et le fonctionnement de la commission.
 
-sens de l'article 28.
+###### Art. 49c Définitions[^30]
 
-Art. 38
+<sup>1</sup> On entend par orientations cliniques les orientations telles qu'elles sont prévues par le Master ès sciences en pratique infirmière spécialisée et qui définissent le champ de pratique de l'IPS. L'IPS est habilité à prodiguer des soins dans l'une des quatre orientations suivantes :
 
-Activité et devoirs
+- a. soins primaires dans la communauté prodigués à des personnes de tout âge ;
+- b. soins aux adultes s'appuyant sur une infrastructure de nature hospitalière ;
+- c. soins pédiatriques s'appuyant sur une infrastructure de nature hospitalière ;
+- d. soins en santé mentale prodigués à des personnes de tout âge quel que soit le lieu de soins.
 
-1 Une pharmacie d'hospitalisation à domicile doit :
+<sup>2</sup> On entend par point fort clinique ce qui est acquis par la formation et la pratique, en particulier lors de stages, et qui se réfère au domaine de soins dans lequel l'IPS exerce.
 
-a.
+###### Art. 49d Champ de pratique[^31]
 
-assurer une permanence 24 heures par jour et 7 jours par semaine ;
+<sup>1</sup> Le champ de pratique de l'IPS se définit par :
 
-b.
+- a. l'orientation clinique ;
+- b. le point fort clinique ;
+- c. la convention et le cahier des charges.
 
-fabriquer ses médicaments en respectant les règles de bonnes pratiques de fabrication en vigueur
-en Suisse et applicables aux préparations en petites quantités ;
+<sup>2</sup> Dans le cadre de son champ de pratique, l'IPS est habilité à :
 
-c.
+- a. procéder à l'évaluation de l'état de santé global pour énoncer des hypothèses et des diagnostics et identifier les besoins des patients ;
+- b. prescrire et interpréter des examens diagnostiques en vue de confirmer ou d'écarter la présence d'un problème de santé, choisir le traitement le plus approprié, effectuer une surveillance ou un suivi, procéder à divers dépistages ;
+- c. prescrire des médicaments et effectuer des actes médicaux en vue de prévenir, traiter, stabiliser ou soulager une symptomatologie associée à un problème de santé, surveiller l'évolution clinique d'une symptomatologie, d'un problème de santé, maintenir ou favoriser l'autonomie fonctionnelle, la santé et le bien-être ;
+- d. prescrire l'intervention d'autres professionnels de la santé, en vue d'assurer une prise en soins complète du patient ;
+- e. délivrer des certificats médicaux tels que des certificats d'arrêt de travail, de bonne santé, ou d'incapacité de travail.
 
-dispenser aux seuls patients au bénéfice d'une prescription d'hospitalisation à domicile, uniquement
-les produits thérapeutiques prescrits par le médecin et nécessaires au traitement justifiant
-l'hospitalisation à domicile ;
+<sup>3</sup> L'IPS sollicite l'avis du médecin partenaire lorsque :
 
-d.
+- a. les soins requis dépassent ses compétences ;
+- b. les résultats escomptés du traitement ou la cible thérapeutique ne sont pas atteints ;
+- c. la convention le prévoit.
 
-assurer le suivi thérapeutique chez ces patients dans les limites des compétences des pharmaciens
-telles que fixées par la loi.
+<sup>4</sup> Même si le médecin partenaire et l'IPS peuvent exercer dans des lieux distincts, la continuité de la prise en charge et le maintien d'une pratique de proximité doivent être garantis, le médecin partenaire devant en outre pouvoir répondre de manière adéquate à l'urgence.
 
-2 Le pharmacien responsable doit être autorisé à pratiquer et posséder l'expérience appropriée en
+###### Art. 49e Modalités d'exercice de l'activité[^32]
 
-pharmacie hospitalière.
+<sup>1</sup> L'IPS exerce sous propre responsabilité professionnelle une activité pour son propre compte ou une activité salariée.​​​ Dans les deux cas, il collabore étroitement avec un médecin partenaire exerçant dans la même orientation clinique sur la base d'une convention.​​​
 
-3 La permanence et la dispensation des médicaments doivent être assurées par un pharmacien
+<sup>2</sup> La convention définit le champ de pratique de l'IPS et les modalités de collaboration avec le médecin partenaire, notamment les droits et devoirs mutuels.
 
-autorisé à pratiquer.
+<sup>3</sup> Le médecin partenaire doit être au bénéfice d'une autorisation de pratiquer sous propre responsabilité professionnelle.
 
-Art. 39
+<sup>4</sup> L'autorité d'engagement établit un cahier des charges pour l'IPS exerçant une activité salariée​​​.
 
-Locaux
+<sup>5</sup> Une copie de la convention et du cahier des charges est envoyée à la commission, qui les valide​​​. Ces documents sont périodiquement adaptés, la première fois un an après leur entrée en vigueur. Toute modification est annoncée à la commission.
 
-1 Une pharmacie d'hospitalisation à domicile doit posséder des locaux bien éclairés, ventilés,
+###### Art. 49f Formation et autorisation[^33]
 
-rigoureusement propres et séparés de tout autre local destiné à d'autres activités :
-a.
+<sup>1</sup> L'IPS doit être au bénéfice d'une autorisation de pratiquer sous propre responsabilité professionnelle.
 
-un local de fabrication équipé d'un ou de plusieurs flux laminaires destinés à préparer des produits
-stériles ou à manipuler des substances dangereuses ;
+<sup>2</sup> Le candidat à l'autorisation de pratiquer doit produire au département :
 
-b.
+- a. une Maîtrise universitaire ès Sciences en pratique infirmière spécialisée délivré par une université suisse ou un titre jugé équivalent ;
+- b. les justificatifs d'une pratique clinique en lien avec le point fort clinique.
 
-un ou plusieurs locaux de stockage pour le matériel, les matières premières et les produits finis ;
+<sup>3</sup> Le département détermine la liste des documents à produire​ en sus.
 
-c.
+<sup>4</sup> L'IPS atteste auprès de la commission du suivi d'une formation continue d'au moins cent heures par période de deux ans dont au moins 75 heures effectuées dans le point fort clinique et 25 heures en formation accréditée.
 
-un ou plusieurs locaux administratifs.
+<sup>5</sup> L'IPS autorisé à pratiquer​ est inscrit au registre cantonal​ correspondant.
 
-13
+###### Art. 49g Responsabilité[^34]
 
-Art. 40
+<sup>1</sup> L'IPS exerçant sa profession sous propre responsabilité professionnelle et à son propre compte conclut une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à son activité.
 
-Renvoi aux règles concernant l'exploitation des pharmacies
+## Chapitre XI Utilisation des médicaments
 
-1 L'ensemble des dispositions prévues pour l'exploitation des pharmacies s'applique à l'exploitation des
+###### Art. 50 Utilisation de médicaments par des professionnels de la santé
 
-pharmacies d'hospitalisation à domicile, à l'exception de celle exigeant que l'officine dispose d'un
-accès direct à une voie ouverte au public.
+<sup>1</sup> Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments (OMéd)[^20] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de médicaments ou de catégories de médicaments édictées par le département.
 
-Art. 41
+# Titre IV Fabrication et mise sur le marché de produits thérapeutiques
 
-Surveillance des pharmacies
+###### Art. 51 Conditions pour l'autorisation de fabrication
 
-1 Les pharmacies sont placées sous le contrôle et la surveillance du département. Celui-ci peut les faire
+<sup>1</sup> Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité peut obtenir une autorisation de fabriquer des médicaments pour sa propre clientèle.
 
-inspecter aussi souvent qu'il le juge nécessaire.
+<sup>2</sup> La fabrication de préparations magistrales est autorisée sur simple annonce d'une pharmacie au bénéfice d'une autorisation d'exploiter.
 
-2 L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne
+<sup>3</sup> Les règles de bonnes pratiques de fabrication édictées par la législation fédérale sont applicables.
 
-tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont
-respectés. Il vérifie si les médicaments, drogues médicinales et préparations sont de bonne qualité, si
-les médicaments sont confectionnés conformément à la pharmacopée et à la LPTh [C] et si les
-prescriptions concernant les ordonnances et la vente des médicaments sont observées.
-3 L'inspecteur peut prélever des échantillons de médicaments et les faire analyser par un laboratoire
+<sup>4</sup> Les articles 169 LSP[^5] et 18 du présent règlement sont réservés.
 
-officiel de contrôle des médicaments. Ces prélèvements se font en deux échantillons et sont inscrits
-au procès-verbal d'inspection.
-4 Le rapport d'inspection est communiqué au pharmacien.
-5 Les frais des analyses des produits reconnus non conformes sont mis à la charge du pharmacien.
+###### Art. 52 Demande d'autorisation de fabrication
 
-[C] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+<sup>1</sup> La demande d'autorisation est adressée au pharmacien cantonal.
 
-Chapitre VII
-Art. 42
+<sup>2</sup> Elle est accompagnée du descriptif des locaux, équipements et médicaments fabriqués.
 
-Physiothérapeute
+###### Art. 53 Instruction
 
-Soins aux malades
+<sup>1</sup> Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
 
-1 Le physiothérapeute est seul admis à pratiquer la physiothérapie auprès des malades.
-2 Dans ce cadre, il n'intervient que sur prescription médicale. Par ses propres évaluations, il détermine
+###### Art. 54 Délivrance de l'autorisation de fabrication
 
-lui-même les moyens qu'il juge adéquats pour atteindre les objectifs du traitement en l'absence
-d'indications du prescripteur.
+<sup>1</sup> Le requérant qui remplit les conditions reçoit une autorisation de fabrication de la part du département, sur préavis du pharmacien cantonal.
 
-Art. 43
+<sup>2</sup> L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins six mois avant l'échéance.
 
-Prestations aux personnes présumées en bonne santé
+<sup>3</sup> Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
 
-1 Le physiothérapeute est autorisé à faire bénéficier de ses compétences toute personne présumée en
+<sup>4</sup> L'article 151a LSP[^5] , applicable par analogie, est réservé.
 
-bonne santé dans un but préventif, esthétique ou sportif.
+###### Art. 55 Conditions d'autorisation de mise sur le marché de médicaments
 
-2 En cas de doute sur la santé d'une personne faisant directement appel à lui, il l'invite à consulter un
+<sup>1</sup> Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité peut obtenir une autorisation de mettre sur le marché des médicaments.
 
-médecin.
+<sup>2</sup> Seules les substances actives figurant dans les listes de l'Institut suisse des produits thérapeutiques ou la pharmacopée peuvent être mises sur le marché.
 
-Art. 44
+<sup>3</sup> Les formulations doivent être conformes à l'état actuel des sciences pharmaceutiques et médicales.
 
-Dénomination
+###### Art. 56 Demande d'autorisation de mise sur le marché
 
-1 Le département peut autoriser un physiothérapeute à faire publiquement état de compétences
+<sup>1</sup> La demande d'autorisation est adressée au pharmacien cantonal.
 
-thérapeutiques particulières. Il peut en déterminer la liste sur proposition des associations
-professionnelles.
+<sup>2</sup> Elle comprend notamment :
 
-14
+- la dénomination du médicament ;
+- sa composition quantitative ;
+- sa présentation galénique et taille(s) de conditionnement ;
+- un exemple d'étiquette ;
+- toutes autres information nécessaires telles que durée de conservation, conditions de conservation, précautions d'emploi, posologie.
 
-2 Ces compétences s'inscrivent notamment dans les domaines de l'appareil locomoteur, respiratoire et
+<sup>3</sup> Il revient au pharmacien ou au droguiste de démontrer l'acceptabilité et le bien-fondé d'un médicament ou d'une association médicamenteuse.
 
-cardio-vasculaire, urogynécologique et coloproctologique, neurologique et neuro-pédiatrique et médicosportif.
+###### Art. 57 Instruction
 
-Chapitre VIII
-Art. 45
+<sup>1</sup> Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
 
-Podologue
+###### Art. 58 Délivrance de l'autorisation de mise sur le marché
 
-Publicité
+<sup>1</sup> Le requérant qui remplit les conditions reçoit une autorisation de mise sur le marché de la part du département, sur préavis du pharmacien cantonal.
 
-1 Le nom du podologue exerçant dans des instituts, établissements ou commerces doit être inscrit
+<sup>2</sup> L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins six mois avant l'échéance.
 
-visiblement sur leur devanture.
+<sup>3</sup> Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
 
-2 La personne ne portant que le titre de pédicure doit clairement informer le public que ses
+<sup>4</sup> Les autorisations peuvent être réexaminées en tout temps en fonction de l'état actuel des sciences pharmaceutiques et médicales Les autorisations des compositions obsolètes ou problématiques d'un point de vue de santé publique sont radiées.
 
-compétences se limitent aux soins esthétiques ou cosmétiques.
+<sup>5</sup> L'article 151a LSP[^5] , applicable par analogie, est réservé.
 
-Chapitre IX
-Art. 46
+###### Art. 59 Contrôle[^35]
 
-Psychothérapeute non-médecin ou psychologuepsychothérapeute
+<sup>1</sup> Le département vérifie par des inspections, annoncées ou non, si les conditions d'octroi des autorisations sont remplies.
 
-Titre requis
+<sup>2</sup> Les pharmaciens et droguistes sont tenus de donner aux inspecteurs l'accès aux locaux et documents. Les inspecteurs peuvent emporter des documents, copies de documents, photos et échantillons.
 
-1 Le candidat à l'autorisation de pratiquer doit produire au département :
+###### Art. 60 Centres de remise de moyens et appareils thérapeutiques et diagnostics
 
--
+<sup>1</sup> L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de l'article 55 OAMAL[^36] .
 
-une licence universitaire en psychologie ou un titre jugé équivalent par le département ;
+<sup>2</sup> Au surplus, celui qui souhaite faire un tel commerce doit en demander l'autorisation au pharmacien cantonal.
 
--
+<sup>3</sup> La demande d'autorisation doit comprendre :
 
-des certificats établissant qu'il a acquis la formation complémentaire en psychothérapie de
-l'article 122b, alinéa 2 LSP [E] .
+- la raison sociale et l'adresse de la société ;
+- un extrait récent du registre du commerce ;
+- le nom, le prénom et le curriculum vitae du directeur ;
+- la liste des moyens et appareils concernés.
 
-2 Le département détermine la liste des documents à produire.
+<sup>4</sup> Les articles 57 et 58, à l'exception de l'alinéa 4, s'appliquent par analogie.
 
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+# Titre V Conseil de santé
 
-Art. 47
+## Chapitre I Dispositions générales
 
-Assistants
+###### Art. 61 Statut
 
-1 La fonction d'assistant d'un psychothérapeute non médecin a pour but d'assurer la formation
+<sup>1</sup> Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[^37] .
 
-complémentaire en psychothérapie de l'intéressé, conformément aux exigences du département.
-2 L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un
+###### Art. 62 Organisation
 
-psychothérapeute non médecin.
+<sup>1</sup> Sous réserve des lois et règlements applicables, le Conseil de santé détermine lui-même son organisation.
 
-3 Le psychothérapeute non médecin qui désire s'adjoindre un assistant doit en aviser le département.
+###### Art. 63 Récusation
 
-Un psychothérapeute non médecin ne peut pas avoir plusieurs assistants simultanément.
+<sup>1</sup> Lorsque le Conseil de santé intervient en qualité d'autorité de préavis, les demandes de récusation sont tranchées :
 
-4 La fonction d'assistant est limitée dans le temps aux besoins de la formation postuniversitaire.
+- a. par son président, si elles concernent d'autres membres ou des experts ;
+- b. par le conseiller d'Etat suppléant du chef du département, si elles concernent le président du Conseil de santé ou le Conseil de santé dans son entier.
 
-Chapitre X
-Art. 48
+<sup>2</sup> Au surplus, les articles 9, 10 et 12 LPA[^38] s'appliquent par analogie.
 
-Sage-femme
+###### Art. 64 Frais[^39]
 
-Avis obligatoires
+<sup>1</sup> Les frais de la procédure menée devant le Conseil de santé peuvent être mis en tout ou partie à la charge de la personne mise en cause, notamment au regard de l'importance des mesures d'instruction prises pour établir la cause.
 
-1 La sage-femme est tenue de déclarer, dans les trois jours, à l'officier de l'état civil de l'arrondissement
+###### Art. 65 ...[^40]
 
-où elle a eu lieu, toute naissance, à terme ou prématurée, d'un enfant vivant, lorsque cette déclaration
-n'a pas été faite par les personnes qui y sont légalement tenues.
+...
 
-15
+## Chapitre II Sanctions administratives[^41]
 
-2 Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le
+###### Art. 66 Saisine[^42]
 
-sixième mois de la grossesse, la sage-femme doit appeler un médecin pour constater le décès.
+<sup>1</sup> Lorsque le département apprend des faits de nature à entraîner une sanction administrative au sens de l'article 191 LSP, il peut saisir le Conseil de santé.
 
-Art. 49
+<sup>2</sup> Le département peut transmettre le dossier à la Commission d'examen des plaintes lorsque les faits incriminés ont trait aux droits des patients.
 
-Suture du périnée et rééducation urogynécologique
+###### Art. 67 Information des parties
 
-1 La sage-femme au bénéfice d'une formation reconnue par l'association faîtière des sages-
+<sup>1</sup> Dès l'ouverture du dossier, le conseil de santé informe la personne mise en cause des faits qui lui sont reprochés sous réserve d'un intérêt privé ou public prépondérant.
 
-femmes peut :
--
+<sup>2</sup> La personne mise en cause a le droit de consulter le dossier en tout temps, sous réserve d'un refus motivé par un intérêt public ou privé prépondérant. Aussitôt ce motif disparu, le droit de consulter le dossier dans son entier renaît, ce dont l'autorité informe la personne mise en cause sans délai.
 
-suturer les épisiotomies, les déchirures du périnée de premier et deuxième degré, les déchirures
-vaginales (à l'exception des déchirures hautes) et labiales ;
+<sup>3</sup> Le dossier est mis à disposition de la personne mise en cause au siège de l'autorité qui en connaît ; il peut être envoyé pour 48 heures aux mandataires professionnels.
 
--
+<sup>4</sup> Des copies des pièces figurant au dossier peuvent être remises à la personne mise en cause, cas échéant contre émolument.
 
-pratiquer la rééducation urogynécologique.
+###### Art. 68 Instruction
 
-Chapitre XI
-Art. 50
+<sup>1</sup> L'instruction est menée par une délégation du Conseil de santé composée de 1 à 3 membres.
 
-Utilisation des médicaments
+<sup>2</sup> Le président décide de la composition de la délégation.
 
-Utilisation de médicaments par des professionnels de la santé
+<sup>3</sup> La délégation peut confier à un seul de ses membres le soin de procéder à certains actes d'instruction.
 
-1 Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments
+<sup>4</sup> La délégation peut notamment au titre de mesures d'instruction :
 
-(OMéd) [H] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui
-entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de
-médicaments ou de catégories de médicaments édictées par le département.
-[H] Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+- entendre les personnes mises en cause ;
+- ordonner la production de pièces ;
+- entendre des témoins ;
+- ordonner une expertise.
 
-Titre IV
+<sup>5</sup> La délégation statue sur les réquisitions de la personne mise en cause.
 
-Art. 51
+###### Art. 69 Recommandations au conseil de santé
 
-Fabrication et mise sur le marché de produits
-thérapeutiques
-Conditions pour l'autorisation de fabrication
+<sup>1</sup> A l'issue de l'instruction, la délégation établit son rapport et le transmet accompagné du dossier au président du Conseil de santé. Une copie du rapport est adressée à la personne mise en cause.
 
-1 Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité
+<sup>2</sup> La délégation fixe à la personne mise en cause un délai pour prendre connaissance du dossier complet et faire part de ses déterminations au Conseil de santé.
 
-peut obtenir une autorisation de fabriquer des médicaments pour sa propre clientèle.
+###### Art. 70 Audience et délibération[^43]
 
-2 La fabrication de préparations magistrales est autorisée sur simple annonce d'une pharmacie au
+<sup>1</sup> Le Conseil de santé délibère valablement si dix de ses membres au moins sont présents.
 
-bénéfice d'une autorisation d'exploiter.
+<sup>2</sup> La personne mise en cause peut être invitée à comparaître personnellement à une audience.
 
-3 Les règles de bonnes pratiques de fabrication édictées par la législation fédérale sont applicables.
-4 Les articles 169 LSP [E] et 18 du présent règlement sont réservés.
+<sup>3</sup> Le Conseil de santé peut, avant de se prononcer, décider de mesures d'instructions complémentaires à effectuer par la délégation ou par lui-même. La personne mise en cause doit pouvoir se déterminer sur ces mesures.
 
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>4</sup> A l'issue de l'audience de délibération, le conseil de santé préavise immédiatement à huis clos.
 
-Art. 52
+# Titre VI Procédure applicable en matière de sanctions ou de retrait d'autorisation par le département
 
-Demande d'autorisation de fabrication
+###### Art. 71 Champ d'application
 
-1 La demande d'autorisation est adressée au pharmacien cantonal.
-2 Elle est accompagnée du descriptif des locaux, équipements et médicaments fabriqués.
+<sup>1</sup> En l'absence d'une procédure spéciale, les dispositions du présent titre s'appliquent aux mesures prises en application des articles 79 et 191 LSP[^5] .
 
-Art. 53
+###### Art. 72 Mesures provisionnelles
 
-Instruction
+<sup>1</sup> En cas d'urgence, le département peut, préalablement à toute mesure d'instruction décider d'une mesure provisionnelle au sens de l'article 191a LSP[^5] .
 
-1 Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
+<sup>2</sup> Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
 
-16
+<sup>3</sup> Une procédure ordinaire est introduite sans délai.
 
-Art. 54
+<sup>4</sup> Au surplus, la loi sur la procédure administrative[^38] est applicable.
 
-Délivrance de l'autorisation de fabrication
+###### Art. 73 Procédure ordinaire[^44]
 
-1 Le requérant qui remplit les conditions reçoit une autorisation de fabrication de la part du
+<sup>1</sup> Lorsque le département envisage de prononcer un retrait, une limitation d'autorisation ou une sanction, la partie concernée est informée de l'ouverture de la procédure.
 
-département, sur préavis du pharmacien cantonal.
+<sup>2</sup> Le département décide après avoir pris l'avis du service en charge de la santé et accordé à l'intéressé un délai pour consulter le dossier et se déterminer.
 
-2 L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins
+<sup>3</sup> Pour le surplus, la loi sur la procédure administrative[^38] est applicable.
 
-six mois avant l'échéance.
+# Titre VII Dispositions finales et transitoires[^45]
 
-3 Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter
+###### Art. 73a Dispositions transitoires du règlement modifiant du 28 octobre 2020 - Laboratoire fermé et articles en vente (article 28 alinéas 1 lettre b et 2bis)[^46]
 
-l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
-4 L'article 151a LSP [E] , applicable par analogie, est réservé.
+<sup>1</sup> Le département peut accorder à une pharmacie déjà au bénéfice d'une autorisation d'exploiter et qui renonce à l'autorisation cantonale de fabriquer un délai pour se conformer à l'article 28 alinéa 1, lettre b, qui ne peut toutefois aller au-delà de la remise de la pharmacie à un nouvel exploitant.
 
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+<sup>2</sup> Les pharmaciens responsables des pharmacies d'officine qui vendent des articles autres que ceux autorisés au sens de l'article 28 alinéa 2bis ont un délai d'un an dès l'entrée en vigueur de cette disposition pour s'y conformer.
 
-Art. 55
+###### Art. 74 Abrogations
 
-Conditions d'autorisation de mise sur le marché de médicaments
+<sup>1</sup> Le règlement du 10 septembre 2003 concernant l'exercice des professions de la santé et le règlement du 8 janvier 2001 sur la mise dans le commerce des médicaments destinés à la médecine humaine sont abrogés.
 
-1 Seule une pharmacie ou une droguerie au bénéfice d'une autorisation d'exploiter en cours de validité
+###### Art. 75 Exécution et entrée en vigueur
 
-peut obtenir une autorisation de mettre sur le marché des médicaments.
+<sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
-2 Seules les substances actives figurant dans les listes de l'Institut suisse des produits thérapeutiques
-
-ou la pharmacopée peuvent être mises sur le marché.
-
-3 Les formulations doivent être conformes à l'état actuel des sciences pharmaceutiques et médicales.
-
-Art. 56
-
-Demande d'autorisation de mise sur le marché
-
-1 La demande d'autorisation est adressée au pharmacien cantonal.
-2 Elle comprend notamment :
-
--
-
-la dénomination du médicament ;
-
--
-
-sa composition quantitative ;
-
--
-
-sa présentation galénique et taille(s) de conditionnement ;
-
--
-
-un exemple d'étiquette ;
-
--
-
-toutes autres information nécessaires telles que durée de conservation, conditions de conservation,
-précautions d'emploi, posologie.
-
-3 Il revient au pharmacien ou au droguiste de démontrer l'acceptabilité et le bien-fondé d'un
-
-médicament ou d'une association médicamenteuse.
-
-Art. 57
-
-Instruction
-
-1 Le pharmacien cantonal peut exiger du requérant tout document utile à la délivrance de l'autorisation.
-
-Art. 58
-
-Délivrance de l'autorisation de mise sur le marché
-
-1 Le requérant qui remplit les conditions reçoit une autorisation de mise sur le marché de la part du
-
-département, sur préavis du pharmacien cantonal.
-
-17
-
-2 L'autorisation est accordée pour cinq ans. Elle peut être renouvelée sur demande, présentée au moins
-
-six mois avant l'échéance.
-
-3 Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter
-
-l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
-
-4 Les autorisations peuvent être réexaminées en tout temps en fonction de l'état actuel des sciences
-
-pharmaceutiques et médicales Les autorisations des compositions obsolètes ou problématiques d'un
-point de vue de santé publique sont radiées.
-5 L'article 151a LSP [E] , applicable par analogie, est réservé.
-
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 59
-
-Surveillance
-
-1 Le département vérifie par des inspections, annoncées ou non, si les conditions d'octroi des
-
-autorisations sont remplies.
-
-2 Les pharmaciens et droguistes sont tenus de donner aux inspecteurs l'accès aux locaux et
-
-documents. Les inspecteurs peuvent emporter des documents, copies de documents, photos et
-échantillons.
-
-Art. 60
-
-Centres de remise de moyens et appareils thérapeutiques et diagnostics
-
-1 L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le
-
-commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de
-l'article 55 OAMAL [I] .
-
-2 Au surplus, celui qui souhaite faire un tel commerce doit en demander l'autorisation au pharmacien
-
-cantonal.
-
-3 La demande d'autorisation doit comprendre :
-
--
-
-la raison sociale et l'adresse de la société ;
-
--
-
-un extrait récent du registre du commerce ;
-
--
-
-le nom, le prénom et le curriculum vitae du directeur ;
-
--
-
-la liste des moyens et appareils concernés.
-
-4 Les articles 57 et 58, à l'exception de l'alinéa 4, s'appliquent par analogie.
-
-[I] Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
-
-18
-
-Titre V
-
-Conseil de santé
-
-Chapitre I
-
-Dispositions générales
-
-Art. 61
-
-Statut
-
-1 Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur
-
-l'organisation du Conseil d'Etat [J] .
-
-[J] Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-
-Art. 62
-
-Organisation
-
-1 Sous réserve des lois et règlements applicables, le Conseil de santé détermine lui-même son
-
-organisation.
-
-Art. 63
-
-Récusation
-
-1 Lorsque le Conseil de santé intervient en qualité d'autorité de préavis, les demandes de récusation
-
-sont tranchées :
-a.
-
-par son président, si elles concernent d'autres membres ou des experts ;
-
-b.
-
-par le conseiller d'Etat suppléant du chef du département, si elles concernent le président du Conseil
-de santé ou le Conseil de santé dans son entier.
-
-2 Au surplus, les articles 9, 10 et 12 LPA [K] s'appliquent par analogie.
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 64
-
-Frais
-
-1 Les frais de la procédure menée devant le conseil de santé peuvent être mis en tout ou partie à la
-
-charge de la personne mise en cause, notamment si cette dernière complique l'instruction.
-
-Art. 65
-
-Secret professionnel
-
-1 Les demandes de levée du secret professionnel sont confiées à une délégation du Conseil de santé de
-
-deux membres composée du médecin cantonal et du procureur général. En cas d'absence ou
-d'empêchement, ils sont remplacés par un autre médecin ou un autre juriste du Conseil de santé.
-
-Chapitre II
-Art. 66
-
-Retrait de l'autorisation et sanctions administratives
-
-Saisine
-
-1 Lorsque le département apprend des faits de nature à entraîner un retrait de l'autorisation de pratiquer
-
-au sens de l'article 79 LSP [E] ou une sanction administrative au sens de l'article 191 LSP, il saisit le
-Conseil de santé.
-
-19
-
-2 Toutefois, lorsque les faits incriminés ont trait aux droits des patients et sont susceptibles de
-
-conduire au prononcé d'une sanction administrative au sens de l'article 191 LSP, il transmet le dossier
-à la commission d'examen des plaintes.
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 67
-
-Information des parties
-
-1 Dès l'ouverture du dossier, le conseil de santé informe la personne mise en cause des faits qui lui sont
-
-reprochés sous réserve d'un intérêt privé ou public prépondérant.
-
-2 La personne mise en cause a le droit de consulter le dossier en tout temps, sous réserve d'un refus
-
-motivé par un intérêt public ou privé prépondérant. Aussitôt ce motif disparu, le droit de consulter le
-dossier dans son entier renaît, ce dont l'autorité informe la personne mise en cause sans délai.
-
-3 Le dossier est mis à disposition de la personne mise en cause au siège de l'autorité qui en connaît ; il
-
-peut être envoyé pour 48 heures aux mandataires professionnels.
-
-4 Des copies des pièces figurant au dossier peuvent être remises à la personne mise en cause, cas
-
-échéant contre émolument.
-
-Art. 68
-
-Instruction
-
-1 L'instruction est menée par une délégation du Conseil de santé composée de 1 à 3 membres.
-2 Le président décide de la composition de la délégation.
-3 La délégation peut confier à un seul de ses membres le soin de procéder à certains actes
-
-d'instruction.
-
-4 La délégation peut notamment au titre de mesures d'instruction :
-
--
-
-entendre les personnes mises en cause ;
-
--
-
-ordonner la production de pièces ;
-
--
-
-entendre des témoins ;
-
--
-
-ordonner une expertise.
-
-5 La délégation statue sur les réquisitions de la personne mise en cause.
-
-Art. 69
-
-Recommandations au conseil de santé
-
-1 A l'issue de l'instruction, la délégation établit son rapport et le transmet accompagné du dossier au
-
-président du Conseil de santé. Une copie du rapport est adressée à la personne mise en cause.
-
-2 La délégation fixe à la personne mise en cause un délai pour prendre connaissance du dossier
-
-complet et faire part de ses déterminations au Conseil de santé.
-
-Art. 70
-
-Audience et délibération
-
-1 Le Conseil de santé délibère valablement si sept de ses membres au moins sont présents.
-
-20
-
-2 La personne mise en cause peut être invitée à comparaître personnellement à une audience.
-3 Le Conseil de santé peut, avant de se prononcer, décider de mesures d'instructions complémentaires
-
-à effectuer par la délégation ou par lui-même. La personne mise en cause doit pouvoir se déterminer
-sur ces mesures.
-4 A l'issue de l'audience de délibération, le conseil de santé préavise immédiatement à huis clos.
-
-Titre VI
-
-Art. 71
-
-Procédure applicable en matière de sanctions ou de
-retrait d'autorisation par le département
-Champ d'application
-
-1 En l'absence d'une procédure spéciale, les dispositions du présent titre s'appliquent aux mesures
-
-prises en application des articles 79 et 191 LSP [E] .
-
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-Art. 72
-
-Mesures provisionnelles
-
-1 En cas d'urgence, le département peut, préalablement à toute mesure d'instruction décider d'une
-
-mesure provisionnelle au sens de l'article 191a LSP [E] .
-
-2 Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
-3 Une procédure ordinaire est introduite sans délai.
-4 Au surplus, la loi sur la procédure administrative [K] est applicable.
-
-[E] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 73
-
-Procédure ordinaire
-
-1 Lorsque le département envisage de prononcer un retrait, une limitation d'autorisation ou une
-
-sanction, la partie concernée est informée de l'ouverture de la procédure.
-
-2 Le département décide après avoir pris l'avis du service de la santé publique et accordé à l'intéressé
-
-un délai pour consulter le dossier et se déterminer.
-
-3 Pour le surplus, la loi sur la procédure administrative [K] est applicable.
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-21
-
-Titre VII
-Art. 73a
-
-Dispositions finales et transitoires 1
-Dispositions transitoires du règlement modifiant du 28 octobre 2020 - Laboratoire
-fermé et articles en vente (article 28 alinéas 1 lettre b et 2bis) 1
-
-1 Le département peut accorder à une pharmacie déjà au bénéfice d'une autorisation d'exploiter et qui
-
-renonce à l'autorisation cantonale de fabriquer un délai pour se conformer à l'article 28 alinéa 1, lettre
-b, qui ne peut toutefois aller au-delà de la remise de la pharmacie à un nouvel exploitant.
-2 Les pharmaciens responsables des pharmacies d'officine qui vendent des articles autres que ceux
-
-autorisés au sens de l'article 28 alinéa 2bis ont un délai d'un an dès l'entrée en vigueur de cette
-disposition pour s'y conformer.
-
-Art. 74
-
-Abrogations
-
-1 Le règlement du 10 septembre 2003 concernant l'exercice des professions de la santé et le règlement
-
-du 8 janvier 2001 sur la mise dans le commerce des médicaments destinés à la médecine humaine
-sont abrogés.
-
-Art. 75
-
-Exécution et entrée en vigueur
-
-1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
-
-entre en vigueur le 1er janvier 2011.
-
-1
-
-Modifié par le règlement du 28.10.2020 entré en vigueur le 28.10.2020
-
-22
+[^1]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^2]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^3]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^4]: Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations dangereuses (RS 813.1)
+[^5]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^6]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^7]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^8]: Historique: Modif. 2 du 16.12.2020 (Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^9]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1, Tiret 2; entrée en vigueur au 01.01.2021; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^10]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^11]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1-5; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^12]: Historique: Modif. 2 du 16.12.2020 (Abrogation ; entrée en vigueur au 01.01.2021)
+[^13]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^14]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
+[^15]: Voir l'organigramme de l'Etat de Vaud
+[^16]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^17]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^18]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 4; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^19]: Historique: Modif. 1 du 28.10.2020 (Modification Al. 1, a,b,e; entrée en vigueur au 28.10.2020; Introduction Al. 1bis,2bis,2ter; entrée en vigueur au 28.10.2020; Modification Al. 3; entrée en vigueur au 28.10.2020)
+[^20]: Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+[^21]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^22]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^24]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^25]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^26]: Historique: Modif. 2 du 16.12.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^27]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^28]: Historique: Modif. 2 du 16.12.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^29]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^30]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^31]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^32]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^33]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^34]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^35]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021)
+[^36]: Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+[^37]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^39]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^40]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^41]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^42]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
+[^43]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^44]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
+[^45]: Historique: Modif. 1 du 28.10.2020 (Modification ; entrée en vigueur au 28.10.2020)
+[^46]: Historique: Modif. 1 du 28.10.2020 (Introduction tArt; entrée en vigueur au 28.10.2020; Introduction Al. 1-2; entrée en vigueur au 28.10.2020; Introduction Art. 73a; entrée en vigueur au 28.10.2020)
+[^47]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
