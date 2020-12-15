@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.03.1"
 title: "RÈGLEMENT sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/183783/fr"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/255190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22167"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 (Actuelle)
-Document généré le : 22.02.2020
+Entrée en vigueur dès le 16.12.2020 jusqu'au 30.09.2025 (Actuelle)
+Document généré le : 19.08.2025
 
 RÈGLEMENT
 810.03.1
@@ -27,13 +27,10 @@ vu la loi du 28 juin 2006 d'aide aux personnes recourant à l'action médico-soc
 [D]
 
 vu le préavis du Département de la santé et de l'action sociale
-
 arrête
 [A] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
 [B] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
 [D] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
 Titre I
@@ -53,7 +50,6 @@ leur surveillance par l'Etat.
 qualité.
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
 [E] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
 
 1
@@ -62,19 +58,20 @@ Art. 2
 
 Autorités compétentes
 
-1 Le Département de la santé et de l'action sociale (ci-après : le département) est l'autorité compétente
+1 Le Département de la santé et de l'action sociale (ci-après : le département)[F] est l'autorité
 
-pour octroyer, renouveler, limiter ou retirer toute autorisation d'exploiter et de diriger ainsi que pour
-exercer la surveillance des établissements.
+compétente pour octroyer, renouveler, limiter ou retirer toute autorisation d'exploiter et de diriger ainsi
+que pour exercer la surveillance des établissements.
 2 Pour l'exécution de ses tâches, il dispose du service en charge de la santé publique (ci-après : le
 
-service) ainsi que du service en charge des assurances sociales et de l'hébergement. Ces services
+service)[F] ainsi que du service en charge des assurances sociales et de l'hébergement. Ces services
 peuvent faire appel à des experts.
 3 Les articles 15b à 15g LSP [C] sont réservés, notamment en ce qui concerne les compétences des
 
 commissions d'examen des plaintes.
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[F] Voir l'organigramme de l'Etat de Vaud
 
 Art. 3
 
@@ -131,9 +128,10 @@ nommément à la personne exploitante.
 3 Si le titulaire de l'autorisation d'exploiter est une personne morale, son conseil de fondation, son
 
 comité ou son conseil d'administration assument les responsabilités fixées par le droit fédéral.
-[C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 2
+
+[C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 5
 
@@ -157,7 +155,7 @@ capacité de prise en charge ;
 
 d.
 
-liste, fonctions et documents requis par la LSP et ses dispositions d'application pour les personnes
+liste, fonctions et documents requis par la LSP[C] et ses dispositions d'application pour les personnes
 citées au chapitre III du présent titre, en particulier les responsables de l'exploitation, des soins
 médicaux, des soins infirmiers et de la pharmacie ;
 
@@ -180,6 +178,7 @@ descriptif des installations et des équipements ;
 i.
 
 le cas échéant, l'autorisation d'exploiter délivrée par un autre canton.
+[C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 6
 
@@ -222,13 +221,13 @@ f.
 
 attestation de l'Office des poursuites du lieu de domicile ;
 
+3
+
 g.
 
 cas échéant, autorisation de diriger délivrée par un autre canton.
 
 3 Le requérant est tenu de fournir à l'autorité tout renseignement nécessaire à l'examen de sa demande.
-
-3
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
@@ -289,13 +288,12 @@ Généralités
 
 l'établissement qu'ils dirigent, conformément aux articles 12 et ss du présent règlement.
 
+4
+
 2 En cas de changement de responsable désigné par le titulaire d'une autorisation d'exploiter (art. 146,
 
 al. 3 LSP [C] ), le département peut accorder au nouveau responsable un délai allant jusqu'à 2 ans pour
 acquérir les connaissances spécifiques.
-
-4
-
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 12
@@ -365,11 +363,11 @@ Evaluation des connaissances professionnelles
 formations qui répondent aux exigences du présent règlement. Il renseigne les candidats sur les
 formations admises.
 
+5
+
 2 L'appréciation des équivalences se fait de la même manière, qu'il s'agisse des connaissances de base,
 
 de l'expérience pratique ou des connaissances spécifiques.
-
-5
 
 3 Seules les formations sanctionnées par des épreuves réussies sont prises en considération. Le
 
@@ -425,6 +423,9 @@ département.
 
 l'organisation de l'établissement, elle prendra la fonction d'infirmière-cheffe et devra être au bénéfice
 des formations suivantes :
+
+1
+
 -
 
 formation en gestion (niveau infirmière-cheffe d'unité de soins) ;
@@ -433,19 +434,16 @@ formation en gestion (niveau infirmière-cheffe d'unité de soins) ;
 
 formation complémentaire reconnue correspondant aux activités et à la mission de l'établissement.
 
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+6
+
 3 Dans les établissements où la responsabilité des soins infirmiers n'est pas assurée par l'infirmière-
 
 cheffe, mais par une infirmière référente, selon une organisation agréée par le département, c'est cette
 infirmière référente qui devra être au bénéfice de la formation complémentaire correspondant aux
 activités et à la mission de l'établissement.
 4 Une infirmière-cheffe doit justifier d'une expérience professionnelle de cinq ans au moins.
-
-1
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-6
-
 4bis L'infirmière référente d'un établissement psycho-social médicalisé (ci-après : EPSM) doit justifier
 
 d'une expérience professionnelle dans le domaine de la psychiatrie adulte ainsi que, au titre de
@@ -512,17 +510,18 @@ permettant d'en assurer la gestion, en fonction de la taille et de la mission de
 volume financé. Pour un établissement médico-social, l'activité doit être au moins égale au
 volume déterminé par le standard socio-hôtelier fondé sur la loi d'aide aux personnes recourant à
 l'action médico-sociale [E] .
+1
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+7
+
 3 Des délégations de compétence sont possibles, notamment dans les cas où le responsable
 
 d'exploitation gère plusieurs établissements ou sites ou consacre une partie de son temps à d'autres
 activités. Ces délégations doivent être protocolées et agréées au préalable par le département qui peut
 émettre des directives d'application.
 [E] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
-1
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-7
 
 Art. 22
 
@@ -585,6 +584,9 @@ Devoir d'information de l'établissement à l'égard des patients et des réside
 
 patients et résidents sur leurs droits et leurs devoirs, sur les conditions de leur séjour, ainsi que sur le
 traitement des plaintes.
+
+8
+
 2 Ils ont également l'obligation de renseigner les patients ou les résidents sur les conditions
 
 financières, ainsi que sur les éventuelles particularités de la prise en charge s'agissant des soins et des
@@ -592,8 +594,6 @@ traitements médicaux prodigués.
 3 En cas d'admission en urgence, l'information peut être différée ; elle doit cependant être donnée au
 
 patient ou au résident aussitôt que l'état de santé de ce dernier le permet.
-
-8
 
 Art. 26
 
@@ -603,10 +603,9 @@ Transmission des données personnelles
 
 cantonales ainsi que les données nécessaires aux activités et aux études relatives à la politique
 sanitaire vaudoise, à moins qu'elles ne soient disponibles par ailleurs. Les dispositions des lois
-fédérales [F] et cantonales [G] sur la protection des données sont réservées.
-[F] Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
-
-[G] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+fédérales [G] et cantonales [H] sur la protection des données sont réservées.
+[G] Loi fédérale du 19.06.1992 sur la protection des données (RS 235.1)
+[H] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 
 Titre IV
 
@@ -642,11 +641,19 @@ mentionnés à l'article 117 LSP [C] .
 
 Art. 28
 
-Responsable
+Responsable 2
 
-1 La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer
+1 La pharmacie d'établissement est placée sous la surveillance d'un pharmacien autorisé à pratiquer et
 
-dont le nom est transmis au service. Son taux d'activité et son cahier des charges sont fixés par écrit.
+titulaire d'une formation postgrade en pharmacie hospitalière ou d'une formation jugée équivalente.
+Son nom est transmis au service.
+
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 16.12.2020
+
+9
+
 2 Les établissements qui détiennent des médicaments pour les patients ou résidents au sens de
 
 l'article 27, alinéa 4 désignent un professionnel de la santé ayant les connaissances requises
@@ -657,11 +664,9 @@ son cahier des charges doivent être fixés par écrit.
 les questions relatives à la prescription médicamenteuse et au pharmacien fournisseur des
 médicaments pour les questions relatives à leur remise et à leur administration.
 
-9
-
 Art. 29
 
-Locaux et équipements
+Locaux et équipements 2
 
 1 Les locaux où sont stockés des médicaments doivent être adaptés aux activités effectuées et
 
@@ -677,7 +682,7 @@ des médicaments, d'hygiène et de sécurité.
 
 4 L'étiquetage, le conditionnement et les conditions de conservation des médicaments doivent être
 
-conformes aux exigences de la Pharmacopée Helvétique.
+conformes aux exigences de la pharmacopée.
 
 5 Les locaux et réfrigérateurs doivent faire l'objet d'un contrôle de la température.
 6 Le stockage de produits inflammables doit répondre aux directives de l'Etablissement cantonal
@@ -712,13 +717,19 @@ Fabrication
 
 1 La législation fédérale et les dispositions cantonales d'exécution sont applicables.
 
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 16.12.2020
+
+10
+
 Art. 32
 
 Stupéfiants
 
-1 La législation fédérale sur les stupéfiants et les dispositions cantonales d'exécution sont applicables
-[H] . En particulier :
+1 La législation fédérale sur les stupéfiants[I] et les dispositions cantonales d'exécution[J] sont
 
+applicables . En particulier :
 -
 
 les stupéfiants doivent être détenus sous clé séparément des autres médicaments ;
@@ -726,8 +737,6 @@ les stupéfiants doivent être détenus sous clé séparément des autres médic
 -
 
 une comptabilité des stupéfiants doit être tenue ;
-
-10
 
 -
 
@@ -739,7 +748,8 @@ ordonnances nominatives ;
 
 les autres documents et données, notamment les relevés des prescriptions et des remises, sont à
 conserver pendant dix ans par l'établissement.
-[H] Voir les sections RS et RSV 812.1
+[I] Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
+[J] Règlement du 25.03.1987 sur les stupéfiants (BLV 812.11.1)
 
 Art. 33
 
@@ -789,6 +799,8 @@ remplies.
 
 doit être présentée six mois avant l'échéance.
 
+11
+
 4 Toute modification ayant une incidence sur l'autorisation, notamment un changement d'activité, de
 
 responsable ou de locaux, doit être annoncée au service.
@@ -802,8 +814,6 @@ Assurance qualité
 conforme du sang et des produits sanguins au sens des articles 37 à 40 LPTh [B] .
 
 [B] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-
-11
 
 Art. 37
 
@@ -828,7 +838,8 @@ Sécurité et devoir de diligence
 1 L'établissement doit pouvoir démontrer que la sécurité des produits est garantie et que les
 
 dispositions particulières et les devoirs de diligence au sens de la législation fédérale sur les produits
-thérapeutiques sont respectés.
+thérapeutiques[B] sont respectés.
+[B] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
 
 Art. 40
 
@@ -849,6 +860,8 @@ de l'autorisation sont remplies.
 2 L'article 70 du règlement et les dispositions pénales de la LPTh [B] sont réservées.
 
 [B] Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+
+12
 
 Titre V
 
@@ -875,8 +888,6 @@ Service de garde ou de piquet
 1 Les hôpitaux et cliniques organisent, en fonction de la nature de leurs activités, un service de garde
 
 et/ou de piquet qui garantisse la qualité et la sécurité des soins dispensés.
-
-12
 
 2 Les hôpitaux et les cliniques offrant des services d'urgence ou de soins intensifs doivent disposer
 
@@ -922,6 +933,8 @@ a.
 
 une salle de bain avec WC ;
 
+13
+
 b.
 
 une table de nuit et une armoire par lit ;
@@ -946,8 +959,6 @@ l'isolement des personnes hospitalisées contagieuses ou immunodéprimées.
 
 cas particuliers, notamment s'il s'agit de chambres destinées à l'hospitalisation ambulatoire ou de
 chambres d'observation.
-
-13
 
 Art. 46
 
@@ -1004,6 +1015,8 @@ des personnes atteintes d'affections aiguës ou non stabilisées nécessitant la
 traitements médicaux, de mesures de réadaptation ou de soins palliatifs. Les séjours y sont
 généralement de durée moyenne.
 
+14
+
 Art. 50
 
 Exigences
@@ -1019,8 +1032,6 @@ d'intervenir dans les trente minutes.
 3 Le département peut admettre des exceptions à l'alinéa 1, compte tenu de l'activité de
 
 l'établissement.
-
-14
 
 Chapitre III
 Art. 51
@@ -1078,6 +1089,8 @@ disposant d'un service d'obstétrique et de pédiatrie.
 2 La maison de naissance s'assure que, à tout moment, un transfert adéquat puisse être effectué
 
 jusqu'à cet hôpital. La durée de transport en conditions normales ne doit pas excéder 20 minutes.
+15
+
 3 En cas d'apparition de difficultés imprévisibles lors de l'accouchement, toutes les mesures
 
 appropriées doivent être prises pour effectuer un transfert rapide vers l'hôpital.
@@ -1091,9 +1104,6 @@ Informations
 conditions de fonctionnement de l'institution, notamment les tarifs ainsi que les modalités de transfert
 éventuel à l'hôpital.
 2 La personne accueillie atteste par écrit qu'elle accepte ces conditions.
-
-15
-
 3 La maison de naissance ne peut accueillir pour accouchement des femmes en travail qui ne lui sont
 
 pas connues préalablement.
@@ -1144,6 +1154,8 @@ moins un système de traitement des plaintes.
 
 respectées.
 
+16
+
 Chapitre V
 Art. 60
 
@@ -1158,12 +1170,6 @@ hospitalisation.
 2 Leur équipement se compose de mobilier et d'installations sanitaires et thérapeutiques adaptés à leur
 
 mission.
-
-1
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-16
 
 2bis Les établissements psycho-sociaux médicalisés (EPSM) sont une catégorie particulière
 
@@ -1216,6 +1222,12 @@ Projet institutionnel
 projet institutionnel dont le département précise le contenu.
 2 Ce projet doit être validé par le service.
 
+1
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+17
+
 Art. 63
 
 Personnel 1
@@ -1228,12 +1240,6 @@ financement des soins requis évalués au moyen de l'outil reconnu.
 3 Pour les EPSM, le département fixe la dotation minimale en personnel d'accompagnement socio-
 
 éducatif au moyen de l'outil reconnu.
-
-1
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-17
 
 Art. 64
 
@@ -1287,6 +1293,12 @@ l'activité et des risques potentiels encourus.
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
+1
+
+Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+
+18
+
 Art. 68
 
 Laboratoires d'analyses médicales
@@ -1305,12 +1317,6 @@ Surveillance, inspection
 1 La surveillance des établissements sanitaires est effectuée par le service. Ce dernier peut la déléguer
 
 à des organismes privés.
-
-1
-
-Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
-
-18
 
 2 La surveillance des établissements porte notamment sur :
 
@@ -1378,6 +1384,8 @@ Retrait d'une autorisation ou sanction administrative
 
 191 ou 191a LSP [C] .
 
+19
+
 2 Les articles 184 et ss LSP sont réservés.
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
@@ -1392,14 +1400,10 @@ d'une mesure provisionnelle au sens de l'article 191 a LSP [C] .
 
 2 Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
 3 Une procédure ordinaire est introduite sans délai.
-
-19
-
-4 Au surplus, la loi sur la procédure administrative [I] est applicable.
+4 Au surplus, la loi sur la procédure administrative [K] est applicable.
 
 [C] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Art. 72
 
@@ -1439,6 +1443,8 @@ Mise en oeuvre
 département peut en assurer l'organisation, les frais pouvant être mis à la charge de la ou des
 personnes responsables des faits à l'origine de la décision.
 
+20
+
 Titre VI
 Art. 75
 
@@ -1452,7 +1458,7 @@ ce délai de six mois au maximum.
 
 Art. 75a
 
-Dispositions transitoires du règlement modifiant du 27.06.2018[J]
+Dispositions transitoires du règlement modifiant du 27.06.2018[L]
 
 1 Pour une période transitoire allant du 1er janvier 2018 au 31 décembre 2022, les EPSM doivent
 
@@ -1466,13 +1472,20 @@ b.
 
 dotation et niveau de formation du personnel de soins et socio-éducatif, en fonction de la mission ;
 
-20
-
 c.
 
 engagement de l'EPSM à fournir des informations permettant de vérifier le respect de la législation,
 notamment en matière d'affectation des ressources allouées et de règles comptables et financières.
-[J] Correspond à l'article 2 du réglement modifiant du 27.06.2018
+[L] Correspond à l'article 2 du réglement modifiant du 27.06.2018
+
+Art. 75b
+
+Dispositions transitoires du règlement modifiant du 16 décembre 2020 2
+
+1 Les pharmaciens responsables au sein des pharmacies d'établissement qui ne remplissent pas les
+
+conditions de l'article 28 alinéa 1 à l'entrée en vigueur de cette disposition peuvent continuer à exercer
+leur activité.
 
 Art. 76
 
@@ -1489,5 +1502,9 @@ Exécution et entrée en vigueur
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
 entre en vigueur le 1er janvier 2011.
+
+2
+
+Modifié par le règlement du 16.12.2020 entré en vigueur le 16.12.2020
 
 21
