@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "321.1"
 title: "Loi d'introduction du Code de procédure pénale suisse"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189010/fr"
+version: "2020-12-16"
+source: "https://www.lexfind.ch/tolv/192400/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9166"
 format: "pdf"
 ---
@@ -321,6 +321,30 @@ Art. 23 La Chambre pénale des recours connaît des recours dirigés contre
 des actes de procédure et contre des décisions non sujettes à appel rendues
 par :
 
+Responsabilité
+pénale des
+membres du
+Gouvernement,
+des juges et des
+procureurs
+
+Art. 23a28) Les membres du Gouvernement, les juges et les procureurs ne
+peuvent être poursuivis pour des crimes ou délits commis dans l'exercice de
+leurs fonctions qu'avec l'autorisation du Parlement.
+
+Responsabilité
+pénale pour les
+propos tenus
+devant le
+Parlement
+
+Art. 23b28) 1 Un député ne peut être poursuivi pour les propos tenus au sein
+du Parlement, du Bureau et des commissions, sous réserve d'infractions
+commises au préjudice de personnes dépourvues de la possibilité de
+répondre immédiatement, d'infractions liées à une violation du secret de
+fonction ou d'infractions prévues à l'article 261bis du Code pénal suisse8), pour
+lesquelles le Parlement peut autoriser la poursuite pénale.
+
 a) des appels formés contre les jugements rendus par les tribunaux de
 première instance;
 b) des demandes de révision.
@@ -329,8 +353,27 @@ a) le juge pénal et le Tribunal pénal;
 b) le Ministère public et la police;
 c) le juge des mesures de contrainte dans les cas prévus par le Code de
 procédure pénale suisse1).
-CHAPITRE IV : Autres dispositions de procédure
 
+2 La même immunité s'applique aux membres du Gouvernement.
+
+Procédure de
+levée d'immunité
+
+Art. 23c28) 1 Lorsque le Parlement est saisi d'une demande de levée
+d'immunité relative, le Bureau en confie l'examen à une commission qui
+instruit le dossier, donne la possibilité à toute personne concernée d'exercer
+le droit d'être entendu et rend un préavis à l'intention du plénum.
+2 Le plénum rend d'abord une décision pour savoir s'il entre en matière sur la
+
+demande, à savoir si l'infraction éventuelle entre dans le périmètre couvert par
+l'immunité, et statue ensuite souverainement, dans une seconde décision, sur
+la levée de l'immunité.
+
+6
+
+321.1
+
+CHAPITRE IV : Autres dispositions de procédure
 Information
 d'autorités
 administratives
@@ -361,10 +404,6 @@ b) les faits reprochés sont graves;
 c) la communication apparaît justifiée au vu du rapport entre, d'une part,
 l'importance du bien juridique que tend à protéger l'information et, d'autre
 part, les intérêts de la personne poursuivie.
-
-6
-
-321.1
 4 En outre, la communication en cours de procédure ne peut avoir lieu que si
 
 la prise de mesures urgentes à titre préventif entre en ligne de compte.
@@ -381,7 +420,11 @@ objet, ainsi que sur son prononcé. Selon les circonstances, d'autres éléments
 sont portés à la connaissance de l'autorité dans la mesure où ceux-ci sont
 nécessaires pour prendre des mesures visant à protéger l'intérêt public, en
 particulier des mesures provisoires.
-7 La procédure est réglée par Code de procédure administrative 9).
+7 La procédure est réglée par Code de procédure administrative9).
+
+7
+
+321.1
 
 Mesures visant à
 protéger les
@@ -417,7 +460,7 @@ CPP)
 Art. 2720) Sous réserve de l'article 235, alinéas 2, 3 et 4, du Code de
 procédure pénale suisse1), les droits et obligations des prévenus en détention
 dans les établissements du Canton ainsi que les mesures disciplinaires sont
-réglés conformément à la loi sur les établissements de détention22).
+réglés conformément à la loi sur les établissements de détention 22).
 
 Surveillance des
 mesures de
@@ -430,11 +473,6 @@ Art. 27a21) 1 A la demande du tribunal compétent, l’agent de probation assure
 le suivi des mesures de substitution au sens de l’article 237 du Code de
 procédure pénale suisse1). Sur demande de l’agent de probation, la direction
 de la procédure lui transmet le dossier pénal pour consultation.
-
-7
-
-321.1
-
 2 Sur demande de la direction de la procédure, l’agent de probation établit un
 
 rapport sur le suivi des mesures. Il informe celle-ci sans délai si le prévenu ne
@@ -455,6 +493,11 @@ surveiller le déroulement de la mesure de substitution.
 3 La direction de la procédure peut en tout temps prendre connaissance des
 
 données relatives à l’utilisation des appareils.
+
+8
+
+321.1
+
 4 En cas de non-respect des conditions et des charges ou de sollicitation dans
 
 le cadre d’une enquête pénale en cours, elle est habilitée à transmettre ces
@@ -492,16 +535,15 @@ Tarif des frais
 (art. 424 CPP)
 
 Art. 30 Le tarif des frais est réglé par la législation spéciale.
-
-8
-
-321.1
-
 CHAPITRE V : Exécution des jugements
 SECTION 1 : …17)
 Art. 31 à 3517)
 SECTION 2 : …17)
 Art. 36 à 4117)
+
+9
+
+321.1
 
 SECTION 3 : …18)
 Art. 42 à 4418)
@@ -520,11 +562,6 @@ Article 10a, phrase introductive
 …10)
 Article 20a, alinéa 1
 …10)
-
-9
-
-321.1
-
 2 La loi sur l'introduction du Code pénal suisse
 
 du 9 novembre 197811) est
@@ -534,6 +571,11 @@ Articles 6, 23, 23a, 23b, 23c, 26, 26a, 26b, 27, 27a, 28, 29 et 29a
 Abrogés.
 Article 30
 …10)
+
+10
+
+321.1
+
 3
 
 Le décret du 6 décembre 1978 concernant le pouvoir répressif des
@@ -565,11 +607,6 @@ décembre 1946 sur l’assurance-vieillesse et survivants14) est modifiée comme
 il suit :
 Article 16
 …10)
-
-10
-
-321.1
-
 Abrogation
 
 Art. 59 1 Le Code de procédure pénale de la République et Canton du Jura
@@ -581,6 +618,10 @@ matière pénale est abrogée.
 Référendum
 
 Art. 60 La présente loi est soumise au référendum facultatif.
+
+11
+
+321.1
 
 Entrée en
 vigueur
@@ -613,15 +654,7 @@ RSJU 181.1
 16) Nouvelle teneur selon le ch. XIIl de la loi du 23 mai 2012 portant modification des actes
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
 l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
-2)
-
-11
-
-321.1
-
-17)
-
-Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
+17) Abrogé(e)(s) par l'article 46 de la loi du 2 octobre 2013 sur l'exécution des peines et
 mesures, en vigueur depuis le 1er janvier 2014 (RSJU 341.1)
 18) Abrogé(s) par l'article 87 de la loi du 2 octobre 2013 sur les établissements de détention,
 en vigueur depuis le 1er mai 2014 (RSJU 342.1)
@@ -633,10 +666,14 @@ en vigueur depuis le 1er mai 2014 (RSJU 342.1)
 22) RSJU 342.1
 23) Nouvelle teneur selon le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre
 2018
-24) Introduit par le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1 er septembre 2018
+24) Introduit par le ch. I de la loi du 23 mai 2018, en vigueur depuis le 1er septembre 2018
 25) Nouvelle teneur selon l'article 14 de la loi du 29 janvier 2020 portant introduction de la loi
 fédérale sur les amendes d'ordre (LiLAO), en vigueur depuis le 1er juillet 2020
 26) RS 314.1
 27) RSJU 324.1
+28) Introduit par l'article 65, alinéa 2, de la loi d'organisation du Parlement de la République et
+Canton du Jura du 30 septembre 2020 (RSJU 171.21), en vigueur depuis le 16 décembre
+2020
+2)
 
 12
