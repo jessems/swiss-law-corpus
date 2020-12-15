@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "811.01.1"
 title: "RÈGLEMENT sur l'exercice des professions de la santé"
 lang: "fr"
-version: "2020-10-28"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/34849d65-635f-4305-a7c9-6cded2e38f13/html"
+version: "2020-12-16"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/811.01.1?id=6f8a5cdd-59d2-4f19-9b17-ebc4dde6fc11"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19904"
 format: "portal-html"
 ---
@@ -19,15 +19,15 @@ du 26 janvier 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi fédérale du 23 juin 2006 sur les professions médicales universitaires
+vu la loi fédérale du 23 juin 2006 sur les professions médicales universitaires[^1]
 
-vu la loi fédérale du 18mars 1994 sur l'assurance maladie (LAMal)[^1]
+vu la loi fédérale du 18mars 1994 sur l'assurance maladie (LAMal)[^2]
 
-vu la loi fédérale du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)[^2]
+vu la loi fédérale du 15 décembre 2000 sur les médicaments et dispositifs médicaux (loi sur les produits thérapeutiques, LPTh)[^3]
 
-vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques, LChim)[^3]
+vu la loi fédérale du 15 décembre 2000 sur la protection contre les substances et les préparations dangereuses (loi sur les produits chimiques, LChim)[^4]
 
-vu la loi du 29 mai 1985 sur la santé publique (LSP)[^4]
+vu la loi du 29 mai 1985 sur la santé publique (LSP)[^5]
 
 vu le préavis du Département de la santé et de l'action sociale (ci-après : le département)
 
@@ -48,17 +48,17 @@ arrête
 
 ## Chapitre I Régime de l'autorisation
 
-###### Art. 2 Assujettissement[^5]
+###### Art. 2 Assujettissement[^6]
 
-<sup>1</sup> Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier, assistante en soins et en santé communautaire, chiropraticien, diététicien, droguiste, ergothérapeute, hygiéniste dentaire, infirmière, infirmière assistante, logopédiste-orthophoniste, masseur médical, médecin, médecin-dentiste, opticien ou optométriste, orthoptiste, ostéopathe, pharmacien, physiothérapeute, podologue, psychothérapeute non médecin ou psychologue-psychothérapeute, sage-femme, technicienne en analyses biomédicales, technicien en radiologie médicale, technicien de salle d'opération, thérapeute de la psychomotricité.
+<sup>1</sup> Les professions de la santé relevant du présent règlement sont les suivantes : ambulancier, assistant en soins et en santé communautaire, chiropraticien, diététicien, droguiste, ergothérapeute, hygiéniste dentaire, infirmier, infirmier assistant, infirmier praticien spécialisé, logopédiste-orthophoniste, masseur médical, médecin, médecin-dentiste, opticien ou optométriste, orthoptiste, ostéopathe, pharmacien, physiothérapeute, podologue, psychologue psychothérapeute, sage-femme, technicien ambulancier, technicien en analyses biomédicales, technicien en radiologie médicale, technicien de salle d'opération, thérapeute de la psychomotricité.
 
 <sup>2</sup> Ces professions sont désignées par leur appellation usuelle sans égard au fait qu'elles sont exercées par des hommes ou des femmes.
 
 <sup>3</sup> La profession de médecin vétérinaire fait l'objet d'une réglementation particulière.
 
-###### Art. 3 Demande d'autorisation ou annonce[^6]
+###### Art. 3 Demande d'autorisation ou annonce[^7]
 
-<sup>1</sup> La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP[^4] ou l'annonce au sens de l'article 75, alinéa 7 LSP est adressée par écrit au service en charge de la santé publique (ci-après : le service) . Un formulaire fixe l'ensemble des renseignements professionnels et personnels requis ainsi que les documents qui doivent y être joints.
+<sup>1</sup> La demande d'autorisation de pratiquer au sens des articles 75 et 76 LSP ou l'annonce au sens de l'article 75, alinéa 7 LSP est adressée au service en charge de la santé (ci-après : le service). Un formulaire détermine l'ensemble des renseignements professionnels et personnels requis ainsi que les documents qui doivent y être joints.
 
 ###### Art. 4 Instruction
 
@@ -72,19 +72,19 @@ arrête
 
 <sup>1</sup> Lorsque les conditions légales sont remplies, le département délivre l'autorisation sur préavis du service.
 
-<sup>2</sup> Lorsqu'il s'agit d'une demande fondée sur l'article 75, alinéa 7 LSP[^4] , le service délivre une attestation.
+<sup>2</sup> Lorsqu'il s'agit d'une demande fondée sur l'article 75, alinéa 7 LSP[^5] , le service délivre une attestation.
 
 <sup>3</sup> Des émoluments sont perçus conformément à la réglementation en vigueur.
 
-###### Art. 6 Equivalence des titres[^7]
+###### Art. 6 Equivalence des titres[^8]
 
 <sup>1</sup> Lorsque la reconnaissance des titres est du ressort d'une autorité ou organisation tierce reconnue par le département, les titres reconnus par ces instances sont admis dans le canton.
 
-<sup>2</sup> Le département peut soumettre la délivrance d'une autorisation au sens de l'article 93, alinéa 2 LSP[^4] à une période probatoire de 6 mois sous la responsabilité d'un employeur ou d'un professionnel de la santé dûment autorisé lorsque l'assistant n'est pas porteur d'un diplôme fédéral ou jugé équivalent ou d'un diplôme d'une université suisse. Au terme de la période probatoire, l'employeur et le superviseur adressent au service un rapport d'évaluation des compétences professionnelles.
+<sup>2</sup> ...
 
 ###### Art. 7 Expérience pratique
 
-<sup>1</sup> Une expérience pratique de deux ans à temps plein peut être exigée du candidat à l'autorisation de pratiquer, au sens des articles 75 et 76, alinéa 3 LSP[^4] , notamment si cette durée est requise pour être reconnu comme fournisseur de prestations à la charge de l'assurance obligatoire des soins.
+<sup>1</sup> Une expérience pratique de deux ans à temps plein peut être exigée du candidat à l'autorisation de pratiquer, au sens des articles 75 et 76, alinéa 3 LSP[^5] , notamment si cette durée est requise pour être reconnu comme fournisseur de prestations à la charge de l'assurance obligatoire des soins.
 
 ## Chapitre II Droits et devoirs
 
@@ -112,59 +112,45 @@ arrête
 
 <sup>1</sup> Lorsqu'une personne a interrompu sa pratique professionnelle pendant 10 ans ou plus, le département peut exiger qu'elle procède à un bilan de compétences auprès d'une école professionnelle ou d'une association professionnelle reconnue. Ce bilan peut aboutir à l'exigence que la personne suive un cours de recyclage ou un stage de réinsertion.
 
-###### Art. 12 Informations subséquentes[^8]
+###### Art. 12 Informations subséquentes[^9]
 
 <sup>1</sup> Tout professionnel de la santé autorisé à pratiquer est tenu d'informer le service en cas notamment de :
 
 - changement de nom ;
-- changement d'adresse ;
+- changement d'adresse privée et professionnelle ;
 - ouverture ou fermeture de cabinet ;
 - cessation d'activité provisoire ou définitive ;
 - reprise d'activité provisoire ou définitive ;
 - départ du canton, même si une activité professionnelle y est maintenue ;
 - activité en dehors du canton ;
 - acquisition de la nationalité suisse ou modification du titre de séjour.
+- changement du taux d'activité par lieu d'exercice professionnel.
 
-<sup>2</sup> Ces informations doivent être transmises dans un délai de 15 jours. A défaut et si le service doit procéder à des investigations, il peut facturer des frais jusqu'à cent francs.
+<sup>2</sup> Ces informations doivent être transmises dans un délai de 15 jours. A défaut, le service peut prendre des mesures au sens de la loi sur la santé publique. S'il doit procéder à des investigations, il peut facturer des frais jusqu'à 250 francs.
+
+###### Art. 12a Personne responsable[^10]
+
+<sup>1</sup> Le nom et le titre du professionnel de la santé doivent être mentionnés, cas échéant, sur toute publication, quel qu'en soit le support. Les dispositions particulières du présent règlement concernant certaines professions de la santé sont réservées.
 
 ###### Art. 13 Sort des dossiers en cas de cessation d'activité ou de décès
 
-<sup>1</sup> Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses patients qui peuvent se faire remettre leur dossier au sens de l'article 24 LSP[^4] ou le faire transmettre aux professionnels de la santé qu'ils désignent à cet effet.
+<sup>1</sup> Le professionnel de la santé qui cesse son activité ou qui l'interrompt durablement en informe ses patients qui peuvent se faire remettre leur dossier au sens de l'article 24 LSP[^5] ou le faire transmettre aux professionnels de la santé qu'ils désignent à cet effet.
 
 <sup>2</sup> Il peut procéder à sa destruction lorsque le patient, dûment invité par des moyens appropriés à prendre possession de son dossier ou à désigner une personne à cet effet, ne s'est pas manifesté dans les 3 ans.
 
 <sup>3</sup> En cas de décès du professionnel de la santé, les héritiers, la justice de paix ou le successeur procèdent selon les alinéas 1 et 2.
 
-###### Art. 14 Publicité[^9]
+###### Art. 14 ...[^11]
 
-<sup>1</sup> Les professionnels de la santé, autorisés à pratiquer, peuvent rendre publiques, par voie de presse, médias électroniques ou autres supports similaires, les informations objectives et véridiques se rapportant à leur activité, notamment :
-
-- leurs qualifications professionnelles et titres obtenus ;
-- leur parcours professionnel ;
-- les formes de collaboration professionnelles ou les partenaires réguliers ;
-- les horaires d'ouverture ou de consultation ;
-- les prestations spécifiques délivrées, telles que notamment les visites à domicile, les opérations effectuées en cabinet médical ou les installations radiologiques. L'article 82, alinéa 4 LSP[^4] est réservé.
-- les labels de qualité obtenus par la structure au sein de laquelle ils pratiquent.
-
-<sup>2</sup> Les indications de l'alinéa 1 peuvent figurer dans les annuaires officiels ou privés, exception faite du type de prestations délivrées et du parcours professionnel et sous réserve des précisions suivantes en ce qui concerne les médecins et les médecins dentistes :
-
-- a. l'inscription sous la rubrique "médecins" doit se limiter à l'indication du nom ou de la raison sociale de l'entreprise sous réserve de l'alinéa 3 ;
-- b. le médecin titulaire d'un titre de spécialiste peut être inscrit sous la rubrique spécifique, de même que sous la rubrique d'un titre qu'il serait en droit de porter s'il ne faisait pas déjà état d'un autre titre de spécialiste ; ces inscriptions supplémentaires ne peuvent excéder le nombre de deux.
-- c. le médecin non spécialiste peut figurer sous la rubrique correspondant à son activité, son nom étant alors accompagné de la mention "médecin diplômé".
-
-<sup>3</sup> La mention d'une raison sociale est subordonnée à l'existence d'un lien objectif entre l'indication et les prestations offertes. Elle est admise de manière restrictive.
-
-<sup>4</sup> La diffusion à large échelle et de façon systématique ou l'envoi indistinct de feuillets publicitaires sur format papier ou électronique est interdite. Il en va de même des pseudo-reportages (publireportages).
-
-<sup>5</sup> L'exploitation d'une pharmacie, d'une droguerie et d'un commerce d'optique est soumise aux mêmes règles, à l'exception de l'alinéa 2. Les articles 19, alinéa 1 et 30, alinéa 1 du présent règlement concernant la publicité pour les médicaments sont réservés.
+...
 
 # Titre III Dispositions particulières concernant certaines professions de la santé
 
-## Chapitre I Ambulancier[^10]
+## Chapitre I ...[^12]
 
-###### Art. 15 Titre requis[^11]
+###### Art. 15 ...[^13]
 
-<sup>1</sup> L'octroi d'une autorisation de pratiquer pour l'ambulancier est subordonné à un préavis de la Commission pour les mesures sanitaires d'urgence (CMSU).
+...
 
 ## Chapitre II Droguiste
 
@@ -174,7 +160,7 @@ arrête
 
 <sup>2</sup> Le local de vente doit avoir un accès direct sur une voie ouverte au public.
 
-<sup>3</sup> Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et tout accident, en respectant notamment les exigences de la LPTh[^2] , de la législation fédérale sur les produits chimiques[^3] et celles de la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^12] .
+<sup>3</sup> Les locaux doivent être aménagés et les produits étiquetés de façon à prévenir toute confusion et tout accident, en respectant notamment les exigences de la LPTh[^3] , de la législation fédérale sur les produits chimiques[^4] et celles de la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^14] .
 
 <sup>4</sup> Ils doivent être suffisamment séparés de ceux affectés à d'autres activités.
 
@@ -184,7 +170,7 @@ arrête
 
 <sup>2</sup> Le droguiste dirige personnellement la droguerie. Il ne peut être responsable que d'une seule droguerie.
 
-<sup>3</sup> Le département doit être immédiatement informé lorsque le droguiste responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^4] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste responsable.
+<sup>3</sup> Le département doit être immédiatement informé lorsque le droguiste responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^5] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du droguiste responsable.
 
 <sup>4</sup> Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité du droguiste responsable, par un droguiste titulaire du certificat fédéral de capacité.
 
@@ -197,9 +183,9 @@ arrête
 
 ###### Art. 19 Médicaments et produits chimiques
 
-<sup>1</sup> La LPTh[^2] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise de médicaments ainsi que pour la publicité.
+<sup>1</sup> La LPTh[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise de médicaments ainsi que pour la publicité.
 
-<sup>2</sup> La LChim[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
+<sup>2</sup> La LChim[^4] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
 
 <sup>3</sup> Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées conformément aux articles 51 et ss du présent règlement.
 
@@ -217,7 +203,7 @@ arrête
 
 ###### Art. 21 Titre requis
 
-<sup>1</sup> L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent par le département qui consulte le cas échéant les associations professionnelles et le département en charge de la formation.
+<sup>1</sup> L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est accordée aux personnes en possession d'un titre universitaire en logopédie ou en orthophonie ou d'un autre titre jugé équivalent par le département qui consulte le cas échéant les associations professionnelles et le département en charge de la formation[^15].
 
 <sup>2</sup> L'autorisation de pratiquer peut être assortie de limitations liées à la maîtrise d'une langue.
 
@@ -246,35 +232,35 @@ arrête
 
 <sup>1</sup> Le nom et le titre du ou des opticiens responsables d'un commerce d'optique doivent être inscrits lisiblement sur la devanture du magasin.
 
-<sup>2</sup> Le département doit être immédiatement informé lorsque l'opticien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément aux articles 85 et 138 LSP[^4] .
+<sup>2</sup> Le département doit être immédiatement informé lorsque l'opticien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément aux articles 85 et 138 LSP[^5] .
 
-###### Art. 25 Surveillance des commerces d'optique[^13]
+###### Art. 25 Contrôle[^16]
 
 <sup>1</sup> Le département ou un autre organe désigné par lui veille à ce que les exigences liées notamment aux qualifications professionnelles des opticiens responsables ainsi qu'aux locaux et installations soient respectées.
 
 ## Chapitre V Ostéopathe
 
-###### Art. 26 Formation reconnue[^14]
+###### Art. 26 Formation reconnue[^17]
 
 <sup>1</sup> L'autorisation de pratiquer la profession d'ostéopathe est subordonnée à l'obtention du diplôme intercantonal décerné par la Conférence des directrices et directeurs cantonaux de la santé.
 
-<sup>2</sup> Le département se prononce sur l'équivalence des autres titres. Il peut délivrer des autorisations provisoires de pratiquer aux candidats ayant terminé leur formation dans l'attente de leur admission à l'examen intercantonal. Cette autorisation se fonde sur le contenu et la durée de la formation.
+<sup>2</sup> Le département peut délivrer des autorisations provisoires de pratiquer aux candidats ayant terminé leur formation dans l'attente de leur admission à l'examen intercantonal. Cette autorisation se fonde sur le contenu et la durée de la formation.
 
 <sup>3</sup> Les porteurs du diplôme intercantonal ont seuls le droit d'utiliser la mention "titulaire du diplôme reconnu au niveau suisse".
 
 ## Chapitre VI Pharmacien
 
-###### Art. 27 Exercice de la profession[^15]
+###### Art. 27 Exercice de la profession[^18]
 
 <sup>1</sup> Le pharmacien responsable d'une pharmacie doit en surveiller l'exploitation personnellement et de façon effective. Lui ou son remplaçant doit être présent durant les heures d'ouverture.
 
 <sup>2</sup> Le pharmacien ne peut être responsable que d'une seule pharmacie.
 
-<sup>3</sup> Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^4] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du pharmacien responsable.
+<sup>3</sup> Le département doit être immédiatement informé lorsque le pharmacien responsable est empêché d'exercer ses fonctions. Ce dernier doit être remplacé conformément à l'article 85 LSP[^5] . Le remplaçant doit être titulaire d'un diplôme équivalent à celui du pharmacien responsable.
 
-<sup>4</sup> Le département fixe les conditions pour la suppléance, d'une durée limitée et sous la responsabilité du pharmacien responsable, par un assistant pharmacien titulaire de l'attestation d'examen d'assistant pharmacien délivrée par l'Office fédéral de la santé publique.
+<sup>4</sup> Le département fixe, après consultation des associations professionnelles concernées, les conditions pour la suppléance d'une durée limitée et sous la responsabilité du pharmacien responsable, par un pharmacien titulaire d'une autorisation de pratiquer sous supervision ou par un titulaire de l'attestation d'examen d'assistant pharmacien délivrée par l'Office fédéral de la santé publique.
 
-###### Art. 28 Installation et tenue des pharmacies[^16]
+###### Art. 28 Installation et tenue des pharmacies[^19]
 
 <sup>1</sup> L'installation d'une pharmacie est subordonnée aux conditions suivantes :
 
@@ -283,7 +269,7 @@ Toute pharmacie doit comprendre :
 - a. une zone destinée à la vente des médicaments avec accès direct sur une voie ouverte au public comme une rue ou une galerie marchande ;
 - b. un laboratoire fermé pourvu des équipements et du matériel adéquat pour la préparation des médicaments ;
 - c. des locaux de stockage d'une surface suffisante ;
-- d. un local aménagé pour recevoir les produits inflammables respectant la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^12]. Lorsque la quantité stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible avec bac de rétention ;
+- d. un local aménagé pour recevoir les produits inflammables respectant la législation en matière de prévention des incendies et des dangers résultant des éléments naturels[^14]. Lorsque la quantité stockée ne dépasse pas 100 litres, ces produits peuvent être placés dans une armoire incombustible avec bac de rétention ;
 - e. un emplacement permettant de conserver en toute sécurité les médicaments stupéfiants au sens de la loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes, de manière à ce qu'ils ne soient pas accessibles aux personnes non autorisées.
 
 <sup>1bis</sup> Le local de la pharmacie et les activités qui s'y déroulent doivent être clairement séparés de tout autre commerce. Sont notamment interdits les échanges de données, l'encaissement commun et les accords liés au chiffre d'affaires. Le département fixe les détails par directive.
@@ -311,9 +297,9 @@ Toute pharmacie doit comprendre :
 
 ###### Art. 30 Médicaments et produits chimiques
 
-<sup>1</sup> La LPTh[^2] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché, l'importation, l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
+<sup>1</sup> La LPTh[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché, l'importation, l'exportation, la distribution et la remise des médicaments, ainsi que pour la publicité.
 
-<sup>2</sup> La LChim[^3] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
+<sup>2</sup> La LChim[^4] et ses dispositions d'exécution sont applicables pour la fabrication, la mise sur le marché et la remise des produits chimiques et techniques.
 
 <sup>3</sup> Les autorisations cantonales de fabrication et de mise sur le marché des médicaments sont délivrées conformément aux articles 51 et ss du présent règlement.
 
@@ -373,7 +359,7 @@ Toute pharmacie doit comprendre :
 
 <sup>2</sup> La livraison à domicile et l'envoi postal occasionnels de médicaments à des patients ne sont pas considérés comme de la vente par correspondance.
 
-<sup>3</sup> La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh[^2] et à l'ordonnance sur les médicaments (OMéd)[^17] doit être déposée, accompagnée des pièces justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
+<sup>3</sup> La demande d'autorisation de vente par correspondance de médicaments, conformément à la LPTh[^3] et à l'ordonnance sur les médicaments (OMéd)[^20] doit être déposée, accompagnée des pièces justificatives, auprès du département qui s'assure que les conditions d'octroi sont remplies.
 
 <sup>4</sup> L'autorisation est délivrée par le département après inspection. Elle est limitée à la durée de validité de l'autorisation d'exploiter de la pharmacie qui présente la requête. Elle peut être renouvelée, après inspection, sur demande formulée six mois avant l'échéance.
 
@@ -408,11 +394,11 @@ Toute pharmacie doit comprendre :
 
 <sup>1</sup> L'ensemble des dispositions prévues pour l'exploitation des pharmacies s'applique à l'exploitation des pharmacies d'hospitalisation à domicile, à l'exception de celle exigeant que l'officine dispose d'un accès direct à une voie ouverte au public.
 
-###### Art. 41 Surveillance des pharmacies[^18]
+###### Art. 41 Surveillance[^21]
 
-<sup>1</sup> Les pharmacies sont placées sous le contrôle et la surveillance du département. Celui-ci peut les faire inspecter aussi souvent qu'il le juge nécessaire.
+<sup>1</sup> Les pharmacies sont placées sous la surveillance du département. Celui-ci peut les faire inspecter aussi souvent qu'il le juge nécessaire.
 
-<sup>2</sup> L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont respectés. Il vérifie si les médicaments, drogues médicinales et préparations sont de bonne qualité, si les médicaments sont confectionnés conformément à la pharmacopée et à la LPTh[^2] et si les prescriptions concernant les ordonnances et la vente des médicaments sont observées.
+<sup>2</sup> L'inspecteur vérifie les conditions fixées pour l'exploitation d'une pharmacie. Il s'assure de la bonne tenue des locaux et contrôle si les lois, arrêtés, règlements et autres textes relatifs à la profession sont respectés. Il vérifie si les médicaments, drogues médicinales et préparations sont de bonne qualité, si les médicaments sont confectionnés conformément à la pharmacopée et à la LPTh[^3] et si les prescriptions concernant les ordonnances et la vente des médicaments sont observées.
 
 <sup>3</sup> L'inspecteur peut prélever des échantillons de médicaments et les faire analyser par un laboratoire officiel de contrôle des médicaments. Ces prélèvements se font en deux échantillons et sont inscrits au procès-verbal d'inspection.
 
@@ -448,26 +434,26 @@ Toute pharmacie doit comprendre :
 
 <sup>2</sup> La personne ne portant que le titre de pédicure doit clairement informer le public que ses compétences se limitent aux soins esthétiques ou cosmétiques.
 
-## Chapitre IX Psychothérapeute non-médecin ou psychologue-psychothérapeute[^19]
+## Chapitre IX Psychologue psychothérapeute[^22]
 
-###### Art. 46 Titre requis[^20]
+###### Art. 46 Titre requis[^23]
 
-<sup>1</sup> Le candidat à l'autorisation de pratiquer doit produire au département :
+<sup>1</sup> Le candidat à l'autorisation de pratiquer produit un titre de base en psychologie ainsi qu'un titre postgrade en psychothérapie admis en Suisse conformément à un accord international ou au droit fédéral.
 
-- une licence universitaire en psychologie ou un titre jugé équivalent par le département ;
-- des certificats établissant qu'il a acquis la formation complémentaire en psychothérapie de l'article 122b, alinéa 2 LSP[^4] .
+- ...
+- ...
 
-<sup>2</sup> Le département détermine la liste des documents à produire.
+<sup>2</sup> Le candidat transmet les autres documents requis dont la liste est établie par le département.
 
-###### Art. 47 Assistants[^21]
+###### Art. 47 Assistants[^24]
 
-<sup>1</sup> La fonction d'assistant d'un psychothérapeute non médecin a pour but d'assurer la formation complémentaire en psychothérapie de l'intéressé, conformément aux exigences du département.
+<sup>1</sup> La fonction d'assistant d'un psychologue psychothérapeute a pour but d'assurer la formation postgrade en psychothérapie de l'intéressé, conformément aux exigences du département.
 
-<sup>2</sup> L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un psychothérapeute non médecin.
+<sup>2</sup> L'assistant exerce à titre dépendant sous la responsabilité et sous le contrôle direct d'un psychologue psychothérapeute.
 
-<sup>3</sup> Le psychothérapeute non médecin qui désire s'adjoindre un assistant doit en aviser le département. Un psychothérapeute non médecin ne peut pas avoir plusieurs assistants simultanément.
+<sup>3</sup> Le psychologue psychothérapeute qui désire s'adjoindre un assistant doit en aviser le département. Un psychologue psychothérapeute ne peut pas avoir plusieurs assistants simultanément.
 
-<sup>4</sup> La fonction d'assistant est limitée dans le temps aux besoins de la formation postuniversitaire.
+<sup>4</sup> La fonction d'assistant est limitée dans le temps aux besoins de la formation postgrade.
 
 ## Chapitre X Sage-femme
 
@@ -477,18 +463,103 @@ Toute pharmacie doit comprendre :
 
 <sup>2</sup> Lorsqu'elle se trouve en présence d'un enfant mort-né, à terme ou prématurément après le sixième mois de la grossesse, la sage-femme doit appeler un médecin pour constater le décès.
 
-###### Art. 49 Suture du périnée et rééducation urogynécologique[^22]
+###### Art. 49 ...[^25]
 
-<sup>1</sup> La sage-femme au bénéfice d'une formation reconnue par l'association faîtière des sages-femmes peut :
+...
 
-- suturer les épisiotomies, les déchirures du périnée de premier et deuxième degré, les déchirures vaginales (à l'exception des déchirures hautes) et labiales ;
-- pratiquer la rééducation urogynécologique.
+## Chapitre Xbis Infirmier[^26]
+
+###### Art. 49a Infirmier exerçant pour son propre compte[^27]
+
+<sup>1</sup> Lorsque le nombre d'heures effectuées par l'infirmier exerçant pour son propre compte dépasse un certain seuil d'heures par jour défini par le département, des mesures peuvent être prises par le service si la qualité des prestations ou la sécurité des patients sont menacées. Le département émet des directives.
+
+## Chapitre Xter Infirmier praticien spécialisé (IPS)[^28]
+
+###### Art. 49b Commission professionnelle des infirmiers praticiens spécialisés[^29]
+
+<sup>1</sup> Le département institue une commission professionnelle des infirmiers praticiens spécialisés (CP-IPS) compétente notamment pour :
+
+- a. tenir un registre cantonal dédié aux IPS ;
+- b. reconnaître l'équivalence des titres ;
+- c. déterminer le point fort clinique à inscrire au registre cantonal ;
+- d. valider les conventions et les cahiers des charges établis sur la base de modèles mis à disposition par la commission ;
+- e. contrôler périodiquement les conventions et les cahiers des charges en vue d'une éventuelle adaptation à l'évolution de la profession ;
+- f. s'assurer du suivi des formations continues ;
+- g. tenir un rôle consultatif auprès des autorités et des partenaires.
+
+<sup>2</sup> Le département fixe la composition et le fonctionnement de la commission.
+
+###### Art. 49c Définitions[^30]
+
+<sup>1</sup> On entend par orientations cliniques les orientations telles qu'elles sont prévues par le Master ès sciences en pratique infirmière spécialisée et qui définissent le champ de pratique de l'IPS. L'IPS est habilité à prodiguer des soins dans l'une des quatre orientations suivantes :
+
+- a. soins primaires dans la communauté prodigués à des personnes de tout âge ;
+- b. soins aux adultes s'appuyant sur une infrastructure de nature hospitalière ;
+- c. soins pédiatriques s'appuyant sur une infrastructure de nature hospitalière ;
+- d. soins en santé mentale prodigués à des personnes de tout âge quel que soit le lieu de soins.
+
+<sup>2</sup> On entend par point fort clinique ce qui est acquis par la formation et la pratique, en particulier lors de stages, et qui se réfère au domaine de soins dans lequel l'IPS exerce.
+
+###### Art. 49d Champ de pratique[^31]
+
+<sup>1</sup> Le champ de pratique de l'IPS se définit par :
+
+- a. l'orientation clinique ;
+- b. le point fort clinique ;
+- c. la convention et le cahier des charges.
+
+<sup>2</sup> Dans le cadre de son champ de pratique, l'IPS est habilité à :
+
+- a. procéder à l'évaluation de l'état de santé global pour énoncer des hypothèses et des diagnostics et identifier les besoins des patients ;
+- b. prescrire et interpréter des examens diagnostiques en vue de confirmer ou d'écarter la présence d'un problème de santé, choisir le traitement le plus approprié, effectuer une surveillance ou un suivi, procéder à divers dépistages ;
+- c. prescrire des médicaments et effectuer des actes médicaux en vue de prévenir, traiter, stabiliser ou soulager une symptomatologie associée à un problème de santé, surveiller l'évolution clinique d'une symptomatologie, d'un problème de santé, maintenir ou favoriser l'autonomie fonctionnelle, la santé et le bien-être ;
+- d. prescrire l'intervention d'autres professionnels de la santé, en vue d'assurer une prise en soins complète du patient ;
+- e. délivrer des certificats médicaux tels que des certificats d'arrêt de travail, de bonne santé, ou d'incapacité de travail.
+
+<sup>3</sup> L'IPS sollicite l'avis du médecin partenaire lorsque :
+
+- a. les soins requis dépassent ses compétences ;
+- b. les résultats escomptés du traitement ou la cible thérapeutique ne sont pas atteints ;
+- c. la convention le prévoit.
+
+<sup>4</sup> Même si le médecin partenaire et l'IPS peuvent exercer dans des lieux distincts, la continuité de la prise en charge et le maintien d'une pratique de proximité doivent être garantis, le médecin partenaire devant en outre pouvoir répondre de manière adéquate à l'urgence.
+
+###### Art. 49e Modalités d'exercice de l'activité[^32]
+
+<sup>1</sup> L'IPS exerce sous propre responsabilité professionnelle une activité pour son propre compte ou une activité salariée.​​​ Dans les deux cas, il collabore étroitement avec un médecin partenaire exerçant dans la même orientation clinique sur la base d'une convention.​​​
+
+<sup>2</sup> La convention définit le champ de pratique de l'IPS et les modalités de collaboration avec le médecin partenaire, notamment les droits et devoirs mutuels.
+
+<sup>3</sup> Le médecin partenaire doit être au bénéfice d'une autorisation de pratiquer sous propre responsabilité professionnelle.
+
+<sup>4</sup> L'autorité d'engagement établit un cahier des charges pour l'IPS exerçant une activité salariée​​​.
+
+<sup>5</sup> Une copie de la convention et du cahier des charges est envoyée à la commission, qui les valide​​​. Ces documents sont périodiquement adaptés, la première fois un an après leur entrée en vigueur. Toute modification est annoncée à la commission.
+
+###### Art. 49f Formation et autorisation[^33]
+
+<sup>1</sup> L'IPS doit être au bénéfice d'une autorisation de pratiquer sous propre responsabilité professionnelle.
+
+<sup>2</sup> Le candidat à l'autorisation de pratiquer doit produire au département :
+
+- a. une Maîtrise universitaire ès Sciences en pratique infirmière spécialisée délivré par une université suisse ou un titre jugé équivalent ;
+- b. les justificatifs d'une pratique clinique en lien avec le point fort clinique.
+
+<sup>3</sup> Le département détermine la liste des documents à produire​ en sus.
+
+<sup>4</sup> L'IPS atteste auprès de la commission du suivi d'une formation continue d'au moins cent heures par période de deux ans dont au moins 75 heures effectuées dans le point fort clinique et 25 heures en formation accréditée.
+
+<sup>5</sup> L'IPS autorisé à pratiquer​ est inscrit au registre cantonal​ correspondant.
+
+###### Art. 49g Responsabilité[^34]
+
+<sup>1</sup> L'IPS exerçant sa profession sous propre responsabilité professionnelle et à son propre compte conclut une assurance responsabilité civile professionnelle offrant une couverture adaptée à la nature et à l'étendue des risques liés à son activité.
 
 ## Chapitre XI Utilisation des médicaments
 
 ###### Art. 50 Utilisation de médicaments par des professionnels de la santé
 
-<sup>1</sup> Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments (OMéd)[^17] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de médicaments ou de catégories de médicaments édictées par le département.
+<sup>1</sup> Les personnes désignées à l'article 27a de l'ordonnance du 17 octobre 2001 sur les médicaments (OMéd)[^20] , soit les chiropraticiens, les ambulanciers, les hygiénistes dentaires et les sages-femmes qui entendent utiliser des médicaments dans l'exercice de leurs fonctions doivent se limiter aux listes de médicaments ou de catégories de médicaments édictées par le département.
 
 # Titre IV Fabrication et mise sur le marché de produits thérapeutiques
 
@@ -500,7 +571,7 @@ Toute pharmacie doit comprendre :
 
 <sup>3</sup> Les règles de bonnes pratiques de fabrication édictées par la législation fédérale sont applicables.
 
-<sup>4</sup> Les articles 169 LSP[^4] et 18 du présent règlement sont réservés.
+<sup>4</sup> Les articles 169 LSP[^5] et 18 du présent règlement sont réservés.
 
 ###### Art. 52 Demande d'autorisation de fabrication
 
@@ -520,7 +591,7 @@ Toute pharmacie doit comprendre :
 
 <sup>3</sup> Lorsque les conditions pour la délivrance ne sont pas remplies, le département peut limiter l'autorisation, l'assortir de conditions ou la délivrer à titre provisoire.
 
-<sup>4</sup> L'article 151a LSP[^4] , applicable par analogie, est réservé.
+<sup>4</sup> L'article 151a LSP[^5] , applicable par analogie, est réservé.
 
 ###### Art. 55 Conditions d'autorisation de mise sur le marché de médicaments
 
@@ -558,9 +629,9 @@ Toute pharmacie doit comprendre :
 
 <sup>4</sup> Les autorisations peuvent être réexaminées en tout temps en fonction de l'état actuel des sciences pharmaceutiques et médicales Les autorisations des compositions obsolètes ou problématiques d'un point de vue de santé publique sont radiées.
 
-<sup>5</sup> L'article 151a LSP[^4] , applicable par analogie, est réservé.
+<sup>5</sup> L'article 151a LSP[^5] , applicable par analogie, est réservé.
 
-###### Art. 59 Surveillance[^23]
+###### Art. 59 Contrôle[^35]
 
 <sup>1</sup> Le département vérifie par des inspections, annoncées ou non, si les conditions d'octroi des autorisations sont remplies.
 
@@ -568,7 +639,7 @@ Toute pharmacie doit comprendre :
 
 ###### Art. 60 Centres de remise de moyens et appareils thérapeutiques et diagnostics
 
-<sup>1</sup> L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de l'article 55 OAMAL[^24] .
+<sup>1</sup> L'autorisation d'exploiter une pharmacie ou une droguerie comprend l'autorisation de faire le commerce de moyens et appareils thérapeutiques figurant sur la liste de l'OPAS, au sens de l'article 55 OAMAL[^36] .
 
 <sup>2</sup> Au surplus, celui qui souhaite faire un tel commerce doit en demander l'autorisation au pharmacien cantonal.
 
@@ -587,7 +658,7 @@ Toute pharmacie doit comprendre :
 
 ###### Art. 61 Statut
 
-<sup>1</sup> Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[^25] .
+<sup>1</sup> Le Conseil de santé est une commission permanente au sens de la loi du 11 février 1970 sur l'organisation du Conseil d'Etat[^37] .
 
 ###### Art. 62 Organisation
 
@@ -600,23 +671,23 @@ Toute pharmacie doit comprendre :
 - a. par son président, si elles concernent d'autres membres ou des experts ;
 - b. par le conseiller d'Etat suppléant du chef du département, si elles concernent le président du Conseil de santé ou le Conseil de santé dans son entier.
 
-<sup>2</sup> Au surplus, les articles 9, 10 et 12 LPA[^26] s'appliquent par analogie.
+<sup>2</sup> Au surplus, les articles 9, 10 et 12 LPA[^38] s'appliquent par analogie.
 
-###### Art. 64 Frais[^27]
+###### Art. 64 Frais[^39]
 
-<sup>1</sup> Les frais de la procédure menée devant le conseil de santé peuvent être mis en tout ou partie à la charge de la personne mise en cause, notamment si cette dernière complique l'instruction.
+<sup>1</sup> Les frais de la procédure menée devant le Conseil de santé peuvent être mis en tout ou partie à la charge de la personne mise en cause, notamment au regard de l'importance des mesures d'instruction prises pour établir la cause.
 
-###### Art. 65 Secret professionnel[^28]
+###### Art. 65 ...[^40]
 
-<sup>1</sup> Les demandes de levée du secret professionnel sont confiées à une délégation du Conseil de santé de deux membres composée du médecin cantonal et du procureur général. En cas d'absence ou d'empêchement, ils sont remplacés par un autre médecin ou un autre juriste du Conseil de santé.
+...
 
-## Chapitre II Retrait de l'autorisation et sanctions administratives[^29]
+## Chapitre II Sanctions administratives[^41]
 
-###### Art. 66 Saisine[^30]
+###### Art. 66 Saisine[^42]
 
-<sup>1</sup> Lorsque le département apprend des faits de nature à entraîner un retrait de l'autorisation de pratiquer au sens de l'article 79 LSP[^4] ou une sanction administrative au sens de l'article 191 LSP, il saisit le Conseil de santé.
+<sup>1</sup> Lorsque le département apprend des faits de nature à entraîner une sanction administrative au sens de l'article 191 LSP, il peut saisir le Conseil de santé.
 
-<sup>2</sup> Toutefois, lorsque les faits incriminés ont trait aux droits des patients et sont susceptibles de conduire au prononcé d'une sanction administrative au sens de l'article 191 LSP, il transmet le dossier à la commission d'examen des plaintes.
+<sup>2</sup> Le département peut transmettre le dossier à la Commission d'examen des plaintes lorsque les faits incriminés ont trait aux droits des patients.
 
 ###### Art. 67 Information des parties
 
@@ -651,9 +722,9 @@ Toute pharmacie doit comprendre :
 
 <sup>2</sup> La délégation fixe à la personne mise en cause un délai pour prendre connaissance du dossier complet et faire part de ses déterminations au Conseil de santé.
 
-###### Art. 70 Audience et délibération[^31]
+###### Art. 70 Audience et délibération[^43]
 
-<sup>1</sup> Le Conseil de santé délibère valablement si sept de ses membres au moins sont présents.
+<sup>1</sup> Le Conseil de santé délibère valablement si dix de ses membres au moins sont présents.
 
 <sup>2</sup> La personne mise en cause peut être invitée à comparaître personnellement à une audience.
 
@@ -665,29 +736,29 @@ Toute pharmacie doit comprendre :
 
 ###### Art. 71 Champ d'application
 
-<sup>1</sup> En l'absence d'une procédure spéciale, les dispositions du présent titre s'appliquent aux mesures prises en application des articles 79 et 191 LSP[^4] .
+<sup>1</sup> En l'absence d'une procédure spéciale, les dispositions du présent titre s'appliquent aux mesures prises en application des articles 79 et 191 LSP[^5] .
 
 ###### Art. 72 Mesures provisionnelles
 
-<sup>1</sup> En cas d'urgence, le département peut, préalablement à toute mesure d'instruction décider d'une mesure provisionnelle au sens de l'article 191a LSP[^4] .
+<sup>1</sup> En cas d'urgence, le département peut, préalablement à toute mesure d'instruction décider d'une mesure provisionnelle au sens de l'article 191a LSP[^5] .
 
 <sup>2</sup> Sa décision doit être motivée et communiquée par écrit aux personnes concernées.
 
 <sup>3</sup> Une procédure ordinaire est introduite sans délai.
 
-<sup>4</sup> Au surplus, la loi sur la procédure administrative[^26] est applicable.
+<sup>4</sup> Au surplus, la loi sur la procédure administrative[^38] est applicable.
 
-###### Art. 73 Procédure ordinaire[^32]
+###### Art. 73 Procédure ordinaire[^44]
 
 <sup>1</sup> Lorsque le département envisage de prononcer un retrait, une limitation d'autorisation ou une sanction, la partie concernée est informée de l'ouverture de la procédure.
 
-<sup>2</sup> Le département décide après avoir pris l'avis du service de la santé publique et accordé à l'intéressé un délai pour consulter le dossier et se déterminer.
+<sup>2</sup> Le département décide après avoir pris l'avis du service en charge de la santé et accordé à l'intéressé un délai pour consulter le dossier et se déterminer.
 
-<sup>3</sup> Pour le surplus, la loi sur la procédure administrative[^26] est applicable.
+<sup>3</sup> Pour le surplus, la loi sur la procédure administrative[^38] est applicable.
 
-# Titre VII Dispositions finales et transitoires[^33]
+# Titre VII Dispositions finales et transitoires[^45]
 
-###### Art. 73a Dispositions transitoires du règlement modifiant du 28 octobre 2020 - Laboratoire fermé et articles en vente (article 28 alinéas 1 lettre b et 2bis)[^34]
+###### Art. 73a Dispositions transitoires du règlement modifiant du 28 octobre 2020 - Laboratoire fermé et articles en vente (article 28 alinéas 1 lettre b et 2bis)[^46]
 
 <sup>1</sup> Le département peut accorder à une pharmacie déjà au bénéfice d'une autorisation d'exploiter et qui renonce à l'autorisation cantonale de fabriquer un délai pour se conformer à l'article 28 alinéa 1, lettre b, qui ne peut toutefois aller au-delà de la remise de la pharmacie à un nouvel exploitant.
 
@@ -701,40 +772,50 @@ Toute pharmacie doit comprendre :
 
 <sup>1</sup> Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2011.
 
-[^1]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^2]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^3]: Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations dangereuses (RS 813.1)
-[^4]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
-[^5]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^6]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^7]: Historique: Modif. 2 du 16.12.2020 (Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^8]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1, Tiret 2; entrée en vigueur au 01.01.2021; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^9]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1-5; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^10]: Historique: Modif. 2 du 16.12.2020 (Abrogation ; entrée en vigueur au 01.01.2021)
-[^11]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^12]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
-[^13]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^14]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^15]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 4; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^16]: Historique: Modif. 1 du 28.10.2020 (Modification Al. 1, a,b,e; entrée en vigueur au 28.10.2020; Introduction Al. 1bis,2bis,2ter; entrée en vigueur au 28.10.2020; Modification Al. 3; entrée en vigueur au 28.10.2020)
-[^17]: Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
-[^18]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^19]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^20]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^21]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^22]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
-[^23]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021)
-[^24]: Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
-[^25]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^26]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^27]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^28]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
-[^29]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
-[^30]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
-[^31]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^32]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
-[^33]: Historique: Modif. 1 du 28.10.2020 (Modification ; entrée en vigueur au 28.10.2020)
-[^34]: Historique: Modif. 1 du 28.10.2020 (Introduction tArt; entrée en vigueur au 28.10.2020; Introduction Al. 1-2; entrée en vigueur au 28.10.2020; Introduction Art. 73a; entrée en vigueur au 28.10.2020)
-[^35]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
-[^36]: Voir l'organigramme de l'Etat de Vaud
-[^37]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^1]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^2]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^3]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^4]: Loi fédérale du 15.12.2000 sur la protection contre les substances et les préparations dangereuses (RS 813.1)
+[^5]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[^6]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^7]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^8]: Historique: Modif. 2 du 16.12.2020 (Abrogation Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^9]: Historique: Modif. 2 du 16.12.2020 (Modification Al. 1, Tiret 2; entrée en vigueur au 01.01.2021; Introduction Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^10]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^11]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1-5; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^12]: Historique: Modif. 2 du 16.12.2020 (Abrogation ; entrée en vigueur au 01.01.2021)
+[^13]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^14]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
+[^15]: Voir l'organigramme de l'Etat de Vaud
+[^16]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^17]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^18]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 4; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^19]: Historique: Modif. 1 du 28.10.2020 (Modification Al. 1, a,b,e; entrée en vigueur au 28.10.2020; Introduction Al. 1bis,2bis,2ter; entrée en vigueur au 28.10.2020; Modification Al. 3; entrée en vigueur au 28.10.2020)
+[^20]: Ordonnance du 17.10.2001 sur les médicaments (RS 812.212.21)
+[^21]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^22]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021; Abrogation Al. 1, Tiret 1-2; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^24]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Modification Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^25]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^26]: Historique: Modif. 2 du 16.12.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^27]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^28]: Historique: Modif. 2 du 16.12.2020 (Introduction ; entrée en vigueur au 01.01.2021)
+[^29]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^30]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^31]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction tArt; entrée en vigueur au 01.01.2021; Introduction Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^32]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^33]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^34]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021)
+[^35]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021)
+[^36]: Ordonnance du 27.06.1995 sur l'assurance-maladie (RS 832.102)
+[^37]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^39]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^40]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Abrogation tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 1; entrée en vigueur au 01.01.2021)
+[^41]: Historique: Modif. 2 du 16.12.2020 (Modification ; entrée en vigueur au 01.01.2021)
+[^42]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1-2; entrée en vigueur au 01.01.2021)
+[^43]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^44]: Historique: Modif. 2 du 16.12.2020 (Introduction Art. 12, Al. 1, Tiret 9; entrée en vigueur au 01.01.2021; Introduction Art. 12a; entrée en vigueur au 01.01.2021; Introduction Art. 49a, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49a, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 49a; entrée en vigueur au 01.01.2021; Introduction Art. 49b; entrée en vigueur au 01.01.2021; Introduction Art. 49c, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49c, Al. 1-2; entrée en vigueur au 01.01.2021; Introduction Art. 49c; entrée en vigueur au 01.01.2021; Introduction Art. 49d, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 49d, Al. 1-4; entrée en vigueur au 01.01.2021; Introduction Art. 49d; entrée en vigueur au 01.01.2021; Introduction Art. 49e; entrée en vigueur au 01.01.2021; Introduction Art. 49f; entrée en vigueur au 01.01.2021; Introduction Art. 49g; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021)
+[^45]: Historique: Modif. 1 du 28.10.2020 (Modification ; entrée en vigueur au 28.10.2020)
+[^46]: Historique: Modif. 1 du 28.10.2020 (Introduction tArt; entrée en vigueur au 28.10.2020; Introduction Al. 1-2; entrée en vigueur au 28.10.2020; Introduction Art. 73a; entrée en vigueur au 28.10.2020)
+[^47]: Loi fédérale du 03.10.1951 sur les stupéfiants et les substances psychotropes (RS 812.121)
