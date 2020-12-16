@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-12-10"
-source: "https://www.lexfind.ch/tolv/192222/de"
+version: "2020-12-17"
+source: "https://www.lexfind.ch/tolv/192310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 10. Dezember 2020)
+Vom 31. März 2020 (Stand 17. Dezember 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -159,6 +159,16 @@ In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere
 Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
 1
 
+Art. 5f *
+
+Zusätzliche Massnahmen für die Schule
+
+In Abweichung zum publizierten Ferienplan beginnen für die Volksschulen
+und die Kantonsschule die Weihnachtsferien bereits am 19. Dezember 2020.
+2
+Die Gemeinden sorgen für ein kostenloses Betreuungsangebot für Lernende der Primarschule vom 21. bis zum 23. Dezember 2020.
+1
+
 Art. 6
 
 Erleichterungen *
@@ -179,14 +189,13 @@ Art. 7 *
 Art. 8 *
 
 ……
+3
 
+VIII A/61/3
 Art. 9 *
 
 ……
 
-3
-
-VIII A/61/3
 4. Wirtschaftliche Massnahmen
 Art. 10
 
@@ -228,7 +237,6 @@ der Massnahmen zur Bekämpfung des Coronavirus auf die institutionelle familiene
 
 5. Massnahmen in der kantonalen Verwaltung
 Art. 12 *
-
 1)
 2)
 
@@ -874,6 +882,16 @@ eingefügt
 
 SBE 2020 36
 
+17.12.2020
+
+17.12.2020
+
+Art. 5f
+
+eingefügt
+
+SBE 2020 37
+
 7
 
 VIII A/61/3
@@ -1079,6 +1097,16 @@ eingefügt
 
 SBE 2020 36
 
+Art. 5f
+
+17.12.2020
+
+17.12.2020
+
+eingefügt
+
+SBE 2020 37
+
 Art. 6
 
 02.07.2020
@@ -1249,16 +1277,6 @@ geändert
 
 SBE 2020 15
 
-Art. 7 Abs. 2, d.
-
-05.05.2020
-
-11.05.2020
-
-eingefügt
-
-SBE 2020 15
-
 8
 
 VIII A/61/3
@@ -1271,6 +1289,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 7 Abs. 2, d.
+
+05.05.2020
+
+11.05.2020
+
+eingefügt
+
+SBE 2020 15
 
 Art. 7 Abs. 2a
 
