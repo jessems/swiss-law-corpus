@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-12-10"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2191/show_as_json"
+version: "2020-12-17"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2192/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 10.12.2020)
+Vom 31.03.2020 (Stand 17.12.2020)
 
 Der Regierungsrat,
 
@@ -88,6 +88,12 @@ erlässt:
 ###### Art. 5e \* Zusätzliche Massnahmen im öffentlichen Raum
 
 <sup>1</sup> In Abweichung von Artikel 3c Absatz 1 COVID-19-Verordnung besondere Lage sind Menschenansammlungen von mehr als 10 Personen im öffentlichen Raum verboten.
+
+###### Art. 5f \* Zusätzliche Massnahmen für die Schule
+
+<sup>1</sup> In Abweichung zum publizierten Ferienplan beginnen für die Volksschulen und die Kantonsschule die Weihnachtsferien bereits am 19. Dezember 2020.
+
+<sup>2</sup> Die Gemeinden sorgen für ein kostenloses Betreuungsangebot für Lernende der Primarschule vom 21. bis zum 23. Dezember 2020.
 
 ###### Art. 6 Erleichterungen \*
 
@@ -210,6 +216,7 @@ SBE 2020 06
 | 08.12.2020 | 10.12.2020 | Art. 5d | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
+| 17.12.2020 | 17.12.2020 | Art. 5f | eingefügt | SBE 2020 37 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -235,6 +242,7 @@ SBE 2020 06
 | Art. 5c | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 | Art. 5d | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 | Art. 5e | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 5f | 17.12.2020 | 17.12.2020 | eingefügt | SBE 2020 37 |
 | Art. 6 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 |
 | Art. 6 Abs. 1 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
