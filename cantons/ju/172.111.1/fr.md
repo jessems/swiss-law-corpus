@@ -1,10 +1,10 @@
 ---
 jurisdiction: "JU"
 number: "172.111.1"
-title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la fin de la législature 2016-2020"
+title: "Arrêté déterminant les départements et l'attribution des unités administratives pour la législature 2021-2025"
 lang: "fr"
-version: "2020-03-25"
-source: "https://www.lexfind.ch/tolv/186875/fr"
+version: "2020-12-18"
+source: "https://www.lexfind.ch/tolv/193561/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9421"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Arrêté
 déterminant les départements et l'attribution des unités
-administratives pour la fin de la législature 2016-2020
-du 25 mars 2020
+administratives pour la législature 2021-2025
+du 18 décembre 2020
 
 Le Gouvernement de la République et Canton du Jura,
 vu les articles 29 et 30 de la loi d'organisation du Gouvernement et de
@@ -25,91 +25,90 @@ arrête :
 
 Article premier Les cinq départements et les unités administratives qui leur
 sont attribuées sont les suivants :
-1. Département de l’économie et de la santé
+1. Département de la cohésion sociale, de la justice et de la police
+Titulaire : Mme Nathalie Barthoulot;
+Suppléant : M. David Eray.
+Abréviation : DCSJP
+Unités administratives relevant du département :
+a) Service de l'action sociale;
+b) Autorité de protection de l'enfant et de l'adulte;
+c) Office des assurances sociales;
+d) Service de la population;
+e) Service juridique;
+f) Police cantonale.
+Le Département de la cohésion sociale, de la justice et de la police est
+également chargé des relations avec les autorités judiciaires.
+2. Département de l’économie, de la santé et de l’agriculture
 Titulaire : M. Jacques Gerber;
 Suppléante : Mme Nathalie Barthoulot.
-Abréviation : DES
-Unités administratives relevant du département :
-a) Service de l'économie et de l'emploi;
-b) Service de l'économie rurale;
-c) Service de la santé publique;
-d) Service de la consommation et des affaires vétérinaires.
-2. Département de l’environnement
-Titulaire : M. David Eray;
-Suppléant : M. Jacques Gerber.
-Abréviation : DEN
-Unités administratives relevant du département :
-a) Service du développement territorial;
-b) Service des infrastructures;
-c) Office de l'environnement.
+Abréviation : DESA
 
 1
 
 172.111.1
 
-3. Département des finances
+Unités administratives relevant du département :
+a) Service de l'économie et de l'emploi;
+b) Service de la santé publique;
+c) Service de l'économie rurale;
+d) Service de la consommation et des affaires vétérinaires.
+3. Département du territoire, de l’environnement et des transports
+Titulaire : M. David Eray;
+Suppléant : M. Jacques Gerber.
+Abréviation : DTET
+Unités administratives relevant du département :
+a) Service du développement territorial;
+b) Service des infrastructures;
+c) Office de l'environnement;
+d) Service de l’informatique.
+4. Département des finances, des ressources humaines et des
+communes
 Titulaire : Mme Rosalie Beuret Siess;
 Suppléant : M. Martial Courtet.
-Abréviation : DFI
+Abréviation : DFRHC
 Unités administratives relevant du département :
 a) Trésorerie générale;
 b) Service des contributions;
-c) Contrôle des finances;
-d) Service de l’informatique;
-e) Offices des poursuites et faillites;
-f) Office des véhicules;
+c) Service des ressources humaines;
+d) Offices des poursuites et faillites;
+e) Office des véhicules;
+f) Service du registre foncier et du registre du commerce;
 g) Délégué aux affaires communales.
-4. Département de la formation, de la culture et des sports
+Le Département des finances est également chargé des relations avec le
+Contrôle des finances.
+5. Département de la formation, de l’égalité, de la culture et des sports
 Titulaire : M. Martial Courtet;
 Suppléante : Mme Rosalie Beuret Siess.
-Abréviation : DFCS
-Unités administratives relevant du département :
-a) Service de l'enseignement;
-b) Service de la formation postobligatoire;
-c) Centre d'orientation scolaire et professionnelle et de psychologie
-scolaire;
-d) Office de la culture;
-e) Office des sports.
-5. Département de l’intérieur
-Titulaire : Mme Nathalie Barthoulot;
-Suppléant : M. David Eray.
-Abréviation : DIN
-Unités administratives relevant du département :
-a) Police cantonale ;
-b) Service de la population ;
-c) Service de l'action sociale ;
-d) Office des assurances sociales ;
-e) Autorité de protection de l'enfant et de l'adulte ;
-f) Service des ressources humaines ;
-g) Service du registre foncier et du registre du commerce ;
-h) Service juridique.
+Abréviation : DFECS
 
 2
 
 172.111.1
 
-Le Département de l’intérieur est également chargé des relations avec les
-autorités judiciaires.
+Unités administratives relevant du département :
+a) Service de l'enseignement;
+b) Service de la formation postobligatoire;
+c) Centre d'orientation scolaire et professionnelle et de psychologie
+scolaire;
+d) Déléguée à l'égalité entre femmes et hommes;
+e) Office de la culture;
+f) Office des sports.
 Art. 2 1 La Chancellerie d’Etat comprend les unités administratives suivantes :
-a) Chancellerie d'Etat proprement dite;
+a) Secrétariat de la Chancellerie d'Etat;
 b) Secrétariat du Parlement;
 c) Economat cantonal;
 d) Service de l'information et de la communication;
-e) Déléguée à l'égalité entre femmes et hommes;
-f) Délégué à la coopération.
+e) Délégué à la coopération.
 2 Elle est également chargée des relations avec le préposé et la commission
 
 à la protection des données et à la transparence qui exercent leur fonction en
 toute indépendance.
-Art. 3 L’arrêté du 12 novembre 2019 déterminant les départements et
-l'attribution des unités administratives pour la fin de la législature 2016-2020
-est abrogé.
-Art. 4 Le présent arrêté entre en vigueur immédiatement.
-Delémont, le 25 mars 2020
+Art. 3 Le présent arrêté entre en vigueur immédiatement.
+Delémont, 18 décembre 2020
 
 AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
-Le président : Martial Courtet
+La présidente : Nathalie Barthoulot
 La chancelière : Gladys Winkler Docourt
 
 1)
