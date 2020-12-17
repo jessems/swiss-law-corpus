@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6675/show_as_json"
+version: "2020-12-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 12.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 18.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -54,13 +54,15 @@ beschliesst:
 
 ###### Art. 2 Versammlungen und Veranstaltungen
 
-<sup>1</sup> Private und öffentliche Versammlungen und Veranstaltungen von mehr als 10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie in Parks, sind verboten, einschliesslich solcher mit kommerziellem Zweck.
+<sup>1</sup> Private und öffentliche Versammlungen von mehr als 10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie in Parks, sind verboten, einschliesslich solcher mit kommerziellem Zweck.
+
+<sup>1a</sup> Öffentliche Veranstaltungen sind verboten.
 
 <sup>2</sup> Von diesem Verbot ausgenommen sind folgende Veranstaltungen:
 
 - a) zivile und religiöse Hochzeits- und Taufzeremonien mit bis zu 10 Teilnehmenden, zusätzlich zu den Amtsträgerinnen und Amtsträgern;
 - b) öffentliche Gottesdienste mit bis zu 50 Personen und unter Einhaltung einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den Gottesdienst leiten;
-- c) öffentliche Beerdigungen mit bis zu 50 Personen und unter Einhaltung einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den Gottesdienst leiten oder dem Bestattungsunternehmen angehören;
+- c) Beerdigungen im engen Familien- und Freundeskreis;
 - d) statutarische Versammlungen von öffentlich-rechtlichen Körperschaften, die nicht verschoben oder virtuell abgehalten werden können, mit Bewilligung der Oberamtsperson;
 - e) die Sitzungen des Grossen Rates und seiner Kommissionen sowie die Sitzungen der Gemeinde- und Generalräte, der Gemeindeversammlungen und ihrer Kommissionen, der Pfarrei- und Synodalräte, der Pfarrei- und Synodalversammlungen und ihrer Kommissionen;
 - f) offizielle Sitzungen und Versammlungen mit bis zu 30 Teilnehmenden, die nicht verschoben, als Videokonferenz durchgeführt oder auf dem Zirkularweg organisiert werden können, wie solche von politischen Parteien, Vereinigungen, Stiftungen und Gruppierungen im Hinblick auf die Fassung einer Abstimmungsparole oder die Präsentation einer Kandidatenliste für Wahlen;
@@ -122,13 +124,17 @@ beschliesst:
 - g) Bibliotheken und Ludotheken;
 - h) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkünften;
 - i) Take-Away- und Lieferdienste;
-- j) Museen und Kunstgalerien, unter Einhaltung einer Fläche von 10 m² pro Person.
+- j) Museen, Galerien und Touristenattraktionen, unter Einhaltung einer Fläche von 10 m² pro Person;
+- k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
+- n) Casinos, unter Einhaltung einer Fläche von 10 m² pro Person;
+- o) Vergnügungs- und Freizeiteinrichtungen und betriebe, unter Einhaltung einer Fläche von 4 m² pro sitzende Person, 10 m² pro Person in Bewegung und 15 m² pro Person unter körperlicher Anstrengung;
+- p) Fitness-Studios, unter Einhaltung einer Fläche von 15 m² pro Person; Duschen und Umkleideräume sind geschlossen.
 
-<sup>2</sup> Die übrigen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, insbesondere Vergnügungs- und Freizeiteinrichtungen und ‑betriebe, Klubs und Einrichtungen für das Wohlbefinden wie Hallenbäder, Thermalbäder, Fitness-Studios und Wellnesseinrichtungen.
+<sup>2</sup> Alle anderen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, namentlich Theater und Kinos unter Vorbehalt von Artikel 13 Abs. 2, Hallenbäder, Thermalbäder und Wellnesseinrichtungen, ausser für die Gäste von Hotels mit Zugang zu einem Thermalbad.
 
-<sup>3</sup> Fitness-Studios dürfen ausnahmsweise für Patientinnen und Patienten, die von Gesundheitsfachpersonen im Sinne des Gesundheitsgesetzes begleitet werden, öffnen.
+<sup>3</sup> …
 
-<sup>4</sup> Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist verboten.
+<sup>4</sup> Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist erlaubt.
 
 ###### Art. 4 Einrichtungen des Gesundheitswesens
 
@@ -190,13 +196,13 @@ beschliesst:
 
 ###### Art. 12 Massnahmen in den Bereichen sportliche Aktivitäten und Tanz
 
-<sup>1</sup> Personen unter 12 Jahren können ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben. Die Aktivität darf jedoch nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
+<sup>1</sup> Personen unter 16 Jahren dürfen ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben. Die Aktivität darf jedoch nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
 
-<sup>2</sup> Für Personen ab 12 Jahren sind Tanzen und Sportarten mit Körperkontakt (z. B. Fussball, Hockey, Basketball, Kampfsport, Tanzsport) verboten. Bei diesen Sportarten sind individuelle Trainings ohne Körperkontakt erlaubt und Technikübungen in Gruppen ohne Körperkontakt sind unter Einhaltung der Absätze 3–5 dieses Artikels gestattet.
+<sup>2</sup> Für Personen ab 16 Jahren sind Tanzen und Sportarten mit Körperkontakt (z. B. Fussball, Hockey, Basketball, Kampfsport, Tanzsport) verboten. Bei diesen Sportarten sind individuelle Trainings ohne Körperkontakt erlaubt und Technikübungen in Gruppen ohne Körperkontakt sind unter Einhaltung der Absätze 3–5 dieses Artikels gestattet.
 
 <sup>3</sup> Sporttrainings ohne Körperkontakt, mit Ausnahme von Wettkämpfen, sind unter folgenden Bedingungen erlaubt:
 
-- a) die Teilnehmenden sind in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen verteilt, und
+- a) die Teilnehmenden sind in Gruppen von höchstens 5 Personen, ein-schliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen verteilt, und
 - b) die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich an den Raum von 15 m² pro Person und tragen eine Gesichtsmaske.
 
 <sup>4</sup> Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die sportliche Aktivität im Freien oder in grossen, durchlüfteten Räumen (z. B. Tennishalle) stattfindet. Die Schutzkonzepte für Skigebiete und Wintersportarten bleiben vorbehalten.
@@ -214,14 +220,16 @@ beschliesst:
 
 ###### Art. 13 Massnahmen bei Aktivitäten im Kulturbereich (Musik, Gesang und Theater)
 
-<sup>1</sup> Personen unter 12 Jahren können alle kulturellen Aktivitäten ausser Singen ohne Einschränkung und ohne Gesichtsmaske ausüben. Die Aktivität darf jedoch nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
+<sup>1</sup> Personen unter 16 Jahren können alle kulturellen Aktivitäten ausser Singen ohne Einschränkung und ohne Gesichtsmaske ausüben. Die Aktivität darf jedoch nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
 
 <sup>2</sup> Im Kulturbereich sind folgende Aktivitäten zulässig, einschliesslich der Nutzung der hierfür notwendigen Einrichtungen und Betriebe:
 
 - a) im nichtprofessionellen Bereich:
-  -  Proben von Einzelpersonen ab 12 Jahren;
-  -  Proben in Gruppen bis zu 10 Personen ab 12 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen eingehalten wird; auf das Tragen einer Gesichtsmaske kann in grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
-- b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern oder Ensembles und alle Konzerte und Aufführungen.
+  -  Proben von Einzelpersonen ab 16 Jahren;
+  -  Proben in Gruppen bis zu 5 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen eingehalten wird; auf das Tragen einer Gesichtsmaske kann in grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
+- b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern oder Ensembles sowie Konzerte und Aufführungen ohne Publikum.
+
+<sup>2a</sup> Im nichtprofessionellen Bereich sind Vorstellungen und Aufführungen verboten.
 
 <sup>3</sup> Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für professionelle Künstlerinnen und Künstler zulässig und nur, wenn spezifische Schutzmassnahmen umgesetzt werden.
 
@@ -268,6 +276,25 @@ beschliesst:
 | 04.12.2020 | Art. 13a Abs. 1 | geändert | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13a Abs. 2 | eingefügt | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 14 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
+| 14.12.2020 | Art. 2 Abs. 1 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 2 Abs. 1a | eingefügt | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 2 Abs. 2, c) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, j) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, k1) | eingefügt | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, n) | eingefügt | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, o) | eingefügt | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, p) | eingefügt | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 2 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 3 | aufgehoben | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 4 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 Abs. 1 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 Abs. 2 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 Abs. 3, a) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 Abs. 1 | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 Abs. 2, a), 1. | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 Abs. 2, a), 2. | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 Abs. 2, b) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 Abs. 2a | eingefügt | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2a | eingefügt | 12.12.2020 | ROF 2020_180 |
 | 14.12.2020 | Art. 3a Abs. 2 | geändert | 12.12.2020 | ROF 2020_180 |
 
@@ -278,19 +305,38 @@ beschliesst:
 | Erlass | Grunderlass | 10.11.2020 | 10.11.2020 | 2020_145 |
 | Art. 1 Abs. 2, a) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 2 Abs. 1a | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 Abs. 2, a) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 2, b) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 Abs. 2, c) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 Abs. 2, c) | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 Abs. 2, g) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2a | eingefügt | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3 | aufgehoben | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3b Abs. 1, j) | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, k1) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, n) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, o) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, p) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 2 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 3 | aufgehoben | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 4 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 4 Abs. 1 | geändert | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 Abs. 1 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 12 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 12 Abs. 2 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 12 Abs. 3, a) | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 Abs. 4 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 Abs. 1 | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 Abs. 2, a), 1. | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 Abs. 2, a), 2. | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 13 Abs. 2, b) | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 Abs. 2, b) | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 Abs. 2a | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 13 Abs. 4 | geändert | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13 Abs. 5 | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a | eingefügt | 24.11.2020 | 01.12.2020 | 2020_160 |
