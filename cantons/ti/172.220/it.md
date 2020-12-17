@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2020-12-04"
-source: "https://www.lexfind.ch/tolv/192272/it"
+version: "2020-12-18"
+source: "https://www.lexfind.ch/tolv/192319/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -4003,6 +4003,7 @@ L
 
 600.100
 
+attribuzione di mandati per analisi di laboratorio,
 acquisto, manutenzione, sostituzione attrezzature
 tecniche della Sezione per la protezione dell’aria,
 dell’acqua e del suolo
@@ -4011,7 +4012,6 @@ CdS
 
 - fino a fr. 10’000: SPAAS
 - fino a fr. 30’000: Divisione
-ambiente
 - fino a fr. 50’000: Dipartimento
 
 no
@@ -6191,6 +6191,6 @@ BU 2010, 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 10
 2014, 440; BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016,
 54-55; BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017,
 337; BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453;
-BU 2020, 80; BU 2020, 192; BU 2020, 385.
+BU 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396.
 
 41
