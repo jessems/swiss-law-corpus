@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "320.113"
 title: "Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen infolge des Coronavirus"
 lang: "de"
-version: "2020-06-25"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/2870/show_as_json"
+version: "2020-12-18"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/320.113/versions/2900/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32395"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 1 zur Begegnung von Störungen der öffentlichen Ordnung und Si
 
 (SonderV 20-1)
 
-Vom 01.04.2020 (Stand 25.06.2020)
+Vom 01.04.2020 (Stand 18.12.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -39,17 +39,19 @@ beschliesst:
 
 # 4. Massnahmen im Bereich der Spitäler und Pflegeheime
 
-###### § 4 Ermächtigung der Spitäler zur Behandlung ungeachtet des Spitallistenauftrags
+###### § 4 \* …
 
-<sup>1</sup> … \*
+###### § 4a \* Ermächtigung der Spitäler zur Behandlung ungeachtet des Spitallistenauftrags
 
-<sup>2</sup> … \*
+<sup>1</sup> Die Spitäler sind gestützt auf § 8 Abs. 3 der Verordnung über die Spitalliste (SpiliV) vom 6. März 2013[^1] von der Beachtung der Schranken und des Spektrums der ihnen mit der Spitalliste erteilten Leistungsaufträge insoweit entbunden, als dies im Rahmen der Erfüllung des Zwecks der vorliegenden Verordnung erforderlich ist.
 
-<sup>3</sup> … \*
+<sup>2</sup> Sie sind unabhängig der erteilten Leistungsaufträge in diesem Rahmen ermächtigt, Behandlungen von Patientinnen und Patienten innerhalb ihres medizinischen Kompetenzbereichs vorzunehmen. Die entsprechenden Weisungen und Empfehlungen der zuständigen Behörden des Bundes und des Kantons sind zu befolgen.
 
-<sup>3<sup>bis</sup></sup> Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen gilt eine Tagespauschale von Fr. 913.–. \*
+<sup>3</sup> Behandlungen, die ausserhalb eines erteilten Leistungsauftrags und innerhalb des medizinischen Kompetenzbereichs erbracht werden, sind gemäss dem von der Abteilung Gesundheit des Departements Gesundheit und Soziales (DGS) im konkreten Fall bezeichneten genehmigten Aargauer Tarif abzurechnen.
 
-<sup>4</sup> … \*
+<sup>4</sup> Für die von den Rehabilitationskliniken geschaffenen Rekonvaleszenzabteilungen gilt eine Tagespauschale von Fr. 913.–.
+
+<sup>5</sup> Gestützt auf § 7 Abs. 4 SpiliV kann das DGS den Spitälern im Rahmen des Zwecks der vorliegenden Verordnung auch Leistungsaufträge erteilen, welche die Anforderungen gemäss § 2 Abs. 2 SpiliV sowie zum Verfahren, zu den Unterlagen und zum Ablauf gemäss den §§ 3–5 SpiliV nicht erfüllen.
 
 ###### § 5 \* …
 
@@ -66,6 +68,20 @@ beschliesst:
 # 5. Massnahmen im Bereich öffentliche Sozialhilfe und soziale Prävention
 
 ###### § 6 \* …
+
+###### § 6a \* Zuständigkeit für die Fallführung und Hilfeleistung
+
+<sup>1</sup> Kann ein kommunaler oder regionaler Sozialdienst seine Aufgaben gemäss dem Gesetz über die öffentliche Sozialhilfe und die soziale Prävention (Sozialhilfe- und Präventionsgesetz, SPG) vom 6. März 2001[^2] und der Sozialhilfe- und Präventionsverordnung (SPV) vom 28. August 2002[^3] aufgrund der vorliegenden Notlage nicht mehr erfüllen, hat die betreffende Gemeinde für eine Übergangslösung zu sorgen.
+
+<sup>2</sup> Findet die betreffende Gemeinde keine Übergangslösung, kann der Kantonale Sozialdienst (KSD) die Zuständigkeit für die Fallführung und Hilfeleistung vorübergehend einem anderen kommunalen oder regionalen Sozialdienst oder einer anderen geeigneten Stelle übertragen.
+
+<sup>3</sup> Der Sozialdienst, dem die Zuständigkeit übertragen wurde, übernimmt die Fallführung und Hilfeleistung gemäss den in seiner Gemeinde geltenden rechtlichen Vorgaben.
+
+<sup>4</sup> Die andere geeignete Stelle, der die Zuständigkeit übertragen wurde, übernimmt die Fallführung und Hilfeleistung gemäss den rechtlichen Vorgaben der Gemeinde, die ihre Aufgaben nicht mehr erfüllen kann.
+
+<sup>5</sup> Die Gemeinde, die ihre Aufgaben nicht mehr erfüllen kann, hat die Aufwände, die dem neu zuständigen Sozialdienst beziehungsweise der neu zuständigen anderen Stelle entstehen, zu übernehmen.
+
+<sup>6</sup> Der KSD kann entsprechende Koordinationsmassnahmen treffen und einheitliche Kriterien für die Übernahme der Zuständigkeit in einer Weisung regeln. Dies betrifft insbesondere die Höhe der materiellen Hilfe sowie die Entschädigung des sonstigen Aufwands des vorübergehend zuständigen Sozialdienstes beziehungsweise der vorübergehend zuständigen anderen Stelle.
 
 ###### § 7 \* …
 
@@ -105,15 +121,40 @@ beschliesst:
 
 <sup>1</sup> Die zuständigen Behörden gemäss den jagd-, wald- und naturschutzrechtlichen Bestimmungen können einzelfallweise Fristen für die Erbringung von Nachweisen und für die Ausführung von Vorhaben verlängern.
 
-<sup>2</sup> Die in der Jagdgesetzgebung verlangten Treffsicherheitsnachweise, die am 31. Dezember 2019 abgelaufen sind, bleiben bis 31. Dezember 2020 gültig.
+<sup>2</sup> Die in der Jagdgesetzgebung verlangten Treffsicherheitsnachweise, die am 31. Dezember 2019 abgelaufen sind, bleiben bis 30. Juni 2021 gültig. \*
+
+###### § 11a \* Einsatz von mobilen Heizungen im Freien
+
+<sup>1</sup> In Abänderung von § 25 Abs. 1 lit. c der Energieverordnung (EnergieV) vom 4. Juli 2012[^4] ist es den Restaurant- und Barbetrieben gestattet, mobile Heizungen im Freien einzusetzen.
 
 # 8. Massnahmen auf kommunaler Ebene
 
 ###### § 12 Sicherstellung politischer Entscheide
 
-<sup>1</sup> Lässt ein Geschäft, für das die Gemeindeversammlung oder der Einwohnerrat zuständig ist, keinen Aufschub zu, ist dieses direkt der Urnenabstimmung zu unterstellen
+<sup>1</sup> Geschäfte, für welche die Gemeindeversammlung oder der Einwohnerrat zuständig sind, können direkt der Urnenabstimmung unterstellt werden, wenn deren Aufschub zu gewichtigen Nachteilen führen würde und \*
 
-<sup>2</sup> In den Erläuterungen zur Abstimmung hat der Gemeinderat auch darzulegen, weshalb das Geschäft keinen Aufschub duldet.
+- a) \* die Durchführung der Gemeinde- oder Einwohnerratsversammlung aufgrund behördlicher Vorgaben nicht zulässig ist, oder
+- b) \* keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeinde- oder Einwohnerratsversammlung unter Einhaltung der geltenden epidemiologischen Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeinde- oder Einwohnerratsversammlung nicht angezeigt ist.
+
+<sup>2</sup> In den Erläuterungen zur Abstimmung hat der Gemeinderat die Gründe für die Urnenabstimmung darzulegen. \*
+
+###### § 12a \* Versammlungswahlen
+
+<sup>1</sup> Gemeinden, die ihre Behörden an der Gemeindeversammlung wählen, können die notwendigen Wahlen an der Urne durchführen, wenn
+
+- a) die Durchführung der Gemeindeversammlung aufgrund behördlicher Vorgaben nicht zulässig ist, oder
+- b) keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeindeversammlung unter Einhaltung der geltenden epidemiologischen Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeindeversammlung nicht angezeigt ist.
+
+<sup>2</sup> In den Erläuterungen zu den Wahlen hat der Gemeinderat die Gründe für die Urnenabstimmung darzulegen.
+
+###### § 12b \* Einbürgerungen
+
+<sup>1</sup> Der Gemeinderat kann über Einbürgerungen, für welche die Gemeindeversammlung oder der Einwohnerrat zuständig ist, direkt beschliessen, wenn
+
+- a) die Durchführung der Gemeinde- oder Einwohnerratsversammlung aufgrund behördlicher Vorgaben nicht zulässig ist, oder
+- b) keine geeigneten Räumlichkeiten zur Verfügung stehen, in welchen die Gemeinde- oder Einwohnerratsversammlung unter Einhaltung der geltenden epidemiologischen Schutzmassnahmen durchgeführt werden kann, oder aus anderen epidemiologischen Gründen die Durchführung der Gemeinde- oder Einwohnerratsversammlung nicht angezeigt ist.
+
+<sup>2</sup> Der Gemeinderat hat in seinen Erwägungen die Gründe für den direkten Beschluss darzulegen.
 
 ###### § 13 Genehmigung Jahresrechnung
 
@@ -125,13 +166,11 @@ beschliesst:
 
 ###### § 15 \* …
 
-###### § 16 Versammlungswahlen
-
-<sup>1</sup> Gemeinden, die ihre Behörden an der Gemeindeversammlung wählen, können die notwendigen Wahlen an der Urne durchführen.
+###### § 16 \* …
 
 ###### § 17 Dringliche Verpflichtungskredite
 
-<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^1] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
+<sup>1</sup> Lässt eine Ausgabe, für die kein Verpflichtungskredit gemäss § 90f Abs. 2 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz, GG) vom 19. Dezember 1978[^5] vorliegt, keinen Aufschub zu, kann der Gemeinderat den Verpflichtungskredit mit Zustimmung der Finanzkommission beschliessen. Der Ausgabenbeschluss richtet sich nach § 90d GG.
 
 ###### § 18 \* …
 
@@ -147,9 +186,11 @@ beschliesst:
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Die Massnahmen gemäss den §§ 4, 9–13, 16 und 17 gelten bis zum 31. Dezember 2020. \*
+<sup>5</sup> Die Massnahmen gemäss den §§ 9 und 13 gelten bis zum 31. Dezember 2020. \*
 
 <sup>6</sup> … \*
+
+<sup>7</sup> Die Massnahmen gemäss den §§ 4a, 6a, 10–12b und 17 gelten bis zum 30. Juni 2021. \*
 
 Aarau, 1. April 2020
 
@@ -198,6 +239,20 @@ Trivigno
 | 24.06.2020 | 25.06.2020 | § 19 Abs. 4 | aufgehoben | 2020/10-01 |
 | 24.06.2020 | 25.06.2020 | § 19 Abs. 5 | geändert | 2020/10-01 |
 | 24.06.2020 | 25.06.2020 | § 19 Abs. 6 | aufgehoben | 2020/10-01 |
+| 09.12.2020 | 18.12.2020 | § 4 | aufgehoben | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 4a | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 6a | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 11 Abs. 2 | geändert | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 11a | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12 Abs. 1 | geändert | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12 Abs. 1, lit. a) | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12 Abs. 1, lit. b) | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12 Abs. 2 | geändert | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12a | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 12b | eingefügt | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 16 | aufgehoben | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 19 Abs. 5 | geändert | 2020/15-27 |
+| 09.12.2020 | 18.12.2020 | § 19 Abs. 7 | eingefügt | 2020/15-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -206,12 +261,14 @@ Trivigno
 | Erlass | 01.04.2020 | 02.04.2020 | Erstfassung | 2020/3-02 |
 | § 2 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 3 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 4 | 09.12.2020 | 18.12.2020 | aufgehoben | 2020/15-27 |
 | § 4 Abs. 1 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 4 Abs. 2 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 4 Abs. 3 | 15.04.2020 | 16.04.2020 | geändert | 2020/4-01 |
 | § 4 Abs. 3 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 4 Abs. 3<sup>bis</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
 | § 4 Abs. 4 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 4a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 5 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | Titel 4<sup>bis</sup> | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
 | § 5a | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
@@ -222,15 +279,31 @@ Trivigno
 | § 5c | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
 | § 5c | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 6 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 6a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 7 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 8 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 11 Abs. 2 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
+| § 11a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
+| § 12 Abs. 1 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
+| § 12 Abs. 1, lit. a) | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
+| § 12 Abs. 1, lit. b) | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
+| § 12 Abs. 2 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
+| § 12a | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
+| § 12b | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 | § 14 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 15 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 16 | 09.12.2020 | 18.12.2020 | aufgehoben | 2020/15-27 |
 | § 18 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 19 Abs. 3 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 19 Abs. 4 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
 | § 19 Abs. 5 | 24.06.2020 | 25.06.2020 | geändert | 2020/10-01 |
+| § 19 Abs. 5 | 09.12.2020 | 18.12.2020 | geändert | 2020/15-27 |
 | § 19 Abs. 6 | 15.04.2020 | 16.04.2020 | eingefügt | 2020/4-01 |
 | § 19 Abs. 6 | 24.06.2020 | 25.06.2020 | aufgehoben | 2020/10-01 |
+| § 19 Abs. 7 | 09.12.2020 | 18.12.2020 | eingefügt | 2020/15-27 |
 
-[^1]: SAR 171.100
+[^1]: SAR 331.215
+[^2]: SAR 851.200
+[^3]: SAR 851.211
+[^4]: SAR 773.211
+[^5]: SAR 171.100
