@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192289/fr"
+version: "2020-12-18"
+source: "https://www.lexfind.ch/tolv/192308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 12.12.2020)
+du 10.11.2020 (version entrée en vigueur le 18.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -55,16 +55,19 @@ chaînes de transmission.
 Art. 2
 Rassemblements et manifestations
 1
-Les rassemblements et manifestations, publics ou privés, de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que
-dans les parcs, sont interdits, y compris lorsqu'ils revêtent un caractère commercial.
+Les rassemblements publics ou privés de plus de 10 personnes (enfants
+compris) dans l'espace privé et dans l'espace public, notamment sur les
+places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les
+parcs, sont interdits, y compris lorsqu'ils revêtent un caractère commercial.
+1a
+Les manifestations publiques sont interdites.
 2
 Ces interdictions ne s'appliquent pas aux manifestations suivantes:
 a) les cérémonies civiles ou religieuses de mariage et de baptême jusqu'à
 10 participants et participantes, en sus des officiants;
 b) les célébrations religieuses, en fonction de l'espace et moyennant le respect d'un espace de 4 m² par personne, jusqu'à 50 personnes, en sus des
 personnes rattachées à l'office religieux;
-c) les enterrements accessibles au public, jusqu'à 50 personnes et moyennant le respect d'un espace de 4 m² par personne, en sus des personnes
-rattachées à l'office religieux ou au service des pompes funèbres;
+c) les enterrements dans le cercle familial et dans le cercle amical restreint;
 d) les assemblées statutaires de corporations de droit public ne pouvant
 être reportées ou ne pouvant être tenues à distance, sur autorisation du
 préfet;
@@ -217,35 +220,41 @@ h) les hôtels et les établissements parahôteliers, à l'exclusion des héberg
 i)
 les services à emporter et de livraison;
 j)
-les musées et les galeries d'art, moyennant le respect d'un espace de
-10 m² par personne.
+les musées, les galeries d'art et les attractions touristiques, moyennant le
+respect d'un espace de 10 m² par personne;
+k1) les patinoires couvertes et en plein air, sous réserve des règles de l'article 12 relatives à la pratique du sport et à l'interdiction des sports de
+contact;
+n) les casinos, moyennant le respect d'un espace de 10 m² par personne;
+o) les établissements et installations de divertissement et de loisirs,
+moyennant le respect d'un espace de 4 m² par personne assise, de 10 m²
+par personne en déplacement et de 15 m² par personne qui fait un effort
+physique;
+p) les fitness, moyennant le respect d'un espace de 15 m² par personne; les
+douches et les vestiaires sont fermés.
 2
 Les autres établissements et installations accessibles au public sont fermés,
-en particulier les installations et établissements de divertissement et de loisirs,
-clubs et espaces de bien-être, piscines, bains thermaux, fitness et wellness.
+en particulier les théâtres et les cinémas, sous réserve de l'article 13 al. 2, les
+piscines, les bains thermaux et wellness, sauf pour la clientèle des hôtels donnant accès aux bains thermaux.
 3
-L'ouverture exceptionnelle d'un fitness pour l'accueil de patients et patientes
-accompagnés d'un ou d'une thérapeute professionnel-le de la santé au sens de
-la loi sur la santé est admise.
+…
 4
-L'exercice de la prostitution et d'activités assimilées est interdit.
+L'exercice de la prostitution et d'activités assimilées est autorisé.
 Art. 4
 Etablissements de soins
 1
 Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements
 médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
-Art. 5
-Structures d'accueil extrafamilial de jour
-1
-Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
-plan de protection.
-
 6
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
+Art. 5
+Structures d'accueil extrafamilial de jour
+1
+Les structures d'accueil extrafamilial de jour restent ouvertes, moyennant un
+plan de protection.
 Art. 6
 
 Enseignement – Dispositions générales (pour tous les degrés
@@ -281,8 +290,6 @@ peuvent organiser l'enseignement sous une autre forme, notamment en divisant les
 distance.
 3
 Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
-4
-Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 
 7
 
@@ -290,11 +297,13 @@ Les mesures de protection applicables à l'enseignement de l'éducation physique
 
 COVID-19, mesures cantonales – O
 
+Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
+5
 Dans les transports scolaires organisés par les communes, le port du masque
 facial est obligatoire dès 12 ans. Selon les circonstances, les communes
 peuvent rendre le port du masque facial obligatoire pour des élèves plus
 jeunes.
-5
+4
 
 Art. 8
 Enseignement – Tertiaire
@@ -330,7 +339,6 @@ Autres formations et cours
 Conformément à l'ordonnance fédérale COVID-19 situation particulière,
 l'enseignement en présentiel est interdit pour les personnes de plus de 12 ans,
 y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
-
 8
 
 821.40.73
@@ -349,16 +357,16 @@ Des dérogations peuvent être octroyées en application de l'article 7 de l'ord
 Art. 12
 Mesures relatives aux activités sportives et de danse
 1
-Les personnes de moins de 12 ans peuvent pratiquer la danse et tous les
+Les personnes de moins de 16 ans peuvent pratiquer la danse et tous les
 types d'activités sportives, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, incluant le personnel encadrant.
 2
-Pour les personnes de plus de 12 ans, les activités sportives et de danse im pliquant un contact physique (p. ex. football, hockey, basketball, sports de
+Pour les personnes de plus de 16 ans, les activités sportives et de danse im pliquant un contact physique (p. ex. football, hockey, basketball, sports de
 combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés dans le respect des alinéas 3 à 5 du présent article.
 3
 Les activités sportives d'entraînement sans contact physique, à l'exclusion
 des compétitions, sont autorisées aux conditions suivantes:
 a) les participants et participantes sont répartis au sein d'infrastructures
-sportives séparées en groupes d'au maximum 10 personnes incluant le
+sportives séparées en groupes d'au maximum 5 personnes incluant le
 personnel encadrant, et
 b) les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
 4
@@ -390,21 +398,23 @@ Art. 13
 Mesures relatives aux activités dans le domaine de la culture
 (musique, chant et théâtre)
 1
-Les personnes de moins de 12 ans peuvent pratiquer toutes les activités
+Les personnes de moins de 16 ans peuvent pratiquer toutes les activités
 culturelles, sauf le chant, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, y compris le personnel encadrant.
 2
 Dans le domaine de la culture, les activités suivantes, y compris l'utilisation
 des installations et établissements nécessaires à cette fin, sont autorisées:
 a) dans le domaine non professionnel:
 1.
-les répétitions effectuées à titre individuel après 12 ans;
+les répétitions effectuées à titre individuel après 16 ans;
 2.
-les répétitions en groupe d'au maximum 10 personnes de plus de
-12 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au
+les répétitions en groupe d'au maximum 5 personnes de plus de 16
+ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au
 masque facial dans de grands locaux, à condition que des règles
 supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
 b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles
-ainsi que les concerts et représentations.
+ainsi que les concerts et représentations sans public.
+2a
+Les représentations et spectacles sont interdits dans le domaine non professionnel.
 3
 Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des
 mesures de protection spécifiques sont mises en place.
@@ -474,6 +484,25 @@ Elément touché
 04.12.2020
 14.12.2020
 14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 
 Acte
 Art. 4 al. 1
@@ -496,6 +525,25 @@ Art. 13 al. 5
 Art. 13a al. 1
 Art. 13a al. 2
 Art. 14 al. 1
+Art. 2 al. 1
+Art. 2 al. 1a
+Art. 2 al. 2, c)
+Art. 3b al. 1, j)
+Art. 3b al. 1, k1)
+Art. 3b al. 1, n)
+Art. 3b al. 1, o)
+Art. 3b al. 1, p)
+Art. 3b al. 2
+Art. 3b al. 3
+Art. 3b al. 4
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3, a)
+Art. 13 al. 1
+Art. 13 al. 2, a), 1.
+Art. 13 al. 2, a), 2.
+Art. 13 al. 2, b)
+Art. 13 al. 2a
 Art. 2a
 Art. 3a al. 2
 
@@ -522,60 +570,76 @@ introduit
 modifié
 introduit
 modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 introduit
 modifié
 
-Entrée en
-vigueur
-10.11.2020
-01.12.2020
-01.12.2020
-01.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-12.12.2020
-
-Source (ROF depuis 2002)
+12
 
 Entrée en
 vigueur
 10.11.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
+01.12.2020
+01.12.2020
 01.12.2020
 10.12.2020
 10.12.2020
 10.12.2020
 10.12.2020
 10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+12.12.2020
+12.12.2020
 
 Source (ROF depuis 2002)
-
 2020_145
 2020_160
 2020_160
@@ -597,16 +661,41 @@ Source (ROF depuis 2002)
 2020_173
 2020_173
 2020_173
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
 ROF 2020_180
 ROF 2020_180
 
+821.40.73
+
+COVID-19, mesures cantonales – O
 Tableau des modifications – Par article
 Elément touché
 Acte
 Art. 1 al. 2, a)
 Art. 2 al. 1
+Art. 2 al. 1
+Art. 2 al. 1a
 Art. 2 al. 2, a)
 Art. 2 al. 2, b)
+Art. 2 al. 2, c)
 Art. 2 al. 2, c)
 Art. 2 al. 2, g)
 Art. 2a
@@ -614,17 +703,41 @@ Art. 3
 Art. 3a
 Art. 3a al. 2
 Art. 3b
+Art. 3b al. 1, j)
+Art. 3b al. 1, k1)
+Art. 3b al. 1, n)
+Art. 3b al. 1, o)
+Art. 3b al. 1, p)
+Art. 3b al. 2
+Art. 3b al. 3
+Art. 3b al. 4
 Art. 4 al. 1
 Art. 4 al. 1
+Art. 12 al. 1
+Art. 12 al. 2
+Art. 12 al. 3, a)
 Art. 12 al. 4
+Art. 13 al. 1
+Art. 13 al. 2, a), 1.
+Art. 13 al. 2, a), 2.
 Art. 13 al. 2, b)
+Art. 13 al. 2, b)
+Art. 13 al. 2a
 Art. 13 al. 4
 Art. 13 al. 5
+Art. 13a
+Art. 13a al. 1
+Art. 13a al. 2
+Art. 14 al. 1
+Art. 14 al. 1
 
 Type de
 modification
 acte de base
 modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 modifié
@@ -636,72 +749,71 @@ introduit
 modifié
 introduit
 modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
 modifié
 introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
 
 Adoption
 10.11.2020
 04.12.2020
 04.12.2020
+14.12.2020
+14.12.2020
 04.12.2020
 04.12.2020
 04.12.2020
+14.12.2020
 04.12.2020
 14.12.2020
 04.12.2020
 04.12.2020
 14.12.2020
 04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 24.11.2020
 04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
 04.12.2020
 04.12.2020
-04.12.2020
-04.12.2020
-
-12
-
-2020_145
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-ROF 2020_180
-2020_173
-2020_173
-ROF 2020_180
-2020_173
-2020_160
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-Elément touché
-Art. 13a
-Art. 13a al. 1
-Art. 13a al. 2
-Art. 14 al. 1
-Art. 14 al. 1
-
-Type de
-modification
-introduit
-modifié
-introduit
-modifié
-modifié
-
-Adoption
 24.11.2020
 04.12.2020
 04.12.2020
@@ -712,6 +824,43 @@ Adoption
 
 Entrée en
 vigueur
+10.11.2020
+10.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+18.12.2020
+10.12.2020
+12.12.2020
+10.12.2020
+10.12.2020
+12.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+01.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
 01.12.2020
 10.12.2020
 10.12.2020
@@ -719,6 +868,43 @@ vigueur
 10.12.2020
 
 Source (ROF depuis 2002)
+2020_145
+2020_173
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
+2020_173
+2020_180
+2020_173
+ROF 2020_180
+2020_173
+2020_173
+ROF 2020_180
+2020_173
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_160
+2020_173
+2020_180
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
 2020_160
 2020_173
 2020_173

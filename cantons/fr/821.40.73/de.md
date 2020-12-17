@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192289/de"
+version: "2020-12-18"
+source: "https://www.lexfind.ch/tolv/192308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 12.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 18.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -54,18 +54,17 @@ d) die Ausbreitung des Coronavirus (COVID-19) zu verhindern und die
 Art. 2
 Versammlungen und Veranstaltungen
 1
-Private und öffentliche Versammlungen und Veranstaltungen von mehr als
-10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie
-in Parks, sind verboten, einschliesslich solcher mit kommerziellem Zweck.
+Private und öffentliche Versammlungen von mehr als 10 Personen (einschliesslich Kinder) im privaten und öffentlichen Raum, namentlich auf Plätzen, Spielplätzen, Promenaden, Trottoirs und Wegen sowie in Parks, sind
+verboten, einschliesslich solcher mit kommerziellem Zweck.
+1a
+Öffentliche Veranstaltungen sind verboten.
 2
 Von diesem Verbot ausgenommen sind folgende Veranstaltungen:
 a) zivile und religiöse Hochzeits- und Taufzeremonien mit bis zu 10 Teilnehmenden, zusätzlich zu den Amtsträgerinnen und Amtsträgern;
 b) öffentliche Gottesdienste mit bis zu 50 Personen und unter Einhaltung
 einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den
 Gottesdienst leiten;
-c) öffentliche Beerdigungen mit bis zu 50 Personen und unter Einhaltung
-einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den
-Gottesdienst leiten oder dem Bestattungsunternehmen angehören;
+c) Beerdigungen im engen Familien- und Freundeskreis;
 d) statutarische Versammlungen von öffentlich-rechtlichen Körperschaften, die nicht verschoben oder virtuell abgehalten werden können, mit
 Bewilligung der Oberamtsperson;
 e) die Sitzungen des Grossen Rates und seiner Kommissionen sowie die
@@ -210,16 +209,30 @@ h) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkün
 i)
 Take-Away- und Lieferdienste;
 j)
-Museen und Kunstgalerien, unter Einhaltung einer Fläche von 10 m²
-pro Person.
+Museen, Galerien und Touristenattraktionen, unter Einhaltung einer
+Fläche von 10 m² pro Person;
+k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von
+Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
+n) Casinos, unter Einhaltung einer Fläche von 10 m² pro Person;
+o) Vergnügungs- und Freizeiteinrichtungen und betriebe, unter Einhaltung
+einer Fläche von 4 m² pro sitzende Person, 10 m² pro Person in Bewegung und 15 m² pro Person unter körperlicher Anstrengung;
+p) Fitness-Studios, unter Einhaltung einer Fläche von 15 m² pro Person;
+Duschen und Umkleideräume sind geschlossen.
 2
-Die übrigen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, insbesondere Vergnügungs- und Freizeiteinrichtungen und -betriebe, Klubs und Einrichtungen für das Wohlbefinden wie Hallenbäder, Thermalbäder, Fitness-Studios und Wellnesseinrichtungen.
+Alle anderen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, namentlich Theater und Kinos unter Vorbehalt von Artikel 13
+Abs. 2, Hallenbäder, Thermalbäder und Wellnesseinrichtungen, ausser für die
+Gäste von Hotels mit Zugang zu einem Thermalbad.
 3
-Fitness-Studios dürfen ausnahmsweise für Patientinnen und Patienten, die
-von Gesundheitsfachpersonen im Sinne des Gesundheitsgesetzes begleitet
-werden, öffnen.
+…
 4
-Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist verboten.
+Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist erlaubt.
+
+6
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Art. 4
 Einrichtungen des Gesundheitswesens
 1
@@ -233,13 +246,6 @@ Familienergänzende Tagesbetreuungseinrichtungen
 1
 Die familienergänzenden Tagesbetreuungseinrichtungen bleiben geöffnet,
 wenn ein Schutzkonzept eingehalten wird.
-
-6
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
 Art. 6
 
 Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
@@ -258,6 +264,13 @@ Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose ei
 4
 Reisen ins Ausland mit Ausnahme von individuellen Auslandreisen zum
 Schüleraustausch sind bis zum Ende des Schuljahres 2020/21 verboten. Individuelle Berufspraktika im Ausland können weiterhin durchgeführt werde.
+
+7
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Art. 7
 
 Bildungsbereich – Obligatorische Schule und Mittelschulunterricht (S2 und Berufsbildung, einschliesslich überbetrieblicher
@@ -275,18 +288,10 @@ sind bis 31. März 2021 verboten.
 4
 Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden
 auf der Website des Sportamtes veröffentlicht.
-
-7
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+5
 Bei den von den Gemeinden organisierten Schülertransporten ist das Tragen
 einer Gesichtsmaske für Schülerinnen und Schüler ab 12 Jahren obligatorisch. Den Umständen entsprechend können die Gemeinden das Tragen einer
 Gesichtsmaske für jüngere Schülerinnen und Schüler obligatorisch erklären.
-5
-
 Art. 8
 Bildungsbereich – Tertiärstufe
 1
@@ -310,7 +315,13 @@ Ausgenommen davon sind bestimmte besondere Unterrichtssituationen
 (z. B. an der Hochschule für Gesundheit oder Labor- und Werkstattarbeiten),
 für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule
 bereitgestellt werden.
-3
+
+8
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Dem Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) werden Gesichtsmasken kostenlos zur Verfügung gestellt.
 4
 Die betreffenden Direktionen und das Amt für Berufsbildung sind dafür
@@ -319,18 +330,14 @@ und gegebenenfalls alles andere Schutzmaterial für das Personal und für die
 besonderen Unterrichtssituationen nach Absatz 2 zu bestellen. Reicht der
 Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit
 gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
+3
+
 Art. 11
 Andere Bildungsgänge und Kurse
 1
 Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen ab 12 Jahren verboten, auch im Freizeitbereich.
 Fernunterricht ist möglich.
-
-8
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+2
 Wenn der Fernunterricht nicht möglich ist und die Unterrichtsaktivitäten
 notwendiger Bestandteil eines zertifizierenden Bildungsgangs sind und als
 grundlegend erachtet werden (Sicherheit und Hilfeleistungen, Gesundheit,
@@ -341,15 +348,13 @@ Privat- und Einzellektionen sind weiterhin erlaubt.
 4
 In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage
 des Bundes können Ausnahmen bewilligt werden.
-2
-
 Art. 12
 Massnahmen in den Bereichen sportliche Aktivitäten und Tanz
 1
-Personen unter 12 Jahren können ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben. Die Aktivität darf jedoch
+Personen unter 16 Jahren dürfen ohne Einschränkung und ohne Gesichtsmaske tanzen und alle übrigen Sportarten ausüben. Die Aktivität darf jedoch
 nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
 2
-Für Personen ab 12 Jahren sind Tanzen und Sportarten mit Körperkontakt
+Für Personen ab 16 Jahren sind Tanzen und Sportarten mit Körperkontakt
 (z. B. Fussball, Hockey, Basketball, Kampfsport, Tanzsport) verboten. Bei
 diesen Sportarten sind individuelle Trainings ohne Körperkontakt erlaubt und
 Technikübungen in Gruppen ohne Körperkontakt sind unter Einhaltung der
@@ -357,9 +362,18 @@ Absätze 3–5 dieses Artikels gestattet.
 3
 Sporttrainings ohne Körperkontakt, mit Ausnahme von Wettkämpfen, sind
 unter folgenden Bedingungen erlaubt:
-a) die Teilnehmenden sind in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen
+a) die Teilnehmenden sind in Gruppen von höchstens 5 Personen, einschliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen
 verteilt, und
-b) die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich
+
+9
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
+b)
+
+die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich
 an den Raum von 15 m² pro Person und tragen eine Gesichtsmaske.
 4
 Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die
@@ -374,13 +388,7 @@ als Einzelpersonen, in Gruppen bis zu 15 Personen oder als beständige
 Wettkampfteams trainieren;
 b) Teams, die einer Liga mit überwiegend professionellem Spielbetrieb
 angehören.
-
-9
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+6
 Die Absätze 3–5 gelten nicht für den Bewegungs- und Sportunterricht im
 schulischen Bereich; Artikel 6 Abs. 1 zum Tragen einer Gesichtsmaske und
 die Bestimmungen für Sportarten mit Körperkontakt bleiben vorbehalten. Ein
@@ -389,28 +397,33 @@ Schutzkonzept ist obligatorisch.
 Privat- und Einzellektionen sind weiterhin erlaubt.
 8
 Einzelsportaktivitäten im Freien sind erlaubt.
-6
-
 Art. 13
 
 Massnahmen bei Aktivitäten im Kulturbereich (Musik, Gesang
 und Theater)
 1
-Personen unter 12 Jahren können alle kulturellen Aktivitäten ausser Singen
+Personen unter 16 Jahren können alle kulturellen Aktivitäten ausser Singen
 ohne Einschränkung und ohne Gesichtsmaske ausüben. Die Aktivität darf jedoch nur in Gruppen von höchstens 10 Personen, einschliesslich Betreuungspersonen, stattfinden.
 2
 Im Kulturbereich sind folgende Aktivitäten zulässig, einschliesslich der
 Nutzung der hierfür notwendigen Einrichtungen und Betriebe:
 a) im nichtprofessionellen Bereich:
 1.
-Proben von Einzelpersonen ab 12 Jahren;
+Proben von Einzelpersonen ab 16 Jahren;
 2.
-Proben in Gruppen bis zu 10 Personen ab 12 Jahren, wenn eine
-Gesichtsmaske getragen und der Abstand zwischen den Personen
+Proben in Gruppen bis zu 5 Personen ab 16 Jahren, wenn eine Gesichtsmaske getragen und der Abstand zwischen den Personen
 eingehalten wird; auf das Tragen einer Gesichtsmaske kann in
 grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
 b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern
-oder Ensembles und alle Konzerte und Aufführungen.
+oder Ensembles sowie Konzerte und Aufführungen ohne Publikum.
+
+10
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
+Im nichtprofessionellen Bereich sind Vorstellungen und Aufführungen verboten.
 3
 Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für
 professionelle Künstlerinnen und Künstler zulässig und nur, wenn spezifische
@@ -419,6 +432,8 @@ Schutzmassnahmen umgesetzt werden.
 Privat- und Einzellektionen sind weiterhin erlaubt.
 5
 In den Primarklassen der 1H bis 8H ist Singen erlaubt.
+2a
+
 Art. 13a Abweichungen
 1
 Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage
@@ -426,12 +441,6 @@ des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans u
 2
 Wenn es überwiegende Interessen erfordern, kann die Sicherheits- und Justizdirektion nach Stellungnahme des Büros des kantonalen Führungsorgans
 und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser Verordnung genehmigen.
-10
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
 Art. 14
 Geltungsdauer
 1
@@ -471,6 +480,25 @@ Beschluss
 04.12.2020
 14.12.2020
 14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 
 Berührtes Element
 Erlass
@@ -494,6 +522,25 @@ Art. 13 Abs. 5
 Art. 13a Abs. 1
 Art. 13a Abs. 2
 Art. 14 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1a
+Art. 2 Abs. 2, c)
+Art. 3b Abs. 1, j)
+Art. 3b Abs. 1, k1)
+Art. 3b Abs. 1, n)
+Art. 3b Abs. 1, o)
+Art. 3b Abs. 1, p)
+Art. 3b Abs. 2
+Art. 3b Abs. 3
+Art. 3b Abs. 4
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3, a)
+Art. 13 Abs. 1
+Art. 13 Abs. 2, a), 1.
+Art. 13 Abs. 2, a), 2.
+Art. 13 Abs. 2, b)
+Art. 13 Abs. 2a
 Art. 2a
 Art. 3a Abs. 2
 
@@ -519,6 +566,25 @@ eingefügt
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 eingefügt
 geändert
 
@@ -544,6 +610,25 @@ Inkrafttreten
 10.12.2020
 10.12.2020
 10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 12.12.2020
 12.12.2020
 
@@ -569,136 +654,172 @@ Quelle (ASF seit 2002)
 2020_173
 2020_173
 2020_173
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
 ROF 2020_180
 ROF 2020_180
-
-Inkrafttreten
-10.11.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
-01.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-01.12.2020
-10.12.2020
-
-Quelle (ASF seit 2002)
-2020_145
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-ROF 2020_180
-2020_173
-2020_173
-ROF 2020_180
-2020_173
-2020_160
-2020_173
-2020_173
-2020_173
-2020_173
-2020_173
-2020_160
-2020_173
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 1 Abs. 2, a)
-Art. 2 Abs. 1
-Art. 2 Abs. 2, a)
-Art. 2 Abs. 2, b)
-Art. 2 Abs. 2, c)
-Art. 2 Abs. 2, g)
-Art. 2a
-Art. 3
-Art. 3a
-Art. 3a Abs. 2
-Art. 3b
-Art. 4 Abs. 1
-Art. 4 Abs. 1
-Art. 12 Abs. 4
-Art. 13 Abs. 2, b)
-Art. 13 Abs. 4
-Art. 13 Abs. 5
-Art. 13a
-Art. 13a Abs. 1
 
 Änderungstyp
 Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
 
 Beschluss
 10.11.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-24.11.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
-24.11.2020
-04.12.2020
 
 12
+
+Inkrafttreten Quelle (ASF seit 2002)
+10.11.2020
+2020_145
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 Berührtes Element
+Art. 1 Abs. 2, a)
+Art. 2 Abs. 1
+Art. 2 Abs. 1
+Art. 2 Abs. 1a
+Art. 2 Abs. 2, a)
+Art. 2 Abs. 2, b)
+Art. 2 Abs. 2, c)
+Art. 2 Abs. 2, c)
+Art. 2 Abs. 2, g)
+Art. 2a
+Art. 3
+Art. 3a
+Art. 3a Abs. 2
+Art. 3b
+Art. 3b Abs. 1, j)
+Art. 3b Abs. 1, k1)
+Art. 3b Abs. 1, n)
+Art. 3b Abs. 1, o)
+Art. 3b Abs. 1, p)
+Art. 3b Abs. 2
+Art. 3b Abs. 3
+Art. 3b Abs. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1
+Art. 12 Abs. 1
+Art. 12 Abs. 2
+Art. 12 Abs. 3, a)
+Art. 12 Abs. 4
+Art. 13 Abs. 1
+Art. 13 Abs. 2, a), 1.
+Art. 13 Abs. 2, a), 2.
+Art. 13 Abs. 2, b)
+Art. 13 Abs. 2, b)
+Art. 13 Abs. 2a
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 13a
+Art. 13a Abs. 1
 Art. 13a Abs. 2
 Art. 14 Abs. 1
 Art. 14 Abs. 1
 
 Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 
 Beschluss
+04.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+24.11.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+04.12.2020
+24.11.2020
+04.12.2020
 04.12.2020
 24.11.2020
 04.12.2020
@@ -707,10 +828,86 @@ Beschluss
 
 Inkrafttreten
 10.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+18.12.2020
+10.12.2020
+12.12.2020
+10.12.2020
+10.12.2020
+12.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+01.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+10.12.2020
+01.12.2020
+10.12.2020
+10.12.2020
 01.12.2020
 10.12.2020
 
 Quelle (ASF seit 2002)
+2020_173
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
+2020_173
+2020_180
+2020_173
+ROF 2020_180
+2020_173
+2020_173
+ROF 2020_180
+2020_173
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_180
+2020_160
+2020_173
+2020_180
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_180
+2020_173
+2020_180
+2020_180
+2020_173
+2020_173
+2020_160
+2020_173
 2020_173
 2020_160
 2020_173
