@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-12"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6675/show_as_json"
+version: "2020-12-18"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6676/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 12.12.2020)
+du 10.11.2020 (version entrée en vigueur le 18.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -54,13 +54,15 @@ Arrête:
 
 ###### Art. 2 Rassemblements et manifestations
 
-<sup>1</sup> Les rassemblements et manifestations, publics ou privés, de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les parcs, sont interdits, y compris lorsqu'ils revêtent un caractère commercial.
+<sup>1</sup> Les rassemblements publics ou privés de plus de 10 personnes (enfants compris) dans l'espace privé et dans l'espace public, notamment sur les places, places de jeux, promenades, trottoirs et sentiers ainsi que dans les parcs, sont interdits, y compris lorsqu'ils revêtent un caractère commercial.
+
+<sup>1a</sup> Les manifestations publiques sont interdites.
 
 <sup>2</sup> Ces interdictions ne s'appliquent pas aux manifestations suivantes:
 
 - a) les cérémonies civiles ou religieuses de mariage et de baptême jusqu'à 10 participants et participantes, en sus des officiants;
 - b) les célébrations religieuses, en fonction de l'espace et moyennant le respect d'un espace de 4 m² par personne, jusqu'à 50 personnes, en sus des personnes rattachées à l'office religieux;
-- c) les enterrements accessibles au public, jusqu'à 50 personnes et moyennant le respect d'un espace de 4 m² par personne, en sus des personnes rattachées à l'office religieux ou au service des pompes funèbres;
+- c) les enterrements dans le cercle familial et dans le cercle amical restreint;
 - d) les assemblées statutaires de corporations de droit public ne pouvant être reportées ou ne pouvant être tenues à distance, sur autorisation du préfet;
 - e) les séances du Grand Conseil et de ses commissions ainsi que les séances des conseils communaux et généraux, assemblées communales et de leurs commissions, des conseils paroissiaux et synodaux, assemblées paroissiales ou synodales et de leurs commissions;
 - f) les séances officielles et assemblées qui ne peuvent être reportées, organisées en visioconférence ou par voie de circulation, telles que des partis politiques, associations, fondations et groupements, en vue de la détermination d'une prise de position en cas de votation ou de la présentation d'une liste de candidatures pour une élection, jusqu'à 30 participants et participantes;
@@ -122,13 +124,17 @@ Arrête:
 - g) les bibliothèques et les ludothèques;
 - h) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
 - i) les services à emporter et de livraison;
-- j) les musées et les galeries d'art, moyennant le respect d'un espace de 10 m² par personne.
+- j) les musées, les galeries d'art et les attractions touristiques, moyennant le respect d'un espace de 10 m² par personne;
+- k1) les patinoires couvertes et en plein air, sous réserve des règles de l'article 12 relatives à la pratique du sport et à l'interdiction des sports de contact;
+- n) les casinos, moyennant le respect d'un espace de 10 m² par personne;
+- o) les établissements et installations de divertissement et de loisirs, moyennant le respect d'un espace de 4 m² par personne assise, de 10 m² par personne en déplacement et de 15 m² par personne qui fait un effort physique;
+- p) les fitness, moyennant le respect d'un espace de 15 m² par personne; les douches et les vestiaires sont fermés.
 
-<sup>2</sup> Les autres établissements et installations accessibles au public sont fermés, en particulier les installations et établissements de divertissement et de loisirs, clubs et espaces de bien-être, piscines, bains thermaux, fitness et wellness.
+<sup>2</sup> Les autres établissements et installations accessibles au public sont fermés, en particulier les théâtres et les cinémas, sous réserve de l'article 13 al. 2, les piscines, les bains thermaux et wellness, sauf pour la clientèle des hôtels donnant accès aux bains thermaux.
 
-<sup>3</sup> L'ouverture exceptionnelle d'un fitness pour l'accueil de patients et patientes accompagnés d'un ou d'une thérapeute professionnel‑le de la santé au sens de la loi sur la santé est admise.
+<sup>3</sup> …
 
-<sup>4</sup> L'exercice de la prostitution et d'activités assimilées est interdit.
+<sup>4</sup> L'exercice de la prostitution et d'activités assimilées est autorisé.
 
 ###### Art. 4 Etablissements de soins
 
@@ -190,13 +196,13 @@ Arrête:
 
 ###### Art. 12 Mesures relatives aux activités sportives et de danse
 
-<sup>1</sup> Les personnes de moins de 12 ans peuvent pratiquer la danse et tous les types d'activités sportives, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, incluant le personnel encadrant.
+<sup>1</sup> Les personnes de moins de 16 ans peuvent pratiquer la danse et tous les types d'activités sportives, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, incluant le personnel encadrant.
 
-<sup>2</sup> Pour les personnes de plus de 12 ans, les activités sportives et de danse impliquant un contact physique (p. ex. football, hockey, basketball, sports de combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés dans le respect des alinéas 3 à 5 du présent article.
+<sup>2</sup> Pour les personnes de plus de 16 ans, les activités sportives et de danse impliquant un contact physique (p. ex. football, hockey, basketball, sports de combat, danse sportive) sont interdites. Pour ces disciplines, les entraînements individuels sans contact physique sont autorisés et les exercices techniques en groupe sans contact physique sont autorisés dans le respect des alinéas 3 à 5 du présent article.
 
 <sup>3</sup> Les activités sportives d'entraînement sans contact physique, à l'exclusion des compétitions, sont autorisées aux conditions suivantes:
 
-- a) les participants et participantes sont répartis au sein d'infrastructures sportives séparées en groupes d'au maximum 10 personnes incluant le personnel encadrant, et
+- a) les participants et participantes sont répartis au sein d'infrastructures sportives séparées en groupes d'au maximum 5 personnes incluant le personnel encadrant, et
 - b) les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
 
 <sup>4</sup> Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur ou dans de grands locaux aérés (p. ex. halles de tennis). Sont réservés les plans de protection relatifs aux domaines skiables et aux sports de neige.
@@ -214,14 +220,16 @@ Arrête:
 
 ###### Art. 13 Mesures relatives aux activités dans le domaine de la culture (musique, chant et théâtre)
 
-<sup>1</sup> Les personnes de moins de 12 ans peuvent pratiquer toutes les activités culturelles, sauf le chant, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, y compris le personnel encadrant.
+<sup>1</sup> Les personnes de moins de 16 ans peuvent pratiquer toutes les activités culturelles, sauf le chant, sans aucune restriction et sans port du masque facial. L'activité doit toutefois se dérouler par groupes d'au maximum 10 personnes, y compris le personnel encadrant.
 
 <sup>2</sup> Dans le domaine de la culture, les activités suivantes, y compris l'utilisation des installations et établissements nécessaires à cette fin, sont autorisées:
 
 - a) dans le domaine non professionnel:
-  -  les répétitions effectuées à titre individuel après 12 ans;
-  -  les répétitions en groupe d'au maximum 10 personnes de plus de 12 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au masque facial dans de grands locaux, à condition que des règles supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
-- b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles ainsi que les concerts et représentations.
+  -  les répétitions effectuées à titre individuel après 16 ans;
+  -  les répétitions en groupe d'au maximum 5 personnes de plus de 16 ans si les personnes concernées portent un masque facial et respectent la distance interpersonnelle; elles peuvent renoncer au masque facial dans de grands locaux, à condition que des règles supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
+- b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles ainsi que les concerts et représentations sans public.
+
+<sup>2a</sup> Les représentations et spectacles sont interdits dans le domaine non professionnel.
 
 <sup>3</sup> Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des mesures de protection spécifiques sont mises en place.
 
@@ -268,6 +276,25 @@ Arrête:
 | 04.12.2020 | Art. 13a al. 1 | modifié | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13a al. 2 | introduit | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 14 al. 1 | modifié | 10.12.2020 | 2020_173 |
+| 14.12.2020 | Art. 2 al. 1 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 2 al. 1a | introduit | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 2 al. 2, c) | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, j) | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, k1) | introduit | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, n) | introduit | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, o) | introduit | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, p) | introduit | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 2 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 3 | abrogé | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 4 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 al. 1 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 al. 2 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 12 al. 3, a) | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 al. 1 | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 al. 2, a), 1. | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 al. 2, a), 2. | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 al. 2, b) | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 13 al. 2a | introduit | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2a | introduit | 12.12.2020 | ROF 2020_180 |
 | 14.12.2020 | Art. 3a al. 2 | modifié | 12.12.2020 | ROF 2020_180 |
 
@@ -278,19 +305,38 @@ Arrête:
 | Acte | acte de base | 10.11.2020 | 10.11.2020 | 2020_145 |
 | Art. 1 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 2 al. 1a | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, c) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, c) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 2, g) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2a | introduit | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3 | abrogé | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a al. 2 | modifié | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3b al. 1, j) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, k1) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, n) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, o) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, p) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 2 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 3 | abrogé | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 4 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 4 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 12 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 12 al. 2 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 12 al. 3, a) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 12 al. 4 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 al. 2, a), 1. | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 al. 2, a), 2. | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 13 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 13 al. 2, b) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 13 al. 2a | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 13 al. 4 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13 al. 5 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 13a | introduit | 24.11.2020 | 01.12.2020 | 2020_160 |
