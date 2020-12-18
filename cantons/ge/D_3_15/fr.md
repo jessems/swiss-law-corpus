@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 15"
 title: "Loi sur l’imposition des personnes morales"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190374/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31293"
 format: "pdf"
 ---
@@ -39,14 +39,15 @@ Section 2 Conditions d’assujettissement
 Art. 2 (12) Rattachement personnel
 Les personnes morales sont assujetties à l’impôt à raison de leur rattachement personnel lorsqu’elles ont leur siège ou leur administration effective dans le canton.
 Art. 3 Rattachement économique
-1 Les personnes morales qui n’ont ni leur siège, ni leur administration effective dans le canton sont assujetties à l’impôt à raison de leur rattachement économique, lorsque :
+1 Les personnes morales qui n’ont ni leur siège ni leur administration effective dans le canton sont assujetties à l’impôt à raison de leur rattachement économique, lorsque : (15)
 a) elles sont associées à une entreprise établie dans le canton;
 b) elles exploitent un établissement stable dans le canton;
 c) elles sont propriétaires d’un immeuble sis dans le canton ou qu’elles ont sur un tel immeuble des droits de jouissance réels ou des droits personnels assimilables
-économiquement à des droits de jouissance réels.
+économiquement à des droits de jouissance réels;
+d) elles font le commerce d’immeubles sis dans le canton. (15)
 2 Les personnes morales qui ont leur siège ou leur administration effective à l’étranger sont assujetties à l’impôt, lorsque :
 a) elles sont titulaires ou usufruitières de créances garanties par un gage immobilier ou un nantissement de titres hypothécaires grevant un immeuble sis dans le canton;
-b) elles font le commerce d’immeubles sis dans le canton ou servent d’intermédiaires dans des opérations immobilières.
+b) elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton. (15)
 3 On entend par établissement stable toute installation fixe dans laquelle s’exerce tout ou partie de l’activité de l’entreprise. Sont notamment considérés comme établissements stables
 les sièges de direction, succursales, usines, ateliers, comptoirs de vente, représentations permanentes, mines et autres lieux d’exploitation de ressources naturelles, ainsi que les
 chantiers de construction ou de montage d’une durée d’au moins 12 mois.
@@ -90,8 +91,8 @@ fortune nette de la personne morale; elles sont libérées de toute responsabili
 2 Sont solidairement responsables des impôts dus par une personne morale assujettie à l’impôt en raison d’un rattachement économique, jusqu’à concurrence du produit net réalisé, les
 personnes chargées :
 a) de la liquidation d’une entreprise ou d’un établissement stable dans le canton;
-b) de l’aliénation ou de la réalisation d’un immeuble sis dans le canton ou de créances garanties par un tel immeuble.
 
+b) de l’aliénation ou de la réalisation d’un immeuble sis dans le canton ou de créances garanties par un tel immeuble.
 3 Lorsqu’une personne morale qui n’a ni son siège ni son administration effective en Suisse sert d’intermédiaire dans une opération portant sur un immeuble sis dans le canton, les
 acheteurs et vendeurs de l’immeuble sont solidairement responsables, jusqu’à concurrence de 3,5% du prix d’achat, des impôts dus par cette personne morale en raison de son activité
 d’intermédiaire.
@@ -175,8 +176,8 @@ f) les droits étrangers correspondant aux droits visés aux lettres a à e.
 Art. 12B(14) Brevets et droits comparables : imposition
 1 Si le contribuable en fait la demande, le bénéfice net provenant de brevets et de droits comparables est pris en compte dans le calcul du bénéfice net imposable en proportion des
 dépenses de recherche et de développement éligibles par rapport aux dépenses totales de recherche et de développement par brevet ou droit comparable (quotient Nexus) avec une
-réduction de 10%.
 
+réduction de 10%.
 2 Le bénéfice net provenant de brevets et de droits comparables qui sont inclus dans les produits est déterminé en soustrayant du bénéfice net de chacun de ces produits 6% des coûts
 attribués à ces produits ainsi que la rémunération de la marque.
 3 Lorsque le bénéfice net provenant de brevets et de droits comparables est imposé pour la première fois de façon réduite, les dépenses de recherche et de développement qui ont
@@ -193,7 +194,7 @@ buts de service public ou d’utilité publique, jusqu’à concurrence de 20% d
 d) les rabais, escomptes, bonifications et ristournes accordés sur la contre-valeur de livraisons et de prestations ainsi que les parts de bénéfice des compagnies d’assurances
 destinées à être réparties entre les assurés;
 e) (12)
-f) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (11)
+f) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (15)
 2 Les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers, ne font pas partie des charges justifiées par l’usage commercial. (12)
 Art. 13A(14) Déduction supplémentaire des dépenses de recherche et de développement
 1 Sur demande, le département chargé des finances autorise la déduction des dépenses de recherche et de développement que le contribuable a engagées en Suisse, directement ou
@@ -257,8 +258,8 @@ ou du capital social d’une autre société, ou d’une participation de 10% au
 2 Sont considérés comme le début de l’assujettissement le transfert de valeurs patrimoniales, d’exploitations, de parties distinctes d’exploitation ou de fonctions de l’étranger à une
 entreprise ou un établissement stable situé en Suisse, la fin d’une exonération prévue à l’article 9, alinéa 1, ainsi que le transfert en Suisse du siège ou du lieu de l’administration
 effective.
-3 Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à l’amortissement des valeurs patrimoniales concernées.
 
+3 Les réserves latentes déclarées doivent être amorties annuellement au taux appliqué sur le plan fiscal à l’amortissement des valeurs patrimoniales concernées.
 4 La plus-value créée par le contribuable lui-même qui est déclarée doit être amortie dans un délai de 10 ans.
 Art. 16D(14) Imposition des réserves latentes à la fin de l’assujettissement
 1 Lorsque l’assujettissement prend fin, les réserves latentes qui n’ont pas été imposées et qui existent alors, y compris la plus-value créée par le contribuable lui-même, sont imposées.
@@ -331,8 +332,8 @@ d’apports de capital au sens de l’article 22, alinéas 3 à 7, de la loi sur
 et les réserves latentes constituées au moyen de bénéfices imposés. (14)
 2 Est imposable au moins le capital-actions et le capital-participation.
 Art. 29(14)
-Art. 30(1) Capital propre dissimulé
 
+Art. 30(1) Capital propre dissimulé
 Le capital propre imposable de sociétés de capitaux et des sociétés coopératives est augmenté de la part de leurs fonds étrangers qui est économiquement assimilable au capital
 propre.
 Art. 31 Sociétés de capitaux et coopératives en liquidation
@@ -474,8 +475,8 @@ Art. 42 Liquidation de sociétés immobilières
 1 L’impôt sur le bénéfice en capital réalisé lors du transfert d’un immeuble à l’actionnaire par une société immobilière fondée avant le 1 er janvier 1995 est réduit de 75% si la société est
 dissoute.
 2 L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par la réserve sur l’immeuble et les réserves ouvertes comptabilisées au 31 décembre 1999 est réduit dans la
-même proportion. L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
 
+même proportion. L’impôt dû par l’actionnaire sur l’excédent de liquidation constitué par les bénéfices d’exploitation non distribués des exercices 2000 à 2003 n’est pas réduit.(4)
 3 La liquidation et le dépôt de la réquisition de radiation de la société immobilière doivent intervenir au plus tard le 31 décembre 2003. (4)
 4 La valeur de transfert de l'immeuble est déclarée par la société sur la formule établie par le département. Le département peut, dans les 60 jours, déterminer une autre valeur. (6)
 5 Lorsque l’actionnaire acquiert d’une société immobilière d’actionnaires-locataires, en propriété par étage et contre cession de ses droits de participation, la part de l’immeuble dont
@@ -534,6 +535,28 @@ L sur l’imposition des personnes morales
 
 01.01.1995
 
+1. n. : 7/3; n.t. : 30, 45
+2. n.t. : 20, 33
+3. n. : 9/3, ( d. : 10/2 >> 10/3) 10/2
+4. n. : 42/5; n.t. : 42/2-3
+5. n. : 21/5-6, 45A;
+n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c;
+a. : 21/3a
+6. n.t. : 42/4
+7. n.t. : 13/c
+8. n.t. : 9/3, 10/2
+9. n.t. : 17, 21/1, 21/5b, 21/6
+10. n. : 36A
+11. n. : 13/f
+12. n. : 9/1i, 9/1j, 12/2, 12/3, 13/2, 16A, 16B, 17/3, 17/4, 19/3;
+n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h, 13/1c, 14, 16, 18 (note), 18/3, 37/3;
+Remplacement de « fonds de placement » par « placements collectifs de capitaux » : 25 (note), 25, 32 (note), 32/1, 32/2, 36 (note), 36 phr. 1;
+a. : 12/1c, 13/1e, 15
+13. n.t. : rectification selon 7C/1, B 2 05 (9/3)
+14. n. : 12A, 12B, 13A, 13B, 16C, 16D, 45B;
+n.t. : 16/3, 20, 25, 28/1, 33, 34, 36A;
+a. : 22, 23, 24, 29, 35, 38/3
+
 10.11.1995
 18.12.1998
 11.06.1999
@@ -568,25 +591,10 @@ L sur l’imposition des personnes morales
 04.09.2018
 01.01.2020
 
+15. n. : 3/1d; n.t. : 3/1 phr. 1, 3/2b, 13/1f
+
+30.10.2020
+
+19.12.2020
+
 Modifications :
-1. n. : 7/3; n.t. : 30, 45
-2. n.t. : 20, 33
-3. n. : 9/3, ( d. : 10/2 >> 10/3) 10/2
-4. n. : 42/5; n.t. : 42/2-3
-5. n. : 21/5-6, 45A;
-n.t. : 21/2, 21/3c, 23/1 phr. 1, 23/1c;
-a. : 21/3a
-6. n.t. : 42/4
-7. n.t. : 13/c
-8. n.t. : 9/3, 10/2
-9. n.t. : 17, 21/1, 21/5b, 21/6
-10. n. : 36A
-11. n. : 13/f
-12. n. : 9/1i, 9/1j, 12/2, 12/3, 13/2, 16A, 16B, 17/3, 17/4, 19/3;
-n.t. : 1/3, 2, 4/5, 6/3, 7, 8/1, 9/1f, 9/1h, 9/2, 9/3, 12/1 phr. 1, 12/1d, 12/1h, 13/1c, 14, 16, 18 (note), 18/3, 37/3;
-Remplacement de « fonds de placement » par « placements collectifs de capitaux » : 25 (note), 25, 32 (note), 32/1, 32/2, 36 (note), 36 phr. 1;
-a. : 12/1c, 13/1e, 15
-13. n.t. : rectification selon 7C/1, B 2 05 (9/3)
-14. n. : 12A, 12B, 13A, 13B, 16C, 16D, 45B;
-n.t. : 16/3, 20, 25, 28/1, 33, 34, 36A;
-a. : 22, 23, 24, 29, 35, 38/3
