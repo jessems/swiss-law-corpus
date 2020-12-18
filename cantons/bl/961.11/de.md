@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-17"
-source: "https://www.lexfind.ch/tolv/191964/de"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Massnahmen zur Bekämpfung der Covid-19Epidemie (Covid-19 Vo BL)
-Vom 10. November 2020 (Stand 17. November 2020)
+Vom 10. November 2020 (Stand 19. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf Art. 40 und Art. 75 des Bundesgesetzes über die Bekämpfung
@@ -61,9 +61,9 @@ SR 818.101.26
 
 GS 2020.085
 
-2
-
 961.11
+
+2
 
 § 3
 Maskenpflicht in Bildungseinrichtungen
@@ -102,16 +102,20 @@ Die Massnahmen ergänzen die allgemein geltenden Hygiene- und Abstandsregeln.
 4
 Die Bildungs-, Kultur- und Sportdirektion legt weiterführende Eckwerte für die
 Schutzkonzepte der Einrichtungen der Kinderbetreuung fest.
-§ 5
-Öffnungszeiten von Verkaufsgeschäften
+§ 5*
+
+…
+
+§ 6*
+
+…
+
+§ 6a *
+Besondere Bestimmungen im Gesundheitsbereich
 1
-Zwischen 23.00 Uhr und 05.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft
-werden können, geschlossen bleiben. *
-§ 6
-Besondere Bestimmung für den Sportbereich
-1
-Die in Art. 6e Covid-19-Verordnung besondere Lage 1) festgelegte Altersgrenze von 16 Jahren wird auf 12 Jahre gesenkt.
-1) SR 818.101.26
+In Spitälern gilt ein generelles Besuchsverbot.
+2
+Über Ausnahmen entscheidet das Spital.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -125,9 +129,9 @@ GS 2020.085
 Strafbestimmung
 1
 Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-Art. 83 Abs. 1 Bst. j Epidemiengesetz2) mit Busse bestraft
+Art. 83 Abs. 1 Bst. j Epidemiengesetz1) mit Busse bestraft
 
-2) SR 818.101
+1) SR 818.101
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -168,6 +172,36 @@ geändert
 
 GS 2020.089
 
+18.12.2020
+
+19.12.2020
+
+§5
+
+aufgehoben
+
+GS 2020.121
+
+18.12.2020
+
+19.12.2020
+
+§6
+
+aufgehoben
+
+GS 2020.121
+
+18.12.2020
+
+19.12.2020
+
+§ 6a
+
+eingefügt
+
+GS 2020.121
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2020.085
@@ -197,6 +231,16 @@ Erstfassung
 
 GS 2020.085
 
+§5
+
+18.12.2020
+
+19.12.2020
+
+aufgehoben
+
+GS 2020.121
+
 § 5 Abs. 1
 
 17.11.2020
@@ -206,6 +250,26 @@ GS 2020.085
 geändert
 
 GS 2020.089
+
+§6
+
+18.12.2020
+
+19.12.2020
+
+aufgehoben
+
+GS 2020.121
+
+§ 6a
+
+18.12.2020
+
+19.12.2020
+
+eingefügt
+
+GS 2020.121
 
 * Änderungstabellen am Schluss des Erlasses
 
