@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "159.11"
 title: "Verordnung zum Gesetz über die Videoüberwachung im öffentlichen und im öffentlich zugänglichen Raum"
 lang: "de"
-version: "2016-07-02"
-source: "https://bgs.zg.ch/api/de/texts_of_law/159.11/versions/1552/show_as_json"
+version: "2020-12-19"
+source: "https://bgs.zg.ch/api/de/texts_of_law/159.11/versions/2191/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21611"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Videoüberwachung im öffentlichen und im öf
 
 (Videoüberwachungsverordnung; VideoV)
 
-Vom 21. Juni 2016 (Stand 2. Juli 2016)
+Vom 21. Juni 2016 (Stand 19. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -59,7 +59,7 @@ beschliesst:
 <sup>2</sup> Die Ausbildung umfasst mindestens:
 
 - a) die Auswertung der Aufzeichnungen;
-- b) die Gewährleistung von Datenschutz und Datensicherheit.
+- b) \* die Gewährleistung von Datenschutz und Informationssicherheit.
 
 <sup>3</sup> Die Polizei stellt den Ausgebildeten eine Ausbildungsbestätigung aus.
 
@@ -96,12 +96,14 @@ GS 2016/022
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 21.06.2016 | 02.07.2016 | Erlass | Erstfassung | GS 2016/022 |
+| 15.12.2020 | 19.12.2020 | § 4 Abs. 2, b) | geändert | GS 2020/089 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.06.2016 | 02.07.2016 | Erstfassung | GS 2016/022 |
+| § 4 Abs. 2, b) | 15.12.2020 | 19.12.2020 | geändert | GS 2020/089 |
 
 [^1]: BGS 111.1
 [^2]: BGS 159.1
