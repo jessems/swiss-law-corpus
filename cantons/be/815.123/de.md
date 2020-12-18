@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192264/de"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19-Epidemie (Covid-19 V)
-vom 04.11.2020 (Stand 12.12.2020)
+vom 04.11.2020 (Stand 19.12.2020)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 31 Absatz 1 und Artikel 40 Absatz 1 und Absatz 2 des Bundesgesetzes vom 28. September 2012 über die Bekämpfung übertragbarer
@@ -102,9 +102,19 @@ Art. 6 *
 
 …
 
+Art. 6a *
+Politische und zivilgesellschaftliche Kundgebungen
+1
+In Abweichung von Artikel 6c Absatz 2 der Covid-19-Verordnung besondere
+Lage sind politische und zivilgesellschaftliche Kundgebungen von mehr als 15
+Personen verboten.
 Art. 7 *
 
 …
+
+3
+
+815.123
 
 Art. 8
 Märkte
@@ -112,9 +122,52 @@ Märkte
 An Märkten dürfen keine Speisen und Getränke zur Konsumation vor Ort
 angeboten werden.
 
-3
+2.2a Kantonale und kommunale Volksbegehren *
+Art. 8a *
+Verbot von Unterschriftensammlungen
+1
+Das Sammeln von Unterschriften und das Zurverfügungstellen von Unterschriftenlisten für kantonale Volksbegehren sind verboten.
+Art. 8b *
+Stillstand der Fristen
+1
+Die Fristen zur Einreichung von Unterschriftenbogen für eine Volksinitiative
+nach Artikel 146 Absatz 2 und 147 Absatz 1 des Gesetzes vom 5. Juni 2012
+über die politischen Rechte (PRG)1) stehen still.
+2
+
+Die Fristen zur Einreichung von Unterschriftenbogen für ein Referendum oder
+einen Volksvorschlag nach Artikel 128 Absatz 1 PRG stehen still, wenn der
+Staatskanzlei spätestens zehn Tage nach Veröffentlichung der entsprechenden
+Referendumsvorlagen im Amtsblatt die Sammlung von Unterschriften angezeigt wird.
+Art. 8c *
+Stimmrechtsbescheinigungen
+1
+Die stimmregisterführenden Stellen der Gemeinden nehmen während des
+Stillstands der Fristen keine Unterschriftenbogen entgegen.
+2
+
+Sie sorgen für eine sichere Aufbewahrung von bereits eingereichten Unterschriftenbogen.
+Art. 8d *
+Volksbegehren in den Gemeinden
+1
+Die Artikel 8a bis 8c gelten sinngemäss für
+a
+b
+
+1)
+2)
+
+fakultative Volksabstimmungen nach Artikel 14 des Gemeindegesetzes
+vom 16. März 1998 (GG)2) und Initiativen nach Artikel 15 bis 19 GG,
+Regionalkonferenzen bezüglich der Volksreferenden nach Artikel 150 GG
+und Volksinitiativen nach Artikel 151 GG.
+
+BSG 141.1
+BSG 170.11
 
 815.123
+
+4
 
 2.3 Bildungseinrichtungen
 Art. 9
@@ -160,9 +213,9 @@ Im Unterricht im Bereich Künste bzw. Kultur auf der Sekundarstufe I und II
 dürfen Proben stattfinden, wenn eine Gesichtsmaske getragen und der erforderliche Abstand eingehalten wird; auf das Tragen einer Gesichtsmaske kann
 verzichtet werden in grossen Räumlichkeiten, wenn zusätzliche Abstandsvorgaben gelten.
 
-815.123
+5
 
-4
+815.123
 
 2.4 … *
 Art. 13 *
@@ -195,9 +248,9 @@ l* …
 2
 …*
 
-5
-
 815.123
+
+6
 
 2.6 Boden- und Waldverbesserungsgenossenschaften *
 Art. 16a * Statutarische Versammlungen und Abstimmungsversammlungen
@@ -242,28 +295,54 @@ weiteren kantonalen Stellen und den Gemeinden.
 BSG 913.111
 BSG 170.11
 
+7
+6
+
 815.123
+…*
 
-6
+Art. 17a * Massnahmen
+1
+Die Regierungsstatthalterinnen und Regierungsstatthalter sind zuständig für
+die Anordnung von Massnahmen nach Artikel 9 Absatz 2 der Covid-19-Verordnung besondere Lage. Vorbehalten bleiben die Zuständigkeiten des Regierungsrates gemäss den Artikeln 20b und 20c.
+2
 
-6
+Die Kantonspolizei ordnet die Massnahmen nach Artikel 9 Absatz 2 der Covid-19-Verordnung besondere Lage anstelle der Regierungsstatthalterinnen
+oder des Regierungsstatthalters an, wenn die Anordnung keinen Aufschub duldet.
+3
 
-Sie sind zuständig für die Anordnung von Massnahmen nach Artikel 9 Absatz
-2 Covid-19-Verordnung besondere Lage. Vorbehalten bleiben die Zuständigkeiten des Regierungsrates gemäss den Artikeln 20b und 20c. *
+Ordnet die Kantonspolizei eine Massnahme an, erstattet sie der Regierungsstatthalterinnen oder dem Regierungsstatthalter umgehend Meldung.
+4
+
+Die Regierungsstatthalterin oder der Regierungsstatthalter verfügt innert 48
+Stunden die Genehmigung der Massnahme, ansonsten sie hinfällt.
+5
+
+Bevor die Regierungsstatthalterin oder der Regierungsstatthalter die Aufhebung der Massnahme verfügt, konsultiert sie oder er die Gesundheits-, Sozialund Integrationsdirektion zum Schutzkonzept der Betreiberin oder des Betreibers resp. der Organisatorin oder des Organisators.
 Art. 18
 Erleichterungen
 1
-Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig, über Gesuche um Erleichterungen gestützt auf Artikel 7 der Covid-19-Verordnung besondere Lage zu beschliessen.
+Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig, über Gesuche um Erleichterungen gestützt auf Artikel 7 Absatz 1 der Covid-19-Verordnung besondere Lage zu beschliessen. *
+2
+
+Der Regierungsrat beschliesst auf Antrag der Gesundheits-, Sozial- und Integrationsdirektion über die Öffnung von Einrichtungen und Betrieben sowie die
+Ausweitung der Öffnungszeiten gestützt auf Artikel 7 Absatz 2 bis Absatz 6 der
+Covid-19-Verordnung besondere Lage. *
 Art. 19
 Anordnung zusätzlicher Massnahmen
 1
 Für die Vorbereitung und Anordnung zusätzlicher Massnahmen gestützt auf
 Artikel 8 der Covid-19-Verordnung besondere Lage gelten die folgenden Zuständigkeiten:
 a
-b
 
 das Kantonsarztamt, wenn zur Eindämmung der Epidemie die Massnahmen unverzüglich angeordnet werden müssen und diese örtlich begrenzt
 sowie zeitlich befristet sind,
+
+815.123
+b
+
+8
+
 der Regierungsrat in allen übrigen Fällen, auf Antrag der Gesundheits-,
 Sozial- und Integrationsdirektion.
 
@@ -287,10 +366,6 @@ Der Regierungsrat ist zuständig, alle Spitäler und Kliniken zu verpflichten,
 oder auf Abruf bereitzuhalten, und
 2. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
 
-7
-
-815.123
-
 Art. 20a * Bewilligung für Betreiber von Skigebieten
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist zuständig für
@@ -304,6 +379,11 @@ Art. 20b * Epidemiologische Lage
 Die Gesundheits-, Sozial- und Integrationsdirektion ist zuständig für die laufende Einschätzung der epidemiologischen Lage im Sinne von Artikel 8 Absatz
 1 Buchstabe a der Covid-19-Verordnung besondere Lage. Sie steuert und
 kommuniziert das Ergebnis ihrer Einschätzung mit einem Ampelsystem.
+
+9
+
+815.123
+
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter ist an die Beurteilung der aktuellen epidemiologischen Lage, der Kapazitäten für das ContactTracing und in der Gesundheitsversorgung sowie der Testkapazitäten durch die
@@ -323,10 +403,6 @@ Schutzkonzept trotz Mahnung nicht eingehalten, erstattet sie oder er der Direkti
 Der Regierungsrat entscheidet auf Antrag der Direktion für Inneres und Justiz
 über den Widerruf der Bewilligung wegen Nichteinhaltung des Schutzkonzepts
 (Art. 5c Abs. 5 Bst. a der Covid-19-Verordnung besondere Lage).
-
-815.123
-
-8
 
 3.2 Gemeinden
 Art. 21
@@ -353,6 +429,11 @@ nichts anderes vorsieht. *
 
 Die Gemeinden sprechen ihre Kontrolltätigkeit mit der Kantonspolizei und den
 weiteren Kontrollbehörden ab.
+
+815.123
+
+10
+
 Art. 23
 Kontrolltätigkeit
 1
@@ -375,11 +456,6 @@ Kontrollen und allfällige Beanstandungen.
 
 Die Kantonspolizei leitet der Geschäftsstelle der Regierungsstatthalterämter
 die Meldungen der Gemeinden weiter und meldet dieser die von ihr durchgeführten Kontrollen und allfällige Beanstandungen.
-
-9
-
-815.123
-
 3
 
 Die Geschäftsstelle der Regierungsstatthalterämter zieht diese Berichte zusammen und informiert die Gemeinden, die Kantonspolizei sowie die Gesundheits-, Sozial- und Integrationsdirektion über die Erkenntnisse.
@@ -406,7 +482,13 @@ Lenk,
 Meiringen,
 Saanen,
 Zweisimmen.
+
+11
+
+815.123
+
 2
+
 In den Wintersportorten müssen im betreffenden Ort oder in der betreffenden
 Region genügend Testkapazitäten für Personen mit Symptomen von Covid-19
 zur Verfügung gestellt werden (Art. 5c Abs. 3 Bst. d Covid-19 Verordnung besondere Lage).
@@ -421,10 +503,6 @@ Art. 25
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung können gemäss
 Artikel 83 Absatz 1 Buchstabe j und Absatz 2 EpG strafrechtlich geahndet werden.
-
-815.123
-
-10
 
 5 Schlussbestimmungen
 Art. 26
@@ -452,33 +530,42 @@ Diese Verordnung tritt am 5. November 2020 um 0.00 Uhr in Kraft.
 
 2a
 
-Die Artikel 2, 8 und 16 Absatz 1 Buchstabe k gelten bis zum 22. Januar
-2021. *
+Die Artikel 6a, 8, 8a bis 8d und 16 Absatz 1 Buchstabe k gelten bis zum
+22. Januar 2021. *
 3
 
-Die Artikel 3 bis 5, 9 bis 12 sowie 16a gelten bis am 31. Januar 2021. *
+1)
+2)
 
+Die Artikel 9 bis 12 sowie 16a gelten bis zum 31. Januar 2021. *
+BSG 815.123
+BSG 815.124
+
+815.123
+
+12
+
+3a
+
+Die Artikel 2 bis 5 sind vom 22. Dezember 2020 bis zum 22. Januar 2021
+nicht anwendbar. *
 Art. 29
 Ausserordentliche Veröffentlichung
 1
-Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 3) amtlich zu veröffentlichen (ausserordentliche
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PUG) 1) amtlich zu veröffentlichen (ausserordentliche
 Veröffentlichung).
 
 Bern, 4. November 2020
 
 1)
-2)
-3)
 
-BSG 815.123
-BSG 815.124
 BSG 103.1
 
 Im Namen des Regierungsrates
 Der Präsident: Schnegg
 Der Staatsschreiber: Auer
 
-11
+13
 
 815.123
 
@@ -704,8 +791,85 @@ BAG-Fundstelle
 20-136
 
 815.123
+Beschluss
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 
-12
+14
+Inkrafttreten
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+
+Element
+Art. 6a
+Titel 2.2a
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
+Art. 17 Abs. 6
+Art. 17a
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 28 Abs. 2a
+Art. 28 Abs. 3
+Art. 28 Abs. 3a
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+
+15
+
+815.123
 
 Änderungstabelle - nach Artikel
 Element
@@ -717,7 +881,13 @@ Art. 2a Abs. 2
 Art. 6
 Art. 6 Abs. 2, b
 Art. 6 Abs. 2, c
+Art. 6a
 Art. 7
+Titel 2.2a
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
 Titel 2.4
 Art. 13
 Art. 14
@@ -740,17 +910,11 @@ Art. 16a
 Art. 17 Abs. 1
 Art. 17 Abs. 6
 Art. 17 Abs. 6
+Art. 17 Abs. 6
+Art. 17a
+Art. 18 Abs. 1
+Art. 18 Abs. 2
 Art. 20a
-Art. 20b
-Art. 20c
-Art. 22 Abs. 1
-Art. 24a
-Art. 28 Abs. 2
-Art. 28 Abs. 2
-Art. 28 Abs. 2
-Art. 28 Abs. 2a
-Art. 28 Abs. 3
-Art. 28 Abs. 3
 
 Beschluss
 04.11.2020
@@ -761,7 +925,13 @@ Beschluss
 11.12.2020
 06.11.2020
 06.11.2020
+18.12.2020
 11.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -784,17 +954,11 @@ Beschluss
 10.12.2020
 25.11.2020
 10.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-19.11.2020
-27.11.2020
-11.12.2020
-11.12.2020
-25.11.2020
-11.12.2020
 
 Inkrafttreten
 05.11.2020
@@ -805,7 +969,13 @@ Inkrafttreten
 12.12.2020
 07.11.2020
 07.11.2020
+19.12.2020
 12.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -828,17 +998,11 @@ Inkrafttreten
 11.12.2020
 25.11.2020
 11.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-20.11.2020
-30.11.2020
-12.12.2020
-12.12.2020
-25.11.2020
-12.12.2020
 
 Änderung
 Erstfassung
@@ -849,7 +1013,13 @@ geändert
 aufgehoben
 geändert
 eingefügt
+eingefügt
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
@@ -872,17 +1042,11 @@ eingefügt
 geändert
 eingefügt
 geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
 aufgehoben
 eingefügt
 geändert
-geändert
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 20-113
@@ -893,7 +1057,13 @@ BAG-Fundstelle
 20-136
 20-116
 20-116
+20-138
 20-136
+20-138
+20-138
+20-138
+20-138
+20-138
 20-136
 20-136
 20-136
@@ -916,7 +1086,75 @@ BAG-Fundstelle
 20-134
 20-123
 20-134
+20-138
+20-138
+20-138
+20-138
 20-134
+
+815.123
+Element
+Art. 20b
+Art. 20c
+Art. 22 Abs. 1
+Art. 24a
+Art. 28 Abs. 2
+Art. 28 Abs. 2
+Art. 28 Abs. 2
+Art. 28 Abs. 2a
+Art. 28 Abs. 2a
+Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 3
+Art. 28 Abs. 3a
+
+16
+Beschluss
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+19.11.2020
+27.11.2020
+11.12.2020
+11.12.2020
+18.12.2020
+25.11.2020
+11.12.2020
+18.12.2020
+18.12.2020
+
+Inkrafttreten
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+20.11.2020
+30.11.2020
+12.12.2020
+12.12.2020
+19.12.2020
+25.11.2020
+12.12.2020
+19.12.2020
+19.12.2020
+
+Änderung
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
 20-134
 20-134
 20-134
@@ -925,9 +1163,8 @@ BAG-Fundstelle
 20-128
 20-136
 20-136
+20-138
 20-123
 20-136
-
-13
-
-815.123
+20-138
+20-138
