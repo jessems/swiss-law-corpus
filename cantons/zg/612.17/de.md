@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.17"
 title: "Verordnung zur Umsetzung der Covid-19-Kulturverordnung"
 lang: "de"
-version: "2020-09-26"
-source: "https://bgs.zg.ch/api/de/texts_of_law/612.17/versions/2168/show_as_json"
+version: "2020-12-19"
+source: "https://bgs.zg.ch/api/de/texts_of_law/612.17/versions/2217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33049"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Umsetzung der Covid-19-Kulturverordnung
 
-Vom 24. November 2020 (Stand 26. September 2020)
+Vom 24. November 2020 (Stand 19. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -33,13 +33,13 @@ beschliesst:
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Der Kanton Zug richtet nach dem 2. und 3. Abschnitt der Covid-19-Kulturverordnung Ausfallentschädigungen für Kulturunternehmen und Beiträge an Transformationsprojekte aus.
+<sup>1</sup> Der Kanton Zug richtet nach dem 2. und 3. Abschnitt der Covid-19-Kulturverordnung Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende sowie Beiträge an Transformationsprojekte aus. \*
 
 <sup>2</sup> Auf diese Leistungen besteht kein Anspruch.
 
 ###### § 4 Gesuche
 
-<sup>1</sup> Ausfallentschädigungen für Kulturunternehmen und Beiträge an Transformationsprojekte werden nur auf schriftliches Gesuch hin ausgerichtet.
+<sup>1</sup> Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende sowie Beiträge an Transformationsprojekte werden nur auf schriftliches Gesuch hin ausgerichtet. \*
 
 <sup>2</sup> Gesuche nach den Art. 4 und 7 der Covid-19-Kulturverordnung sind an das Amt für Kultur zu richten.
 
@@ -63,11 +63,11 @@ beschliesst:
 - d setzt für die Prüfung und die Beurteilung der Gesuche entsprechende Gremien ein; und
 - e) beantragt beim Regierungsrat die Beiträge von mehr als 20'000 Franken.
 
-###### § 7 Zusprechung von Ausfallentschädigungen für Kulturunternehmen und von Beiträgen an Transformationsprojekte
+###### § 7 Zusprechung von Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende sowie von Beiträgen an Transformationsprojekte \*
 
-<sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über Ausfallentschädigungen für Kulturunternehmen und Beiträge an Transformationsprojekte gemäss Covid-19-Kulturverordnung bis zu einem Beitrag von 20'000 Franken (inkl. Bundesbeitrag).
+<sup>1</sup> Die Direktion für Bildung und Kultur entscheidet über Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende sowie Beiträge an Transformationsprojekte gemäss Covid-19-Kulturverordnung bis zu einem Beitrag von 20'000 Franken (inkl. Bundesbeitrag). \*
 
-<sup>2</sup> Der Regierungsrat entscheidet über Ausfallentschädigungen für Kulturunternehmen und Beiträge an Transformationsprojekte gemäss Covid-19-Kulturverordnung von mehr als 20'000 Franken (inkl. Bundesbeitrag).
+<sup>2</sup> Der Regierungsrat entscheidet über Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende sowie Beiträge an Transformationsprojekte gemäss Covid-19-Kulturverordnung von mehr als 20'000 Franken (inkl. Bundesbeitrag). \*
 
 ###### § 8 Finanzierung
 
@@ -80,12 +80,22 @@ GS 2020/077
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 24.11.2020 | 26.09.2020 | Erlass | Erstfassung | GS 2020/077 |
+| 23.02.2021 | 19.12.2020 | § 3 Abs. 1 | geändert | GS 2021/011 |
+| 23.02.2021 | 19.12.2020 | § 4 Abs. 1 | geändert | GS 2021/011 |
+| 23.02.2021 | 19.12.2020 | § 7 | Titel geändert | GS 2021/011 |
+| 23.02.2021 | 19.12.2020 | § 7 Abs. 1 | geändert | GS 2021/011 |
+| 23.02.2021 | 19.12.2020 | § 7 Abs. 2 | geändert | GS 2021/011 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.11.2020 | 26.09.2020 | Erstfassung | GS 2020/077 |
+| § 3 Abs. 1 | 23.02.2021 | 19.12.2020 | geändert | GS 2021/011 |
+| § 4 Abs. 1 | 23.02.2021 | 19.12.2020 | geändert | GS 2021/011 |
+| § 7 | 23.02.2021 | 19.12.2020 | Titel geändert | GS 2021/011 |
+| § 7 Abs. 1 | 23.02.2021 | 19.12.2020 | geändert | GS 2021/011 |
+| § 7 Abs. 2 | 23.02.2021 | 19.12.2020 | geändert | GS 2021/011 |
 
 [^1]: SR 442.15
 [^2]: BGS 153.1
