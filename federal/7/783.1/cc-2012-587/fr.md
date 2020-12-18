@@ -5,417 +5,231 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/587"
 title: "Loi fédérale du 17 décembre 2010 sur l'organisation de La Poste Suisse (Loi sur l'organisation de la Poste, LOP)"
 short: "LOP"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/587/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-587-20121001-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/587/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2012-587-20201219-fr-xml-11.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’organisation de La Poste Suisse
-
 783.1
+
+Loi fédérale <br>sur l’organisation de La Poste Suisse
 
 (Loi sur l’organisation de la Poste, LOP)
-du 17 décembre 2010 (Etat le 1er octobre 2012)
+
+du 17 décembre 2010 (État le 19 décembre 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 92 de la Constitution1,
-vu le message du Conseil fédéral du 20 mai 20092,
+
+vu l’art. 92 de la Constitution[^1],<br>vu le message du Conseil fédéral du 20 mai 2009[^2],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente loi règle le changement de forme juridique de La Poste Suisse (Poste) et son organisation.
 
-Objet
+###### Art. 2 Forme juridique et raison sociale
 
-La présente loi règle le changement de forme juridique de La Poste Suisse (Poste) et
-son organisation.
-Art. 2
+<sup>1</sup> La Poste est une société anonyme de droit public.
 
-Forme juridique et raison sociale
+<sup>2</sup> Elle est inscrite au registre du commerce sous la raison sociale «Die Schweizerische Post AG, La Poste Suisse SA, La Posta Svizzera SA, La Posta Svizra SA».
 
-1 La Poste est une société anonyme de droit public.
-2 Elle est inscrite au registre du commerce sous la raison sociale «Die Schweize-
+###### Art. 3 But de l’entreprise
 
-rische Post AG, La Poste Suisse SA, La Posta Svizzera SA, La Posta Svizra SA».
-Art. 3
+<sup>1</sup>
 
-But de l’entreprise
+La Poste a pour but de fournir les services suivants en Suisse et à l’étranger:
 
-1 La Poste a pour but de fournir les services suivants en Suisse et à l’étranger:
+- a. le transport d’envois postaux et d’envois de détail dans des contenants normalisés et les prestations qui y sont liées;
+- b.
+  les services financiers suivants:
+  - 1. services de paiement,
+  - 2. réception de fonds de la clientèle,
+  - 3. gestion de comptes et autres prestations liées,
+  - 4. placements en nom propre,
+  - 5. autres prestations financières pour le compte de tiers;
+- c. des services dans le trafic régional des voyageurs et les prestations qui y sont liées.
 
-a.
+<sup>2</sup>
 
-le transport d’envois postaux et d’envois de détail dans des contenants normalisés et les prestations qui y sont liées;
+La Poste peut accomplir tout acte juridique servant les buts de l’entreprise, en particulier:
 
-b.
+- a. acquérir ou aliéner des immeubles;
+- b. créer des sociétés;
+- c. prendre des participations dans des sociétés;
+- d. emprunter et placer des fonds sur les marchés monétaire et financier.
 
-les services financiers suivants:
-1. services de paiement,
-2. réception de fonds de la clientèle,
-3. gestion de comptes et autres prestations liées,
-4. placements en nom propre,
-5. autres prestations financières pour le compte de tiers;
+<sup>3</sup> Elle ne peut octroyer de crédits ou d’hypothèques à des tiers. Elle est habilitée à prolonger les crédits octroyés conformément à l’art. 19 de l’ordonnance du 25 mars 2020 sur les cautionnements solidaires liés au COVID‑19[^3] au plus tard jusqu’à leur amortissement complet au sens de l’art. 3 de la loi du 18 décembre 2020 sur les cautionnements solidaires liés au COVID‑19[^4].[^5]
 
-c.
+<sup>4</sup> Elle peut fournir des services pour le compte de tiers dans le cadre de l’utilisation usuelle de ses infrastructures.
 
-des services dans le trafic régional des voyageurs et les prestations qui y sont
-liées.
+###### Art. 4 Droit applicable
 
-2 La Poste peut accomplir tout acte juridique servant les buts de l’entreprise, en
+Sauf disposition contraire de la présente loi, la Poste est soumise aux dispositions du code des obligations[^6] relatives à la société anonyme.
 
-particulier:
-RO 2012 5043
-1
-RS 101
-2
-FF 2009 4731
+# Section 2 Capital-actions et stratégie du propriétaire
 
-1
+###### Art. 5 Capital-actions
 
-783.1
+Le montant du capital-actions, le type, la valeur nominale et le nombre des titres de participation doivent être fixés dans les statuts de la Poste.
 
-Poste
+###### Art. 6 Actionnaires
 
-a.
+La Confédération est actionnaire de la Poste. Elle détient la majorité des voix et des actions.
 
-acquérir ou aliéner des immeubles;
+###### Art. 7 Stratégie du propriétaire
 
-b.
+<sup>1</sup> Le Conseil fédéral définit tous les quatre ans les objectifs stratégiques de la Confédération en tant que propriétaire de la Poste.
 
-créer des sociétés;
+<sup>2</sup> Avant d’approuver les objectifs stratégiques, le Conseil fédéral consulte les commissions compétentes de l’Assemblée fédérale.
 
-c.
+<sup>3</sup> Le conseil d’administration veille à la mise en œuvre de ces objectifs stratégiques, établit à l’intention du Conseil fédéral un rapport sur leur réalisation et fournit les informations nécessaires au contrôle.
 
-prendre des participations dans des sociétés;
+# Section 3 Organes et personnel
 
-d.
+###### Art. 8 Organes
 
-emprunter et placer des fonds sur les marchés monétaire et financier.
+<sup>1</sup> Les organes de la Poste sont l’assemblée générale, le conseil d’administration et l’organe de révision.
 
-3 Elle ne peut octroyer de crédits ou d’hypothèques à des tiers.
-4 Elle peut fournir des services pour le compte de tiers dans le cadre de l’utilisation
+<sup>2</sup> Les membres du conseil d’administration ne doivent pas faire partie de la direction.
 
-usuelle de ses infrastructures.
-Art. 4
+<sup>3</sup> Le personnel de la Poste doit être représenté de manière équitable au sein du conseil d’administration.
 
-Droit applicable
+###### Art. 9 Rapports de service
 
-Sauf disposition contraire de la présente loi, la Poste est soumise aux dispositions du
-code des obligations3 relatives à la société anonyme.
+<sup>1</sup> Le personnel de la Poste est engagé sous le régime du droit privé.
 
-Section 2
+<sup>2</sup> La Poste négocie avec les associations du personnel la conclusion d’une convention collective de travail, sous réserve de l’obligation de négocier une convention collective de travail en vertu de l’art. 4, al. 3, let. c, de la loi du 17 décembre 2010 sur la poste[^7].
 
-Capital-actions et stratégie du propriétaire
+<sup>3</sup> En sa qualité d’employeur, la Poste encourage la diversité et l’égalité des chances, notamment pour les collaborateurs souffrant de handicaps.
 
-Art. 5
+<sup>4</sup> Le Conseil fédéral veille à ce que l’art. 6*a*, al. 1 à 5, de la loi du 24 mars 2000 sur le personnel de la Confédération[^8] s’applique par analogie, au sein de la Poste et des entreprises qu’elle contrôle, aux membres des organes dirigeants et à tout le personnel dont la rémunération est comparable.
 
-Capital-actions
+# Section 4 Assujettissement à l’impôt
 
-Le montant du capital-actions, le type, la valeur nominale et le nombre des titres de
-participation doivent être fixés dans les statuts de la Poste.
-Art. 6
+###### Art. 10
 
-Actionnaires
+En matière d’imposition fiscale, la Poste est assimilée aux sociétés de capitaux privées.
 
-La Confédération est actionnaire de la Poste. Elle détient la majorité des voix et des
-actions.
-Art. 7
+# Section 5 Relations juridiques et responsabilité civile
 
-Stratégie du propriétaire
+###### Art. 11
 
-1 Le Conseil fédéral définit tous les quatre ans les objectifs stratégiques de la Confé-
+<sup>1</sup> Les relations juridiques de la Poste sont régies par le droit privé.
 
-dération en tant que propriétaire de la Poste.
-2 Avant d’approuver les objectifs stratégiques, le Conseil fédéral consulte les com-
+<sup>2</sup> La responsabilité de la Poste, de ses organes et de son personnel est régie par le droit privé. La loi du 14 mars 1958 sur la responsabilité[^9] n’est pas applicable.
 
-missions compétentes de l’Assemblée fédérale.
-3 Le conseil d’administration veille à la mise en œuvre de ces objectifs stratégiques,
+# Section 6 Dispositions finales
 
-établit à l’intention du Conseil fédéral un rapport sur leur réalisation et fournit les
-informations nécessaires au contrôle.
-
-Section 3
-
-Organes et personnel
-
-Art. 8
-
-Organes
-
-1 Les organes de la Poste sont l’assemblée générale, le conseil d’administration et
-
-l’organe de révision.
-3
-
-2
-
-RS 220
-
-Loi sur l’organisation de la Poste
-
-783.1
-
-2 Les membres du conseil d’administration ne doivent pas faire partie de la direction.
-3 Le personnel de la Poste doit être représenté de manière équitable au sein du con-
-
-seil d’administration.
-Art. 9
-
-Rapports de service
-
-1 Le personnel de la Poste est engagé sous le régime du droit privé.
-2 La Poste négocie avec les associations du personnel la conclusion d’une conven-
-
-tion collective de travail, sous réserve de l’obligation de négocier une convention
-collective de travail en vertu de l’art. 4, al. 3, let. c, de la loi du 17 décembre 2010
-sur la poste4.
-3 En sa qualité d’employeur, la Poste encourage la diversité et l’égalité des chances,
-
-notamment pour les collaborateurs souffrant de handicaps.
-4 Le Conseil fédéral veille à ce que l’art. 6a, al. 1 à 5, de la loi du 24 mars 2000 sur
-
-le personnel de la Confédération5 s’applique par analogie, au sein de la Poste et des
-entreprises qu’elle contrôle, aux membres des organes dirigeants et à tout le personnel dont la rémunération est comparable.
-
-Section 4
-
-Assujettissement à l’impôt
-
-Art. 10
-En matière d’imposition fiscale, la Poste est assimilée aux sociétés de capitaux
-privées.
-
-Section 5
-
-Relations juridiques et responsabilité civile
-
-Art. 11
-1 Les relations juridiques de la Poste sont régies par le droit privé.
-2 La responsabilité de la Poste, de ses organes et de son personnel est régie par le
-
-droit privé. La loi du 14 mars 1958 sur la responsabilité6 n’est pas applicable.
-
-Section 6
-
-Dispositions finales
-
-Art. 12
-
-Exécution
+###### Art. 12 Exécution
 
 Le Conseil fédéral est chargé de l’exécution de la présente loi.
 
-4
-5
-6
+###### Art. 13 Changement de forme juridique
 
-RS 783.0
-RS 172.220.1
-RS 170.32
+<sup>1</sup> L’établissement autonome est transformé en une société anonyme de droit public régie par la présente loi. Ses rapports juridiques ne s’en trouvent pas modifiés.
 
-3
+<sup>2</sup>
 
-783.1
+Le Conseil fédéral fixe la date du passage à la nouvelle forme juridique. Il consulte auparavant les commissions compétentes de l’Assemblée fédérale. Il prend les décisions nécessaires, notamment:
 
-Poste
+- a. approuver le bilan d’ouverture de la société anonyme;
+- b. nommer le conseil d’administration de la société anonyme, en désigner le président et arrêter les premiers statuts;
+- c. désigner l’organe de révision.
 
-Art. 13
+<sup>3</sup> Lors de l’adoption du bilan d’ouverture, le Conseil fédéral approuve les derniers comptes et le dernier rapport de gestion de l’établissement; le conseil d’administration lui soumet une proposition.
 
-Changement de forme juridique
+<sup>4</sup> Lors de l’adoption du bilan d’ouverture, le Conseil fédéral peut convertir en fonds propres le capital de dotation de l’établissement afin que la part de fonds propres de la société anonyme soit suffisante. Le compte d’État de la Confédération et le bilan de la Poste sont adaptés en conséquence.
 
-1 L’établissement autonome est transformé en une société anonyme de droit public
+<sup>5</sup> Le conseil d’administration de l’établissement prépare le changement de forme juridique, la dissociation de PostFinance et le transfert de patrimoine à PostFinance. À la date de cette opération, le conseil d’administration de la société anonyme édicte le règlement d’organisation et assume les autres tâches qui lui incombent en vertu du code des obligations[^10] et des statuts.
 
-régie par la présente loi. Ses rapports juridiques ne s’en trouvent pas modifiés.
-2 Le Conseil fédéral fixe la date du passage à la nouvelle forme juridique. Il consulte
+<sup>6</sup> En sa qualité d’employeur, la société anonyme reprend les contrats de travail existants. Les contrats de travail de droit public sont convertis en contrats de travail de droit privé à la date de l’entrée en vigueur d’une nouvelle convention collective de travail, ou au plus tard deux ans après le changement de forme juridique.
 
-auparavant les commissions compétentes de l’Assemblée fédérale. Il prend les
-décisions nécessaires, notamment:
-a.
+<sup>7</sup> Les inscriptions au registre foncier, au registre du commerce et aux autres registres publics liées au changement de forme juridique sont exemptes de taxes et d’impôts.
 
-approuver le bilan d’ouverture de la société anonyme;
+<sup>8</sup> La loi du 3 octobre 2003 sur la fusion[^11] ne s’applique pas à la transformation de l’établissement en société anonyme.
 
-b.
+###### Art. 14 Dissociation de PostFinance
 
-nommer le conseil d’administration de la société anonyme, en désigner le
-président et arrêter les premiers statuts;
+<sup>1</sup> L’unité du groupe de la Poste Suisse SA qui fournit des services de paiement en vertu de la législation postale est transférée dans la société anonyme de droit privé «PostFinance SA».
 
-c.
+<sup>2</sup> La Poste Suisse SA est actionnaire de PostFinance SA. Elle doit détenir la majorité des voix et des actions.
 
-désigner l’organe de révision.
+<sup>3</sup> Les rapports contractuels existants qui s’appliquent aux services de paiement sont transférés à PostFinance SA lors de la dissociation.
 
-3 Lors de l’adoption du bilan d’ouverture, le Conseil fédéral approuve les derniers
+<sup>4</sup> En sa qualité d’employeur, PostFinance SA reprend les contrats de travail existants. Les contrats de travail de droit public sont convertis en contrats de travail de droit privé à la date de la dissociation de PostFinance, ou au plus tard deux ans après.
 
-comptes et le dernier rapport de gestion de l’établissement; le conseil d’administration lui soumet une proposition.
-4 Lors de l’adoption du bilan d’ouverture, le Conseil fédéral peut convertir en fonds
+<sup>5</sup> Les inscriptions au registre foncier, au registre du commerce et aux autres registres publics liées à la dissociation et au transfert du patrimoine sont exemptes de taxes et d’impôts.
 
-propres le capital de dotation de l’établissement afin que la part de fonds propres de
-la société anonyme soit suffisante. Le compte d’Etat de la Confédération et le bilan
-de la Poste sont adaptés en conséquence.
-5 Le conseil d’administration de l’établissement prépare le changement de forme
+<sup>6</sup> La loi du 3 octobre 2003 sur la fusion[^12] s’applique par analogie à la dissociation de PostFinance et au transfert du patrimoine. Le Conseil fédéral peut déclarer certaines dispositions non applicables.
 
-juridique, la dissociation de PostFinance et le transfert de patrimoine à PostFinance.
-A la date de cette opération, le conseil d’administration de la société anonyme édicte
-le règlement d’organisation et assume les autres tâches qui lui incombent en vertu du
-code des obligations7 et des statuts.
-6 En sa qualité d’employeur, la société anonyme reprend les contrats de travail
+<sup>7</sup> La dissociation est soumise à l’approbation du Conseil fédéral.
 
-existants. Les contrats de travail de droit public sont convertis en contrats de travail
-de droit privé à la date de l’entrée en vigueur d’une nouvelle convention collective
-de travail, ou au plus tard deux ans après le changement de forme juridique.
-7 Les inscriptions au registre foncier, au registre du commerce et aux autres registres
+###### Art. 15 Dispositions transitoires
 
-publics liées au changement de forme juridique sont exemptes de taxes et d’impôts.
-8 La loi du 3 octobre 2003 sur la fusion8 ne s’applique pas à la transformation de
+<sup>1</sup>
 
-l’établissement en société anonyme.
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication peut procéder aux modifications suivantes:
 
-Art. 14
+- a. rectifier la répartition des immeubles et des droits réels prévue à l’art. 20, al. 2, let. b, de la loi du 30 avril 1997 sur l’organisation de la Poste[^13] jusqu’à la fin de l’année 2013;
+- b. rectifier par une décision, sans incidence sur les impôts ou les taxes, les inscriptions aux registres effectuées en vertu des art. 13, al. 7, et 14, al. 5, de la présente loi durant les cinq années suivant son entrée en vigueur.
 
-Dissociation de PostFinance
+<sup>2</sup> Les recours portant sur des questions de personnel qui sont pendants à l’entrée en vigueur de la présente loi sont régis par l’ancien droit.
 
-1 L’unité du groupe de la Poste Suisse SA qui fournit des services de paiement en
+<sup>3</sup>
 
-vertu de la législation postale est transférée dans la société anonyme de droit privé
-«PostFinance SA».
+Si les fonds propres de PostFinance SA et de la Poste Suisse SA ne suffisent pas, la Confédération se porte garante des opérations suivantes:
 
-7
-8
+- a. les placements de la clientèle à concurrence de 100 000 francs par créancier durant les cinq années suivant l’entrée en vigueur de la présente loi;
+- b. les emprunts en souffrance à l’échéance du délai de cinq ans jusqu’à leur échéance finale;
+- c. toute autre obligation: jusqu’à son échéance ou durant le délai de préavis, mais pour une durée maximale de cinq ans à compter de l’entrée en vigueur de la présente loi.
 
-4
+<sup>4</sup> Durant les trois années qui suivent l’entrée en vigueur de la présente loi, la Poste Suisse SA et PostFinance SA sont autorisées à réévaluer sans incidence fiscale les réserves latentes disponibles au moment de l’assujettissement à l’impôt.
 
-RS 220
-RS 221.301
-
-Loi sur l’organisation de la Poste
-
-783.1
-
-2 La Poste Suisse SA est actionnaire de PostFinance SA. Elle doit détenir la majorité
-
-des voix et des actions.
-3 Les rapports contractuels existants qui s’appliquent aux services de paiement sont
-
-transférés à PostFinance SA lors de la dissociation.
-4 En sa qualité d’employeur, PostFinance SA reprend les contrats de travail exis-
-
-tants. Les contrats de travail de droit public sont convertis en contrats de travail de
-droit privé à la date de la dissociation de PostFinance, ou au plus tard deux ans
-après.
-5 Les inscriptions au registre foncier, au registre du commerce et aux autres registres
-
-publics liées à la dissociation et au transfert du patrimoine sont exemptes de taxes et
-d’impôts.
-6 La loi du 3 octobre 2003 sur la fusion9 s’applique par analogie à la dissociation de
-
-PostFinance et au transfert du patrimoine. Le Conseil fédéral peut déclarer certaines
-dispositions non applicables.
-7 La dissociation est soumise à l’approbation du Conseil fédéral.
-
-Art. 15
-
-Dispositions transitoires
-
-1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication peut procéder aux modifications suivantes:
-a.
-
-rectifier la répartition des immeubles et des droits réels prévue à l’art. 20,
-al. 2, let. b, de la loi du 30 avril 1997 sur l’organisation de la Poste10 jusqu’à
-la fin de l’année 2013;
-
-b.
-
-rectifier par une décision, sans incidence sur les impôts ou les taxes, les inscriptions aux registres effectuées en vertu des art. 13, al. 7, et 14, al. 5, de la
-présente loi durant les cinq années suivant son entrée en vigueur.
-
-2 Les recours portant sur des questions de personnel qui sont pendants à l’entrée en
-
-vigueur de la présente loi sont régis par l’ancien droit.
-3 Si les fonds propres de PostFinance SA et de la Poste Suisse SA ne suffisent pas, la
-
-Confédération se porte garante des opérations suivantes:
-a.
-
-les placements de la clientèle à concurrence de 100 000 francs par créancier
-durant les cinq années suivant l’entrée en vigueur de la présente loi;
-
-b.
-
-les emprunts en souffrance à l’échéance du délai de cinq ans jusqu’à leur
-échéance finale;
-
-c.
-
-toute autre obligation: jusqu’à son échéance ou durant le délai de préavis,
-mais pour une durée maximale de cinq ans à compter de l’entrée en vigueur
-de la présente loi.
-
-4 Durant les trois années qui suivent l’entrée en vigueur de la présente loi, la Poste
-
-Suisse SA et PostFinance SA sont autorisées à réévaluer sans incidence fiscale les
-réserves latentes disponibles au moment de l’assujettissement à l’impôt.
-9
-10
-
-RS 221.301
-[RO 1997 2465]
-
-5
-
-783.1
-Art. 16
-
-Poste
-
-Abrogation et modification du droit en vigueur
+###### Art. 16 Abrogation et modification du droit en vigueur
 
 Les abrogations et les modifications du droit en vigueur figurent en annexe.
-Art. 17
 
-Référendum et entrée en vigueur
+###### Art. 17 Référendum et entrée en vigueur
 
-1 La présente loi est sujette au référendum.
-2 Elle entre en vigueur en même temps que la loi du 17 décembre 2010 sur la
+<sup>1</sup> La présente loi est sujette au référendum.
 
-poste11. Le Conseil fédéral peut anticiper l’entrée en vigueur des dispositions nécessaires au changement de forme juridique.
-Entrée en vigueur: 1er octobre 201212.
+<sup>2</sup> Elle entre en vigueur en même temps que la loi du 17 décembre 2010 sur la poste[^14]. Le Conseil fédéral peut anticiper l’entrée en vigueur des dispositions nécessaires au changement de forme juridique.
 
-11
-12
+Entrée en vigueur: 1<sup>er</sup> octobre 2012[^15].
 
-6
-
-RS 783.0
-ACF 29 août 2012
-
-Loi sur l’organisation de la Poste
-
-783.1
 Annexe
+
 (art. 16)
 
-Abrogation et modification du droit en vigueur
+# Abrogation et modification du droit en vigueur
+
 I
-La loi du 30 avril 1997 sur l’organisation de la Poste13 est abrogée.
+
+La loi du 30 avril 1997 sur l’organisation de la Poste[^16] est abrogée.
+
 II
+
 Les lois mentionnées ci-après sont modifiées comme suit:
-…14
 
-13
-14
+…[^17]
 
-[RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]
-Les mod. peuvent être consultées au RO 2012 5043.
-
-7
-
-783.1
-
-8
-
-Poste
+[^1]: RS 101
+[^2]: FF 2009 4731
+[^3]: RO 2020 1077 1207 1233 3799
+[^4]: RS 951.26
+[^5]: Phrase introduite par l’art. 28 ch. 2 de la L du 18 déc. 2020 sur les cautionnements solidaires liés au COVID‑19, en vigueur du 19 déc. 2020 au 31 déc. 2032 (RO 2020 5831; FF 2020 8165 8505).
+[^6]: RS 220
+[^7]: RS 783.0
+[^8]: RS 172.220.1
+[^9]: RS 170.32
+[^10]: RS 220
+[^11]: RS 221.301
+[^12]: RS 221.301
+[^13]: [RO 1997 2465]
+[^14]: RS 783.0
+[^15]: ACF 29 août 2012
+[^16]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]
+[^17]: Les mod. peuvent être consultées au RO 2012 5043.
