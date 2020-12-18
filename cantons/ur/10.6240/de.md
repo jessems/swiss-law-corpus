@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.6240"
 title: "REGLEMENT über die Umsetzung des Covid-19-Gesetzes im Kulturbereich und der Covid-19-Kulturverordnung im Kanton Uri"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192193/de"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/194662/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32722"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Umsetzung des Covid-19-Gesetzes im Kulturbereich und der
 Covid-19-Kulturverordnung im Kanton Uri
-(vom 1. Dezember 20201; Stand am 1. Dezember 2020)
+(vom 1. Dezember 20201; Stand am 19. Dezember 2020)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 94 Absatz 1 Verfassung des Kantons Uri2, Artikel 11 des
@@ -39,25 +39,26 @@ Grundsatz
 1 Der Kanton Uri stellt nach Artikel 11 des Covid-19-Gesetzes sowie nach
 
 Abschnitt 2 und 3 der Covid-19-Kulturverordnung Ausfallentschädigungen
-für Kulturunternehmen sowie Beiträge an Transformationsprojekte zur
-Verfügung.
+für Kulturschaffende und Kulturunternehmen sowie Beiträge an Transformationsprojekte zur Verfügung.5
 2 Ein Rechtsanspruch auf Leistungen nach diesem Reglement besteht nicht.
 
 AB vom 4. Dezember 2020.
 RB 1.1101
+3
 SR 818.102
 4
 SR 442.15
+5
+Fassung gemäss RRB vom 12. Januar 2021, in Kraft gesetzt auf den 19. Dezember 2020 (AB vom 22. Januar 2021).
 1
 2
-3
 
 1
 
 10.6240
 3 Das Verfahren und die Rechtspflege richten sich nach der Verordnung
 
-über die Verwaltungsrecht-pflege.5
+über die Verwaltungsrecht-pflege.6
 Artikel 3
 
 Gesuche
@@ -102,7 +103,7 @@ weiter. Diese entscheidet über die Beiträge.
 
 Gesuche.
 
-5
+6
 
 RB 2.2345
 
@@ -129,9 +130,9 @@ Antragsberechtigung
 
 19-Kulturverordnung.
 
-2 Antragsberechtigt für Ausfallentschädigungen sind juristische Personen
+2 Antragsberechtigt für Ausfallentschädigungen für Kulturunternehmen sind
 
-mit Sitz im Kanton Uri, die kumulativ:
+juristische Personen mit Sitz im Kanton Uri, die kumulativ 7:
 a) am 15. Oktober 2020 bereits bestanden haben;
 b) in einer oder mehreren der vom Bund festgesetzten Kultursparten
 (Darstellende Künste, Design, Film, Visuelle Kunst, Literatur, Musik und
@@ -140,6 +141,24 @@ Darstellende Künste erbringen;
 c) infolge der Umsetzung staatlicher Massnahmen zum Schutz vor COVID19 von Absagen, Verschiebungen, eingeschränktem Betrieb oder eingeschränkter Durchführung von Veranstaltungen und Projekten betroffen
 sind; und
 d) nicht zu den Kulturvereinen im Laienbereich gemäss Covid-19-Kulturverordnung zählen.
+2bis Antragsberechtigt für Ausfallentschädigungen für Kulturschaffende sind
+
+Personen mit Wohnsitz im Kanton Uri, die kumulativ8:
+a) in einer oder mehreren der vom Bund festgesetzten Kultursparten
+(Darstellende Künste, Design, Film, Visuelle Kunst, Literatur, Musik und
+Museen) hauptberuflich tätig sind oder Dienstleistungen in den Sparten
+Musik, Film und Darstellende Künste erbringen;
+b) infolge der Umsetzung staatlicher Massnahmen zum Schutz vor COVID19 in ihrer selbstständigen Tätigkeit von Absagen, Verschiebungen,
+eingeschränktem Betrieb oder eingeschränkter Durchführung von Veranstaltungen und Projekten betroffen sind.
+Fassung gemäss RRB vom 12. Januar 2021, in Kraft gesetzt auf den 19. Dezember 2020 (AB vom 22. Januar 2021).
+8
+Eingefügt durch RRB vom 12. Januar 2021, in Kraft gesetzt auf den 19. Dezember 2020
+(AB vom 22. Januar 2021).
+7
+
+3
+
+10.6240
 3 Antragsberechtigt für Beiträge an Transformationsprojekte sind juristische
 
 Personen mit Sitz im Kanton Uri, die kumulativ:
@@ -155,9 +174,6 @@ c) nicht zu den Kulturvereinen im Laienbereich gemäss Covid-19-Kulturverordnung
 
 Beiträge an Transformationsprojekte nur dann beantragen, wenn sie über
 eine hohe kulturpolitische Bedeutung für den Kanton Uri verfügen.
-3
-
-10.6240
 5 Der Regierungsrat entscheidet auf Antrag der Bildungs- und Kulturdirek-
 
 tion über Ausfallentschädigungen und Beiträge an Transformationsprojekte
@@ -197,6 +213,10 @@ Artikel 10
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. Dezember 2020 in Kraft.
+
+4
+
+10.6240
 2 Es gilt während der Dauer der Verordnung über die Abfederung der wirt-
 
 schaftlichen Auswirkungen des Coronavirus (COVID-19) im Kultursektor
@@ -205,4 +225,4 @@ Im Namen des Regierungsrats
 Der Landammann: Urban Camenzind
 Der Kanzleidirektor: Roman Balli
 
-4
+5
