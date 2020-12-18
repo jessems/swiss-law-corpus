@@ -5,1431 +5,662 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20200101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20200101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2004-221-20201219-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la Banque nationale suisse
-
 951.11
+
+Loi fédérale*<br>*sur la Banque nationale suisse
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 1er janvier 2020)
+
+du 3 octobre 2003 (Etat le 19 décembre 2020)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 99, 100 et 123 de la Constitution1,
-vu le message du Conseil fédéral du 26 juin 20022,
+
+vu les art. 99, 100 et 123 de la Constitution[^1],<br>vu le message du Conseil fédéral du 26 juin 2002[^2],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Statut juridique et raison sociale
 
-Art. 1
+<sup>1</sup> La banque centrale de la Confédération suisse est une société anonyme régie par une loi spéciale.
 
-Statut juridique et raison sociale
-
-1 La banque centrale de la Confédération suisse est une société anonyme régie par
-
-une loi spéciale.
-2 Elle opère sous les noms suivants:
+<sup>2</sup> Elle opère sous les noms suivants:
 
 «Schweizerische Nationalbank»
+
 «Banque nationale suisse»
+
 «Banca nazionale svizzera»
+
 «Banca naziunala svizra»
+
 «Swiss National Bank»
-Art. 2
 
-Application subsidiaire du droit des obligations
+###### Art. 2 Application subsidiaire du droit des obligations
 
-Sauf disposition contraire de la présente loi, la Banque nationale est soumise aux
-dispositions du code des obligations (CO)3 relatives à la société anonyme.
-Art. 3
+Sauf disposition contraire de la présente loi, la Banque nationale est soumise aux dispositions du code des obligations (CO)[^3] relatives à la société anonyme.
 
-Sièges, succursales, agences et représentations
+###### Art. 3 Sièges, succursales, agences et représentations
 
-1 La Banque nationale a ses sièges à Berne et à Zurich.
-2 La Banque nationale a des succursales et des agences en tant que l’approvision-
+<sup>1</sup> La Banque nationale a ses sièges à Berne et à Zurich.
 
-nement du pays en monnaie l’exige.
-3 Elle peut établir des représentations dans les régions pour observer l’évolution
+<sup>2</sup> La Banque nationale a des succursales et des agences en tant que l’approvisionnement du pays en monnaie l’exige.
 
-économique et entretenir des contacts.
-Art. 4
+<sup>3</sup> Elle peut établir des représentations dans les régions pour observer l’évolution économique et entretenir des contacts.
 
-Monopole d’émission des billets de banque
+###### Art. 4 Monopole d’émission des billets de banque
 
 La Banque nationale a le droit exclusif d’émettre les billets de banque suisses.
-RO 2004 1985
-1
-RS 101
-2
-FF 2002 5645
-3
-RS 220
 
-1
+###### Art. 5 Tâches
 
-951.11
-Art. 5
+<sup>1</sup> La Banque nationale conduit la politique monétaire dans l’intérêt général du pays. Elle assure la stabilité des prix. Ce faisant, elle tient compte de l’évolution de la conjoncture.
 
-Instituts de crédit
+<sup>2</sup>
 
-Tâches
+Dans les limites ainsi fixées:
 
-1 La Banque nationale conduit la politique monétaire dans l’intérêt général du pays.
+- a. elle approvisionne en liquidités le marché monétaire en francs suisses;
+- b. elle assure l’approvisionnement en numéraire;
+- c. elle facilite et assure le bon fonctionnement de systèmes de paiement sans numéraire;
+- d. elle gère les réserves monétaires;
+- e. elle contribue à la stabilité du système financier.
 
-Elle assure la stabilité des prix. Ce faisant, elle tient compte de l’évolution de la
-conjoncture.
-2 Dans les limites ainsi fixées:
+<sup>3</sup> Elle participe à la coopération monétaire internationale. Dans l’accomplissement de cette tâche, elle collabore avec le Conseil fédéral conformément à la législation applicable en la matière.
 
-a.
+<sup>4</sup> Elle fournit des services bancaires à la Confédération. Dans l’accomplissement de cette tâche, elle opère à la demande des services fédéraux compétents.
 
-elle approvisionne en liquidités le marché monétaire en francs suisses;
+###### Art. 6 Indépendance
 
-b.
+Dans l’accomplissement des tâches de politique monétaire visées à l’art. 5, al. 1 et 2, la Banque nationale et les membres de ses organes ne peuvent ni solliciter ni accepter d’instructions du Conseil fédéral, de l’Assemblée fédérale ou d’autres organismes.
 
-elle assure l’approvisionnement en numéraire;
+###### Art. 7 Obligation d’informer et de rendre compte
 
-c.
+<sup>1</sup> La Banque nationale examine régulièrement avec le Conseil fédéral la situation économique, la politique monétaire et les questions d’actualité en relation avec la politique économique de la Confédération. Avant de prendre des décisions importantes en matière de politique économique et monétaire, le Conseil fédéral et la Banque nationale s’informent mutuellement de leurs intentions. Le rapport annuel et les comptes annuels de la Banque nationale sont soumis à l’approbation du Conseil fédéral avant d’être présentés à l’assemblée générale.
 
-elle facilite et assure le bon fonctionnement de systèmes de paiement sans
-numéraire;
+<sup>2</sup> La Banque nationale présente chaque année à l’Assemblée fédérale un rapport rendant compte de l’accomplissement de ses tâches selon l’art. 5. Elle expose régulièrement la situation économique et sa politique monétaire aux commissions de l’Assemblée fédérale compétentes.
 
-d.
+<sup>3</sup> Elle informe régulièrement le public de sa politique monétaire et fait part de ses intentions en la matière.
 
-elle gère les réserves monétaires;
+<sup>4</sup> Elle publie son rapport annuel. En outre, elle publie chaque trimestre un rapport sur l’évolution économique et monétaire et chaque semaine les données importantes de politique monétaire.
 
-e.
+###### Art. 8 Exonération fiscale
 
-elle contribue à la stabilité du système financier.
+<sup>1</sup> La Banque nationale est exonérée des impôts fédéraux directs.
 
-3 Elle participe à la coopération monétaire internationale. Dans l’accomplissement
+<sup>2</sup> Elle n’est soumise à aucun impôt dans les cantons. Les émoluments cantonaux et communaux sont réservés.
 
-de cette tâche, elle collabore avec le Conseil fédéral conformément à la législation
-applicable en la matière.
-4 Elle fournit des services bancaires à la Confédération. Dans l’accomplissement de
+# Chapitre 2 Opérations de la Banque nationale
 
-cette tâche, elle opère à la demande des services fédéraux compétents.
-Art. 6
+###### Art. 9 Opérations avec des intervenants sur les marchés financiers
 
-Indépendance
+<sup>1</sup>
 
-Dans l’accomplissement des tâches de politique monétaire visées à l’art. 5, al. 1 et 2,
-la Banque nationale et les membres de ses organes ne peuvent ni solliciter ni accepter d’instructions du Conseil fédéral, de l’Assemblée fédérale ou d’autres organismes.
-Art. 7
+Pour remplir les tâches de politique monétaire qui lui sont assignées en vertu de l’art. 5, al. 1 et 2, la Banque nationale peut:
 
-Obligation d’informer et de rendre compte
+- a. tenir des comptes rémunérés et non rémunérés dont les titulaires sont des banques et d’autres intervenants sur les marchés financiers et accepter des actifs en dépôt;
+- b. ouvrir des comptes auprès de banques et d’autres intervenants sur les marchés financiers;
+- c. opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs mobilières libellées en francs suisses et en monnaies étrangères ainsi que des métaux précieux et des créances en métaux précieux;
+- d. émettre et racheter, au comptant et à terme, ses propres bons productifs d’intérêt et émettre des produits dérivés sur des créances, des valeurs mobilières et des métaux précieux selon la let. c;
+- e. effectuer des opérations de crédit avec des banques et d’autres intervenants sur les marchés financiers, pour autant que les prêts soient assortis de garanties suffisantes;
+- f. détenir et gérer les actifs désignés dans le présent article.
 
-1 La Banque nationale examine régulièrement avec le Conseil fédéral la situation
+<sup>2</sup> La Banque nationale fixe les conditions générales auxquelles elle conclut les opérations énumérées à l’al. 1.
 
-économique, la politique monétaire et les questions d’actualité en relation avec la
-politique économique de la Confédération. Avant de prendre des décisions importantes en matière de politique économique et monétaire, le Conseil fédéral et la Banque nationale s’informent mutuellement de leurs intentions. Le rapport annuel et les
-comptes annuels de la Banque nationale sont soumis à l’approbation du Conseil
-fédéral avant d’être présentés à l’assemblée générale.
-2 La Banque nationale présente chaque année à l’Assemblée fédérale un rapport ren-
+###### Art. 10 Opérations avec d’autres banques centrales et avec des organisations internationales
 
-dant compte de l’accomplissement de ses tâches selon l’art. 5. Elle expose régulièrement la situation économique et sa politique monétaire aux commissions de
-l’Assemblée fédérale compétentes.
-3 Elle informe régulièrement le public de sa politique monétaire et fait part de ses
+La Banque nationale peut entrer en relation avec des banques centrales étrangères et avec des organisations internationales et effectuer avec elles tous les types d’opérations bancaires, y compris les opérations de prêt et d’emprunt en francs suisses, en monnaies étrangères et en moyens de paiement internationaux.
 
-intentions en la matière.
-4 Elle publie son rapport annuel. En outre, elle publie chaque trimestre un rapport sur
+###### Art. 11 Opérations pour le compte de la Confédération
 
-l’évolution économique et monétaire et chaque semaine les données importantes de
-politique monétaire.
+<sup>1</sup> La Banque nationale peut fournir des services bancaires à la Confédération. Ces services sont fournis contre une rétribution raisonnable; ils sont gratuits s’ils facilitent la mise en œuvre de la politique monétaire. Les modalités sont fixées dans des conventions passées entre les services fédéraux et la Banque nationale.
 
-2
+<sup>2</sup> La Banque nationale ne peut ni accorder de crédits et de facilités de découvert à la Confédération, ni acquérir, à l’émission, des titres de la dette publique. Elle peut autoriser, contre des garanties suffisantes, des découverts de compte en cours de journée.
 
-L sur la Banque nationale
+###### Art. 12 Détention de participations et de droits sociaux
 
-Art. 8
+La Banque nationale peut participer au capital de sociétés ou d’autres personnes morales et acquérir des droits sociaux dans de telles sociétés, en tant que cela sert à l’accomplissement de ses tâches.
 
-951.11
+###### Art. 13 Opérations pour les besoins de l’exploitation
 
-Exonération fiscale
+Outre les opérations relevant de ses tâches légales, la Banque nationale est autorisée à effectuer des opérations pour ses besoins d’exploitation et des opérations bancaires pour son personnel et ses institutions de prévoyance.
 
-1 La Banque nationale est exonérée des impôts fédéraux directs.
-2 Elle n’est soumise à aucun impôt dans les cantons. Les émoluments cantonaux et
+# Chapitre 3 Attributions en matière de politique monétaire
 
-communaux sont réservés.
+## Section 1 Statistiques
 
-Chapitre 2
+###### Art. 14 Collecte de données statistiques
 
-Opérations de la Banque nationale
+<sup>1</sup> La Banque nationale collecte les données statistiques nécessaires à l’exécution de ses tâches légales et à l’observation de l’évolution des marchés financiers.
 
-Art. 9
+<sup>2</sup> Dans la collecte des données statistiques, elle collabore avec les services compétents de la Confédération, en particulier l’Office fédéral de la statistique et l’Autorité fédérale de surveillance des marchés financiers, avec les autorités compétentes d’autres pays et avec des organisations internationales.[^4]
 
-Opérations avec des intervenants sur les marchés financiers
+###### Art. 15 Obligation de renseigner
 
-1 Pour remplir les tâches de politique monétaire qui lui sont assignées en vertu de
+<sup>1</sup> Les banques, les infrastructures des marchés financiers, les établissements financiers énumérés à l’art. 2, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers[^5] ainsi que les titulaires d’une autorisation énumérés à l’art. 13, al. 2, de la loi du 23 juin 2006 sur les placements collectifs[^6] sont tenus de fournir à la Banque nationale des données statistiques sur leurs activités.[^7]
 
-l’art. 5, al. 1 et 2, la Banque nationale peut:
-a.
+<sup>2</sup> La Banque nationale peut collecter auprès d’autres personnes physiques et morales, notamment auprès des émetteurs d’instruments de paiement ou des exploitants de systèmes de traitement, de compensation et de règlement du trafic des paiements, des assurances, des institutions de prévoyance professionnelle, des sociétés de placement et des sociétés holding, des données statistiques relatives à leurs activités dans la mesure où ces données sont nécessaires pour suivre l’évolution des marchés financiers, pour acquérir une vue d’ensemble du trafic des paiements et pour établir la balance des paiements et la statistique de la position extérieure nette.[^8]
 
-tenir des comptes rémunérés et non rémunérés dont les titulaires sont des
-banques et d’autres intervenants sur les marchés financiers et accepter des
-actifs en dépôt;
+<sup>3</sup> La Banque nationale fixe la nature de ces données et la fréquence de leur remise dans une ordonnance; elle règle également l’organisation et la procédure après avoir consulté les personnes tenues de fournir les données.
 
-b.
+###### Art. 16 Confidentialité
 
-ouvrir des comptes auprès de banques et d’autres intervenants sur les marchés financiers;
+<sup>1</sup> La Banque nationale garde le secret sur les données qu’elle collecte.
 
-c.
+<sup>2</sup> Elle publie les données collectées sous forme de statistiques. Ces données sont agrégées de manière à assurer leur confidentialité.
 
-opérer sur les marchés financiers, soit en achetant et en vendant, au comptant et à terme, soit en prêtant et empruntant des créances et des valeurs mobilières libellées en francs suisses et en monnaies étrangères ainsi que des
-métaux précieux et des créances en métaux précieux;
+<sup>3</sup> Elle est autorisée à transmettre les données collectées, sous forme agrégée, aux autorités et organisations visées à l’art. 14, al. 2.
 
-d.
+<sup>4</sup> Elle est autorisée à échanger les données collectées avec les autorités suisses chargées de la surveillance des marchés financiers.
 
-émettre et racheter, au comptant et à terme, ses propres bons productifs
-d’intérêt et émettre des produits dérivés sur des créances, des valeurs mobilières et des métaux précieux selon la let. c;
+<sup>5</sup> Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données[^9] est applicable.
 
-e.
+## Section 1a[^10] Stabilité du système financier
 
-effectuer des opérations de crédit avec des banques et d’autres intervenants
-sur les marchés financiers, pour autant que les prêts soient assortis de garanties suffisantes;
+###### Art. 16a
 
-f.
+<sup>1</sup>
 
-détenir et gérer les actifs désignés dans le présent article.
+Les participants aux marchés financiers fournissent à la Banque nationale, lorsque celle-ci le demande, tous les renseignements et documents dont elle a besoin pour s’acquitter de ses tâches au sens de l’art. 5, al. 2, let. e. Ils fournissent notamment des informations sur:
 
-2 La Banque nationale fixe les conditions générales auxquelles elle conclut les opé-
+- a. leur évaluation de l’évolution du marché et l’identification des facteurs de risque importants;
+- b. leur exposition aux facteurs de risque à déterminer par la Banque nationale;
+- c. leur capacité de résistance face aux atteintes portées à la stabilité du système financier.
 
-rations énumérées à l’al. 1.
-Art. 10
+<sup>2</sup> La Banque nationale informe la FINMA de son intention de demander des renseignements et des documents. Elle renonce à sa demande si les informations sont disponibles ailleurs ou accessibles facilement, notamment auprès de la FINMA.
 
-Opérations avec d’autres banques centrales et avec des organisations
-internationales
+<sup>3</sup>
 
-La Banque nationale peut entrer en relation avec des banques centrales étrangères et
-avec des organisations internationales et effectuer avec elles tous les types d’opérations bancaires, y compris les opérations de prêt et d’emprunt en francs suisses, en
-monnaies étrangères et en moyens de paiement internationaux.
-Art. 11
+Elle informe le participant aux marchés financiers concerné:
 
-Opérations pour le compte de la Confédération
+- a. du but de sa demande;
+- b. de la nature et de la portée des renseignements et des documents demandés;
+- c. de l’utilisation prévue des renseignements et des documents.
 
-1 La Banque nationale peut fournir des services bancaires à la Confédération. Ces
+<sup>4</sup> Elle communique à la FINMA le résultat de sa demande d’informations.
 
-services sont fournis contre une rétribution raisonnable; ils sont gratuits s’ils facili-
+## Section 2 Réserves minimales
 
-3
+###### Art. 17 But et champ d’application
 
-951.11
+<sup>1</sup> Les banques doivent détenir des réserves minimales en vue de contribuer au bon fonctionnement du marché monétaire.
 
-Instituts de crédit
+<sup>2</sup> La Banque nationale peut, au moyen d’une ordonnance, soumettre les émetteurs de monnaie électronique et d’autres émetteurs de moyens de paiement à l’obligation de détenir des réserves minimales, lorsque leur activité menace d’entraver gravement la mise en œuvre de la politique monétaire.
 
-tent la mise en œuvre de la politique monétaire. Les modalités sont fixées dans des
-conventions passées entre les services fédéraux et la Banque nationale.
-2 La Banque nationale ne peut ni accorder de crédits et de facilités de découvert à la
-Confédération, ni acquérir, à l’émission, des titres de la dette publique. Elle peut
-autoriser, contre des garanties suffisantes, des découverts de compte en cours de
-journée.
+###### Art. 18 Modalités
 
-Art. 12
+<sup>1</sup> La Banque nationale fixe le taux des réserves minimales que les banques doivent détenir en moyenne pour une période donnée. Sont considérés comme réserves minimales les pièces de monnaie, billets de banque et avoirs en comptes de virement à la Banque nationale que les banques détiennent en francs suisses.
 
-Détention de participations et de droits sociaux
+<sup>2</sup> Le taux des réserves minimales ne doit pas dépasser 4 % des engagements à court terme en francs suisses des banques. Sont considérés comme engagements à court terme les engagements à vue ou d’une durée résiduelle de trois mois au plus ainsi que les engagements résultant de dépôts de clients résiliables (sans les capitaux de la prévoyance liée). Dans la mesure où le but de la loi le permet, certaines catégories d’engagements peuvent être libérées partiellement ou totalement de l’obligation d’être couvertes par des réserves minimales.[^11]
 
-La Banque nationale peut participer au capital de sociétés ou d’autres personnes
-morales et acquérir des droits sociaux dans de telles sociétés, en tant que cela sert à
-l’accomplissement de ses tâches.
-Art. 13
+<sup>3</sup> La Banque nationale applique par analogie les dispositions sur les réserves minimales aux catégories de banques qui détiennent leurs liquidités de manière collective. Elle peut obliger des groupes bancaires à détenir sur une base consolidée les réserves minimales prescrites.
 
-Opérations pour les besoins de l’exploitation
+<sup>4</sup> Les banques fournissent régulièrement à la Banque nationale un relevé attestant la détention des réserves minimales prescrites.
 
-Outre les opérations relevant de ses tâches légales, la Banque nationale est autorisée
-à effectuer des opérations pour ses besoins d’exploitation et des opérations bancaires
-pour son personnel et ses institutions de prévoyance.
+<sup>5</sup> La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au préalable l’autorité suisse chargée de la surveillance des marchés financiers.
 
-Chapitre 3
-Section 1
+## Section 3[^12] Surveillance des infrastructures des marchés financiers d’importance systémique
 
-Attributions en matière de politique monétaire
-Statistiques
+###### Art. 19 Principe
 
-Art. 14
+<sup>1</sup> Pour préserver la stabilité du système financier, la Banque nationale surveille les contreparties centrales, les dépositaires centraux et les systèmes de paiement d’importance systémique au sens de l’art. 22 de la loi du 19 juin 2015 sur l’infrastructure des marchés financiers (LIMF)[^13] (infrastructures des marchés financiers d’importance systémique).
 
-Collecte de données statistiques
+<sup>2</sup>
 
-1 La Banque nationale collecte les données statistiques nécessaires à l’exécution de
+La surveillance porte également sur les infrastructures des marchés financiers d’importance systémique ayant leur siège à l’étranger si elles:
 
-ses tâches légales et à l’observation de l’évolution des marchés financiers.
-2 Dans la collecte des données statistiques, elle collabore avec les services compé-
+- a. possèdent des parties d’entreprises importantes ou ont des participants déterminants en Suisse;
+- b. compensent ou règlent des volumes de transactions importants en francs suisses.
 
-tents de la Confédération, en particulier l’Office fédéral de la statistique et l’Autorité
-fédérale de surveillance des marchés financiers, avec les autorités compétentes
-d’autres pays et avec des organisations internationales.4
-Art. 15
+###### Art. 20 Organisation et instruments
 
-Obligation de renseigner
+<sup>1</sup> Les contreparties centrales, les dépositaires centraux et les systèmes de paiement fournissent à la Banque nationale, lorsque celle-ci le demande, tous les renseignements et documents dont elle a besoin pour identifier à temps les risques menaçant la stabilité du système financier et évaluer l’importance systémique.
 
-1 Les banques, les infrastructures des marchés financiers, les établissements finan-
+<sup>2</sup> Les infrastructures des marchés financiers d’importance systémique et leurs sociétés d’audit sont tenues de fournir à la Banque nationale tous les renseignements et documents dont celle-ci a besoin pour accomplir ses tâches. Elles doivent également signaler immédiatement à la Banque nationale tout événement revêtant une importance essentielle pour la surveillance.
 
-ciers énumérés à l’art. 2, al. 1, de la loi fédérale du 15 juin 2018 sur les établissements financiers5 ainsi que les titulaires d’une autorisation énumérés à l’art. 13,
-al. 2, de la loi du 23 juin 2006 sur les placements collectifs6 sont tenus de fournir à la
-Banque nationale des données statistiques sur leurs activités.7
-4
+<sup>3</sup> La Banque nationale peut effectuer des audits directs auprès des infrastructures des marchés financiers d’importance systémique ou les faire effectuer par des sociétés d’audit mandatées par les infrastructures des marchés financiers conformément à l’art. 84 LIMF[^14].
 
-5
-6
-7
+<sup>4</sup> Si l’infrastructure des marchés financiers mandate une société d’audit, elle doit lui fournir toutes les informations dont celle-ci a besoin pour s’acquitter de ses tâches.
 
-4
+<sup>5</sup> La Banque nationale règle les modalités par voie d’ordonnance.
 
-Nouvelle teneur selon l’annexe ch. 13 de la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-RS 954.1
-RS 951.31
-Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
-financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
-FF 2015 8101).
+###### Art. 21 Collaboration avec des autorités étrangères
 
-L sur la Banque nationale
+La Banque nationale peut, à des fins de surveillance des infrastructures des marchés financiers d’importance systémique:
 
-951.11
+- a. collaborer avec des autorités de surveillance étrangères et leur demander des informations;
+- b.
+  transmettre aux autorités de surveillance étrangères des informations non accessibles au public concernant des infrastructures des marchés financiers d’importance systémique, pour autant que ces autorités:
+  - 1. utilisent de telles informations exclusivement à des fins de surveillance directe de ces infrastructures des marchés financiers ou de leurs participants, et qu’elles
+  - 2. soient liées par le secret de fonction ou par le secret professionnel.
 
-2 La Banque nationale peut collecter auprès d’autres personnes physiques et morales,
+## Section 4 Contrôle et sanctions
 
-notamment auprès des émetteurs d’instruments de paiement ou des exploitants de
-systèmes de traitement, de compensation et de règlement du trafic des paiements,
-des assurances, des institutions de prévoyance professionnelle, des sociétés de
-placement et des sociétés holding, des données statistiques relatives à leurs activités
-dans la mesure où ces données sont nécessaires pour suivre l’évolution des marchés
-financiers, pour acquérir une vue d’ensemble du trafic des paiements et pour établir
-la balance des paiements et la statistique de la position extérieure nette.8
-3 La Banque nationale fixe la nature de ces données et la fréquence de leur remise
+###### Art. 22 Contrôle du respect des obligations de renseigner et de détenir des réserves minimales
 
-dans une ordonnance; elle règle également l’organisation et la procédure après avoir
-consulté les personnes tenues de fournir les données.
-Art. 16
+<sup>1</sup> La Banque nationale invite les sociétés d’audit et les organismes de surveillance compétents à vérifier que l’obligation de renseigner et, en ce qui concerne les banques, l’obligation de détenir des réserves minimales sont respectées, et à en rendre compte à la Banque nationale. Si les sociétés d’audit et les organismes de surveillance constatent des irrégularités, notamment des données inexactes ou des infractions à l’obligation de détenir des réserves minimales, elles en informent la Banque nationale et l’autorité de surveillance compétente.[^15]
 
-Confidentialité
+<sup>2</sup> La Banque nationale peut vérifier ou faire vérifier par des sociétés d’audit ou des organismes de surveillance que les obligations de renseigner et de détenir des réserves minimales sont respectées. S’il y a infraction aux prescriptions, les coûts du contrôle sont à la charge de la personne soumise à l’obligation de renseigner ou de détenir des réserves minimales.[^16]
 
-1 La Banque nationale garde le secret sur les données qu’elle collecte.
-2 Elle publie les données collectées sous forme de statistiques. Ces données sont
+<sup>3</sup> S’il y a infraction à l’obligation de renseigner ou à l’obligation de fournir le relevé attestant la détention des réserves minimales prescrites, ou s’il y a obstruction à un contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au Département fédéral des finances (département).
 
-agrégées de manière à assurer leur confidentialité.
-3 Elle est autorisée à transmettre les données collectées, sous forme agrégée, aux
+###### Art. 23 Sanctions de droit administratif
 
-autorités et organisations visées à l’art. 14, al. 2.
-4 Elle est autorisée à échanger les données collectées avec les autorités suisses char-
+<sup>1</sup> Lorsqu’une banque ne détient pas les réserves minimales prescrites, elle verse des intérêts à la Banque nationale sur le montant manquant pour la durée de la détention de réserves insuffisantes. La Banque nationale fixe le taux d’intérêt déterminant; ce taux peut dépasser de 5 points au maximum le taux appliqué sur le marché monétaire aux crédits interbancaires pour la même période.
 
-gées de la surveillance des marchés financiers.
-5 Au demeurant la loi fédérale du 19 juin 1992 sur la protection des données9 est
+<sup>2</sup> Lorsque la Banque nationale constate qu’une infrastructure des marchés financiers d’importance systémique ne remplit pas les exigences spéciales visées à l’art. 23, LIMF[^17], elle en informe la FINMA ainsi que les autres autorités de surveillance suisses et étrangères compétentes. Elle respecte en l’occurrence les conditions fixées à l’art. 21, let. b, de la présente loi.[^18]
 
-applicable.
+<sup>3</sup>
 
-Section 1a10 Stabilité du système financier
-Art. 16a
-1 Les participants aux marchés financiers fournissent à la Banque nationale, lorsque
+La Banque nationale peut en outre:
 
-celle-ci le demande, tous les renseignements et documents dont elle a besoin pour
-s’acquitter de ses tâches au sens de l’art. 5, al. 2, let. e. Ils fournissent notamment
-des informations sur:
+- a. refuser à l’infrastructure des marchés financiers l’ouverture d’un compte à vue ou résilier un compte à vue existant;
+- b. si l’infrastructure refuse de se soumettre à une décision exécutoire, publier celle-ci dans la Feuille officielle suisse du commerce ou la porter d’une autre manière à la connaissance du public, à condition que cette mesure ait été précédée d’une mise en demeure.[^19]
 
-8
-9
-10
+###### Art. 24 Disposition pénale[^20]
 
-a.
+<sup>1</sup>
 
-leur évaluation de l’évolution du marché et l’identification des facteurs de
-risque importants;
+Sera puni d’une amende de 200 000 francs au plus quiconque, intentionnellement:[^21]
 
-b.
+- a. n’aura pas fourni à la Banque nationale les renseignements et relevés exigés en vertu du chap. 3 de la présente loi ou qui aura fourni des renseignements ou relevés non conformes, incomplets ou erronés;
+- b. aura fait obstruction à un contrôle effectué ou ordonné par la Banque nationale.
 
-leur exposition aux facteurs de risque à déterminer par la Banque nationale;
+<sup>2</sup> Si l’auteur a agi par négligence, il sera puni d’une amende de 100 000 francs au plus.
 
-c.
+<sup>3</sup> Les infractions sont poursuivies et jugées par le département conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^22].
 
-leur capacité de résistance face aux atteintes portées à la stabilité du système
-financier.
+<sup>3bis</sup>
 
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 235.1
-Introduite par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur le droit pénal administratif) aux conditions suivantes:
 
-5
+- a. l’enquête devrait rendre nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif des mesures d’instruction hors de proportion avec la peine encourue;
+- b. l’amende entrant en ligne de compte pour les infractions aux dispositions pénales de la présente loi ou de l’une des lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^23] ne dépasse pas 50 000 francs.[^24]
 
-951.11
+<sup>4</sup> La poursuite des infractions se prescrit par sept ans.[^25]
 
-Instituts de crédit
+# Chapitre 4 Dispositions relevant du droit de la société anonyme
 
-2 La Banque nationale informe la FINMA de son intention de demander des renseignements et des documents. Elle renonce à sa demande si les informations sont
-disponibles ailleurs ou accessibles facilement, notamment auprès de la FINMA.
-3 Elle informe le participant aux marchés financiers concerné:
+## Section 1 Organisation de la société anonyme
 
-a.
+###### Art. 25 Capital-actions et forme des actions
 
-du but de sa demande;
+<sup>1</sup> Le capital-actions de la Banque nationale est de 25 millions de francs. Il est divisé en 100 000 actions nominatives d’une valeur nominale de 250 francs. Les actions sont entièrement libérées.
 
-b.
+<sup>2</sup> En lieu et place d’actions, la Banque nationale peut émettre des certificats portant sur plusieurs actions. Elle peut en outre renoncer à l’impression et à la livraison de titres d’actions. Le conseil de banque règle les modalités.
 
-de la nature et de la portée des renseignements et des documents demandés;
+###### Art. 26 Registre des actions et restrictions à la transmissibilité
 
-c.
+<sup>1</sup> La Banque nationale ne reconnaît comme actionnaires que les personnes inscrites au registre des actions. Le conseil de banque règle les modalités de l’inscription.
 
-de l’utilisation prévue des renseignements et des documents.
+<sup>2</sup> L’inscription d’un actionnaire est limitée à 100 actions. Cette restriction ne s’applique pas aux collectivités et aux établissements suisses de droit public ni aux banques cantonales au sens de l’art. 3*a* de la loi du 8 novembre 1934 sur les banques[^26].
 
-4 Elle communique à la FINMA le résultat de sa demande d’informations.
+<sup>3</sup> L’inscription est refusée si l’acquéreur, en dépit de la demande de la Banque nationale, ne déclare pas expressément qu’il a acquis et qu’il détient les actions en son propre nom et pour son propre compte.
 
-Section 2
+###### Art. 27[^27] Dispositions régissant la cotation en bourse
 
-Réserves minimales
+Si les actions de la Banque nationale sont cotées à une bourse suisse, les organes compétents tiennent compte de la nature particulière de la Banque nationale dans l’application des dispositions régissant la cotation, notamment de celles qui concernent le contenu et la fréquence des informations financières à publier, de même que la publicité *ad hoc*.
 
-Art. 17
+###### Art. 28 Communications
 
-But et champ d’application
+La convocation de l’assemblée générale et les communications aux actionnaires sont faites par lettre envoyée aux adresses figurant dans le registre des actions et par une publication unique dans la Feuille officielle suisse du commerce.
 
-1 Les banques doivent détenir des réserves minimales en vue de contribuer au bon
+## Section 2 Détermination et répartition du bénéfice
 
-fonctionnement du marché monétaire.
-2 La Banque nationale peut, au moyen d’une ordonnance, soumettre les émetteurs de
+###### Art. 29[^28] Comptes annuels
 
-monnaie électronique et d’autres émetteurs de moyens de paiement à l’obligation de
-détenir des réserves minimales, lorsque leur activité menace d’entraver gravement la
-mise en œuvre de la politique monétaire.
-Art. 18
+Les comptes annuels de la Banque nationale, composés du compte de résultat, du bilan et de l’annexe, sont établis conformément aux dispositions du titre trente-deuxième du CO[^29] sur la comptabilité commerciale et la présentation des comptes. Dans la mesure où la nature particulière de la Banque nationale l’exige, il est possible de déroger aux règles du CO. La Banque nationale est notamment dispensée de dresser un tableau des flux de trésorerie.
 
-Modalités
+###### Art. 30 Détermination du bénéfice
 
-1 La Banque nationale fixe le taux des réserves minimales que les banques doivent
+<sup>1</sup> La Banque nationale constitue des provisions suffisantes pour maintenir les réserves monétaires au niveau requis par la politique monétaire. Ce faisant, elle se fonde sur l’évolution de l’économie suisse.
 
-détenir en moyenne pour une période donnée. Sont considérés comme réserves
-minimales les pièces de monnaie, billets de banque et avoirs en comptes de virement
-à la Banque nationale que les banques détiennent en francs suisses.
-2 Le taux des réserves minimales ne doit pas dépasser 4 % des engagements à court
+<sup>2</sup> Le produit restant représente le bénéfice pouvant être versé.
 
-terme en francs suisses des banques. Sont considérés comme engagements à court
-terme les engagements à vue ou d’une durée résiduelle de trois mois au plus ainsi
-que les engagements résultant de dépôts de clients résiliables (sans les capitaux de la
-prévoyance liée). Dans la mesure où le but de la loi le permet, certaines catégories
-d’engagements peuvent être libérées partiellement ou totalement de l’obligation
-d’être couvertes par des réserves minimales.11
-3 La Banque nationale applique par analogie les dispositions sur les réserves mini-
+###### Art. 31 Répartition du bénéfice
 
-males aux catégories de banques qui détiennent leurs liquidités de manière collective. Elle peut obliger des groupes bancaires à détenir sur une base consolidée les
-réserves minimales prescrites.
-4 Les banques fournissent régulièrement à la Banque nationale un relevé attestant la
+<sup>1</sup> Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du capital-actions est versé.
 
-détention des réserves minimales prescrites.
+<sup>2</sup> La part du bénéfice qui dépasse le dividende revient pour un tiers à la Confédération et pour deux tiers aux cantons. Le département et la Banque nationale conviennent pour une période donnée du montant annuel du bénéfice versé à la Confédération et aux cantons, dans le but d’assurer une répartition constante à moyen terme. Les cantons sont informés préalablement.
 
-11
+<sup>3</sup> La part revenant aux cantons est répartie en fonction de leur population résidante. Le Conseil fédéral règle les modalités après avoir entendu les cantons.[^30]
 
-6
+###### Art. 32 Liquidation
 
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+<sup>1</sup> La société anonyme Banque nationale suisse peut être liquidée par une loi fédérale. Cette dernière règle également la procédure de liquidation.
 
-L sur la Banque nationale
+<sup>2</sup> Si la Banque nationale est liquidée, les actionnaires reçoivent un montant correspondant à la valeur nominale de leurs actions, auquel s’ajoute un intérêt équitable pour la période postérieure à l’entrée en vigueur de la décision de liquidation. Ils n’ont aucun autre droit au patrimoine de la Banque nationale. Le solde du patrimoine est attribué à la nouvelle banque nationale.
 
-951.11
+# Chapitre 5 Organisation
 
-5 La Banque nationale fixe les modalités dans une ordonnance. Elle consulte au pré-
+## Section 1 Organes
 
-alable l’autorité suisse chargée de la surveillance des marchés financiers.
+###### Art. 33
 
-Section 312
-Surveillance des infrastructures des marchés financiers d’importance
-systémique
-Art. 19
+Les organes de la Banque nationale sont l’assemblée générale des actionnaires, le conseil de banque, la direction générale et l’organe de révision.
 
-Principe
+## Section 2 Assemblée générale
 
-1 Pour préserver la stabilité du système financier, la Banque nationale surveille les
+###### Art. 34 Fonctionnement
 
-contreparties centrales, les dépositaires centraux et les systèmes de paiement d’importance systémique au sens de l’art. 22 de la loi du 19 juin 2015 sur l’infrastructure
-des marchés financiers (LIMF)13 (infrastructures des marchés financiers d’importance systémique).
-2 La
+<sup>1</sup> L’assemblée générale ordinaire a lieu chaque année, au plus tard à fin juin.
 
-surveillance porte également sur les infrastructures des marchés financiers
-d’importance systémique ayant leur siège à l’étranger si elles:
-a.
+<sup>2</sup> Les assemblées générales extraordinaires sont convoquées sur décision du conseil de banque, sur demande de l’organe de révision ou si des actionnaires représentant ensemble 10 % au moins du capital-actions le requièrent par écrit en indiquant les objets à inscrire à l’ordre du jour ainsi que leurs propositions.
 
-possèdent des parties d’entreprises importantes ou ont des participants déterminants en Suisse;
+###### Art. 35 Convocation et ordre du jour
 
-b.
+<sup>1</sup> Le président du conseil de banque convoque l’assemblée générale, par écrit, 20 jours au moins avant la date de la réunion.
 
-compensent ou règlent des volumes de transactions importants en francs
-suisses.
+<sup>2</sup> La convocation précise les objets portés à l’ordre du jour et les propositions du conseil de banque. Sont également portées à l’ordre du jour les propositions présentées par 20 actionnaires au moins, pour autant que ces propositions aient été soumises au président du conseil de banque par écrit et suffisamment tôt avant l’envoi de la convocation.
 
-Art. 20
+<sup>3</sup> Aucune décision ne peut être prise sur des objets qui n’ont pas été portés à l’ordre du jour.
 
-Organisation et instruments
-
-1 Les contreparties centrales, les dépositaires centraux et les systèmes de paiement
-
-fournissent à la Banque nationale, lorsque celle-ci le demande, tous les renseignements et documents dont elle a besoin pour identifier à temps les risques menaçant
-la stabilité du système financier et évaluer l’importance systémique.
-2 Les infrastructures des marchés financiers d’importance systémique et leurs socié-
-
-tés d’audit sont tenues de fournir à la Banque nationale tous les renseignements et
-documents dont celle-ci a besoin pour accomplir ses tâches. Elles doivent également
-signaler immédiatement à la Banque nationale tout événement revêtant une importance essentielle pour la surveillance.
-3 La Banque nationale peut effectuer des audits directs auprès des infrastructures des
-
-marchés financiers d’importance systémique ou les faire effectuer par des sociétés
-d’audit mandatées par les infrastructures des marchés financiers conformément à
-l’art. 84 LIMF14.
-4 Si l’infrastructure des marchés financiers mandate une société d’audit, elle doit lui
-
-fournir toutes les informations dont celle-ci a besoin pour s’acquitter de ses tâches.
-5 La Banque nationale règle les modalités par voie d’ordonnance.
-
-12
-13
-14
-
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 958.1
-RS 958.1
-
-7
-
-951.11
-
-Instituts de crédit
-
-Art. 21
-
-Collaboration avec des autorités étrangères
-
-La Banque nationale peut, à des fins de surveillance des infrastructures des marchés
-financiers d’importance systémique:
-a.
-
-collaborer avec des autorités de surveillance étrangères et leur demander des
-informations;
-
-b.
-
-transmettre aux autorités de surveillance étrangères des informations non accessibles au public concernant des infrastructures des marchés financiers
-d’importance systémique, pour autant que ces autorités:
-1. utilisent de telles informations exclusivement à des fins de surveillance
-directe de ces infrastructures des marchés financiers ou de leurs participants, et qu’elles
-2. soient liées par le secret de fonction ou par le secret professionnel.
-
-Section 4
-
-Contrôle et sanctions
-
-Art. 22
-
-Contrôle du respect des obligations de renseigner et de détenir des
-réserves minimales
-
-1 La Banque nationale invite les sociétés d’audit et les organismes de surveillance
-
-compétents à vérifier que l’obligation de renseigner et, en ce qui concerne les
-banques, l’obligation de détenir des réserves minimales sont respectées, et à en
-rendre compte à la Banque nationale. Si les sociétés d’audit et les organismes de
-surveillance constatent des irrégularités, notamment des données inexactes ou des
-infractions à l’obligation de détenir des réserves minimales, elles en informent la
-Banque nationale et l’autorité de surveillance compétente.15
-2 La Banque nationale peut vérifier ou faire vérifier par des sociétés d’audit ou des
-
-organismes de surveillance que les obligations de renseigner et de détenir des réserves minimales sont respectées. S’il y a infraction aux prescriptions, les coûts du
-contrôle sont à la charge de la personne soumise à l’obligation de renseigner ou de
-détenir des réserves minimales.16
-3 S’il y a infraction à l’obligation de renseigner ou à l’obligation de fournir le relevé
-
-attestant la détention des réserves minimales prescrites, ou s’il y a obstruction à un
-contrôle ordonné ou effectué par la Banque nationale, celle-ci dénonce le cas au
-Département fédéral des finances (département).
-
-15
-
-16
-
-8
-
-Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
-financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
-FF 2015 8101).
-Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements
-financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631;
-FF 2015 8101).
-
-L sur la Banque nationale
-
-Art. 23
-
-951.11
-
-Sanctions de droit administratif
-
-1 Lorsqu’une banque ne détient pas les réserves minimales prescrites, elle verse des
-
-intérêts à la Banque nationale sur le montant manquant pour la durée de la détention
-de réserves insuffisantes. La Banque nationale fixe le taux d’intérêt déterminant; ce
-taux peut dépasser de 5 points au maximum le taux appliqué sur le marché monétaire aux crédits interbancaires pour la même période.
-2 Lorsque la Banque nationale constate qu’une infrastructure des marchés financiers
-
-d’importance systémique ne remplit pas les exigences spéciales visées à l’art. 23,
-LIMF17, elle en informe la FINMA ainsi que les autres autorités de surveillance
-suisses et étrangères compétentes. Elle respecte en l’occurrence les conditions fixées
-à l’art. 21, let. b, de la présente loi.18
-3 La Banque nationale peut en outre:
-
-a.
-
-refuser à l’infrastructure des marchés financiers l’ouverture d’un compte à
-vue ou résilier un compte à vue existant;
-
-b.
-
-si l’infrastructure refuse de se soumettre à une décision exécutoire, publier
-celle-ci dans la Feuille officielle suisse du commerce ou la porter d’une autre
-manière à la connaissance du public, à condition que cette mesure ait été
-précédée d’une mise en demeure.19
-
-Art. 24
-
-Disposition pénale20
-
-1 Sera
-
-puni d’une amende de 200 000 francs au plus quiconque, intentionnellement:21
-a.
-
-n’aura pas fourni à la Banque nationale les renseignements et relevés exigés
-en vertu du chap. 3 de la présente loi ou qui aura fourni des renseignements
-ou relevés non conformes, incomplets ou erronés;
-
-b.
-
-aura fait obstruction à un contrôle effectué ou ordonné par la Banque nationale.
-
-2 Si l’auteur a agi par négligence, il sera puni d’une amende de 100 000 francs au
-
-plus.
-3 Les infractions sont poursuivies et jugées par le département conformément aux
-
-dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif22.
-
-17
-18
-19
-20
-
-21
-22
-
-RS 958.1
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal, dans la teneur de la LF du
-13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 313.0
-
-9
-
-951.11
-
-Instituts de crédit
-
-3bis Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars
-1974 sur le droit pénal administratif) aux conditions suivantes:
-
-a.
-
-l’enquête devrait rendre nécessaires à l’égard des personnes punissables selon l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif
-des mesures d’instruction hors de proportion avec la peine encourue;
-
-b.
-
-l’amende entrant en ligne de compte pour les infractions aux dispositions
-pénales de la présente loi ou de l’une des lois sur les marchés financiers visées à l’art. 1 de la loi du 22 juin 2007 sur la surveillance des marchés financiers23 ne dépasse pas 50 000 francs.24
-
-4 La poursuite des infractions se prescrit par sept ans.25
-
-Chapitre 4
-Section 1
-
-Dispositions relevant du droit de la société anonyme
-Organisation de la société anonyme
-
-Art. 25
-
-Capital-actions et forme des actions
-
-1 Le capital-actions de la Banque nationale est de 25 millions de francs. Il est divisé
-
-en 100 000 actions nominatives d’une valeur nominale de 250 francs. Les actions
-sont entièrement libérées.
-2 En lieu et place d’actions, la Banque nationale peut émettre des certificats portant
-
-sur plusieurs actions. Elle peut en outre renoncer à l’impression et à la livraison de
-titres d’actions. Le conseil de banque règle les modalités.
-Art. 26
-
-Registre des actions et restrictions à la transmissibilité
-
-1 La Banque nationale ne reconnaît comme actionnaires que les personnes inscrites
-
-au registre des actions. Le conseil de banque règle les modalités de l’inscription.
-2 L’inscription
-
-d’un actionnaire est limitée à 100 actions. Cette restriction ne
-s’applique pas aux collectivités et aux établissements suisses de droit public ni aux
-banques cantonales au sens de l’art. 3a de la loi du 8 novembre 1934 sur les banques26.
-3 L’inscription est refusée si l’acquéreur, en dépit de la demande de la Banque natio-
-
-nale, ne déclare pas expressément qu’il a acquis et qu’il détient les actions en son
-propre nom et pour son propre compte.
-
-23
-24
-25
-26
-
-10
-
-RS 956.1
-Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 952.0
-
-L sur la Banque nationale
-
-Art. 2727
-
-951.11
-
-Dispositions régissant la cotation en bourse
-
-Si les actions de la Banque nationale sont cotées à une bourse suisse, les organes
-compétents tiennent compte de la nature particulière de la Banque nationale dans
-l’application des dispositions régissant la cotation, notamment de celles qui concernent le contenu et la fréquence des informations financières à publier, de même que
-la publicité ad hoc.
-Art. 28
-
-Communications
-
-La convocation de l’assemblée générale et les communications aux actionnaires sont
-faites par lettre envoyée aux adresses figurant dans le registre des actions et par une
-publication unique dans la Feuille officielle suisse du commerce.
-
-Section 2
-
-Détermination et répartition du bénéfice
-
-Art. 2928
-
-Comptes annuels
-
-Les comptes annuels de la Banque nationale, composés du compte de résultat, du
-bilan et de l’annexe, sont établis conformément aux dispositions du titre trentedeuxième du CO29 sur la comptabilité commerciale et la présentation des comptes.
-Dans la mesure où la nature particulière de la Banque nationale l’exige, il est possible de déroger aux règles du CO. La Banque nationale est notamment dispensée de
-dresser un tableau des flux de trésorerie.
-Art. 30
-
-Détermination du bénéfice
-
-1 La Banque nationale constitue des provisions suffisantes pour maintenir les réser-
-
-ves monétaires au niveau requis par la politique monétaire. Ce faisant, elle se fonde
-sur l’évolution de l’économie suisse.
-2 Le produit restant représente le bénéfice pouvant être versé.
-
-Art. 31
-
-Répartition du bénéfice
-
-1 Sur le bénéfice porté au bilan, un dividende représentant au maximum 6 % du
-
-capital-actions est versé.
-2 La part du bénéfice qui dépasse le dividende revient pour un tiers à la Confédéra-
-
-tion et pour deux tiers aux cantons. Le département et la Banque nationale conviennent pour une période donnée du montant annuel du bénéfice versé à la Confédération et aux cantons, dans le but d’assurer une répartition constante à moyen terme.
-Les cantons sont informés préalablement.
-27
-28
-29
-
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 220
-
-11
-
-951.11
-
-Instituts de crédit
-
-3 La part revenant aux cantons est répartie en fonction de leur population résidante.
-
-Le Conseil fédéral règle les modalités après avoir entendu les cantons.30
-Art. 32
-
-Liquidation
-
-1 La société anonyme Banque nationale suisse peut être liquidée par une loi fédérale.
-
-Cette dernière règle également la procédure de liquidation.
-2 Si la Banque nationale est liquidée, les actionnaires reçoivent un montant corres-
-
-pondant à la valeur nominale de leurs actions, auquel s’ajoute un intérêt équitable
-pour la période postérieure à l’entrée en vigueur de la décision de liquidation. Ils
-n’ont aucun autre droit au patrimoine de la Banque nationale. Le solde du patrimoine est attribué à la nouvelle banque nationale.
-
-Chapitre 5
-Section 1
-
-Organisation
-Organes
-
-Art. 33
-Les organes de la Banque nationale sont l’assemblée générale des actionnaires, le
-conseil de banque, la direction générale et l’organe de révision.
-
-Section 2
-
-Assemblée générale
-
-Art. 34
-
-Fonctionnement
-
-1 L’assemblée générale ordinaire a lieu chaque année, au plus tard à fin juin.
-2 Les assemblées générales extraordinaires sont convoquées sur décision du conseil
-
-de banque, sur demande de l’organe de révision ou si des actionnaires représentant
-ensemble 10 % au moins du capital-actions le requièrent par écrit en indiquant les
-objets à inscrire à l’ordre du jour ainsi que leurs propositions.
-Art. 35
-
-Convocation et ordre du jour
-
-1 Le
-
-président du conseil de banque convoque l’assemblée générale, par écrit,
-20 jours au moins avant la date de la réunion.
-
-2 La convocation précise les objets portés à l’ordre du jour et les propositions du
-
-conseil de banque. Sont également portées à l’ordre du jour les propositions présentées par 20 actionnaires au moins, pour autant que ces propositions aient été soumises au président du conseil de banque par écrit et suffisamment tôt avant l’envoi de
-la convocation.
-30
-
-12
-
-Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
-
-L sur la Banque nationale
-
-951.11
-
-3 Aucune décision ne peut être prise sur des objets qui n’ont pas été portés à l’ordre
-du jour.
-
-Art. 36
-
-Attributions
+###### Art. 36 Attributions
 
 L’assemblée générale a les attributions suivantes:
-a.
 
-elle élit cinq membres du conseil de banque;
+- a. elle élit cinq membres du conseil de banque;
+- b. elle élit l’organe de révision;
+- c. elle approuve le rapport annuel et les comptes annuels;
+- d. elle décide de l’affectation du bénéfice porté au bilan;
+- e. elle donne décharge au conseil de banque;
+- f. elle peut soumettre au Conseil fédéral, à l’intention de l’Assemblée fédérale, des propositions de révision de la présente loi ou de liquidation de la Banque nationale.
 
-b.
+###### Art. 37 Participation
 
-elle élit l’organe de révision;
+<sup>1</sup> Tout actionnaire inscrit au registre des actions est autorisé à participer à l’assemblée générale.
 
-c.
+<sup>2</sup> Tout actionnaire peut autoriser par écrit un autre actionnaire à le représenter à l’assemblée générale.
 
-elle approuve le rapport annuel et les comptes annuels;
+###### Art. 38 Décisions
 
-d.
+<sup>1</sup> L’assemblée générale prend ses décisions et procède aux élections à la majorité absolue des voix attribuées aux actions représentées. En cas d’égalité des voix, le président a voix prépondérante.
 
-elle décide de l’affectation du bénéfice porté au bilan;
+<sup>2</sup> Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur décision du président ou sur demande de 20 actionnaires présents.
 
-e.
+## Section 3 Conseil de banque
 
-elle donne décharge au conseil de banque;
+###### Art. 39 Nomination et durée du mandat
 
-f.
+<sup>1</sup> Le conseil de banque se compose de onze membres. Le Conseil fédéral nomme six membres et l’assemblée générale en élit cinq.
 
-elle peut soumettre au Conseil fédéral, à l’intention de l’Assemblée fédérale,
-des propositions de révision de la présente loi ou de liquidation de la Banque
-nationale.
+<sup>2</sup> Le Conseil fédéral désigne le président et le vice-président.
 
-Art. 37
+<sup>3</sup> La durée du mandat est de quatre ans.
 
-Participation
+<sup>4</sup> Le mandat des membres du conseil de banque est renouvelable. La durée totale de leur mandat ne peut excéder douze ans.
 
-1 Tout actionnaire inscrit au registre des actions est autorisé à participer à l’assem-
+###### Art. 40 Conditions
 
-blée générale.
-2 Tout actionnaire peut autoriser par écrit un autre actionnaire à le représenter à
+<sup>1</sup> Les membres du conseil de banque doivent être de nationalité suisse, bénéficier d’une réputation irréprochable et avoir des connaissances reconnues dans les domaines des services bancaires et financiers, de la gestion d’entreprises, de la politique économique ou des sciences. Ils ne sont pas tenus d’être actionnaires.
 
-l’assemblée générale.
-Art. 38
+<sup>2</sup> Les différentes régions géographiques et linguistiques du pays doivent y être représentées équitablement.
 
-Décisions
+###### Art. 41 Démission, révocation et remplacement de membres
 
-1 L’assemblée générale prend ses décisions et procède aux élections à la majorité
+<sup>1</sup> Les membres du conseil de banque peuvent démissionner en tout temps en respectant un délai de préavis de trois mois. La démission doit être notifiée au président du conseil de banque.
 
-absolue des voix attribuées aux actions représentées. En cas d’égalité des voix, le
-président a voix prépondérante.
-2 Les votes et les élections ont lieu à main levée. Ils ont lieu au scrutin secret sur
-décision du président ou sur demande de 20 actionnaires présents.
+<sup>2</sup> En cas de vacance, les membres nommés par le Conseil fédéral sont remplacés le plus rapidement possible; ceux qui ont été élus par l’assemblée générale sont remplacés lors de l’assemblée générale suivante. Les remplaçants sont nommés pour le reste de la durée du mandat.
 
-Section 3
+<sup>3</sup> Le Conseil fédéral peut révoquer un membre qu’il a nommé si ce dernier ne remplit plus les conditions nécessaires à l’exercice de son mandat ou s’il a commis une faute grave. En pareil cas, il nomme un remplaçant conformément à l’al. 2.
 
-Conseil de banque
+###### Art. 42 Tâches
 
-Art. 39
+<sup>1</sup> Le conseil de banque surveille et contrôle la gestion des affaires de la Banque nationale; il s’assure en particulier que la loi, les règlements et les directives sont respectés.
 
-Nomination et durée du mandat
+<sup>2</sup>
 
-1 Le conseil de banque se compose de onze membres. Le Conseil fédéral nomme six
+Il a notamment les tâches suivantes:
 
-membres et l’assemblée générale en élit cinq.
-2 Le Conseil fédéral désigne le président et le vice-président.
-3 La durée du mandat est de quatre ans.
-4 Le mandat des membres du conseil de banque est renouvelable. La durée totale de
+- a. il définit l’organisation interne de la Banque nationale et, en particulier, adopte le règlement d’organisation, qu’il soumet à l’approbation du Conseil fédéral;
+- b. il décide de la création ou de la suppression de succursales, d’agences et de représentations;
+- c. il peut constituer des conseils consultatifs auprès des comptoirs de la Banque nationale pour observer l’évolution économique régionale;
+- d. il approuve le niveau des provisions;
+- e. il surveille le placement des actifs et la gestion des risques;
+- f. il adopte le rapport annuel et les comptes annuels à l’intention du Conseil fédéral et de l’assemblée générale;
+- g. il prépare l’assemblée générale et exécute ses décisions;
+- h. il établit les propositions de nomination des membres de la direction générale et de leurs suppléants et peut proposer des révocations au Conseil fédéral;
+- i. il nomme les membres de la direction dans les sièges, les succursales et les représentations; ces membres sont engagés par contrat de droit privé;
+- j. il fixe dans un règlement le montant des indemnités de ses membres ainsi que le salaire des membres de la direction générale; l’art. 6*a*, al. 1 à 6, de la loi du 24 mars 2000 sur le personnel de la Confédération[^31] est applicable par analogie;
+- k. il fixe dans un règlement les principes régissant la rémunération du personnel;
+- l. il fixe dans un règlement les dispositions régissant le droit de signer au nom de la Banque nationale.
 
-leur mandat ne peut excéder douze ans.
+<sup>3</sup> Le conseil de banque décide de toutes les affaires que la loi ou le règlement d’organisation n’attribuent pas à un autre organe.
 
-13
+## Section 4 Direction générale
 
-951.11
-Art. 40
+###### Art. 43 Nomination et durée du mandat
 
-Instituts de crédit
+<sup>1</sup> La direction générale est composée de trois membres. Ces derniers sont assistés de suppléants.
 
-Conditions
+<sup>2</sup> Les membres de la direction générale et leurs suppléants sont nommés par le Conseil fédéral sur proposition du conseil de banque. Ils sont nommés pour six ans. Leur mandat est renouvelable.
 
-1 Les membres du conseil de banque doivent être de nationalité suisse, bénéficier
+<sup>3</sup> Le Conseil fédéral désigne le président et le vice-président.
 
-d’une réputation irréprochable et avoir des connaissances reconnues dans les domaines des services bancaires et financiers, de la gestion d’entreprises, de la politique
-économique ou des sciences. Ils ne sont pas tenus d’être actionnaires.
-2 Les différentes régions géographiques et linguistiques du pays doivent y être représentées équitablement.
+###### Art. 44 Conditions
 
-Art. 41
+<sup>1</sup> Les membres de la direction générale doivent bénéficier d’une réputation irréprochable et avoir une expérience reconnue dans les domaines monétaire, bancaire et financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
 
-Démission, révocation et remplacement de membres
+<sup>2</sup> Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni aucune fonction au service de la Confédération ou d’un canton. Le conseil de banque peut autoriser des exceptions si l’exercice de tels mandats est utile à l’accomplissement des tâches de la Banque nationale.
 
-1 Les membres du conseil de banque peuvent démissionner en tout temps en respec-
+<sup>3</sup> Les conditions définies dans le présent article s’appliquent également aux suppléants des membres de la direction générale.
 
-tant un délai de préavis de trois mois. La démission doit être notifiée au président du
-conseil de banque.
-2 En cas de vacance, les membres nommés par le Conseil fédéral sont remplacés le
+###### Art. 45 Révocation et nomination d’un remplaçant
 
-plus rapidement possible; ceux qui ont été élus par l’assemblée générale sont remplacés lors de l’assemblée générale suivante. Les remplaçants sont nommés pour le
-reste de la durée du mandat.
-3 Le Conseil fédéral peut révoquer un membre qu’il a nommé si ce dernier ne rem-
+<sup>1</sup> Un membre de la direction générale ou un suppléant peut être révoqué par le Conseil fédéral pendant la durée de son mandat, sur proposition du conseil de banque, s’il ne remplit plus les conditions nécessaires à l’exercice de son mandat ou s’il a commis une faute grave.
 
-plit plus les conditions nécessaires à l’exercice de son mandat ou s’il a commis une
-faute grave. En pareil cas, il nomme un remplaçant conformément à l’al. 2.
-Art. 42
+<sup>2</sup> En pareil cas, le Conseil fédéral nomme un remplaçant conformément à l’art. 43. Le remplaçant est nommé pour le reste de la durée du mandat.
 
-Tâches
+###### Art. 46 Tâches
 
-1 Le conseil de banque surveille et contrôle la gestion des affaires de la Banque
+<sup>1</sup> La direction générale est l’organe exécutif suprême de la Banque nationale. Elle représente la Banque nationale auprès du public et assume l’obligation de rendre compte prévue à l’art. 7.
 
-nationale; il s’assure en particulier que la loi, les règlements et les directives sont
-respectés.
-2 Il a notamment les tâches suivantes:
+<sup>2</sup>
 
-14
+La direction générale a notamment les tâches suivantes:
 
-a.
+- a. elle prend les décisions de politique monétaire sur les plans stratégique et opérationnel;
+- b. elle fixe la composition des réserves monétaires nécessaires, y compris la part en or;
+- c. elle statue sur le placement des actifs;
+- d. elle exerce les attributions en matière de politique monétaire définies au chap. 3;
+- e. elle remplit les tâches relevant de la coopération monétaire internationale;
+- f. elle fixe les salaires du personnel des sièges, des succursales et des représentations; ce personnel est engagé par contrat de droit privé;
+- g. elle désigne les employés auxquels elle confère la procuration ou le mandat commercial.
 
-il définit l’organisation interne de la Banque nationale et, en particulier,
-adopte le règlement d’organisation, qu’il soumet à l’approbation du Conseil
-fédéral;
+<sup>3</sup> La répartition des tâches est fixée dans le règlement d’organisation.
 
-b.
+## Section 5 Organe de révision
 
-il décide de la création ou de la suppression de succursales, d’agences et de
-représentations;
+###### Art. 47 Élection et conditions
 
-c.
+<sup>1</sup> L’assemblée générale élit l’organe de révision. Cet organe peut être constitué d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour un an. Leur mandat est renouvelable.
 
-il peut constituer des conseils consultatifs auprès des comptoirs de la Banque
-nationale pour observer l’évolution économique régionale;
+<sup>2</sup> Les réviseurs doivent avoir les qualifications professionnelles particulières définies à l’art. 727*b* CO[^32]; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
 
-d.
+###### Art. 48 Tâches
 
-il approuve le niveau des provisions;
+<sup>1</sup> L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposition d’affectation du bénéfice porté au bilan sont conformes aux exigences légales.
 
-e.
+<sup>2</sup> L’organe de révision peut se renseigner en tout temps sur la gestion de la Banque nationale. Celle-ci tient tous les documents usuels à sa disposition et lui donne toutes les informations dont il a besoin pour remplir son obligation de vérification.
 
-il surveille le placement des actifs et la gestion des risques;
+## Section 6 Obligation de garder le secret, traitement de données personnelles, échange d’informations et responsabilité[^33]
 
-f.
+###### Art. 49 Obligation de garder le secret
 
-il adopte le rapport annuel et les comptes annuels à l’intention du Conseil
-fédéral et de l’assemblée générale;
+<sup>1</sup> Les membres des organes et les employés de la Banque nationale ainsi que les personnes mandatées par celle-ci sont tenus de garder le secret de fonction et le secret d’affaires.
 
-g.
+<sup>2</sup> Ils restent tenus de garder le secret de fonction et le secret d’affaires après que leur mandat ou leurs rapports de travail ont pris fin.
 
-il prépare l’assemblée générale et exécute ses décisions;
+<sup>3</sup> Toute personne qui viole le secret de fonction ou le secret d’affaires est punie d’une peine privative de liberté n’excédant pas trois ans ou d’une peine pécuniaire.[^34]
 
-h.
+<sup>4</sup> N’est pas punissable la personne qui a divulgué un secret avec le consentement écrit de l’autorité supérieure.
 
-il établit les propositions de nomination des membres de la direction générale et de leurs suppléants et peut proposer des révocations au Conseil fédéral;
+###### Art. 49a[^35] Traitement de données personnelles
 
-L sur la Banque nationale
+Pour accomplir ses tâches légales, la Banque nationale peut traiter des données personnelles, y compris des données sensibles.
 
-951.11
+###### Art. 50[^36] Collaboration avec les autorités suisses
 
-i.
+<sup>1</sup> La Banque nationale est autorisée à transmettre aux autorités suisses chargées de la surveillance des marchés financiers les informations non accessibles au public dont elles ont besoin pour s’acquitter de leurs tâches.
 
-il nomme les membres de la direction dans les sièges, les succursales et les
-représentations; ces membres sont engagés par contrat de droit privé;
+<sup>2</sup> Elle peut également échanger avec le Département fédéral des finances des informations non accessibles au public sur certains participants aux marchés financiers si cela sert à maintenir la stabilité du système financier.
 
-j.
+###### Art. 50a[^37] Collaboration avec les banques centrales étrangères
 
-il fixe dans un règlement le montant des indemnités de ses membres ainsi
-que le salaire des membres de la direction générale; l’art. 6a, al. 1 à 6, de la
-loi du 24 mars 2000 sur le personnel de la Confédération31 est applicable par
-analogie;
+<sup>1</sup> Pour remplir les tâches qui lui sont assignées en vertu de l’art. 5, la Banque nationale peut collaborer avec les banques centrales étrangères et la Banque des règlements internationaux (BRI).
 
-k.
+<sup>2</sup>
 
-il fixe dans un règlement les principes régissant la rémunération du personnel;
+Elle ne peut transmettre aux banques centrales étrangères et à la BRI des informations non accessibles au public relatives à certains participants aux marchés financiers que si:
 
-l.
+- a. ces informations sont utilisées exclusivement pour accomplir des tâches qui correspondent à celles de la Banque nationale;
+- b. le maintien du secret est garanti.
 
-il fixe dans un règlement les dispositions régissant le droit de signer au nom
-de la Banque nationale.
+###### Art. 50b[^38] Collaboration avec les organisations et les organes internationaux
 
-3 Le conseil de banque décide de toutes les affaires que la loi ou le règlement
+<sup>1</sup> Pour remplir les tâches qui lui sont assignées en vertu de l’art. 5, la Banque nationale peut participer aux initiatives multilatérales d’organisations et d’organes internationaux donnant lieu à l’échange d’informations.
 
-d’organisation n’attribuent pas à un autre organe.
+<sup>2</sup> Dans le cas d’initiatives multilatérales ayant une portée importante pour la place financière suisse, la participation à l’échange d’informations a lieu en accord avec le Département fédéral des finances.
 
-Section 4
+<sup>3</sup> Lorsqu’elle participe à l’échange d’informations, la Banque nationale ne peut transmettre des informations non accessibles au public aux organisations et aux organes internationaux que si le maintien du secret est garanti.
 
-Direction générale
+<sup>4</sup> La Banque nationale convient avec les organisations et les organes internationaux de l’utilisation exacte des informations communiquées et de leur transmission éventuelle. L’al. 3 est réservé.
 
-Art. 43
+###### Art. 51 Responsabilité
 
-Nomination et durée du mandat
+<sup>1</sup> La responsabilité de la Banque nationale, de ses organes et de ses employés est régie par la loi du 14 mars 1958 sur la responsabilité[^39].
 
-1 La direction générale est composée de trois membres. Ces derniers sont assistés de
+<sup>2</sup> Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de ses organes et de ses employés est régie par le droit privé.
 
-suppléants.
-2 Les membres de la direction générale et leurs suppléants sont nommés par le
+# Chapitre 6 Procédure et voies de droit
 
-Conseil fédéral sur proposition du conseil de banque. Ils sont nommés pour six ans.
-Leur mandat est renouvelable.
-3 Le Conseil fédéral désigne le président et le vice-président.
+###### Art. 52 Décisions
 
-Art. 44
+<sup>1</sup> Les décisions prises par la Banque nationale en vertu des art. 15, 16*a*, 18, 20, 22 et 23 de la présente loi, de l’art. 8 de la loi du 8 novembre 1934 sur les banques[^40] ainsi que des art. 23 et 25, LIMF[^41] sont rendues sous la forme de décisions sujettes à recours.[^42]
 
-Conditions
+<sup>2</sup> Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^43].
 
-1 Les membres de la direction générale doivent bénéficier d’une réputation irrépro-
+###### Art. 53[^44] Voies de droit[^45]
 
-chable et avoir une expérience reconnue dans les domaines monétaire, bancaire et
-financier. Ils doivent être de nationalité suisse et avoir leur domicile en Suisse.
-2 Ils ne peuvent exercer aucune autre activité professionnelle ou commerciale ni
+<sup>1</sup> Les voies de droit contre les décisions de la Banque nationale sont régies par les dispositions générales de la procédure fédérale.[^46]
 
-aucune fonction au service de la Confédération ou d’un canton. Le conseil de
-banque peut autoriser des exceptions si l’exercice de tels mandats est utile à
-l’accomplissement des tâches de la Banque nationale.
-3 Les conditions définies dans le présent article s’appliquent également aux sup-
+<sup>1bis</sup> La Banque nationale a qualité pour recourir devant le Tribunal fédéral.[^47]
 
-pléants des membres de la direction générale.
-Art. 45
+<sup>2</sup> Une action peut être portée devant le Tribunal fédéral en cas de contestation opposant la Confédération aux cantons au sujet de la convention sur la répartition du bénéfice visée à l’art. 31.
 
-Révocation et nomination d’un remplaçant
+###### Art. 54 Juridiction civile
 
-1 Un membre de la direction générale ou un suppléant peut être révoqué par le
+Les contestations de droit privé entre la Banque nationale et les tiers ressortissent aux tribunaux civils.
 
-Conseil fédéral pendant la durée de son mandat, sur proposition du conseil de banque, s’il ne remplit plus les conditions nécessaires à l’exercice de son mandat ou s’il
-a commis une faute grave.
-31
+# Chapitre 7 Dispositions finales
 
-RS 172.220.1
+## Section 1 Abrogation et modification du droit en vigueur
 
-15
+###### Art. 55
 
-951.11
-
-Instituts de crédit
-
-2 En pareil cas, le Conseil fédéral nomme un remplaçant conformément à l’art. 43.
-
-Le remplaçant est nommé pour le reste de la durée du mandat.
-Art. 46
-
-Tâches
-
-1 La direction générale est l’organe exécutif suprême de la Banque nationale. Elle
-
-représente la Banque nationale auprès du public et assume l’obligation de rendre
-compte prévue à l’art. 7.
-2 La direction générale a notamment les tâches suivantes:
-
-a.
-
-elle prend les décisions de politique monétaire sur les plans stratégique et
-opérationnel;
-
-b.
-
-elle fixe la composition des réserves monétaires nécessaires, y compris la
-part en or;
-
-c.
-
-elle statue sur le placement des actifs;
-
-d.
-
-elle exerce les attributions en matière de politique monétaire définies au
-chap. 3;
-
-e.
-
-elle remplit les tâches relevant de la coopération monétaire internationale;
-
-f.
-
-elle fixe les salaires du personnel des sièges, des succursales et des représentations; ce personnel est engagé par contrat de droit privé;
-
-g.
-
-elle désigne les employés auxquels elle confère la procuration ou le mandat
-commercial.
-
-3 La répartition des tâches est fixée dans le règlement d’organisation.
-
-Section 5
-
-Organe de révision
-
-Art. 47
-
-Élection et conditions
-
-1 L’assemblée générale élit l’organe de révision. Cet organe peut être constitué
-
-d’une ou de plusieurs personnes physiques ou morales. Les réviseurs sont élus pour
-un an. Leur mandat est renouvelable.
-2 Les réviseurs doivent avoir les qualifications professionnelles particulières définies
-à l’art. 727b CO32; ils doivent être indépendants du conseil de banque, de la direction générale et des principaux actionnaires.
-
-Art. 48
-
-Tâches
-
-1 L’organe de révision vérifie si la comptabilité, les comptes annuels et la proposi-
-
-tion d’affectation du bénéfice porté au bilan sont conformes aux exigences légales.
-
-32
-
-16
-
-RS 220
-
-L sur la Banque nationale
-
-951.11
-
-2 L’organe de révision peut se renseigner en tout temps sur la gestion de la Banque
-
-nationale. Celle-ci tient tous les documents usuels à sa disposition et lui donne toutes
-les informations dont il a besoin pour remplir son obligation de vérification.
-
-Section 6
-Obligation de garder le secret, échange d’informations et responsabilité
-Art. 49
-
-Obligation de garder le secret
-
-1 Les membres des organes et les employés de la Banque nationale ainsi que les per-
-
-sonnes mandatées par celle-ci sont tenus de garder le secret de fonction et le secret
-d’affaires.
-2 Ils restent tenus de garder le secret de fonction et le secret d’affaires après que leur
-
-mandat ou leurs rapports de travail ont pris fin.
-3 Toute personne qui viole le secret de fonction ou le secret d’affaires est punie
-
-d’une peine privative de liberté n’excédant pas trois ans ou d’une peine pécuniaire.33
-4 N’est pas punissable la personne qui a divulgué un secret avec le consentement
-
-écrit de l’autorité supérieure.
-Art. 5034
-
-Collaboration avec les autorités suisses
-
-1 La Banque nationale est autorisée à transmettre aux autorités suisses chargées de la
-
-surveillance des marchés financiers les informations non accessibles au public dont
-elles ont besoin pour s’acquitter de leurs tâches.
-2 Elle peut également échanger avec le Département fédéral des finances des infor-
-
-mations non accessibles au public sur certains participants aux marchés financiers si
-cela sert à maintenir la stabilité du système financier.
-Art. 50a35
-
-Collaboration avec les banques centrales étrangères
-
-1 Pour remplir les tâches qui lui sont assignées en vertu de l’art. 5, la Banque natio-
-
-nale peut collaborer avec les banques centrales étrangères et la Banque des règlements internationaux (BRI).
-2 Elle ne peut transmettre aux banques centrales étrangères et à la BRI des informa-
-
-tions non accessibles au public relatives à certains participants aux marchés financiers que si:
-a.
-
-33
-34
-35
-
-ces informations sont utilisées exclusivement pour accomplir des tâches qui
-correspondent à celles de la Banque nationale;
-
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-
-17
-
-951.11
-b.
-
-Instituts de crédit
-
-le maintien du secret est garanti.
-
-Art. 50b36
-
-Collaboration avec les organisations et les organes internationaux
-
-1 Pour remplir les tâches qui lui sont assignées en vertu de l’art. 5, la Banque natio-
-
-nale peut participer aux initiatives multilatérales d’organisations et d’organes internationaux donnant lieu à l’échange d’informations.
-2 Dans le cas d’initiatives multilatérales ayant une portée importante pour la place
-
-financière suisse, la participation à l’échange d’informations a lieu en accord avec le
-Département fédéral des finances.
-3 Lorsqu’elle
-
-participe à l’échange d’informations, la Banque nationale ne peut
-transmettre des informations non accessibles au public aux organisations et aux
-organes internationaux que si le maintien du secret est garanti.
-
-4 La Banque nationale convient avec les organisations et les organes internationaux
-
-de l’utilisation exacte des informations communiquées et de leur transmission éventuelle. L’al. 3 est réservé.
-Art. 51
-
-Responsabilité
-
-1 La responsabilité de la Banque nationale, de ses organes et de ses employés est
-
-régie par la loi du 14 mars 1958 sur la responsabilité37.
-2 Pour les actes relevant du droit privé, la responsabilité de la Banque nationale, de
-
-ses organes et de ses employés est régie par le droit privé.
-
-Chapitre 6
-
-Procédure et voies de droit
-
-Art. 52
-
-Décisions
-
-1 Les décisions prises par la Banque nationale en vertu des art. 15, 16a, 18, 20, 22 et
-
-23 de la présente loi, de l’art. 8 de la loi du 8 novembre 1934 sur les banques38 ainsi
-que des art. 23 et 25, LIMF39 sont rendues sous la forme de décisions sujettes à
-recours.40
-2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
-
-sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite41.
-
-36
-37
-38
-39
-40
-41
-
-18
-
-Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 170.32
-RS 952.0
-RS 958.1
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-RS 281.1
-
-L sur la Banque nationale
-
-Art. 5342
-
-951.11
-
-Voies de droit43
-
-1 Les voies de droit contre les décisions de la Banque nationale sont régies par les
-dispositions générales de la procédure fédérale.44
-1bis La Banque nationale a qualité pour recourir devant le Tribunal fédéral.45
-2 Une action peut être portée devant le Tribunal fédéral en cas de contestation oppo-
-
-sant la Confédération aux cantons au sujet de la convention sur la répartition du
-bénéfice visée à l’art. 31.
-Art. 54
-
-Juridiction civile
-
-Les contestations de droit privé entre la Banque nationale et les tiers ressortissent
-aux tribunaux civils.
-
-Chapitre 7
-Section 1
-
-Dispositions finales
-Abrogation et modification du droit en vigueur
-
-Art. 55
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
-Section 2
+## Section 2 Dispositions transitoires
 
-Dispositions transitoires
+###### Art. 56 et 57[^48]
 
-Art. 56 et 5746
-Art. 58
+###### Art. 58 ...[^49]
 
-...47
+<sup>1</sup> Les créances qui sont inscrites au livre de la dette de la Confédération au moment de la suppression de celui-ci sont converties par la Banque nationale en obligations de l’émission correspondante et gardées, sans frais, au nom du dernier créancier inscrit.
 
-1 Les créances qui sont inscrites au livre de la dette de la Confédération au moment
+<sup>2</sup> L’ancien droit reste applicable à la comptabilisation au bilan des créances inscrites au livre de la dette qui, au moment de l’entrée en vigueur de la présente loi, ont été converties en obligations. Le dernier créancier inscrit peut les porter au bilan à leur prix d’acquisition. Si celui-ci est plus élevé que la valeur de remboursement, la différence doit être amortie au moins par des annuités identiques jusqu’à l’échéance. S’il est inférieur, la différence peut, tout au plus, être répartie sur le nombre d’années à courir jusqu’à l’échéance.
 
-de la suppression de celui-ci sont converties par la Banque nationale en obligations
-de l’émission correspondante et gardées, sans frais, au nom du dernier créancier inscrit.
-2 L’ancien droit reste applicable à la comptabilisation au bilan des créances inscrites
+## Section 3 Référendum et entrée en vigueur
 
-au livre de la dette qui, au moment de l’entrée en vigueur de la présente loi, ont été
-42
-43
-44
-45
-46
-47
+###### Art. 59
 
-Nouvelle teneur selon l’annexe ch. 142 de la loi du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des
-marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogés par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés
-financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
-Abrogé par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+<sup>1</sup> La présente loi est sujette au référendum.
 
-19
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-951.11
+Date de l’entrée en vigueur:[^50] 1<sup>er</sup> mai 2004
 
-Instituts de crédit
+Annexe ch. II/5 art. 4: 1<sup>er</sup> janvier 2005
 
-converties en obligations. Le dernier créancier inscrit peut les porter au bilan à leur
-prix d’acquisition. Si celui-ci est plus élevé que la valeur de remboursement, la différence doit être amortie au moins par des annuités identiques jusqu’à l’échéance.
-S’il est inférieur, la différence peut, tout au plus, être répartie sur le nombre d’années
-à courir jusqu’à l’échéance.
-
-Section 3
-
-Référendum et entrée en vigueur
-
-Art. 59
-1 La présente loi est sujette au référendum.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur:48 1er mai 2004
-Annexe ch. II/5 art. 4: 1er janvier 2005
-
-48
-
-20
-
-ACF du 24 mars 2004
-
-L sur la Banque nationale
-
-951.11
 Annexe
+
 (art. 55)
 
-Abrogation et modification du droit en vigueur
+# Abrogation et modification du droit en vigueur
+
 I
+
 Les actes mentionnés ci-après sont abrogés:
-1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération49;
-
-2.
-
-la loi du 23 décembre 1953 sur la Banque nationale50;
-
-3.
-
-l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux51;
-
-4.
-
-l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse52.
+- 1. la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération[^51];
+- 2. la loi du 23 décembre 1953 sur la Banque nationale[^52];
+- 3. l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale suisse à la Banque des Règlements Internationaux[^53];
+- 4. l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de la Banque nationale suisse[^54].
 
 II
+
 Les actes mentionnés ci-après sont modifiés comme suit:
-...53
 
-49
-50
-51
-52
-53
+...[^55]
 
-[RS 6 10]
-[RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
-2000 1144 annexe ch. 4]
-[RS 6 102]
-[FF 1997 I 792]
-Les mod. peuvent être consultées au RO 2004 1985.
-
-21
-
-951.11
-
-22
-
-Instituts de crédit
+[^1]: RS 101
+[^2]: FF 2002 5645
+[^3]: RS 220
+[^4]: Nouvelle teneur selon l’annexe ch. 13 de la loi du 22 juin 2007 sur la surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+[^5]: RS 954.1
+[^6]: RS 951.31
+[^7]: Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^8]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^9]: RS 235.1
+[^10]: Introduite par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^11]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^12]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^13]: RS 958.1
+[^14]: RS 958.1
+[^15]: Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^16]: Nouvelle teneur selon l’annexe ch. II 12 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
+[^17]: RS 958.1
+[^18]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^19]: Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^20]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal, dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^21]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^22]: RS 313.0
+[^23]: RS 956.1
+[^24]: Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^25]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^26]: RS 952.0
+[^27]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^28]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^29]: RS 220
+[^30]: Nouvelle teneur selon le ch. II 33 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+[^31]: RS 172.220.1
+[^32]: RS 220
+[^33]: Nouvelle teneur selon l’art. 28 ch. 3 de la L du 18 déc. 2020 sur les cautionnements solidaires liés au COVID-19, en vigueur du 19 déc. 2020 au 31 déc. 2032 (RO 2020 5831; FF 2020 8165 8505).
+[^34]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^35]: Introduit par l’art. 28 ch. 3 de la L du 18 déc. 2020 sur les cautionnements solidaires liés au COVID-19, en vigueur du 19 déc. 2020 au 31 déc. 2032 (RO 2020 5831; FF 2020 8165 8505).
+[^36]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^37]: Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^38]: Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^39]: RS 170.32
+[^40]: RS 952.0
+[^41]: RS 958.1
+[^42]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^43]: RS 281.1
+[^44]: Nouvelle teneur selon l’annexe ch. 142 de la loi du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^45]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^46]: Nouvelle teneur selon l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^47]: Introduit par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, en vigueur depuis le 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^48]: Abrogés par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^49]: Abrogé par l’annexe ch. 8 de la L du 19 juin 2015 sur l’infrastructure des marchés financiers, avec effet au 1er janv. 2016 (RO 2015 5339; FF 2014 7235).
+[^50]: ACF du 24 mars 2004
+[^51]: [RS 6 10]
+[^52]: [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7, 2000 1144 annexe ch. 4]
+[^53]: [RS 6 102]
+[^54]: [FF 1997 I 792]
+[^55]: Les mod. peuvent être consultées au RO 2004 1985.
