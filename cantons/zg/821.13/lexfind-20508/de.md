@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.13"
 title: "Verordnung über das Krebsregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.13/versions/817/show_as_json"
+version: "2020-12-19"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.13/versions/2193/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20508"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Krebsregister
 
-Vom 14. Dezember 2010 (Stand 1. Januar 2011)
+Vom 14. Dezember 2010 (Stand 19. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -134,9 +134,9 @@ beschliesst:
 
 <sup>4</sup> Rückfragen des Krebsregisters an die Einwohnergemeinden bezüglich einzelner erkennbarer Personen sind nicht erlaubt.
 
-# 4. Datensicherheit
+# 4. Informationssicherheit \*
 
-###### § 12 Datensicherheit und Kreis der Zugriffsberechtigten
+###### § 12 Informationssicherheit und Kreis der Zugriffsberechtigten \*
 
 <sup>1</sup> Die medizinische Leitung und sämtliche Mitarbeitenden des Krebsregisters sind über Sachverhalte und Daten, die ihnen in Ausübung ihrer Tätigkeit zur Kenntnis gelangen und die von vertraulicher Natur sind, zur Verschwiegenheit verpflichtet.
 
@@ -173,12 +173,16 @@ GS 30, 807
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 14.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 807 |
+| 15.12.2020 | 19.12.2020 | Titel 4. | geändert | GS 2020/089 |
+| 15.12.2020 | 19.12.2020 | § 12 | Titel geändert | GS 2020/089 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2010 | 01.01.2011 | Erstfassung | GS 30, 807 |
+| Titel 4. | 15.12.2020 | 19.12.2020 | geändert | GS 2020/089 |
+| § 12 | 15.12.2020 | 19.12.2020 | Titel geändert | GS 2020/089 |
 
 [^1]: SR 311
 [^2]: BGS 111.1
