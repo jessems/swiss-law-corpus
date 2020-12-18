@@ -4,455 +4,260 @@ sr: "442.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/759"
 title: "Verordnung vom 14. Oktober 2020 über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung)"
 lang: "de"
-version: "2020-09-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20200926/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-759-20200926-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/759/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2020-759-20201219-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Massnahmen im Kulturbereich
-gemäss Covid-19-Gesetz
-
 442.15
+
+Verordnung <br>über die Massnahmen im Kulturbereich <br>gemäss Covid-19-Gesetz
 
 (Covid-19-Kulturverordnung)
-vom 14. Oktober 2020 (Stand am 26. September 2020)
+
+vom 14. Oktober 2020 (Stand am 19. Dezember 2020)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 11 Absatz 11 des Covid-19-Gesetzes vom 25. September 20201,
+
+gestützt auf Artikel 11 Absatz 11 des Covid-19-Gesetzes vom 25. September 2020[^1],
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Ziele der Unterstützungsmassnahmen
+###### Art. 1 Ziele der Unterstützungsmassnahmen
 
-Die Massnahmen nach Artikel 11 des Covid-19-Gesetzes vom 25. September 2020
-und nach dieser Verordnung haben zum Ziel:
-a.
+Die Massnahmen nach Artikel 11 des Covid-19-Gesetzes vom 25. September 2020 und nach dieser Verordnung haben zum Ziel:
 
-die wirtschaftlichen Auswirkungen der Covid-19-Epidemie für Kulturunternehmen, Kulturschaffende und Kulturvereine im Laienbereich abzumildern;
+- a. die wirtschaftlichen Auswirkungen der Covid-19-Epidemie für Kulturunternehmen, Kulturschaffende und Kulturvereine im Laienbereich abzumildern;
+- b. Kulturunternehmen bei der Anpassung an die durch die Covid-19-Epidemie veränderten Verhältnisse zu unterstützen;
+- c. eine nachhaltige Schädigung der Schweizer Kulturlandschaft zu verhindern und zum Erhalt der kulturellen Vielfalt beizutragen.
 
-b.
-
-Kulturunternehmen bei der Anpassung an die durch die Covid-19-Epidemie
-veränderten Verhältnisse zu unterstützen;
-
-c.
-
-eine nachhaltige Schädigung der Schweizer Kulturlandschaft zu verhindern
-und zum Erhalt der kulturellen Vielfalt beizutragen.
-
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In Artikel 11 des Covid-19-Gesetzes vom 25. September 2020 und in dieser Verordnung bedeuten:
-a.
 
-Kulturbereich: die Bereiche darstellende Künste, Design, Film, visuelle
-Kunst, Literatur, Musik und Museen; die Kantone können den Begriff des
-Kulturbereichs enger definieren oder ausweiten;
+- a. *Kulturbereich*: die Bereiche darstellende Künste, Design, Film, visuelle Kunst, Literatur, Musik und Museen; die Kantone können den Begriff des Kulturbereichs enger definieren oder ausweiten;
+- b. *Veranstaltung*: ein zeitlich begrenztes, in einem definierten Raum oder Perimeter stattfindendes und geplantes kulturelles Ereignis, an dem mehrere Personen teilnehmen;
+- c. *Kulturunternehmen*: juristische Person, die ihren Geschäftsumsatz mehrheitlich im Kulturbereich erzielt;
+- d. *Kulturschaffende*: natürliche Personen, die hauptberuflich im Kulturbereich tätig sind;
+- e. *hauptberuflich im Kulturbereich tätig sein*: im Sinne von Artikel 6 Absatz 2 erster Satz der Kulturförderungsverordnung vom 23. November 2011[^2] (KFV) professionell tätig sein;
+- f. *Kulturverein im Laienbereich*: Verein von Kulturschaffenden aus den Sparten Musik und Theater, die nicht im Sinne von Artikel 6 Absatz 2 erster Satz KFV professionell tätig sind;
+- g. *staatliche Massnahmen*: Massnahmen auf Anordnung der Behörden des Bundes, der Kantone und der Gemeinden zur Bekämpfung des Coronavirus (Covid-19);
+- h. *Transformationsprojekt*: Projekt, das auf das Ziel nach Artikel 1 Buchstabe b ausgerichtet ist und die strukturelle Neuausrichtung eines Kulturunternehmens oder dessen Publikumsgewinnung zum Gegenstand hat.
 
-b.
+###### Art. 3 Finanzhilfen
 
-Veranstaltung: ein zeitlich begrenztes, in einem definierten Raum oder Perimeter stattfindendes und geplantes kulturelles Ereignis, an dem mehrere Personen teilnehmen;
+<sup>1</sup>
 
-c.
+Es können folgende Finanzhilfen gewährt werden:
 
-Kulturunternehmen: juristische Person, die ihren Geschäftsumsatz mehrheitlich im Kulturbereich erzielt;
+- a.[^3] Ausfallentschädigungen für Kulturunternehmen und für Kulturschaffende zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen, Projekten und Einschränkungen des Kulturbetriebs;
+- b. Beiträge an Transformationsprojekte;
+- c. Geldleistungen an Kulturschaffende zur Deckung der unmittelbaren Lebenshaltungskosten (Nothilfe);
+- d. Unterstützung von Kulturvereinen im Laienbereich zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen.
 
-d.
+<sup>2</sup> Es besteht kein Anspruch auf Finanzhilfen. Die Kantone können kulturpolitische Prioritäten setzen.
 
-Kulturschaffende: natürliche Personen, die hauptberuflich im Kulturbereich
-tätig sind;
+# 2. Abschnitt: Ausfallentschädigung für Kulturunternehmen und für Kulturschaffende[^4]
 
-AS 2020 4147
-1
-SR 818.102
+###### Art. 4 Anspruchsvoraussetzungen
 
-1
+<sup>1</sup> Kulturunternehmen und Kulturschaffende erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen und Projekten oder aufgrund betrieblicher Einschränkungen infolge der Umsetzung staatlicher Massnahmen entsteht.[^5]
 
-442.15
+<sup>2</sup> Kulturschaffende müssen ihren Wohnsitz in der Schweiz haben. Sie können nur den finanziellen Schaden geltend machen, der ihnen im Zusammenhang mit einer selbstständigen Erwerbstätigkeit entsteht.[^6]
 
-Kulturförderung
+<sup>3</sup>
 
-e.
+Es erhalten nur Kulturunternehmen Finanzhilfen, die:
 
-hauptberuflich im Kulturbereich tätig sein: im Sinne von Artikel 6 Absatz 2
-erster Satz der Kulturförderungsverordnung vom 23. November 20112
-(KFV) professionell tätig sein;
+- a. am 15. Oktober 2020 bereits bestanden haben;
+- b. weder staatliche Verwaltungseinheiten noch öffentlich-rechtliche Personen sind; und
+- c. ihren Sitz in der Schweiz haben.
 
-f.
+<sup>4</sup> Für die Finanzhilfen nach diesem Abschnitt gelten als Kulturunternehmen auch Veranstalter im Laienbereich, sofern sie ein Veranstaltungsbudget von mindesten 50 000 Franken aufweisen und einen Schaden von mindestens 10 000 Franken erleiden.
 
-Kulturverein im Laienbereich: Verein von Kulturschaffenden aus den Sparten Musik und Theater, die nicht im Sinne von Artikel 6 Absatz 2 erster Satz
-KFV professionell tätig sind;
+###### Art. 5 Berechnung des Schadens und Höhe der Entschädigung
 
-g.
+<sup>1</sup>
 
-staatliche Massnahmen: Massnahmen auf Anordnung der Behörden des
-Bundes, der Kantone und der Gemeinden zur Bekämpfung des Coronavirus
-(Covid-19);
+Ersatzfähig sind nur Schäden, die:
 
-h.
+- a. durch staatliche Massnahmen verursacht wurden; und
+- b. nicht durch andere Entschädigungen gedeckt sind.
 
-Transformationsprojekt: Projekt, das auf das Ziel nach Artikel 1 Buchstabe b
-ausgerichtet ist und die strukturelle Neuausrichtung eines Kulturunternehmens oder dessen Publikumsgewinnung zum Gegenstand hat.
+<sup>2</sup> Die Entschädigung deckt höchstens 80 Prozent des finanziellen Schadens.
 
-Art. 3
+<sup>3</sup> Ein allenfalls entgangener Gewinn wird nicht entschädigt.
 
-Finanzhilfen
+###### Art. 6 Verfahren
 
-1 Es können folgende Finanzhilfen gewährt werden:
+<sup>1</sup>
 
-a.
+Gesuche können bis zum 30. November 2021 bei den von den Kantonen bezeichneten zuständigen Stellen eingereicht werden. Es gelten folgende Zwischenfristen zur Einreichung von Gesuchen:
 
-Ausfallentschädigungen für Kulturunternehmen zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen, Projekten und Einschränkungen des Kulturbetriebs;
+- a. für Schäden zwischen dem 1. November 2020 und dem 31. Dezember 2020: bis zum 31. Januar 2021;
+- b. für Schäden zwischen dem 1. Januar 2021 und dem 30. April 2021: bis zum 31. Mai 2021;
+- c. für Schäden zwischen dem 1. Mai 2021 und dem 31. August 2021: bis zum 30. September 2021;
+- d. für Schäden zwischen dem 1. September 2021 und dem 31. Dezember 2021: bis zum 30. November 2021.[^7]
 
-b.
+<sup>2</sup> Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens beziehungsweise am Wohnsitz des Kulturschaffenden.[^8]
 
-Beiträge an Transformationsprojekte;
+<sup>3</sup> Die Kantone entscheiden über die Gesuche. Das Verfahren richtet sich nach kantonalem Recht.
 
-c.
+# 3. Abschnitt: Beiträge an Transformationsprojekte
 
-Geldleistungen an Kulturschaffende zur Deckung der unmittelbaren Lebenshaltungskosten (Nothilfe);
+###### Art. 7 Anspruchsvoraussetzungen
 
-d.
+<sup>1</sup> Kulturunternehmen erhalten auf Gesuch Finanzhilfen zur Unterstützung von Transformationsprojekten.
 
-Unterstützung von Kulturvereinen im Laienbereich zur Entschädigung finanzieller Einbussen im Zusammenhang mit Veranstaltungen.
+<sup>2</sup> Es gelten die Voraussetzungen nach Artikel 4 Absatz 3 Buchstaben b und c.
 
-2 Es besteht kein Anspruch auf Finanzhilfen. Die Kantone können kulturpolitische
-Prioritäten setzen.
+###### Art. 8 Beitragskriterien
 
-2. Abschnitt: Ausfallentschädigungen für Kulturunternehmen
-Art. 4
+<sup>1</sup>
 
-Anspruchsvoraussetzungen
+Die Gesuche werden nach den folgenden Kriterien beurteilt:
 
-1 Kulturunternehmen erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden,
+- a. Klarheit, Plausibilität und fachliche Qualität des Konzepts;
+- b. Innovation;
+- c. zu erwartende Wirksamkeit des Projekts im Hinblick auf das Ziel nach Artikel 1 Buchstabe b;
+- d. zu erwartende Nachhaltigkeit des Projekts.
 
-der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen und Projekten oder aufgrund betrieblicher Einschränkungen infolge der
-Umsetzung staatlicher Massnahmen entsteht.
-2 Geltend gemacht werden können nur Schäden im Zusammenhang mit Veranstal-
+<sup>2</sup> Beim Entscheid über die Gesuche werden die Beitragskriterien in einer Gesamtsicht beurteilt.
 
-tungen und Projekten, die bereits verbindlich programmiert beziehungsweise verbindlich geplant waren.
-3 Es erhalten nur Kulturunternehmen Finanzhilfen, die:
+###### Art. 9 Höhe der Finanzhilfen
 
-a.
-2
+<sup>1</sup> Die Finanzhilfen decken höchstens 80 Prozent der Kosten eines Projekts.[^9]
 
-2
+<sup>2</sup> Sie betragen höchstens 300 000 Franken pro Kulturunternehmen.
 
-am 15. Oktober 2020 bereits bestanden haben;
-SR 442.11
-
-Covid-19-Kulturverordnung
-
-442.15
-
-b.
-
-weder staatliche Verwaltungseinheiten noch öffentlich-rechtliche Personen
-sind; und
-
-c.
-
-ihren Sitz in der Schweiz haben.
-
-4 Für die Finanzhilfen nach diesem Abschnitt gelten als Kulturunternehmen auch
-
-Veranstalter im Laienbereich, sofern sie ein Veranstaltungsbudget von mindesten
-50 000 Franken aufweisen und einen Schaden von mindestens 10 000 Franken
-erleiden.
-Art. 5
-
-Berechnung des Schadens und Höhe der Entschädigung
-
-1 Ersatzfähig sind nur Schäden, die:
-
-a.
-
-durch staatliche Massnahmen verursacht wurden; und
-
-b.
-
-nicht durch andere Entschädigungen gedeckt sind.
-
-2 Die Entschädigung deckt höchstens 80 Prozent des finanziellen Schadens.
-3 Ein allenfalls entgangener Gewinn wird nicht entschädigt.
-
-Art. 6
-
-Verfahren
-
-1 Gesuche können bis zum 30. November 2021 bei den von den Kantonen bezeich-
-
-neten zuständigen Stellen eingereicht werden.
-2 Örtlich zuständig ist der Kanton am Sitz des Kulturunternehmens.
-3 Die Kantone entscheiden über die Gesuche. Das Verfahren richtet sich nach kantonalem Recht.
-
-3. Abschnitt: Beiträge an Transformationsprojekte
-Art. 7
-
-Anspruchsvoraussetzungen
-
-1 Kulturunternehmen
-
-erhalten auf Gesuch Finanzhilfen zur Unterstützung von
-Transformationsprojekten.
-
-2 Es gelten die Voraussetzungen nach Artikel 4 Absatz 3 Buchstaben b und c.
-
-Art. 8
-
-Beitragskriterien
-
-1 Die Gesuche werden nach den folgenden Kriterien beurteilt:
-
-a.
-
-Klarheit, Plausibilität und fachliche Qualität des Konzepts;
-
-b.
-
-Innovation;
-
-c.
-
-zu erwartende Wirksamkeit des Projekts im Hinblick auf das Ziel nach Artikel 1 Buchstabe b;
-
-d.
-
-zu erwartende Nachhaltigkeit des Projekts.
-
-3
-
-442.15
-
-Kulturförderung
-
-2 Beim Entscheid über die Gesuche werden die Beitragskriterien in einer Gesamt-
-
-sicht beurteilt.
-Art. 9
-
-Höhe der Finanzhilfen
-
-1 Die Finanzhilfen decken höchstens 60 Prozent der Kosten eines Projekts.
-2 Sie betragen höchstens 300 000 Franken pro Kulturunternehmen.
-
-Art. 10
-
-Verfahren
+###### Art. 10 Verfahren
 
 Für das Verfahren gilt Artikel 6.
 
-4. Abschnitt: Nothilfe an Kulturschaffende
-Art. 11
+# 4. Abschnitt: Nothilfe an Kulturschaffende
 
-Anspruchsvoraussetzungen
+###### Art. 11 Anspruchsvoraussetzungen
 
-1 Kulturschaffende
+<sup>1</sup> Kulturschaffende erhalten auf Gesuch nicht rückzahlbare Geldleistungen zur Deckung der unmittelbaren Lebenshaltungskosten, sofern sie diese nicht selber bestreiten können (Nothilfe).
 
-erhalten auf Gesuch nicht rückzahlbare Geldleistungen zur
-Deckung der unmittelbaren Lebenshaltungskosten, sofern sie diese nicht selber
-bestreiten können (Nothilfe).
+<sup>2</sup> Es erhalten nur Kulturschaffende Nothilfe, die ihren Wohnsitz in der Schweiz haben.
 
-2 Es erhalten nur Kulturschaffende Nothilfe, die ihren Wohnsitz in der Schweiz
+###### Art. 12 Beitragskriterien
 
-haben.
-Art. 12
+<sup>1</sup> Als Kriterium für die Nothilfe gilt ein tatsächlicher Bedarf unter Berücksichtigung der Ausgaben sowie der Einkommens- und der Vermögensverhältnisse der oder des Kulturschaffenden.
 
-Beitragskriterien
+<sup>2</sup> Als anrechenbare Ausgaben gelten Wohnkosten, Versicherungsprämien, Krankheitskosten und weitere Ausgaben des unmittelbaren Lebensunterhaltes wie namentlich Unterhaltsbeiträge und Kosten für externe Kinderbetreuung.
 
-1 Als Kriterium für die Nothilfe gilt ein tatsächlicher Bedarf unter Berücksichtigung
+<sup>3</sup> Als anrechenbares Einkommen gilt das voraussichtliche steuerbare Gesamteinkommen aus unselbstständiger Anstellung oder selbstständiger Tätigkeit sowie weiteres Einkommen wie namentlich aus Taggeldern, Renten, Vermietung, Tantiemen und Corona-Erwerbsersatz.
 
-der Ausgaben sowie der Einkommens- und der Vermögensverhältnisse der oder des
-Kulturschaffenden.
-2 Als anrechenbare Ausgaben gelten Wohnkosten, Versicherungsprämien, Krank-
+<sup>4</sup> Ein anrechenbares Einkommen von über 60 000 Franken bei Einzelpersonen beziehungsweise 80 000 Franken bei Ehepaaren schliesst eine Nothilfe aus. Die Einkommensgrenze erhöht sich je unterhaltspflichtiges Kind um 15 000 Franken.[^10]
 
-heitskosten und weitere Ausgaben des unmittelbaren Lebensunterhaltes wie namentlich Unterhaltsbeiträge und Kosten für externe Kinderbetreuung.
-3 Als anrechenbares Einkommen gilt
+<sup>5</sup> Als anrechenbares Vermögen gilt das frei verfügbare Vermögen zum Zeitpunkt der Gesuchseinreichung. Dazu gehören verfügbare Mittel auf Bankkonten und in Finanzanlagen. Als nicht frei verfügbares Vermögen gelten namentlich Vorsorgeguthaben, Lebensversicherungen, eine selbstbewohnte Liegenschaft, Musikinstrumente, selbst geschaffene Kunstwerke sowie Fahrzeuge und sonstige Sachen, die zur Berufsausübung notwendig sind. Bei Verheirateten wird unter Vorbehalt eines anderslautenden Ehevertrags das gemeinsam verwaltete freie Vermögen hälftig angerechnet.
 
-das voraussichtliche steuerbare Gesamteinkommen aus unselbstständiger Anstellung oder selbstständiger Tätigkeit sowie
-weiteres Einkommen wie namentlich aus Taggeldern, Renten, Vermietung, Tantiemen und Corona-Erwerbsersatz.
+<sup>6</sup> Ein anrechenbares Vermögen von über 45 000 Franken schliesst eine Nothilfe aus. Die Vermögensgrenze erhöht sich für jedes unterhaltspflichtige Kind um 15 000 Franken.[^11]
 
-4 Ein anrechenbares Einkommen von über 40 000 Franken bei Einzelpersonen
-beziehungsweise 60 000 Franken bei Ehepaaren schliesst eine Nothilfe aus. Die
-Einkommensgrenze erhöht sich je unterhaltspflichtiges Kind um 10 000 Franken.
-5 Als anrechenbares Vermögen gilt das frei verfügbare Vermögen zum Zeitpunkt der
-Gesuchseinreichung. Dazu gehören verfügbare Mittel auf Bankkonten und in Finanzanlagen. Als nicht frei verfügbares Vermögen gelten namentlich Vorsorgeguthaben, Lebensversicherungen, eine selbstbewohnte Liegenschaft, Musikinstrumente,
-selbst geschaffene Kunstwerke sowie Fahrzeuge und sonstige Sachen, die zur Berufsausübung notwendig sind. Bei Verheirateten wird unter Vorbehalt eines anderslautenden Ehevertrags das gemeinsam verwaltete freie Vermögen hälftig angerechnet.
+###### Art. 13 Berechnung und Höhe der Nothilfe
 
-4
+<sup>1</sup> Die Nothilfe berechnet sich aus der Differenz zwischen den anrechenbaren Ausgaben und dem anrechenbaren Einkommen.
 
-Covid-19-Kulturverordnung
+<sup>2</sup> Die Nothilfe beträgt höchstens 196 Franken pro Tag.
 
-442.15
+<sup>3</sup> Das Beitragsreglement von Suisseculture Sociale legt die Regeln für die Berechnung der Nothilfe im Einzelnen fest und regelt die Modalitäten für deren Ausrichtung.
 
-6 Ein anrechenbares Vermögen von über 30 000 Franken schliesst eine Nothilfe
+###### Art. 14 Verfahren
 
-aus. Die Vermögensgrenze erhöht sich für jedes unterhaltspflichtige Kind um
-15 000 Franken.
-Art. 13
+<sup>1</sup> Gesuche können bis zum 30. November 2021 beim Verein Suisseculture Sociale eingereicht werden.
 
-Berechnung und Höhe der Nothilfe
+<sup>2</sup> Suisseculture Sociale entscheidet als Behörde im Sinne von Artikel 1 Absatz 2 Buchstabe e des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^12] (VwVG) über die Gesuche.
 
-1 Die Nothilfe berechnet sich aus der Differenz zwischen den anrechenbaren Ausga-
+## 5. Abschnitt: Kulturvereine im Laienbereich
 
-ben und dem anrechenbaren Einkommen.
-2 Die Nothilfe beträgt höchstens 196 Franken pro Tag.
-3 Das Beitragsreglement von Suisseculture Sociale legt die Regeln für die Berech-
+###### Art. 15 Anspruchsvoraussetzungen
 
-nung der Nothilfe im Einzelnen fest und regelt die Modalitäten für deren Ausrichtung.
-Art. 14
+<sup>1</sup> Kulturvereine im Laienbereich erhalten auf Gesuch Finanzhilfen für den finanziellen Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung von Veranstaltungen entsteht.
 
-Verfahren
+<sup>2</sup> ...[^13]
 
-1 Gesuche können bis zum 30. November 2021 beim Verein Suisseculture Sociale
+###### Art. 16 Berechnung des Schadens und Höhe der Entschädigung
 
-eingereicht werden.
-2 Suisseculture Sociale entscheidet als Behörde im Sinne von Artikel 1 Absatz 2
+<sup>1</sup>
 
-Buchstabe e des Verwaltungsverfahrensgesetzes vom 20. Dezember 19683 (VwVG)
-über die Gesuche.
+Ersatzfähig sind nur Schäden, die:
 
-5. Abschnitt: Kulturvereine im Laienbereich
-Art. 15
+- a. durch staatliche Massnahmen verursacht wurden; und
+- b. nicht durch andere Entschädigungen gedeckt sind.
 
-Anspruchsvoraussetzungen
+<sup>2</sup> Die Entschädigung deckt höchstens 80 Prozent des finanziellen Schadens.
 
-1 Kulturvereine im Laienbereich erhalten auf Gesuch Finanzhilfen für den finanziel-
+<sup>3</sup> Sie ist auf 10 000 Franken pro Kulturverein und Kalenderjahr beschränkt.
 
-len Schaden, der aus der Absage, Verschiebung oder eingeschränkten Durchführung
-von Veranstaltungen entsteht.
-2 Es können nur Schäden für verbindlich programmierte Veranstaltungen geltend
+<sup>4</sup> Ein allenfalls entgangener Gewinn wird nicht entschädigt.
 
-gemacht werden.
-Art. 16
+###### Art. 17 Verfahren
 
-Berechnung des Schadens und Höhe der Entschädigung
+<sup>1</sup> Gesuche können bis zum 30. November 2021 bei den vom Eidgenössischen Departement des Innern anerkannten Dachverbänden eingereicht werden.
 
-1 Ersatzfähig sind nur Schäden, die:
+<sup>2</sup> Die Dachverbände entscheiden als Behörden im Sinne von Artikel 1 Absatz 2 Buchstabe e VwVG[^14] über die Gesuche.
 
-a.
+# 6. Abschnitt: Gemeinsame Verfahrensbestimmungen
 
-durch staatliche Massnahmen verursacht wurden; und
+###### Art. 18
 
-b.
+<sup>1</sup> Die Gesuchstellerinnen und Gesuchsteller sind verpflichtet, alle zumutbaren Massnahmen zur Schadensminderung beziehungsweise zur Deckung der unmittelbaren Lebenshaltungskosten zu ergreifen.
 
-nicht durch andere Entschädigungen gedeckt sind.
+<sup>2</sup> Sie haben den Schaden und die Kausalität glaubhaft zu machen. Soweit möglich und zumutbar haben sie den Schaden durch Dokumente nachzuweisen.
 
-2 Die Entschädigung deckt höchstens 80 Prozent des finanziellen Schadens.
-3 Sie ist auf 10 000 Franken pro Kulturverein und Kalenderjahr beschränkt.
-4 Ein allenfalls entgangener Gewinn wird nicht entschädigt.
+<sup>3</sup> Sie sind zu wahrheitsgemässen und vollständigen Angaben in ihren Gesuchen verpflichtet. Allenfalls zu Unrecht ausbezahlte Leistungen werden zurückgefordert.
 
-3
+<sup>4</sup> Die Durchführungsstellen für den Corona-Erwerbsersatz liefern den Durchführungsstellen nach dieser Verordnung auf deren Anfrage die für die Leistungsberechnung notwendigen Angaben.
 
-SR 172.021
+# 7. Abschnitt: Vollzug, Rechtsmittelverfahren und Finanzierung
 
-5
+###### Art. 19 Vollzug
 
-442.15
+<sup>1</sup> Das Bundesamt für Kultur vollzieht diese Verordnung.
 
-Kulturförderung
+<sup>2</sup> Es erlässt in Zusammenarbeit mit den Kantonen Richtlinien zur Festlegung der Praxis bei den Finanzhilfen nach dem 2. und dem 3. Abschnitt.
 
-Art. 17
-
-Verfahren
-
-1 Gesuche können bis zum 30. November 2021 bei den vom Eidgenössischen Depar-
-
-tement des Innern anerkannten Dachverbänden eingereicht werden.
-2 Die Dachverbände entscheiden als Behörden im Sinne von Artikel 1 Absatz 2
-
-Buchstabe e VwVG4 über die Gesuche.
-
-6. Abschnitt: Gemeinsame Verfahrensbestimmungen
-Art. 18
-1 Die Gesuchstellerinnen und Gesuchsteller sind verpflichtet, alle zumutbaren Mass-
-
-nahmen zur Schadensminderung beziehungsweise zur Deckung der unmittelbaren
-Lebenshaltungskosten zu ergreifen.
-2 Sie haben den Schaden und die Kausalität glaubhaft zu machen. Soweit möglich
-
-und zumutbar haben sie den Schaden durch Dokumente nachzuweisen.
-3 Sie sind zu wahrheitsgemässen und vollständigen Angaben in ihren Gesuchen
-
-verpflichtet. Allenfalls zu Unrecht ausbezahlte Leistungen werden zurückgefordert.
-4 Die Durchführungsstellen für den Corona-Erwerbsersatz liefern den Durchfüh-
-
-rungsstellen nach dieser Verordnung auf deren Anfrage die für die Leistungsberechnung notwendigen Angaben.
-
-7. Abschnitt: Vollzug, Rechtsmittelverfahren und Finanzierung
-Art. 19
-
-Vollzug
-
-1 Das Bundesamt für Kultur vollzieht diese Verordnung.
-2 Es erlässt in Zusammenarbeit mit den Kantonen Richtlinien zur Festlegung der
-
-Praxis bei den Finanzhilfen nach dem 2. und dem 3. Abschnitt.
-Art. 20
-
-Rechtsmittelverfahren
+###### Art. 20 Rechtsmittelverfahren
 
 Das Rechtsmittelverfahren richtet sich:
 
-4
+- a. betreffend Unterstützungsmassnahmen nach Artikel 3 Absatz 1 Buchstaben c und d: nach den allgemeinen Bestimmungen über die Bundesrechtspflege;
+- b. betreffend Unterstützungsmassnahmen nach Artikel 3 Absatz 1 Buchstaben a und b: nach dem anwendbaren kantonalen Verfahrensrecht.
 
-6
+###### Art. 21 Finanzierung
 
-a.
+<sup>1</sup> Bei der Berechnung der Beteiligung des Bundes an der Finanzierung von Ausfallentschädigungen und Transformationsprojekten nach Artikel 11 Absatz 3 des Covid-19-Gesetzes vom 25. September 2020 werden Beiträge der Kantone nur so weit berücksichtigt, als sie die Kulturausgaben ihrer Rechnungen 2019 übersteigen. Allfällige Beiträge der Städte und Gemeinden sowie der Lotterien werden den Anteilen der Kantone angerechnet.
 
-betreffend Unterstützungsmassnahmen nach Artikel 3 Absatz 1 Buchstaben c und d: nach den allgemeinen Bestimmungen über die Bundesrechtspflege;
+<sup>2</sup> Die Auszahlung der Bundesbeiträge an die Kantone und an die übrigen Durchführungsstellen nach dieser Verordnung erfolgt in vierteljährlichen Tranchen in Abhängigkeit vom Bearbeitungsstand der Gesuche bei den Durchführungsstellen.
 
-b.
+# 8. Abschnitt: Schlussbestimmungen
 
-betreffend Unterstützungsmassnahmen nach Artikel 3 Absatz 1 Buchstaben a und b: nach dem anwendbaren kantonalen Verfahrensrecht.
+###### Art. 22 Übergangsbestimmung
 
-SR 172.021
+Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttreten dieser Verordnung hängig sind, werden nach der Covid-Verordnung Kultur vom 20. März 2020[^15] beurteilt.
 
-Covid-19-Kulturverordnung
+###### Art. 23 Inkrafttreten
 
-Art. 21
+<sup>1</sup> Diese Verordnung tritt rückwirkend auf den 26. September 2020 in Kraft.
 
-442.15
+<sup>2</sup> Sie gilt bis zum 31. Dezember 2021.
 
-Finanzierung
-
-1 Bei der Berechnung der Beteiligung des Bundes an der Finanzierung von Ausfall-
-
-entschädigungen und Transformationsprojekten nach Artikel 11 Absatz 3 des Covid19-Gesetzes vom 25. September 2020 werden Beiträge der Kantone nur so weit
-berücksichtigt, als sie die Kulturausgaben ihrer Rechnungen 2019 übersteigen.
-Allfällige Beiträge der Städte und Gemeinden sowie der Lotterien werden den
-Anteilen der Kantone angerechnet.
-2 Die Auszahlung der Bundesbeiträge an die Kantone und an die übrigen Durchfüh-
-
-rungsstellen nach dieser Verordnung erfolgt in vierteljährlichen Tranchen in Abhängigkeit vom Bearbeitungsstand der Gesuche bei den Durchführungsstellen.
-
-8. Abschnitt: Schlussbestimmungen
-Art. 22
-
-Übergangsbestimmung
-
-Gesuche, die vor dem 21. September 2020 eingereicht wurden und beim Inkrafttreten dieser Verordnung hängig sind, werden nach der Covid-Verordnung Kultur vom
-20. März 20205 beurteilt.
-Art. 23
-
-Inkrafttreten
-
-1 Diese Verordnung tritt rückwirkend auf den 26. September 2020 in Kraft.
-2 Sie gilt bis zum 31. Dezember 2021.
-
-5
-
-AS 2020 855 1583
-
-7
-
-442.15
-
-8
-
-Kulturförderung
+[^1]: SR 818.102
+[^2]: SR 442.11
+[^3]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^4]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^5]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^6]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^7]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^8]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^9]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^10]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^11]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020 (AS 2020 5799).
+[^12]: SR 172.021
+[^13]: Aufgehoben durch Ziff. I der V vom 18. Dez. 2020, mit Wirkung seit 19. Dez. 2020 (AS 2020 5799).
+[^14]: SR 172.021
+[^15]: AS 2020 855 1583
