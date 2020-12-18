@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-18"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6676/show_as_json"
+version: "2020-12-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 18.12.2020)
+du 10.11.2020 (version entrée en vigueur le 19.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -125,6 +125,9 @@ Arrête:
 - h) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
 - i) les services à emporter et de livraison;
 - j) les musées, les galeries d'art et les attractions touristiques, moyennant le respect d'un espace de 10 m² par personne;
+- k) …
+- l) …
+- m) …
 - k1) les patinoires couvertes et en plein air, sous réserve des règles de l'article 12 relatives à la pratique du sport et à l'interdiction des sports de contact;
 - n) les casinos, moyennant le respect d'un espace de 10 m² par personne;
 - o) les établissements et installations de divertissement et de loisirs, moyennant le respect d'un espace de 4 m² par personne assise, de 10 m² par personne en déplacement et de 15 m² par personne qui fait un effort physique;
@@ -268,6 +271,9 @@ Arrête:
 | 04.12.2020 | Art. 3 | abrogé | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 3a | introduit | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 3b | introduit | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b al. 1, k) | introduit | 19.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b al. 1, l) | introduit | 19.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b al. 1, m) | introduit | 19.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 4 al. 1 | modifié | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 12 al. 4 | modifié | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13 al. 2, b) | modifié | 10.12.2020 | 2020_173 |
@@ -280,6 +286,9 @@ Arrête:
 | 14.12.2020 | Art. 2 al. 1a | introduit | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2 al. 2, c) | modifié | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b al. 1, j) | modifié | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, k) | abrogé | 19.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, l) | abrogé | 19.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b al. 1, m) | abrogé | 19.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b al. 1, k1) | introduit | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b al. 1, n) | introduit | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b al. 1, o) | introduit | 18.12.2020 | 2020_180 |
@@ -318,6 +327,12 @@ Arrête:
 | Art. 3a al. 2 | modifié | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3b al. 1, j) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, k) | introduit | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b al. 1, k) | abrogé | 14.12.2020 | 19.12.2020 | 2020_180 |
+| Art. 3b al. 1, l) | introduit | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b al. 1, l) | abrogé | 14.12.2020 | 19.12.2020 | 2020_180 |
+| Art. 3b al. 1, m) | introduit | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b al. 1, m) | abrogé | 14.12.2020 | 19.12.2020 | 2020_180 |
 | Art. 3b al. 1, k1) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b al. 1, n) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b al. 1, o) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
