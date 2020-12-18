@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "443.15"
 title: "Ordonnance portant introduction de l'ordonnance fédérale sur les mesures dans le domaine de la culture prévues par la loi COVID-19"
 lang: "fr"
-version: "2020-09-26"
-source: "https://www.lexfind.ch/tolv/192437/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/206215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33100"
 format: "pdf"
 ---
@@ -30,15 +30,15 @@ But
 Article premier 1 La présente ordonnance règle l'exécution de l'ordonnance
 COVID-19 culture2).
 Elle règle en particulier la procédure et les critères d’attribution pour les
-demandes déposées dès le 26 septembre 2020 par les entreprises culturelles
-afin d’obtenir :
+demandes déposées :
 2
 
-a) une indemnisation de leurs pertes financières au sens de l’article 3, alinéa
-1, lettre a, de l’ordonnance COVID-19 culture2) (ci-après : "indemnisation")
-ou
-b) une contribution à des projets de transformation au sens de l’article 3, alinéa
-1, lettre b, de l’ordonnance COVID-19 culture2) (ci-après : "contribution").
+a) par les entreprises culturelles et les acteurs culturels afin d’obtenir une
+indemnisation de leurs pertes financières au sens de l’article 3, alinéa 1,
+lettre a, de l’ordonnance COVID-19 culture2) (ci-après : "indemnisation") ou
+b) par les entreprises culturelles afin d’obtenir une contribution à des projets
+de transformation au sens de l’article 3, alinéa 1, lettre b, de l’ordonnance
+COVID-19 culture2) (ci-après : "contribution").5)
 3 L’octroi d’une aide financière ne constitue pas un droit.
 
 Terminologie
@@ -48,18 +48,29 @@ personnes s’appliquent indifféremment aux femmes et aux hommes.
 
 Champ
 d’application
-a) territorial
+a) Eligibilité5)
 
-Art. 3 1 Sont concernées les entreprises culturelles qui ont leur siège dans le
-canton.
-2 Les demandes émanant des institutions interjurassiennes sont traitées par le
-
-canton dans lequel elles ont leur siège.
+Art. 3 1 Sont concernées par la présente ordonnance :
+a) les entreprises culturelles qui ont leur siège dans le canton du Jura, qui
+existaient déjà le 15 octobre 2020 et qui ne sont ni des personnes morales
+de droit public, ni des unités administratives de l’Etat;
 
 1
 
 443.15
+b) les acteurs culturels qui peuvent faire valoir des dommages subis dans
+l’exercice d’une activité lucrative indépendante, qui ont leur domicile dans
+le canton du Jura et qui y étaient déjà domiciliés quand le dommage est
+survenu.5)
+Les organisations d’amateurs sont réputées entreprises culturelles et
+peuvent prétendre aux aides financières visées à l’article 1, alinéa 1, lettre a, si
+elles sont dotées d’un budget d’au moins 50 000 francs pour leurs
+manifestations et qu’elles subissent une perte d’au moins 10 000 francs.6)
+1bis
 
+2 Les demandes émanant des institutions interjurassiennes sont traitées par le
+
+canton dans lequel elles ont leur siège.
 b) quant au
 domaine culturel
 
@@ -96,20 +107,19 @@ g) les traditions vivantes cantonales inscrites dans la liste de l’Office féd
 la culture, pour leurs activités culturelles;
 h) la formation culturelle dispensée par des établissements privés
 d’enseignement dans les domaines concernés par les lettres a à g.
-
-Procédure
-
-Art. 5 1 Les demandes d’indemnisation ou de contribution sont à adresser
-jusqu’au 30 novembre 2021 à l’Office de la culture.
-2 Seules les demandes transmises par voie électronique ou par courrier postal
-
-à l’Office de la culture dans les délais impartis, complètes et accompagnées
-des formulaires officiels disponibles à l’adresse www.jura.ch/culturecovid,
-seront traitées.
-
 2
 
 443.15
+
+Procédure
+
+Art. 5 1 Les demandes d’indemnisation ou de contribution sont à adresser à
+l’Office de la culture.5)
+2 Seules les demandes transmises par voie électronique ou par courrier postal
+
+dans les délais impartis par l’ordonnance COVID-19 culture2), complètes et
+accompagnées des formulaires officiels disponibles à l’adresse
+www.jura.ch/culturecovid, sont traitées.5)
 3 Les requérants s’engagent à fournir des informations véridiques et complètes
 
 et autorisent l’Office de la culture à échanger les données nécessaires au
@@ -131,9 +141,9 @@ Compétences
 
 Art. 6 1 L'Office de la culture est compétent pour statuer sur les demandes
 d’indemnisation ou de contribution jusqu'à concurrence de 12 000 francs.
-2 Le Département de la formation, de la culture et des sports est compétent pour
+2 Le département auquel est rattaché l'Office de la culture est compétent pour
 
-statuer si le montant octroyé dépasse 12 000 francs.
+statuer si le montant octroyé dépasse 12 000 francs.5)
 3 Le Gouvernement est compétent pour statuer si le montant octroyé dépasse
 
 150 000 francs.
@@ -147,9 +157,14 @@ a) en vue de
 l’indemnisation
 
 Art. 7 1 Les demandes sont évaluées, d’une part, en fonction de la viabilité des
-entreprises culturelles impactées par l’épidémie de coronavirus et, d’autre part,
-à la lumière de leurs missions et de la politique culturelle de la République et
-Canton du Jura, en veillant au respect de l’intérêt public.
+entreprises culturelles et des acteurs culturels impactés par l’épidémie de
+coronavirus et, d’autre part, à la lumière de leurs missions et de la politique
+culturelle de la République et Canton du Jura, en veillant au respect de l’intérêt
+public.5)
+
+3
+
+443.15
 Il est attendu des requérants qu’ils recourent en priorité aux dispositifs
 généraux d’atténuation des pertes financières. Le cas échéant, il en sera tenu
 compte dans l’établissement du montant de l’indemnisation.
@@ -161,26 +176,25 @@ l’ordonnance fédérale du 20 mars 2020 sur l’atténuation des conséquences
 économiques du coronavirus (COVID-19) dans le secteur de la culture4).
 4 L’indemnisation couvre au maximum 80 % du dommage financier.
 
-3
-
-443.15
-
 b) en vue d’une
 contribution
 
-Art. 8 1 Les demandes sont évaluées en particulier sur la base des critères
+Art. 85) 1 Les demandes sont évaluées en particulier sur la base des critères
 suivants :
 
 
 
 
+
 
+apport à la sauvegarde et au renforcement du tissu culturel cantonal;
 besoins financiers;
 plausibilité de la réalisation du projet;
 viabilité et durabilité de celui-ci;
-apport de celui-ci à la politique culturelle jurassienne.
+collaboration avec d’autres entreprises culturelles partageant tout ou partie
+des mêmes objectifs.
 
-2 Les aides financières couvrent au maximum 60 % des coûts d’un projet et se
+2 Les aides financières couvrent au maximum 80 % des coûts d’un projet et se
 
 montent au maximum à 300 000 francs par entreprise culturelle.
 Disposition
@@ -198,6 +212,11 @@ vigueur et durée
 de validité
 
 Art. 10 1 La présente ordonnance prend effet le 26 septembre 2020.
+
+4
+
+443.15
+
 2 Sa durée de validité est liée à celle de l'ordonnance COVID-19 culture2).
 
 Delémont, le 17 novembre 2020
@@ -213,6 +232,13 @@ RS 818.102
 RS 442.15
 3) RSJU 101
 4) RO 2020 855
+5) Nouvelle teneur selon le ch. I de l'ordonnance du 2 mars 2021, en vigueur depuis le
+19 décembre 2020
+6) Introduit par le ch. I de l'ordonnance du 2 mars 2021, en vigueur depuis le 19 décembre 2020
 2)
 
-4
+5
+
+443.15
+
+6
