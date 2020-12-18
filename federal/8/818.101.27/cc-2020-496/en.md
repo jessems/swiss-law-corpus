@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "en"
-version: "2020-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201214/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201214-en-pdf-a.pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201219/en/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201219-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ the Coronavirus (COVID-19) in
 International Passenger Transport
 (COVID-19 Ordinance on International Passenger Transport
 Measures)
-of 2 July 2020 (Status as of 14 December 2020)
+of 2 July 2020 (Status as of 19 December 2020)
 
 The Swiss Federal Council,
 on the basis of Article 41 paragraph 3 of the Epidemics Act of 28 September 20121
@@ -221,29 +221,19 @@ List of the states and areas with an increased risk of infection
 Andorra
 Croatia
 Georgia
-Hungary
-Jordan
 Lithuania
 Luxembourg
 Montenegro
-North Macedonia
-Poland
-Portugal
 San Marino
 Serbia
 Slovenia
-United States of American
+United States of America
 
 2. Areas in neighbouring countries
-Areas in France:
-–
-
-Overseas territory of French Polynesia
-
 Areas in Italy:
-–
 
-Region of Emilia Romagna
+11
+12
 
 –
 
@@ -253,14 +243,8 @@ Region of Friuli Venezia Giulia
 
 Region of Veneto
 
-Areas in Austria:
-–
-11
-12
-
-State of Kärnten
-Amended by No I of the FDHA O of 4 Dec. 2020, in force since 14 Dec. 2020
-(AS 2020 5299).
+Amended by No I of the FDHA O of 18 Dec. 2020, in force since 19 Dec. 2020
+(AS 2020 5819).
 If a state is on the list, this includes all its areas, islands and overseas territories, even if
 these are not separately listed.
 
@@ -269,17 +253,5 @@ these are not separately listed.
 818.101.27
 
 6
-
-–
-
-State of Oberösterreich
-
-–
-
-State of Salzburg
-
-–
-
-State of Steiermark
 
 Disease Control

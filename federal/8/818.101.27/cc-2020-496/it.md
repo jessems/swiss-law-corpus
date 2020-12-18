@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordinanza del 2 luglio 2020 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico internazionale viaggiatori (Ordinanza COVID-19 provvedimenti nel settore del traffico internazionale viaggiatori)"
 lang: "it"
-version: "2020-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201214/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201214-it-pdf-a.pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201219-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui provvedimenti per combattere il coronavirus
 viaggiatori
 (Ordinanza COVID-19 provvedimenti nel settore del traffico
 internazionale viaggiatori)
-del 2 luglio 202 (Stato 14 dicembre 2020)
+del 2 luglio 202 (Stato 19 dicembre 2020)
 
 Il Consiglio federale svizzero,
 visto l’articolo 41 capoverso 3 della legge del 28 settembre 20121 sulle epidemie
@@ -210,25 +210,15 @@ Elenco degli Stati e delle regioni con rischio elevato di contagio
 Andorra
 Croazia
 Georgia
-Giordania
 Lituania
 Lussemburgo
-Macedonia del Nord
 Montenegro
-Polonia
-Portogallo
 San Marino
 Serbia
 Slovenia
 Stati Uniti
-Ungheria
 
 2. Regioni degli Stati limitrofi
-Regioni in Francia:
-–
-
-Regione d’oltremare Polinesia Francese
-
 Regioni in Italia:
 
 11
@@ -238,47 +228,13 @@ Regioni in Italia:
 
 –
 
-Regione Emilia Romagna
-
-–
-
 Regione Friuli Venezia Giulia
 
 –
 
 Regione Veneto
 
-Nuovo testo giusta il n. I dell’O del DFI del 4 dic. 2020, in vigore dal 14 dic. 2020
-(RU 2020 5299)
+Nuovo testo giusta il n. I dell’O del DFI del 18 dic. 2020, in vigore dal 19 dic. 2020
+(RU 2020 5819).
 Legenda dell’elenco: uno Stato che figura nell’elenco comprende tutte le sue regioni,
 isole e regioni d’oltremare, anche se queste non sono elencate separatamente.
-
-Ordinanza COVID-19 provvedimenti nel settore del traffico
-internazionale viaggiatori
-
-818.101.27
-
-Regioni in Austria:
-–
-
-Land Alta Austria
-
-–
-
-Land Carinzia
-
-–
-
-Land Salisburgo
-
-–
-
-Land Stiria
-
-5
-
-818.101.27
-
-6
-
-Lotta contro le malattie

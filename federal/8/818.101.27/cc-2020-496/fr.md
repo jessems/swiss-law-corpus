@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Ordonnance du 2 juillet 2020 sur les mesures destinées à lutter contre le coronavirus (COVID-19) dans le domaine du transport international de voyageurs (Ordonnance COVID-19 mesures dans le domaine du transport international de voyageurs)"
 lang: "fr"
-version: "2020-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201214/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201214-fr-pdf-a.pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201219-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les mesures destinées à lutter contre le coronavirus
 de voyageurs
 (Ordonnance COVID-19 mesures dans le domaine
 du transport international de voyageurs)
-du 2 juillet 2020 (Etat le 14 décembre 2020)
+du 2 juillet 2020 (Etat le 19 décembre 2020)
 
 Le Conseil fédéral suisse,
 vu l’art. 41, al. 3, de la loi du 28 septembre 2012 sur les épidémies (LEp)1,
@@ -208,28 +208,20 @@ Andorre
 Croatie
 États-Unis
 Géorgie
-Hongrie
-Jordanie
 Lituanie
 Luxembourg
-Macédoine du Nord
 Monténégro
-Pologne
-Portugal
 Saint-Marin
 Serbie
 Slovénie
 
 2. Zones des pays voisins
-Zones en France:
-–
-
-Territoire d’outre-mer Polynésie française
-
 Zones en Italie:
-–
 
-Regione Emilia Romagna
+11
+12
+
+4
 
 –
 
@@ -239,40 +231,7 @@ Regione Friuli Venezia Giulia
 
 Regione Veneto
 
-Zones en Autriche:
-–
-11
-12
-
-4
-
-Land Kärnten
-Nouvelle teneur selon le ch. I de l’O du DFI du 4 déc. 2020, en vigueur depuis le
-14 déc. 2020 (RO 2020 5299).
+Nouvelle teneur selon le ch. I de l’O du DFI du 18 déc. 2020, en vigueur depuis le
+19 déc. 2020 (RO 2020 5819).
 Lorsqu’un État figure sur la liste, tous ses territoires, îles et territoires d’outre-mer sont
 concernés, même s’ils n’y sont pas nommés séparément.
-
-O COVID-19 mesures dans le domaine
-du transport international de voyageurs
-
-–
-
-Land Oberösterreich
-
-–
-
-Land Salzburg
-
-–
-
-Land Steiermark
-
-818.101.27
-
-5
-
-818.101.27
-
-6
-
-Lutte contre les maladies
