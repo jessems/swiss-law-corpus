@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/191508/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/199483/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -88,8 +88,8 @@ Art. 15 Egalité
 Art. 16 Droits des personnes handicapées
 1 L’accès des personnes handicapées aux bâtiments, installations et équipements, ainsi qu’aux prestations destinées au public, est garanti.
 2 Dans leurs rapports avec l’Etat, les personnes handicapées ont le droit d’obtenir des informations et de communiquer sous une forme adaptée à leurs besoins et à leurs capacités.
-
 3 La langue des signes est reconnue.
+
 Art. 17 Interdiction de l’arbitraire et protection de la bonne foi
 Toute personne a le droit d’être traitée sans arbitraire et conformément aux règles de la bonne foi.
 Art. 18 Droit à la vie et à l’intégrité
@@ -162,10 +162,10 @@ conciliation.
 Art. 38 Droit au logement
 Le droit au logement est garanti. Toute personne dans le besoin a droit d’être logée de manière appropriée.
 Art. 39 Droit à un niveau de vie suffisant
-
 1 Toute personne a droit à la couverture de ses besoins vitaux afin de favoriser son intégration sociale et professionnelle.
 2 Toute personne a droit aux soins et à l’assistance personnelle nécessaires en raison de son état de santé, de son âge ou d’une déficience.
 Art. 40 Garanties de procédure
+
 1 Toute personne a droit à ce que sa cause soit traitée équitablement, dans un délai raisonnable.
 2 Le droit d’être entendu est garanti.
 3 Toute personne qui ne dispose pas de ressources suffisantes a droit à l’assistance juridique gratuite pour autant que sa cause ne paraisse pas dépourvue de toute chance de succès.
@@ -206,7 +206,6 @@ exercent leurs droits politiques fédéraux dans le canton.
 2 Sont titulaires des droits politiques sur le plan communal les personnes de nationalité suisse âgées de 18 ans révolus domiciliées dans la commune.
 3 Sont titulaires du droit d’élire, de voter et de signer des initiatives et des demandes de référendum sur le plan communal les personnes de nationalité étrangère âgées de 18 ans révolus qui ont leur
 domicile légal en Suisse depuis 8 ans au moins.
-4 Les droits politiques des personnes durablement incapables de discernement peuvent être suspendus par décision d’une autorité judiciaire.
 Art. 49 Préparation à la citoyenneté
 L’Etat contribue à la préparation à la citoyenneté.
 Art. 50 Représentation des femmes et des hommes
@@ -246,6 +245,7 @@ Art. 56 Initiative constitutionnelle
 1 3% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition de révision totale ou partielle de la constitution. (4)
 2 La proposition peut être rédigée de toutes pièces (initiative formulée) ou conçue en termes généraux et susceptible de formulation par une révision de la constitution (initiative non formulée). Une
 initiative partiellement formulée est considérée comme non formulée.
+
 3 Une initiative constitutionnelle ne peut être transformée en initiative législative postérieurement à la publication de son lancement.
 Art. 57 Initiative législative
 1 2% des titulaires des droits politiques peuvent soumettre au Grand Conseil une proposition législative dans toutes les matières de la compétence de ses membres. (4)
@@ -319,7 +319,6 @@ Art. 72 Examen de la validité
 de l’unité de la matière était manifeste d’emblée, l’initiative est déclarée nulle.
 3 L’initiative dont une partie n’est pas conforme au droit est déclarée partiellement nulle si la ou les parties qui subsistent sont en elles-mêmes valides. A défaut, l’initiative est déclarée nulle.
 Art. 73 Prise en considération
-
 1 Le conseil municipal se prononce sur l’initiative.
 2 S’il l’accepte, il la concrétise par une délibération.
 3 S’il refuse l’initiative, il peut lui opposer un contreprojet.
@@ -327,6 +326,7 @@ Art. 74 Procédure et délais
 1 La loi règle la procédure de manière à respecter les délais suivants dès la constatation de l’aboutissement de l’initiative :
 a) 4 mois au plus pour statuer sur la validité de l’initiative;
 b) 12 mois au plus pour statuer sur la prise en considération;
+
 c) 24 mois au plus pour l’ensemble de la procédure si le conseil municipal a accepté une initiative ou décidé de lui opposer un contreprojet.
 2 Ces délais sont impératifs. En cas de recours, ils sont suspendus jusqu’à droit jugé.
 Art. 75 Votation
@@ -399,7 +399,6 @@ Art. 89 Relations avec l’administration
 Le Conseil d’Etat fournit au Grand Conseil tous les renseignements utiles à l’exercice de ses fonctions.
 Art. 90 Commissions
 1 Le Grand Conseil constitue des commissions afin de préparer ses débats. La loi en limite le nombre.
-
 2 Il peut déléguer, par voie législative, certaines décisions aux commissions. Il peut toujours évoquer un objet déterminé.
 3 Les commissions disposent du personnel et des moyens techniques requis pour l’accomplissement de leur mission.
 4 Elles peuvent se procurer des renseignements, consulter des documents, mener des enquêtes et obtenir la collaboration active du pouvoir exécutif.
@@ -409,6 +408,7 @@ Art. 91 Procédure parlementaire
 1 Le Grand Conseil adopte les lois.
 2 Chaque membre du Grand Conseil exerce son droit d’initiative en présentant un projet de loi, une motion, une résolution, un postulat ou une question écrite.
 3 La procédure législative s’applique aux révisions de la constitution.
+
 Art. 92 Relations extérieures
 Le préavis du Conseil d’Etat est requis dans tous les cas où le Grand Conseil est appelé à statuer sur les relations extérieures et les affaires fédérales.
 Art. 93 Conventions intercantonales
@@ -479,7 +479,6 @@ Chaque année le Conseil d’Etat présente au Grand Conseil le budget des recet
 Art. 109 Procédure législative
 1 Le Conseil d’Etat dirige la phase préparatoire de la procédure législative.
 2 Il peut présenter des projets de loi, des amendements et des propositions au Grand Conseil.
-
 3 Dans ses rapports au Grand Conseil, il relève les conséquences économiques, financières, écologiques et sociales à long terme des projets législatifs.
 4 Il promulgue les lois. Il est chargé de leur exécution et adopte à cet effet les règlements et arrêtés nécessaires.
 5 Lorsque le Grand Conseil adopte un projet de loi qui n’a pas été déposé par le Conseil d’Etat, ce dernier peut, avant de promulguer la loi, le représenter au Grand Conseil avec ses observations,
@@ -490,6 +489,7 @@ importants, ainsi que sur les autres projets de grande portée.
 Art. 111 Politique extérieure
 1 Le Conseil d’Etat conduit la politique extérieure du canton.
 2 Il soumet au Grand Conseil un plan d’action pour la durée de la législature.
+
 Art. 112 Sécurité
 1 Le Conseil d’Etat est responsable de la sécurité et de l’ordre public. Il ne peut employer à cet effet que des corps organisés par la loi.
 2 Il peut solliciter l’appui de l’armée, d’autres services fédéraux ou d’autres cantons à des fins civiles.
@@ -558,7 +558,6 @@ Art. 128 Principes
 lesquels les pouvoirs publics exercent une influence prépondérante.
 2 Les contrôles opérés par la Cour des comptes relèvent du libre choix de celle-ci et font l’objet de rapports rendus publics, pouvant comporter des recommandations. Ces rapports sont
 communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
-
 3 La Cour des comptes exerce son contrôle selon les critères de la légalité des activités, de la régularité des comptes et du bon emploi des fonds publics. Elle a également pour tâche l’évaluation
 des politiques publiques.
 Art. 129 Election
@@ -635,7 +634,6 @@ Art. 145 Politique régionale
 1 La politique régionale vise le développement durable, équilibré et solidaire de la région franco-valdo-genevoise.
 2 Le canton promeut une collaboration institutionnelle transfrontalière permanente, cohérente et démocratique, avec la participation des collectivités publiques et des milieux socio-économiques et
 associatifs.
-
 Art. 146 Coopération internationale
 1 L’Etat soutient la vocation internationale de Genève en tant que centre de dialogue, de décision et de coopération internationale, fondé sur la tradition humanitaire et le droit, ainsi que sur les
 valeurs de paix et de solidarité.
@@ -648,6 +646,7 @@ Art. 147 Accueil
 
 Titre VI Tâches et finances publiques
 Chapitre I Dispositions générales
+
 Art. 148 Principes
 1 Les tâches de l’Etat sont exécutées par le canton et, conformément à la constitution et à la loi, par les communes et les institutions de droit public.
 2 L’Etat accomplit ses tâches avec diligence, efficacité et transparence.
@@ -714,7 +713,6 @@ Art. 160 Protection de la nature et du paysage
 2 Il définit les zones protégées et favorise leur mise en réseau.
 Art. 161 Ecologie industrielle
 1 L’Etat respecte les principes de l’écologie industrielle.
-
 2 Il met en œuvre une politique de réduction à la source des déchets, particulièrement ceux qui sont les plus dommageables pour l’environnement.
 Art. 162 Chasse
 La chasse aux mammifères et aux oiseaux est interdite. Les mesures officielles de régulation de la faune sont réservées.
@@ -728,6 +726,7 @@ Art. 164 Espaces de proximité
 L’Etat garantit le développement d’espaces de proximité affectés à la pratique du sport, à la culture et aux loisirs.
 Art. 165 Quartiers durables
 L’Etat favorise la réalisation de quartiers durables.
+
 Art. 166 Accès aux rives
 L’Etat assure un libre accès aux rives du lac et des cours d’eau dans le respect de l’environnement et des intérêts publics et privés prépondérants.
 
@@ -793,7 +792,6 @@ Art. 179 Construction de logements
 1 Le plan directeur cantonal prévoit la mise à disposition en suffisance de terrains constructibles et une densification adéquate.
 2 La réglementation en matière de déclassement, de construction, de transformation et de rénovation prévoit des procédures simples permettant la réalisation rapide de projets.
 3 La recherche de solutions de constructions économes en énergie est encouragée.
-
 4 L’Etat mène une politique active d’acquisition de terrains, notamment en vue d’y construire des logements d’utilité publique par des institutions de droit public ou sans but lucratif, telles que les
 coopératives d’habitation.
 Art. 180 Accès à la propriété
@@ -809,6 +807,7 @@ Art. 182 Autres mesures
 Section 6 Sécurité
 Art. 183 Principe
 L’Etat assure la sécurité et l’ordre public.
+
 Art. 184 Force publique
 1 Le canton détient le monopole de la force publique.
 2 La loi règle la délégation de pouvoirs de police limités au personnel qualifié des communes.
@@ -873,7 +872,6 @@ Art. 193 Principes
 a) la transmission et l’acquisition de connaissances et de compétences;
 b) la promotion des valeurs humanistes et de la culture scientifique;
 c) le développement de l’esprit civique et critique.
-
 Art. 194 Formation obligatoire
 1 La formation est obligatoire jusqu’à l’âge de la majorité au moins.
 2 Après la scolarité obligatoire, elle peut avoir lieu sous forme d’enseignement ou en milieu professionnel.
@@ -889,6 +887,7 @@ L’Etat soutient la recherche fondamentale et appliquée.
 Art. 198 Formation continue
 L’Etat soutient la formation continue et le perfectionnement professionnel.
 Art. 199 Enseignement privé
+
 Les établissements privés contribuent à l’offre de formation. La loi en règle l’autorisation et la surveillance.
 
 Section 10 Accueil préscolaire et parascolaire
@@ -949,7 +948,6 @@ Art. 214 Hospice général
 2 Il est chargé de l’aide sociale, notamment l’aide financière, l’accompagnement et la réinsertion. La loi peut lui conférer d’autres tâches.
 Art. 215 Financement
 1 L’Hospice général conserve ses biens, lesquels demeurent séparés de ceux du canton et ne peuvent être détournés de leur destination.
-
 2 Les revenus de ses biens et ses autres ressources servent à l’exécution de ses tâches.
 3 Le canton garantit les prestations de l’Hospice général. Il lui donne les moyens d’accomplir ses tâches et couvre ses excédents de charges par un crédit porté chaque année au budget cantonal.
 
@@ -967,6 +965,7 @@ Art. 218 Edifices ecclésiastiques
 exceptions.
 2 Le temple de Saint-Pierre est propriété de l’Eglise protestante de Genève. L’Etat en dispose pour les cérémonies officielles.
 Art. 219 Loisirs et sports
+
 1 L’Etat favorise l’accès de la population à des loisirs diversifiés.
 2 Il encourage et soutient le sport, dans ses pratiques éducatives, populaires et de haut niveau.
 Art. 220 Information
@@ -1009,6 +1008,7 @@ l’étendue de la suspension.
 2 Les personnes privées des droits politiques à l’entrée en vigueur de la présente constitution le restent jusqu’à décision d’une autorité judiciaire, mais au plus tard durant 3 ans. Elles peuvent
 s’adresser en tout temps à l’autorité visée à l’alinéa précédent ou à l’autorité judiciaire désignée par la loi d’application, qui statuera sur la suspension ou non des droits politiques et le cas échéant sur
 son étendue.
+3 Les personnes privées des droits politiques à l’entrée en vigueur de la loi constitutionnelle du 29 novembre 2020 recouvrent immédiatement ces droits. (11)
 Art. 229 Disposition transitoire ad art. 56 à 64 et 71 à 76
 (initiatives populaires)
 1 L’ancien droit s’applique aux initiatives populaires dont le lancement a été publié avant l’entrée en vigueur de la présente constitution.
@@ -1028,7 +1028,6 @@ Art. 231 (a) Disposition transitoire ad art. 56, al. 1, art. 57, al. 1, art. 67,
 Au plus tard 30 jours avant l’entrée en vigueur de la présente constitution, le Conseil d’Etat arrête le nombre de signatures requis pour l’aboutissement d’une initiative ou d’une demande de
 référendum conformément aux articles 56, alinéa 1, 57, alinéa 1, 67, alinéa 1, 71, alinéa 1, et 77, alinéa 1.
 Art. 232 Disposition transitoire ad art. 81, al. 2, et art. 102, al. 2
-
 (date des élections cantonales)
 1 L’élection du Grand Conseil et le premier tour de l’élection du Conseil d’Etat ont lieu en octobre 2013, à l’issue de la législature en cours.
 2 Les élections suivantes ont lieu entre le mois de mars et le mois de mai 2018.
@@ -1048,6 +1047,7 @@ Le Grand Conseil adopte les dispositions d’application des articles 138 et 139
 Art. 236 Disposition transitoire ad art. 200 à 203
 (accueil préscolaire)
 L’offre de places d’accueil de jour est adaptée aux besoins dans un délai de 4 ans dès l’entrée en vigueur de la présente constitution.
+
 Art. 237 Publicité des débats de l’Assemblée constituante
 Les procès-verbaux des commissions de l’Assemblée constituante sont publics.
 
@@ -1078,6 +1078,7 @@ Entrée en vigueur
 27.09.2020
 27.09.2020
 27.09.2020
+29.11.2020
 
 14.10.2012
 30.03.2016
@@ -1090,6 +1091,7 @@ Entrée en vigueur
 17.10.2020
 17.10.2020
 17.10.2020
+19.12.2020
 
 Modifications et commentaire :
 a. ad 229/2, 231 : (autre date d’entrée en vigueur)
@@ -1103,3 +1105,4 @@ a. ad 229/2, 231 : (autre date d’entrée en vigueur)
 8. n. : 174A
 9. n. : 105/3; n.t. : 105/2; a. : 106/3
 10. n. : (d. : 155/4 >> 155/5) 155/4, 155/6
+11. n. : 228/3; a. : 48/4
