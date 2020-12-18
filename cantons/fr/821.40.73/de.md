@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-18"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6676/show_as_json"
+version: "2020-12-19"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus
 
-vom 10.11.2020 (Fassung in Kraft getreten am 18.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 19.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -125,6 +125,9 @@ beschliesst:
 - h) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkünften;
 - i) Take-Away- und Lieferdienste;
 - j) Museen, Galerien und Touristenattraktionen, unter Einhaltung einer Fläche von 10 m² pro Person;
+- k) …
+- l) …
+- m) …
 - k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
 - n) Casinos, unter Einhaltung einer Fläche von 10 m² pro Person;
 - o) Vergnügungs- und Freizeiteinrichtungen und betriebe, unter Einhaltung einer Fläche von 4 m² pro sitzende Person, 10 m² pro Person in Bewegung und 15 m² pro Person unter körperlicher Anstrengung;
@@ -268,6 +271,9 @@ beschliesst:
 | 04.12.2020 | Art. 3 | aufgehoben | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 3a | eingefügt | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 3b | eingefügt | 10.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b Abs. 1, k) | eingefügt | 19.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b Abs. 1, l) | eingefügt | 19.12.2020 | 2020_173 |
+| 04.12.2020 | Art. 3b Abs. 1, m) | eingefügt | 19.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 4 Abs. 1 | geändert | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 12 Abs. 4 | geändert | 10.12.2020 | 2020_173 |
 | 04.12.2020 | Art. 13 Abs. 2, b) | geändert | 10.12.2020 | 2020_173 |
@@ -280,6 +286,9 @@ beschliesst:
 | 14.12.2020 | Art. 2 Abs. 1a | eingefügt | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2 Abs. 2, c) | geändert | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, j) | geändert | 18.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, k) | aufgehoben | 19.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, l) | aufgehoben | 19.12.2020 | 2020_180 |
+| 14.12.2020 | Art. 3b Abs. 1, m) | aufgehoben | 19.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, k1) | eingefügt | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, n) | eingefügt | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 3b Abs. 1, o) | eingefügt | 18.12.2020 | 2020_180 |
@@ -318,6 +327,12 @@ beschliesst:
 | Art. 3a Abs. 2 | geändert | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
 | Art. 3b | eingefügt | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3b Abs. 1, j) | geändert | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, k) | eingefügt | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b Abs. 1, k) | aufgehoben | 14.12.2020 | 19.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, l) | eingefügt | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b Abs. 1, l) | aufgehoben | 14.12.2020 | 19.12.2020 | 2020_180 |
+| Art. 3b Abs. 1, m) | eingefügt | 04.12.2020 | 19.12.2020 | 2020_173 |
+| Art. 3b Abs. 1, m) | aufgehoben | 14.12.2020 | 19.12.2020 | 2020_180 |
 | Art. 3b Abs. 1, k1) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b Abs. 1, n) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b Abs. 1, o) | eingefügt | 14.12.2020 | 18.12.2020 | 2020_180 |
