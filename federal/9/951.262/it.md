@@ -5,635 +5,341 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/875"
 title: "Ordinanza del 25 novembre 2020 sui provvedimenti per i casi di rigore concernenti le imprese in relazione all'epidemia di COVID-19 (Ordinanza COVID-19 casi di rigore 2020, OPCR 20)"
 short: "OPCR 20"
 lang: "it"
-version: "2020-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20201201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-875-20201201-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/875/20201219/it/xml/fedlex-data-admin-ch-eli-cc-2020-875-20201219-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sui provvedimenti per i casi di rigore concernenti
-le imprese in relazione all’epidemia di COVID-19
-
 951.262
+
+Ordinanza <br>sui provvedimenti per i casi di rigore concernenti <br>le imprese in relazione all’epidemia di COVID-19
 
 (Ordinanza COVID-19 casi di rigore)
-del 25 novembre 2020 (Stato 1° dicembre 2020)
+
+del 25 novembre 2020 (Stato 19 dicembre 2020)
 
 Il Consiglio federale svizzero,
-visti gli articoli 9 lettere a e c, nonché 12 della legge COVID-19
-del 25 settembre 20201,
+
+visti gli articoli 9 lettere a e c, nonché 12 della legge COVID-19 <br>del 25 settembre 2020[^1],
+
 ordina:
 
-Sezione 1: Principio
-Art. 1
-1 In virtù dell’articolo 12 capoverso 1 della legge COVID-19 del 25 settembre 2020
-e nei limiti del credito d’impegno stanziato dall’Assemblea federale (art. 14), la
-Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa dei
-provvedimenti da esso adottati per i casi di rigore concernenti le imprese se:
+# Sezione 1: Principio
 
-a.
+###### Art. 1
 
-le imprese sostenute dai Cantoni soddisfano i requisiti di cui alla sezione 2;
+<sup>1</sup>
 
-b.
+In virtù dell’articolo 12 capoverso 1 della legge COVID-19 del 25 settembre 2020 e nei limiti del credito d’impegno stanziato dall’Assemblea federale (art. 14), la Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa dei provvedimenti da esso adottati per i casi di rigore concernenti le imprese se:
 
-l’impostazione di questi provvedimenti soddisfa i requisiti di cui alla sezione 3;
+- a. le imprese sostenute dai Cantoni soddisfano i requisiti di cui alla sezione 2;
+- b. l’impostazione di questi provvedimenti soddisfa i requisiti di cui alla sezione 3;
+- c. il Cantone soddisfa i requisiti di cui alla sezione 4 e agli articoli 16–18.
 
-c.
+<sup>2</sup>
 
-il Cantone soddisfa i requisiti di cui alla sezione 4 e agli articoli 16–18.
+Non partecipa ai costi o alle perdite che un Cantone subisce a causa dei provvedimenti da esso adottati per i casi di rigore concernenti le imprese se:
 
-2 Non partecipa ai costi o alle perdite che un Cantone subisce a causa dei provvedi-
+- a. il capitale di queste imprese è detenuto complessivamente per oltre il 10 per cento dalla Confederazione, dai Cantoni o dai Comuni con più di 12 000 abitanti;
+- b. nel relativo Cantone queste imprese non esercitano un’attività commerciale né impiegano personale proprio.
 
-menti da esso adottati per i casi di rigore concernenti le imprese se:
-a.
+# Sezione 2: Requisiti delle imprese
 
-il capitale di queste imprese è detenuto complessivamente per oltre il 10 per
-cento dalla Confederazione, dai Cantoni o dai Comuni con più di 12 000 abitanti;
+###### Art. 2 Forma giuridica e numero IDI
 
-b.
+<sup>1</sup> L’impresa ha la forma giuridica di un’impresa individuale, una società di persone o una persona giuridica con sede in Svizzera.
 
-nel relativo Cantone queste imprese non esercitano un’attività commerciale
-né impiegano personale proprio.
+<sup>2</sup> Dispone di un numero d’identificazione delle imprese (IDI).
 
-RU 2020 4919
-1
-RS 818.102
+###### Art. 2a[^2] Imprese con settori di attività chiaramente delimitabili
 
-1
+Le imprese i cui settori di attività sono chiaramente delimitabili mediante una contabilità per settore possono chiedere che i requisiti di cui agli articoli 3 capoverso 1 lettere b e c, 4 capoverso 1 lettera c, 5, 5*a* e 8 siano valutati separatamente per ogni settore.
 
-951.262
+###### Art. 3 Data della costituzione e cifra d’affari
 
-Istituti di credito
+<sup>1</sup>
 
-Sezione 2: Requisiti delle imprese
-Art. 2
+L’impresa ha provato al Cantone che:
 
-Forma giuridica e numero IDI
+- a. è stata iscritta nel registro di commercio prima del 1° marzo 2020 o, in assenza di tale iscrizione, che è stata costituita prima del 1° marzo 2020;
+- b.[^3] negli anni 2018 e 2019 ha conseguito una cifra d’affari media di almeno 50 000 franchi;
+- c. sostiene i propri costi salariali prevalentemente in Svizzera.
 
-1 L’impresa ha la forma giuridica di un’impresa individuale, una società di persone o
+<sup>2</sup> Se l’impresa ha avviato la propria attività il 1° gennaio 2020 o dopo tale data, oppure se è stata costituita nel 2018 o 2019 e il relativo esercizio è dunque di durata superiore a un anno, come cifra d’affari media secondo il capoverso 1 lettera b si considera quella conseguita tra il 1° gennaio 2018 e il 29 febbraio 2020, calcolata su 12 mesi*.*
 
-una persona giuridica con sede in Svizzera.
-2 Dispone di un numero d’identificazione delle imprese (IDI).
+###### Art. 4 Situazione patrimoniale e dotazione di capitale
 
-Art. 3
+<sup>1</sup>
 
-Data della costituzione e cifra d’affari
+L’impresa ha provato al Cantone che:
 
-1 L’impresa ha provato al Cantone che:
+- a. è redditizia o economicamente solida;
+- b. ha adottato i provvedimenti necessari alla protezione della propria liquidità e della propria base di capitale;
+- c. non ha diritto ad aiuti finanziari settoriali COVID-19 della Confederazione nell’ambito della cultura, dello sport, dei trasporti pubblici o dei media.
 
-a.
+<sup>2</sup>
 
-è stata iscritta nel registro di commercio prima del 1° marzo 2020 o, in assenza di tale iscrizione, che è stata costituita prima del 1° marzo 2020;
+È considerata redditizia o economicamente solida l’impresa che:
 
-b.
+- a. tra il 1° gennaio 2019 e il 31 dicembre 2019 non era eccessivamente indebitata;
+- b. al momento dell’inoltro della richiesta non è oggetto di una procedura di fallimento né di una procedura di liquidazione;
+- c. il 15 marzo 2020 non era oggetto di una procedura esecutiva concernente i contributi alle assicurazioni sociali;
+- d. dispone di una prova della sua solidità economica in grado di dimostrare in modo credibile che il finanziamento dell’impresa può essere garantito mediante il provvedimento per i casi di rigore.
 
-negli anni 2018 e 2019 ha conseguito una cifra d’affari media di almeno
-100 000 franchi;
+###### Art. 5 Calo della cifra d’affari
 
-c.
+<sup>1</sup> L’impresa ha provato al Cantone che, in relazione ai provvedimenti ordinati dalle autorità per combattere l’epidemia di COVID-19, la sua cifra d’affari del 2020 è inferiore al 60 per cento della cifra d’affari media degli anni 2018 e 2019.
 
-sostiene i propri costi salariali prevalentemente in Svizzera.
+<sup>2</sup> Per le imprese costituite dopo il 31 dicembre 2017, la cifra d’affari calcolata secondo l’articolo 3 capoverso 2 è considerata come cifra d’affari media degli anni 2018 e 2019.
 
-2 Se l’impresa ha avviato la propria attività il 1° gennaio 2020 o dopo tale data,
+###### Art. 5a[^4] Costi fissi non coperti
 
-oppure se è stata costituita nel 2018 o 2019 e il relativo esercizio è dunque di durata
-superiore a un anno, come cifra d’affari media secondo il capoverso 1 lettera b si
-considera quella conseguita tra il 1° gennaio 2018 e il 29 febbraio 2020, calcolata su
-12 mesi.
-Art. 4
+L’impresa ha confermato al Cantone che dal calo della cifra d’affari a fine anno risulta una quota di costi fissi non coperti che compromette la sua solidità economica.
 
-Situazione patrimoniale e dotazione di capitale
-
-1 L’impresa ha provato al Cantone che:
-
-a.
-
-è redditizia o economicamente solida;
-
-b.
-
-ha adottato i provvedimenti necessari alla protezione della propria liquidità e
-della propria base di capitale;
-
-c.
-
-non ha diritto ad aiuti finanziari settoriali COVID-19 della Confederazione
-nell’ambito della cultura, dello sport, dei trasporti pubblici o dei media.
-
-2 È considerata redditizia o economicamente solida l’impresa che:
-
-2
-
-a.
-
-tra il 1° gennaio 2019 e il 31 dicembre 2019 non era eccessivamente indebitata;
-
-b.
-
-al momento dell’inoltro della richiesta non è oggetto di una procedura di fallimento né di una procedura di liquidazione;
-
-c.
-
-il 15 marzo 2020 non era oggetto di una procedura esecutiva concernente i
-contributi alle assicurazioni sociali;
-
-d.
-
-dispone di una prova della sua solidità economica in grado di dimostrare in
-modo credibile che il finanziamento dell’impresa può essere garantito mediante il provvedimento per i casi di rigore.
-
-Ordinanza COVID-19 casi di rigore
-
-Art. 5
-
-951.262
-
-Calo della cifra d’affari
-
-1 L’impresa ha provato al Cantone che, in relazione ai provvedimenti ordinati dalle
-
-autorità per combattere l’epidemia di COVID-19, la sua cifra d’affari del 2020 è
-inferiore al 60 per cento della cifra d’affari media degli anni 2018 e 2019.
-2 Per le imprese costituite dopo il 31 dicembre 2017, la cifra d’affari calcolata se-
-
-condo l’articolo 3 capoverso 2 è considerata come cifra d’affari media degli anni 2018 e 2019.
-Art. 6
-
-Limitazione dell’impiego
+###### Art. 6 Limitazione dell’impiego
 
 L’impresa ha confermato al Cantone che:
-a.
 
-non distribuisce dividendi o tantièmes né restituisce apporti di capitale né
-concede mutui ai suoi proprietari:
-1. per l’intera durata del mutuo, della fideiussione o della garanzia,
-2. per cinque anni dall’ottenimento di un contributo non rimborsabile o fino al suo rimborso volontario al Cantone;
+- a.
+  decide di non distribuire o non distribuisce dividendi o tantièmes né restituisce apporti di capitale né concede mutui ai suoi proprietari:[^5]
+  - 1. per l’intera durata del mutuo, della fideiussione o della garanzia,
+  - 2. per cinque anni dall’ottenimento di un contributo non rimborsabile o fino al suo rimborso volontario al Cantone;
+- b. non trasferisce fondi concessi a una società del gruppo non avente sede in Svizzera a cui è legata direttamente o indirettamente; è però consentito segnatamente l’adempimento di preesistenti obblighi ordinari di pagamento di interessi e di ammortamento all’interno di un gruppo.
 
-b.
+# Sezione 3: Requisiti concernenti l’impostazione dei provvedimenti per i casi di rigore
 
-non trasferisce fondi concessi a una società del gruppo non avente sede in
-Svizzera a cui è legata direttamente o indirettamente; è però consentito segnatamente l’adempimento di preesistenti obblighi ordinari di pagamento di
-interessi e di ammortamento all’interno di un gruppo.
+###### Art. 7 Forma
 
-Sezione 3:
-Requisiti concernenti l’impostazione dei provvedimenti per i casi
-di rigore
-Art. 7
+<sup>1</sup>
 
-Forma
+I provvedimenti per i casi di rigore, per i quali il Cantone chiede alla Confederazione di partecipare ai costi e alle perdite, sono concessi sotto forma di:
 
-1 I provvedimenti per i casi di rigore, per i quali il Cantone chiede alla Confedera-
+- a. mutui rimborsabili;
+- b. fideiussioni o garanzie;
+- c. contributi non rimborsabili.
 
-zione di partecipare ai costi e alle perdite, sono concessi sotto forma di:
-a.
+<sup>2</sup> Possono variare a seconda del settore, della dimensione dell’impresa o della forma degli strumenti.
 
-mutui rimborsabili;
+<sup>3</sup> Per la concessione e la gestione di fideiussioni i Cantoni possono concludere accordi con terzi.
 
-b.
+###### Art. 8 Limiti massimi
 
-fideiussioni o garanzie;
+<sup>1</sup> I mutui, le fideiussioni o le garanzie ammontano al massimo al 25 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a 10 milioni di franchi per impresa. La loro durata è limitata a dieci anni al massimo.
 
-c.
+<sup>2</sup> I contributi non rimborsabili ammontano al massimo al 10 per cento della cifra d’affari media degli anni 2018 e 2019 e al massimo a 500 000 franchi per impresa. I contributi possono essere decisi e versati gradualmente.
 
-contributi non rimborsabili.
+<sup>3</sup> Se un’impresa percepisce aiuti sia secondo il capoverso 1 sia secondo il capoverso 2, questi non possono superare complessivamente il 25 per cento della cifra d’affari media degli anni 2018 e 2019 né 10 milioni di franchi per impresa.
 
-2 Possono variare a seconda del settore, della dimensione dell’impresa o della forma
+<sup>4</sup> Per le imprese costituite dopo il 31 dicembre 2017, la cifra d’affari calcolata secondo l’articolo 3 capoverso 2 è considerata come cifra d’affari media degli anni 2018 e 2019.
 
-degli strumenti.
-3 Per la concessione e la gestione di fideiussioni i Cantoni possono concludere
+<sup>5</sup> Il Cantone può concedere provvedimenti per i casi di rigore il cui importo supera i limiti massimi di cui ai capoversi 1–3. La partecipazione della Confederazione ai costi e alle perdite subite dal Cantone rimane circoscritta entro tali limiti massimi.
 
-accordi con terzi.
-Art. 8
+###### Art. 9 Comunicazione dei dati
 
-Limiti massimi
+Il contratto che il Cantone conclude con un’impresa relativo alla concessione di contributi, mutui, fideiussioni o garanzie oppure la decisione cantonale prevede che il Cantone possa ottenere i dati sull’impresa in questione da altri servizi competenti della Confederazione e dei Cantoni o comunicare a tali servizi i dati sull’impresa, se questo è necessario per la valutazione delle richieste, la gestione degli aiuti finanziari e la lotta agli abusi.
 
-1 I mutui, le fideiussioni o le garanzie ammontano al massimo al 25 per cento della
+###### Art. 10 Quadro temporale
 
-cifra d’affari media degli anni 2018 e 2019 e al massimo a 10 milioni di franchi per
-impresa. La loro durata è limitata a dieci anni al massimo.
+<sup>1</sup> I mutui, le fideiussioni o le garanzie per i quali il Cantone può chiedere la partecipazione della Confederazione alle eventuali perdite sono garantiti o versati tra il 26 settembre 2020 e il 31 dicembre 2021.
 
-3
+<sup>2</sup> I contributi non rimborsabili, per i quali il Cantone può chiedere la partecipazione della Confederazione ai costi sono versati tra il 26 settembre 2020 e il 31 dicembre 2021.
 
-951.262
+###### Art. 11 Gestione da parte dei Cantoni e lotta agli abusi
 
-Istituti di credito
+<sup>1</sup>
 
-2 I contributi non rimborsabili ammontano al massimo al 10 per cento della cifra
+La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa di provvedimenti da esso adottati per i casi di rigore concernenti le imprese soltanto se il Cantone:
 
-d’affari media degli anni 2018 e 2019 e al massimo a 500 000 franchi per impresa. I
-contributi possono essere decisi e versati gradualmente.
-3 Se un’impresa percepisce aiuti sia secondo il capoverso 1 sia secondo il capoverso 2, questi non possono superare complessivamente il 25 per cento della cifra
-d’affari media degli anni 2018 e 2019 né 10 milioni di franchi per impresa.
-4 Per le imprese costituite dopo il 31 dicembre 2017, la cifra d’affari calcolata secondo l’articolo 3 capoverso 2 è considerata come cifra d’affari media degli anni 2018 e 2019.
-5 Il Cantone può concedere provvedimenti per i casi di rigore il cui importo supera i
-limiti massimi di cui ai capoversi 1–3. La partecipazione della Confederazione ai
-costi e alle perdite subite dal Cantone rimane circoscritta entro tali limiti massimi.
+- a. adotta misure adeguate per la gestione di mutui, garanzie o fideiussioni;
+- b. dopo il verificarsi di perdite su mutui e fideiussioni adotta misure adeguate per poter recuperare l’importo di credito;
+- c. lotta contro gli abusi mediante mezzi adeguati.
 
-Art. 9
+<sup>2</sup> I servizi federali competenti per gli aiuti finanziari settoriali COVID-19 nell’ambito della cultura, dello sport, dei trasporti pubblici o dei media sono tenuti a fornire ai servizi competenti dei Cantoni, alla Segreteria di Stato dell’economia (SECO) e al Controllo federale delle finanze i dati personali e le informazioni di cui questi ultimi necessitano per l’adempimento dei loro compiti.
 
-Comunicazione dei dati
+<sup>3</sup> La Confederazione può effettuare in ogni momento controlli a campione presso i Cantoni.[^6]
 
-Il contratto che il Cantone conclude con un’impresa relativo alla concessione di
-contributi, mutui, fideiussioni o garanzie oppure la decisione cantonale prevede che
-il Cantone possa ottenere i dati sull’impresa in questione da altri servizi competenti
-della Confederazione e dei Cantoni o comunicare a tali servizi i dati sull’impresa, se
-questo è necessario per la valutazione delle richieste, la gestione degli aiuti finanziari e la lotta agli abusi.
-Art. 10
+# Sezione 4: Procedura e competenze
 
-Quadro temporale
+###### Art. 12 Procedura
 
-1 I mutui, le fideiussioni o le garanzie per i quali il Cantone può chiedere la parteci-
+<sup>1</sup> La procedura relativa alla concessione di provvedimenti per i casi di rigore per i quali i Cantoni chiedono la partecipazione della Confederazione è retta dal diritto cantonale.
 
-pazione della Confederazione alle eventuali perdite sono garantiti o versati tra il
-26 settembre 2020 e il 31 dicembre 2021.
-2 I contributi non rimborsabili, per i quali il Cantone può chiedere la partecipazione
+<sup>2</sup> I Cantoni esaminano le richieste nel singolo caso.
 
-della Confederazione ai costi sono versati tra il 26 settembre 2020 e il 31 dicembre
-2021.
-Art. 11
+<sup>3</sup> Per l’esame i Cantoni possono ricorrere a terzi.
 
-Gestione da parte dei Cantoni e lotta agli abusi
+###### Art. 13 Competenza cantonale
 
-1 La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa
+<sup>1</sup> La competenza per la procedura spetta al Cantone nel quale l’impresa aveva la propria sede il 1° ottobre 2020.
 
-di provvedimenti da esso adottati per i casi di rigore concernenti le imprese soltanto
-se il Cantone:
+<sup>2</sup> In caso di trasferimento della sede dell’impresa in un altro Cantone nel periodo di validità delle fideiussioni o nell’arco della durata dei mutui rimborsabili, la competenza cantonale rimane invariata.
 
-2I
+# Sezione 5: Contributi della Confederazione e rapporti presentati dai Cantoni
 
-a.
+###### Art. 14 Entità della partecipazione della Confederazione
 
-adotta misure adeguate per la gestione di mutui, garanzie o fideiussioni;
+La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa dei provvedimenti da esso adottati per i casi di rigore concernenti le imprese nei limiti del credito d’impegno stanziato dall’Assemblea federale.
 
-b.
+###### Art. 15 Ripartizione fra i Cantoni
 
-dopo il verificarsi di perdite su mutui e fideiussioni adotta misure adeguate
-per poter recuperare l’importo di credito;
+<sup>1</sup> Il contributo della Confederazione secondo l’articolo 12 capoverso 1 della legge COVID-19 del 25 settembre 2020 è ripartito fra i Cantoni in ragione di due terzi in funzione del PIL cantonale del 2016 e di un terzo in funzione della popolazione residente nel 2019. La ripartizione percentuale fra i Cantoni è arrotondata a due cifre decimali. È riportata nell’allegato.[^7]
 
-c.
+<sup>2</sup>
 
-lotta contro gli abusi mediante mezzi adeguati.
+Entro il 30 giugno 2021, i Cantoni comunicano al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) se e in quale misura:
 
-servizi federali competenti per gli aiuti finanziari settoriali COVID-19
-nell’ambito della cultura, dello sport, dei trasporti pubblici o dei media sono tenuti a
-fornire ai servizi competenti dei Cantoni, alla Segreteria di Stato dell’economia
-(SECO) e al Controllo federale delle finanze i dati personali e le informazioni di cui
-questi ultimi necessitano per l’adempimento dei loro compiti.
+- a. il contributo della Confederazione loro assegnato non è stato utilizzato;
+- b. necessitano di fondi supplementari.
 
-4
+<sup>3</sup> Il DEFR assegna, in base alla ripartizione definita nel capoverso 1, i fondi di cui al capoverso 2 lettera a ai Cantoni che hanno comunicato la loro necessità secondo il capoverso 2 lettera b e all’occorrenza adegua il contratto di cui all’articolo 16 insieme al Cantone interessato.[^8]
 
-Ordinanza COVID-19 casi di rigore
+<sup>4</sup> Può discostarsi dalla ripartizione di cui al capoverso 3 se in tal modo è possibile soddisfare meglio le necessità dei Cantoni.
 
-951.262
+###### Art. 16[^9] Contratto
 
-Sezione 4: Procedura e competenze
-Art. 12
+<sup>1</sup> Se chiede contributi della Confederazione, un Cantone conclude un contratto con la SECO al più tardi entro il 30 settembre 2021.
 
-Procedura
+<sup>2</sup>
 
-1 La procedura relativa alla concessione di provvedimenti per i casi di rigore per i
+Il contratto stabilisce segnatamente:
 
-quali i Cantoni chiedono la partecipazione della Confederazione è retta dal diritto
-cantonale.
-2 I Cantoni esaminano le richieste nel singolo caso.
-3 Per l’esame i Cantoni possono ricorrere a terzi.
+- a. le basi legali a livello federale e cantonale;
+- b. i provvedimenti per i casi di rigore adottati dal Cantone;
+- c. gli obblighi del Cantone;
+- d. la partecipazione finanziaria della Confederazione ai provvedimenti cantonali.
 
-Art. 13
+###### Art. 17 Momento del pagamento, recupero dell’importo e rimborsi
 
-Competenza cantonale
+<sup>1</sup> I Cantoni versano alle imprese l’importo totale garantito e successivamente emettono una fattura alla Confederazione.[^10]
 
-1 La competenza per la procedura spetta al Cantone nel quale l’impresa aveva la
+<sup>2</sup>
 
-propria sede il 1° ottobre 2020.
-2 In caso di trasferimento della sede dell’impresa in un altro Cantone nel periodo di
+I contributi della Confederazione sono pagati al Cantone:
 
-validità delle fideiussioni o nell’arco della durata dei mutui rimborsabili, la competenza cantonale rimane invariata.
+- a. nel caso dei mutui rimborsabili: se non sono rimborsati o non sono rimborsati interamente dopo la scadenza del periodo di validità;
+- b. nel caso delle fideiussioni: se sono escusse o nel caso delle garanzie se sono richieste;
+- c. nel caso dei contributi non rimborsabili: nel 2021 e nel caso dei pagamenti residui nel 2022.
 
-Sezione 5:
-Contributi della Confederazione e rapporti presentati dai Cantoni
-Art. 14
+<sup>3</sup> I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione della partecipazione ai costi prevista nella legge.
 
-Entità della partecipazione della Confederazione
+<sup>4</sup> I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari di contributi non rimborsabili secondo l’articolo 6 lettera a numero 2 sono ripartiti tra Confederazione e Cantoni in funzione della partecipazione ai costi prevista nella legge.
 
-La Confederazione partecipa ai costi e alle perdite che un Cantone subisce a causa
-dei provvedimenti da esso adottati per i casi di rigore concernenti le imprese nei
-limiti del credito d’impegno stanziato dall’Assemblea federale.
-Art. 15
+###### Art. 18 Rapporti e fatturazione
 
-Ripartizione fra i Cantoni
+<sup>1</sup>
 
-1 Il contributo della Confederazione è ripartito fra i Cantoni in ragione di due terzi in
+I rapporti dei Cantoni concernenti i provvedimenti di sostegno concessi o garantiti devono contenere almeno le seguenti informazioni:
 
-funzione del PIL cantonale del 2016 e di un terzo in funzione della popolazione
-residente nel 2019. La ripartizione percentuale fra i Cantoni è riportata nell’allegato.
-2 Entro il 30 giugno 2021, i Cantoni comunicano al Dipartimento federale dell’economia, della formazione e della ricerca (DEFR) se e in quale misura:
+- a. numero IDI e nome delle imprese che beneficiano di un sostegno;
+- b. importo e forma dell’aiuto per singola impresa;
+- c. conferma dell’esame del singolo caso e del rispetto dei requisiti che danno diritto al sostegno conformemente alla presente ordinanza;
+- d. rapporto sullo stato dei mutui rimborsabili, delle fideiussioni e delle garanzie esigibili pendenti;
+- e. rapporto sulle misure per la lotta agli abusi.
 
-a.
+<sup>1bis</sup> Per ciascun sostegno concesso, su richiesta il Cantone mette a disposizione della SECO tutti i giustificativi. Perlomeno i giustificativi sulla data di costituzione dell’impresa e sulla cifra d’affari nonché i giustificativi per la conferma che l’impresa non è oggetto di una procedura di fallimento o di una procedura di liquidazione non possono basarsi su una mera autodichiarazione.[^11]
 
-il contributo della Confederazione loro assegnato non è stato utilizzato;
+<sup>2</sup> I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO. Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente.
 
-b.
+<sup>3</sup> I Cantoni inoltrano alla SECO le fatture di cui all’articolo 17 capoverso 1 per un periodo complessivo di un anno. Per i contributi non rimborsabili il Cantone può inoltrare le fatture alla Confederazione semestralmente.
 
-necessitano di fondi supplementari.
+<sup>4</sup> Il DEFR può stabilire ulteriori dettagli.
 
-3 Il DEFR assegna, in base alla ripartizione definita nel capoverso 1, i fondi di cui al
+###### Art. 19[^12] Riduzione a posteriori e domanda di restituzione
 
-capoverso 2 lettera a ai Cantoni che hanno comunicato la loro necessità secondo il
-capoverso 2 lettera b.
-4 Può discostarsi dalla ripartizione di cui al capoverso 3 se in tal modo è possibile
+<sup>1</sup> Il quadro finanziario secondo l’articolo 15 può essere ridotto a posteriori se il Cantone non rispetta i requisiti della presente ordinanza o del contratto di cui all’articolo 16.
 
-soddisfare meglio le necessità dei Cantoni.
+<sup>2</sup> La Confederazione può chiedere la restituzione dei pagamenti versati a un Cantone se in un secondo momento risulta che i requisiti della presente ordinanza o del contratto di cui all’articolo 16 non sono stati rispettati.
 
-5
+# Sezione 6: Procedura concordataria, perdita di capitale ed eccedenza dei debiti
 
-951.262
-Art. 16
+###### Art. 20 Procedura concordataria in caso di provvedimenti per i casi di rigore
 
-Istituti di credito
+<sup>1</sup>
 
-Presentazione della regolamentazione cantonale e approvazione
-di massima da parte della Confederazione
+In deroga agli articoli 293 lettera a e 293*a* della legge federale dell’11 aprile 1889[^13] sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se tale impresa rende verosimile che:
 
-1 Il Cantone che chiede la partecipazione della Confederazione deve prima presentare, ma al più tardi entro il 30 settembre 2021, la propria regolamentazione con la
-conferma che questa è conforme alle disposizioni della presente ordinanza.
-2 La SECO verifica la regolamentazione cantonale e se del caso conferma che essa è
-conforme alle disposizioni della presente ordinanza. Il quadro finanziario della
-Confederazione secondo gli articoli 14 e 15 capoverso 1 è quindi considerato approvato.
+- a. adempie i requisiti delle imprese di cui alla sezione 2; e
+- b. ha già richiesto provvedimenti per i casi di rigore o li richiederà quanto prima.
 
-Art. 17
+<sup>2</sup>
 
-Momento del pagamento, recupero dell’importo e rimborsi
+Nei casi di cui al capoverso 1 si applica quanto segue:
 
-1 I Cantoni versano alle imprese l’importo totale garantito e fatturano retroattiva-
+- a. in deroga all’articolo 293*b* LEF, il giudice del concordato di regola rinuncia alla designazione di un commissario provvisorio; nella misura in cui le circostanze lo richiedono, il giudice del concordato designa un commissario provvisorio su istanza dell’impresa o d’ufficio;
+- b. il giudice del concordato non riscuote emolumenti per le sue decisioni.
 
-mente questo importo alla Confederazione.
-2 I contributi della Confederazione sono pagati al Cantone:
+###### Art. 21 Perdita di capitale ed eccedenza dei debiti
 
-a.
+Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725 capoverso 1 del Codice delle obbligazioni (CO)[^14] e del calcolo dell’eccedenza di debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
 
-nel caso dei mutui rimborsabili: se non sono rimborsati o non sono rimborsati interamente dopo la scadenza del periodo di validità;
+- a. i mutui che il Cantone concede come provvedimento per i casi di rigore in conformità alla presente ordinanza;
+- b. i crediti che il Cantone garantisce mediante fideiussione o garanzia come provvedimento per i casi di rigore in conformità alla presente ordinanza.
 
-b.
+# Sezione 7: Disposizioni finali
 
-nel caso delle fideiussioni: se sono escusse o nel caso delle garanzie se sono
-richieste;
+###### Art. 22 Esecuzione
 
-c.
+Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è di competenza della SECO.
 
-nel caso dei contributi non rimborsabili: nel 2021 e nel caso dei pagamenti
-residui nel 2022.
+###### Art. 23 Entrata in vigore e durata di validità
 
-3 I ricavi derivanti dal recupero di mutui e fideiussioni, da cui sono dedotti i costi
+<sup>1</sup> La presente ordinanza entra in vigore il 1° dicembre 2020.
 
-sostenuti per il recupero, sono ripartiti tra Confederazione e Cantoni in funzione
-della partecipazione ai costi prevista nella legge.
-4 I rimborsi effettuati da imprese in seguito a indicazioni false e i rimborsi volontari
+<sup>2</sup> Fatto salvo il capoverso 3, la presente ordinanza ha effetto sino al 31 dicembre 2021.
 
-di contributi non rimborsabili secondo l’articolo 6 lettera a numero 2 sono ripartiti
-tra Confederazione e Cantoni in funzione della partecipazione ai costi prevista nella
-legge.
-Art. 18
+<sup>3</sup> Fatto salvo il capoverso 4, l’articolo 21 ha effetto sino al 31 dicembre 2031.
 
-Rapporti e fatturazione
-
-1 I rapporti dei Cantoni concernenti i provvedimenti di sostegno concessi o garantiti
-
-devono contenere almeno le seguenti informazioni:
-a.
-
-numero IDI e nome delle imprese che beneficiano di un sostegno;
-
-b.
-
-importo e forma dell’aiuto per singola impresa;
-
-c.
-
-conferma dell’esame del singolo caso e del rispetto dei requisiti che danno
-diritto al sostegno conformemente alla presente ordinanza;
-
-d.
-
-rapporto sullo stato dei mutui rimborsabili, delle fideiussioni e delle garanzie
-esigibili pendenti;
-
-e.
-
-rapporto sulle misure per la lotta agli abusi.
-
-2 I rapporti sono presentati mediante una soluzione informatica fornita dalla SECO.
-
-Nel 2021 i rapporti sono presentati mensilmente, dal 2022 semestralmente.
-6
-
-Ordinanza COVID-19 casi di rigore
-
-951.262
-
-3 I Cantoni inoltrano alla SECO le fatture di cui all’articolo 17 capoverso 1 per un
-
-periodo complessivo di un anno. Per i contributi non rimborsabili il Cantone può
-inoltrare le fatture alla Confederazione semestralmente.
-4 Il DEFR può stabilire ulteriori dettagli.
-
-Art. 19
-
-Riduzione a posteriori e domanda di restituzione
-
-1 Il quadro finanziario secondo l’articolo 15 può essere ridotto a posteriori se il
-
-Cantone non rispetta i requisiti della presente ordinanza.
-2 La Confederazione può chiedere la restituzione dei pagamenti versati a un Cantone
-
-se in un secondo momento risulta che i requisiti della presente ordinanza non sono
-stati rispettati.
-
-Sezione 6:
-Procedura concordataria, perdita di capitale ed eccedenza dei debiti
-Art. 20
-
-Procedura concordataria in caso di provvedimenti per i casi di rigore
-
-1 In deroga agli articoli 293 lettera a e 293a della legge federale dell’11 aprile 18892
-
-sulla esecuzione e sul fallimento (LEF), il giudice del concordato concede a
-un’impresa, su istanza di quest’ultima, la moratoria concordataria provvisoria, se
-tale impresa rende verosimile che:
-a.
-
-adempie i requisiti delle imprese di cui alla sezione 2; e
-
-b.
-
-ha già richiesto provvedimenti per i casi di rigore o li richiederà quanto prima.
-
-2 Nei casi di cui al capoverso 1 si applica quanto segue:
-
-a.
-
-in deroga all’articolo 293b LEF, il giudice del concordato di regola rinuncia
-alla designazione di un commissario provvisorio; nella misura in cui le circostanze lo richiedono, il giudice del concordato designa un commissario
-provvisorio su istanza dell’impresa o d’ufficio;
-
-b.
-
-il giudice del concordato non riscuote emolumenti per le sue decisioni.
-
-Art. 21
-
-Perdita di capitale ed eccedenza dei debiti
-
-Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725
-capoverso 1 del Codice delle obbligazioni (CO)3 e del calcolo dell’eccedenza di
-debiti secondo l’articolo 725 capoverso 2 CO, non sono considerati capitale di terzi:
-a.
-
-2
-3
-
-i mutui che il Cantone concede come provvedimento per i casi di rigore in
-conformità alla presente ordinanza;
-
-RS 281.1
-RS 220
-
-7
-
-951.262
-b.
-
-Istituti di credito
-
-i crediti che il Cantone garantisce mediante fideiussione o garanzia come
-provvedimento per i casi di rigore in conformità alla presente ordinanza.
-
-Sezione 7: Disposizioni finali
-Art. 22
-
-Esecuzione
-
-Per quanto concerne la Confederazione l’esecuzione della presente ordinanza è di
-competenza della SECO.
-Art. 23
-
-Entrata in vigore e durata di validità
-
-1 La presente ordinanza entra in vigore il 1° dicembre 2020.
-2 Fatto salvo il capoverso 3, la presente ordinanza ha effetto sino al 31 dicembre
-
-2021.
-3 Fatto salvo il capoverso 4, l’articolo 21 ha effetto sino al 31 dicembre 2031.
-4 Il capoverso 3 entra in vigore se entra in vigore la modifica della legge COVID-19
-
-del 25 settembre 2020 che proroga la durata di validità del suo articolo 9 lettera c
-sino al 31 dicembre 2031.
-
-8
-
-951.262
-
-Ordinanza COVID-19 casi di rigore
+<sup>4</sup> Il capoverso 3 entra in vigore se entra in vigore la modifica della legge COVID-19 del 25 settembre 2020 che proroga la durata di validità del suo articolo 9 lettera c sino al 31 dicembre 2031.
 
 Allegato
+
 (art. 15 cpv. 1)
 
-Quota percentuale sull’importo massimo
-della Confederazione per Cantone
+# Quota percentuale sull’importo massimo <br>della Confederazione per Cantone
+
 Chiave di ripartizione secondo l’articolo 15
-N.
 
-Cantone
+| N. | Cantone | Quota in % |
+|---|---|---|
+| 1 | ZH | 19,99 % |
+| 2 | BE | 11,88 % |
+| 3 | LU | 4,29 % |
+| 4 | UR | 0,33 % |
+| 5 | SZ | 1,56 % |
+| 6 | OW | 0,40 % |
+| 7 | NW | 0,46 % |
+| 8 | GL | 0,43 % |
+| 9 | ZG | 2,40 % |
+| 10 | FR | 3,09 % |
+| 11 | SO | 2,83 % |
+| 12 | BS | 4,18 % |
+| 13 | BL | 3,10 % |
+| 14 | SH | 1,02 % |
+| 15 | AR | 0,53 % |
+| 16 | AI | 0,16 % |
+| 17 | SG | 5,65 % |
+| 18 | GR | 2,20 % |
+| 19 | AG | 6,77 % |
+| 20 | TG | 2,73 % |
+| 21 | TI | 4,32 % |
+| 22 | VD | 8,79 % |
+| 23 | VS | 3,15 % |
+| 24 | NE | 2,22 % |
+| 25 | GE | 6,79 % |
+| 26 | JU | 0,74 % |
+| Totale |  | 100,00 % |
 
-Quota in %
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-Totale
-
-ZH
-BE
-LU
-UR
-SZ
-OW
-NW
-GL
-ZG
-FR
-SO
-BS
-BL
-SH
-AR
-AI
-SG
-GR
-AG
-TG
-TI
-VD
-VS
-NE
-GE
-JU
-
-19,99 %
-11,88 %
-4,29 %
-0,33 %
-1,56 %
-0,40 %
-0,46 %
-0,43 %
-2,40 %
-3,09 %
-2,83 %
-4,18 %
-3,10 %
-1,02 %
-0,53 %
-0,16 %
-5,65 %
-2,20 %
-6,77 %
-2,73 %
-4,32 %
-8,79 %
-3,15 %
-2,22 %
-6,79 %
-0,74 %
-100,00 %
-
-9
-
-951.262
-
-10
-
-Istituti di credito
+[^1]: RS 818.102
+[^2]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^3]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^4]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^5]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^6]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^7]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^8]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^9]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^10]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^11]: Introdotto dal n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^12]: Nuovo testo giusta il n. I dell’O del 18 dic. 2020, in vigore dal 19 dic. 2020 (RU 2020 5849).
+[^13]: RS 281.1
+[^14]: RS 220
