@@ -5,492 +5,259 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/725"
 title: "Ordnungsbussengesetz vom 18. März 2016 (OBG)"
 short: "OBG"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2017-725-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/725/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2017-725-20201219-de-xml-1.xml"
+format: "akn"
 ---
 
-Ordnungsbussengesetz
-
 314.1
+
+Ordnungsbussengesetz
 
 (OBG)
-vom 18. März 2016 (Stand am 1. Januar 2020)
+
+vom 18. März 2016 (Stand am 19. Dezember 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 123 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 17. Dezember 20142,
+
+gestützt auf Artikel 123 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 17. Dezember 2014[^2],
+
 beschliesst:
 
-Art. 1
-
-Grundsätze
-
-1 Mit
-
-Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren) bestraft, wer eine Übertretung begeht, die:
-a.
-
-in einem der folgenden Gesetze aufgeführt ist:
-1. Ausländergesetz vom 16. Dezember 20053,
-2. Asylgesetz vom 26. Juni 19984,
-3. Bundesgesetz vom 19. Dezember 19865 gegen den unlauteren Wettbewerb,
-4. Bundesgesetz vom 1. Juli 19666 über den Natur- und Heimatschutz,
-5. Waffengesetz vom 20. Juni 19977,
-6. Alkoholgesetz vom 21. Juni 19328,
-7. Strassenverkehrsgesetz vom 19. Dezember 19589 (SVG),
-8. Nationalstrassenabgabegesetz vom 19. März 201010 (NSAG),
-9. Bundesgesetz vom 3. Oktober 197511 über die Binnenschifffahrt,
-10. Betäubungsmittelgesetz vom 3. Oktober 195112 (BetmG),
-11. Umweltschutzgesetz vom 7. Oktober 198313,
-12.14Lebensmittelgesetz vom 20. Juni 201415,
-
-AS 2017 6559
-1
-SR 101
-2
-BBl 2015 959
-3
-SR 142.20
-4
-SR 142.31
-5
-SR 241
-6
-SR 451
-7
-SR 514.54
-8
-SR 680
-9
-SR 741.01
-10
-SR 741.71
-11
-SR 747.201
-12
-SR 812.121
-13
-SR 814.01
-14
-Fassung gemäss Art. 17.
-15
-SR 817.0
-
-1
-
-314.1
-
-Ordnungsbussen
-
-13.
-14.
-15.
-16.
-17.
-b.
-
-Bundesgesetz vom 3. Oktober 200816 zum Schutz vor Passivrauchen,
-Waldgesetz vom 4. Oktober 199117,
-Jagdgesetz vom 20. Juni 198618,
-Bundesgesetz vom 21. Juni 199119 über die Fischerei,
-Bundesgesetz vom 23. März 200120 über das Gewerbe der Reisenden;
-oder
+###### Art. 1 Grundsätze
 
-in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a
-Ziffern 1–9 und 11–17 stützt.
+<sup>1</sup>
 
-2 Das
+Mit Ordnungsbusse wird in einem vereinfachten Verfahren (Ordnungsbussenverfahren) bestraft, wer eine Übertretung begeht, die:
 
-Ordnungsbussenverfahren ist nur anwendbar, wenn der betreffende Übertretungstatbestand in den Listen nach Artikel 15 aufgeführt ist.
+- a.
+  in einem der folgenden Gesetze aufgeführt ist:
+  - 1. Ausländergesetz vom 16. Dezember 2005[^3],
+  - 2. Asylgesetz vom 26. Juni 1998[^4],
+  - 3. Bundesgesetz vom 19. Dezember 1986[^5] gegen den unlauteren Wettbewerb,
+  - 4. Bundesgesetz vom 1. Juli 1966[^6] über den Natur- und Heimatschutz,
+  - 5. Waffengesetz vom 20. Juni 1997[^7],
+  - 6. Alkoholgesetz vom 21. Juni 1932[^8],
+  - 7. Strassenverkehrsgesetz vom 19. Dezember 1958[^9] (SVG),
+  - 8. Nationalstrassenabgabegesetz vom 19. März 2010[^10] (NSAG),
+  - 9. Bundesgesetz vom 3. Oktober 1975[^11] über die Binnenschifffahrt,
+  - 10. Betäubungsmittelgesetz vom 3. Oktober 1951[^12] (BetmG),
+  - 11. Umweltschutzgesetz vom 7. Oktober 1983[^13],
+  - 12.[^14] Lebensmittelgesetz vom 20. Juni 2014[^15],
+  - 12*a*.[^16] Epidemiengesetz vom 28. September 2012[^17],
+  - 13. Bundesgesetz vom 3. Oktober 2008[^18] zum Schutz vor Passivrauchen,
+  - 14. Waldgesetz vom 4. Oktober 1991[^19],
+  - 15. Jagdgesetz vom 20. Juni 1986[^20],
+  - 16. Bundesgesetz vom 21. Juni 1991[^21] über die Fischerei,
+  - 17. Bundesgesetz vom 23. März 2001[^22] über das Gewerbe der Reisenden; oder
+- b. in einer Verordnung aufgeführt ist, die sich auf ein Gesetz nach Buchstabe a Ziffern 1–9 und 11–17 stützt; davon ausgenommen ist Artikel 3*c*Absatz 2 der Covid-19-Verordnung besondere Lage vom 19. Juni 2020[^23].[^24]
 
-3 Es
+<sup>2</sup> Das Ordnungsbussenverfahren ist nur anwendbar, wenn der betreffende Übertretungstatbestand in den Listen nach Artikel 15 aufgeführt ist.
 
-ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom
-22. März 197421 über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
+<sup>3</sup> Es ist nicht anwendbar bei Übertretungen, die nach dem Bundesgesetz vom 22. März 1974[^25] über das Verwaltungsstrafrecht verfolgt und beurteilt werden.
 
-4 Die Ordnungsbusse beträgt höchstens 300 Franken.
-5 Vorleben
+<sup>4</sup> Die Ordnungsbusse beträgt höchstens 300 Franken.
 
-und persönliche Verhältnisse der beschuldigten Person werden nicht
-berücksichtigt.
-Art. 2
+<sup>5</sup> Vorleben und persönliche Verhältnisse der beschuldigten Person werden nicht berücksichtigt.
 
-Zuständige Organe
+###### Art. 2 Zuständige Organe
 
-1 Ordnungsbussen werden erhoben von Polizeiorganen und Behörden, die für den
+<sup>1</sup> Ordnungsbussen werden erhoben von Polizeiorganen und Behörden, die für den Vollzug der Gesetze nach Artikel 1 Absatz 1 Buchstabe a und der gestützt darauf erlassenen Verordnungen zuständig sind. Die Kantone bezeichnen die zur Erhebung von Ordnungsbussen zuständigen Organe.
 
-Vollzug der Gesetze nach Artikel 1 Absatz 1 Buchstabe a und der gestützt darauf
-erlassenen Verordnungen zuständig sind. Die Kantone bezeichnen die zur Erhebung
-von Ordnungsbussen zuständigen Organe.
-2 Soweit
+<sup>2</sup> Soweit das Bundesrecht der Eidgenössischen Zollverwaltung (EZV) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist die EZV ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Sie überweist die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse nicht sofort bezahlt wird.
 
-das Bundesrecht der Eidgenössischen Zollverwaltung (EZV) Kontrollkompetenzen in den Bereichen nach Artikel 1 Absatz 1 Buchstabe a zuweist, ist die
-EZV ermächtigt, bei Widerhandlungen Ordnungsbussen zu erheben. Sie überweist
-die Sache an die zuständige Strafverfolgungsbehörde, wenn die Ordnungsbusse
-nicht sofort bezahlt wird.
+<sup>3</sup> Die Vertreterin oder der Vertreter des zuständigen Organs muss sich gegenüber der beschuldigten Person entsprechend ausweisen.
 
-3 Die Vertreterin oder der Vertreter des zuständigen Organs muss sich gegenüber der
+###### Art. 3 Voraussetzungen
 
-beschuldigten Person entsprechend ausweisen.
-Art. 3
+<sup>1</sup> Das Ordnungsbussenverfahren ist anwendbar, wenn die Vertreterin oder der Vertreter des zuständigen Organs die Widerhandlung selbst festgestellt hat.
 
-Voraussetzungen
+<sup>2</sup> Es ist auch anwendbar, wenn es sich um eine Widerhandlung gegen das SVG[^26] und die gestützt darauf erlassenen Verordnungen handelt, die durch eine automatische Überwachungsanlage festgestellt wird, welche die Anforderungen des Messgesetzes vom 17. Juni 2011[^27] erfüllt.
 
-1 Das Ordnungsbussenverfahren ist anwendbar, wenn die Vertreterin oder der Ver-
+###### Art. 4 Ausnahmen
 
-treter des zuständigen Organs die Widerhandlung selbst festgestellt hat.
-2 Es ist auch anwendbar, wenn es sich um eine Widerhandlung gegen das SVG22
+<sup>1</sup> Dieses Gesetz findet keine Anwendung, wenn die Widerhandlung von einer Person begangen wird, die zum Zeitpunkt der Tat das 15. Altersjahr nicht vollendet hat; vorbehalten bleibt Absatz 2.
 
-und die gestützt darauf erlassenen Verordnungen handelt, die durch eine automa-
+<sup>2</sup> Widerhandlungen gegen das BetmG[^28] werden nicht im Ordnungsbussenverfahren geahndet, wenn sie von einer Person begangen werden, die zum Zeitpunkt der Tat das 18. Altersjahr nicht vollendet hat.
 
-16
-17
-18
-19
-20
-21
-22
+<sup>3</sup>
 
-2
+Widerhandlungen werden zudem nicht im Ordnungsbussenverfahren geahndet, wenn:
 
-SR 818.31
-SR 921.0
-SR 922.0
-SR 923.0
-SR 943.1
-SR 313.0
-SR 741.01
+- a. die beschuldigte Person anlässlich der Widerhandlung jemanden gefährdet oder verletzt oder Schaden verursacht hat;
+- b. der beschuldigten Person zusätzlich eine Widerhandlung vorgeworfen wird, die nicht in einer nach Artikel 15 erstellten Liste aufgeführt ist;
+- c. die beschuldigte Person das Ordnungsbussenverfahren für eine oder mehrere ihr vorgeworfenen Widerhandlungen ablehnt;
+- d. Verfahrenshandlungen nach der Strafprozessordnung[^29] erforderlich sind, die in diesem Gesetz nicht genannt sind.
 
-314.1
+###### Art. 5 Konkurrenz
 
-Ordnungsbussengesetz
+<sup>1</sup> Erfüllt die beschuldige Person durch eine oder mehrere gleichzeitige Handlungen mehrere Übertretungstatbestände, die im Ordnungsbussenverfahren geahndet werden, so werden die Beträge zusammengezählt und es wird eine Gesamtbusse auferlegt. Der Bundesrat kann Ausnahmen vorsehen für den Fall, dass mehrere Übertretungstatbestände denselben Schutzzweck haben.
 
-tische Überwachungsanlage festgestellt wird, welche die Anforderungen des Messgesetzes vom 17. Juni 201123 erfüllt.
-Art. 4
+<sup>2</sup> Beträgt die zu erwartende Gesamtbusse mehr als 600 Franken, so werden alle Widerhandlungen im ordentlichen Strafverfahren beurteilt.
 
-Ausnahmen
+###### Art. 6 Verfahren im Allgemeinen
 
-1 Dieses Gesetz findet keine Anwendung, wenn die Widerhandlung von einer Person
+<sup>1</sup> Wird die beschuldigte Person anlässlich der Widerhandlung identifiziert, so kann sie die Busse sofort oder innerhalb von 30 Tagen (Bedenkfrist) bezahlen.
 
-begangen wird, die zum Zeitpunkt der Tat das 15. Altersjahr nicht vollendet hat;
-vorbehalten bleibt Absatz 2.
-2 Widerhandlungen gegen das BetmG24 werden nicht im Ordnungsbussenverfahren
+<sup>2</sup> Bezahlt sie sofort, so wird eine Quittung ohne ihren Namen ausgestellt.
 
-geahndet, wenn sie von einer Person begangen werden, die zum Zeitpunkt der Tat
-das 18. Altersjahr nicht vollendet hat.
-3 Widerhandlungen
+<sup>3</sup> Bezahlt sie nicht sofort, so muss sie ihre Personalien angeben und erhält ein Bedenkfristformular sowie einen Einzahlungsschein. Die Vertreterin oder der Vertreter des zuständigen Organs behält eine Kopie des Formulars zurück. Bezahlt die beschuldigte Person die Busse innerhalb der Frist, so wird die Kopie vernichtet.
 
-werden zudem nicht im Ordnungsbussenverfahren geahndet,
+<sup>4</sup> Bezahlt die beschuldigte Person die Busse nicht innerhalb der Frist, so wird ein ordentliches Strafverfahren durchgeführt.
 
-wenn:
-a.
+<sup>5</sup> Ist nicht bekannt, wer die Widerhandlung begangen hat, so wird ein ordentliches Strafverfahren durchgeführt. Vorbehalten bleibt Artikel 7.
 
-die beschuldigte Person anlässlich der Widerhandlung jemanden gefährdet
-oder verletzt oder Schaden verursacht hat;
+<sup>6</sup> Vorschriften, welche die Mitteilung von Urteilen, Strafbefehlen oder Einstellungsbeschlüssen vorsehen, finden im Ordnungsbussenverfahren keine Anwendung.
 
-b.
+###### Art. 7 Haftung der Fahrzeughalterin oder des Fahrzeughalters
 
-der beschuldigten Person zusätzlich eine Widerhandlung vorgeworfen wird,
-die nicht in einer nach Artikel 15 erstellten Liste aufgeführt ist;
+<sup>1</sup> Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Widerhandlung gegen das SVG[^30], die gestützt darauf erlassenen Verordnungen oder das NSAG[^31] angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis eingetragenen Fahrzeughalterin oder dem im Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
 
-c.
+<sup>2</sup> Der Halterin oder dem Halter wird die Busse schriftlich eröffnet. Sie oder er kann sie innerhalb von 30 Tagen bezahlen.
 
-die beschuldigte Person das Ordnungsbussenverfahren für eine oder mehrere
-ihr vorgeworfenen Widerhandlungen ablehnt;
+<sup>3</sup> Bezahlt die Halterin oder der Halter die Busse nicht innerhalb der Frist, so wird ein ordentliches Strafverfahren durchgeführt.
 
-d.
+<sup>4</sup> Nennt die Halterin oder der Halter den Namen und die Adresse der Person, welche die Widerhandlung begangen hat, so wird gegen diese das Verfahren nach den Absätzen 2 und 3 durchgeführt.
 
-Verfahrenshandlungen nach der Strafprozessordnung25 erforderlich sind, die
-in diesem Gesetz nicht genannt sind.
+<sup>5</sup> Kann mit verhältnismässigem Aufwand nicht festgestellt werden, wer die Widerhandlung begangen hat, so erhält die Halterin oder der Halter eine Frist von 30 Tagen, um die Busse zu bezahlen, es sei denn, sie oder er macht im ordentlichen Strafverfahren glaubhaft, dass das Fahrzeug gegen ihren oder seinen Willen benutzt wurde und dies trotz entsprechender Sorgfalt nicht verhindert werden konnte.
 
-Art. 5
+###### Art. 8 Sicherstellung und Einziehung
 
-Konkurrenz
+<sup>1</sup> Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte, die nach den Artikeln 69 und 70 des Strafgesetzbuches[^32] einzuziehen sind, sichergestellt.
 
-1 Erfüllt die beschuldige Person durch eine oder mehrere gleichzeitige Handlungen
+<sup>2</sup> Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung der Busse als eingezogen.
 
-mehrere Übertretungstatbestände, die im Ordnungsbussenverfahren geahndet werden, so werden die Beträge zusammengezählt und es wird eine Gesamtbusse auferlegt. Der Bundesrat kann Ausnahmen vorsehen für den Fall, dass mehrere Übertretungstatbestände denselben Schutzzweck haben.
-2 Beträgt die zu erwartende Gesamtbusse mehr als 600 Franken, so werden alle
+###### Art. 9 Formulare
 
-Widerhandlungen im ordentlichen Strafverfahren beurteilt.
-Art. 6
+<sup>1</sup>
 
-Verfahren im Allgemeinen
+Die Quittung für die Ordnungsbusse enthält folgende Angaben:
 
-1 Wird die beschuldigte Person anlässlich der Widerhandlung identifiziert, so kann
+- a. die Bezeichnung des zuständigen Organs;
+- b. Datum, Zeit und Ort der Widerhandlung;
+- c. den erfüllten Übertretungstatbestand;
+- d. den Bussenbetrag;
+- e. die Beschreibung der allenfalls eingezogenen Gegenstände und Vermögenswerte;
+- f. Ort und Datum der Ausstellung;
+- g. Name und Vorname der Person, welche die Quittung ausstellt.
 
-sie die Busse sofort oder innerhalb von 30 Tagen (Bedenkfrist) bezahlen.
-2 Bezahlt sie sofort, so wird eine Quittung ohne ihren Namen ausgestellt.
-3 Bezahlt sie nicht sofort, so muss sie ihre Personalien angeben und erhält ein Be-
+<sup>2</sup>
 
-denkfristformular sowie einen Einzahlungsschein. Die Vertreterin oder der Vertreter
-des zuständigen Organs behält eine Kopie des Formulars zurück. Bezahlt die beschuldigte Person die Busse innerhalb der Frist, so wird die Kopie vernichtet.
-23
-24
-25
+Das Bedenkfristformular enthält folgende Angaben:
 
-SR 941.20
-SR 812.121
-SR 312.0
+- a. Name, Vorname, Geburtsdatum, Heimatort und Wohnort der beschuldigten Person;
+- b. das Datum der Abgabe des Formulars;
+- c. den Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht innerhalb von dreissig Tagen bezahlt wird; vorbehalten bleibt Buchstabe d;
+- d. den Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet wird, sofern die beschuldigte Person die Ordnungsbusse innerhalb von dreissig Tagen ausdrücklich akzeptiert oder die Bedenkfrist unbenutzt abläuft;
+- e. die Bezeichnung des zuständigen Organs;
+- f. Datum, Zeit und Ort der Widerhandlung;
+- g. den erfüllten Übertretungstatbestand;
+- h. den Bussenbetrag;
+- i. die Beschreibung der allenfalls sichergestellten Gegenstände und Vermögenswerte;
+- j. Ort und Datum der Ausstellung;
+- k. Name und Vorname der Person, die das Formular ausstellt.
 
-3
+<sup>3</sup> In Fällen nach Artikel 7 kann das Bedenkfristformular als Steckzettel verwendet werden. Das Bedenkfristformular enthält anstelle der Personalien nach Absatz 2 Buchstabe a das Fahrzeugkennzeichen.
 
-314.1
+###### Art. 10 Beschuldigte Personen ohne Wohnsitz in der Schweiz
 
-Ordnungsbussen
+<sup>1</sup> Wer in der Schweiz keinen Wohnsitz hat und die Busse nicht sofort bezahlt, hat den Betrag zu hinterlegen oder eine angemessene Sicherheit zu leisten.
 
-4 Bezahlt die beschuldigte Person die Busse nicht innerhalb der Frist, so wird ein
+<sup>2</sup> Läuft die Bedenkfrist nach Artikel 6 Absatz 1 unbenutzt ab oder akzeptiert die beschuldigte Person die Ordnungsbusse innerhalb dieser Frist ausdrücklich, so wird der hinterlegte Betrag mit der Ordnungsbusse verrechnet. Die Ordnungsbusse gilt mit der Verrechnung als bezahlt.
 
-ordentliches Strafverfahren durchgeführt.
-5 Ist nicht bekannt, wer die Widerhandlung begangen hat, so wird ein ordentliches
-
-Strafverfahren durchgeführt. Vorbehalten bleibt Artikel 7.
-6 Vorschriften, welche die Mitteilung von Urteilen, Strafbefehlen oder Einstellungs-
-
-beschlüssen vorsehen, finden im Ordnungsbussenverfahren keine Anwendung.
-Art. 7
-
-Haftung der Fahrzeughalterin oder des Fahrzeughalters
-
-1 Wird die Fahrzeugführerin oder der Fahrzeugführer nicht anlässlich der Wider-
-
-handlung gegen das SVG26, die gestützt darauf erlassenen Verordnungen oder das
-NSAG27 angetroffen oder angehalten, so wird die Busse der im Fahrzeugausweis
-eingetragenen Fahrzeughalterin oder dem im Fahrzeugausweis eingetragenen Fahrzeughalter auferlegt.
-2 Der Halterin oder dem Halter wird die Busse schriftlich eröffnet. Sie oder er kann
-
-sie innerhalb von 30 Tagen bezahlen.
-3 Bezahlt die Halterin oder der Halter die Busse nicht innerhalb der Frist, so wird ein
-
-ordentliches Strafverfahren durchgeführt.
-4 Nennt die Halterin oder der Halter den Namen und die Adresse der Person, welche
-die Widerhandlung begangen hat, so wird gegen diese das Verfahren nach den
-Absätzen 2 und 3 durchgeführt.
-5 Kann mit verhältnismässigem Aufwand nicht festgestellt werden, wer die Wider-
-
-handlung begangen hat, so erhält die Halterin oder der Halter eine Frist von
-30 Tagen, um die Busse zu bezahlen, es sei denn, sie oder er macht im ordentlichen
-Strafverfahren glaubhaft, dass das Fahrzeug gegen ihren oder seinen Willen benutzt
-wurde und dies trotz entsprechender Sorgfalt nicht verhindert werden konnte.
-Art. 8
-
-Sicherstellung und Einziehung
-
-1 Mit der Erhebung der Ordnungsbusse werden Gegenstände und Vermögenswerte,
-
-die nach den Artikeln 69 und 70 des Strafgesetzbuches28 einzuziehen sind, sichergestellt.
-2 Die sichergestellten Gegenstände und Vermögenswerte gelten mit der Bezahlung
-
-der Busse als eingezogen.
-Art. 9
-
-Formulare
-
-1 Die Quittung für die Ordnungsbusse enthält folgende Angaben:
-
-26
-27
-28
-
-4
-
-a.
-
-die Bezeichnung des zuständigen Organs;
-
-b.
-
-Datum, Zeit und Ort der Widerhandlung;
-
-SR 741.01
-SR 741.71
-SR 311.0
-
-Ordnungsbussengesetz
-
-314.1
-
-c.
-
-den erfüllten Übertretungstatbestand;
-
-d.
-
-den Bussenbetrag;
-
-e.
-
-die Beschreibung der allenfalls eingezogenen Gegenstände und Vermögenswerte;
-
-f.
-
-Ort und Datum der Ausstellung;
-
-g.
-
-Name und Vorname der Person, welche die Quittung ausstellt.
-
-2 Das Bedenkfristformular enthält folgende Angaben:
-
-a.
-
-Name, Vorname, Geburtsdatum, Heimatort und Wohnort der beschuldigten
-Person;
-
-b.
-
-das Datum der Abgabe des Formulars;
-
-c.
-
-den Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern
-die Busse nicht innerhalb von dreissig Tagen bezahlt wird; vorbehalten
-bleibt Buchstabe d;
-
-d.
-
-den Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet
-wird, sofern die beschuldigte Person die Ordnungsbusse innerhalb von dreissig Tagen ausdrücklich akzeptiert oder die Bedenkfrist unbenutzt abläuft;
-
-e.
-
-die Bezeichnung des zuständigen Organs;
-
-f.
-
-Datum, Zeit und Ort der Widerhandlung;
-
-g.
-
-den erfüllten Übertretungstatbestand;
-
-h.
-
-den Bussenbetrag;
-
-i.
-
-die Beschreibung der allenfalls sichergestellten Gegenstände und Vermögenswerte;
-
-j.
-
-Ort und Datum der Ausstellung;
-
-k.
-
-Name und Vorname der Person, die das Formular ausstellt.
-
-3 In Fällen nach Artikel 7 kann das Bedenkfristformular als Steckzettel verwendet
-
-werden. Das Bedenkfristformular enthält anstelle der Personalien nach Absatz 2
-Buchstabe a das Fahrzeugkennzeichen.
-Art. 10
-
-Beschuldigte Personen ohne Wohnsitz in der Schweiz
-
-1 Wer in der Schweiz keinen Wohnsitz hat und die Busse nicht sofort bezahlt, hat
-
-den Betrag zu hinterlegen oder eine angemessene Sicherheit zu leisten.
-2 Läuft die Bedenkfrist nach Artikel 6 Absatz 1 unbenutzt ab oder akzeptiert die be-
-
-schuldigte Person die Ordnungsbusse innerhalb dieser Frist ausdrücklich, so wird
-der hinterlegte Betrag mit der Ordnungsbusse verrechnet. Die Ordnungsbusse gilt
-mit der Verrechnung als bezahlt.
-Art. 11
-
-Rechtskraft
+###### Art. 11 Rechtskraft
 
 Mit der Bezahlung oder Verrechnung wird die Busse rechtskräftig.
 
-5
-
-314.1
-Art. 12
-
-Ordnungsbussen
-
-Kosten
+###### Art. 12 Kosten
 
 Im Ordnungsbussenverfahren werden keine Kosten erhoben.
-Art. 13
 
-Ablehnung des Ordnungsbussenverfahrens
+###### Art. 13 Ablehnung des Ordnungsbussenverfahrens
 
-1 Die Vertreterin oder der Vertreter des zuständigen Organs hat der beschuldigten
+<sup>1</sup> Die Vertreterin oder der Vertreter des zuständigen Organs hat der beschuldigten Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
 
-Person mitzuteilen, dass sie das Ordnungsbussenverfahren ablehnen kann.
-2 Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafver-
+<sup>2</sup> Lehnt die beschuldigte Person das Verfahren ab, so wird ein ordentliches Strafverfahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG[^33].
 
-fahren durchgeführt; vorbehalten bleibt Artikel 15 Absatz 3 NSAG29.
-Art. 14
+###### Art. 14 Ordnungsbusse im ordentlichen Strafverfahren
 
-Ordnungsbusse im ordentlichen Strafverfahren
+Eine Ordnungsbusse kann auch im ordentlichen Strafverfahren ausgesprochen werden.
 
-Eine Ordnungsbusse kann auch im ordentlichen Strafverfahren ausgesprochen
-werden.
-Art. 15
+###### Art. 15 Ausführung des Gesetzes
 
-Ausführung des Gesetzes
+Der Bundesrat listet nach Anhörung der Kantone die Übertretungstatbestände auf, die durch Ordnungsbusse zu ahnden sind, und bestimmt den Bussenbetrag.
 
-Der Bundesrat listet nach Anhörung der Kantone die Übertretungstatbestände auf,
-die durch Ordnungsbusse zu ahnden sind, und bestimmt den Bussenbetrag.
-Art. 16
-
-Aufhebung und Änderung anderer Erlasse
+###### Art. 16 Aufhebung und Änderung anderer Erlasse
 
 Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
-Art. 17
 
-Koordinationsbestimmung
+###### Art. 17 Koordinationsbestimmung
 
-Mit Inkrafttreten des Lebensmittelgesetzes vom 20. Juni 201430 lautet die nachfolgende Bestimmung wie folgt:
+Mit Inkrafttreten des Lebensmittelgesetzes vom 20. Juni 2014[^34] lautet die nachfolgende Bestimmung wie folgt:
+
 Art. 1 Abs. 1 Bst. a Ziff. 12
-…31
-Art. 18
 
-Referendum und Inkrafttreten
+...[^35]
 
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
+###### Art. 18 Referendum und Inkrafttreten
 
-Datum des Inkrafttretens: 1. Januar 202032
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-29
-30
-31
-32
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-6
+Datum des Inkrafttretens: 1. Januar 2020[^36]
 
-SR 741.71
-SR 817.0; BBl 2014 5079
-Text eingefügt hiervor.
-V vom 16. Jan. 2019 (AS 2019 527)
-
-Ordnungsbussengesetz
-
-314.1
 Anhang
+
 (Art. 16)
 
-Aufhebung und Änderung anderer Erlasse
+# Aufhebung und Änderung anderer Erlasse
+
 I
-Das Ordnungsbussengesetz vom 24. Juni 197033 wird aufgehoben.
+
+Das Ordnungsbussengesetz vom 24. Juni 1970[^37] wird aufgehoben.
+
 II
+
 Die nachstehenden Erlasse werden wie folgt geändert:
-…34
 
-33
-34
+...[^38]
 
-[AS 1972 734, 1996 1075, 2006 3545 Art. 44 Ziff. 4, 2012 6291 Ziff. II, 2013 4669]
-Die Änderungen können unter AS 2017 6559 konsultiert werden.
-
-7
-
-314.1
-
-8
-
-Ordnungsbussen
+[^1]: SR 101
+[^2]: BBl 2015 959
+[^3]: SR 142.20
+[^4]: SR 142.31
+[^5]: SR 241
+[^6]: SR 451
+[^7]: SR 514.54
+[^8]: SR 680
+[^9]: SR 741.01
+[^10]: SR 741.71
+[^11]: SR 747.201
+[^12]: SR 812.121
+[^13]: SR 814.01
+[^14]: Fassung gemäss Art. 17.
+[^15]: SR 817.0
+[^16]: Eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^17]: SR 818.101
+[^18]: SR 818.31
+[^19]: SR 921.0
+[^20]: SR 922.0
+[^21]: SR 923.0
+[^22]: SR 943.1
+[^23]: SR 818.101.26
+[^24]: Zweiter Teilsatz eingefügt durch Ziff. II 1 des BG vom 18. Dez. 2020 (Kultur, Härtefälle, Sport, Arbeitslosenversicherung, Ordnungsbussen), in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2021 (AS 2020 5821; BBl 2020 8819).
+[^25]: SR 313.0
+[^26]: SR 741.01
+[^27]: SR 941.20
+[^28]: SR 812.121
+[^29]: SR 312.0
+[^30]: SR 741.01
+[^31]: SR 741.71
+[^32]: SR 311.0
+[^33]: SR 741.71
+[^34]: SR 817.0; BBl 2014 5079
+[^35]: Text eingefügt hiervor.
+[^36]: V vom 16. Jan. 2019 (AS 2019 527)
+[^37]: [AS 1972 734, 1996 1075, 2006 3545 Art. 44 Ziff. 4, 2012 6291 Ziff. II, 2013 4669]
+[^38]: Die Änderungen können unter AS 2017 6559 konsultiert werden.
