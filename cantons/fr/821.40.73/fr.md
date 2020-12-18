@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-18"
-source: "https://www.lexfind.ch/tolv/192308/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Ordonnance relative aux mesures cantonales pour freiner la
 propagation du coronavirus
-du 10.11.2020 (version entrée en vigueur le 18.12.2020)
+du 10.11.2020 (version entrée en vigueur le 19.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 28 septembre 2012 sur les épidémies (LEp);
@@ -222,6 +222,10 @@ les services à emporter et de livraison;
 j)
 les musées, les galeries d'art et les attractions touristiques, moyennant le
 respect d'un espace de 10 m² par personne;
+k) …
+l)
+…
+m) …
 k1) les patinoires couvertes et en plein air, sous réserve des règles de l'article 12 relatives à la pratique du sport et à l'interdiction des sports de
 contact;
 n) les casinos, moyennant le respect d'un espace de 10 m² par personne;
@@ -239,17 +243,18 @@ piscines, les bains thermaux et wellness, sauf pour la clientèle des hôtels do
 …
 4
 L'exercice de la prostitution et d'activités assimilées est autorisé.
-Art. 4
-Etablissements de soins
-1
-Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements
-médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
+
 6
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
+Art. 4
+Etablissements de soins
+1
+Les visites dans les établissements de soins sont strictement limitées et encadrées. Les hôpitaux et les maisons de naissance se conforment aux directives de la cellule de coordination hospitalière validées par le Service du médecin cantonal. Les autres établissements, et notamment les établissements
+médico-sociaux, se conforment aux directives du médecin cantonal. En présence de résidents ou résidentes testés positifs, les établissements médico-sociaux peuvent être interdits aux visites sur avis du médecin cantonal.
 Art. 5
 Structures d'accueil extrafamilial de jour
 1
@@ -277,6 +282,13 @@ conduite (OCC). Les procédures à suivre en cas de suspicion ou de constatation
 Les voyages à l'étranger, autres que les voyages individuels d'échange, sont
 interdits jusqu'à la fin de l'année scolaire 2020/21. Les stages professionnels
 individuels à l'étranger peuvent être maintenus.
+
+7
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
 Art. 7
 
 Enseignement – Scolarité obligatoire et enseignement secondaire
@@ -290,21 +302,13 @@ peuvent organiser l'enseignement sous une autre forme, notamment en divisant les
 distance.
 3
 Les camps scolaires et voyages d'étude, ainsi que d'autres activités similaires comprenant une nuitée, sont interdits jusqu'au 31 mars 2021.
-
-7
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
+4
 Les mesures de protection applicables à l'enseignement de l'éducation physique et du sport sont publiées sur le site Internet du Service du sport.
 5
 Dans les transports scolaires organisés par les communes, le port du masque
 facial est obligatoire dès 12 ans. Selon les circonstances, les communes
 peuvent rendre le port du masque facial obligatoire pour des élèves plus
 jeunes.
-4
-
 Art. 8
 Enseignement – Tertiaire
 1
@@ -328,23 +332,26 @@ pour lesquelles les masques faciaux ou tout autre matériel de protection sont
 fournis par l'école.
 3
 Les masques faciaux sont fournis gratuitement au personnel (enseignant, pédago-thérapeutique, administratif, technique et d'intendance).
-4
-Les Directions concernées ou le Service de la formation professionnelle
-sont responsables de la commande des masques faciaux et, le cas échéant, de
-tout autre matériel de protection pour le personnel ainsi que pour les situations d'enseignement spécifiques au sens de l'alinéa 2 auprès du fournisseur
-désigné pour elles. En cas de montant insuffisant à leur budget, elles transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
-Art. 11
-Autres formations et cours
-1
-Conformément à l'ordonnance fédérale COVID-19 situation particulière,
-l'enseignement en présentiel est interdit pour les personnes de plus de 12 ans,
-y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
+
 8
 
 821.40.73
 
 COVID-19, mesures cantonales – O
 
+Les Directions concernées ou le Service de la formation professionnelle
+sont responsables de la commande des masques faciaux et, le cas échéant, de
+tout autre matériel de protection pour le personnel ainsi que pour les situations d'enseignement spécifiques au sens de l'alinéa 2 auprès du fournisseur
+désigné pour elles. En cas de montant insuffisant à leur budget, elles transmettent à leur Direction une demande de crédit complémentaire, conformément à la législation sur les finances de l'Etat.
+4
+
+Art. 11
+Autres formations et cours
+1
+Conformément à l'ordonnance fédérale COVID-19 situation particulière,
+l'enseignement en présentiel est interdit pour les personnes de plus de 12 ans,
+y compris dans le domaine des loisirs. L'enseignement peut être donné à distance.
+2
 En cas d'impossibilité d'assurer un enseignement à distance et si les activités
 didactiques sont indispensables à la filière de formation certifiante et considérées comme essentielles (sécurité et secours, santé, social et intégration), l'enseignement peut se dérouler en présentiel avec 30 participants et participantes
 au maximum et moyennant le port du masque facial et le respect de la distance interpersonnelle.
@@ -352,8 +359,6 @@ au maximum et moyennant le port du masque facial et le respect de la distance in
 Les leçons particulières et individuelles demeurent autorisées.
 4
 Des dérogations peuvent être octroyées en application de l'article 7 de l'ordonnance fédérale COVID-19 situation particulière.
-2
-
 Art. 12
 Mesures relatives aux activités sportives et de danse
 1
@@ -368,7 +373,16 @@ des compétitions, sont autorisées aux conditions suivantes:
 a) les participants et participantes sont répartis au sein d'infrastructures
 sportives séparées en groupes d'au maximum 5 personnes incluant le
 personnel encadrant, et
-b) les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
+
+9
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
+b)
+
+les participants et participantes à une activité sportive respectent un espace de 15 m² par personne et portent un masque facial.
 4
 Le port du masque facial n'est pas obligatoire lorsque l'activité sportive autorisée se déroule en extérieur ou dans de grands locaux aérés (p. ex. halles
 de tennis). Sont réservés les plans de protection relatifs aux domaines
@@ -377,13 +391,7 @@ skiables et aux sports de neige.
 Les activités sportives, notamment les activités d'entraînement et les compétitions, sont autorisées pour:
 a) les sportifs et sportives de haut niveau appartenant à l'un des cadres nationaux ou l'une des équipes nationales d'une fédération sportive nationale et s'entraînant à titre individuel, en groupes d'au maximum 15 personnes ou dans des équipes de compétition fixes;
 b) les équipes appartenant à une ligue majoritairement professionnelle.
-
-9
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
+6
 Les alinéas 3 à 5 ne s'appliquent pas aux cours d'éducation physique dispensés dans le cadre scolaire, sous réserve de l'article 6 al. 1 concernant le port
 du masque facial et des règles relatives aux sports de contact. Toutefois, un
 plan de protection est obligatoire.
@@ -391,8 +399,6 @@ plan de protection est obligatoire.
 Les leçons particulières et individuelles demeurent autorisées.
 8
 Les activités sportives individuelles à l'extérieur sont autorisées.
-6
-
 Art. 13
 
 Mesures relatives aux activités dans le domaine de la culture
@@ -413,7 +419,13 @@ masque facial dans de grands locaux, à condition que des règles
 supplémentaires en matière de distance interpersonnelle et la limitation des capacités soient appliquées;
 b) dans le domaine professionnel: les répétitions d'artistes ou d'ensembles
 ainsi que les concerts et représentations sans public.
-2a
+
+10
+
+821.40.73
+
+COVID-19, mesures cantonales – O
+
 Les représentations et spectacles sont interdits dans le domaine non professionnel.
 3
 Les activités de répétition exercées par des chœurs ou impliquant des chanteurs et chanteuses ne sont autorisées que pour les professionnels et si des
@@ -422,24 +434,18 @@ mesures de protection spécifiques sont mises en place.
 Les leçons particulières et individuelles demeurent autorisées.
 5
 La pratique du chant dans les classes primaires de 1H à 8H est autorisée.
+2a
+
 Art. 13a Dérogations
 1
 Les allégements visés par l'article 7 de l'ordonnance fédérale COVID-19 situation particulière sont décidés par la Direction de la sécurité et de la justice,
 sur le préavis du bureau de l'Organe cantonal de conduite et des Directions
 concernées.
-
-10
-
-821.40.73
-
-COVID-19, mesures cantonales – O
-
+2
 Lorsque des intérêts prépondérants l'exigent, des dérogations aux mesures
 prévues par la présente ordonnance peuvent être octroyées par la Direction de
 la sécurité et de la justice, sur le préavis du bureau de l'Organe cantonal de
 conduite et des Directions concernées.
-2
-
 Art. 14
 Durée de validité
 1
@@ -482,6 +488,12 @@ Elément touché
 04.12.2020
 04.12.2020
 04.12.2020
+04.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 14.12.2020
 14.12.2020
 14.12.2020
@@ -517,6 +529,9 @@ Art. 2 al. 2, g)
 Art. 3
 Art. 3a
 Art. 3b
+Art. 3b al. 1, k)
+Art. 3b al. 1, l)
+Art. 3b al. 1, m)
 Art. 4 al. 1
 Art. 12 al. 4
 Art. 13 al. 2, b)
@@ -529,6 +544,9 @@ Art. 2 al. 1
 Art. 2 al. 1a
 Art. 2 al. 2, c)
 Art. 3b al. 1, j)
+Art. 3b al. 1, k)
+Art. 3b al. 1, l)
+Art. 3b al. 1, m)
 Art. 3b al. 1, k1)
 Art. 3b al. 1, n)
 Art. 3b al. 1, o)
@@ -562,6 +580,9 @@ modifié
 abrogé
 introduit
 introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -574,6 +595,9 @@ modifié
 introduit
 modifié
 modifié
+abrogé
+abrogé
+abrogé
 introduit
 introduit
 introduit
@@ -609,6 +633,9 @@ vigueur
 10.12.2020
 10.12.2020
 10.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 10.12.2020
 10.12.2020
 10.12.2020
@@ -621,6 +648,9 @@ vigueur
 18.12.2020
 18.12.2020
 18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 18.12.2020
 18.12.2020
 18.12.2020
@@ -661,6 +691,12 @@ Source (ROF depuis 2002)
 2020_173
 2020_173
 2020_173
+2020_173
+2020_173
+2020_173
+2020_180
+2020_180
+2020_180
 2020_180
 2020_180
 2020_180
@@ -704,6 +740,12 @@ Art. 3a
 Art. 3a al. 2
 Art. 3b
 Art. 3b al. 1, j)
+Art. 3b al. 1, k)
+Art. 3b al. 1, k)
+Art. 3b al. 1, l)
+Art. 3b al. 1, l)
+Art. 3b al. 1, m)
+Art. 3b al. 1, m)
 Art. 3b al. 1, k1)
 Art. 3b al. 1, n)
 Art. 3b al. 1, o)
@@ -750,6 +792,12 @@ modifié
 introduit
 modifié
 introduit
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
 introduit
 introduit
 introduit
@@ -789,6 +837,12 @@ Adoption
 04.12.2020
 14.12.2020
 04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
 04.12.2020
 14.12.2020
 04.12.2020
@@ -840,6 +894,12 @@ vigueur
 12.12.2020
 10.12.2020
 18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 18.12.2020
 18.12.2020
 18.12.2020
@@ -882,6 +942,12 @@ ROF 2020_180
 2020_173
 2020_173
 ROF 2020_180
+2020_173
+2020_180
+2020_173
+2020_180
+2020_173
+2020_180
 2020_173
 2020_180
 2020_180

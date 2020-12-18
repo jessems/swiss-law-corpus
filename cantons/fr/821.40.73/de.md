@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-18"
-source: "https://www.lexfind.ch/tolv/192308/de"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 18.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 19.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -211,6 +211,10 @@ Take-Away- und Lieferdienste;
 j)
 Museen, Galerien und Touristenattraktionen, unter Einhaltung einer
 Fläche von 10 m² pro Person;
+k) …
+l)
+…
+m) …
 k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von
 Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
 n) Casinos, unter Einhaltung einer Fläche von 10 m² pro Person;
@@ -478,6 +482,12 @@ Beschluss
 04.12.2020
 04.12.2020
 04.12.2020
+04.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+14.12.2020
 14.12.2020
 14.12.2020
 14.12.2020
@@ -514,6 +524,9 @@ Art. 2 Abs. 2, g)
 Art. 3
 Art. 3a
 Art. 3b
+Art. 3b Abs. 1, k)
+Art. 3b Abs. 1, l)
+Art. 3b Abs. 1, m)
 Art. 4 Abs. 1
 Art. 12 Abs. 4
 Art. 13 Abs. 2, b)
@@ -526,6 +539,9 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1a
 Art. 2 Abs. 2, c)
 Art. 3b Abs. 1, j)
+Art. 3b Abs. 1, k)
+Art. 3b Abs. 1, l)
+Art. 3b Abs. 1, m)
 Art. 3b Abs. 1, k1)
 Art. 3b Abs. 1, n)
 Art. 3b Abs. 1, o)
@@ -558,6 +574,9 @@ geändert
 aufgehoben
 eingefügt
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -570,6 +589,9 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -588,6 +610,8 @@ eingefügt
 eingefügt
 geändert
 
+12
+
 Inkrafttreten
 10.11.2020
 01.12.2020
@@ -602,6 +626,9 @@ Inkrafttreten
 10.12.2020
 10.12.2020
 10.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 10.12.2020
 10.12.2020
 10.12.2020
@@ -614,6 +641,9 @@ Inkrafttreten
 18.12.2020
 18.12.2020
 18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 18.12.2020
 18.12.2020
 18.12.2020
@@ -654,6 +684,12 @@ Quelle (ASF seit 2002)
 2020_173
 2020_173
 2020_173
+2020_173
+2020_173
+2020_173
+2020_180
+2020_180
+2020_180
 2020_180
 2020_180
 2020_180
@@ -675,27 +711,13 @@ Quelle (ASF seit 2002)
 2020_180
 ROF 2020_180
 ROF 2020_180
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Beschluss
-10.11.2020
-
-12
-
-Inkrafttreten Quelle (ASF seit 2002)
-10.11.2020
-2020_145
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
 Art. 1 Abs. 2, a)
 Art. 2 Abs. 1
 Art. 2 Abs. 1
@@ -711,6 +733,12 @@ Art. 3a
 Art. 3a Abs. 2
 Art. 3b
 Art. 3b Abs. 1, j)
+Art. 3b Abs. 1, k)
+Art. 3b Abs. 1, k)
+Art. 3b Abs. 1, l)
+Art. 3b Abs. 1, l)
+Art. 3b Abs. 1, m)
+Art. 3b Abs. 1, m)
 Art. 3b Abs. 1, k1)
 Art. 3b Abs. 1, n)
 Art. 3b Abs. 1, o)
@@ -739,6 +767,7 @@ Art. 14 Abs. 1
 Art. 14 Abs. 1
 
 Änderungstyp
+Grunderlass
 geändert
 geändert
 geändert
@@ -754,6 +783,12 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -782,6 +817,7 @@ geändert
 geändert
 
 Beschluss
+10.11.2020
 04.12.2020
 04.12.2020
 14.12.2020
@@ -793,6 +829,12 @@ Beschluss
 04.12.2020
 14.12.2020
 04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
 04.12.2020
 14.12.2020
 04.12.2020
@@ -827,6 +869,7 @@ Beschluss
 13
 
 Inkrafttreten
+10.11.2020
 10.12.2020
 10.12.2020
 18.12.2020
@@ -842,6 +885,12 @@ Inkrafttreten
 12.12.2020
 10.12.2020
 18.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 18.12.2020
 18.12.2020
 18.12.2020
@@ -870,6 +919,7 @@ Inkrafttreten
 10.12.2020
 
 Quelle (ASF seit 2002)
+2020_145
 2020_173
 2020_173
 2020_180
@@ -883,6 +933,12 @@ ROF 2020_180
 2020_173
 2020_173
 ROF 2020_180
+2020_173
+2020_180
+2020_173
+2020_180
+2020_173
+2020_180
 2020_173
 2020_180
 2020_180
