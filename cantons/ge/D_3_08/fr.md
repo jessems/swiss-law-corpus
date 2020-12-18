@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190368/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -37,13 +37,13 @@ b) elle y réside pendant 90 jours au moins sans exercer d'activité lucrative.
 4 La personne qui, ayant conservé son domicile hors du canton, réside dans le canton uniquement pour y fréquenter un établissement d'instruction, pour se faire soigner dans un
 établissement ou pour purger une peine de détention, ne s'y trouve ni domiciliée, ni en séjour.
 Art. 3 Rattachement économique
-1 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour dans le canton sont assujetties à l'impôt à raison du rattachement économique lorsque :
+1 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour dans le canton sont assujetties à l’impôt à raison du rattachement économique lorsque : (18)
 a) elles sont propriétaires ou usufruitières d'une entreprise dans le canton ou y sont intéressées comme associées;
 b) elles exploitent un établissement stable dans le canton;
 c) elles possèdent un ou plusieurs immeubles sis dans le canton, en ont la jouissance ou sont titulaires de droits réels portant sur un immeuble sis dans le canton;
-d) elles font commerce d'immeubles sis dans le canton ou servent d'intermédiaires dans des opérations immobilières;
+d) elles font commerce d’immeubles sis dans le canton; (18)
 e) elles exercent une activité lucrative dans le canton; les règles du droit fiscal intercantonal sont réservées.
-2 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées, ni en séjour en Suisse sont assujetties à l'impôt à raison du rattachement économique lorsque :
+2 Les personnes physiques qui, au regard du droit fiscal, ne sont ni domiciliées ni en séjour en Suisse sont assujetties à l’impôt à raison du rattachement économique lorsque : (18)
 a) elles exercent une activité lucrative dans le canton;
 b) en leur qualité de membres de l’administration ou de la direction d’une personne morale qui a son siège ou un établissement stable dans le canton, elles reçoivent des
 tantièmes, jetons de présence, indemnités fixes, participations de collaborateur ou autres rémunérations; (6)
@@ -53,7 +53,8 @@ prévoyance qui a son siège dans le canton;
 e) elles perçoivent des revenus de la prévoyance professionnelle ou d'autres formes reconnues de prévoyance individuelle liée provenant d'institutions de droit privé ayant leur
 siège ou leur établissement stable dans le canton;
 f) en raison de leur activité dans le trafic international à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, elles reçoivent un salaire ou d'autres rémunérations
-d'un employeur ayant son siège ou son établissement stable dans le canton.
+d'un employeur ayant son siège ou son établissement stable dans le canton;
+g) elles servent d’intermédiaires dans des opérations de commerce portant sur des immeubles sis dans le canton. (18)
 3 On entend par établissement stable toute installation fixe dans laquelle s'exerce tout ou partie de l'activité d'une entreprise, d'une personne exerçant une activité lucrative
 indépendante ou une profession libérale. Sont notamment considérés comme établissements stables les succursales, usines, ateliers, comptoirs de vente, représentations
 permanentes, mines et autres lieux d'exploitation de ressources naturelles, ainsi que les chantiers de construction ou de montage ouverts pendant 12 mois au moins.
@@ -91,8 +92,8 @@ présente loi, les partenaires enregistrés ont le même statut que des époux. 
 les contributions d’entretien et la liquidation des biens découlant de la suspension de la vie commune ou de la dissolution du partenariat.
 3 L'enfant mineur, au sens du code civil, est astreint personnellement à l'impôt sur le revenu provenant de son activité lucrative.
 4 Les autres revenus et la fortune de l'enfant mineur sont ajoutés, pour la taxation et la perception des impôts, aux revenus et à la fortune du détenteur de l’autorité parentale.
-Art. 9 Hoiries, sociétés de personnes et placements collectifs de capitaux
 
+Art. 9 Hoiries, sociétés de personnes et placements collectifs de capitaux
 1 Les hoiries, les sociétés simples, les sociétés en nom collectif et en commandite et autres sociétés n'ayant pas la personnalité juridique ne sont pas imposées comme telles; chacun
 des hoirs, associés, commanditaires et participants paie les impôts sur la part de capital et de revenu à laquelle il a droit dans ces hoiries et ces sociétés.
 2 Chacun des investisseurs ajoute à ses propres éléments imposables sa part du revenu de placements collectifs au sens de la loi fédérale sur les placements collectifs de capitaux, du
@@ -174,14 +175,14 @@ Section 1 Revenu imposable
 Art. 17 En général
 L'impôt sur le revenu a pour objet tous les revenus, prestations et avantages du contribuable, qu'ils soient uniques ou périodiques, en espèces ou en nature et quelle qu'en soit l'origine,
 avant déductions.
+
 Art. 18 Produit de l’activité lucrative dépendante
 I. Principe(6)
-
 1 Sont imposables tous les revenus provenant d’une activité exercée dans le cadre de rapports de travail, qu’elle soit régie par le droit privé ou par le droit public, y compris les revenus
 accessoires, tels que les indemnités pour prestations spéciales, les commissions, les allocations, les primes pour ancienneté de service, les gratifications, les pourboires, les
 tantièmes, les avantages appréciables en argent dérivant de participations de collaborateur et les autres avantages appréciables en argent. (6)
-2 Quel que soit leur montant, les frais de formation et de perfectionnement à des fins professionnelles assumés par l’employeur, frais de reconversion compris, ne constituent pas des
-avantages appréciables en argent au sens de l’alinéa 1.(8)
+2 Quel que soit leur montant, les frais de formation et de formation continue à des fins professionnelles assumés par l’employeur, frais de reconversion compris, ne constituent pas des
+avantages appréciables en argent au sens de l’alinéa 1.(18)
 3 Les versements de capitaux provenant d'une institution de prévoyance en relation avec une activité dépendante et les versements de capitaux analogues versés par l'employeur sont
 imposables d'après les dispositions de l’article 45.(8)
 Art. 18A(6) IA. Participations de collaborateur
@@ -255,9 +256,9 @@ Art. 22 Rendement de la fortune mobilière
 I. Principe
 1 Est imposable le rendement de la fortune mobilière, en particulier :
 a) les intérêts d'avoirs, créances, obligations, dépôts d'argent payés par le débiteur de la prestation, y compris les rendements versés, en cas de vie ou de rachat, d'assurances
+
 de capitaux susceptibles de rachat acquittées au moyen d'une prime unique, sauf si ces assurances de capitaux servent à la prévoyance. La prestation d'assurance est réputée
 servir à la prévoyance lorsqu'elle est versée à un assuré de 60 ans révolus, en vertu d'un contrat qui a duré au moins 5 ans et qui a été conclu avant le 66e anniversaire de ce
-
 dernier. Dans ce cas, la prestation est exonérée;
 b) les revenus résultant de l'aliénation ou du remboursement d'obligations à intérêt unique prédominant (obligations à intérêt global, obligations à coupon zéro) qui échoient au
 porteur;
@@ -344,9 +345,9 @@ a) le produit de la vente des droits de souscription à condition que les droits
 b) les versements provenant d'assurances de capitaux privées susceptibles de rachat, sous réserve de l’article 22, alinéa 1, lettre a, à l'exception des polices de libre-passage;
 c) les prestations en capital versées par l'employeur ou par une institution de prévoyance professionnelle lors d'un changement d'emploi, lorsque le bénéficiaire les réinvestit dans
 le délai d'un an dans une institution de prévoyance professionnelle ou les utilise pour acquérir une police de libre-passage;
+
 d) les dévolutions de fortune ensuite d'une succession, d'un legs, d'une donation ou de la liquidation du régime matrimonial;
 e) les subsides provenant de fonds publics ou privés;
-
 f) les prestations versées en exécution d'une obligation d'entretien ou d'assistance fondée sur le droit de la famille, à l'exception des pensions alimentaires et des contributions
 d'entretien mentionnées à l’article 26, lettre f;
 g) la solde du service militaire et l’indemnité de fonction pour service de protection civile, ainsi que l’argent de poche des personnes astreintes au service civil; (5)
@@ -397,7 +398,7 @@ toute utilisation contraire à leur but soit exclue;
 i) la taxe professionnelle communale;
 j) les intérêts de dettes commerciales ainsi que les intérêts versés sur le financement des participations d'au moins 20% au capital-actions ou au capital social d'une société de
 capitaux ou d'une société coopérative, dans la mesure où le détenteur les déclare comme fortune commerciale, au moment de leur acquisition;
-k) les frais de formation et de perfectionnement à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (8)
+k) les frais de formation et de formation continue à des fins professionnelles du personnel de l’entreprise, frais de reconversion compris. (18)
 Art. 30A(15) Déduction des dépenses de recherche et de développement en cas d’activité lucrative indépendante
 L’article 13A de la loi sur l’imposition des personnes morales, du 23 septembre 1994, s’applique par analogie à la déduction des dépenses de recherche et de développement en cas
 d’activité lucrative indépendante.
@@ -434,9 +435,9 @@ enfants sur lesquels il a l'autorité parentale, à l'exclusion toutefois des pr
 Art. 34 Déductions générales liées à la fortune
 Sont déduits du revenu :
 a) les intérêts des dettes échus pendant la période déterminante à concurrence du rendement de la fortune augmenté de 50 000 francs, à l'exclusion des intérêts des prêts qu'une
+
 société de capitaux accorde à une personne physique la touchant de près ou ayant une participation déterminante à son capital et dont les conditions diffèrent de façon
 importante des clauses habituellement convenues dans les relations d'affaires entre tiers; dans ce cas, seule la part excédentaire n’est pas déductible. L'article 30, lettre j,
-
 demeure réservé;
 b) les charges durables et 40% des rentes viagères versées par le débirentier;
 c) les frais effectifs d'administration de la fortune mobilière imposable ainsi que les impôts à la source étrangers qui ne peuvent être ni remboursés ni imputés;
@@ -459,9 +460,9 @@ profession, du commerce ou de l'entreprise de l'autre; une déduction analogue e
 profession, son commerce ou son entreprise.
 Art. 36A(4) Gains de loterie
 Sont déduits des gains de loterie ou d’opérations analogues (art. 26, lettre e) 5% à titre de mise, mais au plus 5 000 francs.
-Art. 36B(8) Frais de formation et de perfectionnement à des fins professionnelles
-Sont déduits du revenu les frais de formation et de perfectionnement à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que le
-contribuable remplisse l’une des conditions suivantes :
+Art. 36B(8) Frais de formation et de formation continue à des fins professionnelles(18)
+Sont déduits du revenu les frais de formation et de formation continue à des fins professionnelles, frais de reconversion compris, jusqu’à concurrence de 12 000 francs pour autant que
+le contribuable remplisse l’une des conditions suivantes :(18)
 a) il est titulaire d’un diplôme du degré secondaire II;
 b) il a atteint l’âge de 20 ans et suit une formation visant à l’obtention d’un diplôme autre qu’un premier diplôme du degré secondaire II.
 Art. 37 Déduction des dons
@@ -511,21 +512,15 @@ octroyée pour autant que le revenu net avant la déduction prévue à l'article
 Revenu déterminant
 
 Déduction
+
 simple
-(un époux rentier)
-
 majorée
-(deux époux rentiers)
-
+(un époux rentier) (deux époux rentiers)
 0 fr.
 
 à
 
 57 500 fr.
-
-10 000 fr.
-
-11 500 fr.
 
 57 501 fr.
 
@@ -533,25 +528,26 @@ majorée
 
 65 200 fr.
 
-8 000 fr.
-
-9 200 fr.
-
 65 201 fr.
 
 à
 
 73 600 fr.
 
-6 000 fr.
-
-6 900 fr.
-
 73 601 fr.
 
 à
 
 82 200 fr.
+
+10 000 fr. 11 500 fr.
+8 000 fr.
+
+9 200 fr.
+
+6 000 fr.
+
+6 900 fr.
 
 4 000 fr.
 
@@ -562,13 +558,11 @@ majorée
 à
 
 92 000 fr.
-
 2 000 fr.
 
 2 300 fr.
 
 2 Peuvent faire valoir la même déduction d'un montant maximal de 10 000 francs, telle que prévue à l’alinéa 1, les contribuables célibataires, veufs, divorcés, séparés de corps ou de
-
 fait remplissant les conditions exigées pour bénéficier d’une rente au sens de la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946, ou de la loi fédérale sur
 l’assurance-invalidité, du 19 juin 1959, qui font ménage commun avec leurs enfants mineurs ou majeurs ou un proche qui constituent des charges de famille, au sens de l’article 39,
 alinéa 2, et dont ils assurent pour l'essentiel l'entretien.
@@ -670,10 +664,10 @@ mesures en matière de lutte contre le travail au noir, du 17 juin 2005. Les imp
 4 La caisse de compensation AVS remet au contribuable un relevé ou une attestation indiquant le montant de l’impôt retenu. Elle verse à l’autorité fiscale compétente les impôts
 encaissés.
 5 Le droit à une commission de perception selon l’article 18, alinéa 4, de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994, est transféré à la
+
 caisse de compensation AVS compétente.
 6 Le Conseil d’Etat règle les modalités en tenant compte des articles 18 et 19 de la loi sur l’imposition à la source des personnes physiques et morales, du 23 septembre 1994.
 Art. 44A(a) Bénéfices de liquidation
-
 1 Le total des réserves latentes réalisées au cours des deux derniers exercices commerciaux est imposable séparément des autres revenus si le contribuable âgé de 55 ans révolus
 cesse définitivement d’exercer son activité lucrative indépendante ou s’il est incapable de poursuivre cette activité pour cause d’invalidité. Les rachats au sens de l’article 31, lettre b,
 sont déductibles. Si un tel rachat n’est pas effectué, l’impôt est calculé, sur la base du taux représentant le cinquième du barème inscrit à l’article 41, sur la part des réserves latentes
@@ -760,7 +754,6 @@ b) Immeubles estimés
 3 Lorsque, pendant cette période, un immeuble est aliéné à titre onéreux ou à titre gratuit, ou dévolu pour cause de mort, la valeur d'aliénation ou la valeur de succession retenue par le
 département pour la perception des droits d'enregistrement et de succession se substitue à la valeur d'estimation pour le reste de la période décennale.
 4 Pour le reste de la période décennale, l'adaptation de la valeur d'estimation selon l'alinéa 3 est suspendue :
-
 a) pour les propriétés rurales, tant qu'elles sont exploitées à des fins exclusivement agricoles par le propriétaire;
 b) en cas de succession, pour le logement principal de la personne décédée, s'il est attribué en propriété ou en usufruit à un héritier qui faisait ménage commun avec elle, tant
 que cet héritier continue à occuper personnellement le logement comme résidence principale;
@@ -1101,10 +1094,10 @@ l’année t-2 à août de l’année t-1, arrondie à une décimale.
 4 Le Conseil d’Etat publie chaque année, dans le règlement, l’indice de renchérissement ainsi que les barèmes indexés; les montants adaptés sont publiés tous les 4 ans.
 
 Chapitre VII Dispositions finales et transitoires
+
 Art. 68 Dispositions d’application
 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la présente loi.
 Art. 69 Clause abrogatoire
-
 1 Sont abrogées :
 a) la loi sur l'imposition des personnes physiques – Objet de l'impôt – Assujettissement à l'impôt (LIPP-I), du 22 septembre 2000;
 b) la loi sur l'imposition dans le temps des personnes physiques (LIPP-II), du 31 août 2000;
@@ -1238,12 +1231,16 @@ n.t. : 19B/1, 22/2, 22/3, 23/1b
 
 16. n.t. : 27/k
 17. n. : (d. : 34/e >> 34/f) 34/e; n.t. : 34/d
+18. n. : 3/2g;
+n.t. : 3/1 phr. 1, 3/1d, 3/2 phr. 1, 18/2, 30/k, 36B (note), 36B phr. 1
 
 13.09.2019
 16.01.2020
+30.10.2020
 
 01.01.2019
 01.01.2020
+19.12.2020
 
 Modifications et commentaires :
 a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur)
