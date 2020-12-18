@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "815.123"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "fr"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192264/fr"
+version: "2020-12-19"
+source: "https://www.lexfind.ch/tolv/192394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32749"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 sur les mesures destinées à lutter contre l’épidémie de COVID-19
 (O COVID-19)
-du 04.11.2020 (état au 12.12.2020)
+du 04.11.2020 (état au 19.12.2020)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 31, alinéa 1 et 40, alinéas 1 et 2 de la loi fédérale du 28 septembre 2012 sur la lutte contre les maladies transmissibles de l’homme (loi sur
@@ -107,18 +107,68 @@ Art. 6 *
 
 …
 
-Art. 7 *
-
-…
-
 3
 
 815.123
+
+Art. 6a *
+Manifestations politiques ou de la société civile
+1
+En dérogation à l'article 6c, alinéa 2 de l’ordonnance COVID-19 situation particulière, les manifestations politiques ou de la société civile de plus de 15 personnes sont interdites.
+Art. 7 *
+
+…
 
 Art. 8
 Marchés
 1
 La vente d'aliments ou de boissons à consommer sur place n'est pas autorisée sur les marchés.
+
+2.2a Initiatives populaires et demandes de vote populaire au niveau
+cantonal et communal *
+Art. 8a *
+Interdiction de récolter des signatures
+1
+La récolte de signatures et la mise à disposition de listes permettant de récolter des signatures pour des initiatives populaires et des demandes de vote populaire cantonales sont interdites.
+Art. 8b *
+Suspension des délais
+1
+Les délais de dépôt de listes de signatures pour une initiative populaire selon
+les articles 146, alinéa 2 et 147, alinéa 1 de la loi du 5 juin 2012 sur les droits
+politiques (LDP)1) sont suspendus.
+2
+
+Les délais de dépôt de listes de signatures pour une demande de vote populaire (référendum) ou un projet populaire selon l'article 128, alinéa 1 LDP sont
+suspendus si la récolte des signatures est annoncée à la Chancellerie d’Etat
+dans les dix jours qui suivent la publication des projets dans la Feuille officielle.
+Art. 8c *
+Attestation de la qualité d’électeur ou d’électrice
+1
+Aucune liste de signatures ne peut être remise aux services communaux qui
+tiennent le registre des électeurs et électrices durant la suspension des délais.
+2
+
+Les services communaux veillent à ce que les listes de signatures déjà déposées soient conservées en lieu sûr.
+
+1)
+
+RSB 141.1
+
+815.123
+
+4
+
+Art. 8d *
+Initiatives et référendums dans les communes
+1
+Les articles 8a à 8c s'appliquent par analogie
+a
+b
+
+aux votations facultatives selon l'article 14 de la loi du 16 mars 1998 sur
+les communes (LCo)2) et aux initiatives selon les articles 15 à 19 LCo;
+aux conférences régionales, concernant les référendums populaires selon
+l'article 150 LCo et les initiatives populaires selon l'article 151 LCo.
 
 2.3 Institutions de formation
 Art. 9
@@ -154,15 +204,17 @@ L’enseignement du sport aux degrés secondaires I et II n'admet que des activi
 a
 
 b
+2)
 
 dans les espaces clos, les personnes concernées portent un masque facial et maintiennent la distance requise; elles peuvent se passer de
 masque dans les locaux spacieux s’ils permettent de respecter des règles
 de distanciation physique supplémentaires;
 en plein air, les personnes concernées portent un masque facial ou respectent la distance requise.
+RSB 170.11
+
+5
 
 815.123
-
-4
 
 Art. 12
 Enseignement dans les domaines artistique et culturel
@@ -202,9 +254,9 @@ l* …
 2
 …*
 
-5
-
 815.123
+
+6
 
 2.6 Syndicats d'améliorations foncières et forestières *
 Art. 16a * Assemblées statutaires et assemblées constitutives
@@ -251,18 +303,42 @@ d’autres services et les communes.
 RSB 913.111
 RSB 170.11
 
+7
+6
+
 815.123
+…*
 
-6
+Art. 17a * Mesures
+1
+Les préfets et les préfètes sont compétents pour ordonner des mesures au
+titre de l'article 9, alinéa 2 de l'ordonnance COVID-19 situation particulière. Les
+compétences du Conseil-exécutif définies aux articles 20b et 20c sont réservées.
+2
 
-6
+La Police cantonale ordonne les mesures prévues à l’article 9, alinéa 2 de
+l'ordonnance COVID-19 situation particulière à la place du préfet ou de la préfète si ces mesures ne tolèrent aucun ajournement.
+3
 
-Ils sont compétents pour ordonner des mesures au titre de l'article 9, alinéa 2
-de l'ordonnance COVID-19 situation particulière. Les compétences du Conseilexécutif définies aux articles 20b et 20c sont réservées. *
+Si la Police cantonale ordonne une mesure, elle en informe immédiatement le
+préfet ou la préfète.
+4
+
+Le préfet ou la préfète adopte la mesure par voie de décision dans les
+48 heures, sans quoi elle devient caduque.
+5
+
+Avant de décider de lever la mesure, le préfet ou la préfète consulte la Direction de la santé, des affaires sociales et de l’intégration au sujet du plan de protection de l’exploitant, de l'exploitante, de l’organisateur ou de l’organisatrice.
 Art. 18
 Allégements
 1
-Il incombe à la Direction de la santé, des affaires sociales et de l’intégration de statuer sur les demandes d’allégement au titre de l’article 7 de l'ordonnance COVID-19 situation particulière.
+Il incombe à la Direction de la santé, des affaires sociales et de l’intégration de statuer sur les demandes d’allégement au titre de l’article 7, alinéa 1 de
+l'ordonnance COVID-19 situation particulière. *
+2
+
+Le Conseil-exécutif statue sur l'ouverture des installations et des établissements et l’extension des heures d’ouverture sur proposition de Direction de la
+santé, des affaires sociales et de l’intégration en vertu de l’article 7, alinéas 2 à
+6 de l'ordonnance COVID-19 situation particulière. *
 Art. 19
 Prescription de mesures supplémentaires
 1
@@ -274,6 +350,10 @@ b
 l'Office du médecin cantonal si ces mesures doivent être ordonnées immédiatement afin de contenir l’épidémie et si elles sont de portée locale et
 limitées dans le temps;
 le Conseil-exécutif dans tous les autres cas, sur proposition de la Direction de la santé, des affaires sociales et de l’intégration.
+
+815.123
+
+8
 
 Art. 20
 Capacités sanitaires dans les hôpitaux et les cliniques
@@ -299,11 +379,6 @@ Art. 20a * Autorisation pour les exploitants de domaines skiables
 Les préfets et les préfètes sont compétents pour octroyer l'autorisation prévue
 à l’article 5c, alinéa 2 de l'ordonnance COVID-19 situation particulière et pour
 la révoquer ou pour édicter des règles supplémentaires selon l'article 5c, alinéa 5 de l’ordonnance COVID-19 situation particulière.
-
-7
-
-815.123
-
 2
 
 Les compétences des Directions et du Conseil-exécutif selon les articles 20b
@@ -324,6 +399,11 @@ capacités de tests (art. 5c, al. 3, lit. a à d ordonnance COVID-19 situation p
 
 Le Conseil-exécutif décide de la fermeture de domaines skiables en raison de
 la situation épidémiologique sur proposition de la Direction de la santé, des affaires sociales et de l’intégration (art. 5c, al. 5, lit. b ordonnance COVID-19 situation particulière).
+
+9
+
+815.123
+
 Art. 20c * Plans de protection dans les domaines skiables
 1
 Le préfet ou la préfète surveille le respect des plans de protection dans les
@@ -348,10 +428,6 @@ la mise en œuvre et le respect des plans de protection,
 le respect de l’obligation du port du masque,
 le respect d’autres prescriptions légales destinées à lutter contre l’épidémie de COVID-19.
 
-815.123
-
-8
-
 Art. 22
 Etendue
 1
@@ -372,6 +448,11 @@ Si les autorités communales constatent que des mesures de lutte contre l'épid�
 3
 
 Si les mesures ne sont pas mises en œuvre correctement en temps utile malgré le rappel à l'ordre de la commune, celle-ci avertit la Police cantonale.
+
+815.123
+
+10
+
 Art. 24
 Déclaration
 1
@@ -393,22 +474,16 @@ b
 c
 d
 e
+f
+g
+h
+i
 
 Adelboden,
 Grindelwald,
 Hasliberg,
 Kandersteg,
 Lauterbrunnen,
-
-9
-
-815.123
-
-f
-g
-h
-i
-
 la Lenk,
 Meiringen,
 Saanen,
@@ -428,6 +503,10 @@ Art. 25
 1
 Quiconque enfreint les prescriptions de la présente ordonnance s'expose à
 des poursuites pénales au sens de l’article 83, alinéa 1, lettre j et alinéa 2 LEp.
+
+11
+
+815.123
 
 5 Dispositions finales
 Art. 26
@@ -458,42 +537,39 @@ La présente ordonnance entre en vigueur le 5 novembre 2020 à 0h00.
 
 2a
 
-Les articles 2, 8 et 16, alinéa 1, lettre k sont valables jusqu'au 22 janvier
-2021. *
-
-1)
-2)
-
-RSB 815.123
-RSB 815.124
-
-815.123
-
-10
-
+Les articles 6a, 8, 8a à 8d et 16, alinéa 1, lettre k sont valables jusqu'au
+22 janvier 2021. *
 3
 
-Les articles 3 à 5, 9 à 12 ainsi que 16a sont valables jusqu'au 31 janvier
-2021. *
+Les articles 9 à 12 ainsi que 16a sont valables jusqu'au 31 janvier 2021. *
+
+3a
+
+Les articles 2 à 5 ne sont pas applicables du 22 décembre 2020 jusqu'au 22
+janvier 2021. *
 Art. 29
 Publication extraordinaire
 1
 La présente ordonnance est publiée en application des articles 7 et 8 de la loi
-du 18 janvier 1993 sur les publications officielles (LPO) 1) (publication extraordinaire).
+du 18 janvier 1993 sur les publications officielles (LPO) 3) (publication extraordinaire).
 
 Berne, le 4 novembre 2020
 
 1)
+2)
+3)
 
+RSB 815.123
+RSB 815.124
 RSB 103.1
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-11
-
 815.123
+
+12
 
 Tableau des modifications par date de décision
 Décision
@@ -714,13 +790,39 @@ introduit
 20-136
 20-136
 
-815.123
+13
 Décision
 11.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 
-12
+815.123
 Entrée en vigueur
 12.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 
 Elément
 
@@ -729,14 +831,53 @@ Modification
 Référence ROB
 
 Art. 28 al. 3
+Art. 6a
+Titre 2.2a
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
+Art. 17 al. 6
+Art. 17a
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 28 al. 2a
+Art. 28 al. 3
+Art. 28 al. 3a
 
 modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+abrogé
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
 
 20-136
-
-13
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
+20-138
 
 815.123
+
+14
 
 Tableau des modifications par disposition
 Elément
@@ -751,7 +892,13 @@ Art. 2a al. 2
 Art. 6
 Art. 6 al. 2, b
 Art. 6 al. 2, c
+Art. 6a
 Art. 7
+Titre 2.2a
+Art. 8a
+Art. 8b
+Art. 8c
+Art. 8d
 Titre 2.4
 Art. 13
 Art. 14
@@ -774,16 +921,10 @@ Art. 16a
 Art. 17 al. 1
 Art. 17 al. 6
 Art. 17 al. 6
-Art. 20a
-Art. 20b
-Art. 20c
-Art. 22 al. 1
-Art. 24a
-Art. 28 al. 2
-Art. 28 al. 2
-Art. 28 al. 2
-Art. 28 al. 2a
-Art. 28 al. 3
+Art. 17 al. 6
+Art. 17a
+Art. 18 al. 1
+Art. 18 al. 2
 
 04.11.2020
 27.11.2020
@@ -793,7 +934,13 @@ Art. 28 al. 3
 11.12.2020
 06.11.2020
 06.11.2020
+18.12.2020
 11.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -816,16 +963,10 @@ Art. 28 al. 3
 10.12.2020
 25.11.2020
 10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
-19.11.2020
-27.11.2020
-11.12.2020
-11.12.2020
-25.11.2020
+18.12.2020
+18.12.2020
+18.12.2020
+18.12.2020
 
 Entrée en vigueur
 05.11.2020
@@ -836,7 +977,13 @@ Entrée en vigueur
 12.12.2020
 07.11.2020
 07.11.2020
+19.12.2020
 12.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 12.12.2020
 12.12.2020
 12.12.2020
@@ -859,16 +1006,10 @@ Entrée en vigueur
 11.12.2020
 25.11.2020
 11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-20.11.2020
-30.11.2020
-12.12.2020
-12.12.2020
-25.11.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
 
 Modification
 
@@ -882,7 +1023,13 @@ modifié
 abrogé
 modifié
 introduit
+introduit
 abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
 abrogé
 abrogé
 abrogé
@@ -905,16 +1052,10 @@ introduit
 modifié
 introduit
 modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
-modifié
 abrogé
 introduit
 modifié
+introduit
 
 20-113
 20-128
@@ -924,7 +1065,13 @@ modifié
 20-136
 20-116
 20-116
+20-138
 20-136
+20-138
+20-138
+20-138
+20-138
+20-138
 20-136
 20-136
 20-136
@@ -947,6 +1094,84 @@ modifié
 20-134
 20-123
 20-134
+20-138
+20-138
+20-138
+20-138
+
+15
+
+815.123
+
+Elément
+
+Décision
+
+Art. 20a
+Art. 20b
+Art. 20c
+Art. 22 al. 1
+Art. 24a
+Art. 28 al. 2
+Art. 28 al. 2
+Art. 28 al. 2
+Art. 28 al. 2a
+Art. 28 al. 2a
+Art. 28 al. 3
+Art. 28 al. 3
+Art. 28 al. 3
+Art. 28 al. 3a
+
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+10.12.2020
+19.11.2020
+27.11.2020
+11.12.2020
+11.12.2020
+18.12.2020
+25.11.2020
+11.12.2020
+18.12.2020
+18.12.2020
+
+Entrée en vigueur
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+20.11.2020
+30.11.2020
+12.12.2020
+12.12.2020
+19.12.2020
+25.11.2020
+12.12.2020
+19.12.2020
+19.12.2020
+
+Modification
+
+Référence ROB
+
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+
 20-134
 20-134
 20-134
@@ -956,27 +1181,8 @@ modifié
 20-128
 20-136
 20-136
+20-138
 20-123
-
-815.123
-
-14
-
-Elément
-
-Décision
-
-Art. 28 al. 3
-
-11.12.2020
-
-Entrée en vigueur
-12.12.2020
-
-Modification
-
-Référence ROB
-
-modifié
-
 20-136
+20-138
+20-138
