@@ -4,8 +4,8 @@ sr: "818.101.27"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/496"
 title: "Verordnung vom 2. Juli 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) im Bereich des internationalen Personenverkehrs (Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs)"
 lang: "de"
-version: "2020-12-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201214/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201214-de-pdf-a.pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/496/20201219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-496-20201219-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des internationalen Personenverkehrs
 
 (Covid-19-Verordnung Massnahmen im Bereich des internationalen
 Personenverkehrs)
-vom 2. Juli 2020 (Stand am 14. Dezember 2020)
+vom 2. Juli 2020 (Stand am 19. Dezember 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 41 Absatz 3 des Epidemiengesetzes vom 28. September 20121
@@ -225,34 +225,20 @@ Liste der Staaten und Gebiete mit erhöhtem Ansteckungsrisiko
 1. Staaten und Gebiete12
 Andorra
 Georgien
-Jordanien
 Kroatien
 Litauen
 Luxemburg
 Montenegro
-Nordmazedonien
-Polen
-Portugal
 San Marino
 Serbien
 Slowenien
-Ungarn
 Vereinigte Staaten von Amerika
 
 2. Gebiete der Nachbarstaaten
-Gebiete in Frankreich:
-–
-
-Überseegebiet Französisch-Polynesien
-
 Gebiete in Italien:
 
 11
 12
-
-–
-
-Region Emilia Romagna
 
 –
 
@@ -262,31 +248,15 @@ Region Friaul / Julisch Venetien
 
 Region Venetien
 
-Fassung gemäss Ziff. I der V des EDI vom 4. Dez. 2020, in Kraft seit 14. Dez. 2020
-(AS 2020 5299).
+Fassung gemäss Ziff. I der V des EDI vom 18. Dez. 2020, in Kraft seit 19. Dez. 2020
+(AS 2020 5819).
 Steht ein Staat auf der Liste, so schliesst dies all seine Gebiete, Inseln und Überseegebiete
 ein, auch wenn diese nicht separat aufgeführt sind.
 
 5
 
 818.101.27
-Gebiete in Österreich:
-–
 
 6
-
-Land Kärnten
-
-–
-
-Land Oberösterreich
-
-–
-
-Land Salzburg
-
-–
-
-Land Steiermark
 
 Krankheitsbekämpfung
