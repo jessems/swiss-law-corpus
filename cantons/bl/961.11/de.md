@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "961.11"
 title: "Verordnung über die Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-11-17"
-source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2826/show_as_json"
+version: "2020-12-19"
+source: "https://bl.clex.ch/api/de/texts_of_law/961.11/versions/2845/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33009"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (Covid-19 Vo BL)
 
-Vom 10.11.2020 (Stand 17.11.2020)
+Vom 10.11.2020 (Stand 19.12.2020)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -68,17 +68,19 @@ beschliesst:
 
 <sup>4</sup> Die Bildungs-, Kultur- und Sportdirektion legt weiterführende Eckwerte für die Schutzkonzepte der Einrichtungen der Kinderbetreuung fest.
 
-###### § 5 Öffnungszeiten von Verkaufsgeschäften
+###### § 5 \* …
 
-<sup>1</sup> Zwischen 23.00 Uhr und 05.00 Uhr müssen alle Verkaufsgeschäfte, einschliesslich Geschäfte, in denen Speisen und Getränke zur Mitnahme gekauft werden können, geschlossen bleiben. \*
+###### § 6 \* …
 
-###### § 6 Besondere Bestimmung für den Sportbereich
+###### § 6a \* Besondere Bestimmungen im Gesundheitsbereich
 
-<sup>1</sup> Die in Art. 6e Covid-19-Verordnung besondere Lage[^5] festgelegte Altersgrenze von 16 Jahren wird auf 12 Jahre gesenkt.
+<sup>1</sup> In Spitälern gilt ein generelles Besuchsverbot.
+
+<sup>2</sup> Über Ausnahmen entscheidet das Spital.
 
 ###### § 7 Strafbestimmung
 
-<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j Epidemiengesetz[^6] mit Busse bestraft
+<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Art. 83 Abs. 1 Bst. j Epidemiengesetz[^5] mit Busse bestraft
 
 GS 2020.085
 
@@ -88,17 +90,22 @@ GS 2020.085
 |---|---|---|---|---|
 | 10.11.2020 | 11.11.2020 | Erlass | Erstfassung | GS 2020.085 |
 | 17.11.2020 | 17.11.2020 | § 5 Abs. 1 | geändert | GS 2020.089 |
+| 18.12.2020 | 19.12.2020 | § 5 | aufgehoben | GS 2020.121 |
+| 18.12.2020 | 19.12.2020 | § 6 | aufgehoben | GS 2020.121 |
+| 18.12.2020 | 19.12.2020 | § 6a | eingefügt | GS 2020.121 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.11.2020 | 11.11.2020 | Erstfassung | GS 2020.085 |
+| § 5 | 18.12.2020 | 19.12.2020 | aufgehoben | GS 2020.121 |
 | § 5 Abs. 1 | 17.11.2020 | 17.11.2020 | geändert | GS 2020.089 |
+| § 6 | 18.12.2020 | 19.12.2020 | aufgehoben | GS 2020.121 |
+| § 6a | 18.12.2020 | 19.12.2020 | eingefügt | GS 2020.121 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SR 818.101.26
-[^5]: SR 818.101.26
-[^6]: SR 818.101
+[^5]: SR 818.101
