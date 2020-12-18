@@ -5,515 +5,277 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/705"
 title: "Bundesgesetz vom 18. Juni 2010 über die Unternehmens-Identifikationsnummer (UIDG)"
 short: "UIDG"
 lang: "de"
-version: "2018-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20180101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-705-20180101-de-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/705/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2010-705-20201219-de-xml-1.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-über die Unternehmens-Identifikationsnummer
-
 431.03
+
+Bundesgesetz <br>über die Unternehmens-Identifikationsnummer
 
 (UIDG)
-vom 18. Juni 2010 (Stand am 1. Januar 2018)
+
+vom 18. Juni 2010 (Stand am 19. Dezember 2020)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 65 Absatz 2, 77 Absatz 2,
-80 Absätze 1 und 2, 95 Absatz 1, 104 Absatz 1, 112 Absatz 1, 113 Absatz 1, 114
-Absatz 1, 116 Absätze 2 und 3, 117 Absatz 1, 118 Absatz 2 Buchstaben a und b,
-122 Absatz 1 und 130 Absatz 1 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 28. Oktober 20092,
+
+gestützt auf die Artikel 59 Absatz 4, 61 Absatz 4, 65 Absatz 2, 77 Absatz 2, <br>80 Absätze 1 und 2, 95 Absatz 1, 104 Absatz 1, 112 Absatz 1, 113 Absatz 1, 114 Absatz 1, 116 Absätze 2 und 3, 117 Absatz 1, 118 Absatz 2 Buchstaben a und b, <br>122 Absatz 1 und 130 Absatz 1 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 28. Oktober 2009[^2],
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Mit einer einheitlichen Unternehmens-Identifikationsnummer (UID) sollen Unternehmen eindeutig identifiziert werden, damit Informationen in administrativen und
-statistischen Prozessen einfach und sicher ausgetauscht werden können.
-Art. 2
+Mit einer einheitlichen Unternehmens-Identifikationsnummer (UID) sollen Unternehmen eindeutig identifiziert werden, damit Informationen in administrativen und statistischen Prozessen einfach und sicher ausgetauscht werden können.
 
-Gegenstand
+###### Art. 2 Gegenstand
 
 Dieses Gesetz regelt:
-a.
 
-die Zuweisung und Verwendung der UID;
+- a. die Zuweisung und Verwendung der UID;
+- b. die Führung und Verwendung des Unternehmens-Identifikationsregisters (UID-Register);
+- c. die Zuweisung und Verwendung der im Zusammenhang mit der UID erforderlichen Administrativnummer;
+- d.[^3] die Zuweisung der einheitlichen internationalen Identifikationsnummer «Legal Entity Identifier» (LEI) auf Verlangen der UID-Einheit.
 
-b.
+###### Art. 3 Begriffe
 
-die Führung und Verwendung des Unternehmens-Identifikationsregisters
-(UID-Register);
+<sup>1</sup>
 
-c.
+In diesem Gesetz gelten als:
 
-die Zuweisung und Verwendung der im Zusammenhang mit der UID erforderlichen Administrativnummer;
+- a. *UID:* nichtsprechende und unveränderliche Nummer, die eine UID-Einheit eindeutig identifiziert;
+- b. *UID-Ergänzung:* die UID ergänzende Bezeichnung, falls eine UID-Einheit im Handelsregister als nicht gelöscht oder im Mehrwertsteuerregister als steuerpflichtig eingetragen ist;
+- c.
+  *UID-Einheiten:*
+  - 1. die im Handelsregister eingetragenen Rechtsträger,
+  - 2. die nicht im Handelsregister eingetragenen natürlichen und juristischen Personen, deren Steuern oder Abgaben durch den Bund oder seine Anstalten erhoben werden,
+  - 3. natürliche Personen, die ein nach kaufmännischer Art geführtes Gewerbe betreiben oder einen freien Beruf ausüben und nicht unter Ziffer 1 oder 2 fallen, wobei die UID für jedes einzelne Gewerbe vergeben wird,
+  - 4. Personengesamtheiten ohne Rechtsfähigkeit, die aufgrund ihrer wirtschaftlichen Tätigkeit zu administrativen Zwecken identifiziert werden müssen,
+  - 5. ausländische oder internationale juristische Personen, die eine Geschäftsniederlassung in der Schweiz haben oder zur Durchsetzung des schweizerischen Rechts identifiziert werden müssen,
+  - 6. alle Unternehmen und Personen, die der Landwirtschafts-, Forstwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind und zu administrativen Zwecken identifiziert werden müssen,
+  - 7. Verwaltungseinheiten von Bund, Kantonen und Gemeinden, die aufgrund ihrer administrativen Aufgaben oder aus statistischen Gründen identifiziert werden müssen,
+  - 8. alle Einrichtungen, die mit öffentlich-rechtlichen Aufgaben betraut sind,
+  - 9. Vereine und Stiftungen ohne Mehrwertsteuerpflicht und Handelsregistereintrag, die AHV-Beiträge abrechnen;
+- d. *UID-Stellen:* Verwaltungseinheiten von Bund, Kantonen und Gemeinden, öffentlich-rechtliche Anstalten sowie mit öffentlich-rechtlichen Aufgaben betraute private Einrichtungen, die Datensammlungen über UID-Einheiten aufgrund von deren wirtschaftlicher Tätigkeit führen;
+- e. *Administrativnummer:*Nummer zur Identifikation von Administrativeinheiten, die nicht als UID-Einheiten gelten, durch bestimmte UID-Stellen jedoch zur Aufgabenerfüllung identifiziert werden müssen;
+- f. *UID-Register:* zentrales Register aller UID-Einheiten und Administrativeinheiten.
+- g.[^4] *LEI:* einheitliche, nichtsprechende Nummer gemäss den Vorgaben des «Global Legal Entity Identifier System» (GLEIS), die eine UID-Einheit sowie Einheiten, die diese verwaltet, wie Fonds oder Tochtergesellschaften, auf internationaler Ebene eindeutig identifiziert.
 
-d.3 die Zuweisung der einheitlichen internationalen Identifikationsnummer «Legal Entity Identifier» (LEI) auf Verlangen der UID-Einheit.
-Art. 3
+<sup>2</sup> Der Bundesrat umschreibt die UID-Einheiten und die UID-Stellen näher.
 
-Begriffe
+# 2. Abschnitt: UID, UID-Register und Administrativnummer
 
-1 In diesem Gesetz gelten als:
+###### Art. 4 Zuweisung der UID
 
-a.
+<sup>1</sup> Das Bundesamt für Statistik (BFS) weist jeder UID-Einheit unentgeltlich eine einzige UID zu.
 
-UID: nichtsprechende und unveränderliche Nummer, die eine UID-Einheit
-eindeutig identifiziert;
+<sup>2</sup> Jede UID wird nur einmal zugewiesen.
 
-AS 2010 4989
-1
-SR 101
-2
-BBl 2009 7855
-3
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
-(AS 2017 5155; BBl 2017 1).
+<sup>3</sup> Die Zuweisung der UID erfolgt, wenn die zuständige UID-Stelle dem BFS die Merkmale nach Artikel 9 Absatz 1 Buchstabe a gemeldet hat.
 
-1
+###### Art. 5 Verwendung der UID
 
-431.03
+<sup>1</sup>
 
-Statistik
+Die UID-Stellen müssen die UID:
 
-b.
+- a. als Identifikator anerkennen;
+- b. in ihren Datensammlungen führen;
+- c. im Verkehr untereinander und mit den UID-Einheiten verwenden.
 
-UID-Ergänzung: die UID ergänzende Bezeichnung, falls eine UID-Einheit
-im Handelsregister als nicht gelöscht oder im Mehrwertsteuerregister als
-steuerpflichtig eingetragen ist;
+<sup>2</sup> Der Bundesrat bestimmt die UID-Stellen, welche die UID nur als Identifikator anerkennen müssen.
 
-c.
+<sup>3</sup> Die UID-Einheiten können ihre UID im Verkehr untereinander und mit einer UID-Stelle verwenden; vorbehalten sind spezialgesetzliche Regelungen.
 
-UID-Einheiten:
-1. die im Handelsregister eingetragenen Rechtsträger,
-2. die nicht im Handelsregister eingetragenen natürlichen und juristischen
-Personen, deren Steuern oder Abgaben durch den Bund oder seine Anstalten erhoben werden,
-3. natürliche Personen, die ein nach kaufmännischer Art geführtes Gewerbe betreiben oder einen freien Beruf ausüben und nicht unter Ziffer 1
-oder 2 fallen, wobei die UID für jedes einzelne Gewerbe vergeben
-wird,
-4. Personengesamtheiten ohne Rechtsfähigkeit, die aufgrund ihrer wirtschaftlichen Tätigkeit zu administrativen Zwecken identifiziert werden
-müssen,
-5. ausländische oder internationale juristische Personen, die eine Geschäftsniederlassung in der Schweiz haben oder zur Durchsetzung des
-schweizerischen Rechts identifiziert werden müssen,
-6. alle Unternehmen und Personen, die der Landwirtschafts-, Forstwirtschafts-, Tierseuchen-, Tierschutz- oder Lebensmittelgesetzgebung unterworfen sind und zu administrativen Zwecken identifiziert werden
-müssen,
-7. Verwaltungseinheiten von Bund, Kantonen und Gemeinden, die aufgrund ihrer administrativen Aufgaben oder aus statistischen Gründen
-identifiziert werden müssen,
-8. alle Einrichtungen, die mit öffentlich-rechtlichen Aufgaben betraut
-sind,
-9. Vereine und Stiftungen ohne Mehrwertsteuerpflicht und Handelsregistereintrag, die AHV-Beiträge abrechnen;
+###### Art. 6 UID-Register
 
-d.
+<sup>1</sup> Das BFS führt das UID-Register.
 
-UID-Stellen: Verwaltungseinheiten von Bund, Kantonen und Gemeinden,
-öffentlich-rechtliche Anstalten sowie mit öffentlich-rechtlichen Aufgaben
-betraute private Einrichtungen, die Datensammlungen über UID-Einheiten
-aufgrund von deren wirtschaftlicher Tätigkeit führen;
+<sup>2</sup>
 
-e.
+Das UID-Register enthält die Daten zu folgenden Merkmalen der UID-Einheiten (UID-Daten):
 
-Administrativnummer: Nummer zur Identifikation von Administrativeinheiten, die nicht als UID-Einheiten gelten, durch bestimmte UID-Stellen jedoch
-zur Aufgabenerfüllung identifiziert werden müssen;
+- a.
+  *Kernmerkmale:*
+  - 1. UID, Status des Eintrags im UID-Register und UID-Ergänzung,
+  - 2. Name, Firma oder Bezeichnung und Adresse,
+  - 3. Status des Eintrags im Handelsregister,
+  - 4. Status des Eintrags im Mehrwertsteuerregister mit Beginn und Ende der Mehrwertsteuerpflicht,
+  - 5.[^5] LEI zu einer UID-Einheit und Status des Eintrags im Register der Stiftung «Global Legal Entity Identifier Foundation» (GLEIF-Register);
+- b. *Zusatzmerkmale:* Daten zur näheren Bestimmung der UID-Einheit, insbesondere detailliertere Umschreibung der UID-Einheit und Angaben zu ihrer wirtschaftlichen Tätigkeit;
+- c. *Systemmerkmale:* technisch-organisatorische Daten, die für die Führung des UID-Registers erforderlich sind, insbesondere das Datum der Eintragung in das UID-Register.
 
-f.
+<sup>3</sup> Das UID-Register enthält zudem die Daten zu den Merkmalen, die zur Identifizierung der Administrativeinheiten erforderlich sind.
 
-UID-Register: zentrales Register aller UID-Einheiten und Administrativeinheiten.
+<sup>4</sup> Der Bundesrat bezeichnet die Zusatz- und Systemmerkmale der UID-Einheiten.
 
-g.4 LEI: einheitliche, nichtsprechende Nummer gemäss den Vorgaben des
-«Global Legal Entity Identifier System» (GLEIS), die eine UID-Einheit so-
+###### Art. 6a[^6] Personenidentifikator im UID-Register
 
-4
+<sup>1</sup> Das BFS kann die Versichertennummer der AHV nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946<sup>[^7]</sup> über die Alters- und Hinterlassenenversicherung systematisch verwenden, wenn dies zur Identifizierung von natürlichen Personen im UID-Register erforderlich ist.
 
-2
+<sup>2</sup> Es kann die Versichertennummer UID-Stellen, welche die Versichertennummer ebenfalls systematisch verwenden dürfen, bekannt geben, wenn die Bekanntgabe zur Identifizierung der betroffenen Person im Register erforderlich ist.
 
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
-(AS 2017 5155; BBl 2017 1).
+###### Art. 7 Rechtswirkung der UID
 
-Unternehmens-Identifikationsnummer. BG
+Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember 2003[^8] über die elektronische Signatur.
 
-431.03
+###### Art. 8 Beschaffung, Aktualisierung und Verwendung der UID-Daten
 
-wie Einheiten, die diese verwaltet, wie Fonds oder Tochtergesellschaften,
-auf internationaler Ebene eindeutig identifiziert.
-2 Der Bundesrat umschreibt die UID-Einheiten und die UID-Stellen näher.
+<sup>1</sup>
 
-2. Abschnitt: UID, UID-Register und Administrativnummer
-Art. 4
+Das BFS beschafft die UID-Daten der UID-Einheiten:
 
-Zuweisung der UID
+- a. erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 1992[^9];
+- b. laufend aus den Angaben der UID-Stellen.
 
-1 Das Bundesamt für Statistik (BFS) weist jeder UID-Einheit unentgeltlich eine
+<sup>2</sup> Es aktualisiert die UID-Daten der UID-Einheiten laufend und macht den UID-Stellen die Aktualisierungen in geeigneter Form zugänglich.
 
-einzige UID zu.
-2 Jede UID wird nur einmal zugewiesen.
-3 Die Zuweisung der UID erfolgt, wenn die zuständige UID-Stelle dem BFS die
+<sup>3</sup> Es kann die UID-Daten zur Nachführung des Betriebs- und Unternehmensregisters verwenden.
 
-Merkmale nach Artikel 9 Absatz 1 Buchstabe a gemeldet hat.
-Art. 5
+###### Art. 9 Meldung und Berichtigung von UID-Daten
 
-Verwendung der UID
+<sup>1</sup>
 
-1 Die UID-Stellen müssen die UID:
+Die UID-Stellen melden dem BFS:
 
-a.
+- a. Daten zu den Kernmerkmalen und den Zusatzmerkmalen neuer UID-Einheiten;
+- b. sämtliche Änderungen und Berichtigungen von UID-Daten;
+- c. die Beendigung der wirtschaftlichen Tätigkeit einer UID-Einheit.
 
-als Identifikator anerkennen;
+<sup>2</sup> Die UID-Stellen nach Artikel 5 Absatz 2 können diese Angaben freiwillig melden.
 
-b.
+<sup>3</sup> Die Daten aus dem Handelsregister werden unverändert übernommen.
 
-in ihren Datensammlungen führen;
+<sup>4</sup> Der Bundesrat kann weitere UID-Stellen bestimmen, deren Daten unverändert übernommen werden.
 
-c.
+###### Art. 10 Administrativnummer
 
-im Verkehr untereinander und mit den UID-Einheiten verwenden.
+<sup>1</sup> Das BFS bestimmt die UID-Stellen, die Administrativeinheiten für die Aufnahme in das UID-Register melden können. Es weist die Administrativnummern zu.
 
-2 Der Bundesrat bestimmt die UID-Stellen, welche die UID nur als Identifikator
+<sup>2</sup> Die Administrativnummern und ihre Merkmale werden nicht publiziert und sind nur den UID-Stellen zugänglich, die sie zur Aufgabenerfüllung benötigen.
 
-anerkennen müssen.
-3 Die UID-Einheiten können ihre UID im Verkehr untereinander und mit einer UID-
+<sup>3</sup> Der Bundesrat regelt die Zuweisung und Benützung der Administrativnummern und bezeichnet die zur Identifizierung der Administrativeinheiten erforderlichen Merkmale.
 
-Stelle verwenden; vorbehalten sind spezialgesetzliche Regelungen.
-Art. 6
+# 2a. Abschnitt:[^10] LEI
 
-UID-Register
+###### Art. 10a Zuweisung der LEI
 
-1 Das BFS führt das UID-Register.
-2 Das UID-Register enthält die Daten zu folgenden Merkmalen der UID-Einheiten
+<sup>1</sup> Das BFS weist jeder UID-Einheit auf deren Verlangen eine LEI zu.
 
-(UID-Daten):
-a.
+<sup>2</sup> UID-Einheiten, die Einheiten wie Fonds oder Tochtergesellschaften verwalten, können beim BFS eine LEI für jede einzelne Einheit beantragen.
 
-5
+###### Art. 10b Bekanntgabe der LEI-Daten
 
-Kernmerkmale:
-1. UID, Status des Eintrags im UID-Register und UID-Ergänzung,
-2. Name, Firma oder Bezeichnung und Adresse,
-3. Status des Eintrags im Handelsregister,
-4. Status des Eintrags im Mehrwertsteuerregister mit Beginn und Ende der
-Mehrwertsteuerpflicht,
-5.5 LEI zu einer UID-Einheit und Status des Eintrags im Register der Stiftung «Global Legal Entity Identifier Foundation» (GLEIF-Register);
+Das BFS gibt der GLEIF die zur Registrierung im GLEIF-Register erforderlichen Daten bekannt.
 
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
-(AS 2017 5155; BBl 2017 1).
+###### Art. 10c Kosten
 
-3
+<sup>1</sup> Die Zuweisung und die Erneuerung der LEI sind kostenpflichtig.
 
-431.03
+<sup>2</sup> Das BFS erbringt seine Dienstleistungen auf der Grundlage einer Kosten- und Leistungsrechnung; die Preise müssen kostendeckend sein.
 
-Statistik
+<sup>3</sup> Das BFS gibt die Ansätze bekannt.
 
-b.
+# 3. Abschnitt: Bekanntgabe und Löschung der UID-Daten und Datenschutz
 
-Zusatzmerkmale: Daten zur näheren Bestimmung der UID-Einheit, insbesondere detailliertere Umschreibung der UID-Einheit und Angaben zu ihrer
-wirtschaftlichen Tätigkeit;
+###### Art. 11 Bekanntgabe der UID-Daten
 
-c.
+<sup>1</sup> Das BFS macht die Daten zu den Kernmerkmalen der UID-Einheiten im Internet öffentlich zugänglich. Es beschränkt die Abfragemöglichkeiten auf Abfragen zu den einzelnen UID-Einheiten.
 
-Systemmerkmale: technisch-organisatorische Daten, die für die Führung des
-UID-Registers erforderlich sind, insbesondere das Datum der Eintragung in
-das UID-Register.
+<sup>2</sup> Der Bundesrat kann die UID ohne weitere Merkmale für Sammelabfragen öffentlich zugänglich machen. Er regelt die Modalitäten der Abfrage.
 
-3 Das UID-Register enthält zudem die Daten zu den Merkmalen, die zur Identifizie-
+<sup>3</sup> Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwilligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt. Bis zum Ausserkrafttreten des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dezember 2020[^11] veröffentlicht das BFS im Internet die Daten zu den Kernmerkmalen aller UID-Einheiten ohne deren Einwilligung.[^12]
 
-rung der Administrativeinheiten erforderlich sind.
-4 Der Bundesrat bezeichnet die Zusatz- und Systemmerkmale der UID-Einheiten.
+<sup>4</sup> Daten zu den Zusatzmerkmalen dürfen nur den UID-Stellen zugänglich gemacht werden.
 
-Art. 6a6
+<sup>5</sup> Daten zu den Systemmerkmalen sind nur dem BFS zugänglich.
 
-Personenidentifikator im UID-Register
+<sup>6</sup> Die Versichertennummer der AHV ist nicht öffentlich.[^13]
 
-1 Das BFS kann die Versichertennummer der AHV nach Artikel 50c des Bundes-
+###### Art. 12 Löschung der UID-Daten
 
-gesetzes vom 20. Dezember 19467 über die Alters- und Hinterlassenenversicherung
-systematisch verwenden, wenn dies zur Identifizierung von natürlichen Personen im
-UID-Register erforderlich ist.
-2 Es kann die Versichertennummer UID-Stellen, welche die Versichertennummer
-ebenfalls systematisch verwenden dürfen, bekannt geben, wenn die Bekanntgabe zur
-Identifizierung der betroffenen Person im Register erforderlich ist.
+<sup>1</sup> Hat eine UID-Einheit ihre wirtschaftliche Tätigkeit beendet, so kennzeichnet das BFS diese Einheit im UID-Register als gelöscht, sofern keine andere bundesgesetzliche Regelung die Löschung verbietet.
 
-Art. 7
+<sup>2</sup> Als gelöscht gekennzeichnete UID-Daten werden noch während höchstens zehn Jahren im Internet publiziert.
 
-Rechtswirkung der UID
+###### Art. 13 Datenschutz und Datensicherheit
 
-Die UID entfaltet keine Wirkungen nach dem Bundesgesetz vom 19. Dezember
-20038 über die elektronische Signatur.
-Art. 8
+<sup>1</sup> Die Verwendung der UID durch Dritte ist nur zulässig, wenn die UID im UID-Register publiziert ist oder die betroffene UID-Einheit ihre Einwilligung gegeben hat.
 
-Beschaffung, Aktualisierung und Verwendung der UID-Daten
+<sup>2</sup> Die UID-Stellen sind für den Datenschutz und die Datensicherheit bei der Führung und Verwendung der UID-Daten verantwortlich.
 
-1 Das BFS beschafft die UID-Daten der UID-Einheiten:
+<sup>3</sup> Das BFS trifft die notwendigen technischen und organisatorischen Massnahmen, um den Datenschutz und die Datensicherheit bei der Führung und Verwendung des UID-Registers zu gewährleisten.
 
-a.
+# 4. Abschnitt: Schlussbestimmungen
 
-erstmals aus dem Betriebs- und Unternehmensregister nach Artikel 10 Absatz 3 des Bundesstatistikgesetzes vom 9. Oktober 19929;
-
-b.
-
-laufend aus den Angaben der UID-Stellen.
-
-2 Es aktualisiert die UID-Daten der UID-Einheiten laufend und macht den UID-
-
-Stellen die Aktualisierungen in geeigneter Form zugänglich.
-3 Es kann die UID-Daten zur Nachführung des Betriebs- und Unternehmensregisters
-
-verwenden.
-
-6
-7
-8
-9
-
-4
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018
-(AS 2017 3575; BBl 2015 2615).
-SR 831.10
-[AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das
-BG vom 18. März 2016 (SR 943.03).
-SR 431.01
-
-Unternehmens-Identifikationsnummer. BG
-
-Art. 9
-
-431.03
-
-Meldung und Berichtigung von UID-Daten
-
-1 Die UID-Stellen melden dem BFS:
-
-a.
-
-Daten zu den Kernmerkmalen und den Zusatzmerkmalen neuer UIDEinheiten;
-
-b.
-
-sämtliche Änderungen und Berichtigungen von UID-Daten;
-
-c.
-
-die Beendigung der wirtschaftlichen Tätigkeit einer UID-Einheit.
-
-2 Die UID-Stellen nach Artikel 5 Absatz 2 können diese Angaben freiwillig melden.
-3 Die Daten aus dem Handelsregister werden unverändert übernommen.
-4 Der
-
-Bundesrat kann weitere UID-Stellen bestimmen, deren Daten unverändert
-übernommen werden.
-Art. 10
-
-Administrativnummer
-
-1 Das BFS bestimmt die UID-Stellen, die Administrativeinheiten für die Aufnahme
-
-in das UID-Register melden können. Es weist die Administrativnummern zu.
-2 Die Administrativnummern und ihre Merkmale werden nicht publiziert und sind
-
-nur den UID-Stellen zugänglich, die sie zur Aufgabenerfüllung benötigen.
-3 Der Bundesrat regelt die Zuweisung und Benützung der Administrativnummern
-
-und bezeichnet die zur Identifizierung der Administrativeinheiten erforderlichen
-Merkmale.
-
-2a. Abschnitt:10 LEI
-Art. 10a
-
-Zuweisung der LEI
-
-1 Das BFS weist jeder UID-Einheit auf deren Verlangen eine LEI zu.
-2 UID-Einheiten, die Einheiten wie Fonds oder Tochtergesellschaften verwalten,
-
-können beim BFS eine LEI für jede einzelne Einheit beantragen.
-Art. 10b
-
-Bekanntgabe der LEI-Daten
-
-Das BFS gibt der GLEIF die zur Registrierung im GLEIF-Register erforderlichen
-Daten bekannt.
-Art. 10c
-
-Kosten
-
-1 Die Zuweisung und die Erneuerung der LEI sind kostenpflichtig.
-
-10
-
-Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017
-(AS 2017 5155; BBl 2017 1).
-
-5
-
-431.03
-
-Statistik
-
-2 Das BFS erbringt seine Dienstleistungen auf der Grundlage einer Kosten- und
-
-Leistungsrechnung; die Preise müssen kostendeckend sein.
-3 Das BFS gibt die Ansätze bekannt.
-
-3. Abschnitt:
-Bekanntgabe und Löschung der UID-Daten und Datenschutz
-Art. 11
-
-Bekanntgabe der UID-Daten
-
-1 Das BFS macht die Daten zu den Kernmerkmalen der UID-Einheiten im Internet
-
-öffentlich zugänglich. Es beschränkt die Abfragemöglichkeiten auf Abfragen zu den
-einzelnen UID-Einheiten.
-2 Der Bundesrat kann die UID ohne weitere Merkmale für Sammelabfragen öffent-
-
-lich zugänglich machen. Er regelt die Modalitäten der Abfrage.
-3 Die Daten zu den Kernmerkmalen einer UID-Einheit werden nur mit deren Einwil-
-
-ligung veröffentlicht, soweit keine andere bundesgesetzliche Regelung die Veröffentlichung vorschreibt.
-4 Daten zu den Zusatzmerkmalen dürfen nur den UID-Stellen zugänglich gemacht
-
-werden.
-5 Daten zu den Systemmerkmalen sind nur dem BFS zugänglich.
-6 Die Versichertennummer der AHV ist nicht öffentlich.11
-
-Art. 12
-
-Löschung der UID-Daten
-
-1 Hat eine UID-Einheit ihre wirtschaftliche Tätigkeit beendet, so kennzeichnet das
-
-BFS diese Einheit im UID-Register als gelöscht, sofern keine andere bundesgesetzliche Regelung die Löschung verbietet.
-2 Als gelöscht gekennzeichnete UID-Daten werden noch während höchstens zehn
-Jahren im Internet publiziert.
-
-Art. 13
-
-Datenschutz und Datensicherheit
-
-1 Die Verwendung der UID durch Dritte ist nur zulässig, wenn die UID im UID-
-
-Register publiziert ist oder die betroffene UID-Einheit ihre Einwilligung gegeben hat.
-2 Die UID-Stellen sind für den Datenschutz und die Datensicherheit bei der Führung
-
-und Verwendung der UID-Daten verantwortlich.
-3 Das BFS trifft die notwendigen technischen und organisatorischen Massnahmen,
-
-um den Datenschutz und die Datensicherheit bei der Führung und Verwendung des
-UID-Registers zu gewährleisten.
-
-11
-
-6
-
-Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018
-(AS 2017 3575; BBl 2015 2615).
-
-Unternehmens-Identifikationsnummer. BG
-
-431.03
-
-4. Abschnitt: Schlussbestimmungen
-Art. 14
-
-Ausführungsbestimmungen
+###### Art. 14 Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
-Art. 15
 
-Vollzug
+###### Art. 15 Vollzug
 
-Die Kantone erlassen die für den Vollzug notwendigen Ausführungsbestimmungen.
-Sie bringen diese dem Eidgenössischen Departement des Innern zur Kenntnis.
-Art. 16
+Die Kantone erlassen die für den Vollzug notwendigen Ausführungsbestimmungen. Sie bringen diese dem Eidgenössischen Departement des Innern zur Kenntnis.
 
-Änderung bisherigen Rechts
+###### Art. 16 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 17
 
-Übergangsbestimmungen zu den Fristen
+###### Art. 17 Übergangsbestimmungen zu den Fristen
 
-1 Die UID-Stellen sind verpflichtet, die UID innert fünf Jahren nach Inkrafttreten
+<sup>1</sup> Die UID-Stellen sind verpflichtet, die UID innert fünf Jahren nach Inkrafttreten dieses Gesetzes nach Artikel 5 Absatz 1 oder 2 zu verwenden und die UID-Daten nach Artikel 9 Absatz 1 dem BFS zu melden.
 
-dieses Gesetzes nach Artikel 5 Absatz 1 oder 2 zu verwenden und die UID-Daten
-nach Artikel 9 Absatz 1 dem BFS zu melden.
-2 Der Bundesrat bestimmt diejenigen UID-Stellen, die die Pflichten nach Absatz 1
+<sup>2</sup> Der Bundesrat bestimmt diejenigen UID-Stellen, die die Pflichten nach Absatz 1 bereits innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen müssen.
 
-bereits innert drei Jahren nach Inkrafttreten dieses Gesetzes erfüllen müssen.
-3 Spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes ersetzt die UID im Ver-
+<sup>3</sup> Spätestens fünf Jahre nach Inkrafttreten dieses Gesetzes ersetzt die UID im Verkehr zwischen UID-Stellen und UID-Einheiten alle übrigen bisher geführten Identifikationsnummern für UID-Einheiten. Der Bundesrat kann in Ausnahmefällen die Fristen erstrecken.
 
-kehr zwischen UID-Stellen und UID-Einheiten alle übrigen bisher geführten Identifikationsnummern für UID-Einheiten. Der Bundesrat kann in Ausnahmefällen die
-Fristen erstrecken.
-4 Die vor der Ablösung durch die UID bestehenden Handelsregisternummern und
+<sup>4</sup> Die vor der Ablösung durch die UID bestehenden Handelsregisternummern und Mehrwertsteuernummern werden im UID-Register während mindestens fünf Jahren nach ihrer Ablösung als Kernmerkmale geführt.
 
-Mehrwertsteuernummern werden im UID-Register während mindestens fünf Jahren
-nach ihrer Ablösung als Kernmerkmale geführt.
-Art. 18
+###### Art. 18 Übergangsbestimmung zur Koordinationsstelle
 
-Übergangsbestimmung zur Koordinationsstelle
+Jeder Kanton bestimmt eine Stelle, die bis zum Abschluss der Einführung der UID als Koordinationsstelle gegenüber dem BFS dient.
 
-Jeder Kanton bestimmt eine Stelle, die bis zum Abschluss der Einführung der UID
-als Koordinationsstelle gegenüber dem BFS dient.
-Art. 19
+###### Art. 19 Übergangsbestimmungen zur Änderung der Handelsregisternummer
 
-Übergangsbestimmungen zur Änderung der Handelsregisternummer
+<sup>1</sup> Die Änderung der Handelsregisternummer ist für jeden Rechtsträger von Amtes wegen direkt im Hauptregister vorzunehmen. Die Eintragung ins Tagesregister ist nicht erforderlich.
 
-1 Die Änderung der Handelsregisternummer ist für jeden Rechtsträger von Amtes
+<sup>2</sup> Die Änderung der Nummer wird ausschliesslich in elektronischer Form im Schweizerischen Handelsamtsblatt publiziert. Die neue Nummer wird mit dieser Publikation rechtswirksam.
 
-wegen direkt im Hauptregister vorzunehmen. Die Eintragung ins Tagesregister ist
-nicht erforderlich.
-2 Die
+<sup>3</sup> Wird einem Rechtsträger eine neue Nummer zugeteilt und ist dieser Rechtsträger samt Nummer in irgendeiner Form in Einträgen anderer Rechtsträger erwähnt, so müssen diese Einträge spätestens anlässlich der nächsten Mutation von Amtes wegen angepasst werden.
 
-Änderung der Nummer wird ausschliesslich in elektronischer Form im
-Schweizerischen Handelsamtsblatt publiziert. Die neue Nummer wird mit dieser
-Publikation rechtswirksam.
+<sup>4</sup> Der Bundesrat regelt die Einzelheiten der Änderung.
 
-7
+###### Art. 20 Referendum und Inkrafttreten
 
-431.03
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-Statistik
+<sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-3 Wird einem Rechtsträger eine neue Nummer zugeteilt und ist dieser Rechtsträger
+Datum des Inkrafttretens: 1. Januar 2011[^14]
 
-samt Nummer in irgendeiner Form in Einträgen anderer Rechtsträger erwähnt, so
-müssen diese Einträge spätestens anlässlich der nächsten Mutation von Amtes
-wegen angepasst werden.
-4 Der Bundesrat regelt die Einzelheiten der Änderung.
-
-Art. 20
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens: 1. Januar 201112
-
-12
-
-8
-
-BRB vom 27. Okt. 2010
-
-Unternehmens-Identifikationsnummer. BG
-
-431.03
 Anhang
+
 (Art. 16)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…13
 
-13
+...[^15]
 
-Die Änderungen können unter AS 2010 4989 konsultiert werden.
-
-9
-
-431.03
-
-10
-
-Statistik
+[^1]: SR 101
+[^2]: BBl 2009 7855
+[^3]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
+[^4]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
+[^5]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
+[^6]: Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^7]: SR 831.10
+[^8]: [AS 2004 5085, 2008 3437 Ziff. II 55. AS 2016 4651 Anhang Ziff. I]. Siehe heute: das BG vom 18. März 2016 (SR 943.03).
+[^9]: SR 431.01
+[^10]: Eingefügt durch Ziff. I des BG vom 16. Juni 2017, in Kraft seit 15. Okt. 2017 (AS 2017 5155; BBl 2017 1).
+[^11]: SR 951.26
+[^12]: Zweiter Satz eingefügt durch Art. 28 Ziff. 1 des Covid-19-Solidarbürgschaftsgesetzes vom 18. Dez. 2020, in Kraft vom 19. Dez. 2020 bis zum 31. Dez. 2032 (AS 2020 5831; BBl 2020 8477 8819).
+[^13]: Eingefügt durch Anhang Ziff. 3 des BG vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 3575; BBl 2015 2615).
+[^14]: BRB vom 27. Okt. 2010
+[^15]: Die Änderungen können unter AS 2010 4989 konsultiert werden.
