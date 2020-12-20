@@ -4,389 +4,185 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/932"
 title: "Ordinanza che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2020-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20201211/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-932-20201211-it-pdf-a.pdf"
-format: "pdf"
+version: "2020-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/932/20201221/it/xml/fedlex-data-admin-ch-eli-cc-2020-932-20201221-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-che istituisce provvedimenti nei confronti
-della Bielorussia
-
 946.231.116.9
 
-del 11 dicembre 2020 (Stato 11 dicembre 2020)
+Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Bielorussia
+
+del 11 dicembre 2020 (Stato 21 dicembre 2020)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
+
+visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb),
+
 ordina:
 
-Sezione 1: Definizioni
-Art. 1
+# Sezione 1: Definizioni
+
+###### Art. 1
+
 Nella presente ordinanza si intende per:
-a.
 
-averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
-dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia,
-documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e
-qualsiasi altro strumento di finanziamento delle esportazioni;
+- a. *averi:* valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- b. *blocco degli averi:* l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, ad eccezione delle normali operazioni amministrative effettuate dagli istituti finanziari;
+- c. *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, ad eccezione degli averi di cui alla lettera a;
+- d. *blocco delle risorse economiche:* l’impedimento dell’impiego di tali risorse per acquisire averi, merci o servizi, compresa la vendita, la locazione o la costituzione in pegno delle risorse medesime.
 
-b.
+# Sezione 2: Misure coercitive
 
-blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
-l’utilizzazione degli averi, ad eccezione delle normali operazioni amministrative effettuate dagli istituti finanziari;
+###### Art. 2 Blocco degli averi e delle risorse economiche
 
-c.
+<sup>1</sup>
 
-risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
-dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
-gli immobili e i beni di lusso, ad eccezione degli averi di cui alla lettera a;
+Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo diretto o indiretto:
 
-d.
+- a. delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 1;
+- b. delle persone fisiche, imprese e organizzazioni che agiscono in nome o per conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
+- c. delle imprese e organizzazioni di proprietà o sotto il controllo delle persone fisiche, imprese e organizzazioni di cui alla lettera a o b.
 
-blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
-per acquisire averi, merci o servizi, compresa la vendita, la locazione o la
-costituzione in pegno delle risorse medesime.
+<sup>2</sup> È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco oppure mettere in altro modo a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 
-Sezione 2: Misure coercitive
-Art. 2
+<sup>3</sup>
 
-Blocco degli averi e delle risorse economiche
+La Segreteria di Stato dell’economia (SECO), d’intesa con i competenti servizi del Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle finanze, può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
 
-1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo
+- a. prevenire casi di rigore;
+- b. rispettare contratti esistenti;
+- c. adempiere agli scopi ufficiali di rappresentanze diplomatiche o consolari;
+- d. tutelare interessi svizzeri.
 
-diretto o indiretto:
-RU 2020 5381
-1
-RS 946.231
+###### Art. 3 Divieto di entrata e di transito
 
-1
+<sup>1</sup> L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone fisiche elencate nell’allegato 1.
 
-946.231.116.9
+<sup>2</sup>
 
-Commercio con l’estero
+La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
 
-a.
+- a. per motivi umanitari comprovati;
+- b. per la partecipazione a conferenze internazionali o a dialoghi politici concernenti la Bielorussia; oppure
+- c. per tutelare interessi svizzeri.
 
-delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 1;
+###### Art. 4 Divieto di fornire materiale d’armamento e beni che potrebbero essere utilizzati per repressioni interne
 
-b.
+<sup>1</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione della Bielorussia o per un uso in Bielorussia, di materiale d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i relativi componenti, accessori e pezzi di ricambio.
 
-delle persone fisiche, imprese e organizzazioni che agiscono in nome o per
-conto delle persone fisiche, imprese e organizzazioni di cui alla lettera a;
+<sup>2</sup> Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione della Bielorussia o per un uso in Bielorussia, dei beni di cui all’allegato 2 che possono essere utilizzati per la repressione interna.
 
-c.
+<sup>3</sup> Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione o l’assistenza tecnica e la manutenzione, la concessione di mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e riassicurativa in relazione con la vendita, la fornitura, l’esportazione, il transito, la fabbricazione, la manutenzione e l’impiego di beni di cui ai capoversi 1 e 2.
 
-delle imprese e organizzazioni di proprietà o sotto il controllo delle persone
-fisiche, imprese e organizzazioni di cui alla lettera a o b.
+<sup>4</sup> È esclusa dai divieti di cui ai capoversi 1–3 l’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antiproiettile e i caschi, per l’uso proprio del personale delle Nazioni Unite (ONU), dell’Unione europea (UE), dell’Organizzazione per la sicurezza e la cooperazione in Europa (OSCE) o della Confederazione, dei rappresentanti dei media o del personale umanitario.
 
-2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
+<sup>5</sup>
 
-sottostanno al blocco oppure mettere in altro modo a loro disposizione, direttamente
-o indirettamente, averi e risorse economiche.
-3 La Segreteria di Stato dell’economia (SECO), d’intesa con i competenti servizi del
-Dipartimento federale degli affari esteri (DFAE) e del Dipartimento federale delle
-finanze, può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di
-valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+La SECO può, d’intesa con i competenti servizi del DFAE, autorizzare deroghe ai divieti di cui ai capoversi 1–3 per:
 
-a.
+- a. equipaggiamenti militari non letali o beni non letali menzionati nell’allegato 2, esclusivamente destinati a scopi umanitari e di protezione, oppure a programmi dell’ONU, dell’UE, dell’OCSE o della Confederazione per la creazione di istituzioni oppure destinati alla gestione delle crisi;
+- b. mezzi corazzati non destinati a impieghi di combattimento, che servono esclusivamente per proteggere il personale dell’ONU, dell’UE, dell’OCSE o della Confederazione;
+- c. armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e pezzi di ricambio.
 
-prevenire casi di rigore;
+###### Art. 5 Divieto di soddisfare determinati crediti
 
-b.
+È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza; questo divieto si applica ai crediti:
 
-rispettare contratti esistenti;
+- a. delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 1;
+- b. delle persone fisiche, imprese e organizzazioni che agiscono per conto di persone, imprese e organizzazioni di cui alla lettera a.
 
-c.
+# Sezione 3: Esecuzione e disposizioni penali
 
-adempiere agli scopi ufficiali di rappresentanze diplomatiche o consolari;
+###### Art. 6 Controllo ed esecuzione
 
-d.
+<sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2, 4 e 5.
 
-tutelare interessi svizzeri.
+<sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
 
-Art. 3
+<sup>3</sup> Il controllo al confine è di competenza dell’Amministrazione federale delle dogane.
 
-Divieto di entrata e di transito
+<sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 
-1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
+###### Art. 7 Obblighi di comunicazione
 
-fisiche elencate nell’allegato 1.
-2 La Segreteria di Stato della migrazione (SEM) può concedere deroghe:
+<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 sono tenute a comunicarlo senza indugio alla SECO.
 
-a.
+<sup>2</sup> Le comunicazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
-per motivi umanitari comprovati;
+###### Art. 8 Disposizioni penali
 
-b.
+<sup>1</sup> Chiunque viola gli articoli 2–5 è punito conformemente all’articolo 9 LEmb.
 
-per la partecipazione a conferenze internazionali o a dialoghi politici concernenti la Bielorussia; oppure
+<sup>2</sup> Chiunque viola l’articolo 7 è punito conformemente all’articolo 10 LEmb.
 
-c.
+<sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
-per tutelare interessi svizzeri.
+# Sezione 4: Pubblicazione e disposizioni finali
 
-Art. 4
+###### Art. 9 Pubblicazione
 
-Divieto di fornire materiale d’armamento e beni che potrebbero
-essere utilizzati per repressioni interne
+Il contenuto dell’allegato 1 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-1 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione della
+###### Art. 10 Disposizione transitoria
 
-Bielorussia o per un uso in Bielorussia, di materiale d’armamento d’ogni genere,
-compresi armi e munizioni, veicoli ed equipaggiamento militari, attrezzature paramilitari, nonché i relativi componenti, accessori e pezzi di ricambio.
-2 Sono vietati la vendita, la fornitura, l’esportazione e il transito, a destinazione della
+L’articolo 4 non si applica agli affari concordati in via contrattuale prima dell’11 dicembre 2020.[^2]
 
-Bielorussia o per un uso in Bielorussia, dei beni di cui all’allegato 2 che possono
-essere utilizzati per la repressione interna.
-3 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
-servizi di mediazione o l’assistenza tecnica e la manutenzione, la concessione di
-mezzi finanziari, nonché la messa a disposizione e l’intermediazione assicurativa e
-riassicurativa in relazione con la vendita, la fornitura, l’esportazione, il transito, la
-fabbricazione, la manutenzione e l’impiego di beni di cui ai capoversi 1 e 2.
+###### Art. 11 Abrogazione di un altro atto normativo
 
-2
+L’ordinanza del 28 giugno 2006[^3] che istituisce provvedimenti nei confronti della Bielorussia è abrogata.
 
-Istituzione di provvedimenti nei confronti della Bielorussia. O
-
-946.231.116.9
-
-4 È esclusa dai divieti di cui ai capoversi 1–3 l’esportazione temporanea di indumen-
-
-ti di protezione, inclusi i giubbotti antiproiettile e i caschi, per l’uso proprio del
-personale delle Nazioni Unite (ONU), dell’Unione europea (UE), dell’Organizzazione per la sicurezza e la cooperazione in Europa (OSCE) o della Confederazione,
-dei rappresentanti dei media o del personale umanitario.
-5 La SECO può, d’intesa con i competenti servizi del DFAE, autorizzare deroghe ai
-divieti di cui ai capoversi 1–3 per:
-
-a.
-
-equipaggiamenti militari non letali o beni non letali menzionati nell’allegato 2, esclusivamente destinati a scopi umanitari e di protezione, oppure a
-programmi dell’ONU, dell’UE, dell’OCSE o della Confederazione per la
-creazione di istituzioni oppure destinati alla gestione delle crisi;
-
-b.
-
-mezzi corazzati non destinati a impieghi di combattimento, che servono
-esclusivamente per proteggere il personale dell’ONU, dell’UE, dell’OCSE o
-della Confederazione;
-
-c.
-
-armi da caccia e per il tiro sportivo, nonché i relativi accessori, munizioni e
-pezzi di ricambio.
-
-Art. 5
-
-Divieto di soddisfare determinati crediti
-
-È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui
-esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure
-previste dalla presente ordinanza; questo divieto si applica ai crediti:
-a.
-
-delle persone fisiche, imprese e organizzazioni menzionate nell’allegato 1;
-
-b.
-
-delle persone fisiche, imprese e organizzazioni che agiscono per conto di
-persone, imprese e organizzazioni di cui alla lettera a.
-
-Sezione 3: Esecuzione e disposizioni penali
-Art. 6
-
-Controllo ed esecuzione
-
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2, 4 e 5.
-2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 3.
-3 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
-
-ne.
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti neces-
-
-sari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di
-beni di lusso.
-
-3
-
-946.231.116.9
-Art. 7
-
-Commercio con l’estero
-
-Obblighi di comunicazione
-
-1 Le persone e le istituzioni che detengono o amministrano averi oppure sono a
-
-conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 sono tenute a comunicarlo senza
-indugio alla SECO.
-2 Le comunicazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
-
-averi e delle risorse economiche bloccati.
-Art. 8
-
-Disposizioni penali
-
-1 Chiunque viola gli articoli 2–5 è punito conformemente all’articolo 9 LEmb.
-2 Chiunque viola l’articolo 7 è punito conformemente all’articolo 10 LEmb.
-3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
-
-SECO; essa può ordinare sequestri e confische.
-
-Sezione 4: Pubblicazione e disposizioni finali
-Art. 9
-
-Pubblicazione
-
-Il contenuto dell’allegato 1 non è pubblicato né nella Raccolta ufficiale delle leggi
-federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-Art. 10
-
-Disposizione transitoria
-
-L’articolo 4 non si applica agli affari concordati in via contrattuale prima del 25
-novembre 2020.
-Art. 11
-
-Abrogazione di un altro atto normativo
-
-L’ordinanza del 28 giugno 20062 che istituisce provvedimenti nei confronti della
-Bielorussia è abrogata.
-Art. 12
-
-Entrata in vigore
+###### Art. 12 Entrata in vigore
 
 La presente ordinanza entra in vigore l’11 dicembre 2020 alle ore 18.00.
 
-2
+Allegato 1
 
-4
-
-[RU 2006 2749, 2013 255 n. I 10 2071 2447 5495, 2014 795 2473 4419 4689, 2015 2725
-4817, 2016 659 e 2020 3607 4143]
-
-Istituzione di provvedimenti nei confronti della Bielorussia. O
-
-946.231.116.9
-
-Allegato 13
 (art. 2 cpv. 1, lett. a e 3 cpv. 1)
 
-Persone fisiche soggette alle sanzioni finanziarie e al divieto
-di entrata e di transito; imprese e organizzazioni
-soggette alle sanzioni finanziarie
-
-3
-
-Il testo dell’all. non è pubblicato nella RU. È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna, oppure consultarlo
-al seguente indirizzo Internet: www.seco.admin.ch > Economia esterna e cooperazione
-economica > Relazioni economiche > Controlli all’esportazione e sanzioni >
-Sanzioni/Embarghi > Sanzioni della Svizzera.
-
-5
-
-946.231.116.9
-
-Commercio con l’estero
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie
 
 Allegato 2
+
 (art. 4 cpv. 2)
 
-Beni che potrebbero essere utilizzati per la repressione interna
+# Beni che potrebbero essere utilizzati per la repressione interna
 
-4
-5
+- 1 Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^4] sul materiale bellico (OMB) e nell’allegato 3 ODBI[^5].
+- 2 Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e negli allegati 3 e 5 OBDI.
+- 3
+  I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
+  - 3.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
+  - 3.2 veicoli appositamente progettati o modificati per essere elettrificati al fine di respingere gli assalti;
+  - 3.3 veicoli appositamente progettati o modificati per rimuovere le barricate, incluse macchine edili con protezione balistica;
+  - 3.4 veicoli appositamente progettati per il trasporto o il trasferimento di prigionieri o detenuti;
+  - 3.5 veicoli e rimorchi appositamente progettati per l’installazione di barriere mobili;
+  - 3.6 componenti di veicoli di cui ai numeri 3.1–3.5, appositamente progettati a fini antisommossa.
+- 4
+  Le seguenti sostanze esplosive e sostanze collegate, non menzionate nell’allegato 1 OMB e negli allegati 3 e 5 OBDI:
+  - 4.1 apparecchi e dispositivi specificamente progettati per provocare esplosioni con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le corde di detonazione, e le relative componenti appositamente progettate; fanno eccezione gli apparecchi e i dispositivi impiegati per prodotti industriali, come ad esempio i sistemi di innesco degli airbag per autoveicoli;
+  - 4.2 carica esplosiva a taglio lineare;
+  - 4.3
+    le seguenti altre sostanze esplosive e sostanze collegate:
+    - a. amatolo,
+    - b. nitrocellulosa (contenente oltre il 12,5 % di azoto),
+    - c. nitroglicolo,
+    - d. tetranitrato di pentaeritrite (PETN),
+    - e. cloruro di picrile,
+    - f. 2,4,6 trinitrotoluene (TNT).
+- 5
+  I seguenti equipaggiamenti di protezione, non menzionati al numero ML 13 dell’allegato 3 OBDI e non appositamente progettati per le discipline sportive o a fini di sicurezza e di lavoro:
+  - 5.1 giubbotti antiproiettile con protezione balistica o protezione contro gli attacchi all’arma bianca;
+  - 5.2 elmetti con protezione balistica o protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
+- 6 Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli menzionati nel numero ML 14 dell’allegato 3 OBDI nonché relativi programmi informatici appositamente progettati.
+- 7 Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati negli allegati 3 e 5 OBDI.
+- 8 Filo spinato a lame di rasoio.
+- 9 Coltelli militari, coltelli da combattimento e baionette con lama di lunghezza superiore a 10 cm non menzionati nel numero 1 dell’allegato 5 OBDI.
+- 10 Dispositivi specificamente progettati per la produzione degli articoli di cui al presente elenco.
+- 11 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo degli articoli menzionati nel presente elenco.
 
-6
-
-1
-
-Bombe e granate non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 19984 sul materiale bellico (OMB) e nell’allegato 3 ODBI5.
-
-2
-
-Traguardi di puntamento di tutti i tipi non menzionati nell’allegato 1 OMB e
-negli allegati 3 e 5 OBDI.
-
-3
-
-I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per
-la lotta antincendio:
-3.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati
-a fini antisommossa;
-3.2 veicoli appositamente progettati o modificati per essere elettrificati al
-fine di respingere gli assalti;
-3.3 veicoli appositamente progettati o modificati per rimuovere le barricate,
-incluse macchine edili con protezione balistica;
-3.4 veicoli appositamente progettati per il trasporto o il trasferimento di
-prigionieri o detenuti;
-3.5 veicoli e rimorchi appositamente progettati per l’installazione di barriere mobili;
-3.6 componenti di veicoli di cui ai numeri 3.1–3.5, appositamente progettati
-a fini antisommossa.
-
-4
-
-Le seguenti sostanze esplosive e sostanze collegate, non menzionate
-nell’allegato 1 OMB e negli allegati 3 e 5 OBDI:
-4.1 apparecchi e dispositivi specificamente progettati per provocare esplosioni con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le corde di
-detonazione, e le relative componenti appositamente progettate; fanno
-eccezione gli apparecchi e i dispositivi impiegati per prodotti industriali, come ad esempio i sistemi di innesco degli airbag per autoveicoli;
-4.2 carica esplosiva a taglio lineare;
-4.3 le seguenti altre sostanze esplosive e sostanze collegate:
-a. amatolo,
-b. nitrocellulosa (contenente oltre il 12,5 % di azoto),
-c. nitroglicolo,
-d. tetranitrato di pentaeritrite (PETN),
-e. cloruro di picrile,
-f. 2,4,6 trinitrotoluene (TNT).
-RS 514.511
-RS 946.202.1. L’all. 3 può essere consultato sul sito Internet seguente (SECO):
-www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli
-all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi
-dei beni.
-
-Istituzione di provvedimenti nei confronti della Bielorussia. O
-
-946.231.116.9
-
-5
-
-I seguenti equipaggiamenti di protezione, non menzionati al numero ML 13
-dell’allegato 3 OBDI e non appositamente progettati per le discipline sportive o a fini di sicurezza e di lavoro:
-5.1 giubbotti antiproiettile con protezione balistica o protezione contro gli
-attacchi all’arma bianca;
-5.2 elmetti con protezione balistica o protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
-
-6
-
-Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli
-menzionati nel numero ML 14 dell’allegato 3 OBDI nonché relativi programmi informatici appositamente progettati.
-
-7
-
-Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati negli allegati 3 e
-5 OBDI.
-
-8
-
-Filo spinato a lame di rasoio.
-
-9
-
-Coltelli militari, coltelli da combattimento e baionette con lama di lunghezza
-superiore a 10 cm non menzionati nel numero 1 dell’allegato 5 OBDI.
-
-10 Dispositivi specificamente progettati per la produzione degli articoli di cui al
-presente elenco.
-11 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo
-degli articoli menzionati nel presente elenco.
-
-7
-
-946.231.116.9
-
-8
-
-Commercio con l’estero
+[^1]: RS 946.231
+[^2]: Correzione del 21 dic. 2020 (RU 2020 6393).
+[^3]: [RU 2006 2749, 2013 255 n. I 10 2071 2447 5495, 2014 795 2473 4419 4689, 2015 2725 4817, 2016 659 e 2020 3607 4143]
+[^4]: RS 514.511
+[^5]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Economia esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
