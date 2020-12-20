@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "321.331"
 title: "Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-14"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5077/show_as_json"
+version: "2020-12-21"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/321.331/versions/5093/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32712"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über zusätzliche Massnahmen des Kantons Basel-Stadt zur Bekämpfung
 
 (Covid-19-Verordnung zusätzliche Massnahmen)
 
-Vom 3. November 2020 (Stand 14. Dezember 2020)
+Vom 3. November 2020 (Stand 21. Dezember 2020)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -45,7 +45,7 @@ beschliesst:
 - d) \* Lieferdienste für Mahlzeiten;
 - e) \* Take-Away einschliesslich Foodtrucks.
 
-<sup>3</sup> Das Take-Away-Angebot muss zwischen 23.00 Uhr und 05.00 Uhr eingestellt werden. \*
+<sup>3</sup> … \*
 
 ###### § 3a \* Schliessung von Einrichtungen im Sportbereich
 
@@ -61,13 +61,9 @@ beschliesst:
 
 - a) Spielsalons und Casinos;
 - b ) Innenräume von Freizeit- und Unterhaltungseinrichtungen (namentlich Jugendtreffpunkte oder Bowling- und Billiardcenter);
-- c) Erotikbetriebe.
+- c) \* Bordell- und Erotikbetriebe, Cabarets und ähnliche Lokale. Prostitution ist verboten.
 
-###### § 3c \* Veranstaltungen
-
-<sup>1</sup> Für Veranstaltungen gemäss Art. 6 Abs. 1 Covid-19-Verordung besondere Lage gilt eine Obergrenze von 15 Personen.
-
-<sup>2</sup> Vorbehalten bleiben die Ausnahmen in Art. 6c Covid-19-Verordnung besondere Lage.
+###### § 3c \* …
 
 ###### § 4 Maskenpflicht in Bildungseinrichtungen
 
@@ -80,7 +76,7 @@ beschliesst:
 
 ###### § 5 Strafbestimmung
 
-<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 3 – 3c verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. \*
+<sup>1</sup> Wer als Betreiberin bzw. Betreiber oder Organisatorin bzw. Organisator die §§ 2 – 3b verletzt, wird gemäss Art. 83 Abs. 1 lit. j EpG mit Busse bestraft. \*
 
 *Schlussbestimmung*
 
@@ -93,43 +89,45 @@ KB 04.11.2020
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 03.11.2020 | 04.11.2020 | Erlass | Erstfassung | KB 04.11.2020 |
-| 19.11.2020 | 23.11.2020 | § 5 Abs. 1 | geändert | KB 21.11.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 | Titel geändert | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3 Abs. 3 | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3a | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3a Abs. 3 | geändert | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3b | eingefügt | KB 16.12.2020 |
-| 08.12.2020 | 23.11.2020 | § 3c | eingefügt | KB 16.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 | Titel geändert | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 1 | geändert | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2 | geändert | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. a) | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. b) | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. c) | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. d) | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3 Abs. 2, lit. e) | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 21.12.2020 | § 3 Abs. 3 | aufgehoben | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3a | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3a Abs. 3 | geändert | KB 19.12.2020 |
+| 15.12.2020 | 23.11.2020 | § 3b | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 21.12.2020 | § 3b Abs. 1, lit. c) | geändert | KB 19.12.2020 |
+| 15.12.2020 | 21.12.2020 | § 3c | aufgehoben | KB 19.12.2020 |
+| 15.12.2020 | 21.12.2020 | § 5 Abs. 1 | geändert | KB 19.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.11.2020 | 04.11.2020 | Erstfassung | KB 04.11.2020 |
-| § 3 | 08.12.2020 | 23.11.2020 | Titel geändert | KB 16.12.2020 |
-| § 3 Abs. 1 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
-| § 3 Abs. 2 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
-| § 3 Abs. 2, lit. a) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3 Abs. 2, lit. b) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3 Abs. 2, lit. c) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3 Abs. 2, lit. d) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3 Abs. 2, lit. e) | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3 Abs. 3 | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3a | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3a Abs. 3 | 08.12.2020 | 23.11.2020 | geändert | KB 16.12.2020 |
-| § 3b | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 3c | 08.12.2020 | 23.11.2020 | eingefügt | KB 16.12.2020 |
-| § 5 Abs. 1 | 19.11.2020 | 23.11.2020 | geändert | KB 21.11.2020 |
+| § 3 | 15.12.2020 | 23.11.2020 | Titel geändert | KB 19.12.2020 |
+| § 3 Abs. 1 | 15.12.2020 | 23.11.2020 | geändert | KB 19.12.2020 |
+| § 3 Abs. 2 | 15.12.2020 | 23.11.2020 | geändert | KB 19.12.2020 |
+| § 3 Abs. 2, lit. a) | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3 Abs. 2, lit. b) | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3 Abs. 2, lit. c) | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3 Abs. 2, lit. d) | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3 Abs. 2, lit. e) | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3 Abs. 3 | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
+| § 3a | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3a Abs. 3 | 15.12.2020 | 23.11.2020 | geändert | KB 19.12.2020 |
+| § 3b | 15.12.2020 | 23.11.2020 | eingefügt | KB 19.12.2020 |
+| § 3b Abs. 1, lit. c) | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
+| § 3c | 15.12.2020 | 21.12.2020 | aufgehoben | KB 19.12.2020 |
+| § 5 Abs. 1 | 15.12.2020 | 21.12.2020 | geändert | KB 19.12.2020 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
 [^3]: SR 818.101.1
 [^4]: SG 300.100
-[^5]: Die Befristung wird neu bis 20. Dezember 2020 festgelegt (RRB vom 8.12.2020, KB 16.12.2020)
+[^5]: Die Befristung wird neu bis 22. Januar 2021 festgelegt (RRB vom 15.12.2020, KB 19.12.2020)
