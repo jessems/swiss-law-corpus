@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-10-23"
-source: "https://www.lexfind.ch/tolv/191623/de"
+version: "2020-12-21"
+source: "https://www.lexfind.ch/tolv/200540/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Standeskommissionsbeschluss betreffend
 die Massnahmen zur Bekämpfung der
 Corona-Pandemie
 (StKB COVID-19)
-vom 14. April 2020 (Stand 23. Oktober 2020)
+vom 14. April 2020 (Stand 21. Dezember 2020)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
 1872, Art. 3 lit. d und Art. 34 des Gesundheitsgesetzes vom 26. April 1998
@@ -68,6 +68,58 @@ Gesetzlich oder reglementarisch vorgesehene Auflagen können elektronisch vorgen
 Gründen notwendig, ist diese unter Einhaltung der Hygiene- und Abstandsvorschriften des Bundes zu gewähren.
 3
 
+Art. 5a *
+
+Behörden
+
+Beschlüsse der Standeskommission, der Bezirks-, Schul- und Kirchenräte,
+der Baukommission Inneres Land AI und der Feuerschaukommission können nicht nur an Sitzungen, sondern auch mittels Telefon- und Videokonferenzen sowie mit Mailaustausch gefasst werden.
+1
+
+Die für Beschlüsse dieser Behörden bestehenden gesetzlichen oder reglementarischen Mindestbeteiligungsanforderungen gelten bei dringlichen und
+unaufschiebbaren Geschäften nicht.
+2
+
+Ist in einem solchen Geschäft ein Behördenentscheid nicht rechtzeitig
+möglich, entscheidet die Vorsitzende oder der Vorsitzende der Behörde und
+im Verhinderungsfall deren Stellvertretungen.
+3
+
+Art. 5b *
+
+Schutzkonzepte und Bewilligungen gemäss COVID-19-Verordnung besondere Lage
+
+Für die Prüfung von Schutzkonzepten im Wirkungsbereich des Arbeitsinspektorats ist das Arbeitsinspektorat zuständig, ansonsten das Gesundheitsund Sozialdepartement.
+1
+
+Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
+2
+
+Bewilligungen für das Betreiben eines Skigebiets stellt das Bau- und Umweltdepartement aus. Es ist gebunden an den Entscheid der Standeskommission über die für eine Bewilligung vorausgesetzten Kapazitäten, über die
+epidemiologische Lage und über die Abstimmung mit den Nachbarkantonen.
+3
+
+2
+
+Kanton Appenzell Innerrhoden
+
+120.001
+
+Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
+4
+
+Art. 5c *
+
+Pflichten bei positivem Testergebnis
+
+Wer positiv auf eine Infektion mi dem Corona-Virus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden
+vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation.
+1
+
+Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und
+lässt sich testen, wenn Symptome auftreten.
+2
+
 Art. 6 *
 
 …
@@ -106,11 +158,11 @@ Zur Abfederung der durch die Bekämpfung der Corona-Pandemie im Kulturbereich en
 Fr. 189'000.-- aus dem Swisslos-Fonds zur Verfügung.
 1
 
-2
-
-Kanton Appenzell Innerrhoden
+3
 
 120.001
+
+Kanton Appenzell Innerrhoden
 
 Für die Zeit vom 1. November 2020 bis zum 31. Dezember 2021 steht ein
 weiterer Betrag aus dem Swisslos-Fonds von Fr. 174'500.-- zur Verfügung. *
@@ -122,22 +174,6 @@ Bund abgeschlossenen Leistungsvereinbarungen. *
 
 Art. 9a *
 
-Private Veranstaltungen *
-
-Bei privaten Veranstaltungen gilt für allfällig eingesetztes gewerbliches Servicepersonal während der Servicedienstleistung eine Maskentragpflicht. Keine Pflicht besteht für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können.
-*
-1
-
-Weiter gilt für private Veranstaltungen, dass die Konsumation von Speisen
-und Getränken ausschliesslich sitzend vorgenommen werden darf. *
-2
-
-3
-
-…*
-
-4
-
 …*
 
 Art. 9b *
@@ -146,44 +182,15 @@ Art. 9b *
 
 Art. 9c *
 
-Tanzverbot
-
-Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie
-an öffentlichen Veranstaltungen ist verboten. Dies gilt auch für das Tanzen
-in Clubs und Bars. *
-1
-
-2
-
-Ausgenommen sind: *
-
-a) *
-b) *
-
-das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der
-Mindestabstand von 1.5 Metern eingehalten wird;
-professionelle Tanzdarbietungen im Rahmen von Veranstaltungen
-sowie Proben hierfür.
+…
 
 Art. 9d *
 
-Kontaktdaten
+…
 
-Wenn Schutzkonzepte die Erhebung von Kontaktdaten vorsehen, ist neben
-den bundesrechtlich vorgeschriebenen Daten auch die E-Mail-Adresse zu
-erheben.
-1
-
-3
-
-120.001
 Art. 9e *
-1
 
-Kanton Appenzell Innerrhoden
-Geltungsdauer der Massnahmen
-
-Die Massnahmen nach Art. 9a bis 9d gelten bis zum 31. Dezember 2020.
+…
 
 Art. 10 *
 
@@ -554,6 +561,76 @@ eingefügt
 
 2020-34
 
+15.12.2020
+
+21.12.2020
+
+Art. 5a
+
+eingefügt
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 5b
+
+eingefügt
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 5c
+
+eingefügt
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 9a
+
+aufgehoben
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 9c
+
+aufgehoben
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 9d
+
+aufgehoben
+
+2020-48
+
+15.12.2020
+
+21.12.2020
+
+Art. 9e
+
+aufgehoben
+
+2020-48
+
 6
 
 120.001
@@ -671,6 +748,36 @@ aufgehoben
 
 2020-15
 
+Art. 5a
+
+15.12.2020
+
+21.12.2020
+
+eingefügt
+
+2020-48
+
+Art. 5b
+
+15.12.2020
+
+21.12.2020
+
+eingefügt
+
+2020-48
+
+Art. 5c
+
+15.12.2020
+
+21.12.2020
+
+eingefügt
+
+2020-48
+
 Art. 6
 
 09.06.2020
@@ -740,6 +847,16 @@ Art. 9a
 Titel geändert
 
 2020-34
+
+Art. 9a
+
+15.12.2020
+
+21.12.2020
+
+aufgehoben
+
+2020-48
 
 Art. 9a Abs. 1
 
@@ -811,6 +928,16 @@ eingefügt
 
 2020-32
 
+Art. 9c
+
+15.12.2020
+
+21.12.2020
+
+aufgehoben
+
+2020-48
+
 Art. 9c Abs. 1
 
 20.10.2020
@@ -830,6 +957,22 @@ Art. 9c Abs. 2
 geändert
 
 2020-34
+
+7
+
+120.001
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
 
 Art. 9c Abs. 2, a)
 
@@ -861,6 +1004,16 @@ eingefügt
 
 2020-32
 
+Art. 9d
+
+15.12.2020
+
+21.12.2020
+
+aufgehoben
+
+2020-48
+
 Art. 9e
 
 16.10.2020
@@ -871,6 +1024,16 @@ eingefügt
 
 2020-32
 
+Art. 9e
+
+15.12.2020
+
+21.12.2020
+
+aufgehoben
+
+2020-48
+
 Art. 10
 
 09.06.2020
@@ -880,22 +1043,6 @@ Art. 10
 aufgehoben
 
 2020-15
-
-7
-
-120.001
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 11
 
