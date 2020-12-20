@@ -4,8 +4,8 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Ordinanza 3 del 19 giugno 2020 sui provvedimenti per combattere il coronavirus (COVID-19) (Ordinanza 3 COVID-19)"
 lang: "it"
-version: "2020-11-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201103-it-pdf-a.pdf"
+version: "2020-12-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201221/it/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201221-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,14 @@ sui provvedimenti per combattere il coronavirus
 818.101.24
 
 (Ordinanza 3 COVID-19)
-del 19 giugno 2020 (Stato 3 novembre 2020)
+del 19 giugno 2020 (Stato 21 dicembre 2020)
 
 Il Consiglio federale svizzero,
-visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201,2
+visti gli articoli 3 e 8 della legge COVID-19 del 25 settembre 20201;
+visto l’articolo 63 capoverso 3 della legge del 15 dicembre 20002
+sugli agenti terapeutici;
+visto l’articolo 41 capoverso 1 della legge del 28 settembre 20123
+sulle epidemie (LEp),4
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -42,6 +46,23 @@ Competenza dei Cantoni
 Per quanto la presente ordinanza non disponga altrimenti, i Cantoni mantengono le
 loro competenze.
 
+RU 2020 2195
+1
+RS 818.102
+2
+RS 812.21
+3
+RS 818.101
+4
+Nuovo testo giusta il n. I dell’O del 21 dic. 2020, in vigore dalle ore 13.00 del
+21 dic. 2020 (RU 2020 6395).
+
+1
+
+818.101.24
+
+Lotta contro le malattie
+
 Capitolo 2: Mantenimento delle capacità nell’assistenza sanitaria
 Sezione 1: Principio
 Art. 3
@@ -54,19 +75,7 @@ a.
 provvedimenti che limitino l’entrata in Svizzera di persone provenienti da
 Paesi o regioni a rischio, nonché l’importazione e l’esportazione di merci;
 
-RU 2020 2195
-1
-RS 818.102
-2
-Nuovo testo giusta il n. I 6 dell’O del 7 ott. 2020 sul rimando delle ordinanze COVID-19
-alla legge COVID-19, in vigore dall’8 ott. 2020 (RU 2020 3971).
-
-1
-
-818.101.24
 b.
-
-Lotta contro le malattie
 
 provvedimenti per garantire l’approvvigionamento di materiale medico importante.
 
@@ -80,18 +89,52 @@ Dipartimento federale dell’interno (DFI) e il Dipartimento federale degli affa
 
 Sezione 2:
 Limitazioni del traffico di confine e dell’ammissione di stranieri
-Art. 43
+Art. 45
 
 Passaggio della frontiera e controlli
 
-1 Agli stranieri provenienti da un Paese o da una regione a rischio, che intendono
+1 È rifiutata l’entrata per un soggiorno esente da permesso di tre mesi al massimo
 
-entrare in Svizzera e non rientrano nel campo d’applicazione dell’Accordo del
-21 giugno 19994 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (ALC) o
-della Convenzione del 4 gennaio 19605 istitutiva dell’Associazione europea di libero
-scambio (Accordo AELS), è rifiutata l’entrata per un soggiorno esente da permesso
-di tre mesi al massimo senza attività lucrativa (art. 10 della legge del 16 dicembre
-20056 sugli stranieri e la loro integrazione; LStrI).
+senza attività lucrativa (art. 10 della legge federale del 16 dicembre 20056 sugli
+stranieri e la loro integrazione, LStrI):
+
+5
+
+6
+7
+8
+9
+
+2
+
+a.
+
+agli stranieri provenienti da un Paese o da una regione a rischio, che intendono entrare in Svizzera e non rientrano nel campo d’applicazione
+dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera, da una
+parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone (ALC) o della Convenzione del 4 gennaio 19608
+istitutiva dell’Associazione europea di libero scambio (Accordo AELS);
+
+b.
+
+agli stranieri provenienti dal Sudafrica che vogliono entrare in Svizzera;
+
+c.
+
+agli stranieri provenienti dal Regno Unito che vogliono entrare in Svizzera.9
+Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
+6 lug. 2020 (RU 2020 2611).
+RS 142.20
+RS 0.142.112.681
+RS 0.632.31
+Nuovo testo giusta il n. I dell’O del 21 dic. 2020, in vigore dalle ore 13.00 del
+21 dic. 2020 (RU 2020 6395).
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 2 Sono escluse dal presente divieto d’entrata le persone che rendono verosimile di
 
 trovarsi in una situazione di assoluta necessità. La Segreteria di Stato della migrazione (SEM) emana le necessarie istruzioni.
@@ -103,28 +146,8 @@ essere impugnata entro 30 giorni dalla notificazione. Il ricorso non ha effetto 
 
 violazione delle disposizioni in materia d’entrata può inoltre essere pronunciato un
 divieto d’entrata.
-
-3
-
-4
-5
-6
-
-2
-
-Nuovo testo giusta il n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
-dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal 6 lug.
-2020 (RU 2020 2611).
-RS 0.142.112.681
-RS 0.632.31
-RS 142.20
-
-Ordinanza 3 COVID-19
-
-818.101.24
-
-Art. 5 a 77
-Art. 88
+Art. 5 a 710
+Art. 811
 Art. 9
 
 Disposizioni sul traffico transfrontaliero delle persone e delle merci
@@ -141,36 +164,23 @@ regioni a rischio o vietare del tutto il traffico in Svizzera di persone in prov
 da Paesi o regioni a rischio.
 3 Le restrizioni del traffico transfrontaliero delle persone sono elencate nell’allegato 3.
 
-Art. 109
+Art. 1012
 
 Rilascio di visti
 
 Agli stranieri provenienti da un Paese o da una regione a rischio che intendono
-entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC10 o
-dell’accordo AELS11 è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte
+entrare in Svizzera e non rientrano nel campo d’applicazione dell’ALC13 o
+dell’accordo AELS14 è rifiutata la concessione di un visto Schengen per un soggiorno esente da permesso di tre mesi al massimo senza attività lucrativa. Sono fatte
 salve le domande delle persone di cui all’articolo 4 capoverso 2.
-Art. 10a12
-
-Estensione dei termini
-
-1 Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossi-
-
-bilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI13 possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
-2 Il compimento dell’atto omesso reintegra la situazione che sarebbe risultata dal
-
-compimento tempestivo dell’atto.
-
-7
-
-8
-
-9
 
 10
+
 11
+
 12
 
 13
+14
 
 Abrogati dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
 dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), con effetto dal
@@ -183,17 +193,22 @@ dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vig
 2020 (RU 2020 2611).
 RS 0.142.112.681
 RS 0.632.31
-Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
-dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
-6 lug. 2020 (RU 2020 2611).
-RS 142.20
 
 3
 
 818.101.24
+Art. 10a15
 
 Lotta contro le malattie
 
+Estensione dei termini
+
+1 Gli stranieri che a causa di provvedimenti legati al coronavirus sono stati impossi-
+
+bilitati ad agire tempestivamente secondo gli articoli 47 o 61 LStrI16 possono compiere l’atto omesso fino alla scadenza della durata di validità della presente ordinanza.
+2 Il compimento dell’atto omesso reintegra la situazione che sarebbe risultata dal
+
+compimento tempestivo dell’atto.
 3 Se i termini per il rinnovo dei dati biometrici di cui all’articolo 59b o 102a LStrI
 
 per la concessione o la proroga di un permesso non hanno potuto essere rispettati a
@@ -208,15 +223,13 @@ Definizione
 1 Sono considerati materiale medico importante i medicamenti, i dispositivi medici e
 
 i dispositivi di protezione importanti e urgentemente necessari per prevenire e combattere il coronavirus elencati nell’allegato 4.
-2 L’Ufficio
+2 Il Dipartimento federale dell’interno (DFI) è responsabile dell’elenco e, sentito il
+Gruppo di lavoro interdipartimentale materiale medico di cui all’articolo 12 e il
+Laboratorio Spiez, lo aggiorna costantemente.17
+3 L’Ufficio federale della sanità pubblica (UFSP) definisce il fabbisogno e l’impiego
 
-federale della sanità pubblica (UFSP) è responsabile dell’elenco e,
-sentito il Gruppo di lavoro interdipartimentale materiale medico di cui all’articolo 12
-e il Laboratorio Spiez, lo aggiorna costantemente.
-
-3 Definisce il fabbisogno e l’impiego del materiale da acquistare. Sulla base di
-
-queste prescrizioni, l’UFSP stabilisce le quantità necessarie di volta in volta coinvolgendo:
+del materiale da acquistare. Sulla base di queste prescrizioni, stabilisce le quantità
+necessarie di volta in volta coinvolgendo:18
 a.
 
 il Gruppo di lavoro interdipartimentale materiale medico: per i principi attivi
@@ -236,9 +249,30 @@ Gruppo di lavoro interdipartimentale materiale medico
 tanti di almeno le seguenti unità amministrative:
 a.
 
+15
+
+16
+17
+18
+
+4
+
 UFSP;
 
+Introdotto dal n. I dell’O del 24 giu. 2020 (Allentamenti nei settori delle frontiere,
+dell’entrata e dell’ammissione al soggiorno e al mercato del lavoro), in vigore dal
+6 lug. 2020 (RU 2020 2611).
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+
+Ordinanza 3 COVID-19
+
 b.
+
+818.101.24
 
 settore Agenti terapeutici dell’organizzazione dell’approvvigionamento economico del Paese;
 
@@ -271,12 +305,6 @@ Obbligo di notifica
 1 I Cantoni sono tenuti a notificare su richiesta al SSC le scorte attuali di materiale
 
 medico importante delle loro strutture sanitarie.
-4
-
-Ordinanza 3 COVID-19
-
-818.101.24
-
 2 I laboratori, nonché i fabbricanti e i distributori di dispositivi medico-diagnostici in
 
 vitro («test COVID-19») sono tenuti a notificare regolarmente al Laboratorio Spiez
@@ -305,11 +333,20 @@ importante.
 5 Nell’acquisto di materiale medico importante, la Farmacia dell’esercito può assu-
 
 mere rischi calcolabili e derogare alle istruzioni vigenti e alla legge federale del 7
-ottobre 200514 sulle finanze della Confederazione per quanto riguarda i rischi,
+ottobre 200519 sulle finanze della Confederazione per quanto riguarda i rischi,
 concedendo per esempio acconti senza garanzie o copertura dei rischi valutari.
 6 La Farmacia dell’esercito gestisce, su incarico del Gruppo di lavoro interdipartimentale materiale medico, il materiale medico importante acquistato.
 
+19
+
+RS 611.0
+
+5
+
+818.101.24
 Art. 15
+
+Lotta contro le malattie
 
 Attribuzione di materiale medico importante
 
@@ -332,17 +369,6 @@ Fornitura e distribuzione di materiale medico importante
 1 La Confederazione o terzi da essa incaricati provvedono a fornire ai servizi di
 
 consegna centrali dei Cantoni il materiale medico importante acquistato secondo
-
-14
-
-RS 611.0
-
-5
-
-818.101.24
-
-Lotta contro le malattie
-
 l’articolo 14. In casi eccezionali, la Confederazione può, d’intesa con i Cantoni,
 fornire il materiale direttamente alle strutture e alle organizzazioni aventi diritto.
 2 Per il materiale che non è fornito direttamente ai beneficiari, i Cantoni designano
@@ -382,7 +408,13 @@ Confisca
 1 Se l’approvvigionamento di materiale medico importante non può essere garantito,
 
 il DFI può, su proposta del Gruppo di lavoro interdipartimentale materiale medico,
-obbligare singoli Cantoni o strutture sanitarie pubbliche che dispongono di sufficienti scorte di medicamenti secondo l’allegato 4 numero 1 a fornire ad altri Cantoni o
+obbligare singoli Cantoni o strutture sanitarie pubbliche che dispongono di sufficien6
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
+ti scorte di medicamenti secondo l’allegato 4 numero 1 a fornire ad altri Cantoni o
 ad altre strutture sanitarie una parte delle loro scorte. Le spese per la fornitura e il
 materiale sono fatturate, al prezzo d’acquisto, dai Cantoni o dalle strutture sanitarie
 direttamente ai beneficiari.
@@ -399,13 +431,6 @@ Fabbricazione
 
 altrimenti, il Consiglio federale può, su proposta del Gruppo di lavoro interdipartimentale materiale medico, obbligare i fabbricanti a produrre materiale medico
 importante, a priorizzare la produzione di questo materiale o ad aumentarla.
-
-6
-
-Ordinanza 3 COVID-19
-
-818.101.24
-
 2 La Confederazione può erogare contributi per le produzioni secondo il capoverso 1, se il fabbricante subisce uno svantaggio finanziario a causa del cambiamento di
 produzione o dell’annullamento di mandati privati.
 
@@ -428,16 +453,25 @@ per prevenire e combattere il coronavirus, possono essere attuate immediatamente
 dopo che è stata presentata una corrispondente domanda. Sulla base di un’analisi dei
 rischi e dei benefici Swissmedic può, per queste modifiche, autorizzare deroghe alle
 vigenti disposizioni del diritto in materia di agenti terapeutici.
-3 L’UFSP aggiorna costantemente l’elenco di cui all’allegato 5 dopo consultazione
-
-di Swissmedic.
+3 Il DFI aggiorna costantemente l’elenco di cui all’allegato 5.20
 4 Sulla base di un’analisi dei rischi e dei benefici Swissmedic può, per i medicamenti
 
 impiegati in Svizzera per prevenire e combattere il coronavirus, autorizzare deroghe
 al processo di fabbricazione approvato nel quadro del rilascio dell’omologazione.
 Fissa i criteri in base ai quali il responsabile tecnico può emanare la decisione di
 liberazione sul mercato anticipata dei medicamenti impiegati in Svizzera per prevenire e combattere il coronavirus.
+
+20
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+
+7
+
+818.101.24
 Art. 22
+
+Lotta contro le malattie
 
 Deroghe alle disposizioni sull’importazione di medicamenti
 
@@ -456,20 +490,23 @@ per un periodo limitato, l’immissione in commercio di un medicamento per suppl
 a una temporanea indisponibilità di un medicamento identico omologato in Svizzera,
 a condizione che in Svizzera non sia disponibile e omologato nessun medicamento
 sostanzialmente equivalente.
+4 Dopo la presentazione di una domanda di omologazione per un vaccino contro il
 
-7
-
-818.101.24
+COVID-19 e di una domanda per il rilascio di un’autorizzazione d’esercizio secondo
+l’articolo 10 capoverso 1 lettera b della legge del 15 dicembre 2000 sugli agenti
+terapeutici, il richiedente può incaricare un’azienda titolare di un’autorizzazione di
+commercio all’ingrosso o d’importazione di importare il vaccino contro il COVID19 prima ancora che sia stato omologato e di stoccarlo sino alla sua omologazione.
+L’azienda incaricata deve rispettare le norme internazionali della Buona prassi di
+distribuzione conformemente all’allegato 4 dell’ordinanza del 14 novembre 201821
+sull’autorizzazione dei medicamenti.22
 Art. 23
-
-Lotta contro le malattie
 
 Deroghe per i dispositivi medici
 
 1 Swissmedic può, su richiesta, autorizzare l’immissione in commercio e la messa in
 
 esercizio di dispositivi medici non sottoposti a una procedura di valutazione della
-conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200115 relativa ai
+conformità secondo l’articolo 10 dell’ordinanza del 17 ottobre 200123 relativa ai
 dispositivi medici (ODmed) se il loro impiego per prevenire e combattere il coronavirus in Svizzera è nell’interesse della salute pubblica oppure della sicurezza o della
 salute dei pazienti e se, tenendo conto dello scopo a cui sono destinati, ne sono
 dimostrati in misura sufficiente l’adempimento delle esigenze fondamentali, nonché
@@ -481,6 +518,22 @@ combattere il coronavirus in Svizzera.
 3 L’autorizzazione è concessa a chi immette in commercio i dispositivi medici in
 Svizzera oppure all’istituzione o alla struttura sanitaria richiedente. L’autorizzazione
 può essere concessa a tempo determinato e subordinata a oneri o condizioni.
+
+21
+22
+23
+
+8
+
+RS 812.212.1
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+RS 812.213
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 4 Le mascherine facciali che non sono state sottoposte a una procedura di valutazio-
 
 ne della conformità secondo l’articolo 10 ODmed possono essere immesse in commercio senza autorizzazione secondo il capoverso 1 se:
@@ -498,72 +551,179 @@ essere usate negli ospedali o negli studi medici per il contatto diretto con i p
 6 Restano in vigore gli obblighi di sorveglianza sui dispositivi secondo l’ODmed, in
 
 particolare gli obblighi di raccolta e di notifica degli eventi gravi.
-Art. 2416
+Art. 2424
 
-Analisi immunologiche degli antigeni SARS-CoV-2 mediante test
-rapidi
+Strutture autorizzate a eseguire test rapidi non automatizzati
+per il rilevamento diretto del SARS-CoV-2 sul singolo paziente
 
-1 Le analisi immunologiche degli antigeni SARS-CoV-2 mediante test rapidi posso-
+1 I test rapidi non automatizzati per il rilevamento diretto del SARS-CoV-2 sul
+singolo paziente (test rapidi SARS-CoV-2) possono essere eseguiti unicamente nelle
+seguenti strutture:
 
-no essere eseguite unicamente nelle seguenti strutture:
 a.
 
 laboratori autorizzati secondo l’articolo 16 della legge del 28 settembre
-201217 sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
+201225 sulle epidemie (LEp) e centri di prelievo di campioni da essi gestiti;
 
 b.
 
-studi medici, farmacie e ospedali nonché centri di test gestiti dal Cantone o
+studi medici, farmacie e ospedali, nonché centri di test gestiti dal Cantone o
 su suo incarico.
 
-2 I test possono essere eseguiti solo su persone che soddisfano i criteri di sospetto, di
+2 I test rapidi SARS-CoV-2 possono essere eseguiti anche al di fuori delle strutture
 
-prelievo di campioni e di dichiarazione dell’UFSP del 28 ottobre 202018.
-15
-16
-17
-18
+di cui al capoverso 1, a condizione che un dirigente di laboratorio, un medico o un
+farmacista si assuma la responsabilità del rispetto dei requisiti di cui agli articoli 24–
+24b.
+3 I test rapidi SARS-CoV-2 basati su procedure di rilevamento di biologia moleco-
 
-8
+lare possono essere eseguiti soltanto:
+a.
 
-RS 812.213
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2),
-in vigore dal 2 nov. 2020 (RU 2020 4495).
+nelle strutture di cui al capoverso 1 lettera a;
+
+b.
+
+al di fuori di queste strutture, a condizione che il dirigente di laboratorio di
+tale struttura si assuma la responsabilità dell’esecuzione dei test.
+
+4 Le strutture di cui al capoverso 1 lettera b possono eseguire i test rapidi SARS-
+
+CoV-2 senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi
+se soddisfano i requisiti seguenti:
+
+24
+25
+
+a.
+
+sono previsti e rispettati provvedimenti di sicurezza e piani di protezione
+adeguati per la protezione delle persone, degli animali, dell’ambiente e della
+diversità biologica;
+
+b.
+
+i test sono eseguiti soltanto da personale appositamente formato e secondo le
+istruzioni del produttore del test;
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
 RS 818.101
+
+9
+
+818.101.24
+
+Lotta contro le malattie
+
+c.
+
+i risultati dei test sono interpretati sotto la sorveglianza di persone con le conoscenze tecniche specifiche necessarie; a tal fine è anche possibile rivolgersi a specialisti esterni;
+
+d.
+
+le strutture tengono una documentazione che dimostri la tracciabilità e la
+qualità dei sistemi di test impiegati. La documentazione deve essere conservata;
+
+e.
+
+le strutture sono autorizzate dal Cantone a eseguire i test.
+
+5 Sono considerati test rapidi SARS-CoV-2 i metodi che permettono di rilevare
+
+direttamente la presenza degli antigeni o dell’acido ribonucleico del SARS-CoV-2. I
+test non sono automatizzati e richiedono uno strumentario minimo; è automatizzata
+tutt’al più la lettura dei risultati.
+Art. 24a26
+
+Test rapidi SARS-CoV-2 da impiegare nelle strutture di cui
+all’articolo 24 capoverso 1 lettera b
+
+1 Nelle strutture di cui all’articolo 24 capoverso 1 lettera b sono impiegati soltanto
+
+sistemi di test per i quali una validazione indipendente effettuata da un laboratorio
+autorizzato secondo l’articolo 16 LEp27 ha dimostrato che l’affidabilità e la prestazione soddisfano i criteri minimi secondo l’allegato 5a.
+2 Al posto dei sistemi di test di cui al capoverso 1, in casi specifici possono essere
+
+impiegati anche sistemi di test che sono stati validati da un laboratorio europeo
+riconosciuto oppure da una struttura europea riconosciuta, a condizione che l’UFSP,
+con il coinvolgimento della Società svizzera di microbiologia (SSM) o del Centro
+nazionale di riferimento per le infezioni virali emergenti (CRIVE), riconosca queste
+validazioni.
+3 I sistemi di test di cui ai capoversi 1 e 2 possono essere impiegati soltanto se ciò
+
+non mette in pericolo l’approvvigionamento sufficiente di materiale per i test dei
+laboratori di cui all’articolo 24 capoverso 1 lettera a.
+4 Il DFI può adeguare l’allegato 5a all’evoluzione tecnico-scientifica.
+
+Art. 24b28
+
+Persone sulle quali possono essere eseguiti i test rapidi SARS-CoV-2
+
+1 I test rapidi SARS-CoV-2 possono essere eseguiti soltanto su persone che soddi-
+
+sfano i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
+18 dicembre 202029.
+
+26
+27
+28
+29
+
+10
+
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+RS 818.101
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
 Consultabili su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
-obbligatoria > Formulari per la dichiarazione.
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
 
 Ordinanza 3 COVID-19
 
 818.101.24
 
-3 Le strutture di cui al capoverso 1 lettera b possono eseguire i test senza l’autorizzazione di cui all’articolo 16 LEp e al di fuori di sistemi chiusi se soddisfano le
-seguenti condizioni:
+2 Possono essere eseguiti nelle strutture di cui all’articolo 24 capoverso 1 oppure al
 
+di fuori di esse, nel rispetto dell’articolo 24 capoverso 2, anche su persone che non
+soddisfano i criteri di cui al capoverso 1 se:
 a.
 
-devono essere previsti e rispettati provvedimenti di sicurezza e piani di protezione adeguati per la protezione dell’uomo, degli animali, dell’ambiente e
-della diversità biologica;
+sono soddisfatti i requisiti di cui agli articoli 24 capoverso 4 e 24a;
 
 b.
 
-possono essere impiegati solo sistemi di test la cui affidabilità e prestazione
-soddisfano standard riconosciuti a livello internazionale;
+la struttura o la persona che esegue i test rapidi SARS-CoV-2:
+1. prevede la possibilità di un prelievo di campioni per le analisi di biologia molecolare per il SARS-CoV-2 quale metodo diagnostico di conferma,
+2. informa il servizio cantonale competente in materia di tracciamento dei
+contatti se questo metodo diagnostico non è previsto.
 
-c.
+3 L’UFSP pubblica informazioni sull’impiego dei test rapidi SARS-CoV-2 su perso-
 
-i test possono essere eseguiti solo da personale appositamente formato e secondo le istruzioni del produttore del test. L’interpretazione dei risultati deve
-avvenire sotto la sorveglianza di persone con le conoscenze tecniche specifiche necessarie; a tal fine è anche possibile rivolgersi a specialisti esterni;
+ne che non soddisfano i criteri di cui al capoverso 1.
+Art. 24c30
 
-d.
+Elenco dei test rapidi SARS-CoV-2
 
-le strutture devono tenere una documentazione che dimostri la tracciabilità e
-la qualità dei sistemi di test impiegati. La documentazione deve essere conservata.
+1 L’UFSP pubblica un elenco dei test rapidi SARS-CoV-2 che possono essere im-
 
-4 I Cantoni sono competenti per i controlli del rispetto e l’applicazione delle presenti
+piegati.
+2 Pubblica l’elenco sul proprio sito Internet e lo tiene aggiornato.
 
-disposizioni nelle strutture di cui al capoverso 1 lettera b.
+Art. 24d31
+
+Competenza dei Cantoni nell’esecuzione dei test rapidi
+SARS-CoV-2
+
+I Cantoni sono competenti per i controlli del rispetto e l’applicazione dei requisiti
+secondo gli articoli 24–24b nelle strutture di cui all’articolo 24 capoverso 1 lettera b.
+Art. 24e32
+
+Comunicazione di dati
+
+Swissmedic può comunicare alle unità amministrative di cui all’articolo 12 capoverso 1 dati su materiale medico importante, nella misura in cui ciò sia necessario per
+l’esecuzione della presente ordinanza. Questi dati non possono contenere dati personali degni di particolare protezione.
 
 Capitolo 3: Assistenza sanitaria
 Art. 25
@@ -573,6 +733,24 @@ Ospedali e cliniche
 1 I Cantoni assicurano che nel settore stazionario degli ospedali e delle cliniche siano
 
 disponibili capacità sufficienti (segnatamente posti letto e personale specializzato)
+
+30
+31
+32
+
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+
+11
+
+818.101.24
+
+Lotta contro le malattie
+
 per i pazienti affetti da COVID-19 e per altri esami e trattamenti urgenti dal punto di
 vista medico, in particolare nei reparti di cure intense e di medicina interna generale.
 2 Possono a tal fine obbligare gli ospedali e le cliniche a:
@@ -590,48 +768,63 @@ limitare o sospendere gli esami e i trattamenti medici non urgenti.
 
 stazionario sia garantito l’approvvigionamento di medicamenti per i pazienti affetti
 da COVID-19 e per altri esami e trattamenti urgenti dal punto di vista medico.
-Art. 2619
+Art. 2633
 
 Assunzione delle spese per le analisi per il SARS-CoV-2
 
 1 La Confederazione assume le spese per le analisi di biologia molecolare per il
 
-SARS-CoV-2, le analisi immunologiche degli antigeni SARS-CoV-2 e le analisi
-immunologiche per gli anticorpi contro il SARS-CoV-2 eseguite in regime ambulatoriale su persone che soddisfano i criteri di sospetto, di prelievo di campioni e di
-19
-
-Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2),
-in vigore dal 2 nov. 2020 (RU 2020 4495).
-
-9
-
-818.101.24
-
-Lotta contro le malattie
-
-dichiarazione dell’UFSP del 28 ottobre 202020. Le prestazioni di cui sono assunte le
-spese e gli importi massimi per prestazione sono fissati nell’allegato 6. Il DFI può
-adeguare gli importi massimi all’evoluzione dei costi effettivi.
+SARS-CoV-2, le analisi per gli anticorpi contro il SARS-CoV-2 e le analisi immunologiche degli antigeni SARS-CoV-2, nonché per i test rapidi SARS-CoV-2 (analisi per il SARS-CoV-2) eseguiti in regime ambulatoriale su persone che soddisfano i
+criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del 18
+dicembre 202034. Le prestazioni di cui sono assunte le spese e gli importi massimi
+per prestazione sono fissati nell’allegato 6. Il DFI può adeguare gli importi massimi
+all’evoluzione dei costi effettivi.35
 2 La Confederazione assume le spese soltanto se le prestazioni secondo l’allegato 6
 
 sono fornite dai seguenti fornitori di prestazioni:
 a.
 
 i seguenti fornitori di prestazioni secondo la legge federale del 18 marzo
-199421 sull’assicurazione malattie (LAMal):
+199436 sull’assicurazione malattie (LAMal):
 1. medici,
 2. farmacisti,
 3. ospedali,
-4. laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 199522 sull’assicurazione malattie (OAMal) e laboratori d’ospedale
-di cui all’articolo 54 capoverso 2 OAMal, che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp23;
+4. laboratori di cui all’articolo 54 capoverso 3 dell’ordinanza del 27 giugno 199537 sull’assicurazione malattie (OAMal) e laboratori d’ospedale
+di cui all’articolo 54 capoverso 2 OAMal, che dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1 LEp38;
 
 b.
 
 centri di test gestiti dal Cantone o su suo incarico.
 
-3 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201424 sulla
+3 Le casse malati secondo l’articolo 2 della legge del 26 settembre 201439 sulla
 
 vigilanza sull’assicurazione malattie e l’assicurazione militare sono debitrici nei
+33
+34
+
+35
+36
+37
+38
+39
+
+12
+
+Nuovo testo giusta il n. I dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2),
+in vigore dal 2 nov. 2020 (RU 2020 4495).
+Consultabili su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+RS 832.10
+RS 832.102
+RS 818.101
+RS 832.12
+
+Ordinanza 3 COVID-19
+
+818.101.24
+
 confronti dei fornitori di prestazioni secondo il capoverso 2 della rimunerazione
 della prestazione secondo il sistema del terzo pagante ai sensi dell’articolo 42 capoverso 2 LAMal.
 4 Per le prestazioni secondo l’allegato 6 non è dovuta nessuna partecipazione ai costi
@@ -640,62 +833,72 @@ secondo l’articolo 64 LAMal.
 
 il capoverso 2 non possono fatturare ulteriori spese alle persone sottoposte al test.
 Devono inoltre far usufruire il debitore della rimunerazione di sconti diretti o indiretti sugli importi secondo l’allegato 6 numeri 1–3.
-Art. 26a25
+6 Le spese per le analisi per il SARS-CoV-2 eseguite su persone che non soddisfano
+
+i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP del
+18 dicembre 2020 non sono assunte dalla Confederazione.40
+Art. 26a41
 
 Procedura per l’assunzione delle spese per le analisi per il SARSCoV-2
 
 1 I fornitori di prestazioni secondo l’articolo 26 capoverso 2 inviano all’assicuratore
 
-la fattura per le prestazioni secondo l’allegato 6. La fattura può comprendere soltanto queste prestazioni. L’invio avviene di preferenza per via elettronica.
-
-20
-
-21
-22
-23
-24
-25
-
-10
-
-Consultabile su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
-Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione
-obbligatoria > Formulari per la dichiarazione
-RS 832.10
-RS 832.102
-RS 818.101
-RS 832.12
-Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I
-dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in vigore dal 2 nov. 2020
-(RU 2020 4495).
-
-Ordinanza 3 COVID-19
-
-818.101.24
-
+la fattura per le prestazioni secondo l’allegato 6 al più tardi sei mesi dopo la fornitura delle prestazioni. La fattura può comprendere soltanto le prestazioni di cui
+all’allegato 6. L’invio avviene di preferenza per via elettronica.42
 2 I fornitori di prestazioni secondo l’articolo 26 capoverso 2 non possono fatturare
 
 le prestazioni secondo l’allegato 6 numero 1 applicando la posizione 3186.00
-dell’allegato 3 dell’ordinanza del 29 settembre 199526 sulle prestazioni.
+dell’allegato 3 dell’ordinanza del 29 settembre 199543 sulle prestazioni.
 3 È responsabile l’assicuratore di cui all’articolo 26 capoverso 3 presso il quale la
-persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal27.
+persona che si è sottoposta al test è assicurata. Per le persone che non sono assicurate in Svizzera è responsabile l’istituzione comune di cui all’articolo 18 LAMal44.
 4 Gli assicuratori controllano le fatture e verificano se le prestazioni secondo l’alle-
 
 gato 6 sono state conteggiate correttamente da un fornitore di prestazioni secondo
 l’articolo 26 capoverso 2. Nell’elaborazione dei dati osservano gli articoli 84–84b
 LAMal.
-5 Comunicano all’UFSP il numero di analisi che hanno rimunerato ai fornitori di
-prestazioni secondo l’articolo 26 capoverso 2 e l’importo rimunerato all’inizio di
-gennaio, aprile, luglio e ottobre. Annualmente, gli uffici esterni di revisione degli
-assicuratori e dell’istituzione comune controllano le dichiarazioni e fanno rapporto
-all’UFSP.
+5 All’inizio di gennaio, aprile, luglio e ottobre comunicano all’UFSP il numero di
+
+analisi che hanno rimunerato ai fornitori di prestazioni secondo l’articolo 26 capoverso 2 e l’importo rimunerato. Annualmente, gli uffici esterni di revisione degli
+assicuratori e dell’istituzione comune esaminano le dichiarazioni, lo svolgimento di
+opportuni controlli ai sensi del capoverso 4 e fanno rapporto all’UFSP. L’UFSP può
+
+40
+41
+
+42
+43
+44
+
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+Introdotto dal n. I dell’O del 24 giu. 2020 (RU 2020 2549). Nuovo testo giusta il n. I
+dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in vigore dal 2 nov. 2020
+(RU 2020 4495).
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+RS 832.112.31
+RS 832.10
+
+13
+
+818.101.24
+
+Lotta contro le malattie
+
+esigere dagli assicuratori e dall’istituzione comune informazioni supplementari sugli
+importi rimunerati per fornitore di prestazioni secondo l’articolo 26 capoverso 2.45
 6 La Confederazione rimborsa agli assicuratori le prestazioni da loro rimunerate a
 
 cadenza trimestrale.
-7 In caso di violazione dell’obbligo di dichiarazione di cui all’articolo 12 LEp28 da
+7 In caso di violazione dell’obbligo di dichiarazione di cui all’articolo 12 LEp46 da
 
 parte del fornitore di prestazioni, la Confederazione può esigere la restituzione della
 rimunerazione.
+8 La fattura relativa alle analisi per il SARS-CoV-2 eseguite su persone che non
+
+soddisfano i criteri di sospetto, di prelievo di campioni e di dichiarazione dell’UFSP
+del 18 dicembre 202047 deve recare la menzione «Analisi per il SARS-CoV-2 su
+persone che non soddisfano i criteri di prelievo di campioni».48
 
 Capitolo 4: Assemblee di società
 Art. 27
@@ -714,32 +917,42 @@ mediante un rappresentante indipendente designato dall’organizzatore.
 2 L’organizzatore decide durante il termine di cui all’articolo 29 capoverso 4. La
 
 disposizione deve essere comunicata per scritto o pubblicata in forma elettronica al
-più tardi quattro giorni prima della manifestazione.29
-
-26
-27
-28
-29
-
-RS 832.112.31
-RS 832.10
-RS 818.101
-Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
-14 set. 2020 (RU 2020 3695).
-
-11
-
-818.101.24
-
-Lotta contro le malattie
+più tardi quattro giorni prima della manifestazione.49
 
 Capitolo 5: Disposizioni finali
 Art. 28
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza 2 COVID-19 del 13 marzo 202030 è abrogata.
-Art. 28a31
+L’ordinanza 2 COVID-19 del 13 marzo 202050 è abrogata.
+
+45
+46
+47
+
+48
+49
+50
+
+14
+
+Nuovo testo giusta il n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal
+21 dic. 2020 (RU 2020 5801).
+RS 818.101
+Consultabili su www.ufsp.admin.ch > Malattie > Combattere le malattie infettive >
+Sistemi di dichiarazione per malattie infettive > Malattie infettive a dichiarazione obbligatoria > Formulari per la dichiarazione.
+Introdotto dal n. I dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore dal 21 dic.
+2020 (RU 2020 5801).
+Nuovo testo giusta il n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
+14 set. 2020 (RU 2020 3695).
+[RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
+1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
+
+Ordinanza 3 COVID-19
+
+Art. 28a51
+
+818.101.24
 
 Disposizione transitoria della modifica dell’11 settembre 2020
 
@@ -750,22 +963,17 @@ Art. 29
 Entrata in vigore e durata di validità
 
 1 La presente ordinanza entra in vigore il 22 giugno 2020 alle ore 00.00.
-2 Si applica fino al 13 settembre 2020.32
-3 ...33
+2 Si applica fino al 13 settembre 2020.52
+3 ...53
 4 La durata di validità della presente ordinanza è prorogata sino al 31 dicembre
 
-2021.34
+2021.54
 
-30
-31
-32
-33
-34
+51
+52
+53
+54
 
-12
-
-[RU 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 art. 14 n. 2]
 Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
 18 set. 2020 (RU 2020 3695).
 Nuovo testo giusta il n. II dell’O del 12 ago. 2020 (Obbligo della mascherina negli
@@ -775,17 +983,22 @@ grandi manifestazioni), con effetto dal 15 ago. 2020 (RU 2020 3547).
 Introdotto dal n. I dell’O dell’11 set. 2020 (Proroga; spese per i test), in vigore dal
 14 set. 2020 (RU 2020 3695).
 
-Ordinanza 3 COVID-19
+15
 
 818.101.24
-Allegato 135
+
+Lotta contro le malattie
+
+Allegato 155
 (art. 3 cpv. 2)
 
 Elenco dei Paesi e delle regioni a rischio
 Tutti gli Stati al di fuori dello spazio Schengen, tranne
 –
 
-35
+55
+
+16
 
 Andorra
 
@@ -856,37 +1069,49 @@ Uruguay
 Nuovo testo giusta il n. I dell’O del DFGP del 29 ott. 2020, in vigore dal 3 nov. 2020
 (RU 2020 4521).
 
-13
+Ordinanza 3 COVID-19
 
 818.101.24
+Allegato 256
 
-Lotta contro le malattie
-
-Allegato 236
-
-36
-
-14
+56
 
 Privo di oggetto a seguito dell’abrogazione dell’art. 8 (art. 6 n. 1 dell’O del 2 giu. 2020
 sui provvedimenti per combattere il coronavirus (COVID-19) nel settore del traffico
 internazionale viaggiatori; RU 2020 2737).
 
-Ordinanza 3 COVID-19
-
-818.101.24
-Allegato 3
-(art. 9 cpv. 3)
-
-Restrizioni del traffico transfrontaliero delle persone
-
-15
+17
 
 818.101.24
 
 Lotta contro le malattie
 
-Allegato 437
+Allegato 357
+(art. 9 cpv. 3)
+
+Restrizioni del traffico transfrontaliero delle persone
+Il traffico delle persone dai seguenti Stati in Svizzera è vietato:
+
+57
+
+18
+
+–
+
+Regno Unito
+
+–
+
+Sudafrica
+
+Nuovo testo giusta il n. II dell’O del 21 dic. 2020, in vigore dalle ore 13.00 del
+21 dic. 2020 (RU 2020 6395).
+
+818.101.24
+
+Ordinanza 3 COVID-19
+
+Allegato 458
 (art. 11 cpv. 1, 19 cpv. 1 e 21 cpv. 2)
 
 Elenco dei medicamenti, dei dispositivi medici e dei dispositivi
@@ -921,17 +1146,17 @@ i principi attivi elencati
 23. Desametasone
 24. Amoxicillina-acido clavulanico
 25. Piperacillina/Tazobactam
-37
-
-16
+58
 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 19 ott. 2020 (Elenco del materiale medico
 importante e elenco dei principi attivi per il trattamento del COVID-19), in vigore dal 19
 ott. 2020 (RU 2020 4129).
 
-Ordinanza 3 COVID-19
+19
 
 818.101.24
+
+Lotta contro le malattie
 
 26. Meropenem
 27. Imipenem/Cilastatina
@@ -956,7 +1181,7 @@ Ordinanza 3 COVID-19
 
 2.
 
-Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 200138
+Dispositivi medici ai sensi dell’ordinanza del 17 ottobre 200159
 relativa ai dispositivi medici
 
 1. Respiratori
@@ -969,22 +1194,22 @@ preanalitici e gli strumenti)
 7. Soluzioni per infusioni
 8. Set per i prelievi (tubi e tamponi)
 
-38
+59
+
+20
 
 RS 812.213
 
-17
-
-818.101.24
+Ordinanza 3 COVID-19
 
 3.
 3.1
 
-Lotta contro le malattie
+818.101.24
 
 Dispositivi di protezione individuale e altri dispositivi
 Dispositivi di protezione individuale ai sensi dell’ordinanza
-del 25 ottobre 201739 sui DPI
+del 25 ottobre 201760 sui DPI
 
 1. Mascherine di protezione delle vie respiratorie (FFP 2 e FFP3)
 2. Camici protettivi
@@ -1002,36 +1227,107 @@ Altri dispositivi
 4. Articoli d’igiene per la medicina intensiva (p. es. traverse assorbenti, pannolini
 per incontinenza, collettori rettali, articoli per l’igiene del cavo orofaringeo)
 
-39
-
-18
+60
 
 RS 930.115
 
-Ordinanza 3 COVID-19
+21
 
 818.101.24
-Allegato 540
+
+Lotta contro le malattie
+
+Allegato 561
 (art. 21 cpv. 1 e 3, 22 cpv. 1)
 
 Elenco dei principi attivi per il trattamento del COVID-19
 1. Remdesivir
 2. Tocilizumab
 
-40
+61
+
+22
 
 Nuovo testo giusta il n. I dell’O dell’UFSP del 19 ott. 2020 (Elenco del materiale medico
 importante e elenco dei principi attivi per il trattamento del COVID-19), in vigore dal 19
 ott. 2020 (RU 2020 4129).
 
-19
+Ordinanza 3 COVID-19
 
 818.101.24
+Allegato 5a62
+(art. 24a cpv. 1)
+
+Criteri minimi per determinare l’affidabilità e la prestazione
+dei test rapidi SARS-CoV-2
+1
+
+In generale
+
+1.1
+
+Tutti i test da sottoporre a validazione devono essere confrontati con una
+reazione a catena della polimerasi-trascrittasi inversa in tempo reale (Reverse Transcription-Polymerase Chain Reaction, RT-PCR) a partire da un tampone nasofaringeo.
+
+1.2
+
+Per l’impiego dei test rapidi SARS-CoV-2 è richiesta una validazione indipendente. Questi test sono validati sostanzialmente in base ai criteri clinici
+secondo il numero 2. Fanno eccezione i test rapidi degli antigeni SARSCoV-2 eseguiti a partire da un tampone nasofaringeo; per questi test è possibile una validazione tecnica secondo il numero 3.
+
+2
+
+Criteri di validazione clinica
+
+2.1
+
+La determinazione della sensibilità e della specificità nella validazione
+clinica deve basarsi su almeno 100 campioni positivi e 300 campioni negativi al SARS-CoV-2. I campioni utilizzati devono provenire da pazienti sintomatici secondo i criteri clinici stabiliti dall’UFSP e che sono stati testati
+entro 0–4 giorni dalla comparsa dei sintomi.
+
+2.2
+
+La sensibilità dei test rapidi deve attestarsi almeno all’85 % e la specificità
+almeno al 99 %.
+
+3
+
+Criteri di validazione tecnica per i test rapidi degli antigeni
+SARS-CoV-2 eseguiti a partire da un tampone nasofaringeo
+
+3.1
+
+La determinazione della sensibilità e della specificità nella validazione
+tecnica deve basarsi su almeno 100 campioni positivi e 300 campioni negativi al SARS-CoV-2, di cui almeno 50 devono avere una carica virale minima di 10e5 copie di virus/ml.
+
+3.2
+
+I test antigenici rapidi da sottoporre a validazione devono soddisfare i seguenti requisiti minimi di sensibilità in funzione del numero di copie del materiale di partenza:
+– per 10e7 copie/ml, 95 %
+– per 10e6 copie/ml, 90 %
+– per 10e5 copie/ml, 80 %
+
+62
+
+Introdotto dal n. III cpv. 1 dell’O del 18 dic. 2020 (Test rapidi SARS-CoV-2), in vigore
+dal 21 dic. 2020 (RU 2020 5801).
+
+23
+
+818.101.24
+3.3
+
+24
+
+La specificità deve attestarsi almeno al 99 %.
 
 Lotta contro le malattie
 
-Allegato 641
-(art. 26 e 26a)
+818.101.24
+
+Ordinanza 3 COVID-19
+
+Allegato 663
+(art. 26 cpv. 1 e 26a cpv. 1)
 
 Prestazioni assunte e importi massimi per le analisi
 per il SARS-CoV-2
@@ -1054,12 +1350,14 @@ Importo massimo
 
 Colloquio con il paziente e prelievo del campione, 25 fr.
 compreso il materiale di protezione, da parte del
-medico, in laboratorio, in ospedale, nell’officina di
-un farmacista o in un centro di test
-Invio del risultato del test da parte del medico, del 2,50 fr.
-laboratorio, dell’ospedale, del farmacista o del
-centro di test alla persona testata e alle autorità
-competenti secondo l’articolo 12 capoverso 1 LEp42
+fornitore di prestazioni secondo l’articolo 26 capoverso 2
+Invio del risultato del test da parte del fornitore di 2,50 fr.
+prestazioni secondo l’articolo 26 capoverso 2 alla
+persona testata e alle autorità competenti secondo
+l’articolo 12 capoverso 1 LEp64 e, in caso
+d’infezione accertata, richiesta del codice di attivazione generato dal sistema di tracciamento della
+prossimità per il coronavirus SARS-CoV-2
+(sistema TP)
 Colloquio medico-paziente dettagliato per stabilire 22,50 fr.
 l’indicazione da parte del medico, se del caso
 b.
@@ -1070,53 +1368,62 @@ Prestazione
 Importo massimo
 
 106 fr.
-Se eseguita da laboratori su incarico di un altro
-fornitore di prestazioni autorizzato, di cui:
+Se eseguita dai laboratori secondo l’articolo 54
+capoverso 3 OAMal65 su incarico di un altro fornitore di prestazioni secondo l’articolo 26 capoverso 2,
+di cui:
 per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
+secondo l’articolo 12 capoverso 2 LEp
 per il disbrigo dell’incarico, i costi generali
-e il materiale necessario per il prelievo del
-campione
+e il materiale necessario per il prelievo
+63
 
-41
-42
-
-20
+64
+65
 
 82 fr.
 24 fr.
 
-Introdotto dal n. II dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2), in
-vigore dal 2 nov. 2020 (RU 2020 4495).
+Introdotto dal n. II dell’O del 28 ott. 2020 (Test rapidi dell’antigene SARS-CoV-2)
+(RU 2020 4495). Nuovo testo giusta il n. III cpv. 2 dell’O del 18 dic. 2020 (Test rapidi
+SARS-CoV-2), in vigore dal 21 dic. 2020 (RU 2020 5801).
 RS 818.101
+RS 832.102
+
+25
 
 818.101.24
 
-Ordinanza 3 COVID-19
+Lotta contro le malattie
 
+Prestazione
+
+Importo massimo
+
+del campione
 87 fr.
-Se eseguita da laboratori per i propri bisogni,
-di cui:
+Se eseguita dai laboratori secondo l’articolo 54
+capoverso 3 OAMal senza incarico di un fornitore di
+prestazioni secondo l’articolo 26 capoverso 2, di cui:
 per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
+secondo l’articolo 12 capoverso 2 LEp
 per il disbrigo dell’incarico, i costi generali
-e il materiale necessario per il prelievo del
-campione
+e il materiale necessario per il prelievo
+del campione
+Se eseguita dai laboratori d’ospedale secondo
+87 fr.
+l’articolo 54 capoverso 2 OAMal per i bisogni
+dell’ospedale, di cui:
+per l’analisi e la dichiarazione alle autorità
+secondo l’articolo 12 capoverso 2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo
+del campione
 
 82 fr.
 5 fr.
 
-1.3
-
-Se a causa di un esaurimento temporaneo delle capacità di esecuzione con
-apparecchiature ad alte prestazioni l’analisi di biologia molecolare per il
-SARS-CoV-2 è eseguita mediante un metodo di biologia molecolare rapido,
-in aggiunta all’importo massimo di cui al numero 1.2 lettera b è concesso un
-supplemento di 22 franchi, a condizione che si tratti di un metodo con un
-tempo tecnico di analisi inferiore a 90 minuti e che le analisi siano eseguite
-singolarmente (non analisi multiple simultanee per lotto).
+82 fr.
+5 fr.
 
 2
 
@@ -1124,7 +1431,7 @@ Analisi per gli anticorpi contro il SARS-CoV-2
 
 2.1
 
-Per le analisi per gli anticorpi contro il SARS-CoV-2, la Confederazione
+Per le analisi per gli anticorpi contro il SARS-CoV-2 la Confederazione
 assume al massimo 99 franchi.
 
 2.2
@@ -1141,11 +1448,19 @@ l’indicazione da parte del medico
 22,50 fr.
 
 Prelievo del campione, compreso il materiale di prote- 25 fr.
-zione, da parte del medico, in laboratorio o in ospedale
+zione, da parte del fornitore di prestazioni secondo
+l’articolo 26 capoverso 2 lettera a numeri 1, 3 e 4
 Invio del risultato del test alla persona testata e alle
 2,50 fr.
 autorità competenti secondo l’articolo 12 capoverso 1
 LEp
+
+26
+
+818.101.24
+
+Ordinanza 3 COVID-19
+
 b.
 
 per l’analisi per gli anticorpi contro il SARS-CoV-2:
@@ -1153,45 +1468,27 @@ Prestazione
 
 Importo massimo
 
-49 fr.
-Se eseguita da laboratori su incarico di un altro
-fornitore di prestazioni autorizzato, di cui:
+Eseguita dai laboratori secondo l’articolo 54 capo- 49 fr.
+verso 3 OAMal su ordine del medico cantonale,
+di cui:
 per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
+secondo l’articolo 12 capoverso 2 LEp
 per il disbrigo dell’incarico, i costi generali
-e il materiale necessario per il prelievo del
-campione
+e il materiale necessario per il prelievo
+del campione
 
 25 fr.
 24 fr.
 
-21
-
-818.101.24
-
-Lotta contro le malattie
-
-30 fr.
-Se eseguita da laboratori d’ospedale per i bisogni
-dell’ospedale, di cui:
-per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
-per il disbrigo dell’incarico, i costi generali
-e il materiale necessario per il prelievo del
-campione
-
-25 fr.
-5 fr.
-
 3
 
 Analisi immunologiche degli antigeni SARS-CoV-2
+e test rapidi SARS-CoV-2
 
 3.1
 
-Per le analisi immunologiche degli antigeni SARS-CoV-2, la Confederazione assume al massimo 99 franchi.
+Per le analisi immunologiche degli antigeni SARS-CoV-2 e i test rapidi
+SARS-CoV-2 la Confederazione assume al massimo 99 franchi.
 
 3.2
 
@@ -1203,53 +1500,60 @@ Importo massimo
 
 Colloquio con il paziente e prelievo del campione, 25 fr.
 compreso il materiale di protezione, da parte del
-medico, in laboratorio, in ospedale, nell’officina di
-un farmacista o in un centro di test
-Invio del risultato del test da parte del medico, del
-laboratorio, dell’ospedale, del farmacista o del
-centro di test alla persona testata e alle autorità
-competenti secondo l’articolo 12 capoverso 1 LEp
-
-2,50 fr.
-
+fornitore di prestazioni secondo l’articolo 26 capoverso 2
+Invio del risultato del test da parte del fornitore di 2,50 fr.
+prestazioni secondo l’articolo 26 capoverso 2 alla
+persona testata e alle autorità competenti secondo
+l’articolo 12 capoverso 1 LEp e, in caso d’infezione
+accertata, richiesta del codice di attivazione generato
+dal sistema TP
 Colloquio medico-paziente dettagliato per stabilire 22,50 fr.
 l’indicazione da parte del medico, se del caso
+
+27
+
+818.101.24
+
+Lotta contro le malattie
+
 b.
 
-per l’analisi immunologica degli antigeni SARS-CoV-2:
+per l’analisi immunologica degli antigeni SARS-CoV-2 e il test rapido
+SARS-CoV-2:
 Prestazione
 
 Importo massimo
 
-Se eseguita da laboratori per i propri bisogni nonché 30 fr.
-nel laboratorio di uno studio medico, nell’officina di
-un farmacista o in un centro di test, di cui:
+30 fr.
+Se eseguiti dai laboratori secondo l’articolo 54
+capoverso 3 OAMal senza incarico di un fornitore di
+prestazioni secondo l’articolo 26 capoverso 2, di cui:
 per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
+secondo l’articolo 12 capoverso 2 LEp
 per il disbrigo dell’incarico
-
-22
+49 fr.
+Se eseguiti dai laboratori secondo l’articolo 54
+capoverso 3 OAMal su incarico di un fornitore di
+prestazioni secondo l’articolo 26 capoverso 2, di cui:
+per l’analisi e la dichiarazione alle autorità
+secondo l’articolo 12 capoverso 2 LEp
+per il disbrigo dell’incarico, i costi generali
+e il materiale necessario per il prelievo del
+campione
+Se eseguiti da un altro fornitore di prestazioni se30 fr.
+condo l’articolo 26 capoverso 2, di cui:
+per l’analisi e la dichiarazione alle autorità
+secondo l’articolo 12 capoverso 2 LEp
+per il disbrigo dell’incarico
 
 25 fr.
 5 fr.
 
-Ordinanza 3 COVID-19
-
-818.101.24
-
-49 fr.
-Se eseguita da laboratori su incarico di un altro
-fornitore di prestazioni autorizzato, di cui:
-per l’analisi e la dichiarazione alle autorità
-competenti secondo l’articolo 12 capoverso
-2 LEp
-per il disbrigo dell’incarico, i costi generali
-e il materiale necessario per il prelievo
-del campione
-
 25 fr.
 24 fr.
+
+25 fr.
+5 fr.
 
 4
 
@@ -1260,21 +1564,16 @@ lo stesso giorno
 
 Se su una persona sono eseguite lo stesso giorno un’analisi di biologia
 molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi per gli anticorpi contro il SARS-CoV-2 secondo il numero 2, la Confederazione assume una tantum l’importo per il prelievo del campione secondo i numeri
-1.2 lettera a e 2.2 lettera a nonché quello per il disbrigo dell’incarico, i costi
+1.2 lettera a e 2.2 lettera a, nonché quello per il disbrigo dell’incarico, i costi
 generali e il materiale necessario per il prelievo del campione secondo i numeri 1.2 lettera b e 2.2 lettera b.
 
 4.2
 
 Se su una persona sono eseguite lo stesso giorno un’analisi di biologia
-molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi degli antigeni SARS-CoV-2 secondo il numero 3, la Confederazione assume una tantum l’importo per il prelievo del campione secondo i numeri 1.2 lettera a e
-3.2 lettera a nonché quello per il disbrigo dell’incarico, i costi generali e il
-materiale necessario per il prelievo del campione o solo per il disbrigo
-dell’incarico secondo i numeri 1.2 lettera b e 3.2 lettera b.
+molecolare per il SARS-CoV-2 secondo il numero 1 e un’analisi immunologica degli antigeni SARS-CoV-2 o un test rapido SARS-CoV-2 secondo il
+numero 3, la Confederazione assume una tantum l’importo per il prelievo
+del campione secondo i numeri 1.2 lettera a e 3.2 lettera a, nonché quello per
+il disbrigo dell’incarico, i costi generali e il materiale necessario per il prelievo del campione o soltanto per il disbrigo dell’incarico secondo i numeri
+1.2 lettera b e 3.2 lettera b.
 
-23
-
-818.101.24
-
-24
-
-Lotta contro le malattie
+28
