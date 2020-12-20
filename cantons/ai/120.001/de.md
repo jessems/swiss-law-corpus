@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "120.001"
 title: "Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona-Pandemie"
 lang: "de"
-version: "2020-10-23"
-source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1858/show_as_json"
+version: "2020-12-21"
+source: "https://ai.clex.ch/api/de/texts_of_law/120.001/versions/1914/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32441"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend die Massnahmen zur Bekämpfung der Corona
 
 (StKB COVID-19)
 
-vom 14.04.2020 (Stand 23.10.2020)
+vom 14.04.2020 (Stand 21.12.2020)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -43,6 +43,30 @@ beschliesst:
 
 <sup>3</sup> Gesetzlich oder reglementarisch vorgesehene Auflagen können elektronisch vorgenommen werden. Ist eine unmittelbare Einsicht aus sachlichen Gründen notwendig, ist diese unter Einhaltung der Hygiene- und Abstandsvorschriften des Bundes zu gewähren.
 
+###### Art. 5a \* Behörden
+
+<sup>1</sup> Beschlüsse der Standeskommission, der Bezirks-, Schul- und Kirchenräte, der Baukommission Inneres Land AI und der Feuerschaukommission können nicht nur an Sitzungen, sondern auch mittels Telefon- und Videokonferenzen sowie mit Mailaustausch gefasst werden.
+
+<sup>2</sup> Die für Beschlüsse dieser Behörden bestehenden gesetzlichen oder reglementarischen Mindestbeteiligungsanforderungen gelten bei dringlichen und unaufschiebbaren Geschäften nicht.
+
+<sup>3</sup> Ist in einem solchen Geschäft ein Behördenentscheid nicht rechtzeitig möglich, entscheidet die Vorsitzende oder der Vorsitzende der Behörde und im Verhinderungsfall deren Stellvertretungen.
+
+###### Art. 5b \* Schutzkonzepte und Bewilligungen gemäss COVID-19-Verordnung besondere Lage
+
+<sup>1</sup> Für die Prüfung von Schutzkonzepten im Wirkungsbereich des Arbeitsinspektorats ist das Arbeitsinspektorat zuständig, ansonsten das Gesundheits- und Sozialdepartement.
+
+<sup>2</sup> Für die Kontrolle von Schutzkonzepten ist das Arbeitsinspektorat zuständig.
+
+<sup>3</sup> Bewilligungen für das Betreiben eines Skigebiets stellt das Bau- und Umweltdepartement aus. Es ist gebunden an den Entscheid der Standeskommission über die für eine Bewilligung vorausgesetzten Kapazitäten, über die epidemiologische Lage und über die Abstimmung mit den Nachbarkantonen.
+
+<sup>4</sup> Über Erleichterungen von Bundesmassnahmen entscheidet die Standeskommission.
+
+###### Art. 5c \* Pflichten bei positivem Testergebnis
+
+<sup>1</sup> Wer positiv auf eine Infektion mi dem Corona-Virus getestet wird, benachrichtigt unverzüglich alle Personen, mit welchen in den letzten 48 Stunden vor dem Test oder vor dem Auftreten der ersten Symptome ein enger Kontakt im Sinne der COVID-19-Verordnung besondere Lage bestand, und begibt sich umgehend in Isolation.
+
+<sup>2</sup> Die benachrichtigte Person begibt sich unverzüglich in Quarantäne und lässt sich testen, wenn Symptome auftreten.
+
 ###### Art. 6 \* …
 
 ###### Art. 7 \* …
@@ -65,34 +89,15 @@ beschliesst:
 
 <sup>2</sup> Die Leistung von Unterstützungsbeiträgen richtet sich nach den mit dem Bund abgeschlossenen Leistungsvereinbarungen. \*
 
-###### Art. 9a \* Private Veranstaltungen \*
-
-<sup>1</sup> Bei privaten Veranstaltungen gilt für allfällig eingesetztes gewerbliches Servicepersonal während der Servicedienstleistung eine Maskentragpflicht. Keine Pflicht besteht für Personen, die nachweisen können, dass sie aus besonderen Gründen, insbesondere medizinischen, keine Gesichtsmaske tragen können. \*
-
-<sup>2</sup> Weiter gilt für private Veranstaltungen, dass die Konsumation von Speisen und Getränken ausschliesslich sitzend vorgenommen werden darf. \*
-
-<sup>3</sup> … \*
-
-<sup>4</sup> … \*
+###### Art. 9a \* … \*
 
 ###### Art. 9b \* …
 
-###### Art. 9c \* Tanzverbot
+###### Art. 9c \* …
 
-<sup>1</sup> Das Tanzen in öffentlich zugänglichen Einrichtungen und Betrieben sowie an öffentlichen Veranstaltungen ist verboten. Dies gilt auch für das Tanzen in Clubs und Bars. \*
+###### Art. 9d \* …
 
-<sup>2</sup> Ausgenommen sind: \*
-
-- a) \* das Tanzen in Fitnessstudios, Sportvereinen, Tanzschulen und ähnlichen öffentlich zugänglichen Einrichtungen und Betrieben, wenn der Mindestabstand von 1.5 Metern eingehalten wird;
-- b) \* professionelle Tanzdarbietungen im Rahmen von Veranstaltungen sowie Proben hierfür.
-
-###### Art. 9d \* Kontaktdaten
-
-<sup>1</sup> Wenn Schutzkonzepte die Erhebung von Kontaktdaten vorsehen, ist neben den bundesrechtlich vorgeschriebenen Daten auch die E-Mail-Adresse zu erheben.
-
-###### Art. 9e \* Geltungsdauer der Massnahmen
-
-<sup>1</sup> Die Massnahmen nach Art. 9a bis 9d gelten bis zum 31. Dezember 2020.
+###### Art. 9e \* …
 
 ###### Art. 10 \* …
 
@@ -140,6 +145,13 @@ cGS 2020-10
 | 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2 | geändert | 2020-34 |
 | 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2, a) | eingefügt | 2020-34 |
 | 20.10.2020 | 23.10.2020 | Art. 9c Abs. 2, b) | eingefügt | 2020-34 |
+| 15.12.2020 | 21.12.2020 | Art. 5a | eingefügt | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 5b | eingefügt | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 5c | eingefügt | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 9a | aufgehoben | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 9c | aufgehoben | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 9d | aufgehoben | 2020-48 |
+| 15.12.2020 | 21.12.2020 | Art. 9e | aufgehoben | 2020-48 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -155,6 +167,9 @@ cGS 2020-10
 | Art. 3 Abs. 2 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-10 |
 | Art. 4 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 5 Abs. 2 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
+| Art. 5a | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5b | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
+| Art. 5c | 15.12.2020 | 21.12.2020 | eingefügt | 2020-48 |
 | Art. 6 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 7 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 8 Abs. 3 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
@@ -162,6 +177,7 @@ cGS 2020-10
 | Art. 9 Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9a | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 9a | 20.10.2020 | 23.10.2020 | Titel geändert | 2020-34 |
+| Art. 9a | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 9a Abs. 1 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9a Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9a Abs. 3 | 20.10.2020 | 23.10.2020 | aufgehoben | 2020-34 |
@@ -169,11 +185,14 @@ cGS 2020-10
 | Art. 9b | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
 | Art. 9b | 20.10.2020 | 23.10.2020 | aufgehoben | 2020-34 |
 | Art. 9c | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9c | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 9c Abs. 1 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9c Abs. 2 | 20.10.2020 | 23.10.2020 | geändert | 2020-34 |
 | Art. 9c Abs. 2, a) | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
 | Art. 9c Abs. 2, b) | 20.10.2020 | 23.10.2020 | eingefügt | 2020-34 |
 | Art. 9d | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9d | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 9e | 16.10.2020 | 19.10.2020 | eingefügt | 2020-32 |
+| Art. 9e | 15.12.2020 | 21.12.2020 | aufgehoben | 2020-48 |
 | Art. 10 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
 | Art. 11 | 09.06.2020 | 19.06.2020 | aufgehoben | 2020-15 |
