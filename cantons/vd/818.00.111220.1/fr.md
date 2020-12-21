@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "818.00.111220.1"
 title: "ARRÊTÉ d'application de l'ordonnance fédérale sur les mesures destinées à lutter contre l'épidémie de COVID-19 en situation particulière et sur certaines mesures cantonales complémentaires"
 lang: "fr"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192368/fr"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192440/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33088"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 12.12.2020 (Actuelle)
-Document généré le : 18.12.2020
+Entrée en vigueur dès le 22.12.2020 (Actuelle)
+Document généré le : 24.12.2020
 
 ARRÊTÉ
 818.00.111220.1
@@ -54,21 +54,19 @@ sur le protection de la population et l'état de nécessité est déclaré.
 santé du canton peuvent être dispensés. Le chef de l'EMCC peut prévoir d'autres catégories de
 dispenses.
 
-Art. 3
-
-Établissements de restauration
-
-1 Les bars, restaurants, cafés, espaces de restauration d'autres établissements (notamment tea-rooms)
-
-et buvettes (y compris dans les stations de ski) peuvent être ouverts aux conditions suivantes :
-
 1
 
+Art. 3
+
+Établissements de restauration 1
+
+1 Si les conditions posées par l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
+
+remplies, les bars, restaurants, cafés, buvettes et autres établissements de restauration situés sur les
+pistes de ski peuvent être ouverts pour l'accueil des skieurs aux conditions suivantes :
 a.
 
-ils doivent rester fermés de 19 heures à 6 heures. Si les conditions posées à l'article 7, alinéa 2 de
-l'ordonnance COVID-19 Situation particulière sont remplies, l'heure de fermeture est portée à 23
-heures;
+ils ne peuvent ouvrir avant, ni fermer après les remontées mécaniques;
 
 b.
 
@@ -112,14 +110,34 @@ i.
 les dispositions de l'article 5a de l'Ordonnance COVID -19 Situation particulière, dans sa teneur au 11
 décembre 2020, sont au surplus applicables.
 
-2 Les établissements de restauration des hôtels qui sont ouverts à une clientèle externe peuvent être
+2 Tous les autres bars, restaurants, cafés, espaces de restauration d'autres établissements
 
-ouverts aux conditions de l'alinéa premier. Les établissements réservés aux clients de l'hôtel peuvent
-demeurer ouverts jusqu'à 23 heures.
+(notamment tea-rooms) et buvettes peuvent être ouverts aux conditions de l'alinéa 1, de 6 heures à 23
+heures, jusqu'au 26 décembre 2020. Ils sont tous fermés dès le 27 décembre 2020, sous réserve de
+l'alinéa 2bis.
+2bis Demeurent réservées les exceptions prévues par l'article 5a, alinéa 2 de l'ordonnance COVID-19
+
+Situation particulière. Les bénéficiaires d'une telle exception sont soumis aux conditions suivantes de
+l'alinéa 1 ci-dessus :
+-
+
+lettres d, e et i, pour ceux qui sont seulement admis à pratiquer la vente à l'emporter ou à livrer des
+repas à domicile;
+
+-
+
+lettre b à i, pour ceux qui sont autorisés à ouvrir.
+
 3 L'EMCC, en coordination avec le Médecin cantonal, assure la communication des changements
 
 d'horaires liés à la réalisation des conditions posées par l'article 7, alinéa 2 de l'ordonnance COVID-19
 Situation particulière.
+
+1
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+2
 
 Art. 4
 
@@ -148,8 +166,6 @@ e.
 
 les cinémas, sauf pour les représentations données conformément à l'article 9, alinéa 2 du présent
 arrêté;
-
-2
 
 f.
 
@@ -212,6 +228,8 @@ g.
 
 les clients ne doivent pas toucher la marchandise présentée, s'il s'agit de produits alimentaires;
 
+3
+
 h.
 
 les normes sanitaires applicables, et notamment l'obligation du port du masque dans tout le secteur,
@@ -238,8 +256,6 @@ commerces sur la voie publique (aucun croisement de flux n'est autorisé).
 
 dossier complet. Elle communique sa décision à l'autorité cantonale compétente.
 
-3
-
 4 Les communes définissent les périmètres des marchés, dans lesquels le masque est obligatoire pour
 
 toute personne, y compris les passants, et les horaires auxquels cette obligation s'applique.
@@ -248,15 +264,16 @@ toute personne, y compris les passants, et les horaires auxquels cette obligatio
 
 Art. 6
 
-Domaines skiables
+Domaines skiables 1
 
 1 Le Chef de l'EMCC est l'autorité compétente pour autoriser l'exploitation d'un domaine skiable,
 
 conformément à l'article 5c de l'ordonnance COVID-19 Situation particulière. Il consulte préalablement
 le Médecin cantonal.
-2 Les cafés, restaurants et buvettes situés sur les pistes de ski doivent fermer à la même heure que les
+1bis L'EMCC précise les exigences à respecter et les modalités à suivre par les établissements visés à
 
-installations de remontée mécanique.
+l'article 3, alinéa 1 pour pouvoir ouvrir.
+2 ...
 
 Art. 7
 
@@ -270,20 +287,34 @@ COVID-19 Situation particulière sont autorisées jusqu'à cinq personnes.
 
 Art. 8
 
-Pratique du sport
+Activités et installations sportives 1
 
 1 La pratique du sport, y compris la danse artistique et sportive, est autorisée dans la mesure prévue
 
 par l'ordonnance COVID-19 Situation particulière et aux conditions posées dans le présent article.
+
+1bis Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
+
+remplies, les infrastructures sportives peuvent être ouvertes aux horaires ordinaires pour les activités
+qui n'impliquent pas de contact physique et qui sont exercées à titre individuel ou en groupes d'au
+maximum 5 personnes à partir de 16 ans, moyennant port du masque ou respect des distances
+prévues au chiffre 3.1 de l'annexe à l'ordonnance COVID-19 Situation particulière.
+
+1
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+4
+
 2 Les enfants entre 12 et 16 ans doivent porter un masque pour la pratique du sport collectif. Ils
 
 peuvent y renoncer aux conditions posées par l'article 6e, alinéa 1er, lettre b de l'ordonnance COVID-19
 Situation particulière.
 3 Les vestiaires et douches des installations sportives sont fermés.
-4 La pratique de la natation et du plongeon et l'utilisation des infrastructures y relatives est limitée aux
+4 Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID -19 Situation particulière sont
 
-entraînements de personnes pratiquant la natation en club, qui sont autorisés aux conditions suivantes
-:
+remplies, la pratique de la natation et du plongeon et l'utilisation des infrastructures y relatives est
+autorisée pour l'entraînements de personnes pratiquant en club aux conditions suivantes :
 a.
 
 les vestiaires sont accessibles, mais les douches demeurent fermées;
@@ -300,7 +331,7 @@ après consultation du Médecin cantonal.
 
 Art. 9
 
-Activités dans le domaine culturel
+Activités et établissements culturels 1
 
 Les visites de musées et autres institutions culturelles comparables peuvent se faire, dans le respect
 des plans de protection :
@@ -314,8 +345,6 @@ b.
 
 par les classes d'école,
 
-4
-
 c.
 
 pour les personnes de 16 ans et plus, par groupes de 5 personnes au maximum.
@@ -326,8 +355,7 @@ visées par l'article 6d, alinéa 1 lettre a dans le cadre de leurs cours.
 
 3 Si les conditions posées à l'article 7, alinéa 2 de l'ordonnance COVID-19 Situation particulière sont
 
-remplies, les musées et autres institutions culturelles soumis à des restrictions d'horaires au sens de
-l'article 5abis de l'ordonnance COVID-19 Situation particulière peuvent pratiquer leurs horaires
+remplies, les musées, galeries d'exposition et bibliothèques peuvent ouvrir et pratiquer leurs horaires
 d'ouverture ordinaires, y compris le dimanche et les jours spécialement mentionnés dans l'ordonnance
 fédérale.
 
@@ -348,6 +376,12 @@ que les horaires auxquels cette obligation s'applique.
 2 L'entrée de ces zones, ainsi que l'obligation du port du masque qui y est imposée, doivent être dûment
 
 signalées.
+
+1
+
+Modifié par le arrêté du 21.12.2020 entré en vigueur le 22.12.2020
+
+5
 
 Art. 12
 
@@ -393,8 +427,6 @@ Véhicules
 personne, sauf si tous les occupants font partie d'une même cellule familiale ou s'il existe une
 séparation étanche entre les occupants.
 
-5
-
 Art. 14
 
 Allégements ponctuels
@@ -427,6 +459,8 @@ Autorités pénales compétentes
 1 Les préfets et le Ministère public sont compétents pour prononcer les amendes au sens de l'article 13
 
 de l'ordonnance COVID-19 situation particulière.
+
+6
 
 Art. 17
 
@@ -465,4 +499,4 @@ Entrée en vigueur et validité
 1 Le présent arrêté entre en vigueur le 12 décembre 2020.
 2 Sa validité est limitée au 22 janvier 2021.
 
-6
+7
