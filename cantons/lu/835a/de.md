@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-12"
-source: "https://www.lexfind.ch/tolv/192251/de"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192391/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 835a
 Verordnung
 über Massnahmen zur Bekämpfung der Covid-19Epidemie
 (VCov19)
-vom 13. Oktober 2020 (Stand 12. Dezember 2020)
+vom 13. Oktober 2020 (Stand 22. Dezember 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 40 des Epidemiengesetzes vom 28. September 2012 1, Artikel 8 der
@@ -58,24 +58,18 @@ Einrichtungen und Betriebe *
 
 Für das Publikum geschlossene Einrichtungen und Betriebe
 Für das Publikum geschlossen sind: *
-a. * Unterhaltungs- und Freizeiteinrichtungen, namentlich Museen, Galerien, Kinos,
-Casinos, Spielsalons, Bowling- und Billardzentren,
-b. * Indoor-Sportanlagen, wie Turnhallen, Tennishallen, Eissporthallen und Kletterhallen, sowie Hallenbäder, Wellnesszentren, Fitnesszentren und Tanzstudios,
-c. * Bibliotheken, Mediatheken und Archive, ausgenommen für die Ausleihe,
-d. * Jugendtreffs,
+a. * …
+b. * …
+c. * …
+d. * …
 e. * Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
 2
-Von der Schliessung ausgenommen sind: *
-a.
-Sportanlagen für die Nutzung durch die obligatorischen Schulen, Leistungssportlerinnen und -sportler, die Angehörige eines nationalen Kaders eines nationalen
-Sportverbandes sind, und Teams, die einer Liga mit überwiegend professionellem
-Spielbetrieb angehören; vorbehalten bleiben allfällige Vorgaben des Bundes zu
-den Öffnungszeiten und zum Betrieb.
-b.
-Hallenbäder, Fitness- und Wellnesseinrichtungen in Hotels für Hotelgäste.
-3
-Für den Betrieb von Skigebieten gilt die Bewilligungspflicht gemäss Bundesrecht. *
+…*
 1
+
+3
+
+…*
 
 § 2b *
 § 3
@@ -96,16 +90,7 @@ c.
 E-Mail-Adresse und Mobiltelefonnummer von maximal drei Personen, welche der
 Dienststelle Gesundheit und Sport auf einmaliges Ersuchen die Besucherliste eines jeden Tages oder Abends innert zwei Stunden übermitteln können; mindestens
 eine dieser Kontaktpersonen muss täglich zwischen 7.00 Uhr und 22.00 Uhr erreichbar sein.
-4
-
-SR 818.101.26
-
-Nr. 835a
-
-3
-
 2
-
 Sie erheben folgende Kontaktdaten der Gäste vor deren Einlass:
 a.
 Name, Vorname und Postleitzahl des Wohnortes,
@@ -115,7 +100,17 @@ c.
 E-Mail-Adresse,
 d.
 Zeit des Eintritts und des Austritts aus dem Betrieb.
+
+4
+
+SR 818.101.26
+
+Nr. 835a
+
 3
+
+3
+
 Die Betriebe sind bei der Erhebung der Kontaktdaten verpflichtet, die Gäste vor deren
 Einlass zweifelsfrei anhand eines amtlichen Ausweises zu identifizieren. Sie müssen die
 Telefonnummer mindestens stichprobeweise bei 20 Prozent der Gäste auf ihre Richtigkeit überprüfen und die von ihnen geprüften Nummern bei den Kontaktangaben markieren. Die erhobenen Kontaktdaten pro Tag sind so zu verwalten, dass sie auf Verlangen
@@ -160,13 +155,6 @@ Das eigenfinanzierte Nachtnetz-Angebot der Transportunternehmen auf den Linien d
 
 …*
 
-Pflichten der Betreiberinnen und Betreiber von Einrichtungen und
-Betrieben mit Maskenpflicht *
-
-4
-
-Nr. 835a
-
 2
 
 …*
@@ -174,6 +162,13 @@ Nr. 835a
 3
 
 …*
+
+Pflichten der Betreiberinnen und Betreiber von Einrichtungen und
+Betrieben mit Maskenpflicht *
+
+4
+
+Nr. 835a
 
 4
 
@@ -214,18 +209,17 @@ Die Arbeitgeberinnen und Arbeitgeber sorgen dafür, dass die Arbeitnehmerinnen u
 Arbeitnehmer ihre Arbeitsverpflichtungen so weit als möglich von zu Hause aus erfüllen.
 1
 
-5
-
-SR 818.101.26
-
-Nr. 835a
-
 4 Schlussbestimmungen
 § 9
 1
 
+5
+
 Strafbarkeit
 Die Strafbarkeit richtet sich nach dem Epidemienrecht des Bundes.
+SR 818.101.26
+
+Nr. 835a
 
 § 10
 1
@@ -264,11 +258,17 @@ Titel 2
 § 2a
 § 2a Abs. 1
 § 2a Abs. 1, a.
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
 § 2a Abs. 1, b.
 § 2a Abs. 1, c.
+§ 2a Abs. 1, c.
+§ 2a Abs. 1, d.
 § 2a Abs. 1, d.
 § 2a Abs. 1, e.
 § 2a Abs. 2
+§ 2a Abs. 2
+§ 2a Abs. 3
 § 2a Abs. 3
 § 2b
 § 2b
@@ -306,12 +306,18 @@ Titel 3a
 23.10.2020
 11.12.2020
 11.12.2020
+21.12.2020
+11.12.2020
+21.12.2020
+11.12.2020
+21.12.2020
+11.12.2020
+21.12.2020
 11.12.2020
 11.12.2020
+21.12.2020
 11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
+21.12.2020
 23.10.2020
 29.10.2020
 29.10.2020
@@ -348,12 +354,18 @@ Titel 3a
 24.10.2020
 12.12.2020
 12.12.2020
+22.12.2020
+12.12.2020
+22.12.2020
+12.12.2020
+22.12.2020
+12.12.2020
+22.12.2020
 12.12.2020
 12.12.2020
+22.12.2020
 12.12.2020
-12.12.2020
-12.12.2020
-12.12.2020
+22.12.2020
 24.10.2020
 31.10.2020
 31.10.2020
@@ -390,12 +402,18 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 Titel geändert
@@ -434,12 +452,18 @@ G 2020-075
 G 2020-076
 G 2020-098
 G 2020-098
+G 2021-001
+G 2020-098
+G 2021-001
+G 2020-098
+G 2021-001
+G 2020-098
+G 2021-001
 G 2020-098
 G 2020-098
+G 2021-001
 G 2020-098
-G 2020-098
-G 2020-098
-G 2020-098
+G 2021-001
 G 2020-076
 G 2020-080
 G 2020-080
@@ -528,6 +552,12 @@ Erstfassung
 11.12.2020
 11.12.2020
 11.12.2020
+21.12.2020
+21.12.2020
+21.12.2020
+21.12.2020
+21.12.2020
+21.12.2020
 
 21.10.2020
 21.10.2020
@@ -570,6 +600,12 @@ Erstfassung
 12.12.2020
 12.12.2020
 12.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
 
 Titel 2
 §2
@@ -612,6 +648,12 @@ Titel 3a
 § 8a
 § 10 Abs. 1
 § 10 Abs. 2bis
+§ 2a Abs. 1, a.
+§ 2a Abs. 1, b.
+§ 2a Abs. 1, c.
+§ 2a Abs. 1, d.
+§ 2a Abs. 2
+§ 2a Abs. 3
 
 geändert
 aufgehoben
@@ -654,6 +696,12 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Fundstelle G
 K 2020 3305 | G 2020074
@@ -698,3 +746,9 @@ G 2020-098
 G 2020-098
 G 2020-098
 G 2020-098
+G 2021-001
+G 2021-001
+G 2021-001
+G 2021-001
+G 2021-001
+G 2021-001
