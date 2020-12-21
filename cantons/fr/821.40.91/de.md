@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192156/de"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192414/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Begleitmassnahmen für
 Einrichtungen, deren Schliessung infolge der zweiten
 Coronavirus-Welle angeordnet wurde (BMSV-COVID-19)
-vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 22.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai
@@ -208,18 +208,24 @@ Monat ausgezahlt.
 2
 Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom
 10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
-Art. 5
-Entscheid- und Finanzkompetenzen
-1
-Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
-2
-Die Volkswirtschaftsdirektion erlässt einen Entscheid über das Gesuch.
+3
+Personen, deren öffentlich zugängliche Einrichtung oder Anlage ab dem
+10. Dezember 2020 wieder öffnen konnte, aber im Dezember auf Anordnung
+der Behörden erneut schliessen musste, erhalten einen Beitrag im Verhältnis
+zur Anzahl Tage angeordneter Schliessung.
+
 5
 
 COVID-19, Begleitmassnahmen für Einrichtungen – V
 
 821.40.91
 
+Art. 5
+Entscheid- und Finanzkompetenzen
+1
+Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
+2
+Die Volkswirtschaftsdirektion erlässt einen Entscheid über das Gesuch.
 Art. 6
 Kontrollen
 1
@@ -259,7 +265,6 @@ Art. 9
 Geltungsdauer
 1
 Diese Verordnung bleibt gültig bis am 31. Januar 2021. Je nach Entwicklung der Lage kann ihre Geltungsdauer verlängert werden.
-
 6
 
 821.40.91
@@ -270,51 +275,61 @@ Beschluss
 16.11.2020
 01.12.2020
 01.12.2020
+22.12.2020
 
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
 Art. 4a
+Art. 4a Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 eingefügt
 
 Inkrafttreten
 16.11.2020
 01.12.2020
 01.12.2020
+22.12.2020
 
 Quelle (ASF seit 2002)
 2020_149
 2020_171
 2020_171
+2020_187
 
 Inkrafttreten
 16.11.2020
 01.12.2020
 01.12.2020
+22.12.2020
 
 Quelle (ASF seit 2002)
 2020_149
 2020_171
 2020_171
+2020_187
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 2 Abs. 1
 Art. 4a
+Art. 4a Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
 eingefügt
 
 Beschluss
 16.11.2020
 01.12.2020
 01.12.2020
+22.12.2020
 
 7
