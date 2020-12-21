@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "fr"
-version: "2020-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6663/show_as_json"
+version: "2020-12-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur les mesures d'accompagnement pour les établissements contraints 
 
 (OMAF COVID-19)
 
-du 16.11.2020 (version entrée en vigueur le 01.12.2020)
+du 16.11.2020 (version entrée en vigueur le 22.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -118,6 +118,8 @@ Arrête:
 
 <sup>2</sup> Les exigences sanitaires de l'ordonnance du 10 novembre 2020 relative aux mesures cantonales pour freiner la propagation du coronavirus demeurent réservées.
 
+<sup>3</sup> Pour les bénéficiaires dont l'établissement ou l'installation n'était plus sujette à une obligation de fermeture à compter du 10 décembre 2020 et qui ont dû fermer de nouveau dans le courant de décembre sur décision de l'autorité, l'étendue de la prise en charge est calculée au prorata du nombre de jours touchés par la décision de fermeture.
+
 ###### Art. 5 Compétences décisionnelle et financières
 
 <sup>1</sup> Toute décision d'octroi ne peut intervenir que dans les limites des disponibilités financières, au sens de l'article 2.
@@ -165,6 +167,7 @@ Arrête:
 | 16.11.2020 | Acte | acte de base | 16.11.2020 | 2020_149 |
 | 01.12.2020 | Art. 2 al. 1 | modifié | 01.12.2020 | 2020_171 |
 | 01.12.2020 | Art. 4a | introduit | 01.12.2020 | 2020_171 |
+| 22.12.2020 | Art. 4a al. 3 | introduit | 22.12.2020 | 2020_187 |
 
 # Tableau des modifications – Par article
 
@@ -173,3 +176,4 @@ Arrête:
 | Acte | acte de base | 16.11.2020 | 16.11.2020 | 2020_149 |
 | Art. 2 al. 1 | modifié | 01.12.2020 | 01.12.2020 | 2020_171 |
 | Art. 4a | introduit | 01.12.2020 | 01.12.2020 | 2020_171 |
+| Art. 4a al. 3 | introduit | 22.12.2020 | 22.12.2020 | 2020_187 |
