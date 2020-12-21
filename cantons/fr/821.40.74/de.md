@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2020-12-14"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6697/show_as_json"
+version: "2020-12-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.74/versions/6711/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheits
 
 (VMWKG)
 
-vom 28.10.2020 (Fassung in Kraft getreten am 14.12.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 22.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -61,6 +61,10 @@ beschliesst:
 
 <sup>1</sup> Mit dem Ziel der Einhaltung der in Artikel 3 beschriebenen Planung kann der Staatsrat abhängig vom Bedarf die infrastrukturellen, personellen und materiellen Kapazitäten des Spitals Daler und der Clinique Générale – Sainte-Anne beschlagnahmen.
 
+<sup>2</sup> Die Beschlagnahmekompetenz betrifft auch juristisch selbstständige Unternehmen, die mit Leistungen wie z. B. Anästhesie zum Betrieb der Spitäler beitragen.
+
+<sup>3</sup> In einer Notsituation kann die Direktion für Gesundheit und Soziales solche Massnahmen für eine Dauer von höchstens einem Monat treffen. Die Kompetenz zur Verlängerung einer Beschlagnahmung liegt beim Staatsrat.
+
 ###### Art. 6 Geltungsdauer
 
 <sup>1</sup> Diese Verordnung bleibt bis 19. Januar 2021 um Mitternacht in Kraft; Artikel 117 der Verfassung des Kantons Freiburg vom 16. Mai 2004 bleibt vorbehalten.
@@ -75,10 +79,14 @@ beschliesst:
 |---|---|---|---|---|
 | 28.10.2020 | Erlass | Grunderlass | 29.10.2020 | 2020_136 |
 | 14.12.2020 | Art. 6 Abs. 1 | geändert | 14.12.2020 | 2020_182 |
+| 22.12.2020 | Art. 5 Abs. 2 | eingefügt | 22.12.2020 | 2020_189 |
+| 22.12.2020 | Art. 5 Abs. 3 | eingefügt | 22.12.2020 | 2020_189 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 28.10.2020 | 29.10.2020 | 2020_136 |
+| Art. 5 Abs. 2 | eingefügt | 22.12.2020 | 22.12.2020 | 2020_189 |
+| Art. 5 Abs. 3 | eingefügt | 22.12.2020 | 22.12.2020 | 2020_189 |
 | Art. 6 Abs. 1 | geändert | 14.12.2020 | 14.12.2020 | 2020_182 |
