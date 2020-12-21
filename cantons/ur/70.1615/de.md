@@ -1,66 +1,91 @@
 ---
 jurisdiction: "UR"
 number: "70.1615"
-title: "REGLEMENT über die Ausrichtung von Unterstützungsleistungen aus dem Wirtschaftsförderungsfonds zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
+title: "REGLEMENT über die Umsetzung von Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID-19-Epidemie"
 lang: "de"
-version: "2020-06-02"
-source: "https://www.lexfind.ch/tolv/189264/de"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/194308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32723"
 format: "pdf"
 ---
 
 70.1615
 REGLEMENT
-über die Ausrichtung von Unterstützungsleistungen aus dem Wirtschaftsförderungsfonds zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie
-(vom 2. Juni 20201; Stand am 2. Juni 2020)
+über die Umsetzung von Härtefallmassnahmen für Unternehmen im
+Zusammenhang mit der COVID-19-Epidemie
+(COVID-19-Härtefallreglement)
+(vom 22. Dezember 20201; Stand am 22. Dezember 2020)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 15 des Wirtschaftsförderungsgesetzes (WFG) 2 vom
-29. November 1998 und in Anwendung von Artikel 2 Absatz 2 (Notstandartikel) des Bevölkerungsschutzgesetzes (BSG) 3 vom 25. September 2005,
+gestützt auf Artikel 12 des Bundesgesetzes über die gesetzlichen Grundlagen für Verordnungen des Bundesrats zur Bewältigung der COVID-19Epidemie (COVID-19-Gesetz)2, die Verordnung über Härtefallmassnahmen
+für Unternehmen in Zusammenhang mit der CO-VID-19-Epidemie (COVID19-Härtefallverordnung)3, die Artikel 7, 14 und 15 des Wirtschaftsförderungsgesetzes (WFG)4 sowie Artikel 4 und 5 des kantonalen Erlasses über
+Härtefallmassnahmen für Unternehmen im Zusammenhang mit der COVID19-Epidemie (kantonaler COVID-19-Härtefallerlass) 5
 beschliesst:
 Artikel 1
 
 Gegenstand und Ziel
 
-1 Dieses Reglement ordnet Verfahren und Zuständigkeiten betreffend die
+1 Dieses Reglement ordnet Bedingungen, Verfahren und Zuständigkeiten
 
-Ausrichtung der finanziellen Leistungen aus dem Wirtschaftsförderungsfonds zur Abfederung der wirtschaftlichen Auswirkungen des Coronavirus
-(COVID-19) auf Unternehmen.
+für die Ausrichtung von finanziellen Leistungen aus dem Wirtschaftsförderungsfonds zur Umsetzung des kantonalen CO-VID-19-Härtefallerlasses.
 2 Es hat zum Ziel, die wirtschaftlichen Folgen des Coronavirus (COVID-19)
 
-auf Urner Unternehmen abzufedern und zum Erhalt der Urner Wirtschaftsvielfalt beizutragen.
+auf Urner Unternehmen, die aufgrund der Natur ihrer wirtschaftlichen Tätigkeit von den Folgen von COVID-19 besonders betroffen sind, mittels Härtefallmassnahmen abzufedern und zum Erhalt der Urner Wirtschaftsvielfalt
+beizutragen.
 Artikel 2
 
-Grundsatz
+Allgemeines
 
-1 Der Kanton Uri stellt nach Artikel 7 und 13 Wirtschaftsförderungsgesetz
+1 Der Kanton Uri stellt nach Artikel 7 und 13 WFG sowie Artikel 12 COVID-
 
-finanzielle Leistungen für Unternehmen aus dem Wirtschaftsförderungsfonds zur Verfügung.
-
-2 Es besteht kein Rechtsanspruch auf Leistungen nach diesem Reglement.
-3 Die Unterstützungsleistungen nach diesem Reglement ergänzen die wirt-
-
-schaftspolitischen Aktivitäten und Massnahmen des Bunds und des Kantons
-in Zusammenhang mit der Bekämpfung der wirtschaftlichen Folgen des
-Coronavirus (COVID-19).
-
-AB vom 12. Juni 2020
-RB 70.1611
+19-Gesetz und Artikel 2 kantonaler COVID-19-Härtefallerlass in Härtefällen
+AB vom 8. Januar 2021
+SR 818.102
 3
-RB 3.6201
+SR 951.262
+4
+RB 70.1611
+5
+RB 70.1612
 1
 2
 
 1
 
 70.1615
-4 Sie kommen nur da zur Anwendung, wo für ein Unternehmen keine oder
+finanzielle Leistungen für Unternehmen aus dem Wirtschaftsförderungsfonds zur Verfügung.
+2 Es besteht kein Rechtsanspruch auf Leistungen nach diesem Reglement.
+3 Die Härtefallmassnahmen ergänzen die wirtschaftspolitischen Aktivitäten
 
-keine ausreichenden Massnahmen des Bunds und des Kantons in
-Zusammenhang mit der Bekämpfung der wirtschaftlichen Folgen des Coronavirus (COVID-19) geleistet werden.
+und Massnahmen des Bunds und des Kantons in Zusammenhang mit der
+Bekämpfung der wirtschaftlichen Folgen des Coronavirus (COVID-19).
 Artikel 3
 
-Gesuche
+Härtefall
+a) Grundsatz
+
+1 Die Anforderungen, unter denen der Kanton Härtefallmassnahmen nach
+
+diesem Reglement gewährt, richten sich - unter Vorbehalt von Artikel 4 hiernach - nach der COVID-19-Härtefallverordnung.
+2 Anwendbar sind die Anforderungen an die Unternehmen nach Artikel 2 ff.
+
+COVID-19-Härtefallverordnung sowie an die Ausgestaltung der Härtefallmassnahmen nach Artikel 7 ff. COVID-19-Härtefallverordnung.
+Artikel 4
+
+b) Ausnahme
+
+1 Sind die Anforderungen nach Artikel 3 nicht oder nur teilweise erfüllt, kann
+
+der Kanton in Ausnahmefällen Unternehmen gleichwohl Härtefallmassnahmen gewähren, sofern eine betriebs- oder existenzbedrohende Situation
+besteht.
+2 Die Unterstützung setzt voraus, dass das Unternehmen vor Ausbruch von
+
+COVID-19 profitabel oder überlebensfähig war und eine günstige Prognose
+für die künftige Überlebensfähigkeit besteht.
+Artikel 5
+
+Gesuch
+a) Inhalt
 
 1 Leistungen nach diesem Reglement werden nur auf schriftliches Gesuch
 
@@ -72,7 +97,15 @@ für Wirtschaft und öffentlichen Verkehr, Kontaktstelle Wirtschaft, einzureiche
 3 Gesuche müssen einen Antrag und eine Begründung enthalten.
 4 Gesuche werden laufend bearbeitet und entschieden.
 
-Artikel 4
+Artikel 6
+
+b) Frist
+
+Das Gesuch muss eingereicht werden bis am 30. Juni 2021.
+2
+
+70.1615
+Artikel 7
 
 Auskunftspflicht und Sanktionen
 
@@ -83,91 +116,117 @@ die damit in Zusammenhang stehen, wahr, klar und vollständig erteilen.
 2 Wer die Auskunftspflicht verletzt, verliert die zugesicherte Leistung. Bereits
 
 geleistete Unterstützungsbeiträge sind zurückzuerstatten.
-Artikel 5
+Artikel 8
 
 Zuständigkeiten
 a) Task Force Wirtschaft
 
 1 Die Task Force Wirtschaft beurteilt die Gesuche. Sie leitet diese mit ihrer
 
-Beurteilung an den Regierungsrat weiter. Dieser entscheidet über die
-Beiträge.
+Beurteilung an den Regierungsrat weiter. Dieser entscheidet über die Härtefallmassnahmen.
 2 Der Task Force Wirtschaft obliegen folgende Aufgaben:
 
-– Beurteilung der Leistungsberechtigung;
-– Beurteilung der Art und Höhe der Beiträge;
+– Anwendung der Bestimmungen des kantonalen COVID-19-Härtefallerlasses, des vorliegenden Reglements sowie von Artikel 12 COVID-19Gesetz und der COVID-19-Härtefallverordnung;
+– Beurteilung von Gesuchen und der Leistungsberechtigung nach Massgabe der Anforderungen für die Unternehmen nach Artikel 2 ff. COVID19-Härtefallverordnung und Artikel 4 kantonaler COVID-19-Härtefallerlass;
+– Beurteilung der Art und Höhe der Beiträge der Härtefallmassnahmen
+nach Massgabe von Arti-kel 7 ff. COVID-19-Härtefallverordnung und
+Artikel 3 kantonaler COVID-19-Härtefallerlass;
 – Empfehlung betreffend Ausrichtung und Beschlussfassung von Unterstützungsleistungen an den Regierungsrat;
 – Verfassen eines Abschlussberichts.
 3 Sie kann im Rahmen des gesetzlichen Spielraums weitere Richtlinien
 
 erlassen.
 
-4 Sie kann Dritte für die Unterstützung bei der Gesuchsbearbeitung beauf-
+4 Sie kann Dritte für die Unterstützung bei der Gesuchbearbeitung beauf-
 
 tragen.
 
-2
-
-70.1615
-Artikel 6
+Artikel 9
 
 b) Regierungsrat
 
-Der Regierungsrat beschliesst die Unterstützungsleistungen.
-Artikel 7
+Der Regierungsrat beschliesst die Härtefallmassnahmen.
+Artikel 10
 
 Leistungsberechtigung
 
-1 Leistungsberechtigt sind in erster Linie Einzel- und Kleinunternehmen
+1 Die Leistungsberechtigung richtet sich nach Artikel 12 COVID-19-Gesetz
 
-sowie Selbstständigerwerbende.
+und Artikel 2 bis 6 COVID-19-Härtefallverordnung in Verbindung mit
+Artikel 3 und 4 dieses Reglements.
 
-2 In begründeten Fällen kann der Kreis der Leistungsberechtigten
+3
 
-ausgeweitet werden.
+70.1615
+2 Leistungsberechtigt sind in erster Linie Unternehmen in der Wertschöp-
 
-3 Eine Leistungsberechtigung ist an den Nachweis folgender Vorausset-
+fungskette der Eventbranche, Schausteller, Dienstleister der Reisebranche,
+Gastronomie- und Hotelbetriebe sowie touristische Betriebe.
+3 In begründeten Fällen kann der Kreis der Leistungsberechtigten nach
 
-zungen gebunden:
+Artikel 2 Absatz 2 kantonaler COVID-19-Härtefallerlass ausgeweitet werden.
+4 Eine Leistungsberechtigung ist an den Nachweis folgender Vorausset-
+
+zungen gebunden (kumulativ):
 – Steuerdomizil im Kanton Uri;
-– Wirtschaftliche Folgen und Auswirkungen infolge der Coronakrise;
+– Wirtschaftliche Auswirkungen infolge der Coronakrise;
 – Betriebs- bzw. existenzbedrohende Situation;
 – Ausschöpfung bestehender Unterstützungsmöglichkeiten des Bunds und
 des Kantons;
 – Ausschöpfung eigener Kostensenkungs- und anderer Massnahmen.
-4 Die Task Force Wirtschaft kann weitere Voraussetzungen zur Beitragsbe-
+5 Die Task Force Wirtschaft kann weitere Voraussetzungen zur Beitragsbe-
 
 rechtigung erlassen.
 
-5 Die Task Force Wirtschaft kann für die Behandlung eines Gesuchs zusätz-
+6 Die Task Force Wirtschaft kann für die Behandlung eines Gesuchs zusätz-
 
 liche Unterlagen und Auskünfte einverlangen.
-Artikel 8
+Artikel 11
 
 Unterstützungsleistungen
 
-1 Leistungen aus dem Wirtschaftsförderungsfonds werden grundsätzlich in
+1 Härtefallmassnahmen aus dem Wirtschaftsförderungsfonds werden grund-
 
-Form von Beiträgen à fonds perdu ausgerichtet.
+sätzlich in Form von Beiträgen à fonds perdu ausgerichtet.
 
-2 Ausnahmen bilden Bürgschaften im Rahmen des Startup-Bürgschaftspro-
+2 In begründeten Ausnahmefällen können auch rückzahlbare Darlehen oder
 
-gramms des Bunds.
+Bürgschaften ausgerichtet werden. Sofern notwendig kann ein Rangrücktritt
+darüber gewährt werden.
+3 Die maximale Beitragshöhe richtet sich nach Artikel 8 Absatz 1 bis 3 der
 
-3 Die maximale Beitragshöhe pro Gesuch beträgt 40 000 Franken.
-4 Der Regierungsrat kann in begründeten Ausnahmefällen und auf Antrag
+COVID-19-Härtefallverordnung.
 
-der Task Force Wirtschaft über die maximale Beitragshöhe hinausgehen.
-Artikel 9
+4 Wo keine Bundesbeiträge ausgerichtet werden, wird die Höhe der
+
+Beitragsleistung auf Antrag der Task Force Wirtschaft vom Regierungsrat
+festgelegt.
+Artikel 12
+
+Berichterstattung
+
+Die Volkswirtschaftsdirektion ist zuständig für die Berichterstattung an den
+Bund im Sinne von Artikel 14 ff. COVID-19-Härtefallverordnung.
+
+4
+
+70.1615
+Artikel 13
+
+Aufhebung bisherigen Rechts
+
+Das Reglement vom 2. Juni 2020 über die Ausrichtung von Unterstützungsleistungen aus dem Wirtschaftsförderungsfonds zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie wird aufgehoben.
+Artikel 14
 
 Inkrafttreten
 
-Dieses Reglement tritt am 2. Juni 2020 in Kraft.
+1 Dieses Reglement tritt am 22. Dezember 2020 in Kraft.
+2 Es gilt während der Dauer des kantonalen COVID-19-Härtefallerlasses
+
+vom 22. Dezember 2020 über Härtefallmassnahmen für Unternehmen im
+Zusammenhang mit der COVID-19-Epidemie (kantonaler COVID-19-Härtefallerlass).
 Im Namen des Regierungsrats
 Der Landammann: Urban Camenzind
-3
-
-70.1615
 Der Kanzleidirektor: Roman Balli
 
-4
+5
