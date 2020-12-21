@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "de"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192092/de"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192415/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsverordnung zum kantonalen
 Wiederankurbelungsplan zur Bewältigung der Gesundheitsund Wirtschaftskrise infolge des Coronavirus («Bars, Discos
 und Restaurants») (KWPV-Gastro-COVID-19)
-vom 24.11.2020 (Fassung in Kraft getreten am 24.11.2020)
+vom 24.11.2020 (Fassung in Kraft getreten am 22.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 25. September 2020 über die gesetzlichen
@@ -237,6 +237,44 @@ Der FTV kann für die Verwaltung der digitalen Plattform und die Bearbeitung der
 4
 Bei Erneuerung des Gesuchs müssen nur die Belege nach Absatz 1 Bst. c
 Ziff. 2, 3, 4 und 5 für den Monat, auf den sich das Gesuch bezieht, erneut eingereicht werden.
+Art. 4a
+
+Vorgezogene Aktivierung der Massnahme in Form einer «Sofortmassnahme»
+1
+In Ergänzung von Artikel 3 und 4 gelten die folgenden Bedingungen für die
+Bearbeitung der Gesuche infolge der vorgezogenen Aktivierung der Massnahme in Form einer «Sofortmassnahme»:
+a) Empfängerkreis: Ein Gesuch stellen können die Personen im Sinne von
+Artikel 3 Abs. 1 Bst. a, deren öffentlich zugängliche Einrichtung oder
+Betrieb im Sinne von Artikel 1 der Verordnung vom 16. November
+2020 über die Begleitmassnahmen für Einrichtungen, deren Schliessung
+infolge der zweiten Coronavirus-Welle angeordnet wurde (BMSVCOVID-19) auf behördliche Anordnung geschlossen wurde.
+b) Dauer des Beitrags: Die Impulsmassnahme, die in Form einer «Sofortmassnahme» vorgezogen aktiviert wird, gilt ab dem 1. November 2020
+bis längstens 22. Januar 2021.
+c) Gesuchstellung: ab dem 4. Januar 2021.
+d) Aufhebung von Ausschlussbestimmungen: Artikel 3 Abs. 2 Bst. b und c
+sind nicht auf die «Sofortmassnahme» nach diesem Artikel anwendbar.
+e) Ergänzende Unterlagen, Erleichterungen: Die in Artikel 4 Abs. 1 Bst. c
+Ziff. 5 verlangte Abrechnung der Kurzarbeitsentschädigung muss nicht
+eingereicht werden.
+f)
+Selbstdeklaration: Die Bestätigungen, die mit den ergänzenden Unterlagen nach Artikel 4 Abs. 1 Bst. c Ziff. 6 bis 9 verlangt werden, erfolgen
+durch Selbstdeklaration.
+6
+
+COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
+
+821.40.94
+
+Der FTV wird Kontrollen durchführen.
+Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom
+10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
+4
+Die zusätzlichen Mittel, die für die Finanzierung des Gesuchs nötig sind,
+werden in Ergänzung der in Artikel 2 Abs. 1 festgelegten Mittel mit dem Betrag verrechnet, der für Härtefälle im Sinne von Artikel 6 Abs. 3 des Gesetzes
+vom 14. Oktober 2020 zur Genehmigung der Sofortmassnahmen des Staatsrats zur Bewältigung der COVID-19-Epidemie bestimmt ist.
+2
+3
+
 Art. 5
 Entscheid- und Finanzkompetenzen
 1
@@ -261,13 +299,7 @@ Art. 7
 Datenschutz
 1
 Der FTV sammelt die in Artikel 4 verlangten Daten.
-
-6
-
-COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
-
-821.40.94
-
+2
 Die gemäss Absatz 1 gesammelten Daten können an andere öffentliche
 Dienststellen zur Ausübung ihrer gesetzlichen Aufgaben weitergegeben werden, falls eine Gesetzesbestimmung ihnen die Verwendung dieser Daten erlaubt. Kontrollen werden vorgenommen.
 3
@@ -276,7 +308,11 @@ Der FTV ist für die Bearbeitung der Daten zuständig. Er kann diese Aufgabe an 
 Die Datenbearbeitung durch den FTV oder durch einen beauftragten Dritten
 untersteht der Gesetzgebung über den Datenschutz; das gilt namentlich für
 die Verwendung und Aufbewahrung von Daten, die technischen und organisatorischen Massnahmen, die Weitergabe und das Hosting von Daten.
-2
+7
+
+COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
+
+821.40.94
 
 Art. 8
 Anspruch auf den Beitrag
@@ -293,7 +329,7 @@ letzten beschlossenen Wiedereröffnung.
 2
 Sie wird aufgehoben, sobald der in Artikel 2 Abs. 1 erwähnte Betrag ausgeschöpft ist.
 
-7
+8
 
 COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
 
@@ -302,29 +338,39 @@ COVID-19, Wiederankurbelungsplan – Bars, Discos und Restaurants – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 24.11.2020
+22.12.2020
 
 Berührtes Element
 Erlass
+Art. 4a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.11.2020
 2020_162
+22.12.2020
+2020_188
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 4a
 
 Änderungstyp
 Grunderlass
+eingefügt
 
 Beschluss
 24.11.2020
+22.12.2020
 
-8
+9
 
 Inkrafttreten Quelle (ASF seit 2002)
 24.11.2020
 2020_162
+22.12.2020
+2020_188

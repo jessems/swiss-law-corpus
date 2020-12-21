@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://www.lexfind.ch/tolv/192092/fr"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue
 de contrer les effets de la crise sanitaire et économique due
 au coronavirus («Bars, discothèques et restaurants»)
 (OPCR-Gastro COVID-19)
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 22.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 25 septembre 2020 sur les bases légales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de COVID-19 (Loi
@@ -248,6 +248,41 @@ En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa
 doivent être produits à nouveau.
 2
 
+Art. 4a
+Activation anticipée de la mesure à titre de «mesure urgente»
+1
+En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contribution en raison de l'activation
+anticipée de la mesure à titre de «mesure urgente» sont les suivantes:
+a) bénéficiaires de l'aide: peuvent déposer une demande les bénéficiaires
+au sens de l'article 3 al. 1 let. a dont l'établissement ou l'installation ac cessible au public a fait l'objet d'une fermeture sur décision des autorités au sens de l'article 1 de l'ordonnance du 16 novembre 2020 sur les
+mesures d'accompagnement pour les établissements contraints à la fermeture lors de la deuxième vague de coronavirus (OMAF COVID-19);
+b) durée de l'aide: la mesure de relance actionnée de manière anticipée à
+titre de «mesure urgente» est applicable dès le 1 er novembre 2020 et jusqu'au 22 janvier 2021 au plus tard;
+c) dépôt des demandes: à compter du 4 janvier 2021;
+d) levée d'exclusions: les exclusions prévues à l'article 3 al. 2 let. b et c ne
+sont pas applicables à la «mesure urgente» prévue par le présent article;
+e) documents complémentaires, allégement: il n'est pas nécessaire de produire l'attestation RHT prévue à l'article 4 al. 1 let. c ch. 5;
+f)
+auto-déclaration: les informations contenues dans les documents complémentaires exigés à l'article 4 al. 1 let. c ch. 6 à 9 sont certifiées par
+auto-déclaration.
+2
+L'UFT procédera à des contrôles.
+3
+Les exigences sanitaires de l'ordonnance du 10 novembre 2020 relative aux
+mesures cantonales pour freiner la propagation du coronavirus demeurent réservées.
+
+6
+
+COVID-19, plan de relance – Bars, discothèques et restaurants – O
+
+821.40.94
+
+En complément des moyens définis à l'article 2 al. 1, les moyens additionnels nécessaires au financement de la demande seront imputés sur le montant
+alloué aux cas de rigueur au sens de l'article 6 al. 3 de la loi du 14 octobre
+2020 approuvant les mesures urgentes du Conseil d'Etat visant à surmonter
+l'épidémie de COVID-19.
+4
+
 Art. 5
 Compétences décisionnelles et financières
 1
@@ -278,25 +313,25 @@ leur(s) tâche(s) légale(s) respective(s), sous réserve de l'existence d'une d
 3
 L'UFT est responsable du traitement des données. Elle peut déléguer cette
 tâche à un tiers.
+4
+Tout traitement de données, effectué directement par l'UFT ou par un tiers
+mandaté, est soumis à la législation sur la protection des données, notamment
+en matière d'utilisation, de conservation des données d'accès, de mesures
+techniques et organisationnelles, de transferts de données et d'hébergement.
+Art. 8
+Droit à l'aide
+1
+Il n'existe pas de droit à l'obtention de cette aide.
 
-6
+7
 
 COVID-19, plan de relance – Bars, discothèques et restaurants – O
 
 821.40.94
 
-Tout traitement de données, effectué directement par l'UFT ou par un tiers
-mandaté, est soumis à la législation sur la protection des données, notamment
-en matière d'utilisation, de conservation des données d'accès, de mesures
-techniques et organisationnelles, de transferts de données et d'hébergement.
-4
-
-Art. 8
-Droit à l'aide
-1
-Il n'existe pas de droit à l'obtention de cette aide.
-2
 Les obligations de la demanderesse, la révocation de la décision et la restitution de l'aide sont réglées conformément aux dispositions de la LSub.
+2
+
 Art. 9
 Durée de validité
 1
@@ -305,7 +340,7 @@ de la ou des dernières réouvertures ordonnées.
 2
 Elle est abrogée dès que le montant évoqué à l'article 2 al. 1 est épuisé.
 
-7
+8
 
 821.40.94
 
@@ -316,38 +351,48 @@ Adoption
 Elément touché
 
 24.11.2020
+22.12.2020
 
 Acte
+Art. 4a
 
 Type de
 modification
 acte de base
+introduit
 
 Entrée en
 vigueur
 24.11.2020
+22.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 24.11.2020
+22.12.2020
 
 Source (ROF depuis 2002)
 
 2020_162
+2020_188
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 4a
 
 Type de
 modification
 acte de base
+introduit
 
 Adoption
 24.11.2020
+22.12.2020
 
-8
+9
 
 2020_162
+2020_188
