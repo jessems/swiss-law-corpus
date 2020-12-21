@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.91"
 title: "Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung infolge der zweiten Coronavirus-Welle angeordnet wurde"
 lang: "de"
-version: "2020-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6663/show_as_json"
+version: "2020-12-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.91/versions/6708/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Begleitmassnahmen für Einrichtungen, deren Schliessung inf
 
 (BMSV-COVID-19)
 
-vom 16.11.2020 (Fassung in Kraft getreten am 01.12.2020)
+vom 16.11.2020 (Fassung in Kraft getreten am 22.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -116,6 +116,8 @@ beschliesst:
 
 <sup>2</sup> Die Anforderungen an den Gesundheitsschutz gemäss der Verordnung vom 10. November 2020 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus bleiben vorbehalten.
 
+<sup>3</sup> Personen, deren öffentlich zugängliche Einrichtung oder Anlage ab dem 10. Dezember 2020 wieder öffnen konnte, aber im Dezember auf Anordnung der Behörden erneut schliessen musste, erhalten einen Beitrag im Verhältnis zur Anzahl Tage angeordneter Schliessung.
+
 ###### Art. 5 Entscheid- und Finanzkompetenzen
 
 <sup>1</sup> Beiträge können nur im Rahmen der nach Artikel 2 zur Verfügung stehenden Mittel vergeben werden.
@@ -163,6 +165,7 @@ beschliesst:
 | 16.11.2020 | Erlass | Grunderlass | 16.11.2020 | 2020_149 |
 | 01.12.2020 | Art. 2 Abs. 1 | geändert | 01.12.2020 | 2020_171 |
 | 01.12.2020 | Art. 4a | eingefügt | 01.12.2020 | 2020_171 |
+| 22.12.2020 | Art. 4a Abs. 3 | eingefügt | 22.12.2020 | 2020_187 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -171,3 +174,4 @@ beschliesst:
 | Erlass | Grunderlass | 16.11.2020 | 16.11.2020 | 2020_149 |
 | Art. 2 Abs. 1 | geändert | 01.12.2020 | 01.12.2020 | 2020_171 |
 | Art. 4a | eingefügt | 01.12.2020 | 01.12.2020 | 2020_171 |
+| Art. 4a Abs. 3 | eingefügt | 22.12.2020 | 22.12.2020 | 2020_187 |
