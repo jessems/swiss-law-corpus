@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "fr"
-version: "2020-12-14"
-source: "https://www.lexfind.ch/tolv/192309/fr"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative aux mesures de préservation de la
 capacité sanitaire dans le cadre de la lutte contre le
 coronavirus (OMPCS)
-du 28.10.2020 (version entrée en vigueur le 14.12.2020)
+du 28.10.2020 (version entrée en vigueur le 22.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 3 al. 4 de la loi fédérale du 25 septembre 2020 sur les bases lé gales des ordonnances du Conseil fédéral visant à surmonter l'épidémie de
@@ -75,6 +75,12 @@ Dans le but de réaliser la planification décrite à l'article 3, le Conseil d'
 peut faire réquisitionner, selon les besoins, les capacités en infrastructure, en
 personnel et en matériel de l'Hôpital Daler et de la Clinique Générale –
 Sainte-Anne.
+2
+La compétence de réquisitionner porte également sur les sociétés juridiquement indépendantes qui contribuent au fonctionnement des hôpitaux avec des
+prestations telles que notamment l'anesthésie.
+3
+En situation d'urgence, la Direction de la santé et des affaires sociales peut
+prendre de telles mesures pour une durée de un mois au maximum. La compétence de prolonger une telle réquisition appartient au Conseil d'Etat.
 Art. 6
 Durée de validité
 1
@@ -96,47 +102,67 @@ Elément touché
 
 28.10.2020
 14.12.2020
+22.12.2020
+22.12.2020
 
 Acte
 Art. 6 al. 1
+Art. 5 al. 2
+Art. 5 al. 3
 
 Type de
 modification
 acte de base
 modifié
+introduit
+introduit
 
 Entrée en
 vigueur
 29.10.2020
 14.12.2020
+22.12.2020
+22.12.2020
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 29.10.2020
+22.12.2020
+22.12.2020
 14.12.2020
 
 Source (ROF depuis 2002)
 
 2020_136
 2020_182
+2020_189
+2020_189
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 5 al. 2
+Art. 5 al. 3
 Art. 6 al. 1
 
 Type de
 modification
 acte de base
+introduit
+introduit
 modifié
 
 Adoption
 28.10.2020
+22.12.2020
+22.12.2020
 14.12.2020
 
 3
 
 2020_136
+2020_189
+2020_189
 2020_182

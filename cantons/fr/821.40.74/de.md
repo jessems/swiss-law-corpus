@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.74"
 title: "Verordnung über die Massnahmen für die Wahrung der Kapazitäten im Gesundheitsbereich im Rahmen der Bekämpfung des Coronavirus"
 lang: "de"
-version: "2020-12-14"
-source: "https://www.lexfind.ch/tolv/192309/de"
+version: "2020-12-22"
+source: "https://www.lexfind.ch/tolv/192413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33014"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Massnahmen für die Wahrung der
 Kapazitäten im Gesundheitsbereich im Rahmen der
 Bekämpfung des Coronavirus (VMWKG)
-vom 28.10.2020 (Fassung in Kraft getreten am 14.12.2020)
+vom 28.10.2020 (Fassung in Kraft getreten am 22.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 3 Abs. 4 des Bundesgesetzes vom 25. September 2020
@@ -72,6 +72,12 @@ Mit dem Ziel der Einhaltung der in Artikel 3 beschriebenen Planung kann
 der Staatsrat abhängig vom Bedarf die infrastrukturellen, personellen und
 materiellen Kapazitäten des Spitals Daler und der Clinique Générale –
 Sainte-Anne beschlagnahmen.
+2
+Die Beschlagnahmekompetenz betrifft auch juristisch selbstständige Unternehmen, die mit Leistungen wie z. B. Anästhesie zum Betrieb der Spitäler
+beitragen.
+3
+In einer Notsituation kann die Direktion für Gesundheit und Soziales solche
+Massnahmen für eine Dauer von höchstens einem Monat treffen. Die Kompetenz zur Verlängerung einer Beschlagnahmung liegt beim Staatsrat.
 Art. 6
 Geltungsdauer
 1
@@ -89,38 +95,62 @@ COVID-19, Wahrung der Kapazitäten im Gesundheitsbereich – V
 Beschluss
 28.10.2020
 14.12.2020
+22.12.2020
+22.12.2020
 
 Berührtes Element
 Erlass
 Art. 6 Abs. 1
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+eingefügt
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 29.10.2020
-2020_136
 14.12.2020
+22.12.2020
+22.12.2020
+
+Quelle (ASF seit 2002)
+2020_136
+2020_182
+2020_189
+2020_189
+
+Inkrafttreten
+29.10.2020
+22.12.2020
+22.12.2020
+14.12.2020
+
+Quelle (ASF seit 2002)
+2020_136
+2020_189
+2020_189
 2020_182
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 5 Abs. 2
+Art. 5 Abs. 3
 Art. 6 Abs. 1
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
 geändert
 
 Beschluss
 28.10.2020
+22.12.2020
+22.12.2020
 14.12.2020
 
 3
-
-Inkrafttreten Quelle (ASF seit 2002)
-29.10.2020
-2020_136
-14.12.2020
-2020_182
