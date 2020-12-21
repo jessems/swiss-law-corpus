@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.94"
 title: "Ausführungsverordnung zum kantonalen Wiederankurbelungsplan zur Bewältigung der Gesundheits- und Wirtschaftskrise infolge des Coronavirus («Bars, Discos und Restaurants»)"
 lang: "fr"
-version: "2020-11-24"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6653/show_as_json"
+version: "2020-12-22"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.94/versions/6709/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33058"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance d'exécution du plan cantonal de relance en vue de contrer les effets
 
 (OPCR-Gastro COVID-19)
 
-du 24.11.2020 (version entrée en vigueur le 24.11.2020)
+du 24.11.2020 (version entrée en vigueur le 22.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -115,6 +115,23 @@ Arrête:
 
 <sup>4</sup> En cas de renouvellement de la demande, seuls les documents prévus à l'alinéa 1 let. c ch. 2, 3, 4 et 5, actualisés au mois faisant l'objet de la demande, doivent être produits à nouveau.
 
+###### Art. 4a Activation anticipée de la mesure à titre de «mesure urgente»
+
+<sup>1</sup> En complément aux articles 3 et 4 ci-avant, les conditions d'octroi et les modalités de traitement des demandes de contribution en raison de l'activation anticipée de la mesure à titre de «mesure urgente» sont les suivantes:
+
+- a) bénéficiaires de l'aide: peuvent déposer une demande les bénéficiaires au sens de l'article 3 al. 1 let. a dont l'établissement ou l'installation accessible au public a fait l'objet d'une fermeture sur décision des autorités au sens de l'article 1 de l'ordonnance du 16 novembre 2020 sur les mesures d'accompagnement pour les établissements contraints à la fermeture lors de la deuxième vague de coronavirus (OMAF COVID-19);
+- b) durée de l'aide: la mesure de relance actionnée de manière anticipée à titre de «mesure urgente» est applicable dès le 1<sup>er</sup> novembre 2020 et jusqu'au 22 janvier 2021 au plus tard;
+- c) dépôt des demandes: à compter du 4 janvier 2021;
+- d) levée d'exclusions: les exclusions prévues à l'article 3 al. 2 let. b et c ne sont pas applicables à la «mesure urgente» prévue par le présent article;
+- e) documents complémentaires, allégement: il n'est pas nécessaire de produire l'attestation RHT prévue à l'article 4 al. 1 let. c ch. 5;
+- f) auto-déclaration: les informations contenues dans les documents complémentaires exigés à l'article 4 al. 1 let. c ch. 6 à 9 sont certifiées par auto-déclaration.
+
+<sup>2</sup> L'UFT procédera à des contrôles.
+
+<sup>3</sup> Les exigences sanitaires de l'ordonnance du 10 novembre 2020 relative aux mesures cantonales pour freiner la propagation du coronavirus demeurent réservées.
+
+<sup>4</sup> En complément des moyens définis à l'article 2 al. 1, les moyens additionnels nécessaires au financement de la demande seront imputés sur le montant alloué aux cas de rigueur au sens de l'article 6 al. 3 de la loi du 14 octobre 2020 approuvant les mesures urgentes du Conseil d'Etat visant à surmonter l'épidémie de COVID-19.
+
 ###### Art. 5 Compétences décisionnelles et financières
 
 <sup>1</sup> Toute décision d'octroi ne peut intervenir que dans les limites des disponibilités financières, au sens de l'article 2.
@@ -160,9 +177,11 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 24.11.2020 | Acte | acte de base | 24.11.2020 | 2020_162 |
+| 22.12.2020 | Art. 4a | introduit | 22.12.2020 | 2020_188 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 24.11.2020 | 24.11.2020 | 2020_162 |
+| Art. 4a | introduit | 22.12.2020 | 22.12.2020 | 2020_188 |
