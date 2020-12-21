@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "835a"
 title: "Verordnung über Massnahmen zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-12"
-source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3663/show_as_json"
+version: "2020-12-22"
+source: "https://srl.lu.ch/api/de/texts_of_law/835a/versions/3682/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Bekämpfung der Covid-19-Epidemie
 
 (VCov19)
 
-vom 13.10.2020 (Stand 12.12.2020)
+vom 13.10.2020 (Stand 22.12.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -41,18 +41,15 @@ beschliesst:
 
 <sup>1</sup> Für das Publikum geschlossen sind: \*
 
-- a. \* Unterhaltungs- und Freizeiteinrichtungen, namentlich Museen, Galerien, Kinos, Casinos, Spielsalons, Bowling- und Billardzentren,
-- b. \* Indoor-Sportanlagen, wie Turnhallen, Tennishallen, Eissporthallen und Kletterhallen, sowie Hallenbäder, Wellnesszentren, Fitnesszentren und Tanzstudios,
-- c. \* Bibliotheken, Mediatheken und Archive, ausgenommen für die Ausleihe,
-- d. \* Jugendtreffs,
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
 - e. \* Erotik- und Sexbetriebe; Angebote von Sexarbeit, einschliesslich solcher in privaten Räumlichkeiten und auf der Strasse, sind verboten.
 
-<sup>2</sup> Von der Schliessung ausgenommen sind: \*
+<sup>2</sup> … \*
 
-- a. Sportanlagen für die Nutzung durch die obligatorischen Schulen, Leistungssportlerinnen und -sportler, die Angehörige eines nationalen Kaders eines nationalen Sportverbandes sind, und Teams, die einer Liga mit überwiegend professionellem Spielbetrieb angehören; vorbehalten bleiben allfällige Vorgaben des Bundes zu den Öffnungszeiten und zum Betrieb.
-- b. Hallenbäder, Fitness- und Wellnesseinrichtungen in Hotels für Hotelgäste.
-
-<sup>3</sup> Für den Betrieb von Skigebieten gilt die Bewilligungspflicht gemäss Bundesrecht. \*
+<sup>3</sup> … \*
 
 ###### § 2b \* …
 
@@ -146,12 +143,18 @@ K 2020 3305 | G 2020-074
 | § 2a | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 2a Abs. 1 | 11.12.2020 | 12.12.2020 | geändert | G 2020-098 |
 | § 2a Abs. 1, a. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, a. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 1, b. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, b. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 1, c. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, c. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 1, d. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 1, d. | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 1, e. | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
 | § 2a Abs. 2 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 2 | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2a Abs. 3 | 11.12.2020 | 12.12.2020 | eingefügt | G 2020-098 |
+| § 2a Abs. 3 | 21.12.2020 | 22.12.2020 | aufgehoben | G 2021-001 |
 | § 2b | 23.10.2020 | 24.10.2020 | eingefügt | G 2020-076 |
 | § 2b | 29.10.2020 | 31.10.2020 | aufgehoben | G 2020-080 |
 | § 3 | 29.10.2020 | 31.10.2020 | Titel geändert | G 2020-080 |
@@ -228,6 +231,12 @@ K 2020 3305 | G 2020-074
 | 11.12.2020 | 12.12.2020 | § 8a | eingefügt | G 2020-098 |
 | 11.12.2020 | 12.12.2020 | § 10 Abs. 1 | geändert | G 2020-098 |
 | 11.12.2020 | 12.12.2020 | § 10 Abs. 2<sup>bis</sup> | eingefügt | G 2020-098 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 1, a. | aufgehoben | G 2021-001 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 1, b. | aufgehoben | G 2021-001 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 1, c. | aufgehoben | G 2021-001 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 1, d. | aufgehoben | G 2021-001 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 2 | aufgehoben | G 2021-001 |
+| 21.12.2020 | 22.12.2020 | § 2a Abs. 3 | aufgehoben | G 2021-001 |
 
 [^1]: SR 818.101
 [^2]: SR 818.101.26
