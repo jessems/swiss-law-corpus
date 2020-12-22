@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordonnance du DFI du 18 novembre 2015 réglant les échanges d'importation, de transit et d'exportation d'animaux et de produits animaux avec les pays tiers (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "fr"
-version: "2020-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201204-fr-pdf-a.pdf"
+version: "2020-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ réglant les échanges d’importation, de transit
 et d’exportation d’animaux et de produits animaux
 avec les pays tiers
 (OITE-PT-DFI)
-du 18 novembre 2015 (Etat le 4 décembre 2020)
+du 18 novembre 2015 (Etat le 23 décembre 2020)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 5, al. 2 et 3, 8, al. 3, 13, al. 1, 15, al. 1, 20, al. 2, 21, al. 3, 30, al. 2,
@@ -251,13 +251,13 @@ du 14 janv. 2016 (RO 2016 55), du 27 mai 2016 (RO 2016 1661), du 11 oct. 2016
 30 janv. 2017 (RO 2017 471), du 24 mars 2017 (RO 2017 1679), du 27 juin 2017
 (RO 2017 3635), du 29 déc. 2017 (RO 2018 1), du 27 sept. 2018 (RO 2018 3261), du
 27 mars 2019 (RO 2019 1049), du 27 juin 2019 (RO 2019 1955), du 25 juil. 2019
-(RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 31 oct. 2019 (RO 2019 3301), du
-12 nov. 2019 (RO 2019 3535), du 18 nov. 2019 (RO 2019 3689), du 19 déc. 2019
-(RO 2019 4727),du 23 déc. 2019 (RO 2019 5019), du 7 janv. 2020 (RO 2020 35), du
-5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1 de l’O de
-l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du 15 juil. 2020
-(RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 10 sept. 2020 (RO 2020 3709), du
-3 nov. 2020 (RO 2020 4575), du 26 nov. 2020 (RO 2020 4931) et du 2 déc. 2020, en vigueur depuis le 4 déc. 2020 (RO 2020 5181).
+(RO 2019 2271), du 22 août 2019 (RO 2019 2631), du 12 nov. 2019 (RO 2019 3535), du
+18 nov. 2019 (RO 2019 3689), du 19 déc. 2019 (RO 2019 4727),du 23 déc. 2019 (RO
+2019 5019), du 5 mars 2020 (RO 2020 635), du 8 avr. 2020 (RO 2020 1205), le ch. I al. 1
+de l’O de l’OSAV du 13 juil. 2020 (RO 2020 2911), le ch. I des O de l’OSAV du
+15 juil. 2020 (RO 2020 2921), du 4 août 2020 (RO 2020 3505), du 3 nov. 2020
+(RO 2020 4575), du 26 nov. 2020 (RO 2020 4931) et du 21 déc. 2020, en vigueur depuis
+le 23 déc. 2020 (RO 2020 6403).
 
 4
 
@@ -560,7 +560,7 @@ Décision 2007/25/CE de la Commission du 22 décembre 2006 relative
 hautement pathogène et l’introduction dans la Communauté d’oiseaux
 de compagnie accompagnant leur propriétaire, JO L 8 du 13.1.2007,
 p. 29; modifiée en dernier lieu par la décision d’exécution (UE)
-2019/2214, JO L 332 du 23.12.2019, p. 166
+2020/2107, JO L 425 du 16.12.2020, p. 103
 
 42. Décision
 2007/82/CE
@@ -632,7 +632,7 @@ en provenance desquels les volailles et les produits de volailles
 peuvent être importés dans la Communauté et transiter par celle-ci
 ainsi que les règles en matière de certification vétérinaire, JO L 226
 du 23.8.2008, p. 1; modifié en dernier lieu par le règlement
-d’exécution (UE) 2020/1752, JO L 394 du 24.11.2020, p. 5
+d’exécution (UE) 2020/2083, JO L 423 du 15.12.2020, p. 20
 
 50. ...
 51. Décision
@@ -829,8 +829,8 @@ relatifs aux mouvements non commerciaux de chiens, de chats et de
 furets, l’établissement de listes de territoires et de pays tiers ainsi que
 les exigences en matière de format, de présentation et de langues
 applicables aux déclarations attestant la conformité à certaines conditions prévues par le règlement (UE) no 576/2013 du Parlement européen et du Conseil, JO L 178 du 28.6.2013, p. 109; modifié en dernier
-lieu par le règlement d’exécution (UE) 2019/1293, JO L 204
-du 2.8.2019, p. 3
+lieu par le règlement d’exécution (UE) 2020/2016, JO L 415
+du 10.12.2020, p. 39
 
 71. Règlement
 d’exécution (UE)
@@ -948,15 +948,15 @@ d’exécution (UE) 2019/1998, JO L 310 du 2.12.2019, p. 35
 87. ...
 88. Règlement
 d’exécution (UE)
-2018/659
+no 2018/659
 
 12
 
-Règlement d’exécution (UE) 2018/659 de la Commission du
-12 avril 2018 relatif aux conditions d’entrée dans l’Union d’équidés
-vivants et de sperme, d’ovules et d’embryons d’équidés, JO L 110 du
-30.4.2018, p. 1 ; modifié en dernier lieu par le règlement d’exécution
-(UE) 2020/1256, JO L 293 du 8.9.2020, p. 5
+Règlement d’exécution (UE) 2018/659 de la Commission du 12 avril
+2018 relatif aux conditions d’entrée dans l’Union d’équidés vivants et
+de sperme, d’ovules et d’embryons d’équidés, JO L 110 du 30.4.2018,
+p. 1; modifié en dernier lieu par le règlement d’exécution (UE)
+2020/1777, JO L 399 du 30.11.2020, p. 1
 
 Échanges d’importation, de transit et d’exportation d’animaux
 et de produits animaux avec les pays tiers. O du DFI
