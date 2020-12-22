@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-11"
-source: "https://www.lexfind.ch/tolv/192235/de"
+version: "2020-12-23"
+source: "https://www.lexfind.ch/tolv/192401/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen des
 Kantons Solothurn zur Bekämpfung der
 Covid-19-Epidemie (V Covid-19)
-Vom 21. Oktober 2020 (Stand 11. Dezember 2020)
+Vom 21. Oktober 2020 (Stand 23. Dezember 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
@@ -44,14 +44,18 @@ Parkanlagen, sind verboten.
 
 …
 
-§ 2bis* Für das Publikum geschlossene Einrichtungen und Betriebe
+§ 2bis*
+
+Schliessung von Einrichtungen und Betrieben in den Bereichen
+Unterhaltung und Freizeit*
 1
 Folgende öffentlich zugängliche Einrichtungen und Betriebe sind für das
 Publikum geschlossen:
 a)*
 …
-b)* Bar- und Clubbetriebe, einschliesslich Shishabars;
-
+b)* Shishabars;
+bbis)* …
+bter)* …
 1)
 
 BGS 111.1.
@@ -61,95 +65,36 @@ GS 2020, 60
 1
 
 100.1
-bbis)* Turnhallen, Hallenbäder, Tanzstudios, Fitness- und Wellnesszentren,
-Eissportanlagen und Innenräume von anderen Sportanlagen und stadien, einschliesslich der Garderoben, wobei folgende Aktivitäten
-ausgenommen sind:
-1.
-die Nutzung von Turnhallen und Hallenbädern, einschliesslich
-der Garderoben, für Schüler und Schülerinnen der Volksschule
-für den obligatorischen und freiwilligen Schulsport;
-2.
-die Nutzung von Turnhallen ohne Garderoben für Schüler und
-Schülerinnen der Sekundarstufe II für den alternativen Unterricht;
-3.
-professionelle Trainingsaktivitäten und Wettkämpfe gemäss
-Artikel 6e Absatz 1 Buchstaben c und d der Verordnung über
-Massnahmen in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19-Verordnung besondere Lage) vom
-19. Juni 20201);
-ter
-b )* Casinos und Spielhallen;
-bquater)* Innenräume von Freizeit- und Unterhaltungseinrichtungen, wie insbesondere Bowling- und Billardzentren sowie Kletterhallen, wobei
-Museen, Bibliotheken, Kinos, Konzerthäuser und Theater ausgenommen sind;
+bquater)*
 c)
 Erotik- und Sexbetriebe.
-§ 3
-Restaurationsbetriebe sowie Take-away- und Imbiss-Betriebe*
-1
-In Restaurationsbetrieben dürfen insgesamt höchstens 50 Gäste gleichzeitig anwesend sein.*
-1bis
+§ 3*
+
+…
+
 …*
-1ter
-Restaurationsbetriebe müssen zwischen 21.00 Uhr und 06.00 Uhr geschlossen bleiben. Ausgenommen sind Lieferdienste für Mahlzeiten, Restaurationsbetriebe für Hotelgäste und Betriebskantinen.*
-2
-Take-away- und Imbissbetriebe, einschliesslich Foodtrucks, müssen zwischen 23.00 Uhr und 06.00 Uhr geschlossen bleiben.*
-3
-Betreiber und Betreiberinnen von Restaurationsbetrieben haben pro Gästegruppe von mindestens einer Person sowie von Einzelpersonen folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin zu überprüfende Kontaktdaten zu erheben:*
-a)*
-Name, Vorname und vollständige Adresse;
-b)*
-Geburtsdatum;
-c)*
-Mobiltelefonnummer;
-d)*
-E-Mail-Adresse;
-e)*
-Tisch- oder Sitzplatznummer.
-3bis
-Werden mehrere räumlich getrennte Gästebereiche betrieben, sind die
-Kontaktdaten für jeden Gästebereich gesondert zu erheben.*
-
-1)
-
-2
-
-SR 818.101.26.
-
-100.1
-Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen
-sortierten, elektronischen Gästeliste zu erheben und aufzubewahren. Letztere ist dem Gesundheitsamt auf Anfrage hin innerhalb von höchstens
-zwei Stunden zu übermitteln. Das Gesundheitsamt kann Vorgaben in Bezug auf die Erhebung, Aufbewahrung und Übermittlung der elektronischen Gästeliste machen und die technischen Voraussetzungen dafür schaffen, damit es auf die Kontaktdaten im Rahmen eines elektronischen Abrufverfahrens zugreifen kann.*
-3quater
-Die Absätze 3-3ter sind sinngemäss auf die im Restaurationsbetrieb tätigen Personen anwendbar.*
-3quinquies
-Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 Covid-19-Verordnung besondere
-Lage1).*
-4
-Die Betreiber und Betreiberinnen von Restaurationsbetrieben sind verpflichtet, ihre Gäste auf die Empfehlung zur Verwendung der Swiss CovidApp mittels Aushang, Flyern oder anderen geeigneten Medien hinzuweisen.*
-3ter
 
 § 4
 Veranstaltungen*
 1
-Es ist verboten, Veranstaltungen gemäss Artikel 6 Absatz 1 Covid-19-Verordnung besondere Lage2) mit über 15 Personen durchzuführen. Personen,
-welche im Rahmen ihrer beruflichen Tätigkeit mitwirken, und Personen,
-die bei der Durchführung der Veranstaltung mithelfen, werden nicht mitgezählt. Vorbehalten bleiben die in Artikel 6c Covid-19-Verordnung besondere Lage vorgesehenen Ausnahmen.*
+Personen, welche im Rahmen ihrer beruflichen Tätigkeit mitwirken, und
+Personen, die bei der Durchführung der Veranstaltung mithelfen, werden
+nicht mitgezählt.*
 a)*
 …
-b)* …
+b)*
+…
 bbis)* …
 bter)* …
 c)*
 …
 1bis
-Am 24., 25., 26. und 31. Dezember 2020 sowie am 1., 6. und 7. Januar
-2021 sind in öffentlich zugänglichen Einrichtungen und Betrieben stattfindende Gottesdienste und andere religiöse Veranstaltungen mit bis zu
-30 Personen zulässig.*
+In öffentlich zugänglichen Einrichtungen und Betrieben stattfindende
+religiöse Veranstaltungen sind mit bis zu 30 Personen zulässig.*
 2
 …*
 3
-Es sind die Kontaktdaten gemäss § 3 Absatz 3 zu erheben. In Bezug auf
-die Erhebung und die Aufbewahrung der Kontaktdaten ist § 3 Absatz 3ter
-sinngemäss anwendbar.*
+…*
 3bis
 Für nicht ausschliesslich an einem bestimmten, eingegrenzten Ort stattfindende Veranstaltungen und Aktivitäten, bei welchen sich die teilnehmenden Personen in regelmässiger Bewegung befinden, gelten in belebten Bereichen von urbanen Zentren und Dorfkernen sowie in weiteren Bereichen des öffentlichen Raums, in welchen aufgrund der dort vorhandenen Konzentration von Personen der Mindestabstand von 1.5 Metern nicht
 eingehalten werden kann, die folgenden Vorgaben:*
@@ -160,20 +105,49 @@ Zwischen den verschiedenen Gruppen gilt ein Mindestabstand von
 3 Metern.
 4
 …*
-1)
-2)
+4bis
+Die Organisatorinnen und Organisatoren von Veranstaltungen haben
+pro Teilnehmergruppe von mindestens einer Person sowie von Einzelpersonen folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin
+zu überprüfende Kontaktdaten zu erheben:*
+a)
+Name, Vorname und vollständige Adresse;
+b)
+Geburtsdatum;
+c)
+Mobiltelefonnummer;
+d)
+E-Mail-Adresse;
+e)
+bei Veranstaltungen mit Sitzplätzen die Tisch- oder Sitzplatznummer.
+4ter
+Die Kontaktdaten sind in einer gegliederten und nach Kalendertagen
+sortierten, elektronischen Teilnehmerliste zu erheben und aufzubewahren.
+Letztere ist dem Gesundheitsamt auf Anfrage hin innerhalb von höchstens
+zwei Stunden zu übermitteln. Das Gesundheitsamt kann Vorgaben in Bezug auf die Erhebung, Aufbewahrung und Übermittlung der elektronischen Teilnehmerliste machen und die technischen Voraussetzungen dafür
+schaffen, damit es auf die Kontaktdaten im Rahmen eines elektronischen
+Abrufverfahrens zugreifen kann.*
 
-SR 818.101.26.
-SR 818.101.26.
-
-3
+2
 
 100.1
+Die Absätze 4bis und 4ter sind sinngemäss auf Personen, welche im Rahmen der beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen, anwendbar.*
+4quinquies
+Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen
+in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19Verordnung besondere Lage) vom 19. Juni 20201).*
+4quater
+
+§ 4bis* Homeoffice
+1
+Die Arbeitgeberinnen und Arbeitgeber sorgen dafür, dass die Arbeitnehmerinnen und Arbeitnehmer ihre Arbeitsverpflichtungen so weit als möglich von zu Hause aus erfüllen können.
+2
+Die Arbeitgeberinnen und Arbeitgeber ermöglichen Homeoffice durch
+organisatorische und technische Massnahmen, soweit diese wirtschaftlich
+zumutbar sind.
 § 5
 Strafbestimmung
 1
 Widerhandlungen gegen die Vorschriften dieser Verordnung werden gemäss Artikel 83 Absatz 1 Buchstabe j und Absatz 2 des Bundesgesetzes
-über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20121) mit Busse bestraft.
+über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz, EpG) vom 28. September 20122) mit Busse bestraft.
 RRB Nr. 2020/1474 vom 21. Oktober 2020.
 Inkrafttreten am 22. Oktober 2020.
 Die Notverordnung gilt längstens bis zum 31. Januar 2021.
@@ -182,10 +156,12 @@ Vom Kantonsrat genehmigt am 11. November 2020 (KRB Nr. RG 0192/2020,
 RG 0193/2020, RG 0196/2020).
 
 1)
+2)
 
-4
-
+SR 818.101.26.
 SR 818.101.
+
+3
 
 100.1
 * Änderungstabelle - Nach Beschluss
@@ -333,9 +309,7 @@ bquater)
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
 
-11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -343,7 +317,8 @@ bquater)
 § 3 Abs. 1
 § 3 Abs. 1ter
 § 3 Abs. 2
-§ 3 Abs. 3
+
+4
 
 Änderung
 eingefügt
@@ -406,7 +381,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 GS 2020, 80
 
@@ -446,12 +420,10 @@ GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
-GS 2020, 80
-
-5
 
 100.1
 Beschluss
+08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -472,28 +444,10 @@ Inkrafttreten
 11.12.2020
 11.12.2020
 11.12.2020
-
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
-
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
 11.12.2020
 
 Element
+§ 3 Abs. 3
 § 3 Abs. 3, a)
 § 3 Abs. 3, b)
 § 3 Abs. 3, c)
@@ -504,7 +458,93 @@ Element
 § 3 Abs. 3quater
 § 3 Abs. 3quin-
 
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+22.12.2020
+
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+11.12.2020
+23.12.2020
+
+§ 3 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, bbis)
+§ 4 Abs. 1, bter)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1bis
+§ 4 Abs. 3
+§ 4 Abs. 4
+§ 2bis
+
+22.12.2020
+22.12.2020
+
+23.12.2020
+23.12.2020
+
+22.12.2020
+
+23.12.2020
+
+22.12.2020
+
+23.12.2020
+
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+
+§ 2bis Abs. 1, b)
+§ 2bis Abs. 1,
+bbis)
+§ 2bis Abs. 1,
+bter)
+§ 2bis Abs. 1,
+bquater)
+§3
+§ 4 Abs. 1
+§ 4 Abs. 1bis
+§ 4 Abs. 3
+§ 4 Abs. 4bis
+§ 4 Abs. 4ter
+§ 4 Abs. 4quater
+§ 4 Abs. 4quin-
+
+22.12.2020
+
+23.12.2020
+
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -525,6 +565,7 @@ GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
+GS 2020, 80
 
 geändert
 geändert
@@ -535,6 +576,10 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+Sachüberschrift
+geändert
+geändert
+aufgehoben
 
 GS 2020, 80
 GS 2020, 80
@@ -545,20 +590,48 @@ GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
+GS 2020, 93
+
+aufgehoben
+
+GS 2020, 93
+
+aufgehoben
+
+GS 2020, 93
+
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+
+eingefügt
+
+GS 2020, 93
 
 quies
 
-6
+GS 2020, 93
+GS 2020, 93
 
-§ 3 Abs. 4
-§ 4 Abs. 1
-§ 4 Abs. 1, b)
-§ 4 Abs. 1, bbis)
-§ 4 Abs. 1, bter)
-§ 4 Abs. 1, c)
-§ 4 Abs. 1bis
-§ 4 Abs. 3
-§ 4 Abs. 4
+quies
+
+§ 4bis
+
+5
 
 100.1
 * Änderungstabelle - Nach Artikel
@@ -574,15 +647,7 @@ Element
 § 2 Abs. 5
 § 2 Abs. 6
 § 2bis
-§ 2bis Abs. 1, a)
-§ 2bis Abs. 1, b)
-§ 2bis Abs. 1,
-bbis)
-§ 2bis Abs. 1,
-bter)
-§ 2bis Abs. 1,
-bquater)
-§3
+§ 2bis
 
 Beschluss
 26.10.2020
@@ -596,9 +661,7 @@ Beschluss
 30.10.2020
 30.10.2020
 30.10.2020
-08.12.2020
-08.12.2020
-08.12.2020
+22.12.2020
 
 Inkrafttreten
 27.10.2020
@@ -612,8 +675,25 @@ Inkrafttreten
 30.10.2020
 30.10.2020
 30.10.2020
+23.12.2020
+
+GS Fundstelle
+GS 2020, 61
+GS 2020, 61
+GS 2020, 80
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 68
+GS 2020, 93
+
 11.12.2020
 11.12.2020
+23.12.2020
 11.12.2020
 
 Änderung
@@ -628,25 +708,41 @@ geändert
 geändert
 geändert
 eingefügt
+Sachüberschrift
+geändert
 aufgehoben
+geändert
 geändert
 eingefügt
 
-GS Fundstelle
-GS 2020, 61
-GS 2020, 61
-GS 2020, 80
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 68
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
+§ 2bis Abs. 1, a)
+§ 2bis Abs. 1, b)
+§ 2bis Abs. 1, b)
+§ 2bis Abs. 1,
+bbis)
+§ 2bis Abs. 1,
+bbis)
+§ 2bis Abs. 1,
+bter)
+§ 2bis Abs. 1,
+bter)
+§ 2bis Abs. 1,
+bquater)
+§ 2bis Abs. 1,
+bquater)
+§3
+
+08.12.2020
+08.12.2020
+22.12.2020
+08.12.2020
+22.12.2020
+
+23.12.2020
+
+aufgehoben
+
+GS 2020, 93
 
 08.12.2020
 
@@ -656,6 +752,14 @@ eingefügt
 
 GS 2020, 80
 
+22.12.2020
+
+23.12.2020
+
+aufgehoben
+
+GS 2020, 93
+
 08.12.2020
 
 11.12.2020
@@ -663,6 +767,14 @@ GS 2020, 80
 eingefügt
 
 GS 2020, 80
+
+22.12.2020
+
+23.12.2020
+
+aufgehoben
+
+GS 2020, 93
 
 30.10.2020
 
@@ -676,6 +788,7 @@ GS 2020, 68
 
 11.12.2020
 
+§3
 § 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
@@ -692,10 +805,8 @@ GS 2020, 68
 § 3 Abs. 3, d)
 § 3 Abs. 3, e)
 § 3 Abs. 3bis
-§ 3 Abs. 3ter
-§ 3 Abs. 3quater
-§ 3 Abs. 3quin-
 
+22.12.2020
 26.10.2020
 30.10.2020
 08.12.2020
@@ -712,10 +823,8 @@ GS 2020, 68
 08.12.2020
 08.12.2020
 08.12.2020
-08.12.2020
-08.12.2020
-08.12.2020
 
+23.12.2020
 27.10.2020
 30.10.2020
 11.12.2020
@@ -732,14 +841,12 @@ GS 2020, 68
 11.12.2020
 11.12.2020
 11.12.2020
-11.12.2020
-11.12.2020
-11.12.2020
 
 Sachüberschrift
 geändert
 Sachüberschrift
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -756,9 +863,58 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+
+6
+
+GS 2020, 80
+GS 2020, 80
+GS 2020, 93
+GS 2020, 80
+
+GS 2020, 80
+GS 2020, 93
+GS 2020, 61
+GS 2020, 68
+GS 2020, 80
+GS 2020, 61
+GS 2020, 68
+GS 2020, 80
+GS 2020, 68
+GS 2020, 80
+GS 2020, 68
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
+
+100.1
+Element
+§ 3 Abs. 3ter
+§ 3 Abs. 3quater
+§ 3 Abs. 3quin-
+
+Beschluss
+08.12.2020
+08.12.2020
+08.12.2020
+
+Inkrafttreten
+11.12.2020
+11.12.2020
+11.12.2020
+
+Änderung
 eingefügt
 eingefügt
 eingefügt
+
+GS Fundstelle
+GS 2020, 80
+GS 2020, 80
+GS 2020, 80
 
 § 3 Abs. 4
 § 3 Abs. 4
@@ -778,55 +934,8 @@ GS 2020, 61
 
 § 4 Abs. 1
 § 4 Abs. 1
+§ 4 Abs. 1
 § 4 Abs. 1, a)
-
-26.10.2020
-08.12.2020
-26.10.2020
-
-27.10.2020
-11.12.2020
-27.10.2020
-
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-
-GS 2020, 80
-GS 2020, 61
-GS 2020, 68
-GS 2020, 80
-GS 2020, 61
-GS 2020, 68
-GS 2020, 80
-GS 2020, 68
-GS 2020, 80
-GS 2020, 68
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-GS 2020, 80
-
-quies
-
-GS 2020, 61
-GS 2020, 80
-GS 2020, 61
-
-7
-
-100.1
-Element
 § 4 Abs. 1, a)
 § 4 Abs. 1, b)
 § 4 Abs. 1, b)
@@ -838,7 +947,9 @@ Element
 § 4 Abs. 1, c)
 § 4 Abs. 1, c)
 § 4 Abs. 1bis
+§ 4 Abs. 1bis
 § 4 Abs. 2
+§ 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3
@@ -846,10 +957,15 @@ Element
 § 4 Abs. 4
 § 4 Abs. 4
 § 4 Abs. 4
+§ 4 Abs. 4bis
+§ 4 Abs. 4ter
+§ 4 Abs. 4quater
+§ 4 Abs. 4quin-
 
-8
-
-Beschluss
+26.10.2020
+08.12.2020
+22.12.2020
+26.10.2020
 30.10.2020
 26.10.2020
 30.10.2020
@@ -861,16 +977,25 @@ Beschluss
 26.10.2020
 08.12.2020
 08.12.2020
+22.12.2020
 26.10.2020
 26.10.2020
 30.10.2020
 08.12.2020
+22.12.2020
 30.10.2020
 26.10.2020
 30.10.2020
 08.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
 
-Inkrafttreten
+27.10.2020
+11.12.2020
+23.12.2020
+27.10.2020
 30.10.2020
 27.10.2020
 30.10.2020
@@ -882,16 +1007,29 @@ Inkrafttreten
 27.10.2020
 11.12.2020
 11.12.2020
+23.12.2020
 27.10.2020
 27.10.2020
 30.10.2020
 11.12.2020
+23.12.2020
 30.10.2020
 27.10.2020
 30.10.2020
 11.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 
-Änderung
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 eingefügt
 geändert
@@ -903,16 +1041,35 @@ aufgehoben
 eingefügt
 aufgehoben
 eingefügt
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
 aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
-GS Fundstelle
+22.12.2020
+
+23.12.2020
+
+eingefügt
+
+GS 2020, 93
+
+quies
+
+GS 2020, 61
+GS 2020, 80
+GS 2020, 93
+GS 2020, 61
 GS 2020, 68
 GS 2020, 61
 GS 2020, 68
@@ -924,11 +1081,23 @@ GS 2020, 80
 GS 2020, 61
 GS 2020, 80
 GS 2020, 80
+GS 2020, 93
 GS 2020, 61
 GS 2020, 61
 GS 2020, 68
 GS 2020, 80
+GS 2020, 93
 GS 2020, 68
 GS 2020, 61
 GS 2020, 68
 GS 2020, 80
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+GS 2020, 93
+
+quies
+
+§ 4bis
+
+7
