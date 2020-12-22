@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Ordinanza del DFI del 18 novembre 2015 concernente l'importazione, il transito e l'esportazione di animali e prodotti animali nel traffico con Paesi terzi (OITE-PT-DFI)"
 short: "OITE-PT-DFI"
 lang: "it"
-version: "2020-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201204-it-pdf-a.pdf"
+version: "2020-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 concernente l’importazione, il transito e l’esportazione
 di animali e prodotti animali nel traffico con Paesi terzi
 (OITE-PT-DFI)
-del 18 novembre 2015 (Stato 4 dicembre 2020)
+del 18 novembre 2015 (Stato 23 dicembre 2020)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 5 capoversi 2 e 3, 8 capoverso 3, 13 capoverso 1, 15 capoverso 1,
@@ -47,8 +47,7 @@ sono indenni da rinotracheite infettiva e vulvovaginite pustolosa infettiva
 
 b.
 
-per gli animali della specie suina, una garanzia attestante che gli animali
-sono indenni dalla malattia di Aujeszky;
+per gli animali della specie suina, una garanzia attestante che gli animali sono indenni dalla malattia di Aujeszky;
 
 c.
 
@@ -245,14 +244,14 @@ Aggiornato dai n. I delle O dell’USAV del 21 dic. 2015 (RU 2015 5939), del
 (RU 2017 3635), dell’8 ago. 2017 (RU 2017 3969), del 27 nov. 2017 (RU 2017 6507), del
 29 dic. 2017 (RU 2018 1), del 27 sett. 2018 (RU 2018 3261), del 27 mar. 2019
 (RU 2019 1049), del 2 apr. 2019 (RU 2019 1087), del 27 giu. 2019 (RU 2019 1955), del
-25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 31 ott. 2019
-(RU 2019 3301), del 12 nov. 2019 (RU 2019 3535), del 18 nov. 2019 (RU 2019 3689),
-del 19 dic. 2019 (RU 2019 4727), del 23 dic. 2019 (RU 2019 5019), del 7 gen. 2020
-(RU 2020 35), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020 (RU 2020 1205), dal n. I
-cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal n. I dell’O dell’USAV del
-15 lug. 2020 (RU 2020 2921), del 4 ago. 2020 (RU 2020 3505), del 13 ago. 2020 (RU
-2020 3555), del 10 set. 2020 (RU 2020 3709), del 3 nov. 2020 (RU 2020 4575), del 26
-nov. 2020 (RU 2020 4931) )e dal 2 dic. 2020, in vigore dal 4 dic. 2020 (RU 2020 5181).
+25 lug. 2019 (RU 2019 2271), del 22 ago. 2019 (RU 2019 2631), del 12 nov. 2019
+(RU 2019 3535), del 18 nov. 2019 (RU 2019 3689), del 19 dic. 2019 (RU 2019 4727), del
+23 dic. 2019 (RU 2019 5019), del 5 mar. 2020 (RU 2020 635), dell’8 apr. 2020
+(RU 2020 1205), dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020 (RU 2020 2911), dal
+n. I dell’O dell’USAV del 15 lug. 2020 (RU 2020 2921), del 4 ago. 2020
+(RU 2020 3505), del 13 ago. 2020 (RU 2020 3555), del 3 nov. 2020 (RU 2020 4575), del
+26 nov. 2020 (RU 2020 4931) e del 21 dic. 2020, in vigore dal 23 dic. 2020
+(RU 2020 6403).
 
 4
 
@@ -431,12 +430,11 @@ Atto normativo di base UE
 Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con
 date di pubblicazione
 
-29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del
-n. 853/2004
-Consiglio, del 29 aprile 2004, che stabilisce norme specifiche in
-materia di igiene per gli alimenti di origine animale, GU L 139 del
-30.4.2004, pag. 55; modificato da ultimo dal regolamento (UE)
-2019/1243, GU L 198 del 25.7.2019, pag. 241.
+29. Regolamento (CE) Regolamento (CE) n. 853/2004 del Parlamento europeo e del Consin. 853/2004
+glio, del 29 aprile 2004, che stabilisce norme specifiche in materia di
+igiene per gli alimenti di origine animale, GU L 139 del 30.4.2004,
+pag. 55; modificato da ultimo dal regolamento (UE) 2019/1243,
+GU L 198 del 25.7.2019, pag. 241.
 30. ...
 30a. Regolamento (CE) Regolamento (CE) n. 1/2005 del Consiglio, del 22 dicembre 2004,
 n. 1/2005
@@ -475,10 +473,9 @@ del 4.7.2019, pag. 12.
 2006/168/CE
 
 Decisione 2006/168/CE della Commissione, del 4 gennaio 2006, che
-stabilisce le condizioni zoosanitarie e le disposizioni per la
-certificazione veterinaria relative all’importazione di embrioni di
-bovini nella Comunità e che abroga la decisione 2005/217/CE, GU L
-57 del 28.2.2006, pag. 19; modificata da ultimo dal regolamento (UE)
+stabilisce le condizioni zoosanitarie e le disposizioni per la certificazione veterinaria relative all’importazione di embrioni di bovini nella
+Comunità e che abroga la decisione 2005/217/CE, GU L 57 del
+28.2.2006, pag. 19; modificata da ultimo dal regolamento (UE)
 n. 519/2013, GU L 158 del 10.6.2013, pag. 74.
 
 36. Decisione
@@ -535,8 +532,8 @@ Decisione 2007/25/CE della Commissione, del 22 dicembre 2006,
 relativa a talune misure di protezione contro l’influenza aviaria
 ad alta patogenicità e ai movimenti di volatili al seguito dei rispettivi
 proprietari all’interno della Comunità, GU L 8 del 13.1.2007, pag. 29;
-modificata da ultimo dalla decisione di esecuzione (UE) 2019/2214,
-GU L 332 del 23.12.2019, pag. 166.
+modificata da ultimo dalla decisione di esecuzione (UE) 2020/2107,
+GU L 425 del 16.12.2020, pag. 103.
 
 42. Decisione
 2007/82/CE
@@ -604,7 +601,7 @@ zone o compartimenti da cui sono consentiti le importazioni e
 il transito nella Comunità di pollame e prodotti a base di pollame e
 che definisce le condizioni di certificazione veterinaria, GU L 226 del
 23.8.2008, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/1752, GU L 394 del 24.11.2020, pag. 5.
+(UE) 2020/2083, GU L 423 del 15.12.2020, pag. 20.
 50. ...
 51. Decisione
 2008/946/CE
@@ -619,11 +616,9 @@ pag. 94.
 n. 1251/2008
 12 dicembre 2008, recante modalità di esecuzione della direttiva
 2006/88/CE per quanto riguarda le condizioni e le certificazioni
-necessarie per l’immissione sul mercato e l’importazione nella
-Comunità di animali d’acquacoltura e i relativi prodotti e che
-stabilisce un elenco di specie vettrici, GU L 337 del 16.12.2008,
-pag. 41; modificato da ultimo dal regolamento (UE) 2019/2124,
-GU L 321 del 12.12.2019, pag. 73.
+necessarie per l’immissione sul mercato e l’importazione nella Comunità di animali d’acquacoltura e i relativi prodotti e che stabilisce un
+elenco di specie vettrici, GU L 337 del 16.12.2008, pag. 41; modificato da ultimo dal regolamento (UE) 2019/2124, GU L 321 del
+12.12.2019, pag. 73.
 53. Regolamento (CE) Regolamento (CE) n. 1252/2008 della Commissione, del 12 dicembre
 n. 1252/2008
 2008, che deroga al regolamento (CE) n. 1251/2008 e sospende le
@@ -635,8 +630,7 @@ n. 119/2009
 9 febbraio 2009, che stabilisce un elenco di paesi terzi, o di parti
 di essi, nonché i requisiti di certificazione veterinaria ai fini
 dell’importazione nella Comunità, o del transito sul suo territorio,
-della carne dei leporidi selvatici, di alcuni mammiferi terrestri
-selvatici e dei conigli d’allevamento, GU L 39 del 10.2.2009, pag. 12;
+della carne dei leporidi selvatici, di alcuni mammiferi terrestri selvatici e dei conigli d’allevamento, GU L 39 del 10.2.2009, pag. 12;
 modificato da ultimo dal regolamento (UE) 2019/2124, GU L 321
 del 12.12.2019, pag. 73.
 55. Regolamento (CE) Regolamento (CE) n. 1069/2009 del Parlamento europeo e del
@@ -673,8 +667,7 @@ date di pubblicazione
 Direttiva 2009/158/CE del Consiglio, del 30 novembre 2009, relativa
 alle norme di polizia sanitaria per gli scambi intracomunitari e le
 importazioni in provenienza dai paesi terzi di pollame e uova da cova,
-GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla
-decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
+GU L 343 del 22.12.2009, pag. 74; modificata da ultimo dalla decisione di esecuzione 2011/879/UE, GU L 343 del 23.12.2011,
 pag. 105.
 
 58. ...
@@ -682,10 +675,7 @@ pag. 105.
 n. 206/2010
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o loro
 parti autorizzati a introdurre nell’Unione europea determinati animali
-e carni fresche e che definisce le condizioni di certificazione
-veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal
-regolamento di esecuzione (UE) 2020/386, GU L 73 del 10.3.2020,
-pag. 1.
+e carni fresche e che definisce le condizioni di certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1; modificato da ultimo dal regolamento di esecuzione (UE) 2020/386, GU L 73 del 10.3.2020, pag. 1.
 60. Regolamento (UE) Regolamento (UE) n. 605/2010 della Commissione, del 2 luglio 2010,
 n. 605/2010
 che stabilisce le condizioni sanitarie e di polizia sanitaria e la certificazione veterinaria per l’introduzione nell’Unione europea di latte
@@ -786,7 +776,7 @@ al formato, all’aspetto e alle lingue delle dichiarazioni attestanti il
 rispetto di determinate condizioni di cui al regolamento (UE)
 n. 576/2013 del Parlamento europeo e del Consiglio, GU L 178
 del 28.6.2013, pag. 109; modificato da ultimo dal regolamento di
-esecuzione (UE) 2019/1293, GU L 204 del 2.8.2019, pag. 3.
+esecuzione (UE) 2020/2016, GU L 415 del 10.12.2020, pag. 39.
 
 71. Regolamento di
 esecuzione (UE)
@@ -876,8 +866,7 @@ esecuzione (UE)
 2016/1918
 
 Decisione di esecuzione (UE) 2016/1918 della Commissione, del
-28 ottobre 2016, relativa a talune misure di salvaguardia per la
-malattia del dimagrimento cronico, GU L 296 del 1.11.2016, pag. 21;
+28 ottobre 2016, relativa a talune misure di salvaguardia per la malattia del dimagrimento cronico, GU L 296 del 1.11.2016, pag. 21;
 modificata dalla Decisione di esecuzione (UE) 2017/2181 GU L 307
 del 23.11.2017, pag. 58
 
@@ -916,7 +905,7 @@ di esecuzione (UE) 12 aprile 2018, relativo alle condizioni per l’introduzione
 2018/659
 di equidi vivi e di sperma, ovuli ed embrioni di equidi, GU L 110 del
 30.4.2018, pag. 1; modificato da ultimo dal regolamento di esecuzione
-(UE) 2020/1256, GU L 293 dell’8.9.2020, pag. 5.
+(UE) 2020/1777, GU L 399 del 30.11.2020, pag. 1.
 89. Decisione di
 esecuzione (UE)
 2019/294
@@ -1086,8 +1075,7 @@ consumo umano, da utilizzare per usi esterni alla catena dei mangimi secondo lʼ
 
 Aggiornato dal n. I cpv. 1 dell’O dell’USAV del 13 lug. 2020, in vigore dal 15 lug. 2020
 (RU 2020 2911).
-Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante
-disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo
+Regolamento (UE) n. 142/2011 della Commissione, del 25 febbraio 2011, recante disposizioni di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo
 e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai
 prodotti derivati non destinati al consumo umano e della direttiva 97/78/CE del Consiglio
 per quanto riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla
@@ -1113,14 +1101,12 @@ n. 142/2011.
 
 Modello di dichiarazione per la dichiarazione dellʼimportatore per la spedizione di ossa e prodotti a base di ossa (esclusa la farina di ossa), corna e prodotti a base di corna (esclusa la farina di corna) o zoccoli e prodotti a base di
 zoccoli (esclusa la farina di zoccoli) da non utilizzare come materie prime
-per mangimi, fertilizzanti organici o ammendanti secondo lʼallegato XV
-capoverso 16 del regolamento (UE) n. 142/2011.
+per mangimi, fertilizzanti organici o ammendanti secondo lʼallegato XV capoverso 16 del regolamento (UE) n. 142/2011.
 
 8.
 
 Certificato per la spedizione o il transito di corna e prodotti a base di corna,
-esclusa la farina di corna, e zoccoli e prodotti a base di zoccoli, esclusa la
-farina di zoccoli, destinati alla produzione di fertilizzanti organici o ammendanti secondo lʼallegato XV capoverso 18 del regolamento (CE)
+esclusa la farina di corna, e zoccoli e prodotti a base di zoccoli, esclusa la farina di zoccoli, destinati alla produzione di fertilizzanti organici o ammendanti secondo lʼallegato XV capoverso 18 del regolamento (CE)
 n. 142/2011.
 
 9.
@@ -1328,8 +1314,7 @@ d.
 altri prodotti composti se:
 – non contengono carne, prodotti a base di carne, latte né prodotti a base
 di latte, e
-– sono composti per meno della metà da ovoprodotti o prodotti della
-pesca.
+– sono composti per meno della metà da ovoprodotti o prodotti della pesca.
 
 916.443.106
 
@@ -1457,8 +1442,7 @@ numero.
 
 6
 
-Eventuali modifiche si effettuano depennando le indicazioni erronee e
-aggiungendo la firma e il timbro della persona che rilascia il certificato.
+Eventuali modifiche si effettuano depennando le indicazioni erronee e aggiungendo la firma e il timbro della persona che rilascia il certificato.
 
 7
 
@@ -1591,8 +1575,7 @@ per effettuare i controlli e una capacità dʼarchivio che consenta di immagazzi
 b. una serie di locali comuni comprendenti spogliatoi, gabinetti e lavabi
 per il personale del posto dʼispezione frontaliero, condivisibili unicamente con le altre persone che partecipano ai controlli ufficiali;
 c. una zona chiusa o coperta riservata allo scarico delle partite;
-d. un locale dʼispezione nel quale controllare i prodotti e prelevare i campioni per gli esami successivi; la zona di prelievo dei campioni può
-situarsi nel locale dʼispezione;
+d. un locale dʼispezione nel quale controllare i prodotti e prelevare i campioni per gli esami successivi; la zona di prelievo dei campioni può situarsi nel locale dʼispezione;
 e. una serie di locali o zone di magazzinaggio adeguate per permettere la
 conservazione delle partite sequestrate, a temperatura di refrigerazione
 o di congelazione o a temperatura ambiente, sotto il controllo del veterinario ufficiale in attesa dei risultati dei test di laboratorio o di altri

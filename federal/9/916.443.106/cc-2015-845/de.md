@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/845"
 title: "Verordnung des EDI vom 18. November 2015 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit Drittstaaten (EDAV-DS-EDI)"
 short: "EDAV-DS-EDI"
 lang: "de"
-version: "2020-12-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201204-de-pdf-a.pdf"
+version: "2020-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/845/20201223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-845-20201223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI
 über die Ein-, Durch- und Ausfuhr von Tieren und
 Tierprodukten im Verkehr mit Drittstaaten
 (EDAV-DS-EDI)
-vom 18. November 2015 (Stand am 4. Dezember 2020)
+vom 18. November 2015 (Stand am 23. Dezember 2020)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 5 Absätze 2 und 3, 8 Absatz 3, 13 Absatz 1, 15 Absatz 1,
@@ -243,14 +243,13 @@ vom 30. Jan. 2017 (AS 2017 471), vom 24. März 2017 (AS 2017 1679), vom
 27. Juni 2017 (AS 2017 3635), vom 29. Dez. 2017 (AS 2018 1), vom 27. Sept. 2018
 (AS 2018 3261), vom 27. März 2019 (AS 2019 1049), vom 27. Juni 2019
 (AS 2019 1955), vom 25. Juli 2019 (AS 2019 2271), vom 22. Aug. 2019 (AS 2019 2631),
-vom 31. Okt. 2019 (AS 2019 3301), vom 12. Nov. 2019 (AS 2019 3535), vom
-18. Nov. 2019 (AS 2019 3689), vom 19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019
-(AS 2019 5019), vom 7. Jan. 2020 (AS 2020 35), vom 5. März 2020 (AS 2020 635), vom
-8. April 2020 (AS 2020 1205), Ziff. I Abs. 1 der V des BLV vom 13. Juli 2020
-(AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020 (AS 2020 2921), vom
-4. Aug. 2020 (AS 2020 3505), vom 10. Sept. 2020 (AS 2020 3709), vom 3. Nov. 2020
-(AS 2020 4575), vom 26. Nov. 2020 (AS 2020 4931) und vom 2. Dez. 2020, in Kraft seit
-4. Dez. 2020 (AS 2020 5181).
+vom 12. Nov. 2019 (AS 2019 3535), vom 18. Nov. 2019 (AS 2019 3689), vom
+19. Dez. 2019 (AS 2019 4727), vom 23. Dez. 2019 (AS 2019 5019), vom 5. März 2020
+(AS 2020 635), vom 8. April 2020 (AS 2020 1205), Ziff. I Abs. 1 der V des BLV vom
+13. Juli 2020 (AS 2020 2911), Ziff. I der V des BLV vom 15. Juli 2020 (AS 2020 2921),
+vom 4. Aug. 2020 (AS 2020 3505), vom 3. Nov. 2020 (AS 2020 4575), vom
+26. Nov. 2020 (AS 2020 4931) und vom 21. Dez. 2020, in Kraft seit 23. Dez. 2020
+(AS 2020 6403).
 
 4
 
@@ -552,8 +551,8 @@ hinsichtlich bestimmter Massnahmen zum Schutz gegen die hoch
 pathogene Aviäre Influenza und zur Regelung der Verbringung
 von Heimvögeln, die von ihren Besitzern aus Drittländern mitgeführt
 werden, ABl. L 8 vom 13.1.2007, S. 29; zuletzt geändert
-durch Durchführungsbeschluss (EU) 2019/2214, ABl. L 332
-vom 23.12.2019, S. 166.
+durch Durchführungsbeschluss (EU) 2020/2107, ABl. L 425
+vom 16.12.2020, S. 103.
 
 42. Entscheidung
 2007/82/EG
@@ -629,8 +628,8 @@ zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und
 Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch die
 Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1; zuletzt
-geändert durch Durchführungsverordnung (EU) 2020/1752,
-ABl. L 394 vom 24.11.2020, S. 5.
+geändert durch Durchführungsverordnung (EU) 2020/2083,
+ABl. L 423 vom 15.12.2020, S. 20.
 
 50. ...
 51. Entscheidung
@@ -818,14 +817,14 @@ S. 1.
 70. Durchführungsverordnung (EU)
 Nr. 577/2013
 
-Durchführungsverordnung (EU) Nr. 577/2013 der Kommission vom
-28. Juni 2013 zu den Muster-Identifizierungsdokumenten für die
-Verbringung von Hunden, Katzen und Frettchen zu anderen als
+Durchführungsverordnung (EU) Nr. 577/2013 der Kommission
+vom 28. Juni 2013 zu den Muster-Identifizierungsdokumenten für
+die Verbringung von Hunden, Katzen und Frettchen zu anderen als
 Handelszwecken, zur Erstellung der Listen der Gebiete und Drittländer sowie zur Festlegung der Anforderungen an Format, Layout
 und Sprache der Erklärungen zur Bestätigung der Einhaltung bestimmter Bedingungen gemäss der Verordnung (EU) Nr. 576/2013 des
 Europäischen Parlaments und des Rates, ABl. L 178 vom 28.6.2013,
 S. 109; zuletzt geändert durch Durchführungsverordnung
-(EU) 2019/1293, ABl. L 204 vom 2.8.2019, S. 3.
+(EU) 2020/2016, ABl. L 415 vom 10.12.2020, S. 39.
 
 71. Durchführungsverordnung (EU)
 Nr. 743/2013
@@ -940,12 +939,12 @@ vom 5.3.2018, S. 18; geändert durch Durchführungsbeschluss (EU)
 88. Durchführungsverordnung (EU)
 2018/659
 
-Durchführungsverordnung (EU) 2018/659 der Kommission
-vom 12. April 2018 über die Bestimmungen für den Eingang lebender
+Durchführungsverordnung (EU) 2018/659 der Kommission vom
+12. April 2018 über die Bestimmungen für den Eingang lebender
 Equiden sowie von Sperma, Eizellen und Embryonen von Equiden
-in die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert
-durch Durchführungsverordnung (EU) 2020/1256, ABl. L 293 vom
-8.9.2020, S. 5.
+in die Union, ABl. L 110 vom 30.4.2018, S. 1; zuletzt geändert durch
+Durchführungsverordnung (EU) 2020/1777, ABl. L 399 vom
+30.11.2020, S. 1.
 
 89. Durchführungsbeschluss (EU)
 2019/294
