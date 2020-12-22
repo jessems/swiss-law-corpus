@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-12-17"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2192/show_as_json"
+version: "2020-12-23"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/61/3/versions/2213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und desse
 
 (COVID-19-Verordnung GL)
 
-Vom 31.03.2020 (Stand 17.12.2020)
+Vom 31.03.2020 (Stand 23.12.2020)
 
 Der Regierungsrat,
 
@@ -77,13 +77,7 @@ erlässt:
 
 <sup>1</sup> Zuständige kantonale Behörde für die Bewilligung von Skigebieten gemäss Artikel 5c COVID-19-Verordnung besondere Lage ist das Departement Volkswirtschaft und Inneres.
 
-###### Art. 5d \* Zusätzliche Massnahmen für Veranstaltungen
-
-<sup>1</sup> In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
-
-<sup>2</sup> Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung durchzuführen.
-
-<sup>3</sup> Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
+###### Art. 5d \* …
 
 ###### Art. 5e \* Zusätzliche Massnahmen im öffentlichen Raum
 
@@ -98,6 +92,10 @@ erlässt:
 ###### Art. 6 Erleichterungen \*
 
 <sup>1</sup> Die zuständige kantonale Behörde für die Bewilligung von Erleichterungen gemäss Artikel 7 COVID-19-Verordnung besondere Lage bestimmt sich nach Artikel 5a. \*
+
+###### Art. 6a \* Zustimmungsvorbehalt
+
+<sup>1</sup> Wesentliche Entscheide gemäss den Artikeln 5c und 6 bedürfen der vorgängigen Zustimmung des Regierungsrates.
 
 # 3. Massnahmen gegenüber Einrichtungen der Gesundheitsversorgung
 
@@ -147,9 +145,7 @@ erlässt:
 
 <sup>1</sup> Diese Verordnung gilt bis am 31. Dezember 2020. \*
 
-<sup>2</sup> … \*
-
-<sup>3</sup> Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember 2020. \*
+<sup>2–3</sup> … \*
 
 SBE 2020 06
 
@@ -217,6 +213,9 @@ SBE 2020 06
 | 08.12.2020 | 10.12.2020 | Art. 5e | eingefügt | SBE 2020 36 |
 | 08.12.2020 | 10.12.2020 | Art. 15 Abs. 3 | eingefügt | SBE 2020 36 |
 | 17.12.2020 | 17.12.2020 | Art. 5f | eingefügt | SBE 2020 37 |
+| 22.12.2020 | 23.12.2020 | Art. 5d | aufgehoben | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 6a | eingefügt | SBE 2020 50 |
+| 22.12.2020 | 23.12.2020 | Art. 15 Abs. 3 | aufgehoben | SBE 2020 50 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -241,6 +240,7 @@ SBE 2020 06
 | Art. 5b | 08.12.2020 | 10.12.2020 | aufgehoben | SBE 2020 36 |
 | Art. 5c | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 | Art. 5d | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 5d | 22.12.2020 | 23.12.2020 | aufgehoben | SBE 2020 50 |
 | Art. 5e | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
 | Art. 5f | 17.12.2020 | 17.12.2020 | eingefügt | SBE 2020 37 |
 | Art. 6 | 02.07.2020 | 06.07.2020 | Sachüberschrift geänd. | SBE 2020 22 |
@@ -248,6 +248,7 @@ SBE 2020 06
 | Art. 6 Abs. 1 | 02.07.2020 | 06.07.2020 | geändert | SBE 2020 22 |
 | Art. 6 Abs. 1, a. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
 | Art. 6 Abs. 1, b. | 02.06.2020 | 06.06.2020 | aufgehoben | SBE 2020 19 |
+| Art. 6a | 22.12.2020 | 23.12.2020 | eingefügt | SBE 2020 50 |
 | Art. 7 | 05.05.2020 | 11.05.2020 | Sachüberschrift geänd. | SBE 2020 15 |
 | Art. 7 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 7 Abs. 1 | 05.05.2020 | 11.05.2020 | geändert | SBE 2020 15 |
@@ -282,6 +283,7 @@ SBE 2020 06
 | Art. 15 Abs. 2 | 02.06.2020 | 06.06.2020 | geändert | SBE 2020 19 |
 | Art. 15 Abs. 2 | 02.07.2020 | 06.07.2020 | aufgehoben | SBE 2020 22 |
 | Art. 15 Abs. 3 | 08.12.2020 | 10.12.2020 | eingefügt | SBE 2020 36 |
+| Art. 15 Abs. 3 | 22.12.2020 | 23.12.2020 | aufgehoben | SBE 2020 50 |
 
 [^1]: GS I A/1/1
 [^2]: GS V G/1
