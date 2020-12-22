@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/61/3"
 title: "Verordnung über Massnahmen zur Bekämpfung des Coronavirus (COVID-19) und dessen Auswirkungen im Kanton Glarus"
 lang: "de"
-version: "2020-12-17"
-source: "https://www.lexfind.ch/tolv/192310/de"
+version: "2020-12-23"
+source: "https://www.lexfind.ch/tolv/192422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32379"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über Massnahmen zur Bekämpfung des
 Coronavirus (COVID-19) und dessen Auswirkungen im
 Kanton Glarus
 (COVID-19-Verordnung GL)
-Vom 31. März 2020 (Stand 17. Dezember 2020)
+Vom 31. März 2020 (Stand 23. Dezember 2020)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Absatz 1 Buchstabe d der Verfassung des Kantons
@@ -138,18 +138,7 @@ Volkswirtschaft und Inneres.
 
 Art. 5d *
 
-Zusätzliche Massnahmen für Veranstaltungen
-
-In Abweichung von Artikel 6 Absatz 1 COVID-19-Verordnung besondere
-Lage ist die Durchführung von Veranstaltungen mit über 10 Personen verboten.
-2
-Nicht mitzuzählen sind dabei Personen, die im Rahmen ihrer beruflichen
-Tätigkeit an der Veranstaltung mitwirken oder helfen, die Veranstaltung
-durchzuführen.
-3
-Vom Verbot nach Absatz 1 nicht erfasst sind Veranstaltungen gemäss den
-Artikeln 6c–6f COVID-19-Verordnung besondere Lage sowie religiöse Veranstaltungen und Beerdigungen. Für diese Veranstaltungen gelten die Vorgaben des Bundes.
-1
+……
 
 Art. 5e *
 
@@ -180,6 +169,13 @@ a. * ……
 b. * ……
 1
 
+Art. 6a *
+
+Zustimmungsvorbehalt
+
+Wesentliche Entscheide gemäss den Artikeln 5c und 6 bedürfen der vorgängigen Zustimmung des Regierungsrates.
+1
+
 3. Massnahmen gegenüber Einrichtungen der
 Gesundheitsversorgung
 Art. 7 *
@@ -189,13 +185,14 @@ Art. 7 *
 Art. 8 *
 
 ……
-3
 
-VIII A/61/3
 Art. 9 *
 
 ……
 
+3
+
+VIII A/61/3
 4. Wirtschaftliche Massnahmen
 Art. 10
 
@@ -237,6 +234,7 @@ der Massnahmen zur Bekämpfung des Coronavirus auf die institutionelle familiene
 
 5. Massnahmen in der kantonalen Verwaltung
 Art. 12 *
+
 1)
 2)
 
@@ -270,8 +268,7 @@ Diese Verordnung gilt bis am 31. Dezember 2020. *
 2
 …… *
 3
-Die Bestimmungen der Artikel 5d und 5e gelten bis am 23. Dezember
-2020. *
+…… *
 1
 
 5
@@ -892,6 +889,36 @@ eingefügt
 
 SBE 2020 37
 
+22.12.2020
+
+23.12.2020
+
+Art. 5d
+
+aufgehoben
+
+SBE 2020 50
+
+22.12.2020
+
+23.12.2020
+
+Art. 6a
+
+eingefügt
+
+SBE 2020 50
+
+22.12.2020
+
+23.12.2020
+
+Art. 15 Abs. 3
+
+aufgehoben
+
+SBE 2020 50
+
 7
 
 VIII A/61/3
@@ -1087,6 +1114,16 @@ eingefügt
 
 SBE 2020 36
 
+Art. 5d
+
+22.12.2020
+
+23.12.2020
+
+aufgehoben
+
+SBE 2020 50
+
 Art. 5e
 
 08.12.2020
@@ -1156,6 +1193,16 @@ Art. 6 Abs. 1, b.
 aufgehoben
 
 SBE 2020 19
+
+Art. 6a
+
+22.12.2020
+
+23.12.2020
+
+eingefügt
+
+SBE 2020 50
 
 Art. 7
 
@@ -1257,6 +1304,19 @@ geändert
 
 SBE 2020 15
 
+8
+
+VIII A/61/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 7 Abs. 2
 
 09.06.2020
@@ -1276,19 +1336,6 @@ Art. 7 Abs. 2, c.
 geändert
 
 SBE 2020 15
-
-8
-
-VIII A/61/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 7 Abs. 2, d.
 
@@ -1509,5 +1556,15 @@ Art. 15 Abs. 3
 eingefügt
 
 SBE 2020 36
+
+Art. 15 Abs. 3
+
+22.12.2020
+
+23.12.2020
+
+aufgehoben
+
+SBE 2020 50
 
 9
