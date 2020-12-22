@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2020-11-11"
-source: "https://www.lexfind.ch/tolv/191916/fr"
+version: "2020-12-23"
+source: "https://www.lexfind.ch/tolv/192418/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -435,6 +435,12 @@ Art. 63 Signature collective à deux
 deux.
 2 La liste des personnes autorisées à signer collectivement à deux, sur laquelle figure un modèle de signatures, est adressée au département pour information ainsi qu'au département
 des finances et des ressources humaines (3) dans le cadre de la tenue des comptes.
+Art. 63A(7) Vérification des analyses de l’égalité des salaires au sein des communes et groupements intercommunaux de droit public
+1 Les communes et groupements intercommunaux de droit public qui emploient 100 personnes au moins peuvent, en vue de la vérification formelle de l’analyse de l’égalité des salaires
+menée en leur sein, mandater à leur choix une entreprise de révision agréée au sens de l’article 13d, alinéa 1, lettre a, une organisation au sens de l’article 13d, alinéa 1, lettre b, ou une
+représentation des travailleurs au sens de l’article 13d, alinéa 1, lettre b, de la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995.
+2 Les personnes en apprentissage ne sont pas comptabilisées dans l'effectif de 100 personnes.
+3 Les communes et groupements intercommunaux de droit public publient les résultats détaillés de l'analyse de l'égalité des salaires et de sa vérification.
 
 Section 1 Contrôles par le conseil municipal
 Art. 64 Commission des finances
@@ -491,7 +497,6 @@ Art. 76 Clause abrogatoire
 Le règlement d’application de la loi sur l’administration des communes, du 31 octobre 1984, est abrogé.
 Art. 77 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2018.
-
 Art. 78 Dispositions transitoires
 1 Les dispositions du présent règlement sont applicables au budget 2018.
 2 Les dispositions du présent règlement ne sont pas applicables aux comptes annuels 2017.
@@ -518,6 +523,7 @@ Entrée en vigueur
 15.11.2018
 14.05.2019
 04.11.2020
+16.12.2020
 
 05.08.2017
 01.01.2019
@@ -525,6 +531,7 @@ Entrée en vigueur
 15.11.2018
 14.05.2019
 11.11.2020
+23.12.2020
 
 Modifications :
 1. n. : 1/3i, 6A
@@ -533,3 +540,4 @@ Modifications :
 4. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 5. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 6. n. : 5A
+7. n. : 63A
