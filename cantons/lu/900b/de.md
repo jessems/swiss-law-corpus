@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3664/show_as_json"
+version: "2020-12-24"
+source: "https://srl.lu.ch/api/de/texts_of_law/900b/versions/3696/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie
 
-vom 09.12.2020 (Stand 01.12.2020)
+vom 09.12.2020 (Stand 24.12.2020)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -76,7 +76,7 @@ beschliesst:
 - a. eine Beteiligung des Bundes, von Kantonen oder Gemeinden mit mehr als 12 000 Einwohnerinnen und Einwohnern am Kapital des Unternehmens von insgesamt mehr als 10 Prozent,
 - b. keine Ausübung von Geschäftstätigkeiten und keine Beschäftigung von Personal im Kanton Luzern (Domizilgesellschaft),
 - c. laufendes Konkurs- oder Liquidationsverfahren,
-- d. Anspruch auf andere Covid-19-Finanzhilfen des Bundes,
+- d. \* …
 - e. durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht festgesetzten Betrag,
 - f. laufendes Betreibungsverfahren für Sozialversicherungsbeiträge,
 - g. Umsatzreduktion von weniger als 40 Prozent gemäss Selbstdeklaration.
@@ -184,12 +184,14 @@ G 2020-097
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 09.12.2020 | 01.12.2020 | Erstfassung | G 2020-097 |
+| § 7 Abs. 3, d. | 23.12.2020 | 24.12.2020 | aufgehoben | G 2021-002 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 09.12.2020 | 01.12.2020 | Erlass | Erstfassung | G 2020-097 |
+| 23.12.2020 | 24.12.2020 | § 7 Abs. 3, d. | aufgehoben | G 2021-002 |
 
 [^1]: SR 818.102
 [^2]: SR 951.262
