@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2020-12-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/2899/show_as_json"
+version: "2020-12-24"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/961.212/versions/2946/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19
 
 (SonderV 20-2)
 
-Vom 15.04.2020 (Stand 01.12.2020)
+Vom 15.04.2020 (Stand 24.12.2020)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -32,7 +32,7 @@ beschliesst:
 - a) \* …
 - b) \* …
 - c) \* …
-- d) \* Ausfallentschädigungen und Beiträge an Transformationsprojekte zu Gunsten von aargauischen Kulturunternehmen
+- d) \* Ausfallentschädigungen und Beiträge an Transformationsprojekte zu Gunsten von aargauischen Kulturunternehmen und Kulturschaffende
 - e) \* …
 - f) \* Entschädigungen im freiwilligen Schulsport,
 - g) \* Härtefallmassnahmen gemäss der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020[^2],
@@ -66,6 +66,10 @@ beschliesst:
 ###### § 7a \* Härtefallmassnahmen gemäss Covid-19-Härtefallverordnung
 
 <sup>1</sup> Der Kanton gewährt Unternehmen, welche die Anforderungen des 2. Abschnitts der Covid-19-Härtefallverordnung erfüllen, auf Gesuch hin rückzahlbare Darlehen, Bürgschaften oder Kreditausfallgarantien oder nicht rückzahlbare Beiträge, die den Anforderungen des 3. Abschnitts der Covid-19-Härtefallverordnung entsprechen.
+
+<sup>1<sup>bis</sup></sup> In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton Härtefallmassnahmen auch an Unternehmen, deren Jahresumsatz 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19-Epidemie nachweislich unter 75 % des durchschnittlichen Jahresumsatzes der Jahre 2018 und 2019 liegt. \*
+
+<sup>1<sup>ter</sup></sup> Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 von Fr. 50'000.– bis Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höhe von maximal 10 % des durchschnittlichen Jahresumsatzes 2018 und 2019 gewährt. \*
 
 <sup>2</sup> Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. März 2020 gegründet wurden und Sitz im Kanton Aargau haben.
 
@@ -127,7 +131,7 @@ beschliesst:
 
 <sup>2</sup> Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von Bund und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem Datenaustausch zuzustimmen.
 
-# 3. Ausfallentschädigungen und Beiträge an Transformationsprojekte für Kulturunternehmen \*
+# 3. Ausfallentschädigungen für Kulturunternehmen und Kulturschaffende und Beiträge an Transformationsprojekte \*
 
 ###### § 13 Ausfallentschädigungen und Beiträge an Transformationsprojekte gemäss COVID-19-Kulturverordnung \*
 
@@ -256,6 +260,10 @@ Trivigno
 | 16.12.2020 | 01.12.2020 | Titel 3<sup>quinquies</sup>. | eingefügt | 2020/15-26 |
 | 16.12.2020 | 01.12.2020 | § 13d | eingefügt | 2020/15-26 |
 | 16.12.2020 | 01.12.2020 | Anhang 01 | aufgehoben | 2020/15-26 |
+| 23.12.2020 | 24.12.2020 | § 1 Abs. 1, lit. d) | geändert | 2020/16-01 |
+| 23.12.2020 | 24.12.2020 | § 7a Abs. 1<sup>bis</sup> | eingefügt | 2020/16-01 |
+| 23.12.2020 | 24.12.2020 | § 7a Abs. 1<sup>ter</sup> | eingefügt | 2020/16-01 |
+| 23.12.2020 | 24.12.2020 | Titel 3. | geändert | 2020/16-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -269,6 +277,7 @@ Trivigno
 | § 1 Abs. 1, lit. c) | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
 | § 1 Abs. 1, lit. d) | 06.05.2020 | 11.05.2020 | geändert | 2020/7-01 |
 | § 1 Abs. 1, lit. d) | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
+| § 1 Abs. 1, lit. d) | 23.12.2020 | 24.12.2020 | geändert | 2020/16-01 |
 | § 1 Abs. 1, lit. e) | 06.05.2020 | 11.05.2020 | eingefügt | 2020/7-01 |
 | § 1 Abs. 1, lit. e) | 17.06.2020 | 22.06.2020 | geändert | 2020/9-14 |
 | § 1 Abs. 1, lit. e) | 16.12.2020 | 01.12.2020 | aufgehoben | 2020/15-26 |
@@ -298,6 +307,8 @@ Trivigno
 | § 7 Abs. 3, lit. a) | 06.05.2020 | 11.05.2020 | aufgehoben | 2020/7-01 |
 | § 7 Abs. 5 | 23.09.2020 | 30.09.2020 | geändert | 2020/13-01 |
 | § 7a | 16.12.2020 | 01.12.2020 | eingefügt | 2020/15-26 |
+| § 7a Abs. 1<sup>bis</sup> | 23.12.2020 | 24.12.2020 | eingefügt | 2020/16-01 |
+| § 7a Abs. 1<sup>ter</sup> | 23.12.2020 | 24.12.2020 | eingefügt | 2020/16-01 |
 | § 8 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 8 Abs. 3 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 9 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
@@ -309,6 +320,7 @@ Trivigno
 | § 10 Abs. 3 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | § 11 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | Titel 3. | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
+| Titel 3. | 23.12.2020 | 24.12.2020 | geändert | 2020/16-01 |
 | § 13 | 16.12.2020 | 01.12.2020 | Titel geändert | 2020/15-26 |
 | § 13 Abs. 1 | 16.12.2020 | 01.12.2020 | geändert | 2020/15-26 |
 | Titel 3<sup>bis</sup>. | 06.05.2020 | 11.05.2020 | eingefügt | 2020/7-01 |
