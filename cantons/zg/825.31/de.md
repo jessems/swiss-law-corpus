@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "825.31"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/103561/de"
+version: "2020-12-24"
+source: "https://www.lexfind.ch/tolv/192425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19952"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Vollziehungsverordnung zum Bundesgesetz über die
 Bekämpfung übertragbarer Krankheiten des Menschen
-Vom 8. Juli 1980 (Stand 1. Oktober 2009)
+Vom 8. Juli 1980 (Stand 24. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Bundesgesetzes über die Bekämpfung übertragbarer
@@ -166,20 +166,23 @@ Die Gesundheitsdirektion kann auf Antrag des Kantonsarztes andere geeignete Räu
 Bestimmte Berufe oder Tätigkeiten
 1
 Personen, die Berufe oder Tätigkeiten gemäss § 11 Abs. 1 dieser Verordnung ausüben (ohne Schüler), unterstehen einer verschärften Kontrolle gemäss Art. 19 des Epidemiengesetzes.
+2
+Das Ausstellen oder das öffentliche Anbieten von Attesten, Zeugnissen
+oder Bestätigungen anderer Art, wonach eine Person aus gesundheitlichen
+oder anderen Gründen keine Maske tragen könne, ist verboten. Ausgenommen ist das Ausstellen ärztlicher Zeugnisse durch Ärztinnen und Ärzte mit
+Bewilligung zur Tätigkeit in eigener fachlicher Verantwortung nach einer
+klinischen Untersuchung der Patientin oder des Patienten. *
+4
+
+825.31
 § 9*
 Impfung
 1
 Allen Kantonseinwohnern werden die in der bundesrätlichen Verordnung
 über die kostenlosen Impfungen vorgesehenen Schutzimpfungen angeboten
 (Art. 23 Abs. 1 des Epidemiengesetzes).
-
-4
-
-825.31
 2
-
 Die Impfungen sind freiwillig (Art. 23 Abs. 2 des Epidemiengesetzes).
-
 § 10
 Tuberkulosefürsorge
 1
@@ -214,14 +217,14 @@ bei übertragbaren Krankheiten, sofern sie vom Kantonsarzt angeordnet worden sin
 a) Kosten für Untersuchungen an hygienisch-mikrobiologischen Vertragsinstituten;
 b) Kosten für Röntgenuntersuchungen;
 c) Kosten für den behandelnden Arzt gemäss Krankenkassentarif.
+5
+
+825.31
 § 14 *
 Kosten für Tuberkuloseuntersuchungen
 1
 Die Untersuchungskosten gemäss § 11 dieser Verordnung trägt der
 Kanton.
-5
-
-825.31
 § 15 *
 
 …
@@ -250,7 +253,6 @@ Gemeinden erfolgenden Schutzimpfungen gegen die Tuberkulose vom
 Inkrafttreten
 1
 Diese Verordnung tritt nach der Genehmigung durch den Bundesrat 8) sofort in Kraft.
-
 1)
 2)
 3)
@@ -294,6 +296,7 @@ Beschluss
 15.09.2009
 15.09.2009
 15.09.2009
+23.12.2020
 
 Inkrafttreten
 14.08.1980
@@ -315,6 +318,7 @@ Inkrafttreten
 01.10.2009
 01.10.2009
 01.10.2009
+24.12.2020
 
 Element
 Erlass
@@ -336,6 +340,7 @@ Erlass
 § 4 Abs. 1, a)
 § 4 Abs. 1, b)
 § 4 Abs. 1, c)
+§ 8 Abs. 2
 
 Änderung
 Erstfassung
@@ -357,6 +362,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 
 GS Fundstelle
 GS 21, 477
@@ -378,6 +384,7 @@ GS 30, 257
 GS 30, 257
 GS 30, 257
 GS 30, 257
+GS 2020/098
 
 7
 
@@ -398,6 +405,7 @@ Erlass
 § 4 Abs. 1, b)
 § 4 Abs. 1, c)
 § 7 Abs. 2
+§ 8 Abs. 2
 §9
 § 11
 § 11 Abs. 1
@@ -421,6 +429,7 @@ Beschluss
 15.09.2009
 15.09.2009
 22.12.1998
+23.12.2020
 20.01.1987
 08.11.1988
 22.12.1998
@@ -442,6 +451,7 @@ Inkrafttreten
 01.10.2009
 01.10.2009
 01.01.1999
+24.12.2020
 06.03.1987
 14.02.1989
 01.01.1999
@@ -463,6 +473,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 geändert
@@ -484,6 +495,7 @@ GS 30, 257
 GS 30, 257
 GS 30, 257
 GS 26, 191
+GS 2020/098
 GS 23, 3
 GS 23, 271
 GS 26, 191
