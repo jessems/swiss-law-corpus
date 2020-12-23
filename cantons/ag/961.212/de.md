@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "961.212"
 title: "Sonderverordnung 2 zur Abfederung der wirtschaftlichen Auswirkungen der COVID-19-Pandemie"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192314/de"
+version: "2020-12-24"
+source: "https://www.lexfind.ch/tolv/192411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32466"
 format: "pdf"
 ---
@@ -13,27 +13,26 @@ format: "pdf"
 
 Sonderverordnung 2 zur Abfederung der wirtschaftlichen
 Auswirkungen der COVID-19-Pandemie (SonderV 20-2)
-Vom 15. April 2020 (Stand 1. Dezember 2020)
+Vom 15. April 2020 (Stand 24. Dezember 2020)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 91 Abs. 4 der Kantonsverfassung und Art. 6 Abs. 1 der Verordnung
-über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19-Kulturverordnung) vom 14. Oktober 2020 1), *
+über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz (Covid-19Kulturverordnung) vom 14. Oktober 2020 1), *
 beschliesst:
 
 1. Einleitung
 § 1
 Zweck und Geltungsbereich
-1
-Diese Verordnung bezweckt, komplementär zu den Bundesmassnahmen schwerwiegende wirtschaftliche Störungen infolge der Coronavirus-Pandemie zu vermeiden durch: *
+1 Diese Verordnung bezweckt, komplementär zu den Bundesmassnahmen schwerwiegende wirtschaftliche Störungen infolge der Coronavirus-Pandemie zu vermeiden durch: *
 a) * …
 b) * …
 c) * …
 d) * Ausfallentschädigungen und Beiträge an Transformationsprojekte zu Gunsten
-von aargauischen Kulturunternehmen
+von aargauischen Kulturunternehmen und Kulturschaffende
 e) * …
 f) * Entschädigungen im freiwilligen Schulsport,
 g) * Härtefallmassnahmen gemäss der Verordnung über Härtefallmassnahmen für
-Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19-Härtefallverordnung) vom 25. November 2020 2),
+Unternehmen in Zusammenhang mit der Covid-19-Epidemie (Covid-19Härtefallverordnung) vom 25. November 2020 2),
 
 1)
 2)
@@ -48,10 +47,9 @@ AGS 2020/5-10
 
 961.212
 h) * Solidarbürgschaften gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über
-Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19Verordnung Mannschaftssport) vom 4. November 2020 3),
+Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19Verordnung Mannschaftssport) vom 4. November 2020 1),
 i) * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession.
-2
-Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die
+2 Es besteht kein Rechtsanspruch auf Leistungen gemäss dieser Verordnung. Die
 Ausrichtung von Leistungen erfolgt nur im Rahmen der vorhandenen Mittel und in
 der Reihenfolge der eingegangenen Gesuche.
 § 2*
@@ -81,7 +79,7 @@ der Reihenfolge der eingegangenen Gesuche.
 2.4 Leistungen für Härtefälle
 § 7*
 
-3)
+1)
 
 2
 
@@ -91,120 +89,102 @@ SR 415.022
 
 961.212
 § 7a * Härtefallmassnahmen gemäss Covid-19-Härtefallverordnung
-1
-Der Kanton gewährt Unternehmen, welche die Anforderungen des 2. Abschnitts
+1 Der Kanton gewährt Unternehmen, welche die Anforderungen des 2. Abschnitts
 der Covid-19-Härtefallverordnung erfüllen, auf Gesuch hin rückzahlbare Darlehen,
 Bürgschaften oder Kreditausfallgarantien oder nicht rückzahlbare Beiträge, die den
 Anforderungen des 3. Abschnitts der Covid-19-Härtefallverordnung entsprechen.
-2
-Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und
+1bis In Abweichung zu Art. 5 Covid-19-Härtefallverordnung gewährt der Kanton
+Härtefallmassnahmen auch an Unternehmen, deren Jahresumsatz 2020 im Zusammenhang mit behördlich angeordneten Massnahmen zur Bekämpfung der Covid-19Epidemie nachweislich unter 75 % des durchschnittlichen Jahresumsatzes der Jahre
+2018 und 2019 liegt. *
+1ter Bei Umsätzen im Durchschnitt der Jahre 2018 und 2019 von Fr. 50'000.– bis
+Fr. 100'000.– werden ausschliesslich nicht rückzahlbare Beiträge in der Höhe von
+maximal 10 % des durchschnittlichen Jahresumsatzes 2018 und 2019 gewährt. *
+2 Als gesuchsberechtigte Unternehmen gelten alle Einzelfirmen, Kollektiv- und
 Kommanditgesellschaften sowie alle juristischen Personen, die vor dem 1. März
 2020 gegründet wurden und Sitz im Kanton Aargau haben.
-3
-Gesuche sind bis spätestens 30. April 2021 über das elektronische Behördenportal
+3 Gesuche sind bis spätestens 30. April 2021 über das elektronische Behördenportal
 einzureichen.
-4
-Für die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19-Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons zu berücksichtigen.
-5
-Die Kreditausfallgarantien des Kantons zugunsten der Geschäftsbanken von aargauischen Unternehmen betragen 100 % des Kredits.
+4 Für
+die Berechnung des Umsatzrückgangs gemäss Art. 5 Covid-19Härtefallverordnung sind bereits geleistete Sofort- und Direktzahlungen des Kantons
+zu berücksichtigen.
+5 Die Kreditausfallgarantien des Kantons zugunsten der Geschäftsbanken von aargauischen Unternehmen betragen 100 % des Kredits.
 6
-In den Darlehens-, Bürgschafts- und Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlbaren Beiträge werden geeignete Bedingungen und Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte, Meldepflichten und Sicherheiten, festgelegt.
+In den Darlehens-, Bürgschafts- und Garantieverträgen beziehungsweise Verfügungen über die nicht rückzahlbaren Beiträge werden geeignete Bedingungen und
+Auflagen zur Missbrauchsbekämpfung, namentlich Rückforderungsvorbehalte,
+Meldepflichten und Sicherheiten, festgelegt.
 
 2.5 Vollzug
 § 8
 Aufgabenübertragung an die Hightech Zentrum Aargau AG
-1
-Der Vollzug der Leistungen für Härtefälle gemäss § 7a ist der Hightech Zentrum
+1 Der Vollzug der Leistungen für Härtefälle gemäss § 7a ist der Hightech Zentrum
 Aargau AG mit Sitz in Brugg übertragen. *
-2
-Die Hightech Zentrum Aargau AG kann Dritte zur Unterstützung bei Beratung und
+2 Die Hightech Zentrum Aargau AG kann Dritte zur Unterstützung bei Beratung und
 Gesuchsbearbeitung beiziehen.
-3
-Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Leistungen
+3 Die Hightech Zentrum Aargau AG stellt über die Gesuche betreffend Leistungen
 für Härtefälle gemäss § 7a Antrag an das Departement Volkswirtschaft und Inneres
 (DVI). *
-4
-Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
+4 Der Kanton übernimmt die Verwaltungskosten, die der Hightech Zentrum Aargau
 AG durch die Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Hightech Zentrum Aargau AG und dem Kanton geschlossene Vertrag.
-§ 9
-Abwicklungsgesellschaft
-1
-Zum Vollzug der Kreditausfallgarantien gemäss § 7a zieht der Kanton eine private
-Treuhandgesellschaft als Stellvertreterin bei (Abwicklungsgesellschaft). *
-2
-Die kreditgebende Geschäftsbank meldet der Abwicklungsgesellschaft vorgesehene
-Kreditauszahlungen. Stellt die Abwicklungsgesellschaft eine Mehrfacherfassung
-fest, informiert sie umgehend die Geschäftsbank, damit sie die Kredite nicht ausbezahlt. *
+
 3
 
 961.212
-3
-
-Die Abwicklungsgesellschaft unterstützt die Hightech Zentrum Aargau AG bei der
+§ 9
+Abwicklungsgesellschaft
+1 Zum Vollzug der Kreditausfallgarantien gemäss § 7a zieht der Kanton eine private
+Treuhandgesellschaft als Stellvertreterin bei (Abwicklungsgesellschaft). *
+2 Die kreditgebende Geschäftsbank meldet der Abwicklungsgesellschaft vorgesehene Kreditauszahlungen. Stellt die Abwicklungsgesellschaft eine Mehrfacherfassung
+fest, informiert sie umgehend die Geschäftsbank, damit sie die Kredite nicht ausbezahlt. *
+3 Die Abwicklungsgesellschaft unterstützt die Hightech Zentrum Aargau AG bei der
 Beratung und Antragsstellung für Leistungen für Härtefälle gemäss § 7a. *
-4
-Die Abwicklungsgesellschaft berichtet dem DVI und dem Departement Finanzen
+4 Die Abwicklungsgesellschaft berichtet dem DVI und dem Departement Finanzen
 und Ressourcen (DFR) gemeinsam halbjährlich über Anzahl und Höhe der unter der
-Kreditausfallgarantie gezogenen Kredite und über die von den Banken für diese Kredite gemachten Rückstellungen. *
-5
-Der Kanton übernimmt die Verwaltungskosten, die der Abwicklungsgesellschaft
+Kreditausfallgarantie gezogenen Kredite und über die von den Banken für diese
+Kredite gemachten Rückstellungen. *
+5 Der Kanton übernimmt die Verwaltungskosten, die der Abwicklungsgesellschaft
 aufgrund der Aufgabenerfüllung entstehen. Massgeblich ist der zwischen der Abwicklungsgesellschaft und dem Kanton geschlossene Vertrag.
 § 10
 
 Aufgaben der kreditgebenden Geschäftsbanken der aargauischen Unternehmen
-1
-Die kreditgebenden Geschäftsbanken der aargauischen Unternehmen prüfen die
+1 Die kreditgebenden Geschäftsbanken der aargauischen Unternehmen prüfen die
 Voraussetzungen für die Gewährung von Krediten mit kantonaler Kreditausfallgarantie gemäss § 7a. *
-2
-Sie melden der Abwicklungsgesellschaft vorgesehene Kreditauszahlungen. *
-3
-Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
+2 Sie melden der Abwicklungsgesellschaft vorgesehene Kreditauszahlungen. *
+3 Sie berichten der Abwicklungsgesellschaft periodisch über Amortisations- und
 Zinszahlungsrückstände der gemäss § 7a gewährten Kredite. *
-4
-Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen
-Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen
+4 Die Rechte und Pflichten der kreditgebenden Geschäftsbanken der aargauischen
+Unternehmen und ihr Verhältnis zum Kanton richten sich im Übrigen nach dem
+zwischen dem Kanton Aargau und verschiedenen Banken abgeschlossenen globalen
 Kreditausfallgarantievertrag.
 § 11
 Aufgaben der Departemente DVI und DFR
-1
-Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend
-Gesuche betreffend Leistungen für Härtefälle gemäss § 7a. Es weist das DFR zur
-Zahlung zugunsten des unterstützten Unternehmens an. *
-2
-Bei ganz oder teilweise abgewiesenen Gesuchen gemäss Abs. 1 erlässt das DVI
+1 Das DVI entscheidet über die Anträge der Hightech Zentrum Aargau AG betreffend Gesuche betreffend Leistungen für Härtefälle gemäss § 7a. Es weist das DFR
+zur Zahlung zugunsten des unterstützten Unternehmens an. *
+2 Bei ganz oder teilweise abgewiesenen Gesuchen gemäss Abs. 1 erlässt das DVI
 einen begründeten Entscheid mit Rechtsmittelbelehrung. Rechtsmittelinstanz ist der
 Regierungsrat.
-3
-Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
+3 Das DVI widerruft die Entscheide betreffend Sofortzahlungen und Leistungen für
 Härtefälle, wenn im Rahmen der Selbstdeklaration falsche Angaben gemacht wurden.
+4 Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderlichen Zahlungen vor.
 4
-Das DFR nimmt die gemäss den Anweisungen des DVI gemäss Abs. 1 erforderli chen Zahlungen vor.
+
+961.212
 § 12
 Entbindung von Geheimhaltungsvorschriften und Datenschutz
-1
-Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
+1 Damit die Angaben der Gesuche um finanzielle Unterstützung überprüft werden
 können, hat das gesuchstellende aargauische Unternehmen die Hightech Zentrum
 Aargau AG, die kreditgebende Bank und die zuständigen Amtsstellen von Bund und
 Kanton sowie die Abwicklungsgesellschaft von den Geheimhaltungsvorschriften,
 insbesondere vom Bankkunden-, Steuer- und Amtsgeheimnis zu entbinden.
-4
+2 Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von Bund
+und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem Datenaustausch zuzustimmen.
 
-961.212
-2
-
-Zur Erfüllung der Aufgaben gemäss dieser Verordnung können die Hightech
-Zentrum Aargau AG, die kreditgebenden Banken, die zuständigen Amtsstellen von
-Bund und Kanton sowie die Abwicklungsgesellschaft untereinander die notwendigen Daten austauschen. Das gesuchstellende aargauische Unternehmen hat diesem
-Datenaustausch zuzustimmen.
-
-3. Ausfallentschädigungen und Beiträge an
-Transformationsprojekte für Kulturunternehmen *
+3. Ausfallentschädigungen für Kulturunternehmen und
+Kulturschaffende und Beiträge an Transformationsprojekte *
 § 13
 
 Ausfallentschädigungen und Beiträge an Transformationsprojekte gemäss
 COVID-19-Kulturverordnung *
-1
-Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10
+1 Das Departement Bildung, Kultur und Sport (BKS) ist zuständig für die Behandlung von Gesuchen um Ausrichtung von Ausfallentschädigungen und von Finanzhilfen zur Unterstützung von Transformationsprojekten gemäss den Artikeln 6 und 10
 der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
 (Covid-19-Kulturverordnung) vom 14. Oktober 2020 1). *
 
@@ -213,14 +193,12 @@ der Verordnung über die Massnahmen im Kulturbereich gemäss Covid-19-Gesetz
 
 3ter. Entschädigungen im freiwilligen Schulsport *
 § 13b * Gewährung von Entschädigungen im freiwilligen Schulsport
-1
-Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
+1 Der Kanton richtet allen Leiterinnen und Leitern von bewilligten Schulsportkursen,
 die während respektive wegen der Coronavirus-Pandemie nicht vollumfänglich
 durchgeführt werden konnten, eine Entschädigung von pauschal Fr. 735.– pro Kurs
 mit 60-minütigen Lektionen beziehungsweise von pauschal Fr. 945.– pro Kurs mit
 90-minütigen Lektionen aus.
-2
-Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots
+2 Die Auszahlungen der Entschädigungen erfolgen nach Abschluss des Angebots
 über den J+S-Schulcoach durch den Kanton.
 
 1)
@@ -232,17 +210,14 @@ SR 442.15
 961.212
 3quater. Solidarbürgschaften im Sport *
 § 13c * Solidarbürgschaften im Sport
-1
-Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen
-im Bereich des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020 2)) Sicherheiten in Form von Solidarbürgschaften leisten.
+1 Das BKS kann gemäss Art. 4 Abs. 2 lit. b Ziff. 5 der Verordnung über Massnahmen im Bereich des professionellen und semiprofessionellen Mannschaftssports zur
+Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport) vom 4. November 2020 1)) Sicherheiten in Form von Solidarbürgschaften leisten.
 
 3quinquies. Beiträge an touristische Angebote mit einer
 Personenbeförderungskonzession *
 § 13d * Beiträge an touristische Angebote mit einer Personenbeförderungskonzession
-1
-Der Kanton richtet touristischen Angeboten mit einer Personenbeförderungskonzession auf Gesuch hin finanzielle Beiträge aus.
-2
-Finanzielle Beiträge des Kantons setzen voraus, dass
+1 Der Kanton richtet touristischen Angeboten mit einer Personenbeförderungskonzession auf Gesuch hin finanzielle Beiträge aus.
+2 Finanzielle Beiträge des Kantons setzen voraus, dass
 a)
 die COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis
 30. September 2020 nach Abzug aller Reserven den in den Geschäftsjahren
@@ -250,26 +225,25 @@ die COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis
 b)
 das Unternehmen für die Geschäftsjahre 2020 und 2021 keine Dividenden
 ausschüttet.
-3
-Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen,
+3 Der Kanton gewährt finanzielle Beiträge im Umfang der COVID-19-bedingten
+finanziellen Ausfälle in der Zeit vom 1. März bis 30. September 2020 unter Berücksichtigung der zumutbaren Kosteneinsparungen, der Kurzarbeitsentschädigungen,
 der anrechenbaren Reserven und eines angemessenen erwarteten Gewinns der
 nächsten Jahre.
-4
-Das DVI entscheidet über die Gesuche.
+4 Das DVI entscheidet über die Gesuche.
 
-4. Schlussbestimmungen
-§ 14
-Inkrafttreten und Dauer
-1
-Diese Verordnung tritt am 20. April 2020 in Kraft. Sie gilt für die Dauer von längstens zwei Jahren ab Inkrafttreten. Sie kann nicht verlängert werden.
-
-2)
+1)
 
 6
 
 SR 415.022
 
 961.212
+
+4. Schlussbestimmungen
+§ 14
+Inkrafttreten und Dauer
+1 Diese Verordnung tritt am 20. April 2020 in Kraft. Sie gilt für die Dauer von längstens zwei Jahren ab Inkrafttreten. Sie kann nicht verlängert werden.
+
 Aarau, 15. April 2020
 
 Regierungsrat Aargau
@@ -345,6 +319,7 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+23.12.2020
 
 8
 
@@ -410,6 +385,7 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 01.12.2020
+24.12.2020
 
 Element
 § 1 Abs. 1, lit. d)
@@ -473,6 +449,7 @@ Titel 3quater.
 Titel 3quinquies.
 § 13d
 Anhang 01
+§ 1 Abs. 1, lit. d)
 
 Änderung
 geändert
@@ -536,6 +513,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2020/7-01
@@ -599,6 +577,35 @@ AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
+AGS 2020/16-01
+
+961.212
+Beschluss
+23.12.2020
+23.12.2020
+23.12.2020
+
+Inkrafttreten
+24.12.2020
+24.12.2020
+24.12.2020
+
+Element
+§ 7a Abs. 1bis
+§ 7a Abs. 1ter
+Titel 3.
+
+Änderung
+eingefügt
+eingefügt
+geändert
+
+AGS Fundstelle
+AGS 2020/16-01
+AGS 2020/16-01
+AGS 2020/16-01
+
+9
 
 961.212
 
@@ -611,6 +618,7 @@ Ingress
 § 1 Abs. 1, lit. c)
 § 1 Abs. 1, lit. d)
 § 1 Abs. 1, lit. d)
+§ 1 Abs. 1, lit. d)
 § 1 Abs. 1, lit. e)
 § 1 Abs. 1, lit. e)
 § 1 Abs. 1, lit. e)
@@ -640,6 +648,8 @@ Titel 2.3
 § 7 Abs. 3, lit. a)
 § 7 Abs. 5
 § 7a
+§ 7a Abs. 1bis
+§ 7a Abs. 1ter
 § 8 Abs. 1
 § 8 Abs. 3
 § 9 Abs. 1
@@ -650,6 +660,7 @@ Titel 2.3
 § 10 Abs. 2
 § 10 Abs. 3
 § 11 Abs. 1
+Titel 3.
 Titel 3.
 § 13
 § 13 Abs. 1
@@ -662,9 +673,8 @@ Titel 3ter.
 Titel 3quater.
 § 13c
 Titel 3quinquies.
-§ 13d
-Anhang 01
-Anhang 01
+
+10
 
 Beschluss
 16.12.2020
@@ -674,6 +684,7 @@ Beschluss
 16.12.2020
 06.05.2020
 16.12.2020
+23.12.2020
 06.05.2020
 17.06.2020
 16.12.2020
@@ -703,6 +714,8 @@ Beschluss
 06.05.2020
 23.09.2020
 16.12.2020
+23.12.2020
+23.12.2020
 16.12.2020
 16.12.2020
 16.12.2020
@@ -714,6 +727,7 @@ Beschluss
 16.12.2020
 16.12.2020
 16.12.2020
+23.12.2020
 16.12.2020
 16.12.2020
 06.05.2020
@@ -724,9 +738,6 @@ Beschluss
 17.06.2020
 16.12.2020
 16.12.2020
-16.12.2020
-16.12.2020
-06.05.2020
 16.12.2020
 
 Inkrafttreten
@@ -737,6 +748,7 @@ Inkrafttreten
 01.12.2020
 11.05.2020
 01.12.2020
+24.12.2020
 11.05.2020
 22.06.2020
 01.12.2020
@@ -766,6 +778,8 @@ Inkrafttreten
 11.05.2020
 30.09.2020
 01.12.2020
+24.12.2020
+24.12.2020
 01.12.2020
 01.12.2020
 01.12.2020
@@ -777,6 +791,7 @@ Inkrafttreten
 01.12.2020
 01.12.2020
 01.12.2020
+24.12.2020
 01.12.2020
 01.12.2020
 11.05.2020
@@ -787,9 +802,6 @@ Inkrafttreten
 22.06.2020
 01.12.2020
 01.12.2020
-01.12.2020
-01.12.2020
-11.05.2020
 01.12.2020
 
 Änderung
@@ -800,6 +812,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 eingefügt
 geändert
 aufgehoben
@@ -829,6 +842,9 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+eingefügt
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -851,9 +867,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-aufgehoben
 
 AGS Fundstelle
 AGS 2020/15-26
@@ -863,6 +876,7 @@ AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/7-01
 AGS 2020/15-26
+AGS 2020/16-01
 AGS 2020/7-01
 AGS 2020/9-14
 AGS 2020/15-26
@@ -892,6 +906,8 @@ AGS 2020/15-26
 AGS 2020/7-01
 AGS 2020/13-01
 AGS 2020/15-26
+AGS 2020/16-01
+AGS 2020/16-01
 AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
@@ -903,6 +919,7 @@ AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
+AGS 2020/16-01
 AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/7-01
@@ -914,12 +931,31 @@ AGS 2020/9-14
 AGS 2020/15-26
 AGS 2020/15-26
 AGS 2020/15-26
-AGS 2020/15-26
-AGS 2020/7-01
-AGS 2020/15-26
-
-9
 
 961.212
+Element
+§ 13d
+Anhang 01
+Anhang 01
 
-10
+Beschluss
+16.12.2020
+06.05.2020
+16.12.2020
+
+Inkrafttreten
+01.12.2020
+11.05.2020
+01.12.2020
+
+Änderung
+eingefügt
+eingefügt
+aufgehoben
+
+AGS Fundstelle
+AGS 2020/15-26
+AGS 2020/7-01
+AGS 2020/15-26
+
+11
