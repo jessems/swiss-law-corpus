@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "900b"
 title: "Verordnung über Härtefallmassnahmen für Luzerner Unternehmen im Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-01"
-source: "https://www.lexfind.ch/tolv/192268/de"
+version: "2020-12-24"
+source: "https://www.lexfind.ch/tolv/192423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33086"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 900b
 Verordnung
 über Härtefallmassnahmen für Luzerner
 Unternehmen im Zusammenhang mit der Covid-19Epidemie
-vom 9. Dezember 2020 (Stand 1. Dezember 2020)
+vom 9. Dezember 2020 (Stand 24. Dezember 2020)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 12 Absatz 1 des Covid-19-Gesetzes vom 25. September 2020 1, Artikel 12 Absatz 1 der Verordnung über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 25. November 20202 und § 9 Absatz 1a des
@@ -147,8 +147,7 @@ keine Ausübung von Geschäftstätigkeiten und keine Beschäftigung von Personal
 im Kanton Luzern (Domizilgesellschaft),
 c.
 laufendes Konkurs- oder Liquidationsverfahren,
-d.
-Anspruch auf andere Covid-19-Finanzhilfen des Bundes,
+d. * …
 e.
 durchschnittlicher Jahresumsatz 2018 und 2019 unter dem durch das Bundesrecht
 festgesetzten Betrag,
@@ -364,18 +363,23 @@ Nr. 900b
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 7 Abs. 3, d.
 
 Beschlussdatum
 09.12.2020
+23.12.2020
 
 Inkrafttreten
 01.12.2020
+24.12.2020
 
 Änderung
 Erstfassung
+aufgehoben
 
 Fundstelle G
 G 2020-097
+G 2021-002
 
 Nr. 900b
 
@@ -384,15 +388,20 @@ Nr. 900b
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
 09.12.2020
+23.12.2020
 
 Inkrafttreten
 01.12.2020
+24.12.2020
 
 Element
 Erlass
+§ 7 Abs. 3, d.
 
 Änderung
 Erstfassung
+aufgehoben
 
 Fundstelle G
 G 2020-097
+G 2021-002
