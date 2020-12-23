@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "825.31"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen"
 lang: "de"
-version: "2009-10-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/825.31/versions/821/show_as_json"
+version: "2020-12-24"
+source: "https://bgs.zg.ch/api/de/texts_of_law/825.31/versions/2203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19952"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen
 
-Vom 8. Juli 1980 (Stand 1. Oktober 2009)
+Vom 8. Juli 1980 (Stand 24. Dezember 2020)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -98,6 +98,8 @@ beschliesst:
 ###### § 8 Bestimmte Berufe oder Tätigkeiten
 
 <sup>1</sup> Personen, die Berufe oder Tätigkeiten gemäss § 11 Abs. 1 dieser Verordnung ausüben (ohne Schüler), unterstehen einer verschärften Kontrolle gemäss Art. 19 des Epidemiengesetzes.
+
+<sup>2</sup> Das Ausstellen oder das öffentliche Anbieten von Attesten, Zeugnissen oder Bestätigungen anderer Art, wonach eine Person aus gesundheitlichen oder anderen Gründen keine Maske tragen könne, ist verboten. Ausgenommen ist das Ausstellen ärztlicher Zeugnisse durch Ärztinnen und Ärzte mit Bewilligung zur Tätigkeit in eigener fachlicher Verantwortung nach einer klinischen Untersuchung der Patientin oder des Patienten. \*
 
 ###### § 9 \* Impfung
 
@@ -184,6 +186,7 @@ GS 21, 477
 | 15.09.2009 | 01.10.2009 | § 4 Abs. 1, a) | aufgehoben | GS 30, 257 |
 | 15.09.2009 | 01.10.2009 | § 4 Abs. 1, b) | aufgehoben | GS 30, 257 |
 | 15.09.2009 | 01.10.2009 | § 4 Abs. 1, c) | geändert | GS 30, 257 |
+| 23.12.2020 | 24.12.2020 | § 8 Abs. 2 | eingefügt | GS 2020/098 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -202,6 +205,7 @@ GS 21, 477
 | § 4 Abs. 1, b) | 15.09.2009 | 01.10.2009 | aufgehoben | GS 30, 257 |
 | § 4 Abs. 1, c) | 15.09.2009 | 01.10.2009 | geändert | GS 30, 257 |
 | § 7 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 8 Abs. 2 | 23.12.2020 | 24.12.2020 | eingefügt | GS 2020/098 |
 | § 9 | 20.01.1987 | 06.03.1987 | totalrevidiert | GS 23, 3 |
 | § 11 | 08.11.1988 | 14.02.1989 | totalrevidiert | GS 23, 271 |
 | § 11 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
