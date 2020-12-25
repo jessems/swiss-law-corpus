@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2020-04-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20200423/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20200423-de-xml-2.xml"
+version: "2020-12-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20201226/de/xml/fedlex-data-admin-ch-eli-cc-2013-530-20201226-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 23. April 2020)
+(Stand am 26. Dezember 2020)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 
@@ -388,7 +388,7 @@ Der französische und englische Wortlaut dieses Übereinkommens sind in gleicher
 
 - *Titel 1:* *Mindestanforderungen für die Arbeit von Seeleuten auf Schiffen*
 - *Titel 2:* *Beschäftigungsbedingungen*
-- *Titel 3:* Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich<br> *Bedienung*
+- *Titel 3:* *Unterkünfte, Freizeiteinrichtungen, Verpflegung einschliesslich**<br>* *Bedienung*
 - *Titel 4:* *Gesundheitsschutz, medizinische Betreuung, soziale Betreuung und Gewährleistung der sozialen Sicherheit*
 - *Titel 5:* *Erfüllung und Durchsetzung*
 
@@ -480,7 +480,7 @@ Leitlinie B1.2 Ärztliches Zeugnis
 
 Leitlinie B1.2.1 Internationale Leitlinien
 
-1. Die zuständigen Stellen, Ärzte, Prüfer, Reeder, Seeleutevertreter und alle anderen Personen, die mit ärztlichen Tauglichkeitsuntersuchungen von aktiven und angehenden Seeleuten zu tun haben, sollten die *IAA/WHO-Richtlinien für die Durchfü**h**rung von Tauglichkeitsuntersuchungen für Seeleute vor Aufnahme der Beschäft**i**gung auf See und in regelmässigen Zeitabständen*, einschliesslich aller späterer Neufassungen, und alle sonstigen von der Internationalen Arbeitsorganisation, der Internationalen Seeschifffahrtsorganisation und der Weltgesundheitsorganisation veröffentlichten einschlägigen internationalen Richtlinien berücksichtigen.
+1. Die zuständigen Stellen, Ärzte, Prüfer, Reeder, Seeleutevertreter und alle anderen Personen, die mit ärztlichen Tauglichkeitsuntersuchungen von aktiven und angehenden Seeleuten zu tun haben, sollten die *IAA/WHO-Richtlinien für die Durchführung von Tauglichkeitsuntersuchungen für Seeleute vor Aufnahme der Beschäftigung auf See und in regelmässigen Zeitabständen*, einschliesslich aller späterer Neufassungen, und alle sonstigen von der Internationalen Arbeitsorganisation, der Internationalen Seeschifffahrtsorganisation und der Weltgesundheitsorganisation veröffentlichten einschlägigen internationalen Richtlinien berücksichtigen.
 
 ### Regel 1.3Ausbildung und Befähigungen
 
@@ -638,6 +638,11 @@ Norm A2.1 Beschäftigungsverträge für Seeleute
 
 6. Eine kürzere Frist als die Mindestkündigungsfrist ist unter Bedingungen möglich, die nach den innerstaatlichen Rechtsvorschriften oder anwendbaren Gesamtarbeitsverträgen die Beendigung des Beschäftigungsvertrags mit kürzerer Kündigungsfrist oder ohne Kündigungsfrist rechtfertigen. Bei der Festlegung dieser Umstände hat jedes Mitglied sicherzustellen, dass die Notwendigkeit für Seeleute, den Beschäftigungsvertrag mit kürzerer Kündigungsfrist oder ohne Kündigungsfrist wegen dringender Familienangelegenheiten oder aus anderen dringenden Gründen ohne Sanktion zu beenden, berücksichtigt wird.
 
+7. Jedes Mitglied hat vorzuschreiben, dass ein Beschäftigungsvertrag für Seeleute weiterhin gilt, während die Seeleute infolge seeräuberischer Handlungen oder bewaffneter Raubüberfälle auf Schiffe an Bord oder ausserhalb des Schiffes gefangen gehalten werden, ungeachtet dessen, ob der für seinen Ablauf festgesetzte Zeitpunkt verstrichen ist oder eine der beiden Parteien ihn ausgesetzt oder gekündigt hat. Im Sinne dieses Absatzes:
+
+- a) hat der Begriff *Seeräuberei* die gleiche Beeutung wie im Seerechtsübereinkommen der Vereinten Nationen, 1982;
+- b) bedeutet *bewaffneter Raubüberfall auf Schiffe* jede rechtswidrige Gewalttat oder Freiheitsberaubung oder jede Plünderung oder deren Androhung, ausgenommen seeräuberische Handlungen, die zu privaten Zwecken begangen wird, und die gegen ein Schiff *oder* gegen Personen oder Vermögenswerte an Bord dieses Schiffes in den Binnengewässern, den Archipelgewässern oder den Hoheitsgewässern eines Staates gerichtet ist, oder jede Anstiftung zu einer oben beschriebenen Handlung oder deren vorsätzliche Erleichterung.[^22]
+
 Leitlinie B2.1 Beschäftigungsverträge für Seeleute
 
 Leitlinie B2.1.1 Dienstbescheinigung
@@ -666,6 +671,8 @@ Norm A2.2 Heuern
 5. Etwaige Gebühren für die Dienstleistung nach den Absätzen 3 und 4 dieser Norm müssen angemessen sein, und der Wechselkurs hat, sofern nichts anderes bestimmt wird, im Einklang mit den innerstaatlichen Rechtsvorschriften dem aktuellen Wechselkurs oder dem veröffentlichten amtlichen Kurs zu entsprechen und darf für die Seeleute nicht unvorteilhaft sein.
 
 6. Jedes Mitglied hat in seinen innerstaatlichen Rechtsvorschriften über die Heuern der Seeleute die Anleitung in Teil B des Codes gebührend zu berücksichtigen.
+
+7. Falls Seeleute infolge von seeräuberischen Handlungen oder bewaffneten Raubüberfällen auf Schiffe an Bord oder ausserhalb des Schiffes gefangen gehalten werden, sind die Heuern und sonstigen Ansprüche nach dem Beschäftigungsvertrag für Seeleute, dem einschlägigen Gesamtarbeitsvertrag oder den anwendbaren innerstaatlichen Rechtsvorschriften, einschliesslich der in Absatz 4 dieser Norm vorgesehenen Üerweisung von Teilbeträgen, während der gesamten Zeit der Gefangenschaft und bis zum Zeitpunkt der Freilassung und ordnungsgemässen Heimschaffung gemäss der Norm A2.5.1 oder im Falle des Todes während der Gefangenschaft bis zu dem gemäss den anwendbaren innerstaatlichen Rechtsvorschriften festgestellten Todeszeitpunkt fortzuzahlen. Die Begriffe *Seeräuberei* und *bewaffneter Raubüberfall auf Schiffe* haben die gleiche Bedeutung wie in der Norm A2.1 Absatz 7.[^23]
 
 Leitlinie B2.2 Heuern
 
@@ -713,7 +720,7 @@ Leitlinie B2.2.2 Berechnung und Zahlung
 - i) vom Entgelt der Seeleute sollten keine Abzüge für die Erlangung oder Beibehaltung einer Beschäftigung vorgenommen werden;
 - j) andere als nach den innerstaatlichen Rechtsvorschriften oder Gesamtarbeitsverträgen oder anderen Massnahmen zulässige Geldstrafen gegen Seeleute sollte untersagt sein;
 - k) die zuständige Stelle sollte das Recht haben, die Läden und Dienstleistungen an Bord zu überprüfen, um sicherzustellen, dass angemessene und vernünftige Preise zum Vorteil der betreffenden Seeleute verlangt werden;
-- l) soweit Heuerforderungen der Seeleute und sonstige ihnen aufgrund ihrer Beschäftigung geschuldete Beträge nicht gemäss den Bestimmungen des Internationalen Übereinkommens über Schiffspfandrechte und Schiffshypotheken, 1993, gesichert sind, sollten solche Forderungen gemäss dem Übereinkommen (Nr. 173) über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers[^22], 1992, geschützt werden.
+- l) soweit Heuerforderungen der Seeleute und sonstige ihnen aufgrund ihrer Beschäftigung geschuldete Beträge nicht gemäss den Bestimmungen des Internationalen Übereinkommens über Schiffspfandrechte und Schiffshypotheken, 1993, gesichert sind, sollten solche Forderungen gemäss dem Übereinkommen (Nr. 173) über den Schutz der Forderungen der Arbeitnehmer bei Zahlungsunfähigkeit ihres Arbeitgebers[^24], 1992, geschützt werden.
 
 5. Jedes Mitglied sollte nach Beratung mit den repräsentativen Verbänden der Reeder und der Seeleute Verfahren zur Untersuchung von Beschwerden über jede in dieser Leitlinie behandelte Angelegenheit einführen.
 
@@ -871,7 +878,7 @@ Zweck: Sicherzustellen, dass Seeleute nach Hause zurückkehren können
 
 2. Jedes Mitglied hat für Schiffe unter seiner Flagge vorzuschreiben, dass eine finanzielle Sicherheit für die ordnungsgemässe Heimschaffung im Einklang mit dem Code besteht.
 
-Norm A2.5.1*[^23]* Heimschaffung
+Norm A2.5.1[^25] Heimschaffung
 
 1. Jedes Mitglied hat sicherzustellen, dass die auf Schiffen unter seiner Flagge tätigen Seeleute in den folgenden Fällen Anspruch auf Heimschaffung haben:
 
@@ -898,7 +905,7 @@ Norm A2.5.1*[^23]* Heimschaffung
 - b) kann sich das Mitglied, dessen Flagge das Schiff führt, die ihm im Zusammenhang mit der Heimschaffung der Seeleute entstandenen Kosten von dem Reeder erstatten lassen;
 - c) dürfen die Kosten der Heimschaffung in keinem Fall zu Lasten der Seeleute gehen, ausser unter den in Absatz 3 dieser Norm vorgesehenen Umständen.
 
-6. Unter Berücksichtigung der anwendbaren internationalen Instrumente, einschliesslich des Internationalen Übereinkommens über den Arrest in Schiffe[^24], 1999, kann ein Mitglied, das die Heimschaffungskosten nach Massgabe dieses Codes getragen hat, Schiffe des betreffenden Reeders festhalten oder deren Festhalten verlangen, bis die Erstattung nach Absatz 5 dieser Norm erfolgt ist.
+6. Unter Berücksichtigung der anwendbaren internationalen Instrumente, einschliesslich des Internationalen Übereinkommens über den Arrest in Schiffe[^26], 1999, kann ein Mitglied, das die Heimschaffungskosten nach Massgabe dieses Codes getragen hat, Schiffe des betreffenden Reeders festhalten oder deren Festhalten verlangen, bis die Erstattung nach Absatz 5 dieser Norm erfolgt ist.
 
 7. Jedes Mitglied hat die Heimschaffung von Seeleuten, die auf Schiffen tätig sind, die seine Häfen anlaufen oder seine Hoheits- oder Binnengewässer durchfahren, sowie ihre Ersetzung an Bord zu erleichtern.
 
@@ -906,7 +913,7 @@ Norm A2.5.1*[^23]* Heimschaffung
 
 9. Jedes Mitglied hat vorzuschreiben, dass den Seeleuten auf Schiffen unter seiner Flagge ein Abdruck der anwendbaren innerstaatlichen Vorschriften über die Heimschaffung in einer geeigneten Sprache zur Verfügung steht.
 
-Norm A2.5.2*[^25]* Finanzielle Sicherheit
+Norm A2.5.2[^27] Finanzielle Sicherheit
 
 1. Zur Umsetzung der Regel 2.5 Absatz 2 legt diese Norm Anforderungen zur Gewährleistung eines schnellen und wirksamen Systems der finanziellen Sicherheit fest, um Seeleute im Fall ihres Im-Stich-Lassens zu unterstützen.
 
@@ -982,7 +989,7 @@ Leitlinie B2.5.1 Ansprüche
 
 7. Die Seeleute sollten das Recht haben, aus den vorgeschriebenen Bestimmungsorten den Ort auszuwählen, nach dem sie heimgeschafft werden sollen.
 
-8. Der Anspruch auf Heimschaffung kann erlöschen, wenn die betreffenden Seeleute ihn nicht innerhalb einer angemessenen Frist, die durch die innerstaatlichen Rechtsvorschriften oder durch die Gesamtarbeitsverträge festzusetzen ist, geltend machen.
+8. Der Anspruch auf Heimschaffung kann erlöschen, wenn die betreffenden Seeleute ihn nicht innerhalb einer angemessenen Frist, die durch innerstaatliche Rechtsvorschriften oder durch Gesamtarbeitsverträge festzusetzen ist, geltend machen, ausser in den Fällen, in denen sie infolge von seeräuberischen Handlungen oder bewaffneten Raubüberfällen auf Schiffe an Bord oder ausserhalb des Schiffes gefangen gehalten werden. Die Begriffe *Seeräuberei* und *bewaffneter Raubüberfall auf Schiffe* haben die gleiche Bedeutung wie in der Norm A2.1 Absatz 7.[^28]
 
 Leitlinie B2.5.2 Durchführung durch die Mitglieder
 
@@ -999,7 +1006,7 @@ Leitlinie B2.5.2 Durchführung durch die Mitglieder
 
 3. Haben junge Seeleute unter 18 Jahren auf einem Schiff mindestens vier Monate lang während ihrer ersten Auslandsfahrt Dienst getan und stellt sich dann heraus, dass sie für das Leben auf See untauglich sind, so sollte ihnen Gelegenheit geboten werden, vom ersten geeigneten Anlaufhafen, in dem sich eine konsularische Vertretung des Flaggenstaats oder des Staatsangehörigkeits- oder Aufenthaltsstaats der jungen Seeleute befindet, heimgeschafft zu werden, ohne dass ihnen Kosten entstehen. Von jeder derartigen Heimschaffung sollte unter Angabe der Gründe die Stelle benachrichtigt werden, die den jungen Seeleuten durch Ausstellung der erforderlichen Papiere die Aufnahme einer Beschäftigung auf See ermöglicht hat.
 
-Leitlinie B2.5.3*[^26]* Finanzielle Sicherheit
+Leitlinie B2.5.3[^29] Finanzielle Sicherheit
 
 1. Zur Umsetzung von Absatz 8 der Norm A2.5.2 sollte, wenn die Überprüfung der Gültigkeit bestimmter Aspekte des Antrags der Seeleute oder der von ihnen benannten Vertreter Zeit erfordert, dies die Seeleute nicht daran hindern, unverzüglich den Teil der erbetenen Unterstützung zu erhalten, der als gerechtfertigt anerkannt worden ist.
 
@@ -1130,7 +1137,7 @@ eingehalten werden.
   - i) angemessen ist,
   - ii) das Wohlbefinden der Seeleute dadurch nicht beeinträchtigt wird;
 - b) die Unterkünfte müssen wirksam isoliert sein;
-- c) auf Schiffen mit Ausnahme von Fahrgastschiffen im Sinne der Regel 2 Buchstabe e) und f) des Internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See[^27], 1974, in der geänderten Fassung («SOLAS-Übereinkommen») sind die Schlafräume über der Ladelinie mittschiffs oder achtern anzuordnen; lediglich in solchen Ausnahmefällen, in denen Grösse, Art oder beabsichtigte Einsatzart des Schiffes jede andere Anordnung undurchführbar erscheinen lässt, können die Schlafräume im Vorschiff, keinesfalls aber vor dem Kollisionsschott, angeordnet werden;
+- c) auf Schiffen mit Ausnahme von Fahrgastschiffen im Sinne der Regel 2 Buchstabe e) und f) des Internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See[^30], 1974, in der geänderten Fassung («SOLAS-Übereinkommen») sind die Schlafräume über der Ladelinie mittschiffs oder achtern anzuordnen; lediglich in solchen Ausnahmefällen, in denen Grösse, Art oder beabsichtigte Einsatzart des Schiffes jede andere Anordnung undurchführbar erscheinen lässt, können die Schlafräume im Vorschiff, keinesfalls aber vor dem Kollisionsschott, angeordnet werden;
 - d) auf Fahrgastschiffen und Spezialschiffen, die gemäss dem IMO-*Code über die Sicherheit von Spezialschiffen*, 1983, und späteren Fassungen (nachstehend «Spezialschiffe» genannt) gebaut worden sind, kann von der zuständigen Stelle unter der Bedingung, dass Vorkehrungen für ausreichende Beleuchtung und Belüftung getroffen sind, die Anordnung von Schlafräumen unterhalb der Ladelinie zugelassen werden, aber keinesfalls unmittelbar unterhalb der für Arbeiten genutzten Gänge;
 - e) direkte Verbindungen von Laderäumen und Maschinenräumen oder Küchen, Vorratsräumen, Trockenräumen oder Gemeinschaftssanitärbereichen zu den Schlafräumen sind unzulässig; die Wände zwischen solchen Räumen und den Schlafräumen und die Aussenwände müssen aus Stahl oder einem anderen genehmigten Werkstoff fachgerecht gefertigt und wasser- und gasdicht sein;
 - f) die Werkstoffe für die Herstellung der Innenwände, Verschalungen, Fussböden und Verbindungsgänge müssen zweckmässig und einer gesunden Umgebung förderlich sein;
@@ -1502,9 +1509,9 @@ Leitlinie B4.1.1 Medizinische Betreuungsmassnahmen
 
 3. Die in Absatz 1 dieser Leitlinie erwähnten Personen und alle anderen von der zuständigen Stelle bestimmten Seeleute sollten etwa alle fünf Jahre einen Fortbildungslehrgang absolvieren, damit sie ihre Kenntnisse und Fertigkeiten erhalten und verbessern sowie mit neuen Entwicklungen Schritt halten können.
 
-4. Die Schiffsapotheke und ihr Inhalt sowie die mitgeführte medizinische Ausrüstung und der ärztliche Leitfaden sollten ordnungsgemäss in Stand gehalten und in regelmässigen Zeitabständen, die zwölf Monate nicht überschreiten dürfen, durch von der zuständigen Stelle bestimmte verantwortliche Personen überprüft werden; diese sollten dafür sorgen, dass die Kennzeichnung, die Verfalldaten und die Aufbewahrungsbedingungen aller Arzneimittel sowie die Anweisungen für ihren Gebrauch kontrolliert werden und dass die Ausrüstungen in der vorgeschriebenen Weise funktionieren. Bei der Annahme oder Überprüfung des auf innerstaatlicher Ebene verwendeten ärztlichen Leitfadens für Schiffe sollte die zuständige Stelle die einschlägigen internationalen Empfehlungen, einschliesslich der neuesten Ausgabe des *Internationalen ärztl**i**chen Leitfadens für Schiffe*, sowie die anderen in Absatz 2 dieser Leitlinie genannten Leitfäden berücksichtigen.
+4. Die Schiffsapotheke und ihr Inhalt sowie die mitgeführte medizinische Ausrüstung und der ärztliche Leitfaden sollten ordnungsgemäss in Stand gehalten und in regelmässigen Zeitabständen, die zwölf Monate nicht überschreiten dürfen, durch von der zuständigen Stelle bestimmte verantwortliche Personen überprüft werden; diese sollten dafür sorgen, dass die Kennzeichnung, die Verfalldaten und die Aufbewahrungsbedingungen aller Arzneimittel sowie die Anweisungen für ihren Gebrauch kontrolliert werden und dass die Ausrüstungen in der vorgeschriebenen Weise funktionieren. Bei der Annahme oder Überprüfung des auf innerstaatlicher Ebene verwendeten ärztlichen Leitfadens für Schiffe sollte die zuständige Stelle die einschlägigen internationalen Empfehlungen, einschliesslich der neuesten Ausgabe des *Internationalen ärztlichen Leitfadens für Schiffe*, sowie die anderen in Absatz 2 dieser Leitlinie genannten Leitfäden berücksichtigen.
 
-5. In den Fällen, in denen eine als gefährlich klassifizierte Fracht nicht in der neuesten Ausgabe der *Richtlinien für medizinische Erste Hilfe bei Unfällen durch g**e**fährliche Güter*enthalten ist, sollten den Seeleuten die notwendigen Informationen über die Art der Stoffe, die damit verbundenen Risiken, die erforderlichen persönlichen Schutzmittel, die einschlägigen medizinischen Verfahren und die speziellen Gegenmittel verfügbar gemacht werden. Solche speziellen Gegenmittel und persönlichen Schutzmittel sollten bei der Beförderung gefährlicher Güter stets an Bord mitgeführt werden. Diese Informationen sollten in die Politiken und Programme des Schiffes im Bereich des Arbeitsschutzes einbezogen werden, beschrieben in der Regel 4.3 und den dazugehörigen Bestimmungen des Codes.
+5. In den Fällen, in denen eine als gefährlich klassifizierte Fracht nicht in der neuesten Ausgabe der *Richtlinien für medizinische Erste Hilfe bei Unfällen durch gefährliche Güter*enthalten ist, sollten den Seeleuten die notwendigen Informationen über die Art der Stoffe, die damit verbundenen Risiken, die erforderlichen persönlichen Schutzmittel, die einschlägigen medizinischen Verfahren und die speziellen Gegenmittel verfügbar gemacht werden. Solche speziellen Gegenmittel und persönlichen Schutzmittel sollten bei der Beförderung gefährlicher Güter stets an Bord mitgeführt werden. Diese Informationen sollten in die Politiken und Programme des Schiffes im Bereich des Arbeitsschutzes einbezogen werden, beschrieben in der Regel 4.3 und den dazugehörigen Bestimmungen des Codes.
 
 6. Alle Schiffe sollten ein vollständiges und auf dem neuesten Stand befindliches Verzeichnis der Funkstationen mitführen, über die eine ärztliche Beratung erhältlich ist, und, falls sie mit einem Satellitenfunksystem ausgestattet sind, sollten sie ein vollständiges und auf dem neuesten Stand befindliches Verzeichnis der Küsten-Bodenstationen mitführen, über die eine ärztliche Beratung erhältlich ist. Seeleute, die an Bord für die medizinische Betreuung oder medizinische Erste Hilfe zuständig sind, sollten im Gebrauch des ärztlichen Leitfadens für Schiffe und des medizinischen Abschnitts der neuesten Ausgabe des *Internationalen Signalbuchs*unterwiesen werden, um sie in die Lage zu versetzen, die von dem befragten Arzt benötigten Angaben sowie den erteilten Rat zu verstehen.
 
@@ -1551,13 +1558,13 @@ Leitlinie B4.1.5 Angehörige von Seeleuten
 
 ### Regel 4.2Verpflichtungen der Reeder
 
-*Zweck: Sicherzustellen, dass Seeleute gegen die finanziellen Folgen bei Krankheit, Verletzung oder Tod im Zusammenhang mit ihrer Tätigkeit g**e**schützt sind*
+*Zweck: Sicherzustellen, dass Seeleute gegen die finanziellen Folgen bei Krankheit, Verletzung oder Tod im Zusammenhang mit ihrer Tätigkeit geschützt sind*
 
 1. Jedes Mitglied hat sicherzustellen, dass für Seeleute auf Schiffen unter seiner Flagge entsprechend den Bestimmungen im Code Massnahmen getroffen werden, die ihnen das Recht auf materielle Hilfe und Unterstützung hinsichtlich der finanziellen Folgen bei Krankheit, Verletzung oder Tod während ihrer Tätigkeit im Rahmen eines Beschäftigungsvertrags für Seeleute oder als Folge ihrer Beschäftigung im Rahmen eines solchen Vertrags durch den Reeder gewähren.
 
 2. Diese Regel bleibt ohne Einfluss auf andere Rechtsmittel, die Seeleute möglicherweise in Anspruch nehmen wollen.
 
-Norm A4.2.1*[^28]* Verpflichtungen der Reeder
+Norm A4.2.1[^31] Verpflichtungen der Reeder
 
 1. Jedes Mitglied hat in seinen innerstaatlichen Rechtsvorschriften vorzusehen, dass auf Schiffen unter seiner Flagge die Reeder für den Gesundheitsschutz und die medizinische Betreuung aller an Bord tätigen Seeleute entsprechend den folgenden Mindestnormen verantwortlich sind:
 
@@ -1591,21 +1598,21 @@ Norm A4.2.1*[^28]* Verpflichtungen der Reeder
 - b) es darf kein Druck ausgeübt werden, eine Zahlung unterhalb des vertraglich vereinbarten Betrags zu akzeptieren;
 - c) wo es aufgrund der Art der Erwerbsunfähigkeit der Seeleute schwierig ist, die vollständige Entschädigung festzulegen, auf die die Seeleute Anspruch haben können, haben Seeleute eine Interimszahlung oder -zahlungen zu erhalten, um unbillige Härten zu vermeiden;
 - d) im Einklang mit der Regel 4.2 Absatz 2 erhalten Seeleute Zahlungen unbeschadet anderer rechtlicher Ansprüche, diese Zahlungen können vom Reeder jedoch mit Entschädigungen für andere Forderungen der Seeleute gegenüber dem Reeder, die auf demselben Vorfall beruhen, verrechnet werden;
-- e) die Forderung nach vertraglicher Entschädigung kann unmittelbar von den betroffenen Seeleuten, von ihren nächsten Angehörigen, einem Vertreter der Seeleute oder von einem benannten Begünstigten geltend gemacht werden.[^29]
+- e) die Forderung nach vertraglicher Entschädigung kann unmittelbar von den betroffenen Seeleuten, von ihren nächsten Angehörigen, einem Vertreter der Seeleute oder von einem benannten Begünstigten geltend gemacht werden.[^32]
 
-9. Innerstaatliche Rechtsvorschriften haben vorzuschreiben, dass Seeleute im Voraus informiert werden, wenn die finanzielle Sicherheit eines Reeders annulliert oder gekündigt werden soll.[^30]
+9. Innerstaatliche Rechtsvorschriften haben vorzuschreiben, dass Seeleute im Voraus informiert werden, wenn die finanzielle Sicherheit eines Reeders annulliert oder gekündigt werden soll.[^33]
 
-10. Innerstaatliche Rechtsvorschriften haben vorzuschreiben, dass die zuständige Stelle des Flaggenstaates vom Anbieter der finanziellen Sicherheit unterrichtet wird, wenn die finanzielle Sicherheit eines Reeders annulliert oder gekündigt wird.[^31]
+10. Innerstaatliche Rechtsvorschriften haben vorzuschreiben, dass die zuständige Stelle des Flaggenstaates vom Anbieter der finanziellen Sicherheit unterrichtet wird, wenn die finanzielle Sicherheit eines Reeders annulliert oder gekündigt wird.[^34]
 
-11. Jedes Mitglied hat vorzuschreiben, dass Schiffe unter seiner Flagge ein Zertifikat oder einen anderen Nachweis der finanziellen Sicherheit an Bord mitführen, ausgestellt vom Anbieter der finanziellen Sicherheit. Eine Kopie muss an einer deutlich sichtbaren Stelle an Bord ausgehängt werden, wo sie den Seeleuten zugänglich ist. Gibt es mehrere Anbieter finanzieller Sicherheiten, ist das Dokument eines jeden Anbieters an Bord mitzuführen.[^32]
+11. Jedes Mitglied hat vorzuschreiben, dass Schiffe unter seiner Flagge ein Zertifikat oder einen anderen Nachweis der finanziellen Sicherheit an Bord mitführen, ausgestellt vom Anbieter der finanziellen Sicherheit. Eine Kopie muss an einer deutlich sichtbaren Stelle an Bord ausgehängt werden, wo sie den Seeleuten zugänglich ist. Gibt es mehrere Anbieter finanzieller Sicherheiten, ist das Dokument eines jeden Anbieters an Bord mitzuführen.[^35]
 
-12. Die finanzielle Sicherheit darf vor dem Ablauf ihrer Gültigkeitsdauer nicht erlöschen, es sein denn, der Anbieter der finanziellen Sicherheit hat die zuständige Stelle des Flaggenstaates mindestens 30 Tage zuvor davon in Kenntnis gesetzt.[^33]
+12. Die finanzielle Sicherheit darf vor dem Ablauf ihrer Gültigkeitsdauer nicht erlöschen, es sein denn, der Anbieter der finanziellen Sicherheit hat die zuständige Stelle des Flaggenstaates mindestens 30 Tage zuvor davon in Kenntnis gesetzt.[^36]
 
-13. Die finanzielle Sicherheit hat die Zahlung aller von ihr abgedeckten vertraglichen Ansprüche zu gewährleisten, die während der Gültigkeit des Dokuments entstehen.[^34]
+13. Die finanzielle Sicherheit hat die Zahlung aller von ihr abgedeckten vertraglichen Ansprüche zu gewährleisten, die während der Gültigkeit des Dokuments entstehen.[^37]
 
-14. Das Zertifikat oder der Nachweis der finanziellen Sicherheit hat die in Anhang A4-I geforderten Informationen zu enthalten. Das Dokument muss in Englisch abgefasst oder von einer englischen Übersetzung begleitet sein.[^35]
+14. Das Zertifikat oder der Nachweis der finanziellen Sicherheit hat die in Anhang A4-I geforderten Informationen zu enthalten. Das Dokument muss in Englisch abgefasst oder von einer englischen Übersetzung begleitet sein.[^38]
 
-Norm A4.2.2*[^36]* Behandlung vertraglicher Forderungen
+Norm A4.2.2[^39] Behandlung vertraglicher Forderungen
 
 1. Für die Zwecke der Norm 4.2.1 Absatz 8 und der vorliegenden Norm bezeichnet der Ausdruck «vertragliche Forderung» jede Forderung im Zusammenhang mit dem Tod oder der Erwerbsunfähigkeit von Seeleuten aufgrund eines Arbeitsunfalls oder einer berufsbedingten Erkrankung oder Gefahr, gemäss den innerstaatlichen Rechtsvorschriften, dem Beschäftigungsvertrag der Seeleute oder dem Gesamtarbeitsvertrag.
 
@@ -1613,15 +1620,15 @@ Norm A4.2.2*[^36]* Behandlung vertraglicher Forderungen
 
 3. Innerstaatliche Rechtsvorschriften haben sicherzustellen, dass effektive Regelungen vorhanden sind, um vertragliche Ansprüche, die Entschädigungen gemäss der Norm A42.1 Absatz 8 betreffen, im Rahmen zügiger und fairer Verfahren entgegenzunehmen, zu behandeln und unparteiisch zu regeln.
 
-Leitlinie B4.2.1*[^37]* Verpflichtungen der Reeder
+Leitlinie B4.2.1[^40] Verpflichtungen der Reeder
 
-1. Bei Zahlung der vollen Heuer nach der Norm A4.2.1[^38] Absatz 3 Buchstabe a) können Prämien unberücksichtigt bleiben.
+1. Bei Zahlung der vollen Heuer nach der Norm A4.2.1[^41] Absatz 3 Buchstabe a) können Prämien unberücksichtigt bleiben.
 
 2. Innerstaatliche Rechtsvorschriften können vorsehen, dass der Reeder von dem Zeitpunkt an nicht mehr für die Kosten erkrankter oder verletzter Seeleute aufkommen muss, ab dem sie Anspruch auf ärztliche Hilfe aufgrund einer Pflichtversicherung gegen Krankheit und Unfall oder einer Unfallhaftpflichtversicherung haben.
 
 3. Innerstaatliche Rechtsvorschriften können die Rückerstattung der vom Reeder getragenen Bestattungskosten durch einen Versicherungsträger in den Fällen vorsehen, in denen aufgrund der Sozialversicherung oder der Unfallhaftpflichtversicherung Sterbegeld gewährt wird.
 
-Leitlinie B4.2.2*[^39]* Behandlung von vertraglichen Forderungen
+Leitlinie B4.2.2[^42] Behandlung von vertraglichen Forderungen
 
 1. Die innerstaatlichen Rechtsvorschriften sollten vorsehen, dass die an der Zahlung einer vertraglichen Forderung beteiligten Parteien das im Anhang B4-I aufgeführte Eingangs- und Freigabeformular verwenden können.
 
@@ -1671,7 +1678,7 @@ Leitlinie B4.3 Schutz der Gesundheit und Sicherheit und Unfallverhütung
 
 Leitlinie B4.3.1 Bestimmungen über Arbeitsunfälle und Berufskrankheiten
 
-1. Die nach der Norm A4.3 zu erlassenden Bestimmungen sollten der Richtliniensammlung *Die Unfallverhütung an Bord von Schiffen auf See und im Hafen, 1996*, in der jeweils neuesten Fassung und anderen IAO- sowie sonstigen internationalen Normen, Leitlinien und Richtliniensammlungen über Arbeitssicherheit und Gesundheitsschutz, einschliesslich der gegebenenfalls angegebenen Expositionsgrenzwerte, Rechnung tragen. Ferner sollte die neueste Fassung der gemeinsam von der Internationalen Schifffahrtskammer und der Internationalen Transportarbeiter-Föderation veröffentlichten *Guidance on eliminating shipboard harassment and bullying* berücksichtigt werden.[^40]
+1. Die nach der Norm A4.3 zu erlassenden Bestimmungen sollten der Richtliniensammlung *Die Unfallverhütung an Bord von Schiffen auf See und im Hafen, 1996*, in der jeweils neuesten Fassung und anderen IAO- sowie sonstigen internationalen Normen, Leitlinien und Richtliniensammlungen über Arbeitssicherheit und Gesundheitsschutz, einschliesslich der gegebenenfalls angegebenen Expositionsgrenzwerte, Rechnung tragen. Ferner sollte die neueste Fassung der gemeinsam von der Internationalen Schifffahrtskammer und der Internationalen Transportarbeiter-Föderation veröffentlichten *Guidance on eliminating shipboard harassment and bullying* berücksichtigt werden.[^43]
 
 2. Die zuständige Stelle sollte sicherstellen, dass die innerstaatlichen Leitlinien für das Arbeitsschutzmanagement sich insbesondere auf Folgendes beziehen:
 
@@ -1701,7 +1708,7 @@ Leitlinie B4.3.1 Bestimmungen über Arbeitsunfälle und Berufskrankheiten
 - a) Massnahmen bei Notfällen und Unfällen;
 - b) die Auswirkungen von Drogen- und Alkoholabhängigkeit;
 - c) HIV/Aids-Schutz und -Prävention;
-- d)[^41] Belästigung und Mobbing.
+- d)[^44] Belästigung und Mobbing.
 
 Leitlinie B4.3.2 Exposition gegenüber Lärm
 
@@ -1727,7 +1734,7 @@ Leitlinie B4.3.4 Verpflichtungen der Reeder
 
 1. Jede Verpflichtung des Reeders zur Bereitstellung von Schutzausrüstung und anderen der Unfallverhütung dienenden Mitteln sollte im Allgemeinen mit Anweisungen verbunden werden, wonach die Seeleute gehalten sind, sie zu verwenden und sich an die einschlägigen Unfallverhütungs- und Gesundheitsschutzmassnahmen zu halten.
 
-2. Ferner sollten die Artikel 7 und 11 des Übereinkommens (Nr. 119) über den Maschinenschutz[^42], 1963, und die entsprechenden Bestimmungen der Empfehlung (Nr. 118) betreffend den Maschinenschutz, 1963, berücksichtigt werden; danach obliegt dem Arbeitgeber die Verpflichtung zur Durchführung der Bestimmung, dass nur Maschinen mit geeigneten Schutzvorrichtungen verwendet werden dürfen und dass ihre Verwendung ohne geeignete Schutzvorrichtungen zu verhindern ist, während der Arbeitnehmer keine Maschine verwenden darf, deren Schutzvorrichtungen nicht ordnungsgemäss angebracht sind, und Schutzvorrichtungen nicht unwirksam machen darf.
+2. Ferner sollten die Artikel 7 und 11 des Übereinkommens (Nr. 119) über den Maschinenschutz[^45], 1963, und die entsprechenden Bestimmungen der Empfehlung (Nr. 118) betreffend den Maschinenschutz, 1963, berücksichtigt werden; danach obliegt dem Arbeitgeber die Verpflichtung zur Durchführung der Bestimmung, dass nur Maschinen mit geeigneten Schutzvorrichtungen verwendet werden dürfen und dass ihre Verwendung ohne geeignete Schutzvorrichtungen zu verhindern ist, während der Arbeitnehmer keine Maschine verwenden darf, deren Schutzvorrichtungen nicht ordnungsgemäss angebracht sind, und Schutzvorrichtungen nicht unwirksam machen darf.
 
 Leitlinie B4.3.5 Meldung und Erhebung von Statistiken
 
@@ -1749,7 +1756,7 @@ Leitlinie B4.3.6 Untersuchungen
 - d) Probleme, die sich aus der physischen Beanspruchung an Bord, insbesondere durch erhöhten Arbeitsanfall, ergeben;
 - e) Probleme und Auswirkungen der technischen Entwicklung und deren Einfluss auf die Zusammensetzung der Besatzungen;
 - f) Probleme, die sich infolge menschlichen Versagens ergeben;
-- g)[^43] Probleme, die sich aus Belästigung und Mobbing ergeben.
+- g)[^46] Probleme, die sich aus Belästigung und Mobbing ergeben.
 
 Leitlinie B4.3.7 Innerstaatliche Schutz- und Verhütungsprogramme
 
@@ -2071,7 +2078,7 @@ Leitlinie B5.1.2 Ermächtigung anerkannter Organisationen
 
 5. Jedes Mitglied sollte die anerkannten Organisationen verpflichten, Aufzeichnungen über die von ihnen geleisteten Dienste zu führen, damit sie die Erfüllung der Anforderungen in den Punkten nachweisen können, die Gegenstand der Dienstleistungen sind.
 
-6. Bei der Aufstellung der in der Norm A5.1.2 Absatz 3 Buchstabe b) genannten Überwachungsverfahren sollte jedes Mitglied die im Rahmen der Internationalen Seeschifffahrtsorganisation angenommenen *Leitlinien für die Ermächtigung von Organ**i**sationen im Auftrag der Verwaltung*berücksichtigen.
+6. Bei der Aufstellung der in der Norm A5.1.2 Absatz 3 Buchstabe b) genannten Überwachungsverfahren sollte jedes Mitglied die im Rahmen der Internationalen Seeschifffahrtsorganisation angenommenen *Leitlinien für die Ermächtigung von Organisationen im Auftrag der Verwaltung*berücksichtigen.
 
 ### Regel 5.1.3Seearbeitszeugnis und Seearbeits-Konformitätserklärung
 
@@ -2100,9 +2107,9 @@ Norm A5.1.3 Seearbeitszeugnis und Seearbeits-Konformitätserklärung
 
 2. Die Gültigkeit des Seearbeitszeugnisses muss Gegenstand einer Zwischenüberprüfung durch die zuständige Stelle oder durch eine hierzu ordnungsgemäss ermächtigte anerkannte Organisation sein, um die fortlaufende Erfüllung der innerstaatlichen Anforderungen zur Durchführung dieses Übereinkommens sicherzustellen. Falls nur eine Zwischenüberprüfung durchgeführt wird und die Gültigkeitsdauer des Zeugnisses fünf Jahre beträgt, hat sie zwischen dem zweiten und dritten Jahrestag der Ausstellung des Zeugnisses stattzufinden. Jahrestag bedeutet den Tag und Monat jedes Jahres, die dem Tag des Verfalls des Seearbeitszeugnisses entsprechen. Umfang und Tiefe der Zwischenüberprüfung haben denen einer Überprüfung für die Erneuerung des Zeugnisses zu entsprechen. Das Zeugnis ist nach einer zufriedenstellenden Zwischenüberprüfung mit einem Bestätigungsvermerk zu versehen.
 
-3. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten vor dem Verfall des bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab dem Tag des Verfalls des bestehenden Zeugnisses. Wird die Erneuerungsüberprüfung mehr als drei Monate vor dem Ablaufdatum des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von höchstens fünf Jahren ab dem Tag des Abschlusses der Erneuerungsüberprüfung.[^44]
+3. Ist die Erneuerungsüberprüfung innerhalb von drei Monaten vor dem Verfall des bestehenden Seearbeitszeugnisses abgeschlossen worden, so gilt das neue Seearbeitszeugnis ungeachtet Absatz 1 dieser Norm ab dem Tag des Abschlusses der Erneuerungsprüfung für einen Zeitraum von höchstens fünf Jahren ab dem Tag des Verfalls des bestehenden Zeugnisses. Wird die Erneuerungsüberprüfung mehr als drei Monate vor dem Ablaufdatum des bestehenden Seearbeitszeugnisses abgeschlossen, so gilt das neue Seearbeitszeugnis für einen Zeitraum von höchstens fünf Jahren ab dem Tag des Abschlusses der Erneuerungsüberprüfung.[^47]
 
-4. Wird nach Abschluss einer Erneuerungsüberprüfung vor dem Ablauf eines Seearbeitszeugnisses festgestellt, dass das Schiff weiterhin den innerstaatlichen Rechtsvorschriften und sonstigen Massnahmen zur Erfüllung der Anforderungen dieses Übereinkommens entspricht, und kann ein neues Zeugnis diesem Schiff nicht sofort ausgestellt und an Bord verfügbar gemacht werden, so kann die zuständige Stelle oder die hierzu ordnungsgemäss ermächtigte anerkannte Organisation ungeachtet Absatz 1 dieser Norm die Gültigkeit des Zeugnisses um einen weiteren Zeitraum von höchstens fünf Monaten ab dem Tag des Ablaufs des bestehenden Zeugnisses verlängern und dies auf dem Zeugnis entsprechend vermerken. Das neue Zeugnis gilt für einen Zeitraum von höchstens fünf Jahren ab dem in Absatz 3 dieser Norm vorgesehenen Tag.[^45]
+4. Wird nach Abschluss einer Erneuerungsüberprüfung vor dem Ablauf eines Seearbeitszeugnisses festgestellt, dass das Schiff weiterhin den innerstaatlichen Rechtsvorschriften und sonstigen Massnahmen zur Erfüllung der Anforderungen dieses Übereinkommens entspricht, und kann ein neues Zeugnis diesem Schiff nicht sofort ausgestellt und an Bord verfügbar gemacht werden, so kann die zuständige Stelle oder die hierzu ordnungsgemäss ermächtigte anerkannte Organisation ungeachtet Absatz 1 dieser Norm die Gültigkeit des Zeugnisses um einen weiteren Zeitraum von höchstens fünf Monaten ab dem Tag des Ablaufs des bestehenden Zeugnisses verlängern und dies auf dem Zeugnis entsprechend vermerken. Das neue Zeugnis gilt für einen Zeitraum von höchstens fünf Jahren ab dem in Absatz 3 dieser Norm vorgesehenen Tag.[^48]
 
 5. Ein Seearbeitszeugnis kann vorläufig ausgestellt werden:
 
@@ -2543,13 +2550,13 @@ Heimathafen
 
 Datum der Registrierung
 
-Bruttoraumzahl[^46]
+Bruttoraumzahl[^49]
 
 IMO-Nummer
 
 Schiffstyp
 
-Name und Anschrift des Reeders[^47]
+Name und Anschrift des Reeders[^50]
 
 Hiermit wird bescheinigt:
 
@@ -2632,7 +2639,7 @@ Seearbeits-Konformitätserklärung – Teil I
 
 (Diese Erklärung muss dem Seearbeitszeugnis des Schiffes beigefügt sein)
 
-Ausgestellt im Namen von: ……....................... *(Name der zuständigen Stelle im Sinne von Artikel II Absatz 1 Buchstabe a) des Übereinko**m**mens einfügen)*
+Ausgestellt im Namen von: ……....................... *(Name der zuständigen Stelle im Sinne von Artikel II Absatz 1 Buchstabe a) des Übereinkommens einfügen)*
 
 In Bezug auf die Bestimmungen des Seearbeitsübereinkommens, 2006, wird das nachstehend bezeichnete Schiff:
 
@@ -2645,7 +2652,7 @@ Der Unterzeichner erklärt im Namen der genannten zuständigen Stelle, dass
 
 - a) die Bestimmungen des Seearbeitsübereinkommens vollständig in die nachfolgend genannten innerstaatlichen Anforderungen übertragen worden sind;
 - b) diese innerstaatlichen Anforderungen in den nachfolgend angegebenen Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden Erläuterungen gegeben, sofern es erforderlich ist;
-- c) die Einzelheiten von im Wesentlichen gleichwertigen Regelungen gemäss Artikel VI Absatz 3 und 4 <unter der entsprechenden nachfolgend aufgeführten innerstaatlichen Anforderung> <in dem für diesen Zweck bestimmten Absatz> aufgeführt sind *(Nichtzutreffendes stre**i**chen)*;
+- c) die Einzelheiten von im Wesentlichen gleichwertigen Regelungen gemäss Artikel VI Absatz 3 und 4 <unter der entsprechenden nachfolgend aufgeführten innerstaatlichen Anforderung> <in dem für diesen Zweck bestimmten Absatz> aufgeführt sind *(Nichtzutreffendes streichen)*;
 - d) von der zuständigen Stelle gemäss Titel 3 gewährte Ausnahmen in dem für diesen Zweck bestimmen Abschnitt klar angegeben sind;
 - e) auf spezifische Anforderungen der innerstaatlichen Gesetzgebung zu Schiffsarten ebenfalls unter den entsprechenden Anforderungen hingewiesen wird.
 
@@ -2693,7 +2700,7 @@ Im Wesentlichen gleichwertige Regelungen
 
 *(Anmerkung: Nichtzutreffendes streichen)*
 
-Die folgenden gemäss Artikel VI Absatz 3 und 4 des Übereinkommens vorgesehenen im Wesentlichen gleichwertigen Regelungen, mit Ausnahme der oben angegebenen, werden zur Kenntnis genommen *(gegebenenfalls Beschreibung einf**ü**gen):*
+Die folgenden gemäss Artikel VI Absatz 3 und 4 des Übereinkommens vorgesehenen im Wesentlichen gleichwertigen Regelungen, mit Ausnahme der oben angegebenen, werden zur Kenntnis genommen *(gegebenenfalls Beschreibung einfügen):*
 
 Es ist keine gleichwertige Regelung anwendbar.
 
@@ -2723,11 +2730,11 @@ Es ist keine Ausnahme gewährt worden.
 
 Seearbeits-Konformitätserklärung – Teil II
 
-*Massnahmen zur Sicherstellung der fortlaufenden Erfüllung der Anfo**r**derungen zwischen den Überprüfungen*
+*Massnahmen zur Sicherstellung der fortlaufenden Erfüllung der Anforderungen zwischen den Überprüfungen*
 
 Die folgenden Massnahmen sind vom Reeder, der im Seearbeitszeugnis benannt wird, das dieser Erklärung beigefügt ist, getroffen worden, um die fortlaufende Erfüllung der Anforderungen zwischen den Überprüfungen sicherzustellen:
 
-*(Nachfolgend sind die Massnahmen anzugeben, die vom Reeder getro**f**fen worden sind, um die Erfüllung der Anforderungen für jeden der Punkte in Teil I sicherzu**ste**l**len.)*
+*(Nachfolgend sind die Massnahmen anzugeben, die vom Reeder getroffen worden sind, um die Erfüllung der Anforderungen für jeden der Punkte in Teil I sicherzu**stellen.)*
 
 - 1. Mindestalter (Regel 1.1) .............................................................................. ◻<br> ...........................................................................................................................
 - 2. Ärztliches Zeugnis (Regel 1.2) .................................................................... ◻<br> ...........................................................................................................................
@@ -2748,7 +2755,7 @@ Die folgenden Massnahmen sind vom Reeder, der im Seearbeitszeugnis benannt wird,
 
 Ich bescheinige hiermit, dass die genannten Massnahmen getroffen worden sind, um die fortlaufende Erfüllung der in Teil I aufgeführten Anforderungen zwischen den Überprüfungen sicherzustellen.
 
-|  | Name des Reeders[^48]: |
+|  | Name des Reeders[^51]: |
 |---|---|
 |  | Anschrift des Unternehmens: |
 |  | Name des Unterschriftsberechtigten: |
@@ -2788,13 +2795,13 @@ Heimathafen
 
 Datum der Registrierung
 
-Bruttoraumzahl[^49]
+Bruttoraumzahl[^52]
 
 IMO-Nummer
 
 Schiffstyp
 
-Name und Anschrift des Reeders[^50]
+Name und Anschrift des Reeders[^53]
 
 Hiermit wird für die Zwecke der Norm A5.1.3 Absatz 7 des Übereinkommens bescheinigt, dass
 
@@ -2873,7 +2880,7 @@ Der Unterzeichner erklärt im Namen der genannten zuständigen Stelle, dass
 
 - a) die Bestimmungen des Seearbeitsübereinkommens vollständig in die nachfolgend genannten innerstaatlichen Anforderungen übertragen worden sind;
 - b) diese innerstaatlichen Anforderungen in den nachfolgend angegebenen Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden Erläuterungen gegeben, sofern es erforderlich ist;
-- c) die Einzelheiten von im Wesentlichen gleichwertigen Regelungen gemäss Artikel VI Absatz 3 und 4 <unter der entsprechenden nachfolgend aufgeführten innerstaatlichen Anforderung> <in dem für diesen Zweck bestimmten Absatz> aufgeführt sind *(Nichtzutreffendes stre**i**chen)*;
+- c) die Einzelheiten von im Wesentlichen gleichwertigen Regelungen gemäss Artikel VI Absatz 3 und 4 <unter der entsprechenden nachfolgend aufgeführten innerstaatlichen Anforderung> <in dem für diesen Zweck bestimmten Absatz> aufgeführt sind *(Nichtzutreffendes streichen)*;
 - d) von der zuständigen Stelle gemäss Titel 3 gewährte Ausnahme in dem für diesen Zweck bestimmten Abschnitt klar angegeben sind;
 - e) auf spezifische Anforderungen der innerstaatlichen Gesetzgebung zu Schiffsarten ebenfalls unter den entsprechenden Anforderungen hingewiesen wird.
 
@@ -2891,7 +2898,7 @@ Beispiele für gefährliche Arbeit, die für Personen unter 18 Jahren untersagt 
 
 *Gesetz, Kapitel XI; Regeln, Vorschriften 1223–1233.*
 
-*Die ärztlichen Zeugnisse haben den Anforderungen des STCW zu ent**spr**e**chen, soweit sie anwendbar sind; in anderen Fällen werden die STCW-Anforderungen mit den nötigen Änderungen angewandt.*
+*Die ärztlichen Zeugnisse haben den Anforderungen des STCW zu ent**sprechen, soweit sie anwendbar sind; in anderen Fällen werden die STCW-Anforderungen mit den nötigen Änderungen angewandt.*
 
 *Qualifizierte Optiker auf der vom Ministerium gebilligten Liste können Zeugnisse über das Sehvermögen ausstellen.*
 
@@ -2899,11 +2906,11 @@ Beispiele für gefährliche Arbeit, die für Personen unter 18 Jahren untersagt 
 
 Seearbeits-Konformitätserklärung – Teil II
 
-*Massnahmen zur Sicherstellung der fortlaufenden Erfüllung der Anfo**r**derungen zwischen den Überprüfungen*
+*Massnahmen zur Sicherstellung der fortlaufenden Erfüllung der Anforderungen zwischen den Überprüfungen*
 
 Die folgenden Massnahmen sind vom Reeder, der im Seearbeitszeugnis benannt wird, das dieser Erklärung beigefügt ist, getroffen worden, um die fortlaufende Erfüllung der Anforderungen zwischen den Überprüfungen sicherzustellen:
 
-*(Nachfolgend sind die Massnahmen anzugeben, die getroffen worden sind, um die fortlaufende Erfüllung der Anforderungen für jeden der Punkte in Teil I sicherz**u**stellen.)*
+*(Nachfolgend sind die Massnahmen anzugeben, die getroffen worden sind, um die fortlaufende Erfüllung der Anforderungen für jeden der Punkte in Teil I sicherzu**stellen.)*
 
 1. Mindestalter (Regel 1.1) ...................................................................................... ◻
 
@@ -3049,32 +3056,35 @@ Geltungsbereich am 23. April 2020
 [^19]: [AS 1990 1572]
 [^20]: SR 0.120
 [^21]: SR 0.747.341.2
-[^22]: SR 0.822.727.3
-[^23]: Ursprünglich: Norm A2.5 (AS 2017 3663)
-[^24]: SR 0.747.323.1
-[^25]: Eingefügt durch Ziff. I A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^26]: Eingefügt durch Ziff. I B der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^27]: SR 0.747.363.33
-[^28]: Ursprünglich: Norm A4.2 (AS 2017 3663).
-[^29]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^30]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^31]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^22]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 27. April 2018, in Kraft getreten am 26. Dez. 2020 (AS 2025 116).
+[^23]: Eingefügt durch Ziff. II der Änderungen des Dreigliedrigen Sonderausschusses vom 27. April 2018, in Kraft getreten am 26. Dez. 2020 (AS 2025 116).
+[^24]: SR 0.822.727.3
+[^25]: Ursprünglich: Norm A2.5 (AS 2017 3663)
+[^26]: SR 0.747.323.1
+[^27]: Eingefügt durch Ziff. I A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^28]: Fassung gemäss Ziff. III der Änderungen des Dreigliedrigen Sonderausschusses vom 27. April 2018, in Kraft getreten am 26. Dez. 2020 (AS 2025 116).
+[^29]: Eingefügt durch Ziff. I B der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^30]: SR 0.747.363.33
+[^31]: Ursprünglich: Norm A4.2 (AS 2017 3663).
 [^32]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 [^33]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 [^34]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 [^35]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
 [^36]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^37]: Ursprünglich: Leitlinie B4.2 (AS 2017 3663)
-[^38]: Ursprünglich: Norm A4.2 (AS 2017 3663)
-[^39]: Eingefügt durch Ziff. II B der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
-[^40]: Satz eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
-[^41]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
-[^42]: SR 0.822.721.9
-[^43]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
-[^44]: Letzter Satz ursprünglich Abs. 4.
-[^45]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
-[^46]: Für Schiffe, die dem von der Internationalen Seeschifffahrts-Organisation angenommenen vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige, die im Internationalen Schiffsmessbrief (1969) in der Spalte BEMERKUNGEN aufgeführt ist. Siehe Artikel II (1) c) des Übereinkommens.
-[^47]: Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person, wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäss diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
-[^48]: Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person, wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäß diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
+[^37]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^38]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^39]: Eingefügt durch Ziff. II A der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^40]: Ursprünglich: Leitlinie B4.2 (AS 2017 3663)
+[^41]: Ursprünglich: Norm A4.2 (AS 2017 3663)
+[^42]: Eingefügt durch Ziff. II B der Änderungen des Dreigliedrigen Sonderausschusses vom 11. Juni 2014, in Kraft getreten am 18. Jan. 2017 (AS 2017 3663).
+[^43]: Satz eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+[^44]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+[^45]: SR 0.822.721.9
+[^46]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
+[^47]: Letzter Satz ursprünglich Abs. 4.
+[^48]: Eingefügt durch Ziff. I der Änderungen des Dreigliedrigen Sonderausschusses vom 10. Febr. 2016, in Kraft getreten am 8. Jan. 2019 (AS 2018 5435).
 [^49]: Für Schiffe, die dem von der Internationalen Seeschifffahrts-Organisation angenommenen vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige, die im Internationalen Schiffsmessbrief (1969) in der Spalte BEMERKUNGEN aufgeführt ist. Siehe Artikel II (1) c) des Übereinkommens.
 [^50]: Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person, wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäss diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
+[^51]: Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person, wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäß diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
+[^52]: Für Schiffe, die dem von der Internationalen Seeschifffahrts-Organisation angenommenen vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige, die im Internationalen Schiffsmessbrief (1969) in der Spalte BEMERKUNGEN aufgeführt ist. Siehe Artikel II (1) c) des Übereinkommens.
+[^53]: Reeder bedeutet den Eigner des Schiffes oder jede andere Organisation oder Person, wie den Leiter, Agenten oder Bareboat-Charterer, die vom Reeder die Verantwortung für den Betrieb des Schiffes übernommen hat und die sich mit der Übernahme dieser Verantwortung bereit erklärt hat, die Aufgaben und Pflichten zu erfüllen, die den Reedern gemäss diesem Übereinkommen auferlegt werden, ungeachtet dessen, ob andere Organisationen oder Personen bestimmte dieser Aufgaben oder Pflichten im Auftrag des Reeders erfüllen. Siehe Artikel II (1) j) des Übereinkommens.
