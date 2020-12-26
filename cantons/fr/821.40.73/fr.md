@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "fr"
-version: "2020-12-19"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6678/show_as_json"
+version: "2020-12-27"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.40.73/versions/6707/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance relative aux mesures cantonales pour freiner la propagation du coronavirus
 
-du 10.11.2020 (version entrée en vigueur le 19.12.2020)
+du 10.11.2020 (version entrée en vigueur le 27.12.2020)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -60,7 +60,7 @@ Arrête:
 
 <sup>2</sup> Ces interdictions ne s'appliquent pas aux manifestations suivantes:
 
-- a) les cérémonies civiles ou religieuses de mariage et de baptême jusqu'à 10 participants et participantes, en sus des officiants;
+- a) les cérémonies civiles de mariage à huis clos et les cérémonies religieuses de mariage et de baptême jusqu'à 10 participants et participantes, en sus des officiants;
 - b) les célébrations religieuses, en fonction de l'espace et moyennant le respect d'un espace de 4 m² par personne, jusqu'à 50 personnes, en sus des personnes rattachées à l'office religieux;
 - c) les enterrements dans le cercle familial et dans le cercle amical restreint;
 - d) les assemblées statutaires de corporations de droit public ne pouvant être reportées ou ne pouvant être tenues à distance, sur autorisation du préfet;
@@ -83,29 +83,17 @@ Arrête:
 
 <sup>6</sup> Lorsque, sur l'espace public et dans une situation de forte affluence, les mesures de prévention ne sont pas respectées, les communes peuvent définir des zones de forte affluence au sens de l'article 3c al. 2 de l'ordonnance fédérale COVID-19 situation particulière, dans lesquelles le port du masque facial est obligatoire en vertu de cette disposition. Elles fixent le périmètre ainsi que les horaires auxquels cette obligation s'applique, en coordination avec la Police cantonale. Les zones concernées ainsi que l'obligation du port du masque facial sont dûment signalées.
 
-###### Art. 2a Extension cantonale des heures d'ouverture
-
-<sup>1</sup> Tant que les conditions de l'article 7 al. 2 de l'ordonnance fédérale COVID-19 situation particulière sont remplies, les heures d'ouverture pour les établissements de la restauration ainsi que les installations et établissements visés à l'article 5abis de ladite ordonnance sont étendues comme il suit:
-
-- a) les établissements publics, y compris sur les domaines skiables, peuvent ouvrir tous les jours jusqu'à 23 heures, y compris le di-manche et les jours fériés;
-- b) les commerces autorisés à ouvrir le dimanche, tels les boulangeries, les fromageries ou les shops, restent ouverts le dimanche ainsi que les jours fériés;
-- c) les horaires actuels des nocturnes hebdomadaires restent valables;
-- d) les installations et établissements de divertissement et de loisirs, y compris les casinos, peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
-- e) les fitness peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
-- f) l'exercice de la prostitution et d'activités assimilées est autorisé jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels;
-- g) les musées et attractions touristiques, galeries, bibliothèques, ludothèques et archives peuvent ouvrir jusqu'à 23 heures ainsi que le dimanche dans le respect de leurs horaires habituels.
-
-<sup>2</sup> Lorsque les conditions d'extension ne sont plus remplies, l'Etat communique la fin de l'extension cantonale des heures d'ouverture. Les heures d'ouverture de l'ordonnance fédérale COVID-19 situation particulière s'appliquent le jour suivant.
+###### Art. 2a …
 
 ###### Art. 3 …
 
 ###### Art. 3a Etablissements publics
 
-<sup>1</sup> Les établissements au bénéfice d'une patente D de discothèque ou de cabaret sont fermés.
+<sup>1</sup> L'exploitation de tous les établissements publics est interdite, sous réserve des exceptions prévues par l'article 5a al. 2 et 3 de l'ordonnance fédérale COVID-19 situation particulière.
 
-<sup>2</sup> Sous réserve du droit fédéral, les autres établissements publics doivent fermer à 23 heures, excepté dans la nuit du 24 au 25 décembre 2020 et dans celle du 31 décembre 2020 au 1er janvier 2021 où ils peuvent rester ouverts jusqu'à 1 heure. Ils ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de l'ordonnance fédérale COVID-19 est obligatoire.
+<sup>2</sup> Dans les établissements publics (restaurants et bars) réservés à la clientèle des hôtels au sens de l'article 5a al. 2 let. d de l'ordonnance fédérale COVID-19 situation particulière, seules les personnes séjournant dans la même chambre peuvent s'asseoir à la même table. Les établissements publics concernés ne peuvent accueillir qu'une clientèle assise à table, limitent le nombre de places par table à 4 personnes et respectent la distance de 1,5 m entre chaque table ou installent d'autres mesures de protection efficaces (p. ex. séparations adéquates). Un plan de protection au sens de l'article 4 de l'ordonnance fédérale COVID-19 situation particulière est obligatoire.
 
-<sup>3</sup> Les responsables d'établissements publics assurent une traçabilité individuelle des personnes présentes. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
+<sup>3</sup> Les responsables d'établissements publics (restaurants et bars) autorisés au sens de l'article 5a al. 2 let. b, c et d de l'ordonnance fédérale COVID-19 situation particulière assurent une traçabilité individuelle des personnes présentes. Ils utilisent à cet effet un système de traçage simple et sécurisé enregistrant par voie électronique, en plus des données prévues par le droit fédéral, l'heure d'entrée et l'heure de sortie de chaque personne par un point de passage unique et contrôlé. Une solution alternative est proposée pour les personnes ne disposant pas des moyens techniques permettant ce type de traçage.
 
 <sup>4</sup> Les cantines d'entreprises, des cycles d'orientation et des établissements de formation post-obligatoire sont soumises aux règles des alinéas 2 et 3.
 
@@ -115,25 +103,27 @@ Arrête:
 
 <sup>1</sup> Peuvent rester ouverts, moyennant le respect d'un plan de protection:
 
-- a) les commerces, moyennant le respect d'un espace de 10 m² par personne, ou de 4 m² par personne pour les locaux de moins de 30 m²;
+- a) les commerces, moyennant le respect des espaces et distances prévus par l'ordonnance fédérale COVID-19 situation particulière;
 - b) les activités de services à la personne telles que coiffeurs, esthéticiens, barbiers et tatoueurs;
 - c) les établissements en libre-service accessibles au public, notamment les stations-service, les installations à utiliser soi-même, les installations automatisées dans une large mesure;
-- d) les installations sportives en plein air et les infrastructures sportives d'intérieur, dans les limites des activités autorisées à l'article 12, ainsi que les installations et établissements dans le domaine culturel, dans les limites des activités autorisées à l'article 13;
+- d) les installations sportives en plein air, sous réserve de l'article 3b al. 2;
 - e) les domaines skiables, sous réserve des règles de l'ordonnance fédérale COVID-19 situation particulière;
 - f) les institutions de santé et les locaux où exercent les professionnels de la santé au sens des droits fédéral et cantonal, comme notamment les cabinets médicaux et dentaires, les cabinets vétérinaires, les laboratoires médicaux, les cabinets de chiropraticiens, de physiothérapeutes, d'ostéopathes, de podologues, d'ergothérapeutes, de diététiciens, de logopédistes, de psychologues et de sages-femmes;
-- g) les bibliothèques et les ludothèques;
+- g) les bibliothèques, uniquement pour la consultation d'ouvrages et le prêt d'ouvrages pour les étudiants et étudiantes;
 - h) les hôtels et les établissements parahôteliers, à l'exclusion des hébergements collectifs;
 - i) les services à emporter et de livraison;
-- j) les musées, les galeries d'art et les attractions touristiques, moyennant le respect d'un espace de 10 m² par personne;
+- j) les musées et les galeries d'art, moyennant le respect d'un espace de 10 m² par personne;
 - k) …
 - l) …
 - m) …
 - k1) les patinoires couvertes et en plein air, sous réserve des règles de l'article 12 relatives à la pratique du sport et à l'interdiction des sports de contact;
-- n) les casinos, moyennant le respect d'un espace de 10 m² par personne;
-- o) les établissements et installations de divertissement et de loisirs, moyennant le respect d'un espace de 4 m² par personne assise, de 10 m² par personne en déplacement et de 15 m² par personne qui fait un effort physique;
-- p) les fitness, moyennant le respect d'un espace de 15 m² par personne; les douches et les vestiaires sont fermés.
+- n) …
+- o) …
+- p) les fitness et les installations sportives en intérieur, moyennant le respect d'un espace de 15 m² par personne; les douches et les vestiaires sont fermés.
 
-<sup>2</sup> Les autres établissements et installations accessibles au public sont fermés, en particulier les théâtres et les cinémas, sous réserve de l'article 13 al. 2, les piscines, les bains thermaux et wellness, sauf pour la clientèle des hôtels donnant accès aux bains thermaux.
+<sup>1a</sup> Les établissements et installations autorisés à ouvrir selon l'alinéa 1 du présent article se conforment aux heures d'ouvertures cantonales et communales autorisées habituellement, y compris en ce qui concerne les ouvertures dominicales et les jours fériés et les ouvertures nocturnes. Ils ferment toutefois à 23 heures au plus tard.
+
+<sup>2</sup> Les autres établissements et installations accessibles au public sont fermés, en particulier les bibliothèques, sous réserve de l'article 3b al. 1 let. g, les ludothèques, les casinos, les établissements et installations de divertissement et de loisirs, les théâtres et les cinémas, sous réserve de l'article 13 al. 2, les piscines, les bains thermaux et wellness, sauf pour la clientèle des hôtels donnant accès à dites installations.
 
 <sup>3</sup> …
 
@@ -248,7 +238,7 @@ Arrête:
 
 ###### Art. 14 Durée de validité
 
-<sup>1</sup> Les présentes mesures portent effet jusqu'au 19 janvier 2021 à minuit. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée.
+<sup>1</sup> Les présentes mesures portent effet jusqu'au 22 janvier 2021. En fonction de la situation sanitaire, elles peuvent être adaptées ou leur durée de validité, prolongée. Sont réservées les éventuelles mesures ultérieures prévues par le droit fédéral.
 
 <sup>2</sup> Elles remplacent les mesures consignées dans l'arrêté du 3 novembre 2020, publié dans la Feuille officielle du 6 novembre 2020, concernant les mesures cantonales pour freiner la propagation du coronavirus.
 
@@ -306,6 +296,21 @@ Arrête:
 | 14.12.2020 | Art. 13 al. 2a | introduit | 18.12.2020 | 2020_180 |
 | 14.12.2020 | Art. 2a | introduit | 12.12.2020 | ROF 2020_180 |
 | 14.12.2020 | Art. 3a al. 2 | modifié | 12.12.2020 | ROF 2020_180 |
+| 22.12.2020 | Art. 2 al. 2, a) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 2a | abrogé | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3a al. 1 | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3a al. 2 | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3a al. 3 | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, a) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, d) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, g) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, j) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, n) | abrogé | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, o) | abrogé | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1, p) | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 1a | introduit | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 3b al. 2 | modifié | 27.12.2020 | 2020_186 |
+| 22.12.2020 | Art. 14 al. 1 | modifié | 27.12.2020 | 2020_186 |
 
 # Tableau des modifications – Par article
 
@@ -317,16 +322,25 @@ Arrête:
 | Art. 2 al. 1 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 1a | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 2, a) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 2 al. 2, a) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 2 al. 2, b) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, c) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2 al. 2, c) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 2 al. 2, g) | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 2a | introduit | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
+| Art. 2a | abrogé | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3 | abrogé | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 3a | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3a al. 1 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3a al. 2 | modifié | 14.12.2020 | 12.12.2020 | ROF 2020_180 |
+| Art. 3a al. 2 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3a al. 3 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 3b al. 1, a) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3b al. 1, d) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3b al. 1, g) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 1, j) | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, j) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 1, k) | introduit | 04.12.2020 | 19.12.2020 | 2020_173 |
 | Art. 3b al. 1, k) | abrogé | 14.12.2020 | 19.12.2020 | 2020_180 |
 | Art. 3b al. 1, l) | introduit | 04.12.2020 | 19.12.2020 | 2020_173 |
@@ -335,9 +349,14 @@ Arrête:
 | Art. 3b al. 1, m) | abrogé | 14.12.2020 | 19.12.2020 | 2020_180 |
 | Art. 3b al. 1, k1) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b al. 1, n) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, n) | abrogé | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 1, o) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, o) | abrogé | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 1, p) | introduit | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 1, p) | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
+| Art. 3b al. 1a | introduit | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 2 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
+| Art. 3b al. 2 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
 | Art. 3b al. 3 | abrogé | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 3b al. 4 | modifié | 14.12.2020 | 18.12.2020 | 2020_180 |
 | Art. 4 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
@@ -359,3 +378,4 @@ Arrête:
 | Art. 13a al. 2 | introduit | 04.12.2020 | 10.12.2020 | 2020_173 |
 | Art. 14 al. 1 | modifié | 24.11.2020 | 01.12.2020 | 2020_160 |
 | Art. 14 al. 1 | modifié | 04.12.2020 | 10.12.2020 | 2020_173 |
+| Art. 14 al. 1 | modifié | 22.12.2020 | 27.12.2020 | 2020_186 |
