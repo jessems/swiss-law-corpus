@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-23"
-source: "https://www.lexfind.ch/tolv/192401/de"
+version: "2020-12-27"
+source: "https://www.lexfind.ch/tolv/192442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über Massnahmen des
 Kantons Solothurn zur Bekämpfung der
 Covid-19-Epidemie (V Covid-19)
-Vom 21. Oktober 2020 (Stand 23. Dezember 2020)
+Vom 21. Oktober 2020 (Stand 27. Dezember 2020)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 4 der Verfassung des Kantons Solothurn
@@ -68,9 +68,29 @@ GS 2020, 60
 bquater)*
 c)
 Erotik- und Sexbetriebe.
-§ 3*
 
 …
+
+§ 2ter* Schliessung von Einkaufsläden und Märkten
+1
+Einkaufsläden und Märkte sind für das Publikum geschlossen, wobei die
+Abholung bestellter Waren vor Ort zulässig ist.
+2
+Absatz 1 gilt nicht für folgende Einrichtungen:
+a)
+Lebensmittelläden und sonstige Läden, wie insbesondere Kioske und
+Tankstellenshops, die Lebensmittel oder andere Güter des kurzfristigen und täglichen Bedarfs verkaufen;
+b)
+Apotheken, Drogerien und Läden für medizinische Hilfsmittel, wie
+insbesondere Brillen und Hörgeräte;
+c)
+Verkaufsstellen von Telekommunikationsanbietern;
+d)
+Reparatur- und Heimwerkergeschäfte, wie insbesondere Heimwerker- und Gartenläden, Eisenwarengeschäfte, Schuhmachereien, Wäschereien, Nähereien, Schlossereien, Garagen und Fahrradgeschäfte
+mit Reparaturwerkstätten;
+e)
+Blumenläden.
+§ 3*
 
 …*
 
@@ -105,7 +125,10 @@ Zwischen den verschiedenen Gruppen gilt ein Mindestabstand von
 3 Metern.
 4
 …*
-4bis
+
+2
+
+100.1
 Die Organisatorinnen und Organisatoren von Veranstaltungen haben
 pro Teilnehmergruppe von mindestens einer Person sowie von Einzelpersonen folgende, durch geeignete Vorkehrungen auf deren Korrektheit hin
 zu überprüfende Kontaktdaten zu erheben:*
@@ -126,15 +149,12 @@ Letztere ist dem Gesundheitsamt auf Anfrage hin innerhalb von höchstens
 zwei Stunden zu übermitteln. Das Gesundheitsamt kann Vorgaben in Bezug auf die Erhebung, Aufbewahrung und Übermittlung der elektronischen Teilnehmerliste machen und die technischen Voraussetzungen dafür
 schaffen, damit es auf die Kontaktdaten im Rahmen eines elektronischen
 Abrufverfahrens zugreifen kann.*
-
-2
-
-100.1
+4quater
 Die Absätze 4bis und 4ter sind sinngemäss auf Personen, welche im Rahmen der beruflichen Tätigkeit mitwirken, und Personen, die bei der Durchführung der Veranstaltung mithelfen, anwendbar.*
 4quinquies
 Die Bearbeitung, Aufbewahrung und Vernichtung der Kontaktdaten richten sich nach Artikel 5 Absatz 3 der Verordnung über Massnahmen
 in der besonderen Lage zur Bekämpfung der Covid-19-Epidemie (Covid-19Verordnung besondere Lage) vom 19. Juni 20201).*
-4quater
+4bis
 
 § 4bis* Homeoffice
 1
@@ -513,7 +533,9 @@ Element
 22.12.2020
 22.12.2020
 22.12.2020
+22.12.2020
 
+27.12.2020
 23.12.2020
 23.12.2020
 23.12.2020
@@ -530,6 +552,7 @@ bbis)
 bter)
 § 2bis Abs. 1,
 bquater)
+§ 2ter
 §3
 § 4 Abs. 1
 § 4 Abs. 1bis
@@ -600,6 +623,7 @@ aufgehoben
 
 GS 2020, 93
 
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -609,6 +633,7 @@ eingefügt
 eingefügt
 eingefügt
 
+GS 2020, 93
 GS 2020, 93
 GS 2020, 93
 GS 2020, 93
@@ -730,6 +755,7 @@ bter)
 bquater)
 § 2bis Abs. 1,
 bquater)
+§ 2ter
 §3
 
 08.12.2020
@@ -776,10 +802,13 @@ aufgehoben
 
 GS 2020, 93
 
+22.12.2020
 30.10.2020
 
+27.12.2020
 30.10.2020
 
+GS 2020, 93
 GS 2020, 68
 
 §3
@@ -804,7 +833,6 @@ GS 2020, 68
 § 3 Abs. 3, c)
 § 3 Abs. 3, d)
 § 3 Abs. 3, e)
-§ 3 Abs. 3bis
 
 22.12.2020
 26.10.2020
@@ -816,7 +844,6 @@ GS 2020, 68
 30.10.2020
 08.12.2020
 30.10.2020
-08.12.2020
 08.12.2020
 08.12.2020
 08.12.2020
@@ -840,8 +867,8 @@ GS 2020, 68
 11.12.2020
 11.12.2020
 11.12.2020
-11.12.2020
 
+eingefügt
 Sachüberschrift
 geändert
 Sachüberschrift
@@ -857,7 +884,6 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -888,10 +914,10 @@ GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
-GS 2020, 80
 
 100.1
 Element
+§ 3 Abs. 3bis
 § 3 Abs. 3ter
 § 3 Abs. 3quater
 § 3 Abs. 3quin-
@@ -900,8 +926,10 @@ Beschluss
 08.12.2020
 08.12.2020
 08.12.2020
+08.12.2020
 
 Inkrafttreten
+11.12.2020
 11.12.2020
 11.12.2020
 11.12.2020
@@ -910,8 +938,10 @@ Inkrafttreten
 eingefügt
 eingefügt
 eingefügt
+eingefügt
 
 GS Fundstelle
+GS 2020, 80
 GS 2020, 80
 GS 2020, 80
 GS 2020, 80
