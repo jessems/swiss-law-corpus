@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "100.1"
 title: "Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-Epidemie"
 lang: "de"
-version: "2020-12-23"
-source: "https://bgs.so.ch/api/de/texts_of_law/100.1/versions/5011/show_as_json"
+version: "2020-12-27"
+source: "https://bgs.so.ch/api/de/texts_of_law/100.1/versions/5012/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33010"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über Massnahmen des Kantons Solothurn zur Bekämpfung der Covid-19-E
 
 (V Covid-19)
 
-Vom 21.10.2020 (Stand 23.12.2020)
+Vom 21.10.2020 (Stand 27.12.2020)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -52,6 +52,18 @@ beschliesst:
 - b<sup>ter</sup>)\* …
 - b<sup>quater</sup>)\* …
 - c) Erotik- und Sexbetriebe.
+
+###### § 2<sup>ter</sup>\* Schliessung von Einkaufsläden und Märkten
+
+<sup>1</sup> Einkaufsläden und Märkte sind für das Publikum geschlossen, wobei die Abholung bestellter Waren vor Ort zulässig ist.
+
+<sup>2</sup> Absatz 1 gilt nicht für folgende Einrichtungen:
+
+- a) Lebensmittelläden und sonstige Läden, wie insbesondere Kioske und Tankstellenshops, die Lebensmittel oder andere Güter des kurzfristigen und täglichen Bedarfs verkaufen;
+- b) Apotheken, Drogerien und Läden für medizinische Hilfsmittel, wie insbesondere Brillen und Hörgeräte;
+- c) Verkaufsstellen von Telekommunikationsanbietern;
+- d) Reparatur- und Heimwerkergeschäfte, wie insbesondere Heimwerker- und Gartenläden, Eisenwarengeschäfte, Schuhmachereien, Wäschereien, Nähereien, Schlossereien, Garagen und Fahrradgeschäfte mit Reparaturwerkstätten;
+- e) Blumenläden.
 
 ###### § 3\* …\*
 
@@ -186,6 +198,7 @@ GS 2020, 60
 | 22.12.2020 | 23.12.2020 | § 2<sup>bis</sup> Abs. 1, b<sup>bis</sup>) | aufgehoben | GS 2020, 93 |
 | 22.12.2020 | 23.12.2020 | § 2<sup>bis</sup> Abs. 1, b<sup>ter</sup>) | aufgehoben | GS 2020, 93 |
 | 22.12.2020 | 23.12.2020 | § 2<sup>bis</sup> Abs. 1, b<sup>quater</sup>) | aufgehoben | GS 2020, 93 |
+| 22.12.2020 | 27.12.2020 | § 2<sup>ter</sup> | eingefügt | GS 2020, 93 |
 | 22.12.2020 | 23.12.2020 | § 3 | aufgehoben | GS 2020, 93 |
 | 22.12.2020 | 23.12.2020 | § 4 Abs. 1 | geändert | GS 2020, 93 |
 | 22.12.2020 | 23.12.2020 | § 4 Abs. 1<sup>bis</sup> | geändert | GS 2020, 93 |
@@ -222,6 +235,7 @@ GS 2020, 60
 | § 2<sup>bis</sup> Abs. 1, b<sup>ter</sup>) | 22.12.2020 | 23.12.2020 | aufgehoben | GS 2020, 93 |
 | § 2<sup>bis</sup> Abs. 1, b<sup>quater</sup>) | 08.12.2020 | 11.12.2020 | eingefügt | GS 2020, 80 |
 | § 2<sup>bis</sup> Abs. 1, b<sup>quater</sup>) | 22.12.2020 | 23.12.2020 | aufgehoben | GS 2020, 93 |
+| § 2<sup>ter</sup> | 22.12.2020 | 27.12.2020 | eingefügt | GS 2020, 93 |
 | § 3 | 30.10.2020 | 30.10.2020 | Sachüberschrift geändert | GS 2020, 68 |
 | § 3 | 08.12.2020 | 11.12.2020 | Sachüberschrift geändert | GS 2020, 80 |
 | § 3 | 22.12.2020 | 23.12.2020 | aufgehoben | GS 2020, 93 |
