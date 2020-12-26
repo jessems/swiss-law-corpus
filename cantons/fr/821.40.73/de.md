@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.40.73"
 title: "Verordnung über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus"
 lang: "de"
-version: "2020-12-19"
-source: "https://www.lexfind.ch/tolv/192316/de"
+version: "2020-12-27"
+source: "https://www.lexfind.ch/tolv/192441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32750"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 821.40.73
 Verordnung über kantonale Massnahmen zur Eindämmung
 der Ausbreitung des Coronavirus
-vom 10.11.2020 (Fassung in Kraft getreten am 19.12.2020)
+vom 10.11.2020 (Fassung in Kraft getreten am 27.12.2020)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 28. September 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz; EpG);
@@ -60,7 +60,9 @@ verboten, einschliesslich solcher mit kommerziellem Zweck.
 Öffentliche Veranstaltungen sind verboten.
 2
 Von diesem Verbot ausgenommen sind folgende Veranstaltungen:
-a) zivile und religiöse Hochzeits- und Taufzeremonien mit bis zu 10 Teilnehmenden, zusätzlich zu den Amtsträgerinnen und Amtsträgern;
+a) zivile Hochzeitszeremonien unter Ausschluss der Öffentlichkeit sowie
+religiöse Hochzeits- und Taufzeremonien mit bis zu 10 Teilnehmenden,
+zusätzlich zu den Amtsträgerinnen und Amtsträgern;
 b) öffentliche Gottesdienste mit bis zu 50 Personen und unter Einhaltung
 einer Fläche von 4 m² pro Person, zusätzlich zu den Personen, die den
 Gottesdienst leiten;
@@ -122,121 +124,102 @@ Pflicht zum Tragen einer Gesichtsmaske werden angemessen signalisiert.
 6
 
 Art. 2a
-Kantonale Ausweitung der Öffnungszeiten
-1
-Solange die Bedingungen von Artikel 7 Abs. 2 der COVID-19-Verordnung
-besondere Lage des Bundes erfüllt sind, werden die Öffnungszeiten von Restaurationsbetrieben sowie von Einrichtungen und Betrieben nach Artikel
-5abis dieser Verordnung wie folgt erweitert:
-a) öffentliche Gaststätten, einschliesslich der Betriebe in den Skigebieten,
-dürfen jeden Tag bis 23 Uhr geöffnet haben, auch an Sonn- und Feiertagen;
-b) Geschäfte, die am Sonntag öffnen dürfen, wie Bäckereien, Käserei-en
-oder Tankstellenshops, sind an Sonn- und Feiertagen weiterhin geöffnet;
-c) die aktuellen Öffnungszeiten der wöchentlichen Abendverkäufe gelten
-weiterhin;
-d) Vergnügungs- und Freizeiteinrichtungen und betriebe, einschliesslich
-Casinos, dürfen im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr
-und am Sonntag geöffnet haben;
-e) Fitness-Studios dürfen im Rahmen der gewohnten Öffnungszeiten bis
-23 Uhr und am Sonntag geöffnet haben;
-f)
-die Ausübung von Prostitution und ähnlichen Tätigkeiten ist im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr und am Sonntag erlaubt;
-g) Museen, Galerien, Touristenattraktionen, Bibliotheken, Ludotheken und
-Archive dürfen im Rahmen der gewohnten Öffnungszeiten bis 23 Uhr
-und am Sonntag geöffnet haben.
-2
-Wenn die Ausweitungsbedingungen nicht mehr erfüllt sind, gibt der Staat
-das Ende der kantonalen Ausweitung der Öffnungszeiten bekannt. Ab dem
-folgenden Tag gelten die Öffnungszeiten gemäss COVID-19-Verordnung besondere Lage des Bundes.
+
+…
+
 Art. 3
 
 …
 
+Art. 3a
+Öffentliche Gaststätten
+1
+Der Betrieb von öffentlichen Gaststätten ist verboten; die Ausnahmen nach
+Artikel 5a Abs. 2 und 3 der COVID-19-Verordnung besondere Lage des
+Bundes bleiben vorbehalten.
+2
+In öffentlichen Gaststätten (Restaurants und Bars) nach Artikel 5a Abs. 2
+Bst. d der COVID-19-Verordnung besondere Lage des Bundes, die lediglich
+für Hotelgäste zur Verfügung stehen, dürfen nur Personen, die im selben
+Zimmer übernachten, an einem Tisch sitzen. Die betreffenden Gaststätten
+dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken
+die Zahl der Sitzplätze auf 4 Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern zwischen den Tischen oder ergreifen andere effiziente
+Schutzmassnahmen (zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von Artikel 4 der COVID-19-Verordnung besondere Lage
+des Bundes ist obligatorisch.
+3
+Die Verantwortlichen der nach Artikel 5a Abs. 2 Bst. b, c und d der COVID-19-Verordnung besondere Lage des Bundes autorisierten öffentlichen
+Gaststätten (Restaurants und Bars) sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden. Zu diesem Zweck verwenden sie ein einfaches und
+sicheres Tracing-System, das an einem einzigen, kontrollierten Durchgang
+zusätzlich zu den im Bundesrecht vorgesehenen Daten für jede Person die
+Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen, die nicht
+über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird
+eine Alternativlösung angeboten.
+4
+Für Kantinen von Unternehmen, Orientierungsschulen und Einrichtungen
+der nachobligatorischen Bildung gelten die Regeln der Absätze 2 und 3.
+
 4
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 
-Art. 3a
-Öffentliche Gaststätten
-1
-Betriebe mit einem Patent D für eine Diskothek oder ein Kabarett sind geschlossen.
-2
-Unter Vorbehalt des Bundesrechts müssen die übrigen öffentlichen Gaststätten um 23 Uhr schliessen, ausser in der Nacht vom 24. auf den 25. Dezember 2020 und in der Nacht vom 31. Dezember 2020 auf den 1. Januar
-2021, wo sie bis 1 Uhr geöffnet bleiben dürfen. Sie dürfen Ihre Gäste nur bedienen, wenn sie an einem Tisch sitzen, beschränken die Zahl der Sitzplätze
-auf 4 Personen pro Tisch und gewährleisten den Abstand von 1,5 Metern
-zwischen den Tischen oder ergreifen andere effiziente Schutzmassnahmen
-(zum Beispiel geeignete Abschrankungen). Ein Schutzkonzept im Sinne von
-Artikel 4 der COVID-19-Verordnung besondere Lage des Bundes ist obligatorisch.
-3
-Die Verantwortlichen der öffentlichen Gaststätten sorgen für eine individuelle Rückverfolgbarkeit der Anwesenden. Zu diesem Zweck verwenden sie
-ein einfaches und sicheres Tracing-System, das an einem einzigen,
-kontrollierten Durchgang zusätzlich zu den Daten laut Bundesrecht für jede
-Person die Zeit des Ein- und des Austritts elektronisch erfasst. Für Personen,
-die nicht über die technischen Mittel für diese Art der Rückverfolgung verfügen, wird eine Alternativlösung angeboten.
-4
-Für Kantinen von Unternehmen, Orientierungsschulen und Einrichtungen
-der nachobligatorischen Bildung gelten die Regeln der Absätze 2 und 3.
-5
 Die Einzelheiten für die Umsetzung der Datenerhebung können gemäss Artikel 5 Abs. 2 des Gesetzes über die Organisation des Staatsrates und der Verwaltung vom 16. Oktober 2001 von der Direktion für Gesundheit und Soziales oder von der Sicherheits- und Justizdirektion auf dem Verordnungsweg
 ausgeführt werden.
+5
+
 Art. 3b
 Andere öffentlich zugängliche Einrichtungen und Betriebe
 1
 Unter Einhaltung eines Schutzkonzepts öffnen dürfen:
-a) Geschäfte, bei Einhaltung einer Fläche von 10 m² pro Person, beziehungsweise von 4 m² pro Person für Räume von weniger als 30 m²;
+a) Geschäfte, unter Einhaltung der Flächen und Abstände gemäss COVID19-Verordnung besondere Lage des Bundes;
 b) Anbieter von persönlichen Dienstleistungen wie Coiffeursalons, Barbier-, Kosmetik- oder Tattoo-Studios;
 c) öffentlich zugängliche Selbstbedienungseinrichtungen, namentlich
 Tankstellen, selbstbediente Anlagen und weitgehend automatisierte Anlagen;
-d) Innen- und Aussensportanlagen im Rahmen der nach Artikel 12 erlaubten Aktivitäten sowie Einrichtungen und Betriebe im Kulturbereich im
-Rahmen der nach Artikel 13 erlaubten Aktivitäten;
-5
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
-e)
-
-Skigebiete, unter Vorbehalt der Regeln der COVID-19-Verordnung besondere Lage des Bundes;
+d) Aussensportanlagen, unter Vorbehalt von Artikel 3b Abs. 2;
+e) Skigebiete, unter Vorbehalt der Regeln der COVID-19-Verordnung besondere Lage des Bundes;
 f)
 Institutionen des Gesundheitswesens und Räumlichkeiten, in denen Gesundheitsfachpersonen nach eidgenössischem oder kantonalem Recht
 praktizieren, wie namentlich Arzt- und Zahnarztpraxen, Tierarztpraxen,
 medizinische Laboratorien, Praxen von Chiropraktorinnen und Chiropraktoren, Physiotherapeutinnen und Physiotherapeuten, Osteopathinnen und Osteopathen, Podologinnen und Podologen, Ergotherapeutinnen und Ergotherapeuten, Ernährungsberaterinnen und Ernährungsberatern, Logopädinnen und Logopäden, Psychologinnen und Psychologen
 sowie von Hebammen und Entbindungspflegern;
-g) Bibliotheken und Ludotheken;
+g) Bibliotheken, nur für Einsicht in und Ausleihe von Büchern durch Studierende;
 h) Hotels und Einrichtungen der Parahotellerie mit Ausnahme von Gruppenunterkünften;
 i)
 Take-Away- und Lieferdienste;
 j)
-Museen, Galerien und Touristenattraktionen, unter Einhaltung einer
-Fläche von 10 m² pro Person;
+Museen und Kunstgalerien, unter Einhaltung einer Fläche von 10 m²
+pro Person;
 k) …
 l)
 …
 m) …
-k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von
-Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
-n) Casinos, unter Einhaltung einer Fläche von 10 m² pro Person;
-o) Vergnügungs- und Freizeiteinrichtungen und betriebe, unter Einhaltung
-einer Fläche von 4 m² pro sitzende Person, 10 m² pro Person in Bewegung und 15 m² pro Person unter körperlicher Anstrengung;
-p) Fitness-Studios, unter Einhaltung einer Fläche von 15 m² pro Person;
-Duschen und Umkleideräume sind geschlossen.
-2
-Alle anderen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, namentlich Theater und Kinos unter Vorbehalt von Artikel 13
-Abs. 2, Hallenbäder, Thermalbäder und Wellnesseinrichtungen, ausser für die
-Gäste von Hotels mit Zugang zu einem Thermalbad.
-3
-…
-4
-Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist erlaubt.
 
-6
+5
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
 
+k1) gedeckte und ungedeckte Eisbahnen, unter Vorbehalt der Regeln von
+Artikel 12 zum Sport und zum Verbot von Sportarten mit Körperkontakt;
+n) …
+o) …
+p) Fitness-Studios und Innensportanlagen, unter Einhaltung einer Fläche
+von 15 m² pro Person; Duschen und Umkleideräume bleiben geschlossen.
+1a
+Einrichtungen und Betriebe, die gemäss Absatz 1 dieses Artikels öffnen
+dürfen, halten sich an die ordentlichen kantonalen und kommunalen Öffnungszeiten, auch was die Öffnung an Sonn- und Feiertagen und am Abend
+angeht. Sie schliessen jedoch spätestens um 23 Uhr.
+2
+Die übrigen öffentlich zugänglichen Einrichtungen und Betriebe sind geschlossen, namentlich Bibliotheken unter Vorbehalt von Artikel 3b Abs. 1
+Bst. g, Ludotheken, Casinos, Vergnügungs- und Freizeiteinrichtungen und
+-betriebe, Theater und Kinos unter Vorbehalt von Artikel 13 Abs. 2, Hallenbäder, Thermalbäder und Wellnesseinrichtungen, ausser für die Gäste von
+Hotels mit Zugang zu diesen Einrichtungen.
+3
+…
+4
+Die Ausübung von Prostitution und ähnlichen Tätigkeiten ist erlaubt.
 Art. 4
 Einrichtungen des Gesundheitswesens
 1
@@ -250,6 +233,13 @@ Familienergänzende Tagesbetreuungseinrichtungen
 1
 Die familienergänzenden Tagesbetreuungseinrichtungen bleiben geöffnet,
 wenn ein Schutzkonzept eingehalten wird.
+
+6
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Art. 6
 
 Bildungsbereich – Allgemeine Bestimmungen (alle Bildungsstufen)
@@ -268,13 +258,6 @@ Verfahren beschrieben, die bei Verdacht auf eine Ansteckung oder bei Diagnose ei
 4
 Reisen ins Ausland mit Ausnahme von individuellen Auslandreisen zum
 Schüleraustausch sind bis zum Ende des Schuljahres 2020/21 verboten. Individuelle Berufspraktika im Ausland können weiterhin durchgeführt werde.
-
-7
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
 Art. 7
 
 Bildungsbereich – Obligatorische Schule und Mittelschulunterricht (S2 und Berufsbildung, einschliesslich überbetrieblicher
@@ -292,10 +275,18 @@ sind bis 31. März 2021 verboten.
 4
 Die Schutzmassnahmen für den Bewegungs- und Sportunterricht werden
 auf der Website des Sportamtes veröffentlicht.
-5
+
+7
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Bei den von den Gemeinden organisierten Schülertransporten ist das Tragen
 einer Gesichtsmaske für Schülerinnen und Schüler ab 12 Jahren obligatorisch. Den Umständen entsprechend können die Gemeinden das Tragen einer
 Gesichtsmaske für jüngere Schülerinnen und Schüler obligatorisch erklären.
+5
+
 Art. 8
 Bildungsbereich – Tertiärstufe
 1
@@ -319,13 +310,7 @@ Ausgenommen davon sind bestimmte besondere Unterrichtssituationen
 (z. B. an der Hochschule für Gesundheit oder Labor- und Werkstattarbeiten),
 für welche die Gesichtsmasken oder anderes Schutzmaterial von der Schule
 bereitgestellt werden.
-
-8
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+3
 Dem Personal (Lehrpersonal, pädagogisch-therapeutisches Fachpersonal sowie administratives, technisches und Hauswartpersonal) werden Gesichtsmasken kostenlos zur Verfügung gestellt.
 4
 Die betreffenden Direktionen und das Amt für Berufsbildung sind dafür
@@ -334,14 +319,18 @@ und gegebenenfalls alles andere Schutzmaterial für das Personal und für die
 besonderen Unterrichtssituationen nach Absatz 2 zu bestellen. Reicht der
 Budgetbetrag nicht aus, so beantragen sie ihrer Direktion einen Zusatzkredit
 gemäss der Gesetzgebung über den Finanzhaushalt des Staates.
-3
-
 Art. 11
 Andere Bildungsgänge und Kurse
 1
 Gemäss der COVID-19-Verordnung besondere Lage des Bundes ist Präsenzunterricht für Personen ab 12 Jahren verboten, auch im Freizeitbereich.
 Fernunterricht ist möglich.
-2
+
+8
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Wenn der Fernunterricht nicht möglich ist und die Unterrichtsaktivitäten
 notwendiger Bestandteil eines zertifizierenden Bildungsgangs sind und als
 grundlegend erachtet werden (Sicherheit und Hilfeleistungen, Gesundheit,
@@ -352,6 +341,8 @@ Privat- und Einzellektionen sind weiterhin erlaubt.
 4
 In Anwendung von Artikel 7 der COVID-19-Verordnung besondere Lage
 des Bundes können Ausnahmen bewilligt werden.
+2
+
 Art. 12
 Massnahmen in den Bereichen sportliche Aktivitäten und Tanz
 1
@@ -368,16 +359,7 @@ Sporttrainings ohne Körperkontakt, mit Ausnahme von Wettkämpfen, sind
 unter folgenden Bedingungen erlaubt:
 a) die Teilnehmenden sind in Gruppen von höchstens 5 Personen, einschliesslich Betreuungspersonen, auf getrennte Sportinfrastrukturen
 verteilt, und
-
-9
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
-b)
-
-die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich
+b) die Personen, die an einer sportlichen Aktivität teilnehmen, halten sich
 an den Raum von 15 m² pro Person und tragen eine Gesichtsmaske.
 4
 Auf das Tragen einer Gesichtsmaske kann verzichtet werden, wenn die
@@ -392,7 +374,13 @@ als Einzelpersonen, in Gruppen bis zu 15 Personen oder als beständige
 Wettkampfteams trainieren;
 b) Teams, die einer Liga mit überwiegend professionellem Spielbetrieb
 angehören.
-6
+
+9
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Die Absätze 3–5 gelten nicht für den Bewegungs- und Sportunterricht im
 schulischen Bereich; Artikel 6 Abs. 1 zum Tragen einer Gesichtsmaske und
 die Bestimmungen für Sportarten mit Körperkontakt bleiben vorbehalten. Ein
@@ -401,6 +389,8 @@ Schutzkonzept ist obligatorisch.
 Privat- und Einzellektionen sind weiterhin erlaubt.
 8
 Einzelsportaktivitäten im Freien sind erlaubt.
+6
+
 Art. 13
 
 Massnahmen bei Aktivitäten im Kulturbereich (Musik, Gesang
@@ -420,13 +410,7 @@ eingehalten wird; auf das Tragen einer Gesichtsmaske kann in
 grossen Räumen verzichtet werden, wenn zusätzliche Abstandsvorgaben und Kapazitätsbeschränkungen gelten;
 b) im professionellen Bereich: Proben von Künstlerinnen und Künstlern
 oder Ensembles sowie Konzerte und Aufführungen ohne Publikum.
-
-10
-
-821.40.73
-
-COVID-19, kantonale Massnahmen – V
-
+2a
 Im nichtprofessionellen Bereich sind Vorstellungen und Aufführungen verboten.
 3
 Proben von Chören oder solche mit Sängerinnen und Sängern sind nur für
@@ -436,20 +420,26 @@ Schutzmassnahmen umgesetzt werden.
 Privat- und Einzellektionen sind weiterhin erlaubt.
 5
 In den Primarklassen der 1H bis 8H ist Singen erlaubt.
-2a
-
 Art. 13a Abweichungen
 1
 Erleichterungen nach Artikel 7 der COVID-19-Verordnung besondere Lage
 des Bundes werden nach Stellungnahme des Büros des kantonalen Führungsorgans und der betroffenen Direktionen von der Sicherheits- und Justizdirektion beschlossen.
-2
+
+10
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+
 Wenn es überwiegende Interessen erfordern, kann die Sicherheits- und Justizdirektion nach Stellungnahme des Büros des kantonalen Führungsorgans
 und der betroffenen Direktionen Abweichungen von den Massnahmen gemäss dieser Verordnung genehmigen.
+2
+
 Art. 14
 Geltungsdauer
 1
-Diese Massnahmen gelten bis 19. Januar 2021 um Mitternacht. Je nach gesundheitlicher Situation können die Massnahmen angepasst oder kann ihre
-Gültigkeitsdauer verlängert werden.
+Diese Massnahmen gelten bis 22. Januar 2021. Der gesundheitlichen Situation entsprechend können die Massnahmen angepasst oder ihre Gültigkeitsdauer verlängert werden. Allfällige spätere bundesrechtliche Massnahmen
+bleiben vorbehalten.
 2
 Sie ersetzen die Massnahmen gemäss Beschluss vom 3. November 2020
 über kantonale Massnahmen zur Eindämmung der Ausbreitung des Coronavirus, der im Amtsblatt vom 6. November 2020 veröffentlicht wurde.
@@ -509,6 +499,8 @@ Beschluss
 14.12.2020
 14.12.2020
 14.12.2020
+22.12.2020
+22.12.2020
 
 Berührtes Element
 Erlass
@@ -559,6 +551,8 @@ Art. 13 Abs. 2, b)
 Art. 13 Abs. 2a
 Art. 2a
 Art. 3a Abs. 2
+Art. 2 Abs. 2, a)
+Art. 2a
 
 Änderungstyp
 Grunderlass
@@ -609,6 +603,8 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
+aufgehoben
 
 12
 
@@ -661,6 +657,8 @@ Inkrafttreten
 18.12.2020
 12.12.2020
 12.12.2020
+27.12.2020
+27.12.2020
 
 Quelle (ASF seit 2002)
 2020_145
@@ -711,10 +709,155 @@ Quelle (ASF seit 2002)
 2020_180
 ROF 2020_180
 ROF 2020_180
+2020_186
+2020_186
 
 821.40.73
 
 COVID-19, kantonale Massnahmen – V
+Beschluss
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+
+Berührtes Element
+Art. 3a Abs. 1
+Art. 3a Abs. 2
+Art. 3a Abs. 3
+Art. 3b Abs. 1, a)
+Art. 3b Abs. 1, d)
+Art. 3b Abs. 1, g)
+Art. 3b Abs. 1, j)
+Art. 3b Abs. 1, n)
+Art. 3b Abs. 1, o)
+Art. 3b Abs. 1, p)
+Art. 3b Abs. 1a
+Art. 3b Abs. 2
+Art. 14 Abs. 1
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+
+Inkrafttreten
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+
+Quelle (ASF seit 2002)
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+2020_186
+
+Inkrafttreten
+10.11.2020
+10.12.2020
+10.12.2020
+18.12.2020
+18.12.2020
+10.12.2020
+27.12.2020
+10.12.2020
+10.12.2020
+18.12.2020
+10.12.2020
+12.12.2020
+27.12.2020
+10.12.2020
+10.12.2020
+27.12.2020
+12.12.2020
+27.12.2020
+27.12.2020
+10.12.2020
+27.12.2020
+27.12.2020
+27.12.2020
+18.12.2020
+27.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+19.12.2020
+18.12.2020
+
+Quelle (ASF seit 2002)
+2020_145
+2020_173
+2020_173
+2020_180
+2020_180
+2020_173
+2020_186
+2020_173
+2020_173
+2020_180
+2020_173
+ROF 2020_180
+2020_186
+2020_173
+2020_173
+2020_186
+ROF 2020_180
+2020_186
+2020_186
+2020_173
+2020_186
+2020_186
+2020_186
+2020_180
+2020_186
+2020_173
+2020_180
+2020_173
+2020_180
+2020_173
+2020_180
+2020_180
+
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
@@ -723,15 +866,24 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1
 Art. 2 Abs. 1a
 Art. 2 Abs. 2, a)
+Art. 2 Abs. 2, a)
 Art. 2 Abs. 2, b)
 Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, c)
 Art. 2 Abs. 2, g)
 Art. 2a
+Art. 2a
 Art. 3
 Art. 3a
+Art. 3a Abs. 1
 Art. 3a Abs. 2
+Art. 3a Abs. 2
+Art. 3a Abs. 3
 Art. 3b
+Art. 3b Abs. 1, a)
+Art. 3b Abs. 1, d)
+Art. 3b Abs. 1, g)
+Art. 3b Abs. 1, j)
 Art. 3b Abs. 1, j)
 Art. 3b Abs. 1, k)
 Art. 3b Abs. 1, k)
@@ -740,9 +892,89 @@ Art. 3b Abs. 1, l)
 Art. 3b Abs. 1, m)
 Art. 3b Abs. 1, m)
 Art. 3b Abs. 1, k1)
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+
+Beschluss
+10.11.2020
+04.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+04.12.2020
+22.12.2020
+04.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+22.12.2020
+04.12.2020
+04.12.2020
+22.12.2020
+14.12.2020
+22.12.2020
+22.12.2020
+04.12.2020
+22.12.2020
+22.12.2020
+22.12.2020
+14.12.2020
+22.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+04.12.2020
+14.12.2020
+14.12.2020
+
+13
+
+821.40.73
+
+COVID-19, kantonale Massnahmen – V
+Berührtes Element
+Art. 3b Abs. 1, n)
 Art. 3b Abs. 1, n)
 Art. 3b Abs. 1, o)
+Art. 3b Abs. 1, o)
 Art. 3b Abs. 1, p)
+Art. 3b Abs. 1, p)
+Art. 3b Abs. 1a
+Art. 3b Abs. 2
 Art. 3b Abs. 2
 Art. 3b Abs. 3
 Art. 3b Abs. 4
@@ -765,34 +997,17 @@ Art. 13a Abs. 1
 Art. 13a Abs. 2
 Art. 14 Abs. 1
 Art. 14 Abs. 1
+Art. 14 Abs. 1
 
 Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-eingefügt
-geändert
 eingefügt
 aufgehoben
 eingefügt
 aufgehoben
 eingefügt
-aufgehoben
+geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -813,37 +1028,20 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 
 Beschluss
-10.11.2020
-04.12.2020
-04.12.2020
 14.12.2020
+22.12.2020
 14.12.2020
-04.12.2020
-04.12.2020
-04.12.2020
+22.12.2020
 14.12.2020
-04.12.2020
+22.12.2020
+22.12.2020
 14.12.2020
-04.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-04.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
-14.12.2020
+22.12.2020
 14.12.2020
 14.12.2020
 24.11.2020
@@ -865,37 +1063,20 @@ Beschluss
 04.12.2020
 24.11.2020
 04.12.2020
+22.12.2020
 
-13
+14
 
 Inkrafttreten
-10.11.2020
-10.12.2020
-10.12.2020
 18.12.2020
+27.12.2020
 18.12.2020
-10.12.2020
-10.12.2020
-10.12.2020
+27.12.2020
 18.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
-10.12.2020
-12.12.2020
-10.12.2020
+27.12.2020
+27.12.2020
 18.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-19.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
-18.12.2020
+27.12.2020
 18.12.2020
 18.12.2020
 01.12.2020
@@ -917,35 +1098,18 @@ Inkrafttreten
 10.12.2020
 01.12.2020
 10.12.2020
+27.12.2020
 
 Quelle (ASF seit 2002)
-2020_145
-2020_173
-2020_173
 2020_180
+2020_186
 2020_180
-2020_173
-2020_173
-2020_173
+2020_186
 2020_180
-2020_173
-ROF 2020_180
-2020_173
-2020_173
-ROF 2020_180
-2020_173
+2020_186
+2020_186
 2020_180
-2020_173
-2020_180
-2020_173
-2020_180
-2020_173
-2020_180
-2020_180
-2020_180
-2020_180
-2020_180
-2020_180
+2020_186
 2020_180
 2020_180
 2020_160
@@ -967,3 +1131,4 @@ ROF 2020_180
 2020_173
 2020_160
 2020_173
+2020_186
