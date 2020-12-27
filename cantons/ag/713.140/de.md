@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2019-12-30"
-source: "https://www.lexfind.ch/tolv/5894/de"
+version: "2020-12-28"
+source: "https://www.lexfind.ch/tolv/193737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 713.140
 
 Grossratsbeschluss über den kantonalen Richtplan
-Vom 20. September 2011 (Stand 30. Dezember 2019)
+Vom 20. September 2011 (Stand 28. Dezember 2020)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 79 der Kantonsverfassung sowie § 9 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1),
@@ -38,7 +38,7 @@ Gemeinden eingereichten Baugesuche sind bei der Genehmigung gemäss den Bestimmu
 SAR 713.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2011/6-13
+2011/6-13
 
 1
 
@@ -110,6 +110,8 @@ Beschluss
 05.03.2019
 05.11.2019
 05.11.2019
+08.09.2020
+15.09.2020
 
 Inkrafttreten
 27.02.2012
@@ -149,10 +151,14 @@ Inkrafttreten
 30.06.2019
 30.12.2019
 30.12.2019
+28.12.2020
+28.12.2020
 
 Element
 Anhang 01
 Anhang 01
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -227,45 +233,49 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2012/1-2
-AGS 2012/5-7
-AGS 2012/5-7
-AGS 2012/7-17
-AGS 2012/7-18
-AGS 2013/1-15
-AGS 2013/1-16
-AGS 2013/3-5
-AGS 2013/3-13
-AGS 2013/6-7
-AGS 2013/6-6
-AGS 2013/7-9
-AGS 2013/7-10
-AGS 2013/7-14
-AGS 2013/7-13
-AGS 2014/3-11
-AGS 2014/3-10
-AGS 2015/3-10
-AGS 2015/6-17
-AGS 2015/6-16
-AGS 2016/1-8
-AGS 2017/1-3
-AGS 2017/1-7
-AGS 2017/1-8
-AGS 2017/5-18
-AGS 2017/5-25
-AGS 2017/5-26
-AGS 2017/5-27
-AGS 2017/6-3
-AGS 2017/6-4
-AGS 2018/1-7
-AGS 2018/1-9
-AGS 2018/7-2
-AGS 2018/7-6
-AGS 2019/3-06
-AGS 2019/7-12
-AGS 2019/7-13
+2012/1-02
+2012/5-07
+2012/5-07
+2012/7-17
+2012/7-18
+2013/1-15
+2013/1-16
+2013/3-05
+2013/3-13
+2013/6-07
+2013/6-06
+2013/7-09
+2013/7-10
+2013/7-14
+2013/7-13
+2014/3-11
+2014/3-10
+2015/3-10
+2015/6-16
+2015/6-17
+2016/1-08
+2017/1-03
+2017/1-07
+2017/1-08
+2017/5-18
+2017/5-25
+2017/5-26
+2017/5-27
+2017/6-03
+2017/6-04
+2018/1-07
+2018/1-09
+2018/7-02
+2018/7-06
+2019/3-06
+2019/7-12
+2019/7-13
+2020/15-08
+2020/15-11
 
 3
 
@@ -275,6 +285,8 @@ AGS 2019/7-13
 Element
 Anhang 01
 Anhang 01
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -351,6 +363,8 @@ Beschluss
 05.03.2019
 05.11.2019
 05.11.2019
+08.09.2020
+15.09.2020
 
 Inkrafttreten
 27.02.2012
@@ -390,6 +404,8 @@ Inkrafttreten
 30.06.2019
 30.12.2019
 30.12.2019
+28.12.2020
+28.12.2020
 
 Änderung
 eingefügt
@@ -429,48 +445,52 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
-AGS 2012/1-2
-AGS 2012/5-7
-AGS 2012/5-7
-AGS 2012/7-17
-AGS 2012/7-18
-AGS 2013/1-15
-AGS 2013/1-16
-AGS 2013/3-5
-AGS 2013/3-13
-AGS 2013/6-7
-AGS 2013/6-6
-AGS 2013/7-9
-AGS 2013/7-10
-AGS 2013/7-14
-AGS 2013/7-13
-AGS 2014/3-11
-AGS 2014/3-10
-AGS 2015/3-10
-AGS 2015/6-17
-AGS 2015/6-16
-AGS 2016/1-8
-AGS 2017/1-3
-AGS 2017/1-7
-AGS 2017/1-8
-AGS 2017/5-18
-AGS 2017/5-25
-AGS 2017/5-26
-AGS 2017/5-27
-AGS 2017/6-3
-AGS 2017/6-4
-AGS 2018/1-7
-AGS 2018/1-9
-AGS 2018/7-2
-AGS 2018/7-6
-AGS 2019/3-06
-AGS 2019/7-12
-AGS 2019/7-13
+2012/1-02
+2012/5-07
+2012/5-07
+2012/7-17
+2012/7-18
+2013/1-15
+2013/1-16
+2013/3-05
+2013/3-13
+2013/6-07
+2013/6-06
+2013/7-09
+2013/7-10
+2013/7-14
+2013/7-13
+2014/3-11
+2014/3-10
+2015/3-10
+2015/6-16
+2015/6-17
+2016/1-08
+2017/1-03
+2017/1-07
+2017/1-08
+2017/5-18
+2017/5-25
+2017/5-26
+2017/5-27
+2017/6-03
+2017/6-04
+2018/1-07
+2018/1-09
+2018/7-02
+2018/7-06
+2019/3-06
+2019/7-12
+2019/7-13
+2020/15-08
+2020/15-11
 
 713.140
-Anhang 1) (Stand 30. Dezember 2019)
+Anhang 1) (Stand 28. Dezember 2020)
 
 Anpassungen des kantonalen Richtplans
 AGS 2012/1-2
@@ -511,6 +531,8 @@ AGS 2018/7-2
 AGS 2019/3-06
 AGS 2019/7-12
 AGS 2019/7-13
+AGS 2020/15-08
+AGS 2020/15-11
 
 Anhang zum Grossratsbeschluss über den kantonalen Richtplan vom 20. September 2011
 (SAR 713.140)
