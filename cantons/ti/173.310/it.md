@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2020-12-04"
-source: "https://www.lexfind.ch/tolv/192192/it"
+version: "2020-12-29"
+source: "https://www.lexfind.ch/tolv/192453/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -1461,7 +1461,7 @@ Istituto della transizione e del sostegno
 Istituto della formazione continua
 Direttore/trice Divisione della formazione professionale
 Aggiunto/a al/alla direttore/trice I
-Capo ufficio III
+Capo ufficio II
 Direttore/trice di centro professionale con SSS
 Direttore/trice di centro professionale
 Vicedirettore/trice di centro professionale con SSS
@@ -1541,7 +1541,7 @@ FD
 
 18
 13
-12
+13
 12
 11
 11
@@ -1801,7 +1801,7 @@ FD
 
 FD *
 
-17
+18
 
 FD
 
@@ -3284,6 +3284,6 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 1° gennaio 2018.
 Pubblicato nel BU 2017, 253.
 Successive modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 2019, 66,
-142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324 e 380.
+142, 317, 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408.
 
 22
