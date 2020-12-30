@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.41"
 title: "Loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/194327/fr"
+version: "2020-12-31"
+source: "https://www.lexfind.ch/tolv/200550/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10204"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 sur le fonds d'aide aux communes (LFAC)
 
 Etat au
-1er janvier 2020
+31 décembre 2020
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 4 avril 2001,
