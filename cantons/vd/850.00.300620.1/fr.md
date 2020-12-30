@@ -1,43 +1,67 @@
 ---
 jurisdiction: "VD"
 number: "850.00.300620.1"
-title: "DÉCRET relatif à la pérennisation pour l'année 2020 des mesures prises en application de l'arrêté du 17 avril 2020 sur l'organisation des régimes sociaux cantonaux, ainsi que l'adaptation des structures d'hébergement et d'accompagnement médico-social, pendant la phase de lutte contre la pandémie de coronavirus (COVID-19)"
+title: "DÉCRET relatif à la pérennisation pour les années 2020 et 2021 des mesures prises en application de l'arrêté du 17 avril 2020 sur l'organisation des régimes sociaux cantonaux, ainsi que l'adaptation des structures d'hébergement et d'accompagnement médico-social, pendant la phase de lutte contre la pandémie de coronavirus (COVID-19)"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/191221/fr"
+version: "2020-12-31"
+source: "https://www.lexfind.ch/tolv/209489/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32886"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.09.2020 (Actuelle)
-Document généré le : 25.09.2020
+Entrée en vigueur dès le 31.12.2020 (Actuelle)
+Document généré le : 06.10.2021
 
 DÉCRET
 850.00.300620.1
-relatif à la pérennisation pour l'année 2020 des mesures prises
-en application de l'arrêté du 17 avril 2020 sur l'organisation
-des régimes sociaux cantonaux, ainsi que l'adaptation des
-structures d'hébergement et d'accompagnement médicosocial, pendant la phase de lutte contre la pandémie de
-coronavirus (COVID-19)
+relatif à la pérennisation pour les années 2020 et 2021 des
+mesures prises en application de l'arrêté du 17 avril 2020 sur
+l'organisation des régimes sociaux cantonaux, ainsi que
+l'adaptation des structures d'hébergement et
+d'accompagnement médico-social, pendant la phase de lutte
+contre la pandémie de coronavirus (COVID-19)
 du 30 juin 2020
 LE GRAND CONSEIL DU CANTON DE VAUD
-vu la loi sur l'action sociale vaudoise (LASV)
-vu la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)
-vu la loi sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH)
+vu la loi sur l'action sociale vaudoise (LASV) [A]
+vu la loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS) [B]
+vu la loi sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) [C]
 vu la loi sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité
-(LVPC)
+(LVPC) [D]
 vu la loi sur la planification et le financement des établissements sanitaires reconnus d'intérêt
-public et des réseaux de soins (LPFES)
-vu la loi sur le recouvrement et les avances sur pensions alimentaires (LRAPA)
-vu la loi d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal)
-vu la loi sur l'aide aux études et à la formation professionnelle (LAEF)
+public et des réseaux de soins (LPFES) [E]
+vu la loi sur le recouvrement et les avances sur pensions alimentaires (LRAPA) [F]
+vu la loi d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal) [G]
+vu la loi sur l'aide aux études et à la formation professionnelle (LAEF) [H]
 vu la loi sur les prestations complémentaires cantonales pour familles et les prestations
-cantonales de la rente-pont (LPCFam)
+cantonales de la rente-pont (LPCFam) [I]
 vu la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la
-formation et au logement cantonales vaudoises (LHPS)
+formation et au logement cantonales vaudoises (LHPS) [J]
 décrète
 
 1
+
+[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[B] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[C] Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+
+BLV 850.61)
+[D] Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+
+invalidité (BLV 831.21)
+[E] Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt
+
+public et des réseaux de soins (BLV 810.01)
+[F] Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (BLV 850.36)
+[G] Loi du 25.06.1996 d'application vaudoise de la loi fédérale du 18.03.1994 sur l'assurance-
+
+maladie (BLV 832.01)
+[H] Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
+[I] Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+
+prestations cantonales de la rente-pont (BLV 850.053)
+[J] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+
+d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 Art. 1
 
@@ -63,7 +87,7 @@ dans les meilleures conditions possibles, la délivrance des prestations aux aya
 que ces mesures soient adaptées à la situation épidémiologique et proportionnées à leur but :
 a.
 
-Les compétences dévolues au Département de la santé et de l'action sociale (ci-après : le
+Les compétences dévolues au Département de la santé et de l'action sociale[K] (ci-après : le
 département) en matière d'action sociale et médico-sociale sont déléguées à la Direction générale de
 la cohésion sociale (ci-après : la DGCS), laquelle peut à son tour les sous-déléguer aux directions des
 aides et assurances sociales (DIRAAS), de l'insertion et des solidarités (DIRIS), et de
@@ -82,6 +106,8 @@ des révisions ordinaires et des révisions pour les familles arrivant à l'éch
 dernier enfant, selon les articles 3 et 9 LPCFam. Dans de tels cas, la prestation versée est maintenue
 jusqu' à l'échéance du délai fixé par la DGCS.
 
+2
+
 d.
 
 Les décisions administratives de la DGCS peuvent valablement comporter la mention « Avis sans
@@ -94,6 +120,9 @@ effectuées en ligne, à condition d'utiliser les canaux indiqués par l'autorit
 exemple prévu à l'article 24a RLVLAMal, et ne pas comporter de signature manuscrite, en dérogation
 aux prescriptions légales. L'authentification s'effectue alors par la transmission d'une copie d'une
 pièce d'identité.
+[K]
+
+Voir l'organigramme de l'Etat de Vaud
 
 Art. 3
 
@@ -104,8 +133,6 @@ Capacités de soutien médico-social
 département et de la DGCS, afin que les dispositifs d'accompagnement social puissent à tout moment
 être adaptés à l'évolution de la situation épidémiologique, ainsi qu'aux prescriptions édictées par la
 Confédération et le canton.
-
-2
 
 Art. 4
 
@@ -154,25 +181,28 @@ Dans le but de permettre des conditions d'hébergement garantissant le respect d
 de la liste des établissements médico-sociaux admis à facturer à la charge de l'assurance obligatoire
 des soins ; dans ce cas, la DGCS veille à informer les assureurs.
 
+3
+
 2 Le département veille à intégrer dans les dispositifs concernés les capacités d'accueil nécessaires
 
 pour les victimes de violences domestiques ou de traite des êtres humains.
 
 Art. 5
 
-Subvention cantonale dans le cadre de l'action sociale et médico-sociale
+Subvention cantonale dans le cadre de l'action sociale et médico-sociale 1
 
 1 En dérogation à la législation applicable, et subsidiairement aux autres prestations prévues par la
 
 Confédération et le Canton, les subventions ordinaires accordées aux organismes subventionnés pour
-l'année 2020 par le département dans le cadre de l'action sociale et médico-sociale peuvent être
-adaptées, proportionnellement et en tenant compte des autres prestations servies par les institutions,
-afin de contribuer à couvrir les charges nettes supplémentaires liées aux impacts de la crise. Une
-directive du département définit la procédure et les modalités.
+les années 2020 et 2021 par le département dans le cadre de l'action sociale et médico-sociale peuvent
+être adaptées, proportionnellement et en tenant compte des autres prestations servies par les
+institutions, afin de contribuer à couvrir les charges nettes supplémentaires liées aux impacts de la
+crise encourues durant la période de validité du présent décret. Une directive du département définit la
+procédure et les modalités.
 
 Art. 6
 
-Soutien des dispositifs d'intégration sociale
+Soutien des dispositifs d'intégration sociale 1
 
 1 Le département soutient en particulier les organismes subventionnés dans le domaine de l'intégration
 
@@ -180,12 +210,10 @@ des personnes âgées, du soutien aux proches aidants et du conseil social aux p
 ainsi que les transports à mobilité réduite et les organismes actifs dans la lutte contre la violence
 domestique ou la traite des êtres humains. Les partenaires concernés informent régulièrement la DGCS
 de la situation.
-3
-
 2 En cas de besoin urgent avéré, les organismes subventionnés mentionnés à l'alinéa premier peuvent
 
-solliciter du département une adaptation de la subvention versée pour l'année 2020.
-
+solliciter du département une adaptation de la subvention versée pour les années 2020 et 2021, afin de
+tenir compte des impacts de la crise durant la période de validité du présent décret.
 3 Le département est chargé de contrôler l'affectation conforme des montants versés au titre de l'alinéa
 
 2 ; il peut à cet effet mandater des experts réviseurs agréés indépendants. Les organismes mentionnés
@@ -216,6 +244,12 @@ est confiée à l'Association Vaudoise d'Aide et de Soins à Domicile (ci-après
 aux besoins des citoyens vaudois, en déployant en deuxième ligne des moyens complémentaires, avec
 la collaboration des principales associations subventionnées par la Direction générale de la cohésion
 sociale et actives dans le domaine social.
+
+1
+
+Modifié par le décret du 11.05.2021 entré en vigueur le 31.12.2020
+
+4
 
 Art. 9
 
@@ -248,11 +282,9 @@ données dont ils disposent, y compris les données relatives aux ressources dé
 
 et données dont il a besoin. Il peut également s'adresser aux associations professionnelles.
 
-4
-
 Art. 11
 
-Mise en œuvre
+Mise en œuvre 1
 
 1 La mise en œuvre des mesures fixées par le présent décret est précisée par voie de directives
 
@@ -262,14 +294,21 @@ d'exécution de la DGCS.
 
 des régimes sociaux cantonaux, ainsi que l'adaptation des structures d'hébergement et
 d'accompagnement médico-social, pendant la phase de lutte contre la pandémie de coronavirus
-(COVID-19), restent valables jusqu'au 31 décembre 2020, pour autant qu'elles ne soient pas modifiées
-auparavant.
+(COVID-19)[L], restent valables jusqu'au 30 septembre 2021, pour autant qu'elles ne soient pas
+modifiées auparavant.
+
+[L] Arrêté du 17.04.2020 sur l'organisation des régimes sociaux cantonaux, ainsi que l'adaptation
+
+des structures d'hébergement et d'accompagnement médico-social, pendant la phase de lutte
+contre la pandémie de coronavirus (COVID-19) (BLV 850.00.170420.1)
 
 Art. 12
 
-Durée de validité
+Durée de validité 1
 
-1 Le présent décret est valable jusqu'au 31 décembre 2020.
+1 Le présent décret est valable jusqu'au 30 septembre 2021, à l'exception de l'article 8 qui est valable
+
+jusqu'à l'entrée en vigueur de la modification de la loi d'aide aux personnes recourant à l'action médicosociale concernant la Centrale des solidarités.
 
 Art. 13
 
@@ -279,5 +318,8 @@ Disposition d'exécution
 
 l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
 en vigueur.
+1
+
+Modifié par le décret du 11.05.2021 entré en vigueur le 31.12.2020
 
 5
