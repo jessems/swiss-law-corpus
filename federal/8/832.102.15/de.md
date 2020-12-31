@@ -5,213 +5,118 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/676"
 title: "Verordnung des EDI vom 18. Oktober 2011 über die Reserven in der sozialen Krankenversicherung (ResV-EDI)"
 short: "ResV-EDI"
 lang: "de"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20200101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-676-20200101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/676/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-676-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
 832.102.15
-Verordnung des EDI
-über die Reserven in der sozialen Krankenversicherung
+
+Verordnung des EDI <br>über die Reserven in der sozialen Krankenversicherung
+
 (ResV-EDI)
-vom 18. Oktober 2011 (Stand am 1. Januar 2020)
+
+vom 18. Oktober 2011 (Stand am 1. Januar 2021)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der
-Krankenversicherungsaufsichtsverordnung vom 18. November 20151 (KVAV),2
+
+gestützt auf die Artikel 10 Absatz 5, 11 Absatz 2 und 13 Absatz 3 der Krankenversicherungsaufsichtsverordnung vom 18. November 2015[^1] (KVAV),[^2]
+
 verordnet:
 
-1. Abschnitt: Bewertung der Aktiven und der Verpflichtungen
-Art. 1
+# 1. Abschnitt: Bewertung der Aktiven und der Verpflichtungen
 
-Bewertung der Aktiven
+###### Art. 1 Bewertung der Aktiven
 
-1 Als Aktiven, für die ein sicherer Marktwert vorhanden ist, gelten insbesondere
+<sup>1</sup> Als Aktiven, für die ein sicherer Marktwert vorhanden ist, gelten insbesondere Barmittel, Staatsanleihen und kotierte Aktien.
 
-Barmittel, Staatsanleihen und kotierte Aktien.
-2 Als vergleichbare Aktiven im Sinne von Artikel 10 Absatz 2 KVAV3 dürfen nur
+<sup>2</sup> Als vergleichbare Aktiven im Sinne von Artikel 10 Absatz 2 KVAV[^3] dürfen nur kotierte Finanzinstrumente berücksichtigt werden.
 
-kotierte Finanzinstrumente berücksichtigt werden.
-3 Existieren keine vergleichbaren Aktiven, so ist ein marktnaher Wert durch ein
+<sup>3</sup>
 
-Modell zu bestimmen, das:
-a.
+Existieren keine vergleichbaren Aktiven, so ist ein marktnaher Wert durch ein Modell zu bestimmen, das:
 
-finanzmathematisch anerkannt ist;
+- a. finanzmathematisch anerkannt ist;
+- b. sich soweit möglich an beobachtbaren Marktgrössen orientiert; und
+- c. in die internen Abläufe des Versicherungsunternehmens eingebunden ist.
 
-b.
+###### Art. 2 Bewertung der Verpflichtungen
 
-sich soweit möglich an beobachtbaren Marktgrössen orientiert; und
+<sup>1</sup> Als Verpflichtungen gelten insbesondere Verbindlichkeiten, passive Rechnungsabgrenzungen und Rückstellungen.
 
-c.
+<sup>2</sup> Für alle noch ausstehenden Verpflichtungen ist eine angemessene Rückstellung zu bilden.
 
-in die internen Abläufe des Versicherungsunternehmens eingebunden ist.
+<sup>3</sup> Die Bewertung darf sich nur auf den Erwartungswert der Verpflichtungen beziehen. Sie darf weder implizite noch explizite Sicherheits-, Schwankungs- oder sonstige Zuschläge für das Versicherungsrisiko oder für Risiken in den Kapitalanlagen beinhalten.
 
-Art. 2
+# 2. Abschnitt: Modell zur Ermittlung der Mindesthöhe der Reserven
 
-Bewertung der Verpflichtungen
+###### Art. 3 Versicherungstechnisches Risiko
 
-1 Als Verpflichtungen gelten insbesondere Verbindlichkeiten, passive Rechnungs-
+<sup>1</sup> Das versicherungstechnische Risiko wird für ein Normaljahr quantifiziert.
 
-abgrenzungen und Rückstellungen.
-2 Für alle noch ausstehenden Verpflichtungen ist eine angemessene Rückstellung zu
+<sup>2</sup> Es wird für die obligatorische Krankenpflegeversicherung, für die Taggeldversicherung (Einzel- und Kollektivversicherung) sowie für die Rückversicherung nach Artikel 28 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^4] (KVAG)[^5] separat ermittelt.
 
-bilden.
-3 Die Bewertung darf sich nur auf den Erwartungswert der Verpflichtungen bezie-
+<sup>3</sup> Die Verteilung des möglichen versicherungstechnischen Erfolgs wird durch eine Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer am Anfang des Jahres erwarteten Erfolg. Die Varianz wird für die einzelnen Versicherungszweige nach Absatz 2 errechnet; dabei werden das Risiko zufälliger Schwankungen der Leistungen sowie eine unerwartete Entwicklung von Leistungen und Risikoausgleich berücksichtigt.
 
-hen. Sie darf weder implizite noch explizite Sicherheits-, Schwankungs- oder sonstige Zuschläge für das Versicherungsrisiko oder für Risiken in den Kapitalanlagen
-beinhalten.
+<sup>4</sup> Hat der Versicherer Leistungen nach Artikel 28 KVAG[^6] rückversichern lassen, so wird dem dadurch verminderten Risiko Rechnung getragen.
 
-AS 2011 4767
-1
-SR 832.121
-2
-Fassung gemäss Art. 3 der V des EDI vom 25. Nov. 2015 über die Prämienregionen, in
-Kraft seit 1. Jan. 2016 (AS 2015 5099).
-3
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+###### Art. 4 Marktrisiko
 
-1
+<sup>1</sup> Das Marktrisiko wird für ein Normaljahr quantifiziert.
 
-832.102.15
+<sup>2</sup> Für die Quantifizierung des Marktrisikos wird das Risiko der möglichen Änderungen von Zinsen, Aktienpreisen, Fremdwährungskursen, Immobilienpreisen und vergleichbaren Marktgrössen auf die Aktiven und auf die Passiven berücksichtigt.
 
-Kranken- und Unfallversicherung
+<sup>3</sup> Die Verteilung des möglichen finanzmarkttechnischen Erfolgs wird durch eine Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer am Anfang des Jahres erwarteten Erfolg. Die Varianz wird aus den Risikokomponenten nach Absatz 2 berechnet.
 
-2. Abschnitt: Modell zur Ermittlung der Mindesthöhe der Reserven
-Art. 3
+###### Art. 5 Kreditrisiko
 
-Versicherungstechnisches Risiko
+Das Kreditrisiko umfasst die Bonitäts- und die Ausfallrisiken, die sich für den Versicherer aus Forderungen gegenüber Dritten, insbesondere aus Staatsanleihen oder aus Forderungen gegenüber Kunden oder Rückversicherern ergeben.
 
-1 Das versicherungstechnische Risiko wird für ein Normaljahr quantifiziert.
-2 Es wird für die obligatorische Krankenpflegeversicherung, für die Taggeldversi-
+###### Art. 6 Szenarien
 
-cherung (Einzel- und Kollektivversicherung) sowie für die Rückversicherung nach
-Artikel 28 des Krankenversicherungsaufsichtsgesetzes vom 26. September 20144
-(KVAG)5 separat ermittelt.
-3 Die Verteilung des möglichen versicherungstechnischen Erfolgs wird durch eine
+<sup>1</sup> Zur Abdeckung von Risiken, die sich auf die Bewertung der Aktiven oder der Passiven der Krankenversicherer ungünstiger als die Risiken eines Normaljahrs auswirken, werden hypothetische Ereignisse oder die Kombination von Ereignissen (Szenarien) sowie entsprechende Eintrittswahrscheinlichkeiten vorgegeben.
 
-Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer
-am Anfang des Jahres erwarteten Erfolg. Die Varianz wird für die einzelnen Versicherungszweige nach Absatz 2 errechnet; dabei werden das Risiko zufälliger
-Schwankungen der Leistungen sowie eine unerwartete Entwicklung von Leistungen
-und Risikoausgleich berücksichtigt.
-4 Hat der Versicherer Leistungen nach Artikel 28 KVAG6 rückversichern lassen, so
+<sup>2</sup> Das Bundesamt für Gesundheit (BAG) kann dem einzelnen Versicherer auf dessen Antrag vereinfachte Methoden zur Auswertung der Szenarien gestatten.
 
-wird dem dadurch verminderten Risiko Rechnung getragen.
-Art. 4
+###### Art. 7 Aggregationsverfahren
 
-Marktrisiko
+<sup>1</sup> Die Aggregation der Verteilungen, die sich aus der Quantifizierung des versicherungstechnischen Risikos sowie des Marktrisikos ergeben, erfolgt unter der Annahme, dass diese beiden Risiken voneinander unabhängig sind.
 
-1 Das Marktrisiko wird für ein Normaljahr quantifiziert.
-2 Für die Quantifizierung des Marktrisikos wird das Risiko der möglichen Änderungen von Zinsen, Aktienpreisen, Fremdwährungskursen, Immobilienpreisen und
-vergleichbaren Marktgrössen auf die Aktiven und auf die Passiven berücksichtigt.
-3 Die Verteilung des möglichen finanzmarkttechnischen Erfolgs wird durch eine
+<sup>2</sup> Die Ergebnisse der Auswertung der Szenarien werden mit ihren Eintrittswahrscheinlichkeiten berücksichtigt.
 
-Normalverteilung approximiert. Deren Mittelwert entspricht dem vom Versicherer
-am Anfang des Jahres erwarteten Erfolg. Die Varianz wird aus den Risikokomponenten nach Absatz 2 berechnet.
-Art. 5
+<sup>3</sup> Ausgehend von den verfügbaren Reserven zu Beginn des Jahres ergibt sich die Verteilung der möglichen Reservebestände am Jahresende unter Berücksichtigung der nach den Absätzen 1 und 2 aggregierten Risikoverteilung und abzüglich eines Betrags zur Deckung des Kreditrisikos.
 
-Kreditrisiko
+###### Art. 8[^7] Elektronisches Formular
 
-Das Kreditrisiko umfasst die Bonitäts- und die Ausfallrisiken, die sich für den Versicherer aus Forderungen gegenüber Dritten, insbesondere aus Staatsanleihen oder
-aus Forderungen gegenüber Kunden oder Rückversicherern ergeben.
-Art. 6
+Die Einzelheiten des Modells zur Ermittlung der Mindesthöhe der Reserven sind in einem elektronischen Formular festgehalten. Das Formular wird im Anhang festgelegt.
 
-Szenarien
+# 3. Abschnitt: Frist zur Berichterstattung
 
-1 Zur Abdeckung von Risiken, die sich auf die Bewertung der Aktiven oder der
+###### Art. 9
 
-Passiven der Krankenversicherer ungünstiger als die Risiken eines Normaljahrs
-auswirken, werden hypothetische Ereignisse oder die Kombination von Ereignissen
-(Szenarien) sowie entsprechende Eintrittswahrscheinlichkeiten vorgegeben.
-4
-5
-6
+Der Bericht über den Solvenztest ist dem BAG zusammen mit dem elektronischen Formular nach Artikel 8 jährlich bis zum 30. April des Berichtsjahres einzureichen.
 
-2
+# 4. Abschnitt: Schlussbestimmungen
 
-SR 832.12
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
-Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom
-18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+###### Art. 10 Übergangsbestimmung
 
-Reserven in der sozialen Krankenversicherung. V des EDI
+Das BAG kann während der ersten drei Jahre nach Inkrafttreten dieser Verordnung den Zeitpunkt der Einreichung des Berichts nach Artikel 9 auf Gesuch hin um höchstens zwei Monate erstrecken.
 
-832.102.15
-
-2 Das Bundesamt für Gesundheit (BAG) kann dem einzelnen Versicherer auf dessen
-
-Antrag vereinfachte Methoden zur Auswertung der Szenarien gestatten.
-Art. 7
-
-Aggregationsverfahren
-
-1 Die Aggregation der Verteilungen, die sich aus der Quantifizierung des versiche-
-
-rungstechnischen Risikos sowie des Marktrisikos ergeben, erfolgt unter der Annahme, dass diese beiden Risiken voneinander unabhängig sind.
-2 Die Ergebnisse der Auswertung der Szenarien werden mit ihren Eintrittswahr-
-
-scheinlichkeiten berücksichtigt.
-3 Ausgehend von den verfügbaren Reserven zu Beginn des Jahres ergibt sich die
-
-Verteilung der möglichen Reservebestände am Jahresende unter Berücksichtigung
-der nach den Absätzen 1 und 2 aggregierten Risikoverteilung und abzüglich eines
-Betrags zur Deckung des Kreditrisikos.
-Art. 87
-
-Elektronisches Formular
-
-Die Einzelheiten des Modells zur Ermittlung der Mindesthöhe der Reserven sind in
-einem elektronischen Formular festgehalten. Das Formular wird im Anhang festgelegt.
-
-3. Abschnitt: Frist zur Berichterstattung
-Art. 9
-Der Bericht über den Solvenztest ist dem BAG zusammen mit dem elektronischen
-Formular nach Artikel 8 jährlich bis zum 30. April des Berichtsjahres einzureichen.
-
-4. Abschnitt: Schlussbestimmungen
-Art. 10
-
-Übergangsbestimmung
-
-Das BAG kann während der ersten drei Jahre nach Inkrafttreten dieser Verordnung
-den Zeitpunkt der Einreichung des Berichts nach Artikel 9 auf Gesuch hin um
-höchstens zwei Monate erstrecken.
-Art. 11
-
-Inkrafttreten
+###### Art. 11 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-7
+Anhang
 
-Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 6257).
-
-3
-
-832.102.15
-
-Kranken- und Unfallversicherung
-
-Anhang8
 (Art. 8)
 
-Elektronisches Formular zur Ermittlung der Mindesthöhe
-der Reserven9
+# Elektronisches Formular zur Ermittlung der Mindesthöhe der Reserven<sup>[^8]</sup>
 
-8
-
-9
-
-4
-
-Eingefügt durch Ziff. II der V des EDI vom 5. Dez. 2011 (AS 2011 6257). Fassung
-gemäss Ziff. I der V des EDI vom 6. Sept. 2019, in Kraft seit 1. Jan. 2020
-(AS 2019 2965).
-Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes
-vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter
-www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und
-Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung
-vom 6. September 2019.
+[^1]: SR 832.121
+[^2]: Fassung gemäss Art. 3 der V des EDI vom 25. Nov. 2015 über die Prämienregionen, in Kraft seit 1. Jan. 2016 (AS 2015 5099).
+[^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+[^4]: SR 832.12
+[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2016 angepasst.
+[^7]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6257).
+[^8]: Das elektronische Formular wird nach Art. 5 Abs. 1 Bst. c des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Es kann unter www.bag.admin.ch > Versicherungen > Krankenversicherung > Versicherer und Aufsicht > Reporting > KVG-Solvenztest eingesehen werden. Es gilt die Fassung vom 6. November 2020.
