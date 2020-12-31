@@ -4,175 +4,98 @@ sr: "194.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/75"
 title: "Bundesgesetz vom 5. Oktober 2007 zur Förderung der Information über den Unternehmensstandort Schweiz"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-75-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/75/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-75-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
-Bundesgesetz
-zur Förderung der Information über
-den Unternehmensstandort Schweiz
-
 194.2
 
-vom 5. Oktober 2007 (Stand am 1. Januar 2013)
+Bundesgesetz <br>zur Förderung der Information über <br>den Unternehmensstandort Schweiz
+
+vom 5. Oktober 2007 (Stand am 1. Januar 2021)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 54 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 28. Februar 20072,
+
+gestützt auf Artikel 54 der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 28. Februar 2007[^2],
+
 beschliesst:
-Art. 1
 
-Zweck
+###### Art. 1 Zweck
 
-Der Bund kann die langfristige, nachhaltige Ansiedlung ausländischer Unternehmen
-in der Schweiz fördern. Auf der Basis eines Marketingkonzepts kann er dazu allein
-oder gemeinsam mit Kantonen oder Dritten Massnahmen treffen.
-Art. 2
+Der Bund kann die langfristige, nachhaltige Ansiedlung ausländischer Unternehmen in der Schweiz fördern. Auf der Basis eines Marketingkonzepts kann er dazu allein oder gemeinsam mit Kantonen oder Dritten Massnahmen treffen.
 
-Massnahmen
+###### Art. 2 Massnahmen
 
-1 Zu den Massnahmen gehören insbesondere:
+<sup>1</sup>
 
-a.
+Zu den Massnahmen gehören insbesondere:
 
-Erstellen von Publikationen;
+- a. Erstellen von Publikationen;
+- b. Organisation von Investorenseminaren und anderen Promotionsveranstaltungen;
+- c. Betreiben von Marketingaktivitäten an Fachmessen und von Medienarbeit;
+- d. Erteilen von Auskünften an einzelne Unternehmen.
 
-b.
+<sup>2</sup> Der Bund verfolgt die Entwicklung der wichtigsten Auslandmärkte und Zielgruppen. Er stellt die Ergebnisse den Kantonen zur Verfügung.
 
-Organisation von Investorenseminaren und anderen Promotionsveranstaltungen;
+<sup>3</sup> Bund und Kantone stimmen ihre Massnahmen gegenseitig ab.
 
-c.
+###### Art. 3 Auftrag
 
-Betreiben von Marketingaktivitäten an Fachmessen und von Medienarbeit;
+<sup>1</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^3] kann einen oder mehrere Dritte (der Beauftragte) mit der Förderung der Information über den Unternehmensstandort Schweiz beauftragen. Dies erfolgt mittels einer öffentlich-rechtlichen Leistungsvereinbarung.
 
-d.
+<sup>1bis</sup> Die Beauftragung mit der Förderung der Information über den Unternehmensstandort Schweiz nach diesem Gesetz gilt nicht als öffentlicher Auftrag im Sinne von Artikel 9 des Bundesgesetzes vom 21. Juni 2019[^4] über das öffentliche Beschaffungswesen.[^5]
 
-Erteilen von Auskünften an einzelne Unternehmen.
+<sup>2</sup> Die Leistungsvereinbarung kann jeweils für höchstens vier Jahre geschlossen werden. Bei der Bestimmung der Dauer berücksichtigt das WBF insbesondere die Planungsbedürfnisse des Beauftragten.
 
-2 Der Bund verfolgt die Entwicklung der wichtigsten Auslandmärkte und Zielgrup-
+###### Art. 4 Abgeltungen und Finanzhilfen
 
-pen. Er stellt die Ergebnisse den Kantonen zur Verfügung.
-3 Bund und Kantone stimmen ihre Massnahmen gegenseitig ab.
+<sup>1</sup> Zur Erfüllung der Leistungsvereinbarung werden dem Beauftragten im Rahmen der bewilligten Kredite Abgeltungen und Finanzhilfen gewährt.
 
-Art. 3
+<sup>2</sup> Soweit dieses Gesetz nichts anderes bestimmt, gilt das Subventionsgesetz vom 5. Oktober 1990[^6].
 
-Auftrag
+###### Art. 5 Verpflichtungen des Beauftragten
 
-1 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)3
+<sup>1</sup>
 
-kann einen oder mehrere Dritte (der Beauftragte) mit der Förderung der Information
-über den Unternehmensstandort Schweiz beauftragen. Dies erfolgt mittels einer
-öffentlich-rechtlichen Leistungsvereinbarung.
+Der Beauftragte ist verpflichtet:
 
-AS 2008 303
-1
-SR 101
-2
-BBl 2007 2227
-3
-Ausdruck gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+- a. die Förderung der Information über den Unternehmensstandort Schweiz zweckmässig, kostengünstig und mit einem minimalen administrativen Kosten- und Organisationsaufwand zu betreiben;
+- b. bei der Wahl der Massnahmen jeweils das wirtschaftlich günstigste Angebot zu berücksichtigen;
+- c. die Massnahmen in enger Abstimmung mit weiteren kantonalen Stellen und Bundesorganisationen durchzuführen, die in ähnlichen Aufgabenbereichen, insbesondere im Bereich der Landeswerbung, tätig sind;
+- d. ein Evaluationssystem vorzusehen;
+- e.[^7] gegenüber Dritten die Bestimmungen des Bundesgesetzes vom 21. Juni 2019[^8] über das öffentliche Beschaffungswesen und der dazugehörigen Verordnung zu befolgen, soweit diese anwendbar sind.
 
-1
+<sup>2</sup> Das WBF legt in der Leistungsvereinbarung alle weiteren sachdienlichen Verpflichtungen des Beauftragten fest.
 
-194.2
+###### Art. 6 Rechtsschutz
 
-Pflege des schweizerischen Erscheinungsbildes im Ausland
+<sup>1</sup> Streitigkeiten aus Leistungsvereinbarungen beurteilt das Bundesverwaltungsgericht auf Klage.
 
-2 Die
+<sup>2</sup> Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
 
-Leistungsvereinbarung kann jeweils für höchstens vier Jahre geschlossen
-werden. Bei der Bestimmung der Dauer berücksichtigt das WBF insbesondere die
-Planungsbedürfnisse des Beauftragten.
-Art. 4
-
-Abgeltungen und Finanzhilfen
-
-1 Zur Erfüllung der Leistungsvereinbarung werden dem Beauftragten im Rahmen
-
-der bewilligten Kredite Abgeltungen und Finanzhilfen gewährt.
-2 Soweit dieses Gesetz nichts anderes bestimmt, gilt das Subventionsgesetz vom
-
-5. Oktober 19904.
-Art. 5
-
-Verpflichtungen des Beauftragten
-
-1 Der Beauftragte ist verpflichtet:
-
-a.
-
-die Förderung der Information über den Unternehmensstandort Schweiz
-zweckmässig, kostengünstig und mit einem minimalen administrativen Kosten- und Organisationsaufwand zu betreiben;
-
-b.
-
-bei der Wahl der Massnahmen jeweils das wirtschaftlich günstigste Angebot
-zu berücksichtigen;
-
-c.
-
-die Massnahmen in enger Abstimmung mit weiteren kantonalen Stellen und
-Bundesorganisationen durchzuführen, die in ähnlichen Aufgabenbereichen,
-insbesondere im Bereich der Landeswerbung, tätig sind;
-
-d.
-
-ein Evaluationssystem vorzusehen.
-
-2 Das WBF legt in der Leistungsvereinbarung alle weiteren sachdienlichen Ver-
-
-pflichtungen des Beauftragten fest.
-Art. 6
-
-Rechtsschutz
-
-1 Streitigkeiten aus Leistungsvereinbarungen beurteilt das Bundesverwaltungsgericht
-
-auf Klage.
-2 Im Übrigen gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.
-
-Art. 7
-
-Finanzierung
+###### Art. 7 Finanzierung
 
 Die Bundesversammlung bewilligt jeweils für vier Jahre mit einfachem Bundesbeschluss den Höchstbetrag für die Förderung der Information über den Unternehmensstandort Schweiz nach diesem Gesetz.
-Art. 8
 
-Aufhebung bisherigen Rechts
+###### Art. 8 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 16. Dezember 20055 zur Förderung der Information über den
-Unternehmensstandort Schweiz wird aufgehoben.
+Das Bundesgesetz vom 16. Dezember 2005[^9] zur Förderung der Information über den Unternehmensstandort Schweiz wird aufgehoben.
 
-4
-5
+###### Art. 9 Referendum und Inkrafttreten
 
-2
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-SR 616.1
-[AS 2006 1273]
-
-Förderung der Information über den Unternehmensstandort Schweiz
-
-Art. 9
-
-194.2
-
-Referendum und Inkrafttreten
-
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Es
-
-tritt unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist am
-1. Januar 2008 in Kraft. Andernfalls bestimmt der Bundesrat das Inkrafttreten.
+<sup>2</sup> Es tritt unter Vorbehalt des unbenützten Ablaufs der Referendumsfrist am 1. Januar 2008 in Kraft. Andernfalls bestimmt der Bundesrat das Inkrafttreten.
 
 Datum des Inkrafttretens: 1. Januar 2008.
 
-3
-
-194.2
-
-4
-
-Pflege des schweizerischen Erscheinungsbildes im Ausland
+[^1]: SR 101
+[^2]: BBl 2007 2227
+[^3]: Ausdruck gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^4]: SR 172.056.1
+[^5]: Eingefügt durch Anhang 7 Ziff. II 3 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^6]: SR 616.1
+[^7]: Eingefügt durch Anhang 7 Ziff. II 3 des BG vom 21. Juni 2019 über das öffentliche Beschaffungswesen, in Kraft seit 1. Jan. 2021 (AS 2020 641; BBl 2017 1851).
+[^8]: SR 172.056.1
+[^9]: [AS 2006 1273]
