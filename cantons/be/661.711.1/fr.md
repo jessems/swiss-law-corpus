@@ -3,965 +3,314 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/109263/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/253451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Ordonnance sur l'imposition à la source (OImS)
 
-661.711.1
-
-Ordonnance
-sur les impôts à la source (OImS)
-du 28.10.2009 (état au 01.01.2020)
+du 16.09.2020 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
-vu les articles 125 et 246, alinéa 2, lettre c de la loi du 21 mai 2000 sur les impôts (LI)1) et l’article 25 de la loi du 16 mars 1994 sur les impôts paroissiaux
-(LIP)2),
+
+vu les articles 125 et 246, alinéa 2, lettre c de la loi du 21 mai 2000 sur les impôts (LI)[^1] et l’article 25 de la loi du 16 mars 1994 sur les impôts paroissiaux (LIP)[^2],
+
 sur proposition de la Direction des finances,
+
 arrête:
 
-1 Introduction
-Art. 1
-But
-1
-La présente ordonnance règle le calcul et la perception à la source des im pôts cantonal, communal et paroissial, la tenue des registres et la procédure
-de communication et de relevé.
-Art. 2
-Champ d’application
-1
-La présente ordonnance s’applique aux personnes contribuables dans le canton de Berne dont les revenus sont imposés à la source conformément aux articles 112 à 123 LI.
-2
-
-Elle s’applique également aux personnes qui sont contribuables dans un
-autre canton lorsque le débiteur ou la débitrice de la prestation imposable est
-bernois ou bernoise.
-3
-
-Elle assimile le partenariat enregistré au mariage.
-
-4
-
-La personne contribuable qui reçoit des rémunérations d’un débiteur ou d’une
-débitrice de prestations imposables domiciliée à l’étranger, sans que ces rémunérations soient à la charge d’un établissement stable sis en Suisse, est taxée
-en procédure ordinaire. *
-
-1)
-
-RSB 661.11
-RSB 415.0
-* Tableaux des modifications à la fin du document
-09-133
-2)
-
-661.711.1
-
-2
-
-2 Calcul de l’impôt
-Art. 3 *
-
-Barèmes fiscaux
-1. Applicabilité
-1
-Des barèmes fiscaux s’appliquent aux travailleurs et travailleuses imposés à
-la source (art. 112, 116 et 122 LI).
-Art. 4 *
-2. Calcul
-1
-Les travailleurs et travailleuses sont imposés à la source selon les barèmes figurant en annexe.
-2
-
-Les barèmes fiscaux tiennent compte des montants forfaitaires pour les frais
-professionnels et des déductions légales visées à l’article 114, alinéa 2 LI.
-3
-
-L’impôt à la source des personnes imposées au barème D selon l’annexe
-s’élève à neuf pour cent.
-Art. 4a *
-3. Corrections pour contributions d’entretien
-1
-A la demande des personnes contribuables qui sont imposées aux barèmes
-A, B, C ou H selon l’annexe et qui versent des contributions d’entretien, l’Inten dance cantonale des impôts peut, pour atténuer les cas de rigueur, appliquer
-les barèmes en tenant compte de déductions pour enfants dans la limite du
-montant des contributions d’entretien.
-2
-
-Si les barèmes ont directement été appliqués en tenant compte des contributions d’entretien conformément à l’alinéa 1, le montant effectif de l’impôt des
-contribuables soumis aux barèmes A, B, C ou H selon l’annexe est calculé d’office après-coup l’année suivante.
-Art. 5 *
-4. Activité lucrative des deux conjoints
-1
-Pour établir le revenu du travail déterminant le taux d’imposition des travailleurs et travailleuses imposés au barème C selon l’annexe, il est admis que
-les salaires bruts respectifs des deux époux qui travaillent sont équivalents. Le
-Conseil-exécutif fixe un plancher et un plafond pour le revenu déterminant le
-taux d’imposition.
-
-3
-
-661.711.1
-
-Art. 6 *
-5. Impôt communal
-1
-La quotité de l’impôt communal applicable est la moyenne des quotités des
-communes comptant des travailleurs et travailleuses imposés à la source, pondérée par la part de chaque commune à la population cantonale totale imposée
-selon les barèmes fiscaux. La date déterminante est le 31 mai de l’année civile
-précédant l’année fiscale.
-Art. 7 *
-6. Impôt paroissial
-1
-La moyenne pondérée des quotités de l’impôt paroissial (art. 24 LIP) applicable aux travailleurs et travailleuses imposés à la source appartenant à une
-communauté religieuse reconnue comme Eglise nationale dans le canton de
-Berne se calcule par analogie conformément à l’article 6.
-Art. 8 *
-7. Taxation ordinaire ultérieure
-1
-La totalité des revenus et de la fortune d’une personne imposée à la source
-est taxée en procédure ordinaire ultérieure dès que ses revenus bruts imposés
-à la source dépassent 120 000 francs sur l’année civile. L’impôt retenu à la
-source est alors imputé ou remboursé sans intérêts.
-2
-
-Les années suivantes et jusqu’à la fin de l’assujettissement à l’impôt à la
-source, la totalité des revenus et de la fortune continue d’être taxée en procédure ordinaire ultérieure même si les revenus passent, provisoirement ou durablement, en dessous de la limite de 120 000 francs.
-3
-
-Les dispositions régissant la procédure ordinaire ainsi que la quotité d’impôt
-de la commune de domicile s’appliquent à la taxation ordinaire ultérieure.
-4
-
-Lorsque les conditions d’une taxation ordinaire ultérieure sont réunies, l’employeur qui en fait la demande peut être dispensé de retenir l’impôt à la source,
-à condition de fournir des garanties suffisantes. *
-Art. 9
-Artistes, sportifs et sportives, conférenciers et conférencières
-1
-Les recettes journalières sont calculées en divisant les revenus bruts par le
-nombre de jours de représentation, augmentés des jours de répétition ou d’entraînement au lieu de la manifestation.
-2
-
-La déduction des frais professionnels se monte à 20 pour cent des revenus
-bruts à moins d’établir la preuve de frais plus élevés.
-
-661.711.1
-
-4
-
-3
-
-Si le débiteur ou la débitrice de prestations imposables prend la totalité des
-frais professionnels à sa charge, l’imposition porte sur les revenus nets et toute
-déduction de frais professionnels est exclue. Si il ou elle prend également l’impôt à la source à sa charge, celui-ci s’ajoute aux revenus nets.
-Art. 10
-Rentes
-1
-Lorsque les rentes visées aux articles 120 et 121 LI ne sont pas imposées à
-la source du fait que leur imposition ressortit à l’autre Etat contractant, le débiteur ou la débitrice de prestations imposables doit réclamer une attestation
-écrite certifiant que la personne imposée à la source est domiciliée à l’étranger
-et le vérifiera périodiquement.
-Art. 11
-Prestations en capital
-1
-L’impôt sur les prestations en capital visées aux articles 120 et 121 LI est tou jours retenu à la source, quoi que prévoient les règles du droit international.
-2
-
-L’Intendance cantonale des impôts rembourse sans intérêt l’impôt retenu à la
-source à la personne imposée à la source, qui en fait la demande dans un délai de trois ans à compter de l’échéance. Sa demande doit être accompagnée
-d’une attestation de l’autorité fiscale compétente de l’Etat contractant ayant
-droit, qui certifie qu’elle a connaissance de cette prestation en capital.
-3
-
-L’autre Etat contractant a qualité d’ayant droit lorsque la convention internatio nale lui attribue le droit d’imposer.
-
-3 Procédure
-Art. 12
-Autorités fiscales impliquées
-1
-Chaque commune tient un registre des personnes imposées à la source sur
-son territoire. Elle peut contractuellement déléguer la tenue du registre à l’Intendance cantonale des impôts. *
-2
-
-Elle délivre chaque année, fin août, une attestation à l’Intendance cantonale
-des impôts certifiant qu’elle a tenu son registre conformément aux prescriptions
-au cours de l’année civile écoulée. Elle est en outre tenue de signaler à l’Intendance cantonale des impôts toute personne imposée à la source qui s’est récemment installée sur son territoire. *
-
-5
-
-661.711.1
-
-3
-
-L’Intendance cantonale des impôts est l’unique interlocutrice des débiteurs et
-débitrices de prestations imposables. Le registre est mis à jour par voie électronique. Les communes tenant le registre ont jusqu’à la fin de la semaine suivante pour valider ou refuser formellement tout changement. Leur silence vaut
-accord. *
-4
-
-…*
-
-5
-
-…*
-
-6
-
-L’Intendance cantonale des impôts crée les conditions nécessaires à
-l’échange électronique de données entre les services prenant part à la procédure.
-Art. 13
-
-Débiteur et débitrice de prestations imposables
-1. Recherches
-1
-Tout débiteur et toute débitrice de prestations imposables (art. 185 s LI) sont
-tenus de procéder à toutes les recherches nécessaires à la retenue exacte de
-l’impôt. Avant tout versement d’une prestation imposable, ils sont en particulier
-tenus d’établir si celle-ci est assujettie à l’impôt à la source et quel barème fiscal s’applique.
-Art. 14
-2. Information
-1
-Les débiteurs et débitrices de prestations imposables sont tenus de déclarer
-le début et la fin de l’assujettissement à l’impôt d’une personne imposée à la
-source.
-2
-
-Cette déclaration intervient avec le relevé concernant l’impôt à la source.
-
-3
-
-L’Intendance cantonale des impôts fournit les formulaires de déclaration et de
-relevé.
-Art. 15
-3. Retenue de l’impôt
-1
-Tout débiteur et toute débitrice de prestations imposables sont tenus de retenir l’impôt sur les prestations imposables versées en numéraire, à la date de
-leur versement, de leur virement, de leur inscription au crédit ou de leur imputation. L’impôt est retenu sans tenir compte d’éventuelles objections ou saisies
-sur salaire.
-2
-
-Pour les autres types de prestations, à savoir les prestations en nature et les
-pourboires, l’impôt dû est calculé puis réclamé à la personne imposée à la
-source.
-
-661.711.1
-
-6
-
-3
-
-L’impôt est toujours retenu en fonction de la situation à l’échéance de la prestation imposable.
-Art. 16
-4. Obligation d’établir un relevé
-1
-Les débiteurs et débitrices de prestations imposables sont tenus de déposer
-des relevés concernant l’impôt retenu à la source auprès de chaque personne
-imposée à la source.
-2
-
-Ces relevés doivent être déposés sur le cyberportail du canton, via la procédure unifiée de communication des salaires PUCS ou sur formulaire imprimé. *
-3
-
-…*
-
-4
-
-Le relevé indique le montant des prestations versées par personne et par
-mois.
-5
-
-Lorsque les revenus bruts imposables sont inférieurs au seuil de perception
-de l’article 19 ou que l’impôt est inférieur à un franc, le relevé doit indiquer les
-revenus bruts effectifs et préciser que l’impôt à la source est égal à zéro.
-Art. 17
-5. Délai de dépôt du relevé
-1
-Le relevé concernant l’impôt à la source doit être déposé dans les 20 jours
-suivant la fin du mois. *
-2
-
-Le délai de dépôt est de 20 jours à compter de la fin du trimestre si le relevé
-est déposé sur formulaire imprimé ou sur le cyberportail du canton, et que le
-montant d’impôt retenu à la source est régulièrement inférieur à 3000 francs
-par mois. *
-3
-
-Le délai de dépôt est de 20 jours à compter de la fin de l’année civile si le re levé est déposé sur formulaire imprimé ou sur le cyberportail du canton, et que
-le montant d’impôt retenu à la source est régulièrement inférieur à 50 francs
-par mois. *
-4
-
-Le relevé concernant l’impôt à la source des artistes, sportifs et sportives et
-conférenciers et conférencières (art. 117 LI) doit être déposé dans les 20 jours
-suivant la fin de la manifestation. *
-5
-
-Chaque débiteur ou débitrice de prestations imposables est avisée de tout
-changement de périodicité de ses relevés par l’Intendance cantonale des impôts, qui en surveille l’exécution. *
-6
-
-Celle-ci peut changer la périodicité des relevés si le débiteur ou la débitrice
-de prestations imposables manque à ses obligations ou ne les observe pas
-dans les délais. *
-
-7
-
-661.711.1
-
-7
-
-Le relevé de l'impôt retenu à la source sur des prestations en capital (art. 11,
-al. 2) doit être déposé dans les 20 jours suivant la fin du mois. *
-Art. 18
-6. Facturation
-1
-L’impôt retenu à la source que doit le débiteur ou la débitrice de prestations
-imposables lui est notifié par décision.
-2
-
-La commission de perception (art. 186, al. 3 LI) est retranchée du montant dû
-si le relevé a été déposé dans le délai visé à l’article 17. Tout relevé incomplet
-ou erroné ayant été retourné pour rectification est réputé déposé à la date de
-son nouveau dépôt.
-3
-
-La commission de perception s’élève à deux pour cent des montants relevés
-et reversés dans le délai. Elle est de un pour cent lorsque les relevés n’ont pas
-été déposés sur le cyberportail du canton, ni via la procédure unifiée de communication des salaires PUCS. *
-4
-
-L’impôt retenu à la source doit être payé dans les 30 jours. Ce délai de paiement s’applique même en cas de réclamation. Tout retard de paiement rend
-caduc le droit à la commission de perception et le remboursement de la com mission de perception retranchée de l’impôt retenu à la source dû est réclamé.
-5
-
-La commission de perception due pour la retenue d’impôts à la source sur
-des prestations en capital provenant de la prévoyance visées à l’article 11
-s’élève à un pour cent du montant de l’impôt, dans la limite de 300 francs. *
-Art. 19
-7. Seuils de perception
-1
-L’impôt à la source n’est pas perçu lorsque les revenus bruts imposables sont
-inférieurs à
-a
-b
-c*
-d*
-
-300 francs par engagement pour les artistes, les sportifs et sportives et
-les conférenciers et conférencières (art. 117 LI),
-300 francs par année civile pour les membres de l’administration ou de la
-direction d’une personne morale (art. 118 LI), ainsi que pour les créanciers et créancières hypothécaires (art. 119 LI),
-1000 francs par année civile pour les rentes et 5000 francs par année civile pour les prestations en capital (art. 120 et 121 LI),
-10 francs par jour pour les revenus acquis en compensation imposés à la
-source (art. 4, al. 1, lit. d).
-
-661.711.1
-
-8
-
-Art. 19a * 7a. Remboursement
-1
-L’Intendance cantonale des impôts peut directement rembourser la personne
-contribuable de l’impôt que le débiteur ou la débitrice de prestations imposables a retenu en trop (art. 188, al. 2 LI) et dont il ou elle a déjà déposé le re levé à l’Intendance cantonale des impôts. *
-Art. 20
-8. Obligation de renseigner
-1
-Les articles 167 et suivants et 186 LI s’appliquent par analogie à l’obligation
-de renseigner qui incombe à la personne imposée à la source, au débiteur ou à
-la débitrice de prestations imposables et aux tiers.
-Art. 21
-9. Indemnités
-1
-Les indemnités versées aux communes sont régies par l’ordonnance du 28
-octobre 2009 sur la rémunération des prestations de services en procédure fiscale (ORPS)1). *
-
-4 Procédure simplifiée de décompte
-Art. 22
-Droit applicable
-1
-La procédure simplifiée de décompte est réglée par analogie par les dispositions de la LI relatives à l’imposition à la source et les dispositions de la présente ordonnance, à moins que l’article 186a LI et les dispositions de la pré sente ordonnance n’en disposent autrement.
-Art. 23
-Petite rémunération tirée d’une activité salariée
-1
-Tout salaire inférieur ou égal au montant minimum visé à l’article 7 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants
-et invalidité (LPP)2) est considéré comme une petite rémunération tirée d’une
-activité salariée.
-2
-
-L’impôt est perçu sur la base du salaire brut que l’employeur communique à
-la caisse de compensation AVS.
-Art. 24
-Procédure de décompte
-1
-La procédure de décompte est réglée par l’ordonnance du 6 septembre 2006
-concernant des mesures en matière de lutte contre le travail au noir (ordonnance sur le travail au noir, OTN)3).
-1)
-2)
-3)
-
-RSB 661.113
-RS 831.40
-RS 822.411
-
-9
-
-661.711.1
-
-2
-
-Les dispositions du règlement du 31 octobre 1947 sur l’assurance-vieillesse
-et survivants (RAVS)4) relatives à la procédure simplifiée de décompte s’appliquent par analogie au décompte et au versement de l’impôt retenu à la
-source auprès de la caisse de compensation AVS compétente.
-3
-
-Lorsqu’un employeur dont le siège est basé dans le canton de Berne ne
-verse pas l’impôt malgré sommation de la caisse de compensation AVS, celleci en avise l’Intendance cantonale des impôts. L’Intendance cantonale des impôts procède au recouvrement de l’impôt conformément aux dispositions de la
-législation fiscale.
-Art. 25
-
-Versement de l’impôt retenu à la source à l’Intendance cantonale
-des impôts
-1
-La caisse de compensation AVS reverse les impôts qu’elle a encaissés auprès des employeurs dont le siège est basé dans le canton de Berne à l’Intendance cantonale des impôts après déduction de la commission de perception.
-2
-
-Le montant de la commission de perception est fixé à l’article 1, alinéa 5
-OTN.
-Art. 26
-Répartition du produit de l’impôt
-1
-Les impôts perçus en procédure simplifiée sont répartis entre le canton, les
-communes et les paroisses.
-2
-
-Ils sont répartis entre ces collectivités en fonction du rapport qui existait l’année précédente entre leurs quotités d’impôt, les quotités moyennes pondérées
-prévues aux articles 6 et 7 étant déterminantes pour les impôts communaux et
-paroissiaux.
-
-5 Dispositions finales
-Art. 27
-Abrogation d'un texte législatif
-1
-L’ordonnance du 18 octobre 2000 sur les impôts à la source (OImS; RSB
-661.711.1) est abrogée.
-Art. 28
-Entrée en vigueur
-1
-La présente ordonnance entre en vigueur le 1er janvier 2010.
-
-4)
-
-RS 831.101
-
-661.711.1
-
-10
-
-A1 Annexe 1: art. 4, al. 1 *
-Art. A1-1 *
-1
-
-a
-b
-c
-d
-
-e
-f
-
-g
-
-h
-
-i
-k
-1)
-2)
-
-Barème A: Personnes célibataires, divorcées, séparées de fait ou de
-corps, ou veuves, qui ne vivent pas en ménage commun avec des enfants
-ou d'autres personnes nécessiteuses.
-Barème B: Couples mariés vivant en ménage commun, dont seul un
-conjoint exerce une activité lucrative.
-Barème C: Couples mariés vivant en ménage commun, dont les deux
-conjoints exercent une activité lucrative.
-Barème D:
-1. Personnes exerçant une activité accessoire, sur les revenus de cette
-activité.
-2. Personnes recevant d'une assurance des revenus acquis en compensation, tels que des indemnités journalières de l'assurance-maladie ou de l'assurance- accidents, sur ces revenus.
-Barème E: Personnes imposées dans le cadre de la procédure simplifiée
-de décompte visée aux articles 22 à 26
-Barème F: Frontaliers et frontalières relevant de l'accord du 3 octobre
-1974 entre la Suisse et l'Italie relatif à l'imposition des travailleurs frontaliers et à la compensation financière en faveur des communes italiennes
-limitrophes 1), qui vivent dans une commune italienne limitrophe et dont le
-conjoint ou la conjointe travaille ailleurs qu'en Suisse.
-Barème H: Personnes célibataires, divorcées, séparées de fait ou de
-corps, ou veuves, qui vivent en ménage commun avec des enfants ou
-d'autres personnes nécessiteuses aux besoins desquels elles subviennent pour l'essentiel..
-Barème L: Frontaliers et frontalières relevant de la convention du 11 août
-1971 entre la Confédération suisse et la République fédérale d'Allemagne
-en vue d'éviter les doubles impositions en matière d'impôts sur le revenu
-et sur la fortune (CDI-D) 2) qui remplissent les conditions d'imposition au
-barème A.
-Barème M: Frontaliers et frontalières relevant de la CDI-D qui remplissent
-les conditions d'imposition au barème B.
-Barème N: Frontaliers et frontalières relevant de la CDI-D qui remplissent
-les conditions d'imposition au barème C.
-RS 0.642.045.43
-RS 0.672.913.62
-
-11
-l
-m
-
-661.711.1
-Barème O: Frontaliers et frontalières relevant de la CDI-D qui remplissent
-les conditions d'imposition au barème D
-Barème P: Frontaliers et frontalières relevant de la CDI-D qui remplissent
-les conditions d'imposition au barème H.
-
-Berne, le 28 octobre 2009
-
-Au nom du Conseil-exécutif,
-le président: Käser
-le chancelier: Nuspliger
-
-661.711.1
-
-12
+# 1 But et champ d'application
+
+###### Art. 1 But
+
+<sup>1</sup> La présente ordonnance règle
+
+- a le calcul et la perception de l'impôt à la source cantonal, communal et paroissial,
+- b les conditions de réalisation d'une taxation ordinaire ultérieure et la procédure,
+- c la tenue des registres,
+- d la procédure de communication et de décompte.
+
+###### Art. 2 Champ d'application
+
+<sup>1</sup> La présente ordonnance s’applique aux personnes assujetties à l'impôt dans le canton de Berne, dont les revenus sont imposés à la source conformément aux articles 112 à 123c LI.
+
+<sup>2</sup> Elle assimile le partenariat enregistré au mariage.
+
+# 2 Dispositions générales
+
+###### Art. 3 Barèmes d'imposition des revenus de l'activité lucrative
+
+<sup>1</sup> L'Intendance des impôts fixe les taux d'imposition applicables aux travailleurs et travailleuses imposés à la source (art. 112 et 116 LI) et les regroupe dans des barèmes fiscaux.
+
+<sup>2</sup> Elle publie les barèmes fiscaux suivants sur Internet:
+
+- a Barème A pour personne seule: applicable aux personnes célibataires, divorcées, séparées, judiciairement ou de fait, ou veuves, qui ne vivent pas en ménage commun avec des enfants ou des personnes nécessiteuses;
+- b Barème B pour couple marié disposant d'un seul revenu: applicable aux époux vivant en ménage commun, dont un seul exerce une activité lucrative;
+- c Barème C pour couple marié disposant de deux revenus: applicable aux époux vivant en ménage commun exerçant tous deux une activité lucrative;
+- d Barème E: applicable aux personnes imposées en procédure simplifiée conformément à l'article 115a LI;
+- e Barème G: applicable aux revenus acquis en compensation énoncés à l'article 5, que les personnes imposées à la source ne reçoivent pas de leur employeur;
+- f Barème H: pour famille monoparentale: applicable aux personnes célibataires, divorcées, séparées, judiciairement ou de fait, ou veuves, qui vivent en ménage commun avec des enfants ou des personnes nécessiteuses dont elles assurent pour l'essentiel l'entretien;
+- g Barème L: applicable aux frontaliers et frontalières au sens de la Convention du 11 août 1971 entre la Confédération suisse et la République fédérale d'Allemagne en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune[^3] qui remplissent les conditions d'application du barème A;
+- h Barème M: applicable aux frontaliers et frontalières au sens de la CDI-D qui remplissent les conditions d'application du barème B;
+- i Barème N: applicable aux frontaliers et frontalières au sens de la CDI-D qui remplissent les conditions d'application du barème C;
+- k Barème P: applicable aux frontaliers et frontalières au sens de la CDI-D qui remplissent les conditions d'application du barème H;
+- l Barème Q: applicable aux frontaliers et frontalières au sens de la CDI-D qui remplissent les conditions d'application du barème G.
+
+###### Art. 4 Échéance et calcul de l'impôt à la source
+
+<sup>1</sup> La retenue de l'impôt à la source s'effectue au moment du paiement de la prestation imposable, que ce soit par versement, virement, inscription au crédit ou imputation. Le débiteur ou la débitrice de la prestation imposable doit retenir l'impôt sans tenir compte d'éventuelles objections (art. 187, al. 2 LI) ou de saisies de salaire.
+
+<sup>2</sup> La période fiscale est le mois («modèle mensuel»). Le barème applicable est fonction de la situation en début de période fiscale ou d'assujettissement à l'impôt.
+
+<sup>3</sup> Le revenu imposable se calcule sur la base des revenus de la période fiscale.
+
+<sup>4</sup> Pour déterminer le taux d'imposition, l'ensemble des revenus d'activité lucrative et des revenus acquis en compensation que la personne contribuable a réalisés à travers le monde est pris en compte de manière forfaitaire. Si cette personne est imposée au barème C (pour couple marié disposant de deux revenus), le revenu de son conjoint ou de sa conjointe est également pris en compte de manière forfaitaire.
+
+<sup>5</sup> L'article 71, alinéas 1 et 2 LI s'applique par analogie aux personnes qui ne sont imposées à la source que durant une partie de la période fiscale.
+
+###### Art. 5 Revenus acquis en compensation
+
+<sup>1</sup> Sont soumis à l'impôt à la source tous les revenus acquis en compensation dans le cadre d'un rapport de travail, ainsi que ceux provenant de l'assurance-maladie, de l'assurance-accidents, de l'assurance-invalidité et de l'assurance-chômage.
+
+<sup>2</sup> Parmi les revenus acquis en compensation figurent en particulier les indemnités journalières, les indemnités, les rentes partielles et les prestations en capital en tenant lieu.
+
+###### Art. 6 Taxation ordinaire en cas de rémunération de l'étranger
+
+<sup>1</sup> Toute personne contribuable qui reçoit des rémunérations imposables dont le débiteur ou la débitrice n’est pas domiciliée en Suisse est imposée selon la procédure ordinaire.
+
+<sup>2</sup> Elle est cependant imposée à la source en Suisse dans les cas suivants:
+
+- a la rémunération de sa prestation est financée par une succursale ou par un établissement stable que son employeur a en Suisse;
+- b elle est détachée dans une société suisse par une société liée, et la société suisse doit être considérée comme son employeur de fait;
+- c elle est mise à disposition d'une entreprise sise en Suisse par une société étrangère de location de services, en violation de l'article 12, alinéa 2 de la loi fédérale du 6 octobre 1989 sur le service de l'emploi et la location de services (LSE)[^4], et la rémunération de sa prestation est financée par l'entreprise locataire.
+
+# 3 Personnes physiques domiciliées ou en séjour en Suisse au regard du droit fiscal
+
+###### Art. 7 Taxation ordinaire ultérieure obligatoire
+
+<sup>1</sup> Une personne est soumise à la taxation ordinaire ultérieure au sens de l'article 114a, alinéa 1, lettre a LI, lorsque
+
+- a ses revenus bruts provenant d'une activité lucrative dépendante s'élèvent, durant une année fiscale, à 120'000 francs au moins;
+- b sa fortune imposable est au moins égale à 150'000 francs à la fin de l'année fiscale ou de son assujettissement à l'impôt;
+- c elle réalise d'autres revenus imposables d'au moins 3000 francs au cours d'une année fiscale en plus de l'éventuel revenu qu'elle tire d'une activité lucrative dépendante.
+
+<sup>2</sup> Sont considérés comme revenus bruts provenant d'une activité lucrative dépendante les revenus définis à l'article 113, alinéa 2 LI.
+
+<sup>3</sup> Les couples mariés disposant de deux revenus sont soumis à la taxation ordinaire ultérieure dès que l'un des époux remplit les conditions de l'alinéa 1.
+
+<sup>4</sup> La taxation ordinaire ultérieure est maintenue jusqu'à la fin de l'assujettissement à l'impôt à la source, même si la personne ne remplit plus les conditions énoncées à l'alinéa 1 l'une des périodes fiscales suivantes ou si les époux divorcent ou se séparent, judiciairement ou de fait.
+
+<sup>5</sup> En cas d'assujettissement fiscal inférieur à douze mois, les montants minimaux fixés à l'alinéa 1, lettres a et c se calculent conformément à l'article 71, alinéa 2 LI.
+
+###### Art. 8 Taxation ordinaire ultérieure sur demande
+
+<sup>1</sup> La personne imposée à la source qui souhaite faire l'objet d'une taxation ordinaire ultérieure peut en faire la demande par écrit jusqu'au 31 mars de l'année suivant l'année fiscale auprès de l'Intendance cantonale des impôts. Une fois déposée, la demande ne peut pas être retirée.
+
+<sup>2</sup> Après divorce ou séparation, judiciairement ou de fait, les personnes qui avaient demandé une taxation ordinaire ultérieure en vertu de l'article 114b LI durant leur mariage restent soumises au régime de la taxation ordinaire ultérieure jusqu'à la fin de leur assujettissement à l'impôt à la source.
+
+###### Art. 9 Règlement des cas de rigueur
+
+<sup>1</sup> À la demande des personnes imposées à la source qui versent des contributions d'entretien au sens de l'article 38, alinéa 1, lettre c LI et auxquelles est appliqué le barème A, B, C ou H, l'Intendance cantonale des impôts peut, pour atténuer les cas de rigueur causés par le calcul de l'impôt à la source, accorder les déductions pour enfants jusqu'à hauteur des contributions d'entretien.
+
+###### Art. 10 Passage de l'imposition à la source à l'imposition ordinaire
+
+<sup>1</sup> Une personne jusqu'alors imposée à la source est taxée en procédure de taxation ordinaire pour l'ensemble de la période fiscale lorsque
+
+- a elle acquiert la nationalité suisse ou le permis d'établissement;
+- b elle épouse une personne de nationalité suisse ou au bénéfice du permis d'établissement;
+- c son conjoint ou sa conjointe acquiert la nationalité suisse ou le permis d'établissement.
+
+<sup>2</sup> L'impôt n'est plus dû à la source à compter du mois suivant le changement de situation. L'impôt retenu à la source jusqu'alors est imputé sans intérêts à l'impôt arrêté en procédure ordinaire.
+
+###### Art. 11 Passage de l'imposition ordinaire à l'imposition à la source
+
+<sup>1</sup> Si, au cours de la même période fiscale, un revenu est d'abord imposé en procédure ordinaire, puis à la source, la personne contribuable est soumise à la taxation ordinaire ultérieure pour toute l'année et jusqu'à la fin de son assujettissement à l'impôt à la source.
+
+<sup>2</sup> Une personne jusque-là taxée en procédure ordinaire devient imposée à la source le mois suivant l'un des changements de situation ci-dessous:
+
+- a elle perd le permis d'établissement;
+- b elle n'est pas titulaire du permis d'établissement et son conjoint ou sa conjointe perd le sien;
+- c elle n'est pas titulaire du permis d'établissement et divorce ou se sépare, judiciairement ou de fait, de son conjoint ou de sa conjointe qui le détient.
+
+<sup>3</sup> Les éventuels paiements anticipés effectués avant le passage à l'imposition à la source et les impôts retenus à la source sont imputés sur les impôts arrêtés en procédure de taxation ordinaire ultérieure.
+
+# 4 Personnes physiques qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n'ont ni leur siège ni leur administration effective en Suisse
+
+###### Art. 12 Taxation ordinaire ultérieure en cas de quasi-résidence
+
+<sup>1</sup> Si elle souhaite faire l'objet d'une taxation ordinaire ultérieure, toute personne assujettie à l'impôt en vertu de l'article 6, alinéa 1 LI, dont au moins 90 pour cent des revenus bruts mondiaux, y compris ceux de son époux ou de son épouse, sont généralement imposés en Suisse (quasi-résidence), peut en faire la demande par écrit jusqu'au 31 mars de l'année suivant l'année fiscale auprès de l'Intendance cantonale des impôts.
+
+<sup>2</sup> Une fois déposée, une demande ne peut pas être retirée.
+
+<sup>3</sup> L'autorité fiscale vérifie, en procédure de taxation, si la personne imposée à la source remplit les conditions de la quasi-résidence durant l'année fiscale. À cet effet, elle détermine tout d'abord les revenus bruts réalisés à l'échelle mondiale selon les articles 19 à 21 et 24 à 28 LI, et ensuite la part des revenus bruts imposables en Suisse.
+
+###### Art. 13 Taxation ordinaire ultérieure d'office
+
+<sup>1</sup> L'Intendance cantonale des impôts peut effectuer d'office une taxation ordinaire ultérieure lorsque, sur la base du dossier, elle a de sérieuses raisons de penser qu'il y a une iniquité manifeste en faveur ou en défaveur de la personne contribuable.
+
+###### Art. 14 Artistes, sportifs et sportives, conférenciers et conférencières
+
+<sup>1</sup> Sont considérés comme des recettes journalières d'artistes, de sportifs et sportives ou de conférenciers et conférencières domiciliés à l'étranger les revenus au sens de l'article 117, alinéa 3 LI, divisés par le nombre de jours de représentation et d'entraînement ou de répétition. Les recettes journalières comprennent notamment
+
+- a les recettes brutes y compris les allocations, les revenus accessoires et les prestations en nature,
+- b tous les frais, les autres coûts et les impôts à la source acquittés par l'organisateur.
+
+<sup>2</sup> Pour les groupes, il est calculé le revenu journalier moyen par personne lorsque la part de chaque membre n'est pas connue ou difficile à déterminer.
+
+<sup>3</sup> Font également partie des recettes journalières les rémunérations qui ne sont pas versées à la personne imposée à la source, mais à un tiers.
+
+###### Art. 15 Créanciers et créancières hypothécaires
+
+<sup>1</sup> Sont considérés comme des revenus imposables de créanciers ou créancières hypothécaires domiciliés à l'étranger les revenus bruts provenant de créances au sens de l'article 119 LI. En font également partie les intérêts qui ne sont pas versés à la personne imposée à la source, mais à un tiers.
+
+###### Art. 16 Rentes
+
+<sup>1</sup> Les rentes versées à des personnes domiciliées à l’étranger au sens des articles 120 et 121 LI sont imposées à la source dans la mesure où le droit international n'en dispose pas autrement.
+
+<sup>2</sup> Si l'impôt n'est pas retenu à la source parce que la compétence d'imposer appartient à l'autre État, le débiteur ou la débitrice de la prestation imposable doit se faire confirmer par écrit et vérifier périodiquement que le ou la bénéficiaire est domiciliée à l'étranger.
+
+###### Art. 17 Prestations en capital
+
+<sup>1</sup> Nonobstant les règles du droit international, les prestations en capital versées à des personnes domiciliées à l'étranger au sens des articles 120 et 121 LI sont toujours imposées à la source.
+
+<sup>2</sup> L'impôt retenu à la source est remboursé sans intérêts lorsque le ou la bénéficiaire de la prestation en capital remplit toutes les conditions suivantes:
+
+- a elle en fait la demande auprès de l'Intendance cantonale des impôts dans les trois ans suivant le versement de la prestation,
+- b elle joint à sa demande une attestation de l'autorité fiscale compétente de l'État de domicile concerné, certifiant
+  - 1 que celle-ci a connaissance du versement de cette prestation en capital;
+  - 2 que le ou la bénéficiaire de la prestation en capital est un résident ou une résidente de cet autre État au sens de la convention contre les doubles impositions conclue avec la Suisse.
+
+# 5 Procédure
+
+###### Art. 18 Autorités fiscales impliquées
+
+<sup>1</sup> Chaque commune tient un registre des personnes imposées à la source sur son territoire. Elle peut contractuellement déléguer la tenue du registre à l’Intendance cantonale des impôts ou à une autre commune.
+
+<sup>2</sup> Elle délivre chaque année à l'Intendance cantonale des impôts, dans le délai fixé par cette dernière, une attestation certifiant qu'elle a respecté les prescriptions de tenue du registre durant l'année écoulée. Il lui appartient en outre de signaler à l’Intendance cantonale des impôts toute personne imposée à la source qui s’est récemment installée sur son territoire.
+
+<sup>3</sup> L’Intendance cantonale des impôts est l’unique interlocutrice des débiteurs et débitrices des prestations imposables. La transmission des changements de situation significatifs pour la tenue du registre est informatisée.
+
+<sup>4</sup> Les communes sont indemnisées conformément à l'ordonnance du 28 octobre 2009 sur la rémunération des prestations de services en procédure fiscale (ORPS)[^5].
+
+###### Art. 19 Obligations du débiteur ou de la débitrice de la prestation imposable
+
+<sup>1</sup> Tout débiteur et toute débitrice de la prestation imposable (art. 185 s. LI) sont tenus de procéder à toutes les recherches nécessaires à la retenue exacte de l’impôt. Avant tout versement d’une prestation imposable, ils sont en particulier tenus d’établir si celle-ci est assujettie à l’impôt à la source et quel barème d'imposition (art. 3) s’applique.
+
+<sup>2</sup> Ils sont tenus d'annoncer à l'Intendance cantonale des impôts le début et la fin de l’assujettissement à l’impôt d’une personne imposée à la source, ainsi que tout changement de situation significatif pour la retenue de l'impôt à la source dans un délai de huit jours, par voie électronique ou sur le formulaire imprimé prévu à cet effet.
+
+<sup>3</sup> Les débiteurs et débitrices des prestations imposables qui transmettent le décompte de l'impôt à la source par voie électronique peuvent communiquer l'engagement de personnel, les changements et les départs via leur décompte mensuel.
+
+<sup>4</sup> Les débiteurs et débitrices des prestations imposables sont tenus de remettre les décomptes de l'impôt qu'ils retiennent à la source auprès de chaque personne imposée à la source. Ils doivent transmettre ces décomptes soit depuis le cyberportail du canton, soit via la procédure de communication unifiée des salaires (PUCS), soit sur le formulaire imprimé prévu à cet effet.
+
+###### Art. 20 Délai de remise du décompte
+
+<sup>1</sup> Le décompte de l’impôt à la source doit être déposé dans les 30 jours suivant la fin du mois.
+
+<sup>2</sup> S'il est établi sur le formulaire imprimé ou sur le cyberportail cantonal, il peut être remis
+
+- a dans les 30 jours suivant la fin du trimestre si le montant mensuel total d'impôts retenus à la source est régulièrement inférieur à 3000 francs par mois;
+- b dans les 30 jours suivant la fin de l'année civile si le montant mensuel total d'impôts retenus à la source est régulièrement inférieur à 50 francs.
+
+<sup>3</sup> L'alinéa 2 ne s'applique pas aux décomptes d'impôts retenus à la source sur les prestations en capital (art. 17, al. 1).
+
+<sup>4</sup> L'Intendance cantonale des impôts peut contraindre le débiteur ou la débitrice de la prestation imposable qui manque à ses obligations, ou n'observe pas les délais, à remettre un décompte chaque mois, quel que soit le montant total d'impôt retenu à la source.
+
+<sup>5</sup> Le décompte de l’impôt retenu à la source auprès d'artistes, de sportifs et sportives ou de conférenciers et conférencières (art. 117 LI) doit être remis dans les 30 jours suivant la fin de la manifestation.
+
+###### Art. 21 Obligations de la personne imposée à la source
+
+<sup>1</sup> Toute personne imposée à la source doit immédiatement signaler au débiteur ou à la débitrice de la prestation imposable tout changement de situation significatif pour la retenue de l'impôt à la source.
+
+###### Art. 22 Facturation
+
+<sup>1</sup> Après avoir traité le décompte, l'Intendance des impôts facture au débiteur ou à la débitrice de la prestation imposable l'impôt retenu à la source que ce dernier ou cette dernière doit lui reverser. Les intérêts moratoires sont régis par l'article 26 de l'ordonnance du 18 octobre 2000 sur la perception des redevances et autres créances transmises à l'encaissement, sur les facilités de paiement, sur la remise, sur les éliminations de créances irrécouvrables ainsi que sur les intérêts que portent les créances à recouvrer (ordonnance sur la perception, OPER)[^6].
+
+<sup>2</sup> La commission de perception (art. 186, al. 3 LI) est retranchée du montant à reverser si le décompte a été remis dans le délai indiqué à l’article 20. Le décompte n'est réputé remis dans le délai que s'il est déposé complet et exact à la date prescrite, sans irrégularité nécessitant son renvoi.
+
+<sup>3</sup> La commission de perception s'élève à deux pour cent des montants facturés et reversés dans le délai. Elle se monte à un pour cent si le décompte n'est transmis ni via le cyberportail du canton, ni via la procédure unifiée de communication des salaires (PUCS).
+
+<sup>4</sup> Tout débiteur ou toute débitrice de la prestation imposable qui ne reverse pas dans le délai le montant d'impôts à la source qui lui a été facturé perd le bénéfice de la commission de perception. La commission qui a été retranchée de l'impôt dû est réclamée a posteriori.
+
+###### Art. 23 Seuils de perception
+
+<sup>1</sup> L’impôt à la source n’est pas perçu auprès des personnes visées aux articles 14 à 17 si les revenus bruts imposables sont inférieurs à
+
+- a 300 francs par manifestation pour les artistes, les sportifs et sportives et les conférenciers et conférencières (art. 117 LI),
+- b 300 francs par année fiscale pour les membres de l'administration ou de la direction (art. 118 LI) et pour les créanciers et créancières hypothécaires (art. 119 LI),
+- c 1000 francs par année fiscale pour les rentes et à 5000 francs par année fiscale pour les prestations en capital (art. 120 et 121 LI),
+
+###### Art. 24 Remboursement
+
+<sup>1</sup> Si le débiteur ou la débitrice de la prestation imposable a procédé à une retenue trop élevée et a déjà remis le décompte correspondant à l’Intendance cantonale des impôts, celle-ci peut restituer le surplus directement à la personne contribuable.
+
+###### Art. 25 Impôts communaux et paroissiaux
+
+<sup>1</sup> La moyenne pondérée des quotités d'impôt des communes comptant des travailleurs et travailleuses imposés à la source (art. 114, al. 4 LI) se calcule en fonction de la part de ces communes dans le nombre total de travailleurs et travailleuses imposés à la source dans le canton. La date déterminante est le 31 mai de l’année civile précédant l’année fiscale.
+
+<sup>2</sup> La moyenne pondérée des quotités d'impôt des paroisses (art. 24 LIP) applicable pour le calcul de l'impôt des travailleurs et travailleuses imposés à la source appartenant à une communauté religieuse reconnue comme Eglise nationale dans le canton de Berne se calcule par analogie à l’alinéa 1.
+
+# 6 Procédure de décompte simplifiée
+
+###### Art. 26 Droit applicable
+
+<sup>1</sup> Pour autant que l'article 186a LI et les dispositions de la présente section n'y dérogent pas, les dispositions de la loi sur les impôts et de la présente ordonnance qui régissent l'impôt à la source s'appliquent par analogie en procédure de décompte simplifiée.
+
+###### Art. 27 Base d'imposition
+
+<sup>1</sup> L'impôt est prélevé sur la base du salaire brut déclaré par l'employeur à la caisse de compensation AVS.
+
+###### Art. 28 Procédure de décompte
+
+<sup>1</sup> La procédure de décompte est réglée par l’ordonnance fédérale du 6 septembre 2006 concernant des mesures en matière de lutte contre le travail au noir (ordonnance sur le travail au noir, OTN)[^7].
+
+<sup>2</sup> Les dispositions du règlement fédéral du 31 octobre 1947 sur l'assurance-vieillesse et survivants (RAVS)[^8] relatives à la procédure simplifiée s'appliquent par analogie au décompte et au versement de l'impôt à la source à la caisse de compensation AVS compétente.
+
+<sup>3</sup> Lorsqu'un employeur dont le siège est dans le canton de Berne ne reverse pas l'impôt malgré sommation de la caisse de compensation AVS, celle-ci en avise l'Intendance cantonale des impôts. Cette dernière recouvre alors l’impôt conformément à la législation fiscale.
+
+###### Art. 29 Versement de l'impôt à la source à l'Intendance cantonale des impôts
+
+<sup>1</sup> La caisse de compensation AVS reverse à l’Intendance cantonale des impôts les impôts qu’elle a encaissés auprès des employeurs dont le siège est dans le canton de Berne, après déduction de sa commission de perception.
+
+<sup>2</sup> Le montant de la commission de perception est régi par l’article 1, alinéa 5 OTN.
+
+###### Art. 30 Répartition du produit de l’impôt
+
+<sup>1</sup> Les impôts perçus en procédure simplifiée sont répartis entre le canton, les communes et les paroisses.
+
+<sup>2</sup> La part de chacune de ces collectivités est fonction de sa quotité d'impôt de l'année précédente, les quotités moyennes pondérées prévues à l'article 25 faisant foi pour ce qui concerne les impôts communaux et paroissiaux.
+
+# 7 Dispositions finales
+
+###### Art. 31 Abrogation d'un acte législatif
+
+<sup>1</sup> L’ordonnance du 28 octobre 2009 sur les impôts à la source (OImS)[^9] est abrogée.
+
+###### Art. 32 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2021.
+
+Berne, le 16 septembre 2020 Au nom du Conseil-exécutif, le président: Schnegg le chancelier: Auer
 
 Tableau des modifications par date de décision
-Décision
-28.10.2009
-26.10.2011
-26.10.2011
-26.10.2011
-26.10.2011
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-13.12.2017
-13.12.2017
-13.12.2017
-19.09.2018
-19.09.2018
-19.09.2018
-19.09.2018
-19.09.2018
-19.09.2018
-19.09.2018
 
-Entrée en vigueur
-01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2015
-01.01.2015
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2018
-01.01.2018
-01.01.2018
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Elément
-
-Modification
-
-Référence ROB
-
-Texte législatif
-Art. 8 al. 4
-Art. 17 al. 1
-Art. 17 al. 4
-Art. 19 al. 1, c
-Art. 2 al. 4
-Art. 3
-Art. 4
-Art. 4a
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12 al. 4
-Art. 12 al. 5
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 17 al. 5
-Art. 17 al. 7
-Art. 18 al. 3
-Art. 18 al. 5
-Art. 19 al. 1, d
-Art. 19a
-Art. 21 al. 1
-Titre A1
-Art. A1-1
-Art. 17 al. 7
-Art. 18 al. 3
-Art. 19a al. 1
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 12 al. 5
-Art. 17 al. 5
-Art. 17 al. 6
-
-première version
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-
-09-133
-11-124
-11-124
-11-124
-11-124
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-17-072
-17-072
-17-072
-18-068
-18-068
-18-068
-18-068
-18-068
-18-068
-18-068
-
-13
-
-661.711.1
+| Décision | Entrée en vigueur | Elément | Modification | Référence ROB |
+|---|---|---|---|---|
+| 16.09.2020 | 01.01.2021 | Texte législatif | première version | 20-094 |
 
 Tableau des modifications par disposition
-Elément
 
-Décision
+| Elément | Décision | Entrée en vigueur | Modification | Référence ROB |
+|---|---|---|---|---|
+| Texte législatif | 16.09.2020 | 01.01.2021 | première version | 20-094 |
 
-Texte législatif
-Art. 2 al. 4
-Art. 3
-Art. 4
-Art. 4a
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 8 al. 4
-Art. 12 al. 1
-Art. 12 al. 1
-Art. 12 al. 2
-Art. 12 al. 2
-Art. 12 al. 3
-Art. 12 al. 4
-Art. 12 al. 4
-Art. 12 al. 5
-Art. 12 al. 5
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 17 al. 3
-Art. 17 al. 4
-Art. 17 al. 5
-Art. 17 al. 5
-Art. 17 al. 6
-Art. 17 al. 7
-Art. 17 al. 7
-Art. 18 al. 3
-Art. 18 al. 3
-Art. 18 al. 5
-Art. 19 al. 1, c
-Art. 19 al. 1, d
-Art. 19a
-Art. 19a al. 1
-Art. 21 al. 1
-Titre A1
-Art. A1-1
-
-28.10.2009
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-18.09.2013
-26.10.2011
-18.09.2013
-19.09.2018
-18.09.2013
-19.09.2018
-19.09.2018
-18.09.2013
-19.09.2018
-18.09.2013
-19.09.2018
-18.09.2013
-18.09.2013
-26.10.2011
-18.09.2013
-18.09.2013
-26.10.2011
-18.09.2013
-19.09.2018
-19.09.2018
-18.09.2013
-13.12.2017
-18.09.2013
-13.12.2017
-18.09.2013
-26.10.2011
-18.09.2013
-18.09.2013
-13.12.2017
-18.09.2013
-18.09.2013
-18.09.2013
-
-Entrée en vigueur
-01.01.2010
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2020
-01.01.2020
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2020
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2012
-01.01.2014
-01.01.2020
-01.01.2020
-01.01.2014
-01.01.2018
-01.01.2015
-01.01.2018
-01.01.2015
-01.01.2012
-01.01.2014
-01.01.2014
-01.01.2018
-01.01.2014
-01.01.2014
-01.01.2014
-
-Modification
-
-Référence ROB
-
-première version
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-
-09-133
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-13-74
-11-124
-13-74
-18-068
-13-74
-18-068
-18-068
-13-74
-18-068
-13-74
-18-068
-13-74
-13-74
-11-124
-13-74
-13-74
-11-124
-13-74
-18-068
-18-068
-13-74
-17-072
-13-74
-17-072
-13-74
-11-124
-13-74
-13-74
-17-072
-13-74
-13-74
-13-74
-
-661.711.1
-
-14
+[^1]: RSB 661.11
+[^2]: RSB 415.0
+[^3]: RS 0.672.913.62
+[^4]: RS 823.11
+[^5]: RSB 661.113
+[^6]: RSB 661.733
+[^7]: RS 822.411
+[^8]: RS 831.101
+[^9]: RSB 661.711.1
