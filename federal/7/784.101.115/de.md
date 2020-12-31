@@ -4,368 +4,197 @@ sr: "784.101.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/65_65_65"
 title: "Geschäftsreglement der ComCom vom 6. November 1997"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20100101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20210101-de-xml-9.xml"
+format: "akn"
 ---
 
-Geschäftsreglement
-der Kommunikationskommission
-
 784.101.115
 
-vom 6. November 1997 (Stand am 1. Januar 2010)
+Geschäftsreglement der ComCom[^1]
+
+vom 6. November 1997 (Stand am 1. Januar 2021)
+
 Vom Bundesrat genehmigt am 15. Dezember 1997
 
-Die Kommunikationskommission,
-gestützt auf die Artikel 56 Absatz 3 und 62 Absatz 1 des Fernmeldegesetzes vom
-30. April 19971 (FMG),
-beschliesst:
+Die Eidgenössische Kommunikationskommission (ComCom),
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+gestützt auf die Artikel 56 Absatz 3 und 62 Absatz 1 des Fernmeldegesetzes vom 30. April 1997[^2] (FMG),
 
-Gegenstand
+beschliesst:[^3]
 
-Dieses Reglement regelt die Organisation und den Vollzug der Aufgaben der eidgenössischen Kommunikationskommission (Kommission) sowie das Verhältnis des
-Bundesamtes für Kommunikation (BAKOM2) zur Kommission im Zusammenhang
-mit deren Aufgaben.
-Art. 2
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Die Kommission
+###### Art. 1 Gegenstand
 
-1 Die Kommission besteht aus den vom Bundesrat gewählten Mitgliedern. Sie hat
+Dieses Reglement regelt die Organisation und den Vollzug der Aufgaben der ComCom[^4] sowie das Verhältnis des Bundesamtes für Kommunikation (BAKOM[^5]) zur ComCom im Zusammenhang mit deren Aufgaben.
 
-ihren Sitz in Bern.3
-2 Die Kommission kann zur Prüfung bestimmter Geschäfte Ausschüsse bilden.
+###### Art. 2 Die ComCom
 
-Art. 3
+<sup>1</sup> Die ComCom besteht aus den vom Bundesrat gewählten Mitgliedern. Sie hat ihren Sitz in Bern.[^6]
 
-Das Sekretariat
+<sup>2</sup> Die ComCom kann zur Prüfung bestimmter Geschäfte Ausschüsse bilden.
+
+###### Art. 3 Das Sekretariat
 
 Das Sekretariat setzt sich zusammen aus:
-a.
 
-dem Leiter oder der Leiterin;
+- a. dem Leiter oder der Leiterin;
+- b. den Angestellten.
 
-b.
+# 2. Abschnitt: Zuständigkeiten
 
-den Angestellten.
+###### Art. 4[^7] ComCom
 
-AS 1998 65
-1
-SR 784.10
-2
-Ausdruck gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt
-am 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835). Diese Änderung wurde im
-ganzen Erlass berücksichtigt.
-3
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
-am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+Insbesondere ist die ComCom zuständig für:[^8]
 
-1
+- a.[^9] die Erteilung von Grundversorgungskonzessionen (Art. 14 Abs. 1 FMG) und Konzessionen für die Nutzung des Funkfrequenzspektrums, das zur Erbringung von Fernmeldediensten dient (Art. 22*a* Abs. 1 FMG);
+- b. den Erlass einer Zugangsverfügung sowie der nötigen vorsorglichen Massnahmen (Art. 11*a* Abs. 1 FMG);
+- c.[^10] den Entscheid über Streitigkeiten zwischen Anbieterinnen von Fernmeldediensten betreffend den Zugang zum Gebäudeeinführungspunkt oder die Bedingungen der Mitbenutzung gebäudeinterner Anlagen (Art. 35*b* Abs. 5 FMG);
+- d.[^11] …
+- e. die Regelung der Art und der Form der Rechnungslegungs- und Finanzinformationen, die marktbeherrschende Anbieterinnen von Fernmeldediensten im Zugangsverfahren vorlegen müssen (Art. 11*a* Abs. 4 FMG);
+- f.[^12] …
+- g. das Ergreifen von Aufsichtsmassnahmen und Verwaltungssanktionen (Art. 58 Abs. 4 und 60 Abs. 2 FMG);
+- h.[^13] das Untersagen der Nutzung konzessionspflichtiger Funkfrequenzen oder auf nationaler Ebene verwalteter Adressierungselemente durch nach ausländischem Recht organisierte Anbieterinnen von Fernmeldediensten, wenn kein Gegenrecht gewährt wird (Art. 5 FMG);
+- i.[^14] die Wahrnehmung der in ihrem Zuständigkeitsbereich liegenden Aufgaben im internationalen Bereich und die Vertretung der Schweiz in den entsprechenden internationalen Organisationen (Art. 64 Abs. 3 FMG).
 
-784.101.115
+###### Art. 5 Fachleute
 
-Fernmeldeverkehr
+Die ComCom kann in allen Verfahren Fachleute beiziehen.
 
-2. Abschnitt: Zuständigkeiten
-Art. 44
+###### Art. 6 Informationskonzept und Informationspolitik
 
-Kommission
+<sup>1</sup> Die ComCom erarbeitet ein Konzept über die internen Informationsabläufe.
 
-Insbesondere ist die Kommission zuständig für:
-a.
+<sup>2</sup> Sie legt die Grundsätze ihrer Informationspolitik fest.
 
-die Erteilung von Grundversorgungs- und Funkkonzessionen (Art. 14 Abs. 1
-und 24a Abs. 1 FMG);
+###### Art. 7 Das Sekretariat
 
-b.
+<sup>1</sup> Das Sekretariat ist die Ansprechstelle der ComCom und begleitet die Geschäfte fachlich und administrativ. Es koordiniert die Geschäfte zwischen der ComCom und dem BAKOM.
 
-den Erlass einer Zugangsverfügung sowie der nötigen vorsorglichen Massnahmen (Art. 11a Abs. 1 FMG);
+<sup>2</sup> Die ComCom wählt das Personal des Sekretariates. Das Dienstverhältnis richtet sich nach der Personalgesetzgebung des Bundes.
 
-c.
+###### Art. 8 BAKOM
 
-die Regelung der Nummernportabilität und der freien Wahl der Dienstanbieterin für nationale und internationale Verbindungen (Art. 28 Abs. 4
-FMG);
+<sup>1</sup>
 
-d.
+Das BAKOM bereitet die Geschäfte der ComCom vor, stellt ihr Anträge und vollzieht ihre Entscheide. Es führt diese Aufgaben unter Vorbehalt der Kompetenzen und der Weisungsbefugnis der ComCom selbstständig durch. Es hat insbesondere folgende Aufgaben:[^15]
 
-die Genehmigung der nationalen Nummerierungspläne (Art. 28 Abs. 3 FMG);
+- a.[^16] es erteilt Funkkonzessionen für die Nutzung des Funkfrequenzspektrums, das nicht zur Erbringung von Fernmeldediensten dient (Art. 22 Abs. 2 Bst. a FMG), und Funkkonzessionen für die Erbringung von Fernmeldediensten, wenn die ComCom ihm diese Kompetenz überträgt (Art. 22*a* Abs. 3 FMG);
+- b.[^17] es bereitet die Verfahren für die Konzessionserteilung durch die ComCom vor, namentlich die Ausschreibungsverfahren;
+- c.[^18] es bereitet die Entscheide über Zugangsgesuche (Art. 11*a* Abs. 1 FMG) und über Streitigkeiten betreffend den Zugang zum Gebäudeeinführungspunkt oder die Bedingungen der Mitbenutzung gebäudeinterner Anlagen (Art. 35*b* Abs. 5 FMG) vor;
+- d. es stellt Antrag auf Erlass von vorsorglichen Massnahmen;
+- e.[^19] …
+- f.[^20] es konsultiert bei Fragen der Marktbeherrschung die Wettbewerbskommission (Art. 11*a* Abs. 2 FMG);
+- g.[^21] es führt die Aufsichtsverfahren durch, für die die ComCom zuständig ist (Art. 58 Abs. 4 und 60 Abs. 2 FMG), und setzt die von ihr angeordneten Massnahmen um;
+- h. es legt andere Entscheidentwürfe mit einem begründeten Antrag der ComCom zum Entscheid vor;
+- i.[^22] es veröffentlicht Informationen über die Grundversorgungs- und Funkkonzessionärinnen (Art. 19*b* und 24*f* FMG).
 
-e.
+<sup>2</sup> Es kann wichtige Fragen schon vor oder unabhängig von einer Antragstellung mit der ComCom oder dem Präsidium erörtern.
 
-die Regelung der Art und der Form der Rechnungslegungs- und Finanzinformationen, die marktbeherrschende Anbieterinnen von Fernmeldediensten im Zugangsverfahren vorlegen müssen (Art. 11a Abs. 4 FMG);
+###### Art. 9 Berichterstattung
 
-f.
+<sup>1</sup> Der Jahresbericht der ComCom an den Bundesrat wird von der ComCom auf Antrag des Präsidenten oder der Präsidentin genehmigt. Er befasst sich insbesondere mit den im Berichtsjahr behandelten wichtigen Fragen, der Politik der ComCom und ihren Zielen. Die ComCom bestimmt über Form und Umfang der Veröffentlichung.
 
-die Verpflichtung von Anbieterinnen von Fernmeldediensten, Mietleitungen
-nach internationalen Normen zu kostenorientierten Preisen anzubieten
-(Art. 21b FMG);
+<sup>2</sup> Das BAKOM verfasst auf Verlangen der ComCom ausführliche Berichte über die Geschäftstätigkeit oder Berichte über bestimmte wichtige Vorkommnisse.
 
-g.
+###### Art. 10 Voranschlag
 
-das Ergreifen von Aufsichtsmassnahmen und Verwaltungssanktionen
-(Art. 58 Abs. 4 und 60 Abs. 2 FMG);
+Die ComCom erstellt auf Antrag des Sekretariates ihren Voranschlag.
 
-h.
+# 3. Abschnitt: Sitzungen und Verfahren
 
-das Untersagen der Erbringung von Fernmeldediensten in der Schweiz durch
-nach ausländischem Recht organisierte Unternehmen, wenn kein Gegenrecht
-gewährt wird (Art. 5 FMG).
+###### Art. 11 Einberufung
 
-Art. 5
+<sup>1</sup> Der Präsident oder die Präsidentin beruft die ComCom jeweils nach Bedarf ein.
 
-Fachleute
+<sup>2</sup> Er oder sie muss die ComCom einberufen, wenn ein ComComsmitglied dies unter Angabe seiner Gründe verlangt.
 
-Die Kommission kann in allen Verfahren Fachleute beiziehen.
-Art. 6
+<sup>3</sup> Die Verhandlungen sind nicht öffentlich.
 
-Informationskonzept und Informationspolitik
+###### Art. 12 Beschlussfassung
 
-1 Die Kommission erarbeitet ein Konzept über die internen Informationsabläufe.
-2 Sie legt die Grundsätze ihrer Informationspolitik fest.
+<sup>1</sup> Die ComCom ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder anwesend sind.
 
-Art. 7
+<sup>2</sup> Sie fasst ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder; bei Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
 
-Das Sekretariat
+<sup>3</sup> Sie kann ihre Beschlüsse auf dem Zirkulationsweg fällen, wenn kein Mitglied die Einberufung einer Sitzung verlangt.[^23]
 
-1 Das Sekretariat ist die Ansprechstelle der Kommission und begleitet die Geschäfte
+<sup>4</sup> Sie kann ein Mitglied im Einzelfall ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen.
 
-fachlich und administrativ. Es koordiniert die Geschäfte zwischen der Kommission
-und dem BAKOM.
-2 Die Kommission wählt das Personal des Sekretariates. Das Dienstverhältnis richtet
+###### Art. 13[^24] Zwischenverfügungen
 
-sich nach der Personalgesetzgebung des Bundes.
-4
+<sup>1</sup> Zwischenverfügungen über den Ausstand von Mitgliedern der ComCom erlässt die ComCom unter Ausschluss des betreffenden Mitglieds (Art. 10 Abs. 2 des BG vom 20. Dez. 1968[^25] über das Verwaltungsverfahren).
 
-2
+<sup>2</sup> Zwischenverfügungen über die Zuständigkeit und über einzelne Rechts- oder Tatsachenfragen, insbesondere Entscheide über die Marktbeherrschung, erlässt die ComCom gestützt auf Artikel 12.
 
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
-9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+<sup>3</sup> Zwischenverfügungen über vorsorgliche Massnahmen erlässt der Präsident oder die Präsidentin zusammen mit einem anderen Mitglied der ComCom. Die übrigen Mitglieder der ComCom sind über die erlassenen Verfügungen sofort zu informieren.
 
-Reglement der Kommunikationskommission
+<sup>4</sup> Alle übrigen Zwischenverfügungen, insbesondere solche über den Schriftenwechsel, die Sistierung des Verfahrens, Beweismassnahmen, die Akteneinsicht oder die unentgeltliche Rechtspflege, erlässt das BAKOM. Die Weisungsbefugnis der ComCom bleibt vorbehalten.
 
-Art. 8
+###### Art. 14 Teilnahme des BAKOM
 
-784.101.115
+Der Direktor oder die Direktorin des BAKOM nimmt in der Regel an den Sitzungen der ComCom mit beratender Stimme teil und zieht die verantwortlichen Mitarbeiterinnen und Mitarbeiter bei.
 
-BAKOM
+###### Art. 15 Vorbereitung
 
-1 Das BAKOM bereitet die Geschäfte der Kommission vor, stellt ihr Anträge und
+<sup>1</sup> Das Sekretariat stellt den Mitgliedern und dem BAKOM für jede Sitzung eine schriftliche Tagesordnung zu. In dringenden Fällen kann die ComCom auch über Geschäfte Beschluss fassen, die nicht auf der Tagesordnung stehen.
 
-vollzieht ihre Entscheide. Es führt diese Aufgaben unter Vorbehalt der Kompetenzen
-und der Weisungsbefugnis der Kommission selbständig durch. Es hat insbesondere
-folgende Aufgabe:
-a.5 es erteilt Funkkonzessionen, wenn die Kommission ihm diese Aufgabe
-überträgt (Art. 24a Abs. 2 FMG);
-b.6 es bereitet die Verfahren für die Konzessionserteilung durch die Kommission
-vor, namentlich die Ausschreibungsverfahren;
-c.7 es bereitet die Entscheide über Zugangsgesuche vor (Art. 11a Abs. 1 FMG);
-d.
+<sup>2</sup> Über jedes zu beratende Geschäft erstattet das BAKOM oder das Sekretariat einen Bericht.
 
-es stellt Antrag auf Erlass von vorsorglichen Massnahmen;
+###### Art. 16 Protokoll
 
-e.
+<sup>1</sup> Das Sekretariat führt über die Beratungen der ComCom Protokoll. Dieses wird nach seiner Genehmigung von dem oder der Vorsitzenden und vom Protokollführer oder von der Protokollführerin unterzeichnet.
 
-…8
+<sup>2</sup> Im Protokoll sind mindestens die Namen der anwesenden Mitglieder, die gestellten Anträge, die gefassten Beschlüsse und eine Zusammenfassung der Begründung aufzuführen.
 
-f.9
+###### Art. 17 Ausstand von Mitgliedern der ComCom
 
-es konsultiert bei Fragen der Marktbeherrschung die Wettbewerbskommission (Art. 11a Abs. 2 FMG);
+<sup>1</sup> …[^26]
 
-g.10 es führt die Aufsichtsverfahren durch, für die die Kommission zuständig ist
-(Art. 58 Abs. 4 und 60 Abs. 2 FMG), und setzt die von ihr angeordneten
-Massnahmen um;
-h.
+<sup>2</sup> Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel nicht gegeben, wenn ein Mitglied der ComCom einem übergeordneten Verband angehört.
 
-es legt andere Entscheidentwürfe mit einem begründeten Antrag der Kommission zum Entscheid vor;
+<sup>3</sup> …[^27]
 
-i.11 es veröffentlicht Informationen über die Grundversorgungs- und Funkkonzessionärinnen (Art. 19b und 24f FMG).
-2 Es kann wichtige Fragen schon vor oder unabhängig von einer Antragstellung mit
+###### Art. 18[^28]
 
-der Kommission oder dem Präsidium erörtern.
-Art. 9
+###### Art. 19[^29] Entschädigung der Kommissionsmitglieder
 
-Berichterstattung
+Die Taggeldentschädigung der Kommissionsmitglieder richtet sich nach den Artikeln 8*l*–8*t* der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^30].
 
-1 Der Jahresbericht der Kommission an den Bundesrat wird von der Kommission auf
+# 4. Abschnitt: Inkrafttreten
 
-Antrag des Präsidenten oder der Präsidentin genehmigt. Er befasst sich insbesondere
-mit den im Berichtsjahr behandelten wichtigen Fragen, der Politik der Kommission
-und ihren Zielen. Die Kommission bestimmt über Form und Umfang der Veröffentlichung.
-5
-6
-7
-8
-9
-10
-11
+###### Art. 20
 
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
-9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
-4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
-Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
-4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
-Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
-am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
-9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
-9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-Fassung gemäss Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt am
-9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
-
-3
-
-784.101.115
-
-Fernmeldeverkehr
-
-2 Das BAKOM verfasst auf Verlangen der Kommission ausführliche Berichte über
-
-die Geschäftstätigkeit oder Berichte über bestimmte wichtige Vorkommnisse.
-Art. 10
-
-Voranschlag
-
-Die Kommission erstellt auf Antrag des Sekretariates ihren Voranschlag.
-
-3. Abschnitt: Sitzungen und Verfahren
-Art. 11
-
-Einberufung
-
-1 Der Präsident oder die Präsidentin beruft die Kommission jeweils nach Bedarf ein.
-2 Er oder sie muss die Kommission einberufen, wenn ein Kommissionsmitglied dies
-
-unter Angabe seiner Gründe verlangt.
-3 Die Verhandlungen sind nicht öffentlich.
-
-Art. 12
-
-Beschlussfassung
-
-1 Die Kommission ist beschlussfähig, wenn mindestens zwei Drittel der Mitglieder
-
-anwesend sind.
-2 Sie fasst ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder; bei
-
-Stimmengleichheit gibt der Präsident oder die Präsidentin den Stichentscheid.
-3 Sie kann ihre Beschlüsse auf dem Zirkulationsweg fällen, wenn kein Mitglied die
-
-Einberufung einer Sitzung verlangt.12
-4 Sie kann ein Mitglied im Einzelfall ermächtigen, dringliche Fälle oder Fälle untergeordneter Bedeutung direkt zu erledigen.
-
-Art. 1313
-
-Zwischenverfügungen
-
-1 Zwischenverfügungen über den Ausstand von Mitgliedern der Kommission erlässt
-
-die Kommission unter Ausschluss des betreffenden Mitglieds (Art. 10 Abs. 2 des BG
-vom 20. Dez. 196814 über das Verwaltungsverfahren).
-2 Zwischenverfügungen
-
-über die Zuständigkeit und über einzelne Rechts- oder
-Tatsachenfragen, insbesondere Entscheide über die Marktbeherrschung, erlässt die
-Kommission gestützt auf Artikel 12.
-
-3 Zwischenverfügungen über vorsorgliche Massnahmen erlässt der Präsident oder die
-
-Präsidentin zusammen mit einem anderen Mitglied der Kommission. Die übrigen
-Mitglieder der Kommission sind über die erlassenen Verfügungen sofort zu informieren.
-12
-13
-14
-
-4
-
-Fassung gemäss Ziff. I der V der Kommission vom 9. Nov. 1998, vom BR genehmigt am
-14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 599).
-Fassung gemäss Ziff. I der V der Kommission vom 24. Sept. 2009, vom BR genehmigt am
-4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
-SR 172.021
-
-Reglement der Kommunikationskommission
-
-784.101.115
-
-4 Alle übrigen Zwischenverfügungen, insbesondere solche über den Schriftenwech-
-
-sel, die Sistierung des Verfahrens, Beweismassnahmen, die Akteneinsicht oder die
-unentgeltliche Rechtspflege, erlässt das BAKOM. Die Weisungsbefugnis der Kommission bleibt vorbehalten.
-Art. 14
-
-Teilnahme des BAKOM
-
-Der Direktor oder die Direktorin des BAKOM nimmt in der Regel an den Sitzungen
-der Kommission mit beratender Stimme teil und zieht die verantwortlichen Mitarbeiterinnen und Mitarbeiter bei.
-Art. 15
-
-Vorbereitung
-
-1 Das Sekretariat stellt den Mitgliedern und dem BAKOM für jede Sitzung eine
-
-schriftliche Tagesordnung zu. In dringenden Fällen kann die Kommission auch über
-Geschäfte Beschluss fassen, die nicht auf der Tagesordnung stehen.
-2 Über jedes zu beratende Geschäft erstattet das BAKOM oder das Sekretariat einen
-
-Bericht.
-Art. 16
-
-Protokoll
-
-1 Das Sekretariat führt über die Beratungen der Kommission Protokoll. Dieses wird
-
-nach seiner Genehmigung von dem oder der Vorsitzenden und vom Protokollführer
-oder von der Protokollführerin unterzeichnet.
-2 Im Protokoll sind mindestens die Namen der anwesenden Mitglieder, die gestellten
-
-Anträge, die gefassten Beschlüsse und eine Zusammenfassung der Begründung aufzuführen.
-Art. 17
-
-Ausstand von Kommissionsmitgliedern
-
-1 …15
-2 Ein persönliches Interesse oder ein anderer Grund der Befangenheit ist in der Regel
-
-nicht gegeben, wenn ein Mitglied der Kommission einem übergeordneten Verband
-angehört.
-3 …16
-
-Art. 1817
-
-15
-16
-17
-
-Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
-am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
-am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-Aufgehoben durch Ziff. I der V der Kommission vom 12. Dez. 2006, vom BR genehmigt
-am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
-
-5
-
-784.101.115
-Art. 19
-
-Fernmeldeverkehr
-
-Entschädigung
-
-Die Kommissionenverordnung vom 3. Juni 199618 ist für die Taggeldentschädigung
-der Mitglieder der Kommission anwendbar.
-
-4. Abschnitt: Inkrafttreten
-Art. 20
 Dieses Reglement tritt am 15. Dezember 1997 in Kraft.
 
-18
-
-6
-
-SR 172.31
+[^1]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^2]: SR 784.10
+[^3]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^4]: Ausdruck gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+[^5]: Ausdruck gemäss Ziff. I der V der ComCom vom 24. Sept. 2009, vom BR genehmigt am 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835). Diese Änderung wurde im ganzen Erlass berücksichtigt.
+[^6]: Fassung gemäss Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+[^7]: Fassung gemäss Ziff. I der V der ComComvom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+[^8]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^9]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^10]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^11]: Aufgehoben durch Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6209).
+[^12]: Aufgehoben durch Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6209).
+[^13]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^14]: Eingefügt durch Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^15]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^16]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^17]: Fassung gemäss Ziff. I der V der ComCom vom 24. Sept. 2009, vom BR genehmigt am 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
+[^18]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^19]: Aufgehoben durch Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+[^20]: Fassung gemäss Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+[^21]: Fassung gemäss Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+[^22]: Fassung gemäss Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, in Kraft seit 1. April 2007 (AS 2007 993).
+[^23]: Fassung gemäss Ziff. I der V der ComCom vom 9. Nov. 1998, vom BR genehmigt am 14. Dez. 1998, in Kraft seit 1. Febr. 1999 (AS 1999 599).
+[^24]: Fassung gemäss Ziff. I der V der ComCom vom 24. Sept. 2009, vom BR genehmigt am 4. Nov. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5835).
+[^25]: SR 172.021
+[^26]: Aufgehoben durch Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+[^27]: Aufgehoben durch Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+[^28]: Aufgehoben durch Ziff. I der V der ComCom vom 12. Dez. 2006, vom BR genehmigt am 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 993).
+[^29]: Fassung gemäss Ziff. I der V der ComCom vom 23. Okt. 2020, vom BR genehmigt am 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6209).
+[^30]: SR 172.010.1
