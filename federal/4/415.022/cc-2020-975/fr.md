@@ -4,8 +4,8 @@ sr: "415.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/975"
 title: "Ordonnance du 18 décembre 2020 sur l'octroi aux clubs de sports d'équipe professionnels et semi-professionnels de contributions à fonds perdu et de prêts visant à atténuer les conséquences de l'épidémie de COVID-19 (Ordonnance COVID-19 sports d'équipe)"
 lang: "fr"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20201219/fr/xml/fedlex-data-admin-ch-eli-cc-2020-975-20201219-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-975-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur l’octroi aux clubs de sports d’équipe professionnels<br>e
 
 (Ordonnance COVID-19 sports d’équipe)
 
-du 18 décembre 2020 (Etat le 19 décembre 2020)
+du 18 décembre 2020 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
 
@@ -41,17 +41,21 @@ La demande doit comporter toutes les informations nécessaires à l’octroi de 
 
 - a. les recettes de billetterie réalisées lors des matches du championnat national pour la saison 2018/2019 précisant le nombre de billets à l’unité, d’abonnements de saison et d’offres forfaitaires vendus, le nombre d’entrées gratuites distribuées ainsi que le nombre officiel de spectateurs enregistrés pour chaque match du championnat national;
 - b. les catégories de billets avec chaque fois leur prix de vente à l’unité durant la saison 2020/2021;
-- c. les éventuelles prestations pécuniaires perçues dans le cadre des mesures de stabilisation pour le sport accordées par la Confédération à Swiss Olympic en vertu de l’art. 4 de la loi du 17 juin 2011 sur l’encouragement du sport (LESp)[^2] et, le cas échéant, la preuve que celles-ci ont été remboursées;
-- d. une déclaration expresse indiquant qu’en déposant une demande pour 2021, le club renonce aux prestations pécuniaires provenant des mesures de stabilisation pour le sport accordées par la Confédération à Swiss Olympic en vertu de l’art. 4 LESp;
+- [tab] c. et d.[^2] ...
 - e. les salaires augmentés de l’ensemble des primes, bonus et autres avantages financiers (revenus) versés annuellement, à la fin de la saison 2018/2019 et à la date du dépôt de la demande, aux personnes engagées par le club; les revenus doivent être attestés au moyen de copies des contrats et des certificats de salaire;
+- e<sup>bis</sup>.[^3] les revenus versés annuellement, à la fin de la saison 2019/2020, aux personnes engagées par le club; sur demande de l’Office fédéral du sport (OFSPO), les revenus doivent être attestés au moyen de copies des contrats et des certificats de salaire;
 - f. les comptes annuels révisés du club depuis le début de la saison 2018/2019 et les comptes intermédiaires actuels;
 - g. les activités et libéralités du club dans le domaine de l’encouragement de la relève et de la promotion des femmes de la saison 2018/2019.
 
 <sup>3</sup> Si un club demande que les revenus des personnes employées au 13 mars 2020 soient pris en compte dans le calcul du revenu moyen, sa demande doit également comporter les revenus jusqu’à cette date.
 
+<sup>4</sup> Si un club déclare, dans sa demande, qu’il ne réduit pas les revenus conformément à l’art. 6, il n’est pas tenu de fournir les informations visées à la let. e.[^4]
+
 ###### Art. 3 Recettes de billetterie pour la saison 2018/2019
 
 <sup>1</sup> Les recettes moyennes de billetterie pour la saison 2018/2019 sont calculées sur la base des recettes issues de la vente de billets à l’unité et d’abonnements de saison ainsi que des recettes issues de la vente d’offres forfaitaires diminuées de la valeur des prestations de restauration et autres prestations particulières qu’elles incluent.
+
+<sup>1bis</sup> La valeur déterminante des billets qui font partie d’une offre forfaitaire ne doit pas dépasser, déduction faite de la valeur des prestations de restauration et autres prestations particulières, 250 francs pour les matches des plus hautes ligues de hockey sur glace et de football masculins et 125 francs pour les matches des autres ligues.[^5]
 
 <sup>2</sup> Si, durant la saison 2018/2019, le club a joué dans une ligue inférieure à celle dans laquelle il évolue durant la saison 2020/2021, le montant calculé selon l’al. 1 est augmenté de 100 %.
 
@@ -67,22 +71,18 @@ La demande doit comporter toutes les informations nécessaires à l’octroi de 
 
 <sup>1</sup>
 
-Les demandes portant sur les matches de la saison 2020/2021 doivent être déposées:
+Les demandes doivent être déposées:
 
-- a. d’ici au 31 janvier 2021 pour les matches joués entre le 29 octobre et le 31 décembre 2020;
-- b. d’ici au 31 mars 2021 pour les matches joués entre le 1<sup>er</sup> janvier et le 28 février 2021;
-- c. d’ici au 31 mai 2021 pour les matches joués entre le 1<sup>er</sup> mars et le 30 avril 2021;
-- d. d’ici au 31 juillet 2021 pour les matches joués entre le 1<sup>er</sup> mai et le 30 juin 2021;
-- e. d’ici au 30 septembre 2021 pour les matches joués entre le 1<sup>er</sup> juillet et le 31 août 2021;
-- f. d’ici au 30 novembre 2021 pour les matches joués entre le 1<sup>er</sup> septembre et le 31 octobre 2021.
+- a. d’ici au 30 avril 2021 pour les matches joués entre le 1<sup>er</sup> janvier 2021 et le 31 mars 2021;
+- b. d’ici au 31 juillet 2021 pour les matches joués entre le 31 mars 2021 et la fin de la saison 2020/2021.[^6]
 
-<sup>2</sup> L’Office fédéral du sport (OFSPO) statue sur les demandes par voie de décision.
+<sup>2</sup> L’OFSPO statue sur les demandes par voie de décision.[^7]
 
 <sup>3</sup>
 
 Aucune contribution n’est versée:
 
-- a. pour les matches joués entre le 29 octobre et le 31 décembre 2020 si le club a bénéficié en 2020 de prestations pécuniaires dans le cadre des mesures de stabilisation pour le sport accordées par la Confédération à Swiss Olympic en vertu de l’art. 4 LESp[^3] et qu’il ne les a pas remboursées;
+- a.[^8] ...
 - b. pour les matches annulés.
 
 <sup>4</sup> Les contributions pour les matches reportés sont versées pour la période où les matches sont effectivement joués, si les conditions d’octroi des contributions sont encore remplies à ce moment.
@@ -97,13 +97,25 @@ Aucune contribution n’est versée:
 
 <sup>4</sup> L’OFSPO peut, sur demande d’un club, tenir compte du revenu annuel moyen au 13 mars 2020.
 
-###### Art. 7 Augmentation des revenus en cas de promotion en ligue supérieure
+<sup>5</sup> Le club doit maintenir le revenu moyen réduit jusqu’au 31 décembre 2021.[^9]
 
-Le revenu moyen des personnes selon l’art. 6, al. 1, dans un club promu en ligue supérieure à l’issue de la saison 2019/2020 peut augmenter de 50 % au plus.
+###### Art. 6a[^10] Masse salariale globale de la saison 2019/2020
+
+<sup>1</sup> Est réputée masse salariale globale d’un club pendant la saison 2019/2020 au sens de l’art. 12*b*, al. 6, let. c, de la loi COVID-19 du 25 septembre 2020 la somme des revenus convenus contractuellement pour cette saison.
+
+<sup>2</sup> Toute modification de la structure du club qui ne concerne pas l’exploitation de l’équipe qui évolue dans une des ligues visées à l’art. 12*b*, al. 1, de la loi COVID-19 entraîne une adaptation correspondante de la masse salariale globale.
+
+###### Art. 7[^11] Augmentation du revenu en cas de promotion dans une ligue supérieure
+
+Les clubs promus dans une ligue supérieure à l’issue de la saison 2019/2020 peuvent augmenter de 50 % au plus leur masse salariale globale au sens de l’art. 12*b*, al. 6, let. c, de la loi COVID-19 du 25 septembre 2020.
 
 ###### Art. 8 Poursuite du travail d’encouragement de la relève et de promotion des femmes
 
 Ont trait à l’encouragement de la relève et à la promotion des femmes toutes les mesures du club, notamment les activités et les libéralités visant à promouvoir le sport auprès des enfants et des jeunes ainsi que des femmes.
+
+###### Art. 8a[^12] Montant des contributions
+
+Les contributions sont allouées en fonction des crédits disponibles et selon le principe de l’égalité de traitement entre tous les requérants.
 
 ###### Art. 9 Obligation de rendre compte et publication
 
@@ -116,6 +128,10 @@ Durant les cinq années suivant la perception de contributions, le club est tenu
 - c. de ses mesures dans le domaine de l’encouragement de la relève et de la promotion des femmes.
 
 <sup>2</sup> L’OFSPO informe le public des comptes rendus des clubs.
+
+###### Art. 9a[^13] Remboursement des contributions
+
+Si un club ne respecte pas les conditions prévues à l’art. 12*b*, al. 6, de la loi COVID-19 du 25 septembre 2020 ou dissimule le fait que ces conditions ne sont pas remplies, les contributions sont réputées allouées indûment. L’OFSPO en réclame le remboursement conformément aux dispositions de la loi du 5 octobre 1990 sur les subventions[^14].
 
 ###### Art. 10 Remboursement des contributions
 
@@ -132,7 +148,7 @@ Subsidiairement aux contributions à fonds perdu, des prêts peuvent être accor
 
 ###### Art. 12 Prise en compte des prêts déjà octroyés
 
-Les prêts déjà octroyés en vertu de l’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^4] sont pris en compte dans le calcul du montant maximum prévu à l’art. 13, al. 2, de la loi COVID-19 du 25 septembre 2020.
+Les prêts déjà octroyés en vertu de l’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^15] sont pris en compte dans le calcul du montant maximum prévu à l’art. 13, al. 2, de la loi COVID-19 du 25 septembre 2020.
 
 ###### Art. 13 Garanties
 
@@ -182,7 +198,7 @@ L’OFSPO exécute la présente ordonnance.
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^5] est abrogée.
+L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^16] est abrogée.
 
 ###### Art. 18 Entrée en vigueur et durée de validité
 
@@ -191,7 +207,18 @@ L’ordonnance COVID-19 du 4 novembre 2020 sports d’équipe[^5] est abrogée.
 <sup>2</sup> Elle a effet jusqu’au 31 décembre 2021.
 
 [^1]: RS 818.102
-[^2]: RS 415.0
-[^3]: RS 415.0
-[^4]: RO 2020 4581
-[^5]: [RO 2020 4581]
+[^2]: Abrogées par le ch. I de l’O du 31 mars 2021, avec effet au 1er janv. 2021 (RO 2021 181).
+[^3]: Introduite par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^4]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^5]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^8]: Abrogée par le ch. I de l’O du 31 mars 2021, avec effet au 1er janv. 2021 (RO 2021 181).
+[^9]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^10]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^12]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^13]: Introduit par le ch. I de l’O du 31 mars 2021, en vigueur depuis le 1er janv. 2021 (RO 2021 181).
+[^14]: RS 616.1
+[^15]: RO 2020 4581
+[^16]: [RO 2020 4581]
