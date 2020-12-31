@@ -1,18 +1,18 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2020"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2021"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/29121/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "pdf"
 ---
 
 142.11
-Verordnung über den interkommunalen Finanzausgleich
-im Jahr 2020 (IFAV 2020)
-vom 24.09.2019 (Fassung in Kraft getreten am 01.01.2020)
+Verordnung über den interkommunalen Finanzausgleich im
+Jahr 2021 (IFAV 2021)
+vom 08.09.2020 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 16. November 2009 über den interkommunalen
@@ -23,63 +23,63 @@ beschliesst:
 Art. 1
 Steuerpotenzialindex (Art. 4 und 5 IFAG)
 1
-Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2020 wird im
+Der Steuerpotenzialindex (StPI) jeder Gemeinde für das Jahr 2021 wird im
 Anhang 1 veröffentlicht.
 Art. 2
 Gesamtbetrag für den Ressourcenausgleich (Art. 6 IFAG)
 1
-2020 stehen für den Ressourcenausgleich 30 664 234 Franken zur Verfügung.
+2021 stehen für den Ressourcenausgleich 31'618'375 Franken zur Verfügung.
 Art. 3
 
-Beitragspflichtige und begünstigte Gemeinden
-(Art. 7 und 8 IFAG)
+Beitragspflichtige und begünstigte Gemeinden (Art. 7 und 8
+IFAG)
 1
 Im Anhang 1 werden die Beträge veröffentlicht, welche die Gemeinden
-2020 im Rahmen des Ressourcenausgleichs zahlen müssen oder erhalten.
+2021 im Rahmen des Ressourcenausgleichs zahlen müssen oder erhalten.
 2
 Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
-am 31. Dezember 2018 berechnet wurden, sind endgültig.
+am 31. Dezember 2019 berechnet wurden, sind endgültig.
 Art. 4
 Synthetischer Bedarfsindex (Art. 11–13 IFAG)
 1
 Im Anhang 1 wird ferner der synthetische Bedarfsindex (SBI) jeder
-Gemeinde für das Jahr 2020 veröffentlicht.
+Gemeinde für das Jahr 2021 veröffentlicht.
 Art. 5
 Gesamtbetrag für den Bedarfsausgleich (Art. 14 IFAG)
 1
-2020 stehen für den Bedarfsausgleich 15 332 117 Franken zur Verfügung.
+2021 stehen für den Bedarfsausgleich 15'809'188 Franken zur Verfügung.
 
 1
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 
 Art. 6
 Beträge nach dem Bedarfsausgleich (Art. 16 IFAG)
 1
-Im Anhang 1 werden die Beträge für das Jahr 2020 veröffentlicht, auf welche die Gemeinden im Rahmen des Bedarfsausgleichs Anspruch haben.
+Im Anhang 1 werden die Beträge für das Jahr 2021 veröffentlicht, auf welche die Gemeinden im Rahmen des Bedarfsausgleichs Anspruch haben.
 2
 Die Beträge, die aufgrund des Bestands der zivilrechtlichen Bevölkerung
-am 31. Dezember 2018 berechnet wurden, sind endgültig.
+am 31. Dezember 2019 berechnet wurden, sind endgültig.
 Art. 7
 
-Fälligkeit der Ein- und Auszahlungen
-(Art. 18 Abs. 2 Bst. h IFAG)
+Fälligkeit der Ein- und Auszahlungen (Art. 18 Abs. 2 Bst. h
+IFAG)
 1
 Die Beträge des Ressourcenausgleichs, welche die beitragspflichtigen
-Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2020 belastet.
+Gemeinden leisten müssen, werden ihnen auf dem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2021 belastet.
 2
 Die den begünstigten Gemeinden zustehenden Beträge des Ressourcen- und
-des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2020 gutgeschrieben.
+des Bedarfsausgleichs werden ihnen auf ihrem Kontokorrent bei der Finanzverwaltung mit Valutadatum 30. Juni 2021 gutgeschrieben.
 A1
 
-ANHANG 1 – Ressourcen- und Bedarfsausgleich im Jahr 2020
+ANHANG 1 – Ressourcen- und Bedarfsausgleich im Jahr 2021
 (Art. 1, 3, 4 und 6)
 
 Art. A1-1 SAANEBEZIRK
 1
-Zwischen den Gemeinden des Saanebezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Saanebezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -92,121 +92,121 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Arconciel
-
-83,99
-
-155'842
-
-108,66
-
-58'553
-
 Autigny
 
-71,49
+72,92
 
-232'776
+229'173
 
-97,87
+94,97
 
-32'323
+29'297
 
 Avry
 
-130,93
+131,97
 
-– 616'411
+– 657'718
 
-98,95
+98,56
 
-81'507
+82'185
 
 Belfaux
 
-81,29
+81,83
 
-630'046
+633'622
 
-108,15
+107,73
 
-198'785
+199'886
+
+Bois-d'Amont
+
+80,26
+
+477'032
+
+99,26
+
+99'829
 
 La Brillaz
 
-83,21
+82,62
 
-352'358
+379'165
 
-104,36
+102,12
 
-107'411
+100'968
 
 Chénens
 
-75,33
+76,70
 
-216'606
+208'578
 
-106,50
+106,93
 
-48'739
+49'805
 
 Corminbœuf
 
-124,82
+124,93
 
-– 694'200
+– 723'900
 
-100,44
+100,72
 
-121'437
+126'507
 
 Cottens
 
-80,05
+80,82
 
-308'787
+306'689
 
-117,76
+115,74
 
-128'436
-
-Ependes
-
-79,33
-
-230'885
-
-91,19
-
-33'329
+122'108
 
 Ferpicloz
 
-171,09
+140,67
 
-– 201'342
+– 115'617
 
-102,91
+97,65
 
-13'552
+10'943
 
 Fribourg/Freiburg
 
-113,04
+120,22
 
-– 5'176'304
+– 8'232'842
 
-104,66
+105,37
 
-2'031'926
+2'124'865
+
+Gibloux
+
+86,73
+
+1'073'071
+
+103,51
+
+395'045
 
 2
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -218,180 +218,160 @@ erhält (+) ♦
 
 BEDARF
 ♦ Gemeinde erhält ♦
-
-Gibloux
-
-86,19
-
-1'055'020
-
-104,82
-
-397'944
 
 Givisiez
 
-132,58
+130,27
 
-– 1'070'102
+– 1'027'770
 
-102,49
+103,12
 
-154'612
+162'536
 
 Granges-Paccot
 
-136,67
+134,83
 
-– 1'426'610
+– 1'404'451
 
-102,45
+103,03
 
-182'846
+192'355
 
 Grolley
 
-81,26
+82,54
 
-363'679
+359'934
 
-92,08
+90,54
 
-60'199
+58'952
 
 Hauterive
 
-88,88
+90,08
 
-284'921
+266'935
 
-106,81
+105,43
 
-143'895
+141'485
 
 Marly
 
-92,08
+92,79
 
-665'573
+623'813
 
-103,50
+105,38
 
-416'112
+454'058
 
 Matran
 
-126,46
+127,34
 
-– 413'407
+– 436'239
 
-101,28
+101,87
 
-70'134
+72'746
 
 Le Mouret
 
-79,31
+80,56
 
-669'344
+647'940
 
-94,63
+93,92
 
-111'939
+110'365
 
 Neyruz
 
-96,16
+95,06
 
-101'108
+139'914
 
-102,21
+104,12
 
-123'995
+141'655
 
 Pierrafortscha
 
-139,62
+141,36
 
-– 64'121
+– 70'724
 
-76,68
+75,56
 
-2'387
+2'360
 
 Ponthaux
 
-69,24
+70,02
 
-235'055
+239'053
 
-111,67
+108,79
 
-51'275
+47'531
 
 Prez
 
-83,85
+83,96
 
-370'401
+383'015
 
-105,05
+105,60
 
-120'521
-
-Senèdes
-
-65,05
-
-57'358
-
-94,18
-
-5'571
+126'365
 
 La Sonnaz
 
-87,21
+86,90
 
-156'115
+163'369
 
-95,19
+95,89
 
-43'243
-
-Treyvaux
-
-70,06
-
-451'436
-
-100,86
-
-67'329
+44'870
 
 Villars-surGlâne
 
-177,44
+164,92
 
-– 9'716'245
+– 8'483'994
 
-108,18
+108,31
 
-733'101
+761'361
+
+Treyvaux
+
+72,32
+
+436'424
+
+100,51
+
+68'476
 
 Villarsel-surMarly
 
-79,36
+84,24
 
-17'783
+12'064
 
-64,63
+63,04
 
-649
+514
 
 Art. A1-2 SENSEBEZIRK
 1
-Zwischen den Gemeinden des Sensebezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Sensebezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -404,51 +384,71 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Alterswil
-
-82,43
-
-365'483
-
-99,68
-
-88'615
-
 Bösingen
 
-94,35
+95,15
 
-197'504
+175'780
 
-92,33
+93,49
 
-109'617
+117'828
 
 Brünisried
 
-76,59
+76,66
 
-154'878
+162'037
 
-93,45
+90,94
 
-21'771
+20'207
 
 Düdingen
 
-105,95
+106,54
 
-– 491'599
+– 571'808
 
-94,57
+95,55
 
-281'936
+308'525
+
+Giffers
+
+76,85
+
+403'150
+
+95,65
+
+62'032
+
+Heitenried
+
+75,24
+
+369'062
+
+99,47
+
+62'098
+
+Plaffeien
+
+78,00
+
+846'940
+
+89,40
+
+104'650
 
 3
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -461,138 +461,98 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Giffers
-
-80,90
-
-320'120
-
-93,30
-
-54'801
-
-Heitenried
-
-74,15
-
-372'002
-
-98,84
-
-59'265
-
-Plaffeien
-
-76,64
-
-861'149
-
-90,27
-
-105'623
-
 Plasselb
 
-73,78
+73,85
 
-281'852
+281'632
 
-79,36
+79,32
 
-18'398
+18'143
 
 Rechthalten
 
-79,47
+80,64
 
-232'269
+228'059
 
-98,43
+96,15
 
-45'824
-
-St. Antoni
-
-81,00
-
-404'584
-
-87,23
-
-53'198
+42'845
 
 St. Silvester
 
-65,98
+66,67
 
-334'293
+344'077
 
-87,14
+85,75
 
-24'448
+23'753
 
 St. Ursen
 
-82,61
+81,55
 
-239'910
+263'827
 
-96,48
+98,99
 
-51'580
+58'432
 
 Schmitten
 
-102,91
+103,55
 
-– 121'815
+– 153'163
 
-100,04
+101,92
 
-178'873
+197'087
 
 Tafers
 
-96,99
+89,45
 
-106'516
+856'821
 
-105,34
+98,96
 
-188'018
+331'464
 
 Tentlingen
 
-84,55
+85,86
 
-213'146
+201'144
 
-87,66
+87,89
 
-35'151
+36'122
 
 Ueberstorf
 
-92,58
+93,58
 
-180'757
+162'379
 
-96,44
+95,08
 
-90'928
+87'966
 
-Wünnewil-Fla- 93,71
+Wünnewil-Fla- 96,74
 matt
 
-359'944
+193'017
 
-98,15
+98,98
 
-229'152
+241'840
 
 Art. A1-3 GREYERZBEZIRK
 1
-Zwischen den Gemeinden des Greyerzbezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Greyerzbezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -607,99 +567,137 @@ BEDARF
 
 Bas-Intyamon
 
-72,86
+75,86
 
-404'764
+397'548
 
-99,79
+101,39
 
-63'814
+74'062
 
 Botterens
 
-76,94
+77,26
 
-136'478
+148'927
 
-103,70
+103,43
 
-29'532
+31'895
 
 Broc
 
-79,82
+80,59
 
-547'073
+542'109
 
-102,34
+99,76
 
-128'317
+117'719
 
 Bulle
 
-106,12
+106,83
 
-– 1'488'174
+– 1'742'440
 
-102,89
+103,49
 
-1'162'620
+1'238'869
 
 Châtel-surMontsalvens
 
-95,99
+95,20
 
-11'764
+15'054
 
-79,42
+78,48
 
-5'036
+5'063
 
 Corbières
 
-91,37
+93,33
 
-79'490
+64'389
 
-95,32
+95,71
 
-32'811
+34'473
 
 Crésuz
 
-320,32
+312,88
 
-– 873'133
+– 905'491
 
-81,23
+83,61
 
-7'361
+8'800
 
 Echarlens
 
-85,78
+88,32
 
-122'520
+102'943
 
-99,82
+96,41
 
-36'911
+32'404
 
 Grandvillard
 
-89,28
+85,34
 
-92'804
+132'014
 
-99,81
+99,76
 
-37'072
+37'955
+
+Gruyères
+
+91,38
+
+202'719
+
+98,88
+
+95'671
+
+Haut-Intyamon 65,53
+
+571'332
+
+101,12
+
+73'749
+
+Hauteville
+
+77,82
+
+160'587
+
+101,84
+
+33'142
+
+Jaun
+
+63,41
+
+250'135
+
+100,73
+
+29'951
 
 4
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -712,167 +710,129 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Gruyères
-
-89,50
-
-236'941
-
-100,57
-
-99'610
-
-Haut-Intyamon 65,65
-
-543'298
-
-99,59
-
-67'136
-
-Hauteville
-
-77,97
-
-151'849
-
-101,99
-
-32'181
-
-Jaun
-
-63,93
-
-238'265
-
-101,53
-
-30'288
-
 Marsens
 
-91,06
+91,63
 
-175'053
+174'326
 
-112,43
+109,14
 
-135'002
+125'757
 
 Morlon
 
-97,50
+97,00
 
-15'770
+20'349
 
-96,58
+91,80
 
-23'683
+20'500
 
 Le Pâquier
 
-79,94
+84,34
 
-276'540
+222'433
 
-104,74
+101,66
 
-71'591
+64'561
 
 Pont-en-Ogoz
 
-94,71
+98,12
 
-98'971
+38'376
 
-94,85
+95,89
 
-65'340
+73'444
 
 Pont-la-Ville
 
-92,89
+97,03
 
-43'830
+18'788
 
-90,83
+87,97
 
-18'105
+16'122
 
 Riaz
 
-90,24
+91,90
 
-278'406
+240'351
 
-100,31
+102,84
 
-124'619
+141'244
 
 La Roche
 
-84,98
+83,54
 
-263'601
+305'195
 
-92,52
+93,87
 
-55'488
+61'265
 
 Sâles
 
-79,14
+79,20
 
-313'030
+318'661
 
-102,44
+101,26
 
-71'306
+68'545
 
 Sorens
 
-121,59
+126,33
 
-– 245'934
+– 314'882
 
-98,38
+98,28
 
-45'523
+47'234
 
 Val-de-Charmey
 
-102,73
+104,38
 
-– 70'324
+– 118'804
 
-92,42
+93,23
 
-80'176
+86'751
 
 Vaulruz
 
-80,95
+80,90
 
-207'709
+217'482
 
-98,48
+96,37
 
-44'252
+41'794
 
 Vuadens
 
-84,27
+85,98
 
-388'035
+362'951
 
-108,13
+106,87
 
-145'514
+143'709
 
 Art. A1-4 SEEBEZIRK
 1
-Zwischen den Gemeinden des Seebezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Seebezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -887,79 +847,119 @@ BEDARF
 
 Courgevaux
 
-102,23
+102,52
 
-– 32'852
+– 38'459
 
-100,81
+102,11
 
-64'910
+70'236
 
 Courtepin
 
-78,48
+78,36
 
-1'203'884
+1'258'018
 
-108,31
+107,83
 
-332'197
+334'463
 
 Cressier
 
-190,13
+164,93
 
-– 936'915
+– 696'006
 
-103,68
+102,19
 
-51'245
+49'488
 
 Fräschels
 
-99,13
+99,96
 
-4'141
+193
 
-88,48
+86,90
 
-12'586
+11'714
 
 Galmiz
 
-83,33
+83,49
 
-116'100
+127'609
 
-86,69
+87,76
 
-16'973
+19'511
 
 Gempenach
 
-86,54
+89,38
 
-39'900
+35'340
 
-72,43
+71,27
 
-3'520
+3'654
 
 Greng
 
-450,93
+460,75
 
-– 633'480
+– 666'989
 
-88,27
+89,33
 
-4'675
+4'984
+
+Gurmels
+
+82,09
+
+838'579
+
+96,60
+
+173'507
+
+Kerzers
+
+95,55
+
+237'927
+
+91,55
+
+159'837
+
+Kleinbösingen
+
+116,21
+
+– 121'615
+
+88,43
+
+19'422
+
+Meyriez
+
+151,63
+
+– 316'172
+
+91,89
+
+18'484
 
 5
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -972,108 +972,68 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Gurmels
-
-83,02
-
-757'973
-
-95,66
-
-161'293
-
-Kerzers
-
-95,18
-
-245'714
-
-92,28
-
-159'512
-
-Kleinbösingen
-
-116,76
-
-– 120'495
-
-84,97
-
-15'988
-
-Meyriez
-
-147,13
-
-– 276'254
-
-93,07
-
-18'763
-
-Misery-Courti- 69,71
+Misery-Courti- 69,10
 on
 
-635'049
+695'145
 
-104,27
+105,57
 
-106'936
+118'916
 
 Mont-Vully
 
-132,49
+135,07
 
-– 1'287'249
+– 1'504'831
 
-93,92
+93,03
 
-131'519
+136'063
 
 Muntelier
 
-160,53
+163,35
 
-– 610'380
+– 645'894
 
-97,82
+96,69
 
-39'390
+37'726
 
 Murten/Morat
 
-113,41
+114,31
 
-– 1'151'781
+– 1'263'088
 
-107,28
+106,76
 
-485'354
+485'426
 
 Ried bei Kerzers
 
-103,42
+101,33
 
-– 41'973
+– 16'488
 
-89,12
+88,16
 
-33'029
+31'703
 
 Ulmiz
 
-87,26
+88,33
 
-57'628
+55'708
 
-89,60
+90,05
 
-12'580
+13'358
 
 Art. A1-5 GLANEBEZIRK
 1
-Zwischen den Gemeinden des Glanebezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Glanebezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -1088,119 +1048,159 @@ BEDARF
 
 Auboranges
 
-166,33
+157,25
 
-– 198'871
+– 172'540
 
-97,34
+96,78
 
-11'483
+11'193
 
 Billens-Hennens
 
-73,20
+75,85
 
-212'217
+201'809
 
-98,30
+95,02
 
-31'903
+28'990
 
 Chapelle
 
-80,38
+77,18
 
-58'562
+73'270
 
-97,62
+97,29
 
-11'696
+12'242
 
 Le Châtelard
 
-61,45
+63,12
 
-147'094
+142'723
 
-103,49
+104,00
 
-18'886
+19'266
 
 Châtonnaye
 
-71,38
+70,66
 
-248'352
+258'904
 
-96,47
+94,50
 
-32'430
+29'948
 
 Ecublens
 
-83,46
+84,64
 
-57'513
+54'706
 
-85,60
+84,58
 
-8'056
+7'757
 
 Grangettes
 
-76,63
+73,01
 
-50'819
+63'703
 
-108,87
+108,14
 
-13'182
+13'736
 
 Massonnens
 
-67,03
+67,34
 
-178'220
+185'074
 
-106,38
+107,07
 
-29'871
+31'693
 
 Mézières
 
-73,00
+72,35
 
-289'406
+306'900
 
-98,46
+98,12
 
-43'467
+43'782
 
 Montet
 
-81,54
+82,99
 
-72'899
+71'253
 
-94,14
+96,61
 
-13'383
+15'529
 
 Romont
 
-83,58
+85,38
 
-889'272
+834'064
 
-108,78
+109,06
 
-327'217
+343'458
+
+Rue
+
+78,40
+
+349'977
+
+97,49
+
+62'285
+
+Siviriez
+
+78,58
+
+519'453
+
+102,88
+
+115'614
+
+Torny
+
+74,92
+
+259'443
+
+111,92
+
+69'072
+
+Ursy
+
+80,66
+
+672'571
+
+111,76
+
+230'881
 
 6
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -1212,79 +1212,39 @@ erhält (+) ♦
 
 BEDARF
 ♦ Gemeinde erhält ♦
-
-Rue
-
-76,83
-
-362'667
-
-95,82
-
-56'936
-
-Siviriez
-
-167,04
-
-– 1'557'225
-
-102,76
-
-110'499
-
-Torny
-
-75,68
-
-240'474
-
-109,70
-
-61'789
-
-Ursy
-
-81,42
-
-609'469
-
-111,43
-
-218'219
 
 Villaz
 
-76,12
+78,96
 
-560'180
+515'159
 
-104,16
+104,99
 
-119'145
+126'604
 
 Villorsonnens
 
-72,97
+71,78
 
-399'519
+449'438
 
-104,10
+104,51
 
-74'898
+80'855
 
-Vuisternens73,34
+Vuisternens73,39
 devant-Romont
 
-635'512
+659'177
 
-105,26
+104,91
 
-126'269
+127'698
 
 Art. A1-6 BROYEBEZIRK
 1
-Zwischen den Gemeinden des Broyebezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Broyebezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -1297,214 +1257,193 @@ erhält (+) ♦
 BEDARF
 ♦ Gemeinde erhält ♦
 
-Belmont-Broye 89,56
+Belmont-Broye 90,55
 
-591'215
+558'508
 
-104,98
+104,42
 
-296'791
+299'015
 
 Châtillon
 
-96,64
+96,84
 
-16'060
+16'260
 
-98,30
+98,65
 
-19'258
-
-Cheiry
-
-59,85
-
-171'319
-
-102,88
-
-20'626
+20'739
 
 CheyresChâbles
 
-98,02
+97,22
 
-47'117
+68'481
 
-100,16
+99,66
 
-103'341
+103'412
 
 Cugy
 
-77,51
+76,44
 
-404'158
+442'602
 
-99,56
+99,86
 
-76'187
+79'499
 
 Delley-Portalban
 
-101,77
+99,89
 
-– 21'080
+1'372
 
-91,81
+94,77
 
-36'100
+42'810
 
 Estavayer
 
-90,11
+89,92
 
-980'957
+1'039'093
 
-97,99
+98,61
 
-394'602
+414'799
 
 Fétigny
 
-69,86
+70,34
 
-327'700
+336'778
 
-110,78
+106,45
 
-70'657
+62'046
 
 Gletterens
 
-87,89
+89,04
 
-133'033
+127'826
 
-103,67
+105,36
 
-54'753
+61'160
 
 Lully
 
-75,28
+75,00
 
-289'309
+313'103
 
-108,94
+109,01
 
-71'128
+75'261
 
 Ménières
 
-79,90
+81,19
 
-90'508
+87'392
 
-125,17
+123,24
 
-47'695
+45'609
 
 Montagny
 
-70,86
+70,02
 
-787'286
+853'260
 
-103,97
+102,87
 
-136'224
+135'633
 
 Les Montets
 
-74,34
+74,15
 
-387'955
+417'739
 
-106,37
+105,88
 
-83'518
+86'429
 
 Nuvilly
 
-70,43
+70,65
 
-129'208
+139'170
 
-105,35
+105,95
 
-23'225
+25'427
+
+Prévondavaux
+
+58,99
+
+31'392
+
+84,82
+
+1'686
+
+Saint-Aubin
+
+85,59
+
+281'126
+
+100,93
+
+86'155
+
+Sévaz
+
+118,60
+
+– 60'430
+
+89,88
+
+8'976
+
+Surpierre
+
+66,02
+
+402'809
+
+93,77
+
+39'002
+
+Vallon
+
+72,67
+
+132'206
+
+93,91
+
+16'011
 
 7
 
 142.11
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
-Gemeinden
-
-RESSOURCEN RESSOURCEN BEDARF
-♦ StPI ♦
-♦ Gemeinde
-♦ SBI ♦
-zahlt (–) oder
-erhält (+) ♦
-
-BEDARF
-♦ Gemeinde erhält ♦
-
-Prévondavaux
-
-59,44
-
-27'042
-
-104,62
-
-3'446
-
-Saint-Aubin
-
-87,49
-
-231'099
-
-99,72
-
-78'822
-
-Sévaz
-
-110,11
-
-– 30'312
-
-94,78
-
-10'322
-
-Surpierre
-
-73,58
-
-191'864
-
-91,79
-
-22'244
-
-Vallon
-
-69,57
-
-139'520
-
-100,38
-
-20'086
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 
 Art. A1-7 VIVISBACHBEZIRK
 1
-Zwischen den Gemeinden des Vivisbachbezirks findet 2020 folgender Ressourcen- und Bedarfsausgleich statt:
+Zwischen den Gemeinden des Vivisbachbezirks findet 2021 folgender Ressourcen- und Bedarfsausgleich statt:
 Gemeinden
 
 RESSOURCEN RESSOURCEN BEDARF
@@ -1519,103 +1458,103 @@ BEDARF
 
 Attalens
 
-97,38
+97,60
 
-94'623
+90'888
 
-109,96
+108,51
 
-227'830
+223'426
 
 Bossonnens
 
-77,73
+77,12
 
-343'783
+367'798
 
-110,11
+108,43
 
-97'915
+94'561
 
 Châtel-SaintDenis
 
-115,15
+114,99
 
-– 1'095'647
+– 1'156'018
 
-99,96
+99,17
 
-308'039
+315'776
 
 Le Flon
 
-62,48
+64,40
 
-464'897
+454'563
 
-112,00
+110,17
 
-84'129
+80'049
 
 Granges
 
-97,73
+97,51
 
-20'490
+22'873
 
-102,01
+98,00
 
-42'175
+36'056
 
 Remaufens
 
-89,39
+88,67
 
-124'065
+138'766
 
-110,29
+108,77
 
-74'654
+72'954
 
 Saint-Martin
 
-77,09
+78,51
 
-236'167
+234'872
 
-104,39
+103,06
 
-52'821
+52'470
 
 Semsales
 
-88,66
+88,59
 
-164'355
+174'076
 
-100,03
+98,62
 
-62'614
+61'415
 
 La Verrerie
 
-67,81
+66,63
 
-392'252
+444'892
 
-103,73
+103,45
 
-60'875
+64'980
 
 8
 
-Interkommunaler Finanzausgleich im Jahr 2020 – V
+Interkommunaler Finanzausgleich im Jahr 2021 – V
 
 142.11
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-24.09.2019
+08.09.2020
 
 Berührtes Element
 Erlass
@@ -1624,8 +1563,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2020
-2019_078
+01.01.2021
+2020_108
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -1635,10 +1574,10 @@ Erlass
 Grunderlass
 
 Beschluss
-24.09.2019
+08.09.2020
 
 9
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.01.2020
-2019_078
+01.01.2021
+2020_108
