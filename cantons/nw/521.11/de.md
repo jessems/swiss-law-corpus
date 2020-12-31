@@ -3,1613 +3,1295 @@ jurisdiction: "NW"
 number: "521.11"
 title: "Vollzugsverordnung zum Gesetz über die Steuern des Kantons und der Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181036/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/521.11/versions/888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32117"
-format: "pdf"
+format: "lexwork"
 ---
 
 521.11
-Vollzugsverordnung
-zum Gesetz über die Steuern des Kantons und der
-Gemeinden
-(Steuerverordnung, StV)29
-vom 19. Dezember 20001
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281
-des Gesetzes vom 22. März 2000 über die Steuern des Kantons und der
-Gemeinden (Steuergesetz)2,
-bes c h l ies s t:
+Vollzugsverordnung<br>zum Gesetz über die Steuern des Kantons und der Gemeinden \*
 
-I.
+(Steuerverordnung, StV)
 
-EINKOMMENS- UND VERMÖGENSSTEUERN
+vom 19.12.2000 (Stand 01.01.2021)
 
-A.
+Der Regierungsrat von Nidwalden,
 
-Steuerpflicht
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 281 des Gesetzes vom 22. März 2000 über die Steuern des Kantons und der Gemeinden (Steuergesetz)[^1],
 
-§1
+beschliesst:
 
-Internationale Steuerausscheidung
+# 1 Einkommens- und Vermögenssteuern
 
-Im internationalen Verhältnis kann die Steuerausscheidung objektmässig
-vorgenommen werden, wenn dadurch auf Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine objektmässige Ausscheidung vorgenommen wird.
-§2
+## 1.1 Steuerpflicht
 
-Wohnsitzwechsel innerhalb des Kantons
+###### § 1 Internationale Steuerausscheidung
 
-1 Beim Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons bleibt die Steuerpflicht für das laufende Steuerjahr in der bisherigen
-Steuergemeinde unverändert.
-2 Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unterschiedlichen Steuergemeinden steuerrechtlichen Wohnsitz hatten, für die
-laufende Steuerperiode in derjenigen Steuergemeinde besteuert, in welcher sie am Ende dieser Periode ihren steuerrechtlichen Wohnsitz haben.24
+<sup>1</sup> Im internationalen Verhältnis kann die Steuerausscheidung objektmässig vorgenommen werden, wenn dadurch auf Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine objektmässige Ausscheidung vorgenommen wird.
 
-Stand: 15. Januar 2020
+###### § 2 Wohnsitzwechsel innerhalb des Kantons
 
-1
+<sup>1</sup> Beim Wechsel des steuerrechtlichen Wohnsitzes innerhalb des Kantons bleibt die Steuerpflicht für das laufende Steuerjahr in der bisherigen Steuergemeinde unverändert.
 
-521.11
+<sup>2</sup> Bei Heirat werden die Ehegatten, soweit sie vor der Heirat in unterschiedlichen Steuergemeinden steuerrechtlichen Wohnsitz hatten, für die laufende Steuerperiode in derjenigen Steuergemeinde besteuert, in welcher sie am Ende dieser Periode ihren steuerrechtlichen Wohnsitz haben. \*
 
-Steuerverordnung, StV
+<sup>3</sup> Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte. \*
 
-3 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse
-die Regeln für interkantonale Sachverhalte.24
+###### § 3 Rechtlich und tatsächlich getrennte Ehe
 
-§3
+<sup>1</sup> Die Ehe ist rechtlich getrennt, wenn sie zivilrechtlich getrennt oder geschieden ist.
 
-Rechtlich und tatsächlich getrennte Ehe
+<sup>2</sup> Als tatsächlich getrennt gilt die Ehe, wenn der gemeinsame Haushalt aufgehoben ist, zwischen den Ehegatten keine Gemeinschaftlichkeit der Mittel für Wohnung und Unterhalt mehr besteht und eine allfällige Unterstützung des einen Ehegatten durch den anderen nur noch in ziffernmässig bestimmten Beträgen geleistet wird.
 
-1 Die Ehe ist rechtlich getrennt, wenn sie zivilrechtlich getrennt oder geschieden ist.
-2 Als tatsächlich getrennt gilt die Ehe, wenn der gemeinsame Haushalt
-aufgehoben ist, zwischen den Ehegatten keine Gemeinschaftlichkeit der
-Mittel für Wohnung und Unterhalt mehr besteht und eine allfällige Unterstützung des einen Ehegatten durch den anderen nur noch in ziffernmässig
-bestimmten Beträgen geleistet wird.
+###### § 4 Erbengemeinschaften
 
-§4
+<sup>1</sup> Die Ermittlung der Anteile von Erbinnen, Erben oder Bedachten erfolgt grundsätzlich nach den Vorgaben der letztwilligen Verfügung.
 
-Erbengemeinschaften
+<sup>2</sup> Besteht keine letztwillige Verfügung oder sind Erbschaftsklagen anhängig, ist die gesetzliche Erbfolge massgebend.
 
-1 Die Ermittlung der Anteile von Erbinnen, Erben oder Bedachten erfolgt
-grundsätzlich nach den Vorgaben der letztwilligen Verfügung.
-2 Besteht keine letztwillige Verfügung oder sind Erbschaftsklagen anhängig, ist die gesetzliche Erbfolge massgebend.
+###### § 5 \* Besteuerung nach dem Aufwand
 
-§5
+<sup>1</sup> Das dem Aufwand entsprechende steuerbare Einkommen gemäss Art. 16 Abs. 3 Ziff. 1 des Steuergesetzes[^2] beträgt mindestens Fr. 400'000.–.
 
-Besteuerung nach dem Aufwand29
+<sup>2</sup> Das dem Aufwand entsprechende steuerbare Vermögen bemisst sich nach Art. 16 Abs. 4 des Steuergesetzes und beträgt mindestens Fr. 8'000'000.–.
 
-1 Das dem Aufwand entsprechende steuerbare Einkommen gemäss
-Art. 16 Abs. 3 Ziff. 1 des Steuergesetzes2 beträgt mindestens
-Fr. 400 000.-.
-2 Das dem Aufwand entsprechende steuerbare Vermögen bemisst sich
-nach Art. 16 Abs. 4 des Steuergesetzes und beträgt mindestens
-Fr. 8 000 000.-.
+###### § 6 Steuererleichterungen
 
-§6
+<sup>1</sup> Die Steuererleichterungen können vor der Eröffnung eines Unternehmens oder einer wesentlichen Änderung der betrieblichen Tätigkeit zugesichert werden.
 
-Steuererleichterungen
+<sup>2</sup> Zur Beurteilung des volkswirtschaftlichen Interesses wird auf folgende Kriterien abgestellt:
 
-1 Die Steuererleichterungen können vor der Eröffnung eines Unternehmens oder einer wesentlichen Änderung der betrieblichen Tätigkeit zugesichert werden.
-2 Zur Beurteilung des volkswirtschaftlichen Interesses wird auf folgende
-Kriterien abgestellt:
-1. Schaffung neuer Arbeitsplätze;
-2. Erhaltung beziehungsweise Sicherung bestehender Arbeitsplätze
-mittels besonderer Massnahmen;
-3. Investitionstätigkeit;
-4. Impulsgebung für die übrige wirtschaftliche Entwicklung (Sekundäreffekte);
+- 1. Schaffung neuer Arbeitsplätze;
+- 2. Erhaltung beziehungsweise Sicherung bestehender Arbeitsplätze mittels besonderer Massnahmen;
+- 3. Investitionstätigkeit;
+- 4. Impulsgebung für die übrige wirtschaftliche Entwicklung (Sekundäreffekte);
+- 5. Konkurrenzierung bestehender Betriebe;
+- 6. Entwicklungsaussichten und Sicherheit der Arbeitsplätze;
+- 7. Umweltbelastung;
+- 8. Verhältnis von Landbedarf und Wirtschaftlichkeit;
+- 9. finanzielle Verhältnisse der Standortgemeinde.
 
-2
+<sup>3</sup> In der Regel muss für alle Kriterien eine positive Beurteilung vorliegen.
 
-Steuerverordnung, StV
+<sup>4</sup> Die Steuererleichterung beträgt in der Regel zwischen 10 und 30 Prozent und kann während der Dauer der Gewährung abgestuft werden.
 
-5.
-6.
-7.
-8.
-9.
-3
+<sup>5</sup> Gesuche sind beim kantonalen Steueramt einzureichen.
 
-521.11
+## 1.2 Einkommenssteuer
 
-Konkurrenzierung bestehender Betriebe;
-Entwicklungsaussichten und Sicherheit der Arbeitsplätze;
-Umweltbelastung;
-Verhältnis von Landbedarf und Wirtschaftlichkeit;
-finanzielle Verhältnisse der Standortgemeinde.
-In der Regel muss für alle Kriterien eine positive Beurteilung vorliegen.
+###### § 7 Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
 
-4 Die Steuererleichterung beträgt in der Regel zwischen 10 und 30 Prozent und kann während der Dauer der Gewährung abgestuft werden.
-5
+<sup>1</sup> Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in der Regel nach den für die eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 
-Gesuche sind beim kantonalen Steueramt einzureichen.
+<sup>2</sup> Die Steuerwerte und Steueransätze richten sich nach dem Anhang.
 
-B.
+###### § 8 Bewertung der Naturalbezüge von Selbstständigerwerbenden
 
-Einkommenssteuer
+<sup>1</sup> Die Entnahmen von Waren und Dienstleistungen aus dem eigenen Unternehmen für die steuerpflichtige Person sowie die von ihr unterhaltenen Personen werden zu den Selbstkosten angerechnet.
 
-§7
+<sup>2</sup> Die Steuerwerte und Steueransätze richten sich nach dem Anhang.
 
-Bewertung der Naturaleinkünfte von Unselbstständigerwerbenden
+###### § 9 Geschäftliche Kapitalgewinne
 
-1 Die Naturaleinkünfte von Arbeitnehmerinnen und Arbeitnehmern werden zum Marktwert bemessen. Sie werden in der Regel nach den für die
-eidgenössischen Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
-2
+<sup>1</sup> Der Kapitalgewinn gemäss Art. 21 Abs. 2 des Steuergesetzes[^3] ergibt sich aus der Differenz zwischen dem Veräusserungserlös und dem Einkommenssteuerwert am Tage der Veräusserung.
 
-Die Steuerwerte und Steueransätze richten sich nach dem Anhang.
+<sup>2</sup> Liegen keine kaufmännisch geführten Geschäftsbücher vor, berechnet sich der Kapitalgewinn nach dem Differenzbetrag zwischen dem Veräusserungserlös und den ausgewiesenen Gestehungskosten, wobei die steuerlich berücksichtigten Abschreibungen von den Gestehungskosten in Abzug zu bringen sind.
 
-§8
+<sup>3</sup> Bei der Überführung von Geschäftsvermögen ins Privatvermögen ist anstelle des Veräusserungspreises der Verkehrswert massgebend.
 
-Bewertung der Naturalbezüge von Selbstständigerwerbenden
+###### § 10 Beteiligungen im gewillkürten Geschäftsvermögen
 
-1 Die Entnahmen von Waren und Dienstleistungen aus dem eigenen
-Unternehmen für die steuerpflichtige Person sowie die von ihr unterhaltenen Personen werden zu den Selbstkosten angerechnet.
-2
+<sup>1</sup> Als Erwerb im Sinne von Art. 21 Abs. 2 des Steuergesetzes[^4] gelten nur entgeltliche Eigentumsübertragungen.
 
-Die Steuerwerte und Steueransätze richten sich nach dem Anhang.
+<sup>2</sup> Beteiligungen, die aus der Umwandlung eines Personenunternehmens in eine juristische Person hervorgehen, können nicht zum Geschäftsvermögen erklärt werden.
 
-§9
+<sup>3</sup> Die Käuferschaft hat die Erklärung einer Beteiligung zum Geschäftsvermögen zusammen mit der ersten Steuererklärung nach dem Beteiligungserwerb der Veranlagungsbehörde abzugeben.
 
-Geschäftliche Kapitalgewinne
+<sup>4</sup> Bei Zukäufen gleicher Beteiligungsrechte können nur die zusätzlich erworbenen Beteiligungsrechte zum Geschäftsvermögen erklärt werden, sofern diese für sich allein mindestens 20 Prozent des Aktien-, Grund- oder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft verkörpern oder die bisherige Beteiligung bereits zum Geschäftsvermögen gehört.
 
-1 Der Kapitalgewinn gemäss Art. 21 Abs. 2 des Steuergesetzes ergibt
-sich aus der Differenz zwischen dem Veräusserungserlös und dem Einkommenssteuerwert am Tage der Veräusserung.
-2 Liegen keine kaufmännisch geführten Geschäftsbücher vor, berechnet
-sich der Kapitalgewinn nach dem Differenzbetrag zwischen dem Veräusserungserlös und den ausgewiesenen Gestehungskosten, wobei die
-steuerlich berücksichtigten Abschreibungen von den Gestehungskosten
-in Abzug zu bringen sind.
+<sup>5</sup> Sinkt die Beteiligungsquote an einer zum Geschäftsvermögen erklärten Beteiligung durch einen Teilverkauf unter 20 Prozent, kann die verbleibende Beteiligung als Geschäftsvermögen beibehalten werden.
 
-Stand: 15. Januar 2020
+###### § 11 \* …
 
-3
+###### § 12 Erträge aus beweglichem Vermögen
 
-521.11
+<sup>1</sup> Als Einkünfte aus beweglichem Vermögen gelten alle Vermögenserträge, die der steuerpflichtigen Person namentlich durch Zahlung, Überweisung, Gutschrift oder Verrechnung zufliessen.
 
-Steuerverordnung, StV
+<sup>2</sup> Die Einkünfte werden dem Einkommen der Jahre zugerechnet, in dem die steuerpflichtige Person einen rechtlichen Anspruch darauf erhält. Art. 23 Abs. 1 Ziff. 3 zweiter Satz des Steuergesetzes[^5] bleibt vorbehalten.
 
-3 Bei der Überführung von Geschäftsvermögen ins Privatvermögen ist
-anstelle des Veräusserungspreises der Verkehrswert massgebend.
+###### § 13 Erträge aus unbeweglichem Vermögen; Mietwert von selbstgenutzten Grundstücken
 
-§ 10
+<sup>1</sup> Der Mietwert von selbstgenutzten Grundstücken ist unter Berücksichtigung des Prozentsatzes gemäss dem Anhang zu versteuern.
 
-Beteiligungen im gewillkürten Geschäftsvermögen
+###### § 14 Unterhaltsbeiträge bei Scheidung oder Trennung
 
-1 Als Erwerb im Sinne von Art. 21 Abs. 2 des Steuergesetzes gelten nur
-entgeltliche Eigentumsübertragungen.
-2 Beteiligungen, die aus der Umwandlung eines Personenunternehmens in eine juristische Person hervorgehen, können nicht zum Geschäftsvermögen erklärt werden.
-3 Die Käuferschaft hat die Erklärung einer Beteiligung zum Geschäftsvermögen zusammen mit der ersten Steuererklärung nach dem Beteiligungserwerb der Veranlagungsbehörde abzugeben.
-4 Bei Zukäufen gleicher Beteiligungsrechte können nur die zusätzlich erworbenen Beteiligungsrechte zum Geschäftsvermögen erklärt werden,
-sofern diese für sich allein mindestens 20 Prozent des Aktien-, Grundoder Stammkapitals einer Kapitalgesellschaft oder Genossenschaft verkörpern oder die bisherige Beteiligung bereits zum Geschäftsvermögen
-gehört.
-5 Sinkt die Beteiligungsquote an einer zum Geschäftsvermögen erklärten Beteiligung durch einen Teilverkauf unter 20 Prozent, kann die verbleibende Beteiligung als Geschäftsvermögen beibehalten werden.
+<sup>1</sup> Als Unterhaltsbeiträge gemäss Art. 26 Ziff. 6 des Steuergesetzes[^6] gelten ausschliesslich periodische Beiträge.
 
-§ 11
+###### § 15 Steuerfreie Einkünfte
 
-…34
+<sup>1</sup> Hilflosenentschädigungen der AHV, IV und der SUVA sowie Integritätsentschädigungen sind steuerfreie Einkünfte. Macht die steuerpflichtige Person jedoch Krankheits- oder Invaliditätskosten geltend, sind von diesen die Hilflosenentschädigungen in Abzug zu bringen. \*
 
-§ 12
+<sup>2</sup> … \*
 
-Erträge aus beweglichem Vermögen
+###### § 16 Berufskosten bei unselbstständiger Erwerbstätigkeit 1. Fahrkosten
 
-1 Als Einkünfte aus beweglichem Vermögen gelten alle Vermögenserträge, die der steuerpflichtigen Person namentlich durch Zahlung, Überweisung, Gutschrift oder Verrechnung zufliessen.
-2 Die Einkünfte werden dem Einkommen der Jahre zugerechnet, in dem
-die steuerpflichtige Person einen rechtlichen Anspruch darauf erhält. Art.
-23 Abs. 1 Ziff. 3 zweiter Satz des Steuergesetzes bleibt vorbehalten.
+<sup>1</sup> Für die Hin- und Rückfahrt zwischen der Wohn- und Arbeitsstätte über Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzuges für auswärtige Verpflegung im Sinne des Anhanges beschränkt.
 
-§ 13
+<sup>2</sup> Die für die Berufskosten gemäss Art. 29 Abs. 1 Ziff. 1 des Steuergesetzes[^7] geltenden Pauschalansätze richten sich nach dem Anhang. Mit der Pauschale sind sämtliche variablen und festen Kosten, einschliesslich der Parkgebühren, abgegolten.
 
-Erträge aus unbeweglichem Vermögen; Mietwert von
-selbstgenutzten Grundstücken
+###### § 17 2. Mehrkosten für auswärtige Verpflegung
 
-Der Mietwert von selbstgenutzten Grundstücken ist unter Berücksichtigung des Prozentsatzes gemäss dem Anhang zu versteuern.
+<sup>1</sup> Für Verpflegungsmehrkosten ausserhalb der Wohnstätte werden Pauschalansätze abgezogen:
 
-4
+- 1. wenn die steuerpflichtige Person wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder wegen kurzer Essenspause eine Hauptmahlzeit nicht zu Hause einnehmen kann;
+- 2. bei durchgehender Schicht- oder Nachtarbeit.
 
-Steuerverordnung, StV
+<sup>2</sup> Wird die Verpflegung durch die Arbeitgeberin oder den Arbeitgeber verbilligt (Kantinenverpflegung, Beiträge in bar, Abgabe von Mahlzeitengutscheinen usw.), ist nur der halbe Abzug der Ansätze gemäss Abs. 1 zulässig; geht die Verbilligung durch die Arbeitgeberin oder den Arbeitgeber derart weit, dass offensichtlich keine Mehrkosten gegenüber der Verpflegung zu Hause entstehen, ist kein Abzug zulässig.
 
-§ 14
+<sup>3</sup> Der Schichtarbeit ist die gestaffelte oder unregelmässige Arbeitszeit gleichgestellt, wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu Hause eingenommen werden können.
 
-521.11
+<sup>4</sup> Die Pauschalansätze richten sich nach dem Anhang.
 
-Unterhaltsbeiträge bei Scheidung oder Trennung
+###### § 18 3. Mehrkosten für Unterkunft bei Wochenaufenthalt
 
-Als Unterhaltsbeiträge gemäss Art. 26 Ziff. 6 des Steuergesetzes gelten
-ausschliesslich periodische Beiträge.
-§ 15
+<sup>1</sup> Steuerpflichtige Personen mit auswärtigem Arbeitsort, denen die alltägliche Rückkehr an den steuerrechtlichen Wohnsitz nicht möglich ist oder nicht zugemutet werden kann, können für die notwendigen Mehrkosten für die Unterkunft den Pauschalaufwand gemäss dem Anhang abziehen.
 
-Steuerfreie Einkünfte
+<sup>2</sup> Kann die steuerpflichtige Person höhere tatsächliche Kosten nachweisen, kann sie diese abziehen. Als Unterkunft abzugsberechtigt sind nur die Aufwendungen für ein Zimmer.
 
-1 Hilflosenentschädigungen der AHV, IV und der SUVA sowie Integritätsentschädigungen sind steuerfreie Einkünfte. Macht die steuerpflichtige Person jedoch Krankheits- oder Invaliditätskosten geltend, sind von
-diesen die Hilflosenentschädigungen in Abzug zu bringen.13
-2
+###### § 19 4. übrige Berufskosten
 
-...29
+<sup>1</sup> Der Pauschalabzug für die übrigen notwendigen Berufskosten richtet sich nach dem Anhang.
 
-§ 16
+<sup>2</sup> … \*
 
-Berufskosten bei unselbstständiger Erwerbstätigkeit
-1. Fahrkosten
+<sup>3</sup> Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der Schweiz tätigen leitenden Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung, ExpaV)[^8] ist sinngemäss anwendbar.
 
-1 Für die Hin- und Rückfahrt zwischen der Wohn- und Arbeitsstätte über
-Mittag ist der Fahrkostenabzug auf die Höhe des vollen Abzuges für auswärtige Verpflegung im Sinne des Anhanges beschränkt.
-2 Die für die Berufskosten gemäss Art. 29 Abs. 1 Ziff. 1 des Steuergesetzes geltenden Pauschalansätze richten sich nach dem Anhang. Mit
-der Pauschale sind sämtliche variablen und festen Kosten, einschliesslich der Parkgebühren, abgegolten.
+###### § 20 5. nebenberufliche Behördentätigkeit
 
-§ 17
+<sup>1</sup> Den Aufwendungen für eine nebenberufliche Behördentätigkeit wird ausschliesslich mit einem Pauschalabzug Rechnung getragen. Die Pauschale richtet sich nach dem Anhang.
 
-2. Mehrkosten für auswärtige Verpflegung
+<sup>2</sup> Als Behördentätigkeit gelten sämtliche Tätigkeiten im Sinne der Behördengesetzgebung[^9] sowie der Korporationsgesetzgebung[^10]. \*
 
-1 Für Verpflegungsmehrkosten ausserhalb der Wohnstätte werden Pauschalansätze abgezogen:
-1. wenn die steuerpflichtige Person wegen grosser Entfernung zwischen Wohn- und Arbeitsstätte oder wegen kurzer Essenspause
-eine Hauptmahlzeit nicht zu Hause einnehmen kann;
-2. bei durchgehender Schicht- oder Nachtarbeit.
-2 Wird die Verpflegung durch die Arbeitgeberin oder den Arbeitgeber verbilligt (Kantinenverpflegung, Beiträge in bar, Abgabe von Mahlzeitengutscheinen usw.), ist nur der halbe Abzug der Ansätze gemäss Abs. 1 zulässig; geht die Verbilligung durch die Arbeitgeberin oder den Arbeitgeber derart weit, dass offensichtlich keine Mehrkosten gegenüber der Verpflegung
-zu Hause entstehen, ist kein Abzug zulässig.
-3 Der Schichtarbeit ist die gestaffelte oder unregelmässige Arbeitszeit
-gleichgestellt, wenn beide Hauptmahlzeiten nicht zur üblichen Zeit zu
-Hause eingenommen werden können.
+###### § 20a \* …
 
-Stand: 15. Januar 2020
+###### § 21 6. unselbständige Nebenerwerbstätigkeit
 
-5
+<sup>1</sup> Den Aufwendungen für eine unselbständige Nebenerwerbstätigkeit wird mit einem Pauschalabzug Rechnung getragen. Die Pauschale richtet sich nach dem Anhang. \*
 
-521.11
-4
+<sup>2</sup> … \*
 
-Steuerverordnung, StV
+###### § 22 7. Begrenzung der Abzüge
 
-Die Pauschalansätze richten sich nach dem Anhang.
+<sup>1</sup> Die Abzüge für Berufsauslagen im Sinne von Art. 29 des Steuergesetzes[^11] dürfen höchstens den Betrag der steuerbaren Einkünfte aus unselbstständiger Erwerbstätigkeit erreichen.
 
-§ 18
+###### § 23 Abzüge bei selbstständiger Erwerbstätigkeit 1. Abschreibungen
 
-3. Mehrkosten für Unterkunft bei Wochenaufenthalt
+<sup>1</sup> Für Wertverminderungen von Geschäftsaktiven sind Abschreibungen zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen werden.
 
-1 Steuerpflichtige Personen mit auswärtigem Arbeitsort, denen die alltägliche Rückkehr an den steuerrechtlichen Wohnsitz nicht möglich ist
-oder nicht zugemutet werden kann, können für die notwendigen Mehrkosten für die Unterkunft den Pauschalaufwand gemäss dem Anhang abziehen.
-2 Kann die steuerpflichtige Person höhere tatsächliche Kosten nachweisen, kann sie diese abziehen. Als Unterkunft abzugsberechtigt sind nur
-die Aufwendungen für ein Zimmer.
+<sup>2</sup> Die Höhe der Abschreibungen richtet sich in der Regel nach den jeweils geltenden Richtlinien der Eidgenössischen Steuerverwaltung.
 
-§ 19
+<sup>3</sup> Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen erhöhen, soweit sie den Geschäftsertrag vermehrt oder zum Ausgleich von Verlusten dient, die gemäss Art. 33 des Steuergesetzes[^12] verrechenbar sind. Vorbehalten bleiben die handelsrechtlichen Vorschriften des Obligationenrechts[^13].
 
-4. übrige Berufskosten
+<sup>4</sup> Abschreibungen auf dem Weg der Einmalerledigung werden unter der Voraussetzung zugelassen, dass die Steuervorteile, die der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Einkommen ausgeglichen werden. Die Zuschlagssätze richten sich nach dem Anhang.
 
-1 Der Pauschalabzug für die übrigen notwendigen Berufskosten richtet
-sich nach dem Anhang.
-2
+<sup>5</sup> Für laufend zu ersetzende, bewegliche Wirtschaftsgüter, wie Mobiliar, Maschinen, Apparate, EDV und Fahrzeuge, werden im Jahr der Anschaffung oder Herstellung Sofortabschreibungen zugelassen. Nicht als solche gelten alle Anschaffungen mit einem Normalabschreibungssatz von weniger als 25 Prozent vom Restwert. Ausgeschlossen sind Sofortabschreibungen auf Immobilien. \*
 
-...15
+###### § 24 2. Wertberichtigungen
 
-3 Die Verordnung über den Abzug besonderer Berufskosten bei der direkten Bundessteuer von vorübergehend in der Schweiz tätigen leitenden
-Angestellten, Spezialisten und Spezialistinnen (Expatriates-Verordnung,
-ExpaV)4 ist sinngemäss anwendbar.
+<sup>1</sup> Für vorübergehende Wertveränderungen des Geschäftsvermögens sind Wertberichtigungen zulässig.
 
-§ 20
+<sup>2</sup> Wertberichtigungen sind Korrekturposten auf Aktiven für bereits eingetretene Entwertungen oder in unmittelbarer Zukunft zu erwartende Einbussen des Geschäftsvermögens. In begründeten Fällen sind auch Korrekturposten zu Passiven möglich.
 
-5. nebenberufliche Behördentätigkeit
+<sup>3</sup> Zu den Wertberichtigungen auf Aktiven des Geschäftsvermögens gehören insbesondere das Delkredere, die Wertberichtigungen auf Liegenschaften, Beteiligungen und Vorräten sowie die verbuchten, nicht realisierten Kursverluste auf Wertpapieren und Fremdwährungen per Bilanzstichtag.
 
-1 Den Aufwendungen für eine nebenberufliche Behördentätigkeit wird
-ausschliesslich mit einem Pauschalabzug Rechnung getragen. Die Pauschale richtet sich nach dem Anhang.
-2 Als Behördentätigkeit gelten sämtliche Tätigkeiten im Sinne der Behördengesetzgebung5 sowie der Korporationsgesetzgebung14.15
+###### § 25 3. Rückstellungen
 
-§ 20a
+<sup>1</sup> Rückstellungen zum Ausgleich drohender Geschäftsverluste sind zulässig:
 
-5a. berufsorientierte Aus- und Weiterbildung33
+- 1. für Verpflichtungen, die durch Ereignisse in den für die Einkommensbesteuerung massgeblichen Geschäftsjahren begründet sind, deren Rechtsbestand oder Höhe jedoch noch unbestimmt ist;
+- 2. für unmittelbar drohende Verlustrisiken, die in den massgeblichen Geschäftsjahren begründet werden.
 
-1 Die von der Arbeitgeberin beziehungsweise vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich
-Umschulungskosten, stellen unabhängig von deren Höhe keine anderen
-geldwerten Vorteile im Sinne von Art. 20 Abs. 1 des Steuergesetzes dar.
-2 Von den Einkünften werden die Kosten der berufsorientierten Aus- und
-Weiterbildung, einschliesslich Umschulungskosten, bis zum Gesamtbetrag von Fr. 12 000.- abgezogen, sofern ein erster Abschluss auf der Sekundarstufe II vorliegt oder das 20. Lebensjahr vollendet ist und es sich
+<sup>2</sup> Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag zugerechnet, soweit sie nicht mehr begründet sind.
 
-6
+###### § 26 \* 4. Rückstellungen für Forschungs- und Entwicklungsprojekte
 
-Steuerverordnung, StV
+<sup>1</sup> Als Mindestanforderung für den Nachweis von Forschungs- und Entwicklungsaufträgen an Dritte sowie von eigenen Forschungs- und Entwicklungsprojekten ist den Steuerbehörden ein schriftliches Forschungs- beziehungsweise Entwicklungskonzept mit Projektbeschrieb, Zeit- und Kostenrahmen einzureichen.
 
-521.11
+<sup>2</sup> Rückstellungen für Forschungs- und Entwicklungsaufträge an Dritte beziehungsweise für eigene Forschungs- und Entwicklungsprojekte sind nur zulässig, soweit diese in wesentlichem Umfang auch in der Schweiz durchgeführt werden.
 
-nicht um die Ausbildungskosten bis zum ersten Abschluss auf der Sekundarstufe II handelt.
-§ 21
+###### § 27 5. Ersatzbeschaffungen
 
-6. unselbständige Nebenerwerbstätigkeit
+<sup>1</sup> Die Übertragung stiller Reserven auf ein Ersatzobjekt, dessen Erwerb bereits im vorangegangenen Geschäftsjahr erfolgte, ist zulässig.
 
-1 Den Aufwendungen für eine unselbständige Nebenerwerbstätigkeit
-wird mit einem Pauschalabzug Rechnung getragen. Die Pauschale richtet sich nach dem Anhang.19
-2
+###### § 27a \* …
 
-...19
+###### § 28 \* Wertschriftenverwaltungskosten
 
-§ 22
+<sup>1</sup> Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen und Bankguthaben aller Art) sowie für das Erstellen des Steuerverzeichnisses durch Dritte kann für sämtliche abzugsfähigen Kosten anstelle der tatsächlichen Kosten eine Pauschale gemäss Anhang abgezogen werden.
 
-7. Begrenzung der Abzüge
+<sup>2</sup> Werden höhere Abzüge geltend gemacht, sind grundsätzlich sowohl die tatsächlich bezahlten Kosten für die Vermögensverwaltung als auch deren Abzugsfähigkeit nachzuweisen. Kann die Aufteilung in abzugsfähige und nicht abzugsfähige Kosten nicht nachgewiesen werden, kann die Pauschale in Abzug gebracht werden, sofern die tatsächlich bezahlten Kosten mindestens den Pauschalbetrag erreichen und betragsmässig nachgewiesen werden.
 
-Die Abzüge für Berufsauslagen im Sinne von Art. 29 des Steuergesetzes
-dürfen höchstens den Betrag der steuerbaren Einkünfte aus unselbstständiger Erwerbstätigkeit erreichen.
-§ 23
+<sup>3</sup> … \*
 
-Abzüge bei selbstständiger Erwerbstätigkeit
-1. Abschreibungen
+###### § 29 Unterhaltskosten für Liegenschaften im Privatvermögen 1. tatsächliche Kosten
 
-1 Für Wertverminderungen von Geschäftsaktiven sind Abschreibungen
-zulässig, soweit sie buchmässig oder in besonderen Abschreibungstabellen ausgewiesen werden.
-2 Die Höhe der Abschreibungen richtet sich in der Regel nach den jeweils geltenden Richtlinien der Eidgenössischen Steuerverwaltung.
-3 Die Höherbewertung von Aktiven kann den Ausgangswert für die Abschreibungen erhöhen, soweit sie den Geschäftsertrag vermehrt oder
-zum Ausgleich von Verlusten dient, die gemäss Art. 33 des Steuergesetzes verrechenbar sind. Vorbehalten bleiben die handelsrechtlichen Vorschriften des Obligationenrechts6.
-4 Abschreibungen auf dem Weg der Einmalerledigung werden unter der
-Voraussetzung zugelassen, dass die Steuervorteile, die der steuerpflichtigen Person aus der zeitlichen Vorverschiebung der Abschreibungen erwachsen, durch einen gleichwertigen Zuschlag zum steuerbaren Einkommen ausgeglichen werden. Die Zuschlagssätze richten sich nach dem
-Anhang.
-5 Für laufend zu ersetzende, bewegliche Wirtschaftsgüter, wie Mobiliar,
-Maschinen, Apparate, EDV und Fahrzeuge, werden im Jahr der Anschaffung oder Herstellung Sofortabschreibungen zugelassen. Nicht als solche
-gelten alle Anschaffungen mit einem Normalabschreibungssatz von weniger als 25 Prozent vom Restwert. Ausgeschlossen sind Sofortabschreibungen auf Immobilien.16
+<sup>1</sup> Als Unterhaltskosten gelten:
 
-Stand: 15. Januar 2020
+- 1. die Auslagen für die Instandhaltung, Instandstellung und Ersatzbeschaffung sowie die Einlagen in den Reparatur- und Erneuerungsfonds von Stockwerkeigentümergemeinschaften, sofern diese Mittel nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden und sie der steuerpflichtigen Person unwiderruflich entzogen sind;
+- 2. bei Vermietung oder Verpachtung jene Betriebskosten, die nicht auf die Mieterin oder den Mieter beziehungsweise auf die Pächterin oder den Pächter überwälzt werden.
 
-7
+<sup>2</sup> Zu den abziehbaren Versicherungsprämien gehören die Prämien für die Sach- und Haftpflichtversicherung von Liegenschaften.
 
-521.11
-§ 24
+<sup>3</sup> Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen der steuerpflichtigen Person, soweit sie nicht eine Entschädigung für eigene Arbeit darstellen oder als wertvermehrende Aufwendungen im Sinne von Art. 148 des Steuergesetzes[^14] geltend gemacht wurden.
 
-Steuerverordnung, StV
+###### § 30 2. Energiespar- und Umweltschutzmassnahmen
 
-2. Wertberichtigungen
+<sup>1</sup> Als Investitionen, die dem Energiesparen und dem Umweltschutz dienen, gelten Aufwendungen für Massnahmen, welche zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen. Diese Massnahmen beziehen sich auf den Ersatz von veralteten und die erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden.
 
-1 Für vorübergehende Wertveränderungen des Geschäftsvermögens
-sind Wertberichtigungen zulässig.
-2 Wertberichtigungen sind Korrekturposten auf Aktiven für bereits eingetretene Entwertungen oder in unmittelbarer Zukunft zu erwartende Einbussen des Geschäftsvermögens. In begründeten Fällen sind auch Korrekturposten zu Passiven möglich.
-3 Zu den Wertberichtigungen auf Aktiven des Geschäftsvermögens gehören insbesondere das Delkredere, die Wertberichtigungen auf Liegenschaften, Beteiligungen und Vorräten sowie die verbuchten, nicht realisierten Kursverluste auf Wertpapieren und Fremdwährungen per Bilanzstichtag.
+<sup>2</sup> Als erneuerbare Energien im Sinne von Abs. 1 gelten insbesondere:
 
-§ 25
+- 1. Sonnenenergie;
+- 2. Geothermie;
+- 3. mit oder ohne Wärmepumpen nutzbare Umgebungswärme;
+- 4. Windenergie;
+- 5. Biomasse inklusive Holz oder Biogas.
 
-3. Rückstellungen
+<sup>3</sup> Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche Gemeinwesen subventioniert, kann der Abzug nur auf dem Teil geltend gemacht werden, der von der steuerpflichtigen Person selbst zu tragen ist.
 
-1 Rückstellungen zum Ausgleich drohender Geschäftsverluste sind zulässig:
-1. für Verpflichtungen, die durch Ereignisse in den für die Einkommensbesteuerung massgeblichen Geschäftsjahren begründet sind, deren
-Rechtsbestand oder Höhe jedoch noch unbestimmt ist;
-2. für unmittelbar drohende Verlustrisiken, die in den massgeblichen
-Geschäftsjahren begründet werden.
-2 Bisherige Rückstellungen werden dem steuerbaren Geschäftsertrag
-zugerechnet, soweit sie nicht mehr begründet sind.
+<sup>4</sup> … \*
 
-§ 26
+###### § 31 3. Ausschluss
 
-4. Rückstellungen für Forschungs- und Entwicklungsprojekte25
+<sup>1</sup> Nicht als Kosten für den Unterhalt von Liegenschaften gelten insbesondere:
 
-1 Als Mindestanforderung für den Nachweis von Forschungs- und Entwicklungsaufträgen an Dritte sowie von eigenen Forschungs- und Entwicklungsprojekten ist den Steuerbehörden ein schriftliches Forschungsbeziehungsweise Entwicklungskonzept mit Projektbeschrieb, Zeit- und
-Kostenrahmen einzureichen.
-2 Rückstellungen für Forschungs- und Entwicklungsaufträge an Dritte
-beziehungsweise für eigene Forschungs- und Entwicklungsprojekte sind
-nur zulässig, soweit diese in wesentlichem Umfang auch in der Schweiz
-durchgeführt werden.
+- 1. wertvermehrende Aufwendungen für Neueinrichtungen, Aus- oder Umbauten sowie die Verbesserung von Liegenschaften;
+- 2. einmalige Beiträge von Grundeigentümerinnen und Grundeigentümern an Strassen, Trottoirs, Werkleitungen, Gemeinschaftsantennen, Abwasserreinigungsanlagen und Kanalisationen;
+- 3. Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
+- 4. die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
+- 5. bei Eigengebrauch die privaten Aufwendungen wie Heizungskosten, Warmwasseraufbereitung, Energieverbrauch, Wasserzins, Kehrichtabfuhr- und Abwasserbeseitigungsgebühren, Abonnementkosten für Gemeinschaftsantennen, Gartenpflege, übrige Pflege und Reinigung.
 
-§ 27
+###### § 32 4. Pauschalabzug
 
-8
+<sup>1</sup> Anstelle der tatsächlichen Kosten gemäss § 29 kann die steuerpflichtige Person für jede Steuerperiode und für jede Liegenschaft zwischen dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
 
-5. Ersatzbeschaffungen
+<sup>2</sup> Für die Altersbestimmung des Gebäudes im Sinne von Art. 34 Abs. 4 des Steuergesetzes[^15] ist der letzte Tag der Steuerperiode sowie das erste Bezugsdatum des Gebäudes massgebend; es werden nur volle Jahre berechnet.
 
-Steuerverordnung, StV
+###### § 33 \* …
 
-521.11
+###### § 34 Schuldzinsen
 
-Die Übertragung stiller Reserven auf ein Ersatzobjekt, dessen Erwerb bereits im vorangegangenen Geschäftsjahr erfolgte, ist zulässig.
-§ 27a
+<sup>1</sup> Bei der Festsetzung des steuerbaren Einkommens entspricht der höchstens zulässige Schuldzinsenabzug den steuerbaren Erträgen aus Privatvermögen gemäss Art. 23 und 24 des Steuergesetzes[^16] zuzüglich eines Grundbetrages von Fr. 50'000.–. Dieser Grundbetrag gilt sowohl für verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe leben, als auch für die übrigen steuerpflichtigen Personen.
 
-6. berufsorientierte Aus- und Weiterbildung33
+<sup>2</sup> Die Erträge aus beweglichem und unbeweglichem Vermögen gemäss Art. 23 und 24 des Steuergesetzes im Sinne von Abs. 1 bemessen sich im Umfang der gesamten steuerbaren Einkünfte vor Abzug der darauf entfallenden Gewinnungskosten und Schuldzinsen. Der Nachweis des Bruttoertrages obliegt der steuerpflichtigen Person. In zeitlicher Hinsicht wird dabei für sämtliche Vermögenserträge auf deren Fälligkeit abgestellt.
 
-Abziehbar sind die Kosten der berufsorientierten Aus- und Weiterbildung,
-einschliesslich Umschulungskosten, des eigenen Personals.
-§ 28
+<sup>3</sup> Die Beschränkung des Abzuges privater Schuldzinsen gilt bei teilweiser Steuerpflicht sowohl bei der Festsetzung des steuerbaren wie des satzbestimmenden Einkommens. Dabei fallen für die Festsetzung des satzbestimmenden Einkommens auch die Erträge aus Grundstücken ausserhalb des Kantons in die Berechnung des höchstens zulässigen Schuldzinsenabzuges. Für die Steuerausscheidung werden die so ermittelten höchstens zulässigen Schuldzinsen proportional nach der Belegenheit der Aktiven verteilt.
 
-Wertschriftenverwaltungskosten16
+###### § 35 \* Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
 
-1 Für die Verwahrung und Verwaltung von Wertschriften (ohne Darlehen
-und Bankguthaben aller Art) sowie für das Erstellen des Steuerverzeichnisses durch Dritte kann für sämtliche abzugsfähigen Kosten anstelle der
-tatsächlichen Kosten eine Pauschale gemäss Anhang abgezogen werden.
-2 Werden höhere Abzüge geltend gemacht, sind grundsätzlich sowohl
-die tatsächlich bezahlten Kosten für die Vermögensverwaltung als auch
-deren Abzugsfähigkeit nachzuweisen. Kann die Aufteilung in abzugsfähige und nicht abzugsfähige Kosten nicht nachgewiesen werden, kann
-die Pauschale in Abzug gebracht werden, sofern die tatsächlich bezahlten Kosten mindestens den Pauschalbetrag erreichen und betragsmässig nachgewiesen werden.
-3
+<sup>1</sup> Abzugsfähig sind nur diejenigen Kosten, die von der steuerpflichtigen Person selbst getragen werden. Als solche gelten diejenigen Kosten, die der steuerpflichtigen Person nach Abzug aller Leistungen insbesondere öffentlicher, beruflicher oder privater Versicherungen und Institutionen zur Zahlung verbleiben.
 
-…28
+<sup>2</sup> Die von der steuerpflichtigen Person für sich oder für eine von ihr unterhaltene Person geltend gemachten krankheits-, unfall- und behinderungsbedingten Kosten sind durch ärztliche Bescheinigungen, Rechnungen oder andere Belege nachzuweisen.
 
-§ 29
+<sup>3</sup> Anstelle des Abzuges der effektiven Mehrkosten kann bei einer ärztlich angeordneten, lebensnotwendigen Diät eine Pauschale geltend gemacht werden. Der Pauschalabzug richtet sich nach dem Anhang.
 
-Unterhaltskosten für Liegenschaften im Privatvermögen
-1. tatsächliche Kosten
+<sup>4</sup> Personen mit Behinderungen können anstelle des Abzuges der effektiven selbst getragenen Kosten einen jährlichen Pauschalabzug geltend machen. Der Pauschalabzug richtet sich nach dem Anhang.
 
-Als Unterhaltskosten gelten:
-die Auslagen für die Instandhaltung, Instandstellung und Ersatzbeschaffung sowie die Einlagen in den Reparatur- und Erneuerungsfonds von Stockwerkeigentümergemeinschaften, sofern diese Mittel
-nur zur Bestreitung von Unterhaltskosten für die Gemeinschaftsanlagen verwendet werden und sie der steuerpflichtigen Person unwiderruflich entzogen sind;
-2. bei Vermietung oder Verpachtung jene Betriebskosten, die nicht auf
-die Mieterin oder den Mieter beziehungsweise auf die Pächterin oder
-den Pächter überwälzt werden.
-1
+###### § 36 Sozialabzüge
 
-1.
+<sup>1</sup> Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
 
-2 Zu den abziehbaren Versicherungsprämien gehören die Prämien für
-die Sach- und Haftpflichtversicherung von Liegenschaften.
+###### § 37 Reduzierter Steuersatz für ausgeschüttete Gewinne
 
-Stand: 15. Januar 2020
+<sup>1</sup> Bei der Berechnung des prozentualen Umfanges der Beteiligung gemäss Art. 40 Abs. 3 ist der Zeitpunkt der Fälligkeit der Ausschüttung massgebend.
 
-9
+<sup>2</sup> Wird bei einem Verkauf von Beteiligungsrechten der Bezug des Beteiligungsertrages vorbehalten, wird in Bezug auf den prozentualen Umfang der Beteiligung auf die Verhältnisse im Zeitpunkt des Verkaufs der Beteiligungsrechte abgestellt.
 
-521.11
+<sup>3</sup> … \*
 
-Steuerverordnung, StV
+## 1.3 Vermögenssteuer
 
-3 Als Verwaltungskosten abziehbar sind auch die notwendigen tatsächlichen Auslagen der steuerpflichtigen Person, soweit sie nicht eine Entschädigung für eigene Arbeit darstellen oder als wertvermehrende Aufwendungen im Sinne von Art. 148 des Steuergesetzes geltend gemacht
-wurden.
+###### § 38 Steuerfreies Vermögen
 
-§ 30
+<sup>1</sup> Zum Hausrat gehören jene Gegenstände, die zur üblichen Einrichtung einer Wohnung gehören und tatsächlich Wohnzwecken dienen, insbesondere Möbel, Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr, Bücher sowie Geräte der Unterhaltungselektronik.
 
-2. Energiespar- und Umweltschutzmassnahmen
+<sup>2</sup> Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des Alltags, namentlich Kleider, Schmuck, Sportgeräte, Photo- und Filmapparate.
 
-1 Als Investitionen, die dem Energiesparen und dem Umweltschutz dienen, gelten Aufwendungen für Massnahmen, welche zur rationellen Energieverwendung oder zur Nutzung erneuerbarer Energien beitragen.
-Diese Massnahmen beziehen sich auf den Ersatz von veralteten und die
-erstmalige Anbringung von neuen Bauteilen oder Installationen in bestehenden Gebäuden.
-2
+<sup>3</sup> Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen zählen namentlich Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das gemeinhin Übliche deutlich übersteigt, oder die geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu werden.
 
-1.
-2.
-3.
-4.
-5.
+###### § 39 Steuerwerte 1. Viehbestand
 
-Als erneuerbare Energien im Sinne von Abs. 1 gelten insbesondere:
-Sonnenenergie;
-Geothermie;
-mit oder ohne Wärmepumpen nutzbare Umgebungswärme;
-Windenergie;
-Biomasse inklusive Holz oder Biogas.
+<sup>1</sup> Die Steuerwerte des Viehbestandes richten sich nach den Ansätzen im Anhang.
 
-3 Werden die in Abs. 1 und 2 erwähnten Massnahmen durch öffentliche
-Gemeinwesen subventioniert, kann der Abzug nur auf dem Teil geltend
-gemacht werden, der von der steuerpflichtigen Person selbst zu tragen
-ist.
-4
+###### § 40 2. kotierte Wertpapiere
 
-…27
+<sup>1</sup> Der Steuerwert von kotierten Wertpapieren, insbesondere Aktien, Obligationen, Anteilscheine richtet sich nach der Kursliste der Eidgenössischen Steuerverwaltung für das entsprechende Steuerjahr.
 
-§ 31
+<sup>2</sup> Soweit der Kursliste keine Angaben entnommen werden können, gilt der letztbekannte Geldkurs der entsprechenden Steuerperiode als Steuerwert.
 
-3. Ausschluss
+###### § 41 \* 3. nicht kotierte Wertpapiere
 
-Nicht als Kosten für den Unterhalt von Liegenschaften gelten insbesondere:
-1. wertvermehrende Aufwendungen für Neueinrichtungen, Aus- oder
-Umbauten sowie die Verbesserung von Liegenschaften;
-2. einmalige Beiträge von Grundeigentümerinnen und Grundeigentümern an Strassen, Trottoirs, Werkleitungen, Gemeinschaftsantennen, Abwasserreinigungsanlagen und Kanalisationen;
-3. Quartierplan-, Gestaltungsplan-, Arealüberbauungsplan-, Vermessungs-, Güterzusammenlegungs- und Meliorationskosten;
-4. die mit dem Erwerb und der Veräusserung von Liegenschaften verbundenen Kosten wie Handänderungssteuern, Grundbuchgebühren, Vermittlerprovisionen und Grundstückgewinnsteuern;
+<sup>1</sup> Der Steuerwert von nicht kotierten Wertpapieren richtet sich nach der Wegleitung für die Bewertung nicht kotierter Wertpapiere der Eidgenössischen Steuerverwaltung. Die Umstände des Einzelfalles sind dabei im Sinne der Wegleitung angemessen zu berücksichtigen.
 
-10
+<sup>2</sup> Wenn die bewertende Behörde über die Verhältnisse einer Gesellschaft aufgrund der ihr zur Verfügung stehenden Unterlagen nicht genügend orientiert ist, kann sie die Bewertung mit der Geschäftsleitung, einem Mitglied des Verwaltungsrates oder einer beauftragten Person besprechen. Die Bewertung kann dem Veranlagungsentscheid beigefügt werden.
 
-Steuerverordnung, StV
+<sup>3</sup> Die Steuerwerte der Alptitel werden durch den Regierungsrat festgelegt. \*
 
-5.
+###### § 42 Güterschatzung 1. Schätzungsobjekte
 
-§ 32
+<sup>1</sup> Von Amtes wegen werden geschätzt:
 
-521.11
+- 1. Liegenschaften;
+- 2. Miteigentumsanteile an Grundstücken;
+- 3. in das Grundbuch aufgenommene selbstständige und dauernde Rechte;
+- 4. Bergwerke;
+- 5. nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstück geschätzt werden können.
 
-bei Eigengebrauch die privaten Aufwendungen wie Heizungskosten,
-Warmwasseraufbereitung, Energieverbrauch, Wasserzins, Kehrichtabfuhr- und Abwasserbeseitigungsgebühren, Abonnementkosten für Gemeinschaftsantennen, Gartenpflege, übrige Pflege und
-Reinigung.
-4. Pauschalabzug
+<sup>2</sup> Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so können die Grundstücke für die Schatzung vereinigt werden, wenn keine getrennte Bewertung möglich ist.
 
-1 Anstelle der tatsächlichen Kosten gemäss § 29 kann die steuerpflichtige Person für jede Steuerperiode und für jede Liegenschaft zwischen
-dem Abzug der tatsächlichen Kosten und dem Pauschalabzug wählen.
-2 Für die Altersbestimmung des Gebäudes im Sinne von Art. 34 Abs. 4
-des Steuergesetzes ist der letzte Tag der Steuerperiode sowie das erste
-Bezugsdatum des Gebäudes massgebend; es werden nur volle Jahre
-berechnet.
+<sup>3</sup> Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der Bewertung zu berücksichtigen, soweit sie für den Wert eines Grundstückes von Bedeutung sind.
 
-§ 33
+<sup>4</sup> Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann auf die Schatzung von Grundstücken verzichtet werden.
 
-...24
+<sup>5</sup> Soweit Miteigentumsanteile im Grundbuch festgehalten sind, sind diese für Schatzungen verbindlich.
 
-§ 34
+###### § 43 2. Bewertungsgrundsätze a) nichtlandwirtschaftliche Grundstücke
 
-Schuldzinsen
+<sup>1</sup> Die Bewertung der nichtlandwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln des Schweizerischen Schätzerhandbuches der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten, der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen Verbandes der Immobilien-Treuhänder in der jeweils aktuellen Auflage. \*
 
-1 Bei der Festsetzung des steuerbaren Einkommens entspricht der
-höchstens zulässige Schuldzinsenabzug den steuerbaren Erträgen aus
-Privatvermögen gemäss Art. 23 und 24 des Steuergesetzes zuzüglich eines Grundbetrages von Fr. 50 000.-. Dieser Grundbetrag gilt sowohl für
-verheiratete Personen, die in rechtlich und tatsächlich ungetrennter Ehe
-leben, als auch für die übrigen steuerpflichtigen Personen.
-2 Die Erträge aus beweglichem und unbeweglichem Vermögen gemäss
-Art. 23 und 24 des Steuergesetzes im Sinne von Abs. 1 bemessen sich
-im Umfang der gesamten steuerbaren Einkünfte vor Abzug der darauf
-entfallenden Gewinnungskosten und Schuldzinsen. Der Nachweis des
-Bruttoertrages obliegt der steuerpflichtigen Person. In zeitlicher Hinsicht
-wird dabei für sämtliche Vermögenserträge auf deren Fälligkeit abgestellt.
-3 Die Beschränkung des Abzuges privater Schuldzinsen gilt bei teilweiser Steuerpflicht sowohl bei der Festsetzung des steuerbaren wie des
-satzbestimmenden Einkommens. Dabei fallen für die Festsetzung des
-satzbestimmenden Einkommens auch die Erträge aus Grundstücken
-ausserhalb des Kantons in die Berechnung des höchstens zulässigen
-Schuldzinsenabzuges. Für die Steuerausscheidung werden die so ermittelten höchstens zulässigen Schuldzinsen proportional nach der Belegenheit der Aktiven verteilt.
+<sup>2</sup> Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren angewendet werden.
 
-Stand: 15. Januar 2020
+###### § 44 b) landwirtschaftliche Grundstücke
 
-11
+<sup>1</sup> Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden Fassung der Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes[^17]. \*
 
-521.11
-§ 35
+<sup>2</sup> Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind anteilsmässig gemäss Art. 50 und 51 des Steuergesetzes[^18] nach der Nutzungsart zu bewerten.
 
-Steuerverordnung, StV
+<sup>3</sup> … \*
 
-Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten18
+<sup>4</sup> Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die eine Fläche von weniger als 2'500 m² aufweisen, können insbesondere dann zum Ertragswert besteuert werden, wenn:
 
-1 Abzugsfähig sind nur diejenigen Kosten, die von der steuerpflichtigen
-Person selbst getragen werden. Als solche gelten diejenigen Kosten, die
-der steuerpflichtigen Person nach Abzug aller Leistungen insbesondere
-öffentlicher, beruflicher oder privater Versicherungen und Institutionen
-zur Zahlung verbleiben.
-2 Die von der steuerpflichtigen Person für sich oder für eine von ihr unterhaltene Person geltend gemachten krankheits-, unfall- und behinderungsbedingten Kosten sind durch ärztliche Bescheinigungen, Rechnungen oder andere Belege nachzuweisen.
-3 Anstelle des Abzuges der effektiven Mehrkosten kann bei einer ärztlich
-angeordneten, lebensnotwendigen Diät eine Pauschale geltend gemacht
-werden. Der Pauschalabzug richtet sich nach dem Anhang.
-4 Personen mit Behinderungen können anstelle des Abzuges der effektiven selbst getragenen Kosten einen jährlichen Pauschalabzug geltend
-machen. Der Pauschalabzug richtet sich nach dem Anhang.
+- 1. eine Überbauung wegen grundstückspezifischer Besonderheiten nicht möglich ist;
+- 2. sie mit angrenzenden Grundstücken der gleichen Eigentümerin oder des gleichen Eigentümers zusammen eine bewirtschaftete Fläche von mehr als 2'500 m² erreichen und nicht über der landwirtschaftlichen Belastungsgrenze belastet sind.
 
-§ 36
+###### § 45 Reduzierter Steuersatz für Beteiligungen
 
-Sozialabzüge
+<sup>1</sup> Für die Beurteilung der Voraussetzungen gemäss Art. 54 Abs. 2 des Steuergesetzes[^19] wird auf die Verhältnisse am Vermögensstichtag gemäss Art. 63 Abs. 1 des Steuergesetzes abgestellt.
 
-Als Kinder gelten die leiblichen Kinder sowie die Adoptiv-, Stief- und Pflegekinder.
-§ 37
+<sup>2</sup> … \*
 
-Reduzierter Steuersatz für ausgeschüttete Gewinne
+## 1.4 Zeitliche Bemessung
 
-Bei der Berechnung des prozentualen Umfanges der Beteiligung gemäss Art. 40 Abs. 3 ist der Zeitpunkt der Fälligkeit der Ausschüttung massgebend.
-1
+###### § 46 Bemessung des Einkommens
 
-2 Wird bei einem Verkauf von Beteiligungsrechten der Bezug des Beteiligungsertrages vorbehalten, wird in Bezug auf den prozentualen Umfang
-der Beteiligung auf die Verhältnisse im Zeitpunkt des Verkaufs der Beteiligungsrechte abgestellt.
-3
+<sup>1</sup> Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten Einkommen zusammengezählt. Art. 41 und 42 des Steuergesetzes[^20] bleiben vorbehalten.
 
-...32
+###### § 47 Bemessung des Einkommens bei selbstständiger Erwerbstätigkeit 1. Ermittlung des Einkommens
 
-C.
-§ 38
+<sup>1</sup> Das Einkommen aus selbstständiger Erwerbstätigkeit bemisst sich nach dem Ergebnis der in der Steuerperiode abgeschlossenen Geschäftsjahre. Das gilt auch bei Aufnahme oder Aufgabe der Erwerbstätigkeit oder bei neuer Festlegung des Zeitpunktes für den Geschäftsabschluss, wenn das daraus resultierende Geschäftsjahr mehr oder weniger als 12 Monate umfasst.
 
-12
+<sup>2</sup> Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
 
-Vermögenssteuer
-Steuerfreies Vermögen
+<sup>3</sup> Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf 12 Monate umgerechnet werden.
 
-Steuerverordnung, StV
+<sup>4</sup> Die ordentlichen Gewinne eines Geschäftsjahres, das 12 oder mehr Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger Steuerpflicht nicht umgerechnet.
 
-521.11
+<sup>5</sup> Ausserordentliche Faktoren, insbesondere Kapitalgewinne und buchmässig realisierte Wertvermehrungen, werden für die Satzbestimmung nicht umgerechnet.
 
-1 Zum Hausrat gehören jene Gegenstände, die zur üblichen Einrichtung
-einer Wohnung gehören und tatsächlich Wohnzwecken dienen, insbesondere Möbel, Teppiche, Bilder, Küchen- und Gartengeräte, Geschirr,
-Bücher sowie Geräte der Unterhaltungselektronik.
-2 Als persönliche Gebrauchsgegenstände gelten die Gebrauchsgegenstände des Alltags, namentlich Kleider, Schmuck, Sportgeräte, Photound Filmapparate.
-3 Nicht zum Hausrat oder zu den persönlichen Gebrauchsgegenständen
-zählen namentlich Motorfahrzeuge, Boote, Reitpferde und Kunstsammlungen sowie Vermögensgegenstände und Sammlungen, deren Wert das
-gemeinhin Übliche deutlich übersteigt, oder die geeignet sind, zum Anknüpfungspunkt erheblicher Wertzuwachsgewinne zu werden.
+###### § 48 2. Geschäftsabschluss
 
-§ 39
+<sup>1</sup> In jeder Steuerperiode ist ein Geschäftsabschluss zu erstellen. Auf die Erstellung eines Abschlusses kann in dem Jahr verzichtet werden, in welchem die selbstständige Erwerbstätigkeit aufgenommen wird.
 
-Steuerwerte
-1. Viehbestand
+# 2 Gewinn- und Kapitalsteuern
 
-Die Steuerwerte des Viehbestandes richten sich nach den Ansätzen im
-Anhang.
-§ 40
+###### § 49 Internationale Steuerausscheidung
 
-2. kotierte Wertpapiere
+<sup>1</sup> Im internationalen Verhältnis kann die Steuerausscheidung objektmässig vorgenommen werden, wenn dadurch auf Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine objektmässige Ausscheidung vorgenommen wird.
 
-1 Der Steuerwert von kotierten Wertpapieren, insbesondere Aktien, Obligationen, Anteilscheine richtet sich nach der Kursliste der Eidgenössischen Steuerverwaltung für das entsprechende Steuerjahr.
-2 Soweit der Kursliste keine Angaben entnommen werden können, gilt
-der letztbekannte Geldkurs der entsprechenden Steuerperiode als Steuerwert.
+###### § 50 \* Sitzwechsel innerhalb des Kantons
 
-§ 41
+<sup>1</sup> Beim Wechsel des steuerrechtlichen Sitzes innerhalb des Kantons bleibt die Steuerpflicht für die laufende Steuerperiode in der bisherigen Steuergemeinde unverändert.
 
-3. nicht kotierte Wertpapiere16
+<sup>2</sup> Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse die Regeln für interkantonale Sachverhalte.
 
-1 Der Steuerwert von nicht kotierten Wertpapieren richtet sich nach der
-Wegleitung für die Bewertung nicht kotierter Wertpapiere der Eidgenössischen Steuerverwaltung. Die Umstände des Einzelfalles sind dabei im
-Sinne der Wegleitung angemessen zu berücksichtigen.
-2 Wenn die bewertende Behörde über die Verhältnisse einer Gesellschaft aufgrund der ihr zur Verfügung stehenden Unterlagen nicht genügend orientiert ist, kann sie die Bewertung mit der Geschäftsleitung, einem Mitglied des Verwaltungsrates oder einer beauftragten Person besprechen. Die Bewertung kann dem Veranlagungsentscheid beigefügt
-werden.
+###### § 51 Steuerbefreiung
 
-Stand: 15. Januar 2020
+<sup>1</sup> Juristischen Personen, deren Gewinn und Kapital nur zum Teil ausschliesslich und unwiderruflich öffentlichen oder gemeinnützigen Zwecken dienen, kann die Steuerbefreiung anteilsmässig gewährt werden, wenn:
 
-13
+- 1. die ausschliesslich öffentlichen Zwecken gewidmeten Gewinn- und Kapitalanteile gesondert ausgewiesen werden;
+- 2. die gesondert ausgewiesenen Gewinn- und Kapitalanteile für die Erfüllung von Zwecken gemäss Art. 74 Abs. 2 des Steuergesetzes[^21] dienen.
 
-521.11
+<sup>2</sup> Fallen die Voraussetzungen für die Gewährung der Steuerbefreiung dahin, hat die juristische Person von sich aus der Veranlagungsbehörde Mitteilung zu machen. Im Unterlassungsfall finden die Vorschriften über die Nach- und Strafsteuer Anwendung.
 
-Steuerverordnung, StV
+###### § 52 Steuererleichterungen
 
-3 Die Steuerwerte der Alptitel werden durch den Regierungsrat festgelegt.17
+<sup>1</sup> Steuererleichterungen können nur Unternehmen gewährt werden, die der ordentlichen Besteuerung unterliegen. Im Übrigen findet § 6 sinngemäss Anwendung.
 
-§ 42
+###### § 53 \* Geschäftsmässig begründeter Aufwand
 
-Güterschatzung
-1. Schätzungsobjekte
+<sup>1</sup> Auf Rückstellungen für Forschungs- und Entwicklungsprojekte findet § 26 sinngemäss Anwendung.
 
-Von Amtes wegen werden geschätzt:
-Liegenschaften;
-Miteigentumsanteile an Grundstücken;
-in das Grundbuch aufgenommene selbstständige und dauernde
-Rechte;
-4. Bergwerke;
-5. nutzbar gemachte Wasserkräfte und Naturvorteile, die nicht mit einem Grundstück geschätzt werden können.
-1
+<sup>2</sup> … \*
 
-1.
-2.
-3.
+###### § 53a \* Entlastungsbegrenzung
 
-2 Verfügt eine Eigentümerin oder ein Eigentümer über mehrere Grundstücke, die wirtschaftlich eine Einheit bilden, so können die Grundstücke
-für die Schatzung vereinigt werden, wenn keine getrennte Bewertung
-möglich ist.
-3 Die mit dem Grundstück verbundenen Rechte und Lasten sind bei der
-Bewertung zu berücksichtigen, soweit sie für den Wert eines Grundstückes von Bedeutung sind.
-4 Soweit für Steuerzwecke keine amtliche Schatzung benötigt wird, kann
-auf die Schatzung von Grundstücken verzichtet werden.
-5 Soweit Miteigentumsanteile im Grundbuch festgehalten sind, sind
-diese für Schatzungen verbindlich.
+<sup>1</sup> Allfällige Abzugsüberschüsse gemäss Art. 78b Abs. 1 des Steuergesetzes[^22] sind in folgender Reihenfolge zu kürzen:
 
-§ 43
+- 1. zusätzlicher Abzug für Forschungs- und Entwicklungsaufwand (Art. 78a des Steuergesetzes);
+- 2. Abschreibungen auf aufgedeckten stillen Reserven (Art. 280a Abs. 1 des Steuergesetzes);
+- 3. Ermässigung für Patentboxerträge (Art. 77a des Steuergesetzes).
 
-2. Bewertungsgrundsätze
-a) nichtlandwirtschaftliche Grundstücke
+###### § 54 \* …
 
-1 Die Bewertung der nichtlandwirtschaftlichen Grundstücke erfolgt
-grundsätzlich nach den Regeln des Schweizerischen Schätzerhandbuches der Schweizerischen Vereinigung kantonaler Grundstückbewertungsexperten, der Schweizerischen Schätzungsexperten-Kammer sowie des Schweizerischen Verbandes der Immobilien-Treuhänder in der
-jeweils aktuellen Auflage.25
-2 Soweit die allgemeine Schätzertoleranz von 10 Prozent nicht überschritten wird, dürfen vereinfachte Verfahren angewendet werden.
+###### § 55 Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen
 
-§ 44
+<sup>1</sup> In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und Ersatzbeschaffungen finden die Paragrafen 23–25 und 27 sinngemäss Anwendung.
 
-14
+###### § 56 Verluste
 
-b) landwirtschaftliche Grundstücke
+<sup>1</sup> Als Unterbilanz gilt der Betrag, der zur Deckung des Aktien-, Grund- oder Stammkapitals und der gesetzlichen Reserven fehlt.
 
-Steuerverordnung, StV
+<sup>2</sup> Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts[^23] ist nicht Voraussetzung für die Verrechnung von Verlusten mit Sanierungsleistungen.
 
-521.11
+###### § 57 \* Kapitalgewinne auf Beteiligungen
 
-1 Die Bewertung der landwirtschaftlichen Grundstücke erfolgt grundsätzlich nach den Regeln der jeweils geltenden Fassung der Anleitung
-für die Schätzung des landwirtschaftlichen Ertragswertes8.24
-2 Landwirtschaftliche Grundstücke, die in untergeordneter Weise nichtlandwirtschaftlich genutzt werden, sind anteilsmässig gemäss Art. 50 und
-51 des Steuergesetzes nach der Nutzungsart zu bewerten.
-3
+<sup>1</sup> Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe in einem Geschäftsjahr zusammengerechnet werden.
 
-...28
+###### § 57a \* …
 
-4 Landwirtschaftlich genutzte Grundstücke innerhalb der Bauzone, die
-eine Fläche von weniger als 2 500 m² aufweisen, können insbesondere
-dann zum Ertragswert besteuert werden, wenn:
-1. eine Überbauung wegen grundstückspezifischer Besonderheiten
-nicht möglich ist;
-2. sie mit angrenzenden Grundstücken der gleichen Eigentümerin oder
-des gleichen Eigentümers zusammen eine bewirtschaftete Fläche
-von mehr als 2 500 m² erreichen und nicht über der landwirtschaftlichen Belastungsgrenze belastet sind.
+# 3 Quellensteuern
 
-§ 45
+## 3.1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
 
-Reduzierter Steuersatz für Beteiligungen
+###### § 58 \* Nachträgliche ordentliche Veranlagung
 
-1 Für die Beurteilung der Voraussetzungen gemäss Art. 54 Abs. 2 des
-Steuergesetzes wird auf die Verhältnisse am Vermögensstichtag gemäss
-Art. 63 Abs. 1 des Steuergesetzes abgestellt.
-2
+<sup>1</sup> Für die nachträgliche ordentliche Veranlagung sind Art. 10–13 der Verordnung des EFD über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung, QStV)[^24] sinngemäss anwendbar.
 
-...32
+<sup>2</sup> Der Betrag gemäss Art. 118 Abs. 1 Ziff. 1 des Steuergesetzes[^25] richtet sich nach Art. 9 der Quellensteuerverordnung.
 
-D.
-§ 46
+###### § 59 Steuertarife 1. Arten
 
-ZEITLICHE BEMESSUNG
-Bemessung des Einkommens
+<sup>1</sup> Für den Steuerabzug an der Quelle gelten die Tarifcodes gemäss Art. 1 Abs. 1 der Quellensteuerverordnung[^26] sinngemäss. \*
 
-Für die Satzbestimmung werden bei unterjähriger Steuerpflicht die regelmässig fliessenden Einkünfte auf 12 Monate umgerechnet; die Umrechnung erfolgt nach der Dauer der Steuerpflicht. Nicht regelmässig fliessende Einkünfte werden auch für die Satzbestimmung in ihrem tatsächlichen Umfang herangezogen und mit dem auf 12 Monate umgerechneten
-Einkommen zusammengezählt. Art. 41 und 42 des Steuergesetzes bleiben vorbehalten.
-§ 47
+<sup>2</sup> Die Steuersätze innerhalb der Tarifcodes werden im Anhang festgesetzt. \*
 
-Bemessung des Einkommens bei selbstständiger Erwerbstätigkeit
-1. Ermittlung des Einkommens
+<sup>3</sup> Der Steuersatz von Personen mit dem Tarifcode D beträgt pauschal 10 Prozent, einschliesslich des Anteils an der direkten Bundessteuer. \*
 
-Stand: 15. Januar 2020
+<sup>4</sup> Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung massgebend.
 
-15
+###### § 60 \* 2. berücksichtigte Abzüge
 
-521.11
+<sup>1</sup> Die in den Steuertarifen berücksichtigten Abzüge werden im Anhang festgelegt.
 
-Steuerverordnung, StV
+###### § 61–62 \* …
 
-1 Das Einkommen aus selbstständiger Erwerbstätigkeit bemisst sich
-nach dem Ergebnis der in der Steuerperiode abgeschlossenen Geschäftsjahre. Das gilt auch bei Aufnahme oder Aufgabe der Erwerbstätigkeit oder bei neuer Festlegung des Zeitpunktes für den Geschäftsabschluss, wenn das daraus resultierende Geschäftsjahr mehr oder weniger als 12 Monate umfasst.
-2 Das Ergebnis des Geschäftsabschlusses wird in seinem tatsächlichen
-Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
-3 Bei ganzjähriger Steuerpflicht ist für die Satzbestimmung das Ergebnis
-des Geschäftsabschlusses ohne Umrechnung heranzuziehen. Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die ordentlichen Gewinne für die Satzbestimmung auf 12 Monate umgerechnet; die Umrechnung erfolgt unter Berücksichtigung der Dauer der Steuerpflicht. Übersteigt jedoch die Dauer des unterjährigen Geschäftsjahres
-jene der unterjährigen Steuerpflicht, können die ordentlichen Gewinne für
-die Satzbestimmung nur auf Grund der Dauer des Geschäftsjahres auf
-12 Monate umgerechnet werden.
-4 Die ordentlichen Gewinne eines Geschäftsjahres, das 12 oder mehr
-Monate umfasst, werden für die Satzbestimmung auch bei unterjähriger
-Steuerpflicht nicht umgerechnet.
-5 Ausserordentliche Faktoren, insbesondere Kapitalgewinne und buchmässig realisierte Wertvermehrungen, werden für die Satzbestimmung
-nicht umgerechnet.
+## 3.2 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz sowie juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz \*
 
-§ 48
+###### § 63 Anwendbares Recht
 
-2. Geschäftsabschluss
+<sup>1</sup> Art. 14–19 der Quellensteuerverordnung[^27] sind sinngemäss anwendbar.
 
-In jeder Steuerperiode ist ein Geschäftsabschluss zu erstellen. Auf die
-Erstellung eines Abschlusses kann in dem Jahr verzichtet werden, in welchem die selbstständige Erwerbstätigkeit aufgenommen wird.
+<sup>2</sup> Die Höhe der Bruttoeinkünfte, ab welcher die Quellensteuer erhoben wird, richtet sich nach Art. 20 der Quellensteuerverordnung.
 
-II.
-§ 49
+## 3.3 Gemeinsame Bestimmungen bezüglich der Erhebung der Quellensteuer
 
-GEWINN- UND KAPITALSTEUERN
-Internationale Steuerausscheidung
+###### § 63a Anwendbares Recht
 
-Im internationalen Verhältnis kann die Steuerausscheidung objektmässig
-vorgenommen werden, wenn dadurch auf Dauer eine Über- oder Unterbesteuerung vermieden werden kann, oder wenn für die direkte Bundessteuer eine objektmässige Ausscheidung vorgenommen wird.
+<sup>1</sup> Für die Erhebung der Quellensteuer sind Art. 2–4 und Art. 7 der Quellensteuerverordnung[^28] sinngemäss anwendbar.
 
-16
+###### § 64 Abrechnungsperiode
 
-Steuerverordnung, StV
+<sup>1</sup> Die Abrechnungsperiode beträgt:
 
-521.11
+- 1. 3 Kalendermonate für Arbeitgeberinnen und Arbeitgeber;
+- 2. 6 Kalendermonate für Hypothekarschuldnerinnen oder Hypothekarschuldner;
+- 3. 1 Kalenderjahr für juristische Personen bezüglich der Leistungen, die deren Organen ausgerichtet werden.
 
-Stand: 15. Januar 2020
+<sup>2</sup> In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
 
-17
+<sup>3</sup> Das kantonale Steueramt kann monatliche Abrechnungen anordnen.
 
-521.11
-§ 50
+###### § 65 Bezugsprovision
 
-Steuerverordnung, StV
+<sup>1</sup> Die Bezugsprovision beträgt 1 Prozent. Die Schuldnerin oder der Schuldner der steuerbaren Leistung kann diese bei der Einzahlung der Quellensteuer direkt abziehen. \*
 
-Sitzwechsel innerhalb des Kantons15
+<sup>2</sup> Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. \*
 
-1 Beim Wechsel des steuerrechtlichen Sitzes innerhalb des Kantons
-bleibt die Steuerpflicht für die laufende Steuerperiode in der bisherigen
-Steuergemeinde unverändert.
-2 Im Übrigen gelten bei Änderungen der innerkantonalen Verhältnisse
-die Regeln für interkantonale Sachverhalte.
+###### § 65a \* Meldepflicht der Arbeitgeberinnen und Arbeitgeber
 
-§ 51
+<sup>1</sup> Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von Personen, die gemäss Art. 111 oder 120 des Steuergesetzes[^29] quellensteuerpflichtig sind, dem Kantonalen Steueramt binnen acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
 
-Steuerbefreiung
+<sup>2</sup> Übermittelt die Arbeitgeberin oder der Arbeitgeber die Quellensteuerabrechnung elektronisch, können Neuanstellungen mittels monatlicher Abrechnung gemeldet werden. \*
 
-1 Juristischen Personen, deren Gewinn und Kapital nur zum Teil ausschliesslich und unwiderruflich öffentlichen oder gemeinnützigen Zwecken dienen, kann die Steuerbefreiung anteilsmässig gewährt werden,
-wenn:
-1. die ausschliesslich öffentlichen Zwecken gewidmeten Gewinn- und
-Kapitalanteile gesondert ausgewiesen werden;
-2. die gesondert ausgewiesenen Gewinn- und Kapitalanteile für die Erfüllung von Zwecken gemäss Art. 74 Abs. 2 des Steuergesetzes dienen.
-2 Fallen die Voraussetzungen für die Gewährung der Steuerbefreiung
-dahin, hat die juristische Person von sich aus der Veranlagungsbehörde
-Mitteilung zu machen. Im Unterlassungsfall finden die Vorschriften über
-die Nach- und Strafsteuer Anwendung.
+<sup>3</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin oder dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die Arbeitgeberinnen und Arbeitgeber melden die Änderungen innerhalb der Fristen gemäss Abs. 1 und 2 dem Kantonalen Steueramt. \*
 
-§ 52
+###### § 66–67 \* …
 
-Steuererleichterungen
+## 3.4 Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des Steuergesetzes,[^30] \*
 
-Steuererleichterungen können nur Unternehmen gewährt werden, die der
-ordentlichen Besteuerung unterliegen. Im Übrigen findet § 6 sinnge-mäss
-Anwendung.
-§ 53
+###### § 67a \* Anwendbares Recht
 
-Geschäftsmässig begründeter Aufwand25
+<sup>1</sup> Sofern sich aus Art. 42a des Steuergesetzes[^31] sowie aus Abs. 2 nichts anderes ergibt, gelten die Bestimmungen des Steuergesetzes und der Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren der vereinfachten Abrechnung.
 
-1 Auf Rückstellungen für Forschungs- und Entwicklungsprojekte findet
-§ 26 sinngemäss Anwendung.
-2 Abziehbar sind die Kosten der berufsorientierten Aus- und Weiterbildung, einschliesslich Umschulungskosten, des eigenen Personals.33
+<sup>2</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 22–24 der Quellensteuerverordnung[^32]. \*
 
-§ 53a
+## 4 Verkehrssteuern auf Grundstücken
 
-Entlastungsbegrenzung34
+###### § 68 \* Aufschiebende Wirkung bei der Grundstückgewinnsteuer
 
-Allfällige Abzugsüberschüsse gemäss Art. 78b Abs. 1 des Steuergesetzes2 sind in folgender Reihenfolge zu kürzen:
-1. Abschreibungen auf aufgedeckten stillen Reserven (Art. 280a
-Abs. 1 des Steuergesetzes);
-18
+<sup>1</sup> Bei einem Aufschub der Grundstückgewinnsteuer werden die bisherigen Anlagekosten als Erwerbspreis übernommen.
 
-Steuerverordnung, StV
+<sup>2</sup> Ein Erbvorbezug im Sinne von Art. 142 Ziff. 1 des Steuergesetzes[^33] liegt vor, wenn die veräussernde Person mit Rücksicht auf die erwerbende Person als Erbanwärterin oder Erbanwärter offenkundig ganz oder teilweise auf ein Entgelt verzichtet.
 
-2.
+<sup>3</sup> Ein Eigentumswechsel gilt als Schenkung, wenn der Erwerbspreis unter den Anlagekosten liegt und die übrigen Voraussetzungen für eine Schenkung erfüllt sind.
 
-521.11
+###### § 69 Ersatzbeschaffung
 
-Ermässigung für Patentboxerträge (Art. 77a des Steuergesetzes).
+<sup>1</sup> … \*
 
-§ 54
+<sup>2</sup> Der aufgeschobene Gewinn oder Gewinnanteil wird bei der Veräusserung des Ersatzobjektes von dessen Anlagekosten in Abzug gebracht.
 
-…34
+###### § 70 Steuersätze
 
-§ 55
+<sup>1</sup> Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf dem aufgeschobenen Gewinnanteil nicht unterbrochen.
 
-Abschreibungen, Wertberichtigungen, Rückstellungen
-und Ersatzbeschaffungen
+# 5 Erbschafts- und Schenkungssteuern
 
-In Bezug auf Abschreibungen, Wertberichtigungen, Rückstellungen und
-Ersatzbeschaffungen finden die Paragrafen 23-25 und 27 sinngemäss
-Anwendung.
-§ 56
+###### § 71 Gegenstand der Erbschafts- und Schenkungssteuer
 
-Verluste
+<sup>1</sup> Für die Ermittlung der Erbanteile gilt § 4 sinngemäss.
 
-1 Als Unterbilanz gilt der Betrag, der zur Deckung des Aktien-, Grundoder Stammkapitals und der gesetzlichen Reserven fehlt.
-2 Ein qualifizierter Fehlbetrag im Sinne von Art. 670 des Obligationenrechts6 ist nicht Voraussetzung für die Verrechnung von Verlusten mit
-Sanierungsleistungen.
+<sup>2</sup> Bei teilweise entgeltlicher erbrechtlicher Zuwendung oder gemischter Schenkung erfolgt die Besteuerung lediglich auf dem unentgeltlich zugewendeten Anteil.
 
-§ 57
+###### § 72–72a \* …
 
-Kapitalgewinne auf Beteiligungen25
+# 6 Verfahrensrecht
 
-Für die Ermittlung der Quote von 10 Prozent können mehrere Verkäufe
-in einem Geschäftsjahr zusammengerechnet werden.
-§ 57a
+## 6.1 Organisation und Zuständigkeiten
 
-…34
+###### § 73 Vertretung vor den richterlichen Behörden
 
-III.
+<sup>1</sup> Die Vertretung des Kantons und der Gemeinden vor den richterlichen Behörden obliegt in sämtlichen Steuerangelegenheiten dem kantonalen Steueramt.
 
-QUELLENSTEUERN
+###### § 74 Unmittelbare fachliche Aufsicht
 
-A.
+<sup>1</sup> Im Rahmen der unmittelbaren fachlichen Aufsicht über die Veranlagungsinstanzen kann das kantonale Steueramt Veranlagungsrichtlinien erlassen und verbindliche Anordnungen für den Einzelfall treffen.
 
-Natürliche Personen mit steuerrechtlichem Wohnsitz oder
-Aufenthalt im Kanton
+<sup>2</sup> Die unmittelbare fachliche Aufsicht wird durch die kantonale Steuerverwalterin oder den kantonalen Steuerverwalter beziehungsweise seine Stellvertreterin oder seinen Stellvertreter wahrgenommen.
 
-§ 58
+###### § 74a \* …
 
-Wechsel zwischen Quellensteuerabzug und ordentlicher Veranlagung
+###### § 75 Verwaltungskosten
 
-1 Bei Erhalt der Niederlassungsbewilligung oder bei Heirat mit einer Person, welche die Niederlassungsbewilligung oder das Schweizer Bürgerrecht besitzt, unterliegen bisher der Quellensteuer unterworfene Arbeitnehmerinnen und Arbeitnehmer ab dem Folgemonat der ordentlichen
-Veranlagung.
+<sup>1</sup> Die Verwaltungskosten für die Steuererhebung werden unter Einbezug der erhobenen Gebühren und Bussen dem Gesamtsteuerertrag des Kantons und der Gemeinden belastet. \*
 
-Stand: 15. Januar 2020
+<sup>2</sup> Die Verwaltungskosten beinhalten:
 
-19
+- 1. \* die Personal- und Sachkosten des kantonalen Steueramtes;
+- 2. den Kostenanteil des Amtes für Informatik;
+- 3. den Kostenanteil des Grundbuchamtes;
+- 4. den Kostenanteil der Finanzverwaltung;
+- 5. eine leistungsbezogene Entschädigung der politischen Gemeinden für die Führung der Gemeindesteuerämter.
 
-521.11
+## 6.2 Allgemeine Verfahrensgrundsätze
 
-Steuerverordnung, StV
+###### § 76 Amtshilfe
 
-2 Bei rechtlicher oder tatsächlicher Trennung oder Scheidung von einem
-Ehegatten, der die Niederlassungsbewilligung oder das Schweizer Bürgerrecht besitzt, unterliegen ausländische Arbeitnehmerinnen oder Arbeitnehmer, welche die Niederlassungsbewilligung nicht besitzen, ab
-dem Folgemonat dem Steuerabzug an der Quelle.
-3 Wenn ein Einkommen im Laufe derselben Steuerperiode zunächst der
-Quellensteuer und dann der ordentlichen Besteuerung oder umgekehrt
-unterliegt, hat der Übergang von der einen zur anderen Besteuerungsart,
-bezüglich dieses Einkommens, dieselben Folgen wie wenn eine steuerpflichtige Person ihren Wohnsitz ins Ausland verlegt oder in der Schweiz
-einen Wohnsitz begründet.
+<sup>1</sup> Die folgenden kantonalen und kommunalen Instanzen haben von Amtes wegen den zuständigen Steuerinstanzen zu melden:
 
-§ 59
+- 1. die Gemeindeverwaltungen: alle Veränderungen im Einwohnerbestand an das Gemeindesteueramt, insbesondere Zu- und Wegzüge, Adressänderungen, Geburten, Heiraten, Scheidungen und Todesfälle;
+- 2. das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
+- 3. das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
+- 4. \* das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das kantonale Steueramt;
+- 5. das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und Kantonsbeiträgen an Landwirtschaftsbetriebe und Einzelpersonen an das kantonale Steueramt;
+- 6. \* das Arbeitsamt: jede erteilte Bewilligung zur Berufsausübung an das Gemeindesteueramt.
 
-Steuertarife
-1. Arten
+###### § 77 Feststellung des Steuerdomizils
 
-1 Für den Steuerabzug an der Quelle gelten die Tarifcodes gemäss Art.
-1 Abs. 1 der Verordnung über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung)30 sinngemäss.29
-2 Die Steuersätze innerhalb der Tarifcodes werden im Anhang festgesetzt.29
-3 Der Steuersatz von Personen mit dem Tarifcode D beträgt pauschal
-10 Prozent, einschliesslich des Anteils an der direkten Bundessteuer.29
-4 Für die Anwendung eines Tarifs sind die Verhältnisse im Zeitpunkt der
-Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren
-Leistung massgebend.
+<sup>1</sup> Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt denjenigen Personen oder Instanzen, die für die allfällige Steuerveranlagung zuständig sind.
 
-§ 60
+## 6.3 Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
 
-2. berücksichtigte Auslagen und Abzüge
+###### § 77a \* Elektronische Steuererklärung 1. Steuerdeklarationslösung
 
-Die in den Steuertarifen berücksichtigten Abzüge für Berufsauslagen und
-Sozialabzüge werden im Anhang festgelegt.
-§ 61
+<sup>1</sup> Für die Einreichung der Steuererklärung und der dazugehörigen Belege in elektronischer Form steht eine webbasierte und eine lokal installierbare Steuerdeklarationslösung zur Verfügung.
 
-Ergänzende ordentliche Veranlagung
+###### § 77b 2. Authentifizierung
 
-Bei der Ermittlung der ergänzenden ordentlichen Veranlagung werden
-sämtliche Abzüge nur gewährt, soweit sie nicht bereits im Quellen-steuertarif berücksichtigt wurden.
-§ 62
+<sup>1</sup> Das Kantonale Steueramt fordert mit einer schriftlichen Mitteilung die steuerpflichtige Person zur Einreichung der Steuererklärung in elektronischer Form auf. Die Mitteilung enthält den persönlichen Zugangscode.
 
-Nachträgliche ordentliche Veranlagung
+<sup>2</sup> Für den Zugang zur webbasierten Steuerdeklarationslösung muss sich die steuerpflichtige Person mit dem persönlichen Zugangscode registrieren und bestätigt damit ihre Identität.
 
-1 Die nachträgliche ordentliche Veranlagung wird durchgeführt, wenn
-die steuerbaren Einkünfte Fr. 120 000.- im Kalenderjahr übersteigen. Bereits bezogene Quellensteuern werden angerechnet.
+<sup>3</sup> Für die Einreichung der Steuererklärung, die mit einer lokal installierten Steuerdeklarationslösung erstellt wurde, bestätigt die steuerpflichtige Person ihre Identität während des Übermittlungsvorgangs mit dem persönlichen Zugangscode.
 
-20
+###### § 77c 3. Übermittlung
 
-Steuerverordnung, StV
+<sup>1</sup> Nach Einreichung der Steuererklärung erhält die steuerpflichtige Person eine Meldung, ob die Übermittlung erfolgreich war, und eine Übermittlungsquittung. Die steuerpflichtige Person hat die Meldung und die Übermittlungsquittung zu kontrollieren.
 
-521.11
+<sup>2</sup> Ist die Übermittlung nicht erfolgreich, ist die Steuererklärung in Papierform einzureichen.
 
-2 Unterliegen beide Ehegatten der Quellenbesteuerung, erfolgt nur dann
-eine nachträgliche ordentliche Veranlagung, wenn ein Ehegatte für sich
-allein die Voraussetzungen gemäss Abs. 1 erfüllt. Erfüllt ein Ehegatte die
-Voraussetzungen gemäss Abs. 1, werden beide Ehegatten nachträglich
-ordentlich veranlagt.
-3 Leistet die Arbeitgeberin oder der Arbeitgeber hinreichende Sicherheit,
-kann auf den vorgängigen Bezug an der Quelle verzichtet werden.
+###### § 77d 4. Korrekturen, Datenaufbewahrung, Entschlüsselung
 
-B.
+<sup>1</sup> Nach Erhalt der Übermittlungsquittung hat die steuerpflichtige Person 72 Stunden Zeit, um ihre Steuererklärung zu korrigieren. Mit jeder Korrektur beginnt eine neue Frist von 72 Stunden. Die Steuererklärung kann höchstens viermal korrigiert werden.
 
-Natürliche und juristische Personen ohne steuerrechtlichen
-Wohnsitz oder Aufenthalt in der Schweiz
+<sup>2</sup> Die von der steuerpflichtigen Person übermittelten Daten werden während der Korrekturfrist verschlüsselt auf einem kantonalen Server aufbewahrt.
 
-§ 63
+<sup>3</sup> Nach Ablauf der Frist werden die Daten entschlüsselt und an das Kantonale Steueramt weitergeleitet.
 
-Pauschalabzug für Gewinnungskosten von Künstlerinnen und Künstlern, Sportlerinnen und Sportlern sowie
-Referentinnen und Referenten
+###### § 77e 5. Fristwahrung
 
-Der Pauschalabzug für Gewinnungskosten beträgt 20 Prozent der Bruttoeinkünfte.
-C.
+<sup>1</sup> Die Steuererklärung gilt in dem Zeitpunkt als eingereicht, in dem die steuerpflichtige Person die Übermittlungsquittung erhält.
 
-Gemeinsame Bestimmungen bezüglich der Erhebung der
-Quellensteuer
+###### § 78 Steuererklärung bei unbeschränkter Steuerpflicht
 
-§ 64
+<sup>1</sup> Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton haben in ihrer Steuererklärung neben den Einkommens- und Vermögensteilen, für die sie im Kanton steuerpflichtig sind, auch die Einkommens- und Vermögensteile anzugeben, die sie in andern Kantonen oder im Ausland erzielt haben beziehungsweise besitzen.
 
-Abrechnungsperiode
+###### § 79 Steuererklärung bei beschränkter Steuerpflicht
 
-Die Abrechnungsperiode beträgt:
-3 Kalendermonate für Arbeitgeberinnen und Arbeitgeber;
-6 Kalendermonate für Hypothekarschuldnerinnen oder Hypothekarschuldner;
-3. 1 Kalenderjahr für juristische Personen bezüglich der Leistungen,
-die deren Organen ausgerichtet werden.
-1
+<sup>1</sup> Steuerpflichtige Personen mit beschränkter Steuerpflicht im Kanton und mit Wohnsitz in der Schweiz haben eine Kopie der Steuererklärung, die sie an ihrem Hauptsteuerdomizil abgeben, einzureichen.
 
-1.
-2.
+<sup>2</sup> Steuerpflichtige Personen mit beschränkter Steuerpflicht im Kanton, aber ohne Wohnsitz in der Schweiz haben in ihrer Steuererklärung sämtliche Einkommens- und Vermögenswerte anzugeben.
 
-2
+<sup>3</sup> Die Veranlagungsinstanzen können für steuerpflichtige Personen gemäss Abs. 2 Ausnahmen gewähren, sofern eine Besteuerung zu den Höchstsätzen erfolgt.
 
-In den übrigen Fällen gilt der Kalendermonat als Abrechnungsperiode.
+###### § 79a \* Prüfungshandlungen
 
-3
+<sup>1</sup> Nach dem Grundsatz der Verhältnismässigkeit und dem Gebot der Verfahrensökonomie kann auf die Abklärung von Sachverhalten mit effektiv oder relativ geringfügiger Tragweite verzichtet werden. Vorbehalten bleiben Prüfungen insbesondere im Rahmen eines gezielten Prüfungsplanes, wie periodische Prüfungen bestimmter Abzüge oder Buchprüfungen, sowie bei Steuerhinterziehung.
 
-Das kantonale Steueramt kann monatliche Abrechnungen anordnen.
+###### § 79b \* Veranlagungsvorschlag und ‑entscheid
 
-§ 65
+<sup>1</sup> Bei Abweichungen von der Steuererklärung erstellt die zuständige Veranlagungsinstanz eine spezifizierte Aufstellung über das steuerbare Einkommen und das steuerbare Vermögen oder über den steuerbaren Gewinn und das steuerbare Kapital. Sie unterbreitet die Aufstellung der steuerpflichtigen Person insbesondere bei wesentlichen Abweichungen als Veranlagungsvorschlag oder eröffnet sie als Veranlagungsentscheid. Dasselbe gilt sinngemäss für das Nachsteuerverfahren.
 
-Bezugsprovision
+###### § 80 Bemessung der Steuerfaktoren
 
-1 Die Bezugsprovision beträgt 3 Prozent. Sie kann von der Schuldnerin
-oder vom Schuldner der steuerbaren Leistung bei der Einzahlung direkt
-abgezogen werden.32
-2 Das Kantonale Steueramt kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin oder der Schuldner der steuerbaren Leistung
-die Verfahrenspflichten verletzt.29
+<sup>1</sup> Für das steuerbare Einkommen beziehungsweise den steuerbaren Reingewinn werden Restbeträge unter Fr. 100.– nicht berücksichtigt.
 
-Stand: 15. Januar 2020
+<sup>2</sup> Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1'000.– nicht berücksichtigt.
 
-21
+###### § 80a \* Meldepflicht der Arbeitgeberinnen und Arbeitgeber
 
-521.11
-§ 65a
+<sup>1</sup> Die Bescheinigungs- und Meldepflichten von Arbeitgeberinnen und Arbeitgebern, die ihren Angestellten Mitarbeiterbeteiligungen einräumen, richten sich sinngemäss nach der Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung)[^34]
 
-Steuerverordnung, StV
+## 6.4 Schatzungsverfahren
 
-Meldepflicht der Arbeitgeberinnen und Arbeitgeber23
+###### § 81 Revisionsschatzung
 
-1 Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von Personen, die gemäss Art. 111 oder 120 des Steuergesetzes quellensteuerpflichtig sind, dem Kantonalen Steueramt binnen acht Tagen ab Stellenantritt auf dem hierfür vorgesehenen Formular zu melden.
-2
+<sup>1</sup> Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt vor, wenn sich der Wert der letzten allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten auch Um- und Erneuerungsbauten, wenn der aufgewendete Betrag 20 Prozent des Neuwertes übersteigt. \*
 
-Diese Meldung kann auch in elektronischer Form erfolgen.
+<sup>2</sup> Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung vorzunehmen, wenn die Summe aller Veränderungen die 20 Prozentmarke erreicht hat.
 
-§ 66
+## 6.5 Bezug \*
 
-Internationale Verhältnisse
-1. Rückerstattung
+###### § 82 \* Verzinsung von Vorauszahlungen
 
-Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer Kapitalleistung aus einer Einrichtung der beruflichen Vorsorge oder aus einer anerkannten Form der gebundenen Selbstvorsorge dem Wohnsitzstaat zu, wird die Steuer der
-steuerpflichtigen Person zinslos zurückerstattet, wenn sie:
-1. binnen dreier Jahre seit deren Fälligkeit ein entsprechendes Gesuch
-einreicht;
-2. nachweist, dass die Kapitalleistung gegenüber der zuständigen
-Steuerbehörde des Wohnsitzstaates deklariert wurde.
-§ 67
+<sup>1</sup> Vorauszahlungen sind entsprechend ihrem Zahlungseingang bis zur Fälligkeit der Steuerforderung zu verzinsen. Die Verzinsung erfolgt frühestens ab 1. Januar der Steuerperiode.
 
-2. Verzicht auf Steuerabzug
+<sup>2</sup> Die provisorische oder definitive Verrechnungssteuergutschrift wird der Veranlagungsperiode gutgeschrieben und ab dem Datum der Gutschrift verzinst.
 
-Weist ein Abkommen des Bundes zur Vermeidung einer Doppelbesteuerung das Besteuerungsrecht an einer Rente aus einer Einrichtung der
-beruflichen Vorsorge oder einer anerkannten Form der gebundenen
-Selbstvorsorge dem Wohnsitzstaat zu, wird kein Steuerabzug an der
-Quelle vorgenommen, sofern die Schuldnerin oder der Schuldner der
-steuerbaren Leistung nachweist, dass sie sich den ausländischen Wohnsitz der steuerpflichtigen Person schriftlich bestätigen liess.
-D.
+###### § 83 \* Verzinsung zu viel bezahlter Beträge
 
-§ 67a
+<sup>1</sup> Bezahlte Beträge, die den definitiven Rechnungsbetrag übersteigen, sind ab Fälligkeit bis zur Rückzahlung zu verzinsen. Die Verzinsung erfolgt frühestens ab Zahlungseingang.
 
-Vereinfachtes Abrechnungsverfahren gemäss Art. 42a des
-Steuergesetzes20
-Anwendbares Recht20
+###### § 84 \* Verzinsung zu wenig bezahlter Beträge
 
-1 Sofern sich aus Art. 42a des Steuergesetzes sowie aus Abs. 2 nichts
-anderes ergibt, gelten die Bestimmungen des Steuergesetzes und der
-Steuerverordnung über die Quellensteuer sinngemäss auch im Verfahren
-der vereinfachten Abrechnung.
+<sup>1</sup> Soweit der definitive Rechnungsbetrag bei Fälligkeit der Steuerforderung oder 30 Tage nach Zustellung der Rechnung in den Fällen von Art. 237 Abs. 2 des Steuergesetzes[^35] nicht bezahlt ist, ist er ab diesem Zeitpunkt bis zum Eingang der ausstehenden Zahlung zu verzinsen. Diese Verzinsung erfolgt längstens bis zur Ausstellung der Schlussrechnung.
 
-22
+###### § 84a \* Verrechnungssteuergutschriften
 
-Steuerverordnung, StV
+<sup>1</sup> Die provisorische oder definitive Verrechnungssteuergutschrift für die laufende Steuerperiode wird grundsätzlich mit der provisorischen Rechnung der folgenden Steuerperiode verrechnet.
 
-521.11
+<sup>2</sup> Die Schlussabrechnung der Verrechnungssteuergutschrift für die laufende Steuerperiode erfolgt mit der Schlussrechnung der folgenden Steuerperiode.
 
-2 Im Übrigen richtet sich das Verfahren sinngemäss nach Art. 17b-d der
-Verordnung über die Quellensteuer bei der direkten Bundessteuer (Quellensteuerverordnung)21.
+###### § 85 \* Zinssätze
 
-IV.
+<sup>1</sup> Die Zinssätze richten sich nach dem Anhang.
 
-VERKEHRSSTEUERN AUF GRUNDSTÜCKEN
+###### § 86 \* Rückerstattung bezahlter Beträge
 
-§ 68
+<sup>1</sup> Die Bezugsbehörde kann Vorauszahlungen, soweit sie die aufgrund der Steuererklärung, der letzten Veranlagung oder des mutmasslich geschuldeten Betrags berechneten Steuerbeträge übersteigen, sowie zu viel bezahlte Beträge ohne Antrag der steuerpflichtigen Person zurückerstatten.
 
-Aufschiebende Wirkung bei der Grundstückgewinnsteuer12
+<sup>2</sup> Vorauszahlungen werden auf Antrag der steuerpflichtigen Person so weit zurückerstattet, als eine Steuerrechnung vorliegt, die tiefer ist als die geleisteten Vorauszahlungen.
 
-1 Bei einem Aufschub der Grundstückgewinnsteuer werden die bisherigen Anlagekosten als Erwerbspreis übernommen.
-2 Ein Erbvorbezug im Sinne von Art. 142 Ziff. 1 des Steuergesetzes liegt
-vor, wenn die veräussernde Person mit Rücksicht auf die erwerbende
-Person als Erbanwärterin oder Erbanwärter offenkundig ganz oder teilweise auf ein Entgelt verzichtet.
-3 Ein Eigentumswechsel gilt als Schenkung, wenn der Erwerbspreis unter den Anlagekosten liegt und die übrigen Voraussetzungen für eine
-Schenkung erfüllt sind.
+<sup>3</sup> Ergibt eine aufgrund des Todes eines Ehegatten erstellte Schlussrechnung einen Saldo zugunsten der Ehegatten, kann die Bezugsbehörde diesen auf das Kontokorrent des überlebenden Ehegatten übertragen.
 
-§ 69
-1
+###### § 86a \* Steuererlass
 
-Ersatzbeschaffung
-32
+<sup>1</sup> Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche Sozialhilfe beziehen und ein Reinvermögen von weniger als Fr. 37'500.– (Alleinstehende) beziehungsweise Fr. 60'000.– (Verheiratete) besitzen, haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das steuerbare Einkommen wird mit Null veranlagt.
 
-...
+## 6.6 Elektronische Steuerakten \*
 
-2 Der aufgeschobene Gewinn oder Gewinnanteil wird bei der Veräusserung des Ersatzobjektes von dessen Anlagekosten in Abzug gebracht.
+###### § 86b Grundsatz
 
-§ 70
+<sup>1</sup> Steuerakten sowie sämtliche von der steuerpflichtigen Person eingereichten Daten und alle aus anderen Quellen stammenden Daten und Informationen können auch elektronisch erfasst, geführt und aufbewahrt werden.
 
-Steuersätze
+<sup>2</sup> Daten und Informationen, die in nicht elektronischer Form eingereicht oder weitergeleitet worden sind, insbesondere Papierakten, können nach der elektronischen Erfassung vernichtet werden.
 
-Bei teilweisem Steueraufschub wird die Eigentumsdauer lediglich auf
-dem aufgeschobenen Gewinnanteil nicht unterbrochen.
-V.
+###### § 86c Erfassung
 
-ERBSCHAFTS- UND SCHENKUNGSSTEUERN
+<sup>1</sup> Die elektronische Erfassung erfolgt zentral durch das Kantonale Steueramt.
 
-§ 71
-1
+###### § 86d Beweiskraft
 
-Gegenstand der Erbschafts- und Schenkungssteuer
+<sup>1</sup> Elektronisch erfasste und aufbewahrte Daten und Informationen haben die gleiche Beweiskraft wie Daten und Informationen, die ohne Hilfsmittel lesbar sind, sofern der Nachweis des Ursprungs und der Integrität erbracht werden kann.
 
-Für die Ermittlung der Erbanteile gilt § 4 sinngemäss.
+<sup>2</sup> Die elektronisch erfassten Daten und Informationen werden bei der Erfassung mit einem Zeitstempel und einer digitalen Signatur oder einer anderweitigen Identifikation oder Konformitätsbestätigung versehen, welche dem Nachweis des Ursprungs und der Integrität dienen.
 
-2 Bei teilweise entgeltlicher erbrechtlicher Zuwendung oder gemischter
-Schenkung erfolgt die Besteuerung lediglich auf dem unentgeltlich zugewendeten Anteil.
+## 6.7 Archivierung von Steuerakten \*
 
-Stand: 15. Januar 2020
+###### § 86e \* Aufbewahrungspflicht
 
-23
+<sup>1</sup> Steuerakten sind mindestens während 15 Jahren nach Ablauf der Steuerperiode aufzubewahren. Davon ausgenommen sind Güterschatzungsakten, welche dauernd aufzubewahren sind.
 
-521.11
-§ 72
+<sup>2</sup> Die Vernichtung von nicht archivwürdigen Steuerakten nach Ablauf der Aufbewahrungsfrist erfolgt gemäss dem Gesetz über die Aktenführung und die Archivierung (Archivierungsgesetz).
 
-Steuerverordnung, StV
+# 7 Steuerstrafrecht
 
-Stiftungen
+###### § 87 Strafzumessung bei Strafverfügungen 1. Grundsätze
 
-1 Grundsätzlich sind Zuwendungen an eine Stiftung beziehungsweise
-die Widmung eines Vermögens für einen besonderen Zweck und zur Errichtung einer Stiftung mit der Erbschafts- beziehungsweise Schenkungssteuer zu erfassen. Sie unterliegen in der Regel als sogenannte übrige
-Fälle einem Steuersatz von 15 Prozent (vgl. Art. 164 Abs. 1 Ziff. 4 des
-Steuergesetzes).
-2 Unter der Voraussetzung, dass die Widmung eines Vermögens beziehungsweise die Zuwendung an eine Stiftung ausschliesslich und unwiderruflich zugunsten einer genau umschriebenen Personengruppe erfolgt, kann bei der Festlegung des Steuersatzes auf das Verhältnis zwischen Destinatärin oder Destinatär und Stifterin oder Stifter abgestellt
-werden. Sind verschiedene Verhältnisse im Sinne von Art. 164 Abs. 1
-Ziff. 1-4 des Steuergesetzes gegeben, erfolgt die Besteuerung zum
-höchstmöglichen Steuersatz.
-3 Bei späteren Anpassungen des Stiftungszweckes, welche eine Änderung des Destinatärkreises zur Folge haben, die bei der Errichtung der
-Stiftung zu einem höheren Steuersatz geführt hätte, wird eine entsprechende Nachsteuer erhoben.
-4 Die Schenkungssteuer beziehungsweise Erbschaftssteuer wird auf
-den Tag des Eigentumsübergangs bemessen.
-5 Die spätere Zuwendung von Stiftungsmitteln an die Destinatärinnen
-und Destinatäre ist steuerfrei.
+<sup>1</sup> Bei der Strafzumessung sind insbesondere zu berücksichtigen:
 
-§ 72a
+- 1. die subjektiven Willensmerkmale: Vorsatz, Fahrlässigkeit;
+- 2. der Taterfolg: Umfang und Dauer der Hinterziehung;
+- 3. die Art und Weise des Vorgehens;
+- 4. die Beweggründe;
+- 5. das Vorleben;
+- 6. die persönlichen Verhältnisse;
+- 7. das Verhalten nach der Tat;
+- 8. die Straflast beziehungsweise Strafempfindlichkeit.
 
-…25
+###### § 88 2. Verletzungen von Verfahrenspflichten
 
-VI.
+<sup>1</sup> Bussen aufgrund von Verletzungen von Verfahrenspflichten sind grundsätzlich wie folgt festzulegen:
 
-VERFAHRENSRECHT
+- 1. erste Verletzung von Verfahrenspflichten: 5 Prozent des mutmasslichen Steuerbetrages;
+- 2. zweite Verletzung von Verfahrenspflichten: 10 Prozent des mutmasslichen Steuerbetrages;
+- 3. dritte Verletzung von Verfahrenspflichten: 20 Prozent des mutmasslichen Steuerbetrages;
+- 4. bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemessen zu erhöhen, bis der Höchstbetrag von Fr. 10'000.– erreicht ist.
 
-A.
+# 8 Übergangs- und Schlussbestimmungen
 
-Organisation und Zuständigkeiten
+###### § 89 Beteiligungen im gewillkürten Geschäftsvermögen
 
-§ 73
+<sup>1</sup> Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser Verordnung erworben wurden, können nicht zum gewillkürten Geschäftsvermögen erklärt werden.
 
-Vertretung vor den richterlichen Behörden
+###### § 90 Bilanzierung von Rauhfuttervorräten
 
-Die Vertretung des Kantons und der Gemeinden vor den richterlichen Behörden obliegt in sämtlichen Steuerangelegenheiten dem kantonalen
-Steueramt.
+<sup>1</sup> Bei der erstmaligen Bilanzierung in der Steuerperiode 2001 von selbstproduzierten Vorräten, die für den Verbrauch auf dem eigenen Betrieb bestimmt sind, sind für die Steuerperiode 2001 Fr. 700.– je rauhfutterverzehrende Grossvieh-Einheit zu bilanzieren.
 
-24
+###### § 91 Zuständigkeit
 
-Steuerverordnung, StV
+<sup>1</sup> Auf laufende Verfahren finden mit dem Inkrafttreten dieser Verordnung die neuen Zuständigkeitsbestimmungen Anwendung.
 
-§ 74
+###### § 92 \* Übergangsbestimmung zur Änderung vom 1. Dezember 2020
 
-521.11
+<sup>1</sup> Die Berechnung von Verzugs-, Rückerstattungs-, Ausgleichs- oder Vergütungszinsen für Steuerperioden bis zum Jahre 2020 richtet sich nach den bisher geltenden Ansätzen.
 
-Unmittelbare fachliche Aufsicht
+###### § 93 Provisorische Steuerrechnung 2001
 
-1 Im Rahmen der unmittelbaren fachlichen Aufsicht über die Veranlagungsinstanzen kann das kantonale Steueramt Veranlagungsrichtlinien
-erlassen und verbindliche Anordnungen für den Einzelfall treffen.
-2 Die unmittelbare fachliche Aufsicht wird durch die kantonale Steuerverwalterin oder den kantonalen Steuerverwalter beziehungsweise seine
-Stellvertreterin oder seinen Stellvertreter wahrgenommen.
+<sup>1</sup> Wird für die provisorische Rechnung der Steuerperiode 2001 ausschliesslich auf die provisorische Veranlagung der Vorperiode abgestellt, so sind die provisorischen Steuerbeträge anhand der Tarife der Steuerperiode 2000 zu ermitteln.
 
-§ 74a
+<sup>2</sup> Für sämtliche provisorischen Rechnungen gelten jedoch die Steuerfüsse der Steuerperiode 2001.
 
-…25
+###### § 93a \* …
 
-§ 75
+###### § 93b \* Übergangsbestimmung zur Änderung vom 29. Oktober 2019
 
-Verwaltungskosten
+<sup>1</sup> Für juristische Personen, denen für die Steuerperiode 2015 eine Ermässigung des Gewinnsteuersatzes für Nettolizenzerträge aus der Nutzung von immateriellen Gütern gewährt wurde und auf die bis 31. Dezember 2019 weiterhin § 57a in der Fassung gemäss Regierungsratsbeschluss vom 16. November 2010 angewendet wurde, und für juristische Personen, auf die bis 31. Dezember 2019 § 57a in der Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2015 angewendet wurde, gilt ab 1. Januar 2020 Art. 77a des Steuergesetzes[^36]. Art. 77a Abs. 3 und 4 des Steuergesetzes gelten auch für die Überführung von Patenten und vergleichbaren Rechten aus der bis 31. Dezember 2019 anwendbaren Lizenz- beziehungsweise Patentbox in die neue Patentbox.
 
-Die Verwaltungskosten für die Steuererhebung werden unter Einbezug
-der erhobenen Gebühren und Bussen dem Gesamtsteuerertrag des Kantons und der Gemeinden belastet.19
-1
+<sup>2</sup> Die Erfassung der gemäss Art. 280a Abs. 1 des Steuergesetzes aufgedeckten stillen Reserven im steuerbaren Eigenkapital entfällt ab dem 1. Januar 2020.
 
-2 Die Verwaltungskosten beinhalten:
-1.27 die Personal- und Sachkosten des kantonalen Steueramtes;
-2. den Kostenanteil des Amtes für Informatik;
-3. den Kostenanteil des Grundbuchamtes;
-4. den Kostenanteil der Finanzverwaltung;
-5. eine leistungsbezogene Entschädigung der politischen Gemeinden
-für die Führung der Gemeindesteuerämter.
+###### § 94 Inkrafttreten
 
-B.
-§ 76
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2001 in Kraft.
 
-Allgemeine Verfahrensgrundsätze
-Amtshilfe
+<sup>2</sup> Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 26. September 1994 über die amtliche Schatzung der nichtlandwirtschaftlichen Grundstücke (Güterschatzungsreglement 1)[^37] und das Reglement vom 4. Dezember 1995 über die amtliche Schatzung der landwirtschaftlichen Grundstücke (Güterschatzungsreglement 2)[^38].
 
-Die folgenden kantonalen und kommunalen Instanzen haben von Amtes
-wegen den zuständigen Steuerinstanzen zu melden:
-1. die Gemeindeverwaltungen: alle Veränderungen im Einwohnerbestand an das Gemeindesteueramt, insbesondere Zu- und Wegzüge,
-Adressänderungen, Geburten, Heiraten, Scheidungen und Todesfälle;
-2. das Grundbuchamt: jede Handänderung an das kantonale Steueramt;
-3. das Handelsregisteramt: jede Eintragung und Löschung im Handelsregister an das kantonale Steueramt;
-4.22 das Amt für Justiz, Abteilung Migration: jede erteilte ausländerrechtliche Bewilligung sowie Mutationen an das kantonale Steueramt;
+# A1 Anhang
 
-Stand: 15. Januar 2020
+## A1.1 Bewertung von Naturalbezügen
 
-25
+###### § A1-1 \* Naturaleinkünfte von Unselbstständigerwerbenden
 
-521.11
+<sup>1</sup> Für Naturalbezüge der Unselbstständigerwerbenden gelten die Ansätze gemäss Merkblatt der Eidgenössischen Steuerverwaltung über die Bewertung von Verpflegung und Unterkunft der Unselbstständigerwerbenden.
 
-Steuerverordnung, StV
+###### § A1-2 \* Naturalbezüge und private Unkostenanteile von Selbstständigerwerbenden
 
-5.
+<sup>1</sup> Für Naturalbezüge und private Unkostenanteile bei Selbstständigerwerbenden gelten die Pauschalansätze gemäss Merkblatt der Eidgenössischen Steuerverwaltung über die Bewertung der Naturalbezüge und der privaten Unkostenanteile von Geschäftsinhaberinnen und Geschäftsinhabern.
 
-das Landwirtschaftsamt: jede Leistung von Bundesbeiträgen und
-Kantonsbeiträgen an Landwirtschaftsbetriebe und Einzelpersonen
-an das kantonale Steueramt;
-6.35 das Arbeitsamt: jede erteilte Bewilligung zur Berufsausübung an das
-Gemeindesteueramt.
-§ 77
+###### § A1-3 \* Naturalbezüge und private Unkostenanteile in der Land- und Forstwirtschaft
 
-Feststellung des Steuerdomizils
+<sup>1</sup> Für Naturalbezüge und private Unkostenanteile bei Geschäftsinhaberinnen und Geschäftsinhabern in der Land- und Forstwirtschaft gelten die Pauschalansätze gemäss Merkblatt der Eidgenössischen Steuerverwaltung über die Bewertung der Naturalbezüge und der privaten Unkostenanteile von Geschäftsinhabern in der Land- und Forstwirtschaft.
 
-Der Erlass von Verfügungen zur Feststellung des Steuerdomizils obliegt
-denjenigen Personen oder Instanzen, die für die allfällige Steuerveranlagung zuständig sind.
-C.
+## A1.2 Mietwert von selbstgenutzten Grundstücken
 
-Veranlagung der Einkommens- und Vermögenssteuern beziehungsweise der Gewinn- und Kapitalsteuern
+###### § A1-4 Mietwert von selbstgenutzten Grundstücken
 
-§ 78
+<sup>1</sup> Der Prozentsatz gemäss Art. 24 Abs. 3 des Steuergesetzes beträgt 100 Prozent.
 
-Steuererklärung bei unbeschränkter Steuerpflicht
+## A1-3 Berufsunkosten
 
-Steuerpflichtige Personen mit unbeschränkter Steuerpflicht im Kanton
-haben in ihrer Steuererklärung neben den Einkommens- und Vermögensteilen, für die sie im Kanton steuerpflichtig sind, auch die Einkommensund Vermögensteile anzugeben, die sie in andern Kantonen oder im Ausland erzielt haben beziehungsweise besitzen.
-§ 79
+###### § A1-5 \* Fahrkosten
 
-Steuererklärung bei beschränkter Steuerpflicht
+<sup>1</sup> Der Maximalbetrag des Abzuges ist auf Fr. 6'000.– begrenzt. Im Übrigen gelten folgende Abzüge für:
 
-1 Steuerpflichtige Personen mit beschränkter Steuerpflicht im Kanton
-und mit Wohnsitz in der Schweiz haben eine Kopie der Steuererklärung,
-die sie an ihrem Hauptsteuerdomizil abgeben, einzureichen.
-2 Steuerpflichtige Personen mit beschränkter Steuerpflicht im Kanton,
-aber ohne Wohnsitz in der Schweiz haben in ihrer Steuererklärung sämtliche Einkommens- und Vermögenswerte anzugeben.
-3 Die Veranlagungsinstanzen können für steuerpflichtige Personen gemäss Abs. 2 Ausnahmen gewähren, sofern eine Besteuerung zu den
-Höchstsätzen erfolgt.
+- 1. Fahrräder, Motorfahrräder und Motorräder mit gelbem Kontrollschild:
+- 2. Motorräder mit weissem Kontrollschild:
+- 3. Autos:
 
-§ 79a
+###### § A1-6 \* Mehrkosten für auswärtige Verpflegung
 
-Prüfungshandlungen16
+<sup>1</sup> Mehrkosten für auswärtige Verpflegung:
 
-Nach dem Grundsatz der Verhältnismässigkeit und dem Gebot der Verfahrensökonomie kann auf die Abklärung von Sachverhalten mit effektiv
-oder relativ geringfügiger Tragweite verzichtet werden. Vorbehalten blei-
+- 1. Bei auswärtiger Verpflegung beziehungsweise Schicht- oder Nachtarbeit:
+  -  voller Abzug je Hauptmahlzeit bzw. Tag: Fr. 15.–, im Jahr Fr. 3'200.–
+  -  halber Abzug je Hauptmahlzeit bzw. Tag: Fr. 7.50, im Jahr Fr. 1'600.–
+- 2. Bei auswärtigem Wochenaufenthalt: (Der gekürzte Abzug ist anzuwenden, wenn für eine der beiden Hauptmahlzeiten nur ein halber Abzug zulässig ist.)
+  -  voller Abzug im Tag: Fr. 30.–, im Jahr Fr. 6'400
+  -  gekürzter Abzug im Tag: Fr. 22.50, im Jahr Fr. 4'800.–
 
-26
+###### § A1-7 Mehrkosten für Unterkunft bei Wochenaufenthalt
 
-Steuerverordnung, StV
+<sup>1</sup> Die Pauschale für die Unterkunft bei auswärtigem Wochenaufenthalt beträgt Fr. 2'500.–.
 
-521.11
+###### § A1-8 Übrige Berufskosten
 
-ben Prüfungen insbesondere im Rahmen eines gezielten Prüfungsplanes, wie periodische Prüfungen bestimmter Abzüge oder Buchprüfungen,
-sowie bei Steuerhinterziehung.
-§ 79b
+<sup>1</sup> Die Pauschale für übrige Berufskosten beträgt 5 Prozent des Nettolohnes, höchstens jedoch Fr. 7'000.– je Jahr.
 
-Veranlagungsvorschlag und –entscheid16
+###### § A1-9 \* Nebenberufliche Behördentätigkeit
 
-Bei Abweichungen von der Steuererklärung erstellt die zuständige Veranlagungsinstanz eine spezifizierte Aufstellung über das steuerbare Einkommen und das steuerbare Vermögen oder über den steuerbaren Gewinn und das steuerbare Kapital. Sie unterbreitet die Aufstellung der steuerpflichtigen Person insbesondere bei wesentlichen Abweichungen als
-Veranlagungsvorschlag oder eröffnet sie als Veranlagungsentscheid.
-Dasselbe gilt sinngemäss für das Nachsteuerverfahren.
-§ 80
+<sup>1</sup> Die Pauschale für nebenberufliche Behördentätigkeit beträgt Fr. 5'000.– je Jahr.
 
-Bemessung der Steuerfaktoren
+###### § A1-10 \* Nebenerwerb
 
-1 Für das steuerbare Einkommen beziehungsweise den steuerbaren
-Reingewinn werden Restbeträge unter Fr. 100.- nicht berücksichtigt.
-2 Für das steuerbare Vermögen beziehungsweise das steuerbare Kapital werden Restbeträge unter Fr. 1 000.- nicht berücksichtigt.
+<sup>1</sup> Die Pauschale für unselbständige Nebenerwerbstätigkeit beträgt 20 Prozent der Nettoeinkünfte, mindestens jedoch Fr. 800.– und höchstens Fr. 2'400.– je Jahr.
 
-§ 80a
+## A1.4 Abschreibungen im Einmalerledigungsverfahren
 
-Meldepflicht der Arbeitgeberinnen und Arbeitgeber29
+###### § A1-11 \* Abschreibungen im Einmalerledigungsverfahren
 
-Die Bescheinigungs- und Meldepflichten von Arbeitgeberinnen und Arbeitgebern, die ihren Angestellten Mitarbeiterbeteiligungen einräumen,
-richten sich sinngemäss nach der Verordnung über die Bescheinigungspflichten bei Mitarbeiterbeteiligungen (Mitarbeiterbeteiligungsverordnung)31
-D.
-§ 81
+<sup>1</sup> Bei Abschreibungen auf dem Weg der Einmalerledigung sind auf dem Betrag der überhöhten Abschreibung (Differenz zwischen vorgenommener und zulässiger Abschreibung) folgende Ausgleichszuschläge aufzurechnen:
 
-Schatzungsverfahren
-Revisionsschatzung
+| normaler Abschreibungssatz | Ausgleichszuschlag |
+|---|---|
+| 1.5–2% | 50% |
+| 3–6% | 45% |
+| 7–8% | 40% |
+| 15% | 30% |
+| 20% | 24% |
+| 25% | 21% |
+| 30% | 18% |
+| 40% | 12% |
+| 45% | 9% |
 
-1 Eine wesentliche Änderung des Landwertes oder des Zeitwertes liegt
-vor, wenn sich der Wert der letzten allgemeinen oder teilweisen Neuschatzung um mehr als 20 Prozent verändert. Als wesentlich gelten auch
-Um- und Erneuerungsbauten, wenn der aufgewendete Betrag 20 Prozent
-des Neuwertes übersteigt.25
-2 Bei mehreren kleineren Veränderungen ist eine Revisionsschatzung
-vorzunehmen, wenn die Summe aller Veränderungen die 20 Prozentmarke erreicht hat.
+## A1.5 Wertschriftenverwaltungskosten
 
-Stand: 15. Januar 2020
+###### § A1-12 \* Wertschriftenverwaltungskosten
 
-27
+<sup>1</sup> Die Pauschale für die Verwahrung und Verwaltung von Wertschriften beträgt 3 Promille des Steuerwertes der durch Dritte verwalteten Wertschriften des Privatvermögens. Sie ist auf höchstens Fr. 9'000.– je Jahr begrenzt.
 
-521.11
-E.
+## A1.6 Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
 
-Steuerverordnung, StV
+###### § A1-13 \* Krankheits- und Unfallkosten sowie behinderungsbedingte Kosten
 
-Bezug und Sicherung der Steuern und Bussen
+<sup>1</sup> Der Pauschalabzug bei einer ärztlich angeordneten, lebensnotwendigen Diät beträgt Fr. 2'500.–.
 
-§ 82
+<sup>2</sup> Der Pauschalabzug für behinderungsbedingte Kosten beträgt für Bezügerinnen und Bezüger einer Hilflosenentschädigung:
 
-Fälligkeit
+- 1. Behinderung leichten Grades:
+- 2. Behinderung mittleren Grades:
+- 3. Behinderung schweren Grades:
 
-1 Grundsätzlich werden sämtliche Steuern mit der Zustellung der Veranlagungsverfügung, spätestens jedoch mit Zustellung der Rechnung fällig.
-2 Für die jährlich wiederkehrenden Steuern gelten zudem folgende allgemeine Fälligkeitstermine:
-1. für natürliche Personen: 1. Juli der betreffenden Steuerperiode für
-die erste Rate und 1. November der betreffenden Steuerperiode für
-die 2. Rate;
-2. für juristische Personen: 1. September der betreffenden Steuerperiode.
+<sup>3</sup> Unabhängig vom Bezug einer Hilflosenentschädigung können einen Pauschalabzug von Fr. 2'500.– geltend machen:
 
-In jedem Falle wird die Steuer fällig:
-am Tag, an dem die steuerpflichtige Person, welche die Schweiz
-dauernd verlassen will, Anstalten zur Ausreise trifft;
-2. mit der Anmeldung zur Löschung einer steuerpflichtigen juristischen
-Person im Handelsregister;
-3. im Zeitpunkt, in dem die ausländische steuerpflichtige Person ihren
-Geschäftsbetrieb oder ihre Beteiligung an einem inländischen Geschäftsbetrieb, ihre inländische Betriebsstätte, ihren inländischen
-Grundbesitz oder ihre durch inländische Grundstücke gesicherte
-Forderung aufgibt;
-4. bei Konkurseröffnung über die steuerpflichtige Person;
-5. beim Tode der steuerpflichtigen Person.
-3
+- 1. Gehörlose;
+- 2. Nierenkranke, die sich einer Dialyse unterziehen müssen.
 
-1.
+## A1.6a Forschungs- und Entwicklungsaufwand \*
 
-4 Die Fälligkeit tritt auch dann ein, wenn die Steuer lediglich provisorisch
-veranlagt ist oder gegen die Veranlagungsverfügung ein Rechtsmittel ergriffen wurde.
-5
+###### § A1-14 \* Forschungs- und Entwicklungsaufwand
 
-Bussen werden mit dem Eintritt der Rechtskraft fällig.
+<sup>1</sup> Der Prozentsatz gemäss Art. 78a Abs. 1 des Steuergesetzes beträgt 0 Prozent.
 
-§ 83
+## A1.7 Besondere Steuerwerte
 
-Zahlungsfrist
+###### § A1-15 Steuerwerte des Viehbestandes
 
-Die Frist für die Bezahlung von Steuern und Bussen beträgt 30 Tage ab
-Fälligkeit.
-§ 84
+<sup>1</sup> Die Steuerwerte des Viehbestandes sind grundsätzlich nach den Richtlinien der Schweizerischen Steuerkonferenz zur Bewertung der Viehhabe festzulegen.
 
-Schlussrechnung
+###### § A1-16 \* Steuerwerte der Alptitel
 
-1 Zusammen mit der definitiven Veranlagung wird der steuerpflichtigen
-Person eine Schlussrechnung zugestellt, aus welcher die bisherigen Zahlungen, die vorgenommenen Verrechnungen sowie die Zinsen ersichtlich
-sind.
+<sup>1</sup> Die Steuerwerte der Alptitel (1 Rind) werden wie folgt festgesetzt:
 
-28
+- 1. Arni:
+- 2. Bannalp:
+- 3. Dürrenboden:
+- 4. Kernalp:
+- 5. Lutersee:
+- 6. Niederbauen:
+- 7. Sinsgäu:
+- 8. Steinalp:
+- 9. Trübsee:
 
-Steuerverordnung, StV
+###### § A1-17 Unbewegliches Vermögen
 
-521.11
+<sup>1</sup> Der Prozentsatz gemäss Art. 49 Abs. 2 des Steuergesetzes beträgt 100 Prozent.
 
-2 Wenn aufgrund von Rechtsmittelverfahren Änderungen an einer definitiven Veranlagung vorgenommen werden, ist eine neue Schlussrechnung zu erstellen.
+## A1.8 Zinssätze
 
-§ 85
+###### § A1-18 \* Zinssätze
 
-Verzinsung
+<sup>1</sup> Der Verzugszinssatz gemäss Art. 236 Abs. 2 des Steuergesetzes beträgt 4 Prozent.
 
-Die Zinssätze gemäss Art. 238 des Steuergesetzes richten sich nach
-dem Anhang.
-§ 86
+<sup>2</sup> Der Zinssatz für Vorauszahlungen gemäss § 82 und zu viel bezahlte Steuern gemäss § 83 beträgt 0.1 Prozent.
 
-Verrechnung
+<sup>3</sup> Der Zinssatz für zu niedrige oder verspätete Zahlungen aller Steuern, Gebühren und Bussen gemäss § 84 beträgt 0.1 Prozent. Der gleiche Zinssatz gilt auch für alle übrigen verzinslichen Beträge, die nicht in vorstehenden Absätzen geregelt sind.
 
-Es können sämtliche Forderungen und Guthaben unabhängig von Steuerperiode und Steuerart miteinander verrechnet werden. Die Gesetzgebung über die Verrechnungssteuer9 bleibt vorbehalten.
-§ 86a
+## A1.9 Quellensteuern
 
-Steuererlass27
+###### § A1-19 \* Abzüge für Berufskosten; Zweitverdienerabzug
 
-Steuerpflichtige Personen, die am Ende der Steuerperiode beziehungsweise am Ende der Steuerpflicht in einem Heim wohnen und Ergänzungsleistungen zur AHV/IV beziehen oder die dauernd wirtschaftliche
-Sozialhilfe beziehen und ein Reinvermögen von weniger als Fr. 37 500.(Alleinstehende) beziehungsweise Fr. 60 000.- (Verheiratete) besitzen,
-haben Anspruch auf vollständigen Erlass der laufenden Steuern. Das
-steuerbare Einkommen wird mit Null veranlagt.
-F.
-§ 86b
+<sup>1</sup> Die Pauschale für die Berufskosten beträgt 5 Prozent des Bruttolohnes, höchstens jedoch Fr. 7'000.– je Jahr, und der Abzug für Fahrkosten und auswärtige Verpflegung Fr. 3'900.–.
 
-Elektronische Steuerakten33
-Grundsatz
+<sup>2</sup> Beim zweitverdienenden Ehegatten wird zusätzlich zu Abs. 1 Fr. 1'100.– in Abzug gebracht.
 
-1 Steuerakten sowie sämtliche von der steuerpflichtigen Person eingereichten Daten und alle aus anderen Quellen stammenden Daten und Informationen können auch elektronisch erfasst, geführt und aufbewahrt
-werden.
-2 Daten und Informationen, die in nicht elektronischer Form eingereicht
-oder weitergeleitet worden sind, insbesondere Papierakten, können nach
-der elektronischen Erfassung vernichtet werden.
+###### § A1-20 \* Abzüge für Versicherungsprämien
 
-§ 86c
+<sup>1</sup> Der Abzug für Versicherungsprämien wird in folgendem Ausmass angerechnet:
 
-Erfassung
+- 1. AHV/IV/EO-Beiträge:
+- 2. Beiträge an die Arbeitslosenkasse:
+  -  bis Fr. 148'200.–:
+  -  ab Fr. 148'201.–:
+- 3. Beiträge an die Nichtberufsunfallversicherung:
+- 4. Berufliche Vorsorge:
+- 5. Prämien für Krankenkassen, Unfall- und Lebensversicherungen:
+  -  Ledige:
+  -  Verheiratete:
 
-Die elektronische Erfassung erfolgt zentral durch das Kantonale Steueramt.
+###### § A1-21 \* Abzüge für Familienlasten
 
-Stand: 15. Januar 2020
+<sup>1</sup> Der Abzug für Familienlasten beträgt Fr. 6'000.– für den Kinderabzug und Fr. 3'000.– für den Eigenbetreuungsabzug.
 
-29
+###### § A1-22 \* Tarifcode G
 
-521.11
-§ 86d
+<sup>1</sup> Die Quellensteuer auf Ersatzeinkünften mit dem Tarifcode G beträgt:
 
-Steuerverordnung, StV
+- 1. bis Fr. 12'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 2. bis Fr. 18'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 3. bis Fr. 24'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 4. bis Fr. 36'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 5. bis Fr. 60'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 6. bis Fr. 90'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 7. bis Fr. 120'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 8. bis Fr. 180'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
+- 9. bis Fr. 819'000.– jährliche Bruttoeinkünfte:
+  -  und für je weitere Fr. 100.– jährliche Bruttoeinkünfte:
 
-Beweiskraft
+###### § A1-23 \* Steuerfuss
 
-1 Elektronisch erfasste und aufbewahrte Daten und Informationen haben die gleiche Beweiskraft wie Daten und Informationen, die ohne Hilfsmittel lesbar sind, sofern der Nachweis des Ursprungs und der Integrität
-erbracht werden kann.
-2 Die elektronisch erfassten Daten und Informationen werden bei der Erfassung mit einem Zeitstempel und einer digitalen Signatur oder einer
-anderweitigen Identifikation oder Konformitätsbestätigung versehen, welche dem Nachweis des Ursprungs und der Integrität dienen.
+<sup>1</sup> Dem Tarif wird für die Kantons- und Gemeindesteuern auf der Basis des gewogenen Mittels 2020 ein Steuerfuss von 4.97 Einheiten zugrunde gelegt.
 
-G.
-§ 86e33
+###### § A1-24 \* Quellensteuertarife
 
-Archivierung von Steuerakten
-Aufbewahrungspflicht
-
-1 Steuerakten sind mindestens während 15 Jahren nach Ablauf der
-Steuerperiode aufzubewahren. Davon ausgenommen sind Güterschatzungsakten, welche dauernd aufzubewahren sind.
-2 Die Vernichtung von nicht archivwürdigen Steuerakten nach Ablauf der
-Aufbewahrungsfrist erfolgt gemäss dem Gesetz über die Aktenführung
-und die Archivierung (Archivierungsgesetz).
-
-VII.
-
-STEUERSTRAFRECHT
-
-§ 87
-
-Strafzumessung bei Strafverfügungen
-1. Grundsätze
-
-Bei der Strafzumessung sind insbesondere zu berücksichtigen:
-1. die subjektiven Willensmerkmale: Vorsatz, Fahrlässigkeit;
-2. der Taterfolg: Umfang und Dauer der Hinterziehung;
-3. die Art und Weise des Vorgehens;
-4. die Beweggründe;
-5. das Vorleben;
-6. die persönlichen Verhältnisse;
-7. das Verhalten nach der Tat;
-8. die Straflast beziehungsweise Strafempfindlichkeit.
-§ 88
-
-2. Verletzungen von Verfahrenspflichten
-
-Bussen aufgrund von Verletzungen von Verfahrenspflichten sind grundsätzlich wie folgt festzulegen:
-
-30
-
-Steuerverordnung, StV
-
-1.
-2.
-3.
-4.
-
-VIII.
-§ 89
-
-521.11
-
-erste Verletzung von Verfahrenspflichten: 5 Prozent des mutmasslichen Steuerbetrages;
-zweite Verletzung von Verfahrenspflichten: 10 Prozent des mutmasslichen Steuerbetrages;
-dritte Verletzung von Verfahrenspflichten: 20 Prozent des mutmasslichen Steuerbetrages;
-bei jeder weiteren Verletzung von Verfahrenspflichten ist das Strafmass angemessen zu erhöhen, bis der Höchstbetrag von Fr. 10
-000.- erreicht ist.
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-Beteiligungen im gewillkürten Geschäftsvermögen
-
-Beteiligungsrechte im Privatvermögen, die vor dem Inkrafttreten dieser
-Verordnung erworben wurden, können nicht zum gewillkürten Geschäftsvermögen erklärt werden.
-§ 90
-
-Bilanzierung von Rauhfuttervorräten
-
-Bei der erstmaligen Bilanzierung in der Steuerperiode 2001 von selbstproduzierten Vorräten, die für den Verbrauch auf dem eigenen Betrieb
-bestimmt sind, sind für die Steuerperiode 2001 Fr. 700.- je rauhfutterverzehrende Grossvieh-Einheit zu bilanzieren.
-§ 91
-
-Zuständigkeit
-
-Auf laufende Verfahren finden mit dem Inkrafttreten dieser Verordnung
-die neuen Zuständigkeitsbestimmungen Anwendung.
-§ 92
-
-Verzinsung
-
-Die Berechnung von Verzugs-, Rückerstattungs- oder Vergütungszinsen
-für Veranlagungsperioden bis zum Jahre 2000 richtet sich nach den bisher geltenden Ansätzen.
-§ 93
-
-Provisorische Steuerrechnung 2001
-
-1 Wird für die provisorische Rechnung der Steuerperiode 2001 ausschliesslich auf die provisorische Veranlagung der Vorperiode abgestellt,
-so sind die provisorischen Steuerbeträge anhand der Tarife der Steuerperiode 2000 zu ermitteln.
-
-Stand: 15. Januar 2020
-
-31
-
-521.11
-
-Steuerverordnung, StV
-
-2 Für sämtliche provisorischen Rechnungen gelten jedoch die Steuerfüsse der Steuerperiode 2001.
-
-§ 93a
-
-…34
-
-§ 93b
-
-Übergangsbestimmung zur Änderung
-vom 29. Oktober 201934
-
-1 Für juristische Personen, denen für die Steuerperiode 2015 eine Ermässigung des Gewinnsteuersatzes für Nettolizenzerträge aus der Nutzung von immateriellen Gütern gewährt wurde und auf die bis 31. Dezember 2019 weiterhin § 57a in der Fassung gemäss Regierungsratsbeschluss vom 16. November 2010 angewendet wurde, und für juristische
-Personen, auf die bis 31. Dezember 2019 § 57a in der Fassung gemäss
-Regierungsratsbeschluss vom 1. Dezember 2015 angewendet wurde,
-gilt ab 1. Januar 2020 Art. 77a des Steuergesetzes2. Art. 77a Abs. 3 und
-4 des Steuergesetzes gelten auch für die Überführung von Patenten und
-vergleichbaren Rechten aus der bis 31. Dezember 2019 anwendbaren
-Lizenz- beziehungsweise Patentbox in die neue Patentbox.
-2 Die Erfassung der gemäss Art. 280a Abs. 1 des Steuergesetzes aufgedeckten stillen Reserven im steuerbaren Eigenkapital entfällt ab dem
-1. Januar 2020.
-
-§ 94
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2001 in Kraft.
-
-2 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Reglement vom 26. September 1994 über die
-amtliche Schatzung der nichtlandwirtschaftlichen Grundstücke (Güterschatzungsreglement 1)10 und das Reglement vom 4. Dezember 1995
-über die amtliche Schatzung der landwirtschaftlichen Grundstücke (Güterschatzungsreglement 2)11.
-
-_____________________
-1
+<sup>1</sup> Die Quellensteuertarife können beim Kantonalen Steueramt oder im Internet[^39] eingesehen werden.
 
 A 2000, 1807
-NG 521.1
-SR 642.123
-4
-SR 642.118.3
-5
-NG 161
-6
-SR 220
-7
-SR 831.20
-8
-Anhang 1 zur Verordnung über das bäuerliche Bodenrecht (VBB), SR 211.412.110
-2
-3
 
-32
+# Änderungstabelle - Nach Beschluss
 
-Steuerverordnung, StV
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.12.2000 | 01.01.2001 | Erlass | Erstfassung | A 2000, 1807 |
+| 21.08.2001 | 21.08.2001 | § 68 | totalrevidiert | A 2001, 1161 |
+| 17.12.2002 | 01.01.2003 | § 15 Abs. 1 | geändert | A 2002, 2027 |
+| 16.12.2003 | 01.01.2004 | § 19 Abs. 2 | aufgehoben | A 2003, 1824 |
+| 16.12.2003 | 01.01.2004 | § 20 Abs. 2 | geändert | A 2003, 1824 |
+| 16.12.2003 | 01.01.2004 | § 50 | totalrevidiert | A 2003, 1824 |
+| 16.12.2003 | 01.01.2004 | § A1-11 | totalrevidiert | A 2003, 1824 |
+| 07.12.2004 | 01.01.2005 | § 23 Abs. 5 | geändert | A 2004, 2101 |
+| 07.12.2004 | 01.01.2005 | § 28 | totalrevidiert | A 2004, 2101 |
+| 07.12.2004 | 01.01.2005 | § 41 | totalrevidiert | A 2004, 2101 |
+| 07.12.2004 | 01.01.2005 | § 79a | eingefügt | A 2004, 2101 |
+| 07.12.2004 | 01.01.2005 | § 79b | eingefügt | A 2004, 2101 |
+| 07.12.2004 | 01.01.2005 | § A1-12 | totalrevidiert | A 2004, 2101 |
+| 15.02.2005 | 23.02.2005 | § 41 Abs. 3 | geändert | A 2005, 309 |
+| 06.12.2005 | 01.01.2006 | § 35 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 01.01.2006 | § A1-1 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 01.01.2006 | § A1-2 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 01.01.2006 | § A1-3 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 01.01.2006 | § A1-13 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 14.12.2005 | § A1-16 | totalrevidiert | A 2005, 1909 |
+| 06.12.2005 | 01.01.2006 | § A1-18 | totalrevidiert | A 2005, 1909 |
+| 31.10.2006 | 01.01.2007 | § 21 Abs. 1 | geändert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § 21 Abs. 2 | aufgehoben | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § 74a | eingefügt | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § 75 Abs. 1 | geändert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-6 | totalrevidiert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-10 | totalrevidiert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-18 | totalrevidiert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-20 | totalrevidiert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-21 | totalrevidiert | A 2006, 1894 |
+| 31.10.2006 | 01.01.2007 | § A1-23 | totalrevidiert | A 2006, 1894 |
+| 17.12.2007 | 01.01.2008 | Titel 3.4 | geändert | A 2008, 7 |
+| 17.12.2007 | 01.01.2008 | § 67a | eingefügt | A 2008, 7 |
+| 17.12.2007 | 01.01.2008 | § 72a | eingefügt | A 2008, 7 |
+| 17.12.2007 | 01.01.2008 | § A1-23 | totalrevidiert | A 2008, 7 |
+| 02.09.2008 | 01.10.2008 | § 76 Abs. 1, 4. | geändert | A 2008, 1835 |
+| 25.11.2008 | 01.01.2009 | § 65a | eingefügt | A 2008, 2379 |
+| 25.11.2008 | 01.01.2009 | § A1-5 | totalrevidiert | A 2008, 2379 |
+| 25.11.2008 | 01.01.2009 | § A1-23 | totalrevidiert | A 2008, 2379 |
+| 22.12.2009 | 01.01.2010 | § 2 Abs. 2 | geändert | A 2010, 8 |
+| 22.12.2009 | 01.01.2010 | § 2 Abs. 3 | geändert | A 2010, 8 |
+| 22.12.2009 | 01.01.2010 | § 33 | aufgehoben | A 2010, 8 |
+| 22.12.2009 | 01.01.2010 | § 44 Abs. 1 | geändert | A 2010, 8 |
+| 16.11.2010 | 01.01.2011 | § 26 | totalrevidiert | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 43 Abs. 1 | geändert | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 53 | totalrevidiert | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 57 | totalrevidiert | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 57a | eingefügt | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 72a | aufgehoben | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 74a | aufgehoben | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § 81 Abs. 1 | geändert | A 2010, 2003 |
+| 16.11.2010 | 01.01.2011 | § A1-19 | totalrevidiert | A 2010, 2003 |
+| 06.12.2011 | 01.01.2012 | § 30 Abs. 4 | aufgehoben | A 2011, 1659 |
+| 06.12.2011 | 01.01.2012 | § 75 Abs. 2, 1. | geändert | A 2011, 1659 |
+| 06.12.2011 | 01.01.2012 | § 86a | eingefügt | A 2011, 1659 |
+| 06.12.2011 | 01.01.2012 | § A1-23 | totalrevidiert | A 2011, 1659 |
+| 06.12.2011 | 01.01.2012 | § A1-24 | totalrevidiert | A 2011, 1659 |
+| 11.12.2012 | 01.01.2013 | § 28 Abs. 3 | aufgehoben | A 2012, 1916 |
+| 11.12.2012 | 01.01.2013 | § 44 Abs. 3 | aufgehoben | A 2012, 1916 |
+| 11.12.2012 | 01.01.2013 | § A1-18 | totalrevidiert | A 2012, 1916 |
+| 17.12.2013 | 01.01.2014 | Erlasstitel | geändert | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 5 | totalrevidiert | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 15 Abs. 2 | aufgehoben | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 59 Abs. 2 | geändert | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 59 Abs. 3 | geändert | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 65 Abs. 2 | geändert | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § 80a | eingefügt | A 2014, 18 |
+| 17.12.2013 | 01.01.2014 | § A1-9 | totalrevidiert | A 2014, 18 |
+| 02.12.2014 | 01.01.2015 | § 37 Abs. 3 | aufgehoben | A 2014, 2230 |
+| 02.12.2014 | 01.01.2015 | § 45 Abs. 2 | aufgehoben | A 2014, 2230 |
+| 02.12.2014 | 01.01.2015 | § 69 Abs. 1 | aufgehoben | A 2014, 2230 |
+| 01.12.2015 | 01.01.2016 | § 20a | eingefügt | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | § 27a | eingefügt | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | Titel 6.6 | eingefügt | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | Titel 6.7 | geändert | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | § 86e | eingefügt | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | § 93a | eingefügt | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | § A1-5 | totalrevidiert | A 2015, 1981 |
+| 01.12.2015 | 01.01.2016 | § A1-18 | totalrevidiert | A 2015, 1981 |
+| 05.12.2017 | 01.01.2018 | § A1-18 | totalrevidiert | A 2017,2140 |
+| 29.10.2019 | 01.01.2020 | § 11 | aufgehoben | A 2019, 1884 |
+| 29.10.2019 | 01.01.2020 | § 54 | aufgehoben | A 2019, 1884 |
+| 29.10.2019 | 01.01.2020 | § 57a | aufgehoben | A 2019, 1884 |
+| 29.10.2019 | 01.01.2020 | § 93a | aufgehoben | A 2019, 1884 |
+| 29.10.2019 | 01.01.2020 | § 93b | eingefügt | A 2019, 1884 |
+| 10.12.2019 | 01.01.2020 | § 76 Abs. 1, 6. | geändert | A 2019, 2233 |
+| 01.12.2020 | 01.01.2021 | § 20a | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 27a | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 53 Abs. 2 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 53a | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 58 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 59 Abs. 1 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 60 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 61 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 62 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | Titel 3.2 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 65 Abs. 1 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 65a Abs. 2 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 65a Abs. 3 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 66 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 67 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 67a Abs. 2 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 72 | aufgehoben | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 77a | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | Titel 6.5 | geändert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 82 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 83 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 84 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 84a | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 85 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 86 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § 92 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | Titel A1.6a | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-14 | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-18 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-20 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-21 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-22 | eingefügt | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-23 | totalrevidiert | A 2020, 2392 |
+| 01.12.2020 | 01.01.2021 | § A1-24 | totalrevidiert | A 2020, 2392 |
 
-521.11
+# Änderungstabelle - Nach Artikel
 
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | A 2000, 1807 |
+| Erlasstitel | 17.12.2013 | 01.01.2014 | geändert | A 2014, 18 |
+| § 2 Abs. 2 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 8 |
+| § 2 Abs. 3 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 8 |
+| § 5 | 17.12.2013 | 01.01.2014 | totalrevidiert | A 2014, 18 |
+| § 11 | 29.10.2019 | 01.01.2020 | aufgehoben | A 2019, 1884 |
+| § 15 Abs. 1 | 17.12.2002 | 01.01.2003 | geändert | A 2002, 2027 |
+| § 15 Abs. 2 | 17.12.2013 | 01.01.2014 | aufgehoben | A 2014, 18 |
+| § 19 Abs. 2 | 16.12.2003 | 01.01.2004 | aufgehoben | A 2003, 1824 |
+| § 20 Abs. 2 | 16.12.2003 | 01.01.2004 | geändert | A 2003, 1824 |
+| § 20a | 01.12.2015 | 01.01.2016 | eingefügt | A 2015, 1981 |
+| § 20a | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 21 Abs. 1 | 31.10.2006 | 01.01.2007 | geändert | A 2006, 1894 |
+| § 21 Abs. 2 | 31.10.2006 | 01.01.2007 | aufgehoben | A 2006, 1894 |
+| § 23 Abs. 5 | 07.12.2004 | 01.01.2005 | geändert | A 2004, 2101 |
+| § 26 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
+| § 27a | 01.12.2015 | 01.01.2016 | eingefügt | A 2015, 1981 |
+| § 27a | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 28 | 07.12.2004 | 01.01.2005 | totalrevidiert | A 2004, 2101 |
+| § 28 Abs. 3 | 11.12.2012 | 01.01.2013 | aufgehoben | A 2012, 1916 |
+| § 30 Abs. 4 | 06.12.2011 | 01.01.2012 | aufgehoben | A 2011, 1659 |
+| § 33 | 22.12.2009 | 01.01.2010 | aufgehoben | A 2010, 8 |
+| § 35 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| § 37 Abs. 3 | 02.12.2014 | 01.01.2015 | aufgehoben | A 2014, 2230 |
+| § 41 | 07.12.2004 | 01.01.2005 | totalrevidiert | A 2004, 2101 |
+| § 41 Abs. 3 | 15.02.2005 | 23.02.2005 | geändert | A 2005, 309 |
+| § 43 Abs. 1 | 16.11.2010 | 01.01.2011 | geändert | A 2010, 2003 |
+| § 44 Abs. 1 | 22.12.2009 | 01.01.2010 | geändert | A 2010, 8 |
+| § 44 Abs. 3 | 11.12.2012 | 01.01.2013 | aufgehoben | A 2012, 1916 |
+| § 45 Abs. 2 | 02.12.2014 | 01.01.2015 | aufgehoben | A 2014, 2230 |
+| § 50 | 16.12.2003 | 01.01.2004 | totalrevidiert | A 2003, 1824 |
+| § 53 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
+| § 53 Abs. 2 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 53a | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § 54 | 29.10.2019 | 01.01.2020 | aufgehoben | A 2019, 1884 |
+| § 57 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
+| § 57a | 16.11.2010 | 01.01.2011 | eingefügt | A 2010, 2003 |
+| § 57a | 29.10.2019 | 01.01.2020 | aufgehoben | A 2019, 1884 |
+| § 58 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 59 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 59 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | A 2014, 18 |
+| § 59 Abs. 3 | 17.12.2013 | 01.01.2014 | geändert | A 2014, 18 |
+| § 60 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 61 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 62 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| Titel 3.2 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 65 Abs. 1 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 65 Abs. 2 | 17.12.2013 | 01.01.2014 | geändert | A 2014, 18 |
+| § 65a | 25.11.2008 | 01.01.2009 | eingefügt | A 2008, 2379 |
+| § 65a Abs. 2 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 65a Abs. 3 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 66 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 67 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| Titel 3.4 | 17.12.2007 | 01.01.2008 | geändert | A 2008, 7 |
+| § 67a | 17.12.2007 | 01.01.2008 | eingefügt | A 2008, 7 |
+| § 67a Abs. 2 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 68 | 21.08.2001 | 21.08.2001 | totalrevidiert | A 2001, 1161 |
+| § 69 Abs. 1 | 02.12.2014 | 01.01.2015 | aufgehoben | A 2014, 2230 |
+| § 72 | 01.12.2020 | 01.01.2021 | aufgehoben | A 2020, 2392 |
+| § 72a | 17.12.2007 | 01.01.2008 | eingefügt | A 2008, 7 |
+| § 72a | 16.11.2010 | 01.01.2011 | aufgehoben | A 2010, 2003 |
+| § 74a | 31.10.2006 | 01.01.2007 | eingefügt | A 2006, 1894 |
+| § 74a | 16.11.2010 | 01.01.2011 | aufgehoben | A 2010, 2003 |
+| § 75 Abs. 1 | 31.10.2006 | 01.01.2007 | geändert | A 2006, 1894 |
+| § 75 Abs. 2, 1. | 06.12.2011 | 01.01.2012 | geändert | A 2011, 1659 |
+| § 76 Abs. 1, 4. | 02.09.2008 | 01.10.2008 | geändert | A 2008, 1835 |
+| § 76 Abs. 1, 6. | 10.12.2019 | 01.01.2020 | geändert | A 2019, 2233 |
+| § 77a | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § 79a | 07.12.2004 | 01.01.2005 | eingefügt | A 2004, 2101 |
+| § 79b | 07.12.2004 | 01.01.2005 | eingefügt | A 2004, 2101 |
+| § 80a | 17.12.2013 | 01.01.2014 | eingefügt | A 2014, 18 |
+| § 81 Abs. 1 | 16.11.2010 | 01.01.2011 | geändert | A 2010, 2003 |
+| Titel 6.5 | 01.12.2020 | 01.01.2021 | geändert | A 2020, 2392 |
+| § 82 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 83 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 84 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 84a | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § 85 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 86 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 86a | 06.12.2011 | 01.01.2012 | eingefügt | A 2011, 1659 |
+| Titel 6.6 | 01.12.2015 | 01.01.2016 | eingefügt | A 2015, 1981 |
+| Titel 6.7 | 01.12.2015 | 01.01.2016 | geändert | A 2015, 1981 |
+| § 86e | 01.12.2015 | 01.01.2016 | eingefügt | A 2015, 1981 |
+| § 92 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § 93a | 01.12.2015 | 01.01.2016 | eingefügt | A 2015, 1981 |
+| § 93a | 29.10.2019 | 01.01.2020 | aufgehoben | A 2019, 1884 |
+| § 93b | 29.10.2019 | 01.01.2020 | eingefügt | A 2019, 1884 |
+| § A1-1 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| § A1-2 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| § A1-3 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| § A1-5 | 25.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2379 |
+| § A1-5 | 01.12.2015 | 01.01.2016 | totalrevidiert | A 2015, 1981 |
+| § A1-6 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-9 | 17.12.2013 | 01.01.2014 | totalrevidiert | A 2014, 18 |
+| § A1-10 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-11 | 16.12.2003 | 01.01.2004 | totalrevidiert | A 2003, 1824 |
+| § A1-12 | 07.12.2004 | 01.01.2005 | totalrevidiert | A 2004, 2101 |
+| § A1-13 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| Titel A1.6a | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § A1-14 | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § A1-16 | 06.12.2005 | 14.12.2005 | totalrevidiert | A 2005, 1909 |
+| § A1-18 | 06.12.2005 | 01.01.2006 | totalrevidiert | A 2005, 1909 |
+| § A1-18 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-18 | 11.12.2012 | 01.01.2013 | totalrevidiert | A 2012, 1916 |
+| § A1-18 | 01.12.2015 | 01.01.2016 | totalrevidiert | A 2015, 1981 |
+| § A1-18 | 05.12.2017 | 01.01.2018 | totalrevidiert | A 2017,2140 |
+| § A1-18 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-19 | 16.11.2010 | 01.01.2011 | totalrevidiert | A 2010, 2003 |
+| § A1-20 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-20 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-21 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-21 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-22 | 01.12.2020 | 01.01.2021 | eingefügt | A 2020, 2392 |
+| § A1-23 | 31.10.2006 | 01.01.2007 | totalrevidiert | A 2006, 1894 |
+| § A1-23 | 17.12.2007 | 01.01.2008 | totalrevidiert | A 2008, 7 |
+| § A1-23 | 25.11.2008 | 01.01.2009 | totalrevidiert | A 2008, 2379 |
+| § A1-23 | 06.12.2011 | 01.01.2012 | totalrevidiert | A 2011, 1659 |
+| § A1-23 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
+| § A1-24 | 06.12.2011 | 01.01.2012 | totalrevidiert | A 2011, 1659 |
+| § A1-24 | 01.12.2020 | 01.01.2021 | totalrevidiert | A 2020, 2392 |
 
-NG 532.1
-A 1994, 1998
-A 1995, 2050
-12
-Fassung gemäss Regierungsratsbeschluss vom 21. August 2001, A 2001, 1161
-13
-Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2002, A 2002, 2027; in
-Kraft seit 1. Januar 2003
-14
-NG 181.1
-15
-Fassung gemäss Regierungsratsbeschluss vom 16. Dezember 2003, A 2003, 1824; in
-Kraft seit 1. Januar 2004
-16
-Fassung gemäss Regierungsratsbeschluss vom 7. Dezember 2004, A 2004, 2101; in
-Kraft seit 1. Januar 2005
-17
-Fassung gemäss Regierungsratsbeschluss vom 15. Februar 2005, A 2005, 309; in Kraft
-seit 23. Februar 2005
-18
-Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2005, A 2005, 1909; in
-Kraft seit 1. Januar 2006
-19
-Fassung gemäss Regierungsratsbeschluss vom 31. Oktober 2006, A 2006, 1894; in
-Kraft seit 1. Januar 2007
-20
-Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2007, A 2008, 7; in Kraft
-seit 1. Januar 2008
-21
-SR 642.118.2
-22
-Fassung gemäss Regierungsratsbeschluss vom 2. September 2008, A 2008, 1835; in
-Kraft seit 1. Oktober 2008
-23
-Fassung gemäss Regierungsratsbeschluss vom 25. November 2008, A 2008, 2379; in
-Kraft seit 1. Januar 2009
-24
-Fassung gemäss Regierungsratsbeschluss vom 22. Dezember 2009, A 2010, 8; in Kraft
-seit 1. Januar 2010
-25
-Fassung gemäss Regierungsratsbeschluss vom 16. November 2010, A 2010, 2003; in
-Kraft seit 1. Januar 2011
-26
-NG 323.1
-27
-Fassung gemäss Regierungsratsbeschluss vom 6. Dezember 2011, A 2011, 1659, in
-Kraft seit 1. Januar 2012
-28
-Fassung gemäss Regierungsratsbeschluss vom 11. Dezember 2012, A 2012, 1916; in
-Kraft seit 1. Januar 2013
-29
-Fassung gemäss Regierungsratsbeschluss vom 17. Dezember 2013, A 2014, 18; in
-Kraft seit 1. Januar 2014
-30
-SR 642.118.2
-31
-SR 642.115.325.1
-32
-Fassung gemäss Regierungsratsbeschluss vom 2. Dezember 2014, A 2014, 2230; in
-Kraft seit 1. Januar 2015
-33
-Fassung gemäss Regierungsratsbeschluss vom 1. Dezember 2015, A 2015, 1981; in
-Kraft seit 1. Januar 2016
-34
-Fassung gemäss Regierungsratsbeschluss vom 29. Oktober 2019, A 2019, 1884; in
-Kraft seit 1. Januar 2020
-35
-Fassung gemäss Regierungsratsbeschluss vom 10. Dezember 2019, A 2019, 2233; in
-Kraft seit 1. Januar 2020
-10
-11
-
-Stand: 15. Januar 2020
-
-33
+[^1]: NG 521.1
+[^2]: NG 521.1
+[^3]: NG 521.1
+[^4]: NG 521.1
+[^5]: NG 521.1
+[^6]: NG 521.1
+[^7]: NG 521.1
+[^8]: SR 642.118.3
+[^9]: NG 161
+[^10]: NG 181.1
+[^11]: NG 521.1
+[^12]: NG 521.1
+[^13]: SR 220
+[^14]: NG 521.1
+[^15]: NG 521.1
+[^16]: NG 521.1
+[^17]: Anhang 1 zur Verordnung über das bäuerliche Bodenrecht (VBB), SR 211.412.110
+[^18]: NG 521.1
+[^19]: NG 521.1
+[^20]: NG 521.1
+[^21]: NG 521.1
+[^22]: NG 521.1
+[^23]: SR 220
+[^24]: SR 642.118.2
+[^25]: NG 521.1
+[^26]: SR 642.118.2
+[^27]: SR 642.118.2
+[^28]: SR 642.118.2
+[^29]: NG 521.1
+[^30]: NG 521.1
+[^31]: NG 521.1
+[^32]: SR 642.118.2
+[^33]: NG 521.1
+[^34]: SR 642.115.325.1
+[^35]: NG 521.1
+[^36]: NG 521.1
+[^37]: A 1994, 1998
+[^38]: A 1995, 2050
+[^39]: www.steuern-nw.ch/natuerlichepersonen/quellensteuer
