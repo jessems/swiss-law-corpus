@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "800"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2020-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3576/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/800/versions/3701/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11186"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 13.09.2005 (Stand 01.06.2020)
+vom 13.09.2005 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ist die oberste Gesundheitsbehörde des Kantons.
 
-<sup>2</sup> Er wählt die kantonalen Organe gemäss den §§ 5–12 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–12 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen.
+<sup>2</sup> Er wählt die kantonalen Organe gemäss den §§ 5–10 dieses Gesetzes. Er kann die Aufgaben der in den §§ 6–10 dieses Gesetzes genannten kantonalen Organe ganz oder teilweise Dritten übertragen. \*
 
 <sup>3</sup> Er erstellt mindestens alle sechs Jahre einen Planungsbericht über die Gesundheitsversorgung im Kanton und legt diesen dem Kantonsrat zur Stellungnahme im Sinn von § 79 des Kantonsratsgesetzes vom 28. Juni 1976[^3] vor. Der Bericht enthält die strategischen Ziele und Grundsätze des Kantons im Gesundheitswesen und zeigt den Bedarf für die ambulante und die stationäre Gesundheitsversorgung der Bevölkerung und die Mittel für deren Sicherstellung auf. Bei der Erarbeitung sind die Leistungserbringer in angemessener Weise miteinzubeziehen. \*
 
@@ -79,17 +79,17 @@ beschliesst:
 
 <sup>1</sup> Der Kantonszahnarzt oder die Kantonszahnärztin erfüllt die Aufgaben, die ihm oder ihr durch die kantonale Gesetzgebung übertragen sind. Er oder sie berät das Gesundheits- und Sozialdepartement.
 
-###### § 11 Amtsärztinnen und -ärzte
+###### § 11 Amtliche Ärztinnen und Ärzte \*
 
-<sup>1</sup> Für jedes Amt ist die erforderliche Anzahl Amtsärztinnen und -ärzte zu wählen. Sie vertreten sich gegenseitig.
+<sup>1</sup> Die amtlichen Ärztinnen und Ärzte erfüllen die Aufgaben, die ihnen durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Die zuständige Behörde ernennt sie in der dafür angemessenen Anzahl. \*
 
-<sup>2</sup> Sie erfüllen die Aufgaben, die ihnen durch die kantonale Gesetzgebung übertragen sind.
+<sup>2</sup> … \*
 
-###### § 12 Amtstierärztinnen und -tierärzte
+###### § 12 Amtliche Tierärztinnen und -ärzte \*
 
-<sup>1</sup> Für jedes Amt ist die erforderliche Anzahl Amtstierärztinnen und -tierärzte zu wählen. Sie vertreten sich gegenseitig.
+<sup>1</sup> Die amtlichen Tierärztinnen und -ärzte erfüllen die Aufgaben, die ihnen durch die eidgenössische und die kantonale Gesetzgebung übertragen sind. Die zuständige Behörde ernennt sie in der dafür angemessenen Anzahl. \*
 
-<sup>2</sup> Sie erfüllen die Aufgaben, die ihnen durch die kantonale Gesetzgebung übertragen sind.
+<sup>2</sup> … \*
 
 ## 2.2 Gesundheitsbehörden der Gemeinden
 
@@ -109,7 +109,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>1</sup> Die Gemeinden können für ihre Aufgaben im Gesundheitswesen einen Gemeindearzt oder eine Gemeindeärztin wählen.
 
-<sup>2</sup> Der Regierungsrat kann dem Gemeindearzt oder der Gemeindeärztin amtsärztliche Funktionen übertragen.
+<sup>2</sup> Die zuständige Behörde kann dem Gemeindearzt oder der Gemeindeärztin die Funktionen eines amtlichen Arztes oder einer amtlichen Ärztin übertragen. \*
 
 ###### § 15 Lebensmittelkontrolle
 
@@ -123,14 +123,15 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 16 Bewilligungspflicht und Aufsicht
 
-<sup>1</sup> Eine Berufsausübungsbewilligung (Bewilligung) der zuständigen Behörde[^4] benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig
+<sup>1</sup> Eine Berufsausübungsbewilligung (Bewilligung) benötigt, wer in eigener fachlicher Verantwortung \*
 
 - a. Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren nach den Erkenntnissen der anerkannten Wissenschaften oder im Rahmen der wissenschaftlichen Forschung feststellt und behandelt,
 - b. in einem Beruf tätig ist, der im Krankenversicherungsrecht als Leistungserbringer genannt ist,
 - c. Gelenksmanipulationen mit Impulsen vornimmt, Sehhilfen und Zahnersatz herstellt oder kranke, verletzte oder sonst gesundheitlich beeinträchtigte Menschen mit instrumentellen Eingriffen behandelt, welche die Haut verletzen,
-- d. Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwendung und Abgabe komplementärmedizinischer Arzneimittel.
+- d. \* Arzneimittel anwendet, abgibt und herstellt; davon ausgenommen ist die Anwendung und Abgabe komplementärmedizinischer Arzneimittel,
+- e. \* eine Tätigkeit ausübt, die mit einem eidgenössischen Diplom in Naturheilpraktik geregelt ist.
 
-<sup>2</sup> Unter die Bewilligungspflicht fallen die universitären Medizinalberufe gemäss § 30 und die andern Berufe im Gesundheitswesen gemäss § 36.
+<sup>2</sup> Bewilligungspflichtig sind die Berufe, die nach dem Medizinalberufegesetz[^4], dem Gesundheitsberufegesetz[^5] oder dem Psychologieberufegesetz[^6] des Bundes einer Bewilligung bedürfen, sowie die anderen bewilligungspflichtigen Berufe gemäss § 36. \*
 
 <sup>3</sup> Die zuständige Behörde kann die Ausübung nicht bewilligungspflichtiger Tätigkeiten verbieten, wenn diese Leib und Leben gefährden. Der Regierungsrat regelt die Rechte und Pflichten bei der Berufsausübung nicht bewilligungspflichtiger Tätigkeiten, insbesondere den Tätigkeitsbereich, durch Verordnung. Für ungefährliche Eingriffe kann er die Bewilligungspflicht nach Absatz 1c aufheben.
 
@@ -139,32 +140,36 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 <sup>1</sup> Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen, die zur Berufsausübung in anderen Kantonen zugelassen sind, benötigen keine Bewilligung:
 
 - a. wenn sie von der behandelnden Fachperson im Kanton Luzern in Einzelfällen zugezogen werden,
-- b. für die berufliche Besuchstätigkeit von ihrem Wohnort aus.
+- b. \* für die berufliche Besuchstätigkeit von ihrem Tätigkeitsort aus.
 
-<sup>2</sup> Die zuständige Behörde kann diese Berechtigung entziehen, wenn die Voraussetzungen gemäss § 19 erfüllt sind. Im Übrigen gilt § 19 Absatz 2 sinngemäss.
+<sup>2</sup> Die §§ 18a und 19 dieses Gesetzes gelten sinngemäss. \*
 
 ###### § 18 Bewilligungsvoraussetzungen
 
-<sup>1</sup> Die Bewilligung wird an Gesuchstellerinnen und Gesuchsteller erteilt, welche
+<sup>1</sup> Die Bewilligung zur Berufsausübung in eigener fachlicher Verantwortung wird erteilt, wenn die gesuchstellende Person \*
 
-- a. die von der Gesetzgebung verlangten fachlichen Anforderungen erfüllen,
-- b. handlungsfähig und beruflich vertrauenswürdig sind,
-- c. physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bieten,
-- d. eine Berufshaftpflichtversicherung entsprechend der Art und des Umfangs der Risiken abgeschlossen haben.
+- a. \* die von der Gesetzgebung verlangten fachlichen Anforderungen erfüllt,
+- b. \* vertrauenswürdig ist sowie physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet und
+- c. \* über die notwendigen Kenntnisse der deutschen Sprache verfügt.
+- d. \* …
 
-###### § 19 Bewilligungsentzug
+###### § 18a \* Einschränkung der Bewilligung und Auflagen
 
-<sup>1</sup> Die Bewilligung wird entzogen, wenn
+<sup>1</sup> Die Bewilligung kann mit Einschränkungen fachlicher, zeitlicher oder räumlicher Art oder mit Auflagen verbunden werden, soweit dies für die Sicherung einer qualitativ hochstehenden Gesundheitsversorgung erforderlich ist.
 
-- a. die Voraussetzungen für deren Erteilung weggefallen sind,
-- b. nachträglich Tatsachen bekannt werden, aufgrund deren die Bewilligung hätte verweigert werden müssen,
-- c. der Inhaber oder die Inhaberin wiederholt oder schwerwiegend Berufspflichten verletzt hat,
-- d. der Inhaber oder die Inhaberin wiederholt oder schwerwiegend Patientinnen und Patienten oder deren Kostenträger finanziell überfordert oder dazu Beihilfe geleistet hat,
-- e. der Inhaber oder die Inhaberin wiederholt oder schwerwiegend gegen dieses Gesetz oder darauf gestützte Erlasse verstossen hat.
+###### § 19 Entzug der Bewilligung \*
 
-<sup>2</sup> Der Entzug kann für die ganze oder für einen Teil der Berufstätigkeit und auf bestimmte oder unbestimmte Zeit verfügt werden.
+<sup>1</sup> Die Bewilligung wird entzogen, wenn die Voraussetzungen für ihre Erteilung nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund deren sie hätte verweigert werden müssen. \*
 
-<sup>3</sup> Vorbehalten bleibt das Disziplinarrecht des Bundes.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+
+<sup>2</sup> Besitzt die Person in einem weiteren Kanton eine Berufsausübungsbewilligung, informiert die zuständige Behörde die Aufsichtsbehörde dieses Kantons. \*
+
+<sup>3</sup> … \*
 
 ###### § 20 Erlöschen der Bewilligung
 
@@ -174,7 +179,25 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 - b. dem Entzug,
 - c. der schriftlichen Verzichtserklärung des Inhabers oder der Inhaberin gegenüber der zuständigen Behörde.
 
-<sup>2</sup> Im Fall von Absatz 1c stellt die zuständige Behörde das Erlöschen der Bewilligung durch Verfügung fest.
+<sup>2</sup> … \*
+
+###### § 20a \* Disziplinarmassnahmen
+
+<sup>1</sup> Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes oder von Ausführungsbestimmungen zu diesem Gesetz kann die zuständige Behörde folgende Disziplinarmassnahmen anordnen:
+
+- a. eine Verwarnung,
+- b. einen Verweis,
+- c. eine Busse bis zu 20 000 Franken,
+- d. ein Verbot der selbständigen Berufsausübung in eigener fachlicher Verantwortung für längstens sechs Jahre (befristetes Verbot),
+- e. ein definitives Verbot der Berufsausübung in eigener fachlicher Verantwortung für das ganze oder einen Teil des Tätigkeitsspektrums.
+
+<sup>2</sup> Für die Verletzung der Berufspflichten nach § 24 Absatz 1b können nur Disziplinarmassnahmen gemäss Absatz 1a–c verhängt werden.
+
+<sup>3</sup> Eine Busse kann zusätzlich zu einem Verbot der Berufsausübung in eigener fachlicher Verantwortung angeordnet werden.
+
+<sup>4</sup> Die zuständige Behörde kann die Bewilligung während des Disziplinarverfahrens einschränken, mit Auflagen versehen oder entziehen.
+
+<sup>5</sup> Eröffnet die zuständige Behörde ein Disziplinarverfahren gegen eine Person, welche die Bewilligung eines anderen Kantons besitzt, informiert sie die Aufsichtsbehörde dieses Kantons darüber.
 
 ###### § 21 Publikation
 
@@ -182,7 +205,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 22 Befreiung vom Berufsgeheimnis
 
-<sup>1</sup> Über die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^5] entscheidet die zuständige Behörde. \*
+<sup>1</sup> Über die Befreiung vom Berufsgeheimnis im Sinn von Artikel 321 Ziffer 2 des Schweizerischen Strafgesetzbuches[^7] entscheidet die zuständige Behörde. \*
 
 <sup>2</sup> Personen, die zur Geheimhaltung verpflichtet sind, sind zur Durchsetzung von streitigen Forderungen aus dem Behandlungsverhältnis gegenüber der beauftragten Inkassostelle und den zuständigen Behörden vom Berufsgeheimnis befreit.
 
@@ -196,9 +219,17 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Assistenz.
 
-###### § 24 Allgemeine Sorgfaltspflicht
+###### § 24 Allgemeine Berufspflichten \*
 
-<sup>1</sup> Der Inhaber oder die Inhaberin der Bewilligung hat nach den geltenden Grundsätzen des eigenen Berufs, der Ethik und der Wirtschaftlichkeit zu arbeiten.
+<sup>1</sup> Die Bewilligungsinhaberinnen und -inhaber halten sich an folgende Berufspflichten: \*
+
+- a. \* Sie üben ihren Beruf sorgfältig und gewissenhaft aus; sie halten sich an die Grenzen der Kompetenzen, die sie im Rahmen der Aus-, Weiter- und Fortbildung erworben haben.
+- b. \* Sie vertiefen, erweitern und verbessern ihre beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten im Interesse der Qualitätssicherung durch lebenslange Fortbildung.
+- c. \* Sie wahren die Rechte der Patientinnen und Patienten.
+- d. \* Sie machen nur Werbung, die objektiv ist, dem öffentlichen Bedürfnis entspricht und weder irreführend noch aufdringlich ist.
+- e. \* Sie wahren bei der Zusammenarbeit mit Angehörigen anderer Gesundheitsberufe ausschliesslich die Interessen der Patientinnen und Patienten und handeln unabhängig von finanziellen Vorteilen.
+- f. \* Sie wahren das Berufsgeheimnis nach Massgabe der einschlägigen Vorschriften.
+- g. \* Sie schliessen eine Berufshaftpflichtversicherung nach Massgabe der Art und des Umfanges der Risiken ab, die mit ihrer Tätigkeit verbunden sind.
 
 <sup>2</sup> Vorbehalten bleiben weitere, durch den Bund auferlegte Berufspflichten.
 
@@ -214,13 +245,17 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>1</sup> Bewilligungsinhaberinnen und -inhaber haben über ihre Berufsausübung Aufzeichnungen zu machen.
 
-<sup>2</sup> Die Aufzeichnungen sind während zehn Jahren aufzubewahren.
+<sup>2</sup> Der Regierungsrat bestimmt die Frist für die Aufbewahrung der Aufzeichnungen durch Verordnung. \*
 
-###### § 27 Anzeigepflicht und Meldeberechtigung
+<sup>3</sup> Bei Tätigkeitsaufgabe besteht die Aufbewahrungspflicht gemäss Absatz 2 weiter. Der Inhaber oder die Inhaberin der Bewilligung hat zu gewährleisten, dass die Aufzeichnungen unter Wahrung des Berufsgeheimnisses verwaltet werden und den berechtigten Patientinnen und Patienten der Zugang dazu ermöglicht wird. \*
+
+<sup>4</sup> Wenn die vorschriftgemässe Aufbewahrung der Aufzeichnungen nicht gewährleistet ist, kann die zuständige Behörde diese durch eine von ihr bezeichnete Stelle auf Kosten des Inhabers oder der Inhaberin der Bewilligung oder von deren Erben anordnen. \*
+
+###### § 27 Anzeigepflicht und Melde- und Auskunftsberechtigung \*
 
 <sup>1</sup> Bewilligungsinhaberinnen und -inhaber haben aussergewöhnliche Todesfälle umgehend der Strafverfolgungsbehörde zu melden.
 
-<sup>2</sup> Sie sind berechtigt, der Strafverfolgungsbehörde Wahrnehmungen zu melden, die auf ein begangenes oder bevorstehendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen. \*
+<sup>2</sup> Sie sind bezüglich Wahrnehmungen und Sachverhalten, die auf ein begangenes oder bevorstehendes Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen, zur Meldung und Auskunftserteilung an die Strafverfolgungsbehörde berechtigt. \*
 
 ###### § 28 Tarife
 
@@ -260,27 +295,25 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 32 Beistandspflicht und Notfalldienst
 
-<sup>1</sup> Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, sind verpflichtet, in Notfällen Beistand zu leisten.
+<sup>1</sup> Personen, die einen universitären Medizinalberuf in eigener fachlicher Verantwortung ausüben, sind verpflichtet, in Notfällen Beistand zu leisten. \*
 
-<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte sowie Apothekerinnen und Apotheker sind verpflichtet, sich persönlich an einem Notfalldienst zu beteiligen. Die Notfalldienste sind durch die Berufsverbände zu regeln. Ist der Notfalldienst ungenügend, kann das Gesundheits- und Sozialdepartement die erforderlichen Massnahmen verfügen.
+<sup>2</sup> Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte, Tierärztinnen und Tierärzte sowie Apothekerinnen und Apotheker, die über eine Bewilligung nach § 16 verfügen, sind überdies verpflichtet, sich persönlich an einem Notfalldienst zu beteiligen. Die Notfalldienste sind durch die Berufsverbände zu regeln. Ist der Notfalldienst ungenügend, kann das Gesundheits- und Sozialdepartement die erforderlichen Massnahmen verfügen. \*
 
-<sup>3</sup> Die Berufsverbände sind ermächtigt, bei Ärztinnen und Ärzten, Zahnärztinnen und Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche keinen Notfalldienst leisten, eine zweckgebundene Ersatzabgabe zu erheben.
+<sup>3</sup> Die Berufsverbände sind ermächtigt, bei notfalldienstpflichtigen Ärztinnen und Ärzten, Zahnärztinnen und Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche keinen Notfalldienst leisten, eine Ersatzabgabe von 1,5 Prozent des AHV-pflichtigen Einkommens aus der medizinalberuflichen Tätigkeit einzufordern, maximal jedoch 5000 Franken pro Jahr. \*
 
 <sup>4</sup> Die Kosten der Notfallbehandlung sind in erster Linie von der Patientin oder vom Patienten und in zweiter Linie vom unterstützungspflichtigen Gemeinwesen zu tragen. Vorbehalten bleiben die Unterhalts- und Unterstützungspflichten der Angehörigen und der Verwandten. Der Regierungsrat regelt das Nähere durch Verordnung.
 
-###### § 33 Zweigpraxis
-
-<sup>1</sup> Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, können mit Bewilligung der zuständigen Behörde eine Zweigpraxis führen. Sie haben die Zweigpraxis persönlich zu führen.
+###### § 33 \* …
 
 ###### § 34 Assistentinnen und Assistenten
 
-<sup>1</sup> Die zuständige Behörde kann Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, die Beschäftigung von Assistentinnen und Assistenten bewilligen.
+<sup>1</sup> Die zuständige Behörde kann Personen, die einen universitären Medizinalberuf in eigener fachlicher Verantwortung ausüben, die Beschäftigung von Assistentinnen und Assistenten bewilligen. \*
 
 ### 3.2.2 Besondere Bestimmungen
 
 ###### § 35
 
-<sup>1</sup> Der Regierungsrat regelt die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf fachlich selbständig und gewerbsmässig ausüben, insbesondere den Tätigkeitsbereich, durch Verordnung.
+<sup>1</sup> Der Regierungsrat regelt die besonderen Rechte und Pflichten der Personen, die einen universitären Medizinalberuf in eigener fachlicher Verantwortung ausüben, insbesondere den Tätigkeitsbereich, durch Verordnung. \*
 
 ## 3.3 Andere Berufe im Gesundheitswesen
 
@@ -296,10 +329,10 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>1</sup> Eine Betriebsbewilligung benötigen
 
-- a. Spitäler,
-- b. Betriebe wie Spitäler, welche Blut und Blutprodukte nur lagern,
+- a. \* Spitäler und Geburtshäuser,
+- b. \* ambulante ärztliche, zahnärztliche und chiropraktische Einrichtungen,
 - c. öffentliche Apotheken und Spitalapotheken,
-- d. andere Organisationen und Einrichtungen, die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^6] eine kantonale Zulassung benötigen, wie zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex),
+- d. andere Organisationen und Einrichtungen, die nach dem Bundesgesetz über die Krankenversicherung vom 18. März 1994[^8] eine kantonale Zulassung benötigen, wie zum Beispiel Organisationen der Krankenpflege und der Hilfe zu Hause (Spitex),
 - e. Drogerien.
 
 <sup>2</sup> Vorbehalten bleiben die Bestimmungen dieses Gesetzes über die Privatapotheke und Betriebsbewilligungen aufgrund anderer Erlasse.
@@ -310,7 +343,9 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 - a. eine verantwortliche Fachperson bezeichnet, die eine Bewilligung nach § 16 hat,
 - b. über das Fachpersonal verfügt, das für die Erbringung der Leistungen notwendig ist,
-- c. für die Erbringung der angebotenen Leistungen eingerichtet ist.
+- c. \* für die Erbringung der angebotenen Leistungen eingerichtet ist,
+- d. \* Gewähr für eine vorschriftsgemässe Betriebsführung bietet, zweckmässig organisiert ist und die fachliche Unabhängigkeit derjenigen Personen sicherstellt, die eine bewilligungspflichtige Tätigkeit in eigener fachlicher Verantwortung ausüben,
+- e. \* über ein zweckmässiges System für die Qualitätssicherung verfügt.
 
 <sup>2</sup> Für die Spitalapotheken gelten zudem die Voraussetzungen von § 31 sinngemäss.
 
@@ -324,7 +359,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 40 Rechtsverweis
 
-<sup>1</sup> Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
+<sup>1</sup> Im Übrigen gelten für die bewilligungspflichtigen Betriebe im Gesundheitswesen die §§ 18a–22 und 24–28 sinngemäss. \*
 
 ## 4.2 Spitäler
 
@@ -344,15 +379,29 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 43 Organentnahme
 
-<sup>1</sup> Um Kranke zu behandeln, dürfen Toten Gewebeteile oder Organe zur Verpflanzung entnommen werden, wenn die verstorbene Person selbst zugestimmt hat oder die nächsten Angehörigen an ihrer Stelle zustimmen.
+<sup>1</sup> Die Entnahme von Organen, Geweben oder Zellen menschlichen oder tierischen Ursprungs sowie der Umgang mit daraus hergestellten Produkten (Transplantationsprodukte), die zur Transplantation auf den Menschen bestimmt sind, richten sich nach den Bestimmungen des Transplantationsgesetzes vom 8. Oktober 2004[^9]. \*
 
-<sup>2</sup> An der Entnahme oder Verpflanzung dürfen sich nur Ärztinnen und Ärzte beteiligen, die bei der Feststellung des Todes nicht mitgewirkt haben.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Regierungsrat regelt das Nähere durch Verordnung.
+<sup>3</sup> … \*
 
 ## 4.3 … \*
 
 ###### § 44 \* …
+
+# 4.4 Ergänzende Versorgung \*
+
+###### § 44a \* Verbesserung der Gesundheitsversorgung
+
+<sup>1</sup> Der Kanton kann zur Erhöhung der Qualität und der Wirtschaftlichkeit der Gesundheitsversorgung und zur Förderung der Versorgungssicherheit im Rahmen der Voranschlagskredite Massnahmen treffen und Beiträge an entsprechende Projekte und Institutionen ausrichten. Er sorgt für eine regelmässige Evaluation.
+
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Bundesgesetzes über die Krankenversicherung (KVG)[^10].
+
+###### § 44b \* Palliativversorgung
+
+<sup>1</sup> Der Kanton und die Gemeinden sorgen im Rahmen ihrer Zuständigkeiten für ein angemessenes Angebot an Palliativgrundversorgung.
+
+<sup>2</sup> Sie betreiben gemeinsam einen spezialisierten mobilen Dienst für Palliative Care. Sie können diese Aufgabe privaten oder öffentlich-rechtlichen Leistungserbringern übertragen. Die Kosten werden von Kanton und Gemeinden je hälftig getragen. Der Anteil der einzelnen Gemeinden berechnet sich nach Massgabe der ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik Luzern.
 
 # 5 Prävention und Gesundheitsförderung
 
@@ -364,17 +413,17 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 46 \* Grundsätze
 
-<sup>1</sup> Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht. Die kantonale Sportförderung richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^7]. \*
+<sup>1</sup> Der Kanton und die Gemeinden betreiben Prävention und Gesundheitsförderung insbesondere in den Bereichen Bewegung, Ernährung und Sucht. Die kantonale Sportförderung richtet sich nach dem Gesetz über die Förderung von Sport und Bewegung (Kantonales Sportförderungsgesetz) vom 9. Dezember 2013[^11]. \*
 
 <sup>2</sup> Der Kanton kann im Rahmen der Voranschlagskredite an Institutionen, die sich auf dem Gebiet der Prävention und der Gesundheitsförderung betätigen, Beiträge ausrichten.
 
-<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 2015[^8]. \*
+<sup>3</sup> Die gemeinsame Förderung von Institutionen gemäss Absatz 2 durch Kanton und Gemeinden erfolgt im Rahmen des Zweckverbandes gemäss § 23 des Sozialhilfegesetzes vom 16. März 2015[^12]. \*
 
 <sup>4</sup> Das Gesundheits- und Sozialdepartement kann freiwillige medizinische Vorsorgeuntersuchungen durchführen und für die Betroffenen freiwillige vorbeugende Massnahmen ergreifen.
 
 ###### § 47 Rauchverbot
 
-<sup>1</sup> Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008[^9] verboten. \*
+<sup>1</sup> Das Rauchen in Innenräumen öffentlicher Einrichtungen ist gemäss den Bestimmungen des Bundesgesetzes zum Schutz vor Passivrauchen vom 3. Oktober 2008[^13] verboten. \*
 
 <sup>2</sup> Die Luzerner Polizei erhebt bei Widerhandlungen gegen die bundesrechtlichen Vorschriften, die sie bei ihrer Tätigkeit feststellt und auf welche das Ordnungsbussenverfahren angewendet wird, Ordnungsbussen. \*
 
@@ -422,7 +471,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 53 Öffentliche Bäder
 
-<sup>1</sup> Der Regierungsrat erlässt zur Verhütung von Gesundheitsgefährdungen die erforderlichen Vorschriften über Bau, Unterhalt und Benützung öffentlicher Bäder.
+<sup>1</sup> … \*
 
 # 6 Kantonales Krebsregister und E-Health-Modellversuche \*
 
@@ -434,56 +483,23 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 53b \* Betreiber
 
-<sup>1</sup> Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005[^10] sind zu beachten.
+<sup>1</sup> Der Regierungsrat bezeichnet den Betreiber des kantonalen Krebsregisters. Er kann diese Aufgabe einer kantonalen Dienststelle oder dem Luzerner Kantonsspital übertragen. Die Bestimmungen des Informatikgesetzes vom 7. März 2005[^14] sind zu beachten.
 
 <sup>2</sup> Der Betreiber des kantonalen Krebsregisters muss über die generelle Bewilligung der Sachverständigenkommission zur Offenbarung des Berufsgeheimnisses für die Forschung im Bereich der Medizin oder des Gesundheitswesens im Sinn von Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches verfügen.
 
 <sup>3</sup> Er kann das Krebsregister mit Genehmigung des Regierungsrates auch für andere Kantone führen.
 
-###### § 53c \* Datenschutz
+###### § 53c \* Betrieb \*
 
-<sup>1</sup> Soweit dieses Gesetz keine besonderen Bestimmungen über den Datenschutz enthält, hat der Betreiber des kantonalen Krebsregisters bei der Bearbeitung von Personendaten die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches einzuhalten.
+<sup>1</sup> Die Registrierung von Krebserkrankungen im kantonalen Krebsregister richtet sich nach dem Bundesgesetz über die Registrierung von Krebserkrankungen (Krebsregistrierungsgesetz) vom 18. März 2016[^15] und seinen Ausführungserlassen. Soweit diese keine besonderen Bestimmungen über den Datenschutz enthalten, hat der Betreiber bei der Bearbeitung von Personendaten die allgemeinen Datenschutzbestimmungen des Kantons sowie jene der generellen Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches einzuhalten. \*
 
-###### § 53d \* Inhalt des kantonalen Krebsregisters
+<sup>2</sup> Der Betreiber ist befugt, den zuständigen Stellen von kantonalen Früherkennungsprogrammen die für die Qualitätssicherung erforderlichen Daten zusammen mit der AHV-Versichertennummer bekannt zu geben. \*
 
-<sup>1</sup> Im kantonalen Krebsregister werden von Personen mit Wohnsitz im Einzugsgebiet des Registers, bei welchen eine Krebsdiagnose gestellt wurde, folgende Merkmale geführt:
+###### § 53d \* …
 
-- a. Name und Vorname,
-- b. Geburtsdatum,
-- c. Adresse,
-- d. Geschlecht,
-- e. Beruf,
-- f. AHV-Versichertennummer,
-- g. Datum der Diagnose (nach den europäischen Richtlinien ENCR),
-- h. Lokalisation, Histologie, Dignität und Grading,
-- i. Basis der Diagnose (Histologie, Tumormarker, bildgebende Verfahren),
-- j. Anlass der Konsultation, die zur Diagnose führte,
-- k. Stadium der Ausdehnung der Krankheit bei Diagnose,
-- l. Erst-Therapien,
-- m. Vitalstatus.
+###### § 53e \* …
 
-<sup>2</sup> Zur Sicherung der Qualität der im kantonalen Krebsregister gesammelten Personendaten kann der Betreiber diese mit folgenden nicht anonymisierten Daten der kantonalen Einwohnerplattform gemäss § 9 des Registergesetzes vom 25. Mai 2009[^11] abgleichen:
-
-- a. Name und Vorname,
-- b. Geburtsdatum,
-- c. Adresse,
-- d. Adressmutation (Neuzuzüger und Abmeldungen),
-- e. BFS-Gemeindenummer,
-- f. Geschlecht,
-- g. AHV-Versichertennummer,
-- h. Vitalstatus.
-
-###### § 53e \* Datenübermittlung an das kantonale Krebsregister
-
-<sup>1</sup> Ärztinnen und Ärzte, Spitalärztinnen und Spitalärzte sowie deren Hilfspersonen, Institute der Pathologie und medizinische Laboratorien, die nach der Bewilligung gemäss Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches berechtigt sind, dem kantonalen Krebsregister nicht anonymisierte Daten weiterzugeben, haben die betroffenen Patientinnen und Patienten vor der Weitergabe der Daten über ihr Recht, die Weitergabe an das kantonale Krebsregister zu untersagen, aufzuklären. Untersagen diese die Weitergabe nicht, dürfen jene die Daten nach § 53d Absatz 1 dem kantonalen Krebsregister weitergeben.
-
-###### § 53f \* Datenweitergabe und Publikationen
-
-<sup>1</sup> Der Betreiber des kantonalen Krebsregisters kann nicht anonymisierte Daten von Personen, die nicht im Einzugsgebiet des kantonalen Krebsregisters Wohnsitz haben, aber dort behandelt wurden, an das zuständige Krebsregister weiterleiten, sofern dieses ebenfalls über eine Bewilligung der Sachverständigenkommission nach Artikel 321<sup>bis</sup> des Schweizerischen Strafgesetzbuches zur Entgegennahme von nicht anonymisierten Personendaten verfügt.
-
-<sup>2</sup> Er hat sicherzustellen, dass in den auf den gesammelten Personendaten basierenden Publikationen keine Identifizierung der betroffenen Personen möglich ist.
-
-<sup>3</sup> Die Weitergabe von anonymisierten Personendaten an öffentliche Statistikstellen und Forschungsstellen richtet sich nach § 23 Absatz 4 des Statistikgesetzes vom 13. Februar 2006[^12].
+###### § 53f \* …
 
 ###### § 53g \* Datensicherheit
 
@@ -508,7 +524,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 - e. regelt er die Zugriffsrechte auf Personendaten,
 - f. stellt er die Evaluation des Modellversuchs sicher.
 
-<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^13] sind einzuhalten.
+<sup>4</sup> Die Bestimmungen des Datenschutzgesetzes vom 2. Juli 1990[^16] sind einzuhalten.
 
 # 7 Massnahmen gegen übertragbare Krankheiten
 
@@ -532,7 +548,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>1</sup> Der Verkehr mit Heilmitteln untersteht der staatlichen Kontrolle.
 
-<sup>2</sup> Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000[^14] sowie der Pharmakopöe.
+<sup>2</sup> Für die Herstellung, das Inverkehrbringen und das Zulassungsverfahren, die Ein- und Ausfuhr und den Handel im Ausland, den Vertrieb, die Verschreibung und Abgabe, die Werbung und die Preisvergleiche, die klinischen Versuche mit Heilmitteln an Menschen sowie die Marktüberwachung und die Durchführung von Inspektionen gelten die Bestimmungen des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000[^17] sowie der Pharmakopöe.
 
 <sup>3</sup> Im Zusammenhang mit der Ein- und Ausfuhr von Betäubungsmitteln durch kranke Reisende darf der Kantonsarzt oder die Kantonsärztin besonders schützenswerte Personendaten bearbeiten, soweit dies aufgrund internationaler Abkommen notwendig ist. \*
 
@@ -550,7 +566,7 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>2</sup> Die zuständige Behörde erteilt die Bewilligung \*
 
-- a. an eidgenössisch diplomierte Drogistinnen und Drogisten zur Abgabe aller nicht verschreibungspflichtigen Arzneimittel gemäss Artikel 25 Absatz 4 des Heilmittelgesetzes,
+- a. \* …
 - b. an Personen, die Arzneimittel nach Formula magistralis, nach Formula officinalis oder nach eigener Formel gemäss Artikel 9 Absatz 2a, b und c des Heilmittelgesetzes herstellen.
 
 <sup>3</sup> Voraussetzungen und Umfang der Bewilligungen gemäss Absatz 2 richten sich nach der Heilmittelgesetzgebung des Bundes.
@@ -567,31 +583,41 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 ###### § 60 Kontrollrecht und Beschlagnahme
 
-<sup>1</sup> Das Gesundheits- und Sozialdepartement und die Organe gemäss den §§ 6–10 dieses Gesetzes sind befugt, Kontrollen durchzuführen und die Beschlagnahmung zu verfügen von
+<sup>1</sup> Die zuständige Behörde und die Organe gemäss den §§ 6–10 dieses Gesetzes sind befugt, Kontrollen durchzuführen und die Beschlagnahmung zu verfügen von \*
 
-- a. Einrichtungen oder Geräten, die einer verbotenen Tätigkeit dienen oder gedient haben ,
+- a. \* Einrichtungen oder Geräten, die verboten sind oder einer verbotenen Tätigkeit dienen oder gedient haben,
 - b. vorschriftswidrigen, fehlerhaft hergestellten, verdorbenen, unrechtmässig angepriesenen oder zur unrechtmässigen Abgabe bestimmten Arzneimitteln sowie dazugehörigen Packungen und Behältern,
 - c. Stoffen, die der Herstellung solcher Arzneimittel dienen,
 - d. unzulässigen und zur unrechtmässigen Abgabe bestimmten Anpreisungsmitteln.
 
-<sup>2</sup> Das Gesundheits- und Sozialdepartement entscheidet über die Verwendung der beschlagnahmten Gegenstände. Es verfügt die Rückgabe, wenn keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr zu rechnen, verfügt es die Verwertung oder die Vernichtung. Die Eigentümerin oder der Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
+<sup>1<sup>bis</sup></sup> Sie können Betriebe oder Räumlichkeiten, die einer verbotenen oder gesundheitsgefährdenden Tätigkeit dienen oder gedient haben, schliessen. \*
+
+<sup>1<sup>ter</sup></sup> Zur Erfüllung ihrer Aufgaben ist ihnen jederzeit der Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren und Auskunft zu erteilen. Personen, die zur Geheimhaltung verpflichtet sind, sind gegenüber der zuständigen Behörde vom Berufsgeheimnis befreit. \*
+
+<sup>2</sup> Die zuständige Behörde entscheidet über die Verwendung der beschlagnahmten Gegenstände. Sie verfügt die Rückgabe, wenn keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr zu rechnen, verfügt sie die Verwertung oder die Vernichtung. Die Eigentümerin oder der Eigentümer erhält den Verwertungserlös nach Abzug der Kosten. \*
 
 <sup>3</sup> Vorbehalten bleiben das Kontrollrecht und die Einziehungsbefugnisse aufgrund der Heilmittelgesetzgebung des Bundes und der Strafbehörden.
 
 ###### § 61 Strafbestimmungen
 
-<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1 und 4, 32 Absätze 1 und 2, 37, 42, 43, 48 oder 58 Absatz 2 dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
+<sup>1</sup> Wer vorsätzlich oder fahrlässig die §§ 16, 27 Absatz 1, 31 Absätze 1, 4 und 5, 32 Absätze 1 und 2, 34, 37, 42, 43, 48, 58 Absatz 2 oder 60 Absatz 1<sup>ter</sup> dieses Gesetzes oder die entsprechenden Vollzugsbestimmungen übertritt oder bei deren Übertretung Hilfe leistet, wird, soweit nicht besondere Strafbestimmungen anwendbar sind, mit Busse bestraft. \*
+
+###### § 61a \* Rechtsmittel
+
+<sup>1</sup> Gegen Entscheide der zuständigen Behörde über die Bewilligung, Disziplinarmassnahmen, die Entbindung vom Berufsgeheimnis, das Kontrollrecht und die Beschlagnahme ist die Verwaltungsgerichtsbeschwerde zulässig.
+
+<sup>2</sup> Im Übrigen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^18].
 
 ###### § 62 Aufhebung von Erlassen
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^15] mit Ausnahme der §§ 62–66 sowie § 74,
-- b. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^16].
+- a. Gesetz über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981[^19] mit Ausnahme der §§ 62–66 sowie § 74,
+- b. Gesetz über die Schulzahnpflege vom 15. Mai 1946[^20].
 
 <sup>2</sup> Bis zum Erlass neuer Verordnungen bleiben die bisherigen in Kraft, soweit sie mit diesem Gesetz und mit der Bundesgesetzgebung nicht im Widerspruch stehen.
 
-###### § 63 Änderung von Erlassen[^17]
+###### § 63 Änderung von Erlassen[^21]
 
 ###### § 64 Übergangsbestimmungen
 
@@ -599,11 +625,17 @@ Vorbehalten bleibt die Zuständigkeit anderer Behörden.
 
 <sup>2</sup> Ist er nach wie vor bewilligungspflichtig, bleibt die vor dem Inkrafttreten dieses Gesetzes erteilte Bewilligung gültig.
 
+###### § 64a \* Übergangsbestimmung zur Änderung vom 26. Oktober 2020
+
+<sup>1</sup> Personen, die vor dem Inkrafttreten der Änderung dieses Gesetzes vom 26. Oktober 2020 eine Tätigkeit in eigener fachlicher Verantwortung ausgeübt haben, die neu mit einem eidgenössischen Diplom in Naturheilpraktik geregelt ist, und dazu keine Bewilligung benötigt haben, dürfen ihren Beruf nach Inkrafttreten dieser Änderung noch während längstens fünf Jahren ohne Bewilligung ausüben. Der Regierungsrat regelt die übergangsrechtliche Anerkennung von Ausbildungen für Tätigkeiten, die mit einem eidgenössischen Diplom in Naturheilpraktik geregelt sind, durch Verordnung.
+
+<sup>2</sup> Ambulante ärztliche, zahnärztliche und chiropraktische Einrichtungen, die neu der Bewilligungspflicht nach § 37 Absatz 1b unterstehen, müssen innert zwei Jahren seit Inkrafttreten der Änderung dieses Gesetzes vom 26. Oktober 2020 eine Betriebsbewilligung beantragen.
+
 ###### § 65 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^18]
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^22]
 
-<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^19]
+<sup>2</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^23]
 
 K 2005 2263 | G 2005 445
 
@@ -612,37 +644,116 @@ K 2005 2263 | G 2005 445
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 13.09.2005 | 01.01.2006 | Erstfassung | K 2005 2263 \| G 2005 445 |
+| § 3 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
 | § 3 Abs. 3 | 12.09.2011 | 01.01.2012 | eingefügt | G 2011 290 |
 | § 3 Abs. 3 | 27.01.2020 | 01.06.2020 | geändert | G 2020-032 |
 | § 7 | 08.11.2010 | 01.02.2011 | geändert | G 2011 25 |
 | § 8 | 08.11.2010 | 01.02.2011 | geändert | G 2011 25 |
+| § 11 | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
+| § 11 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 11 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 12 | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
+| § 12 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 12 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 14 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 16 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 16 Abs. 1, d. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 16 Abs. 1, e. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 16 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 17 Abs. 1, b. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 17 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 18 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 18 Abs. 1, a. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 18 Abs. 1, b. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 18 Abs. 1, c. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 18 Abs. 1, d. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 18a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 19 | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
+| § 19 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 19 Abs. 1, a. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 19 Abs. 1, b. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 19 Abs. 1, c. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 19 Abs. 1, d. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 19 Abs. 1, e. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 19 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 19 Abs. 3 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 20 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 20a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
 | § 22 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 24 | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
+| § 24 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 24 Abs. 1, a. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, b. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, c. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, d. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, e. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, f. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 24 Abs. 1, g. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 26 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 26 Abs. 3 | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 26 Abs. 4 | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 27 | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
 | § 27 Abs. 2 | 30.10.2017 | 01.02.2018 | geändert | G 2018-003 |
+| § 27 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 32 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 32 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 32 Abs. 3 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 33 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 34 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 35 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 37 Abs. 1, a. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 37 Abs. 1, b. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 38 Abs. 1, c. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 38 Abs. 1, d. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 38 Abs. 1, e. | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
 | § 39 Abs. 1 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 40 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 43 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 43 Abs. 2 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 43 Abs. 3 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | Titel 4.3 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
 | § 44 | 07.11.2016 | 01.02.2017 | aufgehoben | G 2017-008 |
 | § 44 Abs. 1 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 44 Abs. 3 | 10.09.2007 | 01.01.2008 | eingefügt | G 2007 342 |
 | § 44 Abs. 3 | 13.09.2010 | 01.01.2011 | geändert | G 2010 276 |
+| Titel 4.4 | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 44a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 44b | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
 | § 46 | 10.09.2007 | 01.01.2008 | geändert | G 2007 342 |
 | § 46 Abs. 1 | 09.12.2013 | 01.07.2014 | geändert | G 2014 25 |
 | § 46 Abs. 3 | 16.03.2015 | 01.01.2016 | geändert | G 2015 253 |
 | § 47 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
 | § 47 Abs. 2 | 09.09.2019 | 01.01.2020 | eingefügt | G 2019-059 |
+| § 53 Abs. 1 | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | Titel 6 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | Titel 6.1 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53a | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53b | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53c | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
+| § 53c | 26.10.2020 | 01.01.2021 | Titel geändert | G 2021-004 |
+| § 53c Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 53c Abs. 2 | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
 | § 53d | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
+| § 53d | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | § 53e | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
+| § 53e | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | § 53f | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
+| § 53f | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
 | § 53g | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | Titel 6.2 | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 53h | 15.03.2010 | 01.06.2010 | eingefügt | G 2010 72 |
 | § 56 Abs. 3 | 18.06.2007 | 01.01.2008 | eingefügt | G 2007 309 |
 | § 58 Abs. 2 | 16.06.2008 | 01.01.2009 | geändert | G 2008 333 |
+| § 58 Abs. 2, a. | 26.10.2020 | 01.01.2021 | aufgehoben | G 2021-004 |
+| § 60 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 60 Abs. 1, a. | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 60 Abs. 1<sup>bis</sup> | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 60 Abs. 1<sup>ter</sup> | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 60 Abs. 2 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
 | § 61 Abs. 1 | 09.09.2019 | 01.01.2020 | geändert | G 2019-059 |
+| § 61 Abs. 1 | 26.10.2020 | 01.01.2021 | geändert | G 2021-004 |
+| § 61a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
+| § 64a | 26.10.2020 | 01.01.2021 | eingefügt | G 2021-004 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -680,23 +791,106 @@ K 2005 2263 | G 2005 445
 | 09.09.2019 | 01.01.2020 | § 47 Abs. 2 | eingefügt | G 2019-059 |
 | 09.09.2019 | 01.01.2020 | § 61 Abs. 1 | geändert | G 2019-059 |
 | 27.01.2020 | 01.06.2020 | § 3 Abs. 3 | geändert | G 2020-032 |
+| 26.10.2020 | 01.01.2021 | § 3 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 11 | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 11 Abs. 2 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 12 | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 12 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 12 Abs. 2 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 14 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 1, d. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 1, e. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 16 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 17 Abs. 1, b. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 17 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18 Abs. 1, a. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18 Abs. 1, b. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18 Abs. 1, c. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18 Abs. 1, d. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 18a | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1, a. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1, b. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1, c. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1, d. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 1, e. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 19 Abs. 3 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 20 Abs. 2 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 20a | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, a. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, b. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, c. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, d. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, e. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, f. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 24 Abs. 1, g. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 26 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 26 Abs. 3 | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 26 Abs. 4 | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 27 | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 27 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 32 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 32 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 32 Abs. 3 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 33 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 34 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 35 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 37 Abs. 1, a. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 37 Abs. 1, b. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 38 Abs. 1, c. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 38 Abs. 1, d. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 38 Abs. 1, e. | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 40 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 43 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 43 Abs. 2 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 43 Abs. 3 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | Titel 4.4 | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 44a | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 44b | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53 Abs. 1 | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53c | Titel geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53c Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53c Abs. 2 | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53d | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53e | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 53f | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 58 Abs. 2, a. | aufgehoben | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 60 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 60 Abs. 1, a. | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 60 Abs. 1<sup>bis</sup> | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 60 Abs. 1<sup>ter</sup> | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 60 Abs. 2 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 61 Abs. 1 | geändert | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 61a | eingefügt | G 2021-004 |
+| 26.10.2020 | 01.01.2021 | § 64a | eingefügt | G 2021-004 |
 
 [^1]: GR 2005 1069
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^3]: SRL Nr. 30
-[^4]: Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde in den §§ 16, 17, 20, 21, 31, 33, 34 und 57 die Bezeichnung «Gesundheits- und Sozialdepartement» durch «zuständige Behörde» ersetzt.
-[^5]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^6]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^7]: SRL Nr. 804a
-[^8]: G 2015 253 (SRL Nr. 892)
-[^9]: SR 818.31
-[^10]: SRL Nr. 26
-[^11]: SRL Nr. 25
-[^12]: SRL Nr. 28a
-[^13]: SRL Nr. 38
-[^14]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^15]: G 1982 165 (SRL Nr. 800)
-[^16]: G XIII 233 (SRL Nr. 546)
-[^17]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^18]: Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 in Kraft (K 2005 3109).
-[^19]: Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).
+[^4]: SR 811.11
+[^5]: SR 811.21
+[^6]: SR 935.81
+[^7]: SR 311.0. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^8]: SR 832.10. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^9]: SR 810.21
+[^10]: SR 832.10
+[^11]: SRL Nr. 804a
+[^12]: G 2015 253 (SRL Nr. 892)
+[^13]: SR 818.31
+[^14]: SRL Nr. 26
+[^15]: SR 818.33
+[^16]: SRL Nr. 38
+[^17]: SR 812.21. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^18]: SRL Nr. 40
+[^19]: G 1982 165 (SRL Nr. 800)
+[^20]: G XIII 233 (SRL Nr. 546)
+[^21]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^22]: Der Regierungsrat setzte das Gesundheitsgesetz mit Beschluss vom 13. Dezember 2005 auf den 1. Januar 2006 in Kraft. Davon ausgenommen sind die §§ 13, 48 Absatz 2, 51, 52, 62 Absatz 1b sowie 63 Unterabsätze b bis d. Diese treten am 1. Januar 2008 in Kraft. Ebenfalls am 1. Januar 2008 tritt die Aufhebung von § 13 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 29. Juni 1981 in Kraft (K 2005 3109).
+[^23]: Die Referendumsfrist lief am 16. November 2005 unbenützt ab (K 2005 2833).
