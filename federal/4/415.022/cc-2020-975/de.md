@@ -4,8 +4,8 @@ sr: "415.022"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/975"
 title: "Verordnung vom 18. Dezember 2020 über die Gewährung von A-Fonds-perdu-Beiträgen und Darlehen an Klubs des professionellen und semiprofessionellen Mannschaftssports zur Abfederung der Folgen der Covid-19-Epidemie (Covid-19-Verordnung Mannschaftssport)"
 lang: "de"
-version: "2020-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20201219/de/xml/fedlex-data-admin-ch-eli-cc-2020-975-20201219-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/975/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-975-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die Gewährung von A-Fonds-perdu-Beiträgen und Darlehen <br
 
 (Covid-19-Verordnung Mannschaftssport)
 
-vom 18. Dezember 2020 (Stand am 19. Dezember 2020)
+vom 18. Dezember 2020 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
 
@@ -41,17 +41,21 @@ Das Gesuch hat alle für die Beitragsgewährung notwendigen Informationen zu ent
 
 - a. die Ticketeinnahmen aus den Spielen der nationalen Meisterschaft der Saison 2018/2019, mit Angabe der verkauften Einzeltickets und Saisonabonnemente, der Gesamteintrittspakete und der Gratiseintritte, sowie die offiziellen Zuschauerzahlen pro Spiel der nationalen Meisterschaft;
 - b. die Ticketkategorien mit den jeweiligen Preisen im Einzelverkauf in der Saison 2020/2021;
-- c. allfällige Geldleistungen, die mit dem Hilfspaket bezogen wurden, das der Bund Swiss Olympic gestützt auf Artikel 4 des Sportförderungsgesetzes vom 17. Juni 2011[^2] (SpoFöG) zur Stabilisierung des Sportsystems gewährt hat, und gegebenenfalls der Nachweis, dass diese zurückerstattet wurden;
-- d. eine ausdrückliche Erklärung, dass mit dem Gesuch für das Jahr 2021 auf Geldleistungen aus dem Hilfspaket, das der Bund Swiss Olympic gestützt auf Artikel 4 SpoFöG zur Stabilisierung des Sportsystems gewährt hat, verzichtet wird;
+- c. und d.[^2] ...
 - e. die Löhne zuzüglich aller Prämien, Boni und weiteren geldwerten Vergünstigungen (Einkommen) der Personen, die beim Klub angestellt sind, pro Jahr per Ende der Saison 2018/2019 sowie per Datum der Gesuchseinreichung; die Einkommen sind durch Kopien der jeweiligen Verträge und der Lohnausweise zu belegen;
+- e<sup>bis</sup>.[^3] die Einkommen der Personen, die beim Klub angestellt sind, pro Jahr per Ende der Saison 2019/2020; die Einkommen sind auf Verlangen des Bundesamts für Sport (BASPO) durch Kopien der jeweiligen Verträge und der Lohnausweise zu belegen;
 - f. revidierte Jahresrechnungen des Klubs seit Beginn der Saison 2018/2019 und ein aktueller Zwischenabschluss;
 - g. Aktivitäten und Zuwendungen des Klubs im Bereich der Nachwuchs- und Frauenförderung der Saison 2018/2019.
 
 <sup>3</sup> Ersucht ein Klub darum, dass für die Berechnung des durchschnittlichen Einkommens die Einkommen der Angestellten per 13. März 2020 zu berücksichtigen sind, so hat das Gesuch zusätzlich die Einkommen auf diesen Zeitpunkt hin zu enthalten.
 
+<sup>4</sup> Ein Klub, der im Gesuch erklärt, dass er die Einkommen nicht nach Artikel 6 senkt, kann auf die Einreichung der Informationen nach Buchstabe e verzichten.[^4]
+
 ###### Art. 3 Einnahmen aus Ticketverkäufen in der Saison 2018/2019
 
 <sup>1</sup> Die durchschnittlichen Einnahmen aus Ticketverkäufen in der Saison 2018/2019 werden auf Basis der Einnahmen aus verkauften Einzeltickets und Saisonabonnementen sowie der um den Wert der Restaurations- und anderer besonderen Dienstleistungen reduzierten Einnahmen aus verkauften Gesamteintrittspaketen berechnet.
+
+<sup>1bis</sup> Der anrechenbare Wert von Tickets, die Teil eines Gesamteintrittspakets sind, darf nach Abzug des Werts der Restaurations- und anderer besonderer Dienstleistungen den Betrag von 250 Franken für Spiele der höchsten Liga im Eishockey der Männer und im Fussball der Männer sowie von 125 Franken für Spiele in den übrigen Ligen nicht übersteigen.[^5]
 
 <sup>2</sup> Hat ein Klub in der Saison 2018/2019 in einer tieferen Liga gespielt als in der Saison 2020/2021, so wird der nach Absatz 1 berechnete Betrag um 100 Prozent erhöht.
 
@@ -67,22 +71,18 @@ Das Gesuch hat alle für die Beitragsgewährung notwendigen Informationen zu ent
 
 <sup>1</sup>
 
-Die Gesuche betreffend Spiele der Saison 2020/2021 sind einzureichen:
+Die Gesuche sind einzureichen:
 
-- a. für Spiele zwischen dem 29. Oktober 2020 und dem 31. Dezember 2020: bis zum 31. Januar 2021;
-- b. für Spiele zwischen dem 1. Januar 2021 und dem 28. Februar 2021: bis zum 31. März 2021;
-- c. für Spiele zwischen dem 1. März 2021 und dem 30. April 2021: bis zum 31. Mai 2021;
-- d. für Spiele zwischen dem 1. Mai 2021 und dem 30. Juni 2021: bis zum 31. Juli 2021;
-- e. für Spiele zwischen dem 1. Juli 2021 und dem 31. August 2021: bis zum 30. September 2021;
-- f. für Spiele zwischen dem 1. September 2021 und dem 31. Oktober 2021: bis zum 30. November 2021.
+- a. für Spiele zwischen dem 1. Januar 2021 und dem 31. März 2021: bis zum 30. April 2021;
+- b. für Spiele zwischen dem 31. März 2021 und dem Ende der Saison 2020/2021: bis zum 31. Juli 2021.[^6]
 
-<sup>2</sup> Das Bundesamt für Sport (BASPO) entscheidet über die Gesuche durch Verfügung.
+<sup>2</sup> Das BASPO entscheidet über die Gesuche durch Verfügung.[^7]
 
 <sup>3</sup>
 
 Keine Beiträge werden ausgerichtet:
 
-- a. für Spiele zwischen dem 29. Oktober 2020 und dem 31. Dezember 2020, sofern der Klub im Jahr 2020 Geldleistungen aus dem Hilfspaket bezogen hat, das der Bund Swiss Olympic gestützt auf Artikel 4 SpoFöG[^3] zur Stabilisierung des Sportsystems gewährt hat, und diese nicht zurückerstattet hat;
+- a.[^8] ...
 - b. für abgesagte Spiele.
 
 <sup>4</sup> Für verschobene Spiele werden die Beiträge für den Zeitpunkt ausgerichtet, an dem das Spiel nachgeholt wird, sofern zu diesem Zeitpunkt die Voraussetzungen einer Beitragsgewährung erfüllt sind.
@@ -97,13 +97,25 @@ Keine Beiträge werden ausgerichtet:
 
 <sup>4</sup> Auf Gesuch eines Klubs kann das BASPO das durchschnittliche Jahreseinkommen per 13. März 2020 berücksichtigen.
 
-###### Art. 7 Anstieg des Einkommens bei einem Aufstieg in eine höhere Liga
+<sup>5</sup> Der Klub hat das gesenkte Durchschnittseinkommen bis zum 31. Dezember 2021 beizubehalten.[^9]
 
-Das Durchschnittseinkommen von Personen nach Artikel 6 Absatz 1 in einem Klub, der nach der Saison 2019/2020 in eine höhere Liga aufgestiegen ist, darf um höchstens 50 Prozent steigen.
+###### Art. 6a[^10] Gesamtlohnsumme der Saison 2019/2020
+
+<sup>1</sup> Als Gesamtlohnsumme eines Klubs der Saison 2019/2020 nach Artikel 12*b* Absatz 6 Buchstabe c des Covid-19-Gesetzes vom 25. September 2020 gilt die Summe der für diese Saison vertraglich vereinbarten Einkommen.
+
+<sup>2</sup> Strukturveränderungen im Klub, die nicht den Betrieb der Mannschaft betreffen, die in einer der Ligen nach Artikel 12*b* Absatz 1 des Covid-19-Gesetzes spielt, führen zu einer entsprechenden Anpassung der Gesamtlohnsumme.
+
+###### Art. 7[^11] Anstieg des Einkommens bei einem Aufstieg in eine höhere Liga
+
+Klubs, die nach der Saison 2019/2020 in eine höhere Liga aufgestiegen sind, dürfen die Gesamtlohnsumme nach Artikel 12*b* Absatz 6 Buchstabe c des Covid-19-Gesetzes vom 25. September 2020 um höchstens 50 Prozent erhöhen.
 
 ###### Art. 8 Weiterführung der Nachwuchs- und Frauenförderung
 
 Zur Nachwuchs- und Frauenförderung gehören alle Massnahmen des Klubs, insbesondere Aktivitäten und Zuwendungen, im Bereich der Förderung des Sports von Kindern und Jugendlichen beziehungsweise von Frauen.
+
+###### Art. 8a[^12] Festlegung der Beiträge
+
+Die Beiträge richten sich nach den vorhandenen Krediten und dem Prinzip der Gleichbehandlung aller Gesuchsteller.
 
 ###### Art. 9 Berichterstattung und Veröffentlichung
 
@@ -116,6 +128,10 @@ Der Klub hat dem Bund während fünf Jahren nach dem Erhalt von Beiträgen jähr
 - c. die Massnahmen im Bereich der Nachwuchs- und Frauenförderung.
 
 <sup>2</sup> Das BASPO informiert die Öffentlichkeit über die Berichterstattung durch die Klubs.
+
+###### Art. 9a[^13] Rückforderung von Beiträgen
+
+Umgeht ein Klub die Bedingungen nach Artikel 12*b* Absatz 6 des Covid-19-Gesetzes vom 25. September 2020 oder verschleiert er die Nichterfüllung dieser Bedingungen, so gelten die Beiträge als zu Unrecht gewährt. Das BASPO fordert die Beiträge nach den Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^14] zurück.
 
 ###### Art. 10 Rückerstattung der Beiträge
 
@@ -132,7 +148,7 @@ Darlehen können einem Klub subsidiär zu den A-Fonds-perdu-Beiträgen auf Gesuc
 
 ###### Art. 12 Anrechnung früherer Darlehen
 
-Darlehen, die gestützt auf die Covid-19-Verordnung Mannschaftssport vom 4. November 2020[^4] ausgerichtet wurden, werden an den Höchstbetrag nach Artikel 13 Absatz 2 des Covid-19-Gesetzes vom 25. September 2020 angerechnet.
+Darlehen, die gestützt auf die Covid-19-Verordnung Mannschaftssport vom 4. November 2020[^15] ausgerichtet wurden, werden an den Höchstbetrag nach Artikel 13 Absatz 2 des Covid-19-Gesetzes vom 25. September 2020 angerechnet.
 
 ###### Art. 13 Sicherstellung
 
@@ -182,7 +198,7 @@ Das BASPO vollzieht diese Verordnung.
 
 ###### Art. 17 Aufhebung eines anderen Erlasses
 
-Die Covid-19-Verordnung Mannschaftssport vom 4. November 2020[^5] wird aufgehoben.
+Die Covid-19-Verordnung Mannschaftssport vom 4. November 2020[^16] wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten und Geltungsdauer
 
@@ -191,7 +207,18 @@ Die Covid-19-Verordnung Mannschaftssport vom 4. November 2020[^5] wird aufgehobe
 <sup>2</sup> Sie gilt bis zum 31. Dezember 2021.
 
 [^1]: SR 818.102
-[^2]: SR 415.0
-[^3]: SR 415.0
-[^4]: [AS 2020 4581]
-[^5]: [AS 2020 4581]
+[^2]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Jan. 2021 (AS 2021 181).
+[^3]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^4]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^5]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^6]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^7]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^8]: Aufgehoben durch Ziff. I der V vom 31. März 2021, mit Wirkung seit 1. Jan. 2021 (AS 2021 181).
+[^9]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^10]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^11]: Fassung gemäss Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^12]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^13]: Eingefügt durch Ziff. I der V vom 31. März 2021, in Kraft seit 1. Jan. 2021 (AS 2021 181).
+[^14]: SR 616.1
+[^15]: [AS 2020 4581]
+[^16]: [AS 2020 4581]
