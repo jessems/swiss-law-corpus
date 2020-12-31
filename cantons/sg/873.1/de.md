@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.1"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/2223/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.1/versions/3023/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15279"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gebäudeversicherung
 
 (GVG)
 
-vom 26.12.1960 (Stand 01.06.2017)
+vom 26.12.1960 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -39,7 +39,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Sie fördert Massnahmen zur Verminderung der Feuer- und Elementarschadengefahr, zur Schadenverhütung und zur Schadenbekämpfung.
 
-<sup>3</sup> Die Regierung kann ihr durch Verordnung Aufgaben des Feuerschutzes übertragen.[^4]
+<sup>3</sup> Sie erfüllt die Aufgaben des Kantons nach dem Gesetz über den Feuerschutz vom 28. Januar 2020[^4].\*
 
 ###### Art. 2 Mittel
 
@@ -493,11 +493,15 @@ als Gesetz:[^3]
 
 ###### Art. 42\* Anzeige
 
-<sup>1</sup> Der Versicherte meldet den Brand- oder Elementarschaden, für den er Versicherungsleistungen beansprucht, unverzüglich der Gebäudeversicherungsanstalt.
+<sup>1</sup> Der Versicherte meldet den Brand- oder Elementarschaden, für den er Versicherungsleistungen beansprucht, unverzüglich der Gebäudeversicherung.\*
 
 ###### Art. 42<sup>bis</sup>\* Verwirkung
 
 <sup>1</sup> Wenn die Anzeige später als ein Jahr, nachdem der Versicherte vom Schaden Kenntnis erhalten hat, oder mehr als zwei Jahre nach dem Schadenereignis eingeht, ist die Gebäudeversicherung nicht mehr leistungspflichtig. Vorbehalten bleiben die Rechte der Grundpfandgläubiger gemäss Art. 33 Abs. 3 dieses Gesetzes.\*
+
+###### Art. 42<sup>ter</sup>\* Bild- und Tonaufnahmen
+
+<sup>1</sup> Die Gebäudeversicherung kann zur Schadenermittlung und zu Ausbildungszwecken Bild- und Tonaufnahmen erstellen. Die Aufzeichnungen können auch mit Luftfahrzeugen gemacht werden.
 
 ###### Art. 43 Schadenminderungspflicht
 
@@ -563,15 +567,15 @@ als Gesetz:[^3]
 
 ###### Art. 51 Rückgriff
 
-<sup>1</sup> Ist der Schaden durch einen Dritten verschuldet worden,[^43] so gehen die Schadenersatzansprüche des Versicherten auf die Gebäudeversicherung über, soweit sie Entschädigung leistet.[^44]\*
+<sup>1</sup> Ersatzansprüche des Versicherten gegen einen Dritten für den Schaden gehen auf die Gebäudeversicherung über, soweit sie Entschädigung leistet.\*
 
-<sup>2</sup> Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht der Gebäudeversicherung verkürzt.[^45]\*
+<sup>2</sup> Der Versicherte haftet für jede Handlung, durch die er das Rückgriffsrecht der Gebäudeversicherung verkürzt.[^43]\*
 
-<sup>3</sup> Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben oder für deren Handlungen er einstehen muss,[^46] besteht kein Rückgriffsrecht, wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
+<sup>3</sup> Gegen Personen, die mit dem Versicherten in häuslicher Gemeinschaft leben oder für deren Handlungen er einstehen muss,[^44] besteht kein Rückgriffsrecht, wenn sie den Schaden nur leichtfahrlässig herbeigeführt haben.
 
 ###### Art. 52 Rückforderung
 
-<sup>1</sup> Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die Kürzung der Versicherungsleistung begründet hätten,[^47] so kann die Gebäudeversicherung eine entsprechende Rückforderung geltend machen.\*
+<sup>1</sup> Werden nachträglich Tatsachen bekannt, welche die Verweigerung oder die Kürzung der Versicherungsleistung begründet hätten,[^45] so kann die Gebäudeversicherung eine entsprechende Rückforderung geltend machen.\*
 
 <sup>2</sup> Das Rückforderungsrecht erlischt mit dem Ablauf von zehn Jahren nach dem Schadenereignis.
 
@@ -614,7 +618,7 @@ als Gesetz:[^3]
 
 ###### Art. 57\* Weitere Vorschriften
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwaltungsrechtspflege[^48] Anwendung.
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, findet das Gesetz über die Verwaltungsrechtspflege[^46] Anwendung.
 
 <sup>2</sup> Vorbehalten bleiben die Vorschriften über das gerichtliche Verfahren und über die Gebäude- und die Schadenschätzungen.
 
@@ -626,7 +630,7 @@ als Gesetz:[^3]
 
 - 1. welche Bauten und Gebäudebestandteile nicht unter die Versicherung fallen und welche Sachen und Einrichtungen, die nicht Gebäudebestandteile sind, in die Versicherung einbezogen werden;
 - 2. die Schätzungsregeln;
-- 3.\* die Beiträge nach Art. 53 Abs. 2 Bst. c dieses Erlasses.
+- 3.\* …
 
 <sup>2</sup> Die Regierung bestimmt den Sitz der Gebäudeversicherung und erlässt die übrigen zum Vollzuge dieses Gesetzes erforderlichen Vorschriften.\*
 
@@ -636,21 +640,21 @@ als Gesetz:[^3]
 
 ###### Art. 60 Aufhebung bisherigen Rechtes
 
-<sup>1</sup> Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925[^49] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Gebäudeversicherung vom 22. Juni 1925[^47] wird aufgehoben.
 
-###### Art. 61 Übergangsbestimmungen[^50]
+###### Art. 61 Übergangsbestimmungen[^48]
 
-###### Art. 62 [^51]
+###### Art. 62 [^49]
 
-###### Art. 63 [^52]
+###### Art. 63 [^50]
 
 ###### Art. 64 Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^53]\*
+<sup>1</sup> Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.[^51]\*
 
-###### Art. 65\* Übergangsbestimmungen des IV. Nachtrags vom 17. November 2015[^54]
+###### Art. 65\* Übergangsbestimmungen des IV. Nachtrags vom 17. November 2015[^52]
 
-<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen des Gesetzes über die Gebäudeversicherung vom 29. Dezember 1960[^55] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
+<sup>1</sup> Für versicherte Schäden, die vor Vollzugsbeginn dieses Erlasses eingetreten sind, werden die Bestimmungen des Gesetzes über die Gebäudeversicherung vom 29. Dezember 1960[^53] über die Voraussetzungen und die Bemessung der Versicherungsleistungen sowie das Verfahren im Versicherungsfall in der Fassung vor der Änderung durch diesen Erlass angewendet.
 
 <sup>2</sup> Bei Gebäuden, die im Zeitpunkt des Vollzugsbeginns dieses Erlasses bereits bestehen oder über eine rechtskräftige Baubewilligung verfügen, kommt im Fall unterbliebener Schutzmassnahmen der gefährdungsabhängige Selbstbehalt nach Art. 36ter dieses Erlasses nur zur Anwendung, wenn der Versicherte vor dem Schadenfall von der Gebäudeversicherung ausdrücklich auf den unzureichenden Schutz aufmerksam gemacht worden ist.\*
 
@@ -665,6 +669,7 @@ nGS 1, 467
 | Art. 1, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 1<sup>bis</sup> | eingefügt | 31–133 | 11.01.1996 | *keine Angabe* |
 | Art. 1<sup>bis</sup>, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
+| Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2019-104 | 28.01.2020 | 01.01.2021 |
 | Art. 2, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 2 | geändert | 11–137 | 03.12.1976 | 01.03.1977 |
 | Art. 2, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
@@ -835,8 +840,10 @@ nGS 1, 467
 | Art. 41, Abs. 1, 2. | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 41, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 42 | geändert | 35–15 | 01.07.1999 | *keine Angabe* |
+| Art. 42, Abs. 1 | geändert | 2019-104 | 28.01.2020 | 01.01.2021 |
 | Art. 42<sup>bis</sup> | eingefügt | 11–137 | 03.12.1976 | 01.03.1977 |
 | Art. 42<sup>bis</sup>, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
+| Art. 42<sup>ter</sup> | eingefügt | 2019-104 | 28.01.2020 | 01.01.2021 |
 | Art. 44, Abs. 2 | eingefügt | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 45 | geändert | 35–15 | 01.07.1999 | *keine Angabe* |
 | Art. 45, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
@@ -849,6 +856,7 @@ nGS 1, 467
 | Art. 49 | geändert | 31–133 | 11.01.1996 | *keine Angabe* |
 | Art. 49, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 51, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
+| Art. 51, Abs. 1 | geändert | 2019-104 | 28.01.2020 | 01.01.2021 |
 | Art. 51, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 52, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 53 | Artikeltitel geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
@@ -875,6 +883,7 @@ nGS 1, 467
 | Art. 58 | geändert | 35–64 | 09.11.2000 | *keine Angabe* |
 | Art. 58, Abs. 1 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 58, Abs. 1, 3. | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
+| Art. 58, Abs. 1, 3. | aufgehoben | 2019-104 | 28.01.2020 | 01.01.2021 |
 | Art. 58, Abs. 2 | geändert | 2016-020 | 17.11.2015 | 01.01.2016 |
 | Art. 59 | aufgehoben | 7, 171 | 23.06.1970 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 31–133 | 11.01.1996 | *keine Angabe* |
@@ -1105,11 +1114,16 @@ nGS 1, 467
 | 31.01.2017 | 01.06.2017 | Art. 55 | Artikeltitel geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 55, Abs. 1 | geändert | 2017-032 |
 | 31.01.2017 | 01.06.2017 | Art. 56, Abs. 1 | geändert | 2017-032 |
+| 28.01.2020 | 01.01.2021 | Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2019-104 |
+| 28.01.2020 | 01.01.2021 | Art. 42, Abs. 1 | geändert | 2019-104 |
+| 28.01.2020 | 01.01.2021 | Art. 42<sup>ter</sup> | eingefügt | 2019-104 |
+| 28.01.2020 | 01.01.2021 | Art. 51, Abs. 1 | geändert | 2019-104 |
+| 28.01.2020 | 01.01.2021 | Art. 58, Abs. 1, 3. | aufgehoben | 2019-104 |
 
 [^1]: ABl 1959, 1016.
 [^2]: G über die Gebäudeversicherung vom 22. Juni 1925, bGS 4, 589.
 [^3]: Abgekürzt GVG. nGS 1, 467; nGS 12–27; nGS 13–118. Vom Grossen Rat erlassen am 24. November 1960, nach unbenützter Referendumsfrist rechtsgültig geworden am 26. Dezember 1960, in Vollzug ab 1. Januar 1961.
-[^4]: Vgl. Art. 8 Abs. 2 FSG, sGS 871.1.
+[^4]: sGS 871.1.
 [^5]: G über die Kantonshilfskasse für nichtversicherbare Elementarschäden, sGS 383.1; VV dazu, sGS 383.11.
 [^6]: sGS 143.1.
 [^7]: Vgl. Art. 10 Abs. 2 des BG über die politischen und polizeilichen Garantien zugunsten der Eidgenossenschaft (Garantiegesetz) vom 26. März 1934, SR 170.21.
@@ -1148,16 +1162,14 @@ nGS 1, 467
 [^40]: sGS 873.11.
 [^41]: SR 221.213.11 und SR 221.213.111.
 [^42]: Schweizerisches Zivilgesetzbuch vom 10. Dezember 1907, SR 210.
-[^43]: Vgl. Art. 41 ff. des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^44]: Vgl. Art. 149 Abs. 1 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^45]: Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
-[^46]: Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
-[^47]: Art. 33 Abs. 1 und 2 dieses G.
-[^48]: sGS 951.1.
-[^49]: bGS 4, 589.
+[^43]: Vgl. Art. 149 Abs. 2 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
+[^44]: Vgl. insbesondere Art. 333 des Schweizerischen Zivilgesetzbuchs vom 10. Dezember 1907, SR 210; Art. 55 des BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuchs (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220; Art. 1 ff. des BG über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz) vom 14. März 1958, SR 170.32; Art. 1 ff. VG, sGS 161.1.
+[^45]: Art. 33 Abs. 1 und 2 dieses G.
+[^46]: sGS 951.1.
+[^47]: bGS 4, 589.
+[^48]: Überholt durch Vollzug.
+[^49]: Überholt durch Vollzug.
 [^50]: Überholt durch Vollzug.
-[^51]: Überholt durch Vollzug.
-[^52]: Überholt durch Vollzug.
-[^53]: In Vollzug ab 1. Januar 1961.
-[^54]: nGS 2016-020.
-[^55]: sGS 873.1.
+[^51]: In Vollzug ab 1. Januar 1961.
+[^52]: nGS 2016-020.
+[^53]: sGS 873.1.
