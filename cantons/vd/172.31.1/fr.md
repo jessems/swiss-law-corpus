@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.31.1"
 title: "RÈGLEMENT d'application de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud"
 lang: "fr"
-version: "2018-08-01"
-source: "https://www.lexfind.ch/tolv/192353/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22180"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.08.2018 jusqu'au 31.12.2020 (Actuelle)
-Document généré le : 18.12.2020
+Entrée en vigueur dès le 01.01.2021 jusqu'au 31.01.2021 (Actuelle)
+Document généré le : 01.01.2021
 
 RÈGLEMENT
 172.31.1
@@ -1796,71 +1796,81 @@ partir d'un lieu de travail extérieur à l'Administration, en principe depuis s
 
 Art. 118b
 
-Autorisation 12
+Autorisation 12, 13
 
 1 Il n'existe pas de droit au télétravail et le télétravail ne peut pas être imposé.
 2 La délivrance et la révocation de l'autorisation de télétravail sont de la compétence de l'autorité
 
-d'engagement, dans le respect des directives du service en charge du personnel.
+d'engagement, dans le respect des directives du service en charge des ressources humaines.
 
 3 L'autorisation d'effectuer du télétravail de façon régulière est formalisée dans une convention qui fixe
 
 les modalités pratiques du télétravail et rappelle les devoirs du collaborateur, notamment en matière de
-sécurité et de secret de fonction.
-4 Il peut être mis fin en tout temps au télétravail lorsque les conditions requises sur le plan personnel,
+sécurité et de protection des données.
+4 Chaque partie peut en tout temps mettre fin au télétravail lorsque les conditions requises sur les
 
-professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de justes motifs ou
-d'accord contraire, un délai d'annonce d'un mois est respecté.
+plans personnel, professionnel ou organisationnel ne sont plus réunies ou se modifient. Sauf en cas de
+justes motifs ou d'accord contraire, le préavis est d'un mois.
 
 Art. 118c
 
-Organisation du travail 12
+Organisation et temps de travail 12, 13
 
-1 Sauf accord contraire, le collaborateur est joignable pendant l'horaire ordinaire du service.
-2 Une journée de télétravail est comptabilisée à hauteur de la journée de travail prévue à l'article 115. Le
-
-service en charge du personnel précise les modalités.
-
-3 Sauf accord exprès préalable de l'autorité d'engagement, l'accomplissement d'heures excédentaires
-
-n'est pas autorisé.
-
-4 Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur lorsqu'il effectue du
+1 Le télétravail peut être accompli du lundi au vendredi, entre 6h00 et 20h00.
+2 Le système d'aménagement du temps de travail en vigueur dans le service s'applique durant le
 
 télétravail.
 
+3 Sauf accord contraire, le collaborateur organise librement son temps de travail durant la plage horaire
+
+mentionnée à l'al. 1, dans le respect des dispositions légales en matière de santé au travail. Il
+enregistre le temps de travail effectif dans le système de saisie du temps.
+
+4 Des heures supplémentaires ne peuvent pas être ordonnées au collaborateur durant le télétravail.
+5 La durée maximale du temps de télétravail effectif journalier est de 11h00.
+
 12
+13
 
 Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+Modifié par le règlement du 09.12.2020 entré en vigueur le 01.01.2021
 
 25
 
+6 Une directive du service en charge des ressources humaines définit les modalités de gestion du
+
+temps de travail.
+
 Art. 118d
 
-Place de télétravail 12
+Place de télétravail et matériel 12, 13
 
-1 Le collaborateur met à disposition l'espace de travail et le matériel nécessaire au télétravail. Il veille à
+1 Le collaborateur met à disposition un espace de travail qui, par sa dimension et son aménagement,
 
-ce que son espace de travail soit conforme aux règles de sécurité et d'ergonomie.
-
+répond aux exigences de sécurité et d'ergonomie et lui permet de travailler de manière efficace.
 2 Le télétravail ne donne droit à aucune indemnité et à aucun remboursement de frais.
+
+3 Une directive du service en charge des ressources humaines détermine les ressources techniques et
+
+le matériel mis à disposition par l'employeur.
 
 Art. 118e
 
-Confidentialité et protection des données 12
+Confidentialité, sécurité et protection des données 12, 13
 
-1 Le collaborateur accorde une attention particulière au respect du secret de fonction, y compris à
+1 Le collaborateur en télétravail accorde une attention particulière au respect du secret de fonction et à
 
-l'égard des membres de sa famille et de ses proches.
+la confidentialité des données traitées.
 
-2 Le collaborateur est responsable de la sécurité des données au lieu de télétravail. Il s'assure en
+2 Il est responsable de la sécurité des données au lieu de télétravail. Il s'assure en particulier que les
 
-particulier que les documents et les données soient protégés contre les accès non autorisés.
-3 Les documents confidentiels sont imprimés exclusivement au lieu de travail ordinaire.
+fichiers informatiques et les documents sont protégés contre les accès non autorisés et les vols.
 
-4 La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue
+3 La destruction de documents confidentiels et de ceux contenant des données personnelles s'effectue
 
-au lieu de travail ordinaire.
+exclusivement au lieu de travail ordinaire.
+
+4 Le télétravail depuis un lieu public est interdit.
 
 Section III
 Art. 119
@@ -1887,6 +1897,14 @@ b) Limite annuelle (Lpers, art. 48)
 
 tarif fixé par le Conseil d'Etat.
 
+12
+13
+
+Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
+Modifié par le règlement du 09.12.2020 entré en vigueur le 01.01.2021
+
+26
+
 Art. 121
 
 c) Personnes non concernées (Lpers, art. 48)
@@ -1896,12 +1914,6 @@ c) Personnes non concernées (Lpers, art. 48)
 dirigeantes, dont l'engagement relève du Conseil d'Etat, conformément à l'article 18, alinéa 1 Lpers [A] ,
 qui disposent librement d'un crédit-temps de cinq jours.
 [A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-12
-
-Modifié par le règlement du 04.07.2018 entré en vigueur le 01.08.2018
-
-26
 
 Art. 122
 
@@ -1955,6 +1967,8 @@ Uniforme ou vêtement de service (Lpers, art. 50)
 vêtement de service et les conditions dans lesquelles il est remis.
 2 Cette obligation est mentionnée dans le contrat.
 
+27
+
 Section V
 Art. 127
 
@@ -1965,8 +1979,6 @@ Conditions de l'autorisation (Lpers, art. 51)
 
 l'autorité d'engagement peut subordonner l'autorisation à la condition que tout ou partie du gain réalisé
 par l'activité accessoire soit versé à l'Etat.
-
-27
 
 Section VI
 Art. 128
@@ -2024,6 +2036,9 @@ Art. 131
 d) Refus de l'autorisation
 
 1 Le refus de l'autorisation est communiqué par écrit au collaborateur avec indication des motifs.
+
+28
+
 2 Le collaborateur appelé ou élu à une charge publique, qu'il accepte alors que l'autorisation a été
 
 refusée, est réputé démissionnaire.
@@ -2033,8 +2048,6 @@ refusée, est réputé démissionnaire.
 commence à courir dès la date de l'élection ou de l'acceptation de la charge. Dans tous les cas, le
 contrat prend fin au plus tard au moment où le collaborateur exerce la charge publique.
 [A] Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-
-28
 
 Section VII
 Art. 132
@@ -2086,6 +2099,8 @@ responsabilité du chef de service, pour assurer le service minimum.
 
 minimum.
 
+29
+
 Chapitre VI
 Art. 135
 
@@ -2105,9 +2120,6 @@ Art. 136
 b) Forme et procédure
 
 1 L'autorité d'engagement communique par écrit au collaborateur les faits qui lui sont reprochés.
-
-29
-
 2 Le collaborateur dispose d'un délai de vingt jours pour se déterminer par écrit ou solliciter un
 
 entretien.
@@ -2160,6 +2172,8 @@ Enquête administrative
 
 d'une enquête administrative.
 
+30
+
 2 L'enquête est ordonnée notamment lorsque l'autorité d'engagement s'estime insuffisamment
 
 renseignée sur la situation d'un collaborateur, ou lorsque des faits sont peu clairs ou contestés par le
@@ -2176,8 +2190,6 @@ informés de son ouverture. Ils sont entendus et peuvent se faire assister.
 6 Pour mener le mandat qui lui a été confié, l'enquêteur décide des mesures d'instruction. Il a accès à
 
 toutes pièces nécessaires à la conduite de son mandat.
-
-30
 
 7 L'ensemble des pièces constituées et le rapport définitif sont adressés à l'autorité d'engagement qui
 
