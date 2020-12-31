@@ -3,19 +3,17 @@ jurisdiction: "BL"
 number: "153.17"
 title: "Verordnung über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten)"
 lang: "de"
-version: "2007-03-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.17/versions/2694/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.17/versions/3684/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3035"
 format: "lexwork"
 ---
 
 153.17
 
-Verordnung<br>über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen
+Verordnung<br>über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten) \*
 
-(Öffentlichkeitsdiensten)
-
-Vom 13.06.2000 (Stand 01.03.2007)
+Vom 13.06.2000 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -79,7 +77,7 @@ beschliesst:
 
 ###### § 9 Rekrutenschule oder Ersatzdienst
 
-<sup>1</sup> Für die Dauer der Rekrutenschule oder des entsprechenden zivilen Ersatzdienstes wird der Lohn bis höchstens zum Betrag gemäss Lohnklasse 20/C zuzüglich Sozialzulagen ausgerichtet.
+<sup>1</sup> Für die Dauer der Rekrutenschule oder des entsprechenden zivilen Ersatzdienstes wird der Lohn bis höchstens zum Betrag gemäss Minimum des Lohnbands 20 zuzüglich Sozialzulagen ausgerichtet. \*
 
 <sup>2</sup> In Härtefällen kann die Anstellungsbehörde von dieser Regelung abweichen.
 
@@ -115,15 +113,19 @@ GS 33.1281
 | 13.02.2007 | 01.03.2007 | § 3 Abs. 1 | geändert | GS 36.17 |
 | 13.02.2007 | 01.03.2007 | § 8 | totalrevidiert | GS 36.17 |
 | 13.02.2007 | 01.03.2007 | § 9a | eingefügt | GS 36.17 |
+| 10.11.2020 | 01.01.2021 | Erlasstitel | geändert | GS 2020.087 |
+| 10.11.2020 | 01.01.2021 | § 9 Abs. 1 | geändert | GS 2020.087 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 13.06.2000 | 01.07.2000 | Erstfassung | GS 33.1281 |
+| Erlasstitel | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 1 Abs. 1 | 29.10.2002 | 01.12.2002 | geändert | GS 34.681 |
 | § 3 Abs. 1 | 13.02.2007 | 01.03.2007 | geändert | GS 36.17 |
 | § 8 | 13.02.2007 | 01.03.2007 | totalrevidiert | GS 36.17 |
+| § 9 Abs. 1 | 10.11.2020 | 01.01.2021 | geändert | GS 2020.087 |
 | § 9a | 13.02.2007 | 01.03.2007 | eingefügt | GS 36.17 |
 
 [^1]: SGS 150
