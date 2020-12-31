@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.202"
 title: "Arrêté concernant la valeur d'émissions CO2 utilisée pour la calculation de la taxe des voitures de tourisme"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/64516/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12371"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la valeur d'émissions CO2 utilisée pour la
 calculation de la taxe des voitures de tourisme
 
 Etat au
-er
-1 janvier 2014
+1er janvier 2021
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le service cantonal des automobiles et de la navigation, du 24 juin
@@ -31,39 +30,49 @@ sur la proposition du conseiller d'Etat, chef du Département du développement
 territorial et de l'environnement,
 arrête:
 Article premier Pour les voitures de tourisme réceptionnées par type en
-Suisse, la valeur d'émissions CO2 utilisée pour la calculation de la taxe est
-celle qui se trouve dans la réception par type suisse ou la fiche de données
-suisse du véhicule.
-Art. 2 Pour les voitures de tourisme réceptionnées par type en Suisse qui
-n'ont pas de valeur d'émissions CO2 mentionnée dans la réception par type
-suisse ou la fiche de données suisse du véhicule, la valeur d'émissions CO2
-utilisée pour la calculation de la taxe est calculée avec les formules qui figurent
-dans l'annexe 4 de l'ordonnance fédérale sur la réduction des émissions de
-CO2, du 30 novembre 20123).
+Suisse, la valeur d'émissions CO2 utilisée pour la calculation de la taxe est celle
+qui se trouve dans la réception par type suisse ou la fiche de données suisse du
+véhicule.
+Art. 2 Pour les voitures de tourisme réceptionnées par type en Suisse qui n'ont
+pas de valeur d'émissions CO2 mentionnée dans la réception par type suisse ou
+la fiche de données suisse du véhicule, la valeur d'émissions CO2 utilisée pour
+la calculation de la taxe est calculée avec les formules qui figurent dans l'annexe
+4 de l'ordonnance fédérale sur la réduction des émissions de CO2, du 30
+novembre 20123).
 Art. 3 Pour les voitures de tourisme qui n'ont pas de numéro de réception par
-type suisse ou de numéro de fiche de données suisse, la valeur d'émissions
-CO2 utilisée pour la calculation de la taxe est celle mentionnée dans un
-document officiel (certificat européen de conformité, permis de circulation
-étranger, réception par type étrangère, etc.) du véhicule. Si cette valeur n'est
-pas disponible dans un document officiel, elle est calculée avec les formules
-qui figurent dans l'annexe 4 de l'ordonnance fédérale sur la réduction des
-émissions de CO2, du 30 novembre 2012.
+type suisse ou de numéro de fiche de données suisse, la valeur d'émissions CO2
+utilisée pour la calculation de la taxe est celle mentionnée dans un document
+officiel (certificat européen de conformité, permis de circulation étranger,
+réception par type étrangère, etc.) du véhicule. Si cette valeur n'est pas
+disponible dans un document officiel, elle est calculée avec les formules qui
+figurent dans l'annexe 4 de l'ordonnance fédérale sur la réduction des émissions
+de CO2, du 30 novembre 2012.
+Art. 3a4) 1Pour les voitures de tourisme admises pour la première fois à la
+circulation en Suisse avant le 1er janvier 2021, la valeur d'émissions CO2 utilisée
+est celle calculée selon la procédure d’essai du nouveau cycle européen de
+conduite (NEDC).
+2
+
+Pour les voitures de tourisme admises pour la première fois à la circulation en
+Suisse dès le 1er janvier 2021, la valeur d'émissions CO2 utilisée est celle
+FO 2014 No 5
+1) RSN 761.400
+2) RSN 761.20
+3) RS 641.711
+4) Introduit par A du 9 décembre 2020 (FO 2020 N° 50) avec effet au 1er janvier 2021
+
+1
+
+761.202
+calculée selon la procédure d’essai mondiale harmonisée pour les voitures
+particulières et véhicules utilitaires légers (WLTP), à laquelle on soustrait 23
+g/km.
 Art. 4 Le Département du développement territorial et de l'environnement est
-chargé de l'application du présent arrêté qui entre en vigueur rétroactivement
-au 1er janvier 2014.
+chargé de l'application du présent arrêté qui entre en vigueur rétroactivement au
+1er janvier 2014.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 2014 N 5
-1)
-RSN 761.400
-2)
-RSN 761.20
-3)
-RS 641.711
-
-1
+2
