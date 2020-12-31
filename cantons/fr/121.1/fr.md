@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192451/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220369/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
 
 121.1
 Loi sur le Grand Conseil (LGC)
-du 06.09.2006 (version entrée en vigueur le 01.01.2020)
+du 06.09.2006 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (ci-après: Cst.), notamment ses articles 85 et suivants;
@@ -582,7 +582,6 @@ Secrétaire général-e adjoint -e
 Le Grand Conseil nomme, pour la durée de la législature, un secrétaire général adjoint ou une secrétaire générale adjointe. Le Bureau donne un préavis, après avoir entendu le ou la secrétaire général-e.
 2
 Cette personne assure la suppléance du ou de la secrétaire général-e.
-
 11
 
 121.1
@@ -868,7 +867,8 @@ compose au moins des éléments suivants:
 a) la Constitution cantonale;
 b) la législation sur le Grand Conseil;
 c) la législation sur l'exercice des droits politiques;
-d) le guide parlementaire.
+d) le guide parlementaire;
+e) la législation sur le financement de la politique.
 2
 Les membres du Grand Conseil reçoivent d'office la version imprimée du
 Bulletin officiel des séances du Grand Conseil. S'ils y renoncent, ils en informent le Secrétariat.
@@ -2064,7 +2064,6 @@ Art. 138 Procédure – Enregistrement
 Les résultats des votes réalisés par voie électronique font l'objet d'un enregistrement officiel.
 2
 Le Secrétariat conserve toutes les données de vote jusqu'à la fin de la législature suivante.
-
 41
 
 121.1
@@ -2491,7 +2490,6 @@ domicile de la personne concernée jusqu'au lieu de la séance ou de la prestati
 Art. 167 Versement
 1
 Le versement des indemnités a lieu périodiquement.
-
 50
 
 121.1
@@ -3105,7 +3103,6 @@ forfait annuel pour les scrutateurs et scrutatrices: Fr. 320
 supplément pour les scrutateurs et scrutatrices suppléants, par
 séance du Grand Conseil au cours de laquelle il a été fait appel à
 leurs services: Fr. 11
-
 63
 
 121.1
@@ -3181,6 +3178,7 @@ Elément touché
 15.11.2017
 15.11.2017
 18.11.2020
+16.12.2020
 
 Acte
 Art. 16
@@ -3223,6 +3221,7 @@ Art. A1-2
 Art. A1-2
 Art. A1-3
 Art. A1-2 al. 1, b), 1.
+Art. 51 al. 1, e)
 
 Type de
 modification
@@ -3267,6 +3266,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 
 65
 
@@ -3313,6 +3313,7 @@ vigueur
 01.01.2018
 01.01.2018
 01.01.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 2006_099
@@ -3356,6 +3357,7 @@ Source (ROF depuis 2002)
 2017_095
 2017_095
 2020_155
+2020_193
 
 121.1
 
@@ -3372,6 +3374,7 @@ Art. 16
 Art. 23
 Art. 31
 Art. 34
+Art. 51 al. 1, e)
 Art. 55
 Art. 56
 Art. 59
@@ -3416,6 +3419,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 modifié
 modifié
@@ -3459,6 +3463,7 @@ Adoption
 09.09.2009
 09.09.2009
 08.01.2008
+16.12.2020
 09.09.2009
 09.09.2009
 11.09.2009
@@ -3505,6 +3510,7 @@ vigueur
 01.01.2011
 01.01.2011
 01.01.2008
+01.01.2021
 01.01.2011
 01.01.2011
 01.01.2010
@@ -3548,6 +3554,7 @@ Source (ROF depuis 2002)
 2009_096
 2009_096
 2008_001
+2020_193
 2009_096
 2009_096
 2009_099

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "121.1"
 title: "Grossratsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192451/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4520"
 format: "pdf"
 ---
 
 121.1
 Grossratsgesetz (GRG)
-vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2020)
+vom 06.09.2006 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -619,7 +619,6 @@ es wird ihr oder ihm während 6 Monaten eine Abgangsentschädigung in der
 Höhe des Gehalts ausbezahlt. Der während dieser Zeit erzielte Verdienst wird
 von der Entschädigung abgezogen, wenn er von einem Gehalt stammt, das
 der Staat zahlt oder subventioniert.
-
 13
 
 121.1
@@ -867,7 +866,8 @@ gehören mindestens:
 a) die Kantonsverfassung;
 b) die Gesetzgebung über den Grossen Rat;
 c) die Gesetzgebung über die Ausübung der politischen Rechte;
-d) der Parlamentsleitfaden.
+d) der Parlamentsleitfaden;
+e) die Gesetzgebung über die Politikfinanzierung.
 2
 Die Mitglieder des Grossen Rates erhalten von Amtes wegen die gedruckte
 Fassung des Amtlichen Tagblatts der Sitzungen des Grossen Rates. Wenn sie
@@ -899,13 +899,16 @@ b) Es muss besondere Verbindungen zu privaten und öffentlichen Interessen offen
 c) Es muss in den Fällen, die in der Gesetzgebung vorgesehen sind, in den
 Ausstand treten.
 d) Es muss die Würde seines Amtes wahren.
-e) Es muss das Amtsgeheimnis wahren.
 
 19
 
 121.1
 
 Grossratsgesetz
+
+e)
+
+Es muss das Amtsgeheimnis wahren.
 
 Art. 54
 Bei Abwesenheit
@@ -1176,7 +1179,6 @@ Das Sekretariat registriert die Motion und überweist sie sofort nach der Begrü
 3
 Wenn nötig überweist das Sekretariat mehrere eingegangene Motionen
 gemeinsam; sie müssen spätestens bis zum Ende der nächsten Session überwiesen werden.
-
 25
 
 121.1
@@ -1429,7 +1431,6 @@ der Staatsrechnung;
 Grossratsgesetz
 
 c)
-
 d)
 
 3.5
@@ -3171,6 +3172,7 @@ Beschluss
 15.11.2017
 15.11.2017
 18.11.2020
+16.12.2020
 
 Berührtes Element
 Erlass
@@ -3215,6 +3217,7 @@ Art. A1-2
 Art. A1-3
 Art. A1-2 Abs. 1, b),
 1.
+Art. 51 Abs. 1, e)
 
 Änderungstyp
 Grunderlass
@@ -3345,26 +3348,20 @@ Quelle (ASF seit 2002)
 2017_095
 2020_155
 
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
+eingefügt
 
-Änderungstyp
-Grunderlass
+01.01.2021
 
-Beschluss
-06.09.2006
+2020_193
 
 69
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2007
-2006_099
 
 121.1
 
 Grossratsgesetz
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
 Art. 2a
 Art. 13
 Art. 15
@@ -3374,6 +3371,7 @@ Art. 16
 Art. 23
 Art. 31
 Art. 34
+Art. 51 Abs. 1, e)
 Art. 55
 Art. 56
 Art. 59
@@ -3408,6 +3406,7 @@ Art. A1-2 Abs. 1, b),
 Art. A1-3
 
 Änderungstyp
+Grunderlass
 eingefügt
 geändert
 geändert
@@ -3417,6 +3416,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -3449,6 +3449,7 @@ geändert
 geändert
 
 Beschluss
+06.09.2006
 09.10.2008
 04.10.2016
 11.09.2009
@@ -3458,6 +3459,7 @@ Beschluss
 09.09.2009
 09.09.2009
 08.01.2008
+16.12.2020
 09.09.2009
 09.09.2009
 11.09.2009
@@ -3490,6 +3492,7 @@ Beschluss
 18.11.2020
 
 Inkrafttreten
+01.01.2007
 01.01.2009
 01.12.2016
 01.01.2010
@@ -3499,6 +3502,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2008
+01.01.2021
 01.01.2011
 01.01.2011
 01.01.2010
@@ -3531,6 +3535,7 @@ Inkrafttreten
 01.01.2020
 
 Quelle (ASF seit 2002)
+2006_099
 2008_118
 2016_122
 2009_099
@@ -3540,6 +3545,7 @@ Quelle (ASF seit 2002)
 2009_096
 2009_096
 2008_001
+2020_193
 2009_096
 2009_096
 2009_099
