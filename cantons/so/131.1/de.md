@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2019-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4796/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/4976/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2019)
+Vom 16.02.1992 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -664,7 +664,7 @@ beschliesst:
 
 <sup>1</sup> In der Gemeindeordnung kann ein Teil der Stimmberechtigten ermächtigt werden, dem Gemeindeparlament schriftlich Vorschläge zu unterbreiten.
 
-<sup>2</sup> Die Vorschläge sind wie Motionen oder Postulate eines Mitgliedes des Gemeindeparlamentes zu behandeln.
+<sup>2</sup> Die Vorschläge sind wie Aufträge eines Mitgliedes des Gemeindeparlamentes zu behandeln.\*
 
 <sup>3</sup> In der Gemeindeordnung kann vorgesehen werden, dass der Vorschlag auch mündlich begründet werden kann.
 
@@ -697,6 +697,14 @@ beschliesst:
 ###### § 93 2. Weitere Befugnisse
 
 <sup>1</sup> In der Gemeindeordnung können dem Gemeindeparlament weitere Befugnisse zugewiesen werden. Dabei ist festzulegen, ob sie übertragbar sind oder nicht.
+
+###### § 93<sup>bis</sup>\* II.<sup>bis</sup> Auftrag
+
+<sup>1</sup> Jedes Mitglied des Gemeindeparlaments kann ein Auftragsbegehren stellen.
+
+<sup>2</sup> Der Auftrag verlangt vom Gemeinderat, dem Gemeindeparlament einen Reglements- oder Beschlussesentwurf zu einem Gegenstand, für den das Gemeindeparlament zuständig ist, vorzulegen oder zu prüfen, ob zu einem Gegenstand ein Reglements- oder Beschlussesentwurf zu erarbeiten oder ob eine Massnahme zu treffen oder zu unterlassen sei.
+
+<sup>3</sup> Das Verfahren, die Dringlichkeit sowie die Berichterstattung zum Stand hängiger Vorstösse richten sich sinngemäss nach den §§ 45 bis 47.
 
 ###### § 94 III. Geschäftsvorbereitung
 
@@ -2037,6 +2045,8 @@ GS 92, 325
 | 30.11.2014 | 01.01.2016 | § 190<sup>bis</sup> Abs. 3 | geändert | GS 2014, 67 |
 | 11.05.2016 | 01.01.2017 | § 31<sup>bis</sup> | eingefügt | GS 2016, 17 |
 | 12.09.2018 | 01.01.2019 | § 175 Abs. 4 | eingefügt | GS 2018, 20 |
+| 27.09.2020 | 01.01.2021 | § 90 Abs. 2 | geändert | GS 2020, 57 |
+| 27.09.2020 | 01.01.2021 | § 93<sup>bis</sup> | eingefügt | GS 2020, 57 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2079,6 +2089,8 @@ GS 92, 325
 | § 89 Abs. 1, d) | 26.01.2005 | 01.11.2005 | geändert | - |
 | § 89 Abs. 1, e) | 26.01.2005 | 01.06.2005 | geändert | - |
 | § 89 Abs. 1, f) | 26.01.2005 | 01.06.2005 | aufgehoben | - |
+| § 90 Abs. 2 | 27.09.2020 | 01.01.2021 | geändert | GS 2020, 57 |
+| § 93<sup>bis</sup> | 27.09.2020 | 01.01.2021 | eingefügt | GS 2020, 57 |
 | § 103 | 26.01.2005 | 01.06.2005 | totalrevidiert | - |
 | § 103 Abs. 2 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
 | § 103 Abs. 3 | 05.11.2014 | 01.01.2016 | geändert | GS 2014, 61 |
