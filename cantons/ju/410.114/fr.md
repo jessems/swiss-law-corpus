@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.114"
 title: "Ordonnance concernant les mesures pédago-thérapeutiques"
 lang: "fr"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/51253/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9718"
 format: "pdf"
 ---
@@ -45,7 +45,8 @@ Terminologie
 Art. 2 Les termes utilisés dans la présente ordonnance pour désigner des
 personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-Demande
+Dépistage et
+demande8)
 
 Art. 3 1 Un dépistage des déficiences et troubles particuliers est réalisé au
 cours du parcours scolaire par l'enseignant, le psychologue ou le médecin
@@ -64,8 +65,8 @@ médical est requis au préalable.
 
 Le logopédiste ou le psychomotricien (ci-après : "le thérapeute") qui
 effectue le premier bilan adresse au Service de l'enseignement le formulaire
-usuel de demande de traitement, ou sa proposition de ne pas donner suite,
-accompagné de son rapport.
+usuel de demande de traitement accompagné de son rapport ou sa
+proposition de ne pas donner suite.8)
 SECTION 2 : Autorités compétentes et procédure
 Décision
 
@@ -73,15 +74,14 @@ Art. 4 1 Après avoir obtenu la proposition de la commission d'indication, le
 Service de l’enseignement décide de l’octroi des mesures pédagothérapeutiques (art. 35, al. 1, LEO).
 2 Le représentant légal est associé à la procédure de décision relative à
 
-l'attribution des mesures pédago-thérapeutiques. Il est également tenu
-compte de l'avis des enseignants concernés.
+l'attribution des mesures pédago-thérapeutiques.8)
 3
 
 En cas d'octroi de mesures pédago-thérapeutiques, le Service de
-l'enseignement informe la direction de l'établissement scolaire dans lequel
-le bénéficiaire est scolarisé. Celle-ci informe les enseignants concernés
-lorsque les mesures pédago-thérapeutiques ont une influence sur le
-parcours scolaire du bénéficiaire.
+l'enseignement informe, à des fins organisationnelles, la direction de
+l'établissement scolaire dans lequel le bénéficiaire est scolarisé. Celle-ci
+informe les enseignants concernés lorsqu'ils sont sollicités pour la mise en
+place de ces mesures.8)
 Commission
 d'indication
 a) Composition
@@ -139,10 +139,12 @@ d'octroyer ou non une mesure pédago-thérapeutique.
 
 ou renforcée, elle indique les modalités de mise en œuvre qu'elle
 recommande.
-Crédit-temps
+Durée initiale et
+crédit-temps8)
 
 Art. 9 1 Le Service de l’enseignement alloue les mesures pédagothérapeutiques sous forme d’un crédit-temps, représentant une durée
 totale d’heures facturables sur la période concernée.
+1bis La durée initiale d'une mesure pédago-thérapeutique est de deux ans.9)
 2 Le crédit-temps comprend toutes les séances de traitement, de bilan et
 
 de réseau, y compris en l'absence du bénéficiaire.
@@ -159,13 +161,23 @@ préparation n'est pas déduit du crédit-temps.5)
 
 410.114
 
+Répartition des
+crédits-temps
+
+Art. 9a9) Dans le cadre de l'organisation de sa pratique, le thérapeute doit
+respecter les limitations suivantes :
+a) l'ensemble des crédits-temps des mesures assumées par le thérapeute
+est de 1 575 heures facturables au maximum par année;
+b) le crédit-temps hebdomadaire est de 35 heures au maximum.
+
 Prolongation de la
 mesure
 
-Art. 10 1 Avant l'échéance de la période concernée, le thérapeute procède
-à une évaluation et examine si les objectifs thérapeutiques sont atteints. A
-défaut, il adresse au Service de l'enseignement une proposition écrite et
-motivée de prolongation de la mesure.
+Art. 10 1 Au moins un mois avant l'échéance de la mesure initiale, le
+thérapeute procède à une évaluation et examine si les objectifs
+thérapeutiques sont atteints. A défaut, il adresse au Service de
+l'enseignement une proposition écrite et motivée de prolongation de la
+mesure.8)
 2
 
 Après avoir obtenu la proposition de la commission d'indication, le
@@ -173,30 +185,53 @@ Service de l'enseignement se prononce sur la demande de prolongation.
 En cas d'octroi, la prolongation est d'une année au maximum. L'octroi de
 prolongations supplémentaires est subordonné à la réalisation d'une
 expertise démontrant les besoins particuliers de l'enfant.6)
-Avant l’échéance de la prolongation,
-conformément à l'alinéa premier.
-3
+3 Au moins un mois avant l’échéance de la prolongation, le thérapeute
 
-le
-
-thérapeute
-
-procède
-
+procède conformément à l'alinéa premier.8)
 4 En cas de suspension du traitement (pause thérapeutique) n'excédant
 
 pas six mois, la période concernée est prolongée d'une durée équivalente,
 le crédit-temps restant inchangé. Au-delà de cette durée, les règles
 ordinaires de la prolongation s'appliquent.
+Nouvelle mesure
+
+Art. 10a9) L'octroi d'une nouvelle mesure n'est possible qu'après un délai
+de deux ans à compter de la fin de la mesure précédente.
+
 Thérapeutes
 accrédités
+a) Conditions de
+l'accréditation8)
 
-Art. 11 Les logopédistes et psychomotriciens chargés de la mise en
+Art. 11 1 Les logopédistes et psychomotriciens chargés de la mise en
 œuvre des mesures pédago-thérapeutiques doivent être au bénéfice d'une
 autorisation de pratiquer dans le Canton, conformément à l'article 3 de
 l'ordonnance du 2 octobre 2007 concernant l'exercice des professions de
 la santé3), ainsi qu'être accrédités par le Service de l'enseignement.
+2 Lors
 
+de l'accréditation d'un thérapeute, le Service de l'enseignement
+prend en compte les besoins des différents districts.9)
+b) Extinction de
+l'accréditation
+
+Art. 11a9) 1 L'accréditation s'éteint d'office :
+a) le premier jour du mois qui suit celui au cours duquel le thérapeute
+atteint l'âge de 70 ans;
+b) lorsque le thérapeute s'est vu retirer l'autorisation d'exercer;
+4
+
+410.114
+c) à la date pour laquelle le thérapeute a décidé de cesser son activité; le
+thérapeute communique sa décision au Service de l'enseignement au
+moins six mois avant cette échéance.12)
+2 …13)
+3 L'accréditation
+
+peut être retirée si le thérapeute a commis des actes
+graves ou répétés qui, selon les règles de la bonne foi, ne permettent pas
+au Service de l'enseignement de continuer à prendre en charge les
+prestations de celui-ci.
 Caractère
 économique et
 opportunité du
@@ -220,10 +255,6 @@ Art. 14 1 L'organisation et la mise en œuvre de mesures pédagothérapeutiques 
 arrêtés par l'Etat.
 2 Un décompte de prestations est établi régulièrement.
 
-4
-
-410.114
-
 SECTION 3 : Rémunération des thérapeutes
 Facturation
 
@@ -235,14 +266,20 @@ celui-ci.
 
 pédago-thérapeutique n'est nécessaire (bilan sans suite), le Service de
 l'enseignement prend en charge les frais effectifs de ce bilan jusqu'à
-concurrence de trois heures. Le rapport est indemnisé en sus de manière
-forfaitaire à hauteur de 50 francs.
+concurrence de deux heures.8)
 3 Lorsque la commission d’indication indique qu’aucune mesure pédago-
 
 thérapeutique n’est nécessaire, le Service de l'enseignement prend en
 charge les frais effectifs du thérapeute jusqu'à concurrence de six heures.
 Le rapport est indemnisé en sus de manière forfaitaire à hauteur de 100
 francs.
+
+5
+
+410.114
+4 Les prestations effectuées en dehors des limites prévues à l'article 9a ne
+
+sont pas prises en charge.9)
 Rémunération
 a) Séances
 individuelles
@@ -267,17 +304,10 @@ le nombre de thérapeutes.
 
 c) Stagiaires
 
-Art. 18 1 Les tarifs horaires mentionnés ci-dessus (art. 16 et 17)
+Art. 188) Les tarifs horaires mentionnés ci-dessus (art. 16 et 17)
 s'appliquent également lorsque la séance est assurée par un stagiaire
-inscrit au Master en logopédie. Dans ce cas, le temps effectif de la
-prestation vient en déduction du crédit-temps octroyé au thérapeute.
-2 Par stagiaire, on entend une personne en formation liée par un contrat
-
-avec une université suisse.
-
-5
-
-410.114
+inscrit au Master en logopédie d'une université suisse. Dans ce cas, le
+temps effectif de la prestation vient en déduction du crédit-temps.
 
 Absence injustifiée
 
@@ -293,14 +323,19 @@ Art. 20 1 Les décisions rendues avant l’entrée en vigueur de la présente
 ordonnance conservent leur validité quant à la durée des mesures et à la
 périodicité de celles-ci.
 2 Leur financement est réglé conformément à la présente ordonnance.
+3 …11)
+
+6
+
+410.114
 
 Moratoire
 
-Art. 217) Sous réserve du départ de thérapeutes accrédités, le Service de
-l'enseignement n'accrédite plus de prestataires de mesures pédagothérapeutiques supplémentaires jusqu'à l'entrée en vigueur de la
+Art. 217)8) Sous réserve du départ de thérapeutes accrédités, le Service
+de l'enseignement n'accrédite plus de prestataires de mesures pédagothérapeutiques supplémentaires jusqu'à l'entrée en vigueur de la
 législation mettant en œuvre le concept jurassien de pédagogie
-spécialisée, mais au plus tard jusqu'au 30 septembre 2019. Ceci vaut
-également pour leurs employés.
+spécialisée, mais au plus tard jusqu'au 31 juillet 2021. Ceci vaut également
+pour leurs employés.
 
 Voies de droit
 
@@ -314,10 +349,6 @@ droit en vigueur
 Art. 23 L'arrêté du Gouvernement du 15 novembre 2005 fixant les
 modalités d'attribution et de rémunération des prestations de logopédie
 ordonnées par le Service de l'enseignement est abrogé.
-
-6
-
-410.114
 
 Entrée en vigueur
 
@@ -338,6 +369,8 @@ Le chancelier : Jean-Christophe Kübler
 
 7)
 
+8)
+
 RSJU 410.105
 RSJU 410.11
 RSJU 811.213
@@ -348,9 +381,23 @@ Nouvelle teneur selon le ch. I de l'ordonnance du 3 juillet 2018, en vigueur dep
 1er août 2018
 Nouvelle teneur selon le ch. I de l'ordonnance du 2 juillet 2019, en vigueur depuis le
 1er août 2019
+Nouvelle teneur selon le ch. I de l'ordonnance du 3 septembre 2019, en vigueur depuis
+le 1er janvier 2021
 
 7
 
 410.114
+
+9)
+
+Introduit par le ch. I de l'ordonnance du 3 septembre 2019, en vigueur depuis le
+1er janvier 2021
+10) RS 831.10
+11) Introduit par le ch. I de l'ordonnance du 3 septembre 2019. Abrogé par le ch. I de
+l'ordonnance du 10 décembre 2019, en vigueur depuis le 1er janvier 2021
+12) Nouvelle teneur selon le ch. I de l'ordonnance du 10 décembre 2019, en vigueur depuis
+le 1er janvier 2021
+13) Abrogé par le ch. I de l'ordonnance du 10 décembre 2019, en vigueur depuis le
+1er janvier 2021
 
 8
