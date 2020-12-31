@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189577/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199185/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Angebote zur sozialen Integration (ASIV)
-vom 02.11.2011 (Stand 01.08.2020)
+vom 02.11.2011 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 71a Absatz 2 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1),
@@ -1378,7 +1378,7 @@ Höchstbetrag der anrechenbaren Beiträge
 Der in den Ermächtigungen festgelegte Höchstbetrag besteht aus *
 a*
 
-einem Grundbetrag von 80.25 Franken multipliziert mit der Anzahl Kinder
+einem Grundbetrag von 80.57 Franken multipliziert mit der Anzahl Kinder
 und Jugendliche bis zum vollendeten zwanzigsten Altersjahr des entsprechenden Einzugsgebiets,
 b
 einem Zusatzbetrag gemäss Soziallastenindex und
@@ -2029,6 +2029,7 @@ Beschluss
 03.02.2020
 20.05.2020
 20.05.2020
+29.01.2021
 
 32
 Inkrafttreten
@@ -2069,6 +2070,7 @@ Inkrafttreten
 01.01.2020
 01.08.2020
 01.08.2020
+01.01.2021
 
 Element
 Art. 34g
@@ -2108,6 +2110,7 @@ Titel T5
 Art. T5-1
 Art. 43a Abs. 2
 Art. 43a Abs. 2a
+Art. 59 Abs. 1, a
 
 Änderung
 eingefügt
@@ -2147,6 +2150,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 
 BAG-Fundstelle
 19-009
@@ -2186,6 +2190,7 @@ BAG-Fundstelle
 20-017
 20-052
 20-052
+21-012
 
 33
 
@@ -2672,6 +2677,7 @@ Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
 Art. 59 Abs. 1, a
+Art. 59 Abs. 1, a
 Art. 60
 Titel T1
 Art. T1-1
@@ -2712,6 +2718,7 @@ Beschluss
 09.02.2018
 08.02.2019
 03.02.2020
+29.01.2021
 13.12.2017
 16.11.2016
 16.11.2016
@@ -2751,6 +2758,7 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2019
 01.01.2017
 01.01.2017
@@ -2782,6 +2790,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2829,6 +2838,7 @@ BAG-Fundstelle
 18-017
 19-005
 20-017
+21-012
 17-071
 16-083
 16-083
