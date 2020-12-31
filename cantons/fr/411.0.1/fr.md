@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "411.0.1"
 title: "Gesetz über die obligatorische Schule"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/25493/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5635"
 format: "pdf"
 ---
 
 411.0.1
 Loi sur la scolarité obligatoire (loi scolaire, LS)
-du 09.09.2014 (version entrée en vigueur le 01.01.2020)
+du 09.09.2014 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'Accord intercantonal du 14 juin 2007 sur l'harmonisation de la scolarité
@@ -209,8 +209,7 @@ L'Etat s'engage à promouvoir l'apprentissage approfondi des langues, à savoir,
 de l'apprentissage des langues.
 2
 Afin de tirer profit de la situation privilégiée due à la présence de deux
-langues nationales dans le canton, le Conseil d'Etat met en oeuvre des dispositifs particuliers pour favoriser le bilinguisme dès la première année de scolarisation. La Direction en fixe les modalités et les conditions. Elle veille à
-leur mise en application.
+langues nationales dans le canton, le Conseil d'Etat met en œuvre des dispositifs, en particulier l'enseignement par immersion, pour favoriser le bilinguisme dès la première année de scolarisation. La Direction en fixe les modalités et les conditions. Elle veille à leur mise en application.
 3
 L'Etat reconnaît l'importance de la langue première pour les élèves dont la
 langue familiale est différente de la langue de scolarisation. Cette dimension
@@ -440,7 +439,7 @@ Les parents sont entendus préalablement à toute décision affectant ou pouvant
 Art. 31
 Conseil des parents
 1
-Chaque établissement comprend un conseil des parents composé d'une majorité de parents d'élèves (fréquentant l'établissement), du ou de la responsable d'établissement primaire ou, au cycle d'orientation, du directeur ou de la
+Chaque établissement comprend un conseil des parents composé d'une majorité de parents d'élèves (fréquentant l'établissement), du directeur ou de la
 directrice, de personnes représentant les autorités communales et d'une personne au moins représentant le corps enseignant.
 
 9
@@ -555,6 +554,8 @@ Le Conseil d'Etat édicte des dispositions sur le contenu, les critères et la
 communication de l'évaluation. Il définit également les cas dans lesquels des
 objectifs d'apprentissage particuliers et des règles d'évaluation particulières
 peuvent s'appliquer.
+4
+Le contenu des bulletins scolaires se réfère au plan d'études de la région linguistique concernée.
 3
 
 Art. 38
@@ -576,8 +577,7 @@ Les sanctions disciplinaires doivent avoir un caractère éducatif. Elles respec
 La sanction disciplinaire la plus grave est l'exclusion temporaire des cours
 et, durant la prolongation de la scolarité, l'exclusion définitive. L'exclusion
 des cours pour une durée de deux semaines par année scolaire est décidée par
-le ou la responsable d'établissement primaire et, au cycle d'orientation, par le
-directeur ou la directrice. Au-delà, pour une durée maximale de quatre semaines supplémentaires par année scolaire et pour une exclusion définitive,
+le directeur ou la directrice. Au-delà, pour une durée maximale de quatre semaines supplémentaires par année scolaire et pour une exclusion définitive,
 l'exclusion est décidée par l'inspecteur ou l'inspectrice scolaire.
 4
 Le Conseil d'Etat édicte des dispositions sur les sanctions, la compétence et
@@ -714,9 +714,7 @@ fin d'études.
 Art. 48
 Consultation
 1
-Le corps enseignant est consulté par le ou la responsable d'établissement
-primaire et le directeur ou la directrice dans les affaires scolaires importantes
-de portée générale en lien avec l'établissement.
+Le corps enseignant est consulté par le directeur ou la directrice dans les affaires scolaires importantes de portée générale en lien avec l'établissement.
 2
 Il peut soumettre des propositions.
 Art. 49
@@ -738,6 +736,8 @@ Direction d'établissement – Principes
 1
 Un établissement scolaire est constitué d'un minimum de huit classes localisées dans un ou plusieurs bâtiments, formant, à l'intérieur d'un cercle scolaire,
 une école primaire ou une école du cycle d'orientation complète et durable.
+2
+L'établissement est placé sous l'autorité d'un directeur ou d'une directrice.
 
 15
 
@@ -745,21 +745,19 @@ une école primaire ou une école du cycle d'orientation complète et durable.
 
 Scolarité obligatoire - L
 
-L'établissement est placé sous l'autorité d'un ou d'une responsable d'établissement à l'école primaire et d'un directeur ou d'une directrice à l'école du
-cycle d'orientation.
-3
 Lorsque la configuration du cercle scolaire permet de créer plusieurs établissements au sens de l'alinéa 1, chacun groupant en un lieu unique les huit
 classes concernées, chaque établissement peut être placé sous l'autorité d'un
-ou d'une responsable d'établissement primaire ou d'un directeur ou d'une directrice. Dans ce cas, la cohérence de l'organisation scolaire entre les établissements doit être assurée.
-2
+directeur ou d'une directrice. Dans ce cas, la cohérence de l'organisation scolaire entre les établissements doit être assurée.
+3
 
 Art. 51
 Direction d'établissement – Fonction
 1
-Le ou la responsable d'établissement primaire et le directeur ou la directrice
-sont responsables de l'organisation, du fonctionnement et de la gestion administrative et pédagogique de leur établissement, de la conduite du personnel,
-de la qualité de l'enseignement et de l'éducation ainsi que de la collaboration
-avec les partenaires de l'école auprès desquels ils représentent l'établissement.
+Le directeur ou la directrice d'école primaire et le directeur ou la directrice
+d'école du cycle d'orientation (en abrégé: le directeur ou la directrice) sont
+responsables de l'organisation, du fonctionnement et de la gestion administrative et pédagogique de leur établissement, de la conduite du personnel, de la
+qualité de l'enseignement et de l'éducation ainsi que de la collaboration avec
+les partenaires de l'école auprès desquels ils représentent l'établissement.
 2
 Ils dirigent leur établissement conformément aux principes énoncés dans la
 présente loi et au descriptif de fonction approuvé par le Conseil d'Etat.
@@ -784,6 +782,13 @@ est dispensée ainsi que du développement de l'école dans ses aspects pédagog
 2
 Il ou elle accomplit sa mission conformément aux principes énoncés dans la
 présente loi et au descriptif de fonction approuvé par le Conseil d'Etat.
+Art. 54
+Statut et formation
+1
+Les directeurs et directrices et les inspecteurs et inspectrices scolaires sont
+soumis à la législation sur le personnel de l'Etat dans la mesure où la présente
+loi ou des dispositions d'exécution ne fixent pas de prescriptions particulières
+ou complémentaires.
 
 16
 
@@ -791,22 +796,16 @@ présente loi et au descriptif de fonction approuvé par le Conseil d'Etat.
 
 Scolarité obligatoire - L
 
-Art. 54
-Statut et formation
-1
-Les responsables d'établissement primaire, les directeurs et directrices et les
-inspecteurs et inspectrices scolaires sont soumis à la législation sur le personnel de l'Etat dans la mesure où la présente loi ou des dispositions d'exécution
-ne fixent pas de prescriptions particulières ou complémentaires.
-2
 Ils doivent être titulaires d'un diplôme d'enseignement reconnu par la CDIP
 et être au bénéfice de plusieurs années d'expérience de l'enseignement ainsi
 que d'une formation complémentaire adéquate.
+2
+
 Art. 55
 Conférences des autorités scolaires
 1
-Les responsables d'établissement primaire, les directeurs et directrices et les
-inspecteurs et inspectrices scolaires de chaque région linguistique forment
-des conférences.
+Les directeurs et directrices et les inspecteurs et inspectrices scolaires de
+chaque région linguistique forment des conférences.
 2
 Les conférences servent à la coordination des activités des autorités scolaires et contribuent au pilotage du système scolaire.
 3
@@ -836,36 +835,36 @@ Dans leur activité de gestion, elles doivent notamment:
 a) édicter un règlement scolaire;
 b) mettre à disposition les locaux et installations scolaires, les équiper, les
 entretenir et en assurer la gestion courante;
-
+c) engager le personnel administratif et technique nécessaire au bon fonctionnement de l'établissement;
+d) procurer aux élèves et au corps enseignant le matériel scolaire nécessaire;
+e) créer et gérer une bibliothèque ou en permettre facilement et gratuitement l'accès aux élèves;
 17
 
 411.0.1
 
 Scolarité obligatoire - L
 
-c)
-
-engager le personnel administratif et technique nécessaire au bon fonctionnement de l'établissement;
-d) procurer aux élèves et au corps enseignant le matériel scolaire nécessaire;
-e) créer et gérer une bibliothèque ou en permettre facilement et gratuitement l'accès aux élèves;
 f)
+g)
+h)
+
 approuver l'organisation de l'année scolaire;
-g) pourvoir au transport des élèves;
-h) proposer un accueil extrascolaire des élèves, conformément à la législation spéciale, en portant une attention particulière aux transports.
+pourvoir au transport des élèves;
+proposer un accueil extrascolaire des élèves, conformément à la législation spéciale, en portant une attention particulière aux transports.
 2bis
 Par analogie avec l'article 26 al. 3bis à 3quater de la loi du 17 octobre 2001
 sur le personnel de l'Etat, les communes peuvent, en tant qu'autorité d'engagement, exiger, pour toute fonction ou activité impliquant des contacts réguliers avec des personnes mineures, un extrait spécial du casier judiciaire, au
 sens de l'article 371a du code pénal suisse, ou, pour les ressortissants et ressortissantes étrangers, un document équivalent.
 3
-Les communes collaborent étroitement avec les responsables d'établissement primaire et les directeurs et directrices dans l'accomplissement de leurs
-tâches.
+Les communes collaborent étroitement avec les directeurs et directrices
+dans l'accomplissement de leurs tâches.
 Art. 58
 Commission scolaire
 1
 Les conseils communaux peuvent instituer une commission scolaire dont ils
 fixent la composition, le fonctionnement et les attributions déléguées. Le cas
-échéant, le ou la responsable d'établissement primaire ou, au cycle d'orientation, le directeur ou la directrice y participe avec voix consultative et droit de
-proposition.
+échéant, le directeur ou la directrice y participe avec voix consultative et droit
+de proposition.
 Art. 59
 Cercles scolaires – Principes
 1
@@ -879,13 +878,6 @@ aux conditions de l'alinéa 1.
 3
 Le Conseil d'Etat peut autoriser une collaboration intercommunale avec des
 communes d'autres cantons. Il convient avec les cantons et communes intéressés des règles applicables et approuve les accords de collaboration.
-
-18
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 60
 Cercles scolaires – Délimitations
 1
@@ -895,6 +887,12 @@ Toutefois, si l'intérêt de l'école l'exige ou en cas de désaccord entre comm
 3
 Lorsque le cercle scolaire comprend plusieurs établissements au sens de l'article 50, les communes en fixent les limites géographiques, sous réserve de
 ratification par la Direction.
+18
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 61
 Collaboration intercommunale
 1
@@ -912,7 +910,8 @@ communaux sont exercées par un comité intercommunal composé des
 conseillers communaux ou conseillères communales en charge des écoles de
 chaque commune du cercle.
 4
-En cas d'association de communes, le ou la responsable d'établissement primaire ou, au cycle d'orientation, le directeur ou la directrice participe au comité de direction avec voix consultative et droit de proposition.
+En cas d'association de communes, le directeur ou la directrice participe au
+comité de direction avec voix consultative et droit de proposition.
 5
 La collaboration intercommunale est régie par la législation sur les communes.
 Art. 62
@@ -921,13 +920,6 @@ Consultation
 Les communes sont consultées par la Direction dans les affaires scolaires
 touchant à leur cercle scolaire. Elles sont également consultées sur les projets
 de lois ou de règlements qui présentent pour elles un intérêt particulier.
-
-19
-
-411.0.1
-
-Scolarité obligatoire - L
-
 8 Services de logopédie, psychologie et psychomotricité
 Art. 63
 Tâches des communes
@@ -946,8 +938,15 @@ son casier judiciaire.
 Le service collabore avec les parents, le corps enseignant, le service médico-scolaire et toute personne intervenant auprès de l'élève.
 4
 La prestation doit être dispensée, en principe, sur le lieu de scolarisation.
+19
+
+411.0.1
+
+Scolarité obligatoire - L
 5
+
 Le Conseil d'Etat édicte les dispositions d'exécution nécessaires.
+
 Art. 64
 Accord des parents et gratuité
 1
@@ -962,13 +961,6 @@ Les communes supportent les frais de logopédie, psychologie et psychomotricité
 L'Etat alloue aux communes une subvention de 50 % de leurs frais afférents
 à l'accomplissement normal des tâches définies par la loi. La Direction fixe,
 par année civile, le montant des subventions aux communes.
-
-20
-
-411.0.1
-
-Scolarité obligatoire - L
-
 9
 
 Financement de l'école
@@ -993,8 +985,17 @@ L'ensemble des communes supporte 50 % des frais scolaires communs,
 comprenant:
 a) les frais de traitement du corps enseignant et les charges y relatives;
 b) les frais de traitement du personnel socio-éducatif et les charges y relatives;
-c) les frais des mesures liées à la prise de la retraite du corps enseignant et
+c)
+
+les frais des mesures liées à la prise de la retraite du corps enseignant et
 du personnel socio-éducatif avant l'âge limite;
+
+20
+
+411.0.1
+
+Scolarité obligatoire - L
+
 d)
 
 les indemnités de déplacement du corps enseignant et du personnel socio-éducatif itinérants;
@@ -1009,13 +1010,6 @@ g) les frais de traitement du personnel des classes relais et les charges y rela
 classes ainsi que les frais de fournitures et d'activités scolaires.
 2
 L'Etat supporte 50 % des frais scolaires communs.
-
-21
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 68
 Frais scolaires communs – Répartition intercommunale
 1
@@ -1044,6 +1038,12 @@ En plus de sa participation fixée à l'article 72, l'Etat assume l'entier des f
 de traitement des autorités scolaires et des charges y relatives ainsi que les
 frais des moyens d'enseignement reconnus et des fournitures scolaires, y
 compris leur gestion administrative.
+21
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 72
 Frais répartis entre l'Etat et les communes – Répartition
 1
@@ -1057,14 +1057,7 @@ des frais de traitement du personnel des classes relais et des charges y
 relatives, des frais de location, d'équipement et de fonctionnement de
 ces classes ainsi que des frais de fournitures et d'activités scolaires;
 e) la participation éventuelle à la rémunération de l'enseignement religieux;
-22
-
-411.0.1
-
-Scolarité obligatoire - L
-
 f)
-
 les frais de scolarisation d'élèves admis par convention intercantonale
 dans un établissement du cycle d'orientation d'un autre canton; les participations reçues des autres cantons sont à l'inverse reversées en partie
 aux communes du cercle scolaire accueillant l'élève.
@@ -1089,6 +1082,13 @@ Art. 75
 Constructions scolaires
 1
 L'octroi de subventions pour les constructions scolaires est régi par la législation spéciale.
+
+22
+
+411.0.1
+
+Scolarité obligatoire - L
+
 10 Enseignement privé
 10.1 Ecoles privées
 Art. 76
@@ -1102,16 +1102,7 @@ b) que l'école dispose de locaux adéquats et d'équipements suffisants;
 c) que la formation dispensée est équivalente à celle des écoles publiques
 et permet l'atteinte des objectifs fixés par les plans d'études en vigueur à
 l'école publique; l'article 37 al. 2 s'applique aux élèves des écoles privées; l'article 77 al. 3 est réservé;
-
-23
-
-411.0.1
-
-Scolarité obligatoire - L
-
-d)
-
-que l'enseignement et l'éducation respectent les droits fondamentaux de
+d) que l'enseignement et l'éducation respectent les droits fondamentaux de
 la personne.
 3
 Les membres de la direction et du corps enseignant doivent présenter un extrait du casier judiciaire à la Direction.
@@ -1135,7 +1126,12 @@ Art. 78
 Surveillance
 1
 Les écoles privées sont placées sous la surveillance de la Direction.
-2
+23
+
+411.0.1
+
+Scolarité obligatoire - L
+
 La Direction peut exiger de la direction d'école les renseignements et les documents nécessaires et charger une personne la représentant de visiter les locaux, d'assister à l'enseignement et de procéder à l'évaluation des élèves.
 3
 Tout changement au sein de la direction ou du corps enseignant et tout
@@ -1146,6 +1142,8 @@ L'école privée est soumise à l'obligation de transmettre les données requise
 par le système d'information statistique suisse.
 5
 Si l'obligation de renseigner ou de communiquer n'est pas respectée, la Direction peut limiter, assortir de charges ou retirer son autorisation.
+2
+
 Art. 79
 Financement
 1
@@ -1153,13 +1151,6 @@ Les parents supportent les frais de scolarisation de leur enfant dans une
 école privée.
 2
 L'Etat n'octroie aucune subvention aux écoles privées.
-
-24
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 80
 
 Recours aux services de logopédie, psychologie et psychomotricité, et santé des élèves
@@ -1187,11 +1178,18 @@ l'école publique. L'article 37 al. 2 s'applique aux enfants concernés. L'artic
 77 al. 3, appliqué par analogie, est réservé.
 5
 Les programmes d'enseignement à distance ne sont pas reconnus.
-6
+24
+
+411.0.1
+
+Scolarité obligatoire - L
+
 L'enseignement et l'éducation respectent les droits fondamentaux de la personne.
 7
 L'autorisation peut en tout temps être limitée, assortie de charges ou retirée
 si l'une des conditions d'octroi n'est plus remplie.
+6
+
 Art. 82
 Langue d'enseignement
 1
@@ -1206,18 +1204,11 @@ nécessaires et charger une personne la représentant d'assister à l'enseigneme
 et de procéder à l'évaluation des enfants.
 3
 Tout changement de précepteur ou préceptrice ou tout changement de programme d'enseignement doit être annoncé à la Direction.
-25
-
-411.0.1
-
-Scolarité obligatoire - L
-
+4
 Les parents sont soumis à l'obligation de transmettre les données requises
 par le système d'information statistique suisse.
 5
 Si l'obligation de renseigner ou de communiquer n'est pas respectée, la Direction peut limiter, assortir de charges ou retirer son autorisation.
-4
-
 Art. 84
 Financement
 1
@@ -1237,36 +1228,39 @@ Décisions du corps enseignant
 1
 Les décisions du corps enseignant, qui affectent ou peuvent affecter le statut
 de l'élève, peuvent, dans les dix jours dès leur notification, faire l'objet d'une
-réclamation écrite des parents auprès du ou de la responsable d'établissement
-primaire ou, au cycle d'orientation, auprès du directeur ou de la directrice.
+réclamation écrite des parents auprès du directeur ou de la directrice.
 2
 Les autorités de réclamation statuent à bref délai.
 3
 Le Conseil d'Etat règle la procédure de réclamation.
+
+25
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 87
 Décisions des autorités scolaires
 1
-Les décisions d'un ou d'une responsable d'établissement primaire, d'un directeur ou d'une directrice, d'un inspecteur ou d'une inspectrice scolaire, qui
-affectent ou peuvent affecter le statut de l'élève, peuvent, dans les dix jours
-dès leur notification, faire l'objet d'un recours des parents à la Direction.
+Les décisions d'un directeur ou d'une directrice, ou d'un inspecteur ou d'une
+inspectrice scolaire, qui affectent ou peuvent affecter le statut de l'élève,
+peuvent, dans les dix jours dès leur notification, faire l'objet d'un recours des
+parents à la Direction.
 2
 Sauf décision contraire de la Direction, le recours n'a pas d'effet suspensif.
 Art. 88
 Plainte des parents
 1
 Lorsque la voie de la réclamation ou du recours n'est pas ouverte, les parents peuvent porter plainte contre les actes ou les omissions d'un enseignant
-ou d'une enseignante, d'un ou d'une responsable d'établissement primaire,
-d'un directeur ou d'une directrice, d'un inspecteur ou d'une inspectrice scolaire, qui les atteignent personnellement et gravement, eux-mêmes ou leurs
-enfants, et qui violent des dispositions de la présente loi ou des règlements.
+ou d'une enseignante, d'un directeur ou d'une directrice, d'un inspecteur ou
+d'une inspectrice scolaire, qui les atteignent personnellement et gravement,
+eux-mêmes ou leurs enfants, et qui violent des dispositions de la présente loi
+ou des règlements.
 2
 L'autorité de plainte statue sur le bien-fondé de la plainte et en informe le
 plaignant ou la plaignante.
-26
-
-411.0.1
-
-Scolarité obligatoire - L
-
+3
 Les frais de procédure peuvent être mis à la charge de l'auteur-e d'une
 plainte téméraire ou abusive.
 4
@@ -1274,8 +1268,6 @@ Le plaignant ou la plaignante peut, dans les dix jours, recourir contre la déci
 procédure à sa charge.
 5
 Le Conseil d'Etat désigne les autorités de plainte et règle la procédure.
-3
-
 Art. 89
 Décisions communales
 1
@@ -1289,8 +1281,15 @@ Les différends entre communes, entre associations de communes ou entre
 communes et associations de communes sont tranchés conformément à la législation sur les communes.
 2
 Les différends entre une commune ou une association de communes et un
-ou une responsable d'établissement primaire, un directeur ou une directrice
-ou un inspecteur ou une inspectrice scolaire sont tranchés par la Direction.
+directeur ou une directrice ou un inspecteur ou une inspectrice scolaire sont
+tranchés par la Direction.
+
+26
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 91
 Décisions en matière de financement
 1
@@ -1313,12 +1312,6 @@ cercles scolaires.
 3
 Les amendes prononcées par la préfecture sont attaquables conformément à
 la loi sur la justice.
-27
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 93
 Décisions en matière de personnel
 1
@@ -1342,11 +1335,19 @@ Conseil d'Etat
 Le Conseil d'Etat exerce la haute surveillance en matière scolaire.
 2
 Il exerce les compétences que lui confère la législation scolaire.
-3
+
+27
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Il édicte les dispositions d'exécution nécessaires. Il peut déléguer cette compétence à la Direction dans des domaines particuliers.
 4
 Il prend les mesures utiles pour favoriser la collaboration et la coordination
 intercantonales.
+3
+
 Art. 96
 Direction et Services
 1
@@ -1366,18 +1367,11 @@ Elle veille à l'accomplissement par les communes des tâches qui leur incombent
 Elle accorde une attention particulière à la collaboration et à la coordination
 cantonales et intercantonales ainsi qu'aux relations et à la compréhension
 entre les communautés linguistiques cantonales et nationales.
-28
-
-411.0.1
-
-Scolarité obligatoire - L
-
+7
 Elle exerce les compétences qui sont attribuées à l'Etat et que la législation
 scolaire ne réserve pas expressément à une autre autorité.
 8
 Pour exécuter ses tâches, la Direction dispose de services.
-7
-
 13
 
 Dispositions transitoires et finales
@@ -1396,6 +1390,13 @@ Art. 99
 Conseil des parents (art. 31)
 1
 Les conseils des parents tels qu'ils sont prévus à l'article 31 doivent être institués au plus tard trois ans suivant l'entrée en vigueur de la présente loi.
+
+28
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Art. 100
 
 Cercles scolaires (art. 59), ententes, statuts et règlements (art. 57
@@ -1414,13 +1415,6 @@ avec l'entrée en vigueur de la présente loi, à moins que les conseils commu n
 Art. 102 Transports scolaires (art. 17)
 1
 Le financement des transports scolaires reste soumis au droit antérieur encore trois ans suivant l'entrée en vigueur de la présente loi.
-
-29
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 103 Ecoles privées (art. 76)
 1
 Les écoles privées au bénéfice d'une autorisation selon l'ancien droit doivent
@@ -1440,55 +1434,50 @@ Art. 104a Subvention forfaitaire
 Afin de soutenir les communes qui ont assumé, sans participation financière
 des parents, les fournitures et activités scolaires durant les années scolaires
 2018/19 et 2019/20, l'Etat contribue à leurs frais par le versement d'une subvention forfaitaire par élève et par année scolaire.
-2
+
+29
+
+411.0.1
+
+Scolarité obligatoire - L
+
 Le montant de la subvention est décidé par le Conseil d'Etat, sur la base des
 montants supportés par les communes. La Direction alloue la subvention en
 fonction des effectifs arrêtés au 15 mai pour chaque cercle scolaire.
 3
 Les articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al. 2 entrent en vigueur le
 1er janvier 2020 en vue de l'année scolaire 2020/21. 3)
+2
+
 Art. 105 Abrogations
 1
 Sont abrogés:
 a) la loi du 23 mai 1985 sur l'école enfantine, l'école primaire et l'école du
-cycle d'orientation (RSF 411.0.1), à l'exception des articles 6 al. 2, 88
-al. 1 let. c et 97 (transports scolaires) 4);
+cycle d'orientation (RSF 411.0.1);
 b) la loi du 12 septembre 2007 relative à la prise en charge de certains
 frais scolaires spéciaux (RSF 411.0.4);
 c) le décret du 13 décembre 2005 relatif au fonctionnement et au financement des classes relais et des mesures internes aux établissements scolaires (RSF 411.0.5).
-
-3)
-
-4)
-
-Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al.
-2 selon la modification du 27.03.2019.
-Voir Annexe 1.
-
-30
-
-411.0.1
-
-Scolarité obligatoire - L
-
 Art. 106 Entrée en vigueur et referendum
 1
-Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 5)
+Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi. 4)
 2
 La présente loi est soumise au referendum législatif. Elle est également soumise au referendum financier facultatif.
 
 ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 Annexe 1:
 
-5)
+3)
 
-Dispositions de la loi scolaire de 1985 relatives aux transports
-scolaires (art. 105 let. a)
+4)
 
+…
+
+Le présent alinéa fait référence à la teneur des articles 22 al. 2, 57 al. 2 let. d, 66 al. 2 et 71 al.
+2 selon la modification du 27.03.2019.
 Date d'entrée en vigueur: 1er août 2015, à l'exception de l'art. 18 al. 1 qui entre en vigueur le
 1er août 2016 (ACE 13.01.2015).
 
-31
+30
 
 411.0.1
 
@@ -1521,6 +1510,25 @@ Elément touché
 27.03.2019
 27.03.2019
 27.03.2019
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.12.2020
 
 Acte
 Art. 18
@@ -1545,6 +1553,25 @@ Art. 72 al. 3
 Art. 81 al. 2
 Art. 81 al. 3
 Art. 104a
+Art. 12 al. 2
+Art. 31 al. 1
+Art. 39 al. 3
+Art. 48 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 51 al. 1
+Art. 54 al. 1
+Art. 55 al. 1
+Art. 57 al. 3
+Art. 58 al. 1
+Art. 61 al. 4
+Art. 86 al. 1
+Art. 87 al. 1
+Art. 88 al. 1
+Art. 90 al. 2
+Art. 105 al. 1, a)
+Annexe 1
+Art. 37 al. 4
 
 Type de
 modification
@@ -1571,6 +1598,27 @@ introduit
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+
+31
 
 Entrée en
 vigueur
@@ -1597,32 +1645,27 @@ vigueur
 01.08.2019
 01.08.2019
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.08.2015
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2015
-01.08.2019
-01.08.2016
-01.01.2020
-01.07.2018
-01.08.2019
-01.01.2020
-01.07.2018
-01.07.2018
-01.01.2020
-01.08.2019
-01.01.2020
-
-Source (ROF depuis 2002)
-
 2014_068
 2014_068
 2014_068a
@@ -1646,7 +1689,29 @@ Source (ROF depuis 2002)
 2019_020
 2019_020
 2019_020
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_190
 
+411.0.1
+
+Scolarité obligatoire - L
 Tableau des modifications – Par article
 Elément touché
 Acte
@@ -1656,17 +1721,41 @@ Art. 10 al. 4
 Art. 10 al. 5
 Art. 10 al. 6
 Art. 12
+Art. 12 al. 2
 Art. 16 al. 2
 Art. 18
 Art. 22 al. 2
 Art. 23 al. 2
+Art. 31 al. 1
+Art. 37 al. 4
+Art. 39 al. 3
 Art. 41 al. 4
+Art. 48 al. 1
+Art. 50 al. 2
+Art. 50 al. 3
+Art. 51 al. 1
+Art. 54 al. 1
+Art. 55 al. 1
 Art. 57 al. 2, d)
 Art. 57 al. 2bis
+Art. 57 al. 3
+Art. 58 al. 1
+Art. 61 al. 4
 Art. 63 al. 2
 Art. 66 al. 2
 Art. 67 al. 1, g)
 Art. 71 al. 2
+Art. 72 al. 1, d)
+Art. 72 al. 3
+Art. 81 al. 2
+Art. 81 al. 3
+Art. 86 al. 1
+Art. 87 al. 1
+Art. 88 al. 1
+Art. 90 al. 2
+Art. 104a
+Art. 105 al. 1, a)
+Annexe 1
 
 Type de
 modification
@@ -1681,13 +1770,37 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-introduit
 modifié
 modifié
 introduit
 modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
 
 Adoption
 09.09.2014
@@ -1697,20 +1810,90 @@ Adoption
 27.03.2019
 27.03.2019
 13.03.2015
+15.09.2020
 27.03.2019
 09.09.2014
 27.03.2019
 17.11.2017
+15.09.2020
+15.12.2020
+15.09.2020
 27.03.2019
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
 27.03.2019
 17.11.2017
+15.09.2020
+15.09.2020
+15.09.2020
 17.11.2017
 27.03.2019
 27.03.2019
 27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+27.03.2019
+15.09.2020
+15.09.2020
+15.09.2020
+15.09.2020
+27.03.2019
+15.09.2020
+15.09.2020
 
 32
 
+Entrée en
+vigueur
+01.08.2015
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2015
+01.01.2021
+01.08.2019
+01.08.2016
+01.01.2020
+01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.08.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2020
+01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.07.2018
+01.01.2020
+01.08.2019
+01.01.2020
+01.08.2019
+01.08.2019
+01.08.2019
+01.08.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2019
+01.01.2021
+01.01.2021
+
+Source (ROF depuis 2002)
 2014_068
 2019_020
 2019_020
@@ -1718,97 +1901,38 @@ Adoption
 2019_020
 2019_020
 2014_068a
+2020_118
 2019_020
 2014_068
 2019_020
 2017_102
+2020_118
+2020_190
+2020_118
 2019_020
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
+2020_118
 2019_020
 2017_102
+2020_118
+2020_118
+2020_118
 2017_102
 2019_020
 2019_020
 2019_020
-
-411.0.1
-
-Scolarité obligatoire - L
-Elément touché
-Art. 72 al. 1, d)
-Art. 72 al. 3
-Art. 81 al. 2
-Art. 81 al. 3
-Art. 104a
-
-Type de
-modification
-modifié
-introduit
-modifié
-modifié
-introduit
-
-Adoption
-27.03.2019
-27.03.2019
-27.03.2019
-27.03.2019
-27.03.2019
-
-33
-
-Entrée en
-vigueur
-01.08.2019
-01.08.2019
-01.08.2019
-01.08.2019
-01.01.2019
-
-Source (ROF depuis 2002)
 2019_020
 2019_020
 2019_020
 2019_020
+2020_118
+2020_118
+2020_118
+2020_118
 2019_020
-
-411.0.1
-
-Loi scolaire
-
-ANNEXE 1
-Dispositions de la loi scolaire de 1985 relatives aux transports scolaires
-(art. 105 let. a)
-Dispositions de la loi du 23 mai 1985 sur l’école enfantine, l’école
-primaire et l’école du cycle d’orientation applicables en vertu de
-l’article 105 let. a de la loi scolaire du 9 septembre 2014.
-Art. 6
-
-Gratuité
-
-2 Lorsque la longueur ou le caractère particulièrement dangereux du trajet
-
-le justifie, les élèves bénéficient de transports gratuits. Le Conseil d’Etat
-fixe les conditions de la reconnaissance et de la gratuité des transports.
-Art. 88
-
-Frais scolaires communs
-a) Répartition entre les communes et l’Etat
-1 L’ensemble des communes supporte 65 % des frais scolaires communs,
-comprenant :
-c) les frais de transports qui sont gratuits au sens de l’article 6, à
-l’exception toutefois des frais de transports organisés en raison du
-caractère particulièrement dangereux du trajet ;
-
-Art. 97
-Transports
-1 Les communes du cercle scolaire supportent les frais de transports qui
-sont gratuits au sens de l’article 6.
-2 Lorsque le trajet n’est pas desservi par une entreprise au bénéfice d’une
-concession I et que le transport est effectué en vertu d’une concession II à
-un prix plus élevé que s’il était effectué en vertu d’une concession I, l’Etat
-prend en charge la différence entre le prix effectif du transport et le prix
-présumé d’un transport identique en vertu d’une concession I. La Direction
-décide, sur requête, du montant de la participation de l’Etat.
-
-1
+2020_118
+2020_118
