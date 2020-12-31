@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "412.011"
 title: "Standeskommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188147/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192505/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/970"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Standeskommissionsbeschluss zur
 Gymnasialverordnung
-vom 12. April 2016 (Stand 1. Januar 2020)
+vom 12. April 2016 (Stand 1. Januar 2021)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 3, Art. 12 und Art. 15 der Gymnasialverordnung vom
 30. November 1998 (GymV),
@@ -518,6 +518,26 @@ eingefügt
 
 2019-55
 
+15.12.2020
+
+01.01.2021
+
+Anhang 3
+
+aufgehoben
+
+2020-47
+
+15.12.2020
+
+01.01.2021
+
+Anhang 4
+
+eingefügt
+
+2020-47
+
 8
 
 412.011
@@ -615,6 +635,26 @@ eingefügt
 
 2019-55
 
+Anhang 3
+
+15.12.2020
+
+01.01.2021
+
+aufgehoben
+
+2020-47
+
+Anhang 4
+
+15.12.2020
+
+01.01.2021
+
+eingefügt
+
+2020-47
+
 9
 
 412.011-A1
@@ -622,13 +662,12 @@ eingefügt
 Kanton Appenzell Innerrhoden
 
 Anhang 1: Einstufungstabelle
-(Stand 1. Januar 2020)
+(Stand 1. Januar 2021)
 Für die im Standeskommissionsbeschluss festgelegten Einreihungen ist die
 nachstehende Einstufungstabelle massgebend:
 
-Gehaltsskala 2020
-Beschluss der Standeskommission vom 17. Dezember 2019
-
+Gehaltsskala 2021
+Beschluss der Standeskommission vom 15. Dezember 2020
 Kl.
 
 1
@@ -941,8 +980,6 @@ Kl.
 
 412.011-A1
 
-2
-
 Kanton Appenzell Innerrhoden
 
 Kl.
@@ -1076,6 +1113,8 @@ Kl.
 100'594
 
 101'188
+
+2
 
 10
 
