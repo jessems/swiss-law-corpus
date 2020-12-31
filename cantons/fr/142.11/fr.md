@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "142.11"
-title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2020"
+title: "Verordnung über den interkommunalen Finanzausgleich im Jahr 2021"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/142.11/versions/6111/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/142.11/versions/6596/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6138"
 format: "lexwork"
 ---
 
 142.11
 
-Ordonnance sur la péréquation financière intercommunale pour l'année 2020
+Ordonnance sur la péréquation financière intercommunale pour l'année 2021
 
-(OPFI 2020)
+(OPFI 2021)
 
-du 24.09.2019 (version entrée en vigueur le 01.01.2020)
+du 08.09.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -27,232 +27,227 @@ Arrête:
 
 ###### Art. 1 Indices du potentiel fiscal (art. 4 et 5 LPFI)
 
-<sup>1</sup> La liste des indices du potentiel fiscal (IPF) de chaque commune pour l'année 2020 fait l'objet de l'Annexe 1.
+<sup>1</sup> La liste des indices du potentiel fiscal (IPF) de chaque commune pour l'année 2021 fait l'objet de l'Annexe 1.
 
 ###### Art. 2 Montant de la péréquation des ressources (art. 6 LPFI)
 
-<sup>1</sup> La somme à répartir au titre de la péréquation des ressources pour l'année 2020 se monte à 30 664 234 francs.
+<sup>1</sup> La somme à répartir au titre de la péréquation des ressources pour l'année 2021 se monte à 31'618'375 francs.
 
 ###### Art. 3 Montants des communes contributrices et bénéficiaires de la péréquation des ressources (art. 7 et 8 LPFI)
 
-<sup>1</sup> La liste des montants à payer par les communes contributrices et des montants à recevoir par les communes bénéficiaires au titre de la péréquation des ressources pour l'année 2020 fait l'objet de l'Annexe 1.
+<sup>1</sup> La liste des montants à payer par les communes contributrices et des montants à recevoir par les communes bénéficiaires au titre de la péréquation des ressources pour l'année 2021 fait l'objet de l'Annexe 1.
 
-<sup>2</sup> Les montants calculés sur la base des effectifs de la population dite légale au 31 décembre 2018 sont définitifs.
+<sup>2</sup> Les montants calculés sur la base des effectifs de la population dite légale au 31 décembre 2019 sont définitifs.
 
 ###### Art. 4 Indices synthétiques des besoins (art. 11 à 13 LPFI)
 
-<sup>1</sup> La liste des indices synthétiques des besoins (ISB) de chaque commune pour l'année 2020 fait l'objet de l'Annexe 1.
+<sup>1</sup> La liste des indices synthétiques des besoins (ISB) de chaque commune pour l'année 2021 fait l'objet de l'Annexe 1.
 
 ###### Art. 5 Montant de la péréquation des besoins (art. 14 LPFI)
 
-<sup>1</sup> La somme à répartir au titre de la péréquation des besoins pour l'année 2020 se monte à 15 332 117 francs.
+<sup>1</sup> La somme à répartir au titre de la péréquation des besoins pour l'année 2021 se monte à 15'809'188 francs.
 
 ###### Art. 6 Montants de la péréquation des besoins (art. 16 LPFI)
 
-<sup>1</sup> La liste des montants à recevoir par chaque commune au titre de la péréquation des besoins pour l'année 2020 fait l'objet de l'Annexe 1.
+<sup>1</sup> La liste des montants à recevoir par chaque commune au titre de la péréquation des besoins pour l'année 2021 fait l'objet de l'Annexe 1.
 
-<sup>2</sup> Les montants calculés sur la base des effectifs de la population dite légale au 31 décembre 2018 sont définitifs.
+<sup>2</sup> Les montants calculés sur la base des effectifs de la population dite légale au 31 décembre 2019 sont définitifs.
 
 ###### Art. 7 Echéance des paiements et des versements (art. 18 al. 2 let. h LPFI)
 
-<sup>1</sup> Les montants dus par les communes contributrices au titre de la péréquation des ressources sont débités de leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2020.
+<sup>1</sup> Les montants dus par les communes contributrices au titre de la péréquation des ressources sont débités de leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2021.
 
-<sup>2</sup> Les montants versés aux communes bénéficiaires au titre de la péréquation des ressources et des besoins sont crédités sur leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2020.
+<sup>2</sup> Les montants versés aux communes bénéficiaires au titre de la péréquation des ressources et des besoins sont crédités sur leur compte courant ouvert auprès de l'Administration des finances, avec valeur au 30 juin 2021.
 
-# A1 ANNEXE 1 – Péréquation des ressources et des besoins pour l'année 2020 (art. 1, 3, 4 et 6)
+# A1 ANNEXE 1 – Péréquation des ressources et des besoins pour l'année 2021 (art. 1, 3, 4 et 6)
 
 ###### Art. A1-1 DISTRICT DE LA SARINE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Sarine pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Sarine pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Arconciel | 83,99 | 155'842 | 108,66 | 58'553 |
-| Autigny | 71,49 | 232'776 | 97,87 | 32'323 |
-| Avry | 130,93 | – 616'411 | 98,95 | 81'507 |
-| Belfaux | 81,29 | 630'046 | 108,15 | 198'785 |
-| La Brillaz | 83,21 | 352'358 | 104,36 | 107'411 |
-| Chénens | 75,33 | 216'606 | 106,50 | 48'739 |
-| Corminbœuf | 124,82 | – 694'200 | 100,44 | 121'437 |
-| Cottens | 80,05 | 308'787 | 117,76 | 128'436 |
-| Ependes | 79,33 | 230'885 | 91,19 | 33'329 |
-| Ferpicloz | 171,09 | – 201'342 | 102,91 | 13'552 |
-| Fribourg/Freiburg | 113,04 | – 5'176'304 | 104,66 | 2'031'926 |
-| Gibloux | 86,19 | 1'055'020 | 104,82 | 397'944 |
-| Givisiez | 132,58 | – 1'070'102 | 102,49 | 154'612 |
-| Granges-Paccot | 136,67 | – 1'426'610 | 102,45 | 182'846 |
-| Grolley | 81,26 | 363'679 | 92,08 | 60'199 |
-| Hauterive | 88,88 | 284'921 | 106,81 | 143'895 |
-| Marly | 92,08 | 665'573 | 103,50 | 416'112 |
-| Matran | 126,46 | – 413'407 | 101,28 | 70'134 |
-| Le Mouret | 79,31 | 669'344 | 94,63 | 111'939 |
-| Neyruz | 96,16 | 101'108 | 102,21 | 123'995 |
-| Pierrafortscha | 139,62 | – 64'121 | 76,68 | 2'387 |
-| Ponthaux | 69,24 | 235'055 | 111,67 | 51'275 |
-| Prez | 83,85 | 370'401 | 105,05 | 120'521 |
-| Senèdes | 65,05 | 57'358 | 94,18 | 5'571 |
-| La Sonnaz | 87,21 | 156'115 | 95,19 | 43'243 |
-| Treyvaux | 70,06 | 451'436 | 100,86 | 67'329 |
-| Villars-sur-Glâne | 177,44 | – 9'716'245 | 108,18 | 733'101 |
-| Villarsel-sur-Marly | 79,36 | 17'783 | 64,63 | 649 |
+| Autigny | 72,92 | 229'173 | 94,97 | 29'297 |
+| Avry | 131,97 | – 657'718 | 98,56 | 82'185 |
+| Belfaux | 81,83 | 633'622 | 107,73 | 199'886 |
+| Bois-d'Amont | 80,26 | 477'032 | 99,26 | 99'829 |
+| La Brillaz | 82,62 | 379'165 | 102,12 | 100'968 |
+| Chénens | 76,70 | 208'578 | 106,93 | 49'805 |
+| Corminbœuf | 124,93 | – 723'900 | 100,72 | 126'507 |
+| Cottens | 80,82 | 306'689 | 115,74 | 122'108 |
+| Ferpicloz | 140,67 | – 115'617 | 97,65 | 10'943 |
+| Fribourg/Freiburg | 120,22 | – 8'232'842 | 105,37 | 2'124'865 |
+| Gibloux | 86,73 | 1'073'071 | 103,51 | 395'045 |
+| Givisiez | 130,27 | – 1'027'770 | 103,12 | 162'536 |
+| Granges-Paccot | 134,83 | – 1'404'451 | 103,03 | 192'355 |
+| Grolley | 82,54 | 359'934 | 90,54 | 58'952 |
+| Hauterive | 90,08 | 266'935 | 105,43 | 141'485 |
+| Marly | 92,79 | 623'813 | 105,38 | 454'058 |
+| Matran | 127,34 | – 436'239 | 101,87 | 72'746 |
+| Le Mouret | 80,56 | 647'940 | 93,92 | 110'365 |
+| Neyruz | 95,06 | 139'914 | 104,12 | 141'655 |
+| Pierrafortscha | 141,36 | – 70'724 | 75,56 | 2'360 |
+| Ponthaux | 70,02 | 239'053 | 108,79 | 47'531 |
+| Prez | 83,96 | 383'015 | 105,60 | 126'365 |
+| La Sonnaz | 86,90 | 163'369 | 95,89 | 44'870 |
+| Villars-sur-Glâne | 164,92 | – 8'483'994 | 108,31 | 761'361 |
+| Treyvaux | 72,32 | 436'424 | 100,51 | 68'476 |
+| Villarsel-sur-Marly | 84,24 | 12'064 | 63,04 | 514 |
 
 ###### Art. A1-2 DISTRICT DE LA SINGINE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Singine pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Singine pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Alterswil | 82,43 | 365'483 | 99,68 | 88'615 |
-| Bösingen | 94,35 | 197'504 | 92,33 | 109'617 |
-| Brünisried | 76,59 | 154'878 | 93,45 | 21'771 |
-| Düdingen | 105,95 | – 491'599 | 94,57 | 281'936 |
-| Giffers | 80,90 | 320'120 | 93,30 | 54'801 |
-| Heitenried | 74,15 | 372'002 | 98,84 | 59'265 |
-| Plaffeien | 76,64 | 861'149 | 90,27 | 105'623 |
-| Plasselb | 73,78 | 281'852 | 79,36 | 18'398 |
-| Rechthalten | 79,47 | 232'269 | 98,43 | 45'824 |
-| St. Antoni | 81,00 | 404'584 | 87,23 | 53'198 |
-| St. Silvester | 65,98 | 334'293 | 87,14 | 24'448 |
-| St. Ursen | 82,61 | 239'910 | 96,48 | 51'580 |
-| Schmitten | 102,91 | – 121'815 | 100,04 | 178'873 |
-| Tafers | 96,99 | 106'516 | 105,34 | 188'018 |
-| Tentlingen | 84,55 | 213'146 | 87,66 | 35'151 |
-| Ueberstorf | 92,58 | 180'757 | 96,44 | 90'928 |
-| Wünnewil-Flamatt | 93,71 | 359'944 | 98,15 | 229'152 |
+| Bösingen | 95,15 | 175'780 | 93,49 | 117'828 |
+| Brünisried | 76,66 | 162'037 | 90,94 | 20'207 |
+| Düdingen | 106,54 | – 571'808 | 95,55 | 308'525 |
+| Giffers | 76,85 | 403'150 | 95,65 | 62'032 |
+| Heitenried | 75,24 | 369'062 | 99,47 | 62'098 |
+| Plaffeien | 78,00 | 846'940 | 89,40 | 104'650 |
+| Plasselb | 73,85 | 281'632 | 79,32 | 18'143 |
+| Rechthalten | 80,64 | 228'059 | 96,15 | 42'845 |
+| St. Silvester | 66,67 | 344'077 | 85,75 | 23'753 |
+| St. Ursen | 81,55 | 263'827 | 98,99 | 58'432 |
+| Schmitten | 103,55 | – 153'163 | 101,92 | 197'087 |
+| Tafers | 89,45 | 856'821 | 98,96 | 331'464 |
+| Tentlingen | 85,86 | 201'144 | 87,89 | 36'122 |
+| Ueberstorf | 93,58 | 162'379 | 95,08 | 87'966 |
+| Wünnewil-Flamatt | 96,74 | 193'017 | 98,98 | 241'840 |
 
 ###### Art. A1-3 DISTRICT DE LA GRUYÈRE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Gruyère pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Gruyère pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Bas-Intyamon | 72,86 | 404'764 | 99,79 | 63'814 |
-| Botterens | 76,94 | 136'478 | 103,70 | 29'532 |
-| Broc | 79,82 | 547'073 | 102,34 | 128'317 |
-| Bulle | 106,12 | – 1'488'174 | 102,89 | 1'162'620 |
-| Châtel-sur-Montsalvens | 95,99 | 11'764 | 79,42 | 5'036 |
-| Corbières | 91,37 | 79'490 | 95,32 | 32'811 |
-| Crésuz | 320,32 | – 873'133 | 81,23 | 7'361 |
-| Echarlens | 85,78 | 122'520 | 99,82 | 36'911 |
-| Grandvillard | 89,28 | 92'804 | 99,81 | 37'072 |
-| Gruyères | 89,50 | 236'941 | 100,57 | 99'610 |
-| Haut-Intyamon | 65,65 | 543'298 | 99,59 | 67'136 |
-| Hauteville | 77,97 | 151'849 | 101,99 | 32'181 |
-| Jaun | 63,93 | 238'265 | 101,53 | 30'288 |
-| Marsens | 91,06 | 175'053 | 112,43 | 135'002 |
-| Morlon | 97,50 | 15'770 | 96,58 | 23'683 |
-| Le Pâquier | 79,94 | 276'540 | 104,74 | 71'591 |
-| Pont-en-Ogoz | 94,71 | 98'971 | 94,85 | 65'340 |
-| Pont-la-Ville | 92,89 | 43'830 | 90,83 | 18'105 |
-| Riaz | 90,24 | 278'406 | 100,31 | 124'619 |
-| La Roche | 84,98 | 263'601 | 92,52 | 55'488 |
-| Sâles | 79,14 | 313'030 | 102,44 | 71'306 |
-| Sorens | 121,59 | – 245'934 | 98,38 | 45'523 |
-| Val-de-Charmey | 102,73 | – 70'324 | 92,42 | 80'176 |
-| Vaulruz | 80,95 | 207'709 | 98,48 | 44'252 |
-| Vuadens | 84,27 | 388'035 | 108,13 | 145'514 |
+| Bas-Intyamon | 75,86 | 397'548 | 101,39 | 74'062 |
+| Botterens | 77,26 | 148'927 | 103,43 | 31'895 |
+| Broc | 80,59 | 542'109 | 99,76 | 117'719 |
+| Bulle | 106,83 | – 1'742'440 | 103,49 | 1'238'869 |
+| Châtel-sur-Montsalvens | 95,20 | 15'054 | 78,48 | 5'063 |
+| Corbières | 93,33 | 64'389 | 95,71 | 34'473 |
+| Crésuz | 312,88 | – 905'491 | 83,61 | 8'800 |
+| Echarlens | 88,32 | 102'943 | 96,41 | 32'404 |
+| Grandvillard | 85,34 | 132'014 | 99,76 | 37'955 |
+| Gruyères | 91,38 | 202'719 | 98,88 | 95'671 |
+| Haut-Intyamon | 65,53 | 571'332 | 101,12 | 73'749 |
+| Hauteville | 77,82 | 160'587 | 101,84 | 33'142 |
+| Jaun | 63,41 | 250'135 | 100,73 | 29'951 |
+| Marsens | 91,63 | 174'326 | 109,14 | 125'757 |
+| Morlon | 97,00 | 20'349 | 91,80 | 20'500 |
+| Le Pâquier | 84,34 | 222'433 | 101,66 | 64'561 |
+| Pont-en-Ogoz | 98,12 | 38'376 | 95,89 | 73'444 |
+| Pont-la-Ville | 97,03 | 18'788 | 87,97 | 16'122 |
+| Riaz | 91,90 | 240'351 | 102,84 | 141'244 |
+| La Roche | 83,54 | 305'195 | 93,87 | 61'265 |
+| Sâles | 79,20 | 318'661 | 101,26 | 68'545 |
+| Sorens | 126,33 | – 314'882 | 98,28 | 47'234 |
+| Val-de-Charmey | 104,38 | – 118'804 | 93,23 | 86'751 |
+| Vaulruz | 80,90 | 217'482 | 96,37 | 41'794 |
+| Vuadens | 85,98 | 362'951 | 106,87 | 143'709 |
 
 ###### Art. A1-4 DISTRICT DU LAC
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district du Lac pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district du Lac pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Courgevaux | 102,23 | – 32'852 | 100,81 | 64'910 |
-| Courtepin | 78,48 | 1'203'884 | 108,31 | 332'197 |
-| Cressier | 190,13 | – 936'915 | 103,68 | 51'245 |
-| Fräschels | 99,13 | 4'141 | 88,48 | 12'586 |
-| Galmiz | 83,33 | 116'100 | 86,69 | 16'973 |
-| Gempenach | 86,54 | 39'900 | 72,43 | 3'520 |
-| Greng | 450,93 | – 633'480 | 88,27 | 4'675 |
-| Gurmels | 83,02 | 757'973 | 95,66 | 161'293 |
-| Kerzers | 95,18 | 245'714 | 92,28 | 159'512 |
-| Kleinbösingen | 116,76 | – 120'495 | 84,97 | 15'988 |
-| Meyriez | 147,13 | – 276'254 | 93,07 | 18'763 |
-| Misery-Courtion | 69,71 | 635'049 | 104,27 | 106'936 |
-| Mont-Vully | 132,49 | – 1'287'249 | 93,92 | 131'519 |
-| Muntelier | 160,53 | – 610'380 | 97,82 | 39'390 |
-| Murten/Morat | 113,41 | – 1'151'781 | 107,28 | 485'354 |
-| Ried bei Kerzers | 103,42 | – 41'973 | 89,12 | 33'029 |
-| Ulmiz | 87,26 | 57'628 | 89,60 | 12'580 |
+| Courgevaux | 102,52 | – 38'459 | 102,11 | 70'236 |
+| Courtepin | 78,36 | 1'258'018 | 107,83 | 334'463 |
+| Cressier | 164,93 | – 696'006 | 102,19 | 49'488 |
+| Fräschels | 99,96 | 193 | 86,90 | 11'714 |
+| Galmiz | 83,49 | 127'609 | 87,76 | 19'511 |
+| Gempenach | 89,38 | 35'340 | 71,27 | 3'654 |
+| Greng | 460,75 | – 666'989 | 89,33 | 4'984 |
+| Gurmels | 82,09 | 838'579 | 96,60 | 173'507 |
+| Kerzers | 95,55 | 237'927 | 91,55 | 159'837 |
+| Kleinbösingen | 116,21 | – 121'615 | 88,43 | 19'422 |
+| Meyriez | 151,63 | – 316'172 | 91,89 | 18'484 |
+| Misery-Courtion | 69,10 | 695'145 | 105,57 | 118'916 |
+| Mont-Vully | 135,07 | – 1'504'831 | 93,03 | 136'063 |
+| Muntelier | 163,35 | – 645'894 | 96,69 | 37'726 |
+| Murten/Morat | 114,31 | – 1'263'088 | 106,76 | 485'426 |
+| Ried bei Kerzers | 101,33 | – 16'488 | 88,16 | 31'703 |
+| Ulmiz | 88,33 | 55'708 | 90,05 | 13'358 |
 
 ###### Art. A1-5 DISTRICT DE LA GLÂNE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Glâne pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Glâne pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Auboranges | 166,33 | – 198'871 | 97,34 | 11'483 |
-| Billens-Hennens | 73,20 | 212'217 | 98,30 | 31'903 |
-| Chapelle | 80,38 | 58'562 | 97,62 | 11'696 |
-| Le Châtelard | 61,45 | 147'094 | 103,49 | 18'886 |
-| Châtonnaye | 71,38 | 248'352 | 96,47 | 32'430 |
-| Ecublens | 83,46 | 57'513 | 85,60 | 8'056 |
-| Grangettes | 76,63 | 50'819 | 108,87 | 13'182 |
-| Massonnens | 67,03 | 178'220 | 106,38 | 29'871 |
-| Mézières | 73,00 | 289'406 | 98,46 | 43'467 |
-| Montet | 81,54 | 72'899 | 94,14 | 13'383 |
-| Romont | 83,58 | 889'272 | 108,78 | 327'217 |
-| Rue | 76,83 | 362'667 | 95,82 | 56'936 |
-| Siviriez | 167,04 | – 1'557'225 | 102,76 | 110'499 |
-| Torny | 75,68 | 240'474 | 109,70 | 61'789 |
-| Ursy | 81,42 | 609'469 | 111,43 | 218'219 |
-| Villaz | 76,12 | 560'180 | 104,16 | 119'145 |
-| Villorsonnens | 72,97 | 399'519 | 104,10 | 74'898 |
-| Vuisternens-devant-Romont | 73,34 | 635'512 | 105,26 | 126'269 |
+| Auboranges | 157,25 | – 172'540 | 96,78 | 11'193 |
+| Billens-Hennens | 75,85 | 201'809 | 95,02 | 28'990 |
+| Chapelle | 77,18 | 73'270 | 97,29 | 12'242 |
+| Le Châtelard | 63,12 | 142'723 | 104,00 | 19'266 |
+| Châtonnaye | 70,66 | 258'904 | 94,50 | 29'948 |
+| Ecublens | 84,64 | 54'706 | 84,58 | 7'757 |
+| Grangettes | 73,01 | 63'703 | 108,14 | 13'736 |
+| Massonnens | 67,34 | 185'074 | 107,07 | 31'693 |
+| Mézières | 72,35 | 306'900 | 98,12 | 43'782 |
+| Montet | 82,99 | 71'253 | 96,61 | 15'529 |
+| Romont | 85,38 | 834'064 | 109,06 | 343'458 |
+| Rue | 78,40 | 349'977 | 97,49 | 62'285 |
+| Siviriez | 78,58 | 519'453 | 102,88 | 115'614 |
+| Torny | 74,92 | 259'443 | 111,92 | 69'072 |
+| Ursy | 80,66 | 672'571 | 111,76 | 230'881 |
+| Villaz | 78,96 | 515'159 | 104,99 | 126'604 |
+| Villorsonnens | 71,78 | 449'438 | 104,51 | 80'855 |
+| Vuisternens-devant-Romont | 73,39 | 659'177 | 104,91 | 127'698 |
 
 ###### Art. A1-6 DISTRICT DE LA BROYE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Broye pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Broye pour l'année 2021 est la suivante:
 
-| Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
+| Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Belmont-Broye | 89,56 | 591'215 | 104,98 | 296'791 |
-| Châtillon | 96,64 | 16'060 | 98,30 | 19'258 |
-| Cheiry | 59,85 | 171'319 | 102,88 | 20'626 |
-| Cheyres-Châbles | 98,02 | 47'117 | 100,16 | 103'341 |
-| Cugy | 77,51 | 404'158 | 99,56 | 76'187 |
-| Delley-Portalban | 101,77 | – 21'080 | 91,81 | 36'100 |
-| Estavayer | 90,11 | 980'957 | 97,99 | 394'602 |
-| Fétigny | 69,86 | 327'700 | 110,78 | 70'657 |
-| Gletterens | 87,89 | 133'033 | 103,67 | 54'753 |
-| Lully | 75,28 | 289'309 | 108,94 | 71'128 |
-| Ménières | 79,90 | 90'508 | 125,17 | 47'695 |
-| Montagny | 70,86 | 787'286 | 103,97 | 136'224 |
-| Les Montets | 74,34 | 387'955 | 106,37 | 83'518 |
-| Nuvilly | 70,43 | 129'208 | 105,35 | 23'225 |
-| Prévondavaux | 59,44 | 27'042 | 104,62 | 3'446 |
-| Saint-Aubin | 87,49 | 231'099 | 99,72 | 78'822 |
-| Sévaz | 110,11 | – 30'312 | 94,78 | 10'322 |
-| Surpierre | 73,58 | 191'864 | 91,79 | 22'244 |
-| Vallon | 69,57 | 139'520 | 100,38 | 20'086 |
+| Belmont-Broye | 90,55 | 558'508 | 104,42 | 299'015 |
+| Châtillon | 96,84 | 16'260 | 98,65 | 20'739 |
+| Cheyres-Châbles | 97,22 | 68'481 | 99,66 | 103'412 |
+| Cugy | 76,44 | 442'602 | 99,86 | 79'499 |
+| Delley-Portalban | 99,89 | 1'372 | 94,77 | 42'810 |
+| Estavayer | 89,92 | 1'039'093 | 98,61 | 414'799 |
+| Fétigny | 70,34 | 336'778 | 106,45 | 62'046 |
+| Gletterens | 89,04 | 127'826 | 105,36 | 61'160 |
+| Lully | 75,00 | 313'103 | 109,01 | 75'261 |
+| Ménières | 81,19 | 87'392 | 123,24 | 45'609 |
+| Montagny | 70,02 | 853'260 | 102,87 | 135'633 |
+| Les Montets | 74,15 | 417'739 | 105,88 | 86'429 |
+| Nuvilly | 70,65 | 139'170 | 105,95 | 25'427 |
+| Prévondavaux | 58,99 | 31'392 | 84,82 | 1'686 |
+| Saint-Aubin | 85,59 | 281'126 | 100,93 | 86'155 |
+| Sévaz | 118,60 | – 60'430 | 89,88 | 8'976 |
+| Surpierre | 66,02 | 402'809 | 93,77 | 39'002 |
+| Vallon | 72,67 | 132'206 | 93,91 | 16'011 |
 
 ###### Art. A1-7 DISTRICT DE LA VEVEYSE
 
-<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Veveyse pour l'année 2020 est la suivante:
+<sup>1</sup> La péréquation des ressources et des besoins entre les communes du district de la Veveyse pour l'année 2021 est la suivante:
 
 | Communes | RESSOURCES ♦ IPF ♦ | RESSOURCES ♦ Montant à payer (–) ou à recevoir (+) ♦ | BESOINS ♦ ISB ♦ | BESOINS ♦ Montant à recevoir ♦ |
 |---|---|---|---|---|
-| Attalens | 97,38 | 94'623 | 109,96 | 227'830 |
-| Bossonnens | 77,73 | 343'783 | 110,11 | 97'915 |
-| Châtel-Saint-Denis | 115,15 | – 1'095'647 | 99,96 | 308'039 |
-| Le Flon | 62,48 | 464'897 | 112,00 | 84'129 |
-| Granges | 97,73 | 20'490 | 102,01 | 42'175 |
-| Remaufens | 89,39 | 124'065 | 110,29 | 74'654 |
-| Saint-Martin | 77,09 | 236'167 | 104,39 | 52'821 |
-| Semsales | 88,66 | 164'355 | 100,03 | 62'614 |
-| La Verrerie | 67,81 | 392'252 | 103,73 | 60'875 |
+| Attalens | 97,60 | 90'888 | 108,51 | 223'426 |
+| Bossonnens | 77,12 | 367'798 | 108,43 | 94'561 |
+| Châtel-Saint-Denis | 114,99 | – 1'156'018 | 99,17 | 315'776 |
+| Le Flon | 64,40 | 454'563 | 110,17 | 80'049 |
+| Granges | 97,51 | 22'873 | 98,00 | 36'056 |
+| Remaufens | 88,67 | 138'766 | 108,77 | 72'954 |
+| Saint-Martin | 78,51 | 234'872 | 103,06 | 52'470 |
+| Semsales | 88,59 | 174'076 | 98,62 | 61'415 |
+| La Verrerie | 66,63 | 444'892 | 103,45 | 64'980 |
 
-2019_078
+2020_108
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 24.09.2019 | Acte | acte de base | 01.01.2020 | 2019_078 |
+| 08.09.2020 | Acte | acte de base | 01.01.2021 | 2020_108 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 24.09.2019 | 01.01.2020 | 2019_078 |
+| Acte | acte de base | 08.09.2020 | 01.01.2021 | 2020_108 |
