@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182297/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 10
 Stimmrechtsgesetz
 (StRG)
-vom 25. Oktober 1988 (Stand 1. Januar 2020)
+vom 25. Oktober 1988 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985 1, *
@@ -4616,19 +4616,29 @@ G 2012 166, 168, 170
 58
 Element
 Anhang 1
+Anhang 1
+Anhang 1
 
 Nr. 10
 Beschlussdatum
 18.06.2019
+22.06.2020
+22.06.2020
 
 Inkrafttreten
 01.01.2020
+01.01.2021
+01.01.2021
 
 Änderung
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
 K 2019 2018
+K 2020 2082
+K 2020 2088
 
 Nr. 10
 
@@ -5959,25 +5969,35 @@ G 2017-017
 Nr. 10
 Beschlussdatum
 18.06.2019
+22.06.2020
+22.06.2020
 
 63
 Inkrafttreten
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
+Anhang 1
+Anhang 1
 Anhang 1
 
 Änderung
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 Fundstelle G
 K 2019 2018
+K 2020 2082
+K 2020 2088
 
 Nr. 10-A1
 
 1
 Anhang 1
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
 Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)
 Wahlkreis Luzern-Stadt
@@ -6004,17 +6024,16 @@ Udligenswil
 Vitznau
 Weggis
 
-Ermensee
 Eschenbach
 Hitzkirch
 Hochdorf
-
 Hohenrain
+
 Inwil
 Rain
 Römerswil
-
 Rothenburg
+
 Schongau
 
 Hildisrieden
@@ -6034,29 +6053,28 @@ Sursee
 Triengen
 
 Fischbach
-Gettnau
 Grossdietwil
 Hergiswil
 Luthern
 Menznau
-
 Nebikon
+
 Pfaffnau
 Reiden
 Roggliswil
 Schötz
 Ufhusen
-
 Wauwil
+
 Wikon
 Willisau
 Zell
 
 Wahlkreis Hochdorf
 Aesch
-Altwis
 Ballwil
 Emmen
+Ermensee
 Wahlkreis Sursee
 Beromünster
 Büron
