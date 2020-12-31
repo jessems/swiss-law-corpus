@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "331.538"
-title: "Regierungsbeschluss über die Prämienverbilligung 2020 für Personen im Kanton St.Gallen"
+title: "Regierungsbeschluss über die Prämienverbilligung 2021 für Personen im Kanton St.Gallen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/72834/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192855/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14408"
 format: "pdf"
 ---
@@ -14,9 +14,9 @@ Gesetzessammlung des Kantons St.Gallen
 331.538
 
 Regierungsbeschluss
-über die Prämienverbilligung 2020 für Personen im Kanton
+über die Prämienverbilligung 2021 für Personen im Kanton
 St.Gallen
-vom 3. Dezember 2019 (Stand 1. Januar 2020)
+vom 8. Dezember 2020 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -54,9 +54,9 @@ Antragstellung.
 2
 
 sGS 331.111.
-In Vollzug ab 1. Januar 2020.
+In Vollzug ab 1. Januar 2021.
 
-nGS 2019-086
+nGS 2020-105
 
 331.538
 Art. 3
@@ -65,17 +65,17 @@ Höhe
 
 Die regionalen Referenzprämien betragen:
 a) für eine erwachsene Person ab dem 26. Altersjahr:
-1. Region 1: Fr. 4'917.00
-2. Region 2: Fr. 4'605.60
-3. Region 3: Fr. 4'413.00
+1. Region 1: Fr. 4'989.00
+2. Region 2: Fr. 4'644.60
+3. Region 3: Fr. 4'426.80
 b) für eine erwachsene Person bis zum vollendeten 25. Altersjahr:
-1. Region 1: Fr. 3'600.00
-2. Region 2: Fr. 3'392.40
-3. Region 3: Fr. 3'264.00
+1. Region 1: Fr. 3'646.80
+2. Region 2: Fr. 3'447.60
+3. Region 3: Fr. 3'292.80
 c) für ein Kind:
-1. Region 1: Fr. 1'142.40
-2. Region 2: Fr. 1'056.00
-3. Region 3: Fr. 1'015.20
+1. Region 1: Fr. 1'158.00
+2. Region 2: Fr. 1'071.60
+3. Region 3: Fr. 1'029.60
 1
 
 II. Belastungsgrenzen
@@ -132,55 +132,50 @@ Betrag
 a) ordentlich besteuerte Personen
 
 Die massgebende Obergrenze des nach Art. 12 Abs. 2 Ziff. 1 bis 5quinquies der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über die Krankenversicherung vom 12. Dezember 19954 ermittelten Reineinkommens zur Verbilligung
-der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19945 in der Fassung der Änderung vom 17. März
-20176 beträgt bei ordentlich besteuerten Personen:
-a) für Alleinstehende ohne Kinder Fr. 38'200.–
-b) für Alleinstehende mit einem Kind Fr. 60'000.–
-c) für Alleinstehende mit zwei Kindern Fr. 60'000.–
-d) für Alleinstehende mit drei Kindern Fr. 65'000.–
-e) für Alleinstehende mit vier Kindern Fr. 70'000.–
-f) für Alleinstehende mit fünf und mehr Kindern Fr. 75'000.–
-g) für Verheiratete ohne Kinder Fr. 57'300.–
-h) für Verheiratete mit einem Kind Fr. 79'100.–
-i) für Verheiratete mit zwei Kindern Fr. 79'100.–
-j) für Verheiratete mit drei Kindern Fr. 84'100.–
-k) für Verheiratete mit vier Kindern Fr. 89'100.–
-l) für Verheiratete mit fünf und mehr Kindern Fr. 94'100.–
+der Referenzprämien nach Art. 65 Abs. 1bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19945 beträgt bei ordentlich besteuerten Personen:
+a) für Alleinstehende ohne Kinder Fr. 39'000.–
+b) für Alleinstehende mit einem Kind Fr. 61'300.–
+c) für Alleinstehende mit zwei Kindern Fr. 61'300.–
+d) für Alleinstehende mit drei Kindern Fr. 66'300.–
+e) für Alleinstehende mit vier Kindern Fr. 71'300.–
+f) für Alleinstehende mit fünf und mehr Kindern Fr. 76'300.–
+g) für Verheiratete ohne Kinder Fr. 58'600.–
+h) für Verheiratete mit einem Kind Fr. 80'800.–
+i) für Verheiratete mit zwei Kindern Fr. 80'800.–
+j) für Verheiratete mit drei Kindern Fr. 85'800.–
+k) für Verheiratete mit vier Kindern Fr. 90'800.–
+l) für Verheiratete mit fünf und mehr Kindern Fr. 95'800.–
 1
 
 Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 1995 7 wird sachgemäss angewendet.
+über die Krankenversicherung vom 12. Dezember 1995 6 wird sachgemäss angewendet.
 2
 
 Art. 7
 
 b) quellenbesteuerte Personen
 
-Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19948 in der Fassung der Änderung vom 17. März 20179 beträgt bei quellenbesteuerten Personen:
-a) für Alleinstehende ohne Kinder Fr. 51'000.–
-b) für Alleinstehende mit einem Kind Fr. 80'000.–
+Die massgebende Obergrenze des Bruttoeinkommens zur Verbilligung der Referenzprämien nach Art. 65 Abs. 1 bis des Bundesgesetzes über die Krankenversicherung vom 18. März 19947 beträgt bei quellenbesteuerten Personen:
+a) für Alleinstehende ohne Kinder Fr. 52'100.–
+b) für Alleinstehende mit einem Kind Fr. 81'700.–
+c) für Alleinstehende mit zwei Kindern Fr. 81'700.–
+d) für Alleinstehende mit drei Kindern Fr. 88'400.–
+e) für Alleinstehende mit vier Kindern Fr. 95'100.–
 1
 
 4
 5
 6
 7
-8
-9
 
 sGS 331.111.
 SR 832.10.
-AS 2018, 1843.
 sGS 331.111.
 SR 832.10.
-AS 2018, 1843.
 
 3
 
 331.538
-c)
-d)
-e)
 f)
 g)
 h)
@@ -189,22 +184,19 @@ j)
 k)
 l)
 
-für Alleinstehende mit zwei Kindern Fr. 80'000.–
-für Alleinstehende mit drei Kindern Fr. 86'700.–
-für Alleinstehende mit vier Kindern Fr. 93'300.–
-für Alleinstehende mit fünf und mehr Kindern Fr. 100'000.–
-für Verheiratete ohne Kinder Fr. 76'500.–
-für Verheiratete mit einem Kind Fr. 105'500.–
-für Verheiratete mit zwei Kindern Fr. 105'500.–
-für Verheiratete mit drei Kindern Fr. 112'100.–
-für Verheiratete mit vier Kindern Fr. 118'800.–
-für Verheiratete mit fünf und mehr Kindern Fr. 125'500.–
+für Alleinstehende mit fünf und mehr Kindern Fr. 101'700.–
+für Verheiratete ohne Kinder Fr. 78'100.–
+für Verheiratete mit einem Kind Fr. 107'800.–
+für Verheiratete mit zwei Kindern Fr. 107'800.–
+für Verheiratete mit drei Kindern Fr. 114'400.–
+für Verheiratete mit vier Kindern Fr. 121'100.–
+für Verheiratete mit fünf und mehr Kindern Fr. 127'800.–
 
 Art. 12 Abs. 3 der Verordnung zum Einführungsgesetz zur Bundesgesetzgebung
-über die Krankenversicherung vom 12. Dezember 1995 10 wird sachgemäss angewendet.
+über die Krankenversicherung vom 12. Dezember 1995 8 wird sachgemäss angewendet.
 2
 
-10
+8
 
 4
 
@@ -220,22 +212,22 @@ Erlass
 Grunderlass
 
 nGS-Fundstelle
-2019-086
+2020-105
 
 Erlassdatum Vollzugsbeginn
-03.12.2019
-01.01.2020
+08.12.2020
+01.01.2021
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum Vollzugsbeginn Bestimmung
-03.12.2019
-01.01.2020
+08.12.2020
+01.01.2021
 Erlass
 
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
-2019-086
+2020-105
 
 5
