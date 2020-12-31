@@ -1,889 +1,1538 @@
 ---
 jurisdiction: "UR"
 number: "3.2131"
-title: "GESETZ über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden"
+title: "Gesetz über den Finanz- und Lastenausgleich zwischen dem Kanton und den Gemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/89602/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/256561/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18085"
 format: "pdf"
 ---
 
 3.2131
-GESETZ
-über den Finanz- und Lastenausgleich zwischen dem Kanton und den
-Gemeinden (FiLaG)
-(vom 25. November 20071; Stand am 1. Januar 2015)
 
+Kanton Uri
+
+Gesetz
+über den Finanz- und Lastenausgleich
+zwischen dem Kanton und den Gemeinden
+(FiLaG)
+Vom 25. November 2007 (Stand 1. Januar 2021)
 Das Volk des Kantons Uri,
-gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung2,
+gestützt auf Artikel 90 Absatz 1 der Kantonsverfassung (RB 1.1101),
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
-
+1 Allgemeine Bestimmungen
 Artikel 1
 
 Gegenstand und Zweck
 
-1 Dieses Gesetz regelt den Finanz- und Lastenausgleich zwischen dem
-
+Dieses Gesetz regelt den Finanz- und Lastenausgleich zwischen dem
 Kanton und den Gemeinden sowie die Programmvereinbarungen.
-2 Der Finanz- und Lastenausgleich bezweckt:
+1
 
-a) die Unterschiede in der finanziellen Leistungsfähigkeit der Gemeinden
-zu verringern;
-b) die finanzielle Selbstständigkeit und Selbstverantwortung der
-Gemeinden zu stärken;
-c) den Gemeinden eine minimale Ausstattung mit finanziellen Ressourcen
-zu gewährleisten;
-d) übermässige finanzielle Lasten der Gemeinden aufgrund ihrer bevölkerungs- oder landschaftsbedingten Faktoren angemessen auszugleichen;
-e) Zentrumsleistungen der Gemeinden angemessen abzugelten.
+2
+
+Der Finanz- und Lastenausgleich bezweckt:
+
+a)
+b)
+c)
+d)
+e)
+
+die Unterschiede in der finanziellen Leistungsfähigkeit der Gemeinden zu verringern
+die finanzielle Selbstständigkeit und Selbstverantwortung der
+Gemeinden zu stärken
+den Gemeinden eine minimale Ausstattung mit finanziellen Ressourcen zu gewährleisten
+übermässige finanzielle Lasten der Gemeinden aufgrund ihrer bevölkerungs- oder landschaftsbedingten Faktoren angemessen auszugleichen
+Zentrumsleistungen der Gemeinden angemessen abzugelten
+
 Artikel 2
+1
 
 Mittel
 
 Die Mittel des Finanz- und Lastenausgleichs sind:
-a) der Ressourcenausgleich;
-b) der Lastenausgleich;
-c) die Abgeltung der Zentrumsleistungen;
 
+a)
+b)
+
+der Ressourcenausgleich
+der Lastenausgleich
 1
-2
 
-AB vom 19. Oktober 2007
-RB 1.1101
-
-1
+* Änderungstabellen am Schluss des Erlasses
 
 3.2131
-d) der befristete Härteausgleich;
-e) die Sanierungsbeiträge.
-2. Abschnitt:
+c)
+d) *
+e)
 
-Ressourcenausgleich
+Kanton Uri
 
+die Abgeltung der Zentrumsleistungen
+der Ausgleich der Globalbilanz und Solidarbeitrag der Gemeinden
+die Sanierungsbeiträge
+
+2 Ressourcenausgleich
 Artikel 3
 
 Grundsatz
 
-1 Der Ressourcenausgleich gewährt einer ressourcenschwachen Gemeinde
-
+Der Ressourcenausgleich gewährt einer ressourcenschwachen Gemeinde
 einen bestimmten Betrag nicht zweckgebundener Finanzmittel.
+1
 
-2 Eine Gemeinde gilt als ressourcenschwach, wenn der für sie errechnete
-
+Eine Gemeinde gilt als ressourcenschwach, wenn der für sie errechnete
 Ressourcenindex unter dem Durchschnitt aller Urner Gemeinden liegt.
+2
 
-3 Der Ressourcenausgleich wird auf der Grundlage des Ressourcenindexes
-
+Der Ressourcenausgleich wird auf der Grundlage des Ressourcenindexes
 und dieser anhand des Ressourcenpotenzials einer Gemeinde bemessen.
+3
+
 Artikel 4
 
 Ressourcenpotenzial
 
-1 Das Ressourcenpotenzial einer Gemeinde setzt sich zusammen aus den
-
+Das Ressourcenpotenzial einer Gemeinde setzt sich zusammen aus den
 Erträgen:
-a) der Gemeindesteuern der natürlichen Personen, bereinigt anhand des
-gewogenen Steuersatzes aller Gemeinden;
-b) der Quellensteuern;
-c) der Steuerausfallentschädigung;
-d) der Grundstückgewinnsteuern;
-e) der Erbschafts- und Schenkungssteuern;
-f) der Gewinnsteuern juristischer Personen.
-2 Als Berechnungsgrundlage dienen die beiden dem Rechnungsjahr
+1
 
-vorangehenden Jahre. Bei den Grundstückgewinnsteuern und den
-Erbschafts- und Schenkungssteuern sind es die dem Rechnungsjahr
-vorangehenden vier Jahre.
-3 Das so errechnete Ressourcenpotenzial, geteilt durch die durchschnitt-
+a)
+b)
+c)
+d)
+e)
+f)
 
-liche Bevölkerungszahl der betreffenden Gemeinde, ergibt das Ressourcenpotenzial pro Kopf.
-4 Massgeblich ist die durchschnittliche Bevölkerungszahl der betreffenden
+der Gemeindesteuern der natürlichen Personen, bereinigt anhand
+des gewogenen Steuersatzes aller Gemeinden
+der Quellensteuern
+der Steuerausfallentschädigung
+der Grundstückgewinnsteuern
+der Erbschafts- und Schenkungssteuern
+der Gewinnsteuern juristischer Personen
 
+Als Berechnungsgrundlage dienen die beiden dem Rechnungsjahr vorangehenden Jahre. Bei den Grundstückgewinnsteuern und den Erbschaftsund Schenkungssteuern sind es die dem Rechnungsjahr vorangehenden
+vier Jahre.
+2
+
+Das so errechnete Ressourcenpotenzial, geteilt durch die durchschnittliche
+Bevölkerungszahl der betreffenden Gemeinde, ergibt das Ressourcenpotenzial pro Kopf.
+3
+
+Massgeblich ist die durchschnittliche Bevölkerungszahl der betreffenden
 Gemeinde am 31. August und 31. Dezember der beiden dem Rechnungsjahr vorangehenden Jahre.
+4
 
 2
 
 3.2131
+
+Kanton Uri
 Artikel 5
 
 Berechnung des Ressourcenindexes
 
-1 Der Ressourcenindex ergibt sich aus dem Verhältnis zwischen dem
+Der Ressourcenindex ergibt sich aus dem Verhältnis zwischen dem Ressourcenpotenzial pro Kopf einer Gemeinde und dem Ressourcenpotenzial
+pro Kopf der Urner Bevölkerung.
+1
 
-Ressourcenpotenzial pro Kopf einer Gemeinde und dem Ressourcenpotenzial pro Kopf der Urner Bevölkerung.
-2 Das Ressourcenpotenzial pro Kopf der Urner Bevölkerung entspricht dem
-
+Das Ressourcenpotenzial pro Kopf der Urner Bevölkerung entspricht dem
 Ressourcenindex von 100.
+2
 
-3 Die zuständige Direktion3 ermittelt jährlich den Ressourcenindex jeder
-
+Die zuständige Direktion1) ermittelt jährlich den Ressourcenindex jeder
 Gemeinde.
+3
+
 Artikel 6
 
 Mindestausstattung
 
-Jeder Gemeinde ist eine Mindestausstattung an finanziellen Ressourcen pro
-Kopf garantiert. Sie beträgt mindestens 85 Prozent des Ressourcenpotenzials pro Kopf der Urner Bevölkerung.
-Artikel 7
+Jeder Gemeinde ist eine Mindestausstattung an finanziellen Ressourcen
+pro Kopf garantiert. Sie beträgt mindestens 85 Prozent des Ressourcenpotenzials pro Kopf der Urner Bevölkerung.
+1
 
-Ausstattung
-
-1 Eine Gemeinde gilt als ressourcenschwach, wenn der für sie errechnete
-
-Ressourcenindex unter 100 Indexpunkten liegt. Die daraus resultierende
-Differenz wird bis zu einer Ausstattung zwischen 90 und 100 Indexpunkten
+Artikel 7 * Ausstattung
+Eine Gemeinde gilt als ressourcenschwach, wenn der für sie errechnete
+Ressourcenindex unter 100 Indexpunkten liegt. Die daraus resultierende Differenz wird bis zu einer Ausstattung zwischen 95 und 100 Indexpunkten
 ausgeglichen.
-2 Der Landrat legt auf Antrag des Regierungsrats die Ausstattung in Index-
+1
 
-punkten alle vier Jahre fest, erstmals für das Jahr 2013.
+Der Landrat legt auf Antrag des Regierungsrats die Ausstattung in Indexpunkten alle vier Jahre fest, erstmals für das Jahr 2025.
+2
+
 Artikel 8
+1
 
 Kürzung des Ausgleichsbetrags
 
-1 Der Ausgleichsbetrag wird um den Kürzungsfaktor gekürzt.
-2 Der Kürzungsfaktor beträgt bei einer Ausstattung von 100 Prozent 15
+Der Ausgleichsbetrag wird um den Kürzungsfaktor gekürzt.
 
-Prozent. Mit jedem Prozentpunkt tieferer Ausstattung wird der Kürzungsfaktor um den gleichen Prozentpunkt gekürzt.
-3 Bis zu einem Ausgleich der Ausstattung von 85 Prozent wird der
+Der Kürzungsfaktor beträgt bei einer Ausstattung von 100 Prozent 15 Prozent. Mit jedem Prozentpunkt tieferer Ausstattung wird der Kürzungsfaktor
+um den gleichen Prozentpunkt gekürzt.
+2
 
-Ausgleichsbetrag nur um einen Fünftel des Kürzungsfaktors gekürzt.
-Artikel 9
-
-Finanzierung des Ressourcenausgleichs
-
-1 Der Kanton und die ressourcenstarken Gemeinden finanzieren den
-
-Ressourcenausgleich. Davon tragen die ressourcenstarken Gemeinden 30
-bis 35 Prozent.
-
+Bis zu einem Ausgleich der Ausstattung von 85 Prozent wird der Ausgleichsbetrag nur um einen Fünftel des Kürzungsfaktors gekürzt.
 3
+
+1)
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 
 3
 
 3.2131
-2 Eine Gemeinde gilt als ressourcenstark, wenn der für sie errechnete
+Artikel 9
 
-Ressourcenindex über 100 Indexpunkten liegt.
-Artikel 10
+Kanton Uri
+Finanzierung des Ressourcenausgleichs
 
-Abschöpfung
+Der Kanton und die ressourcenstarken Gemeinden finanzieren den Ressourcenausgleich. Davon tragen die ressourcenstarken Gemeinden 35 bis
+45 Prozent. *
+1
 
-1 Ressourcenstarken Gemeinden wird der Betrag, der über dem kantonalen
+Eine Gemeinde gilt als ressourcenstark, wenn der für sie errechnete Ressourcenindex über 100 Indexpunkten liegt.
+2
 
-Mittel liegt, für den Ressourcenausgleich teilweise abgeschöpft. Die
-Abschöpfung erfolgt ab einem Ressourcenindex zwischen 100 und 110
-Indexpunkten.
+Artikel 10 Abschöpfung
+Ressourcenstarken Gemeinden wird der Betrag, der über dem kantonalen
+Mittel liegt, für den Ressourcenausgleich teilweise abgeschöpft. Die Abschöpfung erfolgt ab einem Ressourcenindex zwischen 100 und 105 Indexpunkten. Der horizontale Ressourcenausgleich errechnet sich proportional
+zum horizontalen Ressourcenausgleichspotenzial. *
+1
 
-2 Wird der Ressourcenindex, ab welchem eine Abschöpfung erfolgt, auf 100
+2
 
-Prozent festgelegt, beträgt die Abschöpfung 29 Prozent. Mit jedem Prozentpunkt, der über dem Ressourcenindex von 100 Prozent liegt, wird der
-Abschöpfungssatz um den gleichen Prozentpunkt erhöht.
-Artikel 11
+…*
 
-Verhältnis zwischen Ausstattung und Abschöpfung
+Artikel 11 Verhältnis zwischen Ausstattung und Abschöpfung sowie horizontaler und vertikaler Finanzierung *
+Der Landrat legt auf Antrag des Regierungsrats anhand der folgenden Tabelle alle vier Jahre, erstmals für das Jahr 2025, den Ressourcenindex fest,
+ab dem eine Abschöpfung erfolgt und welcher prozentuale Ansatz für die horizontale Finanzierung durch die ressourcenstarken Gemeinden gilt: *
+1
 
-1 Der Landrat legt auf Antrag des Regierungsrats anhand der folgenden
+Ausstattung in Index- Ressourcenindex, ab Prozentuale horizonpunkten
+welchem die Abtale Finanzierung
+schöpfung erfolgt
+durch die ressourcenstarken Gemeinden
 
-Tabelle alle vier Jahre, erstmals für das Jahr 2013, den Ressourcenindex
-fest, ab welchem eine Abschöpfung erfolgt.
-Ausstattung in Indexpunkten
-Ressourcenindex,
-ab welchem die Abschöpfung erfolgt
+Prozentuale vertikale
+Finanzierung durch
+den Kanton
+
 100
-100 bis 102
-99
-100 bis 103
-98
-100 bis 104
-97
-101 bis 105
-96
-102 bis 106
-95
-103 bis 107
-94
-104 bis 108
-93
-105 bis 109
-92
-106 bis 110
-91
-107 bis 110
-90
-108 bis 110
-2 Beträgt der gesamte errechnete Abschöpfungsbetrag mehr als 35 Prozent
-des gesamten Ausstattungsbetrags, wird der Abschöpfungsbetrag bei den
-Gebergemeinden linear gekürzt.
-3 Beträgt der gesamte errechnete Abschöpfungsbetrag weniger als 30
 
-Prozent des gesamten Ausstattungsbetrags, wird der Abschöpfungsbetrag
-bei den Gebergemeinden linear erhöht.
+100
+
+35
+
+65
+
+99
+
+101
+
+35 bis 37
+
+65 bis 63
+
+98
+
+102
+
+35 bis 39
+
+65 bis 61
+
+97
+
+103
+
+35 bis 41
+
+65 bis 59
+
+96
+
+104
+
+35 bis 43
+
+65 bis 57
+
+95
+
+105
+
+35 bis 45
+
+65 bis 55
+
+2–3
 
 4
 
+…*
+
+Kanton Uri
+
 3.2131
-3. Abschnitt:
 
-Lastenausgleich
-
-Artikel 12
-
-Grundsatz
-
+3 Lastenausgleich
+Artikel 12 Grundsatz
 Der Kanton gewährt den Gemeinden, die durch besondere Verhältnisse
 übermässig und weitgehend unbeeinflussbar belastet sind, einen finanziellen Ausgleich.
-Artikel 13
+1
 
-Höhe und Zusammensetzung
+Artikel 13 Höhe und Zusammensetzung
+1
 
-1 Der Lastenausgleich besteht aus:
+Der Lastenausgleich besteht aus:
 
-a) dem Bevölkerungslastenausgleich;
-b) dem Landschaftslastenausgleich.
-2 Auf Antrag des Regierungsrats bestimmt der Landrat alle vier Jahre:
+a)
+b)
+2
 
-a) den Betrag für den Lastenausgleich insgesamt, und
-b) die Aufteilung dieses Betrags auf den Bevölkerungs- und den Landschaftslastenausgleich. Dabei darf er höchstens 5 Prozentpunkte von
-einer hälftigen Verteilung abweichen.
-3 Für die Zwischenjahre kann der Regierungsrat den Betrag des Lastenaus-
+dem Bevölkerungslastenausgleich
+dem Landschaftslastenausgleich
 
-gleichs dem Landesindex der Konsumentenpreise anpassen.
-Artikel 14
+Auf Antrag des Regierungsrats bestimmt der Landrat alle vier Jahre:
 
-Bevölkerungslastenausgleich
-a) Grundsatz
+a)
+b)
 
-1 Für den Bevölkerungslastenausgleich werden folgende Faktoren berück-
+den Betrag für den Lastenausgleich insgesamt und
+die Aufteilung dieses Betrags auf den Bevölkerungs- und den Landschaftslastenausgleich. Dabei darf er höchstens 5 Prozentpunkte von
+einer hälftigen Verteilung abweichen
 
-sichtigt:
-a) Soziallasten;
-b) Bildungslasten;
-c) Lasten der Kleinheit.
-2 …4
+Für die Zwischenjahre kann der Regierungsrat den Betrag des Lastenausgleichs dem Landesindex der Konsumentenpreise anpassen.
+3
 
-3 Weicht der vom Landrat bewilligte Betrag für den Lastenausgleich von der
+Artikel 14 Bevölkerungslastenausgleich: Grundsatz
+Für den Bevölkerungslastenausgleich werden folgende Faktoren berücksichtigt:
+1
 
+a)
+b)
+c)
+d) *
+2
+
+Soziallasten
+Bildungslasten
+Lasten der Kleinheit
+Lasten der Demografie Alter
+
+…*
+
+Weicht der vom Landrat bewilligte Betrag für den Lastenausgleich von der
 Summe der errechneten Lasten ab, wird der bewilligte Betrag prozentual
 aufgeteilt.
+3
 
-4 Der finanzielle Ausgleich darf die konkret errechnete Belastung nicht über-
-
-steigen.
-
-Aufgehoben durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 30. Mai 2014).
+Der finanzielle Ausgleich darf die konkret errechnete Belastung nicht übersteigen.
 4
 
 5
 
 3.2131
-Artikel 15
 
-b) Berechnung der Soziallasten
+Kanton Uri
 
-1 Die Soziallasten setzen sich zusammen aus den Nettoaufwendungen
+Artikel 15 Bevölkerungslastenausgleich: Berechnung der Soziallasten
+Die Soziallasten setzen sich zusammen aus den Nettoaufwendungen einer
+Gemeinde für:
+1
 
-einer Gemeinde für:
-a) die wirtschaftliche Sozialhilfe;
-b) die Alimentenbevorschussung;
-c) Asylsuchende mit Nichteintretensentscheiden und abgelehnten Gesuchen.
-2 Im Bereich der wirtschaftlichen Sozialhilfe sind die Beiträge massgebend,
+a)
+b)
+c)
+d) *
 
+die wirtschaftliche Sozialhilfe
+die Alimentenbevorschussung
+Asylsuchende mit Nichteintretensentscheiden und abgelehnten Gesuchen
+Verlustscheine Krankenversicherungen
+
+Im Bereich der wirtschaftlichen Sozialhilfe sind die Beiträge massgebend,
 die die Gemeinden ihren Einwohnerinnen und Einwohnern im Rahmen der
 SKOS-Richtlinien gewähren.
-3 Im Bereich der Alimentenbevorschussung ergeben sich die anrechen-
+2
 
-baren Aufwendungen aus den gesetzlich vorgeschriebenen Bevorschussungen nach dem Alimentenbevorschussungsgesetz 5.
-4 Im Bereich der Nichteintretensentscheide und abgelehnter Gesuche bei
+Im Bereich der Alimentenbevorschussung ergeben sich die anrechenbaren
+Aufwendungen aus den gesetzlich vorgeschriebenen Bevorschussungen
+nach dem Alimentenbevorschussungsgesetz (RB 20.3461).
+3
 
+Im Bereich der Nichteintretensentscheide und abgelehnter Gesuche bei
 Asylsuchenden ergeben sich die anrechenbaren Aufwendungen aus der
 Summe der ausbezahlten Nothilfe nach den SKOS-Richtlinien.
-5 Die Summe der so errechneten, durchschnittlichen Soziallasten einer
+4
 
-Gemeinde, geteilt durch die durchschnittliche Einwohnerzahl dieser
-Gemeinde, ergibt ihre Soziallast pro Kopf.
+Im Bereich der Verlustscheine Krankenversicherungen sind die Beträge
+massgebend, die der Kanton den Gemeinden in Rechnung stellt bei der
+Übernahme der Verlustscheine durch die Gemeinden. *
+4a
 
-6 Massgeblich sind die vier dem Berechnungsjahr vorausgehenden Sozial-
+Die Summe der so errechneten, durchschnittlichen Soziallasten einer
+Gemeinde, geteilt durch die durchschnittliche Einwohnerzahl dieser Gemeinde, ergibt ihre Soziallast pro Kopf.
+5
 
-lasten der Gemeinde. Für die durchschnittliche Bevölkerungszahl sind die
+Massgeblich sind die vier dem Berechnungsjahr vorausgehenden Soziallasten der Gemeinde. Für die durchschnittliche Bevölkerungszahl sind die
 zwei der Berechnung vorausgehenden Jahre massgebend.
-7 Gemeinden, deren Soziallast pro Kopf über dem Median liegt, erhalten
+6
 
+Gemeinden, deren Soziallast pro Kopf über dem Median liegt, erhalten
 einen Ausgleich. Die maximal auszugleichende Soziallast ergibt sich für die
 betroffenen Gemeinden aus der Differenz zwischen der Soziallast pro Kopf
 und dem Median multipliziert mit der Bevölkerung.
-Artikel 16
+7
 
-c) Berechnung der Bildungslasten
+Artikel 15a * Bevölkerungslastenausgleich: Berechnung horizontaler Ausgleich der Soziallast
+Die Gemeinden erhalten einen horizontalen Ausgleich, wenn deren Differenzbetrag - auszugleichende Soziallast abzüglich Soziallastenausgleich über ihrem Schwellenwertbetrag liegt.
+1
 
-1 Die durchschnittlichen Standardkosten pro Schülerin oder Schüler, abzüg-
+6
 
-lich der durchschnittlichen Schülerpauschale nach der Schulischen
-Beitragsverordnung6, ergeben den Bildungslastentarif.
+Kanton Uri
 
-2 Der Regierungsrat berechnet jährlich einen Index für die Kostenentwick-
+3.2131
 
-lung an den Volksschulen. Gestützt darauf passt er den Bildungslastentarif
+Der horizontale Ausgleich für Soziallasten einer Gemeinde berechnet sich
+aus der Subtraktion Differenzbetrag – auszugleichende Soziallast abzüglich
+Soziallastenausgleich – zum Schwellenwertbetrag.
+2
+
+Der Schwellenwertbetrag einer Gemeinde berechnet sich aus dem Produkt
+ihrer Bevölkerung und 20 Prozent des Ressourcenpotenzials pro Kopf der
+Urner Bevölkerung.
+3
+
+Die Gemeinden, die keinen Anspruch auf einen Ausgleich haben, finanzieren den horizontalen Ausgleich für Soziallasten proportional zur Bevölkerungsgrösse.
+4
+
+Artikel 16 Bevölkerungslastenausgleich: Berechnung der Bildungslasten
+Die durchschnittlichen Standardkosten pro Schülerin oder Schüler, abzüglich der durchschnittlichen Schülerpauschale nach der Schulischen Beitragsverordnung (RB 10.1222), ergeben den Bildungslastentarif.
+1
+
+Der Regierungsrat berechnet jährlich einen Index für die Kostenentwicklung an den Volksschulen. Gestützt darauf passt er den Bildungslastentarif
 nach Absatz 1 der Kostenentwicklung an.
-3 Der Regierungsrat legt jährlich den Bildungslastenausgleichstarif zwischen
+2
 
+Der Regierungsrat legt jährlich den Bildungslastenausgleichstarif zwischen
 60 und 80 Prozent des Bildungslastentarifs fest.
-5
-6
+3
 
-RB 20.3461
-RB 10.1222
+Massgebend ist die Anzahl der Schülerinnen und Schüler der Einwohnergemeinden zum Zeitpunkt der Erhebung der Schulstatistik des Vorjahrs. *
+3a
 
-6
+Gemeinden, deren Schülerzahl bezogen auf ihre Einwohnerzahl im Verhältnis zu den anderen Gemeinden über dem kantonalen Mittel liegt, erhalten einen Ausgleich. Die maximal auszugleichende Bildungslast ergibt sich
+aus der Schülerzahl über dem gewichteten kantonalen Mittel multipliziert mit
+dem Bildungslastenausgleichstarif gemäss Absatz 3.
+4
 
-3.2131
-3a Massgebend ist die Anzahl der Schülerinnen und Schüler der Einwohner-
-
-gemeinden zum Zeitpunkt der Erhebung der Schulstatistik des Vorjahrs. 7
-4 Gemeinden, deren Schülerzahl bezogen auf ihre Einwohnerzahl im
-
-Verhältnis zu den anderen Gemeinden über dem kantonalen Mittel liegt,
-erhalten einen Ausgleich. Die maximal auszugleichende Bildungslast ergibt
-sich aus der Schülerzahl über dem gewichteten kantonalen Mittel multipliziert mit dem Bildungslastenausgleichstarif gemäss Absatz 3.
-Artikel 17
-
-d) Lasten der Kleinheit
-
-1 Gemeinden mit einer Einwohnerzahl, die unter dem Median aller Urner
-
+Artikel 17 Bevölkerungslastenausgleich: Lasten der Kleinheit
+Gemeinden mit einer Einwohnerzahl, die unter dem Median aller Urner
 Gemeinden liegt, erhalten einen Ausgleich an ihre Grundkosten.
+1
 
-2 Für den maximalen Ausgleich wird die Differenz zwischen der durch-
-
-schnittlichen Einwohnerzahl einer Gemeinde und dem Median mit
-150 Franken multipliziert.
-
-3 Der Regierungsrat kann den Betrag von 150 Franken, speziell bei struktu-
-
-rellen Veränderungen der Gemeinden, alle vier Jahre, erstmals für das Jahr
-2013, mit einer Abweichung, ausgehend von 150 Franken, bis zu
-30 Franken nach oben oder unten anpassen.
-4 Die maximale Abgeltung für die Lasten der Kleinheit ist auf
-
-500 000 Franken begrenzt.
-Artikel 18
-
-Landschaftslastenausgleich
-a) Grundsatz
-
-1 Die Landschaftslasten einer Gemeinde setzen sich zusammen aus:
-
-a) den Lasten der Höhe;
-b) den Lasten der Weite;
-c) den Lasten des Gebirges.
-2 Der Betrag, der für den Landschaftslastenausgleich zur Verfügung steht,
-
-wird je zu einem Drittel für die Faktoren Höhe, Weite und Gebirge
-verwendet.
-
-3 Der Regierungsrat kann die Faktoren des Landschaftslastenausgleichs
-
-veränderten Gegebenheiten anpassen. Vorher hört er die Gemeinden an.
-
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 30. Mai 2014).
-7
+Für den maximalen Ausgleich wird die Differenz zwischen der durchschnittlichen Einwohnerzahl einer Gemeinde und dem Median mit 150 Franken
+multipliziert.
+2
 
 7
 
 3.2131
-Artikel 19
 
-b) Berechnung des Lastenausgleichs Höhe
+Kanton Uri
 
-1 Gemeinden, deren durchschnittliche Höhenlage der Gebäude in der
+Der Regierungsrat kann den Betrag von 150 Franken, speziell bei strukturellen Veränderungen der Gemeinden, alle vier Jahre, erstmals für das Jahr
+2013, mit einer Abweichung, ausgehend von 150 Franken, bis zu 30 Franken nach oben oder unten anpassen.
+3
 
-Bauzone über dem Median aller Urner Gemeinden liegt, erhalten einen
-Ausgleich.
-2 Die Fläche (in Hektaren) der überbauten Gebiete und Bauzonen multipli-
+Die maximale Abgeltung für die Lasten der Kleinheit ist auf 500'000 Franken begrenzt.
+4
 
-ziert mit der durchschnittlichen Höhenlage der Gebäude in Bauzonen ergibt
+Artikel 17a *
+
+Bevölkerungslastenausgleich: Lasten der Demografie Alter
+
+Der Demografielastenausgleichstarif beträgt 9'800 Franken. Er wird jährlich
+dem Landesindex der Konsumentenpreise angepasst, erstmals für das Jahr
+2022.
+1
+
+Massgebend ist die Anzahl der 80-Jährigen und über 80-Jährigen der ständigen Wohnbevölkerung einer Gemeinde gemäss dem Bundesamt für Statistik.
+2
+
+Gemeinden, deren Anzahl 80-jährigen und über 80-jährigen Bevölkerung
+bezogen auf ihre Einwohnerzahl im Verhältnis zu den anderen Gemeinden
+über dem kantonalen Mittel liegt, erhalten einen Ausgleich. Die maximal auszugleichenden Lasten der Demografie Alter ergeben sich aus der Anzahl der
+80-jährigen und der über 80-jährigen Personen, die über dem gewichteten
+kantonalen Mittel liegen, multipliziert mit dem Demografielastenausgleichstarif gemäss Absatz 1.
+3
+
+Artikel 18 Landschaftslastenausgleich: Grundsatz
+1
+
+Die Landschaftslasten einer Gemeinde setzen sich zusammen aus:
+
+a)
+b)
+c)
+
+den Lasten der Höhe
+den Lasten der Weite
+den Lasten des Gebirges
+
+Der Betrag, der für den Landschaftslastenausgleich zur Verfügung steht,
+wird je zu einem Drittel für die Faktoren Höhe, Weite und Gebirge verwendet.
+2
+
+Der Regierungsrat kann die Faktoren des Landschaftslastenausgleichs
+veränderten Gegebenheiten anpassen. Vorher hört er die Gemeinden an.
+3
+
+8
+
+Kanton Uri
+
+3.2131
+
+Artikel 19 Landschaftslastenausgleich: Berechnung des Lastenausgleichs
+Höhe
+Gemeinden, deren durchschnittliche Höhenlage der Gebäude in der Bauzone über dem Median aller Urner Gemeinden liegt, erhalten einen Ausgleich.
+1
+
+Die Fläche (in Hektaren) der überbauten Gebiete und Bauzonen multipliziert mit der durchschnittlichen Höhenlage der Gebäude in Bauzonen ergibt
 das Produkt «Höhe gewichtet mit überbauten Gebieten und Bauzonen».
-3 Der vom Landrat hiefür festgelegte Betrag dividiert durch das Total des
+2
 
+Der vom Landrat hiefür festgelegte Betrag dividiert durch das Total des
 Produktes «Höhe gewichtet mit überbauten Gebieten und Bauzonen» aller
 betroffenen Gemeinden multipliziert mit dem Produkt einer einzelnen
 Gemeinde ergibt den Ausgleichsbetrag.
-Artikel 20
+3
 
-c) Berechnung des Lastenausgleichs Weite
-
-1 Gemeinden, deren produktive Fläche über dem Median aller Urner
-
+Artikel 20 Landschaftslastenausgleich: Berechnung des Lastenausgleichs
+Weite
+Gemeinden, deren produktive Fläche über dem Median aller Urner
 Gemeinden liegt, erhalten für diese Mehrfläche einen Ausgleich.
+1
 
-2 Die Fläche der überbauten Gebiete und Bauzonen, addiert mit der Fläche
-
+Die Fläche der überbauten Gebiete und Bauzonen, addiert mit der Fläche
 der intensiv genutzten Landwirtschafts- und Forstwirtschaftszone, ergibt die
 produktive Fläche einer Gemeinde. Die Werte sind in Hektaren zu beziffern.
-3 Der vom Landrat hiefür festgelegte Betrag wird durch die Summe der
+2
 
-Differenz über dem Median aller betroffenen Gemeinden geteilt. Dieser
-Betrag, multipliziert mit der Abweichung einer einzelnen Gemeinde zum
-Median, ergibt den Ausgleichsbetrag.
-Artikel 21
+Der vom Landrat hierfür festgelegte Betrag wird durch die Summe der produktiven Fläche aller betroffenen Gemeinden geteilt. Dieser Betrag, multipliziert mit der produktiven Fläche einer einzelnen Gemeinde, ergibt den Ausgleichsbetrag. *
+3
 
-d) Berechnung des Lastenausgleichs Gebirge
+Artikel 21 Landschaftslastenausgleich: Berechnung des Lastenausgleichs
+Gebirge
+Gemeinden mit einer intensiv und extensiv genutzten Fläche, die über dem
+Median aller Urner Gemeinden liegt, erhalten einen Ausgleich.
+1
 
-1 Gemeinden mit einer intensiv und extensiv genutzten Fläche, die über
-
-dem Median aller Urner Gemeinden liegt, erhalten einen Ausgleich.
-
-2 Die Fläche der intensiv genutzten Landwirtschafts- und Forstwirtschafts-
-
-zone, addiert mit der Fläche der extensiv genutzten Landwirtschafts- und
+Die Fläche der intensiv genutzten Landwirtschafts- und Forstwirtschaftszone, addiert mit der Fläche der extensiv genutzten Landwirtschafts- und
 Forstwirtschaftszone, ergibt das Total der intensiv und extensiv genutzten
 Fläche einer Gemeinde. Die Werte sind in Hektaren zu beziffern.
-3 Der vom Landrat hiefür festgelegte Betrag wird durch die Summe der
+2
 
-intensiv und extensiv genutzten Fläche aller betroffenen Gemeinden geteilt.
-Dieser Betrag, multipliziert mit der Summe aller intensiv und extensiv
-genutzten Flächen einer einzelnen Gemeinde, ergibt den Ausgleichsbetrag.
-Artikel 22
-
-e) besondere Lage
-
-1 Aufgrund ihrer deutlich überdurchschnittlichen Fahrdistanz zur nächstgele-
-
-genen Urner Gemeinde erhält die Gemeinde Seelisberg vorab einen
-8
-
-3.2131
-Pauschalbeitrag von jährlich 20 000 Franken zulasten des Landschaftslastenausgleichs.
-2 Der Regierungsrat kann diesen Betrag jährlich dem Landesindex der
-
-Konsumentenpreise anpassen, erstmals für das Jahr 2013.
-4. Abschnitt:
-
-Ausgleich der Zentrumsleistungen
-
-Artikel 23
-
-Grundsatz
-
-1 Die Gemeinden sind verpflichtet, gemeindeübergreifende Leistungen einer
-
-anderen Gemeinde nach diesem Gesetz zu entgelten.
-
-2 Für den Ausgleich gemeindeübergreifender Leistungen sind die ausgewie-
-
-senen Kosten, die effektive Beanspruchung dieser Leistungen, der Umfang
-der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche
-Standortvor- und -nachteile der Gemeinden zu berücksichtigen.
-
-3 Der Regierungsrat bestimmt auf Antrag der Gemeinden alle vier Jahre die
-
-Objekte, die als gemeindeübergreifende Zentrumsleistungen gelten.
-Artikel 24
-
-Geltendmachung
-
-1 Damit eine Gemeinde Zentrumsleistungen geltend machen kann, hat sie
-
-nach einer einheitlichen Methode die Zahl der Benutzerinnen und Benutzer
-der betroffenen Leistungen sowie deren Gemeindezugehörigkeit zu
-erheben.
-2 Diese Daten sind periodisch zu erheben. Eine Gemeinde, die das unter-
-
-lässt, verliert für das entsprechende Objekt den Anspruch auf Beiträge aus
-dem Zentrumsleistungsausgleich.
-3 Der Regierungsrat erlässt dazu ein Reglement.
-
-Artikel 25
-
-Schwellenwerte
-
-1 Zentrumsleistungen einer Gemeinde fallen nur in Betracht, wenn
-
-a) die einzelne Leistung die beanspruchende Gemeinde mit mindestens
-3 Franken pro Einwohnerin und Einwohner im Jahr belastet, und
-b) die Zentrumsleistungen die beanspruchende Gemeinde insgesamt mit
-mindestens 30 Franken pro Einwohnerin und Einwohner im Jahr
-belastet.
-2 Der Regierungsrat kann die Schwellenwerte alle vier Jahre dem Landes-
-
-index der Konsumentenpreise anpassen, erstmals für das Jahr 2013.
+Der vom Landrat hiefür festgelegte Betrag wird durch die Summe der intensiv und extensiv genutzten Fläche aller betroffenen Gemeinden geteilt. Dieser Betrag, multipliziert mit der Summe aller intensiv und extensiv genutzten
+Flächen einer einzelnen Gemeinde, ergibt den Ausgleichsbetrag.
+3
 
 9
 
 3.2131
-Artikel 26
 
-Finanzierung
+Kanton Uri
 
-1 Die Gemeinden finanzieren den Ausgleich der Zentrumslasten.
-2 Der Landrat bestimmt den Höchstbetrag für Zentrumsleistungen. Auf
+Artikel 22 Landschaftslastenausgleich: besondere Lage
+Aufgrund ihrer deutlich überdurchschnittlichen Fahrdistanz zur nächstgelegenen Urner Gemeinde erhält die Gemeinde Seelisberg vorab einen
+Pauschalbeitrag von jährlich 20'000 Franken zulasten des Landschaftslastenausgleichs.
+1
 
-Antrag des Regierungsrats kann er diesen alle vier Jahre den Gegebenheiten anpassen. Er stützt sich dabei auf den Wirkungsbericht, den die
-Gemeinden dazu erstellen.
-3 Falls mehrere Gemeinden anrechenbare Zentrumsleistungen nachweisen,
+Der Regierungsrat kann diesen Betrag jährlich dem Landesindex der Konsumentenpreise anpassen, erstmals für das Jahr 2013.
+2
 
-wird der zur Verfügung stehende Ausgleichsbetrag prozentual auf die anrechenbaren Leistungen verteilt.
-5. Abschnitt:
+4 Ausgleich der Zentrumsleistungen
+Artikel 23 Grundsatz
+Die Gemeinden sind verpflichtet, gemeindeübergreifende Leistungen einer
+anderen Gemeinde nach diesem Gesetz zu entgelten.
+1
 
-Befristeter Härteausgleich
+Für den Ausgleich gemeindeübergreifender Leistungen sind die ausgewiesenen Kosten, die effektive Beanspruchung dieser Leistungen, der Umfang
+der Mitsprache- und Mitwirkungsrechte sowie damit verbundene erhebliche
+Standortvor- und -nachteile der Gemeinden zu berücksichtigen.
+2
 
-Artikel 27
+Der Regierungsrat bestimmt auf Antrag der Gemeinden alle vier Jahre die
+Objekte, die als gemeindeübergreifende Zentrumsleistungen gelten.
+3
 
-Grundsatz
+Artikel 24 Geltendmachung
+Damit eine Gemeinde Zentrumsleistungen geltend machen kann, hat sie
+nach einer einheitlichen Methode die Zahl der Benutzerinnen und Benutzer
+der betroffenen Leistungen sowie deren Gemeindezugehörigkeit zu erheben.
+1
 
-Der Kanton und die Gemeinden stellen finanzielle Mittel zur Verfügung, mit
-denen Härten, die sich aus dem Übergang vom bisherigen zum neuen
-Finanzausgleichssystem ergeben, aufgefangen werden.
-Artikel 28
+Diese Daten sind periodisch zu erheben. Eine Gemeinde, die das unterlässt, verliert für das entsprechende Objekt den Anspruch auf Beiträge
+aus dem Zentrumsleistungsausgleich.
+2
 
-Globalbilanz
+3
 
-1 Grundlage für den Härteausgleich ist die Globalbilanz 2007 zur Umset-
+Der Regierungsrat erlässt dazu ein Reglement.
 
-zung der Neugestaltung des Finanzausgleichs und der Aufgabenteilung im
-Kanton Uri, die im Anhang zu diesem Gesetz enthalten ist.
-2 Die Globalbilanz 2007 zeigt die mit dem neuen Finanzausgleichssystem
+Artikel 25 Schwellenwerte
+1
 
-verbundene Nettobelastung oder Nettoentlastung des Kantons und der
-Gemeinden ab 2008, grundsätzlich bezogen auf den Durchschnitt der Jahre
-2002 bis 2005.
-Artikel 29
+Zentrumsleistungen einer Gemeinde fallen nur in Betracht, wenn:
 
-Beiträge an die Gemeinden
+a)
 
-1 Gemeinden, die in der Globalbilanz 2007 eine Nettobelastung vor
-
-Ausgleich der Zentrumslasten pro Kopf erfahren, wird diese Mehrbelastung
-während vier Jahren vollumfänglich ausgeglichen.
-2 Ab dem fünften Jahr ab Inkrafttreten dieses Gesetzes verkürzt sich der
-
-Härteausgleich um jährlich 20 Prozent des Anfangsbetrags.
-
-3 Auf Antrag des Regierungsrats und erstmals nach fünf Jahren seit Inkraft-
-
-treten dieses Gesetzes kann der Landrat jährlich über die Aufhebung oder
-die Reduktion des Härteausgleichs insgesamt oder für einzelne Bezügergemeinden entscheiden. Für eine einzelne Gemeinde kann er den Härteausgleich nur aufheben, wenn sich die finanzielle Lage der entsprechenden
-Gemeinde erheblich verbessert hat.
 10
 
+die einzelne Leistung die beanspruchende Gemeinde mit mindestens
+3 Franken pro Einwohnerin und Einwohner im Jahr belastet und
+
+Kanton Uri
+b)
+
 3.2131
-Artikel 30
 
-Finanzierung des Härteausgleichs
+die Zentrumsleistungen die beanspruchende Gemeinde insgesamt
+mit mindestens 30 Franken pro Einwohnerin und Einwohner im Jahr
+belastet
 
-Die Finanzierung des Härteausgleichs erfolgt zu zwei Dritteln durch den
-Kanton und zu einem Drittel durch diejenigen Gemeinden, welche in der
-Globalbilanz 2007 eine Nettoentlastung vor Ausgleich der Zentrumslasten
-erfahren. Die zahlungspflichtigen Gemeinden entrichten ihren Anteil im
-Verhältnis ihrer Nettoentlastung.
-6. Abschnitt:
+Der Regierungsrat kann die Schwellenwerte alle vier Jahre dem Landesindex der Konsumentenpreise anpassen, erstmals für das Jahr 2013.
+2
 
-Sanierungsbeiträge
+Artikel 26 Finanzierung
+1
 
-Artikel 31
+Die Gemeinden finanzieren den Ausgleich der Zentrumslasten.
 
-Grundsatz
+Der Landrat bestimmt den Höchstbetrag für Zentrumsleistungen. Auf Antrag des Regierungsrats kann er diesen alle vier Jahre den Gegebenheiten
+anpassen. Er stützt sich dabei auf den Wirkungsbericht, den die Gemeinden
+dazu erstellen.
+2
 
-1 Der Kanton kann jenen Gemeinden Sanierungsbeiträge ausrichten, die
+Falls mehrere Gemeinden anrechenbare Zentrumsleistungen nachweisen,
+wird der zur Verfügung stehende Ausgleichsbetrag prozentual auf die anrechenbaren Leistungen verteilt.
+3
 
-trotz der ordentlichen Leistungen des Finanz- und Lastenausgleichs auch
-mittelfristig keinen ausgeglichenen Finanzhaushalt erreichen können.
-2 Sanierungsbeiträge werden nur gewährt, wenn die ersuchende Gemeinde
+5 Globalbilanzausgleich und Solidarbetrag der Gemeinden *
+Artikel 27 *Grundsatz
+Der Kanton stellt jährlich die finanziellen Mittel für den Globalbilanzausgleich zur Verfügung. Dieser wird in der Form eines zweckfreien Pauschalbeitrags pro Einwohner innerhalb des Finanz- und Lastenausgleichs ausbezahlt. Die Beitragshöhe des Globalbilanzausgleichswerts verringert sich, solange ein Solidarbeitrag der Gemeinden gemäss Artikel 29 Absatz 1 zur Anwendung kommt.
+1
 
-ihre eigenen Einnahmequellen angemessen ausschöpft, die Zusammenarbeitsmöglichkeiten mit anderen Gemeinden umsetzt und eine sparsame
-Haushaltsführung nachweist.
-Artikel 32
+Artikel 28 *Globalbilanzausgleich
+Grundlage für den zur Verfügung stehenden Globalbilanzausgleichswert ist
+die Globalbilanz zur Aufgabenteilung und Teilrevision des Finanz- und Lastenausgleichs zwischen dem Kanton und den Gemeinden im Kanton Uri.
+1
 
-Zuständigkeit
+Der jährlich zur Verfügung stehende Globalbilanzausgleichswert wird durch
+die Gesamtbevölkerung geteilt. Dies ergibt den Globalbilanzausgleich pro
+Kopf in Franken.
+2
 
-Im Rahmen dieses Gesetzes und der vom Landrat bewilligten Kredite ist der
-Regierungsrat zuständig, Sanierungsbeiträge zu gewähren.
-7. Abschnitt:
-
-Programmvereinbarungen
-
-Artikel 33
-
-Kantonsbeiträge
-
-1 Der Kanton leistet den Gemeinden oder Dritten, die öffentliche Aufgaben
-
-erfüllen, finanzielle Beiträge, wenn eine Rechtsgrundlage das vorsieht.
-2 Die Kantonsbeiträge erfolgen in der Form von:
-
-a) Einzelbeiträgen;
-b) Pauschalen;
-c) Globalbeiträgen.
-Artikel 34
-
-Programmvereinbarungen
-a) Grundsatz und Inhalt
-
-1 Der Kanton schliesst mit dem Bund Programmvereinbarungen ab, soweit
-
-das Bundesrecht das vorsieht.
+Der Globalbilanzausgleich pro Kopf, multipliziert mit der Bevölkerung der
+jeweiligen Gemeinde, ergibt den Globalbilanzausgleich pro Gemeinde.
+3
 
 11
 
 3.2131
-2 Er gewährt den Gemeinden finanzielle Beiträge im Rahmen von
 
-Programmvereinbarungen, soweit die besondere Gesetzgebung das
-vorsieht.
-3 Mit Dritten kann er Programmvereinbarungen abschliessen, soweit die
+Kanton Uri
 
-besondere Gesetzgebung das vorsieht.
+Artikel 29 *Solidarbeitrag der Gemeinden
+1
 
-4 Die Programmvereinbarung regelt namentlich:
+Die Gemeinden leisten einen Solidarbeitrag an den Kanton:
 
-a) die gemeinsam zu erreichenden strategischen Programmziele;
-b) die Beitragsleistung des Kantons;
-c) die Folgen der Nichterfüllung oder Schlechterfüllung der Vereinbarung;
-d) die Anpassungsmodalitäten;
-e) das Verfahren zur Streitschlichtung und Vermittlung;
-f) die Einzelheiten der Finanzaufsicht.
-4a Werden mit der Programmvereinbarung grössere bauliche Investitionen
+a)
+b)
 
-sowie deren Abschreibung und Verzinsung geregelt, gelten die ordentlichen
-Finanzkompetenzen der Kantonsverfassung.8
-5 Die Programmvereinbarungen erstrecken sich in der Regel über mehrere
+wenn der Regierungsrat beauftragt wird, dem Landrat zum Budget
+Massnahmen zur Verbesserung gemäss Gesetz des Haushaltsgleichgewichts des Kantons vorzulegen und
+gleichzeitig im letzten verfügbaren Rechnungsjahr die Nettoschuld II
+des Kantons grösser ist als die Nettoschuld II der Gemeinden
 
-Jahre.
+Der Solidarbeitrag der Gemeinden entspricht jeweils dem paritätischen
+Kostenanteil der durch den Regierungsrat eingereichten Verbesserungsmassnahmen an den Landrat. Ist der Solidarbeitrag grösser als der aktuelle
+Globalbilanzausgleichswert, so gilt der aktuelle Globalbilanzausgleichswert
+als Solidarbeitrag der Gemeinden.
+2
 
-6 Kürzt der Bund seinen Anteil, der der Programmvereinbarung zugrunde
+Der Solidarbeitrag der Gemeinden wird solange erhoben, bis die eingereichten Verbesserungsmassnahmen gemäss Absatz 2 ganz oder teilweise
+aufgehoben werden oder die Bedingungen für einen Solidarbeitrag gemäss
+Absatz 1 nicht mehr erfüllt sind. Bei einer teilweisen Aufhebung der eingereichten Verbesserungsmassnahmen verringert sich der Solidarbeitrag im
+Umfang der aufgehobenen Massnahmen.
+3
 
-liegt, kann der Regierungsrat die vereinbarte Beitragsleistung ebenfalls
-kürzen.
-Artikel 35
+5a Fehlertoleranzgrenze und Gemeindefusionen *
+Artikel 30 *Fehlertoleranzgrenze
+Die Fehlertoleranzgrenze ist das Produkt aus dem Ressourcenpotenzial
+der Urner Gemeinden und dem Prozentsatz gemäss Artikel 2.
+1
 
-b) Zuständigkeit
+Die Fehlertoleranzgrenze wird für jeden Finanz- und Lastenausgleich berechnet. Der dafür verwendete Prozentsatz beträgt 0.05 Prozent.
+2
 
-1 Der Landrat beschliesst abschliessend die Kredite, die für die Programm-
+Eine Fehlerkorrektur im Finanz- und Lastenausgleich wird durch die zuständige Direktion2) durchgeführt, wenn die errechnete Fehlerdifferenz einer
+Gemeinde die berechnete Fehlertoleranzgrenze erreicht oder überschritten
+hat. Die finanzielle Fehlerkorrektur erfolgt im Folgejahr mit dem Finanz- und
+Lastenausgleich.
+3
 
-vereinbarungen erforderlich sind.
-
-2 Im Rahmen der vom Landrat bewilligten Kredite ist der Regierungsrat
-
-zuständig, Programmvereinbarungen mit dem Bund, den Gemeinden oder
-Dritten zu treffen, soweit die besondere Gesetzgebung nichts anderes
-bestimmt. Er kann diese Aufgabe ganz oder teilweise der zuständigen
-Direktion übertragen.
-Artikel 36
-
-c) besondere Organisationseinheiten
-
-1 Der Regierungsrat kann mit einem Reglement einzelne Verwaltungsstellen
-
-oder besondere Organisationseinheiten schaffen, um Programmvereinbarungen mit dem Bund oder vertraglich übernommene Aufgaben anderer
-Kantone oder Dritter zweckmässig zu erfüllen.
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 30. Mai 2014).
-8
+2)
 
 12
 
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+
 3.2131
-2 Im Rahmen von Absatz 1 kann der Regierungsrat diesen Verwaltungs-
 
-stellen oder Organisationseinheiten ganze oder teilweise Selbstständigkeit
-in rechtlicher und administrativer Hinsicht sowie bezüglich der Rechnungsführung einräumen.
-3 Das Reglement kann vorsehen, dass der Regierungsrat der Organisati-
+Kanton Uri
+Artikel 30a *
+1
 
-onseinheit von Dritten zugesichertes, aber noch nicht ausbezahltes
-Betriebskapital als Vorschuss zur Verfügung stellt. Dieses ist zu verzinsen.
-8. Abschnitt:
+Ist im Finanz- und Lastenausgleich eine Gemeindefusion umzusetzen:
 
-Wirkungsbericht
+a)
+b)
 
-Artikel 37
-1 Der Regierungsrat legt dem Landrat alle vier Jahre einen Bericht über den
+2
 
-Vollzug und die Wirkung dieses Gesetzes vor, erstmals im Jahr 2012.
+Gemeindefusionen
 
-2 Der Wirkungsbericht stellt fest, ob und inwiefern die Ziele des Finanzaus-
+werden die dem Berechnungsjahr vorausgehenden Daten im Ressourcen- und Lastenausgleich und
+die Grunddaten des Landschaftslastenausgleichs der fusionierten
+Gemeinden addiert und bei der Berechnung des Finanz- und Lastenausgleichs verwendet
 
-gleichs in der vergangenen Periode erreicht worden sind. Er erörtert die
-möglichen Massnahmen für die kommende Periode.
+Für das zu berechnende Jahr des Einkommenssteuerfusses wird:
 
-3 Die Gemeinden erstellen zuhanden des Regierungsrats den Wirkungsbe-
+a)
+b)
 
-richt zum Zentrumsleistungsausgleich.
-9. Abschnitt:
+die Summe der Gemeindesteuern natürliche Personen und
+die Summe der umgerechneten Gemeindesteuern natürliche Personen auf ein Prozent der fusionierten Gemeinden gebildet
 
-Schluss- und Übergangsbestimmungen
+Zur Ermittlung der beiden dem Rechnungsjahr vorangehenden Einkommenssteuerfüsse für die fusionierten Gemeinden wird jeweils die Summe
+der Gemeindesteuern natürliche Personen durch die Summe der umgerechneten Gemeindesteuern natürliche Personen auf ein Prozent des zu berechnenden Jahrs dividiert.
+3
 
-Artikel 38
+6 Sanierungsbeiträge
+Artikel 31 Grundsatz
+Der Kanton kann jenen Gemeinden Sanierungsbeiträge ausrichten, die
+trotz der ordentlichen Leistungen des Finanz- und Lastenausgleichs auch
+mittelfristig keinen ausgeglichenen Finanzhaushalt erreichen können.
+1
 
-Aufhebung bisherigen Rechts
+Sanierungsbeiträge werden nur gewährt, wenn die ersuchende Gemeinde
+ihre eigenen Einnahmequellen angemessen ausschöpft, die Zusammenarbeitsmöglichkeiten mit anderen Gemeinden umsetzt und eine sparsame
+Haushaltsführung nachweist.
+2
 
-Das Gesetz vom 27. September 1981 über den Finanzausgleich (FAG)9
-wird aufgehoben.
-Artikel 39
-
-Übergangsbestimmungen
-
-1 Mit dem Inkrafttreten dieses Gesetzes gelten folgende Ausgangsgrössen
-
-für die Jahre 2008 bis 2012:
-a) Die Ausstattung vor Kürzung beträgt 100 Indexpunkte.
-b) Die Höhe des Ressourcenindexes, der zur Abschöpfung führt, beträgt
-100 Indexpunkte.
-c) In der Globalbilanz 2007 resultiert zulasten des Kantons eine Abweichung der Haushaltsneutralität von rund 2,8 Mio. Franken (davon 1 Mio.
-Franken zur Teilkompensation des theoretischen Ertragsausfalls der
-Gemeinden im Zusammenhang mit der Steuergesetzesänderung 2006).
-
-9
-
-RB 3.2131
+Artikel 32 Zuständigkeit
+Im Rahmen dieses Gesetzes und der vom Landrat bewilligten Kredite ist
+der Regierungsrat zuständig, Sanierungsbeiträge zu gewähren.
+1
 
 13
 
 3.2131
-d) Die Summe des Lastenausgleichs wird zu gleichen Teilen für den Bevölkerungs- und den Landschaftslastenausgleich verwendet.
-e) Der Betrag für den Zentrumsleistungsausgleich beträgt 250 000 Franken
-im Jahr.
-f) Die Globalbilanz 2007 gemäss Anhang ist massgeblich für die Aufgabenentflechtung, den Ressourcen- und Lastenausgleich sowie für den
-Härteausgleich und die Zentrumsleistungen.
-2 Für das Jahr 2008 beträgt bei den Bildungslasten:
+
+Kanton Uri
+
+7 Programmvereinbarungen
+Artikel 33 Kantonsbeiträge
+Der Kanton leistet den Gemeinden oder Dritten, die öffentliche Aufgaben
+erfüllen, finanzielle Beiträge, wenn eine Rechtsgrundlage das vorsieht.
+1
+
+2
+
+Die Kantonsbeiträge erfolgen in der Form von:
 
 a)
-der Bildungslastentarif
-9 000 Franken;
 b)
-der Bildungslastenausgleichstarif
-7 000 Franken.
-3 Sofern die gesetzlich vorgesehenen Programmvereinbarungen nicht mit
-Wirkung ab 1. Januar 2008 rechtskräftig abgeschlossen sind, gelten bis zu
-deren Abschluss die Zusammenarbeitsformen nach bisherigem Recht,
-längstens aber bis zum 30. April 2008.
-Artikel 39a
+c)
 
-Übergangsbestimmung zur Änderung vom 21. Mai 2014
+Einzelbeiträgen
+Pauschalen
+Globalbeiträgen
 
-Rechtskräftig abgeschlossene Programmvereinbarungen unterstehen bis zu
-deren Ablauf dem bisherigen Recht.10
-Artikel 40
+Artikel 34 Programmvereinbarungen: Grundsatz und Inhalt
+Der Kanton schliesst mit dem Bund Programmvereinbarungen ab, soweit
+das Bundesrecht das vorsieht.
+1
 
-Inkrafttreten
+Er gewährt den Gemeinden finanzielle Beiträge im Rahmen von Programmvereinbarungen, soweit die besondere Gesetzgebung das vorsieht.
+2
 
-Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2008
-in Kraft.
-Im Namen des Volkes
-Der Landammann: Dr. Markus Stadler
-Der Kanzleidirektor: Dr. Peter Huber
-Anhang:
-– Globalbilanz 2007
+Mit Dritten kann er Programmvereinbarungen abschliessen, soweit die besondere Gesetzgebung das vorsieht.
+3
 
-Eingefügt durch VA vom 28. September 2014, in Kraft gesetzt auf den 1. Januar 2015
-(AB vom 30. Mai 2014).
-10
+4
+
+Die Programmvereinbarung regelt namentlich:
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+die gemeinsam zu erreichenden strategischen Programmziele
+die Beitragsleistung des Kantons
+die Folgen der Nichterfüllung oder Schlechterfüllung der Vereinbarung
+die Anpassungsmodalitäten
+das Verfahren zur Streitschlichtung und Vermittlung
+die Einzelheiten der Finanzaufsicht
+
+Werden mit der Programmvereinbarung grössere bauliche Investitionen
+sowie deren Abschreibung und Verzinsung geregelt, gelten die ordentlichen
+Finanzkompetenzen der Kantonsverfassung. *
+4a
+
+Die Programmvereinbarungen erstrecken sich in der Regel über mehrere
+Jahre.
+5
+
+Kürzt der Bund seinen Anteil, der der Programmvereinbarung zugrunde
+liegt, kann der Regierungsrat die vereinbarte Beitragsleistung ebenfalls kürzen.
+6
 
 14
 
+Kanton Uri
+
 3.2131
-Anhang
-Globalbilanz 2007
+
+Artikel 35 Programmvereinbarungen: Zuständigkeit
+Der Landrat beschliesst abschliessend die Kredite, die für die Programmvereinbarungen erforderlich sind.
+1
+
+Im Rahmen der vom Landrat bewilligten Kredite ist der Regierungsrat zuständig, Programmvereinbarungen mit dem Bund, den Gemeinden oder Dritten zu treffen, soweit die besondere Gesetzgebung nichts anderes bestimmt. Er kann diese Aufgabe ganz oder teilweise der zuständigen Direktion übertragen.
+2
+
+Artikel 36 Programmvereinbarungen: besondere Organisationseinheiten
+Der Regierungsrat kann mit einem Reglement einzelne Verwaltungsstellen
+oder besondere Organisationseinheiten schaffen, um Programmvereinbarungen mit dem Bund oder vertraglich übernommene Aufgaben anderer
+Kantone oder Dritter zweckmässig zu erfüllen.
+1
+
+Im Rahmen von Absatz 1 kann der Regierungsrat diesen Verwaltungsstellen oder Organisationseinheiten ganze oder teilweise Selbstständigkeit in
+rechtlicher und administrativer Hinsicht sowie bezüglich der Rechnungsführung einräumen.
+2
+
+Das Reglement kann vorsehen, dass der Regierungsrat der Organisationseinheit von Dritten zugesichertes, aber noch nicht ausbezahltes Betriebskapital als Vorschuss zur Verfügung stellt. Dieses ist zu verzinsen.
+3
+
+8 Wirkungsbericht
+Artikel 37
+Der Regierungsrat legt dem Landrat alle vier Jahre einen Bericht über den
+Vollzug und die Wirkung dieses Gesetzes vor, erstmals im Jahr 2012.
+1
+
+Der Wirkungsbericht stellt fest, ob und inwiefern die Ziele des Finanzausgleichs in der vergangenen Periode erreicht worden sind. Er erörtert die
+möglichen Massnahmen für die kommende Periode.
+2
+
+Die Gemeinden erstellen zuhanden des Regierungsrats den Wirkungsbericht zum Zentrumsleistungsausgleich.
+3
 
 15
 
 3.2131
 
+Kanton Uri
+
+9 Schluss- und Übergangsbestimmungen
+Artikel 38 Aufhebung bisherigen Rechts
+Das Gesetz vom 27. September 1981 über den Finanzausgleich (FAG)
+wird aufgehoben.
+1
+
+Artikel 39 Übergangsbestimmungen
+Mit dem Inkrafttreten dieses Gesetzes gelten folgende Ausgangsgrössen
+für die Jahre 2008 bis 2012:
+1
+
+a)
+b)
+c)
+
+d)
+e)
+f)
+
+2
+
+Die Ausstattung vor Kürzung beträgt 100 Indexpunkte
+Die Höhe des Ressourcenindexes, der zur Abschöpfung führt, beträgt 100 Indexpunkte
+In der Globalbilanz 2007 resultiert zulasten des Kantons eine Abweichung der Haushaltsneutralität von rund 2'800'000 Franken (davon
+1'000'000 Franken zur Teilkompensation des theoretischen Ertragsausfalls der Gemeinden im Zusammenhang mit der Steuergesetzesänderung 2006)
+Die Summe des Lastenausgleichs wird zu gleichen Teilen für den Bevölkerungs- und den Landschaftslastenausgleich verwendet
+Der Betrag für den Zentrumsleistungsausgleich beträgt 250'000 Franken im Jahr
+Die Globalbilanz 2007 gemäss Anhang ist massgeblich für die Aufgabenentflechtung, den Ressourcen- und Lastenausgleich sowie für
+den Härteausgleich und die Zentrumsleistungen
+
+Für das Jahr 2008 beträgt bei den Bildungslasten:
+
+a)
+b)
+
+der Bildungslastentarif:
+der Bildungslastenausgleichstarif:
+
+9'000 Franken
+7'000 Franken
+
+Sofern die gesetzlich vorgesehenen Programmvereinbarungen nicht mit
+Wirkung ab 1. Januar 2008 rechtskräftig abgeschlossen sind, gelten bis zu
+deren Abschluss die Zusammenarbeitsformen nach bisherigem Recht,
+längstens aber bis zum 30. April 2008.
+3
+
+Artikel 39a *
+
+Übergangsbestimmung zur Änderung vom 21. Mai 2014
+
+Rechtskräftig abgeschlossene Programmvereinbarungen unterstehen bis
+zu deren Ablauf dem bisherigen Recht.
+1
+
 16
 
+Kanton Uri
+
 3.2131
+
+Artikel 39b * Übergangsbestimmungen zur Änderung vom 27. September 2020
+Mit dem Inkrafttreten der Teilrevision per 1. Januar 2021 gelten folgende
+Ausgangsgrössen:
+1
+
+a)
+b)
+c)
+d)
+
+Die Ausstattung beträgt 100 Indexpunkte
+Die prozentuale horizontale Finanzierung durch die ressourcenstarken Gemeinden liegt bei 35 Prozent
+Der Demografielastenausgleichstarif beträgt 9'800 Franken
+Der Globalbilanzausgleichswert liegt bei 4'700'000 Franken
+
+Artikel 40 Inkrafttreten
+Dieses Gesetz unterliegt der Volksabstimmung. Es tritt am 1. Januar 2008
+in Kraft.
+1
 
 17
 
 3.2131
 
+Kanton Uri
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+CRS Fundstelle
+
+25.11.2007
+
+01.01.2008
+
+Erlass
+
+Erstfassung
+
+AB 19.10.2007
+
+28.09.2014
+
+01.01.2015
+
+Artikel 14 Abs. 2
+
+aufgehoben
+
+AB 30.05.2014
+
+28.09.2014
+
+01.01.2015
+
+Artikel 16 Abs. 3a
+
+eingefügt
+
+AB 30.05.2014
+
+28.09.2014
+
+01.01.2015
+
+Artikel 34 Abs. 4a
+
+eingefügt
+
+AB 30.05.2014
+
+28.09.2014
+
+01.01.2015
+
+Artikel 39a
+
+eingefügt
+
+AB 30.05.2014
+
+27.09.2020
+
+01.01.2021
+
+Artikel 2 Abs. 1, d)
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 7
+
+totalrevidiert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 9 Abs. 1
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 10 Abs. 1
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 10 Abs. 2
+
+aufgehoben
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 11
+
+Titel geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 11 Abs. 1
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 11 Abs. 2
+
+aufgehoben
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 11 Abs. 3
+
+aufgehoben
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 14 Abs. 1,
+d)
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 15 Abs. 1,
+d)
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 15 Abs. 4a
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 15a
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 17a
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 20 Abs. 3
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Titel 5
+
+geändert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 27
+
+totalrevidiert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 28
+
+totalrevidiert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 29
+
+totalrevidiert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Titel 5a
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 30
+
+totalrevidiert
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 30a
+
+eingefügt
+
+AB 05.06.2020
+
+27.09.2020
+
+01.01.2021
+
+Artikel 39b
+
+eingefügt
+
+AB 05.06.2020
+
 18
 
 3.2131
 
+Kanton Uri
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+CRS Fundstelle
+
+Erlass
+
+25.11.2007
+
+01.01.2008
+
+Erstfassung
+
+AB 19.10.2007
+
+Artikel 2 Abs. 1, d)
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Artikel 7
+
+27.09.2020
+
+01.01.2021
+
+totalrevidiert
+
+AB 05.06.2020
+
+Artikel 9 Abs. 1
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Artikel 10 Abs. 1
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Artikel 10 Abs. 2
+
+27.09.2020
+
+01.01.2021
+
+aufgehoben
+
+AB 05.06.2020
+
+Artikel 11
+
+27.09.2020
+
+01.01.2021
+
+Titel geändert
+
+AB 05.06.2020
+
+Artikel 11 Abs. 1
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Artikel 11 Abs. 2
+
+27.09.2020
+
+01.01.2021
+
+aufgehoben
+
+AB 05.06.2020
+
+Artikel 11 Abs. 3
+
+27.09.2020
+
+01.01.2021
+
+aufgehoben
+
+AB 05.06.2020
+
+Artikel 14 Abs. 1,
+d)
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 14 Abs. 2
+
+28.09.2014
+
+01.01.2015
+
+aufgehoben
+
+AB 30.05.2014
+
+Artikel 15 Abs. 1,
+d)
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 15 Abs. 4a
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 15a
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 16 Abs. 3a
+
+28.09.2014
+
+01.01.2015
+
+eingefügt
+
+AB 30.05.2014
+
+Artikel 17a
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 20 Abs. 3
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Titel 5
+
+27.09.2020
+
+01.01.2021
+
+geändert
+
+AB 05.06.2020
+
+Artikel 27
+
+27.09.2020
+
+01.01.2021
+
+totalrevidiert
+
+AB 05.06.2020
+
+Artikel 28
+
+27.09.2020
+
+01.01.2021
+
+totalrevidiert
+
+AB 05.06.2020
+
+Artikel 29
+
+27.09.2020
+
+01.01.2021
+
+totalrevidiert
+
+AB 05.06.2020
+
+Titel 5a
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 30
+
+27.09.2020
+
+01.01.2021
+
+totalrevidiert
+
+AB 05.06.2020
+
+Artikel 30a
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
+Artikel 34 Abs. 4a
+
+28.09.2014
+
+01.01.2015
+
+eingefügt
+
+AB 30.05.2014
+
+Artikel 39a
+
+28.09.2014
+
+01.01.2015
+
+eingefügt
+
+AB 30.05.2014
+
+Artikel 39b
+
+27.09.2020
+
+01.01.2021
+
+eingefügt
+
+AB 05.06.2020
+
 19
-
-3.2131
-
-20
-
-3.2131
-
-21
-
-3.2131
-
-22
-
-3.2131
-
-23
-
-3.2131
-
-24
-
-3.2131
-
-25
-
-3.2131
-
-26
-
-3.2131
-
-27
-
-3.2131
-
-28
-
-3.2131
-
-29
-
-3.2131
-
-30
-
-3.2131
-
-31
-
-3.2131
-
-32
-
-3.2131
-
-33
-
-3.2131
-
-34
-
-3.2131
-
-35
-
-3.2131
-
-36
-
-3.2131
-
-37
-
-3.2131
-
-38
-
-3.2131
-
-39
