@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.319"
 title: "Verordnung über die Berufs-, Studien- und Laufbahnberatung"
 lang: "de"
-version: "2019-02-01"
-source: "https://zh.odat.ch/cc/413.319-104.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/413.319-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22660"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -113,8 +113,9 @@ Zu den Kosten der kantonalen Stellen der Berufs-, Studien- und Laufbahnberatung 
 
 - a. Personen ohne einen vom Bund oder Kanton anerkannten Abschluss auf Sekundarstufe II,
 - b. Personen, denen wirtschaftliche Hilfe gemäss Sozialhilfegesetzgebung gewährt wird,
-- c. Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür ein Stipendium eines Kantons bezogen haben,
-- d. Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Stipendiengesuchs die Abklärung verlangt.
+- c. [^7] Personen, die innerhalb der letzten zwei Monate vor der Anmeldung bei der Beratungsstelle in Ausbildung standen und dafür Ausbildungsbeiträge eines Kantons bezogen haben,
+- d. [^7] Personen, bei denen die Stipendienstelle des Kantons oder eines öffentlichen Organs zur Prüfung ihres Gesuchs um Ausbildungsbeiträge die Abklärung verlangt,
+- e. [^8] Personen über 40 Jahre, die eine Beratung gemäss der vom Bundesrat beschlossenen Massnahme «Kostenlose Standortbestimmung, Potenzialabklärung und Laufbahnberatung für Erwachsene über 40 Jahre ( ST AP AL )» in Anspruch nehmen.
 
 <sup>2</sup> Abweichend von Abs. 1 werden Gebühren erhoben von:
 
@@ -135,7 +136,7 @@ Das Amt erhebt die in § 42 EG BBG vorgesehenen Gebühren gemäss dem Anhang zu 
 
 <sup>3</sup> Meldet sich jemand weniger als 24 Stunden vor einem Beratungstermin oder einem Test ab, wird eine Stunde in Rechnung gestellt.
 
-<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^7]
+<sup>4</sup> Meldet sich jemand von einer Veranstaltung ab, ist die volle Gebühr geschuldet.[^9]
 
 <sup>5</sup> Auf die Erhebung von Gebühren kann verzichtet werden, wenn jemand wegen Krankheit oder aus anderen wichtigen Gründen verhindert ist und die Beratungs- oder Veranstaltungsstelle umgehend darüber in Kenntnis setzt.
 
@@ -160,4 +161,6 @@ Pro Veranstaltungsstunde pro Person Fr. 25
 [^4]: Eingefügt durch RRB vom 21. November 2018 (OS 74, 19; ABl 2018-11-30). In Kraft seit 1. Februar 2019.
 [^5]: Fassung gemäss RRB vom 14. März 2018 (OS 73, 170; ABl 2018-03-23). In Kraft seit 1. Juni 2018.
 [^6]: LS 413.312.
-[^7]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
+[^7]: Fassung gemäss RRB vom 17. Juni 2020 (OS 75, 440; ABl 2020-07-03). In Kraft seit 1. Januar 2021.
+[^8]: Eingefügt durch RRB vom 2. September 2020 (OS 75, 480; ABl 2020-09-11). In Kraft seit 1. Januar 2021. Diese Änderung gilt bis zum 31. Dezember 2024.
+[^9]: Fassung gemäss RRB vom 5. Februar 2014 (OS 69, 60; ABl 2014-02-14). In Kraft seit 1. März 2014.
