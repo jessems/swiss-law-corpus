@@ -1,41 +1,35 @@
 ---
 jurisdiction: "ZH"
 number: "631.423"
-title: "Verordnung der Finanzdirektion über Steuerfreibeträge von quellensteuerpflichtigen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz"
+title: "Verordnung der Finanzdirektion über die Steuerfreibeträge von quellensteuerpflichtigen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133517/de"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/631.423-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23799"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-631.423
-Verordnung der Finanzdirektion
-über Steuerfreibeträge von quellensteuerpflichtigen
-Personen ohne steuerrechtlichen Wohnsitz
-oder Aufenthalt in der Schweiz
-(vom 6. Dezember 2011)1
+Verordnung der Finanzdirektion über die Steuerfreibeträge von quellensteuerpflichtigen Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+
+(vom 10. September 2020)[^1][^2]
+
 Die Finanzdirektion,
-gestützt auf §§ 3, 6, 9 und 12 der Verordnung über die Quellensteuer
-für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz vom 2. Februar 19942,
+
+gestützt auf §§ 3, 6, 9 und 12 der Verordnung über die Quellensteuer für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz vom 2. Februar 1994[^3],
+
 verfügt:
-§ 1. Die Quellensteuer für natürliche und juristische Personen Steuerohne Wohnsitz oder Aufenthalt in der Schweiz wird nicht erhoben, freibeträge
-wenn die steuerbaren Bruttoeinkünfte weniger als:
-a. bei Künstlern, Sportlern und Referenten: Fr. 300 insgesamt pro
-Schuldner der steuerbaren Leistung,
-b. bei Verwaltungsräten: Fr. 300 insgesamt pro Schuldner der steuerbaren Leistung,
-c. bei Hypothekargläubigern: Fr. 300 im Kalenderjahr,
-d. bei Renten und Kapitalleistungen: Fr. 1000 im Kalenderjahr betragen.
-§ 2. Diese Verordnung tritt am 1. Januar 2012 in Kraft.
 
-1
-2
+###### § 1 Steuerfreibeträge
 
-Inkrafttreten
+Die Quellensteuer für natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz wird nicht erhoben, wenn die steuerbaren Bruttoeinkünfte weniger betragen als:
 
-OS 67, 27; Begründung siehe ABl 2011, 3916.
-LS 631.42.
+- a. bei Künstlerinnen, Künstlern, Sportlerinnen, Sportlern, Referentinnen und Referenten (§ 95 Steuergesetz vom 8. Juni 1997 [StG][^4]): Fr. 300 der von einer Schuldnerin oder einem Schuldner der steuerbaren Leistung pro Veranstaltung ausgerichteten Leistungen,
+- b. bei Verwaltungsrätinnen und Verwaltungsräten (§ 96 StG): Fr. 300 der von einer Schuldnerin oder einem Schuldner der steuerbaren Leistung gesamthaft in einem Steuerjahr ausgerichteten Leistungen,
+- c. bei Hypothekargläubigerinnen und Hypothekargläubigern (§ 97 StG): Fr. 300 im Steuerjahr,
+- d. bei Empfängerinnen und Empfängern von Renten aus Vorsorgeeinrichtungen (§§ 98 und 99 StG): Fr. 1000 im Steuerjahr.
 
-1. 4. 12 - 76
-
-1
+[^1]: OS 75, 533; ABl 2020-09-18
+[^2]: Inkrafttreten: 1. Januar 2021.
+[^3]: LS 631.42.
+[^4]: LS 631.1.
