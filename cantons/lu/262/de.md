@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "262"
 title: "Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/3327/show_as_json"
+version: "2021-01-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/262/versions/3649/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10472"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über die Organisation der Gerichte und Behörden in Zi
 
 (Justizverordnung, JusV)
 
-vom 26.03.2013 (Stand 01.01.2019)
+vom 26.03.2013 (Stand 01.01.2021)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -805,11 +805,11 @@ beschliesst:
 
 ###### § 81 Frei einsetzbare Richterinnen und Richter
 
-<sup>1</sup> Die Gruppe erstinstanzliche Gerichte verfügt über 5–8 frei einsetzbare Richterinnen und Richter.
+<sup>1</sup> Die Gruppe erstinstanzliche Gerichte verfügt über 5–11 frei einsetzbare Richterinnen und Richter. \*
 
 <sup>2</sup> Zwei Richterstellen dürfen nicht als Teilzeitstellen ausgestaltet werden.
 
-<sup>3</sup> Die Summe der Stellenprozente beträgt 430. \*
+<sup>3</sup> Die Summe der Stellenprozente beträgt 630. \*
 
 ###### § 82 Geschäftsordnung
 
@@ -1313,8 +1313,10 @@ G 2013 65
 | § 76 Abs. 1, c. | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
 | § 76 Abs. 2 | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
 | § 78 Abs. 2 | 06.12.2017 | 01.01.2019 | geändert | G 2018-027 |
+| § 81 Abs. 1 | 11.02.2020 | 01.01.2021 | geändert | G 2020-013 |
 | § 81 Abs. 3 | 04.09.2013 | 01.01.2015 | geändert | G 2013 441 |
 | § 81 Abs. 3 | 06.12.2017 | 01.01.2019 | geändert | G 2018-027 |
+| § 81 Abs. 3 | 11.02.2020 | 01.01.2021 | geändert | G 2020-013 |
 | § 84 Abs. 1, a. | 06.12.2017 | 01.01.2019 | geändert | G 2018-024 |
 | § 84 Abs. 1, d. | 06.12.2017 | 01.01.2019 | geändert | G 2018-024 |
 
@@ -1344,6 +1346,8 @@ G 2013 65
 | 06.12.2017 | 01.01.2019 | § 81 Abs. 3 | geändert | G 2018-027 |
 | 06.12.2017 | 01.01.2019 | § 84 Abs. 1, a. | geändert | G 2018-024 |
 | 06.12.2017 | 01.01.2019 | § 84 Abs. 1, d. | geändert | G 2018-024 |
+| 11.02.2020 | 01.01.2021 | § 81 Abs. 1 | geändert | G 2020-013 |
+| 11.02.2020 | 01.01.2021 | § 81 Abs. 3 | geändert | G 2020-013 |
 
 [^1]: SRL Nr. 260
 [^2]: SRL Nr. 730
