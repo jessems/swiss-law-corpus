@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.1"
 title: "Gesetz über die Ausübung der politischen Rechte"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/24795/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/195494/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5528"
 format: "pdf"
 ---
 
 115.1
 Loi sur l'exercice des droits politiques (LEDP)
-du 06.04.2001 (version entrée en vigueur le 01.01.2019)
+du 06.04.2001 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004;
@@ -39,8 +39,10 @@ b ) l'exercice de la motion populaire;
 c) l'organisation des votations et élections fédérales, dans la mesure où
 celle-là n'est pas régie par le droit fédéral.
 2
-La présente loi est applicable par analogie aux associations de communes et
-aux agglomérations, conformément à la législation spéciale.
+La présente loi est applicable par analogie aux associations de communes,
+conformément à la législation spéciale.
+3
+Le financement de la politique, la participation de l'Etat aux frais de campagne électorale et le droit de pétition sont réglés par la législation spéciale.
 Art. 2
 
 Exercice des droits politiques (citoyenneté active) – En matière
@@ -48,9 +50,9 @@ cantonale
 1
 Ont le droit de voter et d'élire en matière cantonale, s'ils sont âgés de 18 ans
 révolus:
-a) les Suisses et Suissesses domiciliés dans le canton;
-b) les Suisses et Suissesses de l'étranger qui ont le droit de cité cantonal ou
-ont été domiciliés dans le canton.
+a)
+
+les Suisses et Suissesses domiciliés dans le canton;
 
 1
 
@@ -58,11 +60,14 @@ ont été domiciliés dans le canton.
 
 Droits politiques – L
 
+b)
+
+les Suisses et Suissesses de l'étranger qui ont le droit de cité cantonal ou
+ont été domiciliés dans le canton.
+2
 Pour exercer leurs droits politiques, les Suisses et Suissesses de l'étranger
 doivent être inscrits dans le registre électoral d'une commune du canton en
 vertu de la législation fédérale.
-2
-
 Art. 2a
 
 Exercice des droits politiques (citoyenneté active) – En matière
@@ -101,7 +106,6 @@ dans le canton de Fribourg.
 L'autorité de protection de l'adulte communique à la commune concernée
 toute mesure au sens de l'alinéa 1 qu'elle ordonne, ainsi que tout fait y relatif
 qui a une incidence sur la tenue du registre électoral.
-
 2
 
 115.1
@@ -247,9 +251,8 @@ Le conseil communal organise:
 a) les votations communales;
 b) les élections communales complémentaires.
 3
-En cas d'application, par analogie, de la présente loi aux votations organisées par les associations de communes ou les agglomérations, le comité de
-direction de l'association ou le comité d'agglomération exerce les attributions
-dévolues au conseil communal lors des votations communales.
+En cas d'application, par analogie, de la présente loi aux votations organisées par les associations de communes, le comité de direction de l'association
+exerce les attributions dévolues au conseil communal lors des votations communales.
 
 1)
 
@@ -2976,21 +2979,9 @@ Art. 9
 Art. 48
 Art. 128
 Art. 1
-Art. 48
-Art. 90
-Art. 91
-Art. 102
 Art. 102
 Art. 103
 Section 4.2
-Art. 106
-Art. 109
-Art. 110
-Art. 129
-Art. 131
-Art. 133
-Art. 135
-Art. 136
 Section 4.3.3
 Art. 136a
 Art. 136b
@@ -2999,10 +2990,22 @@ Art. 136d
 Art. 136e
 Art. 136f
 Art. 136g
+Art. 155
+Art. 156
+Art. 102
+Art. 129
+Art. 131
+Art. 133
+Art. 135
+Art. 136
 Section 4.3a
 Art. 136h
+Art. 106
+Art. 109
+Art. 110
 Art. 137
-Art. 155
+Art. 48
+Art. 90
 
 Type de
 modification
@@ -3031,10 +3034,14 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
 modifié
 modifié
@@ -3045,14 +3052,10 @@ modifié
 modifié
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 
@@ -3083,32 +3086,32 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
 01.10.2006
-01.10.2006
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
 
 Source (ROF depuis 2002)
 BL/AGS 2001 f 138 / d 141
@@ -3133,33 +3136,33 @@ BL/AGS 2001 f 461 / d 468
 2006_083
 2006_099
 2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_085
+2006_086
+2006_086
+2006_086
+2006_086
+2006_086
+2006_086
+2006_086
+2006_086
+2006_087
+2006_087
+2006_087
+2006_088
 2006_089
 2006_090
-2006_090
-2006_085
-2006_086
-2006_085
-2006_085
-2006_087
-2006_087
-2006_087
-2006_086
-2006_086
-2006_086
-2006_086
-2006_086
-2006_085
-2006_085
-2006_085
-2006_085
-2006_085
-2006_085
-2006_085
-2006_085
-2006_086
-2006_086
-2006_088
-2006_085
 
 115.1
 
@@ -3220,7 +3223,7 @@ Elément touché
 11.02.2009
 11.02.2009
 
-Art. 156
+Art. 91
 Art. 49
 Art. 111
 Art. 140
@@ -3330,7 +3333,7 @@ modifié
 
 Entrée en
 vigueur
-01.01.2007
+01.10.2006
 01.01.2008
 01.01.2008
 01.01.2008
@@ -3383,7 +3386,7 @@ vigueur
 01.07.2009
 
 Source (ROF depuis 2002)
-2006_085
+2006_090
 2007_060
 2008_001
 2008_001
@@ -3729,6 +3732,9 @@ Elément touché
 15.12.2015
 13.05.2016
 03.11.2016
+21.08.2020
+21.08.2020
+16.12.2020
 
 Art. 119
 Art. 120
@@ -3743,6 +3749,9 @@ Art. 2a
 Art. 18
 Art. 46a
 Art. 136h al. 1
+Art. 1 al. 2
+Art. 10 al. 3
+Art. 1 al. 3
 
 Type de
 modification
@@ -3759,6 +3768,9 @@ modifié
 modifié
 introduit
 modifié
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -3775,6 +3787,9 @@ vigueur
 01.04.2016
 01.07.2016
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -3783,6 +3798,8 @@ vigueur
 01.08.2001
 01.07.2009
 01.01.2007
+01.01.2021
+01.01.2021
 01.01.2006
 01.01.2006
 01.07.2015
@@ -3801,15 +3818,10 @@ vigueur
 01.04.2015
 01.01.2007
 01.07.2015
+01.01.2021
 01.07.2015
 01.07.2015
 01.04.2016
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2009
-01.07.2015
-01.07.2015
 
 Source (ROF depuis 2002)
 
@@ -3826,12 +3838,17 @@ Source (ROF depuis 2002)
 2015_144
 2016_076
 2016_142
+2020_098
+2020_098
+2020_193
 
 Tableau des modifications – Par article
 Elément touché
 Acte
 Préambule
 Art. 1
+Art. 1 al. 2
+Art. 1 al. 3
 Art. 2
 Art. 2a
 Art. 2a
@@ -3850,15 +3867,10 @@ Art. 8
 Art. 8
 Art. 9
 Art. 9
+Art. 10 al. 3
 Art. 11
 Art. 18
 Art. 18
-Art. 22
-Art. 22a
-Art. 22b
-Art. 22c
-Art. 23
-Art. 24
 
 Type de
 modification
@@ -3868,6 +3880,8 @@ modifié
 modifié
 introduit
 modifié
+introduit
+modifié
 modifié
 introduit
 modifié
@@ -3885,11 +3899,6 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-introduit
-introduit
-introduit
 modifié
 modifié
 
@@ -3897,6 +3906,8 @@ Adoption
 06.04.2001
 11.02.2009
 07.09.2006
+21.08.2020
+16.12.2020
 16.03.2005
 16.03.2005
 07.10.2014
@@ -3915,21 +3926,18 @@ Adoption
 16.03.2015
 26.06.2006
 07.10.2014
+21.08.2020
 07.10.2014
 07.10.2014
 15.12.2015
-11.02.2009
-11.02.2009
-11.02.2009
-11.02.2009
-07.10.2014
-07.10.2014
 
 63
 
 BL/AGS 2001 f 138 / d 141
 2009_018
 2006_085
+2020_098
+2020_193
 2005_026
 2005_026
 2014_077
@@ -3948,20 +3956,21 @@ BL/AGS 2001 f 138 / d 141
 2015_025
 2006_058
 2014_077
+2020_098
 2014_077
 2014_077
 2015_144
-2009_018
-2009_018
-2009_018
-2009_018
-2014_077
-2014_077
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 22
+Art. 22a
+Art. 22b
+Art. 22c
+Art. 23
+Art. 24
 Art. 27
 Art. 28
 Art. 34
@@ -4007,16 +4016,16 @@ Art. 82
 Art. 84
 Art. 85
 Art. 85
-Art. 87
-Art. 89
-Art. 89
-Art. 90
-Art. 90
-Art. 91
 
 Type de
 modification
 modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -4054,12 +4063,6 @@ introduit
 introduit
 introduit
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -4069,6 +4072,12 @@ modifié
 modifié
 
 Adoption
+11.02.2009
+11.02.2009
+11.02.2009
+11.02.2009
+07.10.2014
+07.10.2014
 07.10.2014
 07.10.2014
 07.10.2014
@@ -4114,17 +4123,17 @@ Adoption
 11.02.2009
 11.02.2009
 07.10.2014
-07.10.2014
-16.03.2006
-11.02.2009
-07.09.2006
-11.02.2009
-07.09.2006
 
 64
 
 Entrée en
 vigueur
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2009
+01.07.2015
+01.07.2015
 01.07.2015
 01.07.2015
 01.07.2015
@@ -4170,14 +4179,14 @@ vigueur
 01.07.2009
 01.07.2009
 01.07.2015
-01.07.2015
-01.10.2006
-01.07.2009
-01.10.2006
-01.07.2009
-01.10.2006
 
 Source (ROF depuis 2002)
+2009_018
+2009_018
+2009_018
+2009_018
+2014_077
+2014_077
 2014_077
 2014_077
 2014_077
@@ -4223,17 +4232,17 @@ Source (ROF depuis 2002)
 2009_018
 2009_018
 2014_077
-2014_077
-2006_021
-2009_018
-2006_090
-2009_018
-2006_090
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 87
+Art. 89
+Art. 89
+Art. 90
+Art. 90
+Art. 91
 Art. 93
 Art. 99
 Art. 102
@@ -4279,12 +4288,6 @@ Art. 135
 Art. 136
 Art. 136
 Section 4.3.3
-Art. 136a
-Art. 136b
-Art. 136c
-Art. 136c
-Art. 136d
-Art. 136d
 
 Type de
 modification
@@ -4301,6 +4304,12 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -4333,14 +4342,14 @@ modifié
 modifié
 modifié
 introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-modifié
 
 Adoption
+07.10.2014
+16.03.2006
+11.02.2009
+07.09.2006
+11.02.2009
+07.09.2006
 07.10.2014
 11.02.2009
 20.07.2001
@@ -4386,17 +4395,17 @@ Adoption
 07.09.2006
 11.02.2009
 07.09.2006
-07.09.2006
-07.09.2006
-07.09.2006
-11.02.2009
-07.09.2006
-11.02.2009
 
 65
 
 Entrée en
 vigueur
+01.07.2015
+01.10.2006
+01.07.2009
+01.10.2006
+01.07.2009
+01.10.2006
 01.07.2015
 01.07.2009
 01.08.2001
@@ -4442,19 +4451,19 @@ vigueur
 01.01.2007
 01.07.2009
 01.01.2007
-01.01.2007
-01.01.2007
-01.01.2007
-01.07.2009
-01.01.2007
-01.07.2009
 
 Source (ROF depuis 2002)
 2014_077
+2006_021
+2009_018
+2006_090
+2009_018
+2006_090
+2014_077
 2009_018
 ABl 2001/29 (d)
-2006_086
 2006_085
+2006_086
 2009_018
 2006_085
 2009_018
@@ -4495,17 +4504,17 @@ BL/AGS 2001 f 461 / d 468
 2006_086
 2009_018
 2006_085
-2006_085
-2006_085
-2006_085
-2009_018
-2006_085
-2009_018
 
 115.1
 
 Droits politiques – L
 Elément touché
+Art. 136a
+Art. 136b
+Art. 136c
+Art. 136c
+Art. 136d
+Art. 136d
 Art. 136e
 Art. 136f
 Art. 136g
@@ -4544,6 +4553,12 @@ modification
 introduit
 introduit
 introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
 introduit
 introduit
 modifié
@@ -4575,6 +4590,12 @@ modifié
 modifié
 
 Adoption
+07.09.2006
+07.09.2006
+07.09.2006
+11.02.2009
+07.09.2006
+11.02.2009
 07.09.2006
 07.09.2006
 07.09.2006
@@ -4615,6 +4636,12 @@ vigueur
 01.01.2007
 01.01.2007
 01.01.2007
+01.07.2009
+01.01.2007
+01.07.2009
+01.01.2007
+01.01.2007
+01.01.2007
 01.01.2007
 01.01.2007
 01.01.2019
@@ -4646,6 +4673,12 @@ vigueur
 01.01.2011
 
 Source (ROF depuis 2002)
+2006_085
+2006_085
+2006_085
+2009_018
+2006_085
+2009_018
 2006_085
 2006_085
 2006_085
