@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "184.1"
 title: "Gesetz über die anerkannten jüdischen Gemeinden"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/184.1-059.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/184.1-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23509"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,25 +63,23 @@ Die anerkannten jüdischen Gemeinden sind als Vereine im Sinn von Art. 60 ff. ZG
 
 <sup>3</sup> Die stimmberechtigten Mitglieder der anerkannten jüdischen Gemeinden wählen ihre geistlichen Amtsträgerinnen und Amtsträger auf eine Amtsdauer von höchstens sechs Jahren.
 
-###### § 7 Register
+###### § 7[^4] Register
 
 <sup>1</sup> Die anerkannten jüdischen Gemeinden führen ein Register ihrer Mitglieder mit Wohnsitz im Kanton.
 
 <sup>2</sup> Die jeweilige Mitgliedschaft wird in den Einwohnerregistern eingetragen.
 
-<sup>3</sup> Die anerkannten jüdischen Gemeinden erhalten aus dem Einwohnerregister der Wohnsitzgemeinde die Angaben, die sie zur Erfassung ihrer Mitglieder benötigen.
+<sup>3</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten jüdischen Gemeinde oder zu einer anerkannten kirchlichen Körperschaft sich nicht aufgrund der elterlichen Verhältnisse ergibt.
 
-<sup>4</sup> Der Regierungsrat regelt durch Verordnung die Meldepflicht für Kinder, deren Zugehörigkeit zu einer anerkannten jüdischen Gemeinde oder zu einer anerkannten kirchlichen Körperschaft sich nicht auf Grund der elterlichen Verhältnisse ergibt.
+<sup>4</sup> Die anerkannten jüdischen Gemeinden erhalten aus den Steuerregistern nach Massgabe des Steuergesetzes[^5] die Angaben, die zur Berechnung der Mitgliederbeiträge erforderlich sind.
 
-<sup>5</sup> Die anerkannten jüdischen Gemeinden erhalten aus den Steuerregistern nach Massgabe des Steuergesetzes[^4] die Angaben, die zur Berechnung der Mitgliederbeiträge erforderlich sind.
+<sup>5</sup> Die Auskünfte aus den Registern nach den Abs. 3 und 4 sind kostenfrei.
 
-<sup>6</sup> Die Auskünfte aus den Registern nach den Abs. 3–5 sind kostenfrei.
-
-<sup>7</sup> Die Mitglieder der anerkannten jüdischen Gemeinden können die Auskunftserteilung aus den Registern zu den in den Abs. 3–5 genannten Zwecken nicht sperren lassen.
+<sup>6</sup> Die Mitglieder der anerkannten jüdischen Gemeinden können die Auskunftserteilung aus den Registern zu den in den Abs. 3 und 4 genannten Zwecken und gemäss § 23 Abs. 2 des Gesetzes über das Meldewesen und die Einwohnerregister vom 11. Mai 2015[^6] nicht sperren lassen.
 
 ###### § 8 Staatliche Leistungen
 
-<sup>1</sup> Unter den Voraussetzungen der §§ 19 ff. des Kirchengesetzes[^5] haben die anerkannten jüdischen Gemeinden Anspruch auf die Entrichtung von Kostenbeiträgen.
+<sup>1</sup> Unter den Voraussetzungen der §§ 19 ff. des Kirchengesetzes[^7] haben die anerkannten jüdischen Gemeinden Anspruch auf die Entrichtung von Kostenbeiträgen.
 
 <sup>2</sup> Bei der Berechnung der staatlichen Leistungen werden nur die Mitglieder mit Wohnsitz im Kanton berücksichtigt.
 
@@ -125,32 +123,34 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 
 # Gemeindegesetz
 
-vom 6. Juni 1926[^6]: . . .[^7]
+vom 6. Juni 1926[^8]: . . .[^9]
 
 - b. Das
 
 # Kantonsratsgesetz
 
-vom 5. April 1981[^8]: . . .[^7]
+vom 5. April 1981[^10]: . . .[^9]
 
 - c. Das
 
 # Steuergesetz
 
-vom 8. Juni 1997[^4]: . . .[^7]
+vom 8. Juni 1997[^5]: . . .[^9]
 
 - d. Das
 
 # Erbschafts- und Schenkungssteuergesetz
 
-vom 28. September 1986[^9]: . . .[^7]
+vom 28. September 1986[^11]: . . .[^9]
 
 [^1]: OS 62, 476. Inkrafttreten: 1. Januar 2008.
 [^2]: ABl 2006, 634.
 [^3]: SR 210.
-[^4]: LS 631.1.
-[^5]: LS 180.1.
-[^6]: LS 131.1.
-[^7]: Text siehe OS 62, 476.
-[^8]: LS 171.1.
-[^9]: LS 632.1.
+[^4]: Fassung gemäss Kirchengesetz vom 28. August 2017 (OS 73, 117; ABl 2016-09-23). In Kraft seit 1. Januar 2021.
+[^5]: LS 631.1.
+[^6]: LS 142.1.
+[^7]: LS 180.1.
+[^8]: LS 131.1.
+[^9]: Text siehe OS 62, 476.
+[^10]: LS 171.1.
+[^11]: LS 632.1.
