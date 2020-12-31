@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "212.400"
 title: "Kindes- und Erwachsenenschutzgesetz"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.400/versions/3819/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/212.400/versions/5114/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3866"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kindes- und Erwachsenenschutzgesetz[^1]
 
 (KESG)
 
-Vom 12. September 2012 (Stand 1. Juli 2016)
+Vom 12. September 2012 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -116,6 +116,8 @@ beschliesst:
 <sup>2</sup> Die Verfahrensleitung obliegt der Vorsitzenden oder dem Vorsitzenden einer Spruchkammer. Die Verfahrensleitung kann an eines der Spruchkammermitglieder delegiert werden.
 
 <sup>3</sup> Die Entscheidungen der KESB ergehen schriftlich und enthalten die Zusammensetzung der Spruchkammer, das Datum des Entscheids, das Dispositiv, die Angabe der Personen und Behörden, denen der Entscheid mitzuteilen ist, die Rechtsmittelbelehrung und die Entscheidgründe.
+
+<sup>4</sup> Die besonderen Bedürfnisse von Personen mit einer Sinnesbeeinträchtigung sowie Personen mit kognitiven Beeinträchtigungen werden berücksichtigt, indem die KESB ihre Entscheide in verständlicher Amtssprache erlässt. Bei Bedarf kann eine kurze mündliche Erklärung des schriftlichen Entscheides beantragt werden. \*
 
 ###### § 8 Anordnung einer Vertretung
 
@@ -331,12 +333,14 @@ Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum. Das Gesetz wird 
 | 03.06.2015 | 01.07.2016 | § 19 Abs. 2 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 19<sup>bis</sup> | eingefügt | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 19<sup>ter</sup> | eingefügt | KB 06.06.2015 |
+| 18.09.2019 | 01.01.2021 | § 7 Abs. 4 | eingefügt | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.09.2012 | 01.01.2013 | Erstfassung | 15.09.2012 |
+| § 7 Abs. 4 | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 17 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 18 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
 | § 18 Abs. 1 | 03.06.2015 | 01.07.2016 | aufgehoben | KB 06.06.2015 |
