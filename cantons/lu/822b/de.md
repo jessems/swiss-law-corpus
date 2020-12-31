@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "822b"
 title: "Patientenreglement für die Luzerner Psychiatrie"
 lang: "de"
-version: "2017-07-01"
-source: "https://www.lexfind.ch/tolv/184848/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193613/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11683"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 822b
 Patientenreglement
 für die Luzerner Psychiatrie
-vom 18. Januar 2008 (Stand 1. Juli 2017)
+vom 18. Januar 2008 (Stand 1. Januar 2021)
 
 Der Spitalrat der Luzerner Psychiatrie,
 gestützt auf § 16 Absatz 2g des Spitalgesetzes vom 11. September 2006 1,
@@ -554,12 +554,11 @@ Die Behandlungsdokumentation muss durch angemessene Massnahmen gegen unbefugte E
 
 2
 
-Sie ist während 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
-
+Sie ist während mindestens 20 Jahren nach Abschluss der letzten Behandlung aufzubewahren. *
 3
 
-Behandlungsdokumentationen von Kindern und Jugendlichen bis 18 Jahren sowie Unterlagen, die den Geburtsverlauf betreffen, sind bis zum 20. Altersjahr der betroffenen
-Person aufzubewahren.
+…*
+
 4
 
 Behandlungsunterlagen von besonderem medizinischem oder historischem Interesse,
@@ -954,6 +953,8 @@ Erlass
 § 14 Abs. 4
 § 27
 § 31 Abs. 3
+§ 34 Abs. 2
+§ 34 Abs. 3
 § 39 Abs. 5
 § 40
 § 41
@@ -986,6 +987,8 @@ Beschlussdatum
 13.12.2012
 10.04.2014
 13.12.2012
+16.12.2020
+16.12.2020
 13.12.2012
 10.04.2014
 10.04.2014
@@ -1018,6 +1021,8 @@ Inkrafttreten
 01.01.2013
 01.07.2014
 01.01.2013
+01.01.2021
+01.01.2021
 01.01.2013
 01.07.2014
 01.07.2014
@@ -1051,6 +1056,8 @@ geändert
 aufgehoben
 geändert
 geändert
+aufgehoben
+geändert
 geändert
 aufgehoben
 geändert
@@ -1082,6 +1089,8 @@ G 2012 400
 G 2012 400
 G 2014 198
 G 2012 400
+G 2021-003
+G 2021-003
 G 2012 400
 G 2014 198
 G 2014 198
@@ -1135,6 +1144,8 @@ Beschlussdatum
 10.04.2014
 18.05.2017
 18.05.2017
+16.12.2020
+16.12.2020
 
 Inkrafttreten
 01.02.2008
@@ -1167,6 +1178,8 @@ Inkrafttreten
 01.07.2014
 01.07.2017
 01.07.2017
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -1199,6 +1212,8 @@ Erlass
 § 55
 § 6 Abs. 1, a.
 § 12 Abs. 2
+§ 34 Abs. 2
+§ 34 Abs. 3
 
 Änderung
 Erstfassung
@@ -1231,6 +1246,8 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2008 40
@@ -1263,3 +1280,5 @@ G 2014 198
 G 2014 198
 G 2017-064
 G 2017-064
+G 2021-003
+G 2021-003
