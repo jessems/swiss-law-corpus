@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/94229/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Loi
 sur les incompatibilités
-du 11.02.1998 (état 01.07.2016)
+du 11.02.1998 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 et 90 de la Constitution cantonale;
@@ -152,13 +152,15 @@ a)
 b)
 c)
 d)
-e)
+e) *
+f) *
 
 les membres du Grand Conseil;
 les membres du Conseil d'Etat;
 les membres des Chambres fédérales;
 les préfets et leurs substituts;
-les membres d'une autorité municipale.
+les membres d'une autorité municipale;
+les représentants à plein temps du ministère public.
 
 3
 
@@ -493,6 +495,18 @@ Art. 9 al. 1
 
 modifié
 
+13.09.2019
+13.09.2019
+
+01.01.2021
+01.01.2021
+
+Art. 9 al. 1, e)
+Art. 9 al. 1, f)
+
+modifié
+introduit
+
 RO/AGS 1998 f 21, 338
 | d 22, 366
 BO/Abl. 40/2014,
@@ -509,6 +523,8 @@ BO/Abl. 40/2014,
 27/2016
 BO/Abl. 40/2014,
 27/2016
+RO/AGS 2020-054
+RO/AGS 2020-054
 
 9
 
@@ -577,6 +593,18 @@ Art. 9 al. 1
 
 modifié
 
+Art. 9 al. 1, e)
+Art. 9 al. 1, f)
+
+13.09.2019
+13.09.2019
+
+01.01.2021
+01.01.2021
+
+modifié
+introduit
+
 RO/AGS 1998 f 21, 338
 | d 22, 366
 BO/Abl. 40/2014,
@@ -593,6 +621,8 @@ BO/Abl. 40/2014,
 27/2016
 BO/Abl. 40/2014,
 27/2016
+RO/AGS 2020-054
+RO/AGS 2020-054
 
 Art. 5
 

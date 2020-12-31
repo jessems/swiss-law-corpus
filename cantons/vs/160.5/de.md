@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/94229/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Unvereinbarkeiten
-vom 11.02.1998 (Stand 01.07.2016)
+vom 11.02.1998 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 31 Absatz 1 und 90 der Kantonsverfassung;
@@ -159,13 +159,15 @@ a)
 b)
 c)
 d)
-e)
+e) *
+f) *
 
 die Mitglieder des Grossen Rates;
 die Mitglieder des Staatsrates;
 die Mitglieder der eidgenössischen Räte;
 die Regierungsstatthalter und ihre Substitute;
-die Mitglieder einer Gemeindebehörde.
+die Mitglieder einer Gemeindebehörde;
+die vollamtlichen Vertreter der Staatsanwaltschaft.
 
 3
 
@@ -484,6 +486,18 @@ Art. 9 Abs. 1
 
 geändert
 
+13.09.2019
+13.09.2019
+
+01.01.2021
+01.01.2021
+
+Art. 9 Abs. 1, e)
+Art. 9 Abs. 1, f)
+
+geändert
+eingefügt
+
 Quelle Publikation
 RO/AGS 1998 f 21, 338
 | d 22, 366
@@ -501,6 +515,8 @@ BO/Abl. 40/2014,
 27/2016
 BO/Abl. 40/2014,
 27/2016
+RO/AGS 2020-054
+RO/AGS 2020-054
 
 9
 
@@ -575,6 +591,18 @@ Art. 9 Abs. 1
 
 geändert
 
+Art. 9 Abs. 1, e)
+Art. 9 Abs. 1, f)
+
+13.09.2019
+13.09.2019
+
+01.01.2021
+01.01.2021
+
+geändert
+eingefügt
+
 10
 
 Quelle Publikation
@@ -594,3 +622,5 @@ BO/Abl. 40/2014,
 27/2016
 BO/Abl. 40/2014,
 27/2016
+RO/AGS 2020-054
+RO/AGS 2020-054
