@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.311"
 title: "Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/5668/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/6937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF sur les préposés locaux à l'agriculture
 
-du 23.09.2010 (version entrée en vigueur le 01.01.2011)
+du 23.09.2010 (version entrée en vigueur le 01.01.2021)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -108,20 +108,20 @@ Adopte ce qui suit:
 
 <sup>2</sup> Cette rémunération, calculée de manière globale et forfaitaire, est la suivante:
 
-- a) par exploitation agricole demandant les paiements directs: Fr. 65
+- a) par exploitation agricole demandant les paiements directs: Fr. 75
 - b) par exploitation agricole sans paiements directs: Fr. 30
-- c) par détenteur ou détentrice d'animaux sans exploitation agricole: Fr. 20
-- d) par exploitation d'estivage demandant les contributions d'estivage: Fr. 35
+- c) par détenteur ou détentrice d'animaux sans exploitation agricole: Fr. 30
+- d) par exploitation d'estivage demandant les contributions d'estivage: Fr. 40
 
 <sup>3</sup> Toute demande de renseignements ou de contrôles en relation avec les relevés agricoles est comprise dans cette rémunération.
 
-<sup>4</sup> Le matériel servant à mesurer les champs est fourni par l'Etat.
+<sup>4</sup> …
 
 <sup>5</sup> Si les travaux ne sont pas exécutés correctement, le Service de l'agriculture peut réduire la rémunération.
 
 ###### Art. 15 Rémunération et indemnité – Tâches particulières
 
-<sup>1</sup> La rémunération allouée pour l'exécution des tâches particulières prescrites par les unités administratives de l'Etat est de 30 francs l'heure. Une indemnité de déplacement conforme au règlement du personnel de l'Etat est versée en sus.
+<sup>1</sup> La rémunération allouée pour l'exécution des tâches particulières prescrites par les unités administratives de l'Etat est de 40 francs l'heure. Une indemnité de déplacement conforme au règlement du personnel de l'Etat est versée en sus.
 
 <sup>2</sup> Ces rémunération et indemnité sont versées par le Service de l'agriculture. Elles sont imputées sur le budget de l'unité administrative qui requiert la mission.
 
@@ -154,9 +154,19 @@ Adopte ce qui suit:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 23.09.2010 | Acte | acte de base | 01.01.2011 | 2010_100 |
+| 25.10.2021 | Art. 14 al. 2, a) | modifié | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 al. 2, c) | modifié | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 al. 2, d) | modifié | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 al. 4 | abrogé | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 15 al. 1 | modifié | 01.01.2021 | 2021_132 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.09.2010 | 01.01.2011 | 2010_100 |
+| Art. 14 al. 2, a) | modifié | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 al. 2, c) | modifié | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 al. 2, d) | modifié | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 al. 4 | abrogé | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 15 al. 1 | modifié | 25.10.2021 | 01.01.2021 | 2021_132 |

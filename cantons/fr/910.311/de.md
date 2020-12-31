@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "910.311"
 title: "Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/5668/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/910.311/versions/6937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung ILFD über die örtlichen Landwirtschaftsverantwortlichen
 
-vom 23.09.2010 (Fassung in Kraft getreten am 01.01.2011)
+vom 23.09.2010 (Fassung in Kraft getreten am 01.01.2021)
 
 Die Direktion der Institutionen und der Land- und Forstwirtschaft
 
@@ -108,20 +108,20 @@ beschliesst:
 
 <sup>2</sup> Die global und pauschal berechnete Entlöhnung beträgt:
 
-- a) je landwirtschaftlichen Betrieb, der Direktzahlungen beantragt: Fr. 65
+- a) je landwirtschaftlichen Betrieb, der Direktzahlungen beantragt: Fr. 75
 - b) je landwirtschaftlichen Betrieb ohne Direktzahlungen: Fr. 30
-- c) je Tierhalterin oder Tierhalter ohne landwirtschaftlichen Betrieb: Fr. 20
-- d) je Sömmerungsbetrieb, der Sömmerungsbeiträge beantragt: Fr. 35
+- c) je Tierhalterin oder Tierhalter ohne landwirtschaftlichen Betrieb: Fr. 30
+- d) je Sömmerungsbetrieb, der Sömmerungsbeiträge beantragt: Fr. 40
 
 <sup>3</sup> Alle Auskünfte und Kontrollen im Zusammenhang mit den landwirtschaftlichen Erhebungen sind in dieser Entlöhnung inbegriffen.
 
-<sup>4</sup> Das Material zur Abmessung der Felder wird vom Kanton zur Verfügung gestellt.
+<sup>4</sup> …
 
 <sup>5</sup> Werden die Arbeiten nicht korrekt ausgeführt, so kann das Amt für Landwirtschaft die Entlöhnung kürzen.
 
 ###### Art. 15 Entlöhnung und Entschädigung – Besondere Aufgaben
 
-<sup>1</sup> Die von den Verwaltungseinheiten des Staates angeordneten besonderen Aufgaben werden mit 30 Franken je Stunde entlöhnt. Zudem wird eine Reiseentschädigung gemäss dem Reglement über das Staatspersonal ausbezahlt.
+<sup>1</sup> Die von den Verwaltungseinheiten des Staates angeordneten besonderen Aufgaben werden mit 40 Franken je Stunde entlöhnt. Zudem wird eine Reiseentschädigung gemäss dem Reglement über das Staatspersonal ausbezahlt.
 
 <sup>2</sup> Diese Entlöhnungen und Entschädigungen werden vom Amt für Landwirtschaft ausbezahlt. Sie gehen zulasten des Budgets der Verwaltungseinheit, die den Auftrag erteilt hat.
 
@@ -154,9 +154,19 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 23.09.2010 | Erlass | Grunderlass | 01.01.2011 | 2010_100 |
+| 25.10.2021 | Art. 14 Abs. 2, a) | geändert | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 Abs. 2, c) | geändert | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 Abs. 2, d) | geändert | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 14 Abs. 4 | aufgehoben | 01.01.2021 | 2021_132 |
+| 25.10.2021 | Art. 15 Abs. 1 | geändert | 01.01.2021 | 2021_132 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.09.2010 | 01.01.2011 | 2010_100 |
+| Art. 14 Abs. 2, a) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 Abs. 2, c) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 Abs. 2, d) | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 14 Abs. 4 | aufgehoben | 25.10.2021 | 01.01.2021 | 2021_132 |
+| Art. 15 Abs. 1 | geändert | 25.10.2021 | 01.01.2021 | 2021_132 |
