@@ -5,419 +5,211 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738"
 title: "Legge federale del 6 ottobre 1995 sul mercato interno (LMI)"
 short: "LMI"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20070101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1738_1738_1738/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1996-1738_1738_1738-20210101-it-xml-5.xml"
+format: "akn"
 ---
 
-Legge federale
-sul mercato interno
-
 943.02
+
+Legge federale<br>sul mercato interno
 
 (LMI)
-del 6 ottobre 1995 (Stato 1° gennaio 2007)
+
+del 6 ottobre 1995 (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 94 e 951 della Costituzione federale2;3
-visto il messaggio del Consiglio federale del 23 novembre 19944,
+
+visti gli articoli 94 e 95[^1] della Costituzione federale[^2],[^3]<br>visto il messaggio del Consiglio federale del 23 novembre 1994[^4],
+
 decreta:
 
-Sezione 1: Scopo e oggetto
-Art. 1
-1 La presente legge garantisce a ogni persona con domicilio o sede in Svizzera l’ac-
+# Sezione 1: Scopo e oggetto
 
-cesso libero e non discriminato al mercato al fine di esercitare su tutto il territorio
-della Confederazione un’attività lucrativa.
-2 Essa ha in particolare lo scopo di:
+###### Art. 1
 
-a.
+<sup>1</sup> La presente legge garantisce a ogni persona con domicilio o sede in Svizzera l’accesso libero e non discriminato al mercato al fine di esercitare su tutto il territorio della Confederazione un’attività lucrativa.
 
-facilitare la mobilità professionale e gli scambi economici in Svizzera;
+<sup>2</sup>
 
-b.
+Essa ha in particolare lo scopo di:
 
-sostenere gli sforzi dei Cantoni intesi all’armonizzazione delle condizioni di
-accesso al mercato;
+- a. facilitare la mobilità professionale e gli scambi economici in Svizzera;
+- b. sostenere gli sforzi dei Cantoni intesi all’armonizzazione delle condizioni di accesso al mercato;
+- c. rafforzare la competitività dell’economia svizzera;
+- d. rafforzare la coesione economica della Svizzera.
 
-c.
+<sup>3</sup> Per attività lucrativa ai sensi della presente legge s’intende ogni attività a scopo di lucro, eccetto quelle che rientrano negli ambiti di sovranità dello Stato.[^5]
 
-rafforzare la competitività dell’economia svizzera;
+# Sezione 2: Principi del libero accesso al mercato
 
-d.
+###### Art. 2 Libero accesso al mercato
 
-rafforzare la coesione economica della Svizzera.
+<sup>1</sup> Ognuno ha il diritto di offrire merci, servizi e prestazioni di lavoro su tutto il territorio della Confederazione, se l’esercizio dell’attività lucrativa in questione è autorizzato nel suo Cantone o Comune di domicilio o di sede.
 
-3 Per attività lucrativa ai sensi della presente legge s’intende ogni attività a scopo di
+<sup>2</sup> La Confederazione, i Cantoni e i Comuni, come pure gli altri enti preposti a compiti pubblici, si assicurano che le loro prescrizioni e decisioni in materia di esercizio di attività lucrative salvaguardino i diritti menzionati nel capoverso 1.
 
-lucro, eccetto quelle che rientrano negli ambiti di sovranità dello Stato.5
+<sup>3</sup> L’offerta di merci, servizi e prestazioni di lavoro è retta dalle prescrizioni del Cantone o del Comune di domicilio o di sede dell’offerente. Una merce la cui immissione in commercio e utilizzazione sia autorizzata nel Cantone dell’offerente può essere immessa in commercio e utilizzata su tutto il territorio della Confederazione.
 
-RU 1996 1738
-1
-I cpv. 1 e 2 secondo per. di questa disp. corrispondono agli art. 31bis cpv. 2
-e 33 cpv. 2 della Cost. federale del 29 mag. 1874 [CS 1 3].
-2
-RS 101
-3
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-4
-FF 1995 I 1025
-5
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
+<sup>4</sup> Chi esercita legittimamente un’attività lucrativa ha il diritto di stabilirsi in qualsiasi parte del territorio della Confederazione per l’esercizio di tale attività e, fatto salvo l’articolo 3, di esercitare la stessa secondo le prescrizioni del luogo del primo domicilio. Questo principio si applica anche in caso di cessazione dell’attività nel luogo del primo domicilio. La vigilanza sul rispetto delle prescrizioni del primo domicilio incombe alle autorità del luogo di destinazione.[^6]
 
-1
+<sup>5</sup> Nell’applicazione dei principi di cui ai capoversi precedenti le normative cantonali o comunali concernenti l’accesso al mercato sono considerate equivalenti.[^7]
 
-943.02
+<sup>6</sup> Se, riguardo a una merce, a un servizio o a una prestazione lavorativa, un’autorità esecutiva cantonale competente ha riconosciuto conforme al diritto federale o autorizzato l’accesso al mercato, questa sua decisione vale in tutta la Svizzera. L’autorità federale competente per l’esecuzione uniforme della legge è legittimata al ricorso. Essa può esigere che l’autorità cantonale le comunichi tali decisioni.[^8]
 
-Commercio
+<sup>7</sup> Il trasferimento a privati di attività rientranti in monopoli cantonali o comunali si svolge su concorso e non deve discriminare le persone con domicilio o sede in Svizzera.[^9]
 
-Sezione 2: Principi del libero accesso al mercato
-Art. 2
+###### Art. 3[^10] Restrizioni del libero accesso al mercato
 
-Libero accesso al mercato
+<sup>1</sup>
 
-1 Ognuno ha il diritto di offrire merci, servizi e prestazioni di lavoro su tutto il terri-
+Agli offerenti esterni non può essere negato il libero accesso al mercato. Le restrizioni devono rivestire la forma di oneri o condizioni e sono ammissibili soltanto se:
 
-torio della Confederazione, se l’esercizio dell’attività lucrativa in questione è autorizzato nel suo Cantone o Comune di domicilio o di sede.
-2 La Confederazione, i Cantoni e i Comuni, come pure gli altri enti preposti a com-
+- a. si applicano nella stessa misura agli offerenti locali;
+- b. sono indispensabili per preservare interessi pubblici preponderanti; e
+- c. sono conformi al principio di proporzionalità.
 
-piti pubblici, si assicurano che le loro prescrizioni e decisioni in materia di esercizio
-di attività lucrative salvaguardino i diritti menzionati nel capoverso 1.
-3 L’offerta di merci, servizi e prestazioni di lavoro è retta dalle prescrizioni del
+<sup>2</sup>
 
-Cantone o del Comune di domicilio o di sede dell’offerente. Una merce la cui
-immissione in commercio e utilizzazione sia autorizzata nel Cantone dell’offerente
-può essere immessa in commercio e utilizzata su tutto il territorio della Confederazione.
-4 Chi esercita legittimamente un’attività lucrativa ha il diritto di stabilirsi in qualsiasi
-parte del territorio della Confederazione per l’esercizio di tale attività e, fatto salvo
-l’articolo 3, di esercitare la stessa secondo le prescrizioni del luogo del primo domicilio. Questo principio si applica anche in caso di cessazione dell’attività nel luogo
-del primo domicilio. La vigilanza sul rispetto delle prescrizioni del primo domicilio
-incombe alle autorità del luogo di destinazione.6
-5 Nell’applicazione dei principi di cui ai capoversi precedenti le normative cantonali
+Le restrizioni non sono conformi al principio di proporzionalità in particolare se:
 
-o comunali concernenti l’accesso al mercato sono considerate equivalenti.7
-6 Se, riguardo a una merce, a un servizio o a una prestazione lavorativa, un’autorità
+- a. le prescrizioni del luogo d’origine garantiscono già una protezione sufficiente degli interessi pubblici preponderanti;
+- b. i certificati e gli attestati di sicurezza già prodotti dall’offerente al luogo d’origine sono sufficienti;
+- c. il domicilio o la sede costituisce condizione preliminare per l’esercizio di un’attività lucrativa nel luogo di destinazione;
+- d. la pratica acquisita dall’offerente nel luogo d’origine consente di garantire una protezione sufficiente degli interessi pubblici preponderanti.
 
-esecutiva cantonale competente ha riconosciuto conforme al diritto federale o autorizzato l’accesso al mercato, questa sua decisione vale in tutta la Svizzera. L’autorità
-federale competente per l’esecuzione uniforme della legge è legittimata al ricorso.
-Essa può esigere che l’autorità cantonale le comunichi tali decisioni.8
-7 Il trasferimento a privati di attività rientranti in monopoli cantonali o comunali si
+<sup>3</sup> Le restrizioni ammissibili secondo il capoverso 1 non devono in alcun caso costituire una barriera dissimulata all’accesso al mercato, volta a favorire interessi economici locali.
 
-svolge su concorso e non deve discriminare le persone con domicilio o sede in
-Svizzera.9
-Art. 310
+<sup>4</sup> Le decisioni concernenti le restrizioni sono prese con procedura semplice, rapida e gratuita.
 
-Restrizioni del libero accesso al mercato
+###### Art. 4 Riconoscimento di certificati di capacità
 
-1 Agli offerenti esterni non può essere negato il libero accesso al mercato. Le restri-
+<sup>1</sup> I certificati di capacità cantonali o riconosciuti dai Cantoni per l’esercizio di un’attività lucrativa sono validi su tutto il territorio della Confederazione, a condizione che non siano oggetto di restrizioni secondo l’articolo 3.
 
-zioni devono rivestire la forma di oneri o condizioni e sono ammissibili soltanto se:
-6
-7
-8
-9
-10
+<sup>2</sup> ...[^11]
 
-2
+<sup>3</sup> Se il certificato di capacità adempie solo in parte le condizioni richieste nel luogo di destinazione, l’interessato può provare di aver acquisito le conoscenze necessarie nel quadro di una formazione o di un periodo di pratica svolti altrove.
 
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
+<sup>3bis</sup> Il riconoscimento di certificati di capacità per attività lucrative che rientrano nel campo di applicazione dell’Accordo del 21 giugno 1999[^12] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone è operato conformemente a tale Accordo.[^13]
 
-943.02
+<sup>4</sup> Se i Cantoni prevedono il riconoscimento reciproco di certificati di capacità in un accordo intercantonale, le disposizioni di quest’ultimo sono poziori alla presente legge.
 
-Mercato interno
+###### Art. 5 Appalti pubblici
 
-a.
+<sup>1</sup> Gli appalti pubblici dei Cantoni, dei Comuni e degli altri enti preposti a compiti cantonali o comunali sono retti dal diritto cantonale o intercantonale. Tali prescrizioni e le decisioni fondate sulle stesse non devono discriminare in modo contrario all’articolo 3 coloro che hanno il proprio domicilio o la propria sede in Svizzera. Se un appalto pubblico o il trasferimento di un’attività rientrante in un monopolio si basa sul Concordato intercantonale concluso dai Cantoni in base al Protocollo del 30 marzo 2012[^14] che modifica l’Accordo sugli appalti pubblici[^15], si presume che i requisiti della presente legge siano soddisfatti.[^16]
 
-si applicano nella stessa misura agli offerenti locali;
+<sup>2</sup> I Cantoni, i Comuni, come pure gli altri enti preposti a compiti cantonali e comunali vegliano affinché i progetti relativi ad acquisti pubblici di considerevole importanza a prestazioni di servizi e a lavori di costruzione, come pure i criteri di partecipazione e di aggiudicazione dell’appalto, siano pubblicati su un organo ufficiale. Tengono conto degli obblighi internazionali della Confederazione.
 
-b.
+###### Art. 6 Trattati internazionali e accordi intercantonali
 
-sono indispensabili per preservare interessi pubblici preponderanti; e
+<sup>1</sup> Ogni persona con domicilio o sede in Svizzera, per quanto concerne l’accesso al mercato, ha almeno gli stessi diritti garantiti dalla Confederazione a persone estere in virtù di accordi internazionali.
 
-c.
+<sup>2</sup> Qualora, in virtù di accordi internazionali conclusi da uno o più Cantoni con regioni estere limitrofe, persone estere beneficino di un trattamento migliore per quanto concerne l’accesso al mercato rispetto agli offerenti con domicilio o sede in un Cantone che non è parte ai predetti accordi, questi ultimi hanno diritto allo stesso trattamento, a condizione che il Cantone di domicilio o di sede accordi la recipro-cità.
 
-sono conformi al principio di proporzionalità.
+<sup>3</sup> Il capoverso 2 è applicabile per analogia agli accordi intercantonali.
 
-2 Le restrizioni non sono conformi al principio di proporzionalità in particolare se:
+# Sezione 3: ...
 
-a.
+###### Art. 7[^17]
 
-le prescrizioni del luogo d’origine garantiscono già una protezione sufficiente degli interessi pubblici preponderanti;
+# Sezione 4: Raccomandazioni e rimedi giuridici
 
-b.
+###### Art. 8 Raccomandazioni della Commissione della concorrenza
 
-i certificati e gli attestati di sicurezza già prodotti dall’offerente al luogo
-d’origine sono sufficienti;
+<sup>1</sup> La Commissione della concorrenza sorveglia il rispetto della presente legge da parte della Confederazione, dei Cantoni e dei Comuni, come pure da parte degli altri enti preposti a compiti pubblici.
 
-c.
+<sup>2</sup> Essa può sottoporre alla Confederazione, ai Cantoni e ai Comuni raccomandazioni concernenti gli atti legislativi previsti o vigenti.
 
-il domicilio o la sede costituisce condizione preliminare per l’esercizio di
-un’attività lucrativa nel luogo di destinazione;
+<sup>3</sup> Può svolgere indagini e sottoporre raccomandazioni alle autorità interessate.
 
-d.
+<sup>4</sup> Assicura, in collaborazione con i Cantoni e i servizi federali interessati, l’esecuzione dell’articolo 4 capoverso 3<sup>bis</sup> e a tal fine può emanare raccomandazioni.[^18]
 
-la pratica acquisita dall’offerente nel luogo d’origine consente di garantire
-una protezione sufficiente degli interessi pubblici preponderanti.
+###### Art. 8a[^19] Assistenza amministrativa
 
-3 Le restrizioni ammissibili secondo il capoverso 1 non devono in alcun caso costi-
+Su domanda, i servizi della Confederazione, dei Cantoni e dei Comuni collaborano agli accertamenti della Commissione della concorrenza e le mettono a disposizione i documenti necessari.
 
-tuire una barriera dissimulata all’accesso al mercato, volta a favorire interessi economici locali.
-4 Le decisioni concernenti le restrizioni sono prese con procedura semplice, rapida e
+###### Art. 8b[^20] Obbligo di informare
 
-gratuita.
-Art. 4
+Le persone interessate sono tenute a fornire alla Commissione della concorrenza tutte le informazioni occorrenti per i suoi accertamenti e a metterle a disposizione i documenti necessari.
 
-Riconoscimento di certificati di capacità
+###### Art. 8c[^21] Violazione dell’obbligo di informare
 
-1 I certificati di capacità cantonali o riconosciuti dai Cantoni per l’esercizio di un’at-
+<sup>1</sup> Chi non adempie o non adempie correttamente all’obbligo di informare di cui all’articolo 8*b* è punito con la multa.[^22]
 
-tività lucrativa sono validi su tutto il territorio della Confederazione, a condizione
-che non siano oggetto di restrizioni secondo l’articolo 3.
-2 ...11
-3 Se il certificato di capacità adempie solo in parte le condizioni richieste nel luogo
+<sup>2</sup> La Commissione della concorrenza persegue e giudica le violazioni dell’obbligo di informare secondo le disposizioni procedurali della legge federale del 22 marzo 1974[^23] sul diritto penale amministrativo.
 
-di destinazione, l’interessato può provare di aver acquisito le conoscenze necessarie
-nel quadro di una formazione o di un periodo di pratica svolti altrove.
-3bis Il riconoscimento di certificati di capacità per attività lucrative che rientrano nel
-campo di applicazione dell’Accordo del 21 giugno 199912 tra la Confederazione
-Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla
-libera circolazione delle persone è operato conformemente a tale Accordo.13
-4 Se i Cantoni prevedono il riconoscimento reciproco di certificati di capacità in un
+###### Art. 9 Rimedi giuridici
 
-accordo intercantonale, le disposizioni di quest’ultimo sono poziori alla presente
-legge.
+<sup>1</sup> Le restrizioni del libero accesso al mercato devono rivestire la forma di decisioni.[^24]
 
-11
-12
-13
+<sup>2</sup>
 
-Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-RS 0.142.112.681
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
+Il diritto cantonale prevede almeno un rimedio giuridico presso un’autorità indipendente dall’amministrazione. Questa regola si applica agli appalti pubblici:
 
-3
+- a. se il valore della commessa è uguale o superiore al valore soglia determinante per la procedura mediante invito secondo il diritto cantonale o intercantonale in materia di appalti pubblici;
+- b. in caso d’iscrizione di un offerente in un elenco e di sua radiazione, nonché d’inflizione di una sanzione;
+- c. se si fa valere il fatto che la commessa debba essere messa a pubblico concorso secondo le prescrizioni applicabili in materia.[^25]
 
-943.02
-Art. 5
+<sup>2bis</sup> La Commissione della concorrenza può interporre ricorso per far accertare che una decisione limita in modo inammissibile l’accesso al mercato.[^26]
 
-Commercio
+<sup>3</sup> Se un rimedio giuridico nell’ambito di un appalto pubblico appare fondato ed è già stato stipulato un contratto con l’offerente, l’autorità adita si limita ad accertare in che misura la decisione impugnata violi le normative applicabili in materia.[^27]
 
-Appalti pubblici
+<sup>4</sup> Per le decisioni degli organi della Confederazione sono applicabili le disposizioni generali della procedura amministrativa federale.
 
-1 I mercati pubblici dei Cantoni, dei Comuni e degli altri enti preposti a compiti
+###### Art. 10 Perizie e audizioni della Commissione della concorrenza
 
-cantonali o comunali sono retti dal diritto cantonale o intercantonale. Tali prescrizioni e le decisioni fondate sulle stesse, non devono discriminare coloro che hanno il
-proprio domicilio o la propria sede in Svizzera, in modo contrario all’articolo 3.
-2 I Cantoni, i Comuni, come pure gli altri enti preposti a compiti cantonali e comunali vegliano affinché i progetti relativi ad acquisti pubblici di considerevole importanza a prestazioni di servizi e a lavori di costruzione, come pure i criteri di partecipazione e di aggiudicazione dell’appalto, siano pubblicati su un organo ufficiale.
-Tengono conto degli obblighi internazionali della Confederazione.
+<sup>1</sup> La Commissione della concorrenza può presentare perizie sull’applicazione della presente legge ad autorità amministrative o giudiziarie federali, cantonali e comunali.
 
-Art. 6
+<sup>2</sup> Può essere sentita nel procedimento davanti al Tribunale federale.
 
-Trattati internazionali e accordi intercantonali
+###### Art. 10a[^28] Pubblicazione di raccomandazioni, perizie, decisioni e sentenze
 
-1 Ogni persona con domicilio o sede in Svizzera, per quanto concerne l’accesso al
+<sup>1</sup> La Commissione della concorrenza può pubblicare le sue raccomandazioni e perizie.
 
-mercato, ha almeno gli stessi diritti garantiti dalla Confederazione a persone estere
-in virtù di accordi internazionali.
-2 Qualora, in virtù di accordi internazionali conclusi da uno o più Cantoni con regio-
+<sup>2</sup> Le autorità amministrative e giudiziarie trasmettono spontaneamente alla Commissione della concorrenza una copia completa delle decisioni e sentenze pronunciate in applicazione della presente legge. La Commissione della concorrenza raccoglie queste decisioni e sentenze e può pubblicarle periodicamente.
 
-ni estere limitrofe, persone estere beneficino di un trattamento migliore per quanto
-concerne l’accesso al mercato rispetto agli offerenti con domicilio o sede in un
-Cantone che non è parte ai predetti accordi, questi ultimi hanno diritto allo stesso
-trattamento, a condizione che il Cantone di domicilio o di sede accordi la reciprocità.
-3 Il capoverso 2 è applicabile per analogia agli accordi intercantonali.
+# Sezione 5: Disposizioni finali
 
-Sezione 3:14 ...
-Art. 7
+###### Art. 11 Adeguamento di prescrizioni
 
-Sezione 4: Raccomandazioni e rimedi giuridici
-Art. 8
+<sup>1</sup> I Cantoni e i Comuni, come pure gli altri enti preposti a compiti pubblici, adeguano le loro prescrizioni alla presente legge ed emanano le disposizioni d’organizzazione necessarie entro due anni a contare dall’entrata in vigore della presente legge.
 
-Raccomandazioni della Commissione della concorrenza
+<sup>2</sup> A tale scopo, possono richiedere raccomandazioni alla Commissione della concorrenza e ad altri servizi della Confederazione.
 
-1 La Commissione della concorrenza sorveglia il rispetto della presente legge da
+###### Art. 12 Referendum ed entrata in vigore
 
-parte della Confederazione, dei Cantoni e dei Comuni, come pure da parte degli altri
-enti preposti a compiti pubblici.
-2 Essa può sottoporre alla Confederazione, ai Cantoni e ai Comuni raccomandazioni
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-concernenti gli atti legislativi previsti o vigenti.
-3 Può svolgere indagini e sottoporre raccomandazioni alle autorità interessate.
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-14
+Data dell’entrata in vigore: [^29]<br>Art. 9 cpv. 1: 1° luglio 1998<br>rimanenti disposizioni: 1° luglio 1996
 
-4
-
-Abrogata dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-
-943.02
-
-Mercato interno
-
-4 Assicura, in collaborazione con i Cantoni e i servizi federali interessati, l’esecu-
-
-zione dell’articolo 4 capoverso 3bis e a tal fine può emanare raccomandazioni.15
-Art. 8a16
-
-Assistenza amministrativa
-
-Su domanda, i servizi della Confederazione, dei Cantoni e dei Comuni collaborano
-agli accertamenti della Commissione della concorrenza e le mettono a disposizione i
-documenti necessari.
-Art. 8b17
-
-Obbligo di informare
-
-Le persone interessate sono tenute a fornire alla Commissione della concorrenza
-tutte le informazioni occorrenti per i suoi accertamenti e a metterle a disposizione i
-documenti necessari.
-Art. 8c18
-
-Violazione dell’obbligo di informare
-
-1 Chi non adempie o non adempie correttamente all’obbligo di informare di cui
-
-all’articolo 8b è punito con la multa.19
-2 La Commissione della concorrenza persegue e giudica le violazioni dell’obbligo di
-
-informare secondo le disposizioni procedurali della legge federale del 22 marzo
-197420 sul diritto penale amministrativo.
-Art. 9
-
-Rimedi giuridici
-
-1 Le restrizioni del libero accesso al mercato, in particolare del settore degli appalti
-
-pubblici, devono rivestire la forma di decisioni impugnabili.
-2 Il diritto cantonale prevede almeno un rimedio giuridico presso un’autorità indi-
-
-pendente dall’amministrazione.21
-2bis La Commissione della concorrenza può interporre ricorso per far accertare che
-una decisione limita in modo inammissibile l’accesso al mercato.22
-
-15
-16
-17
-18
-19
-20
-21
-22
-
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-Nuovo testo giusta l'art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic.
-2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-RS 313.0
-Nuovo testo giusta il n. 138 dell’all. alla LF del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-
-5
-
-943.02
-
-Commercio
-
-3 Se un rimedio giuridico nell’ambito di un appalto pubblico appare fondato ed è già
-
-stato stipulato un contratto con l’offerente, l’autorità adita si limita ad accertare in
-che misura la decisione impugnata violi le normative applicabili in materia.23
-4 Per le decisioni degli organi della Confederazione sono applicabili le disposizioni
-generali della procedura amministrativa federale.
-
-Art. 10
-
-Perizie e audizioni della Commissione della concorrenza
-
-1 La Commissione della concorrenza può presentare perizie sull’applicazione della
-
-presente legge ad autorità amministrative o giudiziarie federali, cantonali e comunali.
-2 Può essere sentita nel procedimento davanti al Tribunale federale.
-
-Art. 10a24
-
-Pubblicazione di raccomandazioni, perizie, decisioni e sentenze
-
-1 La
-
-Commissione della concorrenza può pubblicare le sue raccomandazioni e
-perizie.
-
-2 Le autorità amministrative e giudiziarie trasmettono spontaneamente alla Commis-
-
-sione della concorrenza una copia completa delle decisioni e sentenze pronunciate in
-applicazione della presente legge. La Commissione della concorrenza raccoglie
-queste decisioni e sentenze e può pubblicarle periodicamente.
-
-Sezione 5: Disposizioni finali
-Art. 11
-
-Adeguamento di prescrizioni
-
-1 I Cantoni e i Comuni, come pure gli altri enti preposti a compiti pubblici, adeguano
-
-le loro prescrizioni alla presente legge ed emanano le disposizioni d’organizzazione
-necessarie entro due anni a contare dall’entrata in vigore della presente legge.
-2 A tale scopo, possono richiedere raccomandazioni alla Commissione della concor-
-
-renza e ad altri servizi della Confederazione.
-
-23
-24
-
-6
-
-Nuovo testo dal n. 138 dell’all. alla LF del 17 giu. 2005 sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RS 173.32).
-Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006
-(RU 2006 2363 2366; FF 2005 409).
-
-943.02
-
-Mercato interno
-
-Art. 12
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° luglio 199625
-Art. 9 cpv. 1: 1° luglio 199826
-
-25
-26
-
-DCF del 17 giu. 1996 (RU 1996 1742).
-DCF del 17 giu. 1996 (RU 1996 1742).
-
-7
-
-943.02
-
-8
-
-Commercio
+[^1]: I cpv. 1 e 2 secondo per. di questa disp. corrispondono agli art. 31bis cpv. 2 e 33 cpv. 2 della Cost. federale del 29 mag. 1874 [CS 1 3].
+[^2]: RS 101
+[^3]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^4]: FF 1995 I 1025
+[^5]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^6]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^7]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^8]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^9]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^10]: Nuovo testo giusta il n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^11]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^12]: RS 0.142.112.681
+[^13]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^14]: FF 2017 1901
+[^15]: RS 0.632.231.422
+[^16]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^17]: Abrogato dal n. I della LF del 16 dic. 2005, con effetto dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^18]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^19]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^20]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^21]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^22]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^23]: RS 313.0
+[^24]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^25]: Nuovo testo giusta l’all. 7 n. II 7 della LF del 21 giu. 2019 sugli appalti pubblici, in vigore dal 1° gen. 2021 (RU 2020 641; FF 2017 1587).
+[^26]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^27]: Nuovo testo giusta l’all. n. 138 della LF del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^28]: Introdotto dal n. I della LF del 16 dic. 2005, in vigore dal 1° lug. 2006 (RU 2006 2363 2366; FF 2005 409).
+[^29]: DCF del 17 giu. 1996.
