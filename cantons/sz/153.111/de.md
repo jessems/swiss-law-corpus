@@ -3,258 +3,557 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Finanzhaushaltsverordnung für die Bezirke und Gemeinden"
 lang: "de"
-version: "2018-12-01"
-source: "https://www.lexfind.ch/tolv/82381/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf-layout"
 ---
 
 # Finanzhaushaltsverordnung für die Bezirke und Gemeinden (FHV-BG)[^1]
 
-(Vom 19. Dezember 1995)
+(Vom 25. Juni 2019)
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf § 46 Abs. 2 des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden vom 27. Januar 1994,[^2]
+gestützt auf §§ 4 Abs. 3, 15 Abs. 2, 26 Abs. 2, 34 Abs. 3, 36 Abs. 2, 42 Abs. 2 und 57 Abs. 3 des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden (FHG-BG) vom 30. Mai 2018,[^2]
 
 beschliesst:
 
-# I. Bilanz
+# I. Allgemeine Bestimmungen
 
-###### § 1 1. Aufbau
+###### § 1 1. Geltungsbereich
 
-<sup>1</sup> Die Bilanz erfasst die Aktiven und die Passiven.
+Die Bestimmungen über die Gemeinden gelten für die Bezirke und deren Anstalten sinngemäss.
 
-<sup>2</sup> Die Aktiven setzen sich zusammen aus:
+###### § 2 2. Unabhängigkeit der Bezirksgerichte
 
-- a) dem Finanzvermögen: 100 Flüssige Mittel, 101 Guthaben, 102 Anlagen, 103 Transitorische Aktiven.
-- b) dem Verwaltungsvermögen: 114 Sachgüter, 115 Darlehen und Beteiligungen, 116 Investitionsbeiträge, 117 Übrige aktivierte Ausgaben.
-- c) den Spezialfinanzierungen: 128 Vorschüsse für Spezialfinanzierungen.
-- d) dem Bilanzfehlbetrag: 139 Fehldeckung.
+<sup>1</sup> Die finanzielle Unabhängigkeit der Bezirksgerichte ist gewährleistet.
 
-<sup>3</sup> Die Passiven setzen sich zusammen aus:
+<sup>2</sup> Sie reichen dem Bezirksrat zuhanden der Bezirksgemeinde jährlich die Jahresrechnung und einen Entwurf des Finanzplans ein.
 
-- a) dem Fremdkapital: 200 Laufende Verpflichtungen, 201 Kurzfristige Schulden, 202 Mittel- und langfristige Schulden, 203 Verpflichtungen für Sonderrechnungen, 205 Transitorische Passiven.
-- b) den Spezialfinanzierungen: 228 Verpflichtungen für Spezialfinanzierungen.
-- c) dem Eigenkapital: 239 Kapital.
+###### § 3 3. Grundsätze
 
-###### § 2 2. Bewertung – a) Finanzvermögen
+Im Sinne von § 3 FHG-BG bedeuten:
 
-<sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
+- a) Gesetzmässigkeit: Ausgaben und Einnahmen bedürfen einer Rechtsgrundlage.
+- b) Sparsamkeit: Ausgabenbedürfnisse sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Die Ausgaben sind in der Reihenfolge der Dringlichkeit vorzunehmen.
+- c) Wirtschaftlichkeit: Für jedes Vorhaben ist die wirtschaftlich günstigste Lösung vorzuziehen. Vermögenswerte sind sorgfältig zu bewirtschaften, um ihre Substanz und Gebrauchsfähigkeit zu erhalten.
+- d) Haushaltsgleichgewicht: Die Erfolgsrechnung ist mittelfristig auszugleichen.
+- e) Verursacherfinanzierung: Wer besondere Leistungen beansprucht, hat die zumutbaren Kosten zu tragen.
+- f) Vorteilsabgeltung: Wer besondere wirtschaftliche Vorteile aus öffentlichen Anordnungen und Einrichtungen gewinnt, hat dafür zumutbare Beiträge zu leisten, deren Höhe die Kosten nicht übersteigen dürfen.
+- g) Ordnungsgemässe Rechnungslegung: Die Rechnungslegungsgrundsätze werden befolgt und Abweichungen ausgewiesen.
 
-- a) Flüssige Mittel und Guthaben: Nominalwert.
-- b) Festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert.
-- c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel zum Ertragswert, kapitalisiert mit einem Zinsfuss von 5 Prozent.
-- d) Liegenschaften: Anschaffungswert.
-- e) Vorräte: Einstandspreis.
+###### § 4 4. Handbuch
 
-<sup>2</sup> Finanzvermögen ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
+<sup>1</sup> Das Finanzdepartement erstellt ein Handbuch über die Steuerung der Finanzen, die Ausgaben und deren Bewilligung sowie die Rechnungslegung.
 
-<sup>3</sup> Wertberichtigungen werden in der Laufenden Rechnung verbucht.
+<sup>2</sup> Das Handbuch enthält verbindliche Weisungen und Empfehlungen und wird durch den Regierungsrat genehmigt. Die nicht verbindlichen Empfehlungen werden durch das Finanzdepartement nachgeführt.
 
-###### § 3 b) Verwaltungsvermögen
+<sup>3</sup> Der Erlass besonderer Weisungen über Einzelaspekte bei der Steuerung der Finanzen sowie die Rechnungslegung bleibt vorbehalten.
 
-<sup>1</sup> Der Wert des Verwaltungsvermögens ergibt sich aus der Aktivierung der Nettoinvestitionen, vermindert um die Abschreibungen.
+###### § 5 5. Darstellung
 
-<sup>2</sup> Darlehen und Beteiligungen des Verwaltungsvermögens werden bei angemessener Rendite zum Nominalwert bewertet. Wird kein oder nur ein bescheidener Ertrag erzielt, werden sie auf den Erinnerungsfranken abgeschrieben.
+- a) Detaillierungsgrad
 
-###### § 4 c) Passiven
+<sup>1</sup> Der Kontenrahmen gemäss dem harmonisierten Rechnungslegungsmodell wird in Voranschlag, Finanzplan, Erfolgs- und Investitionsrechnung wie folgt aufgeschlüsselt:
 
-Die Passiven werden zum Nominalwert bewertet.
+- a) in der ordentlichen Darstellung nach den zweistelligen Sachgruppen;
+- b) in der detaillierten Darstellung nach den dreistelligen Sachgruppen.
 
-###### § 5[^3] 3. Spezialfinanzierungen
+<sup>2</sup> Vorbehalten bleiben Bestimmungen über die Darstellung der Bilanz.
+
+<sup>3</sup> Gegenüber der Aufsichtsbehörde oder der Rechnungsprüfungskommission müssen sämtliche Sachgruppen ausweisbar sein.
+
+###### § 6 b) Vergleichbarkeit
+
+<sup>1</sup> Im Finanzplan werden tabellarisch gegenübergestellt:
+
+- a) der zu genehmigende Voranschlag;
+- b) die Finanzplanjahre;
+- c) die letzte abgeschlossene Rechnung;
+- d) der letzte Voranschlag.
+
+<sup>2</sup> In der Jahresrechnung werden tabellarisch gegenübergestellt:
+
+- a) die zu genehmigende Rechnung;
+- b) der dazugehörige Voranschlag;
+- c) die Rechnung des vorangehenden Jahres.
+
+# II. Steuerung
+
+###### § 7 1. Risikobewirtschaftung
+
+<sup>1</sup> Die Gemeinden identifizieren und überprüfen periodisch ihre Risiken, bewerten sie hinsichtlich ihrer Eintretenswahrscheinlichkeit sowie ihres Schadensausmasses.
+
+<sup>2</sup> Sie treffen Vorkehrungen und Massnahmen zur Vermeidung von Risikoverwirklichungen und zur Bewältigung sowie Minimierung der negativen Auswirkungen von Schadenereignissen.
+
+<sup>3</sup> Unter Risiken werden Ereignisse und Entwicklungen verstanden, die mit einer gewissen Wahrscheinlichkeit eintreten und wesentliche negative Auswirkungen auf die Zielerreichung oder die Aufgabenerfüllung der Gemeinde haben.
+
+###### § 8 2. Internes Kontrollsystem
+
+<sup>1</sup> Der Gemeinderat sorgt für ein zweckmässiges und risikoorientiertes internes Kontrollsystem (IKS).
+
+<sup>2</sup> Er trifft die notwendigen regulatorischen, organisatorischen, betrieblichen und technischen Massnahmen, um:
+
+- a) ein wahrheitsgetreues Abbild der finanziellen Lage sicherzustellen;
+- b) die Einhaltung der massgebenden Gesetze und Vorschriften zu gewährleisten;
+- c) ein strafbares Verhalten zu verhindern;
+- d) Fehler zu erkennen, zu beheben und zu vermeiden;
+- e) die wesentlichen operativen Risiken in Bezug auf den Schutz des Vermögens zu eliminieren;
+- f) Effizienz und Effektivität der Geschäftstätigkeiten sicherzustellen.
+
+###### § 9 3. Controlling – a) Controlling-System
+
+<sup>1</sup> Der Gemeinderat hat ein auf seinen Finanzhaushalt abgestimmtes Controlling-System festzulegen.
+
+<sup>2</sup> Er regelt insbesondere Ablauf, Umfang, Periodizität, Empfängerkreis und Dokumentation des Controllings.
+
+###### § 10 b) bei Beteiligungen
+
+<sup>1</sup> Das Beteiligungscontrolling bezieht sich auf Beteiligungen der Gemeinde an öffentlich-rechtlichen und privatrechtlichen Körperschaften und Anstalten.
+
+<sup>2</sup> Instrumente des Beteiligungscontrollings sind insbesondere:
+
+- a) Eigentümerstrategien für bedeutende Beteiligungen;
+- b) Berichterstattung im Rahmen des Jahresberichts.
+
+<sup>3</sup> Der Gemeinderat bezeichnet die bedeutenden Beteiligungen.
+
+###### § 11 c) bei Leistungsvereinbarungen und Beiträgen
+
+Wird die Erfüllung einer Aufgabe einem Dritten übertragen, sorgt der Gemeinderat dafür, dass:
+
+- a) er die Aufgabenerfüllung überprüfen kann;
+- b) die finanzielle Einflussnahme erhalten bleibt, namentlich indem ein Budgetvorbehalt vereinbart wird.
+
+###### § 12 4. Mittelfristigkeit
+
+<sup>1</sup> Die Mittelfristigkeit gemäss § 6 FHG-BG umfasst einen Zeitraum von acht Jahren.
+
+<sup>2</sup> Für die finanzpolitische Steuerung massgebend sind:
+
+- a) die drei zurückliegenden Rechnungsjahre;
+- b) das laufende Rechnungsjahr;
+- c) die vier auf das laufende Rechnungsjahr folgenden Planjahre.
+
+<sup>3</sup> Spezialfinanzierungen sind auf den Lebenszyklus einer Anlage auszurichten.
+
+###### § 13 5. Voranschlag – a) Voranschlagskredite
+
+Die Hauptkonten des Voranschlages im Sinne von § 10 FHG-BG sind die in Anhang I aufgeführten zweistelligen Sachgruppen der Erfolgs- und Investitionsrechnung gemäss dem Kontenrahmen des Harmonisierten Rechnungslegungsmodells (HRM).
+
+###### § 14 6. Unerlässliche Ausgaben
+
+Unerlässliche Ausgaben im Sinne von § 11 Abs. 2 FHG-BG sind insbesondere:
+
+- a) Personalausgaben für die bestehenden Anstellungen und für die bewilligte Wiederbesetzung vakanter Stellen;
+- b) Ausgaben, für die aufgrund von § 13 FHG-BG eine Kreditüberschreitung bewilligt werden könnte;
+- c) weitere Ausgaben, ohne deren Tätigung gegen den Grundsatz der wirtschaftlichen Haushaltführung oder den Grundsatz von Treu und Glauben verstossen würde.
+
+###### § 15 7. Anlage von Finanzvermögen
+
+<sup>1</sup> Das Finanzvermögen kann angelegt werden in:
+
+- a) Bargeld;
+- b) Forderungen, die auf einen bestimmten Betrag lauten, namentlich Postcheck- oder Bankguthaben sowie Festgeldanlagen, die bei Unternehmungen von guter Bonität oder mit Staatsgarantie angelegt sind;
+- c) Obligationen in Schweizer Franken der öffentlichen Hand oder von Privatunternehmungen und Banken von guter Bonität;
+- d) kotierte Aktien von inländischen Schuldnern;
+- e) Grundstücke.
+
+<sup>2</sup> Nicht zulässig sind:
+
+- a) Obligationen in Fremdwährungen;
+- b) ausländische Aktien;
+- c) alternative Anlagen wie Hedge Funds, Derivate oder andere Anlagen mit stark spekulativem Charakter.
+
+<sup>3</sup> Die Bonität eines Institutes oder einer Privatunternehmung wird anhand von anerkannten Standards beurteilt.
+
+###### § 16 8. Zusätzliche Abschreibungen
+
+Solange ein Bilanzfehlbetrag besteht, dürfen keine zusätzlichen Abschreibungen vorgenommen werden.
+
+# III. Ausgaben
+
+###### § 17 1. Arten
+
+Ausgaben werden beschlossen für:
+
+- a) Einzelvorhaben (einmalig und wiederkehrend);
+- b) in einem Programm zusammengefasste Einzelvorhaben;
+- c) Projektierungen.
+
+###### § 18 2. Einheit der Materie
+
+<sup>1</sup> Ausgaben für ein bestimmtes Vorhaben, die in einem sachlichen und zeitlichen Zusammenhang stehen oder die sich gegenseitig bedingen, werden in dieselbe Ausgabenbewilligung aufgenommen.
+
+<sup>2</sup> Enthält ein Vorhaben gebundene und neue Ausgaben, können die gebundenen ausgeschieden werden, wenn sie nicht notwendigerweise mit den neuen zusammenhängen. Sie sind im Bericht auszuweisen.
+
+###### § 19 3. Berechnung der Ausgabenhöhe
+
+<sup>1</sup> In der Berechnung der Ausgabenhöhe ist der gesamte einmalige und wiederkehrende Aufwand zu berücksichtigen, der von der konkreten Projektierung des geplanten Vorhabens bis zu dessen betriebsfähigem Gebrauch anfällt.
+
+<sup>2</sup> Dazu gehört insbesondere der Projektierungsaufwand, der Landerwerb, die Materialbeschaffung oder die Übertragung von Vermögenswerten vom Finanz- ins Verwaltungsvermögen, die Erstellungskosten einschliesslich der Kosten für Provisorien und der für den sachgemässen Gebrauch erforderlichen Ausstattungen.
+
+<sup>3</sup> Nicht eingerechnet werden Ausgaben, für welche bereits eine frühere Ausgabenbewilligung erteilt wurde.
+
+###### § 20 4. Information über weitere Kosten
+
+Weitere Kosten, wie namentlich Folgekosten, die in der Berechnung gemäss § 19 nicht enthalten sind, werden im Bericht zur Ausgabenbewilligung ausgewiesen.
+
+###### § 21 5. Kontrolle
+
+<sup>1</sup> Der Gemeinderat bezeichnet das für die Ausführung des Vorhabens zuständige Organ.
+
+<sup>2</sup> Das Kontrollorgan hat namentlich folgende Aufgaben:
+
+- a) es führt über die bereits eingegangenen und die künftigen Verpflichtungen im Rahmen einer genehmigten Ausgabenbewilligung Kontrolle;
+- b) es erstellt regelmässig Endkostenschätzungen, um die Einhaltung der Ausgabenbewilligung sicherzustellen und um nötigenfalls frühzeitig eine Erhöhung der Ausgabenbewilligung anzufordern;
+- c) es ermittelt laufend die teuerungsbedingten Mehrkosten nach Massgabe des Baupreis- bzw. Produzentenpreisindexes.
+
+# IV. Rechnungslegung
+
+###### § 22 1. Anwendbare Normen
+
+<sup>1</sup> Für die Rechnungslegung gelten die in Anhang III aufgeführten Fachempfehlungen gemäss HRM.
+
+<sup>2</sup> Vorbehalten bleiben abweichende Bestimmungen in Gesetz, Verordnung oder im Handbuch gemäss § 4.
+
+###### § 23 2. Detaillierungsgrad Bilanz
+
+Die Bilanz wird sowohl in der ordentlichen wie auch in der detaillierten Darstellung entsprechend dem vollständigen Kontenrahmen gemäss HRM dargestellt.
+
+###### § 24 3. Spezialfinanzierung
 
 <sup>1</sup> Als Spezialfinanzierungen sind zu führen:
 
-- a) Feuerschutzwesen,
-- b) Abwasserbeseitigung,
-- c) Abfallbeseitigung,
-- d) Schutzraumabgeltung,
-- e) Parkplatzabgeltung,
-- f) Kinderspielplatzabgeltung,
-- g) Wasserversorgung,
-- h) Elektrizitätsversorgung, Energieversorgung,
-- i) Gemeinschaftsantenne, Kabelfernsehen,
-- k) weitere, durch Rechtssatz des Bezirkes oder der Gemeinde errichtete Spezialfinanzierungen.
+- a) Feuerschutzwesen;
+- b) Abwasserbeseitigung;
+- c) Abfallbeseitigung;
+- d) Schutzraumabgeltung;
+- e) Parkplatzabgeltung;
+- f) Alters- und Pflegeheime;
+- g) Kurtaxen;
+- h) Kinderspielplatzabgeltung;
+- i) Wasserversorgung;
+- j) Elektrizitätsversorgung, Energieversorgung;
+- k) Gemeinschaftsantenne, Kabelfernsehen;
+- l) Ausgleich von Planungsvorteilen;
+- m) weitere, durch die Gemeinden errichtete Spezialfinanzierungen.
 
-<sup>2</sup> Vorübergehend bis zur Errichtung selbständiger Kirchgemeinden ist in Einheitsgemeinden für das Kirchenwesen eine Spezialfinanzierung zu führen.
+<sup>2</sup> Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern zu verzinsen. Der Regierungsrat legt den Zinssatz fest.
 
-###### § 6 4. Bilanzfehlbetrag
+###### § 25 4. Investitionsrechnung
 
-<sup>1</sup> Solange ein Bilanzfehlbetrag besteht, darf kein Eigenkapital gebildet und dürfen keine zusätzlichen Abschreibungen vorgenommen werden.
+Investitionen bis Fr. 75 000.- im Einzelfall werden der Erfolgsrechnung, darüber liegende der Investitionsrechnung belastet.
 
-<sup>2</sup> Ein Bilanzfehlbetrag ist innert fünf Jahren abzuschreiben.
+###### § 26 5. Bewertung der Aktiven – a) Finanzvermögen
 
-# Il. Rechnung
+<sup>1</sup> Der Verkehrswert des Finanzvermögens wird auf Basis der folgenden Werte und unter Berücksichtigung einer allfälligen Wertberichtigung ermittelt:
 
-###### § 7 1. Gliederung
+- a) flüssige Mittel und Guthaben: Nominalwert;
+- b) festverzinsliche Wertpapiere, Darlehen und Hypotheken: Nominalwert;
+- c) Aktien und Anteilscheine: Jahresschlusskurs der Börse oder Steuerwert;
+- d) Liegenschaften: Anschaffungswert;
+- e) Vorräte: Einstandspreis.
 
-Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern: 0 Allgemeine Verwaltung 1 Öffentliche Sicherheit 2 Bildung 3 Kultur und Freizeit 4 Gesundheit 5 Soziale Wohlfahrt 6 Verkehr 7 Umwelt und Raumordnung 8 Volkswirtschaft 9 Finanzen und Steuern
+<sup>2</sup> Die Buchwerte des Finanzvermögens werden jährlich überprüft und gegebenenfalls neu bewertet. Bei Sachanlagen erfolgt die Überprüfung alle fünf Jahre.
 
-###### § 8 2. Laufende Rechnung
+<sup>3</sup> Wesentliche Forderungen, deren Einzug gefährdet ist, sind entsprechend zu berichtigen. Sämtliche übrigen Guthaben sind jährlich im Umfang eines Abzuges von 5% zu berichtigen.
 
-<sup>1</sup> Die Laufende Rechnung erfasst den Aufwand und den Ertrag des Rechnungsjahres.
+###### § 27 b) Verwaltungsvermögen
 
-<sup>2</sup> Der Aufwand setzt sich zusammen aus:
+<sup>1</sup> Der Anschaffungswert entspricht der Nettoinvestition.
 
-30 Personalaufwand, 31 Sachaufwand, 32 Passivzinsen, 33 Abschreibungen, 34 Anteile und Beiträge ohne Zweckbindung, 35 Entschädigungen an Gemeinwesen, 36 Eigene Beiträge, 37 Durchlaufende Beiträge, 38 Einlagen in Spezialfinanzierungen, 39 Interne Verrechnungen.
+<sup>2</sup> Das Verwaltungsvermögen wird gemäss Anhang II abgeschrieben.
 
-<sup>3</sup> Der Ertrag setzt sich zusammen aus:
+<sup>3</sup> Darlehen und Beteiligungen sind nach dem Anschaffungswert zu bewerten und jährlich auf ihre Werthaltigkeit zu überprüfen.
 
-40 Steuern, 41 Regalien und Konzessionen, 42 Vermögenserträgen, 43 Entgelten, 44 Anteilen und Beiträgen ohne Zweckbindung, 45 Rückerstattungen von Gemeinwesen, 46 Beiträgen für eigene Rechnung, 47 Durchlaufenden Beiträgen, 48 Entnahmen aus Spezialfinanzierungen, 49 Internen Verrechnungen.
+###### § 28 c) Wechsel zwischen Finanz- und Verwaltungsvermögen
 
-###### § 9[^4] 3. Interne Zinsen
+<sup>1</sup> Bei der Übertragung von Finanzvermögen ins Verwaltungsvermögen ist der Verkehrswert massgebend.
 
-Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 0% zu verzinsen.
+<sup>2</sup> Vermögenswerte, die für die öffentliche Aufgabenerfüllung nicht mehr benötigt werden, sind ins Finanzvermögen zu übertragen.
 
-###### § 10 4. Abschreibungen
+###### § 29 d) Anlagebuchhaltung
 
-Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens betragen zwingend:
+<sup>1</sup> Die Vermögenswerte des Finanz- und Verwaltungsvermögens, die über mehrere Jahre genutzt werden, sind in einer Anlagenbuchhaltung zu führen.
 
-- a) für Bauten und Anlagen samt Liegenschaften:
+<sup>2</sup> Die Anlagenbuchhaltung weist detaillierte Angaben über die Entwicklung dieser Vermögenswerte aus.
 
-| 1996: | 4 Prozent |
-|---|---|
-| 1997/98: | 5 Prozent |
-| 1999/00: | 6 Prozent |
-| 2001/02: | 7 Prozent |
-| ab 2003: | 8 Prozent |
-| b) für Mobilien und Maschinen: 20 Prozent |  |
-| c) für Investitionsbeiträge: | 25 Prozent |
+<sup>3</sup> Die Anlagekategorien richten sich nach Anhang II.
 
-###### § 11 5. Investitionsrechnung
+###### § 30 6. Bewertung der Passiven – a) Grundsatz
 
-<sup>1</sup> Die Investitionsrechnung erfasst die Ausgaben und Einnahmen des Rechnungsjahres zur Schaffung oder Auflösung von Verwaltungsvermögen.
+Die Passiven werden zum Nominalwert bilanziert.
 
-<sup>2</sup> Die Ausgaben setzen sich zusammen aus:
+###### § 31 b) Rückstellungen – aa) Bildung
 
-50 Sachgüter, 52 Darlehen und Beteiligungen, 56 Eigene Beiträge, 57 Durchlaufende Beiträge, 58 Übrige zu aktivierende Ausgaben, 59 Passivierungen.
+<sup>1</sup> Rückstellungen sind Passiven im Sinne von § 34 Abs. 2 FHG-BG, deren Höhe oder Fälligkeit ungewiss, aber zuverlässig schätzbar ist.
 
-<sup>3</sup> Die Einnahmen setzen sich zusammen aus:
+<sup>2</sup> Sie werden bilanziert, wenn sie auf einem konkreten Sachverhalt beruhen und vom Betrag her wesentlich sind.
 
-60 Abgang von Sachgütern, 61 Nutzungsabgaben und Vorteilsentgelte, 62 Rückzahlung von Darlehen und Beteiligungen, 63 Rückerstattungen für Sachgüter, 64 Rückzahlung von eigenen Beiträgen, 66 Beiträge für eigene Rechnung, 67 Durchlaufende Beiträge, 69 Aktivierungen.
+<sup>3</sup> Für Vorfinanzierungen und Sanierungspflichten gegenüber Vorsorgeeinrichtungen werden keine Rückstellungen gebildet.
 
-###### § 12 6. Abgrenzung
+###### § 32 bb) Verwendung und Auflösung
 
-<sup>1</sup> Investitionen bis Fr. 75 000.- werden im Einzelfall der Laufenden Rechnung, darüber liegende der Investitionsrechnung belastet.
+<sup>1</sup> Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet wurden.
 
-<sup>2</sup> Investitionsbeiträge sind in jedem Fall der Investitionsrechnung zu belasten.
+<sup>2</sup> Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien nicht mehr erfüllen.
 
-###### § 13 7. Abschluss
+###### § 33 7. Aufbewahrung von Unterlagen
 
-Beim Abschluss der Rechnung sind folgende Saldi auszuweisen:
+<sup>1</sup> Unterlagen des Rechnungswesens sind solange aufzubewahren, wie es das übergeordnete Recht verlangt oder sie als Beweismittel sowie zur Festlegung von Schuld- und Forderungsverhältnissen zur Verfügung stehen müssen, mindestens jedoch während zehn Jahren.
 
-- a) Laufende Rechnung: Ertrags- oder Aufwandüberschuss.
-- b) Investitionsrechnung: Nettoinvestitionen, Finanzierungsfehlbetrag oder -überschuss, Kapitalveränderung.
+<sup>2</sup> Die Unterlagen sind vor Verlust, Zerstörung, nachträglicher Veränderung und unberechtigtem Zugriff zu schützen.
 
-# III. Verpflichtungskredite
+###### § 34 8. Elektronische Belege und Unterschriften
 
-###### § 14 1. Berechnung
+Elektronische Belege und Unterschriften sind den schriftlichen gleichgesetzt, sofern:
 
-Der Bezirks- oder Gemeinderat bereitet die Verpflichtungskredite vor und ist für die sorgfältige Kostenberechnung auf dem letztbekannten Preisstand verantwortlich. Für Unsicherheiten wird eine offene Reserve in die Kostenberechnung aufgenommen.
+- a) die Identifizierung, Authentisierung und Autorisierung der Personen, welche die Genehmigung erteilen und die Freigabe bewilligen, gewährleistet ist;
+- b) die Genehmigung und die Freigabe protokolliert wird und
+- c) die Integrität der Daten über erfasste Belege und der dokumentierten Genehmigungsvorgänge sichergestellt ist.
 
-###### § 15 2. Sacheinheit bei Bauten
+# V. Wirkungsorientierte Verwaltungsführung
 
-Im Verpflichtungskredit sind alle Aufwendungen einzustellen, die von der unmittelbaren Projektierung des geplanten Vorhabens bis zu dessen betriebsfähigem Gebrauch anfallen. Dazu gehören die Projektierungskosten, der Landerwerb oder die Übertragung einer Liegenschaft vom Finanz- ins Verwaltungsvermögen, die Baukosten einschliesslich der Kosten für Provisorien und der erforderlichen Ausstattung. Nicht dazu gehören die Bauzinsen.
+###### § 35 1. Allgemeines
 
-###### § 16 3. Kontrolle
+<sup>1</sup> Die Gemeinde, welche die Verwaltung oder Teile davon den Grundsätzen der wirkungsorientierten Verwaltungsführung (WOV) unterstellt, hat deren Umsetzung in einem Konzept festzulegen.
 
-Der Bezirks- oder Gemeinderat bezeichnet das für die Ausführung des Vorhabens zuständige Organ. Dieses führt über die bereits eingegangenen und die künftigen Verpflichtungen im Rahmen eines bewilligten Verpflichtungskredites Kontrolle. Es erstellt regelmässig Endkostenschätzungen, um die Einhaltung des Verpflichtungskredites sicherzustellen und um nötigenfalls frühzeitig einen Zusatzkredit anzufordern.
+<sup>2</sup> Das Konzept ist gemäss den Vorschriften von §§ 36-38 zu erlassen und hat den Rahmenbedingungen von §§ 39-45 zu entsprechen.
 
-###### § 17 4. Teuerung
+###### § 36 2. Einführung – a) Grundsatzbeschluss
 
-<sup>1</sup> Im Rahmen der Kontrolle sind die teuerungsbedingten Mehrkosten während der Ausführung des Vorhabens genau zu ermitteln. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
+Die Stimmberechtigten entscheiden an der Urne über die Grundsätze der Umsetzung, indem sie:
 
-<sup>2</sup> Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- oder Grosshandelspreisindexes. Für die Zeit zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern oder Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen getroffen und in die Berechnung übernommen.
+- a) die Teile der Verwaltung, auf welche sich die wirkungsorientierte Verwaltungsführung bezieht, bezeichnen;
+- b) die inhaltlichen Grundzüge der Leistungsaufträge und des Globalbudgets festlegen;
+- c) das Verfahren zur Erteilung der Leistungsaufträge und der Globalbudgets regeln;
+- d) die Modalitäten der Berichterstattung des Gemeinderates an die Gemeindeversammlung festlegen;
+- e) die Mitwirkung der Rechnungsprüfungskommission vorsehen.
 
-###### § 18 5. Abrechnung
+###### § 37 b) Umsetzung
 
-<sup>1</sup> Der Verpflichtungskredit wird abgerechnet, sobald das Vorhaben ausgeführt ist.
+Der Gemeinderat trifft die notwendigen Vollzugsentscheide, indem er:
 
-<sup>2</sup> Die Abrechnung wird der Rechnungsprüfungskommission zur Prüfung und der Bezirksgemeinde oder Gemeindeversammlung zusammen mit der nächsten Rechnung zur Genehmigung unterbreitet.
+- a) die Inhalte der Leistungsaufträge festlegt;
+- b) das Globalbudget vorbereitet;
+- c) das Controllingsystem einführt;
+- d) die Delegation von Ausgabekompetenzen regelt;
+- e) die weiteren Steuerungsentscheide fällt.
 
-# IV. Rechnungsführung
+###### § 38 c) Genehmigung
 
-###### § 19 1. Grundsatz
+Der Gemeinderat reicht für die Genehmigung der Einführung beim Regierungsrat die folgenden Unterlagen ein:
 
-Für die Buchführung sind die Regeln der doppelten Buchhaltung massgebend.
+- a) den Grundsatzbeschluss der Stimmberechtigten;
+- b) für jede Verwaltungseinheit die geplante Umsetzung einschliesslich seiner Vollzugsentscheide.
 
-###### § 20 2. Buchhaltung
+###### § 39 3. Rahmenbedingungen – a) Verwaltungseinheit
 
-<sup>1</sup> Die Buchhaltung besteht aus:
+Die Verwaltung wird in Verwaltungseinheiten gegliedert, die der funktionalen Gliederung gemäss HRM oder einer anderen nach Aufgabenbereichen gegliederten Aufteilung entspricht.
 
-- a) den Belegen,
-- b) den Kontenblättern,
-- c) dem Journal,
-- d) den Inventarverzeichnissen,
-- e) den Hilfsbüchern.
+###### § 40 b) Darstellung
 
-<sup>2</sup> Auf Bild- oder Datenträger aufgezeichnete Buchhaltungsunterlagen müssen jederzeit zu Papier gebracht werden können.
+<sup>1</sup> Im Voranschlag sind die dem Globalbudget zu Grunde liegenden Bruttoaufwendungen und -erträge aufzuzeigen.
 
-<sup>3</sup> Buchhaltungsunterlagen müssen während zehn Jahren aufbewahrt werden.
+<sup>2</sup> Den Leistungsaufträgen sind Hintergrundinformationen wie Grundauftrag, Leistungen (Produkte) und Kennziffern der betreffenden Verwaltungseinheit beizufügen.
 
-###### § 21 3. Verbuchung
+<sup>3</sup> Die Finanzplanjahre sind der Darstellung von Globalbudget und Leistungsaufträgen beizufügen. Sie müssen die geplante Entwicklung des Globalbudgets ausweisen.
 
-<sup>1</sup> Jeder finanzielle Vorfall muss verbucht werden.
+###### § 41 c) Leistungsauftrag und Globalbudget
 
-<sup>2</sup> Keine Buchung ohne Beleg.
+<sup>1</sup> Der Gemeinderat entscheidet über den Inhalt des Leistungsauftrages und über das Globalbudget.
 
-###### § 22 4. Belege
+<sup>2</sup> Die Gemeindeversammlung genehmigt jeden Leistungsauftrag als Ganzes und beschliesst über das Globalbudget.
 
-<sup>1</sup> Der Beleg ist die Beweisurkunde für die Richtigkeit der Buchung.
+<sup>3</sup> Eine teilweise Umsetzung eines Leistungsauftrages oder eine Staffelung von einzelnen Teilen ist nicht möglich.
 
-<sup>2</sup> Der Beleg muss enthalten:
+###### § 42 d) Controlling
 
-- a) Datum,
-- b) Aussteller,
-- c) Leistungsempfänger,
-- d) Sachverhalt,
-- e) Betrag.
+Mittels Controlling ist sicherzustellen, dass:
 
-###### § 23 5. Belegkontrolle, Zahlungsanweisung
+- a) die Informationen für die Beurteilung der Leistungs- und Wirkungsziele erfasst und beurteilt werden;
+- b) die erforderlichen Massnahmen ergriffen werden, falls sich ein Nichterreichen des Leistungsauftrages abzeichnet.
 
-<sup>1</sup> Der Bezirks- oder Gemeinderat regelt, wer welche Belege visiert und wer sie zur Zahlung anweist.
+###### § 43 e) Freiwillige Instrumente
 
-<sup>2</sup> Wer die Belege visiert, prüft:
+Der Gemeinderat kann:
 
-- a) ob der auf dem Beleg geschilderte Sachverhalt mit der Wirklichkeit übereinstimmt,
-- b) ob die Leistung mit dem Anspruch des Leistungsempfängers übereinstimmt,
-- c) die rechnerische Richtigkeit.
+- a) einen integrierten Aufgaben- und Finanzplan führen, der die Leistungs- und Finanzsicht in einer rollenden, mehrjährigen Planung verknüpft und nach Verwaltungseinheiten gegliedert ist;
+- b) Kontoüberträge innerhalb eines Globalbudgets für gewisse Einzelfälle einschränken (Steuerungsentscheide).
 
-###### § 24 6. Verarbeitung
+###### § 44 f) Rechnungslegung
 
-Die Belege werden von der vom Bezirks- oder Gemeinderat bestellten Finanzverwaltung mit dem Zahlungsvermerk versehen, kontiert, chronologisch numeriert und verbucht.
+<sup>1</sup> Für die Rechnungslegung bleiben die übrigen Finanzhaushaltsvorschriften anwendbar.
 
-###### § 25 7. Tagfertigkeit
+<sup>2</sup> Die Gliederung der Verwaltungseinheiten hat keinen Einfluss auf die Darstellung der Jahresrechnung.
 
-<sup>1</sup> Alle Einnahmen und Ausgaben sind laufend in den Hilfsbüchern oder in den Buchhaltungskonten zu erfassen.
+###### § 45 g) Berichterstattung und Rechnungsprüfung
 
-<sup>2</sup> Werden Hilfsbücher geführt, ist die Buchhaltung mindestens monatlich nachzutragen.
+<sup>1</sup> Die mit einem Leistungsauftrag ausgestatteten Verwaltungseinheiten besorgen das Berichtswesen.
 
-###### § 26 8. Sicherheit
+<sup>2</sup> Der Gemeinderat gewährleistet, dass die Rechnungsprüfungskommission über die Ausführung der Leistungsaufträge und die Einhaltung des Globalbudgets ausreichend informiert ist.
 
-<sup>1</sup> Die Buchhaltung muss jederzeit überprüfbar sein
+<sup>3</sup> Die Rechnungsprüfungskommission beurteilt die vorgelegten Leistungsaufträge und deren Ausführung und erstattet der Gemeindeversammlung Bericht und Antrag.
 
-<sup>2</sup> Barbestände sind möglichst tief zu halten.
+# VI. Rechnungsprüfungskommission (RPK)
 
-###### § 27 9. Internes Kontrollsystem (IKS)
+###### § 46 Prüfung des Finanzhaushalts
 
-Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
+<sup>1</sup> Die RPK prüft den Finanzhaushalt mit:
 
-- a) das Vermögen des Bezirkes oder der Gemeinde zu schützen,
-- b) eine genaue und zuverlässige Buchführung zu gewährleisten,
-- c) sicherzustellen, dass die Vorschriften eingehalten werden.
+- a) ordentlichen Prüfungen, die sich nach einem durch sie definierten Prüfplan mit Schwerpunkten richten;
+- b) Zwischenprüfungen und
+- c) unangemeldeten Prüfungen.
 
-# V. Schlussbestimmung
+<sup>2</sup> Diese Prüfungen umfassen:
 
-###### § 28
+- a) in formeller Hinsicht insbesondere die rechnerische Richtigkeit der Daten und die Vollständigkeit der Aufzeichnungen und Belege;
+- b) in rechtlicher Hinsicht insbesondere die Einhaltung der für den Finanzhaushalt massgeblichen Verfassungs-, Gesetzes-, Verordnungs- und weiteren Ausführungsbestimmungen;
+- c) in materieller Hinsicht insbesondere die Überprüfung der Tragbarkeit der Ausgaben, die Angemessenheit der Investitionen und die Entwicklung des Finanzhaushalts.
+
+# VII. Übergangsbestimmungen
+
+###### § 47 1. Abschreibung des Verwaltungsvermögens (§ 54 Abs. 2 FHG-BG)
+
+<sup>1</sup> Ist im Zeitpunkt des Inkrafttretens der Finanzhaushaltsgesetzgebung für die Bezirke und Gemeinden die Restnutzungsdauer von Sachwerten im Verwaltungsvermögen bereits abgelaufen, so werden diese während eines Zeitraums von acht Jahren ab dem Zeitpunkt des Inkrafttretens abgeschrieben.
+
+<sup>2</sup> Führt die Inkraftsetzung der Finanzhaushaltsgesetzgebung für die Bezirke und Gemeinden während der letzten drei Jahre vor Ablauf der Nutzungsdauer von Sachwerten im Verwaltungsvermögen zu einer grossen Härte für die betroffene Gemeinde, kann das Finanzdepartement auf deren Gesuch hin die Abschreibungsdauer auf acht Jahre verlängern. Die gewährte Verlängerung beginnt ab dem Tag der Inkraftsetzung.
+
+###### § 48 2. Neubewertungsreserve (§ 54 Abs. 3 FHG-BG)
+
+<sup>1</sup> Die Reserven aus der Neubewertung von Finanzvermögen sind am Ende des Jahres nach der Inkraftsetzung des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden zu Gunsten des Eigenkapitals aufzulösen.
+
+<sup>2</sup> Bei Reserven aus der Neubewertung von Grundstücken kann auf die Auflösung verzichtet werden.
+
+<sup>3</sup> Entnahmen aus den Reserven:
+
+- a) sind zwingend vorzunehmen, wenn ein zuvor aufgewerteter Vermögenswert veräussert wird;
+- b) können vorgenommen werden, wenn an zuvor aufgewerteten Vermögenswerten Verluste aufgrund von Wertverminderungen entstehen.
+
+###### § 49 3. Aufwertungsreserve (§ 54 Abs. 3 FHG-BG)
+
+Die Reserven aus der Aufwertung des Verwaltungsvermögens sind am Ende des Jahres nach der Inkraftsetzung des Finanzhaushaltsgesetzes für die Bezirke und Gemeinden zu Gunsten des Eigenkapitals aufzulösen.
+
+# VIII. Schlussbestimmungen
+
+###### § 50 1. Aufhebung bisherigen Rechts
+
+Mit Inkrafttreten dieser Verordnung werden aufgehoben:
+
+- a) Finanzhaushaltsverordnung für die Bezirke und Gemeinden vom 19. Dezember 1995[^3];
+- b) Verordnung über die versuchsweise Einführung der wirkungsorientierten Verwaltungsführung in den Gemeinden und Bezirken vom 7. Juni 2005[^4].
+
+###### § 51 2. Änderung bisherigen Rechts
+
+Die Vollzugsverordnung zum Gesetz über den Finanzausgleich vom 15. Januar 2002[^5] wird wie folgt geändert:
+
+§ 2 Die Bezirke und Gemeinden haben dem Finanzdepartement für die jährliche Gemeindefinanzstatistik einzureichen:
+
+- a) Finanzplan (einschliesslich Voranschlag) bis 31. Dezember jeden Jahres;
+- b) Jahresrechnung bis 15. Mai jeden Jahres.
+
+###### § 52 3. Publikation, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^5]
+<sup>2</sup> Sie tritt am 1. Januar 2021 in Kraft.[^6]
 
-[^1]: GS 19-84 mit Änderungen vom 22. November 2011 (GS 23-17), vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69c), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 20. November 2018 (GS 25-31).
+# Anhang I
+
+Voranschlagskredite gemäss § 13:
+
+- 1. Erfolgsrechnung
+
+| 3 | Aufwand | 4 | Ertrag |
+|---|---|---|---|
+| 30 | Personalaufwand | 40 | Fiskalertrag |
+| 31 | Sach- und übriger Betriebsaufwand | 41 | Regalien und Konzessionen |
+| 33 | Abschreibungen Verwaltungsvermögen | 42 | Entgelte |
+| 34 | Finanzaufwand | 43 | Verschiedene Erträge |
+| 35 | Einlagen in Fonds und Spezialfinanzierungen | 44 | Finanzertrag |
+| 36 | Transferaufwand | 45 | Entnahmen aus Fonds und Spezialfinanzierungen |
+| 37 | Durchlaufende Beiträge | 46 | Transferertrag |
+| 38 | Ausserordentlicher Aufwand | 47 | Durchlaufende Beiträge |
+| 39 | Interne Verrechnungen | 48 | Ausserordentlicher Ertrag |
+|  |  | 49 | Interne Verrechnungen |
+
+- 2. Investitionsrechnung
+
+| 5 | Investitionsausgaben | 6 | Investitionseinnahmen |
+|---|---|---|---|
+| 50 | Sachanlagen | 60 | Übertragung von Sachanlagen in das Finanzvermögen |
+| 51 | Investitionen auf Rechnung Dritter | 61 | Rückerstattungen |
+| 52 | Immaterielle Anlagen | 62 | Übertragung immaterielle Anlagen in das Finanzvermögen |
+| 54 | Darlehen | 63 | Investitionsbeiträge für eigene Rechnung |
+| 55 | Beteiligungen und Grundkapitalien | 64 | Rückzahlung von Darlehen |
+| 56 | Eigene Investitionsbeiträge | 65 | Übertragung von Beteiligungen |
+| 57 | Durchlaufende Investitionsbeiträge | 66 | Rückzahlung eigener Investitionsbeiträge |
+| 58 | Ausserordentliche Investitionsausgaben | 67 | Durchlaufende Investitionsbeiträge |
+| 59 | Übertrag an Bilanz | 68 | Ausserordentliche Investitionseinnahmen |
+|  |  | 69 | Übertrag an Bilanz |
+
+# Anhang II
+
+Anlagekategorien gemäss HRM und Abschreibungen:
+
+| Anlagekategorie |  | Nutzungsdauer in Jahren | Abschreibungssatz (in %) |
+|---|---|---|---|
+| 1 | Grundstücke | – | – |
+| 2a | Gebäude/Hochbauten | 25 | 4.00 |
+| 2b | Alters- und Pflegeheime | 33 | 3.03 |
+| 3a | Strassen | 25 | 4.00 |
+| 3b | Brücken | 25 | 4.00 |
+| 4 | Wald | – | – |
+| 5a | Kanalbauten | 40 | 2.50 |
+| 5b | Gewässerverbauungen | 40 | 2.50 |
+| 6 | Orts-/Regionalplanungen | – | – |
+| 7a | Mobilien | 5 | 20.00 |
+| 7b | Maschinen | 5 | 20.00 |
+| 7c | Fahrzeuge, Rettungsfahrzeuge Bezirke | 5 | 20.00 |
+| 8 | Spezialfahrzeuge | 15 | 6.67 |
+| 9 | Informatik, Hardware | 5 | 20.00 |
+| 10a | immaterielle Anlagen | 5 | 20.00 |
+| 10b | Informatik, Software | 5 | 20.00 |
+| 11a | Investitionsbeiträge für die Erfüllung einer öffentlichen Aufgabe | nach Nutzungsdauer des finanzierten Objekts |  |
+| 11b | Investitionsbeiträge an Private | 5 | 20 |
+| 12 | Anlagen im Bau | - | - |
+| 13, 14 | Darlehen und Beteiligungen im Verwaltungsvermögen | - | - |
+| 15 | Abwasseranlagen | 25 | 4.00 |
+| 16 | Abfallanlagen | 25 | 4.00 |
+
+# Anhang III
+
+Es gelten folgende Fachempfehlungen des harmonisierten Rechnungslegungsmodells (§ 26 Abs. 2 FHG-BG):
+
+| Nr. | Fachempfehlung | Gültige Version | Abweichung |
+|---|---|---|---|
+| 1 | Elemente des Rechnungsmodells | 25.01.2008 |  |
+| 2 | Grundsätze ordnungsgemässer Rechnungslegung | 25.01.2008 |  |
+| 3 | Kontenrahmen und funktionale Gliederung | 25.01.2008 |  |
+| 4 | Erfolgsrechnung | 30.01.2015 |  |
+| 5 | Aktive und passive Rechnungsabgrenzung | 25.01.2008 |  |
+| 6 | Wertberichtigungen | 25.01.2008 |  |
+| 7 | Steuererträge | 25.01.2008 |  |
+| 8 | Spezialfinanzierungen und Vorfinanzierung | 25.01.2008 | Spezialfonds werden nur in der Bilanz ausgewiesen. Ausgaben und Einnahmen (Fondsrechnung) erfolgen ausserhalb der Erfolgsrechnung und der Investitionsrechnung. Die Bildung von Reserven für noch nicht beschlossene Vorhaben (Vorfinanzierungen) ist nicht zulässig. |
+| 9 | Rückstellungen und Eventualverbindlichkeiten | 25.01.2008 | Für künftige Arbeitgeber-Sanierungsbeiträge an die Pensionskasse des Kantons Schwyz im Fall einer Unterdeckung gemäss § 11 des Gesetzes über die Pensionskasse des Kantons Schwyz (PKG) vom 21. Mai 20147 oder andere Vorsorgeeinrichtungen werden weder Rückstellungen gebildet noch passive Rechnungsabgrenzungen verbucht. Die Arbeitgeber-Sanie rungsbeiträge werden wie die ordentlichen Beiträge im Jahr der Fälligkeit verbucht sowie im Voranschlag und Finanzplan berücksichtigt. Im Anhang der Jahresrechnung wird jeweils der Deckungsgrad per 31. Dezember ausgewiesen. |
+| 10 | Investitionsrechnung | 30.01.2015 |  |
+| 11 | Bilanz | 12.05.2016 |  |
+| 12 | Anlagegüter und Anlagebuchhaltung | 25.01.2008 |  |
+| 13 | Konsolidierte Betrachtungsweise | 25.01.2008 |  |
+| 14 | Geldflussrechnung | 30.01.2015 |  |
+| 15 | Eigenkapitalnachweis | 25.01.2008 |  |
+| 16 | Anhang zur Jahresrechnung | 25.01.2008 |  |
+| 17 | Finanzpolitische Zielgrössen und Instrumente | 25.01.2008 |  |
+| 18 | Finanzkennzahlen | 25.01.2013 |  |
+| 19 | Vorgehen beim Übergang zu HRM2 | 25.01.2008 | Die Reserven aus Neubewertung des Finanzvermögens und aus Aufwertung des Verwaltungsvermögens sind nach einem Jahr aufzulösen. Bei Reserven aus Neubewertung von Grundstücken kann auf die Auflösung verzichtet werden. |
+| 21 | Finanzinstrumente | 25.01.2013 | Anlagen von Finanzvermögen in Obligationen in Fremdwährungen, ausländische Aktien und alternative Anlagen wie Hedge Funds, Derivate oder andere Anlagen mit stark spekulativem Charakter sind nicht zulässig. |
+
+[^1]: GS 25-56.
 [^2]: SRSZ 153.100.
-[^3]: Abs. 1 Bst. a in der Fassung vom 26. März 2013.
-[^4]: Fassung vom 20. November 2018.
-[^5]: Abl 1995 1843; Änderungen vom 22. November 2011 am 1. Dezember 2011 (Abl 2011 2434), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 20. November 2018 am 1. Dezember 2018 (Abl 2018 2647) in Kraft getreten.
+[^3]: GS 19-84.
+[^4]: GS 21-28.
+[^5]: SRSZ 154.111.
+[^6]: Abl 2019 1581.
+[^7]: SRSZ 145.210.
