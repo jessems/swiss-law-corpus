@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "351.53"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190855/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192858/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16763"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Vergütung von Krankheits- und Behinderungskosten bei
 den Ergänzungsleistungen
-vom 11. Dezember 2007 (Stand 1. September 2020)
+vom 11. Dezember 2007 (Stand 1. Januar 2021)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -162,12 +162,11 @@ nach Art. 64 Abs. 5 des Bundesgesetzes über die Krankenversicherung 18. März
 
 Art. 6a*
 
-Vorübergehend erhöhter Pflegeaufwand
+Vorübergehender Aufenthalt in einem Heim*
 
 Ist vorübergehend ein erhöhter Pflegeaufwand nötig und kann dieser zu Hause
 oder im angestammten Heim nicht gewährt werden, so werden die Kosten für den
-Aufenthalt in einem Pflegeheim für höchstens 60 Aufenthaltstage je Kalenderjahr
-übernommen.
+Aufenthalt in einem Pflegeheim für höchstens drei Monate je Kalenderjahr übernommen.*
 1
 
 Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom
@@ -201,20 +200,14 @@ Vergütet werden höchstens 21 Tage je Kalenderjahr.
 
 Art. 7a*
 
-Erholungsaufenthalte zur Entlastung von Angehörigen
-
-Kosten von Erholungsaufenthalten zur Entlastung von Angehörigen werden berücksichtigt, wenn der Aufenthalt in einem anerkannten Heim oder Spital erfolgt.
-Die Vergütung der Tagespauschalen richtet sich sachgemäss nach der Verordnung
-über die nach Ergänzungsleistungsgesetz anrechenbare Tagespauschale vom
-4. Dezember 2007.11
-1
+…
 
 Art. 8
 
 Vorübergehender Aufenthalt in einem Heilbad
 
 Bei Kosten für eine ärztlich verordnete und in einem nach dem Bundesgesetz
-über die Krankenversicherung vom 18. März 199412 anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von Fr. 160.– berücksichtigt. Ein
+über die Krankenversicherung vom 18. März 199411 anerkannten Heilbad durchgeführte Badekur wird höchstens eine Tagestaxe von Fr. 160.– berücksichtigt. Ein
 angemessener Selbstbehalt für Verpflegung und allfällige Leistungen Dritter werden angerechnet.
 1
 
@@ -224,32 +217,70 @@ Vergütet werden höchstens 21 Tage je Kalenderjahr.
 
 Art. 9
 
-Hauswirtschaftliche Hilfe und Begleitung zu Hause
+Hilfe und Betreuung zu Hause*
 
-Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt
-durch anerkannte Spitexorganisationen nach Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 199513 werden höchstens mit
-Fr. 35.– je Stunde vergütet.
+Ausgewiesene Kosten für die notwendige Hilfe und Betreuung werden höchstens
+mit Fr. 35.– je Stunde vergütet, wenn sie durch eine der folgenden Organisationen
+erbracht werden:*
+a)* Spitexorganisationen nach Art. 51 der eidgenössischen Verordnung über die
+Krankenversicherung vom 27. Juni 199512;
+b)* Leistungserbringer nach Art. 6 des Gesetzes über die soziale Sicherung und
+Integration von Menschen mit Behinderung vom 7. August 201213;
+c)* bewilligte Einrichtungen nach Art. 9 des Gesetzes über die soziale Sicherung
+und Integration von Menschen mit Behinderung vom 7. August 201214.
 1
 
-Ausgewiesene Kosten für die notwendige Hilfe und Begleitung im Haushalt werden bis höchstens Fr. 4800.– je Kalenderjahr vergütet, wenn die Hilfe von einer
-Person erbracht wird, die nicht im gleichen Haushalt lebt oder nicht über eine anerkannte Spitexorganisation eingesetzt wird. Je Stunde werden höchstens Fr. 25.–
-vergütet.
+Ausgewiesene Kosten für die notwendige Hilfe und Betreuung im Haushalt werden bis höchstens Fr. 4800.– je Kalenderjahr vergütet, wenn die Hilfe von einer
+Person erbracht wird, die weder im gleichen Haushalt lebt noch über eine Organisation nach Abs. 1 dieser Bestimmung eingesetzt wird. Je Stunde werden höchstens Fr. 25.– vergütet.*
 2
 
 11
 12
 13
+14
 
 4
 
-sGS 351.52.
 SR 832.10.
 SR 832.102.
+sGS 381.4.
+sGS 381.4.
 
 351.53
 Die Durchführungsstelle kann eine externe Fachstelle mit der Bedarfsabklärung
 beauftragen.
 3
+
+Art. 9a*
+
+Angebote des betreuten Wohnens
+a) Anerkennung
+
+Anbieter des betreuten Wohnens reichen das Gesuch um Anerkennung dem
+Amt für Soziales ein. Es enthält:
+a) Bedarfsausweis der zuständigen Behörde;
+b) Angaben zur Trägerschaft des Angebots;
+c) Nachweis, wonach die Bauten die Vorgaben der Norm SIA 500 «Hindernisfreie Bauten» erfüllen. Kann der Nachweis nicht erbracht werden, ist die fehlende Notwendigkeit konzeptionell zu begründen;
+d) Beschreibung des Leistungsangebots, insbesondere Sicherheitsleistungen und
+Bereitstellung der Grundbetreuung.
+1
+
+Das Departement des Innern erteilt und entzieht die Anerkennung von Anbietern des betreuten Wohnens.
+2
+
+Zuständige Stelle für die regelmässige Überprüfung der Anerkennungsvoraussetzungen ist das Amt für Soziales.
+3
+
+Art. 9b*
+
+b) anrechenbarer Mietzins
+
+Als anrechenbare Mietzinsen nach Art. 4ter des Ergänzungsleistungsgesetzes vom
+22. September 199115 werden je Monat höchstens vergütet:
+a) Fr. 600.– bei alleinstehenden Personen;
+b) Fr. 800.– bei Ehepaaren und Personen mit rentenberechtigten Waisen oder
+mit Kindern, die einen Anspruch auf eine Kinderrente der Alters- und Hinterlassenenversicherung oder der Invalidenversicherung begründen.
+1
 
 Art. 10*
 
@@ -261,12 +292,23 @@ Direkt angestelltes Pflegepersonal
 
 Kosten für direkt angestelltes Personal werden Personen mit Anspruch auf eine
 Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit nur für den
-Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitexorganisation im Sinn von Art. 51 der eidgenössischen Verordnung über die Krankenversicherung vom 27. Juni 199514 erbracht werden kann.
+Teil der Pflege und Betreuung vergütet, der nicht durch eine Spitexorganisation im
+Sinn von Art. 51 der eidgenössischen Verordnung über die Krankenversicherung
+vom 27. Juni 199516 erbracht werden kann.*
 1
 
-Eine vom Gesundheitsdepartement bezeichnete Stelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer anerkannten Spitexorganisation erbracht werden kann, sowie das Anforderungsprofil der anzustellenden Person fest.
-Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben nicht
-eingehalten, werden die Kosten nicht vergütet.
+15
+16
+
+sGS 351.1.
+SR 832.102.
+
+5
+
+351.53
+Eine vom Gesundheitsdepartement bezeichnete Stelle legt die Pflege und Betreuung, die im konkreten Fall nicht von einer Spitexorganisation erbracht werden
+kann, sowie das Anforderungsprofil der anzustellenden Person fest. Wird die zuständige Stelle nicht beigezogen oder werden deren Vorgaben nicht eingehalten,
+werden die Kosten nicht vergütet.*
 2
 
 Art. 12*
@@ -286,10 +328,20 @@ und Betreuung fest.
 Je Stunde werden Fr. 25.– vergütet. Die Kosten werden im ausgewiesenen Umfang, höchstens aber in der Höhe des Erwerbsausfalls berücksichtigt.
 3
 
-Bei Berechnung der Überentschädigung wird die Hilflosenentschädigung bei
-schwerer Hilflosigkeit zu zwei Drittel und bei mittlerer Hilflosigkeit zur Hälfte
-angerechnet.
 4
+
+…*
+
+Art. 12a*
+
+Leistungskoordination
+
+Die Hilflosenentschädigung wird zur Hälfte von den ausgewiesenen Pflege- und
+Betreuungskosten nach Art. 9, 11 und 12 dieses Erlasses abgezogen.
+1
+
+Assistenzbeiträge werden im Rahmen der effektiv mit der IV-Stelle abgerechneten Leistungen für den Haushalt von den ausgewiesenen Pflege- und Betreuungskosten nach Art. 9, 11 und 12 dieses Erlasses abgezogen.
+2
 
 Art. 13*
 
@@ -299,19 +351,19 @@ Kosten für Hilfe und Betreuung in anerkannten Tagesstrukturen werden vergütet:
 a) an Personen in einer Einrichtung für Menschen mit Behinderung:
 1. …
 2. angerechnet werden Kosten bis höchstens Fr. 40.– je Tag;
-1
-
-14
-
-SR 832.102.
-
-5
-
-351.53
-b) an Personen in einer zugelassenen Tages- und Nachtstruktur nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 201115:
+b) an Personen in einer zugelassenen Tages- und Nachtstruktur nach dem Gesetz über die Pflegefinanzierung vom 13. Februar 201117:
 1. angerechnet werden Kosten bis höchstens Fr. 150.– je Tag;
 2. Monatspauschalen können nicht vergütet werden.
-Keine Kosten werden vergütet bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965.16
+1
+
+17
+
+6
+
+sGS 331.2.
+
+351.53
+Keine Kosten werden vergütet bei Heimaufenthalt mit Berechnung der Ergänzungsleistungen nach Art. 10 Abs. 2 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 19. März 1965.18
 2
 
 Art. 14
@@ -341,7 +393,7 @@ Hilfsmittel und Hilfsgeräte
 
 Bezüger von Ergänzungsleistungen haben im Rahmen von Art. 14 Abs. 1 Bst. f
 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung vom 6. Oktober 200617 Anspruch auf die Vergütung:
+Invalidenversicherung vom 6. Oktober 200619 Anspruch auf die Vergütung:
 a) der Anschaffungskosten für orthopädische Änderungen und Zurichtungen an
 Konfektionsschuhen;
 b) der leihweisen Abgabe oder der Mietkosten von folgenden Hilfsmitteln oder
@@ -352,26 +404,24 @@ notwendig ist;
 3. Aufzugständer (Bettgalgen);
 4. automatische Zusätze zu Sanitäreinrichtungen, wenn eine Person ohne
 diesen Behelf allein nicht zur betreffenden Körperhygiene fähig ist;
-1
-
-15
-16
-17
-
-6
-
-sGS 331.2.
-SR 831.30.
-SR 831.30.
-
-351.53
 5. Nachtstühle.
 c)* der Anschaffungskosten für Hygienemasken, sofern im Kalenderjahr durchgehend oder teilweise infolge behördlicher Anordnungen eine Maskenpflicht
 besteht. Die Vergütung beträgt je betroffenes Kalenderjahr pauschal Fr. 30.–
 und wird auf besonderes Gesuch hin ausgerichtet.
+1
+
+18
+19
+
+SR 831.30.
+SR 831.30.
+
+7
+
+351.53
 Bezüger von Ergänzungsleistungen haben zudem Anspruch auf eine Vergütung
 in Höhe eines Drittels des Kostenbeitrags der AHV bei Hilfsmitteln:
-a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 18 aufgeführt sind
+a) die im Anhang zur eidgenössischen Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 20 aufgeführt sind
 und
 b) an welche die Alters- und Hinterlassenenversicherung einen Kostenbeitrag
 geleistet hat.
@@ -398,15 +448,15 @@ der Kauf getätigt wurde.
 Art. 17
 1
 
-Vollzugsbeginn
-
 Dieser Erlass wird ab 1. Januar 2008 angewendet.
 
-18
+20
+
+8
+
+Vollzugsbeginn
 
 SR 831.135.1.
-
-7
 
 351.53
 
@@ -416,11 +466,26 @@ Erlass
 Art. 3a
 Art. 3b
 Art. 6a
+Art. 6a
+Art. 6a, Abs. 1
 Art. 7
 Art. 7a
+Art. 7a
+Art. 9
+Art. 9, Abs. 1
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 9, Abs. 1, c)
+Art. 9, Abs. 2
+Art. 9a
+Art. 9b
 Art. 10
 Art. 11
+Art. 11, Abs. 1
+Art. 11, Abs. 2
 Art. 12
+Art. 12, Abs. 4
+Art. 12a
 Art. 13
 Art. 15
 Art. 15, Abs. 1, c)
@@ -430,11 +495,26 @@ Grunderlass
 eingefügt
 eingefügt
 eingefügt
+Artikeltitel geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 geändert
 geändert
 eingefügt
@@ -444,39 +524,90 @@ nGS-Fundstelle
 47–15
 2016-009
 47–15
-47–15
-47–15
-47–15
-47–15
-47–15
-48–38
-47–15
-2020-063
+2020-084
 
 Erlassdatum
 11.12.2007
 20.12.2011
 08.12.2015
 20.12.2011
-20.12.2011
-20.12.2011
-20.12.2011
-20.12.2011
-20.12.2011
-11.12.2012
-20.12.2011
-25.08.2020
+13.10.2020
 
 Vollzugsbeginn
 01.01.2008
 keine Angabe
 01.01.2016
 keine Angabe
+01.01.2021
+
+2020-084
+47–15
+47–15
+2020-084
+2020-084
+
+13.10.2020
+20.12.2011
+20.12.2011
+13.10.2020
+13.10.2020
+
+01.01.2021
 keine Angabe
 keine Angabe
+01.01.2021
+01.01.2021
+
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+47–15
+47–15
+2020-084
+2020-084
+47–15
+2020-084
+2020-084
+48–38
+47–15
+2020-063
+
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+20.12.2011
+20.12.2011
+13.10.2020
+13.10.2020
+20.12.2011
+13.10.2020
+13.10.2020
+11.12.2012
+20.12.2011
+25.08.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 keine Angabe
 keine Angabe
+01.01.2021
+01.01.2021
 keine Angabe
+01.01.2021
+01.01.2021
 01.01.2013
 keine Angabe
 01.09.2020
@@ -489,11 +620,6 @@ geändert
 eingefügt
 aufgehoben
 geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 nGS-Fundstelle
 43–14
@@ -503,11 +629,6 @@ nGS-Fundstelle
 47–15
 47–15
 47–15
-47–15
-47–15
-48–38
-2016-009
-2020-063
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -518,13 +639,6 @@ Erlassdatum
 20.12.2011
 20.12.2011
 20.12.2011
-20.12.2011
-20.12.2011
-11.12.2012
-08.12.2015
-25.08.2020
-
-8
 
 Vollzugsbeginn
 01.01.2008
@@ -534,11 +648,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2016
-01.09.2020
 
 Bestimmung
 Erlass
@@ -548,8 +657,124 @@ Art. 7
 Art. 7a
 Art. 10
 Art. 11
+
+9
+
+351.53
+Erlassdatum
+20.12.2011
+20.12.2011
+11.12.2012
+08.12.2015
+25.08.2020
+13.10.2020
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2016
+01.09.2020
+01.01.2021
+
+Bestimmung
 Art. 12
 Art. 15
 Art. 13
 Art. 3b
 Art. 15, Abs. 1, c)
+Art. 6a
+
+13.10.2020
+13.10.2020
+13.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 6a, Abs. 1
+Art. 7a
+Art. 9
+
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+13.10.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 9, Abs. 1
+Art. 9, Abs. 1, a)
+Art. 9, Abs. 1, b)
+Art. 9, Abs. 1, c)
+Art. 9, Abs. 2
+Art. 9a
+Art. 9b
+Art. 11, Abs. 1
+Art. 11, Abs. 2
+Art. 12, Abs. 4
+Art. 12a
+
+10
+
+Änderungstyp
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+aufgehoben
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+47–15
+47–15
+48–38
+2016-009
+2020-063
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
+2020-084
