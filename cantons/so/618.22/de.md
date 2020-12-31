@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.22"
 title: "Entschädigungen und Erwerbsersatz bei Feuerwehrkursen"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.22/versions/3520/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.22/versions/5033/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15109"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Entschädigungen und Erwerbsersatz bei Feuerwehrkursen
 
-Vom 20.03.1987 (Stand 01.01.2006)
+Vom 20.03.1987 (Stand 01.01.2021)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 
@@ -28,12 +28,17 @@ beschliesst:
 <sup>1</sup> Die Solothurnische Gebäudeversicherung bezahlt folgende Kursentschädigungen und Kosten:
 
 - a) Instruktorenausbildungskurse: Alle Kosten. Erwerbsausfallentschädigungen nach den Ansätzen der eidgenössischen Erwerbsersatzordnung.
-- b) Einsatz von Instruktoren: Vergütungen gemäss besonderem Beschluss der Verwaltungskommission.
+- b)\* Einsatz von Instruktoren und Ausbildungsoffizieren: Vergütungen gemäss besonderem Beschluss der Verwaltungskommission.
 - c) Mannschafts- und Kaderausbildungskurse (die Ansätze gelten pro AdF/Tag und gelten für Kurse an Werktagen wie Samstagen):
   -  Ausbildungs- und Reiseentschädigung für Mannschaftskurse: 50 Franken
   -  Ausbildungs- und Reiseentschädigung für Kurse der Kaderstufe 1 (Unteroffiziere): 70 Franken
   -  Ausbildungs- und Reiseentschädigung für Kurse der Kaderstufe 2 (Offiziere): 90 Franken
   -  Nebenauslagen der Kursteilnehmer, wie Verpflegungs- und Unterbringungspesen.
+
+<sup>2</sup> Nicht unter die unter c) aufgeführten Kursentschädigungen fallen:\*
+
+- 1. Sämtliche Kurse für die Erfüllung von Sonderaufgaben
+- 2. Sämtliche Weiterbildungskurse.
 
 ###### § 2\* Auszahlung
 
@@ -41,7 +46,7 @@ beschliesst:
 
 ###### § 3 Lohnfortzahlungspflicht
 
-<sup>1</sup> Die Arbeitgeber und Betriebe mit Betriebsfeuerwehren nach Typ C bezahlen den Arbeitnehmern den Lohn gemäss Artikel 324a Absatz 1 OR[^2] für die wegen Kursbesuch versäumte Arbeitszeit.
+<sup>1</sup> Die Arbeitgeber und Betriebe mit Betriebsfeuerwehren bezahlen den Arbeitnehmern den Lohn gemäss Artikel 324a Absatz 1 OR[^2] für die wegen Kursbesuch versäumte Arbeitszeit.\*
 
 <sup>2</sup> Über Streitigkeiten entscheidet das zuständige Arbeitsgericht.
 
@@ -49,13 +54,13 @@ beschliesst:
 
 ###### § 4 Zahlungspflicht
 
-<sup>1</sup> Die Einwohnergemeinden bezahlen dem Arbeitgeber Zahlungspflicht oder dem Kursteilnehmer aus der Ortsfeuerwehr und der unselbständigen Betriebsfeuerwehr Typ B pro Arbeitstag 80% des Erwerbs, im Minimum 40 Franken, im Maximum den Höchstansatz der eidgenössischen Erwerbsersatzordnung.[^3]
+<sup>1</sup> Die Einwohnergemeinden (inkl. Zweckverbände etc.) bezahlen dem Arbeitgeber der Kursteilnehmer pro Arbeitstag 80% des Erwerbs , im Minimum 40 Franken, im Maximum den Höchstansatz der eidgenössischen Erwerbsersatzordnung.[^3]\*
 
 ###### § 5 Anspruchsberechtigung
 
 <sup>1</sup> Anspruchsberechtigt ist
 
-- a) Der Arbeitgeber des Kursteilnehmers, der für die Dauer des Kurses den Lohn bezahlt hat, mit Ausnahme der Betriebe mit selbständigen Betriebsfeuerwehren nach Typ C.
+- a)\* Der Arbeitgeber des Kursteilnehmers, der für die Dauer des Kurses den Lohn bezahlt hat, mit Ausnahme der Betriebe mit Betriebsfeuerwehren.
 - b) In den übrigen Fällen der Kursteilnehmer. Arbeitslose, die Arbeitslosenentschädigung beziehen, sind nicht anspruchsberechtigt.
 
 ###### § 6 Berechnung
@@ -70,11 +75,11 @@ beschliesst:
 
 ###### § 7 Kursbesuche an Samstagen
 
-<sup>1</sup> Für Kursbesuche an einem Samstag wird keine Entschädigung ausgerichtet.
+<sup>1</sup> Für Kursbesuche an Samstagen besteht grundsätzlich kein Anspruch auf Erwerbsausfallentschädigung, ausser wenn der Kursteilnehmer den Anspruch infolge eines regulären Arbeitstages (Verkauf, Coiffeur etc.) geltend macht.\*
 
 ###### § 8 Rechtsweg
 
-<sup>1</sup> Bei Streitigkeiten betreffend die Erwerbsausfallentschädigung entscheidet der Gemeinderat. Kann keine Einigung erzielt werden, entscheidet das Verwaltungsgericht als einzige Instanz im verwaltungsrechtlichen Klageverfahren gemäss § 48 des Gerichtsorganisationsgesetzes.[^4]
+<sup>1</sup> Bei Streitigkeiten betreffend die Erwerbsausfallentschädigung entscheidet das zuständige Organ des Feuerwehrträgers. Kann keine Einigung erzielt werden, entscheidet das Verwaltungsgericht im verwaltungsrechtlichen Klageverfahren gemäss § 48 des Gerichtsorganisationsgesetzes.[^4]\*
 
 ###### § 9 Inkrafttreten
 
@@ -89,6 +94,13 @@ GS 91, 901
 | 20.03.1987 | 01.01.1987 | Erlass | Erstfassung | GS 91, 901 |
 | 28.10.2005 | 01.01.2006 | § 1 | totalrevidiert | - |
 | 28.10.2005 | 01.01.2006 | § 2 | totalrevidiert | - |
+| 17.12.2020 | 01.01.2021 | § 1 Abs. 1, b) | geändert | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 1 Abs. 2 | eingefügt | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 3 Abs. 1 | geändert | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 4 Abs. 1 | geändert | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 5 Abs. 1, a) | geändert | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 7 Abs. 1 | geändert | GS 2020, 90 |
+| 17.12.2020 | 01.01.2021 | § 8 Abs. 1 | geändert | GS 2020, 90 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -96,9 +108,16 @@ GS 91, 901
 |---|---|---|---|---|
 | Erlass | 20.03.1987 | 01.01.1987 | Erstfassung | GS 91, 901 |
 | § 1 | 28.10.2005 | 01.01.2006 | totalrevidiert | - |
+| § 1 Abs. 1, b) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
+| § 1 Abs. 2 | 17.12.2020 | 01.01.2021 | eingefügt | GS 2020, 90 |
 | § 2 | 28.10.2005 | 01.01.2006 | totalrevidiert | - |
+| § 3 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
+| § 4 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
+| § 5 Abs. 1, a) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
+| § 7 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
+| § 8 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 90 |
 
 [^1]: BGS 618.112.
 [^2]: SR 220.
-[^3]: Ab 1. Januar 1995: 205 Franken.
+[^3]: Ab 1. Oktober 2012: 245 Franken.
 [^4]: BGS 125.12.
