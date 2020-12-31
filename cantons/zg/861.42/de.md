@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.42"
 title: "Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich"
 lang: "de"
-version: "2009-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/837/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/2177/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend Sozialhilfe für Personen aus dem Asylbereich
 
-Vom 27. Januar 2009 (Stand 1. Juli 2009)
+Vom 27. Januar 2009 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,6 +66,8 @@ beschliesst:
 
 <sup>1</sup> Das kantonale Sozialamt sorgt für die Erstaufnahme in einer Durchgangsstation und für eine angemessene Betreuung.
 
+<sup>1a</sup> Die Nutzung von strategischen Unterbringungsreserven in einer Durchgangsstation bedarf der Zustimmung durch die Vorsteherin oder den Vorsteher der Direktion des Innern. Diese ist grundsätzlich vorgängig zu erteilen. Sie gilt bis auf Widerruf oder bis der Schwellenwert in drei aufeinanderfolgenden Monaten durchgehend unterschritten wurde. Vorbehalten bleiben die Bestimmungen des Gesetzes betreffend den Schutz der Bevölkerung vom 26. September 2019[^5]. \*
+
 <sup>2</sup> Die Aufenthaltsdauer in der Durchgangsstation beträgt in der Regel zwischen sieben und zwölf Monaten.
 
 <sup>3</sup> In der Durchgangsstation werden die untergebrachten Personen mit den schweizerischen Lebensverhältnissen vertraut gemacht und auf eine selbstständige Lebensführung vorbereitet.
@@ -116,7 +118,7 @@ beschliesst:
 
 # 4. Schlussbestimmungen
 
-###### § 13 Änderung bisherigen Rechts[^5]
+###### § 13 Änderung bisherigen Rechts[^6]
 
 ###### § 14 Aufhebung bisherigen Rechts
 
@@ -128,7 +130,7 @@ beschliesst:
 
 ###### § 15 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt zusammen mit der Änderung des Sozialhilfegesetzes in Kraft.[^6]
+<sup>1</sup> Diese Verordnung tritt zusammen mit der Änderung des Sozialhilfegesetzes in Kraft.[^7]
 
 GS 30, 99
 
@@ -137,16 +139,19 @@ GS 30, 99
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.01.2009 | 01.07.2009 | Erlass | Erstfassung | GS 30, 99 |
+| 01.12.2020 | 01.01.2021 | § 7 Abs. 1a | eingefügt | GS 2020/084 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.2009 | 01.07.2009 | Erstfassung | GS 30, 99 |
+| § 7 Abs. 1a | 01.12.2020 | 01.01.2021 | eingefügt | GS 2020/084 |
 
 [^1]: BGS 861.4
 [^2]: BGS 861.4; 861.41
 [^3]: BGS 861.4
 [^4]: BGS 861.61
-[^5]: Die Änderung der SHV ist dort publiziert.
-[^6]: Inkrafttreten am 1. Juli 2009
+[^5]: BGS 541.1
+[^6]: Die Änderung der SHV ist dort publiziert.
+[^7]: Inkrafttreten am 1. Juli 2009
