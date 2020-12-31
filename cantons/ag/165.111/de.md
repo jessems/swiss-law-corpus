@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.111"
 title: "Personal- und Lohnverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2781/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/165.111/versions/2929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1191"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personal- und Lohnverordnung
 
 (PLV)
 
-Vom 25.09.2000 (Stand 01.01.2020)
+Vom 25.09.2000 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -309,7 +309,7 @@ beschliesst:
 
 - a) \* Eigene Heirat oder Eintragung der eigenen Partnerschaft
 - b) \* Heirat oder Eintragung der Partnerschaft in der eigenen Familie
-- c) \* Geburt eigener Kinder, für den Vater
+- c) \* …
 - d) \* Beim Tod der Ehe- oder Lebenspartnerin oder des Ehe- oder Lebenspartners sowie der eingetragenen Partnerin oder des eingetragenen Partners, von Kindern, von Eltern, von Schwiegereltern und Geschwistern
 - e) beim Tod von weiteren Familienangehörigen sowie Verwandten und nahen Bekannten
 - f) in allen andern Fällen
@@ -343,6 +343,12 @@ beschliesst:
 <sup>1</sup> Mindestens 14 Wochen des bezahlten Schwangerschafts- und Mutterschaftsurlaubes sind ab der Niederkunft zu beziehen.
 
 <sup>2</sup> Schiebt die Mitarbeiterin den Anspruch auf die Mutterschaftsentschädigung gemäss Art. 16c Abs. 2 EOG[^8] zufolge längeren Spitalaufenthaltes des Neugeborenen auf, wird der bezahlte Urlaub unterbrochen. Für die betreffende Zeit sind Überstunden zu kompensieren, Ferien zu beziehen, positive Gleitzeitsaldi abzubauen, oder es ist unbezahlter Urlaub zu beziehen.
+
+###### § 34b \* Vaterschaftsurlaub
+
+<sup>1</sup> Der zweiwöchige Vaterschaftsurlaub ist innerhalb von 6 Monaten ab der Geburt des Kindes zu beziehen.
+
+<sup>2</sup> Während dieses Urlaubs wird der bisherige Lohn bezahlt.
 
 # 7. Lohn[^9]
 
@@ -638,6 +644,8 @@ Pfirter
 | 16.10.2019 | 01.01.2020 | § 46 | Titel geändert | 2019/7-09 |
 | 16.10.2019 | 01.01.2020 | § 46 Abs. 1 | geändert | 2019/7-09 |
 | 16.10.2019 | 01.01.2020 | § 47 Abs. 1 | geändert | 2019/7-09 |
+| 11.11.2020 | 01.01.2021 | § 33 Abs. 1, lit. c) | aufgehoben | 2020/15-19 |
+| 11.11.2020 | 01.01.2021 | § 34b | eingefügt | 2020/15-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -685,6 +693,7 @@ Pfirter
 | § 33 Abs. 1, lit. a) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33 Abs. 1, lit. b) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33 Abs. 1, lit. c) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
+| § 33 Abs. 1, lit. c) | 11.11.2020 | 01.01.2021 | aufgehoben | 2020/15-19 |
 | § 33 Abs. 1, lit. d) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33 Abs. 1, lit. g) | 16.08.2006 | 01.01.2007 | geändert | 2006 S. 166 |
 | § 33 Abs. 1, lit. k) | 24.10.2012 | 01.01.2013 | eingefügt | 2012/7-24 |
@@ -695,6 +704,7 @@ Pfirter
 | § 34 Abs. 3 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 34 Abs. 3 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 34a | 16.08.2006 | 01.01.2007 | eingefügt | 2006 S. 166 |
+| § 34b | 11.11.2020 | 01.01.2021 | eingefügt | 2020/15-19 |
 | § 35 Abs. 2 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
 | § 35 Abs. 2 | 16.10.2019 | 01.01.2020 | geändert | 2019/7-09 |
 | § 39 Abs. 2 | 04.11.2015 | 01.07.2016 | aufgehoben | 2016/2-08 |
