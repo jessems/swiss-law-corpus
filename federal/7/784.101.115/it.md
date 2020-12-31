@@ -4,362 +4,196 @@ sr: "784.101.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/65_65_65"
 title: "Regolamento interno del 6 novembre 1997 della ComComi"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20100101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/65_65_65/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1998-65_65_65-20210101-it-xml-9.xml"
+format: "akn"
 ---
 
-Regolamento interno
-della Commissione federale delle comunicazioni
-
 784.101.115
 
-del 6 novembre 1997 (Stato 1° gennaio 2010)
+Regolamento interno<br>della ComCom[^1]
+
+del 6 novembre 1997 (Stato 1° gennaio 2021)
+
 Approvato dal Consiglio federale il 15 dicembre 1997
 
-La Commissione delle comunicazioni,
-visti gli articoli 56 capoverso 3 e 62 capoverso 1 della legge del 30 aprile 19971 sulle
-telecomunicazioni (LTC),
+La Commissione federale delle comunicazioni (ComCom),
+
+visti gli articoli 56 capoverso 3 e 62 capoverso 1 della legge del 30 aprile 1997<sup>[^2]</sup> sulle telecomunicazioni (LTC),[^3]
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-Il presente regolamento disciplina l’organizzazione e l’esecuzione dei compiti della
-Commissione federale delle comunicazioni (Commissione), nonché i rapporti tra
-quest’ultima e l’Ufficio federale delle comunicazioni (UFCOM2) per quanto concerne l’esecuzione dei suoi compiti.
-Art. 2
+Il presente regolamento disciplina l’organizzazione e l’esecuzione dei compiti della ComCom, nonché i rapporti tra quest’ultima e l’Ufficio federale delle comunicazioni (UFCOM[^4]) per quanto concerne l’esecuzione dei suoi compiti.
 
-Commissione
+###### Art. 2 ComCom
 
-1 La Commissione è composta dai membri nominati dal Consiglio federale. Ha sede
+<sup>1</sup> La ComCom è composta dai membri nominati dal Consiglio federale. Ha sede a Berna.[^5]
 
-a Berna.3
-2 La Commissione può costituire comitati per l’esame di determinati fascicoli.
+<sup>2</sup> La ComCom può costituire comitati per l’esame di determinati fascicoli.
 
-Art. 3
-
-Segreteria
+###### Art. 3 Segreteria
 
 La segreteria si compone:
-a.
 
-di un capo;
+- a. di un capo;
+- b. di impiegati.
 
-b.
+# Sezione 2: Competenze
 
-di impiegati.
+###### Art. 4[^6] ComCom
 
-RU 1998 65
-1
-RS 784.10
-2
-Nuova espr. giusta il n. I dell’O della Commissione del 24 set. 2009, approvata dal
-CF il 4 nov. 2009 ed in vigore dal 1° gen. 2010 (RU 2009 5835). Di detta modifica é
-stato tenuto conto in tutto il presente testo.
-3
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
+La ComCom è competente in particolare per:[^7]
 
-1
+- a.[^8] rilasciare le concessioni per il servizio universale (art. 14 cpv. 1 LTC) e le concessioni per l’utilizzazione dello spettro delle radiofrequenze destinato alla fornitura di servizi di telecomunicazione (art. 22*a* cpv. 1 LTC);
+- b. pronunciare una decisione in materia di accesso e disporre i necessari provvedimenti cautelari (art. 11*a* cpv. 1 LTC);
+- c.[^9] decidere in merito a controversie tra fornitori di servizi di telecomunicazione riguardanti l’accesso al punto d’entrata nell’edificio o le condizioni di coutenza di impianti domestici (art. 35*b* cpv. 5 LTC);
+- d.[^10] …
+- e. definire il genere e la forma delle informazioni contabili e finanziarie che i fornitori di servizi di telecomunicazione che detengono una posizione dominate sul mercato devono presentare nell’ambito di una procedura in materia di accesso (art. 11*a* cpv. 4 LTC);
+- f.[^11] …
+- g. prendere provvedimenti di vigilanza e sanzioni amministrative (art. 58 cpv. 4 e art. 60 cpv. 2 LTC);
+- h.[^12] vietare ai fornitori di servizi di telecomunicazione organizzati secondo una legislazione estera di utilizzare le radiofrequenze la cui utilizzazione è sottoposta a concessione o gli elementi di indirizzo gestiti a livello nazionale se non è concessa la reciprocità (art. 5 LTC);
+- i.[^13] assumere a livello internazionale i compiti che rientrano nel suo settore di competenza e rappresentare la Svizzera in seno alle organizzazioni internazionali interessate (art. 64 cpv. 3 LTC).
 
-784.101.115
+###### Art. 5 Esperti
 
-Telecomunicazioni
+La ComCom può fare appello a esperti per ogni procedura.
 
-Sezione 2: Competenze
-Art. 44
+###### Art. 6 Concetto e politica d’informazione
 
-Commissione
+<sup>1</sup> La ComCom elabora un concetto di informazione interna.
 
-La Commissione è competente in particolare per:
-a.
+<sup>2</sup> Essa fissa i principi della sua politica di informazione.
 
-rilasciare le concessioni per il servizio universale e le concessioni di radiocomunicazione (art. 14 cpv. 1 e 24a cpv. 1 LTC);
+###### Art. 7 Segreteria
 
-b.
+<sup>1</sup> La segreteria è l’organo di contatto della ComCom e ne cura gli affari dal punto di vista tecnico e amministrativo. Essa coordina i lavori tra la ComCom e l’UFCOM.
 
-pronunciare una decisione in materia di accesso e disporre i necessari provvedimenti cautelari (art. 11a cpv. 1 LTC);
+<sup>2</sup> La ComCom nomina il personale della segreteria. Il rapporto di servizio si basa sulla legislazione federale in materia di personale.
 
-c.
+###### Art. 8 UFCOM
 
-disciplinare la portabilità dei numeri e la libera scelta del fornitore di collegamenti nazionali e internazionali (art. 28 cpv. 4 LTC);
+<sup>1</sup>
 
-d.
+L’UFCOM prepara gli affari della ComCom, le presenta proposte e ne esegue le decisioni. Svolge questi compiti in modo autonomo, fatte salve le competenze della ComCom e il potere di quest’ultima di emanare istruzioni. In particolare esso:[^14]
 
-approvare i piani nazionali di numerazione (art. 28 cpv. 3 LTC);
+- a.[^15] rilascia le concessioni di radiocomunicazione per l’utilizzazione dello spettro delle radiofrequenze non destinato alla fornitura di servizi di telecomunicazione (art. 22 cpv. 2 lett. a LTC) e le concessioni di radiocomunicazione per la fornitura di servizi di telecomunicazione su delega della ComCom (art. 22*a* cpv. 3 LTC);
+- b.[^16] prepara le procedure relative alle concessioni rilasciate dalla ComCom, segnatamente le procedure di pubblica gara;
+- c.[^17] prepara le decisioni relative alle domande d’accesso (art. 11*a* cpv. 1 LTC) e alle controversie riguardanti l’accesso al punto d’entrata nell’edificio o le condizioni di coutenza di impianti domestici (art. 35*b* cpv. 5 LTC);
+- d. propone l’emanazione di misure cautelari;
+- e.[^18] …
+- f.[^19] consulta la Commissione della concorrenza per questioni concernenti la posizione dominante sul mercato (art. 11*a* cpv. 2 LTC);
+- g.[^20] svolge le procedure di vigilanza di competenza della ComCom (art. 58 cpv. 4 e 60 cpv. 2 LTC) ed esegue le misure decise da quest’ultima;
+- h. sottopone altri progetti di decisione alla ComCom con proposta motivata;
+- i.[^21] pubblica informazioni sui concessionari del servizio universale e di radiocomunicazione (art. 19*b* e 24*f* LTC).
 
-e.
+<sup>2</sup> Può discutere di questioni importanti con la ComCom o con la Presidenza prima della presentazione della proposta o indipendentemente da quest’ultima.
 
-definire il genere e la forma delle informazioni contabili e finanziarie che i
-fornitori di servizi di telecomunicazione che detengono una posizione dominate sul mercato devono presentare nell’ambito di una procedura in materia
-di accesso (art. 11a cpv. 4 LTC);
+###### Art. 9 Rapporto
 
-f.
+<sup>1</sup> Su proposta del presidente, la ComCom approva il proprio rapporto annuale a destinazione del Consiglio federale. Il rapporto riguarda in particolare le questioni più importanti trattate nel corso dell’anno, la politica e gli obiettivi della ComCom. Quest’ultima decide sulla forma e sulla portata della pubblicazione.
 
-obbligare un fornitore di servizi di telecomunicazione a fornire linee affittate
-conformi alle norme internazionali e a prezzi stabiliti in funzione dei costi
-(art. 21b LTC);
+<sup>2</sup> Su richiesta della ComCom, l’UFCOM redige relazioni dettagliate sulle attività o relazioni su determinati avvenimenti importanti.
 
-g.
+###### Art. 10 Preventivo
 
-prendere provvedimenti di vigilanza e sanzioni amministrative (art. 58 cpv. 4
-e art. 60 cpv. 2 LTC);
+Su proposta della segreteria, la ComCom stabilisce il proprio preventivo.
 
-h.
+# Sezione 3: Sedute e procedure
 
-vietare a imprese organizzate secondo il diritto di un altro Paese la fornitura
-di servizi di telecomunicazione in Svizzera se non è concessa la reciprocità
-(art. 5 LTC).
+###### Art. 11 Convocazione
 
-Art. 5
+<sup>1</sup> Il presidente convoca la ComCom a seconda delle esigenze.
 
-Esperti
+<sup>2</sup> Egli ha l’obbligo di convocare la ComCom se un membro ne fa richiesta motivata.
 
-La Commissione può fare appello a esperti per ogni procedura.
-Art. 6
+<sup>3</sup> Le deliberazioni non sono pubbliche.
 
-Concetto e politica d’informazione
+###### Art. 12 Decisioni
 
-1 La Commissione elabora un concetto di informazione interna.
-2 Essa fissa i principi della sua politica di informazione.
+<sup>1</sup> La ComCom può prendere una decisione quando sono presenti almeno due terzi dei suoi membri.
 
-Art. 7
+<sup>2</sup> Essa prende le sue decisioni a maggioranza semplice dei membri presenti; a parità di voti, quello del presidente decide.
 
-Segreteria
+<sup>3</sup> A meno che un membro non richieda una riunione, essa può prendere decisioni mediante circolazione degli atti.[^22]
 
-1 La segreteria è l’organo di contatto della Commissione e ne cura gli affari dal
+<sup>4</sup> In singoli casi, la ComCom può incaricare uno dei suoi membri di sbrigare direttamente un affare urgente o un affare di minore importanza.
 
-punto di vista tecnico e amministrativo. Essa coordina i lavori tra la Commissione e
-l’UFCOM.
-2 La Commissione nomina il personale della segreteria. Il rapporto di servizio si basa
+###### Art. 13[^23] Decisioni incidentali
 
-sulla legislazione federale in materia di personale.
-4
+<sup>1</sup> La ComCom emana le decisioni incidentali relative alla ricusazione di un proprio membro senza il suo concorso (art. 10 cpv. 2 della LF del 20 dic. 1968[^24] sulla procedura amministrativa).
 
-2
+<sup>2</sup> Le decisioni incidentali relative alla competenza e a singole questioni di diritto o di fatto, in particolare le decisioni relative alla posizione dominante sono prese dalla ComCom conformemente all’articolo 12.
 
-Nuovo testo giusta il n. I dell’O della Commissione del 24 set. 2009, approvata dal CF
-il 4 nov. 2009 ed in vigore dal 1° gen. 2010 (RU 2009 5835).
+<sup>3</sup> Le decisioni incidentali relative a misure preventive sono prese dal presidente della ComCom, unitamente ad un altro membro. I restanti membri della ComCom sono informati immediatamente delle decisioni prese.
 
-Commissione federale delle comunicazioni. R. interno
+<sup>4</sup> Tutte le restanti decisioni incidentali, in particolare quelle relative allo scambio di scritti, alla sospensione della procedura, all’assunzione di prove, all’esame degli atti o al gratuito patrocinio sono emanate dall’UFCOM. È fatto salvo il potere della ComCom di emanare istruzioni.
 
-Art. 8
+###### Art. 14 Partecipazione dell’UFCOM
 
-784.101.115
+Il direttore dell’UFCOM partecipa di regola alle sedute della ComCom con voto consultivo e fa appello ai collaboratori responsabili.
 
-UFCOM
+###### Art. 15 Preparazione
 
-1 L’UFCOM prepara gli affari della Commissione, le presenta proposte e ne esegue
+<sup>1</sup> La segreteria fornisce ai membri della ComCom e all’UFCOM un ordine del giorno scritto per ogni seduta. In casi urgenti, la ComCom può decidere anche in merito ad affari che non figurano all’ordine del giorno.
 
-le decisioni. Svolge questi compiti in modo autonomo, fatte salve competenze della
-Commissione e il potere di quest’ultima di emanare istruzioni. In particolare esso:
-a.5 rilascia le concessioni di radiocomunicazione su delega della Commissione
-(art. 24a cpv. 2 LTC);
-b.6 prepara le procedure relative alle concessioni rilasciate dalla Commissione,
-segnatamente le procedure di pubblica gara;
-c.7 prepara le decisioni relative alle domande d’accesso (art. 11a cpv. 1 LTC);
-d.
+<sup>2</sup> L’UFCOM o la segreteria redigono un rapporto per ogni affare previsto all’ordine del giorno.
 
-propone l’emanazione di misure cautelari;
+###### Art. 16 Verbale
 
-e.
+<sup>1</sup> La segreteria stende un verbale delle deliberazioni della ComCom. Dopo l’approvazione, il verbale è firmato dal presidente o dalla persona incaricata.
 
-…8
+<sup>2</sup> Il verbale deve contenere almeno i nomi dei membri presenti, le proposte presentate, le decisioni prese e un riassunto dei motivi.
 
-f.9
+###### Art. 17 Ricusazione dei membri della ComCom
 
-consulta la Commissione della concorrenza per questioni concernenti la
-posizione dominante sul mercato (art. 11a cpv. 2 LTC);
+<sup>1</sup> …[^25]
 
-g.10 svolge le procedure di vigilanza di competenza della Commissione (art. 58
-cpv. 4 e 60 cpv. 2 LTC) ed esegue le misure decise da quest’ultima;
-h.
+<sup>2</sup> Non vi è interesse personale o altro motivo di prevenzione se un membro appartiene ad un’associazione superiore.
 
-sottopone altri progetti di decisione alla Commissione con proposta motivata;
+<sup>3</sup> …[^26]
 
-i.11 pubblica informazioni sui concessionari del servizio universale e di radiocomunicazione (art. 19b e 24f LTC).
-2 Può discutere di questioni importanti con la Commissione o con la Presidenza
+###### Art. 18[^27]
 
-prima della presentazione della proposta o indipendentemente da quest’ultima.
-Art. 9
+###### Art. 19[^28] Indennità dei membri della ComCom
 
-Rapporto
+L’indennità dei membri della ComCom è disciplinata dagli articoli 8*l*–8*t* dell’ordinanza del 25 novembre 1998[^29] sull’organizzazione del Governo e dell’Amministrazione.
 
-1 Su proposta del presidente, la Commissione approva il proprio rapporto annuale a
+# Sezione 4: Entrata in vigore
 
-destinazione del Consiglio federale. Il rapporto riguarda in particolare le questioni
-più importanti trattate nel corso dell’anno, la politica e gli obiettivi della Commissione. Quest’ultima decide sulla forma e sulla portata della pubblicazione.
-2 Su richiesta della Commissione, l’UFCOM redige relazioni dettagliate sulle attività
+###### Art. 20
 
-o relazioni su determinati avvenimenti importanti.
-5
-6
-7
-8
-9
-10
-11
-
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
-Nuovo testo giusta il n. I dell’O della Commissione del 24 set. 2009, approvata dal CF
-il 4 nov. 2009 ed in vigore dal 1° gen. 2010 (RU 2009 5835).
-Abrogata dal n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF il
-9 mar. 2007 e con effetto dal 1° apr. 2007 (RU 2007 993).
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
-Nuovo testo giusta il n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF
-il 9 mar. 2007 ed in vigore dal 1° apr. 2007 (RU 2007 993).
-
-3
-
-784.101.115
-Art. 10
-
-Telecomunicazioni
-
-Preventivo
-
-Su proposta della segreteria, la Commissione stabilisce il proprio preventivo.
-
-Sezione 3: Sedute e procedure
-Art. 11
-
-Convocazione
-
-1 Il presidente convoca la Commissione a seconda delle esigenze.
-2 Egli ha l’obbligo di convocare la Commissione se un membro ne fa richiesta moti-
-
-vata.
-3 Le deliberazioni non sono pubbliche.
-
-Art. 12
-
-Decisioni
-
-1 La Commissione può prendere una decisione quando sono presenti almeno due
-
-terzi dei suoi membri.
-2 Essa prende le sue decisioni a maggioranza semplice dei membri presenti; a parità
-
-di voti, quello del presidente decide.
-3 A meno che un membro non richieda una riunione, essa può prendere decisioni
-
-mediante circolazione degli atti.12
-4 In singoli casi, la Commissione può incaricare uno dei suoi membri di sbrigare
-
-direttamente un affare urgente o un affare di minore importanza.
-Art. 1313
-
-Decisioni incidentali
-
-1 La Commissione emana le decisioni incidentali relative alla ricusazione di un
-
-proprio membro senza il suo concorso (art. 10 cpv. 2 della LF del 20 dic. 196814
-sulla procedura amministrativa).
-2 Le decisioni incidentali relative alla competenza e a singole questioni di diritto o di
-
-fatto, in particolare le decisioni relative alla posizione dominante sono prese dalla
-Commissione conformemente all’articolo 12.
-3 Le decisioni incidentali relative a misure preventive sono prese dal presidente della
-
-Commissione, unitamente ad un altro membro. I restanti membri della Commissione
-sono informati immediatamente delle decisioni prese.
-4 Tutte le restanti decisioni incidentali, in particolare quelle relative allo scambio di
-
-scritti, alla sospensione della procedura, all’assunzione di prove, all’esame degli atti
-o al gratuito patrocinio sono emanate dall’UFCOM. È fatto salvo il potere della
-Commissione di emanare istruzioni.
-12
-13
-14
-
-4
-
-Nuovo testo giusta il n. I dell’O della Commissione del 9 nov. 1998, approvata dal CF
-il 14 dic. 1998 e in vigore dal 1° febbraio 1999 (RU 1999 599).
-Nuovo testo giusta il n. I dell’O della Commissione del 24 set. 2009, approvata dal CF
-il 4 nov. 2009 ed in vigore dal 1° gen. 2010 (RU 2009 5835).
-RS 172.021
-
-Commissione federale delle comunicazioni. R. interno
-
-Art. 14
-
-784.101.115
-
-Partecipazione dell’UFCOM
-
-Il direttore dell’UFCOM partecipa di regola alle sedute della Commissione con voto
-consultivo e fa appello ai collaboratori responsabili.
-Art. 15
-
-Preparazione
-
-1 La segreteria fornisce ai membri della Commissione e all’UFCOM un ordine del
-
-giorno scritto per ogni seduta. In casi urgenti, la Commissione può decidere anche in
-merito ad affari che non figurano all’ordine del giorno.
-2 L’UFCOM o la segreteria redigono un rapporto per ogni affare previsto all’ordine
-
-del giorno.
-Art. 16
-
-Verbale
-
-1 La
-
-segreteria stende un verbale delle deliberazioni della Commissione. Dopo
-l’approvazione, il verbale è firmato dal presidente o dalla persona incaricata.
-
-2 Il verbale deve contenere almeno i nomi dei membri presenti, le proposte presen-
-
-tate, le decisioni prese e un riassunto dei motivi.
-Art. 17
-
-Ricusazione dei membri della Commissione
-
-1 …15
-2 Non vi è interesse personale o altro motivo di prevenzione se un membro appar-
-
-tiene ad un’associazione superiore.
-3 …16
-
-Art. 1817
-Art. 19
-
-Indennità
-
-L’ordinanza del 3 giugno 199618 sulle commissioni disciplina l’indennità giornaliera
-dei membri della Commissione.
-
-Sezione 4: Entrata in vigore
-Art. 20
 Il presente regolamento entra in vigore il 15 dicembre 1997.
-15
-16
-17
-18
 
-Abrogato dal n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF il
-9 mar. 2007 e con effetto dal 1° apr. 2007 (RU 2007 993).
-Abrogato dal n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF il
-9 mar. 2007 e con effetto dal 1° apr. 2007 (RU 2007 993).
-Abrogato dal n. I dell’O della Commissione del 12 dic. 2006, approvata dal CF il
-9 mar. 2007 e con effetto dal 1° apr. 2007 (RU 2007 993).
-RS 172.31
-
-5
-
-784.101.115
-
-6
-
-Telecomunicazioni
+[^1]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^2]: RS 784.10
+[^3]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^4]: Nuova espr. giusta il n. I dell’O della ComCom del 24 set. 2009, approvata dal CF il 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5835). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta il n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 993).
+[^6]: Nuovo testo giusta il n. I dell’O della ComCom del 24 set. 2009, approvata dal CF il 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5835).
+[^7]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^8]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^9]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^10]: Abrogata dal n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6209).
+[^11]: Abrogata dal n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6209).
+[^12]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^13]: Introdotta dal n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^14]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^15]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^16]: Nuovo testo giusta il n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 993).
+[^17]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^18]: Abrogata dal n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 993).
+[^19]: Nuovo testo giusta il n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 993).
+[^20]: Nuovo testo giusta il n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 993).
+[^21]: Nuovo testo giusta il n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, in vigore dal 1° apr. 2007 (RU 2007 993).
+[^22]: Nuovo testo giusta il n. I dell’O della ComCom del 9 nov. 1998, approvata dal CF il 14 dic. 1998, in vigore dal 1° febbraio 1999 (RU 1999 599).
+[^23]: Nuovo testo giusta il n. I dell’O della ComCom del 24 set. 2009, approvata dal CF il 4 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 5835).
+[^24]: RS 172.021
+[^25]: Abrogato dal n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 993).
+[^26]: Abrogato dal n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 993).
+[^27]: Abrogato dal n. I dell’O della ComCom del 12 dic. 2006, approvata dal CF il 9 mar. 2007, con effetto dal 1° apr. 2007 (RU 2007 993).
+[^28]: Nuovo testo giusta il n. I dell’O della ComCom del 23 ott. 2020, approvata dal CF il 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6209).
+[^29]: RS 172.010.1
