@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189006/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193129/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -29,8 +29,8 @@ C. Die Bezirksschätzungskommission
 
 D. Das Betreibungsamt
 § 25. Die Betreibungsbeamten führen die Protokolle für die
-Viehverpfändung (Art. 885 ZGB20) und für den Eigentumsvorbehalt
-(Art. 715 ZGB20).
+Viehverpfändung (Art. 885 ZGB21) und für den Eigentumsvorbehalt
+(Art. 715 ZGB21).
 
 E. Verwaltungsbehörden
 I. Zivilstandsamt
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 1
 
@@ -48,7 +48,7 @@ zukommen. Die Verordnung regelt das Nähere.
 EG ZGB
 
 3 Der Regierungsrat kann ein Sonderzivilstandsamt für das ganze
-Kantonsgebiet gemäss Art. 2 der eidgenössischen Zivilstandsverordnung vom 28. April 200421 einrichten.
+Kantonsgebiet gemäss Art. 2 der eidgenössischen Zivilstandsverordnung vom 28. April 200422 einrichten.
 
 § 27.52 Jeder Zivilstandskreis hat einen Zivilstandsbeamten und
 mindestens einen Stellvertreter, die vom Gemeindevorstand78 ernannt
@@ -62,11 +62,11 @@ a. in fachlicher Hinsicht die vom Regierungsrat bezeichnete Direktion,
 b. in organisatorischer und personeller Hinsicht der Gemeindevorstand78.
 2 Die Direktion prüft die Amtstätigkeit der Zivilstandsämter regelmässig.
 § 32.52 Der Regierungsrat erlässt zur Regelung des Zivilstandswesens die nötigen Ausführungsbestimmungen (Art. 49 Abs. 2 und 103
-ZGB20).
+ZGB21).
 
 II. Gemeindevorstand78
 § 33.52 Der Präsident des Gemeindevorstands78 oder die durch Gemeindebeschluss bezeichnete Amtsstelle ist die zuständige Behörde für
-die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB20).
+die Entgegennahme von Fundanzeigen und Genehmigung der Versteigerung gefundener Sachen (Art. 720 und 721 ZGB21).
 § 34.
 53
 
@@ -76,8 +76,8 @@ Der Gemeindevorstand78 ist die zuständige Behörde:
 
 1.
 2.69 für die Aufsicht über Stiftungen, die nach ihrer Bestimmung der
-Gemeinde angehören (Art. 84 ZGB20); §§ 13 und 14 des Gesetzes
-über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 201114
+Gemeinde angehören (Art. 84 ZGB21); §§ 13 und 14 des Gesetzes
+über die BVG- und Stiftungsaufsicht (BVSG) vom 11. Juli 201115
 gelten sinngemäss,
 3.53
 4.53
@@ -88,12 +88,12 @@ EG ZGB
 230
 
 5. für die Anfechtung des Kindesverhältnisses (Art. 259 Abs. 2 Ziff. 3,
-Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB20),
+Art. 260 a Abs. 1 und Art. 269 a Abs. 1 ZGB21),
 6. für Begehren von Amtes wegen um Verschollenerklärung (Art. 550
-ZGB20),
-7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR23).
+ZGB21),
+7. für das Begehren um Vollziehung einer vom Schenkgeber im Interesse der Gemeinde gemachten Auflage (Art. 246 Abs. 2 OR24).
 8.74
-2 Der Gemeindevorstand78 ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB20 die Vaterschaftsklage
+2 Der Gemeindevorstand78 ist die zuständige Behörde, gegen welche sich im Falle von Art. 261 Abs. 2 a. E. ZGB21 die Vaterschaftsklage
 zu richten hat.
 § 35.52 Im Fall von § 34 Ziff. 5 ist sowohl der Gemeindevorstand78
 des Wohnsitzes als auch der Gemeindevorstand78 des Heimatortes zuständig.
@@ -102,11 +102,11 @@ des Wohnsitzes als auch der Gemeindevorstand78 des Heimatortes zuständig.
 III. Bezirksrat
 § 37.52 1 Stiftungen, die nach ihrer Bestimmung dem Bezirk oder
 mehreren Gemeinden desselben angehören, stehen unter Aufsicht des
-Bezirksrates (Art. 84 ZGB20).
+Bezirksrates (Art. 84 ZGB21).
 2 §§ 13 und 14 des Gesetzes über die BVG- und Stiftungsaufsicht
-(BVSG) vom 11. Juli 201114 gelten sinngemäss.68
+(BVSG) vom 11. Juli 201115 gelten sinngemäss.68
 § 38. Der Bezirksrat ist zuständig für das Begehren um Vollziehung einer vom Schenkgeber im Interesse des Bezirkes oder mehrerer
-Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR23).
+Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR24).
 §§ 39–40 a.74
 § 40 b.53
 § 41.74
@@ -114,10 +114,10 @@ Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR23).
 IV. Handelsregisteramt
 § 42.39 1 Das Handelsregisteramt führt das Handelsregister und
 das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
-(Art. 9 e und 10 b Schlusstitel ZGB20).
+(Art. 9 e und 10 b Schlusstitel ZGB21).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 3
 
@@ -129,7 +129,7 @@ EG ZGB
 
 V. Polizei61
 § 42 a.61 1 Die Polizei ist die zuständige Stelle im Sinne von
-Art. 28 b Abs. 4 ZGB20.
+Art. 28 b Abs. 4 ZGB21.
 2 Liegt ein Fall von häuslicher Gewalt oder Stalking im Sinne von
 § 2 des Gewaltschutzgesetzes vom 19. Juni 2006 (GSG)8 vor, richtet sich
 das Verfahren nach diesem Gesetz.80
@@ -139,29 +139,29 @@ sinngemäss anwendbar.
 VI. Staatsanwaltschaft62
 § 43.73 Die Oberstaatsanwaltschaft ist die zuständige Behörde:
 1. für Klagen auf Auflösung eines Vereins wegen widerrechtlicher
-oder unsittlicher Zwecke (Art. 78 ZGB20),
-2. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB20)
+oder unsittlicher Zwecke (Art. 78 ZGB21),
+2. für Klagen auf Ungültigerklärung der Ehe (Art. 106 Abs. 1 ZGB21)
 und auf Ungültigerklärung der eingetragenen Partnerschaft (Art. 9
-des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]22).
+des Partnerschaftsgesetzes vom 18. Juni 2004 [PartG]23).
 52
 
 VII. Regierungsrat62
 § 44. 1 Der Regierungsrat ist zuständig:
 1.–3.
 4. für die Ermächtigung zum Geschäftsbetrieb im Sinne von
-Art. 885 ZGB20 (Viehverpfändung),
+Art. 885 ZGB21 (Viehverpfändung),
 5. für die Bewilligung zum Betrieb des Pfandleihgewerbes (Art. 907
-ZGB20),
+ZGB21),
 6.
 7. für das Begehren um Vollziehung einer vom Schenkgeber im
 Interesse des Kantons oder mehrerer Bezirke gemachten Auflage
-(Art. 246 Abs. 2 OR23),
+(Art. 246 Abs. 2 OR24),
 8.
 2
 
 Die vom Regierungsrat bezeichnete Direktion ist zuständig:
 9. für die Aufsicht über die Kindes- und Erwachsenenschutzbehörde
-(KESB) gemäss Art. 441 ZGB20,
+(KESB) gemäss Art. 441 ZGB21,
 73
 
 4
@@ -174,8 +174,8 @@ EG ZGB
 11.38
 12.–14.70
 15.39 für zivilstandsrechtliche Angelegenheiten, einschliesslich Namensänderungen und durch das Zivilrecht bedingte Bürgerrechtssachen, soweit nichts anderes bestimmt ist,
-16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB20),
-17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR23).
+16. für die Überwachung der Auslosung und Tilgung von Anleihenstiteln (Art. 882 ZGB21),
+17. für die Bewilligung zur Ausgabe von Warenpapieren durch Lagerhalter (Art. 482 und 1153–1155 OR24).
 § 45.79 Entscheide der zuständigen Direktion betreffend Namensänderung (§ 44 Ziff. 15) können beim Obergericht angefochten werden (§§ 50 und 176 GOG2).
 §§ 45 a und 46.53
 
@@ -195,7 +195,7 @@ Erster Abschnitt: Personenrecht
 Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 5
 
@@ -203,7 +203,7 @@ bestehen, aus den Statuten ersichtlich ist.
 
 EG ZGB
 
-2 Die Art. 53–58 und 64–79 ZGB20 finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder
+2 Die Art. 53–58 und 64–79 ZGB21 finden entsprechende Anwendung, soweit sich nicht aus dem Bestehen von Teilrechten (Gerechtsamen) der Genossenschafter oder aus den besonderen Gesetzen oder
 den folgenden Bestimmungen Abweichungen ergeben.
 
 § 50. 1 In den Versammlungen von Korporationen mit Teilrechten der Mitglieder ist nicht nach Personen, sondern nach Teilrechten
@@ -237,7 +237,7 @@ EG ZGB
 Zweiter Abschnitt: Familienrecht
 A. Allgemeine Bestimmungen51
 § 56 a.73 1 Die KESB ist zuständige Behörde im Sinne von Art. 268
-Abs. 1 und 333 Abs. 3 ZGB20.
+Abs. 1 und 333 Abs. 3 ZGB21.
 2 Das Adoptionsgesuch ist der KESB am Wohnsitz der Adoptiveltern einzureichen. Im Übrigen richtet sich das Verfahren nach dem
 Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom
 25. Juni 2012 (EG KESR)3.
@@ -249,13 +249,13 @@ der sorgeberechtigten Personen.
 Abis. Eherecht51
 § 57. 1 Die für die Wohnsitzgemeinde der unterhaltsberechtigten
 Person zuständige Jugendhilfestelle ist zuständig für die Inkassohilfe
-gemäss Art. 131 Abs. 1 ZGB20. Sie wendet dabei sinngemäss die Gesetzgebung15 zur Inkassohilfe in der ambulanten Kinder- und Jugendhilfe
+gemäss Art. 131 Abs. 1 ZGB21. Sie wendet dabei sinngemäss die Gesetzgebung16 zur Inkassohilfe in der ambulanten Kinder- und Jugendhilfe
 an.72
 2 Die Inkassohilfe wird auch gewährleistet für Unterhaltsansprüche
 aus vorsorglichen Massnahmen, die im Rahmen von Scheidungs- oder
-Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB20).
+Trennungsverfahren angeordnet wurden, sowie aus Eheschutzmassnahmen (Art. 173 und 176 ZGB21).
 3 Abs. 1 und 2 gelten sinngemäss für die Inkassohilfe im Zusammenhang mit der eingetragenen Partnerschaft (Art. 13 und 34 Abs. 4
-PartG22).59
+PartG23).59
 §§ 58–63.74
 § 64.
 § 65.74
@@ -263,7 +263,7 @@ PartG22).59
 § 70.74
 § 71.53
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 7
 
@@ -311,19 +311,19 @@ a. Kinder unter seiner elterlichen Sorge,
 b. Kinder unter seiner Vormundschaft,
 c. Personen unter seiner Beistandschaft,
 d. urteilsunfähige Personen, deren Vorsorgebeauftragter gemäss
-Art. 360 Abs. 1 ZGB20, Beauftragter gemäss Art. 370 Abs. 2 ZGB20
-oder gesetzlicher Vertreter gemäss Art. 374 oder 378 ZGB20 er ist.
+Art. 360 Abs. 1 ZGB21, Beauftragter gemäss Art. 370 Abs. 2 ZGB21
+oder gesetzlicher Vertreter gemäss Art. 374 oder 378 ZGB21 er ist.
 2 Bestehen Ansprüche gemäss Abs. 1, macht der Konkurs- oder
 Betreibungsbeamte der zuständigen KESB Anzeige.
 3 Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3,
-324, 325 und 423 ZGB20).
+324, 325 und 423 ZGB21).
 
 E. Konkubinat
 § 123.
 
 Dritter Abschnitt: Erbrecht
 A. Erbrecht des Gemeinwesens
-§ 124. Fällt eine Erbschaft aufgrund des Art. 466 ZGB20 an den
+§ 124. Fällt eine Erbschaft aufgrund des Art. 466 ZGB21 an den
 Staat, so hat er, wenn der Verstorbene Bürger einer Gemeinde des
 Kantons Zürich war, die Hälfte des Liquidationsergebnisses an diese
 Gemeinde abzugeben.
@@ -331,7 +331,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 9
 
@@ -341,10 +341,10 @@ EG ZGB
 
 B. Sicherung des Erbganges
 § 125.73 1 Die Zuständigkeit für die Anordnung von Massregeln
-zur Sicherung des Erbganges (Art. 551 ZGB20) richtet sich nach § 137
+zur Sicherung des Erbganges (Art. 551 ZGB21) richtet sich nach § 137
 lit. b GOG2.
 2 Die KESB ordnet die Aufnahme eines Inventars in den Fällen
-von Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB20 an. Sie kann die Aufnahme
+von Art. 553 Abs. 1 Ziff. 1, 2 und 4 ZGB21 an. Sie kann die Aufnahme
 eines Inventars in weiteren Fällen anordnen, insbesondere wenn es für
 die Führung einer Beistandschaft mit Vermögensverwaltung erforderlich ist.
 3 In schwierigen Fällen kann sie die Aufnahme des Inventars beim
@@ -354,7 +354,7 @@ Einzelgericht beantragen.
 KESR3.
 § 127.73 Die KESB oder der Beistand der betroffenen Person
 beantragt dem Einzelgericht andere zur Sicherung des Erbganges
-nötige Massnahmen gemäss Art. 551 ZGB20.
+nötige Massnahmen gemäss Art. 551 ZGB21.
 § 128.73 1 Das Einzelgericht ordnet die Siegelung des Nachlasses
 an, wenn die Inventaraufnahme zur Sicherung des Nachlasses nicht
 ausreicht. Es prüft eine Siegelung insbesondere wenn
@@ -380,9 +380,9 @@ am Wohnsitz und in der Heimatgemeinde des Erblassers öffentlich
 bekannt zu machen; der Notar kann, wenn erforderlich, die Veröffentlichung auch in andern Blättern anordnen.
 § 131.65 1 Der Notar übergibt das Inventar mit einem Schlussbericht dem Einzelgericht gemäss § 137 lit. b und e GOG2.
 2 Das Einzelgericht trifft die weiteren vom Gesetz vorgesehenen
-Verfügungen (Art. 587 ZGB20).
+Verfügungen (Art. 587 ZGB21).
 § 132.65 Fällt eine Erbschaft an das Gemeinwesen, so beauftragt
-das Einzelgericht gemäss § 137 lit. e GOG2 den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB20).
+das Einzelgericht gemäss § 137 lit. e GOG2 den Notar mit der Vornahme eines Rechnungsrufes und trifft die weiter erforderlichen Anordnungen (Art. 592 ZGB21).
 
 D. Teilung der Erbschaft30
 § 133. 1 Ein zusammenhängendes Stück landwirtschaftlichen Bodens, welches weniger als 60 Aren umfasst, ist nicht weiter teilbar. Es
@@ -395,10 +395,10 @@ Aren zur Teilung, so muss der einzelne Teil mindestens 30 Aren ausmachen.
 keine Anwendung.
 § 134. Sind ausnahmsweise Gründe für weitere Teilung landwirtschaftlichen Bodens vorhanden, so kann der Richter sie ungeachtet
 der Einsprachen einzelner Erben anordnen.
-§ 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
+§ 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB21
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 11
 
@@ -410,7 +410,7 @@ Vierter Abschnitt: Sachenrecht
 A. Allgemeine Bestimmungen
 § 135. Bestandteil einer unbeweglichen Sache ist alles, was zu
 ihrem Bestand gehört und ohne ihre Zerstörung, Beschädigung oder
-Veränderung nicht abgetrennt werden kann (Art. 642 ZGB20). Nach
+Veränderung nicht abgetrennt werden kann (Art. 642 ZGB21). Nach
 Ortsgebrauch sind namentlich Bestandteile:
 die im Boden stehenden Mauern und Einfriedigungen,
 alles, was in einem Gebäude niet- und nagelfest ist,
@@ -419,7 +419,7 @@ die in den Boden eingebauten oder mit einer Feuermauer in feste
 Verbindung gebrachten Öfen oder Herde,
 die mit dem Gebäude baulich verbundenen Einrichtungen, wie Triebwerke (Wasserräder, Turbinen, Transmissionen, Dampfmaschinen),
 Aufzüge, elektrische Leitungen, Kessel, Ventilatoren, Röhrenleitungen, Hammer, Trottwerke und dergleichen.
-§ 136. Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB20 nach Ortsgebrauch:
+§ 136. Zugehör von Liegenschaften sind unter den Voraussetzungen des Art. 644 ZGB21 nach Ortsgebrauch:
 die zu einem Gebäude oder eine Einfriedigung gehörenden Schlüssel,
 Vorfenster, Fensterladen,
 bewegliche Öfen und Herde, soweit nicht in den Boden eingebaute
@@ -464,15 +464,15 @@ hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
 § 150. 1 Der Grundeigentümer hat Anspruch auf Ersatz allen
 Schadens.
 2 Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen
-des Expropriationsrechts13.
+des Expropriationsrechts14.
 
 C. Inhalt und Beschränkungen des Grundeigentums
 I. Recht zu bauen und zu graben
 §§ 151–167.
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
-Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
+Eigentumsrecht überschreitet (Art. 679 und 684 ZGB21), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 13
 
@@ -544,7 +544,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 15
 
@@ -562,8 +562,8 @@ dazu nötigt, den Boden des Nachbars betreten, nachdem er ihn hievon
 in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz zu leisten.
 
 VI. Weitere Beschränkungen
-§ 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz11,
-das Wassergesetz12, das Forstgesetz18 und die Bestimmungen zur Förderung der Landwirtschaft17.
+§ 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz12,
+das Wassergesetz13, das Forstgesetz19 und die Bestimmungen zur Förderung der Landwirtschaft18.
 § 181.37
 § 182.
 § 183.71
@@ -586,7 +586,7 @@ EG ZGB
 seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 2 Werden die Ansprüche ganz oder teilweise bestritten, so hat das
 Gemeinwesen das in den §§ 32 ff. des Gesetzes über die Abtretung von
-Privatrechten14 vorgesehene Verfahren einzuleiten.
+Privatrechten15 vorgesehene Verfahren einzuleiten.
 3 Das Gemeinwesen ist jederzeit berechtigt, das Nichtbestehen
 einer Entschädigungspflicht oder die Höhe der Entschädigung von
 sich aus feststellen zu lassen.
@@ -600,7 +600,7 @@ der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
 den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
 3 Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 4 Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von
-Privatrechten14 Anwendung.
+Privatrechten15 Anwendung.
 
 D. Inhalt der einzelnen Dienstbarkeiten
 § 184. In dem Fusswegrecht ist das Recht enthalten, über das dienende Grundstück beziehungsweise den dafür angewiesenen Fussweg
@@ -610,7 +610,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 17
 
@@ -663,12 +663,12 @@ einem Sechstel bis zu einem Achtel des gesamten Grundstückes anzuschlagen.
 
 E. Grundpfandrechtliche Bestimmungen
 § 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
-zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung16),
+zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung17),
 b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
 genannten Gesetzes,
 c.42 zugunsten des Staates oder der Gemeinden für Forderungen, die
 ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen
-einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz12),
+einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz13),
 d.
 e.47 zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz9),
 42
@@ -676,24 +676,27 @@ f.
 zugunsten des Staates, der Gemeinden und der Werkträger für
 Beiträge und Anschlussgebühren für öffentliche Unternehmungen
 und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von
-der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
+der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz13),
 a.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 19
 
 230
 g.
 
+h.81
+
 EG ZGB
 
 zugunsten der öffentlichrechtlichen Genossenschaften und der
 vertraglich zusammengeschlossenen Grundeigentümer, welche
 gemeinschaftlich eine Verbesserungsmassnahme im Sinne der
-§§ 45 bis 140 des Landwirtschaftsgesetzes17 durchführen oder ein
+§§ 45 bis 140 des Landwirtschaftsgesetzes18 durchführen oder ein
 geschaffenes Werk unterhalten oder betreiben, für die Ansprüche
-gegen die Beteiligten.
+gegen die Beteiligten,
+zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz11).
 
 § 195.47 Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen
 jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e,
@@ -729,10 +732,10 @@ beschädigten Gebäudes dasselbe nicht wiederherstellen, so sind die
 Pfandgläubiger verpflichtet, die Versicherungssumme anzunehmen und
 an ihren Forderungen abschreiben zu lassen.
 § 200. Als übliche Zinstage gelten der erste Mai und der erste
-November (Art. 844 Abs. 1 ZGB20).
+November (Art. 844 Abs. 1 ZGB21).
 § 201. Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs
 Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich
-zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB20).
+zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB21).
 
 F. Vorschriften über das Pfandleihgewerbe und die Kreditgeber
 und -vermittler63
@@ -740,7 +743,7 @@ und -vermittler63
 Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen
 Personen erteilt werden.
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
-ZGB20).
+ZGB21).
 § 203. 1 Der Pfandleiher darf an Zins nicht mehr als 1% für den
 Monat beziehen.
 2 Der Zins darf nicht vorausgenommen werden.
@@ -757,7 +760,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 21
 
@@ -781,13 +784,13 @@ Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in d
 § 211.64
 § 212.56, 63 1 Pfandleiher sind zu ordnungsgemässer Führung von
 Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
-2 Die Verordnung19 regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
+2 Die Verordnung20 regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
 § 213.56, 63 Sind die für die Erteilung der Bewilligung als Pfandleiher notwendigen Voraussetzungen nicht mehr vorhanden oder wird
 den §§ 204 bis 211 dieses Gesetzes oder den gestützt darauf erlassenen
 Verordnungen wiederholt oder in grober Weise zuwidergehandelt,
 kann die Bewilligung entzogen werden.
 § 214.56 Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates,
-soweit das Bundesgesetz über den Konsumkredit24 sie der Bewilligungspflicht unterstellt.
+soweit das Bundesgesetz über den Konsumkredit25 sie der Bewilligungspflicht unterstellt.
 
 22
 
@@ -817,12 +820,12 @@ Vorschriften aufstellen.
 § 218. Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen
 Vorschriften werden durch eine Verordnung des Obergerichtes7 festgestellt.
 § 219. Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche
-Beurkundung herstellen (Art. 948 ZGB20).
-§ 220.49 1 Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB20).
+Beurkundung herstellen (Art. 948 ZGB21).
+§ 220.49 1 Schuldbrief und Gült werden durch den Grundbuchverwalter unterzeichnet (Art. 857 ZGB21).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 23
 
@@ -841,7 +844,7 @@ und öffentlichrechtlichen Korporationen über den Ertrag der Gemeinde- oder Kor
 §§ 224–229.
 
 B. Miete und Pacht67
-§ 229 a.67 1 Der Mäkler (Art. 412 ff. OR23) von Wohnräumen im
+§ 229 a.67 1 Der Mäkler (Art. 412 ff. OR24) von Wohnräumen im
 Kanton, die den Bestimmungen des Obligationenrechts über den Schutz
 vor missbräuchlichen Mietzinsen unterstehen, darf vom Mietinteressenten einen Mäklerlohn von höchstens 75% des monatlichen Nettomietzinses verlangen. Der Mäklerlohn umfasst sämtliche Aufwendungen und darf nur verlangt werden, wenn der Mietvertrag infolge der
 Bemühungen des Mäklers zustande gekommen ist.
@@ -849,7 +852,7 @@ Bemühungen des Mäklers zustande gekommen ist.
 nach Abschluss des Mäklervertrages kein Mietvertrag zustande, ist die
 Sicherheitsleistung dem Mietinteressenten zurückzuerstatten.
 § 229 b.54, 75 1 Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5%, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Art. 270 Abs. 2
-OR23 vorgesehene Formular zu verwenden.
+OR24 vorgesehene Formular zu verwenden.
 
 24
 
@@ -868,7 +871,7 @@ wieder auf. Eine entsprechende Änderung der Formularpflicht gilt ab
 C. Ehe- und Partnerschaftsvermittlung66
 § 229 c.51 Die vom Regierungsrat bezeichnete Direktion erteilt
 die Bewilligung zur Ehe- und Partnerschaftsvermittlung und übt die
-Aufsicht aus (Art. 406 c Abs. 1 OR23).
+Aufsicht aus (Art. 406 c Abs. 1 OR24).
 
 D. Vorlegung von beweglichen Sachen oder Urkunden67
 § 230. Wer ein rechtliches Interesse an der Vorzeigung einer beweglichen Sache hat und das Vorhandensein dieses Interesses bescheinigt, darf vom Inhaber fordern, dass er sie zur Einsichtnahme vorlege.
@@ -885,7 +888,7 @@ Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 25
 
@@ -900,7 +903,7 @@ Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
 die Vorlegung ohne zureichenden Grund verweigert oder auf arglistige
 Weise verunmöglicht.
 § 235. Vorbehalten bleiben die besonderen Bestimmungen über
-die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch20 vorgesehenen Register und über die Vorlegung der Geschäftsbücher von
+die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch21 vorgesehenen Register und über die Vorlegung der Geschäftsbücher von
 Kaufleuten.
 §§ 235bis–235quater.
 § 235 a.46
@@ -962,7 +965,7 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 27
 
@@ -1018,7 +1021,7 @@ Dritter Titel: Übergangs- und Schlussbestimmungen
 I. Eheliches Güterrecht
 § 251.39 Erklärungen über die Beibehaltung des bisherigen ordentlichen Güterstandes sowie über die Unterstellung unter den neuen
 ordentlichen Güterstand können beim Handelsregisteramt abgegeben
-werden (Art. 9 e und 10 b Schlusstitel ZGB20).
+werden (Art. 9 e und 10 b Schlusstitel ZGB21).
 
 II. Persönliches Eherecht
 § 252.
@@ -1028,7 +1031,7 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 29
 
@@ -1071,9 +1074,9 @@ EG ZGB
 
 VI. Einführung des Grundbuches
 § 266. 1 Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel
-ZGB20).
+ZGB21).
 2 Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder
-Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB20) und trifft die erforderlichen
+Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB21) und trifft die erforderlichen
 Anordnungen.
 3 . . .71
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
@@ -1086,7 +1089,7 @@ der Gläubiger die nachträgliche Ausstellung von Pfandtiteln verlangt.
 § 269. 1 Pfandrechte, welche auf mehreren, verschiedenen Eigentümern gehörenden Grundstücken haften, sind bei der Anlegung des
 Grundbuches entweder abzulösen, oder es ist die Pfandhaft nach
 Massgabe der Vorschriften der Art. 798 Abs. 2 und 3 und 833 Abs. 2
-ZGB20 auf die mehreren Grundstücke zu verteilen.
+ZGB21 auf die mehreren Grundstücke zu verteilen.
 2 Ebenso ist zu verfahren mit Bezug auf Pfandrechte an mehreren
 Grundstücken, welche im Eigentum nicht solidarisch verpflichteter
 Schuldner stehen.
@@ -1094,9 +1097,9 @@ Schuldner stehen.
 entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 § 270. Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
-ZGB20).
+ZGB21).
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 31
 
@@ -1115,23 +1118,23 @@ Obergerichts6 festgestellt.
 § 274. 1 Bis zu dem Zeitpunkt, in welchem das Grundbuch angelegt ist (§ 270), kommt in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte der Eintragung in das
 bisherige Grundprotokoll die Grundbuchwirkung des neuen Rechtes
 zu, mit Ausnahme der Grundbuchwirkung zugunsten des gutgläubigen
-Dritten (Art. 48 Schlusstitel ZGB20).
+Dritten (Art. 48 Schlusstitel ZGB21).
 2 Die Eintragung in das Grundprotokoll entspricht der Eintragung
 in das Hauptbuch des eidgenössischen Grundbuches; das bisherige
 Journal gilt als Tagebuch des neuen Rechts.
 3 Das Obergericht kann weitere Einrichtungen bezeichnen oder
 schaffen, denen an Stelle oder neben dem bisherigen Grundprotokoll die
-in Art. 48 Abs. 2 Schlusstitel ZGB20 vorgesehene Wirkung zukommen
+in Art. 48 Abs. 2 Schlusstitel ZGB21 vorgesehene Wirkung zukommen
 soll35.
 
 VII. Schlussbestimmungen
 § 275. Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen Recht überlassen ist, gilt das Schweizerische
-Zivilgesetzbuch20 als ergänzendes Recht.
+Zivilgesetzbuch21 als ergänzendes Recht.
 § 276. 1 Das bisherige kantonale Privatrecht ist aufgehoben, es sei
-denn, dass sich aus dem Zivilgesetzbuch20 oder dem Einführungsgesetz
+denn, dass sich aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz
 der Fortbestand desselben ergibt.
 2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
-aus dem Zivilgesetzbuch20 oder dem Einführungsgesetz Abänderungen ergeben.
+aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz Abänderungen ergeben.
 
 32
 
@@ -1155,7 +1158,7 @@ Verwaltungsfach vom 29. Juni 1844,
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
 § 277.
 § 278. Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen
-Zivilgesetzbuch20 (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
+Zivilgesetzbuch21 (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
 
 Übergangsbestimmung zur Änderung vom 25. Juni 2012
 (OS 67, 443, 466)
@@ -1177,7 +1180,7 @@ LS 211.1.
 6 LS 252.
 2
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 33
 
@@ -1190,21 +1193,21 @@ LS 252.1.
 LS 351.
 9 LS 631.1.
 10 LS 700.1.
-11 LS 722.1.
-12 LS 724.11.
-13 LS 781.
-14 LS 833.1.
-15 LS 852.1.
-16 LS 862.1.
-17 LS 910.1.
-18 LS 921.1.
-19 LS 954.2.
-20 SR 210.
-21 SR 211.112.2.
-22 SR 211.231.
-23 SR 220.
-24 SR 221.214.1.
-25 SR 311.0.
+11 LS 700.9.
+12 LS 722.1.
+13 LS 724.11.
+14 LS 781.
+15 LS 833.1.
+16 LS 852.1.
+17 LS 862.1.
+18 LS 910.1.
+19 LS 921.1.
+20 LS 954.2.
+21 SR 210.
+22 SR 211.112.2.
+23 SR 211.231.
+24 SR 220.
+25 SR 221.214.1.
 26 SR 831.40.
 27 SR 921.0; 921.01.
 28 Direktion der Justiz und des Innern.
@@ -1279,7 +1282,7 @@ Kraft seit 1. Januar 2008.
 61 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 35
 
@@ -1325,5 +1328,7 @@ seit 1. April 2016.
 79 Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit
 26. März 2019.
 80 Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 201903-22). In Kraft seit 1. Juli 2020.
+81 Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626;
+ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 
 36
