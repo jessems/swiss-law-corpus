@@ -1,48 +1,116 @@
 ---
 jurisdiction: "BS"
 number: "BeE 153.860"
-title: "Ordnung betreffend die Entschädigung für die Mitglieder des Gemeinderates Bettingen und der Kommissionen der Gemeinde Bettingen"
+title: "Ordnung betreffend die Entschädigung für die Mitglieder des Gemeinderates Bettingen"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/186615/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.860/versions/6873/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5037"
-format: "pdf"
+format: "lexwork"
 ---
-
-Entschädigung Gemeinderat und Kommissionen: Ordnung
 
 BeE 153.860
 
-Ordnung betreffend die Entschädigung für die Mitglieder des
-Gemeinderates Bettingen und der Kommissionen der Gemeinde Bettingen
-Vom 31. März 2009 (Stand 1. Juli 2009)
-Die Gemeindeversammlung der Einwohnergemeinde Bettingen
+Ordnung betreffend die Entschädigung für die Mitglieder des Gemeinderates Bettingen
+
+(Entschädigungsordnung Bettingen)
+
+Vom 23. Juni 2020 (Stand 1. Januar 2021)
+
+Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
+
+gestützt auf das Gemeindegesetz vom 17. Oktober 1984[^1] und die Gemeindeordnung der Einwohnergemeinde Bettingen vom 26. April 2016[^2],
+
 beschliesst:
-§ 1
-1
-2
 
-Die Entschädigung für das Präsidium des Gemeinderates beträgt CHF 25'500 pro Jahr.
-Die Entschädigungen für die übrigen Mitglieder des Gemeinderates betragen CHF 19'000 pro Jahr.
+###### § 1 Grundsatz
 
-§ 2
-Den Mitgliedern des Gemeinderates wird für Besprechungen während der Bürozeiten eine Entschädigung von CHF 65 pro Stunde ausgerichtet.
-2
-Den Mitgliedern des Gemeinderates wird eine monatliche Kommunikationsentschädigung (Pauschale
-für Telefon, Mobiltelefon, Internetdienste, Fax etc.) von CHF 50 ausbezahlt.
-1
+<sup>1</sup> Die Mitglieder des Gemeinderates werden für ihre Amtstätigkeit entschädigt.
 
-§ 3
-Die Entschädigung der Mitglieder von Kommissionen, welche entweder durch die Gemeindeversammlung gewählt oder durch den Gemeinderat eingesetzt werden, beschliesst der Gemeinderat im
-Rahmen der jährlichen Lohn- bzw. Entschädigungsberatung.
-1
+###### § 2 Jahresentschädigung
 
-§ 4
-Diese Ordnung ist zu publizieren; sie wird am 1. Juli 2009 wirksam. Auf den gleichen Zeitpunkt wird
-die Ordnung betreffend die Entschädigung für die Mitglieder des Gemeinderates Bettingen und der
-Kommissionen der Gemeinde Bettingen vom 10. Dezember 2002 aufgehoben.
-2
-Die Ordnung unterliegt alle vier Jahre einer Überprüfung.
-1
+<sup>1</sup> Die Jahresentschädigung der einzelnen Mitglieder des Gemeinderates wird wie folgt festgesetzt:
 
-1
+- a) Gemeindepräsidentin oder Gemeindepräsident: Fr. 25'000;
+- b) übrige Mitglieder des Gemeinderates: Fr. 19'000.
+
+<sup>2</sup> Mit der Jahresentschädigung werden die regulären Gemeinderatssitzungen sowie die Einwohnergemeindeversammlungen jeweils mit Vor- und Nachbereitung entschädigt. Mit der Entschädigung werden zudem alle Aufgaben, welche aus der ordentlichen Leitung eine Gemeinderatsbereichs anfallen, abgegolten. Insbesondere:
+
+- a) Aktenstudium, Besprechungen mit den zuständigen Mitarbeitenden der Verwaltung;
+- b) Sitzungen, welche dem eigenen Gemeinderatsbereich zuzuordnen sind;
+- c) Erledigung der reglementarischen Geschäfte;
+- d) Kommunikations- und Repräsentationsaufgaben.
+
+###### § 3 Sitzungsgeld
+
+<sup>1</sup> Im Rahmen der Zielsetzungs- und Planungsprozesse kann der Gemeinderat zusätzliche ausserordentliche, projektbezogene Sitzungen und Anlässe, welche in § 2 Abs. 2 nicht aufgeführt sind, genehmigen.
+
+<sup>2</sup> Für genehmigte Sitzungen und Anlässe wird den Mitgliedern des Gemeinderates eine Entschädigung von Fr. 65 pro Stunde ausgerichtet.
+
+<sup>3</sup> Die Entschädigung für Sitzungen von Kommissionen der Gemeinde Bettingen richtet sich nach den Bestimmungen, welche der Gemeinderat im Rahmen der jährlichen Lohn- und Entschädigungsberatung beschliesst.
+
+<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter kontrolliert und visiert das Sitzungsgeld.
+
+###### § 4 Tagespauschale
+
+<sup>1</sup> Für Klausuren, Weiterbildungen, umfangreiche Projekte und ausserordentliche Anlässe kann anstatt Sitzungsgeld eine oder mehrere Tagespauschalen (in der Höhe von Fr. 520) zugesprochen werden.
+
+<sup>2</sup> Über den Zuspruch und die Anzahl Tagespauschalen entscheidet auf begründetes Gesuch der Gesamtgemeinderat. Für das betroffene Mitglied des Gemeinderates gilt die Ausstandspflicht gemäss Gemeindeordnung. Sind alle Mitglieder des Gemeinderates betroffen, entscheidet die Gemeindepräsidentin oder der Gemeindepräsident.
+
+<sup>3</sup> Die Tagespauschalen pro Jahr und Mitglied des Gemeinderates betragen im Maximum die Hälfte der Jahresentschädigung gemäss § 2 Abs. 1 lit. b.
+
+<sup>4</sup> Die Gemeindeverwalterin oder der Gemeindeverwalter kontrolliert und visiert die Tagespauschalen.
+
+###### § 5 Spesenpauschale
+
+<sup>1</sup> Zur Abgeltung der mit dem Amt verbundenen Unkosten wie private Büroinfrastruktur, Kommunikation (Telefonie, Internet), Fahr- und Reisespesen sowie Repräsentationskosten erhalten die Mitglieder des Gemeinderates eine jährliche Spesenpauschale wie folgt:
+
+- a) Gemeindepräsidentin oder Gemeindepräsident: Fr. 2'000;
+- b) Übrige Mitglieder des Gemeinderates: Fr. 1'000.
+
+<sup>2</sup> Für Fahrten an geschäftliche Verpflichtungen, die ausserhalb der Region Basel und in der Schweiz stattfinden, steht die Gemeindetageskarte zur Verfügung.
+
+###### § 6 Abgabepflicht
+
+<sup>1</sup> Erhält ein Mitglied des Gemeinderates Entschädigungen für ein Mandat, welches ihm vom Gemeinderat erteilt worden ist, besteht eine Abgabepflicht zuhanden der Gemeindekasse.
+
+###### § 7 Zahlungsmodalitäten
+
+<sup>1</sup> Die Jahresentschädigung wird in zwölf monatlichen Teilzahlungen vergütet.
+
+<sup>2</sup> Sitzungsgeld und Pauschalen werden in der Regel pro Quartal ausbezahlt.
+
+###### § 8 Leistungen bei Krankheit oder Unfall
+
+<sup>1</sup> Die Mitglieder des Gemeinderates haben bei Krankheit oder Unfall Anspruch auf die Jahresentschädigung.
+
+###### § 9 Berufliche Vorsorge
+
+<sup>1</sup> Die Mitglieder des Gemeinderates werden gemäss den gesetzlichen Grundlagen in der für die Gemeinde Bettingen zuständigen Pensionskasse versichert.
+
+<sup>2</sup> Die Vorsorgekommission vertritt die Arbeitgeberin gegenüber der Vorsorgeeinrichtung.
+
+###### § 10 Anpassung an veränderte Verhältnisse
+
+<sup>1</sup> Die Höhe der Jahresentschädigung, des Sitzungsgeldes und der Pauschalen ist alle vier Jahre einer Überprüfung zu unterziehen.
+
+*Schlussbestimmung*
+
+Diese Ordnung ist zu publizieren; sie tritt am 1. Januar 2021 in Kraft. Auf den gleichen Zeitpunkt wird die Ordnung betreffend Entschädigung für die Mitglieder des Gemeinderates Bettingen und der Kommissionen der Gemeinde Bettingen vom 31. März 2009 aufgehoben.
+
+KB 01.07.2020
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.06.2020 | 01.01.2021 | Erlass | Erstfassung | KB 01.07.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.06.2020 | 01.01.2021 | Erstfassung | KB 01.07.2020 |
+
+[^1]: SG 170.100
+[^2]: BeE 111.100
