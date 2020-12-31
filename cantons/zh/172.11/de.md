@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.11"
 title: "Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185618/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193124/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22227"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ leitet und koordiniert das Verfahren.
 § 3. 1 Vor Ablauf der Legislatur erstellt der Regierungsrat einen c. Legislaturbericht
 Legislaturbericht.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 1
 
@@ -134,7 +134,7 @@ Beilagen als Teil des Geschäftsberichtes.
 Erreichen seiner Legislaturziele sowie zur Einhaltung des Budgets des
 laufenden Jahres erforderlichen Korrekturmassnahmen.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 3
 
@@ -227,7 +227,7 @@ in ihrem Zuständigkeitsbereich, koordinieren die diesbezüglichen staatlichen T
 und arbeiten mit den weiteren zuständigen Stellen zusammen. Sie
 betreiben die erforderlichen Informationssysteme.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 5
 
@@ -313,7 +313,7 @@ Kantonsrungen abgibt, erfordern einen vorgängigen Beschluss des Regierungs- der
 regierungen
 rates.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 7
 
@@ -401,7 +401,7 @@ eine andere Geschäftsart fallen.
 2 Der Regierungsrat beschliesst über sie ohne Einzelberatung
 gesamthaft durch Aufruf der entsprechenden Traktandenliste.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 9
 
@@ -486,7 +486,7 @@ nen und die Staatskanzlei beachten diese bei der Antragstellung.
 2 Bei Geschäften von erheblicher politischer oder finanzieller Tragweite äussert sich der Antrag begründet zur Übereinstimmung mit den
 Richtlinien der Regierungspolitik. Vorbehalten bleiben zusätzliche Abklärungen der Finanzdirektion gemäss Finanzcontrollingverordnung.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 11
 
@@ -580,7 +580,7 @@ Beschlussfassung zu stellen und nachfolgend sobald als möglich zu
 begründen.
 2 Der Minderheitsantrag wird unter der nächstfolgenden Beschlussnummer in das Protokoll aufgenommen. Er wird nicht veröffentlicht.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 13
 
@@ -659,7 +659,7 @@ weitere Aufgaben gemäss dieser Verordnung.
 § 54. Ist die Staatsschreiberin oder der Staatsschreiber und die AusserStellvertreterin oder der Stellvertreter an der Amtsausübung verhin- ordentliche
 dert, bezeichnet die Regierungspräsidentin oder der Regierungspräsi- Stellvertretung
 dent eine ausserordentliche Stellvertretung.
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 15
 
@@ -756,7 +756,7 @@ der Direktion und ist insoweit gegenüber den Amtsleitungen weisungsbefugt.
 3 Die Direktionsvorsteherin oder der Direktionsvorsteher kann die
 Generalsekretärin oder den Generalsekretär im Einzelfall mit weiteren Stellvertretungsaufgaben nach aussen beauftragen.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 17
 
@@ -849,7 +849,7 @@ Massnahmen.
 2 Die GSK tauscht Informationen über Geschäfte von wesentlicher
 politischer oder finanzieller Bedeutung sowie mit direktionsübergreifendem Charakter aus, koordiniert soweit erforderlich die Geschäftsund Terminplanung und berät Anliegen und Geschäfte, die ihre Mitglieder einbringen.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 19
 
@@ -934,7 +934,7 @@ mit denjenigen der Direktionen und der Staatskanzlei.
 über die administrative und organisatorische Führung der Bezirksver- die Bezirksverwaltung
 waltung aus. Sie kann der Bezirksverwaltung Weisungen erteilen.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 21
 
@@ -1036,7 +1036,7 @@ Kraft seit 1. November 2017.
 37 Eingefügt durch RRB vom 29. Juni 2016 (OS 72, 312; ABl 2016-07-15). In
 Kraft seit 1. Januar 2018.
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 23
 
@@ -1079,6 +1079,12 @@ Kraft seit 1. Januar 2020.
 Kraft seit 1. Januar 2020.
 54 Fassung gemäss RRB vom 12. Februar 2020 (OS 75, 76; ABl 2020-02-21). In
 Kraft seit 1. April 2020.
+55 Eingefügt durch RRB vom 28. Oktober 2020 (OS 75, 648; ABl 2020-11-06). In
+Kraft seit 1. Januar 2021.
+56 Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 650; ABl 2020-12-11). In
+Kraft seit 1. Januar 2021.
+57 Fassung gemäss RRB vom 9. Dezember 2020 (OS 75, 674; ABl 2020-12-18). In
+Kraft seit 1. Januar 2021.
 
 24
 
@@ -1114,7 +1120,7 @@ je unter Vorbehalt der Zuständigkeit anderer Direktionen
 22. Rechtsetzungstechnik
 23. Übertretungsstrafrecht und Aufsicht über die Statthalterämter
 
-1. 4. 20 - 108
+1. 1. 21 - 111
 
 25
 
@@ -1144,85 +1150,76 @@ C. Finanzdirektion32
 2.
 3.
 4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-
-26
 
 Finanz- und Rechnungswesen sowie Finanzcontrolling
 Vermögensverwaltung und Tresorerie
 Steuerwesen und Steuerverwaltung
 Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen
-Versicherungswesen und Staatshaftung
-Erbschaften und Zuwendungen Dritter
-Salzregal
-Aufsicht über den Gebührenbezug der Notariate
-Lotteriefonds
-Zentrales Personalwesen
-Personalvorsorge
-Zentrale Beschaffung von Drucksachen und Material
-Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
+5. Versicherungswesen und Staatshaftung
+6. Erbschaften und Zuwendungen Dritter
+7. Salzregal
+8. Aufsicht über den Gebührenbezug der Notariate
+9.57 Gemeinnütziger Fonds
+10. Zentrales Personalwesen
+11. Personalvorsorge
+12. Zentrale Beschaffung von Drucksachen und Material
+13. Querschnittdienstleistungen in den Bereichen Personalwesen und Personalentwicklung, Rechnungswesen, Informatik
+
+26
 
 VOG RR
 
 172.11
 
-D. Volkswirtschaftsdirektion11, 32
+D. Volkswirtschaftsdirektion11, 32, 56
 1.
+2.
 
-Politische und strategische Steuerung Verkehr, einschliesslich Bewirtschaftung Verkehrsfonds und Strassenfonds (ohne Liegenschaften)
-2. Öffentlicher Verkehr
-3. Strassenverkehr (Strategisch-politische Verantwortung, insbesondere: Verkehrsrecht einschliesslich Grundlagen der Verkehrsfinanzierung: Strategische Planung und Vorstudien in den Bereichen Hochleistungsstrassen,
-Hauptverkehrsstrassen, Rad- und Fusswege, Verkehrsmanagement und
-Lärmschutz; Erteilung des Projektauftrags; Strassenfonds; Budgetierung
-sowie mittel- und langfristige Finanzplanung; Controlling; Beitragswesen;
-Baupolizei; Baulinien)
-4. Bewilligung von Anlagen gemäss Seilbahngesetz und kantonale Bewilligungen im Bereich der Personenbeförderung gemäss Personenbeförderungsgesetz
-5. Luftverkehr, Flughafen
-6. Pflege, Stärkung und Vermarktung des Wirtschaftsstandorts Kanton Zürich
+Strategische Steuerung Mobilität und Verkehr
+Gesamtverkehrskonzepte einschliesslich Mobilitäts- und Gesamtverkehrscontrolling, Agglomerationsprogramme, Erarbeitung des Inhalts und Vertretung des Kapitels Verkehr im kantonalen Richtplan, Interessenvertretung in
+der regionalen Richtplanung Verkehr, Einbringung der verkehrlichen Interessen in den Konzepten und im Sachplan Verkehr des Bundes
+3. Öffentlicher Verkehr einschliesslich Bewirtschaftung Verkehrsfonds
+4. Strassenverkehr einschliesslich Bewirtschaftung Strassenfonds ohne Liegenschaften (Gesamtverantwortung Strassenrecht, Grundlagen der Verkehrsfinanzierung, strategische Planung neuer Strassen, Aufsicht über die übertragenen Zuständigkeiten an die Städte Zürich und Winterthur, Beitragswesen, Baulinien)
+5. Luftverkehr einschliesslich luftfahrtrechtliche Verfahren des Bundes, Sachplan Verkehr, Teil Infrastruktur Luftfahrt (SIL)
+6. Flughafen einschliesslich Beteiligung an der Flughafen Zürich AG und fluglärmbedingte Entschädigungsverfahren gegen den Kanton (formelle und materielle Enteignungen)
+7. Bewilligung von Anlagen gemäss Seilbahngesetz und kantonale Bewilligungen im Bereich der Personenbeförderung gemäss Personenbeförderungsgesetz
+8. Pflege, Stärkung und Vermarktung des Wirtschaftsstandorts Kanton Zürich
 (Standortförderung)
-7. Administrative Entlastung der Unternehmen
-8. Arbeitsbewilligungen für Ausländerinnen und Ausländer
-9. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen, Sekretariat der tripartiten Kommission (TPK) und Sekretariat des Einigungsamtes
-10. Bekämpfung der Schwarzarbeit (Vollzug BGSA)
-11. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz),
+9. Administrative Entlastung der Unternehmen
+10. Arbeitsbewilligungen für Ausländerinnen und Ausländer
+11. Vollzug der flankierenden Massnahmen zum Personenfreizügigkeitsabkommen, Sekretariat der tripartiten Kommission (TPK) und Sekretariat des Einigungsamtes
+12. Bekämpfung der Schwarzarbeit (Vollzug BGSA)
+13. Arbeitnehmerschutz (betriebliche Unfallverhütung und Gesundheitsschutz),
 Arbeitszeitbewilligungen (Vollzug ArG und UVG)
-12. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
-13. Vollzug des Produktesicherheitsgesetzes und der Gefahrgutbeauftragtenverordnung
-14.28 Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten
+14. Belange des Aussenlärms von Industrie und Gewerbe (Umweltschutzgesetz)
+15. Vollzug des Produktesicherheitsgesetzes und der Gefahrgutbeauftragtenverordnung
+16.28 Vollzug der Bundesgesetzgebung über das Bergführerwesen und Anbieten
 weiterer Risikoaktivitäten
-15. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
-16. Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVG und
-AVIG)
-17. Interinstitutionelle Zusammenarbeit (iiz)
-18. Führung der Arbeitslosenkasse Kanton Zürich
-19. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
-20. Vollzug der Heimarbeitsgesetzgebung des Bundes
-21. Fachstelle für Selbstständigkeit
-1. 4. 20 - 108
+17. Aufsicht über das Konsumkreditgewerbe sowie die private Arbeitsvermittlung und den Personalverleih
+
+1. 1. 21 - 111
 
 27
 
 172.11
-22.
-23.
-24.
-25.
 
 VOG RR
 
-Wohnbauförderung
-Wirtschaftliche Landesversorgung
-Gastgewerbe, Ruhetage und Ladenöffnung
-Aufsicht im Bereich des Bundesgesetzes über den Erwerb von Grundstücken
+18.
+
+Öffentliche Arbeitsvermittlung, Arbeitslosenversicherung (Vollzug AVG und
+AVIG)
+19. Interinstitutionelle Zusammenarbeit (iiz)
+20. Führung der Arbeitslosenkasse Kanton Zürich
+21. Weiterbildungs- und Beschäftigungsprogramme für Personen ohne AVIGAnspruch (EG AVIG)
+22. Vollzug der Heimarbeitsgesetzgebung des Bundes
+23. Fachstelle für Selbstständigkeit
+24. Wohnbauförderung
+25. Wirtschaftliche Landesversorgung
+26. Gastgewerbe, Ruhetage und Ladenöffnung
+27. Aufsicht im Bereich des Bundesgesetzes über den Erwerb von Grundstücken
 durch Personen im Ausland
+28.55 Verwaltung der Top Level Domain «.zuerich»
 
 E. Gesundheitsdirektion32
 1.
@@ -1250,6 +1247,16 @@ F. Bildungsdirektion32
 1.
 2.
 3.
+
+28
+
+Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
+Bildungsplanung, -monitoring und -statistik
+Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
+und Berufs- und Weiterbildung
+
+VOG RR
+
 4.
 5.
 6.
@@ -1258,12 +1265,8 @@ F. Bildungsdirektion32
 9.
 10.
 
-28
+172.11
 
-Bildungswesen, einschliesslich Planung, Controlling und Aufsicht
-Bildungsplanung, -monitoring und -statistik
-Unterrichts- und Beitragswesen in den Bereichen Volksschule, Mittelschulen
-und Berufs- und Weiterbildung
 Aufsicht über die Lehrbetriebe
 Hochschulwesen und -finanzierung
 Wissenschafts- und Bildungsförderung
@@ -1272,18 +1275,14 @@ Berufs-, Studien- und Laufbahnberatung
 Ausbildungsbeiträge (Stipendien und Darlehen)
 Entwicklung, Produktion und Vertrieb von Lehrmitteln
 
-VOG RR
-
-172.11
-
 G. Baudirektion
-1.11 Strasseninfrastruktur (Projektierung und Realisierung; Werterhaltung; Betrieb
-und Unterhalt)
-2.14 Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen, ausgenommen strategische Vorentscheide im Bereich der Strassen
+1.56 Strassen
+2.56 Öffentlicher Grund einschliesslich Bewilligungen und Konzessionen
 3. Planung, Bau und Unterhalt von Hochbauten und technischen Anlagen, Planung und Steuerung des Bestandes und der Nutzung der Betriebsliegenschaften des Kantons sowie der Spezialfonds
 4.32 Bewirtschaftung der Betriebsliegenschaften und der Liegenschaften im Finanzvermögen
-5.14 Liegenschaftengeschäfte
-6. Formelle und materielle Enteignungsrechte (einschliesslich Prozessvertretung bei Fluglärmentschädigungsforderungen) und Landerwerbsgeschäfte
+14
+5. Liegenschaftengeschäfte
+6.56 Formelle und materielle Enteignungsrechte und Landerwerbsgeschäfte
 7. Öffentliches Baurecht
 8. Begutachtungen (zu baulichen Aspekten im Bereich Staats- und weiterer
 Beiträge)
@@ -1301,6 +1300,12 @@ Beiträge)
 20. Schutz vor Naturgefahren
 21. Naturschutz
 22. Bodenschutz
+
+1. 1. 21 - 111
+
+29
+
+172.11
 23. Landwirtschaft einschliesslich Meliorationswesen
 24. Landwirtschaftliche Berufsbildung
 25. Forstwesen
@@ -1309,13 +1314,13 @@ Beiträge)
 28.31 Bergregal
 29.31 Aufsicht über das Zweitwohnungswesen
 
-1. 4. 20 - 108
-
-29
-
-172.11
+30
 
 VOG RR
+
+VOG RR
+
+172.11
 
 Anhang 2: Gliederung der Direktionen
 (§ 59)
@@ -1347,12 +1352,11 @@ d. Amt für Militär und Zivilschutz
 e. Sozialamt
 f.21 Sportamt
 
-30
+1. 1. 21 - 111
 
-VOG RR
+31
 
 172.11
-
 2.2 Weitere Verwaltungseinheiten 22
 a. Passbüro
 b.11 Eichämter
@@ -1370,15 +1374,18 @@ a.39 Kantonale Drucksachen- und Materialzentrale
 4. Volkswirtschaftsdirektion
 4.1 Verwaltungseinheiten mit Amtsstruktur11
 a. Amt für Wirtschaft und Arbeit
-b. Amt für Verkehr
+b.56 Amt für Mobilität
 4.2 Administrativ angegliederte Einheiten
 a. Zürcher Verkehrsverbund ZVV
 
-1. 4. 20 - 108
+32
 
-31
+VOG RR
+
+VOG RR
 
 172.11
+
 5. Gesundheitsdirektion11, 12
 5.1 Verwaltungseinheiten mit Amtsstruktur32
 a. Psychiatrische Universitätsklinik Zürich
@@ -1409,9 +1416,9 @@ f. Amt für Landschaft und Natur
 7.2 Weitere Verwaltungseinheiten
 a.32 Koordination Bau und Umwelt
 
-32
+1. 1. 21 - 111
 
-VOG RR
+33
 
 172.11
 
@@ -1465,7 +1472,7 @@ und Zivilschutz, Sozialamt, Sportamt
 2.238 Passbüro, Gewerbebewilligungen,
 Eichämter
 
-1. 4. 20 - 108
+34
 
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
@@ -1473,20 +1480,19 @@ Verordnungen
 Gesamter Aufgabenbereich, unter Vorbehalt
 abweichender Regelungen in anderen
 Verordnungen
-
-33
 
 172.11
-Verwaltungseinheit
 
 VOG RR
+Verwaltungseinheit
+
 Sachbereiche mit Entscheidungskompetenz
 im eigenen Namen
 
 4. Volkswirtschaftsdirektion11
 4.1 Amt für Wirtschaft und Arbeit
 
-4.2 Amt für Verkehr
+4.2 Amt für Mobilität56
 
 Gesamter Aufgabenbereich, einschliesslich
 Anordnungen betreffend die Erwerbstätigkeit
@@ -1545,15 +1551,18 @@ personalrechtlichen Anordnungen.
 6.1 Hochschulamt
 6.2 Mittelschul- und Berufsbildungsamt
 
-34
+1. 1. 21 - 111
 
 Anordnungen im Vollzug des Fachhochschulgesetzes.
 Gesamter Aufgabenbereich der Mittelschulen
 und der Berufsbildung, soweit das Verordnungsrecht nichts anderes regelt.14
 
+35
+
 172.11
 
 VOG RR
+
 Verwaltungseinheit
 
 Sachbereiche mit Entscheidungskompetenz
@@ -1596,12 +1605,10 @@ Adoptionswesens.
 7.231 Amt für Abfall, Wasser, Energie
 und Luft
 
-1. 4. 20 - 108
+36
 
 a. Anordnungen im Bereich Bodenschutz,
 b. . . .51
 c. . . .51
 Anordnungen im Bereich Luftreinhaltung,
 soweit der Kanton zuständig ist.
-
-35
