@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "625"
 title: "Mietwertverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/51736/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192772/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9789"
 format: "pdf"
 ---
 
 Nr. 625
 Mietwertverordnung
-vom 31. Oktober 2000 (Stand 1. Januar 2020)
+vom 31. Oktober 2000 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 28 Absätze 1b sowie 2–4 des Steuergesetzes vom 22. November 1999 1,
@@ -122,6 +122,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
@@ -137,9 +139,11 @@ Beschlussdatum
 04.07.2017
 04.09.2018
 03.09.2019
+09.12.2020
 20.11.2012
 20.10.2015
 03.09.2019
+09.12.2020
 
 Inkrafttreten
 01.01.2001
@@ -152,9 +156,11 @@ Inkrafttreten
 01.01.2018
 01.01.2019
 01.01.2020
+01.01.2021
 01.01.2013
 01.01.2016
 01.01.2020
+01.01.2021
 
 Änderung
 Erstfassung
@@ -167,8 +173,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
@@ -182,9 +190,11 @@ G 2016-36
 G 2017-081
 G 2018-052
 G 2019-038
+G 2020-099
 G 2012 281
 G 2015 301
 G 2019-038
+G 2020-099
 
 4
 
@@ -205,6 +215,8 @@ Beschlussdatum
 04.09.2018
 03.09.2019
 03.09.2019
+09.12.2020
+09.12.2020
 
 Inkrafttreten
 01.01.2001
@@ -220,6 +232,8 @@ Inkrafttreten
 01.01.2019
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -235,6 +249,8 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 2
+Anhang 1
+Anhang 2
 
 Änderung
 Erstfassung
@@ -245,6 +261,8 @@ Name und Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -265,12 +283,14 @@ G 2017-081
 G 2018-052
 G 2019-038
 G 2019-038
+G 2020-099
+G 2020-099
 
 Nr. 625-A1
 
 1
 Anhang 1
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
 Zuordnung der Gemeinden zu den Gemeindegruppen 1 bis 11
 Gruppe
@@ -315,16 +335,16 @@ Schlierbach
 6
 8
 
-Altwis
 Ballwil
 Beromünster
 Buchrain
 Büron
+Buttisholz
 
-8
 7
 8
 3
+8
 8
 
 Hochdorf
@@ -351,17 +371,17 @@ Sempach
 8
 6
 
-Buttisholz
 Dagmersellen
 Dierikon
 Doppleschwand
 Ebikon
+Egolzwil
 
-8
 8
 3
 8
 2
+8
 
 Knutwil
 Kriens
@@ -387,17 +407,17 @@ Vitznau
 9
 10
 
-Egolzwil
 Eich
 Emmen
 Entlebuch
 Ermensee
+Eschenbach
 
-8
 6
 3
 8
 8
+7
 
 Mauensee
 Meggen
@@ -423,13 +443,12 @@ Willisau
 8
 8
 
-Eschenbach
 EscholzmattMarbach
 Ettiswil
 Fischbach
 Flühli
 
-7
+8
 
 Neuenkirch
 Nottwil
@@ -449,13 +468,11 @@ Zell
 8
 8
 
-Gettnau
 Geuensee
 Gisikon
 Greppen
 Grossdietwil
 
-8
 8
 5
 6
@@ -473,7 +490,6 @@ Romoos
 8
 9
 
-8
 8
 8
 8
@@ -1199,13 +1215,12 @@ Nr. 625-A1
 9
 
 Gemeinden Gruppe 8:
-Aesch, Alberswil, Altbüron, Altishofen, Altwis, Beromünster, Büron, Buttisholz,
-Dagmersellen, Doppleschwand, Egolzwil, Entlebuch, Ermensee, Escholzmatt-Marbach,
-Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle,
-Hildisrieden, Hitzkirch, Hohenrain, Knutwil, Malters, Mauensee, Menznau, Nebikon,
-Pfaffnau, Rain, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schlierbach, Schötz,
-Schüpfheim, Schwarzenberg, Triengen, Wauwil, Werthenstein, Wikon, Willisau,
-Wolhusen, Zell
+Aesch, Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen,
+Doppleschwand, Egolzwil, Entlebuch, Ermensee, Escholzmatt-Marbach, Ettiswil,
+Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hildisrieden, Hitzkirch,
+Hohenrain, Knutwil, Malters, Mauensee, Menznau, Nebikon, Pfaffnau, Rain, Reiden,
+Rickenbach, Roggliswil, Römerswil, Ruswil, Schlierbach, Schötz, Schüpfheim,
+Schwarzenberg, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
 Gebäude erstellt:
 
 1991 oder früher
@@ -1612,15 +1627,15 @@ Nr. 625-A2
 
 1
 Anhang 2
-(Stand 01.01.2020)
+(Stand 01.01.2021)
 
-Mietwertansätze selbstgenutzter landwirtschaftlicher Betriebswohnungen
-ab 2020 (§ 1 Absatz 2)
+Mietwertansätze selbstgenutzter landwirtschaftlicher
+Betriebswohnungen ab 2020 (§ 1 Absatz 2)
 Landwirtschaftlicher Mietwert (Normalbedarf Wohnraum) für Betriebe mit mindestens
-1,0 SAK1 im Talgebiet, 0,8 SAK in der voralpinen Hügelzone und 0,6 SAK im
+1,0 SAK 1 im Talgebiet, 0,8 SAK in der voralpinen Hügelzone und 0,6 SAK im
 Bergebiet:
 Der Mietwert richtet sich nach der eidgenössischen Pachtzinsverordnung vom
-11. Februar 19872 und der Schätzungsanleitung3.
+11. Februar 1987 2 und der Schätzungsanleitung 3.
 Nichtlandwirtschaftlicher Mietwert (übriger Wohnraum) für Betriebe mit unter 1,0 SAK
 im Talgebiet, unter 0,8 SAK in der voralpinen Hügelzone und unter 0,6 SAK im
 Bergebiet:
@@ -1674,13 +1689,13 @@ Doppleschwand, Entlebuch, Escholzmatt-Marbach (Gemeindeteil Escholzmatt),
 Hitzkirch (Gemeindeteil Hämikon), Hasle, Luthern, Romoos, Schlierbach, Schötz
 (Gemeindeteil Ohmstal), Ufhusen
 Gemeinden Gruppe 2
-Aesch, Alberswil, Altbüron, Altishofen (ohne Gemeindeteil Ebersecken), Altwis,
-Ballwil, Beromünster (ohne Gemeindeteil Gunzwil), Buchrain, Büron, Buttisholz,
-Dagmersellen, Dierikon, Egolzwil, Emmen, Ermensee, Escholzmatt-Marbach
-(Gemeindeteil Marbach), Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil,
-Grosswangen, Hergiswil, Hitzkirch (ohne Gemeindeteile Hämikon, Mosen und
+Aesch, Alberswil, Altbüron, Altishofen (ohne Gemeindeteil Ebersecken), Ballwil,
+Beromünster (ohne Gemeindeteil Gunzwil), Buchrain, Büron, Buttisholz, Dagmersellen,
+Dierikon, Egolzwil, Emmen, Ermensee, Escholzmatt-Marbach (Gemeindeteil Marbach),
+Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hergiswil, Hitzkirch
+(ohne Gemeindeteile Hämikon, Mosen und Retschwil), Hohenrain, Honau, Inwil,
+Knutwil, Luzern (Gemeindeteil Littau), Mauensee, Meierskappel, Menznau, Nebikon,
 SAK = Standardarbeitskraft nach Artikel 3 der Landwirtschaftlichen Begriffsverordnung vom 7. Dezember 1998 (SR 910.91)
-2
 SR 221.213.221
 3
 siehe Anhang 1 zur Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 1993
@@ -1689,12 +1704,13 @@ siehe Anhang 1 zur Verordnung über das bäuerliche Bodenrecht vom 4. Oktober 19
 
 2
 
+2
+
 Nr. 625-A2
 
-Retschwil), Hohenrain, Honau, Inwil, Knutwil, Luzern (Gemeindeteil Littau),
-Mauensee, Meierskappel, Menznau, Nebikon, Pfaffnau, Reiden, Rickenbach,
-Roggliswil, Römerswil, Ruswil, Schenkon, Schötz (ohne Gemeindeteil Ohmstal),
-Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell
+Pfaffnau, Reiden, Rickenbach, Roggliswil, Römerswil, Ruswil, Schenkon, Schötz (ohne
+Gemeindeteil Ohmstal), Schüpfheim, Sursee, Triengen, Wauwil, Werthenstein, Wikon,
+Willisau, Wolhusen, Zell
 Gemeinden Gruppe 3
 Adligenswil, Ebikon, Eich, Eschenbach, Gisikon, Hildisrieden, Hitzkirch
 (Gemeindeteile Mosen und Retschwil), Hochdorf, Horw, Kriens, Luzern (ohne
