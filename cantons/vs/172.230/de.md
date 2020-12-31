@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.230"
 title: "Verordnung zur Anerkennung der Diensttreue, Grundausbildung und Pensionierung"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.230/versions/2457/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.230/versions/2910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19500"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zur Anerkennung der Diensttreue, Grundausbildung und Pensionierung
 
-vom 08.02.2012 (Stand 01.01.2018)
+vom 08.02.2012 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 
@@ -54,7 +54,7 @@ verordnet:[^1]
 
 ###### Art. 3 Festlegung der Dienstjubiläen
 
-<sup>1</sup> Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40., und 45. Dienstjubiläums erhält die betroffene Person eine Anerkennung für die beim Staat Wallis geleisteten Dienstjahre. \*
+<sup>1</sup> Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40., und 45. erreichten Dienstjubiläums erhält die betroffene Person eine Anerkennung für die beim Staat Wallis geleisteten Dienstjahre. \*
 
 <sup>2</sup> Als Jubiläumsjahr, welches Anspruch auf eine Anerkennung der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person die bezeichnete Anzahl Dienstjahre erreicht.
 
@@ -64,7 +64,7 @@ verordnet:[^1]
 
 <sup>1</sup> Es werden nur die Dienstjahre berücksichtigt, die in der Walliser Kantonsverwaltung, bei den Kantonalen Schulen im Wallis sowie bei den Justizbehörden des Staates Wallis geleistet wurden. Für die regionalen Arbeitsvermittlungszentren (RAV) werden ebenfalls diejenigen Dienstjahre berücksichtigt, welche für die Periode geleistet wurden, in welcher sie noch nicht Teil des Staates Wallis waren.
 
-<sup>2</sup> Es zählen auch die Dienstjahre, welche bei der Castalie, der Psychiatrischen Strukturen des Mittel- und Unterwallis (IPVR), der Walliser Lungenklinik (CVP) sowie bei der HES-SO Wallis für den Zeitraum als diese Institutionen noch Teil des Staates Wallis waren, geleistet wurden. \*
+<sup>2</sup> Es zählen auch die Dienstjahre, welche bei der Castalie, der Psychiatrischen Strukturen des Mittel- und Unterwallis (IPVR), der Walliser Lungenklinik (CVP), der HES-SO Wallis sowie bei der Pädagogischen Hochschule Wallis (PHVS) für den Zeitraum als diese Institutionen noch Teil des Staates Wallis waren, geleistet wurden. \*
 
 <sup>3</sup> Die Berechnung der Dienstjahre beginnt am ersten Tag der Aufnahme der Tätigkeit unabhängig vom Beschäftigungsgrad.
 
@@ -91,13 +91,13 @@ verordnet:[^1]
 
 <sup>3</sup> Sie werden unabhängig vom jährlichen Ferienanspruch verwaltet und müssen vor dem nächsten Jubiläum bezogen werden.
 
-<sup>4</sup> Es besteht die Möglichkeit, beim 10, 20, 30 und 40 jährigen Dienstjubiläum anstelle der zusätzlichen arbeitsfreien Tage, einen Gutschein im Wert von 800 Franken ausstellen zu lassen. Dieser Gutschein muss im Zusammenhang mit einer Massnahme im Bereich Ausbildung oder Gesundheit stehen. Die Begriffe "Ausbildung und Gesundheit" verstehen sich in einem erweiterten Sinne. \*
+<sup>4</sup> Es besteht die Möglichkeit, beim 10-, 20-, 30- und 40- jährigen erreichten Dienstjubiläum anstelle der zusätzlichen arbeitsfreien Tage, einen Gutschein im Wert von 800 Franken ausstellen zu lassen. Dieser Gutschein muss im Zusammenhang mit einer Massnahme im Bereich Ausbildung oder Gesundheit stehen. Die Begriffe "Ausbildung und Gesundheit" verstehen sich in einem erweiterten Sinne. \*
 
 <sup>5</sup> Der Betrag von 800 Franken kann auf die nächsten zwei Jahre ab Anspruch auf Anerkennung der Dienstjahre aufgeteilt werden.
 
 ###### Art. 6 Form der Anerkennung bei 25 Dienstjahren
 
-<sup>1</sup> Ein besonderes Augenmerk wird auf das 25-jährige Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird.
+<sup>1</sup> Ein besonderes Augenmerk wird auf das 25. erreichte Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird. \*
 
 <sup>2</sup> Die Jubilare erhalten 20 zusätzliche arbeitsfreie Tage, die im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Jubiläums gewährt werden. Sie werden unabhängig vom jährlichen Ferienanspruch verwaltet und müssen vor dem nächsten Dienstjubiläum bezogen werden. \*
 
@@ -123,29 +123,29 @@ verordnet:[^1]
 
 ###### Art. 6a \* Offizielle Feier
 
-<sup>1</sup> Eine offizielle Feier in Anwesenheit des Staatsrates und eine kleine Zwischenmahlzeit werden für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert.
+<sup>1</sup> Ausser unter besonderen Umständen wird eine offizielle Feier in Anwesenheit des Staatsrates sowie eine kleine Zwischenmahlzeit für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert. \*
 
 ###### Art. 7 Alters- und gesundheitsbezogene Pensionierung \*
 
 <sup>1</sup> Bei ihrer Pensionierung infolge Alter oder Gesundheit kommen die Mitarbeitenden in den Genuss einer Anerkennung für die geleisteten Dienste. \*
 
-<sup>2</sup> Sie erhalten einen Gutschein im Wert von 500 Franken. \*
+<sup>2</sup> Sie erhalten eine Anerkennung im Wert von 500 Franken netto. \*
 
-<sup>3</sup> Der Dienstchef der in den Ruhestand tritt, erhält eine zusätzliche Anerkennung im Wert von 1'000 Franken. \*
+<sup>3</sup> Der Dienstchef der in den Ruhestand tritt, erhält eine zusätzliche Anerkennung im Wert von 1'000 Franken netto. \*
 
-<sup>4</sup> Für die Übergabe der gewählten Anerkennung organisiert das betroffene Departement eine kleine Feier, anlässlich derer ein gemeinsames Essen eingenommen wird und die in den Ruhestand tretenden Mitarbeitenden gewürdigt werden. Die Einladung zu dieser Feier wird durch den entsprechenden Departementsvorsteher vorgenommen.
+<sup>4</sup> Für die Anerkennung der geleisteten Dienste organisiert das betroffene Departement ausser unter besonderen Umständen eine Feier, anlässlich derer ein gemeinsames Essen eingenommen wird und die in den Ruhestand tretenden Mitarbeitenden gewürdigt werden. Die Einladung zu dieser Feier wird durch den entsprechenden Departementsvorsteher vorgenommen. \*
 
 <sup>5</sup> Bei Wiederaufnahme der Tätigkeit wird der Tatsache Rechnung getragen, dass dem Mitarbeitenden bereits die in diesem Artikel vorgesehenen Leistungen gewährt wurden. \*
 
 ###### Art. 8 Besondere Situationen
 
-<sup>1</sup> Bei besonderen Umständen können die im Rahmen der Diensttreue und Pensionierung vorgesehenen Anerkennungen in Geld umgewandelt werden, im Rahmen der für die Empfänger B vorgesehenen Bestimmungen. Die Dienststelle für Personalmanagement prüft die Gesuche und gibt ihre Vormeinung ab zugunsten des betreffenden Departementsvorstehers, welcher anschliessend den Entscheid fällt.
+<sup>1</sup> Bei besonderen Umständen können die freien Tage für die Anerkennung in Geld umgewandelt werden, im Rahmen der für die Empfänger B vorgesehenen Bestimmungen. Die Dienststelle für Personalmanagement prüft die Gesuche und gibt ihre Vormeinung ab zugunsten des betreffenden Departementsvorstehers, welcher anschliessend den Entscheid fällt. \*
 
 # 3 Begünstigte B
 
 ###### Art. 9 Festlegung der Dienstjubiläen
 
-<sup>1</sup> Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40. und 45. Dienstjubiläums erhält die betroffene Person eine Anerkennung der Diensttreue für die beim Staat Wallis geleisteten Dienstjahre. \*
+<sup>1</sup> Anlässlich des 5., 10., 15., 20., 25., 30., 35., 40. und 45. erreichten Dienstjubiläums erhält die betroffene Person eine Anerkennung der Diensttreue für die beim Staat Wallis geleisteten Dienstjahre. \*
 
 <sup>2</sup> Als Jubiläumsjahr, welches Anspruch auf eine Anerkennung der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person die bezeichnete Anzahl Dienstjahre erreicht.
 
@@ -169,36 +169,36 @@ verordnet:[^1]
 
 | Dienstjahre | Anerkennung der Diensttreue |
 |---|---|
-| 5 Jahre | Fr. 200 |
-| 10 Jahre | Fr. 500 |
-| 15 Jahre | Fr. 500 |
-| 20 Jahre | Fr. 500 |
-| 30 Jahre | Fr. 500 |
-| 35 Jahre | Fr. 500 |
-| 40 Jahre | Fr. 500 |
-| 45 Jahre \* | Fr. 500 |
+| 5 Jahre | 200 Franken netto \* |
+| 10 Jahre | 500 Franken netto \* |
+| 15 Jahre | 500 Franken netto \* |
+| 20 Jahre | 500 Franken netto \* |
+| 30 Jahre | 500 Franken netto \* |
+| 35 Jahre | 500 Franken netto \* |
+| 40 Jahre | 500 Franken netto \* |
+| 45 Jahre \* | 500 Franken netto \* |
 
-<sup>2</sup> Der Betrag wird im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Dienstjubiläums gewährt. Wenn dieser höher als 50 Prozent ist, wird der gesamte Betrag der Anerkennung der Diensttreue zugesprochen. Wenn dieser 50 Prozent oder tiefer ist, so wird der Betrag der Anerkennung der Diensttreue zur Hälfte zugesprochen.
+<sup>2</sup> Der Betrag wird im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Dienstjubiläums gewährt. Wenn dieser höher als 50 Prozent ist, wird der gesamte Betrag der Anerkennung der Diensttreue zugesprochen. Wenn dieser 50 Prozent oder tiefer ist, so wird der Betrag der Anerkennung der Diensttreue zur Hälfte zugesprochen. \*
 
 ###### Art. 12 Form der Anerkennung bei 25 Dienstjahren
 
-<sup>1</sup> Ein besonderes Augenmerk wird auf das 25-jährige Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird.
+<sup>1</sup> Ein besonderes Augenmerk wird auf das 25. erreichte Dienstjubiläum gerichtet, welches als besonderes Ereignis in einer beruflichen Laufbahn angesehen wird. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Jubilaren erhalten einen Betrag von 3'000 Franken. Der Betrag wird im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Dienstjubiläums gewährt. Wenn dieser höher als 50 Prozent ist, wird der gesamte Betrag der Anerkennung der Diensttreue zugesprochen, d.h. 3'000 Franken. Wenn dieser 50 Prozent oder tiefer ist, so wird der Betrag der Anerkennung der Diensttreue zur Hälfte zugesprochen, d.h. 1'500 Franken.
+<sup>3</sup> Die Jubilaren erhalten einen Betrag von 3'000 Franken netto. Der Betrag wird im Verhältnis zum Beschäftigungsgrad zum Zeitpunkt des Dienstjubiläums gewährt. Wenn dieser höher als 50 Prozent ist, wird der gesamte Betrag der Anerkennung der Diensttreue zugesprochen, d.h. 3'000 Franken netto. Wenn dieser 50 Prozent oder tiefer ist, so wird der Betrag der Anerkennung der Diensttreue zur Hälfte zugesprochen, d.h. 1'500 Franken netto. \*
 
 ###### Art. 12a \* Offizielle Feier
 
-<sup>1</sup> Eine offizielle Feier in Anwesenheit des Staatsrates und eine kleine Zwischenmahlzeit werden für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert.
+<sup>1</sup> Ausser unter besonderen Umständen wird eine offizielle Feier in Anwesenheit des Staatsrates sowie eine kleine Zwischenmahlzeit für die gemäss im protokollarischen Leitfaden aufgeführten Jubilare organisiert. \*
 
 ###### Art. 13 Alters- und gesundheitsbezogene Pensionierung \*
 
 <sup>1</sup> Bei ihrer Pensionierung infolge Alter oder Gesundheit kommen die betroffenen Lehrpersonen in den Genuss einer Anerkennung für die geleisteten Dienste. \*
 
-<sup>2</sup> Sie erhalten einen Gutschein im Wert von 500 Franken. \*
+<sup>2</sup> Sie erhalten eine Anerkennung im Wert von 500 Franken netto. \*
 
-<sup>3</sup> Für die Übergabe der gewählten Anerkennung organisiert das Bildungsdepartement eine kleine Feier, anlässlich derer ein gemeinsames Essen eingenommen wird und die Lehrpersonen gewürdigt werden. Die Einladung zu dieser Feier wird durch den Departementsvorsteher vorgenommen. \*
+<sup>3</sup> Für die Anerkennung der geleisteten Dienste organisiert das für die Bildung zuständige Departement, ausser unter besonderen Umständen, eine Feier, anlässlich derer ein gemeinsames Essen eingenommen wird und die Lehrpersonen gewürdigt werden. Die Einladung zu dieser Feier wird durch den Departementsvorsteher vorgenommen. \*
 
 <sup>4</sup> Bei Wiederaufnahme der Tätigkeit wird der Tatsache Rechnung getragen, dass dem Mitarbeitenden bereits die in diesem Artikel vorgesehenen Leistungen gewährt wurden. \*
 
@@ -210,7 +210,7 @@ verordnet:[^1]
 
 ###### Art. 15 Festlegung des Dienstjubiläums
 
-<sup>1</sup> Anlässlich des 30. Dienstjahrs erhalten die Jubilare eine Anerkennung der Diensttreue für die geleistete Tätigkeit.
+<sup>1</sup> Anlässlich des 30. erreichten Dienstjubiläums erhalten die betroffene Personen eine Anerkennung der Diensttreue für die die beim Staat Wallis geleisteten Dienstjahre. \*
 
 <sup>2</sup> Als Jahr des Dienstjubiläums, welches Anspruch auf eine Anerkennung der Diensttreue gibt, wird jenes Ziviljahr betrachtet, in welchem die Person die bezeichnete Anzahl Dienstjahre erreicht.
 
@@ -224,39 +224,39 @@ verordnet:[^1]
 
 ###### Art. 17 Form der Anerkennung
 
-<sup>1</sup> Die Jubilaren erhalten einen Gutschein im Wert von 400 Franken. \*
+<sup>1</sup> Die Jubilaren erhalten eine Anerkennung im Wert von 400 Franken netto. \*
 
 <sup>2</sup> Die erwähnte Anerkennung der Diensttreue wird unabhängig vom Beschäftigungsgrad gewährt.
 
 ###### Art. 18 Austritt
 
-<sup>1</sup> Nach Beendigung ihrer Tätigkeit erhalten die Begünstigten C einen Gutschein im Wert von 400 Franken für die dem Staat Wallis erwiesenen Dienste, falls sie ihre Tätigkeit während mindestens 12 Jahren ausgeübt haben und falls sie nicht bereits eine Anerkennung der Diensttreue für 30 Dienstjahre erhalten haben. \*
+<sup>1</sup> Nach Beendigung ihrer Tätigkeit erhalten die Begünstigten C eine Anerkennung im Wert von 400 Franken netto für die dem Staat Wallis erwiesenen Dienste, falls sie ihre Tätigkeit während mindestens 12 Jahren ausgeübt haben und falls sie nicht bereits eine Anerkennung der Diensttreue für 30 Dienstjahre erhalten haben. \*
 
 # 5 Begünstigte D
 
 ###### Art. 19 Berechtigte
 
-<sup>1</sup> Die Begünstigten D sind die Präsidenten der kantonalen Kommissionen, welche vom Staatsrat ernannt wurden und welche ihre Tätigkeit als Präsident während mindestens zwölf Jahren ausgeübt haben, mit Ausnahme des Personals der Kantonsverwaltung und des Lehrpersonals.
+<sup>1</sup> Die Begünstigten D sind die Präsidenten der kantonalen Kommissionen, welche vom Staatsrat ernannt wurden und welche ihre Tätigkeit als Präsident während mindestens 12 Jahren ausgeübt haben, mit Ausnahme des Personals der Kantonsverwaltung und des Lehrpersonals des Kantons. \*
 
 ###### Art. 20 Austritt
 
-<sup>1</sup> Bei ihrem Austritt erhalten die Begünstigten D einen Gutschein im Wert von 200 Franken als Zeichen der Anerkennung für die dem Staat Wallis erwiesenen Dienste. \*
+<sup>1</sup> Bei ihrem Austritt erhalten die Begünstigten D eine Anerkennung im Wert von 200 Franken netto als Zeichen der Anerkennung für die dem Staat Wallis erwiesenen Dienste. \*
 
 # 6 Begünstigte E
 
 ###### Art. 21 Form der Anerkennung
 
-<sup>1</sup> Die Begünstigten E erhalten einen Gutschein im Wert von 200 Franken wenn sie ihre Ausbildung erfolgreich abgeschlossen haben. \*
+<sup>1</sup> Die Begünstigten E erhalten eine Anerkennung im Wert von 200 Franken netto wenn sie ihre Ausbildung erfolgreich abgeschlossen haben. \*
 
 ###### Art. 22 Ausserordentliche Anerkennung
 
-<sup>1</sup> Eine ausserordentliche Anerkennung in der Höhe von 400 Franken wird an den besten Lernenden, den besten EMVS-Praktikanten sowie an den besten BM-W Praktikanten verliehen. Die Person mit dem besten Gesamtdurchschnitt gilt als bester Lernender oder Praktikant. \*
+<sup>1</sup> Eine ausserordentliche Anerkennung in der Höhe von 400 Franken netto wird an den besten Lernenden, den besten EMVS-Praktikanten sowie an den besten BM-W Praktikanten verliehen. Die Person mit dem besten Gesamtdurchschnitt gilt als bester Lernender oder Praktikant. \*
 
 ###### Art. 23 Offizielle Feier
 
 <sup>1</sup> Am Ende eines Schuljahres kann in Anwesenheit eines Staatsratsmitgliedes eine offizielle Feier und eine kleine Zwischenmahlzeit organisiert werden. \*
 
-<sup>2</sup> Gegebenfalls organisiert das zuständige Departement, durch die Dienststelle für Personalmanagement, die Feier und übernimmt sämtliche anfallenden Kosten (insbesondere Mahlzeiten, Gutscheine). \*
+<sup>2</sup> Gegebenfalls organisiert das zuständige Departement, durch die Dienststelle für Personalmanagement, die Feier und übernimmt sämtliche anfallenden Kosten (insbesondere Mahlzeiten, Animation, Anerkennung). \*
 
 ###### Art. 24 Anerkennung vom Dienstchef
 
@@ -274,7 +274,7 @@ verordnet:[^1]
 
 ###### Art. 27 Dienststelle für Personalmanagement
 
-<sup>1</sup> Die Dienststelle für Personalmanagement stellt die Verwaltung des Budgets für die Gutscheine und die Verwaltung der Personendaten der Kantonsverwaltung sicher und unterstützt die Dienstchefs in der Erfüllung ihrer Aufgaben. Sie koordiniert die verschiedenen Tätigkeiten und arbeitet mit den anderen Dienststellen zusammen, insbesondere mit der Staatskanzlei und der Sektion Gehälter.
+<sup>1</sup> Die Dienststelle für Personalmanagement stellt die Überweisung der Anerkennung sowie die Verwaltung der Personendaten der Kantonsverwaltung sicher und unterstützt die Dienstchefs in der Erfüllung ihrer Aufgaben. Sie koordiniert die verschiedenen Tätigkeiten und arbeitet mit den anderen Dienststellen zusammen, insbesondere mit der Staatskanzlei. \*
 
 <sup>2</sup> Sie ist verantwortlich für die Organisation der Feier der Begünstigten E.
 
@@ -298,7 +298,9 @@ verordnet:[^1]
 
 ###### Art. 32 Verschiedene Bestimmungen
 
-<sup>1</sup> Falls die Begünstigten dies wünschen, können die jeweiligen Beträge auch einer Institution nach ihrer Wahl überwiesen werden.
+<sup>1</sup> \*
+
+<sup>2</sup> Die gesetzlichen Bestimmungen über Sozialversicherungsabgaben und die Besteuerung sind auf die Beträge der Anerkennungen, die die Begünstigten erhalten, anwendbar. \*
 
 ###### Art. 33 Schlussbestimmungen und Inkrafttreten
 
@@ -353,6 +355,41 @@ CSW BO/Abl. 7/2012
 | 20.06.2018 | 01.01.2018 | Art. 29 | Titel geändert | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.01.2018 | Art. 29 Abs. 1 | geändert | BO/Abl. 26/2018 |
 | 20.06.2018 | 01.01.2018 | Art. 31 Abs. 1 | geändert | BO/Abl. 26/2018 |
+| 02.06.2021 | 01.01.2021 | Art. 3 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 4 Abs. 2 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 5 Abs. 4 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 6 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 6a Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 7 Abs. 2 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 7 Abs. 3 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 7 Abs. 4 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 8 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 9 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "5 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "10 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "15 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "20 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "30 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "35 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "40 Jahre" / "Anerkennung der Diensttreue" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 1, Tabelle, "45 Jahre" / "" | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 11 Abs. 2 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 12 Abs. 3 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 12a Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 13 Abs. 2 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 13 Abs. 3 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 15 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 17 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 18 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 19 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 20 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 21 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 22 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 23 Abs. 2 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 27 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 32 Abs. 1 | geändert | RO/AGS 2021-072 |
+| 02.06.2021 | 01.01.2021 | Art. 32 Abs. 2 | eingefügt | RO/AGS 2021-072 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -363,41 +400,76 @@ CSW BO/Abl. 7/2012
 | Art. 2 Abs. 1, e) | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 2 Abs. 1, e), 1. | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 3 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 3 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 4 Abs. 2 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 4 Abs. 2 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 5 Abs. 1, Tabelle, "45 Jahre" | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
 | Art. 5 Abs. 4 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 5 Abs. 4 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 6 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 6 Abs. 2 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 6 Abs. 2, a) | 20.06.2018 | 01.01.2018 | aufgehoben | BO/Abl. 26/2018 |
 | Art. 6 Abs. 2, b) | 20.06.2018 | 01.01.2018 | aufgehoben | BO/Abl. 26/2018 |
 | Art. 6 Abs. 3 | 20.06.2018 | 01.01.2018 | aufgehoben | BO/Abl. 26/2018 |
 | Art. 6a | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
+| Art. 6a Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 7 | 20.06.2018 | 01.01.2018 | Titel geändert | BO/Abl. 26/2018 |
 | Art. 7 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 7 Abs. 2 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 7 Abs. 2 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 7 Abs. 3 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 7 Abs. 3 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 7 Abs. 4 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 7 Abs. 5 | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
+| Art. 8 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 9 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 9 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 9 Abs. 4 | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
 | Art. 10 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 11 Abs. 1, Tabelle, "5 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "10 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "15 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "20 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "30 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "35 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 1, Tabelle, "40 Jahre" / "Anerkennung der Diensttreue" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 11 Abs. 1, Tabelle, "45 Jahre" | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
+| Art. 11 Abs. 1, Tabelle, "45 Jahre" / "" | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 11 Abs. 2 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 12 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 12 Abs. 2 | 20.06.2018 | 01.01.2018 | aufgehoben | BO/Abl. 26/2018 |
+| Art. 12 Abs. 3 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 12a | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
+| Art. 12a Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 13 | 20.06.2018 | 01.01.2018 | Titel geändert | BO/Abl. 26/2018 |
 | Art. 13 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 13 Abs. 2 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 13 Abs. 2 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 13 Abs. 3 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 13 Abs. 3 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 13 Abs. 4 | 20.06.2018 | 01.01.2018 | eingefügt | BO/Abl. 26/2018 |
+| Art. 15 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 17 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 17 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 18 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 18 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 19 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 20 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 20 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 21 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 21 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 22 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 22 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 23 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 23 Abs. 2 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 23 Abs. 2 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 24 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 25 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 27 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
 | Art. 29 | 20.06.2018 | 01.01.2018 | Titel geändert | BO/Abl. 26/2018 |
 | Art. 29 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 31 Abs. 1 | 20.06.2018 | 01.01.2018 | geändert | BO/Abl. 26/2018 |
+| Art. 32 Abs. 1 | 02.06.2021 | 01.01.2021 | geändert | RO/AGS 2021-072 |
+| Art. 32 Abs. 2 | 02.06.2021 | 01.01.2021 | eingefügt | RO/AGS 2021-072 |
 
 [^1]: Jede Bezeichnung der Person, des Statuts oder der Funktion in der vorliegenden Verordnung gilt in gleicher Weise für Mann oder Frau.
