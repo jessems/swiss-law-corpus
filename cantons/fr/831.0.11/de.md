@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/5552/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.11/versions/6622/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsreglement zum Sozialhilfegesetz
 
 (ARSHG)
 
-vom 30.11.1999 (Fassung in Kraft getreten am 01.08.2012)
+vom 30.11.1999 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -160,6 +160,18 @@ beschliesst:
 
 <sup>1</sup> Als Betriebskosten der Sozialdienste gelten auch die Personalkosten.
 
+###### Art. 21a Bericht über die soziale Situation und die Armut
+
+<sup>1</sup> Die Daten, die von den Stellen nach Artikel 34d Abs. 1 SHG zu übermitteln sind, werden in Anhang 1 dieses Reglements aufgezählt.
+
+<sup>2</sup> Im Einvernehmen mit den anderen betroffenen Stellen legt das Kantonale Sozialamt die Referenzperioden und Fristen für die Übermittlung der Daten fest. Die Zusammenarbeit kann in einer Vereinbarung zwischen den betroffenen Stellen spezifiziert werden.
+
+<sup>3</sup> Die Datenübermittlung zur Erarbeitung des Berichts findet in Absprache mit dem Amt für Informatik und Telekommunikation über angemessene technische und organisatorische Massnahmen statt, welche die Datensicherheit gewährleisten (Verfügbarkeit, Integrität und Vertraulichkeit). Die Daten werden in Datenspeichern bearbeitet und aufbewahrt, deren Zugänge über Schnittstellen geschützt und auditierbar sind.
+
+<sup>4</sup> Das Amt für Statistik ernennt die Mitarbeiterinnen und Mitarbeiter, die im Amt zur Datenbearbeitung befugt sind. Sie unterliegen für Steuerdaten im eigentlichen Sinne dem Steuergeheimnis.
+
+<sup>5</sup> Die Datennutzung betrifft die Erarbeitung des Berichts.
+
 ###### Art. 22 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Das Ausführungsreglement vom 20. September 1993 zum Sozialhilfegesetz (SGF 831.0.11) wird aufgehoben.
@@ -169,6 +181,113 @@ beschliesst:
 <sup>1</sup> Dieses Reglement tritt am 1. Januar 2000 in Kraft.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
+
+# A1 ANHANG 1 – Daten, die für den Bericht über die soziale Situation und die Armut zu übermitteln sind (Art. 21a)
+
+###### Art. A1-1 Daten des Amts für Bevölkerung und Migration
+
+<sup>1</sup> Das Amt für Bevölkerung und Migration übermittelt folgende Daten (FriPers-Daten):
+
+- 1. Name, Nachname, amtlicher Name, Name in ausländischem Pass, Ledigname, Allianzname, Aliasname, anderer Name
+- 2. Vorname, Rufname
+- 3. Demografische Daten: Geburtsdatum und Geburtsort, Geschlecht, Zivilstand, Todesdatum, Zivilstandsereignis
+- 4. Staatsangehörigkeit
+- 5. Meldeverhältnis: Meldegemeinde, Meldeverhältnis, Wegzugsdatum und Zielort, Zuzugsdatum und Herkunftsort, Nebenwohnsitz bei Meldeverhältnis Hauptwohnsitz und Hauptwohnsicht bei Meldeverhältnis Nebenwohnsitz
+- 6. Adresse und Haushalt: Zustelladresse, Wohnadresse, Gebäudeidentifikator, Wohnungsidentifikator, Haushaltsart, Umzugsdatum
+- 7. Weitere Merkmale: Korrespondenzsprache, Haushaltsnummer, Konfessionszugehörigkeit, Muttersprache
+- 8. Identität der Ehegattin oder des Ehegatten oder der eingetragenen Partnerin/des eingetragenen Partners: Name, Vorname, Geburtsdatum, Geschlecht
+- 9. Identität der minderjährigen Kinder: Vorname, Geburtsdatum und Geburtsort, Geschlecht
+- 10. AHV-Versichertennummer
+- 11. Abstammung: Name und Vorname des Vaters, Name und Vorname der Mutter
+- 12. Heimatort oder Ausländerkategorie
+
+###### Art. A1-2 Daten des Kantonalen Sozialamts
+
+<sup>1</sup> Das Kantonale Sozialamt übermittelt folgende Daten (Sozialhilfe):
+
+- 1. Name
+- 2. Vorname
+- 3. Geburtsdatum
+- 4. Aktenheftnummer SHG
+- 5. Wohngemeinde
+- 6. Geschlecht
+- 7. AHV-Versichertennummer
+- 8. Zivilstand
+- 9. Staatsangehörigkeit
+- 10. Art der Aufenthaltsbewilligung
+- 11. Gesamtbetrag Sozialhilfe
+
+###### Art. A1-3 Daten der Kantonalen Sozialversicherungsanstalt
+
+<sup>1</sup> Die Kantonale Sozialversicherungsanstalt übermittelt folgende Daten (Daten bezüglich AHV/IV-Ergänzungsleistungen):
+
+- 1. AHV-Versichertennummer
+- 2. Name
+- 3. Vorname
+- 4. Geburtsdatum (Monat/Jahr)
+- 5. Rentenart
+- 6. Datum Beginn Ergänzungsleistungen
+- 7. Gemeinde des zivilrechtlichen Wohnsitzes
+- 8. Betrag der Ergänzungsleistung einschliesslich Prämienpauschale Krankenversicherung
+- 9. Heim (bei Heimaufenthalt)
+
+###### Art. A1-4 Daten des Amts für Ausbildungsbeiträge
+
+<sup>1</sup> Das Amt für Ausbildungsbeiträge übermittelt folgende Daten:
+
+- 1. Wohnsitz Ausland
+- 2. Geburtsdatum
+- 3. Studienstufe
+- 4. Erstausbildung
+- 5. Identifikator der Ausbildung
+- 6. Ausbildungsstufe
+- 7. Ausbildungsort
+- 8. Typ des Identifikators der Bildungsinstitution
+- 9. Code der Bildungsinstitution
+- 10. Identifikator der Bildungsinstitution
+- 11. Name der Bildungsinstitution
+- 12. Berufsmaturität während der beruflichen Grundbildung
+- 13. Staatsangehörigkeit
+- 14. Bezügeridentifikator
+- 15. Typ des Bezügeridentifikators
+- 16. Wohnsitz (Code amtliches und historisiertes Gemeindeverzeichnis)
+- 17. Ausländerkategorie
+- 18. Geschlecht
+- 19. Form der Ausbildungsbeiträge
+- 20. Identifikator des Ausbildungsbeitrags
+- 21. Höhe der Ausbildungsbeiträge
+
+###### Art. A1-5 Daten der Kantonalen Steuerverwaltung
+
+<sup>1</sup> Die Kantonale Steuerverwaltung übermittelt folgende Daten:
+
+- 1. Identität der Person (Name, Vorname, Geburtsdatum, AHV-Versichertennummer und Steuernummer)
+- 2. Zivilrechtlicher Wohnsitz
+- 3. Steuergemeinde
+- 4. Zivilstand gemäss Kantonaler Steuerverwaltung
+- 5. Anzahl deklarierte Kinder
+- 6. Anzahl abzugsberechtigte Kinder
+- 7. Unterstützungsbedürftige Personen
+- 8. Anzahl Tage der Steuerpflicht
+- 9. Einkommen aus unselbständiger Tätigkeit (Codes 1.110 bis 1.130)
+- 10. Einkommen aus selbständiger Tätigkeit (Codes 1.210, 1.220)
+- 11. Erwerb aus landwirtschaftlicher Tätigkeit (Codes 1.310, 1.330)
+- 12. Andere Erwerbseinkommen (Codes 1.410, 1.420)
+- 13. Erwerbsausfallentschädigungen (Codes 1.510 bis 1.530)
+- 14. Berufsauslagen (Codes 2.110 bis 2.510)
+- 15. Renten und Pensionen aus 1., 2. und 3. Säule (Codes 3.110 bis 3.140)
+- 16. Erhaltene Unterhaltsbeiträge (Code 3.150)
+- 17. Liegenschaftserträge (Codes 3.310 bis 3.350)
+- 18. Steuerwert der Immobilien (Codes 3.310 und 3.320)
+- 19. Total der Einkommen und Vermögen (Code 3.910)
+- 20. Pauschalabzug Krankenversicherung (Code 4.110)
+- 21. Private und geschäftliche Schuldzinsen und Schulden (Codes 4.210, 4.220)
+- 22. Bezahlte Unterhaltsbeiträge (Code 4.340)
+- 23. AHV-Beiträge nichterwerbstätiger Personen (Code 4.350)
+- 24. Netto-Einkommen und -Vermögen vor Abzug für bescheidenes Einkommen (Code 6.910)
+- 25. Vermögenssteuerbetrag
+- 26. Einkommenssteuerbetrag
+- 27. Gesamtsteuerbetrag
 
 BL/AGS 1999 f 523 / d 534
 
@@ -189,6 +308,13 @@ BL/AGS 1999 f 523 / d 534
 | 02.07.2012 | Art. 12 | aufgehoben | 01.08.2012 | 2012_058 |
 | 02.07.2012 | Art. 13 | aufgehoben | 01.08.2012 | 2012_058 |
 | 06.07.2012 | Art. 12 | geändert | 01.01.2000 | 2012/27 |
+| 03.11.2020 | Art. 21a | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Abschnitt A1 | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Art. A1-1 | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Art. A1-2 | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Art. A1-3 | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Art. A1-4 | eingefügt | 01.01.2021 | 2020_144 |
+| 03.11.2020 | Art. A1-5 | eingefügt | 01.01.2021 | 2020_144 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -207,3 +333,10 @@ BL/AGS 1999 f 523 / d 534
 | Art. 17 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 18 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 19 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 21a | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Abschnitt A1 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. A1-1 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. A1-2 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. A1-3 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. A1-4 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
+| Art. A1-5 | eingefügt | 03.11.2020 | 01.01.2021 | 2020_144 |
