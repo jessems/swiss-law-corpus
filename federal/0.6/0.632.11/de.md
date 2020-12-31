@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2020-01-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20200121/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20200121-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>über das Harmonisierte System zur Bezeichnun
 
 Abgeschlossen in Brüssel am 14. Juni 1983 <br>Von der Bundesversammlung genehmigt am 10. Juni 1986[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987 <br>In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 21. Januar 2020)
+(Stand am 1. Januar 2021)
 
 *Präambel*
 
@@ -140,13 +140,19 @@ Der Ausschuss für das Harmonisierte System nimmt unter Berücksichtigung der Be
 
 <sup>2.</sup> Administrative Beschlüsse des Ausschusses für das Harmonisierte System, die Auswirkungen auf den Haushalt haben, bedürfen der Genehmigung durch den Rat.
 
-###### Art. 8 Aufgaben des Rates
+###### Art. 8[^4] Aufgaben des Rates und Überprüfungsverfahren
 
-<sup>1.</sup> Der Rat prüft die vorn Ausschuss für das Harmonisierte System ausgearbeiteten Vorschläge zur Änderung dieses Übereinkommens und empfiehlt sie den Vertragsparteien gemäss dem Verfahren des Artikels 16, falls nicht ein Mitgliedstaat des Rates, der Vertragspartei dieses Übereinkommens ist, beantragt, dass alle oder ein Teil der betreffenden Vorschläge zur erneuten Prüfung an den Ausschuss zurückgewiesen werden.
+<sup>1.</sup> Der Rat prüft die vom Ausschuss für das Harmonisierte System ausgearbeiteten Vorschläge zur Änderung dieses Übereinkommens und empfiehlt sie den Vertragsparteien gemäss dem Verfahren des Artikels 16, falls nicht ein Mitgliedstaat des Rates, der Vertragspartei dieses Übereinkommens ist, beantragt, dass alle oder ein Teil der betreffenden Vorschläge zur erneuten Prüfung an den Ausschuss zurückgewiesen werden.
 
-<sup>2.</sup> Die Erläuterungen, die Einreihungsavise, die sonstigen Stellungnahmen über die Auslegung des Harmonisierten Systems und die Empfehlungen zur Gewährleistung einer einheitlichen Auslegung und Anwendung des Harmonisierten Systems, die gemäss Artikel 7 Absatz 1 im Verlauf einer Sitzung des Ausschusses für das Harmonisierte System ausgearbeitet worden sind, gelten als vom Rat genehmigt, wenn vor Ende des zweiten Monats, der demjenigen folgt, in dem diese Sitzung geschlossen wurde, keine Vertragspartei dieses Übereinkommens dem Generalsekretär notifiziert hat, dass sie beantragt, die Frage sei dem Rat zu unterbreiten.
+<sup>2.</sup> Unter Vorbehalt der Absätze 3‒6 dieses Artikels kann jede Vertragspartei dieses Übereinkommens in Bezug auf die Erläuterungen, die Einreihungsavise, die sonstigen Stellungnahmen über die Auslegung des Harmonisierten Systems und die Empfehlungen zur Gewährleistung einer einheitlichen Auslegung und Anwendung des Harmonisierten Systems, die vom Ausschuss für das Harmonisierte System ausgearbeitet worden sind, beantragen, dass i) die Frage durch den Ausschuss für das Harmonisierte System überprüft oder ii) dem Rat unterbreitet wird. Keine Vertragspartei kann beantragen, dass eine Frage nach diesem Absatz durch den Ausschuss für das Harmonisierte System überprüft oder dem Rat unterbreitet wird, wenn die Frage bereits zweimal durch den Ausschuss für das Harmonisierte System überprüft worden ist.
 
-<sup>3.</sup> Wenn eine Frage gemäss den Bestimmungen des Absatzes 2 dieses Artikels dem Rat unterbreitet wurde, genehmigt er die besagten Erläuterungen, Einreihungsavise, sonstigen Stellungnahmen oder Empfehlungen, falls nicht ein Mitgliedstaat des Rates, der Vertragspartei dieses Übereinkommens ist, beantragt, sie gesamthaft oder zum Teil an den Ausschuss zur erneuten Prüfung zurückzuweisen.
+<sup>3.</sup> Die Erläuterungen, die Einreihungsavise, die sonstigen Stellungnahmen über die Auslegung des Harmonisierten Systems und die Empfehlungen zur Gewährleistung einer einheitlichen Auslegung und Anwendung des Harmonisierten Systems, die gemäss Artikel 7 Absatz 1 im Verlauf einer Sitzung des Ausschusses für das Harmonisierte System ausgearbeitet worden sind, gelten als vom Rat genehmigt, wenn bis Ende des zweiten Monats, der demjenigen folgt, in dem diese Sitzung geschlossen wurde, keine Vertragspartei dieses Übereinkommens dem Generalsekretär einen Antrag gemäss Absatz 2 dieses Artikels, dass eine Frage durch den Ausschuss für das Harmonisierte System zu überprüfen oder dem Rat zu unterbreiten sei, notifiziert hat.
+
+<sup>4.</sup> Wird eine Frage gemäss den Bestimmungen des Absatzes 2 dieses Artikels dem Rat unterbreitet, genehmigt er die besagten Erläuterungen, Einreihungsavise, sonstigen Stellungnahmen oder Empfehlungen, falls nicht ein Mitgliedstaat des Rates, der Vertragspartei dieses Übereinkommens ist, beantragt, sie gesamthaft oder zum Teil an den Ausschuss für das Harmonisierte System zur erneuten Prüfung zurückzuweisen.
+
+<sup>5.</sup> Der Ausschuss für das Harmonisierte System prüft eine Frage, deren Überprüfung gemäss den Absätzen 2‒4 dieses Artikels beantragt worden ist, an der ersten Sitzung nach deren Rückweisung und trifft an dieser Sitzung einen Entscheid, soweit die Umstände nichts anderes erfordern.
+
+<sup>6.</sup> Gemäss den Bestimmungen des Absatzes 2 dieses Artikels kann der Ausschuss für das Harmonisierte System Erläuterungen, Einreihungsavise, sonstige Stellungnahmen über die Auslegung des Harmonisierten Systems oder Empfehlungen zum Harmonisierten System nach ihrer ersten Ausarbeitung durch den Ausschuss für das Harmonisierte System höchstens zweimal überprüfen.
 
 ###### Art. 9 Zollansätze
 
@@ -186,7 +192,7 @@ Jeder Staat oder jede Zoll‑ oder Wirtschaftsunion, welcher oder welche die Vor
 
 ###### Art. 13 Inkrafttreten
 
-1.[^4] Dieses Übereinkommen tritt am 1. Januar in Kraft, der nach mindestens drei Monaten unmittelbar auf das Datum folgt, an welchem mindestens siebzehn der vorstehend in Artikel 11 genannten Staaten oder Zoll‑ oder Wirtschaftsunionen das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikations‑ oder Beitrittsurkunden hinterlegt haben, jedoch nicht vor dem 1. Januar 1988.
+1.[^5] Dieses Übereinkommen tritt am 1. Januar in Kraft, der nach mindestens drei Monaten unmittelbar auf das Datum folgt, an welchem mindestens siebzehn der vorstehend in Artikel 11 genannten Staaten oder Zoll‑ oder Wirtschaftsunionen das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder ihre Ratifikations‑ oder Beitrittsurkunden hinterlegt haben, jedoch nicht vor dem 1. Januar 1988.
 
 <sup>2.</sup> Für jeden Staat oder jede Zoll‑ oder Wirtschaftsunion, welcher oder welche dieses Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet, es ratifiziert oder ihm beitritt, nachdem die in Absatz 1 dieses Artikels festgelegte Mindestanzahl erreicht worden ist, tritt dieses Übereinkommen am 1. Januar in Kraft, der innerhalb einer Frist von mindestens zwölf Monaten und höchstens vierundzwanzig Monaten auf das Datum folgt, an welchem dieser Staat oder diese Zoll‑ oder Wirtschaftsunion, ohne ein früheres Datum zu bezeichnen, das Übereinkommen ohne Ratifikationsvorbehalt unterzeichnet oder die Ratifikations‑ oder Beitrittsurkunde hinterlegt hat. Das Datum des Inkrafttretens nach den Bestimmungen dieses Absatzes darf jedoch nicht vor dem in Absatz 1 dieses Artikels bestimmten Datum liegen.
 
@@ -246,7 +252,7 @@ Der Generalsekretär notifiziert den Vertragsparteien, den anderen Signatarstaat
 
 ###### Art. 20 Registrierung bei den Vereinten Nationen
 
-Dieses Übereinkommen wird gemäss Artikel 102 der Charta der Vereinten Nationen[^5] auf Antrag des Generalsekretärs des Rates beim Sekretariat der Vereinten Nationen registriert.
+Dieses Übereinkommen wird gemäss Artikel 102 der Charta der Vereinten Nationen[^6] auf Antrag des Generalsekretärs des Rates beim Sekretariat der Vereinten Nationen registriert.
 
 *Zu Urkund dessen*haben die dazu ordnungsgemäss bevollmächtigten Unterzeichner dieses Übereinkommen unterzeichnet.
 
@@ -439,5 +445,6 @@ Geltungsbereich am 21. Januar 2020
 [^1]: AS 1987 2685
 [^2]: AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt (AS 1988 1299).
 [^3]: SR 0.631.121.2
-[^4]: Fassung gemäss Art. 1 des Änderungsprot. vom 24. Juni 1986, in Kraft für die Schweiz seit 1. Jan. 1988 (AS 1987 2699).
-[^5]: SR 0.120
+[^4]: Fassung gemäss der am 11. Juli 2018 durch den Generalsekretär der Weltzollorganisation angenommen Änd., in Kraft seit 1. Jan. 2021 (AS 2021 225).
+[^5]: Fassung gemäss Art. 1 des Änderungsprot. vom 24. Juni 1986, in Kraft für die Schweiz seit 1. Jan. 1988 (AS 1987 2699).
+[^6]: SR 0.120
