@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.251"
 title: "Verordnung über die Anpassung der Mutterschaftsbeiträge an die Preisentwicklung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/119498/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193880/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21665"
 format: "pdf"
 ---
@@ -16,31 +16,28 @@ Kanton Zug
 Verordnung
 über die Anpassung der Mutterschaftsbeiträge an die
 Preisentwicklung
-Vom 6. Dezember 2018 (Stand 1. Januar 2019)
+Vom 6. Dezember 2018 (Stand 1. Januar 2021)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 8 Abs. 1 und § 10 Abs. 1 des Gesetzes über die Ausrichtung
-kantonaler Mutterschaftsbeiträge vom 1. September 1988 1) sowie § 6 Abs. 1
+kantonaler Mutterschaftsbeiträge vom 1. September 19881) sowie § 6 Abs. 1
 Ziff. 1 der Delegationsverordnung vom 28. November 2017 (DelV)2),
 beschliesst:
 § 1
 Anpassung der Beiträge
 1
-Die Ansätze zur Berechnung des Lebensbedarfs sowie der Vermögens­
-grenze werden in den nachfolgend genannten Bestimmungen des Gesetzes
+Die Ansätze zur Berechnung des Lebensbedarfs sowie der Vermögensgrenze werden in den nachfolgend genannten Bestimmungen des Gesetzes
 über die Ausrichtung kantonaler Mutterschaftsbeiträge vom 1. September
 19883) wie folgt an die Preisentwicklung angepasst:
-a) Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat
-Fr. 1621.– sowie für ein Ehepaar pro Monat Fr. 2431.– (§ 5 Abs. 1
+a) * Der Grundbetrag für eine alleinstehende Frau beträgt pro Monat
+Fr. 1635.– sowie für ein Ehepaar pro Monat Fr. 2451.– (§ 5 Abs. 1
 Bst. a).
-b) Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
-Fr. 344.– berechnet (§ 5 Abs. 1 Bst. b).
-c) Prämien für Kranken­ und Unfallversicherungen, höchstens jedoch
-Fr. 371.– pro Monat für eine erwachsene Person, für junge Er­
-wachsene Fr. 246.– und Fr. 83.– pro Monat und Kind (§ 5 Abs. 2
+b) * Für jedes im gleichen Haushalt lebende Kind wird ein Zuschlag von
+Fr. 347.– berechnet (§ 5 Abs. 1 Bst. b).
+c) * Prämien für Kranken- und Unfallversicherungen, höchstens jedoch
+Fr. 389.– pro Monat für eine erwachsene Person, für junge Erwachsene Fr. 260.– und Fr. 88.– pro Monat und Kind (§ 5 Abs. 2
 Bst. b).
-d) Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträ­
-ge besteht, beträgt 87'863.– (§ 7 Abs. 1).
+d) * Die Vermögensgrenze, bei der kein Anspruch auf Mutterschaftsbeiträge besteht, beträgt 88'601.– (§ 7 Abs. 1).
 
 1)
 2)
@@ -56,40 +53,80 @@ GS 2019/011
 
 826.251
 
-Änderungstabelle ­ Nach Beschluss
+Änderungstabelle - Nach Beschluss
 Beschluss
 06.12.2018
+12.01.2021
+12.01.2021
+12.01.2021
+12.01.2021
 
 2
 
 Inkrafttreten
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2019/011
+GS 2021/004
+GS 2021/004
+GS 2021/004
+GS 2021/004
 
 826.251
 
-Änderungstabelle ­ Nach Artikel
+Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 1 Abs. 1, a)
+§ 1 Abs. 1, b)
+§ 1 Abs. 1, c)
+§ 1 Abs. 1, d)
 
 Beschluss
 06.12.2018
+12.01.2021
+12.01.2021
+12.01.2021
+12.01.2021
 
 Inkrafttreten
 01.01.2019
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2019/011
+GS 2021/004
+GS 2021/004
+GS 2021/004
+GS 2021/004
 
 3
