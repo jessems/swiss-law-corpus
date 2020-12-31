@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.13"
 title: "Verordnung über den Elternurlaub"
 lang: "de"
-version: "2011-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/2836/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/153.13/versions/2837/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3039"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Elternurlaub
 
-Vom 11.01.2011 (Stand 01.05.2011)
+Vom 11.01.2011 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -98,13 +98,15 @@ beschliesst:
 
 ###### § 11 Bezahlter Vaterschaftsurlaub
 
-<sup>1</sup> Bei der Geburt eines eigenen Kindes wird dem Vater ein bezahlter Urlaub von 5 Tagen gewährt.
+<sup>1</sup> Bei der Geburt eines eigenen Kindes wird dem Vater ein bezahlter Urlaub von 10 Arbeitstagen gewährt. \*
 
-<sup>2</sup> Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 5 Tage bezahlten Urlaubs.
+<sup>2</sup> Bei einer Mehrlingsgeburt besteht ebenfalls nur ein Anspruch auf 10 Arbeitstage bezahlten Urlaubs. \*
 
-<sup>3</sup> Der Urlaub ist innerhalb von 3 Monaten ab dem Tag der Geburt zu beziehen.
+<sup>3</sup> Der Urlaub ist innerhalb von 6 Monaten ab dem Tag der Geburt zu beziehen. \*
 
 <sup>4</sup> Die Urlaubstage können aneinander oder einzeln bezogen werden.
+
+<sup>5</sup> Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber. \*
 
 ###### § 12 Unbezahlter Vaterschaftsurlaub
 
@@ -153,12 +155,20 @@ GS 37.0370
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 11.01.2011 | 01.05.2011 | Erlass | Erstfassung | GS 37.0370 |
+| 15.12.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | GS 2020.116 |
+| 15.12.2020 | 01.01.2021 | § 11 Abs. 2 | geändert | GS 2020.116 |
+| 15.12.2020 | 01.01.2021 | § 11 Abs. 3 | geändert | GS 2020.116 |
+| 15.12.2020 | 01.01.2021 | § 11 Abs. 5 | eingefügt | GS 2020.116 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.01.2011 | 01.05.2011 | Erstfassung | GS 37.0370 |
+| § 11 Abs. 1 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
+| § 11 Abs. 2 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
+| § 11 Abs. 3 | 15.12.2020 | 01.01.2021 | geändert | GS 2020.116 |
+| § 11 Abs. 5 | 15.12.2020 | 01.01.2021 | eingefügt | GS 2020.116 |
 
 [^1]: SGS 150
 [^2]: SR 834.1
