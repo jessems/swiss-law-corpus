@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2020-12-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2751/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/2834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.12.2020)
+Vom 06.06.2002 (Stand 01.01.2021)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -393,6 +393,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - c. das Anforderungsniveau P, welches den Eintritt in das Gymnasium ermöglicht.
 
 <sup>1<sup>bis</sup></sup> Vorbehalten bleiben vertragliche Regelungen mit anderen Kantonen über die Führung einzelner Anforderungsniveaus der Sekundarschule. \*
+
+<sup>1<sup>ter</sup></sup> Der Unterricht in den Anforderungsniveaus A, E und P erfolgt in den Promotionsfächern grundsätzlich in getrennten Leistungszügen. Davon ausgenommen ist das Promotionsfach Sport. Weitere Ausnahmen sind bei der Bildung der Wahlpflichtkurse möglich, wenn der Unterricht gemäss den niveaudifferenzierten Anforderungen des Stufenlehrplans gewährleistet ist. \*
 
 <sup>2</sup> Die Schülerinnen und Schüler erhalten am Ende der Sekundarschule ein Abschlusszertifikat, welches über die erreichten Leistungen in den einzelnen Anforderungsniveaus Auskunft gibt. Das Nähere regelt die Verordnung. \*
 
@@ -1535,7 +1537,7 @@ GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8567)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/8602)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1721,6 +1723,8 @@ GS 34.0637
 | 31.01.2019 | 01.08.2020 | § 30c | eingefügt | GS 2019.032 |
 | 31.01.2019 | 01.08.2020 | § 30d | eingefügt | GS 2019.032 |
 | 31.01.2019 | 01.08.2020 | Anhang 1 | Inhalt geändert | GS 2019.032 |
+| 28.02.2019 | 01.01.2021 | § 28 Abs. 1<sup>ter</sup> | eingefügt | GS 2020.114 |
+| 28.02.2019 | 01.01.2021 | Anhang 1 | Inhalt geändert | GS 2020.114 |
 | 21.03.2019 | 01.08.2020 | § 3 Abs. 3<sup>bis</sup> | geändert | GS 2019.034 |
 | 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. e. | geändert | GS 2019.034 |
 | 21.03.2019 | 01.08.2020 | § 6 Abs. 1, Bst. g. | geändert | GS 2019.034 |
@@ -1828,6 +1832,7 @@ GS 34.0637
 | § 28 Abs. 1, Bst. a. | 11.09.2008 | 01.01.2008 | geändert | GS 36.848 |
 | § 28 Abs. 1, Bst. b. | 21.02.2008 | 01.08.2008 | geändert | GS 36.729 |
 | § 28 Abs. 1<sup>bis</sup> | 21.06.2007 | 01.01.2010 | eingefügt | GS 37.7 |
+| § 28 Abs. 1<sup>ter</sup> | 28.02.2019 | 01.01.2021 | eingefügt | GS 2020.114 |
 | § 28 Abs. 2 | 17.06.2010 | 01.08.2014 | geändert | GS 2014.069 |
 | § 28 Abs. 3 | 17.06.2010 | 01.08.2014 | geändert | GS 2014.069 |
 | § 28 Abs. 4 | 24.09.2015 | 01.08.2016 | eingefügt | GS 2016.044 |
@@ -1966,6 +1971,7 @@ GS 34.0637
 | Anhang 1 | 17.05.2018 | 01.08.2018 | Inhalt geändert | GS 2018.055 |
 | Anhang 1 | 13.12.2018 | 01.10.2019 | Inhalt geändert | GS 2019.015 |
 | Anhang 1 | 31.01.2019 | 01.08.2020 | Inhalt geändert | GS 2019.032 |
+| Anhang 1 | 28.02.2019 | 01.01.2021 | Inhalt geändert | GS 2020.114 |
 | Anhang 1 | 21.03.2019 | 01.08.2020 | Inhalt geändert | GS 2019.034 |
 | Anhang 1 | 27.06.2019 | 01.05.2020 | Inhalt geändert | GS 2020.035 |
 | Anhang 1 | 31.10.2019 | 01.02.2020 | Inhalt geändert | GS 2020.002 |
