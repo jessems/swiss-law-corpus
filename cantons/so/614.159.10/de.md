@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.10"
 title: "Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/4883/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.10/versions/5001/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 10 über Bezug, Fälligkeit und Verzinsung der Haupt- und Nebensteuern
 
-Vom 05.07.1994 (Stand 01.01.2020)
+Vom 05.07.1994 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -69,38 +69,13 @@ beschliesst:
 
 # 3. Verzinsung
 
-###### § 7 1. Vergütungszins a) Grundsatz
+###### § 7\* …
 
-<sup>1</sup> Ein Vergütungszins wird gewährt
+###### § 8\* …
 
-- a)\* auf Steuerbeträgen, die aufgrund einer Vorbezugsrechnung vor dem Verfalltag entrichtet werden;
-- b) auf Guthaben der Steuerpflichtigen, wenn diese Forderungen auf freiwillige Vorauszahlungen zurückzuführen sind.
+###### § 9\* …
 
-<sup>2</sup> …\*
-
-<sup>3</sup> Der Vergütungszins ist steuerfrei.
-
-###### § 8 b) Berechnung
-
-<sup>1</sup> Der Vergütungszins wird vom Tage des Zahlungseinganges bis zum Verfalltag berechnet.\*
-
-<sup>2</sup> Bei Rückerstattungen aufgrund freiwilliger Zahlungen (§ 7 Absatz 1 lit. b) wird der Vergütungszins vom Tage des Zahlungseingangs bis zum Tage der Auszahlung berechnet. Als Auszahlungstag gilt das Valutadatum, an dem die Rückerstattung dem Staat belastet wird.
-
-<sup>3</sup> Werden freiwillig bezahlte Beträge innert 30 Tagen nach dem Zahlungseingang zurückerstattet, wird kein Zins vergütet.
-
-###### § 9 c) Zinssatz
-
-<sup>1</sup> Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für gewöhnliche Spareinlagen ab, den die Schweizerische Nationalbank im Statistischen Monatsheft vom Oktober des Vorjahres publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung.\*
-
-<sup>2</sup> Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im betreffenden Jahr zu verzinsenden Steuern.
-
-###### § 10 d) Fälligkeit und Verjährung
-
-<sup>1</sup> Der Vergütungszins wird mit der Abrechnung, im Falle von Rückerstattungen mit der Auszahlung fällig.
-
-<sup>2</sup> Er ist in erster Linie mit allfälligen Verzugszinsen und offenen Steuerbeträgen zu verrechnen, in zweiter Linie auszuzahlen.
-
-<sup>3</sup> Der Anspruch auf Vergütungszins erlischt 2 Jahre nach der Abrechnung beziehungsweise nach der Rückerstattung der zuviel bezahlten Steuer.
+###### § 10\* …
 
 ###### § 11\* 2. Verzugszins a) Grundsatz
 
@@ -114,7 +89,7 @@ beschliesst:
 
 ###### § 13 c) Zinssatz
 
-<sup>1</sup> Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für Hypotheken mit variabler Verzinsung ab, den die Schweizerische Nationalbank im Statistischen Monatsheft vom Oktober des Vorjahres publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung.\*
+<sup>1</sup> Das Departement setzt den Zinssatz fest. Es stellt dabei auf den durchschnittlichen Zinssatz für Hypotheken mit variabler Verzinsung ab, den die Schweizerische Nationalbank im Oktober des Vorjahres publiziert, und berücksichtigt die voraussichtliche Zinsentwicklung.\*
 
 <sup>2</sup> Dieser Zinssatz gilt während eines ganzen Kalenderjahres für alle im betreffenden Jahr zu verzinsenden direkten Staatssteuern. Der zu Beginn eines Betreibungsverfahrens geltende Zinssatz bleibt jedoch bis zu dessen Abschluss anwendbar.
 
@@ -140,7 +115,7 @@ beschliesst:
 
 ###### § 17 c) Zinssatz
 
-<sup>1</sup> Der Zinssatz für Rückerstattungen entspricht dem Verzugszinssatz (§ 13 Abs. 1).\*
+<sup>1</sup> Das Departement setzt den Zinssatz für Rückerstattungen fest. Es berücksichtigt dabei die Verhältnisse auf dem Geld- und Kapitalmarkt.\*
 
 <sup>2</sup> Dieser Zinssatz gilt während eines Kalenderjahres für alle im betreffenden Jahr zu verzinsenden Staatssteuer-Guthaben.
 
@@ -194,6 +169,12 @@ GS 94, 203
 | 29.10.2019 | 01.01.2020 | § 2<sup>ter</sup> | eingefügt | GS 2019, 40 |
 | 29.10.2019 | 01.01.2020 | § 3 Abs. 1 | geändert | GS 2019, 40 |
 | 29.10.2019 | 01.01.2020 | § 4 Abs. 1 | geändert | GS 2019, 40 |
+| 22.09.2020 | 01.01.2021 | § 7 | aufgehoben | GS 2020, 56 |
+| 22.09.2020 | 01.01.2021 | § 8 | aufgehoben | GS 2020, 56 |
+| 22.09.2020 | 01.01.2021 | § 9 | aufgehoben | GS 2020, 56 |
+| 22.09.2020 | 01.01.2021 | § 10 | aufgehoben | GS 2020, 56 |
+| 22.09.2020 | 01.01.2021 | § 13 Abs. 1 | geändert | GS 2020, 56 |
+| 22.09.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | GS 2020, 56 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -212,16 +193,22 @@ GS 94, 203
 | § 4 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 4 Abs. 1 | 29.10.2019 | 01.01.2020 | geändert | GS 2019, 40 |
 | § 5 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
+| § 7 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 7 Abs. 1, a) | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 7 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
+| § 8 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 8 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 9 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 9 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 10 | 22.09.2020 | 01.01.2021 | aufgehoben | GS 2020, 56 |
 | § 11 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 12 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 13 Abs. 1 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 13 Abs. 1 | 22.09.2020 | 01.01.2021 | geändert | GS 2020, 56 |
 | § 15 Abs. 2 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
 | § 16 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 17 Abs. 1 | 26.09.1995 | 01.01.1996 | geändert | - |
+| § 17 Abs. 1 | 22.09.2020 | 01.01.2021 | geändert | GS 2020, 56 |
 | § 19 | 29.10.2007 | 01.01.2008 | aufgehoben | - |
 
 [^1]: BGS 614.11.
