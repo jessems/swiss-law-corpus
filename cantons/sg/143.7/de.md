@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.7"
 title: "Verordnung über die Versicherungskasse für das Staatspersonal"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/185475/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238299/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16076"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Verordnung
 über die Versicherungskasse für das Staatspersonal
-vom 5. September 1989 (Stand 1. Januar 2013)
+vom 5. September 1989 (Stand 1. Januar 2021)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -45,7 +45,7 @@ Vorsorge.4
 Aufgehoben, nGS 27–1 (sGS 143.2).
 BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982,
 SR 831.40.
-Abgekürzt VVK. nGS 24–55; nGS 30–5; nGS 33–88; nGS 42–40. Vom Grossen Rat geneh migt am 27. November 1989; in Vollzug ab 1. Januar 1990.
+Abgekürzt VVK. nGS 24–55; nGS 30–5; nGS 33–88; nGS 42–40. Vom Grossen Rat genehmigt am 27. November 1989; in Vollzug ab 1. Januar 1990.
 Art. 48 des BG über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
 25. Juni 1982, SR 831.40; eidgV über die Beaufsichtigung und die Registrierung der Vorsorgeeinrichtungen vom 29. Juni 1983, SR 831.435.1.
 
@@ -58,9 +58,9 @@ Versicherte
 a) Arbeitnehmer des Staates
 1. Grundsatz
 
-Die Versicherung umfasst die nach BVG 5 obligatorisch zu versichernden Arbeitnehmer des Staates. Sie umfasst auch Arbeitnehmer, die nebenberuflich tätig und
+Die Versicherung umfasst die nach BVG5 obligatorisch zu versichernden Arbeitnehmer des Staates. Sie umfasst auch Arbeitnehmer, die nebenberuflich tätig und
 bereits für eine hauptberufliche Erwerbstätigkeit bei einem nicht der Versicherungskasse angeschlossenen Arbeitgeber obligatorisch versichert sind, wenn
-sie den Mindestlohn nach BVG 6 erreichen und nicht innert dreissig Tagen den
+sie den Mindestlohn nach BVG6 erreichen und nicht innert dreissig Tagen den
 Verzicht auf die Versicherung erklären.
 1
 
@@ -91,7 +91,7 @@ b) andere Arbeitnehmer
 Soweit es sich um Arbeitnehmer im Sinn von Art. 2 Abs. 1 dieser Verordnung
 handelt, umfasst die Versicherung auch:
 a) das Personal der Sozialversicherungsanstalt des Kantons St.Gallen;
-b) das Personal der Gebäudeversicherungsanstalt des Kantons St.Gallen;
+b)* das Personal der Gebäudeversicherung des Kantons St.Gallen;
 c) das Personal der Universität St.Gallen;
 d) das Personal des Rheinunternehmens;
 e) die Angestellten der Forstreviere;
@@ -257,8 +257,8 @@ Art. 16*
 
 b) Magistratspersonen
 
-Versichert ist für die Magistratspersonen 9 die Besoldung nach Art. 1 des Grossratsbeschlusses über die Besoldung der Magistratspersonen vom 12. April 198810,
-vermindert um den Koordinationsabzug. 11
+Versichert ist für die Magistratspersonen9 die Besoldung nach Art. 1 des Grossratsbeschlusses über die Besoldung der Magistratspersonen vom 12. April 198810,
+vermindert um den Koordinationsabzug.11
 1
 
 Art. 17*
@@ -267,7 +267,7 @@ c) Professoren und Dozenten der Universität St.Gallen
 
 Versichert ist für ordentliche und ausserordentliche Professoren sowie vollamtliche Dozenten der Universität St.Gallen das Grundgehalt einschliesslich 13. Monatsgehalt nach der Gehaltsordnung für den Lehrkörper der Universität
 St.Gallen12, höchstens aber das Jahresgehalt eines ordentlichen Professors nach elf
-Dienstjahren, vermindert um den Koordinationsabzug. 13
+Dienstjahren, vermindert um den Koordinationsabzug.13
 1
 
 Art. 18*
@@ -372,7 +372,7 @@ Art. 23
 Austritt
 
 Versicherte, die aus dem Staatsdienst ausscheiden oder die Voraussetzungen der
-obligatorischen Versicherung nach BVG 17 nicht mehr erfüllen, scheiden aus der
+obligatorischen Versicherung nach BVG17 nicht mehr erfüllen, scheiden aus der
 Versicherungskasse aus.
 1
 
@@ -413,7 +413,7 @@ wenn:
 a) die eidgenössische Alters- und Hinterlassenenversicherung oder die eidgenössische Invalidenversicherung eine Leistung kürzt, entzieht oder verweigert,
 weil der Anspruchsberechtigte den Tod oder die Invalidität durch schweres
 Verschulden herbeigeführt hat oder sich einer Eingliederungsmassnahme der
-eidgenössischen Invalidenversicherung widersetzt; 18
+eidgenössischen Invalidenversicherung widersetzt;18
 1
 
 17
@@ -680,7 +680,7 @@ Art. 42
 
 b) Aus- und Rückzahlung
 
-Die Auszahlung der Überbrückungsrente beginnt mit der Ausrichtung der Altersrente und dauert bis zu Beginn des Anspruchs auf eine Rente der eidgenössischen Alters- und Hinterlassenenversicherung 20, längstens bis zum Ende des Monats, in dem das ordentliche Rentenalter nach eidgenössischer Alters- und Hinterlassenenversicherung21 erreicht wird. Stirbt der Bezüger einer Überbrückungsrente, so wird diese letztmals im Sterbemonat ausgerichtet.*
+Die Auszahlung der Überbrückungsrente beginnt mit der Ausrichtung der Altersrente und dauert bis zu Beginn des Anspruchs auf eine Rente der eidgenössischen Alters- und Hinterlassenenversicherung20, längstens bis zum Ende des Monats, in dem das ordentliche Rentenalter nach eidgenössischer Alters- und Hinterlassenenversicherung21 erreicht wird. Stirbt der Bezüger einer Überbrückungsrente, so wird diese letztmals im Sterbemonat ausgerichtet.*
 1
 
 Die Überbrückungsrente ist nach versicherungstechnischen Grundsätzen zurückzuzahlen:
@@ -713,7 +713,7 @@ BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 83
 BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10.
 
 143.7
-Von der Rentenberechtigung sind unter Vorbehalt der Bestimmungen des BVG 22
+Von der Rentenberechtigung sind unter Vorbehalt der Bestimmungen des BVG22
 ausgeschlossen:
 a) überlebende Ehegatten, die ihre Ehe mit einem Rentenbezüger geschlossen
 haben;
@@ -750,7 +750,7 @@ b) Höhe
 
 Die Ehegattenrente beträgt 70 Prozent der Alters- oder der Invalidenrente.
 
-Ist der Ehegatte mehr als 15 Jahre jünger als der verstorbene Ehegatte, so ermäs sigt sich der Rentensatz für jedes über diesen Altersunterschied hinausgehende
+Ist der Ehegatte mehr als 15 Jahre jünger als der verstorbene Ehegatte, so ermässigt sich der Rentensatz für jedes über diesen Altersunterschied hinausgehende
 Jahr um 2 Prozentpunkte.
 2
 
@@ -759,7 +759,7 @@ Art. 46
 c) Anspruch des geschiedenen Ehegatten
 
 Die Ansprüche der geschiedenen Ehegatten richten sich in Voraussetzung und
-Höhe nach den Vorschriften des BVG 23 über die Ansprüche der geschiedenen
+Höhe nach den Vorschriften des BVG23 über die Ansprüche der geschiedenen
 Frau. Die Leistungen werden im Umfang des nach den Vorschriften des BVG Zulässigen gekürzt.
 1
 
@@ -1011,7 +1011,7 @@ Versicherungskasse ausscheiden, haben Anspruch auf eine Austrittsleistung.
 
 Je Franken erreichte Altersrente, die sich aus dem Altersrentensatz und der versicherten Besoldung im Austrittszeitpunkt ergibt, wird ein Betrag nach Anhang 4
 dieser Verordnung ausgerichtet. Die Austrittsleistung entspricht wenigstens dem
-Mindestbetrag nach den Vorschriften des Freizügigkeitsgesetzes. 25
+Mindestbetrag nach den Vorschriften des Freizügigkeitsgesetzes.25
 2
 
 Noch geschuldete Nachzahlungen und Eintrittsleistungen sowie Einkaufsbeteiligungen des Staates werden samt Zinsen im vom Bundesrecht 26 zugelassenen Umfang von der Austrittsleistung abgezogen.
@@ -1021,7 +1021,7 @@ Art. 60*
 
 b) Rückerstattung von Einzahlungen
 
-Die Versicherungskasse erfüllt die Ansprüche der Versicherten auf Austrittsleistung nach den bundesrechtlichen Vorschriften. 27
+Die Versicherungskasse erfüllt die Ansprüche der Versicherten auf Austrittsleistung nach den bundesrechtlichen Vorschriften.27
 1
 
 Die Versicherungskasse erhebt keine gesonderten Risikobeiträge für den Vorsorgeschutz, den sie ausgetretenen Versicherten gemäss Bundesrecht 28 noch einräumen muss.
@@ -1095,7 +1095,7 @@ Art. 65*
 
 Sicherung der Renten
 
-Die Möglichkeiten zur Verpfändung und Abtretung des Anspruchs auf Leistungen der Rentenversicherung richtet sich nach dem Bundesrecht. 30
+Die Möglichkeiten zur Verpfändung und Abtretung des Anspruchs auf Leistungen der Rentenversicherung richtet sich nach dem Bundesrecht.30
 1
 
 Art. 66
@@ -1103,7 +1103,7 @@ Art. 66
 Sperrguthaben
 
 Dem Sperrguthaben des Rentenversicherten werden gutgeschrieben:
-a)* eingebrachte Austrittsleistungen, soweit sie das Altersguthaben nach BVG 31
+a)* eingebrachte Austrittsleistungen, soweit sie das Altersguthaben nach BVG31
 übersteigen und nicht für den Einkauf verwendet werden müssen;
 1
 
@@ -1230,7 +1230,7 @@ entscheidet die Regierung nach Anhören der paritätischen Kommission 34. Die Ä
 
 Art 18 ff. des BG über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946,
 SR 831.10.
-BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligatio nenrecht) vom 30. März 1911, SR 220.
+BG betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911, SR 220.
 Vgl. Art. 89 Abs. 2 dieser V.
 
 21
@@ -1246,7 +1246,7 @@ Rente festgelegt ist, ist der Zeitpunkt massgebend, in dem die Beitragspflicht e
 
 4
 
-Die Regierung erlässt nähere Vorschriften. 36*
+Die Regierung erlässt nähere Vorschriften.36*
 
 C. Risikoversicherung
 Art. 73
@@ -1431,7 +1431,7 @@ vom 17. Dezember 1993, SR 831.42.
 143.7
 2
 
-Die Verzinsung entspricht dem Mindestzinssatz nach BVG 41.
+Die Verzinsung entspricht dem Mindestzinssatz nach BVG41.
 
 Art. 81quater* Leistungen
 Bei Eintritt eines Versicherungsereignisses wird eine einmalige Kapitalleistung in
@@ -1467,7 +1467,7 @@ die Beitragsbasis und die Leistungsbasis.
 Die Beitragsbasis entspricht der versicherten Besoldung nach Art. 16 dieser Verordnung. Sie kann nach dem vollendeten 60. Lebensjahr nicht mehr erhöht werden. Vorbehalten bleibt die Erhöhung im der Erweiterung des Beschäftigungsgrades entsprechenden Ausmass.*
 2
 
-Die Leistungsbasis beträgt wenigstens 50 und höchstens 100 Prozent der Beitragsbasis. Sie steigt in der zwei Amtsdauern entsprechenden Zeit mit jedem vol len Versicherungsjahr gleichmässig auf höchstens 100 Prozent.
+Die Leistungsbasis beträgt wenigstens 50 und höchstens 100 Prozent der Beitragsbasis. Sie steigt in der zwei Amtsdauern entsprechenden Zeit mit jedem vollen Versicherungsjahr gleichmässig auf höchstens 100 Prozent.
 3
 
 Art. 83bis*
@@ -1580,7 +1580,7 @@ Austritt
 
 Die Magistratsperson, die ohne Anspruch auf ein Ruhegehalt aus der Ruhegehaltsordnung ausscheidet, hat Anspruch auf eine Austrittsleistung nach Anhang
 6a oder Anhang 6b dieser Verordnung, wenigstens aber auf den Mindestbetrag
-nach dem eidgenössischen Freizügigkeitsgesetz 42. Art. 59 Abs. 3 dieser Verordnung wird angewendet.
+nach dem eidgenössischen Freizügigkeitsgesetz42. Art. 59 Abs. 3 dieser Verordnung wird angewendet.
 1
 
 Art. 86ter*
@@ -1774,6 +1774,7 @@ Ingress
 Art. 2, Abs. 2
 Art. 3, Abs. 1
 Art. 4
+Art. 4, Abs. 1, b)
 Art. 8, Abs. 2
 Art. 9, Abs. 1
 Art. 13, Abs. 1
@@ -1808,7 +1809,6 @@ Art. 32bis
 Art. 33
 Art. 34
 Art. 35
-Art. 36
 
 Änderungstyp
 Grunderlass
@@ -1823,6 +1823,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1848,7 +1849,6 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 geändert
 geändert
 
@@ -1858,6 +1858,7 @@ nGS-Fundstelle
 30–4
 31–33
 46–106
+2020-080
 33–87
 31–33
 33–87
@@ -1892,7 +1893,6 @@ nGS-Fundstelle
 32–84
 48–1
 48–1
-30–4
 
 Erlassdatum
 05.09.1989
@@ -1900,6 +1900,7 @@ Erlassdatum
 25.10.1994
 09.01.1996
 18.05.2010
+13.10.2020
 30.10.1997
 09.01.1996
 30.10.1997
@@ -1934,7 +1935,6 @@ Erlassdatum
 07.10.1997
 20.11.2012
 20.11.2012
-25.10.1994
 
 Vollzugsbeginn
 01.01.1990
@@ -1942,6 +1942,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.01.2021
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1976,12 +1977,12 @@ keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
-keine Angabe
 
 31
 
 143.7
 Bestimmung
+Art. 36
 Art. 36
 Art. 37
 Art. 38
@@ -2024,39 +2025,11 @@ Art. 77
 Art. 77bis
 Art. 78
 Art. 79
-Art. 79
 
 32
 
 Änderungstyp
 geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
 geändert
 aufgehoben
 geändert
@@ -2064,16 +2037,44 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 
 nGS-Fundstelle
+30–4
 48–1
 48-1
 48–1
@@ -2116,9 +2117,9 @@ nGS-Fundstelle
 38–30
 48–1
 42–3
-48–1
 
 Erlassdatum
+25.10.1994
 20.11.2012
 20.11.2012
 20.11.2012
@@ -2161,20 +2162,20 @@ Erlassdatum
 08.10.2002
 20.11.2012
 03.10.2006
-20.11.2012
 
 Vollzugsbeginn
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-keine Angabe
 keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
 01.01.2013
 keine Angabe
+keine Angabe
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2186,12 +2187,6 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2199,17 +2194,23 @@ keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
-01.01.2013
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
 keine Angabe
 01.01.2013
 keine Angabe
+keine Angabe
 01.01.2013
+keine Angabe
+01.01.2013
+keine Angabe
 
 143.7
 Bestimmung
+Art. 79
 Art. 80
 Art. 81bis
 Art. 81ter
@@ -2232,6 +2233,7 @@ Art. 92, Abs. 1
 
 Änderungstyp
 geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2252,6 +2254,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+48–1
 30–4
 42-9
 42–9
@@ -2273,6 +2276,7 @@ nGS-Fundstelle
 31–33
 
 Erlassdatum
+20.11.2012
 25.10.1994
 19.09.2006
 19.09.2006
@@ -2294,6 +2298,7 @@ Erlassdatum
 09.01.1996
 
 Vollzugsbeginn
+01.01.2013
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2334,7 +2339,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 24–55
@@ -2356,7 +2360,6 @@ nGS-Fundstelle
 30–4
 30-4
 30-4
-30–4
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -2379,11 +2382,9 @@ Erlassdatum
 25.10.1994
 25.10.1994
 25.10.1994
-25.10.1994
 
 Vollzugsbeginn
 01.01.1990
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2423,7 +2424,6 @@ Art. 56, Abs. 2
 Art. 57, Abs. 1
 Art. 59
 Art. 60
-Art. 64
 
 33
 
@@ -2437,6 +2437,7 @@ Erlassdatum
 25.10.1994
 25.10.1994
 25.10.1994
+25.10.1994
 09.01.1996
 09.01.1996
 09.01.1996
@@ -2465,7 +2466,6 @@ Erlassdatum
 09.01.1996
 27.02.1996
 27.02.1996
-07.10.1997
 07.10.1997
 07.10.1997
 07.10.1997
@@ -2521,6 +2521,7 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 64
 Art. 65
 Art. 66, Abs. 1, a)
 Art. 66, Abs. 1, b)
@@ -2563,12 +2564,12 @@ Art. 42, Abs. 1
 Art. 52, Abs. 1
 Art. 72, Abs. 1
 Art. 72, Abs. 2
-Art. 72, Abs. 3
 
 Änderungstyp
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -2608,7 +2609,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 
 nGS-Fundstelle
 30–4
@@ -2619,6 +2619,7 @@ nGS-Fundstelle
 30–4
 30–4
 30–4
+30–4
 31-33
 31–33
 31–33
@@ -2651,12 +2652,12 @@ nGS-Fundstelle
 32-84
 32–84
 32-84
-32–84
 32–84
 32–84
 
 143.7
 Erlassdatum
+07.10.1997
 30.10.1997
 30.10.1997
 30.10.1997
@@ -2696,6 +2697,7 @@ Erlassdatum
 20.11.2012
 20.11.2012
 20.11.2012
+13.10.2020
 
 Vollzugsbeginn
 keine Angabe
@@ -2715,6 +2717,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
@@ -2737,8 +2740,10 @@ keine Angabe
 01.01.2013
 01.01.2013
 01.01.2013
+01.01.2021
 
 Bestimmung
+Art. 72, Abs. 3
 Art. 8, Abs. 2
 Art. 13, Abs. 1
 Art. 14, Abs. 2
@@ -2778,8 +2783,10 @@ Art. 77
 Art. 78
 Art. 79
 Art. 81ter
+Art. 4, Abs. 1, b)
 
 Änderungstyp
+geändert
 geändert
 geändert
 geändert
@@ -2819,8 +2826,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
+32–84
 33–87
 33–87
 33–87
@@ -2860,6 +2869,7 @@ nGS-Fundstelle
 48–1
 48–1
 48–1
+2020-080
 
 35
 
