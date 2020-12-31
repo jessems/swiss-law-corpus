@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "970.111"
 title: "Verordnung über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getränken"
 lang: "de"
-version: "2018-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2577/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/970.111/versions/2923/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/100"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Gastgewerbe und den Kleinhandel mit alkoholhaltigen Getr
 
 (Gastgewerbeverordnung, GGV)
 
-Vom 25.03.1998 (Stand 01.03.2018)
+Vom 25.03.1998 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -45,8 +45,9 @@ beschliesst:
 
 <sup>1</sup> Ein Fähigkeitsausweis ist nicht erforderlich, wenn der Betrieb
 
-- a) nicht öffentlich zugänglich ist und stark eingeschränkte Öffnungszeiten aufweist oder
-- b) ein stark eingeschränktes Speise- und Getränkesortiment führt.
+- a) \* über Ausschankräume mit einer Gesamtfläche von maximal 25 m² verfügt oder maximal 16 Sitzplätze und keine Stehplätze anbietet;
+- b) \* im Sortiment maximal 3 einzelne vergorene alkoholhaltige Getränke und keine Spirituosen und spirituosenhaltigen Getränke führt und
+- c) \* selbst gekochte oder sonstwie selbst verarbeitete Lebensmittel ausschliesslich gleichentags abgibt.
 
 ###### § 4 Einzelanlässe
 
@@ -57,6 +58,8 @@ beschliesst:
 ###### § 5 Zwischenregelung
 
 <sup>1</sup> Im Falle des Todes, bei unfall- oder krankheitsbedingtem Ausfall sowie bei anderen begründeten Abwesenheiten der Person, die den Fähigkeitsausweis besitzt, kann der Gastgewerbebetrieb vorübergehend durch eine geeignete Person weitergeführt werden.
+
+<sup>2</sup> Einer Person, die neu einen Gastgewerbebetrieb übernehmen will und eine ausreichende praktische Tätigkeit gemäss § 10 Abs. 1 nachweist, jedoch nicht über den erforderlichen Fähigkeitsausweis verfügt, erlaubt der Gemeinderat die Betriebsführung während einer Frist von 12 Monaten. Innert dieser Frist ist der Fähigkeitsausweis zu erwerben. \*
 
 ## 1.3. Aufnahme der Wirtetätigkeit
 
@@ -69,15 +72,21 @@ beschliesst:
 
 <sup>2</sup> Die Durchführung eines Einzelanlasses mit Wirtetätigkeit ist mindestens 10 Tage vor dem Anlass zu melden.
 
-<sup>3</sup> Sofern die Art des Betriebes oder des Anlasses es erfordert, sind der Meldung eine Kopie des Fähigkeitsausweises sowie der Bewilligung für den Kleinhandel mit Spirituosen bzw. das Gesuch für die Erteilung der Bewilligung beizulegen.
+<sup>3</sup> Sofern die Art des Betriebes oder des Anlasses es erfordert, sind der Meldung eine Kopie der Bewilligung für den Kleinhandel mit Spirituosen beziehungsweise das Gesuch für die Erteilung der Bewilligung beizulegen sowie alternativ: \*
+
+- a) \* eine Kopie des aargauischen Fähigkeitsausweises;
+- b) \* eine Kopie des kantonal anerkannten Fähigkeitsausweises oder Berufsbildungsnachweises gemäss § 17 Abs. 3;
+- c) \* eine Kopie der Niveaubestätigung oder der Anerkennung der Gleichwertigkeit des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) gemäss § 17 Abs. 4;
+- d) \* eine Kopie des anzuerkennenden Fähigkeitsausweises oder Berufsbildungsnachweises und der Nachweis einer ausreichenden praktischen Tätigkeit gemäss § 10 Abs. 1;
+- e) \* das Gesuch um Anerkennung der Berufserfahrung gemäss § 17 Abs. 5.
 
 <sup>4</sup> Änderungen in der Betriebsführung sind dem Gemeinderat unverzüglich zu melden.
 
 ###### § 7 Prüfung des Fähigkeitsausweises
 
-<sup>1</sup> Der Gemeinderat prüft den eingereichten aargauischen Fähigkeitsausweis auf die Gültigkeit.
+<sup>1</sup> Der Gemeinderat prüft den aargauischen Fähigkeitsausweis, den kantonal anerkannten Fähigkeitsausweis beziehungsweise den kantonal anerkannten Berufsbildungsnachweis (§ 17 Abs. 3) auf die Gültigkeit. \*
 
-<sup>2</sup> Er übermittelt nichtaargauische Fähigkeitsausweise dem Amt für Verbraucherschutz (AVS) zur Durchführung des Anerkennungsverfahrens. \*
+<sup>2</sup> Er übermittelt andere Fähigkeitsausweise oder Berufsbildungsnachweise zusammen mit dem Praxisnachweis gemäss § 10 Abs. 1, Niveaubestätigungen oder Gleichwertigkeitsanerkennungen des SBFI gemäss § 17 Abs. 4 sowie Anträge auf Anerkennung der Berufserfahrung gemäss § 17 Abs. 5 dem Amt für Verbraucherschutz (AVS) zur Durchführung des Anerkennungsverfahrens. \*
 
 ## 1.4. Aargauischer Fähigkeitsausweis
 
@@ -93,13 +102,37 @@ beschliesst:
 
 <sup>2</sup> Die Wirteprüfungskommission bestimmt die Termine sowie den Ablauf der Prüfungen.
 
+<sup>3</sup> Die Wirteprüfungskommission gibt ein Merkblatt über die Prüfungsmodalitäten (namentlich die Anmelde- und Annullationsbedingungen, die Zahlungsmodalitäten sowie die bei der Prüfung zulässigen Hilfsmittel) heraus. \*
+
 ###### § 10 Zulassung zur Wirtefachprüfung
 
 <sup>1</sup> Zur Wirtefachprüfung wird zugelassen, wer eine praktische Tätigkeit von mindestens sechs Monaten nachweist, bei der die erforderlichen praktischen Kenntnisse über die Hygiene erworben werden konnten.
 
 <sup>2</sup> Über die Zulassung zur Wirtefachprüfung entscheidet das AVS. \*
 
-<sup>3</sup> Nach dem Zulassungsentscheid ist die Prüfungsgebühr zu entrichten.
+<sup>3</sup> Der Zulassungsentscheid steht unter dem Vorbehalt der fristgerechten Zahlung der Prüfungsgebühr. \*
+
+###### § 10a \* Einzahlung Prüfungsgebühr
+
+<sup>1</sup> Die Prüfungsgebühr ist nach dem Zulassungsentscheid zu entrichten.
+
+<sup>2</sup> Die einbezahlte Prüfungsgebühr verfällt, wenn die Prüfung ohne fristgerechte Abmeldung oder nachgewiesenem Verhinderungsgrund gemäss Merkblatt (§ 9 Abs. 3) nicht angetreten wird.
+
+###### § 10b \* Termine
+
+<sup>1</sup> Die Wirtefachprüfungen werden drei bis fünf Mal jährlich durch die Wirteprüfungskommission durchgeführt. Die maximale Teilnehmerzahl pro Prüfungstermin kann durch die Wirteprüfungskommission beschränkt werden.
+
+<sup>2</sup> Die Prüfungsdaten und die dazugehörigen Fristen werden spätestens zu Beginn des Kalenderjahres durch die Wirteprüfungskommission in geeigneter Form bekannt gegeben.
+
+###### § 10c \* Modalitäten Wirtefachprüfung
+
+<sup>1</sup> Die Prüfung findet unter Aufsicht statt.
+
+<sup>2</sup> Während der Wirtefachprüfung ist einzig die Verwendung der im Merkblatt (§ 9 Abs. 3) genannten oder am Prüfungstag abgegebenen Hilfsmittel erlaubt.
+
+<sup>3</sup> Wer unerlaubte Hilfsmittel verwendet oder andere Unredlichkeiten begeht, besteht die Prüfung nicht und wird für mindestens ein Jahr von einer weiteren Prüfung ausgeschlossen. Allfällig bereits bestandene Teilprüfungen und die einbezahlte Prüfungsgebühr verfallen.
+
+<sup>4</sup> Im Rahmen der Prüfungseinsicht haben die Kandidatinnen und Kandidaten keinen Anspruch auf die Aushändigung der Aufgaben und der schriftlichen Lösungen der einzelnen Prüfungsfächer. Es dürfen davon keine Fotografien oder andere technische Kopien gemacht werden.
 
 ###### § 11 Umfang der Wirtefachprüfung
 
@@ -148,9 +181,19 @@ beschliesst:
 
 <sup>1</sup> Nichtaargauische Fähigkeitsausweise werden kantonal anerkannt, wenn sie auf Grund einer Fachprüfung, die der aargauischen Wirtefachprüfung gleichwertig ist, ausgestellt worden sind, und die ausweistragende Person eine ausreichende praktische Tätigkeit gemäss § 10 nachweist.
 
-###### § 18 Zuständigkeit und Verfahren
+<sup>2</sup> Vom SBFI anerkannte eidgenössische Diplome und Fachausweise der Lebensmittelbranche ab Niveau Berufsprüfung werden kantonal als gleichwertig zum aargauischen Fähigkeitsausweis anerkannt. \*
 
-<sup>1</sup> Das AVS ist zuständig für die Anerkennung von Fähigkeitsausweisen. \*
+<sup>3</sup> Das AVS konkretisiert in einer Weisung, welche Fähigkeitsausweise gemäss Absatz 1 und Berufsbildungsnachweise gemäss Absatz 2 ohne Anerkennungsverfahren kantonal anerkannt sind, und veröffentlicht eine entsprechende Liste im Internet. \*
+
+<sup>4</sup> Im Ausland erworbene Berufsbildungsnachweise werden kantonal als gleichwertig zum aargauischen Fähigkeitsausweis anerkannt, wenn eine Niveaubestätigung oder eine Anerkennung der Gleichwertigkeit des SBFI zu einer Berufsausbildung gemäss Absatz 2 vorgelegt wird. \*
+
+<sup>5</sup> Wer über einen tadellosen Leumund verfügt und den Nachweis erbringen kann, ununterbrochen während dreier Jahre einen Gastgewerbebetrieb, der nicht die Kriterien der besonderen Betriebsarten gemäss § 3 erfüllt, in einem anderen Kanton geführt zu haben, dessen Berufserfahrung wird kantonal als gleichwertig zum aargauischen Fähigkeitsausweis anerkannt. \*
+
+<sup>6</sup> Der tadellose Leumund ist mit einem Straf- und einem Betreibungsregisterauszug nachzuweisen. Deren Ausstellungsdatum darf nicht mehr als sechs Monate zurückliegen. \*
+
+###### § 18 Anerkennungsverfahren \*
+
+<sup>1</sup> Das AVS ist zuständig für die Anerkennung von Fähigkeitsausweisen und Berufsbildungsnachweisen, die nicht bereits im Rahmen von § 17 Abs. 3 allgemein anerkannt worden sind, wie auch für die Anerkennung der Berufserfahrung gemäss § 17 Abs. 5. \*
 
 <sup>2</sup> Der Entscheid wird der ausweistragenden Person schriftlich eröffnet.
 
@@ -158,7 +201,7 @@ beschliesst:
 
 ###### § 19 Ergänzungsprüfung
 
-<sup>1</sup> Personen mit einem Fähigkeitsausweis, der dem aargauischen Fähigkeitsausweis nicht gleichwertig ist, werden zur Absolvierung einer Ergänzungsprüfung in den erforderlichen Fächern im Rahmen der ordentlichen Wirtefachprüfung zugelassen.
+<sup>1</sup> Personen mit einem Fähigkeitsausweis oder einem Berufsbildungsnachweis, der dem aargauischen Fähigkeitsausweis nicht gleichwertig ist, werden zur Absolvierung einer Ergänzungsprüfung in den erforderlichen Fächern im Rahmen der ordentlichen Wirtefachprüfung zugelassen. \*
 
 <sup>2</sup> Die Ergänzungsprüfung gilt als bestanden, wenn die Durchschnittsnote der erreichten Fachnoten den Wert von 4,0 erreicht, und höchstens eine Fachnote unter 4,0 liegt, jedoch den Wert von 3,0 nicht unterschreitet.
 
@@ -195,12 +238,19 @@ beschliesst:
 - c) Für die Abnahme der Wirtefachprüfung pro Prüfungsfach der Haupt-, Nach- und Ergänzungsprüfung
 - d) \* Für die Prüfung von Gesuchen für den Kleinhandel mit Spirituosen nach Aufwand
 - e) \* Für die Prüfung von Gesuchen auf Verlängerung der Öffnungszeit, wenn diese nicht Bestandteil eines Baubewilligungsverfahrens sind
+- f) \* Für die Festsetzung der Alkoholabgabe nach Ermessen infolge Nichtdeklarierung des Spirituosenumsatzes (§ 24 Abs. 2<sup>ter</sup>)
 
 ###### § 24 Alkoholabgabe
 
-<sup>1</sup> Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festlegung der Alkoholabgabe erforderlichen Umsatzzahlen dem AVS mitzuteilen. \*
+<sup>1</sup> Die Inhaberinnen und Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen sind verpflichtet, die zur Festsetzung der Alkoholabgabe erforderlichen Umsatzzahlen dem AVS mitzuteilen. \*
+
+<sup>1<sup>bis</sup></sup> Gastwirtschaftsbetriebe, die den Umsatz mit Spirituosen nicht separat erfassen, können alternativ zu Absatz 1 das Total des Wareneinkaufswerts mitteilen. Wird der Wareneinkaufswert deklariert, so gilt dieser multipliziert mit dem Faktor 10 als massgeblicher Umsatz zur Festsetzung der Alkoholabgabe. \*
 
 <sup>2</sup> Die Festsetzung der jährlich zu entrichtenden Alkoholabgabe erfolgt alle vier Jahre durch Verfügung des AVS auf Grund des Umsatzes im vorletzten Jahr der vergangenen Veranlagungsperiode. \*
+
+<sup>2<sup>bis</sup></sup> Weicht der effektive Spirituosenumsatz innerhalb der vierjährigen Veranlagungsperiode um mindestens 20 % von dem der letzten Festsetzung zu Grunde gelegten Umsatz ab, nimmt das AVS auf entsprechenden Antrag eine Zwischenveranlagung vor. \*
+
+<sup>2<sup>ter</sup></sup> Kommt die Inhaberin oder der Inhaber einer Bewilligung für den Kleinhandel mit Spirituosen der Pflicht zur Selbstdeklaration trotz Mahnung nicht innert gesetzter Frist nach, erfolgt eine Festsetzung der Alkoholabgabe nach Ermessen. Eine Zwischenveranlagung gemäss Absatz 2<sup>bis</sup> ist in diesen Fällen frühestens nach Ablauf eines Jahres wieder möglich. \*
 
 <sup>3</sup> Bei Aufnahme der Wirte- oder Verkaufstätigkeit während einer Veranlagungsperiode wird die Alkoholabgabe bis zur nächsten ordentlichen Veranlagung nach Ermessen festgesetzt.
 
@@ -242,6 +292,12 @@ beschliesst:
 *Text im betreffenden Erlass eingefügt.*
 
 ###### § 28 \* …
+
+###### § 28a \* Übergangsbestimmung zu § 3
+
+<sup>1</sup> Wer bisher ohne Fähigkeitsausweis einen Betrieb geführt hat, der nicht unter die besonderen Betriebsarten gemäss § 3 fällt, hat ab Inkrafttreten dieser Bestimmung ein Jahr Zeit, den Fähigkeitsausweis zu erlangen.
+
+<sup>2</sup> Auf langjährige Wirtinnen und Wirte ist die Regelung gemäss § 17 Abs. 5 sinngemäss anwendbar.
 
 ###### § 29 Publikation; Inkrafttreten
 
@@ -293,6 +349,37 @@ Pfirter
 | 17.01.2018 | 01.03.2018 | § 23 Abs. 1, lit. e) | geändert | 2018/1-11 |
 | 17.01.2018 | 01.03.2018 | § 24 Abs. 1 | geändert | 2018/1-11 |
 | 17.01.2018 | 01.03.2018 | § 24 Abs. 2 | geändert | 2018/1-11 |
+| 21.10.2020 | 01.01.2021 | § 3 Abs. 1, lit. a) | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 3 Abs. 1, lit. b) | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 3 Abs. 1, lit. c) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 5 Abs. 2 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3, lit. a) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3, lit. b) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3, lit. c) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3, lit. d) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 6 Abs. 3, lit. e) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 7 Abs. 1 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 7 Abs. 2 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 9 Abs. 3 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 10 Abs. 3 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 10a | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 10b | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 10c | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 17 Abs. 2 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 17 Abs. 3 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 17 Abs. 4 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 17 Abs. 5 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 17 Abs. 6 | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 18 | Titel geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 18 Abs. 1 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 19 Abs. 1 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 23 Abs. 1, lit. f) | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 24 Abs. 1 | geändert | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 24 Abs. 1<sup>bis</sup> | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 24 Abs. 2<sup>bis</sup> | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 24 Abs. 2<sup>ter</sup> | eingefügt | 2020/15-16 |
+| 21.10.2020 | 01.01.2021 | § 28a | eingefügt | 2020/15-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -300,32 +387,63 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 25.03.1998 | 01.05.1998 | Erstfassung | 1998 S. 111 |
 | Ingress | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 3 Abs. 1, lit. a) | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 3 Abs. 1, lit. b) | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 3 Abs. 1, lit. c) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 5 Abs. 2 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 6 Abs. 3 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 6 Abs. 3, lit. a) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 6 Abs. 3, lit. b) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 6 Abs. 3, lit. c) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 6 Abs. 3, lit. d) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 6 Abs. 3, lit. e) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 7 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 7 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 7 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 7 Abs. 2 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 9 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 9 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 9 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 9 Abs. 3 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 10 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 10 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 10 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 10 Abs. 3 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 10a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 10b | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 10c | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 17 Abs. 2 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 17 Abs. 3 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 17 Abs. 4 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 17 Abs. 5 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 17 Abs. 6 | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 18 | 21.10.2020 | 01.01.2021 | Titel geändert | 2020/15-16 |
 | § 18 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 18 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 18 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 18 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 19 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
 | § 22 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 22 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 22 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
 | § 23 Abs. 1, lit. d) | 01.07.2015 | 01.09.2015 | geändert | 2015/4-03 |
 | § 23 Abs. 1, lit. e) | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 23 Abs. 1, lit. f) | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 1 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 24 Abs. 1 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 24 Abs. 1 | 21.10.2020 | 01.01.2021 | geändert | 2020/15-16 |
+| § 24 Abs. 1<sup>bis</sup> | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 24 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 461 |
 | § 24 Abs. 2 | 02.11.2016 | 01.01.2017 | geändert | 2016/7-39 |
 | § 24 Abs. 2 | 17.01.2018 | 01.03.2018 | geändert | 2018/1-11 |
+| § 24 Abs. 2<sup>bis</sup> | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
+| § 24 Abs. 2<sup>ter</sup> | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 | § 24a | 01.07.2015 | 01.09.2015 | eingefügt | 2015/4-03 |
 | § 28 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 462 |
 | § 28 | 02.11.2016 | 01.01.2017 | aufgehoben | 2016/7-39 |
+| § 28a | 21.10.2020 | 01.01.2021 | eingefügt | 2020/15-16 |
 
 [^1]: SAR 970.100
 [^2]: AGS Bd. 9 S. 314; aufgehoben (AGS 2000 S. 307)
