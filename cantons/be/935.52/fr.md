@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "935.52"
-title: "Lotteriegesetz"
+title: "Kantonales Geldspielgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/99691/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192559/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -14,397 +14,387 @@ format: "pdf"
 935.52
 
 Loi
-sur les loteries * (LLot)
-du 04.05.1993 (état au 01.01.2013)
+cantonale sur les jeux d'argent (LCJAr)
+du 10.06.2020 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
-vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels 1),
-sur proposition du Conseil-exécutif, *
+vu les articles 28, 32, alinéa 1, 41, alinéa 1, 85, 107, alinéa 2, 122, alinéa 1 et
+125 ss de la loi fédérale du 29 septembre 2017 sur les jeux d'argent (LJAr)1),
+sur proposition du Conseil-exécutif,
 arrête:
 
-1 Champ d'application
+1 Dispositions générales
 Art. 1
+Objet
 1
-La présente loi règle l'exploitation des loteries admises par la législation
-fédérale et l'utilisation des bénéfices des loteries attribués au canton. *
+La présente loi règle, dans le cadre des prescriptions fédérales,
+a
 
-2 Exploitation des loteries et des opérations assimilées
-2.1 Dispositions générales
-Art. 2
-Opérations admises
-1
-Les opérations suivantes sont admises dans la limite des dispositions de la
-législation fédérale et de la présente loi:
-a*
+l'admissibilité des jeux de grande envergure et des jeux de petite envergure,
 b
+l'autorisation et la surveillance des jeux de petite envergure,
 c
+les impôts sur les jeux d'argent,
 d
-e
-
-…
-la Loterie suisse à numéros,
-les concours du Sport-Toto,
-les autres loteries d'utilité publique ou de bienfaisance (loteries selon la
-législation fédérale),
-les tombolas et les lotos (loteries selon la législation cantonale).
-
-Art. 3 *
-Régime de l’autorisation, autorité compétente
+l'affectation du produit des jeux d'argent.
+2
+Elle ne s'applique pas aux domaines et activités visés à l'article 1, alinéas 2 et
+3 LJAr.
+Art. 2
+Définitions
 1
-Le Conseil-exécutif délivre, sur proposition de la Direction de la police et des
-affaires militaires, les autorisations pour les loteries visées à l’article 2, lettres b
-à d.
+La présente loi reprend les définitions énoncées à l'article 3 LJAr.
+
+2 Jeux de grande envergure
+Art. 3
+Principe
+1
+L'exploitation de jeux de grande envergure est admise dans le cadre fixé par
+le droit fédéral.
 
 1)
 
 RS 935.51
 * Tableaux des modifications à la fin du document
-1993 d 293 | f 311
+20-115
 
 935.52
 
 2
 
 Art. 4
-Surveillance
+Devoirs
 1
-La Direction de la police et des affaires militaires surveille l'exploitation des
-opérations au bénéfice d'une autorisation ainsi que l'utilisation des bénéfices.
-Les dispositions régissant l'utilisation des bénéfices des loteries attribués au
-canton sont réservées. *
+Les personnes installant et exploitant des automates de jeux d'adresse sur le
+territoire cantonal sont tenues d'en communiquer le nombre et l'emplacement à
+l'autorité de surveillance désignée à l'article 12, alinéa 1.
+
+3 Jeux de petite envergure
+3.1 Admissibilité
+Art. 5
+Principe
+1
+Les petites loteries, les paris sportifs locaux et les petits tournois de poker
+sont admis dans le cadre fixé par le droit fédéral et par la présente loi.
+Art. 6
+Délégation à des tiers
+1
+Les jeux de petite envergure peuvent être organisés ou exploités par des tiers
+si ces derniers poursuivent des buts d'utilité publique.
+Art. 7
+Limite d'âge
+1
+La limite d'âge pour la participation aux petits tournois de poker est fixée à
+18 ans.
+
+3.2 Obligation d'autorisation et d'annonce
+Art. 8
+Principe
+1
+L'exploitation de jeux de petite envergure est soumise à autorisation, sous réserve de l'alinéa 2.
 2
 
-Les organes de police du canton et des communes exercent le contrôle
-direct. Ils peuvent adresser des instructions aux organisateurs des opérations
-et, si de graves irrégularités ont été commises, ordonner l’interruption de la
-vente des billets et l’arrêt de l’opération. *
+Les lotos et les tombolas ne sont pas soumis à autorisation s'ils remplissent
+les conditions fixées à l'article 41, alinéas 2 et 3 LJAr.
+3
 
-2.2 … *
-Art. 5 *
+Ils doivent être annoncés.
 
-…
-
-Art. 6 *
-
-…
-
-2.3 … *
-Art. 7 *
-
-…
-
-2.4 Loteries au sens de la législation fédérale *
-2.4.1 Définition
-Art. 8 *
+Art. 9
+Absence de prétention
 1
-Les loteries au sens de la législation fédérale sont les loteries visant un but
-d'utilité publique ou de bienfaisance au sens de l'article 5, alinéa 1 de la loi
-fédérale sur les loteries et les paris professionnels1).
-2
-
-Pour les loteries au sens de la législation fédérale, les dispositions de la
-convention intercantonale du 26 mai 1937 sur l'organisation commune des
-loteries sont réservées.
+Nul ne peut prétendre à une autorisation pour l'exploitation d'une petite loterie
+soumise au contingent prévu à l'article 4 de la Convention intercantonale du
+20 mai 2019 sur l'organisation commune des jeux d'argent (IKV 2020)1).
 
 1)
 
-RS 935.51
+RSB 945.3-1
 
 3
 
 935.52
 
-2.4.2 Organisation de loteries dans le canton de Berne
-Art. 9
-Organisateurs admis
-1
-Les autorisations d'organiser des loteries au sens de la législation fédérale ne
-sont délivrées qu'aux associations, sociétés coopératives, fondations,
-corporations ou institutions de droit public qui, en vertu de leurs statuts,
-poursuivent exclusivement des buts d'utilité publique ou de bienfaisance et qui
-ont généralement leur siège dans le canton de Berne.
-2
-
-Les organisations ayant leur siège hors du canton de Berne n'obtiennent
-généralement qu'une autorisation d'exploitation (art. 14 à 16).
-3
-
-Les organisateurs peuvent confier l'exploitation de la loterie à une
-organisation de vente. Les contrats sont soumis à l'approbation du service
-compétent.
 Art. 10
-Autres conditions
+Autorité délivrant les autorisations et recevant les annonces
 1
-La loterie n'est autorisée que dans un but déterminé. Les requérants doivent
-prouver qu'ils sont tributaires des recettes de la loterie et qu'ils fournissent une
-prestation appropriée.
-2
-
-La valeur totale des billets émis (plan de tirage) est fixée par le service
-compétent de la Direction de la police et des affaires militaires (ci-après le
-service compétent), en fonction des besoins attestés du requérant et du bien
-public. *
-3
-
-Le plan de tirage de chaque loterie et le plan de tirage total de toutes les
-loteries autorisées conformément au présent chapitre durant une année ne
-doivent pas excéder les maxima fixés par le Conseil-exécutif.
-4
-
-Pour empêcher les abus sur le marché des loteries, le Conseil-exécutif peut
-restreindre par voie d'ordonnance les conditions d'octroi des autorisations
+Le service compétent de la Direction de la sécurité
 a
 b
-c
-d
-e
-f
-g
 
-en limitant le nombre des organisateurs admis;
-en interdisant l'exploitation simultanée de plusieurs loteries par un même
-organisateur;
-en interdisant à un même organisateur d'exploiter plus d'une loterie par
-an;
-en interdisant la participation de certaines entreprises de loterie;
-en limitant les buts admis;
-en interdisant ou en limitant la concurrence provoquée par des loteries
-nouvellement autorisées;
-en limitant les territoires de vente.
+délivre les autorisations pour les jeux de petite envergure en vertu de l'article 32 LJAr;
+reçoit les annonces visées à l'article 8, alinéa 3.
+
+Art. 11
+Procédures
+1
+Le Conseil-exécutif règle les procédures d'autorisation et d'annonce par voie
+d'ordonnance.
+
+3.3 Surveillance et contrôles
+Art. 12
+Surveillance
+1
+Le service compétent de la Direction de la sécurité surveille l'exploitation des
+jeux de petite envergure ayant obtenu une autorisation.
+2
+
+Les organes de police du canton et des communes exercent le contrôle direct
+sur les jeux de petite envergure. Ils signalent toute constatation et toute infraction au service compétent de la Direction de la sécurité.
+3
+
+Les autorités désignées aux alinéas 1 et 2 peuvent donner des consignes aux
+exploitants de jeux de petite envergure et prendre les mesures prévues à l'article 40, alinéa 2 LJAr et à l'article 13.
+Art. 13
+Contrôles
+1
+Les autorités désignées à l'article 12 peuvent en tout temps, dans la mesure
+où cela s'avère nécessaire pour accomplir leurs tâches,
+a
+
+procéder à des contrôles sur les biens-fonds et dans les locaux affectés
+ou liés à l'exploitation de jeux de petite envergure;
+b
+contrôler l'identité des personnes qui se trouvent dans ces locaux.
+2
+Elles coordonnent leurs contrôles dans la mesure du possible.
+Art. 14
+Devoir de collaborer
+1
+Les exploitants de jeux de petite envergure sont tenus de collaborer avec les
+autorités désignées à l'article 12 lors des contrôles, dans la mesure où cela
+peut raisonnablement être exigé d'eux.
+Art. 15
+Transfert de contingents
+1
+La Direction de la sécurité peut transférer à un autre canton signataire des
+parts inutilisées du contingent des petites loteries prévu à l'article 4 IKV 2020.
 
 935.52
 
 4
 
-Art. 11
-Type d'opérations
+3.4 Sanctions
+Art. 16
 1
-Seules les opérations pour lesquelles la participation consiste à acheter un
-billet sont autorisées.
-Art. 12
-Valeur des lots
+La Direction de la sécurité peut interdire l'exploitation de jeux de petite envergure pendant une durée d'un à trois ans à l'exploitant qui
+a
+
+a contrevenu aux prescriptions lors de la préparation ou de l'exploitation
+d'un jeu de petite envergure ou
+b
+ne s'est pas soumis aux ordres exécutoires de l'autorité de surveillance.
+2
+Elle peut interdire l'exploitation de jeux de petite envergure pendant une durée d'un à cinq ans si, au cours des trois années précédant le prononcé de la
+sanction, l'exploitant ou ses organes
+a
+
+ont été condamnés pour infraction à la législation fédérale ou cantonale
+sur les jeux d'argent ou
+b
+n'ont pas payé les impôts ou les émoluments prévus par la législation
+cantonale sur les jeux d'argent.
+3
+Dans les cas de peu de gravité, elle peut prononcer un avertissement.
+
+4 Impôts
+4.1 Assujettissement
+Art. 17
+Maisons de jeu
 1
-La valeur des lots doit représenter 50 pour cent au moins du plan de tirage
-s'ils sont en espèces et 70 pour cent au moins s'ils sont en nature.
-Art. 13
-Dispositions
-1
-Le Conseil-exécutif édicte des dispositions complémentaires sur l'organisation
-des loteries.
+Le canton perçoit un impôt sur le produit brut des jeux réalisé par les maisons
+de jeu titulaires d'une concession B au sens de l'article 6, alinéa 1, lettre b LJAr
+(impôt sur les maisons de jeu).
 2
 
-Il règle notamment le contenu de la demande, la procédure, le contenu des
-autorisations, la forme des billets, le calcul de la valeur des lots lorsqu'ils sont
-en espèces et en nature, la fixation de la valeur des lots en nature, la vente des
-billets, le tirage et le décompte obligatoire.
+L'impôt sur les maisons de jeu s'élève à 40 pour cent du total de l'impôt sur
+les maisons de jeu revenant à la Confédération en vertu de la LJAr, et comprend les rappels d'impôts et les impôts répressifs, le cas échéant.
 3
 
-Il peut limiter la publicité et fixer un prix de vente maximum pour les billets.
+Il est dû par la personne exploitant la maison de jeu.
 
-2.4.3 Exploitation des loteries extracantonales
-Art. 14
-Autorisation d'exploitation
-1
-Le service compétent peut autoriser, par voie de décision, la vente de billets
-d’une loterie organisée dans un autre canton, si une part appropriée des
-recettes est affectée à des buts revêtant une importance particulière pour le
-canton de Berne. *
-2
+4
 
-Les dispositions sur l'organisation des loteries dans le canton de Berne sont
-applicables par analogie.
-Art. 15
-Autorisation limitée d'exploitation
+Le Conseil-exécutif règle la taxation et la perception de l'impôt sur les maisons de jeu par voie d'ordonnance s'il ne délègue pas ces tâches à la Commission fédérale des maisons de jeu.
+Art. 18
+Automates de jeux d'adresse
 1
-Le service compétent peut autoriser les loteries extracantonales exploitées
-dans plusieurs cantons à faire des annonces et de la publicité ainsi qu'à
-envoyer des billets et des listes de tirage.
-2
-
-Ces autorisations peuvent être délivrées pour une durée indéterminée pour
-les opérations de la Loterie intercantonale (Interkantonale Landes-Lotterie) et
-de la Société de la Loterie de la Suisse romande.
-Art. 16
-Dispositions complémentaires
-1
-Le Conseil-exécutif peut édicter des dispositions complémentaires sur
-l'exploitation des loteries extracantonales.
+L'exploitant ou l'exploitante doit acquitter un impôt annuel pour chaque automate de jeux d'adresse installé et exploité.
 
 5
+2
+
+a
+b
 
 935.52
+Le Conseil-exécutif fixe l'impôt par voie d'ordonnance dans la fourchette de
+250 à 2500 francs pour les appareils offrant des chances de réaliser des
+gains en argent ou des avantages appréciables en argent;
+100 à 1000 francs pour les appareils nécessitant une faible mise et offrant
+des chances d'obtenir un gain en nature.
 
-2
-
-loteries
-
-Il peut prononcer une interdiction générale d'exploiter les
-extracantonales pour empêcher les abus sur le marché des loteries.
-
-2.5 Tombolas et lotos (loteries selon la législation cantonale)
-Art. 17
-Définition
-1
-Les tombolas et les lotos sont des opérations au sens de l'article 2 de la loi
-fédérale qui sont exploitées à l'occasion d'une réunion récréative, dont les lots
-ne consistent pas en espèces et pour lesquelles l'émission des billets ou des
-cartes, le tirage des billets ou des numéros ainsi que la délivrance des lots sont
-en corrélation directe avec la réunion récréative.
-Art. 18 *
-Buts admis
-1
-Les bénéfices provenant de lotos et de tombolas doivent être affectés
-uniquement à des buts d’utilité publique ou de bienfaisance.
 Art. 19
-Lots
+Rapport avec le droit fiscal
 1
-Les seuls lots admis sont des marchandises ainsi que des bons pour des
-marchandises et des services dont la nature et la valeur sont précisées.
+L'imposition des exploitants de jeux de petite envergure selon les dispositions
+de la législation fiscale est réservée.
+
+4.2 Compétence et procédure
+Art. 20
+1
+Le Conseil-exécutif règle la compétence et la procédure en matière de perception de l'impôt par voie d'ordonnance.
+
+4.3 Emoluments
+Art. 21
+1
+Le Conseil-exécutif fixe les émoluments perçus pour les autorisations, les
+contrôles et les autres actes administratifs par voie d'ordonnance.
 2
 
-Le Conseil-exécutif édicte des dispositions complémentaires sur la nature et
-la valeur des lots. Il peut fixer des maxima.
-Art. 20
-Valeur des lots des tombolas
-1
-La valeur des lots doit représenter 70 pour cent au moins du plan de tirage.
-Art. 21
-Exploitation des opérations
-1
-Les organisateurs ne peuvent pas déléguer l'organisation et l'exploitation des
-opérations à des personnes qui exercent ces activités à titre professionnel.
-Art. 22
-Affectation liée des bénéfices
-1
-L'affectation des bénéfices doit être conforme au but statutaire de
-l'organisateur. Les bénéfices peuvent également servir à couvrir les frais de la
-réunion récréative.
-Art. 23 *
+Les communes peuvent percevoir des émoluments selon les dispositions qui
+leur sont applicables pour les tâches leur incombant en vertu de la présente loi.
 
-…
+4.4 Affectation
+Art. 22
+Affectation de l'impôt sur les maisons de jeu
+1
+Une part de l'impôt sur les maisons de jeu comprise entre 5 et 20 pour cent
+est versée respectivement à la commune d'implantation et au Fonds de lutte
+contre la toxicomanie au sens de l'article 70 de la loi du 11 juin 2001 sur l'aide
+sociale (LASoc)1).
+2
+
+Pour le reste, l'impôt sur les maisons de jeu n'est soumis à aucune obligation
+d'affectation.
+Art. 23
+Affectation de l'impôt sur les automates de jeux d'adresse
+1
+L'impôt sur les automates de jeux d'adresse n'est soumis à aucune obligation
+d'affectation.
+1)
+
+RSB 860.1
 
 935.52
 
 6
 
+5 Mesures contre la dépendance au jeu
 Art. 24
-Dispositions complémentaires
 1
-Le Conseil-exécutif édicte des dispositions complémentaires sur les tombolas
-et les lotos. Il peut limiter les conditions d'octroi des autorisations et restreindre
-l'ampleur des opérations. Au demeurant, l'article 13 est applicable par analogie.
-
-2.6 Redevances et émoluments
-2.6.1 Redevances
-Art. 25 *
-Loterie suisse à numéros et concours du Sport-Toto
-1
-Les titulaires d'une autorisation au sens de l'article 3, alinéa 1 sont soumis à
-la redevance.
+Le canton lutte activement contre la dépendance au jeu, le jeu excessif et les
+conséquences négatives qui en découlent.
 2
 
-La redevance annuelle versée au canton par la Loterie suisse à numéro
-représente 2,5 pour cent des plans de tirage ou du chiffre d'affaires réalisé
-dans le canton. Si la part versée sous forme de gains dépasse 50 pour cent, la
-redevance représente cinq pour cent des revenus bruts du jeu.
+Les offres et les projets qui poursuivent les buts fixés à l'alinéa 1 sont financés par le Fonds de lutte contre la toxicomanie.
 3
 
-La redevance annuelle versée au canton par les concours du Sport-Toto est
-fixée dans ses statuts, mais représente au moins deux pour cent du chiffre
-d'affaires réalisé dans le canton. Si la part versée sous forme de gains dépasse
-50 pour cent, la redevance représente quatre pour cent des revenus bruts du
-jeu.
-4
+Le Conseil-exécutif règle les détails par voie d'ordonnance.
 
-Ces redevances sont versées à la Caisse de l'Etat.1)
+6 Affectation des bénéfices nets des jeux de grande envergure
+6.1 Principes régissant l'affectation des bénéfices nets
+6.1.1 Champ d'application
+Art. 25
+1
+Les dispositions du présent chapitre s'appliquent au Fonds de loterie et au
+Fonds du sport selon l'article 40, alinéa 1, lettres a et b.
+2
 
-5
+Elles s'appliquent au Fonds d'encouragement des activités culturelles selon
+l'article 34 de la loi du 12 juin 2012 sur l'encouragement des activités culturelles (LEAC)1) pour autant que la présente loi le prévoie expressément ou que
+la LEAC y renvoie.
 
-Les émoluments sont inclus dans la redevance.2)
-
+6.1.2 Principes
 Art. 26
-Autres loteries selon la législation fédérale et tombolas
+Utilité publique
 1
-Les organisateurs de loteries selon la législation fédérale et de tombolas
-versent une redevance au canton, représentant un à cinq pour cent du plan de
-tirage. Les dispositions de la convention intercantonale sur l'organisation
-commune des loteries sont réservées. *
+Les bénéfices nets des loteries et des paris sportifs sont affectés à des buts
+d'utilité publique, notamment dans les domaines culturel, social et sportif, en
+vertu de l'article 125, alinéa 1 LJAr. Ils ne servent pas à atténuer la détresse ou
+le dénuement d'individus.2)
 2
 
-La redevance due pour les loteries est versée au canton, celle due pour les
-tombolas est partagée par moitié entre le canton et la commune concernée.
-3
-
-Le Conseil-exécutif fixe le tarif des redevances. Il est proportionnel au plan de
-tirage.
-
+Un projet est d'utilité publique lorsqu'il sert l'intérêt général et non les intérêts
+personnels des participants et participantes.
+Art. 27
+Rapport avec le canton
+1
+Les subventions sont généralement réservées
+a
 1)
 2)
 
-Anciens alinéas 3 et 4
-Anciens alinéas 3 et 4
+à des projets réalisés dans le canton,
+RSB 423.11
+Rectifié par la Commission de rédaction le 23 octobre 2020 en application de l’article 25 de la loi
+sur les publications officielles.
 
 7
 
 935.52
 
-Art. 27
-Lotos
-1
-Les organisateurs de lotos versent une redevance comprise entre 50 et 1000
-francs par jour.
+b
+
+à d'autres projets, à condition qu'ils revêtent une grande importance pour
+le canton.
 2
-
-La redevance est partagée par moitié entre le canton et la commune
-concernée.
-3
-
-Le Conseil-exécutif fixe le tarif des redevances, en fonction de l'ampleur de
-l'opération.
+Les projets intercantonaux doivent bénéficier d'une participation appropriée
+des autres cantons.
 Art. 28
-Rapport avec le droit fiscal
+Rapport avec le Jura bernois
 1
-L'imposition des organisateurs selon les dispositions de la législation fiscale
-est réservée.
+Les subventions financées par la part réservée au Conseil du Jura bernois en
+vertu de l'article 20, alinéa 1 de la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue de
+Bienne (loi sur le statut particulier, LStP)1) sont généralement réservées
+a
+b
 
-2.6.2 Emoluments
+à des projets réalisés dans le Jura bernois,
+à d'autres projets, à condition qu'ils revêtent une grande importance pour
+le Jura bernois.
+2
+Les projets intercantonaux doivent bénéficier d'une participation appropriée
+des autres cantons.
 Art. 29
+Neutralité politique et confessionnelle
 1
-En plus des redevances, le service compétent et les autorités communales
-perçoivent des émoluments pour les opérations qu’ils accomplissent. Le tarif
-est conforme aux prescriptions qui leur sont applicables. *
-2
-
-L'article 25 , 4e alinéa est réservé. *
-
-2.7 Voies de droit
+Seuls peuvent donner droit aux subventions les projets qui ne poursuivent aucun but politique ni confessionnel.
 Art. 30
+Caractère unique des subventions
 1
-Les décisions rendues par le service compétent sont susceptibles de recours
-administratif à la Direction de la police et des affaires militaires. *
+Les subventions sont octroyées pour des projets uniques.
 2
 
-…*
+Sont exclues
 
+a
+b
+c
+
+les subventions périodiques,
+les subventions aux frais d'exploitation,
+les subventions à l'entretien de bâtiments et d'installations.
 3
+Des exceptions sont possibles
+a
+b
 
-…*
+si la présente ou une autre loi le prévoit;
+si le Conseil-exécutif le prévoit par voie d'ordonnance.
 
-4
-
-Au surplus, les dispositions de la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA)1) sont applicables. *
-
-2.8 Peines et mesures administratives
 Art. 31
-Dispositions pénales
+Economicité et efficacité
 1
-Quiconque exploite sans autorisation une tombola ou un loto sera puni de
-l'amende. *
-
+Les bénéfices nets au sens de l'article 125, alinéa 1 LJAr doivent être utilisés
+selon des critères d'économicité et d'efficacité à long terme.
+Art. 32
+Subsidiarité
+1
+La subvention est octroyée à titre subsidiaire.
 1)
 
-RSB 155.21
+RSB 102.1
 
 935.52
 
@@ -412,284 +402,121 @@ RSB 155.21
 
 2
 
-Les gains illicites seront confisqués conformément aux articles 70 et 71 du
-Code pénal suisse1). *
+Elle est généralement subordonnée à un financement aussi large que possible et au versement, par les bénéficiaires, d'une prestation appropriée.
 3
 
-Si l'infraction a été commise dans l'exploitation d'une personne morale, d'une
-société en nom collectif ou d'une société en commandite, celle-ci répond
-solidairement des amendes, des frais et des redevances. En procédure pénale,
-elle exerce les droits de partie.
-4
-
-La Direction de la police et des affaires militaires peut exercer les droits de
-partie en procédure pénale.
-5
-
-Le service compétent doit être informé de tous les jugements rendus en
-procédure pénale en vertu de la loi fédérale ou de la présente loi.
-Art. 32
-Blocage des autorisations
+Elle est plafonnée à 40 pour cent des frais déterminants du projet définis dans
+la législation sur les jeux d'argent. Le Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance.
+Art. 33
+Egalité de traitement
 1
-L'organisateur qui contrevient, lors de la préparation ou de l'exploitation d'une
-tombola ou d'un loto, aux prescriptions ou qui ne se soumet pas aux ordres
-exécutoires des autorités de surveillance, peut être interdit d'autorisation au
-sens de la présente loi pendant une durée d'un an au moins et de trois ans au
-plus. *
+Les personnes requérantes doivent être traitées de manière égale dans la
+mesure du possible.
+Art. 34
+Absence de prétention
+1
+Nul ne peut prétendre à l'octroi de subventions à charge du Fonds de loterie
+ou du Fonds du sport.
+Art. 35
+Modalités de versement
+1
+Les subventions prélevées sur le Fonds de loterie et le Fonds du sport sont
+versées à fonds perdu.
 2
 
-Les organisateurs ou leurs organes qui ont été condamnés pour infraction à
-la loi fédérale ou à la présente loi, ou qui n’ont pas payé des redevances ou
-des émoluments fixés par décision entrée en force peuvent être interdits
-d’autorisation au sens de la présente loi pendant une durée d’un an au moins
-et de cinq ans au plus par l’autorité compétente. *
+L'octroi de prêts est exclu.
 
-3 Affectation des bénéfices des loteries attribués au canton
-(recettes de loterie)
-3.1 Dispositions communes
-3.1.1 Généralités
-Art. 33 *
-Champ d'application
+Art. 36
+Surcoûts
 1
-Les dispositions du présent chapitre s’appliquent à la part des bénéfices nets
-des loteries et concours attribuée au canton. L’alinéa 2 est réservé.
+Les surcoûts ultérieurs ne sont pas pris en compte.
+Art. 37
+Exclusion d'obligations de droit public
+1
+L'affectation de bénéfices nets à l'exécution d'obligations légales de droit public est exclue.
+2
 
-1)
+L'affectation à des projets qui, en vertu de la législation, peuvent être subventionnés par les moyens ordinaires d'une collectivité publique est admise, dans
+la mesure où cette dernière n'est pas tenue, de par la loi, de prendre les frais à
+sa charge.
 
-RS 311.0
+6.1.3 Dispositions complémentaires
+Art. 38
+1
+Le Conseil-exécutif peut, par voie d'ordonnance, édicter des dispositions
+complémentaires sur l'affectation des moyens prélevés sur le Fonds de loterie
+et le Fonds du sport et préciser en particulier les buts et les principes régissant
+l'octroi des subventions, après consultation du Conseil du Jura bernois.
 
 9
 
 935.52
 
-2
-
-Les dispositions du présent chapitre ne s’appliquent au Fonds
-d’encouragement des activités culturelles visé à l’article 34 de la loi du 12 juin
-2012 sur l’encouragement des activités culturelles (LEAC) 1) que lorsque la
-présente loi le prévoit expressément ou que la LEAC y fait référence.
-Art. 34
-Principes
+6.1.4 Compétence et responsabilité
+Art. 39
 1
-L'affectation des recettes de loterie nécessite, quelle qu'elle soit, une base
-légale dans la présente loi.
-2
+Le service compétent de la Direction de la sécurité
+a
+b
 
-Les recettes de loterie ne doivent en aucun cas être affectées à l'exécution,
-par des collectivités publiques ou des particuliers, d'obligations légales de droit
-public.
+traite les demandes de subvention à charge du Fonds de loterie et du
+Fonds du sport;
+s'assure que les moyens prélevés sur le Fonds de loterie et le Fonds du
+sport sont utilisés conformément au droit.
+
+6.2 Alimentation des fonds
+Art. 40
+Structure et alimentation des fonds
+1
+Les subventions sont prélevées sur
+a
+b
+c
+
+le Fonds de loterie,
+le Fonds du sport,
+le Fonds d'encouragement des activités culturelles.
+2
+Les bénéfices nets au sens de l'article 125, alinéa 1 LJAr attribués au canton
+sont versés au Fonds de loterie.
 3
 
-Les recettes de loterie peuvent être affectées au financement de projets qui,
-en vertu de la législation, peuvent être subventionnés par les moyens
-ordinaires d'une collectivité publique, dans la mesure où cette dernière n'est
-pas tenue, par la loi, de prendre les frais à sa charge.
+Le Fonds de loterie alimente le Fonds du sport et le Fonds d'encouragement
+des activités culturelles.
 4
 
-Les recettes de loterie doivent être utilisées avantageusement.
-
-5
-
-Nul ne peut prétendre à l'octroi de subventions financées par les recettes de
-loterie.
-Art. 35
-Information du public
+Le Fonds de loterie et le Fonds du sport ne peuvent pas être alimentés par
+des moyens ordinaires de l'Etat.
+Art. 41
+Parts reversées
 1
-Le public est régulièrement informé de l'affectation des recettes de loterie.
-
-3.1.2 Droit financier
-Art. 36
-Fonds
-1
-Le Fonds de loterie et le Fonds du sport sont exclusivement alimentés par les
-bénéfices des loteries attribués au canton. *
+La part reversée au Fonds du sport s'élève à 35 pour cent au plus des bénéfices nets au sens de l'article 125, alinéa 1 LJAr attribués chaque année au
+canton.
 2
 
-Les dispositions de la législation sur les finances de l'Etat ne s'appliquent à
-ces fonds que si la présente loi le prévoit.
+La part reversée au Fonds d'encouragement des activités culturelles s'élève à
+20 pour cent au plus des bénéfices nets au sens de l'article 125, alinéa 1 LJAr
+attribués chaque année au canton.
 3
 
-La fortune des fonds est placée de manière à rapporter des intérêts. Ces
-derniers sont crédités aux fonds respectifs.
-4
-
-Les dépenses ne peuvent être engagées que sur décision de l'autorité
-financièrement compétente.
-5
-
-Le Conseil-exécutif édicte des dispositions sur le placement de la fortune des
-fonds et sur l'administration de ces derniers.
-1)
-
-RSB 423.11
+Le Conseil-exécutif décide chaque année des parts reversées à ces deux
+fonds par le Fonds de loterie en tenant compte des réserves disponibles des
+fonds.
 
 935.52
 
 10
 
-Art. 37
-Compétences financières
-1
-Le Grand Conseil et le Conseil-exécutif décident l'engagement des dépenses
-dans la limite des compétences financières que leur accorde la Constitution.
-2
-
-Le Conseil-exécutif peut déléguer une partie de ses compétences aux
-Directions.
-3
-
-Les principes de la législation sur les finances de l'Etat sont applicables à la
-fixation du montant déterminant la compétence financière.
-4
-
-Si un projet est financé à la fois par les moyens ordinaires de l’Etat et par les
-recettes du Fonds de loterie ou du Fonds du sport, les deux montants sont
-additionnés et soumis, dans une même affaire, à l’approbation de l’autorité
-financièrement compétente. Le Conseil-exécutif règle la procédure. *
-Art. 38
-Promesses de subvention
-1
-Seule l'autorité financièrement compétente peut valablement promettre le
-versement de subventions.
-2
-
-Les promesses de subvention doivent être limitées dans le temps. Elles
-peuvent être assorties de conditions et de charges.
-3
-
-Le Conseil-exécutif garantit le respect des promesses de subvention, dans la
-limite des arrêtés au sens de l'article 45 . *
-Art. 39
-Présentation des comptes
-1
-Le Conseil-exécutif soumet au Grand Conseil les comptes annuels du Fonds
-de loterie et du Fonds du sport pour approbation, au plus tard en juin de
-l’année suivant la clôture de l’exercice. *
-2
-
-Les comptes annuels indiquent
-
-a
-b
-c*
-
-les recettes et les dépenses de l'exercice, ventilées par but d'affectation;
-la fortune des fonds, à l'ouverture et à la clôture de l'exercice;
-les subventions promises, mais non encore versées, à la clôture de
-l'exercice, ventilées par but d'affectation.
-
-Art. 40 *
-Surveillance financière
-1
-Le Contrôle des finances vérifie l’affectation des recettes provenant du Fonds
-de loterie et du Fonds du sport conformément à la législation sur la surveillance
-financière.
-
-11
-
-935.52
-
-Art. 41 *
-Exemption d'émolument
-1
-Il n’est pas perçu d’émolument pour le traitement des demandes de
-subventions financées par les recettes provenant du Fonds de loterie et du
-Fonds du sport.
-
-3.1.3 Procédure
+6.3 Domaines d'affectation et délimitation
 Art. 42
-Décision
+Rapport avec les petites loteries
 1
-La Direction compétente statue sur le rejet des demandes et, dans la limite de
-ses compétences financières, sur l'octroi des subventions.
-2
-
-Si la Direction envisage l'octroi d'une subvention n'entrant pas dans sa
-compétence financière, elle transmet la demande à l'organe financièrement
-compétent.
-3
-
-Les compétences du Conseil du Jura bernois et du Conseil des affaires
-francophones du district bilingue de Bienne conformément aux dispositions de
-la loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
-minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
-LStP)1) sont réservées. *
+Un même projet ne peut pas obtenir à la fois une subvention du Fonds de loterie, du Fonds du sport ou du Fonds d'encouragement des activités culturelles
+et une autorisation pour une petite loterie.
 Art. 43
-Protection juridique
+Domaines d'affectation du Fonds de loterie
 1
-Une décision qui rejette une demande ou alloue une subvention dont le
-montant est inférieur à la proposition du requérant ou de la requérante est
-susceptible de recours devant le Tribunal administratif. *
-2
-
-La procédure est régie par la loi sur la procédure et la juridiction
-administratives2).
-3
-
-Si la Direction envisage l'octroi d'une subvention entrant dans la compétence
-du Conseil-exécutif ou du Grand Conseil et la fixation d'un montant inférieur à
-la proposition du requérant ou de la requérante, elle doit exposer les
-arguments de ces derniers dans le rapport.
-Art. 44
-Contrôle, restitution des subventions
-1
-Les bénéficiaires de recettes provenant du Fonds de loterie ou du Fonds du
-sport sont tenus de fournir des renseignements sur l’affectation des recettes au
-service ou à la Direction compétents et de produire tous les documents
-nécessaires au contrôle. Le Conseilexécutif édicte des dispositions
-complémentaires. *
-1)
-2)
-
-RSB 102.1
-RSB 155.21
-
-935.52
-
-12
-
-2
-
-Si des conditions ou des charges sont violées ou que les installations
-subventionnées soient détournées de leur affectation, tout ou partie de la
-subvention devra généralement être restitué au fonds, avec intérêts.
-3
-
-La restitution est décidée par la Direction compétente. Celle-ci entend
-préalablement le Conseil du Jura bernois s’il s’agit d’une subvention qu’il a
-octroyée. La décision de restitution est susceptible de recours de droit
-administratif, conformément à la loi sur la procédure et la juridiction
-administratives. *
-
-3.2 Part des bénéfices nets de Swisslos *
-Art. 45 *
-Répartition
-1
-La part des bénéfices nets de Swisslos est versée au Fonds de loterie. *
-2
-
-Le Fonds du sport et le Fonds d’encouragement des activités culturelles visé
-à l’article 34 LEAC sont alimentés par le Fonds de loterie. *
-3
-
-Le Conseil-exécutif arrête périodiquement les versements à ces fonds. *
-
-4
-
-Les versements au Fonds du sport sont limités à 35 pour cent de la part des
-bénéfices nets reçue chaque année par le Fonds de loterie. *
-5
-
-Les versements au Fonds d’encouragement des activités culturelles sont
-limités à 20 pour cent de la part de bénéfices nets reçus chaque année par le
-Fonds de loterie. *
-Art. 46
-Fonds de loterie
-1
-Le Fonds de loterie est administré par la Direction de la police et des affaires
-militaires.
-2
-
+Les moyens du Fonds de loterie sont affectés aux domaines suivants:
 a
 b
 c
@@ -698,406 +525,480 @@ e
 f
 g
 h
-i
-k
-l
 
-Il est notamment affecté aux buts suivants:
-institutions, manifestations et publications culturelles,
-protection des monuments historiques,
+culture,
 protection du patrimoine,
-protection de la nature,
-protection de l'environnement,
-secours en cas de catastrophe,
-aide au développement,
-publications et projets scientifiques d'intérêt général,
-promotion du tourisme et des transports,
-projets particuliers dans le domaine des transports publics,
-développement économique régional général,
+nature et protection de l'environnement,
+coopération au développement et secours en cas de catastrophe,
+société,
+grands projets d'utilité publique revêtant une importance considérable
+pour le canton,
+subventions périodiques destinées à la conservation et à l'entretien de
+monuments historiques d'importance nationale,
+autres projets d'utilité publique.
 
-13
-m
-
-935.52
-projets, institutions et associations d'utilité publique ou de bienfaisance.
-
-Art. 46a * Fonds du sport
+Art. 44
+Domaines d'affectation du Fonds du sport
 1
-Le Fonds du sport est administré par la Direction de la police et des affaires
-militaires.
+Les moyens du Fonds du sport sont affectés à la promotion du sport dans les
+domaines suivants:
+a
+b
+c
+d
+
+construction et remise en état d'infrastructures sportives,
+matériel sportif,
+soutien aux associations et fédérations,
+autres formes de promotion du sport.
+
+Art. 45
+Plafonnement des subventions
+1
+Le Conseil-exécutif peut, pour chaque domaine, plafonner les subventions à
+un montant et à un pourcentage par voie d'ordonnance.
+
+6.4 Droit financier
+Art. 46
+Rapport aux autres actes législatifs
+1
+La législation sur le pilotage des finances et des prestations ne s'applique au
+Fonds de loterie et au Fonds du sport que dans la mesure où la présente loi ou
+ses dispositions d'exécution le prévoient.
 2
 
+Il en va de même de la législation sur les subventions cantonales.
+
+11
+
+935.52
+
+Art. 47
+Gestion des fonds
+1
+Le service compétent de la Direction de la sécurité gère le Fonds de loterie et
+le Fonds du sport en respectant l'article 126, alinéa 1 LJAr.
+2
+
+Il tient des comptes distincts, notamment du compte d'Etat, pour le Fonds de
+loterie et le Fonds du sport.
+3
+
+Le Conseil-exécutif édicte des prescriptions sur le placement et la gestion du
+Fonds de loterie et du Fonds du sport.
+Art. 48
+Conditions de subventionnement
+1
+Toute subvention prélevée sur le Fonds de loterie ou le Fonds du sport nécessite
+a
+b
+c
+
+une base légale,
+des moyens suffisants sur le fonds,
+une décision rendue par l'organe compétent en matière financière.
+
+Art. 49
+Compétences financières
+1
+Les compétences financières sont régies par la Constitution cantonale du
+6 juin 1993 (ConstC)1) et la législation sur le pilotage des finances et des prestations, pour autant que le Conseil-exécutif ne fixe pas de compétences particulières par voie d'ordonnance.
+2
+
+Lorsqu'un projet est financé à la fois par les moyens ordinaires du canton et
+par les moyens des fonds selon l'article 40, alinéa 1, les dépenses doivent être
+additionnées et soumises, dans une même affaire, à l'approbation de l'autorité
+compétente en matière financière si elles sont indissociablement liées au sens
+de la législation sur le pilotage des finances et des prestations.
+Art. 50
+Rapport à la loi sur le statut particulier
+1
+Les compétences du Conseil du Jura bernois et du Conseil des affaires francophones de l'arrondissement de Biel/Bienne sont régies par la LStP, à moins
+que la présente loi n'en dispose autrement.
+2
+
+Si, dans le cadre d'une procédure de demande, le Conseil du Jura bernois ne
+suit pas la proposition du service compétent de la Direction de la sécurité, une
+discussion a lieu entre lui et la Direction de la sécurité.
+
+1)
+
+RSB 101.1
+
+935.52
+
+12
+
+Art. 51
+Comptes annuels
+1
+Le Conseil-exécutif soumet au Grand Conseil les comptes annuels du Fonds
+de loterie et du Fonds du sport pour approbation, au plus tard en juin de l'année suivant la clôture de l'exercice.
+2
+
+a
+b
+c
+
+Les comptes annuels indiquent
+les recettes et les dépenses de l'exercice, ventilées par affectation,
+la fortune des fonds, à l'ouverture et à la clôture de l'exercice,
+les subventions promises mais non encore versées à la clôture de l'exercice, ventilées par affectation.
+
+Art. 52
+Surveillance financière
+1
+Le Contrôle des finances vérifie l'affectation des moyens provenant du Fonds
+de loterie et du Fonds du sport conformément à la législation sur la surveillance
+financière.
+Art. 53
+Exemption d'émoluments
+1
+Il n'est pas perçu d'émolument pour le traitement des demandes de subvention à charge du Fonds de loterie ou du Fonds du sport.
+
+6.5 Procédure
+Art. 54
+Demande
+1
+Les subventions à charge du Fonds de loterie et du Fonds du sport ne sont
+octroyées que sur demande.
+2
+
+Les demandes déposées après que le projet à soutenir a été entrepris sont irrecevables. Le Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance.
+Art. 55
+Devoir de collaborer
+1
+Les personnes requérantes et les bénéficiaires doivent collaborer à la clarification des faits et aux contrôles menés par l'autorité de surveillance.
+Art. 56
+Décision
+1
+La Direction de la sécurité décide du rejet des demandes et, dans les limites
+de ses compétences financières, de l'octroi des subventions.
+2
+
+Si elle envisage l'octroi d'une subvention n'entrant pas dans ses compétences
+financières, elle transmet la demande à l'organe compétent en la matière.
+
+13
+
+935.52
+
+3
+
+Les compétences du Conseil du Jura bernois et du Conseil des affaires francophones de l'arrondissement de Biel/Bienne prévues par la LStP sont réservées.
+Art. 57
+Promesse de subventions
+1
+Seul l'organe compétent en matière financière peut promettre de manière
+contraignante l'octroi de subventions.
+2
+
+La promesse doit être limitée dans le temps. Elle peut être assortie de conditions et de charges.
+Art. 58
+Versement
+1
+La subvention n'est versée que si l'organe compétent en matière financière a
+donné son approbation et que le financement du projet est assuré, preuves à
+l'appui.
+Art. 59
+Restitution
+1
+Si des conditions ou des charges ne sont pas respectées ou que les installations subventionnées sont détournées de leur affectation, la subvention doit
+être restituée au fonds en tout ou en partie, avec intérêts.
+2
+
+La Direction de la sécurité prononce la restitution par voie de décision.
+
+3
+
+Elle entend préalablement le Conseil du Jura bernois si la subvention a été
+octroyée par ce dernier.
+4
+
+L'obligation de restitution s'éteint si l'autorité de surveillance selon l'article 69,
+alinéa 1 ne demande pas la restitution à la personne bénéficiaire dans l'année
+à compter du jour où elle a eu connaissance des manquements selon l'alinéa 1, mais au plus tard dix ans après le versement de la totalité de la subvention.
+
+6.6 Subventions périodiques
+Art. 60
+Principes
+1
+Des subventions périodiques prélevées sur le Fonds de loterie peuvent être
+octroyées pour la conservation et l'entretien de monuments historiques revêtant une importance exceptionnelle pour le canton.
+2
+
+Seule une personne morale dont le siège se trouve dans le canton et qui
+poursuit exclusivement des buts d'utilité publique ou de bienfaisance a droit
+aux subventions.
+
+935.52
+
+14
+
+3
+
+Le but principal de la personne morale doit être la conservation et l'entretien
+d'un monument historique classé d'importance nationale à l'Inventaire suisse
+des biens culturels d'importance nationale et régionale.
+Art. 61
+Importance exceptionnelle
+1
+L'importance exceptionnelle d'un monument historique pour le canton réside
+en particulier dans
+a
+b
+
+son histoire et son architecture, de même que
+son statut d'emblème régional aux yeux du public.
+2
+Elle est donnée en particulier dans le cas des châteaux et de la collégiale de
+Berne.
+Art. 62
+Subsidiarité
+1
+Les subventions portent sur les frais de conservation et d'entretien des monuments historiques, dans la mesure où la nécessité de les financer est attestée.
+Art. 63
+Accessibilité au public
+1
+L'accès du public aux monuments historiques doit être suffisamment garanti.
+Art. 64
+Limitation des bénéficiaires
+1
+Le Conseil-exécutif peut limiter le cercle des bénéficiaires par voie d'ordonnance et arrêter des critères complémentaires pour le droit aux subventions.
+Art. 65
+Limitation des moyens
+1
+Les subventions périodiques sont limitées à dix pour cent de la part des bénéfices nets au sens de l'article 125, alinéa 1 LJAr revenant chaque année au
+canton.
+Art. 66
+Compétences financières
+1
+L'article 19 LStP ne s'applique pas aux subventions périodiques.
+Art. 67
+Conventions de prestations
+1
+La Direction de la sécurité conclut des conventions de prestations avec les
+personnes morales ayant droit aux subventions.
+2
+
+En règle générale, les subventions périodiques sont octroyées pour une période pluriannuelle.
+
+15
+
+935.52
+
+3
+
+Si, au cours d'une période, les bénéfices nets au sens de l'article 125, alinéa 1 LJAr sont nettement inférieurs à ceux des années précédentes, la Direction de la sécurité peut réduire les subventions périodiques de façon linéaire
+après en avoir informé les bénéficiaires.
+
+6.7 Surveillance, contrôles et information
+Art. 68
+Surveillance
+1
+Le service compétent de la Direction de la sécurité surveille l'utilisation des
+subventions par les bénéficiaires.
+Art. 69
+Contrôles
+1
+Le service compétent de la Direction de la sécurité peut en tout temps, dans
+le cadre de la surveillance et dans la mesure où cela s'avère nécessaire pour
+accomplir ses tâches,
+a
+b
+
+exiger des documents des personnes requérantes et des bénéficiaires;
+procéder à des contrôles sur les biens-fonds et dans les locaux liés au
+projet.
+
+Art. 70
+Information
+1
+Les services compétents de la Direction de la sécurité et de la Direction de
+l'instruction publique et de la culture informent périodiquement le public de l'utilisation des moyens prélevés sur les fonds visés à l'article 40, alinéa 1.
+
+7 Protection des données
+Art. 71
+Traitement des données
+1
+Les autorités cantonales et communales ayant compétence pour exécuter les
+législations fédérale et cantonale sur les jeux d'argent sont habilitées à traiter
+des données personnelles dans la mesure utile à l'accomplissement de leurs
+tâches.
+2
+
+Elles sont habilitées à traiter des données personnelles particulièrement
+dignes de protection relatives à la santé, aux mesures d'aide sociale ou d'assistance, aux enquêtes de police, aux procédures pénales ainsi qu'aux peines
+et mesures, pour autant que l'accomplissement de leurs tâches le requière impérativement.
+
+935.52
+
+16
+
+Art. 72
+Communication de données
+1
+Les autorités cantonales et communales ayant compétence pour exécuter les
+législations fédérale et cantonale sur les jeux d'argent peuvent, aux conditions
+énoncées à l'article 71, s'échanger et se communiquer des données personnelles, y compris des données personnelles particulièrement dignes de protection.
+2
+
+Aux conditions énoncées à l'article 71, elles peuvent en outre communiquer
+des données personnelles
+a
+b
+c
+d
+e
+f
+g
+
+aux autorités compétentes de la Confédération,
+à l'autorité intercantonale de surveillance en matière de jeux d'argent,
+aux autorités compétentes d'autres cantons,
+à l'Intendance des impôts,
+à la Police cantonale,
+aux services compétents des communes,
+à des personnes privées.
+
+Art. 73
+Communications à l'autorité de surveillance
+1
+Les autorités cantonales et communales communiquent spontanément à l'autorité de surveillance selon l'article 12, alinéa 1 les informations concernant des
+infractions aux dispositions de la présente loi, sous réserve des obligations particulières de garder le secret prévues par la loi.
+Art. 74
+Procédure d'appel électronique
+1
+L'autorité de surveillance selon l'article 12, alinéa 1 peut permettre à l'Intendance des impôts d'accéder, par une procédure d'appel électronique, aux données personnelles traitées conformément à l'article 71, dans la mesure où l'Intendance des impôts en a besoin pour accomplir ses tâches.
+
+8 Dispositions pénales
+Art. 75
+1
+Quiconque enfreint les dispositions des articles 4, 6, 7, 14 et 55 est puni d'une
+amende de 5000 francs au plus.
+2
+
+Les jugements pénaux prononcés en vertu de l'article 131, alinéa 1, lettres a,
+e et g LJAr et de la présente loi sont communiqués à l'autorité de surveillance
+selon l'article 12, alinéa 1.
+
+17
+
+935.52
+
+3
+
+Si l'infraction a été commise dans la gestion d'une personne morale, d'une société en nom collectif ou d'une société en commandite, celle-ci répond solidairement des amendes, des frais et des impôts. Elle peut exercer les droits de
+partie dans la procédure pénale.
+
+9 Exécution et voies de droit
+Art. 76
+Dispositions d'exécution
+1
+Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi et règle notamment
+a
+
+les procédures d'autorisation et d'annonce applicables aux jeux de petite
+envergure,
+b
+le montant des impôts sur les jeux d'argent,
+c
+l'affectation du produit des jeux d'argent.
+2
+Il peut déléguer à la Direction de la sécurité la compétence de régler des détails tels que les délais pour le dépôt et le traitement des demandes et les critères pour le calcul de la subvention et le décompte final.
+3
+
+Le Conseil-exécutif ou la Direction de la sécurité entend préalablement le
+Conseil du Jura bernois dans les cas visés aux alinéas 1, lettre c et 2.
+Art. 77
+Voies de droit
+1
+Les voies de droit sont régies par la loi du 23 mai 1989 sur la procédure et la
+juridiction administratives (LPJA)1), à moins que la présente loi n'en dispose autrement.
+2
+
+Les décisions rendues par les autorités de surveillance selon l'article 12, alinéa 2 peuvent être contestées devant la Direction de la sécurité dans un délai
+de 30 jours.
+3
+
+Les recours formés contre les mesures selon l'article 40, alinéa 2, lettres b et
+c LJAr n'ont pas d'effet suspensif.
+
+10 Dispositions transitoires et dispositions finales
+Art. 78
+Dispositions transitoires
+1
+Les demandes pendantes en première instance au moment de l'entrée en vigueur de la présente loi sont régies par le nouveau droit.
+2
+
+1)
+
+Les promesses de subvention accordées selon l'ancien droit restent valables.
+RSB 155.21
+
+935.52
+
+18
+
+3
+
+La restitution de moyens prélevés sur le Fonds de loterie ou le Fonds du sport
+est régie par le nouveau droit.
+Art. 79
+Modification d'actes législatifs
+1
+Les actes législatifs suivants sont modifiés:
 a
 b
 c
 d
 e
 
-Il est notamment affecté aux buts suivants:
-la construction et la rénovation d’installations sportives,
-l’acquisition de matériel de sport,
-les cours de sport,
-les manifestations et compétitions sportives,
-les mesures particulières de promotion du sport.
+loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la
+minorité francophone du district bilingue de Bienne (loi sur le statut particulier, LStP)1),
+loi du 12 juin 2012 sur l'encouragement des activités culturelles (LEAC) 2),
+loi du 11 juin 2001 sur l'aide sociale (LASoc)3),
+loi du 4 novembre 1992 sur le commerce et l'industrie (LCI)4),
+loi du 11 novembre 1993 sur l'hôtellerie et la restauration (LHR) 5).
 
-Art. 47 *
-
-…
-
-Art. 48
-Principes régissant l'octroi des subventions
+Art. 80
+Abrogation d'un acte législatif
 1
-Les subventions financées par le Fonds de loterie sont généralement
-réservées *
-a
-b
+La loi du 4 mai 1993 sur les loteries (LLot; RSB 935.52) est abrogée.
+Art. 81
+Entrée en vigueur
+1
+La présente loi entre en vigueur le 1er janvier 2021.
 
-à des projets réalisés dans le canton de Berne;
-à d'autres projets, à condition qu'ils revêtent une grande importance pour
-le canton de Berne.
-2
-Les subventions financées par la part réservée au Conseil du Jura bernois
-selon l’article 20, alinéa 1 LStP1) sont généralement réservées *
-a
-b
-
-à des projets réalisés dans le Jura bernois;
-à d’autres projets, à condition qu’ils revêtent une grande importance pour
-le Jura bernois.
-3
-L'octroi des subventions est généralement subordonné à un financement
-aussi large que possible et au versement, par les bénéficiaires, d'une
-prestation appropriée.2)
-4
-
-En principe, il n'est pas octroyé de subvention périodique, ni de subvention à
-l'exploitation des équipements ou à l'entretien des bâtiments. 3)
-5
+Berne, le 10 juin 2020
 
 1)
 2)
 3)
 4)
-
-Des prêts peuvent également être accordés.4)
+5)
 
 RSB 102.1
-Anciens alinéas 2 à 4
-Anciens alinéas 2 à 4
-Anciens alinéas 2 à 4
-
-935.52
-
-14
-
-Art. 48a *
-1
-Des subventions périodiques sont accordées sur la base de conventions de
-prestations à des personnes morales dont le siège se trouve dans le canton de
-Berne et qui poursuivent des buts d'utilité publique ou de bienfaisance.
-2
-
-Le Conseil-exécutif édicte les dispositions qui concernent les critères
-déterminants.
-3
-
-La Direction de la police et des affaires militaires conclut les conventions de
-prestations.
-4
-
-Les subventions périodiques sont limitées à 15 pour cent de la part des
-bénéfices nets reçue chaque année par le Fonds de loterie.
-Art. 49 *
-
-…
-
-Art. 50 *
-Dispositions complémentaires
-1
-Après consultation du Conseil du Jura bernois, le Conseil-exécutif peut
-édicter des dispositions complémentaires sur l’affectation des recettes
-provenant du Fonds de loterie et du Fonds du sport, et préciser notamment les
-buts d’affectation et les principes d’octroi des subventions. *
-2
-
-Il peut déléguer à la Direction de la police et des affaires militaires la
-compétence de régler des détails tels que les délais de dépôt et de traitement
-des demandes et les critères pour le calcul de la subvention et le décompte
-final. La Direction de la police et des affaires militaires consulte le Conseil du
-Jura bernois avant d’édicter une éventuelle ordonnance de direction.
-
-3.3 … *
-Art. 51 *
-
-…
-
-Art. 52 *
-
-…
-
-Art. 53 *
-
-4…*
-4.1 … *
-Art. 54 *
-
-…
-
-Art. 55 *
-
-…
-
-Art. 56 *
-
-…
-
-15
-
-935.52
-
-4.2 … *
-Art. 57 *
-
-…
-
-Art. 58 *
-
-4.3 … *
-Art. 59 *
-
-…
-
-Art. 60 *
-
-…
-
-Art. 61 *
-
-…
-
-Art. 62 *
-
-…
-
-Art. 63 *
-
-…
-
-Art. 64 *
-
-…
-
-Art. 65 *
-
-…
-
-4.4 … *
-Art. 66 *
-
-…
-
-Art. 67 *
-
-…
-
-Art. 68 *
-
-…
-
-Art. 69 *
-
-…
-
-4.5 … *
-Art. 70 *
-
-…
-
-Art. 71 *
-
-…
-
-Art. 72 *
-
-…
-
-Art. 73 *
-
-…
-
-4.6 … *
-Art. 74 *
-
-…
-
-935.52
-
-16
-
-5 Dispositions transitoires et finales
-5.1 Généralités
-Art. 75
-Dispositions d'exécution
-1
-Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la
-présente loi.
-Art. 76
-Droit transitoire
-1
-Les procédures en cours lors de l'entrée en vigueur de la présente loi sont
-continuées selon le nouveau droit.
-2
-
-Les autorisations accordées sous l'ancien droit gardent leur validité.
-
-3
-
-Les promesses de subvention accordées sous l'ancien droit gardent leur
-validité.
-4
-
-Les recettes de loterie sont restituées selon le nouveau droit.
-
-5.2 Fonds
-Art. 77
-Dissolution et nouvelle dénomination de fonds
-1
-Le Fonds de la protection du patrimoine rural de la Direction de l'instruction
-publique et le Fonds des transports de la Direction des travaux publics, des
-transports et de l'énergie sont dissous à l'entrée en vigueur de la présente loi.
-Leur fortune est versée au Fonds de loterie.
-2
-
-Le Fonds en faveur de la gymnastique et du sport de la Direction de
-l'instruction publique (administré par l'Office de l'éducation préscolaire, de
-l'enseignement primaire et de l'enseignement secondaire), le Fonds en faveur
-des associations de gymnastique et de sport de la Direction de l'instruction
-publique (administré par la Commission cantonale de la gymnastique et du
-sport), le Fonds de la jeunesse et des sports de la Direction de l'instruction
-publique (administré par l'Office du sport), le Fonds des manifestations
-sportives (administré par la Chancellerie d'Etat) et le Fonds du sport militaire et
-du tir (administré par la Direction de la police et des affaires militaires) sont
-dissous à l'entrée en vigueur de la présente loi. Leur fortune est versée au
-Fonds du sport de la Direction de l'instruction publique.
-
-17
-
-935.52
-
-5.3 Constitution de la Société coopérative de loterie SEVA
-Art. 78
-Contrat de reprise
-1
-Le contrat de reprise conclu par le Conseil-exécutif est ratifié par le Grand
-Conseil lors de l'adoption de la présente loi.
-Art. 79
-Constitution
-1
-Quiconque entend devenir membre fondateur de la SEVA en avise la
-Direction de la police et des affaires militaires dans le délai que fixera le
-Conseil-exécutif.
-2
-
-La Direction de la police et des affaires militaires statue sur les admissions.
-
-3
-
-L'assemblée constitutive adopte les statuts sur la base du projet présenté par
-la Direction de la police et des affaires militaires et élit les membres du comité
-ainsi que de l'organe de contrôle.
-4
-
-Si l'assemblée constitutive ne parvient pas à s'entendre sur les décisions et
-élections requises, la Direction de la police et des affaires militaires agit par
-substitution.
-5
-
-Jusqu'à ce que les organes soient désignés, la Direction de la police et des
-affaires militaires peut contracter les engagements nécessaires au nom de la
-SEVA, sous réserve des compétences financières du Conseil-exécutif et du
-Grand Conseil. La SEVA s'en trouve directement engagée. Le canton répond
-subsidiairement de ces engagements.
-Art. 80
-Prêt du canton
-1
-Le canton prête à la SEVA les moyens nécessaires à la reprise de l'actif et du
-passif au sens de l'article 55 , 2e alinéa. *
-2
-
-Le prêt sera remboursé dans le délai fixé par le Conseil-exécutif. Le taux
-d'intérêt sera conforme à celui pratiqué pour les prêts internes du canton.
-Art. 81
-Anciens associés
-1
-Si, en vue de la constitution de la société coopérative de droit public SEVA,
-un ancien associé fonde une personne morale qui remplit les conditions
-posées par l'article 57 , 1 er alinéa, le délai minimum de cinq ans n'a pas à être
-respecté. *
-
-935.52
-
-18
-
-5.4 Abrogation de textes législatifs, entrée en vigueur
-Art. 82
-Abrogation de textes législatifs
-1
-Les textes législatifs suivants sont abrogés:
-1.
-2.
-3.
-4.
-
-ordonnance du 1er juillet 1924 portant exécution de la loi fédérale du 8 juin
-1923 sur les loteries et les paris professionnels;
-ordonnance du 3 août 1926 concernant les appareils de jeu à l'argent et
-les totalisateurs;
-ordonnance du 21 mai 1946 réglant l'affectation de la part du canton de
-Berne au rendement des concours du Sport-Toto;
-ordonnance du 27 août 1986 réglant l'affectation des recettes de loterie.
-
-Art. 83
-Entrée en vigueur
-1
-Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
-
-T1 Dispositions transitoires de la modification du 25.06.2003 *
-Art. T1-1 *
-1
-La Société coopérative de loterie SEVA est dissoute de par la loi au 1 er janvier
-2004, pour autant que l'assemblée générale ne prononce pas une dissolution
-anticipée. Un éventuel excédent de liquidation sera versé au Fonds de loterie.
-2
-
-Les personnes morales membres de la Société coopérative de loterie SEVA
-au 31 décembre 2003 reçoivent pendant les années 2004 à 2006 des
-subventions annuelles du Fonds de loterie pour leurs frais d'exploitation. Le
-montant de la subvention est équivalent à la part versée à chaque membre en
-2002 au titre de participation aux recettes 2001. Pour les personnes morales
-qui ne sont membres que depuis 2002, le montant est équivalent à la part
-versée à chaque membre en 2003 au titre de participation aux recettes 2002.
-3
-
-Le Conseil-exécutif présente au Grand Conseil d'ici fin 2004 un rapport sur
-l'application prévue de l'article 48a.
-
-T2 Disposition transitoire de la modification du 04.04.2011 *
-Art. T2-1 *
-1
-Le Fonds de loterie verse au Fonds du sport un montant unique de 25
-millions de francs, à titre d'assainissement, à prélever sur le compte de l'année
-d'entrée en vigueur de la présente modification.
+RSB 423.11
+RSB 860.1
+RSB 930.1
+RSB 935.11
+
+Au nom du Grand Conseil,
+le président: Costa
+le secrétaire général: Trees
 
 19
-Berne, le 4 mai 1993
 
 935.52
-Au nom du Grand Conseil,
-la présidente: Zbinden
-le chancelier: Nuspliger
 
-ACE n° 3751 du 20 octobre 1993:
-entrée en vigueur le 1er janvier 1994
+Extrait du procès-verbal du Conseil-exécutif du 11 novembre 2020
+Le Conseil-exécutif constate que durant le délai référendaire il n’a pas été fait
+usage du droit de demander le vote populaire contre la loi cantonale sur les
+jeux d'argent (LCJAr).
+La loi doit être insérée dans le Recueil officiel des lois bernoises.
+Certifié exact
+Le chancelier: Auer
 
 935.52
 
@@ -1105,91 +1006,10 @@ entrée en vigueur le 1er janvier 1994
 
 Tableau des modifications par date de décision
 Décision
-04.05.1993
-11.03.1998
-11.03.1998
-11.03.1998
-11.03.1998
-01.12.1999
-14.04.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
+10.06.2020
 
-Entrée en
-vigueur
-01.01.1994
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.1999
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2007
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
+Entrée en vigueur
+01.01.2021
 
 Elément
 
@@ -1198,461 +1018,12 @@ Modification
 Référence ROB
 
 Texte législatif
-Art. 29 al. 2
-Art. 38 al. 3
-Art. 80 al. 1
-Art. 81 al. 1
-Art. 62
-Art. 39 al. 2, c
-Préambule
-Art. 1 al. 1
-Art. 2 al. 1, a
-Titre 2.2
-Art. 5
-Art. 6
-Titre 2.3
-Art. 7
-Titre 2.4
-Art. 8
-Art. 25
-Art. 26 al. 1
-Art. 45
-Art. 48a
-Titre 4
-Titre 4.1
-Art. 54
-Art. 55
-Art. 56
-Titre 4.2
-Art. 57
-Art. 58
-Titre 4.3
-Art. 59
-Art. 60
-Art. 61
-Art. 62
-Art. 63
-Art. 64
-Art. 65
-Titre 4.4
-Art. 66
-Art. 67
-Art. 68
 
 première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
 
-1993 d 293 | f 311
-98-59
-98-59
-98-59
-98-59
-00-29
-03-121
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
+20-115
 
 21
-Décision
-
-935.52
-
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-13.09.2004
-13.09.2004
-13.09.2004
-13.09.2004
-14.12.2004
-14.12.2004
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-28.03.2006
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-29.10.2008
-04.04.2011
-
-Entrée en
-vigueur
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2006
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2011
-
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. 69
-Titre 4.5
-Art. 70
-Art. 71
-Art. 72
-Art. 73
-Titre 4.6
-Art. 74
-Titre T1
-Art. T1-1
-Art. 42 al. 3
-Art. 43 al. 1
-Art. 44 al. 3
-Art. 48 al. 2
-Art. 31 al. 1
-Art. 31 al. 2
-Art. 4 al. 2
-Art. 18
-Art. 23
-Art. 29 al. 1
-Art. 30 al. 1
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 30 al. 4
-Art. 43 al. 1
-Art. 30 al. 1
-Titre de l'acte
-législatif
-Art. 3
-Art. 4 al. 1
-Art. 10 al. 2
-Art. 14 al. 1
-Titre 3.2
-Art. 45 al. 1
-Art. 45 al. 4
-Art. 46a
-Art. 50
-Titre 3.3
-Art. 51
-Art. 52
-Art. 53
-Titre T2
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-05-43
-05-43
-05-43
-05-43
-06-129
-06-129
-08-134
-08-134
-08-134
-08-134
-08-134
-08-134
-08-134
-08-109
-08-109
-08-109
-08-109
-08-123
-11-94
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-introduit
-
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-11-94
-
-935.52
-Décision
-04.04.2011
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-12.06.2012
-
-22
-Entrée en
-vigueur
-01.11.2011
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Elément
-
-Modification
-
-Référence ROB
-
-Art. T2-1
-Art. 33
-Art. 36 al. 1
-Art. 37 al. 4
-Art. 39 al. 1
-Art. 40
-Art. 41
-Art. 44 al. 1
-Art. 45 al. 2
-Art. 45 al. 3
-Art. 45 al. 5
-Art. 47
-Art. 48 al. 1
-Art. 49
-Art. 50 al. 1
-
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-modifié
-abrogé
-modifié
-
-11-94
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-12-91
-
-23
 
 935.52
 
@@ -1661,551 +1032,17 @@ Elément
 
 Décision
 
+Texte législatif
+
+10.06.2020
+
+Entrée en vigueur
+01.01.2021
+
 Modification
 
 Référence ROB
-
-04.05.1993
-04.04.2011
-
-Entrée en
-vigueur
-01.01.1994
-01.11.2011
-
-Texte législatif
-Titre de l'acte
-législatif
-Préambule
-Art. 1 al. 1
-Art. 2 al. 1, a
-Art. 3
-Art. 4 al. 1
-Art. 4 al. 2
-Titre 2.2
-Art. 5
-Art. 6
-Titre 2.3
-Art. 7
-Titre 2.4
-Art. 8
-Art. 10 al. 2
-Art. 14 al. 1
-Art. 18
-Art. 23
-Art. 25
-Art. 26 al. 1
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 30 al. 1
-Art. 30 al. 1
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 30 al. 4
-Art. 31 al. 1
-Art. 31 al. 2
-Art. 32 al. 1
-Art. 32 al. 2
-Art. 33
-Art. 36 al. 1
-Art. 37 al. 4
-Art. 38 al. 3
-Art. 39 al. 1
-Art. 39 al. 2, c
-Art. 40
-Art. 41
 
 première version
-modifié
 
-1993 d 293 | f 311
-11-94
-
-25.06.2003
-25.06.2003
-25.06.2003
-04.04.2011
-04.04.2011
-28.03.2006
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-04.04.2011
-04.04.2011
-28.03.2006
-28.03.2006
-25.06.2003
-25.06.2003
-28.03.2006
-11.03.1998
-28.03.2006
-29.10.2008
-10.04.2008
-10.04.2008
-10.04.2008
-14.12.2004
-14.12.2004
-28.03.2006
-28.03.2006
-12.06.2012
-12.06.2012
-12.06.2012
-11.03.1998
-12.06.2012
-14.04.2003
-12.06.2012
-12.06.2012
-
-01.01.2004
-01.01.2004
-01.01.2004
-01.11.2011
-01.11.2011
-01.01.2010
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.11.2011
-01.11.2011
-01.01.2010
-01.01.2010
-01.01.2004
-01.01.2004
-01.01.2010
-01.01.1999
-01.01.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2007
-01.01.2007
-01.01.2010
-01.01.2010
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.1999
-01.01.2013
-01.01.2004
-01.01.2013
-01.01.2013
-
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-03-120
-03-120
-03-120
-11-94
-11-94
-08-134
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-11-94
-11-94
-08-134
-08-134
-03-120
-03-120
-08-134
-98-59
-08-134
-08-123
-08-109
-08-109
-08-109
-06-129
-06-129
-08-134
-08-134
-12-91
-12-91
-12-91
-98-59
-12-91
-03-121
-12-91
-12-91
-
-935.52
-
-24
-
-Elément
-
-Décision
-
-Art. 42 al. 3
-Art. 43 al. 1
-Art. 43 al. 1
-Art. 44 al. 1
-Art. 44 al. 3
-Titre 3.2
-Art. 45
-Art. 45 al. 1
-Art. 45 al. 2
-Art. 45 al. 3
-Art. 45 al. 4
-Art. 45 al. 5
-Art. 46a
-Art. 47
-Art. 48 al. 1
-Art. 48 al. 2
-Art. 48a
-Art. 49
-Art. 50
-Art. 50 al. 1
-Titre 3.3
-Art. 51
-Art. 52
-Art. 53
-Titre 4
-Titre 4.1
-Art. 54
-Art. 55
-Art. 56
-Titre 4.2
-Art. 57
-Art. 58
-Titre 4.3
-Art. 59
-Art. 60
-Art. 61
-Art. 62
-Art. 62
-Art. 63
-Art. 64
-Art. 65
-Titre 4.4
-Art. 66
-Art. 67
-
-13.09.2004
-13.09.2004
-10.04.2008
-12.06.2012
-13.09.2004
-04.04.2011
-25.06.2003
-04.04.2011
-12.06.2012
-12.06.2012
-04.04.2011
-12.06.2012
-04.04.2011
-12.06.2012
-12.06.2012
-13.09.2004
-25.06.2003
-12.06.2012
-04.04.2011
-12.06.2012
-04.04.2011
-04.04.2011
-04.04.2011
-04.04.2011
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-01.12.1999
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-
-Entrée en
-vigueur
-01.01.2006
-01.01.2006
-01.01.2009
-01.01.2013
-01.01.2006
-01.11.2011
-01.01.2004
-01.11.2011
-01.01.2013
-01.01.2013
-01.11.2011
-01.01.2013
-01.11.2011
-01.01.2013
-01.01.2013
-01.01.2006
-01.01.2007
-01.01.2013
-01.11.2011
-01.01.2013
-01.11.2011
-01.11.2011
-01.11.2011
-01.11.2011
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-
-Modification
-
-Référence ROB
-
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-introduit
-abrogé
-modifié
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-
-05-43
-05-43
-08-109
-12-91
-05-43
-11-94
-03-120
-11-94
-12-91
-12-91
-11-94
-12-91
-11-94
-12-91
-12-91
-05-43
-03-120
-12-91
-11-94
-12-91
-11-94
-11-94
-11-94
-11-94
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-00-29
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-
-25
-
-935.52
-
-Elément
-
-Décision
-
-Art. 68
-Art. 69
-Titre 4.5
-Art. 70
-Art. 71
-Art. 72
-Art. 73
-Titre 4.6
-Art. 74
-Art. 80 al. 1
-Art. 81 al. 1
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-25.06.2003
-11.03.1998
-11.03.1998
-25.06.2003
-25.06.2003
-04.04.2011
-04.04.2011
-
-Entrée en
-vigueur
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.1999
-01.01.1999
-01.01.2004
-01.01.2004
-01.11.2011
-01.11.2011
-
-Modification
-
-Référence ROB
-
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-03-120
-98-59
-98-59
-03-120
-03-120
-11-94
-11-94
+20-115
