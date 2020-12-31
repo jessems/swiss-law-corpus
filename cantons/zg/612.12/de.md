@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "612.12"
 title: "Verordnung zur Bewilligung des Kredits für die kantonale Verwaltung und die Gerichte zur Bewältigung der Auswirkungen des Coronavirus"
 lang: "de"
-version: "2020-09-05"
-source: "https://www.lexfind.ch/tolv/190842/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193819/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32417"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zur Bewilligung des Kredits für die kantonale Verwaltung
 und die Gerichte zur Bewältigung der Auswirkungen des
 Coronavirus
 (COVID-19-Kreditverordnung)
-Vom 7. April 2020 (Stand 5. September 2020)
+Vom 7. April 2020 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 29 Abs. 1 des Gesetzes über den Finanzhaushalt des Kantons
@@ -37,12 +37,10 @@ Höhe des Kredits
 1
 Der Regierungsrat stellt für die zusätzlichen Aufgaben der Verwaltung und
 Gerichte zur Bewältigung der Auswirkungen des Coronavirus ergänzend zu
-den im Budget 2020 eingestellten Beträgen maximal eine Million Franken
-zur Verfügung.
-§ 3
-Verwendung des Kredits
-1
-Die vom Regierungsrat zusätzlich zur Verfügung gestellten Mittel sind primär für die Deckung des Sachaufwands vorgesehen.
+den im Budget 2020 eingestellten Beträgen maximal 2,5 Millionen Franken
+zur Verfügung. *
+2
+Im Budget 2021 stellt er dafür maximal 2,5 Millionen Franken zur Verfügung. *
 
 1)
 2)
@@ -55,9 +53,12 @@ GS 2020/013
 1
 
 612.12
+§ 3
+Verwendung des Kredits
+1
+Die vom Regierungsrat zusätzlich zur Verfügung gestellten Mittel sind primär für die Deckung des Sachaufwands vorgesehen.
 2
-
-Der zusätzlich anfallende Personalaufwand wird in der ordentlichen Rechnung 2020 der Dienststellen verbucht. Wesentliche Abweichungen gegenüber dem Budget sind zu kommentieren.
+Der zusätzlich anfallende Personalaufwand wird in den ordentlichen Rechnungen 2020 und 2021 der Dienststellen verbucht. Wesentliche Abweichungen gegenüber den Budgets sind zu kommentieren. *
 § 4
 Vollzug
 1
@@ -70,7 +71,7 @@ b) erstattet dem Regierungsrat regelmässig in geeigneter Form Bericht.
 § 5*
 Geltungsdauer
 1
-Diese Verordnung gilt bis am 31. Dezember 2020.
+Diese Verordnung gilt bis am 31. Dezember 2021. *
 
 2
 
@@ -80,22 +81,42 @@ Diese Verordnung gilt bis am 31. Dezember 2020.
 Beschluss
 07.04.2020
 01.09.2020
+12.01.2021
+12.01.2021
+12.01.2021
+12.01.2021
 
 Inkrafttreten
 01.03.2020
 05.09.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 §5
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
+§ 5 Abs. 1
 
 Änderung
 Erstfassung
 eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 2020/013
 GS 2020/050
+GS 2021/001
+GS 2021/001
+GS 2021/001
+GS 2021/001
 
 3
 
@@ -104,22 +125,42 @@ GS 2020/050
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 2
 §5
+§ 5 Abs. 1
 
 4
 
 Beschluss
 07.04.2020
+12.01.2021
+12.01.2021
+12.01.2021
 01.09.2020
+12.01.2021
 
 Inkrafttreten
 01.03.2020
+01.01.2021
+01.01.2021
+01.01.2021
 05.09.2020
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
 eingefügt
+geändert
+eingefügt
+geändert
 
 GS Fundstelle
 GS 2020/013
+GS 2021/001
+GS 2021/001
+GS 2021/001
 GS 2020/050
+GS 2021/001
