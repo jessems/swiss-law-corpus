@@ -4,260 +4,125 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20190101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20190101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulla previdenza professionale obbligatoria
-dei disoccupati
-
 837.174
 
-del 3 marzo 1997 (Stato 1° gennaio 2019)
+Ordinanza<br>sulla previdenza professionale obbligatoria<br>dei disoccupati
+
+del 3 marzo 1997 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
-contro la disoccupazione (LADI) e l’articolo 97 capoverso 1 della legge federale del
-25 giugno 19822 sulla previdenza professionale per la vecchiaia, i superstiti e
-l’invalidità (LPP),
+
+visto l’articolo 22*a*capoverso 3 della legge del 25 giugno 1982[^1] sull’assicurazione contro la disoccupazione (LADI) e l’articolo 97 capoverso 1 della legge federale del 25 giugno 1982[^2] sulla previdenza professionale per la vecchiaia, i superstiti e<br>l’invalidità (LPP),
+
 ordina:
 
-Art. 1
+###### Art. 1 Persone assicurate
 
-Persone assicurate
+<sup>1</sup>
 
-1 Sono assicurati obbligatoriamente per i rischi morte e invalidità i disoccupati che:
+Sono assicurati obbligatoriamente per i rischi morte e invalidità i disoccupati che:
 
-a.
+- a. soddisfano i presupposti del diritto alle indennità giornaliere dell’assicurazione contro la disoccupazione in virtù dell’articolo 8 LADI o ricevono indennità conformemente all’articolo 29 LADI; e
+- b. percepiscono un salario giornaliero coordinato secondo gli articoli 4 o 5.
 
-soddisfano i presupposti del diritto alle indennità giornaliere dell’assicurazione contro la disoccupazione in virtù dell’articolo 8 LADI o ricevono
-indennità conformemente all’articolo 29 LADI; e
+<sup>2</sup> Non sono assicurate le persone che sono già assicurate secondo l’articolo 47 capoverso 1 o 47*a* LPP almeno nella stessa misura in cui lo sarebbero conformemente alla presente ordinanza.[^3]
 
-b.
+###### Art. 2 Copertura assicurativa
 
-percepiscono un salario giornaliero coordinato secondo gli articoli 4 o 5.
+<sup>1</sup> L’assicurazione comincia al termine dei periodi di attesa secondo l’articolo 18 LADI.[^4]
 
-2 Non sono assicurate le persone che sono già assicurate secondo l’articolo 47 capo-
+<sup>2</sup> Le persone per le quali il diritto all’indennità è sospeso sono assicurate (art. 30 LADI).
 
-verso 1 LPP almeno nella stessa misura in cui lo sarebbero conformemente alla presente ordinanza.
-Art. 2
+###### Art. 3 Principi per determinare il salario coordinato
 
-Copertura assicurativa
+<sup>1</sup> Gli importi limite secondo gli articoli 2, 7 e 8 LPP sono divisi per 260,4 (importi limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale del 19 giugno 1959[^5] sull’assicurazione per l’invalidità, gli importi limite fissati negli articoli 2, 7 e 8 capoverso 1 LPP sono ridotti come segue:
 
-1 L’assicurazione comincia al termine dei periodi di attesa secondo l’articolo 18
+| Diritto alla rendita in frazioni di una rendita intera | Riduzione degli importi limite |
+|---|---|
+| ¼ | ¼ |
+| ½ | ½ |
+| ¾ | ¾.[^6] |
 
-LADI.3
-2 Le persone per le quali il diritto all’indennità è sospeso sono assicurate (art. 30
+<sup>2</sup> I salari provenienti da guadagni intermedi (art. 24 LADI) e da un’occupazione a tempo parziale (art. 10 cpv. 2 lett. b LADI) percepiti durante un periodo di controllo sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo (salario giornaliero).[^7]
 
-LADI).
-Art. 3
+###### Art. 4 Salario giornaliero coordinato
 
-Principi per determinare il salario coordinato
+<sup>1</sup> Il salario giornaliero coordinato deve essere assicurato.
 
-1 Gli importi limite secondo gli articoli 2, 7 e 8 LPP sono divisi per 260,4 (importi
+<sup>2</sup> Il salario giornaliero coordinato equivale alla differenza positiva ottenuta deducendo dall’indennità giornaliera di disoccupazione l’importo di coordinazione calcolato su base giornaliera ai sensi dell’articolo 3 capoverso 1.
 
-limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale
-del 19 giugno 19594 sull’assicurazione per l’invalidità, gli importi limite fissati negli
-articoli 2, 7 e 8 capoverso 1 LPP sono ridotti come segue:
-RU 1997 1101
-1
-RS 837.0
-2
-RS 831.40
-3
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° mar. 2006
-(RU 2006 739).
-4
-RS 831.20
+<sup>3</sup> Se non raggiunge l’importo calcolato su base giornaliera secondo l’articolo 8 capoverso 2 LPP, il salario giornaliero coordinato deve essere arrotondato a questa somma.
 
-1
+<sup>4</sup> Il salario minimo assicurato secondo il capoverso 3 si applica anche all’assicurazione obbligatoria delle persone per cui gli importi limite sono ridotti conformemente all’articolo 3 capoverso 1.[^8]
 
-837.174
+###### Art. 5 Salario giornaliero coordinato in caso di guadagno intermedio, e di lavoro a tempo parziale[^9]
 
-Assicurazione contro la disoccupazione
+<sup>1</sup>
 
-Diritto alla rendita in frazioni di una Riduzione degli importi limite
-rendita intera
+Il salario giornaliero coordinato equivale alla differenza positiva tra:
 
-¼
-½
-¾
+- a.[^10] il salario giornaliero proveniente da un’attività intermedia o da un’attività a tempo parziale; e
+- b. la perdita di guadagno che dà diritto a un’indennità calcolata su base giornaliera analogamente all’articolo 3 capoverso 2;
+- c. meno l’importo di coordinamento calcolato su base giornaliera in virtù dell’articolo 3 capoverso 1.
 
-¼
-½
-¾.5
+<sup>2</sup> Se il salario giornaliero proveniente da un’attività intermedia o da un’attività a tempo parziale ai sensi dell’articolo 2 capoverso 1 LPP è assicurato, dal salario giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attività a tempo parziale.[^11]
 
-2 I salari provenienti da guadagni intermedi (art. 24 LADI) e da un’occupazione a
+###### Art. 6 Salario coordinato per il calcolo delle prestazioni per i superstiti e d’invalidità
 
-tempo parziale (art. 10 cpv. 2 lett. b LADI) percepiti durante un periodo di controllo
-sono divisi per il numero di giorni controllati corrispondenti a un periodo di controllo
-(salario giornaliero).6
-Art. 4
+<sup>1</sup> Le prestazioni in caso di morte o invalidità si calcolano sulla base del salario giornaliero coordinato del periodo di controllo nel quale si è verificato l’evento assicurato. Nel caso in cui l’assicurato non abbia potuto adempiere il suo obbligo regolamentare di controllo a causa dell’evento, si tiene conto dei giorni del periodo di controllo precedente e sino al verificarsi dell’evento in questione.
 
-Salario giornaliero coordinato
+<sup>2</sup> L’importo delle rendite è calcolato in base all’avere di vecchiaia acquisito dall’assicurato prima dell’inizio dell’assicurazione e alla somma degli accrediti di vecchiaia per gli anni mancanti dall’inizio dell’assicurazione sino all’età che dà diritto al pensionamento, senza interessi.[^12]
 
-1 Il salario giornaliero coordinato deve essere assicurato.
-2 Il salario giornaliero coordinato equivale alla differenza positiva ottenuta deducendo
+###### Art. 7 Uscita dall’assicurazione obbligatoria dei disoccupati
 
-dall’indennità giornaliera di disoccupazione l’importo di coordinazione calcolato su
-base giornaliera ai sensi dell’articolo 3 capoverso 1.
-3 Se non raggiunge l’importo calcolato su base giornaliera secondo l’articolo 8 capo-
+Per gli assicurati che escono dall’assicurazione obbligatoria dei disoccupati (art. 2 cpv. 1<sup>bis</sup> LPP[^13]), il mantenimento della previdenza per i rischi morte e invalidità è possibile solo se essi:
 
-verso 2 LPP, il salario giornaliero coordinato deve essere arrotondato a questa somma.
-4 Il
+- a. non sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1<sup>bis</sup>[^14] LPP o
+- b. non possono aderire all’assicurazione facoltativa ai sensi dell’articolo 44 o dell’articolo 46 LPP.
 
-salario minimo assicurato secondo il capoverso 3 si applica anche all’assicurazione obbligatoria delle persone per cui gli importi limite sono ridotti conformemente all’articolo 3 capoverso 1.7
+###### Art. 8 Determinazione dell’aliquota di contribuzione
 
-Art. 5
+<sup>1</sup> Per i rischi di morte e di invalidità, l’aliquota di contribuzione è pari allo 0,25 per cento del salario giornaliero coordinato.[^15]
 
-Salario giornaliero coordinato in caso di guadagno intermedio,
-e di lavoro a tempo parziale8
+<sup>2</sup> L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la disoccupazione, a destinazione del Consiglio federale.[^16]
 
-1 Il salario giornaliero coordinato equivale alla differenza positiva tra:
+<sup>3</sup> La domanda di modifica dell’aliquota di contribuzione è presentata all’ufficio di compensazione dell’assicurazione contro la disoccupazione al più tardi tre mesi prima della data effettiva dell’adeguamento.[^17]
 
-a.9 il salario giornaliero proveniente da un’attività intermedia o da un’attività a
-tempo parziale e
+<sup>4</sup> L’istituto collettore tiene una statistica sui rischi morte e invalidità dei disoccupati.
 
-5
-6
-7
-8
-9
+###### Art. 9 Contributi
 
-2
+<sup>1</sup> Il disoccupato e l’assicurazione contro la disoccupazione si dividono i contributi a metà.
 
-b.
+<sup>2</sup> Nei giorni in cui il disoccupato non riceve prestazioni, tutti i contributi sono a carico dell’assicurazione contro la disoccupazione.
 
-la perdita di guadagno che dà diritto a un’indennità calcolata su base giornaliera analogamente all’articolo 3 capoverso 2,
+###### Art. 10 Trattamento fiscale della previdenza dei disoccupati
 
-c.
+I contributi versati da beneficiari d’indennità giornaliere dell’assicurazione contro la disoccupazione sono deducibili dai redditi imponibili, per le imposte dirette federali, cantonali e comunali.
 
-meno l’importo di coordinamento calcolato su base giornaliera in virtù
-dell’articolo 3 capoverso 1.
-
-Nuovo testo del per. giusta il n. 3 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4279).
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
-Introdotto dal n. 3 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4279).
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
-
-Previdenza professionale obbligatoria dei disoccupati. O
-
-837.174
-
-2 Se il salario giornaliero proveniente da un’attività intermedia o da un’attività a
-
-tempo parziale ai sensi dell’articolo 2 capoverso 1 LPP è assicurato, dal salario
-giornaliero coordinato ai sensi del capoverso 1 è dedotto il salario giornaliero coordinato proveniente da un guadagno intermedio o da un’attività a tempo parziale.10
-Art. 6
-
-Salario coordinato per il calcolo delle prestazioni per i superstiti
-e d’invalidità
-
-1 Le prestazioni in caso di morte o invalidità si calcolano sulla base del salario gior-
-
-naliero coordinato del periodo di controllo nel quale si è verificato l’evento assicurato.
-Nel caso in cui l’assicurato non abbia potuto adempiere il suo obbligo regolamentare
-di controllo a causa dell’evento, si tiene conto dei giorni del periodo di controllo
-precedente e sino al verificarsi dell’evento in questione.
-2 L’importo
-
-delle rendite è calcolato in base all’avere di vecchiaia acquisito
-dall’assicurato prima dell’inizio dell’assicurazione e alla somma degli accrediti di
-vecchiaia per gli anni mancanti dall’inizio dell’assicurazione sino all’età che dà diritto
-al pensionamento, senza interessi.11
-
-Art. 7
-
-Uscita dall’assicurazione obbligatoria dei disoccupati
-
-Per gli assicurati che escono dall’assicurazione obbligatoria dei disoccupati (art. 2
-cpv. 1bis LPP12), il mantenimento della previdenza per i rischi morte e invalidità è possibile solo se essi:
-a.
-
-non sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1bis 13 LPP o
-
-b.
-
-non possono aderire all’assicurazione facoltativa ai sensi dell’articolo 44 o
-dell’articolo 46 LPP.
-
-Art. 8
-
-Determinazione dell’aliquota di contribuzione
-
-1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è pari allo 0,25 per
-
-cento del salario giornaliero coordinato.14
-2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
-
-spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
-
-10
-11
-12
-13
-14
-
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° gen. 2002
-(RU 2002 202).
-Ora: art. 2 cpv. 3 LPP.
-Ora: cpv. 3.
-Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4689).
-
-3
-
-837.174
-
-Assicurazione contro la disoccupazione
-
-proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la
-disoccupazione, a destinazione del Consiglio federale.15
-3 La domanda di modifica dell’aliquota di contribuzione è presentata all’ufficio di
-
-compensazione dell’assicurazione contro la disoccupazione al più tardi tre mesi prima
-della data effettiva dell’adeguamento.16
-4 L’istituto collettore tiene una statistica sui rischi morte e invalidità dei disoccupati.
-
-Art. 9
-
-Contributi
-
-1 Il disoccupato e l’assicurazione contro la disoccupazione si dividono i contributi a
-
-metà.
-2 Nei giorni in cui il disoccupato non riceve prestazioni, tutti i contributi sono a carico
-
-dell’assicurazione contro la disoccupazione.
-Art. 10
-
-Trattamento fiscale della previdenza dei disoccupati
-
-I contributi versati da beneficiari d’indennità giornaliere dell’assicurazione contro la
-disoccupazione sono deducibili dai redditi imponibili, per le imposte dirette federali,
-cantonali e comunali.
-Art. 11
-
-Entrata in vigore
+###### Art. 11 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-15
-16
-
-4
-
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
+[^1]: RS 837.0
+[^2]: RS 831.40
+[^3]: Nuovo testo giusta il n. II dell’O del 29 gen. 2020, in vigore dal 1° gen. 2021 (RU 2020 599).
+[^4]: Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° mar. 2006 (RU 2006 739).
+[^5]: RS 831.20
+[^6]: Nuovo testo del per. giusta l’all. n. 3 dell’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^7]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
+[^8]: Introdotto dal n. 3 dell’all. all’O del 10 giu. 2005, in vigore dal 1° gen. 2006 (RU 2005 4279).
+[^9]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
+[^10]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
+[^11]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
+[^12]: Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° gen. 2002 (RU 2002 202).
+[^13]: Ora: art. 2 cpv. 3 LPP.
+[^14]: Ora: cpv. 3.
+[^15]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4689).
+[^16]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
+[^17]: Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000 (RU 1999 2551).
