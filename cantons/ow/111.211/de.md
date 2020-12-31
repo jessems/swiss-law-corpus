@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "111.211"
 title: "Ausführungsbestimmungen zur Bürgerrechtsverordnung"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/70234/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/236719/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13866"
 format: "pdf"
 ---
@@ -12,7 +12,8 @@ format: "pdf"
 111.211
 Ausführungsbestimmungen
 zur Bürgerrechtsverordnung
-vom 19. Dezember 2017 (Stand 1. Januar 2018)
+(AB BRV)
+vom 19. Dezember 2017 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 25a Absatz 1 der Verordnung zum Gesetz über den
 Erwerb und den Verlust des Kantons- und Gemeindebürgerrechts vom
@@ -43,7 +44,6 @@ Durchführung
 
 Die Sprachstandsanalysen werden durch das Berufs- und Weiterbildungszentrum Obwalden (BWZ) durchgeführt und mit einem Ausweis
 über das Ergebnis der Analyse abgeschlossen.
-
 1)
 
 GDB 111.21
@@ -166,15 +166,14 @@ SR 141.0
 
 111.211
 b.
-c.
-d.
-
 Ehepaare
 1 600.–
+c.
 pro Kind (im Gesuch einbezogen)
 300.–
-unmündige, nichterwerbstätige Personen, Schüler, Studenten 800.–
-
+d. * minderjährige Personen, die nicht erwerbstätig sind, Schüler und
+Schülerinnen, Studierende
+800.–
 2
 
 Es gelten folgende pauschale Gebühren für Einbürgerungsgesuche von
@@ -188,8 +187,9 @@ Ehepaare
 c.
 pro Kind (im Gesuch einbezogen)
 200.–
-d.
-unmündige, nichterwerbstätige Personen, Schüler, Studenten 600.–
+d. * minderjährige Personen, die nicht erwerbstätig sind, Schüler und
+Schülerinnen, Studierende
+600.–
 3
 
 Es gelten folgende pauschale Gebühren für Gesuche um Entlassung
@@ -203,8 +203,9 @@ Ehepaar
 c.
 pro Kind (im Gesuch einbezogen)
 100.–
-d.
-unmündige, nichterwerbstätige Personen, Schüler, Studenten 200.–
+d. * minderjährige Personen, die nicht erwerbstätig sind, Schüler und
+Schülerinnen, Studierende
+200.–
 4
 
 Für besonders umfangreiche Abklärungen im Zusammenhang mit einem
@@ -213,8 +214,8 @@ Doppelte.
 5
 
 Die Gebührenberechnung bezieht sich auf den Zeitpunkt des Zusicherungs- oder Entlassungsentscheids. Ist das einbezogene Kind in diesem
-Zeitpunkt mündig, gelten die entsprechend höheren Ansätze. Ehepaare
-müssen in diesem Zeitpunkt verheiratet sein.
+Zeitpunkt volljährig, gelten die entsprechend höheren Ansätze. Ehepaare
+müssen in diesem Zeitpunkt verheiratet sein. *
 Art. 12
 
 Sprachstandsanalyse und Prüfung der staatsbürgerlichen
@@ -259,8 +260,8 @@ Art. 14
 Die unter bisherigem Recht ausgestellten Ausweise über die Analyseund Prüfungsergebnisse behalten auch unter neuem Recht grundsätzlich ihre Gültigkeit.
 2
 
-Die unter bisherigem Recht ausgestellten Ausweise über die Prüfung der
-staatsbürgerlichen Grundkenntnisse haben ab Inkrafttreten des neuen Rechts eine Gültigkeitsdauer von zwei Jahren. Mit der Gesuchseinreichung bleiben die Ausweise bis zum Abschluss des Verfahrens gültig.
+Die unter bisherigem Recht ausgestellten Ausweise über die Prüfung
+der staatsbürgerlichen Grundkenntnisse haben ab Inkrafttreten des neuen Rechts eine Gültigkeitsdauer von zwei Jahren. Mit der Gesuchseinreichung bleiben die Ausweise bis zum Abschluss des Verfahrens gültig.
 3
 
 Die unter bisherigem Recht ausgestellten Bestätigungen über den Besuch der Informationsveranstaltung haben ab Inkrafttreten des neuen
@@ -272,6 +273,9 @@ Ursprüngliches Inkrafttreten: 1. Januar 2018
 Aufgehobener Erlass:
 AB zur Bürgerrechtsverordnung vom 8. November 2011 (OGS 2011, 63,
 OGS 2012, 79)
+Geändert durch:
+- Nachtrag zu den Ausführugsbestimmungen zur Verordnung betreffend
+die Einführung des Kindes- und Erwachsenenschutzrechts vom 7. Dezember 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 58)
 
 3)
 
@@ -292,14 +296,49 @@ Element
 Fundstelle
 
 19.12.2017
+07.12.2020
 
 01.01.2018
-
-Erlass
+01.01.2021
 
 Erstfassung
+geändert
 
 OGS 2017, 69
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+Erlass
+Art. 11 Abs. 1,
+d.
+Art. 11 Abs. 2,
+d.
+Art. 11 Abs. 3,
+d.
+Art. 11 Abs. 5
+
+geändert
+
+OGS 2020, 58
 
 6
 
@@ -317,13 +356,48 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 11 Abs. 1,
+d.
+Art. 11 Abs. 2,
+d.
+Art. 11 Abs. 3,
+d.
+Art. 11 Abs. 5
 
 19.12.2017
+07.12.2020
 
 01.01.2018
+01.01.2021
 
 Erstfassung
+geändert
 
 OGS 2017, 69
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 58
+
+07.12.2020
+
+01.01.2021
+
+geändert
+
+OGS 2020, 58
 
 7
