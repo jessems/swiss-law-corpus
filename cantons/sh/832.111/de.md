@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "832.111"
 title: "Verordnung über den Vollzug des Krankenversicherungsgesetzes"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/71195/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14093"
 format: "pdf"
 ---
@@ -25,7 +25,8 @@ I.
 Allgemeine Bestimmungen
 
 § 1
-1 Der Regierungsrat übt die Oberaufsicht über die Durchführung des Aufsicht
+1
+Der Regierungsrat übt die Oberaufsicht über die Durchführung des Aufsicht
 Dekrets aus. Einzelne Aufsichtsaufgaben werden dem Departement
 des Innern übertragen.
 2 Aufgabe des Regierungsrates ist:
@@ -123,15 +124,14 @@ schriftlich auf die Versicherungspflicht hin und fordert sie auf, innert
 60 Tagen einen Versicherungsnachweis beizubringen bzw. ein Gesuch um Befreiung von der Versicherungspflicht im Sinne von § 6
 einzureichen.
 2 Werden die eingeforderten Unterlagen innert 60 Tagen nicht beigebracht, mahnt die Gemeinde die Betroffenen schriftlich unter ausdrücklichem Hinweis auf die Bestimmungen von § 6.
-3 Dasselbe gilt für Personen, welche auf Grund des Abkommens vom
+3
+Dasselbe gilt für Personen, welche auf Grund des Abkommens vom
 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft sowie ihren Mitgliedstaaten andererseits über die Freizügigkeit (Abkommen über die
 Personenfreizügigkeit) sowie seinem Anhang II der schweizerischen
 Versicherungspflicht unterstellt sind. 16)
-4
-Für die Prüfung der Versicherungspflicht dieser Personen ist die
+4 Für die Prüfung der Versicherungspflicht dieser Personen ist die
 AHV-Ausgleichskasse zuständig. Ergibt sich die Versicherungspflicht aus dem Bezug einer schweizerischen Rente, so ist die Gemeinsame Einrichtung zuständig. 16)
-5
-Die Information dieser Personen und ihrer nichterwerbstätigen Familienangehörigen über die Versicherungspflicht erfolgt durch die
+5 Die Information dieser Personen und ihrer nichterwerbstätigen Familienangehörigen über die Versicherungspflicht erfolgt durch die
 AHV-Ausgleichskasse (Grenzgängerinnen und Grenzgänger), die
 Arbeitslosenkassen (Bezügerinnen und Bezüger von Arbeitslosenentschädigung), die Gemeinden (nichterwerbstätige Familienangehörige von Kurz- und Jahresaufenthaltern sowie Niedergelassenen) oder die rentenauszahlenden Sozialversicherer (Rentnerinnen
 und Rentner). Das Migrationsamt und Passbüro, die Arbeitslosenkassen, die Gemeinden und die rentenauszahlenden Sozial1
@@ -186,7 +186,8 @@ Meldepflicht,
 
 4
 
-1 Von der Versicherungspflicht befreite Personen sind zur umgehenden Meldung an die Stelle, welche die Befreiung verfügt hat, verpflichtet, wenn kein gleichwertiger Versicherungsschutz bei einem
+1
+Von der Versicherungspflicht befreite Personen sind zur umgehenden Meldung an die Stelle, welche die Befreiung verfügt hat, verpflichtet, wenn kein gleichwertiger Versicherungsschutz bei einem
 ausländischen Versicherer mehr besteht oder wenn andere Voraussetzungen für die Befreiung von der Versicherungspflicht dahinfallen. 17)
 
 Schaffhauser Rechtsbuch 1997
@@ -239,7 +240,8 @@ Ausschlussgründe
 Personen, die für die im Regelfall massgebliche Steuerperiode drei
 Monate nach Ablauf der ordentlichen Frist ohne bewilligte Fristverlängerung keine Steuererklärung eingereicht haben, obwohl sie
 dazu verpflichtet wären, haben keinen Anspruch auf Prämienverbilligung.
-2 Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
+2
+Liegt die letzte definitive Steuerveranlagung mehr als drei Jahre
 zurück, kann das Verfahren sistiert werden.
 
 § 14
@@ -248,17 +250,18 @@ zurück, kann das Verfahren sistiert werden.
 § 15
 Antragsverfahren
 
+Prüfung der
+Anträge
+
 Personen, die Anspruch auf Prämienverbilligung erheben, reichen
 den Antrag mit den notwendigen Angaben fristgerecht bei der AHVAusgleichskasse ein. 22)
 2 Beim Vorliegen wichtiger Gründe kann die ordentliche Frist durch
 die AHV-Ausgleichskasse erstreckt werden.
-3 ... 19)
+3
+... 19)
 1
 
 § 16 22)
-Prüfung der
-Anträge
-
 Die AHV-Ausgleichskasse prüft die eingereichten Anträge. Fehlen
 Angaben, so holt die AHV-Ausgleichskasse diese bei den antragsstellenden Personen, deren Wohnsitzgemeinden oder bei der kantonalen Steuerbehörde ein.
 § 17
@@ -302,12 +305,10 @@ geltend gemachte Prämienverbilligungsbeiträge nicht angerechnet.
 3 Personen, die während des Jahres den Anspruch auf Ergänzungsleistungen verlieren, können einen Anspruch auf Prämienverbilligungsbeiträge bis zum 31. Dezember des gleichen Jahres geltend
 machen. Die bei der Berechnung der Ergänzungsleistungen bereits
 berücksichtigten Beiträge werden bei der Berechnung der Prämienverbilligungsbeiträge angerechnet.
-4
-… 33)
+4 … 33)
 1
 
 § 21
-1
 Bei Personen, die an der Quelle besteuert werden, wird das anre- Quellensteuer,
 chenbare Einkommen aufgrund von 75 Prozent des der Quellen- Beitragsberechtigung
 steuer zugrundeliegenden Einkommens zuzüglich 10 Prozent des
@@ -315,16 +316,16 @@ steuerpflichtigen Vermögens berechnet.
 2 In der Regel ist das Einkommen massgebend, welches im zweiten
 dem Zahlungsjahr vorangehenden Jahr erzielt wurde. In besonderen
 Fällen kann auf das Einkommen des Vorjahres oder das zu erwartende Einkommen des laufenden Jahres abgestellt werden. 29)
-3
-Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
+3 Bei Personen, die sich nicht ganzjährig in der Schweiz aufhalten
 (Saisonniers), werden die Beiträge anteilsmässig ausbezahlt. 7)
+1
 
 § 21bis 16)
-1 Anspruchsberechtigte Personen, die in einem Mitgliedstaat der Eu- EG-Bewohner,
+1
+Anspruchsberechtigte Personen, die in einem Mitgliedstaat der Eu- EG-Bewohner,
 ropäischen Gemeinschaft wohnen, haben zusammen mit ihren an- Beitragsberechtigung
 spruchsberechtigten Familienangehörigen einen gemeinschaftlichen Anspruch.
-2
-Für die Berechnung des anrechenbaren Einkommens sind 75 Prozent des in die Kaufkraft des Wohnlandes umgerechneten quellensteuerpflichtigen Einkommen zuzüglich 10 Prozent des steuerpflichtigen Vermögens dieser Personen massgebend. Beantragt eine Person Prämienverbilligung auch für Familienangehöri-
+2 Für die Berechnung des anrechenbaren Einkommens sind 75 Prozent des in die Kaufkraft des Wohnlandes umgerechneten quellensteuerpflichtigen Einkommen zuzüglich 10 Prozent des steuerpflichtigen Vermögens dieser Personen massgebend. Beantragt eine Person Prämienverbilligung auch für Familienangehöri-
 
 Schaffhauser Rechtsbuch 1997
 
@@ -337,19 +338,22 @@ Schaffhauser Rechtsbuch 1997
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
 ge, so werden auch Einkommen und Vermögen der Familie einbezogen.
-3 Massgebend sind die vom Bund festgelegten Richtprämien des jeweiligen Mitgliedstaates.
+3
+Massgebend sind die vom Bund festgelegten Richtprämien des jeweiligen Mitgliedstaates.
 4 § 21 Abs. 2 und 3 gelten sinngemäss.
-5 Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der Prämienverbilligung orientiert. 20)
+5
+Anspruchsberechtigte Personen werden durch die AHVAusgleichskasse über das Verfahren zur Geltendmachung der Prämienverbilligung orientiert. 20)
 § 22
 Quellensteuer,
 Verfahren
 
-1 Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse beziehen. 29)
+Quellensteuerpflichtige Personen erhalten in der Regel ein Antragsformular zugestellt. Personen, die kein Antragsformular erhalten haben, können ein solches bei der AHV-Ausgleichskasse beziehen. 29)
 2 Die eingegangenen Gesuche werden durch die AHV-Ausgleichskasse geprüft. 29)
 3 Die Anträge werden durch die kantonale Steuerverwaltung um die
 massgeblichen Einkommenswerte ergänzt und anschliessend an
 die AHV-Ausgleichskasse weitergeleitet.
 4 Die AHV-Ausgleichskasse sorgt in Zusammenarbeit mit der kantonalen Steuerverwaltung für die Information der Betroffenen.
+1
 
 § 23 5)
 Asylsuchende,
@@ -404,13 +408,12 @@ b) die AHV-Versichertennummer;
 c) die Adresse der versicherten Person;
 d) den Namen und die Adresse des Versicherers;
 e) das Datum der Aufnahme in die Liste und das Datum des Beginns des Leistungsaufschubs.
-2 Die AHV-Ausgleichskasse erfasst die versicherten Personen auf
+2
+Die AHV-Ausgleichskasse erfasst die versicherten Personen auf
 der Liste und erstattet darüber den Versicherern Meldung. Die versicherte Person und die Sozialhilfebehörde der Wohnsitzgemeinde
 erhalten eine Kopie der Mitteilung.
-3
-Die Versicherer melden der AHV-Ausgleichskasse den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen.
-4
-Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse auf der
+3 Die Versicherer melden der AHV-Ausgleichskasse den Leistungsaufschub und dessen Aufhebung nach Begleichung der ausstehenden Forderungen.
+4 Die Sozialhilfebehörde meldet der AHV-Ausgleichskasse auf der
 Liste erfasste Personen, die wirtschaftliche Sozialhilfe beziehen.
 5 Sind die ausstehenden Forderungen beglichen oder bezieht die
 versicherte Person Sozialhilfe, Ergänzungsleistungen oder Erwerbsersatzleistungen für Alleinerziehende, wird die versicherte Person
@@ -420,6 +423,7 @@ Versicherer und die Sozialhilfebehörde über die Löschung der versicherten Per
 
 § 24e 34)
 1
+
 Zum Zugriff auf die Liste berechtigt sind:
 a) Leistungserbringer mit einer KVG-Zulassung;
 b) die für die Sozialhilfe zuständigen Stellen der Schaffhauser
@@ -444,15 +448,17 @@ Die Zugriffsberechtigten sind betreffend die aus der Liste bezogenen Daten veran
 § 24f 34)
 Abfrage
 
-1 Die Abfrage, ob eine bestimmte Person auf der Liste verzeichnet
+Die Abfrage, ob eine bestimmte Person auf der Liste verzeichnet
 ist, kann schriftlich oder online erfolgen.
-2 Für die Einsichtnahme haben die Zugriffsberechtigten sich als solche auszuweisen. Die zugriffsberechtigten Personen haben zu diesem Zweck ihren Namen, Vornamen, ihr Amt oder ihre Firma und
+2
+Für die Einsichtnahme haben die Zugriffsberechtigten sich als solche auszuweisen. Die zugriffsberechtigten Personen haben zu diesem Zweck ihren Namen, Vornamen, ihr Amt oder ihre Firma und
 ihre Adresse anzugeben.
 3 Um Einsicht zu erhalten, haben die Zugriffsberechtigten vorgängig
 Name, Vorname und Geburtsdatum der versicherten Person korrekt
 anzugeben.
 4 Sämtliche Einsichtnahmen werden von der AHV-Ausgleichskasse
 protokolliert.
+1
 
 § 24g 34)
 Einem
@@ -503,13 +509,12 @@ ben.
 § 27
 Diese Verordnung tritt rückwirkend auf den 1. Januar 1996 in Kraft. Inkrafttreten
 Sie ist im Amtsblatt zu veröffentlichen 12) und in die kantonale Gesetzessammlung aufzunehmen.
-
 1
 2
 
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 11
 
@@ -520,60 +525,54 @@ Verordnung über den Vollzug des Krankenversicherungsgesetzes
 Anhang
 
 Durchführung der Prämienverbilligung
-im Jahre 2020 38)
-1.
-
-Berechnungsgrundlagen, ordentliches Verfahren
-
-1 Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
+im Jahre 2021 38)
+1. Berechnungsgrundlagen, ordentliches Verfahren
+1
+Die anrechenbaren Prämien gemäss § 11 des Dekretes (Jahresprämien) werden für die Prämienregion 1 (Stadt Schaffhausen und
 Gemeinde Neuhausen am Rheinfall) wie folgt festgelegt:
-a) Personen der Jahrgänge 1994 und älter
-Fr. 4'835
-b) Personen der Jahrgänge 1995 - 2001
-Fr. 3'222
-c) Kinder (Jahrgänge 2002 und jünger)
+a) Personen der Jahrgänge 1995 und älter
+Fr. 4'855
+b) Personen der Jahrgänge 1996 - 2002
+Fr. 3'231
+c) Kinder (Jahrgänge 2003 und jünger)
 Fr. 1'132
 2 Für Personen mit Wohnsitz in der Prämienregion 2 (übrige Gemeinden) gelten folgende Richtprämien:
-a) Personen der Jahrgänge 1994 und älter
-Fr. 4'508
-b) Personen der Jahrgänge 1995 - 2001
-Fr. 2'970
-c) Kinder (Jahrgänge 2002 und jünger)
+a) Personen der Jahrgänge 1995 und älter
+Fr. 4'529
+b) Personen der Jahrgänge 1996 - 2002
+Fr. 2'979
+c) Kinder (Jahrgänge 2003 und jünger)
 Fr. 1'040
-3
-Zur Bestimmung des anrechenbaren Einkommens im Sinne von
+3 Zur Bestimmung des anrechenbaren Einkommens im Sinne von
 § 12 des Dekrets wird auf die Steuerfaktoren abgestellt, die an einem von den Steuerbehörden nach den technischen Erfordernissen
-des Vollzugs festzulegenden Datum im Januar 2020 verfügbar sind.
+des Vollzugs festzulegenden Datum im Januar 2021 verfügbar sind.
 
-2.
-
-Versand Antragsformulare
-
+2. Versand Antragsformulare
 1 Antragsformulare sind durch die AHV-Ausgleichskasse in der Prämienregion 1 zumindest jenen direkt besteuerten Personen zuzustellen, deren anrechenbares Einkommen im Sinne von § 12 des
 Dekrets über den Vollzug des Krankenversicherungsgesetzes die
 folgenden Grenzwerte unterschreitet:
-a) Alleinstehende Jahrgang 1994 und älter
-Fr. 31’560
-b) Alleinstehende Jahrgang 1995 bis 1999
-Fr. 20'810
+a) Alleinstehende Jahrgang 1995 und älter
+Fr. 31’700
+b) Alleinstehende Jahrgang 1996 bis 2000
+Fr. 20'870
 c) Verheiratete (gemeinsam besteuert)
-Fr. 63'800
-d) Zuschlag pro Kind Jahrgang 2002 und jünger
+Fr. 64'060
+d) Zuschlag pro Kind Jahrgang 2003 und jünger
 Fr. 7’540
-e) Zuschlag pro Kind Jahrgang 2000 / 2001
-Fr. 21’480
+e) Zuschlag pro Kind Jahrgang 2001 / 2002
+Fr. 21’540
 2
 Für die Prämienregion 2 gelten folgende Grenzwerte:
-a) Alleinstehende Jahrgang 1994 und älter
-Fr. 29’380
-b) Alleinstehende Jahrgang 1995 bis 1999
-Fr. 19’130
+a) Alleinstehende Jahrgang 1995 und älter
+Fr. 29’520
+b) Alleinstehende Jahrgang 1996 bis 2000
+Fr. 19’190
 c) Verheiratete (gemeinsam besteuert)
-Fr. 59’440
-d) Zuschlag pro Kind Jahrgang 2002 und jünger
+Fr. 59’710
+d) Zuschlag pro Kind Jahrgang 2003 und jünger
 Fr. 6’930
-e) Zuschlag pro Kind Jahrgang 2000 / 2001
-Fr. 19'800
+e) Zuschlag pro Kind Jahrgang 2001 / 2002
+Fr. 19'860
 
 12
 
@@ -581,17 +580,14 @@ Schaffhauser Rechtsbuch 1997
 
 Verordnung über den Vollzug des Krankenversicherungsgesetzes
 
-3.
-
 832.111
 
-Fristen
-
+3. Fristen
 Für das Antragsverfahren gelten die folgenden Termine:
-a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2020;
-b) ordentliche Frist zur Einreichung der Anträge: 30. April 2020;
+a) Versand der Antragsformulare an ordentlich besteuerte Personen bis 31. Januar 2021;
+b) ordentliche Frist zur Einreichung der Anträge: 30. April 2021;
 c) letzte Nachfrist bei wichtigen Gründen gemäss § 15 Abs. 2:
-15. Juni 2020.
+15. Juni 2021.
 
 Fussnoten:
 1) SHR 832.110.
@@ -630,7 +626,7 @@ Januar 2005 (Amtsblatt 2005, S. 117).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2020
+1/2021
 
 13
 
@@ -652,8 +648,8 @@ getreten am 1. März 2010 (Amtsblatt 2009, S. 1807).
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
 37) Aufgehoben durch RRB vom 10. Dezember 2013, in Kraft getreten am
 1. Januar 2014 (Amtsblatt 2013, S. 1866).
-38) Fassung gemäss RRB vom 26. November 2019, in Kraft getreten am
-1. Januar 2020 (Amtsblatt 2019, S. 1989).
+38) Fassung gemäss RRB vom 3. November 2020, in Kraft getreten am
+1. Januar 2021 (Amtsblatt 2020, S. 1927).
 
 14
 
