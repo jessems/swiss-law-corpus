@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.1"
 title: "Gesetz über die Ausübung des Handels"
 lang: "de"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.1/versions/5723/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.1/versions/7477/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4905"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Ausübung des Handels
 
 (HAG)
 
-vom 25.09.1997 (Fassung in Kraft getreten am 01.01.2014)
+vom 25.09.1997 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -49,7 +49,8 @@ beschliesst:
 - b) die Eichung und die Kontrollen im Messwesen;
 - c) den Vollzug der Bundesgesetzgebung über das Gewerbe der Reisenden;
 - d) den Handel mit alkoholhaltigen Getränken;
-- e) den Konsumkredit.
+- e) den Konsumkredit;
+- f) die Durchführung von Unterhaltungsspielen.
 
 ###### Art. 3 Vollzugsorgane – Staatsrat
 
@@ -254,9 +255,9 @@ beschliesst:
 
 <sup>2</sup> Die Ausführungsbestimmungen werden im Reglement festgelegt.
 
-###### Art. 31 Tabakverkauf
+###### Art. 31 Verkauf von Tabak, elektronischen Zigaretten und ähnlichen Produkten
 
-<sup>1</sup> Der Verkauf von Tabak und Tabakerzeugnissen an Personen unter 16 Jahren ist verboten.
+<sup>1</sup> Der Verkauf und die Abgabe von Tabak, Tabakerzeugnissen, elektronischen Zigaretten und ähnlichen Produkten an Personen unter 18 Jahren sind verboten.
 
 ###### Art. 32 Gewerbe der Reisenden
 
@@ -272,13 +273,31 @@ beschliesst:
 
 <sup>1</sup> Das Ausführungsreglement verbietet den Handel mit gefährlichen oder sittenwidrigen Gegenständen oder unterwirft ihn besonderen Bedingungen.
 
+###### Art. 35a Unterhaltungsspiele – Definition
+
+<sup>1</sup> Unterhaltungsspiele sind Spiele, die eine entgeltliche Leistung ohne Gewinnmöglichkeit bieten.
+
+###### Art. 35b Unterhaltungsspiele – Bewilligungssystem
+
+<sup>1</sup> Die Durchführung eines Unterhaltungsspiels ist bewilligungspflichtig.
+
+<sup>2</sup> Die Bewilligung wird für ein Jahr und für einen bestimmten Ort erteilt.
+
+###### Art. 35c Unterhaltungsspiele – Durchführungsorte
+
+<sup>1</sup> Unterhaltungsspiele dürfen nur in öffentlichen Gaststätten, die dem Gesetz über die öffentlichen Gaststätten unterstehen, und in Spiellokalen, die im Geldspielgesetz geregelt werden, betrieben werden.
+
+###### Art. 35d Unterhaltungsspiele – Gebühren
+
+<sup>1</sup> Die Gebühr für die Bewilligungen richtet sich nach einem Tarif, der vom Staatsrat festgesetzt wird.
+
 # 5 Strafbestimmungen
 
 ###### Art. 36 Strafen
 
-<sup>1</sup> Mit einer Busse bis zu 20'000 Franken, bei Rückfall innert zweier Jahre seit der letzten Widerhandlung bis zu 50'000 Franken, wird bestraft, wer:
+<sup>1</sup> Mit einer Busse bis zu 20'000 Franken oder, bei Rückfall innert zwei Jahren seit der letzten Verurteilung wegen einer Widerhandlung gegen die Gesetzgebung über die Ausübung des Handels, bis zu 50'000 Franken wird bestraft, wer:
 
-- a) eine Tätigkeit nach Artikel 2 Abs. 2 Bst. d dieses Gesetzes ausübt, ohne im Besitz der erforderlichen Bewilligung zu sein;
+- a) eine Tätigkeit nach Artikel 2 Abs. 2 Bst. d und f dieses Gesetzes ausübt, ohne im Besitz der erforderlichen Bewilligung zu sein;
 - b) gegen die Pflichten nach den Artikeln 26, 27, 30 Abs. 1, 31 und 35 dieses Gesetzes verstösst;
 - c) gegen die Bestimmungen des Abschnitts 2 dieses Gesetzes über die Öffnungszeiten für Geschäfte oder eines Gemeindereglementes verstösst.
 
@@ -286,7 +305,7 @@ beschliesst:
 
 <sup>1</sup> Die Busse wird vom Oberamtmann nach dem Justizgesetz ausgesprochen.
 
-<sup>2</sup> In den Fällen nach den Artikeln 33 und 36 Bst. c ist jedoch der Gemeinderat Strafbehörde; er entscheidet gemäss dem Gesetz über die Gemeinden.
+<sup>2</sup> In den Fällen nach den Artikeln 33 und 36 Abs. 1 Bst. c ist jedoch der Gemeinderat Strafbehörde; er entscheidet gemäss dem Gesetz über die Gemeinden.
 
 # 6 Schlussbestimmungen
 
@@ -362,6 +381,15 @@ BL/AGS 1997 f 450 / d 457
 | 17.03.2010 | Art. 34 | aufgehoben | 01.01.2011 | 2010_045 |
 | 31.05.2010 | Art. 37 | geändert | 01.01.2011 | 2010_066 |
 | 09.10.2013 | Art. 28 | geändert | 01.01.2014 | 2013_088 |
+| 17.09.2020 | Art. 2 Abs. 2, f) | eingefügt | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35a | eingefügt | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35b | eingefügt | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35c | eingefügt | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35d | eingefügt | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 36 Abs. 1 | geändert | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 36 Abs. 1, a) | geändert | 01.01.2021 | 2020_120 |
+| 18.11.2020 | Art. 31 | Titel geändert | 01.01.2021 | 2020_156 |
+| 18.11.2020 | Art. 31 Abs. 1 | geändert | 01.01.2021 | 2020_156 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -369,6 +397,7 @@ BL/AGS 1997 f 450 / d 457
 |---|---|---|---|---|
 | Erlass | Grunderlass | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
 | Art. 2 | geändert | 24.06.2003 | 01.10.2003 | 2003_085 |
+| Art. 2 Abs. 2, f) | eingefügt | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7a | eingefügt | 14.10.2004 | 01.07.2005 | 2004_127 |
 | Art. 7b | eingefügt | 14.10.2004 | 01.07.2005 | 2004_127 |
@@ -387,13 +416,21 @@ BL/AGS 1997 f 450 / d 457
 | Art. 30 | geändert | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 31 | aufgehoben | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 31 | geändert | 20.06.2008 | 01.01.2009 | 2008_072 |
+| Art. 31 | Titel geändert | 18.11.2020 | 01.01.2021 | 2020_156 |
+| Art. 31 Abs. 1 | geändert | 18.11.2020 | 01.01.2021 | 2020_156 |
 | Art. 32 | geändert | 24.06.2003 | 01.10.2003 | 2003_085 |
 | Art. 33 | geändert | 17.03.2010 | 01.01.2011 | 2010_045 |
 | Art. 34 | aufgehoben | 17.03.2010 | 01.01.2011 | 2010_045 |
+| Art. 35a | eingefügt | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35b | eingefügt | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35c | eingefügt | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35d | eingefügt | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 36 | geändert | 24.06.2003 | 01.10.2003 | 2003_085 |
 | Art. 36 | geändert | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 36 | geändert | 20.06.2008 | 01.01.2009 | 2008_072 |
+| Art. 36 Abs. 1 | geändert | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 36 Abs. 1, a) | geändert | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 37 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Heute: Sicherheits- und Justizdirektion.
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
 [^2]: Datum des Inkrafttretens: 1. Januar 1999 (StRB 27.01.1998).

@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.1"
 title: "Gesetz über die Ausübung des Handels"
 lang: "fr"
-version: "2014-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.1/versions/5723/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/940.1/versions/7477/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4905"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'exercice du commerce
 
 (LCom)
 
-du 25.09.1997 (version entrée en vigueur le 01.01.2014)
+du 25.09.1997 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -49,7 +49,8 @@ Décrète:
 - b) les vérifications et contrôles métrologiques;
 - c) l'exécution de la législation fédérale sur le commerce itinérant;
 - d) le commerce des boissons alcooliques;
-- e) le crédit à la consommation.
+- e) le crédit à la consommation;
+- f) l'exploitation des jeux de distraction.
 
 ###### Art. 3 Organes d'application – Conseil d'Etat
 
@@ -254,9 +255,9 @@ Décrète:
 
 <sup>2</sup> Les dispositions d'exécution nécessaires sont fixées par le règlement.
 
-###### Art. 31 Vente de tabac
+###### Art. 31 Vente de tabac, cigarettes électroniques et produits similaires
 
-<sup>1</sup> Il est interdit de vendre du tabac et des produits du tabac à des personnes de moins de 16 ans.
+<sup>1</sup> Il est interdit de vendre et de remettre du tabac, des produits du tabac, des cigarettes électroniques et des produits similaires à des personnes de moins de 18 ans.
 
 ###### Art. 32 Commerce itinérant
 
@@ -272,13 +273,31 @@ Décrète:
 
 <sup>1</sup> Le règlement d'exécution interdit ou soumet à des conditions particulières le commerce d'objets dangereux ou contraires aux mœurs.
 
+###### Art. 35a Jeux de distraction – Définition
+
+<sup>1</sup> Les jeux de distraction sont des jeux qui offrent à titre onéreux une prestation ne permettant pas la réalisation d'un gain.
+
+###### Art. 35b Jeux de distraction – Régime d'autorisation
+
+<sup>1</sup> L'exploitation d'un jeu de distraction est soumise à autorisation.
+
+<sup>2</sup> L'autorisation est annuelle et est délivrée pour un lieu déterminé.
+
+###### Art. 35c Jeux de distraction – Lieux d'exploitation
+
+<sup>1</sup> Les jeux de distraction ne peuvent être exploités que dans les établissements publics visés par la loi sur les établissements publics et dans les salles de jeu régies par la loi sur les jeux d'argent.
+
+###### Art. 35d Jeux de distraction – Emoluments
+
+<sup>1</sup> Chaque autorisation est soumise à un émolument dont le tarif est fixé par le Conseil d'Etat.
+
 # 5 Dispositions pénales
 
 ###### Art. 36 Sanctions
 
-<sup>1</sup> Est puni d'une amende jusqu'à 20'000 francs, ou jusqu'à 50'000 francs en cas de récidive dans les deux ans à compter du moment de l'infraction:
+<sup>1</sup> Est puni d'une amende jusqu'à 20'000 francs, ou jusqu'à 50'000 francs en cas de récidive dans les deux ans suivant la dernière condamnation pour infraction à la législation sur l'exercice du commerce:
 
-- a) celui qui exerce une activité énumérée à l'article 2 al. 2 let. d de la présente loi sans être au bénéfice de l'autorisation exigée;
+- a) celui qui exerce une activité mentionnée à l'article 2 al. 2 let. d et f de la présente loi sans être au bénéfice de l'autorisation exigée;
 - b) celui qui contrevient aux obligations contenues dans les articles 26, 27, 30 al. 1, 31 et 35 de la présente loi;
 - c) celui qui contrevient aux dispositions relatives aux heures d'ouverture des commerces contenues dans la section 2 de la présente loi ou dans un règlement communal.
 
@@ -286,7 +305,7 @@ Décrète:
 
 <sup>1</sup> L'amende est prononcée par le préfet conformément à la loi sur la justice.
 
-<sup>2</sup> Toutefois, dans les cas visés par les articles 33 et 36 let. c, le conseil communal est l'autorité de répression; il statue conformément à la loi sur les communes.
+<sup>2</sup> Toutefois, dans les cas visés par les articles 33 et 36 al. 1 let. c, le conseil communal est l'autorité de répression; il statue conformément à la loi sur les communes.
 
 # 6 Dispositions transitoires et finales
 
@@ -362,6 +381,15 @@ BL/AGS 1997 f 450 / d 457
 | 17.03.2010 | Art. 34 | abrogé | 01.01.2011 | 2010_045 |
 | 31.05.2010 | Art. 37 | modifié | 01.01.2011 | 2010_066 |
 | 09.10.2013 | Art. 28 | modifié | 01.01.2014 | 2013_088 |
+| 17.09.2020 | Art. 2 al. 2, f) | introduit | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35a | introduit | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35b | introduit | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35c | introduit | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 35d | introduit | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 36 al. 1 | modifié | 01.01.2021 | 2020_120 |
+| 17.09.2020 | Art. 36 al. 1, a) | modifié | 01.01.2021 | 2020_120 |
+| 18.11.2020 | Art. 31 | titre modifié | 01.01.2021 | 2020_156 |
+| 18.11.2020 | Art. 31 al. 1 | modifié | 01.01.2021 | 2020_156 |
 
 # Tableau des modifications – Par article
 
@@ -369,6 +397,7 @@ BL/AGS 1997 f 450 / d 457
 |---|---|---|---|---|
 | Acte | acte de base | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
 | Art. 2 | modifié | 24.06.2003 | 01.10.2003 | 2003_085 |
+| Art. 2 al. 2, f) | introduit | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 4 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7a | introduit | 14.10.2004 | 01.07.2005 | 2004_127 |
 | Art. 7b | introduit | 14.10.2004 | 01.07.2005 | 2004_127 |
@@ -387,13 +416,21 @@ BL/AGS 1997 f 450 / d 457
 | Art. 30 | modifié | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 31 | abrogé | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 31 | modifié | 20.06.2008 | 01.01.2009 | 2008_072 |
+| Art. 31 | titre modifié | 18.11.2020 | 01.01.2021 | 2020_156 |
+| Art. 31 al. 1 | modifié | 18.11.2020 | 01.01.2021 | 2020_156 |
 | Art. 32 | modifié | 24.06.2003 | 01.10.2003 | 2003_085 |
 | Art. 33 | modifié | 17.03.2010 | 01.01.2011 | 2010_045 |
 | Art. 34 | abrogé | 17.03.2010 | 01.01.2011 | 2010_045 |
+| Art. 35a | introduit | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35b | introduit | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35c | introduit | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 35d | introduit | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 36 | modifié | 24.06.2003 | 01.10.2003 | 2003_085 |
 | Art. 36 | modifié | 06.11.2003 | 01.01.2004 | 2003_140 |
 | Art. 36 | modifié | 20.06.2008 | 01.01.2009 | 2008_072 |
+| Art. 36 al. 1 | modifié | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 36 al. 1, a) | modifié | 17.09.2020 | 01.01.2021 | 2020_120 |
 | Art. 37 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
 
-[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
 [^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1999 (ACE 27.01.1998).
