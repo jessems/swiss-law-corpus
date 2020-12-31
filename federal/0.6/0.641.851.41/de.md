@@ -4,8 +4,8 @@ sr: "0.641.851.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/112"
 title: "Vertrag vom 11. April 2000 zwischen der Schweizerischen Eidgenossenschaft und dem Fürstentum Liechtenstein betreffend die leistungsabhängige Schwerverkehrsabgabe im Fürstentum Liechtenstein (mit Vereinb.)"
 lang: "de"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20191001/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20191001-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/112/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2001-112-20210101-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Bereinigt durch Notenaustausch vom 28. September 2006
 
 Rückwirkend in Kraft getreten am 1. Januar 2006
 
-(Stand am 1. Oktober 2019)
+(Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat <br>und <br>Seine Durchlaucht der Regierende Fürst von und zu Liechtenstein,
 
@@ -230,45 +230,45 @@ Anlage IV
 
 3. Berechnung des prozentualen Anteils des Fürstentums Liechtenstein an den vier Kriterien:
 
-3.1 Strassenlänge in km (2013)
+3.1 Strassenlänge in km (2018)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 71 527 |  |
+| Schweiz *(gemäss statistischem Lexikon)* | 71 555 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Bau und Infrastruktur)* | 399 |  |
-| Total beider Länder | 71 926 |  |
-| Anteil FL | 399 : 71 926 × 100 | 0,555 % |
+| Liechtenstein *(gemäss Amt für Bau und**Infrastruktur**)* | 401 |  |
+| Total beider Länder | 71 956 |  |
+| Anteil FL | 401 : 71 956 × 100 | 0,558 % |
 
-3.2 Wohnbevölkerung (2013)
+3.2 Wohnbevölkerung (2018)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 8 139 631 |  |
+| Schweiz *(gemäss statistischem Lexikon)* | 8 544 527 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Statistik)* | 37 129 |  |
-| Total beider Länder | 8 176 760 |  |
-| Anteil FL | 37 129 : 8 176 760 × 100 | 0,454 % |
+| Liechtenstein *(gemäss Amt für Statistik)* | 38 378 |  |
+| Total beider Länder | 8 582 905 |  |
+| Anteil FL | 38 378 : 8 582 905 × 100 | 0,447 % |
 
-3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2013)
+3.3 Schwerverkehrsfahrzeuge (LKW inkl. Sattelschlepper) (2018)
 
-| Schweiz *(gemäss statistischem Lexikon)* | 51 011 |  |
+| Schweiz *(gemäss statistischem Lexikon)* | 52 573 |  |
 |---|---|---|
-| Liechtenstein *(gemäss Amt für Statistik)* | 603 |  |
-| Total beider Länder | 51 614 |  |
-| Anteil FL | 603 : 51 614 × 100 | 1,168 % |
+| Liechtenstein *(gemäss Amt für Statistik)* | 590 |  |
+| Total beider Länder | 53 163 |  |
+| Anteil FL | 590 : 53 163 × 100 | 1,110 % |
 
-3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2013)
+3.4 Gewichtsverhältnis Direktimport und -export (Aussenhandel) (2018)
 
-(Quelle: Statistik der Oberzolldirektion)
+(Quelle: Statistik der Eidgenössischen Zollverwaltung)
 
 | Anteil CH total in t |  |  |
 |---|---|---|
-| Einfuhr | 52 144 576 |  |
-| Ausfuhr | 17 013 672 |  |
-| Total CH Ein-/Ausfuhr | 69 158 248 |  |
+| Einfuhr | 50 298 956 |  |
+| Ausfuhr | 19 918 262 |  |
+| Total CH Ein-/Ausfuhr | 70 217 218 |  |
 | Anteil FL total in t |  |  |
-| Einfuhr | 564 981 |  |
-| Ausfuhr | 402 144 |  |
-| Total FL Ein-/Ausfuhr | 967 125 |  |
-| Total Ein-/Ausfuhr beider Länder | 70 125 373 |  |
-| Anteil FL | 967 125 : 70 125 373 × 100 | 1,379 % |
+| Einfuhr | 430 274 |  |
+| Ausfuhr | 370 015 |  |
+| Total FL Ein-/Ausfuhr | 800 289 |  |
+| Total Ein-/Ausfuhr beider Länder | 71 017 507 |  |
+| Anteil FL | 800 289 : 71 017 507 × 100 | 1,127 % |
 
 [^1]: AS 2001 825
 [^2]: Ausdruck gemäss Mitteilung der Regierung des Fürstentums Liechtenstein (Umbenennung der «Motorfahrzeugkontrolle» in «Amt für Strassenverkehr») vom 13. Dez. 2019, in Kraft seit 1. Okt. 2019 (AS 2020 143).
