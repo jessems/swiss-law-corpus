@@ -1,19 +1,20 @@
 ---
 jurisdiction: "LU"
 number: "806b"
-title: "Verordnung über die Ausübung der Akupunktur und anderer Methoden der Komplementärmedizin"
+title: "Verordnung über nicht bewilligungspflichtige Tätigkeiten im Gesundheitswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/184843/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11726"
 format: "pdf"
 ---
 
 Nr. 806b
 Verordnung
-über die Ausübung der Akupunktur und anderer
-Methoden der Komplementärmedizin
-vom 16. Dezember 2008 (Stand 1. Januar 2015)
+über nicht bewilligungspflichtige Tätigkeiten im
+Gesundheitswesen *
+(NBTV)
+vom 16. Dezember 2008 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absätze 1c und 3 sowie 36 des Gesundheitsgesetzes vom 13. September 20051,
@@ -24,23 +25,21 @@ beschliesst:
 § 1
 1
 
-Die Verordnung regelt die fachlich selbständige und gewerbsmässige Ausübung der
-Akupunktur und anderer Methoden der Komplementärmedizin durch Therapeutinnen
-und Therapeuten, die nicht Ärztinnen und Ärzte, Zahnärztinnen und -ärzte oder Tierärztinnen und -ärzte sind.
-
-2 Akupunktur
-§ 2
-
-Bewilligungspflicht
-Einer Berufsausübungsbewilligung (Bewilligung) der Dienststelle Gesundheit und
-Sport2 bedarf, wer an Menschen den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
-1
+Die Verordnung regelt die fachlich eigenverantwortliche Ausübung von nicht bewilligungspflichtigen Tätigkeiten im Gesundheitswesen. Sie gilt insbesondere für *
+a. * Methoden der Komplementärtherapie,
+b. * Angebote zur Förderung der Gesundheit, der Leistungsfähigkeit und des Wohlbefindens, wie Massagepraktiken (Fitness-, Sport- und klassische Massagen, Reflexzonenmassagen usw.), Kneipp-Anwendungen, Wickel und Umschläge und östliche Bewegungstherapien (Qigong, Tai-Chi, Yoga usw.),
+c. * das geistige Heilen.
+2
+Die fachlich eigenverantwortliche Ausübung der Naturheilpraktik richtet sich nach der
+Gesundheitsberufeverordnung vom 28. April 20092. *
 
 1
+2
 
 *
 
 SRL Nr. 800
+SRL Nr. 806
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2008 491
@@ -49,173 +48,80 @@ G 2008 491
 
 Nr. 806b
 
-Einer Bewilligung des Veterinärdienstes3 bedarf, wer an Tieren den Beruf als Akupunkteur oder Akupunkteurin fachlich selbständig und gewerbsmässig ausüben will.
-2
+2…*
+§ 2*
 
-§ 3
+…
 
-Bewilligungsgesuch
-Das Bewilligungsgesuch ist bei der Dienststelle Gesundheit und Sport beziehungsweise beim Veterinärdienst einzureichen. *
-1
+§ 3*
 
-2
+…
 
-Dem Gesuch sind beizufügen:
-a.
-die erforderlichen Fähigkeitszeugnisse und gegebenenfalls die Bescheinigung der
-zuständigen Stelle über die Anerkennung eines ausländischen Fähigkeitsausweises,
-b.
-ein Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des
-Herkunftsstaates,
-c.
-die Unterlagen über eine genügende Berufshaftpflichtversicherung.
-Ausserdem ist die Praxisadresse anzugeben.
-3
+§ 4*
 
-Die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst können
-weitere Unterlagen verlangen. *
-
-§ 4
-
-Bewilligungsvoraussetzungen
-Eine Bewilligung erhält, wer mindestens eine dreijährige Ausbildung in Akupunktur an
-Menschen oder Tieren mit einer Prüfung abgeschlossen hat.
-1
-
-2
-
-Ausbildung und Prüfung müssen sicherstellen, dass ein gutes Grundwissen, die Fähigkeit zur sorgfältigen Beratung und die notwendigen fachlichen Voraussetzungen für die
-Anwendung der Akupunktur vorliegen.
-3
-
-Die Ausbildung muss mindestens 1500 Stunden direkten Unterricht in Theorie und
-Praxis umfassen. Davon müssen für die Fächer Anatomie, Physiologie, Krankheitslehre
-und Hygiene mindestens 560 Stunden eingesetzt worden sein. Der Anteil der Akupunktur-Ausbildung muss mindestens 500 Stunden betragen. Die Mindestausbildung darf gesamthaft an höchstens drei Schulen erworben worden sein.
-4
-
-Liegt ein Abschluss in Pharmazie oder in einem andern Beruf im Gesundheitswesen
-vor, kann die Dienststelle Gesundheit und Sport beziehungsweise der Veterinärdienst ihn
-ganz oder teilweise an die Ausbildung anrechnen.
-
-2
-
-3
-
-Gemäss Änderung der SRL Nr. 37 vom 28. Oktober 2014, in Kraft seit dem 1. Januar 2015
-(G 2014 369), wurde in den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Gesundheit» durch
-«Dienststelle Gesundheit und Sport» ersetzt.
-Gemäss Änderung vom 22. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 563), wurde in
-den §§ 2–4, 11 und 13 die Bezeichnung «Dienststelle Lebensmittelkontrolle und Veterinärwesen»
-durch «Veterinärdienst» ersetzt.
-
-Nr. 806b
+…
 
 § 4a *
 
-3
+…
 
-Dienstleistungserbringerinnen und -erbringer
-Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
-während längstens 90 Tagen pro Kalenderjahr den Beruf als Akupunkteur an Menschen
-oder Tieren in der Schweiz ohne Bewilligung selbständig ausüben dürfen, müssen sich
-gemäss dem Verfahren melden, das im Bundesgesetz über die Meldepflicht und die
-Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen (BGMD) vom 14. Dezember 2012 4 festgelegt ist. Sie
-dürfen ihren Beruf erst ausüben, wenn die zuständige Dienststelle nach § 2 die Erfüllung
-der entsprechenden Voraussetzungen bestätigt hat.
-1
+§ 5*
 
-2
+…
 
-Die nach § 2 zuständige Dienststelle ist die zuständige kantonale Stelle für die Nachprüfung der Berufsqualifikationen im Sinn von Artikel 3 Absatz 1 BGMD und für die
-Durchführung der Eignungsprüfung. Sie kann Private, insbesondere Berufsverbände
-oder Ausbildungsstätten, mit der Durchführung der Eignungsprüfung beauftragen. Für
-das Verfahren gelten die Artikel 10ff. der Verordnung über die Meldepflicht und die
-Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vom 26. Juni 20135 sinngemäss.
-
-§ 5
-
-Tätigkeitsbereich
-Die Bewilligung berechtigt dazu, Menschen oder Tiere nach den anerkannten Regeln
-der Akupunktur zu behandeln.
-1
-
-2
-
-4
-5
-
-Im Übrigen gelten die §§ 7–12 sinngemäss.
-
-SR 935.01
-SR 935.011
-
-4
-
-Nr. 806b
-
-3 Andere Methoden der Komplementärmedizin
+3 Rechte und Pflichten bei der Berufsausübung *
 § 6
 
-Grundsatz
-Keine Berufsausübungsbewilligung benötigt, wer unter eigener fachlicher Verantwortung und gewerbsmässig Krankheiten, Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von Menschen und Tieren mit anderen Methoden der
-Komplementärmedizin als der Akupunktur feststellt und behandelt.
+Bewilligungsfreie Tätigkeiten *
+Keine Bewilligung benötigt, wer unter eigener fachlicher Verantwortung Krankheiten,
+Verletzungen oder sonstige Störungen der psychischen und physischen Gesundheit von
+Menschen und Tieren mit Methoden der Komplementärtherapie behandelt. *
 1
 
 2
 
-Weiter sind folgende Tätigkeiten im Sinn von § 16 Absatz 1c des Gesundheitsgesetzes
-vom 13. September 20056 nicht bewilligungspflichtig:
-a.
-Baunscheidtieren,
-b.
-Blutegeltherapie,
-c.
-blutiges Schröpfen.
+…*
+
 3
-Die Anwendung von Methoden, die das Wohlbefinden oder die Leistungsfähigkeit bei
-gesunden Personen oder Tieren steigern, ist nicht bewilligungspflichtig.
+
+Angebote zur Förderung der Gesundheit, der Leistungsfähigkeit und des Wohlbefindens im Sinn von § 1 Absatz 1b bei gesunden Personen oder Tieren sind nicht bewilligungspflichtig. *
+4
+
+Keiner Bewilligung bedarf die Erbringung von Dienstleistungen des geistigen Heilens. *
 
 § 7
 
 Allgemeine Rechte und Pflichten
-Therapeutinnen und Therapeuten der Komplementärmedizin haben sich bei der Berufsausübung an die anerkannten Grundsätze der von ihnen angewandten Methoden zu halten.
+Personen, die einen nicht bewilligungspflichtigen Beruf im Gesundheitswesen ausüben, haben sich an die anerkannten Grundsätze der von ihnen angewandten Methoden
+zu halten. *
 1
 
 2
 
 Sie haben
-a.
-alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen andern bewilligungspflichtigen Beruf im Gesundheitswesen auszuüben,
-b.
-alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die
-Hilfe von Angehörigen eines universitären Medizinalberufes oder eines anderen
-bewilligungspflichtigen Berufes im Gesundheitswesen in Anspruch zu nehmen,
+a. * alles zu unterlassen, was den Eindruck erweckt, einen universitären Medizinalberuf oder einen bewilligungspflichtigen Gesundheitsberuf auszuüben,
+b. * alles zu unterlassen, was Personen, die sie aufsuchen, davon abhalten könnte, die
+Hilfe von Angehörigen eines universitären Medizinalberufes oder eines bewilligungspflichtigen Gesundheitsberufes in Anspruch zu nehmen,
 c.
 die Personen, die sie aufsuchen, zu informieren, dass kein Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung besteht,
-d.
-über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben
-zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung,
-inklusive der angewandten und abgegebenen Arzneimittel, enthalten.
-3
-Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 20057 als kantonales öffentliches Recht sinngemäss.
-
-6
-7
-
-SRL Nr. 800. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SR 817.024.1
 
 Nr. 806b
 
-5
+3
+
+d. *
+
+über die berufliche Tätigkeit Aufzeichnungen zu machen; diese müssen Angaben
+zur Person oder zum Tier sowie über den Zeitpunkt und die Art der Behandlung
+enthalten; die Aufzeichnungen sind mindestens zwanzig Jahre aufzubewahren.
+3
+Hinsichtlich der Hygiene gelten die Artikel 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 20053 als kantonales öffentliches Recht sinngemäss.
 
 § 8
 
 Melde- und Hinweispflicht
-Therapeutinnen und Therapeuten der Komplementärmedizin haben übertragbare
-Krankheiten im Sinn des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen vom 18. Dezember 19708 und Seuchen nach dem Tierseuchengesetz
-vom 1. Juli 19669 sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem
-Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden.
+Personen, die einen nicht bewilligungspflichtigen Beruf im Gesundheitswesen ausüben, haben übertragbare Krankheiten im Sinn des Epidemiengesetzes (EpG) vom 28.
+September 20124 und Seuchen nach dem Tierseuchengesetz (TSG) vom 1. Juli 19665 sowie den Verdacht auf solche Krankheiten und Seuchen sofort einem Arzt oder einer Ärztin beziehungsweise einem Tierarzt oder einer Tierärztin zu melden. *
 1
 
 2
@@ -228,82 +134,47 @@ Tierärztin zu verweisen.
 § 9
 
 Verbotene Tätigkeiten
-Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Handlungen
-vornehmen, die Fachkenntnisse eines universitären Medizinalberufes oder eines anderen
-bewilligungspflichtigen Berufes im Gesundheitswesen voraussetzen. Darunter fallen
-insbesondere
-a.
-die Behandlung von übertragbaren Krankheiten im Sinn des Bundesgesetzes über
-die Bekämpfung übertragbarer Krankheiten des Menschen und von Seuchen nach
-dem Tierseuchengesetz,
+Personen, die einen nicht bewilligungspflichtigen Beruf im Gesundheitswesen ausüben, dürfen keine Handlungen vornehmen, die Fachkenntnisse eines universitären Medizinalberufes oder eines bewilligungspflichtigen Gesundheitsberufes voraussetzen.
+Darunter fallen insbesondere *
+a. * die Behandlung von übertragbaren Krankheiten im Sinn des Epidemiengesetzes
+und von Seuchen nach dem Tierseuchengesetz,
 b.
 die Behandlung von Geschlechtskrankheiten,
 c.
 chirurgische, geburtshilfliche und gynäkologische Eingriffe,
-d.
-Injektionen und diagnostische Massnahmen wie Röntgen, Ultraschalluntersuchungen und Blutentnahmen. Vorbehalten bleibt § 6 Absatz 2.
+d. * Injektionen und diagnostische Massnahmen wie Röntgen, Ultraschalluntersuchungen und Blutentnahmen,
+e. * invasive, ausleitende und arzneimittelbasierte Methoden oder Verfahren der Naturheilpraktik.
 1
 
 § 10
 
-Anwendung von Arzneimitteln
-Die Anwendung verschreibungspflichtiger Arzneimittel (Abgabekategorien A und B)
-ist verboten.
+Anwendung und Abgabe von Arzneimitteln *
+Personen, die einen nicht bewilligungspflichtigen Beruf im Gesundheitswesen ausüben, ist die Anwendung von Arzneimitteln der Abgabekategorie E im Rahmen der Berufsausübung erlaubt. *
 1
 
 2
 
-Die Anwendung von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln und von Arzneimitteln der Abgabekategorie E ist im Rahmen der Berufsausübung ohne spezielle Bewilligung erlaubt.
+Die Anwendung von Arzneimitteln anderer Kategorien sowie die Abgabe von Arzneimitteln im Rahmen der Berufsausübung ist verboten. *
+3
+4
+5
 
-§ 11
-
-Abgabe von Arzneimitteln
-Therapeutinnen und Therapeuten der Komplementärmedizin dürfen nicht verschreibungspflichtige komplementärmedizinische Arzneimittel nur mit einer Bewilligung zur
-Führung einer Privatapotheke der Dienststelle Gesundheit und Sport beziehungsweise
-des Veterinärdienstes abgeben. Nicht unter die Bewilligungspflicht fällt die Abgabe in
-Notfällen, die nicht einer ärztlichen, zahnärztlichen oder tierärztlichen Behandlung bedürfen, und bei Hausbesuchen.
-1
-
-8
-9
-
+SR 817.024.1
 SR 818.101. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
-6
+4
 
 Nr. 806b
 
-2
+§ 11 *
 
-Die Bewilligung wird erteilt, wenn
-a.
-der Gesuchsteller oder die Gesuchstellerin das Diplom einer eidgenössisch anerkannten Ausbildung in Komplementärmedizin oder eine Registrierung im Erfahrungsmedizinischen Register (EMR) in einer Methode besitzt, welche die Abgabe
-komplementärmedizinischer Arzneimittel beinhaltet, und
-b.
-die fachgerechte Lagerung, Überwachung und Abgabe der komplementärmedizinischen Arzneimittel gewährleistet ist.
-3
-Die Dienststelle Gesundheit und Sport legt fest, welche zugelassenen nicht verschreibungspflichtigen komplementärmedizinischen Arzneimittel durch Therapeutinnen und
-Therapeuten der Komplementärmedizin abgegeben werden dürfen.
-4
-
-Die Bewilligung berechtigt nur zur Abgabe derjenigen nicht verschreibungspflichtigen
-komplementärmedizinischen Arzneimittel aus der Liste gemäss Absatz 3, welche für die
-angewandte Methode üblich und nötig sind. Den Bewilligungsinhaberinnen und -inhabern ist die Abgabe lediglich für den eigenen Praxisbedarf gestattet. Die Abgabe hat unter der Aufsicht des Bewilligungsinhabers oder der Bewilligungsinhaberin zu erfolgen.
-Der Handverkauf und die Belieferung von Wiederverkäuferinnen und -verkäufern sind
-verboten. Die Abgabe verschreibungspflichtiger Arzneimittel (Abgabekategorien A und
-B) ist verboten.
-5
-
-Für den Bewilligungsentzug, das Erlöschen der Bewilligung und die Publikation gelten
-die §§ 19, 20 und 21 des Gesundheitsgesetzes sinngemäss.
+…
 
 § 12
 
 Werbung
-Therapeutinnen und Therapeuten der Komplementärmedizin dürfen keine Werbung
-machen, mit der sie auf Tätigkeiten eines universitären Medizinalberufes oder eines
-andern bewilligungspflichtigen Berufes im Gesundheitswesen hinweisen.
+Personen, die einen nicht bewilligungspflichtigen Beruf im Gesundheitswesen ausüben, dürfen keine Werbung machen, mit der sie auf Tätigkeiten oder Kompetenzen eines universitären Medizinalberufes oder eines bewilligungspflichtigen Gesundheitsberufes hinweisen. *
 1
 
 § 13
@@ -315,6 +186,20 @@ Leben von Mensch oder Tier gefährden.
 1
 
 4 Schlussbestimmungen
+§ 13a *
+
+Privatapothekenbewilligungen nach bisherigem Recht
+Die vor Inkrafttreten der Änderung dieser Verordnung vom 5. Januar 2021 gestützt auf
+das bisherige Recht erteilten Bewilligungen zur Führung von Privatapotheken an Komplementärtherapeutinnen und -therapeuten erlöschen spätestens nach Ablauf von fünf
+Jahren.
+1
+
+2
+
+Die Erteilung von Bewilligungen zur Führung von Privatapotheken an Personen, deren
+Tätigkeit neu eine Bewilligung als Naturheilpraktiker oder -praktikerin erfordert, richtet
+sich nach der Heilmittelverordnung vom 28. April 20096.
+
 § 14
 
 Strafbestimmungen
@@ -322,54 +207,219 @@ Wer vorsätzlich oder fahrlässig die §§ 2, 7–10, 11 Absätze 1 und 4 sowie 
 Strafbestimmungen anwendbar sind, mit Busse bestraft.
 1
 
-Nr. 806b
-
 § 15
 1
+
+6
 
 Inkrafttreten
 Die Verordnung tritt am 1. Januar 2009 in Kraft. Sie ist zu veröffentlichen.
 
-7
-
-8
+SRL Nr. 830
 
 Nr. 806b
+
+5
 
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
+§ 1 Abs. 1, c.
+§ 1 Abs. 2
+Titel 2
+§2
+§3
 § 3 Abs. 1
 § 3 Abs. 3
+§4
 § 4a
+§ 4a
+§5
+Titel 3
+§6
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 7 Abs. 2, a.
+§ 7 Abs. 2, b.
+§ 7 Abs. 2, d.
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, d.
+§ 9 Abs. 1, e.
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11
+§ 12 Abs. 1
+§ 13a
 
 Beschlussdatum
 16.12.2008
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
 18.01.2011
 18.01.2011
+05.01.2021
 29.10.2013
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
 
 Inkrafttreten
 01.01.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.02.2011
 01.02.2011
+01.01.2021
 01.12.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
 geändert
 geändert
 eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 Fundstelle G
 G 2008 491
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
 G 2011 34
 G 2011 34
+G 2021-005
 G 2013 570
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+
+6
 
 Nr. 806b
-
-9
 
 Änderungstabelle - nach Beschlussdatum
 Beschlussdatum
@@ -377,22 +427,154 @@ Beschlussdatum
 18.01.2011
 18.01.2011
 29.10.2013
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
+05.01.2021
 
 Inkrafttreten
 01.01.2009
 01.02.2011
 01.02.2011
 01.12.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 § 3 Abs. 1
 § 3 Abs. 3
 § 4a
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 1, a.
+§ 1 Abs. 1, b.
+§ 1 Abs. 1, c.
+§ 1 Abs. 2
+Titel 2
+§2
+§3
+§4
+§ 4a
+§5
+Titel 3
+§6
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3
+§ 6 Abs. 4
+§ 7 Abs. 1
+§ 7 Abs. 2, a.
+§ 7 Abs. 2, b.
+§ 7 Abs. 2, d.
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, a.
+§ 9 Abs. 1, d.
+§ 9 Abs. 1, e.
+§ 10
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 11
+§ 12 Abs. 1
+§ 13a
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
 geändert
 eingefügt
 
@@ -401,3 +583,36 @@ G 2008 491
 G 2011 34
 G 2011 34
 G 2013 570
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
+G 2021-005
