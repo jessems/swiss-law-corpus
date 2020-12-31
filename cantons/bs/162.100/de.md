@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/4861/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/5726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalgesetz
 
-Vom 17. November 1999 (Stand 1. Januar 2017)
+Vom 17. November 1999 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -57,9 +57,9 @@ beschliesst:
 - b) eine effiziente und bürgernahe Erfüllung der Staatsaufgaben im Rahmen der gesetzlichen Bestimmungen und der Leistungsaufträge fördern;
 - c) \* das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von Teilzeitstellen in allen Bereichen und auf allen hierarchischen Stufen, fördern;
 - d) den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und deren Aus- und Weiterbildung sowie berufliche Entwicklung unterstützen;
-- e) die Chancengleichheit für Frauen und Männer gewährleisten;
+- e) \* die Chancengleichheit gewährleisten, dies insbesondere für Frauen und Männer sowie Menschen mit Behinderungen;
 - f) eine gut funktionierende Sozialpartnerschaft anstreben und damit ein Klima der Offenheit, des Vertrauens und der Fairness schaffen;
-- g) die Eingliederung von Erwerbslosen und Menschen mit einer Behinderung unterstützen.
+- g) \* die Eingliederung von Erwerbslosen unterstützen.
 
 ###### § 6 Mitsprache der Mitarbeiterinnen und Mitarbeiter / Mitwirkung der Personalverbände
 
@@ -133,7 +133,7 @@ beschliesst:
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen des Haftungsgesetzes.
 
-###### § 16
+###### § 16 Beschwerden betreffend das Arbeitsverhältnis
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter können bei der vorgesetzten Behörde schriftlich Beschwerde über ihr Arbeitsverhältnis führen. Die Mitarbeiterinnen und Mitarbeiter der Gerichte richten ihre Beschwerde an die jeweilige Präsidienkonferenz. \*
 
@@ -427,12 +427,15 @@ KB 20.11.1999
 | 09.12.2009 | 24.01.2010 | § 5 Abs. 2, lit. c) | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 1 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | - |
+| 10.04.2013 | 01.10.2013 | § 16 Abs. 3 | geändert | KB 13.04.2013 |
 | 10.04.2013 | 01.10.2013 | § 19a | eingefügt | - |
 | 04.06.2014 | 01.01.2016 | § 35 Abs. 5 | eingefügt | KB 12.06.2014 |
 | 03.06.2015 | 01.07.2016 | § 3 Abs. 2 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 6 Abs. 2 | geändert | KB 06.06.2015 |
 | 03.06.2015 | 01.07.2016 | § 16 Abs. 1 | geändert | KB 06.06.2015 |
 | 19.10.2016 | 01.01.2017 | § 16a | eingefügt | KB 22.10.2016 |
+| 18.09.2019 | 01.01.2021 | § 5 Abs. 2, lit. e) | geändert | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 5 Abs. 2, lit. g) | geändert | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -442,10 +445,13 @@ KB 20.11.1999
 | § 1 Abs. 3 | 17.01.2007 | 04.03.2007 | eingefügt | - |
 | § 3 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 5 Abs. 2, lit. c) | 09.12.2009 | 24.01.2010 | geändert | - |
+| § 5 Abs. 2, lit. e) | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
+| § 5 Abs. 2, lit. g) | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
 | § 6 Abs. 2 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 13 Abs. 1 | 14.01.2009 | 01.01.2009 | geändert | - |
 | § 16 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 16 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
+| § 16 Abs. 3 | 10.04.2013 | 01.10.2013 | geändert | KB 13.04.2013 |
 | § 16a | 19.10.2016 | 01.01.2017 | eingefügt | KB 22.10.2016 |
 | § 19 Abs. 1 | 09.06.2010 | 01.01.2012 | geändert | - |
 | § 19 Abs. 3 | 09.06.2010 | 01.01.2012 | aufgehoben | - |
