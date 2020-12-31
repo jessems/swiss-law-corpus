@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2012-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5f7f15c3-f2f3-4c3e-8a7e-65dc30fa0135/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/652.31.1?id=41862ec7-de89-44d6-b024-e7147e39fa43"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "portal-html"
 ---
@@ -19,7 +19,7 @@ du 6 juillet 2005
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les dispositions de la loi annuelle sur l'impôt[^1]
+vu les dispositions de la loi annuelle sur l'impôt
 
 vu le préavis du Département des finances
 
@@ -48,15 +48,15 @@ arrête
 - a. de chiens de moins de trois mois révolus à la fin de l'année;
 - b. de chiens qui ne sont pas utilisés pour la chasse, si lesdits propriétaires séjournent moins de trois mois dans le canton.
 
-###### Art. 4[^2]
+###### Art. 4[^1]
 
 <sup>1</sup> Les bénéficiaires de prestations complémentaires AVS/AI (y compris les prestations complémentaires pour frais de guérison) et du revenu d'insertion sont exonérés de l'impôt sur les chiens.
 
-###### Art. 5[^3]
+###### Art. 5[^2]
 
 <sup>1</sup> Sont exonérés sur décision du Département des finances les propriétaires :
 
-- a. de chiens d'aveugles;
+- a. de chiens d'aveugles et autres chiens mis au service exclusif de leur propriétaire et au bénéfice d'une attestation délivrée par une structure de formation dans le domaine des chiens d'assistance.
 - b. de chiens d'avalanches ou de dressage mis au service d'une autorité civile ou militaire.
 
 <sup>2</sup> De même, l'impôt sur les chiens n'est pas perçu, sur décision du Département des finances, pour les chiens appartenant :
@@ -76,9 +76,9 @@ arrête
 
 <sup>1</sup> Les personnes habitant hors du canton ne peuvent obtenir de permis de chasse qu'après paiement de la moitié de l'impôt cantonal annuel.
 
-###### Art. 8 Moyens d'identification[^4]
+###### Art. 8 Moyens d'identification[^3]
 
-<sup>1</sup> L'identification des chiens est fixée dans le règlement du 14 novembre 2007 d'application de la loi du 31 octobre 2006 sur la police des chiens[^5] .
+<sup>1</sup> L'identification des chiens est fixée dans le règlement du 14 novembre 2007 d'application de la loi du 31 octobre 2006 sur la police des chiens[^4] .
 
 <sup>2</sup> …
 
@@ -102,17 +102,17 @@ arrête
 
 ###### Art. 12
 
-<sup>1</sup> Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi du 18 novembre 1969 sur les contraventions[^6] . Leur produit revient à l'Etat.
+<sup>1</sup> Les amendes prévues à l'article 11 sont prononcées par le préfet, sur dénonciation de la Recette, conformément à la loi du 18 novembre 1969 sur les contraventions[^5] . Leur produit revient à l'Etat.
 
 ###### Art. 13 Application du règlement
 
 <sup>1</sup> Les organes de la Police cantonale et des polices communales sont chargés de veiller à l'application du présent règlement.
 
-###### Art. 14 Réclamation[^7]
+###### Art. 14 Réclamation[^6]
 
 <sup>1</sup> Le contribuable peut former une réclamation contre les décisions prises en application du présent règlement.
 
-<sup>2</sup> Les articles 185 à 188 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^8] sont applicables.
+<sup>2</sup> Les articles 185 à 188 de la loi du 4 juillet 2000 sur les impôts directs cantonaux (LI)[^7] sont applicables.
 
 <sup>3</sup> …
 
@@ -128,11 +128,11 @@ arrête
 
 <sup>1</sup> Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2005.
 
-[^1]: Loi du 30.10.2007 sur l'impôt 2008 (RI 642.00.301007.1)
-[^2]: Historique: Modif. 3 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
-[^3]: Historique: Modif. 4 du 02.12.2020 (Modification Al. 1, a; entrée en vigueur au 01.01.2021)
-[^4]: Historique: Modif. 1 du 14.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2-3; entrée en vigueur au 01.01.2008)
-[^5]: Règlement du 09.04.2014 d'application de la loi du 31.10.2006 sur la police des chiens (BLV 133.75.1)
-[^6]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^7]: Historique: Modif. 2 du 19.01.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011)
-[^8]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^1]: Historique: Modif. 3 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
+[^2]: Historique: Modif. 4 du 02.12.2020 (Modification Al. 1, a; entrée en vigueur au 01.01.2021)
+[^3]: Historique: Modif. 1 du 14.11.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2-3; entrée en vigueur au 01.01.2008)
+[^4]: Règlement du 09.04.2014 d'application de la loi du 31.10.2006 sur la police des chiens (BLV 133.75.1)
+[^5]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^6]: Historique: Modif. 2 du 19.01.2011 (Modification Al. t,1,2; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011)
+[^7]: Loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^8]: Loi du 30.10.2007 sur l'impôt 2008 (RI 642.00.301007.1)
