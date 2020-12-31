@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "723.1"
 title: "Gesetz über die Nutzung des Untergrundes"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/723.1/versions/1233/show_as_json"
+version: "2021-01-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/723.1/versions/2216/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18572"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Nutzung des Untergrundes
 
 (UNG)
 
-vom 18.11.2015 (Stand 01.04.2016)
+vom 18.11.2015 (Stand 01.01.2021)
 
 # 1. Allgemeine Bestimmungen
 
@@ -27,7 +27,7 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 ###### § 2 Begriffe
 
-<sup>1</sup> Als Untergrund gilt jener Teil des Erdinnern, der nicht Gegenstand der Bundeszivilgesetzgebung bildet. Zum Untergrund gehören auch die Bodenschätze und die herrenlosen Naturkörper nach Artikel 724 des Schweizerischen Zivilgesetzbuches[^1].
+<sup>1</sup> Als Untergrund gilt jener Teil des Erdinnern, der nicht Gegenstand der Bundeszivilgesetzgebung bildet. Zum Untergrund gehören auch die Bodenschätze und die herrenlosen Naturkörper nach Art. 724 des Schweizerischen Zivilgesetzbuches[^1].
 
 <sup>2</sup> Die Nutzungen des Untergrundes umfassen insbesondere:
 
@@ -71,11 +71,11 @@ vom 18.11.2015 (Stand 01.04.2016)
 - 1. die Erkundung des Untergrundes durch Grabungen, Bohrungen und seismische Untersuchungen, insbesondere im Hinblick auf konzessionspflichtige Nutzungen;
 - 2. die gewerbsmässige Nutzung von Höhlen;
 - 3. das Einlagern von Stoffen in unterirdischen Lagerinfrastrukturen;
-- 4. die Erstellung von Erdsonden, Erdsonden-Feldern, Erdregistern, Energiepfählen sowie Kälte- oder Wärmespeichern zur Nutzung der Geothermie ab einer Tiefe von 500 m oder mit einer maximalen Leistung von mehr als 100 kW.
+- 4. \* die Erstellung von Bauten und Anlagen zur Nutzung der Geothermie ab einer Tiefe von 600 m.
 
 <sup>2</sup> Der Kanton erteilt die Bewilligung, wenn das Vorhaben keine Rechte Dritter gefährdet oder beeinträchtigt. Wer ein Gesuch um Bewilligung stellt, muss zudem für eine umweltverträgliche und ordnungsgemässe Ausführung Gewähr bieten und alle Vorschriften dieses Gesetzes einhalten.
 
-<sup>3</sup> Wer die Einhaltung der gesetzlichen Anforderungen nachweist, hat Anspruch auf Erteilung der Bewilligung. Vorbehalten bleiben behördliche Auflagen und Bedingungen, insbesondere solche in sinngemässer Anwendung von § 8 Absatz 3, sowie Nutzungsansprüche Dritter.
+<sup>3</sup> Wer die Einhaltung der gesetzlichen Anforderungen nachweist, hat Anspruch auf Erteilung der Bewilligung. Vorbehalten bleiben behördliche Auflagen und Bedingungen, insbesondere solche in sinngemässer Anwendung von § 8 Abs. 3, sowie Nutzungsansprüche Dritter.
 
 ###### § 5 Konzession
 
@@ -83,13 +83,13 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 - 1. der Abbau von Bodenschätzen;
 - 2. das Einlagern von Stoffen in unterirdische Lagerinfrastrukturen ab einer Menge von 1 000 m³;
-- 3. das Erstellen von Bauten und Anlagen für die Nutzungen nach § 2 Absatz 2;
+- 3. das Erstellen von Bauten und Anlagen für die Nutzungen nach § 2 Abs. 2;
 - 4. die Nutzung der Geothermie ab einer thermischen Leistung von 1 000 kW;
 - 5. die Gasspeicherung.
 
 ###### § 6 Öffentliche Ausschreibung der Monopolkonzession
 
-<sup>1</sup> Die Erteilung einer Konzession für Nutzungen gemäss § 5 Absatz 1 Ziffer 1 ist öffentlich auszuschreiben, soweit die Vorschriften über das öffentliche Beschaffungswesen dies verlangen, wobei die Auswahl der Bewerberinnen und Bewerber nach Massgabe der Kriterien von § 7 Absatz 1 und 2 erfolgt.
+<sup>1</sup> Die Erteilung einer Konzession für Nutzungen gemäss § 5 Abs. 1 Ziff. 1 ist öffentlich auszuschreiben, soweit die Vorschriften über das öffentliche Beschaffungswesen dies verlangen, wobei die Auswahl der Bewerberinnen und Bewerber nach Massgabe der Kriterien von § 7 Abs. 1 und Abs. 2 erfolgt.
 
 <sup>2</sup> Die Vollzugsbehörde publiziert die beabsichtigte Übertragung der Nutzungsrechte im kantonalen Amtsblatt und setzt den Bewerberinnen und Bewerbern eine Frist von mindestens 60 Tagen, um ein Gesuch zur Erteilung der Konzession einzureichen. Die Vollzugsbehörde wahrt die Vertraulichkeit der Gesuche.
 
@@ -117,7 +117,7 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 <sup>1</sup> Die Konzession regelt unter anderem Art, Umfang und Dauer der Nutzung.
 
-<sup>2</sup> Bei Nutzungen gemäss § 5 Ziffer 4 regelt die Konzession auch die Pflichten des Konzessionärs betreffend Durchführung und Kostentragung vorsorglicher Beweissicherungsmassnahmen zur Feststellung allfälliger durch die konzessionierte Nutzung verursachter Schäden.
+<sup>2</sup> Bei Nutzungen gemäss § 5 Ziff. 4 regelt die Konzession auch die Pflichten des Konzessionärs betreffend Durchführung und Kostentragung vorsorglicher Beweissicherungsmassnahmen zur Feststellung allfälliger durch die konzessionierte Nutzung verursachter Schäden.
 
 <sup>3</sup> Die Vollzugsbehörde kann weitere Bestimmungen aufnehmen, insbesondere hinsichtlich:
 
@@ -147,7 +147,7 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 ###### § 10 Öffentliche Auflage
 
-<sup>1</sup> Unter Vorbehalt der Absätze 4 und 5 legt die Behörde der Gemeinde, in der die für die vorgesehene Nutzung erforderlichen oberirdischen Bauten und Anlagen erstellt werden sollen, die Bewilligungs- oder Konzessionsgesuche auf Anordnung der Bewilligungs- oder Konzessionsbehörde während mindestens 20 Tagen öffentlich auf.
+<sup>1</sup> Unter Vorbehalt von Abs. 4 und Abs. 5 legt die Behörde der Gemeinde, in der die für die vorgesehene Nutzung erforderlichen oberirdischen Bauten und Anlagen erstellt werden sollen, die Bewilligungs- oder Konzessionsgesuche auf Anordnung der Bewilligungs- oder Konzessionsbehörde während mindestens 20 Tagen öffentlich auf.
 
 <sup>2</sup> Die Planauflage ist durch den Kanton im kantonalen Amtsblatt zu veröffentlichen und durch die Gemeinde in ortsüblicher Form bekannt zu machen.
 
@@ -167,11 +167,11 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 ###### § 12 Bewilligung von Bauten und Anlagen
 
-<sup>1</sup> Errichtung, Änderung oder Erweiterung von Bauten und Anlagen, die für die Ausübung einer bewilligungs- oder konzessionspflichtigen Nutzung erforderlich sind, bedarf einer Bewilligung des Kantons und wird im Verfahren nach den §§ 10 und 11 beurteilt.
+<sup>1</sup> Errichtung, Änderung oder Erweiterung von Bauten und Anlagen, die für die Ausübung einer bewilligungs- oder konzessionspflichtigen Nutzung erforderlich sind, bedarf einer Bewilligung des Kantons und wird im Verfahren nach den § 10 und § 11 beurteilt.
 
 <sup>2</sup> Der Entscheid enthält insbesondere die Beurteilung nach den Vorschriften des Planungs- und Baurechts, des Umweltschutzrechts, des Gewässerschutzrechts, des Wasserbaurechts, des Fischereirechts sowie des Natur- und Heimatschutzrechts.
 
-<sup>3</sup> Die Gemeindebehörden, welche gemäss § 10 Absatz 1 die öffentliche Auflage durchführen, sind vor dem Entscheid anzuhören. Ihre Stellungnahmen sind zu berücksichtigen, soweit keine wesentlichen Gründe dagegen sprechen.
+<sup>3</sup> Die Gemeindebehörden, welche gemäss § 10 Abs. 1 die öffentliche Auflage durchführen, sind vor dem Entscheid anzuhören. Ihre Stellungnahmen sind zu berücksichtigen, soweit keine wesentlichen Gründe dagegen sprechen.
 
 ###### § 13 Übertragung
 
@@ -238,13 +238,13 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 ###### § 20 Grundsatz
 
-<sup>1</sup> Für die Erteilung bewilligungspflichtiger Nutzungsrechte gemäss § 4 Absatz 1 Ziffern 1 bis 3 erhebt die Bewilligungsbehörde eine jährliche Nutzungsgebühr gemäss § 21.
+<sup>1</sup> Für die Erteilung bewilligungspflichtiger Nutzungsrechte gemäss § 4 Abs. 1 Ziff. 1 bis Ziff. 3 erhebt die Bewilligungsbehörde eine jährliche Nutzungsgebühr gemäss § 21.
 
-<sup>2</sup> Für die Verleihung einer Konzession erhebt die Konzessionsbehörde eine einmalige und eine jährlich wiederkehrende Konzessionsabgabe gemäss §§ 22 und 23.
+<sup>2</sup> Für die Verleihung einer Konzession erhebt die Konzessionsbehörde eine einmalige und eine jährlich wiederkehrende Konzessionsabgabe gemäss § 22 und § 23.
 
 ###### § 21 Nutzungsgebühr
 
-<sup>1</sup> Die jährliche Nutzungsgebühr beträgt zwischen 100 und 100 000 Franken und bemisst sich nach Massgabe
+<sup>1</sup> Die jährliche Nutzungsgebühr beträgt zwischen Fr. 100 und Fr. 100'000 und bemisst sich nach Massgabe
 
 - 1. des sachlichen und räumlichen Umfangs der eingeräumten Nutzungsrechte;
 - 2. der wirtschaftlichen Bedeutung des Vorhabens.
@@ -255,7 +255,7 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 <sup>1</sup> Mit der Erteilung der Konzession erhebt die Vollzugsbehörde eine einmalige, nicht erstattbare Konzessionsabgabe.
 
-<sup>2</sup> Die Konzessionsabgabe beträgt zwischen 10 000 und 500 000 Franken. Sie bemisst sich nach
+<sup>2</sup> Die Konzessionsabgabe beträgt zwischen Fr. 10'000 und Fr. 500'000. Sie bemisst sich nach
 
 - 1. dem sachlichen und räumlichen Umfang der eingeräumten Nutzungsrechte;
 - 2. der Konzessionsdauer;
@@ -270,13 +270,13 @@ vom 18.11.2015 (Stand 01.04.2016)
 <sup>2</sup> Die wiederkehrenden Konzessionsabgaben betragen:
 
 - 1. 2 – 15 % der aktuellen Marktpreise der im jeweiligen Konzessionsjahr geförderten Bodenschätze, der vereinnahmten oder marktüblichen Entgelte für die unterirdische Lagerung von Materialien oder der dem Untergrund entzogenen Energiemenge;
-- 2. 1 – 5 Franken je Kubikmeter nutzbares Nettovolumen für die Gasspeicherung.
+- 2. Fr. 1 – Fr. 5 je Kubikmeter nutzbares Nettovolumen für die Gasspeicherung.
 
 <sup>3</sup> Für Vorhaben, die im öffentlichen Interesse des Kantons liegen, kann die wiederkehrende Konzessionsabgabe reduziert oder erlassen werden.
 
 <sup>4</sup> Der Konzessionär ist verpflichtet, alle für die Erhebung der Abgaben erforderlichen Auskünfte zu erteilen. Die Vollzugsbehörde ist berechtigt, die erteilten Auskünfte durch Kontrollen und Audit-Verfahren zu verifizieren.
 
-<sup>5</sup> Den Gemeinden, in denen die oberirdischen Erschliessungsanlagen gemäss § 10 Absatz 1 des Gesetzes erstellt werden (Standortgemeinden), steht ein Anteil von gesamthaft 30 % dieser wiederkehrenden Konzessionsabgaben zu.
+<sup>5</sup> Den Gemeinden, in denen die oberirdischen Erschliessungsanlagen gemäss § 10 Abs. 1 des Gesetzes erstellt werden (Standortgemeinden), steht ein Anteil von gesamthaft 30 % dieser wiederkehrenden Konzessionsabgaben zu.
 
 # 7. Daten
 
@@ -302,14 +302,14 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 ###### § 26 Strafbestimmungen
 
-<sup>1</sup> Mit Busse bis zu 250 000 Franken wird bestraft, wer vorsätzlich
+<sup>1</sup> Mit Busse bis zu Fr. 250'000 wird bestraft, wer vorsätzlich
 
 - 1. ohne Bewilligung eine Tätigkeit nach § 4 ausführt;
 - 2. ohne Konzession eine Tätigkeit nach § 5 ausführt;
 - 3. eine Bewilligung oder Konzession nach diesem Gesetz durch wissentlich falsche Angaben erwirkt;
 - 4. gegen Bestimmungen einer erteilten Bewilligung oder Konzession verstösst.
 
-<sup>2</sup> Wer die Tat fahrlässig begeht, wird mit Busse bis zu 100 000 Franken bestraft.
+<sup>2</sup> Wer die Tat fahrlässig begeht, wird mit Busse bis zu Fr. 100'000 bestraft.
 
 <sup>3</sup> Anstelle einer juristischen Person oder einer Personengesellschaft sind die natürlichen Personen strafbar, die für Erstere gehandelt haben oder hätten handeln sollen. Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse verurteilt.
 
@@ -327,8 +327,6 @@ vom 18.11.2015 (Stand 01.04.2016)
 
 <sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden Bewilligungs- oder Konzessionsgesuche, für die noch keine öffentliche Auflage stattgefunden hat, gemäss den Vorschriften dieses Gesetzes behandelt.
 
-*Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^6].*
-
 48/2015
 
 # Änderungstabelle - Nach Paragraph
@@ -336,10 +334,10 @@ vom 18.11.2015 (Stand 01.04.2016)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 18.11.2015 | 01.04.2016 | Erstfassung | 48/2015 |
+| § 4 Abs. 1, 4. | 12.08.2020 | 01.01.2021 | geändert | 34/2020 |
 
 [^1]: SR 210
 [^2]: Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe; SR 746.1
-[^3]: 710
-[^4]: 170.3
+[^3]: RB 710
+[^4]: RB 170.3
 [^5]: SR 312.0
-[^6]: In Kraft gesetzt auf den 1. April 2016.
