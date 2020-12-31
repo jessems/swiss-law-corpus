@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "640.110"
 title: "Verordnung zum Gesetz über die direkten Steuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/191558/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206881/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3056"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 Verordnung zum Gesetz über die direkten Steuern
 (Steuerverordnung, StV)
-Vom 14. November 2000 (Stand 1. Januar 2020)
+Vom 14. November 2000 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 in Ausführung des Gesetzes über die direkten Steuern (StG) vom 12. April 2000 1),
 beschliesst:
@@ -923,15 +923,14 @@ Heizung, Warmwasser, Lift, Hauswart usw.). Bei fehlender oder nur teilweiser Ver
 4
 Der Regierungsrat legt den Kapitalisierungssatz periodisch fest und berücksichtigt dabei den Zinssatz
 der Basler Kantonalbank für neue Ersthypotheken auf Wohnbauten per 30. September vor dem Be messungsstichtag, einen Zuschlag für die üblichen Bewirtschaftungskosten und die Ergebnisse regelmässiger statistischer Verkaufspreiserhebungen. 46)
-1
-
 5
-
+…
+6
 Fällt der Bemessungsstichtag nicht auf das Ende eines Kalenderjahres, wird der Ertragswert anhand
 der für das Vorjahr anwendbaren Bewertungsfaktoren (Bruttoertrag, Kapitalisierungssatz) bestimmt.
 7
 Bei unterjährigem Grundeigentum wird der erzielte Ertrag auf zwölf Monate umgerechnet.
-6
+1
 
 § 51
 
@@ -1268,27 +1267,25 @@ Steuerverordnung
 § 77 69)
 
 3. Teil: Die Quellensteuer
-3.I. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz
+3.I. Allgemeine Bestimmungen 70)
 3.I.1. Steuertarife für Arbeitnehmer und Arbeitnehmerinnen
 § 78
-Für den Steuerabzug an der Quelle werden die folgenden Tarifcodes den nachstehend aufgeführten
-Arbeitnehmerinnen und Arbeitnehmern zugewiesen: 70)
-a) 71)
-Tarifcode A: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und
-verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im
-gleichen Haushalt zusammenleben;
-b)
-Tarifcode B: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen nur ein Ehegatte erwerbstätig ist;
-c)
-Tarifcode C: in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, bei welchen beide Ehegatten erwerbstätig sind;
-d)
-Tarifcode D:
-1.
-Personen, die eine Nebenerwerbstätigkeit ausüben, für die Nebenerwerbseinkünfte,
-2.
-Personen, die vom Versicherer Ersatzeinkünfte nach § 79 beziehen, für diese Einkünfte;
-e)
-Tarifcode E: Personen, die im vereinfachten Abrechnungs-verfahren nach § 38a des Gesetzes besteuert werden;
+Folgende Tarifcodes werden bei den nachstehend aufgeführten Personen für den Quellensteuerabzug
+angewendet: 71)
+a) 72)
+Tarifcode A: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
+und verwitweten Personen, die nicht mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben;
+b) 73)
+Tarifcode B: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei
+welchen nur der Ehemann oder die Ehefrau erwerbstätig ist;
+c) 74)
+Tarifcode C: bei in rechtlich und tatsächlich ungetrennter Ehe lebenden Eheleuten, bei
+welchen beide Eheleute erwerbstätig sind;
+d) 75)
+Tarifcode D: bei Personen, die Leistungen nach Art. 18 Abs. 3 des Bundesgesetzes über
+die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 erhalten;
+1. 76)
+…
 1
 
 65)
@@ -1298,77 +1295,109 @@ Tarifcode E: Personen, die im vereinfachten Abrechnungs-verfahren nach § 38a de
 69)
 70)
 71)
+72)
+73)
+74)
+75)
+76)
 
 Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
 Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
 Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
 Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
 Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-§ 78 Abs. 1 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-Fassung vom 17. Dezember 2013, wirksam seit 1. Januar 2014 (KB 21.12.2013)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 
 19
 
 Steuerverordnung
 
-f)
+2. 77)
+e)
 
-g)
+78)
 
-h)
-i)
-j)
-k)
+f) 79)
+g) 80)
+
+h) 81)
+
+i) 82)
+j) 83)
+k) 84)
+l) 85)
 
 640.110
 
-Tarifcode H: ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden und
-verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
-Tarifcode L: Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11. August
-1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
-Tarifcode M: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode B erfüllen;
-Tarifcode N: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode C erfüllen;
-Tarifcode O: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode D erfüllen;
-Tarifcode P: Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die Voraussetzungen für den Tarifcode H erfüllen.
+…
+Tarifcode E: bei Personen, die im vereinfachten Abrechnungsverfahren nach § 38a des
+Gesetzes besteuert werden;
+Tarifcode G: bei Ersatzeinkünften nach § 79, die nicht über die Arbeitgeberinnen und
+Arbeigeber an die quellensteuerpflichtigen Personen ausbezahlt werden;
+Tarifcode H: bei ledigen, geschiedenen, gerichtlich oder tatsächlich getrennt lebenden
+und verwitweten Personen, die mit Kindern oder unterstützungsbedürftigen Personen im
+gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten;
+Tarifcode L: bei Grenzgängerinnen und Grenzgängern nach dem Abkommen vom 11.August 1971 zwischen der Schweizerischen Eidgenossenschaft und der Bundesrepublik
+Deutschland zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom
+Einkommen und vom Vermögen (DBA-D), welche die Voraussetzungen für den Tarifcode A erfüllen;
+Tarifcode M: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
+Voraussetzungen für den Tarifcode B erfüllen;
+Tarifcode N: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
+Voraussetzungen für den Tarifcode C erfüllen;
+Tarifcode P: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
+Voraussetzungen für den Tarifcode H erfüllen;
+Tarifcode Q: bei Grenzgängerinnen und Grenzgängern nach dem DBA-D, welche die
+Voraussetzungen für den Tarifcode G erfüllen.
 
 Für im Kanton kirchensteuerpflichtige Personen werden die Quellensteuertarife A, B, C und H mit
 Kirchensteuer und für nicht kirchensteuerpflichtige Personen ohne Kirchensteuer festgelegt. Die Kirchensteuerpflicht wird in den Tarifbezeichnungen wie folgt abgebildet: Y mit Kirchensteuerpflicht, N
-ohne Kirchensteuerpflicht. 72)
+ohne Kirchensteuerpflicht. 86)
 2
-Für den Steuerabzug massgebend sind die Verhältnisse zum Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung.
-3
-Als Nebenerwerb gilt eine Tätigkeit mit einer wöchentlichen Arbeitszeit von weniger als 15 Stunden
-und einem monatlichen Bruttoeinkommen von weniger als 2'000 Franken.
-4
 Die Steuerverwaltung berechnet innerhalb der Tarifcodes die einzelnen Tarife entsprechend den für
-die Einkommenssteuer anwendbaren Abzügen und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet. Die Tarife enthalten nebst dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil für die direkte Bundessteuer. 73)
+die Einkommenssteuer anwendbaren Abzügen und Tarifen. Für die Satzbestimmung werden die regelmässig fliessenden Einkünfte auf ein Jahr umgerechnet. Die Tarife enthalten nebst dem Quellensteueranteil für die kantonalen Steuern auch den Quellensteueranteil für die direkte Bundessteuer. Die Quellensteuertarife werden jedes Jahr in der Ausgabe «Wegleitung und Tarife zur Quellenbesteuerung» publiziert. 87)
+3
+… 88)
+4
+… 89)
 5
-Auf Gesuch von Steuerpflichtigen mit dem Tarifcode A, B, C oder H, die Unterhaltsbeiträge leisten,
-kann die Steuerbehörde zur Milderung von Härtefällen bei der Anwendung der Tarife Kinderabzüge
-bis höchstens zur Höhe der Unterhaltsbeiträge berücksichtigen. Wurden Unterhaltsbeiträge bei der Anwendung dieser Tarife berücksichtigt, so wird im Folgejahr die effektive Steuerschuld der Steuer pflichtigen von Amtes wegen nachberechnet. 74)
+… 90)
 1bis
 
-3.I.2. Ersatzeinkünfte
-§ 79
-Als Ersatzeinkünfte im Sinne von § 91 Abs. 2 StG sind steuerbar alle an die Stelle des Erwerbsein kommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und
-Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an
-deren Stelle tretende Kapitalleistungen.
-2
-Für Ersatzeinkünfte, die nicht in Form von Kapitalabfindungen ausgerichtet werden, richtet sich der
-Steuerabzug nach den Tarifen gemäss § 78 Abs. 1.
-3
-Für Ersatzeinkünfte, welche in Form von Kapitalleistungen ausbezahlt werden, richtet sich der Steu erabzug nach dem Tarif für Kapitalabfindungen (Tarif E). Die Berechnung dieses Tarifs nimmt die
-Steuerverwaltung nach Massgabe von § 39 Abs. 1 StG vor; er enthält nebst dem Quellensteueranteil
-für die kantonalen Steuern auch den Quellensteueranteil für die direkte Bundessteuer.
-1
+77)
+78)
+79)
+80)
+81)
+82)
+83)
+84)
+85)
+86)
+87)
+88)
+89)
+90)
 
-72)
-73)
-74)
-
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 Eingefügt am 24. September 2019, in Kraft seit 1. Januar 2020 (KB 28.09.2019)
-§ 78 Abs. 4 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-§ 78 Abs. 5 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 
 20
 
@@ -1376,44 +1405,56 @@ Steuerverordnung
 
 640.110
 
-3.I.3. Nachveranlagung der Quellensteuer
-§ 80
-Bei der Nachveranlagung der Quellensteuer gemäss § 92 Abs. 6 StG ist die individuelle Berücksich tigung allgemeiner und sozialer Abzüge nur zulässig, soweit sie nicht im Quellensteuertarif enthalten
-sind. Die Bemessung solcher Abzüge richtet sich auch für den Quellensteueranteil der direkten Bundessteuer allein nach kantonalem Recht.
+3.I.2. Fälligkeit und Berechnung 91)
+§ 78a 92)
+Der Quellensteuerabzug ist im Zeitpunkt der Auszahlung, Überweisung, Gutschrift oder Verrechnung der steuerbaren Leistung fällig. Die Schuldnerin bzw. der Schuldner der steuerbaren Leistung
+muss die Quellensteuer ungeachtet allfälliger Einwände (§ 191 des Gesetzes) oder Lohnpfändungen
+abziehen.
 2
-Die Nachveranlagung der Quellensteuer ist für Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz ausgeschlossen.
+Für die Berechnung der Quellensteuer gilt § 40 Abs. 3 des Gesetzes sinngemäss.
 1
 
-3.I.4. Ergänzende ordentliche Veranlagung
-§ 81
-Bei der ergänzenden ordentlichen Veranlagung nach § 94 Abs. 1 StG werden allgemeine und soziale
-Abzüge nur angerechnet, soweit sie nicht im Quellensteuertarif enthalten sind oder aufgrund einer
-Nachveranlagung gemäss § 80 gewährt werden.
-1
-
-3.I.5. Nachträgliche ordentliche Veranlagung
-§ 82
-Übersteigen die Bruttoeinkünfte in einem Kalenderjahr 120'000 Franken, so werden für dieses und
-die folgenden Jahre bis zum Ende der Quellensteuerpflicht nachträgliche Veranlagungen im ordentlichen Verfahren gemäss § 94 Abs. 2 StG durchgeführt.
+3.I.2bis. Ersatzeinkünfte 93)
+§ 79
+Der Quellensteuer unterworfen sind alle Ersatzeinkünfte aus Arbeitsverhältnissen sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung. Insbesondere gehören dazu Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen. 94)
 2
-Die ordentliche Veranlagung wird auch beibehalten, wenn die in Abs. 1 erwähnte Limite vorübergehend oder dauernd wieder unterschritten wird.
-1
-
-3.I.6. Wechsel zwischen Quellenbesteuerung und ordentlicher Veranlagung
-§ 83
-Erhält eine bisher an der Quelle besteuerte Person die Niederlassungsbewilligung, so wird sie für die
-ganze Steuerperiode im ordentlichen Verfahren veranlagt. Die bereits abgezogene Quellensteuer wird
-dabei zinslos angerechnet.
-2
-Heiratet eine bisher an der Quelle besteuerte Person eine Person mit Schweizer Bürgerrecht oder mit
-Niederlassungsbewilligung, so wird sie für die ganze Steuerperiode im ordentlichen Verfahren veranlagt. Die bereits abgezogene Quellensteuer wird dabei zinslos angerechnet.
+… 95)
 3
-Wird eine als Arbeitnehmer oder Arbeitnehmerin tätige ausländische Person von einem Ehepartner
-mit Schweizer Bürgerrecht oder Niederlassungsbewilligung geschieden oder getrennt, so wird sie für
-die ganze Steuerperiode, in der die Scheidung oder Trennung fiel, im ordentlichen Verfahren veran lagt. Der Abzug an der Quelle ist durch den Arbeitgeber oder die Arbeitgeberin bereits ab dem Zeitpunkt der Scheidung oder Trennung vorzunehmen und wird an die ordentlich veranlagte Einkommenssteuer zinslos angerechnet.
-4
-In allen Fällen bleibt § 119 vorbehalten.
+… 96)
 1
+
+3.I.3. … 97)
+§ 80 98)
+3.I.4. … 99)
+§ 81 100)
+3.I.5. … 101)
+§ 82 102)
+
+91)
+92)
+93)
+94)
+95)
+96)
+97)
+98)
+99)
+100)
+101)
+102)
+
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 
 21
 
@@ -1421,24 +1462,170 @@ Steuerverordnung
 
 640.110
 
-3.II. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
-3.II.1. Künstler, Künstlerinnen, Sportler, Sportlerinnen, Referenten und Referentinnen
-§ 84
-Als Tageseinkünfte gemäss § 97 Abs. 2 und 3 StG gelten die Bruttoeinkünfte, vermindert um die direkt durch die Veranstaltung bedingten Gewinnungskosten, dividiert durch die Zahl der Auftritts- und
-Probetage.
+3.I.6. … 103)
+3.Ibis. Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt in der Schweiz 104)
+3.Ibis.1. Obligatorische nachträgliche ordentliche Veranlagung 105)
+§ 82a 106)
+Eine Person wird nach § 94 Abs. 1 lit. a des Gesetzes nachträglich ordentlich veranlagt, wenn ihr
+Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit in einem Steuerjahr mindestens
+120‘000 Franken beträgt.
 2
-Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, wird für
-die Bestimmung des Steuersatzes das durchschnittliche Tageseinkommen pro Kopf berechnet.
+Als Bruttoeinkommen aus unselbstständiger Erwerbstätigkeit gelten die Einkünfte nach
+§ 91 Abs. 2 lit. a und b des Gesetzes.
 3
-Für den Abzug der Gewinnungskosten ist eine Pauschale von 20 Prozent der Bruttoeinkünfte zulässig. Der Nachweis höherer Kosten bleibt vorbehalten.
+Zweiverdienerehepaare werden nachträglich ordentlich veranlagt, wenn das Bruttoeinkommen von
+Ehemann oder Ehefrau in einem Steuerjahr mindestens 120‘000 Franken beträgt.
 4
-Zu den Bruttoeinkünften gehört auch die Quellensteuer, die der Schuldner oder die Schuldnerin der
-steuerbaren Leistung zu eigenen Lasten übernimmt.
+Die nachträgliche ordentliche Veranlagung wird bis zum Ende der Quellensteuerpflicht beibehalten,
+und zwar unabhängig davon, ob das Bruttoeinkommen vorübergehend oder dauernd unter den Mindestbetrag von 120‘000 Franken fällt, Eheleute sich scheiden lassen oder sich tatsächlich oder rechtlich trennen.
+5
+Bei unterjähriger Steuerpflicht richtet sich die Berechnung des Mindestbetrags nach § 40 Abs. 3 des
+Gesetzes.
 1
 
+3.Ibis.2. Nachträgliche ordentliche Veranlagung auf Antrag 107)
+§ 82b 108)
+Die quellensteuerpflichtige Person kann bei der Steuerverwaltung bis zum 31. März des auf das Steu erjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträglichen ordentlichen
+Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr zurückgezogen werden.
+2
+Geschiedene sowie tatsächlich oder rechtlich getrennte Eheleute, die nach § 94a des Gesetzes auf Antrag nachträglich ordentlich veranlagt wurden, werden bis zum Ende der Quellensteuerpflicht nachträglich ordentlich veranlagt.
+1
+
+3.Ibis.3. Härtefälle 109)
+§ 82c 110)
+Auf Gesuch von quellensteuerpflichtigen Personen, die Unterhaltsbeiträge nach § 32 Abs. 1 lit. c des
+Gesetzes leisten und bei denen der Tarifcode A, B, C oder H angewendet wird, kann die Steuerverwaltung zur Milderung von Härtefällen bei der Berechnung der Quellensteuer Kinderabzüge bis höchstens
+zur Höhe der Unterhaltsbeiträge berücksichtigen.
+2
+Wurden Unterhaltsbeiträge bei der Anwendung eines der in Abs. 1 erwähnten Tarifcodes berücksichtigt, so wird die nachträgliche ordentliche Veranlagung nur auf Antrag der quellensteuerpflichtigen
+Person durchgeführt. Wird die nachträgliche ordentliche Veranlagung beantragt, so wird diese bis zum
+Ende der Quellensteuerpflicht durchgeführt.
+1
+
+103)
+104)
+105)
+106)
+107)
+108)
+109)
+110)
+
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+
+22
+
+Steuerverordnung
+
+640.110
+
+3.Ibis.4. Wechsel zwischen Quellenbesteuerung und ordentlicher Veranlagung 111)
+§ 83
+Eine bisher an der Quelle besteuerte Person wird für die ganze Steuerperiode im ordentlichen Verfahren veranlagt, wenn sie: 112)
+a) 113)
+die Niederlassungsbewilligung erhält;
+114)
+b)
+eine Person mit Schweizer Bürgerrecht oder mit Niederlassungsbewilligung heiratet.
+1
+
+Die Quellensteuer ist ab dem Folgemonat nach der Erteilung der Niederlassungsbewilligung oder der
+Heirat nicht mehr geschuldet. Die an der Quelle abgezogene Steuer wird zinslos angerechnet. 115)
+3
+… 116)
+4
+… 117)
+2
+
+§ 83a 118)
+Unterliegt ein Einkommen innerhalb einer Steuerperiode zunächst der ordentlichen Besteuerung und
+dann der Quellensteuer, so wird die steuerpflichtige Person für das gesamte Jahr und bis zum Ende der
+Quellensteuerpflicht nachträglich ordentlich veranlagt.
+2
+Die Scheidung sowie die tatsächliche oder rechtliche Trennung von einem Ehemann oder einer Ehefrau mit Schweizer Bürgerrecht oder Niederlassungsbewilligung lösen für eine ausländische Arbeitnehmerin oder einen ausländischen Arbeitnehmer ohne Niederlassungsbewilligung ab Beginn des Folgemonats wieder die Besteuerung an der Quelle aus.
+3
+Allfällige Vorauszahlungen vor dem Übergang zur Quellenbesteuerung sowie an der Quelle abgezogene Steuern sind anzurechnen.
+1
+
+3.II. Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+3.II.1. Nachträgliche ordentliche Veranlagung bei Quasi-Ansässigkeit 119)
+§ 83b 120)
+Eine Person, die nach § 5 Abs. 1 des Gesetzes steuerpflichtig ist und in der Regel mindestens 90 Prozent ihrer weltweiten Bruttoeinkünfte, einschliesslich der Bruttoeinkünfte des Ehemanns oder der Ehefrau, in der Schweiz versteuert (Quasi-Ansässigkeit), kann bei der Steuerverwaltung bis zum 31. März
+des auf das Steuerjahr folgenden Jahres schriftlich einen Antrag um Durchführung einer nachträgli chen ordentlichen Veranlagung einreichen. Ein gestellter Antrag kann nicht mehr zurückgezogen werden.
+2
+Die Steuerverwaltung prüft im Veranlagungsverfahren, ob die quellensteuerpflichtige Person im
+Steuerjahr die Voraussetzungen der Quasi-Ansässigkeit erfüllt. Dazu ermittelt sie nach den §§ 17 - 19
+und 21 - 24 des Gesetzes zuerst die weltweiten Bruttoeinkünfte und danach den Anteil der in der
+Schweiz steuerbaren Bruttoeinkünfte.
+1
+
+111)
+112)
+113)
+114)
+115)
+116)
+117)
+118)
+119)
+120)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+
+23
+
+Steuerverordnung
+
+640.110
+
+3.II.1bis. Nachträgliche ordentliche Veranlagung von Amtes wegen 121)
+§ 83c 122)
+Die Steuerverwaltung kann von Amtes wegen eine nachträgliche ordentliche Veranlagung durchführen, wenn sich aus der Aktenlage der begründete Verdacht ergibt, dass stossende Verhältnisse zugunsten oder zuungunsten der steuerpflichtigen Person vorliegen.
+2
+Für die Einleitung einer nachträglichen ordentlichen Veranlagung von Amtes wegen gilt § 148 des
+Gesetzes über die Veranlagungsverjährung.
+1
+
+3.II.2. Künstlerinnen, Künstler, Sportlerinnen, Sportler, Referentinnen und Referenten 123)
+§ 84
+Als Tageseinkünfte von im Ausland wohnhaften Künstlerinnen und Künstlern, Sportlerinnen und
+Sportlern sowie Referentinnen und Referenten gelten die Einkünfte nach § 97 Abs. 3 des Gesetzes, dividiert durch die Zahl der Auftritts- und Probetage. Zu den Tageseinkünften zählen insbesondere: 124)
+a) 125)
+die Bruttoeinkünfte einschliesslich aller Zulagen und Nebeneinkünfte sowie Naturalleistungen;
+126)
+b)
+alle von der Veranstalterin bzw. vom Veranstalter übernommenen Spesen, Kosten und
+Quellensteuern.
+1
+
+Ist bei Gruppen der Anteil des einzelnen Mitglieds nicht bekannt oder schwer zu ermitteln, so wird
+für dessen Bestimmung das durchschnittliche Tageseinkommen pro Kopf berechnet. 127)
+3
+Zu den Tageseinkünften gehören auch Vergütungen, die nicht der quellensteuerpflichtigen Person
+selber, sondern einer Drittperson zufliessen. 128)
+4
+… 129)
+2
+
 4. Teil: Die Grundstückgewinnsteuer
-4.I. Kollektive Kapitalanlagen 75)
-§ 85 76)
+4.I. Kollektive Kapitalanlagen 130)
+§ 85 131)
 Bei kollektiven Kapitalanlagen ist die Fondsleitung des Anlagefonds oder die Anlagegesellschaft
 steuerpflichtig.
 1
@@ -1447,46 +1634,64 @@ steuerpflichtig.
 § 86
 Der Veräusserung eines Grundstückes gleichgestellt im Sinne von § 104 Abs. 2 lit. a StG ist insbesondere die Veräusserung von Beteiligungsrechten an einer Immobiliengesellschaft, wenn auf einmal,
 nach und nach oder im Zusammenwirken mit andern Anteilsinhabern oder Anteilsinhaberinnen gesamthaft Beteiligungsrechte am Grund- oder Stammkapital von mehr als 50 Prozent übertragen wer den.
-2
+1
+
+121)
+122)
+123)
+124)
+125)
+126)
+127)
+128)
+129)
+130)
+131)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Titel I. in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
+§ 85 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
+
+24
+
+Steuerverordnung
+
+640.110
+
 Als Immobiliengesellschaft gilt eine Kapitalgesellschaft, die sich hauptsächlich mit der Überbauung,
 dem Erwerb, der Verwaltung und Nutzung oder der Veräusserung von Grundstücken befasst und deren zu Buchwerten bewerteten Aktiven zur Hauptsache aus unbeweglichem Vermögen bestehen oder
 deren Erträge zur Hauptsache aus solchem entstammen.
-1
+2
 
 4.III. Steueraufschub
 4.III.1. Ersatzbeschaffung von Wohneigentum
 § 87
 Als dauernd selbstgenutzt gilt eine Wohnliegenschaft, wenn sie den steuerrechtlichen Wohnsitz der
 steuerpflichtigen Person bestimmt.
-1
-
-75)
-76)
-
-Titel I. in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-§ 85 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2008, publiziert am 27. 3. 2008, Rektifikat publiziert am 2. 4. 2008).
-
-22
-
-Steuerverordnung
-
-640.110
-
+2
 Als angemessene Frist für den Erwerb einer gleichgenutzten Ersatzliegenschaft gilt ein Zeitraum von
 zwei Jahren seit der Veräusserung des dauernd selbstgenutzten Grundstücks. Diese Frist kann erstreckt
 werden, wenn die Verzögerung durch Umstände bedingt ist, die nicht im Einflussbereich der steuerpflichtigen Person liegen. Zulässig ist auch ein Erwerb des Ersatzgrundstücks innerhalb von zwei
 Jahren vor der Veräusserung des dauernd selbstgenutzten Grundstücks. Wird die Selbstnutzung des
 Ersatzgrundstücks innert sechs Jahren seit Erwerb aufgegeben, so wird die Grundstückgewinnsteuer
-nachträglich im Verfahren nach § 177 StG erhoben. 77)
+nachträglich im Verfahren nach § 177 StG erhoben. 132)
 3
-… 78)
+… 133)
 4
 Als Ersatzbeschaffung gilt auch die Ersatzbeschaffung der selbstgenutzten Wohnung im eigenen
 Mehrfamilienhaus. Der Steueraufschub ist anteilmässig zu bewilligen.
 5
 Die Ersatzbeschaffung ist durch den Veräusserer oder die Veräusserin selbst vorzunehmen. Gleichgestellt ist der Erwerb von Gesamteigentum oder Miteigentum am Ersatzgrundstück durch den mit der
-veräussernden Person in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten. 79)
-2
+veräussernden Person in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten. 134)
+1
 
 4.III.2. Ersatzbeschaffung von Grundstücken des Geschäftsbetriebs
 § 88
@@ -1506,6 +1711,20 @@ des Rechtsvorgängers oder der Rechtsvorgängerin zu übernehmen.
 1
 2
 
+132)
+133)
+134)
+
+Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
+§ 87 Abs. 3 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+§ 87 Abs. 5 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
+
+25
+
+Steuerverordnung
+
+640.110
+
 4.IV. Steuerbarer Gewinn
 4.IV.1. Einstandswert
 § 90
@@ -1516,20 +1735,6 @@ eingesetzt werden.
 Die Altersentwertung gemäss § 106 Abs. 4 StG beträgt pro Jahr Gebäudealter 0,5 Prozent des Gebäu deversicherungswerts, maximal jedoch 50 Prozent. Liegenschaften, die ausschliesslich oder teilweise
 einem Fabrikations- oder Gewerbebetrieb dienen, werden gesondert behandelt.
 1
-
-77)
-78)
-79)
-
-Fassung vom 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
-§ 87 Abs. 3 aufgehoben durch RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 87 Abs. 5 beigefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
-
-23
-
-Steuerverordnung
-
-640.110
 
 4.IV.2. Anrechenbare Aufwendungen
 § 91
@@ -1568,20 +1773,20 @@ Berechnung der Besitzesdauer bedeutungslos.
 Die Überführung von Geschäftsvermögen in Privatvermögen unterbricht die Besitzesdauer nicht.
 1
 
-4.V. Verlustverrechnung
-§ 95
-Grundstückverluste werden, wenn im selben Kalenderjahr mehrere Grundstückgewinne erzielt worden sind, zunächst mit den in diesem Jahr zuerst entstandenen Gewinnen verrechnet.
-1
-
-24
+26
 
 Steuerverordnung
 
 640.110
 
-4a. Teil: Die Grundstücksteuer 80)
-4a.I. Bestimmung des Ertragswerts für Wohngenossenschaften 81)
-§ 95a 82)
+4.V. Verlustverrechnung
+§ 95
+Grundstückverluste werden, wenn im selben Kalenderjahr mehrere Grundstückgewinne erzielt worden sind, zunächst mit den in diesem Jahr zuerst entstandenen Gewinnen verrechnet.
+1
+
+4a. Teil: Die Grundstücksteuer 135)
+4a.I. Bestimmung des Ertragswerts für Wohngenossenschaften 136)
+§ 95a 137)
 Für Wohngenossenschaften, deren Mieterinnen und Mieter mehrheitlich Genossenschaftsmitglieder
 sind und deren Genossenschaftskapital zur Hauptsache von ihnen eingebracht und maximal bis zu einem um 1 Prozentpunkt unter dem Zinssatz der Basler Kantonalbank für variable erste Hypotheken
 liegenden Satz verzinst wird, reduziert sich der Bruttoertrag gemäss § 50 Abs. 3 um einen bis höchstens 0,75% des Gebäudeversicherungswerts zulässigen Betrag, sofern dieser Betrag zur Äufnung eines
@@ -1616,25 +1821,25 @@ c)
 Bestehen eines vorrangigen öffentlichen Interesses an der Auskunfterteilung.
 1
 
-Gesuche um Auskunfterteilung oder Amtshilfe sind schriftlich an die Steuerverwaltung zu richten
-und haben Angaben über Zweck und Umfang der Auskunft und ihre rechtliche Grundlage zu enthalten.
-3
-Die Steuerverwaltung entscheidet, ob und in welcher Weise (schriftliche Auskunft, Akteneinsichtgabe, Aktenherausgabe) dem Gesuch um Auskunfterteilung stattgegeben wird.
-2
-
-80)
-81)
-82)
+135)
+136)
+137)
 
 Titel 4a eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 Titel 4a.I. eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 95a eingefügt durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 
-25
+27
 
 Steuerverordnung
 
 640.110
+
+Gesuche um Auskunfterteilung oder Amtshilfe sind schriftlich an die Steuerverwaltung zu richten
+und haben Angaben über Zweck und Umfang der Auskunft und ihre rechtliche Grundlage zu enthalten.
+3
+Die Steuerverwaltung entscheidet, ob und in welcher Weise (schriftliche Auskunft, Akteneinsichtgabe, Aktenherausgabe) dem Gesuch um Auskunfterteilung stattgegeben wird.
+2
 
 5.II. Verfahrensgrundsätze
 5.II.1. Aktenführung und Akteneinsicht
@@ -1677,30 +1882,25 @@ Steuerpflichtigen natürlichen Personen wird erstmals bis Ende Februar des Kalen
 sie das 19. Altersjahr zurücklegen, ein Steuererklärungsformular für die vergangene Steuerperiode zugestellt. § 10 Abs. 3 StG bleibt vorbehalten.
 1
 
-§ 103
-
-c) Heirat, Scheidung, Trennung, Tod eines Ehegatten
-
-Zur Vornahme einer ersten gemeinsamen Veranlagung für die Steuerperiode, in der die Heirat erfolgte, wird den Ehegatten im folgenden Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt. 83)
-1
-
-83)
-
-§ 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
-
-26
+28
 
 Steuerverordnung
 
+§ 103
+
 640.110
 
+c) Heirat, Scheidung, Trennung, Tod eines Ehegatten
+
+Zur Vornahme einer ersten gemeinsamen Veranlagung für die Steuerperiode, in der die Heirat erfolgte, wird den Ehegatten im folgenden Kalenderjahr ein gemeinsames Steuererklärungsformular zugestellt. 138)
+2
 Zur Vornahme der getrennten Veranlagungen für die Steuerperiode, in der eine Scheidung oder eine
 Trennung erfolgte, werden den Ehegatten im folgenden Kalenderjahr getrennte Steuererklärungen zugestellt.
 3
 Bei Tod eines Ehegatten wird dem überlebenden Ehegatten für sich und zuhanden der Erben und Er binnen ein Steuererklärungsformular für die laufende Steuerperiode zugestellt, wie wenn beide Ehegatten im Zeitpunkt des Todes des verstorbenen Ehegatten aus der Steuerpflicht ausgeschieden wären.
 Dem überlebenden Ehegatten wird zudem, in der Regel bis Ende Februar des folgenden Kalenderjah res, ein Steuererklärungsformular zugestellt, wie wenn er im Zeitpunkt des Todes des verstorbenen
 Ehegatten neu in die Steuerpflicht eingetreten wäre.
-2
+1
 
 § 104
 
@@ -1724,13 +1924,13 @@ diese Person die Übernahme der Steuerzahlung erklärt.
 § 106
 Natürliche Personen haben die Steuererklärung grundsätzlich bis 31. März, juristische Personen bis
 30. Juni des der Steuerperiode folgenden Kalenderjahrs abzugeben. Die Frist für die Abgabe der Steuererklärung kann verlängert werden. Eine Verlängerung der Frist über das Abgabejahr hinaus wird nur
-bei Vorliegen triftiger Gründe und bei Leistung einer angemessenen Akontozahlung bewilligt. 84)
+bei Vorliegen triftiger Gründe und bei Leistung einer angemessenen Akontozahlung bewilligt. 139)
 2
 Die Steuererklärung ist auch dann abzugeben, wenn das Einkommen und das Vermögen die steuerfreie Grenze nicht übersteigen.
 1
 
 5.III.2.b) Gebühren bei nicht rechtzeitiger Abgabe der Steuererklärung
-§ 107 85)
+§ 107 140)
 
 I. Mahn- und Einschätzungsgebühren
 
@@ -1744,35 +1944,34 @@ bis 500 Franken zu bezahlen.
 1
 2
 
-§ 108
+138)
+139)
+140)
 
-II. Gebühren für Fristerstreckungen
-
-Für Gesuche um Erstreckung der Frist für die Abgabe der Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben. 86)
-1
-
-84)
-85)
-86)
-
+§ 103 Abs. 1 in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
 § 106 Abs. 1 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
 § 107 Abs. 1 in der Fassung des RRB vom 12. 10. 2004 (wirksam seit 1. 1. 2005); Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam
 seit 1. 1. 2006).
-§ 108 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 
-27
+29
 
 Steuerverordnung
-2
+
+§ 108
 
 640.110
 
+II. Gebühren für Fristerstreckungen
+
+Für Gesuche um Erstreckung der Frist für die Abgabe der Steuererklärung wird eine Fristerstreckungsgebühr von 40 Franken erhoben. 141)
+2
 Das erste Gesuch um Erstreckung der Frist für die Abgabe der Steuererklärung ist gebührenfrei,
 a)
 bei den auf den allgemeinen Fälligkeitstermin fällig werdenden periodischen Steuern soweit die Fristerstreckung nicht länger als bis zum 30. September des Fälligkeitsjahres beantragt wird;
 b)
 bei den auf einen besonderen Fälligkeitstermin fällig werdenden periodischen Steuern sowie bei der Grundstückgewinnsteuer soweit die Fristerstreckung nicht länger als bis 60
 Tage nach dem mit der Steuererklärung eingeräumten Abgabetermin beantragt wird.
+1
 
 5.III.2.c) Abgabe der Steuererklärung bei Wegzug oder Sitzverlegung ins Ausland
 § 109
@@ -1789,8 +1988,8 @@ Steuerschulden zu bezahlen, bevor sie beim Handelsregisteramt Löschung beantrag
 1
 2
 
-… 87)
-Für die Ausstellung von Steuerausweisen wird eine Gebühr von 40 Franken erhoben. 88)
+… 142)
+Für die Ausstellung von Steuerausweisen wird eine Gebühr von 40 Franken erhoben. 143)
 
 5.III.3. Veranlagungsperiode
 § 111
@@ -1798,31 +1997,41 @@ Die Veranlagung ist von der Steuerverwaltung grundsätzlich innert eines Jahres 
 1
 
 5.IV. Quellensteuerverfahren
-5.IV.1. Abrechnung und Ablieferung
+5.IV.1. Abrechnung, Ablieferung und Rückerstattung 144)
 § 112
 Der Schuldner oder die Schuldnerin der steuerbaren Leistung hat mit der Steuerverwaltung nach deren Weisungen über die abzuliefernde Quellensteuer abzurechnen.
 2
 Die Abrechnung der Quellensteuer und ihre Ablieferung haben grundsätzlich innert 30 Tagen seit
 Fälligkeit zu erfolgen. Bei regelmässig wiederkehrenden Leistungen können Schuldnerinnen oder
 Schuldner vierteljährlich abrechnen. Bei Abrechnung mittels elektronischem Lohnmeldeverfahren hat
-die Abrechnung monatlich zu erfolgen. 89)
+die Abrechnung monatlich zu erfolgen. 145)
 3
 Bei angemessener Vorauszahlung kann die Abrechnungsperiode bis zu einem Jahr erstreckt werden.
 1
 
-87)
-88)
-89)
+141)
+142)
+143)
+144)
+145)
 
+§ 108 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
 Aufgehoben am 15. Oktober 2019, in Kraft seit 1. Januar 2020 (KB 19.10.2019)
 § 110 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 § 112 Abs. 2 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 
-28
+30
 
 Steuerverordnung
 
 640.110
+
+§ 112a 146)
+Hat die Schuldnerin bzw. der Schuldner der steuerbaren Leistung einen zu hohen Quellensteuerabzug
+vorgenommen und hierüber bereits mit der zuständigen Steuerbehörde abgerechnet, so kann diese den
+Differenzbetrag direkt der steuerpflichtigen Person zurückerstatten.
+1
 
 5.IV.2. Bezugsminima
 § 113
@@ -1842,139 +2051,202 @@ d)
 5.IV.3. Bezugsprovision
 § 114
 Die Schuldnerin oder der Schuldner der steuerbaren Leistung erhält für ihre bzw. seine Mitwirkung
-eine Bezugsprovision in Höhe von 2 Prozent des gesamten Quellensteuerbetrages. 90)
+eine Bezugsprovision in Höhe von 2 Prozent des gesamten Quellensteuerbetrages. 147)
 2
-Verletzt der Schuldner oder die Schuldnerin der steuerbaren Leistung seine bzw. ihre Verfahrenspflichten, kann die Steuerverwaltung die Bezugsprovision herabsetzen oder ausschliessen. Sie entfällt,
-wenn die Steuerverwaltung mangels einer Abrechnung eine Schätzung der Quellensteuer vornehmen
-muss.
+Die Steuerverwaltung kann die Bezugsprovision kürzen oder streichen, wenn die Schuldnerin bzw.
+der Schuldner der steuerbaren Leistung die Verfahrenspflichten verletzt. 148)
 1
 
-5.IV.4. Meldepflicht 91)
-§ 114a 92)
-Arbeitgeberinnen und Arbeitgeber haben die Beschäftigung von Personen, die nach den §§ 90, 95
-oder 96 des Steuergesetzes quellensteuerpflichtig sind, der Steuerverwaltung innert acht Tagen ab
-Stellenantritt auf dem hierfür vorgesehenen Formular zu melden. Bei Abrechnung der Quellensteuer
-mittels elektronischem Lohnmeldeverfahren kann die Meldung mit der ersten monatlichen Abrechnung erfolgen.
+5.IV.4. Meldepflicht 149)
+§ 114a 150)
+Die Arbeitgeberinnen und Arbeitgeber müssen die Beschäftigung von Personen, die nach § 90 oder
+§ 95 des Gesetzes quellensteuerpflichtig sind, der Steuerverwaltung innert acht Tagen ab Stellenantritt
+auf dem dafür vorgesehenen Formular melden. 151)
+2
+Übermittelt die Arbeitgeberin bzw. der Arbeitgeber die Quellensteuerabrechnung elektronisch, so
+kann sie bzw. er Neuanstellungen mittels monatlicher Abrechnung melden. 152)
+3
+Die Arbeitnehmerinnen und Arbeitnehmer müssen der Arbeitgeberin bzw. dem Arbeitgeber Änderungen von Sachverhalten melden, die für die Erhebung der Quellensteuer massgebend sind. Die
+Arbeitgeberin bzw. der Arbeitgeber meldet die Änderungen innerhalb der Fristen nach den Abs. 1
+und 2 der Steuerverwaltung. 153)
 1
 
-5.IV.5. Sicherstellung 93)
-§ 115 94)
+146)
+147)
+148)
+149)
+150)
+151)
+152)
+153)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+4. Titel eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel 4.–8. zu Titel 5.–9.
+§ 114a (eingefügt durch RRB vom 11. 11. 2013) in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+
+31
+
+Steuerverordnung
+
+640.110
+
+5.IV.5. Sicherstellung 154)
+§ 115 155)
 Das Justiz- und Sicherheitsdepartement kann auf Antrag der Steuerverwaltung bei der Erteilung von
 Bewilligungen für Darbietungen von Künstlern, Künstlerinnen, Sportlern, Sportlerinnen, Referenten
 und Referentinnen vom Veranstalter oder von der Veranstalterin Sicherstellung der Quellensteuer verlangen.
 1
 
-90)
-91)
-92)
-93)
-94)
-
-§ 114 Abs. 1 in der Fassung des RRB vom 11. 11. 2014 (wirksam seit 16. 11. 2014). Ziff. II dieses RRB enhält folgende Übergangsbestimmung:
-Die Änderung von § 114 Abs. 1 wird erstmals für die Steuerperiode 2015 anwendbar.
-4. Titel eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurden die Titel 4.–8. zu Titel 5.–9.
-§ 114a (eingefügt durch RRB vom 11. 11. 2013) in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
-5. Titel: Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-
-29
-
-Steuerverordnung
-
-640.110
-
-5.IV.6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden Bettingen und Riehen 95)
-§ 116 96)
+5.IV.6. Erhebung der Quellensteuer im Verhältnis zu den Gemeinden Bettingen und Riehen 156)
+§ 116 157)
 Gemäss § 228 Abs. 3 StG wird die Quellensteuer allein vom Kanton erhoben. Der Schuldner oder die
 Schuldnerin der steuerbaren Leistung hat alle Steuerabzüge an den Kanton nach dessen Tarifen und
 Weisungen vorzunehmen, auch wenn er bzw. sie oder die steuerpflichtige Person das Steuerdomizil in
 einer der Gemeinden Bettingen oder Riehen hat.
 2
-Die Berücksichtigung der nicht in den Quellensteuertarifen enthaltenen Steuersätze und Abzüge der
-Gemeinde Bettingen oder Riehen kann von der steuerpflichtigen Person bis Ende März des auf die
-Fälligkeit der Leistung folgenden Kalenderjahres schriftlich bei der Steuerverwaltung verlangt wer den. Das Verfahren richtet sich nach den §§ 191 und 192 StG und erfolgt unter Mitwirkung der
-Gemeinde.
+… 158)
 3
 Die den Gemeinden Bettingen und Riehen nach Massgabe von § 228 Abs. 3 StG sowie von vorgenanntem Abs. 2 zustehenden Anteile an der Quellensteuer werden ihnen von der Steuerverwaltung periodisch überwiesen. Die Überweisungen erfolgen zinslos.
 1
 
-5.IV.7. Erhebung der Quellensteuer im interkantonalen Verhältnis 97)
-§ 117
+5.IV.7. Erhebung der Quellensteuer im interkantonalen Verhältnis 159)
+§ 117 160)
 
 a) Ausserkantonale Steuerpflichtige
 
-Unter Vorbehalt von nachgenanntem Abs. 3 hat der Schuldner oder die Schuldnerin der steuerbaren
-Leistung mit Wohnsitz, Sitz oder Betriebsstätte im Kanton alle Steuerabzüge nach den Tarifen und
-Weisungen des Kantons vorzunehmen und der Steuerverwaltung abzuliefern, auch wenn die steuerpflichtige Person in einem anderen Kanton der Besteuerung unterliegt.
-2
-Die Steuerverwaltung überweist, wenn die der Quellensteuer unterliegende Person nicht im Kanton
-steuerpflichtig ist, sondern Wohnsitz oder Aufenthalt in einem anderen Kanton hat, die bei ihr eingegangenen Steuerbeträge an die Steuerbehörde des für die Besteuerung zuständigen Kantons.
-3
-Im Einvernehmen mit den beteiligten Kantonen kann der Schuldner oder die Schuldnerin der steuerbaren Leistung die Steuer nach dem Tarif des für die Besteuerung zuständigen Kantons erheben und
-sie direkt diesem Kanton abliefern.
-1
-
-§ 118
+§ 118 161)
 
 b) Ausserkantonale Steuerschuldner oder Steuerschuldnerinnen
 
-Steuerpflichtige mit einem ausserkantonalen Schuldner oder mit einer ausserkantonalen Schuldnerin
-der steuerbaren Leistung unterliegen der Quellensteuer nach dem Steuergesetz des Kantons.
-2
-Die von einem ausserkantonalen Schuldner oder von einer ausserkantonalen Schuldnerin abgezogene
-und überwiesene Steuer wird an die nach diesem Gesetz geschuldete Steuer angerechnet.
-3
-Der steuerpflichtigen Person werden zuviel bezogene Steuern zinslos zurückerstattet; zuwenig bezo gene Steuern werden von ihr zinslos nachgefordert.
-4
-Rückerstattung und Nachbezug erfolgen durch die kantonale Steuerverwaltung direkt bei der steuerpflichtigen Person.
-1
-
-§ 119
+§ 119 162)
 
 c) Wechsel des steuerrechtlichen Wohnsitzes innerhalb der Schweiz
 
-Verlegt die an der Quelle besteuerte Person ihren steuerrechtlichen Wohnsitz oder Aufenthalt inner halb der Schweiz, so ist sie im Kanton für die Dauer ihrer Zugehörigkeit steuerpflichtig.
+5.IV.8. Erhebung der Quellensteuer im internationalen Verhältnis 163)
+§ 120
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger von Renten aus Vorsorge 164)
+
+Soweit keine abweichende staatsvertragliche Regelung besteht, unterliegen die Renten von im Ausland wohnhaften Empfängerinnen und Empfängern nach § 100 des Gesetzes der Quellensteuer. 165)
+2
+Wird die Quellensteuer nicht erhoben, weil die Besteuerung dem andern Vertragsstaat zusteht, so hat
+sich die Schuldnerin bzw. der Schuldner der steuerbaren Leistung den ausländischen Wohnsitz der
+Empfängerin oder des Empfängers schriftlich bestätigen zu lassen und diesen periodisch zu überprü fen. 166)
+3
+… 167)
 1
 
-95)
-96)
-97)
+154)
+155)
+156)
+157)
+158)
+159)
+160)
+161)
+162)
+163)
+164)
+165)
+166)
+167)
 
+5. Titel: Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
+§ 115 geändert durch § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 6. Titel in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
 Durch Einfügen von § 114a samt Titel 4. durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
 § 116 in der Fassung von § 3 Ziff. 66 der ZuständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 7. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+8. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Aufgehoben am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
 
-30
+32
+
+Steuerverordnung
+
+§ 120a 168)
+
+640.110
+
+Im Ausland wohnhafte Empfängerinnen und Empfänger von Kapitalleistungen aus
+Vorsorge
+
+Kapitalleistungen an im Ausland wohnhafte Empfängerinnen und Empfänger nach § 100 des Geset zes unterliegen ungeachtet staatsvertraglicher Regelungen immer der Quellensteuer. Der Tarif richtet
+sich nach § 39 des Gesetzes.
+2
+Die erhobene Quellensteuer wird zinslos zurückerstattet, wenn die Empfängerin oder der Empfänger
+der Kapitalleistung:
+a)
+innerhalb von drei Jahren seit Auszahlung einen entsprechenden Antrag bei der Steuerverwaltung stellt und
+b)
+dem Antrag eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten
+Wohnsitzstaates beiliegt, wonach:
+1.
+diese von der Kapitalleistung Kenntnis genommen hat, und
+2.
+die Empfängerin oder der Empfänger der Kapitalleistung eine im Sinne des Doppelbesteuerungsabkommens mit der Schweiz dort ansässige Person ist.
+1
+
+§ 120b 169)
+
+Hypothekargläubigerinnen und Hypothekargläubiger
+
+Als steuerbare Einkünfte von im Ausland ansässigen Hypothekargläubigerinnen und Hypothekargläubigern gelten die Bruttoeinkünfte aus Forderungen nach § 99 des Gesetzes. Dazu gehören auch
+Zinsen, die nicht der quellensteuerpflichtigen Person selber, sondern einer Drittperson zufliessen.
+1
+
+5.IV.9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland 170)
+§ 121
+
+Ordentliche Veranlagung bei Vergütungen aus dem Ausland 171)
+
+Erhält eine steuerpflichtige Person die Vergütungen von einer nicht in der Schweiz ansässigen
+Schuldnerin bzw. einem nicht in der Schweiz ansässigen Schuldner der steuerbaren Leistung, so wird
+sie im ordentlichen Verfahren veranlagt. 172)
+2
+Sie wird jedoch im Kanton an der Quelle besteuert, wenn: 173)
+a)
+die Vergütung der Leistung von einer im Kanton gelegenen Betriebsstätte oder festen
+Einrichtung der Arbeitgeberin bzw. des Arbeitgebers getragen wird;
+b)
+eine Arbeitnehmendenentsendung unter verbundenen Gesellschaften vorliegt und die Gesellschaft mit Sitz im Kanton als faktische Arbeitgeberin bzw. faktischer Arbeitgeber zu
+qualifizieren ist; oder
+c)
+eine ausländische Personalverleiherin bzw. ein ausländischer Personalverleiher im Widerspruch zu Art. 12 Abs. 2 des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz, AVG) vom 6. Oktober 1989 Personal an einen
+Einsatzbetrieb im Kanton verleiht und die Vergütung der Leistung von diesem Einsatzbetrieb getragen wird.
+1
+
+168)
+169)
+170)
+171)
+172)
+173)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+9. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Fassung vom 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+
+33
 
 Steuerverordnung
 
 640.110
-
-5.IV.8. Erhebung der Quellensteuer im internationalen Verhältnis 98)
-§ 120
-Der Schuldner oder die Schuldnerin der steuerbaren Leistung ist zur ungekürzten Auszahlung oder
-Gutschrift der steuerbaren Leistung ermächtigt, wenn ein Abkommen des Bundes zur Vermeidung der
-Doppelbesteuerung die steuerpflichtige Person von einer Besteuerung im Kanton befreit. Abs. 2 und 3
-bleiben vorbehalten.
-2
-Renten aus Einrichtungen der beruflichen Vorsorge und aus anerkannten Formen der gebundenen
-Selbstvorsorge unterliegen der Quellensteuer, soweit kein Abkommen des Bundes zur Vermeidung der
-Doppelbesteuerung das Recht zur Besteuerung dem Wohnsitzstaat zuweist. Kommt die Besteuerungsbefugnis dem ausländischen Wohnsitzstaat zu, kann der Steuerabzug unterbleiben, wenn sich der
-Schuldner oder die Schuldnerin der steuerbaren Leistung den ausländischen Wohnsitz des Empfängers
-oder der Empfängerin der Rente schriftlich bestätigen lässt und diesen periodisch überprüft.
-3
-Kapitalleistungen aus Einrichtungen der beruflichen Vorsorge oder aus anerkannten Formen der gebundenen Selbstvorsorge unterliegen ungeachtet eines allfälligen Abkommens des Bundes zur Vermeidung der Doppelbesteuerung immer der Quellensteuer. Die erhobene Quellensteuer wird jedoch
-zinslos zurückerstattet, wenn der Empfänger oder die Empfängerin der Kapitalleistung innerhalb von
-drei Jahren seit deren Fälligkeit schriftlich einen entsprechenden Antrag stellt und dem Antrag eine
-Bestätigung der zuständigen Steuerbehörde des steuerberechtigten Vertragsstaates beilegt, wonach
-diese von der Kapitalleistung Kenntnis hat.
-1
-
-5.IV.9. Ordentliche Veranlagung bei Vergütungen aus dem Ausland 99)
-§ 121
-Erhält die steuerpflichtige Person die Vergütungen von einem Leistungsschuldner oder einer Leis tungsschuldnerin im Ausland oder werden diese nicht von einer Betriebsstätte oder einer festen Ein richtung in der Schweiz getragen, so wird sie im ordentlichen Verfahren veranlagt.
-1
 
 5.V. Weitere Verfahren
 5.V.1. Verfahren bei Steuerbefreiungen
@@ -1992,29 +2264,16 @@ gelten sinngemäss.
 4
 Die Steuerbefreiung kann für jede Steuerperiode neu überprüft werden. Sie dauert stillschweigend
 fort, wenn sie von der Steuerverwaltung nicht innerhalb eines Jahres seit Abgabe des vollständig ausgefüllten Fragebogens mittels schriftlicher Verfügung aufgehoben wird.
-1
-
-98)
-99)
-
-8. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-9. Titel: Durch Einfügen von § 114a samt 4. Titel durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurden die Titel 4.–8. zu Titel 5.–9.
-
-31
-
-Steuerverordnung
-
-640.110
-
+5
 Die Steuerbefreiung wird aufgehoben, wenn die Voraussetzungen dafür nicht mehr erfüllt sind. Die
 Aufhebung gilt für die Steuerperioden, für die der Fragebogen nicht oder vor nicht länger als einem
 Jahr abgegeben worden ist. Die Aufhebung gilt rückwirkend für frühere Steuerperioden, wenn die
 Verhältnisse, die zur Steuerbefreiung berechtigten, dahingefallen sind und dies der Steuerverwaltung
 verschwiegen worden ist. Die Durchführung eines Nachsteuer- oder Strafverfahrens bleibt vorbehalten.
-5
+1
 
 5.V.2. Verfahren bei Holding- und Domizilgesellschaften
-§ 123 100)
+§ 123 174)
 5.V.3. Änderung von Verfügungen und Entscheiden
 § 124
 
@@ -2043,6 +2302,16 @@ d)
 die erforderlichen Beweismittel oder deren Bezeichnung.
 1
 
+174)
+
+Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
+
+34
+
+Steuerverordnung
+
+640.110
+
 5.V.4. Inventarverfahren
 § 126
 Für die Inventaraufnahme und das Inventarverfahren findet, soweit das kantonale Recht keine abweichenden Vorschriften enthält, die Verordnung über die Errichtung des Nachlassinventars für die direkte Bundessteuer sinngemässe Anwendung.
@@ -2058,21 +2327,10 @@ hatte, auf das im Kanton steuerbare Vermögen.
 a) Wahl der Mitglieder und Angestellten
 
 Der Präsident oder die Präsidentin und der Stellvertreter oder die Stellvertreterin werden vom Regie rungsrat jeweils für eine Amtszeit von vier Jahren gewählt.
-1
-
-100)
-
-Aufgehoben am 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-
-32
-
-Steuerverordnung
-
-640.110
-
+2
 Die Steuerrekurskommission bestimmt die Kommissionssekretäre oder Kommisionssekretärinnen.
 Die Anstellung erfolgt nach den Vorschriften für das Staatspersonal.
-2
+1
 
 § 128
 
@@ -2104,7 +2362,7 @@ die jährliche Berichterstattung an den Regierungsrat über die Amtstätigkeit d
 
 Über die Abschreibung des Verfahrens, Nichteintreten, Stundungsoder Steuererlassgesuche und offensichtlich abzuweisende oder gutzuheissende Rekurse entscheidet die Präsidentin oder der Präsident,
 die Vizepräsidentin oder der Vizepräsident oder ein anderes Mitglied der Steuerrekurskommission als
-Einzelrichterin bzw. Einzelrichter. 101)
+Einzelrichterin bzw. Einzelrichter. 175)
 2
 
 § 130
@@ -2119,12 +2377,24 @@ b)
 die Organisation der Sitzungen der Steuerrekurskommission,
 c)
 die Wahrnehmung der ihnen vom Präsidenten oder von der Präsidentin delegierten Aufgaben, insbesondere die Prozessleitung bis zur Einberufung der Kommissionssitzung;
+
+175)
+
+§ 129 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+
+35
+
+Steuerverordnung
+
 d)
+e)
+f)
+
+640.110
+
 die Redaktion von Verfügungen, Entscheiden, Vernehmlassungen und Mitteilungen an
 Parteien und Behörden,
-e)
 die Protokollführung an den Kommissionssitzungen,
-f)
 die Überwachung des Rechnungswesens.
 
 Die Kommissionssekretäre und Kommissionssekretärinnen haben in den Verhandlungen beratende
@@ -2137,39 +2407,25 @@ Stimme.
 a) Prozessleitung
 
 Die Prozessleitung obliegt der Präsidentin oder dem Präsidenten der Steuerrekurskommission. Sie
-kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. 102)
+kann an ein anderes Kommissionsmitglied oder eine Kommissionssekretärin bzw. einen Kommissionssekretär übertragen werden. 176)
 2
 Die Prozessleitung umfasst namentlich:
 a)
 die Prüfung der eingegangenen Rekurse und die Anordnung der Massnahmen zur Verbesserung von Mängeln,
-1
-
-101)
-102)
-
-§ 129 Abs. 2 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 131 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-
-33
-
-Steuerverordnung
-
 b)
-c)
-d)
-e)
-f)
-g)
-
-640.110
-
 die Verfügung eines Kostenvorschusses und der Entscheid über Gesuche um unentgeltliche Verbeiständung,
+c)
 die Durchführung des Schriftenwechsels,
+d)
 die Anordnung von Beweismassnahmen,
+e)
 die Anordnung einer mündlichen Verhandlung,
+f)
 die Anordnung des Zirkularverfahrens,
+g)
 die Einberufung der Kommissionssitzungen sowie die Bezeichnung der Referenten oder
 Referentinnen und Kommissionsmitglieder.
+1
 
 Prozessleitende Verfügungen und Beschlüsse sind nur dann selbständig anfechtbar, wenn sie für eine
 Partei einen nicht wiedergutzumachenden Nachteil bewirken können.
@@ -2199,17 +2455,30 @@ Ist der Schriftenwechsel abgeschlossen, sind die Akten vollständig und sind all
 c) Verhandlung
 
 Die Präsidentin oder der Präsident kann auf Antrag eines Kommissionsmitglieds, einer Partei oder
-von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. 103)
+von sich aus eine mündliche Parteiverhandlung anordnen. An der Verhandlung erhält jede Partei Gelegenheit, ihren Standpunkt zu erörtern und ihre Vorbringen zu ergänzen. 177)
 2
 Die Steuerrekurskommission nimmt die erforderlichen Untersuchungs- und Beweismassnahmen vor.
 Sie kann die Steuerverwaltung um Mitwirkung bei der Abklärung des Sachverhalts ersuchen.
-3
-Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. 104)
-4
-Die Steuerrekurskommission führt ihre Beratungen unter Ausschluss der Parteien durch.
 1
 
-§ 134 105)
+176)
+177)
+
+§ 131 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+§ 133 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+
+36
+
+Steuerverordnung
+
+640.110
+
+Die Steuerrekurskommission kann Zeuginnen und Zeugen einvernehmen. Die Bestimmungen der Zivilprozessordnung gelten sinngemäss. 178)
+4
+Die Steuerrekurskommission führt ihre Beratungen unter Ausschluss der Parteien durch.
+3
+
+§ 134 179)
 
 d) Eröffnung und Ausfertigung von Entscheiden
 
@@ -2223,21 +2492,7 @@ Besetzung, das Dispositiv und im Falle eines begründeten Entscheids eine Rechts
 enthalten.
 1
 
-103)
-104)
-105)
-
-§ 133 Abs. 1 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 133 Abs. 3 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 134 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-
-34
-
-Steuerverordnung
-
-§ 135 106)
-
-640.110
+§ 135 180)
 
 e) Verfahrenskosten
 
@@ -2266,7 +2521,7 @@ Verfahrens- und Anwaltskosten zu vergüten.
 6.I. Zinsausgleich
 6.I.1. Allgemeines
 § 137
-Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils für ein Kalenderjahr fest. 107)
+Der Regierungsrat legt die Sätze für den Zinsausgleich jeweils für ein Kalenderjahr fest. 181)
 Die Zinssätze gelten für alle Steuerbeträge und Bussen im betreffenden Kalenderjahr.
 3
 Der Zinssatz zu Beginn eines Betreibungsverfahrens gilt bis zu dessen Abschluss.
@@ -2275,8 +2530,24 @@ Zinseszinsen werden keine erhoben.
 1
 2
 
+178)
+179)
+180)
+181)
+
+§ 133 Abs. 3 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+§ 134 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+§ 135 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
+§ 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
+
+37
+
+Steuerverordnung
+
+640.110
+
 6.I.2. Vergütungszins
-§ 138 108)
+§ 138 182)
 Der Vergütungszins wird, vorbehältlich der nachstehenden Bestimmungen, auf Vorauszahlungen
 vom Zahlungseingang bis zum Fälligkeitstermin gewährt.
 2
@@ -2294,21 +2565,6 @@ Belastungszins.
 1
 2
 
-106)
-107)
-108)
-
-§ 135 in der Fassung des RRB vom 22. 3. 2011 (wirksam seit 27. 3. 2011).
-§ 137 Abs. 1: Sätze für den Zinsausgleich: Siehe Anhang Ziff. 2.
-§ 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam
-seit 1. 1. 2005).
-
-35
-
-Steuerverordnung
-
-640.110
-
 6.I.4. Quellensteuern
 § 140
 1
@@ -2324,7 +2580,7 @@ Kantonalbank mit ihren Filialen.
 Zahlstelle für die Bezahlung der Erbschaftssteuer ist die kantonale Gerichtskasse.
 1
 
-6.II.2. Verrechnungssteuer, Steuerrückbehalt USA, Anrechnung ausländischer Quellensteuern 109)
+6.II.2. Verrechnungssteuer, Steuerrückbehalt USA, Anrechnung ausländischer Quellensteuern 183)
 § 142
 Die Verrechnungssteuer und der Steuerrückbehalt USA werden als Vorauszahlung auf den Beginn
 des Jahres der Fälligkeit der Einkommens- und Vermögenssteuer (Fälligkeitsjahr) angerechnet, soweit
@@ -2332,8 +2588,27 @@ die steuerpflichtige Person im Verlaufe dieses Jahres Antrag auf ihre Rückersta
 Abgabe der Steuererklärung.
 2
 Gemäss Verordnung über die Anrechnung ausländischer Quellensteuern (VStA) vom 22. August
-1967 anrechenbare ausländische Quellensteuern werden auf den Zeitpunkt der Fälligkeit der Einkommens- und Vermögenssteuer angerechnet. 110)
+1967 anrechenbare ausländische Quellensteuern werden auf den Zeitpunkt der Fälligkeit der Einkommens- und Vermögenssteuer angerechnet. 184)
 1
+
+182)
+183)
+184)
+
+§ 138: Abs. 2 in der Fassung des RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); Abs. 3 aufgehoben durch RRB vom 12. 10. 2004 (wirksam
+seit 1. 1. 2005).
+Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
+Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
+
+38
+
+Steuerverordnung
+
+640.110
+
+Die Rückerstattung bzw. Umbuchung der Verrechnungssteuer und des zusätzlichen Steuerrückbehaltes USA sowie des Anrechnungsbetrags der ausländischen Quellensteuern erfolgt frühestens nach Eröffnung der Veranlagungsverfügung, in der die entsprechenden steuerbelasteten Einkünfte veranlagt
+worden sind. 185)
+3
 
 6.II.3. Zahlungserleichterungen
 § 143
@@ -2348,69 +2623,73 @@ Gesuche um Zahlungserleichterungen sind grundsätzlich schriftlich und begründe
 6.II.4. Gebühren bei nicht rechtzeitiger Zahlung der Steuer
 § 144
 
-a) Mahn- und Inkassogebühren 111)
+a) Mahn- und Inkassogebühren 186)
 
 Wer ohne rechtzeitiges Fristerstreckungsgesuch die Steuern, Zinsen, Bussen oder Gebühren nicht auf
 den vorgeschriebenen Zahlungstermin entrichtet, wird an den Ablauf der Frist erinnert. Diese Erinnerung ist gebührenfrei.
 2
 Bleibt die Zahlungserinnerung ohne Wirkung oder läuft eine erstreckte Frist unbenutzt ab, so wird
-die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. 112)
-1
-
-109)
-110)
-111)
-112)
-
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-Fassung vom 17. Dezember 2019, in Kraft seit 1. Januar 2020 (KB 21.12.2019)
-§ 144 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-
-36
-
-Steuerverordnung
-
-640.110
-
+die zahlungspflichtige Person gemahnt. Für jede Mahnung wird eine Mahngebühr von 40 Franken erhoben. 187)
+3
 Bleiben die Mahnungen ohne Wirkung und muss gegen die zahlungspflichtige Person die Betreibung
 eingeleitet werden, erhebt die Steuerverwaltung für ihre Inkassomassnahmen eine Umtriebsgebühr
-von 50 Franken. 113)
-3
+von 50 Franken. 188)
+1
 
 § 145
 
 b) Gebühren für Fristerstreckungen
 
 Für Gesuche um Erstreckung der Frist für die Zahlung der Steuer wird eine Fristerstreckungsgebühr
-von 40 Franken erhoben. 114)
+von 40 Franken erhoben. 189)
 2
 Das erste Gesuch um Erstreckung der Frist für die Zahlung der Steuer ist gebührenfrei:
 a)
 bei den auf den allgemeinen Fälligkeitstermin fällig werdenden periodischen Steuern soweit die Fristerstreckung nicht länger als bis zum 31. Dezember des Fälligkeitsjahres beantragt wird;
-b) 115)
+190)
+b)
 bei den auf einen besonderen Fälligkeitstermin fällig werdenden periodischen Steuern,
 bei der Grundstückgewinnsteuer sowie bei der Erbschafts- und Schenkungssteuer soweit
 die Fristerstreckung nicht länger als bis 60 Tage nach Zustellung der Veranlagungsverfügung beantragt wird.
 1
 
+185)
+186)
+187)
+188)
+189)
+190)
+
+Eingefügt am 1. Dezember 2020, in Kraft seit 1. Januar 2021 (KB 05.12.2020)
+§ 144 Titel in der Fassung des RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 144 Abs. 2 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+§ 144 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
+§ 145 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
+§ 145 Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12. 2001).
+
+39
+
+Steuerverordnung
+
+640.110
+
 6.III. Steuererlass
 6.III.1. Erlassgegenstand und Erlassgründe
 § 146
 Ein Steuererlass kann nur für Steuern, Zinsen, Bussen, Gebühren oder Verfahrenskosten beantragt
-werden, die rechtskräftig festgesetzt und grundsätzlich noch nicht bezahlt sind. 116)
+werden, die rechtskräftig festgesetzt und grundsätzlich noch nicht bezahlt sind. 191)
 2
-… 117)
+… 192)
 3
-… 118)
+… 193)
 4
-… 119)
+… 194)
 1
 
 6.III.2. Form und Inhalt von Erlassgesuchen
-§ 147 120)
+§ 147 195)
 6.III.3. Erlassentscheid
-§ 148 121)
+§ 148 196)
 Die Steuerverwaltung berücksichtigt bei ihrem Entscheid die gesamten wirtschaftlichen Verhältnisse
 der steuerpflichtigen Person. Massgebend sind dabei in erster Linie die Situation im Zeitpunkt des
 Entscheides, daneben auch die Entwicklung seit der Veranlagung, auf die sich das Erlassbegehren bezieht, sowie die Aussichten für die Zukunft.
@@ -2420,46 +2699,49 @@ Der Erlassentscheid wird der gesuchstellenden Person schriftlich mitgeteilt. Er 
 Steuererlasse über Beträge von mehr als 20'000 Franken bedürfen der Genehmigung durch das Finanzdepartement.
 1
 
-113)
-114)
-115)
-116)
-117)
-118)
-119)
-120)
-121)
+7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen 197)
+7.I. Finanzausgleich 198)
+7.I.1. Berechnungsgrundlagen
+§ 149 199)
+7.I.2. Fälligkeit und Abrechnung
+§ 150 200)
 
-§ 144 Abs. 3 beigefügt durch RRB vom 5. 12. 2006 (wirksam seit 14. 12. 2006).
-§ 145 Abs. 1 in der Fassung des RRB vom 18. 10. 2005 (wirksam seit 1. 1. 2006).
-§ 145 Abs. 2 lit. b in der Fassung des RRB vom 23. 10. 2001 (wirksam seit 31. 12. 2001).
+191)
+192)
+193)
+194)
+195)
+196)
+197)
+198)
+199)
+200)
+
 § 146 Abs. 1 in der Fassung des RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 146 Abs. 2 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 146 Abs. 3 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 146 Abs. 4 (beigefügt durch RRB vom 22. 3. 2011) aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 147 aufgehoben durch RRB vom 17. 12. 2013 (wirksam seit 1. 1. 2014).
 § 148 in der Fassung des RRB vom 18. 3. 2008 (wirksam seit 1. 1. 2009).
+Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der Zu ständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
+Titel I eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
+§ 149 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
+§ 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
 
-37
+40
 
 Steuerverordnung
 
 640.110
 
-7. Teil: Verhältnis zu den Gemeinden Bettingen und Riehen 122)
-7.I. Finanzausgleich 123)
-7.I.1. Berechnungsgrundlagen
-§ 149 124)
-7.I.2. Fälligkeit und Abrechnung
-§ 150 125)
-7.II. Rekursbehörde 126)
-§ 150a 127)
+7.II. Rekursbehörde 201)
+§ 150a 202)
 Die Rechtsprechung über Rekurse gegen Einspracheentscheide der Gemeinden Bettingen und Riehen
 betreffend die kommunale Einkommens- oder Grundstückgewinnsteuer obliegt der kantonalen Steuerrekurskommission, sofern sie in den kommunalen Steuerordnungen als Rekursinstanz bezeichnet wird.
 1
 
-8. Teil: Erhebung der Handänderungssteuer 128)
-§ 150b 129)
+8. Teil: Erhebung der Handänderungssteuer 203)
+§ 150b 204)
 Der Vollzug des Gesetzes über die Handänderungssteuer obliegt, soweit nicht besondere Behörden
 bezeichnet sind, der Steuerverwaltung.
 2
@@ -2470,33 +2752,25 @@ und das Verfahren finden, soweit das Handänderungssteuergesetz keine abweichend
 enthält, auf die Erhebung der Handänderungssteuer sinngemäss Anwendung.
 1
 
-9. Teil: Schlussbestimmungen 130)
+9. Teil: Schlussbestimmungen 205)
 § 151
 Diese Verordnung ist zu publizieren; sie wird auf den 1. Januar 2001 wirksam. Auf den gleichen
 Zeitpunkt wird die Verordnung zum Gesetz über die direkten Steuern vom 30. Januar 1990 aufgehoben.
 1
 
-122)
-123)
-124)
-125)
-126)
-127)
-128)
-129)
-130)
+201)
+202)
+203)
+204)
+205)
 
-Titel 7. Teil in der Fassung des RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der Zu ständigkeitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110).
-Titel I eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001, publiziert am 7. 7. 2001).
-§ 149 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
-§ 150 aufgehoben durch § 4 der V zum Finanz- und Lastenausgleichsgesetz vom 4. 12. 2007 (wirksam seit 1. 1. 2008; SG 170.610).
 Titel II eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001).
 § 150a eingefügt durch RRB vom 3. 7. 2001 (wirksam seit 1. 1. 2001; publiziert am 7. 7. 2001) und geändert durch § 3 Ziff. 66 der Zuständig keitsV vom 9. 12. 2008 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009; SG 153.110).
 Titel 8. Teil eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003); dadurch wurde der bisherige Titel 8. Teil zu Titel 9. Teil.
 § 150b eingefügt durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003).
 Titel 9. Teil: Durch Einfügen von Titel 8. Teil durch RRB vom 11. 11. 2003 (wirksam seit 31. 12. 2003) wurde der bisherige Titel 8. Teil zu Ti tel 9. Teil.
 
-38
+41
 
 Steuerverordnung
 
