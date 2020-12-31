@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.30"
 title: "Statut der Spitalverbunde des Kantons St.Gallen"
 lang: "de"
-version: "2017-10-01"
-source: "https://www.lexfind.ch/tolv/185313/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16694"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Statut
 der Spitalverbunde des Kantons St.Gallen
-vom 11. Mai 2006 (Stand 1. Oktober 2017)
+vom 11. Mai 2006 (Stand 1. Januar 2021)
 
 Der Verwaltungsrat der Spitalverbunde des Kantons St.Gallen
 erlässt
@@ -82,10 +82,10 @@ Art. 4*
 
 Art. 4a*
 
-Eigentümerstrategie und Grundvereinbarung
+Eigentümerstrategie*
 
-Das Handeln des Verwaltungsrates richtet sich an der Eigentümerstrategie und
-der Grundvereinbarung mit dem Kanton St.Gallen je Spitalverbund aus.
+Das Handeln des Verwaltungsrates richtet sich an der Eigentümerstrategie des
+Kantons St.Gallen aus.*
 1
 
 Art. 4b*
@@ -118,21 +118,24 @@ b) die Geschäftsleitung je Spitalverbund.
 
 Art. 5a*
 
-Ausschlüsse
+Aufgabenübertragung*
 
-Die Organe können zur Vorbereitung und Ausführung von Geschäften oder zur
-Überwachung und/oder die Entscheidung von Beschlüssen befristete oder ständige Ausschüsse einsetzen oder diese Aufgaben einzelnen Mitgliedern übertragen.
+Die Organe können befristete oder ständige Ausschüsse einsetzen oder Aufgaben
+einzelnen Mitgliedern übertragen für:*
+a)* die Vorbereitung von Geschäften sowie die Ausführung und Überwachung
+von Beschlüssen;
 1
-
-Der Verwaltungsrat setzt insbesondere folgende ständige Ausschüsse ein:
-a) Finanzausschuss;
-2
 
 2
 
 320.30
+b)* die Beschlussfassung zu Geschäften, soweit die Zuständigkeit nicht durch Gesetz oder diesen Erlass den Organen selber vorbehalten ist.
+Der Verwaltungsrat kann insbesondere folgende ständige Ausschüsse einsetzen:*
+a) Finanzausschuss;
 b) Personalausschuss;
-c) Immobilienausschuss.
+c)* …
+2
+
 Sie sorgen für eine angemessene Berichterstattung der Ausschüsse zu Handen des
 jeweiligen Organs.
 3
@@ -142,7 +145,8 @@ Art. 6*
 Unterstützende und beratende Gremien
 
 Der Verwaltungsrat wird unterstützt:
-a)* bei Bedarf durch den pflegerischen und den medizinischen Beirat sowie weitere Beiräte als unterstützende Gremien mit Beratungsfunktionen;
+a)* bei Bedarf durch einen pflegerischen und einen medizinischen Beirat sowie
+weitere Beiräte als unterstützende Gremien mit Beratungsfunktionen;
 b) durch die Geschäftsstelle des Verwaltungsrates.
 1
 
@@ -181,8 +185,6 @@ Insbesondere obliegen ihm:
 a) die Oberleitung der Spitalverbunde und die Erteilung der nötigen Weisungen;5
 abis)* die Genehmigung des Statuts der Spitalanlagengesellschaften;
 ater)* die Verabschiedung der Gruppenstrategie;
-b) die Verabschiedung und Koordination der strategischen Ausrichtung und der
-Ziele der Spitalverbunde;
 2
 
 4
@@ -194,6 +196,8 @@ Art. 8 Abs. 2 des G über die Spitalverbunde, sGS 320.2.
 3
 
 320.30
+b) die Verabschiedung und Koordination der strategischen Ausrichtung und der
+Ziele der Spitalverbunde;
 c)* Sicherstellung der Umsetzung des erteilten Leistungsauftrags, der Entscheid
 über das Leistungsangebot der Spitalstandorte. Allfällige Einschränkungen
 nach Art. 4 Abs. 2 des Gesetzes über die Spitalverbunde6 bleiben vorbehalten;
@@ -370,68 +374,27 @@ Spitalverbunde relevanten Themen aus dem Gesundheitsdepartement informiert
 wird.
 2
 
-Art. 15
+Art. 15*
 
-Ausschüsse
-a) Finanzausschuss
-
-Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Finanzausschuss und
-bestimmt dessen Vorsitz.*
-1
-
-Der Finanzausschuss prüft und stellt Antrag an den Verwaltungsrat zu:
-a)* Budget einschliesslich Investitionen;
-b) Rechnungslegung;
-c) Gewinn- und Verlustverteilung.
-2
-
-3
-
-Er macht Vorschläge zur Ausgestaltung des Rechnungswesens.
-
-4
-
-Der Verwaltungsrat kann ihm weitere Aufgaben zuweisen.
+…
 
 Art. 15a*
 
-b) Personalausschuss
-
-Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Personalausschuss
-und bestimmt dessen Vorsitz.*
-1
-
-2
-
-Der Verwaltungsrat weist ihm die Aufgaben zu.
+…
 
 Art. 15b*
 
-c) Immobilienausschuss
-
-Der Verwaltungsrat wählt aus seiner Mitte einen ständigen Immobilienausschuss
-und bestimmt dessen Vorsitz.*
-1
-
-2
-
-Der Verwaltungsrat weist ihm die Aufgaben zu.
+…
 
 Art. 15c*
 
-d) gemeinsame Bestimmungen
+Ausschüsse*
 
 Der Verwaltungsrat regelt im Geschäftsreglement insbesondere:
 a)* die Zahl der Mitglieder und die Zusammensetzung der Ausschüsse;
 b) den Beizug von Personen mit beratender Stimme und von externen Fachpersonen;
+c)* die Aufgaben, Kompetenzen und Verantwortlichkeiten.
 1
-
-7
-
-320.30
-c)
-
-die Aufgaben, Kompetenzen und Verantwortlichkeiten sowie die Entschädigungen.
 
 Art. 16*
 
@@ -450,22 +413,48 @@ a)* der Vertretung des Spitalverbundes Kantonsspital St.Gallen, bestehend aus:
 2.* der Stellvertreterin oder dem Stellvertreter der oder des Vorsitzenden der
 Geschäftsleitung;
 b)* der Vertretung der drei weiteren Spitalverbunde, bestehend aus den Vorsitzenden der Geschäftsleitungen;
-c)* der Leiterin oder dem Leiter der Geschäftsstelle des Verwaltungsrates, mit beratender Stimme.
+c)* der Leiterin oder dem Leiter der Geschäftsstelle des Verwaltungsrates, mit beratender Stimme;
+d)* folgenden ständigen Mitgliedern mit beratender Stimme:
+1. der Finanzchefin oder dem Finanzchef des Spitalverbundes Kantonsspital
+St.Gallen;
 1
+
+7
+
+320.30
+2.
+3.
+4.
+
+der Personalleiterin oder dem Personalleiter des Spitalverbundes Kantonsspital St.Gallen;
+der Leiterin oder dem Leiter der Unternehmensentwicklung des Spitalverbundes Kantonsspital St.Gallen;
+der Leiterin oder dem Leiter der Unternehmenskommunikation des
+Spitalverbundes Kantonsspital St.Gallen.
 
 Der Verwaltungsrat bezeichnet die Vorsitzende oder den Vorsitzenden und die
 Stellvertreterin oder den Stellvertreter.*
 1bis
 
+Der Verwaltungsrat wählt auf Antrag des Koordinationsorgans die Finanzchefin oder den Finanzchef einer weiteren Geschäftsleitung der Spitalverbunde als
+ständiges beratendes Mitglied.*
+1ter
+
 Die Vorsitzende oder der Vorsitzende kann bei Bedarf weitere Personen beiziehen.*
 2
+
+Die Vertretungen der Spitalverbunde nach Abs. 1 Bst. a und b dieser Bestimmung können sich insbesondere bei Geschäften, die das Kerngeschäft betreffen,
+nach Rücksprache mit der oder dem Vorsitzenden durch weitere Personen aus
+den Spitalverbunden begleiten lassen. Die Begleitung erfolgt in der Regel durch
+Personen aus der Medizin oder der Pflege.*
+3
 
 Art. 17a*
 
 Zweck
 
 Das Koordinationsorgan berät Geschäfte und fasst Beschlüsse von Relevanz für
-mehrere Spitalverbunde oder die Gruppe.*
+mehrere Spitalverbunde oder die Gruppe nach Massgabe des Geschäftsreglements
+des Verwaltungsrates.*
 1
 
 Es führt und koordiniert verbundübergreifende Geschäfte für mehrere Spitalverbunde oder die Gruppe, soweit diese nicht durch Gesetz und Statut dem Verwaltungsrat vorbehalten sind. Es kann dem Verwaltungsrat Anträge stellen.*
@@ -507,8 +496,7 @@ von Kooperationen sicher.*
 
 …*
 
-Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt in einem Funktionendiagramm die Detailkompetenzen
-fest.*
+Der Verwaltungsrat weist dem Koordinationsorgan im Geschäftsreglement weitere Aufgaben zu und legt darin und in den Organisationsreglementen der Spitalverbunde die Detailkompetenzen fest.*
 4
 
 Art. 18b*
@@ -550,14 +538,15 @@ Art. 18d*
 
 c) Beschlussfassung
 
-Beschlüsse werden, soweit möglich, im Konsens gefasst. Im Fall einer Abstimmung kommt ein Beschluss zustande, wenn alle Spitalverbunde zustimmen.
-Stimmenthaltung ist unzulässig.
+Beschlüsse werden, soweit möglich, im Konsens gefasst. Im Fall einer Abstimmung kommt ein Beschluss zustande, wenn wenigstens vier Mitglieder nach
+Art. 17 Abs. 1 Bst. a und b dieses Erlasses zustimmen. Stimmenthaltung ist unzulässig.*
 1
 
 9
 
 320.30
-Kommt ein Beschluss infolge Ablehnung durch lediglich einen einzigen Spitalverbund nicht zustande, können die drei zustimmenden Spitalverbunde gemeinsam das Geschäft dem Verwaltungsrat zur Beschlussfassung unterbreiten.
+Kommt ein Beschluss durch Abstimmung zustande, kann das Mitglied, das den
+Beschluss abgelehnt hat, das Geschäft dem Verwaltungsrat bis zu dessen übernächsten ordentlichen Sitzung zur abschliessenden Beschlussfassung unterbreiten.*
 2
 
 Art. 18e*
@@ -567,11 +556,14 @@ d) Teilnahme der Verwaltungsratspräsidentin oder des Verwaltungsratspräsidente
 Die Verwaltungsratspräsidentin oder der Verwaltungsratspräsident nimmt an
 den Sitzungen des Koordinationsorgans teil:
 a) aus eigenem Entschluss;
-b) auf Beschluss des Verwaltungsrates.
+b)* auf Beschluss des Verwaltungsrates;
+c)* auf Einladung der oder des Vorsitzenden;
+d)* auf Ersuchen der oder des Vorsitzenden der Geschäftsleitung eines Spitalverbundes.
 1
 
-Sie oder er kann auf Ersuchen der oder des Vorsitzenden der Geschäftsleitung eines Spitalverbundes teilnehmen.
 2
+
+…*
 
 3
 
@@ -642,7 +634,8 @@ Art. 20a*
 
 Aufgaben
 
-Die Geschäftsleitungen sind zuständig für die operative Führung eines Spitalverbundes, soweit diese Kompetenz nicht nach Gesetz, Statut oder Geschäftsreglement einem anderen Organ zusteht.
+Die Geschäftsleitungen sind zuständig für die operative Führung eines Spitalverbundes, soweit diese Kompetenz nicht nach Gesetz, Statut, Geschäftsreglement
+oder Organisationsreglement einem anderen Organ zusteht.*
 1
 
 In den Organisationsreglementen der Spitalverbunde wird festgehalten:
@@ -918,10 +911,19 @@ Erlass
 Art. 3, Abs. 3
 Art. 4
 Art. 4a
+Art. 4a
+Art. 4a, Abs. 1
 Art. 4b
 Art. 4b, Abs. 2
 Art. 5a
+Art. 5a
+Art. 5a, Abs. 1
+Art. 5a, Abs. 1, a)
+Art. 5a, Abs. 1, b)
+Art. 5a, Abs. 2
+Art. 5a, Abs. 2, c)
 Art. 6
+Art. 6, Abs. 1, a)
 Art. 6, Abs. 1, a)
 Art. 9, Abs. 2, abis)
 Art. 9, Abs. 2, ater)
@@ -943,17 +945,6 @@ Art. 14, Abs. 1
 Art. 14, Abs. 2
 Art. 14, Abs. 3
 Art. 14a
-Art. 15, Abs. 1
-Art. 15, Abs. 1
-Art. 15, Abs. 2, a)
-Art. 15a
-Art. 15a, Abs. 1
-Art. 15b
-Art. 15b, Abs. 1
-Art. 15c
-Art. 15c, Abs. 1, a)
-Art. 16
-Art. 17, Abs. 1, a)
 
 16
 
@@ -962,25 +953,20 @@ Grunderlass
 eingefügt
 aufgehoben
 eingefügt
+Artikeltitel geändert
+geändert
 eingefügt
 aufgehoben
 eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
+Artikeltitel geändert
 geändert
 eingefügt
-geändert
-geändert
+eingefügt
 geändert
 aufgehoben
 geändert
 geändert
 geändert
-geändert
 eingefügt
 eingefügt
 geändert
@@ -989,110 +975,124 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
 geändert
 aufgehoben
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
 
 nGS-Fundstelle
 41-52
 2017-061
 2017-061
 2016-078
-2016-078
-2017-061
-2016-078
-45–46
-2016-078
-2017-061
-2017-061
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2017-061
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2017-061
-2017-061
-2017-061
-2016-078
-2016-078
-2017-061
-2016-078
-2016-078
-2017-061
-2016-078
-2017-061
-2016-078
-2017-061
-2016-078
-2016-078
+2020-096
 
 Erlassdatum
 11.05.2006
 06.04.2017
 06.04.2017
 27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-18.02.2010
-27.05.2016
-06.04.2017
-06.04.2017
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-06.04.2017
-06.04.2017
-06.04.2017
-27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-27.05.2016
+24.09.2020
 
 Vollzugsbeginn
 01.01.2006
 01.10.2017
 01.10.2017
 01.06.2016
+01.01.2021
+
+2020-096
+2016-078
+2017-061
+2016-078
+2020-096
+
+24.09.2020
+27.05.2016
+06.04.2017
+27.05.2016
+24.09.2020
+
+01.01.2021
 01.06.2016
 01.10.2017
 01.06.2016
+01.01.2021
+
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+45–46
+2016-078
+2020-096
+2017-061
+2017-061
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2017-061
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2016-078
+
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+18.02.2010
+27.05.2016
+24.09.2020
+06.04.2017
+06.04.2017
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+06.04.2017
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 keine Angabe
 01.06.2016
+01.01.2021
 01.10.2017
 01.10.2017
 01.06.2016
@@ -1112,30 +1112,40 @@ keine Angabe
 01.10.2017
 01.10.2017
 01.10.2017
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
 01.06.2016
 
 320.30
 Bestimmung
+Art. 15
+Art. 15, Abs. 1
+Art. 15, Abs. 1
+Art. 15, Abs. 2, a)
+Art. 15a
+Art. 15a
+Art. 15a, Abs. 1
+Art. 15b
+Art. 15b
+Art. 15b, Abs. 1
+Art. 15c
+Art. 15c
+Art. 15c, Abs. 1, a)
+Art. 15c, Abs. 1, c)
+Art. 16
+Art. 17, Abs. 1, a)
 Art. 17, Abs. 1, a)
 Art. 17, Abs. 1, a), 1.
 Art. 17, Abs. 1, a), 2.
 Art. 17, Abs. 1, b)
 Art. 17, Abs. 1, b)
 Art. 17, Abs. 1, c)
+Art. 17, Abs. 1, c)
+Art. 17, Abs. 1, d)
 Art. 17, Abs. 1bis
+Art. 17, Abs. 1ter
 Art. 17, Abs. 2
+Art. 17, Abs. 3
 Art. 17a
+Art. 17a, Abs. 1
 Art. 17a, Abs. 1
 Art. 17a, Abs. 2
 Art. 17a, Abs. 4
@@ -1146,10 +1156,205 @@ Art. 18a, Abs. 2
 Art. 18a, Abs. 2bis
 Art. 18a, Abs. 3
 Art. 18a, Abs. 4
+Art. 18a, Abs. 4
 Art. 18b
 Art. 18c
+
+Änderungstyp
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
+2020-096
+2016-078
+2017-061
+2016-078
+2016-078
+2020-096
+2017-061
+2016-078
+2020-096
+2017-061
+2016-078
+2020-096
+
+Erlassdatum
+24.09.2020
+27.05.2016
+06.04.2017
+27.05.2016
+27.05.2016
+24.09.2020
+06.04.2017
+27.05.2016
+24.09.2020
+06.04.2017
+27.05.2016
+24.09.2020
+
+Vollzugsbeginn
+01.01.2021
+01.06.2016
+01.10.2017
+01.06.2016
+01.06.2016
+01.01.2021
+01.10.2017
+01.06.2016
+01.01.2021
+01.10.2017
+01.06.2016
+01.01.2021
+
+2017-061
+2020-096
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2016-078
+2017-061
+2016-078
+2020-096
+2020-096
+2017-061
+2020-096
+2016-078
+2020-096
+2016-078
+2017-061
+2020-096
+2017-061
+2017-061
+2016-078
+2016-078
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2020-096
+2017-061
+2017-061
+
+06.04.2017
+24.09.2020
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+24.09.2020
+24.09.2020
+06.04.2017
+24.09.2020
+27.05.2016
+24.09.2020
+27.05.2016
+06.04.2017
+24.09.2020
+06.04.2017
+06.04.2017
+27.05.2016
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+24.09.2020
+06.04.2017
+06.04.2017
+
+01.10.2017
+01.01.2021
+01.06.2016
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.01.2021
+01.01.2021
+01.10.2017
+01.01.2021
+01.06.2016
+01.01.2021
+01.06.2016
+01.10.2017
+01.01.2021
+01.10.2017
+01.10.2017
+01.06.2016
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.01.2021
+01.10.2017
+01.10.2017
+
+17
+
+320.30
+Bestimmung
 Art. 18d
+Art. 18d, Abs. 1
+Art. 18d, Abs. 2
 Art. 18e
+Art. 18e, Abs. 1, b)
+Art. 18e, Abs. 1, c)
+Art. 18e, Abs. 1, d)
+Art. 18e, Abs. 2
 Art. 19
 Gliederungstitel 2.2.2bis.
 Art. 19a
@@ -1157,6 +1362,7 @@ Art. 19b
 Art. 20
 Art. 20, Abs. 1
 Art. 20a
+Art. 20a, Abs. 1
 Art. 21, Abs. 2
 Art. 25, Abs. 1
 Art. 25, Abs. 2
@@ -1169,193 +1375,6 @@ Art. 27
 Art. 27
 Art. 27, Abs. 1
 Art. 27, Abs. 2
-
-Änderungstyp
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-geändert
-
-nGS-Fundstelle
-2017-061
-2017-061
-2017-061
-2016-078
-2017-061
-2016-078
-2017-061
-2016-078
-2016-078
-2017-061
-2017-061
-2017-061
-2016-078
-2016-078
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2016-078
-2017-061
-2017-061
-2017-061
-2016-078
-
-Erlassdatum
-06.04.2017
-06.04.2017
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-27.05.2016
-06.04.2017
-06.04.2017
-06.04.2017
-27.05.2016
-27.05.2016
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-27.05.2016
-06.04.2017
-06.04.2017
-06.04.2017
-27.05.2016
-
-Vollzugsbeginn
-01.10.2017
-01.10.2017
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
-01.06.2016
-01.10.2017
-01.10.2017
-01.10.2017
-01.06.2016
-01.06.2016
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.06.2016
-01.10.2017
-01.10.2017
-01.10.2017
-01.06.2016
-
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-45–46
-2016-078
-
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-18.02.2010
-27.05.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-keine Angabe
-01.06.2016
-
-2016-078
-2016-078
-
-27.05.2016
-27.05.2016
-
-01.06.2016
-01.06.2016
-
-17
-
-320.30
-Bestimmung
 Art. 28
 Gliederungstitel 4.1.
 Art. 30a
@@ -1369,10 +1388,38 @@ Art. 31, Abs. 3
 Art. 31, Abs. 4
 Art. 31, Abs. 5
 Art. 32
-Art. 33
-Art. 34
+
+18
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
 aufgehoben
 geändert
 eingefügt
@@ -1386,61 +1433,162 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
+
+nGS-Fundstelle
+2017-061
+2020-096
+2020-096
+2017-061
+2020-096
+2020-096
+2020-096
+2020-096
+2016-078
+2017-061
+2017-061
+2017-061
+2016-078
+
+Erlassdatum
+06.04.2017
+24.09.2020
+24.09.2020
+06.04.2017
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+27.05.2016
+06.04.2017
+06.04.2017
+06.04.2017
+27.05.2016
+
+Vollzugsbeginn
+01.10.2017
+01.01.2021
+01.01.2021
+01.10.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.06.2016
+
+2016-078
+2016-078
+2020-096
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+45–46
+2016-078
+
+27.05.2016
+27.05.2016
+24.09.2020
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+18.02.2010
+27.05.2016
+
+01.06.2016
+01.06.2016
+01.01.2021
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+keine Angabe
+01.06.2016
+
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2017-061
+2016-078
+
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+06.04.2017
+27.05.2016
+
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.10.2017
+01.06.2016
+
+2016-078
+2016-078
+2017-061
+2016-078
+2017-061
+2016-078
+2017-061
+2016-078
+
+27.05.2016
+27.05.2016
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+06.04.2017
+27.05.2016
+
+01.06.2016
+01.06.2016
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+01.10.2017
+01.06.2016
+
+320.30
+Bestimmung
+Art. 33
+Art. 34
+
+Änderungstyp
 aufgehoben
 aufgehoben
 
 nGS-Fundstelle
 2016-078
 2016-078
-2016-078
-2017-061
-2016-078
 
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 27.05.2016
-27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-
-Vollzugsbeginn
 01.06.2016
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-
-2016-078
-2016-078
-2017-061
-2016-078
-2017-061
-2016-078
-2017-061
-2016-078
-2016-078
-2016-078
-
 27.05.2016
-27.05.2016
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-06.04.2017
-27.05.2016
-27.05.2016
-27.05.2016
-
-01.06.2016
-01.06.2016
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
-01.10.2017
-01.06.2016
-01.06.2016
 01.06.2016
 
 * Änderungstabelle - Nach Erlassdatum
@@ -1468,13 +1616,37 @@ Erlassdatum
 27.05.2016
 27.05.2016
 27.05.2016
-
-18
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
+27.05.2016
 
 Vollzugsbeginn
 01.01.2006
 keine Angabe
 keine Angabe
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
@@ -1520,6 +1692,19 @@ Art. 13b
 Art. 14a
 Art. 15, Abs. 1
 Art. 15, Abs. 2, a)
+Art. 15a
+Art. 15b
+Art. 15c
+Art. 16
+Art. 17, Abs. 1, a)
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1, c)
+Art. 17, Abs. 2
+Art. 17a
+Art. 18
+Art. 18a
+Art. 19
+Art. 20
 
 Änderungstyp
 Grunderlass
@@ -1545,6 +1730,19 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+Artikeltitel geändert
 
 nGS-Fundstelle
 41-52
@@ -1570,11 +1768,24 @@ nGS-Fundstelle
 2016-078
 2016-078
 2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+2016-078
+
+19
 
 320.30
 Erlassdatum
-27.05.2016
-27.05.2016
 27.05.2016
 27.05.2016
 27.05.2016
@@ -1599,48 +1810,8 @@ Vollzugsbeginn
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
 
 Bestimmung
-Art. 15a
-Art. 15b
-Art. 15c
-Art. 16
-Art. 17, Abs. 1, a)
-Art. 17, Abs. 1, b)
-Art. 17, Abs. 1, c)
-Art. 17, Abs. 2
-Art. 17a
-Art. 18
-Art. 18a
-Art. 19
-Art. 20
-
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-27.05.2016
-
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-
 Art. 20, Abs. 1
 Art. 20a
 Art. 21, Abs. 2
@@ -1685,6 +1856,20 @@ Art. 31
 06.04.2017
 06.04.2017
 06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
+06.04.2017
 
 01.06.2016
 01.06.2016
@@ -1693,6 +1878,20 @@ Art. 31
 01.06.2016
 01.06.2016
 01.06.2016
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
 01.10.2017
 01.10.2017
 01.10.2017
@@ -1709,21 +1908,24 @@ Art. 3, Abs. 3
 Art. 4
 Art. 4b, Abs. 2
 Art. 9, Abs. 2, abis)
+Art. 9, Abs. 2, ater)
+Art. 10, Abs. 1, b)
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 15, Abs. 1
+Art. 15a, Abs. 1
+Art. 15b, Abs. 1
+Art. 15c, Abs. 1, a)
+Art. 17, Abs. 1, a)
+Art. 17, Abs. 1, a), 1.
+Art. 17, Abs. 1, a), 2.
+Art. 17, Abs. 1, b)
+Art. 17, Abs. 1bis
+
+20
 
 Änderungstyp
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-Artikeltitel geändert
 geändert
 eingefügt
 eingefügt
@@ -1751,6 +1953,20 @@ aufgehoben
 eingefügt
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 nGS-Fundstelle
@@ -1778,25 +1994,24 @@ nGS-Fundstelle
 2016-078
 2016-078
 2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
-2016-078
 2017-061
 2017-061
 2017-061
 2017-061
-
-19
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
+2017-061
 
 320.30
 Erlassdatum
@@ -1819,22 +2034,7 @@ Erlassdatum
 06.04.2017
 06.04.2017
 06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-06.04.2017
-
-20
+24.09.2020
 
 Vollzugsbeginn
 01.10.2017
@@ -1856,36 +2056,9 @@ Vollzugsbeginn
 01.10.2017
 01.10.2017
 01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
+01.01.2021
 
 Bestimmung
-Art. 9, Abs. 2, ater)
-Art. 10, Abs. 1, b)
-Art. 14, Abs. 1
-Art. 14, Abs. 2
-Art. 14, Abs. 3
-Art. 15, Abs. 1
-Art. 15a, Abs. 1
-Art. 15b, Abs. 1
-Art. 15c, Abs. 1, a)
-Art. 17, Abs. 1, a)
-Art. 17, Abs. 1, a), 1.
-Art. 17, Abs. 1, a), 2.
-Art. 17, Abs. 1, b)
-Art. 17, Abs. 1bis
 Art. 17a, Abs. 1
 Art. 17a, Abs. 2
 Art. 17a, Abs. 4
@@ -1905,22 +2078,81 @@ Art. 30a, Abs. 2
 Art. 31, Abs. 2
 Art. 31, Abs. 3
 Art. 31, Abs. 5
+Art. 4a
+
+24.09.2020
+24.09.2020
+
+01.01.2021
+01.01.2021
+
+Art. 4a, Abs. 1
+Art. 5a
+
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 5a, Abs. 1
+Art. 5a, Abs. 1, a)
+Art. 5a, Abs. 1, b)
+Art. 5a, Abs. 2
+Art. 5a, Abs. 2, c)
+Art. 6, Abs. 1, a)
+Art. 15
+Art. 15a
+Art. 15b
+Art. 15c
+
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 15c, Abs. 1, c)
+Art. 17, Abs. 1, c)
+Art. 17, Abs. 1, d)
+Art. 17, Abs. 1ter
+Art. 17, Abs. 3
+Art. 17a, Abs. 1
+Art. 18a, Abs. 4
+Art. 18d, Abs. 1
+Art. 18d, Abs. 2
 
 Änderungstyp
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
 geändert
 geändert
 aufgehoben
@@ -1940,6 +2172,28 @@ geändert
 geändert
 geändert
 eingefügt
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Artikeltitel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2017-061
@@ -1961,17 +2215,65 @@ nGS-Fundstelle
 2017-061
 2017-061
 2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
-2017-061
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
+
+21
+
+320.30
+Erlassdatum
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+24.09.2020
+
+22
+
+Vollzugsbeginn
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Art. 18e, Abs. 1, b)
+Art. 18e, Abs. 1, c)
+Art. 18e, Abs. 1, d)
+Art. 18e, Abs. 2
+Art. 20a, Abs. 1
+
+Änderungstyp
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+
+nGS-Fundstelle
+2020-096
+2020-096
+2020-096
+2020-096
+2020-096
