@@ -5,19 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/138"
 title: "Règlement de prévoyance du 20 novembre 2007 pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l'Autorité fédérale de surveillance en matière de révision (ASR) (RP-ASR)"
 short: "RP-ASR"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/138/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-138-20200101-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/138/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-138-20210101-fr-xml-5.xml"
 format: "akn"
 ---
 
 172.220.143.3
 
-Règlement de prévoyance <br>pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l’Autorité fédérale de surveillance en matière de révision (ASR)**<sup>[^1]</sup>**
+Règlement de prévoyance <br>pour les personnes employées et les bénéficiaires de rentes de la caisse de prévoyance de l’Autorité fédérale de surveillance en matière de révision (ASR)<sup>[^1]</sup>
 
 (RP-ASR)
 
-du 20 novembre 2007 (Etat le 1<sup>er</sup> janvier 2020)
+du 20 novembre 2007 (État le 1<sup>er</sup> janvier 2021)
 
 Entrée en vigueur le 1<sup>er</sup> juillet 2012
 
-[^1]: Ce R fait partie du contrat d’affiliation du 20 nov. 2007 à la Caisse de prévoyance de l’ASR (FF 2008 5461, 2010 8361, 2012 1338, 2019 8087). Il n’est pas publié au RO (RO 2012 883, 2013 1009, 2014 3453, 2015 5925, 2016 4151, 2017 3315, 2018 2509 4757, 2019 4741). Il peut être obtenu après de PUBLICA. Le texte est publié sur Internet sous www.publica.ch > Caisses de prévoyance.
+[^1]: Ce R fait partie du contrat d’affiliation du 20 nov. 2007 à la Caisse de prévoyance de l’ASR (FF 2008 5461; 2010 8361; 2012 1338; 2019 8087). Il n’est pas publié au RO (RO 2012 883; 2013 1009; 2014 3453; 2015 5925; 2016 4151; 2017 3315; 2018 2509, 4757; 2019 4741; 2022 77). Il peut être obtenu après de PUBLICA. Le texte est publié sur Internet sous www.publica.ch > Caisses de prévoyance.
