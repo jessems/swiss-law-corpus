@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.111"
 title: "Reglement über die Zuständigkeiten für Ausgabenbewilligungen in der Sicherheitsdirektion"
 lang: "de"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/192082/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/248846/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4188"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Reglement über die Zuständigkeiten für
 Ausgabenbewilligungen in der Sicherheitsdirektion
-Vom 8. Februar 2018 (Stand 1. Oktober 2019)
-
+Vom 8. Februar 2018 (Stand 1. Januar 2021)
 Der Vorsteher der Sicherheitsdirektion des Kantons Basel-Landschaft,
 gestützt auf § 48 Abs. 1 der Finanzhaushaltsverordnung vom 14. November 20171) (Vo FHG), *
 beschliesst:
@@ -107,9 +106,9 @@ CHF 75‘000.
 
 GS 2018.017
 
-3
-
 145.111
+
+3
 
 § 8a *
 Zuständigkeit innerhalb des Amts für Justizvollzug
@@ -127,16 +126,10 @@ ist zusätzlich zu § 1 zuständig für die Bewilligung:
 a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
 b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
 CHF 75‘000.
-§ 10
+§ 10 *
 
-Zuständigkeit innerhalb des Massnahmenzentrums für junge
-Erwachsene Arxhof
-1
-Der Leiter oder die Leiterin des psychologisch-forensischen Dienstes des
-Massnahmenzentrums für junge Erwachsene Arxhof ist zuständig für die Bewilligung:
-a. * von einmaligen Ausgaben von mehr als CHF 20‘000 bis CHF 100‘000,
-b. * von wiederkehrenden Ausgaben von mehr als CHF 20‘000 bis
-CHF 75‘000.
+…
+
 § 11
 Zuständigkeit innerhalb der Staatsanwaltschaft
 1
@@ -154,17 +147,7 @@ a.
 Ausgaben für den straf- und jugendstrafrechtlichen Massnahmenvollzug,
 b. * Ausgaben für die Strafverfolgung (z.B. Entschädigung Dolmetscher, Gutachten, Kosten für Beweiserhebungen u.a.),
 c. * Ausgaben für Personen in Obhut.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.017
-
-4
-
-145.111
-
 2
-
 Als Rechtsentscheide gemäss § 41 Abs. 1 Bst. c Vo FHG gelten für den Bereich der Staatsanwaltschaft insbesondere: *
 a.
 Einstellungsverfügungen;
@@ -175,8 +158,19 @@ Nicht-Anhandnahme-Verfügungen;
 d.
 Verfügungen betreffend Entschädigung der amtlichen Verteidiger und der
 unentgeltlichen Rechtspflege für die Privatklägerschaft;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.017
+
+4
+
+145.111
+
 e.
+
 Verfügungen betreffend Parteientschädigungen, Genugtuung und Entschädigungsansprüchen.
+
 § 13
 Stellvertretung
 1
@@ -241,7 +235,7 @@ GS 2018.062
 
 01.01.2019
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 geändert
 
@@ -251,7 +245,7 @@ GS 2018.088
 
 01.01.2019
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 eingefügt
 
@@ -361,7 +355,7 @@ Titel geändert
 
 01.10.2019
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 geändert
 
@@ -371,7 +365,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 geändert
 
@@ -381,7 +375,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 3 Abs. 1, lit. a.
+§ 3 Abs. 1, Bst. a.
 
 geändert
 
@@ -391,7 +385,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 geändert
 
@@ -401,7 +395,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 4 Abs. 1, lit. a.
+§ 4 Abs. 1, Bst. a.
 
 geändert
 
@@ -411,7 +405,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 geändert
 
@@ -421,7 +415,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 geändert
 
@@ -431,7 +425,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 geändert
 
@@ -441,7 +435,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 6 Abs. 1, lit. a.
+§ 6 Abs. 1, Bst. a.
 
 geändert
 
@@ -451,7 +445,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 6 Abs. 1, lit. b.
+§ 6 Abs. 1, Bst. b.
 
 geändert
 
@@ -461,7 +455,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 geändert
 
@@ -471,7 +465,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 geändert
 
@@ -481,7 +475,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 geändert
 
@@ -491,7 +485,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 geändert
 
@@ -501,7 +495,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 8a Abs. 1, lit. a.
+§ 8a Abs. 1, Bst. a.
 
 geändert
 
@@ -511,7 +505,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 8a Abs. 1, lit. b.
+§ 8a Abs. 1, Bst. b.
 
 geändert
 
@@ -521,7 +515,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 geändert
 
@@ -531,7 +525,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 geändert
 
@@ -541,7 +535,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 10 Abs. 1, lit. a.
+§ 10 Abs. 1, Bst. a.
 
 geändert
 
@@ -551,7 +545,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 geändert
 
@@ -561,7 +555,7 @@ GS 2019.042
 
 01.10.2019
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -571,11 +565,21 @@ GS 2019.042
 
 01.10.2019
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 geändert
 
 GS 2019.042
+
+19.11.2020
+
+01.01.2021
+
+§ 10
+
+aufgehoben
+
+2020.094
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -626,7 +630,7 @@ Titel geändert
 
 2019.042
 
-§ 2 Abs. 1, lit. a.
+§ 2 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -636,7 +640,7 @@ geändert
 
 GS 2019.042
 
-§ 2 Abs. 1, lit. b.
+§ 2 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -646,7 +650,7 @@ geändert
 
 GS 2019.042
 
-§ 3 Abs. 1, lit. a.
+§ 3 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -656,7 +660,7 @@ geändert
 
 GS 2019.042
 
-§ 3 Abs. 1, lit. b.
+§ 3 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -666,7 +670,7 @@ geändert
 
 GS 2019.042
 
-§ 4 Abs. 1, lit. a.
+§ 4 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -676,7 +680,7 @@ geändert
 
 GS 2019.042
 
-§ 4 Abs. 1, lit. b.
+§ 4 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -686,7 +690,7 @@ geändert
 
 GS 2019.042
 
-§ 5 Abs. 1, lit. a.
+§ 5 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -696,7 +700,7 @@ geändert
 
 GS 2019.042
 
-§ 5 Abs. 1, lit. b.
+§ 5 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -706,7 +710,7 @@ geändert
 
 GS 2019.042
 
-§ 6 Abs. 1, lit. a.
+§ 6 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -716,7 +720,7 @@ geändert
 
 GS 2019.042
 
-§ 6 Abs. 1, lit. b.
+§ 6 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -726,7 +730,7 @@ geändert
 
 GS 2019.042
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -736,7 +740,7 @@ geändert
 
 GS 2019.042
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -746,7 +750,7 @@ geändert
 
 GS 2019.042
 
-§ 8 Abs. 1, lit. a.
+§ 8 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -756,7 +760,7 @@ geändert
 
 GS 2019.042
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -776,7 +780,7 @@ eingefügt
 
 GS 2018.062
 
-§ 8a Abs. 1, lit. a.
+§ 8a Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -786,7 +790,7 @@ geändert
 
 GS 2019.042
 
-§ 8a Abs. 1, lit. b.
+§ 8a Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -796,7 +800,7 @@ geändert
 
 GS 2019.042
 
-§ 9 Abs. 1, lit. a.
+§ 9 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -806,7 +810,7 @@ geändert
 
 GS 2019.042
 
-§ 9 Abs. 1, lit. b.
+§ 9 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -816,7 +820,17 @@ geändert
 
 GS 2019.042
 
-§ 10 Abs. 1, lit. a.
+§ 10
+
+19.11.2020
+
+01.01.2021
+
+aufgehoben
+
+2020.094
+
+§ 10 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -826,7 +840,7 @@ geändert
 
 GS 2019.042
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -836,7 +850,7 @@ geändert
 
 GS 2019.042
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 08.08.2019
 
@@ -846,7 +860,7 @@ geändert
 
 GS 2019.042
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 08.08.2019
 
@@ -876,7 +890,7 @@ geändert
 
 2019.042
 
-§ 12 Abs. 1, lit. b.
+§ 12 Abs. 1, Bst. b.
 
 14.12.2018
 
@@ -886,7 +900,7 @@ geändert
 
 GS 2018.088
 
-§ 12 Abs. 1, lit. c.
+§ 12 Abs. 1, Bst. c.
 
 14.12.2018
 
