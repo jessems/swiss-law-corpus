@@ -4,12 +4,14 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Convention du 16 novembre 1989 contre le dopage (avec annexe)"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20200101-fr-xml-2.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20210101-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.812.122.1
+
+RO **1993** 1238; FF **1992** II 1321
 
 Texte original
 
@@ -23,11 +25,11 @@ Instrument de ratification déposé par la Suisse le 5 novembre 1992
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1993
 
-(Etat le 1<sup>er</sup> janvier 2020)
+(État le 1<sup>er</sup> janvier 2021)
 
 *Préambule*
 
-Les États membres du Conseil de l’Europe, <br>les autres États parties à la Convention culturelle européenne*[^2]*, <br>ainsi que les autres États, <br>signataires de la présente Convention,
+Les États membres du Conseil de l’Europe, <br>les autres États parties à la Convention culturelle européenne[^2], <br>ainsi que les autres États, <br>signataires de la présente Convention,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun et de favoriser leur progrès économique et social,
 
@@ -258,7 +260,7 @@ Fait à Strasbourg, le 16 novembre 1989, en français et en anglais, les deux te
 
 Annexe
 
-# La liste des interdictions 2020/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)
+# La liste des interdictions 2021/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)[^4]
 
 Champ d’application le 30 novembre 2017
 
@@ -301,9 +303,9 @@ Champ d’application le 30 novembre 2017
 | Monténégro | 6 juin | 2006 S | 6 juin | 2006 |
 | Norvège | 16 novembre | 1989 Si | 1<sup>er</sup> mars | 1990 |
 | Pays-Bas <sup>b</sup> | 11 avril | 1995 | 1<sup>er</sup> juin | 1995 |
-| Curaçao | [tab]1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | [tab]1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
-| Sint Maarten | [tab]1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
+| Curaçao | 1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
+| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
+| Sint Maarten | 1<sup>er</sup> janvier | 2009 | 1<sup>er</sup> janvier | 2009 |
 | Pologne | 7 septembre | 1990 | 1<sup>er</sup> novembre | 1990 |
 | Portugal | 17 mars | 1994 | 1<sup>er</sup> mai | 1994 |
 | République tchèque | 28 avril | 1995 Si | 1<sup>er</sup> juin | 1995 |
@@ -320,8 +322,9 @@ Champ d’application le 30 novembre 2017
 | Tunisie | 26 février | 2004 A | 1<sup>er</sup> avril | 2004 |
 | Turquie | 22 novembre | 1993 | 1<sup>er</sup> janvier | 1994 |
 | Ukraine | 29 novembre | 2001 | 1<sup>er</sup> janvier | 2002 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>La convention ne s’applique pas au Grœnland, ni aux Îles Féroé.<sup>b</sup>Pour le Royaume en Europe |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La convention ne s’applique pas au Grœnland, ni aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe |  |  |  |  |
 
-[^1]: RO 1993 1238; FF 1992 II 1321 RO 1993 1237
+[^1]: RO 1993 1237
 [^2]: RS 0.440.1
 [^3]: RS 0.192.030
+[^4]: Le texte de la présente annexe n’est pas publiée au RO. La «liste des interdictions 2021/Code mondial antidopage: substances et méthodes interdites en permanence (en et hors compétition)» peut être gratuitement consultée en français et en allemand sur le site de l’Antidoping Suisse: www.antidoping.ch, autorité compétente pour les mesures de lutte contre le dopage, conformément à l’art. 19 de la loi du 17 juin 2011 sur l’encouragement du sport (RS 415.0).
