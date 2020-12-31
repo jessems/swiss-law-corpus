@@ -1,232 +1,290 @@
 ---
 jurisdiction: "BS"
 number: "291.400"
-title: "Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel-Stadt"
+title: "Reglement über das Honorar und die Entschädigung der berufsmässigen Vertretung im Gerichtsverfahren"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.400/versions/3349/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/291.400/versions/6231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4536"
 format: "lexwork"
 ---
 
 291.400
 
-Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel-Stadt
+Reglement über das Honorar und die Entschädigung der berufsmässigen Vertretung im Gerichtsverfahren
 
-Vom 29. Dezember 2010 (Stand 1. Januar 2011)
+(Honorarreglement, HoR)
 
-Das Appellationsgericht des Kantons Basel-Stadt,
+Vom 16. Juni 2020 (Stand 1. Januar 2021)
 
-in Ausführung von § 16 des Advokaturgesetzes vom 15. Mai 2002[^1],
+Der Gerichtsrat des Kantons Basel-Stadt,
 
-beschliesst was folgt:
+gestützt auf § 9 Abs. 2 Ziff. 7 des Gesetzes betreffend die Organisation der Gerichte und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 3. Juni 2015[^1] sowie § 16 Abs. 1 des Advokaturgesetzes vom 15. Mai 2002 [^2],
 
-# I. Geltungsbereich
+beschliesst:
 
-###### § 1
+# 1. Allgemeines
 
-<sup>1</sup> Die Honorarordnung gilt für alle Verfahren vor den Gerichten und den verwaltungsunabhängigen Rechtsmittelinstanzen des Kantons Basel-Stadt.
+###### § 1 Geltungsbereich und Gegenstand
 
-<sup>2</sup> Sie bezieht sich auf die behördlich festzusetzenden Entschädigungen für die Parteivertretung sowie, unter Vorbehalt einer abweichenden Honorarvereinbarung gemäss § 15 des Advokaturgesetzes, auf die Honorierung der Advokatin oder des Advokaten durch die Auftraggeberin oder den Auftraggeber.
+<sup>1</sup> Dieses Reglement gilt für alle Verfahren vor den Gerichten des Kantons Basel-Stadt.
 
-<sup>3</sup> Eine zugesprochene Parteientschädigung regelt ausschliesslich das Verhältnis zwischen den Verfahrensparteien.
+<sup>2</sup> Es regelt die Entschädigung der berufsmässigen Vertretung unter Einschluss der amtlichen Verteidigung und der Rechtsvertretung im Rahmen der unentgeltlichen Rechtspflege
 
-# II. Grundsätze
+- a) in Verfahren in Zivilsachen (§§ 3 bis 13);
+- b) in Verfahren in Strafsachen (§ 14);
+- c) in Verfahren vor dem Verfassungs- und Verwaltungsgericht (§ 15);
+- d) in Verfahren vor dem Sozialversicherungsgericht (§ 16);
+- e) in Verfahren vor dem Gericht für fürsorgerische Unterbringungen (§ 17);
+- f) in Verfahren vor der Aufsichtskommission über die Anwältinnen und Anwälte (§ 18).
 
-###### § 2
+<sup>3</sup> Die gemeinsamen Bestimmungen finden sich in §§ 19 und 25.
+
+<sup>4</sup> Es regelt die behördlich festzusetzenden Entschädigungen für die Parteivertretung sowie, unter Vorbehalt einer abweichenden Honorarvereinbarung gemäss § 15 des Advokaturgesetzes, die Honorierung der Advokatin oder des Advokaten durch die auftraggebende Person.
+
+<sup>5</sup> Eine zugesprochene Parteientschädigung regelt ausschliesslich das Verhältnis zwischen den Verfahrensparteien.
+
+###### § 2 Grundsätze der Bemessung
 
 <sup>1</sup> Die Bemessung des Honorars richtet sich nach folgenden Grundsätzen:
 
 - a) Umfang der Bemühungen;
-- b) Wichtigkeit und Bedeutung der Sache für die Auftraggeberin oder den Auftraggeber;
+- b) Bedeutung der Sache für die Parteien;
 - c) Schwierigkeit in tatsächlicher und rechtlicher Hinsicht.
 
-<sup>2</sup> Diese Grundsätze sind massgebend, soweit die Honorarordnung für die Bemessung des Honorars Mindest- und Höchstansätze vorsieht.
+<sup>2</sup> Diese Grundsätze sind auch massgebend, soweit dieses Reglement für die Bemessung des Honorars Mindest- und Höchstsätze vorsieht.
 
-<sup>3</sup> In besonderen Fällen können die finanziellen Verhältnisse der Auftraggeberin oder des Auftraggebers oder der oder des Zahlungspflichtigen mitberücksichtigt werden.
+<sup>3</sup> In besonderen Fällen können die finanziellen Verhältnisse der auftraggebenden oder der zahlungspflichtigen Person mitberücksichtigt werden.
 
-# III. Vermögensrechtliche Zivilsachen
+# 2. Verfahren in Zivilsachen
 
-## III. A. [^2]Allgemeines
+# 2.1 Vermögensrechtliche Streitigkeiten
 
-###### § 3
+###### § 3 Grundsätze
 
-<sup>1</sup> In vermögensrechtlichen Zivilsachen (mit bestimmtem oder bestimmbarem Streitwert) besteht das Honorar aus dem Grundhonorar mit allfälligen Zuschlägen und Abzügen.
+<sup>1</sup> In vermögensrechtlichen Zivilsachen (mit bestimmtem oder bestimmbarem Streitwert) besteht das Honorar aus einem Grundhonorar mit allfälligen Zuschlägen und Abzügen.
 
-<sup>2</sup> Das Grundhonorar bemisst sich nach dem Streitwert. Es deckt in schriftlich geführten Verfahren den Aufwand für eine Rechtsschrift und eine Verhandlung, in mündlich geführten Verfahren den Aufwand für eine Verhandlung.
+<sup>2</sup> Werden im gleichen Verfahren vermögensrechtliche und nicht vermögensrechtliche Ansprüche beurteilt, so berechnet sich das Honorar nach dem Streitwert, sofern die Berechnung nach dem Zeitaufwand kein höheres Honorar ergibt.
 
-<sup>3</sup> Bei Widerklagen wird der Streitwert von der Summe der beidseitigen Streitwerte berechnet, sofern sich Klage und Widerklage nicht gegenseitig ausschliessen.
+###### § 4 Schlichtungsverfahren
 
-## III. B. Erste Instanz
+<sup>1</sup> Für ein durchgeführtes Schlichtungsverfahren ohne anschliessende Klageerhebung beträgt das Honorar der Anwältin bzw. des Anwalts in vermögensrechtlichen Streitigkeiten maximal einen Drittel des für den durchgeführten Prozess zulässigen Honorars.
 
-### 1. Grundhonorar
+###### § 5 Ordentliche und vereinfachte Verfahren
 
-###### § 4
+<sup>1</sup> Im ordentlichen und im vereinfachten Verfahren bewegt sich das Grundhonorar in folgendem Rahmen:
 
-<sup>1</sup> Das Grundhonorar wird wie folgt bemessen:
+| Streitwert (Fr.) | Grundhonorar (Fr.) |
+|---|---|
+| bis 1'000 | 100 bis 500 |
+| über 1'000 bis 5'000 | 500 bis 1'000 |
+| über 5'000 bis 10'000 | 1'000 bis 2'000 |
+| über 10'000 bis 30'000 | 2'000 bis 3'000 |
+| über 30'000 bis 100'000 | 4'500 bis 10'000 |
+| über 100'000 bis 500'000 | 10'000 bis 30'000 |
+| über 500'000 bis 1'000'000 | 30'000 bis 50'000 |
+| über 1'000'000 bis 5'000'000 | 50'000 bis 100'000 |
+| über 5'000'000 | 1 % bis 3 % des Streitwerts |
 
-Streitwert (CHF) Grundhonorar (CHF)
+<sup>2</sup> Im vereinfachten Verfahren nach Art. 243 Abs. 2 der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008 mit einem Streitwert über Fr. 30‘000 wird das Grundhonorar um einen Drittel reduziert.
 
-- a) mündlich geführtes vereinfachtes Verfahren
-  -  bis 200
-  -  200 bis 500
-  -  500 bis 1000
-  -  1000 bis 2000
-  -  2000 bis 5000
-  -  5000 bis 8000
-  -  über 8'000 bis 30'000
-- b) ordentliches Verfahren
-  -  über 30'000 bis 50'000
-  -  über 50'000 bis 100'000
-  -  über 100'000 bis 200'000
-  -  über 200'000 bis 500'000
-  -  über 500'000 bis 1 Million
-  -  über 1 Million bis 2 Millionen
-  -  über 2 Millionen
+###### § 6 Betreibungsrechtliche Summarverfahren
 
-<sup>2</sup> Wird ein Prozess statt mündlich schriftlich geführt, so erhöht sich das Grundhonorar bis um die Hälfte.
+<sup>1</sup> Bei Vertretung durch eine zugelassene Anwältin oder einen zugelassenen Anwalt bemisst sich das Grundhonorar wie folgt:
 
-### 2. Zuschläge
+| Streitwert (Fr.) | Grundhonorar (Fr.) |
+|---|---|
+| bis 1'000 | 100 bis 250 |
+| über 1'000 bis 10'000 | 250 bis 750 |
+| über 10'000 bis 100'000 | 750 bis 2'000 |
+| über 100'000 bis 1'000'000 | 2'000 bis 3'000 |
+| über 1'000'000 | 3'000 bis 5'000 |
 
-###### § 5
+<sup>2</sup> Bei gewerbsmässiger Vertretung nach Art. 27 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889 durch eine Person ohne Zulassung als Anwältin oder Anwalt beträgt die Parteientschädigung zwischen Fr. 50 und Fr. 500.
 
-<sup>1</sup> Auf dem Grundhonorar werden folgende Zuschläge berechnet:
+###### § 7 Übrige Summarverfahren
 
-- a) bis zu 100%:
-  -  in Prozessen mit überdurchschnittlich grossem Aufwand in rechtlicher und tatsächlicher Hinsicht (z.B. weitläufige oder schwierige Instruktion, komplizierte Abrechnungen, Buchführungen, fremdsprachliche Korrespondenz), sofern der Höchstsatz des Grundhonorars keine ausreichende Vergütung ergibt.
-- b) bis zu 30%:
-  -  für jede zusätzliche Verhandlung, einschliesslich Schlichtungsverhandlungen und Instruktionsverhandlungen;
-  -  für jede zusätzliche Rechtsschrift;
-  -  für Augenschein, Expertisen, Vorverfahren;
-  -  für aussergerichtliche Vergleichsbemühungen (vor oder während des Prozesses);
-  -  bei Streitverkündung mit motiviertem Antrag.
+<sup>1</sup> In den übrigen, nach dem summarischen Verfahren geführten Prozessen reduziert sich das Grundhonorar gemäss § 5 um einen Drittel bis vier Fünftel, soweit es nicht nachfolgend besonders geregelt wird.
 
-<sup>2</sup> Die Zuschläge gemäss Abs. 1 dürfen insgesamt 280% des Grundhonorars nicht übersteigen.
+<sup>2</sup> Das Grundhonorar beträgt in Verfahren um provisorische Eintragung eines Bauhandwerkerpfandrechts oder eines Pfandrechts für Stockwerkeigentümerbeiträge:
 
-### 3. Abzüge
+| Streitwert (Fr.) | Grundhonorar (Fr.) |
+|---|---|
+| bis 10'000 | 750 bis 1'500 |
+| über 10'000 bis 100'000 | 1'000 bis 6'000 |
+| über 100'000 bis 1'000'000 | 3'000 bis 20'000 |
+| über 1'000'000 | 5'000 bis 30'000 |
 
-###### § 6
+<sup>3</sup> Das Grundhonorar beträgt in Ausweisungen im Verfahren um Rechtsschutz in klaren Fällen:
 
-<sup>1</sup> Bei vorzeitiger Beendigung des Mandates oder des Prozesses selber (namentlich durch Vergleich, Anerkennung oder Rückzug) beträgt das Honorar die Hälfte bis drei Viertel des für den durchgeführten Prozess zulässigen Honorars.
+| Streitwert (Fr.) | Grundhonorar (Fr.) |
+|---|---|
+| bis 10'000 | 250 bis 1'000 |
+| über 10'000 | 500 bis 3'000 |
 
-<sup>2</sup> Nach schon erfolgter Vorbereitung zu einer angesetzten Verhandlung kann das diese einschliessende Honorar verlangt werden.
+###### § 8 Zuschläge und Abzüge
 
-<sup>3</sup> Bei Mandatsbeendigung während des Schlichtungsverfahrens oder vor Ausarbeitung der Klagschrift kann bis zu einem Drittel des für den durchgeführten Prozess zulässigen Honorars verlangt werden.
+<sup>1</sup> Das Grundhonorar nach § 5 deckt im ordentlichen Verfahren den Aufwand für einen Schriftenwechsel und eine Verhandlung, im vereinfachten Verfahren den Aufwand für die Klage (mit oder ohne Begründung) bzw. eine allfällige Stellungnahme der beklagten Partei und eine Verhandlung. In Summarverfahren nach §§ 6 und 7 deckt das Grundhonorar eine schriftliche Eingabe (Rechtsschrift) oder die Verhandlung.
 
-### 4. Besondere Verfahren
+<sup>2</sup> Es können folgende Zuschläge gemacht werden:
 
-#### a) Beschränkungen nach Art. 125 lit. a ZPO
+- a) bis zu 300%: in betreibungsrechtlichen Summarverfahren mit überdurchschnittlich grossem Aufwand in rechtlicher oder tatsächlicher Hinsicht (z.B. weitläufige oder schwierige Instruktion, komplizierte Abrechnungen, Buchführungen, fremdsprachliche Korrespondenz), sofern der Höchstsatz des Grundhonorars keine ausreichende Vergütung ergibt;
+- b) bis zu 100%: in Prozessen mit überdurchschnittlich grossem Aufwand in rechtlicher oder tatsächlicher Hinsicht (z.B. weitläufige oder schwierige Instruktion, komplizierte Abrechnungen, Buchführungen, fremdsprachliche Korrespondenz), sofern der Höchstsatz des Grundhonorars keine ausreichende Vergütung ergibt;
+- c) bis zu 50 %
+  -  bei Anordnung eines Schriftenwechsels im vereinfachten Verfahren (Art. 246 Abs. 2 ZPO),
+  -  bei zugelassener Streitverkündungsklage (Art. 81 f. ZPO);
+- d) bis zu 30%
+  -  für die Teilnahme an einem vorgängigen Schlichtungsverfahren,
+  -  für jede zusätzliche Verhandlung,
+  -  für jede zusätzliche Rechtsschrift,
+  -  die Teilnahme an einem Augenschein,
+  -  bei Anordnung eines Gutachtens,
+  -  für aussergerichtliche Vergleichsbemühungen.
 
-###### § 7
+<sup>3</sup> Die Zuschläge dürfen insgesamt 300% des Grundhonorars nicht übersteigen.
 
-<sup>1</sup> Bei Beschränkung des Verfahrens auf einzelne Streitpunkte beträgt das Honorar höchstens die Hälfte des für den ordentlichen Prozess zulässigen Honorars.
+<sup>4</sup> Es kann ein Abzug von insgesamt bis zu 50% gemacht werden:
 
-#### b) Säumnisverfahren
+- a) wenn in einem Prozess die tatsächlichen oder die rechtlichen Verhältnisse besonders einfach sind;
+- b) bei Beschränkung des Verfahrens auf einzelne Streitpunkte;
+- c) bei Beendigung des Verfahrens ohne Entscheid (Art. 241 f. ZPO);
+- d) im ordentlichen Verfahren, wenn keine Klageantwort eingegangen ist und keine Hauptverhandlung durchgeführt wird.
 
-###### § 8
+###### § 9 Einfache Streitverkündung und Nebenintervention
 
-<sup>1</sup> In schriftlichen Säumnisverfahren beträgt das Honorar die Hälfte bis drei Viertel des für den ordentlichen Prozess zulässigen Honorars. Im mündlichen Säumnisverfahren kann das ganze Honorar verlangt werden.
+<sup>1</sup> Das Honorar für die Vertretung der oder des Streitberufenen und der Nebenintervenientin oder des Nebenintervenienten beträgt einen Viertel bis die Hälfte des Honorars der Hauptparteien. Bei zugelassener Streitverkündungsklage finden die für die Hauptparteien geltenden Ansätze Anwendung.
 
-#### c) Einfache Streitverkündung und Nebenintervention
+# 2.2 Familienrechtliche und nichtvermögensrechtliche Streitigkeiten
 
-###### § 9
+###### § 10 Familienrechtliche Verfahren
 
-<sup>1</sup> Das Honorar für die Vertretung der oder des Streitberufenen und der Nebenintervenientin oder des Nebenintervenienten beträgt einen Viertel bis die Hälfte des für den ordentlichen Prozess zulässigen Honorars. Bei gleichzeitiger Entscheidung der Regressfrage kann das ganze Honorar verlangt werden.
+<sup>1</sup> In familienrechtlichen Verfahren bemisst sich das Honorar nach dem Zeitaufwand.
 
-#### d) Vollstreckungsrechtliche und sonstige summarische Verfahren
+<sup>2</sup> Dies gilt auch für das Schlichtungsverfahren.
 
-###### § 10
+<sup>3</sup> Der Stundenansatz für die anwaltliche Vertretung des Kindes gemäss Art. 299 f. ZPO beträgt Fr. 200 bis 250. Für nichtanwaltliche Kindesvertreterinnen und -vertreter beträgt der Stundenansatz Fr. 100 bis Fr. 200.
 
-<sup>1</sup> In vollstreckungsrechtlichen Verfahren, namentlich Rechtsöffnung, Bewilligung des Rechtsvorschlages und Vollstreckbarerklärung, beträgt das Honorar einen Viertel bis die Hälfte des für den ordentlichen Prozess zulässigen Honorars, mindestens jedoch CHF 50.00 und höchstens CHF 10'000, in ausserordentlichen Fällen CHF 20'000.
+###### § 11 Nichtvermögensrechtliche Streitigkeiten
 
-<sup>2</sup> In den übrigen, nach dem summarischen Verfahren geführten Prozessen reduziert sich die Grundgebühr gemäss § 4 um einen Drittel bis vier Fünftel.
+<sup>1</sup> In nichtvermögensrechtlichen Verfahren bemisst sich das Honorar nach Zeitaufwand.
 
-###### § 11
+<sup>2</sup> Dies gilt auch für das Schlichtungsverfahren.
 
-<sup>1</sup> In Verfahren, die nach Art. 5 und 8 ZPO vor dem Appellationsgericht als einziger kantonaler Instanz geführt werden, gelten die Bestimmungen dieser Verordnung über das erstinstanzliche Verfahren.
+<sup>3</sup> Das Honorar beträgt in folgenden Angelegenheiten im Regelfall:
 
-## III. C. Rechtsmittelverfahren
+- a) Vorsorgliche Annäherungs- und Kontaktverbote
+- b) Berichtigung von Zivilstandsregistereinträgen
+- c) Rechtsschutz in klaren Fällen
 
-###### § 12
+# 2.3 Rechtsmittelverfahren
 
-<sup>1</sup> Im Berufungsverfahren berechnet sich das Honorar (Grundhonorar mit allfälligen Zuschlägen und Abzügen) nach den für das erstinstanzliche Verfahren aufgestellten Grundsätzen, wobei in der Regel ein Abzug von einem Drittel vorzunehmen ist. Der Abzug entfällt bei Anwaltswechsel nach einer Instanz für die Rechnungsstellung gegenüber der Auftraggeberin oder dem Auftraggeber.
+###### § 12 Berufungs- und Beschwerdeverfahren
 
-<sup>2</sup> Im Beschwerdeverfahren beträgt der Abzug in der Regel einen Drittel bis zwei Drittel.
+<sup>1</sup> Im Berufungsverfahren gemäss Art. 308 ZPO und im Beschwerdeverfahren gemäss Art. 319 lit. a ZPO bemisst sich das Honorar nach den gleichen Grundsätzen wie im erstinstanzlichen Verfahren. Das Grundhonorar beträgt in der Regel die Hälfte bis zwei Drittel der Ansätze für das erstinstanzliche Verfahren. Es umfasst einen einfachen Schriftenwechsel ohne Hauptverhandlung. Der Abzug entfällt bei neuer Vertretung im Rechtsmittelverfahren für die Rechnungsstellung gegenüber der auftraggebenden Person.
 
-<sup>3</sup> Massgebend ist der zweitinstanzliche Streitwert.
+<sup>2</sup> In den übrigen Beschwerdeverfahren bemisst sich das Honorar nach dem Zeitaufwand.
 
-# IV. Übrige Verfahren
+###### § 13 Revisionsverfahren
 
-## IV. A. Allgemeines
+<sup>1</sup> In Revisionsverfahren in Zivilsachen, in denen sich das Grundhonorar nach dem Streitwert bemisst, beträgt dieses in der Regel bis zur Hälfte der Ansätze für das ursprüngliche Verfahren, wenn die Revisionsinstanz das Revisionsgesuch abweist oder darauf nicht eintritt. Im Übrigen gilt § 12 Abs. 1 analog.
 
-###### § 13
+# 3. Weitere Verfahren
 
-<sup>1</sup> In nichtvermögensrechtlichen Zivilsachen (ohne bestimmten oder bestimmbaren Streitwert) berechnet sich das Honorar nach dem Zeitaufwand. Dasselbe gilt für Straf- und Sozialversicherungssachen sowie für vorsorgliche Expertisen und Verfügungen (einschliesslich provisorisches Bauhandwerkerpfandrecht) ohne anschliessenden Hauptprozess.
+###### § 14 Verfahren in Strafsachen
 
-<sup>2</sup> In Verwaltungsgerichtssachen vorwiegend vermögensrechtlicher Natur kann das Honorar nach den Bestimmungen für vermögensrechtliche Zivilsachen berechnet werden.
+<sup>1</sup> In Strafsachen (einschliesslich Adhäsionsprozessen) berechnet sich das Honorar nach dem Zeitaufwand.
 
-<sup>3</sup> Vorbehalten bleiben die Vorschriften über Statusprozesse.
+###### § 15 Verwaltungsgerichtssachen und Verfassungsgerichtssachen
 
-## IV. B. Stundenansatz
+<sup>1</sup> In Verwaltungs- und Verfassungsgerichtssachen berechnet sich das Honorar nach dem Zeitaufwand.
 
-###### § 14
+###### § 16 Verfahren vor Sozialversicherungsgericht
 
-<sup>1</sup> Das Honorar beträgt CHF 180 bis 400 pro Stunde. Es bemisst sich nach der Schwierigkeit und Wichtigkeit des Falles sowie nach den finanziellen Verhältnissen der Auftraggeberin oder des Auftraggebers.
+<sup>1</sup> In Sozialversicherungssachen berechnet sich das Honorar nach dem Zeitaufwand.
 
-<sup>2</sup> Für Volontärinnen und Volontäre sind entsprechend ihrem Ausbildungsstand ein Drittel bis zwei Drittel des anwendbaren Stundenansatzes zu berechnen.
+<sup>2</sup> In Streitigkeiten aus Zusatzversicherungen zur sozialen Krankenversicherung nach Art. 243 Abs. 2 lit. f ZPO ist dabei der Streitwert zu berücksichtigen.
 
-<sup>3</sup> Bei Dringlichkeit des Auftrages, Arbeit ausserhalb der üblichen Bürozeit, Inanspruchnahme von Spezialkenntnissen insbesondere in rechtlicher, tatsächlicher und sprachlicher Hinsicht sowie bei sehr hohem Interessenwert kann der Stundenansatz bis auf CHF 800 erhöht werden.
+###### § 17 Verfahren vor dem Gericht für fürsorgerische Unterbringungen
 
-## IV. C. Statusprozesse
+<sup>1</sup> In Verfahren vor dem Gericht für fürsorgerische Unterbringungen berechnet sich das Honorar nach dem Zeitaufwand.
 
-###### § 15
+###### § 18 Verfahren vor der Aufsichtskommission über die Anwältinnen und Anwälte
 
-<sup>1</sup> In schriftlich geführten Statusprozessen, namentlich Scheidungsprozessen, entspricht das Honorar in der Regel dem Monatseinkommen (einschliesslich periodisch ausbezahlte Zulagen) der Auftraggeberin oder des Auftraggebers oder 50–100% des höheren Einkommens der Gegenpartei.
+<sup>1</sup> In Verfahren vor der Aufsichtskommission über die Anwältinnen und Anwälte berechnet sich das Honorar nach dem Zeitaufwand.
 
-<sup>2</sup> Bei im Verhältnis zum Einkommen erheblichem Vermögen der Auftraggeberin oder des Auftraggebers, bei streitigen güterrechtlichen Auseinandersetzungen oder sonst komplizierten Fällen kann das Honorar angemessen erhöht werden.
+# 4. Gemeinsame Bestimmungen
 
-<sup>3</sup> In mündlich geführten Verfahren beträgt das Honorar die Hälfte bis zwei Drittel des für das schriftliche Verfahren zulässigen Honorars.
+###### § 19 Stundenansatz
 
-<sup>4</sup> In Prozessen über die Abänderung von Unterhaltsbeiträgen nach erfolgter Scheidung oder Auflösung der eingetragenen Partnerschaft sind die Vorschriften über vermögensrechtliche Zivilsachen massgebend; das Honorar darf aber den nach Abs. 1 bis 3 berechneten Betrag nicht übersteigen.
+<sup>1</sup> Wenn sich das Honorar nach dem Zeitaufwand bemisst, beträgt der Stundenansatz Fr. 200 bis Fr. 400. Er bemisst sich nach der Schwierigkeit und Wichtigkeit des Falles sowie nach den finanziellen Verhältnissen der auftraggebenden Person.
 
-# V. Rechnungsstellung und Rechtsmittel
+<sup>2</sup> Bei Dringlichkeit des Auftrages, Inanspruchnahme ausserhalb der üblichen Bürozeit, Inanspruchnahme von Spezialkenntnissen insbesondere in rechtlicher, tatsächlicher und sprachlicher Hinsicht sowie bei sehr hohem Interessenwert kann der Stundenansatz bis auf Fr. 800 erhöht werden.
 
-###### § 16 Rechnungsdarstellung und Auslagen
+###### § 20 Honorar bei unentgeltlicher Rechtsvertretung und amtlicher Verteidigung
 
-<sup>1</sup> Das Honorar und die Auslagen sind in der Rechnung der Advokatin oder des Advokaten separat auszuweisen. Die Honorarberechnung ist zu detaillieren.
+<sup>1</sup> In vermögensrechtlichen Streitigkeiten richtet sich das Honorar der unentgeltlichen Rechtsvertretung nach den §§ 2-10 und 12 dieses Reglements. Bei hohem Streitwert kann es bis auf die Hälfte des Ansatzes gekürzt werden.
 
-<sup>2</sup> Für Telephonate, Telefax, Porti usw. sind die tatsächlichen Auslagen in Rechnung zu stellen. Beim Telefax kann zusätzlich pro Seite der gleiche Betrag wie für eine Photokopie verlangt werden.
+<sup>2</sup> Bei einem Honorar nach Zeitaufwand beträgt der Stundenansatz für die Honorare von Anwältinnen und Anwälte im Rahmen der amtlichen Verteidigung sowie der übrigen unentgeltlichen Rechtsvertretungen Fr. 200. Bei Verhandlungen und Einvernahmen an Sonn- und Feiertagen kann der Stundenansatz erhöht werden.
 
-<sup>3</sup> Für notwendige Photokopien gilt der Ansatz von max. CHF 2 pro Seite.
+###### § 21 Volontärinnen und Volontäre
 
-<sup>4</sup> Eine allfällige Mehrwertsteuer wird zusätzlich zum Honorar und zu den Auslagen geschuldet. Sie ist in der Rechnung der Advokatin oder des Advokaten separat auszuweisen.
+<sup>1</sup> Für Volontärinnen und Volontäre sind entsprechend ihrem Ausbildungsstand ein Drittel bis zwei Drittel des anwendbaren Stundenansatzes zu berechnen.
 
-# VI. Übergangs- und Schlussbestimmungen
+###### § 22 Entschädigung für Reisezeit
 
-###### § 17 Übergangsbestimmung
+<sup>1</sup> Die Reisezeit wird in Verfahren, in denen sich das Honorar nach dem Zeitaufwand berechnet, für notwendige Termine angemessen entschädigt.
 
-<sup>1</sup> Diese Honorarordnung gilt für diejenigen Prozesse, die nach den am 1. Januar 2011 neu in Kraft tretenden Bundesverfahrensordnungen abzuwickeln sind. Für die nach den bisherigen kantonalen Verfahrensordnungen durchzuführenden Prozesse gilt weiterhin die Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel- Stadt vom 15. Dezember 2004.
+<sup>2</sup> In der Regel wird pro notwendigem Termin eine pauschale Entschädigung für die Reisezeit entsprechend einer halben Stunde vergütet. Bei einem erforderlichen Anfahrtsweg von über 30 km (Luftlinie) wird anstelle dieser Entschädigung die Hälfte der Reisezeit als Aufwand vergütet.
 
-<sup>2</sup> Für die übrigen Prozesse, insbesondere solche nach dem Verwaltungsrechtspflegegesetz, die ab dem 1. Januar 2011 eingeleitet werden, gilt die neue Honorarordnung.
+<sup>3</sup> In begründeten Ausnahmefällen kann die Reisezeit voll entschädigt werden.
 
-Schlussbestimmung
+###### § 23 Auslagen
 
-Diese Ordnung ist zu publizieren; sie wird am 1. Januar 2011 wirksam.[^3] Auf den gleichen Zeitpunkt wird die Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel-Stadt vom 15. Dezember 2004 aufgehoben.
+<sup>1</sup> Für Telefonate, Porti, Kopien usw. kann eine Pauschale von maximal 3% des Honorars, mindestens aber Fr. 30, in Rechnung gestellt werden.
 
-KB 05.01.2011
+<sup>2</sup> Ausserordentliche Auslagen wie etwa die erforderlichen Reisespesen können separat in Rechnung gestellt werden.
+
+###### § 24 Mehrwertsteuer
+
+<sup>1</sup> Eine allfällige Mehrwertsteuer wird zusätzlich zum Honorar und zu den Auslagen geschuldet. Sie ist in der Rechnung der Advokatin oder des Advokaten separat auszuweisen.
+
+###### § 25 Rechnungsstellung
+
+<sup>1</sup> Das Honorar und die Auslagen sind in der Rechnung der Advokatin oder des Advokaten separat auszuweisen. Die Berechnung des Honorars und der ausserordentlichen Auslagen ist zu detaillieren.
+
+<sup>2</sup> Beansprucht eine Rechtsvertretung im Prozess eine Parteientschädigung für die auftraggebende Person oder ein Honorar im Rahmen der unentgeltlichen Rechtsvertretung beziehungsweise der amtlichen Verteidigung, ist dem Gericht die Honorarrechnung spätestens in der Hauptverhandlung, in Rechtsmittelverfahren mit der letzten Rechtsschrift einzureichen, ansonsten das Gericht die Entschädigung von Amtes wegen nach Ermessen festsetzen kann.
+
+<sup>3</sup> Für die Rechnungsstellung kann kein Honorar beansprucht werden.
+
+<sup>4</sup> Bei amtlicher Verteidigung können in besonders aufwändigen Verfahren Akontorechnungen gestellt werden.
+
+# 5. Übergangs- und Schlussbestimmungen
+
+###### § 26 Übergangsbestimmungen
+
+<sup>1</sup> Für Verfahren, die bei Inkrafttreten dieses Reglements eingeleitet bzw. rechtshängig gemacht worden sind, gilt die bisherige Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel-Stadt vom 29. Dezember 2010 bis zum Abschluss des erstinstanzlichen Gerichtsverfahrens.
+
+<sup>2</sup> Für die Rechtsmittelverfahren gilt das Recht, das bei Versand der schriftlichen Begründung des angefochtenen Entscheids in Kraft ist.
+
+<sup>3</sup> Für die Revision von Entscheiden, die nach Inkrafttreten dieses Reglements eingeleitet bzw. rechtshängig gemacht werden, findet das neue Recht Anwendung.
+
+*Schlussbestimmung*
+
+Dieses Reglement ist zu publizieren; es wird am 1. Januar 2021 wirksam. Auf den gleichen Zeitpunkt werden die Honorarordnung für die Anwältinnen und Anwälte des Kantons Basel-Stadt vom 29. Dezember 2010 und das Reglement über die Entschädigung der gewerbsmässigen, nicht anwaltlichen Vertretung in SchKG-Summarverfahren vom 11. Dezember 2017 aufgehoben.
+
+KB 04.07.2020
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 29.12.2010 | 01.01.2011 | Erlass | Erstfassung | KB 05.01.2011 |
+| 16.06.2020 | 01.01.2021 | Erlass | Erstfassung | KB 04.07.2020 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 29.12.2010 | 01.01.2011 | Erstfassung | KB 05.01.2011 |
+| Erlass | 16.06.2020 | 01.01.2021 | Erstfassung | KB 04.07.2020 |
 
-[^1]: SG 291.100.
-[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern.
-[^3]: Publiziert am 5. 1. 2011.
+[^1]: SG 154.100
+[^2]: SG 291.100
