@@ -5,794 +5,372 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/668"
 title: "Verordnung vom 19. November 2003 über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen (Behindertengleichstellungsverordnung, BehiV)"
 short: "BehiV"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20160101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-668-20160101-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/668/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2003-668-20210101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über die Beseitigung von Benachteiligungen
-von Menschen mit Behinderungen
-
 151.31
+
+Verordnung <br>über die Beseitigung von Benachteiligungen <br>von Menschen mit Behinderungen
 
 (Behindertengleichstellungsverordnung, BehiV)
-vom 19. November 2003 (Stand am 1. Januar 2016)
+
+vom 19. November 2003 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-in Ausführung des Behindertengleichstellungsgesetzes vom 13. Dezember 20021
-(BehiG),
+
+in Ausführung des Behindertengleichstellungsgesetzes vom 13. Dezember 2002[^1] (BehiG),
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-1 Diese Verordnung enthält Bestimmungen zu:
+<sup>1</sup>
 
-a.
+Diese Verordnung enthält Bestimmungen zu:
 
-der Organisation des Eidgenössischen Büros für die Gleichstellung von
-Menschen mit Behinderungen (EBGB);
+- a. der Organisation des Eidgenössischen Büros für die Gleichstellung von Menschen mit Behinderungen (EBGB);
+- b. der Geltendmachung von Rechtsansprüchen und dem Verhältnismässigkeitsprinzip;
+- c. den Anforderungen an eine behindertengerechte Erstellung oder Erneuerung von Bauten und Anlagen, die im Eigentum des Bundes stehen oder von ihm mitfinanziert werden;
+- d. den Anforderungen an eine behindertengerechte Ausgestaltung von Dienstleistungen des Bundes;
+- e. den Massnahmen des Bundes als Arbeitgeber zu Gunsten seiner Angestellten mit Behinderungen;
+- f. der Ausrichtung von Finanzhilfen.
 
-b.
+<sup>2</sup> Die Massnahmen im öffentlichen Verkehr sind in der Verordnung vom 12. November 2003[^2] über die behindertengerechte Gestaltung des öffentlichen Verkehrs geregelt.
 
-der Geltendmachung von Rechtsansprüchen und dem Verhältnismässigkeitsprinzip;
-
-c.
-
-den Anforderungen an eine behindertengerechte Erstellung oder Erneuerung
-von Bauten und Anlagen, die im Eigentum des Bundes stehen oder von ihm
-mitfinanziert werden;
-
-d.
-
-den Anforderungen an eine behindertengerechte Ausgestaltung von Dienstleistungen des Bundes;
-
-e.
-
-den Massnahmen des Bundes als Arbeitgeber zu Gunsten seiner Angestellten mit Behinderungen;
-
-f.
-
-der Ausrichtung von Finanzhilfen.
-
-2 Die Massnahmen im öffentlichen Verkehr sind in der Verordnung vom 12. No-
-
-vember 20032 über die behindertengerechte Gestaltung des öffentlichen Verkehrs
-geregelt.
-
-AS 2003 4501
-1
-SR 151.3
-2
-SR 151.34
-
-1
-
-151.31
-Art. 2
-
-Rechtsgleichheit
-
-Begriffe
+###### Art. 2 Begriffe
 
 Die folgenden Ausdrücke bedeuten:
-a.
 
-Bau und Erneuerung (Art. 3 Bst. a, c und d BehiG): Die Erstellung und die
-Änderung von Bauten und Anlagen, soweit sie einem ordentlichen oder einfachen kantonalen Bewilligungsverfahren unterstellt sind;
+- a. *Bau und Erneuerung* *(Art. 3 Bst. a, c und d BehiG):* Die Erstellung und die Änderung von Bauten und Anlagen, soweit sie einem ordentlichen oder einfachen kantonalen Bewilligungsverfahren unterstellt sind;
+- b. *Bauten und Anlagen* *(Art. 3 Bst. a BehiG):* befristet errichtete oder auf Dauer angelegte Räumlichkeiten und Einrichtungen;
+- c.
+  *öffentlich zugängliche Bauten und Anlagen (Art. 3 Bst. a BehiG):* Bauten und Anlagen:
+  - 1. die einem beliebigen Personenkreis offen stehen,
+  - 2. die nur einem bestimmten Personenkreis offen stehen, der in einem besonderen Rechtsverhältnis zu Gemeinwesen oder zu Dienstleistungsanbieterinnen und –anbietern steht, welche in der Baute oder Anlage tätig sind. Ausgenommen sind Bauten und Anlagen, die zur Kampf- und Führungsinfrastruktur der Armee gehören, oder
+  - 3. in denen Dienstleistungsanbieterinnen und –anbieter persönliche Dienstleistungen erbringen;
+- d. *Diskriminieren (Art. 6 und 8 Abs. 3 BehiG):* Behinderte besonders krass unterschiedlich und benachteiligend behandeln mit dem Ziel oder der Folge, sie herabzuwürdigen oder auszugrenzen;
+- e. *Arbeitgeber (Art. 13 BehiG):* der Bundesrat, die Bundesversammlung, die Schweizerische Post, die Schweizerischen Bundesbahnen, das Bundesgericht und der ETH-Rat;
+- f. *Internet (Art. 14 Abs. 2 BehiG):*Durch unterschiedliche Anwendungen genutztes Computernetzwerk, welches mit einem Webbrowser oder einer anderen benutzerseitigen Zugangstechnologie genutzt wird.
 
-b.
+# 2. Abschnitt: Eidgenössisches Büro für die Gleichstellung von Menschen <br>mit Behinderungen
 
-Bauten und Anlagen (Art. 3 Bst. a BehiG): befristet errichtete oder auf Dauer
-angelegte Räumlichkeiten und Einrichtungen;
+###### Art. 3 Aufgaben (Art. 19 BehiG)
 
-c.
+<sup>1</sup> Das EBGB ist für Bundesaufgaben im Zusammenhang mit der Gleichstellung der Menschen mit Behinderungen zuständig, soweit sie nicht von anderen besonderen Fachstellen der Bundesverwaltung wahrgenommen werden müssen.
 
-öffentlich zugängliche Bauten und Anlagen (Art. 3 Bst. a BehiG): Bauten
-und Anlagen:
-1. die einem beliebigen Personenkreis offen stehen,
-2. die nur einem bestimmten Personenkreis offen stehen, der in einem besonderen Rechtsverhältnis zu Gemeinwesen oder zu Dienstleistungsanbieterinnen und –anbietern steht, welche in der Baute oder Anlage tätig sind. Ausgenommen sind Bauten und Anlagen, die zur Kampf- und
-Führungsinfrastruktur der Armee gehören, oder
-3. in denen Dienstleistungsanbieterinnen und –anbieter persönliche
-Dienstleistungen erbringen;
+<sup>2</sup> Es fördert die Gleichstellung von behinderten mit nicht behinderten Menschen im öffentlichen Raum und setzt sich für die Beseitigung der rechtlichen oder tatsächlichen Benachteiligungen ein.
 
-d.
+<sup>3</sup>
 
-Diskriminieren (Art. 6 und 8 Abs. 3 BehiG): Behinderte besonders krass unterschiedlich und benachteiligend behandeln mit dem Ziel oder der Folge,
-sie herabzuwürdigen oder auszugrenzen;
+Es nimmt insbesondere folgende Aufgaben wahr:
 
-e.
+- a. Es informiert die Öffentlichkeit und erstellt Dokumentationen.
+- b. Es berät Privatpersonen und Behörden.
+- c. Es prüft die Gesuche um Finanzhilfen.
+- d. Es führt Programme, Informationskampagnen und Pilotversuche durch.
+- e. Es bearbeitet gleichstellungspolitische Fragen auf nationaler und internationaler Ebene.
+- f. Es bereitet die Gesetzgebung sowie Berichte und andere Regierungstätigkeiten im Bereich der Gleichstellung der Behinderten vor.
+- g. Es äussert sich zu andern Gesetzgebungsvorhaben und Massnahmen des Bundes, welche die Frage der Gleichstellung der Behinderten besonders betreffen.
+- h. Es prüft die Beschwerde- und Klageberechtigung von Behindertenorganisationen.
+- i. Es sorgt für die Koordination der Tätigkeiten der besonderen Fachstellen der Bundesverwaltung.
+- j. Es arbeitet mit den Behindertenorganisationen zusammen.
+- k. Es berichtet dem Eidgenössischen Departement des Innern (EDI) regelmässig über seine Tätigkeiten sowie über die Ergebnisse seiner Wirksamkeitsüberprüfung nach Artikel 18 Absatz 3 BehiG.
 
-Arbeitgeber (Art. 13 BehiG): der Bundesrat, die Bundesversammlung, die
-Schweizerische Post, die Schweizerischen Bundesbahnen, das Bundesgericht und der ETH-Rat;
-
-f.
-
-Internet (Art. 14 Abs. 2 BehiG): Durch unterschiedliche Anwendungen genutztes Computernetzwerk, welches mit einem Webbrowser oder einer anderen benutzerseitigen Zugangstechnologie genutzt wird.
-
-2. Abschnitt:
-Eidgenössisches Büro für die Gleichstellung von Menschen
-mit Behinderungen
-Art. 3
-
-Aufgaben
-(Art. 19 BehiG)
-
-1 Das EBGB ist für Bundesaufgaben im Zusammenhang mit der Gleichstellung der
-
-Menschen mit Behinderungen zuständig, soweit sie nicht von anderen besonderen
-Fachstellen der Bundesverwaltung wahrgenommen werden müssen.
-2 Es fördert die Gleichstellung von behinderten mit nicht behinderten Menschen im
-
-öffentlichen Raum und setzt sich für die Beseitigung der rechtlichen oder tatsächlichen Benachteiligungen ein.
-
-2
-
-Behindertengleichstellungsverordnung
-
-151.31
-
-3 Es nimmt insbesondere folgende Aufgaben wahr:
-
-a.
-
-Es informiert die Öffentlichkeit und erstellt Dokumentationen.
-
-b.
-
-Es berät Privatpersonen und Behörden.
-
-c.
-
-Es prüft die Gesuche um Finanzhilfen.
-
-d.
-
-Es führt Programme, Informationskampagnen und Pilotversuche durch.
-
-e.
-
-Es bearbeitet gleichstellungspolitische Fragen auf nationaler und internationaler Ebene.
-
-f.
-
-Es bereitet die Gesetzgebung sowie Berichte und andere Regierungstätigkeiten im Bereich der Gleichstellung der Behinderten vor.
-
-g.
-
-Es äussert sich zu andern Gesetzgebungsvorhaben und Massnahmen des
-Bundes, welche die Frage der Gleichstellung der Behinderten besonders betreffen.
-
-h.
-
-Es prüft die Beschwerde- und Klageberechtigung von Behindertenorganisationen.
-
-i.
-
-Es sorgt für die Koordination der Tätigkeiten der besonderen Fachstellen der
-Bundesverwaltung.
-
-j.
-
-Es arbeitet mit den Behindertenorganisationen zusammen.
-
-k.
-
-Es berichtet dem Eidgenössischen Departement des Innern (EDI) regelmässig über seine Tätigkeiten sowie über die Ergebnisse seiner Wirksamkeitsüberprüfung nach Artikel 18 Absatz 3 BehiG.
-
-Art. 4
-
-Organisation
-(Art. 19 BehiG)
+###### Art. 4 Organisation (Art. 19 BehiG)
 
 Das EBGB ist dem Generalsekretariat des EDI unterstellt.
 
-3. Abschnitt:
-Geltendmachung von Rechtsansprüchen und
-Verhältnismässigkeitsprinzip
-Art. 5
+# 3. Abschnitt: Geltendmachung von Rechtsansprüchen und <br>Verhältnismässigkeitsprinzip
 
-Beschwerde- und klageberechtigte Organisationen
-(Art. 9 BehiG)
+###### Art. 5 Beschwerde- und klageberechtigte Organisationen (Art. 9 BehiG)
 
-1 Beschwerde- und klageberechtigt nach Artikel 9 Absatz 2 BehiG sind Behinder-
+<sup>1</sup>
 
-tenorganisationen:
-a.
+Beschwerde- und klageberechtigt nach Artikel 9 Absatz 2 BehiG sind Behindertenorganisationen:
 
-mit eigener Rechtspersönlichkeit;
+- a. mit eigener Rechtspersönlichkeit;
+- b. die sich seit mindestens 10 Jahren nach ihrem statutarischen Zweck hauptsächlich für die besonderen Belange der Behinderten einsetzen;
+- c. deren Tätigkeit von nationaler Bedeutung ist; und
+- d. die in Anhang 1 dieser Verordnung aufgeführt sind.
 
-b.
+<sup>2</sup> Gesuche um Anerkennung als beschwerde- und klageberechtigte Organisation sind dem EBGB einzureichen. Den Gesuchen sind alle Dokumente, die zur Überprüfung der Voraussetzungen gemäss Absatz 1 Buchstaben a–c notwendig sind, beizulegen.
 
-die sich seit mindestens 10 Jahren nach ihrem statutarischen Zweck hauptsächlich für die besonderen Belange der Behinderten einsetzen;
+<sup>3</sup> Ändern beschwerde- und klageberechtigte Organisationen ihren statutarischen Zweck, ihre Rechtsform oder ihre Bezeichnung, so teilen sie dies dem EBGB unverzüglich mit.
 
-c.
+<sup>4</sup> Das EBGB kontrolliert periodisch, ob die beschwerde- und klageberechtigten Organisationen die Voraussetzungen für das Beschwerde- und Klagerecht erfüllen. Stellt es fest, dass eine Organisation diesen nicht mehr genügt, so beantragt das EDI dem Bundesrat, den Anhang 1 entsprechend zu ändern.
 
-deren Tätigkeit von nationaler Bedeutung ist; und
+###### Art. 6 Abwägung der Interessen (Art. 11 Abs. 1 BehiG)
 
-d.
+<sup>1</sup>
 
-die in Anhang 1 dieser Verordnung aufgeführt sind.
+Zur Beurteilung der Frage, ob ein Missverhältnis im Sinne von Artikel 11 Absatz 1 BehiG vorliegt, muss in der Interessenabwägung namentlich berücksichtigt werden:
 
-3
+- a. die Zahl der Personen, welche die Baute oder die Anlage benutzen oder die Dienstleistung in Anspruch nehmen;
+- b. die Bedeutung der Baute, der Anlage oder der Dienstleistung für die Menschen mit Behinderungen;
+- c. der provisorische oder dauerhafte Charakter der Baute, der Anlage oder der Dienstleistung.
 
-151.31
+<sup>2</sup>
 
-Rechtsgleichheit
+Sind die Interessen der Behinderten gegen die Interessen des Umweltschutzes, des Naturschutzes oder des Heimatschutzes und der Denkmalpflege abzuwägen (Art. 11 Abs. 1 Bst. b BehiG), so sind zusätzlich zu berücksichtigen:
 
-2 Gesuche um Anerkennung als beschwerde- und klageberechtigte Organisation sind
+- a. die Bedeutung der Baute oder der Anlage aus der Sicht des Umweltschutzes, des Naturschutzes oder des Heimatschutzes und der Denkmalpflege; und
+- b.
+  das Ausmass, in dem die verlangten Anpassungen:
+  - 1. die Umwelt beeinträchtigen;
+  - 2. die Bausubstanz, die Struktur und das Erscheinungsbild der Baute oder der Anlage aus der Sicht des Naturschutzes oder des Heimatschutzes und der Denkmalpflege beeinträchtigen.
 
-dem EBGB einzureichen. Den Gesuchen sind alle Dokumente, die zur Überprüfung
-der Voraussetzungen gemäss Absatz 1 Buchstaben a–c notwendig sind, beizulegen.
-3 Ändern
+###### Art. 7 Massgebliche Kosten (Art. 12 Abs. 1 BehiG)
 
-beschwerde- und klageberechtigte Organisationen ihren statutarischen
-Zweck, ihre Rechtsform oder ihre Bezeichnung, so teilen sie dies dem EBGB unverzüglich mit.
+<sup>1</sup> Der maximale Wert von 5 Prozent des Gebäudeversicherungswertes im Sinne von Artikel 12 Absatz 1 BehiG muss auf der Grundlage des Versicherungswertes des Gebäudes vor der Erneuerung berechnet werden.
 
-4 Das
+<sup>2</sup> Als Erneuerungskosten im Sinne von Artikel 12 Absatz 1 BehiG gelten die voraussichtlichen Baukosten ohne besondere Massnahmen für Behinderte.
 
-EBGB kontrolliert periodisch, ob die beschwerde- und klageberechtigten
-Organisationen die Voraussetzungen für das Beschwerde- und Klagerecht erfüllen.
-Stellt es fest, dass eine Organisation diesen nicht mehr genügt, so beantragt das EDI
-dem Bundesrat, den Anhang 1 entsprechend zu ändern.
-Art. 6
+# 4. Abschnitt: Bauvorschriften des Bundes
 
-Abwägung der Interessen
-(Art. 11 Abs. 1 BehiG)
-
-1 Zur Beurteilung der Frage, ob ein Missverhältnis im Sinne von Artikel 11 Absatz 1
-
-BehiG vorliegt, muss in der Interessenabwägung namentlich berücksichtigt werden:
-a.
-
-die Zahl der Personen, welche die Baute oder die Anlage benutzen oder die
-Dienstleistung in Anspruch nehmen;
-
-b.
-
-die Bedeutung der Baute, der Anlage oder der Dienstleistung für die Menschen mit Behinderungen;
-
-c.
-
-der provisorische oder dauerhafte Charakter der Baute, der Anlage oder der
-Dienstleistung.
-
-2 Sind die Interessen der Behinderten gegen die Interessen des Umweltschutzes, des
-
-Naturschutzes oder des Heimatschutzes und der Denkmalpflege abzuwägen (Art. 11
-Abs. 1 Bst. b BehiG), so sind zusätzlich zu berücksichtigen:
-a.
-
-die Bedeutung der Baute oder der Anlage aus der Sicht des Umweltschutzes,
-des Naturschutzes oder des Heimatschutzes und der Denkmalpflege; und
-
-b.
-
-das Ausmass, in dem die verlangten Anpassungen:
-1. die Umwelt beeinträchtigen;
-2. die Bausubstanz, die Struktur und das Erscheinungsbild der Baute oder
-der Anlage aus der Sicht des Naturschutzes oder des Heimatschutzes
-und der Denkmalpflege beeinträchtigen.
-
-Art. 7
-
-Massgebliche Kosten
-(Art. 12 Abs. 1 BehiG)
-
-1 Der maximale Wert von 5 Prozent des Gebäudeversicherungswertes im Sinne von
-
-Artikel 12 Absatz 1 BehiG muss auf der Grundlage des Versicherungswertes des
-Gebäudes vor der Erneuerung berechnet werden.
-2 Als Erneuerungskosten im Sinne von Artikel 12 Absatz 1 BehiG gelten die voraus-
-
-sichtlichen Baukosten ohne besondere Massnahmen für Behinderte.
-
-4
-
-Behindertengleichstellungsverordnung
-
-151.31
-
-4. Abschnitt: Bauvorschriften des Bundes
 (Art. 15 Abs. 2 BehiG)
 
-Art. 8
-1 Die Norm SIA 500 «Hindernisfreie Bauten» ist massgeblich für:3
+###### Art. 8
 
-a.4 die Verwaltungseinheiten, die nach Artikel 8 der Verordnung vom 5. Dezember 20085 über das Immobilienmanagement und die Logistik des Bundes
-für das Immobilienmanagement zuständig sind;
-b.
+<sup>1</sup>
 
-die Verwaltungseinheiten, die Wohnbauten erstellen oder mitfinanzieren;
+Die Norm SIA 500 «Hindernisfreie Bauten» ist massgeblich für:[^3]
 
-c.
+- a.[^4] die Verwaltungseinheiten, die nach Artikel 8 der Verordnung vom 5. Dezember 2008[^5] über das Immobilienmanagement und die Logistik des Bundes für das Immobilienmanagement zuständig sind;
+- b. die Verwaltungseinheiten, die Wohnbauten erstellen oder mitfinanzieren;
+- c. die Verwaltungseinheiten, die Finanzhilfen oder Abgeltungen nach dem Subventionsgesetz vom 5. Oktober 1990[^6] ausrichten.
 
-die Verwaltungseinheiten, die Finanzhilfen oder Abgeltungen nach dem
-Subventionsgesetz vom 5. Oktober 19906 ausrichten.
+<sup>2</sup> Diese Verwaltungseinheiten erarbeiten für ihren jeweiligen Zuständigkeitsbereich ein Konzept zur Umsetzung der Anliegen der Behinderten bezüglich der Bauten und Anlagen im Rahmen der verfügbaren Mittel.
 
-2 Diese Verwaltungseinheiten erarbeiten für ihren jeweiligen Zuständigkeitsbereich
+<sup>3</sup> Die Bestimmungen der Verordnung vom 12. November 2003[^7] über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
 
-ein Konzept zur Umsetzung der Anliegen der Behinderten bezüglich der Bauten und
-Anlagen im Rahmen der verfügbaren Mittel.
-3 Die Bestimmungen der Verordnung vom 12. November 20037 über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
+# 5. Abschnitt: Dienstleistungen des Bundes
 
-5. Abschnitt: Dienstleistungen des Bundes
-Art. 9
+###### Art. 9 Dienstleistungen mit Publikumsverkehr
 
-Dienstleistungen mit Publikumsverkehr
+<sup>1</sup> Die Verwaltungseinheiten der zentralen und dezentralen Bundesverwaltung, die Organisationen und die Unternehmen nach Artikel 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^8] (RVOG) sowie die Organisationen und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind, ergreifen die notwendigen baulichen und technischen Massnahmen, um ihre Dienstleistungen für Menschen mit Behinderungen zugänglich zu machen.
 
-1 Die Verwaltungseinheiten der zentralen und dezentralen Bundesverwaltung, die
+<sup>2</sup> Sie rüsten insbesondere ihre Automaten so aus, dass Behinderte sie benutzen können.
 
-Organisationen und die Unternehmen nach Artikel 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19978 (RVOG) sowie die Organisationen
-und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind, ergreifen
-die notwendigen baulichen und technischen Massnahmen, um ihre Dienstleistungen
-für Menschen mit Behinderungen zugänglich zu machen.
-2 Sie
+<sup>3</sup> Sie stellen sicher, dass behinderte Personen, die auf Grund ihrer Behinderung technische Hilfsmittel nicht selbstständig bedienen können, die notwendige Hilfestellung erhalten.
 
-rüsten insbesondere ihre Automaten so aus, dass Behinderte sie benutzen
-können.
+<sup>4</sup> Die Bestimmungen der Verordnung vom 12. November 2003[^9] über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
 
-3 Sie stellen sicher, dass behinderte Personen, die auf Grund ihrer Behinderung
+###### Art. 10 Dienstleistungen im Internet
 
-technische Hilfsmittel nicht selbstständig bedienen können, die notwendige Hilfestellung erhalten.
-4 Die Bestimmungen der Verordnung vom 12. November 20039 über die behindertengerechte Gestaltung des öffentlichen Verkehrs bleiben vorbehalten.
-3
-4
-5
-6
-7
-8
-9
+<sup>1</sup> Die Information sowie die Kommunikations-und Transaktionsdienstleistungen über das Internet müssen für Sprach‑, Hör- und Sehbehinderte sowie motorisch Behinderte zugänglich sein. Zu diesem Zweck müssen die Internetangebote entsprechend den internationalen Informatikstandards, insbesondere den Richtlinien des World Wide Web Konsortiums (W3C) über den Zugang von Internetseiten, und, subsidiär, entsprechend den nationalen Informatikstandards eingerichtet sein.
 
-Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1737).
-Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1737).
-SR 172.010.21
-SR 616.1
-SR 151.34
-SR 172.010
-SR 151.34
+<sup>2</sup>
 
-5
+Die folgenden Verwaltungseinheiten und Organe erlassen die dazu notwendigen Richtlinien:
 
-151.31
+- a.[^10] der Bereich digitale Transformation und IKT-Lenkung der Bundeskanzlei: für die Verwaltungseinheiten nach Artikel 2 Absatz 1 RVOG[^11];
+- b. die verantwortlichen Organe der Verwaltungseinheiten, Organisationen und Unternehmungen nach Artikel 2 Absätze 3 und 4 RVOG sowie der Organisationen und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind: für ihre jeweiligen Tätigkeitsgebiete.
 
-Rechtsgleichheit
+<sup>3</sup> Die Richtlinien werden in Zusammenarbeit mit Behindertenorganisationen und professionellen Organisationen, die auf die Bereiche Informatik und Kommunikation spezialisiert sind, erarbeitet. Sie werden regelmässig dem neusten technischen Stand angepasst.
 
-Art. 10
+###### Art. 11 Besondere Massnahmen für Sprach‑, Hör- oder Sehbehinderte (Art. 14 Abs. 1 BehiG)
 
-Dienstleistungen im Internet
+Die Verwaltungseinheiten, Organisationen und Unternehmungen nach Artikel 2 RVOG[^12] treffen auf Verlangen einer sprach‑, hör- oder sehbehinderten Person die nötigen Vorkehren, damit diese die zuständigen Vertreterinnen und Vertreter der Behörden aufsuchen und mit ihnen kommunizieren kann. Diese Vorkehren sind innert einer Frist zu treffen, die der Dringlichkeit und den Umständen Rechnung trägt.
 
-1 Die
+# 6. Abschnitt: Massnahmen im Bereich des Bundespersonals
 
-Information sowie die Kommunikations-und Transaktionsdienstleistungen
-über das Internet müssen für Sprach-, Hör- und Sehbehinderte sowie motorisch
-Behinderte zugänglich sein. Zu diesem Zweck müssen die Internetangebote entsprechend den internationalen Informatikstandards, insbesondere den Richtlinien des
-World Wide Web Konsortiums (W3C) über den Zugang von Internetseiten, und,
-subsidiär, entsprechend den nationalen Informatikstandards eingerichtet sein.
-
-2 Die folgenden Verwaltungseinheiten und Organe erlassen die dazu notwendigen
-
-Richtlinien:
-a.
-
-für die Verwaltungseinheiten nach Artikel 2 Absatz 1 RVOG10: der in Artikel 11 der Bundesinformatikverordnung vom 26. September 200311 vorgesehene Informatikrat und die Bundeskanzlei;
-
-b.
-
-die verantwortlichen Organe der Verwaltungseinheiten, Organisationen und
-Unternehmungen nach Artikel 2 Absätze 3 und 4 RVOG sowie der Organisationen und Unternehmen, die gestützt auf eine Konzession des Bundes tätig sind: für ihre jeweiligen Tätigkeitsgebiete.
-
-3 Die Richtlinien werden in Zusammenarbeit mit Behindertenorganisationen und
-
-professionellen Organisationen, die auf die Bereiche Informatik und Kommunikation spezialisiert sind, erarbeitet. Sie werden regelmässig dem neusten technischen
-Stand angepasst.
-Art. 11
-
-Besondere Massnahmen für Sprach-, Hör- oder Sehbehinderte
-(Art. 14 Abs. 1 BehiG)
-
-Die Verwaltungseinheiten, Organisationen und Unternehmungen nach Artikel 2
-RVOG12 treffen auf Verlangen einer sprach-, hör- oder sehbehinderten Person die
-nötigen Vorkehren, damit diese die zuständigen Vertreterinnen und Vertreter der
-Behörden aufsuchen und mit ihnen kommunizieren kann. Diese Vorkehren sind
-innert einer Frist zu treffen, die der Dringlichkeit und den Umständen Rechnung
-trägt.
-
-10
-11
-12
-
-6
-
-SR 172.010
-[AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491.
-AS 2011 6093 Art. 29 Abs. 1]. Siehe Heute: V vom 9. Dez. 2011 (SR 172.010.58).
-SR 172.010
-
-Behindertengleichstellungsverordnung
-
-151.31
-
-6. Abschnitt: Massnahmen im Bereich des Bundespersonals
 (Art. 13 BehiG)
 
-Art. 12
+###### Art. 12 Anpassung des beruflichen Umfelds
 
-Anpassung des beruflichen Umfelds
+<sup>1</sup>
 
-1 Der Arbeitgeber ergreift die notwendigen Massnahmen, um das berufliche Umfeld
+Der Arbeitgeber ergreift die notwendigen Massnahmen, um das berufliche Umfeld entsprechend den Bedürfnissen seiner behinderten Angestellten zu gestalten, insbesondere durch Anpassung der folgenden Bereiche:
 
-entsprechend den Bedürfnissen seiner behinderten Angestellten zu gestalten, insbesondere durch Anpassung der folgenden Bereiche:
-a.
+- a. Arbeitsräume;
+- b. Arbeitsplätze;
+- c. Arbeitszeiten;
+- d. Möglichkeiten der beruflichen Weiterbildung;
+- e. Karrierenplanung.
 
-Arbeitsräume;
+<sup>2</sup> Er ergreift die notwendigen Massnahmen zur Anpassung des internen Informatiknetzwerkes (Intranet) gemäss den in Artikel 10 Absatz 1 aufgestellten Grundsätzen.
 
-b.
-
-Arbeitsplätze;
-
-c.
-
-Arbeitszeiten;
-
-d.
-
-Möglichkeiten der beruflichen Weiterbildung;
-
-e.
-
-Karrierenplanung.
-
-2 Er ergreift die notwendigen Massnahmen zur Anpassung des internen Informa-
-
-tiknetzwerkes (Intranet) gemäss den in Artikel 10 Absatz 1 aufgestellten Grundsätzen.
-Art. 13
-
-Integrationsbeauftragte
+###### Art. 13 Integrationsbeauftragte
 
 Der Arbeitgeber bezeichnet eine Person aus dem Personal, die ihn und die angestellten behinderten Personen in Fragen der Integration der Menschen mit Behinderungen im beruflichen Umfeld berät.
-Art. 14
 
-Begründung einer Nichtanstellung
+###### Art. 14 Begründung einer Nichtanstellung
 
-Hat eine behinderte Person begründeten Verdacht, dass sie wegen ihrer Behinderung
-nicht angestellt wurde, so kann sie vom Arbeitgeber verlangen, dass er die Gründe
-der Nichtanstellung schriftlich darlegt.
-Art. 15
+Hat eine behinderte Person begründeten Verdacht, dass sie wegen ihrer Behinderung nicht angestellt wurde, so kann sie vom Arbeitgeber verlangen, dass er die Gründe der Nichtanstellung schriftlich darlegt.
 
-Koordination
+###### Art. 15 Koordination
 
-Das eidgenössische Personalamt koordiniert die Umsetzung der betrieblichen
-Gleichstellung der Behinderten in der zentralen Bundesverwaltung.
+Das eidgenössische Personalamt koordiniert die Umsetzung der betrieblichen Gleichstellung der Behinderten in der zentralen Bundesverwaltung.
 
-7. Abschnitt: Finanzhilfen
-Art. 16
+# 7. Abschnitt: Finanzhilfen
 
-Besondere Programme für Sprach-, Hör- oder Sehbehinderte
-(Art. 14 Abs. 3 BehiG)
+###### Art. 16 Besondere Programme für Sprach-, Hör- oder Sehbehinderte (Art. 14 Abs. 3 BehiG)
 
-1 Der
+<sup>1</sup>
 
-Bund kann Finanzhilfen an Kantone ausrichten, welche im Rahmen der
-Grundschulausbildung:
-a.
+Der Bund kann Finanzhilfen an Kantone ausrichten, welche im Rahmen der Grundschulausbildung:
 
-die notwendigen personellen und organisatorischen Massnahmen ergreifen,
-um den sprach-, hör- oder sehbehinderten Kindern und Jugendlichen die
-Ausbildung in Regelklassen zu ermöglichen;
-7
+- a. die notwendigen personellen und organisatorischen Massnahmen ergreifen, um den sprach‑, hör- oder sehbehinderten Kindern und Jugendlichen die Ausbildung in Regelklassen zu ermöglichen;
+- b. den nicht sprach‑, hör- oder sehbehinderten Kindern und Jugendlichen das Erlernen der Gebärdensprache oder der Brailleschrift anbieten.
 
-151.31
-b.
+<sup>2</sup>
 
-Rechtsgleichheit
+Er kann Finanzhilfen an nicht gewinnorientierte Organisationen und Einrichtungen von nationaler Bedeutung ausrichten, die:
 
-den nicht sprach-, hör- oder sehbehinderten Kindern und Jugendlichen das
-Erlernen der Gebärdensprache oder der Brailleschrift anbieten.
+- a. sprach-, hör- oder sehbehinderten Personen Hilfestellungen anbieten, welche die Kommunikation untereinander und mit anderen Personen ermöglichen;
+- b. sich an der Ausbildung von spezialisierten Personen für die Kommunikation mit sprach-, hör- oder sehbehinderten Personen beteiligen.
 
-2 Er kann Finanzhilfen an nicht gewinnorientierte Organisationen und Einrichtungen
+<sup>3</sup> Die Finanzhilfen werden nur für befristete Programme ausgerichtet.
 
-von nationaler Bedeutung ausrichten, die:
-a.
+###### Art. 17 Beiträge für Programme zur Integration Behinderter (Art. 16 Abs. 3 BehiG)
 
-sprach-, hör- oder sehbehinderten Personen Hilfestellungen anbieten, welche
-die Kommunikation untereinander und mit anderen Personen ermöglichen;
+<sup>1</sup>
 
-b.
+Beiträge können insbesondere geleistet werden für befristete Programme, die:
 
-sich an der Ausbildung von spezialisierten Personen für die Kommunikation
-mit sprach-, hör- oder sehbehinderten Personen beteiligen.
+- a. einen starken Praxisbezug aufweisen;
+- b. über die Dauer der Beitragszahlung hinaus wirken;
+- c. die Zusammenarbeit mit anderen Organisationen fördern;
+- d. eine Verbindung mit anderen Programmen ermöglichen; oder
+- e. experimentellen Charakter aufweisen.
 
-3 Die Finanzhilfen werden nur für befristete Programme ausgerichtet.
+<sup>2</sup>
 
-Art. 17
+Ebenfalls mit Beiträgen unterstützt werden können:
 
-Beiträge für Programme zur Integration Behinderter
-(Art. 16 Abs. 3 BehiG)
+- a. die Entwicklung von Grundlagen für Programme;
+- b. die Evaluation von bereits bestehenden Programmen;
+- c. die Sensibilisierungsarbeit.
 
-1 Beiträge können insbesondere geleistet werden für befristete Programme, die:
+###### Art. 18 Beiträge für Pilotversuche zur Integration im Erwerbsleben <br>(Art. 17 BehiG)
 
-a.
+<sup>1</sup>
 
-einen starken Praxisbezug aufweisen;
+Beiträge können insbesondere geleistet werden für befristete Versuche, die:
 
-b.
+- a. die Integration Behinderter in bestehende Arbeitsprozesse ermöglichen;
+- b. Arbeitnehmerinnen und Arbeitnehmern, die von einer Behinderung bedroht sind, den Erhalt des bisherigen Arbeitsplatz ermöglichen;
+- c. die Entwicklung behindertengerechter Arbeitsplätze in Betrieben fördern;
+- d. Zusammenarbeitsformen von Behinderten mit Nichtbehinderten erproben.
 
-über die Dauer der Beitragszahlung hinaus wirken;
+<sup>2</sup>
 
-c.
+Beiträge werden nur geleistet, wenn die Versuche:
 
-die Zusammenarbeit mit anderen Organisationen fördern;
+- a. über die Dauer der Beitragszahlung hinaus wirken;
+- b. in den Organisationen und Betrieben gut verankert sind; oder
+- c. experimentellen Charakter aufweisen.
 
-d.
+###### Art. 19 Eigenleistung
 
-eine Verbindung mit anderen Programmen ermöglichen; oder
+Finanzhilfen nach dieser Verordnung werden nur ausgerichtet, wenn die verantwortlichen Kantone, Gemeinwesen oder Organisationen eine zumutbare Eigenleistung für das Projekt erbringen.
 
-e.
+###### Art. 20 Einreichung der Gesuche
 
-experimentellen Charakter aufweisen.
+<sup>1</sup> Gesuche um Finanzhilfen nach dieser Verordnung sind beim EBGB einzureichen.
 
-2 Ebenfalls mit Beiträgen unterstützt werden können:
+<sup>2</sup> Das EBGB legt die jährlichen Eingabetermine fest.[^13]
 
-a.
+<sup>3</sup>
 
-die Entwicklung von Grundlagen für Programme;
+Dem Gesuch müssen beigelegt werden:
 
-b.
+- a. eine genaue Beschreibung des Projekts, für das um Unterstützung nachgesucht wird;
+- b. eine Zielformulierung;
+- c. ein Konzept zur Umsetzung und Verbreitung der Projektergebnisse (Transferkonzept);
+- d. ein Evaluationskonzept;
+- e. ein detaillierter Voranschlag und ein Finanzierungsplan;
+- f. alle notwendigen Angaben über die am Projekt beteiligten Organisationen;
+- g. ein Zeitplan über die Durchführung.
 
-die Evaluation von bereits bestehenden Programmen;
+###### Art. 21 Prüfung der Gesuche
 
-c.
+<sup>1</sup> Das EBGB prüft die Gesuche um Finanzhilfen. Es kann Fachleute beiziehen.
 
-die Sensibilisierungsarbeit.
+<sup>2</sup> Es trägt dabei den besonderen Bedürfnissen von Frauen mit Behinderungen Rechnung.
 
-Art. 18
+<sup>3</sup> Es kann verlangen, dass Projekte überarbeitet oder mit anderen Projekten koordiniert werden.
 
-Beiträge für Pilotversuche zur Integration im Erwerbsleben
-(Art. 17 BehiG)
+###### Art. 22 Festsetzung der Beiträge
 
-1 Beiträge können insbesondere geleistet werden für befristete Versuche, die:
+<sup>1</sup> Die Höhe der Finanzhilfen wird, im Rahmen der bewilligten Kredite, pauschal oder nach Aufwand festgesetzt. Bei Finanzhilfen, die sich nach Aufwand bemessen, wird im Voraus ein Höchstbeitrag festgesetzt.
 
-a.
+<sup>2</sup> Die Finanzhilfen können als einmalige oder als periodische Beiträge ausgerichtet werden.
 
-die Integration Behinderter in bestehende Arbeitsprozesse ermöglichen;
-
-b.
-
-Arbeitnehmerinnen und Arbeitnehmern, die von einer Behinderung bedroht
-sind, den Erhalt des bisherigen Arbeitsplatz ermöglichen;
-
-c.
-
-die Entwicklung behindertengerechter Arbeitsplätze in Betrieben fördern;
-
-d.
-
-Zusammenarbeitsformen von Behinderten mit Nichtbehinderten erproben.
-
-2 Beiträge werden nur geleistet, wenn die Versuche:
-
-8
-
-a.
-
-über die Dauer der Beitragszahlung hinaus wirken;
-
-b.
-
-in den Organisationen und Betrieben gut verankert sind; oder
-
-c.
-
-experimentellen Charakter aufweisen.
-
-Behindertengleichstellungsverordnung
-
-Art. 19
-
-151.31
-
-Eigenleistung
-
-Finanzhilfen nach dieser Verordnung werden nur ausgerichtet, wenn die verantwortlichen Kantone, Gemeinwesen oder Organisationen eine zumutbare Eigenleistung
-für das Projekt erbringen.
-Art. 20
-
-Einreichung der Gesuche
-
-1 Gesuche um Finanzhilfen nach dieser Verordnung sind beim EBGB einzureichen.
-2 Das EBGB legt die jährlichen Eingabetermine fest.13
-3 Dem Gesuch müssen beigelegt werden:
-
-a.
-
-eine genaue Beschreibung des Projekts, für das um Unterstützung nachgesucht wird;
-
-b.
-
-eine Zielformulierung;
-
-c.
-
-ein Konzept zur Umsetzung und Verbreitung der Projektergebnisse (Transferkonzept);
-
-d.
-
-ein Evaluationskonzept;
-
-e.
-
-ein detaillierter Voranschlag und ein Finanzierungsplan;
-
-f.
-
-alle notwendigen Angaben über die am Projekt beteiligten Organisationen;
-
-g.
-
-ein Zeitplan über die Durchführung.
-
-Art. 21
-
-Prüfung der Gesuche
-
-1 Das EBGB prüft die Gesuche um Finanzhilfen. Es kann Fachleute beiziehen.
-2 Es trägt dabei den besonderen Bedürfnissen von Frauen mit Behinderungen Rech-
-
-nung.
-3 Es kann verlangen, dass Projekte überarbeitet oder mit anderen Projekten koordi-
-
-niert werden.
-Art. 22
-
-Festsetzung der Beiträge
-
-1 Die Höhe der Finanzhilfen wird, im Rahmen der bewilligten Kredite, pauschal
-
-oder nach Aufwand festgesetzt. Bei Finanzhilfen, die sich nach Aufwand bemessen,
-wird im Voraus ein Höchstbeitrag festgesetzt.
-2 Die Finanzhilfen können als einmalige oder als periodische Beiträge ausgerichtet
-
-werden.
-Art. 23
-
-Entscheid
+###### Art. 23 Entscheid
 
 Das EDI entscheidet über die Gewährung von Finanzhilfen. Es kann diese Kompetenz ans EBGB delegieren.
-13
 
-Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010
-(AS 2010 1737).
+###### Art. 24 Überwachung und Berichterstattung
 
-9
+<sup>1</sup> Das EBGB überwacht die Durchführung der Projekte.
 
-151.31
-Art. 24
+<sup>2</sup> Die Gesuchstellerin oder der Gesuchsteller berichtet dem EBGB regelmässig über den Verlauf des Projekts und reicht ihm spätestens drei Monate nach dessen Abschluss einen Schlussbericht ein.
 
-Rechtsgleichheit
+<sup>3</sup> Das EBGB erlässt Weisungen über die Berichterstattung.
 
-Überwachung und Berichterstattung
+###### Art. 25 Evaluation
 
-1 Das EBGB überwacht die Durchführung der Projekte.
-2 Die Gesuchstellerin oder der Gesuchsteller berichtet dem EBGB regelmässig über
+<sup>1</sup> Das EBGB überprüft die Evaluation der Projekte durch die Gesuchstellerin oder den Gesuchsteller.
 
-den Verlauf des Projekts und reicht ihm spätestens drei Monate nach dessen Abschluss einen Schlussbericht ein.
-3 Das EBGB erlässt Weisungen über die Berichterstattung.
+<sup>2</sup> Es kann Fachleute beiziehen.
 
-Art. 25
+# 8. Abschnitt: Schlussbestimmungen
 
-Evaluation
-
-1 Das EBGB überprüft die Evaluation der Projekte durch die Gesuchstellerin oder
-
-den Gesuchsteller.
-2 Es kann Fachleute beiziehen.
-
-8. Abschnitt: Schlussbestimmungen
-Art. 26
-
-Änderung bisherigen Rechts
+###### Art. 26 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
-Art. 27
 
-Inkrafttreten
+###### Art. 27 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-10
+Anhang 1
 
-151.31
-
-Behindertengleichstellungsverordnung
-
-Anhang 114
 (Art. 5)
 
-Verzeichnis der nach BehiG beschwerde- und klageberechtigten
-Behindertenorganisationen
-1.
+# Verzeichnis der nach BehiG beschwerde- und klageberechtigten Behindertenorganisationen
 
-AGILE.CH Die Organisationen von Menschen mit Behinderung
-
-2.
-
-Federazione Ticinese Integrazione Andicap (FTIA)
-
-3.
-
-pro audito schweiz
-
-4.
-
-Pro Infirmis
-
-5.
-
-Procap
-
-6.
-
-Inclusion Handicap
-
-7.
-
-Schweizer Paraplegiker-Vereinigung (SPV)
-
-8.
-
-Schweizerischer Blinden- und Sehbehindertenverband (SBV)
-
-9.
-
-Schweizerischer Blindenbund Selbsthilfe blinder und sehbehinderter Menschen (SBb)
-
-10.
-
-Schweizerischer Zentralverein für das Blindenwesen (SZB)
-
-11.
-
-Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen (Sonos)
-
-12.
-
-Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
-
-13.
-
-Schweizerischer Gehörlosenbund (SGB-FSS)
-
-14.
-
-Insieme Schweizerische Vereinigung der Elternvereine für Menschen mit
-einer geistigen Behinderung
-
-14
-
-Fassung gemäss Ziff. I der V vom 4. Dez. 2015, in Kraft seit 1. Jan. 2016
-(AS 2015 5561).
-
-11
-
-151.31
-
-Rechtsgleichheit
+- 1. AGILE.CH Die Organisationen von Menschen mit Behinderung
+- 2. Federazione Ticinese Integrazione Andicap (FTIA)
+- 3. pro audito schweiz
+- 4. Pro Infirmis
+- 5. Procap
+- 6. Inclusion Handicap
+- 7. Schweizer Paraplegiker-Vereinigung (SPV)
+- 8. Schweizerischer Blinden- und Sehbehindertenverband (SBV)
+- 9. Schweizerischer Blindenbund Selbsthilfe blinder und sehbehinderter Menschen (SBb)
+- 10. Schweizerischer Zentralverein für das Blindenwesen (SZB)
+- 11. Schweizerischer Verband für Gehörlosen- und Hörgeschädigten-Organisationen (Sonos)
+- 12. Stiftung zur Förderung einer behindertengerechten baulichen Umwelt
+- 13. Schweizerischer Gehörlosenbund (SGB-FSS)
+- 14. Insieme Schweizerische Vereinigung der Elternvereine für Menschen mit einer geistigen Behinderung
 
 Anhang 2
+
 (Art. 26)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…15
 
-15
+…<sup>[^14]</sup>
 
-12
-
-Die Änderungen können unter AS 2003 4501 konsultiert werden.
+[^1]: SR 151.3
+[^2]: SR 151.34
+[^3]: Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010 (AS 2010 1737).
+[^4]: Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010 (AS 2010 1737).
+[^5]: SR 172.010.21
+[^6]: SR 616.1
+[^7]: SR 151.34
+[^8]: SR 172.010
+[^9]: SR 151.34
+[^10]: Fassung gemäss Anhang Ziff. 4 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
+[^11]: SR 172.010
+[^12]: SR 172.010
+[^13]: Fassung gemäss Ziff. I der V vom 28. April 2010, in Kraft seit 1. Juni 2010 (AS 2010 1737).
+[^14]: Die Änderungen können unter AS 2003 4501 konsultiert werden.
