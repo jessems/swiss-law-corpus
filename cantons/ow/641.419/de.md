@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "641.419"
 title: "Ausführungsbestimmungen über den Steuerbezug"
 lang: "de"
-version: "2017-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/1137/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.419/versions/1889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13129"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über den Steuerbezug
 
-vom 18.12.2001 (Stand 01.01.2017)
+vom 18.12.2001 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Obwalden,
 
-gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 1994[^1], \*
+gestützt auf Artikel 60, Artikel 64 Absatz 1 und Artikel 65 der Vollziehungsverordnung zum Steuergesetz vom 18. November 1994[^1], \*
 
 beschliesst:
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### Art. 3 Zinsberechnung
 
-<sup>1</sup> Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ausgleichszins zu Lasten der Steuerpflichtigen unter Fr. 20.– pro Steuerjahr oder Steuerfall (bei nicht periodischen Steuern) wird nicht in Rechnung gestellt und abgeschrieben. \*
+<sup>1</sup> Liegen provisorische Rechnungen vor, so sind diese innert 30 Tagen ab Fälligkeit auf den Verfalltag zu bezahlen. Ab dem Verfalltag gilt zu Lasten der Steuerpflichtigen der Ausgleichszinssatz auf der provisorischen Rechnung. Ein Ausgleichszins zu Lasten der Steuerpflichtigen von unter Fr. 50.– pro Steuerjahr oder Steuerfall wird nicht in Rechnung gestellt und abgeschrieben. \*
 
 <sup>2</sup> Provisorische Rechnungen, die nicht innert 30 Tagen bezahlt werden, werden gemahnt. Werden die geschuldeten Beträge auch nach der Mahnung nicht bezahlt, so ist die Betreibung einzuleiten.
 
@@ -90,7 +90,8 @@ Ursprüngliche Fundstelle: OGS 2001, 80
 geändert durch:
 
 - Nachtrag vom 15. Oktober 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 45),
-- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64)
+- Ausführungsbestimmungen über das Konsolidierung- und Aufgabenüberprüfungspaket vom 8. November 2016 (OGS 2016, 64),
+- Nachtrag vom 3. November 2020, in Kraft seit 1. Januar 2021 (OGS 2020, 48)
 
 OGS 2001, 80
 
@@ -106,6 +107,7 @@ OGS 2001, 80
 | 15.10.2013 | 01.01.2014 | Art. 6 Abs. 1, a. | geändert | OGS 2013, 45 |
 | 08.11.2016 | 01.01.2017 | Ingress | geändert | OGS 2016, 64 |
 | 08.11.2016 | 01.01.2017 | Art. 3a | eingefügt | OGS 2016, 64 |
+| 03.11.2020 | 01.01.2021 | Art. 3 Abs. 1 | geändert | OGS 2020, 48 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -115,6 +117,7 @@ OGS 2001, 80
 | Ingress | 08.11.2016 | 01.01.2017 | geändert | OGS 2016, 64 |
 | Art. 1 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
 | Art. 3 Abs. 1 | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
+| Art. 3 Abs. 1 | 03.11.2020 | 01.01.2021 | geändert | OGS 2020, 48 |
 | Art. 3a | 08.11.2016 | 01.01.2017 | eingefügt | OGS 2016, 64 |
 | Art. 5 Abs. 1, b. | 15.10.2013 | 01.01.2014 | aufgehoben | OGS 2013, 45 |
 | Art. 5 Abs. 1, c. | 15.10.2013 | 01.01.2014 | geändert | OGS 2013, 45 |
