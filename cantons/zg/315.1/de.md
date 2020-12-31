@@ -1,174 +1,107 @@
 ---
 jurisdiction: "ZG"
 number: "315.1"
-title: "Verordnung betreffend Einführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten"
+title: "Kantonale Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/315.1/versions/919/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/315.1/versions/2181/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21023"
 format: "lexwork"
 ---
 
 315.1
 
-Verordnung<br>betreffend Einführung des Bundesgesetzes über die Hilfe an Opfer von Straftaten
+Kantonale Verordnung zur Bundesgesetzgebung über die Hilfe an Opfer von Straftaten
 
-Vom 22. Dezember 1992 (Stand 1. Januar 1999)
+(VOHG)
+
+Vom 1. Dezember 2020 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Bundesgesetzes über die Hilfe an Opfer von Straftaten vom 4. Oktober 1991 (Opferhilfegesetz, OHG)[^1] sowie gestützt auf § 47 Bst. d der Kantonsverfassung[^2],
+gestützt auf Art. 9, 15, 21, 24, und 29 des Bundesgesetzes über die Hilfe an Opfer von Straftaten (Opferhilfegesetz, OHG) vom 23. März 2007[^1], und § 47 Abs. 1 Bst. d der Kantonsverfassung vom 31. Januar 1894[^2],
 
 beschliesst:
 
-# 1. Allgemeines
+###### § 1 Gegenstand
 
-###### § 1 Zweck
+<sup>1</sup> Diese Verordnung regelt die Zuständigkeiten und das Verfahren für den Vollzug der Bundesgesetzgebung über die Hilfe an Opfer von Straftaten.
 
-<sup>1</sup> Bis zum Erlass des kantonalen Einführungsgesetzes dient diese Verordnung der Einführung des eidgenössischen Opferhilfegesetzes und seiner Ausführungsverordnung[^3].
+<sup>2</sup> Für den Schutz und die Rechte des Opfers im Strafverfahren gelten die Bestimmungen der Schweizerischen Strafprozessordnung[^3].
 
-###### § 2 Organisation
+###### § 2 Opferhilfestelle
 
-<sup>1</sup> Die Sicherheitsdirektion vollzieht vorläufig die Bestimmungen der Opferhilfegesetzgebung und ist bis zum Erlass des kantonalen Einführungsgesetzes Opferhilfestelle. \*
+<sup>1</sup> Die Sicherheitsdirektion vollzieht als Opferhilfestelle die Opferhilfegesetzgebung.
 
-<sup>2</sup> Beratungsstellen sind die von der Sicherheitsdirektion anerkannten öffentlichen und privaten Organisationen. \*
+<sup>2</sup> Sie entscheidet über Gesuche betreffend:
 
-###### § 3 Aufsicht
+- a) Soforthilfe, sofern nicht die Opferberatungsstelle zuständig ist;
+- b) längerfristige Hilfe;
+- c) Entschädigungsvorschüsse; und
+- d) Entschädigung und Genugtuung.
 
-<sup>1</sup> Die Beratungsstellen unterstehen der Aufsicht der Sicherheitsdirektion. \*
+<sup>3</sup> Die Opferhilfestelle vertritt den Kanton in Beschwerdeverfahren vor dem Verwaltungsgericht und dem Bundesgericht sowie bei der Geltendmachung von Regressansprüchen gegenüber Dritten, namentlich gegen die Täterin oder den Täter sowie gegen Versicherungen.
 
-<sup>2</sup> Sie kann einer Beratungsstelle die Anerkennung entziehen, wenn die Voraussetzungen dafür nicht mehr gegeben sind.
+<sup>4</sup> Die Opferhilfestelle erlässt Richtlinien über Art und Umfang der Soforthilfe und der längerfristigen Hilfe.
 
-# 2. Aufgaben der Sicherheitsdirektion \*
+<sup>5</sup> Der Opferhilfestelle obliegt die Aufsicht über die Opferberatungsstelle.
 
-###### § 4 Beratungsstellen
+###### § 3 Schweigepflicht
 
-<sup>1</sup> Die Sicherheitsdirektion schliesst im Einvernehmen mit der Finanzdirektion mit den anerkannten öffentlichen und privaten Organisationen die notwendigen Verträge ab. \*
+<sup>1</sup> Die Opferhilfestelle untersteht der Schweigepflicht gemäss Art. 11 OHG[^4].
 
-###### § 5 Ausbildung
+###### § 4 Opferberatungsstelle
 
-<sup>1</sup> Die Sicherheitsdirektion legt die beruflichen Voraussetzungen für diejenigen Personen fest, die unmittelbar mit der Opferhilfe betraut sind. \*
+<sup>1</sup> Der Regierungsrat bezeichnet eine oder mehrere fachlich selbständige Opferberatungsstellen.
 
-<sup>2</sup> Ihr obliegt deren fachliche Weiterbildung im Rahmen der Ausbildung des Bundes (Art. 8 Opferhilfeverordnung).
+<sup>2</sup> Er kann die Aufgaben einer Opferberatungsstelle mittels Leistungsvereinbarung an private oder öffentlichrechtliche Institutionen auslagern.
 
-###### § 6 Kostengutsprachen
+###### § 5 Aufgaben der Opferberatungsstelle
 
-<sup>1</sup> Die Sicherheitsdirektion kann den Beratungsstellen in begründeten Fällen Kostengutsprache gewähren (Art. 3 OHG). \*
+<sup>1</sup> Die Opferberatungsstelle:
 
-# 3. Beratung
+- a) erfüllt die Aufgaben gemäss Art. 12 und Art. 13 Abs. 1 und 2 OHG[^5];
+- b) entscheidet über Soforthilfe bis 1000 Franken;
+- c) unterstützt Opfer und ihre Angehörigen bei der Geltendmachung von Soforthilfe über 1000 Franken, längerfristiger Hilfe, Entschädigungsvorschüssen sowie Entschädigung und Genugtuung bei der Opferhilfestelle;
+- d) informiert die Öffentlichkeit über die Opferhilfe (Öffentlichkeitsarbeit).
 
-###### § 7 Aufgaben der Beratungsstellen
+###### § 6 Verfahren
 
-<sup>1</sup> Die Beratungsstellen erfüllen die im Opferhilfegesetz genannten Aufgaben (Art. 3 OHG).
+<sup>1</sup> Die Opferberatungsstelle informiert die Opferhilfestelle umgehend über die erteilte Soforthilfe.
 
-<sup>2</sup> Wenn dem Opfer bessere Hilfe geleistet werden kann, ist die von ihm aufgesuchte Beratungsstelle verpflichtet, den Fall einer anderen Beratungsstelle oder einer medizinischen, psychologischen, sozialen oder juristischen Fachperson zu überweisen.
+<sup>2</sup> Die Kosten für längerfristige Hilfe werden in der Regel nur nach vorgängiger Kostengutsprache der Opferhilfestelle übernommen.
 
-<sup>3</sup> Können sich die Beratungsstelle und das Opfer über die Weiterführung der Beratung oder Hilfeleistung nicht einigen, entscheidet der Regierungsrat.
+###### § 7 Anwaltstarif
 
-###### § 8 Geschäftsführung
+<sup>1</sup> Der von der Opferhilfe vergütete Stundenansatz für Anwältinnen und Anwälte richtet sich nach der Entschädigung für die unentgeltliche Rechtsbeistandschaft gemäss Verordnung über den Anwaltstarif (AnwT) vom 3. Dezember 1996[^6].
 
-<sup>1</sup> Jede Beratungsstelle führt ein Verzeichnis über die Personen, die ihre Hilfe in Anspruch genommen haben oder nehmen.
+<sup>2</sup> Eine Substitution ist nur nach vorgängiger Zustimmung zulässig. Das Honorar beträgt die Hälfte des Honorars nach Abs. 1.
 
-<sup>2</sup> Sie gibt auf Anfrage und im Einverständnis mit dem Opfer anderen Beratungsstellen darüber Auskunft, ob
+###### § 8 Rechtspflege
 
-- a) die Person von ihr betreut wurde oder wird,
-- b) die Person einer Fachperson überwiesen wurde.
+<sup>1</sup> Beschwerdeinstanz im Sinne von Art. 29 Abs. 3 OHG[^7] ist das Verwaltungsgericht.
 
-<sup>3</sup> Die Beratungsstellen erstatten der Sicherheitsdirektion halbjährlich Bericht über ihre Tätigkeit. \*
+<sup>2</sup> Das Verfahren vor dem Verwaltungsgericht richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltunsgrechtspflegegesetz, VRG) vom 1. April 1976[^8], soweit das Opferhilferecht des Bundes nichts anderes bestimmt.
 
-###### § 9 Akteneinsicht
-
-<sup>1</sup> Die mit der Opferhilfe betrauten Personen der Beratungsstellen haben im Rahmen ihrer Aufgaben das Recht, im gleichen Umfang wie das Opfer mit dessen schriftlicher Vollmacht Einsicht in Ermittlungs-, Untersuchungs- oder Gerichtsakten zu nehmen.
-
-###### § 10 Kostentragung
-
-<sup>1</sup> Der Kanton trägt die Kosten für die vertraglichen Leistungen der Beratungsstellen und für die Soforthilfe Dritter (Art. 3 OHG).
-
-<sup>2</sup> Vorbehalten bleibt die Übernahme weiterer Kosten aufgrund der persönlichen Verhältnisse des Opfers gemäss Art. 3 Abs. 4 OHG.
-
-# 4. Entschädigung und Genugtuung
-
-###### § 11 Aufgaben
-
-<sup>1</sup> Die Opferhilfestelle entscheidet über:
-
-- a) Gesuche von Opfern um Ausrichtung einer Entschädigung oder Genugtuung (Art. 11 ff. OHG);
-- b) Gesuche um Vorschusszahlungen (Art. 15 OHG);
-- c) Rückerstattung von Vorschusszahlungen nach rechtskräftiger Abweisung des Entschädigungsgesuches (Art. 5 Opferhilfeverordnung).
-
-<sup>2</sup> Die Opferhilfestelle macht die Ansprüche gegenüber dem Täter geltend, die ihr vom Opfer aufgrund der bereits geleisteten Entschädigungs- oder Genugtuungszahlung abgetreten wurden.
-
-###### § 12 Entschädigung und Genugtuung
-
-<sup>1</sup> Dem Entscheid über die Ausrichtung einer Entschädigungs- oder Genugtuungsleistung sind das Gesuch des Opfers, die Akten eines allfälligen Strafverfahrens, gegebenenfalls Expertenberichte sowie die Ergebnisse eigener Abklärungen zugrunde zu legen.
-
-<sup>2</sup> Die Opferhilfestelle entscheidet rasch und veranlasst bei Gutheissung des Gesuches die unverzügliche Ausrichtung der Entschädigung oder Genugtuung.
-
-###### § 13 Gewährung eines Vorschusses
-
-<sup>1</sup> Benötigt das Opfer sofortige finanzielle Hilfe oder sind die Folgen der Straftat kurzfristig nicht mit hinreichender Sicherheit festzustellen, entscheidet die Opferhilfestelle auf begründetes Gesuch hin spätestens innert 10 Tagen über einen Vorschuss.
-
-###### § 14 Rückerstattung eines Vorschusses
-
-<sup>1</sup> Der Vorschuss ist der Opferhilfestelle gemäss den Bestimmungen der Opferhilfeverordnung zurückzuerstatten.
-
-<sup>2</sup> Bringt die Rückerstattung des Vorschusses das Opfer in eine schwierige Lage, entscheidet die Sicherheitsdirektion mit Zustimmung der Finanzdirektion auf Gesuch des Opfers über den Verzicht. \*
-
-###### § 15 Informationspflicht
-
-<sup>1</sup> Das Opfer ist verpflichtet, der Opferhilfestelle alle zur Beurteilung seines Gesuches erforderlichen Informationen und Unterlagen zur Verfügung zu stellen.
-
-###### § 16 Rechtspflege
-
-<sup>1</sup> Das Verwaltungsgericht beurteilt als einzige kantonale Instanz Beschwerden gegen Entscheide der Opferhilfestelle.
-
-<sup>2</sup> Mit der Beschwerde können alle Mängel des Verfahrens und des angefochtenen Entscheides gerügt werden.
-
-<sup>3</sup> Auf die Verfahrenskosten wird ganz oder teilweise verzichtet, wenn die Beschwerde nicht mutwillig erfolgte. Ein Kostenvorschuss darf nicht verlangt werden.
-
-<sup>4</sup> Im Übrigen sind die Vorschriften des Verwaltungsrechtspflegegesetzes[^4] sinngemäss anzuwenden.
-
-# 5. Schlussbestimmung
-
-###### § 17 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 1993 in Kraft.
-
-<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen.
-
-GS 24, 197
+GS 2020/083
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 22.12.1992 | 01.01.1993 | Erlass | Erstfassung | GS 24, 197 |
-| 22.12.1998 | 01.01.1999 | § 2 Abs. 1 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 2 Abs. 2 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 3 Abs. 1 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | Titel 2. | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 4 Abs. 1 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 5 Abs. 1 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 6 Abs. 1 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 8 Abs. 3 | geändert | GS 26, 191 |
-| 22.12.1998 | 01.01.1999 | § 14 Abs. 2 | geändert | GS 26, 191 |
+| 01.12.2020 | 01.01.2021 | Erlass | Erstfassung | GS 2020/083 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 22.12.1992 | 01.01.1993 | Erstfassung | GS 24, 197 |
-| § 2 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 2 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 3 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| Titel 2. | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 4 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 5 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 6 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 8 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
-| § 14 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| Erlass | 01.12.2020 | 01.01.2021 | Erstfassung | GS 2020/083 |
 
 [^1]: SR 312.5
 [^2]: BGS 111.1
-[^3]: SR 312.51
-[^4]: BGS 162.1
+[^3]: SR 312.0
+[^4]: SR 312.5
+[^5]: SR 312.5
+[^6]: BGS 163.4.
+[^7]: SR 312.5
+[^8]: BGS 162.1
