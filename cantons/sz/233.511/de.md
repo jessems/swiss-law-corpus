@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "233.511"
 title: "Vollzugsverordnung zum DNA-Profil-Gesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85843/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206647/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17455"
 format: "pdf-layout"
 ---
@@ -25,7 +25,7 @@ Diese Verordnung regelt den Vollzug der DNA-Profil-Gesetzgebung und die Zuständ
 
 ###### § 2[^8] Anordnende und meldende Behörden
 
-<sup>1</sup> Anordnende Behörden im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz sowie Art. 255 ff. StPO sind die Kantonspolizei, die mit der Sache befassten Strafverfolgungsbehörden (Oberstaatsanwaltschaft, kantonale Staatsanwaltschaft, Jugendanwaltschaft, Staatsanwaltschaften der Bezirke), das Zwangsmassnahmengericht sowie die urteilenden Gerichte (Kantonsgericht, Strafgericht, Jugendgericht, Bezirksgerichte, Einzelrichter).
+<sup>1</sup> Anordnende Behörden im Sinne von Art. 7 Abs. 1 DNA-Profil-Gesetz sowie Art. 255 ff. StPO sind die Kantonspolizei, die Staatsanwaltschaft, das Zwangsmassnahmengericht sowie die urteilenden Gerichte (Kantonsgericht, Strafgericht, Jugendgericht, Bezirksgerichte, Einzelrichter).
 
 <sup>2</sup> Die Kantonspolizei kann auch ausserhalb eines Strafverfahrens nach Art. 6 DNA-Profil-Gesetz Probenahmen oder Analysen anordnen.
 
@@ -70,59 +70,32 @@ Behörden, die gestützt auf die EDNA-Verordnung vom 31. Mai 2000[^10] die Erste
 
 # Anhang
 
-| Löschungsereignis | Meldende Behörden | Löschungs- |
-|---|---|---|
-| nach DNA-Profil-Gesetz |  | datum |
-
+| Löschungsereignis nach DNA-Profil-Gesetz |  | Meldende Behörden | Löschungsdatum |
+|---|---|---|---|
 | 1. | Betroffene Person als Täter ausgeschlossen (Art. 16 Abs. 1 Bst. a) | Verfahrensführende Behörde: Kantonspolizei, Strafverfolgungs- oder Gerichtsbehörde | sofort |
-|---|---|---|---|
-
 | 2. | Tod der betroffenen Person (Art. 16 Abs. 1 Bst. b) | Verfahrensführende Behörde: Kantonspolizei, Strafverfolgungs-, Gerichts- oder Strafvollzugsbehörde | sofort |
-|---|---|---|---|
-
 | 3.1 | Urteil mit Freispruch (Art. 16 Abs. 1 Bst. c) | Gerichtsbehörde | bei Rechtskraft |
-|---|---|---|---|
-
 | 3.2 | Urteil mit Freispruch wegen Schuldunfähigkeit (Art. 16 Abs. 1 Bst. c und Abs. 2) | Gerichtsbehörde | 30 Jahre nach Rechtkraft |
-|---|---|---|---|
-
 | 4.1 | Definitive Einstellung (Art. 16 Abs. 1 Bst. d) | Strafverfolgungs- oder Gerichtsbehörde | 1 Jahr nach Rechtskraft |
-|---|---|---|---|
-
 | 4.2 | Definitive Einstellung wegen Schuldunfähigkeit (Art. 16 Abs. 1 Bst. d und Abs. 2) | Strafverfolgungsbehörde | 30 Jahre nach Rechtkraft |
-|---|---|---|---|
-
 | 5.1\* | Verurteilung mit bedingtem Strafvollzug (Art. 16 Abs. 1 Bst. e) | Strafuntersuchungs- oder Gerichtsbehörde | 5 Jahre nach Ablauf der Probezeit |
-|---|---|---|---|
-
 | 5.2\* | Verlängerung der Probezeit (Art. 16 Abs. 1 Bst. e) | Strafverfolgungs- oder Gerichtsbehörde | 5 Jahre nach Ablauf der Probezeit |
-|---|---|---|---|
-
 | 6.1\* | Geldstrafe (Art. 16 Abs. 1 Bst. f) | Strafvollzugsbehörde | 5 Jahre nach Zahlung |
-|---|---|---|---|
-
 | 6.2\* | Gemeinnützige Arbeit (Art. 16 Abs. 1 Bst. f) | Strafvollzugsbehörde | 5 Jahre nach Beendigung |
-|---|---|---|---|
-
 | 7.\* | Freiheitsstrafe, Verwahrung, therapeutische Massnahme (Art. 16 Abs. 4) | Strafvollzugsbehörde | 20 Jahre nach Entlassung bzw. Vollzug |
-|---|---|---|---|
-
 | 8. | Betroffene tote Person als Täter ausgeschlossen (Art. 18 Bst. a) | Verfahrensführende Behörde: Kantonspolizei, Strafverfolgungs- oder Gerichtsbehörde | sofort |
-|---|---|---|---|
-
 | 9. | Identifikation der betroffenen Person (Art. 19) | Kantonspolizei | sofort oder spätestens nach 50 Jahren |
-|---|---|---|---|
 
 \* zustimmungsbedürftige Löschungen nach § 7 Vollzugsverordnung zum DNA-Profil-Gesetz
 
-[^1]: GS 21-127 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131n) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: GS 21-127 mit Änderungen vom 7. Dezember 2010 (Anpassung StPO und JV, GS 22-131n), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 10. November 2020 (VOSta, GS 25-26d).
 [^2]: Bundesgesetz über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen vom 20. Juni 2003 (DNA-Profil-Gesetz, SR 363); Verordnung über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten und vermissten Personen vom 3. Dezember 2004 (DNA-Profil-Verordnung, SR 363.1).
 [^3]: Fassung vom 17. Dezember 2013.
 [^4]: SR 312.
 [^5]: SR 312.1.
 [^6]: SRSZ 231.110.
 [^7]: SRSZ 520.110.
-[^8]: Abs. 1 und 3 (neu) in der Fassung vom 7. Dezember 2010.
+[^8]: Abs. 3 neu eingefügt am 7. Dezember 2010; Abs. 1 in der Fassung vom 10. November 2020.
 [^9]: Einleitungssatz und Bst. a in der Fassung vom 7. Dezember 2010; Bst. b in der Fassung vom 17. Dezember 2013.
 [^10]: AS 2000, S. 1715.
-[^11]: Abl 2007 923; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl. 2010 2714) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^11]: Abl 2007 923; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl. 2010 2714), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 10. November 2020 am 1. Januar 2021 (Abl 2020 2850) in Kraft getreten.
