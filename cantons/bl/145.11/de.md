@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2020-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2677/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/2840/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.07.2020)
+Vom 23.10.1984 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -55,7 +55,7 @@ beschliesst:
   -  Ausweisschriften für Schweizerbürgerinnen und -bürger (Pässe und Identitätskarten),
   -  Bewilligungen, Vollzug und Aufsicht im Bereich des Reisendengewerbes,
   -  Bewilligungen, Vollzug und Aufsicht im Bereich des Gastgewerbes und des Alkoholverkaufs,
-  -  Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Spielautomaten, der Geschicklichkeitsspiele und der Unterhaltungsspiele (Tombola, Lottospiele, andere Unterhaltungsspiele, Totalisatorwetten);
+  -  Bewilligungen, Vollzug und Aufsicht im Bereich des Sammlungswesens, der Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere, kleine Geschicklichkeitsspiele), Vollzug und Aufsicht der Kleinspiele an Unterhaltungsanlässen (Tombola, Lottospiele), sowie Erhebung von Abgaben auf Geschicklichkeitsspielautomaten;
   -  Aufsicht über das Filmwesen,
   -  Verwaltung des Swisslos-Fonds,
   -  Vollzug zivil- und verwaltungsrechtlicher Entscheide,
@@ -189,7 +189,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
   -  Verfügungen des Fundbüros und des Verwertungsdienstes;
   -  Verfügungen betreffend Staatshaftung;
   -  Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
-  -  Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Spielautomaten, Geschicklichkeits- und Unterhaltungsspiele, Totalisatorwetten, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
+  -  Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Kleinspiele (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere), Kleinspiele an Unterhaltungsanlässen (Tombolas, Lottospiele), Geschicklichkeitskleinspiele, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige Fahrnisversteigerung;
 - c. \* Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden (KESB):
   -  Verfügungen betreffend Aufsicht.
 
@@ -210,6 +210,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - d<sup>bis</sup>. \* Interventionsstelle gegen häusliche Gewalt;
 - e. Vollzugsbehörde Zivil- und Verwaltungsrecht;
 - f. \* …
+- g. \* Massnahmenzentrum für junge Erwachsene Arxhof.
 
 ###### § 6d \* Amt für Justizvollzug, selbständige Aufgabenerledigung
 
@@ -266,11 +267,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 <sup>1</sup> Der Kreiskommandant oder die Kreiskommandantin muss einen Offiziersgrad der Armee bekleiden.
 
-###### § 11 \* Massnahmenzentrum für junge Erwachsene Arxhof
-
-<sup>1</sup> Das Massnahmenzentrum für junge Erwachsene Arxhof ist zuständig für den Vollzug von Massnahmen gemäss § 2 der Verordnung vom 21. Januar 2014[^5] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
-
-<sup>2</sup> Für die Organisation des Massnahmenzentrums für junge Erwachsene Arxhof gilt die Verordnung vom 21. Januar 2014[^6] über das Massnahmenzentrum für junge Erwachsene Arxhof. \*
+###### § 11 \* …
 
 ###### § 12 Zivilrechtsverwaltung, Aufgaben \*
 
@@ -332,7 +329,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - 6. \* …
 - 7. \* …
 - 8. \* Verfügungen und Entscheide im Bereich des Zivilstandswesens, die gemäss Bundesrecht und kantonalem Recht in die Zuständigkeit der Aufsichtsbehörde fallen;
-- 9. \* Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art. 576 sowie 587 Abs. 2 ZGB[^7];
+- 9. \* Bewilligung betreffend Verlängerung der Deliberationsfrist gemäss Art. 576 sowie 587 Abs. 2 ZGB[^5];
 - 10. \* Verfügungen betreffend die Führung des Handelsregisters;
 - 11. \* von Amtes wegen zu erhebende Klagen auf Ungültigkeit der Ehe und der eingetragenen Partnerschaft.
 
@@ -341,7 +338,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 <sup>1</sup> Das Amt für Migration und Bürgerrecht hat folgende Aufgaben: \*
 
 - a. \* Vollzug der Bundesvorschriften über das Ausländer- und Asylwesen;
-- b. \* Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d des Schweizerischen Strafgesetzbuchs[^8];
+- b. \* Vollzug der strafrechtlichen Landesverweisung gemäss den Art. 66a–66d des Schweizerischen Strafgesetzbuchs[^6];
 - c. \* Vollzug der Bürgerrechtsgesetzgebung.
 
 <sup>2</sup> Es umfasst folgende Abteilungen:
@@ -415,7 +412,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 ###### § 19a \* Aufgaben der Staatsanwaltschaft
 
-<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^9] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^10].
+<sup>1</sup> Die Aufgaben der Staatsanwaltschaft richten sich nach der Schweizerischen Strafprozessordnung[^7] sowie dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^8].
 
 ###### § 19b \* Administrative Zuordnung sowie Leitung
 
@@ -441,7 +438,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 ###### § 19e \* Geschäftsleitung
 
-<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^11].
+<sup>1</sup> Die Zusammensetzung und die Aufgaben der Geschäftsleitung richten sich nach dem Einführungsgesetz zur Schweizerischen Strafprozessordnung[^9].
 
 <sup>2</sup> Die Geschäftsleitung wird von der Ersten Staatsanwältin oder dem Ersten Staatsanwalt geleitet.
 
@@ -449,11 +446,11 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 ###### § 19g \* Sachliche Zuständigkeit
 
-<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^12], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
+<sup>1</sup> Die Allgemeinen Hauptabteilungen sind für alle Delikte des Schweizerischen Strafgesetzbuchs[^10], des Nebenstrafrechts des Bundes sowie gemäss den kantonalen Gesetzen zuständig.
 
 <sup>2</sup> Die Hauptabteilung Betäubungsmitteldelikte und Organisierte Kriminalität ist, unter Vorbehalt der Zuständigkeit der Bundesorgane, zuständig für:
 
-- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^13];
+- a. die Verfolgung von Vergehen und Verbrechen gemäss Betäubungsmittelgesetz[^11];
 - b. die Verfolgung von Straftaten, die von einer Personenmehrheit ausgehen, deren Organisationsgrad jener einer blossen Bande deutlich übersteigt und nicht gleichzeitig der Wirtschaftskriminalität zugeordnet werden können;
 - c. \* Verfahren, in denen eine verdeckte Ermittlung angeordnet wird;
 - d. \* die Verfolgung von Cyber-Kriminalität aus der gesamten Straf- und Nebengesetzgebung gemäss Weisung der Ersten Staatsanwältin oder des Ersten Staatsanwalts.
@@ -470,7 +467,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - c. Übertretungen und
 - d. Vergehen, sofern:
   -  sie mit wenig Untersuchungshandlungen verbunden sind und
-  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung[^14]) erforderlich sind und
+  -  voraussichtlich keine Zwangsmassnahmen (ausgenommen Vorladungen gemäss Art. 201–205 der Schweizerischen Strafprozessordnung[^12]) erforderlich sind und
   -  voraussichtlich mittels Strafbefehl, Nichtanhandnahmeverfügung oder Einstellungsverfügung erledigt werden können.
 
 ###### § 19h \* Abweichende sachliche Zuständigkeiten
@@ -485,9 +482,9 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 
 ###### § 21 Änderungen bisherigen Rechts
 
-<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^15] wird wie folgt geändert: ...[^16]
+<sup>1</sup> Die Regierungsratsverordnung über die Dienstordnung der Militärverwaltung vom 19. September 1978[^13] wird wie folgt geändert: ...[^14]
 
-<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^17] wird wie folgt geändert: ...[^18]
+<sup>2</sup> Die Regierungsratsverordnung über die Organisation der Kantonspolizei vom 10. Dezember 1974[^15] wird wie folgt geändert: ...[^16]
 
 ###### § 22 Inkrafttreten
 
@@ -733,6 +730,8 @@ GS 28.710
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. a. | geändert | GS 2018.079 |
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. b. | geändert | GS 2018.079 |
 | 04.12.2018 | 01.01.2019 | § 10a Abs. 1, Bst. c. | eingefügt | GS 2018.079 |
+| 04.02.2020 | 01.01.2021 | § 6c Abs. 1, Bst. g. | eingefügt | GS 2020.014 |
+| 04.02.2020 | 01.01.2021 | § 11 | aufgehoben | GS 2020.014 |
 | 09.06.2020 | 01.07.2020 | § 6a Abs. 1, Bst. f. | geändert | GS 2020.052 |
 | 09.06.2020 | 01.07.2020 | § 6b Abs. 1, Bst. c. | geändert | GS 2020.052 |
 | 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. d. | geändert | GS 2020.052 |
@@ -742,6 +741,8 @@ GS 28.710
 | 09.06.2020 | 01.07.2020 | § 6c Abs. 1, Bst. f. | aufgehoben | GS 2020.052 |
 | 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. c. | geändert | GS 2020.052 |
 | 09.06.2020 | 01.07.2020 | § 19g Abs. 2, Bst. d. | eingefügt | GS 2020.052 |
+| 15.12.2020 | 01.01.2021 | § 1 Abs. 1, Bst. b., 14. | geändert | GS 2020.119 |
+| 15.12.2020 | 01.01.2021 | § 6b Abs. 1, Bst. b., 4. | geändert | GS 2020.119 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -775,6 +776,7 @@ GS 28.710
 | § 1 Abs. 1, Bst. b., 2. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 1 Abs. 1, Bst. b., 7. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017.079 |
 | § 1 Abs. 1, Bst. b., 14. | 15.06.2010 | 01.07.2010 | geändert | GS 37.165 |
+| § 1 Abs. 1, Bst. b., 14. | 15.12.2020 | 01.01.2021 | geändert | GS 2020.119 |
 | § 1 Abs. 1, Bst. b., 16. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 1 Abs. 1, Bst. b., 17. | 12.12.2017 | 01.01.2018 | geändert | GS 2017.079 |
 | § 1 Abs. 1, Bst. b., 18. | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
@@ -854,6 +856,7 @@ GS 28.710
 | § 6b Abs. 1, Bst. b., 2. | 20.03.2018 | 01.01.2019 | geändert | GS 2018.024 |
 | § 6b Abs. 1, Bst. b., 3. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6b Abs. 1, Bst. b., 4. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6b Abs. 1, Bst. b., 4. | 15.12.2020 | 01.01.2021 | geändert | GS 2020.119 |
 | § 6b Abs. 1, Bst. c. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
 | § 6c | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6c Abs. 1, Bst. d. | 09.06.2020 | 01.07.2020 | geändert | GS 2020.052 |
@@ -861,6 +864,7 @@ GS 28.710
 | § 6c Abs. 1, Bst. d., 2. | 09.06.2020 | 01.07.2020 | aufgehoben | GS 2020.052 |
 | § 6c Abs. 1, Bst. d<sup>bis</sup>. | 09.06.2020 | 01.07.2020 | eingefügt | GS 2020.052 |
 | § 6c Abs. 1, Bst. f. | 09.06.2020 | 01.07.2020 | aufgehoben | GS 2020.052 |
+| § 6c Abs. 1, Bst. g. | 04.02.2020 | 01.01.2021 | eingefügt | GS 2020.014 |
 | § 6d | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 7 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
 | § 8 | 07.01.1986 | 01.01.1986 | aufgehoben | GS 29.188 |
@@ -875,6 +879,7 @@ GS 28.710
 | § 10c | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 10d | 12.12.2017 | 01.01.2018 | eingefügt | GS 2017.079 |
 | § 11 | 23.10.2007 | 01.10.2007 | totalrevidiert | GS 36.329 |
+| § 11 | 04.02.2020 | 01.01.2021 | aufgehoben | GS 2020.014 |
 | § 11 Abs. 1 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
 | § 11 Abs. 2 | 04.06.2013 | 01.07.2013 | geändert | GS 38.138 |
 | § 11 Abs. 2 | 28.10.2014 | 01.01.2015 | geändert | GS 2014.107 |
@@ -995,17 +1000,15 @@ GS 28.710
 [^2]: SGS 140.11
 [^3]: SGS 140
 [^4]: SGS 175.11
-[^5]: SGS 266.11
-[^6]: SGS 266.11
-[^7]: SR 210
-[^8]: SR 311.0
-[^9]: SR 312.0
-[^10]: SGS 250
-[^11]: SGS 250
-[^12]: SR 311.0
-[^13]: SR 812.121
-[^14]: SR 312.0
-[^15]: GS 26.779
+[^5]: SR 210
+[^6]: SR 311.0
+[^7]: SR 312.0
+[^8]: SGS 250
+[^9]: SGS 250
+[^10]: SR 311.0
+[^11]: SR 812.121
+[^12]: SR 312.0
+[^13]: GS 26.779
+[^14]: GS 28.717
+[^15]: GS 25.671
 [^16]: GS 28.717
-[^17]: GS 25.671
-[^18]: GS 28.717
