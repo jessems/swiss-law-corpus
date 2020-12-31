@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "873.11"
 title: "Verordnung zum Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/2153/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/873.11/versions/3160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15054"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über die Gebäudeversicherung
 
-vom 18.09.2001 (Stand 01.01.2017)
+vom 18.09.2001 (Stand 01.01.2021)
 
 Die Regierung des Kantons St.Gallen
 
@@ -33,9 +33,11 @@ als Verordnung:[^2]
 
 <sup>1</sup> Die Verwaltung besorgt alle Geschäfte, die nicht einem anderen Organ zugewiesen sind.
 
-<sup>2</sup> Der Verwaltung steht die Direktion vor. Sie vertritt die Gebäudeversicherung nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts anderes bestimmen.\*
+<sup>2</sup> Der Verwaltung steht die Geschäftsleitung vor. Sie vertritt die Gebäudeversicherung nach aussen, soweit Gesetz, Verordnung und Geschäftsreglement nichts anderes bestimmen.\*
 
 <sup>3</sup> Für das Personal der Gebäudeversicherung gelten die Vorschriften des Personalgesetzes vom 25. Januar 2011.[^3]\*
+
+<sup>4</sup> Die Gebäudeversicherung kann für die Schadenermittlung teilzeitlich beschäftigte Fachpersonen nach Privatrecht anstellen oder Aufträge an Dritte erteilen.\*
 
 ###### Art. 3 b) Verwaltungsrat\*
 
@@ -631,7 +633,10 @@ nGS 36–94
 | Erlass | Grunderlass | 36–94 | 18.09.2001 | 01.01.2002 |
 | Art. 1, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
 | Art. 2, Abs. 2 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 2 | geändert | 2021-037 | 27.04.2021 | 01.01.2021 |
 | Art. 2, Abs. 3 | geändert | 2016-021 | 10.11.2015 | 01.01.2016 |
+| Art. 2, Abs. 4 | eingefügt | 2020-080 | 13.10.2020 | 01.01.2021 |
+| Art. 2, Abs. 4 | geändert | 2021-037 | 27.04.2021 | 01.01.2021 |
 | Art. 3 | Artikeltitel geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
 | Art. 3, Abs. 1 | geändert | 2016-021 | 10.11.2015 | 01.06.2016 |
 | Art. 3, Abs. 1<sup>bis</sup> | eingefügt | 2016-021 | 10.11.2015 | 01.06.2016 |
@@ -907,6 +912,9 @@ nGS 36–94
 | 10.11.2015 | 01.01.2016 | Art. 81 | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 82 | eingefügt | 2016-021 |
 | 10.11.2015 | 01.01.2016 | Art. 83 | eingefügt | 2016-021 |
+| 13.10.2020 | 01.01.2021 | Art. 2, Abs. 4 | eingefügt | 2020-080 |
+| 27.04.2021 | 01.01.2021 | Art. 2, Abs. 2 | geändert | 2021-037 |
+| 27.04.2021 | 01.01.2021 | Art. 2, Abs. 4 | geändert | 2021-037 |
 
 [^1]: sGS 873.1.
 [^2]: In Vollzug ab 1. Januar 2002.
