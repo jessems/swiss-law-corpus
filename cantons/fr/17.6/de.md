@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.6"
 title: "Gesetz über die Archivierung und das Staatsarchiv"
 lang: "de"
-version: "2016-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.6/versions/5106/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.6/versions/6683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6632"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Archivierung und das Staatsarchiv
 
 (ArchG)
 
-vom 10.09.2015 (Fassung in Kraft getreten am 01.01.2016)
+vom 10.09.2015 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -100,13 +100,13 @@ beschliesst:
 
 ###### Art. 10 Führung der kommunalen und interkommunalen Archive
 
-<sup>1</sup> Die Gemeinden, Gemeindeverbände und Agglomerationen führen ihre Archive autonom. Sie bewahren ihre historischen Archive selber auf oder hinterlegen sie beim Staatsarchiv. Die Bedingungen für die Hinterlegung werden in einer Vereinbarung geregelt.
+<sup>1</sup> Die Gemeinden und Gemeindeverbände führen ihre Archive autonom. Sie bewahren ihre historischen Archive selber auf oder hinterlegen sie beim Staatsarchiv. Die Bedingungen für die Hinterlegung werden in einer Vereinbarung geregelt.
 
-<sup>2</sup> Der Gemeinderat oder das Exekutivorgan des Verbandes oder der Agglomeration ist für die gute Führung des Archivs der betreffenden Gemeinschaft oder Körperschaft verantwortlich.
+<sup>2</sup> Der Gemeinderat oder das Exekutivorgan des Verbandes ist für die gute Führung des Archivs der betreffenden Gemeinschaft oder Körperschaft verantwortlich.
 
-<sup>3</sup> Die genannten Organe haben auf der Ebene der Gemeinde, des Gemeindeverbandes oder der Agglomeration dieselben Befugnisse wie diejenigen, die in diesem Abschnitt dem Staatsarchiv übertragen werden. Sie können diese Zuständigkeit delegieren.
+<sup>3</sup> Die genannten Organe haben auf der Ebene der Gemeinde oder des Gemeindeverbandes dieselben Befugnisse wie diejenigen, die in diesem Abschnitt dem Staatsarchiv übertragen werden. Sie können diese Zuständigkeit delegieren.
 
-<sup>4</sup> Die Anstalten mit eigener Rechtspersönlichkeit können von der Gemeinschaft oder Körperschaft, zu der sie gehören, ermächtigt werden, ihre historischen Archive selber aufzubewahren; das gilt auch für die Organe privater Institutionen, soweit sie öffentliche Aufgaben erfüllen, die ihnen von einer Gemeinde, einem Gemeindeverband oder einer Agglomeration übertragen wurden. Die Bedingungen für die Aufbewahrung werden in einer Vereinbarung mit der betreffenden Gemeinschaft oder Körperschaft geregelt.
+<sup>4</sup> Die Anstalten mit eigener Rechtspersönlichkeit können von der Gemeinschaft oder Körperschaft, zu der sie gehören, ermächtigt werden, ihre historischen Archive selber aufzubewahren; das gilt auch für die Organe privater Institutionen, soweit sie öffentliche Aufgaben erfüllen, die ihnen von einer Gemeinde oder einem Gemeindeverband übertragen wurden. Die Bedingungen für die Aufbewahrung werden in einer Vereinbarung mit der betreffenden Gemeinschaft oder Körperschaft geregelt.
 
 ###### Art. 11 Führung der Archive der anerkannten Kirchen und Religionsgemeinschaften
 
@@ -131,9 +131,9 @@ beschliesst:
 
 <sup>2</sup> Die Befugnisse des Staatsarchivs gemäss Absatz 1 Bst. a–c gelten auch für die Organe, die für die Archive der Institutionen im Sinne von Artikel 7 Abs. 5 zuständig sind, soweit diese ihre historischen Archive selber aufbewahren.
 
-###### Art. 13 Aufgaben gegenüber den Gemeinden, den Gemeindeverbänden, der Agglomeration und Dritten
+###### Art. 13 Aufgaben gegenüber den Gemeinden, den Gemeindeverbänden und Dritten
 
-<sup>1</sup> Bei den Archiven der Gemeinden, der Gemeindeverbände und der Agglomeration hat das Staatsarchiv den Auftrag, die Behörden zu beraten und die Personen zu unterstützen, die mit ihrer Führung betraut sind. Das Staatsarchiv kann die Archive der Gemeinden, der Gemeindeverbände und der Agglomeration auf Anfrage der Behörden inspizieren, der Gemeinde, dem Gemeindeverband oder der Agglomeration Bericht erstatten und gesetz- oder reglementwidrige Zustände nötigenfalls der Oberamtsperson melden.
+<sup>1</sup> Bei den Archiven der Gemeinden und der Gemeindeverbände hat das Staatsarchiv den Auftrag, die Behörden zu beraten und die Personen zu unterstützen, die mit ihrer Führung betraut sind. Das Staatsarchiv kann die Archive der Gemeinden und der Gemeindeverbände auf Anfrage der Behörden inspizieren, der Gemeinde oder dem Gemeindeverband Bericht erstatten und gesetz- oder reglementwidrige Zustände nötigenfalls der Oberamtsperson melden.
 
 <sup>2</sup> Das Staatsarchiv hat auch den Auftrag, auf Anfrage Privatpersonen zu beraten, die im Besitz von Dokumenten von offensichtlicher Bedeutung für die Geschichte sind.
 
@@ -216,12 +216,24 @@ beschliesst:
 |---|---|---|---|---|
 | 10.09.2015 | Erlass | Grunderlass | 01.01.2016 | 2015_088 |
 | 14.10.2016 | Art. 16 | geändert | 01.01.2016 | 2015_088a |
+| 21.08.2020 | Art. 10 Abs. 1 | geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 Abs. 2 | geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 Abs. 3 | geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 10 Abs. 4 | geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 13 | Titel geändert | 01.01.2021 | 2020_098 |
+| 21.08.2020 | Art. 13 Abs. 1 | geändert | 01.01.2021 | 2020_098 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 10.09.2015 | 01.01.2016 | 2015_088 |
+| Art. 10 Abs. 1 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 Abs. 2 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 Abs. 3 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 10 Abs. 4 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 13 | Titel geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
+| Art. 13 Abs. 1 | geändert | 21.08.2020 | 01.01.2021 | 2020_098 |
 | Art. 16 | geändert | 14.10.2016 | 01.01.2016 | 2015_088a |
 
 [^1]: Datum des Inkrafttretens: 1. Januar 2016 (StRB 03.11.2015).
