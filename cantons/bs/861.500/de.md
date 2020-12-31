@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.500"
 title: "Gesetz über die Wohnraumförderung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/4928/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/861.500/versions/5124/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Wohnraumförderung
 
 (Wohnraumfördergesetz, WRFG)
 
-Vom 5. Juni 2013 (Stand 1. Juli 2020)
+Vom 5. Juni 2013 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -174,9 +174,21 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann zu Gunsten von besonders benachteiligten Personen kostengünstigen Wohnraum mit vergleichsweise geringen Grundflächen, einfachem und nachhaltigem Ausbaustandard sowie geringen Lebenszykluskosten bereitstellen und kostendeckend an diese vermieten. Der Regierungsrat kann eine geeignete Institution mit diesen Aufgaben betrauen.
 
-<sup>2</sup> Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozialleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden.
+<sup>2</sup> Als besonders benachteiligt gelten insbesondere Personen, die Anspruch auf Ausrichtung von Familienmietzinsbeiträgen, Sozialhilfe oder Ergänzungsleistungen zur AHV/IV haben und trotz dieser Sozialleistungen aufgrund ihres soziokulturellen Hintergrunds, der Familiengrösse, einer Behinderung oder zufolge eingeschränkter bzw. fehlender Wohnkompetenz keine ihren Bedürfnissen entsprechende Wohnung finden. \*
 
 <sup>3</sup> Es besteht kein Rechtsanspruch auf Abschluss eines entsprechenden Mietvertrages.
+
+###### § 16a \* Beratung und Unterstützung bei der Suche nach geeignetem Wohnraum
+
+<sup>1</sup> Der Kanton kann für Menschen mit Behinderungen Beratung und Unterstützung bei der Suche nach geeignetem Wohnraum anbieten.
+
+<sup>2</sup> Der Regierungsrat kann eine geeignete Institution mit den entsprechenden Aufgaben betrauen.
+
+###### § 16b \* Beiträge für die Miete einer rollstuhlgängigen Wohnung
+
+<sup>1</sup> Der Kanton gewährt auf Antrag Personen, die auf die Miete einer rollstuhlgängigen Wohnung angewiesen sind und im Kanton Wohnsitz haben, einkommensabhängige Beiträge an den monatlichen Mietzins.
+
+<sup>2</sup> Der Regierungsrat legt die Höhe der Beiträge fest. Er berücksichtigt dabei die Einkommens- und Vermögensverhältnisse sowie die Mietzinsbelastung. Der höchste Beitrag darf den Betrag des Zuschlags für rollstuhlgängige Wohnungen gemäss dem Bundesgesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen und Invalidenversicherung (ELG) vom 6. Oktober 2006 nicht übersteigen.
 
 # C. Koordination und Steuerung
 
@@ -251,12 +263,18 @@ KB 08.06.2013
 | 13.02.2019 | 01.07.2020 | § 20 Abs. 1 | geändert | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 20 Abs. 1, lit. a) | geändert | KB 16.02.2019 |
 | 13.02.2019 | 01.07.2020 | § 20 Abs. 1, lit. b) | geändert | KB 16.02.2019 |
+| 18.09.2019 | 01.01.2021 | § 16 Abs. 2 | geändert | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 16a | eingefügt | KB 19.10.2019 |
+| 18.09.2019 | 01.01.2021 | § 16b | eingefügt | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.06.2013 | 01.07.2014 | Erstfassung | KB 08.06.2013 |
+| § 16 Abs. 2 | 18.09.2019 | 01.01.2021 | geändert | KB 19.10.2019 |
+| § 16a | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
+| § 16b | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 20 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 | § 20 Abs. 1, lit. a) | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 | § 20 Abs. 1, lit. b) | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
