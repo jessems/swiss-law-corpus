@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "444"
 title: "Reglement über die Berufsmaturität"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/53622/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10089"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 444
 Reglement
 über die Berufsmaturität
-vom 2. Juli 2013 (Stand 1. Januar 2020)
+vom 2. Juli 2013 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 36 Unterabsatz a des Gesetzes über die Berufsbildung und die Weiterbildung vom 12. September 20051,
@@ -74,7 +74,8 @@ Schulisch organisierte Berufsmaturitätsangebote vermitteln die erweiterte Allge
 3
 
 Lehrbegleitende Berufsmaturitätsangebote vermitteln die erweiterte Allgemeinbildung
-in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. *
+in der Regel zeitlich parallel, aber organisatorisch getrennt von der beruflichen Grundbildung. Beim lehrbegleitenden Angebot mit vorgezogenem Berufsmaturitätsunterricht
+werden einzelne Fächer der erweiterten Allgemeinbildung schon während der 3. Sekundarklasse besucht. *
 4
 
 Berufsmaturitätsangebote nach Abschluss der beruflichen Grundbildung vermitteln Inhaberinnen und Inhabern eines eidgenössischen Fähigkeitszeugnisses die erweiterte Allgemeinbildung. Sie sind als Voll- oder Teilzeitangebote ausgestaltet.
@@ -110,16 +111,16 @@ Die Notenkonferenz setzt sich aus den Fachlehrpersonen einer Klasse eines Berufs
 
 Sie legt am Ende jedes Semesters die Fachnoten fest und entscheidet über die Promotion. Die Leitung der Notenkonferenz hat den Stichentscheid.
 
+Nr. 444
+
+3
+
 § 7
 
 Schulleitung
 Jedes Berufsmaturitätsangebot wird nach den Vorgaben der Dienststelle Berufs- und
 Weiterbildung durch eine Schulleitung geführt. Die Schulleitung ist für sämtliche Entscheide über ihr Angebot zuständig, soweit diese nicht einer anderen Behörde oder Stelle zugeordnet sind. *
 1
-
-Nr. 444
-
-3
 
 2
 
@@ -180,6 +181,10 @@ ungenügend
 schwach
 sehr schwach
 
+4
+
+Nr. 444
+
 § 11
 
 Verhaltensbeurteilung
@@ -192,19 +197,12 @@ Note
 Bedeutung
 
 I
-II
-III
-
 gut
+II
 mangelhaft
+III
 ungenügend
-
-4
-
-Nr. 444
-
 2
-
 Nicht beurteilt werden das Arbeitsverhalten und das Verhalten in der Gemeinschaft bei
 Lernenden in Berufsmaturitätsangeboten, welche nach Abschluss der beruflichen
 Grundbildung absolviert werden. *
@@ -242,6 +240,11 @@ eine bestandene gestalterische Eignungsprüfung voraus. Die ersten zwei Semester
 Aufnahme in ein schulisch organisiertes Angebot gelten als Probezeit. Lernende werden
 definitiv aufgenommen, wenn am Ende des zweiten Semesters die Voraussetzungen von
 § 17 erfüllt sind. *
+
+Nr. 444
+
+5
+
 4
 
 Für die Aufnahme in die Gesundheitsmittelschule ist ein Orientierungsjahr an einer
@@ -249,11 +252,6 @@ Fachmittelschule oder eine gleichwertige Vorbildung zu absolvieren. Lernende von
 Fachmittelschulen müssen am Ende des Orientierungsjahres in der Regel definitiv promoviert sein. Über Ausnahmen entscheidet die Schulleitung. Sie kann die probeweise
 Aufnahme verfügen. Zusätzlich ist der Nachweis über einen Praktikumsplatz für das
 dritte Ausbildungsjahr erforderlich. *
-
-Nr. 444
-
-5
-
 4bis
 
 Die Aufnahme in die Informatikmittelschule setzt ein bestandenes Aufnahmeverfahren sowie den Nachweis über praktische Erfahrung in einem Informatikbetrieb oder über
@@ -265,6 +263,11 @@ Die ausserordentliche Aufnahme ist probeweise möglich. Die Schulleitung entsche
 über ausserordentliche Aufnahmen. Sie entscheidet auch über die erste Promotion nach
 einer probeweisen Aufnahme. Im Übrigen gelten die Voraussetzungen und das Verfahren
 für die ordentliche Aufnahme sinngemäss.
+6
+
+Die Aufnahme in das lehrbegleitende Angebot mit vorgezogenem Berufsmaturitätsunterricht setzt das Erfüllen der Richtwerte für den Übertritt in ein Kurzzeitgymnasium im
+ersten Semester der 2. Klasse einer öffentlichen Sekundarschule im laufenden Schuljahr
+voraus. *
 
 § 13
 
@@ -292,11 +295,16 @@ Bei beschränkter Platzzahl eines Angebots sind für die Aufnahme folgende Krite
 massgebend:
 a.
 Wohnort im Kanton Luzern oder in einem Vereinbarungskanton,
+1
+
+6
+
+Nr. 444
+
 b.
 Rangierung in der Aufnahmeprüfung.
 2
 …*
-1
 
 3 Zeugnis und Promotion
 § 14
@@ -305,10 +313,6 @@ Zeugnis
 Am Ende jedes Semesters wird ein Zeugnis ausgestellt, in dem die Beurteilung der
 Leistung für jedes unterrichtete Fach eingetragen ist.
 1
-
-6
-
-Nr. 444
 
 2
 
@@ -353,6 +357,14 @@ Voraussetzungen für die definitive Promotion nicht erfüllt, wird vom Berufsmat
 
 Wer in allen übrigen Fällen die definitive Promotion nicht erfüllt, wird vom Berufsmaturitätsangebot ausgeschlossen.
 
+2
+
+SR 412.103.1
+
+Nr. 444
+
+7
+
 § 16
 
 Promotion an Wirtschaftsmittelschulen
@@ -365,16 +377,6 @@ c. * nicht mehr als drei Noten ungenügend sind.
 2
 Die Wiederholung des ersten Schuljahres ist nur in begründeten Ausnahmefällen möglich. Die Schulleitung entscheidet über die Ausnahmen. Im Übrigen gilt § 15.
 1
-
-2
-3
-
-SR 412.103.1
-SR 412.103.1
-
-Nr. 444
-
-7
 
 § 17
 
@@ -415,6 +417,14 @@ zum Qualifikationsverfahren zugelassen sein. *
 Die Prüfung wird in der Regel am Ort jenes Berufsmaturitätsangebotes abgelegt, an
 dem der Unterricht zuletzt besucht wurde. *
 
+3
+
+SR 412.103.1
+
+8
+
+Nr. 444
+
 § 18a *
 
 Verhinderung
@@ -436,10 +446,6 @@ Wer nicht bestanden hat, kann den Berufsmaturitätsabschluss einmal wiederholen.
 Fachnote erreicht wurde. Die Wiederholung findet in der Regel frühestens nach einem
 Jahr statt.
 1
-
-8
-
-Nr. 444
 
 2
 
@@ -483,6 +489,10 @@ Rechtsmittel
 Gegen Entscheide über die Ergebnisse der Berufsmaturitätsprüfung kann innert 20 Tagen bei der Schulleitung Einsprache erhoben werden.
 1
 
+Nr. 444
+
+9
+
 2
 
 Gegen alle übrigen Entscheide nach diesem Reglement und gegen Einspracheentscheide kann gemäss § 51 des Gesetzes über die Berufsbildung und die Weiterbildung vom
@@ -498,15 +508,8 @@ Für Lernende der Informatikmittelschule, welche die Ausbildung vor dem 1. Augus
 2020 begonnen haben, gilt § 12 Absatz 4bis in der Fassung vom 1. August 2018.
 1
 
-4
-
-SRL Nr. 430
-
-Nr. 444
-
 § 23
 
-9
 Aufhebung eines Erlasses
 
 Das Reglement über die Berufsmaturität im Kanton Luzern vom 13. Juni 2006 5 wird
@@ -529,6 +532,7 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 § 25
 1
 
+4
 5
 6
 
@@ -538,6 +542,7 @@ Verordnung zum Gesetz über die Berufsbildung und die Weiterbildung vom
 Inkrafttreten
 Das Reglement tritt am 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
+SRL Nr. 430
 G 2006 143 (SRL Nr. 444)
 Die Erlassänderungen, die der Regierungsrat am 2. Juli 2013 zusammen mit dem Reglement über
 die Berufsmaturität beschlossen hat, bilden gemäss § 24 einen Bestandteil dieses Reglements. Sie
@@ -553,6 +558,7 @@ Nr. 444
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+§ 2 Abs. 3
 § 2 Abs. 3
 §3
 § 3 Abs. 1
@@ -573,6 +579,7 @@ Erlass
 § 12 Abs. 4
 § 12 Abs. 4bis
 § 12 Abs. 4bis
+§ 12 Abs. 6
 § 13 Abs. 2
 § 13 Abs. 2
 § 13a
@@ -600,6 +607,7 @@ Erlass
 Beschlussdatum
 02.07.2013
 14.02.2017
+25.08.2020
 05.06.2018
 05.06.2018
 05.06.2018
@@ -619,6 +627,7 @@ Beschlussdatum
 14.02.2017
 14.02.2017
 12.11.2019
+25.08.2020
 14.02.2017
 12.11.2019
 06.01.2015
@@ -646,6 +655,7 @@ Beschlussdatum
 Inkrafttreten
 01.08.2013
 01.08.2017
+01.01.2021
 01.08.2018
 01.08.2018
 01.08.2018
@@ -665,6 +675,7 @@ Inkrafttreten
 01.08.2017
 01.03.2017
 01.01.2020
+01.01.2021
 01.08.2017
 01.01.2020
 01.02.2015
@@ -692,6 +703,7 @@ Inkrafttreten
 Änderung
 Erstfassung
 geändert
+geändert
 Titel geändert
 geändert
 geändert
@@ -711,6 +723,7 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -738,6 +751,7 @@ eingefügt
 Fundstelle G
 G 2013 296
 G 2017-041
+G 2020-070
 G 2018-037
 G 2018-037
 G 2018-037
@@ -757,6 +771,7 @@ G 2017-041
 G 2017-041
 G 2017-041
 G 2019-050
+G 2020-070
 G 2017-041
 G 2019-050
 G 2015 22
@@ -831,6 +846,8 @@ Beschlussdatum
 12.11.2019
 12.11.2019
 12.11.2019
+25.08.2020
+25.08.2020
 
 Inkrafttreten
 01.08.2013
@@ -877,6 +894,8 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -923,6 +942,8 @@ Erlass
 § 13 Abs. 2
 § 18 Abs. 3
 § 22a
+§ 2 Abs. 3
+§ 12 Abs. 6
 
 Änderung
 Erstfassung
@@ -967,6 +988,8 @@ eingefügt
 eingefügt
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 
@@ -1015,3 +1038,5 @@ G 2019-050
 G 2019-050
 G 2019-050
 G 2019-050
+G 2020-070
+G 2020-070
