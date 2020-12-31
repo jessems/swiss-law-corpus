@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "743.2"
 title: "Einführungsverordnung zur Seilbahnverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/743.2-069.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/743.2-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22095"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -26,13 +26,13 @@ Der Kanton Zürich tritt dem Konkordat über die nicht eidgenössisch konzession
 
 ###### § 2
 
-Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte unterstehen dem Konkordat vom 15. Oktober 1951/27. November 1972[^4], dessen Reglement vom 15. Oktober 1954/ 27. November 1972 (nicht veröffentlicht) und dieser Verordnung.
+Bau und Betrieb der nicht eidgenössisch konzessionierten Seilbahnen und Skilifte unterstehen dem Konkordat vom 15. Oktober 1951 / 27. November 1972[^4], dessen Reglement vom 15. Oktober 1954/ 27. November 1972 (nicht veröffentlicht) und dieser Verordnung.
 
 ###### § 3[^1]
 
 <sup>1</sup> Bau und Betrieb der unter das Konkordat fallenden Seilbahnen und Skilifte bedürfen einer kantonalen Bewilligung.
 
-<sup>2</sup> Das Amt für Verkehr erteilt nach Anhören der Baudirektion sämtliche für die Anlage erforderlichen Bewilligungen. Es entscheidet über die Einsprachen.
+<sup>2</sup> Das Amt für Mobilität[^5] erteilt nach Anhören der Baudirektion sämtliche für die Anlage erforderlichen Bewilligungen. Es entscheidet über die Einsprachen.
 
 <sup>3</sup> Das Amt ist für Stellungnahmen im Zusammenhang mit der Erteilung, Erneuerung, Änderung, Übertragung oder dem Widerruf von Konzessionen des Bundes zuständig.
 
@@ -42,13 +42,13 @@ Mit dem Bau der Anlage darf erst begonnen werden, wenn die kantonale Baubewillig
 
 ###### § 5
 
-<sup>1</sup> Jedes Gesuch für eine Baubewilligung muss, vom Gesuchsteller unterschrieben und datiert, dem Amt für Verkehr in zwei Exemplaren eingereicht werden.[^1]
+<sup>1</sup> Jedes Gesuch für eine Baubewilligung muss, vom Gesuchsteller unterschrieben und datiert, dem Amt für Mobilität[^5] in zwei Exemplaren eingereicht werden.[^1]
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
 - a. Beschreibung der Anlage mit technischem Bericht,
 - b. Kostenvoranschlag, Finanzierungsplan und Rentabilitätsberechnung,
-- c. Übersichtsplan (Landeskarte der Schweiz 1 : 25 000 oder 1 : 50 000) mit eingezeichnetem Trasse der Transportanlage sowie ein Längenprofil im Massstab 1 : 1000 oder 1 : 500, je in siebenfacher Ausführung,
+- c. Übersichtsplan (Landeskarte der Schweiz 1: 25 000 oder 1: 50 000) mit eingezeichnetem Trasse der Transportanlage sowie ein Längenprofil im Massstab 1:1000 oder 1: 500, je in siebenfacher Ausführung,
 - d. Skizzen von Wagen, Antrieb und Zwischenstützen.
 
 ###### § 6
@@ -57,7 +57,7 @@ Das Gesuch ist in den Gemeinden, in denen die Anlage errichtet und betrieben wer
 
 ###### § 7
 
-<sup>1</sup> Jedes Gesuch für eine Betriebsbewilligung muss, vom Gesuchsteller unterzeichnet und datiert, dem Amt für Verkehr in zwei Exemplaren eingereicht werden.[^1]
+<sup>1</sup> Jedes Gesuch für eine Betriebsbewilligung muss, vom Gesuchsteller unterzeichnet und datiert, dem Amt für Mobilität[^5] in zwei Exemplaren eingereicht werden.[^1]
 
 <sup>2</sup> Dem Gesuch sind beizulegen:
 
@@ -74,7 +74,9 @@ Die Anlage darf erst in Betrieb genommen werden, wenn die kantonale Betriebsbewi
 
 ###### § 9[^1]
 
-Das Amt für Verkehr bestimmt je nach Umfang und Bedeutung der Anlage die minimale Höhe der zu versichernden Leistungen. Der Versicherer ist durch den Versicherungsnehmer zu verpflichten, das Aussetzen oder Aufhören der Versicherungen dem Amt für Verkehr sofort zu melden.
+Das Amt für Mobilität[^5] bestimmt je nach Umfang und Bedeutung der Anlage die minimale Höhe der zu versichernden Leistungen. Der Versicherer ist durch den Versicherungsnehmer zu verpflichten, das Aussetzen oder Aufhören der Versicherungen dem Amt für Mobilität[^5]
+
+sofort zu melden.
 
 ###### § 10
 
@@ -96,3 +98,4 @@ Diese Verordnung tritt am Tage nach der Veröffentlichung im Amtsblatt in Kraft.
 [^2]: OS 46, 672 und GS V, 633.
 [^3]: SR 743.011.
 [^4]: LS 743.1.
+[^5]: Fassung gemäss RRB vom 2. Dezember 2020 (OS 75, 657; ABl 2020-12-11). In Kraft seit 1. Januar 2021.
