@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "150.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2017-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6401/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.1/versions/6853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5897"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Verwaltungsrechtspflege
 
 (VRG)
 
-vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2017)
+vom 23.05.1991 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -595,7 +595,7 @@ Die Weigerung ist zu begründen.
 
 <sup>1</sup> Die Behörde eröffnet den Parteien den Entscheid schriftlich auf eine der in den Artikeln 34 und 35 bestimmten Arten.
 
-<sup>2</sup> Wählt die Behörde wegen der Zahl der Parteien den Weg der Veröffentlichung (Art. 35 Bst. b), so ist der Entscheid den am Verfahren beteiligten Parteien auch persönlich zu eröffnen.
+<sup>2</sup> Wählt die Behörde wegen der Zahl der Parteien den Weg der Veröffentlichung (Art. 35 Abs. 1 Bst. b), so ist der Entscheid den am Verfahren beteiligten Parteien auch persönlich zu eröffnen.
 
 <sup>3</sup> Der Entscheid wird zudem den Bundesbehörden eröffnet, falls die Bundesgesetzgebung dies vorschreibt.
 
@@ -926,6 +926,16 @@ Die Weigerung ist zu begründen.
 
 <sup>3</sup> Hat eine Partei in gutem Glauben gestützt auf einen Feststellungsentscheid gehandelt, so dürfen ihr daraus keine Nachteile erwachsen.
 
+###### Art. 110a Entscheid über Realakte
+
+<sup>1</sup> Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für Handlungen zuständig ist, die sich auf öffentliches Recht des Bundes, des Kantons oder einer Gemeinde stützen und Rechte oder Pflichten berühren, verlangen, dass sie:
+
+- a) widerrechtliche Handlungen unterlässt, einstellt oder widerruft;
+- b) die Folgen widerrechtlicher Handlungen beseitigt;
+- c) die Widerrechtlichkeit von Handlungen feststellt.
+
+<sup>2</sup> Die Behörde fällt einen Entscheid.
+
 ###### Art. 111 Fehlender Entscheid
 
 <sup>1</sup> Eine Partei kann jederzeit bei der vorgesetzten Behörde oder der Aufsichtsbehörde Beschwerde führen, wenn eine untere Behörde einen Entscheid verweigert oder verzögert.
@@ -1108,7 +1118,7 @@ Die Weigerung ist zu begründen.
 
 <sup>2</sup> Bei der Wiedererwägung, der Revision und der Erläuterung werden die Kosten unter sinngemässer Anwendung der Artikel 131-133 festgesetzt.
 
-<sup>3</sup> Bei einem Entscheid, der ein Feststellungsverfahren abschliesst, werden die Kosten nach Artikel 130 festgesetzt.
+<sup>3</sup> Bei einem Entscheid, der ein Feststellungsverfahren abschliesst, und bei einem Entscheid über Realakte werden die Kosten nach Artikel 130 festgesetzt.
 
 ###### Art. 134a Verfahren in Personalangelegenheiten
 
@@ -1212,11 +1222,11 @@ Die Weigerung ist zu begründen.
 
 <sup>1<sup>bis</sup></sup> Die Entschädigungen, die dem bezeichneten Rechtsbeistand ausgerichtet werden, werden gemäss den in Zivilverfahren anwendbaren Bestimmungen über die unentgeltliche Rechtspflege festgesetzt. Es wird derselbe Stundenansatz angewendet wie bei der unentgeltlichen Rechtspflege in Zivil- und Strafsachen.
 
-<sup>2</sup> Die Entschädigungen, die von den Behörden nach Artikel 2 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind, werden von dem für die Beziehungen zur richterlichen Gewalt zuständigen Amt[^1] ausgezahlt.
+<sup>2</sup> Die Entschädigungen, die von den Behörden nach Artikel 2 Abs. 1 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind, werden von dem für die Beziehungen zur richterlichen Gewalt zuständigen Amt[^1] ausgezahlt.
 
 <sup>3</sup> Gelangt der Berechtigte später zu hinreichenden Mitteln oder wird nachgewiesen, dass seine Bedürftigkeit nicht bestand, so kann das Gemeinwesen von ihm die Vergütung seiner Leistungen verlangen. Der Anspruch ist innert zehn Jahren seit Abschluss des Verfahrens geltend zu machen.
 
-<sup>4</sup> Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der Entschädigungen, die von den Behörden nach Artikel 2 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind. Es erhält zu diesem Zweck eine Kopie aller Entscheide über die Gewährung der unentgeltlichen Rechtspflege und die Festsetzung der Kostenlisten der bezeichneten Rechtsbeistände.
+<sup>4</sup> Das für die Beziehungen zur richterlichen Gewalt zuständige Amt entscheidet über die Rückerstattung der Entschädigungen, die von den Behörden nach Artikel 2 Abs. 1 Bst. a und von den Verwaltungsjustizbehörden festgesetzt worden sind. Es erhält zu diesem Zweck eine Kopie aller Entscheide über die Gewährung der unentgeltlichen Rechtspflege und die Festsetzung der Kostenlisten der bezeichneten Rechtsbeistände.
 
 <sup>5</sup> Um periodisch zu überprüfen, ob die Bedingungen für eine solche Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen Gewalt zuständige Amt im Abrufverfahren auf die Daten des für die direkten Steuern zuständigen kantonalen Amtes[^2] und der Betreibungsämter zugreifen; die Bestimmungen des Datenschutzes bleiben vorbehalten. Der Staatsrat legt die Modalitäten in einem Reglement fest.
 
@@ -1393,6 +1403,8 @@ BL/AGS 1991 f 242 / d 244
 | 02.11.2016 | Art. A1-4 | eingefügt | 01.01.2017 | 2016_138 |
 | 02.11.2016 | Art. A1-5 | eingefügt | 01.01.2017 | 2016_138 |
 | 02.11.2016 | Art. A1-6 | eingefügt | 01.01.2017 | 2016_138 |
+| 15.10.2020 | Art. 110a | eingefügt | 01.01.2021 | 2020_139 |
+| 15.10.2020 | Art. 134 Abs. 3 | geändert | 01.01.2021 | 2020_139 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -1439,6 +1451,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 96a | eingefügt | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 101 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 102 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 110a | eingefügt | 15.10.2020 | 01.01.2021 | 2020_139 |
 | Art. 111 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 111 | geändert | 09.10.2008 | 01.01.2009 | 2008_118 |
 | Art. 114 | geändert | 17.09.1998 | 01.01.1999 | BL/AGS 1998 f 462 / d 469 |
@@ -1454,6 +1467,7 @@ BL/AGS 1991 f 242 / d 244
 | Art. 128 | geändert | 04.10.2006 | 01.01.2007 | 2006_112 |
 | Art. 128 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 128 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 134 Abs. 3 | geändert | 15.10.2020 | 01.01.2021 | 2020_139 |
 | Art. 134a | eingefügt | 10.09.2015 | 01.07.2016 | 2015_090 |
 | Art. 137 | geändert | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 142 | geändert | 04.10.1999 | 01.07.2000 | BL/AGS 1999 f 373 / d 379 |
