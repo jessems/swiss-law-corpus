@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "831.1"
 title: "Sozialgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/192447/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16393"
 format: "pdf"
 ---
 
 831.1
 Sozialgesetz (SG)
-Vom 31. Januar 2007 (Stand 1. Januar 2020)
+Vom 31. Januar 2007 (Stand 1. Januar 2021)
 
 Der Kantonsrat von Solothurn
 gestützt auf die Artikel 3, 22, 40, 50, 71, 73, 74, 78, 85, 94, 95, 96, 97, 99,
@@ -984,6 +984,15 @@ Die Familienausgleichskassen sind von kantonalen und kommunalen
 Steuern befreit.
 1
 
+§ 37bis* Weitere Aufgaben
+Die Familienausgleichskassen haben die Beiträge zur Finanzierung der
+Ergänzungsleistungen für Familien bei den Beitragspflichtigen zu erheben.
+2
+Die Familienausgleichskassen stellen die erhobenen Beiträge nach Abzug
+der ausgewiesenen Verwaltungskosten der jeweiligen Vollzugsbehörde zur
+Verfügung.
+1
+
 § 38
 Private Familienausgleichskassen
 Als private Familienausgleichskassen werden Familienausgleichskassen
@@ -991,7 +1000,17 @@ schweizerischer und kantonaler Berufsverbände von Arbeitgebenden sowie kantonal
 a)
 beschränkt sich der Tätigkeitsbereich der Familienausgleichskasse
 auf den Kanton Solothurn, so müssen ihr wenigstens 50 Arbeitgebende oder wenigstens 500 Arbeitnehmende angehören;
+1
+
+1)
+
+16
+
+BGS 124.21.
+
+831.1
 b)*
+
 erstreckt sich der Tätigkeitsbereich der Familienausgleichskasse auf
 mehrere Kantone oder auf die ganze Schweiz, so müssen ihr in mindestens zwei Kantonen wenigstens 50 Arbeitgebende und 500 Arbeitnehmende oder, ohne Rücksicht auf die Zahl der Arbeitgebenden, wenigstens 1000 Arbeitnehmende angehören.
 2
@@ -1002,20 +1021,11 @@ sich beim Regierungsrat für die Registrierung.*
 3
 Der Regierungsrat anerkennt selbstständige Familienausgleichskassen,
 wenn diese die gesetzlichen Voraussetzungen erfüllen.*
-1
-
-1)
-
-16
-
-BGS 124.21.
-
-831.1
+4
 Er entzieht die Anerkennung, wenn die Familienausgleichskasse die gesetzlichen Voraussetzungen nicht mehr erfüllt und sie trotz Aufforderung
 innert angemessener Frist den gesetzmässigen Zustand nicht wieder herstellt.*
 5
 Die Bestimmung der Begriffe Arbeitgebende und Arbeitnehmende richtet sich sinngemäss nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946 (AHVG)1).*
-4
 
 § 39
 Kantonale Familienausgleichskasse
@@ -1050,16 +1060,6 @@ Kassenwechsel sind sinngemäss anwendbar.
 § 41
 Kassenrevisionen und Arbeitgeberkontrollen
 Die Familienausgleichskassen sind periodisch zu revidieren.
-2
-Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
-periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
-3
-Die Bestimmungen des AHVG über die Kassenrevisionen und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
-1
-
-§ 42
-Berichterstattung und Aufsicht
-Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstelle einzureichen.*
 
 1
 
@@ -1072,6 +1072,16 @@ SR 831.10.
 17
 
 831.1
+Die den Familienausgleichskassen angeschlossenen Arbeitgebenden sind
+periodisch auf die Einhaltung der gesetzlichen Vorschriften hin zu kontrollieren.
+3
+Die Bestimmungen des AHVG über die Kassenrevisionen und die Arbeitgeberkontrollen sind sinngemäss anwendbar.
+2
+
+§ 42
+Berichterstattung und Aufsicht
+Die Familienausgleichskassen haben dem Verwaltungsrat der Ausgleichskasse des Kantons Solothurn (Verwaltungsrat) den Geschäftsbericht einschliesslich des Revisionsberichtes der Kontrollstelle einzureichen.*
+1bis
 Der Geschäftsbericht oder die zusätzliche besondere Berichterstattung
 müssen insbesondere je getrennt die Höhe der Beitragssätze und die
 Summe der Beiträge, das Total der beitragspflichtigen Lohnsummen der
@@ -1086,7 +1096,7 @@ b)*
 genehmigt den Geschäftsbericht der kantonalen Familienausgleichskasse;
 c)*
 berät die Familienausgleichskassen und das Departement.
-1bis
+1
 
 1.3.4. Fachstelle Arbeitslosenversicherung
 § 43
@@ -1110,12 +1120,6 @@ Der Regierungsrat kann den Gemeindearbeitsämtern weitere Aufgaben
 und zum Bezug von Leistungen der Arbeitslosenversicherung zusammenhängen.
 1
 
-§ 45
-Finanzierung
-Die Finanzierung der Verwaltungskosten der AVIG-Vollzugsstellen und
-der arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
-1
-
 1)
 
 18
@@ -1123,6 +1127,11 @@ der arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
 SR 837.0.
 
 831.1
+§ 45
+Finanzierung
+1
+Die Finanzierung der Verwaltungskosten der AVIG-Vollzugsstellen und
+der arbeitsmarktlichen Massnahmen richtet sich nach der Bundesgesetzgebung.
 1.3.5. Zusammenarbeit
 § 46
 Interkantonale Zusammenarbeit und Anerkennung
@@ -1169,16 +1178,19 @@ Nachbarschaftshilfe fördern.
 § 50
 Fachkommissionen
 Der Regierungsrat kann in einzelnen sozialen Leistungsfeldern Fachkommissionen einsetzen.
-2
-Für die interinstitutionelle Zusammenarbeit ernennt der Regierungsrat
-ein Leitungsorgan aus Vertretungen der Arbeitslosenversicherung, der
-Ausgleichskasse, der Invalidenversicherungs-Stelle und des Verbandes solothurnischer Einwohnergemeinden, das für Intake und Case-Management
-die strategischen Ziele festlegt und bei Bedarf steuernd eingreift.
+
 1
 
 19
 
 831.1
+Für die interinstitutionelle Zusammenarbeit ernennt der Regierungsrat
+ein Leitungsorgan aus Vertretungen der Arbeitslosenversicherung, der
+Ausgleichskasse, der Invalidenversicherungs-Stelle und des Verbandes solothurnischer Einwohnergemeinden, das für Intake und Case-Management
+die strategischen Ziele festlegt und bei Bedarf steuernd eingreift.
+
+2
+
 1.4. Finanzierung durch Kanton und
 Einwohnergemeinden
 § 51
@@ -1220,7 +1232,11 @@ auf.*
 Der Kanton leistet die nach dem Bundesrecht verlangten kantonalen Beiträge an die Sozialversicherungen des Bundes.
 3
 …*
-4
+1
+
+20
+
+831.1
 …*
 5
 Die Infrastruktur- und Betriebskosten (Verwaltungskosten) der interinstitutionellen Zusammenarbeit werden wie folgt getragen:
@@ -1229,17 +1245,11 @@ Intake über
 1.
 die Abgeltung der Ausgleichskasse des Kantons Solothurn an
 die Zweigstellen (AHV),
-1
-
-20
-
-831.1
-b)
-
 2.
 den Abgeltungsanteil des Kantons an die Zweigstellen (EL),
 3.
 Beiträge der Einwohnergemeinden;
+b)
 Case-Management über
 1.
 40% von der Arbeitslosenversicherung,
@@ -1247,10 +1257,10 @@ Case-Management über
 20% von der Invalidenversicherung im Rahmen des administrativen Durchführungskosten,
 3.
 40% von den Einwohnergemeinden.
+4
 
 § 55
 Lastenausgleich unter den Einwohnergemeinden
-1
 Folgende Leistungen unterliegen unter den Einwohnergemeinden dem
 Lastenausgleich:
 a)
@@ -1294,20 +1304,20 @@ verteilt.
 Der Regierungsrat kann den Verteilschlüssel nach Absatz 6 ergänzen, um
 für die Einwohnergemeinden und die Sozialregionen Anreize für eine effizientere Organisation der dem Lastenausgleich unterliegenden Aufgaben
 zu schaffen.
+1
+
+21
+
+831.1
 § 56
 Ausgabenbewilligungen
-1
 Der Kantonsrat bewilligt
 a)
 die erforderlichen jährlich wiederkehrenden Ausgaben im Voranschlag endgültig;
 b)
 neue einmalige Ausgaben im Rahmen der verfassungsmässigen
 Kompetenzordnung;
-21
-
-831.1
 c)*
-
 die Erhöhung des Kantonsanteils in der Prämienverbilligung nach §
 93 Absatz 3 bis zu einem Höchstbetrag von 30 Millionen Franken
 endgültig.
@@ -1324,6 +1334,8 @@ Die Einwohnergemeinden beschliessen die Ausgaben nach den Regelungen der Gemeind
 4
 Die Verwendung von Mitteln aus dem Lotteriefonds und anderen Fonds
 bleibt ausdrücklich vorbehalten.
+1
+
 § 57
 Gebührentarif
 Kantonale Gebühren werden nach dem Gebührentarif1) erhoben.
@@ -1352,10 +1364,6 @@ Kanton und Einwohnergemeinden fördern in den ihnen nach dem Gesetz
 zugewiesenen Leistungsfeldern die Prävention mit geeigneten Massnahmen, indem sie
 a)
 die individuellen Kompetenzen im sozialen Verhalten durch Erstberatung, durch Vermittlung von Dienstleistungen sowie durch Massnahmen der Ausbildung und durch Angebote des Trainings stärken;
-b)
-Menschen durch Beratung, Unterstützung zur Selbsthilfe und Begleitung befähigen, sich einer sozialen Gefährdung zu entziehen
-oder aus einer sozialen Notlage zu befreien.
-
 1)
 
 22
@@ -1363,6 +1371,11 @@ oder aus einer sozialen Notlage zu befreien.
 BGS 615.11.
 
 831.1
+b)
+
+Menschen durch Beratung, Unterstützung zur Selbsthilfe und Begleitung befähigen, sich einer sozialen Gefährdung zu entziehen
+oder aus einer sozialen Notlage zu befreien.
+
 § 60
 Alkoholzehntel
 1
@@ -1403,10 +1416,6 @@ Das Departement nimmt die übrigen dem Kanton nach der Gesetzgebung des Bundes d
 nicht den Einwohnergemeinden übertragen sind. Es ist ermächtigt
 a)
 die notwendigen Weisungen zu erlassen;
-b)
-über bundesrechtliche Ausnahmen von der Versicherungspflicht zu
-entscheiden.
-§ 64bis* …
 1)
 2)
 3)
@@ -1420,7 +1429,14 @@ BGS 817.11.
 23
 
 831.1
+b)
+
+über bundesrechtliche Ausnahmen von der Versicherungspflicht zu
+entscheiden.
+
+§ 64bis* …
 § 64ter* Übernahme der Verlustscheine und gleichgesetzte Rechtstitel
+1
 Die Revisionsstellen der Versicherer bestätigen die Angaben der Versicherer bezüglich der Verlustscheine.
 2
 Meldet der Versicherer dem Departement, dass er eine Betreibung eingeleitet hat, zeigt das Departement dem Versicherer an, ob die betriebenen
@@ -1428,8 +1444,6 @@ Forderungen wegen Sozialhilfe- oder Ergänzungsleistungsbezugs bereits
 vor Ausstellung eines Verlustscheines vergütet werden. Die schriftliche
 Mitteilung des Departments gilt als Rechtstitel, der einem Verlustschein
 gleichgesetzt ist. Betreibungskosten, welche nach Meldung des Departements entstanden sind, werden nicht vergütet.
-1
-
 § 65
 Vollzug durch die Einwohnergemeinden
 1
@@ -1824,6 +1838,14 @@ Der Regierungsrat bestimmt, wo die Anmeldung zum Bezug von Ergänzungsleistungen
 Das Verfahren richtet sich sinngemäss nach § 84 dieses Gesetzes.*
 1
 
+§ 85octies* Finanzierung
+1
+Ergänzungsleistungen für Familien werden einschliesslich der Vollzugskosten aus Beiträgen von steuerpflichtigen juristischen Personen finanziert, die der Beitragspflicht an die Familienausgleichskassen unterstehen.
+2
+Für die Beiträge gilt ein separater Beitragssatz von maximal 0.15% der für
+die Familienzulagen verbindlichen Lohnsummen. Der Regierungsrat legt
+den effektiven Beitragssatz jährlich fest.
+
 1)
 
 30
@@ -1831,6 +1853,12 @@ Das Verfahren richtet sich sinngemäss nach § 84 dieses Gesetzes.*
 SR 831.30.
 
 831.1
+Verfahren und Vollzug zum Erheben der Beiträge richten sich analog
+nach den bundesrechtlichen und kantonalen Bestimmungen zu den Familienzulagen und den Familienausgleichskassen; davon ausgenommen sind
+die Bestimmung betreffend die Lastenausgleiche gemäss § 73 bis § 76.
+
+3
+
 3.4. Prämienverbilligung in der Krankenversicherung
 3.4.1. Prämienverbilligung
 § 86
@@ -1877,8 +1905,6 @@ Prozentsatz des massgebenden Einkommens fest;
 b)
 kann die Auszahlung von minimalen Prämienverbilligungsbeiträgen
 ausschliessen.
-3
-Personen, welche nach Ermessen steuerlich veranlagt werden, haben keinen Anspruch auf Prämienverbilligung.*
 
 1)
 2)
@@ -1889,8 +1915,12 @@ BGS 614.11.
 31
 
 831.1
+3
+Personen, welche nach Ermessen steuerlich veranlagt werden, haben keinen Anspruch auf Prämienverbilligung.*
+
 § 90
 Sonderfälle
+1
 Der Anspruch auf Prämienverbilligung in Sonderfällen, insbesondere für
 Personen, die Ergänzungsleistungen zur AHV/IV oder Sozialhilfe beziehen,
 für selbständig besteuerte Personen in Ausbildung, quellenbesteuerte Personen, asyl- und schutzsuchende Personen, kann der Regierungsrat abweichend regeln.
@@ -1899,8 +1929,6 @@ Weicht das in einem späteren Zeitpunkt rechtskräftig festgesetzte steuerbare E
 3
 Entsprechen die Steuerwerte der gesuchstellenden Person offensichtlich
 nicht der wirtschaftlichen Leistungsfähigkeit, ist auf diese abzustellen.
-1
-
 § 91
 Auszahlung
 Die Auszahlung der Prämienverbilligung erfolgt direkt an die Versicherer.
@@ -2664,7 +2692,6 @@ Auf die Basisdienste hat Anspruch, wer in seiner Selbsthilfe oder Autonomie eing
 1
 
 § 143bis* Teilstationäre Dienste: Tagesstätten
-1
 Die Einwohnergemeinden sichern in ihrer Selbsthilfe oder Autonomie
 eingeschränkten Personen ab 65 Jahren mit Wohnsitz im Kanton Solothurn, die nicht dauernd oder vorübergehend in einem Heim oder Spital
 leben oder in einer geschützten Werkstätte arbeiten, den Besuch einer
@@ -2674,6 +2701,8 @@ Als Tagesstätten gelten Tages- oder Nachtstrukturen mit einem Leistungsangebot,
 3
 Tagesstätten mit Nachtstrukturen dürfen nur von Pflegeheimen betrieben werden, die eine Betriebsbewilligung gemäss § 22 in Verbindung mit §
 144 vorweisen können.
+1
+
 § 143ter* Betreuungsbeitrag für den Besuch von Tagesstätten
 Tagesstätten im Kanton Solothurn erhalten bei effektiver Nutzung ihres
 Angebotes durch Personen gemäss § 143bis Abs. 1 pro Tag oder Nacht einen
@@ -4383,9 +4412,13 @@ Inkrafttreten
 
 11.09.2019
 11.09.2019
+09.02.2020
+09.02.2020
 
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 62
 
@@ -4401,6 +4434,8 @@ Element
 2quinquies
 § 164 Abs. 4
 § 164 Abs. 5
+§ 37bis
+§ 85octies
 
 Änderung
 geändert
@@ -4424,9 +4459,13 @@ GS 2019, 33
 
 geändert
 eingefügt
+eingefügt
+eingefügt
 
 GS 2019, 33
 GS 2019, 33
+GS 2020, 5
+GS 2020, 5
 
 831.1
 * Änderungstabelle - Nach Artikel
@@ -4789,6 +4828,7 @@ GS 2012, 75
 § 37 Abs. 1
 § 37 Abs. 2, a)
 § 37 Abs. 2, b)
+§ 37bis
 § 38 Abs. 1, b)
 § 38 Abs. 2
 § 38 Abs. 3
@@ -4818,12 +4858,12 @@ Titel 3.2.
 § 66
 Titel 3.2.2.
 § 67
-§ 68
 
 27.08.2008
 30.10.2012
 27.08.2008
 30.10.2012
+09.02.2020
 27.08.2008
 27.08.2008
 27.08.2008
@@ -4853,12 +4893,12 @@ Titel 3.2.2.
 27.08.2008
 27.08.2008
 27.08.2008
-27.08.2008
 
 01.01.2009
 01.01.2013
 01.01.2009
 01.01.2013
+01.01.2021
 01.01.2009
 01.01.2009
 01.01.2009
@@ -4888,7 +4928,6 @@ Titel 3.2.2.
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2009
 
 Sachüberschrift
 geändert
@@ -4896,6 +4935,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -4925,12 +4965,12 @@ geändert
 totalrevidiert
 geändert
 aufgehoben
-aufgehoben
 
 64
 
 GS 2012, 75
 GS 2012, 75
+GS 2020, 5
 GS 2012, 75
 GS 2012, 75
 GS 2012, 75
@@ -4951,6 +4991,7 @@ GS 2011, 30
 
 831.1
 Element
+§ 68
 § 69
 § 70
 § 71
@@ -4995,6 +5036,7 @@ Beschluss
 27.08.2008
 27.08.2008
 27.08.2008
+27.08.2008
 30.10.2012
 30.10.2012
 27.08.2008
@@ -5028,6 +5070,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.01.2009
 01.01.2013
 01.01.2013
 01.01.2009
@@ -5058,6 +5101,7 @@ Inkrafttreten
 01.01.2015
 
 Änderung
+aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
@@ -5130,6 +5174,7 @@ GS 2016, 24
 
 § 85septies Abs. 1
 § 85septies Abs. 1
+§ 85octies
 § 89 Abs. 3
 § 91 Abs. 1
 § 91 Abs. 2
@@ -5140,11 +5185,10 @@ GS 2016, 24
 § 110bis
 § 110ter
 § 126
-§ 134 Abs. 1
-§ 137 Abs. 2
 
 24.06.2014
 28.06.2016
+09.02.2020
 09.11.2011
 09.11.2011
 09.11.2011
@@ -5155,11 +5199,10 @@ GS 2016, 24
 04.09.2019
 04.09.2019
 10.03.2010
-12.11.2014
-25.01.2012
 
 01.01.2015
 01.01.2018
+01.01.2021
 01.01.2012
 01.01.2012
 01.01.2012
@@ -5170,8 +5213,6 @@ GS 2016, 24
 01.01.2020
 01.01.2020
 01.01.2011
-01.03.2015
-01.01.2013
 
 eingefügt
 eingefügt
@@ -5179,6 +5220,7 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -5189,11 +5231,10 @@ geändert
 eingefügt
 eingefügt
 aufgehoben
-geändert
-geändert
 
 GS 2014, 26
 GS 2016, 24
+GS 2020, 5
 GS 2011, 30
 GS 2011, 30
 GS 2011, 30
@@ -5201,13 +5242,14 @@ GS 2012, 8
 GS 2019, 32
 GS 2019, 32
 GS 2019, 32
-GS 2014, 63
-GS 2012, 8
+-
 
 65
 
 831.1
 Element
+§ 134 Abs. 1
+§ 137 Abs. 2
 § 141bis
 § 141ter
 § 143bis
@@ -5246,6 +5288,8 @@ c)
 § 151
 
 Beschluss
+12.11.2014
+25.01.2012
 04.09.2019
 04.09.2019
 16.11.2016
@@ -5254,6 +5298,8 @@ Beschluss
 05.07.2017
 
 Inkrafttreten
+01.03.2015
+01.01.2013
 01.01.2020
 01.01.2020
 01.01.2018
@@ -5262,6 +5308,8 @@ Inkrafttreten
 01.01.2018
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -5270,6 +5318,8 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 2014, 63
+GS 2012, 8
 GS 2019, 32
 GS 2019, 32
 GS 2016, 42
@@ -5403,8 +5453,6 @@ GS 2012, 8
 § 164 Abs. 1
 § 164 Abs. 2bis
 § 164 Abs. 2ter
-§ 164 Abs.
-2quater
 
 25.01.2012
 04.09.2019
@@ -5419,7 +5467,6 @@ GS 2012, 8
 11.09.2019
 11.09.2019
 11.09.2019
-11.09.2019
 
 01.01.2013
 01.01.2020
@@ -5431,7 +5478,6 @@ GS 2012, 8
 01.01.2011
 01.01.2011
 01.01.2013
-01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -5456,7 +5502,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
 
 66
 
@@ -5471,10 +5516,11 @@ GS 2012, 75
 GS 2019, 33
 GS 2019, 33
 GS 2019, 33
-GS 2019, 33
 
 831.1
 Element
+§ 164 Abs.
+2quater
 § 164 Abs.
 2quinquies
 § 164 Abs. 4
@@ -5499,6 +5545,14 @@ Inkrafttreten
 eingefügt
 
 GS Fundstelle
+GS 2019, 33
+
+11.09.2019
+
+01.01.2020
+
+eingefügt
+
 GS 2019, 33
 
 11.09.2019
