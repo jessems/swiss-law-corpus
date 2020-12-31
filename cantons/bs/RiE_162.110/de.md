@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 162.110"
 title: "Personalreglement"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/3793/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20162.110/versions/5095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4957"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 162.110
 
 Personalreglement
 
-Vom 16. Juli 2002 (Stand 1. Juli 2016)
+Vom 16. Juli 2002 (Stand 1. Januar 2021)
 
 Der Gemeinderat Riehen
 
@@ -404,7 +404,7 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 <sup>2</sup> Anspruch auf bezahlten Urlaub besteht bei folgenden Ereignissen im nachgenannten Umfang:
 
 - a) \* Heirat der Mitarbeiterin oder des Mitarbeiters oder naher Angehöriger: 1–2 Tage
-- b) \* Geburt eines Kindes: 5 Tage für den Vater oder die eingetragene Partnerin
+- b) \* Geburt eines Kindes: 10 Tage für den Vater und 5 Tage für die eingetragene Partnerin
 - c) \* Adoption eines Kindes: 5 Tage
 - d) \* Todesfall naher Angehöriger oder vergleichbar nahestehender Personen: bis zu 4 Tagen
 - e) \* Erkrankung von Angehörigen, sofern es an der notwendigen Betreuung fehlt: bis zu 3 Tagen
@@ -463,6 +463,11 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 
 <sup>3</sup> Wird der bezahlte Urlaub von 16 Wochen nicht ausgeschöpft, entsteht kein Anspruch auf finanzielle Entschädigung.
 
+<sup>4</sup> Die Ferien dürfen nicht gekürzt werden, wenn: \*
+
+- a) eine Mitarbeiterin wegen Schwangerschaft bis zu zwei Monaten an der Arbeitsleistung verhindert ist;
+- b) eine Mitarbeiterin einen Mutterschaftsurlaub nach § 15 Abs. 1 der Personalordnung bezieht.
+
 ###### § 43 Sicherung des Arbeitsplatzes
 
 <sup>1</sup> Für die Zeit eines Schwangerschafts- oder Elternurlaubs wird der Mitarbeiterin oder dem Mitarbeiter der bisherige Arbeitsplatz im Rahmen der betrieblichen Möglichkeiten garantiert.
@@ -494,6 +499,16 @@ erlässt gestützt auf § 49 der Personalordnung vom 24. April 2002[^1] folgende
 <sup>2</sup> Die §§ 44 und 45 sind sinngemäss anwendbar.
 
 <sup>3</sup> Die Anstellungsinstanz entscheidet nach pflichtgemässem Ermessen und unter Berücksichtigung der besonderen Umstände des Einzelfalls.
+
+###### § 46a \* Vaterschaftsurlaub
+
+<sup>1</sup> Der Mitarbeiter, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen Vaterschaftsurlaub von zehn Arbeitstagen gemäss § 36 Abs. 2 lit. b.
+
+<sup>2</sup> Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des Kindes bezogen werden. Er kann wochen- oder tageweise bezogen werden.
+
+<sup>3</sup> Bezieht ein Mitarbeiter einen Vaterschaftsurlaub gemäss § 36 Abs. 2 lit. b, dürfen die Ferien nicht gekürzt werden.
+
+<sup>4</sup> Kündigt die Arbeitgeberin das Arbeitsverhältnis und hat der Mitarbeiter vor Ende des Arbeitsverhältnisses Anspruch auf einen Vaterschaftsurlaub nach § 36 Abs. 2 lit. b, wird die Kündigungsfrist um die noch nicht bezogenen Urlaubstage verlängert.
 
 # VII. Nebenbeschäftigung
 
@@ -806,6 +821,9 @@ KB 24.07.2002
 | 19.04.2016 | 01.07.2016 | § 65 Abs. 1 | geändert | KB 30.04.2016 |
 | 19.04.2016 | 01.07.2016 | § 66 Abs. 1 | geändert | KB 30.04.2016 |
 | 19.04.2016 | 01.07.2016 | § 66b | aufgehoben | KB 30.04.2016 |
+| 15.12.2020 | 01.01.2021 | § 36 Abs. 2, lit. b) | geändert | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 42 Abs. 4 | eingefügt | KB 19.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 46a | eingefügt | KB 19.12.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -859,6 +877,7 @@ KB 24.07.2002
 | § 35 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
 | § 36 Abs. 2, lit. a) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. b) | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 36 Abs. 2, lit. b) | 15.12.2020 | 01.01.2021 | geändert | KB 19.12.2020 |
 | § 36 Abs. 2, lit. c) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. d) | 09.12.2008 | 01.01.2009 | geändert | - |
 | § 36 Abs. 2, lit. e) | 09.12.2008 | 01.01.2009 | geändert | - |
@@ -869,8 +888,10 @@ KB 24.07.2002
 | § 38 Abs. 1 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 39 Abs. 1<sup>bis</sup> | 23.12.2014 | 01.01.2015 | eingefügt | - |
 | § 42 Abs. 1 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 42 Abs. 4 | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
 | § 45a | 17.12.2013 | 29.12.2013 | eingefügt | - |
 | § 46 | 09.12.2008 | 01.01.2009 | totalrevidiert | - |
+| § 46a | 15.12.2020 | 01.01.2021 | eingefügt | KB 19.12.2020 |
 | § 51 Abs. 2 | 23.12.2014 | 01.01.2015 | geändert | - |
 | § 51a | 23.12.2014 | 01.01.2015 | totalrevidiert | - |
 | § 51b | 09.12.2008 | 01.01.2009 | eingefügt | - |
