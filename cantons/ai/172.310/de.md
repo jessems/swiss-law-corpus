@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.310"
 title: "Personalverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/1516/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.310/versions/1902/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/824"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalverordnung \*
 
 (PeV)
 
-vom 30.11.1998 (Stand 01.01.2017)
+vom 30.11.1998 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -273,7 +273,11 @@ jeweils innert 12 aufeinanderfolgender Monate.
 
 ###### Art. 31a \* Vaterschaftsurlaub
 
-<sup>1</sup> Den Mitarbeitern wird bei Vaterschaft eine Woche bezahlter Urlaub gewährt.
+<sup>1</sup> Den Mitarbeitern wird bei Vaterschaft zwei Wochen bezahlter Urlaub gewährt. \*
+
+###### Art. 31b \* Betreuungsurlaub
+
+<sup>1</sup> Mitarbeitende haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlicher Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub, höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
 
 ###### Art. 32 Lohnfortzahlung im Todesfall
 
@@ -320,13 +324,13 @@ jeweils innert 12 aufeinanderfolgender Monate.
 - 5. Erreichen des Rücktrittsalters
 - 6. Tod
 
-###### Art. 37 \* Altersrücktritt
+###### Art. 37 \* Pensionierung \*
 
 <sup>1</sup> Das Anstellungsverhältnis gilt mit Ablauf des Monats, in dem das AHV-Rentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann die Standeskommission das Anstellungsverhältnis verlängern.
 
-<sup>2</sup> Mit Bewilligung der Standeskommission kann ab vollendetem 60. Altersjahr ein Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt abnehmenden Anstellungsumfang.
+<sup>2</sup> Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie eine Kündigung. Die Standeskommission kann bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse leisten. \*
 
-<sup>3</sup> Die Standeskommission kann im Falle einer Frühpensionierung eine Einlage in die Versicherungskasse leisten.
+<sup>3</sup> Sie kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen. \*
 
 <sup>4</sup> Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
 
@@ -445,6 +449,11 @@ cGS -
 | 24.10.2016 | 01.01.2017 | Art. 39 | geändert | - |
 | 24.10.2016 | 01.01.2017 | Titel IX. | aufgehoben | - |
 | 24.10.2016 | 01.01.2017 | Art. 40 | geändert | - |
+| 08.02.2021 | 01.01.2021 | Art. 31a Abs. 1 | geändert | 2021-2 |
+| 08.02.2021 | 01.01.2021 | Art. 31b | eingefügt | 2021-2 |
+| 08.02.2021 | 01.01.2021 | Art. 37 | Titel geändert | 2021-2 |
+| 08.02.2021 | 01.01.2021 | Art. 37 Abs. 2 | geändert | 2021-2 |
+| 08.02.2021 | 01.01.2021 | Art. 37 Abs. 3 | geändert | 2021-2 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -497,6 +506,8 @@ cGS -
 | Art. 31 | 27.06.2005 | 01.07.2005 | geändert | - |
 | Art. 31 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 31a | 24.10.2016 | 01.01.2017 | eingefügt | - |
+| Art. 31a Abs. 1 | 08.02.2021 | 01.01.2021 | geändert | 2021-2 |
+| Art. 31b | 08.02.2021 | 01.01.2021 | eingefügt | 2021-2 |
 | Art. 32 Abs. 1 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 32 Abs. 3 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 32a | 24.10.2016 | 01.01.2017 | eingefügt | - |
@@ -505,6 +516,9 @@ cGS -
 | Art. 37 | 27.06.2005 | 01.01.2006 | geändert | - |
 | Art. 37 | 24.06.2013 | 01.01.2014 | geändert | - |
 | Art. 37 | 24.10.2016 | 01.01.2017 | geändert | - |
+| Art. 37 | 08.02.2021 | 01.01.2021 | Titel geändert | 2021-2 |
+| Art. 37 Abs. 2 | 08.02.2021 | 01.01.2021 | geändert | 2021-2 |
+| Art. 37 Abs. 3 | 08.02.2021 | 01.01.2021 | geändert | 2021-2 |
 | Art. 38 Abs. 2 | 24.10.2016 | 01.01.2017 | geändert | - |
 | Titel VIII. | 24.10.2016 | 01.01.2017 | geändert | - |
 | Art. 39 | 23.06.2003 | 23.06.2003 | aufgehoben | - |
