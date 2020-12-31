@@ -1,202 +1,174 @@
 ---
 jurisdiction: "UR"
 number: "2.2321"
-title: "GESETZ über den Ausstand"
+title: "Gesetz über den Ausstand"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86722/de"
+version: "2021-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/2.2321/versions/640/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17625"
-format: "pdf"
+format: "lexwork"
 ---
 
 2.2321
-GESETZ
-über den Ausstand
-(vom 25. September 19771; Stand am 1. Januar 2013)
+
+Gesetz<br>über den Ausstand
+
+(Ausstandsgesetz, AuG)
+
+Vom 25.09.1977 (Stand 01.01.2021)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 15 Absatz 2, Artikel 41 Absatz 1 und Artikel 48 Absatz 3
-Buchstabe a der Kantonsverfassung2, auf Antrag des Landrates,
+
+gestützt auf Artikel 24 Buchstabe b der Verfassung des Kantons Uri (RB 1.1101), \*
+
 beschliesst:
-A. Allgemeine Bestimmungen
-Artikel 1
 
-Geltungsbereich
+# 1 Allgemeine Bestimmungen
 
-1 Das Gesetz gilt für die Mitglieder des Landrates, der vollziehenden und
+###### Artikel 1 Geltungsbereich
 
-richterlichen Behörden des Kantons und der Gemeinden samt ihren
-Kommissionen sowie für die Organe selbständiger öffentlich-rechtlicher
-Körperschaften und Anstalten. Es gilt auch für voll- und nebenamtliche
-Beamte und Funktionäre des Kantons und der Gemeinden.
-2 Vorbehalten bleiben besondere Vorschriften in Rechtspflegeerlassen.
+<sup>1</sup> Das Gesetz gilt für die Mitglieder des Landrates, der vollziehenden und richterlichen Behörden des Kantons und der Gemeinden samt ihren Kommissionen sowie für die Organe selbständiger öffentlich-rechtlicher Körperschaften und Anstalten. Es gilt auch für voll- und nebenamtliche Beamte und Funktionäre des Kantons und der Gemeinden.
 
-Artikel 2
+<sup>2</sup> Vorbehalten bleiben besondere Vorschriften in Rechtspflegeerlassen.
 
-Zweck
+###### Artikel 2 Zweck
 
-Ziel dieses Gesetzes ist es sicherzustellen, dass Behördenmitglieder, Amtsinhaber, Funktionäre und Organe, befreit von sachfremden und eigennützigen Überlegungen und Einflüssen, ihre Entscheidungen und Beschlüsse
-fassen.
-Artikel 3
+<sup>1</sup> Ziel dieses Gesetzes ist es sicherzustellen, dass Behördenmitglieder, Amtsinhaber, Funktionäre und Organe, befreit von sachfremden und eigennützigen Überlegungen und Einflüssen, ihre Entscheidungen und Beschlüsse fassen.
 
-Umfang der Ausstandspflicht
+###### Artikel 3 \* Umfang der Ausstandspflicht
 
-1 Die Ausstandspflicht bezieht sich sowohl auf die Beratung als auch auf die
+<sup>1</sup> Die Ausstandspflicht bezieht sich auf die Mitwirkung, die Vorbereitung, die Beratung und die Beschlussfassung. Die Korporationen bezeichnen diejenigen Funktionen in einem Reglement, bei denen sich der Ausstand in Fällen der Verwandtschaft und Schwägerschaft auf die Beratung und die Beschlussfassung beschränkt.
 
-Beschlussfassung.
+<sup>2</sup> Bei nicht öffentlichen Verhandlungen und Gerichtsverhandlungen hat die ausstandspflichtige Person den Verhandlungsraum zu verlassen. In den übrigen Fällen trifft die Verfahrensleitung Vorkehren, dass Beratung und Beschlussfassung unbeeinflusst durchgeführt werden können. Nötigenfalls kann sie die ausstandspflichtige Person anweisen, den Verhandlungsraum zu verlassen.
 
-2 Bei nicht öffentlichen und Gerichtsverhandlungen hat der Ausstands-
+###### Artikel 4 \* Anzeigepflicht
 
-pflichtige den Verhandlungsraum zu verlassen. In den übrigen Fällen trifft
-der Vorsitzende Vorkehren, dass Beratung und Beschlussfassung unbe1
-2
+<sup>1</sup> Jede ausstandspflichtige Person hat ihr bekannte Ausstandsgründe vor Behandlung des betreffenden Geschäfts von sich aus zu beachten oder im Zweifelsfalle der zuständigen Behörde bzw. der Verfahrensleitung zur Kenntnis zu bringen.
 
-AB vom 25. August 1977
-RB 1.1101
+###### Artikel 4a \* Ausstandsgesuch
 
-1
+<sup>1</sup> Wer den Ausstand einer Person verlangen will, hat der zuständigen Behörde ohne Verzug ein entsprechendes Gesuch zu stellen, sobald sie oder er vom Ausstandsgrund Kenntnis hat.
 
-2.2321
-einflusst durchgeführt werden können. Nötigenfalls kann er die Ausstandspflichtigen anweisen, den Verhandlungsraum zu verlassen.
-Artikel 4
+<sup>2</sup> Das Gesuch ist an die zuständige Behörde bzw. an die Verfahrensleitung zu richten. Die den Ausstand begründenden Tatsachen sind glaubhaft zu machen.
 
-Anzeigepflicht
+<sup>3</sup> Die betroffene Person nimmt zum Gesuch Stellung.
 
-Jeder Ausstandspflichtige ist bei seiner Amtspflicht schuldig, ihm bekannte
-Ausstandsgründe vor Behandlung des betreffenden Geschäftes von sich
-aus zu beachten oder im Zweifelsfalle der betreffenden Behörde bzw. der
-Aufsichtsbehörde zur Kenntnis zu bringen.
-Artikel 5
+###### Artikel 5 \* Ausstandsstreitigkeiten
 
-Ausstandsstreitigkeiten
+<sup>1</sup> Ist der Ausstand streitig, so entscheidet darüber:
 
-Ist der Ausstand streitig, so entscheidet darüber die Aufsichtsbehörde oder,
-wenn es sich um den Ausstand des Mitgliedes einer Kollegialbehörde oder
-des Landrates handelt, diese Behörde selbst unter Ausschluss des
-Mitgliedes, dessen Ausstand streitig ist. Vorbehalten bleiben die verfassungsmässigen Aufsichtsrechte und die Bestimmungen der Prozessordnungen.
-B. Besondere Bestimmungen
-Artikel 6
+- a) der Landrat bzw. die betroffene landrätliche Kommission, wenn ein Mitglied des Landrats oder die Sekretärin oder der Sekretär dieser Behörde betroffen ist. Dieser Entscheid ist endgültig
+- b) die Kollegialbehörde, wenn ein Mitglied einer Kollegialbehörde oder die Sekretärin oder der Sekretär dieser Behörde betroffen ist
+- c) die Aufsichtskommission, wenn eine Einzelrichterin oder ein Einzelrichter oder die Sekretärin oder der Sekretär dieser Behörde betroffen ist
+- d) die hierarchisch vorgesetzte Person bzw. Dienststelle, wenn eine angestellte Person betroffen ist
+- e) die Beschwerdeinstanz, wenn das gesamte Kollegium betroffen ist
 
-Rechtsetzung
+<sup>2</sup> Der Entscheid der Kollegialbehörde erfolgt unter Ausschluss desjenigen Mitglieds, dessen Ausstand streitig ist.
 
-Bei der Beratung und Verabschiedung von Rechtserlassen besteht keine
-Ausstandspflicht.
-Artikel 7
+<sup>3</sup> Der Entscheid wird mündlich eröffnet und auf Verlangen schriftlich begründet.
 
-I. Allgemeine Ausstandsgründe
-a) generell
+<sup>4</sup> Bis zum mündlich eröffneten Entscheid übt die betroffene Person ihr Amt weiter aus.
 
-Alle Personen, auf die dieses Gesetz Anwendung findet, sind ausstandspflichtig,
-a) in eigener Sache;
-b) in Angelegenheiten:3
-1. des Ehegatten, des Verlobten, der eingetragenen Partnerin oder
-des eingetragenen Partners, der Konkubinatspartnerin oder des –
-partners,
-2. der Blutsverwandten in auf- und absteigender Linie und ihrer
-Ehegatten, eingetragenen Partnerinnen oder Partnern, Konkubinatspartnerinnen oder -partnern,
-3. der Adoptiveltern,
-Fassung gemäss VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 20. Oktober 2006).
-3
+# 2 Besondere Bestimmungen
 
-2
+###### Artikel 6 Rechtsetzung
 
-2.2321
-4. der Adoptivkinder und ihrer Ehegatten, eingetragenen Partnerinnen oder Partnern, Konkubinatspartnerinnen oder -partnern,
-5. der Stiefeltern,
-6. der Stiefkinder und ihrer Ehegatten, eingetragenen Partnerinnen
-oder Partnern, Konkubinatspartnerinnen oder -partnern,
-7. der Geschwister und Halbgeschwister, ihren Ehegatten, eingetragenen Partnerinnen oder Partnern, Konkubinatspartnerinnen oder
--partnern,
-8. der Onkeln und Tanten, ihren Ehegatten, eingetragenen Partnerinnen, eingetragenen Partnern, Konkubinatspartnerinnen, Konkubinatspartnern und Kindern,
-9. der Schwiegereltern.
-c) in Angelegenheiten einer Person, die mit ihnen durch ein Pflegeverhältnis oder sonstwie durch ein besonderes Abhängigkeitsverhältnis
-verbunden ist oder deren Vormund, Beistand, Geschäftsführer oder
-Vermögensverwalter sie sind. Ausstandspflichtig sind sie ebenfalls,
-wenn sie als Anwalt, Bevollmächtigter, Zeuge, Sachverständiger oder
-Berater in der betreffenden Angelegenheit handeln oder gehandelt
-haben;4
-d) in Angelegenheiten, in denen sonstwie begründete Bedenken wegen
-ihrer Unbefangenheit und Unparteilichkeit vorliegen.
-Artikel 8
+<sup>1</sup> Bei der Beratung und Verabschiedung von Rechtserlassen besteht keine Ausstandspflicht.
 
-b) Vertretung juristischer Personen
+###### Artikel 7 \* Allgemeine Ausstandsgründe: generell
 
-1 Ist die Angelegenheit einer juristischen Person Verhandlungsgegenstand,
+<sup>1</sup> Eine Person, auf die dieses Gesetz Anwendung findet, ist ausstandspflichtig, wenn sie:
 
-so befinden sich diejenigen Mitglieder im Ausstand, die der Verwaltung, der
-Direktion, der Kontrollstelle oder dem Vorstand dieser juristischen Person
-angehören oder mit solchen Personen im Sinne von Artikel 7 Buchstabe b
-und c verbunden sind, es sei denn, die Angelegenheit diene der Erfüllung
-öffentlicher oder gemeinnütziger Aufgaben.
-2 Diese Bestimmung findet sinngemäss auch Anwendung bei der Behand-
+- a) in der Sache ein persönliches Interesse hat
+- b) in einer anderen Stellung, insbesondere als Mitglied einer Behörde, als Vertretung der betroffenen Person, als Sachverständige oder Sachverständiger, als Zeugin oder Zeuge, in der gleichen Sache tätig war
+- c) mit der betroffenen Person, ihrer Vertretung oder einer Person, die als Mitglied einer Behörde in der gleichen Sache tätig war, durch Ehe, Verlobung, eingetragene Partnerschaft oder faktische Lebensgemeinschaft verbunden ist
+- d) mit der betroffenen Person in gerader Linie oder in der Seitenlinie bis und mit dem dritten Grad verwandt oder verschwägert ist
+- e) mit der Vertretung der betroffenen Person oder einer Person, die in der gleichen Sache als Mitglied der Vorinstanz tätig war, in gerader Linie oder in der Seitenlinie bis und mit dem zweiten Grad verwandt oder verschwägert ist
+- f) aus anderen Gründen befangen sein könnte, insbesondere wegen Freundschaft oder Feindschaft oder wegen Bestehens eines besonderen Pflicht- oder Abhängigkeitsverhältnisses
 
-lung von Eingaben von Gemeinden und Korporationen, wenn es sich nicht
-um Geschäfte handelt, die unmittelbar zur Erfüllung öffentlicher oder
-gemeinnütziger Aufgaben dienen.
-3 Delegierte und Interessenvertreter der in Artikel 1 genannten Gemein-
+<sup>2</sup> Die Mitwirkung in einem früheren Verfahren derselben Behörde bildet für sich allein keinen Ausstandsgrund.
 
-wesen bzw. Körperschaften und Anstalten sind für Geschäfte ihres Delegationsbereiches jedoch nicht ausstandspflichtig.
+<sup>3</sup> Die Ausstandspflicht gilt nicht bei der Stimmabgabe für Wahlen.
 
-Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013 (AB
-vom 9. September 2011).
-4
+###### Artikel 8 Allgemeine Ausstandsgründe: Vertretung juristischer Personen
 
-3
+<sup>1</sup> Ist die Angelegenheit einer juristischen Person Verhandlungsgegenstand, so befinden sich diejenigen Mitglieder im Ausstand, die der Verwaltung, der Direktion, der Kontrollstelle oder dem Vorstand dieser juristischen Person angehören oder mit solchen Personen im Sinne von Artikel 7 Buchstabe c, d und e verbunden sind. \*
 
-2.2321
-Artikel 9
+<sup>2</sup> Diese Bestimmung findet sinngemäss auch Anwendung bei der Behandlung von Eingaben von Gemeinden und Korporationen, wenn es sich nicht um Geschäfte handelt, die unmittelbar zur Erfüllung öffentlicher oder gemeinnütziger Aufgaben dienen.
 
-II. Besondere Ausstandsgründe
-a) bei vollziehenden Behörden
+<sup>3</sup> Delegierte und Interessenvertreter der in Artikel 1 genannten Gemeinwesen bzw. Körperschaften und Anstalten sind für Geschäfte ihres Delegationsbereiches jedoch nicht ausstandspflichtig.
 
-1 Bei Entscheidung von Beschwerden gegen Verfügungen und Erlasse
+###### Artikel 9 Besondere Ausstandsgründe: bei vollziehenden Behörden
 
-untergeordneter Behörden, Direktionen, Kommissionen oder Amtsstellen
-haben die Mitglieder der Beschwerdeinstanz, die den untergeordneten
-Behörden oder Amtsstellen angehören oder angehörten und in der betreffenden Sache handelten, in den Ausstand zu treten. Das rechtliche Gehör
-ist ihnen in gleicher Weise zu gewähren wie dem Beschwerdeführer.
-2 Das gleiche gilt bei Beschwerden über die Amtsführung von untergeord-
+<sup>1</sup> Bei Entscheidung von Beschwerden gegen Verfügungen und Erlasse untergeordneter Behörden, Direktionen, Kommissionen oder Amtsstellen haben die Mitglieder der Beschwerdeinstanz, die den untergeordneten Behörden oder Amtsstellen angehören oder angehörten und in der betreffenden Sache handelten, in den Ausstand zu treten. Das rechtliche Gehör ist ihnen in gleicher Weise zu gewähren wie dem Beschwerdeführer.
 
-neten Behörden, Direktionen, Kommissionen und Amtsstellen oder von
-einzelnen Mitgliedern.
-Artikel 105
+<sup>2</sup> Das gleiche gilt bei Beschwerden über die Amtsführung von untergeordneten Behörden, Direktionen, Kommissionen und Amtsstellen oder von einzelnen Mitgliedern.
 
-b) bei richterlichen Behörden
+###### Artikel 10 \* Besondere Ausstandsgründe: bei richterlichen Behörden
 
-Mitglieder richterlicher Behörden dürfen ihr Amt nicht ausüben in einer
-Angelegenheit, in der sie schon in anderer amtlicher Stellung, namentlich
-als Mitglied einer vollziehenden Behörde oder einer unteren Instanz, gehandelt haben.
-C. Schluss- und Übergangsbestimmungen
-Artikel 11
+<sup>1</sup> Mitglieder richterlicher Behörden dürfen ihr Amt nicht ausüben in einer Angelegenheit, in der sie schon in anderer amtlicher Stellung, namentlich als Mitglied einer vollziehenden Behörde oder einer unteren Instanz, gehandelt haben.
 
-Inkrafttreten
+###### Artikel 10a \* Folgen der Verletzung der Ausstandsvorschriften
 
-Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
-Artikel 12
+<sup>1</sup> Amtshandlungen, an denen eine zum Ausstand verpflichtete Person mitgewirkt hat, sind aufzuheben, sofern dies eine am Verfahren beteiligte Person innert fünf Tagen verlangt, nachdem sie vom Ausstandsgrund Kenntnis erhalten hat.
 
-Übergangsrecht
+<sup>2</sup> Nicht wiederholbare Beweismassnahmen dürfen von der entscheidenden Instanz berücksichtigt werden.
 
-Hängige Verhandlungen, Beratungen und Verfahren richten sich nach
-diesem Gesetz, sobald es rechtskräftig ist.
-Artikel 13
+<sup>3</sup> Wird der Ausstandsgrund erst nach Abschluss des Verfahrens entdeckt, so gelten die Bestimmungen über die Revision.
 
-Altes Recht
+###### Artikel 10b \* Übergangsbestimmung zur Änderung vom 27. September 2020
 
-Mit dem Inkrafttreten dieses Gesetzes sind alle damit im Widerspruch
-stehenden Vorschriften aufgehoben, insbesondere:
-a) das Gesetz betreffend den Ausstand in den Behörden vom 4. Mai 1890;
-b) Artikel 21 des Gesetzes über die Urner Kantonalbank vom 19. Mai 1968;
-c) Artikel 7 Absatz 2 des Gesetzes über den Erwerb des Landrechtes des
-Kantons Uri vom 5. Mai 1935;
+<sup>1</sup> Die bei Inkrafttreten dieser Änderung hängigen Verhandlungen, Beratungen und Verfahren richten sich nach neuem Recht.
 
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-5
+# 3 Schluss- und Übergangsbestimmungen
 
-4
+###### Artikel 11 Inkrafttreten
 
-2.2321
-d) Artikel 25 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch.
+<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch das Volk in Kraft.
 
-5
+###### Artikel 12 Übergangsrecht
+
+<sup>1</sup> Hängige Verhandlungen, Beratungen und Verfahren richten sich nach diesem Gesetz, sobald es rechtskräftig ist.
+
+###### Artikel 13 Altes Recht
+
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes sind alle damit im Widerspruch stehenden Vorschriften aufgehoben, insbesondere:
+
+- a) das Gesetz betreffend den Ausstand in den Behörden vom 4. Mai 1890
+- b) Artikel 21 des Gesetzes über die Urner Kantonalbank vom 19. Mai 1968
+- c) Artikel 7 Absatz 2 des Gesetzes über den Erwerb des Landrechtes des Kantons Uri vom 5. Mai 1935
+- d) Artikel 25 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
+
+AB 25.08.1977
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 25.09.1977 | 25.09.1977 | Erlass | Erstfassung | AB 25.08.1977 |
+| 17.05.1992 | 01.06.1995 | Artikel 10 | totalrevidiert | AB 16.04.1992 |
+| 27.09.2020 | 01.01.2021 | Ingress | geändert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 3 | totalrevidiert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 4 | totalrevidiert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 4a | eingefügt | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 5 | totalrevidiert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 7 | totalrevidiert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 8 Abs. 1 | geändert | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 10a | eingefügt | AB 29.05.2020 |
+| 27.09.2020 | 01.01.2021 | Artikel 10b | eingefügt | AB 29.05.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.09.1977 | 25.09.1977 | Erstfassung | AB 25.08.1977 |
+| Ingress | 27.09.2020 | 01.01.2021 | geändert | AB 29.05.2020 |
+| Artikel 3 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 29.05.2020 |
+| Artikel 4 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 29.05.2020 |
+| Artikel 4a | 27.09.2020 | 01.01.2021 | eingefügt | AB 29.05.2020 |
+| Artikel 5 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 29.05.2020 |
+| Artikel 7 | 27.09.2020 | 01.01.2021 | totalrevidiert | AB 29.05.2020 |
+| Artikel 8 Abs. 1 | 27.09.2020 | 01.01.2021 | geändert | AB 29.05.2020 |
+| Artikel 10 | 17.05.1992 | 01.06.1995 | totalrevidiert | AB 16.04.1992 |
+| Artikel 10a | 27.09.2020 | 01.01.2021 | eingefügt | AB 29.05.2020 |
+| Artikel 10b | 27.09.2020 | 01.01.2021 | eingefügt | AB 29.05.2020 |
