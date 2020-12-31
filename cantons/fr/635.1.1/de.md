@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.1.1"
 title: "Gesetz über die Handänderungs- und Grundpfandrechtssteuern"
 lang: "de"
-version: "2019-04-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6362/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/635.1.1/versions/6667/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5697"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Handänderungs- und Grundpfandrechtssteuern
 
 (HGStG)
 
-vom 01.05.1996 (Fassung in Kraft getreten am 01.04.2019)
+vom 01.05.1996 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -49,8 +49,8 @@ beschliesst:
 <sup>1</sup> Als Grundstücksübertragungen gelten:
 
 - a) jeder rechtliche Erwerb von Eigentum an einem Grundstück, einschliesslich der Begründung von selbständigen und dauernden Rechten, die im Grundbuch als Grundstücke aufgenommen werden;
-- b) die Begründung von Nutzniessungs- oder Wohnrechten sowie die Begründung und die Abtretung von Baurechten;
-- c) die Begründung und die Abtretung eines Rechts auf Ausbeutung eines Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und Torfland.
+- b) die Begründung von Nutzniessungs- oder Wohnrechten sowie die Begründung und die Abtretung von Baurechten und von Nutzungsrechten an Parkplätzen, Terrassen, Balkonen und Nebenräumen;
+- c) …
 
 <sup>2</sup> Die Erneuerung oder Verlängerung der Rechte nach Absatz 1 gilt als Begründung.
 
@@ -59,6 +59,7 @@ beschliesst:
 <sup>1</sup> Den Grundstücksübertragungen werden gleichgestellt:
 
 - a) der Erwerb durch eine Veränderung in der personellen Zusammensetzung einer Gemeinschaft zur gesamten Hand oder durch eine Änderung der Anteile der Personen, die diese Gemeinschaft bilden, namentlich bei einer Teilung;
+- a1) die Ausübung eines zuvor erworbenen Rechts auf Ausbeutung eines Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und Torfland;
 - b) der Erwerb eines Bauwerks infolge Untergangs eines Baurechts oder durch Heimfall;
 - c) die Abtretung des Rechts zum Erwerb eines Grundstücks oder eines Teils davon sowie der Verzicht, dieses Recht auszuüben;
 - d) die Abtretung eines Vorkaufsrechts nach Eintritt des Vorkaufsfalles sowie der Verzicht auf ein qualifiziertes Vorkaufsrecht nach Eintritt des Vorkaufsfalles und zugunsten eines Dritten;
@@ -96,13 +97,15 @@ beschliesst:
 
 <sup>1</sup> Von den Handänderungssteuern befreit sind:
 
-- a) Grundstücksübertragungen an kantonale Anstalten oder kantonale Körperschaften des öffentlichen Rechts oder an Vereinigungen solcher Körperschaften, sofern diese Grundstücke für Zwecke des Erziehungs-, des Gesundheits- oder des Sozialhilfe- und Sozialvorsorgewesens bestimmt sind;
+- a) Grundstücksübertragungen an kantonale Anstalten oder kantonale Körperschaften des öffentlichen Rechts oder an Vereinigungen solcher Körperschaften, sofern diese Grundstücke unmittelbar und dauernd für Zwecke des Erziehungs-, des Gesundheits- oder des Sozialhilfe- und Sozialvorsorgewesens bestimmt sind;
+- a1) Grundstücksübertragungen an Gemeinden, Gemeindeverbände, Bürgergemeinden und Agglomerationen, sofern diese Grundstücke unmittelbar und dauernd für öffentliche Zwecke bestimmt sind;
 - b) Grundstücksübertragungen an kirchliche Körperschaften und öffentlich-rechtlich anerkannte juristische Personen des Kirchenrechts, soweit die Grundstücke unmittelbar und unwiderruflich für einen religiösen, erzieherischen oder sozialen Zweck bestimmt sind;
 - c) Grundstücksübertragungen an private Institutionen, soweit die Grundstücke unmittelbar und unwiderruflich für einen gemeinnützigen Zweck im Erziehungs-, im Gesundheits- oder im Sozialhilfe- und Sozialvorsorgewesen bestimmt sind und somit die öffentlichen Körperschaften des Kantons bei der Erfüllung ihrer gesetzlichen Aufgaben unterstützt werden;
 - d) Grundstücksübertragungen als Dotation an eine Einrichtung der beruflichen Vorsorge im Sinne der Spezialgesetzgebung, sofern die betreffenden Objekte dauernd und ausschliesslich für Vorsorgezwecke zugunsten des Personals bestimmt sind;
-- e) Grundstücksübertragungen bei einer Umstrukturierung im Sinne der Artikel 8 Abs. 3 und 24 Abs. 3 und 3<sup>quater</sup> des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden;
+- e) Grundstücksübertragungen bei einer Umstrukturierung im Sinne der Artikel 20 Abs. 1 und 103 Abs. 1 und 4 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern; die Handänderungssteuern werden erhoben, wenn die Voraussetzungen für eine nachträgliche Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern erfüllt sind;
 - e<sup>bis</sup>) Grundstücksübertragungen im Sinne von Artikel 4 Bst. e, die Immobiliengesellschaften betreffen, deren Aktiven hauptsächlich aus Grundstücken bestehen, sofern diese Grundstücke ganz oder teilweise dem Handels oder Fabrikationszweck dieser Gesellschaften dienen;
 - f) Grundstücksübertragungen zwischen Verwandten in gerader Linie und zwischen Ehegatten;
+- f1) Grundstücksübertragungen, die einer Teilung zwischen ehemaligen Ehegatten gleichkommen, wenn es dabei um die von einem der geschiedenen Ehegatten bewohnte Wohnung der Familie geht;
 - g) Grundstücksübertragungen, durch die eine Unterhalts- oder Unterstützungspflicht gemäss Familienrecht oder eine Entschädigungspflicht gemäss Scheidungsrecht erfüllt wird;
 - h) Grundstücksübertragungen, die einer vollständigen oder teilweisen Teilung unter Verwandten gleichkommen oder als Folge solcher Operationen vorgenommen werden, sofern Grundstücke aus gerader Linie übertragen werden; diese Übertragungen sind auch von der Steuerpflicht befreit, wenn sie zwischen diesen Verwandten und dem überlebenden Ehegatten vorgenommen werden; sie sind auch befreit, wenn Grundstücke, die aufgrund eines Scheidungsurteils erworben wurden, zwischen diesen Verwandten und dem geschiedenen Ehegatten übertragen werden;
 - i) die Umwandlung von einer Form von gemeinschaftlichem Grundeigentum in eine andere, sofern die Personen und die Anteile nicht ändern;
@@ -164,6 +167,14 @@ beschliesst:
 
 <sup>2</sup> Die für die Kapitalisierung erforderlichen Sätze werden vom Staatsrat festgesetzt.
 
+###### Art. 16a Grundstücksübertragungen – Besondere Fälle d1) Ausbeutung eines Grundstücks
+
+<sup>1</sup> Für die Ausbeutung eines Grundstücks, namentlich für Bergwerke, Steinbrüche, Kiesgruben und Torfland, gilt als Bemessungsgrundlage die Leistung für den Erwerb des Rechts und die Leistung für die Ausübung des Rechts.
+
+<sup>2</sup> Sind die Leistungen für den Erwerb oder die Ausübung des Rechts in periodischen Zahlungen zu erbringen, so werden die Steuern jährlich für jede Steuerperiode erhoben.
+
+<sup>3</sup> Als Steuerperiode gilt das Kalenderjahr oder allenfalls das Geschäftsjahr.
+
 ###### Art. 17 Grundstücksübertragungen – Besondere Fälle e) Gemischte Schenkung
 
 <sup>1</sup> Steht die Leistung des Erwerbers in einem Missverhältnis zum Wert des erworbenen Objekts, so wird der Erwerb vollständig einer entgeltlichen Übertragung gleichgestellt, sofern die Umstände nicht darauf schliessen lassen, dass diese Wertdifferenz einer Schenkungsabsicht entspricht.
@@ -213,7 +224,11 @@ beschliesst:
 - c) die Grundbuchämter;
 - d) der mit dem Inkasso beauftragte Dienst[^3].
 
-<sup>2</sup> Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+<sup>2</sup> Das für die direkten Steuern zuständige Amt[^4] teilt auf Ersuchen die für die Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten können durch ein elektronisches Abrufverfahren zugänglich gemacht werden.
+
+<sup>3</sup> Das für die direkten Steuern zuständige Amt meldet den zuständigen Grundbuchämtern von Amtes wegen die ihm zur Kenntnis gelangten Fälle von Aktienübertragungen oder Übertragungen von Gesellschaftsanteilen im Sinne von Artikel 4 Abs. 1 Bst. e sowie die Fälle der nachträglichen Besteuerung nach den Artikeln 20 Abs. 2 und 103 Abs. 3 und 5 des Gesetzes vom 6. Juni 2000 über die direkten Kantonssteuern.
+
+<sup>4</sup> Die für die Bau- und Raumplanung zuständige Direktion[^5] teilt dem zuständigen Grundbuchamt von Amtes wegen die von ihr ausgestellten Abbaubewilligungen für die Ausbeutung eines Grundstücks mit.
 
 ###### Art. 25 Befugnisse – Staatsrat
 
@@ -264,6 +279,8 @@ beschliesst:
 <sup>1</sup> Ist eine Eintragung in das Grundbuch nicht erforderlich, so ist der Schuldner oder dessen Vertreter verpflichtet, das steuerpflichtige Geschäft oder den Eintritt der die Steuererhebung begründenden Bedingung dem zuständigen Grundbuchamt innert dreissig Tagen nach Abschluss des Rechtsgeschäfts oder seit dem Eintritt der Bedingung zu melden. Ist eine Bewilligung erforderlich, so steht die Frist während des Bewilligungsverfahrens still, und die Meldung muss innert dreissig Tagen nach Erhalt der Bewilligung erfolgen.
 
 <sup>2</sup> Übertragungen von Aktien oder Gesellschaftsanteilen im Sinne von Artikel 4 Bst. e müssen dem Grundbuchamt innert dreissig Tagen nach dem ersten steuerpflichtigen Geschäft gemeldet werden; jedes spätere Geschäft muss ebenfalls innert dreissig Tagen gemeldet werden.
+
+<sup>2a</sup> Die Ausübung des Rechts auf Ausbeutung eines Grundstücks ist dem Grundbuchamt innert dreissig Tagen zu melden. Bei jährlicher Veranlagung reicht die Rechtsinhaberin oder der Rechtsinhaber jedes Jahr innerhalb von drei Monaten nach Ende der Steuerperiode die für die Festlegung der Bemessungsgrundlage erforderlichen Belege, wie etwa die Abrechnung der abgebauten Kubikmeter, ein.
 
 <sup>3</sup> Die Urkundsperson muss den Schuldner oder seinen Vertreter über seine Pflicht zur fristgerechten Meldung in Kenntnis setzen.
 
@@ -469,6 +486,8 @@ beschliesst:
 
 <sup>2</sup> Dieses Recht ist zehn Jahre nach diesem Zeitpunkt verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
 
+<sup>3</sup> Bei der Ausbeutung eines Grundstücks verjährt das Recht auf jährliche Veranlagung fünf Jahre nach Ende der Steuerperiode. Dieses Recht ist zehn Jahre nach Ende der Steuerperiode verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
+
 ###### Art. 61 Steuern und Zusatzabgaben – Nachsteuer
 
 <sup>1</sup> Das Recht auf Einforderung der Nachsteuer für Steuern und Zusatzabgaben ist zehn Jahre, nachdem die Veranlagung rechtskräftig geworden ist, verwirkt. Vorbehalten bleibt eine längere Frist für die Strafverfolgung.
@@ -501,9 +520,13 @@ beschliesst:
 
 # 10 Übergangs- und Schlussbestimmungen
 
-###### Art. 67 Übergangsrecht
+###### Art. 67 Übergangsrecht zur Änderung vom 8. Oktober 2013
 
 <sup>1</sup> Die mit dem Gesetz vom 8. Oktober 2013 eingeführten Änderungen gelten für die ab 1. Januar 2014 abgeschlossenen Rechtsgeschäfte, die die Übertragung begründen.
+
+###### Art. 67a Übergangsrecht zur Änderung vom 16. Oktober 2020
+
+<sup>1</sup> Artikel 9 Abs. 1 Bst. a1 sowie die Artikel 16a, 30 Abs. 2a und 60 Abs. 3 gelten für die vor dem Inkrafttreten der Änderung vom 16. Oktober 2020 dieses Gesetzes abgeschlossenen und noch nicht rechtskräftig veranlagten Rechtsgeschäfte.
 
 ###### Art. 68 Änderungen – Gesetz betreffend die Einregistrierungsgebühren
 
@@ -569,7 +592,7 @@ beschliesst:
 
 ###### Art. 78 Inkrafttreten
 
-<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt das Datum des Inkrafttretens.[^4]
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er bestimmt das Datum des Inkrafttretens.[^6]
 
 **Genehmigung**
 
@@ -628,26 +651,56 @@ BL/AGS 1996 f 185 / d 187
 | 15.12.2015 | Art. 37 | geändert | 01.01.2016 | 2015_147 |
 | 15.12.2015 | Art. 46 | geändert | 01.01.2016 | 2015_147 |
 | 02.04.2019 | Art. 9 Abs. 1, l) | geändert | 01.04.2019 | 2019_023 |
+| 16.10.2020 | Art. 3 Abs. 1 | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 3 Abs. 1, b) | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 3 Abs. 1, c) | aufgehoben | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 4 Abs. 1 | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 4 Abs. 1, a1) | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 Abs. 1, a) | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 Abs. 1, a1) | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 Abs. 1, e) | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 9 Abs. 1, f1) | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 16a | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 Abs. 2 | geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 Abs. 3 | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 24 Abs. 4 | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 30 Abs. 2a | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 60 Abs. 3 | eingefügt | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 67 | Titel geändert | 01.01.2021 | 2020_141 |
+| 16.10.2020 | Art. 67a | eingefügt | 01.01.2021 | 2020_141 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
+| Art. 3 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 3 Abs. 1, b) | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 3 Abs. 1, c) | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 4 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 4 Abs. 1, a1) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 9 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 9 | geändert | 26.06.2006 | 01.01.2007 | 2006_058 |
 | Art. 9 | geändert | 27.03.2007 | 01.03.2007 | 2007_044 |
 | Art. 9 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
+| Art. 9 Abs. 1, a) | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 Abs. 1, a1) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 Abs. 1, e) | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 9 Abs. 1, f1) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 9 Abs. 1, l) | geändert | 02.04.2019 | 01.04.2019 | 2019_023 |
 | Art. 11 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 12 | geändert | 18.11.2004 | 01.01.2005 | 2004_140 |
 | Art. 12 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 14 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
 | Art. 15 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
+| Art. 16a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 24 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
+| Art. 24 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 24 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 24 Abs. 4 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 26 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 27 | geändert | 05.11.2003 | 01.01.2003 | 2003_156 |
 | Art. 28 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
@@ -656,6 +709,7 @@ BL/AGS 1996 f 185 / d 187
 | Art. 29 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 29 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 30 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 30 Abs. 2a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 32 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 32 | geändert | 09.10.2008 | 01.01.2009 | 2008_120 |
 | Art. 33 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
@@ -677,11 +731,16 @@ BL/AGS 1996 f 185 / d 187
 | Art. 50 | aufgehoben | 31.05.2010 | 01.01.2011 | 2010_066 |
 | Art. 58 | geändert | 06.10.2006 | 01.01.2007 | 2006_120 |
 | Art. 59 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+| Art. 60 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 63 | geändert | 14.09.2007 | 01.01.2008 | 2007_090 |
 | Art. 64 | geändert | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 67 | geändert | 08.10.2013 | 01.01.2014 | 2013_084 |
+| Art. 67 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_141 |
+| Art. 67a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 
 [^1]: Heute: Amt für Landwirtschaft.
 [^2]: Heute: Finanzdirektion.
 [^3]: Heute: kantonaler Finanzdienst.
-[^4]: Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
+[^4]: Heute: Kantonale Steuerverwaltung.
+[^5]: Heute: Raumplanungs-, Umwelt- und Baudirektion.
+[^6]: Datum des Inkrafttretens: 1. Januar 1997 (StRB 10.09.1996).
