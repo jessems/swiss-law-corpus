@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "658.41.1"
 title: "ARRÊTÉ d'exécution sur l'imputation ou le remboursement de la \"retenue supplémentaire d'impôt sur les intérêts et les dividendes américains\""
 lang: "fr"
-version: "2003-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c8502a67-64b0-4b93-bd52-36981545a0c7/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/658.41.1?id=fc3edcab-06be-4fdc-9370-c46029daccf7"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20892"
 format: "portal-html"
 ---
@@ -33,7 +33,7 @@ arrête
 
 ###### Art. 2[^2]
 
-<sup>1</sup> Les demandes d'imputation forfaitaire d'impôt étranger peuvent être déposées au plus tôt après l'expiration de l'année civile au cours de laquelle les revenus sont échus. Elles doivent être présentées sur une formule spéciale : demande d'imputation de la retenue supplémentaire d'impôt, feuille complémentaire à l'état des titres/demande d'imputation.
+<sup>1</sup> Les demandes d'imputation de la retenue supplémentaire peuvent être déposées au plus tôt après l'expiration de l'année civile au cours de laquelle les revenus sont échus. Elles doivent être présentées sur une formule spéciale : demande d'imputation de la retenue supplémentaire d'impôt, feuille complémentaire à l'état des titres/demande d'imputation.
 
 <sup>2</sup> Les demandes doivent être jointes à la déclaration d'impôt.
 
