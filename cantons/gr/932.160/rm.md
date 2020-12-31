@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "rm"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182530/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238007/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 
 Ordinaziun per promover il svilup economic en il chantun
 Grischun (OSE, ordinaziun per il svilup economic)
-dals 22-12-2015 (versiun dals 01-02-2020)
+dals 22-12-2015 (versiun dals 01-01-2021)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 32 al. 1 da la
-lescha per promover il svilup economic en il chantun Grischun 2)
+lescha per promover il svilup economic en il chantun Grischun2)
 relaschada da la regenza ils 22 da december 2015
 
 1. Disposiziuns generalas
@@ -105,6 +105,10 @@ Las mesiras pertutgant las infrastructuras turisticas ston esser accordadas cun 
 direcziun strategica da la destinaziun turistica (strategia da destinaziun).
 3
 Las mesiras ston vegnir priorisadas.
+4
+Las conferenzas da las presidentas e dals presidents respectivamain las presidentas
+ed ils presidents da las vischnancas participadas èn cumpetents per approvar las
+strategias regiunalas per sviluppar l'economia locala. *
 Art. 8
 Cumenzament anticipà da las lavurs u da la construcziun
 1
@@ -169,7 +173,7 @@ interpresas sustegnan finanzialmain la constituziun da questas instituziuns.
 3
 
 932.160
-3. Svilup da l'economia locala
+3. Svilup regiunal e svilup da l'economia locala *
 Art. 13
 Svilup regiunal
 1
@@ -208,7 +212,18 @@ Contribuziuns ad instituziuns responsablas regiunalas pon vegnir concedidas, sch
 quellas promovan cun lur activitads e cun lur projects il svilup economic sin lur
 territori.
 2
-La promoziun vegn fatga tras ina incarica da prestaziun cun il departament.
+Contribuziuns als custs dal persunal da las instituziuns regiunalas responsablas per
+il svilup regiunal pon vegnir concedidas, sche l'instituziun responsabla cumpiglia
+almain dus terzs da las abitantas e dals abitants d'ina regiun. *
+3
+A maun d'ina clav da repartiziun fixescha la Regenza mintga quatter onns l'autezza
+da las contribuziuns per las instituziuns responsablas respectivas. *
+4
+L'instituziun regiunala responsabla inoltrescha mintga onn ina planisaziun da las
+mesiras sco er in rapport d'activitad sin basa da la strategia regiunala per sviluppar
+l'economia locala. *
+5
+La promoziun vegn fatga tras ina incarica da prestaziun cun il departament. *
 Art. 15
 Infrastructuras impurtantas per il sistem
 1
@@ -217,9 +232,13 @@ sche:
 a)
 i sa tracta d'in project spezialmain innovativ u d'in project cun in niz spezial
 per l'economia publica;
+4
+
+932.160
 b)
-infrastructuras existentas èn resguardadas;
 c)
+
+infrastructuras existentas èn resguardadas;
 las atgnas prestaziuns pretendiblas èn vegnidas furnidas ed eventualas
 prestaziuns da terzas persunas èn exauridas;
 d)
@@ -232,18 +251,13 @@ ellas èn per regla accessiblas a la publicitad.
 Il project correspunda ad in basegn da l'economia generala, sch'el ultra da quai:
 a)
 rinforza il svilup economic grazia a sia attracziun e grazia a ses effect;
-4
-
-932.160
 b)
-c)
-d)
-
 ha il potenzial per stgaffir plazzas da lavur da l'economia privata sco er per
 augmentar la valurisaziun per lung d'ina chadaina da creaziun da valur;
+c)
 è d'in niz economic per differentas interpresas precedentas e posteriuras; ed
+d)
 è d'in niz economic spezial per l'economia regiunala.
-
 Art. 16
 Stabiliments da sport
 1
@@ -285,11 +299,17 @@ Contribuziuns u emprests per construir, per renovar e per sviluppar vinavant
 implants da transport u implants da far naiv pon vegnir concedids, sche:
 a)
 els optimeschan la purschida generala ed augmentan la qualitad;
+
+5
+
+932.160
 b)
+c)
+
 las atgnas prestaziuns pretendiblas èn vegnidas furnidas ed eventualas
 prestaziuns da terzas persunas èn exauridas; e
-c)
 la supportabladad economica dal project è inditgada.
+
 Art. 19
 3. autras infrastructuras turisticas
 1
@@ -299,18 +319,13 @@ a)
 il project è nizzaivel per l'economia publica u innovativ;
 b)
 il project resguarda las infrastructuras existentas;
-5
-
-932.160
 c)
-d)
-e)
-
 las atgnas prestaziuns pretendiblas èn vegnidas furnidas ed eventualas
 prestaziuns da terzas persunas èn exauridas;
+d)
 in concept da gestiun è avant maun; e
+e)
 la supportabladad economica dal project è inditgada.
-
 Art. 20
 Occurrenzas
 1
@@ -349,6 +364,10 @@ sviluppar strategias e concepts da realisaziun per branschas, per regiuns e per
 interpresas.
 2
 La promoziun vegn fatga tras ina incarica da prestaziun cun il departament.
+
+6
+
+932.160
 Art. 23
 Promoziun da l'economia locala
 1
@@ -359,10 +378,6 @@ Marca regiunala
 1
 La gestiun da la marca vegn surdada ad ina terza persuna tras ina incarica da
 prestaziun dal departament.
-
-6
-
-932.160
 Art. 25
 Cooperaziuns
 1
@@ -393,46 +408,106 @@ Tabella da las modificaziuns - tenor conclus
 Conclus
 22-12-2015
 10-12-2019
+15-12-2020
+15-12-2020
+15-12-2020
+15-12-2020
+15-12-2020
+15-12-2020
 
 8
 
 Entrada en vigur
 01-01-2016
 01-02-2020
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
 Art. 13 al. 4
+Art. 7 al. 4
+Titel 3.
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14 al. 4
+Art. 14 al. 5
 
 Modificaziun
 emprima versiun
+integraziun
+integraziun
+midada
+midada
+integraziun
+integraziun
 integraziun
 
 Publicaziun en la CUL
 2015-057
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
 
 932.160
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
+Art. 7 al. 4
+Titel 3.
 Art. 13 al. 4
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14 al. 4
+Art. 14 al. 5
 
 Conclus
 22-12-2015
+15-12-2020
+15-12-2020
 10-12-2019
+15-12-2020
+15-12-2020
+15-12-2020
+15-12-2020
 
 Entrada en vigur
 01-01-2016
+01-01-2021
+01-01-2021
 01-02-2020
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Modificaziun
 emprima versiun
 integraziun
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-057
+2020-065
+2020-065
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
 
 9

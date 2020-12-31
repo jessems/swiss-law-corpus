@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.160"
 title: "Verordnung über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "it"
-version: "2020-02-01"
-source: "https://www.lexfind.ch/tolv/182530/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/238007/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7757"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla promozione dello sviluppo economico nei
 Grigioni (OSE, Ordinanza sullo sviluppo economico)
-del 22 dicembre 2015 (stato 1 febbraio 2020)
+del 22 dicembre 2015 (stato 1 gennaio 2021)
 
 visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 32 cpv. 1 della legge sulla
 promozione dello sviluppo economico nei Grigioni2)
@@ -103,6 +103,9 @@ Le misure concernenti le infrastrutture turistiche devono essere accordate agli
 orientamenti strategici della destinazione turistica (strategia di destinazione).
 3
 Le misure vanno classificate secondo gradi di priorità.
+4
+Le Conferenze dei sindaci o i sindaci dei comuni coinvolti sono competenti per
+l'approvazione delle strategie regionali di sviluppo della piazza economica. *
 Art. 8
 Inizio anticipato dei lavori o dell'edificazione
 1
@@ -159,7 +162,7 @@ e se
 b)
 imprese sostengono finanziariamente la loro costituzione.
 
-3. Sviluppo della piazza economica
+3. Sviluppo regionale e della piazza economica *
 Art. 13
 Sviluppo regionale
 1
@@ -193,14 +196,25 @@ la procedura è stata coordinata tra i comuni interessati.
 3
 I centri regionali sono definiti nella pianificazione direttrice.
 4
-Per l'attuazione di progetti propri, il Cantone può costituire un ente responsabile in sieme a terzi o partecipare a un tale ente e delegare il compito a quest'ultimo. *
+Per l'attuazione di progetti propri, il Cantone può costituire un ente responsabile insieme a terzi o partecipare a un tale ente e delegare il compito a quest'ultimo. *
 Art. 14
 Enti responsabili regionali
 1
 Possono essere concessi contributi a enti responsabili regionali se questi ultimi promuovono lo sviluppo economico sul proprio territorio tramite le loro attività e i loro
 progetti.
 2
-La promozione avviene tramite un mandato di prestazioni del Dipartimento.
+Possono essere concessi contributi alle spese per il personale di enti responsabili
+regionali per lo sviluppo regionale se gli enti coprono almeno due terzi degli abitanti
+di una regione. *
+3
+Ogni quattro anni il Governo stabilisce l'importo dei contributi per i rispettivi enti
+responsabili sulla base di una chiave di ripartizione. *
+4
+Ogni anno l'ente responsabile regionale inoltra una pianificazione delle misure
+nonché un rapporto di attività sulla base della strategia regionale di sviluppo della
+piazza economica. *
+5
+La promozione avviene tramite un mandato di prestazioni del Dipartimento. *
 Art. 15
 Infrastrutture di rilevanza sistemica
 1
@@ -223,16 +237,18 @@ le infrastrutture sono di norma accessibili al pubblico.
 Il progetto risponde a un'esigenza di tutta l'economia se inoltre:
 a)
 grazie al suo effetto e alla sua efficacia rafforza lo sviluppo economico;
-b)
-presenta un potenziale per la creazione di posti di lavoro nell'economia privata, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
-c)
-porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
-d)
-porta un particolare beneficio economico per l'economia regionale.
 
 4
 
 932.160
+b)
+c)
+d)
+
+presenta un potenziale per la creazione di posti di lavoro nell'economia privata, nonché per l'incremento del valore aggiunto lungo una catena di valore aggiunto;
+porta un beneficio economico per diverse imprese a monte e a valle della catena; e se
+porta un particolare beneficio economico per l'economia regionale.
+
 Art. 16
 Impianti sportivi
 1
@@ -275,6 +291,10 @@ vengono fornite le prestazioni proprie esigibili e vengono esaurite le possibili
 prestazioni di terzi; e se
 c)
 viene illustrata la sostenibilità economico-aziendale.
+
+5
+
+932.160
 Art. 19
 3. Altre infrastrutture turistiche
 1
@@ -290,10 +310,6 @@ d)
 esiste un piano aziendale; e se
 e)
 viene illustrata la sostenibilità economico-aziendale del progetto.
-
-5
-
-932.160
 Art. 20
 Manifestazioni
 1
@@ -307,7 +323,8 @@ presentano un potenziale di sviluppo;
 d)
 sono conformi alla strategia di destinazione;
 e)
-coinvolgono il marchio graubünden nella strategia di comunicazione dell'organizzatore; e se
+coinvolgono il marchio graubünden nella strategia di comunicazione
+dell'organizzatore; e se
 f)
 sono esaurite le prestazioni proprie dell'organizzatore e i contributi di terzi.
 Art. 21
@@ -330,6 +347,10 @@ Promozione regionale
 1
 Possono essere concessi contributi a progetti per la pubblicizzazione della piazza
 economica e abitativa dei Grigioni.
+
+6
+
+932.160
 Art. 24
 Marchio regionale
 1
@@ -340,10 +361,6 @@ Cooperazioni
 1
 Possono essere concessi contributi a progetti di cooperazione interaziendale dal carattere innovativo e che contribuiscono ad aumentare la competitività delle imprese
 coinvolte.
-
-6
-
-932.160
 Art. 26
 Studi e strategie
 1
@@ -368,46 +385,106 @@ Tabella modifiche - Secondo decisione
 Decisione
 22.12.2015
 10.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 8
 
 Entrata in vigore
 01.01.2016
 01.02.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
 Art. 13 cpv. 4
+Art. 7 cpv. 4
+Titolo 3.
+Art. 14 cpv. 2
+Art. 14 cpv. 3
+Art. 14 cpv. 4
+Art. 14 cpv. 5
 
 Cambiamento
 prima versione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
 introduzione
 
 Rimando AGS
 2015-057
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
+2020-065
 
 932.160
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
+Art. 7 cpv. 4
+Titolo 3.
 Art. 13 cpv. 4
+Art. 14 cpv. 2
+Art. 14 cpv. 3
+Art. 14 cpv. 4
+Art. 14 cpv. 5
 
 Decisione
 22.12.2015
+15.12.2020
+15.12.2020
 10.12.2019
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Entrata in vigore
 01.01.2016
+01.01.2021
+01.01.2021
 01.02.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
 introduzione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
 
 Rimando AGS
 2015-057
+2020-065
+2020-065
 2019-032
+2020-065
+2020-065
+2020-065
+2020-065
 
 9
