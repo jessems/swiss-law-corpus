@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "442.100"
 title: "Gesetz über die Errichtung einer Innerrhoder Kunststiftung"
 lang: "de"
-version: "2006-04-30"
-source: "https://ai.clex.ch/api/de/texts_of_law/442.100/versions/1233/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/442.100/versions/2107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/882"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Errichtung einer Innerrhoder Kunststiftung \*
 
-vom 25.04.1999 (Stand 30.04.2006)
+vom 25.04.1999 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 <sup>1</sup> Die Stiftung Pro Innerrhoden wendet der Innerrhoder Kunststiftung Fr. 50'000.-- aus ihrem Vermögen zu.
 
-<sup>2</sup> Alljährlich werden ihr 1/10 des kantonalen Anteils am Ertrag der Interkantonalen Landeslotterie zugewiesen.
+<sup>2</sup> Alljährlich werden ihr 8% des kantonalen Anteils am Ertrag aus Grossspielen zugewiesen. \*
 
 <sup>3</sup> Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter.
 
@@ -86,6 +86,7 @@ cGS -
 | 30.04.2006 | 30.04.2006 | Art. 5 Abs. 2 | geändert | - |
 | 30.04.2006 | 30.04.2006 | Art. 5 Abs. 3 | geändert | - |
 | 30.04.2006 | 30.04.2006 | Art. 7 | geändert | - |
+| 23.08.2020 | 01.01.2021 | Art. 3 Abs. 2 | geändert | 2020-51 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -94,6 +95,7 @@ cGS -
 | Erlass | 25.04.1999 | 25.04.1999 | Erstfassung | - |
 | Erlasstitel | 30.04.2006 | 30.04.2006 | geändert | - |
 | Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-51 |
 | Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 5 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
 | Art. 7 | 30.04.2006 | 30.04.2006 | geändert | - |
