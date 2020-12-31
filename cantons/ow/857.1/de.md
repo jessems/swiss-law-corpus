@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "857.1"
 title: "Gesetz über die Familienzulagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/857.1/versions/1129/show_as_json"
+version: "2021-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/857.1/versions/1689/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13313"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz<br>über die Familienzulagen
 
-vom 29.05.2008 (Stand 01.01.2013)
+(kFamZG)
+
+vom 29.05.2008 (Stand 01.01.2021)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -60,7 +62,7 @@ beschliesst:
 
 ###### Art. 5 Höhe der Zulagen
 
-<sup>1</sup> Die Kinder- und Ausbildungszulagen entsprechen den Ansätzen gemäss Art. 5 FamZG.
+<sup>1</sup> Die Kinderzulage beträgt Fr. 220.– und die Ausbildungszulage Fr. 270.– je Kind pro Monat. \*
 
 # 4. Zuständigkeiten und Organisation der Familienausgleichskassen
 
@@ -208,6 +210,8 @@ geändert durch
 
 Die Änderung des Gesetzes durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
+- Nachtrag vom 26. Juni 2020 (OGS 2020, 26), Vorlage und Botschaft des Regierungsrates vom 21. April 2020, Kantonsratssitzungen vom 28. Mai und 26. Juni 2020 (22.10.01), in Kraft seit 1. Januar 2021 (OGS 2020, 34)
+
 OGS 2008, 43
 
 # Änderungstabelle - Nach Beschluss
@@ -224,6 +228,7 @@ OGS 2008, 43
 | 29.06.2012 | 01.01.2013 | Art. 16 Abs. 2 | geändert | OGS 2012, 45 |
 | 29.06.2012 | 01.01.2013 | Art. 17 Abs. 1 | geändert | OGS 2012, 45 |
 | 29.06.2012 | 01.01.2013 | Art. 20 | totalrevidiert | OGS 2012, 45 |
+| 26.06.2020 | 01.01.2021 | Art. 5 Abs. 1 | geändert | OGS 2020, 26 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -231,6 +236,7 @@ OGS 2008, 43
 |---|---|---|---|---|
 | Erlass | 29.05.2008 | 01.01.2009 | Erstfassung | OGS 2008, 43 |
 | Art. 3 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
+| Art. 5 Abs. 1 | 26.06.2020 | 01.01.2021 | geändert | OGS 2020, 26 |
 | Art. 6 Abs. 3 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
 | Art. 11 | 29.06.2012 | 01.01.2013 | totalrevidiert | OGS 2012, 45 |
 | Art. 14 Abs. 1 | 29.06.2012 | 01.01.2013 | geändert | OGS 2012, 45 |
