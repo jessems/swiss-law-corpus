@@ -5,521 +5,235 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2018-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20181009/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-748-20181009-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2004-748-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
 511.12
-Ordinanza
-concernente l’apprezzamento medico dell’idoneità al
-servizio militare e dell’idoneità a prestare servizio militare
-(OAMM)1
-del 24 novembre 2004 (Stato 9 ottobre 2018)
+
+Ordinanza<br>concernente l’apprezzamento medico dell’idoneità al <br>servizio militare e dell’idoneità a prestare servizio militare
+
+(OAMM)**[^1]**
+
+del 24 novembre 2004 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-visti gli articoli 20 capoverso 3 e 150 capoverso 1 della legge militare del
-3 febbraio 19952 (LM);3
-visto l’articolo 75 capoverso 1 della legge federale del 4 ottobre 20024
-sulla protezione della popolazione e sulla protezione civile,
+
+visti gli articoli 20 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^2] (LM);<br>visto l’articolo 34 della legge federale del 20 dicembre 2019[^3] sulla protezione della popolazione e sulla protezione civile,[^4]
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente ordinanza disciplina la procedura per l’apprezzamento medico
-dell’idoneità al servizio militare5 e dell’idoneità a prestare servizio militare6.
-Art. 27
+La presente ordinanza disciplina la procedura per l’apprezzamento medico dell’idoneità al servizio militare[^5] e dell’idoneità a prestare servizio militare[^6].
 
-Idoneità al servizio militare e idoneità a prestare servizio militare
+###### Art. 2[^7] Idoneità al servizio militare e idoneità a prestare servizio militare
 
-1 È idoneo al servizio militare dal punto di vista medico chiunque può soddisfare
+<sup>1</sup> È idoneo al servizio militare dal punto di vista medico chiunque può soddisfare fisicamente, intellettualmente e psichicamente le esigenze del servizio militare senza mettere in pericolo la propria salute o quella di terzi adempiendo tali esigenze.
 
-fisicamente, intellettualmente e psichicamente le esigenze del servizio militare senza
-mettere in pericolo la propria salute o quella di terzi adempiendo tali esigenze.
-2 È idoneo a prestare servizio militare chiunque è idoneo al servizio militare e dal
+<sup>2</sup> È idoneo a prestare servizio militare chiunque è idoneo al servizio militare e dal punto di vista medico è in grado di prestare un servizio militare imminente.
 
-punto di vista medico è in grado di prestare un servizio militare imminente.
+# Sezione 2: Autorità e competenze
 
-RU 2004 4955
-1
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-2
-RS 510.10
-3
-Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5971).
-4
-RS 520.1
-5
-Nuova espr. giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493). Di detta mod. é tenuto conto in tutto il presente testo.
-6
-Nuova espr. giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493). Di detta mod. é tenuto conto in tutto il presente testo.
-7
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
+###### Art. 3[^8]
 
-1
+###### Art. 4 Apprezzamento medico dell’idoneità al servizio militare
 
-511.12
+<sup>1</sup> Per l’apprezzamento medico dell’idoneità al servizio militare, il medico in capo dell’esercito costituisce delle Commissioni per la visita sanitaria (CVS).
 
-Obbligo militare
+<sup>2</sup> Esse comprendono un presidente e almeno un membro che, in quanto medici titolari di un diploma federale, sono militari o persone assunte dall’esercito.
 
-Sezione 2: Autorità e competenze
-Art. 38
-Art. 4
+<sup>3</sup> Alle CVS è assegnato un segretariato per l’esecuzione dei lavori amministrativi.
 
-Apprezzamento medico dell’idoneità al servizio militare
+###### Art. 5 Apprezzamento medico dell’idoneità a prestare servizio militare
 
-1 Per l’apprezzamento medico dell’idoneità al servizio militare, il medico in capo
+<sup>1</sup>
 
-dell’esercito costituisce delle Commissioni per la visita sanitaria (CVS).
-2 Esse comprendono un presidente e almeno un membro che, in quanto medici titolari
+Per l’apprezzamento medico dell’idoneità a prestare servizio militare sono competenti:
 
-di un diploma federale, sono militari o persone assunte dall’esercito.
-3 Alle CVS è assegnato un segretariato per l’esecuzione dei lavori amministrativi.
+- a. durante il servizio: i medici incaricati dell’assistenza medica della truppa;
+- b. fuori del servizio: i medici della Sanità militare della Base logistica dell’esercito (BLEs) assunti a tale fine;
+- c. per i militari delle Forze aeree che esercitano funzioni particolari: l’IMA.
 
-Art. 5
+<sup>2</sup> I medici incaricati dell’assistenza medica della truppa sono vincolati alle decisioni delle CVS.
 
-Apprezzamento medico dell’idoneità a prestare servizio militare
+# Sezione 3: Procedura della Commissione per la visita sanitaria
 
-1 Per l’apprezzamento medico dell’idoneità a prestare servizio militare sono compe-
+###### Art. 6[^9] Data
 
-tenti:
-a.
+Le persone soggette all’obbligo di leva sono sottoposte all’apprezzamento medico della propria idoneità al servizio militare in occasione del reclutamento.
 
-durante il servizio: i medici incaricati dell’assistenza medica della truppa;
+###### Art. 6a[^10] Apprezzamento dopo il reclutamento
 
-b.
+<sup>1</sup> Chiunque dopo il reclutamento deve sottoporsi all’apprezzamento medico è chiamato a una giornata di visita e di apprezzamento medici (VAM).
 
-fuori del servizio: i medici della Sanità militare della Base logistica
-dell’esercito (BLEs) assunti a tale fine;
+<sup>2</sup> Il Servizio medico militare (S med mil) della Sanità militare della Base logistica dell’esercito designa la CVS competente.
 
-c.
+<sup>3</sup>
 
-per i militari delle Forze aeree che esercitano funzioni particolari: l’IMA.
+Con la chiamata la persona che deve essere esaminata è dispensata fino all’apprezzamento medico:
 
-2 I medici incaricati dell’assistenza medica della truppa sono vincolati alle decisioni
+- a. dall’entrata in servizio per un servizio d’istruzione;
+- b. dall’entrata in servizio per un servizio d’appoggio o un servizio attivo;
+- c. dal compimento del tiro obbligatorio fuori del servizio.
 
-delle CVS.
+<sup>4</sup> Se i certificati medici e gli altri rapporti sono sufficienti per l’apprezzamento, la CVS competente può, con il consenso della persona interessata, decidere secondo la procedura in assenza.
 
-Sezione 3: Procedura della Commissione per la visita sanitaria
-Art. 69
+###### Art. 7[^11] Domanda
 
-Data
+Le persone e gli uffici di cui all’articolo 20 capoverso 1 LM possono presentare presso il S med mil una domanda di apprezzamento medico da parte di una CVS. La domanda deve essere motivata, corredata dei necessari mezzi di prova e presentata per scritto.
 
-Le persone soggette all’obbligo di leva sono sottoposte all’apprezzamento medico
-della propria idoneità al servizio militare in occasione del reclutamento.
-Art. 6a10
+###### Art. 8 Accertamenti supplementari
 
-Apprezzamento dopo il reclutamento
+Se non sono in grado di prendere una decisione definitiva fondandosi sull’esito delle proprie visite, sugli atti o sulle informazioni ottenute, le CVS ordinano gli accertamenti supplementari necessari.
 
-1 Chiunque dopo il reclutamento deve sottoporsi all’apprezzamento medico è chia-
+###### Art. 9 Decisione
 
-mato a una giornata di visita e di apprezzamento medici (VAM).
-2 Il Servizio medico militare (S med mil) della Sanità militare della Base logistica
+<sup>1</sup> Le decisioni delle CVS sull’idoneità al servizio militare si fondano sulle direttive figuranti nell’allegato 1; in caso di parità di voti decide il presidente.[^12]
 
-dell’esercito designa la CVS competente.
-3 Con la chiamata la persona che deve essere esaminata è dispensata fino all’apprez-
+<sup>2</sup> Il membro della CVS che non è d’accordo con la decisione può chiedere l’iscrizione delle sue obiezioni negli atti.
 
-zamento medico:
-a.
-8
-9
-10
+<sup>3</sup> La decisione è spiegata a voce e notificata per scritto alla persona esaminata ed eventualmente è comunicata alla persona o all’ufficio che ha presentato la domanda.[^13]
 
-2
+# Sezione 4: Protezione della personalità[^14]
 
-dall’entrata in servizio per un servizio d’istruzione;
-Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6493).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-Introdotto n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+###### Art. 10 Tutela della sfera privata
 
-Apprezzamento medico dell’idoneità al servizio militare
-e dell’idoneità a prestare servizio militare. O
+<sup>1</sup> Nell’ambito dell’apprezzamento medico dell’idoneità al servizio militare e dell’idoneità a prestare servizio militare va tutelata la sfera privata delle persone che devono essere esaminate.
 
-511.12
+<sup>2</sup> La presenza di terzi è ammessa soltanto con il consenso della persona che deve essere esaminata.
 
-b.
+###### Art. 11 Segreto di servizio, segreto di funzione e segreto professionale
 
-dall’entrata in servizio per un servizio d’appoggio o un servizio attivo;
+Tutte le constatazioni fatte in occasione dell’apprezzamento medico dell’idoneità al servizio militare e dell’idoneità a prestare servizio militare sottostanno al segreto di servizio, al segreto di funzione e al segreto professionale.
 
-c.
+###### Art. 12[^15] Elaborazione di dati
 
-dal compimento del tiro obbligatorio fuori del servizio.
+La Sanità militare della BLEs elabora i dati personali secondo gli articoli 6 e 7 dell’ordinanza del 16 dicembre 2009[^16] sui sistemi d’informazione militari.
 
-4 Se i certificati medici e gli altri rapporti sono sufficienti per l’apprezzamento, la
+###### Art. 13[^17]
 
-CVS competente può, con il consenso della persona interessata, decidere secondo la
-procedura in assenza.
-Art. 711
+# Sezione 5: Rimedi giuridici
 
-Domanda
+###### Art. 14[^18] Ricorso
 
-Le persone e gli uffici di cui all’articolo 20 capoverso 1 LM possono presentare presso
-il S med mil una domanda di apprezzamento medico da parte di una CVS. La domanda deve essere motivata, corredata dei necessari mezzi di prova e presentata per
-scritto.
-Art. 8
+<sup>1</sup> Contro la decisione di una CVS di prima istanza può essere presentato ricorso, entro 30 giorni dalla notifica, presso il S med mil.
 
-Accertamenti supplementari
+<sup>2</sup> Sempre che l’articolo 39 LM e gli articoli 14 e 15 della presente ordinanza non dispongano altrimenti, alla procedura di ricorso si applicano le disposizioni della legge federale del 20 dicembre 1968[^19] sulla procedura amministrativa.
 
-Se non sono in grado di prendere una decisione definitiva fondandosi sull’esito delle
-proprie visite, sugli atti o sulle informazioni ottenute, le CVS ordinano gli accertamenti supplementari necessari.
-Art. 9
-
-Decisione
-
-1 Le decisioni delle CVS sull’idoneità al servizio militare si fondano sulle direttive
-
-figuranti nell’allegato 1; in caso di parità di voti decide il presidente.12
-2 Il membro della CVS che non è d’accordo con la decisione può chiedere l’iscrizione
-
-delle sue obiezioni negli atti.
-3 La decisione è spiegata a voce e notificata per scritto alla persona esaminata ed
-
-eventualmente è comunicata alla persona o all’ufficio che ha presentato la domanda.13
-
-Sezione 4: Protezione della personalità14
-Art. 10
-
-Tutela della sfera privata
-
-1 Nell’ambito
-
-dell’apprezzamento medico dell’idoneità al servizio militare e
-dell’idoneità a prestare servizio militare va tutelata la sfera privata delle persone che
-devono essere esaminate.
-
-11
-12
-13
-14
-
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 7397). Correzione del 16 gen. 2018 (RU 2018 85).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-Nuovo testo giusta il n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione
-militari, in vigore dal 1° gen. 2010 (RU 2009 6667).
-
-3
-
-511.12
-
-Obbligo militare
-
-2 La presenza di terzi è ammessa soltanto con il consenso della persona che deve
-
-essere esaminata.
-Art. 11
-
-Segreto di servizio, segreto di funzione e segreto professionale
-
-Tutte le constatazioni fatte in occasione dell’apprezzamento medico dell’idoneità al
-servizio militare e dell’idoneità a prestare servizio militare sottostanno al segreto di
-servizio, al segreto di funzione e al segreto professionale.
-Art. 1215
-
-Elaborazione di dati
-
-La Sanità militare della BLEs elabora i dati personali secondo gli articoli 6 e 7
-dell’ordinanza del 16 dicembre 200916 sui sistemi d’informazione militari.
-Art. 1317
-
-Sezione 5: Rimedi giuridici
-Art. 1418
-
-Ricorso
-
-1 Contro la decisione di una CVS di prima istanza può essere presentato ricorso, entro
-
-30 giorni dalla notifica, presso il S med mil.
-2 Sempre che l’articolo 39 LM e gli articoli 14 e 15 della presente ordinanza non
-
-dispongano altrimenti, alla procedura di ricorso si applicano le disposizioni della
-legge federale del 20 dicembre 196819 sulla procedura amministrativa.
-Art. 15
-
-Spese
+###### Art. 15 Spese
 
 La procedura di ricorso è gratuita.
 
-Sezione 6: Disposizioni finali
-Art. 16
+# Sezione 6: Disposizioni finali
 
-Esecuzione
+###### Art. 16 Esecuzione
 
-1 Il Dipartimento federale della difesa, della protezione della popolazione e dello sport
+<sup>1</sup> Il Dipartimento federale della difesa, della protezione della popolazione e dello sport è incaricato dell’esecuzione delle presente ordinanza.
 
-è incaricato dell’esecuzione delle presente ordinanza.
+<sup>2</sup> Nel quadro delle sue competenze, il medico in capo dell’esercito è autorizzato a emanare istruzioni.
 
-15
-16
-17
-18
-19
+###### Art. 17 Abrogazione e modifica del diritto vigente
 
-4
+<sup>1</sup> L’ordinanza del 9 settembre 1998[^20] concernente l’apprezzamento medico dell’idoneità al servizio e dell’idoneità a prestare servizio è abrogata.
 
-Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5971).
-RS 510.911
-Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
-con effetto dal 1° gen. 2010 (RU 2009 6667).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6493).
-RS 172.021
+<sup>2</sup> L’ordinanza del 10 aprile 2002[^21] sul reclutamento è modificata secondo la versione dell’allegato 3.
 
-Apprezzamento medico dell’idoneità al servizio militare
-e dell’idoneità a prestare servizio militare. O
-
-511.12
-
-2 Nel quadro delle sue competenze, il medico in capo dell’esercito è autorizzato a
-
-emanare istruzioni.
-Art. 17
-
-Abrogazione e modifica del diritto vigente
-
-1 L’ordinanza
-
-del 9 settembre 1998 20 concernente l’apprezzamento medico
-dell’idoneità al servizio e dell’idoneità a prestare servizio è abrogata.
-2 L’ordinanza del 10 aprile 200221 sul reclutamento è modificata secondo la versione
-dell’allegato 3.
-
-Art. 18
-
-Entrata in vigore
+###### Art. 18 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
-20
-21
+Allegato 1
 
-[RU 1998 2656, 2002 723 all. 2 n.3]
-RS 511.11
-
-5
-
-511.12
-
-Obbligo militare
-
-Allegato 122
 (art. 9 cpv. 1)
 
-Decisioni delle CVS in merito all’idoneità al servizio militare
-Le decisioni delle CVS in merito all’idoneità al servizio militare hanno il tenore e il
-significato seguenti:
+# Decisioni delle CVS in merito all’idoneità al servizio militare
 
-1.
+Le decisioni delle CVS in merito all’idoneità al servizio militare hanno il tenore e il significato seguenti:
 
-Persone soggette all’obbligo di leva e militari
+## 1. Persone soggette all’obbligo di leva e militari
 
-1.1
+- 1.1 *«**Abile al servizio militare**»:*
+- la persona esaminata può essere istruita e impiegata senza riserve in una funzione militare conformemente al profilo dei requisiti.
+- 1.2 *«**Abile al servizio militare, inabile al tiro**»**:*
+- la persona esaminata può essere istruita e impiegata in una funzione militare conformemente al profilo dei requisiti. Per motivi medici non riceve tuttavia un’arma personale oppure deve riconsegnarla. La menzione «udito» indica che la persona esaminata non deve essere impiegata in vicinanza di fonti di forte rumore, segnatamente in caso di rumore generato da tiri, esplosioni o macchine da costruzione.
+- 1.3 *«Abile al servizio militare, non può condurre veicoli a motore militari»:*
+- la persona esaminata è abile al servizio militare, ma per motivi medici non può condurre veicoli a motore militari.
+- 1.4 *«Abile al servizio militare, con restrizioni»:*
+- la persona esaminata è abile al servizio militare. Per motivi medici la sua idoneità alla marcia, a portare pesi o a sollevare pesi è lievemente o notevolmente limitata. La persona esaminata è istruita e impiegata soltanto in funzioni differenziate appositamente previste (conformemente ai profili dei requisiti).
+- 1.5 *«Abile al servizio militare unicamente per servizi di retrovia»:*
+- la persona esaminata può essere incorporata soltanto in determinate funzioni definite dai profili dei requisiti, esclusi gli impieghi di combattimento. Per motivi medici non riceve un’arma personale oppure deve riconsegnarla.
+- 1.6 «*Inabile al servizio militare*»*:*
+- la persona esaminata non soddisfa per motivi medici le esigenze del servizio militare.
 
-«Abile al servizio militare»:
-la persona esaminata può essere istruita e impiegata senza riserve in una
-funzione militare conformemente al profilo dei requisiti.
+## 2. Persone soggette all’obbligo di leva
 
-1.2
+- 2.1 *«**Rimandato fino al reclutamento complementare**»**:*
+- alla data dell’apprezzamento la persona esaminata non soddisfa per motivi medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento complementare.
+- 2.2 *«**Rimandato di un anno**»**:*
+- alla data dell’apprezzamento la persona esaminata non soddisfa per motivi medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento dell’anno successivo.
+- 2.3 *«**Rimandato di due anni**»**:*
+- alla data dell’apprezzamento la persona esaminata non soddisfa per motivi medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento del secondo anno successivo.
+- 2.4 Complessivamente i rimandi non devono superare i quattro anni.
 
-«Abile al servizio militare, inabile al tiro»:
-la persona esaminata può essere istruita e impiegata in una funzione militare
-conformemente al profilo dei requisiti. Per motivi medici non riceve tuttavia
-un’arma personale oppure deve riconsegnarla. La menzione «udito» indica
-che la persona esaminata non deve essere impiegata in vicinanza di fonti di
-forte rumore, segnatamente in caso di rumore generato da tiri, esplosioni o
-macchine da costruzione.
+## 3. Militari
 
-1.3
+- 3.1 *«Abile al servizio militare, inabile al servizio d’avanzamento»:*
+- la persona esaminata è abile al servizio militare, ma per motivi medici non deve essere chiamata a un servizio d’avanzamento.
+- 3.2 *«Abile al servizio militare unicamente per l’istruzione e il supporto»:*
+- la persona esaminata è abile al servizio militare, ma può essere incorporata soltanto in una formazione Istruzione e supporto. Per motivi medici la sua idoneità alla marcia, a portare pesi o a sollevare pesi è lievemente o notevolmente limitata. La persona esaminata è istruita e impiegata soltanto in determinate funzioni.
+- 3.3 *«**Dispensato fino al**...»:*
+- è ammessa una dispensa per la durata di due anni al massimo. Durante la dispensa, per motivi medici la persona esaminata è esentata dal servizio militare e dagli obblighi fuori del servizio, eccettuati l’obbligo di notificazione e l’obbligo di custodia e di manutenzione dell’equipaggiamento personale. Alla scadenza del termine, è di nuovo abile al servizio militare.
+- 3.4 *«Dispensato fino al ..., con nuovo apprezzamento»:*
+- come «Dispensato». Prima della scadenza del termine, la persona esaminata è di nuovo chiamata a sottoporsi a un apprezzamento da parte della CVS.
 
-«Abile al servizio militare, non può condurre veicoli a motore militari»:
-la persona esaminata è abile al servizio militare, ma per motivi medici non
-può condurre veicoli a motore militari.
+## 4. Decisione della CVS speciale
 
-1.4
+- *«Abile al servizio militare unicamente per funzioni particolari, con oneri, inabile al tiro»:*
+- per motivi medici la persona esaminata dovrebbe essere di principio dichiarata inabile al servizio militare e al servizio di protezione civile. Se è tenuta a pagare la tassa d’esenzione dall’obbligo militare e comunica esplicitamente per scritto la sua disponibilità a prestare servizio, può essere incorporata, da una CVS appositamente istituita, come soldato d’esercizio in una formazione Istruzione e supporto soldato d’esercizio (distaccamento d’esercizio [Dist eser]). Le esigenze del servizio devono essere adeguate all’attività civile e alle attitudini fisiche e intellettuali della persona interessata. Il medico che presiede la CVS può stabilire oneri vincolanti per lo svolgimento del servizio. Relativamente agli oneri, occorre sempre verificare i punti seguenti: attività sportive e necessità di pernottare al domicilio. La persona interessata non riceve un’arma personale oppure deve riconsegnarla.
 
-«Abile al servizio militare, con restrizioni»:
-la persona esaminata è abile al servizio militare. Per motivi medici la sua
-idoneità alla marcia, a portare pesi o a sollevare pesi è lievemente o notevolmente limitata. La persona esaminata è istruita e impiegata soltanto in
-funzioni differenziate appositamente previste (conformemente ai profili dei
-requisiti).
+## 5. Decisioni combinate
 
-1.5
+- 5.1 *Persone soggette all’obbligo di leva e militari*
+- Le decisioni *«abile al servizio militare, inabile al tiro», «abile al servizio militare, non può condurre veicoli a motore militari», «abile al servizio militare, con restrizioni», «abile al servizio militare unicamente per servizi di retrovia»* possono essere combinate.
+- 5.2 *Possibilità supplementari per i militari*
+- La decisione *«abile al servizio militare, inabile al servizio d’avanzamento»* può essere combinata con le decisioni *«abile al servizio militare, inabile al tiro», «abile al servizio militare, non può condurre veicoli a motore mili**tari», «abile al servizio militare, con restrizioni», «abile al servizio militare unicamente per servizi di retrovia».*
+- La decisione *«abile al servizio militare unicamente per l’istruzione e il supporto»* può essere combinata con le decisioni *«abile al servizio militare, inabile al tiro», «abile al servizio militare, non può condurre veicoli a motore militari».*
+- 5.3 *Decisione della CVS speciale*
+- La decisione *«abile al servizio militare unicamente per funzioni particolari, con oneri, inabile al tiro»* può essere combinata con la decisione *«abile al servizio militare, non può condurre veicoli a motore militari».*
 
-«Abile al servizio militare unicamente per servizi di retrovia»:
-la persona esaminata può essere incorporata soltanto in determinate funzioni
-definite dai profili dei requisiti, esclusi gli impieghi di combattimento. Per
-motivi medici non riceve un’arma personale oppure deve riconsegnarla.
-
-1.6
-
-«Inabile al servizio militare»:
-la persona esaminata non soddisfa per motivi medici le esigenze del servizio
-militare.
-
-22
-
-6
-
-Nuovo testo giusta il n. II dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 7397). La correzione del 9 ott. 2018 concerne soltanto il testo francese
-(RU 2018 3341).
-
-Apprezzamento medico dell’idoneità al servizio militare
-e dell’idoneità a prestare servizio militare. O
-
-2.
-
-Persone soggette all’obbligo di leva
-
-2.1
-
-«Rimandato fino al reclutamento complementare»:
-
-511.12
-
-alla data dell’apprezzamento la persona esaminata non soddisfa per motivi
-medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento complementare.
-2.2
-
-«Rimandato di un anno»:
-alla data dell’apprezzamento la persona esaminata non soddisfa per motivi
-medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento dell’anno successivo.
-
-2.3
-
-«Rimandato di due anni»:
-alla data dell’apprezzamento la persona esaminata non soddisfa per motivi
-medici le esigenze del servizio militare. Un ulteriore apprezzamento è eseguito in occasione del reclutamento del secondo anno successivo.
-
-2.4
-
-Complessivamente i rimandi non devono superare i quattro anni.
-
-3.
-
-Militari
-
-3.1
-
-«Abile al servizio militare, inabile al servizio d’avanzamento»:
-la persona esaminata è abile al servizio militare, ma per motivi medici non
-deve essere chiamata a un servizio d’avanzamento.
-
-3.2
-
-«Abile al servizio militare unicamente per l’istruzione e il supporto»:
-la persona esaminata è abile al servizio militare, ma può essere incorporata
-soltanto in una formazione Istruzione e supporto. Per motivi medici la sua
-idoneità alla marcia, a portare pesi o a sollevare pesi è lievemente o notevolmente limitata. La persona esaminata è istruita e impiegata soltanto in
-determinate funzioni.
-
-3.3
-
-«Dispensato fino al …»:
-è ammessa una dispensa per la durata di due anni al massimo. Durante la
-dispensa, per motivi medici la persona esaminata è esentata dal servizio militare e dagli obblighi fuori del servizio, eccettuati l’obbligo di notificazione e
-l’obbligo di custodia e di manutenzione dell’equipaggiamento personale. Alla
-scadenza del termine, è di nuovo abile al servizio militare.
-
-3.4
-
-«Dispensato fino al …, con nuovo apprezzamento»:
-come «Dispensato». Prima della scadenza del termine, la persona esaminata è
-di nuovo chiamata a sottoporsi a un apprezzamento da parte della CVS.
-
-7
-
-511.12
-
-4.
-
-Obbligo militare
-
-Decisione della CVS speciale
-«Abile al servizio militare unicamente per funzioni particolari, con oneri,
-inabile al tiro»:
-per motivi medici la persona esaminata dovrebbe essere di principio dichiarata inabile al servizio militare e al servizio di protezione civile. Se è tenuta a
-pagare la tassa d’esenzione dall’obbligo militare e comunica esplicitamente
-per scritto la sua disponibilità a prestare servizio, può essere incorporata, da
-una CVS appositamente istituita, come soldato d’esercizio in una formazione
-Istruzione e supporto soldato d’esercizio (distaccamento d’esercizio
-[Dist eser]). Le esigenze del servizio devono essere adeguate all’attività civile
-e alle attitudini fisiche e intellettuali della persona interessata. Il medico che
-presiede la CVS può stabilire oneri vincolanti per lo svolgimento del servizio.
-Relativamente agli oneri, occorre sempre verificare i punti seguenti: attività
-sportive e necessità di pernottare al domicilio. La persona interessata non riceve un’arma personale oppure deve riconsegnarla.
-
-5.
-
-Decisioni combinate
-
-5.1
-
-Persone soggette all’obbligo di leva e militari
-Le decisioni «abile al servizio militare, inabile al tiro», «abile al servizio
-militare, non può condurre veicoli a motore militari», «abile al servizio militare, con restrizioni», «abile al servizio militare unicamente per servizi di
-retrovia» possono essere combinate.
-
-5.2
-
-Possibilità supplementari per i militari
-La decisione «abile al servizio militare, inabile al servizio d’avanzamento»
-può essere combinata con le decisioni «abile al servizio militare, inabile al
-tiro», «abile al servizio militare, non può condurre veicoli a motore militari»,
-«abile al servizio militare, con restrizioni», «abile al servizio militare unicamente per servizi di retrovia».
-La decisione «abile al servizio militare unicamente per l’istruzione e il
-supporto» può essere combinata con le decisioni «abile al servizio militare,
-inabile al tiro», «abile al servizio militare, non può condurre veicoli a motore
-militari».
-
-5.3
-
-Decisione della CVS speciale
-La decisione «abile al servizio militare unicamente per funzioni particolari,
-con oneri, inabile al tiro» può essere combinata con la decisione «abile al
-servizio militare, non può condurre veicoli a motore militari».
-
-8
-
-Apprezzamento medico dell’idoneità al servizio militare
-e dell’idoneità a prestare servizio militare. O
-
-511.12
-
-Allegato 223
-
-23
-
-Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
-con effetto dal 1° gen. 2010 (RU 2009 6667).
-
-9
-
-511.12
-
-Obbligo militare
+Allegato 2
 
 Allegato 3
+
 (art. 17 cpv. 2)
 
-Modifica del diritto vigente
-…24
+# Modifica del diritto vigente
 
-24
+...[^22]
 
-10
-
-Le mod. possono essere consultate alla RU 2004 4955.
+[^1]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^2]: RS 510.10
+[^3]: RS 520.1
+[^4]: Nuovo testo giusta l’all. 6 n. II 3 dell’O dell’11 nov. 2020 sulla protezione civile, in vigore dal 1° gen. 2021 (RU 2020 5031).
+[^5]: Nuova espr. giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuova espr. giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493). Di detta mod. é tenuto conto in tutto il presente testo.
+[^7]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^8]: Abrogato dal n. I dell’O del 14 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6493).
+[^9]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^10]: Introdotto n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^11]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^12]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7397). Correzione del 16 gen. 2018 (RU 2018 85).
+[^13]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^14]: Nuovo testo giusta il n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6667).
+[^15]: Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^16]: RS 510.911
+[^17]: Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, con effetto dal 1° gen. 2010 (RU 2009 6667).
+[^18]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
+[^19]: RS 172.021
+[^20]: [RU 1998 2656, 2002 723 all. 2 n.3]
+[^21]: [RU 2002 723, 2003 4599 art. 9 n. 1 5179 art. 24, 2004 4357 art. 7 4955 all. 3 5299 art. 44, 2005 5099 n. III 2, 2006 4705 n. II 35, 2007 389 n. I II, 2009 6667 all. 36 n. 3, 2010 5971, 2011 5227 n. I 4.5, 2017 487 n. I 2. RU 2018 7405 all. 7 n. I 1]
+[^22]: Le mod. possono essere consultate alla RU 2004 4955.
