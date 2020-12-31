@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "121.110"
 title: "Verordnung zum Bürgerrechtsgesetz"
 lang: "de"
-version: "2019-08-26"
-source: "https://www.lexfind.ch/tolv/187165/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/240179/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4448"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bürgerrechtsgesetz: Verordnung
 
 Verordnung zum Bürgerrechtsgesetz
 (BüRV)
-Vom 12. Dezember 2017 (Stand 26. August 2019)
+Vom 12. Dezember 2017 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 26 Abs. 1 des Bürgerrechtsgesetzes (BüRG) vom 19. Oktober 2017 1), unter Verweis
 auf seine Erläuterungen Nr. P170632,
@@ -47,46 +47,41 @@ Gemeinde des Kantons wohnen und die Voraussetzungen von § 13 BüRG erfüllen.
 
 Sprachnachweis
 
-…
-Die folgenden Zertifikate entsprechen den allgemein anerkannten Qualitätsstandards für Sprachtest verfahren gemäss § 8 Abs. 2 Bst. d BüRG:
+…*
+Die folgenden Zertifikate entsprechen den allgemein anerkannten Qualitätsstandards für Sprachtestverfahren gemäss § 8 Abs. 2 Bst. d BüRG:
 a)
 The European Language Certificates (telc);
-b) Zertifikate des Goethe-Instituts;
+b)
+Zertifikate des Goethe-Instituts;
 c)
 Zertifikate des Österreichischen Sprachdiploms Deutsch (ÖSD);
-d) Sprachnachweise fide.
+d)
+Sprachnachweise fide.
 1
-
-2)
-
 2
 
-… 3)
+…*
 Allfällige Kosten für das Beibringen des Sprachnachweises gehen vollumfänglich zulasten der Bewerberinnen und Bewerber.
 3
 4
 
-1)
-2)
-3)
-
-SG 121.100.
-Aufgehoben am 13. August 2019, in Kraft seit 26. August 2019 (KB 21.08.2019)
-Aufgehoben am 13. August 2019, in Kraft seit 26. August 2019 (KB 21.08.2019)
-
-1
-
-Bürgerrechtsgesetz: Verordnung
-
 § 4
-
-121.110
 
 Irrtümlich angenommenes Schweizer Bürgerrecht
 
 Bei irrtümlicher Annahme des Schweizer Bürgerrechts erhält die betroffene Person das Bürgerrecht
 der Gemeinde, die für den Irrtum verantwortlich ist.
 1
+
+1)
+
+SG 121.100.
+
+1
+
+Bürgerrechtsgesetz: Verordnung
+
+121.110
 
 2. Zuständigkeiten und Verfahren
 2.1. Allgemeine Bestimmungen
@@ -109,7 +104,7 @@ Jahr im Auftrag des Arbeitgebers oder zu Aus- oder Weiterbildungszwecken unterbr
 
 Einsichtnahme in Vorgangslisten
 
-Muss zur Bearbeitung eines bürgerrechtlichen Geschäfts geprüft werden, ob eine Person strafrecht lich in Erscheinung getreten ist, kann das Migrationsamt die Vorgangslisten der Staatsanwaltschaft
+Muss zur Bearbeitung eines bürgerrechtlichen Geschäfts geprüft werden, ob eine Person strafrechtlich in Erscheinung getreten ist, kann das Migrationsamt die Vorgangslisten der Staatsanwaltschaft
 bzw. Jugendanwaltschaft einsehen.
 2
 Das Migrationsamt gibt die erhaltenen Daten der Bürgergemeinde, deren Bürgerrecht betroffen ist,
@@ -144,9 +139,10 @@ einzureichen.
 2
 Das Migrationsamt:
 a)
-prüft das Vorliegen der Voraussetzungen von Art. 9 und 10 BüG, §§ 3, 4 Abs. 1 Bst. a und b
-sowie 5-12 BüRG;
-b) erstellt zuhanden der Bundesbehörden den Erhebungsbericht gemäss Art. 17 BüV mit der
+prüft das Vorliegen der Voraussetzungen von Art. 9 und 10 BüG, §§ 3, 4 Abs. 1 Bst. a
+und b sowie 5-12 BüRG;
+b)
+erstellt zuhanden der Bundesbehörden den Erhebungsbericht gemäss Art. 17 BüV mit der
 entsprechenden Empfehlung;
 c)
 holt die eidgenössische Einbürgerungsbewilligung ein.
@@ -157,24 +153,27 @@ holt die eidgenössische Einbürgerungsbewilligung ein.
 Die Bürgergemeinde, deren Bürgerrecht beantragt wird:
 a)
 führt mit den Bewerberinnen und Bewerbern das Einbürgerungsgespräch;
-b) prüft das Vorliegen der Voraussetzungen von Abs. 2 Bst. a;
+b)
+prüft das Vorliegen der Voraussetzungen von Abs. 2 Bst. a;
 c)
 fasst den kommunalen Aufnahmebeschluss.
+
+Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Bewerberinnen
+und Bewerber.
+4
+
 2
 
 Bürgerrechtsgesetz: Verordnung
 
 121.110
 
-Das Zivilstandsamt gibt dem Migrationsamt Auskunft über den Personenstand der Bewerberinnen
-und Bewerber.
-5
 Das Justiz- und Sicherheitsdepartement stellt beim Regierungsrat den Antrag auf Gutheissung oder
 Abweisung des Gesuchs.
 6
 Der Regierungsrat und der Bürgerrat der Bürgergemeinde stellen den Bürgerbrief aus. Dieser wird
 von der Bürgergemeinde ausgehändigt.
-4
+5
 
 § 11
 1
@@ -184,31 +183,38 @@ Beizubringende Unterlagen und Angaben
 Von den Bewerberinnen und Bewerbern sind beizubringen:
 a)
 Passkopie;
-b) Steuerausweis;
+b)
+Steuerausweis;
 c)
 Personalien von vier Referenzpersonen;
-d) Nachweis für die Sprachkompetenzen gemäss § 8 Abs. 2 Bst. a-c BüRG oder Sprachzertifikat
-gemäss § 3 Abs. 2;
+d)
+Nachweis für die Sprachkompetenzen gemäss § 8 Abs. 2 Bst. a-c BüRG oder Sprachzertifikat gemäss § 3 Abs. 2;
 e)
-gemäss der eidgenössischen Zivilstandsverordnung (ZStV) vom 28. April 2004 für die Gesuchsbearbeitung erforderliche Urkunden;
+gemäss der eidgenössischen Zivilstandsverordnung (ZStV) vom 28. April 2004 für die
+Gesuchsbearbeitung erforderliche Urkunden;
 f)
-für miteinbezogene Kinder bei alleiniger elterlicher Sorge: Nachweis der alleinigen elterli chen Sorge sowie Personenstandsausweis, sofern die Kinder nicht bereits im Familienausweis
-aufgeführt sind;
-g) für miteinbezogene Kinder bei gemeinsamer oder fehlender elterlicher Sorge: schriftliche
-Einwilligung der (Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw. der Person, welche die Vormundschaft übernommen hat, sowie Personenstandsausweis, sofern die
-Kinder nicht bereits im Familienausweis aufgeführt sind.
+für miteinbezogene Kinder bei alleiniger elterlicher Sorge: Nachweis der alleinigen elterlichen Sorge sowie Personenstandsausweis, sofern die Kinder nicht bereits im Familienausweis aufgeführt sind;
+g)
+für miteinbezogene Kinder bei gemeinsamer oder fehlender elterlicher Sorge: schriftliche
+Einwilligung der (Mit-)Inhaberin bzw. des (Mit-)Inhabers der elterlichen Sorge bzw. der
+Person, welche die Vormundschaft übernommen hat, sowie Personenstandsausweis, sofern die Kinder nicht bereits im Familienausweis aufgeführt sind.
 
 Ist es für die Gesuchsbearbeitung erforderlich, können die Bewerberinnen und Bewerber dazu aufgefordert werden, zusätzlich beizubringen:
 a)
 Auszug aus dem Betreibungs- und Verlustscheinregister;
-b) Auszug aus dem Strafregister;
+b)
+Auszug aus dem Strafregister;
 c)
 Angaben der Sozialhilfebehörden über allfällige bezogene finanzielle Leistungen;
-d) Wohnsitzbescheinigung.
+d) *
+Wohnsitzbescheinigung;
+e) *
+Angaben der für Sozialbeiträge zuständigen Behörden über allfällige bezogene Ergänzungsleistungen;
+f) *
+weitere zur Prüfung der jeweiligen Kriterien erforderliche Unterlagen.
 2
 
-Die Zivilstandsurkunden, der Steuerausweis, die Auszüge aus dem Betreibungs- und Verlustscheinregister bzw. aus dem Strafregister sowie die Angaben der Sozialhilfebehörden dürfen nicht älter als drei
-Monate sein.
+Die Zivilstandsurkunden, der Steuerausweis, die Auszüge aus dem Betreibungs- und Verlustscheinregister bzw. aus dem Strafregister sowie die Angaben der Sozialhilfebehörden und der für Sozialbeiträge zuständigen Behörden dürfen nicht älter als drei Monate sein. *
 4
 Die Referenzpersonen müssen Schweizer Bürgerinnen bzw. Bürger sein und Wohnsitz in der
 Schweiz haben. Diese beiden Voraussetzungen gelten nicht für die Vorgesetzte bzw. den Vorgesetzten
@@ -254,10 +260,11 @@ Gesuche von Schweizer Bürgerinnen und Bürgern um Aufnahme in das Kantons- bzw.
 Die Bürgergemeinde, deren Bürgerrecht beantragt wird:
 a)
 prüft das Vorliegen der Voraussetzungen von §§ 3 und 13 BüRG;
-b) fasst den Beschluss über die Aufnahme der Bewerberinnen und Bewerber in das Gemeinde bürgerrecht;
+b)
+fasst den Beschluss über die Aufnahme der Bewerberinnen und Bewerber in das Gemeindebürgerrecht;
 c)
-leitet den Beschluss über die Aufnahme in das Gemeindebürgerrecht an das Migrationsamt
-weiter, sofern die Bewerberinnen und Bewerber das Kantonsbürgerrecht nicht bereits besitzen.
+leitet den Beschluss über die Aufnahme in das Gemeindebürgerrecht an das Migrationsamt weiter, sofern die Bewerberinnen und Bewerber das Kantonsbürgerrecht nicht bereits
+besitzen.
 1
 
 Das Migrationsamt prüft bei Gesuchen von Schweizer Bürgerinnen und Bürgern um Aufnahme in
@@ -279,11 +286,12 @@ Beizubringende Unterlagen
 Von den Bewerberinnen und Bewerbern sind beizubringen:
 a)
 in § 11 Abs. 1 Bst. a, b, f und g genannte Unterlagen;
-b) für die Gesuchsbearbeitung erforderliche Zivilstandsurkunden.
+b)
+für die Gesuchsbearbeitung erforderliche Zivilstandsurkunden.
 
 2
 
-§ 11 Abs. 2 ist anwendbar, mit Ausnahme von Bst. c und d.
+§ 11 Abs. 2 ist anwendbar, mit Ausnahme von Bst. d. *
 § 11 Abs. 3 ist sinngemäss anwendbar.
 
 3
@@ -337,23 +345,22 @@ beim Migrationsamt einzureichen.
 3
 Das Justiz- und Sicherheitsdepartement:
 a)
-verfügt in Form einer Entlassungsurkunde die Entlassung von Schweizer Bürgerinnen und
-Bürgern aus dem Kantonsbürgerrecht in Verbindung mit der Entlassung aus dem Schweizer
-Bürgerrecht;
-b) verfügt die Entlassung von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürger recht.
+verfügt in Form einer Entlassungsurkunde die Entlassung von Schweizer Bürgerinnen
+und Bürgern aus dem Kantonsbürgerrecht in Verbindung mit der Entlassung aus dem
+Schweizer Bürgerrecht;
+b)
+verfügt die Entlassung von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht.
 1
 
 4
 
 Das Migrationsamt:
 a)
-prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht
-in Verbindung mit Entlassungen aus dem Schweizer Bürgerrecht, ob die Voraussetzungen
-nach Bundesrecht erfüllt sind;
-b) prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürger recht, ob die Voraussetzungen nach kantonalem Recht erfüllt sind;
+prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht in Verbindung mit Entlassungen aus dem Schweizer Bürgerrecht, ob die Voraussetzungen nach Bundesrecht erfüllt sind;
+b)
+prüft bei Entlassungen von Schweizer Bürgerinnen und Bürgern aus dem Kantonsbürgerrecht, ob die Voraussetzungen nach kantonalem Recht erfüllt sind;
 c)
-gibt dem Zivilstandsamt Kenntnis davon, wenn die Entlassung aus dem Bürgerrecht wirksam
-geworden ist.
+gibt dem Zivilstandsamt Kenntnis davon, wenn die Entlassung aus dem Bürgerrecht wirksam geworden ist.
 
 Die Bürgergemeinde, deren Bürgerrecht betroffen ist, nimmt zuhanden des Migrationsamts Stellung
 zum Gesuch.
@@ -379,7 +386,8 @@ bei der Bürgergemeinde einzureichen, deren Bürgerrecht betroffen ist.
 Die Bürgergemeinde, deren Bürgerrecht betroffen ist:
 a)
 prüft, ob die Voraussetzungen nach kantonalem und kommunalem Recht erfüllt sind;
-b) fasst den Beschluss über die Entlassung aus dem Bürgerrecht.
+b)
+fasst den Beschluss über die Entlassung aus dem Bürgerrecht.
 1
 
 Das Zivilstandsamt gibt der Bürgergemeinde Auskunft über den Personenstand der Gesuchstellerinnen und Gesuchsteller.
@@ -494,34 +502,57 @@ folgende Gebühren:
 a)
 Personen bis 25 Jahre:
 Fr. 600
-b) Personen über 25 Jahre:
+b)
+Personen über 25 Jahre:
 Fr. 850
 c)
 Familien:
 Fr. 950
 1
 
-Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürgerrecht folgende Gebühren (Einzelpersonen und Familien): Fr. 300.
+Das Migrationsamt erhebt von Schweizer Bürgerinnen und Bürgern für die Aufnahme in das Bürger recht folgende Gebühren (Einzelpersonen und Familien): Fr. 300. *
 3
 Die Gebühren können in Ausnahmefällen bis zum doppelten Betrag erhöht oder bis zur Hälfte reduziert werden, wenn die Behandlung des Geschäfts einen erheblich über oder unter dem Durchschnitt
 liegenden Arbeitsaufwand erfordert.
 4
-Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und
-Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von
-den Gebühren gemäss Abs. 1 und 2 befreit.
+…*
 5
-Ist bei verheirateten oder in eingetragener Partnerschaft lebenden Paaren eine Person gemäss Abs. 4
-von den Gebühren befreit, so trägt die andere die Gebühren für Einzelpersonen.
+…*
 6
 Für den Erlass der übrigen bürgerrechtlichen Verfügungen erhebt das Migrationsamt je nach Zeitaufwand: Fr. 100 bis 300.
 2
+
+§ 30a *
+
+Erlass der kantonalen Gebühren
+
+Personen, die aufgrund von Erwerbsarmut, der Wahrnehmung von Betreuungsaufgaben, einer erstmaligen formalen Ausbildung oder wegen einer körperlichen, geistigen oder psychischen Behinderung
+oder einer schweren oder lang andauernden Krankheit Leistungen der Sozialhilfe beziehen, können
+einen Erlass der kantonalen Gebühren beantragen.
+2
+Personen, die Ergänzungsleistungen beziehen, können einen hälftigen Erlass der kantonalen Gebühren beantragen.
+3
+Ein Gebührenerlass gemäss Abs. 1 oder 2 ist nur bei der erstmaligen Gesuchseinreichung möglich.
+4
+Will sich ein Ehepaar oder ein gleichgeschlechtliches Paar in eingetragener Partnerschaft von den
+Gebühren befreien lassen, so müssen die Kriterien gemäss Abs. 1 oder 2 von beiden Personen erfüllt
+werden.
+5
+Ausländerinnen und Ausländer, die in der Schweiz geboren sind, sowie Schweizer Bürgerinnen und
+Bürger werden bis zur Vollendung des 19. Lebensjahres bei der erstmaligen Gesuchseinreichung von
+den Gebühren gemäss § 30 Abs. 1 und 2 befreit.
+6
+Ist bei verheirateten oder in eingetragener Partnerschaft lebenden Paaren eine Person gemäss Abs. 5
+von den Gebühren befreit, so trägt die andere die Gebühren für Einzelpersonen.
+1
 
 § 31
 
 Vorauszahlung
 
 Das Migrationsamt bzw. die Bürgergemeinde, deren Bürgerrecht betroffen ist, setzt zur Vorauszahlung der Gebühren eine angemessene Frist. Wird die Vorauszahlung nicht innert Frist geleistet, so fällt
-das Gesuch dahin.
+das Gesuch dahin. Von den Gebühren befreite Personen sind im Umfang dieser Befreiung von der
+Vorauszahlungspflicht ausgenommen. *
 1
 
 § 32
@@ -532,9 +563,309 @@ Wird ein Gesuch vor dem Erlass einer Verfügung zurückgezogen, so werden die de
 bezahlten Gebühren entsprechend dem Stand des Verfahrens zurückerstattet.
 1
 
+7
+
+Bürgerrechtsgesetz: Verordnung
+
+121.110
+
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 1. Januar 2018 in Kraft. Auf den gleichen Zeitpunkt
 werden die Verordnung zum Bürgerrechtsgesetz vom 1. Dezember 2009 und die Gebührenverordnung
 zum Bürgerrechtsgesetz vom 8. September 1992 aufgehoben.
 
-7
+8
+
+121.110
+
+Bürgerrechtsgesetz: Verordnung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+12.12.2017
+
+01.01.2018
+
+Erlass
+
+Erstfassung
+
+KB 16.12.2017
+
+13.08.2019
+
+26.08.2019
+
+§ 3 Abs. 1
+
+aufgehoben
+
+KB 21.08.2019
+
+13.08.2019
+
+26.08.2019
+
+§ 3 Abs. 3
+
+aufgehoben
+
+KB 21.08.2019
+
+12.01.2021
+
+01.01.2021
+
+§ 11 Abs. 2, lit. d)
+
+geändert
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 11 Abs. 2, lit. e)
+
+eingefügt
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 11 Abs. 2, lit. f)
+
+eingefügt
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 11 Abs. 3
+
+geändert
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 15 Abs. 2
+
+geändert
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 30 Abs. 2
+
+geändert
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 30 Abs. 4
+
+aufgehoben
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 30 Abs. 5
+
+aufgehoben
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 30a
+
+eingefügt
+
+KB 16.01.2021
+
+12.01.2021
+
+01.01.2021
+
+§ 31 Abs. 1
+
+geändert
+
+KB 16.01.2021
+
+9
+
+121.110
+
+Bürgerrechtsgesetz: Verordnung
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+12.12.2017
+
+01.01.2018
+
+Erstfassung
+
+KB 16.12.2017
+
+§ 3 Abs. 1
+
+13.08.2019
+
+26.08.2019
+
+aufgehoben
+
+KB 21.08.2019
+
+§ 3 Abs. 3
+
+13.08.2019
+
+26.08.2019
+
+aufgehoben
+
+KB 21.08.2019
+
+§ 11 Abs. 2, lit. d)
+
+12.01.2021
+
+01.01.2021
+
+geändert
+
+KB 16.01.2021
+
+§ 11 Abs. 2, lit. e)
+
+12.01.2021
+
+01.01.2021
+
+eingefügt
+
+KB 16.01.2021
+
+§ 11 Abs. 2, lit. f)
+
+12.01.2021
+
+01.01.2021
+
+eingefügt
+
+KB 16.01.2021
+
+§ 11 Abs. 3
+
+12.01.2021
+
+01.01.2021
+
+geändert
+
+KB 16.01.2021
+
+§ 15 Abs. 2
+
+12.01.2021
+
+01.01.2021
+
+geändert
+
+KB 16.01.2021
+
+§ 30 Abs. 2
+
+12.01.2021
+
+01.01.2021
+
+geändert
+
+KB 16.01.2021
+
+§ 30 Abs. 4
+
+12.01.2021
+
+01.01.2021
+
+aufgehoben
+
+KB 16.01.2021
+
+§ 30 Abs. 5
+
+12.01.2021
+
+01.01.2021
+
+aufgehoben
+
+KB 16.01.2021
+
+§ 30a
+
+12.01.2021
+
+01.01.2021
+
+eingefügt
+
+KB 16.01.2021
+
+§ 31 Abs. 1
+
+12.01.2021
+
+01.01.2021
+
+geändert
+
+KB 16.01.2021
+
+10
