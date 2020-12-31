@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188854/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'aide sociale (LASoc)
-du 11.06.2001 (état au 01.07.2020)
+du 11.06.2001 (état au 01.01.2021)
 
 Le Grand Conseil du canton de Berne,
 sur proposition du Conseil-exécutif,
@@ -1667,16 +1667,15 @@ au sens de l'article 10 de la loi du 10 novembre 1987 sur les finances (LF) 1).
 
 Le Fonds est alimenté par la part allouée au canton de Berne sur le produit
 net de la Régie fédérale des alcools, par la redevance d'alcool conformément à
-l'article 41, alinéa 1 de la loi du 11 novembre 1993 sur l'hôtellerie et la restaura tion (LHR)2) et par la part de l'impôt fédéral sur les maisons de jeu conformément à l'article 24a, alinéa 5 de la loi du 4 novembre 1992 sur le commerce et
-l'industrie (LCI)3). D'autres ressources peuvent être versées au Fonds par des
-tiers.
+l'article 41, alinéa 1 de la loi du 11 novembre 1993 sur l'hôtellerie et la restaura tion (LHR)2) et par la part de l'impôt fédéral sur les maisons de jeu conformément à l'article 22, alinéa 1 de la loi cantonale du 10 juin 2020 sur les jeux d'argent (LCJAr)3). D'autres ressources peuvent être versées au Fonds par des
+tiers. *
 1)
 2)
 3)
 
 Abrogée par L du 26. 3. 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0
 RSB 935.11
-RSB 930.1
+RSB 935.52
 
 31
 
@@ -3181,6 +3180,7 @@ Décision
 03.12.2019
 03.12.2019
 03.12.2019
+10.06.2020
 
 860.1
 Entrée en vigueur
@@ -3203,6 +3203,7 @@ Entrée en vigueur
 01.07.2020
 01.07.2020
 01.07.2020
+01.01.2021
 
 Elément
 
@@ -3229,6 +3230,7 @@ Art. 46a al. 2a
 Art. 46b
 Art. 46c al. 1
 Art. 80 al. 1, d1
+Art. 70 al. 2
 
 introduit
 introduit
@@ -3249,6 +3251,7 @@ introduit
 abrogé
 modifié
 introduit
+modifié
 
 13-89
 13-89
@@ -3269,6 +3272,7 @@ introduit
 20-053
 20-053
 20-053
+20-115
 
 860.1
 
@@ -3752,6 +3756,7 @@ Art. 67 al. 3
 Art. 68
 Art. 68 al. 3
 Art. 69 al. 1
+Art. 70 al. 2
 Art. 71
 Art. 71 al. 1, e
 Art. 71a
@@ -3783,7 +3788,6 @@ Art. 77h
 Art. 77i
 Art. 77k
 Titre 4a.3
-Art. 77l
 
 24.01.2011
 24.01.2011
@@ -3797,6 +3801,7 @@ Art. 77l
 01.02.2011
 01.02.2011
 01.02.2011
+10.06.2020
 01.02.2011
 07.06.2012
 01.02.2011
@@ -3828,7 +3833,6 @@ Art. 77l
 13.06.2013
 13.06.2013
 13.06.2013
-13.06.2013
 
 Entrée en vigueur
 01.01.2012
@@ -3843,6 +3847,7 @@ Entrée en vigueur
 01.01.2012
 01.01.2012
 01.01.2012
+01.01.2021
 01.01.2012
 01.04.2013
 01.01.2012
@@ -3874,7 +3879,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2014
-01.01.2014
 
 Modification
 
@@ -3891,6 +3895,7 @@ modifié
 abrogé
 modifié
 introduit
+modifié
 modifié
 modifié
 introduit
@@ -3923,7 +3928,6 @@ introduit
 introduit
 introduit
 introduit
-introduit
 
 11-104
 11-104
@@ -3937,6 +3941,7 @@ introduit
 11-105
 11-105
 11-105
+20-115
 11-105
 13-1
 11-105
@@ -3968,7 +3973,6 @@ introduit
 13-89
 13-89
 13-89
-13-89
 
 53
 
@@ -3978,6 +3982,7 @@ Elément
 
 Décision
 
+Art. 77l
 Art. 77m
 Art. 77n
 Art. 79 al. 1, a
@@ -4000,6 +4005,7 @@ Art. T1-1
 
 13.06.2013
 13.06.2013
+13.06.2013
 01.02.2011
 01.02.2011
 01.02.2011
@@ -4019,6 +4025,7 @@ Art. T1-1
 01.02.2011
 
 Entrée en vigueur
+01.01.2014
 01.01.2014
 01.01.2014
 01.01.2012
@@ -4045,6 +4052,7 @@ Référence ROB
 
 introduit
 introduit
+introduit
 modifié
 introduit
 modifié
@@ -4063,6 +4071,7 @@ modifié
 introduit
 introduit
 
+13-89
 13-89
 13-89
 11-105
