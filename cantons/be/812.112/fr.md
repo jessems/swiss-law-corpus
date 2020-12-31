@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "812.112"
 title: "Spitalversorgungsverordnung"
 lang: "fr"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/105477/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/202026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20136"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 sur les soins hospitaliers (OSH)
-du 23.10.2013 (état au 01.07.2018)
+du 23.10.2013 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 4 et 5, l’article 39, alinéa 2, l’article 54, alinéa 3, l’article 55, alinéa 2, l’article 56, alinéa 4, l’article 72, alinéa 2, les articles 75 et 89, l’article
@@ -30,9 +30,8 @@ arrête:
 Art. 1
 Nomination
 1
-Le Conseil-exécutif nomme le président ou la présidente de chaque commission, sur proposition de la Direction de la santé publique et de la prévoyance
-sociale. Le directeur ou la directrice de la santé publique et de la prévoyance
-sociale nomme les autres membres.
+Le Conseil-exécutif nomme le président ou la présidente de chaque commission, sur proposition de la Direction de la santé, des affaires sociales et de l'in tégration. Le directeur ou la directrice de la santé, des affaires sociales et de
+l'intégration nomme les autres membres. *
 1a
 
 Le Conseil du Jura bernois et le Conseil des affaires francophones du district
@@ -74,10 +73,9 @@ Indemnisation
 Les membres des commissions sont indemnisés conformément à l’ordonnance du 2 juillet 1980 concernant les indemnités journalières et de déplacement des membres de commissions cantonales 1).
 2
 
-Les indemnités versées aux experts et aux expertes mandatés par les commissions sont prises en charge par la Direction de la santé publique et de la
-prévoyance sociale, qui en détermine le montant sur proposition de la commission concernée.
+Les indemnités versées aux experts et aux expertes mandatés par les commissions sont prises en charge par la Direction de la santé, des affaires sociales et de l'intégration, qui en détermine le montant sur proposition de la commission concernée. *
 Art. 4
-Souscommissions
+Sous-commissions *
 1
 Les commissions peuvent instituer des sous-commissions auxquelles elles
 demandent conseil sur des questions particulières relevant de leur domaine
@@ -90,9 +88,9 @@ La Commission des soins hospitaliers se compose de 20 à 25 membres disposant du
 2
 
 Elle réunit notamment des représentants et des représentantes des fournisseurs de prestations, des assureurs, des associations de patients et de patientes ainsi que d’autres organisations du domaine de la santé, une délégation
-de la Direction de la santé publique et de la prévoyance sociale, un membre de
-la Commission des soins psychiatriques et un membre de la Commission de
-sauvetage.
+de la Direction de la santé, des affaires sociales et de l'intégration, un membre
+de la Commission des soins psychiatriques et un membre de la Commission
+de sauvetage. *
 3
 
 Les différentes spécialités y sont représentées équitablement.
@@ -117,7 +115,8 @@ La Commission des soins psychiatriques se compose de 15 à 20 membres
 disposant du droit de vote.
 2
 
-Elle réunit en particulier des représentants et des représentantes des institutions psychiatriques et d’autres spécialités ainsi que des organisations de patients et de patientes et de la Direction de la santé publique et de la prévoyance sociale.
+Elle réunit en particulier des représentants et des représentantes des institutions psychiatriques et d’autres spécialités ainsi que des organisations de patients et de patientes et de la Direction de la santé, des affaires sociales et de
+l'intégration. *
 3
 
 Elle prend position sur des questions ayant trait aux soins psychiatriques, en
@@ -131,7 +130,8 @@ La Commission de sauvetage se compose de 15 à 20 membres disposant du
 droit de vote.
 2
 
-Elle réunit en particulier des représentants et des représentantes des institutions de sauvetage et d’autres spécialités ainsi que des organisations de patients et de patientes et de la Direction de la santé publique et de la prévoyance sociale.
+Elle réunit en particulier des représentants et des représentantes des institutions de sauvetage et d’autres spécialités ainsi que des organisations de patients et de patientes et de la Direction de la santé, des affaires sociales et de
+l'intégration. *
 3
 
 Elle prend position sur des questions ayant trait au sauvetage, en particulier
@@ -148,8 +148,8 @@ Art. 9
 Tâches
 1
 L’organe de médiation fait office d’intermédiaire entre les parties, propose des
-solutions de conciliation, peut émettre des recommandations et avise la Direction de la santé publique et de la prévoyance sociale lorsque l’intervention des
-autorités lui paraît nécessaire.
+solutions de conciliation, peut émettre des recommandations et avise la Direction de la santé, des affaires sociales et de l'intégration lorsque l’intervention
+des autorités lui paraît nécessaire. *
 
 812.112
 
@@ -245,8 +245,9 @@ psychiatriques hospitaliers de base et d’urgence.
 Art. 12
 Préparation des arrêtés
 1
-La Direction de la santé publique et de la prévoyance sociale prépare les arrêtés du Conseil-exécutif requis par la stratégie de propriétaire avec le
-concours de la Direction des finances.
+La Direction de la santé, des affaires sociales et de l'intégration prépare les
+arrêtés du Conseil-exécutif requis par la stratégie de propriétaire avec le
+concours de la Direction des finances. *
 Art. 13
 Contenu
 1
@@ -261,9 +262,10 @@ la liste des hôpitaux et des maisons de naissance,
 
 6
 
-c
+c*
 
-l’approbation et la fixation des tarifs selon la loi du 18 mars 1994 sur l’assurance-maladie (LAMal)1),
+l’approbation et la fixation des tarifs selon la loi fédérale du 18 mars 1994
+sur l’assurance-maladie (LAMal)1),
 d
 les contributions selon la LSH.
 2
@@ -289,20 +291,12 @@ Art. 14
 1
 En ce qui concerne les prestations régies par la LAMal et la LSH, les deux
 hôpitaux universitaires sont rattachés administrativement à la Direction de la
-santé publique et de la prévoyance sociale. *
+santé, des affaires sociales et de l'intégration. *
 
 3.4 Relations des hôpitaux universitaires avec l’Université
 Art. 15
-1
+1–3
 …*
-2
-
-…*
-
-3
-
-…*
-
 4
 
 Le recteur ou la rectrice de l’Université est membre du conseil d’administration de chacun des deux hôpitaux universitaires. *
@@ -316,6 +310,7 @@ b
 Sont membres de la direction de la Faculté de médecine *
 le directeur médical ou la directrice médicale de chacun des deux hôpitaux universitaires et
 le directeur ou la directrice de l’enseignement et de la recherche de chacun des deux hôpitaux universitaires.
+
 RS 832.10
 
 7
@@ -354,24 +349,52 @@ la Faculté de médecine participe à la séance avec voix consultative. *
 Art. 15a *
 
 Aumônerie hospitalière
-1. Effectif
+1. Modèle et rapport d'activité *
 1
-Les hôpitaux répertoriés comptent au moins dix pour cent de poste d’aumônerie pour 33 postes de soins à plein temps.
-2
+Chaque hôpital répertorié situé dans le canton de Berne *
+a*
 
-Ils peuvent mettre à disposition l’aumônerie hospitalière conjointement avec
-un autre hôpital répertorié sis à proximité si celle-ci atteint moins de 1,5 poste
-dans leur établissement.
-Art. 15b * 2. Mesures
-1
-Les hôpitaux répertoriés prennent les mesures requises pour garantir l’accès
-à des prestations d’aumônerie à tous les patients et patientes et à leurs
-proches quelle que soit leur religion.
+élabore, à l’intention de l’Office des hôpitaux, un modèle présentant les
+dispositions prises pour garantir à tous les patients et patientes ainsi qu’à
+leurs proches l’accès à des prestations d’aumônerie;
+b * remet annuellement à l’Office un rapport d’activité en la matière.
+2
+Le modèle porte sur les éléments suivants: *
+a*
+b*
+
+l’accompagnement spirituel spécialisé et l’accompagnement éthique individuel de la patientèle et de ses proches, en particulier en situation de
+crise;
+l’accès à des célébrations et à des rituels religieux;
 
 812.112
+c*
+
+d*
+e*
+f*
+g*
 
 8
 
+la présence régulière et la disponibilité de la personne en charge de l’aumônerie, en particulier en cas de crise existentielle, ainsi que la mise en
+lien avec d’autres accompagnants spirituels ou accompagnantes spirituelles qui conviennent;
+l’intégration de la personne en charge de l’aumônerie dans l’équipe de
+traitement, dans le quotidien clinique et dans la communication interne de
+l’hôpital répertorié;
+l’espace de recueillement destiné à la patientèle et à ses proches;
+l'information sur l’offre;
+la formation du personnel hospitalier concernant les prestations et les processus d’aumônerie.
+
+Art. 15b * 2. 2. Personne en charge de l’aumônerie *
+1
+La personne en charge de l’aumônerie au sein de l’hôpital répertorié dispose
+d’une maîtrise en théologie ou d’une formation équivalente et a achevé une formation spécialisée qualifiant à la pratique de l’accompagnement et de la
+consultation. *
+2
+
+L’hôpital répertorié met à sa disposition un poste de travail approprié au sein
+de l’établissement. *
 Art. 16
 Présentation des comptes
 1
@@ -391,6 +414,11 @@ Comptabilité analytique
 1
 Les hôpitaux répertoriés situés dans le canton de Berne tiennent leur comptabilité analytique conformément à la méthode révisée du calcul des coûts et de
 saisie des prestations (Rekole®) de l’Association H+ Les hôpitaux de Suisse.
+
+9
+
+812.112
+
 Art. 18
 
 Gestion du cycle de vie
@@ -400,15 +428,7 @@ La gestion du cycle de vie porte sur l’ensemble de l’infrastructure des hôp
 2
 
 Outre les bâtiments, l’infrastructure comprend notamment la technique médicale, l’informatique, le mobilier et les véhicules. *
-3
-
-…*
-
-4
-
-…*
-
-5
+3–5
 
 …*
 
@@ -425,13 +445,8 @@ Ils relèvent le besoin de refinancement des autres éléments de l’infrastruc
 par des méthodes appropriées.
 4
 
-Ils remettent les données visées aux alinéas 1 à 3 à la Direction de la santé
-publique et de la prévoyance sociale dans les délais indiqués à l’annexe 5.
-
-9
-
-812.112
-
+Ils remettent les données visées aux alinéas 1 à 3 à la Direction de la santé,
+des affaires sociales et de l'intégration dans les délais indiqués à l’annexe 5. *
 5
 
 L’Office des hôpitaux organise et finance la première collecte de données sur
@@ -443,12 +458,16 @@ L’Office des hôpitaux évalue les données que les hôpitaux et les maisons d
 naissance répertoriés lui ont transmises.
 2
 
-La Direction de la santé publique et de la prévoyance sociale condense ses
-remarques sur cette évaluation dans un rapport.
+La Direction de la santé, des affaires sociales et de l'intégration condense ses
+remarques sur cette évaluation dans un rapport. *
 3
 
 Elle porte ce rapport à la connaissance du Conseil-exécutif et entretient par
 ce biais le dialogue avec chacun des hôpitaux et maisons de naissance répertoriés, afin que ces derniers adaptent le cas échéant leur stratégie d’investissement.
+
+812.112
+
+10
 
 3.6 Financement
 3.6.1 Rémunération forfaitaire *
@@ -461,8 +480,8 @@ voie de décision l’année suivant le décompte de l’exercice.
 3.6.2 Prestations psychiatriques ambulatoires en milieu hospitalier *
 Art. 20a * Catégories de prestations
 1
-La Direction de la santé publique et de la prévoyance sociale peut verser aux
-hôpitaux répertoriés des forfaits pour les catégories de prestations suivantes:
+La Direction de la santé, des affaires sociales et de l'intégration peut verser
+aux hôpitaux répertoriés des forfaits pour les catégories de prestations suivantes: *
 a
 b
 c
@@ -480,21 +499,16 @@ Art. 20b *
 Forfaits
 1. Eléments
 1
-La Direction de la santé publique et de la prévoyance sociale peut verser aux
-hôpitaux répertoriés un forfait horaire pour chaque prestation visée à l’article
-20a, alinéa 2.
-
-812.112
+La Direction de la santé, des affaires sociales et de l'intégration peut verser
+aux hôpitaux répertoriés un forfait horaire pour chaque prestation visée à l’article 20a, alinéa 2. *
 2
-
-10
-
-Le forfait est calculé sur la base
 
 a
 b
 c
 d
+
+Le forfait est calculé sur la base
 
 des charges salariales,
 d’un supplément standardisé,
@@ -503,6 +517,11 @@ d’un supplément pour les frais de formation et de perfectionnement occasionn�
 3
 Le calcul du forfait prend en compte les frais de tous les hôpitaux répertoriés
 qui fournissent la prestation en question (hôpitaux prestataires).
+
+11
+
+812.112
+
 Art. 20c * 2. Charges salariales
 1
 Les charges salariales sont calculées comme suit:
@@ -535,10 +554,6 @@ Le pourcentage des frais chiffrés à la lettre a par rapport aux charges salari
 La moyenne des pourcentages déterminés selon la lettre b pour l’ensemble des hôpitaux prestataires est établie en tenant compte d’un écarttype.
 Les charges salariales horaires par prestation sont multipliées par le pourcentage moyen établi à la lettre c.
 
-11
-
-812.112
-
 Art. 20e * 4. Supplément pour les frais de gestion et de support
 1
 Le supplément pour les frais de gestion et de support est calculé et intégré
@@ -551,6 +566,10 @@ Le pourcentage de temps dévolu aux tâches de gestion et de support par
 les unités d’organisation ambulatoires est déterminé par rapport au temps
 requis pour fournir l’ensemble des prestations au sens de l’article 20a, alinéa 2.
 Les charges salariales horaires par prestation, supplément standardisé inclus, sont multipliées par le pourcentage déterminé à la lettre a.
+
+812.112
+
+12
 
 Art. 20f * 5. Supplément pour les frais de formation et de perfectionnement
 1
@@ -584,37 +603,37 @@ Les forfaits sont en principe recalculés tous les trois ans.
 faisant l’objet d’un forfait particulier *
 Art. 20h *
 1
-La Direction de la santé publique et de la prévoyance sociale peut verser aux
-hôpitaux répertoriés des forfaits pour les prestations suivantes:
+La Direction de la santé, des affaires sociales et de l'intégration peut verser
+aux hôpitaux répertoriés des forfaits pour les prestations suivantes: *
 a
 b
 c
+d
+e
 
 interprétariat par des tiers,
 transports scolaires,
 services d’urgence et de piquet,
-
-812.112
-
-12
-
-d
-e
-
 rendez-vous manqués par les patients et les patientes,
 rapports des cliniques de jour.
 2
 Le forfait horaire pour les prestations d’interprétariat se monte à
 a
+b
+c
 
 112 francs pour les hôpitaux répertoriés dont le site principal se trouve
 dans les villes de Berne, Bienne ou Thoune;
-b
 160 francs pour les hôpitaux répertoriés de la région d’Interlaken et de
 Meiringen;
-c
 131 francs pour les autres hôpitaux répertoriés.
+
+13
+
+812.112
+
 3
+
 Le forfait par journée de soins en clinique de jour de la psychiatrie de l’enfant
 et de l’adolescent qui peut être alloué pour les transports scolaires est calculé
 en divisant la différence entre les dépenses et les recettes enregistrées par
@@ -649,18 +668,12 @@ heures sur 24 à l’hôpital uniquement.
 5
 Les forfaits pour les rendez-vous manqués se montent à
 a
-b
 
 un quart des forfaits calculés selon les articles 20b à 20f pour la prestation
 ambulatoire mise à disposition,
+b
 la moitié des forfaits calculés selon les articles 20b à 20f pour la prestation de clinique de jour mise à disposition.
-
-13
-
-812.112
-
 6
-
 Le forfait par journée de soins en clinique de jour versé par le canton pour les
 prestations de rapport est calculé de manière analogue à la procédure définie
 aux articles 20b à 20f sur la base des frais moyens par journée de soins de
@@ -675,6 +688,11 @@ Taux d’intérêt *
 1
 Le taux d’intérêt de base du prêt correspond au taux de référence fourni par
 l’Office fédéral du logement lors du prêt.
+
+812.112
+
+14
+
 2
 
 Le taux d’intérêt augmente selon la durée du prêt et l’évaluation des risques
@@ -685,8 +703,8 @@ Il est à réduire de manière appropriée si le prêt est garanti par une hypo 
 Art. 22
 Durée *
 1
-La Direction de la santé publique et de la prévoyance sociale octroie en règle
-générale des prêts pour une durée de dix ans au maximum.
+La Direction de la santé, des affaires sociales et de l'intégration octroie en
+règle générale des prêts pour une durée de dix ans au maximum. *
 2
 
 Elle peut fixer une durée plus longue, notamment pour les projets de
@@ -694,27 +712,22 @@ construction.
 Art. 23
 Rapport *
 1
-Les hôpitaux et les maisons de naissance répertoriés présentent à la Direction de la santé publique et de la prévoyance sociale au moins une fois par an
-un rapport sur l’état des restructurations ou des projets d’investissement financés au moyen du prêt.
+Les hôpitaux et les maisons de naissance répertoriés présentent à la Direction de la santé, des affaires sociales et de l'intégration au moins une fois par
+an un rapport sur l’état des restructurations ou des projets d’investissement financés au moyen du prêt. *
 2
 
-La Direction de la santé publique et de la prévoyance sociale précise dans la
-décision d’octroi ce que doit contenir le rapport et à quel moment il doit être
-présenté.
+La Direction de la santé, des affaires sociales et de l'intégration précise dans
+la décision d’octroi ce que doit contenir le rapport et à quel moment il doit être
+présenté. *
 Art. 24
 Remboursement *
 1
-La Direction de la santé publique et de la prévoyance sociale détermine au
-préalable le taux annuel de remboursement pour toute la durée du prêt.
+La Direction de la santé, des affaires sociales et de l'intégration détermine au
+préalable le taux annuel de remboursement pour toute la durée du prêt. *
 2
 
 Elle tient compte des possibilités financières de l’hôpital ou de la maison de
 naissance ainsi que du type de projet.
-
-812.112
-
-14
-
 3
 
 Le remboursement anticipé de la totalité du prêt ou des tranches annuelles
@@ -723,6 +736,10 @@ Art. 24a * Décompte final résultant des contrats de prestations
 1
 L’Office des hôpitaux établit le décompte final résultant des contrats de prestations par voie de décision au plus tard une année après l’échéance du
 contrat.
+
+15
+
+812.112
 
 4 Sauvetage
 Art. 25
@@ -748,29 +765,25 @@ exploite le système d’information et d’intervention (SII-SSC).
 Art. 26
 Gestion des ressources
 1
-La Direction de la santé publique et de la prévoyance sociale peut régler par
-voie d’ordonnance l’acquisition et l’utilisation uniformes de l’infrastructure des
-fournisseurs de prestations.
+La Direction de la santé, des affaires sociales et de l'intégration peut régler
+par voie d’ordonnance l’acquisition et l’utilisation uniformes de l’infrastructure
+des fournisseurs de prestations. *
 Art. 26a * Dispositions applicables
 1
 Les articles 18 à 19 et 24a s’appliquent par analogie aux fournisseurs de
 prestations désignés aux articles 84, 87 et 88 LSH. *
 Art. 27 *
-Art. 27a *
 
 …
+
+Art. 27a *
 
 Financement
 1. Indemnisation du maintien de la disponibilité à intervenir
 1
-Le canton verse aux services de sauvetage une indemnité pour le maintien
-de la disponibilité à intervenir qui correspond au maximum à la différence entre
-leurs coûts d’exploitation normatifs et leurs revenus.
-
-15
-
-812.112
-
+Le canton verse aux services de sauvetage une indemnité pour la garantie de
+la disponibilité à intervenir qui correspond au maximum à la différence entre
+leurs coûts d’exploitation normatifs et leurs revenus. *
 2
 
 Les coûts d’exploitation normatifs s’élèvent à 1'754'572 francs par an pour
@@ -779,6 +792,11 @@ une équipe de sauvetage comptant onze postes à plein temps, médecins d’urge
 
 Si le service de sauvetage n'a pas facturé l’ensemble des frais d’intervention
 aux assurés, aux assurées ou à leurs assureurs, le montant non facturé est déduit de l’indemnité.
+
+812.112
+
+16
+
 4
 
 S'il compte moins de onze équivalents plein temps effectivement occupés par
@@ -790,8 +808,8 @@ ceux-ci sont déduits de l'indemnité.
 Art. 27b * 2. Adaptation des coûts d’exploitation normatifs
 1
 Les coûts d’exploitation normatifs sont redéfinis tous les trois ans afin de correspondre à un montant se situant entre les niveaux de coût du deuxième et du
-troisième service de sauvetage enregistrant les coûts les plus bas avec lesquels la Direction de la santé publique et de la prévoyance sociale a conclu un
-contrat de prestations dans les trois années précédentes.
+troisième service de sauvetage enregistrant les coûts les plus bas avec lesquels la Direction de la santé, des affaires sociales et de l'intégration a conclu
+un contrat de prestations dans les trois années précédentes. *
 2
 
 Une augmentation des coûts d’exploitation normatifs peut être convenue dans
@@ -812,17 +830,18 @@ Art. 30
 Les modalités des prêts aux fournisseurs de prestations de sauvetage sont
 régies par les articles 21 à 24.
 
-812.112
-
-16
-
 5 Formation et perfectionnement
 5.1 Formation postgrade en médecine et en pharmacie
 Art. 31
 1
-La Direction de la santé publique et de la prévoyance sociale verse aux fournisseurs de prestations un forfait annuel de 15'000 francs par équivalent plein
-temps pour la formation postgrade en médecine et en pharmacie. *
+La Direction de la santé, des affaires sociales et de l'intégration verse aux
+fournisseurs de prestations un forfait annuel de 15'000 francs par équivalent
+plein temps pour la formation postgrade en médecine et en pharmacie. *
+
+17
 2
+
+812.112
 
 Le forfait est accordé pour
 
@@ -859,11 +878,6 @@ temps de la profession de la santé concernée représentée dans son établisse
 
 L’annexe 2 définit les normes applicables aux différentes professions de la
 santé.
-
-17
-
-812.112
-
 Art. 34
 Pondération
 1
@@ -877,6 +891,11 @@ Indemnisation
 1
 Les fournisseurs de prestations sont indemnisés sous forme de forfaits pour
 chaque place de formation et de perfectionnement.
+
+812.112
+
+18
+
 2
 
 L’indemnisation correspond aux charges occasionnées par la personne en
@@ -925,20 +944,21 @@ le nombre de postes à plein temps de la profession concernée par
 l’indemnisation prévue à l’article 35, alinéa 3, et par
 la norme prévue à l’article 33, alinéa 3.
 
-812.112
-
-18
-
 Art. 39
 Indemnisation
 1
-L’Office des hôpitaux verse les indemnités prévues à l’annexe 4 pour la prestation de formation et de perfectionnement fournie par le fournisseur de prestations, après déduction des indemnités que celui-ci perçoit en vertu de la LAMal.
+L’Office des hôpitaux verse les indemnités prévues à l’annexe 4 pour la prestation de formation et de perfectionnement réalisée par le fournisseur de prestations, après déduction des indemnités que celui-ci perçoit en vertu de la LAMal. *
+
+19
+
+812.112
+
 2
 
 Si l’indemnisation due pour la prestation de formation et de perfectionnement
-effectivement fournie est inférieure à la somme reçue sur la base de l’article
-38, alinéa 1 pendant l’exercice, le fournisseur de prestations verse la différence
-à l’Office des hôpitaux.
+effectivement fournie est inférieure à la somme reçue sur la base de l’article 38,
+alinéa 1 pendant l’exercice, le fournisseur de prestations verse la différence à
+l’Office des hôpitaux.
 3
 
 Si l’indemnisation due pour la prestation de formation et de perfectionnement
@@ -949,9 +969,9 @@ Art. 40
 Versement compensatoire
 1
 Le fournisseur de prestations verse une compensation à la Direction de la
-santé publique et de la prévoyance sociale si la prestation de formation et de
+santé, des affaires sociales et de l'intégration si la prestation de formation et de
 perfectionnement fournie en points est inférieure de plus de dix pour cent à
-celle qui est exigée selon l’article 37, alinéa 1.
+celle qui est exigée selon l’article 37, alinéa 1. *
 2
 
 Le montant de la compensation correspond à trois fois la différence mentionnée à l’article 39, alinéa 2.
@@ -972,23 +992,22 @@ Art. 40a * Composition
 Un comité consultatif soutient l’Office des hôpitaux pour l’octroi des subventions à l’innovation médicale. Il se compose de huit membres disposant du droit
 de vote, à savoir
 a
-b
 
 deux représentants ou représentantes de chacun des deux hôpitaux universitaires,
+b
 deux représentants ou représentantes de chacune des deux plus grandes
 associations d’hôpitaux répertoriés bernois.
-
-19
-
-812.112
-
 2
-
-Les membres sont nommés par la Direction de la santé publique et de la prévoyance sociale, sur proposition de ces hôpitaux universitaires et associations
-hospitalières.
+Les membres sont nommés par la Direction de la santé, des affaires sociales
+et de l'intégration, sur proposition de ces hôpitaux universitaires et associations
+hospitalières. *
 3
 
 Le mandat est de quatre ans. Il peut être reconduit.
+
+812.112
+
+20
 
 Art. 40b * Quorum
 1
@@ -1028,10 +1047,6 @@ Art. 41
 Lorsque l’hôpital, la maison de naissance ou le service de sauvetage exploite
 plusieurs sites, tous doivent satisfaire aux conditions d’octroi de l’autorisation.
 
-812.112
-
-20
-
 6.2 Conditions d’octroi pour les hôpitaux et les maisons de naissance
 Art. 42
 Traitement et soins professionnels
@@ -1043,12 +1058,18 @@ b
 d’une direction médicale assumant la responsabilité du secteur médical;
 de personnel qualifié en nombre suffisant pour répondre aux besoins des
 patients et des patientes en matière de traitement et de soins.
+
+21
 2
+
+812.112
+
 Une maison de naissance dispose
-a
+
+a*
 b
 
-d’une direction assurée par des sages-femmes ou des hommes sagesfemmes,
+d’une direction assurée par des sages-femmes ou des maïeuticiens,
 de personnel qualifié en nombre suffisant pour répondre aux besoins des
 patientes en matière de traitement et de soins.
 
@@ -1084,11 +1105,6 @@ d’une pharmacie d’hôpital ou d’une pharmacie privée interne n’est pas 
 
 La procédure d’autorisation concernant une pharmacie d’hôpital ou une pharmacie privée est intégrée dans la procédure d’autorisation d’exploiter un hôpital
 ou une autre institution de soins aigus.
-
-21
-
-812.112
-
 4
 
 La compétence en matière d’autorisation et de dispense ainsi que l’exécution
@@ -1100,6 +1116,11 @@ Direction médicale et assistance pharmaceutique
 1
 Le secteur médical du service de sauvetage est placé sous la responsabilité
 d’une direction médicale.
+
+812.112
+
+22
+
 2
 
 Les membres de la direction médicale sont titulaires d’un certificat de capacité en médecine d’urgence (médecin d’urgence) ou d’un titre de spécialiste en
@@ -1125,31 +1146,37 @@ les moyens de transport disponibles et leur équipement.
 7 Remise de données
 Art. 48
 1
-Les fournisseurs de prestations hospitalières et les maisons de naissance remettent les données à la Direction de la santé publique et de la prévoyance sociale conformément à l’annexe 5.
+Les fournisseurs de prestations hospitalières et les maisons de naissance remettent les données à la Direction de la santé, des affaires sociales et de l'intégration conformément à l’annexe 5. *
 2
 
-Les fournisseurs de prestations de sauvetage remettent les données à la Direction de la santé publique et de la prévoyance sociale conformément à l’annexe 6.
+Les fournisseurs de prestations de sauvetage remettent les données à la Direction de la santé, des affaires sociales et de l'intégration conformément à
+l’annexe 6. *
 3
 
 L’Office des hôpitaux est habilité à rassembler d’autres données si celles-ci
 sont nécessaires à son activité de surveillance. Les données sont rendues
 anonymes afin d’exclure tout recoupement avec d’autres personnes que les
 fournisseurs de prestations.
+4
+
+Les fournisseurs de prestations transmettent à l’Office des hôpitaux les données requises selon les chiffres 1, 5, 5a ainsi que 6 à 6b de l’annexe 5 via la
+plateforme électronique mise à leur disposition par l’Office. *
 
 8 Dispositions transitoires
 Art. 49 *
 
 …
 
-812.112
-
-22
-
 Art. 50
 Comptabilité analytique
 1
 Les hôpitaux figurant sur la liste du canton de Berne attestent à l’Office des
 hôpitaux d’ici au 31 décembre 2015 que leur comptabilité établie conformément à l’article 17 est certifiée.
+
+23
+
+812.112
+
 Art. 50a * Prestations psychiatriques ambulatoires en milieu hospitalier
 1
 L’indemnisation versée par le canton à un hôpital répertorié pour les prestations psychiatriques ambulatoires en milieu hospitalier fournies peut s’écarter
@@ -1187,25 +1214,26 @@ Modification d’un acte législatif
 1
 L’ordonnance du 24 octobre 2001 sur l’aide sociale (OASoc) 1) est modifiée
 comme suit:
-
-1)
-
-RSB 860.111
-
-23
-
-812.112
-
 Art. 55
 Modification d’un acte législatif
 1
 L’ordonnance du 2 novembre 2011 portant introduction de la révision du 21
-décembre 2007 de la loi fédérale sur l’assurancemaladie (OiLAMal) 1) est modifiée comme suit:
+décembre 2007 de la loi fédérale sur l’assurancemaladie (OiLAMal) 2) est modifiée comme suit:
 Art. 56
 Abrogation d’un acte législatif
 1
 L’ordonnance du 30 novembre 2005 sur les soins hospitaliers (OSH) (RSB
 812.112) est abrogée.
+1)
+2)
+
+RSB 860.111
+RSB 842.111.2
+
+812.112
+
+24
+
 Art. 57
 Entrée en vigueur
 1
@@ -1213,17 +1241,13 @@ La présente ordonnance entre en vigueur le 1er janvier 2014.
 
 Berne, le 23 octobre 2013
 
-1)
-
-RSB 842.111.2
-
 Au nom du Conseil-exécutif,
 le président: Neuhaus
 le chancelier: Auer
 
-812.112
+25
 
-24
+812.112
 
 Tableau des modifications par date de décision
 Décision
@@ -1442,10 +1466,10 @@ abrogé
 16-070
 16-070
 
-25
+812.112
 Décision
 
-812.112
+26
 Elément
 
 Modification
@@ -1678,9 +1702,274 @@ introduit
 16-077
 18-043
 
-812.112
+27
+Décision
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
-26
+812.112
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1
+Art. 3 al. 2
+Art. 4
+Art. 5 al. 2
+Art. 6 al. 2
+Art. 7 al. 2
+Art. 9 al. 1
+Art. 12 al. 1
+Art. 13 al. 1, c
+Art. 14 al. 1
+Art. 15a
+Art. 15a al. 1
+Art. 15a al. 1, a
+Art. 15a al. 1, b
+Art. 15a al. 2
+Art. 15a al. 2, a
+Art. 15a al. 2, b
+Art. 15a al. 2, c
+Art. 15a al. 2, d
+Art. 15a al. 2, e
+Art. 15a al. 2, f
+Art. 15a al. 2, g
+Art. 15b
+Art. 15b al. 1
+Art. 15b al. 2
+Art. 18a al. 4
+Art. 19 al. 2
+Art. 20a al. 1
+Art. 20b al. 1
+Art. 20h al. 1
+Art. 22 al. 1
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24 al. 1
+Art. 26 al. 1
+Art. 27a al. 1
+Art. 27b al. 1
+Art. 31 al. 1
+Art. 39 al. 1
+Art. 40 al. 1
+Art. 40a al. 2
+Art. 42 al. 2, a
+Art. 48 al. 1
+Art. 48 al. 2
+
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+titre modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+
+812.112
+Décision
+18.11.2020
+18.11.2020
+18.11.2020
+
+28
+Entrée en vigueur
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 48 al. 4
+Annexe 5
+Annexe 6
+
+introduit
+Contenu modifié
+Contenu modifié
+
+20-126
+20-126
+20-126
+
+29
+
+812.112
 
 Tableau des modifications par disposition
 Elément
@@ -1688,13 +1977,23 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 1
 Art. 1 al. 1a
+Art. 3 al. 2
+Art. 4
+Art. 5 al. 2
+Art. 6 al. 2
+Art. 7 al. 2
+Art. 9 al. 1
 Titre 3.1a
 Art. 11a
 Art. 11b
 Art. 11c
 Art. 11d
+Art. 12 al. 1
+Art. 13 al. 1, c
 Titre 3.3
+Art. 14 al. 1
 Art. 14 al. 1
 Art. 15 al. 1
 Art. 15 al. 2
@@ -1706,36 +2005,38 @@ Art. 15 al. 7
 Art. 15 al. 8
 Art. 15 al. 9
 Art. 15a
-Art. 15b
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 4
-Art. 18 al. 5
-Art. 18a
-Art. 19
-Titre 3.6.1
-Art. 20
-Titre 3.6.2
-Art. 20a
-Art. 20b
-Art. 20c
-Art. 20d
-Art. 20e
-Art. 20f
-Art. 20g
-Titre 3.6.3
-Art. 20h
-Titre 3.6.4
+Art. 15a
+Art. 15a al. 1
+Art. 15a al. 1, a
+Art. 15a al. 1, b
+Art. 15a al. 2
+Art. 15a al. 2, a
+Art. 15a al. 2, b
+Art. 15a al. 2, c
+Art. 15a al. 2, d
+Art. 15a al. 2, e
+Art. 15a al. 2, f
+Art. 15a al. 2, g
 
 23.10.2013
+18.11.2020
 23.05.2018
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
+18.11.2020
+18.11.2020
+26.10.2016
+26.10.2016
+18.11.2020
 26.10.2016
 26.10.2016
 26.10.2016
@@ -1745,42 +2046,40 @@ Titre 3.6.4
 26.10.2016
 26.10.2016
 26.10.2016
-26.10.2016
-26.10.2016
 16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 
 Entrée en vigueur
 01.01.2014
+01.01.2021
 01.07.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
+01.01.2021
+01.01.2021
 01.01.2017
 01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -1791,35 +2090,32 @@ Entrée en vigueur
 01.01.2017
 01.01.2017
 01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Modification
 
 Référence ROB
 
 première version
+modifié
 introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -1827,10 +2123,12 @@ introduit
 introduit
 modifié
 modifié
+modifié
+modifié
+modifié
 abrogé
 abrogé
 abrogé
-introduit
 introduit
 introduit
 introduit
@@ -1840,18 +2138,9 @@ introduit
 introduit
 titre modifié
 modifié
+introduit
+introduit
 modifié
-abrogé
-abrogé
-abrogé
-introduit
-titre modifié
-introduit
-titre modifié
-introduit
-introduit
-introduit
-introduit
 introduit
 introduit
 introduit
@@ -1861,12 +2150,24 @@ introduit
 introduit
 
 13-91
+20-126
 18-043
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
 15-69
 15-69
 15-69
 15-69
 15-69
+20-126
+20-126
+16-070
+16-070
+20-126
 16-070
 16-070
 16-070
@@ -1876,8 +2177,217 @@ introduit
 16-070
 16-070
 16-070
-16-070
-16-070
+15-69
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+20-126
+
+812.112
+
+30
+
+Elément
+
+Décision
+
+Art. 15b
+Art. 15b
+Art. 15b al. 1
+Art. 15b al. 2
+Art. 18
+Art. 18 al. 1
+Art. 18 al. 2
+Art. 18 al. 3
+Art. 18 al. 4
+Art. 18 al. 5
+Art. 18a
+Art. 18a al. 4
+Art. 19
+Art. 19 al. 2
+Titre 3.6.1
+Art. 20
+Titre 3.6.2
+Art. 20a
+Art. 20a al. 1
+Art. 20b
+Art. 20b al. 1
+Art. 20c
+Art. 20d
+Art. 20e
+Art. 20f
+Art. 20g
+Titre 3.6.3
+Art. 20h
+Art. 20h al. 1
+Titre 3.6.4
+Art. 21
+Art. 21 al. 2
+Art. 22
+Art. 22 al. 1
+Art. 23
+Art. 23 al. 1
+Art. 23 al. 2
+Art. 24
+Art. 24 al. 1
+Art. 24a
+Art. 26 al. 1
+Art. 26a
+Art. 26a al. 1
+Art. 27
+
+16.09.2015
+18.11.2020
+18.11.2020
+18.11.2020
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+16.09.2015
+18.11.2020
+16.09.2015
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+09.11.2016
+09.11.2016
+09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
+18.11.2020
+09.11.2016
+18.11.2020
+16.09.2015
+18.11.2020
+16.09.2015
+09.11.2016
+09.11.2016
+
+Entrée en vigueur
+01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.12.2015
+01.01.2021
+01.12.2015
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
+01.01.2021
+01.01.2017
+01.01.2021
+01.12.2015
+01.01.2021
+01.12.2015
+01.01.2017
+01.01.2017
+
+Modification
+
+Référence ROB
+
+introduit
+titre modifié
+modifié
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+introduit
+modifié
+titre modifié
+modifié
+introduit
+titre modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+titre modifié
+modifié
+titre modifié
+modifié
+titre modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+
+15-69
+20-126
+20-126
+20-126
 15-69
 15-69
 15-69
@@ -1885,24 +2395,41 @@ introduit
 15-69
 15-69
 15-69
+20-126
 15-69
+20-126
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+16-077
+16-077
+16-077
+20-126
+16-077
+20-126
+20-126
+16-077
+20-126
 15-69
+20-126
 15-69
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
-16-077
 16-077
 16-077
 
-27
+31
 
 812.112
 
@@ -1910,30 +2437,31 @@ Elément
 
 Décision
 
-Art. 21
-Art. 21 al. 2
-Art. 22
-Art. 23
-Art. 24
-Art. 24a
-Art. 26a
-Art. 26a al. 1
-Art. 27
 Art. 27 al. 2, b
 Art. 27a
+Art. 27a al. 1
 Art. 27b
+Art. 27b al. 1
 Art. 28
 Art. 28 al. 1
 Art. 29
 Art. 30
 Art. 31 al. 1
+Art. 31 al. 1
 Art. 31 al. 2, b
+Art. 39 al. 1
+Art. 40 al. 1
 Titre 5a
 Art. 40a
+Art. 40a al. 2
 Art. 40b
 Art. 40c
 Art. 40d
 Art. 40e
+Art. 42 al. 2, a
+Art. 48 al. 1
+Art. 48 al. 2
+Art. 48 al. 4
 Art. 49
 Art. 50a
 Art. 53
@@ -1941,30 +2469,31 @@ Annexe 1
 Annexe 1
 Annexe 2
 
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-09.11.2016
-16.09.2015
-16.09.2015
-09.11.2016
-09.11.2016
 04.12.2013
 09.11.2016
+18.11.2020
+09.11.2016
+18.11.2020
 09.11.2016
 09.11.2016
 09.11.2016
 09.11.2016
-09.11.2016
+16.09.2015
+18.11.2020
+16.09.2015
+18.11.2020
+18.11.2020
+16.09.2015
+16.09.2015
+18.11.2020
 16.09.2015
 16.09.2015
 16.09.2015
 16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
-16.09.2015
+18.11.2020
+18.11.2020
+18.11.2020
+18.11.2020
 26.10.2016
 09.11.2016
 26.10.2016
@@ -1973,30 +2502,31 @@ Annexe 2
 16.09.2015
 
 Entrée en vigueur
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.12.2015
-01.12.2015
-01.01.2017
-01.01.2017
 01.01.2014
 01.01.2017
+01.01.2021
+01.01.2017
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
+01.12.2015
+01.01.2021
+01.12.2015
+01.01.2021
+01.01.2021
+01.12.2015
+01.12.2015
+01.01.2021
 01.12.2015
 01.12.2015
 01.12.2015
 01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2037,42 +2567,43 @@ Annexe 5
 
 01.01.2017
 
-Annexe 6
+Annexe 5
 Annexe 6
 
+18.11.2020
 16.09.2015
-09.11.2016
 
+01.01.2021
 01.12.2015
-01.01.2017
 
 Modification
 
 Référence ROB
 
-titre modifié
-modifié
-titre modifié
-titre modifié
-titre modifié
-introduit
-introduit
-modifié
-abrogé
 modifié
 introduit
+modifié
 introduit
+modifié
 titre modifié
 modifié
 titre modifié
 titre modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
 introduit
 introduit
 introduit
 introduit
-introduit
+modifié
+modifié
+modifié
 introduit
 abrogé
 introduit
@@ -2095,30 +2626,31 @@ modifiés
 Contenu modifié
 Contenu modifié
 
-16-077
-16-077
-16-077
-16-077
-16-077
-15-69
-15-69
-16-077
-16-077
 14-8
 16-077
+20-126
+16-077
+20-126
 16-077
 16-077
 16-077
 16-077
-16-077
+15-69
+20-126
+15-69
+20-126
+20-126
+15-69
+15-69
+20-126
 15-69
 15-69
 15-69
 15-69
-15-69
-15-69
-15-69
-15-69
+20-126
+20-126
+20-126
+20-126
 16-070
 16-077
 16-070
@@ -2132,12 +2664,36 @@ Contenu modifié
 16-077
 15-69
 16-077
+20-126
 15-69
-16-077
 
 812.112
 
-28
+32
+
+Elément
+
+Décision
+
+Annexe 6
+Annexe 6
+
+09.11.2016
+18.11.2020
+
+Entrée en vigueur
+01.01.2017
+01.01.2021
+
+Modification
+
+Référence ROB
+
+Contenu modifié
+Contenu modifié
+
+16-077
+20-126
 
 1
 
@@ -2477,16 +3033,20 @@ jour de formation en CHF
 
 1
 812.112-A5
-Annexe 5 à l'article 18a, alinéas 1, 2 et 4 et à l'article 48, alinéa 1
-(état au 01.01.2017)
+Annexe 5 à l’article 18a, alinéas 1, 2 et 4 et à l’article 48, alinéa 1
+(état au 01.01.2021)
 
-Les fournisseurs de prestations remettent en particulier les données suivantes
-à la Direction de la santé publique et de la prévoyance sociale:
+Les fournisseurs de prestations remettent en particulier les données suivantes à
+la Direction de la santé, des affaires sociales et de l’intégration (DSSI):
 Fournisseurs de
 prestations
 
 Données concernant Fréquence et
 les soins hospitaliers délai
+annuelle, trois
+mois après la
+fin de l’année
+civile
 
 Forme
 
@@ -2495,13 +3055,9 @@ Base légale
 1
 
 Fournisseurs de
-statistique des hôpitaux annuelle, trois
-prestations hospita- (OFS)
-mois après la
-lières et maisons de
-fin de l’année
+statistique des hôpiprestations hospita- taux selon les
+lières et maisons de consignes de la DSSI
 naissance
-civile
 
 par voie élec- art. 84a, al. 1,
 tronique
@@ -2530,7 +3086,7 @@ propre
 Fournisseurs de
 données relatives aux
 prestations hospita- prestations selon les
-lières et maisons de directives de l’Office
+lières et maisons de consignes de l’Office
 naissance
 des hôpitaux
 
@@ -2541,8 +3097,7 @@ fin du trimestre
 4
 
 Fournisseurs de
-facturation collective
-prestations hospita- selon les directives de
+factures groupées seprestations hospita- lon les consignes de
 lières et maisons de l’Office des hôpitaux
 naissance
 
@@ -2554,70 +3109,57 @@ tronique
 
 Fournisseurs de
 statistique médicale
-trimestrielle, un par voie élec- art. 84a, al. 1,
-prestations hospita- des hôpitaux par site et mois après la tronique
-lit. f LAMal
-lières et maisons de données complémen- fin du trimestre
+prestations hospita- des hôpitaux selon les
+lières et maisons de consignes de la DSSI
 naissance
-taires sur la psychiatrie
+
+semestrielle,
+trois mois
+après la fin du
+semestre
+
+par voie élec- art. 84a, al. 1,
+tronique
+lit. f LAMal
 
 5a Fournisseurs de
 statistique médicale
-trimestrielle, un par voie élec- art. 127 LSH
-prestations psychia- des hôpitaux par site et mois après la tronique
-triques ambulatoires données complémen- fin du trimestre
-en milieu hospitalier taires sur les cas ambulatoires et les cas de
+semestrielle,
+prestations psychia- des hôpitaux par site et trois mois
+triques ambulatoires données complémen- après la fin du
+en milieu hospitalier taires sur les cas am- semestre
+bulatoires et les cas de
 clinique de jour selon
-les directives de la SAP
-6
-
-Fournisseurs de
-relevé des coûts par
-prestations hospita- cas selon les conlières et maisons de signes de SwissDRG
-naissance
-SA (données par unité
-finale d’imputation)
-
-annuelle, deux par voie élec- art. 127 LSH
-mois après la tronique
-fin de l’année
-civile
-
-2
-
-812.112-A5
-Fournisseurs
-prestations
-
-de Données concernant Fréquence
-les soins hospitaliers délai
-
-et Forme
-
-Base légale
-
-Fournisseurs de
-données sur les coûts
-6a prestations psychia- et sur les revenus par
-triques ambulatoires cas ambulatoire et par
-en milieu hospitalier cas de clinique de jour
-selon les directives de
-la SAP
-
-annuelle,
-quatre mois
-après la fin de
-l’année civile
+les consignes de la
+DSSI
 
 par voie élec- art. 127 LSH
 tronique
 
-Fournisseurs de
-prestations ambula6b prestations psychia- toires en milieu hospitriques ambulatoires talier selon le contrat
-en milieu hospitalier de prestations et les
-directives de la SAP
+2
 
-annuelle, un
+812.112-A5
+Fournisseurs de
+prestations
+
+6
+
+Données concernant Fréquence et
+les soins hospitaliers délai
+
+Forme
+
+Base légale
+
+Fournisseurs de
+comptabilité par unité
+prestations hospita- finale d’imputation
+lières et maisons de avec données sur les
+naissance
+coûts et sur les rentrées financières liées
+ou non à un cas spécifique selon les consignes de la DSSI
+
+annuelle, trois
 mois après la
 fin de l’année
 civile
@@ -2625,50 +3167,109 @@ civile
 par voie élec- art. 127 LSH
 tronique
 
+6a Fournisseurs de
+comptabilité par unité
+prestations psychia- finale d’imputation
+triques ambulatoires avec données sur les
+en milieu hospitalier coûts et sur les rentrées financières liées
+ou non à un cas spécifique selon les consignes de la DSSI
+
+annuelle, trois
+mois après la
+fin de l’année
+civile
+
+par voie élec- art. 127 LSH
+tronique
+
+6b Fournisseurs de
+prestations ambulaprestations psychia- toires en milieu hospitriques ambulatoires talier selon le contrat
+en milieu hospitalier de prestations et les
+consignes de la DSSI
+
+annuelle, trois
+mois après la
+fin de l’année
+civile
+
+par voie élec- art. 127 LSH
+tronique
+
+7
+
 Fournisseurs de
-assurance-qualité (in- selon mandat
-prestations hospita- dicateurs, données
-lières et maisons de relatives à la qualité
+assurance-qualité (indi- selon mandat
+prestations hospita- cateurs, données relalières et maisons de tives à la qualité des
 naissance
-des structures, des
-processus et des résultats)
+structures, des processus et des résultats)
 
 sur papier et art. 127 LSH
 par voie électronique
 
-7
-
 8
+
+Hôpitaux et maisons relevé ITAR_K
+annuelle,
+de naissance réper- (modèle tarifaire inté- quatre mois
+toriés
+gré de la comptabilité après la fin de
+par unité finale d’impu- l’année civile
+tation selon REKOLE®)
+
+par voie élec- art. 15 OCP1,
+tronique
+art. 127 LSH
+
+Fournisseurs de
+prestations
+
+Forme
 
 9
 
-Hôpitaux et maisons relevé ITAR_K
-de naissance réper- (modèle tarifaire intétoriés
-gré de la comptabilité
-par unité finale
-d’imputation selon
-REKOLE®)
+Données concernant Fréquence et
+les soins hospitaliers délai
 
 Hôpitaux et maisons données nécessaires trimestrielle, un par voie élec- art. 127 LSH et
 de naissance réper- pour l’exercice du droit mois après la tronique
 art. 79a LAMAL
 toriés
 de recours du canton fin du trimestre
-selon l’article 79a LAMal
+selon l’article 79a
+LAMal
 
-Fournisseurs de
-statistique des institu10 prestations hospita- tions médico-sociales
-lières et maisons de (OFS)
-naissance
+9a Hôpitaux répertoriés Modèle d’accompagne- 1er octobre
+ment spirituel
+2021 puis dès
+chaque changement
 
 1
 
-annuelle, quatre par voie élec- art. 15 OCP 1,
-mois après la
-tronique
-art. 127 LSH
-fin de l’année
-civile
+Base légale
+
+sur papier ou art. 127 LSH
+par voie électronique
+
+Ordonnance fédérale du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par
+les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (RS 832.104)
+
+3
+
+812.112-A5
+
+9b Hôpitaux répertoriés Rapport d’activité sur
+l’aumônerie hospitalière
+
+annuelle, le
+1er octobre
+
+sur papier ou art. 127 LSH
+par voie électronique
+
+10 Fournisseurs de
+statistique des instituprestations hospita- tions médico-sociales
+lières et maisons de (OFS)
+naissance
 
 annuelle, trois
 mois après la
@@ -2679,32 +3280,23 @@ par voie élec- art. 84a, al. 1,
 tronique
 lit. f LAMAL
 
-Ordonnance fédérale du 3 juillet 2002 sur le calcul des coûts et le classement des prestations par
-les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans l’assurancemaladie (RS 832.104)
-
-3
-
-812.112-A5
-Fournisseurs
-prestations
-
-de Données concernant Fréquence
-les soins hospitaliers délai
-
-et Forme
-
-Base légale
-
-Hôpitaux et maisons état des bâtiments dont tous les trois
-11 de naissance réper- l’hôpital ou la maison ans, à partir du
+11 Hôpitaux et maisons état des bâtiments
+tous les trois
+évaluation se- art. 56 LSH et
+de naissance réper- dont l’hôpital ou la mai- ans, à partir du lon la méart. 18a, al. 1
 toriés
-de naissance est pro- 1er octobre
-priétaire:
+son de naissance est 1er octobre
+thode Stratus, OSH
+propriétaire:
 2019
+remise sous
 - désignation
-- numéro de bâtiment
-- année de construction
-- volume
+forme de fi- numéro de bâtiment
+chier exporté
+- année de construcde Stratus ou
+tion
+de tableau Ex- volume
+cel
 - valeur à neuf (N)
 - valeur à neuf par
 rapport au volume
@@ -2713,20 +3305,9 @@ rapport au volume
 - réfection (annuité)
 - maintenance (annuité)
 - retard d’entretien
-
-évaluation
-art. 56 LSH et
-selon la méart. 18a, al. 1
-thode Stratus, OSH
-remise sous
-forme de fichier exporté
-de Stratus ou
-de tableau
-Excel
-
-12 Hôpitaux et maisons planification des meannuelle, le 1er
+12 Hôpitaux et maisons planification des meannuelle, le
 de naissance réper- sures concernant les
-octobre
+1er octobre
 toriés
 bâtiments (bâtiments
 loués: si ces données
@@ -2743,135 +3324,121 @@ planification
 art. 18a, al. 1 et
 des mesures 2 OSH
 du fournisseur
-de prestations,
-remises sous
-forme de tableau Excel ou
-de rapport
-
-13 Hôpitaux et maisons financement des bâtide naissance réper- ments:
-toriés
-voir chiffre 2
-
-voir chiffre 2
-
-voir chiffre 2
-
-art. 56 LSH et
-art. 18a,
-al. 1 OSH
+de prestations, remises
+sous forme de
+tableau Excel
+ou de rapport
 
 4
 
 812.112-A5
-Fournisseurs
+Fournisseurs de Données concernant
 prestations
+les soins hospitaliers
 
-de Données concernant Fréquence
-les soins hospitaliers délai
+13 Hôpitaux et mai- financement des bâtisons de naissance ments:
+répertoriés
+voir chiffre 2
+14 Hôpitaux et mai- bâtiments loués:
+sons de naissance - bail
+répertoriés
 
-Hôpitaux et maisons bâtiments loués:
-14 de naissance réper- bail
-toriés
+Fréquence et
+délai
+
+Forme
+
+voir chiffre 2
+
+voir chiffre 2 art. 56 LSH et
+art. 18a,
+al. 1 OSH
+
+annuelle, le
+1er octobre
+
+Base légale
+
+art. 56 LSH et
+sur papier
+art. 18a,
+ou par voie al. 2 OSH
+électronique
+
 état des bâtiments:
 - désignation
 - numéro de bâtiment
 - valeur actuelle (A)
 
-et Forme
-
-Base légale
-
-art. 56 LSH et
-annuelle, le 1er sur papier ou art. 18a,
-octobre
-par voie élec- al. 2 OSH
-tronique
 tous les trois
-ans, à partir du
-1er octobre
-2019
-
-données supplémentaires, si fournies par le
+évaluation
+ans, à partir du selon la mé1er octobre 2019 thode Stratus, remise
+sous forme
+données supplémende fichier extaires, si fournies par le
+porté de
 bailleur ou la bailleresse:
+Stratus ou
 - année de construction
+de tableau
 - volume
+Excel
 - valeur à neuf (N)
-- valeur à neuf par
-rapport au volume
-- valeur actuelle / valeur à neuf (A/N)
+- valeur à neuf par rapport au volume
+- valeur actuelle / valeur
+à neuf (A/N)
 - réfection (annuité)
 - maintenance (annuité)
 - retard d’entretien
+15 Hôpitaux et mai- part de la rémunération
+sons de naissance imputée aux coûts d’inrépertoriés
+vestissement
 
-évaluation
-selon la méthode Stratus,
-remise sous
-forme de fichier exporté
-de Stratus ou
-de tableau
-Excel
+annuelle, le
+1er octobre
 
-15 Hôpitaux et maisons part de la rémunération annuelle, le 1er calcul de
-art. 56 LSH
-de naissance réper- imputée aux coûts
-octobre
-l’hôpital ou de
-toriés
-d’investissement
-la maison de
-naissance
-16 Hôpitaux et maisons gestion du cycle de vie: annuelle, le 1er
-de naissance réper- besoin de refinanceoctobre
-toriés
-ment des autres éléments de
+16 Hôpitaux et mai- gestion du cycle de vie: annuelle, le
+sons de naissance besoin de refinancement 1er octobre
+répertoriés
+des autres éléments de
 l’infrastructure
 
 calcul de
+art. 56 LSH
+l’hôpital ou
+de la maison
+de naissance
+calcul de
 art. 56 LSH et
-l’hôpital ou de art. 18a,
-la maison de al. 3 OSH
-naissance
+l’hôpital ou art. 18a,
+de la maison al. 3 OSH
+de naissance
 
-5
-
-812.112-A5
-Données concernant Fréquence et
-la formation et le
-délai
-perfectionnement
-
-Forme
-
-Base légale
-
-Fournisseurs de
-plan des postes de
-annuelle, quatre par voie
-17 prestations hospita- soins et d’assistance mois avant la fin électronique art. 127 LSH
-lières
-ainsi que des profes- de l’année civile
-sions de la santé médico-techniques et
-médico-thérapeutiques
-non universitaires
-Fournisseurs de
-prestation de formation annuelle, deux par voie
-18 prestations hospita- effectivement fournie mois après la fin électronique art. 127 LSH
-lières
+17 Fournisseurs de plan des postes de soins annuelle, quatre par
+voie art. 127 LSH
+prestations hospi- et d’assistance ainsi que mois avant la fin électronique
+talières
+des professions de la de l’année civile
+santé
+médico-techniques et médico-thérapeutiques non universitaires
+18 Fournisseurs de prestation de formation annuelle, deux par
+voie art. 127 LSH
+prestations hospi- effectivement fournie
+mois après la fin électronique
+talières
 de l’année civile
 
 1
 
 812.112-A6
 
-Annexe 6 à l'article 48, alinéa 2
-(état au 01.01.2017)
+Annexe 6 à l’article 48, alinéa 2
+(état au 01.01.2021)
 
 Les fournisseurs de prestations de sauvetage remettent les données suivantes
-à la Direction de la santé publique et de la prévoyance sociale:
+à la Direction de la santé, des affaires sociales et de l’intégration:
 Données concernant le sauvetage
 rapport de gestion comprenant les
-comptes annuels (bilan, compte de
-résultat, tableau des flux de trésorerie,
+comptes annuels (bilan, compte de résultat, tableau des flux de trésorerie,
 état du capital propre, annexe) et rapport annuel
 comptabilité par centre de coûts
 
@@ -2890,36 +3457,47 @@ par voie électronique
 Base légale
 art. 127 LSH
 
-quatre mois après par voie élecla clôture des
-tronique
+quatre mois après
+la clôture des
 comptes annuels
-relevé des coûts des trois dernières
-tous les trois fin mai
-par voie élecannées
+relevé des coûts des trois dernières an- tous les trois fin mai
+nées
 ans
-tronique
-assurance-qualité (indicateurs, données
+assurance qualité (indicateurs, données
 selon mandat
-sur papier et
 relatives à la qualité des structures, des
-par voie élecprocessus et des résultats)
-tronique
+processus et des résultats)
 données relatives aux interventions non trimestrielle un mois après le
-par voie élecenregistrées dans le système AVANTI
-bouclement trimes- tronique
-(selon contrat de prestations)
-triel
+enregistrées dans le système AVANTI
+bouclement tri(selon contrat de prestations)
+mestriel
 informations relatives au personnel, aux annuelle
-trois mois après la par voie élecsites et aux véhicules (selon contrat de
+trois mois après la
+sites et aux véhicules (selon contrat de
 clôture des
-tronique
 prestations)
 comptes annuels
-controlling (y c. statistique du personnel) trimestrielle un mois après le
-par voie élecet plan des postes pour l'application des
-bouclement trimes- tronique
-art. 31 à 40
-triel
+contrôle de gestion (y c. statistique du
+trimestrielle un mois après le
+personnel) et plan des postes pour l'apbouclement triplication des art. 31 à 40
+mestriel
+
+par voie électronique
+
+art. 127 LSH
+
+par voie électronique
+sur papier et
+par voie électronique
+par voie électronique
+
+art. 127 LSH
+
+par voie électronique
+
+art. 127 LSH
+
+par voie électronique
 
 art. 127 LSH
 
@@ -2927,23 +3505,18 @@ Données concernant la formation et Fréquence
 le perfectionnement
 plan des postes de soins et d’assistance annuelle
 ainsi que des professions de la santé
-médico-techniques et médicothérapeutiques non universitaires
+médico-techniques et médico-thérapeutiques non universitaires
 prestation de formation effectivement
 annuelle
 fournie
+
+Forme
 
 Base légale
 
 annuelle
 
 Délai
-
-Forme
-
-art. 127 LSH
-art. 127 LSH
-
-art. 127 LSH
 
 art. 127 LSH
 
