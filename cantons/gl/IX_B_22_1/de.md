@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX B/22/1"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/22/1/versions/1658/show_as_json"
+version: "2021-01-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20B/22/1/versions/2203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6738"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern
 
 (Gastgewerbegesetz)
 
-Vom 03.05.1998 (Stand 01.09.2014)
+Vom 03.05.1998 (Stand 01.01.2021)
 
 (Erlassen von der Landsgemeinde am 3. Mai 1998)
 
@@ -160,15 +160,7 @@ Vom 03.05.1998 (Stand 01.09.2014)
 
 <sup>1</sup> Wer gegen Entgelt Gäste beherbergt, hat von jedem Gast bei dessen Ankunft gemäss den einschlägigen Vorschriften einen Meldeschein ausfüllen zu lassen und denselben der Kantonspolizei und den weiteren berechtigten Behörden zur Verfügung zu stellen. \*
 
-###### Art. 18 Spiel und Wette
-
-<sup>1</sup> Glücksspielunternehmungen richten sich nach den Bestimmungen der eidgenössischen Lotteriegesetzgebung.
-
-<sup>2</sup> Der Regierungsrat erlässt für das Aufstellen von Spielautomaten sowie für die Eröffnung und den Betrieb von Spielsalons und ähnlichen Lokalen besondere Bestimmungen[^1], insbesondere zum Schutze der Jugend und zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
-
-<sup>3</sup> Das Aufstellen von Spielautomaten sowie die Eröffnung und der Betrieb von Spielsalons und ähnlichen Lokalen werden durch das Departement nach Anhören des Gemeinderates bewilligt.
-
-<sup>4</sup> Für den Betrieb ist eine jährliche Gebühr zu entrichten, deren Höhe das Departement festsetzt.[^2]
+###### Art. 18 \* …
 
 # 3. Kleinhandel mit gebrannten Wassern
 
@@ -230,7 +222,7 @@ Vom 03.05.1998 (Stand 01.09.2014)
 
 <sup>1</sup> Gegen Verfügungen des Gemeinderates und des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
 
-<sup>2</sup> Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^3] der Beschwerde an das Verwaltungsgericht.
+<sup>2</sup> Verfügungen und Entscheide des Regierungsrates unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^1] der Beschwerde an das Verwaltungsgericht.
 
 <sup>3</sup> Die Beschwerdeinstanz gegenüber raumwirksamen Verfügungen, die in koordinierten Verfahren zu erlassen sind, bestimmt sich nach dem Raumentwicklungs- und Baugesetz. \*
 
@@ -246,7 +238,7 @@ Vom 03.05.1998 (Stand 01.09.2014)
 
 ###### Art. 28 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat setzt das Inkrafttreten fest. Datum des Inkrafttretens: 1. Januar 1999[^4]
+<sup>1</sup> Der Regierungsrat setzt das Inkrafttreten fest. Datum des Inkrafttretens: 1. Januar 1999[^2]
 
 SBE VII/1 42
 
@@ -262,6 +254,7 @@ SBE VII/1 42
 | 02.05.2010 | 01.07.2011 | Art. 25 Abs. 3 | eingefügt | SBE XI/5 382 |
 | 06.05.2012 | 01.01.2013 | Art. 9 Abs. 1, a. | geändert | SBE XII/4 282 |
 | 04.05.2014 | 01.09.2014 | Art. 7 Abs. 2 | geändert | SBE 2014 41 |
+| 23.09.2020 | 01.01.2021 | Art. 18 | aufgehoben | SBE 2020 43 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,9 +267,8 @@ SBE VII/1 42
 | Art. 9 Abs. 1, a. | 06.05.2012 | 01.01.2013 | geändert | SBE XII/4 282 |
 | Art. 10 Abs. 1, a. | 02.05.2010 | 02.05.2010 | geändert | SBE XI/5 324 |
 | Art. 17 Abs. 1 | 04.05.2008 | 01.07.2008 | geändert | SBE X/7 479 |
+| Art. 18 | 23.09.2020 | 01.01.2021 | aufgehoben | SBE 2020 43 |
 | Art. 25 Abs. 3 | 02.05.2010 | 01.07.2011 | eingefügt | SBE XI/5 382 |
 
-[^1]: GS IX B/22/7
-[^2]: GS IX B/22/8
-[^3]: GS III G/1
-[^4]: B des RR vom 11. Mai 1998
+[^1]: GS III G/1
+[^2]: B des RR vom 11. Mai 1998
