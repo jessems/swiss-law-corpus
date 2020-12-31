@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "811.100"
-title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
+title: "Verordnung über die Ausübung der Gesundheitsberufe"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/183120/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193050/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "pdf"
 ---
@@ -12,18 +12,19 @@ format: "pdf"
 811.100
 
 Verordnung
-über die Ausübung und Beaufsichtigung der
-Gesundheitsberufe
-vom 18.03.2009 (Stand 01.03.2020)
+über die Ausübung der Gesundheitsberufe *
+vom 18.03.2009 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen die Bestimmungen des Bundesgesetzes über die universitären
 Medizinalberufe vom 23. Juni 2006 (MedBG);
 eingesehen die Bestimmungen des Bundesgesetzes über die Psychologieberufe vom 18. März 2011 (PsyG);
-eingesehen den dritten, vierten und elften Titel des Gesundheitsgesetzes
-vom 14. Februar 2008 (GG);
-auf Antrag des Departements für Gesundheit, Sozialwesen und Energie, *
-verordnet:
+eingesehen die Bestimmungen des Bundesgesetzes über die Gesundheitsberufe (GesBG) vom 30. September 2016;
+eingesehen die Bestimmungen des Gesundheitsgesetzes vom 12. März
+2020 (GG);
+auf Antrag des für die Gesundheit zuständigen Departements,
+*
+verordnet: 1)
 
 1 Allgemeine Grundsätze
 Art. 1
@@ -31,20 +32,24 @@ Art. 1
 
 Liste der Gesundheitsberufe
 
-Die Gesundheitsberufe umfassen:
+Die der Bewilligungspflicht unterliegenden Gesundheitsberufe umfassen: *
 
-a)
+a) * die Medizinalberufe im Sinne des Bundesgesetzes über die Medizinalberufe (MedBG), nämlich: Arzt, Zahnarzt, Chiropraktiker, Apotheker;
+b) * die Psychologieberufe im Sinne des Bundesgesetzes über die
+Psychologieberufe (PsyG), nämlich: Psychologe-Psychotherapeut;
+c) * die Gesundheitsberufe im Sinne des Bundesgesetzes über die Gesundheitsberufe (GesBG), nämlich: Pflegefachmann, Physiotherapeut, Osteopath, Ergotherapeut, Hebamme, Ernährungsberater, Optometrist;
+1)
 
-die Medizinalberufe im Sinne des MedBG, nämlich: Arzt, Zahnarzt,
-Chiropraktiker, Apotheker;
-b) * die übrigen Gesundheitsberufe im Sinne des GG, nämlich: Ambulanzpersonal, Ernährungsberater, Drogist, Ergotherapeut, Dentalhygieniker, Pflegefachperson, Logopäde-Orthophonist, Optiker, Optometrist
-Osteopath, Fusspfleger-Podologe, Physiotherapeut, PsychologePsychotherapeut, Hebamme.
-
+In der vorliegenden Verordnung gilt jede Bezeichnung der Person, des Status oder der
+Funktion in gleicher Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
 
 1
 
 811.100
+d) * die übrigen Gesundheitsberufe im Sinne des Gesundheitsgesetzes
+(GG), nämlich: Ambulanzpersonal, Drogist, Dentalhygieniker, Logopäde-Orthophonist, Naturheilpraktiker, Optiker, Fusspfleger-Podologe.
+
 2 Ausübung der Gesundheitsberufe
 2.1 Medizinalberufe
 Art. 2
@@ -82,6 +87,9 @@ und kann nötigenfalls die Aufsichtskommission der Gesundheitsberufe
 Grundsätzlich ist in derselben Praxis nur eine Vollzeitstelle eines Assistenten zugelassen; das Departement kann nach Stellungnahme der Aufsichtskommission Ausnahmen gewähren, wenn es die Umstände rechtfertigen.
 3
 
+2
+
+811.100
 Art. 4
 
 Bedingungen für das Ausstellen einer Bewilligung
@@ -89,9 +97,6 @@ Bedingungen für das Ausstellen einer Bewilligung
 Die Bewilligung zur Ausübung eines Medizinalberufs wird vom Departement zu den Bedingungen ausgestellt, wie sie im MedBG festgelegt sind.
 1
 
-2
-
-811.100
 Der Weiterbildungstitel ist nicht erforderlich für die Ärzte und Chiropraktiker, die im Rahmen ihrer Weiterbildung eine Bewilligung als Assistenten
 besitzen.
 2
@@ -494,268 +499,106 @@ Die vorgesehene Anforderung im vorhergehenden Abschnitt ist ab dem 1.
 Januar 2013 bindend.
 2
 
-Art. 27
-
-Psychologen-Psychotherapeuten
-
-Die Bewilligung zur selbstständigen Berufsausübung als PsychologePsychotherapeut wird vom Departement gemäss den Bedingungen des
-PsyG ausgestellt. *
+Art. 26b * Naturheilpraktikerinnen und Naturheilpraktiker
+Die Bewilligung zur Ausübung des Berufs als Naturheilpraktikerin oder Naturheilpraktiker wird Personen erteilt, die das eidgenössische Diplom in Naturheilkunde besitzen. Die Berufsbezeichnung ist geschützt.
 1
 
-Das Departement kann zu Beginn jeder Amtsperiode die Mitglieder der
-Subkommission der Aufsichtskommission bestehend aus Experten bestimmen. Diese beurteilt auf Anfrage der Dienststelle für Gesundheitswesen die
-Ausbildung und Berufserfahrung der Psychotherapeuten, welche im Kanton
-Wallis eine Bewilligung zur Berufsausübung beantragen. *
+Eine Naturheilpraktikerin oder ein Naturheilpraktiker kann nur Leistungen
+erbringen, für die sie oder er entsprechend ausgebildet ist und über die nötige Erfahrung verfügt.
 2
 
-Das Departement kann die Subkommission zu anderen Fragen der Berufsausübung zu Rate ziehen. *
+Naturheilpraktikerinnen und Naturheilpraktiker sind befugt, eine individuelle Diagnose vorzunehmen, die sicherstellt, dass mit alternativmedizinischen
+Therapiemitteln wirksam gearbeitet werden kann.
 3
+
+Naturheilpraktikerinnen und Naturheilpraktikern ist es untersagt, offizielle
+Bescheinigungen und Gutachten auszustellen, die in die Zuständigkeit von
+Ärztinnen und Ärzten fallen, einschliesslich Bescheinigungen über Arbeitsunfähigkeit.
+4
 
 11
 
 811.100
-3 Aufsicht über die Gesundheitsberufe
-3.1 Aufsichtskommission
-Art. 28
+Art. 27
 
-Kommission
+Psychologen-Psychotherapeuten
 
-Die Aufsichtskommission ist insbesondere damit beauftragt, Disziplinarverfahren gegen Gesundheitsfachpersonen zu untersuchen und dem Departement eine Stellungnahme zu allen Fragen abzugeben, die mit den Gesundheitsberufen zusammenhängen. Sie kann überdies einen Entscheid
-fällen, wenn das Gesetz sie dazu ermächtigt.
+Die Psychologen-Psychotherapeuten im Sinne vom Bundesgesetz über
+die Psychologieberufe, die eine berufliche Tätigkeit ausüben wollen, müssen eine Berufsausübungsbewilligung erhalten. Die Berufsbezeichnung ist
+geschützt. Das Departement ist zuständig um die Bewilligungen zur Berufsausübung auszustellen. *
 1
 
-Der Staatsrat ernennt zu Beginn jeder Amtsperiode die Mitglieder der Aufsichtskommission, die sich wie folgt zusammensetzt:
+Die Psychologen-Psychotherapeuten in Weiterbildung müssen auch eine
+Berufsausübungsbewilligung besitzen, um unter der Anleitungen und Überwachung von einem anerkannten bewilligten Psychologe-Psychotherapeut
+oder Psychiater ausüben zu können. Das Departement ist zuständig, um
+die Bewilligungen zur Berufsausübung auszustellen. *
 2
 
-a)
-
-b)
-
-ständige Mitglieder:
-1.
-drei Vertreter der Medizinalberufe;
-2.
-drei Vertreter der übrigen Gesundheitsberufe;
-3.
-drei Vertreter der Patienten;
-4.
-ein Jurist.
-nicht ständiges Mitglied:
-5.
-eine Gesundheitsfachperson, die den Beruf der fraglichen Person ausübt.
-
-Er bestimmt aus der Mitte der ständigen Mitglieder den Präsidenten der
-Aufsichtskommission, der Jurist sein muss. Er ernennt zudem einen Stellvertreter für jedes ständige Mitglied.
+Das Departement kann die Zuständigkeit für die Erteilung von Berufsausübungsbewilligungen an Gesundheitseinrichtungen mit öffentlichem Auftrag
+delegieren. *
 3
 
-Die Aufsichtskommission organisiert sich selbst. Das Sekretariat wird von
-einem Juristen französischer Sprache und einem Juristen deutscher Sprache geführt, die nicht der Kommission angehören.
-4
+3…*
+3.1 … *
+Art. 28 *
 
-Der Staatsrat kann ihr eine oder mehrere Subkommissionen anschliessen, um spezielle Aufgaben zu erfüllen.
-5
+…
 
-Art. 29
-1
+Art. 29 *
 
-Die Aufsichtskommission ist insbesondere zuständig für:
+…
 
-a)
-b)
+Art. 30 *
+
+…
+
+Art. 31 *
+
+…
+
+Art. 32 *
+
+…
+
+3.2 … *
+Art. 33 *
+
+…
+
+Art. 34 *
+
+…
 
 12
 
-Befugnisse
-
-die Behandlung von Beschwerden wegen einer beruflichen Verfehlung;
-die Behandlung von Beschwerden wegen einer Verletzung der Patientenrechte;
-
 811.100
-c)
+Art. 35 *
 
-d)
-e)
-f)
-g)
-h)
+…
 
-die Behandlung von Konflikten zwischen Gesundheitsfachpersonen,
-sofern sie nicht in die Zuständigkeit einer anderen Instanz oder von
-Berufsverbänden fällt;
-die Stellungnahme zur Verweigerung, zum Entzug oder zur Einschränkung einer Berufsausübungsbewilligung;
-die Festlegung der zulässigen Usanzen im Bereich der Werbung und
-des Patronats von Anlässen;
-die Anerkennung der Diplome und der Gleichwertigkeit der Spezialistentitel, falls keine andere Instanz dafür zuständig ist;
-die Übernahme der medizinischen Dossiers eines Praktikers, der
-verstirbt oder nicht mehr in der Lage ist, sie aufzubewahren;
-den Entscheid über die Aufhebung von Zwangsmassnahmen.
+Art. 36 *
 
-Sie kann überdies auf Begehren des Departements veranlasst werden,
-jede sonstige Frage zur Aufsicht über die Gesundheitsberufe zu prüfen.
-2
+…
 
-Art. 30
+Art. 37 *
 
-Amtsgeheimnis
+…
 
-Die Mitglieder der Aufsichtskommission sowie ihre Stellvertreter sind verpflichtet, die Tatsachen geheim zu halten, von denen sie im Rahmen der
-Kommissionstätigkeiten Kenntnis erlangen.
-1
+Art. 38 *
 
-Art. 31
+…
 
-Plenarsitzung
+Art. 39 *
 
-Die ständigen Mitglieder, die nicht ständigen Mitglieder sowie ihre Stellvertreter versammeln sich einmal pro Jahr, um dem Staatsrat einen Tätigkeits bericht zu erstatten und jegliche Fragen zur Aufsicht über die Gesundheitsberufe oder zur Funktionsweise der Kommission zu prüfen.
-1
+…
 
-Art. 32
+Art. 40 *
 
-Finanzierung
+…
 
-Das Departement garantiert das Defizit der Aufsichtskommission für die
-Kosten, die mit dem Vollzug der vorliegenden Verordnung verbunden sind.
-Es legt die Modalitäten der Finanzierung der Aufsichtskommission näher
-fest, insbesondere hinsichtlich der Entschädigung der Mitglieder und des
-Entgelts für die Experten.
-1
+Art. 41 *
 
-2
-
-Für die Gebühren, Kosten und Auslagen bleibt Artikel 51 vorbehalten.
-
-13
-
-811.100
-3.2 Verfahren vor der Aufsichtskommission
-Art. 33
-
-Anrufung
-
-Die Aufsichtskommission kann auf Begehren des Departements von
-Amtes wegen, auf Beschwerde oder auf schriftliche Anzeige hin tätig werden, auch wenn es sich um allfällige Verletzungen der Patientenrechte handelt.
-1
-
-Art. 34
-
-Fristen
-
-Die in Artikel 46 MedBG vorgesehenen Verjährungsfristen sind auf das
-Disziplinarverfahren anwendbar, das mit der Aufsicht über die Gesundheitsberufe verbunden ist.
-1
-
-Art. 35
-
-Unbegründete Beschwerden
-
-Die Aufsichtskommission kann das Eintreten auf offensichtlich unbegründete Beschwerden oder Anzeigen ablehnen.
-1
-
-2
-
-Sie informiert dann das Departement und die betreffenden Parteien.
-
-Art. 36
-
-Verhältnis zum Mediator
-
-Wenn die Aufsichtskommission zur Auffassung gelangt, dass sich ein Fall
-gut für eine Mediation eignen würde, schlägt sie dem Beschwerdeführer
-vor, sich zunächst an den Mediator zu wenden.
-1
-
-Falls der Beschwerdeführer den Weg der Mediation akzeptiert, wird die
-Beschwerde an den Mediator weitergeleitet.
-2
-
-Art. 37
-
-Untersuchung
-
-Die allenfalls notwendige Untersuchung wird von einem Ausschuss der
-Aufsichtskommission durchgeführt. Der Präsident entscheidet je nach den
-Umständen über die Zusammensetzung des Ausschusses.
-1
-
-Die Angelegenheit wird sodann von der Kommission geprüft, die beschlussfähig ist, wenn fünf ihrer Mitglieder anwesend sind.
-2
-
-14
-
-811.100
-Art. 38
-
-Parteistellung
-
-In den Angelegenheiten, welche die Aufhebung von Zwangsmassnahmen
-oder eine angebliche Verletzung eines Patientenrechts beinhalten, kommt
-dem Beschwerdeführer und der darin verwickelten Gesundheitsfachperson
-Parteistellung zu.
-1
-
-Falls bedeutende öffentliche oder private Interessen zu wahren sind, kann
-die Anhörung der Parteien oder der Zeugen in Abwesenheit der Gegenpartei erfolgen. Letztere hat dann die Möglichkeit, das Anhörungsprotokoll zur
-Kenntnis zu nehmen.
-2
-
-In den anderen Verfahren nimmt einzige die betreffende Gesundheitsfachperson Parteistellung ein.
-3
-
-Falls eine Angelegenheit eine mögliche berufliche Verfehlung beinhaltet,
-wird der Beschwerdeführer oder, wenn es die Aufsichtskommission für
-angebracht ansieht, der Urheber der Anzeige kurz über den Verlauf und
-den Ausgang des Verfahrens informiert.
-4
-
-Art. 39
-
-Vormeinung
-
-Die Aufsichtskommission beschliesst ihre Vormeinung mit der Mehrheit
-der anwesenden Mitglieder; bei Stimmengleichheit trifft der Präsident den
-Stichentscheid.
-1
-
-Die Vormeinung zuhanden des Departements enthält einen Vorschlag zur
-Einstellung oder Sanktionierung, wenn es um ein Verfahren geht, das eine
-berufliche Verfehlung, eine Verletzung eines Patientenrechts oder eine Frage der Werbung betrifft.
-2
-
-Falls die Kommission vom Departement angegangen wurde, um die Möglichkeit der Verweigerung, des Entzugs oder der Einschränkung einer Berufsausübungsbewilligung zu prüfen, so enthält die Vormeinung die Stellungnahme der Kommission zu dieser Frage.
-3
-
-Wenn die Kommission dazu aufgerufen ist, sich mit der Anerkennung eines Diploms oder der Gleichwertigkeit eines Spezialistentitels zu befassen,
-enthält ihre Vormeinung ebenfalls ihre diesbezügliche Stellungnahme.
-4
-
-Art. 40
-
-Entscheide
-
-Die Aufsichtskommission fällt ihre Entscheide mit der Mehrheit der anwesenden Mitglieder; bei Stimmengleichheit trifft der Präsident den Stichentscheid.
-1
-
-15
-
-811.100
-Sie entscheidet unverzüglich über Gesuche um die Aufhebung von
-Zwangsmassnahmen.
-2
-
-In wenig schwerwiegenden Fällen im Sinne von Artikel 82 Absatz 3 GG
-kann die Kommission selbst die gesetzlich vorgesehenen Sanktionen aussprechen.
-3
-
-Die Entscheide der Kommission können beim Departement mit einer Beschwerde angefochten werden.
-4
-
-Art. 41
-
-VVRG
-
-Im Übrigen verfährt die Kommission nach den Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege vom
-6. Oktober 1976 (VVRG).
-1
+…
 
 3.3 … *
 Art. 42 *
@@ -786,39 +629,13 @@ Art. 48 *
 
 …
 
-16
+13
 
 811.100
 4 Übergangs- und Schlussbestimmungen
-Art. 49
+Art. 49 *
 
-Gebühren, Kosten und Auslagen
-
-Die Leistungen, die das Departement oder die Aufsichtskommission, ihre
-Subkommissionen und der(die) Mediator(en) in Anwendung der vorliegenden Verordnung erbringen, insbesondere für die Erteilung von Bewilligungen und für andere Verfügungen, für Inspektionen und Kontrollen, sowie
-die Kosten und Auslagen, die durch ein Verfahren verursacht wurden, können Gegenstand einer Gebühr bilden, dessen Betrag vom Staatsrat auf
-dem Weg eines Beschlusses festgelegt wird, unter Vorbehalt von Absatz 2.
-1
-
-Die Fälle, die von der Aufsichtskommission bezüglich allfälliger Verletzungen von Patientenrechten untersucht werden, sind für die Patienten grundsätzlich unentgeltlich, vorbehalten bleibt leichtfertiges oder mutwilliges Verhalten. *
-2
-
-Für Gesundheitsfachpersonen wird die erhobene Gebühr für die von der
-Kommission erteilten Entscheide nach Umfang und Schweregrad der
-Rechtssachen festgesetzt: *
-3
-
-a)
-b)
-c)
-
-bis zu 500 Franken für einfache Rechtssachen;
-500 bis 1'000 Franken für gewöhnliche Rechtssachen;
-1'000 bis 2'000 Franken für komplexe Rechtssachen.
-
-Die Kosten der Expertise werden der Gebühr hinzugefügt.
-Wenn keine Verletzung der Berufspflichten vorliegt, wird keine Gebühr erhoben. *
-4
+…
 
 Art. 50
 
@@ -837,9 +654,6 @@ Die Gesundheitsfachpersonen, die nach dem Gesundheitsgesetz von
 um eine Bewilligung zur unselbständigen Berufsausübung zu erlangen.
 1
 
-17
-
-811.100
 Art. 52
 
 Inkrafttreten
@@ -850,7 +664,21 @@ Das Departement ist mit dem Vollzug der vorliegenden Verordnung beauftragt.
 Sie wird im Amtsblatt veröffentlicht, und tritt gleichzeitig mit dem Gesund heitsgesetz vom 14. Februar 2008 in Kraft.
 2
 
-18
+T1 Übergangsbestimmung der Änderung vom 16.06.2020 *
+Art. T1-1 *
+Personen, die Naturheilkunde praktizieren und die Voraussetzungen von
+Artikel 26b Absatz 1 erfüllen, müssen sich innerhalb von sechs Monaten
+nach Inkrafttreten des Artikels 26b anmelden; sie müssen innerhalb von
+zwölf Monaten ein Gesuch für eine Bewilligung zur Berufsausübung einreichen.
+1
+
+Personen, die Naturheilkunde praktizieren und die Voraussetzungen des
+Artikels 26b Absatz 1 nicht erfüllen, müssen innerhalb von sechs Monaten
+nach Inkrafttreten des Artikels 26b ihre Bezeichnung so ändern, dass eine
+Verwechslung mit Naturheilpraktikerinnen und Naturheilpraktikern ausgeschlossen ist.
+2
+
+14
 
 811.100
 
@@ -881,6 +709,32 @@ Beschluss
 25.10.2017
 08.08.2018
 20.11.2019
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+16.06.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 
 Inkrafttreten
 01.07.2009
@@ -908,6 +762,32 @@ Inkrafttreten
 01.01.2018
 01.10.2018
 01.03.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -935,6 +815,32 @@ Art. 49 Abs. 3
 Art. 49 Abs. 4
 Art. 16a
 Art. 26 Abs. 4
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
+Art. 26b
+Art. 27 Abs. 1
+Art. 27 Abs. 2
+Art. 27 Abs. 3
+Titel T1
+Art. T1-1
+Erlasstitel
+Ingress
+Titel 3
+Titel 3.1
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Titel 3.2
+Art. 33
+Art. 34
+Art. 35
+Art. 36
 
 Änderung
 Erstfassung
@@ -962,6 +868,32 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 18/2009
@@ -989,17 +921,94 @@ BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 33/2018
 RO/AGS 2019-104
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
 
-19
+15
+
+811.100
+Beschluss
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+
+16
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 49
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+Quelle Publikation
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
 
 811.100
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Ingress
+Ingress
+Ingress
+Art. 1 Abs. 1
+Art. 1 Abs. 1, a)
 Art. 1 Abs. 1, b)
 Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, b)
+Art. 1 Abs. 1, c)
+Art. 1 Abs. 1, d)
 Art. 11 Abs. 2
 Art. 16a
 Art. 21 Abs. 2
@@ -1007,9 +1016,30 @@ Art. 24 Abs. 1
 Art. 26
 Art. 26 Abs. 4
 Art. 26a
+Art. 26b
+Art. 27 Abs. 1
 Art. 27 Abs. 1
 Art. 27 Abs. 2
+Art. 27 Abs. 2
 Art. 27 Abs. 3
+Art. 27 Abs. 3
+Titel 3
+Titel 3.1
+Art. 28
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Titel 3.2
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
 Titel 3.3
 Art. 42
 Art. 43
@@ -1018,17 +1048,20 @@ Art. 45
 Art. 46
 Art. 47
 Art. 48
-Art. 49 Abs. 2
-Art. 49 Abs. 3
-Art. 49 Abs. 4
-
-20
 
 Beschluss
 18.03.2009
+25.11.2020
 18.12.2013
+16.06.2020
+25.11.2020
+16.06.2020
+16.06.2020
 16.12.2010
 18.12.2013
+16.06.2020
+16.06.2020
+16.06.2020
 18.12.2013
 08.08.2018
 18.12.2013
@@ -1036,9 +1069,30 @@ Beschluss
 18.12.2013
 20.11.2019
 16.12.2010
+16.06.2020
 18.12.2013
+16.06.2020
 18.12.2013
+16.06.2020
 18.12.2013
+16.06.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
+25.11.2020
 23.08.2017
 23.08.2017
 23.08.2017
@@ -1047,15 +1101,20 @@ Beschluss
 23.08.2017
 23.08.2017
 23.08.2017
-25.10.2017
-25.10.2017
-25.10.2017
 
 Inkrafttreten
 01.07.2009
+01.01.2021
 01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2011
 01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2014
 01.10.2018
 01.01.2014
@@ -1063,12 +1122,30 @@ Inkrafttreten
 01.01.2014
 01.03.2020
 01.01.2011
+01.01.2021
 01.01.2014
+01.01.2021
 01.01.2014
+01.01.2021
 01.01.2014
-01.01.2018
-01.01.2018
-01.01.2018
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2018
 01.01.2018
 01.01.2018
@@ -1084,32 +1161,66 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
 eingefügt
 geändert
 geändert
 totalrevidiert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 eingefügt
-eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 Quelle Publikation
 BO/Abl. 18/2009
+RO/AGS 2020-117
 BO/Abl. 52/2013
+RO/AGS 2020-046
+RO/AGS 2020-117
+RO/AGS 2020-046
+RO/AGS 2020-046
 BO/Abl. 2/2011
 BO/Abl. 52/2013
+RO/AGS 2020-046
+RO/AGS 2020-046
+RO/AGS 2020-046
 BO/Abl. 52/2013
 BO/Abl. 33/2018
 BO/Abl. 52/2013
@@ -1117,9 +1228,30 @@ BO/Abl. 52/2013
 BO/Abl. 52/2013
 RO/AGS 2019-104
 BO/Abl. 2/2011
+RO/AGS 2020-046
 BO/Abl. 52/2013
+RO/AGS 2020-046
 BO/Abl. 52/2013
+RO/AGS 2020-046
 BO/Abl. 52/2013
+RO/AGS 2020-046
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
+RO/AGS 2020-117
 BO/Abl. 47/2017
 BO/Abl. 47/2017
 BO/Abl. 47/2017
@@ -1128,6 +1260,48 @@ BO/Abl. 47/2017
 BO/Abl. 47/2017
 BO/Abl. 47/2017
 BO/Abl. 47/2017
+
+17
+
+811.100
+Element
+Art. 49
+Art. 49 Abs. 2
+Art. 49 Abs. 3
+Art. 49 Abs. 4
+Titel T1
+Art. T1-1
+
+18
+
+Beschluss
+25.11.2020
+25.10.2017
+25.10.2017
+25.10.2017
+16.06.2020
+16.06.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2018
+01.01.2018
+01.01.2018
+01.01.2021
+01.01.2021
+
+Änderung
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+Quelle Publikation
+RO/AGS 2020-117
 BO/Abl. 44/2017
 BO/Abl. 44/2017
 BO/Abl. 44/2017
+RO/AGS 2020-046
+RO/AGS 2020-046
