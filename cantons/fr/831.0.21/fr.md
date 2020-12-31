@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.21"
 title: "Verordnung über die Errichtung eines kantonalen Sozialfonds"
 lang: "fr"
-version: "2010-05-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/5553/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/831.0.21/versions/6694/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6255"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la création d'un Fonds cantonal de l'action sociale
 
-du 05.12.2006 (version entrée en vigueur le 01.05.2010)
+du 05.12.2006 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -49,14 +49,14 @@ Arrête:
 
 <sup>1</sup> Le Fonds est alimenté par:
 
-- a) le produit des taxes relevant de la loi sur les loteries attribué à la Direction de la santé et des affaires sociales (ci-après: la Direction), au maximum jusqu'à concurrence du montant fixé dans l'ordonnance relative à la constitution du Fonds des taxes sur les loteries;
+- a) la part des bénéfices nets de la Société de la Loterie de la Suisse romande visée par l'ordonnance concernant la répartition des bénéfices nets de la Société de la Loterie de la Suisse romande, soit 500'000 francs annuellement;
 - b) les legs et dons consentis en sa faveur;
 - c) le produit de la fortune du Fonds;
 - d) toutes les autres ressources qui peuvent lui être affectées.
 
 ###### Art. 4 Utilisation du Fonds
 
-<sup>1</sup> La Direction décide de l'octroi et du montant de la subvention au sens de l'article 2 let. b.
+<sup>1</sup> La Direction décide de l'octroi et du montant de la subvention au sens de l'article 2 al. 1 let. b.
 
 <sup>2</sup> Elle soumet au Conseil d'Etat, pour approbation, les décisions d'octroi de subvention d'un montant supérieur à 50'000 francs.
 
@@ -72,9 +72,9 @@ Arrête:
 
 ###### Art. 6 Bénéficiaires
 
-<sup>1</sup> Seules les institutions sociales privées ayant leur siège social dans le canton de Fribourg depuis au moins trois ans peuvent bénéficier d'une subvention au sens de l'article 2 let. b.
+<sup>1</sup> Seules les institutions sociales privées ayant leur siège social en Suisse et poursuivant un but social dans le canton de Fribourg peuvent bénéficier d'une subvention au sens de l'article 2 al. 1 let. b.
 
-<sup>2</sup> Les personnes au sens de l'article 2 let. b ou les personnes concernées par les projets sociaux subventionnés doivent être domiciliées dans le canton de Fribourg.
+<sup>2</sup> Les personnes au sens de l'article 2 al. 1 let. b ou les personnes concernées par les projets sociaux subventionnés doivent être domiciliées dans le canton de Fribourg.
 
 <sup>3</sup> La subvention ne constitue pas un droit pour l'institution qui la sollicite.
 
@@ -118,10 +118,18 @@ Arrête:
 |---|---|---|---|---|
 | 05.12.2006 | Acte | acte de base | 01.01.2007 | 2006_158 |
 | 27.04.2010 | Art. 4 | modifié | 01.05.2010 | 2010_054 |
+| 09.12.2020 | Art. 3 al. 1, a) | modifié | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 4 al. 1 | modifié | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 6 al. 1 | modifié | 01.01.2021 | 2020_179 |
+| 09.12.2020 | Art. 6 al. 2 | modifié | 01.01.2021 | 2020_179 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.12.2006 | 01.01.2007 | 2006_158 |
+| Art. 3 al. 1, a) | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
 | Art. 4 | modifié | 27.04.2010 | 01.05.2010 | 2010_054 |
+| Art. 4 al. 1 | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 6 al. 1 | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
+| Art. 6 al. 2 | modifié | 09.12.2020 | 01.01.2021 | 2020_179 |
