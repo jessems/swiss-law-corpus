@@ -4,1571 +4,688 @@ sr: "818.101.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/438"
 title: "Verordnung 3 vom 19. Juni 2020 über Massnahmen zur Bekämpfung des Coronavirus (Covid-19) (Covid-19-Verordnung 3)"
 lang: "de"
-version: "2020-12-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20201221/de/pdf-a/fedlex-data-admin-ch-eli-cc-2020-438-20201221-de-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/438/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-438-20210101-de-xml-1.xml"
+format: "akn"
 ---
 
 818.101.24
-Verordnung 3
-über Massnahmen zur Bekämpfung des Coronavirus
-(Covid-19)
+
+Verordnung 3 <br>über Massnahmen zur Bekämpfung des Coronavirus (Covid-19)
+
 (Covid-19-Verordnung 3)
-vom 19. Juni 2020 (Stand am 21. Dezember 2020)
+
+vom 19. Juni 2020 (Stand am 1. Januar 2021)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 20201,
-auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 20002
-und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 20123
-(EpG),4
+
+gestützt auf die Artikel 3 und 8 des Covid-19-Gesetzes vom 25. September 2020[^1], auf Artikel 63 Absatz 3 des Heilmittelgesetzes vom 15. Dezember 2000[^2] <br>und auf Artikel 41 Absatz 1 des Epidemiengesetzes vom 28. September 2012<sup>[^3]</sup> (EpG),[^4]
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und Zweck
+###### Art. 1 Gegenstand und Zweck
 
-1 Diese Verordnung ordnet Massnahmen gegenüber der Bevölkerung, Organisatio-
+<sup>1</sup> Diese Verordnung ordnet Massnahmen gegenüber der Bevölkerung, Organisationen und Institutionen sowie den Kantonen an zur Bekämpfung des Coronavirus (Covid-19).
 
-nen und Institutionen sowie den Kantonen an zur Bekämpfung des Coronavirus
-(Covid-19).
-2 Die Massnahmen dienen dazu, die Kapazitäten der Schweiz zur Bewältigung der
+<sup>2</sup> Die Massnahmen dienen dazu, die Kapazitäten der Schweiz zur Bewältigung der Epidemie sicherzustellen, insbesondere zur Aufrechterhaltung einer ausreichenden Versorgung der Bevölkerung mit Pflege und wichtigen medizinischen Gütern.
 
-Epidemie sicherzustellen, insbesondere zur Aufrechterhaltung einer ausreichenden
-Versorgung der Bevölkerung mit Pflege und wichtigen medizinischen Gütern.
-Art. 2
-
-Zuständigkeit der Kantone
+###### Art. 2 Zuständigkeit der Kantone
 
 Soweit diese Verordnung nichts anders bestimmt, behalten die Kantone ihre Zuständigkeiten.
 
-AS 2020 2195
-1
-SR 818.102
-2
-SR 812.21
-3
-SR 818.101
-4
-Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um
-13.00 Uhr (AS 2020 6395).
+# 2. Kapitel: Aufrechterhaltung der Kapazitäten in der Gesundheitsversorgung
 
-1
+## 1. Abschnitt: Grundsatz
 
-818.101.24
+###### Art. 3
 
-Krankheitsbekämpfung
+<sup>1</sup>
 
-2. Kapitel:
-Aufrechterhaltung der Kapazitäten in der Gesundheitsversorgung
-1. Abschnitt: Grundsatz
-Art. 3
-1 Um die Kapazitäten der Schweiz zur Bewältigung der Covid-19-Epidemie aufrechtzuerhalten und um insbesondere eine ausreichende Versorgung der Bevölkerung mit Pflege und wichtigen medizinischen Gütern zu gewährleisten, müssen insbesondere folgende Massnahmen getroffen werden:
+Um die Kapazitäten der Schweiz zur Bewältigung der Covid-19-Epidemie aufrechtzuerhalten und um insbesondere eine ausreichende Versorgung der Bevölkerung mit Pflege und wichtigen medizinischen Gütern zu gewährleisten, müssen insbesondere folgende Massnahmen getroffen werden:
 
-a.
+- a. Massnahmen zur Einschränkung der Einreise von Personen aus Risikoländern oder -regionen sowie der Ein- und Ausfuhr von Waren;
+- b. Massnahmen zur Sicherstellung der Versorgung mit wichtigen medizinischen Gütern.
 
-Massnahmen zur Einschränkung der Einreise von Personen aus Risikoländern oder -regionen sowie der Ein- und Ausfuhr von Waren;
+<sup>2</sup> Als Risikoländer oder -regionen gelten namentlich Länder oder Regionen, deren Behörden ausserordentliche Massnahmen zur Verhütung und Bekämpfung der Covid-19-Epidemie angeordnet haben. Die Liste der Risikoländer oder -regionen wird in Anhang 1 veröffentlicht. Das Eidgenössische Justiz- und Polizeidepartement (EJPD) erstellt die Liste und führt sie laufend nach, nach Rücksprache mit dem Eidgenössischen Departement des Inneren (EDI) und dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA).
 
-b.
+## 2. Abschnitt: Einschränkungen beim Grenzübertritt sowie bei der Zulassung von Ausländerinnen und Ausländern
 
-Massnahmen zur Sicherstellung der Versorgung mit wichtigen medizinischen Gütern.
+###### Art. 4[^5] Grenzübertritt und Kontrolle
 
-2 Als Risikoländer oder -regionen gelten namentlich Länder oder Regionen, deren
+<sup>1</sup>
 
-Behörden ausserordentliche Massnahmen zur Verhütung und Bekämpfung der
-Covid-19-Epidemie angeordnet haben. Die Liste der Risikoländer oder -regionen
-wird in Anhang 1 veröffentlicht. Das Eidgenössische Justiz- und Polizeidepartement
-(EJPD) erstellt die Liste und führt sie laufend nach, nach Rücksprache mit dem
-Eidgenössischen Departement des Inneren (EDI) und dem Eidgenössischen Departement für auswärtige Angelegenheiten (EDA).
+Die Einreise für einen bewilligungsfreien Aufenthalt ohne Erwerbstätigkeit bis zu drei Monaten wird verweigert (Art. 10 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^6], AIG):
 
-2. Abschnitt:
-Einschränkungen beim Grenzübertritt sowie bei der Zulassung
-von Ausländerinnen und Ausländern
-Art. 45
+- a. Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und nicht vom Geltungsbereich des Abkommens vom 21. Juni 1999[^7] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA) oder des Übereinkommens vom 4. Januar 1960[^8] zur Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen) erfasst werden;
+- b. Ausländerinnen und Ausländern, die aus Südafrika kommend in die Schweiz einreisen wollen;
+- c. Ausländerinnen und Ausländern, die aus dem Vereinigten Königreich kommend in die Schweiz einreisen wollen.[^9]
 
-Grenzübertritt und Kontrolle
+<sup>2</sup> Von diesem Einreiseverbot ausgenommen sind Personen, die glaubhaft machen, dass sie sich in einer Situation der äussersten Notwendigkeit befinden. Das Staatssekretariat für Migration (SEM) erlässt die notwendigen Weisungen.
 
-1 Die Einreise für einen bewilligungsfreien Aufenthalt ohne Erwerbstätigkeit bis zu
+<sup>3</sup> Entscheide der zuständigen Behörden können sofort vollstreckt werden. Artikel 65 AIG gilt sinngemäss. Gegen den Einspracheentscheid des SEM kann innerhalb von 30 Tagen nach der Eröffnung Beschwerde erhoben werden. Die Beschwerde hat keine aufschiebende Wirkung.
 
-drei Monaten wird verweigert (Art. 10 des Ausländer- und Integrationsgesetzes vom
-16. Dezember 20056, AIG):
-a.
+<sup>4</sup> Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung der Einreisebestimmungen kann zudem ein Einreiseverbot ausgesprochen werden.
 
-5
+###### Art. 5–7[^10]
 
-6
-7
-8
+###### Art. 8[^11]
 
-2
+###### Art. 9 Bestimmungen zum grenzüberschreitenden Personen- <br>und Warenverkehr
 
-Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer
-Risikoregion kommend in die Schweiz einreisen wollen und nicht vom Geltungsbereich des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und
-ihren Mitgliedstaaten andererseits über die Freizügigkeit (FZA) oder des
-Übereinkommens vom 4. Januar 19608 zur Errichtung der Europäischen
-Freihandelsassoziation (EFTA-Übereinkommen) erfasst werden;
+<sup>1</sup> Das EJPD bestimmt nach Rücksprache mit dem EDI, dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), dem EFD und dem EDA über Einschränkungen im Luftpersonenverkehr aus Risikoländern oder <br>-regionen.
 
-Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze,
-Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020
-(AS 2020 2611).
-SR 142.20
-SR 0.142.112.681
-SR 0.632.31
+<sup>2</sup> Es kann insbesondere den Personenverkehr auf gewisse Flüge beschränken, einzelne Grenzflugplätze für den Personenverkehr aus Risikoländern oder -regionen sperren oder den Personenverkehr aus Risikoländern oder -regionen in die Schweiz ganz untersagen.
 
-Covid-19-Verordnung 3
+<sup>3</sup> Einschränkungen des grenzüberschreitenden Personenverkehrs werden in Anhang 3 aufgeführt.
 
-818.101.24
+###### Art. 10[^12] Erteilung von Visa
 
-b.
+Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA[^13] oder vom EFTA-Übereinkommen[^14] erfasst werden, wird die Erteilung von Schengen-Visa für bewilligungsfreie Aufenthalte ohne Erwerbstätigkeit bis zu drei Monaten verweigert. Ausgenommen davon sind Gesuche von Personen gemäss Artikel 4 Absatz 2.
 
-Ausländerinnen und Ausländern, die aus Südafrika kommend in die Schweiz
-einreisen wollen;
+###### Art. 10a[^15] Erstreckung der Fristen
 
-c.
+<sup>1</sup> Ausländerinnen und Ausländer, die wegen Massnahmen im Zusammenhang mit dem Coronavirus abgehalten worden sind, fristgerecht nach Artikel 47 oder 61 AIG[^16] zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die versäumte Handlung nachholen.
 
-Ausländerinnen und Ausländern, die aus dem Vereinigten Königreich kommend in die Schweiz einreisen wollen.9
+<sup>2</sup> Mit der Nachholung der versäumten Handlung wird der Zustand hergestellt, der bei rechtzeitiger Handlung eingetreten wäre.
 
-2 Von diesem Einreiseverbot ausgenommen sind Personen, die glaubhaft machen,
-dass sie sich in einer Situation der äussersten Notwendigkeit befinden. Das Staatssekretariat für Migration (SEM) erlässt die notwendigen Weisungen.
-3 Entscheide der zuständigen Behörden können sofort vollstreckt werden. Artikel 65
+<sup>3</sup> Konnten wegen des Coronavirus die Fristen zur Erneuerung der biometrischen Daten nach Artikel 59*b* oder 102*a* AIG für die Erteilung oder Verlängerung einer Bewilligung nicht eingehalten werden, so können dennoch bis zum Ende der Geltungsdauer dieser Verordnung Bewilligungen erteilt oder erneuert werden.
 
-AIG gilt sinngemäss. Gegen den Einspracheentscheid des SEM kann innerhalb von
-30 Tagen nach der Eröffnung Beschwerde erhoben werden. Die Beschwerde hat
-keine aufschiebende Wirkung.
-4 Die Strafbestimmungen von Artikel 115 AIG gelten sinngemäss. Bei Verletzung
-der Einreisebestimmungen kann zudem ein Einreiseverbot ausgesprochen werden.
+## 3. Abschnitt: Versorgung mit wichtigen medizinischen Gütern
 
-Art. 5–710
-Art. 811
-Art. 9
+###### Art. 11 Begriff
 
-Bestimmungen zum grenzüberschreitenden Personenund Warenverkehr
+<sup>1</sup> Als wichtige und zur Verhütung und Bekämpfung des Coronavirus dringend benötigte Arzneimittel, Medizinprodukte und Schutzausrüstungen (wichtige medizinische Güter) gelten die Güter, die in den Listen in Anhang 4 aufgeführt sind.
 
-1 Das EJPD bestimmt nach Rücksprache mit dem EDI, dem Eidgenössischen Depar-
+<sup>2</sup> Das Eidgenössische Departement des Innern (EDI) verantwortet die Liste und führt diese nach Rücksprache mit der Interdepartementalen Arbeitsgruppe medizinische Güter nach Artikel 12 und dem Labor Spiez laufend nach.[^17]
 
-tement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), dem EFD und
-dem EDA über Einschränkungen im Luftpersonenverkehr aus Risikoländern oder
--regionen.
-2 Es kann insbesondere den Personenverkehr auf gewisse Flüge beschränken, ein-
+<sup>3</sup>
 
-zelne Grenzflugplätze für den Personenverkehr aus Risikoländern oder -regionen
-sperren oder den Personenverkehr aus Risikoländern oder -regionen in die Schweiz
-ganz untersagen.
-3 Einschränkungen
+Das Bundesamt für Gesundheit (BAG) definiert den Bedarf und den Einsatz der zu beschaffenden Güter. Basierend auf diesen Vorgaben bestimmt das BAG die jeweils benötigten Mengen unter Einbezug:[^18]
 
-des grenzüberschreitenden Personenverkehrs werden in An-
+- a. der Interdepartementalen Arbeitsgruppe medizinische Güter: für Wirkstoffe und Arzneimittel, Medizinprodukte, persönliche Schutzausrüstungen und weitere Ausrüstungen;
+- b. des Labors Spiez: für Covid-19-Tests und zugehörige Reagenzien.
 
-hang 3 aufgeführt.
+###### Art. 12 Interdepartementale Arbeitsgruppe medizinische Güter
 
-9
-10
+<sup>1</sup>
 
-11
+Die Interdepartementale Arbeitsgruppe medizinische Güter besteht mindestens aus Vertretungen der folgenden Bundesstellen:
 
-Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um
-13.00 Uhr (AS 2020 6395).
-Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen
-Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit
-6. Juli 2020 (AS 2020 2611).
-Aufgehoben durch Art. 6 Ziff. 1 der Covid-19-Verordnung Massnahmen im Bereich des
-internationalen Personenverkehrs vom 2. Juli 2020, mit Wirkung seit 6. Juli 2020
-(AS 2020 2737).
+- a. BAG;
+- b. Fachbereich Heilmittel der Organisation der wirtschaftlichen Landesversorgung;
+- c. Schweizerisches Heilmittelinstitut (Swissmedic);
+- d. Nationale Alarmzentrale (NAZ);
+- e. Sanitätsdienstliches Koordinationsgremium (SANKO) in Vertretung des Ressourcenmanagements Bund (ResMaB);
+- f. Armeeapotheke;
+- g. Koordinierter Sanitätsdienst (KSD).
 
-3
+<sup>2</sup> Der Delegierte des Bundesrates für den KSD leitet die Arbeitsgruppe.
 
-818.101.24
-Art. 1012
+###### Art. 13 Meldepflicht
 
-Krankheitsbekämpfung
+<sup>1</sup> Die Kantone sind verpflichtet, dem KSD auf Abruf die aktuellen Bestände der wichtigen medizinischen Güter in ihren Gesundheitseinrichtungen zu melden.
 
-Erteilung von Visa
+<sup>2</sup> Laboratorien sowie Hersteller und Vertreiber von In-vitro-Diagnostika (Covid-19-Tests) sind verpflichtet, dem Labor Spiez die aktuellen Bestände solcher Tests regelmässig zu melden.
 
-Ausländerinnen und Ausländern, die aus einem Risikoland oder aus einer Risikoregion kommend in die Schweiz einreisen wollen und die nicht vom FZA13 oder vom
-EFTA-Übereinkommen14 erfasst werden, wird die Erteilung von Schengen-Visa für
-bewilligungsfreie Aufenthalte ohne Erwerbstätigkeit bis zu drei Monaten verweigert.
-Ausgenommen davon sind Gesuche von Personen gemäss Artikel 4 Absatz 2.
-Art. 10a15
+<sup>3</sup> Der KSD kann bei Unternehmen, die wichtige medizinische Güter lagern, Angaben zu den Beständen einfordern.
 
-Erstreckung der Fristen
+###### Art. 14 Beschaffung von wichtigen medizinischen Gütern
 
-1 Ausländerinnen und Ausländer, die wegen Massnahmen im Zusammenhang mit
+<sup>1</sup> Zur Unterstützung der Versorgung der Kantone und ihrer Gesundheitseinrichtungen, von gemeinnützigen Organisationen (z. B. Schweizerisches Rotes Kreuz) und von Dritten (z. B. Labors, Apotheken) können wichtige medizinische Güter beschafft werden, falls über die normalen Beschaffungskanäle der Bedarf nicht gedeckt werden kann.
 
-dem Coronavirus abgehalten worden sind, fristgerecht nach Artikel 47 oder 61
-AIG16 zu handeln, können bis zum Ende der Geltungsdauer dieser Verordnung die
-versäumte Handlung nachholen.
-2 Mit der Nachholung der versäumten Handlung wird der Zustand hergestellt, der
+<sup>2</sup> Die fehlenden wichtigen medizinischen Güter werden auf der Grundlage der nach Artikel 13 übermittelten Daten bestimmt.
 
-bei rechtzeitiger Handlung eingetreten wäre.
-3 Konnten wegen des Coronavirus die Fristen zur Erneuerung der biometrischen
+<sup>3</sup> Für die Beschaffung von wichtigen medizinischen Gütern nach Absatz 1 ist im Auftrag des BAG die Armeeapotheke zuständig.
 
-Daten nach Artikel 59b oder 102a AIG für die Erteilung oder Verlängerung einer
-Bewilligung nicht eingehalten werden, so können dennoch bis zum Ende der Geltungsdauer dieser Verordnung Bewilligungen erteilt oder erneuert werden.
+<sup>4</sup> Die zuständigen Behörden können Dritte mit der Beschaffung von wichtigen medizinischen Gütern beauftragen.
 
-3. Abschnitt: Versorgung mit wichtigen medizinischen Gütern
-Art. 11
+<sup>5</sup> Bei der Beschaffung von wichtigen medizinischen Gütern kann die Armeeapotheke kalkulierbare Risiken eingehen und von den bestehenden Weisungen und dem Finanzhaushaltgesetz vom 7. Oktober 2005[^19] in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
 
-Begriff
+<sup>6</sup> Die Armeeapotheke bewirtschaftet die beschafften wichtigen medizinischen Güter im Auftrag der interdepartementalen Arbeitsgruppe medizinische Güter.
 
-1 Als
+###### Art. 15 Zuteilung von wichtigen medizinischen Gütern
 
-wichtige und zur Verhütung und Bekämpfung des Coronavirus dringend
-benötigte Arzneimittel, Medizinprodukte und Schutzausrüstungen (wichtige medizinische Güter) gelten die Güter, die in den Listen in Anhang 4 aufgeführt sind.
+<sup>1</sup> Die Kantone stellen bei Bedarf Zuteilungsgesuche an den KSD.
 
-2 Das Eidgenössische Departement des Innern (EDI) verantwortet die Liste und führt
-diese nach Rücksprache mit der Interdepartementalen Arbeitsgruppe medizinische
-Güter nach Artikel 12 und dem Labor Spiez laufend nach.17
-3 Das Bundesamt für Gesundheit (BAG) definiert den Bedarf und den Einsatz der zu
-beschaffenden Güter. Basierend auf diesen Vorgaben bestimmt das BAG die jeweils
-benötigten Mengen unter Einbezug:18
-12
+<sup>2</sup> Die Zuteilung erfolgt laufend aufgrund der Versorgungslage und der aktuellen Fallzahlen in den jeweiligen Kantonen.
 
-13
-14
-15
+<sup>3</sup> Der KSD kann nach Anhörung der Interdepartementalen Arbeitsgruppe medizinische Güter wichtige medizinische Güter an die Kantone, an gemeinnützige Organisationen sowie an Dritte zuteilen.
 
-16
-17
-18
+<sup>4</sup> Für die Zuteilung von In-vitro-Diagnostika (Covid-19-Tests) ist das Labor Spiez im Einvernehmen mit dem BAG zuständig. Die Zuteilung erfolgt bei Bedarf für alle in der Schweiz vorhandenen Tests.
 
-4
+###### Art. 16 Lieferung und Verteilung von wichtigen medizinischen Gütern
 
-Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze,
-Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020
-(AS 2020 2611).
-SR 0.142.112.681
-SR 0.632.31
-Eingefügt durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze,
-Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020
-(AS 2020 2611).
-SR 142.20
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
+<sup>1</sup> Der Bund oder die von ihm beauftragten Dritten sorgen für die Lieferung der nach Artikel 14 beschafften wichtigen medizinischen Güter an eine zentrale Anlieferstelle der Kantone. In Ausnahmefällen kann der Bund in Absprache mit den Kantonen anspruchsberechtigte Einrichtungen und Organisationen direkt beliefern.
 
-Covid-19-Verordnung 3
+<sup>2</sup> Die Kantone bezeichnen für Güter, die nicht direkt an die Empfänger geliefert werden, kantonale Anlieferstellen und melden diese den zuständigen Bundesbehörden.
 
-818.101.24
+<sup>3</sup> Sie sorgen bei Bedarf für die rechtzeitige Weiterverteilung der angelieferten wichtigen medizinischen Güter in ihrem Gebiet.
 
-a.
+###### Art. 17 Direktvermarktung durch den Bund
 
-der Interdepartementalen Arbeitsgruppe medizinische Güter: für Wirkstoffe
-und Arzneimittel, Medizinprodukte, persönliche Schutzausrüstungen und
-weitere Ausrüstungen;
+Der Bund kann wichtige medizinische Güter gegen Bezahlung im Markt selber oder durch Dritte vertreiben.
 
-b.
+###### Art. 18 Kosten
 
-des Labors Spiez: für Covid-19-Tests und zugehörige Reagenzien.
+<sup>1</sup> Die Kosten für die Beschaffung wichtiger medizinischer Güter werden vom Bund vorfinanziert, soweit er die Güter beschafft.
 
-Art. 12
+<sup>2</sup> Die Kantone, die gemeinnützigen Organisationen sowie Dritte erstatten dem Bund so rasch wie möglich die Einkaufskosten für die ihnen gelieferten wichtigen medizinischen Güter, deren Beschaffung der Bund gemäss Artikel 14 Absatz 1 übernommen hat.
 
-Interdepartementale Arbeitsgruppe medizinische Güter
+<sup>3</sup> Der Bund trägt die Kosten für die Lieferung der beschafften wichtigen medizinischen Güter an die Kantone.
 
-1 Die Interdepartementale Arbeitsgruppe medizinische Güter besteht mindestens aus
+<sup>4</sup> Die Kantone tragen die Kosten für die Weiterverteilung dieser wichtigen medizinischen Güter innerhalb des Kantons.
 
-Vertretungen der folgenden Bundesstellen:
-a.
+###### Art. 19 Einziehung
 
-BAG;
+<sup>1</sup> Kann die Versorgung mit wichtigen medizinischen Gütern nicht gewährleistet werden, so kann das EDI auf Antrag der Interdepartementalen Arbeitsgruppe medizinische Güter einzelne Kantone oder öffentliche Gesundheitseinrichtungen, die über ausreichende Lagerbestände der Arzneimittel nach Anhang 4 Ziffer 1 verfügen, verpflichten, Teile ihrer Lagerbestände an andere Kantone oder Gesundheitseinrichtungen zu liefern. Die Kosten der Lieferung und der Güter werden von den Kantonen bzw. Gesundheitseinrichtungen zum Einkaufspreis direkt an den Empfänger verrechnet.
 
-b.
+<sup>2</sup> Unter der Voraussetzung von Absatz 1 kann das EDI auf Antrag der Interdepartementalen Arbeitsgruppe medizinische Güter in Unternehmen vorhandene wichtige medizinische Güter einziehen lassen. Der Bund richtet eine Entschädigung zum Einkaufspreis aus.
 
-Fachbereich Heilmittel der Organisation der wirtschaftlichen Landesversorgung;
+###### Art. 20 Herstellung
 
-c.
+<sup>1</sup> Kann die Versorgung mit wichtigen medizinischen Gütern anderweitig nicht gewährleistet werden, so kann der Bundesrat auf Antrag der Interdepartementalen Arbeitsgruppe medizinische Güter Hersteller verpflichten, wichtige medizinische Güter herzustellen, die Produktion solcher Güter zu priorisieren oder die Produktionsmengen zu erhöhen.
 
-Schweizerisches Heilmittelinstitut (Swissmedic);
+<sup>2</sup> Der Bund kann Beiträge an Produktionen nach Absatz 1 leisten, sofern die Hersteller infolge der Produktionsumstellung oder der Stornierung privater Aufträge finanzielle Nachteile erleiden.
 
-d.
+###### Art. 21 Ausnahmen von der Zulassungspflicht für Arzneimittel
 
-Nationale Alarmzentrale (NAZ);
+<sup>1</sup> Arzneimittel, die mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten hergestellt werden, dürfen nach Einreichung eines Zulassungsgesuchs für ein Arzneimittel mit einem dieser Wirkstoffe bis zum Zulassungsentscheid der Swissmedic ohne Zulassung in Verkehr gebracht werden. Die Swissmedic kann im Rahmen der Prüfung von Zulassungsgesuchen auf der Grundlage einer Nutzen-/Risiko-Analyse bei diesen Arzneimitteln Abweichungen von den geltenden heilmittelrechtlichen Vorgaben bewilligen.
 
-e.
+<sup>2</sup> Änderungen der Zulassung eines in der Schweiz zugelassenen Arzneimittels mit einem Wirkstoff nach Anhang 4 Ziffer 1, der zur Verhütung und Bekämpfung des Coronavirus in der Schweiz eingesetzt wird, dürfen nach Einreichung eines entsprechenden Änderungsgesuchs sofort umgesetzt werden. Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei diesen Änderungen Abweichungen von den geltenden heilmittelrechtlichen Vorgaben bewilligen.
 
-Sanitätsdienstliches Koordinationsgremium (SANKO) in Vertretung des
-Ressourcenmanagements Bund (ResMaB);
+<sup>3</sup> Das EDI führt die Liste in Anhang 5 laufend nach.[^20]
 
-f.
+<sup>4</sup> Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei Arzneimitteln zur Verhütung und Bekämpfung des Coronavirus in der Schweiz Abweichungen von dem im Rahmen der Zulassung genehmigten Herstellungsprozess bewilligen. Sie legt Kriterien fest, unter denen die fachtechnisch verantwortliche Person eine vorzeitige Marktfreigabe für Arzneimittel zur Verhütung und Bekämpfung des Coronavirus in der Schweiz erteilen kann.
 
-Armeeapotheke;
+###### Art. 22 Ausnahmen von den Bestimmungen über die Einfuhr von Arzneimitteln
 
-g.
+<sup>1</sup> Apothekerinnen und Apotheker, die in einer Spitalapotheke die pharmazeutische Verantwortung innehaben, dürfen nicht zugelassene Arzneimittel mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten einführen. Mit der Einfuhr solcher Arzneimittel kann ein Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragt werden.
 
-Koordinierter Sanitätsdienst (KSD).
+<sup>2</sup> Die Einfuhr ist der Swissmedic innerhalb von 10 Tagen nach Wareneingang zu melden.
 
-2 Der Delegierte des Bundesrates für den KSD leitet die Arbeitsgruppe.
+<sup>3</sup> Zur Verhütung und Bekämpfung des Coronavirus in der Schweiz kann die Swissmedic das zeitlich begrenzte Inverkehrbringen eines Arzneimittels als Überbrückung einer temporären Nichtverfügbarkeit eines identischen, in der Schweiz zugelassenen Arzneimittels bewilligen, sofern in der Schweiz kein im Wesentlichen gleiches Arzneimittel zugelassen und verfügbar ist.
 
-Art. 13
+<sup>4</sup> Nach Einreichung eines Zulassungsgesuchs für einen Covid-19-Impfstoff und eines Gesuchs um Erteilung einer Betriebsbewilligung nach Artikel 10 Absatz 1 Buchstabe b des Heilmittelgesetzes vom 15. Dezember 2000 kann die Gesuchstellerin einen Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragen, den Covid-19-Impfstoff bereits vor dessen Zulassung einzuführen und bis zur Zulassung einzulagern. Der beauftragte Betrieb muss die internationalen Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^21] einhalten.[^22]
 
-Meldepflicht
+###### Art. 23 Ausnahmen für Medizinprodukte
 
-1 Die Kantone sind verpflichtet, dem KSD auf Abruf die aktuellen Bestände der
+<sup>1</sup> Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnahme von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 2001[^23] (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämpfung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die Wirksamkeit und Leistung ausreichend nachgewiesen werden.
 
-wichtigen medizinischen Güter in ihren Gesundheitseinrichtungen zu melden.
-2 Laboratorien sowie Hersteller und Vertreiber von In-vitro-Diagnostika (Covid-19Tests) sind verpflichtet, dem Labor Spiez die aktuellen Bestände solcher Tests
-regelmässig zu melden.
-3 Der KSD kann bei Unternehmen, die wichtige medizinische Güter lagern, Angaben
-zu den Beständen einfordern.
+<sup>2</sup> Im Rahmen der Risikoabwägung nach Absatz 1 berücksichtigt die Swissmedic insbesondere den durch das BAG ausgewiesenen Beschaffungsbedarf zur Verhütung und Bekämpfung des Coronavirus in der Schweiz.
 
-Art. 14
+<sup>3</sup> Die Bewilligung wird gegenüber dem Schweizer Inverkehrbringer oder der gesuchstellenden Institution oder Gesundheitseinrichtung verfügt. Sie kann befristet werden und unter Auflagen oder Bedingungen erfolgen.
 
-Beschaffung von wichtigen medizinischen Gütern
+<sup>4</sup>
 
-1 Zur Unterstützung der Versorgung der Kantone und ihrer Gesundheitseinrichtun-
+Gesichtsmasken, für die kein Konformitätsbewertungsverfahren nach Artikel 10 MepV durchgeführt wurde, können ohne Bewilligung nach Absatz 1 in Verkehr gebracht werden, wenn sie:
 
-gen, von gemeinnützigen Organisationen (z. B. Schweizerisches Rotes Kreuz) und
-von Dritten (z. B. Labors, Apotheken) können wichtige medizinische Güter beschafft werden, falls über die normalen Beschaffungskanäle der Bedarf nicht gedeckt werden kann.
-2 Die fehlenden wichtigen medizinischen Güter werden auf der Grundlage der nach
+- a. ausschliesslich für die nicht medizinische Verwendung in Verkehr gebracht werden; und
+- b. ausdrücklich als nicht für die medizinische Verwendung gekennzeichnet sind.
 
-Artikel 13 übermittelten Daten bestimmt.
-3 Für die Beschaffung von wichtigen medizinischen Gütern nach Absatz 1 ist im
+<sup>5</sup> Gesichtsmasken, die nach Absatz 4 in Verkehr gebracht werden, dürfen nicht in Spitälern oder Arztpraxen für den direkten Kontakt mit Patientinnen und Patienten angewendet werden.
 
-Auftrag des BAG die Armeeapotheke zuständig.
+<sup>6</sup> Die Pflichten zur Produktebeobachtung nach der MepV, insbesondere die Sammel- und Meldepflichten betreffend schwerwiegende Vorkommnisse, gelten weiterhin.
 
-5
+###### Art. 24[^24] Einrichtungen, die nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 durchführen dürfen
 
-818.101.24
+<sup>1</sup>
 
-Krankheitsbekämpfung
+Nicht automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von Sars-CoV-2 (Sars-CoV-2-Schnelltests) dürfen nur in den folgenden Einrichtungen durchgeführt werden:
 
-4 Die
+- a. in nach Artikel 16 des Epidemiengesetzes vom 28. September 2012[^25] (EpG) bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
+- b. in Arztpraxen, Apotheken und Spitälern sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
 
-zuständigen Behörden können Dritte mit der Beschaffung von wichtigen
-medizinischen Gütern beauftragen.
+<sup>2</sup> Sars-CoV-2-Schnelltests dürfen auch ausserhalb der in Absatz 1 erwähnten Einrichtungen durchgeführt werden, sofern eine Laborleiterin oder ein Laborleiter, eine Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung für die Einhaltung der Anforderungen der Artikel 24–24*b* übernimmt.
 
-5 Bei der Beschaffung von wichtigen medizinischen Gütern kann die Armeeapothe-
+<sup>3</sup>
 
-ke kalkulierbare Risiken eingehen und von den bestehenden Weisungen und dem
-Finanzhaushaltgesetz vom 7. Oktober 200519 in Bezug auf Risiken, wie zum Beispiel Anzahlungen ohne Sicherheiten oder Währungsabsicherungen, abweichen.
-6 Die Armeeapotheke bewirtschaftet die beschafften wichtigen medizinischen Güter
+Auf molekularbiologischen Nachweisverfahren basierende Sars-CoV-2-Schnelltests dürfen nur durchgeführt werden:
 
-im Auftrag der interdepartementalen Arbeitsgruppe medizinische Güter.
-Art. 15
+- a. in Einrichtungen nach Absatz 1 Buchstabe a;
+- b. ausserhalb dieser Einrichtungen, sofern die Laborleiterin oder der Laborleiter einer solchen Einrichtung die Verantwortung für die Durchführung der Tests übernimmt.
 
-Zuteilung von wichtigen medizinischen Gütern
+<sup>4</sup>
 
-1 Die Kantone stellen bei Bedarf Zuteilungsgesuche an den KSD.
-2 Die Zuteilung erfolgt laufend aufgrund der Versorgungslage und der aktuellen
+Einrichtungen nach Absatz 1 Buchstabe b dürfen Sars-CoV-2-Schnelltests ohne Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen durchführen, wenn sie die folgenden Anforderungen erfüllen:
 
-Fallzahlen in den jeweiligen Kantonen.
-3 Der KSD kann nach Anhörung der Interdepartementalen Arbeitsgruppe medizini-
+- a. Geeignete Sicherheitsmassnahmen und Schutzkonzepte zum Schutz der Menschen, der Tiere, der Umwelt und der biologischen Vielfalt sind vorgesehen und werden eingehalten.
+- b. Die Tests werden nur durch dafür spezifisch geschultes Personal und gemäss den Anweisungen der Testhersteller durchgeführt.
+- c. Die Testergebnisse werden unter Aufsicht von Personen mit der notwendigen spezifischen Fachexpertise interpretiert; dazu können auch externe Fachpersonen beigezogen werden.
+- d. Die Einrichtungen führen eine Dokumentation, mit der die Rückverfolgbarkeit und die Qualität der eingesetzten Testsysteme nachgewiesen wird. Die Dokumentation ist aufzubewahren.
+- e. Die Einrichtungen sind vom Kanton ermächtigt, solche Tests durchzuführen.
 
-sche Güter wichtige medizinische Güter an die Kantone, an gemeinnützige Organisationen sowie an Dritte zuteilen.
-4 Für die Zuteilung von In-vitro-Diagnostika (Covid-19-Tests) ist das Labor Spiez
+<sup>5</sup> Als Sars-CoV-2-Schnelltests gelten direkte Nachweismethoden, die die Antigene oder die Ribonukleinsäure von Sars-CoV-2 nachweisen. Die Tests erfolgen nicht automatisiert und mit minimalem Instrumentarium; automatisiert erfolgt höchstens das Ablesen des Testresultats.
 
-im Einvernehmen mit dem BAG zuständig. Die Zuteilung erfolgt bei Bedarf für alle
-in der Schweiz vorhandenen Tests.
-Art. 16
+###### Art. 24a[^26] In Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b <br>zu verwendende Sars-CoV-2-Schnelltests
 
-Lieferung und Verteilung von wichtigen medizinischen Gütern
+<sup>1</sup> In Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b werden nur Testsysteme verwendet, für die mittels einer unabhängigen Validierung durch ein nach Artikel 16 EpG[^27] bewilligtes Labor nachgewiesen worden ist, dass deren Zuverlässigkeit und Leistung die Mindestkriterien nach Anhang 5*a* erfüllen.
 
-1 Der Bund oder die von ihm beauftragten Dritten sorgen für die Lieferung der nach
+<sup>2</sup> Statt der Testsysteme nach Absatz 1 können im Einzelfall auch Testsysteme verwendet werden, deren Validierung von einem europäisch anerkannten Laboratorium oder einer europäisch anerkannten Einrichtung durchgeführt wurde, sofern das BAG diese Validierung, unter Beizug der Schweizerischen Gesellschaft für Mikrobiologie (SGM) oder des Nationalen Referenzzentrum für neu auftretende Virusinfektionen (NAVI), anerkennt.
 
-Artikel 14 beschafften wichtigen medizinischen Güter an eine zentrale Anlieferstelle
-der Kantone. In Ausnahmefällen kann der Bund in Absprache mit den Kantonen
-anspruchsberechtigte Einrichtungen und Organisationen direkt beliefern.
-2 Die Kantone bezeichnen für Güter, die nicht direkt an die Empfänger geliefert wer-
+<sup>3</sup> Die Testsysteme nach den Absätzen 1 und 2 dürfen nur verwendet werden, soweit dadurch eine genügende Versorgung mit Testmaterialien der Laboratorien nach Artikel 24 Absatz 1 Buchstabe a nicht gefährdet ist.
 
-den, kantonale Anlieferstellen und melden diese den zuständigen Bundesbehörden.
-3 Sie sorgen bei Bedarf für die rechtzeitige Weiterverteilung der angelieferten wich-
+<sup>4</sup> Das EDI kann Anhang 5*a* der technischen und wissenschaftlichen Entwicklung anpassen.
 
-tigen medizinischen Güter in ihrem Gebiet.
-Art. 17
+###### Art. 24b[^28] Personen, bei denen Sars-CoV-2-Schnelltests durchgeführt <br>werden dürfen
 
-Direktvermarktung durch den Bund
+<sup>1</sup> Sars-CoV-2-Schnelltests dürfen nur bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 2020[^29] erfüllen.
 
-Der Bund kann wichtige medizinische Güter gegen Bezahlung im Markt selber oder
-durch Dritte vertreiben.
-Art. 18
+<sup>2</sup>
 
-Kosten
+Sie dürfen in Einrichtungen nach Artikel 24 Absatz 1 oder ausserhalb dieser Einrichtungen unter Einhaltung von Artikel 24 Absatz 2 auch bei Personen durchgeführt werden, die die Kriterien nach Absatz 1 nicht erfüllen, wenn:
 
-1 Die Kosten für die Beschaffung wichtiger medizinischer Güter werden vom Bund
+- a. die Anforderungen nach den Artikeln 24 Absatz 4 und 24*a* erfüllt sind;
+- b.
+  die Einrichtung oder die Person, die Sars-CoV-2-Schnelltests durchführt:
+  - 1. eine Probeentnahme in Hinblick auf eine molekularbiologische Analyse auf Sars-CoV-2 als Bestätigungsdiagnostik ermöglicht,
+  - 2. die für das Contact-Tracing zuständige kantonale Stelle informiert, wenn keine Bestätigungsdiagnostik erfolgt.
 
-vorfinanziert, soweit er die Güter beschafft.
-2 Die Kantone, die gemeinnützigen Organisationen sowie Dritte erstatten dem Bund
+<sup>3</sup> Das BAG veröffentlicht Informationen zum Einsatz von Sars-CoV-2-Schnelltests bei Personen, die die Kriterien nach Absatz 1 nicht erfüllen.
 
-so rasch wie möglich die Einkaufskosten für die ihnen gelieferten wichtigen medizi19
+###### Art. 24c[^30] Liste der Sars-CoV-2-Schnelltests
 
-6
+<sup>1</sup> Das BAG führt eine Liste der Sars-CoV-2-Schnelltests, die verwendet werden können.
 
-SR 611.0
+<sup>2</sup> Es veröffentlicht die Liste auf seiner Webseite und aktualisiert sie.
 
-Covid-19-Verordnung 3
+###### Art. 24d[^31] Zuständigkeit der Kantone bei der Durchführung von Sars-Cov-2-Schnelltests
 
-818.101.24
+Die Kantone sind für die Kontrollen der Einhaltung und die Durchsetzung der Anforderungen der Artikel 24–24*b* bei Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b zuständig.
 
-nischen Güter, deren Beschaffung der Bund gemäss Artikel 14 Absatz 1 übernommen hat.
-3 Der Bund trägt die Kosten für die Lieferung der beschafften wichtigen medizini-
+###### Art. 24e[^32] Bekanntgabe von Daten
 
-schen Güter an die Kantone.
-4 Die Kantone tragen die Kosten für die Weiterverteilung dieser wichtigen medizini-
+Die Swissmedic kann den in Artikel 12 Absatz 1 genannten Bundesstellen Daten zu wichtigen medizinischen Gütern bekanntgeben, soweit dies für den Vollzug dieser Verordnung erforderlich ist. Diese Daten dürfen keine besonders schützenswerten Personendaten enthalten.
 
-schen Güter innerhalb des Kantons.
-Art. 19
+# 3. Kapitel: Gesundheitsversorgung
 
-Einziehung
+###### Art. 25 Spitäler und Kliniken
 
-1 Kann die Versorgung mit wichtigen medizinischen Gütern nicht gewährleistet
+<sup>1</sup> Die Kantone stellen sicher, dass in Spitälern und Kliniken im stationären Bereich für Covid-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.
 
-werden, so kann das EDI auf Antrag der Interdepartementalen Arbeitsgruppe medizinische Güter einzelne Kantone oder öffentliche Gesundheitseinrichtungen, die
-über ausreichende Lagerbestände der Arzneimittel nach Anhang 4 Ziffer 1 verfügen,
-verpflichten, Teile ihrer Lagerbestände an andere Kantone oder Gesundheitseinrichtungen zu liefern. Die Kosten der Lieferung und der Güter werden von den Kantonen bzw. Gesundheitseinrichtungen zum Einkaufspreis direkt an den Empfänger
-verrechnet.
-2 Unter der Voraussetzung von Absatz 1 kann das EDI auf Antrag der Interdeparte-
+<sup>2</sup>
 
-mentalen Arbeitsgruppe medizinische Güter in Unternehmen vorhandene wichtige
-medizinische Güter einziehen lassen. Der Bund richtet eine Entschädigung zum Einkaufspreis aus.
-Art. 20
+Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
 
-Herstellung
+- a. ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen oder auf Abruf bereitzuhalten; und
+- b. medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen zu beschränken oder einzustellen.
 
-1 Kann die Versorgung mit wichtigen medizinischen Gütern anderweitig nicht ge-
+<sup>3</sup> Die Spitäler und Kliniken müssen dafür sorgen, dass im ambulanten und im stationären Bereich die Versorgung mit Arzneimitteln für Covid-19-Patientinnen und ‑Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und Behandlungen gewährleistet ist.
 
-währleistet werden, so kann der Bundesrat auf Antrag der Interdepartementalen
-Arbeitsgruppe medizinische Güter Hersteller verpflichten, wichtige medizinische
-Güter herzustellen, die Produktion solcher Güter zu priorisieren oder die Produktionsmengen zu erhöhen.
-2 Der Bund kann Beiträge an Produktionen nach Absatz 1 leisten, sofern die Herstel-
+###### Art. 26[^33] Übernahme der Kosten für Analysen auf Sars-CoV-2
 
-ler infolge der Produktionsumstellung oder der Stornierung privater Aufträge finanzielle Nachteile erleiden.
-Art. 21
+<sup>1</sup> Der Bund übernimmt die Kosten von ambulant durchgeführten molekularbiologischen Analysen auf Sars-CoV-2, Analysen auf Sars-CoV-2-Antikörper sowie immunologischen Analysen auf Sars-CoV-2-Antigene und Sars-CoV-2-Schnelltests (Analysen auf Sars-CoV-2) bei Personen, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 2020[^34] erfüllen. Die Leistungen, deren Kosten übernommen werden, und die Höchstbeträge pro Leistung sind in Anhang 6 festgelegt. Das EDI kann die Höchstbeträge der Entwicklung der effektiven Kosten anpassen.[^35]
 
-Ausnahmen von der Zulassungspflicht für Arzneimittel
+<sup>2</sup>
 
-1 Arzneimittel, die mit Wirkstoffen nach Anhang 5 für die Behandlung von Covid-
+Der Bund übernimmt die Kosten nur, wenn die Leistungen nach Anhang 6 durch folgende Leistungserbringer erbracht werden:
 
-19-Patientinnen und -Patienten hergestellt werden, dürfen nach Einreichung eines
-Zulassungsgesuchs für ein Arzneimittel mit einem dieser Wirkstoffe bis zum Zulassungsentscheid der Swissmedic ohne Zulassung in Verkehr gebracht werden. Die
-Swissmedic kann im Rahmen der Prüfung von Zulassungsgesuchen auf der Grundlage einer Nutzen-/Risiko-Analyse bei diesen Arzneimitteln Abweichungen von den
-geltenden heilmittelrechtlichen Vorgaben bewilligen.
-2 Änderungen der Zulassung eines in der Schweiz zugelassenen Arzneimittels mit
+- a.
+  folgende Leistungserbringer nach dem Bundesgesetz vom 18. März 1994[^36] über die Krankenversicherung (KVG):
+  - 1. Ärztinnen und Ärzte,
+  - 2. Apothekerinnen und Apotheker,
+  - 3. Spitäler,
+  - 4. Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni 1995[^37] über die Krankenversicherung (KVV) und Spitallaboratorien nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG[^38] verfügen;
+- b. Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
 
-einem Wirkstoff nach Anhang 4 Ziffer 1, der zur Verhütung und Bekämpfung des
-Coronavirus in der Schweiz eingesetzt wird, dürfen nach Einreichung eines entsprechenden Änderungsgesuchs sofort umgesetzt werden. Die Swissmedic kann auf der
-7
+<sup>3</sup> Die Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes vom 26. September 2014[^39] und die Militärversicherung schulden den Leistungserbringern nach Absatz 2 die Vergütung der Leistungen nach dem System des *Tiers payant* im Sinne von Artikel 42 Absatz 2 KVG.
 
-818.101.24
+<sup>4</sup> Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64 KVG erhoben.
 
-Krankheitsbekämpfung
+<sup>5</sup> Die Leistungserbringer nach Absatz 2 dürfen den getesteten Personen im Rahmen der Leistungen nach Anhang 6 keine weiteren Kosten verrechnen. Sie müssen dem Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen auf den Kostenanteilen nach Anhang 6 Ziffern 1–3 weitergeben.
 
-Grundlage einer Nutzen-/Risiko-Analyse bei diesen Änderungen Abweichungen von
-den geltenden heilmittelrechtlichen Vorgaben bewilligen.
-3 Das EDI führt die Liste in Anhang 5 laufend nach.20
-4 Die Swissmedic kann auf der Grundlage einer Nutzen-/Risiko-Analyse bei Arzneimitteln zur Verhütung und Bekämpfung des Coronavirus in der Schweiz Abweichungen von dem im Rahmen der Zulassung genehmigten Herstellungsprozess bewilligen. Sie legt Kriterien fest, unter denen die fachtechnisch verantwortliche
-Person eine vorzeitige Marktfreigabe für Arzneimittel zur Verhütung und Bekämpfung des Coronavirus in der Schweiz erteilen kann.
+<sup>6</sup> Die Kosten der Analysen auf Sars-CoV-2, die bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 2020 nicht erfüllen, werden nicht vom Bund übernommen.[^40]
 
-Art. 22
+###### Art. 26a[^41] Verfahren zur Übernahme der Kosten für Analysen auf Sars-CoV-2
 
-Ausnahmen von den Bestimmungen über die Einfuhr von
-Arzneimitteln
+<sup>1</sup> Die Leistungserbringer nach Artikel 26 Absatz 2 senden die Rechnung über Leistungen nach Anhang 6 dem Versicherer spätestens sechs Monate nach Erbringung der Leistungen. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten. Die Übermittlung erfolgt vorzugsweise elektronisch.[^42]
 
-1 Apothekerinnen und Apotheker, die in einer Spitalapotheke die pharmazeutische
+<sup>2</sup> Die Leistungserbringer nach Artikel 26 Absatz 2 dürfen Leistungen nach Anhang 6 Ziffer 1 nicht nach der Position 3186.00 von Anhang 3 der Krankenpflege-Leistungsverordnung vom 29. September 1995[^43] verrechnen.
 
-Verantwortung innehaben, dürfen nicht zugelassene Arzneimittel mit Wirkstoffen
-nach Anhang 5 für die Behandlung von Covid-19-Patientinnen und -Patienten einführen. Mit der Einfuhr solcher Arzneimittel kann ein Betrieb mit Grosshandelsoder Einfuhrbewilligung beauftragt werden.
-2 Die Einfuhr ist der Swissmedic innerhalb von 10 Tagen nach Wareneingang zu
+<sup>3</sup> Zuständig ist der Versicherer nach Artikel 26 Absatz 3, bei dem die getestete Person gegen Krankheit versichert ist. Bei Personen, die nicht in der Schweiz versichert sind, ist die gemeinsame Einrichtung nach Artikel 18 KVG[^44] zuständig.
 
-melden.
-3 Zur Verhütung und Bekämpfung des Coronavirus in der Schweiz kann die Swiss-
+<sup>4</sup> Die Versicherer kontrollieren die Rechnungen und prüfen, ob die Leistungen nach Anhang 6 von einem Leistungserbringer nach Artikel 26 Absatz 2 korrekt abgerechnet worden sind. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84*b* KVG.
 
-medic das zeitlich begrenzte Inverkehrbringen eines Arzneimittels als Überbrückung
-einer temporären Nichtverfügbarkeit eines identischen, in der Schweiz zugelassenen
-Arzneimittels bewilligen, sofern in der Schweiz kein im Wesentlichen gleiches
-Arzneimittel zugelassen und verfügbar ist.
-4 Nach
+<sup>5</sup> Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach Artikel 26 Absatz 2 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer und der gemeinsamen Einrichtung prüfen jährlich die Meldungen und die Durchführung von geeigneten Kontrollen im Sinne von Absatz 4 und erstatten dem BAG Bericht. Das BAG kann von den Versicherern und der gemeinsamen Einrichtung zusätzliche Informationen zu den vergüteten Beträgen je Leistungserbringer nach Artikel 26 Absatz 2 verlangen.[^45]
 
-Einreichung eines Zulassungsgesuchs für einen Covid-19-Impfstoff und
-eines Gesuchs um Erteilung einer Betriebsbewilligung nach Artikel 10 Absatz 1
-Buchstabe b des Heilmittelgesetzes vom 15. Dezember 2000 kann die Gesuchstellerin einen Betrieb mit Grosshandels- oder Einfuhrbewilligung beauftragen, den
-Covid-19-Impfstoff bereits vor dessen Zulassung einzuführen und bis zur Zulassung
-einzulagern. Der beauftragte Betrieb muss die internationalen Regeln der Guten
-Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom
-14. November 201821 einhalten.22
-Art. 23
+<sup>6</sup> Der Bund zahlt den Versicherern die von ihnen vergüteten Leistungen quartalsweise.
 
-Ausnahmen für Medizinprodukte
+<sup>7</sup> Bei Verletzung der Meldepflichten nach Artikel 12 EpG[^46] durch den Leistungserbringer kann der Bund die Vergütung beim Leistungserbringer zurückfordern.
 
-1 Die Swissmedic kann auf Gesuch hin das Inverkehrbringen und die Inbetriebnah-
+<sup>8</sup> Die Rechnung für Analysen auf Sars-CoV-2, die bei Personen durchgeführt werden, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 2020[^47] nicht erfüllen, muss mit dem Vermerk «Analyse auf Sars-CoV-2 ohne Erfüllung der Beprobungskriterien» versehen sein.[^48]
 
-me von Medizinprodukten, für die kein Konformitätsbewertungsverfahren nach
-Artikel 10 der Medizinprodukteverordnung vom 17. Oktober 200123 (MepV) durchgeführt wurde, bewilligen, wenn deren Verwendung zur Verhütung und Bekämp20
-21
-22
-23
+# 4. Kapitel: Versammlungen von Gesellschaften
 
-8
+###### Art. 27
 
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-SR 812.212.1
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-SR 812.213
+<sup>1</sup>
 
-Covid-19-Verordnung 3
+Bei Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der voraussichtlichen Anzahl Teilnehmerinnen und Teilnehmer und ohne Einhaltung der Einladungsfrist anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte ausschliesslich ausüben können:
 
-818.101.24
+- a. auf schriftlichem Weg oder in elektronischer Form; oder
+- b. durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
 
-fung des Coronavirus in der Schweiz im Interesse der öffentlichen Gesundheit oder
-der Patientensicherheit oder -gesundheit liegt und unter Berücksichtigung ihrer
-Zweckbestimmung die Erfüllung der grundlegenden Anforderungen sowie die
-Wirksamkeit und Leistung ausreichend nachgewiesen werden.
-2 Im Rahmen der Risikoabwägung nach Absatz 1 berücksichtigt die Swissmedic
-insbesondere den durch das BAG ausgewiesenen Beschaffungsbedarf zur Verhütung
-und Bekämpfung des Coronavirus in der Schweiz.
-3 Die Bewilligung wird gegenüber dem Schweizer Inverkehrbringer oder der ge-
+<sup>2</sup> Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 4. Die Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt oder elektronisch veröffentlicht werden.[^49]
 
-suchstellenden Institution oder Gesundheitseinrichtung verfügt. Sie kann befristet
-werden und unter Auflagen oder Bedingungen erfolgen.
-4 Gesichtsmasken, für die kein Konformitätsbewertungsverfahren nach Artikel 10
+# 5. Kapitel: Schlussbestimmungen
 
-MepV durchgeführt wurde, können ohne Bewilligung nach Absatz 1 in Verkehr
-gebracht werden, wenn sie:
-a.
+###### Art. 28 Aufhebung eines anderen Erlasses
 
-ausschliesslich für die nicht medizinische Verwendung in Verkehr gebracht
-werden; und
+Die COVID-19-Verordnung 2 vom 13. März 2020[^50] wird aufgehoben.
 
-b.
+###### Art. 28a[^51] Übergangsbestimmung zur Änderung vom 11. September 2020
 
-ausdrücklich als nicht für die medizinische Verwendung gekennzeichnet
-sind.
+Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
 
-5 Gesichtsmasken, die nach Absatz 4 in Verkehr gebracht werden, dürfen nicht in
+###### Art. 29 Inkrafttreten und Geltungsdauer
 
-Spitälern oder Arztpraxen für den direkten Kontakt mit Patientinnen und Patienten
-angewendet werden.
-6 Die Pflichten zur Produktebeobachtung nach der MepV, insbesondere die Sammel-
+<sup>1</sup> Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
 
-und Meldepflichten betreffend schwerwiegende Vorkommnisse, gelten weiterhin.
-Art. 2424
+<sup>2</sup> Sie gilt bis zum 13. September 2020.[^52]
 
-Einrichtungen, die nicht automatisierte Einzelpatienten-Schnelltests
-zum direkten Nachweis von Sars-CoV-2 durchführen dürfen
+<sup>3</sup> ...[^53]
 
-1 Nicht
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlängert.[^54]
 
-automatisierte Einzelpatienten-Schnelltests zum direkten Nachweis von
-Sars-CoV-2 (Sars-CoV-2-Schnelltests) dürfen nur in den folgenden Einrichtungen
-durchgeführt werden:
-a.
+Anhang 1
 
-in nach Artikel 16 des Epidemiengesetzes vom 28. September 201225 (EpG)
-bewilligten Laboratorien und von ihnen betriebenen Probenentnahmestellen;
-
-b.
-
-in Arztpraxen, Apotheken und Spitälern sowie in Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
-
-2 Sars-CoV-2-Schnelltests dürfen auch ausserhalb der in Absatz 1 erwähnten Ein-
-
-richtungen durchgeführt werden, sofern eine Laborleiterin oder ein Laborleiter, eine
-Ärztin oder ein Arzt oder eine Apothekerin oder ein Apotheker die Verantwortung
-für die Einhaltung der Anforderungen der Artikel 24–24b übernimmt.
-3 Auf
-
-molekularbiologischen Nachweisverfahren basierende Sars-CoV-2-Schnelltests dürfen nur durchgeführt werden:
-
-24
-25
-
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-SR 818.101
-
-9
-
-818.101.24
-
-Krankheitsbekämpfung
-
-a.
-
-in Einrichtungen nach Absatz 1 Buchstabe a;
-
-b.
-
-ausserhalb dieser Einrichtungen, sofern die Laborleiterin oder der Laborleiter einer solchen Einrichtung die Verantwortung für die Durchführung der
-Tests übernimmt.
-
-4 Einrichtungen nach Absatz 1 Buchstabe b dürfen Sars-CoV-2-Schnelltests ohne
-Bewilligung nach Artikel 16 EpG und ausserhalb von geschlossenen Systemen
-durchführen, wenn sie die folgenden Anforderungen erfüllen:
-
-a.
-
-Geeignete Sicherheitsmassnahmen und Schutzkonzepte zum Schutz der
-Menschen, der Tiere, der Umwelt und der biologischen Vielfalt sind vorgesehen und werden eingehalten.
-
-b.
-
-Die Tests werden nur durch dafür spezifisch geschultes Personal und gemäss
-den Anweisungen der Testhersteller durchgeführt.
-
-c.
-
-Die Testergebnisse werden unter Aufsicht von Personen mit der notwendigen spezifischen Fachexpertise interpretiert; dazu können auch externe
-Fachpersonen beigezogen werden.
-
-d.
-
-Die Einrichtungen führen eine Dokumentation, mit der die Rückverfolgbarkeit und die Qualität der eingesetzten Testsysteme nachgewiesen wird. Die
-Dokumentation ist aufzubewahren.
-
-e.
-
-Die Einrichtungen sind vom Kanton ermächtigt, solche Tests durchzuführen.
-
-5 Als Sars-CoV-2-Schnelltests gelten direkte Nachweismethoden, die die Antigene
-
-oder die Ribonukleinsäure von Sars-CoV-2 nachweisen. Die Tests erfolgen nicht
-automatisiert und mit minimalem Instrumentarium; automatisiert erfolgt höchstens
-das Ablesen des Testresultats.
-Art. 24a26
-
-In Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b
-zu verwendende Sars-CoV-2-Schnelltests
-
-1 In Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b werden nur Testsysteme
-
-verwendet, für die mittels einer unabhängigen Validierung durch ein nach Artikel 16
-EpG27 bewilligtes Labor nachgewiesen worden ist, dass deren Zuverlässigkeit und
-Leistung die Mindestkriterien nach Anhang 5a erfüllen.
-2 Statt der Testsysteme nach Absatz 1 können im Einzelfall auch Testsysteme verwendet werden, deren Validierung von einem europäisch anerkannten Laboratorium
-oder einer europäisch anerkannten Einrichtung durchgeführt wurde, sofern das BAG
-diese Validierung, unter Beizug der Schweizerischen Gesellschaft für Mikrobiologie
-(SGM) oder des Nationalen Referenzzentrum für neu auftretende Virusinfektionen
-(NAVI), anerkennt.
-3 Die Testsysteme nach den Absätzen 1 und 2 dürfen nur verwendet werden, soweit
-dadurch eine genügende Versorgung mit Testmaterialien der Laboratorien nach
-Artikel 24 Absatz 1 Buchstabe a nicht gefährdet ist.
-26
-27
-
-10
-
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-SR 818.101
-
-Covid-19-Verordnung 3
-
-818.101.24
-
-4 Das EDI kann Anhang 5a der technischen und wissenschaftlichen Entwicklung
-
-anpassen.
-Art. 24b28
-
-Personen, bei denen Sars-CoV-2-Schnelltests durchgeführt
-werden dürfen
-
-1 Sars-CoV-2-Schnelltests dürfen nur bei Personen durchgeführt werden, die die
-
-Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 202029
-erfüllen.
-2 Sie dürfen in Einrichtungen nach Artikel 24 Absatz 1 oder ausserhalb dieser Ein-
-
-richtungen unter Einhaltung von Artikel 24 Absatz 2 auch bei Personen durchgeführt
-werden, die die Kriterien nach Absatz 1 nicht erfüllen, wenn:
-a.
-
-die Anforderungen nach den Artikeln 24 Absatz 4 und 24a erfüllt sind;
-
-b.
-
-die Einrichtung oder die Person, die Sars-CoV-2-Schnelltests durchführt:
-1. eine Probeentnahme in Hinblick auf eine molekularbiologische Analyse
-auf Sars-CoV-2 als Bestätigungsdiagnostik ermöglicht,
-2. die für das Contact-Tracing zuständige kantonale Stelle informiert,
-wenn keine Bestätigungsdiagnostik erfolgt.
-
-3 Das BAG veröffentlicht Informationen zum Einsatz von Sars-CoV-2-Schnelltests
-
-bei Personen, die die Kriterien nach Absatz 1 nicht erfüllen.
-Art. 24c30
-
-Liste der Sars-CoV-2-Schnelltests
-
-1 Das BAG führt eine Liste der Sars-CoV-2-Schnelltests, die verwendet werden
-
-können.
-2 Es veröffentlicht die Liste auf seiner Webseite und aktualisiert sie.
-
-Art. 24d31
-
-Zuständigkeit der Kantone bei der Durchführung von Sars-Cov-2Schnelltests
-
-Die Kantone sind für die Kontrollen der Einhaltung und die Durchsetzung der Anforderungen der Artikel 24–24b bei Einrichtungen nach Artikel 24 Absatz 1 Buchstabe b zuständig.
-
-28
-29
-
-30
-31
-
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-
-11
-
-818.101.24
-Art. 24e32
-
-Krankheitsbekämpfung
-
-Bekanntgabe von Daten
-
-Die Swissmedic kann den in Artikel 12 Absatz 1 genannten Bundesstellen Daten zu
-wichtigen medizinischen Gütern bekanntgeben, soweit dies für den Vollzug dieser
-Verordnung erforderlich ist. Diese Daten dürfen keine besonders schützenswerten
-Personendaten enthalten.
-
-3. Kapitel: Gesundheitsversorgung
-Art. 25
-
-Spitäler und Kliniken
-
-1 Die Kantone stellen sicher, dass in Spitälern und Kliniken im stationären Bereich
-
-für Covid-19-Patientinnen und -Patienten sowie für weitere medizinisch dringend
-angezeigte Untersuchungen und Behandlungen ausreichende Kapazitäten (namentlich Betten und Fachpersonal) zur Verfügung stehen, insbesondere in den Abteilungen der Intensivpflege und der Allgemeinen Inneren Medizin.
-2 Sie können zu diesem Zweck die Spitäler und Kliniken verpflichten:
-
-a.
-
-ihre Kapazitäten im stationären Bereich zur Verfügung zu stellen oder auf
-Abruf bereitzuhalten; und
-
-b.
-
-medizinisch nicht dringend angezeigte Untersuchungen und Behandlungen
-zu beschränken oder einzustellen.
-
-3 Die Spitäler und Kliniken müssen dafür sorgen, dass im ambulanten und im statio-
-
-nären Bereich die Versorgung mit Arzneimitteln für Covid-19-Patientinnen und
--Patienten sowie für weitere medizinisch dringend angezeigte Untersuchungen und
-Behandlungen gewährleistet ist.
-Art. 2633
-
-Übernahme der Kosten für Analysen auf Sars-CoV-2
-
-1 Der Bund übernimmt die Kosten von ambulant durchgeführten molekularbiologi-
-
-schen Analysen auf Sars-CoV-2, Analysen auf Sars-CoV-2-Antikörper sowie immunologischen Analysen auf Sars-CoV-2-Antigene und Sars-CoV-2-Schnelltests
-(Analysen auf Sars-CoV-2) bei Personen, die die Verdachts-, Beprobungs- und
-Meldekriterien des BAG vom 18. Dezember 202034 erfüllen. Die Leistungen, deren
-Kosten übernommen werden, und die Höchstbeträge pro Leistung sind in Anhang 6
-festgelegt. Das EDI kann die Höchstbeträge der Entwicklung der effektiven Kosten
-anpassen.35
-
-32
-33
-34
-
-35
-
-12
-
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests), in
-Kraft seit 2. Nov. 2020 (AS 2020 4495).
-Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-
-Covid-19-Verordnung 3
-
-818.101.24
-
-2 Der Bund übernimmt die Kosten nur, wenn die Leistungen nach Anhang 6 durch
-
-folgende Leistungserbringer erbracht werden:
-a.
-
-folgende Leistungserbringer nach dem Bundesgesetz vom 18. März 199436
-über die Krankenversicherung (KVG):
-1. Ärztinnen und Ärzte,
-2. Apothekerinnen und Apotheker,
-3. Spitäler,
-4. Laboratorien nach Artikel 54 Absatz 3 der Verordnung vom 27. Juni
-199537 über die Krankenversicherung (KVV) und Spitallaboratorien
-nach Artikel 54 Absatz 2 KVV, die über eine Bewilligung nach Artikel 16 Absatz 1 EpG38 verfügen;
-
-b.
-
-Testzentren, die vom Kanton oder in dessen Auftrag betrieben werden.
-
-3 Die
-
-Krankenkassen nach Artikel 2 des Krankenversicherungsaufsichtsgesetzes
-vom 26. September 201439 und die Militärversicherung schulden den Leistungserbringern nach Absatz 2 die Vergütung der Leistungen nach dem System des Tiers
-payant im Sinne von Artikel 42 Absatz 2 KVG.
-4 Für die Leistungen nach Anhang 6 wird keine Kostenbeteiligung nach Artikel 64
-KVG erhoben.
-5 Die Leistungserbringer nach Absatz 2 dürfen den getesteten Personen im Rahmen
-der Leistungen nach Anhang 6 keine weiteren Kosten verrechnen. Sie müssen dem
-Schuldner der Vergütung zudem direkte oder indirekte Vergünstigungen auf den
-Kostenanteilen nach Anhang 6 Ziffern 1–3 weitergeben.
-6 Die Kosten der Analysen auf Sars-CoV-2, die bei Personen durchgeführt werden,
-
-die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember
-2020 nicht erfüllen, werden nicht vom Bund übernommen.40
-Art. 26a41
-
-Verfahren zur Übernahme der Kosten für Analysen auf Sars-CoV-2
-
-1 Die Leistungserbringer nach Artikel 26 Absatz 2 senden die Rechnung über Leis-
-
-tungen nach Anhang 6 dem Versicherer spätestens sechs Monate nach Erbringung
-der Leistungen. Die Rechnung darf nur die Leistungen nach Anhang 6 beinhalten.
-Die Übermittlung erfolgt vorzugsweise elektronisch.42
-
-36
-37
-38
-39
-40
-41
-
-42
-
-SR 832.10
-SR 832.102
-SR 818.101
-SR 832.12
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I
-der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests), in Kraft seit 2. Nov. 2020
-(AS 2020 4495).
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-
-13
-
-818.101.24
-
-Krankheitsbekämpfung
-
-2 Die Leistungserbringer nach Artikel 26 Absatz 2 dürfen Leistungen nach Anhang 6
-
-Ziffer 1 nicht nach der Position 3186.00 von Anhang 3 der KrankenpflegeLeistungsverordnung vom 29. September 199543 verrechnen.
-3 Zuständig ist der Versicherer nach Artikel 26 Absatz 3, bei dem die getestete
-
-Person gegen Krankheit versichert ist. Bei Personen, die nicht in der Schweiz versichert sind, ist die gemeinsame Einrichtung nach Artikel 18 KVG44 zuständig.
-4 Die Versicherer kontrollieren die Rechnungen und prüfen, ob die Leistungen nach
-
-Anhang 6 von einem Leistungserbringer nach Artikel 26 Absatz 2 korrekt abgerechnet worden sind. Sie beachten bei der Bearbeitung der Daten die Artikel 84–84b
-KVG.
-5 Sie melden dem BAG die Anzahl Analysen, die sie den Leistungserbringern nach
-
-Artikel 26 Absatz 2 vergütet haben, sowie den vergüteten Betrag jeweils auf Anfang
-Januar, April, Juli und Oktober. Die externen Revisionsstellen der Versicherer und
-der gemeinsamen Einrichtung prüfen jährlich die Meldungen und die Durchführung
-von geeigneten Kontrollen im Sinne von Absatz 4 und erstatten dem BAG Bericht.
-Das BAG kann von den Versicherern und der gemeinsamen Einrichtung zusätzliche
-Informationen zu den vergüteten Beträgen je Leistungserbringer nach Artikel 26
-Absatz 2 verlangen.45
-6 Der Bund zahlt den Versicherern die von ihnen vergüteten Leistungen quartals-
-
-weise.
-7 Bei Verletzung der Meldepflichten nach Artikel 12 EpG46 durch den Leistungser-
-
-bringer kann der Bund die Vergütung beim Leistungserbringer zurückfordern.
-8 Die Rechnung für Analysen auf Sars-CoV-2, die bei Personen durchgeführt wer-
-
-den, die die Verdachts-, Beprobungs- und Meldekriterien des BAG vom 18. Dezember 202047 nicht erfüllen, muss mit dem Vermerk «Analyse auf Sars-CoV-2 ohne
-Erfüllung der Beprobungskriterien» versehen sein.48
-
-4. Kapitel: Versammlungen von Gesellschaften
-Art. 27
-1 Bei Versammlungen von Gesellschaften kann der Veranstalter ungeachtet der
-voraussichtlichen Anzahl Teilnehmerinnen und Teilnehmer und ohne Einhaltung der
-Einladungsfrist anordnen, dass die Teilnehmerinnen und Teilnehmer ihre Rechte
-ausschliesslich ausüben können:
-43
-44
-45
-46
-47
-
-48
-
-14
-
-SR 832.112.31
-SR 832.10
-Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-SR 818.101
-Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen >
-Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
-Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit
-21. Dez. 2020 (AS 2020 5801).
-
-Covid-19-Verordnung 3
-
-818.101.24
-
-a.
-
-auf schriftlichem Weg oder in elektronischer Form; oder
-
-b.
-
-durch einen vom Veranstalter bezeichneten unabhängigen Stimmrechtvertreter.
-
-2 Der Veranstalter entscheidet während der Frist gemäss Artikel 29 Absatz 4. Die
-
-Anordnung muss spätestens vier Tage vor der Veranstaltung schriftlich mitgeteilt
-oder elektronisch veröffentlicht werden.49
-
-5. Kapitel: Schlussbestimmungen
-Art. 28
-
-Aufhebung eines anderen Erlasses
-
-Die COVID-19-Verordnung 2 vom 13. März 202050 wird aufgehoben.
-Art. 28a51
-
-Übergangsbestimmung zur Änderung vom 11. September 2020
-
-Persönliche Schutzausrüstungen, die gestützt auf Artikel 24 des bisherigen Rechts
-zugelassen wurden, dürfen noch bis zum 30. Juni 2021 in Verkehr gebracht werden.
-Art. 29
-
-Inkrafttreten und Geltungsdauer
-
-1 Diese Verordnung tritt am 22. Juni 2020 um 00.00 Uhr in Kraft.
-2 Sie gilt bis zum 13. September 2020.52
-3 ...53
-4 Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2021 verlän-
-
-gert.54
-
-49
-50
-51
-52
-53
-54
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
-seit 14. Sept. 2020 (AS 2020 3695).
-[AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333
-1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
-Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
-seit 18. Sept. 2020 (AS 2020 3695).
-Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
-Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
-Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen;
-Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
-Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft
-seit 14. Sept. 2020 (AS 2020 3695).
-
-15
-
-818.101.24
-
-Krankheitsbekämpfung
-
-Anhang 155
 (Art. 3 Abs. 2)
 
-Liste der Risikoländer und -regionen
+# Liste der Risikoländer und -regionen
+
 Alle Staaten ausserhalb des Schengen-Raums, mit Ausnahme von:
-–
 
-55
+- – Andorra
+- – Australien
+- – Bulgarien
+- – Heiliger Stuhl
+- – Irland
+- – Japan
+- – Korea (Süd-)
+- – Kroatien
+- – Monaco
+- – Neuseeland
+- – Ruanda
+- – Rumänien
+- – San Marino
+- – Singapur
+- – Thailand
+- – Zypern
+- [tab]
 
-16
+Anhang 2
 
-Andorra
+Anhang 3
 
-–
-
-Australien
-
-–
-
-Bulgarien
-
-–
-
-Heiliger Stuhl
-
-–
-
-Irland
-
-–
-
-Japan
-
-–
-
-Korea (Süd-)
-
-–
-
-Kroatien
-
-–
-
-Monaco
-
-–
-
-Neuseeland
-
-–
-
-Ruanda
-
-–
-
-Rumänien
-
-–
-
-San Marino
-
-–
-
-Singapur
-
-–
-
-Thailand
-
-–
-
-Uruguay
-
-–
-
-Zypern
-
-Fassung gemäss Ziff. I der V des EJPD vom 29. Okt. 2020, in Kraft seit 3. Nov. 2020
-(AS 2020 4521).
-
-Covid-19-Verordnung 3
-
-818.101.24
-Anhang 256
-
-56
-
-Obsolet geworden durch die Aufhebung von Art. 8 (s. Art. 6 Ziff. 1 der Covid-19Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom
-2. Juli 2020, AS 2020 2737).
-
-17
-
-818.101.24
-
-Krankheitsbekämpfung
-
-Anhang 357
 (Art. 9 Abs. 3)
 
-Einschränkungen des grenzüberschreitenden Personenverkehrs
+# Einschränkungen des grenzüberschreitenden Personenverkehrs
+
 Der Personenverkehr aus folgenden Staaten in die Schweiz ist untersagt:
 
-57
+- – Südafrika
+- – Vereinigtes Königreich
 
-18
+Anhang 4
 
-–
-
-Südafrika
-
-–
-
-Vereinigtes Königreich
-
-Fassung gemäss Ziff. II der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um
-13.00 Uhr (AS 2020 6395).
-
-818.101.24
-
-Covid-19-Verordnung 3
-
-Anhang 458
 (Art. 11 Abs. 1, 19 Abs. 1 sowie 21 Abs. 2)
 
-Liste der wichtigen Arzneimittel, Medizinprodukte
-und Schutzausrüstungen (wichtige medizinische Güter)
-1.
+# Liste der wichtigen Arzneimittel, Medizinprodukte und Schutzausrüstungen (wichtige medizinische Güter)
 
-Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
+## 1. Wirkstoffe sowie Arzneimittel mit den aufgeführten Wirkstoffen
 
-1. Tocilizumab
-2. Remdesivir
-3. Propofol
-4. Midazolam
-5. Ketamin
-6. Dexmedetomidin
-7. Dobutamin
-8. Sufentanil
-9. Remifentanyl
-10. Rocuronium
-11. Atracurium
-12. Suxamethonium
-13. Noradrenalin
-14. Adrenalin
-15. Insulin
-16. Fentanyl
-17. Heparin
-18. Argatroban
-19. Morphin
-20. Paracetamol (parenteral)
-21. Metamizol (parenteral)
-22. Lorazepam
-23. Dexamethason
-24. Co-Amoxicillin
-25. Piperacillin/Tazobactam
-26. Meropenem
-58
+- 1. Tocilizumab
+- 2. Remdesivir
+- 3. Propofol
+- 4. Midazolam
+- 5. Ketamin
+- 6. Dexmedetomidin
+- 7. Dobutamin
+- 8. Sufentanil
+- 9. Remifentanyl
+- 10. Rocuronium
+- 11. Atracurium
+- 12. Suxamethonium
+- 13. Noradrenalin
+- 14. Adrenalin
+- 15. Insulin
+- 16. Fentanyl
+- 17. Heparin
+- 18. Argatroban
+- 19. Morphin
+- 20. Paracetamol (parenteral)
+- 21. Metamizol (parenteral)
+- 22. Lorazepam
+- 23. Dexamethason
+- 24. Co-Amoxicillin
+- 25. Piperacillin/Tazobactam
+- 26. Meropenem
+- 27. Imipenem/Cilastatin
+- 28. Cefuroxim
+- 29. Ceftriaxon
+- 30. Amikazin
+- 31. Posaconazol
+- 32. Fluconazol
+- 33. Voriconazol
+- 34. Caspofungin
+- 35. Esmolol (parenteral)
+- 36. Metoprolol (parenteral)
+- 37. Labetalol (parenteral)
+- 38. Clonidin
+- 39. Amiodaron
+- 40. Furosemid
+- 41. Covid-19-Impfstoffe
+- 42. Impfstoffe gegen Influenza
+- 43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
+- 44. Covid-19-Immun-Therapeutika
+- 45. Medizinalgase
 
-Fassung gemäss Ziff. I der V des BAG vom 6. Okt. 2020 (Liste der wichtigen medizinischen Güter und Liste der Wirkstoffe zur Behandlung von Covid-19), in Kraft seit
-19. Okt. 2020 (AS 2020 4129).
+## 2. Medizinprodukte im Sinne der Medizinprodukteverordnung <br>vom 17. Oktober 2001[^55]
 
-19
+- 1. Beatmungsgeräte
+- 2. Überwachungsgeräte in der Intensivmedizin
+- 3. In-vitro-Diagnostika («Covid-19-Tests», einschliesslich präanalytische Bestandteile und Instrumente)
+- 4. Chirurgische Masken / OP-Masken (Hygienemasken)
+- 5. Chirurgische Handschuhe / Untersuchungshandschuhe
+- 6. Medizinischer Sauerstoff
+- 7. Infusionslösungen
+- 8. Probenahme-Kits (Röhrchen und Tupfer)
 
-818.101.24
+## 3. Persönliche Schutzausrüstungen und weitere Ausrüstung
 
-Krankheitsbekämpfung
+### 3.1 Persönliche Schutzausrüstungen im Sinne <br>der PSA-Verordnung vom 25. Oktober 2017[^56]
 
-27. Imipenem/Cilastatin
-28. Cefuroxim
-29. Ceftriaxon
-30. Amikazin
-31. Posaconazol
-32. Fluconazol
-33. Voriconazol
-34. Caspofungin
-35. Esmolol (parenteral)
-36. Metoprolol (parenteral)
-37. Labetalol (parenteral)
-38. Clonidin
-39. Amiodaron
-40. Furosemid
-41. Covid-19-Impfstoffe
-42. Impfstoffe gegen Influenza
-43. Impfstoff gegen bakterielle Pneumonie (Prevenar 13)
-44. Covid-19-Immun-Therapeutika
-45. Medizinalgase
+- 1. Atemschutzmasken (FFP2 und FFP3)
+- 2. Überschürzen
+- 3. Schutzanzüge
+- 4. Schutzbrillen
+- 5. Einwegkopfhauben
 
-2.
+### 3.2 Weitere Ausrüstung
 
-Medizinprodukte im Sinne der Medizinprodukteverordnung
-vom 17. Oktober 200159
+- 1. Hände-Desinfektionsmittel
+- 2. Flächen-Desinfektionsmittel
+- 3. Ethanol
 
-1. Beatmungsgeräte
-2. Überwachungsgeräte in der Intensivmedizin
-3. In-vitro-Diagnostika («Covid-19-Tests», einschliesslich präanalytische
-Bestandteile und Instrumente)
-4. Chirurgische Masken / OP-Masken (Hygienemasken)
-5. Chirurgische Handschuhe / Untersuchungshandschuhe
-6. Medizinischer Sauerstoff
-7. Infusionslösungen
-8. Probenahme-Kits (Röhrchen und Tupfer)
+4. Hygieneartikel in der Intensivmedizin (z. B. absorbierende Unterlagen, Windeln, Rectalkollektoren, Artikel zur Mund- und Rachenhygiene
 
-59
+Anhang 5
 
-20
-
-SR 812.213
-
-Covid-19-Verordnung 3
-
-3.
-3.1
-
-818.101.24
-
-Persönliche Schutzausrüstungen und weitere Ausrüstung
-Persönliche Schutzausrüstungen im Sinne
-der PSA-Verordnung vom 25. Oktober 201760
-
-1. Atemschutzmasken (FFP2 und FFP3)
-2. Überschürzen
-3. Schutzanzüge
-4. Schutzbrillen
-5. Einwegkopfhauben
-
-3.2
-
-Weitere Ausrüstung
-
-1. Hände-Desinfektionsmittel
-2. Flächen-Desinfektionsmittel
-3. Ethanol
-4. Hygieneartikel in der Intensivmedizin (z. B. absorbierende Unterlagen, Windeln,
-Rectalkollektoren, Artikel zur Mund- und Rachenhygiene
-
-60
-
-SR 930.115
-
-21
-
-818.101.24
-
-Krankheitsbekämpfung
-
-Anhang 561
 (Art. 21 Abs. 1 und 3 sowie 22 Abs. 1)
 
-Liste der Wirkstoffe für die Behandlung von Covid-19
-1. Remdesivir
-2. Tocilizumab
+# Liste der Wirkstoffe für die Behandlung von Covid-19
 
-61
+- 1. Remdesivir
+- 2. Tocilizumab
 
-22
+Anhang 5a
 
-Fassung gemäss Ziff. I der V des BAG vom 6. Okt. 2020 (Liste der wichtigen medizinischen Güter und Liste der Wirkstoffe zur Behandlung von Covid-19), in Kraft seit
-19. Okt. 2020 (AS 2020 4129).
+(Art. 24*a* Abs. 1)
 
-Covid-19-Verordnung 3
+# Mindestkriterien in Bezug auf die Zuverlässigkeit und Leistung von Sars-CoV-2-Schnelltests
 
-818.101.24
-Anhang 5a62
-(Art. 24a Abs. 1)
+## 1 Allgemeines
 
-Mindestkriterien in Bezug auf die Zuverlässigkeit und Leistung
-von Sars-CoV-2-Schnelltests
-1
+- 1.1 Alle zu validierenden Tests müssen mit einer Realtime-Reverse-Transkriptase-Polymerase-Kettenreaktion (RT-PCR) aus Nase-Rachen-Abstrich verglichen werden.
+- 1.2 Für die Verwendung solcher Sars-CoV-2-Schnelltests wird eine unabhängige Validierung vorausgesetzt. Die Sars-CoV-2-Schnelltests werden grundsätzlich anhand der klinischen Validierungskriterien nach Ziffer 2 validiert. Ausnahme sind Sars-CoV-2-Antigen-Schnelltests aus dem Nasen-Rachen-Abstrich; für diese Tests ist eine technische Validierung nach Ziffer 3 möglich.
 
-Allgemeines
+## 2 Kriterien für die klinische Validierung
 
-1.1
+- 2.1 Die Untersuchung von Sensitivität und Spezifität in der klinischen Validierung müssen auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren. Die verwendeten Proben müssen von symptomatischen Patientinnen und Patienten gemäss den klinischen Kriterien des BAG stammen, welche innerhalb von 0–4 Tagen nach Beginn der Symptomatik getestet worden sind.
+- 2.2 Die Sensitivität des Tests muss bei mindestens 85 % und die Spezifität bei mindestens 99 % liegen.
 
-Alle zu validierenden Tests müssen mit einer Realtime-Reverse-Transkriptase-Polymerase-Kettenreaktion (RT-PCR) aus Nase-Rachen-Abstrich
-verglichen werden.
+## 3 Kriterien für die technische Validierung von Sars-CoV-2-<br>Antigen-Schnelltests aus Nasen-Rachen-Abstrich
 
-1.2
+- 3.1 Die Bestimmung von Sensitivität und Spezifität in der technischen Validierung muss auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2-negativen Proben basieren, davon mindestens 50 Proben mit einer Viruslast von mindestens 10e5 Viruskopien/ml.
+- 3.2
+  Die zu validierenden Antigen-Schnelltests haben folgende Mindestanforderungen betreffend die Sensitivität in Abhängigkeit der Kopienzahl des Ausgangsmaterials wie folgt zu erfüllen:
+  - – für 10e7 Kopien/ml: 95 %
+  - – für 10e6 Kopien/ml: 90 %
+  - – für 10e5 Kopien/ml: 80 %
+- 3.3 Die Anforderung an die Spezifität liegt bei mindestens 99 %.
 
-Für die Verwendung solcher Sars-CoV-2-Schnelltests wird eine unabhängige Validierung vorausgesetzt. Die Sars-CoV-2-Schnelltests werden grundsätzlich anhand der klinischen Validierungskriterien nach Ziffer 2 validiert.
-Ausnahme sind Sars-CoV-2-Antigen-Schnelltests aus dem Nasen-RachenAbstrich; für diese Tests ist eine technische Validierung nach Ziffer 3 möglich.
+Anhang 6
 
-2
+(Art. 26 Abs. 1 und 26*a*Abs. 1)
 
-Kriterien für die klinische Validierung
+# Übernommene Leistungen und Höchstbeträge <br>bei Analysen auf Sars-CoV-2
 
-2.1
+## 1 Molekularbiologische Analysen auf Sars-CoV-2
 
-Die Untersuchung von Sensitivität und Spezifität in der klinischen Validierung müssen auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV2-negativen Proben basieren. Die verwendeten Proben müssen von symptomatischen Patientinnen und Patienten gemäss den klinischen Kriterien des
-BAG stammen, welche innerhalb von 0–4 Tagen nach Beginn der Symptomatik getestet worden sind.
-
-2.2
-
-Die Sensitivität des Tests muss bei mindestens 85 % und die Spezifität bei
-mindestens 99 % liegen.
-
-3
-
-Kriterien für die technische Validierung von Sars-CoV-2Antigen-Schnelltests aus Nasen-Rachen-Abstrich
-
-3.1
-
-Die Bestimmung von Sensitivität und Spezifität in der technischen Validierung muss auf mindestens 100 Sars-CoV-2-positiven und 300 Sars-CoV-2negativen Proben basieren, davon mindestens 50 Proben mit einer Viruslast
-von mindestens 10e5 Viruskopien/ml.
-
-3.2
-
-Die zu validierenden Antigen-Schnelltests haben folgende Mindestanforderungen betreffend die Sensitivität in Abhängigkeit der Kopienzahl des Ausgangsmaterials wie folgt zu erfüllen:
-– für 10e7 Kopien/ml: 95 %
-– für 10e6 Kopien/ml: 90 %
-
-62
-
-Eingefügt durch Ziff. III Abs. 1 der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in
-Kraft seit 21. Dez. 2020 (AS 2020 5801).
-
-23
-
-818.101.24
-–
-3.3
-
-24
-
-Krankheitsbekämpfung
-
-für 10e5 Kopien/ml: 80 %
-
-Die Anforderung an die Spezifität liegt bei mindestens 99 %.
-
-818.101.24
-
-Covid-19-Verordnung 3
-
-Anhang 663
-(Art. 26 Abs. 1 und 26a Abs. 1)
-
-Übernommene Leistungen und Höchstbeträge
-bei Analysen auf Sars-CoV-2
-1
-
-Molekularbiologische Analysen auf Sars-CoV-2
-
-1.1
-
-Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt der Bund
-höchstens 156 Franken.
-
-1.2.
-
-Im Betrag nach Ziffer 1.1 sind folgende Leistungen und Kostenanteile
-enthalten:
-a. für die Probenentnahme:
-Leistung
-
-Höchstbetrag
-
-Für das Patienten-Gespräch, die Probenentnahme,
-einschliesslich des Schutzmaterials, durch den
-Leistungserbringer nach Artikel 26 Absatz 2
-
-25 Fr.
-
-Für die Übermittlung des Testergebnisses durch
-den Leistungserbringer nach Artikel 26 Absatz 2
-an die getestete Person und an die zuständigen
-Behörden nach Artikel 12 Absatz 1 EpG64 sowie
-für die Anforderung des Freischaltcodes, der vom
-Proximity-Tracing-System für das Coronavirus
-Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion
-
-2.50 Fr.
-
-Für ein ausführliches Arzt-Patienten-Gespräch zur 22.50 Fr.
-Indikationsstellung durch die Ärztin oder den Arzt,
-sofern ein solches durchgeführt wird
-b.
-
-63
-
-64
-65
-
-für die molekularbiologische Analyse:
-Leistung
-
-Höchstbetrag
-
-Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV65 im Auftrag eines anderen
-Leistungserbringers nach Artikel 26 Absatz 2,
-davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung, die Over-
-
-106 Fr.
-
-82 Fr.
-24 Fr.
-
-Eingefügt durch Ziff. II der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests)
-(AS 2020 4495). Fassung gemäss Ziff. III Abs. 2 der V vom 18. Dez. 2020 (Sars-CoV-2Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
-SR 818.101
-SR 832.102
-
-25
-
-818.101.24
-
-Krankheitsbekämpfung
-
-Leistung
-
-Höchstbetrag
-
-headkosten und das Probenentnahmematerial
-87 Fr.
-Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial
-Bei Durchführung durch Spitallaboratorien nach
-Artikel 54 Absatz 2 KVV für den Eigenbedarf des
-Spitals, davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial
-
-82 Fr.
-5 Fr.
-
-87 Fr.
-82 Fr.
-5 Fr.
-
-2
-
-Analysen auf Sars-CoV-2- Antikörper
-
-2.1
-
-Für die Analyse auf Sars-CoV-2-Antikörper übernimmt der Bund höchstens
-99 Franken.
-
-2.2
-
-Im Betrag nach Ziffer 2.1 sind folgende Leistungen und Kostenanteile
-enthalten:
-a. für die Probenentnahme:
-Leistung
-
-Höchstbetrag
-
-Für das ausführliche Arzt-Patienten-Gespräch zur
-Indikationsstellung durch die Ärztin oder den Arzt
-
-22.50 Fr.
-
-Für die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel
-26 Absatz 2 Buchstabe a Ziffern 1, 3 und 4
-
-25 Fr.
-
-Für die Übermittlung des Testergebnisses an die getes- 2.50 Fr.
-tete Person und an die zuständigen Behörden
-nach Artikel 12 Absatz 1 EpG
-
-26
-
-818.101.24
-
-Covid-19-Verordnung 3
-
-b.
-
-für die Analyse auf Sars-CoV-2-Antikörper:
-Leistung
-
-Höchstbetrag
-
-Durchführung durch Laboratorien nach Artikel 54
-Absatz 3 KVV auf Anordnung der Kantonsärztin
-oder des Kantonsarztes, davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung, die Over
-headkosten und das Probenentnahme
-material
-
-49 Fr.
-25 Fr.
-24 Fr.
-
-3
-
-Immunologische Analysen auf Sars-CoV-2-Antigene
-und Sars-CoV-2-Schnelltests
-
-3.1
-
-Für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen
-Sars-CoV-2-Schnelltest übernimmt der Bund höchstens 99 Franken.
-
-3.2
-
-Im Betrag nach Ziffer 3.1 sind folgende Leistungen und Kostenanteile
-enthalten:
-a. für die Probenentnahme:
-Leistung
-
-Höchstbetrag
-
-Für das Patienten-Gespräch, die Probenentnahme, 25 Fr.
-einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2
-Für die Übermittlung des Testergebnisses durch den 2.50 Fr.
-Leistungserbringer nach Artikel 26 Absatz 2 an die
-getestete Person und an die zuständigen Behörden
-nach Artikel 12 Absatz 1 EpG sowie Anforderung
-des vom PT-System generierten Freischaltcodes bei
-nachgewiesener Infektion
-Für ein ausführliches Arzt-Patienten-Gespräch zur
-Indikationsstellung durch die Ärztin oder den Arzt,
-sofern ein solches durchgeführt wird
-
-22.50 Fr.
-
-27
-
-818.101.24
-
-Krankheitsbekämpfung
-
-b.
-
-für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest:
-Leistung
-
-Höchstbetrag
-
-Bei Durchführung durch Laboratorien nach Artikel
-54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2 , davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung
-
-30 Fr.
-25 Fr.
-5 Fr.
-
-49 Fr.
-Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV im Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial
-
-25 Fr.
-
-Bei Durchführung durch einen anderen Leistungser30 Fr.
-bringer nach Artikel 26 Absatz 2, davon:
-für die Analyse und die Meldung an die
-Behörden nach Artikel 12 Absatz 2 EpG
-für die Auftragsabwicklung
-
-25 Fr.
-
-24 Fr.
-
-5 Fr.
-
-4
-
-Kostenübernahme im Fall von mehreren Analysen
-bei einer Person am gleichen Tag
-
-4.1
-
-Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische
-Analyse auf Sars-CoV-2 nach Ziffer 1 als auch eine Analyse auf Sars-CoV2-Antikörper nach Ziffer 2 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.2 Buchstabe a und 2.2
-Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial nach den Ziffern 1.2 Buchstabe b
-und 2.2 Buchstabe b nur einmal.
-
-4.2
-
-Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische
-Analyse auf Sars-CoV-2 nach Ziffer 1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene nach Ziffer 3 oder ein Sars-Cov-2-Schnelltest
-nach Ziffer 3 durchgeführt, so übernimmt der Bund den Kostenanteil für die
-Probenentnahme nach den Ziffern 1.2 Buchstabe a und 3.2 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das
-Probenentnahmematerial beziehungsweise für die Auftragsabwicklung nach
-den Ziffern 1.2 Buchstabe b und 3.2 Buchstabe b nur einmal.
-
-28
+- 1.1 Für molekularbiologische Analysen auf Sars-CoV-2 übernimmt der Bund höchstens 156 Franken.
+- 1.2.
+  Im Betrag nach Ziffer 1.1 sind folgende Leistungen und Kostenanteile enthalten:
+  - a. für die Probenentnahme:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
+| Für die Übermittlung des Testergebnisses durch <br>den Leistungserbringer nach Artikel 26 Absatz 2 <br>an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG[^57] sowie <br>für die Anforderung des Freischaltcodes, der vom Proximity-Tracing-System für das Coronavirus <br>Sars-CoV-2 (PT-System) generiert wird, bei nachgewiesener Infektion | 2.50 Fr. |
+| Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
+
+- b. für die molekularbiologische Analyse:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV[^58] im Auftrag eines anderen Leistungserbringers nach Artikel 26 Absatz 2, <br>davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 106 Fr. 82 Fr.<br><br> 24 Fr. |
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 87 Fr. <br><br><br> 82 Fr. <br><br> 5 Fr. |
+| Bei Durchführung durch Spitallaboratorien nach Artikel 54 Absatz 2 KVV für den Eigenbedarf des Spitals, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over headkosten und das Probenentnahme-<br> material | 87 Fr. <br><br><br> 82 Fr. <br><br> 5 Fr. |
+
+### 1.1–1.4...[^59]
+
+### 1.5 Mutationsspezifische Zweit-PCR auf Sars-CoV-2
+
+- 1.5.1 Für die mutationsspezifische Zweit-PCR auf Sars-CoV-2 übernimmt der Bund höchstens 106 Franken.
+- 1.5.2 Im Betrag nach Ziffer 1.5.1 sind folgende Leistungen und Kostenanteile enthalten:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2 für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG | 82 Fr. |
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV und Spitallaboratorien nach Artikel 54 Absatz 2 KVV im Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overhead-<br> kosten und das Probenentnahmematerial | 106 Fr. <br><br><br> 82 Fr.<br><br> 24 Fr. |
+
+## 2 Analysen auf Sars-CoV-2- Antikörper
+
+- 2.1 Für die Analyse auf Sars-CoV-2-Antikörper übernimmt der Bund höchstens 99 Franken.
+- 2.2
+  Im Betrag nach Ziffer 2.1 sind folgende Leistungen und Kostenanteile enthalten:
+  - a. für die Probenentnahme:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Für das ausführliche Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt | 22.50 Fr. |
+| Für die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel <br>26 Absatz 2 Buchstabe a Ziffern 1, 3 und 4 | 25 Fr. |
+| Für die Übermittlung des Testergebnisses an die getestete Person und an die zuständigen Behörden <br>nach Artikel 12 Absatz 1 EpG | 2.50 Fr. |
+
+- b. für die Analyse auf Sars-CoV-2-Antikörper:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV auf Anordnung der Kantonsärztin oder des Kantonsarztes, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Over<br> headkosten und das Probenentnahme<br> material | 49 Fr. <br><br><br> 25 Fr. <br><br> 24 Fr. |
+
+## 3 Immunologische Analysen auf Sars-CoV-2-Antigene <br>und Sars-CoV-2-Schnelltests
+
+- 3.1 Für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest übernimmt der Bund höchstens 99 Franken.
+- 3.2
+  Im Betrag nach Ziffer 3.1 sind folgende Leistungen und Kostenanteile enthalten:
+  - a. für die Probenentnahme:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Für das Patienten-Gespräch, die Probenentnahme, einschliesslich des Schutzmaterials, durch den Leistungserbringer nach Artikel 26 Absatz 2 | 25 Fr. |
+| Für die Übermittlung des Testergebnisses durch den Leistungserbringer nach Artikel 26 Absatz 2 an die getestete Person und an die zuständigen Behörden nach Artikel 12 Absatz 1 EpG sowie Anforderung des vom PT-System generierten Freischaltcodes bei nachgewiesener Infektion | 2.50 Fr. |
+| Für ein ausführliches Arzt-Patienten-Gespräch zur Indikationsstellung durch die Ärztin oder den Arzt, sofern ein solches durchgeführt wird | 22.50 Fr. |
+
+- b. für die immunologische Analyse auf Sars-CoV-2-Antigene und für einen Sars-CoV-2-Schnelltest:
+
+| Leistung | Höchstbetrag |
+|---|---|
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV ohne Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2 , davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung | 30 Fr. <br><br><br> 25 Fr. <br> <br> 5 Fr. |
+| Bei Durchführung durch Laboratorien nach Artikel 54 Absatz 3 KVV im Auftrag eines Leistungserbringers nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung, die Overhead-<br> kosten und das Probenentnahmematerial | 49 Fr. <br><br><br> 25 Fr. <br><br> 24 Fr. |
+| Bei Durchführung durch einen anderen Leistungserbringer nach Artikel 26 Absatz 2, davon: <br> für die Analyse und die Meldung an die Behörden nach Artikel 12 Absatz 2 EpG<br> für die Auftragsabwicklung | <br>30 Fr. <br> 25 Fr. <br><br> 5 Fr. |
+
+## 4 Kostenübernahme im Fall von mehreren Analysen <br>bei einer Person am gleichen Tag
+
+- 4.1 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1 als auch eine Analyse auf Sars-CoV-2-Antikörper nach Ziffer 2 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.2 Buchstabe a und 2.2 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial nach den Ziffern 1.2 Buchstabe b und 2.2 Buchstabe b nur einmal.
+- 4.2 Werden bei einer Person am gleichen Tag sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1 als auch eine immunologische Analyse auf Sars-CoV-2-Antigene nach Ziffer 3 oder ein Sars-Cov-2-Schnelltest nach Ziffer 3 durchgeführt, so übernimmt der Bund den Kostenanteil für die Probenentnahme nach den Ziffern 1.2 Buchstabe a und 3.2 Buchstabe a sowie denjenigen für die Auftragsabwicklung, die Overheadkosten und das Probenentnahmematerial beziehungsweise für die Auftragsabwicklung nach den Ziffern 1.2 Buchstabe b und 3.2 Buchstabe b nur einmal.
+- 4.3 Werden bei einer Person sowohl eine molekularbiologische Analyse auf Sars-CoV-2 nach Ziffer 1.1 als auch eine mutationsspezifische Zweit-PCR auf Sars-CoV-2 nach Ziffer 1.5 oder eine Sequenzierung auf Sars-CoV-2 nach Ziffer 1.6 vom selben Leistungserbringer nach Artikel 26 Absatz 2 durchgeführt, so übernimmt der Bund den Kostenanteil für die Auftragsabwicklung und die Overheadkosten nach den Ziffern 1.1.2 Buchstabe b und 1.5.2 Buchstabe a beziehungsweise 1.6.2 Buchstabe a nur einmal.
+
+[^1]: SR 818.102
+[^2]: SR 812.21
+[^3]: SR 818.101
+[^4]: Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um 13.00 Uhr (AS 2020 6395).
+[^5]: Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
+[^6]: SR 142.20
+[^7]: SR 0.142.112.681
+[^8]: SR 0.632.31
+[^9]: Fassung gemäss Ziff. I der V vom 21. Dez. 2020, in Kraft seit 21. Dez. 2020 um 13.00 Uhr (AS 2020 6395).
+[^10]: Aufgehoben durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), mit Wirkung seit 6. Juli 2020 (AS 2020 2611).
+[^11]: Aufgehoben durch Art. 6 Ziff. 1 der Covid-19-Verordnung Massnahmen im Bereich des internationalen Personenverkehrs vom 2. Juli 2020, mit Wirkung seit 6. Juli 2020 (AS 2020 2737).
+[^12]: Fassung gemäss Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
+[^13]: SR 0.142.112.681
+[^14]: SR 0.632.31
+[^15]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (Lockerungen in den Bereichen Grenze, Einreise und Zulassung zu Aufenthalt und Arbeitsmarkt), in Kraft seit 6. Juli 2020 (AS 2020 2611).
+[^16]: SR 142.20
+[^17]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^18]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^19]: SR 611.0
+[^20]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^21]: SR 812.212.1
+[^22]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^23]: SR 812.213
+[^24]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^25]: SR 818.101
+[^26]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^27]: SR 818.101
+[^28]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^29]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen > Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
+[^30]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^31]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^32]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^33]: Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests), in Kraft seit 2. Nov. 2020 (AS 2020 4495).
+[^34]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen > Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
+[^35]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^36]: SR 832.10
+[^37]: SR 832.102
+[^38]: SR 818.101
+[^39]: SR 832.12
+[^40]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^41]: Eingefügt durch Ziff. I der V vom 24. Juni 2020 (AS 2020 2549). Fassung gemäss Ziff. I der V vom 28. Okt. 2020 (Sars-CoV-2-Antigen-Schnelltests), in Kraft seit 2. Nov. 2020 (AS 2020 4495).
+[^42]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^43]: SR 832.112.31
+[^44]: SR 832.10
+[^45]: Fassung gemäss Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^46]: SR 818.101
+[^47]: Abrufbar unter www.bag.admin.ch > Krankheiten > Infektionskrankheiten bekämpfen > Meldesysteme für Infektionskrankheiten > Meldepflichtige Infektionskrankheiten > Meldeformulare.
+[^48]: Eingefügt durch Ziff. I der V vom 18. Dez. 2020 (Sars-CoV-2-Schnelltests), in Kraft seit 21. Dez. 2020 (AS 2020 5801).
+[^49]: Fassung gemäss Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
+[^50]: [AS 2020 773 783 841 863 867 1059 1065 1101 1131 1137 1155 1199 1245 1249 1333 1401 1501 1505 1585 1751 1815 1823 1835 2097 2099 2213 Art. 14 Ziff. 2]
+[^51]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 18. Sept. 2020 (AS 2020 3695).
+[^52]: Fassung gemäss Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), in Kraft seit 15. Aug. 2020 (AS 2020 3547).
+[^53]: Aufgehoben durch Ziff. II der V vom 12. Aug. 2020 (Maskenpflicht in Luftfahrzeugen; Grossveranstaltungen), mit Wirkung seit 15. Aug. 2020 (AS 2020 3547).
+[^54]: Eingefügt durch Ziff. I der V vom 11. Sept. 2020 (Verlängerung; Testkosten), in Kraft seit 14. Sept. 2020 (AS 2020 3695).
+[^55]: SR 812.213
+[^56]: SR 930.115
+[^57]: SR 818.101
+[^58]: SR 832.102
+[^59]: Treten am 28. Jan. 2021 in Kraft (AS 2021 54).
