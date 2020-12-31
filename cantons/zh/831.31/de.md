@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "831.31"
 title: "Zusatzleistungsverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://zh.odat.ch/cc/831.31-083.html"
+version: "2021-01-01"
+source: "https://zh.odat.ch/cc/831.31-111.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22508"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1 Anerkannte Heime
 
-Anerkannte Heime im Kanton Zürich im Sinne von Art. 25 a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971 (ELV)[^3] sind:
+Anerkannte Heime im Kanton Zürich im Sinne von Art. 25a Abs. 1 der Verordnung über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung vom 15. Januar 1971 (ELV)[^3] sind:
 
 - a. [^4] Einrichtungen, die auf der Spitalliste nach § 7 des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^5] oder der Pflegeheimliste nach § 4 des Pflegegesetzes vom 27. September 2010[^6] aufgeführt sind,
 - b. Einrichtungen mit Betriebsbewilligung nach § 6 des Gesetzes über die Invalideneinrichtungen für erwachsene Personen vom 1. Oktober 2007[^7],
@@ -68,17 +68,15 @@ Im Ausland entstandene Kosten werden vergütet, wenn
 - a. die jährliche Ergänzungsleistung für die berechtigte Person oder für einzelne Familienangehörige dahinfällt,
 - b. die berechtigte Person aus dem Kanton wegzieht oder in den Kanton zuzieht und der andere Kanton auf das Datum der Behandlung oder des Kaufs abstellt.
 
-###### § 6 d. Vergütung nach dem Tod
-
-Ist eine Person gestorben, die in die Berechnung der jährlichen Ergänzungsleistungen einbezogen war, werden die von ihr verursachten Krankheits- und Behinderungskosten sowie die Kosten für Hilfsmittel vergütet, wenn dies innert zwölf Monaten nach ihrem Tod verlangt wird.
+###### § 6[^13]
 
 ###### § 7 Kosten aus KVG
 
-<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^13] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
+<sup>1</sup> Die Beteiligung der Versicherten nach Art. 64 des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^14] an Kosten für Leistungen, welche die obligatorische Krankenpflegeversicherung übernimmt, wird vergütet.
 
 <sup>2</sup> Bei einem vorübergehenden Aufenthalt in einem Spital wird von der Kostenbeteiligung nach Abs. 1 ein angemessener Betrag für den Lebensunterhalt abgezogen.
 
-<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^14] gewählt, wird eine Kostenbeteiligung für Franchise und Selbstbehalt von gesamthaft höchstens Fr. 1000 pro Jahr vergütet.[^4]
+<sup>3</sup> Wird eine Versicherung mit höherer Franchise nach Art. 93 der Verordnung über die Krankenversicherung vom 27. Juni 1995 (KVV)[^15] gewählt, wird eine Kostenbeteiligung für Franchise und Selbstbehalt von gesamthaft höchstens Fr. 1000 pro Jahr vergütet.[^4]
 
 ###### § 8 Zahnbehandlungen
 
@@ -124,17 +122,25 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 - a. nicht in der Berechnung der Ergänzungsleistungen der bedürftigen Person eingeschlossen sind und
 - b. durch die Pflege und Betreuung eine länger dauernde, wesentliche Erwerbseinbusse erleiden.
 
-<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^15]
+<sup>3</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1 und 2 vor.[^16]
 
 ###### § 13 c. Bei direkt angestelltem Pflegepersonal
 
-<sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^14] erbracht werden kann.
+<sup>1</sup> Werden die Leistungen durch direkt angestelltes Pflege- und Betreuungspersonal erbracht und bezieht die hilfsbedürftige Person eine Hilflosenentschädigung für schwere oder mittelschwere Hilflosigkeit, wird jener Teil der Pflege und Betreuung vergütet, der nicht durch eine anerkannte Spitex-Organisation im Sinne von Art. 51 KVV[^15] erbracht werden kann.
 
 <sup>2</sup> Das Kantonale Sozialamt legt gegenüber den Durchführungsorganen im Einzelfall den Bedarf an Pflege und Betreuung und das Anforderungsprofil der anzustellenden Personen fest. Es wird dabei von einem Fachgremium beraten. Wird das Kantonale Sozialamt nicht beigezogen oder werden seine Vorgaben nicht eingehalten, werden keine Kosten vergütet.
 
-<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^14] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
+<sup>3</sup> Bei Personen ohne Zulassung nach Art. 39 oder Art. 45–49 KVV[^15] werden höchstens Fr. 30 brutto pro Stunde, bei Personen mit Zulassung höchstens Fr. 45 brutto pro Stunde vergütet.
 
-<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^15]
+<sup>4</sup> Ein Anspruch auf einen Assistenzbeitrag der IV geht den Ansprüchen gemäss Abs. 1–3 vor.[^16]
+
+###### § 13a[^17] d. Vorübergehende Heimaufenthalte
+
+<sup>1</sup> Die Kosten für vorübergehende Heim- und Spitalaufenthalte werden den Bezügerinnen und Bezügern einer jährlichen Ergänzungsleistung für die Dauer von längstens drei Monaten vergütet.
+
+<sup>2</sup> Von den Kosten wird ein angemessener Betrag für den Lebensunterhalt abgezogen.
+
+<sup>3</sup> Die Kostenbegrenzung gemäss § 11 Abs. 1 ZLG[^2] gilt sinngemäss.
 
 ###### § 14 Behinderte in Tagesstrukturen
 
@@ -164,7 +170,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>3</sup> Vergütet werden:
 
-- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^16],
+- a. ein Drittel des Kostenbeitrages der AHV für Hilfsmittel gemäss der Verordnung über die Abgabe von Hilfsmitteln durch die Altersversicherung vom 28. August 1978 (HVA)[^18],
 - b. die Kosten für weitere, vom Kantonalen Sozialamt bezeichnete Hilfsmittel, Pflegehilfs- und Behandlungsgeräte,
 - c. die Kosten für Ersatzteile und Behelfe, die im Rahmen eines chirurgischen Eingriffes eingesetzt werden.
 
@@ -186,7 +192,7 @@ Ausgewiesene Mehrkosten für ärztlich verordnete lebensnotwendige Diät von Per
 
 <sup>1</sup> Die Berechnung der Beihilfe für Ehepaare und Paare in eingetragener Partnerschaft richtet sich nach §§ 13 ff. ZLG.
 
-<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1 a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
+<sup>2</sup> Bei Ehepaaren und Paaren in eingetragener Partnerschaft mit einem Ergänzungsleistungsanspruch nach Art. 1 oder Art. 1a ELV[^3] und Recht auf Beihilfe hat jede Person Anspruch auf Beihilfe für Alleinstehende.
 
 ###### § 19 Haushalte mit mehreren Personen
 
@@ -202,7 +208,7 @@ Bei Mehrpersonenhaushalten wird der rechnerische Anspruch auf Beihilfe um denjen
 
 <sup>3</sup> Bei Zuschüssen an in anerkannten Pflegeheimen oder Spitälern lebende Personen sind die Karenzfrist von § 13 ZLG betreffend die Wohnsitzdauer im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.[^4]
 
-<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^17] sind die Karenzfristen von Art. 5 ELG[^12] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
+<sup>4</sup> Bei Zuschüssen an invalide Personen nach Art. 7 des Bundesgesetzes über die Institutionen zur Förderung der Eingliederung von invaliden Personen vom 6. Oktober 2006 (IFEG)[^19] sind die Karenzfristen von Art. 5 ELG[^12] und § 13 ZLG betreffend die Wohnsitzdauer in der Schweiz oder im Kanton Zürich und das Erfordernis des tatsächlichen Aufenthalts im Kanton Zürich nicht anwendbar.
 
 ###### § 21 Verzicht auf Einkommen und Vermögen
 
@@ -219,6 +225,8 @@ Die Rückerstattung von Zuschüssen richtet sich nach den Bestimmungen für die 
 <sup>1</sup> Die Gemeinden melden dem Kantonalen Sozialamt auf den von ihm festgesetzten Zeitpunkt die zur Beitragsberechnung erforderlichen Angaben.
 
 <sup>2</sup> Das Kantonale Sozialamt setzt die Kostenanteile gemäss §§ 33 Abs. 2 und 34 ZLG fest und richtet sie aus.[^4]
+
+<sup>3</sup> Wird der Bundesbeitrag an die Verwaltungskosten gemäss Art. 24 Abs. 2 ELG[^12] gekürzt, stellt das Kantonale Sozialamt den Kürzungsbetrag nach Massgabe der Pflichtwidrigkeit denjenigen Gemeinden in Rechnung, welche die Kürzung verursacht haben.[^17]
 
 # F. Schlussbestimmung
 
@@ -238,11 +246,13 @@ Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 [^10]: LS 852.22.
 [^11]: Fassung gemäss RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
 [^12]: SR 831.30.
-[^13]: SR 832.10.
-[^14]: SR 832.102.
-[^15]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
-[^16]: SR 831.135.1.
-[^17]: SR 831.26.
-[^18]: Obsolet.
-[^19]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^20]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
+[^13]: Aufgehoben durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
+[^14]: SR 832.10.
+[^15]: SR 832.102.
+[^16]: Eingefügt durch RRB vom 28. September 2011 (OS 66, 865; ABl 2011, 2833). In Kraft seit 1. Januar 2012.
+[^17]: Eingefügt durch RRB vom 30. September 2020 (OS 75, 540; ABl 2020-10-09). In Kraft seit 1. Januar 2021.
+[^18]: SR 831.135.1.
+[^19]: SR 831.26.
+[^20]: Obsolet.
+[^21]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 385; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^22]: Eingefügt durch RRB vom 18. August 2010 (OS 65, 698; ABl 2010, 1783). In Kraft seit 1. Januar 2011.
