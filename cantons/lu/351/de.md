@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/54466/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Januar 2020)
+vom 6. April 2004 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 13b Absatz 5, 24, 27 Absatz 2, 29 und 30 Absatz 2 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1, auf § 81 des Personalgesetzes vom 26. Juni 20012 und auf Artikel 7 des Polizeikonkordats Zentralschweiz
@@ -253,12 +253,10 @@ h.
 5
 
 Polizeiregion Ebikon mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1.
-Adligenswil: Adligenswil, Meierskappel, Udligenswil
+1. * …
 2.
 Ebikon: Ebikon, Buchrain, Dierikon
-3.
-Meggen: Meggen
+3. * Meggen: Meggen, Adligenswil, Meierskappel, Udligenswil
 4.
 Root: Root, Gisikon, Honau
 5.
@@ -280,7 +278,7 @@ Malters: Malters, Schwarzenberg
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
 2. * Eschenbach: Eschenbach, Inwil, Rain
-3. * Hitzkirch: Hitzkirch, Aesch, Altwis, Ermensee, Schongau
+3. * Hitzkirch: Hitzkirch, Aesch, Ermensee, Schongau
 Polizeiregion Sursee mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Sursee: Sursee, Geuensee, Knutwil, Mauensee, Nottwil, Oberkirch, Schenkon
@@ -293,8 +291,7 @@ Triengen: Triengen, Büron, Schlierbach
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1.
-Willisau: Willisau, Gettnau, Hergiswil, Menznau
+1. * Willisau: Willisau, Hergiswil, Menznau
 2.
 Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
@@ -510,6 +507,8 @@ Ingress
 § 8a Abs. 1
 § 9 Abs. 1, a.
 § 9 Abs. 1, b.
+§ 9 Abs. 1, b., 1.
+§ 9 Abs. 1, b., 3.
 § 9 Abs. 1, c.
 § 9 Abs. 1, c., 3.
 § 9 Abs. 1, c., 3.
@@ -517,8 +516,10 @@ Ingress
 § 9 Abs. 1, e., 1.
 § 9 Abs. 1, e., 2.
 § 9 Abs. 1, e., 3.
+§ 9 Abs. 1, e., 3.
 § 9 Abs. 1, f., 2.
 § 9 Abs. 1, f., 6.
+§ 9 Abs. 1, g., 1.
 § 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 3.
 § 9 Abs. 1, g., 6.
@@ -565,6 +566,8 @@ Beschlussdatum
 27.11.2018
 10.11.2009
 22.03.2016
+10.11.2020
+10.11.2020
 22.03.2016
 15.12.2009
 22.03.2016
@@ -572,8 +575,10 @@ Beschlussdatum
 22.03.2016
 22.03.2016
 09.12.2008
+09.12.2020
 04.12.2012
 09.12.2008
+09.12.2020
 04.12.2012
 20.08.2019
 13.12.2005
@@ -620,6 +625,8 @@ Inkrafttreten
 01.01.2019
 01.01.2010
 01.06.2016
+01.01.2021
+01.01.2021
 01.06.2016
 01.01.2010
 01.06.2016
@@ -627,8 +634,10 @@ Inkrafttreten
 01.06.2016
 01.06.2016
 01.01.2009
+01.01.2021
 01.01.2013
 01.01.2009
+01.01.2021
 01.01.2013
 01.01.2020
 01.01.2006
@@ -674,6 +683,10 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -730,6 +743,8 @@ G 2018-097
 G 2018-097
 G 2009 369
 G 2016 69
+G 2020-085
+G 2020-085
 G 2016 69
 G 2009 460
 G 2016 69
@@ -737,8 +752,10 @@ G 2016 69
 G 2016 69
 G 2016 69
 G 2008 476
+G 2020-099
 G 2012 349
 G 2008 476
+G 2020-099
 G 2012 349
 G 2019-036
 G 2005 501
@@ -806,6 +823,10 @@ Beschlussdatum
 27.11.2018
 27.11.2018
 20.08.2019
+10.11.2020
+10.11.2020
+09.12.2020
+09.12.2020
 
 Inkrafttreten
 01.05.2004
@@ -861,6 +882,10 @@ Inkrafttreten
 01.01.2019
 01.01.2019
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -916,6 +941,10 @@ Ingress
 § 8a
 § 8a Abs. 1
 § 9 Abs. 1, g., 3.
+§ 9 Abs. 1, b., 1.
+§ 9 Abs. 1, b., 3.
+§ 9 Abs. 1, e., 3.
+§ 9 Abs. 1, g., 1.
 
 Änderung
 Erstfassung
@@ -969,6 +998,10 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 
@@ -1026,3 +1059,7 @@ G 2018-097
 G 2018-097
 G 2018-097
 G 2019-036
+G 2020-085
+G 2020-085
+G 2020-099
+G 2020-099
