@@ -3,563 +3,236 @@ jurisdiction: "VS"
 number: "412.5"
 title: "Gesetz über den kantonalen Berufsbildungsfonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95227/de"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/412.5/versions/2738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18845"
-format: "pdf"
+format: "lexwork"
 ---
 
 412.5
 
-Gesetz
-über den kantonalen Berufsbildungsfonds
+Gesetz<br>über den kantonalen Berufsbildungsfonds
+
 (GBBF)
-vom 17.06.2005 (Stand 01.01.2013)
+
+vom 17.06.2005 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
+
 eingesehen Artikel 60 des Bundesgesetzes über die Berufsbildung;
+
 eingesehen den Artikel 31 Absatz 2 Buchstabe b der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Grundsatz
+###### Art. 1 Grundsatz
 
-Das vorliegende Gesetz schafft einen kantonalen Berufsbildungsfonds im
-Sinne von Artikel 60 des Bundesgesetzes über die Berufsbildung (nachfolgend: Fonds), welcher mit juristischer Persönlichkeit ausgestattet ist.
-1
+<sup>1</sup> Das vorliegende Gesetz schafft einen kantonalen Berufsbildungsfonds im Sinne von Artikel 60 des Bundesgesetzes über die Berufsbildung (nachfolgend: Fonds), welcher mit juristischer Persönlichkeit ausgestattet ist.
 
-Art. 2
+###### Art. 2 Gleichstellung von Mann und Frau
 
-Gleichstellung von Mann und Frau
+<sup>1</sup> Jede Bezeichnung der Person, des Status oder der Funktion gilt in gleicher Weise für Mann und Frau.
 
-Jede Bezeichnung der Person, des Status oder der Funktion gilt in gleicher Weise für Mann und Frau.
-1
+###### Art. 3 Ziele des Fonds
 
-Art. 3
-1
+<sup>1</sup> Der Fonds hat zum Ziel:
 
-Ziele des Fonds
+- a) die finanziellen Aufwendungen der Berufsbildung auf sämtliche Betriebe aller Branchen des Kantons zu verteilen;
+- b) die Betriebe, welche Lehrlinge ausbilden, durch die Übernahme der anfallenden Ausbildungskosten im Sinne der gesetzlichen Vorschriften zu fördern;
+- c) \* innovative Massnahmen im Bereich der Berufsbildung, der beruflichen Weiterbildung und des beruflichen Nachwuchses zu fördern;
+- d) \* die Weiterbildung gemäss Weiterbildungsgesetz (WBG) zu unterstützen.
 
-Der Fonds hat zum Ziel:
+<sup>2</sup> Der Fonds ersetzt nicht:
 
-a)
-b)
+- a) das ordentlichen Subventionssystem von Bund und Kanton oder andere finanzielle Aufwendungen des Staates;
+- b) Aktionen, die durch Fonds von Arbeitgeber- und Arbeitnehmerverbänden finanziert werden;
+- c) Leistungen, die im Gesetz über Stipendien und Ausbildungsdarlehen vorgesehen sind.
 
-die finanziellen Aufwendungen der Berufsbildung auf sämtliche Betriebe aller Branchen des Kantons zu verteilen;
-die Betriebe, welche Lehrlinge ausbilden, durch die Übernahme der
-anfallenden Ausbildungskosten im Sinne der gesetzlichen Vorschriften
-zu fördern;
+###### Art. 4 Leistungen des Fonds
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Im Rahmen des Vollzugsreglements trägt der Fonds namentlich zur Finanzierung der folgenden Massnahmen bei:
 
-1
+- a) überbetriebliche Kurse, wie sie in den Bildungsverordnungen umschrieben sind, soweit sie nicht durch Subventionen des Bundes oder des Kantons abgedeckt sind;
+- b) Reisespesen der Lehrlinge für den Besuch der überbetrieblichen Kurse;
+- c) \* …
+- d) Kosten für Prüfungen und andere anerkannte Qualifikationsverfahren;
+- e) Kurse für Berufsbildner in Lehrbetrieben;
+- f) \* …
+- g) von der kantonalen Aufsichtsbehörde genehmigte Betriebspraktika;
+- h) kollektive Förderaktionen für die Berufsbildung und den beruflichen Nachwuchs;
+- i) \* andere Massnahmen im Zusammenhang mit der Berufsbildung, der beruflichen Weiterbildung, der Lehrstellenbesetzung und der Eingliederung Jugendlicher;
+- j) \* Weiterbildung für Erwachsene.
 
-412.5
-c)
-2
+<sup>2</sup> Falls für das Inkasso des Beitrags ein Branchenfonds an die Stelle des Fonds tritt, müssen dessen Leistungen mindestens gleichwertig wie jene des Fonds sein, insbesondere was die Übernahme der Kosten der überbetrieblichen Kurse betrifft. \*
 
-innovative Massnahmen im Bereich der Berufsbildung, der beruflichen Weiterbildung und des beruflichen Nachwuchses zu fördern.
+# 2 Organisation
 
-Der Fonds ersetzt nicht:
+###### Art. 5 Organe
 
-a)
-b)
-c)
+<sup>1</sup> Die Organe des Fonds sind:
 
-das ordentlichen Subventionssystem von Bund und Kanton oder
-andere finanzielle Aufwendungen des Staates;
-Aktionen, die durch Fonds von Arbeitgeber- und Arbeitnehmerverbänden finanziert werden;
-Leistungen, die im Gesetz über Stipendien und Ausbildungsdarlehen
-vorgesehen sind.
+- a) die Verwaltungskommission;
+- b) die Verwaltung;
+- c) ein vom Staatsrat bestimmtes Kontrollorgan.
 
-Art. 4
+###### Art. 6 Verwaltungskommission
 
-Leistungen des Fonds
+<sup>1</sup> Die Verwaltungskommission ist das Entscheidungs- und Verwaltungsorgan des Fonds.
 
-Im Rahmen des Vollzugsreglements trägt der Fonds namentlich zur Finanzierung der folgenden Massnahmen bei:
-1
+<sup>2</sup> Sie wird vom Staatsrat ernannt und setzt sich aus Vertretern des Kantons, der Organisationen der Arbeitswelt und anderen kompetenten Kreisen zusammen.
 
-a)
+<sup>3</sup> Sie trifft ihre Entscheide mit der Mehrheit der anwesenden Mitglieder.
 
-überbetriebliche Kurse, wie sie in den Bildungsverordnungen umschrieben sind, soweit sie nicht durch Subventionen des Bundes oder
-des Kantons abgedeckt sind;
-b)
-Reisespesen der Lehrlinge für den Besuch der überbetrieblichen
-Kurse;
-c) * …
-d)
-Kosten für Prüfungen und andere anerkannte Qualifikationsverfahren;
-e)
-Kurse für Berufsbildner in Lehrbetrieben;
-f) * …
-g)
-von der kantonalen Aufsichtsbehörde genehmigte Betriebspraktika;
-h)
-kollektive Förderaktionen für die Berufsbildung und den beruflichen
-Nachwuchs;
-i)
-andere Massnahmen im Zusammenhang mit der Berufsbildung, der
-beruflichen Weiterbildung, der Lehrstellenbesetzung und der Eingliederung Jugendlicher.
-Falls für das Inkasso des Beitrags ein Branchenfonds an die Stelle des
-Fonds tritt, müssen dessen Leistungen mindestens gleichwertig wie jene
-des Fonds sein, insbesondere was die Übernahme der Kosten der überbetrieblichen Kurse betrifft. *
-2
+<sup>4</sup> Das Vollzugsreglement des Staatsrates regelt die Anzahl und die Aufteilung der Mitglieder, die Kompetenzen und die Arbeitsweise dieses Organs.
 
-2
+###### Art. 7 Verwaltung
 
-412.5
-2 Organisation
-Art. 5
-1
+<sup>1</sup> Die Verwaltung des Fonds wird einem Verwalter übertragen, der durch die Mittel des Fonds entlöhnt wird. Der Verwalter wird von der Verwaltungskommission ernannt.
 
-Organe
+<sup>2</sup> Er ist der Verwaltungskommission funktionell unterstellt.
 
-Die Organe des Fonds sind:
+<sup>3</sup> Er ist mit der Verwaltung und der Förderung des Fonds gegenüber potentiellen Empfängern beauftragt.
 
-a)
-b)
-c)
+# 3 Einnahmen
 
-die Verwaltungskommission;
-die Verwaltung;
-ein vom Staatsrat bestimmtes Kontrollorgan.
+###### Art. 8 Einnahmen
 
-Art. 6
+<sup>1</sup> Der Fonds wird geäufnet durch jährliche Beiträge der Arbeitgeber und der Selbstständigerwerbenden, die dem Ausführungsgesetz zum Bundesgesetz über die Familienzulagen vom 11. September 2008 (AGFamZG) unterliegen. \*
 
-Verwaltungskommission
+###### Art. 9 Höhe des Beitrages
 
-Die Verwaltungskommission ist das Entscheidungs- und Verwaltungsorgan des Fonds.
-1
+<sup>1</sup> Die Höhe des Beitrages wird jährlich durch den Staatsrat, auf Vorschlag der Verwaltungskommission, in Promille der gesamten AHV-pflichtigen Lohnsumme festgelegt.
 
-Sie wird vom Staatsrat ernannt und setzt sich aus Vertretern des Kantons,
-der Organisationen der Arbeitswelt und anderen kompetenten Kreisen zusammen.
-2
+<sup>2</sup> Der Beitragssatz darf ein Promille der Lohnsumme nicht überschreiten.
 
-3
+<sup>3</sup> Der Anteil des Kantonalen Berufsbildungsfonds variiert je nach Bedarf zwischen 0,03 und 0,06 Promille. Der Arbeitgeberbeitrag liegt zwischen 0,02 und 0,04 Promille und der Arbeitnehmerbeitrag zwischen 0,01 und 0,02 Promille. \*
 
-Sie trifft ihre Entscheide mit der Mehrheit der anwesenden Mitglieder.
+###### Art. 10 Inkasso - Organe
 
-Das Vollzugsreglement des Staatsrates regelt die Anzahl und die Aufteilung der Mitglieder, die Kompetenzen und die Arbeitsweise dieses Organs.
-4
+<sup>1</sup> Der Beitrag wird durch die im Sinne des AGFamZG im Kanton Wallis tätigen Familienzulagekassen eingezogen. Absatz 2 bleibt vorbehalten. \*
 
-Art. 7
+<sup>2</sup> Verfügt ein Berufsverband über einen eigenen Bildungsfonds, kann der Beitrag diesem Fonds entnommen werden.
 
-Verwaltung
+<sup>3</sup> Das Reglement legt die Inkassobedingungen und die Überweisung der erhobenen Beiträge an den Fonds fest.
 
-Die Verwaltung des Fonds wird einem Verwalter übertragen, der durch die
-Mittel des Fonds entlöhnt wird. Der Verwalter wird von der Verwaltungskommission ernannt.
-1
+###### Art. 11 \* …
 
-2
+###### Art. 12 Kompetenzen im Zusammenhang mit dem Inkasso
 
-Er ist der Verwaltungskommission funktionell unterstellt.
+<sup>1</sup> Die Familienzulagekassen beziehungsweise die gemäss Artikel 10 des vorliegenden Gesetzes mit dem Inkasso beauftragten Organe sind zuständig für:
 
-Er ist mit der Verwaltung und der Förderung des Fonds gegenüber potentiellen Empfängern beauftragt.
-3
+- a) die Abklärung der Unterstellung oder der Befreiung von Arbeitgebern gemäss Artikel 8 dieses Gesetzes und für die Verfügung der entsprechenden Entscheide;
+- b) Mahnungen an Arbeitgeber, welche ihren Verpflichtungen gemäss Gesetz und Reglement nicht nachkommen;
+- c) die Einschätzungen von Amtes wegen, wenn ein zahlungspflichtiger Arbeitgeber nach der Mahnung die Grundlagen für die Berechnung des Beitrages nicht liefert; wenn der Arbeitgeber auch in den nachfolgenden Jahren seinen Verpflichtungen nicht nachkommt, wird der Schatzungsbeitrag von Amtes wegen erhöht; zehn Prozent des Beitrages jedoch im Maximum 5'000 Franken;
+- d) das Inkasso des Beitrags.
 
-3 Einnahmen
-Art. 8
+<sup>2</sup> Die gemäss Absatz 1 Buchstaben a und c getroffenen Entscheide der Familienzulagekassen gegen die keine Beschwerde erhoben wurde, werden voll-streckbaren gerichtlichen Urteilen im Sinne von Artikel 80 Absatz 2 des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889 gleichgestellt.
 
-Einnahmen
+###### Art. 13 Deckung der Inkassospesen
 
-Der Fonds wird geäufnet durch jährliche Beiträge der Arbeitgeber und der
-Selbstständigerwerbenden, die dem Ausführungsgesetz zum Bundesgesetz
-über die Familienzulagen vom 11. September 2008 (AGFamZG) unterliegen. *
-1
+<sup>1</sup> Die Verwaltungskosten für das Inkasso sind im Beitrag inbegriffen.
 
-3
+<sup>2</sup> Die mit dem Inkasso betrauten Organe werden entschädigt.
 
-412.5
-Art. 9
+###### Art. 14 Auskunftspflicht
 
-Höhe des Beitrages
+<sup>1</sup> Der Arbeitgeber muss alle notwendigen Auskünfte erteilen, namentlich bezüglich der Unterstellung, der Festlegung und des Inkassos des Beitrages.
 
-Die Höhe des Beitrages wird jährlich durch den Staatsrat, auf Vorschlag
-der Verwaltungskommission, in Promille der gesamten AHV-pflichtigen
-Lohnsumme festgelegt.
-1
+<sup>2</sup> Der Kantonale Familienfonds gemäss Artikel 44 AGFamZG ist ermächtigt, der Fondsverwaltung folgende Auskünfte zu erteilen: die Adressen der im Kanton Wallis tätigen Familienzulagekassen und der zugelassenen Unternehmen sowie die Höhe der AHV-pflichtigen Löhne und Einkommen gemäss der Walliser Gesetzgebung über die Familienzulagen. \*
 
-2
+###### Art. 15 Strafrechtliche Bestimmungen
 
-Der Beitragssatz darf ein Promille der Lohnsumme nicht überschreiten.
+<sup>1</sup> Der Arbeitgeber, der gegen das vorliegende Gesetz oder gegen die Vollzugsbestimmungen verstösst, namentlich:
 
-Art. 10
+- a) wer sich der Zahlung der Beiträge entzieht oder sich zu entziehen versucht;
+- b) wer vorsätzlich falsche oder unvollständige Informationen liefert oder sich weigert, sie zu liefern, wird mit Busse bis zu 10'000 Franken bestraft.
 
-Inkasso - Organe
+<sup>2</sup> Die Verwaltungskommission ist zuständig für den Erlass von Strafverfügungen.
 
-Der Beitrag wird durch die im Sinne des AGFamZG im Kanton Wallis täti gen Familienzulagekassen eingezogen. Absatz 2 bleibt vorbehalten. *
-1
+# 4 Gewährung von Leistungen
 
-Verfügt ein Berufsverband über einen eigenen Bildungsfonds, kann der
-Beitrag diesem Fonds entnommen werden.
-2
+###### Art. 16 Gewährungsbedingungen
 
-Das Reglement legt die Inkassobedingungen und die Überweisung der erhobenen Beiträge an den Fonds fest.
-3
+<sup>1</sup> Die Bedingungen für die Gewährung von Leistungen sind in dem vom Staatsrat erlassenen Vollzugsreglement festgelegt.
 
-Art. 11 *
+<sup>2</sup> Bei der Aufteilung der Hilfeleistungen aus dem Fonds werden die Beiträge der Begünstigten berücksichtigt.
 
-…
+###### Art. 17 Ausnahmen
 
-Art. 12
+<sup>1</sup> Die Verwaltungen und Arbeitgeber von Wirtschaftszweigen, die gemäss Artikel 8 des vorliegenden Gesetzes nicht beitragspflichtig sind, gelangen nicht in den Genuss von Leistungen des Fonds.
 
-Kompetenzen im Zusammenhang mit dem Inkasso
+###### Art. 18 Überschüsse
 
-Die Familienzulagekassen beziehungsweise die gemäss Artikel 10 des
-vorliegenden Gesetzes mit dem Inkasso beauftragten Organe sind zuständig für:
-1
+<sup>1</sup> Etwaige Überschüsse und Fehlbeträge des Fonds werden auf das nachfolgende Geschäftsjahr übertragen. Der Staatsrat berücksichtigt sie bei der Festlegung des Beitrags des nachfolgenden Jahres.
 
-a)
+<sup>2</sup> Bei Überschüssen wird zur raschen Rückvergütung der verschiedenen Kosten im Zusammenhang mit den Lehrbetrieben eine Reserve von 20 bis 30 Prozent der jährlichen Beiträge gebildet. \*
 
-b)
-c)
+# 5 Schlussbestimmungen
 
-d)
+###### Art. 19 Rechtsmittel und Verfahren
 
-4
+<sup>1</sup> Gegen Entscheide gemäss Artikel 12 kann bei der Verwaltungskommission des Fonds innert 30 Tagen ab Eröffnung des Entscheids Beschwerde eingereicht werden.
 
-die Abklärung der Unterstellung oder der Befreiung von Arbeitgebern
-gemäss Artikel 8 dieses Gesetzes und für die Verfügung der entsprechenden Entscheide;
-Mahnungen an Arbeitgeber, welche ihren Verpflichtungen gemäss
-Gesetz und Reglement nicht nachkommen;
-die Einschätzungen von Amtes wegen, wenn ein zahlungspflichtiger
-Arbeitgeber nach der Mahnung die Grundlagen für die Berechnung
-des Beitrages nicht liefert; wenn der Arbeitgeber auch in den nachfolgenden Jahren seinen Verpflichtungen nicht nachkommt, wird der
-Schatzungsbeitrag von Amtes wegen erhöht; zehn Prozent des Beitrages jedoch im Maximum 5'000 Franken;
-das Inkasso des Beitrags.
+<sup>2</sup> Gegen die Entscheide der Verwaltungskommission kann beim Staatsrat innert 30 Tagen ab Eröffnung des Entscheids Beschwerde eingereicht werden.
 
-412.5
-Die gemäss Absatz 1 Buchstaben a und c getroffenen Entscheide der Familienzulagekassen gegen die keine Beschwerde erhoben wurde, werden
-voll-streckbaren gerichtlichen Urteilen im Sinne von Artikel 80 Absatz 2 des
-Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889
-gleichgestellt.
-2
+<sup>3</sup> Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
 
-Art. 13
+###### Art. 20 Bestehende Fonds
 
-Deckung der Inkassospesen
+<sup>1</sup> Bestehende Fonds der Berufsverbände, welche vor Inkrafttreten des vorliegenden Gesetzes eingerichtet wurden und deren Leistungen jenen von Artikel 4 dieses Gesetzes mindestens gleichwertig sind, können vom Staatsrat anerkannt werden.
 
-1
+<sup>2</sup> Im Falle einer solchen Anerkennung haben die Fonds das Recht, den Beitrag einzuziehen und ihn den Vorschriften dieses Gesetzes und dessen Ausführungsreglements entsprechend zu verwalten.
 
-Die Verwaltungskosten für das Inkasso sind im Beitrag inbegriffen.
+<sup>3</sup> Ein jährlicher Tätigkeitsbericht ist der Verwaltungskommission zur Genehmigung vorzulegen.
 
-2
+<sup>4</sup> Um anerkannt zu werden, muss der Beitragssatz mindestens gleich hoch wie jener des kantonalen Fonds (Art. 9) festgesetzt werden.
 
-Die mit dem Inkasso betrauten Organe werden entschädigt.
+###### Art. 21 Inkrafttreten
 
-Art. 14
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Auskunftspflicht
+<sup>2</sup> Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des Gesetzes fest.
 
-Der Arbeitgeber muss alle notwendigen Auskünfte erteilen, namentlich bezüglich der Unterstellung, der Festlegung und des Inkassos des Beitrages.
-1
+CSW BO/Abl. 27/2005
 
-Der Kantonale Familienfonds gemäss Artikel 44 AGFamZG ist ermächtigt,
-der Fondsverwaltung folgende Auskünfte zu erteilen: die Adressen der im
-Kanton Wallis tätigen Familienzulagekassen und der zugelassenen Unternehmen sowie die Höhe der AHV-pflichtigen Löhne und Einkommen gemäss der Walliser Gesetzgebung über die Familienzulagen. *
-2
+# Änderungstabelle - Nach Beschluss
 
-Art. 15
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 17.06.2005 | 01.01.2006 | Erlass | Erstfassung | BO/Abl. 27/2005 |
+| 13.12.2012 | 01.01.2013 | Art. 4 Abs. 1, c) | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 4 Abs. 1, f) | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 4 Abs. 2 | eingefügt | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 8 Abs. 1 | geändert | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 10 Abs. 1 | geändert | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 11 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 14 Abs. 2 | geändert | BO/Abl. 10/2013, 37/2013 |
+| 13.12.2012 | 01.01.2013 | Art. 18 Abs. 2 | eingefügt | BO/Abl. 10/2013, 37/2013 |
+| 13.03.2020 | 01.01.2021 | Art. 3 Abs. 1, c) | geändert | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 3 Abs. 1, d) | eingefügt | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 Abs. 1, i) | geändert | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 4 Abs. 1, j) | eingefügt | RO/AGS 2020-101, 2020-102 |
+| 13.03.2020 | 01.01.2021 | Art. 9 Abs. 3 | eingefügt | RO/AGS 2020-101, 2020-102 |
 
-Strafrechtliche Bestimmungen
+# Änderungstabelle - Nach Artikel
 
-Der Arbeitgeber, der gegen das vorliegende Gesetz oder gegen die
-Vollzugsbestimmungen verstösst, namentlich:
-1
-
-a)
-b)
-
-wer sich der Zahlung der Beiträge entzieht oder sich zu entziehen
-versucht;
-wer vorsätzlich falsche oder unvollständige Informationen liefert oder
-sich weigert, sie zu liefern, wird mit Busse bis zu 10'000 Franken bestraft.
-
-Die Verwaltungskommission ist zuständig für den Erlass von Strafverfügungen.
-2
-
-4 Gewährung von Leistungen
-Art. 16
-
-Gewährungsbedingungen
-
-Die Bedingungen für die Gewährung von Leistungen sind in dem vom
-Staatsrat erlassenen Vollzugsreglement festgelegt.
-1
-
-5
-
-412.5
-Bei der Aufteilung der Hilfeleistungen aus dem Fonds werden die Beiträge
-der Begünstigten berücksichtigt.
-2
-
-Art. 17
-
-Ausnahmen
-
-Die Verwaltungen und Arbeitgeber von Wirtschaftszweigen, die gemäss
-Artikel 8 des vorliegenden Gesetzes nicht beitragspflichtig sind, gelangen
-nicht in den Genuss von Leistungen des Fonds.
-1
-
-Art. 18
-
-Überschüsse
-
-Etwaige Überschüsse und Fehlbeträge des Fonds werden auf das nachfolgende Geschäftsjahr übertragen. Der Staatsrat berücksichtigt sie bei der
-Festlegung des Beitrags des nachfolgenden Jahres.
-1
-
-Bei Überschüssen wird zur raschen Rückvergütung der verschiedenen
-Kosten im Zusammenhang mit den Lehrbetrieben eine Reserve von 20 bis
-30 Prozent der jährlichen Beiträge gebildet. *
-2
-
-5 Schlussbestimmungen
-Art. 19
-
-Rechtsmittel und Verfahren
-
-Gegen Entscheide gemäss Artikel 12 kann bei der Verwaltungskommission des Fonds innert 30 Tagen ab Eröffnung des Entscheids Beschwerde
-eingereicht werden.
-1
-
-Gegen die Entscheide der Verwaltungskommission kann beim Staatsrat
-innert 30 Tagen ab Eröffnung des Entscheids Beschwerde eingereicht werden.
-2
-
-Das Beschwerdeverfahren wird durch das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege geregelt.
-3
-
-Art. 20
-
-Bestehende Fonds
-
-Bestehende Fonds der Berufsverbände, welche vor Inkrafttreten des vorliegenden Gesetzes eingerichtet wurden und deren Leistungen jenen von
-Artikel 4 dieses Gesetzes mindestens gleichwertig sind, können vom
-Staatsrat anerkannt werden.
-1
-
-6
-
-412.5
-Im Falle einer solchen Anerkennung haben die Fonds das Recht, den Beitrag einzuziehen und ihn den Vorschriften dieses Gesetzes und dessen
-Ausführungsreglements entsprechend zu verwalten.
-2
-
-Ein jährlicher Tätigkeitsbericht ist der Verwaltungskommission zur Genehmigung vorzulegen.
-3
-
-Um anerkannt zu werden, muss der Beitragssatz mindestens gleich hoch
-wie jener des kantonalen Fonds (Art. 9) festgesetzt werden.
-4
-
-Art. 21
-
-Inkrafttreten
-
-1
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-2
-
-Der Staatsrat setzt den Zeitpunkt des Inkrafttretens des Gesetzes fest.
-
-7
-
-412.5
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-17.06.2005
-13.12.2012
-
-Inkrafttreten
-01.01.2006
-01.01.2013
-
-Element
-Erlass
-Art. 4 Abs. 1, c)
-
-Änderung
-Erstfassung
-aufgehoben
-
-13.12.2012
-
-01.01.2013
-
-Art. 4 Abs. 1, f)
-
-aufgehoben
-
-13.12.2012
-
-01.01.2013
-
-Art. 4 Abs. 2
-
-eingefügt
-
-13.12.2012
-
-01.01.2013
-
-Art. 8 Abs. 1
-
-geändert
-
-13.12.2012
-
-01.01.2013
-
-Art. 10 Abs. 1
-
-geändert
-
-13.12.2012
-
-01.01.2013
-
-Art. 11
-
-aufgehoben
-
-13.12.2012
-
-01.01.2013
-
-Art. 14 Abs. 2
-
-geändert
-
-13.12.2012
-
-01.01.2013
-
-Art. 18 Abs. 2
-
-eingefügt
-
-8
-
-Quelle Publikation
-BO/Abl. 27/2005
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-
-412.5
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 4 Abs. 1, c)
-
-Beschluss
-17.06.2005
-13.12.2012
-
-Inkrafttreten
-01.01.2006
-01.01.2013
-
-Änderung
-Erstfassung
-aufgehoben
-
-Art. 4 Abs. 1, f)
-
-13.12.2012
-
-01.01.2013
-
-aufgehoben
-
-Art. 4 Abs. 2
-
-13.12.2012
-
-01.01.2013
-
-eingefügt
-
-Art. 8 Abs. 1
-
-13.12.2012
-
-01.01.2013
-
-geändert
-
-Art. 10 Abs. 1
-
-13.12.2012
-
-01.01.2013
-
-geändert
-
-Art. 11
-
-13.12.2012
-
-01.01.2013
-
-aufgehoben
-
-Art. 14 Abs. 2
-
-13.12.2012
-
-01.01.2013
-
-geändert
-
-Art. 18 Abs. 2
-
-13.12.2012
-
-01.01.2013
-
-eingefügt
-
-Quelle Publikation
-BO/Abl. 27/2005
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-BO/Abl. 10/2013,
-37/2013
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 17.06.2005 | 01.01.2006 | Erstfassung | BO/Abl. 27/2005 |
+| Art. 3 Abs. 1, c) | 13.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-101, 2020-102 |
+| Art. 3 Abs. 1, d) | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
+| Art. 4 Abs. 1, c) | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| Art. 4 Abs. 1, f) | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| Art. 4 Abs. 1, i) | 13.03.2020 | 01.01.2021 | geändert | RO/AGS 2020-101, 2020-102 |
+| Art. 4 Abs. 1, j) | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
+| Art. 4 Abs. 2 | 13.12.2012 | 01.01.2013 | eingefügt | BO/Abl. 10/2013, 37/2013 |
+| Art. 8 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
+| Art. 9 Abs. 3 | 13.03.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-101, 2020-102 |
+| Art. 10 Abs. 1 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
+| Art. 11 | 13.12.2012 | 01.01.2013 | aufgehoben | BO/Abl. 10/2013, 37/2013 |
+| Art. 14 Abs. 2 | 13.12.2012 | 01.01.2013 | geändert | BO/Abl. 10/2013, 37/2013 |
+| Art. 18 Abs. 2 | 13.12.2012 | 01.01.2013 | eingefügt | BO/Abl. 10/2013, 37/2013 |
