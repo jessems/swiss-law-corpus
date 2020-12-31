@@ -1,103 +1,82 @@
 ---
 jurisdiction: "NW"
 number: "742.117"
-title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2020 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
+title: "Regierungsratsbeschluss betreffend die Festlegung der Höhe der Pflegetaxen 2021 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/181421/de"
+version: "2021-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.117/versions/598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32152"
-format: "pdf"
+format: "lexwork"
 ---
 
 742.117
-Regierungsratsbeschluss
-betreffend die Festlegung der Höhe der Pflegetaxen
-2020 für Pflegeleistungen von Organisationen der
-Krankenpflege und Hilfe zu Hause sowie
-Pflegefachpersonen
-vom 24. September 20191
 
-Der R e g ier u ngs r a t v on N i d wa ld e n,
-gestützt auf Art. 28h Abs. 2 des Einführungsgesetzes vom 25. Oktober
-2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2,
-bes c h l ies s t:
-1.
-Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen
-der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG2 betragen
-für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab
-1. Januar 2020 je Stunde:
-a. für Massnahmen der Abklärung und der Beratung
-(Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsver- Fr.
-128.00
-ordnung, KLV3)
-b. für Massnahmen der Untersuchung und der
-Behandlung (Art. 7 Abs. 2 lit. b KLV)
-Fr.
-99.00
-c. für Massnahmen der Grundpflege
-(Art. 7 Abs. 2 lit. c KLV)
-Fr.
-90.00
+Regierungsratsbeschluss<br>betreffend die Festlegung der Höhe der Pflegetaxen 2021 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen
 
-Stand: 15. Januar 2020
+vom 22.09.2020 (Stand 01.01.2021)
 
-1
+Der Regierungsrat von Nidwalden,
 
-742.117
-2.
-Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG2 als Organisationen der Krankenpflege
-und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und Klienten
-mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2020 je Stunde:
-a. für Massnahmen der Abklärung und der Beratung
-(Art. 7 Abs. 2 lit. a KLV3)
-Fr.
-115.20
-b. für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV)
-Fr.
-89.10
-c. für Massnahmen der Grundpflege
-(Art. 7 Abs. 2 lit. c KLV)
-Fr.
-81.00
-3.
-Für Pflegeleistungen gemäss Ziff. 1 lit. a-c mit Einsatzzeiten von insgesamt 30 Minuten oder weniger je Tag und Klientin oder Klient erfolgt zusätzlich eine pauschale Vergütung von Fr. 12.00.
-4.
-Für Pflegeleistungen bei akut oder chronisch kranken, behinderten oder
-sterbenden Minderjährigen erfolgt zusätzlich zur ordentlichen Pflegetaxe
-eine pauschale Vergütung je Stunde:
-a. für Massnahmen der Abklärung und der Beratung
-(Art. 7 Abs. 2 lit. a der KLV3)
-Fr.
-5.00
-b. für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV)
-Fr.
-34.00
-c. für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV) bei Minderjährigen, die Anspruch auf Leistungen gemäss IVG4 ha- Fr.
-18.00
-ben
-5.
-Der Regierungsratsbeschluss vom 24. September 2018 betreffend die
-Festlegung der Höhe der Pflegetaxen 2019 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen5 wird aufgehoben.
+gestützt auf Art. 28h Abs. 2 des Einführungsgesetzes vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)[^1],
 
-2
+beschliesst:
 
-742.117
-6.
-Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1
-kKVG2).
-_____________________
-1
+###### Ziff. 1
 
-A 2019, 1652
-NG 742.1
-SR 832.112.31
-4
-SR 831.20
-5
-A 2018, 1665
-2
-3
+<sup>1</sup> Die Pflegetaxen für Pflegeleistungen der zugelassenen Organisationen der Krankenpflege und Hilfe zu Hause sowie der selbständig erwerbenden Pflegefachpersonen gemäss Art. 28f Abs. 3 Ziff. 2 kKVG[^2] betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2021 je Stunde:
 
-Stand: 15. Januar 2020
+- a) für Massnahmen der Abklärung und der Beratung (Art. 7 Abs. 2 lit. a der Krankenpflege-Leistungsverordnung, KLV[^3]):
+- b) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
+- c) für Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c KLV):
 
-3
+###### Ziff. 2
+
+<sup>1</sup> Die Pflegetaxen für ambulante Pflegeleistungen der Pflegeheime, die gemäss Art. 28f Abs. 3 Ziff. 3 kKVG[^4] als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind, betragen für Klientinnen und Klienten mit zivilrechtlichem Wohnsitz im Kanton ab 1. Januar 2021 je Stunde:
+
+- a) für Massnahmen der Abklärung und der Beratung (Art. 7 Abs. 2 lit. a KLV[^5]):
+- b) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
+- c) für Massnahmen der Grundpflege (Art. 7 Abs. 2 lit. c KLV):
+
+###### Ziff. 3
+
+<sup>1</sup> Für Pflegeleistungen gemäss Ziff. 1 lit. a–c mit Einsatzzeiten von insgesamt 30 Minuten oder weniger je Tag und Klientin oder Klient erfolgt zusätzlich eine pauschale Vergütung von Fr. 12.–.
+
+###### Ziff. 4
+
+<sup>1</sup> Für Pflegeleistungen bei akut oder chronisch kranken, behinderten oder sterbenden Minderjährigen erfolgt zusätzlich zur ordentlichen Pflegetaxe eine pauschale Vergütung je Stunde:
+
+- a) für Massnahmen der Abklärung und der Beratung (Art. 7 Abs. 2 lit. a der KLV[^6]):
+- b) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV):
+- c) für Massnahmen der Untersuchung und der Behandlung (Art. 7 Abs. 2 lit. b KLV) bei Minderjährigen, die Anspruch auf Leistungen gemäss IVG[^7] haben:
+
+###### Ziff. 5
+
+<sup>1</sup> Der Regierungsratsbeschluss vom 24. September 2019 betreffend die Festlegung der Höhe der Pflegetaxen 2020 für Pflegeleistungen von Organisationen der Krankenpflege und Hilfe zu Hause sowie Pflegefachpersonen[^8] wird aufgehoben.
+
+###### Ziff. 6
+
+<sup>1</sup> Gegen diesen Beschluss kann binnen 30 Tagen nach erfolgter Publikation beim Regierungsrat Einsprache erhoben werden (Art. 29 Abs. 1 kKVG[^9]).
+
+A 2020, 1935
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 22.09.2020 | 01.01.2021 | Erlass | Erstfassung | A 2020, 1935 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 22.09.2020 | 01.01.2021 | Erstfassung | A 2020, 1935 |
+
+[^1]: NG 742.1
+[^2]: NG 742.1
+[^3]: SR 832.112.31
+[^4]: NG 742.1
+[^5]: SR 832.112.31
+[^6]: SR 832.112.31
+[^7]: SR 831.20
+[^8]: A 2018, 1665
+[^9]: NG 742.1
