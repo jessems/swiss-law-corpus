@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "172.121"
 title: "Beschluss des Regierungsrates betreffend die amtliche Schreibweise der Gemeindenamen"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/122487/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192534/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22081"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Arrêté du Conseil-exécutif
 concernant l'orthographe officielle des noms des communes
-du 07.02.1956 (état au 01.01.2020)
+du 07.02.1956 (état au 01.01.2021)
 
 Le Conseil-exécutif du canton de Berne,
 en application de l'arrêté du Conseil fédéral du 5 février 1954 concernant les
@@ -79,16 +79,16 @@ k
 District d'Aarberg: Aarberg, Bargen (BE), Grossaffoltern, Kallnach, Kappelen, Lyss, Meikirch, Radelfingen [Radelfingen bei Aarberg], Rapperswil
 (BE), Schüpfen, Seedorf (BE).
 District d'Aarwangen: Aarwangen, Auswil, Bannwil, Bleienbach, Busswil
-bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Obersteckholz, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach bei
-Huttwil], Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach, Wynau.
+bei Melchnau, Gondiswil, Langenthal, Lotzwil, Madiswil, Melchnau, Oeschenbach, Reisiswil, Roggwil (BE), Rohrbach [Rohrbach bei Huttwil],
+Rohrbachgraben, Rütschelen, Schwarzhäusern, Thunstetten, Ursenbach,
+Wynau.
 District de Berne: Bern, Bolligen, Bremgarten bei Bern, Ittigen, Kirchlindach, Köniz, Muri bei Bern, Oberbalm, Ostermundigen, Stettlen, Vechigen, Wohlen bei Bern, Zollikofen.
 District de Bienne: Biel/Bienne , Evilard f.
 District de Büren: Arch, Büetigen, Büren an der Aare, Diessbach bei Büren, Dotzigen, Lengnau (BE) [Lengnau bei Biel], Leuzigen, Meienried,
 Meinisberg, Oberwil bei Büren, Pieterlen, Rüti bei Büren, Wengi [Wengi
 bei Büren].
 District de Berthoud: Aefligen, Alchenstorf, Bäriswil, Burgdorf, Ersigen,
-Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Mötschwil, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen,
-Wynigen.
+Hasle bei Burgdorf, Heimiswil, Hellsau, Hindelbank, Höchstetten, Kernenried, Kirchberg (BE), Koppigen, Krauchthal, Lyssach, Oberburg, Rüdtligen-Alchenflüh, Rumendingen, Rüti bei Lyssach, Willadingen, Wynigen.
 District de Courtelary: Corgémont f., Cormoret f., Cortébert f., Courtelary
 f., La Ferrière f., Mont-Tramelan f., Orvin f., Péry-La Heutte f., Renan (BE)
 f., Romont (BE) f., Saint-Imier f., Sauge f., Sonceboz-Sombeval f., Sonvilier f., Tramelan f., Villeret f.
@@ -137,7 +137,7 @@ District de Gessenay: Gsteig [Gsteig bei Gstaad], Lauenen [Lauenen bei
 Gstaad], Saanen.
 w * District de Schwarzenbourg: Guggisberg, Rüschegg, Schwarzenburg.
 x * District de Seftigen: Belp, Burgistein, Gerzensee, Gurzelen, Jaberg, Kaufdorf, Kehrsatz, Kirchdorf (BE), Niedermuhlern, Riggisberg, Rüeggisberg,
-Rümligen, Seftigen, Thurnen, Toffen, Uttigen, Wald (BE), Wattenwil.
+Seftigen, Thurnen, Toffen, Uttigen, Wald (BE), Wattenwil.
 y
 District de Signau: Eggiwil, Langnau im Emmental, Lauperswil, Röthenbach im Emmental, Rüderswil, Schangnau, Signau, Trub, Trubschachen.
 
@@ -408,6 +408,9 @@ Décision
 06.11.2019
 06.11.2019
 06.11.2019
+14.10.2020
+14.10.2020
+16.12.2020
 
 6
 Entrée en vigueur
@@ -424,6 +427,9 @@ Entrée en vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -444,7 +450,13 @@ Art. 5 al. 1, p
 Art. 5 al. 1, x
 Art. 5 al. 1, z
 Art. 5 al. 1, ab
+Art. 5 al. 1, b
+Art. 5 al. 1, f
+Art. 5 al. 1, x
 
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -472,6 +484,9 @@ modifié
 19-068
 19-068
 19-068
+20-104
+20-104
+20-141
 
 7
 
@@ -489,9 +504,11 @@ Art. 5 al. 1, b
 Art. 5 al. 1, b
 Art. 5 al. 1, b
 Art. 5 al. 1, b
+Art. 5 al. 1, b
 Art. 5 al. 1, d
 Art. 5 al. 1, d
 Art. 5 al. 1, e
+Art. 5 al. 1, f
 Art. 5 al. 1, f
 Art. 5 al. 1, g
 Art. 5 al. 1, g
@@ -521,8 +538,6 @@ Art. 5 al. 1, r
 Art. 5 al. 1, s
 Art. 5 al. 1, t
 Art. 5 al. 1, w
-Art. 5 al. 1, x
-Art. 5 al. 1, x
 
 07.02.1956
 28.10.2015
@@ -531,10 +546,12 @@ Art. 5 al. 1, x
 11.11.2009
 01.12.2010
 07.11.2012
+14.10.2020
 15.12.2004
 22.12.2010
 22.12.2010
 28.10.2015
+14.10.2020
 06.11.2013
 12.11.2014
 28.11.2018
@@ -563,8 +580,6 @@ Art. 5 al. 1, x
 06.11.2013
 06.11.2013
 01.12.2010
-14.01.2004
-15.10.2008
 
 Entrée en vigueur
 07.02.1956
@@ -574,10 +589,12 @@ Entrée en vigueur
 01.01.2010
 01.01.2011
 01.01.2013
+01.01.2021
 01.01.2005
 01.01.2011
 01.01.2011
 01.01.2016
+01.01.2021
 01.01.2014
 01.01.2015
 01.01.2019
@@ -606,8 +623,6 @@ Entrée en vigueur
 01.01.2014
 01.01.2014
 01.01.2011
-01.01.2004
-01.01.2009
 
 Modification
 
@@ -662,10 +677,12 @@ modifié
 09-143
 10-106
 12-104
+20-104
 05-26
 11-7
 11-7
 15-89
+20-104
 13-98
 14-111
 18-101
@@ -694,8 +711,6 @@ GS 1993
 13-98
 13-98
 10-106
-04-7
-08-116
 
 172.121
 
@@ -709,6 +724,9 @@ Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
 Art. 5 al. 1, x
+Art. 5 al. 1, x
+Art. 5 al. 1, x
+Art. 5 al. 1, x
 Art. 5 al. 1, z
 Art. 5 al. 1, z
 Art. 5 al. 1, z
@@ -719,10 +737,13 @@ Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 Art. 5 al. 1, ab
 
+14.01.2004
+15.10.2008
 14.12.2011
 06.11.2013
 22.11.2017
 06.11.2019
+16.12.2020
 01.11.2006
 01.12.2010
 06.11.2013
@@ -734,10 +755,13 @@ Art. 5 al. 1, ab
 06.11.2019
 
 Entrée en vigueur
+01.01.2004
+01.01.2009
 01.01.2012
 01.01.2014
 01.01.2018
 01.01.2020
+01.01.2021
 01.01.2007
 01.01.2011
 01.01.2014
@@ -765,11 +789,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
 
+04-7
+08-116
 12–8
 13-98
 17-063
 19-068
+20-141
 06-126
 10-106
 13-98
