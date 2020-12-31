@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2343/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Rechtspflege
 
 (RPflG)
 
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -186,7 +186,7 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>2</sup> Die Jugendrichter, die Ersatzrichter und die Beisitzer werden vom Kantonsgericht für die Dauer einer Amtsperiode ernannt und vereidigt.
 
-<sup>3</sup> Das Kantonsgericht übt die Aufsicht über die Jugendgerichtsbarkeit aus, legt den Verwaltungssitz fest und bezeichnet den Doyen.
+<sup>3</sup> Das Kantonsgericht legt den Verwaltungssitz des Jugendgerichts fest und bezeichnet den Doyen. \*
 
 <sup>4</sup> Die Bestimmungen über den Ausstand des erstinstanzlichen Strafrichters sind auf den Jugendrichter und den Beisitzer anwendbar. Jedoch hat der Jugendrichter, der die Untersuchung geführt hat, auf Antrag und unter den im Bundesgesetz über das Jugendstrafrecht vorgesehenen Voraussetzungen für das Urteil in den Ausstand zu treten. Die Ersatzrichter ersetzen die Jugendrichter bei Verhinderung, Ausstand oder Arbeitsüberlastung. Das Kantonsgericht entscheidet, ob die letztgenannte Bedingung erfüllt ist und ordnet in einem Reglement die Aufgaben der Ersatzrichter. \*
 
@@ -295,19 +295,19 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>5</sup> … \*
 
-###### Art. 24 Kontrolle - Aufsicht
+###### Art. 24 Oberaufsicht \*
 
-<sup>1</sup> Die Geheimhaltung der Untersuchung ist gewährleistet.
+<sup>1</sup> Der Grosse Rat übt die Oberaufsicht über die Staatsanwaltschaft aus. \*
 
-<sup>2</sup> Der Staatsrat übt eine administrative und finanzielle Kontrolle der Tätigkeit der Staatsanwaltschaft aus.
+<sup>2</sup> … \*
 
-<sup>3</sup> Er kann ihr allgemeine Weisungen im Bereich Verwaltung und Finanzen erteilen.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Tätigkeit der Staatsanwaltschaft in konkreten Fällen unterliegt nicht der Kontrolle des Staatsrates. Dieser kann ihr keine Weisungen bezüglich Eröffnung, Verlauf oder Abschluss des Verfahrens, Vertretung der Anklage vor Gericht oder Einreichung einer Beschwerde erteilen.
+<sup>4</sup> … \*
 
-<sup>5</sup> Der Staatsrat hat keinen Zugang zu den Akten der Staatsanwaltschaft.
+<sup>5</sup> … \*
 
-<sup>6</sup> Die Oberaufsicht des Grossen Rates über die Staatsanwaltschaft bleibt vorbehalten.
+<sup>6</sup> … \*
 
 ###### Art. 25 Beziehungen zum Grossen Rat
 
@@ -320,9 +320,9 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 - e) den Einsatz von Personal sowie von Finanzmitteln und bestehender Infrastruktur;
 - f) die Anzahl und den Ausgang der eingereichten Beschwerden gegen Verfügungen und Verfahrenshandlungen der Staatsanwaltschaft.
 
-<sup>2</sup> Der Staatsrat überreicht den Bericht unverändert dem Grossen Rat. Er kann seine Bemerkungen anbringen, insbesondere wenn die allgemeinen Weisungen im Bereich Verwaltung und Finanzen nicht beachtet wurden.
+<sup>2</sup> … \*
 
-<sup>3</sup> Wenn die Unabhängigkeit der Staatsanwaltschaft bedroht ist, kann der Generalstaatsanwalt direkt an den Grossen Rat gelangen.
+<sup>3</sup> … \*
 
 ###### Art. 26 Interne Organisation
 
@@ -382,35 +382,49 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 
 <sup>1</sup> Ohne anders lautende Bestimmungen ist die Gesetzgebung über das Personal des Staates auf die Gerichtsschreiber und Schreiber analog anwendbar. \*
 
+###### Art. 31a \* Allgemeine Pflichten der Richter und Staatsanwälte
+
+<sup>1</sup> Die Richter und Staatsanwälte:
+
+- a) sind unabhängig und unparteiisch;
+- b) üben ihre Aufgabe mit Gewissenhaftigkeit, Sorgfalt und Strenge aus;
+- c) sind ans Amtsgeheimnis gebunden;
+- d) sind an die Verschwiegenheitspflicht gebunden;
+- e) halten ihre Rechtskenntnisse auf dem neuesten Stand und vertiefen sie.
+
 ###### Art. 32 Aufsicht
 
-<sup>1</sup> Das Kantonsgericht übt die Aufsicht über die Gerichtsmagistraten, die Ersatzrichter, die Gerichtsschreiber und das administrative Personal aus. Gemäss dem Organisationsreglement über die Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen.
+<sup>1</sup> Das Kantonsgericht übt die Aufsicht über die Gerichtsschreiber und das administrative Personal aus. Gemäss dem Organisationsreglement über die Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen. \*
 
-<sup>2</sup> Das Büro der Staatsanwaltschaft übt in gleicher Weise die Aufsicht aus über die Staatsanwälte, die Substituten und das administrative Personal aus. Das Kantonsgericht ist Beschwerdeinstanz für die gegen einen Staatsanwalt getroffenen Disziplinarentscheide.
+<sup>2</sup> Das Büro der Staatsanwaltschaft übt die gleiche Aufsicht über das administrative Personal aus. Das Kantonsgericht ist Beschwerdeinstanz für die gegen das administrative Personal getroffenen Disziplinarentscheide. \*
 
-###### Art. 33 Disziplinarverfahren
+<sup>3</sup> Vorbehalten bleibt die interne Kontrolle über die Gerichte und die Ämter der Staatsanwaltschaft im Sinne von Artikel 19 Absatz 4 des Gesetzes über den Justizrat. \*
 
-<sup>1</sup> Folgende Disziplinarmassnahmen sind anwendbar:
+###### Art. 33 Disziplinarstrafen \*
 
-- a) der Verweis;
-- b) die Geldbusse bis zu 1'000 Franken;
-- c) die Versetzung ins Provisorium für die Dauer von maximal einem Jahr;
-- d) die Kürzung des Gehalts bis zur Hälfte während höchstens dreier Monate;
-- e) die vorübergehende Einstellung im Amt bis zu einem halben Jahr, gegebenenfalls mit Kürzung oder Entzug des Gehalts;
-- f) die Versetzung in eine tiefer eingereihte Funktion mit entsprechendem Gehalt;
-- g) die fristlose Entlassung, gegebenenfalls ohne Entschädigung.
+<sup>1</sup> Es können folgende Disziplinarstrafen verhängt werden: \*
 
-<sup>2</sup> Die Disziplinarmassnahme richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Magistraten oder Betroffenen, nach der Schwere der Dienstpflichtverletzung. Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
+- a) \* …
+- b) \* schriftlicher Verweis;
+- c) \* …
+- d) \* Kürzung der monatlichen Besoldung um bis zu einem Drittel während höchstens eines Jahres;
+- e) \* Versetzung in eine andere bzw. eine gleichwertige oder tiefer eingestufte Funktion mit einer der neuen Situation entsprechenden Besoldung;
+- f) \* disziplinarische Abberufung.
+- g) \* …
 
-<sup>3</sup> Mit der Einleitung eines Disziplinarverfahrens kann die zuständige Behörde die vorläufige Einstellung im Dienst mit oder ohne Aufhebung des Gehalts verordnen.
+<sup>2</sup> Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Magistraten, nach der Schwere der Dienstpflichtverletzung. \*
 
-<sup>4</sup> Das Recht, eine Disziplinarklage einzureichen, verjährt innert Jahresfrist seit Kenntnis des Sachverhalts. In jedem Fall muss die Massnahme innert fünf Jahren seit der Dienstpflichtverletzung ausgesprochen werden.
+<sup>3</sup> … \*
+
+<sup>4</sup> Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden. \*
+
+<sup>5</sup> Falls der betroffene Magistrat seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
 
 ###### Art. 34 Beendigung der Tätigkeit als Richter, Staatsanwalt oder Substitut
 
 <sup>1</sup> Die Richter, die Ersatzrichter, der Generalstaatsanwalt, der Generalstaatsanwalt-Stellvertreter, die Oberstaatsanwälte, die Staatsanwälte und die Substituten können ihren Rücktritt auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden.
 
-<sup>2</sup> Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden.
+<sup>2</sup> Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden. Vorbehalten bleibt das Disziplinarverfahren. \*
 
 ###### Art. 34a \* Interessenbindungen
 
@@ -456,13 +470,30 @@ in Zusammenarbeit mit der gerichtlichen Polizei und der kantonalen Dienststelle 
 - b) die im kantonalen Gesetz über die Ruhe an Sonn- und Feiertagen und in dessen Ausführungsreglement festgesetzten Tage;
 - c) der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
 
-###### Art. 38 Information
+###### Art. 38 Veröffentlichung \*
 
-<sup>1</sup> Unter Vorbehalt zwingender Bestimmungen des Bundesrechts werden wichtige Entscheide und Urteile für die Kenntnis der Rechtsprechung der Gerichtsbarkeit der ersten Instanz und des Kantonsgerichts auf einer vom Kantonsgericht geführten Internetseite veröffentlicht. Überdies werden sie in der Zeitschrift für Walliser Rechtsprechung veröffentlicht.
+<sup>1</sup> Das Kantonsgericht verwaltet eine Internetseite, auf der es unter anderem folgendes veröffentlicht: \*
 
-<sup>2</sup> Das Kantonsgericht trifft die zum Schutz der Privatsphäre der Rechtsuchenden und Dritten notwendigen Vorkehrungen.
+- a) \* seine Teil- und Endentscheide in der Sache;
+- b) \* seine Vor- und Zwischenentscheide im Grundsatz, und
+- c) \* die Entscheide der erstinstanzlichen Gerichtsbehörden, die für die Kenntnis des Rechts wichtig sind.
 
-<sup>3</sup> Es bestimmt in einem Reglement die Beziehungen zwischen den Gerichten und den Medien.
+<sup>1<sup>bis</sup></sup> Das Kantonsgericht veröffentlicht insbesondere die Grundsatzentscheide der Gerichtsbehörden in der Zeitschrift für Walliser Rechtsprechung. \*
+
+<sup>1<sup>ter</sup></sup> Die Entscheide der Gerichtsbehörden sind auf Anfrage erhältlich. \*
+
+<sup>1<sup>quater</sup></sup> Die Artikel 48 bis 50 und 55 des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und die Archivierung (GIDA) gelten sinngemäss für Anträge auf Zugang zu den Entscheiden der Gerichtsbehörden. \*
+
+<sup>2</sup> Die Gerichtsbehörden gewähren Zugang zu ihren Entscheiden gemäss den Bestimmungen des Bundesrechts. Insbesondere ergreifen sie die erforderlichen Massnahmen zum Schutz der Privatsphäre von Einzelpersonen und Dritten. In Ausnahmefällen können sie: \*
+
+- a) \* eine qualifizierte Anonymisierung aus Gründen des Jugendschutzes oder bei Sexualstraftaten durchführen;
+- b) \* auf eine Veröffentlichung verzichten, wenn eine Person trotz Anonymisierung erkennbar bleibt und diese dadurch einem äusserst hohen Risiko ausgesetzt würde.
+
+<sup>2<sup>bis</sup></sup> Im Rahmen der wissenschaftlichen Forschung, vorbehältlich der Unterzeichnung einer Geheimhaltungsvereinbarung und der Vernichtung der Daten mit Abschluss der Forschung, gewähren die Gerichtsbehörden Zugang zu nicht anonymisierten Entscheiden. \*
+
+<sup>2<sup>ter</sup></sup> Gegen Entscheide, die den Zugang zu den Entscheiden der erstinstanzlichen Gerichtsbehörden verweigern, kann beim Kantonsgericht Berufung eingelegt werden. \*
+
+<sup>3</sup> Das Kantonsgericht legt in einem Reglement die Beziehungen zwischen den Gerichten und den Medien sowie die Umsetzung dieses Artikels fest. \*
 
 <sup>4</sup> Die Staatsanwaltschaft bestimmt in einem Reglement die Beziehungen mit den Medien.
 
@@ -564,6 +595,48 @@ CSW BO/Abl. 13/2009, 26/2010
 | 16.02.2017 | 01.06.2017 | Art. 41 Abs. 2 | geändert | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Titel T1 | eingefügt | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. T1-1 | eingefügt | BO/Abl. 9/2017, 22/2017 |
+| 13.09.2019 | 01.01.2021 | Art. 13 Abs. 3 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 | Titel geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 1 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 2 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 3 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 4 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 5 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 Abs. 6 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 25 Abs. 2 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 25 Abs. 3 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 31a | eingefügt | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 Abs. 1 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 Abs. 3 | eingefügt | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 | Titel geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, a) | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, b) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, c) | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, d) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, e) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, f) | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 1, g) | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 3 | aufgehoben | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 4 | geändert | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 Abs. 5 | eingefügt | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 34 Abs. 2 | geändert | RO/AGS 2020-054 |
+| 12.12.2019 | 01.01.2021 | Art. 38 | Titel geändert | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1 | geändert | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1, a) | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1, b) | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1, c) | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 1<sup>quater</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2 | geändert | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2, a) | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2, b) | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 2<sup>ter</sup> | eingefügt | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 Abs. 3 | geändert | RO/AGS 2020-074, 2020-075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -575,10 +648,20 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 6a | 13.09.2012 | 01.01.2013 | eingefügt | BO/Abl. 39/2012 |
 | Art. 9 | 13.09.2012 | 01.01.2013 | aufgehoben | BO/Abl. 39/2012 |
 | Art. 12 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 13 Abs. 3 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 13 Abs. 4 | 12.11.2009 | 01.01.2011 | geändert | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 Abs. 5 | 12.11.2009 | 01.01.2011 | eingefügt | BO/Abl. 49/2009, 26/2010 |
 | Art. 23 Abs. 4 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 Abs. 5 | 16.02.2017 | 01.06.2017 | aufgehoben | BO/Abl. 9/2017, 22/2017 |
+| Art. 24 | 13.09.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-054 |
+| Art. 24 Abs. 1 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 24 Abs. 2 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 24 Abs. 3 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 24 Abs. 4 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 24 Abs. 5 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 24 Abs. 6 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 25 Abs. 2 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 25 Abs. 3 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
 | Art. 26 Abs. 2, a) | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 26a | 12.11.2009 | 01.01.2011 | eingefügt | BO/Abl. 49/2009, 26/2010 |
 | Art. 26a | 16.02.2017 | 01.06.2017 | Titel geändert | BO/Abl. 9/2017, 22/2017 |
@@ -589,7 +672,39 @@ CSW BO/Abl. 13/2009, 26/2010
 | Art. 28 Abs. 1 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 28a | 16.02.2017 | 01.06.2017 | eingefügt | BO/Abl. 9/2017, 22/2017 |
 | Art. 31 Abs. 1 | 19.11.2010 | 01.07.2011 | geändert | BO/Abl. 48/2010, 26/2011 |
+| Art. 31a | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 32 Abs. 1 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 32 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 32 Abs. 3 | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 33 | 13.09.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, a) | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, b) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, c) | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, d) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, e) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, f) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 1, g) | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 33 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 3 | 13.09.2019 | 01.01.2021 | aufgehoben | RO/AGS 2020-054 |
+| Art. 33 Abs. 4 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
+| Art. 33 Abs. 5 | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
+| Art. 34 Abs. 2 | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 34a | 16.02.2017 | 01.06.2017 | eingefügt | BO/Abl. 9/2017, 22/2017 |
+| Art. 38 | 12.12.2019 | 01.01.2021 | Titel geändert | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1 | 12.12.2019 | 01.01.2021 | geändert | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1, a) | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1, b) | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1, c) | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1<sup>bis</sup> | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1<sup>ter</sup> | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 1<sup>quater</sup> | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 2 | 12.12.2019 | 01.01.2021 | geändert | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 2, a) | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 2, b) | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 2<sup>bis</sup> | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 2<sup>ter</sup> | 12.12.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-074, 2020-075 |
+| Art. 38 Abs. 3 | 12.12.2019 | 01.01.2021 | geändert | RO/AGS 2020-074, 2020-075 |
 | Art. 41 Abs. 1 | 12.11.2009 | 01.01.2011 | geändert | BO/Abl. 49/2009, 26/2010 |
 | Art. 41 Abs. 2 | 16.02.2017 | 01.06.2017 | geändert | BO/Abl. 9/2017, 22/2017 |
 | Art. 42 Abs. 4 | 19.11.2010 | 01.07.2011 | geändert | BO/Abl. 48/2010, 26/2011 |

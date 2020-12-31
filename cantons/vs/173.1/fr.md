@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "fr"
-version: "2018-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2343/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.1/versions/2906/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur l'organisation de la Justice
 
 (LOJ)
 
-du 11.02.2009 (état 01.01.2018)
+du 11.02.2009 (état 01.01.2021)
 
 Le Grand Conseil du canton du Valais
 
@@ -186,7 +186,7 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>2</sup> Les juges des mineurs, les juges suppléants et les assesseurs sont nommés et assermentés par le Tribunal cantonal pour la durée de la législature.
 
-<sup>3</sup> Le Tribunal cantonal exerce la surveillance sur la juridiction des mineurs, fixe son siège administratif et en désigne le doyen.
+<sup>3</sup> Le Tribunal cantonal fixe le siège administratif du tribunal des mineurs et en désigne le doyen. \*
 
 <sup>4</sup> La réglementation traitant de la récusation du juge pénal de première instance s'applique à la récusation d'un juge des mineurs et d'un assesseur. Toutefois, le juge des mineurs qui a mené l'instruction doit, sur demande et dans les conditions prévues par la loi fédérale sur la procédure pénale applicable aux mineurs, se récuser lors du jugement. Les juges suppléants remplacent les juges des mineurs en cas d'empêchement, de récusation ou de surcharge. Le Tribunal cantonal décide si cette dernière condition est remplie et fixe dans un règlement les attributions des juges suppléants. \*
 
@@ -295,19 +295,19 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>5</sup> … \*
 
-###### Art. 24 Contrôle - Surveillance
+###### Art. 24 Haute surveillance \*
 
-<sup>1</sup> Le secret de l'instruction est garanti.
+<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur le ministère public. \*
 
-<sup>2</sup> Le Conseil d'Etat exerce un contrôle administratif et financier sur l'activité du ministère public.
+<sup>2</sup> … \*
 
-<sup>3</sup> Il peut lui donner des instructions de portée générale en matière d'administration ou de finances.
+<sup>3</sup> … \*
 
-<sup>4</sup> L'activité du ministère public dans des cas d'espèce n'est pas soumise au contrôle du Conseil d'Etat. Celui-ci ne peut pas lui donner d'instructions relatives à l'ouverture, au déroulement ou à la clôture de la procédure, à la représentation de l'accusation devant le tribunal ou au dépôt de recours.
+<sup>4</sup> … \*
 
-<sup>5</sup> Le Conseil d'Etat n'a pas accès aux dossiers du ministère public.
+<sup>5</sup> … \*
 
-<sup>6</sup> La haute surveillance du Grand Conseil sur le ministère public demeure réservée.
+<sup>6</sup> … \*
 
 ###### Art. 25 Relations avec le Grand Conseil
 
@@ -320,9 +320,9 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 - e) l'utilisation des ressources humaines, des moyens financiers et de l'infrastructure;
 - f) le nombre et l'issue des recours déposés contre les ordonnances et les actes de procédure du ministère public.
 
-<sup>2</sup> Le Conseil d'Etat remet le rapport tel quel au Grand Conseil. Il peut y adjoindre ses remarques, en particulier si ses instructions de portée générale en matière d'administration et de finances ne sont pas respectées.
+<sup>2</sup> … \*
 
-<sup>3</sup> Si l'indépendance du ministère public est menacée, le procureur général peut saisir directement le Grand Conseil.
+<sup>3</sup> … \*
 
 ###### Art. 26 Organisation interne
 
@@ -382,35 +382,49 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 
 <sup>1</sup> Sauf disposition contraire, la législation sur le personnel de l'Etat s'applique par analogie aux greffiers. \*
 
+###### Art. 31a \* Devoirs généraux des juges et des procureurs
+
+<sup>1</sup> Les juges et les procureurs:
+
+- a) sont indépendants et impartiaux;
+- b) exercent leur charge avec assiduité, diligence et rigueur;
+- c) sont tenus au secret de fonction;
+- d) sont tenus à un devoir de réserve;
+- e) tiennent à jour et perfectionnent leur connaissance du droit.
+
 ###### Art. 32 Surveillance
 
-<sup>1</sup> Le Tribunal cantonal exerce la surveillance sur les magistrats de l'ordre judiciaire, leurs suppléants, les greffiers et le personnel administratif. Il est compétent pour prononcer des mesures disciplinaires en première instance et sur recours, conformément au règlement d'organisation des tribunaux valaisans.
+<sup>1</sup> Le Tribunal cantonal exerce la surveillance sur les greffiers et le personnel administratif. Il est compétent pour prononcer des mesures disciplinaires en première instance et sur recours, conformément au règlement d'organisation des tribunaux valaisans. \*
 
-<sup>2</sup> Le bureau du ministère public exerce de la même manière la surveillance sur les procureurs, les substituts et le personnel administratif. Le Tribunal cantonal connaît des recours contre les décisions en matière disciplinaire prononcées à l'endroit d'un procureur.
+<sup>2</sup> Le bureau du ministère public exerce la même surveillance sur le personnel administratif. Le Tribunal cantonal connaît des recours contre les décisions en matière disciplinaire prononcées à l'endroit du personnel administratif. \*
 
-###### Art. 33 Procédure disciplinaire
+<sup>3</sup> Demeure réservé le contrôle interne sur les tribunaux et les offices du ministère public au sens de l'article 19 alinéa 4 de la loi sur le Conseil de la magistrature. \*
 
-<sup>1</sup> Sont applicables les mesures disciplinaires suivantes:
+###### Art. 33 Sanctions disciplinaires \*
 
-- a) la réprimande;
-- b) l'amende jusqu'à 1'000 francs;
-- c) la mise au provisoire pour une durée maximale d'un an;
-- d) la diminution du traitement jusqu'à concurrence de la moitié pour une durée maximale de trois mois;
-- e) la suspension temporaire d'emploi jusqu'à six mois, le cas échéant avec diminution ou suspension du traitement;
-- f) le transfert dans une fonction inférieure avec traitement correspondant;
-- g) le renvoi sans délai et, le cas échéant, sans indemnité.
+<sup>1</sup> Les sanctions disciplinaires suivantes peuvent être prononcées: \*
 
-<sup>2</sup> La mesure disciplinaire est fixée selon la gravité du manquement et selon la conduite antérieure du magistrat ou de l'intéressé. Plusieurs mesures disciplinaires peuvent être cumulées.
+- a) \* …
+- b) \* le blâme écrit;
+- c) \* …
+- d) \* la diminution du traitement mensuel jusqu'à concurrence du tiers, pour une durée maximale d'une année;
+- e) \* le transfert dans une autre fonction ou à un poste, équivalent ou inférieur avec traitement correspondant à la nouvelle situation;
+- f) \* la révocation disciplinaire.
+- g) \* …
 
-<sup>3</sup> En ordonnant l'ouverture d'une enquête disciplinaire, l'autorité compétente peut ordonner la suspension provisoire avec ou sans suppression du traitement.
+<sup>2</sup> La sanction disciplinaire est fixée selon la gravité des faits et la conduite antérieure du magistrat. \*
 
-<sup>4</sup> Le droit d'ouvrir une action disciplinaire se prescrit par une année dès la connaissance des faits. Dans tous les cas, la mesure doit avoir été prononcée dans les cinq ans dès la commission des faits.
+<sup>3</sup> … \*
+
+<sup>4</sup> Si la faute commise est légère, il peut être renoncé à toute sanction disciplinaire. \*
+
+<sup>5</sup> En cas de démission présentée par le magistrat concerné, l'autorité compétente peut renoncer à une mesure disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. \*
 
 ###### Art. 34 Fin des fonctions de juge, procureur ou substitut
 
 <sup>1</sup> Les juges, les juges suppléants, le procureur général, le procureur général adjoint, les premiers procureurs, les procureurs et les substituts peuvent présenter leur démission en tout temps auprès de l'autorité d'élection ou de nomination en respectant un préavis de six mois pour la fin d'un mois. La durée du préavis peut être abrégée avec l'accord de l'autorité compétente.
 
-<sup>2</sup> L'autorité d'élection ou de nomination peut en tout temps mettre fin aux fonctions d'un magistrat pour de justes motifs.
+<sup>2</sup> L'autorité d'élection ou de nomination peut en tout temps mettre fin aux fonctions d'un magistrat pour de justes motifs. Demeure réservée la procédure disciplinaire. \*
 
 ###### Art. 34a \* Liens d'intérêts
 
@@ -456,13 +470,30 @@ avec la collaboration de la police judiciaire et du service cantonal de la jeune
 - b) les jours fixés par la loi cantonale sur le repos du dimanche et des jours de fête et par son règlement d'exécution;
 - c) le 2 janvier, le lundi de Pâques, le lundi de Pentecôte et le 26 décembre.
 
-###### Art. 38 Information
+###### Art. 38 Publication \*
 
-<sup>1</sup> Sous réserve des dispositions impératives du droit fédéral, les décisions et jugements importants pour la connaissance du droit des juridictions de première instance et du Tribunal cantonal sont publiés sur un site Internet géré par le Tribunal cantonal; ils sont en outre publiés dans la Revue valaisanne de jurisprudence.
+<sup>1</sup> Le Tribunal cantonal administre un site internet sur lequel il publie notamment: \*
 
-<sup>2</sup> Le Tribunal cantonal prend les dispositions nécessaires pour protéger la sphère privée des justiciables et des tiers.
+- a) \* ses prononcés finaux et partiels rendus sur le fond;
+- b) \* ses décisions préjudicielles ou incidentes de principe, et
+- c) \* les prononcés des autorités judiciaires de première instance importants pour la connaissance du droit.
 
-<sup>3</sup> Il arrête dans un règlement les relations entre les tribunaux et les médias.
+<sup>1<sup>bis</sup></sup> Le Tribunal cantonal publie notamment les prononcés de principe des autorités judiciaires dans la Revue valaisanne de jurisprudence. \*
+
+<sup>1<sup>ter</sup></sup> Les prononcés des autorités judiciaires sont accessibles sur demande. \*
+
+<sup>1<sup>quater</sup></sup> Les articles 48 à 50 et 55 de la loi sur l'information du public, la protection des données et l'archivage (LIPDA) sont applicables par analogie aux demandes d’accès aux prononcés des autorités judiciaires. \*
+
+<sup>2</sup> Les autorités judiciaires autorisent l’accès à leurs prononcés conformément aux dispositions du droit fédéral. Elles prennent notamment les dispositions nécessaires pour protéger la sphère privée des justiciables et des tiers. Exceptionnellement, elles peuvent: \*
+
+- a) \* procéder à une anonymisation qualifiée, dans un but de protection de la jeunesse ou en cas de délits à caractère sexuel;
+- b) \* renoncer à toute publication lorsque, malgré l’anonymisation, une personne resterait reconnaissable et que cela l’exposerait à un péril de la plus extrême gravité.
+
+<sup>2<sup>bis</sup></sup> Dans le cadre d’une recherche scientifique, sous réserve de la signature d’une clause de confidentialité et de la destruction des données au terme de la recherche, les autorités judiciaires octroient l’accès à des prononcés non anonymisés. \*
+
+<sup>2<sup>ter</sup></sup> Les décisions concernant les accès aux prononcés des autorités judiciaires de première instance sont susceptibles de recours au Tribunal cantonal. \*
+
+<sup>3</sup> Le Tribunal cantonal arrête dans un règlement les relations entre les tribunaux et les médias ainsi que la mise en œuvre du présent article. \*
 
 <sup>4</sup> Le ministère public arrête dans un règlement ses relations avec les médias.
 
@@ -564,6 +595,48 @@ RCV BO/Abl. 13/2009, 26/2010
 | 16.02.2017 | 01.06.2017 | Art. 41 al. 2 | modifié | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Titre T1 | introduit | BO/Abl. 9/2017, 22/2017 |
 | 16.02.2017 | 01.06.2017 | Art. T1-1 | introduit | BO/Abl. 9/2017, 22/2017 |
+| 13.09.2019 | 01.01.2021 | Art. 13 al. 3 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 | titre modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 1 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 2 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 3 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 4 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 5 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 24 al. 6 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 25 al. 2 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 25 al. 3 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 31a | introduit | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 al. 1 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 al. 2 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 32 al. 3 | introduit | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 | titre modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, a) | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, b) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, c) | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, d) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, e) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, f) | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 1, g) | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 2 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 3 | abrogé | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 4 | modifié | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 33 al. 5 | introduit | RO/AGS 2020-054 |
+| 13.09.2019 | 01.01.2021 | Art. 34 al. 2 | modifié | RO/AGS 2020-054 |
+| 12.12.2019 | 01.01.2021 | Art. 38 | titre modifié | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1 | modifié | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1, a) | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1, b) | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1, c) | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1<sup>bis</sup> | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1<sup>ter</sup> | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 1<sup>quater</sup> | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 2 | modifié | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 2, a) | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 2, b) | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 2<sup>bis</sup> | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 2<sup>ter</sup> | introduit | RO/AGS 2020-074, 2020-075 |
+| 12.12.2019 | 01.01.2021 | Art. 38 al. 3 | modifié | RO/AGS 2020-074, 2020-075 |
 
 # Tableau des modifications par disposition
 
@@ -575,10 +648,20 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 6a | 13.09.2012 | 01.01.2013 | introduit | BO/Abl. 39/2012 |
 | Art. 9 | 13.09.2012 | 01.01.2013 | abrogé | BO/Abl. 39/2012 |
 | Art. 12 al. 2 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 13 al. 3 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 13 al. 4 | 12.11.2009 | 01.01.2011 | modifié | BO/Abl. 49/2009, 26/2010 |
 | Art. 13 al. 5 | 12.11.2009 | 01.01.2011 | introduit | BO/Abl. 49/2009, 26/2010 |
 | Art. 23 al. 4 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 23 al. 5 | 16.02.2017 | 01.06.2017 | abrogé | BO/Abl. 9/2017, 22/2017 |
+| Art. 24 | 13.09.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-054 |
+| Art. 24 al. 1 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 24 al. 2 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 24 al. 3 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 24 al. 4 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 24 al. 5 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 24 al. 6 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 25 al. 2 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 25 al. 3 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
 | Art. 26 al. 2, a) | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 26a | 12.11.2009 | 01.01.2011 | introduit | BO/Abl. 49/2009, 26/2010 |
 | Art. 26a | 16.02.2017 | 01.06.2017 | titre modifié | BO/Abl. 9/2017, 22/2017 |
@@ -589,7 +672,39 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 28 al. 1 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 28a | 16.02.2017 | 01.06.2017 | introduit | BO/Abl. 9/2017, 22/2017 |
 | Art. 31 al. 1 | 19.11.2010 | 01.07.2011 | modifié | BO/Abl. 48/2010, 26/2011 |
+| Art. 31a | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 32 al. 1 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 32 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 32 al. 3 | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 33 | 13.09.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1, a) | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 33 al. 1, b) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1, c) | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 33 al. 1, d) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1, e) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1, f) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 1, g) | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 33 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 3 | 13.09.2019 | 01.01.2021 | abrogé | RO/AGS 2020-054 |
+| Art. 33 al. 4 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
+| Art. 33 al. 5 | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
+| Art. 34 al. 2 | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 34a | 16.02.2017 | 01.06.2017 | introduit | BO/Abl. 9/2017, 22/2017 |
+| Art. 38 | 12.12.2019 | 01.01.2021 | titre modifié | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1 | 12.12.2019 | 01.01.2021 | modifié | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1, a) | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1, b) | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1, c) | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1<sup>bis</sup> | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1<sup>ter</sup> | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 1<sup>quater</sup> | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 2 | 12.12.2019 | 01.01.2021 | modifié | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 2, a) | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 2, b) | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 2<sup>bis</sup> | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 2<sup>ter</sup> | 12.12.2019 | 01.01.2021 | introduit | RO/AGS 2020-074, 2020-075 |
+| Art. 38 al. 3 | 12.12.2019 | 01.01.2021 | modifié | RO/AGS 2020-074, 2020-075 |
 | Art. 41 al. 1 | 12.11.2009 | 01.01.2011 | modifié | BO/Abl. 49/2009, 26/2010 |
 | Art. 41 al. 2 | 16.02.2017 | 01.06.2017 | modifié | BO/Abl. 9/2017, 22/2017 |
 | Art. 42 al. 4 | 19.11.2010 | 01.07.2011 | modifié | BO/Abl. 48/2010, 26/2011 |
