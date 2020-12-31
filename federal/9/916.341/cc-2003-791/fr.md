@@ -5,1255 +5,580 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/791"
 title: "Ordonnance du 26 novembre 2003 sur les marchés du bétail de boucherie et de la viande (Ordonnance sur le bétail de boucherie, OBB)"
 short: "OBB"
 lang: "fr"
-version: "2020-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20201002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-791-20201002-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/791/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2003-791-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
 916.341
-Ordonnance
-sur les marchés du bétail de boucherie et de la viande
+
+Ordonnance<br>sur les marchés du bétail de boucherie et de la viande
+
 (Ordonnance sur le bétail de boucherie, OBB)
-du 26 novembre 2003 (Etat le 2 octobre 2020)
+
+du 26 novembre 2003 (Etat le 1<sup>er</sup> janvier 2021)
 
 Le Conseil fédéral suisse,
-vu les art. 21, al. 2, 22, al. 4, 49, 51, al. 1, et 177 de la loi du 29 avril 1998 sur
-l’agriculture1,2
+
+vu les art. 21, al. 2, 22, al. 4, 49, 51, al. 1, et 177 de la loi du 29 avril 1998 sur l’agriculture[^1],[^2]
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Objet et champ d’application
 
-Objet et champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente ordonnance règle, pour ce qui est du bétail de boucherie et de la
-viande, la taxation de la qualité, les marchés publics, les mesures destinées à alléger
-le marché, l’importation dans le cadre des contingents tarifaires et le transfert de
-tâches.
-2 Elle concerne les animaux de boucherie des espèces bovine, porcine, chevaline,
-ovine et caprine, leur viande, la viande de volaille et les sous-produits d’abattage
-figurant sous les numéros tarifaires indiqués à l’annexe 1, ch. 3, de l’ordonnance du
-26 octobre 2011 sur les importations agricoles3.4
+<sup>1</sup> La présente ordonnance règle, pour ce qui est du bétail de boucherie et de la viande, la taxation de la qualité, les marchés publics, les mesures destinées à alléger le marché, l’importation dans le cadre des contingents tarifaires et le transfert de tâches.
 
-Chapitre 2
+<sup>2</sup> Elle concerne les animaux de boucherie des espèces bovine, porcine, chevaline, ovine et caprine, leur viande, la viande de volaille et les sous-produits d’abattage figurant sous les numéros tarifaires indiqués à l’annexe 1, ch. 3, de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^3].[^4]
 
-Taxation de la qualité
+# Chapitre 2 Taxation de la qualité
 
-Art. 2
+###### Art. 2 Taxation de la qualité
 
-Taxation de la qualité
+<sup>1</sup> Les animaux sur pied des espèces bovine et ovine offerts sur les marchés publics surveillés et les animaux abattus des espèces bovine, porcine, chevaline, ovine et caprine sont assujettis à une taxation de la qualité, conformément aux critères prévus à l’art. 4.
 
-1 Les animaux sur pied des espèces bovine et ovine offerts sur les marchés publics
+<sup>2</sup>
 
-surveillés et les animaux abattus des espèces bovine, porcine, chevaline, ovine et
-caprine sont assujettis à une taxation de la qualité, conformément aux critères prévus
-à l’art. 4.
-2 Ne sont pas soumis à la disposition prévue à l’al. 1:
+Ne sont pas soumis à la disposition prévue à l’al. 1:
 
-a.
+- a. les abattages à domicile;
+- b. les abattages destinés à l’usage personnel;
+- c. les animaux de l’espèce porcine abattus dans des entreprises qui accueillent chaque année moins de 1200 unités d’abattage, et
+- d. les animaux des espèces bovine, chevaline, ovine et caprine abattus dans des entreprises qui accueillent chaque année moins de 1200 unités d’abattage, pour autant que le fournisseur renonce à la taxation de la qualité;
+- e.[^5] les abattages sur mandat des producteurs, en vue de la vente directe.
+- f.[^6] ...
 
-les abattages à domicile;
+###### Art. 3 Taxation neutre de la qualité
 
-b.
+<sup>1</sup>
 
-les abattages destinés à l’usage personnel;
+Dans les abattoirs ci-après, l’organisation mandatée procède à une taxation neutre de la qualité des animaux abattus, conformément à l’art. 26, al. 1, let. a:
 
-RO 2003 5473
-1
-RS 910.1
-2
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-3
-RS 916.01
-4
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5447).
+- a. entreprises qui abattent chaque année plus de 1200 unités d’abattage appartenant aux animaux des espèces bovine, porcine, ovine, caprine et chevaline;
+- b.
+  entreprises qui abattent des animaux des espèces bovine, porcine, ovine, caprine et chevaline si:
+  - 1. elles abattent chaque année entre 800 et 1200 unités d’abattage, et
+  - 2. sont la seule entreprise réalisant la taxation de la qualité dans le canton ou dans une région d’une certaine importance;
+- c.
+  entreprises qui abattent des cabris si:
+  - 1. elles abattent chaque année plus de 100 cabris, et
+  - 2. exigent, pour une durée limitée durant laquelle l’offre indigène est grande, une taxation neutre de la qualité par l’organisation mandatée.[^7]
 
-1
+<sup>2</sup> Sont considérés comme une unité d’abattage une vache, une génisse, deux veaux, un cheval, un poulain, cinq porcs, dix moutons, dix chèvres, vingt porcelets, vingt agneaux et vingt cabris.
 
-916.341
+<sup>3</sup> Les abattoirs inscrivent le résultat de la taxation neutre de la qualité des animaux abattus sur les bulletins de pesée et les transmettent à la banque de données centrale, selon l’art. 15*a*, al. 1, de la loi du 1<sup>er</sup> juillet 1966 sur les épizooties[^8]. Il n’est pas nécessaire de transmettre les résultats de la taxation de la qualité des animaux de l’espèce chevaline.[^9]
 
-Production agricole
+<sup>4</sup> Le fournisseur et l’acquéreur peuvent contester le résultat de la taxation neutre de la qualité des animaux abattus auprès de l’organisation mandatée conformément à l’art. 26, al. 1, let. a. La contestation doit intervenir dans un délai de 6 heures après l’abattage pour les animaux de l’espèce porcine, et de 24 heures pour les autres espèces. Les carcasses concernées restent bloquées dans l’abattoir sans être découpées, jusqu’à ce que la procédure engagée à la suite de la contestation soit achevée.[^10]
 
-c.
+<sup>5</sup> Sur les marchés publics surveillés, l’organisation mandatée procède à une taxation neutre de la qualité des animaux sur pied des espèces bovine et ovine, conformément à l’art. 26, al. 1, let. a.[^11]
 
-les animaux de l’espèce porcine abattus dans des entreprises qui accueillent
-chaque année moins de 1200 unités d’abattage, et
+###### Art. 4 Critères de taxation de la qualité
 
-d.
+<sup>1</sup> Pour ce qui est des animaux des espèces bovine, chevaline, ovine et caprine, sont considérés comme des critères de taxation de la qualité l’âge, la charnure et les tissus gras. Peuvent aussi être pris en considération les critères scientifiques reconnus en matière de qualité de la viande et des tissus gras.
 
-les animaux des espèces bovine, chevaline, ovine et caprine abattus dans des
-entreprises qui accueillent chaque année moins de 1200 unités d’abattage,
-pour autant que le fournisseur renonce à la taxation de la qualité;
+<sup>2</sup> Pour ce qui est des animaux abattus de l’espèce porcine, la charnure est considérée comme un critère de taxation de la qualité. Peuvent aussi être pris en considération les critères scientifiques reconnus en matière de qualité de la viande et des tissus gras.
 
-e.5 les abattages sur mandat des producteurs, en vue de la vente directe.
-f.6
-Art. 3
+###### Art. 5 Systèmes de taxation et de classification
 
-...
-Taxation neutre de la qualité
+<sup>1</sup> L’Office fédéral de l’agriculture (OFAG) définit les systèmes de taxation et de classification sur la base des critères mentionnés à l’art. 4.[^12]
 
-1 Dans les abattoirs ci-après, l’organisation mandatée procède à une taxation neutre
+<sup>2</sup> Il désigne les appareils techniques nécessaires à la taxation de la qualité des animaux abattus de l’espèce porcine et définit leur utilisation et leur surveillance.
 
-de la qualité des animaux abattus, conformément à l’art. 26, al. 1, let. a:
-a.
+<sup>3</sup> Les investissements et les coûts d’exploitation des appareils techniques sont assumés par les abattoirs.
 
-entreprises qui abattent chaque année plus de 1200 unités d’abattage appartenant aux animaux des espèces bovine, porcine, ovine, caprine et chevaline;
+# Chapitre 2a[^13] Pesage des animaux abattus
 
-b.
+###### Art. 5a
 
-entreprises qui abattent des animaux des espèces bovine, porcine, ovine, caprine et chevaline si:
-1. elles abattent chaque année entre 800 et 1200 unités d’abattage, et
-2. sont la seule entreprise réalisant la taxation de la qualité dans le canton
-ou dans une région d’une certaine importance;
+<sup>1</sup> Le Département fédéral de l’économie, de la formation et de la recherche (DEFR) règle le pesage des animaux abattus des espèces bovine, porcine, équine, ovine et caprine.
 
-c.
+<sup>2</sup> Il peut prévoir des exceptions à l’obligation du pesage des animaux abattus.
 
-entreprises qui abattent des cabris si:
-1. elles abattent chaque année plus de 100 cabris, et
-2. exigent, pour une durée limitée durant laquelle l’offre indigène est
-grande, une taxation neutre de la qualité par l’organisation mandatée.7
+# Chapitre 3 Marchés publics
 
-2 Sont considérés comme une unité d’abattage une vache, une génisse, deux veaux,
+###### Art. 6[^14] Désignation
 
-un cheval, un poulain, cinq porcs, dix moutons, dix chèvres, vingt porcelets, vingt
-agneaux et vingt cabris.
-3 Les abattoirs inscrivent le résultat de la taxation neutre de la qualité des animaux
+<sup>1</sup> L’organisation mandatée en vertu de l’art. 26, al. 1, let. b, désigne, pour l’année civile, les marchés publics des animaux des espèces bovine, âgés de 161 jours ou plus, et ovine. La désignation se fait en accord avec les cantons et les organisations paysannes et requiert l’approbation de l’OFAG.[^15]
 
-abattus sur les bulletins de pesée et les transmettent à la banque de données centrale,
-selon l’art. 15a, al. 1, de la loi du 1er juillet 1966 sur les épizooties8. Il n’est pas
-nécessaire de transmettre les résultats de la taxation de la qualité des animaux de
-l’espèce chevaline.9
-4 Le fournisseur et l’acquéreur peuvent contester le résultat de la taxation neutre de
+<sup>2</sup> Ne peut être désigné comme marché public qu’un marché sur lequel, entre le 1<sup>er</sup> juillet et le 30 juin précédant l’année civile, au moins 50 animaux en moyenne ont été amenés et mis en adjudication conformément à l’art. 7, al. 2.
 
-la qualité des animaux abattus auprès de l’organisation mandatée conformément à
-l’art. 26, al. 1, let. a. La contestation doit intervenir dans un délai de 6 heures après
-l’abattage pour les animaux de l’espèce porcine, et de 24 heures pour les autres
-5
-6
-7
-8
-9
+<sup>3</sup> Peuvent également être désignés deux marchés qui, additionnés, atteignent le volume minimal prévu à l’al. 2, s’ils ont eu lieu dans la même région et la même demi-journée et s’ils ont été surveillés par les mêmes employés de l’organisation mandatée.
 
-2
+<sup>4</sup> Les exigences visées à l’al. 2 ne s’appliquent aux nouveaux marchés qu’à partir de la troisième année civile.
 
-Introduite par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Nouvelle teneur selon le
-ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 3977).
-Introduite par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Abrogé par le ch. I de l’O
-du 6 nov. 2013, avec effet au 1er juil. 2014 (RO 2013 3977)
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
-RS 916.40
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
+<sup>5</sup> L’organisation mandatée établit, avant le début de l’année civile, un programme annuel comprenant les marchés publics désignés. Ce programme indique notamment les places et les jours de marché ainsi que les catégories d’animaux pouvant y être amenées.
 
-O sur le bétail de boucherie
+###### Art. 7 Exécution et surveillance
 
-916.341
+<sup>1</sup> L’organisation mandatée informe les milieux intéressés sur les animaux annoncés, amenés et mis en adjudication ainsi que sur ceux attribués dans le cadre du dégagement du marché. Elle enregistre en outre le nombre d’animaux mis en adjudication et attribués.
 
-espèces. Les carcasses concernées restent bloquées dans l’abattoir sans être découpées, jusqu’à ce que la procédure engagée à la suite de la contestation soit achevée.10
-5 Sur les marchés publics surveillés, l’organisation mandatée procède à une taxation
-neutre de la qualité des animaux sur pied des espèces bovine et ovine, conformément
-à l’art. 26, al. 1, let. a.11
+<sup>2</sup> Les animaux amenés sur les marchés publics doivent être mis en adjudication par appel public.[^16]
 
-Art. 4
+###### Art. 8 Contributions à l’infrastructure dans la région de montagne
 
-Critères de taxation de la qualité
+<sup>1</sup> Pour les appareils et les équipements des marchés publics situés dans la région de montagne, des contributions sont allouées dans les limites des crédits approuvés, pour autant qu’il s’agisse de mesures collectives.
 
-1 Pour ce qui est des animaux des espèces bovine, chevaline, ovine et caprine, sont
+<sup>2</sup> Par région de montagne en relation avec les marchés publics, on entend les zones de montagne I à IV au sens de l’ordonnance du 7 décembre 1998 sur le cadastre de la production agricole et la délimitation de zones[^17]. Pour le classement selon les zones, l’emplacement des marchés est déterminant. Si le marché est situé hors de la région de montagne, des contributions à l’infrastructure sont octroyées lorsque plus de deux tiers des animaux qui y étaient commercialisés durant l’année civile précédente provenaient directement de la région de montagne.[^18]
 
-considérés comme des critères de taxation de la qualité l’âge, la charnure et les tissus
-gras. Peuvent aussi être pris en considération les critères scientifiques reconnus en
-matière de qualité de la viande et des tissus gras.
-2 Pour ce qui est des animaux abattus de l’espèce porcine, la charnure est considérée
+<sup>3</sup> La contribution s’élève à 50 % des coûts imputables, mais ne doit pas dépasser 50 000 francs par projet.
 
-comme un critère de taxation de la qualité. Peuvent aussi être pris en considération
-les critères scientifiques reconnus en matière de qualité de la viande et des tissus
-gras.
-Art. 5
+<sup>4</sup>
 
-Systèmes de taxation et de classification
+Sont imputables les coûts suivants:
 
-1 L’Office fédéral de l’agriculture (OFAG) définit les systèmes de taxation et de
+- a. coûts des acquisitions et des installations, y compris prestations personnelles et livraisons personnelles de matériaux;
+- b. coûts de l’étude du projet et de la direction des travaux.
 
-classification sur la base des critères mentionnés à l’art. 4.12
-2 Il désigne les appareils techniques nécessaires à la taxation de la qualité des ani-
+<sup>5</sup>
 
-maux abattus de l’espèce porcine et définit leur utilisation et leur surveillance.
-3 Les investissements et les coûts d’exploitation des appareils techniques sont assu-
+Ne sont pas imputables notamment les coûts suivants:
 
-més par les abattoirs.
+- a. frais administratifs, jetons de présence, intérêts, primes d’assurance et émoluments;
+- b. frais d’exploitation et d’entretien;
+- c. coûts pour l’achat éventuel d’un terrain.
 
-Chapitre 2a13
+###### Art. 9 Demandes de contributions à l’infrastructure
 
-Pesage des animaux abattus
+<sup>1</sup>
 
-Art. 5a
-1 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)
+Les demandes de contributions à l’infrastructure sont adressées au canton. Toute demande est accompagnée notamment d’une estimation des coûts. Lorsque le projet nécessite une autorisation de construire, les pièces supplémentaires suivantes sont jointes à la demande:
 
-règle le pesage des animaux abattus des espèces bovine, porcine, équine, ovine et
-caprine.
-2 Il peut prévoir des exceptions à l’obligation du pesage des animaux abattus.
+- a. plans de construction;
+- b. autorisation de construire exécutoire, et
+- c. preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12*a* de la loi fédérale du 1<sup>er</sup> juillet 1966 sur la protection de la nature et du paysage[^19].
 
-10
-11
-12
-13
+<sup>2</sup> Le canton examine la demande et la transmet à l’OFAG[^20] pour décision, accompagnée de sa proposition. Il y joint, le cas échéant, les conditions et charges cantonales.
 
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
-Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le
-contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
+<sup>3</sup> L’OFAG se prononce sur la demande et accorde la contribution au requérant par voie de décision. Il paie 50 % de la contribution après le début des travaux, en se fondant sur l’estimation des coûts, et le solde sur la base du décompte définitif après la fin des travaux.
 
-3
+<sup>4</sup> Les acquisitions peuvent être effectuées seulement après que la contribution a fait l’objet d’une décision exécutoire. L’OFAG peut autoriser une acquisition anticipée si l’attente de l’entrée en force de la décision comporte de graves inconvénients. Une telle autorisation ne donne cependant pas le droit de prétendre à une contribution.
 
-916.341
+# Chapitre 4 Mesures destinées à alléger le marché
 
-Production agricole
+###### Art. 10 Mise sur pied de mesures destinées à alléger le marché
 
-Chapitre 3
+<sup>1</sup>
 
-Marchés publics
+En cas d’offre saisonnière excédentaire ou d’autres excédents temporaires, l’organisation mandatée en vertu de l’art. 26, al. 1, let. b et c, peut:
 
-Art. 614
+- a. arrêter et opérer le dégagement des marchés publics surveillés;
+- b. arrêter et mettre sur pied des campagnes de stockage et des campagnes de ventes à prix réduits.
 
-Désignation
+<sup>2</sup> Elle fixe, après consultation des milieux concernés, le moment, le genre et le volume des mesures destinées à alléger le marché ainsi que, dans les limites des crédits approuvés, le montant des contributions aux campagnes de stockage et de ventes à prix réduits.
 
-1 L’organisation mandatée en vertu de l’art. 26, al. 1, let. b, désigne, pour l’année
+<sup>3</sup> Les mesures saisonnières destinées à alléger le marché peuvent être appliquées, pour chaque catégorie animale, six mois au maximum par an.
 
-civile, les marchés publics des animaux des espèces bovine, âgés de 161 jours ou
-plus, et ovine. La désignation se fait en accord avec les cantons et les organisations
-paysannes et requiert l’approbation de l’OFAG.15
-2 Ne peut être désigné comme marché public qu’un marché sur lequel, entre le
+###### Art. 11 Dégagement du marché
 
-1er juillet et le 30 juin précédant l’année civile, au moins 50 animaux en moyenne
-ont été amenés et mis en adjudication conformément à l’art. 7, al. 2.
-3 Peuvent
+<sup>1</sup> Les détenteurs d’une part de contingent selon l’art. 21 sont tenus de prendre en charge, conformément à leur part aux 10 % prévus, des animaux non achetés aux enchères sur les marchés publics surveillés.[^21]
 
-également être désignés deux marchés qui, additionnés, atteignent le
-volume minimal prévu à l’al. 2, s’ils ont eu lieu dans la même région et la même
-demi-journée et s’ils ont été surveillés par les mêmes employés de l’organisation
-mandatée.
+<sup>2</sup> La participation en pour-cent au dégagement du marché est notifiée aux détenteurs d’une part de contingent[^22] par voie de décision, en même temps que les parts de contingent selon l’art. 21, al. 2.
 
-4 Les exigences visées à l’al. 2 ne s’appliquent aux nouveaux marchés qu’à partir de
+<sup>3</sup> Les animaux non achetés aux enchères sont attribués aux personnes assujetties à la prise en charge obligatoire par l’organisation mandatée aux prix usuels pratiqués sur le marché.
 
-la troisième année civile.
-5 L’organisation mandatée établit, avant le début de l’année civile, un programme
+###### Art. 12 Garantie du dégagement du marché
 
-annuel comprenant les marchés publics désignés. Ce programme indique notamment
-les places et les jours de marché ainsi que les catégories d’animaux pouvant y être
-amenées.
-Art. 7
+<sup>1</sup> Les détenteurs d’une part de contingent peuvent être contraints par l’organisation mandatée de fournir des garanties pour le dégagement du marché s’il existe des doutes concernant leur solvabilité.[^23]
 
-Exécution et surveillance
+<sup>2</sup> Le montant des sûretés est fixé en fonction du volume des parts de contingent concernées, mais il ne doit pas dépasser 300 000 francs.
 
-1 L’organisation mandatée informe les milieux intéressés sur les animaux annoncés,
+###### Art. 13 Campagnes de stockage et de ventes à prix réduits
 
-amenés et mis en adjudication ainsi que sur ceux attribués dans le cadre du dégagement du marché. Elle enregistre en outre le nombre d’animaux mis en adjudication
-et attribués.
-2 Les animaux amenés sur les marchés publics doivent être mis en adjudication par
+<sup>1</sup> Lors d’une campagne de stockage, la congélation volontaire de viande des animaux des espèces bovine et porcine est financée au moyen de contributions.
 
-appel public.16
-Art. 8
+<sup>2</sup> Les contributions allouées pour le stockage prennent en compte la perte de qualité et de poids ainsi que les coûts du stockage, mais elles ne doivent pas dépasser le tiers de la valeur marchande de la viande au moment du stockage.
 
-Contributions à l’infrastructure dans la région de montagne
+<sup>3</sup> Lors d’une campagne de ventes à prix réduits, le prix des cuisses de gros bétail de boucherie destinées à la production de viande séchée, des jambons destinés à la production de jambon cru et de la viande d’étal destinée à la transformation est réduit grâce à des contributions.
 
-1 Pour les appareils et les équipements des marchés publics situés dans la région de
+<sup>4</sup> Les contributions allouées pour les ventes à prix réduits ne doivent pas dépasser le tiers de la valeur marchande de la viande au moment de la réduction des prix.
 
-montagne, des contributions sont allouées dans les limites des crédits approuvés,
-pour autant qu’il s’agisse de mesures collectives.
-2 Par région de montagne en relation avec les marchés publics, on entend les zones
-de montagne I à IV au sens de l’ordonnance du 7 décembre 1998 sur le cadastre de
-la production agricole et la délimitation de zones17. Pour le classement selon les
-14
-15
-16
-17
+<sup>5</sup> L’organisation mandatée établit les factures de l’OFAG et les lui transmet.
 
-4
+<sup>6</sup> L’OFAG verse les contributions.
 
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er juil. 2014
-(RO 2013 3977).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-RS 912.1
+# Chapitre 5 Importation
 
-O sur le bétail de boucherie
+## Section 1 Répartition des contingents tarifaires
 
-916.341
+###### Art. 14 Contingent tarifaire n<sup>o</sup> 5 «viande rouge»
 
-zones, l’emplacement des marchés est déterminant. Si le marché est situé hors de la
-région de montagne, des contributions à l’infrastructure sont octroyées lorsque plus
-de deux tiers des animaux qui y étaient commercialisés durant l’année civile précédente provenaient directement de la région de montagne.18
-3 La contribution s’élève à 50 % des coûts imputables, mais ne doit pas dépasser
+<sup>1</sup>
 
-50 000 francs par projet.
-4 Sont imputables les coûts suivants:
+Le contingent tarifaire n<sup>o</sup> 5 «viande rouge» (produite principalement à partir de fourrage) est subdivisé en contingents tarifaires partiels (CTP):
 
-a.
+- a. CTP n<sup>o</sup> 5.1: viande séchée à l’air;
+- b.[^24] CTP n<sup>o</sup> 5.2: préparations de viande de bœuf;
+- c. CTP n<sup>o</sup> 5.3: viande kascher des animaux de l’espèce bovine;
+- d. CTP n<sup>o</sup> 5.4: viande kascher des animaux de l’espèce ovine;
+- e. CTP n<sup>o</sup> 5.5: viande halal des animaux de l’espèce bovine;
+- f. CTP n<sup>o</sup> 5.6: viande halal des animaux de l’espèce ovine;
+- g. CTP n<sup>o</sup> 5.7: autres viandes.
 
-coûts des acquisitions et des installations, y compris prestations personnelles
-et livraisons personnelles de matériaux;
+<sup>1bis</sup>
 
-b.
+Le contingent tarifaire partiel «préparations de viande de bœuf» comprend les catégories de viande et de produits à base de viande suivantes (CV):
 
-coûts de l’étude du projet et de la direction des travaux.
+- a. CV n<sup>o</sup> 5.21: morceaux parés de la cuisse de bœuf, salés et assaisonnés;
+- b. CV n<sup>o</sup> 5.22: viande de bœuf en conserve.[^25]
 
-5 Ne sont pas imputables notamment les coûts suivants:
+<sup>2</sup>
 
-a.
+Le contingent tarifaire partiel «autres viandes» comprend les CV suivantes:[^26]
 
-frais administratifs, jetons de présence, intérêts, primes d’assurance et émoluments;
+- a. CV n<sup>o</sup> 5.71: viande et abats des animaux de l’espèce bovine sans les morceaux parés de la cuisse de bœuf;
+- b. CV n<sup>o</sup> 5.72: morceaux parés de la cuisse de bœuf; par morceaux parés de la cuisse de bœuf, on entend les coins, tranches carrées et pièces rondes parés;
+- c. CV n<sup>o</sup> 5.73: viande et abats des animaux de l’espèce chevaline;
+- d. CV n<sup>o</sup> 5.74: viande et abats des animaux de l’espèce ovine;
+- e. CV n<sup>o</sup> 5.75: viande et abats des animaux de l’espèce caprine;
+- f. CV n<sup>o</sup> 5.76: viande et abats des animaux de l’espèce porcine;
+- g. CV n<sup>o</sup> 5.77: pâtés, terrines, granulés de viande et abats comestibles des animaux des espèces bovine, porcine, chevaline, ovine et caprine destinés à la fabrication de conserves pour animaux et de gélatine.[^27]
 
-b.
+###### Art. 15 Contingent tarifaire n<sup>o</sup> 6 «viande blanche»
 
-frais d’exploitation et d’entretien;
+<sup>1</sup>
 
-c.
+Le contingent tarifaire n<sup>o</sup> 6 «viande blanche» (produite principalement à partir d’aliments concentrés) est subdivisé en contingents tarifaires partiels (CTP):
 
-coûts pour l’achat éventuel d’un terrain.
+- a. CTP n<sup>o</sup> 6.1: jambon séché à l’air;
+- b. CTP n<sup>o</sup> 6.2: jambon en boîte et jambon cuit;
+- c. CTP n<sup>o</sup> 6.3: produits de charcuterie;
+- d. CTP n<sup>o</sup> 6.4: autres viandes.
 
-Art. 9
+<sup>2</sup>
 
-Demandes de contributions à l’infrastructure
+Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande et de produits à base de viande suivantes (CV):
 
-1 Les demandes de contributions à l’infrastructure sont adressées au canton. Toute
+- a. CV n<sup>o</sup> 6.41: viande de porc en demi-carcasses;
+- b. CV n<sup>o</sup> 6.42: viande de volaille, y compris volaille en conserve et abats de volaille;
+- c. CV n<sup>o</sup> 6.43: pâtés et granulés de viande pour la fabrication de soupes et de sauces.
 
-demande est accompagnée notamment d’une estimation des coûts. Lorsque le projet
-nécessite une autorisation de construire, les pièces supplémentaires suivantes sont
-jointes à la demande:
-a.
+###### Art. 16 Répartition des catégories de viande et de produits à base de viande et fixation des quantités à importer
 
-plans de construction;
+<sup>1</sup> L’OFAG fixe au plus une fois pour chaque période d’importation, par voie de décision, la quantité qui peut être importée dans les catégories de viande et de produits à base de viande ou les morceaux de viande qui y sont contenus, compte tenu de la situation du marché et après avoir consulté les milieux concernés, représentés en général par les organisations chargées des tâches prévues à l’art. 26.[^28]
 
-b.
+<sup>1bis</sup>
 
-autorisation de construire exécutoire, et
+Lors de la fixation de la quantité au sens de l’al. 1, on entend par aloyau:
 
-c.
+- a. l’aloyau, os compris, comprenant le rumsteck, le filet et le faux-filet attachés à l’os;
+- b. l’aloyau désossé, découpé en trois pièces (rumsteck, filet et faux filet), à condition que le même nombre de chacune des pièces soit présenté en même temps au dédouanement; les rumstecks, filets et faux filet réduits en morceaux ne sont pas considérés comme des aloyaux.[^29]
 
-preuve que le projet a été publié dans la feuille officielle du canton, conformément aux art. 12 et 12a de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage19.
+<sup>2</sup> Les catégories de viande et de produits à base de viande 5.77 et 6.43 ne sont pas soumises aux dispositions prévues à l’al. 1.
 
-2 Le canton examine la demande et la transmet à l’OFAG20 pour décision, accompa-
+<sup>3</sup>
 
-gnée de sa proposition. Il y joint, le cas échéant, les conditions et charges cantonales.
-3 L’OFAG se prononce sur la demande et accorde la contribution au requérant par
+Par période d’importation, on entend:
 
-voie de décision. Il paie 50 % de la contribution après le début des travaux, en se
-fondant sur l’estimation des coûts, et le solde sur la base du décompte définitif après
-la fin des travaux.
-4 Les acquisitions peuvent être effectuées seulement après que la contribution a fait
-l’objet d’une décision exécutoire. L’OFAG peut autoriser une acquisition anticipée
-si l’attente de l’entrée en force de la décision comporte de graves inconvénients. Une
-telle autorisation ne donne cependant pas le droit de prétendre à une contribution.
-18
-19
-20
+- a.[^30] pour la viande des animaux de l’espèce bovine, pour la viande de porc en demi-carcasses ainsi que pour les morceaux parés de la cuisse de bœuf, salés et assaisonnés: quatre semaines;
+- b. pour la viande des animaux des espèces ovine, caprine et chevaline, pour la viande de volaille, y compris la volaille en conserve et les abats de volaille, ainsi que pour les abats des animaux des espèces bovine, porcine, chevaline, ovine et caprine: le trimestre;
+- c. pour toutes les autres catégories de viande et de produits à base de viande: l’année civile.
 
-Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6427).
-RS 451
-Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+<sup>4</sup>
 
-5
+Dans des cas exceptionnels fondés, l’OFAG peut:
 
-916.341
+- a. fixer une période d’importation plus courte ou plus longue;
+- b. fixer une seconde quantité de viande et d’abats selon l’al. 3, let. b, à importer.
 
-Production agricole
+<sup>4bis</sup> Les périodes d’importation visées aux al. 3 et 4 ne doivent ni se chevaucher ni dépasser l’année civile.[^31]
 
-Chapitre 4
+<sup>5</sup> On parle de cas exceptionnels fondés selon l’al. 4 lorsque les milieux concernés soumettent à l’OFAG des propositions décidées à une majorité de deux tiers aussi bien à l’échelon de la production qu’à celui de la transformation et du commerce.
 
-Mesures destinées à alléger le marché
+<sup>6</sup> En cas de force majeure conduisant à des problèmes logistiques, l’OFAG peut, à titre exceptionnel, prolonger raisonnablement la période d’importation prévue pour les parts de contingent attribuées et payées. Une demande dans ce sens doit être présentée à l’OFAG avant la fin de la période d’importation.
 
-Art. 10
+###### Art. 16a[^32] Report de parts de contingent non utilisées
 
-Mise sur pied de mesures destinées à alléger le marché
+Sur demande écrite et motivée, l’OFAG peut reporter sur la période d’importation suivante de la même année civile des quantités non utilisées de parts de contingent d’une catégorie de viande, acquises par voie d’adjudication et payées, lorsque:
 
-1 En
+- a. la quantité s’élève à au moins 500 kg et représente au plus 5 % des parts de contingent attribuées et reportées pour être utilisées, et
+- b. la demande parvient à l’OFAG avant la fin de la période d’importation.
 
-cas d’offre saisonnière excédentaire ou d’autres excédents temporaires,
-l’organisation mandatée en vertu de l’art. 26, al. 1, let. b et c, peut:
-a.
+## Section 2 Attribution des parts de contingent par voie de mise en adjudication
 
-arrêter et opérer le dégagement des marchés publics surveillés;
+###### Art. 17 Mise en adjudication
 
-b.
+<sup>1</sup> Les contingents partiels 5.1 à 5.6 et 6.1 à 6.3, ainsi que les quantités de viande à importer, fixées par l’OFAG en vertu de l’art 16, appartenant aux catégories de viande et de produits à base de viande 5.76, 6.41 et 6.42 sont entièrement mis en adjudication.[^33]
 
-arrêter et mettre sur pied des campagnes de stockage et des campagnes de
-ventes à prix réduits.
+<sup>2</sup>
 
-2 Elle fixe, après consultation des milieux concernés, le moment, le genre et le
-volume des mesures destinées à alléger le marché ainsi que, dans les limites des
-crédits approuvés, le montant des contributions aux campagnes de stockage et de
-ventes à prix réduits.
-3 Les mesures saisonnières destinées à alléger le marché peuvent être appliquées,
+Les quantités de viande à importer fixées par l’OFAG en vertu de l’art. 16, sont mises en adjudication comme suit:
 
-pour chaque catégorie animale, six mois au maximum par an.
-Art. 11
+- a. quantité à importer appartenant aux catégories de viande et de produits à base de viande 5.72, 5.73 et 5.75: à raison de 60 %;
+- b. quantité à importer appartenant aux catégories de viande et de produits à base de viande 5.71 et 5.74: à raison de 50 %.[^34]
 
-Dégagement du marché
+<sup>3</sup> Compte tenu des offres qui lui sont parvenues, l’OFAG peut, au moment de l’attribution, augmenter ou diminuer de 25 % au maximum la quantité mise en adjudication, appartenant aux catégories de viande et de produits à base de viande 5.71 à 5.76, 6.41 et 6.42. Les autres dispositions sont publiées dans l’appel d’offres.
 
-1 Les détenteurs d’une part de contingent selon l’art. 21 sont tenus de prendre en
+###### Art. 18[^35] Conditions et dispositions particulières pour l’attribution des parts de contingent de viande kascher
 
-charge, conformément à leur part aux 10 % prévus, des animaux non achetés aux
-enchères sur les marchés publics surveillés.21
-2 La participation en pour-cent au dégagement du marché est notifiée aux détenteurs
-d’une part de contingent22 par voie de décision, en même temps que les parts de
-contingent selon l’art. 21, al. 2.
-3 Les animaux non achetés aux enchères sont attribués aux personnes assujetties à la
+<sup>1</sup>
 
-prise en charge obligatoire par l’organisation mandatée aux prix usuels pratiqués sur
-le marché.
-Art. 12
+Des parts de contingent prélevées sur les contingents partiels 5.3 et 5.4 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté juive:
 
-Garantie du dégagement du marché
+- a. qui s’engagent à livrer la viande importée exclusivement aux points de vente de viande kascher reconnus, ou
+- b. qui s’engagent à commercialiser la viande importée exclusivement dans leurs propres points de vente de viande kascher reconnus.
 
-1 Les détenteurs d’une part de contingent peuvent être contraints par l’organisation
+<sup>2</sup>
 
-mandatée de fournir des garanties pour le dégagement du marché s’il existe des
-doutes concernant leur solvabilité.23
-2 Le montant des sûretés est fixé en fonction du volume des parts de contingent
+L’OFAG reconnaît un point de vente:
 
-concernées, mais il ne doit pas dépasser 300 000 francs.
+- a. s’il vend, à titre professionnel, exclusivement de la viande kascher et des produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au public;
+- b. s’il veille à ce que l’indication «kascher» ou «viande kascher» figure à un endroit bien visible, dans une écriture facilement lisible et indélébile; l’indication doit être rédigée au moins dans une langue officielle, comprise par la majorité de la population du lieu.
 
-21
-22
-23
+<sup>3</sup> La période contingentaire est subdivisée en quatre périodes d’importation, qui correspondent aux trimestres.
 
-6
+<sup>4</sup>
 
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
+Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peuvent être attribués à un détenteur de parts de contingent si:
 
-O sur le bétail de boucherie
+- a. plus d’un ayant droit à des parts de contingents[^36] participe à la mise aux enchères, et que
+- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^37]
 
-Art. 13
+<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^38]
 
-916.341
+###### Art. 18a[^39] Conditions et dispositions particulières pour l’attribution des parts de contingent de viande halal
 
-Campagnes de stockage et de ventes à prix réduits
+<sup>1</sup>
 
-1 Lors d’une campagne de stockage, la congélation volontaire de viande des ani-
+Des parts de contingent prélevées sur les contingents partiels 5.5 et 5.6 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté musulmane:
 
-maux des espèces bovine et porcine est financée au moyen de contributions.
-2 Les contributions allouées pour le stockage prennent en compte la perte de qualité
+- a. qui s’engagent à livrer la viande importée exclusivement aux points de vente de viande halal reconnus, ou
+- b. qui s’engagent à commercialiser la viande importée exclusivement dans leurs propres points de vente de viande halal reconnus.
 
-et de poids ainsi que les coûts du stockage, mais elles ne doivent pas dépasser le tiers
-de la valeur marchande de la viande au moment du stockage.
-3 Lors d’une campagne de ventes à prix réduits, le prix des cuisses de gros bétail de
-boucherie destinées à la production de viande séchée, des jambons destinés à la production de jambon cru et de la viande d’étal destinée à la transformation est réduit
-grâce à des contributions.
-4 Les contributions allouées pour les ventes à prix réduits ne doivent pas dépasser le
+<sup>2</sup>
 
-tiers de la valeur marchande de la viande au moment de la réduction des prix.
-5 L’organisation mandatée établit les factures de l’OFAG et les lui transmet.
-6 L’OFAG verse les contributions.
+L’OFAG reconnaît un point de vente:
 
-Chapitre 5
-Section 1
+- a. s’il vend, à titre professionnel, exclusivement de la viande halal et des produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au public;
+- b. s’il veille à ce que l’indication «halal» ou «viande halal» figure à un endroit bien visible, dans une écriture facilement lisible et indélébile; l’indication doit être rédigée au moins dans une langue officielle, comprise par la majorité de la population du lieu.
 
-Importation
-Répartition des contingents tarifaires
+<sup>3</sup> La période contingentaire est subdivisée en quatre périodes d’importation, qui correspondent aux trimestres.
 
-Art. 14
+<sup>4</sup>
 
-Contingent tarifaire no 5 «viande rouge»
+Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peuvent être attribués à un détenteur de parts de contingent si:
 
-1 Le contingent tarifaire no 5 «viande rouge» (produite principalement à partir de
+- a. plus d’un ayant droit à des parts de contingents participe à la mise aux enchères, et que
+- b. la quantité totale des offres pouvant être prise en considération est supérieure au contingent partiel mis aux enchères.[^40]
 
-fourrage) est subdivisé en contingents tarifaires partiels (CTP):
-a.
+<sup>5</sup> Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux enchères n’a pas été entièrement attribué, la quantité restante est immédiatement remise aux enchères et la part de contingent maximale n’est plus appliquée.[^41]
 
-CTP no 5.1: viande séchée à l’air;
+###### Art. 19[^42] Délai de paiement
 
-b.
+<sup>1</sup> En ce qui concerne les parts de contingent attribuées pour la durée d’une période contingentaire (année civile) et les parts des contingents 101 et 102 selon l’annexe 3 de l’ordonnance du 18 juin 2008 sur le libre-échange 1[^43], le délai de paiement est de 90 jours pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle la décision est rendue.
 
-CTP no 5.2: viande de bœuf en conserve;
+<sup>2</sup> En ce qui concerne les autres parts de contingent, le délai de paiement est de 30 jours à compter de la date à laquelle la décision est rendue.
 
-c.
+###### Art. 20[^44]
 
-CTP no 5.3: viande kascher des animaux de l’espèce bovine;
+## Section 3[^45] Attribution des parts de contingent selon le nombre d’animaux acquis aux enchères sur des marchés publics surveillés
 
-d.
+###### Art. 21 Attribution en fonction du nombre d’animaux acquis aux enchères
 
-CTP no 5.4: viande kascher des animaux de l’espèce ovine;
+<sup>1</sup> Les parts de contingent aux quantités de viande à importer, fixées par l’OFAG en vertu de l’art. 16, pour les catégories de viande et de produits à base de viande 5.71 et 5.74, sont attribuées à raison de 10 % sur la base du nombre d’animaux acquis aux enchères sur les marchés publics surveillés.
 
-e.
+<sup>2</sup> L’OFAG attribue les parts de contingent en fonction de la part au nombre d’animaux imputables acquis aux enchères. Les parts sont attribuées en pour-cent. Un permis général d’importation (PGI) visé à l’art. 1 de l’ordonnance du 26 octobre 2011 sur les importations agricoles[^46] est nécessaire pour l’attribution.
 
-CTP no 5.5: viande halal des animaux de l’espèce bovine;
+<sup>3</sup> Est réputée période de référence, l’intervalle allant du 18<sup>e</sup> (1<sup>er</sup> juillet) au 7<sup>e</sup> mois (30 juin) précédant la période contingentaire concernée.
 
-f.
+###### Art. 22 Imputabilité des animaux acquis aux enchères
 
-CTP no 5.6: viande halal des animaux de l’espèce ovine;
+<sup>1</sup>
 
-g.
+Sont imputables:
 
-CTP no 5.7: autres viandes.
+- a. pour la catégorie de viande et de produits à base de viande 5.71: les bovins, âgés de 161 jours ou plus, acquis aux enchères sur les marchés publics surveillés;
+- b. pour la catégorie de viande et de produits à base de viande 5.74: les ovins acquis aux enchères sur des marchés publics surveillés.
 
-2 Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande
+<sup>2</sup> Un animal ne peut être considéré comme animal acquis aux enchères qu’une seule fois.
 
-et de produits à base de viande suivantes (CV):
-a.
+###### Art. 23 Demandes de parts de contingents selon le nombre d’animaux acquis aux enchères
 
-CV no 5.71: viande et abats des animaux de l’espèce bovine sans les morceaux parés de la cuisse de bœuf;
+Les demandes de parts de contingent selon le nombre d’animaux acquis aux enchères doivent être envoyées à l’OFAG, au moyen du formulaire prévu à cet effet, au plus tard le 15 août précédant le début de la période contingentaire.
 
-b.
+## Section 3a Attribution des parts de contingent selon le nombre d’animaux abattus[^47]
 
-CV no 5.72: morceaux parés de la cuisse de bœuf; par morceaux parés de la
-cuisse de bœuf, on entend les coins, tranches carrées et pièces rondes parés;
+###### Art. 24[^48] Attribution en fonction du nombre d’animaux abattus
 
-c.
+<sup>1</sup> Les parts de contingent pour les catégories de viande et de produits à base de viande 5.71 à 5.75 au sens de l’art. 16 sont attribuées à raison de 40 % sur la base du nombre d’animaux abattus conformément à l’art. 24*a*.
 
-CV no 5.73: viande et abats des animaux de l’espèce chevaline;
+<sup>2</sup> L’abattoir au sens de l’art. 6, let. o, ch. 3, de l’ordonnance du 27 juin 1995 sur les épizooties[^49] est l’ayant droit à une part de contingent.
 
-d.
+<sup>3</sup> L’abattoir peut transférer son droit à un détenteur d’animaux au sens de l’art. 11*a* de l’ordonnance du 7 décembre 1998 sur la terminologie agricole[^50], à une entreprise de marchand de bétail, à une entreprise de transformation de la viande et à une entreprise pratiquant le commerce de viande.
 
-CV no 5.74: viande et abats des animaux de l’espèce ovine;
+<sup>4</sup> Pour l’attribution des parts de contingent, il est tenu compte du nombre d’animaux abattus que si l’abattoir a indiqué à la banque de données sur le trafic des animaux, au moment de l’annonce de l’abattage, son propre numéro BDTA ou le numéro BDTA de la personne à qui il transfère son droit.
 
-e.
+<sup>5</sup> L’OFAG attribue les parts de contingent en fonction de la part au nombre d’animaux imputables abattus correctement annoncés. Les parts sont attribuées en pour-cent. Un PGI est requis pour l’attribution.
 
-CV no 5.75: viande et abats des animaux de l’espèce caprine;
-7
+<sup>6</sup> Est réputée période de référence, l’intervalle allant du 18<sup>e</sup> (1<sup>er</sup> juillet) au 7<sup>e</sup> mois (30 juin) précédant la période contingentaire concernée.
 
-916.341
+<sup>7</sup> Pour le calcul des parts de contingent, sont déterminantes les données figurant dans la BDTA le 31 août précédant la période contingentaire et les numéros BDTA inscrits à cette date.
 
-Production agricole
+###### Art. 24a[^51] Animaux abattus
 
-f.
+Concernant les catégories de viande et de produits à base de viande 5.71 à 5.75, c’est le nombre d’animaux abattus de la catégorie d’animaux correspondante visée à l’art. 14, al. 2, qui est déterminant.
 
-CV no 5.76: viande et abats des animaux de l’espèce porcine;
+###### Art. 24b[^52] Demandes de parts de contingents selon le nombre d’animaux abattus
 
-g.
+<sup>1</sup> Pour toute demande de part de contingent selon le nombre d’animaux abattus le numéro du PGI et le numéro BDTA selon l’art. 2, let. e, ou 21, al. 5, de l’ordonnance du 26 octobre 2011 sur la BDTA[^53] sont requis.
 
-CV no 5.77: pâtés, terrines, granulés de viande et abats comestibles des animaux des espèces bovine, porcine, chevaline, ovine et caprine destinés à la
-fabrication de conserves pour animaux et de gélatine.24
+<sup>2</sup> Les demandes doivent être déposées au plus tard le 31 août précédant le début de la période contingentaire via le portail Internet Agate.
 
-Art. 15
+<sup>3</sup> Sont déterminants pour l’attribution des parts de contingent, les numéros de PGI enregistrés le 31 août précédant le début de la période contingentaire.
 
-Contingent tarifaire no 6 «viande blanche»
+## Section 4 Renonciation à la répartition
 
-1 Le contingent tarifaire no 6 «viande blanche» (produite principalement à partir
+###### Art. 25
 
-d’aliments concentrés) est subdivisé en contingents tarifaires partiels (CTP):
-a.
+<sup>1</sup>
 
-CTP no 6.1: jambon séché à l’air;
+Les produits suivants des contingents n°05 et 06 ne sont pas soumis à une réglementation de l’attribution des parts de contingent:
 
-b.
+- a. pâtés et terrines des numéros tarifaires 1602.2071, 1602.4910, 1602.5091, 1602.9011;
+- b. granulés de viande, farine et poudre de viande et autres produits semblables des numéros tarifaires 0210.1991, 0210.2010, 0210.9911, 0210.9912, 0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210, 1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.[^54]
 
-CTP no 6.2: jambon en boîte et jambon cuit;
+<sup>2</sup> La répartition des abats comestibles destinés à la fabrication de conserves pour animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes[^55].[^56]
 
-c.
+## Section 5[^57] Viande bovine de premier choix
 
-CTP no 6.3: produits de charcuterie;
+###### Art. 25a
 
-d.
+<sup>1</sup> La viande bovine de premier choix (High Quality Beef) peut être importée dans le cadre du contingent tarifaire partiel n<sup>o</sup> 5.711 lorsque la personne assujettie à l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les douanes[^58] présente une attestation au bureau de douane lors de la procédure douanière.
 
-CTP no 6.4: autres viandes.
+<sup>2</sup>
 
-2 Le contingent tarifaire partiel «autres viandes» comprend les catégories de viande
+L’attestation doit:
 
-et de produits à base de viande suivantes (CV):
-a.
+- a. attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation de viande bovine[^59];
+- b. correspondre au formulaire figurant à l’annexe 1 du Règlement (CE) n<sup>o</sup> 810/2008 de la Commission du 11 août 2008 portant ouverture et mode de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée[^60] (nouvelle version);
+- c. être établie en français, allemand, italien ou en anglais, et
+- d. être signée par l’autorité désignée du pays fournisseur et munie d’un timbre officiel.
 
-CV no 6.41: viande de porc en demi-carcasses;
+<sup>3</sup> Le bureau de douane contrôle l’attestation.
 
-b.
+# Chapitre 6 Transfert de tâches
 
-CV no 6.42: viande de volaille, y compris volaille en conserve et abats de
-volaille;
+###### Art. 26 Appel d’offres
 
-c.
+<sup>1</sup>
 
-CV no 6.43: pâtés et granulés de viande pour la fabrication de soupes et de
-sauces.
+L’OFAG confie à une ou plusieurs organisations privées les tâches suivantes:
 
-Art. 16
+- a.[^61] taxation, sur les marchés publics surveillés, de la qualité des animaux abattus des espèces bovine, porcine, chevaline, ovine et caprine ainsi que des animaux sur pied des espèces bovine et ovine;
+- a<sup>bis</sup>.[^62] le contrôle du pesage des animaux abattus;
+- b. désignation et surveillance des marchés publics pour les animaux sur pied des espèces bovine et ovine, ainsi que dégagement des marchés publics surveillés, et
+- c. organisation de campagnes de stockage et de ventes à prix réduits.
 
-Répartition des catégories de viande et de produits à base de viande
-et fixation des quantités à importer
+<sup>2</sup> Le transfert des tâches est effectué conformément à la loi fédérale du 16 décembre 1994 sur les marchés publics[^63].[^64]
 
-1 L’OFAG fixe au plus une fois pour chaque période d’importation, par voie de
+###### Art. 27 Conventions de prestations
 
-décision, la quantité qui peut être importée dans les catégories de viande et de produits à base de viande ou les morceaux de viande qui y sont contenus, compte tenu
-de la situation du marché et après avoir consulté les milieux concernés, représentés
-en général par les organisations chargées des tâches prévues à l’art. 26.25
-1bis Lors de la fixation de la quantité au sens de l’al. 1, on entend par aloyau:
+<sup>1</sup> L’OFAG confie les tâches par le biais d’une ou de plusieurs conventions de prestations. Ces conventions règlent la portée, la procédure, les conditions et la rétribution des prestations exigées.
 
-24
-25
-26
+<sup>2</sup> La durée de la convention est de quatre ans au maximum.
 
-8
+<sup>3</sup> Les prestataires doivent être indépendants, sur les plans juridique, organisationnel et financier, vis-à-vis de toute organisation ou entreprise de l’économie carnée. Ils ont l’obligation de tenir une comptabilité analytique d’exploitation, comprenant une ventilation par poste de frais et par secteur d’activité de l’exploitation permettant une répartition des charges et produits par secteur de prestations.
 
-a.
+<sup>4</sup> Les prestataires sont soumis à la surveillance de l’OFAG.
 
-l’aloyau, os compris, comprenant le rumsteck, le filet et le faux-filet attachés
-à l’os;
+# Chapitre 7 Dispositions finales
 
-b.
+###### Art. 28 Exécution
 
-l’aloyau désossé, découpé en trois pièces (rumsteck, filet et faux filet), à
-condition que le même nombre de chacune des pièces soit présenté en même
-temps au dédouanement; les rumstecks, filets et faux filet réduits en morceaux ne sont pas considérés comme des aloyaux.26
+L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesure où celle-ci n’en dispose pas autrement.
 
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4569).
-Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4569).
+###### Art. 29 Abrogation du droit en vigueur
 
-O sur le bétail de boucherie
+L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la viande[^65] est abrogée.
 
-916.341
+###### Art. 30[^66] Dispositions transitoires relatives à la modification du 6 novembre 2013
 
-2 Les catégories de viande et de produits à base de viande 5.77 et 6.43 ne sont pas
+<sup>1</sup> Pour la période contingentaire 2015, l’ensemble des animaux de l’espèce bovine acquis aux enchères sur des marchés publics surveillés sont imputables pour l’attribution selon l’art. 22, al. 1, let. a.
 
-soumises aux dispositions prévues à l’al. 1.
-3 Par période d’importation, on entend:
+<sup>2</sup> Pour la période contingentaire 2015, la période allant du 1<sup>er</sup> janvier au 30 juin 2014 est valable comme période de référence pour l’attribution selon l’art. 24. Pour l’attribution, il est tenu compte du nombre d’animaux abattus lorsque l’abattoir a indiqué, au moment de l’annonce de l’abattage à la banque de données sur le trafic des animaux, son propre numéro BDTA ou le numéro BDTA de la personne visée à l’art. 24, al. 3.
 
-a.27 pour la viande des animaux de l’espèce bovine ainsi que la viande de porc en
-demi-carcasses: quatre semaines;
-b.
+###### Art. 31 à 35[^67]
 
-pour la viande des animaux des espèces ovine, caprine et chevaline, pour la
-viande de volaille, y compris la volaille en conserve et les abats de volaille,
-ainsi que pour les abats des animaux des espèces bovine, porcine, chevaline,
-ovine et caprine: le trimestre;
+###### Art. 35a[^68]
 
-c.
+###### Art. 35b[^69]
 
-pour toutes les autres catégories de viande et de produits à base de viande:
-l’année civile.
+###### Art. 36 Entrée en vigueur
 
-4 Dans des cas exceptionnels fondés, l’OFAG peut:
+<sup>1</sup> Sous réserve des al. 2 et 3, la présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2004.
 
-a.
+<sup>2</sup> L’art. 7, al. 2, entre en vigueur le 1<sup>er</sup> juillet 2004.
 
-fixer une période d’importation plus courte ou plus longue;
+<sup>3</sup> Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1<sup>er</sup> janvier 2007.
 
-b.
+Annexe
 
-fixer une seconde quantité de viande et d’abats selon l’al. 3, let. b, à importer.
-
-4bis Les périodes d’importation visées aux al. 3 et 4 ne doivent ni se chevaucher ni
-
-dépasser l’année civile.28
-5 On parle de cas exceptionnels fondés selon l’al. 4 lorsque les milieux concernés
-soumettent à l’OFAG des propositions décidées à une majorité de deux tiers aussi
-bien à l’échelon de la production qu’à celui de la transformation et du commerce.
-6 En cas de force majeure conduisant à des problèmes logistiques, l’OFAG peut, à
-titre exceptionnel, prolonger raisonnablement la période d’importation prévue pour
-les parts de contingent attribuées et payées. Une demande dans ce sens doit être
-présentée à l’OFAG avant la fin de la période d’importation.
-
-Art. 16a29
-
-Report de parts de contingent non utilisées
-
-Sur demande écrite et motivée, l’OFAG peut reporter sur la période d’importation
-suivante de la même année civile des quantités non utilisées de parts de contingent
-d’une catégorie de viande, acquises par voie d’adjudication et payées, lorsque:
-
-27
-28
-29
-
-a.
-
-la quantité s’élève à au moins 500 kg et représente au plus 5 % des parts de
-contingent attribuées et reportées pour être utilisées, et
-
-b.
-
-la demande parvient à l’OFAG avant la fin de la période d’importation.
-
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5447).
-
-9
-
-916.341
-
-Production agricole
-
-Section 2
-Attribution des parts de contingent par voie de mise en adjudication
-Art. 17
-
-Mise en adjudication
-
-1 Les contingents partiels 5.1 à 5.6 et 6.1 à 6.3, ainsi que les quantités de viande à
-
-importer, fixées par l’OFAG en vertu de l’art 16, appartenant aux catégories de
-viande et de produits à base de viande 5.76, 6.41 et 6.42 sont entièrement mis en
-adjudication.30
-2 Les quantités de viande à importer fixées par l’OFAG en vertu de l’art. 16, sont
-mises en adjudication comme suit:
-
-a.
-
-quantité à importer appartenant aux catégories de viande et de produits à
-base de viande 5.72, 5.73 et 5.75: à raison de 60 %;
-
-b.
-
-quantité à importer appartenant aux catégories de viande et de produits à
-base de viande 5.71 et 5.74: à raison de 50 %.31
-
-3 Compte
-
-tenu des offres qui lui sont parvenues, l’OFAG peut, au moment de
-l’attribution, augmenter ou diminuer de 25 % au maximum la quantité mise en adjudication, appartenant aux catégories de viande et de produits à base de viande 5.71 à
-5.76, 6.41 et 6.42. Les autres dispositions sont publiées dans l’appel d’offres.
-Art. 1832
-
-Conditions et dispositions particulières pour l’attribution des parts de
-contingent de viande kascher
-
-1 Des parts de contingent prélevées sur les contingents partiels 5.3 et 5.4 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté juive:
-
-a.
-
-qui s’engagent à livrer la viande importée exclusivement aux points de vente
-de viande kascher reconnus, ou
-
-b.
-
-qui s’engagent à commercialiser la viande importée exclusivement dans
-leurs propres points de vente de viande kascher reconnus.
-
-2 L’OFAG reconnaît un point de vente:
-
-30
-31
-32
-
-10
-
-a.
-
-s’il vend, à titre professionnel, exclusivement de la viande kascher et des
-produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au public;
-
-b.
-
-s’il veille à ce que l’indication «kascher» ou «viande kascher» figure à un
-endroit bien visible, dans une écriture facilement lisible et indélébile; l’indication doit être rédigée au moins dans une langue officielle, comprise par la
-majorité de la population du lieu.
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-
-O sur le bétail de boucherie
-
-916.341
-
-3 La période contingentaire est subdivisée en quatre périodes d’importation, qui
-correspondent aux trimestres.
-4 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peu-
-
-vent être attribués à un détenteur de parts de contingent si:
-a.
-
-plus d’un ayant droit à des parts de contingents33 participe à la mise aux enchères, et que
-
-b.
-
-la quantité totale des offres pouvant être prise en considération est supérieure
-au contingent partiel mis aux enchères.34
-
-5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux en-
-
-chères n’a pas été entièrement attribué, la quantité restante est immédiatement
-remise aux enchères et la part de contingent maximale n’est plus appliquée.35
-Art. 18a36
-
-Conditions et dispositions particulières pour l’attribution des parts de
-contingent de viande halal
-
-1 Des parts de contingent prélevées sur les contingents partiels 5.5 et 5.6 sont attribuées à des personnes physiques ainsi qu’à des personnes et communautés de personnes morales appartenant à la communauté musulmane:
-
-a.
-
-qui s’engagent à livrer la viande importée exclusivement aux points de vente
-de viande halal reconnus, ou
-
-b.
-
-qui s’engagent à commercialiser la viande importée exclusivement dans
-leurs propres points de vente de viande halal reconnus.
-
-2 L’OFAG reconnaît un point de vente:
-
-a.
-
-s’il vend, à titre professionnel, exclusivement de la viande halal et des produits qui en découlent et s’il dispose d’un magasin ou d’un étal accessible au
-public;
-
-b.
-
-s’il veille à ce que l’indication «halal» ou «viande halal» figure à un endroit
-bien visible, dans une écriture facilement lisible et indélébile; l’indication
-doit être rédigée au moins dans une langue officielle, comprise par la majorité de la population du lieu.
-
-3 La période contingentaire est subdivisée en quatre périodes d’importation, qui
-correspondent aux trimestres.
-4 Par enchère, 40 % au maximum du contingent partiel total mis aux enchères peu-
-
-vent être attribués à un détenteur de parts de contingent si:
-
-33
-34
-35
-36
-
-Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
-Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006
-(RO 2006 2539).
-
-11
-
-916.341
-
-Production agricole
-
-a.
-
-plus d’un ayant droit à des parts de contingents participe à la mise aux enchères, et que
-
-b.
-
-la quantité totale des offres pouvant être prise en considération est supérieure
-au contingent partiel mis aux enchères.37
-
-5 Lorsque, en raison de l’application de l’al. 4, le contingent tarifaire mis aux en-
-
-chères n’a pas été entièrement attribué, la quantité restante est immédiatement
-remise aux enchères et la part de contingent maximale n’est plus appliquée.38
-Art. 1939
-
-Délai de paiement
-
-1 En ce qui concerne les parts de contingent attribuées pour la durée d’une période
-
-contingentaire (année civile) et les parts des contingents 101 et 102 selon l’annexe 3
-de l’ordonnance du 18 juin 2008 sur le libre-échange 140, le délai de paiement est de
-90 jours pour le premier tiers du prix de l’adjudication, de 120 jours pour le deuxième tiers et de 150 jours pour le troisième tiers, à compter de la date à laquelle est
-rendue la décision.
-2 En ce qui concerne les autres parts de contingent, le délai de paiement est de
-30 jours à compter de la date à laquelle est rendue la décision.
-
-Art. 2041
-
-Section 342
-Attribution des parts de contingent selon le nombre d’animaux acquis
-aux enchères sur des marchés publics surveillés
-Art. 21
-
-Attribution en fonction du nombre d’animaux acquis aux enchères
-
-1 Les parts de contingent aux quantités de viande à importer, fixées par l’OFAG en
-
-vertu de l’art. 16, pour les catégories de viande et de produits à base de viande 5.71
-et 5.74, sont attribuées à raison de 10 % sur la base du nombre d’animaux acquis aux
-enchères sur les marchés publics surveillés.
-2 L’OFAG
-
-attribue les parts de contingent en fonction de la part au nombre
-d’animaux imputables acquis aux enchères. Les parts sont attribuées en pour-cent.
-Un permis général d’importation (PGI) visé à l’art. 1 de l’ordonnance du 26 octobre
-2011 sur les importations agricoles43 est nécessaire pour l’attribution.
-
-37
-38
-39
-40
-41
-42
-43
-
-12
-
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
-Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008
-(RO 2008 3559).
-Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016
-(RO 2015 4569).
-RS 632.421.0
-Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4569).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-RS 916.01
-
-O sur le bétail de boucherie
-
-916.341
-
-3 Est réputée période de référence, l’intervalle allant du 18e (1er juillet) au 7e mois
-(30 juin) précédant la période contingentaire concernée.
-
-Art. 22
-
-Imputabilité des animaux acquis aux enchères
-
-1 Sont imputables:
-
-a.
-
-pour la catégorie de viande et de produits à base de viande 5.71: les bovins,
-âgés de 161 jours ou plus, acquis aux enchères sur les marchés publics surveillés;
-
-b.
-
-pour la catégorie de viande et de produits à base de viande 5.74: les ovins
-acquis aux enchères sur des marchés publics surveillés.
-
-2 Un animal ne peut être considéré comme animal acquis aux enchères qu’une seule
-
-fois.
-Art. 23
-
-Demandes de parts de contingents selon le nombre d’animaux acquis
-aux enchères
-
-Les demandes de parts de contingent selon le nombre d’animaux acquis aux enchères doivent être envoyées à l’OFAG, au moyen du formulaire prévu à cet effet,
-au plus tard le 15 août précédant le début de la période contingentaire.
-
-Section 3a
-Attribution des parts de contingent selon le nombre
-d’animaux abattus44
-Art. 2445
-
-Attribution en fonction du nombre d’animaux abattus
-
-1 Les parts de contingent pour les catégories de viande et de produits à base de
-
-viande 5.71 à 5.75 au sens de l’art. 16 sont attribuées à raison de 40 % sur la base du
-nombre d’animaux abattus conformément à l’art. 24a.
-2 L’abattoir au sens de l’art. 6, let. o, ch. 3, de l’ordonnance du 27 juin 1995 sur les
-épizooties46 est l’ayant droit à une part de contingent.
-3 L’abattoir peut transférer son droit à un détenteur d’animaux au sens de l’art. 11a
-
-de l’ordonnance du 7 décembre 1998 sur la terminologie agricole47, à une entreprise
-de marchand de bétail, à une entreprise de transformation de la viande et à une
-entreprise pratiquant le commerce de viande.
-4 Pour l’attribution des parts de contingent, il est tenu compte du nombre d’animaux
-
-abattus que si l’abattoir a indiqué à la banque de données sur le trafic des animaux,
-44
-45
-46
-47
-
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-RS 916.401
-RS 910.91
-
-13
-
-916.341
-
-Production agricole
-
-au moment de l’annonce de l’abattage, son propre numéro BDTA ou le numéro
-BDTA de la personne à qui il transfère son droit.
-5 L’OFAG
-
-attribue les parts de contingent en fonction de la part au nombre
-d’animaux imputables abattus correctement annoncés. Les parts sont attribuées en
-pour-cent. Un PGI est requis pour l’attribution.
-
-6 Est réputée période de référence, l’intervalle allant du 18e (1er juillet) au 7e mois
-(30 juin) précédant la période contingentaire concernée.
-7 Pour le calcul des parts de contingent, sont déterminantes les données figurant dans
-
-la BDTA le 31 août précédant la période contingentaire et les numéros BDTA inscrits à cette date.
-Art. 24a48
-
-Animaux abattus
-
-Concernant les catégories de viande et de produits à base de viande 5.71 à 5.75, c’est
-le nombre d’animaux abattus de la catégorie d’animaux correspondante visée à
-l’art. 14, al. 2, qui est déterminant.
-Art. 24b49
-
-Demandes de parts de contingents selon le nombre
-d’animaux abattus
-
-1 Pour toute demande de part de contingent selon le nombre d’animaux abattus le
-
-numéro du PGI et le numéro BDTA selon l’art. 2, let. e, ou 21, al. 5, de l’ordonnance du 26 octobre 2011 sur la BDTA50 sont requis.
-2 Les demandes doivent être déposées au plus tard le 31 août précédant le début de la
-période contingentaire via le portail Internet Agate.
-3 Sont déterminants pour l’attribution des parts de contingent, les numéros de PGI
-enregistrés le 31 août précédant le début de la période contingentaire.
-
-Section 4
-
-Renonciation à la répartition
-
-Art. 25
-1 Les produits suivants des contingents n°05 et 06 ne sont pas soumis à une régle-
-
-mentation de l’attribution des parts de contingent:
-
-48
-49
-50
-
-14
-
-a.
-
-pâtés et terrines des numéros tarifaires 1602.2071, 1602.4910, 1602.5091,
-1602.9011;
-
-b.
-
-granulés de viande, farine et poudre de viande et autres produits semblables
-des numéros tarifaires 0210.1991, 0210.2010, 0210.9911, 0210.9912,
-
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015
-(RO 2013 3977).
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-RS 916.404.1
-
-O sur le bétail de boucherie
-
-916.341
-
-0210.9961, 0210.9971, 0210.9981, 1602.2071, 1602.3110, 1602.3210,
-1602.3910, 1602.4191, 1602.4210, 1602.4910, 1602.5091, 1602.9011.51
-2 La répartition des abats comestibles destinés à la fabrication de conserves pour
-
-animaux et de gélatine (ex 0206.3091, ex 0206.4191 et ex 0206.4991) faisant partie
-du CTP n° 5.7 n’est pas réglementée. Les importations sont soumises aux dispositions de l’art. 14 de la loi du 18 mars 2005 sur les douanes52.53
-
-Section 554
-
-Viande bovine de premier choix
-
-Art. 25a
-1 La viande bovine de premier choix (High Quality Beef) peut être importée dans le
-
-cadre du contingent tarifaire partiel no 5.711 lorsque la personne assujettie à
-l’obligation de déclarer conformément à l’art. 26 de la loi du 18 mars 2005 sur les
-douanes55 présente une attestation au bureau de douane lors de la procédure douanière.
-2 L’attestation doit:
-
-a.
-
-attester qu’il s’agit de High Quality Beef selon les critères du ch. 5 des Obligations du 12 avril 1979 contractées par la Suisse en matière d’importation
-de viande bovine56;
-
-b.
-
-correspondre au formulaire figurant à l’annexe 1 du Règlement (CE)
-no 810/2008 de la Commission du 11 août 2008 portant ouverture et mode
-de gestion des contingents tarifaires pour les viandes bovines de haute qualité, fraîches, réfrigérées ou congelées et pour la viande de buffle congelée57
-(nouvelle version);
-
-c.
-
-être établie en français, allemand, italien ou en anglais, et
-
-d.
-
-être signée par l’autorité désignée du pays fournisseur et munie d’un timbre
-officiel.
-
-3 Le bureau de douane contrôle l’attestation.
-
-51
-52
-53
-54
-
-55
-56
-57
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-RS 631.0
-Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 6427).
-Introduite par l’annexe 3 ch. 3 de l’O du 18 avr. 2007 concernant l’importation, le transit
-et l’exportation d’animaux et de produits animaux (RO 2007 1847). Nouvelle teneur selon
-le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6369).
-RS 631.0
-RS 0.632.231.53
-JO L 219 du 14.8.2008, p. 3
-
-15
-
-916.341
-
-Production agricole
-
-Chapitre 6
-
-Transfert de tâches
-
-Art. 26
-
-Appel d’offres
-
-1 L’OFAG confie à une ou plusieurs organisations privées les tâches suivantes:
-
-a.58 taxation, sur les marchés publics surveillés, de la qualité des animaux abattus
-des espèces bovine, porcine, chevaline, ovine et caprine ainsi que des animaux sur pied des espèces bovine et ovine;
-abis.59 le contrôle du pesage des animaux abattus;
-b.
-
-désignation et surveillance des marchés publics pour les animaux sur pied
-des espèces bovine et ovine, ainsi que dégagement des marchés publics surveillés, et
-
-c.
-
-organisation de campagnes de stockage et de ventes à prix réduits.
-
-2 Le transfert des tâches est effectué conformément à la loi fédérale du 16 décembre
-
-1994 sur les marchés publics60.61
-Art. 27
-
-Conventions de prestations
-
-1 L’OFAG confie les tâches par le biais d’une ou de plusieurs conventions de presta-
-
-tions. Ces conventions règlent la portée, la procédure, les conditions et la rétribution
-des prestations exigées.
-2 La durée de la convention est de quatre ans au maximum.
-3 Les prestataires doivent être indépendants, sur les plans juridique, organisationnel
-et financier, vis-à-vis de toute organisation ou entreprise de l’économie carnée. Ils
-ont l’obligation de tenir une comptabilité analytique d’exploitation, comprenant une
-ventilation par poste de frais et par secteur d’activité de l’exploitation permettant
-une répartition des charges et produits par secteur de prestations.
-4 Les prestataires sont soumis à la surveillance de l’OFAG.
-
-Chapitre 7
-
-Dispositions finales
-
-Art. 28
-
-Exécution
-
-L’OFAG est chargé de l’exécution de la présente ordonnance, dans la mesure où
-celle-ci n’en dispose pas autrement.
-
-58
-59
-60
-61
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le
-contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
-RS 172.056.1
-Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012
-RO 2011 5447).
-
-O sur le bétail de boucherie
-
-Art. 29
-
-916.341
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 7 décembre 1998 sur les marchés du bétail de boucherie et de la
-viande62 est abrogée.
-Art. 3063
-
-Dispositions transitoires relatives à la modification du
-6 novembre 2013
-
-1 Pour la période contingentaire 2015, l’ensemble des animaux de l’espèce bovine
-acquis aux enchères sur des marchés publics surveillés sont imputables pour
-l’attribution selon l’art. 22, al. 1, let. a.
-2 Pour la période contingentaire 2015, la période allant du 1er janvier au 30 juin 2014
-est valable comme période de référence pour l’attribution selon l’art. 24. Pour
-l’attribution, il est tenu compte du nombre d’animaux abattus lorsque l’abattoir a
-indiqué, au moment de l’annonce de l’abattage à la banque de données sur le trafic
-des animaux, son propre numéro BDTA ou le numéro BDTA de la personne visée à
-l’art. 24, al. 3.
-
-Art. 31 à 3564
-Art. 35a65
-Art. 35b66
-Art. 36
-
-Entrée en vigueur
-
-1 Sous réserve des al. 2 et 3, la présente ordonnance entre en vigueur le 1er janvier
-
-2004.
-2 L’art. 7, al. 2, entre en vigueur le 1er juillet 2004.
-3 Les art. 8, 9 et 17, al. 3, entrent en vigueur le 1er janvier 2007.
-
-62
-63
-64
-65
-66
-
-[RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 3977).
-Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. I de l’O du
-26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
-Introduit par le ch. I 2 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du
-2 avr. au 1er oct. 2020 (RO 2020 1141).
-
-17
-
-916.341
-
-Production agricole
-
-Annexe67
-
-67
-
-18
-
-Abrogée par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
+[^1]: RS 910.1
+[^2]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^3]: RS 916.01
+[^4]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5447).
+[^5]: Introduite par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 3977).
+[^6]: Introduite par le ch. I de l’O du 26 oct. 2011 (RO 2011 5447). Abrogé par le ch. I de l’O du 6 nov. 2013, avec effet au 1er juil. 2014 (RO 2013 3977)
+[^7]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^8]: RS 916.40
+[^9]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^10]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^11]: Introduit par le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^13]: Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^15]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er juil. 2014 (RO 2013 3977).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^17]: RS 912.1
+[^18]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^19]: RS 451
+[^20]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+[^21]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^22]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+[^23]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^24]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3749).
+[^25]: Introduit par l’annexe 2 ch. 1 de l’O du 26 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3749).
+[^26]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3749).
+[^27]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4569).
+[^29]: Introduit par le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4569).
+[^30]: Nouvelle teneur selon l’annexe 2 ch. 1 de l’O du 26 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3749).
+[^31]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^32]: Introduit par le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5447).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^36]: Nouvelle expression selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977). Il a été tenu compte de cette mod. dans tout le texte.
+[^37]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^38]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^39]: Introduit par le ch. I de l’O du 9 juin 2006, en vigueur depuis le 1er août 2006 (RO 2006 2539).
+[^40]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^41]: Introduit par le ch. III de l’O du 25 juin 2008, en vigueur depuis le 1er oct. 2008 (RO 2008 3559).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 28 oct. 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 4569).
+[^43]: RS 632.421.0
+[^44]: Abrogé par le ch. I de l’O du 28 oct. 2015, avec effet au 1er janv. 2016 (RO 2015 4569).
+[^45]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^46]: RS 916.01
+[^47]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^49]: RS 916.401
+[^50]: RS 910.91
+[^51]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2015 (RO 2013 3977).
+[^52]: Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^53]: RS 916.404.1
+[^54]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^55]: RS 631.0
+[^56]: Nouvelle teneur de la phrase selon le ch. I de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6427).
+[^57]: Introduite par l’annexe 3 ch. 3 de l’O du 18 avr. 2007 concernant l’importation, le transit et l’exportation d’animaux et de produits animaux (RO 2007 1847). Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 6369).
+[^58]: RS 631.0
+[^59]: RS 0.632.231.53
+[^60]: JO L 219 du 14.8.2008, p. 3
+[^61]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^62]: Introduit par l’art. 62 al. 2 de l’O du 16 déc. 2016 concernant l’abattage d’animaux et le contrôle des viandes, en vigueur depuis le 1er mai 2017 (RO 2017 411).
+[^63]: [RO 1996 508, 1997 2465 appendice ch. 3, 2006 2197 annexe ch. 11, 2007 5635 art. 25 ch. 1, 2011 5659 annexe ch. 1 6515 art. 26 ch. 1, 2012 3655 ch. I 2, 2015 773, 2017 7563 annexe ch. II 1, 2019 4101 art. 1. RO 2020 641 annexe 7 ch. I]. Voir actuellement la LF du 21 juin 2019 (RS 172.056.1).
+[^64]: Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er janv. 2012 RO 2011 5447).
+[^65]: [RO 1999 111, 2000 401, 2001 314 2091 annexe ch. 18 2880, 2002 3495]
+[^66]: Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3977).
+[^67]: Abrogés par le ch. IV 72 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^68]: Introduit par le ch. I de l’O du 9 juin 2006 (RO 2006 2539). Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 5447).
+[^69]: Introduit par le ch. I 2 de l’O COVID-19 agriculture du 1er avr. 2020, en vigueur du 2 avr. au 1er oct. 2020 (RO 2020 1141).
