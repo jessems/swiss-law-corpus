@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/191837/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.3
 
 Geschäftsreglement der Regierung und der Staatskanzlei*
-vom 7. Dezember 1951 (Stand 1. November 2020)
+vom 7. Dezember 1951 (Stand 1. Januar 2021)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 verordnen:1
@@ -394,7 +394,7 @@ a) im Allgemeinen
 
 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung der ihr
 durch Gesetz5 sowie ergänzende Anordnungen von Regierung und zuständigen
-Organen des Kantonsrates übertragenen Aufgaben.
+Organen des Kantonsrates übertragenen Aufgaben.*
 1
 
 2
@@ -403,7 +403,8 @@ Organen des Kantonsrates übertragenen Aufgaben.
 
 Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 
-Insbesondere Art. 7 Abs. 1 Bst. a sowie Art. 32 und 33 StVG, sGS 140.1.
+Insbesondere Art. 7d sowie Art. 32 ff. und 40 des Staatsverwaltungsgesetzes vom 16. Juni
+1994, sGS 140.1.
 
 7
 
@@ -420,27 +421,51 @@ und Medienorientierungen sowie über den Internet-Auftritt des Kantons;
 d) die Ausfertigung und der Versand der von der Regierung oder vom Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des Staatskalenders
 und allfälliger weiterer Veröffentlichungen;
-ebis) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im Auftrag
-der Regierung oder nach vereinbartem Leistungsauftrag mit dem zuständigen
-Departement;
+ebis)* die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im Auftrag
+der Regierung oder in Zusammenarbeit mit dem zuständigen Departement;
 eter) die Vorprüfung von Erlassentwürfen der Departemente;
 equater) Beratung und Wissensvermittlung in Rechtsetzungsfragen;
-f) die Drucksachen- und Büromaterialverwaltung;
+equinquies)* die Wahrnehmung der Aufgaben im Bereich politische Planung und
+Controlling6;
+sexies
+e )* die Geschäftsführung der Generalsekretäre-Konferenz 7;
+esepties)* die Unterstützung der Regierung bei der Pflege der Aussenbeziehungen
+und die Koordination der nationalen, interkantonalen, grenzüberschreitenden
+und internationalen Zusammenarbeit des Kantons;
+f)* …
 fbis)*die fachliche Verantwortung für Einführung, Wartung und Pflege für die
 elektronische Geschäftsverwaltung von Departementen, Regierung und
 Kantonsrat. Ausgenommen sind die Zuständigkeiten des Staatsarchivs in der
 Aktenführung und Archivierung;
+fter)* der Postdienst für die Departemente, die Staatskanzlei und die Gerichte;
 g) die Beglaubigung von Unterschriften;
 h) der Einzug der Gebühren der Regierung und der Staatskanzlei.
 1
 
 Art. 36*
 
-Materialzentrale
+Büromaterial und Drucksachen*
 
-Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und -drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
+Die Staatskanzlei ist zuständig für die Koordination des Bezugs von Büromaterial
+und Drucksachen.*
 1
 
+Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und Drucksachen bei der von der Staatskanzlei bezeichneten Stelle.*
+2
+
+Sie reichen der Staatskanzlei Aufträge für Drucksachen ein. Die Staatskanzlei
+sorgt für die Ausführung.*
+3
+
+6
+7
+
+8
+
+Art. 40 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+Art. 35 Abs. 3 des Staatsverwaltungsgesetzes vom 16. Juni 1994, sGS 140.1.
+
+141.3
 Art. 36bis*
 
 Politische Rechte
@@ -459,11 +484,7 @@ Sie erfüllt die vom Gesetz dem Kanton oder dem zuständigen Departement zugewie
 
 Art. 37*
 
-8
-
 …
-
-141.3
 
 V. Schlussbestimmung
 Art. 38
@@ -472,10 +493,10 @@ Art. 38
 
 Vollzug; Aufhebung bisherigen Rechtes
 
-Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19426 wird aufgehoben.
+Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August 19428 wird aufgehoben.
 1
 
-6
+8
 
 GS 17, 367.
 
@@ -714,9 +735,20 @@ Art. 31
 Art. 32
 Art. 33
 Art. 34
+Art. 34, Abs. 1
 Art. 35
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
+Art. 35, Abs. 1, f)
 Art. 35, Abs. 1, fbis)
+Art. 35, Abs. 1, fter)
 Art. 36
+Art. 36
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
 Art. 36bis
 Art. 37
 
@@ -738,8 +770,19 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
 eingefügt
 geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 aufgehoben
 
@@ -760,11 +803,17 @@ nGS-Fundstelle
 32–38
 32–38
 44–100
+2020-099
 44–100
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
 2017-054
+2020-099
 42–101
-2014-045
-32-38
+2020-099
 
 Erlassdatum
 30.10.2007
@@ -783,11 +832,17 @@ Erlassdatum
 05.05.1997
 05.05.1997
 25.08.2009
+08.12.2020
 25.08.2009
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
 04.04.2017
+08.12.2020
 30.10.2007
-29.04.2014
-05.05.1997
+08.12.2020
 
 Vollzugsbeginn
 keine Angabe
@@ -806,27 +861,39 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.09.2009
+01.01.2021
 01.09.2009
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2018
+01.01.2021
 keine Angabe
+01.01.2021
+
+2020-099
+2020-099
+2020-099
+2014-045
+32-38
+
+08.12.2020
+08.12.2020
+08.12.2020
+29.04.2014
+05.05.1997
+
+01.01.2021
+01.01.2021
+01.01.2021
 01.10.2014
 keine Angabe
 
 Änderungstyp
 Grunderlass
 eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -839,18 +906,6 @@ GS 20, 74
 32–38
 32–38
 32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
-32–38
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -860,33 +915,9 @@ Erlassdatum
 05.05.1997
 05.05.1997
 05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
-05.05.1997
 
 Vollzugsbeginn
 01.01.1952
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -900,23 +931,23 @@ Art. 27
 Art. 1
 Art. 2
 Art. 3
-Art. 4
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 11
-Art. 12
-Art. 13
-Art. 14
-Art. 15
 
 11
 
 141.3
 Erlassdatum
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
+05.05.1997
 05.05.1997
 05.05.1997
 05.05.1997
@@ -948,18 +979,6 @@ Erlassdatum
 29.04.2014
 29.04.2014
 15.12.2015
-15.12.2015
-15.12.2015
-17.05.2016
-17.05.2016
-06.09.2016
-14.03.2017
-14.03.2017
-14.03.2017
-04.04.2017
-05.12.2017
-18.06.2019
-25.08.2020
 
 12
 
@@ -985,6 +1004,18 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.09.2009
 01.09.2009
 keine Angabe
@@ -995,20 +1026,20 @@ keine Angabe
 01.10.2014
 01.10.2014
 01.02.2016
-01.02.2016
-01.02.2016
-01.06.2016
-01.06.2016
-01.10.2016
-01.04.2017
-01.04.2017
-01.04.2017
-01.01.2018
-01.01.2018
-01.08.2019
-01.11.2020
 
 Bestimmung
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
 Art. 16
 Art. 17
 Art. 18
@@ -1040,18 +1071,6 @@ Art. 22
 Art. 22, Abs. 1, a)
 Art. 36bis
 Art. 25, Abs. 1, e)
-Art. 25, Abs. 1, o)
-Art. 25, Abs. 1, p)
-Art. 24, Abs. 1, f)
-Art. 26, Abs. 1, l)
-Art. 26, Abs. 1, d)
-Art. 21, Abs. 1, m)
-Art. 21, Abs. 1, n)
-Art. 24, Abs. 1, l)
-Art. 35, Abs. 1, fbis)
-Art. 22, Abs. 1, gsexies)
-Art. 22, Abs. 1, l)
-Art. 21, Abs. 1, n)
 
 Änderungstyp
 aufgehoben
@@ -1064,6 +1083,18 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1084,21 +1115,21 @@ geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
 geändert
 
 nGS-Fundstelle
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
+32–38
 32–38
 32–38
 32–38
@@ -1130,6 +1161,112 @@ nGS-Fundstelle
 2014-045
 2014-045
 2016-033
+
+141.3
+Erlassdatum
+15.12.2015
+15.12.2015
+17.05.2016
+17.05.2016
+06.09.2016
+14.03.2017
+14.03.2017
+14.03.2017
+04.04.2017
+05.12.2017
+18.06.2019
+25.08.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+08.12.2020
+
+Vollzugsbeginn
+01.02.2016
+01.02.2016
+01.06.2016
+01.06.2016
+01.10.2016
+01.04.2017
+01.04.2017
+01.04.2017
+01.01.2018
+01.01.2018
+01.08.2019
+01.11.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Bestimmung
+Art. 25, Abs. 1, o)
+Art. 25, Abs. 1, p)
+Art. 24, Abs. 1, f)
+Art. 26, Abs. 1, l)
+Art. 26, Abs. 1, d)
+Art. 21, Abs. 1, m)
+Art. 21, Abs. 1, n)
+Art. 24, Abs. 1, l)
+Art. 35, Abs. 1, fbis)
+Art. 22, Abs. 1, gsexies)
+Art. 22, Abs. 1, l)
+Art. 21, Abs. 1, n)
+Art. 34, Abs. 1
+Art. 35, Abs. 1, ebis)
+Art. 35, Abs. 1, equinquies)
+Art. 35, Abs. 1, esexies)
+Art. 35, Abs. 1, esepties)
+Art. 35, Abs. 1, f)
+Art. 35, Abs. 1, fter)
+Art. 36
+
+08.12.2020
+08.12.2020
+08.12.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 36, Abs. 1
+Art. 36, Abs. 2
+Art. 36, Abs. 3
+
+Änderungstyp
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+
+nGS-Fundstelle
 2016-033
 2016-033
 2016-055
@@ -1142,7 +1279,16 @@ nGS-Fundstelle
 2018-017
 2019-048
 2020-067
-
-141.3
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
+2020-099
 
 13
