@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "311.61"
 title: "Verordnung des Regierungsrates über die Organisation der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/184504/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192919/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18518"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 311.61
 
 Verordnung des Regierungsrates über die Organisation der
-Staatsanwaltschaft
-vom 21. September 2010 (Stand 1. Januar 2011)
+Staatsanwaltschaft * (OVSTA)
+vom 21. September 2010 (Stand 1. Januar 2021)
 
 § 1
 Gliederung der Staatsanwaltschaft
@@ -31,12 +31,9 @@ und organisierte Kriminalität, der Staatsanwaltschaft Frauenfeld und der Jugend
 § 3
 Amtsgebiet
 1 Amtsgebiet
-der
-Generalstaatsanwaltschaft,
-der
-Staatsanwaltschaft
-für Wirtschaftsstraffälle und organisierte Kriminalität und der Jugendanwaltschaft
-ist das gesamte Kantonsgebiet.
+der Generalstaatsanwaltschaft, der Staatsanwaltschaft für
+Wirtschaftsstraffälle und organisierte Kriminalität und der Jugendanwaltschaft ist
+das gesamte Kantonsgebiet.
 2 Die Amtsgebiete der Staatsanwaltschaften Bischofszell, Frauenfeld und Kreuzlingen richten sich nach dem Anhang zu dieser Verordnung.
 § 4
 Amtsgeheimnis
@@ -49,59 +46,66 @@ Amtsgeheimnis der Generalstaatsanwältin oder des Generalstaatsanwaltes.
 1
 
 311.61
-§ 5
-1
+§ 5*
 
 2
 
-Organisation der Staatsanwaltschaft - RRV
+OVSTA
 
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
+…
 
 311.61
 
-Organisation der Staatsanwaltschaft - RRV
+OVSTA
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
+§5
+Anhang 1
 
 Beschluss
 21.09.2010
+20.10.2020
+20.10.2020
+20.10.2020
 
 Inkrafttreten
 01.01.2011
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
+aufgehoben
+Inhalt geändert
 
 Amtsblatt
 ABl. 38/2010
+43/2020
+43/2020
+43/2020
 
 3
 
 311.61
 
-Anhang: Amtsgebiete der Staatsanwaltschaften
-Bischofszell, Frauenfeld und Kreuzlingen
+OVSTA
 
-Staatsanwaltschaft
-
-Politische Gemeinden
-
+Anhang: Amtsgebiete der Staatsanwaltschaften Bischofszell,
+Frauenfeld und Kreuzlingen
 Bischofszell
 
-Affeltrangen
-Amlikon-Bissegg
+Frauenfeld
+
+Kreuzlingen
+
 Amriswil
 Arbon
-Berg
-Birwinken
 Bischofszell
-Bürglen
-Bussnang
 Dozwil
 Egnach
 Erlen
@@ -111,90 +115,75 @@ Hohentannen
 Horn
 Kesswil
 Kradolf-Schönenberg
-Märstetten
 Roggwil
 Romanshorn
 Salmsach
-Schönholzerswilen
 Sommeri
 Sulgen
-
-1
-
-311.61
-
-Staatsanwaltschaft
-
-Politische Gemeinden
-
 Uttwil
-Weinfelden
-Wigoltingen
-Wuppenau
 Zihlschlacht-Sitterdorf
 
-Frauenfeld
-
-2
-
 Aadorf
+Basadingen-Schlattingen
+Berlingen
 Bettwiesen
 Bichelsee-Balterswil
 Braunau
+Diessenhofen
+Eschenz
 Eschlikon
 Felben-Wellhausen
 Fischingen
 Frauenfeld
 Gachnang
+Herdern
+Homburg
 Hüttlingen
+Hüttwilen
 Lommis
+Mammern
 Matzingen
+Müllheim
 Münchwilen
 Neunforn
+Pfyn
 Rickenbach
+Schlatt
 Sirnach
+Steckborn
 Stettfurt
 Thundorf
 Tobel-Tägerschen
 Uesslingen-Buch
+Wagenhausen
 Wängi
 Warth-Weiningen
 Wilen
 
-311.61
-
-Staatsanwaltschaft
-
-Politische Gemeinden
-
-Kreuzlingen
-
+Affeltrangen
 Altnau
-Basadingen-Schlattingen
-Berlingen
+Amlikon-Bissegg
+Berg
+Birwinken
 Bottighofen
-Diessenhofen
+Bürglen
+Bussnang
 Ermatingen
-Eschenz
 Gottlieben
 Güttingen
-Herdern
-Homburg
-Hüttwilen
 Kemmental
 Kreuzlingen
 Langrickenbach
 Lengwil
-Mammern
-Müllheim
+Märstetten
 Münsterlingen
-Pfyn
 Raperswilen
 Salenstein
-Schlatt
-Steckborn
+Schönholzerswilen
 Tägerwilen
-Wagenhausen
 Wäldi
+Weinfelden
+Wigoltingen
+Wuppenau
 
-3
+1
