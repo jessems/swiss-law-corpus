@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2020-08-01"
-source: "https://www.lexfind.ch/tolv/189525/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199310/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ Kanton Appenzell Innerrhoden
 411.011
 
 Standeskommissionsbeschluss zum
-Schulgesetz
-vom 16. August 2005 (Stand 1. August 2020)
+Schulgesetz *
+(StKB SchG)
+vom 16. August 2005 (Stand 1. Januar 2021)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 39 des Schulgesetzes vom 25. April 2004 (SchG) sowie Art.
 11 und Art. 11a der Schulverordnung vom 21. Juni 2004 (SchV), *
@@ -45,16 +46,16 @@ Besoldung
 Für die Lehrpersonen gilt die nach Kategorie und Stufen unterteilte Besoldungstabelle. Bei der Festlegung der Besoldungstabelle werden insbesondere das Ausbildungsniveau, die Ausbildungsdauer, das Verhältnis von Unterrichtszeit und unterrichtsfreier Arbeitszeit sowie die Besoldungsverhältnisse in den benachbarten Kantonen berücksichtigt. *
 1
 
-Für die Turn- und Sportlehrpersonen mit Fachdiplom ETH, Universität oder
-Fachhochschule gilt die Besoldung der Sekundarstufe l.
-2
-
 1
 * vgl. Änderungstabelle am Schluss des Erlasses
 
 411.011
 
 Kanton Appenzell Innerrhoden
+
+Für die Turn- und Sportlehrpersonen mit Fachdiplom ETH, Universität oder
+Fachhochschule gilt die Besoldung der Sekundarstufe l.
+2
 
 Fachlehrpersonen, welche die nötige Qualifikation zum Unterrichten auf
 der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das Volksschulamt stellt die Qualifikation anhand der
@@ -101,7 +102,12 @@ Lehrpersonen, die vorübergehend Klassen mit Beständen über den Normen von Art
 Höhe von Fr. 1'920.--.
 1
 
+2
+
+Kanton Appenzell Innerrhoden
 Art. 7
+
+411.011
 
 Anrechnung der Dienstjahre
 
@@ -111,11 +117,6 @@ angerechnet; erst das nachfolgende Schuljahr gilt als erstes Dienstjahr. *
 1
 
 2
-
-Kanton Appenzell Innerrhoden
-2
-
-411.011
 
 Die Stufenerhöhung wird gewährt: *
 
@@ -166,21 +167,18 @@ zusammengezählt.
 Die früher in einer Schulgemeinde im Kanton geleistete Dienstzeit
 wird an die laufende Dienstzeit angerechnet, sofern sie insgesamt
 mindestens ein halbes Jahr ausmacht.
+3
 
+411.011
 Art. 9 *
 
+Kanton Appenzell Innerrhoden
 Bezug der Treueprämie
 
 Die Treueprämie kann mit Einwilligung des Schulrates ganz oder teilweise
 in Ferien umgewandelt werden, wobei eine Ferienwoche einem Viertel eines
 Monatsgehaltes entspricht. Eine Umwandlung ist nur mit ganzen Ferienwochen möglich. *
 1
-
-3
-
-411.011
-
-Kanton Appenzell Innerrhoden
 
 Ein Gesuch um Bezug in Ferien ist dem Schulrat ein halbes Jahr im Voraus einzureichen.
 2
@@ -227,6 +225,11 @@ Dauert die Stellvertretung mehr als drei Monate werden Monatsgehälter
 nach den Ansätzen von Art. 10 dieses Beschlusses ausgerichtet. *
 5
 
+4
+
+411.011
+
+Kanton Appenzell Innerrhoden
 Art. 12
 
 Unterricht auf einer anderen Stufe
@@ -235,11 +238,6 @@ Lehrpersonen, die auf einer höheren Stufe Unterricht erteilen, als dies ihrer
 Ausbildung entspricht, erhalten den um 10% gekürzten Lohn der betreffenden Stufe.
 1
 
-4
-
-411.011
-
-Kanton Appenzell Innerrhoden
 Art. 13 *
 
 Lohnfortzahlung bei Unfall / Krankheit
@@ -290,10 +288,20 @@ wird.
 Art. 14a * Vaterschaftsurlaub
 1
 
-Den Lehrern wird bei Vaterschaft eine Woche bezahlter Urlaub gewährt.
+Den Lehrern wird bei Vaterschaft zwei Wochen bezahlter Urlaub gewährt. *
 
+Art. 14b * Betreuungsurlaub
+Lehrpersonen haben für die Zeit, die zur Betreuung eines Familienmitglieds, der Lebenspartnerin oder des Lebenspartners mit gesundheitlichen
+Beeinträchtigung notwendig ist, Anspruch auf einen bezahlten Urlaub,
+höchstens aber drei Tage pro Ereignis und zehn Tage pro Jahr.
+1
+
+5
+
+411.011
 Art. 15
 
+Kanton Appenzell Innerrhoden
 Lohn bei Langzeitweiterbildung *
 
 Während des Besuches der Langzeitweiterbildung wird der Lohn ausbezahlt, der dem durchschnittlichen Pensum der letzten fünf Jahre entspricht,
@@ -311,12 +319,9 @@ Staatspersonal sinngemäss.
 2
 
 Die Rückzahlung von Dienstlohn ist an die Schulgemeinde vorzunehmen.
-5
 
-411.011
 Art. 17 *
 
-Kanton Appenzell Innerrhoden
 Urlaub
 
 Grundsätzlich gilt für Urlaube die Regelung für das Staatspersonal sinngemäss.
@@ -351,7 +356,12 @@ Todesfall werden an die Lohnfortzahlung angerechnet, so dass den Angehörigen de
 wird. *
 3
 
+6
+
+Kanton Appenzell Innerrhoden
 Art. 19
+
+411.011
 
 Versicherungen / Prämienanteile
 
@@ -370,12 +380,7 @@ Entsteht zwischen der Lohnfortzahlung und der Leistung der Krankentaggeldversich
 während dieser Zeit den Lohn zu 80%. *
 4
 
-6
-
-Kanton Appenzell Innerrhoden
 Art. 20
-
-411.011
 
 Berufliche Vorsorge
 
@@ -413,8 +418,12 @@ b)
 die Unterrichtszeit;
 die unterrichtsfreie Arbeitszeit.
 
+7
+
+411.011
 Art. 23
 
+Kanton Appenzell Innerrhoden
 Unterrichtszeit
 
 Zur Unterrichtszeit gehören die Lektionen gemäss Lehrplan, die nach Stufen differenziert sind: *
@@ -425,6 +434,10 @@ b) *
 c) *
 d) *
 e) *
+f) *
+g) *
+h)
+i) *
 
 Kindergartenlehrpersonen: 28 Lektionen à 45 Minuten resp. 26 Lektionen + 1 Lektion Pausenbetreuung und 1 Lektion für Funktion als
 Klassenlehrperson
@@ -435,16 +448,6 @@ Handarbeits- u. Hauswirtschaftslehrpersonen Sek I: 29 Lektionen à
 Lehrpersonen für Deutschunterricht für Fremdsprachige: 31 Lektionen à 45 Minuten
 Primarlehrpersonen: 31 Lektionen à 45 Minuten resp. 30 Lektionen +
 1 Lektion für Funktion als Klassenlehrperson
-7
-
-411.011
-f) *
-g) *
-h)
-i) *
-
-Kanton Appenzell Innerrhoden
-
 Lehrpersonen der Sekundarstufe I: 29 Lektionen à 45 Minuten resp.
 28 Lektionen + 1 Lektion für Funktion als Klassenlehrperson
 Lehrpersonen für Kleinklassen: gemäss der entsprechenden Stufe
@@ -458,8 +461,6 @@ Er befindet über die Kompensation ausgefallener Lektionen.
 Art. 24
 1
 
-Unterrichtsfreie Zeit
-
 Die unterrichtsfreie Arbeitszeit enthält folgende Elemente:
 
 a)
@@ -468,8 +469,9 @@ c)
 d)
 e)
 f)
-g)
-h) *
+8
+
+Unterrichtsfreie Zeit
 
 Unterrichtsplanung: Jahresplanung, Semester- und / oder Quartalsplanung sowie Lektionsplanung;
 Vor- und Nachbereitung des Unterrichts mit Korrekturen, Bereitstellung von Materialien, Vorbereitung und Organisation von Projekten,
@@ -478,6 +480,13 @@ Betreuung und Beratung von Schülern, Zusammenarbeit mit den Eltern, Schülerges
 Fort- und Weiterbildung: Besuch von Kursen, Studium von Fachliteratur, persönliche Standortbestimmung;
 Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
 Gemeinschaftsaufgaben: Stufenkonferenzen, Teamsitzungen, Mitarbeit in Arbeitsgruppen;
+
+Kanton Appenzell Innerrhoden
+g)
+h) *
+
+411.011
+
 Die für die jeweilige Stufe notwendige Präsenz in den Pausen, vor
 und nach der Unterrichtszeit;
 Die durch das Volksschulamt organisierte obligatorische Weiterbildung.
@@ -492,12 +501,7 @@ gemeinsame Regelungen und gemeinsame Termine mit entsprechender
 gemeinsamer Präsenzzeit voraus.
 3
 
-8
-
-Kanton Appenzell Innerrhoden
 Art. 25
-
-411.011
 
 Sonderaufgaben
 
@@ -527,32 +531,34 @@ Wer Studenten in der Lehrerausbildung für ein Praktikum betreut, bedarf
 der vorgängigen Erlaubnis des Volksschulamtes. Der Kanton übernimmt keine Entschädigungen. *
 1
 
+9
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
 C. Pensionierung
 Art. 27 *
 
-Altersrücktritt
+Pensionierung *
 
 Das Arbeitsverhältnis gilt mit Ablauf des Schulsemesters, in dem das AHVRentenalter erreicht wird, als aufgelöst. In Ausnahmefällen kann der Schulrat das Arbeitsverhältnis um höchstens zwei Jahre verlängern.
 1
 
-Mit Bewilligung des Schulrates kann ab dem vollendeten 60. Altersjahr ein
-Altersrücktritt vorgenommen werden, gegebenenfalls mit einem gestaffelt
-abnehmenden Anstellungsumfang.
+Unter Wahrung der Kündigungsfrist und der Formalien für eine Kündigung
+kann ab dem vollendeten 60. Altersjahr eine vorzeitige Pensionierung vorgenommen werden; die Meldung wirkt wie ein Kündigung. Der Schulrat kann
+bei einer vorzeitigen Pensionierung eine Einlage in die Versicherungskasse
+leisten. *
 2
 
-Der Schulrat kann im Falle einer Frühpensionierung eine Einlage in die
-Versicherungskasse leisten.
+Er kann ab dem vollendeten 60. Altersjahr eine Teilpensionierung mit einem gestaffelt abnehmenden Anstellungsumfang bewilligen. *
 3
 
 Die Rentenleistungen werden durch die Kantonale Versicherungskasse geregelt.
 4
 
-9
-
-411.011
 Art. 28 *
 
-Kanton Appenzell Innerrhoden
 …
 
 D. Schlussbestimmungen
@@ -1512,6 +1518,66 @@ eingefügt
 
 2020-21
 
+16.02.2021
+
+01.01.2021
+
+Erlasstitel
+
+geändert
+
+2021-3
+
+16.02.2021
+
+01.01.2021
+
+Art. 14a Abs. 1
+
+geändert
+
+2021-3
+
+16.02.2021
+
+01.01.2021
+
+Art. 14b
+
+eingefügt
+
+2021-3
+
+16.02.2021
+
+01.01.2021
+
+Art. 27
+
+Titel geändert
+
+2021-3
+
+16.02.2021
+
+01.01.2021
+
+Art. 27 Abs. 2
+
+geändert
+
+2021-3
+
+16.02.2021
+
+01.01.2021
+
+Art. 27 Abs. 3
+
+geändert
+
+2021-3
+
 13
 
 411.011
@@ -1538,6 +1604,16 @@ Erlass
 Erstfassung
 
 -
+
+Erlasstitel
+
+16.02.2021
+
+01.01.2021
+
+geändert
+
+2021-3
 
 Ingress
 
@@ -1829,16 +1905,6 @@ eingefügt
 
 -
 
-Art. 9 Abs. 1
-
-06.12.2016
-
-01.01.2017
-
-geändert
-
--
-
 14
 
 411.011
@@ -1853,6 +1919,16 @@ Inkrafttreten
 Änderung
 
 cGS Publikation
+
+Art. 9 Abs. 1
+
+06.12.2016
+
+01.01.2017
+
+geändert
+
+-
 
 Art. 9 Abs. 1
 
@@ -1963,6 +2039,26 @@ Art. 14a
 eingefügt
 
 -
+
+Art. 14a Abs. 1
+
+16.02.2021
+
+01.01.2021
+
+geändert
+
+2021-3
+
+Art. 14b
+
+16.02.2021
+
+01.01.2021
+
+eingefügt
+
+2021-3
 
 Art. 15
 
@@ -2164,6 +2260,22 @@ geändert
 
 -
 
+15
+
+411.011
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 23 Abs. 1, d)
 
 16.02.2016
@@ -2193,22 +2305,6 @@ Art. 23 Abs. 1, f)
 geändert
 
 -
-
-15
-
-411.011
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
 
 Art. 23 Abs. 1, g)
 
@@ -2319,6 +2415,36 @@ Art. 27
 geändert
 
 -
+
+Art. 27
+
+16.02.2021
+
+01.01.2021
+
+Titel geändert
+
+2021-3
+
+Art. 27 Abs. 2
+
+16.02.2021
+
+01.01.2021
+
+geändert
+
+2021-3
+
+Art. 27 Abs. 3
+
+16.02.2021
+
+01.01.2021
+
+geändert
+
+2021-3
 
 Art. 28
 
