@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96947/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den gerichtlichen Rechtsbeistand
 (VGR)
-vom 09.06.2010 (Stand 01.01.2011)
+vom 09.06.2010 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -145,6 +145,23 @@ Die der verbeiständeten Partei obliegenden Kosten werden zuhanden des
 zahlungsverpflichteten Gemeinwesens abgerechnet.
 3
 
+Art. 9a *
+
+Akontozahlung
+
+Der Rechtsbeistand kann ein Gesuch um Akontozahlung stellen, welchem
+er eine Abrechnung nach Artikel 13 Absatz 1 beifügt.
+1
+
+Die ersuchte Behörde gewährt eine Akontozahlung, wenn das Verfahren
+einen erheblichen Arbeitsaufwand verursacht hat und vor mehr als einem
+Jahr eingeleitet worden ist oder wenn seit der letzten Akontozahlung ein
+Jahr vergangen ist.
+2
+
+3
+
+177.700
 Art. 10
 
 Auslagen und Honorare des amtlichen Rechtsbeistandes
@@ -159,9 +176,6 @@ und Honorare des amtlichen Rechtsbeistandes, wenn sich die zu den Entschädigung
 die verbeiständete Partei vom ihr zustehenden Recht, Sicherheit zu verlangen, sorgsam Gebrauch gemacht hat.
 2
 
-3
-
-177.700
 In allen Fällen folgt die Entschädigung des amtlichen Rechtsbeistandes
 und die Bezahlung seiner Auslagen den in Artikel 30 Absatz 1 und 2 Buchstabe b des Gesetzes betreffend den Tarif der Kosten und Entschädigungen vor Gerichts- oder Verwaltungsbehörden vom 11. Februar 2009 (GTar)
 enthaltenen Regeln.
@@ -199,6 +213,9 @@ Die zweijährige Frist läuft nicht zwischen dem Datum der Eröffnung, der
 Betreibung und der Ausstellung des Verlustscheines.
 2
 
+4
+
+177.700
 Die unbezahlt gebliebenen Betreibungsgebühren werden zu den vom
 Gemeinwesen übernommenen Auslagen und Honoraren hinzugerechnet.
 3
@@ -210,9 +227,6 @@ interessierte Partei unter Vorweisung der im Artikel 13 Absatz 3 vorgesehenen Ab
 der Pflicht, einen Verlustschein vorzulegen, befreit zu werden.
 4
 
-4
-
-177.700
 Art. 13
 
 Abrechnung der Auslagen und Honorare des Rechtsbeistandes
@@ -247,6 +261,9 @@ dem Vollzugsorgan zugestellt, sobald sie endgültig sind, mit dem Auftrag,
 die Zahlungen vorzunehmen.
 1
 
+5
+
+177.700
 Falls der Verbeiständete am Ende des Hauptverfahrens genügend Mittel
 erlangt hat, informiert die zuständige Behörde darüber das Vollzugsorgan
 und stellt ihm gleichzeitig ihren Entscheid über die Kosten zu.
@@ -257,9 +274,6 @@ den Verbeiständeten auferlegten Kosten und den Rechtsbeiständen die
 Kosten und Auslagen zu Lasten des Gemeinwesens.
 3
 
-5
-
-177.700
 Art. 15
 
 Rückerstattung der Leistungen
@@ -296,48 +310,61 @@ Die im Zeitpunkt des Inkrafttretens dieser Verordnung hängigen Verfahren
 um Rechtsbeistand unterstehen dem alten Recht.
 2
 
+6
+
+177.700
 Die vorliegende Verordnung wird im Amtsblatt veröffentlicht um gleichzeitig mit dem Gesetz über die unentgeltliche Rechtspflege vom 11. Februar
 2009 in Kraft zu treten.
 3
 
-6
+7
 
 177.700
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.06.2010
+04.11.2020
+
+8
 
 Inkrafttreten
 01.01.2011
+01.01.2021
 
 Element
 Erlass
+Art. 9a
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 26/2010
-
-7
+RO/AGS 2020-090
 
 177.700
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-8
+Art. 9a
 
 Beschluss
 09.06.2010
+04.11.2020
 
 Inkrafttreten
 01.01.2011
+01.01.2021
 
 Änderung
 Erstfassung
+eingefügt
 
 Quelle Publikation
 BO/Abl. 26/2010
+RO/AGS 2020-090
+
+9

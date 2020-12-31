@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96947/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l'assistance judiciaire
 (OAJ)
-du 09.06.2010 (état 01.01.2011)
+du 09.06.2010 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale;
@@ -150,6 +150,22 @@ Les frais incombant à la partie assistée sont décomptés en vue de leur
 paiement par la collectivité tenue au financement.
 3
 
+Art. 9a *
+
+Acompte
+
+Le conseil juridique peut déposer une demande d’acompte à laquelle il
+joint un décompte selon l’article 13 alinéa 1.
+1
+
+L’autorité saisie octroie un acompte si la procédure a engendré une
+charge de travail significative et qu’elle a débuté depuis plus d’une année
+ou qu’un délai d’un an s’est écoulé depuis l’octroi du dernier acompte.
+2
+
+3
+
+177.700
 Art. 10
 
 Débours et honoraires du conseil juridique
@@ -164,9 +180,6 @@ dépens se révèle insolvable, à condition toutefois que la partie assistée a
 fait usage avec diligence de son droit à l'obtention de sûretés.
 2
 
-3
-
-177.700
 Dans tous les cas, la rémunération du conseil juridique et le paiement de
 ses débours obéissent aux règles de l'article 30 alinéa 1 et 2 lettre b de la
 loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives du 11 février 2009 (LTar).
@@ -205,15 +218,15 @@ Le délai de deux ans ne court pas entre la date d'introduction de la poursuite 
 Les frais de poursuite demeurés impayés s'ajoutent aux débours et honoraires pris en charge par la collectivité.
 3
 
+4
+
+177.700
 Lorsque l'insolvabilité de la partie concernée est notoire, qu'elle ressort
 des actes de la procédure principale, ou si l'introduction ou la continuation
 d'une poursuite paraît d'emblée vouée à l'échec ou disproportionnée en raison des circonstances, la partie qui y a intérêt peut solliciter d'être dispen sée de l'obligation de produire un acte de défaut de biens en présentant le
 décompte prévu à l'article 13 alinéa 3.
 4
 
-4
-
-177.700
 Art. 13
 
 Décompte des débours et honoraires du conseil juridique
@@ -259,6 +272,9 @@ et aux conseils juridiques les débours et honoraires pris en charge par la
 collectivité.
 3
 
+5
+
+177.700
 Art. 15
 
 Remboursement des prestations
@@ -268,9 +284,6 @@ remboursement. Il pourvoit aussi à la répétition des prestations fournies en
 cas de fin anticipée du mandat d'office, auprès de l'assisté ou de son nou veau conseil juridique, dans la mesure où ces derniers obtiennent le paiement des dépens au terme de la procédure principale.
 1
 
-5
-
-177.700
 La collectivité tenue au financement est subrogée dans les droits du bénéficiaire de sa prestation, à concurrence du montant qu'elle lui a versé,
 contre la partie adverse insolvable.
 2
@@ -303,11 +316,6 @@ La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueu
 
 Tableau des modifications par date de décision
 Décision
-09.06.2010
-
-Entrée en
-vigueur
-01.01.2011
 
 Elément
 
@@ -315,12 +323,27 @@ Modification
 
 Source publication
 
+09.06.2010
+
+Entrée en
+vigueur
+01.01.2011
+
 Acte législatif
+
+BO/Abl. 26/2010
+
+04.11.2020
+
+01.01.2021
+
+Art. 9a
 
 première
 version
+introduit
 
-BO/Abl. 26/2010
+RO/AGS 2020-090
 
 7
 
@@ -335,11 +358,17 @@ Acte législatif
 
 09.06.2010
 
-8
-
 Entrée en
 vigueur
 01.01.2011
+
+Art. 9a
+
+04.11.2020
+
+01.01.2021
+
+8
 
 Modification
 
@@ -347,5 +376,7 @@ Source publication
 
 première
 version
+introduit
 
 BO/Abl. 26/2010
+RO/AGS 2020-090
