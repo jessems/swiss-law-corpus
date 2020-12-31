@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "640.010"
 title: "Steuerverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/1842/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/640.010/versions/1867/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/819"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Steuerverordnung
 
 (StV)
 
-vom 20.11.2000 (Stand 01.01.2020)
+vom 20.11.2000 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I.Rh.,
 
@@ -69,7 +69,7 @@ beschliesst:
 
 <sup>1</sup> Als Einkünfte aus beweglichem Vermögen gelten alle Vermögenserträge, die dem Berechtigten namentlich durch Zahlung, Überweisung, Gutschrift oder Verrechnung zufliessen.
 
-<sup>2</sup> Als Kapitalanteile, deren Rückzahlung keine Einkünfte aus beweglichem Vermögen darstellt, gelten ausschliesslich die von einem Anteilsinhaber selbst erbrachten Einlagen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Einkünfte werden dem Einkommen des Jahres zugerechnet, in dem der Steuerpflichtige einen rechtlichen Anspruch darauf erhält. Art. 23 Abs. 1 lit. c 2. Satz StG bleibt vorbehalten.
 
@@ -179,13 +179,7 @@ beschliesst:
 
 # III. Gewinn- und Kapitalsteuern
 
-###### Art. 25 Ausländische Betriebsstätte; Umfang der Steuerpflicht (Art. 54 Abs. 1 StG)
-
-<sup>1</sup> Die Voraussetzungen für das Vorliegen einer ausländischen Betriebsstätte werden nach den Bruttoumsätzen bestimmt. Sie müssen für jede Steuerperiode erfüllt sein, für die eine Steuerausscheidung geltend gemacht wird.
-
-<sup>2</sup> Sind im Zeitpunkt des erstmaligen Vorliegens einer ausländischen Betriebsstätte unbesteuerte stille Reserven vorhanden, werden diese dem in der Schweiz steuerbaren Gewinn des entsprechenden Geschäftsjahres zugerechnet.
-
-<sup>3</sup> Für die Steuerausscheidung wird Art. 55 StG sinngemäss angewendet. Der schweizerische Vorausanteil beträgt wenigstens 10%.
+###### Art. 25 \* …
 
 ###### Art. 26 Steuerausscheidung (Art. 55 StG)
 
@@ -237,10 +231,10 @@ beschliesst:
 
 <sup>1</sup> Massgebend ist der nach Art. 60 ff. StG berechnete Reingewinn.
 
-<sup>2</sup> Die Satzhalbierung ist für jene Gewinnanteile ausgeschlossen,
+<sup>2</sup> Die Satzreduktion ist für jene Gewinnanteile ausgeschlossen, \*
 
 - a) für die bereits der Beteiligungsabzug nach Art. 68 StG gewährt wird oder
-- b) welche aufgrund von interkantonalen oder internationalen Regelungen für die Steuererteilung anderen Steuerdomizilen zugewiesen werden.
+- b) \* welche aufgrund von interkantonalen oder internationalen Regelungen für die Steuerteilung anderen Steuerdomizilen zugewiesen werden.
 
 ###### Art. 34 Steuerberechnung: a) Ermässigungen für gemischte Beteiligungsgesellschaften (Art. 68 und 192 StG)
 
@@ -256,17 +250,7 @@ beschliesst:
 
 <sup>1</sup> Für die Ermittlung der Quote von 10% können mehrere Veräusserungen oder Aufwertungen in einem Geschäftsjahr zusammengerechnet werden.
 
-###### Art. 36 c) Holding- und Verwaltungsgesellschaften (Art. 69 Abs. 1 und Art. 70 Abs. 1 StG)
-
-<sup>1</sup> Als zulässige Verwaltungstätigkeit in der Schweiz gelten die Beteiligungsverwaltung in der Holdinggesellschaft, die reine Vermögensverwaltung sowie die Ausübung von Hilfsfunktionen für Konzerngesellschaften.
-
-<sup>2</sup> Als Beteiligungsverwaltung einer Holdinggesellschaft gelten die Tätigkeiten, welche die Verwaltung der eigenen Beteiligungen unmittelbar betreffen. Sie umfasst die Wahrnehmung der gesellschaftsrechtlichen Aufgaben, nicht jedoch Management-Funktionen. Der An- und Verkauf von Beteiligungen einschliesslich der dazu notwendigen Finanzierung gelten als Beteiligungsverwaltung, soweit nicht aufgrund der Häufigkeit oder der Art der Finanzierung der getätigten Geschäfte auf eine Handelstätigkeit zu schliessen ist.
-
-<sup>3</sup> Eine reine Vermögensverwaltung liegt vor, soweit Vermögenswerte verwaltet werden, die ausschliesslich mit Eigenkapital finanziert sind. Zum Eigenkapital zählen auch Darlehen von Beteiligungsinhabern.
-
-<sup>4</sup> Die in der Schweiz ausgeübten Hilfsfunktionen im Konzern dürfen keine eigenständige Bedeutung haben, sondern müssen eng mit der Geschäftstätigkeit der Konzerngesellschaften verknüpft sein. Als Hilfsfunktionen gelten insbesondere Inkasso, Fakturierung, Marktuntersuchungen, das Zusammenstellen von technischen und wirtschaftlichen Informationen, die Verwertung von Immaterialgüterrechten innerhalb des Konzerns sowie die konzerninterne Finanzierung einschliesslich des Cash- Managements.
-
-<sup>5</sup> Als unzulässige Geschäftstätigkeit in der Schweiz gelten insbesondere die Fabrikation, der Handel, die Erbringung von Dienstleistungen, die Ausübung von Treuhandfunktionen, die Akquisition, die Werbung und die Vermittlung von Geschäften.
+###### Art. 36 \* …
 
 ###### Art. 37 Steuerperiode (Art. 77 Abs. 3 StG)
 
@@ -392,7 +376,7 @@ beschliesst:
 
 <sup>6</sup> Der Steuerpflichtige kann vor Eintritt der Fälligkeit Vorauszahlungen leisten.
 
-<sup>7</sup> Wird der geschuldete Steuerbetrag nicht fristgerecht bezahlt, ist der Steuerpflichtige gebührenpflichtig zu mahnen.
+<sup>7</sup> Wird der geschuldete Steuerbetrag innert der Zahlungsfrist nicht beglichen, ist dem Steuerpflichtigen eine Zahlungserinnerung zuzustellen. Geht die Zahlung auch innert der damit angesetzten Frist nicht ein, ist der Steuerpflichtige gebührenpflichtig zu mahnen. \*
 
 ###### Art. 54 Zahlungserleichterungen (Art. 161 StG)
 
@@ -482,6 +466,12 @@ cGS -
 | 23.10.2017 | 23.10.2017 | Art. 38 Abs. 3 | eingefügt | - |
 | 22.06.2020 | 01.01.2020 | Art. 7 Abs. 3 | geändert | 2020-24 |
 | 22.06.2020 | 01.01.2020 | Art. 58<sup>bis</sup> | eingefügt | 2020-24 |
+| 19.10.2020 | 01.01.2021 | Art. 9 Abs. 2 | aufgehoben | 2020-42 |
+| 19.10.2020 | 01.01.2021 | Art. 25 | aufgehoben | 2020-42 |
+| 19.10.2020 | 01.01.2021 | Art. 33<sup>bis</sup> Abs. 2 | geändert | 2020-42 |
+| 19.10.2020 | 01.01.2021 | Art. 33<sup>bis</sup> Abs. 2, b) | geändert | 2020-42 |
+| 19.10.2020 | 01.01.2021 | Art. 36 | aufgehoben | 2020-42 |
+| 19.10.2020 | 01.01.2021 | Art. 53 Abs. 7 | geändert | 2020-42 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -495,22 +485,28 @@ cGS -
 | Art. 4 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 7 Abs. 3 | 22.06.2020 | 01.01.2020 | geändert | 2020-24 |
 | Art. 8 | 26.06.2007 | 01.01.2007 | aufgehoben | - |
+| Art. 9 Abs. 2 | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-42 |
 | Art. 13 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 19 Abs. 4 | 25.10.2010 | 01.01.2011 | aufgehoben | - |
 | Art. 20 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 21 | 25.10.2010 | 01.01.2011 | aufgehoben | - |
 | Art. 23 | 01.12.2014 | 01.12.2014 | Titel geändert | - |
 | Art. 24<sup>bis</sup> | 25.10.2010 | 01.01.2011 | eingefügt | - |
+| Art. 25 | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-42 |
 | Art. 26 Abs. 3 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 31 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 33<sup>bis</sup> | 25.10.2010 | 01.01.2011 | eingefügt | - |
+| Art. 33<sup>bis</sup> Abs. 2 | 19.10.2020 | 01.01.2021 | geändert | 2020-42 |
+| Art. 33<sup>bis</sup> Abs. 2, b) | 19.10.2020 | 01.01.2021 | geändert | 2020-42 |
 | Art. 35 | 25.10.2010 | 01.01.2011 | geändert | - |
+| Art. 36 | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-42 |
 | Art. 38 Abs. 3 | 23.10.2017 | 23.10.2017 | eingefügt | - |
 | Art. 40 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
 | Art. 42 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 46 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 52 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 53 | 26.06.2006 | 01.01.2007 | geändert | - |
+| Art. 53 Abs. 7 | 19.10.2020 | 01.01.2021 | geändert | 2020-42 |
 | Art. 56 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | - |
 | Art. 58<sup>bis</sup> | 22.06.2020 | 01.01.2020 | eingefügt | 2020-24 |
 | Art. 59 | 26.06.2006 | 01.01.2007 | aufgehoben | - |
