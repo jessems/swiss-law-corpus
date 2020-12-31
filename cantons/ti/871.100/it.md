@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "871.100"
 title: "Legge sull’assistenza sociale"
 lang: "it"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/188973/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192970/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20378"
 format: "pdf"
 ---
@@ -16,12 +16,15 @@ sull’assistenza sociale
 (dell’8 marzo 1971)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-visto il messaggio 5 giugno 1970 n. 1651 del Consiglio di Stato,
-richiamata la Legge sull’armonizzazione e il coordinamento delle prestazioni sociali del 5
-giugno 2000 (Laps) 1
+-
+
+visto il messaggio 5 giugno 1970 n. 1651 del Consiglio di Stato;
+richiamata la legge sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno
+2000 (Laps),1
 decreta:
 CAPITOLO I
 Norme generali
+
 Scopo
 1Lo Stato provvede, nel rispetto della dignità e dei diritti della persona, all’attribuzione
 Art. 1
@@ -111,7 +114,10 @@ prevenzione all’indebitamento eccessivo, in particolare nei seguenti ambiti:
 a) nella formazione
 b) nella sensibilizzazione
 c) nell’offerta di una consulenza specializzata.16
-Art. 13-16 …17
+Art. 13-16
+
+…17
+
 B. Prestazioni assistenziali propriamente dette
 I. In generale18
 Art. 1719 1La natura, l’ampiezza e la durata delle prestazioni assistenziali sono commisurate agli
@@ -122,13 +128,13 @@ II. In particolare
 1) Prestazioni ordinarie
 Cpv. introdotto dalla L 24.6.2019; in vigore dal 1.7.2020 - BU 2020, 202.
 Cpv. introdotto dalla L 9.12.2019; in vigore dal 1.4.2020 - BU 2020, 108.
-11 Art. abrogato dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
+11 Art. abrogati dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
 12 Art. modificato dalla L 20.2.1979; in vigore dal 1.10.1979 - BU 1979, 233.
 13 Capitolo modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 14 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 15 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 16 Cpv. introdotto dalla L 13.12.2018; in vigore dal 1.1.2019 - BU 2019, 37.
-17 Articoli abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+17 Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 18 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 19 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 9
@@ -217,8 +223,8 @@ segnatamente se la sostanza computabile nel reddito fosse difficilmente liquidab
 4. non vengono computate le entrate e le parti di sostanza, mobiliare e immobiliare, alle quali
 il richiedente ha rinunciato.32
 5. non viene computata per ogni membro dell’unità di riferimento una quota pari al 20% del
-reddito da lavoro (franchigia) fino ad un massimo di fr. 350.-- al mese; per gli apprendisti la
-quota del reddito da lavoro non computata ammonta a fr. 200.-- mensili.33
+reddito da lavoro (franchigia) fino ad un massimo di 500 franchi al mese; per gli apprendisti
+la quota del reddito da lavoro non computata ammonta a 500 franchi al mese.33
 Spesa vincolata:
 1. non vengono computati rendite e oneri permanenti (art. 8 cpv. 1 lett. c) Laps);
 2. non vengono computati gli alimenti di cui all’art. 8 cpv. 1 lett. d) Laps;
@@ -249,10 +255,10 @@ assegnategli in modo conforme alla loro finalità.
 2Riservate le norme degli art. 23 e 36, le prestazioni assistenziali possono essere ridotte o
 soppresse se l’assistito fa un uso improprio delle prestazioni assegnategli o rifiuta delle misure che
 favorirebbero la sua autonomia.
-
 Cifra modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 Cifra introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
-33 Cifra introdotta dalla L 16.12.2015; in vigore dal 1.1.2016 - BU 2016, 65.
+33 Cifra modificata dalla L 27.5.2020; in vigore dal 1.1.2021 - BU 2020, 274; precedente modifica: BU
+2016, 65.
 34 Lett. introdotta dalla L 20.6.2006; in vigore dal 1.10.2006 - BU 2006, 386.
 35 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 36 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifca: BU 1979,
@@ -280,9 +286,12 @@ pagamento.
 è soggetto all’obbligo di rimborso da parte del beneficiario; lo Stato è surrogato nei diritti del
 beneficiario nei confronti dell’obbligato al pagamento.
 3L’anticipo è sospeso quando i genitori tornano a convivere.
-Art. 28-31 …45
+Art. 28-31
+
+…45
 CAPITOLO IIA46
 Inserimento sociale e professionale
+
 Contratto di inserimento
 Art. 31a47 1Beneficiari di prestazioni assistenziali hanno diritto alle misure di inserimento sociale e
 professionale decise dallo Stato.
@@ -316,8 +325,7 @@ impegno a partecipare alle attività di inserimento definite con lui conformemen
 agli articoli 31a e 31b.
 2La prestazione assistenziale iniziale è attribuita per la durata di tre mesi. La durata è prolungata da
 tre mesi fino ad un anno in funzione del contratto d’inserimento definito dall’art. 31a.
-3Se il programma d’inserimento si estende per un periodo più lungo di un anno, la prestazione
-assistenziale può essere rinnovata per una durata corrispondente.
+
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. reintrodotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente abrogazione: BU
 1985, 7.
@@ -333,6 +341,9 @@ Art. reintrodotto dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; prece
 5
 
 871.100
+3Se il programma d’inserimento si estende per un periodo più lungo di un anno, la prestazione
+
+assistenziale può essere rinnovata per una durata corrispondente.
 4Se il contratto non è rispettato, le parti, di comune accordo, possono procedere alla sua revisione.
 5Se l’inosservanza è imputabile al beneficiario, l’ammontare della prestazione può essere ridotto o
 
@@ -375,7 +386,7 @@ dispositivi di inserimento.
 CAPITOLO III58
 Finanziamento, rimborso e regresso
 Finanziamento
-Art. 3259 1Le spese derivanti dall’applicazione di questa legge sono a carico dello Stato.
+
 Cpv. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 53 Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
@@ -385,16 +396,14 @@ Art. introdotto dalla L 3.10.1994; in vigore dal 2.5.1995 - BU 1995, 165.
 Art. sospeso dal 15.5.2007 al 31.12.2010 - BU 2007, 275.
 57 Art. introdotto dalla L 24.6.1997; in vigore dal 1.1.1998 - BU 1997, 459.
 58 Norma transitoria: in vigore dal 1.1.1996 - BU 1997, 251; testo completo nota a fine legge.
-59 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU 2003,
-39.
 51
 52
 
 6
 
 871.100
+Art. 3259 1Le spese derivanti dall’applicazione di questa legge sono a carico dello Stato.
 2Il Comune di domicilio del beneficiario delle prestazioni di cui agli art. 18 e 20 partecipa alle relative
-
 spese e agli eventuali ricuperi nella misura del 25%.60
 Art. 32a
 
@@ -437,11 +446,12 @@ I parenti obbligati all’assistenza secondo l’art. 328 del Codice civile devo
 allo Stato le prestazioni assistenziali nella misura e alle condizioni alle quali possono esservi tenuti
 a norma dell’art. 329 del Codice medesimo.
 b) Protezione della maternità, dell’infanzia, della fanciullezza e dell’adolescenza
-1…70
-Art. 39
 
-Cpv. modificato dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 97.
-Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; precedenti modifiche: BU 1981,
+59 Art. reintrodotto dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69; precedente modifica: BU 2003,
+
+39.
+60 Cpv. modificato dalla L 20.12.2012; in vigore dal 15.2.2013 - BU 2013, 97.
+61 Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; precedenti modifiche: BU 1981,
 35; BU 1997, 459.
 62 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifica: BU 1997,
 250.
@@ -453,18 +463,15 @@ Art. abrogato dalla L 18.12.2000; in vigore dal 1.1.2001 - BU 2001, 39; preceden
 67 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 68 Nota marginale modificata dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
 69 Art. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 581.
-70 Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modifica: BU 1997,
-250.
-60
-61
-
 7
 
 871.100
+1…70
+Art. 39
 2Il diritto di regresso per le spese anticipate al minorenne di età inferiore ai 16 anni può essere fatto
-
 valere nei confronti dei parenti obbligati civilmente all’assistenza solo in caso di colpa grave dei
 genitori.
+
 3. Verso l’erede, il legatario o il donatario
 Art. 40
 L’erede, il legatario o il donatario che profittano dell’eredità, rispettivamente del legato o
@@ -511,25 +518,28 @@ a) In generale
 Art. 4876 1Il Dipartimento designato dal Consiglio di Stato (qui abbreviato: Dipartimento) è
 l’Autorità cantonale competente in materia di assistenza sociale.
 2Esso svolge i compiti e le attività assistenziali previste da questa legge, e in particolare:
-a) stabilisce la soglia d’intervento di cui all’art. 19;
-b) decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure
-sulle relative modificazioni;
-Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Cpv. abrogato dalla L 15.9.2003; in vigore dal 1.1.2006 - BU 2005, 457; precedente modifica: BU 1997,
+250.
+71 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+72 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 73 Art. modificato dalla L 18.9.2017; in vigore dal 1.1.2018 - BU 2017, 407; precedente modifica: BU 2003,
 39.
 74 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 75 Art. introdotto dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 258.
 76 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-71
-72
+70
 
 8
 
 871.100
+a)
+b)
 c)
 d)
 
+stabilisce la soglia d’intervento di cui all’art. 19;
+decide sulle domande d’assistenza e su ogni prestazione assistenziale in genere, come pure
+sulle relative modificazioni;
 vigila sull’attività degli organi ad esso subordinati in materia d’assistenza;
 emana le decisioni di rimborso e promuove le azioni di regresso, rappresenta lo Stato nelle
 relative cause giudiziarie in materia di assistenza, ed è l’Autorità competente a stare in giudizio,
@@ -579,7 +589,6 @@ Art. 5383 1Il Comune informa il cittadino che richiede prestazioni puntuali sull
 private che gli possono offrire il sostegno necessario, e lo aiuta ad inoltrare la relativa richiesta.
 2Il Comune può assumere in proprio la responsabilità e l’onere finanziario di richieste puntuali di
 sostegno sociale presentate da suoi cittadini in situazione momentanea di bisogno.
-c) Spese di sepoltura84
 
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -588,13 +597,13 @@ Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 81 Lett. introdotta dal DL 18.12.2003; in vigore dal 1.1.2004 - BU 2004, 69.
 82 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 83 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
-84 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 77
 78
 
 9
 
 871.100
+c) Spese di sepoltura84
 Art. 5485 Il Comune provvede alle spese di sepoltura di suoi cittadini non beneficiari di prestazioni
 assistenziali cantonali, deceduti senza lasciare risorse sufficienti a coprire tali spese. È riservato il
 regresso su parenti tenuti all’obbligo di assistenza secondo l’art. 328 del CCS.
@@ -606,7 +615,10 @@ legge nella sua amministrazione, nei suoi istituti o nelle sue aziende, o in azi
 del Comune, esso assume le corrispondenti spese organizzative e di inquadramento, come pure una
 quota del costo del lavoro (salario sociale corrisposto al beneficiario e relativi oneri sociali) pari, al minimo,
 agli oneri sociali a carico del datore di lavoro.
-Art. 56-57 …88
+Art. 56-57
+
+…88
+
 Ripartizione dei compiti
 Art. 58
 Il regolamento d’applicazione della legge precisa l’organizzazione, segnatamente la
@@ -637,9 +649,9 @@ Art. 62
 
 …94
 
-Anticipi
-Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+86 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 87 Art. modificato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39; precedente modifica: BU 2000,
 385.
 88 Art. abrogati dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -651,18 +663,18 @@ Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 3
 2003, 39.
 93 Cpv. modificato dalla L 27.11.2012; in vigore dal 1.1.2013 - BU 2013, 73.
 94 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
+84
 85
-86
 
 10
 
 871.100
+Anticipi
 1In casi urgenti o di particolare bisogno dell’interessato gli organi dell’assistenza sociale,
 Art. 63
 previa sommaria indagine, possono assegnare anticipi o altre prestazioni, impregiudicata la
 decisione sulla domanda.
 2…95
-
 Art. 64
 
 …96
@@ -710,7 +722,6 @@ Art. 71
 L’art. 11 della legge per la protezione della maternità, dell’infanzia, della fanciullezza e
 dell’adolescenza del 15 gennaio 1963 è abrogato e sostituito dal seguente:
 Art. 11100
-
 Cpv. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 Art. abrogato dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
 97 Nota marginale modificata dalla L 3.12.2002; in vigore dal 1.2.2003 - BU 2003, 39.
@@ -773,10 +784,8 @@ Art. 78
 nel Bollettino ufficiale delle leggi e degli atti esecutivi.
 2Il Consiglio di Stato fissa la data dell’entrata in vigore.104
 Pubblicata nel BU 1971, 443.
-N.B. Norma transitoria
-- BU 1997, 251.
+Norma transitoria (BU 1997, 251)
 Capitolo III
-
 Le modifiche qui appresse sono inserite nella L menzionata.
 Le modifiche qui appresse sono inserite nella L menzionata.
 103 Le modifiche qui appresse sono inserite nella L menzionata.
@@ -790,6 +799,6 @@ Approvata dal Dipartimento federale dell’Interno in data 18 febbraio 1972.
 871.100
 Le prestazioni assistenziali concesse prima dell’entrata in vigore della modificazione del 7 ottobre
 1994 del Codice civile svizzero concernente l’abbassamento della maggiore età a persone di età
-compresa tra i diciotto e i venti anni non soggiacciono all’abbligo di rimborso e al regresso.
+compresa tra i diciotto e i venti anni non soggiacciono all’obbligo di rimborso e al regresso.
 
 13
