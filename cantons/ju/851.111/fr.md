@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "851.111"
 title: "Arrêté portant adaptation des limites de revenu et de fortune ainsi que du montant maximal des avances en matière d'avance et de versement provisionnel de contributions d'entretien"
 lang: "fr"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/45271/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8436"
 format: "pdf"
 ---
@@ -48,12 +48,12 @@ c) dès le cinquième enfant, par enfant
  limite de fortune, pour les enfants (art. 5, al. 1, OARPA)
 
 2 127 francs;
-3 215 francs5);
-847 francs5);
-565 francs5);
-282 francs5);
+3 229 francs5);
+855 francs5);
+570 francs5);
+285 francs5);
 744 francs;
-2 491 francs5);
+2 507 francs5);
 319 francs;
 31 898 francs;
 10 633 francs.
@@ -70,10 +70,10 @@ b) pour les deux premiers enfants, par enfant
 c) pour les troisième et quatrième enfants, par enfant
 d) dès le cinquième enfant, par enfant
 
-810 francs5);
-847 francs5);
-565 francs5);
-282 francs5).
+817 francs5);
+855 francs5);
+570 francs5);
+285 francs5).
 
 3 La part des montants n'entrant pas en compte pour l'adaptation en fonction
 
@@ -117,7 +117,8 @@ Nouvelle teneur selon le ch. I de l'arrêté du 16 décembre 2008, en vigueur de
 depuis le 1er janvier 2011. Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012,
 en vigueur depuis le 1er janvier 2013. Nouvelle teneur selon le ch. I de l’arrêté du 9
 décembre 2014, en vigueur depuis le 1er janvier 2015. Nouvelle teneur selon le ch. I de
-l’arrêté du 29 janvier 2019, en vigueur depuis le 1er janvier 2019.
+l’arrêté du 29 janvier 2019, en vigueur depuis le 1er janvier 2019. Nouvelle teneur selon le
+ch. I de l’arrêté du 16 février 2021, en vigueur depuis le 1er janvier 2021
 Nouvelle teneur selon le ch. I de l'arrêté du 18 décembre 2012, en vigueur depuis le
 1er janvier 2013
 
