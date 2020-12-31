@@ -1,140 +1,112 @@
 ---
 jurisdiction: "BS"
 number: "561.110"
-title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Lotterien"
+title: "Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen"
 lang: "de"
-version: "1937-06-12"
-source: "https://www.lexfind.ch/tolv/185958/de"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/561.110/versions/5139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2786"
-format: "pdf"
+format: "lexwork"
 ---
 
-Interkantonale Lotterievereinbarung
-
 561.110
 
-Interkantonale Vereinbarung betreffend die gemeinsame Durchführung
-von Lotterien
-1)
+Interkantonale Vereinbarung betreffend die gemeinsame Durchführung von Geldspielen[^1]
 
-Vom 26. Mai 1937 (Stand 12. Juni 1937)
-Art. 1
-Die dieser Vereinbarung beitretenden Kantone (im folgenden als «Kantone» bezeichnet) gründen unter der Bezeichnung «Interkantonale Landes-Lotterie» eine Genossenschaft zum Zwecke der gemeinsamen Durchführung von Lotterien.
-2
-Massgebend für die Gründung sind die in der Konferenz vom 26. Mai 1937 in Aarau bereinigten Statuten der Genossenschaft.
-3
-Der Genossenschaft können zu den gleichen statutarischen Bedingungen auch andere Kantone beitreten, die sich den Bestimmungen dieser Vereinbarung unterziehen.
-1
+(IKV 2020)
 
-Art. 2
-Die Kantone verpflichten sich, der Interkantonalen Landes-Lotterie für die von ihr auszugebenden
-Lotterien auf Gesuch zu erteilen:
-a)
-die Bewilligung zur Ausgabe und Durchführung im Sinne von Art. 5–13 des Bundesgesetzes
-betreffend die Lotterien und die gewerbsmässigen Wetten vom 8. Juni 1923, und
-b) die Bewilligung zur Durchführung im Sinne von Art. 14 des Bundesgesetzes mit Einschluss
-der Errichtung von Agenturen und Verkaufsstellen, des Verkaufs (jedoch unter Ausschluss
-des hausiermässigen Vertriebes), des Versands und der Veröffentlichung von Inseraten in
-Zeitungen und Zeitschriften.
-1
+Vom 24. Juni 2020 (Stand 1. Januar 2021)
 
-Art. 3
-Die Kantone verpflichten sich, für ihr Kantonsgebiet Bewilligungen im Sinne von Art. 2 lit. a und b
-nur für die von der Interkantonalen Landes-Lotterie ausgegebenen Lotterien zu erteilen. Vorbehalten
-bleiben die Art. 8 und 10.
-1
+Die dieser Vereinbarung beitretenden Kantone,
 
-Art. 4
-Der Lotterieplan der von der Interkantonalen Landes-Lotterie ausgegebenen Lotterien hat folgende
-Grundsätze zu beachten:
-a)
-mindestens ein Zehntel der Lose müssen Treffer sein;
-b) der Gesamtbetrag der Gewinne muss mindestens 50% der Plansumme ausmachen.
-1
+im Bestreben, die mit der IKV 1937[^2] errichtete Zusammenarbeit auch unter dem geänderten Bundesrecht weiter zu führen, gestützt auf Art. 48 der Bundesverfassung vom 18. April 1999 (BV)[^3], das Bundesgesetz über Geldspiele vom 29. September 2017 (Geldspielgesetz, BGS)[^4] und das gesamtschweizerische Geldspielkonkordat vom 20. Mai 2019 (GSK),
 
-Art. 5
-Der Reinertrag der Lotterien ist im Verhältnis der Wohnbevölkerung unter die Kantone zu verteilen;
-massgebend ist die durch die letzte eidgenössische Volkszählung ermittelte Bevölkerungszahl.
-1
+vereinbaren:
 
-Art. 6
-Für die Ausgabe- und Durchführungsbewilligung im Sinne von Art. 2 lit. a, die Überwachung der
-Durchführung, des Losverkaufes, der Ziehung und die Prüfung der Abrechnung sowie für die Durchführungsbewilligungen im Sinne von Art. 2 lit. b wird vom Ausgabekanton eine Gebühr in der Höhe
-von 1% der Plansumme erhoben, die im gleichen Verhältnis wie der Reinertrag unter die Kantone ver teilt wird.
-1
+###### Art. 1 Leistungsauftrag Swisslos
 
-1)
+<sup>1</sup> Die dieser Vereinbarung beitretenden Kantone (nachfolgend als «Vereinbarungskantone» bezeichnet) betreiben die Genossenschaft «Swisslos Interkantonale Landeslotterie» (nachfolgend als „Swisslos“ bezeichnet).
 
-Dieser hier erstmals publizierten Vereinbarung sind folgende Kantone beigetreten: Aargau, Appenzell A.-Rh., Appenzell I.-Rh., Baselland, Ba sel-Stadt (RRB vom 12. 6. 1937), Glarus, Graubünden, Luzern, Nidwalden, Obwalden, St. Gallen, Schaffhausen, Schwyz, Solothurn, Tessin,
-Thurgau, Uri, Zug und Zürich (Stand vom Juni 1977).
+<sup>2</sup> Swisslos veranstaltet Geldspiele im Auftrag der Vereinbarungskantone, nach Massgabe des BGS, des gesamtschweizerischen Geldspielkonkordats sowie der vorliegenden Vereinbarung.
 
-1
+<sup>3</sup> In Anwendung von Art. 23 Abs. 2 BGS wird Swisslos als einzige Veranstalterin von Lotterie- und Sportwetten-Grossspielen auf dem Gebiet der Vereinbarungskantone bezeichnet.
 
-Interkantonale Lotterievereinbarung
+###### Art. 2 Ablieferung und Verwendung der Reingewinne
 
-561.110
+<sup>1</sup> Die Reingewinne der Swisslos fallen vollumfänglich den Vereinbarungskantonen zu. Sie unterstützen damit gemeinnützige Zwecke, namentlich in den Bereichen Kultur, Soziales und Sport (Art. 125 Abs. 1 BGS).
 
-Für die Beiziehung von Urkundspersonen und Polizei zur Ziehung hat das Lotterieunternehmen
-selbst aufzukommen; dafür erhobene Gebühren fallen dem Gemeinwesen (Kanton oder Gemeinde) zu,
-welches das betreffende Personal stellt.
-2
+<sup>2</sup> Die Vereinbarungskantone verwenden einen Teil der Reingewinne zur Förderung des nationalen Sports. Der Betrag wird nach dem Verfahren gemäss Art. 34 GSK durch die FDKG festgelegt und jährlich in die Stiftung Sportförderung Schweiz (Art. 32 ff. GSK) eingelegt.
 
-Art. 7
-Die Kantone verpflichten sich, ihren Anteil am Reinertrag der Lotterien ausschliesslich gemeinnützigen und wohltätigen Zwecken im Sinne von Art. 3 des Bundesgesetzes zuzuwenden; die Verwendung
-für sportliche Zwecke gilt als gemeinnützig. Mittel aus der Pferdewette dürfen nur für sportliche
-Zwecke verwendet werden.
-2
-Der Entscheid darüber, welchem Zweck der Anteil des Kantons zugewendet werden soll, steht der
-zuständigen Behörde des betreffenden Kantons zu. Der Anteil darf aber auf keinen Fall zur Erfüllung
-öffentlich-rechtlicher Verpflichtungen verwendet werden.
-1
+<sup>3</sup> Die nach Zuweisung des Reingewinnanteils nach Abs. 2 verbleibenden Reingewinne sind den Vereinbarungskantonen jährlich nach folgendem Verteilschlüssel abzuliefern:
 
-Art. 8
-Diese Vereinbarung bezieht sich nur auf Grosslotterien, d. h. auf Lotterieveranstaltungen mit einer
-Plansumme von mehr als einem Franken pro Kopf der Bevölkerung des Ausgabekantons.
-2
-Die Kantone sind befugt, für nicht unter die Grosslotterien fallende Lotterieveranstaltungen Bewilligungen zur Ausgabe und Durchführung im Sinne von Art. 5–13 des Bundesgesetzes zu erteilen, je doch mit der Einschränkung, dass
-a)
-die Durchführung dieser Lotterien auf den Ausgabekanton beschränkt ist;
-b) dafür nur in Tageszeitungen, nicht dagegen in Zeitschriften und illustrierten Zeitungen allgemein schweizerischen Charakters Propaganda gemacht werden darf, und
-c)
-die von einem Kanton im Laufe eines Jahres ausgegebenen Kleinlotterien Fr. 1.– pro Kopf
-der Bevölkerung nicht übersteigen dürfen.
-1
+- a) Reingewinn aus Losen: Jedem Kanton ein Fixum von CHF 70'000.-, der Rest nach Bevölkerungszahlen. Massgebend ist die gemäss der letzten Volkszählung ermittelte Bevölkerungszahl.
+- b) Reingewinn aus übrigen Spielen: 50% nach Bevölkerung, 50% nach Spieleinsätzen. Massgebend ist die gemäss der letzten Volkszählung ermittelte Bevölkerungszahl.
 
-Art. 9
-Für Lotterieveranstaltungen der welschen Schweiz kann die Propaganda in französisch oder italie nisch redigierten, im Gebiet eines Vertragskantons verlegten oder gedruckten Zeitschriften gestattet
-werden.
-2
-Veranstaltungen, die über die Aufnahmefähigkeit des Gebietes hinausgehen, für welches der Losvertrieb bewilligt wurde, sind jedoch von der Bewilligung auszuschliessen.
-1
+<sup>4</sup> Der Anteil am Reingewinn einer Spielkategorie steht einem Vereinbarungskanton nur dann zu, wenn die entsprechende Spielkategorie in seinem Gebiet nicht verboten ist im Sinne von Art. 28 BGS.
 
-Art. 10
-Die Kantone behalten sich vor, in einzelnen Fällen zugunsten von Unternehmungen von gesamtschweizerischer Bedeutung von den Grundsätzen dieser Vereinbarung abzuweichen. Es ist dazu
-die Zustimmung von mindestens drei Vierteln aller beteiligten Kantone erforderlich, die zugleich auch
-drei Viertel der Bevölkerung der angeschlossenen Kantone umfassen.
-2
-Die Interkantonale Landes-Lotterie ist berechtigt, aus nicht eingelösten Treffern einen Fonds bis zu
-Fr. 100'000.– zu äufnen. Dieser Fonds ist für die Unterstützung gemeinnütziger Aktionen interkanto nalen Charakters zu verwenden.
-3
-Für Lotterien, die vor dem Inkrafttreten dieser Vereinbarung bewilligt worden sind, können unter Bedingungen, die von der Konferenz der Gründerkantone festgesetzt werden, Bewilligungen zur Publikation in Zeitungen und Zeitschriften des Verbandsgebietes erteilt werden.
-1
+###### Art. 3 Vertretung der Vereinbarungskantone in der Genossenschaft
 
-Art. 11
-Diese Vereinbarung tritt in Kraft, wenn von den acht Kantonen, die bei den Vorverhandlungen vertreten waren, mindestens vier, darunter die Kantone Aargau, Basel-Stadt und Zürich, sie unterzeichnet
-haben.
-2
-Nach erfolgter Unterzeichnung sind alle andern Kantone zum Beitritt einzuladen.
-1
+<sup>1</sup> Die Vereinbarungskantone entsenden je ein Regierungsmitglied in die Generalversammlung der Swisslos.
 
-2
+###### Art. 4 Gemeinsame Bestimmungen für Kleinlotterien
 
-Interkantonale Lotterievereinbarung
+<sup>1</sup> Die Gesamtsumme (Kontingent) der von einem Vereinbarungskanton in einem Kalenderjahr bewilligten Kleinlotterien im Sinne des Art. 34 BGS darf höchstens Fr. 2.50 pro Kopf seiner Wohnbevölkerung betragen. Eine Mindestsumme von CHF 100'000.- steht jedem Kanton unabhängig seiner Bevölkerungszahl zur Verfügung.
 
-561.110
+<sup>2</sup> Die Übertragung ungenutzter Kontingentsteile von einem auf das nächste Kalenderjahr ist nicht zulässig.
 
-Art. 12
-Jeder Kanton kann unter Einhaltung einer Kündigungsfrist von drei Monaten jeweilen auf den Zie hungstag einer ausgegebenen Lotterie von der Vereinbarung zurücktreten.
-1
+<sup>3</sup> Die Übertragung ungenutzter Kontingentsteile von einem Vereinbarungskanton an einen anderen Vereinbarungskanton ist zulässig.
 
-3
+###### Art. 5 Bekanntmachung der Gemeinnützigkeit
+
+<sup>1</sup> Die Vereinbarungskantone verpflichten sich, die Herkunft der Mittel bei deren Vergabe zu kommunizieren und den Benefiziaren aufzuerlegen, die erhaltene Unterstützung mindestens unter Verwendung des Logos von Swisslos bekannt zu machen.
+
+###### Art. 6 Änderung der Vereinbarung
+
+<sup>1</sup> Änderungsanträge sind bei der Generalversammlung der Swisslos einzureichen. Sie leitet das Verfahren ein, wenn die Vertretungen von drei Vierteln aller Vereinbarungskantone der Verfahrenseinleitung zustimmen.
+
+<sup>2</sup> Die Änderung tritt in Kraft, sobald ihr alle Vereinbarungskantone zugestimmt haben.
+
+<sup>3</sup> Anpassungen von untergeordneter Bedeutung können in einem vereinfachten Verfahren, durch einstimmigen Beschluss der Generalversammlung der Swisslos, vorgenommen werden. Die Generalversammlung bringt den Wortlaut des beabsichtigten Beschlusses vorgängig den Kantonen zur Kenntnis.
+
+###### Art. 7 Kündigung der Vereinbarung
+
+<sup>1</sup> Die vorliegende Vereinbarung kann mit einer Frist von zwei Jahren jeweils auf Ende eines Kalenderjahres durch Mitteilung an die Generalversammlung der Swisslos gekündigt werden, frühestens auf das Ende des 10. Jahres seit Inkrafttreten.
+
+<sup>2</sup> Die Kündigung eines Kantons beendet die Gültigkeit der Vereinbarung auf seinem Kantonsgebiet.
+
+###### Art. 8 Verhältnis zum Gesamtschweizerischen Geldspielkonkordat
+
+<sup>1</sup> Im Falle eines Widerspruchs gehen die Bestimmungen des GSK den Bestimmungen der vorliegenden Vereinbarung vor.
+
+###### Art. 9 Inkrafttreten der Vereinbarung
+
+<sup>1</sup> Diese Vereinbarung tritt in Kraft, sobald ihr alle Vereinbarungskantone der IKV 1937 beigetreten sind.
+
+<sup>2</sup> Die Zustimmung ist gegenüber der Generalversammlung der Swisslos zu erklären. Sie teilt das Inkrafttreten den Kantonen sowie dem Bund mit.
+
+###### Art. 10 Aufhebung der IKV 1937
+
+<sup>1</sup> Mit dem Inkrafttreten dieser Vereinbarung werden sämtliche Bestimmungen der IKV 1937 aufgehoben.
+
+###### Art. 11 Schlussbestimmung
+
+<sup>1</sup> Swisslos passt die Statuten innert einer Frist von 6 Monaten ab Inkrafttreten dieser Vereinbarung an.
+
+KB 27.06.2020
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.06.2020 | 01.01.2021 | Erlass | Erstfassung | KB 27.06.2020 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.06.2020 | 01.01.2021 | Erstfassung | KB 27.06.2020 |
+
+[^1]: Vom Grossen Rat des Kantons Basel-Stadt genehmigt am 24. 6. 2020 (publiziert am 27. 6. 2020).
+[^2]: Interkantonale Vereinbarung über die gemeinsame Durchführung von Lotterien vom 26. Mai 1937
+[^3]: SR 101
+[^4]: SR 935.51
