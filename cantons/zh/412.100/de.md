@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/131082/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193133/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Grundlage zu lebenslangem Lernen.
 die öffentliche Volksschule zu besuchen.
 Schulpflicht
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 1
 
@@ -138,7 +138,7 @@ ten sich Schülerinnen und Schüler an Wochentagen gewöhnlich ausserhalb ihres 
 § 11. 1 Der Unterricht ist am Schulort unentgeltlich. Wird der UnentgeltlichUnterricht ausserhalb des Schulortes besucht, kann von den Eltern keit und Elternbeiträge
 oder der abgebenden Gemeinde ein Schulgeld erhoben werden.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 3
 
@@ -222,7 +222,7 @@ genden Aufgaben.
 2 Die Verordnung regelt Art und Umfang der durchzuführenden
 Untersuchungen und Massnahmen. Die freie Arztwahl ist gewährleistet.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 5
 
@@ -315,7 +315,7 @@ können auch an Samstagen stattfinden.
 höchstens 13 Wochen jährlich. Die Verordnung regelt die Berechnung
 der Ferien.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 7
 
@@ -400,7 +400,7 @@ Eltern gemeinsam. Kann keine Einigung erzielt werden, entscheidet
 die Schulpflege, bei Übertritten in die Sekundarstufe die für die Oberstufe zuständige Schulpflege.
 2 Ist es aufgrund von Leistung und Entwicklungsstand angezeigt,
 können Schülerinnen und Schüler Klassen wiederholen oder überspringen.
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 9
 
@@ -488,7 +488,7 @@ auf den Schulbetrieb.
 § 40.21 1 Die Gemeinden sorgen für die Überprüfung der ange- Überprüfung
 ordneten Massnahmen auf ihre Notwendigkeit und Wirksamkeit.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 11
 
@@ -505,37 +505,41 @@ die Überprüfung vornehmen, soweit dadurch die Erfüllung seiner Aufgaben gemä
 
 Schulträger
 
+Angebote und
+Organisationsstatut
+
+§ 41 a.58 1 Die Schulpflege legt die Angebote und die Organisation der Schulen fest.
+2 Sie erlässt ein Organisationsstatut. Dieses regelt im Rahmen der
+Gesetzgebung und der Gemeindeordnung die Zuständigkeiten und Entscheidbefugnisse innerhalb der Gemeinde.
+3 Jede Schule organisiert sich im Rahmen des Organisationsstatuts
+selbst.
+
+Schulprogramm
+
+§ 41 b.58 1 Jede Schule erstellt ein Schulprogramm. Dieses legt die
+Ziele der Schule für die nächsten Jahre und die zur Umsetzung der
+Ziele vorgesehenen Massnahmen fest.
+2 Die Schule sorgt für die Veröffentlichung ihres Schulprogramms
+und legt Rechenschaft über die Zielerreichung ab.
+
 Schulpflege
 
-§ 42. 1 Die Schulpflege leitet und beaufsichtigt die Schulen. Sie
+§ 42.59 1 Die Schulpflege leitet und beaufsichtigt die Schulen. Sie
 vollzieht die kantonalen Erlasse und Beschlüsse, soweit aufgrund der
-Gesetzgebung oder des Organisationsstatutes nicht ein anderes Organ
-dafür zuständig ist. Sie vertritt die Schulen gegen aussen.
+Gesetzgebung oder des Organisationsstatuts nicht ein anderes Organ
+dafür zuständig ist.
 2 Die Schulpflege führt regelmässig Schulbesuche durch.
 3 Die Schulpflege hat insbesondere folgende Aufgaben:
-1. Festlegung der Organisation und der Angebote der Schulen,
-2. Beschlussfassung über das Organisationsstatut,
-3. Genehmigung des Schulprogramms,
-4. Anstellung und Entlassung der Schulleitung, der Lehrpersonen und
+a. Genehmigung des Schulprogramms,
+b. Anstellung und Entlassung der Schulleitung, der Lehrpersonen und
 der übrigen Mitarbeitenden sowie deren Zuteilung an die Schulen,
-5. Aufsicht über die Schulleitung und die Lehrpersonen sowie deren
-Beurteilung,
-6. Zuteilung der Schülerinnen und Schüler an die Schulen,
-7. Zuteilung der finanziellen Mittel an die Schulen und Kontrolle über
+c. Aufsicht über die Schulleitung, die Lehrpersonen und die übrigen
+Mitarbeitenden,
+d. Beurteilung der Schulleitung,
+e. Zuteilung der Schülerinnen und Schüler an die Schulen,
+f. Zuteilung der finanziellen Mittel an die Schulen und Kontrolle über
 deren Verwendung,
-8. Information der Öffentlichkeit.
-4 Die Schulpflege kann für besondere Aufgaben beratende Kommissionen einsetzen, Fachleute beiziehen und Aufgaben an unterstellte
-Kommissionen delegieren.52
-5 Die Gemeindeordnung regelt die Teilnahme je einer Vertretung
-der Lehrpersonen und der Schulleitungen mit beratender Stimme an
-den Sitzungen der Schulpflege. Das Teilnahmerecht kann für einzelne
-Beratungsgegenstände ausgeschlossen werden.51
-
-Schulen
-
-§ 43. 1 Das Organisationsstatut regelt im Rahmen der kantonalen
-Gesetzgebung und der Gemeindeordnung die Kompetenzzuweisung
-und die Organisation der Schule innerhalb der Gemeinde.
+g. Vertretung der Schulen nach aussen und Information der Öffentlichkeit.
 
 12
 
@@ -543,43 +547,42 @@ Volksschulgesetz (VSG)
 
 412.100
 
-2 Jede Schule organisiert sich im Rahmen des Organisationsstatuts
-selbst.
-3 Sie ist verantwortlich für die Planung und Durchführung des
-Unterrichts. Für die Erreichung der Lernziele gemäss Lehrplan sind
-die Schule und insbesondere die Lehrpersonen verantwortlich.
-4 Sie erlässt ein Schulprogramm, das ihre Ziele für die nächsten Jahre
-und die zur Umsetzung vorgesehenen Massnahmen enthält.
-5 Sie sorgt für die Veröffentlichung des Schulprogramms und legt
-Rechenschaft über die Zielerreichung ab.
+4 Die Schulpflege kann Aufgaben zur selbstständigen Erledigung
+übertragen an:
+a. unterstellte Kommissionen unter Vorbehalt oder in sinngemässer
+Anwendung von § 50 des Gemeindegesetzes vom 20. April 20153,
+b. Gemeindeangestellte, sofern eine Grundlage in der Gemeindeordnung besteht und die Aufgaben und Entscheidungsbefugnisse im
+Organisationsstatut festgelegt werden.
+5 Folgende Aufgaben sind nicht übertragbar:
+a. Aufgaben gemäss §§ 41 Abs. 2, 41 a Abs. 1 und 2 sowie 42 Abs. 2
+und 3 lit. a, d und f,
+b. Anstellung und Entlassung der Schulleitungen,
+c. Entlassung der Lehrpersonen.
+6 Die Gemeindeordnung regelt die Teilnahme je einer Vertretung
+der Lehrpersonen und der Schulleitungen mit beratender Stimme an
+den Sitzungen der Schulpflege. Das Teilnahmerecht kann für einzelne
+Beratungsgegenstände ausgeschlossen werden.51
 
+§ 43.59 1 Die Gemeindeordnung kann für Gemeinden mit mindes- Leitung Bildung
+tens drei Schulen eine Leitung Bildung vorsehen. Diese ist nach kommunalem Recht angestellt. Sie steht den Schulleitungen und der Schulverwaltung oder nur den Schulleitungen vor.
+2 Der Leitung Bildung können Aufgaben der Schulpflege oder der
+Schulverwaltung übertragen werden. Die zugewiesenen Aufgaben und
+Kompetenzen werden im Organisationsstatut festgelegt.
 § 44. 1 Die Schulleitung ist für die administrative, personelle und Schulleitung
 finanzielle Führung und zusammen mit der Schulkonferenz für die
 pädagogische Führung und Entwicklung der Schule verantwortlich.
 Die Schulleitung orientiert sich am Schulprogramm. Sie führt Besuche
 in den Klassen durch.
-2 Die Schulleitung hat insbesondere folgende Aufgaben:
+2 Die Schulleitung hat insbesondere folgende Aufgaben:59
 a. in eigener Kompetenz:
-1. Administrative und personelle Führung der Schule,
+1. administrative Führung der Schule,
 2. Mitwirkung bei Personalgeschäften der Schulpflege,
-3. Durchführung von Mitarbeitergesprächen und Mitwirkung bei
-der Mitarbeiterbeurteilung,
-4. Zuteilung der Schülerinnen und Schüler zu den Klassen,
-5. Förderung und Koordination der Weiterbildung der Lehrpersonen,
-6. Verwaltung der an die Schule zugeteilten Mittel,
-7. Leitung der Schulkonferenz.
-b. unter Mitwirkung der Schulkonferenz:
-1. Qualitätsentwicklung und -sicherung in der Schule,
-2. Festlegen von besonderen Unterrichts- und Organisationsformen
-wie Projektwochen, Klassenlager, Exkursionen,
-3. Festlegen der Stundenpläne.
-3 Die Verordnung kann für kleine Gemeinden Ausnahmen vorsehen.
-§ 45. 1 Die an einer Schule unterrichtenden Lehrpersonen bilden Schulkonferenz
-die Schulkonferenz. Die Verordnung bestimmt für teilzeitarbeitende
-Lehrpersonen ein Mindestpensum als Voraussetzung für die Zugehörigkeit zur Schulkonferenz. Die Schulpflege regelt die Mitwirkung der
-übrigen Mitarbeitenden.
+3. Zuteilung der Schülerinnen und Schüler zu den Klassen,
+4. Festlegen der Stundenpläne,
+5. Verwaltung der an die Schule zugeteilten Mittel,
+6. Leitung der Schulkonferenz.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 13
 
@@ -587,6 +590,16 @@ Lehrpersonen ein Mindestpensum als Voraussetzung für die Zugehörigkeit zur Sch
 
 Volksschulgesetz (VSG)
 
+b. unter Mitwirkung der Schulkonferenz:
+1. Qualitätsentwicklung und -sicherung in der Schule,
+2. Festlegen von besonderen Unterrichts- und Organisationsformen
+wie Projektwochen, Klassenlager, Exkursionen.
+Schulkonferenz
+
+§ 45. 1 Die an einer Schule unterrichtenden Lehrpersonen bilden
+die Schulkonferenz. Die Verordnung bestimmt für teilzeitarbeitende
+Lehrpersonen ein Mindestpensum als Voraussetzung für die Zugehörigkeit zur Schulkonferenz. Die Schulpflege regelt die Mitwirkung der
+übrigen Mitarbeitenden.
 2 Die Schulkonferenz legt das Schulprogramm fest und beschliesst
 über Massnahmen zu dessen Umsetzung.
 3 Sie setzt sich mit der gemeinsamen pädagogischen Ausrichtung
@@ -594,10 +607,10 @@ der Schule und den Problemen des Schulalltags auseinander. Sie kann
 der Schulpflege Antrag stellen, insbesondere für die Besetzung der
 Schulleitung.
 
-Schulsekretariat
+Schulverwaltung
 
-§ 46. 1 Die Gemeinden können organisatorische und administrative Aufgaben von Schulpflege und Schulleitung einem Schulsekretariat übertragen.
-2 Die Schulpflege regelt die Einzelheiten in einem Behördenerlass.52
+§ 46.59 1 Die Gemeinden können organisatorische und administrative Aufgaben der Schulverwaltung übertragen.
+2 Die Schulpflege regelt die Einzelheiten im Organisationsstatut.
 
 5. Abschnitt: Qualitätssicherung18
 Verantwortung
@@ -620,16 +633,14 @@ alle fünf Jahre die Qualität der Schulen in pädagogischer und organisatorisch
 Vorschläge machen. Die Schulpflege informiert die Fachstelle über die
 getroffenen Massnahmen.
 
-Gesamtbericht
-
-§ 49.18 Die Fachstelle erstattet dem Regierungsrat jährlich einen
-Gesamtbericht über den Stand der Schulen.
-
 14
 
 Volksschulgesetz (VSG)
 
 412.100
+
+§ 49.18 Die Fachstelle erstattet dem Regierungsrat jährlich einen Gesamtbericht
+Gesamtbericht über den Stand der Schulen.
 
 6. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 A. Schülerinnen und Schüler
@@ -660,8 +671,7 @@ bis längstens vier Wochen,
 die Eltern frühzeitig informiert. Wird eine Schülerin oder ein Schüler
 aus der Schulpflicht entlassen, leitet die Schulpflege die notwendigen
 Begleitmassnahmen ein.
-
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 15
 
@@ -747,7 +757,7 @@ b. zu neuen Schulkonzepten,
 c. zur Änderung des Lehrplans,
 d. zur Einführung und Änderung von obligatorischen Lehrmitteln.
 2 Sie nominiert die Vertretung der Volksschule im Bildungsrat.
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 17
 
@@ -789,8 +799,7 @@ des Kantons
 dem Lehrpersonalgesetz8 unterstehenden Lehrpersonen, Schulleiterinnen und Schulleiter, die im Rahmen der zugewiesenen oder gewährten
 Vollzeiteinheiten angestellt sind. Er übernimmt den gleichen Anteil an
 den Aufwendungen für berufliche Vorsorge, Versicherungen, Abfindungen, Kosten für Fallbegleitung und Entschädigungen.
-2 Der Regierungsrat kann Grundsätze über die Rechnungslegung
-erlassen.
+2 . . .60
 
 Weitere
 Beiträge an die
@@ -846,7 +855,7 @@ der beitragsberechtigten Kosten.
 b.30 an die Gemeinden: 50% der beitragsberechtigten Personalkosten
 für Lehr- und Fachkräfte.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 19
 
@@ -939,7 +948,7 @@ Direktion die Umstände des Privatunterrichts, insbesondere die unterrichtende P
 3 Dauert der Privatunterricht länger als ein Jahr, muss er von einer
 Person mit abgeschlossener Lehrerausbildung erteilt werden.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 21
 
@@ -986,14 +995,15 @@ geregelten Sachbereichen obliegt der Direktion, soweit nicht ein anderes Organ z
 Schulpflege und der Schulleitung zu handeln, wenn diese ihre Pflichten
 beim Vollzug dieses Gesetzes nicht erfüllen.
 
+Begründung
+und Neubeurteilung von
 Anordnungen
-der Schulleitung
 
-§ 74. 1 Anordnungen der Schulleitung müssen nicht schriftlich
-begründet werden. Sie erwachsen in Rechtskraft, wenn nicht innert
-zehn Tagen ein Entscheid der Schulpflege verlangt wird.
-2 Die Schulpflege entscheidet in der Regel innerhalb von 30 Tagen
-nach Eingang des Begehrens.
+§ 74. 1 Anordnungen der Schulleitung, der Leitung Bildung, von
+unterstellten Kommissionen oder Gemeindeangestellten müssen nicht
+schriftlich begründet werden. Sie erwachsen in Rechtskraft, wenn nicht
+innert zehn Tagen eine Neubeurteilung durch die Schulpflege verlangt
+wird.59
 
 22
 
@@ -1001,8 +1011,12 @@ Volksschulgesetz (VSG)
 
 412.100
 
-§ 75.18 1 Anordnungen der Schulpflege können mit Rekurs beim RekursBezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrer- instanzen
-personalgesetzes8.
+2 Die Schulpflege entscheidet in der Regel innerhalb von 30 Tagen
+nach Eingang des Begehrens.
+
+§ 75. 1 Anordnungen der Schulpflege können mit Rekurs beim RekursBezirksrat angefochten werden. Hat die Schulpflege einzelnen Mitglie- instanzen
+dern oder Ausschüssen aus ihrer Mitte in einem Behördenerlass Aufgaben zur selbstständigen und abschliessenden Erledigung übertragen,
+können deren Anordnungen ebenfalls mit Rekurs beim Bezirksrat angefochten werden. Vorbehalten bleibt § 10 des Lehrpersonalgesetzes8.59
 2 Rekursentscheide des Bezirksrates unterliegen nach Massgabe
 des Verwaltungsrechtspflegegesetzes4 der Beschwerde an das Verwaltungsgericht.
 § 76. 1 Wer vorsätzlich gegen die §§ 54, 56, 57 und 57 a dieses StrafGesetzes verstösst, kann auf Antrag der Schulpflege mit Busse bis zu bestimmungen
@@ -1029,12 +1043,8 @@ folgende Bestimmungen des früheren Rechts ausbezahlt hat:
 2. § 29 der Schulleistungsverordnung11,
 3. § 4 Abs. 1 des Lehrerpersonalgesetzes8,
 4. § 22 der Lehrerpersonalverordnung9.
-2 Zu diesem Zweck kann der Regierungsrat vom Prozentsatz
-gemäss § 61 um höchstens 0,75 Prozent abweichen.
-§ 79. 1 Der Regierungsrat erlässt für die Einführung des Gesetzes Übergangsordnung
-eine Übergangsordnung6.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 23
 
@@ -1042,6 +1052,13 @@ eine Übergangsordnung6.
 
 Volksschulgesetz (VSG)
 
+2 Zu diesem Zweck kann der Regierungsrat vom Prozentsatz gemäss
+§ 61 um höchstens 0,75 Prozent abweichen.
+
+Übergangsordnung
+
+§ 79. 1 Der Regierungsrat erlässt für die Einführung des Gesetzes
+eine Übergangsordnung.
 2 Während der Einführungszeit der Neuerungen dieses Gesetzes,
 höchstens jedoch während fünf Jahren ab Inkrafttreten dieses Gesetzes,
 kann die Direktion für die Weiterbildung der Lehrpersonen und für
@@ -1081,7 +1098,6 @@ b.
 c.
 d.
 e.
-
 24
 
 Als Stichtage für die Einschulung gemäss §§ 3 und 5 gelten:
@@ -1108,7 +1124,7 @@ ABl 2004, 927.
 3 LS 131.1.
 4 LS 175.2.
 5 LS 230.
-6 LS 412.100.2.
+6 Obsolet.
 7 LS 412.11.
 8 LS 412.31. Heute: Lehrpersonalgesetz.
 9 LS 412.311. Heute: Lehrpersonalverordnung.
@@ -1131,7 +1147,7 @@ ABl 2004, 927.
 835). In Kraft seit 1. Januar 2008.
 2
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 25
 
@@ -1218,7 +1234,13 @@ Kraft seit 1. August 2018.
 1. August 2019.
 57 Eingefügt durch Kinder- und Jugendheimgesetz vom 27. November 2017 (OS 74,
 322; ABl 2015-08-28). In Kraft seit 1. August 2019.
+58 Eingefügt durch G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft
+seit 1. Januar 2021.
+59 Fassung gemäss G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In Kraft
+seit 1. Januar 2021.
+60 Aufgehoben durch G vom 20. April 2020 (OS 75, 563; ABl 2018-12-14). In
+Kraft seit 1. Januar 2021.
 
-1. 10. 19 - 106
+1. 1. 21 - 111
 
 27
