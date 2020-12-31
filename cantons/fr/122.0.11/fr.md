@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/6053/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/6704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté attribuant les Directions administratives du Conseil d'Etat et formant ses délégations
 
-du 23.05.2018 (version entrée en vigueur le 01.07.2019)
+du 23.05.2018 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,13 +41,14 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Cinq délégations permanentes sont formées, dont la liste et la composition sont les suivantes:
+<sup>1</sup> Six délégations permanentes sont formées, dont la liste et la composition sont les suivantes:
 
 - a) Délégation des affaires économiques et financières: Olivier Curty (DEE), Georges Godel (DFIN), Jean-François Steiert (DAEC).
 - b) Délégation des travaux publics et de l'environnement: Jean-François Steiert (DAEC), Olivier Curty (DEE), Didier Castella (DIAF).
 - c) Délégation des affaires du personnel: Georges Godel (DFIN), Anne-Claude Demierre (DSAS), Jean-Pierre Siggen (DICS).
 - d) Délégation de la santé et des affaires sociales: Anne-Claude Demierre (DSAS), Didier Castella (DIAF), Georges Godel (DFIN).
 - e) Délégation pour les agglomérations et les structures territoriales: Didier Castella (DIAF), Georges Godel (DFIN), Jean-François Steiert (DAEC).
+- f) Délégation en matière de digitalisation et de systèmes d'information: Georges Godel (DFIN), Jean-François Steiert (DAEC), Didier Castella (DIAF).
 
 <sup>2</sup> Deux délégations temporaires sont en outre formées, dont la composition est la suivante:
 
@@ -77,11 +78,15 @@ Arrête:
 | 23.05.2018 | Acte | acte de base | 23.05.2018 | 2018_030 |
 | 12.02.2019 | Art. 2 al. 1, e) | modifié | 12.02.2019 | 2019_010 |
 | 28.05.2019 | Art. 2 al. 1, d) | modifié | 01.07.2019 | 2019_040 |
+| 14.12.2020 | Art. 2 al. 1 | modifié | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 2 al. 1, f) | introduit | 01.01.2021 | 2020_185 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 23.05.2018 | 23.05.2018 | 2018_030 |
+| Art. 2 al. 1 | modifié | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 2 al. 1, d) | modifié | 28.05.2019 | 01.07.2019 | 2019_040 |
 | Art. 2 al. 1, e) | modifié | 12.02.2019 | 12.02.2019 | 2019_010 |
+| Art. 2 al. 1, f) | introduit | 14.12.2020 | 01.01.2021 | 2020_185 |

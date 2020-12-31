@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "de"
-version: "2019-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/6053/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/6704/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen
 
-vom 23.05.2018 (Fassung in Kraft getreten am 01.07.2019)
+vom 23.05.2018 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -41,13 +41,14 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Es werden fünf ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
+<sup>1</sup> Es werden sechs ständige Delegationen gebildet, die sich wie folgt zusammensetzen:
 
 - a) Delegation für das Wirtschafts- und Finanzwesen: Olivier Curty (VWD), Georges Godel (FIND), Jean-François Steiert (RUBD).
 - b) Delegation für öffentliche Bauten und Umweltschutz: Jean-François Steiert (RUBD), Olivier Curty (VWD), Didier Castella (ILFD).
 - c) Delegation für das Personalwesen: Georges Godel (FIND), Anne-Claude Demierre (GSD), Jean-Pierre Siggen (EKSD).
 - d) Delegation für das Gesundheits- und Sozialwesen: Anne-Claude Demierre (GSD), Didier Castella (ILFD), Georges Godel (FIND).
 - e) Delegation für die Agglomerationen und die territorialen Strukturen: Didier Castella (ILFD), Georges Godel (FIND), Jean-François Steiert (RUBD).
+- f) Delegation für die Digitalisierung und die Informationssysteme: Georges Godel (FIND), Jean-François Steiert (RUBD), Didier Castella (ILFD).
 
 <sup>2</sup> Ausserdem werden zwei befristete Delegationen gebildet, die sich wie folgt zusammensetzen:
 
@@ -77,11 +78,15 @@ beschliesst:
 | 23.05.2018 | Erlass | Grunderlass | 23.05.2018 | 2018_030 |
 | 12.02.2019 | Art. 2 Abs. 1, e) | geändert | 12.02.2019 | 2019_010 |
 | 28.05.2019 | Art. 2 Abs. 1, d) | geändert | 01.07.2019 | 2019_040 |
+| 14.12.2020 | Art. 2 Abs. 1 | geändert | 01.01.2021 | 2020_185 |
+| 14.12.2020 | Art. 2 Abs. 1, f) | eingefügt | 01.01.2021 | 2020_185 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 23.05.2018 | 23.05.2018 | 2018_030 |
+| Art. 2 Abs. 1 | geändert | 14.12.2020 | 01.01.2021 | 2020_185 |
 | Art. 2 Abs. 1, d) | geändert | 28.05.2019 | 01.07.2019 | 2019_040 |
 | Art. 2 Abs. 1, e) | geändert | 12.02.2019 | 12.02.2019 | 2019_010 |
+| Art. 2 Abs. 1, f) | eingefügt | 14.12.2020 | 01.01.2021 | 2020_185 |
