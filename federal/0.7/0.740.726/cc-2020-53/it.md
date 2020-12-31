@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Decisione n. 2/2019 del Comitato dei trasporti terrestri Comunità/Svizzera del 13 dicembre 2019 relativa alle misure transitorie per la salvaguardia della fluidità del traffico ferroviario tra la Svizzera e l'Unione europea"
 lang: "it"
-version: "2020-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20201211/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20201211-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
