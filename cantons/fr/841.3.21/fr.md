@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "fr"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190969/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance relative au remboursement des frais de maladie
 et d'invalidité en matière de prestations complémentaires
 (OMPCF)
-du 06.09.2010 (version entrée en vigueur le 01.09.2020)
+du 06.09.2010 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à
@@ -327,7 +327,7 @@ Remboursement extraordinaire
 Art. 20a Masques de protection
 1
 Sur demande, les bénéficiaires de prestations complémentaires peuvent obtenir un montant de 30 francs à titre de participation aux coûts des masques
-de protection contre le coronavirus pour l'année 2020.
+de protection contre le coronavirus pour l'année 2021.
 2
 La demande doit être faite par écrit auprès de la Caisse cantonale de compensation.
 7
@@ -368,12 +368,14 @@ Elément touché
 02.07.2012
 01.09.2020
 01.09.2020
+19.01.2021
 
 Acte
 Art. 5
 Art. 13
 Section 3a
 Art. 20a
+Art. 20a al. 1
 
 Type de
 modification
@@ -382,6 +384,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 Entrée en
 vigueur
@@ -390,6 +393,7 @@ vigueur
 01.07.2012
 01.09.2020
 01.09.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -400,6 +404,7 @@ vigueur
 01.07.2012
 01.09.2020
 01.09.2020
+01.01.2021
 
 Source (ROF depuis 2002)
 
@@ -408,6 +413,7 @@ Source (ROF depuis 2002)
 2012_059
 2020_104
 2020_104
+2021_007
 
 Tableau des modifications – Par article
 Elément touché
@@ -416,6 +422,7 @@ Art. 5
 Art. 13
 Section 3a
 Art. 20a
+Art. 20a al. 1
 
 Type de
 modification
@@ -424,6 +431,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 Adoption
 06.09.2010
@@ -431,6 +439,7 @@ Adoption
 02.07.2012
 01.09.2020
 01.09.2020
+19.01.2021
 
 9
 
@@ -439,3 +448,4 @@ Adoption
 2012_059
 2020_104
 2020_104
+2021_007

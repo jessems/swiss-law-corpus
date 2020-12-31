@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.21"
 title: "Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen"
 lang: "de"
-version: "2020-09-01"
-source: "https://www.lexfind.ch/tolv/190969/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194445/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6421"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die Vergütung von Krankheits- und
 Behinderungskosten bei den Ergänzungsleistungen
 (ELKVF)
-vom 06.09.2010 (Fassung in Kraft getreten am 01.09.2020)
+vom 06.09.2010 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 6. Oktober 2006 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) und die
@@ -309,7 +309,7 @@ Ausserordentliche Vergütung
 
 Art. 20a Schutzmasken
 1
-Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2020 einen Betrag von 30 Franken als Beteiligung an die
+Auf Gesuch hin können die Bezügerinnen und Bezüger von Ergänzungsleistungen für das Jahr 2021 einen Betrag von 30 Franken als Beteiligung an den
 Kosten von Schutzmasken gegen das Coronavirus erhalten.
 2
 Das Gesuch muss schriftlich bei der kantonalen Ausgleichskasse eingereicht
@@ -348,6 +348,7 @@ Beschluss
 02.07.2012
 01.09.2020
 01.09.2020
+19.01.2021
 
 Berührtes Element
 Erlass
@@ -355,6 +356,7 @@ Art. 5
 Art. 13
 Abschnitt 3a
 Art. 20a
+Art. 20a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -362,6 +364,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Inkrafttreten
 01.01.2011
@@ -369,6 +372,7 @@ Inkrafttreten
 01.07.2012
 01.09.2020
 01.09.2020
+01.01.2021
 
 Quelle (ASF seit 2002)
 2010_087
@@ -376,6 +380,7 @@ Quelle (ASF seit 2002)
 2012_059
 2020_104
 2020_104
+2021_007
 
 Inkrafttreten
 01.01.2011
@@ -383,6 +388,7 @@ Inkrafttreten
 01.07.2012
 01.09.2020
 01.09.2020
+01.01.2021
 
 Quelle (ASF seit 2002)
 2010_087
@@ -390,6 +396,7 @@ Quelle (ASF seit 2002)
 2012_059
 2020_104
 2020_104
+2021_007
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -398,6 +405,7 @@ Art. 5
 Art. 13
 Abschnitt 3a
 Art. 20a
+Art. 20a Abs. 1
 
 Änderungstyp
 Grunderlass
@@ -405,6 +413,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 Beschluss
 06.09.2010
@@ -412,5 +421,6 @@ Beschluss
 02.07.2012
 01.09.2020
 01.09.2020
+19.01.2021
 
 9
