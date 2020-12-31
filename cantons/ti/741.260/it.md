@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "741.260"
 title: "Regolamento del Fondo per le energie rinnovabili"
 lang: "it"
-version: "2019-11-22"
-source: "https://www.lexfind.ch/tolv/127333/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192954/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22741"
 format: "pdf"
 ---
@@ -109,14 +109,14 @@ i è il valore corrispondente del comune considerato;
 –
 tot è il valore cantonale totale.4
 2I dati ufficiali di riferimento sono quelli forniti dalla Sezione dello sviluppo territoriale, dall’Ufficio
-dell’energia e dall’Ufficio cantonale di statistica.
+dell’energia, dall’Ufficio cantonale di statistica e dall’Ufficio del catasto e dei riordini fondiari.5
 3La chiave di riparto di cui al cpv. 1 sarà verificata dal Consiglio di Stato periodicamente, ma almeno
 ogni 4 anni, e se necessario adeguata di conseguenza.
 Capitolo secondo
 Autorità competenti
 Incentivi cantonali
 1La competenza per la concessione della RIC-TI e dei contributi unici per la costruzione
-Art. 55
+Art. 56
 di impianti è dell’Ufficio dell’energia (UEn).
 2La competenza per la concessione dei finanziamenti per progetti di ricerca e per la consulenza in
 ambito di efficienza e risparmio energetico è:
@@ -142,7 +142,7 @@ sempre in base alla chiave di riparto.
 di consumo globale di cui all’art. 2.
 4L’anno successivo al riversamento dell’acconto dei contributi, il Dipartimento del territorio stabilisce
 gli importi dovuti sulla base dei dati aggiornati relativi al consumo globale effettivo, li notifica ai
-Comuni entro il 31 ottobre e allestisce i relativi conguagli.6
+Comuni entro il 31 ottobre e allestisce i relativi conguagli.7
 Valutazione delle richieste degli incentivi cantonali
 1La Commissione consultiva (CC-FER) valuta:
 Art. 7
@@ -150,24 +150,32 @@ a) ogni richiesta di incentivo cantonale ed emana un preavviso non vincolante al
 dell’autorità decisionale;
 b) l’attività dei Comuni in ambito energetico e preavvisa il riversamento ai Comuni in base alla
 chiave di riparto;
-c) gli studi e le ricerche.7
+
 Cpv. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
+6 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
 175.
-6 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
-7 Lett. modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+7 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
 4
 5
 
 2
 
 741.260
-2La CC-FER è un gremio composto di 10 membri, nel quale saranno rappresentati:
-
-l’UEn (un membro) e la SPAAS (un membro) con ruolo di coordinatori, l’Azienda Elettrica Ticinese
-AET (un membro), l’Associazione TicinoEnergia (un membro), l’Istituto sostenibilità applicata
-all’ambiente costruito della SUPSI (un membro), l’Associazione delle aziende elettriche della
-Svizzera italiana ESI (due membri) e i Comuni (due membri).8
+c) gli studi e le ricerche.8
+2La CC-FER è un gremio composto di 9 membri, nel quale sono rappresentati:
+–
+l’UEn (un membro) e la SPAAS (un membro), con ruolo di coordinatori;
+–
+l’Azienda Elettrica Ticinese AET (un membro);
+–
+l’Associazione TicinoEnergia (un membro);
+–
+l’Istituto sostenibilità applicata all’ambiente costruito della SUPSI (un membro);
+–
+l’Associazione delle aziende elettriche della Svizzera italiana ESI (due membri);
+–
+i Comuni (due membri).9
 3La CC-FER si riunirà regolarmente in funzione del numero di richieste da preavvisare, ma almeno
 quattro volte l’anno.
 4Per le indennità di seduta e di trasferta ai membri della CC-FER non dipendenti dello Stato fanno
@@ -183,7 +191,7 @@ che la sottopone all’attenzione della CC-FER.
 Capitolo terzo
 Incentivi cantonali
 Definizione di impianti
-Art. 99
+Art. 910
 Gli incentivi di cui ai capitoli quarto e quinto sono concessi per le seguenti tipologie di
 impianti:
 a) fotovoltaici;
@@ -192,12 +200,14 @@ c) eolici fino ad una potenza del generatore di 100 kVA;
 d) geotermici di profondità;
 e) a biomassa fino ad una potenza del generatore elettrico di 100 kVA.
 Richiesta di finanziamento
-Art. 1010 Le richieste di incentivo di cui ai capitoli quarto, quinto e sesto devono essere presentate
+Art. 1011 Le richieste di incentivo di cui ai capitoli quarto, quinto e sesto devono essere presentate
 all’UEn o alla SPAAS mediante gli appositi moduli da scaricare dal sito internet www.ti.ch/fer.
 Esame della richiesta
-Art. 1111 1Il formulario della domanda preliminare e gli allegati richiesti devono essere inoltrati in
-forma cartacea prima dell’inizio dei lavori. La priorità per la valutazione e l’evasione delle richieste
-d’incentivo cantonale è determinata dalla data di inoltro delle stesse (timbro postale).
+Art. 1112 1Il formulario della domanda preliminare e gli allegati richiesti devono essere inoltrati
+prima dell’inizio dei lavori in forma cartacea oppure elettronica. La priorità per la valutazione e
+l’evasione delle richieste d’incentivo cantonale è determinata dalla data di inoltro delle stesse: per i
+formulari cartacei fa stato il timbro postale, mentre per la procedura elettronica fa stato la data di
+invio.13
 2Per quanto riguarda la richiesta di incentivi RIC-TI e contributo unico, a parità di data d’inoltro, la
 priorità della loro valutazione verrà data agli impianti di maggior potenza.
 3Le richieste possono essere rifiutate qualora gli impianti non fossero progettati secondo le regole
@@ -207,26 +217,31 @@ risultasse inferiore ai requisiti minimi. In caso di dubbio sarà richiesta una 
 programma professionale specifico.
 5La CC-FER stabilisce i criteri di accettazione in base alle differenti tecnologie aggiornando
 regolarmente i valori in base all’evoluzione della tecnica.
-6La SPAAS, l’UEn, l’AET o la CC-FER possono in ogni tempo chiedere, direttamente all’istante
-oppure a terzi, delle informazioni supplementari.
-7La SPAAS o l’UEn possono pubblicare a scopo divulgativo i dati tecnici, l’ubicazione degli impianti
-al beneficio di un finanziamento del FER e i risultati degli studi di ricerca e dei progetti di consulenza
-finanziati.
-Capitolo quarto
-Cpv. modificato dal R 20.11.2019; in vigore dal 22.11.2019 - BU 2019, 388; precedente modifica: BU
-2017, 417.
-9 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
+Lett. modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407; precedenti modifiche: BU 2017,
+417; BU 2019, 388.
 10 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
-11 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+11 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
+12 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
 175.
+13 Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
 8
+9
 
 3
 
 741.260
+6La SPAAS, l’UEn, l’AET o la CC-FER possono in ogni tempo chiedere, direttamente all’istante
+
+oppure a terzi, delle informazioni supplementari.
+7La SPAAS o l’UEn possono pubblicare a scopo divulgativo i dati tecnici, l’ubicazione degli impianti
+
+al beneficio di un finanziamento del FER e i risultati degli studi di ricerca e dei progetti di consulenza
+finanziati.
+Capitolo quarto
 RIC-TI
-Condizioni di accettazione12
-Art. 1213 1La RIC-TI è concessa unicamente per i nuovi impianti realizzati in Ticino e allacciati alla
+Condizioni di accettazione14
+Art. 1215 1La RIC-TI è concessa unicamente per i nuovi impianti realizzati in Ticino e allacciati alla
 rete a partire dal 1° aprile 2014.
 2Possono beneficiare della RIC-TI gli impianti realizzati in Ticino di proprietà di enti di diritto pubblico
 ticinesi o di enti con sede sociale in Ticino, il cui capitale sociale sia detenuto per almeno il 50% da
@@ -258,43 +273,41 @@ massimo 3 anni, in attesa di essere ammessi alla RIC.
 12Gli incentivi possono essere concessi soltanto se gli interventi e le opere da incentivare sono
 eseguite da ditte e/o imprese con sede in Svizzera; il controllo avviene mediante autocertificazione
 da parte del richiedente ed è applicato a tutte le nuove richieste inoltrate dopo il 1° giugno 2018. In
-caso di mancata autocertificazione la promessa di remunerazione è considerata nulla.14
+caso di mancata autocertificazione la promessa di remunerazione è considerata nulla.16
 Promessa della RIC-TI
-Art. 1315 1Sulla base di un progetto di massima presentato dal promotore prima dell’inizio dei
+Art. 1317 1Sulla base di un progetto di massima presentato dal promotore prima dell’inizio dei
 lavori di costruzione dell’impianto, è rilasciata una promessa di rimunerazione della corrente al
 prezzo non vincolante vigente al momento della valutazione della richiesta.
 2La promessa di rimunerazione ha una validità di 1 anno. Situazioni particolari che necessitano di
 più tempo per la realizzazione dell’impianto di produzione di energia elettrica verranno valutati di
 caso in caso dall’autorità competente dopo una richiesta formale da parte del proprietario, da inviare
 al più tardi 1 mese prima della scadenza.
-Art. 14
 
-…16
-
-Allacciamento alla rete
-Art. 1517 1La notifica di messa in esercizio deve essere inoltrata al più tardi 3 mesi dopo l’effettivo
-allacciamento alla rete. Notifiche di messa in esercizio presentate tardivamente possono comportare
 Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedenti modifiche: BU 2014,
 401; BU 2016, 175.
-14 Cpv. introdotto dal R 8.5.2018; in vigore dal 1.6.2018 - BU 2018, 178.
-15 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
+16 Cpv. introdotto dal R 8.5.2018; in vigore dal 1.6.2018 - BU 2018, 178.
+17 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
 401.
-16 Art. abrogato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-17 Art. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175; precedente modifica: BU 2014,
-401.
-12
-13
+14
+15
 
 4
 
 741.260
+Art. 14
+
+…18
+
+Allacciamento alla rete
+Art. 1519 1La notifica di messa in esercizio deve essere inoltrata al più tardi 3 mesi dopo l’effettivo
+allacciamento alla rete. Notifiche di messa in esercizio presentate tardivamente possono comportare
 la mancata rimunerazione di un determinato periodo di produzione. Nei casi più gravi è possibile la
 revoca della promessa di rimunerazione ed il rigetto del finanziamento.
 2Alla notifica di messa in esercizio viene allegata l’autorizzazione a costruire cresciuta in giudicato.
 Sono esclusi gli impianti fotovoltaici.
 Rimunerazione
-Art. 1618 1L’importo e la durata della RIC-TI corrispondono a quelli stabiliti a livello federale. Fa
+Art. 1620 1L’importo e la durata della RIC-TI corrispondono a quelli stabiliti a livello federale. Fa
 eccezione la RIC-TI per il fotovoltaico, dove la durata è fissata in 12 anni e la tariffa può subire una
 decurtazione se per l’impianto è stato richiesto un altro incentivo ai sensi dell’art. 12 cpv. 6 del
 presente regolamento.
@@ -302,7 +315,7 @@ presente regolamento.
 dicembre dell’ultimo anno di rimunerazione.
 3La RIC-TI viene riconosciuta unicamente per l’elettricità fisicamente immessa in rete.
 Immissione in rete dell’energia elettrica
-Art. 1719 1In base ai dati registrati dalle aziende di distribuzione locale nel portale svizzero delle
+Art. 1721 1In base ai dati registrati dalle aziende di distribuzione locale nel portale svizzero delle
 garanzie di origine, AET allestisce il conteggio dei kWh immessi in rete dagli impianti al beneficio
 della RIC-TI e lo trasmette all’UEn, che procede al versamento dell’indennizzo al proprietario
 dell’impianto.
@@ -310,8 +323,8 @@ dell’impianto.
 d’origine (GO) sono acquisite dal Cantone, che le cede a titolo gratuito ad AET, affinché essa possa
 raggiungere l’obiettivo fissato nel PEC di offrire al consumatore finale in Ticino una quota parte
 minima del 90% di energia elettrica certificata di origine rinnovabile.
-Modifica degli impianti al beneficio della RIC-TI20
-Art. 1821 1Qualsiasi modifica di un impianto al beneficio della RIC-TI, compresi i trapassi di
+Modifica degli impianti al beneficio della RIC-TI22
+Art. 1823 1Qualsiasi modifica di un impianto al beneficio della RIC-TI, compresi i trapassi di
 proprietà, deve essere notificata all’UEn al più tardi due mesi prima della sua esecuzione.
 2La mancata notifica comporta la sospensione della rimunerazione a partire dall’intervenuta
 modifica, con la facoltà dell’autorità decisionale di ordinare la restituzione di contributi indebitamente
@@ -329,28 +342,28 @@ giugno, il 30 settembre e il 31 dicembre. Un nuovo accesso alla RIC-TI non è co
 3Qualora l’impianto venga smantellato automaticamente decade il diritto alla rimunerazione.
 Capitolo quinto
 Contributo unico per la costruzione di impianti
-Condizioni di accettazione22
-Art. 2023 1I contributi unici per la costruzione sono concessi ai nuovi impianti realizzati in Ticino
-ed allacciati alla rete a partire dal 1° aprile 2014.
-2Possono beneficiare del contributo unico per la costruzione gli impianti realizzati da AET da sola o
-in collaborazione con enti di diritto pubblico ticinesi.
 
-Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+Art. abrogato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+Art. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175; precedente modifica: BU 2014,
+401.
+20 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
 175.
-19 Art. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-20 Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-21 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
-175.
+21 Art. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 22 Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-23 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedenti modifiche: BU 2014,
-401; BU 2016, 175.
+23 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+175.
 18
+19
 
 5
 
 741.260
+Condizioni di accettazione24
+Art. 2025 1I contributi unici per la costruzione sono concessi ai nuovi impianti realizzati in Ticino
+ed allacciati alla rete a partire dal 1° aprile 2014.
+2Possono beneficiare del contributo unico per la costruzione gli impianti realizzati da AET da sola o
+in collaborazione con enti di diritto pubblico ticinesi.
 3Gli impianti che beneficiano della RIC federale non possono ottenere il contributo unico, né
-
 possono farvi capo rinunciando alla rimunerazione federale. Fanno eccezione gli impianti che hanno
 ottenuto la RIC-TI per un periodo ponte ai sensi dell’art. 12 cpv. 11.
 4Una lista d’attesa può essere introdotta qualora sulla base delle promesse preliminari i fondi
@@ -358,9 +371,9 @@ necessari non fossero sufficienti.
 5Gli incentivi possono essere concessi soltanto se gli interventi e le opere da incentivare sono
 eseguite da ditte e/o imprese con sede in Svizzera; il controllo avviene mediante autocertificazione
 da parte del richiedente ed è applicato a tutte le nuove richieste inoltrate dopo il 1° giugno 2018. In
-caso di mancata autocertificazione la promessa del contributo unico è considerata nulla.24
+caso di mancata autocertificazione la promessa del contributo unico è considerata nulla.26
 Condizioni particolari per impianti fotovoltaici
-Art. 2125 1Possono beneficiare del contributo unico tutti gli impianti fotovoltaici realizzati in Ticino
+Art. 2127 1Possono beneficiare del contributo unico tutti gli impianti fotovoltaici realizzati in Ticino
 fino ad una potenza di 50 kW.
 1bisPossono beneficiare del contributo unico gli impianti fotovoltaici realizzati in Ticino di proprietà
 di enti di diritto pubblico o di enti con sede sociale in Ticino, il cui capitale sociale sia detenuto per
@@ -375,13 +388,12 @@ contributo unico per una potenza equivalente a 100 kW.
 una potenza inferiore a 10 kW.
 5...
 6L’energia elettrica prodotta al netto dell’autoconsumo e i relativi certificati di origine devono essere
-venduti a prezzi di mercato all’AET, secondo le condizioni contenute nell’accordo di acquisto
-sottoscritto fra le parti.
+venduti a prezzi di mercato all’AET. Quest’ultima definisce le condizioni d’acquisto.28
 7I beneficiari del contributo unico sono liberi di gestire autonomamente l’energia elettrica prodotta
 solo alla scadenza dell’accordo di cui al cpv. 6.
 8...
 Promessa di concessione del contributo unico
-Art. 2226 1Sulla base di un progetto di massima presentato dal promotore prima dell’inizio dei
+Art. 2229 1Sulla base di un progetto di massima presentato dal promotore prima dell’inizio dei
 lavori di costruzione dell’impianto, è rilasciata una promessa di concessione del contributo unico al
 prezzo non vincolante vigente al momento della valutazione della richiesta.
 2La promessa di concessione del contributo unico ha una validità di 1 anno. Situazioni particolari
@@ -392,31 +404,33 @@ proprietario, da inviare al più tardi 1 mese prima della scadenza.
 unico è subordinata alla richiesta della rimunerazione unica federale.
 Art. 23
 
-…27
+…30
 
 Allacciamento alla rete
-Art. 2428 1La notifica di messa in esercizio deve essere inoltrata al più tardi 3 mesi dopo l’effettivo
-allacciamento alla rete. Notifiche di messa in esercizio presentate tardivamente possono comportare
-la mancata rimunerazione di un determinato periodo di produzione. Nei casi più gravi è possibile la
-revoca della promessa di rimunerazione ed il rigetto del finanziamento.
-2Alla notifica di messa in esercizio viene allegata l’autorizzazione a costruire cresciuta in giudicato.
-Sono esclusi gli impianti fotovoltaici.
 
-Cpv. introdotto dal R 8.5.2018; in vigore dal 1.6.2018 - BU 2018, 178.
-Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
-401.
-26 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
-27 Art. abrogato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-28 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedenti modifiche: BU 2014,
+Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedenti modifiche: BU 2014,
 401; BU 2016, 175.
+26 Cpv. introdotto dal R 8.5.2018; in vigore dal 1.6.2018 - BU 2018, 178.
+27 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
+401.
+28 Cpv. modificato dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
+29 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
+30 Art. abrogato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
 24
 25
 
 6
 
 741.260
+Art. 2431 1La notifica di messa in esercizio deve essere inoltrata al più tardi 3 mesi dopo l’effettivo
+allacciamento alla rete. Notifiche di messa in esercizio presentate tardivamente possono comportare
+la mancata rimunerazione di un determinato periodo di produzione. Nei casi più gravi è possibile la
+revoca della promessa di rimunerazione ed il rigetto del finanziamento.
+2Alla notifica di messa in esercizio viene allegata l’autorizzazione a costruire cresciuta in giudicato.
+Sono esclusi gli impianti fotovoltaici.
 Ammontare del contributo unico
-Art. 2529 1Per gli impianti realizzati ai sensi dell’art. 20 cpv. 2, il contributo unico ammonta:
+Art. 2532 1Per gli impianti realizzati ai sensi dell’art. 20 cpv. 2, il contributo unico ammonta:
 a) per gli impianti fotovoltaici a 2/3 dell’importo calcolato sulla base delle tariffe definite a livello
 federale fino ad un massimo di 250’000.– franchi;
 b) per gli altri impianti al 20% dei costi di investimento fino ad un massimo di 250’000.– franchi.
@@ -426,7 +440,7 @@ dell’importo calcolato sulla base delle tariffe definite a livello federale.
 4Il contributo unico è versato al richiedente se tutte le condizioni contemplate nel formulario di messa
 in esercizio sono state adempiute.
 Modifica degli impianti al beneficio
-del contributo unico30
+del contributo unico33
 1Qualsiasi modifica di un impianto che ha beneficiato del contributo unico, compresi i
 Art. 26
 trapassi di proprietà, le locazioni e qualsiasi altro genere di cessione d’uso o di dominio, deve essere
@@ -435,7 +449,7 @@ notificata all’UEn al più tardi due mesi prima della sua esecuzione.
 erogati.
 3L’ampliamento degli impianti è consentito solo per gli impianti che hanno beneficiato del contributo
 unico cantonale, e la cui potenza totale non superi il limite fissato per l’ottenimento del contributo
-unico alla costruzione ai sensi dell’articolo 21.31
+unico alla costruzione ai sensi dell’articolo 21.34
 Capitolo sesto
 Incentivi per progetti di ricerca e consulenza
 Condizioni particolari
@@ -443,10 +457,10 @@ Condizioni particolari
 Art. 27
 presentati a partire dall’entrata in vigore del regolamento.
 2Gli incentivi per progetti di ricerca e studi sono concessi nell’ambito dell’efficienza e del risparmio
-energetico se essi concernono prevalentemente aspetti legati all’energia elettrica.32
+energetico se essi concernono prevalentemente aspetti legati all’energia elettrica.35
 3Gli incentivi per la consulenza sono concessi per lo sviluppo di modelli di consulenza nell’ambito
 dell’efficienza e del risparmio energetico se essi concernono prevalentemente aspetti legati
-all’energia elettrica.33
+all’energia elettrica.36
 4Progetti di ricerca, studi o consulenze possono essere riconosciuti se svolti da enti con sede in
 Ticino.
 5Gli studi del PEC negli ambiti del cpv. 2 sono di principio accolti.
@@ -454,8 +468,23 @@ Incentivi per progetti di ricerca e studi
 1L’incentivo ottenibile può raggiungere al massimo il 50% dei costi del progetto o dello
 Art. 28
 studio, ritenuto un massimo di fr. 150’000.–. L’autorità decisionale si riserva la facoltà di ridurre o
-rifiutare la richiesta di incentivi a dipendenza della pertinenza e della qualità dello studio.34
+rifiutare la richiesta di incentivi a dipendenza della pertinenza e della qualità dello studio.37
 2Il versamento dell’incentivo potrà avvenire al momento della presentazione del rapporto finale.
+
+31 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedenti modifiche: BU 2014,
+401; BU 2016, 175.
+32 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+175.
+33 Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+34 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
+175.
+35 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 401.
+36 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 401.
+37 Cpv. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
+
+7
+
+741.260
 Incentivi per la consulenza
 Art. 29
 L’incentivo ottenibile può raggiungere al massimo il 50% dei costi riconosciuti, ritenuto
@@ -464,20 +493,7 @@ Capitolo settimo
 Finanziamento ai Comuni
 Sostegno alle attività comunali nell’ambito
 dell’efficienza e del risparmio energetico
-Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
-175.
-30 Nota marginale modificata dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-31 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2016,
-175.
-32 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 401.
-33 Cpv. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 401.
-34 Cpv. modificato dal R 22.3.2016; in vigore dal 1.4.2016 - BU 2016, 175.
-29
-
-7
-
-741.260
-Art. 3035 1Ai Comuni, per l’ottenimento dei contributi calcolati in base alla chiave di riparto ai sensi
+Art. 3038 1Ai Comuni, per l’ottenimento dei contributi calcolati in base alla chiave di riparto ai sensi
 dell’art. 4 cpv. 1, vengono riconosciuti attività ed investimenti nei seguenti ambiti:
 a) risanamento del proprio parco immobiliare e di quello in comproprietà;
 b) costruzione di nuovi edifici ad alto standard energetico;
@@ -501,15 +517,36 @@ Disposizioni finali
 Disposizioni suppletive
 1Per tutto quanto non espressamente indicato nel presente regolamento fa stato quanto
 Art. 31
-stabilito a livello federale.36
+stabilito a livello federale.39
 2L’autorità decisionale ha la facoltà di non entrare in materia o di negare il finanziamento postulato
 in caso di informazioni incomplete o non veritiere fornite dall’istante.
 3In caso di mancato rispetto di quanto stabilito nel presente regolamento da parte del beneficiario
 dei finanziamenti, l’autorità decisionale può sospendere ogni versamento e ordinare la restituzione
 di quanto percepito.
 4Rimane riservata l’applicazione delle disposizioni penali contemplate dalla legislazione federale.
+5Il richiedente autorizza la digitalizzazione dei formulari e di tutta la documentazione inviata e
+riconosce nella sua versione digitale la medesima forza probante esplicata dalla copia cartacea
+sottoscritta di proprio pugno.40
+6Il richiedente che sceglie di utilizzare la procedura elettronica di invio della documentazione deve
+allegare alla richiesta la scansione del proprio documento di legittimazione valido (carta d’identità o
+passaporto) e riconosce nella versione digitale la medesima forza probante esplicata dalla copia
+cartacea sottoscritta di proprio pugno.41
+7Con l’inoltro del formulario il richiedente esprime il consenso al trattamento e archiviazione dei suoi
+dati personali conformemente alle disposizioni in materia di protezione dei dati.42
 Norma transitoria
-Art. 3237 1I richiedenti dei progetti in lista di attesa per la RIC-TI possono richiedere il passaggio
+
+Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
+401.
+39 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
+40 Art. introdotto dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
+41 Art. introdotto dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
+42 Art. introdotto dal R 23.12.2020; in vigore dal 1.1.2021 - BU 2020, 407.
+38
+
+8
+
+741.260
+Art. 3243 1I richiedenti dei progetti in lista di attesa per la RIC-TI possono richiedere il passaggio
 al contributo unico secondo le disposizioni introdotte dalla modifica del 22 novembre 2017 elencate
 nel capitolo quinto. La richiesta deve essere inviata per iscritto all’UEn entro e non oltre il 28 febbraio
 2018. Fa stato il timbro postale.
@@ -525,10 +562,7 @@ ed entra in vigore il 1° aprile 2014.
 
 Pubblicato nel BU 2014, 211.
 
-Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417; precedente modifica: BU 2014,
-401.
-36 Cpv. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
-37 Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
-35
+43
 
-8
+Art. modificato dal R 22.11.2017; in vigore dal 1.1.2018 - BU 2017, 417.
+9
