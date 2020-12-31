@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "172.212"
 title: "Steuerbezugsverordnung"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188169/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17384"
 format: "pdf-layout"
 ---
@@ -15,7 +15,7 @@ format: "pdf-layout"
 
 Der Regierungsrat des Kantons Schwyz,
 
-gestützt auf die §§ 122 Abs. 2, 125 Abs. 1, 187 Abs. 1, 188, 199 Abs. 3 sowie 200 des Steuergesetzes vom 9. Februar 2000 (StG),[^2]
+gestützt auf die §§ 122 Abs. 2, 125 Abs. 1, 187 Abs. 1, 188, 199 Abs. 3 sowie 200 des Steuergesetzes vom 9. Februar 2000 (StG)[^2]
 
 beschliesst:
 
@@ -156,9 +156,13 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 ###### § 21[^11] 6. Skontoabzug
 
-<sup>1</sup> Steuerpflichtige haben Anspruch auf einen Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis zum 1. Juli vollständig bezahlen. Für nichtperiodische Steuern wird derselbe Skontoabzug bei vollständiger Bezahlung innert 30 Tagen seit erster Rechnungsstellung gewährt.
+<sup>1</sup> Steuerpflichtige haben Anspruch auf einen Skontoabzug, wenn sie den für das laufende Kalenderjahr in Rechnung gestellten Steuerbetrag bis 1. Juli vollständig bezahlen.
 
-<sup>2</sup> Kein Skontoabzug wird gewährt bei Rechnungen für Steuernachträge aus früheren Jahren sowie für Nachsteuern, Bussen und Kosten.
+<sup>2</sup> Kein Skontoabzug wird gewährt bei Rechnungen:
+
+- a) für periodische Steuern, die gemäss § 19 Bst. a und e bei Ausreise und Tod der steuerpflichtigen Person fällig werden;
+- b) für nichtperiodische Steuern;
+- c) für Steuernachträge aus früheren Jahren, Nachsteuern, Bussen und Kosten.
 
 <sup>3</sup> Der Skontoabzug wird jährlich durch den Regierungsrat festgesetzt und im Amtsblatt publiziert.
 
@@ -202,7 +206,7 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 ###### § 26 b) Bei geschiedenen oder getrennt lebenden Eheleuten
 
-<sup>1</sup> Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichneten Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG abweichen.
+<sup>1</sup> Die Bezugsorgane können auf Grund einer von beiden Eheleuten unterzeichne ten Vereinbarung von der hälftigen Rückerstattung nach § 193 Abs. 1 StG ab weichen.
 
 <sup>2</sup> Steuerguthaben sind in erster Linie zu verrechnen mit provisorischen Rechnungen oder Schlussrechnungen zuhanden beider Eheleute, der Rest je zur Hälfte mit provisorischen Rechnungen oder Schlussrechnungen zuhanden jedes Ehe teils.
 
@@ -250,15 +254,13 @@ Durch das Einsprache- und Beschwerdeverfahren wird der Bezug der Nachsteuern, Bu
 
 <sup>3</sup> Vorbehalten bleibt § 29 Abs. 3.
 
-###### § 29 2. Betreibungsverfahren – a) Im Allgemeinen
+###### § 29[^15] 2. Betreibungsverfahren – a) Im Allgemeinen
 
 <sup>1</sup> Für Forderungen, denen eine rechtskräftige Verfügung oder ein rechtskräftiger Entscheid zu Grunde liegt und für die die Zahlungsfristen abgelaufen sind, ist Betreibung einzuleiten.
 
 <sup>2</sup> Im Betreibungsfall wird eine Inkassogebühr von 50 bis 300 Franken erhoben.
 
 <sup>3</sup> Der Betreibung geht in der Regel ein Mahnverfahren voraus. Darauf kann insbesondere verzichtet werden bei Dringlichkeit oder wenn die Zahlungspflichtigen in der Schweiz keinen Wohnsitz haben oder ihnen gehörende Vermögenswerte mit Arrest belegt sind.
-
-<sup>4</sup> Im Rechtsöffnungsverfahren ist an Stelle der Inkassogebühr eine mindestens gleich hohe ausserrechtliche Parteientschädigung zu beantragen.
 
 ###### § 30 b) Bei nicht rechtskräftiger Zahlungsverpflichtung
 
@@ -306,9 +308,9 @@ Leistet die zur Sicherstellung verpflichtete Person innert der angesetzten Frist
 
 # IV. Abrechnungsverfahren unter Gemeinwesen
 
-###### § 37[^15]
+###### § 37[^16]
 
-###### § 38[^16]
+###### § 38[^17]
 
 <sup>1</sup> Das Amt für Finanzen stellt den Gemeinwesen die Steuerabrechnung bis spätestens am 15. Tag des Folgemonats zu. Diese weist die vom betreffenden Gemeinwesen vereinnahmten Steuern und den daraus zu überweisenden Betrag bei der Kantons-, Bezirks-, Gemeinde- und Kirchensteuer aus
 
@@ -328,7 +330,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 <sup>4</sup> Der Regierungsrat setzt die Pauschalvergütungen für die verschiedenen Gemeinwesen fest.
 
-###### § 41[^17] 4. Kontrollrecht
+###### § 41[^18] 4. Kontrollrecht
 
 <sup>1</sup> Die Gemeinwesen sind befugt, soweit erforderlich in die sie betreffende Abrechnung des Amtes für Finanzen Einsicht zu nehmen.
 
@@ -338,7 +340,7 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 ###### § 42 1. Inkrafttreten und Aufhebung bisherigen Rechts
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^18] Alle ihr widersprechenden Verordnungen[^19] und Weisungen werden damit aufgehoben.
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2001 in Kraft.[^19] Alle ihr widersprechenden Verordnungen[^20] und Weisungen werden damit aufgehoben.
 
 <sup>2</sup> Der Steuerfuss bei juristischen Personen für die im Kalenderjahr 2001 endende Steuerperiode wird noch nach bisherigem Recht festgelegt.
 
@@ -346,11 +348,15 @@ Das Finanzdepartement regelt das Abrechnungsverfahren über die nichtperiodische
 
 <sup>4</sup> Sicherstellung und Arrest erfolgen ab dem 1. Januar 2001 ausschliesslich nach neuem Recht.
 
-###### § 43 2. Veröffentlichung
+###### § 42a[^21] 2. Teilrevision 2020
+
+Die neuen Bestimmungen finden erstmals Anwendung auf alle nach dem 31. Dezember 2020 in Rechnung gestellten Steuern.
+
+###### § 43[^22] 3. Veröffentlichung
 
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e), vom 13. Dezember 2016 (GS 24-87) und vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66b).
+[^1]: GS 20-12 mit Änderungen vom 3. November 2004 (GS 20-602), vom 21. November 2006 (GS 21-96), vom 22. Dezember 2009 (GS 22-87), vom 10. Dezember 2013 (GS 23-96c), vom 21. Oktober 2014 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 24-19d), vom 10. Dezember 2014 (GS 24-25), vom 9. Dezember 2015 (FHV, GS 24-60e), vom 13. Dezember 2016 (GS 24-87), vom 10. Dezember 2019 (RRB Anpassung von Ausführungsbestimmungen zum Steuergesetz, GS 25-66b) und vom 17. November 2020 (GS 26-28).
 [^2]: SRSZ 172.200.
 [^3]: Überschrift und Absatz in der Fassung vom 21. Oktober 2014.
 [^4]: SR 211.231.
@@ -360,12 +366,15 @@ Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die
 [^8]: Abs. 3 in der Fassung vom 21. November 2006.
 [^9]: Abs. 2 und 3 in der Fassung vom 10. Dezember 2019.
 [^10]: Abs. 2 in der Fassung vom 10. Dezember 2013.
-[^11]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 13. Dezember 2016.
+[^11]: Abs. 3 neu eingefügt am 13. Dezember 2016; Abs. 1 und 2 in der Fassung vom 17. November 2020.
 [^12]: Neu eingefügt am 21. November 2006.
 [^13]: Neu eingefügt am 21. November 2006.
 [^14]: Neu eingefügt am 21. November 2006.
-[^15]: Aufgehoben am 10. Dezember 2019.
-[^16]: Abs. 1 und 2 in der Fassung vom, Überschrift, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019.
-[^17]: Abs. 1 in der Fassung vom 10. Dezember 2019.
-[^18]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2871) und vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001) in Kraft getreten.
-[^19]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
+[^15]: Abs. 4 aufgehoben am 17. November 2020.
+[^16]: Aufgehoben am 10. Dezember 2019.
+[^17]: Abs. 1 und 2 in der Fassung vom, Überschrift, Abs. 3 bis 5 aufgehoben am 10. Dezember 2019.
+[^18]: Abs. 1 in der Fassung vom 10. Dezember 2019.
+[^19]: Änderungen vom 3. November 2004 am 1. Januar 2005 (Abl 2004 1883), vom 21. November 2006 am 1. Januar 2007 (Abl 2006 2049), vom 22. Dezember 2009 am 1. Januar 2010 (Abl 2009 2934), vom 10. Dezember 2013 am 1. Januar 2014 (Abl 2013 2981), vom 21. Oktober 2014 am 1. Januar 2015 (Abl 2014 2452), vom 10. Dezember 2014 am 1. Januar 2015 (Abl 2014 2818), vom 9. Dezember 2015 am 1. Januar 2016 (Abl 2015 2849), vom 13. Dezember 2016 am 1. Januar 2017 (Abl 2016 2871), vom 10. Dezember 2019 am 1. Januar 2020 (Abl 2019 3001) und vom 17. November 2020 am 1. Januar 2021 (Abl 2020 2915) in Kraft getreten.
+[^20]: Verordnung über den Einzug der Steuern, vom 21. Oktober 1968 (GS 15-541) und Verordnung über den Bezug der Steuern bei juristischen Personen, vom 7. Februar 1995 (GS 19-27).
+[^21]: Neu eingefügt am 17. November 2020.
+[^22]: Überschrift in der Fassung vom 17. November 2020.
