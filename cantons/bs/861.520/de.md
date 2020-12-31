@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.520"
 title: "Verordnung über die Wohnraumförderung"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/186770/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/213725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5187"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Wohnraumförderungsverordnung
 
 Verordnung über die Wohnraumförderung
 (Wohnraumförderungsverordnung, WRFV)
-Vom 17. Juni 2014 (Stand 1. April 2020)
+Vom 17. Juni 2014 (Stand 1. Januar 2021)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5.
 Juni 2013 1),
@@ -39,13 +39,16 @@ Organisationen des gemeinnützigen Wohnungsbaus
 Eine Organisation gilt als gemeinnützig, wenn sie nach ihren Statuten:
 a)
 den Zweck verfolgt, dauerhaft preisgünstigen Wohnraum anzubieten;
-b) auf die Verzinsung des Eigenkapitals verzichtet oder die Dividende gemäss Art. 6 Abs. 1 Bst.
-a des Bundesgesetzes über die Stempelabgaben vom 27. Juni 1973 beschränkt;
+b)
+auf die Verzinsung des Eigenkapitals verzichtet oder die Dividende gemäss Art. 6 Abs. 1
+Bst. a des Bundesgesetzes über die Stempelabgaben vom 27. Juni 1973 beschränkt;
 c)
 die Ausrichtung von Tantiemen verbietet;
-d) bei der Auflösung der Gesellschaft, Genossenschaft oder Stiftung den nach Rückzahlung des
-einbezahlten Gesellschafts-, Genossenschafts- oder Stiftungskapitals verbleibenden Teil des
-Vermögens dem in Buchstabe a erwähnten Zweck zuwendet; das Gesellschafts-, Genossenschafts- oder Stiftungskapital darf höchstens zum Nennwert zurückbezahlt werden.
+d)
+bei der Auflösung der Gesellschaft, Genossenschaft oder Stiftung den nach Rückzahlung
+des einbezahlten Gesellschafts-, Genossenschafts- oder Stiftungskapitals verbleibenden
+Teil des Vermögens dem in Buchstabe a erwähnten Zweck zuwendet; das Gesellschafts-,
+Genossenschafts- oder Stiftungskapital darf höchstens zum Nennwert zurückbezahlt werden.
 
 Wer Leistungen gemäss §§ 11-13 des Gesetzes beantragt, muss mit dem Gesuch seine oder ihre Sta tuten einreichen und sich im Fall der Leistungsgewährung dazu verpflichten, nachfolgende Statutenänderungen unaufgefordert nachzureichen.
 2
@@ -148,7 +151,8 @@ auf die Schaffung von neuem und die Sanierung sowie den Um- und Ausbau von beste
 Die Leistungsempfängerinnen und -empfänger sind zu verpflichten, dass die geförderten Objekte die
 folgenden Anforderungen erfüllen:
 a)
-Sie sind nach wirtschaftlichen Grundsätzen, in städtebaulich und architektonisch guter Qualität und in einem energetisch zeitgemässen Standard zu realisieren;
+Sie sind nach wirtschaftlichen Grundsätzen, in städtebaulich und architektonisch guter
+Qualität und in einem energetisch zeitgemässen Standard zu realisieren;
 1
 
 2
@@ -157,19 +161,20 @@ Wohnraumförderungsverordnung
 
 b)
 
+1.
+2.
+3.
+4.
+5.
+
 861.520
 
-die Summe der Nutzflächen des darin enthaltenen Wohnraums darf die Summe der Nutzflä chen nicht übersteigen, die das Objekt hätte, wenn seine Wohnungen in Abhängigkeit der
-Zimmerzahl die folgenden Grössen aufwiesen:
-1.
+die Summe der Nutzflächen des darin enthaltenen Wohnraums darf die Summe der Nutzflächen nicht übersteigen, die das Objekt hätte, wenn seine Wohnungen in Abhängigkeit
+der Zimmerzahl die folgenden Grössen aufwiesen:
 1-Zimmer-Whg. 37 m²
-2.
 2-Zimmer-Whg. 61 m²
-3.
 3-Zimmer-Whg. 83 m²
-4.
 4-Zimmer-Whg. 110 m²
-5.
 5-Zimmer-Whg. 142 m².
 
 Die Nutzfläche, die innerhalb der Wohnung liegt, ist gemäss der Norm SIA 416 "Flächen und Volu men von Gebäuden" zu bemessen. Nicht mitgezählt werden Flächen von Räumen mit einer geringe ren Raumhöhe als 1.80 Meter. Gemeinschaftsräume mit einer erweiterten Wohnnutzung werden an
@@ -177,17 +182,18 @@ die Summe der Nutzflächen angerechnet.
 3
 Die Empfängerinnen und Empfänger von Leistungen gemäss §§ 11-13 des Gesetzes sind überdies zu
 verpflichten, dass
-a) 2) die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses im Hinblick auf eine gute soziale Durchmischung erfolgt, dabei wird insbesondere auf
-eine angemessene Berücksichtigung von Mietenden mit geringen Einkommen und Vermögen
-geachtet; die zuständige Stelle konkretisiert diese Auflage im Einzelfall gegenüber den Leistungsempfängerinnen und -empfängern;
-b) 3) die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses diskriminierungsfrei, das heisst insbesondere unabhängig von Alter, Geschlecht, Nationalität, Behinderung, ethnische oder religiöse Zugehörigkeit erfolgt;
+a) 2)
+die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses im Hinblick auf eine gute soziale Durchmischung erfolgt, dabei wird insbesondere auf eine angemessene Berücksichtigung von Mietenden mit geringen Einkommen
+und Vermögen geachtet; die zuständige Stelle konkretisiert diese Auflage im Einzelfall
+gegenüber den Leistungsempfängerinnen und -empfängern;
+b) 3)
+die Vermietung des geförderten Wohnraums während der gesamten Dauer des Mietverhältnisses diskriminierungsfrei, das heisst insbesondere unabhängig von Alter, Geschlecht, Nationalität, Behinderung, ethnische oder religiöse Zugehörigkeit erfolgt;
 4)
 c)
 sichergestellt ist, dass die Mietenden dieser Wohnungen während der Mietdauer dort ihren zivilrechtlichen Wohnsitz haben;
 5)
-d) die Wohnungen höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen
-und von dieser Belegungsvorschrift während der gesamten Dauer des Mietverhältnisses nur
-in begründeten Ausnahmefällen abgewichen werden darf.
+d)
+die Wohnungen höchstens ein Zimmer mehr als Bewohnerinnen und Bewohner aufweisen und von dieser Belegungsvorschrift während der gesamten Dauer des Mietverhältnis ses nur in begründeten Ausnahmefällen abgewichen werden darf.
 Der Mietzins der geförderten Wohnungen ist nach dem Grundsatz der Kostenmiete gemäss Bundesgesetz über die Förderung von preisgünstigem Wohnraum (Wohnraumförderungsgesetz, WFG) vom
 21. März 2003 und Art. 8 der Verordnung über die Förderung von preisgünstigem Wohnraum
 (Wohnraumförderungsverordnung, WFV) vom 26. November 2003 ohne dessen Abs. 4, 5 und 7 zu
@@ -341,29 +347,165 @@ Information und Beratung
 Die für die Information und Beratung gemäss § 14 des Gesetzes zuständige Behörde ist die Fachstel le Wohnraumentwicklung im Präsidialdepartement.
 1
 
-Schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 auf den 1. Juli 2014 wirksam.
+V. Beiträge für die Miete einer rollstuhlgängigen Wohnung 6)
+§ 22 7)
+
+Bedarf nach einer rollstuhlgängigen Wohnung
+
+Ein Beitrag an den Mietzins gemäss § 16b des Gesetzes über die Rechte von Menschen mit Behinderungen (Behindertenrechtegesetz, BRG) vom 18. September 2019 kann beantragt werden, wenn mindestens eine im Haushalt wohnende Person auf eine rollstuhlgängige Wohnung angewiesen ist.
+2
+Eine Person ist dann auf den Rollstuhl angewiesen, wenn sie die Voraussetzungen für den Erhalt eines Rollstuhls seitens der AHV oder der IV erfüllt.
+1
+
+§ 23 8)
+
+Wohnsitzdauer
+
+Die Ausrichtung eines Beitrags an den Mietzins einer rollstuhlgängigen Wohnung setzt voraus, dass
+die auf einen Rollstuhl angewiesene erwachsene Person oder mindestens ein Elternteil eines auf einen
+Rollstuhl angewiesenen Kindes den zivilrechtlichen Wohnsitz und gewöhnlichen Aufenthalt seit mindestens zwei Jahren ununterbrochen im Kanton Basel-Stadt hat.
+1
+
+§ 24 9)
+
+Wohnungsbelegung
+
+Für einen Anspruch auf einen Beitrag an den Mietzins einer rollstuhlgängigen Wohnung darf die
+Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um höchstens ein Zimmer übersteigen.
+2
+Massgebend sind jene Personen, welche in der fraglichen Wohnung ihren zivilrechtlichen Wohnsitz
+haben.
+3
+Übersteigt während der Beitragsdauer die Zahl der Zimmer die Zahl der im Haushalt wohnenden Personen um mehr als ein Zimmer, besteht noch während einem halben Jahr Anspruch auf den Beitrag an
+den Mietzins.
+1
+
+6)
+7)
+8)
+9)
+
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
 
 5
 
-Wohnraumförderungsverordnung
-
-Anhang
-
 861.520
 
+Wohnraumförderungsverordnung
+
+§ 25 10)
+
+Berücksichtigung der Einkommens- und Vermögensverhältnisse
+
+Die Höhe der Beiträge für die Miete einer rollstuhlgängigen Wohnung richtet sich nach dem Anspruch auf Prämienverbilligung der auf einen Rollstuhl angewiesenen Person und wird nach den für
+die individuelle Prämienverbilligung (IPV) geltenden Prämienverbilligungsstufen gemäss Verordnung
+über die Krankenversicherung im Kanton Basel-Stadt (KVO) vom 25. November 2008 abgestuft:
+1
+
+Prämiengruppe 1 - 6:
+
+Prämiengruppe 7 - 12:
+
+Prämiengruppe 13 - 17:
+
+Prämiengruppe 18 - 22:
+
+Fr. 6'000 pro Jahr
+
+Fr. 4'500 pro Jahr
+
+Fr. 3'000 pro Jahr
+
+Fr. 1'500 pro Jahr
+
+Die Beiträge nach Abs. 1 werden monatlich ausbezahlt.
+Liegt der vertraglich festgelegte Jahresmietzins (exkl. Nebenkosten) der Wohnung unterhalb der
+Höhe des nach Abs. 1 bemessenen Beitragsanspruchs, entspricht der Beitrag höchstens dem Betrag
+des tatsächlich geschuldeten Jahresmietzinses.
+4
+Wohnen mehrere Personen, die auf einen Rollstuhl angewiesen sind, gemeinsam in einer Wohnung,
+wird für diese Wohnung insgesamt höchstens der maximale Beitrag von Fr. 6'000 pro Jahr ausgerichtet. Dieser Betrag wird auf die Berechtigten im Verhältnis ihrer Ansprüche aufgeteilt.
+2
+3
+
+§ 26 11)
+
+Verhältnis zu Ergänzungsleistungen und Sozialhilfe
+
+An Personen, die Ergänzungsleistungen zur AHV/IV oder Leistungen der Sozialhilfe beziehen, werden keine Beiträge nach § 16b BRG und dieser Verordnung ausgerichtet.
+1
+
+§ 27 12)
+
+Antragstellung, Anspruchsbeginn und Meldepflicht
+
+Der Antrag auf einen Beitrag an den Mietzins einer rollstuhlgängigen Wohnung ist mit ausgefülltem
+und unterzeichnetem Antragsformular und den notwendigen Unterlagen beim Amt für Sozialbeiträge
+einzureichen.
+2
+Fehlende Unterlagen werden nachgefordert und sind innerhalb von zwei Monaten ab Zugang des
+Nachforderungsschreibens einzureichen. Bleibt diese Frist ungenutzt, ist ein neuer Antrag zu stellen.
+3
+Der Beitragsanspruch entsteht ab dem ersten Tag des Folgemonats nach Einreichung des schriftlichen Antrags.
+4
+Jede wesentliche Änderung in den für den Beitragsanspruch massgebenden Verhältnissen ist von den
+Bezügerinnen und Bezügern oder ihren Angehörigen dem Amt für Sozialbeiträge zu melden.
+1
+
+§ 28 13)
+
+Vollzug
+
+Das Departement für Wirtschaft, Soziales und Umwelt (Amt für Sozialbeiträge) wird mit dem
+Vollzug der Aufgaben gemäss § 16b BRG beauftragt.
+1
+
+§ 29 14)
+
+Rechtsmittelverfahren
+
+Gegen Verfügungen betreffend Beiträge an den Mietzins einer rollstuhlgängigen Wohnung gemäss
+§ 16b BRG kann beim Departement für Wirtschaft, Soziales und Umwelt Rekurs erhoben werden.
+2
+Der weitere Rechtsmittelweg richtet sich nach den Bestimmungen des Gesetzes betreffend die Orga nisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt (Organisationsgesetz) vom
+22. April 1976.
+1
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren; sie wird gleichzeitig mit dem Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 auf den 1. Juli 2014 wirksam.
+10)
+11)
+12)
+13)
+14)
+
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+Eingefügt am 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
+
+6
+
+Wohnraumförderungsverordnung
+
+Anhang 861.520
+
 Änderung anderer Erlasse
-Mit der Verordnung über die Wohnraumförderung (Wohnraumförderungsverordnung, WRFV) vom 17. Juni 2014 wurde folgende Änderung anderer Erlasse beschlossen:
-Im Anhang 2 der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom
-21. Dezember 2010 1) wird der Eintrag «Gesetz über Abbruch und
+Mit der Verordnung über die Wohnraumförderung (Wohnraumförderungsverordnung, WRFV) vom
+17. Juni 2014 wurde folgende Änderung anderer Erlasse beschlossen:
+Im Anhang 2 der Verordnung über die Durchführung des polizeilichen Ermittlungsverfahrens bei Vergehen und Übertretungen vom 21. Dezember 2010 1) wird der Eintrag «Gesetz über Abbruch und
 Zweckentfremdung von Wohnhäusern (SG 861.500)» wie folgt ersetzt:
 Erlass
-Gesetz über die Wohnraumförderung (Wohnraumfördergesetz,
-WRFG; SG 861.500)
+Gesetz über die Wohnraumförderung (Wohnraumfördergesetz, WRFG; SG 861.500)
 Artikel / § 20
 Zuständige Behörde FD/WSU
 
 1)
 
-SG 253.100.
+SG 257.110
+
 1
