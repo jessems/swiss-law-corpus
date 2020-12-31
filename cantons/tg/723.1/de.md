@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "723.1"
 title: "Gesetz über die Nutzung des Untergrundes"
 lang: "de"
-version: "2016-04-01"
-source: "https://www.lexfind.ch/tolv/184638/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/237344/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18572"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 723.1
 
 Gesetz über die Nutzung des Untergrundes (UNG)
-vom 18. November 2015 (Stand 1. April 2016)
+vom 18. November 2015 (Stand 1. Januar 2021)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -24,7 +24,7 @@ Lehm und die dafür erforderlichen geologisch-geophysikalischen Untersuchungen.
 § 2
 Begriffe
 1 Als Untergrund gilt jener Teil des Erdinnern, der nicht Gegenstand der Bundeszivilgesetzgebung bildet. Zum Untergrund gehören auch die Bodenschätze und die
-herrenlosen Naturkörper nach Artikel 724 des Schweizerischen Zivilgesetzbuches 1).
+herrenlosen Naturkörper nach Art. 724 des Schweizerischen Zivilgesetzbuches1).
 2 Die Nutzungen des Untergrundes umfassen insbesondere:
 1.
 die Erkundung und Gewinnung von Bodenschätzen;
@@ -58,7 +58,7 @@ SR 210
 
 723.1
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
 Gasspeicherung, soweit sie nicht vom eidgenössischen Rohrleitungsgesetz 1) erfasst
 wird, bezeichnet die Einlagerung von Gasen wie Erdgas, Kohlendioxid, Wasserstoff
@@ -89,27 +89,25 @@ Nutzungen;
 die gewerbsmässige Nutzung von Höhlen;
 3.
 das Einlagern von Stoffen in unterirdischen Lagerinfrastrukturen;
-4.
-die Erstellung von Erdsonden, Erdsonden-Feldern, Erdregistern, Energiepfählen sowie Kälte- oder Wärmespeichern zur Nutzung der Geothermie ab einer
-Tiefe von 500 m oder mit einer maximalen Leistung von mehr als 100 kW.
-
+4. * die Erstellung von Bauten und Anlagen zur Nutzung der Geothermie ab einer
+Tiefe von 600 m.
+2 Der Kanton erteilt die Bewilligung, wenn das Vorhaben keine Rechte Dritter gefährdet oder beeinträchtigt. Wer ein Gesuch um Bewilligung stellt, muss zudem für
+eine umweltverträgliche und ordnungsgemässe Ausführung Gewähr bieten und alle
+Vorschriften dieses Gesetzes einhalten.
 1)
 
 2
 
 Bundesgesetz über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brennoder Treibstoffe; SR 746.1
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
 723.1
 
-Der Kanton erteilt die Bewilligung, wenn das Vorhaben keine Rechte Dritter gefährdet oder beeinträchtigt. Wer ein Gesuch um Bewilligung stellt, muss zudem für
-eine umweltverträgliche und ordnungsgemässe Ausführung Gewähr bieten und alle
-Vorschriften dieses Gesetzes einhalten.
-3 Wer die Einhaltung der gesetzlichen Anforderungen nachweist, hat Anspruch auf
-Erteilung der Bewilligung. Vorbehalten bleiben behördliche Auflagen und Bedingungen, insbesondere solche in sinngemässer Anwendung von § 8 Absatz 3, sowie
+Wer die Einhaltung der gesetzlichen Anforderungen nachweist, hat Anspruch auf
+Erteilung der Bewilligung. Vorbehalten bleiben behördliche Auflagen und Bedingungen, insbesondere solche in sinngemässer Anwendung von § 8 Abs. 3, sowie
 Nutzungsansprüche Dritter.
-2
+3
 
 § 5
 Konzession
@@ -119,21 +117,21 @@ der Abbau von Bodenschätzen;
 2.
 das Einlagern von Stoffen in unterirdische Lagerinfrastrukturen ab einer Menge von 1 000 m³;
 3.
-das Erstellen von Bauten und Anlagen für die Nutzungen nach § 2 Absatz 2;
+das Erstellen von Bauten und Anlagen für die Nutzungen nach § 2 Abs. 2;
 4.
 die Nutzung der Geothermie ab einer thermischen Leistung von 1 000 kW;
 5.
 die Gasspeicherung.
 § 6
 Öffentliche Ausschreibung der Monopolkonzession
-1 Die Erteilung einer Konzession für Nutzungen gemäss § 5 Absatz 1 Ziffer 1 ist öffentlich auszuschreiben, soweit die Vorschriften über das öffentliche Beschaffungswesen dies verlangen, wobei die Auswahl der Bewerberinnen und Bewerber nach
-Massgabe der Kriterien von § 7 Absatz 1 und 2 erfolgt.
+1 Die Erteilung einer Konzession für Nutzungen gemäss § 5 Abs. 1 Ziff. 1 ist öffentlich auszuschreiben, soweit die Vorschriften über das öffentliche Beschaffungswesen dies verlangen, wobei die Auswahl der Bewerberinnen und Bewerber nach
+Massgabe der Kriterien von § 7 Abs. 1 und Abs. 2 erfolgt.
 2 Die Vollzugsbehörde publiziert die beabsichtigte Übertragung der Nutzungsrechte
 im kantonalen Amtsblatt und setzt den Bewerberinnen und Bewerbern eine Frist von
 mindestens 60 Tagen, um ein Gesuch zur Erteilung der Konzession einzureichen.
 Die Vollzugsbehörde wahrt die Vertraulichkeit der Gesuche.
-3 Der Kanton beachtet überdies die Grundsätze der Wirtschaftlichkeit, der Transparenz, der Wettbewerbsneutralität und der Gleichbehandlung der Bewerberinnen
-und Bewerber.
+3 Der Kanton beachtet überdies die Grundsätze der Wirtschaftlichkeit, der Transparenz, der Wettbewerbsneutralität und der Gleichbehandlung der Bewerberinnen und
+Bewerber.
 § 7
 Erteilung der Konzession
 1 Der Regierungsrat kann eine Konzession nach § 5 erteilen, wenn:
@@ -144,30 +142,31 @@ Gewähr besteht, dass die geplanten Bauten und Anlagen zweckmässig, umweltvertr
 3.
 die Finanzierung des Vorhabens, einschliesslich der Kosten der Erkundung
 des Untergrundes und der Rückbaukosten, angemessen sichergestellt ist;
+4.
+keine überwiegenden öffentlichen oder privaten Interessen der vorgesehenen
+Nutzung entgegenstehen;
+5.
+alle Vorschriften dieses Gesetzes und weiterer anwendbarer Erlasse eingehalten werden.
 
 3
 
 723.1
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
-4.
-
-keine überwiegenden öffentlichen oder privaten Interessen der vorgesehenen
-Nutzung entgegenstehen;
-5.
-alle Vorschriften dieses Gesetzes und weiterer anwendbarer Erlasse eingehalten werden.
-2 Für die unkonventionelle Förderung fossiler Brennstoffe wird keine Konzession erteilt, es sei denn, das Vorkommen sei infolge eines Vorhabens zur geothermischen
+Für die unkonventionelle Förderung fossiler Brennstoffe wird keine Konzession erteilt, es sei denn, das Vorkommen sei infolge eines Vorhabens zur geothermischen
 Nutzung des Untergrundes erschlossen worden.
 3 Unter mehreren Bewerberinnen und Bewerbern um eine Konzession gebührt deroder demjenigen der Vorzug, deren oder dessen Vorhaben den öffentlichen Interessen am besten dient.
 4 Auf die Erteilung einer Konzession besteht kein Rechtsanspruch. Wer aber Erkundungen des Untergrundes durchgeführt hat und die vorstehenden Anforderungen
 gleich oder besser erfüllt als seine Mitbewerberinnen oder Mitbewerber, ist vor diesen zu berücksichtigen.
 5 Verfahren zur Nutzung des Untergrundes, welche die Umwelt gefährden, insbesondere ober- und unterirdische Gewässer, sind verboten. Der Regierungsrat bestimmt,
 welche Chemikalien verwendet beziehungsweise nicht verwendet werden dürfen.
+2
+
 § 8
 Inhalt der Konzession
 1 Die Konzession regelt unter anderem Art, Umfang und Dauer der Nutzung.
-2 Bei Nutzungen gemäss § 5 Ziffer 4 regelt die Konzession auch die Pflichten des
+2 Bei Nutzungen gemäss § 5 Ziff. 4 regelt die Konzession auch die Pflichten des
 Konzessionärs betreffend Durchführung und Kostentragung vorsorglicher Beweissicherungsmassnahmen zur Feststellung allfälliger durch die konzessionierte Nutzung
 verursachter Schäden.
 3 Die Vollzugsbehörde kann weitere Bestimmungen aufnehmen, insbesondere hinsichtlich:
@@ -189,16 +188,14 @@ Heimfall der Bauten und Anlagen und Heimfallverzichtsentschädigung;
 Berechnung und Festlegung der jährlich wiederkehrenden Konzessionsabgabe;
 9.
 Rückbauverpflichtungen und Sicherheitsleistung.
+4 Die Konzession wird für eine Dauer von maximal 50 Jahren erteilt. In begründeten
+Ausnahmefällen kann eine längere Dauer vorgesehen werden.
 
 4
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
 723.1
-
-Die Konzession wird für eine Dauer von maximal 50 Jahren erteilt. In begründeten
-Ausnahmefällen kann eine längere Dauer vorgesehen werden.
-4
 
 § 9
 Ausgleichsanspruch
@@ -213,9 +210,10 @@ betreffend die Erteilung der Konzession.
 4. Verfahren
 § 10
 Öffentliche Auflage
-1 Unter Vorbehalt der Absätze 4 und 5 legt die Behörde der Gemeinde, in der die für
-die vorgesehene Nutzung erforderlichen oberirdischen Bauten und Anlagen erstellt
-werden sollen, die Bewilligungs- oder Konzessionsgesuche auf Anordnung der Bewilligungs- oder Konzessionsbehörde während mindestens 20 Tagen öffentlich auf.
+1 Unter Vorbehalt von Abs. 4 und Abs. 5 legt die Behörde der Gemeinde, in der die
+für die vorgesehene Nutzung erforderlichen oberirdischen Bauten und Anlagen erstellt werden sollen, die Bewilligungs- oder Konzessionsgesuche auf Anordnung der
+Bewilligungs- oder Konzessionsbehörde während mindestens 20 Tagen öffentlich
+auf.
 2 Die Planauflage ist durch den Kanton im kantonalen Amtsblatt zu veröffentlichen
 und durch die Gemeinde in ortsüblicher Form bekannt zu machen.
 3 Soweit möglich visiert der Gesuchsteller das Vorhaben während der Dauer der
@@ -226,28 +224,27 @@ Planauflage.
 Einspracheverfahren
 1 Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist bei der
 Vollzugsbehörde Einsprache erheben.
+2 Die Vollzugsbehörde kann zur gütlichen Erledigung der Einsprachen eine Einigungsverhandlung durchführen. Unentschuldigtes Nichterscheinen gilt als Rückzug
+des Gesuches oder der Einsprache. Diese Rechtsfolgen sind in der schriftlichen Vorladung anzukündigen.
 
 5
 
 723.1
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
-Die Vollzugsbehörde kann zur gütlichen Erledigung der Einsprachen eine Einigungsverhandlung durchführen. Unentschuldigtes Nichterscheinen gilt als Rückzug
-des Gesuches oder der Einsprache. Diese Rechtsfolgen sind in der schriftlichen Vorladung anzukündigen.
-3 Erfährt das Projekt nach der öffentlichen Auflage wesentliche Änderungen, so ist
+Erfährt das Projekt nach der öffentlichen Auflage wesentliche Änderungen, so ist
 es erneut öffentlich aufzulegen.
-2
+3
 
 § 12
 Bewilligung von Bauten und Anlagen
 1 Errichtung, Änderung oder Erweiterung von Bauten und Anlagen, die für die Ausübung einer bewilligungs- oder konzessionspflichtigen Nutzung erforderlich sind,
-bedarf einer Bewilligung des Kantons und wird im Verfahren nach den §§ 10 und 11
-beurteilt.
+bedarf einer Bewilligung des Kantons und wird im Verfahren nach den § 10 und
+§ 11 beurteilt.
 2 Der Entscheid enthält insbesondere die Beurteilung nach den Vorschriften des Planungs- und Baurechts, des Umweltschutzrechts, des Gewässerschutzrechts, des
 Wasserbaurechts, des Fischereirechts sowie des Natur- und Heimatschutzrechts.
-3 Die Gemeindebehörden, welche gemäss § 10 Absatz 1 die öffentliche Auflage
-durchführen, sind vor dem Entscheid anzuhören. Ihre Stellungnahmen sind zu berücksichtigen, soweit keine wesentlichen Gründe dagegen sprechen.
+3 Die Gemeindebehörden, welche gemäss § 10 Abs. 1 die öffentliche Auflage durchführen, sind vor dem Entscheid anzuhören. Ihre Stellungnahmen sind zu berücksichtigen, soweit keine wesentlichen Gründe dagegen sprechen.
 § 13
 Übertragung
 1 Bewilligungen und Konzessionen nach diesem Gesetz können nur mit Zustimmung
@@ -272,23 +269,21 @@ sie anhand falscher oder irreführender Angaben erwirkt wurde;
 wesentliche Bewilligungs- oder Konzessionsbestimmungen verletzt werden;
 3.
 aus Gründen der Sicherheit eine weitere Nutzung der Bewilligung oder Konzession nicht länger verantwortbar ist.
-
-6
-
-G Nutzung des Untergrundes (UNG)
-
-723.1
-
-Der Entzug erfolgt entschädigungslos. Allfällige Rückbau-, Heimfall- und Abschlussverpflichtungen bleiben bestehen.
+4 Der Entzug erfolgt entschädigungslos. Allfällige Rückbau-, Heimfall- und Abschlussverpflichtungen bleiben bestehen.
 5 Eine einmal erteilte Konzession kann weder verlängert noch erneuert werden. Der
 Konzessionär ist berechtigt, rechtzeitig vor Ablauf der Konzession ein neues Gesuch
 zu stellen.
-4
+
+6
+
+UNG
+
+723.1
 
 § 15
 Widerruf
 1 Eine Konzession kann aus Gründen öffentlicher Interessen gegen volle Entschädigung widerrufen werden. Der Konzessionär kann zum Rückbau von Bauten und Anlagen verpflichtet werden.
-2 Das Verfahren richtet sich nach dem Gesetz über die Enteignung 1).
+2 Das Verfahren richtet sich nach dem Gesetz über die Enteignung1).
 § 16
 Enteignungsrecht
 1 Falls öffentliche Interessen dies erfordern und ein freihändiger Erwerb der für ein
@@ -309,22 +304,21 @@ Versicherung
 1 Für die Erteilung einer Bewilligung oder Konzession hat die Bewerberin oder der
 Bewerber den Nachweis über eine ausreichende Versicherungsdeckung, die sich
 auch auf eine allfällige Haftung des Kantons erstreckt, oder eine gleichwertige Sicherheit zu erbringen.
+2 Erweist sich die Deckungssumme zu einem späteren Zeitpunkt als nicht mehr
+angemessen, kann die Vollzugsbehörde eine Erhöhung verlangen beziehungsweise
+eine Herabsetzung genehmigen.
+
 1)
 2)
 
-710
-170.3
+RB 710
+RB 170.3
 
 7
 
 723.1
 
-G Nutzung des Untergrundes (UNG)
-
-Erweist sich die Deckungssumme zu einem späteren Zeitpunkt als nicht mehr
-angemessen, kann die Vollzugsbehörde eine Erhöhung verlangen beziehungsweise
-eine Herabsetzung genehmigen.
-2
+UNG
 
 § 19
 Sicherheitsleistungen
@@ -344,12 +338,13 @@ Bewerberin oder vom Bewerber verursachtes Ereignis geschädigt wurden.
 6. Nutzungsgebühren und Abgaben
 § 20
 Grundsatz
-1 Für die Erteilung bewilligungspflichtiger Nutzungsrechte gemäss § 4 Absatz 1 Ziffern 1 bis 3 erhebt die Bewilligungsbehörde eine jährliche Nutzungsgebühr gemäss
+1 Für die Erteilung bewilligungspflichtiger Nutzungsrechte gemäss § 4 Abs. 1 Ziff. 1
+bis Ziff. 3 erhebt die Bewilligungsbehörde eine jährliche Nutzungsgebühr gemäss
 § 21.
-2 Für die Verleihung einer Konzession erhebt die Konzessionsbehörde eine einmalige und eine jährlich wiederkehrende Konzessionsabgabe gemäss §§ 22 und 23.
+2 Für die Verleihung einer Konzession erhebt die Konzessionsbehörde eine einmalige und eine jährlich wiederkehrende Konzessionsabgabe gemäss § 22 und § 23.
 § 21
 Nutzungsgebühr
-1 Die jährliche Nutzungsgebühr beträgt zwischen 100 und 100 000 Franken und bemisst sich nach Massgabe
+1 Die jährliche Nutzungsgebühr beträgt zwischen Fr. 100 und Fr. 100'000 und bemisst sich nach Massgabe
 1.
 des sachlichen und räumlichen Umfangs der eingeräumten Nutzungsrechte;
 2.
@@ -359,37 +354,37 @@ der wirtschaftlichen Bedeutung des Vorhabens.
 Einmalige Konzessionsabgabe
 1 Mit der Erteilung der Konzession erhebt die Vollzugsbehörde eine einmalige, nicht
 erstattbare Konzessionsabgabe.
-2 Die Konzessionsabgabe beträgt zwischen 10 000 und 500 000 Franken. Sie bemisst
+2 Die Konzessionsabgabe beträgt zwischen Fr. 10'000 und Fr. 500'000. Sie bemisst
 sich nach
 1.
 dem sachlichen und räumlichen Umfang der eingeräumten Nutzungsrechte;
-
-8
-
-G Nutzung des Untergrundes (UNG)
-
-723.1
-
 2.
 der Konzessionsdauer;
 3.
 der wirtschaftlichen Bedeutung des Vorhabens.
 3 Besteht ein Ausgleichsanspruch des Bewilligungsinhabers gemäss § 9 gegenüber
 dem Kanton, erhöht sich die Konzessionsabgabe um diesen Betrag.
+
+8
+
+UNG
+
+723.1
+
 § 23
 Wiederkehrende Konzessionsabgabe
-1 Die wiederkehrende Konzessionsabgabe ist für jedes volle oder angefangene Konzessionsjahr zu entrichten. Sie ist innert 30 Tagen nach dem Ende jedes Konzessi onsjahres fällig.
+1 Die wiederkehrende Konzessionsabgabe ist für jedes volle oder angefangene Konzessionsjahr zu entrichten. Sie ist innert 30 Tagen nach dem Ende jedes Konzessionsjahres fällig.
 2 Die wiederkehrenden Konzessionsabgaben betragen:
 1.
 2 – 15 % der aktuellen Marktpreise der im jeweiligen Konzessionsjahr geförderten Bodenschätze, der vereinnahmten oder marktüblichen Entgelte für die
 unterirdische Lagerung von Materialien oder der dem Untergrund entzogenen
 Energiemenge;
 2.
-1 – 5 Franken je Kubikmeter nutzbares Nettovolumen für die Gasspeicherung.
+Fr. 1 – Fr. 5 je Kubikmeter nutzbares Nettovolumen für die Gasspeicherung.
 3 Für Vorhaben, die im öffentlichen Interesse des Kantons liegen, kann die wiederkehrende Konzessionsabgabe reduziert oder erlassen werden.
 4 Der Konzessionär ist verpflichtet, alle für die Erhebung der Abgaben erforderlichen Auskünfte zu erteilen. Die Vollzugsbehörde ist berechtigt, die erteilten Auskünfte durch Kontrollen und Audit-Verfahren zu verifizieren.
 5 Den Gemeinden, in denen die oberirdischen Erschliessungsanlagen gemäss § 10
-Absatz 1 des Gesetzes erstellt werden (Standortgemeinden), steht ein Anteil von gesamthaft 30 % dieser wiederkehrenden Konzessionsabgaben zu.
+Abs. 1 des Gesetzes erstellt werden (Standortgemeinden), steht ein Anteil von gesamthaft 30 % dieser wiederkehrenden Konzessionsabgaben zu.
 
 7. Daten
 § 24
@@ -403,24 +398,27 @@ werden. Sie gehen ins Eigentum des Kantons über.
 Wahrung der Geschäftsgeheimnisse der Bewilligungs- und Konzessionsnehmer
 Dritten gegen ein kostendeckendes Entgelt überlassen.
 
-9
-
-723.1
-
-G Nutzung des Untergrundes (UNG)
-
 8. Vollzug, Koordination und Strafbestimmungen
 § 25
 Koordination bei grenzüberschreitenden Nutzungsvorhaben
 1 Nutzungsvorhaben in grenzüberschreitenden Gebieten werden mit den Vollzugsbehörden des Nachbarkantons koordiniert.
-2 Mit dem betroffenen Nachbarkanton und dem Bund findet zudem ein Informationsaustausch statt. Einschlägige Einträge in Verzeichnisse und die gewonnenen geologischen Daten werden den beteiligten Behörden zur Verfügung gestellt.
+
+9
+
+723.1
+
+UNG
+
+Mit dem betroffenen Nachbarkanton und dem Bund findet zudem ein Informationsaustausch statt. Einschlägige Einträge in Verzeichnisse und die gewonnenen geologischen Daten werden den beteiligten Behörden zur Verfügung gestellt.
 3 Die Federführung hat die zuständige Behörde desjenigen Kantons, in dem die oberirdische Erschliessungsanlage gelegen ist.
 4 Der Regierungsrat kann mit anderen Kantonen und Staaten Vereinbarungen
 schliessen, insbesondere betreffend das Verfahren, das anwendbare Recht und die
 Regelung der Streitbeilegung.
+2
+
 § 26
 Strafbestimmungen
-1 Mit Busse bis zu 250 000 Franken wird bestraft, wer vorsätzlich
+1 Mit Busse bis zu Fr. 250'000 wird bestraft, wer vorsätzlich
 1.
 ohne Bewilligung eine Tätigkeit nach § 4 ausführt;
 2.
@@ -430,7 +428,7 @@ eine Bewilligung oder Konzession nach diesem Gesetz durch wissentlich
 falsche Angaben erwirkt;
 4.
 gegen Bestimmungen einer erteilten Bewilligung oder Konzession verstösst.
-2 Wer die Tat fahrlässig begeht, wird mit Busse bis zu 100 000 Franken bestraft.
+2 Wer die Tat fahrlässig begeht, wird mit Busse bis zu Fr. 100'000 bestraft.
 3 Anstelle einer juristischen Person oder einer Personengesellschaft sind die natürlichen Personen strafbar, die für Erstere gehandelt haben oder hätten handeln sollen.
 Können diese nicht ohne unverhältnismässigen Untersuchungsaufwand festgestellt
 werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der Busse
@@ -441,6 +439,7 @@ verurteilt.
 § 27
 Bisherige Nutzungen
 1 Wer bei Inkrafttreten dieses Gesetzes ohne Bewilligung oder Konzession den Untergrund nutzt, hat innert Jahresfrist um die erforderliche Bewilligung oder Konzession nachzusuchen.
+2 Bestehende Bewilligungen und Konzessionen zur Nutzung des Untergrundes gelten weiter, unterstehen jedoch den Vorschriften dieses Gesetzes, vorbehältlich wohlerworbener Rechte.
 
 1)
 
@@ -448,12 +447,9 @@ Bisherige Nutzungen
 
 SR 312.0
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
 723.1
-
-Bestehende Bewilligungen und Konzessionen zur Nutzung des Untergrundes gelten weiter, unterstehen jedoch den Vorschriften dieses Gesetzes, vorbehältlich wohlerworbener Rechte.
-2
 
 § 28
 Laufende Verfahren
@@ -461,33 +457,31 @@ Laufende Verfahren
 für die noch keine öffentliche Auflage stattgefunden hat, gemäss den Vorschriften
 dieses Gesetzes behandelt.
 
-Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in
-Kraft2).
-
-2)
-
-In Kraft gesetzt auf den 1. April 2016.
-
 11
 
 723.1
 
-G Nutzung des Untergrundes (UNG)
+UNG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 4 Abs. 1, 4.
 
 12
 
 Beschluss
 18.11.2015
+12.08.2020
 
 Inkrafttreten
 01.04.2016
+01.01.2021
 
 Änderung
 Erstfassung
+geändert
 
 Amtsblatt
 48/2015
+34/2020
