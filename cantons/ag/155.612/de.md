@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2020-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/2898/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/2948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsstelle für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen) \*
 
-Vom 07.06.2012 (Stand 01.03.2020)
+Vom 07.06.2012 (Stand 01.01.2021)
 
 Die Justizleitung des Kantons Aargau,
 
@@ -106,7 +106,7 @@ beschliesst:
 | Kreis | Anzahl Friedensrichterinnen beziehungsweise Friedensrichter[^3] |
 |---|---|
 | Kreis I, Bezirk: Aarau | 2–4 \* |
-| Kreis II, Bezirk: Aarau | 3 |
+| Kreis II, Bezirk: Aarau | 2–3 \* |
 | Kreis III, Bezirk: Baden | 3–5 |
 | Kreis IV, Bezirk: Baden | 3–6 |
 | Kreis V, Bezirk: Baden | 3–4 |
@@ -185,6 +185,7 @@ Urs Hodel
 | 23.10.2017 | 01.01.2018 | § 7 Abs. 1, Tabelle, "Kreis I, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2017/9-20 |
 | 09.12.2019 | 01.03.2020 | Erlasstitel | geändert | 2020/1-09 |
 | 09.12.2019 | 01.03.2020 | § 7 Abs. 1, Tabelle, "Kreis XVI, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2020/1-09 |
+| 16.11.2020 | 01.01.2021 | § 7 Abs. 1, Tabelle, "Kreis II, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | geändert | 2020/15-25 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -198,6 +199,7 @@ Urs Hodel
 | § 3 Abs. 3 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 | § 3 Abs. 3 | 19.02.2016 | 01.05.2016 | geändert | 2016/2-13 |
 | § 7 Abs. 1, Tabelle, "Kreis I, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 23.10.2017 | 01.01.2018 | geändert | 2017/9-20 |
+| § 7 Abs. 1, Tabelle, "Kreis II, Bezirk: Aarau" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 16.11.2020 | 01.01.2021 | geändert | 2020/15-25 |
 | § 7 Abs. 1, Tabelle, "Kreis XV, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 11.01.2016 | 01.03.2016 | geändert | 2016/1-10 |
 | § 7 Abs. 1, Tabelle, "Kreis XVI, Bezirk: Zofingen" / "Anzahl Friedensrichterinnen beziehungsweise Friedensrichter" | 09.12.2019 | 01.03.2020 | geändert | 2020/1-09 |
 
