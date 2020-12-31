@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "170.600"
 title: "Finanz- und Lastenausgleichgesetz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.600/versions/3954/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/170.600/versions/6830/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4635"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanz- und Lastenausgleichgesetz
 
 (FiLaG)
 
-Vom 6. Juni 2007 (Stand 1. Januar 2017)
+Vom 6. Juni 2007 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -45,7 +45,7 @@ beschliesst:
 
 <sup>1</sup> Das Ressourcenpotenzial einer Gemeinde ist der Wert seiner fiskalisch ausschöpfbaren Ressourcen.
 
-<sup>2</sup> Das Ressourcenpotenzial entspricht den auf die Gemeinden entfallenden Anteilen an der Einkommens-, Quellen-, Vermögens-, progressiven Gewinn-, Kapital-, Grundstück- und Grundstückgewinnsteuer gemäss §§ 228 bis 228b des Gesetzes über die direkten Steuern vom 12. April 2000.
+<sup>2</sup> Das Ressourcenpotenzial entspricht den auf die Gemeinden entfallenden Anteilen an der Einkommens-, Quellen-, Vermögens-, Gewinn-, Kapital-, Grundstück- und Grundstückgewinnsteuer gemäss §§ 228 bis 228b des Gesetzes über die direkten Steuern (Steuergesetz, StG) vom 12. April 2000[^2]. \*
 
 <sup>3</sup> Der Regierungsrat setzt jährlich das Ressourcenpotenzial jeder Gemeinde aufgrund der Zahlen der letzten beiden verfügbaren Rechnungsjahre für das Folgejahr fest.
 
@@ -117,7 +117,7 @@ Der Regierungsrat legt im Einvernehmen mit den Gemeinderäten von Riehen und Bet
 
 ###### § 13 Änderung geltenden Rechts
 
-<sup>1</sup> Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^2] wird wie folgt geändert:[^3]
+<sup>1</sup> Das Gesetz über die direkten Steuern (Steuergesetz) vom 12. April 2000[^3] wird wie folgt geändert:[^4]
 
 ###### § 14 Wirksamkeit
 
@@ -140,12 +140,14 @@ KB 09.06.2007
 | 21.09.2016 | 01.01.2017 | § 9 Abs. 4 | eingefügt | KB 24.09.2016 |
 | 21.09.2016 | 01.01.2017 | § 9a | eingefügt | KB 24.09.2016 |
 | 21.09.2016 | 01.01.2017 | § 11a | eingefügt | KB 24.09.2016 |
+| 15.04.2026 | 01.01.2021 | § 3 Abs. 2 | geändert | KB 18.04.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.06.2007 | 01.01.2008 | Erstfassung | KB 09.06.2007 |
+| § 3 Abs. 2 | 15.04.2026 | 01.01.2021 | geändert | KB 18.04.2026 |
 | § 7 Abs. 1 | 21.09.2016 | 01.01.2017 | geändert | KB 24.09.2016 |
 | § 9 | 21.09.2016 | 01.01.2017 | Titel geändert | KB 24.09.2016 |
 | § 9 Abs. 1 | 21.09.2016 | 01.01.2017 | geändert | KB 24.09.2016 |
@@ -156,5 +158,6 @@ KB 09.06.2007
 | § 11a | 21.09.2016 | 01.01.2017 | eingefügt | KB 24.09.2016 |
 
 [^1]: SG 111.100.
-[^2]: SG 640.100.
-[^3]: § 13: Diese Änderungen werden hier nicht abgedruckt.
+[^2]: SG 640.100
+[^3]: SG 640.100.
+[^4]: § 13: Diese Änderungen werden hier nicht abgedruckt.
