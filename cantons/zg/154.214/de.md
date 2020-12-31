@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.214"
 title: "Verordnung über die Arbeitszeit"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/109408/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193062/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20547"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Arbeitszeit
 (Arbeitszeitverordnung)
-Vom 4. Oktober 2011 (Stand 1. Januar 2015)
+Vom 4. Oktober 2011 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 30 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz) vom 1. September 19941),
@@ -286,8 +286,13 @@ steht der höhere Ferienanspruch bis zum Ende des Kalenderjahres zu, in
 welchem sie das 20. Altersjahr erfüllen.
 4
 Beträgt der Arbeitsausfall einer Mitarbeiterin oder eines Mitarbeiters wegen Krankheit, Unfall oder freiwilliger gemeinnütziger Dienstleistung mehr
-als drei Monate im Kalenderjahr, so kürzt die zuständige Direktion die Ferien für jeden vollen Monat der Verhinderung um einen Zwölftel bis auf maximal die Hälfte des Anspruchs. Mutterschaftsurlaub, obligatorische Dienstleistungen und Beförderungsdienste haben keine Kürzung der Ferien zur
-Folge.
+als drei Monate im Kalenderjahr, so kürzt die zuständige Stelle unter Vorbehalt von Abs. 5 die Ferien für jeden vollen Monat der Verhinderung um
+einen Zwölftel bis auf maximal die Hälfte des Anspruchs. *
+5
+Folgende Arbeitsausfälle haben keine Kürzung der Ferien zur Folge: *
+a) obligatorische Dienstleistungen und Beförderungsdienste;
+b) Mutterschaftsurlaub;
+c) Vaterschaftsurlaub.
 § 21
 Bezug
 1
@@ -299,14 +304,17 @@ zusammenhängend bezogen werden.
 3
 Grundsätzlich dürfen höchstens 10 Ferientage bis Ende April des folgenden Jahres übertragen werden. Beim Vorliegen besonderer Gründe kann die
 Amtsleitung Ausnahmen bewilligen.
+
+7
+
+154.214
 4
+
 Für nicht bezogene Ferien wird keine Entschädigung ausgerichtet, ausgenommen bei Beendigung des Arbeitsverhältnisses, wenn die Ferien aus
 betrieblichen Gründen, wegen Krankheit oder Unfall nicht mehr vor Ablauf
 der Kündigungsfrist oder der Vertragsdauer bezogen werden können bzw.
 konnten.
-7
 
-154.214
 7. Urlaub
 § 22
 Mutterschaftsurlaub
@@ -332,22 +340,28 @@ e) für die Teilnahme an der Trauerfeier von Arbeitskolleginnen und
 -kollegen oder anderen sehr nahestehenden Personen: 1/2 Tag;
 f)
 für den eigenen Wohnungsumzug: 1 Tag;
-g) als Vater bei der Geburt seines Kindes: 5 Tage;
+g) * …
 h) als Mutter oder Vater im Zusammenhang mit der Adoption eines Kindes: 5 Tage.
 2
 Die bezahlte Zeit bemisst sich jeweils nach der dem Beschäftigungsgrad
 entsprechenden täglichen Sollarbeitszeit gemäss § 5.
-§ 25
-Bewilligung von Urlaub
-1
-Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- und das Verwaltungsgericht beim Vorliegen besonderer
-Umstände Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen.
-
 8
 
 154.214
+§ 24a *
+Vaterschaftsurlaub
+1
+Der Mitarbeiter, der im Zeitpunkt der Geburt eines Kindes dessen rechtlicher Vater ist oder dies innerhalb der folgenden sechs Monate wird, hat Anspruch auf einen bezahlten Vaterschaftsurlaub von zwei Wochen.
 2
-
+Der Vaterschaftsurlaub muss innert sechs Monaten nach der Geburt des
+Kindes bezogen werden.
+3
+Er kann wochen- oder tageweise bezogen werden.
+§ 25
+Bewilligung von Urlaub
+1
+Soweit kein Anspruch auf bezahlten Urlaub besteht, können die Amtsleitung bzw. das Ober- oder das Verwaltungsgericht beim Vorliegen besonderer Umstände, namentlich zum Zwecke der Betreuung kranker oder verunfallter Angehöriger, Urlaub bis zu höchstens 10 Arbeitstagen pro Kalenderjahr bewilligen. *
+2
 Über die Gewährung eines Urlaubes von längerer Dauer entscheiden die
 Direktionen bzw. das Ober- und das Verwaltungsgericht. Der Entscheid ist
 dem Personalamt mitzuteilen.
@@ -368,6 +382,10 @@ Der Regierungsrat kann für Einzelpersonen oder Personengruppen Ausnahmen bewill
 3
 Wird nach festen Arbeitszeiten gearbeitet, kann mit Zustimmung der Direktion auf eine zusätzliche Arbeitszeiterfassung verzichtet werden. Besonderheiten wie Überstundenarbeit, bezahlte Absenzen (Ferien, Krankheit,
 Unfall, Weiterbildung usw.) und dergleichen sind jedoch aufzeichnungspflichtig.
+
+9
+
+154.214
 § 27
 Leistungserfassung
 1
@@ -381,12 +399,7 @@ Verantwortlichkeiten
 1
 Die Mitarbeitenden sind für die wahrheitsgetreue Aufzeichnung ihrer
 Arbeitszeiten, bezahlten Absenzen und Leistungen verantwortlich. Die Aufzeichnungen sind jeden Kalendermonat abzuschliessen und deren Richtigkeit ist zu bestätigen.
-
-9
-
-154.214
 2
-
 Die Vorgesetzen sind für die Einhaltung der Arbeitszeitbestimmungen verantwortlich. Sie können jederzeit in die Zeit- und Leistungserfassung ihrer
 Mitarbeitenden Einsicht nehmen und bestätigen in der Regel monatlich die
 Kenntnisnahme.
@@ -395,32 +408,21 @@ Das Personalamt kann die für das Personalcontrolling erforderlichen Daten
 auswerten und stichprobenweise Kontrollen bezüglich der Einhaltung der
 Arbeitszeitbestimmungen durchführen.
 
-9. Schlussbestimmungen
-§ 29
-
-Änderung bisherigen Rechts1)
-
-§ 30
-Aufhebung bisherigen Rechts
-1
-Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden
-Vorschriften aufgehoben, insbesondere die folgenden Erlasse:
-a) Reglement über die Arbeitszeit vom 26. November 19962);
-b) Reglement über die Jahresarbeitszeit vom 29. November 20053).
-§ 31
-Inkrafttreten
-1
-Die Verordnung tritt am 1. Januar 2012 in Kraft.
-
-1)
-2)
-3)
+9. … *
 
 10
 
-Die Änderungen sind in den betreffenden Erlassen publiziert.
-GS 25, 431
-GS 28, 549
+§ 29 *
+
+…
+
+§ 30 *
+
+…
+
+§ 31 *
+
+…
 
 154.214
 
@@ -428,22 +430,72 @@ GS 28, 549
 Beschluss
 04.10.2011
 26.08.2014
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 01.01.2012
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
+
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Element
 Erlass
 § 3 Abs. 3
+§ 20 Abs. 4
+§ 20 Abs. 5
+§ 24 Abs. 1,
+g)
+§ 24a
+§ 25 Abs. 1
+Titel 9.
+§ 29
+§ 30
+§ 31
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 31, 301
 GS 2014/047
+GS 2020/088
+GS 2020/088
+GS 2020/088
+
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
 
 11
 
@@ -453,21 +505,66 @@ GS 2014/047
 Element
 Erlass
 § 3 Abs. 3
+§ 20 Abs. 4
+§ 20 Abs. 5
+§ 24 Abs. 1, g)
+§ 24a
+§ 25 Abs. 1
+Titel 9.
+§ 29
+§ 30
+§ 31
 
 12
 
 Beschluss
 04.10.2011
 26.08.2014
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
+15.12.2020
 
 Inkrafttreten
 01.01.2012
 01.01.2015
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Änderung
 Erstfassung
 geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 31, 301
 GS 2014/047
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
+GS 2020/088
