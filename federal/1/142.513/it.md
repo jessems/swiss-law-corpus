@@ -4,7831 +4,1072 @@ sr: "142.513"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/303"
 title: "Ordinanza del 12 aprile 2006 concernente il sistema d'informazione centrale sulla migrazione (Ordinanza SIMIC)"
 lang: "it"
-version: "2020-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20200401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-303-20200401-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/303/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2006-303-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza
-concernente il sistema d’informazione centrale
-sulla migrazione
-
 142.513
+
+Ordinanza<br>concernente il sistema d’informazione centrale <br>sulla migrazione
 
 (Ordinanza SIMIC)
-del 12 aprile 2006 (Stato 1° aprile 2020)
+
+del 12 aprile 2006 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
-vista la legge federale del 20 giugno 20031 sul sistema d’informazione per il settore
-degli stranieri e dell’asilo (LSISA),
+
+vista la legge federale del 20 giugno 2003[^1] sul sistema d’informazione per il settore degli stranieri e dell’asilo (LSISA),
+
 ordina:
 
-Sezione 1: Disposizioni generali
-Art. 1
+# Sezione 1: Disposizioni generali
 
-Oggetto
-(art. 1 LSISA)
+###### Art. 1 Oggetto (art. 1 LSISA)
 
-La presente ordinanza disciplina il trattamento dei dati personali del settore degli
-stranieri e dell’asilo nel sistema d’informazione centrale sulla migrazione (SIMIC),
-segnatamente:
-a.
+La presente ordinanza disciplina il trattamento dei dati personali del settore degli stranieri e dell’asilo nel sistema d’informazione centrale sulla migrazione (SIMIC), segnatamente:
 
-la struttura e il contenuto del SIMIC;
+- a. la struttura e il contenuto del SIMIC;
+- b. gli obblighi di notificazione;
+- c. i diritti d’accesso;
+- d. la comunicazione dei dati;
+- e. la protezione dei dati e la sicurezza informatica.
 
-b.
-
-gli obblighi di notificazione;
-
-c.
-
-i diritti d’accesso;
-
-d.
-
-la comunicazione dei dati;
-
-e.
-
-la protezione dei dati e la sicurezza informatica.
-
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Nella presente ordinanza s’intende per:
-a.
-
-dati del settore degli stranieri: i dati personali trattati nell’ambito dei compiti
-previsti dagli atti normativi seguenti:
-1.2 la legge federale del 16 dicembre 20053 sugli stranieri e la loro integrazione (LStrI)4,
-
-RU 2006 1945
-1
-RS 142.51
-2
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-3
-RS 142.20
-4
-Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle
-pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto
-conto in tutto il presente testo.
 
-1
+- a.
+  dati del settore degli stranieri: i dati personali trattati nell’ambito dei compiti previsti dagli atti normativi seguenti:
+  - 1.[^2] la legge federale del 16 dicembre 2005[^3] sugli stranieri e la loro integrazione (LStrI)[^4],
+  - 2.[^5] la legge del 20 giugno 2014[^6] sulla cittadinanza (LCit),
+  - 3. l’accordo del 21 giugno 1999[^7] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone,
+  - 4. l’accordo del 21 giugno 2001[^8] di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (AELS),
+  - 5.[^9] gli Accordi di associazione alla normativa di Schengen e di Dublino; tali accordi sono menzionati nell’allegato 4,
+  - [tab] 6.[^10] l’accordo del 25 febbraio 2019[^11] tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord sui diritti dei cittadini in seguito al recesso del Regno Unito dall’Unione europea e dall’Accordo sulla libera circolazione delle persone;
+- b.
+  dati del settore dell’asilo: i dati personali trattati nell’ambito dei compiti previsti dagli atti normativi seguenti:
+  - 1. la legge del 26 giugno 1998[^12] sull’asilo (LAsi),
+  - 2. la convenzione del 28 luglio 1951[^13] sullo statuto dei rifugiati,
+  - 3. la convenzione del 28 settembre 1954[^14] sullo statuto degli apolidi,
+  - 4.[^15] gli Accordi di associazione alla normativa di Dublino;
+- c. stranieri: le persone del settore degli stranieri e dell’asilo;
+- d. sparizione: una persona del settore dell’asilo è considerata sparita se non si è annunciata presso il pertinente Cantone di attribuzione o se non è più raggiungibile al suo domicilio durante la procedura d’asilo;
+- e. ricomparsa: si tratta di ricomparsa quando una persona del settore dell’asilo, considerata sparita, si annuncia nuovamente presso le autorità cantonali competenti oppure è nuovamente raggiungibile al suo domicilio durante la procedura d’asilo.
 
-142.513
+# Sezione 2: Struttura e contenuto del SIMIC
 
-Migrazione
+###### Art. 3 Struttura del SIMIC
 
-2.5 la legge del 20 giugno 20146 sulla cittadinanza (LCit),
-3. l’accordo del 21 giugno 19997 tra la Confederazione Svizzera, da una
-parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone,
-4. l’accordo del 21 giugno 20018 di emendamento della Convenzione istitutiva dell’Associazione europea di libero scambio (AELS),
-5.9 gli Accordi di associazione alla normativa di Schengen e di Dublino; tali accordi sono menzionati nell’allegato 4;
-b.
+<sup>1</sup>
 
-dati del settore dell’asilo: i dati personali trattati nell’ambito dei compiti previsti dagli atti normativi seguenti:
-1. la legge del 26 giugno 199810 sull’asilo (LAsi),
-2. la convenzione del 28 luglio 195111 sullo statuto dei rifugiati,
-3. la convenzione del 28 settembre 195412 sullo statuto degli apolidi,
-4.13 gli Accordi di associazione alla normativa di Dublino;
+Il SIMIC comprende i sottosistemi seguenti:
 
-c.
+- a.[^16] ...
+- b. un sistema automatizzato degli incarti personali e della documentazione (eDossier).
 
-stranieri: le persone del settore degli stranieri e dell’asilo;
+<sup>2</sup> Una ricerca nel SIMIC conduce a una consultazione on line all’interno del sistema di ricerca informatizzato di polizia (RIPOL).[^17]
 
-d.
+<sup>3</sup> Per la fatturazione il SIMIC dispone di un’interfaccia con il sistema d’informazioni finanziarie utilizzato dalla Segreteria di Stato della migrazione (SEM).[^18]
 
-sparizione: una persona del settore dell’asilo è considerata sparita se non si è
-annunciata presso il pertinente Cantone di attribuzione o se non è più raggiungibile al suo domicilio durante la procedura d’asilo;
+###### Art. 4 Contenuto del SIMIC (art. 4 LSISA)
 
-e.
+<sup>1</sup>
 
-ricomparsa: si tratta di ricomparsa quando una persona del settore dell’asilo,
-considerata sparita, si annuncia nuovamente presso le autorità cantonali
-competenti oppure è nuovamente raggiungibile al suo domicilio durante la
-procedura d’asilo.
+Il SIMIC consta di due parti:
 
-Sezione 2: Struttura e contenuto del SIMIC
-Art. 3
+- a. una generale con i dati di base, accessibile a tutti gli utenti che dispongono di un diritto d’accesso;
+- b. una speciale, ai cui dati le autorità o i terzi incaricati hanno accesso in funzione dei loro compiti legali (profili utente).
 
-Struttura del SIMIC
+<sup>2</sup>
 
-1 Il SIMIC comprende i sottosistemi seguenti:
+La parte generale con i dati di base comprende i dati personali delle categorie seguenti:
 
-a.14 ...
+- a. generalità dell’interessato (cognomi, nomi, appellativi, data di nascita, sesso, cittadinanza, stato civile);
+- b. numero personale;
+- c.[^19] numero d’assicurato di cui all’articolo 50*c* della legge federale del 20 dicembre 1946[^20] sull’assicurazione per la vecchiaia e per i superstiti (numero d’assicurato AVS).
 
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
+<sup>3</sup> L’allegato 1 elenca in modo esaustivo i dati contenuti nel SIMIC e determina le autorizzazioni per la consultazione e il trattamento dei dati.[^21]
 
-2
+<sup>4</sup> ...[^22]
 
-Nuovo testo giusta l’all. n. II 3 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal
-1° gen. 2018 (RU 2016 2577).
-RS 141.0
-RS 0.142.112.681
-RS 0.632.31
-Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-RS 142.31
-RS 0.142.30
-RS 0.142.40
-Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Abrogata dall’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti
-e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
+# Sezione 3: Obblighi di notificazione
 
-Ordinanza SIMIC
+###### Art. 5[^23] Notificazioni delle autorità cantonali e comunali (art. 7 cpv. 1 e 4 LSISA)
 
-b.
+<sup>1</sup>
 
-142.513
+Le autorità cantonali e comunali competenti in materia di stranieri nonché le autorità cantonali e comunali preposte al mercato del lavoro notificano immediatamente:
 
-un sistema automatizzato degli incarti personali e della documentazione
-(eDossier).
+- a. i permessi di soggiorno di breve durata o i permessi iniziali di dimora rilasciati nonché i rinnovi, le proroghe, i cambiamenti o le revoche degli stessi e le decisioni preliminari in materia di mercato del lavoro;
+- b. le trasformazioni dei permessi di soggiorno di breve durata;
+- c. l’inizio di un impiego nonché il cambiamento di impiego o di professione nel Cantone;
+- d. i licenziamenti annunciati dai datori di lavoro;
+- e. gli arrivi, i trasferimenti e le partenze degli stranieri;
+- f. i rilasci di nuovi permessi di domicilio;
+- g. la proroga dei termini di controllo dei libretti per stranieri titolari di un permesso di domicilio e gli altri dati che essi contengono;
+- h. le nascite e i decessi;
+- i. le adozioni;
+- j. le naturalizzazioni ordinarie, gli accertamenti del diritto di cittadinanza e gli annullamenti;
+- k. i cambiamenti e le rettifiche d’identità;
+- l. gli indirizzi dei datori di lavoro che hanno presentato domanda per un permesso;
+- m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge dell’8 ottobre 1999<sup>[^24]</sup> sui lavoratori distaccati in Svizzera nonché gli altri lavoratori dipendenti o indipendenti che non necessitano di un permesso di dimora o un permesso di soggiorno di breve durata;
+- n. la sparizione e la ricomparsa di persone del settore dell’asilo.
 
-2 Una ricerca nel SIMIC conduce a una consultazione on line all’interno del sistema
-di ricerca informatizzato di polizia (RIPOL).15
-3 Per la fatturazione il SIMIC dispone di un’interfaccia con il sistema d’informazioni
+<sup>2</sup> Le autorità cantonali e comunali di aiuto sociale notificano la sparizione e la ricomparsa di persone del settore dell’asilo.
 
-finanziarie utilizzato dalla Segreteria di Stato della migrazione (SEM).16
-Art. 4
+###### Art. 6 Notificazioni di altre autorità (art. 7 cpv. 1 e 2 LSISA)<sup>[^25]</sup>
 
-Contenuto del SIMIC
-(art. 4 LSISA)
+<sup>1</sup>
 
-1 Il SIMIC consta di due parti:
-
-a.
-
-una generale con i dati di base, accessibile a tutti gli utenti che dispongono
-di un diritto d’accesso;
-
-b.
-
-una speciale, ai cui dati le autorità o i terzi incaricati hanno accesso in funzione dei loro compiti legali (profili utente).
-
-2 La parte generale con i dati di base comprende i dati personali delle categorie
-seguenti:
-
-a.
-
-generalità dell’interessato (cognomi, nomi, appellativi, data di nascita, sesso,
-cittadinanza, stato civile);
-
-b.
-
-numero personale;
-
-c.17
-
-numero d’assicurato di cui all’articolo 50c della legge federale del
-20 dicembre 194618 sull’assicurazione per la vecchiaia e per i superstiti
-(numero d’assicurato AVS).
-
-3 L’allegato 1 elenca in modo esaustivo i dati contenuti nel SIMIC e determina le
-
-autorizzazioni per la consultazione e il trattamento dei dati.19
-4 ...20
-
-15
-
-16
-17
-18
-19
-20
-
-Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
-Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore
-dal 1° gen. 2008 (RU 2007 6719).
-RS 831.10
-Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020
-(RU 2020 933).
-Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5615). Abrogato dal n. I dell’O del
-1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1453).
-
-3
-
-142.513
-
-Migrazione
-
-Sezione 3: Obblighi di notificazione
-Art. 521
-
-Notificazioni delle autorità cantonali e comunali
-(art. 7 cpv. 1 e 4 LSISA)
-
-1 Le autorità cantonali e comunali competenti in materia di stranieri nonché le auto-
-
-rità cantonali e comunali preposte al mercato del lavoro notificano immediatamente:
-a.
-
-i permessi di soggiorno di breve durata o i permessi iniziali di dimora rilasciati nonché i rinnovi, le proroghe, i cambiamenti o le revoche degli stessi e
-le decisioni preliminari in materia di mercato del lavoro;
-
-b.
-
-le trasformazioni dei permessi di soggiorno di breve durata;
-
-c.
-
-l’inizio di un impiego nonché il cambiamento di impiego o di professione
-nel Cantone;
-
-d.
-
-i licenziamenti annunciati dai datori di lavoro;
-
-e.
-
-gli arrivi, i trasferimenti e le partenze degli stranieri;
-
-f.
-
-i rilasci di nuovi permessi di domicilio;
-
-g.
-
-la proroga dei termini di controllo dei libretti per stranieri titolari di un permesso di domicilio e gli altri dati che essi contengono;
-
-h.
-
-le nascite e i decessi;
-
-i.
-
-le adozioni;
-
-j.
-
-le naturalizzazioni ordinarie, gli accertamenti del diritto di cittadinanza e gli
-annullamenti;
-
-k.
-
-i cambiamenti e le rettifiche d’identità;
-
-l.
-
-gli indirizzi dei datori di lavoro che hanno presentato domanda per un permesso;
-
-m. i lavoratori dipendenti distaccati ai sensi dell’articolo 1 della legge
-dell’8 ottobre 199922 sui lavoratori distaccati in Svizzera nonché gli altri lavoratori dipendenti o indipendenti che non necessitano di un permesso di
-dimora o un permesso di soggiorno di breve durata;
-n.
-
-la sparizione e la ricomparsa di persone del settore dell’asilo.
-
-2 Le autorità cantonali e comunali di aiuto sociale notificano la sparizione e la
-
-ricomparsa di persone del settore dell’asilo.
-
-21
-22
-
-4
-
-Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019
-(RU 2019 1453).
-RS 823.20
-
-Ordinanza SIMIC
-
-Art. 6
-
-142.513
-
-Notificazioni di altre autorità
-(art. 7 cpv. 1 e 2 LSISA)23
-
-1 Le autorità menzionate qui sotto notificano i dati seguenti:24
-
-a.25 la Segreteria di Stato del Dipartimento federale degli affari esteri (DFAE), le
-rappresentanze e le missioni svizzere all’estero: conformemente alle istruzioni della SEM, i dati personali relativi al rilascio di visti, nella misura in
-cui tali dati siano necessari per l’adempimento dei compiti secondo la LStrI
-26e gli Accordi di associazione alla normativa di Schengen;
-b.
-
-i posti di confine: i dati personali concernenti il respingimento e il rilascio di
-visti in via eccezionale. La SEM27 emana le pertinenti istruzioni;
-
-c.
-
-le autorità federali e cantonali competenti: gli elenchi di stranieri per i quali
-è necessario un esame approfondito dell’eventuale domanda d’entrata o di
-dimora.
-
-2 La SEM può ricevere notificazioni concernenti stranieri che hanno lasciato la
-
-Svizzera o la cui dimora è ignota e che non adempiono i loro obblighi di diritto
-pubblico o alimentari.
-Art. 6a28
-
-Dati relativi alla procedura di notificazione ai fini dell’esercizio di
-un’attività lucrativa di breve durata
-
-1 Se la notifica secondo l’articolo 6 della legge dell’8 ottobre 199929 sui lavoratori
-distaccati o l’articolo 9 capoverso 1bis dell’ordinanza del 22 maggio 200230 sull’introduzione della libera circolazione delle persone è effettuata on line, i relativi dati
-personali sono registrati in una memoria intermedia sui server del Dipartimento
-federale di giustizia e polizia (DFGP) e in seguito trasferiti nel SIMIC.
-2 I dati registrati nella memoria intermedia che non sono stati aggiornati da due anni
-
-sono distrutti automaticamente.
-Art. 7
-
-Procedura di notificazione e registrazione dei dati
-(art. 7 cpv. 1 LSISA)
-
-1 I dati personali possono essere notificati:
-
-a.
-23
-24
-25
-26
-27
-
-28
-29
-30
-
-on line, tramite terminali di dati collegati all’ordinatore;
-Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017
-(RU 2017 2177).
-RS 142.20
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1°
-gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo
-testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-RS 823.20
-RS 142.203
-
-5
-
-142.513
-
-Migrazione
-
-b.
-
-a lotti, su supporti elettronici di dati (ad es. banda magnetica);
-
-c.
-
-sotto forma cartacea, su moduli di notificazione.
-
-2 La SEM determina a quali condizioni i dati personali possono essere notificati per
-
-via informatica e indica i controlli da eseguire prima della loro notificazione on line
-(prova di plausibilità).
-3 Esso registra immediatamente i dati notificati nel SIMIC.31
-
-Art. 832
-
-Dati relativi a ricorsi
-(art. 8 LSISA)
-
-Il Tribunale amministrativo federale annuncia periodicamente in forma elettronica
-alla SEM i dati concernenti il deposito e l’evasione dei ricorsi.
-
-Sezione 4: Accesso al SIMIC
-Art. 9
-
-Dati del settore degli stranieri
-(art. 9 cpv. 1 LSISA)
-
-La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo
-ai dati del settore degli stranieri:
-
-31
-32
-
-33
-34
-35
-
-36
-
-6
-
-a.
-
-le autorità cantonali e comunali competenti in materia di stranieri, le autorità
-cantonali e comunali di polizia e quelle cantonali e comunali preposte al
-mercato del lavoro e alla cittadinanza per l’adempimento dei loro compiti in
-materia di stranieri, nonché le autorità cantonali e comunali di polizia per
-l’identificazione delle persone;
-
-b.
-
-i seguenti servizi dell’Ufficio federale di polizia (fedpol):
-1.33 il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della
-Svizzera conformemente alla legge federale del 21 marzo 199734 sulle
-misure per la salvaguardia della sicurezza interna (LMSI),
-2.35 il servizio incaricato della gestione del RIPOL: esclusivamente per
-l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200836,
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-RS 120
-Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-RS 361.0
-
-Ordinanza SIMIC
-
-142.513
-
-3.37 i servizi competenti in materia di corrispondenza Interpol e la Divisione
-Centrale operativa: esclusivamente per l’identificazione delle persone
-nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con
-l’Ufficio europeo di polizia (Europol) nonché per l’esame delle misure
-di respingimento a tutela della sicurezza interna e esterna della Svizzera,
-4.38 i servizi competenti della Polizia giudiziaria federale: esclusivamente:
-– per l’identificazione delle persone in relazione con l’assistenza
-amministrativa, in occasione di inchieste della polizia di sicurezza
-e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
-– per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
-5. il servizio competente in materia di documenti e di ricerche di persone
-scomparse: esclusivamente per le ricerche concernenti la dimora delle
-persone,
-6.39 il servizio incaricato della gestione dell’AFIS: esclusivamente per
-l’identificazione di persone ai sensi dell’articolo 102 capoverso 1
-LStrI40,
-7. il servizio competente presso la SEM di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e
-l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi
-compiti legali nella lotta contro il riciclaggio di denaro, la criminalità
-organizzata e il finanziamento del terrorismo di cui all’articolo 23 della
-legge federale del 10 ottobre 199741 sul riciclaggio di denaro;
-c.42 i seguenti servizi dell’Ufficio federale di giustizia:
-1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 198143 sull’assistenza internazionale in materia penale,
-2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi
-della legge federale del 21 dicembre 200744 sul rapimento internazionale
-dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti (LF-RMA);
-
-37
-38
-39
-40
-41
-42
-43
-44
-
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei
-testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-RS 142.20
-RS 955.0
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-RS 351.1
-RS 211.222.32
-
-7
-
-142.513
-
-Migrazione
-
-d.45 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
-e.
-
-i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie
-di confine: per l’esecuzione dei controlli delle persone e il rilascio di visti in
-via eccezionale;
-
-f.
-
-le rappresentanze e le missioni svizzere all’estero: per l’esame delle richieste
-di visto e per l’adempimento dei compiti nell’ambito della legislazione svizzera in materia di cittadinanza;
-
-g.46 il Segretariato di Stato, la Direzione politica e la Direzione consolare del
-DFAE: per l’esame e la decisione relativi alle richieste di visto nella sfera di
-competenze del Dipartimento;
-h.
-
-la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero d’assicurato AVS;
-
-i.
-
-le autorità fiscali cantonali: per l’adempimento dei loro compiti in materia di
-riscossione dell’imposta alla fonte;
-
-j.
-
-le Commissioni tripartite previste quali organi di controllo nell’articolo 7
-capoverso 1 lettera b della legge dell’8 ottobre 199947 sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11
-dell’ordinanza del 21 maggio 200348 sui lavoratori distaccati in Svizzera;
-
-k.49 gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile
-e l’Ufficio federale dello stato civile: per l’identificazione delle persone in
-relazione con fatti di stato civile, per la preparazione della celebrazione del
-matrimonio o della registrazione dell’unione domestica, nonché per evitare
-l’elusione del diritto in materia di stranieri secondo gli articoli 97a capoverso 1 del Codice civile50 e 6 capoverso 2 della legge del 18 giugno 200451
-sull’unione domestica registrata;
-l.
-
-gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati:
-esclusivamente per garantire l’aiuto sociale giusta la LAsi52;
-
-m.53 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
-del 23 giugno 200654 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS;
-45
-46
-
-47
-48
-49
-50
-51
-52
-53
-54
-
-8
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-Nuovo testo giusta l’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione
-visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014
-(RU 2014 3).
-RS 823.20
-RS 823.201
-Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-RS 210
-RS 211.231
-RS 142.31
-Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore
-dal 1° gen. 2008 (RU 2007 6719).
-RS 431.02
-
-Ordinanza SIMIC
-
-142.513
-
-n.55 il Servizio delle attività informative della Confederazione (SIC): esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo
-l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 201556
-sulle attività informative (LAIn), nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit57,
-della LStrI e della LAsi;
-o.58 l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi
-compiti:
-1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e
-sull’acquisto di prestazioni di imprese con sede all’estero da parte di
-beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto)
-e nell’ambito dell’applicazione dell’imposta preventiva,
-2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di
-assistenza amministrativa e giudiziaria;
-p.59 l’Amministrazione federale delle dogane (AFD), per l’adempimento dei suoi
-compiti:
-1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
-2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
-q.60 ...
-r.61 l’Ufficio federale delle assicurazioni sociali: per l’adempimento dei suoi
-compiti:
-1. in veste di autorità competente in materia di assistenza amministrativa
-conformemente all’articolo 76 paragrafo 2 del regolamento (CE)
-n. 883/200462;
-2. in veste di organismo di collegamento per l’attuazione dell’assistenza
-amministrativa in materia di prestazioni familiari conformemente agli
-articoli 67–69 del regolamento (CE) n. 883/2004.
-
-55
-56
-57
-58
-59
-60
-61
-62
-
-Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il n. I
-dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-RS 121
-RS 141.0
-Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I
-dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
-Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del
-21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
-Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004
-relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004,
-pag. 1; modificato da ultimo dal Regolamento (UE) n. 1372/2013, GU L 346 del
-20.12.2013, pag. 27.
-
-9
-
-142.513
-Art. 10
-
-Migrazione
-
-Dati del settore dell’asilo
-(art. 9 cpv. 2 LSISA)
-
-La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo
-ai dati del settore dell’asilo:
-
-63
-64
-
-65
-66
-67
-
-10
-
-a.
-
-le autorità cantonali e comunali competenti in materia di stranieri, le autorità
-cantonali e comunali di polizia, gli uffici di coordinamento nel settore
-dell’asilo e dei rifugiati e le autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei loro compiti nel settore dell’asilo,
-nonché le autorità cantonali e comunali di polizia per l’identificazione delle
-persone;
-
-b.
-
-i seguenti servizi di fedpol:
-1.63 il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della
-Svizzera conformemente alla LMSI,
-2.64 il servizio incaricato della gestione del RIPOL: esclusivamente per
-l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 200865,
-3. i servizi competenti in materia di corrispondenza Interpol nonché la
-centrale d’intervento: esclusivamente per l’identificazione delle persone
-in relazione con compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito
-della cooperazione con l’Ufficio europeo di polizia (Europol),
-4.66 i servizi competenti della Polizia giudiziaria federale: esclusivamente:
-– per l’identificazione delle persone in relazione con l’assistenza
-amministrativa, in occasione di inchieste della polizia di sicurezza
-e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
-– per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
-5. il servizio competente in materia di documenti e di ricerche di persone
-scomparse: esclusivamente per le ricerche concernenti la dimora delle
-persone,
-6. il servizio incaricato della gestione dell’AFIS: esclusivamente per
-l’identificazione di persone ai sensi dell’articolo 99 LAsi67,
-7. il servizio competente presso l’Ufficio di comunicazione in materia di
-riciclaggio di denaro: esclusivamente per l’identificazione delle persone
-
-Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-RS 361.0
-Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei
-testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
-RS 142.31
-
-Ordinanza SIMIC
-
-142.513
-
-e l’accertamento del loro statuto di dimora effettuati nell’ambito dei
-suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23
-della legge federale del 10 ottobre 199768 sul riciclaggio di denaro;
-c.69 i seguenti servizi dell’Ufficio federale di giustizia:
-1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 198170 sull’assistenza internazionale in materia penale,
-2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi
-della LF-RMA71;
-d.72 il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
-e.
-
-i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie
-di confine: per l’esecuzione dei controlli delle persone e il rilascio di visti in
-via eccezionale;
-
-f.
-
-il Controllo federale delle finanze: per la vigilanza finanziaria;
-
-g.
-
-la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero d’assicurato AVS;
-
-h.
-
-le autorità fiscali cantonali: per i loro compiti in materia di riscossione
-dell’imposta alla fonte;
-
-i.73 gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile
-e l’Ufficio federale dello stato civile per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del
-matrimonio o della registrazione dell’unione domestica, nonché per evitare
-l’elusione del diritto in materia di stranieri secondo gli articoli 97a capoverso 1 del Codice civile74 e 6 capoverso 2 della legge federale del
-18 giugno 200475 sull’unione domestica registrata;
-j.76 i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge
-del 23 giugno 200677 sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS;
-
-68
-69
-70
-71
-72
-
-73
-74
-75
-76
-77
-
-RS 955.0
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-RS 351.1
-RS 211.222.32
-Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di
-ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria
-federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 3061).
-RS 210
-RS 211.231
-Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RU 2007 6719).
-RS 431.02
-
-11
-
-142.513
-
-Migrazione
-
-k.78 il SIC: esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn79, nonché per adempiere i
-suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai
-sensi della LCit80, della LStrI81 e della LAsi;
-l.82 l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi
-compiti:
-1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e
-sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e
-nell’ambito dell’applicazione dell’imposta preventiva,
-2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di
-assistenza amministrativa e giudiziaria;
-m.83 l’AFD, per l’adempimento dei suoi compiti:
-1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
-2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
-n.84 ...
-o.85 le rappresentanze svizzere all’estero e le missioni: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
-p.86 la Segreteria di Stato, la Direzione politica e la Direzione consolare del
-DFAE: per la verifica dell’esistenza di una procedura d’asilo concernente un
-richiedente.
-Art. 11
-
-Concessione dell’accesso a terzi incaricati
-(art. 11 LSISA)
-
-1 La SEM esamina se i terzi incaricati di cui all’articolo 11 LSISA rispettano le
-
-prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
-2 L’esame
-
-è effettuato nell’ambito della procedura di conferimento dei diritti
-d’accesso e mettendo a repertorio le interrogazioni. I dati repertoriati possono essere
-
-78
-79
-80
-81
-82
-83
-84
-85
-86
-
-12
-
-Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305 Nuovo testo giusta il n. I
-dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
-RS 121
-RS 141.0
-RS 142.20
-Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
-Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I
-dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
-Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del
-21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
-Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
-
-Ordinanza SIMIC
-
-142.513
-
-analizzati saltuariamente o in presenza di sospetti. La SEM può chiedere ai terzi
-incaricati di fornire informazioni in merito alle misure di sicurezza adottate.
-3 La SEM determina segnatamente:
-
-a.
-
-i dati di cui necessita il terzo incaricato per l’adempimento dei suoi compiti
-legali;
-
-b.
-
-in che modo possono essere utilizzati i dati personali;
-
-c.
-
-chi può trattare i dati personali;
-
-d.
-
-come vanno protetti i dati personali.
-
-4 Esso può limitare o revocare i diritti d’accesso se il terzo incaricato non rispetta le
-prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
-
-Art. 12
-
-Concessione dell’accesso
-(art. 10 LSISA)
+Le autorità menzionate qui sotto notificano i dati seguenti:[^26]
+
+- a.[^27] la Segreteria di Stato del Dipartimento federale degli affari esteri (DFAE), le rappresentanze e le missioni svizzere all’estero: conformemente alle istruzioni della SEM, i dati personali relativi al rilascio di visti, nella misura in cui tali dati siano necessari per l’adempimento dei compiti secondo la LStrI [^28]e gli Accordi di associazione alla normativa di Schengen;
+- b. i posti di confine: i dati personali concernenti il respingimento e il rilascio di visti in via eccezionale. La SEM[^29] emana le pertinenti istruzioni;
+- c. le autorità federali e cantonali competenti: gli elenchi di stranieri per i quali è necessario un esame approfondito dell’eventuale domanda d’entrata o di dimora.
+
+<sup>2</sup> La SEM può ricevere notificazioni concernenti stranieri che hanno lasciato la Svizzera o la cui dimora è ignota e che non adempiono i loro obblighi di diritto pubblico o alimentari.
+
+###### Art. 6a[^30] Dati relativi alla procedura di notificazione ai fini dell’esercizio di un’attività lucrativa di breve durata
+
+<sup>1</sup> Se la notifica secondo l’articolo 6 della legge dell’8 ottobre 1999[^31] sui lavoratori distaccati o l’articolo 9 capoverso 1<sup>bis</sup> dell’ordinanza del 22 maggio 2002[^32] sull’introduzione della libera circolazione delle persone è effettuata on line, i relativi dati personali sono registrati in una memoria intermedia sui server del Dipartimento federale di giustizia e polizia (DFGP) e in seguito trasferiti nel SIMIC.
+
+<sup>2</sup> I dati registrati nella memoria intermedia che non sono stati aggiornati da due anni sono distrutti automaticamente.
+
+###### Art. 7 Procedura di notificazione e registrazione dei dati (art. 7 cpv. 1 LSISA)
+
+<sup>1</sup>
+
+I dati personali possono essere notificati:
+
+- a. on line, tramite terminali di dati collegati all’ordinatore;
+- b. a lotti, su supporti elettronici di dati (ad es. banda magnetica);
+- c. sotto forma cartacea, su moduli di notificazione.
+
+<sup>2</sup> La SEM determina a quali condizioni i dati personali possono essere notificati per via informatica e indica i controlli da eseguire prima della loro notificazione on line (prova di plausibilità).
+
+<sup>3</sup> Esso registra immediatamente i dati notificati nel SIMIC.[^33]
+
+###### Art. 8[^34] Dati relativi a ricorsi (art. 8 LSISA)
+
+Il Tribunale amministrativo federale annuncia periodicamente in forma elettronica alla SEM i dati concernenti il deposito e l’evasione dei ricorsi.
+
+# Sezione 4: Accesso al SIMIC
+
+###### Art. 9 Dati del settore degli stranieri (art. 9 cpv. 1 LSISA)
+
+La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo ai dati del settore degli stranieri:
+
+- a. le autorità cantonali e comunali competenti in materia di stranieri, le autorità cantonali e comunali di polizia e quelle cantonali e comunali preposte al mercato del lavoro e alla cittadinanza per l’adempimento dei loro compiti in materia di stranieri, nonché le autorità cantonali e comunali di polizia per l’identificazione delle persone;
+- b.
+  i seguenti servizi dell’Ufficio federale di polizia (fedpol):
+  - 1.[^35] il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla legge federale del 21 marzo 1997[^36] sulle misure per la salvaguardia della sicurezza interna (LMSI),
+  - 2.[^37] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 2008[^38],
+  - 3.[^39] i servizi competenti in materia di corrispondenza Interpol e la Divisione Centrale operativa: esclusivamente per l’identificazione delle persone nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con l’Ufficio europeo di polizia (Europol) nonché per l’esame delle misure di respingimento a tutela della sicurezza interna e esterna della Svizzera,
+  - 4.[^40]
+    i servizi competenti della Polizia giudiziaria federale: esclusivamente:
+    - – per l’identificazione delle persone in relazione con l’assistenza amministrativa, in occasione di inchieste della polizia di sicurezza e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
+    - – per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
+  - 5. il servizio competente in materia di documenti e di ricerche di persone scomparse: esclusivamente per le ricerche concernenti la dimora delle persone,
+  - 6.[^41] il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 102 capoverso 1 LStrI[^42],
+  - 7. il servizio competente presso la SEM di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^43] sul riciclaggio di denaro;
+  - c.[^44] i seguenti servizi dell’Ufficio federale di giustizia:
+  - 1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^45] sull’assistenza internazionale in materia penale,
+  - 2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi della legge federale del 21 dicembre 2007[^46] sul rapimento internazionale dei minori e sulle Convenzioni dell’Aia sulla protezione dei minori e degli adulti (LF-RMA);
+- d.[^47] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LStrI;
+- e. i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie di confine: per l’esecuzione dei controlli delle persone e il rilascio di visti in via eccezionale;
+- f. le rappresentanze e le missioni svizzere all’estero: per l’esame delle richieste di visto e per l’adempimento dei compiti nell’ambito della legislazione svizzera in materia di cittadinanza;
+- g.[^48] il Segretariato di Stato, la Direzione politica e la Direzione consolare del DFAE: per l’esame e la decisione relativi alle richieste di visto nella sfera di competenze del Dipartimento;
+- h. la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero d’assicurato AVS;
+- i. le autorità fiscali cantonali: per l’adempimento dei loro compiti in materia di riscossione dell’imposta alla fonte;
+- j. le Commissioni tripartite previste quali organi di controllo nell’articolo 7 capoverso 1 lettera b della legge dell’8 ottobre 1999[^49] sui lavoratori distaccati in Svizzera: per lo svolgimento dei loro compiti giusta l’articolo 11 dell’ordinanza del 21 maggio 2003[^50] sui lavoratori distaccati in Svizzera;
+- k.[^51] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile: per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^52] e 6 capoverso 2 della legge del 18 giugno 2004[^53] sull’unione domestica registrata;
+- l. gli uffici cantonali di coordinamento nel settore dell’asilo e dei rifugiati: esclusivamente per garantire l’aiuto sociale giusta la LAsi[^54];
+- m.[^55] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^56] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS;
+- n.[^57] il Servizio delle attività informative della Confederazione (SIC): esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^58] sulle attività informative (LAIn), nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^59], della LStrI e della LAsi;
+- o.[^60] l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi compiti:
+- 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e nell’ambito dell’applicazione dell’imposta preventiva,
+- 2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di assistenza amministrativa e giudiziaria;
+- p.[^61]
+  l’Amministrazione federale delle dogane (AFD), per l’adempimento dei suoi compiti:
+  - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
+  - 2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
+- q.[^62] ...
+- r.[^63]
+  l’Ufficio federale delle assicurazioni sociali: per l’adempimento dei suoi compiti:
+  - 1. in veste di autorità competente in materia di assistenza amministrativa conformemente all’articolo 76 paragrafo 2 del regolamento (CE) n. 883/2004<sup>[^64]</sup>;
+  - 2. in veste di organismo di collegamento per l’attuazione dell’assistenza amministrativa in materia di prestazioni familiari conformemente agli articoli 67–69 del regolamento (CE) n. 883/2004.
+
+###### Art. 10 Dati del settore dell’asilo (art. 9 cpv. 2 LSISA)
+
+La SEM può permettere alle autorità seguenti di accedere con procedura di richiamo ai dati del settore dell’asilo:
+
+- a. le autorità cantonali e comunali competenti in materia di stranieri, le autorità cantonali e comunali di polizia, gli uffici di coordinamento nel settore dell’asilo e dei rifugiati e le autorità cantonali e comunali preposte al mercato del lavoro per l’adempimento dei loro compiti nel settore dell’asilo, nonché le autorità cantonali e comunali di polizia per l’identificazione delle persone;
+- b.
+  i seguenti servizi di fedpol:
+  - 1.[^65] il Servizio giuridico: esclusivamente per la pronuncia di misure di respingimento per la salvaguardia della sicurezza interna ed esterna della Svizzera conformemente alla LMSI,
+  - 2.[^66] il servizio incaricato della gestione del RIPOL: esclusivamente per l’identificazione delle persone nell’ambito del controllo delle segnalazioni RIPOL ai sensi dell’ordinanza RIPOL del 15 ottobre 2008[^67],
+  - 3. i servizi competenti in materia di corrispondenza Interpol nonché la centrale d’intervento: esclusivamente per l’identificazione delle persone in relazione con compiti nel settore dello scambio intercantonale e internazionale delle informazioni di polizia, segnatamente nell’ambito della cooperazione con l’Ufficio europeo di polizia (Europol),
+  - 4.[^68]
+    i servizi competenti della Polizia giudiziaria federale: esclusivamente:
+    - – per l’identificazione delle persone in relazione con l’assistenza amministrativa, in occasione di inchieste della polizia di sicurezza e della polizia giudiziaria, nonché nell’ambito dello scambio intercantonale e internazionale delle informazioni di polizia,
+    - – per l’esame dell’idoneità di una persona per un programma di protezione dei testimoni e lo svolgimento di analisi dei rischi,
+  - 5. il servizio competente in materia di documenti e di ricerche di persone scomparse: esclusivamente per le ricerche concernenti la dimora delle persone,
+  - 6. il servizio incaricato della gestione dell’AFIS: esclusivamente per l’identificazione di persone ai sensi dell’articolo 99 LAsi[^69],
+  - 7. il servizio competente presso l’Ufficio di comunicazione in materia di riciclaggio di denaro: esclusivamente per l’identificazione delle persone e l’accertamento del loro statuto di dimora effettuati nell’ambito dei suoi compiti legali nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo di cui all’articolo 23 della legge federale del 10 ottobre 1997[^70] sul riciclaggio di denaro;
+  - c.[^71] i seguenti servizi dell’Ufficio federale di giustizia:
+  - 1. la Divisione Assistenza giudiziaria internazionale: in relazione con procedimenti di assistenza giudiziaria internazionale ai sensi della legge federale del 20 marzo 1981[^72] sull’assistenza internazionale in materia penale,
+  - 2. l’Ambito direzionale Diritto privato: in relazione con procedure ai sensi della LF-RMA[^73];
+- d.[^74] il Tribunale amministrativo federale: per l’istruzione dei ricorsi conformemente alla LAsi;
+- e. i posti di frontiera delle autorità cantonali di polizia e il Corpo delle guardie di confine: per l’esecuzione dei controlli delle persone e il rilascio di visti in via eccezionale;
+- f. il Controllo federale delle finanze: per la vigilanza finanziaria;
+- g. la Centrale di compensazione: per il chiarimento delle domande di prestazioni nonché per l’assegnazione e la verifica del numero d’assicurato AVS;
+- h. le autorità fiscali cantonali: per i loro compiti in materia di riscossione dell’imposta alla fonte;
+- i.[^75] gli uffici dello stato civile, le autorità cantonali di vigilanza sullo stato civile e l’Ufficio federale dello stato civile per l’identificazione delle persone in relazione con fatti di stato civile, per la preparazione della celebrazione del matrimonio o della registrazione dell’unione domestica, nonché per evitare l’elusione del diritto in materia di stranieri secondo gli articoli 97*a* capoverso 1 del Codice civile[^76] e 6 capoverso 2 della legge federale del 18 giugno 2004[^77] sull’unione domestica registrata;
+- j.[^78] i servizi competenti per i registri di cui all’articolo 2 capoverso 2 della legge del 23 giugno 2006[^79] sull’armonizzazione dei registri nell’ambito dell’armonizzazione dei registri e dell’aggiornamento del numero d’assicurato AVS;
+- k.[^80] il SIC: esclusivamente per l’identificazione delle persone allo scopo di individuare tempestivamente e sventare minacce per la sicurezza interna o esterna secondo l’articolo 6 capoverso 1 lettera a LAIn[^81], nonché per adempiere i suoi compiti di verifica della minaccia per la sicurezza interna o esterna ai sensi della LCit[^82], della LStrI[^83] e della LAsi;
+- l.[^84]
+  l’Amministrazione federale delle contribuzioni, per l’adempimento dei suoi compiti:
+  - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sulle prestazioni che i contribuenti effettuano a titolo oneroso sul territorio svizzero (imposta sulle prestazioni eseguite sul territorio svizzero) e sull’acquisto di prestazioni di imprese con sede all’estero da parte di beneficiari che si trovano sul territorio svizzero (imposta sull’acquisto) e nell’ambito dell’applicazione dell’imposta preventiva,
+  - 2. nell’ambito dell’esecuzione di procedimenti penali e di procedimenti di assistenza amministrativa e giudiziaria;
+- m.[^85]
+  l’AFD, per l’adempimento dei suoi compiti:
+  - 1. nell’ambito della riscossione dell’imposta sul valore aggiunto sull’importazione di beni (imposta sull’importazione),
+  - 2. nell’ambito dell’antifrode doganale per l’identificazione delle persone;
+- n.[^86] ...
+- o.[^87] le rappresentanze svizzere all’estero e le missioni: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente;
+- p.[^88] la Segreteria di Stato, la Direzione politica e la Direzione consolare del DFAE: per la verifica dell’esistenza di una procedura d’asilo concernente un richiedente.
+
+###### Art. 11 Concessione dell’accesso a terzi incaricati (art. 11 LSISA)
+
+<sup>1</sup> La SEM esamina se i terzi incaricati di cui all’articolo 11 LSISA rispettano le prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
+
+<sup>2</sup> L’esame è effettuato nell’ambito della procedura di conferimento dei diritti d’accesso e mettendo a repertorio le interrogazioni. I dati repertoriati possono essere analizzati saltuariamente o in presenza di sospetti. La SEM può chiedere ai terzi incaricati di fornire informazioni in merito alle misure di sicurezza adottate.
+
+<sup>3</sup>
+
+La SEM determina segnatamente:
+
+- a. i dati di cui necessita il terzo incaricato per l’adempimento dei suoi compiti legali;
+- b. in che modo possono essere utilizzati i dati personali;
+- c. chi può trattare i dati personali;
+- d. come vanno protetti i dati personali.
+
+<sup>4</sup> Esso può limitare o revocare i diritti d’accesso se il terzo incaricato non rispetta le prescrizioni applicabili in materia di protezione dei dati e di sicurezza informatica.
+
+###### Art. 12 Concessione dell’accesso (art. 10 LSISA)
 
 Il DFGP disciplina la procedura di conferimento dei diritti d’accesso al SIMIC.
 
-Sezione 5: Comunicazione dei dati da parte della SEM
-Art. 13
+# Sezione 5: Comunicazione dei dati da parte della SEM
 
-Ad autorità od organizzazioni per l’adempimento dei compiti legali
-(art. 13 LSISA)
+###### Art. 13 Ad autorità od organizzazioni per l’adempimento dei compiti legali (art. 13 LSISA)
 
-1 La SEM può, in un caso specifico o periodicamente, comunicare alle seguenti
+<sup>1</sup>
 
-autorità od organizzazioni, per l’adempimento dei loro compiti legali, i dati personali trattati nel SIMIC, sotto forma di serie di dati o elenchi elettronici:
-a.
+La SEM può, in un caso specifico o periodicamente, comunicare alle seguenti autorità od organizzazioni, per l’adempimento dei loro compiti legali, i dati personali trattati nel SIMIC, sotto forma di serie di dati o elenchi elettronici:
 
-le autorità di cui agli articoli 9 e 10;
+- a. le autorità di cui agli articoli 9 e 10;
+- b. i terzi incaricati giusta l’articolo 11 LSISA;
+- c. l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi[^89] alle istituzioni di soccorso autorizzate;
+- d. la Cassa di compensazione svizzera e le casse di compensazione cantonali, per l’adempimento dei loro compiti in materia di finanziamento e l’eventuale rimborso dei contributi minimi dell’AVS per richiedenti l’asilo senza attività lucrativa.
 
-b.
+<sup>2</sup> Alle autorità e ai servizi di cui al capoverso 1 lettere c e d possono essere comunicati soltanto i dati personali di cui all’allegato 2.
 
-i terzi incaricati giusta l’articolo 11 LSISA;
+<sup>3</sup> Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 1993[^90] sull’esecuzione di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 2007[^91] sull’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto elettronico di dati.[^92]
 
-c.
+<sup>4</sup> I dati di cui all’articolo 5 capoverso 2 lettera a sono comunicati progressivamente al registro IDI dell’Ufficio federale di statistica sotto forma di record elettronici.[^93]
 
-l’Organizzazione svizzera d’aiuto ai rifugiati, per la coordinazione dei compiti affidati dalla LAsi87 alle istituzioni di soccorso autorizzate;
+###### Art. 14 Per scopi di pianificazione, scientifici e statistici
 
-d.
+<sup>1</sup>
 
-la Cassa di compensazione svizzera e le casse di compensazione cantonali,
-per l’adempimento dei loro compiti in materia di finanziamento e l’eventuale rimborso dei contributi minimi dell’AVS per richiedenti l’asilo senza
-attività lucrativa.
+La SEM può comunicare dati personali resi anonimi:
 
-2 Alle autorità e ai servizi di cui al capoverso 1 lettere c e d possono essere comu-
+- a. alle autorità svizzere e a persone da loro incaricate della pianificazione, per scopi pianificatori e statistici;
+- b. alle università svizzere e ai loro istituti, per scopi scientifici;
+- c. a organizzazioni private, per scopi pianificatori e scientifici.
 
-nicati soltanto i dati personali di cui all’allegato 2.
-3 Gli invii dei dati nell’ambito dell’ordinanza del 30 giugno 199388 sull’esecuzione
+<sup>2</sup>
 
-di rilevazioni statistiche federali e dell’ordinanza del 21 novembre 200789 sul-
+A tali servizi possono essere eccezionalmente comunicati anche dati personali non resi anonimi se la SEM impone limitazioni per la protezione della personalità e stabilisce in particolare:
 
-87
-88
-89
+- a. il modo di utilizzare i dati personali;
+- b. chi può consultare i dati personali;
+- c. il modo di proteggere i dati personali;
+- d. l’obbligo o meno di restituire i dati personali o di distruggerli dopo l’uso.
 
-RS 142.31
-RS 431.012.1
-RS 431.021
+###### Art. 15 Ad autorità estere e a privati (art. 14 e 15 LSISA)
 
-13
+<sup>1</sup> La SEM trasmette alla persona interessata, per eventuale risposta, singole domande d’informazione concernenti casi specifici emananti da autorità estere o da persone e organizzazioni private. La SEM segnala all’interessato che non vi è obbligo di rispondere alla domanda d’informazione e che la SEM non comunicherà di sua iniziativa l’informazione richiesta.
 
-142.513
+<sup>2</sup> La SEM può comunicare all’autorità estera, alla persona o all’organizzazione privata esclusivamente l’indirizzo e inoltre, per quanto concerne le persone del settore degli stranieri, il tipo di autorizzazione di soggiorno dell’interessato, se l’autorità, la persona o l’organizzazione richiedente rende verosimile che la persona interessata rifiuta di fornire l’informazione allo scopo di impedire l’esecuzione di pretese legali o la tutela di altri interessi degni di protezione. Se possibile e ragionevolmente esigibile, la SEM offre previamente alla persona interessata l’opportunità di pronunciarsi.
 
-Migrazione
+###### Art. 15a[^94]
 
-l’armonizzazione dei registri avvengono attraverso Sedex o mediante un supporto
-elettronico di dati.90
-4 I dati di cui all’articolo 5 capoverso 2 lettera a sono comunicati progressivamente
+# Sezione 6: Protezione dei dati e sicurezza informatica
 
-al registro IDI dell’Ufficio federale di statistica sotto forma di record elettronici.91
-Art. 14
+###### Art. 16 Consulenza in materia di protezione dei dati e di sicurezza informatica (art. 5 cpv. 2 LSISA)
 
-Per scopi di pianificazione, scientifici e statistici
+<sup>1</sup> La SEM designa un consulente in materia di protezione dei dati e di sicurezza informatica. Quest’ultimo verifica periodicamente l’esattezza e la sicurezza dei dati nel SIMIC.
 
-1 La SEM può comunicare dati personali resi anonimi:
+<sup>2</sup> La SEM stabilisce in un apposito regolamento segnatamente le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la messa a repertorio automatica del trattamento e della consultazione dei dati.
 
-a.
+###### Art. 17 Sicurezza informatica (art. 5 cpv. 1 LSISA)
 
-alle autorità svizzere e a persone da loro incaricate della pianificazione, per
-scopi pianificatori e statistici;
+<sup>1</sup> La sicurezza dei dati è retta dalle disposizioni dell’ordinanza del 14 giugno 1993[^95] relativa alla legge federale sulla protezione dei dati, dalla sezione sulla sicurezza informatica dell’ordinanza del 26 settembre 2003[^96] sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della Confederazione.
 
-b.
+<sup>2</sup> La SEM, le autorità di cui agli articoli 9 e 10, l’Ufficio federale di statistica, l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti di garanzia secondo la LAsi[^97], la Cassa di compensazione svizzera e le casse di compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
 
-alle università svizzere e ai loro istituti, per scopi scientifici;
+###### Art. 18 Archiviazione, distruzione[^98] e limitazione dell’accesso (art. 17 lett. c e d LSISA)
 
-c.
+<sup>1</sup> I dati non più necessari sono proposti per archiviazione all’Archivio federale. I dati che l’Archivio federale giudica non degni di archiviazione sono distrutti.
 
-a organizzazioni private, per scopi pianificatori e scientifici.
+<sup>2</sup> I dati dell’ambito dell’asilo sono archiviati in ogni caso.
 
-2 A tali servizi possono essere eccezionalmente comunicati anche dati personali non
+<sup>3</sup> I dati di una persona naturalizzata in Svizzera sono accessibili per due anni dalla sua naturalizzazione esclusivamente ai collaboratori competenti della SEM (Ambito Cittadinanza). Tutti i dati dell’Ambito Cittadinanza sono proposti per archiviazione all’Archivio federale 50 anni dopo la naturalizzazione o l’ultima domanda di naturalizzazione.
 
-resi anonimi se la SEM impone limitazioni per la protezione della personalità e
-stabilisce in particolare:
-a.
+<sup>4</sup>
 
-il modo di utilizzare i dati personali;
+La SEM distrugge i dati personali non degni di archiviazione contenuti nel SIMIC in base alle regole seguenti:
 
-b.
+- a. in caso di adozione, il nome dei genitori affilianti è sostituito dal nome del figlio, non appena noto. Al più tardi un mese dopo aver ricevuto la notifica dell’adozione, sono distrutti tutti i dati concernenti l’affiliando e i genitori affilianti;
+- b. se il soggiorno dell’affiliando o del figlio adottivo non è stato regolato, i dati della decisione d’entrata degli affiliandi e dei figli adottivi sono distrutti dopo 26 mesi;
+- c. in caso di decesso, i dati sono distrutti cinque anni dopo la morte;
+- d. in caso di fine del soggiorno in Svizzera, i dati sono distrutti 15 anni dopo la fine del soggiorno;
+- e.[^99] i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b e 34 dell’ordinanza del 24 ottobre 2007[^100] sull’ammissione, sul soggiorno e sull’attività lucrativa sono distrutti dopo dieci anni;
+- f.[^101] le dichiarazioni di garanzia sono distrutte dopo cinque anni;
+- g.[^102] i dati biometrici destinati alla carta di soggiorno sono distrutti in occasione di ogni registrazione di nuovi dati biometrici o, al più tardi, cinque anni dopo la loro registrazione.
 
-chi può consultare i dati personali;
+<sup>5</sup> Se in uno dei casi di cui al capoverso 4 lettera d è stata emessa una misura di allontanamento o di respingimento, i dati personali sono distrutti al più presto cinque anni dopo lo scadere della misura.
 
-c.
+###### Art. 19 Diritti degli interessati (art. 6 LSISA)
 
-il modo di proteggere i dati personali;
+<sup>1</sup> I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere informati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla distruzione dei dati, sono retti dalle disposizioni della legge federale del 19 giugno 1992[^103] sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 1968[^104] sulla procedura amministrativa, nonché dagli articoli 111*e*–111*g* LStrI[^105].[^106]
 
-d.
+<sup>2</sup> L’interessato che intende far valere i propri diritti deve comprovare la propria identità e presentare alla SEM una domanda scritta.
 
-l’obbligo o meno di restituire i dati personali o di distruggerli dopo l’uso.
+<sup>3</sup> I dati inesatti sono rettificati d’ufficio.
 
-Art. 15
+# Sezione 7: Statistiche e controlli
 
-Ad autorità estere e a privati
-(art. 14 e 15 LSISA)
+###### Art. 20 Statistica
 
-1 La SEM trasmette alla persona interessata, per eventuale risposta, singole domande
+<sup>1</sup> La SEM allestisce statistiche periodiche sulla base dei dati contenuti nel SIMIC, nella misura in cui sia necessario per adempiere i suoi compiti legali e in collaborazione con l’Ufficio federale di statistica. Tali statistiche non devono consentire di risalire alle persone interessate.
 
-d’informazione concernenti casi specifici emananti da autorità estere o da persone e
-organizzazioni private. La SEM segnala all’interessato che non vi è obbligo di
-rispondere alla domanda d’informazione e che la SEM non comunicherà di sua
-iniziativa l’informazione richiesta.
-2 La SEM può comunicare all’autorità estera, alla persona o all’organizzazione
-privata esclusivamente l’indirizzo e inoltre, per quanto concerne le persone del
-settore degli stranieri, il tipo di autorizzazione di soggiorno dell’interessato, se
-l’autorità, la persona o l’organizzazione richiedente rende verosimile che la persona
-interessata rifiuta di fornire l’informazione allo scopo di impedire l’esecuzione di
-pretese legali o la tutela di altri interessi degni di protezione. Se possibile e ragionevolmente esigibile, la SEM offre previamente alla persona interessata l’opportunità
-di pronunciarsi.
+<sup>2</sup> La SEM trasmette alle autorità della Confederazione, dei Cantoni e dei Comuni le statistiche necessarie per l’adempimento dei loro compiti secondo la LStrI[^107], la LAsi[^108], la LCit[^109], l’Accordo sulla libera circolazione delle persone[^110] e la Convenzione AELS[^111], nonché gli Accordi di associazione alla normativa di Schengen[^112] e di Dublino[^113].[^114]
 
-90
-91
+<sup>3</sup> Pubblica le statistiche più importanti.
 
-14
+<sup>4</sup> Su richiesta, può mettere a disposizione di autorità nonché di persone od organizzazioni private i dati statistici complementari di cui necessitano. Può procedere a rilevazioni statistiche speciali in loro favore.
 
-Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RU 2007 6719).
-Introdotto dall’all. n. 1 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+<sup>5</sup>
 
-Ordinanza SIMIC
+Collabora alla stesura della statistica federale sullo stato annuale della popolazione, di quelle sulla migrazione e sull’attività lucrativa. La SEM fornisce all’Ufficio federale di statistica per l’adempimento dei suoi compiti conformemente all’ordinanza del 30 giugno 1993[^115] sulle rilevazioni statistiche:
 
-142.513
+- a. a scadenze regolari, dati singoli su effettivi e movimento degli stranieri registrati nel SIMIC;
+- b. i dati relativi ai richiedenti l’asilo, alle persone ammesse provvisoriamente e ai rifugiati, necessari per la stesura della statistica dell’aiuto sociale.[^116]
 
-Art. 15a92
+<sup>6</sup> Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in base ai loro propri dati.
 
-Sezione 6: Protezione dei dati e sicurezza informatica
-Art. 16
+###### Art. 21 Controlli
 
-Consulenza in materia di protezione dei dati e di sicurezza
-informatica
-(art. 5 cpv. 2 LSISA)
+<sup>1</sup> Con l’aiuto del SIMIC, la SEM svolge controlli periodici sui permessi rilasciati e sull’effettivo degli stranieri.
 
-1 La SEM designa un consulente in materia di protezione dei dati e di sicurezza
+<sup>2</sup> Le autorità cantonali degli stranieri e i servizi di controllo degli stranieri incaricati dai Comuni collaborano ai lavori di controllo. A questo scopo, la SEM comunica loro gli elenchi degli effettivi degli stranieri e gli elenchi delle date di scadenza dei loro permessi.
 
-informatica. Quest’ultimo verifica periodicamente l’esattezza e la sicurezza dei dati
-nel SIMIC.
-2 La SEM stabilisce in un apposito regolamento segnatamente le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati
-e disciplina la messa a repertorio automatica del trattamento e della consultazione
-dei dati.
+# Sezione 8: Emolumenti
 
-Art. 17
+###### Art. 22
 
-Sicurezza informatica
-(art. 5 cpv. 1 LSISA)
+<sup>1</sup> Per le domande d’informazione di cui all’articolo 15 capoverso 2 le persone e le organizzazioni private devono alla SEM un emolumento di 40 franchi.[^117]
 
-1 La sicurezza dei dati è retta dalle disposizioni dell’ordinanza del 14 giugno 199393
+<sup>2</sup>
 
-relativa alla legge federale sulla protezione dei dati, dalla sezione sulla sicurezza
-informatica dell’ordinanza del 26 settembre 200394 sull’informatica nell’Amministrazione federale e dalle raccomandazioni dell’Organo strategia informatica della
-Confederazione.
-2 La SEM, le autorità di cui agli articoli 9 e 10, l’Ufficio federale di statistica,
+Deve alla SEM un emolumento a copertura delle spese:
 
-l’Organizzazione svizzera d’aiuto ai rifugiati, i terzi incaricati della tenuta dei conti
-di garanzia secondo la LAsi95, la Cassa di compensazione svizzera e le casse di
-compensazione cantonali adottano, ciascuno nel proprio ambito specifico, le misure
-d’organizzazione e d’ordine tecnico atte a salvaguardare la sicurezza dei dati personali.
-Art. 18
+- a. la persona o l’organizzazione privata, se la SEM fornisce dati statistici complementari o procede a rilevazioni statistiche speciali (art. 20 cpv. 4);
+- b. l’autorità, la persona o l’organizzazione privata, se la SEM procede a rilevazioni statistiche speciali secondo gli articoli 14 e 20 capoverso 4 da cui derivano spese importanti o un onere lavorativo considerevole.
 
-Archiviazione, distruzione96 e limitazione dell’accesso
-(art. 17 lett. c e d LSISA)
+<sup>3</sup> Se la registrazione di dati inesatti è stata provocata da un comportamento della persona interessata in violazione dei propri doveri, possono esserle addebitati i costi per la rettifica.
 
-1 I dati non più necessari sono proposti per archiviazione all’Archivio federale. I dati
+<sup>4</sup> Per il rimanente sono applicabili le disposizioni generali dell’ordinanza del 24 ottobre 2007[^118] sugli emolumenti LStrI.[^119]
 
-che l’Archivio federale giudica non degni di archiviazione sono distrutti.
-2 I dati dell’ambito dell’asilo sono archiviati in ogni caso.
+# Sezione 9: Disposizioni finali
 
-92
-93
-94
-95
-96
+###### Art. 23 Diritto previgente: abrogazione
 
-Introdotto dall’all. n. 2 dell’O del 17 dic. 2010 (RU 2011 99). Abrogato dal n. I dell’O del
-19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 933).
-RS 235.11
-[RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 449. RU 2011 6093
-art. 29]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58)
-RS 142.31
-Nuova espressione giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020
-(RU 2020 933). Di detta mod. è stato tenuto conto in tutto il presente testo.
+L’ordinanza del 23 novembre 1994[^120] sul Registro centrale degli stranieri è abrogata.
 
-15
-
-142.513
-
-Migrazione
-
-3 I dati di una persona naturalizzata in Svizzera sono accessibili per due anni dalla
-
-sua naturalizzazione esclusivamente ai collaboratori competenti della SEM (Ambito
-Cittadinanza). Tutti i dati dell’Ambito Cittadinanza sono proposti per archiviazione
-all’Archivio federale 50 anni dopo la naturalizzazione o l’ultima domanda di naturalizzazione.
-4 La SEM distrugge i dati personali non degni di archiviazione contenuti nel SIMIC
-
-in base alle regole seguenti:
-a.
-
-in caso di adozione, il nome dei genitori affilianti è sostituito dal nome del
-figlio, non appena noto. Al più tardi un mese dopo aver ricevuto la notifica
-dell’adozione, sono distrutti tutti i dati concernenti l’affiliando e i genitori
-affilianti;
-
-b.
-
-se il soggiorno dell’affiliando o del figlio adottivo non è stato regolato, i dati
-della decisione d’entrata degli affiliandi e dei figli adottivi sono distrutti dopo 26 mesi;
-
-c.
-
-in caso di decesso, i dati sono distrutti cinque anni dopo la morte;
-
-d.
-
-in caso di fine del soggiorno in Svizzera, i dati sono distrutti 15 anni dopo la
-fine del soggiorno;
-
-e.97 i dati concernenti l’impiego ai sensi degli articoli 19 capoverso 4 lettera b e
-34 dell’ordinanza del 24 ottobre 200798 sull’ammissione, sul soggiorno e
-sull’attività lucrativa sono distrutti dopo dieci anni;
-f.99 le dichiarazioni di garanzia sono distrutte dopo cinque anni;
-g.100 i dati biometrici destinati alla carta di soggiorno sono distrutti in occasione
-di ogni registrazione di nuovi dati biometrici o, al più tardi, cinque anni dopo
-la loro registrazione.
-5 Se in uno dei casi di cui al capoverso 4 lettera d è stata emessa una misura di
-
-allontanamento o di respingimento, i dati personali sono distrutti al più presto cinque
-anni dopo lo scadere della misura.
-
-97
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-98
-RS 142.201
-99
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-100 Introdotta dall’all. n. 2 dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
-
-16
-
-Ordinanza SIMIC
-
-Art. 19
-
-142.513
-
-Diritti degli interessati
-(art. 6 LSISA)
-
-1 I diritti degli interessati, segnatamente il diritto d’accesso, il diritto di essere infor-
-
-mati in merito alla raccolta dei dati personali e il diritto alla rettifica e alla distruzione dei dati, sono retti dalle disposizioni della legge federale del 19 giugno 1992101
-sulla protezione dei dati (LPD) e della legge federale del 20 dicembre 1968102 sulla
-procedura amministrativa, nonché dagli articoli 111e–111g LStrI103.104
-2 L’interessato che intende far valere i propri diritti deve comprovare la propria
-
-identità e presentare alla SEM una domanda scritta.
-3 I dati inesatti sono rettificati d’ufficio.
-
-Sezione 7: Statistiche e controlli
-Art. 20
-
-Statistica
-
-1 La SEM allestisce statistiche periodiche sulla base dei dati contenuti nel SIMIC,
-
-nella misura in cui sia necessario per adempiere i suoi compiti legali e in collaborazione con l’Ufficio federale di statistica. Tali statistiche non devono consentire di
-risalire alle persone interessate.
-2 La SEM trasmette alle autorità della Confederazione, dei Cantoni e dei Comuni le
-statistiche necessarie per l’adempimento dei loro compiti secondo la LStrI105, la
-LAsi106, la LCit107, l’Accordo sulla libera circolazione delle persone108 e la Convenzione AELS109, nonché gli Accordi di associazione alla normativa di Schengen110 e
-di Dublino111.112
-3 Pubblica le statistiche più importanti.
-4 Su richiesta, può mettere a disposizione di autorità nonché di persone od organiz-
-
-zazioni private i dati statistici complementari di cui necessitano. Può procedere a
-rilevazioni statistiche speciali in loro favore.
-5 Collabora alla stesura della statistica federale sullo stato annuale della popolazione,
-
-di quelle sulla migrazione e sull’attività lucrativa. La SEM fornisce all’Ufficio
-
-101
-102
-103
-104
-105
-106
-107
-108
-109
-110
-111
-112
-
-RS 235.1
-RS 172.021
-RS 142.20
-Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-RS 142.20
-RS 142.31
-RS 141.0
-RS 0.142.112.681
-RS 0.632.31
-Tali Acc. sono menzionati nell’all. 4 n. 1.
-Tali Acc. sono menzionati nell’all. 4 n. 2.
-Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-
-17
-
-142.513
-
-Migrazione
-
-federale di statistica per l’adempimento dei suoi compiti conformemente
-all’ordinanza del 30 giugno 1993113 sulle rilevazioni statistiche:
-a.
-
-a scadenze regolari, dati singoli su effettivi e movimento degli stranieri registrati nel SIMIC;
-
-b.
-
-i dati relativi ai richiedenti l’asilo, alle persone ammesse provvisoriamente e
-ai rifugiati, necessari per la stesura della statistica dell’aiuto sociale.114
-
-6 Può autorizzare i servizi con diritto d’accesso al SIMIC ad allestire statistiche in
-base ai loro propri dati.
-
-Art. 21
-
-Controlli
-
-1 Con l’aiuto del SIMIC, la SEM svolge controlli periodici sui permessi rilasciati e
-
-sull’effettivo degli stranieri.
-2 Le autorità cantonali degli stranieri e i servizi di controllo degli stranieri incaricati
-
-dai Comuni collaborano ai lavori di controllo. A questo scopo, la SEM comunica
-loro gli elenchi degli effettivi degli stranieri e gli elenchi delle date di scadenza dei
-loro permessi.
-
-Sezione 8: Emolumenti
-Art. 22
-1 Per le domande d’informazione di cui all’articolo 15 capoverso 2 le persone e le
-
-organizzazioni private devono alla SEM un emolumento di 40 franchi.115
-2 Deve alla SEM un emolumento a copertura delle spese:
-
-a.
-
-la persona o l’organizzazione privata, se la SEM fornisce dati statistici complementari o procede a rilevazioni statistiche speciali (art. 20 cpv. 4);
-
-b.
-
-l’autorità, la persona o l’organizzazione privata, se la SEM procede a rilevazioni statistiche speciali secondo gli articoli 14 e 20 capoverso 4 da cui derivano spese importanti o un onere lavorativo considerevole.
-
-3 Se la registrazione di dati inesatti è stata provocata da un comportamento della
-
-persona interessata in violazione dei propri doveri, possono esserle addebitati i costi
-per la rettifica.
-4 Per il rimanente sono applicabili le disposizioni generali dell’ordinanza del
-24 ottobre 2007116 sugli emolumenti LStrI.117
-
-113
-114
-
-RS 431.012.1
-Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-115 Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-116 RS 142.209
-117 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-
-18
-
-Ordinanza SIMIC
-
-142.513
-
-Sezione 9: Disposizioni finali
-Art. 23
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 23 novembre 1994118 sul Registro centrale degli stranieri è abrogata.
-Art. 24
-
-Modifica del diritto vigente
+###### Art. 24 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
-Art. 25
 
-Disciplinamento transitorio in caso di guasti seri nella fase
-introduttiva
+###### Art. 25 Disciplinamento transitorio in caso di guasti seri nella fase introduttiva
 
-1 Se dopo l’entrata in vigore della presente ordinanza sopravvengono guasti seri
+<sup>1</sup>
 
-d’ordine tecnico od organizzativo per cui è necessaria la rimessa in funzione del
-Registro centrale degli stranieri (RCS) o del Sistema automatizzato di registrazione
-delle persone (AUPER), restano applicabili le seguenti ordinanze nel tenore previgente:
-a.
+Se dopo l’entrata in vigore della presente ordinanza sopravvengono guasti seri d’ordine tecnico od organizzativo per cui è necessaria la rimessa in funzione del Registro centrale degli stranieri (RCS) o del Sistema automatizzato di registrazione delle persone (AUPER), restano applicabili le seguenti ordinanze nel tenore previgente:
 
-l’ordinanza del 23 novembre 1994119 sul Registro centrale degli stranieri;
+- a. l’ordinanza del 23 novembre 1994[^121] sul Registro centrale degli stranieri;
+- b. l’ordinanza 3 dell’11 agosto 1999[^122] sull’asilo relativa al trattamento di dati personali;
+- c. l’ordinanza del 18 novembre 1992[^123] concernente il sistema AUPER automatizzato di registrazione delle persone.
 
-b.
+<sup>2</sup> I sistemi d’informazione RCS e AUPER devono essere messi fuori servizio entro sei mesi dalla messa in funzione del SIMIC. Tutti i dati di questi sistemi devono essere distrutti o consegnati all’Archivio federale (art. 21 LPD[^124]).[^125]
 
-l’ordinanza 3 dell’11 agosto 1999120 sull’asilo relativa al trattamento di dati
-personali;
+###### Art. 25a[^126] Disposizioni transitorie concernenti la modifica del 21 novembre 2007
 
-c.
+<sup>1</sup> La modifica del 21 novembre 2007 entra in vigore contemporaneamente agli articoli 6 lettera a e 13 capoverso 1, nonché ai numeri 1–3 dell’allegato della legge del 23 giugno 2006[^127] sull’armonizzazione dei registri.
 
-l’ordinanza del 18 novembre 1992121 concernente il sistema AUPER automatizzato di registrazione delle persone.
+<sup>2</sup>
 
-2 I sistemi d’informazione RCS e AUPER devono essere messi fuori servizio entro
+Il numero d’assicurato AVS delle persone già iscritte in SIMIC al momento della prima attribuzione e comunicazione completa del numero d’assicurato AVS viene registrato se si tratta di:
 
-sei mesi dalla messa in funzione del SIMIC. Tutti i dati di questi sistemi devono
-essere distrutti o consegnati all’Archivio federale (art. 21 LPD122).123
-Art. 25a124
+- a. persone del settore degli stranieri titolari di un permesso di soggiorno valido di almeno quattro mesi;
+- b. persone del settore dell’asilo la cui procedura di entrata in Svizzera non è ancora completata.
 
-Disposizioni transitorie concernenti la modifica del 21 novembre
-2007
+<sup>3</sup> La procedura della prima comunicazione completa del numero d’assicurato AVS a SIMIC è disciplinata dagli articoli 133<sup>bis</sup> e 134<sup>quater</sup> dell’ordinanza del 31 ottobre 1947[^128] sull’assicurazione per la vecchiaia e per i superstiti.
 
-1 La
+###### Art. 26 Entrata in vigore
 
-modifica del 21 novembre 2007 entra in vigore contemporaneamente agli
-articoli 6 lettera a e 13 capoverso 1, nonché ai numeri 1–3 dell’allegato della legge
-del 23 giugno 2006125 sull’armonizzazione dei registri.
+<sup>1</sup> Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
 
-118
-119
-120
-121
-122
-123
-124
-125
+<sup>2</sup>
 
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
-art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
-[RU 1994 2859, 1996 194, 1999 1240, 2001 3184, 2002 1741 art. 35 n. 3, 2003 1380
-art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4, 2005 1321]
-RU 1999 2351, 2001 1752, 2004 4813 all. n. 5
-[RU 1992 2425, 1994 2880, 1995 5047, 1999 2351 all. 3, 2000 1227 all. n. II 2 2937,
-2003 4333, 2004 4813 all. n. 6]
-RS 235.1
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5615).
-Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri,
-in vigore dal 1° gen. 2008 (RU 2007 6719).
-RS 431.02
+I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
 
-19
+- – «Cittadinanza del partner registrato» (n. IV., 2., a);
+- – «Il partner registrato è svizzero» (n. IV., 2., a);
+- – «Categoria di stranieri del partner registrato» (n. IV., 2., d);
+- – «Data di nascita del partner registrato» (n. IV., 2., i);
+- – «Il partner registrato è svizzero» (n. IV., 2., i).
 
-142.513
+Allegato 1
 
-Migrazione
-
-2 Il numero d’assicurato AVS delle persone già iscritte in SIMIC al momento della
-
-prima attribuzione e comunicazione completa del numero d’assicurato AVS viene
-registrato se si tratta di:
-a.
-
-persone del settore degli stranieri titolari di un permesso di soggiorno valido
-di almeno quattro mesi;
-
-b.
-
-persone del settore dell’asilo la cui procedura di entrata in Svizzera non è
-ancora completata.
-
-3 La procedura della prima comunicazione completa del numero d’assicurato AVS a
-
-SIMIC è disciplinata dagli articoli 133bis e 134quater dell’ordinanza del 31 ottobre
-1947126 sull’assicurazione per la vecchiaia e per i superstiti.
-Art. 26
-
-Entrata in vigore
-
-1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 29 maggio 2006.
-2 I seguenti campi di dati dell’allegato 1 entrano in vigore il 1° gennaio 2007:
-
-126
-
-20
-
-–
-
-«Cittadinanza del partner registrato» (n. IV., 2., a);
-
-–
-
-«Il partner registrato è svizzero» (n. IV., 2., a);
-
-–
-
-«Categoria di stranieri del partner registrato» (n. IV., 2., d);
-
-–
-
-«Data di nascita del partner registrato» (n. IV., 2., i);
-
-–
-
-«Il partner registrato è svizzero» (n. IV., 2., i).
-
-RS 831.101
-
-142.513
-
-Ordinanza SIMIC
-
-Allegato 1127
 (art. 4 cpv. 3)
 
-Autorizzazioni a consultare o trattare dei dati
-Legenda
+# Autorizzazioni a consultare o trattare dei dati
+
+## Legenda
+
 Livelli d’accesso
-A
 
-Consultazione in rete
-
-B
-
-Trattamento
-
-W
-
-Comunicazione via piattaforma TIC nel singolo caso
-
-Vuoto
-
-Nessun accesso
+- A Consultazione in rete
+- B Trattamento
+- W Comunicazione via piattaforma TIC nel singolo caso
+- Vuoto Nessun accesso
 
 Unità organizzative
-AFC
 
-Amministrazione federale delle contribuzioni
+- AFC Amministrazione federale delle contribuzioni
+- AFCt Autorità fiscali cantonali
+- AFD Amministrazione federale delle dogane, compresi l’Ufficio centrale antifrode doganale e l’Assistenza amministrativa e giudiziaria internazionale
+- ASC Autorità cantonali e comunali dello stato civile
+- CdA Autorità cantonali e comunali del controllo degli abitanti
+- CDF Controllo federale delle finanze
+- Cit Autorità cantonali preposte alla cittadinanza
+- COM Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della legge federale dell’8 ottobre 1999[^129] sui lavoratori distaccati in Svizzera
+- CP Comandi cantonali e comunali di polizia
+- DFAE Dipartimento federale degli affari esteri, Segreteria di Stato, Direzione politica e Direzione consolare
+- Fedpol Ufficio federale di polizia
+- – I Servizio giuridico
+- – II Polizia giudiziaria federale (PGF)
+- – III Ufficio centrale nazionale INTERPOL, Divisione Centrale operativa (compreso l’ufficio SIRENE), Divisione Documenti d’identità e uffici centrali, Divisione Identificazione biometrica, Ufficio di comunicazione in materia di riciclaggio di denaro (MROS)
+- – IV Divisione Ricerca e vigilanza
+- MIGRA Autorità cantonali, regionali e comunali in materia di stranieri, <br> autorità in materia di stranieri del Principato del Liechtenstein
+- OCF Organi federali e cantonali di controllo alla frontiera
+- RSE Rappresentanze e missioni svizzere all’estero
+- SCAR Servizi di coordinamento asilo e rifugiati
+- SEM Segreteria di Stato della migrazione
+- – I Pianificazione e risorse / Fornitore di prestazioni informatiche
+- – II Collaboratore specialista in materia di stranieri <br> (eccettuato il settore della cittadinanza)
+- – III Servizio dei fascicoli (registrazione)
+- – IV Collaboratore specialista in materia di asilo
+- – V Collaboratore specialista in materia di cittadinanza
+- SIC Servizio delle attività informative della Confederazione
+- TAF Tribunale amministrativo federale
+- – I sesta corte
+- – II quarta e quinta corte
+- UCC Ufficio centrale di compensazione
+- UCL Uffici cantonali e comunali del lavoro
+- UFAS Ufficio federale delle assicurazioni sociali
+- UFG Ufficio federale di giustizia, Divisione Assistenza giudiziaria internazionale e Ambito direzionale Diritto privato
+
+## Catalogo dei dati SIMIC
+
+| Denominazione dei campi di dati | SEM |  |  |  |  | Partner SEM |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|  |  |  |  |  |  | MIGRA | UCL | OCF | CP | ASC | fedpol |  |  |  | SIC | TAF I | UCC | RSE | DFAE | TAF II | UFG | COM | Cit. | CDF | SCAR | AFCt | CdA | AFC | AFD | UFAS |
+|  | I | II | III | IV | V |  |  |  |  |  | I | II | III | IV |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| I. Dati di base |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Appellativi | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Cognomi | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Nomi | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Data di nascita | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Cittadinanza | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Sesso | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Stato civile | B | B | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A | A |
+| Fotografia | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Impronte digitali | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Firma | B | B |  | B |  | B |  | A | A |  |  |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Numero personale |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| ID personale SIMIC (n. eDossier) | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | W | A | A |  |
+| N. pers. settore degli stranieri | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |
+| N. pers. settore dell’asilo | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | W | A | A |  |
+| Numero d’assicurato AVS | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
+| II. eDossier |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Gestione dei fascicoli |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Detentore del fascicolo | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Trattato da collaboratore specialista | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Trattato dal/fino | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Stato del fascicolo | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data apertura fascicolo | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data di annullamento | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Classe d’archiviazione | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| 2. Informazioni in merito al documento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Categorie (LStrI[^130], LAsi[^131], LCit[^132]) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Designazione del documento | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data del documento | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Collaboratore specialista competente | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Provenienza (data/tipo) | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data di annullamento | B | B | B | B | B | B | B |  |  |  |  |  |  | A |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| III. Permessi elettronici secondo il diritto degli stranieri (eARB) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero della pratica | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Tipo di pratica | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Categoria | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Stato del trattamento | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Comunicazioni | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Utente eARB | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data della domanda | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data della decisione preliminare | B | B | B | B | B | B | B |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| IV. Permessi elettronici secondo il diritto in materia di asilo (eAsilo) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero della pratica | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Tipo di pratica | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Categoria | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Stato del trattamento | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Comunicazioni | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Utente eAsilo | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data della domanda | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| Data della decisione preliminare | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |
+| V. Fascicoli cartacei |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Ubicazione dei fascicoli |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Ubicazione | B | B | B | B | B | B | A |  |  |  |  | B |  | B |  | A | A |  |  | A | A |  |  |  |  |  |  | A |  |  |
+| 2. Informazioni in merito al fascicolo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Categoria fascicolo | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Numero fascicolo | B | A | B | B | B | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Motivo ordinazione | B | B | B | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 3. Contenuto fascicolo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Designazione del documento | B | B | B | B | B | A |  |  |  |  |  |  |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Provenienza (collab. special. data) | A | A | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Data d’entrata | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Data d’uscita (ad es. documento di legittimazione del Paese d’origine) | A | B | A | A | A | A |  |  |  |  |  | A |  | A |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| VI. Altri campi di dati SIMIC |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| 1. N. riferimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. riferimento | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |
+| N. riferimento cantonale | B | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A | A | A |  |  |
+| N. riferimento LCit | B | B | B | A | B | A |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |
+| Comune | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |
+| Fascicolo (ubicazione, data, ora e durata di validità) | B | B | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A | A | A | A |  | A |  |  |
+| 2. Settore degli stranieri |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di registrazione | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A |  |  | A | A | A |
+| Statuto personale (codice) | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A |  | W | A | A |  |
+| N. assicurazione sociale straniera | B | A |  | A | A | B | B |  |  |  |  | A |  |  |  |  | A |  |  |  |  | A |  |  |  |  |  | A | A | A |
+| Paese d’origine | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  | A |  | W | A | A | A |
+| Luogo d’origine | B | B | B | A | A | B | B | A |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  |  | W | A | A | A |
+| Statuto dal profilo del soggiorno nel Paese di provenienza | B | A |  | A | A | B | B |  |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  |  |  | A | A |  |
+| Cittadinanza del coniuge | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A |
+| Cittadinanza del partner registrato | B | B | B | A | A | B | B | B |  |  |  | A |  | A |  | A | A |  |  | A |  |  | A |  |  | A |  |  |  | A |
+| Luogo di nascita | B | B | B | B | B | B | B | B |  | A |  | A | A | A |  | A | A | A | A |  |  |  | A |  |  | A | W | A | A | A |
+| Nascita in Svizzera (sì/no) | B | B | B | A | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A |  |  | A | W | A | A | A |
+| Data del decesso | B | B | A | A | A | B | A | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A | A | A | A |  | A | A | A |
+| Coniuge svizzero (sì/no) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
+| Il partner registrato è svizzero (sì/no) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A | A | W | A | A | A |
+| Libretto per stranieri dei genitori | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Genitore svizzero (sì/no) | B | B | B | A | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  |  | A |  | A |  | A |  |  | A | A | A |
+| Cognomi, nomi dei genitori | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A |  |  | A |  | A |  | W |  |  | A |
+| Cognomi, nomi, data di nascita dei figli | B | A |  | A | A | B | B | A |  | A |  | A |  |  |  |  | A |  |  | A |  |  | A |  | A |  | W |  |  | A |
+| Famiglia o gruppo (codice) | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  | W |  |  |  |
+| N. di famiglia o di gruppo | B | B | B | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. di controllo del processo (PCN) | B | A | A | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| b. Indirizzi |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Indirizzo all’estero | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A |  |  | A |  | A | A | A |
+| Indirizzo in Svizzera | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
+| Comune di residenza | B | B | B | B | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A | A | W | A | A | A |
+| Indirizzo postale | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  |  | A |  | A | A | A |
+| Indirizzo valido dal | B | B | B | B | A | B | B | A |  | A |  | A |  | A |  | A | A |  |  | A | A |  | A |  | A | A |  | A | A | A |
+| Indirizzo di contatto in Svizzera o all’estero del lavoratore distaccato | B | A |  | A | A | B | B | A |  |  |  | A |  | A |  |  |  |  |  |  |  | A |  |  |  |  |  | A | A | A |
+| c. Documenti di viaggio |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo del documento di legittimazione | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |
+| Autorità di rilascio | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |
+| Data del rilascio e durata di validità | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |
+| Numero | B | B | A | A | A | B | B | B | A | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |
+| d. Entrata |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Paese limitrofo | B | A |  | A | A | B | B | A |  |  |  | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A | A |
+| Rappresentanza all’estero responsabile | B | B | A | B | A | B | A | A |  |  | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  | A | A |  |
+| Decisione d’entrata valida dal e fino al | B | B | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  | A | A | A |
+| Durata probabile del soggiorno | B | B | A | B | A | B | A | A |  | A |  | A | A | A |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| N. di familiari partecipanti al viaggio | B | B | A | A | A | B | A | A | A |  | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |
+| Professione | B | B | A | A | A | B | A | A |  |  | A | A | A | A | A |  | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Condizioni d’entrata | B | B | A | A | A | B | A | A | A | A | A | A | A |  | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Durata del soggiorno richiesta | B | B | A | A | A | B |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  | A | A | A |
+| e. Misure coercitive |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo di carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Inizio della carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Fine della carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Giorni di carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Rimpatrio (sì/no) | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Rappresentazione legale per i minori (sì/no) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Misure a protezione del minore (sì/no) | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Luogo di carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Durata della carcerazione | B | B |  |  |  | B |  | A | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| f. Soggiorno e partenza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero del permesso | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |
+| Statuto | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  | A | A | A |
+| Dati sul rilascio del permesso | A | A | A | A | A | B | A | A | A | A | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A | W | A | A |  |
+| Tipo di permesso | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  | A | A | W | A | A |  |
+| Data effettiva d’entrata | B | B | A | B | A | B | B | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  | W | A | A | A |
+| Data determinante per il domicilio | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A |  |  | A | A |  |
+| Data cambiamento statuto | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  | A |  |  | A | A |  |
+| Motivo della data determinante | B | B | A | A | A | B | A |  |  |  |  | A |  |  |  | A | A |  |  | A |  |  |  |  |  |  |  | A | A |  |
+| Data di notificazione | B | B | A | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Autorizzazione valida dal e fino al | B | B | A | A | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A |  | A | A |  | A | A | A |
+| Autorità di rilascio | A | A | A | A | A | B | A | A |  |  |  | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Tipo dell’ammissione (codice) | B | B | A | A | A | B | B | A |  |  |  | A |  |  | A | A | A | A | A | A |  |  |  |  | A | A | W | A | A |  |
+| Fotografia per la carta di soggiorno | B |  |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Impronte digitali per la carta di soggiorno | B |  |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Firma per la carta di soggiorno | B |  |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| g. Decisioni preliminari in funzione del mercato del lavoro (AVOR) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Riferimento all’ufficio del lavoro | B | B | A |  |  | B | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Durata di validità della decisione | B | B | A |  |  | A | B |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Tipo di contingente | A | A | A |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| N. di contingente | A | A | A |  |  | A | A |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Periodo del contingente | B | B | A |  |  | A | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Unità del contingente | A | A |  |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Data della registrazione | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Data della domanda | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Articolo (richiesto/autorizzato) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| N. di mesi (massimo/minimo) | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Stato del trattamento | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Motivazione | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Referenze della ditta | B | B | B |  |  | A | A |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| h. Attività lucrativa |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Attività esercitata | B | B | A | B | A | B | B | B | A |  | A | A | A | A | A | A | A |  |  | A | A | A | A |  | A | A |  | A | A | A |
+| Posizione professionale | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A | A |  |  |  |  | A | A |  |
+| Inizio e fine dell’impiego | B | B | A | B | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A | A |
+| Paese di lavoro | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
+| Attività lucrativa accessoria | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
+| N. ore di lavoro settimanali | B | B | A | A | A | B | B | A |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
+| Luogo e indirizzo di distacco | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  | A | A |  | A | A | A |
+| Stato della procedura di notificazione secondo l’Accordo sulla libera circolazione | B | A |  |  |  | B | B | A | A |  | A | A | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  | A | A |  |
+| Giorni di servizio prestati | B | A |  |  |  | B | B | A |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  | A | A | A |
+| Decisione negativa concernente l’attività lucrativa indipendente secondo OLCP[^133] | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| Salario | B | B |  |  |  | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  | A |  |  |
+| i. Dati delle aziende |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. dell’azienda SIMIC | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  | A | A |  |  | A |  | A |  |  | A | A |  | A | A |  |
+| Nome della ditta | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |
+| Indirizzi | B | B | A | B | A | B | B | A | A |  | A | A | A | A | A | A | A |  |  | A | A | A |  |  | A | A |  | A | A | A |
+| Agglomerazione | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| Gruppo economico | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| Comune di lavoro | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  | A |  | A |  |  |  | A |  | A | A | A |
+| Ultima mutazione (utente/data) | A | A | A | A | A | A | A |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  | A | A |  | A | A | A |
+| Paese (codice) | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| N. collettivo delle aziende | B | B | A | B | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  | A |  |  |  | A |  | A | A |  |
+| Effettivo massimo ballerine per impresa | B | B | B |  |  | A | A |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Impresa | B | A |  |  |  | B | B |  |  |  |  | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  | A | A | A |
+| j. Dati generali sulla cittadinanza |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. e categoria del fascicolo | B | A | B | A | B | A |  |  |  |  |  |  |  | A | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Tipo e n. della pratica | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Lingua materna | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Data di nascita del coniuge | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Data di nascita del partner registrato | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Luogo di nascita | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Data del decesso | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Cognomi e nomi dei genitori | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Cittadinanza svizzera (sì/no) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Coniuge svizzero (sì/no) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Il partner registrato è svizzero (sì/no) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Genitore svizzero (sì/no) | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Tipo e durata del permesso di soggiorno | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Luogo d’origine | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Data di entrata e di uscita | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Indirizzo in Svizzera e all’estero | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  | A |
+| Rappresentanza all’estero in caso di domanda dall’estero | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Tipo di naturalizzazione | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Comune di naturalizzazione | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Data della decisione | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Collaboratore specialista competente | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Data di naturalizzazione | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Data passaggio in giudicato | B | A | B | A | B | A |  |  |  |  |  |  |  |  | A | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Ordini/provvedimenti presi | B | A | B | A | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Nome e indirizzo degli interessati | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Controllo del disbrigo | B | A | B |  | B | A |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  | A |  |  |  |  |  |  |  |
+| Fatturazione | B | A | B | A | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| k. Dati sulla cittadinanza relativi alla procedura di annullamento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data della decisione dell’ultima procedura di naturalizzazione | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di nascita della persona la cui naturalizzazione va annullata | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di nascita del coniuge o del partner registrato | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data del matrimonio | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cognomi e nomi del coniuge svizzero | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data audizione diretta coniuge | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data audizione cantonale coniuge | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data separazione | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Numero di mesi fino alla separazione | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dichiarazione unione coniugale | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data firma dichiarazione unione coniugale | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Divorzio chiesto da | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data domanda divorzio | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data divorzio | B |  | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| l. Misure d’allontanamento e di respingimento |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di notificazione | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  |  |  |  |  |  | A |  |  |  |  | A | A |  |
+| Valevole dal e fino al | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  | A | A |  | A |  | A |  |  |  |  | A | A |  |
+| Abrogato il | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  | A | A |  |  |  | A |  |  |  |  | A | A |  |
+| Motivazione | B | B | A | A | A | B |  | B |  | A | A |  | A | A | A | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  |
+| Ramo economico | B | B | A | A | A | B |  | B |  |  |  | A |  | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Data della domanda | B | B | A | A | A | B |  | B |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Termine di partenza | B | B | A | A | A | B | A | B |  | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Proroga del termine di partenza fino | B | B | A | A | A | B | A | B |  | A | A | A | A | A | A | A | A |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Data di partenza | B | B | A | A | A | B |  | B | A | A | A | A | A | A | A | A |  |  |  |  |  |  |  |  |  | A |  | A | A |  |
+| Sospensione dal e fino al | B | B | A | A | A | B |  | B |  | A | A | A | A | A | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
+| Osservazioni come da decisione | B | B | A | A | A | B |  | B |  | A |  | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  |  | A | A |  |
+| m. Rapporto di controllo alla frontiera |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. posto di confine | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Designazione del posto di confine e del funzionario | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
+| Luogo di passaggio della frontiera | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
+| Date di entrata e di partenza | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Mezzo di trasporto | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Motivo del trattenimento | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Passaggio di frontiera osservato da/non osservato | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Fatti | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Osservazioni interne | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Descrizione della falsificazione | B | A | A |  |  | A |  | B |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| Data/ora del respingimento | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
+| Stesura rapporto di polizia (sì/no) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| Motivi del respingimento (codice) | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  | A | A |  | A |  |  |  |  |  |  | A | A |  |
+| Data/ora della consegna alla polizia | B | A | A | A | A | A |  | B | A |  | A | A | A |  | A | A |  |  |  |  | A |  |  |  |  |  |  | A | A |  |
+| n. Osservazioni strutturate |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Codici d’osservazione | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A | A | A |  |  |  |  |  |  |  |  |  |  |  |
+| Codici d’osservazione validi dal e fino al | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Collaboratore specialista | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Utente | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data della mutazione | B | B | B | A | A | B | B |  |  |  |  | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| o. Ricerca del luogo di soggiorno |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Richiedente (cognomi/indirizzo: soltanto per conteggio finale tasse) | B |  |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| p. Tasse |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tasse delle autorità degli stranieri | B | B | A | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tasse delle autorità cantonali del lavoro | B | B |  | A | A | B | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tasse delle autorità preposte alla cittadinanza | B | B |  | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | B |  |  |  |  |  |  |  |
+| Saldo cassa | B | B |  |  |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| q. Protocollo delle mutazioni |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo di mutazione | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
+| Utente | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
+| Data della mutazione | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
+| Data dell’evento | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
+| Data del rilascio | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A | A | A |  |  |  | A |  | A |  |  |  |  |  |
+| Autorità decisionale e autorità richiedente | A | A | A | A | A | A | A | A |  |  |  |  | A |  |  | A | A |  |  |  |  |  | A |  | A |  |  |  |  |  |
+| Tipo di decisione | A | A | A | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A |  | A |  | A |  | A |  |  |  | A |  |
+| 3. Settore dell’asilo |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| a. Identità |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Religione | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Lingua materna | B | A | B | B | A | A |  | A |  |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Gruppo etnico | B | A | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Cittadinanza alla nascita | B | A |  | B | A | A |  | A |  | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  | A |  | W | A | A |  |
+| Luogo di nascita | B | A |  | B | A | A |  | A | A | A |  | A |  | A |  | A | A |  |  |  |  |  |  |  | A |  | W | A | A |  |
+| Codice d’origine | B | B |  | B | A | A | A | A | A |  | A | A | A | A | A |  |  |  |  | A |  |  |  |  | A |  | W | A | A |  |
+| Cognomi e nomi dei genitori | B | A | B | B | A | A |  | A | A | A | A | A | A | A | A | A | A |  |  | A | A |  | A |  | A |  | W | A | A |  |
+| Mezzi finanziari propri | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |
+| Dichiarazione di garanzia | B | A | B | B | A | A |  |  |  |  |  |  |  |  |  | A |  |  |  | A |  |  |  |  | A |  |  | A | A |  |
+| Indirizzi | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  | W | A | A |  |
+| Categorie di identità (Codice NINA) | B | A | B | A | A | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | A | A |  |
+| b. Documenti del Paese d’origine |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Classificazione (originale, copia, ecc.) | B | B | B | B | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
+| c. Procedura |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| In generale: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo di pratica | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Caso medico | B | A | B | B |  | A |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo di trattamento | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Data e ora del deposito della domanda | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
+| Stato della procedura | B | A | B | A | A | A | A | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
+| Cognomi e indirizzo degli interessati | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
+| Cantone di attribuzione | B | A | B | A | A | A |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  |  |  |  |
+| Data di apertura della pratica | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Data del disbrigo della pratica | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Passaggio in giudicato | B | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A | A | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Termini | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  | A | A | A | A |  |  |  |  |
+| Codice d’osservazione | B | A | B | A | A | A |  | A |  |  |  |  |  |  |  |  |  |  |  | A |  |  |  |  |  |  |  |  |  |  |
+| Data di deposito e di evasione del ricorso | B | A | B | A | A | A | A | A | A |  | A | A | A | A | A | A |  | A | A | A | A |  | A | A | A | A |  |  |  |  |
+| Collaboratore specialista competente | A | A | B | B | A | A | A | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  | A | A | A |  |  |  |  |  |
+| Rilevamento delle impronte digitali: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| N. di controllo del processo (NCP) | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |
+| Luogo, data e ora del rilevamento | B | A | B | A | A | A |  | A | A |  | A | A | B | A | A | A |  |  |  | A | A |  |  |  |  |  |  |  |  |  |
+| Attribuzione e ripartizione: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di disbrigo della decisione d’attribuzione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Motivo della mutazione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Cantone interessato dalla ripartizione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Data ripartizione | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Determinante sì/no | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Riga per commento | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Collaboratore specialista | B | A | B | A | A | A |  | A | A |  | A | A | A | A | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Documento di legittimazione settore dell’asilo: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Categoria | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Data dell’allestimento | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Valevole fino | B | A | B | A | A | B |  | A | A | A | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Attività lucrativa | B | A | A | A | A | B | B |  |  |  |  | A | A | A |  | A | A |  |  | A |  |  |  | A | A |  |  | A | A |  |
+| Cognome e indirizzo del datore di lavoro | B | A | A | A | A | B | A | A | A |  |  | A | A | A |  | A |  |  |  | A |  |  |  | A | A |  |  | A | A |  |
+| Collaboratore specialista | B | A | B | A | A | B |  | A | A |  | A | A | A | A | A | A |  |  |  | A | A |  |  |  | A |  |  | A | A |  |
+| Contributo speciale: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Obbligo contributo speciale | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Obbligo massimo | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Saldo | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| Cronologia | B | A | A | A | A | A | A | A | A |  |  |  |  |  | A | A |  |  |  | A |  |  |  |  | A |  |  |  |  |  |
+| d. Dati relativi agli accertamenti della provenienza in base alla lingua (dati LINGUA) |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Mandato: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di ricezione (mandato) | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Paese d’origine indicato dal richiedente | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Regione d’origine indicata dal richiedente | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conoscenze linguistiche | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Conoscenze linguistiche testate | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Competenza della lingua | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Lingua madre | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Stato del mandato | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dati complementari del richiedente | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data del colloquio | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data di chiusura | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Registrato il | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Paese | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Luoghi o regione di soggiorno | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Data dell’inizio e della fine del soggiorno | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Analisi e perizie: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Registrazioni sonore | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Esperto | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Colloquio fatto da | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Linguista responsabile | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Tipo di perizia | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Lingua della perizia | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Risultato: |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Campi analizzati | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Categorie | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Paese | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Regione | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Cerchia o comunità linguistica | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Dichiarazioni di provenienza confermate | B | B |  | B |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
+Allegato 2
 
-AFCt
-
-Autorità fiscali cantonali
-
-AFD
-
-Amministrazione federale delle dogane, compresi l’Ufficio centrale
-antifrode doganale e l’Assistenza amministrativa e giudiziaria internazionale
-
-ASC
-
-Autorità cantonali e comunali dello stato civile
-
-CdA
-
-Autorità cantonali e comunali del controllo degli abitanti
-
-CDF
-
-Controllo federale delle finanze
-
-Cit
-
-Autorità cantonali preposte alla cittadinanza
-
-COM
-
-Commissioni tripartite secondo l’articolo 7 capoverso 1 lettera b della
-legge federale dell’8 ottobre 1999128 sui lavoratori distaccati in Svizzera
-
-CP
-
-Comandi cantonali e comunali di polizia
-
-DFAE
-
-Dipartimento federale degli affari esteri, Segreteria di Stato, Direzione
-politica e Direzione consolare
-
-Fedpol
-
-Ufficio federale di polizia
-
-– I
-
-Servizio giuridico
-
-– II
-
-Polizia giudiziaria federale (PGF)
-
-– III
-
-Ufficio centrale nazionale INTERPOL, Divisione Centrale operativa
-(compreso l’ufficio SIRENE), Divisione Documenti d’identità e uffici
-centrali, Divisione Identificazione biometrica, Ufficio di comunicazione
-in materia di riciclaggio di denaro (MROS)
-
-– IV
-
-Divisione Ricerca e vigilanza
-
-127
-
-Nuovo testo giusta il n. II dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020
-(RU 2020 933).
-128 RS 823.20
-
-21
-
-142.513
-
-Migrazione
-
-MIGRA
-
-Autorità cantonali, regionali e comunali in materia di stranieri,
-autorità in materia di stranieri del Principato del Liechtenstein
-
-OCF
-
-Organi federali e cantonali di controllo alla frontiera
-
-RSE
-
-Rappresentanze e missioni svizzere all’estero
-
-SCAR
-
-Servizi di coordinamento asilo e rifugiati
-
-SEM
-
-Segreteria di Stato della migrazione
-
-– I
-
-Pianificazione e risorse / Fornitore di prestazioni informatiche
-
-– II
-
-Collaboratore specialista in materia di stranieri
-(eccettuato il settore della cittadinanza)
-
-– III
-
-Servizio dei fascicoli (registrazione)
-
-– IV
-
-Collaboratore specialista in materia di asilo
-
-– V
-
-Collaboratore specialista in materia di cittadinanza
-
-SIC
-
-Servizio delle attività informative della Confederazione
-
-TAF
-
-Tribunale amministrativo federale
-
-– I
-
-sesta corte
-
-– II
-
-quarta e quinta corte
-
-UCC
-
-Ufficio centrale di compensazione
-
-UCL
-
-Uffici cantonali e comunali del lavoro
-
-UFAS
-
-Ufficio federale delle assicurazioni sociali
-
-UFG
-
-Ufficio federale di giustizia, Divisione Assistenza giudiziaria internazionale e Ambito direzionale Diritto privato
-
-22
-
-142.513
-
-Ordinanza SIMIC
-
-Catalogo dei dati SIMIC
-
-II. eDossier
-1. Gestione dei fascicoli
-Detentore del fascicolo
-Trattato da collaboratore
-specialista
-
-23
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-I
-
-II
-
-III
-
-IV
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-W
-W
-W
-W
-W
-W
-W
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-W
-W
-W
-W
-
-A
-A
-A
-A
-
-A
-A
-A
-A A
-
-SIC
-
-UFAS
-
-B
-B
-B
-B
-
-AFD
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-AFC
-
-B
-B
-B
-B
-B
-B
-B
-A
-A
-A
-
-CdA
-
-B
-B
-B
-B
-B
-B
-B
-
-AFCt
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-SCAR
-
-B
-B
-B
-B
-B
-B
-B
-
-CDF
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-Cit.
-
-B
-B
-B
-B
-B
-B
-B
-
-COM
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-UFG
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-TAF II
-
-V
-
-DFAE
-
-IV
-
-RSE
-
-III
-
-UCC
-
-II
-
-ASC
-
-CP
-
-I
-
-TAF I
-
-I. Dati di base
-1. Identità
-Appellativi
-Cognomi
-Nomi
-Data di nascita
-Cittadinanza
-Sesso
-Stato civile
-Fotografia
-Impronte digitali
-Firma
-2. Numero personale
-ID personale SIMIC (n. eDossier)
-N. pers. settore degli stranieri
-N. pers. settore dell’asilo
-Numero d’assicurato AVS
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-fedpol
-
-A
-A
-
-B
-B
-
-B
-B
-
-142.513
-
-Migrazione
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-III. Permessi elettronici secondo il diritto degli stranieri (eARB)
-Numero della pratica
-B B B B B B B
-Tipo di pratica
-B B B B B B B
-Categoria
-B B B B B B B
-Stato del trattamento
-B B B B B B B
-Comunicazioni
-B B B B B B B
-Utente eARB
-B B B B B B B
-129
-130
-131
-
-24
-
-RS 142.20
-RS 142.31
-RS 141.0
-
-UFAS
-
-B
-
-AFD
-
-B
-
-AFC
-
-A
-
-CdA
-
-B
-
-AFCt
-
-B
-
-SCAR
-
-B
-
-CDF
-
-B
-
-Cit.
-
-B
-
-IV
-
-COM
-
-B
-B
-B
-B
-B
-
-III
-
-TAF II
-
-B
-B
-B
-B
-B
-
-II
-
-DFAE
-
-A
-A
-A
-A
-
-I
-
-RSE
-
-B
-B
-B
-B
-B
-
-UCC
-
-B
-B
-B
-B
-B
-
-TAF I
-
-B
-B
-B
-B
-B
-
-SIC
-
-V
-
-B
-B
-B
-B
-B
-
-ASC
-
-IV
-
-B
-B
-B
-B
-B
-
-CP
-
-III
-
-I
-
-OCF
-
-II
-
-Trattato dal/fino
-B B
-Stato del fascicolo
-B B
-Data apertura fascicolo
-B B
-Data di annullamento
-B B
-Classe d’archiviazione
-B B
-2. Informazioni in merito al documento
-B B
-Categorie (LStrI129, LAsi130,
-LCit131)
-Designazione del documento
-B B
-Data del documento
-B B
-Collaboratore specialista
-B B
-competente
-Provenienza (data/tipo)
-B B
-Data di annullamento
-B B
-
-fedpol
-
-UFG
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Ordinanza SIMIC
-
-I
-
-II
-
-III
-
-IV
-
-V
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-I
-
-II
-
-III
-
-25
-
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-A
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B B
-A A
-
-B
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-
-B
-B
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-
-B
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-IV
-
-IV. Permessi elettronici secondo il diritto in materia di asilo (eAsilo)
-Numero della pratica
-B B B B B
-Tipo di pratica
-B B B B B
-Categoria
-B B B B B
-Stato del trattamento
-B B B B B
-Comunicazioni
-B B B B B
-Utente eAsilo
-B B B B B
-Data della domanda
-B B B B B
-Data della decisione preliminare
-B B B B B
-V. Fascicoli cartacei
-1. Ubicazione dei fascicoli
-Ubicazione
-B
-2. Informazioni in merito al fascicolo
-Categoria fascicolo
-B
-Numero fascicolo
-B
-Motivo ordinazione
-B
-3. Contenuto fascicolo
-Designazione del documento
-B
-Provenienza (collab. special.
-A
-data)
-Data d’entrata
-A
-Data d’uscita (ad es. documento
-A
-
-UCC
-
-fedpol
-
-TAF I
-
-SIC
-
-ASC
-
-B
-B
-
-CP
-
-B
-B
-
-OCF
-
-Partner SEM
-
-UCL
-
-Data della domanda
-Data della decisione preliminare
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-B
-B
-B
-B
-
-A A
-A A
-A
-B B
-B B
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-B
-B
-B
-B
-
-A
-A
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-B
-B
-
-B
-B
-B
-
-B
-B
-B
-
-B
-B
-A
-
-B
-A
-A
-
-B
-A
-A
-
-B
-B
-B
-
-B
-B
-A
-
-B
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A A
-A A
-
-A
-A
-A
-
-A
-A
-B
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-UFAS
-
-A
-A
-
-AFD
-
-A A
-A A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-DFAE
-
-A
-A
-
-RSE
-
-A
-A
-
-SIC
-
-A
-A
-
-AFC
-
-B
-B
-A
-A
-A
-
-CdA
-
-B
-B
-B
-B
-B
-
-IV
-
-AFCt
-
-B
-B
-A
-B
-B
-
-III
-
-SCAR
-
-B
-B
-B
-B
-B
-
-II
-
-CDF
-
-B
-B
-B
-B
-B
-
-I
-
-fedpol
-
-Cit.
-
-B
-B
-B
-B
-B
-
-COM
-
-V
-
-UFG
-
-IV
-
-TAF II
-
-III
-
-UCC
-
-II
-
-TAF I
-
-I
-
-ASC
-
-CP
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-di legittimazione del Paese
-d’origine)
-VI. Altri campi di dati SIMIC
-1. N. riferimento
-N. riferimento
-N. riferimento cantonale
-N. riferimento LCit
-Comune
-Fascicolo (ubicazione, data, ora e
-durata di validità)
-2. Settore degli stranieri
-a. Identità
-Data di registrazione
-Statuto personale (codice)
-N. assicurazione sociale straniera
-Paese d’origine
-Luogo d’origine
-Statuto dal profilo del soggiorno
-nel Paese di provenienza
-Cittadinanza del coniuge
-Cittadinanza del partner
-registrato
-Luogo di nascita
-Nascita in Svizzera (sì/no)
-Data del decesso
-
-26
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-W A
-A
-W A
-W A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A W A A A
-A W A A A
-A
-A A A
-
-A
-
-A
-
-A
-A
-
-142.513
-
-Ordinanza SIMIC
-
-27
-
-A A
-A A
-
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-A
-
-B
-B
-B
-
-A
-A
-B
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-B
-B
-B
-B
-
-A
-B
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A A
-A A
-
-A
-A
-A
-A
-
-B
-B
-B
-
-B B
-B B
-A A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-A
-
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A A
-A A
-A A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-A
-A
-A
-
-A
-A
-A
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A W A A A
-A W A A A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-W
-W
-
-UFAS
-
-A
-A
-
-AFD
-
-A
-A
-
-AFC
-
-A
-A
-
-CdA
-
-A
-A
-
-AFCt
-
-A
-A
-
-SCAR
-
-IV
-
-A
-A
-
-CDF
-
-III
-
-B
-B
-
-Cit.
-
-II
-
-B
-B
-
-COM
-
-I
-
-A
-A
-
-UFG
-
-V
-
-A
-A
-
-TAF II
-
-IV
-
-B
-B
-
-DFAE
-
-UCC
-
-III
-
-fedpol
-
-RSE
-
-TAF I
-
-II
-
-B
-B
-
-SIC
-
-CP
-
-I
-
-B
-B
-
-ASC
-
-OCF
-
-Partner SEM
-
-UCL
-
-Coniuge svizzero (sì/no)
-Il partner registrato è svizzero
-(sì/no)
-Libretto per stranieri dei genitori
-Genitore svizzero (sì/no)
-Cognomi, nomi dei genitori
-Cognomi, nomi, data di nascita
-dei figli
-Famiglia o gruppo (codice)
-N. di famiglia o di gruppo
-N. di controllo del processo
-(PCN)
-b. Indirizzi
-Indirizzo all’estero
-Indirizzo in Svizzera
-Comune di residenza
-Indirizzo postale
-Indirizzo valido dal
-Indirizzo di contatto in Svizzera
-o all’estero del lavoratore distaccato
-c. Documenti di viaggio
-Tipo del documento
-di legittimazione
-Autorità di rilascio
-Data del rilascio e durata
-di validità
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-A A A
-A
-A
-
-W
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A A A
-A W A A A
-A W A A A
-A
-A A A
-A
-A A A
-A A A
-
-142.513
-
-Migrazione
-
-28
-
-B
-
-B
-
-B
-
-A
-
-B
-B
-
-A
-B A
-
-A
-B
-
-A
-A
-
-B
-B
-
-B
-A
-
-A
-A
-
-B
-
-B
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A
-
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-B
-A
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-
-A
-A
-A
-
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-
-B
-
-B
-
-B
-B
-
-B
-B
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-UFAS
-
-A
-
-SCAR
-
-V
-
-A
-
-TAF II
-
-IV
-
-A
-
-DFAE
-
-III
-
-A
-A
-
-A
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A A
-A A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-A A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-AFD
-
-A
-A
-
-AFC
-
-A
-
-CdA
-
-A
-
-AFCt
-
-A A
-
-CDF
-
-A
-
-Cit.
-
-IV
-
-A
-
-COM
-
-III
-
-A
-
-UFG
-
-II
-
-A
-
-RSE
-
-I
-
-A
-
-SIC
-
-UCC
-
-II
-
-B
-
-fedpol
-
-TAF I
-
-CP
-
-I
-
-B
-
-ASC
-
-OCF
-
-Partner SEM
-
-UCL
-
-Numero
-d. Entrata
-Paese limitrofo
-Rappresentanza all’estero responsabile
-Decisione d’entrata valida dal e
-fino al
-Durata probabile del soggiorno
-N. di familiari partecipanti al
-viaggio
-Professione
-Condizioni d’entrata
-Durata del soggiorno richiesta
-e. Misure coercitive
-Tipo di carcerazione
-Inizio della carcerazione
-Fine della carcerazione
-Giorni di carcerazione
-Rimpatrio (sì/no)
-Rappresentazione legale per i
-minori (sì/no)
-Misure a protezione del minore
-(sì/no)
-Luogo di carcerazione
-Durata della carcerazione
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-A
-
-A
-A
-A
-
-A A
-A A
-A A
-A A A
-
-142.513
-
-Ordinanza SIMIC
-
-29
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A A
-
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A W A
-A
-A W A
-A W A
-W A
-A
-
-A
-A A
-A
-A
-A A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-A W A A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-UFAS
-
-A
-A
-A
-A
-A
-A
-
-AFD
-
-A
-A
-A
-A
-A
-
-AFC
-
-A
-A
-A
-A
-A
-
-CdA
-
-A
-A
-A
-A
-A
-
-AFCt
-
-A
-A
-A
-A
-A
-A
-
-CDF
-
-A
-A
-
-A
-A
-A
-A
-A
-
-Cit.
-
-A
-A
-
-IV
-
-COM
-
-A
-
-TAF II
-
-A
-
-III
-
-SCAR
-
-A
-
-A
-A
-A
-A
-A
-
-II
-
-fedpol
-
-UFG
-
-A
-A
-A
-A
-A
-
-I
-
-SIC
-
-ASC
-
-CP
-
-V
-
-DFAE
-
-IV
-
-RSE
-
-III
-
-UCC
-
-II
-
-f. Soggiorno e partenza
-Numero del permesso
-A A A A A A A A
-Statuto
-A A A A A A
-A
-Dati sul rilascio del permesso
-A A A A A B A A
-Tipo di permesso
-A A A A A A A A
-Data effettiva d’entrata
-B B A B A B B A
-Data determinante per il domiB B A A A B A
-cilio
-Data cambiamento statuto
-B B A A A B A
-Motivo della data determinante
-B B A A A B A
-Data di notificazione
-B B A A A B B
-Autorizzazione valida dal e fino
-B B A A A B B A
-al
-Autorità di rilascio
-A A A A A B A A
-Tipo dell’ammissione (codice)
-B B A A A B B A
-Fotografia per la carta
-B
-B
-di soggiorno
-B
-B
-Impronte digitali per la carta
-di soggiorno
-Firma per la carta di soggiorno
-B
-B
-g. Decisioni preliminari in funzione del mercato del lavoro (AVOR)
-Riferimento all’ufficio del lavoro B B A
-B B
-Durata di validità della decisione B B A
-A B
-Tipo di contingente
-A A A
-A A
-N. di contingente
-A A A
-A A
-Periodo del contingente
-B B A
-A B
-Unità del contingente
-A A
-A A
-
-TAF I
-
-I
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-132
-
-30
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-O del 22 mag. 2002 sull’introduzione della libera circolazione ( RS 142.203).
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-UFAS
-
-AFD
-
-A
-
-AFC
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
-A
-A
-A
-A
-A
-A
-A
-B
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-B
-
-UFG
-
-B
-
-B
-
-A
-A
-A
-A
-A
-A
-
-III
-
-TAF II
-
-B
-
-B
-B
-
-B
-B
-B
-A
-B
-A
-
-II
-
-DFAE
-
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-I
-
-RSE
-
-B
-B
-
-B
-B
-B
-B
-B
-B
-A
-A
-
-V
-
-UCC
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-IV
-
-fedpol
-
-TAF I
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-SIC
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-III
-
-ASC
-
-A
-A
-A
-A
-A
-A
-A
-
-II
-
-B
-B
-B
-B
-B
-B
-B
-
-CP
-
-A
-A
-A
-A
-A
-A
-A
-
-I
-
-B
-B
-B
-B
-B
-B
-B
-
-OCF
-
-Partner SEM
-
-UCL
-
-Data della registrazione
-Data della domanda
-Articolo (richiesto/autorizzato)
-N. di mesi (massimo/minimo)
-Stato del trattamento
-Motivazione
-Referenze della ditta
-h. Attività lucrativa
-Attività esercitata
-Posizione professionale
-Inizio e fine dell’impiego
-Paese di lavoro
-Attività lucrativa accessoria
-N. ore di lavoro settimanali
-Luogo e indirizzo di distacco
-Stato della procedura di notificazione secondo l’Accordo sulla
-libera circolazione
-Giorni di servizio prestati
-Decisione negativa concernente
-l’attività lucrativa indipendente
-secondo OLCP132
-Salario
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-A
-
-A
-
-A A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A A A
-A A
-
-A
-
-A
-
-A
-
-142.513
-
-Ordinanza SIMIC
-
-31
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-B
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-A
-
-B
-
-B
-
-A
-A
-
-IV
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-UFAS
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-CdA
-
-A
-A
-A
-
-A
-
-A
-A
-
-CDF
-
-A
-A
-
-Cit.
-
-A
-A
-A
-
-COM
-
-DFAE
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-RSE
-
-A
-A A
-A A
-A
-A
-A
-A
-A
-A
-
-SIC
-
-ASC
-
-CP
-
-A
-A
-
-III
-
-AFD
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-II
-
-AFC
-
-A
-B
-B
-B
-B
-B
-A
-B
-B
-B
-
-I
-
-AFCt
-
-V
-
-SCAR
-
-IV
-
-UFG
-
-III
-
-fedpol
-
-TAF II
-
-II
-
-UCC
-
-I
-
-TAF I
-
-i. Dati delle aziende
-N. dell’azienda SIMIC
-Nome della ditta
-Indirizzi
-Agglomerazione
-Gruppo economico
-Comune di lavoro
-Ultima mutazione (utente/data)
-Paese (codice)
-N. collettivo delle aziende
-Effettivo massimo ballerine
-per impresa
-Impresa
-j. Dati generali sulla cittadinanza
-N. e categoria del fascicolo
-Tipo e n. della pratica
-Lingua materna
-Data di nascita del coniuge
-Data di nascita del partner
-registrato
-Luogo di nascita
-Data del decesso
-Cognomi e nomi dei genitori
-Cittadinanza svizzera (sì/no)
-Coniuge svizzero (sì/no)
-Il partner registrato è svizzero
-(sì/no)
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-A
-A
-A
-A
-
-A A A
-
-A A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-142.513
-
-Migrazione
-
-I
-
-II
-
-III
-
-IV
-
-V
-
-Genitore svizzero (sì/no)
-B A B A B A
-Tipo e durata del permesso
-B A B A B A
-di soggiorno
-Luogo d’origine
-B A B A B A
-Data di entrata e di uscita
-B A B A B A
-Indirizzo in Svizzera e all’estero
-B A B A B A
-Rappresentanza all’estero in caso B A B A B A
-di domanda dall’estero
-Tipo di naturalizzazione
-B A B A B A
-Comune di naturalizzazione
-B A B A B A
-Data della decisione
-B A B A B A
-Collaboratore specialista
-B A B A B A
-competente
-Data di naturalizzazione
-B A B A B A
-Data passaggio in giudicato
-B A B A B A
-Ordini/provvedimenti presi
-B A B A B A
-Nome e indirizzo degli interessati B A B
-B A
-Controllo del disbrigo
-B A B
-B A
-Fatturazione
-B A B A B
-k. Dati sulla cittadinanza relativi alla procedura di annullamento
-Data della decisione dell’ultima
-B
-B
-B
-procedura di naturalizzazione
-Data di nascita della persona la
-B
-B
-B
-cui naturalizzazione va annullata
-B
-B
-B
-Data di nascita del coniuge o
-del partner registrato
-Data del matrimonio
-B
-B
-B
-
-32
-
-I
-
-II
-
-III
-
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-UCC
-
-fedpol
-
-TAF I
-
-SIC
-
-ASC
-
-CP
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-IV
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-142.513
-
-Ordinanza SIMIC
-
-33
-
-I
-
-II
-
-III
-
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-IV
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A A
-A
-A A
-A
-A
-A A
-A A
-
-A
-A
-
-A
-A
-A
-
-A A
-A A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A A
-A A
-A A
-
-UFAS
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-A
-A
-A
-
-UFG
-
-A
-A
-A
-
-TAF II
-
-UCC
-
-TAF I
-
-SIC
-
-ASC
-
-CP
-
-V
-
-AFD
-
-IV
-
-AFC
-
-III
-
-DFAE
-
-II
-
-fedpol
-
-RSE
-
-I
-
-Cognomi e nomi del coniuge
-B
-B
-svizzero
-Data audizione diretta coniuge
-B
-B
-Data audizione cantonale coniuge B
-B
-Data separazione
-B
-B
-B
-B
-Numero di mesi fino alla
-separazione
-Dichiarazione unione coniugale
-B
-B
-B
-B
-Data firma dichiarazione unione
-coniugale
-Divorzio chiesto da
-B
-B
-Data domanda divorzio
-B
-B
-Data divorzio
-B
-B
-l. Misure d’allontanamento e di respingimento
-Data di notificazione
-B B A
-Valevole dal e fino al
-B B A
-Abrogato il
-B B A
-Motivazione
-B B A
-Ramo economico
-B B A
-Data della domanda
-B B A
-Termine di partenza
-B B A
-Proroga del termine di partenza
-B B A
-fino
-Data di partenza
-B B A
-Sospensione dal e fino al
-B B A
-Osservazioni come da decisione
-B B A
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-34
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-A
-
-A
-A
-
-AFD
-
-A
-
-A
-
-AFC
-
-B
-
-A
-
-CdA
-
-A A
-A A
-
-AFCt
-
-A
-A
-
-IV
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-
-A A
-A A
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-B
-B
-
-A
-A
-
-A
-A
-
-B
-B
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-UFAS
-
-SCAR
-
-A
-
-CDF
-
-A
-
-B
-B
-
-Cit.
-
-A A
-A A
-
-A
-A
-
-COM
-
-A
-A
-
-A
-A
-
-UFG
-
-A
-A
-
-A
-A
-
-UCC
-
-A
-A
-
-A
-A
-
-fedpol
-
-TAF I
-
-A
-A
-
-V
-
-SIC
-III
-
-IV
-
-ASC
-
-II
-
-III
-
-CP
-
-I
-
-OCF
-
-DFAE
-
-II
-
-RSE
-
-I
-
-m. Rapporto di controllo alla frontiera
-N. posto di confine
-B A
-Designazione del posto di confine B A
-e del funzionario
-Luogo di passaggio della
-B A
-frontiera
-Date di entrata e di partenza
-B A
-Mezzo di trasporto
-B A
-Motivo del trattenimento
-B A
-Passaggio di frontiera osservato
-B A
-da/non osservato
-Fatti
-B A
-Osservazioni interne
-B A
-Descrizione della falsificazione
-B A
-Data/ora del respingimento
-B A
-Stesura rapporto di polizia (sì/no) B A
-Motivi del respingimento
-B A
-(codice)
-B A
-Data/ora della consegna alla
-polizia
-n. Osservazioni strutturate
-Codici d’osservazione
-B B
-Codici d’osservazione validi dal e B B
-fino al
-Collaboratore specialista
-B B
-Utente
-B B
-Data della mutazione
-B B
-
-TAF II
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Ordinanza SIMIC
-
-I
-
-o. Ricerca del luogo di soggiorno
-Richiedente (cognomi/indirizzo:
-soltanto per conteggio finale
-tasse)
-p. Tasse
-Tasse delle autorità degli stranieri
-Tasse delle autorità cantonali
-del lavoro
-Tasse delle autorità preposte
-alla cittadinanza
-Saldo cassa
-q. Protocollo delle mutazioni
-Tipo di mutazione
-Utente
-Data della mutazione
-Data dell’evento
-Data del rilascio
-Autorità decisionale e autorità
-richiedente
-Tipo di decisione
-3. Settore dell’asilo
-a. Identità
-Religione
-Lingua materna
-Gruppo etnico
-Cittadinanza alla nascita
-
-35
-
-II
-
-III
-
-B
-
-A
-
-IV
-
-V
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-II
-
-III
-
-B
-B
-
-B
-B
-
-B
-
-B
-
-B
-
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-IV
-
-B
-B
-B
-
-B
-
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A A
-
-A
-
-A
-A
-A
-A
-
-A A
-A A
-A A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-W A
-
-A
-A
-A
-A
-
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-UCC
-
-TAF I
-
-fedpol
-I
-
-B
-B
-
-SIC
-
-ASC
-
-CP
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-36
-
-III
-
-IV
-
-V
-
-B
-B
-B
-B
-B
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-B
-A
-
-B
-
-B
-
-B
-
-B
-
-A
-
-A
-
-B
-B
-B
-B
-
-A B
-A B
-A B
-A B
-
-A
-B
-B
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-
-A
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-B
-B
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-ASC
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-W A A
-W A A
-W A A
-A A
-A A
-W A A
-A A
-
-A
-A
-A
-A
-
-UFAS
-
-A
-
-A
-
-AFD
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-A
-
-AFC
-
-A
-
-A
-A
-A
-A
-A
-
-CdA
-
-A
-
-AFCt
-
-A
-
-A
-
-SCAR
-
-A
-
-A
-
-CDF
-
-A
-
-A
-A
-A A
-A
-A
-A A
-
-Cit.
-
-A
-A
-A
-
-COM
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-UFG
-
-IV
-
-TAF II
-
-III
-
-A
-
-DFAE
-
-II
-
-A
-A
-A
-
-A
-A
-A
-
-fedpol
-
-RSE
-
-I
-
-A
-A
-A
-
-SIC
-
-UCC
-
-II
-
-A
-B
-A B
-A B
-A B
-A B
-A B
-
-CP
-
-I
-
-B
-B
-B
-B
-B
-B
-B
-
-OCF
-
-Luogo di nascita
-Codice d’origine
-Cognomi e nomi dei genitori
-Mezzi finanziari propri
-Dichiarazione di garanzia
-Indirizzi
-Categorie di identità
-(Codice NINA)
-b. Documenti del Paese d’origine
-Classificazione (originale,
-copia, ecc.)
-c. Procedura
-In generale:
-Tipo di pratica
-Caso medico
-Tipo di trattamento
-Data e ora del deposito
-della domanda
-Stato della procedura
-Cognomi e indirizzo degli
-interessati
-Cantone di attribuzione
-Data di apertura della pratica
-Data del disbrigo della pratica
-Passaggio in giudicato
-Termini
-
-TAF I
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Ordinanza SIMIC
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-IV
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-B
-
-A
-
-A A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A A
-A A
-
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-
-A
-A
-A
-
-A
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A A
-A A
-A A
-A
-A
-
-A
-A
-A
-A
-A
-
-B
-A
-
-A
-A
-A
-
-A
-
-A
-A
-A
-
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-
-UFAS
-
-A
-
-III
-
-CdA
-
-COM
-
-UCC
-
-TAF I
-
-SIC
-
-ASC
-
-CP
-
-A
-
-II
-
-AFD
-
-A
-
-A
-
-A
-A
-
-I
-
-AFC
-
-A
-
-A
-
-AFCt
-
-A
-
-A
-
-SCAR
-
-B
-
-A
-
-A
-A
-
-CDF
-
-A
-A
-
-Cit.
-
-A
-A
-
-UFG
-
-V
-
-A
-A
-
-TAF II
-
-IV
-
-37
-
-II
-
-DFAE
-
-I
-
-fedpol
-
-RSE
-
-III
-
-Codice d’osservazione
-B A B
-Data di deposito e di evasione
-B A B
-del ricorso
-Collaboratore specialista
-A A B
-competente
-Rilevamento delle impronte digitali:
-N. di controllo del processo
-B A B
-(NCP)
-Luogo, data e ora del rilevamento B A B
-Attribuzione e ripartizione:
-Data di disbrigo della decisione
-B A B
-d’attribuzione
-Motivo della mutazione
-B A B
-Cantone interessato
-B A B
-dalla ripartizione
-Data ripartizione
-B A B
-Determinante sì/no
-B A B
-Riga per commento
-B A B
-Collaboratore specialista
-B A B
-Documento di legittimazione settore dell’asilo:
-Categoria
-B A B
-Data dell’allestimento
-B A B
-Valevole fino
-B A B
-Attività lucrativa
-B A A
-Cognome e indirizzo del datore
-B A A
-di lavoro
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-IV
-
-V
-
-I
-
-II
-
-III
-
-IV
-
-A
-
-A
-A
-A
-A
-A
-
-A A
-
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-DFAE
-
-A
-A
-A
-A
-
-RSE
-
-A
-
-UCC
-
-A
-
-TAF I
-
-A A
-
-SIC
-
-ASC
-
-CP
-
-UFG
-
-III
-
-fedpol
-
-Collaboratore specialista
-B A B A A B
-A A
-A A A
-Contributo speciale:
-Obbligo contributo speciale
-B A A A A A A A A
-Obbligo massimo
-B A A A A A A A A
-Saldo
-B A A A A A A A A
-Cronologia
-B A A A A A A A A
-d. Dati relativi agli accertamenti della provenienza in base alla lingua (dati LINGUA)
-Mandato:
-Data di ricezione (mandato)
-B B
-B
-Paese d’origine indicato
-B B
-B
-dal richiedente
-Regione d’origine indicata
-B B
-B
-dal richiedente
-Conoscenze linguistiche
-B B
-B
-Conoscenze linguistiche testate
-B B
-B
-Competenza della lingua
-B B
-B
-Lingua madre
-B B
-B
-Stato del mandato
-B B
-B
-Dati complementari del
-B B
-B
-richiedente
-Data del colloquio
-B B
-B
-Data di chiusura
-B B
-B
-Registrato il
-B B
-B
-Paese
-B B
-B
-Luoghi o regione di soggiorno
-B B
-B
-Data dell’inizio e della fine del
-B B
-B
-
-38
-
-II
-
-TAF II
-
-I
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Ordinanza SIMIC
-
-soggiorno
-Analisi e perizie:
-Registrazioni sonore
-Esperto
-Colloquio fatto da
-Linguista responsabile
-Tipo di perizia
-Lingua della perizia
-Risultato:
-Campi analizzati
-Categorie
-Paese
-Regione
-Cerchia o comunità linguistica
-Dichiarazioni di provenienza
-confermate
-
-39
-
-I
-
-II
-
-III
-
-IV
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-V
-
-I
-
-II
-
-III
-
-IV
-
-UFAS
-
-AFD
-
-AFC
-
-CdA
-
-AFCt
-
-SCAR
-
-CDF
-
-Cit.
-
-COM
-
-UFG
-
-TAF II
-
-DFAE
-
-RSE
-
-UCC
-
-fedpol
-
-TAF I
-
-SIC
-
-ASC
-
-CP
-
-OCF
-
-Partner SEM
-
-UCL
-
-SEM
-
-MIGRA
-
-Denominazione dei campi di dati
-
-142.513
-
-Migrazione
-
-Allegato 2133
 (art. 13 cpv. 2)
 
-Dati che possono essere comunicati ad autorità e organizzazioni
-conformemente all’articolo 13
+# Dati che possono essere comunicati ad autorità e organizzazioni conformemente all’articolo 13
+
 Legenda
+
 Comunicazione dei dati:
-CD:
 
-ammessa
-
-Vuoto:
-
-non ammessa
+- CD: ammessa
+- Vuoto: non ammessa
 
 Unità organizzative:
-OSAR:
 
-Organizzazione svizzera di aiuto ai rifugiati
+- OSAR: Organizzazione svizzera di aiuto ai rifugiati
+- CSC/CCC: Cassa svizzera di compensazione (AVS/AI) / <br> Casse di compensazione cantonali
 
-CSC/CCC:
+|  | OSAR | CSC/CCC |
+|---|---|---|
+| Dati personali asilo |  |  |
+| Cognome(i) | CD | CD |
+| Nome(i) | CD | CD |
+| Cognome(i) e nome(i) dei genitori | CD | CD |
+| Appellativo(i) | CD | CD |
+| Data di nascita | CD | CD |
+| Sesso | CD | CD |
+| Cittadinanza | CD | CD |
+| Numero personale settore dell’asilo | CD | CD |
+| ID personale SIMIC | CD | CD |
+| Numero d’assicurato AVS |  | CD |
+| Indirizzi | CD | CD |
+| Procedura |  |  |
+| Tipo di pratica |  | CD |
+| Tipo di disbrigo |  | CD |
+| Stato della procedura |  | CD |
+| Cantone di attribuzione | CD | CD |
+| Data di apertura della pratica | CD |  |
 
-Cassa svizzera di compensazione (AVS/AI) /
-Casse di compensazione cantonali
-OSAR
-
-CSC/CCC
-
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-CD
-
-Dati personali asilo
-Cognome(i)
-Nome(i)
-Cognome(i) e nome(i) dei genitori
-Appellativo(i)
-Data di nascita
-Sesso
-Cittadinanza
-Numero personale settore dell’asilo
-ID personale SIMIC
-Numero d’assicurato AVS
-Indirizzi
-
-CD
-
-Procedura
-Tipo di pratica
-Tipo di disbrigo
-Stato della procedura
-Cantone di attribuzione
-Data di apertura della pratica
-
-133
-
-40
-
-CD
-CD
-
-CD
-CD
-CD
-CD
-
-Nuovo testo giusta il n. II dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011
-(RU 2011 5197).
-
-Ordinanza SIMIC
-
-142.513
 Allegato 3
+
 (art. 24)
 
-Modifica del diritto vigente
-...134
+# Modifica del diritto vigente
 
-134
+...[^134]
 
-Le mod. possono essere consultate alla RU 2006 1945.
+Allegato 4*[^135]*
 
-41
+(art. 2 lett. a n. 5)
 
-142.513
+# Accordi d’associazione a Schengen e Dublino
 
-42
+## 1. Accordi d’associazione a Schengen
 
-Migrazione
+Gli accordi d’associazione a Schengen comprendono gli accordi seguenti:
+
+- a. Accordo del 26 ottobre 2004[^136] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^137] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^138] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004[^139] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^140] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^141] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+
+## 2. Accordi d’associazione a Dublino
+
+Gli accordi d’associazione a Dublino comprendono gli accordi seguenti:
+
+- a. Accordo del 26 ottobre 2004[^142] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^143] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^144] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^145] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+
+[^1]: RS 142.51
+[^2]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^3]: RS 142.20
+[^4]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^5]: Nuovo testo giusta l’all. n. II 3 dell’O del 17 giu. 2016 sulla cittadinanza, in vigore dal 1° gen. 2018 (RU 2016 2577).
+[^6]: RS 141.0
+[^7]: RS 0.142.112.681
+[^8]: RS 0.632.31
+[^9]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^10]: Introdotta dal n. III 3 dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^11]: RS 0.142.113.672
+[^12]: RS 142.31
+[^13]: RS 0.142.30
+[^14]: RS 0.142.40
+[^15]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^16]: Abrogata dall’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
+[^17]: Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^18]: Introdotto dal n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
+[^19]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^20]: RS 831.10
+[^21]: Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^22]: Introdotto dal n. I dell’O del 24 ott. 2007 (RU 2007 5615). Abrogato dal n. I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1453).
+[^23]: Nuovo testo giusta il n. I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1453).
+[^24]: RS 823.20
+[^25]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^26]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^27]: Nuovo testo giusta il n. I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2177).
+[^28]: RS 142.20
+[^29]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^30]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^31]: RS 823.20
+[^32]: RS 142.203
+[^33]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^34]: Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^35]: Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^36]: RS 120
+[^37]: Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^38]: RS 361.0
+[^39]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^40]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^41]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^42]: RS 142.20
+[^43]: RS 955.0
+[^44]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^45]: RS 351.1
+[^46]: RS 211.222.32
+[^47]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^48]: Nuovo testo giusta l’all. 4 dell’O del 18 dic. 2013 sul sistema centrale d’informazione visti e sul sistema nazionale d’informazione visti, con effetto dal 20 gen. 2014 (RU 2014 3).
+[^49]: RS 823.20
+[^50]: RS 823.201
+[^51]: Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^52]: RS 210
+[^53]: RS 211.231
+[^54]: RS 142.31
+[^55]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^56]: RS 431.02
+[^57]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305). Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^58]: RS 121
+[^59]: RS 141.0
+[^60]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^61]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
+[^62]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
+[^63]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^64]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio del 29 aprile 2004 relativo al coordinamento dei sistemi di sicurezza sociale, GU L 166 del 30.4.2004, pag. 1; modificato da ultimo dal Regolamento (UE) n. 1372/2013, GU L 346 del 20.12.2013, pag. 27.
+[^65]: Nuovo testo giusta l’all. n. 9 dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
+[^66]: Nuovo testo giusta il n. I 6 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^67]: RS 361.0
+[^68]: Nuovo testo giusta l’all. n. 3 dell’O del 7 nov. 2012 sulla protezione extraprocessuale dei testimoni, in vigore dal 1° gen. 2013 (RU 2012 6731).
+[^69]: RS 142.31
+[^70]: RS 955.0
+[^71]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^72]: RS 351.1
+[^73]: RS 211.222.32
+[^74]: Nuovo testo giusta il n. II 7 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^75]: Nuovo testo giusta l’all. n. I dell’O del 4 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 3061).
+[^76]: RS 210
+[^77]: RS 211.231
+[^78]: Introdotta dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^79]: RS 431.02
+[^80]: Introdotta dall’all. n. 9 dell’O del 12 dic. 2008 (RU 2008 6305 Nuovo testo giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933).
+[^81]: RS 121
+[^82]: RS 141.0
+[^83]: RS 142.20
+[^84]: Introdotta dal n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^85]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Nuovo testo giusta il n. I dell’O del 21 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4569).
+[^86]: Introdotta dal n. I dell’O del 16 nov. 2011 (RU 2011 5197). Abrogata dal n. I dell’O del 21 nov. 2018, con effetto dal 1° gen. 2019 (RU 2018 4569).
+[^87]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^88]: Introdotta dal n. I dell’O del 2 set. 2015, in vigore dal 1° ott. 2015 (RU 2015 3047).
+[^89]: RS 142.31
+[^90]: RS 431.012.1
+[^91]: RS 431.021
+[^92]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^93]: Introdotto dall’all. n. 1 dell’O del 26 gen. 2011 sul numero d’identificazione delle imprese, in vigore dal 1° apr. 2011 (RU 2011 533).
+[^94]: Introdotto dall’all. n. 2 dell’O del 17 dic. 2010 (RU 2011 99). Abrogato dal n. I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 933).
+[^95]: RS 235.11
+[^96]: [RU 2003 3687, 2007 3401 art. 22 cpv. 2, 2010 635 all. n. 2, 2011 449. RU 2011 6093 art. 29]. Vedi ora l’O del 9 dic. 2011 (RS 172.010.58)
+[^97]: RS 142.31
+[^98]: Nuova espressione giusta il n. I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 933). Di detta mod. è stato tenuto conto in tutto il presente testo.
+[^99]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^100]: RS 142.201
+[^101]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^102]: Introdotta dall’all. n. 2 dell’O del 17 dic. 2010, in vigore dal 24 gen. 2011 (RU 2011 99).
+[^103]: RS 235.1
+[^104]: RS 172.021
+[^105]: RS 142.20
+[^106]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^107]: RS 142.20
+[^108]: RS 142.31
+[^109]: RS 141.0
+[^110]: RS 0.142.112.681
+[^111]: RS 0.632.31
+[^112]: Tali Acc. sono menzionati nell’all. 4 n. 1.
+[^113]: Tali Acc. sono menzionati nell’all. 4 n. 2.
+[^114]: Nuovo testo giusta il n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^115]: RS 431.012.1
+[^116]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^117]: Nuovo testo giusta il n. I dell’O del 16 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5197).
+[^118]: RS 142.209
+[^119]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^120]: [RU 1994 2859, 1996 194,1999 1240,2001 3184,2002 1741 art. 35 n. 3,2003 1380 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4,2005 1321]
+[^121]: [RU 1994 2859, 1996 194,1999 1240,2001 3184,2002 1741 art. 35 n. 3,2003 1380 art. 18 n. 1, 2004 1569 n. II 3 4813 all. n. 4,2005 1321]
+[^122]: RU 1999 2351, 2001 1752, 2004 4813 all. n. 5
+[^123]: [RU 1992 2425, 1994 2880, 1995 5047, 1999 2351 all. 3, 2000 1227 all. n. II 2 2937, 2003 4333, 2004 4813 all. n. 6]
+[^124]: RS 235.1
+[^125]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5615).
+[^126]: Introdotto dall’all. n. 1 dell’O del 21 nov. 2007 sull’armonizzazione dei registri, in vigore dal 1° gen. 2008 (RU 2007 6719).
+[^127]: RS 431.02
+[^128]: RS 831.101
+[^129]: RS 823.20
+[^130]: RS 142.20
+[^131]: RS 142.31
+[^132]: RS 141.0
+[^133]: O del 22 mag. 2002 sull’introduzione della libera circolazione ( RS 142.203).
+[^134]: Le mod. possono essere consultate alla RU 2006 1945.
+[^135]: Introdotto dal n. I 1 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nouvo testo giusta il n. n. I de l’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3731).
+[^136]: RS 0.362.31
+[^137]: RS 0.362.1
+[^138]: RS 0.362.11
+[^139]: RS 0.362.32
+[^140]: RS 0.362.33
+[^141]: RS 0.362.311
+[^142]: RS 0.142.392.68
+[^143]: RS 0.363.32
+[^144]: RS 0.142.393.141
+[^145]: RS 0.142.395.141
