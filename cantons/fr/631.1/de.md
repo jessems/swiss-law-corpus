@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6800/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die direkten Kantonssteuern
 
 (DStG)
 
-vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2020)
+vom 06.06.2000 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -494,7 +494,7 @@ beschliesst:
 
 <sup>2</sup> Leben Ehegatten in rechtlich und tatsächlich ungetrennter Ehe, so werden vom Erwerbseinkommen, das ein Ehegatte unabhängig vom Beruf, Geschäft oder Gewerbe des andern Ehegatten erzielt, 500 Franken abgezogen; ein gleicher Abzug ist zulässig bei erheblicher Mitarbeit eines Ehegatten im Beruf, Geschäft oder Gewerbe des andern Ehegatten.
 
-<sup>3</sup> Von den Einkünften werden abgezogen die nachgewiesenen Kosten, jedoch höchstens 6000 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
+<sup>3</sup> Von den Einkünften werden die nachgewiesenen Kosten abgezogen, jedoch höchstens 12'000 Franken, für die Drittbetreuung jedes Kindes, das das 14. Altersjahr noch nicht vollendet hat und mit der steuerpflichtigen Person, die für seinen Unterhalt sorgt, im gleichen Haushalt lebt, soweit diese Kosten in direktem kausalem Zusammenhang mit der Erwerbstätigkeit, Ausbildung oder Erwerbsunfähigkeit der steuerpflichtigen Person stehen.
 
 <sup>4</sup> Von den einzelnen Gewinnen aus der Teilnahme an Geldspielen, die nach Artikel 25 Abs. 1 Bst. i–j nicht steuerfrei sind, werden 5 %, jedoch höchstens 5000 Franken, als Einsatzkosten abgezogen.
 
@@ -531,7 +531,7 @@ beschliesst:
 
 <sup>2</sup> Zusätzlich werden abgezogen:
 
-- a) ein Betrag von 2500 Franken für jede steuerpflichtige Person ohne Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen, deren Einkommen, nach Abzug der Beträge nach Absatz 1, 12'000 Franken nicht übersteigt. Der Abzug wird um 200 Franken für jedes zusätzliche Einkommen von 1000 Franken gekürzt;
+- a) ein Betrag von 4000 Franken für jede steuerpflichtige Person ohne Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen, deren Einkommen, nach Abzug der Beträge nach Absatz 1, 20'000 Franken nicht übersteigt. Der Abzug wird für jedes zusätzliche Einkommen von 1000 Franken um 200 Franken gekürzt;
 - b) ein Betrag von 5000 Franken für jede steuerpflichtige Person mit Unterhaltslast, mit Ausnahme der Empfänger von AHV/IV-Leistungen, deren Einkommen, nach Abzug der Beträge nach Absatz 1, 24'000 Franken nicht übersteigt. Der Abzug wird um 200 Franken für jedes zusätzliche Einkommen von 1000 Franken gekürzt;
 - c) ein Betrag von 9000 Franken für jeden Empfänger von AHV/IV-Leistungen ohne Unterhaltslast, dessen Einkommen, nach Abzug der Beträge nach Absatz 1, 24'000 Franken nicht übersteigt. Der Abzug wird um 300 Franken für jedes zusätzliche Einkommen von 1000 Franken gekürzt;
 - d) ein Betrag von 11'000 Franken für jeden Empfänger von AHV/IV-Leistungen mit Unterhaltslast, dessen Einkommen, nach Abzug der Beträge nach Absatz 1, 30'000 Franken nicht übersteigt. Der Abzug wird um 400 Franken für jedes zusätzliche Einkommen von 1000 Franken gekürzt.
@@ -803,38 +803,30 @@ beschliesst:
 
 ###### Art. 61 Sozialabzüge
 
-<sup>1</sup> Für Verheiratete, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, wird ein Betrag von 70'000 Franken abgezogen, wenn das Reinvermögen nicht 125'000 Franken übersteigt. Dieser Abzug wird für jedes zusätzliche Reinvermögen von 35'000 Franken um 20'000 Franken gekürzt.
+<sup>1</sup> Für Verheiratete, die in rechtlich und tatsächlich ungetrennter Ehe leben, sowie für verwitwete, gerichtlich oder tatsächlich getrennt lebende, geschiedene und ledige Steuerpflichtige, die mit Kindern oder unterstützungsbedürftigen Personen im gleichen Haushalt zusammenleben und deren Unterhalt zur Hauptsache bestreiten, wird ein Betrag von 105'000 Franken abgezogen, wenn das Reinvermögen 125'000 Franken nicht übersteigt. Dieser Abzug wird für jedes zusätzliche Reinvermögen von 35'000 Franken um 20'000 Franken gekürzt.
 
-<sup>2</sup> Für alleinstehende Personen wird ein Betrag von 35'000 Franken abgezogen, wenn das Reinvermögen nicht 75'000 Franken übersteigt. Dieser Abzug wird für jedes zusätzliche Reinvermögen von 25'000 Franken um 10'000 Franken gekürzt.
+<sup>2</sup> Für alleinstehende Personen wird ein Betrag von 55'000 Franken abgezogen, wenn das Reinvermögen 75'000 Franken nicht übersteigt. Dieser Abzug wird für jedes zusätzliche Reinvermögen von 25'000 Franken um 10'000 Franken gekürzt.
 
-<sup>3</sup> Die Steuerpflicht beginnt bei einem steuerbaren Vermögen von 20'000 Franken für die steuerpflichtige Person und bei einem solchen von 35'000 Franken für das Ehepaar oder eine steuerpflichtige Person mit Familienunterhaltslast.
+<sup>3</sup> …
 
 ### 2.4.4 Steuerberechnung
 
 ###### Art. 62
 
-<sup>1</sup> Die Vermögenssteuer wird gemäss nachstehender Abstufung berechnet, wobei sich der Steuersatz nach dem gesamten steuerbaren Vermögen richtet:
+<sup>1</sup> …
 
-| Fr. | ‰ |
-|---|---|
-| von 20'000 bis 25'099 | 0,90 ‰ |
-| von 25'100 bis 35'099 | 1,14 ‰ |
-| von 35'100 bis 55'099 | 1,38 ‰ |
-| von 55'100 bis 85'099 | 1,62 ‰ |
-| von 85'100 bis 125'099 | 1,86 ‰ |
-| von 125'100 bis 175'099 | 2,10 ‰ |
-| von 175'100 bis 225'099 | 2,30 ‰ |
-| von 225'100 bis 325'099 | 2,40 ‰ |
-| von 325'100 bis 450'099 | 2,50 ‰ |
-| von 450'100 bis 550'099 | 2,60 ‰ |
-| von 550'100 bis 650'099 | 2,80 ‰ |
-| von 650'100 bis 775'099 | 2,90 ‰ |
-| von 775'100 bis 875'099 | 3,00 ‰ |
-| von 875'100 bis 975'099 | 3,10 ‰ |
-| von 975'100 bis 1'100'099 | 3,20 ‰ |
-| ab 1'100'100 | 3,30 ‰ |
+<sup>1a</sup> Die Vermögenssteuer wird gemäss nachstehender Abstufung berechnet, wobei sich der Steuersatz nach dem gesamten steuerbaren Vermögen richtet:
 
-<sup>2</sup> Vermögensbruchteile werden auf den nächst tieferen Betrag von 100 Franken abgerundet.
+- a) für die erste Vermögenstranche bis 50'000 Franken:
+- b) für die Vermögenstranche von 50'001 bis 100'000 Franken:
+- c) für die Vermögenstranche von 100'001 bis 200'000 Franken:
+- d) für die Vermögenstranche von 200'001 bis 400'000 Franken:
+- e) für die Vermögenstranche von 400'001 bis 700'000 Franken:
+- f) für die Vermögenstranche von 700'001 bis 1'000'000 Franken:
+- g) für die Vermögenstranche von 1'000'000 bis 1'200'000 Franken:
+- h) für die Vermögensbeträge über 1'200'000 Franken:
+
+<sup>2</sup> Vermögensbruchteile werden auf den nächst tieferen Betrag von 1000 Franken abgerundet.
 
 ###### Art. 62a Ausgleich der Folgen der kalten Progression
 
@@ -924,11 +916,11 @@ beschliesst:
 
 ## 3.1 Natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton
 
-###### Art. 71 Der Quellensteuer unterworfene Personen
+###### Art. 71 Der Quellensteuer unterworfene Arbeitnehmer
 
-<sup>1</sup> Ausländische Arbeitnehmer, die die fremdenpolizeiliche Niederlassungsbewilligung nicht besitzen, im Kanton jedoch steuerrechtlichen Wohnsitz oder Aufenthalt haben, werden für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einem Steuerabzug an der Quelle unterworfen. Davon ausgenommen sind Einkünfte, die der Besteuerung nach Artikel 38a unterstehen.
+<sup>1</sup> Arbeitnehmer ohne Niederlassungsbewilligung, die im Kanton steuerrechtlichen Wohnsitz oder Aufenthalt haben, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit einer Quellensteuer. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 38a unterstehen.
 
-<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, werden im ordentlichen Verfahren veranlagt, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
+<sup>2</sup> Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe leben, unterliegen nicht der Quellensteuer, wenn einer der Ehegatten das Schweizer Bürgerrecht oder die Niederlassungsbewilligung besitzt.
 
 ###### Art. 72 Steuerbare Leistungen
 
@@ -936,30 +928,59 @@ beschliesst:
 
 <sup>2</sup> Steuerbar sind insbesondere:
 
-- a) alle Einkünfte aus einem Arbeitsverhältnis, wie die Gehälter und Arbeitslöhne mit sämtlichen Zulagen, die Sporteln und alle weiteren Leistungen, die sich aus dem Arbeitsverhältnis ergeben, sowie die Nebenbezüge, Gratifikationen, Provisionen, Kommissionen, Trinkgelder, Tantiemen, Mitarbeiterbeteiligungen, Dienstaltersgeschenke, Treueprämien und Entschädigungen für Sonderleistungen;
-- b) alle an die Stelle des Erwerbseinkommens tretenden Ersatzeinkünfte aus Arbeitsverhältnis sowie aus Kranken-, Unfall-, Invaliden- und Arbeitslosenversicherung; dazu gehören insbesondere Taggelder, Entschädigungen, Teilrenten und an deren Stelle tretende Kapitalleistungen.
+- a) die Einkommen aus unselbstständiger Erwerbstätigkeit nach Artikel 71 Abs. 1, die Nebeneinkünfte wie geldwerte Vorteile aus Mitarbeiterbeteiligungen sowie Naturalleistungen, nicht jedoch die vom Arbeitgeber getragenen Kosten der berufsorientierten Aus- und Weiterbildung nach Artikel 18 Abs. 1<sup>bis</sup>;
+- b) die Ersatzeinkünfte.
 
-<sup>3</sup> Naturalleistungen und Trinkgelder werden in der Regel nach den für die eidgenössische Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
+<sup>3</sup> …
 
-###### Art. 73 Grundlage der Steuertarife
+###### Art. 73 Quellensteuerabzug
 
-<sup>1</sup> Der Staatsrat setzt die Quellensteuertarife entsprechend den für die Einkommenssteuer natürlicher Personen geltenden Steuersätzen fest und erlässt die notwendigen Vorschriften.
+<sup>1</sup> Der Quellensteuerabzug wird auf der Grundlage der für die Einkommenssteuer natürlicher Personen geltenden Steuertarife festgesetzt; er gilt für die Kantons-, Gemeinde- und Kirchensteuern sowie für die direkte Bundessteuer.
 
-<sup>2</sup> Diese Tarife umfassen die Kantons-, Gemeinde- und Kirchensteuern sowie die direkte Bundessteuer.
+<sup>2</sup> Die Gemeinde- und Kirchensteuern entsprechen der durchschnittlichen Steuerbelastung der Gemeinden und Pfarreien (Kirchgemeinden) des Kantons; es werden im ganzen Kanton dieselben Tarife angewandt.
 
-<sup>3</sup> Die Gemeinde- und Kirchensteuern entsprechen der durchschnittlichen Steuerbelastung der Gemeinden und Pfarreien (Kirchgemeinden) des Kantons; es werden im ganzen Kanton dieselben Tarife angewandt.
+<sup>3</sup> Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen Rechnung tragen.
 
-###### Art. 74 Ausgestaltung der Steuertarife
+<sup>4</sup> Berufskosten, Versicherungsprämien sowie der Abzug für Familienlasten und bei Erwerbstätigkeit beider Ehegatten werden pauschal berücksichtigt. Die Kantonale Steuerverwaltung veröffentlicht die Beträge der verschiedenen Pauschalen.
 
-<sup>1</sup> Bei der Festsetzung der Steuertarife werden Pauschalen für Berufskosten und Versicherungsprämien, Abzüge für Familienlasten und bei Erwerbstätigkeit beider Ehegatten berücksichtigt.
+<sup>5</sup> Der Staatsrat setzt die Quellensteuertarife entsprechend den Grundsätzen nach den Absätzen 1–4 fest. Er bestimmt auch die Vorschriften in Einhaltung der Bestimmungen der Eidgenössischen Steuerverwaltung nach Artikel 33 Abs. 4 des Bundesgesetzes vom 14. Dezember 1990 über die Harmonisierung der direkten Steuern der Kantone und Gemeinden.
 
-<sup>2</sup> Der Steuerabzug für die in rechtlich und tatsächlich ungetrennter Ehe lebenden Ehegatten, die beide erwerbstätig sind, richtet sich nach Tarifen, die ihrem Gesamteinkommen Rechnung tragen und die Pauschalen und Abzüge nach Absatz 1 berücksichtigen.
+###### Art. 73a Obligatorische nachträgliche ordentliche Veranlagung
 
-###### Art. 75 Abgegoltene Steuern
+<sup>1</sup> Personen, die nach Artikel 71 der Quellensteuer unterliegen, werden nachträglich im ordentlichen Verfahren veranlagt, wenn:
 
-<sup>1</sup> Der Quellensteuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons-, Gemeinde- und Kirchensteuern; er erhöht sich um die entsprechenden Ansätze für die direkte Bundessteuer. Die Besteuerung im ordentlichen Verfahren nach Artikel 78 bleibt vorbehalten.
+- a) ihr Bruttoeinkommen in einem Steuerjahr einen bestimmten Betrag erreicht oder übersteigt; oder
+- b) sie über Vermögen und Einkünfte verfügen, die nicht der Quellensteuer unterliegen.
 
-<sup>2</sup> Die Kantonale Steuerverwaltung teilt den vom Schuldner der steuerbaren Leistung bezahlten Betrag nach Abzug der direkten Bundessteuer unter Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
+<sup>2</sup> Der Betrag nach Absatz 1 Bst. a wird vom Eidgenössischen Finanzdepartement festgelegt und vom Staatsrat übernommen.
+
+<sup>3</sup> Der nachträglichen ordentlichen Veranlagung unterliegt auch, wer mit einer Person nach Absatz 1 in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>4</sup> Personen mit Vermögen und Einkünften nach Absatz 1 Bst. b müssen das Formular für die Steuererklärung bis am 31. März des auf das Steuerjahr folgenden Jahres bei der zuständigen Behörde verlangen.
+
+<sup>5</sup> Die nachträgliche ordentliche Veranlagung gilt bis zum Ende der Quellensteuerpflicht.
+
+<sup>6</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+###### Art. 73b Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach Artikel 71 der Quellensteuer unterliegen und keine der Voraussetzungen nach Artikel 73a Abs.1 erfüllen, werden auf Antrag hin nachträglich im ordentlichen Verfahren veranlagt.
+
+<sup>2</sup> Der Antrag erstreckt sich auch auf den Ehegatten, der mit dem Antragsteller in rechtlich und tatsächlich ungetrennter Ehe lebt.
+
+<sup>3</sup> Er muss bis am 31. März des auf das Steuerjahr folgenden Jahres eingereicht werden. Für Personen, welche die Schweiz verlassen, endet die Frist für die Einreichung des Antrags zum Zeitpunkt der Abmeldung.
+
+<sup>4</sup> Erfolgt keine nachträgliche ordentliche Veranlagung auf Antrag, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons-, Gemeinde- und Kirchensteuer sowie direkten Bundessteuer auf dem Erwerbseinkommen. Nachträglich werden keine zusätzlichen Abzüge gewährt.
+
+<sup>5</sup> Artikel 73a Abs. 5 und 6 ist anwendbar.
+
+###### Art. 73c Örtliche Zuständigkeit
+
+<sup>1</sup> Die Kantonale Steuerverwaltung ist für die Bearbeitung der nachträglichen ordentlichen Veranlagungen zuständig, wenn die steuerpflichtige Person am Ende der Steuerperiode oder der Steuerpflicht im Kanton Freiburg steuerrechtlichen Wohnsitz oder Aufenthalt hatte.
+
+###### Art. 74 …
+
+###### Art. 75 …
 
 ###### Art. 76 Pflichten des Schuldners der steuerbaren Leistung
 
@@ -969,33 +990,27 @@ beschliesst:
 - b) bei Fälligkeit, ungeachtet allfälliger Einwände oder Lohnpfändungen, bei Geldleistungen die geschuldete Steuer zurückzubehalten und bei anderen Leistungen (namentlich Naturalleistungen und Trinkgeldern) die geschuldete Steuer von der steuerpflichtigen Person einzufordern;
 - c) mit der Kantonalen Steuerverwaltung über die der Quellensteuer unterworfenen Personen periodisch abzurechnen und die Quellensteuern fristgerecht abzuliefern; der Staatsrat setzt die Abrechnungsfristen fest;
 - d) der steuerpflichtigen Person einen Lohnausweis, eine Aufstellung oder eine Bestätigung über die Höhe des Steuerabzuges auszustellen und ihr alle zweckdienlichen Auskünfte, die sie verlangt oder die notwendig sind, auszuhändigen;
-- e) Steuerpflichtige, die der nachträglichen ordentlichen Veranlagung unterliegen, der Kantonalen Steuerverwaltung alljährlich unaufgefordert zu melden.
+- e) …
 
-<sup>2</sup> Der Steuerabzug ist auch dann vorzunehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist.
+<sup>2</sup> Er muss den Quellensteuerabzug auch dann vornehmen, wenn die steuerpflichtige Person in einem anderen Kanton steuerpflichtig ist.
 
 <sup>3</sup> Der Schuldner der steuerbaren Leistung haftet für die Entrichtung der Quellensteuer.
 
-<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision, deren Satz der Staatsrat festlegt. Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, so kann die Kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss die Kantonale Steuerverwaltung eine Schätzung vornehmen, da der Schuldner keine Abrechnung eingereicht hat, so entfällt die Bezugsprovision.
+<sup>4</sup> Der Schuldner der steuerbaren Leistung erhält für seine Mitwirkung eine Bezugsprovision von 1–2 % des gesamten Quellensteuerbetrags. Für Kapitalleistungen beträgt die Bezugsprovision 1 % des gesamten Quellensteuerbetrags, jedoch höchstens 50 Franken pro Kapitalleistung. Der Staatsrat setzt den Provisionssatz und die Bezugsmodalitäten fest. Er kann die Bezugsprovision je nach dem vom Schuldner der steuerbaren Leistung gewählten Abrechnungsverfahren abstufen. Verletzt der Schuldner der steuerbaren Leistung seine Verfahrenspflichten, so kann die Kantonale Steuerverwaltung die Bezugsprovision herabsetzen. Muss die Kantonale Steuerverwaltung eine Schätzung vornehmen, weil der Schuldner keine Abrechnung eingereicht hat, so entfällt die Bezugsprovision.
 
-###### Art. 77 Abrechnung
+###### Art. 77 …
 
-<sup>1</sup> Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
+###### Art. 78 …
 
-###### Art. 78 Vorbehalt der ordentlichen Veranlagung
+## 3.2 Natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz
 
-<sup>1</sup> Die der Quellensteuer unterliegenden Personen werden für ihr Einkommen, das dem Steuerabzug an der Quelle nicht unterworfen ist, sowie für ihr Vermögen im ordentlichen Verfahren veranlagt. Der anwendbare Steuersatz richtet sich nach dem gesamten Einkommen und Vermögen der steuerpflichtigen Person.
+###### Art. 79 …
 
-<sup>2</sup> Betragen die dem Steuerabzug an der Quelle unterworfenen Bruttoeinkünfte der steuerpflichtigen Person oder ihres Ehegatten, die in rechtlich und tatsächlich ungetrennter Ehe lebt und im Kanton Wohnsitz oder Aufenthalt hat, in einem Kalenderjahr mehr als den vom Staatsrat festgelegten Betrag, so wird eine nachträgliche Veranlagung für das gesamte Einkommen und Vermögen durchgeführt. Die an der Quelle abgezogene Steuer wird dabei zinslos angerechnet.
+###### Art. 80 Der Quellensteuer unterworfene Arbeitnehmer
 
-## 3.2 Natürliche und juristische Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz
+<sup>1</sup> Im Kanton unselbstständig erwerbstätige Grenzgänger sowie in der Schweiz erwerbstätige im Ausland wohnhafte Wochenaufenthalter und Kurzaufenthalter unterliegen für ihr in der Schweiz erzieltes Einkommen aus dieser Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte der Quellensteuer nach den Artikeln 71 und 72. Davon ausgenommen sind Einkommen, die der Besteuerung im vereinfachten Abrechnungsverfahren nach Artikel 38a unterstehen.
 
-###### Art. 79 Begriffsbestimmung
-
-<sup>1</sup> Als im Ausland wohnhafte Steuerpflichtige gelten natürliche Personen ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der Schweiz und juristische Personen ohne Sitz oder tatsächliche Verwaltung in der Schweiz.
-
-###### Art. 80 Arbeitnehmer
-
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die im Kanton für kurze Dauer, als Grenzgänger oder Wochenaufenthalter oder als leitende Angestellte für einen Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erwerbstätig sind, unterliegen für ihr Einkommen aus unselbstständiger Erwerbstätigkeit sowie für die an dessen Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der Bestimmungen über die Quellensteuer für natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton.
+<sup>2</sup> Ebenfalls der Quellensteuer nach den Artikeln 71 und 72 unterworfen sind Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse für diese Leistungen Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten; davon ausgenommen bleibt die Besteuerung der Seeleute für Arbeit an Bord eines Hochseeschiffes.
 
 ###### Art. 81 Künstler, Sportler und Referenten
 
@@ -1008,7 +1023,10 @@ beschliesst:
 - c) 18 % bei Tageseinkünften von 1001 bis 3000 Franken;
 - d) 22 % bei Tageseinkünften über 3000 Franken.
 
-<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten.
+<sup>3</sup> Als Tageseinkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge, nach Abzug der Gewinnungskosten. Letztere betragen:
+
+- a) 50 % der Bruttoeinkünfte bei Künstlern;
+- b) 20 % der Bruttoeinkünfte bei Sportlern sowie Referenten.
 
 <sup>4</sup> Der mit der Organisation der Darbietung beauftragte Veranstalter ist für die Steuer solidarisch haftbar.
 
@@ -1019,7 +1037,7 @@ beschliesst:
 - a) von juristischen Personen mit Sitz oder tatsächlicher Verwaltung im Kanton,
 - b) von ausländischen Unternehmen, die im Kanton Betriebsstätten unterhalten,
 
-unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle.
+unterliegen für die ihnen ausgerichteten Tantiemen, Sitzungsgelder, festen Entschädigungen, Mitarbeiterbeteiligungen und ähnlichen Vergütungen einem Steuerabzug an der Quelle. Dies gilt auch, wenn diese Vergütungen einem Dritten zufliessen.
 
 <sup>2</sup> Als steuerbare Einkünfte gelten die Bruttoeinkünfte, einschliesslich aller Zulagen und Nebenbezüge. Dazu gehören auch die Entschädigungen, die nicht der steuerpflichtigen Person selber, sondern einem Dritten zufliessen.
 
@@ -1056,9 +1074,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>4</sup> Der Staatsrat setzt die Bedingungen für die Rückerstattung der Steuer fest, wenn ein Doppelbesteuerungsabkommen die Befugnis zur Besteuerung der Personen nach Absatz 1 dem Ansässigkeitsstaat zuweist.
 
-###### Art. 85 Arbeitnehmer bei internationalen Transporten
-
-<sup>1</sup> Im Ausland wohnhafte Arbeitnehmer, die für Arbeit im internationalen Verkehr an Bord eines Schiffes oder eines Luftfahrzeuges oder bei einem Transport auf der Strasse Lohn oder andere Vergütungen von einem Arbeitgeber mit Sitz oder Betriebsstätte im Kanton erhalten, unterliegen für diese Leistungen und für die an deren Stelle tretenden Ersatzeinkünfte einem Steuerabzug an der Quelle nach Massgabe der Bestimmungen über die Quellensteuer für natürliche Personen mit steuerrechtlichem Wohnsitz oder Aufenthalt im Kanton.
+###### Art. 85 …
 
 ###### Art. 86 Liegenschaftsvermittler
 
@@ -1074,19 +1090,40 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 87 Abgegoltene Steuer
 
-<sup>1</sup> Der Quellensteuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons-, Gemeinde- und Kirchensteuern; er erhöht sich um die entsprechenden Sätze für die direkte Bundessteuer.
+<sup>1</sup> Der Quellensteuerabzug tritt an die Stelle der im ordentlichen Verfahren zu veranlagenden Kantons-, Gemeinde- und Kirchensteuern; er erhöht sich um die entsprechenden Sätze für die direkte Bundessteuer. Nachträglich werden keine zusätzlichen Abzüge gewährt.
 
-<sup>2</sup> Die Kantonale Steuerverwaltung teilt den vom Schuldner der steuerbaren Leistung bezahlten Betrag nach Abzug der direkten Bundessteuer unter Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
+<sup>2</sup> …
+
+<sup>3</sup> Bei Zweiverdienerehepaaren kann eine Korrektur des steuersatzbestimmenden Erwerbseinkommens für den Ehegatten vorgesehen werden.
+
+###### Art. 87a Nachträgliche ordentliche Veranlagung auf Antrag
+
+<sup>1</sup> Personen, die nach Artikel 80 der Quellensteuer unterliegen, können für jede Steuerperiode bis am 31. März des auf das Steuerjahr folgenden Jahres eine nachträgliche ordentliche Veranlagung beantragen, wenn:
+
+- a) der überwiegende Teil ihrer weltweiten Einkünfte, einschliesslich der Einkünfte des Ehegatten, in der Schweiz steuerbar ist;
+- b) ihre Situation mit derjenigen einer in der Schweiz wohnhaften steuerpflichtigen Person vergleichbar ist; oder
+- c) eine solche Veranlagung erforderlich ist, um Abzüge geltend zu machen, die in einem Doppelbesteuerungsabkommen vorgesehen sind.
+
+<sup>2</sup> Die Kantonale Steuerverwaltung ist zuständig für die Bearbeitung der Anträge auf nachträgliche ordentliche Veranlagung:
+
+- a) für im Ausland wohnhafte Arbeitnehmer: wenn sie am Ende der Steuerperiode oder der Steuerpflicht im Kanton erwerbstätig waren;
+- b) für Wochenaufenthalter: wenn sie am Ende der Steuerperiode oder der Steuerpflicht im Kanton Wochenaufenthalt hatten.
+
+<sup>3</sup> Die an der Quelle abgezogene Steuer wird zinslos angerechnet.
+
+<sup>4</sup> Der Staatsrat erlässt die Ausführungsbestimmungen gestützt auf die Verordnung des Eidgenössischen Finanzdepartements.
+
+###### Art. 87b Nachträgliche ordentliche Veranlagung von Amtes wegen
+
+<sup>1</sup> Unter den vom Eidgenössischen Finanzdepartement festgelegten Voraussetzungen kann die Kantonale Steuerverwaltung bei stossenden Verhältnissen, insbesondere bei den im Quellensteuersatz einberechneten Pauschalabzügen, von Amtes wegen eine nachträgliche ordentliche Veranlagung zugunsten oder zuungunsten der steuerpflichtigen Person verlangen.
 
 ###### Art. 88 Pflichten des Schuldners der steuerbaren Leistung
 
-<sup>1</sup> Der mit der Organisation der Darbietung eines Künstlers, Sportlers oder Referenten in der Schweiz beauftragte Veranstalter haftet solidarisch für die Entrichtung der Quellensteuer. Zudem gilt Artikel 76 sinngemäss.
+<sup>1</sup> Dem Schuldner der steuerbaren Leistungen obliegen die Pflichten gemäss Artikel 76 Abs.1 und 3, und er erhält eine Bezugsprovision. Artikel 76 Abs. 4 gilt sinngemäss.
 
-<sup>2</sup> Der Schuldner der steuerbaren Leistung ist verpflichtet, die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten. Der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
+<sup>2</sup> Er ist ausserdem verpflichtet, die anteilsmässigen Steuern auf im Ausland ausgeübten Mitarbeiteroptionen zu entrichten. Der Arbeitgeber schuldet die anteilsmässige Steuer auch dann, wenn der geldwerte Vorteil von einer ausländischen Konzerngesellschaft ausgerichtet wird.
 
-###### Art. 89 Abrechnung
-
-<sup>1</sup> Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
+###### Art. 89 …
 
 # 4 Besteuerung der juristischen Personen
 
@@ -1792,6 +1829,8 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>2</sup> Natürliche Personen mit Einkommen aus selbständiger Erwerbstätigkeit und juristische Personen müssen der Steuererklärung die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder, bei vereinfachter Buchführung nach Artikel 957 Abs. 2 OR, Aufstellungen über Einnahmen und Ausgaben, über die Vermögenslage sowie über Privatentnahmen und -einlagen der Steuerperiode beilegen. Zudem haben die juristischen Personen das dienende Eigenkapital am Ende der Steuerperiode oder der Steuerpflicht auszuweisen. Dieses besteht aus dem einbezahlten Grund- oder Stammkapital, den in der Handelsbilanz ausgewiesenen Reserven aus Kapitaleinlage im Sinne von Artikel 21 Abs. 3–7, den offenen und den aus versteuertem Gewinn gebildeten stillen Reserven sowie aus jenem Teil des Fremdkapitals, dem wirtschaftlich die Bedeutung von Eigenkapital zukommt.
 
+<sup>3</sup> Immobiliengesellschaften füllen ausserdem die Rubrik über die Zusammensetzung und allfällige Änderungen ihres Aktionariats aus.
+
 ###### Art. 159 Pflichten der steuerpflichtigen Person – Weitere Mitwirkungspflichten
 
 <sup>1</sup> Die steuerpflichtige Person muss alles tun, um eine vollständige und richtige Veranlagung zu ermöglichen.
@@ -1902,17 +1941,36 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>5</sup> Die Bestimmungen über die Pflichten der Veranlagungsbehörde und die Meldepflicht gelten sinngemäss.
 
+###### Art. 170a Notwendige Vertretung
+
+<sup>1</sup> Die Steuerbehörden können von einer steuerpflichtigen Person mit Wohnsitz oder Sitz im Ausland verlangen, dass sie einen Vertreter in der Schweiz bezeichnet.
+
+<sup>2</sup> Personen, die nach Artikel 87a eine nachträgliche ordentliche Veranlagung beantragen, müssen die erforderlichen Unterlagen einreichen und eine Zustelladresse in der Schweiz bezeichnen. Wird keine Zustelladresse bezeichnet oder verliert die Zustelladresse während des Veranlagungsverfahrens ihre Gültigkeit, so gewährt die zuständige Behörde der steuerpflichtigen Person eine angemessene Frist für die Bezeichnung einer gültigen Zustelladresse. Läuft diese Frist unbenutzt ab, so tritt die Quellensteuer an die Stelle der im ordentlichen Verfahren zu veranlagenden Steuer auf dem Erwerbseinkommen.
+
+###### Art. 170b Abrechnung
+
+<sup>1</sup> Die Kantonale Steuerverwaltung erstellt jedes Jahr die Abrechnung der Bundes-, Kantons-, Gemeinde- und Pfarreianteile.
+
+<sup>2</sup> Sie teilt den vom Schuldner der steuerbaren Leistung bezahlten Betrag nach Abzug der direkten Bundessteuer unter Kanton, Gemeinde und Pfarrei beziehungsweise Kirchgemeinde auf.
+
 ###### Art. 171 Verfügung
 
-<sup>1</sup> Ist die steuerpflichtige Person oder der Schuldner der steuerbaren Leistung mit dem Steuerabzug nicht einverstanden, so können sie bis Ende Juni des auf die Fälligkeit der Leistung folgenden Kalenderjahres von der Kantonalen Steuerverwaltung eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+<sup>1</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen, wenn sie:
 
-<sup>2</sup> Der Schuldner der steuerbaren Leistung bleibt bis zum rechtskräftigen Entscheid zum Steuerabzug verpflichtet.
+- a) mit dem Quellensteuerabzug gemäss Bescheinigung nach Artikel 76 Abs. 1 Bst. d oder 88 Abs.1 nicht einverstanden ist; oder
+- b) vom Arbeitgeber die Bescheinigung nach Artikel 76 Abs. 1 Bst. d oder 88 Abs. 1 nicht erhalten hat.
+
+<sup>2</sup> Der Schuldner der steuerbaren Leistung kann von der Veranlagungsbehörde bis am 31. März des auf die Fälligkeit der Leistung folgenden Steuerjahres eine Verfügung über Bestand und Umfang der Steuerpflicht verlangen.
+
+<sup>3</sup> Er bleibt bis zum rechtskräftigen Entscheid verpflichtet, die Quellensteuer zu erheben.
 
 ###### Art. 172 Nachforderung und Rückerstattung
 
 <sup>1</sup> Hat der Schuldner der steuerbaren Leistung den Steuerabzug nicht oder ungenügend vorgenommen, so verpflichtet ihn die Kantonale Steuerverwaltung zur Nachzahlung. Der Rückgriff des Schuldners auf die steuerpflichtige Person bleibt vorbehalten.
 
 <sup>2</sup> Hat der Schuldner der steuerbaren Leistung einen zu hohen Steuerabzug vorgenommen, so muss er der steuerpflichtigen Person die Differenz zurückzahlen. Die Kantonale Steuerverwaltung kann der steuerpflichtigen Person zuviel abgezogene und abgerechnete Quellensteuern auch direkt zurückerstatten.
+
+<sup>3</sup> Die steuerpflichtige Person kann von der Veranlagungsbehörde zur Nachzahlung der von ihr geschuldeten Quellensteuer verpflichtet werden, wenn die ausbezahlte steuerbare Leistung nicht oder nicht vollständig um die Quellensteuer gekürzt wurde und ein Nachbezug beim Schuldner der steuerbaren Leistung nicht möglich ist.
 
 ###### Art. 173 Rechtsmittel
 
@@ -2040,7 +2098,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>4</sup> Im Übrigen sind die Vorschriften über das Verfahren anwendbar, in dem die frühere Verfügung ergangen ist.
 
-<sup>5</sup> Der Revisionsentscheid ist in gleichem Mass für die Gemeinde-, Kirchen- und Schulsteuern verbindlich.
+<sup>5</sup> Der Revisionsentscheid ist in gleichem Mass für die Gemeinde- und Kirchensteuern verbindlich.
 
 ### 5.8.2 Berichtigung von Rechnungsfehlern und Schreibversehen
 
@@ -2078,7 +2136,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 <sup>4</sup> Im Übrigen gelten die Vorschriften über die Verfahrensgrundsätze, das Veranlagungs- und das Beschwerdeverfahren sinngemäss.
 
-<sup>5</sup> Der Entscheid ist in demselben Masse für die Gemeinde-, Kirchen- und Schulsteuern verbindlich.
+<sup>5</sup> Der Entscheid ist in gleichem Mass für die Gemeinde- und Kirchensteuern verbindlich.
 
 ###### Art. 194a Vereinfachte Nachbesteuerung von Erben
 
@@ -2299,7 +2357,7 @@ unterliegen für diese Leistungen einem Steuerabzug an der Quelle.
 
 ###### Art. 213b Erlassbehörde und Inhalt des Erlassgesuchs
 
-<sup>1</sup> Die Direktion ist die zuständige Behörde für den Erlass der direkten Bundessteuern, der Kantons-, Gemeinde-, Kirchen- und Schulsteuern. Sie entscheidet nach Stellungnahme der Gemeindebehörde.
+<sup>1</sup> Die Direktion ist die zuständige Behörde für den Erlass der direkten Bundessteuern, der Kantons-, Gemeinde- und Kirchensteuern. Sie entscheidet nach Stellungnahme der Gemeindebehörde.
 
 <sup>2</sup> Das Erlassgesuch muss schriftlich und begründet sein und die nötigen Beweismittel enthalten. Im Gesuch ist die Notlage darzulegen, derzufolge die Zahlung der Steuer, des Zinses oder der Busse eine grosse Härte bedeuten würde.
 
@@ -2953,6 +3011,10 @@ BL/AGS 2000 f 267 / d 259
 | 11.10.2017 | Art. 157 | geändert | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Abschnitt 5.11 | eingefügt | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Art. 218a | eingefügt | 01.01.2018 | 2017_085 |
+| 22.03.2018 | Art. 35 Abs. 1, e) | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 190 Abs. 5 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 194 Abs. 5 | geändert | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 213b Abs. 1 | geändert | 01.01.2021 | 2018_021 |
 | 07.11.2018 | Art. 4 Abs. 1, d) | geändert | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 5 Abs. 1, g) | geändert | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 24 Abs. 1, e) | aufgehoben | 01.01.2019 | 2018_099 |
@@ -3015,6 +3077,63 @@ BL/AGS 2000 f 267 / d 259
 | 21.11.2019 | Art. 33 Abs. 5 | eingefügt | 01.01.2020 | 2019_091 |
 | 21.11.2019 | Art. 36 Abs. 1, d) | geändert | 01.01.2020 | 2019_091 |
 | 21.11.2019 | Art. 112 Abs. 7 | eingefügt | 01.01.2020 | 2019_091 |
+| 16.10.2020 | Art. 34 Abs. 3 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 36 Abs. 2, a) | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 61 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 61 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 Abs. 1 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 Abs. 1a | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 | Titel geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 Abs. 2, a) | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 Abs. 2, b) | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 Abs. 3 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 | Titel geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 Abs. 3 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 Abs. 4 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 Abs. 5 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73a | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73b | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73c | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 74 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 75 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 Abs. 1, e) | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 Abs. 4 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 77 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 78 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Abschnitt 3.2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 79 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 | Titel geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 Abs. 2 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 Abs. 3 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 Abs. 3, a) | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 Abs. 3, b) | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 82 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 85 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 Abs. 2 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 Abs. 3 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87a | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87b | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 88 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 88 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 89 | aufgehoben | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 170a | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 170b | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 Abs. 1 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 Abs. 1, a) | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 Abs. 1, b) | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 Abs. 2 | geändert | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 Abs. 3 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 172 Abs. 3 | eingefügt | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 158 Abs. 3 | eingefügt | 01.01.2021 | 2020_141 |
+| 12.03.2021 | Art. 61 Abs. 3 | aufgehoben | 01.01.2021 | 2021_036 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -3082,9 +3201,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | geändert | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 Abs. 3 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 34 Abs. 4 | geändert | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | eingefügt | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 35 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 35 Abs. 1, e) | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 36 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 36 | geändert | 21.06.2005 | 01.01.2006 | 2005_066 |
 | Art. 36 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3093,6 +3214,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 36 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 36 Abs. 1, d) | geändert | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 36 Abs. 2, a) | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 37 | geändert | 12.06.2002 | 01.01.2003 | 2002_050 |
 | Art. 37 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 37 | geändert | 21.06.2005 | 01.01.2006 | 2005_066 |
@@ -3113,22 +3235,68 @@ BL/AGS 2000 f 267 / d 259
 | Art. 59 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 59a | eingefügt | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 61 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 61 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 61 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 61 Abs. 3 | aufgehoben | 12.03.2021 | 01.01.2021 | 2021_036 |
 | Art. 62 | geändert | 22.08.2000 | 01.01.2001 | FO/ABl 2000/34 |
 | Art. 62 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 62 | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 62 Abs. 1 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 Abs. 1a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62a | eingefügt | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | geändert | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 66 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 66 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
 | Art. 68 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 71 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 71 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 71 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 71 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 72 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 72 Abs. 2, a) | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 72 Abs. 2, b) | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 72 Abs. 3 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 Abs. 3 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 Abs. 4 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 Abs. 5 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73b | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73c | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 74 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 75 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 75 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 Abs. 1, e) | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 Abs. 4 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 77 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 78 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Abschnitt 3.2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 79 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 | Titel geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 Abs. 2 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 Abs. 3 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 Abs. 3, a) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 Abs. 3, b) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 82 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 82 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 84 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
+| Art. 85 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 86a | eingefügt | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 87 | geändert | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 87 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87 Abs. 2 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87b | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 88 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 88 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 88 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 89 | aufgehoben | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 90 | geändert | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 90 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 97 | geändert | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3212,9 +3380,18 @@ BL/AGS 2000 f 267 / d 259
 | Art. 158 | geändert | 19.11.2014 | 01.01.2015 | 2014_084 |
 | Art. 158 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 158 Abs. 2 | geändert | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 158 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 159 | geändert | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 162 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | geändert | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 170a | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 170b | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 Abs. 1 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 Abs. 1, a) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 Abs. 1, b) | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 Abs. 2 | geändert | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 172 Abs. 3 | eingefügt | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 173 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 173 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 173 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
@@ -3230,8 +3407,10 @@ BL/AGS 2000 f 267 / d 259
 | Art. 187 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 187 | geändert | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 187 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 190 Abs. 5 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 192 | geändert | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 194 | geändert | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 194 Abs. 5 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 194a | eingefügt | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | geändert | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 198 | geändert | 06.07.2012 | 01.01.2013 | 2012_052a |
@@ -3247,6 +3426,7 @@ BL/AGS 2000 f 267 / d 259
 | Abschnitt 5.10.3a | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213a | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213b | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 213b Abs. 1 | geändert | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 213c | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213d | eingefügt | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 214 | geändert | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |

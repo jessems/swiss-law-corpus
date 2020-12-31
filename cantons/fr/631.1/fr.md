@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "631.1"
 title: "Gesetz über die direkten Kantonssteuern"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6800/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/631.1/versions/6809/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32093"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts cantonaux directs
 
 (LICD)
 
-du 06.06.2000 (version entrée en vigueur le 01.01.2020)
+du 06.06.2000 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -494,7 +494,7 @@ Décrète:
 
 <sup>2</sup> Lorsque les époux vivent en ménage commun, un montant de 500 francs est déduit du produit du travail qu'obtient l'un des conjoints pour une activité indépendante de la profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa profession, son commerce ou son entreprise.
 
-<sup>3</sup> Un montant de 6000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
+<sup>3</sup> Un montant de 12'000 francs au plus par enfant dont la garde est assurée par un tiers est déduit du revenu si l'enfant a moins de 14 ans et vit dans le même ménage que le contribuable assurant son entretien et si les frais de garde, documentés, ont un lien de causalité direct avec l'activité lucrative, la formation ou l'incapacité de gain du contribuable.
 
 <sup>4</sup> Sont déduits des gains unitaires provenant des jeux d'argent non exonérés de l'impôt, selon l'article 25 al. 1 let. i à j, 5 % à titre de mise, mais au plus 5000 francs.
 
@@ -510,7 +510,7 @@ Décrète:
 - b) …
 - c) les dépenses affectées au remboursement des dettes;
 - d) les frais d'acquisition, de production ou d'amélioration d'éléments de fortune;
-- e) les impôts de la Confédération, des cantons, des communes, des paroisses et des cercles scolaires sur le revenu, sur les gains immobiliers et sur la fortune ainsi que les impôts étrangers analogues.
+- e) les impôts de la Confédération, des cantons, des communes et des paroisses sur le revenu, sur les gains immobiliers et sur la fortune ainsi que les impôts étrangers analogues.
 
 ###### Art. 36 Déductions sociales
 
@@ -531,7 +531,7 @@ Décrète:
 
 <sup>2</sup> Sont en outre déductibles:
 
-- a) un montant de 2500 francs pour tout contribuable n'ayant pas de charge d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 12'000 francs. La déduction est réduite de 200 francs pour chaque tranche de 1000 francs de revenu en plus;
+- a) un montant de 4000 francs pour tout contribuable n'ayant pas de charge d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 20'000 francs. La déduction est réduite de 200 francs pour chaque tranche de 1000 francs de revenu en plus;
 - b) un montant de 5000 francs pour tout contribuable ayant charge d'entretien, à l'exclusion des bénéficiaires de prestations AVS/AI, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 24'000 francs. La déduction est réduite de 200 francs pour chaque tranche de 1000 francs de revenu en plus;
 - c) un montant de 9000 francs pour tout bénéficiaire de prestations AVS/AI n'ayant pas de charge d'entretien, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 24'000 francs. La déduction est réduite de 300 francs pour chaque tranche de 1000 francs de revenu en plus;
 - d) un montant de 11'000 francs pour tout bénéficiaire de prestations AVS/AI ayant charge d'entretien, dont le revenu, après déduction des montants selon l'alinéa 1 ci-dessus, n'excède pas 30'000 francs. La déduction est réduite de 400 francs pour chaque tranche de 1000 francs de revenu en plus.
@@ -803,38 +803,30 @@ Décrète:
 
 ###### Art. 61 Déductions sociales
 
-<sup>1</sup> Pour les personnes mariées vivant en ménage commun et les contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien, il est déduit 70'000 francs lorsque la fortune nette n'excède pas 125'000 francs. Cette déduction est réduite de 20'000 francs pour chaque tranche de 35'000 francs de fortune nette en plus.
+<sup>1</sup> Pour les personnes mariées vivant en ménage commun et les contribuables veufs, séparés, divorcés ou célibataires qui font ménage commun avec des enfants ou des personnes nécessiteuses et dont ils assurent pour l'essentiel l'entretien, il est déduit 105'000 francs lorsque la fortune nette n'excède pas 125'000 francs. Cette déduction est réduite de 20'000 francs pour chaque tranche de 35'000 francs de fortune nette en plus.
 
-<sup>2</sup> Pour les personnes seules, il est déduit 35'000 francs lorsque la fortune nette totale n'excède pas 75'000 francs. Cette déduction est réduite de 10'000 francs pour chaque tranche de 25'000 francs de fortune nette en plus.
+<sup>2</sup> Pour les personnes seules, il est déduit 55'000 francs lorsque la fortune nette totale n'excède pas 75'000 francs. Cette déduction est réduite de 10'000 francs pour chaque tranche de 25'000 francs de fortune nette en plus.
 
-<sup>3</sup> L'assujettissement commence dès que la fortune imposable du contribuable atteint 20'000 francs et celle d'un couple ou d'un contribuable ayant charge de famille 35'000 francs.
+<sup>3</sup> …
 
 ### 2.4.4 Calcul de l'impôt
 
 ###### Art. 62
 
-<sup>1</sup> L'impôt sur la fortune est calculé d'après l'échelle suivante, laquelle fixe le taux selon la grandeur de la fortune imposable:
+<sup>1</sup> …
 
-| Fr. | ‰ |
-|---|---|
-| de 20'000 à 25'099 | 0,90 ‰ |
-| de 25'100 à 35'099 | 1,14 ‰ |
-| de 35'100 à 55'099 | 1,38 ‰ |
-| de 55'100 à 85'099 | 1,62 ‰ |
-| de 85'100 à 125'099 | 1,86 ‰ |
-| de 125'100 à 175'099 | 2,10 ‰ |
-| de 175'100 à 225'099 | 2,30 ‰ |
-| de 225'100 à 325'099 | 2,40 ‰ |
-| de 325'100 à 450'099 | 2,50 ‰ |
-| de 450'100 à 550'099 | 2,60 ‰ |
-| de 550'100 à 650'099 | 2,80 ‰ |
-| de 650'100 à 775'099 | 2,90 ‰ |
-| de 775'100 à 875'099 | 3,00 ‰ |
-| de 875'100 à 975'099 | 3,10 ‰ |
-| de 975'100 à 1'100'099 | 3,20 ‰ |
-| dès 1'100'100 | 3,30 ‰ |
+<sup>1a</sup> L'impôt sur la fortune est calculé d'après l'échelle suivante, laquelle fixe le taux selon la grandeur de la fortune imposable:
 
-<sup>2</sup> Les fractions de fortune sont arrondies à la centaine inférieure.
+- a) pour les 50'000 premiers francs de fortune:
+- b) pour la tranche de fortune comprise entre 50'001 et 100'000 francs:
+- c) pour la tranche de fortune comprise entre 100'001 et 200'000 francs:
+- d) pour la tranche de fortune comprise entre 200'001 et 400'000 francs:
+- e) pour la tranche de fortune comprise entre 400'001 et 700'000 francs:
+- f) pour la tranche de fortune comprise entre 700'001 et 1'000'000 de francs:
+- g) pour la tranche de fortune comprise entre 1'000'000 et 1'200'000 francs:
+- h) pour les montants supérieurs à 1'200'000 francs:
+
+<sup>2</sup> Les fractions de fortune sont arrondies au millier inférieur.
 
 ###### Art. 62a Compensation des effets de la progression à froid
 
@@ -924,11 +916,11 @@ Décrète:
 
 ## 3.1 Personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal
 
-###### Art. 71 Personnes soumises à l'impôt à la source
+###### Art. 71 Travailleurs soumis à l'impôt à la source
 
-<sup>1</sup> Les travailleurs étrangers qui, sans être au bénéfice d'un permis d'établissement délivré par la police des étrangers, sont cependant domiciliés ou en séjour dans le canton au regard du droit fiscal sont assujettis à un impôt perçu à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à l'imposition selon l'article 38a.
+<sup>1</sup> Les travailleurs sans permis d'établissement qui sont domiciliés ou en séjour dans le canton au regard du droit fiscal sont soumis à un impôt à la source sur le revenu de leur activité lucrative dépendante. En sont exclus les revenus soumis à la procédure simplifiée selon l'article 38a.
 
-<sup>2</sup> Les époux qui vivent en ménage commun sont imposés selon la procédure ordinaire si l'un d'eux a la nationalité suisse ou est au bénéfice d'un permis d'établissement.
+<sup>2</sup> Les époux qui vivent en ménage commun ne sont pas soumis à l'impôt à la source si l'un d'eux a la nationalité suisse ou est au bénéfice d'un permis d'établissement.
 
 ###### Art. 72 Prestations imposables
 
@@ -936,30 +928,59 @@ Décrète:
 
 <sup>2</sup> Sont notamment imposables:
 
-- a) tous les revenus résultant d'un rapport de travail, à savoir les traitements, salaires, allocations y afférentes, émoluments et les autres prestations découlant du rapport de service, les revenus accessoires, gratifications, provisions, commissions, pourboires, tantièmes, les participations de collaborateur, cadeaux d'ancienneté de service, les primes de fidélité et les indemnités pour prestations spéciales;
-- b) tous les revenus acquis en remplacement des revenus du travail ainsi que ceux qui proviennent de l'assurance-maladie, de l'assurance-accidents, de l'assurance-invalidité et de l'assurance-chômage. En font notamment partie les indemnités et les allocations journalières, les rentes partielles et les prestations en capital remplaçant des prestations périodiques.
+- a) les revenus provenant d'une activité lucrative dépendante au sens de l'article 71 al. 1, les revenus accessoires, tels les avantages appréciables en argent dérivant de participations de collaborateur ainsi que les prestations en nature, exception faite des frais de formation et de formation continue à des fins professionnelles assumés par l'employeur au sens de l'article 18 al. 1<sup>bis</sup>;
+- b) les revenus acquis en compensation.
 
-<sup>3</sup> Les prestations en nature et les pourboires sont en général évalués selon les normes de l'assurance fédérale vieillesse et survivants.
+<sup>3</sup> …
 
-###### Art. 73 Principe régissant l'établissement des barèmes
+###### Art. 73 Retenue de l'impôt à la source
 
-<sup>1</sup> Le Conseil d'Etat fixe les barèmes pour l'impôt à la source sur la base des taux applicables pour l'impôt sur le revenu des personnes physiques et édicte les prescriptions nécessaires.
+<sup>1</sup> Les retenues d'impôt à la source sont fixées sur la base des barèmes de l'impôt sur le revenu des personnes physiques et comprennent les impôts cantonaux, communaux et ecclésiastiques ainsi que l'impôt fédéral direct.
 
-<sup>2</sup> Ces barèmes comprennent les impôts cantonaux, communaux et ecclésiastiques ainsi que l'impôt fédéral direct.
+<sup>2</sup> Les impôts communaux et ecclésiastiques correspondent à la charge fiscale moyenne des communes et paroisses du canton; le même barème s'applique dans tout le canton.
 
-<sup>3</sup> Les impôts communaux et ecclésiastiques correspondent à la charge fiscale moyenne des communes et paroisses du canton; le même barème s'applique dans tout le canton.
+<sup>3</sup> Lorsque des époux vivant en ménage commun exercent tous deux une activité lucrative, les retenues de l'impôt à la source sont calculées selon des barèmes qui tiennent compte du cumul des revenus des conjoints.
 
-###### Art. 74 Structure des barèmes
+<sup>4</sup> Les dépenses professionnelles, les primes d'assurances, les déductions pour charges de famille et les déductions accordées en cas d'activité lucrative des deux époux sont prises en considération forfaitairement. Le Service cantonal des contributions publie le montant des différents forfaits.
 
-<sup>1</sup> Les dépenses professionnelles, les primes d'assurances, les déductions pour charges de famille et les déductions accordées en cas d'activité lucrative des deux époux sont prises en considération forfaitairement.
+<sup>5</sup> Le Conseil d'Etat fixe les barèmes pour l'impôt à la source en tenant compte des alinéas 1 à 4. Il définit en outre les prescriptions nécessaires, dans le respect des règles édictées par l'Administration fédérale des contributions en vertu de l'article 33 al. 4 de la loi fédérale du 14 décembre 1990 sur l'harmonisation des impôts directs des cantons et des communes.
 
-<sup>2</sup> La retenue d'impôt concernant les époux vivant en ménage commun et exerçant tous deux une activité lucrative est calculée au moyen d'un barème tenant compte du cumul de leurs revenus et des forfaits et déductions prévus à l'alinéa 1.
+###### Art. 73a Taxation ordinaire ultérieure obligatoire
 
-###### Art. 75 Impôts pris en considération
+<sup>1</sup> Les personnes imposées à la source en vertu de l'article 71 sont soumises à une taxation ordinaire ultérieure:
 
-<sup>1</sup> L'impôt à la source se substitue aux impôts cantonaux, communaux et ecclésiastiques selon la procédure ordinaire; y sont ajoutés les montants correspondant à l'impôt fédéral direct. L'imposition selon la procédure ordinaire de l'article 78 demeure réservée.
+- a) si leurs revenus bruts atteignent ou dépassent un certain montant durant une année fiscale, ou
+- b) si la fortune et les revenus dont elles disposent ne sont pas soumis à l'impôt à la source.
 
-<sup>2</sup> Le Service cantonal des contributions répartit le montant payé par le débiteur de la prestation imposable au canton, à la commune et à la paroisse, après déduction de l'impôt fédéral direct.
+<sup>2</sup> Le montant visé à l'alinéa 1 let. a est fixé par le Département fédéral des finances et est repris par le Conseil d'Etat.
+
+<sup>3</sup> Sont également soumis à la taxation ordinaire ultérieure les conjoints des personnes définies à l'alinéa 1, dans la mesure où les époux vivent en ménage commun.
+
+<sup>4</sup> Les personnes qui disposent d'une fortune et de revenus visés à l'alinéa 1 let. b ont jusqu'au 31 mars de l'année suivant l'année fiscale concernée pour demander la formule de déclaration d'impôt à l'autorité compétente.
+
+<sup>5</sup> La taxation ordinaire ultérieure s'applique jusqu'à la fin de l'assujettissement à la source.
+
+<sup>6</sup> Le montant de l'impôt perçu à la source est imputé sans intérêts.
+
+###### Art. 73b Taxation ordinaire ultérieure sur demande
+
+<sup>1</sup> Les personnes imposées à la source en vertu de l'article 71 qui ne remplissent aucune des conditions fixées à l'article 73a al. 1 peuvent, si elles en font la demande, être soumises à une taxation ultérieure selon la procédure ordinaire.
+
+<sup>2</sup> La demande s'étend également au conjoint qui vit en ménage commun avec la personne qui a demandé une taxation ordinaire ultérieure.
+
+<sup>3</sup> La demande doit avoir été déposée au plus tard le 31 mars de l'année suivant l'année fiscale concernée. Les personnes qui quittent la Suisse doivent avoir demandé la taxation ordinaire ultérieure au moment du dépôt de la déclaration de départ.
+
+<sup>4</sup> A défaut d'une taxation ordinaire ultérieure sur demande, l'impôt à la source se substitue aux impôts cantonaux, communaux et ecclésiastiques ainsi qu'à l'impôt fédéral direct sur le revenu de l'activité lucrative perçus selon la procédure ordinaire. Aucune déduction ultérieure supplémentaire n'est accordée.
+
+<sup>5</sup> L'article 73a al. 5 et 6 est applicable.
+
+###### Art. 73c Compétence territoriale
+
+<sup>1</sup> Le Service cantonal des contributions est compétent pour traiter les taxations ordinaires ultérieures si le contribuable était domicilié ou en séjour dans le canton de Fribourg à la fin de la période fiscale ou de l'assujettissement.
+
+###### Art. 74 …
+
+###### Art. 75 …
 
 ###### Art. 76 Collaboration du débiteur de la prestation imposable
 
@@ -969,33 +990,27 @@ Décrète:
 - b) de retenir l'impôt dû à l'échéance des prestations en espèces sans tenir compte d'éventuelles défenses de payer ou cessions de salaire et, pour les autres prestations (notamment les prestations en nature et les pourboires), de le réclamer au contribuable;
 - c) d'effectuer périodiquement à l'intention du Service cantonal des contributions le décompte de l'imposition à la source des personnes assujetties et de verser dans les délais prescrits les impôts prélevés. Le Conseil d'Etat fixe des délais de paiement;
 - d) d'établir pour le contribuable un certificat de salaire, un relevé ou une attestation comprenant le montant de la retenue de l'impôt et de lui donner toutes les informations qu'il demande ou qui lui sont nécessaires;
-- e) d'annoncer d'office, chaque année, au Service cantonal des contributions les contribuables qui relèvent de la taxation ordinaire ultérieure.
+- e) …
 
-<sup>2</sup> L'impôt doit également être retenu lorsque le contribuable est assujetti à l'impôt dans un autre canton.
+<sup>2</sup> Il doit également retenir l'impôt à la source lorsque le contribuable est assujetti à l'impôt dans un autre canton.
 
 <sup>3</sup> Le débiteur de la prestation imposable est responsable du paiement de l'impôt à la source.
 
-<sup>4</sup> Le débiteur de la prestation imposable reçoit, pour sa collaboration, une commission de perception dont le taux est fixé par le Conseil d'Etat. Si le débiteur de la prestation imposable ne remplit pas ses obligations, le Service cantonal des contributions peut réduire le montant de la commission de perception. Si, à défaut de la remise d'un décompte, le Service cantonal des contributions doit procéder à une taxation par estimation, la commission de perception est supprimée.
+<sup>4</sup> Le débiteur de la prestation imposable reçoit, pour sa collaboration, une commission de perception comprise entre 1 et 2 % du montant total de l'impôt à la source. Pour les prestations en capital, la commission de perception s'élève à 1 % du montant total de l'impôt à la source, mais au plus à 50 francs par prestation en capital. Le Conseil d'Etat fixe le taux et les modalités de perception de la commission. Il peut l'échelonner en fonction de la procédure de décompte choisie par le débiteur de la prestation imposable. Si le débiteur de la prestation imposable ne remplit pas ses obligations, le Service cantonal des contributions peut réduire le montant de la commission de perception. Si, à défaut de la remise d'un décompte, le Service cantonal des contributions doit procéder à une taxation par estimation, la commission de perception est supprimée.
 
-###### Art. 77 Décompte
+###### Art. 77 …
 
-<sup>1</sup> Le Service cantonal des contributions établit chaque année le décompte des parts respectives de la Confédération, des cantons, des communes et des paroisses.
+###### Art. 78 …
 
-###### Art. 78 Procédure ordinaire
+## 3.2 Personnes physiques qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal et personnes morales qui n'ont ni leur siège ni leur administration effective en Suisse
 
-<sup>1</sup> Les personnes assujetties à l'impôt à la source sont imposables selon la procédure ordinaire sur leurs revenus qui ne sont pas soumis à l'impôt à la source ainsi que sur leur fortune. L'impôt est calculé au taux applicable à la totalité du revenu et de la fortune du contribuable.
+###### Art. 79 …
 
-<sup>2</sup> Si les revenus bruts imposables à la source d'un contribuable ou de son conjoint qui vit en ménage commun avec lui dépassent, au cours d'une année civile, le montant fixé par le Conseil d'Etat, une taxation ordinaire est établie ultérieurement pour l'ensemble des revenus et de la fortune, en cas de domicile ou de séjour dans le canton. L'impôt prélevé à la source est alors imputé sans intérêt.
+###### Art. 80 Travailleurs soumis à l'impôt à la source
 
-## 3.2 Personnes physiques et morales qui ne sont ni domiciliées ni en séjour en Suisse au regard du droit fiscal
+<sup>1</sup> Les frontaliers qui exercent une activité lucrative dépendante dans le canton ainsi que les personnes, travaillant en Suisse, domiciliées à l'étranger et qui résident à la semaine ou pour une courte durée dans le canton sont soumis à l'impôt à la source sur le revenu de cette activité, de même que sur les revenus acquis en compensation, conformément aux articles 71 et 72. En sont exclus les revenus soumis à l'imposition selon la procédure simplifiée de l'article 38a.
 
-###### Art. 79 Définition
-
-<sup>1</sup> Sont considérées comme contribuables domiciliés à l'étranger les personnes physiques sans domicile ni séjour en Suisse au regard du droit fiscal ainsi que les personnes morales sans siège ni administration effective en Suisse.
-
-###### Art. 80 Travailleurs
-
-<sup>1</sup> Les travailleurs domiciliés à l'étranger qui exercent dans le canton une activité lucrative dépendante pendant de courtes périodes, durant la semaine ou comme frontaliers, ou comme employés exerçant une activité dirigeante, pour le compte d'un employeur ayant son siège ou un établissement stable dans le canton, sont soumis, conformément aux règles sur l'imposition à la source des personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal, à l'impôt à la source sur le revenu de leur activité, de même que pour les revenus acquis en compensation.
+<sup>2</sup> Sont également soumises à l'impôt à la source selon les articles 71 et 72 les personnes domiciliées à l'étranger qui travaillent dans le trafic international, à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers et reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un établissement stable dans le canton; les marins travaillant à bord de navires de haute mer sont exemptés de cet impôt.
 
 ###### Art. 81 Artistes, sportifs et conférenciers
 
@@ -1008,7 +1023,10 @@ Décrète:
 - c) 18 % pour des recettes journalières de 1001 à 3000 francs;
 - d) 22 % pour des recettes journalières de plus de 3000 francs.
 
-<sup>3</sup> Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d'acquisition.
+<sup>3</sup> Les recettes journalières comprennent les recettes brutes, y compris tous les revenus accessoires et les indemnités, déduction faite des frais d'acquisition. Ces derniers s'élèvent:
+
+- a) à 50 % des revenus bruts pour les artistes;
+- b) à 20 % des revenus bruts pour les sportifs et les conférenciers.
 
 <sup>4</sup> L'organisateur de la manifestation est solidairement responsable du paiement de l'impôt.
 
@@ -1019,7 +1037,7 @@ Décrète:
 - a) de personnes morales ayant leur siège ou leur administration effective dans le canton,
 - b) d'entreprises étrangères qui ont des établissements stables dans le canton
 
-sont soumises à l'impôt à la source sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés.
+sont soumises à l'impôt à la source sur les tantièmes, les jetons de présence, les indemnités fixes, les participations de collaborateur et autres rémunérations qui leur sont versés. Il en va de même si ces rémunérations sont versées à un tiers.
 
 <sup>2</sup> Les revenus imposables sont les revenus bruts, y compris les allocations et les revenus accessoires. En font aussi partie les indemnités qui ne sont pas versées directement au contribuable mais à un tiers.
 
@@ -1056,9 +1074,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>4</sup> Le Conseil d'Etat arrête les conditions de restitution de l'impôt lorsqu'une convention de double imposition attribue la compétence d'imposer à l'Etat de résidence des personnes visées à l'alinéa 1.
 
-###### Art. 85 Travailleurs dans une entreprise de transports internationaux
-
-<sup>1</sup> Les travailleurs domiciliés à l'étranger qui reçoivent un salaire ou d'autres rémunérations d'un employeur ayant son siège ou un établissement stable dans le canton, pour leur activité exercée dans le trafic international, à bord d'un bateau, d'un aéronef ou d'un véhicule de transports routiers, sont soumis, conformément aux règles sur l'imposition à la source des personnes physiques domiciliées ou en séjour dans le canton au regard du droit fiscal, à l'impôt à la source sur ces prestations ainsi que pour les revenus acquis en compensation.
+###### Art. 85 …
 
 ###### Art. 86 Courtiers en immeubles
 
@@ -1074,19 +1090,40 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 87 Impôts pris en considération
 
-<sup>1</sup> L'impôt à la source se substitue aux impôts cantonaux, communaux et ecclésiastiques taxés selon la procédure ordinaire; y sont ajoutés les montants correspondant à l'impôt fédéral direct.
+<sup>1</sup> L'impôt à la source se substitue aux impôts cantonaux, communaux et ecclésiastiques taxés selon la procédure ordinaire; y sont ajoutés les montants correspondant à l'impôt fédéral direct. Aucune déduction ultérieure supplémentaire n'est accordée.
 
-<sup>2</sup> Le Service cantonal des contributions répartit le montant payé par le débiteur de la prestation imposable au canton, à la commune et à la paroisse, après déduction de l'impôt fédéral direct.
+<sup>2</sup> …
+
+<sup>3</sup> Pour les couples mariés à deux revenus, il est possible de prévoir une correction du revenu déterminant pour le taux d'imposition du conjoint.
+
+###### Art. 87a Taxation ordinaire ultérieure sur demande
+
+<sup>1</sup> Les personnes imposées à la source en vertu de l'article 80 peuvent demander, au plus tard le 31 mars de l'année suivant l'année fiscale concernée, une taxation ordinaire ultérieure pour chaque période fiscale dans un des cas suivants:
+
+- a) une part prépondérante de leurs revenus mondiaux, y compris les revenus de leur conjoint, est imposable en Suisse;
+- b) leur situation est comparable à celle d'un contribuable domicilié en Suisse, ou
+- c) une taxation ordinaire ultérieure est nécessaire pour faire valoir leur droit à des déductions prévues dans une convention contre les doubles impositions.
+
+<sup>2</sup> Le Service cantonal des contributions est compétent pour traiter les demandes de taxations ordinaires ultérieures:
+
+- a) pour les travailleurs domiciliés à l'étranger, si le contribuable avait son activité dans le canton à la fin de la période fiscale ou de l'assujettissement;
+- b) pour les travailleurs qui résident à la semaine, si le travailleur avait son lieu de séjour à la semaine dans le canton à la fin de la période fiscale ou de l'assujettissement.
+
+<sup>3</sup> Le montant retenu à la source est imputé sans intérêts.
+
+<sup>4</sup> Le Conseil d'Etat édicte les dispositions d'exécution en se fondant sur l'ordonnance du Département fédéral des finances.
+
+###### Art. 87b Taxation ordinaire ultérieure d'office
+
+<sup>1</sup> Aux conditions définies par le Département fédéral des finances, en cas de situation posant manifestement des problèmes, notamment en ce qui concerne les déductions forfaitaires calculées dans le taux d'imposition à la source, le Service cantonal des contributions peut demander d'office une taxation ordinaire ultérieure en faveur ou en défaveur du contribuable.
 
 ###### Art. 88 Collaboration du débiteur des prestations imposables
 
-<sup>1</sup> Le tiers qui organise les activités d'un artiste, d'un sportif ou d'un conférencier en Suisse est solidairement responsable du versement de l'impôt à la source. Pour le surplus, l'article 76 s'applique par analogie.
+<sup>1</sup> Le débiteur des prestations imposables a les obligations prévues à l'article 76 al. 1 et 3 et reçoit une commission de perception. L'article 76 al. 4 est applicable par analogie.
 
-<sup>2</sup> Le débiteur des prestations imposables a l'obligation de verser la part proportionnelle de l'impôt sur les options de collaborateur exercées à l'étranger. L'employeur doit la part proportionnelle de l'impôt, même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
+<sup>2</sup> Il a en outre l'obligation de verser la part proportionnelle de l'impôt sur les options de collaborateur exercées à l'étranger. L'employeur doit la part proportionnelle de l'impôt, même si l'avantage appréciable en argent est versé par une société du groupe à l'étranger.
 
-###### Art. 89 Décompte
-
-<sup>1</sup> Le Service cantonal des contributions établit chaque année le décompte des parts respectives de la Confédération, de l'Etat, des communes et des paroisses.
+###### Art. 89 …
 
 # 4 Imposition des personnes morales
 
@@ -1792,6 +1829,8 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>2</sup> Les personnes physiques dont le revenu provient d'une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration les extraits de comptes signés (bilan, comptes de résultat) de la période fiscale ou, en cas de tenue d'une comptabilité simplifiée en vertu de l'article 957 al. 2 du code des obligations, un relevé des recettes et des dépenses, de l'état de la fortune ainsi que des prélèvements et apports privés concernant la période fiscale. Les personnes morales doivent en outre indiquer, à la fin de la période fiscale ou de l'assujettissement, le montant de leur capital propre. Ce capital propre comprend le capital-actions ou le capital social libéré, les réserves issues d'apports de capital au sens de l'article 21 al. 3 à 7, portées au bilan commercial, les réserves ouvertes et les réserves latentes constituées au moyen de bénéfices imposés ainsi que la part des fonds étrangers qui est économiquement assimilable au capital propre.
 
+<sup>3</sup> Les sociétés immobilières complètent en outre la rubrique concernant la composition et les éventuelles modifications de leur actionnariat.
+
 ###### Art. 159 Collaboration du contribuable – Collaboration ultérieure
 
 <sup>1</sup> Le contribuable doit faire tout ce qui est nécessaire pour assurer une taxation complète et exacte.
@@ -1902,17 +1941,36 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>5</sup> Les règles relatives aux obligations de l'autorité de taxation et à l'obligation de renseigner sont applicables par analogie.
 
+###### Art. 170a Obligation d'être représenté
+
+<sup>1</sup> Les autorités fiscales peuvent exiger que le contribuable qui a son domicile ou son siège à l'étranger désigne un représentant en Suisse.
+
+<sup>2</sup> Les personnes qui demandent une taxation ordinaire ultérieure en application de l'article 87a doivent fournir les documents requis et indiquer une adresse de notification en Suisse. A défaut d'une telle adresse ou si l'adresse indiquée perd sa validité pendant la procédure de taxation, l'autorité compétente impartit au contribuable un délai approprié pour l'indication d'une nouvelle adresse de notification. Si ce délai échoit sans avoir été utilisé, l'impôt à la source se substitue à l'impôt sur le revenu de l'activité lucrative perçu selon la procédure ordinaire.
+
+###### Art. 170b Décompte
+
+<sup>1</sup> Le Service cantonal des contributions établit chaque année le décompte des parts respectives de la Confédération, des cantons, des communes et des paroisses.
+
+<sup>2</sup> Il répartit le montant payé par le débiteur de la prestation imposable au canton, à la commune et à la paroisse, après déduction de l'impôt fédéral direct.
+
 ###### Art. 171 Décision
 
-<sup>1</sup> Lorsque le contribuable ou le débiteur de la prestation imposable conteste le principe même ou le montant de la retenue d'impôt, il peut, jusqu'à la fin de juin de l'année civile qui suit l'échéance de la prestation, exiger une décision du Service cantonal des contributions sur l'existence et l'étendue de l'assujettissement à l'impôt.
+<sup>1</sup> Le contribuable peut, jusqu'au 31 mars de l'année fiscale qui suit l'échéance de la prestation, exiger que l'autorité de taxation rende une décision relative à l'existence et l'étendue de l'assujettissement:
 
-<sup>2</sup> Le débiteur de la prestation imposable est tenu d'opérer la retenue de l'impôt jusqu'à l'entrée en force de la décision.
+- a) s'il conteste l'impôt à la source indiqué sur l'attestation mentionnée aux articles 76 al. 1 let. d ou 88 al. 1, ou
+- b) si l'employeur ne lui a pas remis l'attestation mentionnée aux articles 76 al. 1 let. d ou 88 al. 1.
+
+<sup>2</sup> Le débiteur de la prestation imposable peut, jusqu'au 31 mars de l'année fiscale qui suit l'échéance de la prestation, exiger que le Service cantonal des contributions rende une décision relative à l'existence et l'étendue de l'assujettissement.
+
+<sup>3</sup> Il est tenu d'opérer la retenue de l'impôt jusqu'à l'entrée en force de la décision.
 
 ###### Art. 172 Paiement complémentaire et restitution d'impôt
 
 <sup>1</sup> Si le débiteur de la prestation imposable n'a pas opéré la retenue d'impôt ou a effectué une retenue insuffisante, le Service cantonal des contributions l'oblige à s'acquitter de l'impôt qui n'a pas été retenu. Le droit du débiteur de se retourner contre le contribuable est réservé.
 
 <sup>2</sup> Lorsque le débiteur de la prestation a effectué une retenue trop élevée, il doit rembourser la différence au contribuable. Le Service cantonal des contributions peut aussi restituer directement au contribuable le montant d'impôt prélevé et versé en trop.
+
+<sup>3</sup> Lorsque le débiteur de la prestation imposable a opéré une retenue insuffisante ou n'en a effectué aucune et que l'autorité de taxation n'est pas en mesure de recouvrer ultérieurement cet impôt auprès du débiteur, elle peut obliger le contribuable à acquitter l'impôt à la source dû.
 
 ###### Art. 173 Voies de droit
 
@@ -2040,7 +2098,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>4</sup> Au surplus, les dispositions relatives à la procédure suivie lors de la décision antérieure sont applicables.
 
-<sup>5</sup> La décision sur révision a force obligatoire dans la même mesure pour les impôts communaux, ecclésiastiques et scolaires.
+<sup>5</sup> La décision sur révision a force obligatoire dans la même mesure pour les impôts communaux et ecclésiastiques.
 
 ### 5.8.2 Correction d'erreurs de calcul et de transcription
 
@@ -2078,7 +2136,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 <sup>4</sup> Au surplus, les dispositions concernant les principes généraux de procédure, les procédures de taxation et de recours s'appliquent par analogie.
 
-<sup>5</sup> La décision a force obligatoire dans la même mesure pour les impôts communaux, ecclésiastiques et scolaires.
+<sup>5</sup> La décision a force obligatoire dans la même mesure pour les impôts communaux et ecclésiastiques.
 
 ###### Art. 194a Rappel d'impôt simplifié pour les héritiers
 
@@ -2299,7 +2357,7 @@ sont soumises à l'impôt à la source sur ces prestations.
 
 ###### Art. 213b Autorité de remise et contenu de la demande
 
-<sup>1</sup> La Direction est l'autorité compétente pour les demandes de remise en matière d'impôt fédéral direct, d'impôts cantonaux, communaux, ecclésiastiques et scolaires. Elle statue sur le préavis de l'autorité communale.
+<sup>1</sup> La Direction est l'autorité compétente pour les demandes de remise en matière d'impôt fédéral direct, d'impôts cantonaux, communaux et ecclésiastiques. Elle statue sur le préavis de l'autorité communale.
 
 <sup>2</sup> La demande en remise doit être faite par écrit, motivée et accompagnée des moyens de preuve nécessaires. Elle décrit le dénuement en raison duquel le paiement de l'impôt, de l'intérêt ou de l'amende entraînerait des conséquences très dures.
 
@@ -2951,6 +3009,10 @@ BL/AGS 2000 f 267 / d 259
 | 11.10.2017 | Art. 157 | modifié | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Section 5.11 | introduit | 01.01.2018 | 2017_085 |
 | 11.10.2017 | Art. 218a | introduit | 01.01.2018 | 2017_085 |
+| 22.03.2018 | Art. 35 al. 1, e) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 190 al. 5 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 194 al. 5 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 213b al. 1 | modifié | 01.01.2021 | 2018_021 |
 | 07.11.2018 | Art. 4 al. 1, d) | modifié | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 5 al. 1, g) | modifié | 01.01.2019 | 2018_099 |
 | 07.11.2018 | Art. 24 al. 1, e) | abrogé | 01.01.2019 | 2018_099 |
@@ -3013,6 +3075,63 @@ BL/AGS 2000 f 267 / d 259
 | 21.11.2019 | Art. 33 al. 5 | introduit | 01.01.2020 | 2019_091 |
 | 21.11.2019 | Art. 36 al. 1, d) | modifié | 01.01.2020 | 2019_091 |
 | 21.11.2019 | Art. 112 al. 7 | introduit | 01.01.2020 | 2019_091 |
+| 16.10.2020 | Art. 34 al. 3 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 36 al. 2, a) | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 61 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 61 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 al. 1 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 al. 1a | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 62 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 | titre modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 71 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 al. 2, a) | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 al. 2, b) | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 72 al. 3 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 | titre modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 al. 3 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 al. 4 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73 al. 5 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73a | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73b | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 73c | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 74 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 75 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 al. 1, e) | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 76 al. 4 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 77 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 78 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Section 3.2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 79 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 | titre modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 80 al. 2 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 al. 3 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 al. 3, a) | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 81 al. 3, b) | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 82 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 85 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 al. 2 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87 al. 3 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87a | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 87b | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 88 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 88 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 89 | abrogé | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 170a | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 170b | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 al. 1 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 al. 1, a) | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 al. 1, b) | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 al. 2 | modifié | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 171 al. 3 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 172 al. 3 | introduit | 01.01.2021 | 2020_140 |
+| 16.10.2020 | Art. 158 al. 3 | introduit | 01.01.2021 | 2020_141 |
+| 12.03.2021 | Art. 61 al. 3 | abrogé | 01.01.2021 | 2021_036 |
 
 # Tableau des modifications – Par article
 
@@ -3080,9 +3199,11 @@ BL/AGS 2000 f 267 / d 259
 | Art. 34 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 34 | modifié | 14.11.2013 | 01.01.2014 | 2013_111 |
 | Art. 34 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 34 al. 3 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 34 al. 4 | modifié | 07.11.2018 | 01.01.2019 | 2018_099 |
 | Art. 34a | introduit | 03.11.2006 | 01.01.2007 | 2006_138 |
 | Art. 35 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 35 al. 1, e) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 36 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 36 | modifié | 21.06.2005 | 01.01.2006 | 2005_066 |
 | Art. 36 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3091,6 +3212,7 @@ BL/AGS 2000 f 267 / d 259
 | Art. 36 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 36 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 36 al. 1, d) | modifié | 21.11.2019 | 01.01.2020 | 2019_091 |
+| Art. 36 al. 2, a) | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 37 | modifié | 12.06.2002 | 01.01.2003 | 2002_050 |
 | Art. 37 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 37 | modifié | 21.06.2005 | 01.01.2006 | 2005_066 |
@@ -3111,22 +3233,68 @@ BL/AGS 2000 f 267 / d 259
 | Art. 59 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 59a | introduit | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 61 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 61 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 61 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 61 al. 3 | abrogé | 12.03.2021 | 01.01.2021 | 2021_036 |
 | Art. 62 | modifié | 22.08.2000 | 01.01.2001 | FO/ABl 2000/34 |
 | Art. 62 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 62 | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
+| Art. 62 al. 1 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 al. 1a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 62 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 62a | introduit | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 62a | modifié | 09.11.2010 | 01.01.2011 | 2010_120 |
 | Art. 66 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 66 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 (d) |
 | Art. 68 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 71 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 71 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 71 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 71 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 72 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 72 al. 2, a) | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 72 al. 2, b) | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 72 al. 3 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 al. 3 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 al. 4 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73 al. 5 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73b | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 73c | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 74 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 75 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 75 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 al. 1, e) | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 76 al. 4 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 77 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 78 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Section 3.2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 79 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 | titre modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 80 al. 2 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 al. 3 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 al. 3, a) | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 81 al. 3, b) | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 82 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 82 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 84 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
+| Art. 85 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 86a | introduit | 08.11.2012 | 01.01.2013 | 2012_105 |
 | Art. 87 | modifié | 11.10.2017 | 01.01.2018 | 2017_085 |
+| Art. 87 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87 al. 2 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 87b | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 88 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 88 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 88 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 89 | abrogé | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 90 | modifié | 11.09.2003 | 01.01.2004 | 2003_112 |
 | Art. 90 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 97 | modifié | 03.11.2006 | 01.01.2007 | 2006_138 |
@@ -3210,9 +3378,18 @@ BL/AGS 2000 f 267 / d 259
 | Art. 158 | modifié | 19.11.2014 | 01.01.2015 | 2014_084 |
 | Art. 158 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 158 al. 2 | modifié | 13.12.2018 | 01.01.2020 | 2018_124 |
+| Art. 158 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_141 |
 | Art. 159 | modifié | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 162 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
 | Art. 162 | modifié | 08.11.2012 | 01.01.2013 | 2012_105 |
+| Art. 170a | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 170b | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 al. 1 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 al. 1, a) | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 al. 1, b) | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 al. 2 | modifié | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 171 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
+| Art. 172 al. 3 | introduit | 16.10.2020 | 01.01.2021 | 2020_140 |
 | Art. 173 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 173 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 173 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
@@ -3228,8 +3405,10 @@ BL/AGS 2000 f 267 / d 259
 | Art. 187 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
 | Art. 187 | modifié | 14.11.2007 | 01.01.2008 | 2008_001 |
 | Art. 187 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 190 al. 5 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 192 | modifié | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 194 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 194 al. 5 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 194a | introduit | 06.10.2009 | 01.01.2010 | 2009_110 |
 | Art. 198 | modifié | 15.06.2012 | 01.01.2013 | 2012_052 |
 | Art. 198 | modifié | 06.07.2012 | 01.01.2013 | 2012_052a |
@@ -3245,6 +3424,7 @@ BL/AGS 2000 f 267 / d 259
 | Section 5.10.3a | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213a | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213b | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
+| Art. 213b al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 213c | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 213d | introduit | 15.12.2015 | 01.01.2016 | 2015_147 |
 | Art. 214 | modifié | 14.11.2007 | 01.01.2008 | 2007_107 + 2008_001 |
