@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/192285/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion
-Vom 21. Dezember 1999 (Stand 1. Januar 2018)
+Vom 21. Dezember 1999 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
@@ -148,12 +148,11 @@ GS 33.0996
 3
 2.
 o. *
-
 p. *
 
 Beratung und Unterstützung des Regierungsrates und der Fachdirektionen;
-im Bereich des Sammlungs- und Lotteriewesens sowie der Spielautomaten:
-Bewilligungen, Aufsicht und Vollzug.
+
+…
 im Bereich des Registerwesens:
 1.
 Aufsicht über die Einwohnerregister,
@@ -197,6 +196,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher führt die Direktion mit
 Hilfe von Leistungsaufträgen.
 2
 Sie bzw. er kann Pflichtenhefte für die Dienstellenleiterinnen und Dienststellenleiter erlassen und den Aufgabenkreis der Dienststellen umschreiben.
+
 1) SGS 140.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -1225,6 +1225,16 @@ aufgehoben
 
 GS 2017.086
 
+15.12.2020
+
+01.01.2021
+
+§ 1 Abs. 1, lit. o.
+
+aufgehoben
+
+GS 2020.119
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -1403,6 +1413,16 @@ GS 36.1140
 geändert
 
 GS 37.238
+
+§ 1 Abs. 1, lit. o.
+
+15.12.2020
+
+01.01.2021
+
+aufgehoben
+
+GS 2020.119
 
 § 1 Abs. 1, lit. p.
 
@@ -1614,16 +1634,6 @@ geändert
 
 GS 34.313
 
-§5
-
-02.11.2010
-
-01.12.2010
-
-totalrevidiert
-
-GS 37.238
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0996
@@ -1640,6 +1650,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§5
+
+02.11.2010
+
+01.12.2010
+
+totalrevidiert
+
+GS 37.238
 
 §6
 
