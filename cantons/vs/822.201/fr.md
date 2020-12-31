@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "fr"
-version: "2020-07-17"
-source: "https://www.lexfind.ch/tolv/189296/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Règlement
 concernant l'ouverture des magasins
-du 23.10.2002 (état 17.07.2020)
+du 23.10.2002 (état 01.01.2021)
 
 Le Conseil d'Etat du Canton du Valais
 vu l'article 17 de la loi concernant l'ouverture des magasins du 22 mars
@@ -279,8 +279,7 @@ Trient.
 
 District d’Entremont:
 
-a)
-Bagnes;
+a) * Val de Bagnes;
 b)
 Bourg-St-Pierre;
 c) * Orsières;
@@ -417,8 +416,10 @@ abrogé
 RO/AGS 2020-056
 
 13.07.2020
+07.10.2020
 
 17.07.2020
+01.01.2021
 
 Art. A1-1 al. 2, d)
 Art. A1-1 al. 2, e)
@@ -460,6 +461,7 @@ Art. A1-1 al. 13, c),
 Art. A1-1 al. 13, c),
 2.
 Art. A1-1 al. 13, d)
+Art. A1-1 al. 13, a)
 
 première
 version
@@ -501,8 +503,10 @@ modifié
 abrogé
 
 introduit
+modifié
 
 RO/AGS 2020-056
+RO/AGS 2020-077
 
 6
 
@@ -597,6 +601,7 @@ BO/Abl. 19/2002
 17.07.2020
 17.07.2020
 17.07.2020
+01.01.2021
 17.07.2020
 17.07.2020
 
@@ -637,6 +642,7 @@ introduit
 introduit
 modifié
 modifié
+modifié
 abrogé
 
 Art. A1-1 al. 2, d)
@@ -673,6 +679,7 @@ Art. A1-1 al. 10
 Art. A1-1 al. 10, a)
 Art. A1-1 al. 10, b)
 Art. A1-1 al. 12, b)
+Art. A1-1 al. 13, a)
 Art. A1-1 al. 13, c)
 Art. A1-1 al. 13, c),
 1.
@@ -714,6 +721,7 @@ Art. A1-1 al. 13, d)
 13.07.2020
 13.07.2020
 13.07.2020
+07.10.2020
 13.07.2020
 13.07.2020
 13.07.2020
@@ -766,6 +774,7 @@ RO/AGS 2020-056
 RO/AGS 2020-056
 RO/AGS 2020-056
 RO/AGS 2020-056
+RO/AGS 2020-077
 RO/AGS 2020-056
 RO/AGS 2020-056
 

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "822.201"
 title: "Reglement betreffend die Ladenöffnung"
 lang: "de"
-version: "2020-07-17"
-source: "https://www.lexfind.ch/tolv/189296/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18739"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Reglement
 betreffend die Ladenöffnung
-vom 23.10.2002 (Stand 17.07.2020)
+vom 23.10.2002 (Stand 01.01.2021)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 17 des Gesetzes betreffend die Ladenöffnung vom 22.
@@ -269,11 +269,10 @@ c)
 Trient.
 13
 
-a)
-4
-
 Bezirk Entremont:
-Bagnes;
+
+a) * Val de Bagnes;
+4
 
 822.201
 b)
@@ -409,6 +408,10 @@ Inkrafttreten
 
 17.07.2020
 
+07.10.2020
+
+01.01.2021
+
 6
 
 Element
@@ -458,6 +461,8 @@ Art. A1-1 Abs. 13,
 c), 2.
 Art. A1-1 Abs. 13,
 d)
+Art. A1-1 Abs. 13,
+a)
 
 Änderung
 Erstfassung
@@ -553,6 +558,10 @@ eingefügt
 
 RO/AGS 2020-056
 
+geändert
+
+RO/AGS 2020-077
+
 822.201
 
 Änderungstabelle - Nach Artikel
@@ -595,6 +604,8 @@ Art. A1-1 Abs. 10,
 b)
 Art. A1-1 Abs. 12,
 b)
+Art. A1-1 Abs. 13,
+a)
 Art. A1-1 Abs. 13,
 c)
 Art. A1-1 Abs. 13,
@@ -759,6 +770,14 @@ RO/AGS 2020-056
 geändert
 
 RO/AGS 2020-056
+
+07.10.2020
+
+01.01.2021
+
+geändert
+
+RO/AGS 2020-077
 
 13.07.2020
 
