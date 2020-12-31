@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.110"
 title: "Verordnung über die Departemente"
 lang: "de"
-version: "2014-12-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.110/versions/1824/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.110/versions/1864/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1131"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Departemente \*
 
 (DepV)
 
-vom 26.03.2001 (Stand 01.12.2014)
+vom 26.03.2001 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -50,15 +50,21 @@ beschliesst:
 - c) Raum-, Richt- und Zonenplanung mit Ortsbildschutz
 - d) Fuss- und Wanderwege
 - e) Wasserbau und Naturgefahren
-- g) Energiewesen
-- h) Seilbahnen und Skilifte
+- g) \* …
+- h) \* …
 
 <sup>2</sup> Aufgaben Umwelt \*
 
 - a) Gewässerschutz (inkl. Bau, Betrieb und Unterhalt)
 - b) Umweltschutz (inkl. Bau, Betrieb und Unterhalt)
 - c) Schadendienst
-- d) Jagd und Fischerei
+- d) \* …
+
+<sup>3</sup> Weitere Aufgaben \*
+
+- a) Energiewesen
+- b) Jagd und Fischerei
+- c) Seilbahnen und Skilifte
 
 ###### Art. 3 Erziehung
 
@@ -66,8 +72,8 @@ beschliesst:
 
 - a) Volksschule
 - b) Mittelschule
-- c) Tertiäre Ausbildung (Universitäten, Fachhochschulen ohne Landwirtschaft etc.)
-- d) Berufsbildung (ohne Landwirtschaft)
+- c) \* Tertiäre Ausbildung
+- d) \* Berufsbildung
 - e) Berufsberatung
 - f) Stipendien
 - g) Kultur
@@ -81,7 +87,7 @@ beschliesst:
 - a) Finanzverwaltung
 - b) Rechnungswesen
 - c) Finanzcontrolling
-- d) Voranschlag, Staatsrechnung, Finanzplanung
+- d) \* Budget, Staatsrechnung, Finanzplanung
 - e) Finanzausgleich
 - f) Verwaltung des Finanzvermögens, sofern nicht ein anderes Departement zuständig ist.
 - g) Versicherungen für Kanton, einschliesslich Pensionskasse für Staatsangestellte
@@ -94,25 +100,26 @@ beschliesst:
 
 <sup>1</sup> Aufgaben Gesundheit
 
-- a) Gesundheitsvorsorge und -aufsicht
-- b) Spitäler, Alters- und Pflegeheime
-- c) Alterspflege
-- d) Zusammenarbeit mit ausserkantonalen Krankenanstalten und Pflegeheimen
-- e) Schularzt- und Schulzahnarztdienst
-- f) Krankentransporte
-- g) SPITEX
-- h) Drogen- und Suchtberatung
-- i) Lebensmittelkontrolle
-- j) Vollzugsaufgaben KVG
+- a) \* Gesundheitsvorsorge
+- b) \* Gesundheitsversorgung
+- c) \* Langzeitpflegeversorgung
+- d) \* Gesundheitspolizei und -aufsicht
+- e) \* …
+- f) \* Kranken- und Rettungstransporte
+- g) \* …
+- h) \* …
+- i) \* Verbraucherschutz
+- j) \* Vollzugsaufgaben Krankenversicherungswesen
 
 <sup>2</sup> Aufgaben Soziales \*
 
 - a) Sozialversicherungen
-- b) Öffentliche Fürsorge
+- b) \* Sozialhilfe
 - c) Kindes- und Erwachsenenschutz
-- d) Heimaufsicht
-- e) Asylbetreuung inkl. baulicher Unterhalt Asylzentrum
-- f) Flüchtlingsfürsorge
+- d) \* Behindertenwesen
+- e) \* Asylbetreuung
+- f) \* …
+- g) \* Kinder-, Jugend- und Familienfragen
 
 ###### Art. 6 \* Justiz, Polizei und Militär
 
@@ -122,44 +129,56 @@ beschliesst:
 - b) Strafvollzug
 - c) Bewährungshilfe
 - d) Opferhilfe
-- e) Eichwesen
-- f) Zivilstandswesen
-- g) \* Bürgerrecht
+- e) \* …
+- f) \* …
+- g) \* …
 
 <sup>2</sup> Aufgaben Polizei \*
 
 - a) Kantonspolizei
 - b) Strassenverkehr (ohne Strassenbau und -unterhalt)
-- c) Einwohnerkontrolle / Niederlassung und Aufenthalt / Asylwesen / Passwesen / Integration
+- c) \* Einwohnerkontrolle, Niederlassung und Aufenthalt, Asylwesen, Passwesen, Integration
 - d) Gewerbepolizei
 
 <sup>3</sup> Aufgaben Militär
 
 - a) Militär
-- b) Zivilschutz
+- b) \* Zivilschutz und Feuerschutzwesen
 - c) Kantonaler Führungsstab
+
+<sup>4</sup> Weitere Aufgaben \*
+
+- a) Eichwesen
+- b) Zivilstandswesen
+- c) Bürgerrecht
 
 ###### Art. 7 \* Land- und Forstwirtschaft
 
 <sup>1</sup> Aufgaben Landwirtschaft
 
-- a) Förderung / Unterstützung
+- a) \* Förderung und Unterstützung
 - b) Milchwirtschaft
 - c) Meliorationen
 - d) Betriebsberatung
 - e) Boden- und Pachtrecht
-- f) Veterinärwesen /Tierseuchenbekämpfung
+- f) \* Veterinärwesen und Tierseuchenbekämpfung
 - g) Tierschutz
 - h) Landwirtschaftliche Berufsschule und -bildung
 - i) Landwirtschaftliche Liegenschaften
 - j) Natur- und Landschaftsschutz
+- k) \* Reb- und Obstbau
+- l) \* Pflanzenschutz
 
 <sup>2</sup> Aufgaben Forstwirtschaft
 
 - a) Forstwesen
 - b) Staatswaldungen
-- c) Forstwirtschaftliche Schulen
-- d) Vermessungswesen
+- c) \* Forstwirtschaftliche Bildung
+- d) \* …
+
+<sup>3</sup> Weitere Aufgaben \*
+
+- a) Geoinformation und Vermessungswesen
 
 ###### Art. 8 \* Volkswirtschaft \*
 
@@ -171,13 +190,14 @@ beschliesst:
 - d) \* Stiftungsaufsicht
 - e) Öffentlicher Verkehr
 - f) Tourismus
-- g) Arbeitsamt und Arbeitsvermittlung
-- h) Konkursamt
-- i) Betreibungsämter
-- j) Grundbuchämter
-- k) Erbschaftsämter
+- g) \* Arbeit und Arbeitsvermittlung
+- h) \* Konkurswesen
+- i) \* Betreibungswesen
+- j) \* Grundbuch
+- k) \* Erbschaftswesen
 - l) Wohnbau- und Eigentumsförderung
 - m) Wirtschaftliche Landesversorgung
+- n) \* Flugwesen
 
 ###### Art. 9 \* Ratskanzlei
 
@@ -185,14 +205,14 @@ beschliesst:
 
 - a) Vorbereitung und Protokollierung der Sitzungen des Grossen Rates, des Büros und der Standeskommission
 - b) Rechtsdienst
-- c) Informationsdienst
+- c) \* Kommunikation
 - d) Abstimmungen und Wahlen
 - e) Gesetzessammlung und Rechtssetzung
 - f) Landesarchiv
 - g) Kantonsbibliothek
 - h) Schlichtungsstelle für Mietverhältnisse
 - i) Organisation von Anlässen
-- j) Weibeldienst und Materialzentrale
+- j) \* Weibeldienst, Postdienst und Materialzentrale
 
 ###### Art. 10
 
@@ -227,6 +247,49 @@ cGS -
 | 03.12.2012 | 03.12.2012 | Art. 9 | geändert | - |
 | 25.03.2013 | 25.03.2013 | Art. 2 Abs. 2 | geändert | - |
 | 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 19.10.2020 | 01.01.2021 | Art. 2 Abs. 1, g) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 2 Abs. 1, h) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 2 Abs. 2, d) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 2 Abs. 3 | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 3 Abs. 1, c) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 3 Abs. 1, d) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 4 Abs. 1, d) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, a) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, b) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, c) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, d) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, e) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, f) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, g) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, h) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, i) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 1, j) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 2, b) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 2, d) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 2, e) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 2, f) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 5 Abs. 2, g) | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, e) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, f) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 1, g) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 2, c) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 3, b) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 6 Abs. 4 | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 1, a) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 1, f) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 1, k) | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 1, l) | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 2, c) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 2, d) | aufgehoben | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 7 Abs. 3 | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, g) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, h) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, i) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, j) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, k) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 8 Abs. 1, n) | eingefügt | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 9 Abs. 1, c) | geändert | 2020-40 |
+| 19.10.2020 | 01.01.2021 | Art. 9 Abs. 1, j) | geändert | 2020-40 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -236,18 +299,61 @@ cGS -
 | Erlasstitel | 23.06.2003 | 23.06.2003 | geändert | - |
 | Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
 | Art. 2 Abs. 1 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 2 Abs. 1, g) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 2 Abs. 1, h) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
 | Art. 2 Abs. 2 | 25.03.2013 | 25.03.2013 | geändert | - |
+| Art. 2 Abs. 2, d) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 2 Abs. 3 | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
+| Art. 3 Abs. 1, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 3 Abs. 1, d) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
 | Art. 3 Abs. 1, i) | 03.12.2012 | 03.12.2012 | eingefügt | - |
 | Art. 4 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 4 Abs. 1, d) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
 | Art. 5 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 5 Abs. 1, a) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, b) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, d) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, e) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 5 Abs. 1, f) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, g) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 5 Abs. 1, h) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 5 Abs. 1, i) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 1, j) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
 | Art. 5 Abs. 2 | 26.11.2007 | 01.01.2008 | geändert | - |
+| Art. 5 Abs. 2, b) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 2, d) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 2, e) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 5 Abs. 2, f) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 5 Abs. 2, g) | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
 | Art. 6 | 24.02.2003 | 24.02.2003 | geändert | - |
 | Art. 6 Abs. 1 | 26.11.2007 | 01.01.2008 | geändert | - |
+| Art. 6 Abs. 1, e) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 6 Abs. 1, f) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
 | Art. 6 Abs. 1, g) | 03.12.2012 | 03.12.2012 | eingefügt | - |
+| Art. 6 Abs. 1, g) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
 | Art. 6 Abs. 2 | 19.10.2009 | 19.10.2009 | geändert | - |
+| Art. 6 Abs. 2, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 6 Abs. 3, b) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 6 Abs. 4 | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
 | Art. 7 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 7 Abs. 1, a) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 7 Abs. 1, f) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 7 Abs. 1, k) | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
+| Art. 7 Abs. 1, l) | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
+| Art. 7 Abs. 2, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 7 Abs. 2, d) | 19.10.2020 | 01.01.2021 | aufgehoben | 2020-40 |
+| Art. 7 Abs. 3 | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
 | Art. 8 | 24.02.2003 | 24.02.2003 | geändert | - |
 | Art. 8 | 03.12.2012 | 03.12.2012 | Titel geändert | - |
 | Art. 8 Abs. 1, d) | 26.02.2007 | 26.02.2007 | geändert | - |
+| Art. 8 Abs. 1, g) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 8 Abs. 1, h) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 8 Abs. 1, i) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 8 Abs. 1, j) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 8 Abs. 1, k) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 8 Abs. 1, n) | 19.10.2020 | 01.01.2021 | eingefügt | 2020-40 |
 | Art. 9 | 03.12.2012 | 03.12.2012 | geändert | - |
+| Art. 9 Abs. 1, c) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
+| Art. 9 Abs. 1, j) | 19.10.2020 | 01.01.2021 | geändert | 2020-40 |
 | Art. 11 | 23.06.2003 | 23.06.2003 | geändert | - |
