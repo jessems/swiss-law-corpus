@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "618.512"
 title: "Reglement über die Nachbarhilfe und den Einsatz von Spezialgeräten durch Feuerwehren mit Sonderaufgaben"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/618.512/versions/4298/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/618.512/versions/5032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15545"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Nachbarhilfe und den Einsatz von Spezialgeräten durch Feuerwehren mit Sonderaufgaben
 
-Vom 01.07.2013 (Stand 01.08.2013)
+Vom 01.07.2013 (Stand 01.01.2021)
 
 Die Verwaltungskommission der Solothurnischen Gebäudeversicherung
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>4</sup> Den Feuerwehren können darüber hinaus weitere Aufgaben übertragen werden. Das bedeutet jedoch nicht, dass jede Feuerwehr jede Aufgabe vollständig erfüllen muss; bestimmte Aufgaben, wie zum Beispiel Personenrettung (bei Verkehrsunfällen) oder A- und BC-Ereignisse können einzelnen spezialisierten Feuerwehren (Feuerwehren mit Sonderaufgaben) übertragen werden.
 
-<sup>5</sup> Die Hilfeleistung im Ereignisfall wird in einer ersten Phase immer durch die zuständige Orts- oder Betriebsfeuerwehr wahrgenommen. Je nach Ereignisart und -grösse können durch den örtlichen Einsatzleiter oder die örtliche Einsatzleiterin zusätzliche Mittel angefordert werden.
+<sup>5</sup> Die Hilfeleistung im Ereignisfall wird in einer ersten Phase immer durch die zuständige Feuerwehr wahrgenommen. Je nach Ereignisart und -grösse können durch den örtlichen Einsatzleiter oder die örtliche Einsatzleiterin zusätzliche Mittel angefordert werden.\*
 
 ###### § 2 Sonderaufgaben
 
@@ -45,45 +45,23 @@ beschliesst:
 
 - a) Personenrettung bei Unfällen mit Spezialgeräten;
 - b) Rettungen über grosse Höhen (Einsatz Hubrettungsgeräte);
-- c) Hilfeleistung bei Arbeitsunfällen;
+- c)\* …
 - d) A-Wehr (Einsätze mit radioaktiven Stoffen);
 - e) BC-Wehr (Einsätze mit biologischen und chemischen Stoffen);
 - f) Wassertransport über grosse Distanzen und Höhen;
-- g) Auffüllen von Atemluftflaschen;
+- g)\* …
 - h) Einsätze auf Bahnanlagen;
-- j) Einsätze in UVA (Bahn- und Strassentunneln);
+- j)\* Einsätze auf Nationalstrassen;
 - i) Be- und Entlüftung mit mobilen Grosslüftern;
 - k) Gewässerschutz;
-- l) Dekontamination;
+- l)\* …
 - m) Kantonale Einsatzleitung;
-- n) Waldbrand;
-- o) Trümmerrettung.
+- n)\* Wald- und Flurbrand;
+- o)\* …
 
-<sup>4</sup> Kantonale Feuerwehren mit Sonderaufgaben:
+<sup>4</sup> …\*
 
-- a) Solothurn;
-- b) Grenchen;
-- c) Biberist;
-- d) Derendingen;
-- e) Balsthal;
-- f) Oensingen;
-- g) Olten;
-- h) Schönenwerd;
-- j) Zuchwil;
-- i) Dornach;
-- k) Breitenbach;
-- l) Unt. Hauenstein;
-- m) BF KKG.
-
-<sup>5</sup> Ausserkantonale Feuerwehren:
-
-- a) Reinach BL;
-- b) Laufen BL;
-- c) Liestal BL;
-- d) Frick AG;
-- e) BF Basel BS.
-
-Der Einsatz und die Abgeltung der Kosten der ausserkantonalen Hilfe sind mit den zuständigen kantonalen Instanzen geregelt.
+<sup>5</sup> …\*
 
 ###### § 3 Pflicht zur Hilfeleistung
 
@@ -128,7 +106,7 @@ Der Einsatz und die Abgeltung der Kosten der ausserkantonalen Hilfe sind mit den
 
 ###### § 11 Entlassung der hilfeleistenden Feuerwehr
 
-<sup>1</sup> Über die Entlassung der hilfeleistenden Feuerwehren entscheidet der Einsatzleiter oder die Einsatzleiterin. Nach erfolgter Retablierung sind der Materialverbrauch sowie allfällige Verluste festzustellen. Diese Angaben sind innert vier Tagen dem hilfeanfordernden Feuerwehrkommando mit Kopie an den kantonalen Feuerwehrinspektor schriftlich zu bestätigen. Zu Aufräumarbeiten sollen die hilfeleistenden Feuerwehren nur in Ausnahmefällen (z.B. Erstellen eines Notdachs) beigezogen werden.
+<sup>1</sup> Über die Entlassung der hilfeleistenden Feuerwehren entscheidet der Einsatzleiter oder die Einsatzleiterin. Nach erfolgter Retablierung sind der Materialverbrauch sowie allfällige Verluste festzustellen. Diese Angaben sind innert vier Tagen dem hilfeanfordernden Feuerwehrkommando mit Kopie an den kantonalen Feuerwehrinspektor schriftlich zu bestätigen.\*
 
 ###### § 12 Führungsorganisation der Feuerwehr
 
@@ -142,92 +120,56 @@ Sind mehrere Feuerwehren am Einsatz beteiligt, wird die Einsatzleitung modularti
 
 <sup>3</sup> Dritte Führungsebene:
 
-Benötigt die Bewältigung eines Ereignisses die dritte Führungsebene, bilden die an der Ereignisbewältigung beteiligten Feuerwehren Bestandteil eines oder mehrerer Frontabschnitte mit einer eigenen Führungsstruktur (analog Ebene 2). Sie bewältigen ihre Aufgaben in den zugewiesenen Abschnitten selbstständig im Rahmen der koordinierten Führung durch eine Gesamteinsatzleitung Front unter Leitung eines Chefs oder einer Chefin Schadenraum.
+Benötigt die Bewältigung eines Ereignisses die dritte Führungsebene, bilden die an der Ereignisbewältigung beteiligten Feuerwehren Bestandteil eines oder mehrerer Frontabschnitte mit einer eigenen Führungsstruktur (analog Ebene 2). Sie bewältigen ihre Aufgaben in den zugewiesenen Abschnitten selbstständig im Rahmen der koordinierten Führung durch eine Gesamteinsatzleitung.\*
 
 ###### § 13 Kantonaler Führungsstab
 
 <sup>1</sup> Stellt der Regierungsrat den Katastrophenfall fest, wird zur Unterstützung der Fronteinsatzkräfte ein rückwärtiger Stab (KFS) gebildet, welcher auch die Führungsverantwortung für das Gesamtereignis übernimmt. Die Feuerwehrbelange werden im KFS durch speziell ausgebildete Feuerwehroffiziere oder Feuerwehroffizierinnen vertreten.
 
-# 4. Richtzeiten für Einsätze
+# 4. …\*
 
-###### § 14 Ersteinsatzelement
+###### § 14\* …
 
-<sup>1</sup> Für Rettungs- und Brandeinsätze sind Richtzeiten einzuhalten. Das Ersteinsatzelement der Feuerwehr trifft innerhalb folgender Richtzeiten nach Eingang der Alarmierung bei den aufgebotenen Feuerwehreinsatzkräften an der Einsatzstelle ein:
+###### § 15\* …
 
-- a) bis 10 Minuten in überwiegend dicht besiedelten Gebieten;
-- b) bis 15 Minuten in überwiegend dünn besiedelten Gebieten.
-
-Als dicht besiedelt gelten das ganze Mittelland sowie die Talböden und Hochplateaus im Jura.
-
-###### § 15 Unterstützung und Spezialgeräte
-
-<sup>1</sup> Die zusätzlich zum Ersteinsatzelement aufgebotenen Fachspezialisten oder Fachspezialistinnen (Feuerwehren mit Sonderaufgaben) treffen innerhalb folgender Richtzeiten an der Einsatzstelle ein:
-
-- a) bis 20 Minuten zur Unfallrettung auf Strassen und Bahnanlagen;
-- b) bis 20 Minuten für Einsätze mit Autodrehleiter/Hubretter in dicht besiedelten Gebieten;
-- c) bis 20 Minuten Unterstützung Rettung/Brand/Wassertransport und Atemschutz;
-- d) bis 45 Minuten für C-Wehren;
-- e) bis 45 Minuten für Dekontamination und Gewässerschutz;
-- f) bis 45 Minuten für Be- und Entlüftung MGV;
-- g) bis 45 Minuten für kantonale Einsatzleitung Feuerwehr KEL;
-- h) bis 120 Minuten für Strahlenwehr und B-Wehren.
-
-<sup>2</sup> Die Richtzeiten sind jeweils innerhalb eines Kalenderjahres in mindestens 80 % aller Einsätze einzuhalten; Abweichungen sind nur aufgrund besonderer Einsatzbedingungen (Witterung, Strassenverhältnisse, Paralleleinsätze) zulässig.
-
-<sup>3</sup> Die personelle und materielle Ausstattung des Ersteinsatzelementes ergibt sich aus dem Einsatzauftrag; in der Regel umfasst es mindestens 8-10 AdF mit der erforderlichen Ausstattung (Grundlage Feuerwehr 2015, Konzeption der FKS).
-
-###### § 16 Einsatzbereitschaft
-
-<sup>1</sup> Die Feuerwehren haben die Einsatzbereitschaft auch an Wochenenden und in der Ferienzeit auf geeignete Weise sicherzustellen.
+###### § 16\* …
 
 # 5. Pikettdienst
 
-###### § 17 Pflicht zur Organisation eines Pikettdienstes
+###### § 17 Organisation zur Erfüllung der Sonderaufgaben\*
 
-<sup>1</sup> Zur Sicherstellung der ständigen Einsatzbereitschaft für die Erfüllung der Sonderaufgaben haben die Feuerwehren mit Sonderaufgaben einen Wochenend- und Feiertagspikettdienst zu organisieren.
+<sup>1</sup> Zur Sicherstellung der Einsatzbereitschaft für die Erfüllung der Sonderaufgaben können die Feuerwehren mit Sonderaufgaben einen Wochenend- und / oder Feiertagspikettdienst organisieren.\*
 
-<sup>2</sup> Der Bestand der Pikettmannschaft richtet sich nach den zu erfüllenden Sonderaufgaben. Sie muss von einem ausgebildeten Einsatzleiter oder einer ausgebildeten Einsatzleiterin geführt werden.
+<sup>2</sup> …\*
 
-###### § 18 Dienstdauer
+###### § 18\* …
 
-<sup>1</sup> Die Pikettstellung beginnt im Minimum jeweils am Vorabend 19:00 Uhr und dauert bis am Folgetag 19:00 Uhr. Sie ist über die Wochenenden und die allgemeinen Feiertage sicherzustellen.
+###### § 19\* …
 
-###### § 19 Auftrag
+###### § 20\* …
 
-<sup>1</sup> Die Pikettmannschaft hat sicherzustellen, dass der anfordernden Feuerwehr alle Gerätschaften für die Erfüllung der Sonderaufgaben zeitgerecht (gemäss Konzeption Feuerwehr 2015 der FKS) zur Verfügung stehen.
+###### § 21\* …
 
-###### § 20 Verhalten während der Dienstzeit
+# 6. Zusammenarbeit\*
 
-<sup>1</sup> Die Pikettdienstleistenden haben sich so einzurichten, dass sie im Alarmfall das Gerätemagazin innert kürzester Zeit erreichen.
-
-<sup>2</sup> Als Zielvorstellung gilt das Ausrücken mit den Erstfahrzeugen spätestens fünf Minuten nach Eingang der Alarmierung.
-
-###### § 21 Verantwortlichkeit und Reglement
-
-<sup>1</sup> Für die Sicherstellung der Einsatzbereitschaft und die ordnungsgemässe Organisation des Pikettdienstes sind die Kommandanten oder Kommandantinnen verantwortlich. Die Feuerwehren mit Sonderaufgaben haben einen speziellen Dienstbefehl für den Pikettdienst zu erlassen, der durch den Feuerwehrinspektor zu genehmigen ist.
-
-# 6. Gemeinsame Übungen
-
-###### § 22 Gemeinsame Übungen
+###### § 22 Einsatztraining\*
 
 <sup>1</sup> Übungen für das Zusammenwirken mehrerer Feuerwehren sind periodisch durchzuführen. Massgebend für die Anzahl beteiligter Feuerwehren ist dabei immer das festgelegte Szenario oder das beübte Objekt.
 
 <sup>2</sup> Insbesondere ist die Zusammenarbeit bei Objekten zu üben, für die entsprechende Einsatzpläne erarbeitet werden mussten (die Übungen sollen auch der Überprüfung der Einsatzpläne dienen).
 
-###### § 23 Zusammenarbeit Atemschutz
-
-<sup>1</sup> Grundsätzlich unterhält jede Feuerwehr eine eigene Atemschutzabteilung. Um die regionale Zusammenarbeit zu trainieren, haben die Atemschutzabteilungen benachbarter Feuerwehren regelmässig gemeinsame Übungen durchzuführen. Bei der Beschaffung von neuen Atemschutzausrüstungen ist ein einheitlicher Gerätetyp anzustreben.
+###### § 23\* …
 
 # 7. Entschädigungsansprüche und Kostenverteilung
 
 ###### § 24 Hilfeleistungen ausserhalb des eigenen Einsatzgebietes, Entschädigungsberechtigung Kosten
 
-<sup>1</sup> Alle Feuerwehren haben bei Hilfeleistung ausserhalb ihrer Gemeinde Anspruch auf folgende Entschädigungen:
+<sup>1</sup> Alle Feuerwehren haben bei Hilfeleistung ausserhalb ihrer Gemeinde Anspruch auf Entschädigungen. Die Entschädigungsansätze sind in den Kommandoakten der Solothurnischen Gebäudeversicherung geregelt. Für ausserkantonale Feuerwehren gelten die effektiven Soldansätze. Entschädigt werden folgende Aufwendungen:\*
 
-- a) für die eingesetzte Mannschaft den Sold nach den örtlichen Ansätzen, im Maximum 30 Franken pro Stunde von der Wegfahrt vom Magazin bis zur Rückkehr, einschliesslich der Kosten für die standardmässige Retablierung nach einem Einsatz. Für ausserkantonale Feuerwehren gelten die effektiven Soldansätze;
+- a)\* für die eingesetzte Mannschaft der Sold für den gesamten Einsatz einschliesslich der Kosten für die standardmässige Retablierung;
 - b) die Selbstkosten für den Treibstoffverbrauch für die Fahrzeuge und Maschinisten oder Maschinistinnen;
 - c) die Selbstkosten für die verwendeten Löschmittel und andere Materialien;
-- d) für das verwendete Schlauchmaterial, inklusive Reinigung, 60 Rappen pro Meter;
+- d)\* für das Schlauchmaterial inklusive Reinigung;
 - e) die Selbstkosten für während der Hilfeleistung, einschliesslich Hin- und Rückfahrt, entstandene Defekte an Gerätschaften und Zubehör, sofern diese Schäden nicht durch Versicherungen gedeckt sind und unter Vorbehalt des Rückgriffrechtes auf schadenstiftende Drittpersonen nach den obligationenrechtlichen Bestimmungen.
 
 ###### § 25 Kostenverteiler
@@ -282,12 +224,68 @@ GS 2013, 23
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 01.07.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013, 23 |
+| 17.12.2020 | 01.01.2021 | § 1 Abs. 5 | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, c) | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, g) | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, j) | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, l) | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, n) | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 3, o) | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 4 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 2 Abs. 5 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 12 Abs. 3 | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | Titel 4. | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 14 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 15 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 16 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 17 | Sachüberschrift geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 17 Abs. 1 | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 17 Abs. 2 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 18 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 19 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 20 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 21 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | Titel 6. | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 22 | Sachüberschrift geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 23 | aufgehoben | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 24 Abs. 1 | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 24 Abs. 1, a) | geändert | GS 2020, 89 |
+| 17.12.2020 | 01.01.2021 | § 24 Abs. 1, d) | geändert | GS 2020, 89 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.07.2013 | 01.08.2013 | Erstfassung | GS 2013, 23 |
+| § 1 Abs. 5 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 2 Abs. 3, c) | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 2 Abs. 3, g) | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 2 Abs. 3, j) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 2 Abs. 3, l) | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 2 Abs. 3, n) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 2 Abs. 3, o) | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 2 Abs. 4 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 2 Abs. 5 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 11 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 12 Abs. 3 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| Titel 4. | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 14 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 15 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 16 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 17 | 17.12.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 89 |
+| § 17 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 17 Abs. 2 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 18 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 19 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 20 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 21 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| Titel 6. | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 22 | 17.12.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 89 |
+| § 23 | 17.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 89 |
+| § 24 Abs. 1 | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 24 Abs. 1, a) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
+| § 24 Abs. 1, d) | 17.12.2020 | 01.01.2021 | geändert | GS 2020, 89 |
 
 [^1]: BGS 618.111.
 [^2]: BGS 618.112.
