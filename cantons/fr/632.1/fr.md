@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "fr"
-version: "2018-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6404/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/632.1/versions/6642/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur les impôts communaux
 
 (LICo)
 
-du 10.05.1963 (version entrée en vigueur le 01.01.2018)
+du 10.05.1963 (version entrée en vigueur le 01.01.2021)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -31,7 +31,7 @@ Décrète:
 
 <sup>1</sup> Les communes politiques ont en propre la faculté d'imposer les personnes et les biens.
 
-<sup>2</sup> Le droit d'imposition est reconnu aux cercles scolaires créés en conformité des lois sur l'instruction.
+<sup>2</sup> …
 
 <sup>3</sup> Les impôts sont appelés ordinaires ou spéciaux.
 
@@ -51,7 +51,7 @@ Décrète:
 
 <sup>6</sup> Les personnes morales visées aux alinéas 2 à 5 paient en outre les contributions de droit public prévues à l'article 25.
 
-<sup>7</sup> Les allégements fiscaux accordés par le Conseil d'Etat aux entreprises nouvellement créées s'étendent aux impôts communaux et des cercles scolaires.
+<sup>7</sup> Les allégements fiscaux accordés par le Conseil d'Etat aux entreprises nouvellement créées s'étendent aux impôts communaux.
 
 # 2 Impôts communaux ordinaires
 
@@ -167,9 +167,9 @@ Décrète:
 <sup>1</sup> Les communes sont autorisées à prélever:
 
 - a) un impôt sur les spectacles et divertissements;
-- b) un impôt sur les appareils de jeu, dont le montant ne peut dépasser 400 francs par an et par appareil;
+- b) un impôt sur les jeux d'adresse de grande envergure, dont le montant ne peut dépasser 100 francs par an et par appareil;
 - c) un impôt sur les appareils automatiques de distribution, dont le montant ne peut dépasser 200 francs par an et par appareil;
-- d) un impôt sur le commerce ambulant ou temporaire;
+- d) un impôt sur le commerce temporaire;
 - e) un impôt sur les chiens.
 
 <sup>2</sup> Le Conseil d'Etat peut les autoriser à prélever d'autres taxes.
@@ -208,16 +208,7 @@ Décrète:
 
 # 5 Impôts scolaires
 
-###### Art. 34 Assiette et taux
-
-<sup>1</sup> Les communes et les cercles scolaires publics peuvent prélever des impôts, dans la forme prévue aux articles 27, 28 et 29 pour subvenir:
-
-- a) à l'établissement, à la reconstruction ou à l'entretien des bâtiments scolaires;
-- b) au paiement du traitement des instituteurs et institutrices.
-
-<sup>2</sup> ...
-
-<sup>3</sup> Toutes les autres dépenses scolaires non couvertes par les revenus de fondations spéciales sont prélevées sur la caisse communale et ne peuvent, en aucun cas, faire l'objet d'un impôt spécial.
+###### Art. 34 …
 
 ###### Art. 35 …
 
@@ -229,25 +220,21 @@ Décrète:
 
 ###### Art. 38 Compétence et règles diverses
 
-<sup>1</sup> Il appartient à l'assemblée communale ou au conseil général et à l'assemblée du cercle scolaire de décider le prélèvement d'un impôt et d'en fixer le coefficient ou le taux.
+<sup>1</sup> Les compétences et procédures en matière d'impôts communaux sont régies par la législation sur les finances communales.
 
-<sup>2</sup> La convocation de l'assemblée ou du conseil général contient le projet d'imposition.
+<sup>2</sup> …
 
-<sup>3</sup> La décision de l'assemblée ou du conseil général est prise pour une durée indéterminée.
+<sup>3</sup> …
 
-<sup>4</sup> Le référendum prévu à l'article 52 de la loi sur les communes est réservé.
+<sup>4</sup> …
 
-###### Art. 39 Communication au Service des communes
+###### Art. 39 …
 
-<sup>1</sup> Les décisions des assemblées ou du conseil général relatives aux impôts communaux ou scolaires sont communiquées au Service des communes.
-
-###### Art. 40 Contrainte à l'imposition
-
-<sup>1</sup> Si une commune ou un cercle scolaire refusent de recourir à l'imposition qu'exige leur situation financière, le Conseil d'Etat peut les y contraindre et, au besoin, décider quels impôts devront être perçus et à quels taux.
+###### Art. 40 …
 
 ###### Art. 41 Taxation et perception
 
-<sup>1</sup> Les communes et les cercles scolaires peuvent procéder à la taxation pour leurs impôts spéciaux. Les communes fixent la valeur fiscale des immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont imposables en vertu de la présente loi.
+<sup>1</sup> Les communes peuvent procéder à la taxation pour leurs impôts spéciaux. Les communes fixent la valeur fiscale des immeubles, exonérés selon la loi sur les impôts cantonaux, mais qui sont imposables en vertu de la présente loi.
 
 <sup>2</sup> Ils établissent chaque année le rôle de perception et notifient les bordereaux d'impôts.
 
@@ -269,7 +256,7 @@ Décrète:
 
 ###### Art. 43 Conflits de souveraineté
 
-<sup>1</sup> Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui surgissent entre communes ou cercles scolaires.
+<sup>1</sup> Le Tribunal cantonal connaît des conflits de souveraineté fiscale qui surgissent entre communes.
 
 ###### Art. 44 Encaissement – Principe
 
@@ -444,6 +431,21 @@ BL/AGS 1963 f 46 / d 46
 | 10.02.2012 | Art. 47 | modifié | 01.01.2013 | 2012_016 |
 | 15.06.2012 | Art. 15 | modifié | 01.01.2013 | 2012_052 |
 | 11.10.2017 | Art. 9 | modifié | 01.01.2018 | 2017_085 |
+| 22.03.2018 | Art. 1 al. 2 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 2 al. 7 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 23 al. 1, c) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 23 al. 1, d) | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 34 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 | titre modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 al. 2 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 al. 3 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 38 al. 4 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 39 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 40 | abrogé | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 41 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 22.03.2018 | Art. 43 al. 1 | modifié | 01.01.2021 | 2018_021 |
+| 17.09.2020 | Art. 23 al. 1, b) | modifié | 01.01.2021 | 2020_120 |
 
 # Tableau des modifications – Par article
 
@@ -457,6 +459,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 1 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 1 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 1 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 1 al. 2 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 2 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 2 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 2 | modifié | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
@@ -465,6 +468,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 2 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 2 | modifié | 31.10.2006 | 01.01.2007 | 2006_127 |
 | Art. 2 | modifié | 05.09.2008 | 01.01.2009 | 2008_101 |
+| Art. 2 al. 7 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 3 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 3 | modifié | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 3 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
@@ -507,6 +511,9 @@ BL/AGS 1963 f 46 / d 46
 | Art. 20 | abrogé | 07.07.1972 | 01.01.1973 | BL/AGS 1972 f 160 / d 161 |
 | Art. 22 | abrogé | 14.12.1967 | 01.01.1968 | BL/AGS 1967 f 114 / d 117 |
 | Art. 23 | modifié | 25.09.1997 | 01.01.1999 | BL/AGS 1997 f 450 / d 457 |
+| Art. 23 al. 1, b) | modifié | 17.09.2020 | 01.01.2021 | 2020_120 |
+| Art. 23 al. 1, c) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 23 al. 1, d) | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 24 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 24 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 24 | modifié | 08.10.2008 | 01.01.2009 | 2008_115 |
@@ -526,6 +533,7 @@ BL/AGS 1963 f 46 / d 46
 | Art. 34 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 34 | modifié | 10.05.1972 | 01.01.1973 | BL/AGS 1972 f 101 / d 102 |
 | Art. 34 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
+| Art. 34 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 35 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
 | Art. 35 | abrogé | 10.05.1972 | 01.01.1973 | BL/AGS 1972 f 101 / d 102 |
 | Art. 36 | introduit | 10.05.1963 | 01.01.1963 | BL/AGS 1963 f 46 / d 46 |
@@ -535,21 +543,30 @@ BL/AGS 1963 f 46 / d 46
 | Art. 38 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 38 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 38 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 38 | titre modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 al. 2 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 al. 3 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
+| Art. 38 al. 4 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 39 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 39 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 39 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 39 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 40 | modifié | 25.09.1980 | 01.01.1982 | BL/AGS 1980 f 163 / d 165 |
 | Art. 40 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
+| Art. 40 | abrogé | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 41 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 41 | modifié | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
 | Art. 41 | modifié | 01.05.1996 | 01.01.1997 | BL/AGS 1996 f 185 / d 187 |
 | Art. 41 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
+| Art. 41 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 42 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 42 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 42 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 43 | modifié | 26.09.1990 | 01.01.1998 | BL/AGS 1990 f 413 / d 419 |
 | Art. 43 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 43 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
+| Art. 43 al. 1 | modifié | 22.03.2018 | 01.01.2021 | 2018_021 |
 | Art. 44 | modifié | 06.06.2000 | 01.01.2001 | BL/AGS 2000 f 267 / d 259 |
 | Art. 45 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 45 | modifié | 21.06.1994 | 01.01.1995 | BL/AGS 1994 f 340 / d 344 |
