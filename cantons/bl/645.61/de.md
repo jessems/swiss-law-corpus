@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "645.61"
 title: "Verordnung über die Lehrmittel, Schulmaterialien und Unterrichtshilfen für die Volksschulen"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/645.61/versions/2519/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.61/versions/2792/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1979"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Lehrmittel, Schulmaterialien und Unterrichtshilfen für 
 
 (Lehrmittelverordnung)
 
-Vom 03.12.2019 (Stand 01.01.2020)
+Vom 03.12.2019 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -114,12 +114,12 @@ beschliesst:
 - c. führt die kantonale Lehrmittelliste;
 - d. informiert die Schulen regelmässig über die Arbeit und die Entscheide der Lehrmittelkommission und des Bildungsrats die Lehrmittel betreffend über die Webseite www.bl.ch.
 
-<sup>4</sup> Die Schul- und Büromaterialverwaltung:
+<sup>4</sup> Der Stab Rechnungswesen, Einkauf und Logistik des Generalsekretariats der Bildungs-, Kultur- und Sportdirektion: \*
 
 - a. führt den Webshop zur online-Bestellung der Lehrmittel und des Schulmaterials für die Volksschule;
 - b. stellt an die Primarschulgemeinden Rechnung für Lehrmittel, die nicht vom Bildungsrat beschlossen worden sind.
 
-<sup>5</sup> Die Schulen bestimmen in jeder Primar- und Sekundarschule eine Lehrmittelverantwortliche bzw. einen Lehrmittelverantwortlichen. Diese bzw. dieser ist für die Bestellung der Lehrmittel, Schulmaterialien und Unterrichtshilfen bei der Schul- und Büromaterialverwaltung zuständig und verantwortlich.
+<sup>5</sup> Die Schulen bestimmen in jeder Primar- und Sekundarschule eine Lehrmittelverantwortliche bzw. einen Lehrmittelverantwortlichen. Diese bzw. dieser ist für die Bestellung der Lehrmittel, Schulmaterialien und Unterrichtshilfen beim Stab Rechnungswesen, Einkauf und Logistik des Generalsekretariats der Bildungs-, Kultur- und Sportdirektion zuständig und verantwortlich. \*
 
 ###### § 8 Lehrmittelkommission
 
@@ -132,7 +132,7 @@ beschliesst:
 - e. 3 Vertretungen des Amts für Volksschulen,
 - f. 2 Vertretungen des Stabs Informatik BKSD,
 - g. 1–2 Fachpersonen,
-- h. 1 Vertretung der Schul- und Büromaterialverwaltung.
+- h. \* 1 Vertretung des Stabs Rechnungswesen, Einkauf und Logistik BKSD.
 
 <sup>2</sup> Vorgeschlagen werden die Vertretungen:
 
@@ -174,12 +174,18 @@ GS 2019.074
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 03.12.2019 | 01.01.2020 | Erlass | Erstfassung | GS 2019.074 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 4 | geändert | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 7 Abs. 5 | geändert | GS 2020.092 |
+| 17.11.2020 | 01.01.2021 | § 8 Abs. 1, Bst. h. | geändert | GS 2020.092 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 03.12.2019 | 01.01.2020 | Erstfassung | GS 2019.074 |
+| § 7 Abs. 4 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
+| § 7 Abs. 5 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
+| § 8 Abs. 1, Bst. h. | 17.11.2020 | 01.01.2021 | geändert | GS 2020.092 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: GS 34.0637, SGS 640
