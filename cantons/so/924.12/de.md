@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "924.12"
 title: "Verordnung über Investitionshilfen in der Landwirtschaft (IHV)"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/924.12/versions/3322/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/924.12/versions/5058/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15143"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über Investitionshilfen in der Landwirtschaft (IHV)
 
-Vom 24.08.2004 (Stand 01.01.2006)
+Vom 24.08.2004 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -29,25 +29,22 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Der Kanton gewährt Investitionskredite insbesondere für folgende Massnahmen:
+<sup>1</sup> Der Kanton gewährt Investitionskredite, Betriebshilfedarlehen und Beiträge nach Massgabe der Bundesgesetzgebung.\*
 
-- a) Starthilfe für Junglandwirte und Junglandwirtinnen und bäuerliche Selbsthilfeorganisationen;
-- b) bauliche Massnahmen wie Neubau, Umbau oder Sanierung von Ökonomiegebäuden sowie von landwirtschaftlichen Wohnhäusern;
-- c) Kauf von Wohn- und Ökonomiegebäuden anstelle einer baulichen Massnahme sowie den Kauf von landwirtschaftlichen Gewerben durch den langjährigen Pächter;
-- d) bauliche Massnahmen und Einrichtungen zur Diversifizierung der Tätigkeit im landwirtschaftlichen und landwirtschaftsnahen Bereich;
-- e) gemeinschaftliche Bauten und Einrichtungen für die Verarbeitung und Lagerung regionaler landwirtschaftlicher Erzeugnisse;
-- f) gemeinschaftliche Anschaffung von Maschinen und Fahrzeugen.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
 
 <sup>2</sup> Der Kanton erbringt die erforderliche kantonale Gegenleistung zur Auslösung der Bundesbeiträge an landwirtschaftliche Hochbauten und an gemeinschaftliche Bauten und Einrichtungen zur Aufbereitung, Lagerung und Vermarktung regionaler landwirtschaftlicher Erzeugnisse im Berg- und Sömmerungsgebiet.
 
-<sup>3</sup> Der Kanton erbringt die erforderliche kantonale Gegenleistung zur Verbesserung der Wohnverhältnisse in Berggebieten.
+<sup>3</sup> …\*
 
-<sup>4</sup> Der Kanton gewährt Betriebshilfedarlehen:
+<sup>4</sup> …\*
 
-- a) bei unverschuldeter finanzieller Bedrängnis;
-- b) für die Umschuldung.
-
-<sup>5</sup> Der Kanton gewährt Umschulungsbeihilfen.
+<sup>5</sup> …\*
 
 # 2. Zuständigkeit
 
@@ -59,16 +56,16 @@ beschliesst:
 
 ###### § 4 Kommission für Investitionshilfen in der Landwirtschaft
 
-<sup>1</sup> Für die Beurteilung und den Entscheid der Gesuche für die Massnahmen gemäss § 2 setzt der Regierungsrat eine gemischte verwaltungsinterne/-externe Kommission ein.
+<sup>1</sup> Für die Beurteilung und den Entscheid der Gesuche für die Massnahmen gemäss § 2 Absatz 1 setzt der Regierungsrat eine gemischte verwaltungsinterne/-externe Kommission ein, ernennt deren Präsidenten oder Präsidentin und genehmigt deren Pflichtenheft.\*
 
 <sup>2</sup> Die Kommission setzt sich wie folgt zusammen:
 
-- a) in der Regel der Vorsteher oder die Vorsteherin des Volkswirtschaftsdepartementes (Vorsitz);
-- b) 3 (weitere) Vertreter oder Vertreterinnen des Kantons;
-- c) 2 Vertreter oder Vertreterinnen der im Kanton Solothurn tätigen Banken;
-- d) 4 Vertreter oder Vertreterinnen von bäuerlichen Organisationen.
+- a)\* …
+- b)\* vier Vertreter oder Vertreterinnen des Kantons;
+- c)\* zwei Vertreter oder Vertreterinnen der Bankenkreise;
+- d)\* vier Vertreter oder Vertreterinnen der Landwirtschaft.
 
-<sup>3</sup> Die Kommission entscheidet über die Gewährung von Investitionskrediten, über Beiträge an landwirtschaftliche Hochbauten, gemeinschaftliche Bauten und Einrichtungen sowie Wohnungssanierungen im Berggebiet, über Betriebshilfedarlehen und beantragt dem Bund die Gewährung von Umschulungsbeihilfen. Sie entscheidet weiter über die damit verbundenen Bedingungen und Auflagen, über die Tilgungsleistungen von Investitionskrediten und Betriebshilfedarlehen sowie über die allfällige Rückforderung von Beiträgen, die Nachverzinsung von Investitionskrediten und Betriebshilfedarlehen sowie den Widerruf von Darlehen.
+<sup>3</sup> Die Kommission entscheidet über die Gewährung von Investitionskrediten, Betriebshilfedarlehen und Beiträgen gemäss § 2 Absatz 1. Sie entscheidet weiter über die damit verbundenen Bedingungen und Auflagen, über die Tilgungsleistungen von Investitionskrediten und Betriebshilfedarlehen sowie über die allfällige Rückforderung von Beiträgen, die Nachverzinsung von Investitionskrediten und Betriebshilfedarlehen sowie den Widerruf von Darlehen.\*
 
 <sup>4</sup> Sie ist zudem befugt, für die Gewährung von Investitionskrediten und Beiträgen an landwirtschaftlichen Hochbauten Mindestlimiten festzulegen.
 
@@ -82,9 +79,9 @@ beschliesst:
 
 ###### § 6 Gesuche
 
-<sup>1</sup> Gesuche für Massnahmen gemäss § 2 sind dem Amt für Landwirtschaft einzureichen. Dieses beurteilt die grundsätzliche Beitragsberechtigung und eröffnet bei Nichteintreten den Entscheid dem Gesuchsteller im Namen des Volkswirtschaftsdepartementes.
+<sup>1</sup> Gesuche für Massnahmen gemäss § 2 Absatz 1 sind bei der Solothurnischen Landwirtschaftlichen Kreditkasse einzureichen.\*
 
-<sup>2</sup> Sind die Eintretensvoraussetzungen erfüllt, leitet es das Gesuch an die Solothurnische Landwirtschaftliche Kreditkasse weiter.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Gesuchsbearbeitung erfolgt durch die Solothurnische Landwirtschaftlliche Kreditkasse.
 
@@ -104,25 +101,25 @@ beschliesst:
 
 <sup>1</sup> Das Verbot der Zweckentfremdung sowie die Bewirtschaftungs-, Unterhalts- und Rückerstattungspflicht sind im Grundbuch als Eigentumsbeschränkung unter Angabe der Endfrist anzumerken.
 
-<sup>2</sup> Die Anmeldung dazu erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse mittels Verwaltungsverfügung.﻿
+<sup>2</sup> Die Anmeldung dazu erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.\*
 
 <sup>3</sup> Die Anmerkung ist gebührenfrei.
 
 ###### § 11 Überwachung
 
-<sup>1</sup> Die Solothurnische Landwirtschaftliche Kreditkasse überwacht die Ausführung der unterstützen Massnahmen und die Einhaltung der Auflagen, insbesondere die Einhaltung der Unterhalts- und Bewirtschaftungspflicht.
+<sup>1</sup> Die Solothurnische Landwirtschaftliche Kreditkasse überwacht die Ausführung der unterstützten Massnahmen und die Einhaltung der Auflagen, insbesondere die Einhaltung der Unterhalts- und Bewirtschaftungspflicht.\*
 
 ###### § 12 Auszahlung, Sicherstellung
 
-<sup>1</sup> Die Auszahlung der Investitionskredite und Betriebshilfedarlehen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse aufgrund einer Verwaltungsverfügung. Sie sind pfandrechtlich sicherzustellen.
+<sup>1</sup> Die Auszahlung der Investitionskredite und Betriebshilfedarlehen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse. Sie sind pfandrechtlich sicherzustellen.\*
 
-<sup>2</sup> Die Solothurnische Landwirtschaftliche Kreditkasse ist befugt, zusammen mit dem Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung zu verfügen und dem Grundbuchamt zur Eintragung anzumelden.
+<sup>2</sup> Die Kommission ist befugt, zusammen mit dem Entscheid über die Kreditgewährung die Errichtung einer Grundpfandverschreibung zu verfügen und dem Grundbuchamt zur Eintragung anzumelden.\*
 
 <sup>3</sup> Die Eintragung des Pfandrechtes ist gebührenfrei.
 
 <sup>4</sup> Die Bundes- und Kantonsbeiträge an landwirtschaftliche Hochbauten, gemeinschaftliche Bauten und Einrichtungen sowie Wohnungssanierungen im Berggebiet werden durch das zuständige Departement nach dem Baufortschritt und den vorhandenen Mitteln ausbezahlt.
 
-<sup>5</sup> Die Auszahlung der Umschulungsbeihilfen erfolgt durch die Solothurnische Landwirtschaftliche Kreditkasse.
+<sup>5</sup> …\*
 
 ###### § 13 Kreditverwaltung
 
@@ -160,12 +157,58 @@ GS 99, 245
 |---|---|---|---|---|
 | 24.08.2004 | 01.01.2005 | Erlass | Erstfassung | GS 99, 245 |
 | 15.11.2005 | 01.01.2006 | § 15 Abs. 1 | geändert | - |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, a) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, b) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, c) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, d) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, e) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 1, f) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 3 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 4 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 2 Abs. 5 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, a) | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, b) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, c) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 2, d) | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 4 Abs. 3 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 6 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 6 Abs. 2 | aufgehoben | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 10 Abs. 2 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 11 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 1 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 2 | geändert | GS 2020, 78 |
+| 07.12.2020 | 01.01.2021 | § 12 Abs. 5 | aufgehoben | GS 2020, 78 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.08.2004 | 01.01.2005 | Erstfassung | GS 99, 245 |
+| § 2 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 2 Abs. 1, a) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, b) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, c) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, d) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, e) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 1, f) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 3 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 4 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 2 Abs. 5 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 4 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, a) | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 4 Abs. 2, b) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, c) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 2, d) | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 4 Abs. 3 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 6 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 6 Abs. 2 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
+| § 10 Abs. 2 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 11 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 1 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 2 | 07.12.2020 | 01.01.2021 | geändert | GS 2020, 78 |
+| § 12 Abs. 5 | 07.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 78 |
 | § 15 Abs. 1 | 15.11.2005 | 01.01.2006 | geändert | - |
 
 [^1]: SR 910.1.
