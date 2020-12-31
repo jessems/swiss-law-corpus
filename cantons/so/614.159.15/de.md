@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.15"
 title: "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.15/versions/4571/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.15/versions/5045/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15045"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung
 
-Vom 28.01.1986 (Stand 01.01.2017)
+Vom 28.01.1986 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Solothurn
 
-Der Regierungsrat des Kantons Solothurn gestützt auf §§ 28 Absatz 3, 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]
+gestützt auf §§ 28 Absatz 2, 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]\*
 
 beschliesst:
 
@@ -42,8 +42,8 @@ beschliesst:
 - a)\* Gruppe I: Solothurn; Feldbrunnen-St.Niklaus, Grenchen (ausser Staad); Olten.
 - b)\* Gruppe II: Bellach, Bettlach, Langendorf; Biberist, Derendingen, Gerlafingen, Zuchwil; Balsthal, Egerkingen, Oensingen; Schönenwerd, Starrkirch-Wil, Wangen bei Olten; Trimbach; Dornach; Breitenbach.
 - c)\* Gruppe III: Grenchen (nur Staad), Lommiswil, Oberdorf, Riedholz, Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil (ausser Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
-- d)\* Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu, Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg und Mühledorf), Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil), Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil; Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf (ohne Höngen), Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil), Welschenrohr; Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen, Wisen; Bättwil, Büren, Hofstetten-Flüh (nur Flüh), Metzerlen-Mariastein, Nuglar- St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried, Meltingen, Zullwil.
-- e)\* Gruppe V: Balm bei Günsberg, Kammersrohr; Biezwil, Buchegg (nur Aetigkofen, Bibern, Brittern, Brügglen, Gossliwil und Tscheppach), Lüterswil-Gächliwil (nur Gächliwil), Messen (nur Balm, Brunnenthal und Oberramsern), Unterramsern; Aeschi (nur Burgäschi und Steinhof), Bolken, Drei Höfe, Hüniken; Gänsbrunnen, Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Rohr; Beinwil, Grindel.
+- d)\* Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu, Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg und Mühledorf), Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil), Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil; Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf (ohne Höngen), Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil), Welschenrohr; Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen (ausser Rohr), Wisen; Bättwil, Büren, Hofstetten-Flüh (nur Flüh), Metzerlen-Mariastein, Nuglar- St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried, Meltingen, Zullwil.
+- e)\* Gruppe V: Balm bei Günsberg, Kammersrohr; Biezwil, Buchegg (nur Aetigkofen, Bibern, Brittern, Brügglen, Gossliwil und Tscheppach), Lüterswil-Gächliwil (nur Gächliwil), Messen (nur Balm, Brunnenthal und Oberramsern), Unterramsern; Aeschi (nur Burgäschi und Steinhof), Bolken, Drei Höfe, Hüniken; Gänsbrunnen, Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Stüsslingen (nur Rohr); Beinwil, Grindel.
 
 ###### § 3 3. Zuschläge
 
@@ -87,25 +87,27 @@ beschliesst:
 
 <sup>1</sup> Ist das Gebäude im Baurecht erstellt, so wird der Mietwert pauschal oder nach Einzelbewertung ermittelt je nach Höhe der Katasterschätzung, die sich ergibt, wenn Gebäude und Land zusammen geschätzt werden. Bei der Pauschalbewertung ist der Katasterwert des Bodens ausser acht zu lassen.
 
-###### § 8\* V. Landwirtschaftliche Heimwesen
+###### § 8\* V. Landwirtschaftliche Gewerbe\*
 
-<sup>1</sup> Der Mietwert von Wohnungen landwirtschaftlicher Heimwesen beträgt, abhängig von der Gösse der Wohnung in Raumeinheiten (RE) gemäss § 5 Absatz 2, in der Regel (Franken pro Wohnung und Jahr):
+<sup>1</sup> Der Mietwert der Betriebsleiterwohnung beträgt, abhängig von der Gösse der Wohnung in Raumeinheiten (RE) gemäss § 5 Absatz 2, in der Regel (Franken pro Wohnung und Jahr):\*
 
 | Verkehrslage | Zustand der Wohnung | Wohnung klein, bis 8 RE | Wohnung mittel, bis 12 RE | Wohnung gross, über 12 RE |
 |---|---|---|---|---|
-| gut | gut | 9'700\* | 13'400\* | 17'000\* |
-| gut | mittel | 7'500\* | 10'300\* | 13'200\* |
-| gut | schlecht | 4'300\* | 5'900\* | 7'500\* |
-| mittel | gut | 8'700\* | 11'900\* | 15'200\* |
-| mittel | mittel | 6'500\* | 9'000\* | 11'400\* |
-| mittel | schlecht | 3'400\* | 4'700\* | 6'000\* |
-| schlecht | gut | 8'000\* | 11'000\* | 14'000\* |
-| schlecht | mittel | 5'900\* | 8'100\* | 10'300\* |
-| schlecht | schlecht | 2'900\* | 3'900\* | 5'000\* |
+| gut | gut | 10'900\* | 15'000\* | 19'100\* |
+| gut | mittel | 7'800\* | 10'800\* | 13'700\* |
+| gut | schlecht | 4'400\* | 6'000\* | 7'600\* |
+| mittel | gut | 9'700\* | 13'400\* | 17'000\* |
+| mittel | mittel | 6'800\* | 9'400\* | 11'900\* |
+| mittel | schlecht | 3'500\* | 4'800\* | 6'100\* |
+| schlecht | gut | 9'000\* | 12'400\* | 15'700\* |
+| schlecht | mittel | 6'100\* | 8'400\* | 10'700\* |
+| schlecht | schlecht | 2'900\* | 4'000\* | 5'100\* |
 
 <sup>2</sup> Massgebend ist die Zahl der Räume, welche der Eigentümer oder Pächter mit seinen Angehörigen bewohnt, ohne die Wohnräume der im Betrieb mitarbeitenden, selbstständig steuerpflichtigen Kinder und Angestellten.
 
-<sup>3</sup> Abweichend von Absatz 1 wird der Mietwert von Wohnungen landwirtschaftlicher Heimwesen aufgrund der eidgenössischen Pachtzinsgesetzgebung festgesetzt, wenn die Steuerpflichtigen eine aktuelle Schätzung der kantonalen Schätzungsstelle vorlegen.
+<sup>3</sup> Abweichend von Absatz 1 wird der Mietwert von Wohnungen landwirtschaftlicher Gewerbe aufgrund der eidgenössischen Pachtzinsgesetzgebung festgesetzt, wenn die Steuerpflichtigen eine aktuelle Schätzung der kantonalen Schätzungsstelle vorlegen.\*
+
+<sup>4</sup> Für die anderen Wohnungen als die Betriebsleiterwohnung, die nicht vermietet sind, wird der Mietwert nach der eidgenössischen Anleitung für die Schätzung des landwirtschaftlichen Ertragswertes vom 31. Januar 2018 ermittelt. Liegt noch keine Schätzung gemäss aktuell geltender Schätzungsanleitung vor, wird der gemäss Absatz 1 ermittelte Eigenmietwert mit dem Faktor 2.5 multipliziert.\*
 
 ###### § 9 VI. Besondere Fälle\*
 
@@ -176,12 +178,46 @@ GS 90, 384
 | 27.09.2016 | 01.01.2017 | § 6 Abs. 2 | eingefügt | GS 2016, 31 |
 | 27.09.2016 | 01.01.2017 | § 9 | Sachüberschrift geändert | GS 2016, 31 |
 | 27.09.2016 | 01.01.2017 | § 9 Abs. 2 | aufgehoben | GS 2016, 31 |
+| 27.10.2020 | 01.01.2021 | Ingress | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 2 Abs. 1, d) | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 2 Abs. 1, e) | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 | Sachüberschrift geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1 | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 3 | geändert | GS 2020, 65 |
+| 27.10.2020 | 01.01.2021 | § 8 Abs. 4 | eingefügt | GS 2020, 65 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.01.1986 | 01.01.1986 | Erstfassung | GS 90, 384 |
+| Ingress | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 1 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 1 Abs. 2 | 28.09.1998 | 01.01.1999 | geändert | - |
 | § 2 Abs. 1, a) | 22.12.1987 | 01.01.1988 | geändert | - |
@@ -192,42 +228,74 @@ GS 90, 384
 | § 2 Abs. 1, d) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1, d) | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 2 Abs. 1, d) | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 34 |
+| § 2 Abs. 1, d) | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 2 Abs. 1, e) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1, e) | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 2 Abs. 1, e) | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 34 |
+| § 2 Abs. 1, e) | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 4 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
 | § 5 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
 | § 5 Abs. 3 | 27.09.2016 | 01.01.2017 | eingefügt | GS 2016, 31 |
 | § 6 | 27.10.1992 | 01.01.1993 | totalrevidiert | - |
 | § 6 Abs. 2 | 27.09.2016 | 01.01.2017 | eingefügt | GS 2016, 31 |
 | § 8 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
+| § 8 | 27.10.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 65 |
+| § 8 Abs. 1 | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "gut" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "mittel" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung klein, bis 8 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung mittel, bis 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
-| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
+| § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 3 | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 8 Abs. 4 | 27.10.2020 | 01.01.2021 | eingefügt | GS 2020, 65 |
 | § 9 | 27.09.2016 | 01.01.2017 | Sachüberschrift geändert | GS 2016, 31 |
 | § 9 Abs. 1<sup>bis</sup> | 28.09.1998 | 01.01.1999 | eingefügt | - |
 | § 9 Abs. 2 | 27.10.1992 | 01.01.1993 | eingefügt | - |
