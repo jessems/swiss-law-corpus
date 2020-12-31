@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.1"
 title: "Gesetz über die Rechtspflege"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/97267/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/206697/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19125"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Rechtspflege
 (RPflG)
-vom 11.02.2009 (Stand 01.01.2018)
+vom 11.02.2009 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Wallis
 eingesehen die Artikel 122 Absatz 2 und 123 Absatz 2 der Bundesverfassung;
@@ -347,8 +347,8 @@ Die Jugendrichter, die Ersatzrichter und die Beisitzer werden vom
 Kantonsgericht für die Dauer einer Amtsperiode ernannt und vereidigt.
 2
 
-Das Kantonsgericht übt die Aufsicht über die Jugendgerichtsbarkeit aus,
-legt den Verwaltungssitz fest und bezeichnet den Doyen.
+Das Kantonsgericht legt den Verwaltungssitz des Jugendgerichts fest und
+bezeichnet den Doyen. *
 3
 
 6
@@ -588,37 +588,35 @@ der Staatsanwaltschaft bilden. *
 …*
 
 Art. 24
+
+Oberaufsicht *
+
 1
 
-Kontrolle - Aufsicht
+Der Grosse Rat übt die Oberaufsicht über die Staatsanwaltschaft aus. *
 
-Die Geheimhaltung der Untersuchung ist gewährleistet.
-
-Der Staatsrat übt eine administrative und finanzielle Kontrolle der Tätigkeit
-der Staatsanwaltschaft aus.
 2
 
-Er kann ihr allgemeine Weisungen im Bereich Verwaltung und Finanzen
-erteilen.
+…*
+
 3
 
-11
+…*
 
-173.1
-Die Tätigkeit der Staatsanwaltschaft in konkreten Fällen unterliegt nicht
-der Kontrolle des Staatsrates. Dieser kann ihr keine Weisungen bezüglich
-Eröffnung, Verlauf oder Abschluss des Verfahrens, Vertretung der Anklage
-vor Gericht oder Einreichung einer Beschwerde erteilen.
 4
+
+…*
 
 5
 
-Der Staatsrat hat keinen Zugang zu den Akten der Staatsanwaltschaft.
+…*
 
-Die Oberaufsicht des Grossen Rates über die Staatsanwaltschaft bleibt
-vorbehalten.
 6
 
+…*
+11
+
+173.1
 Art. 25
 
 Beziehungen zum Grossen Rat
@@ -633,6 +631,13 @@ c)
 d)
 e)
 f)
+2
+
+…*
+
+3
+
+…*
 
 die interne Organisation;
 die allgemeinen Weisungen;
@@ -642,15 +647,6 @@ den Einsatz von Personal sowie von Finanzmitteln und bestehender
 Infrastruktur;
 die Anzahl und den Ausgang der eingereichten Beschwerden gegen
 Verfügungen und Verfahrenshandlungen der Staatsanwaltschaft.
-
-Der Staatsrat überreicht den Bericht unverändert dem Grossen Rat. Er
-kann seine Bemerkungen anbringen, insbesondere wenn die allgemeinen
-Weisungen im Bereich Verwaltung und Finanzen nicht beachtet wurden.
-2
-
-Wenn die Unabhängigkeit der Staatsanwaltschaft bedroht ist, kann der
-Generalstaatsanwalt direkt an den Grossen Rat gelangen.
-3
 
 Art. 26
 
@@ -667,15 +663,9 @@ Das Büro der Staatsanwaltschaft:
 a) * ernennt und vereidigt die Staatsanwälte und die Substituten;
 b)
 ernennt das administrative Personal;
-
-12
-
-173.1
 c)
-
 entscheidet über die Zuteilung der Staatsanwälte, der Substituten und
 des administrativen Personals zu den Ämtern.
-
 Die Entscheide des Büros der Staatsanwaltschaft hinsichtlich der Organisation werden im kantonalen Amtsblatt veröffentlicht.
 3
 
@@ -685,6 +675,9 @@ Büro der Staatsanwaltschaft zur Behandlung eines Falls einen ausserhalb
 der Staatsanwaltschaft des Kantons Wallis ausgewählten ausserordentlichen Staatsanwalt ernennen und vereidigen. In diesem Fall muss der ausserordentliche Staatsanwalt die Bedingungen von Artikel 27 erfüllen. *
 1
 
+12
+
+173.1
 Im Verhinderungsfall oder bei Ausstand aller Mitglieder des Büros der
 Staatsanwaltschaft wird der ausserordentliche Staatsanwalt vom Grossen
 Rat gewählt und vereidigt. *
@@ -712,9 +705,6 @@ gleichwertigen akademischen Titels sind wählbar, wenn sie den Nachweis
 einer hinreichenden praktischen Erfahrung erbringen.
 2
 
-13
-
-173.1
 Art. 28
 
 Wahl der Kantonsrichter und der Mitglieder des Büros der
@@ -730,6 +720,9 @@ Das Ernennungsverfahren und die Vereidigung der Staatsanwälte, der
 Substituten und des ausserordentlichen Staatsanwalts wird durch das Reglement der Staatsanwaltschaft des Kantons Wallis festgelegt.
 1
 
+13
+
+173.1
 Art. 29
 
 Erfordernis der repräsentativen Vertretung
@@ -764,59 +757,78 @@ Statuts der Gerichtsschreiber und Schreiber
 Ohne anders lautende Bestimmungen ist die Gesetzgebung über das Personal des Staates auf die Gerichtsschreiber und Schreiber analog anwendbar. *
 1
 
-14
-
-173.1
-Art. 32
-
-Aufsicht
-
-Das Kantonsgericht übt die Aufsicht über die Gerichtsmagistraten, die
-Ersatzrichter, die Gerichtsschreiber und das administrative Personal aus.
-Gemäss dem Organisationsreglement über die Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen.
+Art. 31a * Allgemeine Pflichten der Richter und Staatsanwälte
 1
 
-Das Büro der Staatsanwaltschaft übt in gleicher Weise die Aufsicht aus
-über die Staatsanwälte, die Substituten und das administrative Personal
-aus. Das Kantonsgericht ist Beschwerdeinstanz für die gegen einen Staatsanwalt getroffenen Disziplinarentscheide.
-2
-
-Art. 33
-1
-
-Disziplinarverfahren
-
-Folgende Disziplinarmassnahmen sind anwendbar:
+Die Richter und Staatsanwälte:
 
 a)
 b)
 c)
 d)
 e)
-f)
-g)
 
-der Verweis;
-die Geldbusse bis zu 1'000 Franken;
-die Versetzung ins Provisorium für die Dauer von maximal einem
-Jahr;
-die Kürzung des Gehalts bis zur Hälfte während höchstens dreier Mo nate;
-die vorübergehende Einstellung im Amt bis zu einem halben Jahr, gegebenenfalls mit Kürzung oder Entzug des Gehalts;
-die Versetzung in eine tiefer eingereihte Funktion mit entsprechendem
-Gehalt;
-die fristlose Entlassung, gegebenenfalls ohne Entschädigung.
+14
 
-Die Disziplinarmassnahme richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Magistraten oder Betroffenen, nach der Schwere der
-Dienstpflichtverletzung. Mehrere Disziplinarmassnahmen können miteinander verbunden werden.
+sind unabhängig und unparteiisch;
+üben ihre Aufgabe mit Gewissenhaftigkeit, Sorgfalt und Strenge aus;
+sind ans Amtsgeheimnis gebunden;
+sind an die Verschwiegenheitspflicht gebunden;
+halten ihre Rechtskenntnisse auf dem neuesten Stand und vertiefen
+sie.
+
+173.1
+Art. 32
+
+Aufsicht
+
+Das Kantonsgericht übt die Aufsicht über die Gerichtsschreiber und das
+administrative Personal aus. Gemäss dem Organisationsreglement über
+die Walliser Gerichte ist es zuständig, disziplinarische Massnahmen in erster Instanz und als Beschwerdeinstanz auszusprechen. *
+1
+
+Das Büro der Staatsanwaltschaft übt die gleiche Aufsicht über das
+administrative Personal aus. Das Kantonsgericht ist Beschwerdeinstanz für
+die gegen das administrative Personal getroffenen Disziplinarentscheide. *
 2
 
-Mit der Einleitung eines Disziplinarverfahrens kann die zuständige Behörde die vorläufige Einstellung im Dienst mit oder ohne Aufhebung des Gehalts verordnen.
+Vorbehalten bleibt die interne Kontrolle über die Gerichte und die Ämter
+der Staatsanwaltschaft im Sinne von Artikel 19 Absatz 4 des Gesetzes über
+den Justizrat. *
 3
 
-Das Recht, eine Disziplinarklage einzureichen, verjährt innert Jahresfrist
-seit Kenntnis des Sachverhalts. In jedem Fall muss die Massnahme innert
-fünf Jahren seit der Dienstpflichtverletzung ausgesprochen werden.
+Art. 33
+1
+
+Disziplinarstrafen *
+
+Es können folgende Disziplinarstrafen verhängt werden: *
+
+a) *
+b) *
+c) *
+d) *
+
+…
+schriftlicher Verweis;
+…
+Kürzung der monatlichen Besoldung um bis zu einem Drittel während
+höchstens eines Jahres;
+e) * Versetzung in eine andere bzw. eine gleichwertige oder tiefer eingestufte Funktion mit einer der neuen Situation entsprechenden Besoldung;
+f) * disziplinarische Abberufung.
+g) * …
+Die Art der Disziplinarstrafe richtet sich, unter Berücksichtigung des bisherigen Verhaltens des Magistraten, nach der Schwere der Dienstpflichtverletzung. *
+2
+
+3
+
+…*
+
+Bei leichtem Verschulden kann von einer Disziplinarstrafe abgesehen werden. *
 4
+
+Falls der betroffene Magistrat seine Kündigung einreicht, kann die zuständige Behörde auf eine Disziplinarstrafe verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. *
+5
 
 15
 
@@ -829,7 +841,7 @@ Die Richter, die Ersatzrichter, der Generalstaatsanwalt, der Generalstaatsanwalt
 die Substituten können ihren Rücktritt auf Ende eines Monats unter Einhaltung einer Kündigungsfrist von sechs Monaten bei der Wahl- oder Ernennungsbehörde einreichen. Die Dauer der Kündigungsfrist kann mit Zustimmung der zuständigen Behörde verkürzt werden.
 1
 
-Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden.
+Aus wichtigen Gründen kann die Wahl- oder Ernennungsbehörde die Tätigkeiten eines Magistraten jederzeit beenden. Vorbehalten bleibt das Disziplinarverfahren. *
 2
 
 Art. 34a * Interessenbindungen
@@ -932,25 +944,53 @@ der 2. Januar, der Ostermontag, der Pfingstmontag und der 26. Dezember.
 
 Art. 38
 
-Information
+Veröffentlichung *
 
-Unter Vorbehalt zwingender Bestimmungen des Bundesrechts werden
-wichtige Entscheide und Urteile für die Kenntnis der Rechtsprechung der
-Gerichtsbarkeit der ersten Instanz und des Kantonsgerichts auf einer vom
-Kantonsgericht geführten Internetseite veröffentlicht. Überdies werden sie
-in der Zeitschrift für Walliser Rechtsprechung veröffentlicht.
+Das Kantonsgericht verwaltet eine Internetseite, auf der es unter anderem
+folgendes veröffentlicht: *
 1
 
-Das Kantonsgericht trifft die zum Schutz der Privatsphäre der Rechtsuchenden und Dritten notwendigen Vorkehrungen.
+a) * seine Teil- und Endentscheide in der Sache;
+b) * seine Vor- und Zwischenentscheide im Grundsatz, und
+c) * die Entscheide der erstinstanzlichen Gerichtsbehörden, die für die
+Kenntnis des Rechts wichtig sind.
+Das Kantonsgericht veröffentlicht insbesondere die Grundsatzentscheide der Gerichtsbehörden in der Zeitschrift für Walliser Rechtsprechung. *
+1bis
+
+1ter
+
+Die Entscheide der Gerichtsbehörden sind auf Anfrage erhältlich. *
+
+Die Artikel 48 bis 50 und 55 des Gesetzes über die Information der Öf fentlichkeit, den Datenschutz und die Archivierung (GIDA) gelten sinngemäss für Anträge auf Zugang zu den Entscheiden der Gerichtsbehörden. *
+1quater
+
+Die Gerichtsbehörden gewähren Zugang zu ihren Entscheiden gemäss
+den Bestimmungen des Bundesrechts. Insbesondere ergreifen sie die erforderlichen Massnahmen zum Schutz der Privatsphäre von Einzelpersonen und Dritten. In Ausnahmefällen können sie: *
 2
 
-Es bestimmt in einem Reglement die Beziehungen zwischen den Gerichten und den Medien.
+a) * eine qualifizierte Anonymisierung aus Gründen des Jugendschutzes
+oder bei Sexualstraftaten durchführen;
+b) * auf eine Veröffentlichung verzichten, wenn eine Person trotz Anonymisierung erkennbar bleibt und diese dadurch einem äusserst hohen
+Risiko ausgesetzt würde.
+Im Rahmen der wissenschaftlichen Forschung, vorbehältlich der Unterzeichnung einer Geheimhaltungsvereinbarung und der Vernichtung der Daten mit Abschluss der Forschung, gewähren die Gerichtsbehörden Zugang
+zu nicht anonymisierten Entscheiden. *
+2bis
+
+Gegen Entscheide, die den Zugang zu den Entscheiden der erstinstanzlichen Gerichtsbehörden verweigern, kann beim Kantonsgericht Berufung
+eingelegt werden. *
+2ter
+
+Das Kantonsgericht legt in einem Reglement die Beziehungen zwischen
+den Gerichten und den Medien sowie die Umsetzung dieses Artikels fest. *
 3
 
 Die Staatsanwaltschaft bestimmt in einem Reglement die Beziehungen
 mit den Medien.
 4
 
+18
+
+173.1
 Art. 39
 
 Voranschlagskredite
@@ -973,9 +1013,6 @@ Gerichtsbehörden und die Staatsanwaltschaft ihren Sitz haben, und allenfalls vo
 erbringen sind.
 1
 
-18
-
-173.1
 Art. 41
 
 Administratives Personal
@@ -1013,6 +1050,9 @@ Ohne gegenteilige Bestimmung ist die Gesetzgebung über das Personal
 des Staates analog anwendbar. *
 4
 
+19
+
+173.1
 Art. 43
 
 Polizei
@@ -1031,9 +1071,6 @@ Die Staatsanwaltschaft legt durch ein Reglement die Organisation und
 Führung ihres Archivs fest.
 2
 
-19
-
-173.1
 Art. 45
 
 Reglemente des Kantonsgerichtes und des Büros der Staatsanwaltschaft
@@ -1069,17 +1106,17 @@ Das vorliegende Gesetz ist bei seinem Inkrafttreten unter Vorbehalt der
 Art. 48
 1
 
+20
+
 Inkrafttreten
 
 Das vorliegende Gesetz ist dem fakultativen Referendum unterstellt.
 
+173.1
 Der Staatsrat bestimmt den Zeitpunkt des Inkrafttretens des vorliegenden
 Gesetzes.
 2
 
-20
-
-173.1
 T1 Übergangsbestimmungen der Änderung vom 16.02.2017 *
 Art. T1-1 *
 Die neuen Gesetzesbestimmungen zur Ernennung und Vereidigung der
@@ -1288,6 +1325,26 @@ Art. T1-1
 
 eingefügt
 
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Art. 13 Abs. 3
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+
+geändert
+Titel geändert
+geändert
+aufgehoben
+
 22
 
 Quelle Publikation
@@ -1339,6 +1396,281 @@ BO/Abl. 9/2017,
 22/2017
 BO/Abl. 9/2017,
 22/2017
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+
+173.1
+Beschluss
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+12.12.2019
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Element
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 24 Abs. 5
+Art. 24 Abs. 6
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 31a
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 3
+Art. 33
+Art. 33 Abs. 1
+Art. 33 Abs. 1, a)
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 33 Abs. 5
+Art. 34 Abs. 2
+Art. 38
+
+Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+Titel geändert
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1
+
+geändert
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1, a)
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1, b)
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1, c)
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1bis
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1ter
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 1quater
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 2
+
+geändert
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 2, a)
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 2, b)
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+bis
+
+Art. 38 Abs. 2
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 2ter
+
+eingefügt
+
+12.12.2019
+
+01.01.2021
+
+Art. 38 Abs. 3
+
+geändert
+
+Quelle Publikation
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+
+23
 
 173.1
 
@@ -1379,12 +1711,16 @@ eingefügt
 aufgehoben
 geändert
 
+Art. 13 Abs. 3
 Art. 13 Abs. 4
 
+13.09.2019
 12.11.2009
 
+01.01.2021
 01.01.2011
 
+geändert
 geändert
 
 Art. 13 Abs. 5
@@ -1411,12 +1747,48 @@ Art. 23 Abs. 5
 
 aufgehoben
 
+Art. 24
+Art. 24 Abs. 1
+Art. 24 Abs. 2
+Art. 24 Abs. 3
+Art. 24 Abs. 4
+Art. 24 Abs. 5
+Art. 24 Abs. 6
+Art. 25 Abs. 2
+Art. 25 Abs. 3
 Art. 26 Abs. 2, a)
 
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
 16.02.2017
 
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.06.2017
 
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 
 Art. 26a
@@ -1491,13 +1863,262 @@ Art. 31 Abs. 1
 
 geändert
 
-Art. 34a
+Art. 31a
+Art. 32 Abs. 1
+Art. 32 Abs. 2
+Art. 32 Abs. 3
+Art. 33
+Art. 33 Abs. 1
 
-16.02.2017
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
 
-01.06.2017
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+
+24
+
+Quelle Publikation
+BO/Abl. 13/2009,
+26/2010
+BO/Abl. 39/2012
+BO/Abl. 39/2012
+BO/Abl. 39/2012
+BO/Abl. 39/2012
+BO/Abl. 24/2016,
+40/2017
+RO/AGS 2020-054
+BO/Abl. 49/2009,
+26/2010
+BO/Abl. 49/2009,
+26/2010
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 49/2009,
+26/2010
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 9/2017,
+22/2017
+BO/Abl. 48/2010,
+26/2011
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+
+173.1
+Element
+Art. 33 Abs. 1, a)
+Art. 33 Abs. 1, b)
+Art. 33 Abs. 1, c)
+Art. 33 Abs. 1, d)
+Art. 33 Abs. 1, e)
+Art. 33 Abs. 1, f)
+Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33 Abs. 4
+Art. 33 Abs. 5
+Art. 34 Abs. 2
+Art. 34a
+
+Beschluss
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+13.09.2019
+16.02.2017
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.06.2017
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+
+Art. 38
+
+12.12.2019
+
+01.01.2021
+
+Titel geändert
+
+Art. 38 Abs. 1
+
+12.12.2019
+
+01.01.2021
+
+geändert
+
+Art. 38 Abs. 1, a)
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1, b)
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1, c)
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 1
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 2
+
+12.12.2019
+
+01.01.2021
+
+geändert
+
+Art. 38 Abs. 2, a)
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 2, b)
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 2bis
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 2
+
+12.12.2019
+
+01.01.2021
+
+eingefügt
+
+Art. 38 Abs. 3
+
+12.12.2019
+
+01.01.2021
+
+geändert
 
 Art. 41 Abs. 1
 
@@ -1539,45 +2160,57 @@ Art. T1-1
 
 eingefügt
 
+bis
+
+ter
+
+quater
+
+ter
+
 Quelle Publikation
-BO/Abl. 13/2009,
-26/2010
-BO/Abl. 39/2012
-BO/Abl. 39/2012
-BO/Abl. 39/2012
-BO/Abl. 39/2012
-BO/Abl. 24/2016,
-40/2017
-BO/Abl. 49/2009,
-26/2010
-BO/Abl. 49/2009,
-26/2010
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
+RO/AGS 2020-054
 BO/Abl. 9/2017,
 22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 49/2009,
-26/2010
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 9/2017,
-22/2017
-BO/Abl. 48/2010,
-26/2011
-BO/Abl. 9/2017,
-22/2017
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
+RO/AGS 2020-074,
+2020-075
 BO/Abl. 49/2009,
 26/2010
 BO/Abl. 9/2017,
@@ -1589,4 +2222,4 @@ BO/Abl. 9/2017,
 BO/Abl. 9/2017,
 22/2017
 
-23
+25
