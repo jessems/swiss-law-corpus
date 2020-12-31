@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "910.200"
 title: "Standortförderungsgesetz"
 lang: "de"
-version: "2020-06-07"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/4900/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/910.200/versions/5279/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4613"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standortförderungsgesetz
 
-Vom 29. Juni 2006 (Stand 7. Juni 2020)
+Vom 29. Juni 2006 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -96,6 +96,16 @@ beschliesst:
 
 <sup>8</sup> Der Regierungsrat regelt das Nähere auf Verordnungsstufe.
 
+###### § 5c \* Stadtbelebung
+
+<sup>1</sup> Zum Zweck der Unterstützung von privaten Projekten und Aktionen, die die Innenstadt als attraktiven Ausgeh-, Shopping- und Tourismusstandort stärken, und sofern sie im Sinne von § 1 Abs. 3 dieses Gesetzes wirken, wird für die Jahre 2021-2030 ein Fonds zur Stadtbelebung mit einem Fondsvermögen von 6'000‘000 Franken eingerichtet. Die direkte Unterstützung von Einzelbetrieben ist ausgeschlossen.
+
+<sup>2</sup> Der Regierungsrat wählt einen Fondsrat. Der Fondsrat besteht aus maximal neun Mitgliedern, die zur Mehrheit Fachleute aus Gewerbe, Handel und Tourismus sind. Der Regierungsrat entscheidet auf Antrag des Fondsrats über die Verwendung der Mittel.
+
+<sup>3</sup> Einzelheiten werden auf dem Verordnungsweg geregelt.
+
+<sup>4</sup> Die Bestimmungen gemäss § 5c Abs. 1 bis 3 dieses Gesetzes treten am 1. Januar 2021 in Kraft und gelten bis zum 31. Dezember 2030.
+
 ###### § 6 Zusammenarbeit mit Dritten
 
 <sup>1</sup> Der Regierungsrat arbeitet im Rahmen dieses Gesetzes aktiv mit der Wirtschaft sowie mit dem Bund und mit regionalen und lokalen Gemeinwesen im In- und Ausland zusammen. Der Regierungsrat koordiniert Massnahmen im Rahmen der Standortförderung, wo immer sinnvoll, mit dem Kanton Basel-Landschaft.
@@ -130,6 +140,7 @@ KB 01.07.2006
 | 14.11.2012 | 30.12.2012 | § 7 | eingefügt | - |
 | 03.06.2020 | 07.06.2020 | § 4 | Titel geändert | KB 06.06.2020 |
 | 03.06.2020 | 07.06.2020 | § 5b | eingefügt | KB 06.06.2020 |
+| 09.09.2020 | 01.01.2021 | § 5c | eingefügt | KB 12.09.2020 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -141,6 +152,7 @@ KB 01.07.2006
 | § 5 Abs. 3, lit. a) | 14.11.2012 | 30.12.2012 | geändert | - |
 | § 5a | 08.09.2010 | 24.10.2010 | eingefügt | - |
 | § 5b | 03.06.2020 | 07.06.2020 | eingefügt | KB 06.06.2020 |
+| § 5c | 09.09.2020 | 01.01.2021 | eingefügt | KB 12.09.2020 |
 | Titel Ia. | 14.11.2012 | 30.12.2012 | eingefügt | - |
 | § 7 | 14.11.2012 | 30.12.2012 | eingefügt | - |
 
