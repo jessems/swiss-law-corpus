@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "rm"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39891/rm"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245102/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 
 Lescha per promover il svilup economic en il chantun
 Grischun (lescha davart il svilup economic, LSE)
-dals 27-08-2015 (versiun dals 01-01-2016)
+dals 27-08-2015 (versiun dals 01-01-2021)
 
 Il cussegl grond dal chantun Grischun1),
 sa basond sin l'art. 84 da la constituziun chantunala2),
-suenter avair gì invista da la missiva da la regenza dals 12 da matg 2015 3),
+suenter avair gì invista da la missiva da la regenza dals 12 da matg 20153),
 concluda:
 
 1. Disposiziuns generalas
@@ -168,7 +168,7 @@ han il potenzial da colliar en ina rait lur activitads cun interpresas.
 3
 
 932.100
-3. Svilup da l'economia locala
+3. Svilup regiunal e svilup da l'economia locala *
 Art. 16
 Svilup regiunal
 1
@@ -182,11 +182,26 @@ Instituziuns purtadras regiunalas
 1
 Il chantun po promover instituziuns purtadras regiunalas tar la realisaziun da
 mesiras per sustegnair l'economia.
+2
+Il chantun paja a mintga instituziun purtadra regiunala ina contribuziun annuala da
+basa d'almain 20 000 francs per il manaschi da basa dal svilup regiunal. *
+3
+Il chantun po conceder contribuziuns fin a 50 pertschient dals custs da persunal
+d'ina instituziun purtadra regiunala a favur dal svilup regiunal, sch'igl è avant maun
+ina strategia regiunala per il svilup da l'economia locala. *
+4
+Il chantun po promover – cun contribuziuns da maximalmain 50 pertschient dals
+custs – l'elavuraziun da studis e da concepts per realisar projects ch'èn cuntegnids en
+la strategia regiunala per il svilup da l'economia locala. *
+5
+Il chantun prenda enconuschientscha da las strategias regiunalas per il svilup da
+l'economia locala, che ston vegnir deliberadas da las instituziuns purtadras
+regiunalas. *
 Art. 18
 Infrastructuras impurtantas per il sistem
 1
-Il cussegl grond conceda in credit d'impegn general ch'è limità fin l'onn 2023 per
-promover infrastructuras ch'èn impurtantas per il sistem.
+Il Cussegl grond conceda in credit d'impegn general ch'è limità fin l'onn 2030 per
+promover infrastructuras ch'èn impurtantas per il sistem. *
 2
 Sa basond sin strategias regiunalas per sviluppar l'economia locala po il chantun
 promover projects d'infrastructuras ch'èn impurtantas per il sistem, sch'els:
@@ -201,6 +216,9 @@ Implants da sport
 Il chantun po promover la construcziun e la renovaziun d'implants da sport ch'èn
 d'impurtanza naziunala, chantunala u regiunala.
 
+4
+
+932.100
 4. Turissem
 Art. 20
 
@@ -219,10 +237,6 @@ Art. 21
 Sa basond sin strategias regiunalas per sviluppar l'economia locala po il chantun
 promover la construcziun, la renovaziun e l'ulteriur svilup d'implants da transport e
 d'indrizs d'ennavar.
-
-4
-
-932.100
 Art. 22
 3. autras infrastructuras turisticas
 1
@@ -257,6 +271,10 @@ Promoziun da l'economia locala
 1
 Il chantun sustegna la promoziun da l'economia locala per il Grischun sco plazza
 economica e sco domicil.
+
+5
+
+932.100
 Art. 27
 Marca regiunala
 1
@@ -276,10 +294,6 @@ Art. 29
 Studis e concepts
 1
 Il chantun po promover l'elavuraziun da studis e da concepts.
-
-5
-
-932.100
 Art. 30
 Tecnologia d'infurmaziun e da communicaziun
 1
@@ -312,41 +326,132 @@ decida definitivamain.
 6
 
 932.100
+7. Disposiziun finala *
+Art. 34 *
+Disposiziun transitorica
+1
+Fin la fin da l'onn 2023 po il chantun er conceder prestaziuns da promoziun en ils
+cas correspundents, sche la strategia regiunala per il svilup da l'economia locala n'è
+betg approvada.
+
+7
+
+932.100
 
 Tabella da las modificaziuns - tenor conclus
 Conclus
 27-08-2015
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+18-06-2020
+
+8
 
 Entrada en vigur
 01-01-2016
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Element
 relasch
+Titel 3.
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Titel 7.
+Art. 34
+Art. 18 al. 1
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
 2015-056
-
-7
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
 
 932.100
 
 Tabella da las modificaziuns - tenor element
 Element
 relasch
-
-8
+Titel 3.
+Art. 17 al. 2
+Art. 17 al. 3
+Art. 17 al. 4
+Art. 17 al. 5
+Art. 18 al. 1
+Titel 7.
+Art. 34
 
 Conclus
 27-08-2015
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+17-06-2020
+18-06-2020
+17-06-2020
+17-06-2020
 
 Entrada en vigur
 01-01-2016
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
+01-01-2021
 
 Modificaziun
 emprima versiun
+midada
+integraziun
+integraziun
+integraziun
+integraziun
+midada
+integraziun
+integraziun
 
 Publicaziun en la CUL
 2015-056
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
+2020-064
+2020-064
+
+9

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "932.100"
 title: "Gesetz über die Förderung der wirtschaftlichen Entwicklung in Graubünden"
 lang: "it"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/39891/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/245102/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7760"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 
 Legge sulla promozione dello sviluppo economico nei
 Grigioni (LSE; Legge sullo sviluppo economico)
-del 27 agosto 2015 (stato 1 gennaio 2016)
+del 27 agosto 2015 (stato 1 gennaio 2021)
 
-Il Gran Consiglio del Cantone dei Grigioni 1),
+Il Gran Consiglio del Cantone dei Grigioni1),
 visto l'art. 84 della Costituzione cantonale2),
 visto il messaggio del Governo del 12 maggio 20153),
 decide:
@@ -36,7 +36,7 @@ Art. 2
 Principi della promozione
 1
 La promozione è orientata alle esportazioni e considera lo sviluppo sostenibile
-dell'economia e dello spazio economico secondo aspetti economici, ecologici e so ciali.
+dell'economia e dello spazio economico secondo aspetti economici, ecologici e sociali.
 2
 Sono degni di promozione i progetti che portano un beneficio all'economia.
 
@@ -56,7 +56,7 @@ pagina 43
 Art. 3
 Strumenti di promozione
 1
-Per la promozione è possibile concedere contributi e prestiti, procedere ad affilia zioni e a partecipazioni, svolgere attività proprie, contrarre fideiussioni nonché acquistare e mettere a disposizione fondi.
+Per la promozione è possibile concedere contributi e prestiti, procedere ad affiliazioni e a partecipazioni, svolgere attività proprie, contrarre fideiussioni nonché acquistare e mettere a disposizione fondi.
 Art. 4
 Contributi e prestiti
 1
@@ -78,7 +78,7 @@ Art. 5
 Partecipazioni e affiliazioni
 1
 Il Cantone può assumere partecipazioni e procedere ad affiliazioni in istituzioni e
-organizzazioni che con la loro attività migliorano le condizioni quadro per lo sviluppo economico sul suo territorio.
+organizzazioni che con la loro attività migliorano le condizioni quadro per lo svilup po economico sul suo territorio.
 Art. 6
 Attività proprie
 1
@@ -93,7 +93,7 @@ La fideiussione può essere concessa al massimo nella stessa misura.
 Art. 8
 Fondi
 1
-Il Cantone può garantire la disponibilità di fondi per lo sviluppo economico in ubicazioni dotate di potenziale economico.
+Il Cantone può garantire la disponibilità di fondi per lo sviluppo economico in ubi cazioni dotate di potenziale economico.
 2
 A questo proposito, dopo aver sentito il comune di ubicazione, può acquisire, urbanizzare e trasferire a terzi dei fondi.
 3
@@ -149,7 +149,8 @@ Istituti di ricerca
 1
 Il Cantone può promuovere istituti di ricerca se:
 a)
-con la loro attività forniscono un contributo al rafforzamento dell'economia regionale; o se
+con la loro attività forniscono un contributo al rafforzamento dell'economia
+regionale; o se
 3
 
 932.100
@@ -157,7 +158,7 @@ b)
 
 esiste un potenziale per creare una rete di attività insieme alle aziende.
 
-3. Sviluppo della piazza economica
+3. Sviluppo regionale e della piazza economica *
 Art. 16
 Sviluppo regionale
 1
@@ -171,11 +172,22 @@ Enti responsabili regionali
 1
 Il Cantone può sostenere enti responsabili regionali nell'attuazione di misure volte
 al sostegno dell'economia.
+2
+Il Cantone concede a ogni ente regionale un contributo base annuale pari almeno a
+20 000 franchi per l'attività di base dello sviluppo regionale. *
+3
+Per lo sviluppo regionale, il Cantone può concedere dei contributi fino al 50 per
+cento alle spese per il personale di un ente responsabile regionale, se è data una strategia regionale di sviluppo della piazza economica approvata. *
+4
+Il Cantone può sostenere l'elaborazione di studi e strategie per l'attuazione di progetti contenuti nella strategia regionale di sviluppo della piazza economica con contributi pari al massimo al 50 per cento delle spese. *
+5
+Il Cantone prende atto delle strategie regionali di sviluppo della piazza economica
+che gli enti responsabili regionali devono emanare. *
 Art. 18
 Infrastrutture di rilevanza sistemica
 1
 Il Gran Consiglio concede un credito quadro d'impegno a tempo determinato fino
-al 2023 per la promozione di infrastrutture di rilevanza sistemica.
+al 2030 per la promozione di infrastrutture di rilevanza sistemica. *
 2
 Sulla base di strategie regionali di sviluppo della piazza economica, il Cantone può
 promuovere progetti infrastrutturali di rilevanza sistemica se:
@@ -190,6 +202,9 @@ Impianti sportivi
 1
 Il Cantone può promuovere la costruzione e il rinnovo di impianti sportivi di importanza nazionale, cantonale o regionale.
 
+4
+
+932.100
 4. Turismo
 Art. 20
 
@@ -201,10 +216,6 @@ a)
 contribuiscono a garantire un'offerta concorrenziale di strutture ricettive; e se
 b)
 contribuiscono allo sviluppo turistico regionale.
-
-4
-
-932.100
 Art. 21
 2. Impianti di risalita
 1
@@ -213,7 +224,7 @@ promuovere la costruzione, il rinnovo e lo sviluppo di impianti di trasporto e d
 Art. 22
 3. Altre infrastrutture turistiche
 1
-Il Cantone può promuovere la costruzione, il rinnovo e lo sviluppo di altre infra strutture turistiche se:
+Il Cantone può promuovere la costruzione, il rinnovo e lo sviluppo di altre infrastrutture turistiche se:
 a)
 rispondono a un'esigenza di tutta l'economia;
 b)
@@ -227,8 +238,7 @@ Il Cantone può promuovere manifestazioni.
 Art. 24
 Grigioni Vacanze
 1
-Il Cantone può promuovere le attività svolte da Grigioni Vacanze con contributi
-fino a un massimo dell'80 per cento della spesa.
+Il Cantone può promuovere le attività svolte da Grigioni Vacanze con contributi fino a un massimo dell'80 per cento della spesa.
 2
 La promozione avviene con un mandato di prestazioni.
 
@@ -242,6 +252,10 @@ Promozione regionale
 1
 Il Cantone favorisce la promozione regionale per la piazza economica e abitativa
 dei Grigioni.
+
+5
+
+932.100
 Art. 27
 Marchio regionale
 1
@@ -252,10 +266,6 @@ contributi fino a un massimo dell'80 per cento della spesa.
 3
 Le prestazioni promozionali conformemente alla presente legge possono essere
 vincolate all'utilizzo del marchio regionale.
-
-5
-
-932.100
 Art. 28
 Cooperazioni
 1
@@ -295,41 +305,131 @@ definitiva.
 6
 
 932.100
+7. Disposizione finale *
+Art. 34 *
+Disposizione transitoria
+1
+Fino alla fine del 2023, nei casi corrispondenti il Cantone può concedere prestazioni promozionali anche se la strategia regionale di sviluppo della piazza economica
+non è approvata.
+
+7
+
+932.100
 
 Tabella modifiche - Secondo decisione
 Decisione
 27.08.2015
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+18.06.2020
+
+8
 
 Entrata in vigore
 01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 atto normativo
+Titolo 3.
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 17 cpv. 4
+Art. 17 cpv. 5
+Titolo 7.
+Art. 34
+Art. 18 cpv. 1
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
 
 Rimando AGS
 2015-056
-
-7
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
 
 932.100
 
 Tabella modifiche - Secondo articolo
 Elemento
 atto normativo
-
-8
+Titolo 3.
+Art. 17 cpv. 2
+Art. 17 cpv. 3
+Art. 17 cpv. 4
+Art. 17 cpv. 5
+Art. 18 cpv. 1
+Titolo 7.
+Art. 34
 
 Decisione
 27.08.2015
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+17.06.2020
+18.06.2020
+17.06.2020
+17.06.2020
 
 Entrata in vigore
 01.01.2016
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Cambiamento
 prima versione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2015-056
+2020-064
+2020-064
+2020-064
+2020-064
+2020-064
+2020-066
+2020-064
+2020-064
+
+9
