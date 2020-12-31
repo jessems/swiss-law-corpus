@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190616/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -84,9 +84,9 @@ Art. 8E(22) Echange de données
 
 Chapitre III Subsides
 Art. 9 (37) Unité économique de référence pour le calcul du revenu déterminant
-
 En application de l'article 21, alinéas 3 et 4, de la loi, les revenus déterminants des conjoints, respectivement des partenaires enregistrés, ainsi que ceux des concubins faisant ménage
 commun avec un ou plusieurs enfants issus de leur union, sont cumulés.
+
 Art. 9A (31) Revenu déterminant dont le montant est négatif
 1 Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à zéro.
 2 Il en va de même pour les couples dont le revenu déterminant, calculé en application de l'article 9, aboutit à un résultat négatif.
@@ -170,10 +170,10 @@ en application de la loi précitée.(41)
 3 Au cas où un bénéficiaire cesse d'avoir droit aux prestations de l'Hospice général en cours d'année, son subside partiel, tel que défini à l'alinéa 1, est maintenu jusqu'à la fin de
 l'année en cours. En cas de justes motifs, le service peut, à la demande de l'Hospice général, ne pas maintenir ce subside.
 4 L'Hospice général et le service se communiquent par fichier électronique les données nécessaires à l'application des alinéas 1 à 3.
-
 5 Ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale pour le calcul
 des prestations complémentaires :
 a) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
+
 b) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (41)
 6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain
 terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale pour le calcul des prestations
@@ -249,10 +249,10 @@ Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
 1 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève, domiciliées à l'étranger ou arrivant dans le canton, peuvent solliciter l'octroi de
 subsides par une demande écrite adressée au service.
 2 Le droit au subside est calculé sur la base du revenu déterminant du groupe familial de l'année d'ouverture du droit aux subsides, calculé conformément à l’article 9, alinéa 2, de la loi
-
 sur le revenu déterminant unifié, du 19 mai 2005, et à l'article 4 de son règlement d’exécution, du 27 août 2014. L'alinéa 3 ci‑après est réservé.(36)
 3 Les assurés visés par l'alinéa 1 ci-dessus, qui disposent d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi et de l'article 10, alinéas 1
 et 2, du présent règlement, peuvent obtenir un subside lorsque leur revenu brut de l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15e de la
+
 fortune brute, ne dépasse pas les montants figurant à l'article 21 de la loi, respectivement à l'article 12B du présent règlement s'agissant des assurés domiciliés à l'étranger. Pour le
 calcul de la fortune brute, l'abattement mentionné à l'article 10, alinéa 1, du présent règlement n'est pas pris en compte. (41)
 4 Pour les assurés domiciliés à l'étranger, au revenu ainsi calculé est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque
@@ -268,6 +268,12 @@ pour l'octroi des subsides.
 4 Dans ce cas, le droit au subside est calculé sur la base du revenu déterminant actualisé du groupe familial. Il naît le 1 er janvier de l'année d'ouverture du droit aux prestations.
 5 Les demandes doivent être adressées au service avant le 30 novembre de l'année d'ouverture du droit aux subsides. Toutefois, si l'aggravation de la situation financière se produit
 durant le deuxième semestre de l'année, le délai pour le dépôt d'une demande selon l'alinéa 1 court jusqu'au 30 juin de l'année suivante.
+Dérogation pour les subsides 2021
+
+6 En dérogation aux alinéas 1, 2 et 4, le droit aux subsides pour l'année 2021 est recalculé en cas d'aggravation notable de la situation économique de l'assuré entre l'année de
+référence pour l'octroi des subsides et l'année d'ouverture du droit aux subsides. Dans ce cas, le droit aux subsides est déterminé sur la base d'un revenu provisoire calculé en
+application, par analogie, de l’article 9, alinéa 2, de la loi sur le revenu déterminant unifié, du 19 mai 2005. Le droit aux subsides naît le 1er janvier de l’année d’ouverture du droit aux
+prestations. (42)
 Art. 13C(41) Enfant mineur supplémentaire à charge
 1 Les assurés dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge peuvent solliciter l'octroi de subsides par une demande écrite adressée
 au service dans les délais figurant à l'article 13B, alinéa 5.
@@ -571,5 +577,11 @@ n.t. : 10/2, 11A, 11B/1, 11C/1, 11C/5, 11C/6, 13, 13A/3, 13B, 13C, 13E
 10.10.2018
 14.05.2019
 01.01.2020
+
+42. n. : 13B/6
+
+18.11.2020
+
+01.01.2021
 
 Modifications :
