@@ -2,326 +2,191 @@
 jurisdiction: "CH"
 sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
-title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua (LSCA)"
+title: "Legge federale del 21 giugno 1991 sulla sistemazione dei corsi d'acqua"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla sistemazione dei corsi d’acqua
-
 721.100
+
+Legge federale<br>sulla sistemazione dei corsi d’acqua
 
 del 21 giugno 1991 (Stato 1° gennaio 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 24 e 24bis della Costituzione federale1;
-visto il messaggio del Consiglio federale del 25 maggio 19882,
+
+visti gli articoli 24 e 24<sup>bis</sup> della Costituzione federale[^1];
+
+visto il messaggio del Consiglio federale del 25 maggio 1988[^2],
+
 decreta:
 
-Sezione 1: Scopo e campo d’applicazione
-Art. 1
-1 La presente legge ha lo scopo di proteggere persone e beni materiali importanti
+# Sezione 1: Scopo e campo d’applicazione
 
-dall’azione dannosa delle acque, in particolare delle inondazioni, delle erosioni e
-delle alluvioni (protezione contro le piene).
-2 Essa si applica a tutte le acque di superficie.
+###### Art. 1
 
-Sezione 2: Competenza e provvedimenti
-Art. 2
+<sup>1</sup> La presente legge ha lo scopo di proteggere persone e beni materiali importanti dall’azione dannosa delle acque, in particolare delle inondazioni, delle erosioni e delle alluvioni (protezione contro le piene).
 
-Competenza
+<sup>2</sup> Essa si applica a tutte le acque di superficie.
+
+# Sezione 2: Competenza e provvedimenti
+
+###### Art. 2 Competenza
 
 La protezione contro le piene spetta ai Cantoni.
-Art. 3
 
-Provvedimenti
+###### Art. 3 Provvedimenti
 
-1 I Cantoni garantiscono la protezione contro le piene in primo luogo tramite lavori
+<sup>1</sup> I Cantoni garantiscono la protezione contro le piene in primo luogo tramite lavori di manutenzione e misure pianificatorie.
 
-di manutenzione e misure pianificatorie.
-2 Non bastando tali misure, si eseguiranno correzioni, arginature, ripari, bacini di
+<sup>2</sup> Non bastando tali misure, si eseguiranno correzioni, arginature, ripari, bacini di raccolta e di ritenzione, nonché altri lavori atti a prevenire i movimenti del terreno.
 
-raccolta e di ritenzione, nonché altri lavori atti a prevenire i movimenti del terreno.
-3 Ogni intervento dev’essere valutato globalmente e nel suo interagire con misure
+<sup>3</sup> Ogni intervento dev’essere valutato globalmente e nel suo interagire con misure simili, dipendenti da altri ambiti.
 
-simili, dipendenti da altri ambiti.
-Art. 4
+###### Art. 4 Esigenze
 
-Esigenze
+<sup>1</sup> Le acque, le rive e i ripari contro le piene vanno mantenuti in modo da garantire la protezione ad un livello costante, in particolare riguardo alla capacità di deflusso.
 
-1 Le acque, le rive e i ripari contro le piene vanno mantenuti in modo da garantire la
+<sup>2</sup>
 
-protezione ad un livello costante, in particolare riguardo alla capacità di deflusso.
-RU 1993 234
-1
-[CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del
-18 apr. 1999 (RS 101).
-2
-FF 1988 1149
+Gli interventi sui corsi d’acqua devono per quanto possibile rispettare o eventualmente ricostituire il tracciato naturale. Le acque e lo spazio riservato alle acque vanno sistemati in modo da:[^3]
 
-1
+- a. offrire un biotopo adeguato a una fauna e una flora variate;
+- b. salvaguardare per quanto possibile l’interazione tra acque di superficie e acque sotterranee;
+- c. favorire la crescita di una vegetazione ripuaria stanziale.
 
-721.100
+<sup>3</sup> Nelle zone abitate, l’autorità può autorizzare eccezioni al capoverso 2.
 
-Polizia delle acque ed economia idrica
+<sup>4</sup> Il capoverso 2 si applica per analogia alla creazione di corsi d’acqua artificiali e alla ricostruzione di argini danneggiati.
 
-2 Gli interventi sui corsi d’acqua devono per quanto possibile rispettare o eventual-
+###### Art. 5 Acque intercantonali
 
-mente ricostituire il tracciato naturale. Le acque e lo spazio riservato alle acque
-vanno sistemati in modo da:3
-a.
+<sup>1</sup> I Cantoni si accordano sui necessari provvedimenti e sulla relativa ripartizione delle spese.
 
-offrire un biotopo adeguato a una fauna e una flora variate;
+<sup>2</sup> Se un’intesa in merito non fosse possibile, la decisione spetta al Consiglio federale.
 
-b.
+# Sezione 3: Prestazioni finanziarie della Confederazione
 
-salvaguardare per quanto possibile l’interazione tra acque di superficie e
-acque sotterranee;
+###### Art. 6[^4] Indennità per misure di protezione contro le piene
 
-c.
+<sup>1</sup> Nei limiti dei crediti stanziati, la Confederazione promuove le misure atte a proteggere la vita umana e i beni materiali considerevoli dai pericoli delle acque.
 
-favorire la crescita di una vegetazione ripuaria stanziale.
-
-3 Nelle zone abitate, l’autorità può autorizzare eccezioni al capoverso 2.
-4 Il capoverso 2 si applica per analogia alla creazione di corsi d’acqua artificiali e
-
-alla ricostruzione di argini danneggiati.
-Art. 5
-
-Acque intercantonali
-
-1 I Cantoni si accordano sui necessari provvedimenti e sulla relativa ripartizione delle
-
-spese.
-2 Se un’intesa in merito non fosse possibile, la decisione spetta al Consiglio federale.
-
-Sezione 3: Prestazioni finanziarie della Confederazione
-Art. 64
-
-Indennità per misure di protezione contro le piene
-
-1 Nei limiti dei crediti stanziati, la Confederazione promuove le misure atte a proteg-
-
-gere la vita umana e i beni materiali considerevoli dai pericoli delle acque.
-2
-
-3
-4
-
-2
+<sup>2</sup>
 
 Essa accorda indennità segnatamente per:
-a.
 
-l’esecuzione, il ripristino e la sostituzione di opere e installazioni di protezione;
+- a. l’esecuzione, il ripristino e la sostituzione di opere e installazioni di protezione;
+- b. l’allestimento di catasti e di carte dei pericoli, l’approntamento e l’esercizio di stazioni di misurazione, nonché la creazione di sistemi d’allarme per la sicurezza di centri abitati e vie di comunicazione.
 
-b.
+###### Art. 7[^5]
 
-l’allestimento di catasti e di carte dei pericoli, l’approntamento e l’esercizio
-di stazioni di misurazione, nonché la creazione di sistemi d’allarme per la
-sicurezza di centri abitati e vie di comunicazione.
+###### Art. 8[^6] Forma dei contributi
 
-Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
-1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
-Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+<sup>1</sup> La Confederazione accorda le indennità ai Cantoni sotto forma di contributi globali sulla base di accordi di programma.
 
-Sistemazione dei corsi d’acqua. LF
+<sup>2</sup> Per progetti particolarmente onerosi, le indennità possono essere accordate singolarmente.
 
-721.100
+###### Art. 9[^7] Condizioni per la concessione dei contributi
 
-Art. 75
-Art. 86
+<sup>1</sup> I contributi sono accordati solo per provvedimenti che si basano su un’adeguata pianificazione, adempiono le condizioni legali e presentano un buon rapporto costi-utilità.
 
-Forma dei contributi
+<sup>2</sup> Il Consiglio federale disciplina dettagliatamente le condizioni ed emana prescrizioni, segnatamente sull’ammontare dei contributi e sulle spese computabili.
 
-1 La Confederazione accorda le indennità ai Cantoni sotto forma di contributi globali
+###### Art. 10[^8] Stanziamento dei mezzi
 
-sulla base di accordi di programma.
-2 Per progetti particolarmente onerosi, le indennità possono essere accordate singo-
+<sup>1</sup> L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice un credito quadro quadriennale per i provvedimenti di promozione ordinari.
 
-larmente.
-Art. 97
+<sup>2</sup> I mezzi per contributi a provvedimenti straordinari di protezione contro le piene, necessari a causa di fenomeni naturali, sono stanziati mediante decreti specifici.
 
-Condizioni per la concessione dei contributi
+<sup>3</sup> I crediti d’impegno per grandi progetti che necessitano di ingenti mezzi per un lungo periodo sono sottoposti all’Assemblea federale mediante messaggio separato.
 
-1 I contributi sono accordati solo per provvedimenti che si basano su un’adeguata
+# Sezione 4: Esecuzione e vigilanza
 
-pianificazione, adempiono le condizioni legali e presentano un buon rapporto costiutilità.
-2 Il Consiglio federale disciplina dettagliatamente le condizioni ed emana prescrizioni, segnatamente sull’ammontare dei contributi e sulle spese computabili.
+###### Art. 11 Confederazione
 
-Art. 108
+<sup>1</sup> Il Consiglio federale emana le disposizioni esecutive.
 
-Stanziamento dei mezzi
+<sup>2</sup> Esso vigila sull’esecuzione cantonale della presente legge.
 
-1 L’Assemblea federale stanzia di volta in volta mediante decreto federale semplice
+<sup>3</sup> Esso può vietare provvedimenti che pregiudichino la protezione contro le piene o esigerne lo smantellamento.
 
-un credito quadro quadriennale per i provvedimenti di promozione ordinari.
-2 I mezzi per contributi a provvedimenti straordinari di protezione contro le piene,
+###### Art. 12 Cantoni
 
-necessari a causa di fenomeni naturali, sono stanziati mediante decreti specifici.
-3 I crediti d’impegno per grandi progetti che necessitano di ingenti mezzi per un lun-
+<sup>1</sup> I Cantoni eseguono la presente legge, per quanto non sia competente la Confederazione.
 
-go periodo sono sottoposti all’Assemblea federale mediante messaggio separato.
+<sup>2</sup> Essi emanano le necessarie disposizioni.
 
-Sezione 4: Esecuzione e vigilanza
-Art. 11
+<sup>3</sup> Trattandosi di misure, giusta l’articolo 3 capoverso 2, in fase progettuale e purché non si tratti di misure di secondaria importanza, i Cantoni informano il servizio competente della Confederazione e gli danno la possibilità di esprimere un parere.
 
-Confederazione
+# Sezione 5: Studi di base
 
-1 Il Consiglio federale emana le disposizioni esecutive.
-2 Esso vigila sull’esecuzione cantonale della presente legge.
-3 Esso può vietare provvedimenti che pregiudichino la protezione contro le piene o
+###### Art. 13 Confederazione
 
-esigerne lo smantellamento.
+<sup>1</sup>
 
-5
-6
-7
+La Confederazione esegue rilevamenti di interesse nazionale concernenti:
 
-8
+- a. la protezione contro le piene;
+- b. le condizioni idrologiche.
 
-Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal
-1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
-Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal
-1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
-Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore
-dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+<sup>2</sup> Essa mette a disposizione degli interessati i dati raccolti e la relativa interpretazione.
 
-3
+<sup>3</sup> Il Consiglio federale disciplina l’esecuzione dei rilevamenti e la gestione dei dati raccolti.
 
-721.100
-Art. 12
+<sup>4</sup> I servizi federali emanano le istruzioni tecniche e consigliano i servizi incaricati dei rilievi.
 
-Polizia delle acque ed economia idrica
+###### Art. 14 Cantoni
 
-Cantoni
+I Cantoni attuano gli altri rilevamenti necessari per l’esecuzione della presente legge e ne comunicano i risultati ai competenti servizi federali.
 
-1 I Cantoni eseguono la presente legge, per quanto non sia competente la Confede-
+###### Art. 15 Ripartizione delle spese
 
-razione.
-2 Essi emanano le necessarie disposizioni.
-3 Trattandosi di misure, giusta l’articolo 3 capoverso 2, in fase progettuale e purché
+I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni[^9] (Dipartimento) decide in caso di disaccordo tra gli interessati.
 
-non si tratti di misure di secondaria importanza, i Cantoni informano il servizio
-competente della Confederazione e gli danno la possibilità di esprimere un parere.
+# Sezione 6: Procedura
 
-Sezione 5: Studi di base
-Art. 13
+###### Art. 16[^10] Protezione giuridica
 
-Confederazione
+La protezione giuridica è retta dalle disposizioni generali sull’amministrazione della giustizia federale.
 
-1 La Confederazione esegue rilevamenti di interesse nazionale concernenti:
+###### Art. 17 Espropriazione
 
-a.
+<sup>1</sup> Se l’esecuzione della presente legge lo richiede, i Cantoni possono esercitare il diritto d’espropriazione o conferirlo a terzi.
 
-la protezione contro le piene;
+<sup>2</sup> Nelle loro disposizioni esecutive, i Cantoni possono dichiarare applicabile la legge federale del 20 giugno 1930[^11] sull’espropriazione. Essi prevedono che il Governo cantonale decide sulle opposizioni rimaste controverse.[^12]
 
-b.
+<sup>3</sup> La legislazione federale sull’espropriazione si applica alle opere eseguite da più Cantoni o situate sul territorio di più Cantoni. Il Dipartimento decide sulle espropriazioni.
 
-le condizioni idrologiche.
+# Sezione 7: Disposizioni finali
 
-2 Essa mette a disposizione degli interessati i dati raccolti e la relativa interpretazio-
+###### Art. 18 Abrogazione e modificazione del diritto vigente
 
-ne.
-3 Il Consiglio federale disciplina l’esecuzione dei rilevamenti e la gestione dei dati
+### ...[^13]
 
-raccolti.
-4 I servizi federali emanano le istruzioni tecniche e consigliano i servizi incaricati dei
+###### Art. 19[^14]
 
-rilievi.
-Art. 14
+###### Art. 20 Referendum ed entrata in vigore
 
-Cantoni
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-I Cantoni attuano gli altri rilevamenti necessari per l’esecuzione della presente legge
-e ne comunicano i risultati ai competenti servizi federali.
-Art. 15
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Ripartizione delle spese
+Data dell’entrata in vigore: 1° gennaio 1993[^15]
 
-I costi derivanti dai rilevamenti e dalle ricerche effettuate sia nell’interesse nazionale
-che cantonale o di terzi sono ripartiti in funzione dell’interesse diretto per i singoli
-enti. Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni9 (Dipartimento) decide in caso di disaccordo tra gli interessati.
-
-9
-
-4
-
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-
-Sistemazione dei corsi d’acqua. LF
-
-721.100
-
-Sezione 6: Procedura
-Art. 1610
-
-Protezione giuridica
-
-La protezione giuridica è retta dalle disposizioni generali sull’amministrazione della
-giustizia federale.
-Art. 17
-
-Espropriazione
-
-1 Se l’esecuzione della presente legge lo richiede, i Cantoni possono esercitare il
-
-diritto d’espropriazione o conferirlo a terzi.
-2 Nelle loro prescrizioni esecutive, i Cantoni possono dichiarare applicabile la legge
-
-federale del 20 giugno 193011 sull’espropriazione e prevedono che:
-a.
-
-il Governo cantonale decide sulle opposizioni irrisolte;
-
-b.
-
-il presidente della commissione federale di stima può autorizzare la procedura abbreviata se le persone colpite dall’espropriazione possono essere esattamente determinate.
-
-3 La legislazione federale sull’espropriazione si applica alle opere eseguite da più
-Cantoni o situate sul territorio di più Cantoni. Il Dipartimento decide sulle espropriazioni.
-
-Sezione 7: Disposizioni finali
-Art. 18
-
-Abrogazione e modificazione del diritto vigente
-
-...12
-Art. 1913
-Art. 20
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 199314
-
-10
-11
-12
-13
-14
-
-Nuovo testo giusta il n. 66 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-RS 711
-Le modifiche possono essere consultate alla RU 1993 234.
-Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-DCF del 13 gen. 1993.
-
-5
-
-721.100
-
-6
-
-Polizia delle acque ed economia idrica
+[^1]: [CS 1 3; RU 1976 715]. A queste disposizione corrisponde ora l’art. 76 della Cost. del 18 apr. 1999 (RS 101).
+[^2]: FF 1988 1149
+[^3]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069).
+[^4]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^5]: Abrogato dal n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), con effetto dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
+[^6]: Nuovo testo giusta il n. II 1 della LF dell’11 dic. 2009 (Rinaturazione), in vigore dal 1° gen. 2011 (RU 2010 4285; FF 2008 7033 7069
+[^7]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^8]: Nuovo testo giusta il n. II 14 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
+[^9]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^10]: Nuovo testo giusta l’all. n. 66 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^11]: RS 711
+[^12]: Nuovo testo giusta l’all. n. 7 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^13]: Le mod. possono essere consultate alla RU 1993 234.
+[^14]: Abgrogato dal n. II 29 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^15]: DCF del 13 gen. 1993.

@@ -2,358 +2,190 @@
 jurisdiction: "CH"
 sr: "721.100"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/234_234_234"
-title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau (Loi sur l’aménagement des cours d’eau, LACE)"
+title: "Loi fédérale du 21 juin 1991 sur l'aménagement des cours d'eau"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20110101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/234_234_234/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-234_234_234-20210101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur l’aménagement des cours d’eau
-
 721.100
 
-du 21 juin 1991 (Etat le 1er janvier 2011)
+Loi fédérale<br>sur l’aménagement des cours d’eau
+
+du 21 juin 1991 (Etat le 1<sup>er</sup> janvier 2021)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 24 et 24bis de la constitution1,
-vu le message du Conseil fédéral du 25 mai 19882,
+
+vu les art. 24 et 24<sup>bis</sup> de la constitution[^1],<br>vu le message du Conseil fédéral du 25 mai 1988[^2],
+
 arrête:
 
-Section 1
+# Section 1 But et champ d’application
 
-But et champ d’application
+###### Art. 1
 
-Art. 1
-1 La présente loi a pour but de protéger des personnes et des biens matériels impor-
+<sup>1</sup> La présente loi a pour but de protéger des personnes et des biens matériels importants contre l’action dommageable des eaux, en particulier celle qui est causée par les inondations, les érosions et les alluvionnements (protection contre les crues).
 
-tants contre l’action dommageable des eaux, en particulier celle qui est causée par
-les inondations, les érosions et les alluvionnements (protection contre les crues).
-2 Elle s’applique à toutes les eaux superficielles.
+<sup>2</sup> Elle s’applique à toutes les eaux superficielles.
 
-Section 2
+# Section 2 Compétence et mesures à prendre
 
-Compétence et mesures à prendre
-
-Art. 2
-
-Compétence
+###### Art. 2 Compétence
 
 La protection contre les crues incombe aux cantons.
-Art. 3
 
-Mesures à prendre
+###### Art. 3 Mesures à prendre
 
-1 Les cantons assurent la protection contre les crues en priorité par des mesures
+<sup>1</sup> Les cantons assurent la protection contre les crues en priorité par des mesures d’entretien et de planification.
 
-d’entretien et de planification.
-2 Si cela ne suffit pas, ils prennent les autres mesures qui s’imposent telles que cor-
+<sup>2</sup> Si cela ne suffit pas, ils prennent les autres mesures qui s’imposent telles que corrections, endiguements, réalisation de dépotoirs à alluvions et de bassins de rétention des crues ainsi que toutes les autres mesures propres à empêcher les mouvements de terrain.
 
-rections, endiguements, réalisation de dépotoirs à alluvions et de bassins de rétention
-des crues ainsi que toutes les autres mesures propres à empêcher les mouvements de
-terrain.
-3 Les mesures doivent être appréciées compte tenu de celles qui sont prises dans
+<sup>3</sup> Les mesures doivent être appréciées compte tenu de celles qui sont prises dans d’autres domaines, globalement et dans leur interaction.
 
-d’autres domaines, globalement et dans leur interaction.
+###### Art. 4 Exigences
 
-RO 1993 234
-1
-[RS 1 3; RO 1976 715]. Aux disp. mentionnées correspond actuellement l’art. 76 de la
-Cst. du 18 avr. 1999 (RS 101).
-2
-FF 1988 II 1293
+<sup>1</sup> Les eaux, les rives et les ouvrages de protection contre les crues doivent être entretenus de façon à maintenir la protection contre les crues à un niveau constant, en particulier en ce qui concerne la capacité d’écoulement.
 
-1
+<sup>2</sup>
 
-721.100
-Art. 4
+Lors d’interventions dans les eaux, leur tracé naturel doit être autant que possible respecté ou, à défaut, reconstitué. Les eaux et l’espace réservé aux eaux doivent être aménagés de façon à ce que:[^3]
 
-Police des eaux et économie hydraulique
+- a.[^4] ils puissent accueillir une faune et une flore diversifiées;
+- b. les interactions entre eaux superficielles et eaux souterraines soient maintenues autant que possible;
+- c. une végétation adaptée à la station puisse croître sur les rives.
 
-Exigences
+<sup>3</sup> Dans les zones bâties, l’autorité peut autoriser des exceptions à l’al. 2.
 
-1 Les eaux, les rives et les ouvrages de protection contre les crues doivent être entre-
+<sup>4</sup> L’al. 2 s’applique par analogie à la création de cours d’eau artificiels ainsi qu’à la réfection de barrages endommagés.
 
-tenus de façon à maintenir la protection contre les crues à un niveau constant, en
-particulier en ce qui concerne la capacité d’écoulement.
-2 Lors d’interventions dans les eaux, leur tracé naturel doit être autant que possible
+###### Art. 5 Eaux intercantonales
 
-respecté ou, à défaut, reconstitué. Les eaux et l’espace réservé aux eaux doivent être
-aménagés de façon à ce que:3
-a.4 ils puissent accueillir une faune et une flore diversifiées;
-b.
+<sup>1</sup> Les cantons se concertent sur les mesures à prendre et s’entendent sur la répartition des frais.
 
-les interactions entre eaux superficielles et eaux souterraines soient maintenues autant que possible;
+<sup>2</sup> S’ils ne parviennent pas à s’entendre sur les mesures à prendre ou sur la répartition des frais, le Conseil fédéral tranche.
 
-c.
+# Section 3 Prestations financières de la Confédération
 
-une végétation adaptée à la station puisse croître sur les rives.
+###### Art. 6[^5] Indemnités afférentes aux mesures de protection contre les crues
 
-3 Dans les zones bâties, l’autorité peut autoriser des exceptions à l’al. 2.
-4 L’al. 2 s’applique par analogie à la création de cours d’eau artificiels ainsi qu’à la
+<sup>1</sup> Dans les limites des crédits alloués, la Confédération encourage les mesures visant à protéger la population et les valeurs matérielles considérables contre les risques inhérents à l’eau.
 
-réfection de barrages endommagés.
-Art. 5
+<sup>2</sup>
 
-Eaux intercantonales
+Elle accorde des indemnités notamment pour:
 
-1 Les cantons se concertent sur les mesures à prendre et s’entendent sur la répartition
+- a. la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
+- b. l’établissement de cadastres et de cartes des dangers, l’aménagement et l’exploitation de stations de mesures ainsi que la mise sur pied de services d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
 
-des frais.
-2 S’ils ne parviennent pas à s’entendre sur les mesures à prendre ou sur la répartition
+###### Art. 7[^6]
 
-des frais, le Conseil fédéral tranche.
+###### Art. 8[^7] Forme des contributions
 
-Section 3
+<sup>1</sup> La Confédération alloue les indemnités aux cantons sous la forme de contributions globales, sur la base de conventions-programmes.
 
-Prestations financières de la Confédération
+<sup>2</sup> Des indemnités peuvent être allouées aux cantons au cas par cas pour des projets particulièrement onéreux.
 
-Art. 65
+###### Art. 9[^8] Conditions d’allocation des contributions
 
-Indemnités afférentes aux mesures de protection contre les crues
+<sup>1</sup> Les contributions ne sont accordées que pour des mesures qui s’inscrivent dans une planification rationnelle, qui répondent aux exigences légales et qui présentent un bon rapport entre les coûts et l’utilité.
 
-1 Dans les limites des crédits alloués, la Confédération encourage les mesures visant
+<sup>2</sup> Le Conseil fédéral règle les conditions et édicte des dispositions concernant notamment le montant des contributions et les dépenses imputables.
 
-à protéger la population et les valeurs matérielles considérables contre les risques
-inhérents à l’eau.
-2 Elle accorde des indemnités notamment pour:
+###### Art. 10[^9] Mise à disposition des fonds
 
-a.
+<sup>1</sup> L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un crédit-cadre destiné aux mesures d’encouragement ordinaires.
 
-3
-4
-5
+<sup>2</sup> Les fonds correspondant aux contributions pour les mesures extraordinaires de protection contre les crues qui s’imposent après un phénomène naturel sont mis à disposition par le biais d’arrêtés de crédit spéciaux.
 
-2
+<sup>3</sup> Les crédits d’engagement destinés aux grands projets qui nécessitent des fonds importants sur une période prolongée sont soumis à l’Assemblée fédérale dans un message spécial.
 
-la construction, la remise en état et le remplacement d’ouvrages et d’installations de protection;
+# Section 4 Exécution et surveillance
 
-Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
-depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
-depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+###### Art. 11 Confédération
 
-Aménagement des cours d’eau. LF
+<sup>1</sup> Le Conseil fédéral édicte les dispositions d’exécution.
 
-b.
+<sup>2</sup> Il contrôle l’exécution de la présente loi par les cantons.
 
-721.100
+<sup>3</sup> Il peut interdire les dispositifs qui compromettent la protection contre les crues, ou, s’ils sont déjà établis, exiger leur élimination.
 
-l’établissement de cadastres et de cartes des dangers, l’aménagement et
-l’exploitation de stations de mesures ainsi que la mise sur pied de services
-d’alerte, pour assurer la sécurité des agglomérations et des voies de communication.
+###### Art. 12 Cantons
 
-Art. 76
-Art. 87
+<sup>1</sup> Les cantons exécutent la présente loi, à moins que la Confédération ne soit compétente.
 
-Forme des contributions
+<sup>2</sup> Ils édictent les prescriptions nécessaires.
 
-1 La Confédération alloue les indemnités aux cantons sous la forme de contributions
+<sup>3</sup> Lorsque des mesures au sens de l’art. 3, al. 2, sont projetées, et à moins qu’il ne s’agisse de mesures mineures, les cantons les communiquent au service compétent de la Confédération en lui donnant la possibilité de se prononcer.
 
-globales, sur la base de conventions-programmes.
-2 Des indemnités peuvent être allouées aux cantons au cas par cas pour des projets
+# Section 5 Études de base
 
-particulièrement onéreux.
-Art. 98
+###### Art. 13 Confédération
 
-Conditions d’allocation des contributions
+<sup>1</sup>
 
-1 Les contributions ne sont accordées que pour des mesures qui s’inscrivent dans une
+La Confédération effectue les relevés d’intérêt national concernant:
 
-planification rationnelle, qui répondent aux exigences légales et qui présentent un
-bon rapport entre les coûts et l’utilité.
-2 Le
+- a. la protection contre les crues;
+- b. les conditions hydrologiques.
 
-Conseil fédéral règle les conditions et édicte des dispositions concernant
-notamment le montant des contributions et les dépenses imputables.
-Art. 109
+<sup>2</sup> Elle met les données recueillies et leur interprétation à la disposition des intéressés.
 
-Mise à disposition des fonds
+<sup>3</sup> Le Conseil fédéral règle l’exécution des relevés et l’exploitation des données recueillies.
 
-1 L’Assemblée fédérale vote tous les quatre ans, par voie d’arrêté fédéral simple, un
+<sup>4</sup> Les services fédéraux publient des directives techniques et conseillent les services chargés des relevés.
 
-crédit-cadre destiné aux mesures d’encouragement ordinaires.
-2 Les fonds correspondant aux contributions pour les mesures extraordinaires de
+###### Art. 14 Cantons
 
-protection contre les crues qui s’imposent après un phénomène naturel sont mis à
-disposition par le biais d’arrêtés de crédit spéciaux.
-3 Les crédits d’engagement destinés aux grands projets qui nécessitent des fonds
+Les cantons effectuent les autres relevés nécessaires à l’exécution de la présente loi et en communiquent les résultats aux services fédéraux compétents.
 
-importants sur une période prolongée sont soumis à l’Assemblée fédérale dans un
-message spécial.
+###### Art. 15 Répartition des frais
 
-6
-7
-8
+Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^10] (département) tranche lorsque les intéressés ne parviennent pas à s’entendre.
 
-9
+# Section 6 Procédure
 
-Abrogé par le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), avec effet au
-1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur
-depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-
-3
-
-721.100
-
-Police des eaux et économie hydraulique
-
-Section 4
-
-Exécution et surveillance
-
-Art. 11
-
-Confédération
-
-1 Le Conseil fédéral édicte les dispositions d’exécution.
-2 Il contrôle l’exécution de la présente loi par les cantons.
-3 Il peut interdire les dispositifs qui compromettent la protection contre les crues, ou,
-
-s’ils sont déjà établis, exiger leur élimination.
-Art. 12
-
-Cantons
-
-1 Les cantons exécutent la présente loi, à moins que la Confédération ne soit compé-
-
-tente.
-2 Ils édictent les prescriptions nécessaires.
-3 Lorsque des mesures au sens de l’art. 3, al. 2, sont projetées, et à moins qu’il ne
-
-s’agisse de mesures mineures, les cantons les communiquent au service compétent
-de la Confédération en lui donnant la possibilité de se prononcer.
-
-Section 5
-
-Etudes de base
-
-Art. 13
-
-Confédération
-
-1 La Confédération effectue les relevés d’intérêt national concernant:
-
-a.
-
-la protection contre les crues;
-
-b.
-
-les conditions hydrologiques.
-
-2 Elle met les données recueillies et leur interprétation à la disposition des intéressés.
-3 Le Conseil fédéral règle l’exécution des relevés et l’exploitation des données
-recueillies.
-4 Les services fédéraux publient des directives techniques et conseillent les services
-
-chargés des relevés.
-Art. 14
-
-Cantons
-
-Les cantons effectuent les autres relevés nécessaires à l’exécution de la présente loi
-et en communiquent les résultats aux services fédéraux compétents.
-Art. 15
-
-Répartition des frais
-
-Les coûts des relevés et des recherches effectués tant dans l’intérêt national que dans
-celui de cantons ou de tiers sont répartis en fonction de l’intérêt que ces travaux présentent pour chacun des intéressés. Le Département fédéral de l’environnement, des
-
-4
-
-Aménagement des cours d’eau. LF
-
-721.100
-
-transports, de l’énergie et de la communication10 (département) tranche lorsque les
-intéressés ne parviennent pas à s’entendre.
-
-Section 6
-
-Procédure
-
-Art. 1611
-
-Voies de droit
+###### Art. 16[^11] Voies de droit
 
 Les voies de droit sont régies par les dispositions générales de la procédure fédérale.
-Art. 17
 
-Expropriation
+###### Art. 17 Expropriation
 
-1 Si
+<sup>1</sup> Si l’exécution de la présente loi l’exige, les cantons peuvent exercer le droit d’expropriation ou le conférer à des tiers.
 
-l’exécution de la présente loi l’exige, les cantons peuvent exercer le droit
-d’expropriation ou le conférer à des tiers.
-2 Dans leurs prescriptions d’exécution, les cantons peuvent déclarer la loi fédérale
+<sup>2</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^12]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^13]
 
-du 20 juin 1930 sur l’expropriation12 applicable. Ils prévoient que:
-a.
+<sup>3</sup> La législation fédérale sur l’expropriation est applicable aux ouvrages qui ont été entrepris par plusieurs cantons et qui se situent sur le territoire de plusieurs d’entre eux. Le département statue sur les expropriations.
 
-le gouvernement cantonal statue sur les oppositions non réglées;
+# Section 7 Dispositions finales
 
-b.
+###### Art. 18 Abrogation et modification du droit en vigueur
 
-le président de la Commission fédérale d’estimation peut autoriser l’application de la procédure sommaire lorsqu’il est possible de déterminer exactement les personnes touchées par l’expropriation.
+…[^14]
 
-3 La législation fédérale sur l’expropriation est applicable aux ouvrages qui ont été
-entrepris par plusieurs cantons et qui se situent sur le territoire de plusieurs d’entre
-eux. Le département statue sur les expropriations.
+###### Art. 19[^15]
 
-Section 7
+###### Art. 20 Référendum et entrée en vigueur
 
-Dispositions finales
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Art. 18
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Abrogation et modification du droit en vigueur
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1993[^16]
 
-…13
-Art. 1914
-Art. 20
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-10
-11
-12
-13
-14
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-Nouvelle teneur selon le ch. 66 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur
-depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-RS 711
-Les mod. peuvent être consultées au RO 1993 234.
-Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-
-5
-
-721.100
-Date de l’entrée en vigueur: 1er janvier 199315
-
-15
-
-6
-
-ACF du 13 janv. 1993
-
-Police des eaux et économie hydraulique
+[^1]: [RS 1 3; RO 1976 715]. Aux disp. mentionnées correspond actuellement l’art. 76 de la Cst. du 18 avr. 1999 (RS 101).
+[^2]: FF 1988 II 1293
+[^3]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^4]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^5]: Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^6]: Abrogé par le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), avec effet au 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^7]: Nouvelle teneur selon le ch. II 1 de la LF du 11 déc. 2009 (Renaturation), en vigueur depuis le 1er janv. 2011 (RO 2010 4285; FF 2008 7307 7343).
+[^8]: Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^9]: Nouvelle teneur selon le ch. II 14 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^11]: Nouvelle teneur selon le ch. 66 de l’annexe à la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^12]: RS 711
+[^13]: Nouvelle teneur selon l’annexe ch. 7 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^14]: Les mod. peuvent être consultées au RO 1993 234.
+[^15]: Abrogé par le ch. II 29 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^16]: ACF du 13 janv. 1993
