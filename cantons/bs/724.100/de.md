@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.100"
 title: "Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.100/versions/4920/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.100/versions/6876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2995"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Nutzung des öffentlichen Raumes
 
 (NöRG)
 
-Vom 16. Oktober 2013 (Stand 1. Juli 2020)
+Vom 16. Oktober 2013 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -67,6 +67,18 @@ beschliesst:
 <sup>3</sup> Die Nutzung des öffentlichen Raumes darf die Sicherheit und Ordnung nicht gefährden.
 
 <sup>4</sup> Die zuständige Behörde kann verlangen, dass sich Gegenstände, die im Rahmen einer Nutzung des öffentlichen Raumes zu Sonderzwecken aufgestellt werden, in das Stadtbild einordnen.
+
+###### § 4a \* Barrierefreie Nutzung
+
+<sup>1</sup> Der öffentliche Raum soll für Menschen mit Behinderungen unter Berücksichtigung der Verhältnismässigkeit barrierefrei zugänglich sein.
+
+<sup>2</sup> Für die Öffentlichkeit bestimmte Veranstaltungen müssen, soweit verhältnismässig und insbesondere wirtschaftlich zumutbar, barrierefrei in Anspruch genommen werden können. Bei der Beurteilung der wirtschaftlichen Zumutbarkeit sind insbesondere zu berücksichtigen:
+
+- a) die Kosten der für die Barrierefreiheit erforderlichen Massnahmen;
+- b) der wirtschaftliche Aufwand für die Veranstaltung;
+- c) der für Menschen mit Behinderungen zu erwartende Nutzen.
+
+<sup>3</sup> Der Regierungsrat bezeichnet eine Beratungsstelle für die barrierefreie Nutzung von Veranstaltungen im öffentlichen Raum. Die Koordination zwischen den Anspruchsgruppen übernimmt die Fachstelle für die Rechte von Menschen mit Behinderung gemäss dem Gesetz über die Rechte von Menschen mit Behinderung vom 18. September 2019.
 
 ###### § 5 Wahrung der Interessen Dritter
 
@@ -334,7 +346,7 @@ beschliesst:
 
 ###### § 41 Überprüfung von Bewilligungen von Veranstalterinnen und Veranstaltern
 
-<sup>1</sup> Die an Dritte erteilten Bewilligungen von Veranstalterinnen und Veranstaltern über die Nutzung des öffentlichen Raumes zu Sonderzweken und die hierfür erhobene Gebühr können auf Ersuchen der Dritten durch die zuständige Behörde überprüft werden.
+<sup>1</sup> Die an Dritte erteilten Bewilligungen von Veranstalterinnen und Veranstaltern über die Nutzung des öffentlichen Raumes zu Sonderzwecken und die hierfür erhobene Gebühr können auf Ersuchen der Dritten durch die zuständige Behörde überprüft werden.
 
 <sup>2</sup> Die zuständige Behörde entscheidet mittels Verfügung, welche nach den allgemeinen Bestimmungen weitergezogen werden kann.
 
@@ -430,12 +442,14 @@ KB 19.10.2013
 |---|---|---|---|---|
 | 16.10.2013 | 01.01.2014 | Erlass | Erstfassung | KB 19.10.2013 |
 | 13.02.2019 | 01.07.2020 | § 48 Abs. 1 | geändert | KB 16.02.2019 |
+| 18.09.2019 | 01.01.2021 | § 4a | eingefügt | KB 19.10.2019 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 16.10.2013 | 01.01.2014 | Erstfassung | KB 19.10.2013 |
+| § 4a | 18.09.2019 | 01.01.2021 | eingefügt | KB 19.10.2019 |
 | § 48 Abs. 1 | 13.02.2019 | 01.07.2020 | geändert | KB 16.02.2019 |
 
 [^1]: SG 111.100.
