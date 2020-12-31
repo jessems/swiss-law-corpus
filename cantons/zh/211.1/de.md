@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.1"
 title: "Gesetz über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188471/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22475"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Vorbehalt besonderer Bestimmungen auch auf das Zivil- und Straf- Zivil- und
 recht des Kantons sowie auf das Übertretungsstrafrecht der Gemein- Strafrecht
 den Anwendung.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 1
 
@@ -131,7 +131,7 @@ gerichte
 a. des Arbeitsgerichts,
 b. des Mietgerichts,
 c. des Jugendgerichts.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 3
 
@@ -229,7 +229,7 @@ a. Streitigkeiten aus dem Arbeitsverhältnis zwischen Arbeitgebenden und Arbeitn
 b. Streitigkeiten zwischen Verleihenden und Arbeitnehmenden,
 c. Streitigkeiten aus dem Vermittlungsverhältnis zwischen Vermittlerinnen oder Vermittlern und Stellensuchenden,
 d. Klagen von Organisationen gemäss Art. 7 des Gleichstellungsgesetzes vom 24. März 199523,
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 5
 
@@ -326,7 +326,7 @@ b.46 im Anwendungsbereich
 2. des Verkehrs zwischen Verteidigung und inhaftierter Person
 (Art. 235 Abs. 4 StPO),
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 7
 
@@ -417,7 +417,7 @@ besetzung, soweit nicht dieses oder ein anderes Gesetz Fünferbesetzung vorschre
 2 Das Handelsgericht wird, unter Vorbehalt von § 45, für die Behandlung der einzelnen Rechtsstreitigkeiten mit zwei Mitgliedern des
 Obergerichts und mit drei Handelsrichterinnen oder -richtern besetzt,
 die unter Berücksichtigung ihrer Sachkunde bezeichnet werden.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 9
 
@@ -518,7 +518,7 @@ dieses oder ein anderes Gesetz nichts anderes bestimmen.
 3 Das Obergericht ist Beschwerdeinstanz gemäss Art. 37 Abs. 3
 BÜPF38. Auf das Verfahren finden die Bestimmungen des VRG8 ergänzend Anwendung.58
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 11
 
@@ -607,7 +607,7 @@ a. aus seinen Gerichtsschreiberinnen oder -schreibern die Vorsitzenden,
 b. die weiteren Mitglieder.
 2 Die Verbände unterbreiten Wahlvorschläge für die weiteren Mitglieder.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 13
 
@@ -687,7 +687,7 @@ Bei Verhinderung der Kommissionssekretärin oder des Kommissionssekretärs besti
 obersten kantonalen Gerichte vertreten sind. Wahlen und Beschlüsse
 der Kommission bedürfen der Zustimmung der Mehrheit ihrer Mitglieder.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 15
 
@@ -773,7 +773,7 @@ c. die Paritätische Schlichtungsbehörde für Streitigkeiten nach dem
 Gleichstellungsgesetz.
 2 Es beaufsichtigt mittelbar oder unmittelbar die der Aufsicht der
 Bezirksgerichte unterstellten Behörden und Ämter. Es schafft besondere Inspektorate für die Aufsicht über die Notariate, die Grundbuchund Konkursämter sowie die Gemeindeammann- und Betreibungsämter.
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 17
 
@@ -865,7 +865,7 @@ Jugendanwaltschaften. Sie wachen über die Einhaltung der Offenlegungspflichten.
 § 88 b.64 1 Die Oberstaatsanwaltschaft, die Oberjugendanwaltschaft Datenschutzund die Statthalterämter bezeichnen je eine für die Datenschutzberatung beratung
 zuständige Person.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 19
 
@@ -953,7 +953,7 @@ Bewerbung nicht älter als acht Jahre sein. Bei Wiederbewerbungen ist
 ein neues Wahlfähigkeitszeugnis notwendig, wenn die Aufgabe der
 Tätigkeit länger als acht Jahre zurückliegt.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 21
 
@@ -1036,7 +1036,7 @@ a. Im
 2 Die Leitende Oberstaatsanwältin oder der Leitende Oberstaats- Allgemeinen
 anwalt besorgt die Geschäftsleitung. Sie oder er vertritt die Oberstaatsanwaltschaft als oberste Strafverfolgungsbehörde nach aussen.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 23
 
@@ -1116,7 +1116,7 @@ d. die Erhebung von Rechtsmitteln vor den kantonalen und eidgenössischen Instan
 4 Die Oberjugendanwaltschaft kann die Befugnisse gemäss Abs. 3
 lit. b–d an Leitende Jugendanwältinnen oder -anwälte übertragen.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 25
 
@@ -1163,13 +1163,14 @@ b. der Beizug von Ersatzmitgliedern nicht angebracht ist.
 
 Direkter
 Datenzugriff
-a. Auf
-Steuerdaten
+auf Steuerdaten
 
-§ 118. Die Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und
+§ 118.66 Die Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und
 c, die Strafgerichte und das Einzelgericht in Geschäften gemäss § 137
 können in hängigen Verfahren Daten über das steuerbare Einkommen
 und Vermögen durch direkten elektronischen Zugriff von den Gemeindesteuerämtern erheben.
+2 Die zugriffsberechtigte Behörde beschränkt die Zahl der Zugriffsberechtigten.
+3 Sie schützt den Zugriff und sorgt für dessen Protokollierung.
 
 26
 
@@ -1177,14 +1178,7 @@ GOG
 
 211.1
 
-§ 119. Die Strafverfolgungsbehörden gemäss § 86 Abs. 1 lit. b und c b. Auf Daten
-und die Gerichte können in hängigen Verfahren durch direkten elekt- der Einwohnerronischen Zugriff folgende Personendaten von den kommunalen Ein- kontrolle
-wohnerregistern erheben: Name, Vorname, Geburtsdatum, Heimatort,
-Geschlecht, Zivilstand, Adresse, Beruf, Datum und Herkunftsort bei
-Zuzug sowie Datum und Zielort bei Wegzug.
-§ 120. 1 Die zugriffsberechtigte Behörde beschränkt die Zahl der c. Schutzmassnahmen
-Zugriffsberechtigten.
-2 Sie schützt den Zugriff und sorgt für dessen Protokollierung.
+§§ 119 und 120.67
 § 121. 1 Die Zustellung auf andere Weise als durch eingeschrie- Zustellung
 bene Postsendung erfolgt gegen Empfangsbestätigung. Sie kann insbesondere durch Angehörige des Gerichts, den Gemeindeammann oder
 die Polizei vorgenommen werden.
@@ -1206,21 +1200,20 @@ abweichende Meinung mit Begründung ins Protokoll aufnehmen lassen. Diese wird d
 § 125. Die Medien sind verpflichtet, eine vom Gericht angeord- Gerichtsberichtnete und formulierte Berichtigung zu ihrer Gerichtsberichterstattung erstattung
 zu veröffentlichen.
 
-1. 7. 20 - 109
+2. Abschnitt: Zivilverfahren
+A. Allgemeine Bestimmungen
+§ 125 a.45 Weist das kantonale Recht eine Aufgabe einem Zivil- Anwendbares
+gericht zu, richtet sich das Verfahren unter Vorbehalt einer abweichen- Verfahrensrecht
+den Regelung nach der ZPO und den für den Zivilprozess geltenden
+Bestimmungen dieses Gesetzes.
+
+1. 1. 21 - 111
 
 27
 
 211.1
 
 GOG
-
-2. Abschnitt: Zivilverfahren
-A. Allgemeine Bestimmungen
-Anwendbares
-Verfahrensrecht
-
-§ 125 a.45 Weist das kantonale Recht eine Aufgabe einem Zivilgericht zu, richtet sich das Verfahren unter Vorbehalt einer abweichenden Regelung nach der ZPO und den für den Zivilprozess geltenden
-Bestimmungen dieses Gesetzes.
 
 Sachliche
 Zuständigkeit
@@ -1264,20 +1257,25 @@ Mediation
 
 § 129. 1 Das mit dem Verfahren befasste Gericht entscheidet über
 ein Gesuch um unentgeltliche Mediation.
+2 Der Regierungsrat kann in einer Verordnung die Voraussetzungen
+für eine unentgeltliche Mediation in Familienrechtssachen festlegen.
+
+Aktenführung
+und -aufbewahrung
+
+§ 130. 1 Das Gericht sorgt für die systematische Ablage der Akten
+und deren fortlaufende Erfassung in einem Verzeichnis. Es kann in
+einfachen Fällen von einem Verzeichnis absehen.
+
 28
 
 GOG
 
 211.1
 
-2 Der Regierungsrat kann in einer Verordnung die Voraussetzungen
-für eine unentgeltliche Mediation in Familienrechtssachen festlegen.
-
-§ 130. 1 Das Gericht sorgt für die systematische Ablage der Akten Aktenführung
-und deren fortlaufende Erfassung in einem Verzeichnis. Es kann in und -aufbewahrung
-einfachen Fällen von einem Verzeichnis absehen.
 2 Originaldokumente sind den berechtigten Personen gegen Empfangsbestätigung zurückzugeben, sobald die Sache rechtskräftig entschieden ist.
 3 Das Obergericht regelt das Weitere in einer Verordnung.
+
 a.
 b.
 
@@ -1311,21 +1309,16 @@ nicht öffentlich.
 a. ein Mitglied des Gerichts oder die Gerichtsschreiberin oder der
 Gerichtsschreiber es verlangt,
 b. keine Einstimmigkeit besteht.
-1. 7. 20 - 109
+3 In den übrigen Fällen entscheidet das Gericht auf dem Zirkularweg.
+4 Jedes Mitglied des Gerichts ist zur Stimmabgabe verpflichtet.
+
+1. 1. 21 - 111
 
 29
 
 211.1
-3
 
 GOG
-
-In den übrigen Fällen entscheidet das Gericht auf dem Zirkular-
-
-weg.
-4
-
-Jedes Mitglied des Gerichts ist zur Stimmabgabe verpflichtet.
 
 Form der
 Entscheide
@@ -1372,23 +1365,22 @@ die Anordnung des öffentlichen Inventars (Art. 580, 585 Abs. 2
 und 587 ZGB) sowie des Rechnungsrufs, wenn die Erbschaft an
 das Gemeinwesen fällt (Art. 592 ZGB),
 g. die Anordnung der amtlichen Liquidation (Art. 595 ZGB),
+h. die Bestellung einer Vertretung für die Erbengemeinschaft
+(Art. 602 Abs. 3 ZGB),
+i.
+die Mitwirkung bei der Teilung der Erbschaft und die Losbildung
+(Art. 609 und 611 ZGB),
 
 30
 
 GOG
 
-h.
-i.
 j.
 k.
 l.41
 
 211.1
 
-die Bestellung einer Vertretung für die Erbengemeinschaft
-(Art. 602 Abs. 3 ZGB),
-die Mitwirkung bei der Teilung der Erbschaft und die Losbildung
-(Art. 609 und 611 ZGB),
 die Versteigerungs- oder Teilungsart vor Anhebung des Erbteilungsprozesses (Art. 612 und 613 ZGB),
 die Bestellung von Sachverständigen für die Feststellung des
 Anrechnungswertes von Grundstücken nach Art. 618 ZGB,
@@ -1423,18 +1415,16 @@ von Geld, Wertpapieren und anderen beweglichen Sachen, wenn hinreichende Gründe
 § 142. Das Einzelgericht gemäss § 24 nimmt vor Rechtshängig- Vorsorgliche
 Beweisabnahme
 keit vorsorglich Beweise ab (Art. 158 ZPO).
+§ 142 a.45 Auf die Verfahren gemäss §§ 137, 139, 140 und 141 ist Verfahrensart
+das summarische Verfahren anwendbar.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 31
 
 211.1
-Verfahrensart
 
 GOG
-
-§ 142 a.45 Auf die Verfahren gemäss §§ 137, 139, 140 und 141 ist
-das summarische Verfahren anwendbar.
 
 C. Aufgaben des Gemeindeammanns
 Amtlicher
@@ -1482,14 +1472,16 @@ b. der Vollstreckung von Anordnungen gemäss Art. 343 Abs. 1 lit. d
 und e ZPO.
 2 Er kann den Vollzug von einem Kostenvorschuss abhängig machen und nötigenfalls die Hilfe der Polizei beanspruchen.
 
+Organisation
+
+§ 147 a.56 Die Aufgaben des Gemeindeammanns werden von der
+Betreibungsbeamtin oder vom Betreibungsbeamten erfüllt.
+
 32
 
 GOG
 
 211.1
-
-§ 147 a.56 Die Aufgaben des Gemeindeammanns werden von der Organisation
-Betreibungsbeamtin oder vom Betreibungsbeamten erfüllt.
 
 3. Abschnitt: Strafverfahren
 A. Grundsätze, Zuständigkeiten
@@ -1516,23 +1508,18 @@ c. im Übertretungsstrafverfahren von den Statthalterämtern,
 d. im Gerichtsverfahren vom Bezirksgericht als Einzelgericht gemäss
 § 31.
 3 Benachrichtigungen gemäss Art. 52 Abs. 2 StPO und Gesuche gemäss Art. 53 StPO erfolgen an die Oberstaatsanwaltschaft, in Jugendstrafverfahren an die Oberjugendanwaltschaft.
-
-1. 7. 20 - 109
+§ 151. 1 Strafbehörden dürfen andere Behörden über von ihnen Mitteilungsgeführte Verfahren informieren, wenn die Voraussetzungen von § 17 rechte und
+des Gesetzes über die Information und den Datenschutz vom 12. Feb- -pflichten
+ruar 20077 erfüllt sind.
+2 Mitteilungsrechte und -pflichten nach besonderen Bestimmungen
+bleiben vorbehalten.
+1. 1. 21 - 111
 
 33
 
 211.1
 
 GOG
-
-Mitteilungsrechte und
--pflichten
-
-§ 151. 1 Strafbehörden dürfen andere Behörden über von ihnen
-geführte Verfahren informieren, wenn die Voraussetzungen von § 17
-des Gesetzes über die Information und den Datenschutz vom 12. Februar 20077 erfüllt sind.
-2 Mitteilungsrechte und -pflichten nach besonderen Bestimmungen
-bleiben vorbehalten.
 
 Zugriff auf
 Daten der
@@ -1572,6 +1559,7 @@ oder privaten Interessen entgegenstehen,
 b. von anderen Behörden, wenn sie diese für die Bearbeitung hängiger
 Zivil-, Straf- oder Verwaltungsverfahren benötigen und der Einsichtnahme keine überwiegenden öffentlichen oder privaten Interessen
 entgegenstehen.
+
 34
 
 GOG
@@ -1615,7 +1603,7 @@ und des unenta. im Verfahren gegen Erwachsene von der Oberstaatsanwaltschaft, ge
 Rechtsbeistands
 b. im Jugendstrafverfahren von der Oberjugendanwaltschaft.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 35
 
@@ -1707,7 +1695,7 @@ verdeckten
 der verdeckten Ermittlerinnen und Ermittler in einer Verordnung.
 Ermittlern
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 37
 
@@ -1795,7 +1783,7 @@ den für den Zivilprozess geltenden Verfahrensbestimmungen dieses
 Gesetzes.
 §§ 177–198.42
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 39
 
@@ -1881,7 +1869,7 @@ laufenden Amtsdauer.
 Staatsanwälte
 gleichgestellt, die aufgrund dieses Gesetzes erteilt werden.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 41
 
@@ -1977,7 +1965,7 @@ Inkrafttreten: 1. Januar 2011.
 31 SR 311.0.
 2
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 43
 
@@ -2050,7 +2038,11 @@ In Kraft seit 1. Januar 2020.
 seit 1. Mai 2020.
 64 Eingefügt durch G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
 65 Fassung gemäss G über die Information und den Datenschutz vom 25. November 2019 (OS 75, 263; ABl 2018-07-13). In Kraft seit 1. Juni 2020.
+66 Fassung gemäss Gesetz über das Meldewesen und die Einwohnerregister vom
+11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
+67 Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister
+vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
 
-1. 7. 20 - 109
+1. 1. 21 - 111
 
 45
