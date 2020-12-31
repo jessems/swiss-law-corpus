@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "416.11"
 title: "LOI sur l'aide aux études et à la formation professionnelle"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/193630/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200399/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23727"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2017 (Actuelle)
-Document généré le : 06.01.2021
+Entrée en vigueur dès le 01.01.2021 (Actuelle)
+Document généré le : 25.02.2021
 
 LOI
 sur l'aide aux études et à la formation professionnelle
@@ -86,11 +86,11 @@ des conditions auxquelles elles peuvent être obtenues.
 
 Art. 6
 
-Autorité en charge de l'application de la présente loi
+Autorité en charge de l'application de la présente loi 2
 
-1 Le département en charge de la formation (ci-après : le département) est l'autorité compétente pour
+1 Le département en charge de l'action sociale (ci-après : le département) est l'autorité compétente
 
-l'application de la présente loi.
+pour l'application de la présente loi.
 
 2 Le département exerce ses compétences et tâches par l'intermédiaire du service en charge de l'aide
 
@@ -121,6 +121,9 @@ Ayants droit
 1 A condition que leur domicile déterminant se trouve dans le Canton de Vaud, l'aide financière de l'Etat
 
 est accordée aux :
+
+2
+
 a.
 
 citoyens suisses domiciliés en Suisse sous réserve de la lettre b ;
@@ -137,11 +140,13 @@ ressortissants des Etats membres de l'UE/AELE ou d'Etats avec lesquels la Suisse
 accords internationaux, dans la mesure où ils sont traités à égalité avec les citoyens suisses en
 matière d'allocations de formation ;
 
+Modifié par la loi du 06.10.2020 entrée en vigueur le 01.01.2021
+
+2
+
 d.
 
 personnes titulaires d'un permis d'établissement ;
-
-2
 
 e.
 
