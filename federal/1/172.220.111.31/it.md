@@ -5,10059 +5,3377 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/485"
 title: "Ordinanza del DFF del 6 dicembre 2001 concernente l'ordinanza sul personale federale (O-OPers)"
 short: "O-OPers"
 lang: "it"
-version: "2020-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20200701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-485-20200701-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/485/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2001-485-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
 172.220.111.31
-Ordinanza del DFF
-concernente l’ordinanza sul personale federale
-(O-OPers)
-del 6 dicembre 2001 (Stato 1° luglio 2020)
 
-Il Dipartimento federale delle finanze (DFF),1
-visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 20012 sul personale
-federale (OPers),
+Ordinanza del DFF <br>concernente l’ordinanza sul personale federale
+
+(O-OPers)
+
+del 6 dicembre 2001 (Stato 1° gennaio 2021)
+
+Il Dipartimento federale delle finanze (DFF),*[^1]*
+
+visto l’articolo 116 capoverso 1 dell’ordinanza del 3 luglio 2001[^2] sul personale <br>federale (OPers),
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Campo d’applicazione
-(art. 1 e 2 OPers)
+###### Art. 1 Campo d’applicazione (art. 1 e 2 OPers)
 
-1 La presente ordinanza si applica al personale di cui all’articolo 1 OPers.3
-2 La competenza per decisioni del datore di lavoro nel quadro della presente ordi-
+<sup>1</sup> La presente ordinanza si applica al personale di cui all’articolo 1 OPers.[^3]
 
-nanza si fonda sull’articolo 2 OPers.
-3 …4
-4 Nella presente ordinanza il termine «dipartimenti» designa i dipartimenti e la Cancelleria federale.
-5 Per il proprio personale il Ministero pubblico della Confederazione e l’autorità di
-vigilanza sul Ministero pubblico della Confederazione come datori di lavoro si
-avvalgono per analogia delle competenze che la presente ordinanza attribuisce ai
-Dipartimenti.5
+<sup>2</sup> La competenza per decisioni del datore di lavoro nel quadro della presente ordinanza si fonda sull’articolo 2 OPers.
 
-RU 2001 3198
-1
-Nuovo testo giusta il n. I dell’O del DFF del 15 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3405).
-2
-RS 172.220.111.3
-3
-Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4401).
-4
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-5
-Introdotto dal n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4401).
+<sup>3</sup> ...[^4]
 
-1
+<sup>4</sup> Nella presente ordinanza il termine «dipartimenti» designa i dipartimenti e la Cancelleria federale.
 
-172.220.111.31
+<sup>5</sup> Per il proprio personale il Ministero pubblico della Confederazione e l’autorità di vigilanza sul Ministero pubblico della Confederazione come datori di lavoro si avvalgono per analogia delle competenze che la presente ordinanza attribuisce ai Dipartimenti.[^5]
 
-Consiglio federale e Amministrazione federale
+# Capitolo 2: Colloquio con il collaboratore e valutazione del personale
 
-Capitolo 2: Colloquio con il collaboratore e valutazione del personale
-Art. 2
+###### Art. 2 Colloquio con il collaboratore e valutazione del personale (art. 15 OPers)
 
-Colloquio con il collaboratore e valutazione del personale
-(art. 15 OPers)
+<sup>1</sup>
 
-1 Costituiscono oggetto del colloquio con il collaboratore:
+Costituiscono oggetto del colloquio con il collaboratore:
 
-a.
+- a. il punto della situazione lavorativa e gestionale;
+- b. lo sviluppo personale;
+- c. la concertazione di obiettivi di prestazione e di comportamento.
 
-il punto della situazione lavorativa e gestionale;
+<sup>2</sup> Oggetto della valutazione del personale sono gli obiettivi di prestazione e di comportamento convenuti.
 
-b.
+###### Art. 3 Obiettivi di prestazione e di comportamento (art. 15 OPers)
 
-lo sviluppo personale;
+<sup>1</sup> Gli obiettivi di prestazione si riferiscono ai risultati del lavoro e dei progetti.
 
-c.
+<sup>2</sup> Gli obiettivi di comportamento si riferiscono alla competenza professionale, personale, sociale e gestionale. È possibile scegliere liberamente un ulteriore obiettivo di comportamento.
 
-la concertazione di obiettivi di prestazione e di comportamento.
+<sup>3</sup> Gli obiettivi di prestazione e di comportamento convenuti sono ponderati in lettere o in percentuali.
 
-2 Oggetto della valutazione del personale sono gli obiettivi di prestazione e di com-
+###### Art. 4 Svolgimento (art. 15 OPers)
 
-portamento convenuti.
-Art. 3
+I collaboratori e i loro diretti superiori attestano con la propria firma sul modulo di valutazione che il colloquio con il collaboratore e la valutazione del personale hanno avuto luogo.
 
-Obiettivi di prestazione e di comportamento
-(art. 15 OPers)
+###### Art. 5 Presa di conoscenza dell’incarto e valutazione (art. 15 OPers)
 
-1 Gli obiettivi di prestazione si riferiscono ai risultati del lavoro e dei progetti.
-2 Gli obiettivi di comportamento si riferiscono alla competenza professionale, personale, sociale e gestionale. È possibile scegliere liberamente un ulteriore obiettivo di
-comportamento.
-3 Gli obiettivi di prestazione e di comportamento convenuti sono ponderati in lettere
+<sup>1</sup> Il superiore diretto del superiore prende conoscenza del riassunto e del risultato finale della valutazione del personale. Può anche consultare l’intero incarto di valutazione.[^6]
 
-o in percentuali.
-Art. 4
+<sup>2</sup> I responsabili del personale valutano i risultati generali in vista controlling e allesticono una statistica. Essa indica la ripartizione del personale tra i quattro livelli di valutazione previsti nell’articolo 17 capoverso 1 OPers ed è suddivisa in base a lingua, età e sesso dell’impiegato.[^7]
 
-Svolgimento
-(art. 15 OPers)
+###### Art. 6 Eliminazione delle divergenze (art. 15 e 16 OPers)
 
-I collaboratori e i loro diretti superiori attestano con la propria firma sul modulo di
-valutazione che il colloquio con il collaboratore e la valutazione del personale hanno
-avuto luogo.
-Art. 5
+<sup>1</sup> Gli impiegati che non concordano con la valutazione del personale possono chiedere per iscritto, entro 14 giorni dalla firma del modulo di valutazione, un riesame da parte della persona alla quale il loro superiore è direttamente subordinato. Essa effettua un colloquio con le parti in conflitto e prende una decisione entro 14 giorni.
 
-Presa di conoscenza dell’incarto e valutazione
-(art. 15 OPers)
+<sup>2</sup> Se non è raggiunto un accordo, gli Uffici federali prevedono un altro servizio interno all’ufficio al quale può essere richiesto per iscritto un ulteriore riesame colloquiale. Si applicano le medesime scadenze.
 
-1 Il superiore diretto del superiore prende conoscenza del riassunto e del risultato
+<sup>3</sup> Nel procedimento di eliminazione delle divergenze i collaboratori possono chiedere la partecipazione di una persona di loro fiducia e consentirle la consultazione dell’incarto.
 
-finale della valutazione del personale. Può anche consultare l’intero incarto di valutazione.6
-2 I responsabili del personale valutano i risultati generali in vista controlling e alle-
+###### Art. 7[^8]
 
-sticono una statistica. Essa indica la ripartizione del personale tra i quattro livelli di
-valutazione previsti nell’articolo 17 capoverso 1 OPers ed è suddivisa in base a
-lingua, età e sesso dell’impiegato.7
+# Capitolo 3:[^9] Pensionamento anticipato[^10]
 
-6
-7
-
-2
-
-Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-
-Ordinanza sul personale federale. O del DFF
-
-Art. 6
-
-172.220.111.31
-
-Eliminazione delle divergenze
-(art. 15 e 16 OPers)
-
-1 Gli impiegati che non concordano con la valutazione del personale possono chie-
-
-dere per iscritto, entro 14 giorni dalla firma del modulo di valutazione, un riesame
-da parte della persona alla quale il loro superiore è direttamente subordinato. Essa
-effettua un colloquio con le parti in conflitto e prende una decisione entro 14 giorni.
-2 Se non è raggiunto un accordo, gli Uffici federali prevedono un altro servizio
-interno all’ufficio al quale può essere richiesto per iscritto un ulteriore riesame colloquiale. Si applicano le medesime scadenze.
-3 Nel procedimento di eliminazione delle divergenze i collaboratori possono chiedere la partecipazione di una persona di loro fiducia e consentirle la consultazione
-dell’incarto.
-
-Art. 78
-
-Capitolo 3:9 Pensionamento anticipato10
-Art. 811
-
-…12
+###### Art. 8[^11] ...[^12]
 
 Il rapporto di lavoro termina:
 
-8
-9
-10
-11
+- a. per gli impiegati di cui all’articolo 33 capoverso 1 lettere a e b Opers, l’ultimo giorno del mese in cui compiono 61 anni, se adempiono le condizioni per il pensionamento anticipato di cui all’articolo 88*g* capoverso 1 lettera a o b OPers;
+- b. per gli impiegati di cui all’articolo 33 capoverso 1 lettera c OPers, l’ultimo giorno del semestre in cui compiono 61 anni, se hanno esercitato la funzione di ufficiale di professione per dieci anni;
+- c. per gli impiegati di cui all’articolo 33 capoverso 2 lettera a OPers, l’ultimo giorno del semestre in cui compiono 62 anni, se hanno esercitato la funzione di ufficiale di professione per dieci anni;
+- d. per gli impiegati di cui all’articolo 33 capoverso 2 lettere b e c OPers, l’ultimo giorno del mese in cui compiono 62 anni;
+- e. per gli impiegati di cui all’articolo 33 capoverso 3 OPers, l’ultimo giorno del mese in cui compiono 62 anni, se adempiono le condizioni per il pensionamento anticipato di cui all’articolo 88*g* capoverso 1 lettera c OPers.
 
-12
+# Capitolo 4: Prestazioni del datore di lavoro
 
-a.
+## Sezione 1: Stipendio
 
-per gli impiegati di cui all’articolo 33 capoverso 1 lettere a e b Opers, l’ultimo giorno del mese in cui compiono 61 anni, se adempiono le condizioni
-per il pensionamento anticipato di cui all’articolo 88g capoverso 1 lettera a o
-b OPers;
+###### Art. 9 Evoluzione dello stipendio (art. 39 OPers)
 
-b.
+<sup>1</sup> La valutazione del personale ha effetti sullo stipendio a partire dal 1° gennaio dell’anno successivo.
 
-per gli impiegati di cui all’articolo 33 capoverso 1 lettera c OPers, l’ultimo
-giorno del semestre in cui compiono 61 anni, se hanno esercitato la funzione
-di ufficiale di professione per dieci anni;
+<sup>2</sup> Se il rapporto di lavoro ha inizio nel corso dell’anno l’aumento di stipendio per l’anno successivo è calcolato di regola in misura proporzionale.
 
-c.
+###### Art. 10 Versamento (art. 41 OPers)
 
-per gli impiegati di cui all’articolo 33 capoverso 2 lettera a OPers, l’ultimo
-giorno del semestre in cui compiono 62 anni, se hanno esercitato la funzione
-di ufficiale di professione per dieci anni;
+<sup>1</sup> Le prestazioni pecuniarie sono versate su un conto in Svizzera dell’avente diritto.
 
-d.
+<sup>2</sup>
 
-per gli impiegati di cui all’articolo 33 capoverso 2 lettere b e c OPers,
-l’ultimo giorno del mese in cui compiono 62 anni;
+Sono versati in tredici parti:
 
-Abrogato dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010
-(RU 2009 6575).
-Originario avanti art. 7.
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
-Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del
-diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
-1° lug. 2008 (RU 2008 2739).
-Abrogata dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010
-(RU 2009 6575).
+- a. lo stipendio (art. 36 OPers) e gli aumenti di stipendio (art. 39 OPers);
+- b. le indennità di funzione (art. 46 OPers);
+- c. le indennità speciali (art. 48 OPers);
+- d. le indennità in funzione del mercato del lavoro (art. 50);
+- e. la compensazione del rincaro versata sullo stipendio e sull’indennità dello stipendio conformemente alle lettere a–d (art. 44 OPers);
+- f.[^13] l’indennità in contanti in caso di orario di lavoro basato sulla fiducia.
 
-3
+<sup>3</sup> L’indennità di residenza (art. 43 OPers), l’assegno familiare (art. 51 OPers) e le prestazioni che integrano l’assegno familiare (art. 51*a* OPers) sono versati in dodici parti.[^14]
 
-172.220.111.31
-e.
+<sup>4</sup>
 
-Consiglio federale e Amministrazione federale
+La tredicesima parte delle prestazioni ai sensi del capoverso 2 è versata nel modo seguente:
 
-per gli impiegati di cui all’articolo 33 capoverso 3 OPers, l’ultimo giorno del
-mese in cui compiono 62 anni, se adempiono le condizioni per il pensionamento anticipato di cui all’articolo 88g capoverso 1 lettera c OPers.
+- a. per i mesi da gennaio a novembre: a novembre;
+- b. per il mese di dicembre: a dicembre.
 
-Capitolo 4: Prestazioni del datore di lavoro
-Sezione 1: Stipendio
-Art. 9
+<sup>5</sup> Chi lascia l’Amministrazione federale prima del mese di novembre riceve insieme con l’ultimo stipendio mensile un importo proporzionale.
 
-Evoluzione dello stipendio
-(art. 39 OPers)
-
-1 La valutazione del personale ha effetti sullo stipendio a partire dal 1° gennaio
-
-dell’anno successivo.
-2 Se il rapporto di lavoro ha inizio nel corso dell’anno l’aumento di stipendio per
-
-l’anno successivo è calcolato di regola in misura proporzionale.
-Art. 10
-
-Versamento
-(art. 41 OPers)
-
-1 Le prestazioni pecuniarie sono versate su un conto in Svizzera dell’avente diritto.
-2 Sono versati in tredici parti:
-
-a.
-
-lo stipendio (art. 36 OPers) e gli aumenti di stipendio (art. 39 OPers);
-
-b.
-
-le indennità di funzione (art. 46 OPers);
-
-c.
-
-le indennità speciali (art. 48 OPers);
-
-d.
-
-le indennità in funzione del mercato del lavoro (art. 50);
-
-e.
-
-la compensazione del rincaro versata sullo stipendio e sull’indennità dello
-stipendio conformemente alle lettere a–d (art. 44 OPers);
-
-f.13 l’indennità in contanti in caso di orario di lavoro basato sulla fiducia.
-3 L’indennità di residenza (art. 43 OPers), l’assegno familiare (art. 51 OPers) e le
-
-prestazioni che integrano l’assegno familiare (art. 51a OPers) sono versati in dodici
-parti.14
-4 La tredicesima parte delle prestazioni ai sensi del capoverso 2 è versata nel modo
-seguente:
-
-a.
-
-per i mesi da gennaio a novembre: a novembre;
-
-b.
-
-per il mese di dicembre: a dicembre.
-
-5 Chi lascia l’Amministrazione federale prima del mese di novembre riceve insieme
-
-con l’ultimo stipendio mensile un importo proporzionale.
-
-13
-14
-
-4
-
-Introdotta dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3811).
-
-Ordinanza sul personale federale. O del DFF
-
-Art. 10a15
-
-172.220.111.31
-
-Stipendio dei praticanti universitari
-(art. 25a OPers)
+###### Art. 10a[^15] Stipendio dei praticanti universitari (art. 25a OPers)
 
 Lo stipendio annuo dei praticanti universitari ammonta a:
-a.
 
-32 021 franchi per gli studenti senza diploma;
+- a. 32 021 franchi per gli studenti senza diploma;
+- b. 44 830 franchi per i diplomati titolari di un bachelor;
+- c. 50 168 franchi per i diplomati titolari di un master.
 
-b.
+## Sezione 2: Supplementi di stipendio
 
-44 830 franchi per i diplomati titolari di un bachelor;
+###### Art. 11 Indennità di residenza (art. 43 OPers)
 
-c.
+<sup>1</sup> L’indennità di residenza ammonta al massimo a 4953 franchi all’anno (stato dell’indice 2001).
 
-50 168 franchi per i diplomati titolari di un master.
+<sup>2</sup> I luoghi di lavoro con indennità di residenza sono ripartiti in 13 zone. I relativi importi sono indicati nell’allegato 1.
 
-Sezione 2: Supplementi di stipendio
-Art. 11
+<sup>3</sup> Se l’indennità del luogo di residenza dell’impiegato è superiore a quella del luogo di lavoro, è stabilita l’indennità del luogo di residenza.
 
-Indennità di residenza
-(art. 43 OPers)
+<sup>4</sup> In caso di cambiamento del luogo di residenza nel corso del mese, l’indennità di residenza viene adeguata il primo giorno del mese successivo al cambiamento. Nel caso in cui un impiegato soggetto all’obbligo di trasferimento si trasferisca dall’estero in Svizzera o viceversa, l’indennità di residenza viene adeguata immediatamente.[^16]
 
-1 L’indennità
+###### Art. 12 Indennità per lavoro domenicale e notturno (art. 45 OPers)
 
-di residenza ammonta al massimo a 4953 franchi all’anno (stato
-dell’indice 2001).
-2 I luoghi di lavoro con indennità di residenza sono ripartiti in 13 zone. I relativi
+<sup>1</sup> Per ogni ora di lavoro ordinata la domenica e i giorni festivi è versata un’indennità pari al 33 per cento dello stipendio orario.
 
-importi sono indicati nell’allegato 1.
-3 Se l’indennità del luogo di residenza dell’impiegato è superiore a quella del luogo
+<sup>2</sup> Sono ritenuti giorni festivi che danno diritto a indennità quelli menzionati nell’articolo 66 capoverso 2 OPers.[^17]
 
-di lavoro, è stabilita l’indennità del luogo di residenza.
-4 In caso di cambiamento del luogo di residenza nel corso del mese, l’indennità di
+<sup>3</sup> Per ogni ora di lavoro ordinata tra le ore 20 e le ore 6 oppure il sabato dalle ore 18 è versata un’indennità di 6.59 franchi.[^18]
 
-residenza viene adeguata il primo giorno del mese successivo al cambiamento. Nel
-caso in cui un impiegato soggetto all’obbligo di trasferimento si trasferisca
-dall’estero in Svizzera o viceversa, l’indennità di residenza viene adeguata immediatamente.16
-Art. 12
+<sup>4</sup> Per gli impiegati delle aziende industriali le indennità ai sensi dei capoversi 1 e 3 sono disciplinate di massima dalla legge del 13 marzo 1964[^19] sul lavoro. La definizione delle aziende industriali e la fissazione dell’importo delle indennità avviene d’intesa con l’UFPER.
 
-Indennità per lavoro domenicale e notturno
-(art. 45 OPers)
+###### Art. 13 Servizio di picchetto
 
-1 Per ogni ora di lavoro ordinata la domenica e i giorni festivi è versata un’indennità
+<sup>1</sup> L’indennità per il servizio di picchetto per gli impiegati assegnati alla 20<sup>a</sup> classe di stipendio o alle classi inferiori ammonta a 6.59 franchi all’ora. L’indennità per gli impiegati dalla 21<sup>a</sup> classe di stipendio in poi ammonta a 7.68 franchi all’ora.[^20]
 
-pari al 33 per cento dello stipendio orario.
-2 Sono
+<sup>2</sup> Invece dell’indennità secondo il capoverso 1 il servizio competente può assegnare una compensazione oraria pari al 10 per cento del tempo di lavoro e un’indennità pari a 1.30 franchi.[^21]
 
-ritenuti giorni festivi che danno diritto a indennità quelli menzionati
-nell’articolo 66 capoverso 2 OPers.17
+<sup>2bis</sup> Il servizio competente può stabilire un’indennità inferiore del 70 per cento al massimo rispetto a quella prevista nel capoverso 1 per gli impiegati la cui mobilità non è limitata dal servizio di picchetto.[^22]
 
-3 Per ogni ora di lavoro ordinata tra le ore 20 e le ore 6 oppure il sabato dalle ore 18
+<sup>3</sup> Al servizio di picchetto sono applicabili anche gli articoli 14 e 15 dell’ordinanza 1 del 10 maggio 2000[^23] concernente la legge sul lavoro.
 
-è versata un’indennità di 6.59 franchi.18
-4 Per gli impiegati delle aziende industriali le indennità ai sensi dei capoversi 1 e 3
-sono disciplinate di massima dalla legge del 13 marzo 196419 sul lavoro. La defini15
-16
-17
-18
-19
+###### Art. 14[^24]
 
-Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-RS 822.11
+###### Art. 15[^25] Indennità per impieghi nel quadro di piani di servizio fissi (art. 45 cpv. 1 lett. c OPers)
 
-5
+<sup>1</sup> È possibile versare un’indennità di 4.95 franchi per ogni impiego nel quadro di piani di servizio fissi.
 
-172.220.111.31
+<sup>2</sup> I dipartimenti designano le unità organizzative che versano un’indennità per gli impieghi e stabiliscono le relative condizioni.
 
-Consiglio federale e Amministrazione federale
+###### Art. 16[^26]
 
-zione delle aziende industriali e la fissazione dell’importo delle indennità avviene
-d’intesa con l’UFPER.
-Art. 13
-
-Servizio di picchetto
-
-1 L’indennità per il servizio di picchetto per gli impiegati assegnati alla 20a classe di
-
-stipendio o alle classi inferiori ammonta a 6.59 franchi all’ora. L’indennità per gli
-impiegati dalla 21a classe di stipendio in poi ammonta a 7.68 franchi all’ora.20
-2 Invece dell’indennità secondo il capoverso 1 il servizio competente può assegnare
-una compensazione oraria pari al 10 per cento del tempo di lavoro e un’indennità
-pari a 1.30 franchi.21
-2bis Il servizio competente può stabilire un’indennità inferiore del 70 per cento al
-
-massimo rispetto a quella prevista nel capoverso 1 per gli impiegati la cui mobilità
-non è limitata dal servizio di picchetto.22
-3 Al servizio di picchetto sono applicabili anche gli articoli 14 e 15 dell’ordinanza 1
-
-del 10 maggio 200023 concernente la legge sul lavoro.
-Art. 1424
-Art. 1525
-
-Indennità per impieghi nel quadro di piani di servizio fissi
-(art. 45 cpv. 1 lett. c OPers)
-
-1 È possibile versare un’indennità di 4.95 franchi per ogni impiego nel quadro di
-
-piani di servizio fissi.
-2 I dipartimenti designano le unità organizzative che versano un’indennità per gli
-
-impieghi e stabiliscono le relative condizioni.
-Art. 1626
-Art. 17
-
-Indennità in funzione del mercato del lavoro
-(art. 50 OPers)
+###### Art. 17 Indennità in funzione del mercato del lavoro (art. 50 OPers)
 
 L’indennità in funzione del mercato del lavoro è verificata almeno una volta all’anno. Essa non è più versata se non sussistono le condizioni per la sua concessione.
-20
-21
-22
-23
-24
-25
-26
 
-6
+###### Art. 18[^27]
 
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-RS 822.111
-Abrogato dal n. I dell’O del DFF del 15 ott. 2014, con effetto dal 1° gen. 2015
-(RU 2014 3405).
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+###### Art. 19 Stipendio orario e supplementi allo stipendio orario
 
-Ordinanza sul personale federale. O del DFF
+<sup>1</sup> Lo stipendio orario di un impiegato corrisponde alla 2100<sup>a</sup> parte della somma di stipendio annuale e indennità di residenza. Il 13° stipendio mensile è compreso nello stipendio orario.[^28]
 
-172.220.111.31
+<sup>1bis</sup> Il diritto ad assegni familiari e a prestazioni che integrano l’assegno familiare è disciplinato negli articoli 51 e 51*a* OPers.[^29]
 
-Art. 1827
-Art. 19
+<sup>2</sup> L’indennità per i giorni festivi ammonta al 2,97 per cento dello stipendio orario.[^30]
 
-Stipendio orario e supplementi allo stipendio orario
+<sup>3</sup>
 
-1 Lo stipendio orario di un impiegato corrisponde alla 2100a parte della somma di
+Il supplemento sostitutivo del diritto alle vacanze ammonta a:
 
-stipendio annuale e indennità di residenza. Il 13° stipendio mensile è compreso nello
-stipendio orario.28
-1bis Il diritto ad assegni familiari e a prestazioni che integrano l’assegno familiare è
+- a. 10,64 per cento per cinque settimane di vacanza;
+- b. 13,04 per cento per sei settimane di vacanza;
+- c. 15,56 per cento per sette settimane di vacanza.[^31]
 
-disciplinato negli articoli 51 e 51a OPers.29
-2 L’indennità per i giorni festivi ammonta al 2,97 per cento dello stipendio orario.30
-3 Il supplemento sostitutivo del diritto alle vacanze ammonta a:
+## Sezione 3: Valutazione della funzione
 
-a.
+###### Art. 20 Base di valutazione della funzione (art. 52 OPers)
 
-10,64 per cento per cinque settimane di vacanza;
+<sup>1</sup> La base di valutazione di una funzione è costituita dalla descrizione del posto (elenco degli obblighi).
 
-b.
+<sup>2</sup> La valutazione avviene sulla base delle esigenze della funzione ai sensi dell’articolo 52 capoverso 3 OPers e del confronto con gli altri posti.
 
-13,04 per cento per sei settimane di vacanza;
+<sup>3</sup> ...[^32]
 
-c.
+<sup>4</sup> ...[^33]
 
-15,56 per cento per sette settimane di vacanza.31
+###### Art. 21 e 22[^34]
 
-Sezione 3: Valutazione della funzione
-Art. 20
+## Sezione 4: Prestazioni sociali
 
-Base di valutazione della funzione
-(art. 52 OPers)
+###### Art. 23[^35]
 
-1 La base di valutazione di una funzione è costituita dalla descrizione del posto
+###### Art. 24 Computo delle prestazioni delle assicurazioni sociali sullo stipendio (art. 58 OPers)
 
-(elenco degli obblighi).
-2 La valutazione avviene sulla base delle esigenze della funzione ai sensi dell’arti-
+<sup>1</sup> Se sono stabilite prestazioni delle assicurazioni sociali spettanti all’impiegato in caso di malattia o infortunio, queste sono computate sui pagamenti effettuati all’impiegato conformemente all’articolo 56 OPers fino a quel momento ma al più tardi fino alla sua uscita dall’Amministrazione federale. Non sono inserite nel computo le rendite del coniuge e dei figli dell’impiegato percepite a causa della loro invalidità.[^36]
 
-colo 52 capoverso 3 OPers e del confronto con gli altri posti.
-3 ...32
-4 ...33
+<sup>2</sup> La parte delle prestazioni delle assicurazioni sociali che supera i pagamenti previsti all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
 
-27
-28
-29
-30
-31
-32
-33
-
-Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Introdotto dal n. I dell’O del DFF del 5 dic. 2016 (RU 2016 4515). Nuovo testo giusta il
-n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019
-(RU 2018 4013).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-
-7
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-Art. 21 e 2234
+<sup>3</sup> Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del 20 dicembre 1982[^37] sull’assicurazione contro gli infortuni oppure quelli ai sensi dell’articolo 21 dell’ordinanza del 10 novembre 1993[^38] sull’assicurazione militare sono ridotti.
 
-Sezione 4: Prestazioni sociali
-Art. 2335
-Art. 24
-
-Computo delle prestazioni delle assicurazioni sociali sullo stipendio
-(art. 58 OPers)
-
-1 Se sono stabilite prestazioni delle assicurazioni sociali spettanti all’impiegato in
-
-caso di malattia o infortunio, queste sono computate sui pagamenti effettuati
-all’impiegato conformemente all’articolo 56 OPers fino a quel momento ma al più
-tardi fino alla sua uscita dall’Amministrazione federale. Non sono inserite nel computo le rendite del coniuge e dei figli dell’impiegato percepite a causa della loro
-invalidità.36
-2 La parte delle prestazioni delle assicurazioni sociali che supera i pagamenti previsti
-all’articolo 56 OPers, rimane all’impiegato fatte salve le compensazioni tra gli istituti di sicurezza sociale.
-3 Se l’impiegato soggiorna in uno stabilimento ospedaliero a spese dell’assicura-
-
-zione militare o dell’INSAI i diritti ai sensi dell’articolo 27 dell’ordinanza del
-20 dicembre 198237 sull’assicurazione contro gli infortuni oppure quelli ai sensi
-dell’articolo 21 dell’ordinanza del 10 novembre 199338 sull’assicurazione militare
-sono ridotti.
-Art. 2539
-
-Assegni sociali
-(art. 57 cpv. 1, 59 cpv. 5 e 60 cpv. 1 OPers)
-
-Si ritengono assegni sociali gli assegni familiari, le prestazioni che integrano
-l’assegno familiare, l’indennità di residenza e l’indennità di soggiorno all’estero.
-Art. 26
-
-Prestazioni in caso di infortunio professionale
-(art. 63 OPers)
-
-1 Si ritengono guadagno determinante:
+###### Art. 25[^39] Assegni sociali (art. 57 cpv. 1, 59 cpv. 5 e 60 cpv. 1 OPers)
 
-a.
-
-34
-35
-36
-37
-38
-39
+Si ritengono assegni sociali gli assegni familiari, le prestazioni che integrano l’assegno familiare, l’indennità di residenza e l’indennità di soggiorno all’estero.
 
-8
+###### Art. 26 Prestazioni in caso di infortunio professionale (art. 63 OPers)
 
-per l’impiegato divenuto invalido a causa di un infortunio professionale
+<sup>1</sup>
 
-Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema
-salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-RS 832.202
-RS 833.11
-Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3811).
+Si ritengono guadagno determinante:
 
-Ordinanza sul personale federale. O del DFF
+- a. per l’impiegato divenuto invalido a causa di un infortunio professionale
+  - 1.[^40] l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi indennità di residenza, assegno familiare, prestazioni che integrano l’assegno familiare e compensazione del rincaro),
+  - 2.[^41] le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e dell’articolo 70 capoverso 2 OPers,
+  - 3.[^42] gli aumenti di stipendio corrispondenti al livello di valutazione 3 che l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori all’importo massimo della classe di stipendio stabilita nel contratto,
+  - 4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50 OPers,
+  - 5. le indennità speciali ai sensi dell’articolo 48 OPers.
+- b. per il coniuge superstite oppure per il convivente
+  - 1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre 1946[^43] su l’assicurazione per la vecchiaia e i superstiti (LAVS) e dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi della lettera a,
+  - 2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI senza figli: 85 per cento del guadagno determinante ai sensi della lettera a,
+  - 3. senza diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI senza figli: 65 per cento del guadagno determinante ai sensi della lettera a;
+- c. per gli orfani 10 per cento del guadagno determinante ai sensi del capoverso 1, se il genitore superstite non ha diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI;
+- d. per gli orfani di padre e di madre 20 per cento del guadagno determinante ai sensi della lettera a.
 
-172.220.111.31
+<sup>2</sup> In caso di deroga al sistema di stipendio dell’Amministrazione federale il guadagno determinante è stabilito d’intesa con l’UFPER.
 
-1.40 l’ultimo stipendio da esso percepito prima dell’infortunio (inclusi indennità di residenza, assegno familiare, prestazioni che integrano
-l’assegno familiare e compensazione del rincaro),
-2.41 le indennità di funzione e i premi di prestazione versati in virtù degli articoli 46 e 49 OPers nell’anno precedente all’infortunio nonché le indennità percepite ai sensi dell’articolo 45 capoverso 1 lettera a e
-dell’articolo 70 capoverso 2 OPers,
-3.42 gli aumenti di stipendio corrispondenti al livello di valutazione 3 che
-l’impiegato poteva aspettarsi nei successivi tre anni, ma non superiori
-all’importo massimo della classe di stipendio stabilita nel contratto,
-4. le indennità in funzione del mercato del lavoro ai sensi dell’articolo 50
-OPers,
-5. le indennità speciali ai sensi dell’articolo 48 OPers.
-b.
+<sup>3</sup> Le prestazioni in caso d’infortunio professionale o di menomazioni dovute a una malattia professionale equiparabile a un infortunio professionale sono versate soltanto nei limiti in cui l’impiegato interessato, il coniuge, il convivente e i figli possono far valere diritti alle prestazioni della Cassa pensioni della Confederazione.
 
-per il coniuge superstite oppure per il convivente
-1. con diritto alle rendite per superstiti ai sensi della legge del 20 dicembre
-194643 su l’assicurazione per la vecchiaia e i superstiti (LAVS) e
-dell’INSAI con figli: 100 per cento del guadagno determinante ai sensi
-della lettera a,
-2. con diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
-senza figli: 85 per cento del guadagno determinante ai sensi della lettera a,
-3. senza diritto alle rendite per superstiti ai sensi della LAVS e dell’INSAI
-senza figli: 65 per cento del guadagno determinante ai sensi della lettera a;
+<sup>4</sup> In caso di decesso dell’impiegato a seguito di un infortunio sul lavoro i superstiti ricevono un contributo dell’importo di 5000 franchi per le spese del rito funebre.
 
-c.
+###### Art. 27 Riduzione o rifiuto di prestazioni della Confederazione in caso di malattia o infortunio (art. 57 cpv. 3 OPers)
 
-per gli orfani 10 per cento del guadagno determinante ai sensi del capoverso
-1, se il genitore superstite non ha diritto alle rendite per superstiti ai sensi
-della LAVS e dell’INSAI;
+<sup>1</sup>
 
-d.
+Le prestazioni della Confederazione possono essere temporaneamente o durevolmente ridotte oppure in casi particolarmente gravi rifiutate se:
 
-per gli orfani di padre e di madre 20 per cento del guadagno determinante ai
-sensi della lettera a.
+- a. l’impiegato ha causato o peggiorato l’evento dannoso intenzionalmente o nel compimento intenzionale di un crimine o di un delitto; oppure
+- b. l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha affrontato un’impresa rischiosa.
 
-2 In caso di deroga al sistema di stipendio dell’Amministrazione federale il guada-
+<sup>2</sup> In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge federale del 20 marzo 1981[^44] sull’assicurazione contro gli infortuni.
 
-gno determinante è stabilito d’intesa con l’UFPER.
-3 Le prestazioni in caso d’infortunio professionale o di menomazioni dovute a una
+## Sezione 5: Tempo di lavoro, vacanze, congedi
 
-malattia professionale equiparabile a un infortunio professionale sono versate soltanto nei limiti in cui l’impiegato interessato, il coniuge, il convivente e i figli possono far valere diritti alle prestazioni della Cassa pensioni della Confederazione.
-4 In caso di decesso dell’impiegato a seguito di un infortunio sul lavoro i superstiti
+###### Art. 28[^45] Tempo di lavoro (art. 64 e 64a OPers)[^46]
 
-ricevono un contributo dell’importo di 5000 franchi per le spese del rito funebre.
-40
-41
-42
-43
+<sup>1</sup> Gli impiegati lavorano di regola da lunedì a venerdì in una fascia oraria tra le ore 6 e le ore 22. Per motivi aziendali il tempo di lavoro può subire mutamenti, può essere esteso al sabato oppure limitato nel senso di un orario di lavoro fisso.[^47]
 
-Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3811).
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del
-sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
-RS 831.10
+<sup>2</sup> All’interno delle fasce orarie di cui al capoverso 1 possono essere fissati orari di lavoro e di presenza obbligatori. Si tiene conto delle esigenze degli impiegati nei limiti delle possibilità dell’azienda.
 
-9
+<sup>3</sup> Il lavoro giornaliero che dura più di sette ore dev’essere interrotto con una pausa di almeno 30 minuti. La pausa conta come tempo di lavoro quando all’impiegato non è consentito lasciare il posto di lavoro.
 
-172.220.111.31
-Art. 27
+<sup>4</sup> Per ogni mezza giornata lavorativa gli impiegati possono prendere una pausa di 15 minuti. Le pause contano come tempo di lavoro.
 
-Consiglio federale e Amministrazione federale
+<sup>5</sup> La durata massima del lavoro non può mediamente superare le 45 ore settimanali sull’arco di un anno civile.
 
-Riduzione o rifiuto di prestazioni della Confederazione in caso di
-malattia o infortunio
-(art. 57 cpv. 3 OPers)
+###### Art. 29[^48]
 
-1 Le prestazioni della Confederazione possono essere temporaneamente o durevol-
+###### Art. 30[^49] Orario di lavoro calcolato sull’arco dell’anno (art. 64 OPers)
 
-mente ridotte oppure in casi particolarmente gravi rifiutate se:
-a.
+<sup>1</sup> Nel modello dell’orario di lavoro calcolato sull’arco dell’anno il saldo orario alla fine dell’anno civile è limitato a una fascia compresa fra +50 e –25 ore.
 
-l’impiegato ha causato o peggiorato l’evento dannoso intenzionalmente o nel
-compimento intenzionale di un crimine o di un delitto; oppure
+<sup>2</sup> Il saldo attivo che alla fine dell’anno civile eccede il limite superiore della fascia decade senza indennità.
 
-b.
+<sup>3</sup> D’intesa con il superiore la durata annua del lavoro convenuta può essere portata a termine in meno di 12 mesi. In tal caso lo stipendio mensile rimane invariato.
 
-l’impiegato si è esposto consapevolmente a un pericolo eccezionale o ha affrontato un’impresa rischiosa.
+<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^50]
 
-2 In caso di grave negligenza sono determinanti i principi dell’articolo 37 della legge
-federale del 20 marzo 198144 sull’assicurazione contro gli infortuni.
+<sup>5</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^51]
 
-Sezione 5: Tempo di lavoro, vacanze, congedi
-Art. 2845
+###### Art. 31[^52] Orario di lavoro flessibile (art. 64 OPers)
 
-Tempo di lavoro
-(art. 64 e 64a OPers)46
-
-1 Gli impiegati lavorano di regola da lunedì a venerdì in una fascia oraria tra le ore
+<sup>1</sup> Nel modello dell’orario di lavoro flessibile il saldo orario alla fine del mese è limitato a una fascia compresa fra +50 e –25 ore.
 
-6 e le ore 22. Per motivi aziendali il tempo di lavoro può subire mutamenti, può
-essere esteso al sabato oppure limitato nel senso di un orario di lavoro fisso.47
-2 All’interno delle fasce orarie di cui al capoverso 1 possono essere fissati orari di
+<sup>2</sup> Il saldo attivo che alla fine del mese eccede il limite superiore della fascia decade senza indennità.
 
-lavoro e di presenza obbligatori. Si tiene conto delle esigenze degli impiegati nei
-limiti delle possibilità dell’azienda.
-3 Il lavoro giornaliero che dura più di sette ore dev’essere interrotto con una pausa di
-almeno 30 minuti. La pausa conta come tempo di lavoro quando all’impiegato non è
-consentito lasciare il posto di lavoro.
-4 Per ogni mezza giornata lavorativa gli impiegati possono prendere una pausa di
+<sup>3</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene chiesta la restituzione.[^53]
 
-15 minuti. Le pause contano come tempo di lavoro.
-5 La durata massima del lavoro non può mediamente superare le 45 ore settimanali
+<sup>4</sup> Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene versato il corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1.[^54]
 
-sull’arco di un anno civile.
+###### Art. 32[^55] Modello con diverse varianti di durata del lavoro (art. 64 OPers)
 
-44
-45
-46
-47
+<sup>1</sup> Gli impiegati con orario di lavoro flessibile possono concordare con i loro superiori di aumentare la durata settimanale del lavoro di una o due ore oppure di ridurre lo stipendio del 2 o del 4 per cento.
 
-10
+<sup>2</sup> L’aumento di un’ora della durata settimanale del lavoro o la riduzione del 2 per cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.
 
-RS 832.20
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
+<sup>3</sup> I giorni di compensazione devono essere presi nel corso dell’anno civile in cui nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza indennità.
 
-Ordinanza sul personale federale. O del DFF
+<sup>4</sup> Se viene scelta una variante con una riduzione dello stipendio, i supplementi di stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
 
-172.220.111.31
+###### Art. 33[^56] Forme di lavoro mobile[^57] (art. 64 e 64a OPers)
 
-Art. 2948
-Art. 3049
+D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro integralmente o parzialmente fuori del posto di lavoro.
 
-Orario di lavoro calcolato sull’arco dell’anno
-(art. 64 OPers)
+###### Art. 34 Congedo sabbatico (art. 64 e 64a OPers)[^58]
 
-1 Nel modello dell’orario di lavoro calcolato sull’arco dell’anno il saldo orario alla
+<sup>1</sup> Il servizio competente conviene con l’impiegato l’apertura di un conto sabbatico e l’utilizzo del congedo sabbatico se l’esercizio e i mezzi finanziari lo consentono.[^59]
 
-fine dell’anno civile è limitato a una fascia compresa fra +50 e –25 ore.
-2 Il saldo attivo che alla fine dell’anno civile eccede il limite superiore della fascia
-decade senza indennità.
-3 D’intesa con il superiore la durata annua del lavoro convenuta può essere portata a
-termine in meno di 12 mesi. In tal caso lo stipendio mensile rimane invariato.
-4 Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il
+<sup>1bis</sup> Per un congedo sabbatico possono essere riportate su un conto sabbatico complessivamente un massimo di 100 ore di lavoro aggiuntivo o di lavoro straordinario all’anno.[^60]
 
-corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene
-chiesta la restituzione.50
-5 Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene
+<sup>2</sup> Il congedo sabbatico può essere concesso agli impiegati a partire dalla 24<sup>a</sup> classe. In casi giustificati il congedo sabbatico può essere concesso a anche impiegati assegnati a una classe inferiore.
 
-versato il corrispondente importo calcolato in funzione dello stipendio orario di cui
-all’articolo 19 capoverso 1.51
-Art. 3152
+<sup>3</sup> L’impiegato può prendere un congedo sabbatico una volta ogni cinque anni. Un congedo sabbatico supplementare può essere convenuto con l’impiegato.
 
-Orario di lavoro flessibile
-(art. 64 OPers)
+<sup>4</sup> Il saldo attivo decade dopo cinque anni dal suo riporto nel conto sabbatico. In casi giustificati il termine può essere prolungato.
 
-1 Nel modello dell’orario di lavoro flessibile il saldo orario alla fine del mese è
+<sup>5</sup> ... [^61]
 
-limitato a una fascia compresa fra +50 e –25 ore.
-2 Il saldo attivo che alla fine del mese eccede il limite superiore della fascia decade
+###### Art. 35[^62] Lavoro a squadre (art. 64 OPers)
 
-senza indennità.
-3 Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è negativo, il
+<sup>1</sup> Sono applicabili al lavoro a squadre le disposizioni sulla tutela dei lavoratori della legge del 13 marzo 1964[^63] sul lavoro e dell’ordinanza 1 del 10 maggio 2000[^64] concernente la legge sul lavoro.
 
-corrispondente importo calcolato in funzione dello stipendio orario di cui all’articolo 19 capoverso 1 viene dedotto dall’ultimo stipendio mensile oppure ne viene
-chiesta la restituzione.53
-4 Se alla fine del rapporto di lavoro il saldo orario dell’impiegato è positivo, viene
+<sup>2</sup> I dipartimenti sono competenti per l’autorizzazione del lavoro a squadre e per l’approvazione dei relativi turni.
 
-versato il corrispondente importo calcolato in funzione dello stipendio orario di cui
-all’articolo 19 capoverso 1.54
-48
-49
-50
-51
-52
-53
-54
+###### Art. 35a[^65] Orario di lavoro basato sulla fiducia (art. 64b OPers)
 
-Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019
-(RU 2018 4013).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
+<sup>1</sup>
 
-11
+Lo stipendio annuo che funge da base per il calcolo dell’indennità in contanti secondo l’articolo 64*b* capoverso 5 OPers comprende:
 
-172.220.111.31
-Art. 3255
+- a. lo stipendio ai sensi dell’articolo 36 OPers;
+- b. le indennità di funzione ai sensi dell’articolo 46 OPers.
 
-Consiglio federale e Amministrazione federale
+<sup>2</sup> In caso di modifica del tasso di occupazione, per determinare i giorni di compensazione ai sensi dell’articolo 64*b* capoverso 5 OPers occorre dividere la durata complessiva dei restanti giorni di compensazione secondo il precedente tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione.
 
-Modello con diverse varianti di durata del lavoro
-(art. 64 OPers)
+###### Art. 36 Giorni di libero (art. 66 OPers)
 
-1 Gli impiegati con orario di lavoro flessibile possono concordare con i loro supe-
+<sup>1</sup> I giorni festivi che cadono in un periodo di assenza per malattia, infortunio o servizio obbligatorio si ritengono presi.
 
-riori di aumentare la durata settimanale del lavoro di una o due ore oppure di ridurre
-lo stipendio del 2 o del 4 per cento.
-2 L’aumento di un’ora della durata settimanale del lavoro o la riduzione del 2 per
+<sup>2</sup> I giorni festivi di cui all’articolo 66 capoverso 2 OPers che cadono in un periodo di vacanza non contano come giorni di vacanza.[^66]
 
-cento dello stipendio danno diritto a cinque giorni supplementari di compensazione.
-3 I giorni di compensazione devono essere presi nel corso dell’anno civile in cui
+###### Art. 37 Interruzione delle vacanze (art. 67 OPers)
 
-nasce il diritto agli stessi. Ove ciò non fosse possibile per ragioni di malattia, infortunio o congedo di maternità, essi devono essere presi nel corso dell’anno successivo. I giorni di compensazione non presi per qualsiasi altro motivo decadono senza
-indennità.
-4 Se viene scelta una variante con una riduzione dello stipendio, i supplementi di
+Le vacanze si ritengono interrotte se l’impiegato è richiamato per motivi aziendali oppure in caso di infortunio o malattia.
 
-stipendio sono ridotti proporzionalmente alla diminuzione dello stipendio.
-Art. 3356
+###### Art. 38 Compensazione delle vacanze (art. 67 OPers)
 
-Forme di lavoro mobile57
-(art. 64 e 64a OPers)
+<sup>1</sup> Le vacanze degli impiegati remunerati con uno stipendio mensile non devono essere in linea di principio compensate con prestazioni in contanti o altre agevolazioni.
 
-D’intesa con il servizio competente, gli impiegati possono svolgere il loro lavoro
-integralmente o parzialmente fuori del posto di lavoro.
-Art. 34
+<sup>2</sup>
 
-Congedo sabbatico
-(art. 64 e 64a OPers)58
+Eccezionalmente le vacanze possono essere compensate se:
 
-1 Il servizio competente conviene con l’impiegato l’apertura di un conto sabbatico e
+- a. non possono essere utilizzate per motivi aziendali prima dello scioglimento del rapporto di lavoro;
+- b. il rapporto di lavoro viene sciolto immediatamente dopo una lunga assenza dal lavoro.
 
-l’utilizzo del congedo sabbatico se l’esercizio e i mezzi finanziari lo consentono.59
-1bis Per un congedo sabbatico possono essere riportate su un conto sabbatico com-
+<sup>3</sup> Se il rapporto di lavoro si scioglie per decesso dell’impiegato le vacanze non sono compensate.
 
-plessivamente un massimo di 100 ore di lavoro aggiuntivo o di lavoro straordinario
-all’anno.60
-2 Il congedo sabbatico può essere concesso agli impiegati a partire dalla 24a classe.
+###### Art. 39[^67] Vacanze in caso di modifica del tasso di occupazione (art. 67 OPers)
 
-In casi giustificati il congedo sabbatico può essere concesso a anche impiegati assegnati a una classe inferiore.
-3 L’impiegato può prendere un congedo sabbatico una volta ogni cinque anni. Un
+<sup>1</sup> Le vacanze devono essere prese in modo proporzionale prima della modifica del tasso di occupazione.
 
-congedo sabbatico supplementare può essere convenuto con l’impiegato.
-55
-56
-57
-58
-59
-60
+<sup>2</sup> Se vengono presi meno giorni di vacanza, per determinare i giorni di vacanza secondo il nuovo tasso di occupazione occorre sommare la durata complessiva dei restanti giorni di vacanza del precedente tasso di occupazione e le vacanze spettanti secondo il nuovo tasso di occupazione, dividendo il risultato per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione.
 
-12
+<sup>3</sup> Se vengono presi giorni di vacanza in eccesso, per determinare i giorni di vacanza secondo il nuovo tasso di occupazione occorre sottrarre la durata complessiva dei giorni di vacanza presi in eccesso del precedente tasso di occupazione dalle vacanze spettanti secondo il nuovo tasso di occupazione, dividendo il risultato per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione.
 
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6743).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014
-(RU 2013 1605).
+<sup>4</sup> La modifica del tasso di occupazione può essere eseguita soltanto se in base al calcolo secondo i capoversi 2 e 3 il diritto alle vacanze secondo l’articolo 67 capoverso 1 OPers è garantito.
 
-Ordinanza sul personale federale. O del DFF
+###### Art. 40 Congedi (art. 68 OPers)
 
-172.220.111.31
+<sup>1</sup> Agli impiegati può essere concesso, tenuto conto delle esigenze aziendali e dell’oggetto del congedo, un congedo pagato, parzialmente pagato o non pagato.
 
-4 Il saldo attivo decade dopo cinque anni dal suo riporto nel conto sabbatico. In casi
+<sup>2</sup>
 
-giustificati il termine può essere prolungato.
-5 … 61
+Un congedo pagato può essere concesso in particolare per le seguenti attività:
 
-Art. 3562
+- a. partecipazione attiva o collaborazione a significative manifestazioni culturali e sportive: il tempo necessario fino a un massimo di otto giorni di lavoro all’anno;
+- b.
+  attività in un’associazione professionale del personale della Confederazione:
+  - 1. per il presidente centrale: il tempo necessario fino a un massimo di 40 giorni lavorativi all’anno,
+  - 2. per i membri della direzione o del Comitato centrale: il tempo necessario fino a un massimo di 20 giorni lavorativi all’anno,
+  - 3. per gli altri impiegati: il tempo necessario per l’attività in organi dell’associazione fino a un massimo di otto giorni lavorativi all’anno;
+- c. esercizio di una funzione pubblica: il tempo necessario fino a un massimo di 15 giorni lavorativi all’anno;
+- d. perfezionamento, specialmente di natura sindacale: il tempo necessario fino a un massimo di sei giorni lavorativi in due anni;
+- e. operazioni all’estero in corpi volontari in caso di catastrofe nonché nell’ambito di azioni di preservazione della pace e di buoni uffici: il tempo necessario fino a un massimo di sei mesi in due anni;
+- f. partecipazione a gare sportive internazionali: il tempo necessario fino a un massimo di 30 giorni lavorativi all’anno;
+- g.[^68] partecipazione a manifestazioni Gioventù e Sport in una funzione dirigenziale: il tempo necessario fino a un massimo di sei giorni lavorativi all’anno.
 
-Lavoro a squadre
-(art. 64 OPers)
+<sup>3</sup>
 
-1 Sono applicabili al lavoro a squadre le disposizioni sulla tutela dei lavoratori della
+Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
 
-legge del 13 marzo 196463 sul lavoro e dell’ordinanza 1 del 10 maggio 200064
-concernente la legge sul lavoro.
-2 I dipartimenti sono competenti per l’autorizzazione del lavoro a squadre e per
+- a.[^69] matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione domestica: 1 giorno lavorativo;
+- b.[^70] nascita di un figlio proprio (congedo paternità) oppure di quello del partner registrato: dieci giorni lavorativi, da prendere di seguito o singolarmente, nei 12 mesi successivi alla nascita di uno o più figli;
+- c.[^71] malattia o infortunio di un membro della famiglia o del convivente, per le prime cure e l’organizzazione delle cure successive: il tempo necessario fino a un massimo di tre giorni lavorativi per ogni evento;
+- d. decesso del coniuge, del convivente, di un genitore o di un figlio: tre giorni lavorativi;
+- e. decesso di un altro parente o di un terzo per consentire la partecipazione al rito funebre: il tempo necessario fino a un massimo di 1 giorno lavorativo;
+- f. trasloco: il tempo necessario fino a un massimo di 1 giorno lavorativo;
+- g. convocazione da parte di un’autorità: il tempo necessario nei limiti in cui l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si tratta di una questione privata;
+- h.[^72] brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo un’ora per il viaggio di andata e ritorno, ma l’assenza sommata alle ore di lavoro effettuate non deve superare la durata giornaliera del lavoro convenuta; il congedo può essere negato se gli appuntamenti pianificabili per consultazione del medico o del dentista non sono fissati in orari marginali o nei giorni di libero senza ragioni plausibili;
+- i.[^73] partecipazione all’assemblea dei delegati di PUBLICA.
 
-l’approvazione dei relativi turni.
-Art. 35a65
+<sup>4</sup> I congedi previsti dai capoversi 2 e 3 sono computati sulla durata dell’impiego.
 
-Orario di lavoro basato sulla fiducia
-(art. 64b OPers)
+<sup>5</sup>
 
-1 Lo stipendio annuo che funge da base per il calcolo dell’indennità in contanti
+In caso di concessione di congedi, in particolare di quelli di più lunga durata e non pagati, la persona interessata è informata sull’obbligo di mantenimento delle assicurazioni sociali e sono inoltre con essa concordati:
 
-secondo l’articolo 64b capoverso 5 OPers comprende:
-a.
+- a. le condizioni della ripresa del lavoro;
+- b. il computo o meno del congedo sulla durata dell’impiego;
+- c. la continuazione o meno della previdenza professionale nonché in particolare l’obbligo di versare i contributi.
 
-lo stipendio ai sensi dell’articolo 36 OPers;
+<sup>6</sup> In caso di modifica del tasso di occupazione, i restanti giorni di congedo vengono riportati nel nuovo rapporto di lavoro.[^74]
 
-b.
+###### Art. 40a[^75] Tempo concesso per l’allattamento (art. 68 OPers)
 
-le indennità di funzione ai sensi dell’articolo 46 OPers.
+<sup>1</sup>
 
-2 In caso di modifica del tasso di occupazione, per determinare i giorni di compensa-
+Durante il primo anno di vita del bambino, per l’allattamento e il tiraggio del latte materno è concesso per ogni figlio un tempo retribuito per l’allattamento pari a:
 
-zione ai sensi dell’articolo 64b capoverso 5 OPers occorre dividere la durata complessiva dei restanti giorni di compensazione secondo il precedente tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione.
-Art. 36
+- a. 30 minuti per una durata del lavoro giornaliero fino a quattro ore;
+- b. 60 minuti per una durata del lavoro giornaliero superiore a quattro ore;
+- c. 90 minuti per una durata del lavoro giornaliero superiore a sette ore.
 
-Giorni di libero
-(art. 66 OPers)
+<sup>2</sup> La durata del lavoro giornaliero è calcolata in base alle ore di lavoro effettivamente prestate e al tempo retribuito concesso alla madre per l’allattamento nel corso del giorno lavorativo. La somma del tempo di lavoro e del tempo concesso per l’allattamento non deve superare la durata giornaliera del lavoro convenuta.
 
-1 I giorni festivi che cadono in un periodo di assenza per malattia, infortunio o servi-
+## Sezione 6: Altre prestazioni del datore di lavoro
 
-zio obbligatorio si ritengono presi.
-2 I giorni festivi di cui all’articolo 66 capoverso 2 OPers che cadono in un periodo di
+###### Art. 41 Spese (art. 72 OPers)
 
-vacanza non contano come giorni di vacanza.66
+<sup>1</sup> Le spese sostenute dall’impiegato nell’esercizio della sua attività al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio sono rimborsate purché esse non siano risarcite da terzi oppure da un altro servizio di compensazione della Confederazione o non vengano sostenute direttamente dal datore di lavoro.[^76]
 
-61
-62
-63
-64
-65
-66
+<sup>1bis</sup> Sono rimborsate anche le spese per l’utilizzazione dei mezzi di trasporto pubblici sostenute dall’impiegato nell’esercizio della sua attività all’interno di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio.[^77]
 
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-RS 822.11
-RS 822.111
-Introdotto dal n. I dell’O del DFF del 16 dic. 2008 (RU 2008 6413). Nuovo testo giusta il
-n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014
-(RU 2013 1605).
+<sup>2</sup> Gli impiegati occupati a tempo parziale ricevono le stesse indennità degli impiegati occupati a tempo pieno.
 
-13
+###### Art. 42 Viaggi di servizio (art. 72 cpv. 2 lett. a e b OPers)[^78]
 
-172.220.111.31
-Art. 37
+<sup>1</sup> Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici oppure i veicoli a motore appartenenti alla Confederazione.
 
-Consiglio federale e Amministrazione federale
+<sup>2</sup> L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un notevole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
 
-Interruzione delle vacanze
-(art. 67 OPers)
+<sup>3</sup> In casi giustificati il servizio competente può rilasciare un’autorizzazione generale per l’utilizzo di un veicolo a motore privato per viaggi di servizio. L’autorizzazione è limitata a un anno. Se per motivi di servizio l’impiegato ha costantemente bisogno di utilizzare un veicolo a motore privato, l’autorizzazione può essere rilasciata per un periodo più lungo.[^79]
 
-Le vacanze si ritengono interrotte se l’impiegato è richiamato per motivi aziendali
-oppure in caso di infortunio o malattia.
-Art. 38
+<sup>4</sup>
 
-Compensazione delle vacanze
-(art. 67 OPers)
+I viaggi in aereo possono essere autorizzati se la loro durata è inferiore a quella del viaggio in treno e se:
 
-1 Le vacanze degli impiegati remunerati con uno stipendio mensile non devono
+- a. la durata del viaggio in treno è di almeno 6 ore; oppure
+- b. la durata del viaggio in treno è inferiore a 6 ore, ma con il treno si renderebbero necessari uno o più pernottamenti supplementari.[^80]
 
-essere in linea di principio compensate con prestazioni in contanti o altre agevolazioni.
-2 Eccezionalmente le vacanze possono essere compensate se:
+<sup>5</sup> D’intesa con l’UFPER, la Centrale viaggi della Confederazione (CVC) stabilisce la durata determinante dei viaggi di servizio in treno con partenza da Berna verso le maggiori destinazioni europee. L’UFPER pubblica la relativa lista sulla sua pagina Intranet.[^81]
 
-a.
+<sup>6</sup> In casi giustificati il servizio competente può autorizzare un viaggio in aereo al posto di un viaggio in treno. A tale scopo, tiene conto della conciliabilità tra famiglia e lavoro e di eventuali pregiudizi alla salute di chi viaggia, nonché delle esigenze aziendali.[^82]
 
-non possono essere utilizzate per motivi aziendali prima dello scioglimento
-del rapporto di lavoro;
+###### Art. 43 Indennità per i pasti (art. 72 cpv. 2 lett. a OPers)
 
-b.
+<sup>1</sup>
 
-il rapporto di lavoro viene sciolto immediatamente dopo una lunga assenza
-dal lavoro.
+Le spese per i pasti fuori del luogo di lavoro o di domicilio sono rimborsate con i seguenti importi forfettari:[^83]
 
-3 Se il rapporto di lavoro si scioglie per decesso dell’impiegato le vacanze non sono
-compensate.
+- a. 14 franchi per la colazione;
+- b. 27.50 franchi per il pranzo o la cena.[^84]
 
-Art. 3967
+<sup>2</sup> Il servizio competente può rimborsare con questi importi forfettari le spese per pasti nel luogo di lavoro resi necessari da ragioni di servizio.
 
-Vacanze in caso di modifica del tasso di occupazione
-(art. 67 OPers)
+<sup>3</sup> In casi giustificati al posto degli importi forfettari si possono rimborsare le spese effettive.[^85]
 
-1 Le vacanze devono essere prese in modo proporzionale prima della modifica del
+###### Art. 44[^86] Rimborso dei pernottamenti (art. 72 cpv. 2 lett. a OPers)
 
-tasso di occupazione.
-2 Se vengono presi meno giorni di vacanza, per determinare i giorni di vacanza
+<sup>1</sup> Per pernottamenti con colazione in un albergo sono rimborsate le spese effettive, fino a un massimo di 180 franchi; in casi eccezionali e giustificati, tali spese possono essere rimborsate fino a un massimo di 250 franchi.
 
-secondo il nuovo tasso di occupazione occorre sommare la durata complessiva dei
-restanti giorni di vacanza del precedente tasso di occupazione e le vacanze spettanti
-secondo il nuovo tasso di occupazione, dividendo il risultato per la durata giornaliera
-del lavoro prevista dal nuovo tasso di occupazione.
-3 Se vengono presi giorni di vacanza in eccesso, per determinare i giorni di vacanza
+<sup>2</sup> Per pernottamenti in alloggi messi a disposizione da locatori privati o commerciali sono rimborsate le spese effettive, fino a un massimo di 150 franchi.
 
-secondo il nuovo tasso di occupazione occorre sottrarre la durata complessiva dei
-giorni di vacanza presi in eccesso del precedente tasso di occupazione dalle vacanze
-spettanti secondo il nuovo tasso di occupazione, dividendo il risultato per la durata
-giornaliera del lavoro prevista dal nuovo tasso di occupazione.
-4 La modifica del tasso di occupazione può essere eseguita soltanto se in base al
-calcolo secondo i capoversi 2 e 3 il diritto alle vacanze secondo l’articolo 67 capoverso 1 OPers è garantito.
+###### Art. 45 Rimborso dei biglietti ferroviari (art. 72 cpv. 2 lett. a OPers)
 
-Art. 40
+<sup>1</sup> Gli impiegati hanno diritto al rimborso del costo del biglietto ordinario.[^87]
 
-Congedi
-(art. 68 OPers)
+<sup>2</sup> Gli impiegati a partire della 16° classe di stipendio possono utilizzare la 1<sup>a</sup> classe nei mezzi di trasporto pubblici.
 
-1 Agli
+###### Art. 46[^88] Rimborso per l’utilizzo di veicoli a motore privati (art. 72 cpv. 2 lett. a OPers)
 
-impiegati può essere concesso, tenuto conto delle esigenze aziendali e
-dell’oggetto del congedo, un congedo pagato, parzialmente pagato o non pagato.
-67
+In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio, l’indennità chilometrica ammonta a 70 centesimi per un’automobile e a 30 centesimi per un motoveicolo o una motoretta.
 
-14
+###### Art. 47[^89] Viaggi in aereo (art. 72 cpv. 2 lett. a e b OPers)
 
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
+<sup>1</sup> I viaggi in aereo sono effettuati in linea di principio mediante il pacchetto più vantaggioso in classe «Economy» di una compagnia aerea IATA.
 
-Ordinanza sul personale federale. O del DFF
+<sup>2</sup>
 
-172.220.111.31
+In casi giustificati il servizio competente può autorizzare un volo in classe «Business» anziché in classe «Economy» (pacchetto più vantaggioso in classe «Business» di una compagnia aerea IATA). Si è in presenza di un caso giustificato in particolare se:
 
-2 Un congedo pagato può essere concesso in particolare per le seguenti attività:
+- a. la durata del viaggio è di almeno 9 ore con volo diretto (dal decollo fino all’atterraggio alla destinazione finale) o di almeno 11 ore con un volo che prevede uno o più scali (comprese al massimo 2 ore per il cambio); oppure
+- b. vi sono motivi legati alla conciliabilità tra famiglia e lavoro, a eventuali pregiudizi alla salute di chi viaggia o a esigenze aziendali.
 
-a.
+<sup>3</sup> I capoversi 1 e 2 lettera a e l’articolo 42 capoverso 4 non sono applicabili per le persone autorizzate secondo l’articolo 2 capoverso 2 lettere a e b dell’ordinanza del 24 giugno 2009[^90] sul Servizio di trasporto aereo della Confederazione (O-STAC), se esse possono ricorrere a prestazioni secondo l’O-STAC per evitare voli a vuoto.
 
-partecipazione attiva o collaborazione a significative manifestazioni culturali
-e sportive: il tempo necessario fino a un massimo di otto giorni di lavoro
-all’anno;
+<sup>4</sup> Con l’approvazione del servizio competente, gli impiegati possono far prenotare i viaggi in aereo dalla CVC anche presso una compagnia aerea non IATA. A questo proposito, le compagnie aeree[^91] che figurano sulla lista nera delle compagnie aeree bandite dall’UE possono essere prese in considerazione soltanto se la destinazione del viaggio non è raggiungibile con un’altra compagnia.
 
-b.
+<sup>5</sup> Se il pacchetto scelto dall’impiegato è vincolato alla condizione di un soggiorno di uno o più giorni nel luogo di destinazione (pacchetto speciale) e tali giorni non sono considerati come tempo di lavoro, si possono rimborsare all’impiegato le spese di pernottamento del primo giorno di libero nel luogo di destinazione. Le spese totali per il volo e il pernottamento non devono superare quelle del pacchetto proposto dalla CVC.
 
-attività in un’associazione professionale del personale della Confederazione:
-1. per il presidente centrale: il tempo necessario fino a un massimo di
-40 giorni lavorativi all’anno,
-2. per i membri della direzione o del Comitato centrale: il tempo necessario fino a un massimo di 20 giorni lavorativi all’anno,
-3. per gli altri impiegati: il tempo necessario per l’attività in organi
-dell’associazione fino a un massimo di otto giorni lavorativi all’anno;
+<sup>6</sup> Per ragioni di sicurezza o per insufficiente copertura assicurativa la CVC può rifiutare il pacchetto speciale proposto dall’impiegato.
 
-c.
+<sup>7</sup> Gli impiegati possono utilizzare le miglia accumulate con i viaggi di servizio in aereo unicamente per altri viaggi di servizio. Tengono un elenco scritto delle miglia accumulate e utilizzate nell’ambito di viaggi di servizio e lo presentano, su richiesta, ai loro superiori.
 
-esercizio di una funzione pubblica: il tempo necessario fino a un massimo di
-15 giorni lavorativi all’anno;
+###### Art. 48 Rimborso delle spese per i viaggi di servizio all’estero e la partecipazione a conferenze internazionali[^92] (art. 72 cpv. 2 lett. b e c OPers)
 
-d.
+<sup>1</sup> Il rimborso dei pasti e dei pernottamenti è determinato in base alle spese usuali e ammissibili sul posto.
 
-perfezionamento, specialmente di natura sindacale: il tempo necessario fino
-a un massimo di sei giorni lavorativi in due anni;
+<sup>1bis</sup> In caso di viaggi di servizio all’estero le spese devono essere pagate mediante la Travelcard della Confederazione (carta di credito aziendale per gli impiegati della Confederazione).[^93]
 
-e.
+<sup>2</sup> È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio federale del 7 dicembre 2012[^94] concernenti l’invio di delegazioni a conferenze internazionali.[^95]
 
-operazioni all’estero in corpi volontari in caso di catastrofe nonché
-nell’ambito di azioni di preservazione della pace e di buoni uffici: il tempo
-necessario fino a un massimo di sei mesi in due anni;
+###### Art. 49 Rimborso in caso di trasloco per motivi di servizio (art. 72 cpv. 2 lett. d OPers)
 
-f.
+<sup>1</sup>
 
-partecipazione a gare sportive internazionali: il tempo necessario fino a un
-massimo di 30 giorni lavorativi all’anno.
+Agli impiegati sono rimborsate le spese di trasloco se:
 
-3 Un congedo pagato viene concesso all’impiegato per i seguenti eventi:
+- a. il datore di lavoro ha loro assegnato un nuovo luogo di lavoro; oppure
+- b. il datore di lavoro ha loro imposto di prendere o lasciare un alloggio di servizio.
 
-a.68 matrimonio, compreso il matrimonio civile, oppure registrazione dell’unione
-domestica: 1 giorno lavorativo;
-b.69 nascita di un figlio proprio (congedo paternità) oppure di quello del partner
-registrato: dieci giorni lavorativi, da prendere di seguito o singolarmente, nei
-12 mesi successivi alla nascita di uno o più figli;
-c.70 malattia o infortunio di un membro della famiglia o del convivente, per le
-prime cure e l’organizzazione delle cure successive: il tempo necessario fino
-a un massimo di tre giorni lavorativi per ogni evento;
+<sup>2</sup> Se il trasloco da un alloggio di servizio avviene per cessazione del rapporto di lavoro, non sono rimborsate spese di trasloco.
 
-68
-69
-70
+<sup>3</sup> I dipartimenti disciplinano i dettagli nel proprio settore.
 
-d.
+###### Art. 50 Importi forfettari per le spese di rappresentanza (art. 72 cpv. 2 lett. e OPers)
 
-decesso del coniuge, del convivente, di un genitore o di un figlio: tre giorni
-lavorativi;
+<sup>1</sup> Agli impiegati con compiti di rappresentanza periodici direttamente sottoposti al capo di Dipartimento o al Cancelliere della Confederazione, il Dipartimento può versare un importo forfettario fino a un massimo di 10 000 franchi all’anno.
 
-e.
+<sup>2</sup> Nella determinazione dell’importo forfettario si tiene adeguatamente conto della funzione, dell’entità degli compiti di rappresentanza nonché della presenza del coniuge o del convivente.
 
-decesso di un altro parente o di un terzo per consentire la partecipazione al
-rito funebre: il tempo necessario fino a un massimo di 1 giorno lavorativo;
+<sup>3</sup> Il capo di Dipartimento e il Cancelliere della Confederazione possono autorizzare il versamento di un importo forfettario ad altri impiegati del loro ambito di competenze se sono loro assegnati compiti di rappresentanza periodici.
 
-f.
+<sup>4</sup> In singoli casi giustificati possono essere versati d’intesa con l’UFPER importi per le spese di rappresentanza superiori all’importo previsto al capoverso 1.
 
-trasloco: il tempo necessario fino a un massimo di 1 giorno lavorativo;
+<sup>5</sup> Gli importi forfettari non costituiscono reddito, né sono soggetti all’obbligo di conteggio.
 
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4401).
-Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018
-(RU 2017 6743).
-
-15
-
-172.220.111.31
-g.
-
-Consiglio federale e Amministrazione federale
-
-convocazione da parte di un’autorità: il tempo necessario nei limiti in cui
-l’appuntamento non può essere spostato fuori dall’orario di lavoro e non si
-tratta di una questione privata;
-
-h.71 brevi assenze per consultazione del medico o del dentista: il tempo necessario per la visita e al massimo un’ora per il viaggio di andata e ritorno, ma
-l’assenza sommata alle ore di lavoro effettuate non deve superare la durata
-giornaliera del lavoro convenuta; il congedo può essere negato se gli appuntamenti pianificabili per consultazione del medico o del dentista non sono
-fissati in orari marginali o nei giorni di libero senza ragioni plausibili;
-i.72 partecipazione all’assemblea dei delegati di PUBLICA.
-4 I congedi previsti dai capoversi 2 e 3 sono computati sulla durata dell’impiego.
-5 In caso di concessione di congedi, in particolare di quelli di più lunga durata e non
-pagati, la persona interessata è informata sull’obbligo di mantenimento delle assicurazioni sociali e sono inoltre con essa concordati:
-
-a.
-
-le condizioni della ripresa del lavoro;
-
-b.
-
-il computo o meno del congedo sulla durata dell’impiego;
-
-c.
-
-la continuazione o meno della previdenza professionale nonché in particolare l’obbligo di versare i contributi.
-
-6 In caso di modifica del tasso di occupazione, i restanti giorni di congedo vengono
-riportati nel nuovo rapporto di lavoro.73
-
-Art. 40a74
-
-Tempo concesso per l’allattamento
-(art. 68 OPers)
-
-1 Durante il primo anno di vita del bambino, per l’allattamento e il tiraggio del latte
-
-materno è concesso per ogni figlio un tempo retribuito per l’allattamento pari a:
-a.
-
-30 minuti per una durata del lavoro giornaliero fino a quattro ore;
-
-b.
-
-60 minuti per una durata del lavoro giornaliero superiore a quattro ore;
-
-c.
-
-90 minuti per una durata del lavoro giornaliero superiore a sette ore.
-
-2 La durata del lavoro giornaliero è calcolata in base alle ore di lavoro effettivamente
-
-prestate e al tempo retribuito concesso alla madre per l’allattamento nel corso del
-giorno lavorativo. La somma del tempo di lavoro e del tempo concesso per
-l’allattamento non deve superare la durata giornaliera del lavoro convenuta.
-
-71
-72
-73
-74
-
-16
-
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Introdotta dal n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3811).
-Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-
-Ordinanza sul personale federale. O del DFF
-
-172.220.111.31
-
-Sezione 6: Altre prestazioni del datore di lavoro
-Art. 41
-
-Spese
-(art. 72 OPers)
-
-1 Le spese sostenute dall’impiegato nell’esercizio della sua attività al di fuori di un
-
-raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio
-sono rimborsate purché esse non siano risarcite da terzi oppure da un altro servizio
-di compensazione della Confederazione o non vengano sostenute direttamente dal
-datore di lavoro.75
-1bis Sono rimborsate anche le spese per l’utilizzazione dei mezzi di trasporto pubblici
-sostenute dall’impiegato nell’esercizio della sua attività all’interno di un raggio di
-dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio.76
-2 Gli impiegati occupati a tempo parziale ricevono le stesse indennità degli impiegati
-
-occupati a tempo pieno.
-Art. 42
-
-Viaggi di servizio
-(art. 72 cpv. 2 lett. a e b OPers)77
-
-1 Per i viaggi di servizio si utilizzano di massima i mezzi di trasporto pubblici oppu-
-
-re i veicoli a motore appartenenti alla Confederazione.
-2 L’utilizzo di veicoli a motore privati può essere autorizzato se ne risulta un note-
-
-vole risparmio di tempo o denaro e se non sono disponibili veicoli della Confederazione.
-3 In casi giustificati il servizio competente può rilasciare un’autorizzazione generale
-per l’utilizzo di un veicolo a motore privato per viaggi di servizio. L’autorizzazione
-è limitata a un anno. Se per motivi di servizio l’impiegato ha costantemente bisogno
-di utilizzare un veicolo a motore privato, l’autorizzazione può essere rilasciata per
-un periodo più lungo.78
-4 I viaggi in aereo possono essere autorizzati se la loro durata è inferiore a quella del
-
-viaggio in treno e se:
-a.
-
-la durata del viaggio in treno è di almeno 6 ore; oppure
-
-b.
-
-la durata del viaggio in treno è inferiore a 6 ore, ma con il treno si renderebbero necessari uno o più pernottamenti supplementari.79
-
-5 D’intesa con l’UFPER, la Centrale viaggi della Confederazione (CVC) stabilisce la
-
-durata determinante dei viaggi di servizio in treno con partenza da Berna verso le
-75
-76
-77
-78
-79
-
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta
-il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020
-(RU 2020 2225).
-
-17
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-maggiori destinazioni europee. L’UFPER pubblica la relativa lista sulla sua pagina
-Intranet.80
-6 In casi giustificati il servizio competente può autorizzare un viaggio in aereo al
-
-posto di un viaggio in treno. A tale scopo, tiene conto della conciliabilità tra famiglia
-e lavoro e di eventuali pregiudizi alla salute di chi viaggia, nonché delle esigenze
-aziendali.81
-Art. 43
-
-Indennità per i pasti
-(art. 72 cpv. 2 lett. a OPers)
-
-1 Le spese per i pasti fuori del luogo di lavoro o di domicilio sono rimborsate con i
-
-seguenti importi forfettari:82
-a.
-
-14 franchi per la colazione;
-
-b.
-
-27.50 franchi per il pranzo o la cena.83
-
-2 Il servizio competente può rimborsare con questi importi forfettari le spese per
-pasti nel luogo di lavoro resi necessari da ragioni di servizio.
-3 In casi giustificati al posto degli importi forfettari si possono rimborsare le spese
-
-effettive.84
-Art. 4485
-
-Rimborso dei pernottamenti
-(art. 72 cpv. 2 lett. a OPers)
-
-Per pernottamenti con colazione fuori dal luogo di domicilio sono rimborsate le
-spese effettive nei limiti dei costi di un alloggio di livello medio, fino a un massimo
-di 180 franchi; in casi eccezionali e giustificati, tali spese possono essere rimborsate
-fino a un massimo di 250 franchi.
-Art. 45
-
-Rimborso dei biglietti ferroviari
-(art. 72 cpv. 2 lett. a OPers)
-
-1 Gli impiegati hanno diritto al rimborso del costo del biglietto ordinario.86
-2 Gli impiegati a partire della 16° classe di stipendio possono utilizzare la 1a classe
-nei mezzi di trasporto pubblici.
-
-80
-81
-82
-83
-84
-85
-86
-
-18
-
-Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020
-(RU 2020 2225).
-Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020
-(RU 2020 2225).
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-
-Ordinanza sul personale federale. O del DFF
-
-Art. 4687
-
-172.220.111.31
-
-Rimborso per l’utilizzo di veicoli a motore privati
-(art. 72 cpv. 2 lett. a OPers)
-
-In caso di utilizzo autorizzato di un veicolo a motore privato per viaggi di servizio,
-l’indennità chilometrica ammonta a 70 centesimi per un’automobile e a 30 centesimi
-per un motoveicolo o una motoretta.
-Art. 4788
-
-Viaggi in aereo
-(art. 72 cpv. 2 lett. a e b OPers)
-
-1 I viaggi in aereo sono effettuati in linea di principio mediante il pacchetto più
-
-vantaggioso in classe «Economy» di una compagnia aerea IATA.
-2 In casi giustificati il servizio competente può autorizzare un volo in classe «Business» anziché in classe «Economy» (pacchetto più vantaggioso in classe «Business»
-di una compagnia aerea IATA). Si è in presenza di un caso giustificato in particolare
-se:
-
-a.
-
-la durata del viaggio è di almeno 9 ore con volo diretto (dal decollo fino
-all’atterraggio alla destinazione finale) o di almeno 11 ore con un volo che
-prevede uno o più scali (comprese al massimo 2 ore per il cambio); oppure
-
-b.
-
-vi sono motivi legati alla conciliabilità tra famiglia e lavoro, a eventuali pregiudizi alla salute di chi viaggia o a esigenze aziendali.
-
-3 I capoversi 1 e 2 lettera a e l’articolo 42 capoverso 4 non sono applicabili per le
-
-persone autorizzate secondo l’articolo 2 capoverso 2 lettere a e b dell’ordinanza del
-24 giugno 200989 sul Servizio di trasporto aereo della Confederazione (O-STAC), se
-esse possono ricorrere a prestazioni secondo l’O-STAC per evitare voli a vuoto.
-4 Con l’approvazione del servizio competente, gli impiegati possono far prenotare i
-
-viaggi in aereo dalla CVC anche presso una compagnia aerea non IATA. A questo
-proposito, le compagnie aeree90 che figurano sulla lista nera delle compagnie aeree
-bandite dall’UE possono essere prese in considerazione soltanto se la destinazione
-del viaggio non è raggiungibile con un’altra compagnia.
-5 Se il pacchetto scelto dall’impiegato è vincolato alla condizione di un soggiorno di
-uno o più giorni nel luogo di destinazione (pacchetto speciale) e tali giorni non sono
-considerati come tempo di lavoro, si possono rimborsare all’impiegato le spese di
-pernottamento del primo giorno di libero nel luogo di destinazione. Le spese totali
-per il volo e il pernottamento non devono superare quelle del pacchetto proposto
-dalla CVC.
-6 Per ragioni di sicurezza o per insufficiente copertura assicurativa la CVC può
-
-rifiutare il pacchetto speciale proposto dall’impiegato.
-87
-88
-89
-90
-
-Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6413).
-Nuovo testo giusta il n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020
-(RU 2020 2225).
-RS 172.010.331
-La versione attuale della lista può essere consultata sul sito Internet dell’Ufficio federale
-dell’aviazione civile (www.ufac.admin.ch > Servizi > Compagnie aeree con divieto
-di atterraggio in Svizzera).
-
-19
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-7 Gli impiegati possono utilizzare le miglia accumulate con i viaggi di servizio in
-
-aereo unicamente per altri viaggi di servizio. Tengono un elenco scritto delle miglia
-accumulate e utilizzate nell’ambito di viaggi di servizio e lo presentano, su richiesta,
-ai loro superiori.
-Art. 48
-
-Rimborso delle spese per i viaggi di servizio all’estero e
-la partecipazione a conferenze internazionali91
-(art. 72 cpv. 2 lett. b e c OPers)
-
-1 Il rimborso dei pasti e dei pernottamenti è determinato in base alle spese usuali e
-
-ammissibili sul posto.
-1bis In caso di viaggi di servizio all’estero le spese devono essere pagate mediante la
-
-Travelcard della Confederazione (carta di credito aziendale per gli impiegati della
-Confederazione).92
-2 È fatto salvo il disciplinamento delle spese ai sensi delle Direttive del Consiglio
-
-federale del 7 dicembre 201293 concernenti l’invio di delegazioni a conferenze
-internazionali.94
-Art. 49
-
-Rimborso in caso di trasloco per motivi di servizio
-(art. 72 cpv. 2 lett. d OPers)
-
-1 Agli impiegati sono rimborsate le spese di trasloco se:
-
-a.
-
-il datore di lavoro ha loro assegnato un nuovo luogo di lavoro; oppure
-
-b.
-
-il datore di lavoro ha loro imposto di prendere o lasciare un alloggio di servizio.
-
-2 Se il trasloco da un alloggio di servizio avviene per cessazione del rapporto di
-lavoro, non sono rimborsate spese di trasloco.
-3 I dipartimenti disciplinano i dettagli nel proprio settore.
-
-Art. 50
-
-Importi forfettari per le spese di rappresentanza
-(art. 72 cpv. 2 lett. e OPers)
-
-1 Agli impiegati con compiti di rappresentanza periodici direttamente sottoposti al
-
-capo di Dipartimento o al Cancelliere della Confederazione, il Dipartimento può
-versare un importo forfettario fino a un massimo di 10 000 franchi all’anno.
-2 Nella determinazione dell’importo forfettario si tiene adeguatamente conto della
-
-funzione, dell’entità degli compiti di rappresentanza nonché della presenza del
-coniuge o del convivente.
-
-91
-92
-93
-94
-
-20
-
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-FF 2012 8341
-Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-
-Ordinanza sul personale federale. O del DFF
-
-172.220.111.31
-
-3 Il capo di Dipartimento e il Cancelliere della Confederazione possono autorizzare
-
-il versamento di un importo forfettario ad altri impiegati del loro ambito di competenze se sono loro assegnati compiti di rappresentanza periodici.
-4 In singoli casi giustificati possono essere versati d’intesa con l’UFPER importi per
-
-le spese di rappresentanza superiori all’importo previsto al capoverso 1.
-5 Gli importi forfettari non costituiscono reddito, né sono soggetti all’obbligo di
-
-conteggio.
-Art. 51
-
-Rimborso di altre spese
-(art. 72 OPers)
+###### Art. 51 Rimborso di altre spese (art. 72 OPers)
 
 I Dipartimenti disciplinano nel proprio settore i rimborsi delle spese:
-a.
 
-dei candidati esterni all’Amministrazione federale;
+- a. dei candidati esterni all’Amministrazione federale;
+- b. relative al ricevimento di ospiti svizzeri o stranieri;
+- c. di rappresentanza della Confederazione.
 
-b.
+###### Art. 51a[^96] Sostegno di strutture destinate alla custodia di bambini complementare alla famiglia da parte dei dipartimenti (art. 75a cpv. 1 lett. a OPers)
 
-relative al ricevimento di ospiti svizzeri o stranieri;
+<sup>1</sup> Il datore di lavoro partecipa ai costi per la custodia di bambini complementare alla famiglia.
 
-c.
+<sup>2</sup>
 
-di rappresentanza della Confederazione.
+I dipartimenti possono:
 
-Art. 51a95
+- a.[^97] ...
+- b. finanziare posti in strutture di custodia esterne e riservarli per i bambini dei loro impiegati.
 
-Sostegno di strutture destinate alla custodia di bambini
-complementare alla famiglia da parte dei dipartimenti
-(art. 75a cpv. 1 lett. a OPers)
+###### Art. 51b[^98] Rimborso dei costi della custodia di bambini complementare alla famiglia (art. 75a cpv. 2 OPers)
 
-1 Il datore di lavoro partecipa ai costi per la custodia di bambini complementare alla
+<sup>1</sup> L’importo del rimborso dei costi per la custodia di bambini complementare alla famiglia è calcolato in base all’allegato 2.
 
-famiglia.
-2 I dipartimenti possono:
+<sup>2</sup> Per la custodia di un bambino di età inferiore a 18 mesi il rimborso non può superare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il rimborso non può superare i 2400 franchi mensili.
 
-a.96 ...
-b.
+<sup>3</sup>
 
-finanziare posti in strutture di custodia esterne e riservarli per i bambini dei
-loro impiegati.
+Dal rimborso sono dedotti:
 
-Art. 51b97
+- a.[^99] ...
+- b. i rimborsi di altri datori di lavoro; e
+- c. i risparmi fiscali calcolati su base forfettaria dall’Amministrazione federale delle contribuzioni a seguito di deduzioni per la custodia dei bambini nell’ambito dell’imposta federale diretta.
 
-Rimborso dei costi della custodia di bambini complementare alla
-famiglia
-(art. 75a cpv. 2 OPers)
+<sup>4</sup> Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupazione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75*b* lettera a OPers diminuita del 100 per cento.[^100]
 
-1 L’importo del rimborso dei costi per la custodia di bambini complementare alla
+###### Art. 52 Premi di fedeltà (art. 73 OPers)
 
-famiglia è calcolato in base all’allegato 2.
-2 Per la custodia di un bambino di età inferiore a 18 mesi il rimborso non può superare i 3600 franchi mensili, mentre per quella di un bambino di età maggiore il
-rimborso non può superare i 2400 franchi mensili.
-3 Dal rimborso sono dedotti:
+<sup>1</sup> Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego necessari.[^101]
 
-95
-96
-97
+<sup>2</sup> Il congedo pagato deve essere preso entro cinque anni dalla sua esigibilità.
 
-Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5967).
-Abrogata dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019
-(RU 2018 4013).
-Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5967).
+<sup>3</sup> L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.[^102]
 
-21
+<sup>4</sup> In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio annuale computato al 100 per cento al momento della esigibilità del premio.
 
-172.220.111.31
+<sup>5</sup>
 
-Consiglio federale e Amministrazione federale
+Se al momento del versamento del premio di fedeltà il tasso di occupazione dell’impiegato è inferiore al suo tasso di occupazione medio degli ultimi cinque anni, possono essere concessi al massimo i seguenti giorni di congedo pagato:
 
-a.98 …
-b.
+- a.[^103] ...
+- b. 11 giorni dopo dieci o quindici anni d’impiego;
+- c. 22 giorni dopo ulteriori cinque anni d’impiego.[^104]
 
-i rimborsi di altri datori di lavoro; e
+<sup>6</sup> Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.[^105]
 
-c.
+<sup>7</sup> In caso di modifica del tasso di occupazione, per determinare i giorni di congedo occorre dividere la durata complessiva dei restanti giorni di congedo del precedente tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo si applicano per analogia i capoversi 5 e 6.[^106]
 
-i risparmi fiscali calcolati su base forfettaria dall’Amministrazione federale
-delle contribuzioni a seguito di deduzioni per la custodia dei bambini
-nell’ambito dell’imposta federale diretta.
+###### Art. 53[^107] Abbonamento generale e abbonamento metà-prezzo delle FFS (art. 76 OPers)
 
-4 Il rimborso proporzionale per figlio corrisponde alla somma dei tassi di occupazione delle persone che vivono in un’unione domestica ai sensi dell’articolo 75b lettera a OPers diminuita del 100 per cento.99
+<sup>1</sup>
 
-Art. 52
+A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impiegati hanno diritto a:[^108]
 
-Premi di fedeltà
-(art. 73 OPers)
+- a. un abbonamento metà-prezzo gratuito delle FFS; oppure
+- b. un abbonamento generale «adulti» a prezzo ridotto delle FFS.
 
-1 Il premio di fedeltà è esigibile il giorno del compimento degli anni d’impiego
+<sup>2</sup>
 
-necessari.100
-2 Il congedo pagato deve essere preso entro cinque anni dalla sua esigibilità.
-3 L’importo in contanti dipende dalle componenti dello stipendio assicurabile ai
+Le riduzioni per l’abbonamento generale «adulti» ammontano alle seguenti percentuali per gli impiegati che con questo abbonamento:
 
-sensi dell’allegato 2 OPers, percepito dall’impiegato il giorno dell’esigibilità. Non si
-tiene conto dei premi di prestazione secondo l’allegato 2 lettera h OPers.101
-4 In caso di orario di lavoro irregolare o di tasso di occupazione variabile, il premio
-di fedeltà è versato corrispondentemente al tasso di occupazione medio degli ultimi
-cinque anni. Determinante per il calcolo dell’importo in contanti è lo stipendio
-annuale computato al 100 per cento al momento della esigibilità del premio.
-5 Se
+- a. effettuano fino a 59 viaggi di servizio all’anno: 25 per cento;
+- b. effettuano 60 o più viaggi di servizio all’anno: 100 per cento.[^109]
 
-al momento del versamento del premio di fedeltà il tasso di occupazione
-dell’impiegato è inferiore al suo tasso di occupazione medio degli ultimi cinque
-anni, possono essere concessi al massimo i seguenti giorni di congedo pagato:
-a.102 ...
-b.
+<sup>2bis</sup> Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e di quello di domicilio degli impiegati.[^110]
 
-11 giorni dopo dieci o quindici anni d’impiego;
+<sup>3</sup> In luogo di abbonamenti generali ai sensi del capoverso 2 lettera b, possono essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di trasporto se ciò è più vantaggioso per la Confederazione.[^111]
 
-c.
+<sup>4</sup> Per i viaggi di servizio deve essere utilizzato l’abbonamento.
 
-22 giorni dopo ulteriori cinque anni d’impiego.103
+<sup>5</sup> Agli impiegati che acquistano privatamente un abbonamento generale viene rimborsato il 15 per cento del prezzo dell’abbonamento generale «adulti».[^112]
 
-6 Il resto dei premi di fedeltà di cui al capoverso 5 è corrisposto in contanti.104
+###### Art. 54[^113]
 
-98
-99
-100
-101
-102
-103
-104
+## Sezione 7: Gestione delle idee
 
-22
+###### Art. 55 Obiettivi (art. 74 OPers)
 
-Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013
-(RU 2012 6973).
-Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4401).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Abrogata dal n. I dell’O del DFF del 7 set. 2015, con effetto dal 1° gen. 2016
-(RU 2015 3157).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
+L’obiettivo della gestione delle idee consiste nel favorire e nello sfruttare le potenzialità di creatività e di innovazione degli impiegati e delle unità organizzative, nel promuovere un modo di pensare e di agire responsabile ed efficace e contribuire in tal modo a un’attività mirata ed efficiente. Gli impiegati e i gruppi devono partecipare attivamente ai processi di cambiamento e di miglioramento. I superiori devono essere integrati nel processo di innovazione.
 
-Ordinanza sul personale federale. O del DFF
+###### Art. 56 Valore di una idea (art. 74 OPers)
 
-172.220.111.31
+<sup>1</sup> Si ritengono idee le proposte di miglioramento riguardanti il prodotto, il procedimento e il settore sociale.
 
-7 In caso di modifica del tasso di occupazione, per determinare i giorni di congedo
+<sup>2</sup> Il valore di un’idea dipende dalla sua utilità economica, dai risparmi che essa consente di ottenere, dai vantaggi che ne derivano, dalle sue possibilità di attuazione, dal suo carattere innovativo, dalla sua realizzabilità, dalla sua sostenibilità e dai costi della sua realizzazione.
 
-occorre dividere la durata complessiva dei restanti giorni di congedo del precedente
-tasso di occupazione per la durata giornaliera del lavoro prevista dal nuovo tasso di
-occupazione. Per quanto concerne il numero massimo possibile di giorni di congedo
-si applicano per analogia i capoversi 5 e 6.105
-Art. 53106
+<sup>3</sup> Il sistema dei premi deve essere trasparente e comprensibile e deve essere elaborato in modo proporzionalmente decrescente all’aumento di valore dell’idea.
 
-Abbonamento generale e abbonamento metà-prezzo delle FFS
-(art. 76 OPers)
+<sup>4</sup> L’importo massimo di un premio ammonta a 15 000 franchi.
 
-1 A partire da una durata contrattuale dell’impiego di almeno tre mesi gli impiegati
+<sup>5</sup> Per promuovere il lavoro in gruppo e i settori d’innovazione più importanti è possibile raddoppiare l’importo massimo di cui al capoverso 4.
 
-hanno diritto a:107
-a.
+<sup>6</sup> I premi e le prestazioni sono iscritti nella rubrica «retribuzione del personale» e sono a carico dell’unità organizzativa che trae beneficio dall’idea.
 
-un abbonamento metà-prezzo gratuito delle FFS; oppure
+###### Art. 57[^114] Competenze (art. 74 OPers)
 
-b.
+I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le competenze, il sistema dei premi e delle prestazioni, le competenze finanziarie e i settori d’innovazione da promuovere.
 
-un abbonamento generale «adulti» a prezzo ridotto delle FFS.
+# Capitolo 5: Obblighi del personale
 
-2 Le riduzioni per l’abbonamento generale «adulti» ammontano alle seguenti percen-
+###### Art. 58[^115]
 
-tuali per gli impiegati che con questo abbonamento:
-a.
+###### Art. 59 Alloggio di servizio (art. 90 OPers)
 
-effettuano fino a 29 viaggi di servizio all’anno: 15 per cento;
+<sup>1</sup> L’impiegato deve pagare un compenso e le spese accessorie per l’utilizzazione di un alloggio di servizio. L’importo del compenso è calcolato in base alla superficie dell’alloggio moltiplicata per il prezzo al metro quadrato. Esso viene stabilito tenendo conto del livello locale delle pigioni nonché dei vantaggi e degli svantaggi propri dell’alloggio.
 
-b.
+<sup>2</sup> Il DFF emana direttive concernenti il compenso e le spese accessorie per l’utilizzazione di un alloggio di servizio.
 
-effettuano dai 30 ai 59 viaggi di servizio all’anno: 40 per cento;
+###### Art. 60 Obbligo di fornire tutto o parte del reddito da attività a favore di terzi (art. 92 OPers)
 
-c.
+<sup>1</sup> Il reddito proveniente da attività a favore di terzi determinante per il calcolo dell’importo da versare è stabilito una volta all’anno.
 
-effettuano dai 60 agli 89 viaggi di servizio all’anno: 60 per cento;
+<sup>2</sup> Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da attività a favore di terzi. Le indennità per il rimborso delle spese non sono prese in considerazione.[^116]
 
-d.
+<sup>3</sup> L’importo da versare è dedotto, d’intesa con l’impiegato, dal suo stipendio mensile.
 
-effettuano 90 o più viaggi di servizio all’anno: 100 per cento.108
+###### Art. 61 Comportamento in caso di malattia o infortunio
 
-2bis Sono considerati viaggi di servizio ai sensi del capoverso 2 gli impieghi professionali al di fuori di un raggio di dieci chilometri in linea d’aria dal luogo di lavoro e
-di quello di domicilio degli impiegati.109
-3 In luogo di abbonamenti generali ai sensi del capoverso 2 lettere b–d, possono
+<sup>1</sup> Gli impiegati comunicano al servizio competente la loro assenza dal lavoro per malattia o infortunio.
 
-essere rilasciati eccezionalmente abbonamenti di percorso oppure altri titoli di
-trasporto se ciò è più vantaggioso per la Confederazione.
-4 Per i viaggi di servizio deve essere utilizzato l’abbonamento.
-5 Agli impiegati che acquistano privatamente un abbonamento generale a condizioni
+<sup>2</sup> In caso di assenza superiore a cinque giorni di lavoro essi forniscono un certificato medico al servizio competente. In caso di assenze ripetute per malattia tale termine può essere ridotto.
 
-più vantaggiose rispetto a quelle del capoverso 2 viene rimborsato il 5 per cento del
-prezzo dell’abbonamento generale «adulti».110
+<sup>2bis</sup> In caso di pandemie che costituiscono una minaccia per la salute pubblica, il termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce l’inizio e la fine della misura.[^117]
 
-105
-106
-107
-108
-109
-110
+<sup>2ter</sup> Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza. Se l’inabilità al lavoro dura più di cinque giorni di vacanza consecutivi, i giorni di vacanza in questione possono essere recuperati soltanto su presentazione di un certificato medico. In caso di recupero ripetuto di giorni di vacanza in seguito a malattia o infortunio questo termine può essere ridotto.[^118]
 
-Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
-Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017
-(RU 2016 4515).
-Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019
-(RU 2018 4013).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1605).
-Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta
-il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6743).
+<sup>3</sup> Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
 
-23
+<sup>4</sup> Se è prescritta una cura o un soggiorno di convalescenza l’impiegato deve presentare una domanda scritta al servizio competente. Esso allega alla richiesta in busta chiusa un corrispondente certificato all’attenzione del servizio medico oppure lo consegna direttamente a quest’ultimo.
 
-172.220.111.31
+###### Art. 62 Obbligo di annuncio
 
-Consiglio federale e Amministrazione federale
+<sup>1</sup> L’impiegato annuncia in modo veritiero alla propria unità organizzativa i dati necessari per la determinazione e il versamento delle prestazioni del datore di lavoro, in particolare il luogo di residenza, l’età dei figli e le eventuali attività retribuite a favore di terzi.
 
-Art. 54111
+<sup>2</sup> Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù dell’articolo 63 OPers, l’impiegato annuncia all’ultima unità organizzativa presso cui era impiegato gli altri redditi da attività lucrativa o rendite.[^119]
 
-Sezione 7: Gestione delle idee
-Art. 55
+<sup>3</sup> Gli impiegati devono essere informati in maniera appropriata dell’obbligo di annuncio in virtù dei capoversi 1 e 2.
 
-Obiettivi
-(art. 74 OPers)
+# Capitolo 6: Partecipazione e collaborazione con le parti sociali
 
-L’obiettivo della gestione delle idee consiste nel favorire e nello sfruttare le potenzialità di creatività e di innovazione degli impiegati e delle unità organizzative, nel
-promuovere un modo di pensare e di agire responsabile ed efficace e contribuire in
-tal modo a un’attività mirata ed efficiente. Gli impiegati e i gruppi devono partecipare attivamente ai processi di cambiamento e di miglioramento. I superiori devono essere integrati nel processo di innovazione.
-Art. 56
+###### Art. 63 Comitato di seguito delle parti sociali (art. 108 cpv. 2 OPers)
 
-Valore di una idea
-(art. 74 OPers)
+Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni riguardanti il tempo di lavoro e i congedi concernenti in particolare:
 
-1 Si ritengono idee le proposte di miglioramento riguardanti il prodotto, il procedi-
+- a. la valutazione della funzione;
+- b. lo stipendio iniziale (scarti rispetto alla media) e l’evoluzione dello stipendio;
+- c. la tutela di una certa uniformità nella struttura degli stipendi tra gli uffici federali e le unità organizzative a essi assimilabili;
+- d. il ricorso moderato alla priorità delle esigenze di servizio nel caso di orario flessibile di lavoro;
+- e. l’utilizzazione da parte del superiore di un più grande margine di apprezzamento nella concessione dei congedi.
 
-mento e il settore sociale.
-2 Il valore di un’idea dipende dalla sua utilità economica, dai risparmi che essa con-
+# Capitolo 7: Disposizioni finali
 
-sente di ottenere, dai vantaggi che ne derivano, dalle sue possibilità di attuazione,
-dal suo carattere innovativo, dalla sua realizzabilità, dalla sua sostenibilità e dai costi
-della sua realizzazione.
-3 Il sistema dei premi deve essere trasparente e comprensibile e deve essere elaborato in modo proporzionalmente decrescente all’aumento di valore dell’idea.
-4 L’importo massimo di un premio ammonta a 15 000 franchi.
-5 Per promuovere il lavoro in gruppo e i settori d’innovazione più importanti è pos-
+###### Art. 64 e 65[^120]
 
-sibile raddoppiare l’importo massimo di cui al capoverso 4.
-6 I premi e le prestazioni sono iscritti nella rubrica «retribuzione del personale» e
+###### Art. 66[^121]
 
-sono a carico dell’unità organizzativa che trae beneficio dall’idea.
-Art. 57112
+###### Art. 67[^122]
 
-Competenze
-(art. 74 OPers)
-
-I dipartimenti definiscono le categorie dei partecipanti, l’organizzazione, le competenze, il sistema dei premi e delle prestazioni, le competenze finanziarie e i settori
-d’innovazione da promuovere.
-
-111
-
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-112 Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6575).
-
-24
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-Capitolo 5: Obblighi del personale
-Art. 58113
-Art. 59
-
-Alloggio di servizio
-(art. 90 OPers)
-
-1 L’impiegato deve pagare un compenso e le spese accessorie per l’utilizzazione di
-
-un alloggio di servizio. L’importo del compenso è calcolato in base alla superficie
-dell’alloggio moltiplicata per il prezzo al metro quadrato. Esso viene stabilito tenendo conto del livello locale delle pigioni nonché dei vantaggi e degli svantaggi propri
-dell’alloggio.
-2 Il DFF emana direttive concernenti il compenso e le spese accessorie per l’utilizza-
-
-zione di un alloggio di servizio.
-Art. 60
-
-Obbligo di fornire tutto o parte del reddito da attività a favore di terzi
-(art. 92 OPers)
-
-1 Il reddito proveniente da attività a favore di terzi
-
-determinante per il calcolo
-
-dell’importo da versare è stabilito una volta all’anno.
-2 Esso corrisponde alle prestazioni in denaro, uniche o periodiche, provenienti da
-
-attività a favore di terzi. Le indennità per il rimborso delle spese non sono prese in
-considerazione.114
-3 L’importo da versare è dedotto, d’intesa con l’impiegato, dal suo stipendio men-
-
-sile.
-Art. 61
-
-Comportamento in caso di malattia o infortunio
-
-1 Gli impiegati comunicano al servizio competente la loro assenza dal lavoro per
-
-malattia o infortunio.
-2 In caso di assenza superiore a cinque giorni di lavoro essi forniscono un certificato
-medico al servizio competente. In caso di assenze ripetute per malattia tale termine
-può essere ridotto.
-2bis In caso di pandemie che costituiscono una minaccia per la salute pubblica, il
-termine di cui al capoverso 2 è prorogato a dieci giorni di lavoro. Il DFF stabilisce
-l’inizio e la fine della misura.115
-2ter Gli impiegati che in seguito a malattia o infortunio sono inabili al lavoro per
-
-almeno tre giorni di vacanza consecutivi possono recuperare i giorni di vacanza. Se
-l’inabilità al lavoro dura più di cinque giorni di vacanza consecutivi, i giorni di
-113
-
-Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-114 Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020
-(RU 2019 3811).
-115 Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4771).
-
-25
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-vacanza in questione possono essere recuperati soltanto su presentazione di un
-certificato medico. In caso di recupero ripetuto di giorni di vacanza in seguito a
-malattia o infortunio questo termine può essere ridotto.116
-3 Se il ritorno da un viaggio all’estero è reso impossibile da una malattia o da un
-infortunio un medico deve certificare la durata dell’incapacità di viaggiare.
-4 Se è prescritta una cura o un soggiorno di convalescenza l’impiegato deve presen-
-
-tare una domanda scritta al servizio competente. Esso allega alla richiesta in busta
-chiusa un corrispondente certificato all’attenzione del servizio medico oppure lo
-consegna direttamente a quest’ultimo.
-Art. 62
-
-Obbligo di annuncio
-
-1 L’impiegato annuncia in modo veritiero alla propria unità organizzativa i dati
-
-necessari per la determinazione e il versamento delle prestazioni del datore di lavoro, in particolare il luogo di residenza, l’età dei figli e le eventuali attività retribuite a
-favore di terzi.
-2 Se ha sciolto il rapporto di lavoro e riceve prestazioni in virtù dell’articolo 63 OPers, l’impiegato annuncia all’ultima unità organizzativa presso cui era
-impiegato gli altri redditi da attività lucrativa o rendite.117
-3 Gli impiegati devono essere informati in maniera appropriata dell’obbligo di
-annuncio in virtù dei capoversi 1 e 2.
-
-Capitolo 6: Partecipazione e collaborazione con le parti sociali
-Art. 63
-
-Comitato di seguito delle parti sociali
-(art. 108 cpv. 2 OPers)
-
-Il comitato di seguito osserva la prassi delle remunerazioni, come pure le questioni
-riguardanti il tempo di lavoro e i congedi concernenti in particolare:
-
-116
-
-a.
-
-la valutazione della funzione;
-
-b.
-
-lo stipendio iniziale (scarti rispetto alla media) e l’evoluzione dello stipendio;
-
-c.
-
-la tutela di una certa uniformità nella struttura degli stipendi tra gli uffici federali e le unità organizzative a essi assimilabili;
-
-d.
-
-il ricorso moderato alla priorità delle esigenze di servizio nel caso di orario
-flessibile di lavoro;
-
-e.
-
-l’utilizzazione da parte del superiore di un più grande margine di apprezzamento nella concessione dei congedi.
-
-Introdotto n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n.
-I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
-117 Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015
-(RU 2015 2249).
-
-26
-
-Ordinanza sul personale federale. O del DFF
-
-172.220.111.31
-
-Capitolo 7: Disposizioni finali
-Art. 64 e 65118
-Art. 66119
-Art. 67120
-Art. 68
-
-Entrata in vigore
+###### Art. 68 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2002.
 
-118
-
-Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-119 Abrogato dal n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto
-federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal
-1° lug. 2008 (RU 2008 2739).
-120 Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013
-(RU 2013 1605).
-
-27
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
 Allegato 1
+
 (art. 11)
 
-Indennità di residenza
-1. Principio
-La suddivisione dei luoghi di lavoro in zone per il periodo 1989–1993 rimane in
-vigore fino a nuovo avviso.
+# Indennità di residenza
+
+## 1. Principio
+
+La suddivisione dei luoghi di lavoro in zone per il periodo 1989–1993 rimane in vigore fino a nuovo avviso.
+
+## 2. Zone e importi dell’indennità di residenza
+
+| Zona 1 | 381.– |
+|---|---|
+| Zona 2 | 762.– |
+| Zona 3 | 1143.– |
+| Zona 4 | 1524.– |
+| Zona 5 | 1905.– |
+| Zona 6 | 2286.– |
+| Zona 7 | 2667.– |
+| Zona 8 | 3048.– |
+| Zona 9 | 3429.– |
+| Zona 10 | 3810.– |
+| Zona 11 | 4191.– |
+| Zona 12 | 4572.– |
+| Zona 13 | 4953.– |
+
+## 3. Elenco dei luoghi di lavoro che danno diritto all’indennità di residenza
+
+La prima parte contiene l’elenco alfabetico dei luoghi di lavoro con l’indicazione della relativa zona. L’asterisco (*) significa che un comune o una parte di comune dà diritto a un supplemento per la lontananza oppure è classificato nella zona 2 a causa della propria altitudine superiore a 1200 metri. Gli eventuali supplementi per altitudine sono compresi nella classificazione.
+
+La seconda parte contiene centri d’esercizio e parti di esercizi che continuano a formare un’unità con l’esercizio principale ma sono stati trasferiti in un’altra località per motivi geografici od organizzativi.
+
+## 4. Indennità di soggiorno all’estero per i comuni delle zone di confine all’estero
+
+- 1.
+  Gli impiegati di nazionalità svizzera che lavorano all’estero in una zona di confine ricevono un’indennità di soggiorno all’estero. Questa è composta da:
+  - a. l’indennità di residenza secondo i principi vigenti in Svizzera. La classificazione dei luoghi di lavoro nelle zone di indennità di residenza è indicata nella terza parte,
+  - b. un supplemento per le spese particolari di soggiorno all’estero in tutti i comuni della zona di confine all’estero. L’importo del supplemento è indicato nella terza parte,
+  - c. un supplemento per ogni figlio dall’inizio alla conclusione delle scuole obbligatorie. L’importo del supplemento è indicato nella terza parte.
+- 2. Gli impiegati che lavorano all’estero in una zona di confine ma sono domiciliati in Svizzera ricevono un’indennità di residenza ai sensi del numero 1 lettera a e la metà del supplemento ai sensi del numero 1 lettera b.
+- 3. Gli impiegati stranieri ricevono solamente un’indennità di residenza ai sensi del numero 1 lettera a.
+
+## Prima parte
+
+| N. Comune | Luogo di lavoro | Zona 1989 |  |
+|---|---|---|---|
+| 4551 |  | Aadorf | 3 |
+| 4001 |  | Aarau | 5 |
+| 301 |  | Aarberg | 3 |
+| 4271 |  | Aarburg | 3 |
+| 321 |  | Aarwangen | 2 |
+| 5871 |  | L’Abbaye | 2 |
+| 4221 |  | Abtwil | 0 |
+| 561 |  | Adelboden | 7 |
+| 1051 |  | Adligenswil | 4 |
+| 21 |  | Adlikon | 0 |
+| 131 |  | Adliswil | 8 |
+| 2421 |  | Aedermannsdorf | 0 |
+| 401 |  | Aefligen | 0 |
+| 731 |  | Aegerten | 4 |
+| 2801 |  | Aesch (BL) | 8 |
+| 1021 |  | Aesch (LU) | 0 |
+| 241 |  | Aesch bei Birmensdorf | 3 |
+| 2511 |  | Aeschi (SO) | 0 |
+| 562 |  | Aeschi bei Spiez | 2 |
+| 1 |  | Aeugst am Albis | 0 |
+| 4711 |  | Affeltrangen | 0 |
+| 2 |  | Affoltern am Albis | 3 |
+| 951 |  | Affoltern im Emmental | 1 |
+| 6101 |  | Agarn | 0 |
+| 5141 |  | Agno | 2 |
+| 5142 |  | Agra | 1 |
+| 5401 |  | Aigle | 3 |
+| 6601 |  | Aire-la-Ville | 5 |
+| 5061 |  | Airolo | 3 |
+| 1121 |  | Alberswil | 0 |
+| 2121 |  | Albeuve | 0 |
+| 6102 | * | Albinen | 2 |
+| 851 |  | Albligen | 1 |
+| 402 |  | Alchenstorf | 1 |
+| 5851 |  | Allaman | 0 |
+| 6771 |  | Alle | 0 |
+| 2802 |  | Allschwil | 13 |
+| 1401 |  | Alpnach | 1 |
+| 1361 |  | Alpthal | 1 |
+| 3351 |  | Alt St.Johann | 2 |
+| 1122 |  | Altbüron | 0 |
+| 1201 |  | Altdorf (UR) | 1 |
+| 1341 |  | Altendorf | 1 |
+| 2291 |  | Alterswil | 0 |
+| 4631 |  | Alterswilen | 0 |
+| 211 |  | Altikon | 0 |
+| 1123 |  | Altishofen | 0 |
+| 4641 |  | Altnau | 0 |
+| 3251 |  | Altstätten | 2 |
+| 1022 |  | Altwis | 0 |
+| 3511 |  | Alvaneu | 2 |
+| 3311 |  | Amden | 2 |
+| 4881 |  | Amlikon | 0 |
+| 2512 |  | Ammannsegg | 1 |
+| 4191 |  | Ammerswil | 0 |
+| 4461 |  | Amriswil | 3 |
+| 921 |  | Amsoldingen | 2 |
+| 3701 |  | Andeer | 0 |
+| 30 |  | Andelfingen | 0 |
+| 1202 |  | Andermatt | 5 |
+| 3441 |  | Andwil (SG) | 0 |
+| 6602 |  | Anières | 5 |
+| 2841 |  | Anwil | 0 |
+| 3101 |  | Appenzell | 1 |
+| 5421 |  | Apples | 1 |
+| 5031 |  | Aquila | 0 |
+| 6261 |  | Arbaz | 0 |
+| 5001 |  | Arbedo-Castione | 4 |
+| 2881 |  | Arboldswil | 0 |
+| 4401 |  | Arbon | 3 |
+| 381 |  | Arch | 1 |
+| 2171 |  | Arconciel | 0 |
+| 3741 |  | Ardez | 2 |
+| 6021 |  | Ardon | 0 |
+| 2821 |  | Arisdorf | 0 |
+| 4222 |  | Aristau | 0 |
+| 2803 |  | Arlesheim | 9 |
+| 5743 |  | Arnex-sur-Orbe | 0 |
+| 4061 |  | Arni (AG) | 2 |
+| 602 |  | Arni (BE) | 2 |
+| 5144 |  | Arogno | 0 |
+| 5144 | A* | Arogno-Valmara/Pugera | 1 |
+| 3921 |  | Arosa | 8 |
+| 5145 |  | Arosio | 0 |
+| 1362 |  | Arth | 2 |
+| 3801 |  | Arvigo | 0 |
+| 3801 | A* | Arvigo/Landarenca | 4 |
+| 5702 |  | Arzier | 0 |
+| 5241 |  | Arzo | 0 |
+| 5091 |  | Ascona | 7 |
+| 5511 |  | Assens | 0 |
+| 2321 |  | Attalens | 0 |
+| 1203 |  | Attinghausen | 0 |
+| 971 |  | Attiswil | 1 |
+| 3231 |  | Au (SG) | 1 |
+| 5422 |  | Aubonne | 2 |
+| 4091 |  | Auenstein | 1 |
+| 2822 |  | Augst | 3 |
+| 2001 |  | Aumont | 0 |
+| 6191 |  | Ausserberg | 1 |
+| 6051 | * | Ausserbinn | 2 |
+| 3702 | * | Ausserferrera | 2 |
+| 322 |  | Auswil | 1 |
+| 2173 |  | Autigny | 1 |
+| 6401 |  | Auvernier | 4 |
+| 4223 |  | Auw | 0 |
+| 5302 |  | Avegno | 1 |
+| 5451 |  | Avenches | 3 |
+| 3681 | * | Avers | 5 |
+| 3681 | A* | Avers-am Bach/Juf | 6 |
+| 2122 |  | Avry-devant-Pont | 0 |
+| 2174 |  | Avry-sur-Matran | 1 |
+| 6603 |  | Avully | 4 |
+| 6604 |  | Avusy | 4 |
+| 6082 |  | Ayent | 1 |
+| 6231 | * | Ayer | 3 |
+| 1701 |  | Baar | 4 |
+| 51 |  | Bachenbülach | 4 |
+| 81 |  | Bachs | 0 |
+| 3291 |  | Bad Ragaz | 2 |
+| 4021 |  | Baden | 8 |
+| 6031 |  | Bagnes | 2 |
+| 6031 | A | Bagnes/Médières | 4 |
+| 6031 | B | Bagnes/Sarreyer | 4 |
+| 6031 | C | Bagnes/Verbier-Mondzeu | 4 |
+| 6031 | D | Bagnes/Verbier-Village | 4 |
+| 5242 |  | Balerna | 3 |
+| 3232 |  | Balgach | 0 |
+| 5744 |  | Ballaigues | 0 |
+| 5423 |  | Ballens | 0 |
+| 1023 |  | Ballwil | 0 |
+| 2422 |  | Balsthal | 2 |
+| 6281 |  | Baltschieder | 0 |
+| 323 |  | Bannwil | 1 |
+| 5147 |  | Barbengo | 1 |
+| 2243 |  | Barberêche | 0 |
+| 6605 |  | Bardonnex | 9 |
+| 111 |  | Bäretswil | 1 |
+| 302 |  | Bargen (BE) | 1 |
+| 2931 |  | Bargen (SH) | 1 |
+| 403 |  | Bäriswil | 3 |
+| 2611 |  | Bärschwil | 1 |
+| 2280 |  | Bas-Vully | 0 |
+| 4531 |  | Basadingen | 1 |
+| 2701 |  | Basel | 13 |
+| 6701 |  | Bassecourt | 1 |
+| 52 |  | Bassersdorf | 7 |
+| 5703 |  | Bassins | 1 |
+| 533 |  | Bätterkinden | 3 |
+| 2471 |  | Bättwil | 2 |
+| 5745 |  | Baulmes | 1 |
+| 171 |  | Bauma | 0 |
+| 5746 |  | Bavois | 0 |
+| 6501 |  | Les Bayards | 0 |
+| 571 |  | Beatenberg | 5 |
+| 1501 |  | Beckenried | 0 |
+| 5148 |  | Bedano | 1 |
+| 5149 |  | Bedigliora | 0 |
+| 5063 | * | Bedretto | 3 |
+| 2951 |  | Beggingen | 0 |
+| 5704 |  | Begnins | 2 |
+| 2612 |  | Beinwil (SO) | 0 |
+| 4131 |  | Beinwil am See | 1 |
+| 4224 |  | Beinwil-Freiamt | 0 |
+| 2175 |  | Belfaux | 3 |
+| 2542 |  | Bellach | 3 |
+| 5452 |  | Bellerive (VD) | 0 |
+| 6606 |  | Bellevue | 8 |
+| 4022 |  | Bellikon | 0 |
+| 5002 |  | Bellinzona | 6 |
+| 732 |  | Bellmund | 3 |
+| 6052 |  | Bellwald | 2 |
+| 5581 |  | Belmont-sur-Lausanne | 7 |
+| 861 |  | Belp | 7 |
+| 862 |  | Belpberg | 1 |
+| 3312 |  | Benken (SG) | 0 |
+| 22 |  | Benken (ZH) | 0 |
+| 2882 |  | Bennwil | 0 |
+| 4225 |  | Benzenschwil | 0 |
+| 5512 |  | Bercher | 0 |
+| 3211 |  | Berg (SG) | 0 |
+| 4892 |  | Berg (TG) | 1 |
+| 23 |  | Berg am Irchel | 0 |
+| 4023 |  | Bergdietikon | 3 |
+| 3521 |  | Bergün/Bravuogn | 3 |
+| 4062 |  | Berikon | 3 |
+| 2932 |  | Beringen | 3 |
+| 4801 |  | Berlingen | 0 |
+| 351 |  | Bern | 13 |
+| 3233 |  | Berneck | 0 |
+| 6607 |  | Bernex | 9 |
+| 1081 |  | Beromünster | 3 |
+| 212 |  | Bertschikon | 0 |
+| 5243 |  | Besazio | 0 |
+| 4226 |  | Besenbüren | 0 |
+| 6171 |  | Betten | 2 |
+| 973 |  | Bettenhausen | 1 |
+| 2702 |  | Bettingen | 5 |
+| 2543 |  | Bettlach | 3 |
+| 4227 |  | Bettwil | 0 |
+| 6402 |  | Bevaix | 2 |
+| 3781 |  | Bever | 5 |
+| 682 |  | Bévilard | 0 |
+| 5402 |  | Bex | 3 |
+| 5281 |  | Biasca | 2 |
+| 2513 |  | Biberist | 5 |
+| 4002 |  | Biberstein | 2 |
+| 4722 |  | Bichelsee | 0 |
+| 5150 |  | Bidogno | 0 |
+| 371 |  | Biel (BE) | 8 |
+| 6053 | * | Biel (VS) | 2 |
+| 2805 |  | Biel-Benken | 3 |
+| 5425 |  | Bière | 3 |
+| 603 |  | Biglen | 2 |
+| 2063 |  | Billens | 0 |
+| 1602 |  | Bilten | 1 |
+| 6054 | * | Binn | 3 |
+| 2806 |  | Binningen | 12 |
+| 5151 |  | Bioggio | 2 |
+| 242 |  | Birmensdorf (ZH) | 7 |
+| 4024 |  | Birmenstorf (AG) | 0 |
+| 5153 |  | Bironico | 0 |
+| 4092 |  | Birr | 0 |
+| 4093 |  | Birrhard | 0 |
+| 4132 |  | Birrwil | 0 |
+| 2807 |  | Birsfelden | 12 |
+| 4902 |  | Birwinken | 0 |
+| 4471 |  | Bischofszell | 1 |
+| 5154 |  | Bissone | 0 |
+| 6173 |  | Bitsch | 1 |
+| 3531 | * | Bivio | 2 |
+| 6192 | * | Blatten | 2 |
+| 641 |  | Blauen | 1 |
+| 324 |  | Bleienbach | 1 |
+| 6055 | * | Blitzingen | 2 |
+| 5881 |  | Blonay | 4 |
+| 922 |  | Blumenstein | 1 |
+| 2842 |  | Böckten | 2 |
+| 5064 |  | Bodio | 0 |
+| 6702 |  | Boécourt | 0 |
+| 5705 |  | Bogis-Bossey | 2 |
+| 5155 | * | Bogno | 1 |
+| 6742 |  | Les Bois | 2 |
+| 6403 |  | Bôle | 3 |
+| 2514 |  | Bolken | 0 |
+| 352 |  | Bolligen | 13 |
+| 791 |  | Boltigen | 2 |
+| 3721 |  | Bonaduz | 0 |
+| 6774 |  | Boncourt | 0 |
+| 3771 | * | Bondo | 1 |
+| 6775 |  | Bonfol | 0 |
+| 572 |  | Bönigen | 4 |
+| 2571 |  | Boningen | 0 |
+| 4192 |  | Boniswil | 0 |
+| 3 |  | Bonstetten | 3 |
+| 82 |  | Boppelsen | 1 |
+| 5706 |  | Borex | 1 |
+| 5094 | * | Borgnone | 1 |
+| 5304 | * | Bosco/Gurin | 4 |
+| 2295 |  | Bösingen | 1 |
+| 2323 |  | Bossonnens | 0 |
+| 4228 |  | Boswil | 0 |
+| 5514 |  | Bottens | 0 |
+| 4273 |  | Bottenwil | 0 |
+| 4686 |  | Bottighofen | 1 |
+| 2808 |  | Bottmingen | 9 |
+| 4303 |  | Böttstein | 2 |
+| 6471 |  | Boudevilliers | 0 |
+| 6404 |  | Boudry | 3 |
+| 6032 |  | Bourg-St-Pierre | 2 |
+| 6502 |  | Boveresse | 0 |
+| 6131 |  | Bovernier | 0 |
+| 605 |  | Bowil | 1 |
+| 4094 |  | Bözen | 0 |
+| 3803 | * | Braggio | 4 |
+| 6103 |  | Bratsch | 0 |
+| 1603 |  | Braunwald | 3 |
+| 5158 |  | Breganzona | 8 |
+| 3981 |  | Breil/Brigels | 2 |
+| 2613 |  | Breitenbach | 0 |
+| 4063 |  | Bremgarten (AG) | 5 |
+| 353 |  | Bremgarten bei Bern | 10 |
+| 6431 |  | Les Brenets | 1 |
+| 6431 | A * | Les Brenets/Saut-Doubs | 2 |
+| 606 |  | Brenzikofen | 1 |
+| 6776 |  | Bressaucourt | 0 |
+| 5515 |  | Bretigny-sur-Morrens | 1 |
+| 2883 |  | Bretzwil | 0 |
+| 6743 |  | Les Breuleux | 2 |
+| 6432 |  | La Brévine | 1 |
+| 6432 | A * | La Brévine/l’Ecrénaz | 2 |
+| 573 |  | Brienz (BE) | 3 |
+| 574 |  | Brienzwiler | 2 |
+| 6002 |  | Brig-Glis | 4 |
+| 5096 |  | Brione sopra Minusio | 2 |
+| 642 |  | Brislach | 0 |
+| 5097 |  | Brissago | 3 |
+| 4274 |  | Brittnau | 0 |
+| 2124 |  | Broc | 2 |
+| 5305 | * | Broglio | 2 |
+| 3421 |  | Bronschhofen | 4 |
+| 4095 |  | Brugg | 4 |
+| 733 |  | Brügg | 7 |
+| 4193 |  | Brunegg | 0 |
+| 2292 |  | Brünisried | 0 |
+| 3371 |  | Brunnadern | 0 |
+| 5160 |  | Brusino-Arsizio | 0 |
+| 3551 |  | Brusio | 0 |
+| 3551 | A * | Brusio-Viano | 4 |
+| 491 |  | Brüttelen | 1 |
+| 213 |  | Brütten | 1 |
+| 2823 |  | Bubendorf | 1 |
+| 112 |  | Bubikon | 1 |
+| 24 |  | Buch am Irchel | 0 |
+| 2933 |  | Buchberg | 0 |
+| 923 |  | Buchholterberg | 1 |
+| 5623 |  | Buchillon | 0 |
+| 1052 |  | Buchrain | 2 |
+| 4003 |  | Buchs (AG) | 5 |
+| 1124 |  | Buchs (LU) | 0 |
+| 3271 |  | Buchs (SG) | 3 |
+| 83 |  | Buchs (ZH) | 3 |
+| 2843 |  | Buckten | 0 |
+| 382 |  | Büetigen | 1 |
+| 734 |  | Bühl | 1 |
+| 3021 |  | Bühler | 0 |
+| 6777 |  | Buix | 0 |
+| 53 |  | Bülach | 7 |
+| 2125 |  | Bulle | 6 |
+| 5552 |  | Bullet | 1 |
+| 4229 |  | Bünzen | 0 |
+| 1502 |  | Buochs | 1 |
+| 6193 |  | Bürchen | 2 |
+| 6778 |  | Bure | 1 |
+| 2472 |  | Büren (SO) | 0 |
+| 383 |  | Büren an der Aare | 2 |
+| 534 |  | Büren zum Hof | 1 |
+| 4133 |  | Burg (AG) | 0 |
+| 404 |  | Burgdorf | 4 |
+| 863 |  | Burgistein | 1 |
+| 4911 |  | Bürglen (TG) | 1 |
+| 1205 |  | Bürglen (UR) | 0 |
+| 1082 |  | Büron | 0 |
+| 5853 |  | Bursins | 0 |
+| 5854 |  | Burtigny | 0 |
+| 2614 |  | Büsserach | 0 |
+| 5624 |  | Bussigny-près-Lausanne | 8 |
+| 4921 |  | Bussnang | 0 |
+| 4761 |  | Busswil (TG) | 1 |
+| 384 |  | Busswil bei Büren | 2 |
+| 3391 |  | Bütschwil | 0 |
+| 6503 |  | Buttes | 0 |
+| 4064 |  | Büttikon | 0 |
+| 1083 |  | Buttisholz | 1 |
+| 4230 |  | Buttwil | 0 |
+| 2844 |  | Buus | 0 |
+| 5161 |  | Cademario | 0 |
+| 5162 |  | Cadempino | 2 |
+| 5003 |  | Cadenazzo | 1 |
+| 5163 |  | Cadro | 2 |
+| 5164 |  | Cagiallo | 1 |
+| 3922 | * | Calfreisen | 2 |
+| 5066 | * | Calpiogna | 1 |
+| 3831 |  | Cama | 0 |
+| 5165 |  | Camignolo | 0 |
+| 5004 |  | Camorino | 1 |
+| 5067 | * | Campello | 3 |
+| 5032 | * | Campo (Blenio) | 3 |
+| 5307 | * | Campo (Vallemaggia) | 4 |
+| 5307 | A * | Campo/Cimalmotto | 4 |
+| 5307 | B * | Campo/Niva | 2 |
+| 5167 |  | Canobbio | 3 |
+| 5247 |  | Capolago | 1 |
+| 5168 |  | Carabbia | 1 |
+| 5169 |  | Carabietta | 1 |
+| 5170 |  | Carona | 0 |
+| 6608 |  | Carouge (GE) | 13 |
+| 5782 |  | Carrouge (VD) | 1 |
+| 6609 |  | Cartigny | 4 |
+| 5171 |  | Caslano | 1 |
+| 3773 | * | Castasegna | 1 |
+| 5249 |  | Castel San Pietro | 3 |
+| 5249 | A * | Castel/Monte Generoso | 4 |
+| 3923 | * | Castiel | 2 |
+| 5308 |  | Cavergno | 0 |
+| 5099 |  | Cavigliano | 2 |
+| 3661 |  | Cazis | 0 |
+| 3782 |  | Celerina/Schlarigna | 8 |
+| 6610 |  | Céligny | 4 |
+| 5309 | * | Cerentino | 2 |
+| 6434 |  | Le Cerneux-Péquignot | 0 |
+| 6434 | A | Le Cerneux/Douane | 1 |
+| 2126 |  | Cerniat (FR) | 0 |
+| 6472 |  | Cernier | 0 |
+| 6472 | A * | Cernier/Montagnes de | 1 |
+| 5310 |  | Cevio | 0 |
+| 2005 |  | Châbles | 0 |
+| 6232 |  | Chalais | 0 |
+| 1702 |  | Cham | 4 |
+| 5904 |  | Chamblon | 3 |
+| 6022 |  | Chamoson | 0 |
+| 5553 |  | Champagne | 0 |
+| 6151 |  | Champéry | 2 |
+| 6611 |  | Chancy | 4 |
+| 6233 | * | Chandolin | 3 |
+| 5882 |  | Chardonne | 4 |
+| 2127 |  | Charmey | 0 |
+| 6779 |  | Charmoille | 0 |
+| 6132 |  | Charrat | 0 |
+| 5841 |  | Château-d’Oex | 6 |
+| 2325 |  | Châtel-St-Denis | 3 |
+| 2067 |  | Le Châtelard | 1 |
+| 6704 |  | Châtillon (JU) | 0 |
+| 2068 |  | Châtonnaye | 2 |
+| 6421 |  | La Chaux-de-Fonds | 8 |
+| 6435 |  | La Chaux-du-Milieu | 0 |
+| 5707 |  | Chavannes-de-Bogis | 2 |
+| 5708 |  | Chavannes-des-Bois | 2 |
+| 2069 |  | Chavannes-les-Forts | 0 |
+| 5627 |  | Chavannes-près-Renens | 13 |
+| 5749 |  | Chavornay | 2 |
+| 6612 |  | Chêne-Bougeries | 13 |
+| 6613 |  | Chêne-Bourg | 13 |
+| 2177 |  | Chénens | 0 |
+| 5872 |  | Le Chenit | 2 |
+| 5872 | A * | Le Chenit/Le Brassus-D. | 3 |
+| 6234 |  | Chermignon | 1 |
+| 6234 | A | Chermignon/Crans-Sierre | 6 |
+| 5909 |  | Cheseaux-Noréaz | 1 |
+| 5582 |  | Cheseaux-sur-Lausanne | 4 |
+| 5709 |  | Chéserex | 0 |
+| 6780 |  | Chevenez | 0 |
+| 5601 |  | Chexbres | 4 |
+| 2010 |  | Cheyres | 0 |
+| 6473 |  | Chézard-St-Martin | 0 |
+| 5250 |  | Chiasso | 5 |
+| 5069 |  | Chiggiogna | 0 |
+| 5628 |  | Chigny | 1 |
+| 6235 |  | Chippis | 1 |
+| 5070 |  | Chironico | 0 |
+| 6614 |  | Choulex | 9 |
+| 3901 |  | Chur | 6 |
+| 3911 |  | Churwalden | 2 |
+| 5174 | * | Cimadera | 1 |
+| 5175 |  | Cimo | 1 |
+| 5282 |  | Claro | 0 |
+| 6781 |  | Coeuve | 0 |
+| 6474 |  | Coffrane | 0 |
+| 5251 |  | Coldrerio | 2 |
+| 6615 |  | Collex-Bossy | 5 |
+| 6152 |  | Collombey-Muraz | 1 |
+| 6616 |  | Collonge-Bellerive | 9 |
+| 6211 |  | Collonges | 1 |
+| 6617 |  | Cologny | 10 |
+| 6406 |  | Colombier (NE) | 4 |
+| 5630 |  | Colombier (VD) | 0 |
+| 5176 |  | Comano | 3 |
+| 5815 |  | Combremont-le-Petit | 1 |
+| 5711 |  | Commugny | 3 |
+| 5100 | * | Comologno | 1 |
+| 5554 |  | Concise | 0 |
+| 6618 |  | Confignon | 8 |
+| 6023 |  | Conthey | 3 |
+| 5101 |  | Contone | 0 |
+| 5712 |  | Coppet | 3 |
+| 6705 |  | Corban | 0 |
+| 5404 |  | Corbeyrier | 1 |
+| 6407 |  | Corcelles-Cormondrèche | 3 |
+| 5785 |  | Corcelles-le-Jorat | 1 |
+| 5816 |  | Corcelles-près-Payerne | 0 |
+| 5751 |  | Corcelles-sur-Chavornay | 0 |
+| 2247 |  | Cordast | 0 |
+| 431 |  | Corgémont | 0 |
+| 2183 |  | Corminboeuf | 3 |
+| 432 |  | Cormoret | 0 |
+| 6451 |  | Cornaux | 1 |
+| 6782 |  | Cornol | 0 |
+| 2184 |  | Corpataux | 0 |
+| 5883 |  | Corseaux | 3 |
+| 6619 |  | Corsier (GE) | 7 |
+| 5884 |  | Corsier-sur-Vevey | 7 |
+| 6408 |  | Cortaillod | 3 |
+| 433 |  | Cortébert | 0 |
+| 5034 |  | Corzoneso | 0 |
+| 5477 |  | Cossonay | 2 |
+| 6504 |  | La Côte-aux-Fées | 0 |
+| 2186 |  | Cottens (FR) | 0 |
+| 6706 |  | Courchapoix | 0 |
+| 6707 |  | Courfaivre | 1 |
+| 6784 |  | Courgenay | 0 |
+| 2250 |  | Courgevaux | 0 |
+| 6708 |  | Courrendlin | 1 |
+| 6709 |  | Courroux | 2 |
+| 690 |  | Court | 1 |
+| 2253 |  | Courtaman | 0 |
+| 6785 |  | Courtedoux | 0 |
+| 434 |  | Courtelary | 1 |
+| 6786 |  | Courtemaîche | 0 |
+| 2254 |  | Courtepin | 0 |
+| 6710 |  | Courtételle | 1 |
+| 6505 |  | Couvet | 0 |
+| 6505 | A * | Couvet/Les Ruillères | 1 |
+| 5103 | * | Crana | 1 |
+| 5713 |  | Crans-près-Céligny | 4 |
+| 5714 |  | Crassier | 0 |
+| 691 |  | Crémines | 1 |
+| 5283 |  | Cresciano | 1 |
+| 2257 |  | Cressier (FR) | 0 |
+| 6452 |  | Cressier (NE) | 1 |
+| 2326 |  | Le Crêt | 1 |
+| 5583 |  | Crissier | 9 |
+| 5178 |  | Croglio | 0 |
+| 5479 |  | Cuarnens | 1 |
+| 5456 |  | Cudrefin | 0 |
+| 5104 |  | Cugnasco | 1 |
+| 2011 |  | Cugy (FR) | 0 |
+| 5516 |  | Cugy (VD) | 2 |
+| 5786 |  | Les Cullayes | 1 |
+| 5602 |  | Cully | 4 |
+| 5179 |  | Cureggia | 1 |
+| 5180 |  | Cureglia | 1 |
+| 5181 |  | Curio | 0 |
+| 25 |  | Dachsen | 1 |
+| 214 |  | Dägerlen | 0 |
+| 1125 |  | Dagmersellen | 0 |
+| 5480 |  | Daillens | 1 |
+| 1503 |  | Dallenwil | 0 |
+| 84 |  | Dällikon | 3 |
+| 5071 | * | Dalpe | 2 |
+| 2572 |  | Däniken | 3 |
+| 85 |  | Dänikon | 2 |
+| 6620 |  | Dardagny | 6 |
+| 575 |  | Därligen | 1 |
+| 761 |  | Därstetten | 1 |
+| 215 |  | Dättlikon | 0 |
+| 5182 |  | Davesco-Soragno | 2 |
+| 3851 |  | Davos | 9 |
+| 3401 |  | Degersheim | 0 |
+| 2516 |  | Deitingen | 2 |
+| 6711 |  | Delémont | 4 |
+| 2012 |  | Delley | 0 |
+| 5631 |  | Denens | 0 |
+| 5632 |  | Denges | 6 |
+| 4004 |  | Densbüren | 0 |
+| 2517 |  | Derendingen | 3 |
+| 6712 |  | Develier | 0 |
+| 2884 |  | Diegten | 2 |
+| 86 |  | Dielsdorf | 4 |
+| 762 |  | Diemtigen | 2 |
+| 2845 |  | Diepflingen | 1 |
+| 3234 |  | Diepoldsau | 0 |
+| 1053 |  | Dierikon | 3 |
+| 385 |  | Diessbach bei Büren | 2 |
+| 721 |  | Diesse | 1 |
+| 4541 |  | Diessenhofen | 2 |
+| 243 |  | Dietikon | 9 |
+| 54 |  | Dietlikon | 7 |
+| 4231 |  | Dietwil | 0 |
+| 216 |  | Dinhard | 0 |
+| 4194 |  | Dintikon | 0 |
+| 3982 |  | Disentis/Muster | 1 |
+| 3982 | A * | Disentis/Mompe-Medel | 3 |
+| 644 |  | Dittingen | 0 |
+| 3722 |  | Domat/Ems | 2 |
+| 6475 |  | Dombresson | 0 |
+| 6475 | A * | Dombresson/ Joux-du-Plane | 1 |
+| 2013 |  | Domdidier | 2 |
+| 2014 |  | Dompierre (FR) | 0 |
+| 5035 |  | Dongio | 0 |
+| 1001 |  | Doppleschwand | 0 |
+| 6212 |  | Dorénaz | 0 |
+| 26 |  | Dorf | 0 |
+| 2915 |  | Dörflingen | 2 |
+| 2473 |  | Dornach | 7 |
+| 4065 |  | Dottikon | 0 |
+| 4304 |  | Döttingen | 1 |
+| 386 |  | Dotzigen | 1 |
+| 4406 |  | Dozwil | 0 |
+| 191 |  | Dübendorf | 12 |
+| 2293 |  | Düdingen | 4 |
+| 645 |  | Duggingen | 0 |
+| 5715 |  | Duillier | 3 |
+| 2573 |  | Dulliken | 3 |
+| 113 |  | Dürnten | 3 |
+| 4134 |  | Dürrenäsch | 0 |
+| 952 |  | Dürrenroth | 1 |
+| 1126 |  | Ebersecken | 0 |
+| 1054 |  | Ebikon | 6 |
+| 3352 |  | Ebnat-Kappel | 1 |
+| 5518 |  | Echallens | 2 |
+| 5633 |  | Echandens | 6 |
+| 2131 |  | Echarlens | 0 |
+| 5634 |  | Echichens | 3 |
+| 5482 |  | Eclépens | 0 |
+| 5787 |  | Ecoteaux | 1 |
+| 5635 |  | Ecublens (VD) | 13 |
+| 2188 |  | Ecuvillens | 0 |
+| 4096 |  | Effingen | 1 |
+| 2401 |  | Egerkingen | 1 |
+| 192 |  | Egg | 3 |
+| 4066 |  | Eggenwil | 0 |
+| 6004 |  | Eggerberg | 1 |
+| 3212 |  | Eggersriet | 0 |
+| 901 |  | Eggiwil | 1 |
+| 55 |  | Eglisau | 2 |
+| 4195 |  | Egliswil | 0 |
+| 4411 |  | Egnach | 0 |
+| 1127 |  | Egolzwil | 0 |
+| 1084 |  | Eich | 0 |
+| 3252 |  | Eichberg | 0 |
+| 4161 |  | Eiken | 0 |
+| 1301 |  | Einsiedeln | 3 |
+| 6194 |  | Eischoll | 2 |
+| 217 |  | Elgg | 1 |
+| 218 |  | Ellikon an der Thur | 0 |
+| 1605 |  | Elm | 1 |
+| 219 |  | Elsau | 2 |
+| 6283 |  | Embd | 2 |
+| 56 |  | Embrach | 5 |
+| 1024 |  | Emmen | 7 |
+| 1504 |  | Emmetten | 0 |
+| 4305 |  | Endingen | 2 |
+| 1402 |  | Engelberg | 4 |
+| 1606 |  | Engi | 0 |
+| 864 |  | Englisberg | 0 |
+| 1607 |  | Ennenda | 0 |
+| 4026 |  | Ennetbaden | 8 |
+| 1505 |  | Ennetbürgen | 1 |
+| 1506 |  | Ennetmoos | 0 |
+| 2132 |  | Enney | 0 |
+| 1002 |  | Entlebuch | 2 |
+| 5584 |  | Epalinges | 8 |
+| 2189 |  | Ependes (FR) | 0 |
+| 5603 |  | Epesses | 0 |
+| 2574 |  | Eppenberg-Wöschnau | 1 |
+| 2885 |  | Eptingen | 0 |
+| 953 |  | Eriswil | 1 |
+| 924 |  | Eriz | 2 |
+| 492 |  | Erlach | 1 |
+| 4479 |  | Erlen | 0 |
+| 151 |  | Erlenbach (ZH) | 8 |
+| 763 |  | Erlenbach im Simmental | 2 |
+| 4005 |  | Erlinsbach | 3 |
+| 4646 |  | Ermatingen | 0 |
+| 1025 |  | Ermensee | 0 |
+| 6056 |  | Ernen | 1 |
+| 3331 |  | Ernetschwil | 0 |
+| 6105 | * | Erschmatt | 2 |
+| 2615 |  | Erschwil | 0 |
+| 405 |  | Ersigen | 1 |
+| 1206 |  | Erstfeld | 0 |
+| 1026 |  | Eschenbach (LU) | 0 |
+| 3332 |  | Eschenbach (SG) | 1 |
+| 4806 |  | Eschenz | 0 |
+| 692 |  | Eschert | 0 |
+| 4762 |  | Eschlikon | 1 |
+| 1003 |  | Escholzmatt | 2 |
+| 5520 |  | Essertines sur Yverdon | 0 |
+| 5856 |  | Essertines-sur-Rolle | 0 |
+| 2133 |  | Estavannens | 0 |
+| 2015 |  | Estavayer-le-Lac | 2 |
+| 5521 |  | Etagnières | 0 |
+| 5636 |  | Etoy | 1 |
+| 2809 |  | Ettingen | 4 |
+| 1128 |  | Ettiswil | 1 |
+| 4162 |  | Etzgen | 0 |
+| 2518 |  | Etziken | 0 |
+| 372 |  | Evilard | 8 |
+| 6213 |  | Evionnaz | 0 |
+| 6083 |  | Evolène | 2 |
+| 6083 | A * | Evolène/Arolla | 4 |
+| 6083 | B * | Evolène/La Sage | 3 |
+| 5716 |  | Eysins | 3 |
+| 925 |  | Fahrni | 1 |
+| 4196 |  | Fahrwangen | 0 |
+| 6789 |  | Fahy | 0 |
+| 5072 |  | Faido | 2 |
+| 3572 |  | Falera | 2 |
+| 193 |  | Fällanden | 4 |
+| 3971 |  | Fanas | 0 |
+| 5458 |  | Faoug | 0 |
+| 2192 |  | Farvagny-le-Grand | 0 |
+| 5427 |  | Féchy | 0 |
+| 172 |  | Fehraltorf | 2 |
+| 2616 |  | Fehren | 0 |
+| 4561 |  | Felben | 0 |
+| 2544 |  | Feldbrunnen-St.Niklaus | 1 |
+| 3632 | * | Feldis/Veulden | 2 |
+| 3731 |  | Felsberg | 1 |
+| 6477 |  | Fenin-Vilars-Saules | 0 |
+| 6195 |  | Ferden | 2 |
+| 662 |  | Ferenbalm | 2 |
+| 435 |  | La Ferrière | 1 |
+| 6106 | * | Feschel | 2 |
+| 2016 |  | Fétigny | 0 |
+| 27 |  | Feuerthalen | 4 |
+| 1321 |  | Feusisberg | 0 |
+| 5522 |  | Fey | 0 |
+| 3861 |  | Fideris | 0 |
+| 6057 |  | Fiesch | 1 |
+| 3522 |  | Filisur | 1 |
+| 3522 | A * | Filisur-Jenisberg | 3 |
+| 1608 |  | Filzbach | 0 |
+| 6214 |  | Finhaut | 4 |
+| 493 |  | Finsterhennen | 0 |
+| 1129 |  | Fischbach | 0 |
+| 4067 |  | Fischbach-Göslikon | 0 |
+| 114 |  | Fischenthal | 0 |
+| 4726 |  | Fischingen | 0 |
+| 4306 |  | Fisibach | 0 |
+| 4027 |  | Fislisbach | 4 |
+| 28 |  | Flaach | 0 |
+| 3951 |  | Fläsch | 0 |
+| 3402 |  | Flawil | 3 |
+| 3662 | * | Flerden | 2 |
+| 6506 |  | Fleurier | 0 |
+| 3732 |  | Flims | 2 |
+| 1207 |  | Flüelen | 0 |
+| 1004 |  | Flühli | 1 |
+| 2545 |  | Flumenthal | 0 |
+| 3292 |  | Flums | 1 |
+| 29 |  | Flurlingen | 3 |
+| 6478 |  | Fontainemelon | 0 |
+| 6479 |  | Fontaines (NE) | 0 |
+| 6479 | A * | Fontaines/Les Loges | 1 |
+| 6790 |  | Fontenais | 1 |
+| 5604 |  | Forel (Lavaux) | 1 |
+| 5717 |  | Founex | 3 |
+| 5105 | * | Frasco | 1 |
+| 4402 |  | Frasnacht | 2 |
+| 538 |  | Fraubrunnen | 2 |
+| 4566 |  | Frauenfeld | 4 |
+| 663 |  | Frauenkappelen | 4 |
+| 1322 |  | Freienbach | 3 |
+| 57 |  | Freienstein-Teufen | 0 |
+| 4028 |  | Freienwil | 0 |
+| 607 |  | Freimettigen | 1 |
+| 2824 |  | Frenkendorf | 5 |
+| 2196 |  | Fribourg | 8 |
+| 4163 |  | Frick | 1 |
+| 5523 |  | Froideville | 1 |
+| 563 |  | Frutigen | 3 |
+| 3761 |  | Ftan | 3 |
+| 3841 | * | Fuldera | 4 |
+| 2575 |  | Fulenbach | 0 |
+| 4307 |  | Full-Reuenthal | 0 |
+| 2825 |  | Füllinsdorf | 5 |
+| 6133 |  | Fully | 0 |
+| 3862 | * | Furna | 2 |
+| 5312 | * | Fusio | 4 |
+| 2901 |  | Gächlingen | 0 |
+| 4571 |  | Gachnang | 0 |
+| 781 |  | Gadmen | 2 |
+| 3022 |  | Gais | 1 |
+| 3442 |  | Gaiserwald | 5 |
+| 1342 |  | Galgenen | 1 |
+| 2259 |  | Galmiz | 0 |
+| 494 |  | Gals | 0 |
+| 6107 |  | Gampel | 0 |
+| 495 |  | Gampelen | 1 |
+| 3272 |  | Gams | 0 |
+| 5184 |  | Gandria | 2 |
+| 5184 | A | Gandria/Cantine | 2 |
+| 4164 |  | Gansingen | 0 |
+| 3403 |  | Ganterschwil | 0 |
+| 4029 |  | Gebenstorf | 2 |
+| 1027 |  | Gelfingen | 0 |
+| 865 |  | Gelterfingen | 1 |
+| 2846 |  | Gelterkinden | 3 |
+| 2474 |  | Gempen | 1 |
+| 5252 |  | Genestrerio | 1 |
+| 6621 |  | Genève | 13 |
+| 6480 |  | Les Geneveys-sur-Coffr. | 0 |
+| 6748 |  | Les Genevez (JU) | 0 |
+| 5718 |  | Genolier | 0 |
+| 6622 |  | Genthod | 8 |
+| 5185 |  | Gentilino | 3 |
+| 2519 |  | Gerlafingen | 4 |
+| 244 |  | Geroldswil | 6 |
+| 5107 |  | Gerra (Verzasca) | 0 |
+| 1311 |  | Gersau | 0 |
+| 866 |  | Gerzensee | 1 |
+| 6059 | * | Geschinen | 2 |
+| 1130 |  | Gettnau | 0 |
+| 1085 |  | Geuensee | 1 |
+| 5036 | * | Ghirone | 2 |
+| 2826 |  | Giebenach | 2 |
+| 5559 |  | Giez | 0 |
+| 2294 |  | Giffers | 0 |
+| 5857 |  | Gilly | 0 |
+| 5428 |  | Gimel | 1 |
+| 5719 |  | Gingins | 0 |
+| 5073 |  | Giornico | 0 |
+| 4165 |  | Gipf-Oberfrick | 0 |
+| 1055 |  | Gisikon | 1 |
+| 1403 |  | Giswil | 1 |
+| 5005 |  | Giubiasco | 4 |
+| 2197 |  | Givisiez | 5 |
+| 5720 |  | Givrins | 0 |
+| 5721 |  | Gland | 6 |
+| 1609 |  | Glarus | 1 |
+| 58 |  | Glattfelden | 1 |
+| 6714 |  | Glovelier | 0 |
+| 6060 | * | Gluringen | 2 |
+| 5006 |  | Gnosca | 1 |
+| 3213 |  | Goldach | 3 |
+| 3333 |  | Goldingen | 0 |
+| 5484 |  | Gollion | 1 |
+| 3334 |  | Gommiswald | 0 |
+| 326 |  | Gondiswil | 1 |
+| 3102 |  | Gonten | 0 |
+| 4135 |  | Gontenschwil | 0 |
+| 6175 | * | Goppisberg | 2 |
+| 5314 |  | Gordevio | 1 |
+| 5108 |  | Gordola | 4 |
+| 5007 |  | Gorduno | 2 |
+| 6410 |  | Gorgier | 0 |
+| 1208 |  | Göschenen | 2 |
+| 3443 |  | Gossau (SG) | 4 |
+| 115 |  | Gossau (ZH) | 2 |
+| 4651 |  | Gottlieben | 1 |
+| 5524 |  | Goumoens-la-Ville | 0 |
+| 6749 | * | Goumois | 1 |
+| 3273 |  | Grabs | 0 |
+| 6285 |  | Grächen | 3 |
+| 539 |  | Grafenried | 2 |
+| 5186 |  | Grancia | 1 |
+| 6623 |  | Le Grand-Saconnex | 13 |
+| 5817 |  | Grandcour | 0 |
+| 6792 |  | Grandfontaine | 0 |
+| 5561 |  | Grandson | 1 |
+| 694 |  | Grandval | 1 |
+| 5605 |  | Grandvaux | 3 |
+| 2134 |  | Grandvillard | 0 |
+| 2328 |  | Granges (Veveyse) | 0 |
+| 2198 |  | Granges-Paccot | 5 |
+| 5818 |  | Granges-près-Marmand | 0 |
+| 4006 |  | Gränichen | 4 |
+| 5187 |  | Gravesano | 2 |
+| 6176 | * | Greich | 2 |
+| 194 |  | Greifensee | 4 |
+| 646 |  | Grellingen | 1 |
+| 2546 |  | Grenchen | 5 |
+| 6177 |  | Grengiols | 0 |
+| 1056 |  | Greppen | 0 |
+| 5109 | * | Gresso | 1 |
+| 2576 |  | Gretzenbach | 1 |
+| 6237 |  | Grimentz | 3 |
+| 6263 |  | Grimisuat | 2 |
+| 2617 |  | Grindel | 0 |
+| 576 |  | Grindelwald | 6 |
+| 2200 |  | Grolley | 4 |
+| 6238 |  | Grône | 0 |
+| 3832 |  | Grono | 0 |
+| 303 |  | Grossaffoltern | 2 |
+| 1131 |  | Grossdietwil | 0 |
+| 608 |  | Grosshöchstetten | 2 |
+| 1086 |  | Grosswangen | 1 |
+| 3031 |  | Grub (AR) | 0 |
+| 116 |  | Grüningen | 1 |
+| 3961 |  | Grüsch | 0 |
+| 2135 |  | Gruyères | 1 |
+| 5405 |  | Gryon | 4 |
+| 841 |  | Gsteig | 3 |
+| 577 |  | Gsteigwiler | 3 |
+| 3742 | * | Guarda | 2 |
+| 5008 |  | Gudo | 1 |
+| 852 |  | Guggisberg | 1 |
+| 2136 |  | Gumefens | 0 |
+| 578 |  | Gündlischwand | 1 |
+| 2547 |  | Günsberg | 1 |
+| 4554 |  | Guntershausen bei Aadorf | 3 |
+| 2578 |  | Gunzgen | 0 |
+| 1087 |  | Gunzwil | 1 |
+| 2262 |  | Gurmels | 0 |
+| 1209 |  | Gurtnellen | 0 |
+| 867 |  | Gurzelen | 1 |
+| 782 |  | Guttannen | 1 |
+| 6108 |  | Guttet | 2 |
+| 4656 |  | Güttingen | 0 |
+| 6624 |  | Gy | 4 |
+| 579 |  | Habkern | 2 |
+| 220 |  | Hagenbuch | 0 |
+| 2579 |  | Hägendorf | 3 |
+| 3201 |  | Häggenschwil | 0 |
+| 4068 |  | Hägglingen | 1 |
+| 3941 |  | Haldenstein | 1 |
+| 2971 |  | Hallau | 1 |
+| 2971 | A * | Hallau-Wunderklingen | 2 |
+| 4197 |  | Hallwil | 0 |
+| 2520 |  | Halten | 0 |
+| 1028 |  | Hämikon | 0 |
+| 2402 |  | Härkingen | 1 |
+| 1005 |  | Hasle (LU) | 1 |
+| 406 |  | Hasle bei Burgdorf | 1 |
+| 1610 |  | Haslen | 0 |
+| 783 |  | Hasliberg | 3 |
+| 1611 |  | Hätzingen | 0 |
+| 4487 |  | Hauptwil | 0 |
+| 4 |  | Hausen am Albis | 1 |
+| 4100 |  | Hausen bei Brugg | 3 |
+| 2281 |  | Haut-Vully | 0 |
+| 6454 |  | Hauterive | 5 |
+| 2137 |  | Hauteville | 0 |
+| 6481 |  | Les Hauts-Geneveys | 0 |
+| 5 |  | Hedingen | 1 |
+| 4416 |  | Hefenhofen | 0 |
+| 3032 |  | Heiden | 2 |
+| 927 |  | Heiligenschwendi | 3 |
+| 928 |  | Heimberg | 5 |
+| 977 |  | Heimenhausen | 1 |
+| 407 |  | Heimiswil | 0 |
+| 2296 |  | Heitenried | 0 |
+| 4251 |  | Hellikon | 0 |
+| 3372 |  | Hemberg | 1 |
+| 2934 |  | Hemmental | 0 |
+| 4198 |  | Hendschiken | 0 |
+| 31 |  | Henggart | 2 |
+| 2424 |  | Herbetswil | 0 |
+| 610 |  | Herbligen | 1 |
+| 4811 |  | Herdern | 0 |
+| 6084 |  | Hérémence | 0 |
+| 6084 | A | Hérémence seulement | 3 |
+| 1507 |  | Hergiswil (NW) | 2 |
+| 1132 |  | Hergiswil bei Willisau | 1 |
+| 3001 |  | Herisau | 3 |
+| 6625 |  | Hermance | 4 |
+| 4069 |  | Hermetschwil-Staffeln | 0 |
+| 152 |  | Herrliberg | 6 |
+| 4166 |  | Herznach | 0 |
+| 979 |  | Herzogenbuchsee | 3 |
+| 221 |  | Hettlingen | 1 |
+| 436 |  | La Heutte | 0 |
+| 1088 |  | Hildisrieden | 0 |
+| 929 |  | Hilterfingen | 6 |
+| 2618 |  | Himmelried | 0 |
+| 409 |  | Hindelbank | 2 |
+| 3691 | * | Hinterrhein | 3 |
+| 117 |  | Hinwil | 2 |
+| 4007 |  | Hirschthal | 0 |
+| 132 |  | Hirzel | 0 |
+| 173 |  | Hittnau | 0 |
+| 1030 |  | Hitzkirch | 1 |
+| 1031 |  | Hochdorf | 3 |
+| 59 |  | Hochfelden | 2 |
+| 2475 |  | Hochwald | 1 |
+| 930 |  | Höfen | 1 |
+| 2476 |  | Hofstetten (SO) | 3 |
+| 222 |  | Hofstetten bei Elgg | 0 |
+| 580 |  | Hofstetten bei Brienz | 1 |
+| 1032 |  | Hohenrain | 0 |
+| 4492 |  | Hohentannen | 0 |
+| 4199 |  | Holderbank (AG) | 0 |
+| 2425 |  | Holderbank (SO) | 0 |
+| 2886 |  | Hölstein | 0 |
+| 4136 |  | Holziken | 0 |
+| 931 |  | Homberg | 1 |
+| 153 |  | Hombrechtikon | 3 |
+| 4816 |  | Homburg | 0 |
+| 133 |  | Horgen | 5 |
+| 60 |  | Höri | 3 |
+| 4421 |  | Horn | 1 |
+| 4167 |  | Hornussen | 0 |
+| 2523 |  | Horriwil | 0 |
+| 1058 |  | Horw | 7 |
+| 1210 | * | Hospental | 2 |
+| 2548 |  | Hubersdorf | 0 |
+| 4937 |  | Hugelshofen | 0 |
+| 32 |  | Humlikon | 0 |
+| 3002 |  | Hundwil | 0 |
+| 1703 |  | Hünenberg | 3 |
+| 61 |  | Hüntwangen | 0 |
+| 4200 |  | Hunzenschwil | 0 |
+| 134 |  | Hütten | 0 |
+| 87 |  | Hüttikon | 0 |
+| 4583 |  | Hüttlingen | 0 |
+| 954 |  | Huttwil | 1 |
+| 4821 |  | Hüttwilen | 0 |
+| 6239 |  | Icogne | 0 |
+| 3942 |  | Igis | 0 |
+| 3942 | A | Igis/Landquart | 2 |
+| 3574 |  | Ilanz | 2 |
+| 1363 |  | Illgau | 0 |
+| 4661 |  | Illighausen | 0 |
+| 174 |  | Illnau-Effretikon | 7 |
+| 5110 | * | Indemini | 2 |
+| 1364 |  | Ingenbohl | 2 |
+| 980 |  | Inkwil | 1 |
+| 3706 | * | Innerferrera | 4 |
+| 784 |  | Innertkirchen | 2 |
+| 496 |  | Ins | 1 |
+| 581 |  | Interlaken | 4 |
+| 5111 |  | Intragna | 0 |
+| 5111 | A * | Intragna/Rasa/Verdasio | 1 |
+| 1033 |  | Inwil | 0 |
+| 739 |  | Ipsach | 5 |
+| 5284 |  | Iragna | 0 |
+| 582 |  | Iseltwald | 1 |
+| 1211 |  | Isenthal | 0 |
+| 6134 |  | Isérables | 1 |
+| 5486 |  | L’Isle | 0 |
+| 5009 |  | Isone | 0 |
+| 2849 |  | Itingen | 3 |
+| 362 |  | Ittigen | 13 |
+| 2138 |  | Jaun | 3 |
+| 540 |  | Jegenstorf | 3 |
+| 3863 |  | Jenaz | 0 |
+| 3952 |  | Jenins | 0 |
+| 738 |  | Jens | 1 |
+| 3335 |  | Jona | 5 |
+| 4071 |  | Jonen | 1 |
+| 5885 |  | Jongny | 3 |
+| 3405 |  | Jonschwil | 0 |
+| 2081 |  | La Joux (FR) | 1 |
+| 5585 |  | Jouxtens-Mézery | 4 |
+| 6626 |  | Jussy | 4 |
+| 4252 |  | Kaiseraugst | 3 |
+| 4308 |  | Kaiserstuhl | 0 |
+| 4169 |  | Kaisten | 0 |
+| 304 |  | Kallnach | 0 |
+| 3313 |  | Kaltbrunn | 0 |
+| 4871 |  | Kaltenbach | 1 |
+| 564 |  | Kandergrund | 2 |
+| 565 |  | Kandersteg | 5 |
+| 2850 |  | Känerkinden | 0 |
+| 2580 |  | Kappel (SO) | 3 |
+| 6 |  | Kappel am Albis | 0 |
+| 305 |  | Kappelen | 1 |
+| 869 |  | Kaufdorf | 1 |
+| 870 |  | Kehrsatz | 9 |
+| 411 |  | Kernenried | 0 |
+| 1404 |  | Kerns | 1 |
+| 2265 |  | Kerzers | 4 |
+| 4426 |  | Kesswil | 0 |
+| 2403 |  | Kestenholz | 0 |
+| 2492 |  | Kienberg | 0 |
+| 611 |  | Kiesen | 1 |
+| 135 |  | Kilchberg (ZH) | 8 |
+| 4030 |  | Killwangen | 5 |
+| 6197 |  | Kippel | 2 |
+| 412 |  | Kirchberg (BE) | 2 |
+| 3392 |  | Kirchberg (SG) | 2 |
+| 872 |  | Kirchdorf (BE) | 0 |
+| 873 |  | Kirchenthurnen | 1 |
+| 4275 |  | Kirchleerau | 0 |
+| 354 |  | Kirchlindach | 7 |
+| 33 |  | Kleinandelfingen | 0 |
+| 328 |  | Kleindietwil | 1 |
+| 2619 |  | Kleinlützel | 0 |
+| 4309 |  | Klingnau | 1 |
+| 3871 |  | Klosters-Serneus | 4 |
+| 62 |  | Kloten | 10 |
+| 7 |  | Knonau | 0 |
+| 1089 |  | Knutwil | 1 |
+| 4310 |  | Koblenz | 2 |
+| 4276 |  | Kölliken | 0 |
+| 355 |  | Köniz | 10 |
+| 355 | A | Köniz-Dorf | 13 |
+| 355 | B | Köniz-Liebefeld | 13 |
+| 355 | C | Köniz-Niederwangen | 8 |
+| 355 | D | Köniz-Oberwangen | 6 |
+| 355 | E | Köniz-Schliern | 12 |
+| 355 | F | Köniz-Spiegel | 13 |
+| 355 | G | Köniz-Wabern | 13 |
+| 355 | H | Köniz übrige Gemeinde | 5 |
+| 612 |  | Konolfingen | 3 |
+| 413 |  | Koppigen | 1 |
+| 1133 |  | Kottwil | 0 |
+| 566 |  | Krattigen | 1 |
+| 414 |  | Krauchthal | 1 |
+| 4671 |  | Kreuzlingen | 5 |
+| 666 |  | Kriechenwil | 1 |
+| 2525 |  | Kriegstetten | 0 |
+| 1059 |  | Kriens | 8 |
+| 3354 |  | Krummenau | 1 |
+| 3882 |  | Küblis | 0 |
+| 4031 |  | Künten | 0 |
+| 154 |  | Küsnacht (ZH) | 8 |
+| 1331 |  | Küssnacht am Rigi | 1 |
+| 4008 |  | Küttigen | 4 |
+| 2453 |  | Kyburg-Buchegg | 0 |
+| 3575 |  | Laax | 1 |
+| 1344 |  | Lachen | 1 |
+| 6627 |  | Laconnex | 4 |
+| 3576 | * | Ladir | 2 |
+| 6750 |  | Lajoux (JU) | 0 |
+| 6286 |  | Lalden | 0 |
+| 722 |  | Lamboing | 0 |
+| 5189 |  | Lamone | 2 |
+| 2887 |  | Lampenberg | 0 |
+| 6628 |  | Lancy | 13 |
+| 6455 |  | Le Landeron | 1 |
+| 613 |  | Landiswil | 1 |
+| 4687 |  | Landschlacht | 2 |
+| 2888 |  | Langenbruck | 1 |
+| 2550 |  | Langendorf | 3 |
+| 329 |  | Langenthal | 4 |
+| 136 |  | Langnau am Albis | 5 |
+| 1134 |  | Langnau bei Reiden | 0 |
+| 902 |  | Langnau im Emmental | 4 |
+| 4678 |  | Langrickenbach | 0 |
+| 3924 | * | Langwies | 2 |
+| 3924 | A * | Langwies/Sapün/Fondei | 3 |
+| 3513 |  | Lantsch/Lenz | 2 |
+| 842 |  | Lauenen | 2 |
+| 1365 |  | Lauerz | 0 |
+| 2852 |  | Läufelfingen | 0 |
+| 647 |  | Laufen | 3 |
+| 34 |  | Laufen-Uhwiesen | 2 |
+| 4170 |  | Laufenburg | 1 |
+| 667 |  | Laupen | 2 |
+| 2426 |  | Laupersdorf | 0 |
+| 903 |  | Lauperswil | 1 |
+| 5586 |  | Lausanne | 13 |
+| 2828 |  | Lausen | 5 |
+| 584 |  | Lauterbrunnen | 3 |
+| 584 | A | Lauterbrunnen-Mürren | 6 |
+| 584 | B | Lauterbrunnen-Wengen | 6 |
+| 5112 |  | Lavertezzo | 0 |
+| 5406 |  | Lavey-Morcles | 3 |
+| 5406 | A * | Lavey/Morcles seul | 5 |
+| 5637 |  | Lavigny | 0 |
+| 3743 | * | Lavin | 2 |
+| 6061 |  | Lax | 1 |
+| 4311 |  | Leibstadt | 0 |
+| 4137 |  | Leimbach (AG) | 0 |
+| 330 |  | Leimiswil | 1 |
+| 585 |  | Leissigen | 1 |
+| 4312 |  | Lengnau (AG) | 1 |
+| 387 |  | Lengnau (BE) | 4 |
+| 792 |  | Lenk | 6 |
+| 6240 |  | Lens | 1 |
+| 2202 |  | Lentigny | 0 |
+| 4201 |  | Lenzburg | 2 |
+| 4313 |  | Leuggern | 1 |
+| 6110 |  | Leuk | 1 |
+| 6111 |  | Leukerbad | 4 |
+| 4138 |  | Leutwil | 0 |
+| 388 |  | Leuzigen | 0 |
+| 5407 |  | Leysin | 7 |
+| 6135 |  | Leytron | 0 |
+| 3374 |  | Lichtensteig | 0 |
+| 6033 |  | Liddes | 2 |
+| 2269 |  | Liebistorf | 0 |
+| 648 |  | Liesberg | 0 |
+| 2829 |  | Liestal | 6 |
+| 5873 |  | Le Lieu | 2 |
+| 5873 | A * | Le Lieu/ Charbonnières-D. | 2 |
+| 740 |  | Ligerz | 3 |
+| 6456 |  | Lignières | 0 |
+| 5253 |  | Ligornetto | 1 |
+| 542 |  | Limpach | 1 |
+| 176 |  | Lindau | 0 |
+| 614 |  | Linden | 1 |
+| 5315 | * | Linescio | 1 |
+| 1613 |  | Linthal | 1 |
+| 1060 | A | Littau/Reussbühl | 8 |
+| 5113 |  | Locarno | 8 |
+| 6436 |  | Le Locle | 6 |
+| 5285 |  | Lodrino | 2 |
+| 3707 | * | Lohn (GR) | 3 |
+| 2917 |  | Lohn (SH) | 0 |
+| 2526 |  | Lohn (SO) | 1 |
+| 2903 |  | Löhningen | 0 |
+| 4738 |  | Lommis | 0 |
+| 2551 |  | Lommiswil | 1 |
+| 5638 |  | Lonay | 4 |
+| 5190 |  | Lopagno | 1 |
+| 5115 |  | Losone | 5 |
+| 3821 |  | Lostallo | 0 |
+| 2493 |  | Lostorf | 3 |
+| 331 |  | Lotzwil | 2 |
+| 3842 | * | Lü | 4 |
+| 5675 |  | Lucens | 1 |
+| 1614 |  | Luchsingen | 1 |
+| 1614 | A | Luchsingen-Augwil | 3 |
+| 63 |  | Lufingen | 1 |
+| 63 | A | Lufingen-Augwil | 3 |
+| 5191 |  | Lugaggia | 1 |
+| 5192 |  | Lugano | 10 |
+| 5639 |  | Lully (VD) | 1 |
+| 3595 |  | Lumbrein | 2 |
+| 3595 | A * | Lumbrein-Surin | 3 |
+| 5010 |  | Lumino | 2 |
+| 1405 |  | Lungern | 0 |
+| 4104 |  | Lupfig | 0 |
+| 2830 |  | Lupsingen | 1 |
+| 497 |  | Lüscherz | 1 |
+| 2454 |  | Lüsslingen | 0 |
+| 2083 |  | Lussy (FR) | 0 |
+| 5640 |  | Lussy-sur-Morges | 0 |
+| 2527 |  | Luterbach | 3 |
+| 2455 |  | Lüterkofen-Ichertswil | 0 |
+| 1135 |  | Luthern | 0 |
+| 3393 |  | Lütisburg | 0 |
+| 5606 |  | Lutry | 8 |
+| 586 |  | Lütschental | 1 |
+| 955 |  | Lützelflüh | 1 |
+| 3033 |  | Lutzenberg | 0 |
+| 3891 |  | Luzein | 0 |
+| 1061 |  | Luzern | 8 |
+| 306 |  | Lyss | 6 |
+| 415 |  | Lyssach | 0 |
+| 332 |  | Madiswil | 1 |
+| 3783 |  | Madulain | 3 |
+| 5116 |  | Magadino | 1 |
+| 4253 |  | Magden | 0 |
+| 4032 |  | Mägenwil | 0 |
+| 5317 |  | Maggia | 0 |
+| 5193 |  | Magliaso | 1 |
+| 3953 |  | Maienfeld | 1 |
+| 2853 |  | Maisprach | 0 |
+| 3926 |  | Maladers | 0 |
+| 3954 |  | Malans | 0 |
+| 3912 |  | Malix | 0 |
+| 697 |  | Malleray | 1 |
+| 1062 |  | Malters | 2 |
+| 5041 |  | Malvaglia | 0 |
+| 5 |  | Männedorf | 5 |
+| 2026 |  | Mannens-Grandsivaz | 0 |
+| 5194 |  | Manno | 2 |
+| 1006 |  | Marbach (LU) | 0 |
+| 3253 |  | Marbach (SG) | 0 |
+| 6457 |  | Marin-Epagnier | 5 |
+| 2206 |  | Marly | 5 |
+| 3533 | * | Marmorera | 2 |
+| 5195 |  | Maroggia | 0 |
+| 2140 |  | Marsens | 0 |
+| 4941 |  | Märstetten | 0 |
+| 35 |  | Marthalen | 0 |
+| 6136 |  | Martigny | 3 |
+| 6137 |  | Martigny-Combe | 0 |
+| 6178 | * | Martisberg | 2 |
+| 8 |  | Maschwanden | 0 |
+| 6085 | * | Mase | 2 |
+| 5196 |  | Massagno | 8 |
+| 6215 |  | Massongex | 1 |
+| 2086 |  | Massonnens | 1 |
+| 3943 |  | Mastrils | 0 |
+| 5919 |  | Mathod | 0 |
+| 3708 | * | Mathon | 2 |
+| 2208 |  | Matran | 2 |
+| 1615 |  | Matt | 0 |
+| 587 |  | Matten bei Interlaken | 4 |
+| 543 |  | Mattstetten | 3 |
+| 2427 |  | Matzendorf | 0 |
+| 4591 |  | Matzingen | 0 |
+| 1091 |  | Mauensee | 0 |
+| 195 |  | Maur | 4 |
+| 5011 |  | Medeglia | 0 |
+| 3983 |  | Medel (Lucmagn) | 2 |
+| 3983 | A * | Medel (Lucmagn) Platta | 3 |
+| 3692 | * | Medels im Rheinwald | 3 |
+| 1063 |  | Meggen | 6 |
+| 1064 |  | Meierskappel | 1 |
+| 307 |  | Meikirch | 6 |
+| 156 |  | Meilen | 6 |
+| 6629 |  | Meinier | 9 |
+| 390 |  | Meinisberg | 1 |
+| 785 |  | Meiringen | 4 |
+| 4202 |  | Meisterschwanden | 0 |
+| 5197 |  | Melano | 0 |
+| 333 |  | Melchnau | 1 |
+| 5198 |  | Melide | 2 |
+| 4033 |  | Mellingen | 1 |
+| 3293 |  | Mels | 1 |
+| 2620 |  | Meltingen | 0 |
+| 5254 |  | Mendrisio | 4 |
+| 4139 |  | Menziken | 2 |
+| 1704 |  | Menzingen | 2 |
+| 1136 |  | Menznau | 0 |
+| 5318 | * | Menzonio | 2 |
+| 4234 |  | Merenschwand | 0 |
+| 2936 |  | Merishausen | 0 |
+| 6715 |  | Mervelier | 0 |
+| 741 |  | Merzligen | 1 |
+| 3822 |  | Mesocco | 0 |
+| 3822 | A * | Mesocco/San Bernardino | 3 |
+| 2457 |  | Messen | 0 |
+| 9 |  | Mettmenstetten | 1 |
+| 2477 |  | Metzerlen | 1 |
+| 5489 |  | Mex (VD) | 1 |
+| 2271 |  | Meyriez | 0 |
+| 6630 |  | Meyrin | 13 |
+| 2087 |  | Mézières (FR) | 0 |
+| 5791 |  | Mézières (VD) | 1 |
+| 5199 |  | Mezzovico-Vira | 0 |
+| 2088 |  | Middes | 0 |
+| 6794 |  | Miécourt | 0 |
+| 6241 |  | Miège | 0 |
+| 5723 |  | Mies | 3 |
+| 5118 |  | Minusio | 8 |
+| 615 |  | Mirchel | 1 |
+| 2272 |  | Misery | 0 |
+| 1616 |  | Mitlödi | 0 |
+| 3406 |  | Mogelsberg | 0 |
+| 4254 |  | Möhlin | 2 |
+| 6242 |  | Mollens (VS) | 0 |
+| 1617 |  | Mollis | 1 |
+| 3502 | * | Mon | 2 |
+| 196 |  | Mönchaltorf | 2 |
+| 5587 |  | Le Mont-sur-Lausanne | 8 |
+| 5859 |  | Mont-sur-Rolle | 1 |
+| 5201 |  | Montagnola | 2 |
+| 2028 |  | Montagny-la-Ville | 0 |
+| 2029 |  | Montagny-les-Monts | 0 |
+| 5922 |  | Montagny-près-Yverdon | 1 |
+| 6243 |  | Montana | 2 |
+| 6243 | A | Montana-Station | 6 |
+| 6243 | B | Montana-Village | 6 |
+| 5756 |  | Montcherand | 0 |
+| 5013 |  | Monte Carasso | 4 |
+| 5202 |  | Monteggio | 0 |
+| 2032 |  | Montet (Broye) | 0 |
+| 6751 |  | Montfaucon | 0 |
+| 4106 |  | Mönthal | 0 |
+| 6153 |  | Monthey | 3 |
+| 6482 |  | Montmollin | 0 |
+| 5792 |  | Montpreveyres | 1 |
+| 5886 |  | Montreux | 8 |
+| 5492 |  | Montricher | 0 |
+| 6717 |  | Montsevelier | 0 |
+| 4277 |  | Moosleerau | 0 |
+| 544 |  | Moosseedorf | 7 |
+| 5257 |  | Morbio Inferiore | 4 |
+| 5258 |  | Morbio Superiore | 1 |
+| 5203 |  | Morcote | 0 |
+| 6179 |  | Mörel | 1 |
+| 5642 |  | Morges | 7 |
+| 742 |  | Mörigen | 2 |
+| 4203 |  | Möriken-Wildegg | 2 |
+| 3596 | * | Morissen | 2 |
+| 2143 |  | Morlon | 0 |
+| 5527 |  | Morrens (VD) | 2 |
+| 1366 |  | Morschach | 0 |
+| 3214 |  | Mörschwil | 2 |
+| 3394 |  | Mosnang | 1 |
+| 6507 |  | Môtiers (NE) | 0 |
+| 5678 |  | Moudon | 3 |
+| 700 |  | Moutier | 3 |
+| 6718 |  | Movelier | 0 |
+| 5259 | * | Muggio | 1 |
+| 4009 |  | Muhen | 0 |
+| 4235 |  | Mühlau | 0 |
+| 6062 | * | Mühlebach | 2 |
+| 668 |  | Mühleberg | 2 |
+| 1618 |  | Mühlehorn | 0 |
+| 4278 |  | Mühlethal | 1 |
+| 876 |  | Mühlethurnen | 1 |
+| 3534 | * | Mulegns | 2 |
+| 4831 |  | Müllheim | 0 |
+| 4107 |  | Mülligen | 0 |
+| 2428 |  | Mümliswil-Ramiswil | 0 |
+| 4255 |  | Mumpf | 0 |
+| 546 | A | Münchenbuchsee/ Zollikofen Station | 12 |
+| 546 |  | Münchenbuchsee | 8 |
+| 2810 |  | Münchenstein | 12 |
+| 669 |  | Münchenwiler | 1 |
+| 547 |  | Münchringen | 0 |
+| 4172 |  | Münchwilen (AG) | 0 |
+| 4746 |  | Münchwilen (TG) | 0 |
+| 6006 |  | Mund | 2 |
+| 616 |  | Münsingen | 7 |
+| 6063 |  | Münster (VS) | 2 |
+| 2274 |  | Muntelier | 1 |
+| 498 |  | Müntschemier | 1 |
+| 3202 |  | Muolen | 0 |
+| 1367 |  | Muotathal | 0 |
+| 1367 | A | Muotathal/Bisistal | 1 |
+| 5120 |  | Muralto | 8 |
+| 4279 |  | Murgenthal | 2 |
+| 4236 |  | Muri (AG) | 2 |
+| 356 |  | Muri bei Bern | 10 |
+| 6753 |  | Muriaux | 0 |
+| 2034 |  | Murist | 0 |
+| 2275 |  | Murten | 5 |
+| 3843 | * | Müstair | 4 |
+| 3503 | * | Mutten | 2 |
+| 2811 |  | Muttenz | 12 |
+| 5205 |  | Muzzano | 1 |
+| 1619 |  | Näfels | 0 |
+| 6007 |  | Naters | 4 |
+| 6086 |  | Nax | 2 |
+| 1137 |  | Nebikon | 1 |
+| 88 |  | Neerach | 1 |
+| 223 |  | Neftenbach | 3 |
+| 5206 |  | Neggio | 1 |
+| 2144 |  | Neirivue | 0 |
+| 6024 |  | Nendaz | 1 |
+| 6024 | A | Nendaz (Basse) | 2 |
+| 6024 | B | Nendaz (Haute) | 3 |
+| 2459 |  | Nennigkofen | 0 |
+| 3355 |  | Nesslau | 1 |
+| 1620 |  | Netstal | 0 |
+| 6458 |  | Neuchâtel | 7 |
+| 1092 |  | Neudorf | 0 |
+| 2404 |  | Neuendorf | 0 |
+| 670 |  | Neuenegg | 3 |
+| 670 | A | Neuenegg-Thörishaus | 5 |
+| 4034 |  | Neuenhof | 6 |
+| 1093 |  | Neuenkirch | 0 |
+| 2937 |  | Neuhausen am Rheinfall | 5 |
+| 1705 |  | Neuheim | 3 |
+| 4498 |  | Neukirch an der Thur | 0 |
+| 2904 |  | Neunkirch | 0 |
+| 723 |  | La Neuveville | 3 |
+| 2211 |  | Neyruz (FR) | 2 |
+| 743 |  | Nidau | 8 |
+| 981 |  | Niederbipp | 2 |
+| 2405 |  | Niederbuchsiten | 0 |
+| 3422 |  | Niederbüren | 0 |
+| 2891 |  | Niederdorf | 0 |
+| 2494 |  | Niedererlinsbach | 2 |
+| 6198 |  | Niedergesteln | 0 |
+| 89 |  | Niederglatt | 4 |
+| 2495 |  | Niedergösgen | 2 |
+| 90 |  | Niederhasli | 4 |
+| 3423 |  | Niederhelfenschwil | 0 |
+| 617 |  | Niederhünigen | 1 |
+| 4204 |  | Niederlenz | 1 |
+| 877 |  | Niedermuhlern | 1 |
+| 4596 |  | Niederneunforn | 0 |
+| 982 |  | Niederönz | 2 |
+| 588 |  | Niederried bei Interlaken | 1 |
+| 4035 |  | Niederrohrdorf | 3 |
+| 1622 |  | Niederurnen | 1 |
+| 6064 | * | Niederwald | 2 |
+| 91 |  | Niederweningen | 0 |
+| 618 |  | Niederwichtrach | 1 |
+| 4072 |  | Niederwil (AG) | 0 |
+| 2552 |  | Niederwil (SO) | 0 |
+| 724 |  | Nods | 0 |
+| 6508 |  | Noiraigue | 0 |
+| 6754 |  | Le Noirmont | 2 |
+| 2213 |  | Noréaz | 0 |
+| 1094 |  | Nottwil | 2 |
+| 5207 |  | Novaggio | 1 |
+| 5260 |  | Novazzano | 1 |
+| 5408 |  | Noville | 1 |
+| 3693 | * | Nufenen | 3 |
+| 2478 |  | Nuglar-St. Pantaleon | 0 |
+| 2621 |  | Nunningen | 1 |
+| 64 |  | Nürensdorf | 4 |
+| 5724 |  | Nyon | 9 |
+| 1706 |  | Oberägeri | 1 |
+| 357 |  | Oberbalm | 1 |
+| 983 |  | Oberbipp | 1 |
+| 4108 |  | Oberbözberg | 0 |
+| 2406 |  | Oberbuchsiten | 1 |
+| 3424 |  | Oberbüren | 1 |
+| 418 |  | Oberburg | 3 |
+| 619 |  | Oberdiessbach | 1 |
+| 2892 |  | Oberdorf (BL) | 1 |
+| 1508 |  | Oberdorf (NW) | 0 |
+| 2553 |  | Oberdorf (SO) | 1 |
+| 3111 |  | Oberegg | 1 |
+| 4036 |  | Oberehrendingen | 2 |
+| 65 |  | Oberembrach | 1 |
+| 6112 | * | Oberems | 2 |
+| 245 |  | Oberengstringen | 7 |
+| 4010 |  | Oberentfelden | 4 |
+| 2496 |  | Obererlinsbach | 1 |
+| 4109 |  | Oberflachs | 0 |
+| 2528 |  | Obergerlafingen | 0 |
+| 6065 | * | Obergesteln | 2 |
+| 92 |  | Oberglatt | 5 |
+| 2497 |  | Obergösgen | 3 |
+| 2972 |  | Oberhallau | 0 |
+| 3375 |  | Oberhelfenschwil | 0 |
+| 4173 |  | Oberhof | 0 |
+| 934 |  | Oberhofen am Thunersee | 5 |
+| 1368 |  | Oberiberg | 1 |
+| 1095 |  | Oberkirch | 1 |
+| 4140 |  | Oberkulm | 0 |
+| 935 |  | Oberlangenegg | 1 |
+| 4073 |  | Oberlunkhofen | 0 |
+| 4256 |  | Obermumpf | 0 |
+| 984 |  | Oberönz | 2 |
+| 589 |  | Oberried am Brienzersee | 1 |
+| 137 |  | Oberrieden | 6 |
+| 3254 |  | Oberriet (SG) | 1 |
+| 4037 |  | Oberrohrdorf | 2 |
+| 4237 |  | Oberrüti | 0 |
+| 3612 |  | Obersaxen | 2 |
+| 2298 |  | Oberschrot | 0 |
+| 4038 |  | Obersiggenthal | 5 |
+| 36 |  | Oberstammheim | 0 |
+| 334 |  | Obersteckholz | 1 |
+| 620 |  | Oberthal | 1 |
+| 1623 |  | Oberurnen | 2 |
+| 3407 |  | Oberuzwil | 2 |
+| 6066 | * | Oberwald | 2 |
+| 93 |  | Oberweningen | 1 |
+| 621 |  | Oberwichtrach | 2 |
+| 4074 |  | Oberwil (AG) | 2 |
+| 2812 |  | Oberwil (BL) | 8 |
+| 391 |  | Oberwil bei Büren | 1 |
+| 766 |  | Oberwil im Simmental | 1 |
+| 10 |  | Obfelden | 0 |
+| 1624 |  | Obstalden | 0 |
+| 985 |  | Ochlenberg | 1 |
+| 6798 |  | Ocourt | 0 |
+| 6798 | A | Ocourt/Montvoie/ La Motte | 1 |
+| 2529 |  | Oekingen | 0 |
+| 2407 |  | Oensingen | 3 |
+| 4175 |  | Oeschgen | 0 |
+| 157 |  | Oetwil am See | 2 |
+| 246 |  | Oetwil an der Limmat | 5 |
+| 4280 |  | Oftringen | 3 |
+| 5043 |  | Olivone | 0 |
+| 5409 |  | Ollon | 2 |
+| 5409 | A | Ollon/Arveyes | 4 |
+| 5409 | B | Ollon/Chesières | 4 |
+| 5409 | C | Ollon/Villars | 4 |
+| 4257 |  | Olsberg | 0 |
+| 2581 |  | Olten | 5 |
+| 2855 |  | Oltingen | 0 |
+| 6631 |  | Onex | 13 |
+| 2215 |  | Onnens (FR) | 0 |
+| 66 |  | Opfikon | 9 |
+| 622 |  | Oppligen | 1 |
+| 5757 |  | Orbe | 3 |
+| 5208 |  | Origlio | 1 |
+| 2856 |  | Ormalingen | 2 |
+| 5410 |  | Ormont-Dessous | 2 |
+| 5410 | A | Ormont-Dessous/ Comballaz | 3 |
+| 5410 | B | Ormont-Dessous/Forclaz | 3 |
+| 5410 | C | Ormont-Dessous/Mosses | 3 |
+| 5411 |  | Ormont-Dessus | 2 |
+| 5793 |  | Oron-la-Ville | 0 |
+| 744 |  | Orpund | 8 |
+| 5121 |  | Orselina | 6 |
+| 6034 |  | Orsières | 2 |
+| 6034 | A | Orsières/Champex | 4 |
+| 438 |  | Orvin | 0 |
+| 5286 |  | Osogna | 1 |
+| 37 |  | Ossingen | 0 |
+| 363 |  | Ostermundigen | 13 |
+| 94 |  | Otelfingen | 1 |
+| 4205 |  | Othmarsingen | 1 |
+| 11 |  | Ottenbach | 1 |
+| 5529 |  | Oulens-sous-Echallens | 0 |
+| 3928 | * | Pagig | 2 |
+| 5530 |  | Pailly | 1 |
+| 5122 | * | Palagnedra | 1 |
+| 5795 |  | Palézieux | 2 |
+| 5209 |  | Pambio-Noranco | 1 |
+| 5494 |  | Pampigny | 1 |
+| 2145 |  | Le Pâquier (FR) | 1 |
+| 5210 |  | Paradiso | 10 |
+| 3913 | * | Parpan | 2 |
+| 3634 |  | Paspels | 0 |
+| 5588 |  | Paudex | 8 |
+| 5822 |  | Payerne | 5 |
+| 5211 |  | Pazzallo | 1 |
+| 5320 | * | Peccia | 2 |
+| 3929 | * | Peist | 2 |
+| 5495 |  | Penthalaz | 2 |
+| 5496 |  | Penthaz | 2 |
+| 6632 |  | Perly-Certoux | 9 |
+| 701 |  | Perrefitte | 0 |
+| 5860 |  | Perroy | 0 |
+| 5076 |  | Personico | 0 |
+| 439 |  | Péry | 1 |
+| 6412 |  | Peseux | 4 |
+| 3294 |  | Pfäfers | 1 |
+| 3294 | A | Pfäfers-Margrethenberg | 4 |
+| 177 |  | Pfäffikon | 4 |
+| 1139 |  | Pfaffnau | 1 |
+| 1096 |  | Pfeffikon | 0 |
+| 2813 |  | Pfeffingen | 3 |
+| 224 |  | Pfungen | 3 |
+| 4837 |  | Pfyn | 0 |
+| 5014 |  | Pianezzo | 1 |
+| 392 |  | Pieterlen | 3 |
+| 3613 | * | Pigniu/Panix | 3 |
+| 2299 | A | Plaffeien/Schwarzsee | 2 |
+| 6633 |  | Plan-les-Ouates | 10 |
+| 2300 |  | Plasselb | 0 |
+| 6719 |  | Pleigne | 1 |
+| 6719 | A * | Pleigne/Lucelle | 2 |
+| 5532 |  | Poliez-le-Grand | 0 |
+| 5533 |  | Poliez-Pittet | 0 |
+| 5077 |  | Pollegio | 0 |
+| 5497 |  | Pompaples | 0 |
+| 5926 |  | Pomy | 0 |
+| 2147 |  | Pont-la-Ville | 0 |
+| 5212 |  | Ponte Capriasca | 1 |
+| 5213 |  | Ponte Tresa | 3 |
+| 2217 |  | Ponthaux | 0 |
+| 3784 |  | Pontresina | 8 |
+| 3784 | A * | Pontresina/Bernina-Suot | 9 |
+| 6437 |  | Les Ponts-de-Martel | 1 |
+| 6800 |  | Porrentruy | 4 |
+| 745 |  | Port | 7 |
+| 6154 |  | Port-Valais | 2 |
+| 5214 |  | Porza | 1 |
+| 3561 |  | Poschiavo | 1 |
+| 3561 | A * | Poschiavo-la Motta | 4 |
+| 3561 | B * | Poschiavo-la Rösa | 3 |
+| 3561 | C * | Poschiavo-Osp. Bernina | 3 |
+| 3561 | D * | Poschiavo-Sfazu | 3 |
+| 2219 |  | Posieux | 4 |
+| 5725 |  | Prangins | 4 |
+| 2220 |  | Praroman | 0 |
+| 5078 |  | Prato (Leventina) | 1 |
+| 5321 | * | Prato-Sornico | 2 |
+| 2831 |  | Pratteln | 9 |
+| 5215 |  | Pregassona | 8 |
+| 6634 |  | Pregny-Chambesy | 10 |
+| 725 |  | Prêles | 0 |
+| 5015 |  | Preonzo | 0 |
+| 6635 |  | Presinge | 4 |
+| 5643 |  | Préverenges | 5 |
+| 2221 |  | Prez-vers-Noréaz | 0 |
+| 5589 |  | Prilly | 13 |
+| 5607 |  | Puidoux | 3 |
+| 5590 |  | Pully | 13 |
+| 3785 |  | La Punt-Chamues-ch | 3 |
+| 6636 |  | Puplinge | 9 |
+| 5216 |  | Pura | 1 |
+| 3295 |  | Quarten | 2 |
+| 3295 | A * | Quarten-Quinten | 3 |
+| 5079 |  | Quinto | 2 |
+| 309 |  | Radelfingen | 3 |
+| 67 |  | Rafz | 1 |
+| 1037 |  | Rain | 0 |
+| 2832 |  | Ramlinsburg | 0 |
+| 3751 |  | Ramosch | 2 |
+| 3751 | A * | Ramosch/Vnà | 4 |
+| 2963 |  | Ramsen | 1 |
+| 5262 |  | Rancate | 0 |
+| 5760 |  | Rances | 0 |
+| 6287 |  | Randa | 2 |
+| 6244 |  | Randogne | 1 |
+| 6244 | A | Randogne/Montana-Vermala | 6 |
+| 310 |  | Rapperswil (BE) | 0 |
+| 3336 |  | Rapperswil (SG) | 5 |
+| 6199 |  | Raron | 0 |
+| 1212 | * | Realp | 3 |
+| 3255 |  | Rebstein | 0 |
+| 2530 |  | Recherswil | 1 |
+| 2301 |  | Rechthalten | 0 |
+| 6067 |  | Reckingen (VS) | 2 |
+| 6801 |  | Réclère | 0 |
+| 6801 | A * | Réclère/Les Grottes | 1 |
+| 703 |  | Reconvilier | 1 |
+| 95 |  | Regensberg | 1 |
+| 96 |  | Regensdorf | 8 |
+| 3034 |  | Rehetobel | 0 |
+| 567 |  | Reichenbach im Kandertal | 3 |
+| 1345 |  | Reichenburg | 0 |
+| 1140 |  | Reiden | 1 |
+| 2893 |  | Reigoldswil | 0 |
+| 4141 |  | Reinach (AG) | 2 |
+| 2814 |  | Reinach (BL) | 9 |
+| 4281 |  | Reitnau | 0 |
+| 4315 |  | Rekingen (AG) | 0 |
+| 2333 |  | Remaufens | 0 |
+| 4039 |  | Remetschwil | 0 |
+| 4110 |  | Remigen | 0 |
+| 441 |  | Renan (BE) | 1 |
+| 5591 |  | Renens (VD) | 13 |
+| 3035 |  | Reute (AR) | 0 |
+| 767 |  | Reutigen | 1 |
+| 3723 |  | Rhäzüns | 0 |
+| 38 |  | Rheinau | 0 |
+| 3235 |  | Rheineck | 0 |
+| 4258 |  | Rheinfelden | 4 |
+| 2148 |  | Riaz | 0 |
+| 1141 |  | Richenthal | 0 |
+| 138 |  | Richterswil | 6 |
+| 2857 |  | Rickenbach (BL) | 0 |
+| 1097 |  | Rickenbach (LU) | 0 |
+| 2582 |  | Rickenbach (SO) | 2 |
+| 225 |  | Rickenbach (ZH) | 2 |
+| 4751 |  | Rickenbach bei Wil | 3 |
+| 6139 |  | Riddes | 2 |
+| 6008 |  | Ried bei Brig | 1 |
+| 2276 |  | Ried bei Kerzers | 0 |
+| 3314 |  | Rieden | 0 |
+| 1625 |  | Riedern | 1 |
+| 2554 |  | Riedholz | 0 |
+| 2703 |  | Riehen | 11 |
+| 3579 | * | Riein | 2 |
+| 1369 | * | Riemenstalden | 1 |
+| 4316 |  | Rietheim | 0 |
+| 12 |  | Rifferswil | 0 |
+| 879 |  | Riggisberg | 2 |
+| 590 |  | Ringgenberg (BE) | 3 |
+| 4111 |  | Riniken | 2 |
+| 3536 |  | Riom-Parsonz | 2 |
+| 5726 |  | La Rippe | 0 |
+| 1707 |  | Risch | 1 |
+| 6068 | * | Ritzingen | 2 |
+| 5263 |  | Riva San Vitale | 0 |
+| 5609 |  | Rivaz | 0 |
+| 5217 |  | Rivera | 1 |
+| 2149 |  | La Roche | 1 |
+| 5413 |  | Roche (VD) | 0 |
+| 6802 | * | Roche-d’Or | 1 |
+| 6413 |  | Rochefort | 0 |
+| 2479 |  | Rodersdorf | 1 |
+| 653 |  | Roggenburg | 0 |
+| 653 | A * | Roggenburg-Neumühle | 1 |
+| 1142 |  | Roggliswil | 0 |
+| 337 |  | Roggwil (BE) | 2 |
+| 4431 |  | Roggwil (TG) | 0 |
+| 4011 |  | Rohr (AG) | 4 |
+| 338 |  | Rohrbach | 1 |
+| 339 |  | Rohrbachgraben | 1 |
+| 5861 |  | Rolle | 5 |
+| 5761 |  | Romainmôtier-Envy | 0 |
+| 5592 |  | Romanel-sur-Lausanne | 6 |
+| 5645 |  | Romanel-sur-Morges | 0 |
+| 4436 |  | Romanshorn | 3 |
+| 1039 |  | Römerswil | 0 |
+| 2096 |  | Romont (FR) | 3 |
+| 1007 |  | Romoos | 0 |
+| 3537 | * | Rona | 2 |
+| 5125 |  | Ronco sopra Ascona | 0 |
+| 1065 |  | Root | 1 |
+| 5798 |  | Ropraz | 0 |
+| 68 |  | Rorbas | 4 |
+| 3215 |  | Rorschach | 3 |
+| 3216 |  | Rorschacherberg | 4 |
+| 650 |  | Röschenz | 1 |
+| 3808 | * | Rossa | 1 |
+| 6721 |  | Rossemaison | 0 |
+| 2222 |  | Rossens (FR) | 0 |
+| 5842 |  | Rossinière | 2 |
+| 986 |  | Röthenbach bei Herzogenbuchsee | 1 |
+| 904 |  | Röthenbach im Emmental | 1 |
+| 3637 |  | Rothenbrunnen | 0 |
+| 1040 |  | Rothenburg | 4 |
+| 2858 |  | Rothenfluh | 0 |
+| 1370 |  | Rothenthurm | 1 |
+| 4282 |  | Rothrist | 3 |
+| 4238 |  | Rottenschwil | 0 |
+| 5843 |  | Rougemont | 3 |
+| 3834 |  | Roveredo (GR) | 0 |
+| 5218 |  | Roveredo (Tl) | 1 |
+| 5219 |  | Rovio | 0 |
+| 623 |  | Rubigen | 5 |
+| 905 |  | Rüderswil | 1 |
+| 2938 |  | Rüdlingen | 0 |
+| 4015 |  | Rudolfstetten | 3 |
+| 420 |  | Rüdtligen-Alchenflüh | 2 |
+| 2097 |  | Rue | 0 |
+| 880 |  | Rüeggisberg | 2 |
+| 956 |  | Rüegsau | 1 |
+| 3614 |  | Rueun | 0 |
+| 4112 |  | Rüfenach | 0 |
+| 987 |  | Rumisberg | 1 |
+| 97 |  | Rümlang | 8 |
+| 881 |  | Rümlingen | 1 |
+| 2860 |  | Rünenberg | 0 |
+| 4206 |  | Rupperswil | 0 |
+| 853 |  | Rüschegg | 1 |
+| 3580 |  | Ruschein | 0 |
+| 139 |  | Rüschlikon | 7 |
+| 178 |  | Russikon | 0 |
+| 6637 |  | Russin | 4 |
+| 1098 |  | Ruswil | 2 |
+| 3103 |  | Rüte | 0 |
+| 3256 |  | Rüthi (Rheintal) | 0 |
+| 1626 |  | Rüti (GL) | 0 |
+| 118 |  | Rüti (ZH) | 3 |
+| 393 |  | Rüti bei Büren | 1 |
+| 882 |  | Rüti bei Riggisberg | 1 |
+| 340 |  | Rütschelen | 1 |
+| 2555 |  | Rüttenen | 1 |
+| 3788 |  | S-Chanf | 4 |
+| 843 |  | Saanen | 6 |
+| 843 | A * | Saanen-Abländschen | 7 |
+| 3883 |  | Saas | 0 |
+| 6288 |  | Saas Almagell | 4 |
+| 6289 |  | Saas Balen | 2 |
+| 6290 |  | Saas Fee | 5 |
+| 6291 |  | Saas Grund | 3 |
+| 1406 |  | Sachseln | 1 |
+| 4283 |  | Safenwil | 0 |
+| 3651 |  | Safien | 3 |
+| 746 |  | Safnern | 4 |
+| 6423 |  | La Sagne | 0 |
+| 3581 |  | Sagogn | 0 |
+| 706 |  | Saicourt | 1 |
+| 6757 |  | Saignelégier | 2 |
+| 6140 |  | Saillon | 0 |
+| 5568 |  | Sainte-Croix | 4 |
+| 5568 | A * | Sainte-Croix/L’Auberson | 5 |
+| 5220 |  | Sala Capriasca | 1 |
+| 4851 |  | Salenstein | 0 |
+| 2152 |  | Sâle (Gruyère) | 0 |
+| 6113 |  | Salgesch | 0 |
+| 6264 |  | Salins | 2 |
+| 4441 |  | Salmsach | 1 |
+| 5265 |  | Salorino | 0 |
+| 3538 | * | Salouf | 2 |
+| 6218 |  | Salvan | 1 |
+| 3786 |  | Samedan | 8 |
+| 3752 | * | Samnaun | 4 |
+| 5127 |  | San Nazzaro | 0 |
+| 3835 |  | San Vittore | 0 |
+| 5017 |  | Sant’Antonino | 1 |
+| 5018 | A * | Sant’Antonio/Carena | 1 |
+| 3296 |  | Sargans | 2 |
+| 4076 |  | Sarmenstorf | 0 |
+| 1407 |  | Sarnen | 1 |
+| 5498 |  | La Sarraz | 0 |
+| 6638 |  | Satigny | 6 |
+| 1371 |  | Sattel | 1 |
+| 6484 |  | Savagnier | 0 |
+| 6265 |  | Savièse | 2 |
+| 5611 |  | Savigny | 3 |
+| 3539 |  | Savognin | 2 |
+| 5221 |  | Savosa | 4 |
+| 5221 | A | Savosa/Crocifisso | 7 |
+| 6141 |  | Saxon | 2 |
+| 2939 |  | Schaffhausen | 7 |
+| 4207 |  | Schafisheim | 1 |
+| 906 |  | Schangnau | 2 |
+| 3315 |  | Schänis | 1 |
+| 3638 |  | Scharans | 0 |
+| 1213 |  | Schattdorf | 0 |
+| 786 |  | Schattenhalb | 1 |
+| 3639 | * | Scheid | 3 |
+| 1099 |  | Schenkon | 4 |
+| 4113 |  | Scherz | 0 |
+| 4688 |  | Scherzingen | 1 |
+| 747 |  | Scheuren | 1 |
+| 3962 |  | Schiers | 0 |
+| 3962 | A * | Schiers/Schuders | 3 |
+| 4114 |  | Schinznach Bad | 2 |
+| 4115 |  | Schinznach Dorf | 0 |
+| 226 |  | Schlatt | 0 |
+| 3104 |  | Schlatt-Haslen | 0 |
+| 98 |  | Schleinikon | 0 |
+| 2952 |  | Schleitheim | 1 |
+| 1100 |  | Schlierbach | 0 |
+| 247 |  | Schlieren | 8 |
+| 4142 |  | Schlossrued | 0 |
+| 624 |  | Schlosswil | 0 |
+| 3582 |  | Schluein | 0 |
+| 3338 |  | Schmerikon | 0 |
+| 4143 |  | Schmiedrued | 0 |
+| 2305 |  | Schmitten (FR) | 2 |
+| 3514 | * | Schmitten (GR) | 2 |
+| 4318 |  | Schneisingen | 0 |
+| 2461 |  | Schnottwil | 0 |
+| 99 |  | Schöfflisdorf | 1 |
+| 4144 |  | Schöftland | 0 |
+| 140 |  | Schönenberg (ZH) | 1 |
+| 2815 |  | Schönenbuch | 3 |
+| 3003 |  | Schönengrund | 0 |
+| 2583 |  | Schönenwerd | 3 |
+| 1041 |  | Schongau | 0 |
+| 4756 |  | Schönholzerswilen | 0 |
+| 1143 |  | Schötz | 1 |
+| 1346 |  | Schübelbach | 1 |
+| 4259 |  | Schupfart | 0 |
+| 311 |  | Schüpfen | 2 |
+| 1008 |  | Schüpfheim | 3 |
+| 4176 |  | Schwaderloch | 0 |
+| 748 |  | Schwadernau | 1 |
+| 1627 |  | Schwanden (GL) | 1 |
+| 592 |  | Schwanden bei Brienz | 2 |
+| 1066 |  | Schwarzenberg | 1 |
+| 341 |  | Schwarzhäusern | 1 |
+| 3004 |  | Schwellbrunn | 0 |
+| 3105 |  | Schwende | 0 |
+| 197 |  | Schwerzenbach | 4 |
+| 1372 |  | Schwyz | 2 |
+| 3762 |  | Scuol | 6 |
+| 988 |  | Seeberg | 1 |
+| 312 |  | Seedorf (BE) | 2 |
+| 1214 |  | Seedorf (UR) | 0 |
+| 119 |  | Seegräben | 1 |
+| 709 | * | Seehof | 1 |
+| 1215 |  | Seelisberg | 0 |
+| 4208 |  | Seengen | 0 |
+| 2480 |  | Seewen | 0 |
+| 3972 |  | Seewis im Prättigau | 0 |
+| 883 |  | Seftigen | 1 |
+| 6069 | * | Selkingen | 2 |
+| 2833 |  | Seltisberg | 1 |
+| 2556 |  | Selzach | 2 |
+| 6035 |  | Sembrancher | 0 |
+| 5019 |  | Sementina | 3 |
+| 1102 |  | Sempach | 2 |
+| 2336 |  | Semsales | 0 |
+| 3274 |  | Sennwald | 0 |
+| 3763 |  | Sent | 2 |
+| 3763 | A * | Sent-Suren | 3 |
+| 4209 |  | Seon | 1 |
+| 5799 |  | Servion | 0 |
+| 5222 |  | Sessa | 0 |
+| 227 |  | Seuzach | 5 |
+| 3275 |  | Sevelen | 2 |
+| 3615 | * | Siat | 2 |
+| 2953 |  | Siblingen | 0 |
+| 6248 |  | Sierre | 4 |
+| 4319 |  | Siglistorf | 0 |
+| 907 |  | Signau | 1 |
+| 5728 |  | Signy-Avenex | 2 |
+| 938 |  | Sigriswil | 4 |
+| 1216 |  | Silenen | 0 |
+| 3640 |  | Sils im Domleschg | 0 |
+| 3789 | A * | Sils im Engadin/Fex | 7 |
+| 3789 |  | Sils im Engadin/Segl | 6 |
+| 3790 |  | Silvaplana | 7 |
+| 6009 | * | Simplon | 4 |
+| 4239 |  | Sins | 0 |
+| 6266 |  | Sion | 6 |
+| 4764 |  | Sirnach | 2 |
+| 499 |  | Siselen | 1 |
+| 2861 |  | Sissach | 4 |
+| 4177 |  | Sisseln | 0 |
+| 2099 |  | Siviriez | 0 |
+| 3823 |  | Soazza | 0 |
+| 5081 | * | Sobrio | 1 |
+| 3774 | * | Soglio | 2 |
+| 2601 |  | Solothurn | 5 |
+| 5322 |  | Someo | 0 |
+| 4446 |  | Sommeri | 0 |
+| 3985 |  | Somvix | 1 |
+| 444 |  | Sonceboz-Sombeval | 0 |
+| 5129 | * | Sonogno | 1 |
+| 5224 |  | Sonvico | 1 |
+| 445 |  | Sonvilier | 1 |
+| 6639 |  | Soral | 4 |
+| 5225 |  | Sorengo | 7 |
+| 2153 |  | Sorens | 0 |
+| 6724 |  | Soyhières | 0 |
+| 3023 |  | Speicher | 2 |
+| 768 |  | Spiez | 6 |
+| 1218 |  | Spiringen | 0 |
+| 3694 | * | Splügen | 4 |
+| 3694 | A * | Splügenberg | 5 |
+| 4040 |  | Spreitenbach | 8 |
+| 793 |  | St. Stephan | 3 |
+| 2302 |  | St. Antoni | 0 |
+| 3893 | * | St. Antönien | 3 |
+| 3892 | * | St. Antönien/Ascharina | 3 |
+| 6459 |  | St-Blaise | 5 |
+| 3203 |  | St. Gallen | 8 |
+| 3337 |  | St. Gallenkappel | 0 |
+| 3236 |  | St. Margrethen | 1 |
+| 3787 |  | St. Moritz | 12 |
+| 3787 | A | St. Moritz/Champfer | 8 |
+| 6292 |  | St. Niklaus | 3 |
+| 3930 | * | St. Peter | 2 |
+| 3376 |  | St. Peterzell | 0 |
+| 2303 |  | St. Silvester | 0 |
+| 2304 |  | St. Ursen | 0 |
+| 2041 |  | St-Aubin (FR) | 0 |
+| 6414 |  | St-Aubin-Sauges | 2 |
+| 5535 |  | St-Barthélemy (VD) | 0 |
+| 5727 |  | St-Cergue | 3 |
+| 5727 | A | St-Cergue/La Cure | 3 |
+| 5685 |  | St-Cierges | 1 |
+| 5434 |  | St-George | 0 |
+| 6155 |  | St-Gingolph | 2 |
+| 443 |  | St-Imier | 2 |
+| 6245 | * | St-Jean | 2 |
+| 5888 |  | St-Légier-la-Chiésaz | 3 |
+| 6246 |  | St-Léonard | 2 |
+| 5435 |  | St-Livres | 0 |
+| 6247 | * | St-Luc | 2 |
+| 2335 |  | St-Martin (FR) | 1 |
+| 6087 |  | St-Martin (VS) | 2 |
+| 6217 |  | St-Maurice | 2 |
+| 5646 |  | St-Prex | 3 |
+| 5610 |  | St-Saphorin (Lavaux) | 0 |
+| 6509 |  | St-Sulpice (NE) | 0 |
+| 5648 |  | St-Sulpice (VD) | 6 |
+| 6804 |  | St-Ursanne | 0 |
+| 3844 | A * | Sta. Maria im M./Umbrail | 5 |
+| 3844 | * | Sta. Maria im Münstertal | 4 |
+| 3810 | * | Sta. Maria in Calanca | 1 |
+| 5266 |  | Stabio | 1 |
+| 100 |  | Stadel | 0 |
+| 158 |  | Stäfa | 5 |
+| 4284 |  | Staffelbach | 0 |
+| 6293 |  | Stalden (VS) | 1 |
+| 6294 |  | Staldenried | 0 |
+| 13 |  | Stallikon | 3 |
+| 3775 | * | Stampa | 2 |
+| 3775 | A | Stampa-Maloja | 4 |
+| 1509 |  | Stans | 2 |
+| 1510 |  | Stansstad | 2 |
+| 2584 |  | Starrkirch-Wil | 4 |
+| 4210 |  | Staufen | 0 |
+| 4864 |  | Steckborn | 2 |
+| 939 |  | Steffisburg | 7 |
+| 6200 |  | Steg | 0 |
+| 4260 |  | Stein (AG) | 1 |
+| 3005 |  | Stein (AR) | 0 |
+| 3356 |  | Stein (Toggenburg) | 0 |
+| 2964 |  | Stein am Rhein | 2 |
+| 3217 |  | Steinach | 2 |
+| 1373 |  | Steinen | 2 |
+| 1374 |  | Steinerberg | 0 |
+| 6070 | * | Steinhaus | 2 |
+| 1708 |  | Steinhausen | 4 |
+| 101 |  | Steinmaur | 1 |
+| 179 |  | Sternenberg | 0 |
+| 4041 |  | Stetten (AG) | 0 |
+| 2919 |  | Stetten (SH) | 0 |
+| 4606 |  | Stettfurt | 0 |
+| 358 |  | Stettlen | 7 |
+| 3504 | * | Stierva | 2 |
+| 4116 |  | Stilli | 0 |
+| 4285 |  | Strengelbach | 2 |
+| 749 |  | Studen | 4 |
+| 2499 |  | Stüsslingen | 0 |
+| 2532 |  | Subingen | 0 |
+| 3695 | * | Sufers | 2 |
+| 4012 |  | Suhr | 5 |
+| 4510 |  | Sulgen | 2 |
+| 5501 |  | Sullens | 2 |
+| 4178 |  | Sulz (AG) | 0 |
+| 957 |  | Sumiswald | 2 |
+| 3540 | * | Sur | 2 |
+| 3600 | * | Surcuolm | 2 |
+| 1103 |  | Sursee | 5 |
+| 3744 | * | Susch | 2 |
+| 750 |  | Sutz-Lattrigen | 4 |
+| 2306 |  | Tafers | 1 |
+| 4077 |  | Tägerig | 1 |
+| 625 |  | Tägertschi | 1 |
+| 4696 |  | Tägerwilen | 4 |
+| 3733 |  | Tamins | 1 |
+| 5729 |  | Tannay | 3 |
+| 3745 | * | Tarasp | 2 |
+| 6295 |  | Täsch | 2 |
+| 751 |  | Täuffelen | 3 |
+| 713 |  | Tavannes | 1 |
+| 2862 |  | Tecknau | 1 |
+| 4320 |  | Tegerfelden | 0 |
+| 5130 |  | Tegna | 1 |
+| 5131 |  | Tenero-Contra | 4 |
+| 3652 | * | Tenna | 3 |
+| 2863 |  | Tenniken | 0 |
+| 2307 |  | Tentlingen | 0 |
+| 6010 |  | Termen | 1 |
+| 5226 |  | Tesserete | 1 |
+| 3024 |  | Teufen (AR) | 3 |
+| 4145 |  | Teufenthal (AG) | 0 |
+| 3237 |  | Thal | 1 |
+| 4117 |  | Thalheim (AG) | 0 |
+| 39 |  | Thalheim an der Thur | 0 |
+| 141 |  | Thalwil | 7 |
+| 2920 |  | Thayngen | 2 |
+| 2816 |  | Therwil | 6 |
+| 6460 |  | Thielle-Wavre | 0 |
+| 941 |  | Thierachern | 3 |
+| 5689 |  | Thierrens | 1 |
+| 6640 |  | Thônex | 13 |
+| 989 |  | Thörigen | 1 |
+| 942 |  | Thun | 7 |
+| 4612 |  | Thundorf | 0 |
+| 342 |  | Thunstetten | 2 |
+| 2864 |  | Thürnen | 2 |
+| 3668 |  | Thusis | 2 |
+| 3541 | * | Tinizon | 2 |
+| 2894 |  | Titterten | 0 |
+| 4773 |  | Tobel | 0 |
+| 884 |  | Toffen | 4 |
+| 5649 |  | Tolochenaz | 4 |
+| 6296 |  | Törbel | 2 |
+| 5227 |  | Torricella-Taverne | 2 |
+| 5889 |  | La Tour-de-Peilz | 7 |
+| 2154 |  | La Tour-de-Trême | 6 |
+| 958 |  | Trachselwald | 2 |
+| 446 |  | Tramelan | 1 |
+| 3641 | * | Trans | 3 |
+| 2973 |  | Trasadingen | 0 |
+| 6510 |  | Travers | 0 |
+| 500 |  | Treiten | 0 |
+| 5730 |  | Trélex | 0 |
+| 5267 |  | Tremona | 0 |
+| 2226 |  | Treyvaux | 0 |
+| 1104 |  | Triengen | 1 |
+| 6142 | * | Trient | 4 |
+| 2500 |  | Trimbach | 5 |
+| 3945 |  | Trimmis | 1 |
+| 3734 |  | Trin | 0 |
+| 3025 |  | Trogen | 2 |
+| 6641 |  | Troinex | 11 |
+| 6156 |  | Troistorrents | 2 |
+| 6156 | A * | Troistorrents/Morgins | 4 |
+| 908 |  | Trub | 1 |
+| 909 |  | Trubschachen | 0 |
+| 40 |  | Trüllikon | 0 |
+| 3987 |  | Trun | 0 |
+| 41 |  | Truttikon | 0 |
+| 3669 | * | Tschappina | 2 |
+| 3915 | * | Tschiertschen | 2 |
+| 3845 | * | Tschierv | 4 |
+| 3753 | * | Tschlin | 4 |
+| 3753 | A * | Tschlin-Martina/Strada | 3 |
+| 501 |  | Tschugg | 0 |
+| 3218 |  | Tübach | 0 |
+| 1347 |  | Tuggen | 0 |
+| 3986 |  | Tujetsch | 2 |
+| 3986 | A * | Tujetsch/Rueras | 3 |
+| 3986 | B * | Tujetsch/Tscharmut-Selva | 3 |
+| 228 |  | Turbenthal | 0 |
+| 4042 |  | Turgi | 4 |
+| 6114 |  | Turtmann | 0 |
+| 752 |  | Tüscherz-Alfermée | 4 |
+| 753 |  | Twann | 5 |
+| 1067 |  | Udligenswil | 1 |
+| 2308 |  | Ueberstorf | 0 |
+| 943 |  | Uebeschi | 2 |
+| 4179 |  | Ueken | 0 |
+| 4286 |  | Uerkheim | 0 |
+| 4617 |  | Uesslingen | 0 |
+| 944 |  | Uetendorf | 4 |
+| 159 |  | Uetikon am See | 5 |
+| 4078 |  | Uezwil | 0 |
+| 1144 |  | Uffikon | 0 |
+| 1145 |  | Ufhusen | 0 |
+| 248 |  | Uitikon | 7 |
+| 6071 | * | Ulrichen | 2 |
+| 4118 |  | Umiken | 2 |
+| 1709 |  | Unterägeri | 2 |
+| 6201 |  | Unterbäch | 2 |
+| 4119 |  | Unterbözberg | 0 |
+| 3219 |  | Untereggen | 0 |
+| 4043 |  | Unterehrendingen | 2 |
+| 249 |  | Unterengstringen | 6 |
+| 4013 |  | Unterentfelden | 5 |
+| 1375 |  | Unteriberg | 1 |
+| 4146 |  | Unterkulm | 0 |
+| 945 |  | Unterlangenegg | 1 |
+| 4079 |  | Unterlunkhofen | 0 |
+| 1219 |  | Unterschächen | 0 |
+| 593 |  | Unterseen | 4 |
+| 4044 |  | Untersiggenthal | 4 |
+| 42 |  | Unterstammheim | 0 |
+| 3946 |  | Untervaz | 1 |
+| 250 |  | Urdorf | 8 |
+| 3670 | * | Urmein | 2 |
+| 3006 |  | Urnäsch | 0 |
+| 344 |  | Ursenbach | 1 |
+| 2102 |  | Ursy | 0 |
+| 551 |  | Urtenen | 7 |
+| 198 |  | Uster | 7 |
+| 885 |  | Uttigen | 1 |
+| 4451 |  | Uttwil | 0 |
+| 552 |  | Utzenstorf | 1 |
+| 3339 |  | Uznach | 2 |
+| 3408 |  | Uzwil | 2 |
+| 5268 |  | Vacallo | 4 |
+| 5228 |  | Vaglio | 1 |
+| 6157 |  | Val-d’Illiez | 2 |
+| 6485 |  | Valangin | 0 |
+| 3846 | * | Valchava | 3 |
+| 5229 | * | Valcolla | 1 |
+| 5933 |  | Valeyres-sous-Montagny | 0 |
+| 5763 |  | Valeyres-sous-Rances | 0 |
+| 5764 |  | Vallorbe | 2 |
+| 3603 |  | Vals | 2 |
+| 6642 |  | Vandoeuvres | 9 |
+| 6116 |  | Varen | 0 |
+| 5731 |  | Le Vaud | 0 |
+| 447 |  | Vauffelin | 1 |
+| 5765 |  | Vaulion | 0 |
+| 2155 |  | Vaulruz | 0 |
+| 3506 |  | Vaz/Obervaz | 2 |
+| 3506 | A | Vaz/Lenzerheide/Lai | 4 |
+| 3506 | B | Vaz/Valbella/Vaz | 4 |
+| 359 |  | Vechigen | 6 |
+| 4120 |  | Veltheim (AG) | 0 |
+| 6806 |  | Vendlincourt | 0 |
+| 6249 |  | Venthône | 0 |
+| 5132 | * | Vergeletto | 1 |
+| 6726 |  | Vermes | 0 |
+| 6088 | * | Vernamiège | 2 |
+| 5230 |  | Vernate | 1 |
+| 6219 |  | Vernayaz | 0 |
+| 6643 |  | Vernier | 13 |
+| 6220 |  | Vérossaz | 0 |
+| 6511 |  | Les Verrières | 1 |
+| 5133 |  | Verscio | 1 |
+| 6644 |  | Versoix | 9 |
+| 6025 |  | Vétroz | 0 |
+| 5890 |  | Vevey | 7 |
+| 6089 |  | Vex | 0 |
+| 6250 |  | Veyras | 0 |
+| 6645 |  | Veyrier | 13 |
+| 6267 |  | Veysonnaz | 2 |
+| 5891 |  | Veytaux | 3 |
+| 5231 |  | Vezia | 3 |
+| 5732 |  | Vich | 0 |
+| 3776 |  | Vicosoprano | 0 |
+| 3776 | A * | Vicosoprano-Casaccia | 3 |
+| 6727 |  | Vicques | 0 |
+| 5234 |  | Viganello | 10 |
+| 3604 | * | Vignogn | 2 |
+| 3605 |  | Villa (GR) | 2 |
+| 5235 |  | Villa Luganese | 1 |
+| 2279 |  | Villarepos | 0 |
+| 2109 |  | Villarimboud | 0 |
+| 5570 |  | Villars-Burquin | 0 |
+| 5537 |  | Villars-le-Terroir | 1 |
+| 5651 |  | Villars-Ste-Croix | 1 |
+| 2228 |  | Villars-sur-Glâne | 5 |
+| 5538 |  | Villars-Tiercelin | 1 |
+| 2111 |  | Villaz-St-Pierre | 0 |
+| 5414 |  | Villeneuve (VD) | 3 |
+| 448 |  | Villeret | 1 |
+| 5612 |  | Villette (Lavaux) | 4 |
+| 4121 |  | Villigen | 3 |
+| 4080 |  | Villmergen | 2 |
+| 4122 |  | Villnachern | 0 |
+| 3297 |  | Vilters | 2 |
+| 502 |  | Vinelz | 0 |
+| 6158 |  | Vionnaz | 0 |
+| 5134 |  | Vira (Gambarogno) | 1 |
+| 6297 |  | Visp | 3 |
+| 6298 |  | Visperterminen | 2 |
+| 6251 |  | Vissoie | 2 |
+| 1068 |  | Vitznau | 1 |
+| 199 |  | Volketswil | 6 |
+| 6036 |  | Vollèges | 0 |
+| 4287 |  | Vordemwald | 1 |
+| 1348 |  | Vorderthal | 0 |
+| 6159 |  | Vouvry | 1 |
+| 3606 | * | Vrin | 3 |
+| 2160 |  | Vuadens | 1 |
+| 5539 |  | Vuarrens | 0 |
+| 5692 |  | Vucherens | 1 |
+| 5503 |  | Vufflens-la-Ville | 2 |
+| 5653 |  | Vufflens-le-Château | 1 |
+| 2113 |  | Vuisternens-devant-Rom. | 0 |
+| 2231 |  | Vuisternens-en-Ogoz | 0 |
+| 5803 |  | Vulliens | 0 |
+| 5654 |  | Vullierens | 0 |
+| 946 |  | Wachseldorn | 1 |
+| 142 |  | Wädenswil | 6 |
+| 4873 |  | Wagenhausen | 0 |
+| 651 |  | Wahlen | 1 |
+| 854 |  | Wahlern | 3 |
+| 1710 |  | Walchwil | 2 |
+| 3036 |  | Wald (AR) | 1 |
+| 120 |  | Wald (ZH) | 1 |
+| 2895 |  | Waldenburg | 0 |
+| 4704 |  | Wäldi | 0 |
+| 3444 |  | Waldkirch | 0 |
+| 3007 |  | Waldstatt | 0 |
+| 3298 |  | Walenstadt | 1 |
+| 626 |  | Walkringen | 1 |
+| 4261 |  | Wallbach | 0 |
+| 69 |  | Wallisellen | 9 |
+| 991 |  | Walliswil bei Wangen | 1 |
+| 754 |  | Walperswil | 1 |
+| 44 |  | Waltalingen | 0 |
+| 3616 |  | Waltensburg/Vuorz | 0 |
+| 4240 |  | Waltenschwil | 0 |
+| 959 |  | Walterswil (BE) | 1 |
+| 2585 |  | Walterswil (SO) | 0 |
+| 3037 |  | Walzenhausen | 0 |
+| 1349 |  | Wangen (SZ) | 1 |
+| 992 |  | Wangen an der Aare | 3 |
+| 2586 |  | Wangen bei Olten | 4 |
+| 200 |  | Wangen-Brüttisellen | 6 |
+| 993 |  | Wangenried | 1 |
+| 4781 |  | Wängi | 0 |
+| 3276 |  | Wartau | 2 |
+| 1220 |  | Wassen | 0 |
+| 70 |  | Wasterkingen | 0 |
+| 886 |  | Wattenwil | 1 |
+| 3377 |  | Wattwil | 1 |
+| 1146 |  | Wauwil | 0 |
+| 3316 |  | Weesen | 1 |
+| 4262 |  | Wegenstetten | 0 |
+| 1069 |  | Weggis | 1 |
+| 102 |  | Weiach | 0 |
+| 4946 |  | Weinfelden | 2 |
+| 251 |  | Weiningen (ZH) | 5 |
+| 180 |  | Weisslingen | 0 |
+| 2429 |  | Welschenrohr | 0 |
+| 394 |  | Wengi | 1 |
+| 2865 |  | Wenslingen | 0 |
+| 1009 |  | Werthenstein | 2 |
+| 4045 |  | Wettingen | 7 |
+| 14 |  | Wettswil am Albis | 3 |
+| 121 |  | Wetzikon (ZH) | 5 |
+| 4081 |  | Widen | 3 |
+| 3238 |  | Widnau | 0 |
+| 995 |  | Wiedlisbach | 1 |
+| 3523 | * | Wiesen (GR) | 2 |
+| 229 |  | Wiesendangen | 3 |
+| 4954 |  | Wigoltingen | 0 |
+| 1147 |  | Wikon | 1 |
+| 4180 |  | Wil (AG) | 0 |
+| 3425 |  | Wil (SG) | 5 |
+| 71 |  | Wil (ZH) | 0 |
+| 181 |  | Wila | 0 |
+| 2974 |  | Wilchingen | 1 |
+| 182 |  | Wildberg | 0 |
+| 594 |  | Wilderswil | 2 |
+| 3357 |  | Wildhaus | 2 |
+| 4752 |  | Wilen bei Wil | 3 |
+| 6202 |  | Wiler (Lötschen) | 2 |
+| 554 |  | Wiler bei Utzenstorf | 0 |
+| 1148 |  | Willisau Land | 2 |
+| 1149 |  | Willisau Stadt | 2 |
+| 769 |  | Wimmis | 4 |
+| 4123 |  | Windisch | 4 |
+| 1106 |  | Winikon | 0 |
+| 72 |  | Winkel | 4 |
+| 2866 |  | Wintersingen | 0 |
+| 230 |  | Winterthur | 8 |
+| 230 | A | Winterthur-Oberseen | 6 |
+| 230 | B | Winterthur-Reutlingen | 6 |
+| 230 | C | Winterthur-Sennhof | 5 |
+| 230 | D | Winterthur-Stadel | 6 |
+| 2501 |  | Winznau | 4 |
+| 2502 |  | Wisen (SO) | 0 |
+| 4322 |  | Wislikofen | 0 |
+| 3204 |  | Wittenbach | 5 |
+| 2481 |  | Witterswil | 3 |
+| 4181 |  | Wittnau | 0 |
+| 4082 |  | Wohlen (AG) | 4 |
+| 360 |  | Wohlen bei Bern | 8 |
+| 4046 |  | Wohlenschwil | 0 |
+| 1511 |  | Wolfenschiessen | 0 |
+| 3038 |  | Wolfhalden | 0 |
+| 4182 |  | Wölflinswil | 0 |
+| 2408 |  | Wolfwil | 0 |
+| 1107 |  | Wolhusen | 2 |
+| 1323 |  | Wollerau | 2 |
+| 627 |  | Worb | 6 |
+| 627 | A | Worb-Rüfenacht | 8 |
+| 755 |  | Worben | 2 |
+| 2309 |  | Wünnewil-Flamatt | 5 |
+| 4791 |  | Wuppenau | 0 |
+| 4047 |  | Würenlingen | 3 |
+| 4048 |  | Würenlos | 5 |
+| 345 |  | Wynau | 0 |
+| 424 |  | Wynigen | 1 |
+| 960 |  | Wyssachen | 1 |
+| 5655 |  | Yens | 1 |
+| 5938 |  | Yverdon-les-Bains | 6 |
+| 5939 |  | Yvonand | 1 |
+| 5415 |  | Yvorne | 0 |
+| 628 |  | Zäziwil | 2 |
+| 2868 |  | Zeglingen | 0 |
+| 4183 |  | Zeihen | 0 |
+| 4263 |  | Zeiningen | 0 |
+| 1150 |  | Zell (LU) | 0 |
+| 231 |  | Zell (ZH) | 2 |
+| 6299 | * | Zeneggen | 2 |
+| 6300 |  | Zermatt | 6 |
+| 3746 |  | Zernez | 4 |
+| 3746 | A * | Zernez-la Drossa | 5 |
+| 4147 |  | Zetzwil | 0 |
+| 2834 |  | Ziefen | 0 |
+| 4518 |  | Zihlschlacht | 0 |
+| 887 |  | Zimmerwald | 1 |
+| 3947 |  | Zizers | 0 |
+| 4289 |  | Zofingen | 3 |
+| 361 |  | Zollikofen | 12 |
+| 161 |  | Zollikon | 9 |
+| 2534 |  | Zuchwil | 5 |
+| 4083 |  | Zufikon | 2 |
+| 1711 |  | Zug | 5 |
+| 1711 | A | Zug-Oberwil | 4 |
+| 2622 |  | Zullwil | 0 |
+| 160 |  | Zumikon | 6 |
+| 2869 |  | Zunzgen | 2 |
+| 3791 |  | Zuoz | 5 |
+| 253 |  | Zürich | 13 |
+| 4323 |  | Zurzach | 3 |
+| 4264 |  | Zuzgen | 0 |
+| 557 |  | Zuzwil (BE) | 0 |
+| 3426 |  | Zuzwil (SG) | 2 |
+| 794 |  | Zweisimmen | 6 |
+| 652 |  | Zwingen | 1 |
+| 6011 | * | Zwischbergen | 5 |
+
+## Seconda parte
+
+Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti in un’altra località
+
+I centri d’esercizio o le parti di esercizi trasferiti in un’altra località per motivi geografici od organizzativi che continuano a formare un’unità organica o funzionale con l’esercizio principale o ai quali sono assegnate funzioni di natura regionale o interregionale sono classificati tenuto conto delle loro circostanze particolari.
 
-2. Zone e importi dell’indennità di residenza
-Zona 1
-Zona 2
-Zona 3
-Zona 4
-Zona 5
-Zona 6
-Zona 7
-Zona 8
-Zona 9
-Zona 10
-Zona 11
-Zona 12
-Zona 13
-
-381.–
-762.–
-1143.–
-1524.–
-1905.–
-2286.–
-2667.–
-3048.–
-3429.–
-3810.–
-4191.–
-4572.–
-4953.–
-
-3. Elenco dei luoghi di lavoro che danno diritto all’indennità di
-residenza
-La prima parte contiene l’elenco alfabetico dei luoghi di lavoro con l’indicazione
-della relativa zona. L’asterisco (*) significa che un comune o una parte di comune dà
-diritto a un supplemento per la lontananza oppure è classificato nella zona 2 a causa
-della propria altitudine superiore a 1200 metri. Gli eventuali supplementi per altitudine sono compresi nella classificazione.
-La seconda parte contiene centri d’esercizio e parti di esercizi che continuano a formare un’unità con l’esercizio principale ma sono stati trasferiti in un’altra località
-per motivi geografici od organizzativi.
-
-4. Indennità di soggiorno all’estero per i comuni delle zone di confine
-all’estero
-1.
-
-28
-
-Gli impiegati di nazionalità svizzera che lavorano all’estero in una zona di
-confine ricevono un’indennità di soggiorno all’estero. Questa è composta da:
-a. l’indennità di residenza secondo i principi vigenti in Svizzera. La classificazione dei luoghi di lavoro nelle zone di indennità di residenza è
-indicata nella terza parte,
-b. un supplemento per le spese particolari di soggiorno all’estero in tutti i
-comuni della zona di confine all’estero. L’importo del supplemento è
-indicato nella terza parte,
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-c.
-
-un supplemento per ogni figlio dall’inizio alla conclusione delle scuole
-obbligatorie. L’importo del supplemento è indicato nella terza parte.
-
-2.
-
-Gli impiegati che lavorano all’estero in una zona di confine ma sono domiciliati in Svizzera ricevono un’indennità di residenza ai sensi del numero 1
-lettera a e la metà del supplemento ai sensi del numero 1 lettera b.
-
-3.
-
-Gli impiegati stranieri ricevono solamente un’indennità di residenza ai sensi
-del numero 1 lettera a.
-
-Prima parte
-N. Comune
-
-Luogo di lavoro
-
-4551
-4001
-301
-4271
-321
-5871
-4221
-561
-1051
-21
-131
-2421
-401
-731
-2801
-1021
-241
-2511
-562
-1
-4711
-2
-951
-6101
-5141
-5142
-5401
-6601
-5061
-1121
-
-Aadorf
-Aarau
-Aarberg
-Aarburg
-Aarwangen
-L’Abbaye
-Abtwil
-Adelboden
-Adligenswil
-Adlikon
-Adliswil
-Aedermannsdorf
-Aefligen
-Aegerten
-Aesch (BL)
-Aesch (LU)
-Aesch bei Birmensdorf
-Aeschi (SO)
-Aeschi bei Spiez
-Aeugst am Albis
-Affeltrangen
-Affoltern am Albis
-Affoltern im Emmental
-Agarn
-Agno
-Agra
-Aigle
-Aire-la-Ville
-Airolo
-Alberswil
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-3
-5
-3
-3
-2
-2
-0
-7
-4
-0
-8
-0
-0
-4
-8
-0
-3
-0
-2
-0
-0
-3
-1
-0
-2
-1
-3
-5
-3
-0
-
-2121
-6102
-851
-402
-5851
-6771
-2802
-1401
-1361
-3351
-1122
-1201
-1341
-2291
-4631
-211
-1123
-4641
-3251
-1022
-3511
-3311
-4881
-2512
-4191
-4461
-921
-3701
-30
-1202
-
-Albeuve
-Albinen
-Albligen
-Alchenstorf
-Allaman
-Alle
-Allschwil
-Alpnach
-Alpthal
-Alt St.Johann
-Altbüron
-Altdorf (UR)
-Altendorf
-Alterswil
-Alterswilen
-Altikon
-Altishofen
-Altnau
-Altstätten
-Altwis
-Alvaneu
-Amden
-Amlikon
-Ammannsegg
-Ammerswil
-Amriswil
-Amsoldingen
-Andeer
-Andelfingen
-Andermatt
-
-0
-2
-1
-1
-0
-0
-13
-1
-1
-2
-0
-1
-1
-0
-0
-0
-0
-0
-2
-0
-2
-2
-0
-1
-0
-3
-2
-0
-0
-5
-
-*
-
-29
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-3441
-Andwil (SG)
-6602
-Anières
-2841
-Anwil
-3101
-Appenzell
-5421
-Apples
-5031
-Aquila
-6261
-Arbaz
-5001
-Arbedo-Castione
-2881
-Arboldswil
-4401
-Arbon
-381
-Arch
-2171
-Arconciel
-3741
-Ardez
-6021
-Ardon
-2821
-Arisdorf
-4222
-Aristau
-2803
-Arlesheim
-5743
-Arnex-sur-Orbe
-4061
-Arni (AG)
-602
-Arni (BE)
-5144
-Arogno
-5144 A* Arogno-Valmara/Pugera
-3921
-Arosa
-5145
-Arosio
-1362
-Arth
-3801
-Arvigo
-3801 A* Arvigo/Landarenca
-5702
-Arzier
-5241
-Arzo
-5091
-Ascona
-5511
-Assens
-2321
-Attalens
-1203
-Attinghausen
-971
-Attiswil
-3231
-Au (SG)
-5422
-Aubonne
-4091
-Auenstein
-2822
-Augst
-2001
-Aumont
-6191
-Ausserberg
-6051 * Ausserbinn
-
-0
-5
-0
-1
-1
-0
-0
-4
-0
-3
-1
-0
-2
-0
-0
-0
-9
-0
-2
-2
-0
-1
-8
-0
-2
-0
-4
-0
-0
-7
-0
-0
-0
-1
-1
-2
-1
-3
-0
-1
-2
-
-30
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-3702 * Ausserferrera
-322
-Auswil
-2173
-Autigny
-6401
-Auvernier
-4223
-Auw
-5302
-Avegno
-5451
-Avenches
-3681 * Avers
-3681 A* Avers-am Bach/Juf
-2122
-Avry-devant-Pont
-2174
-Avry-sur-Matran
-6603
-Avully
-6604
-Avusy
-6082
-Ayent
-6231 * Ayer
-
-2
-1
-1
-4
-0
-1
-3
-5
-6
-0
-1
-4
-4
-1
-3
-
-1701
-51
-81
-3291
-4021
-6031
-6031
-6031
-6031
-6031
-5242
-3232
-5744
-5423
-1023
-2422
-6281
-323
-5147
-2243
-6605
-111
-302
-2931
-403
-
-4
-4
-0
-2
-8
-2
-4
-4
-4
-4
-3
-0
-0
-0
-0
-2
-0
-1
-1
-0
-9
-1
-1
-1
-3
-
-A
-B
-C
-D
-
-Baar
-Bachenbülach
-Bachs
-Bad Ragaz
-Baden
-Bagnes
-Bagnes/Médières
-Bagnes/Sarreyer
-Bagnes/Verbier-Mondzeu
-Bagnes/Verbier-Village
-Balerna
-Balgach
-Ballaigues
-Ballens
-Ballwil
-Balsthal
-Baltschieder
-Bannwil
-Barbengo
-Barberêche
-Bardonnex
-Bäretswil
-Bargen (BE)
-Bargen (SH)
-Bäriswil
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-2611
-2280
-4531
-2701
-6701
-52
-5703
-533
-2471
-5745
-171
-5746
-6501
-571
-1501
-5148
-5149
-5063
-2951
-5704
-2612
-4131
-4224
-2175
-2542
-5452
-6606
-4022
-5002
-732
-6052
-5581
-861
-862
-3312
-22
-2882
-4225
-5512
-3211
-4892
-
-Bärschwil
-Bas-Vully
-Basadingen
-Basel
-Bassecourt
-Bassersdorf
-Bassins
-Bätterkinden
-Bättwil
-Baulmes
-Bauma
-Bavois
-Les Bayards
-Beatenberg
-Beckenried
-Bedano
-Bedigliora
-Bedretto
-Beggingen
-Begnins
-Beinwil (SO)
-Beinwil am See
-Beinwil-Freiamt
-Belfaux
-Bellach
-Bellerive (VD)
-Bellevue
-Bellikon
-Bellinzona
-Bellmund
-Bellwald
-Belmont-sur-Lausanne
-Belp
-Belpberg
-Benken (SG)
-Benken (ZH)
-Bennwil
-Benzenschwil
-Bercher
-Berg (SG)
-Berg (TG)
-
-1
-0
-1
-13
-1
-7
-1
-3
-2
-1
-0
-0
-0
-5
-0
-1
-0
-3
-0
-2
-0
-1
-0
-3
-3
-0
-8
-0
-6
-3
-2
-7
-7
-1
-0
-0
-0
-0
-0
-0
-1
-
-23
-4023
-3521
-4062
-2932
-4801
-351
-3233
-6607
-1081
-212
-5243
-4226
-6171
-973
-2702
-2543
-4227
-6402
-3781
-682
-5402
-5281
-2513
-4002
-4722
-5150
-371
-6053
-2805
-5425
-603
-2063
-1602
-6054
-2806
-5151
-242
-4024
-5153
-4092
-
-Berg am Irchel
-Bergdietikon
-Bergün/Bravuogn
-Berikon
-Beringen
-Berlingen
-Bern
-Berneck
-Bernex
-Beromünster
-Bertschikon
-Besazio
-Besenbüren
-Betten
-Bettenhausen
-Bettingen
-Bettlach
-Bettwil
-Bevaix
-Bever
-Bévilard
-Bex
-Biasca
-Biberist
-Biberstein
-Bichelsee
-Bidogno
-Biel (BE)
-Biel (VS)
-Biel-Benken
-Bière
-Biglen
-Billens
-Bilten
-Binn
-Binningen
-Bioggio
-Birmensdorf (ZH)
-Birmenstorf (AG)
-Bironico
-Birr
-
-0
-3
-3
-3
-3
-0
-13
-0
-9
-3
-0
-0
-0
-2
-1
-5
-3
-0
-2
-5
-0
-3
-2
-5
-2
-0
-0
-8
-2
-3
-3
-2
-0
-1
-3
-12
-2
-7
-0
-0
-0
-
-*
-
-*
-
-*
-
-31
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-4093
-4132
-2807
-4902
-4471
-5154
-6173
-3531
-6192
-641
-324
-6055
-5881
-922
-2842
-5064
-6702
-5705
-5155
-6742
-6403
-2514
-352
-791
-3721
-6774
-3771
-6775
-572
-2571
-4192
-3
-82
-5706
-5094
-5304
-2295
-2323
-4228
-5514
-4273
-
-Birrhard
-Birrwil
-Birsfelden
-Birwinken
-Bischofszell
-Bissone
-Bitsch
-Bivio
-Blatten
-Blauen
-Bleienbach
-Blitzingen
-Blonay
-Blumenstein
-Böckten
-Bodio
-Boécourt
-Bogis-Bossey
-Bogno
-Les Bois
-Bôle
-Bolken
-Bolligen
-Boltigen
-Bonaduz
-Boncourt
-Bondo
-Bonfol
-Bönigen
-Boningen
-Boniswil
-Bonstetten
-Boppelsen
-Borex
-Borgnone
-Bosco/Gurin
-Bösingen
-Bossonnens
-Boswil
-Bottens
-Bottenwil
-
-0
-0
-12
-0
-1
-0
-1
-2
-2
-1
-1
-2
-4
-1
-2
-0
-0
-2
-1
-2
-3
-0
-13
-2
-0
-0
-1
-0
-4
-0
-0
-3
-1
-1
-1
-4
-1
-0
-0
-0
-0
-
-4686
-Bottighofen
-2808
-Bottmingen
-4303
-Böttstein
-6471
-Boudevilliers
-6404
-Boudry
-6032
-Bourg-St-Pierre
-6502
-Boveresse
-6131
-Bovernier
-605
-Bowil
-4094
-Bözen
-3803 * Braggio
-6103
-Bratsch
-1603
-Braunwald
-5158
-Breganzona
-3981
-Breil/Brigels
-2613
-Breitenbach
-4063
-Bremgarten (AG)
-353
-Bremgarten bei Bern
-6431
-Les Brenets
-6431 A * Les Brenets/Saut-Doubs
-606
-Brenzikofen
-6776
-Bressaucourt
-5515
-Bretigny-sur-Morrens
-2883
-Bretzwil
-6743
-Les Breuleux
-6432
-La Brévine
-6432 A * La Brévine/l’Ecrénaz
-573
-Brienz (BE)
-574
-Brienzwiler
-6002
-Brig-Glis
-5096
-Brione sopra Minusio
-642
-Brislach
-5097
-Brissago
-4274
-Brittnau
-2124
-Broc
-5305 * Broglio
-3421
-Bronschhofen
-4095
-Brugg
-733
-Brügg
-4193
-Brunegg
-2292
-Brünisried
-
-1
-9
-2
-0
-3
-2
-0
-0
-1
-0
-4
-0
-3
-8
-2
-0
-5
-10
-1
-2
-1
-0
-1
-0
-2
-1
-2
-3
-2
-4
-2
-0
-3
-0
-2
-2
-4
-4
-7
-0
-0
-
-32
-
-*
-*
-
-*
-
-*
-
-*
-
-*
-*
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-3371
-Brunnadern
-5160
-Brusino-Arsizio
-3551
-Brusio
-3551 A * Brusio-Viano
-491
-Brüttelen
-213
-Brütten
-2823
-Bubendorf
-112
-Bubikon
-24
-Buch am Irchel
-2933
-Buchberg
-923
-Buchholterberg
-5623
-Buchillon
-1052
-Buchrain
-4003
-Buchs (AG)
-1124
-Buchs (LU)
-3271
-Buchs (SG)
-83
-Buchs (ZH)
-2843
-Buckten
-382
-Büetigen
-734
-Bühl
-3021
-Bühler
-6777
-Buix
-53
-Bülach
-2125
-Bulle
-5552
-Bullet
-4229
-Bünzen
-1502
-Buochs
-6193
-Bürchen
-6778
-Bure
-2472
-Büren (SO)
-383
-Büren an der Aare
-534
-Büren zum Hof
-4133
-Burg (AG)
-404
-Burgdorf
-863
-Burgistein
-4911
-Bürglen (TG)
-1205
-Bürglen (UR)
-1082
-Büron
-5853
-Bursins
-5854
-Burtigny
-2614
-Büsserach
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-0
-0
-0
-4
-1
-1
-1
-1
-0
-0
-1
-0
-2
-5
-0
-3
-3
-0
-1
-1
-0
-0
-7
-6
-1
-0
-1
-2
-1
-0
-2
-1
-0
-4
-1
-1
-0
-0
-0
-0
-0
-
-5624
-4921
-4761
-384
-3391
-6503
-4064
-1083
-4230
-2844
-
-Bussigny-près-Lausanne
-Bussnang
-Busswil (TG)
-Busswil bei Büren
-Bütschwil
-Buttes
-Büttikon
-Buttisholz
-Buttwil
-Buus
-
-8
-0
-1
-2
-0
-0
-0
-1
-0
-0
-
-5161
-Cademario
-5162
-Cadempino
-5003
-Cadenazzo
-5163
-Cadro
-5164
-Cagiallo
-3922 * Calfreisen
-5066 * Calpiogna
-3831
-Cama
-5165
-Camignolo
-5004
-Camorino
-5067 * Campello
-5032 * Campo (Blenio)
-5307 * Campo (Vallemaggia)
-5307 A * Campo/Cimalmotto
-5307 B * Campo/Niva
-5167
-Canobbio
-5247
-Capolago
-5168
-Carabbia
-5169
-Carabietta
-5170
-Carona
-6608
-Carouge (GE)
-5782
-Carrouge (VD)
-6609
-Cartigny
-5171
-Caslano
-3773 * Castasegna
-5249
-Castel San Pietro
-5249 A * Castel/Monte Generoso
-3923 * Castiel
-5308
-Cavergno
-5099
-Cavigliano
-
-0
-2
-1
-2
-1
-2
-1
-0
-0
-1
-3
-3
-4
-4
-2
-3
-1
-1
-1
-0
-13
-1
-4
-1
-1
-3
-4
-2
-0
-2
-
-33
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-3661
-Cazis
-3782
-Celerina/Schlarigna
-6610
-Céligny
-5309 * Cerentino
-6434
-Le Cerneux-Péquignot
-6434 A Le Cerneux/Douane
-2126
-Cerniat (FR)
-6472
-Cernier
-6472 A * Cernier/Montagnes de
-5310
-Cevio
-2005
-Châbles
-6232
-Chalais
-1702
-Cham
-5904
-Chamblon
-6022
-Chamoson
-5553
-Champagne
-6151
-Champéry
-6611
-Chancy
-6233 * Chandolin
-5882
-Chardonne
-2127
-Charmey
-6779
-Charmoille
-6132
-Charrat
-5841
-Château-d’Oex
-2325
-Châtel-St-Denis
-2067
-Le Châtelard
-6704
-Châtillon (JU)
-2068
-Châtonnaye
-6421
-La Chaux-de-Fonds
-6435
-La Chaux-du-Milieu
-5707
-Chavannes-de-Bogis
-5708
-Chavannes-des-Bois
-2069
-Chavannes-les-Forts
-5627
-Chavannes-près-Renens
-5749
-Chavornay
-6612
-Chêne-Bougeries
-6613
-Chêne-Bourg
-2177
-Chénens
-5872
-Le Chenit
-5872 A * Le Chenit/Le Brassus-D.
-6234
-Chermignon
-
-0
-8
-4
-2
-0
-1
-0
-0
-1
-0
-0
-0
-4
-3
-0
-0
-2
-4
-3
-4
-0
-0
-0
-6
-3
-1
-0
-2
-8
-0
-2
-2
-0
-13
-2
-13
-13
-0
-2
-3
-1
-
-6234
-5909
-5582
-5709
-6780
-5601
-2010
-6473
-5250
-5069
-5628
-6235
-5070
-6614
-3901
-3911
-5174
-5175
-5282
-6781
-6474
-5251
-6615
-6152
-6616
-6211
-6617
-6406
-5630
-5176
-5815
-5711
-5100
-5554
-6618
-6023
-5101
-5712
-6705
-5404
-6407
-
-Chermignon/Crans-Sierre
-Cheseaux-Noréaz
-Cheseaux-sur-Lausanne
-Chéserex
-Chevenez
-Chexbres
-Cheyres
-Chézard-St-Martin
-Chiasso
-Chiggiogna
-Chigny
-Chippis
-Chironico
-Choulex
-Chur
-Churwalden
-Cimadera
-Cimo
-Claro
-Coeuve
-Coffrane
-Coldrerio
-Collex-Bossy
-Collombey-Muraz
-Collonge-Bellerive
-Collonges
-Cologny
-Colombier (NE)
-Colombier (VD)
-Comano
-Combremont-le-Petit
-Commugny
-Comologno
-Concise
-Confignon
-Conthey
-Contone
-Coppet
-Corban
-Corbeyrier
-Corcelles-Cormondrèche
-
-6
-1
-4
-0
-0
-4
-0
-0
-5
-0
-1
-1
-0
-9
-6
-2
-1
-1
-0
-0
-0
-2
-5
-1
-9
-1
-10
-4
-0
-3
-1
-3
-1
-0
-8
-3
-0
-3
-0
-1
-3
-
-34
-
-A
-
-*
-
-*
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-5785
-Corcelles-le-Jorat
-5816
-Corcelles-près-Payerne
-5751
-Corcelles-sur-Chavornay
-2247
-Cordast
-431
-Corgémont
-2183
-Corminboeuf
-432
-Cormoret
-6451
-Cornaux
-6782
-Cornol
-2184
-Corpataux
-5883
-Corseaux
-6619
-Corsier (GE)
-5884
-Corsier-sur-Vevey
-6408
-Cortaillod
-433
-Cortébert
-5034
-Corzoneso
-5477
-Cossonay
-6504
-La Côte-aux-Fées
-2186
-Cottens (FR)
-6706
-Courchapoix
-6707
-Courfaivre
-6784
-Courgenay
-2250
-Courgevaux
-6708
-Courrendlin
-6709
-Courroux
-690
-Court
-2253
-Courtaman
-6785
-Courtedoux
-434
-Courtelary
-6786
-Courtemaîche
-2254
-Courtepin
-6710
-Courtételle
-6505
-Couvet
-6505 A * Couvet/Les Ruillères
-5103 * Crana
-5713
-Crans-près-Céligny
-5714
-Crassier
-691
-Crémines
-5283
-Cresciano
-2257
-Cressier (FR)
-6452
-Cressier (NE)
-
-1
-0
-0
-0
-0
-3
-0
-1
-0
-0
-3
-7
-7
-3
-0
-0
-2
-0
-0
-0
-1
-0
-0
-1
-2
-1
-0
-0
-1
-0
-0
-1
-0
-1
-1
-4
-0
-1
-1
-0
-1
-
-2326
-5583
-5178
-5479
-5456
-5104
-2011
-5516
-5786
-5602
-5179
-5180
-5181
-
-Le Crêt
-Crissier
-Croglio
-Cuarnens
-Cudrefin
-Cugnasco
-Cugy (FR)
-Cugy (VD)
-Les Cullayes
-Cully
-Cureggia
-Cureglia
-Curio
-
-1
-9
-0
-1
-0
-1
-0
-2
-1
-4
-1
-1
-0
-
-25
-214
-1125
-5480
-1503
-84
-5071
-2572
-85
-6620
-575
-761
-215
-5182
-3851
-3401
-2516
-6711
-2012
-5631
-5632
-4004
-2517
-6712
-2884
-86
-762
-
-Dachsen
-Dägerlen
-Dagmersellen
-Daillens
-Dallenwil
-Dällikon
-Dalpe
-Däniken
-Dänikon
-Dardagny
-Därligen
-Därstetten
-Dättlikon
-Davesco-Soragno
-Davos
-Degersheim
-Deitingen
-Delémont
-Delley
-Denens
-Denges
-Densbüren
-Derendingen
-Develier
-Diegten
-Dielsdorf
-Diemtigen
-
-1
-0
-0
-1
-0
-3
-2
-3
-2
-6
-1
-1
-0
-2
-9
-0
-2
-4
-0
-0
-6
-0
-3
-0
-2
-4
-2
-
-*
-
-35
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-2845
-Diepflingen
-3234
-Diepoldsau
-1053
-Dierikon
-385
-Diessbach bei Büren
-721
-Diesse
-4541
-Diessenhofen
-243
-Dietikon
-54
-Dietlikon
-4231
-Dietwil
-216
-Dinhard
-4194
-Dintikon
-3982
-Disentis/Muster
-3982 A * Disentis/Mompe-Medel
-644
-Dittingen
-3722
-Domat/Ems
-6475
-Dombresson
-6475 A * Dombresson/
-Joux-du-Plane
-2013
-Domdidier
-2014
-Dompierre (FR)
-5035
-Dongio
-1001
-Doppleschwand
-6212
-Dorénaz
-26
-Dorf
-2915
-Dörflingen
-2473
-Dornach
-4065
-Dottikon
-4304
-Döttingen
-386
-Dotzigen
-4406
-Dozwil
-191
-Dübendorf
-2293
-Düdingen
-645
-Duggingen
-5715
-Duillier
-2573
-Dulliken
-113
-Dürnten
-4134
-Dürrenäsch
-952
-Dürrenroth
-
-1
-0
-3
-2
-1
-2
-9
-7
-0
-0
-0
-1
-3
-0
-2
-0
-1
-2
-0
-0
-0
-0
-0
-2
-7
-0
-1
-1
-0
-12
-4
-0
-3
-3
-3
-0
-1
-
-1126
-1054
-
-0
-6
-
-3352
-5518
-5633
-2131
-5634
-5482
-5787
-5635
-2188
-4096
-2401
-192
-4066
-6004
-3212
-901
-55
-4195
-4411
-1127
-1084
-3252
-4161
-1301
-6194
-217
-218
-1605
-219
-6283
-56
-1024
-1504
-4305
-1402
-1606
-864
-1607
-4026
-1505
-1506
-
-Ebnat-Kappel
-Echallens
-Echandens
-Echarlens
-Echichens
-Eclépens
-Ecoteaux
-Ecublens (VD)
-Ecuvillens
-Effingen
-Egerkingen
-Egg
-Eggenwil
-Eggerberg
-Eggersriet
-Eggiwil
-Eglisau
-Egliswil
-Egnach
-Egolzwil
-Eich
-Eichberg
-Eiken
-Einsiedeln
-Eischoll
-Elgg
-Ellikon an der Thur
-Elm
-Elsau
-Embd
-Embrach
-Emmen
-Emmetten
-Endingen
-Engelberg
-Engi
-Englisberg
-Ennenda
-Ennetbaden
-Ennetbürgen
-Ennetmoos
-
-1
-2
-6
-0
-3
-0
-1
-13
-0
-1
-1
-3
-0
-1
-0
-1
-2
-0
-0
-0
-0
-0
-0
-3
-2
-1
-0
-1
-2
-2
-5
-7
-0
-2
-4
-0
-0
-0
-8
-1
-0
-
-36
-
-Ebersecken
-Ebikon
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-2132
-1002
-5584
-2189
-5603
-2574
-2885
-953
-924
-492
-4479
-151
-763
-4005
-4646
-1025
-6056
-3331
-6105
-2615
-405
-1206
-1026
-3332
-4806
-692
-4762
-1003
-5520
-5856
-2133
-2015
-5521
-5636
-2809
-1128
-4162
-2518
-372
-6213
-6083
-
-Enney
-Entlebuch
-Epalinges
-Ependes (FR)
-Epesses
-Eppenberg-Wöschnau
-Eptingen
-Eriswil
-Eriz
-Erlach
-Erlen
-Erlenbach (ZH)
-Erlenbach im Simmental
-Erlinsbach
-Ermatingen
-Ermensee
-Ernen
-Ernetschwil
-Erschmatt
-Erschwil
-Ersigen
-Erstfeld
-Eschenbach (LU)
-Eschenbach (SG)
-Eschenz
-Eschert
-Eschlikon
-Escholzmatt
-Essertines sur Yverdon
-Essertines-sur-Rolle
-Estavannens
-Estavayer-le-Lac
-Etagnières
-Etoy
-Ettingen
-Ettiswil
-Etzgen
-Etziken
-Evilard
-Evionnaz
-Evolène
-
-*
-
-Zona
-1989
-
-0
-2
-8
-0
-0
-1
-0
-1
-2
-1
-0
-8
-2
-3
-0
-0
-1
-0
-2
-0
-1
-0
-0
-1
-0
-0
-1
-2
-0
-0
-0
-2
-0
-1
-4
-1
-0
-0
-8
-0
-2
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-6083 A * Evolène/Arolla
-6083 B * Evolène/La Sage
-5716
-Eysins
-
-4
-3
-3
-
-925
-Fahrni
-4196
-Fahrwangen
-6789
-Fahy
-5072
-Faido
-3572
-Falera
-193
-Fällanden
-3971
-Fanas
-5458
-Faoug
-2192
-Farvagny-le-Grand
-5427
-Féchy
-172
-Fehraltorf
-2616
-Fehren
-4561
-Felben
-2544
-Feldbrunnen-St.Niklaus
-3632 * Feldis/Veulden
-3731
-Felsberg
-6477
-Fenin-Vilars-Saules
-6195
-Ferden
-662
-Ferenbalm
-435
-La Ferrière
-6106 * Feschel
-2016
-Fétigny
-27
-Feuerthalen
-1321
-Feusisberg
-5522
-Fey
-3861
-Fideris
-6057
-Fiesch
-3522
-Filisur
-3522 A * Filisur-Jenisberg
-1608
-Filzbach
-6214
-Finhaut
-493
-Finsterhennen
-1129
-Fischbach
-4067
-Fischbach-Göslikon
-114
-Fischenthal
-4726
-Fischingen
-4306
-Fisibach
-
-1
-0
-0
-2
-2
-4
-0
-0
-0
-0
-2
-0
-0
-1
-2
-1
-0
-2
-2
-1
-2
-0
-4
-0
-0
-0
-1
-1
-3
-0
-4
-0
-0
-0
-0
-0
-0
-
-37
-
-172.220.111.31
-
-N. Comune
-
-Luogo di lavoro
-
-4027
-Fislisbach
-28
-Flaach
-3951
-Fläsch
-3402
-Flawil
-3662 * Flerden
-6506
-Fleurier
-3732
-Flims
-1207
-Flüelen
-1004
-Flühli
-2545
-Flumenthal
-3292
-Flums
-29
-Flurlingen
-6478
-Fontainemelon
-6479
-Fontaines (NE)
-6479 A * Fontaines/Les Loges
-6790
-Fontenais
-5604
-Forel (Lavaux)
-5717
-Founex
-5105 * Frasco
-4402
-Frasnacht
-538
-Fraubrunnen
-4566
-Frauenfeld
-663
-Frauenkappelen
-1322
-Freienbach
-57
-Freienstein-Teufen
-4028
-Freienwil
-607
-Freimettigen
-2824
-Frenkendorf
-2196
-Fribourg
-4163
-Frick
-5523
-Froideville
-563
-Frutigen
-3761
-Ftan
-3841 * Fuldera
-2575
-Fulenbach
-4307
-Full-Reuenthal
-2825
-Füllinsdorf
-6133
-Fully
-3862 * Furna
-5312 * Fusio
-
-38
-
-Consiglio federale e Amministrazione federale
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-4
-0
-0
-3
-2
-0
-2
-0
-1
-0
-1
-3
-0
-0
-1
-1
-1
-3
-1
-2
-2
-4
-4
-3
-0
-0
-1
-5
-8
-1
-1
-3
-3
-4
-0
-0
-5
-0
-2
-4
-
-2901
-4571
-781
-3022
-3442
-1342
-2259
-494
-6107
-495
-3272
-5184
-5184
-4164
-3403
-4029
-1027
-865
-2846
-2474
-5252
-6621
-6480
-6748
-5718
-6622
-5185
-2519
-244
-5107
-1311
-866
-6059
-1130
-1085
-5036
-2826
-5559
-2294
-5857
-5428
-
-Gächlingen
-Gachnang
-Gadmen
-Gais
-Gaiserwald
-Galgenen
-Galmiz
-Gals
-Gampel
-Gampelen
-Gams
-Gandria
-Gandria/Cantine
-Gansingen
-Ganterschwil
-Gebenstorf
-Gelfingen
-Gelterfingen
-Gelterkinden
-Gempen
-Genestrerio
-Genève
-Les Geneveys-sur-Coffr.
-Les Genevez (JU)
-Genolier
-Genthod
-Gentilino
-Gerlafingen
-Geroldswil
-Gerra (Verzasca)
-Gersau
-Gerzensee
-Geschinen
-Gettnau
-Geuensee
-Ghirone
-Giebenach
-Giez
-Giffers
-Gilly
-Gimel
-
-0
-0
-2
-1
-5
-1
-0
-0
-0
-1
-0
-2
-2
-0
-0
-2
-0
-1
-3
-1
-1
-13
-0
-0
-0
-8
-3
-4
-6
-0
-0
-1
-2
-0
-1
-2
-2
-0
-0
-0
-1
-
-A
-
-*
-
-*
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-5719
-5073
-4165
-1055
-1403
-5005
-2197
-5720
-5721
-1609
-58
-6714
-6060
-5006
-3213
-3333
-5484
-3334
-326
-3102
-4135
-6175
-5314
-5108
-5007
-6410
-1208
-3443
-115
-4651
-5524
-6749
-3273
-6285
-539
-5186
-6623
-5817
-6792
-5561
-694
-
-Gingins
-Giornico
-Gipf-Oberfrick
-Gisikon
-Giswil
-Giubiasco
-Givisiez
-Givrins
-Gland
-Glarus
-Glattfelden
-Glovelier
-Gluringen
-Gnosca
-Goldach
-Goldingen
-Gollion
-Gommiswald
-Gondiswil
-Gonten
-Gontenschwil
-Goppisberg
-Gordevio
-Gordola
-Gorduno
-Gorgier
-Göschenen
-Gossau (SG)
-Gossau (ZH)
-Gottlieben
-Goumoens-la-Ville
-Goumois
-Grabs
-Grächen
-Grafenried
-Grancia
-Le Grand-Saconnex
-Grandcour
-Grandfontaine
-Grandson
-Grandval
-
-0
-0
-0
-1
-1
-4
-5
-0
-6
-1
-1
-0
-2
-1
-3
-0
-1
-0
-1
-0
-0
-2
-1
-4
-2
-0
-2
-4
-2
-1
-0
-1
-0
-3
-2
-1
-13
-0
-0
-1
-1
-
-5605
-2134
-2328
-2198
-5818
-4006
-5187
-6176
-194
-646
-2546
-6177
-1056
-5109
-2576
-6237
-6263
-2617
-576
-2200
-6238
-3832
-303
-1131
-608
-1086
-3031
-116
-3961
-2135
-5405
-841
-577
-3742
-5008
-852
-2136
-578
-2547
-4554
-2578
-
-Grandvaux
-Grandvillard
-Granges (Veveyse)
-Granges-Paccot
-Granges-près-Marmand
-Gränichen
-Gravesano
-Greich
-Greifensee
-Grellingen
-Grenchen
-Grengiols
-Greppen
-Gresso
-Gretzenbach
-Grimentz
-Grimisuat
-Grindel
-Grindelwald
-Grolley
-Grône
-Grono
-Grossaffoltern
-Grossdietwil
-Grosshöchstetten
-Grosswangen
-Grub (AR)
-Grüningen
-Grüsch
-Gruyères
-Gryon
-Gsteig
-Gsteigwiler
-Guarda
-Gudo
-Guggisberg
-Gumefens
-Gündlischwand
-Günsberg
-Guntershausen bei Aadorf
-Gunzgen
-
-*
-
-*
-
-*
-
-*
-
-*
-
-*
-
-Zona
-1989
-
-3
-0
-0
-5
-0
-4
-2
-2
-4
-1
-5
-0
-0
-1
-1
-3
-2
-0
-6
-4
-0
-0
-2
-0
-2
-1
-0
-1
-0
-1
-4
-3
-3
-2
-1
-1
-0
-1
-1
-3
-0
-
-39
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-1087
-Gunzwil
-2262
-Gurmels
-1209
-Gurtnellen
-867
-Gurzelen
-782
-Guttannen
-6108
-Guttet
-4656
-Güttingen
-6624
-Gy
-579
-Habkern
-220
-Hagenbuch
-2579
-Hägendorf
-3201
-Häggenschwil
-4068
-Hägglingen
-3941
-Haldenstein
-2971
-Hallau
-2971 A * Hallau-Wunderklingen
-4197
-Hallwil
-2520
-Halten
-1028
-Hämikon
-2402
-Härkingen
-1005
-Hasle (LU)
-406
-Hasle bei Burgdorf
-1610
-Haslen
-783
-Hasliberg
-1611
-Hätzingen
-4487
-Hauptwil
-4
-Hausen am Albis
-4100
-Hausen bei Brugg
-2281
-Haut-Vully
-6454
-Hauterive
-2137
-Hauteville
-6481
-Les Hauts-Geneveys
-5
-Hedingen
-4416
-Hefenhofen
-3032
-Heiden
-927
-Heiligenschwendi
-928
-Heimberg
-977
-Heimenhausen
-407
-Heimiswil
-2296
-Heitenried
-4251
-Hellikon
-
-1
-0
-0
-1
-1
-2
-0
-4
-2
-0
-3
-0
-1
-1
-1
-2
-0
-0
-0
-1
-1
-1
-0
-3
-0
-0
-1
-3
-0
-5
-0
-0
-1
-0
-2
-3
-5
-1
-0
-0
-0
-
-3372
-2934
-4198
-31
-2424
-610
-4811
-6084
-6084
-1507
-1132
-3001
-6625
-4069
-152
-4166
-979
-221
-436
-1088
-929
-2618
-409
-3691
-117
-4007
-132
-173
-1030
-1031
-59
-2475
-930
-2476
-222
-580
-1032
-4492
-4199
-2425
-2886
-
-Hemberg
-Hemmental
-Hendschiken
-Henggart
-Herbetswil
-Herbligen
-Herdern
-Hérémence
-Hérémence seulement
-Hergiswil (NW)
-Hergiswil bei Willisau
-Herisau
-Hermance
-Hermetschwil-Staffeln
-Herrliberg
-Herznach
-Herzogenbuchsee
-Hettlingen
-La Heutte
-Hildisrieden
-Hilterfingen
-Himmelried
-Hindelbank
-Hinterrhein
-Hinwil
-Hirschthal
-Hirzel
-Hittnau
-Hitzkirch
-Hochdorf
-Hochfelden
-Hochwald
-Höfen
-Hofstetten (SO)
-Hofstetten bei Elgg
-Hofstetten bei Brienz
-Hohenrain
-Hohentannen
-Holderbank (AG)
-Holderbank (SO)
-Hölstein
-
-40
-
-A
-
-*
-
-Zona
-1989
-
-1
-0
-0
-2
-0
-1
-0
-0
-3
-2
-1
-3
-4
-0
-6
-0
-3
-1
-0
-0
-6
-0
-2
-3
-2
-0
-0
-0
-1
-3
-2
-1
-1
-3
-0
-1
-0
-0
-0
-0
-0
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-4136
-931
-153
-4816
-133
-60
-4421
-4167
-2523
-1058
-1210
-2548
-4937
-32
-3002
-1703
-61
-4200
-134
-87
-4583
-954
-4821
-
-Holziken
-Homberg
-Hombrechtikon
-Homburg
-Horgen
-Höri
-Horn
-Hornussen
-Horriwil
-Horw
-Hospental
-Hubersdorf
-Hugelshofen
-Humlikon
-Hundwil
-Hünenberg
-Hüntwangen
-Hunzenschwil
-Hütten
-Hüttikon
-Hüttlingen
-Huttwil
-Hüttwilen
-
-0
-1
-3
-0
-5
-3
-1
-0
-0
-7
-2
-0
-0
-0
-0
-3
-0
-0
-0
-0
-0
-1
-0
-
-739
-5284
-582
-1211
-6134
-5486
-5009
-2849
-362
-
-Ipsach
-Iragna
-Iseltwald
-Isenthal
-Isérables
-L’Isle
-Isone
-Itingen
-Ittigen
-
-5
-0
-1
-0
-1
-0
-0
-3
-13
-
-2138
-540
-3863
-3952
-738
-3335
-4071
-5885
-3405
-2081
-5585
-6626
-
-Jaun
-Jegenstorf
-Jenaz
-Jenins
-Jens
-Jona
-Jonen
-Jongny
-Jonschwil
-La Joux (FR)
-Jouxtens-Mézery
-Jussy
-
-3
-3
-0
-0
-1
-5
-1
-3
-0
-1
-4
-4
-
-4252
-4308
-4169
-304
-3313
-4871
-564
-565
-2850
-2580
-6
-305
-869
-870
-411
-1404
-2265
-4426
-
-Kaiseraugst
-Kaiserstuhl
-Kaisten
-Kallnach
-Kaltbrunn
-Kaltenbach
-Kandergrund
-Kandersteg
-Känerkinden
-Kappel (SO)
-Kappel am Albis
-Kappelen
-Kaufdorf
-Kehrsatz
-Kernenried
-Kerns
-Kerzers
-Kesswil
-
-3
-0
-0
-0
-0
-1
-2
-5
-0
-3
-0
-1
-1
-9
-0
-1
-4
-0
-
-*
-
-6239
-Icogne
-3942
-Igis
-3942 A Igis/Landquart
-3574
-Ilanz
-1363
-Illgau
-4661
-Illighausen
-174
-Illnau-Effretikon
-5110 * Indemini
-1364
-Ingenbohl
-980
-Inkwil
-3706 * Innerferrera
-784
-Innertkirchen
-496
-Ins
-581
-Interlaken
-5111
-Intragna
-5111 A * Intragna/Rasa/Verdasio
-1033
-Inwil
-
-0
-0
-2
-2
-0
-0
-7
-2
-2
-1
-4
-2
-1
-4
-0
-1
-0
-
-41
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-2403
-2492
-611
-135
-4030
-6197
-412
-3392
-872
-873
-4275
-354
-33
-328
-2619
-4309
-3871
-62
-7
-1089
-4310
-4276
-355
-355
-355
-355
-355
-355
-355
-355
-355
-612
-413
-1133
-566
-414
-4671
-666
-2525
-1059
-3354
-
-Kestenholz
-Kienberg
-Kiesen
-Kilchberg (ZH)
-Killwangen
-Kippel
-Kirchberg (BE)
-Kirchberg (SG)
-Kirchdorf (BE)
-Kirchenthurnen
-Kirchleerau
-Kirchlindach
-Kleinandelfingen
-Kleindietwil
-Kleinlützel
-Klingnau
-Klosters-Serneus
-Kloten
-Knonau
-Knutwil
-Koblenz
-Kölliken
-Köniz
-Köniz-Dorf
-Köniz-Liebefeld
-Köniz-Niederwangen
-Köniz-Oberwangen
-Köniz-Schliern
-Köniz-Spiegel
-Köniz-Wabern
-Köniz übrige Gemeinde
-Konolfingen
-Koppigen
-Kottwil
-Krattigen
-Krauchthal
-Kreuzlingen
-Kriechenwil
-Kriegstetten
-Kriens
-Krummenau
-
-0
-0
-1
-8
-5
-2
-2
-2
-0
-1
-0
-7
-0
-1
-0
-1
-4
-10
-0
-1
-2
-0
-10
-13
-13
-8
-6
-12
-13
-13
-5
-3
-1
-0
-1
-1
-5
-1
-0
-8
-1
-
-3882
-4031
-154
-1331
-4008
-2453
-
-Küblis
-Künten
-Küsnacht (ZH)
-Küssnacht am Rigi
-Küttigen
-Kyburg-Buchegg
-
-42
-
-A
-B
-C
-D
-E
-F
-G
-H
-
-3575
-Laax
-1344
-Lachen
-6627
-Laconnex
-3576 * Ladir
-6750
-Lajoux (JU)
-6286
-Lalden
-722
-Lamboing
-5189
-Lamone
-2887
-Lampenberg
-6628
-Lancy
-6455
-Le Landeron
-613
-Landiswil
-4687
-Landschlacht
-2888
-Langenbruck
-2550
-Langendorf
-329
-Langenthal
-136
-Langnau am Albis
-1134
-Langnau bei Reiden
-902
-Langnau im Emmental
-4678
-Langrickenbach
-3924 * Langwies
-3924 A * Langwies/Sapün/Fondei
-3513
-Lantsch/Lenz
-842
-Lauenen
-1365
-Lauerz
-2852
-Läufelfingen
-647
-Laufen
-34
-Laufen-Uhwiesen
-4170
-Laufenburg
-667
-Laupen
-2426
-Laupersdorf
-903
-Lauperswil
-5586
-Lausanne
-2828
-Lausen
-
-Zona
-1989
-
-0
-0
-8
-1
-4
-0
-1
-1
-4
-2
-0
-0
-0
-2
-0
-13
-1
-1
-2
-1
-3
-4
-5
-0
-4
-0
-2
-3
-2
-2
-0
-0
-3
-2
-1
-2
-0
-1
-13
-5
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-584
-Lauterbrunnen
-584 A Lauterbrunnen-Mürren
-584 B Lauterbrunnen-Wengen
-5112
-Lavertezzo
-5406
-Lavey-Morcles
-5406 A * Lavey/Morcles seul
-5637
-Lavigny
-3743 * Lavin
-6061
-Lax
-4311
-Leibstadt
-4137
-Leimbach (AG)
-330
-Leimiswil
-585
-Leissigen
-4312
-Lengnau (AG)
-387
-Lengnau (BE)
-792
-Lenk
-6240
-Lens
-2202
-Lentigny
-4201
-Lenzburg
-4313
-Leuggern
-6110
-Leuk
-6111
-Leukerbad
-4138
-Leutwil
-388
-Leuzigen
-5407
-Leysin
-6135
-Leytron
-3374
-Lichtensteig
-6033
-Liddes
-2269
-Liebistorf
-648
-Liesberg
-2829
-Liestal
-5873
-Le Lieu
-5873 A * Le Lieu/
-Charbonnières-D.
-740
-Ligerz
-6456
-Lignières
-5253
-Ligornetto
-542
-Limpach
-176
-Lindau
-614
-Linden
-5315 * Linescio
-
-3
-6
-6
-0
-3
-5
-0
-2
-1
-0
-0
-1
-1
-1
-4
-6
-1
-0
-2
-1
-1
-4
-0
-0
-7
-0
-0
-2
-0
-0
-6
-2
-2
-3
-0
-1
-1
-0
-1
-1
-
-N. Comune
-
-Luogo di lavoro
-
-1613
-Linthal
-1060 A Littau/Reussbühl
-5113
-Locarno
-6436
-Le Locle
-5285
-Lodrino
-3707 * Lohn (GR)
-2917
-Lohn (SH)
-2526
-Lohn (SO)
-2903
-Löhningen
-4738
-Lommis
-2551
-Lommiswil
-5638
-Lonay
-5190
-Lopagno
-5115
-Losone
-3821
-Lostallo
-2493
-Lostorf
-331
-Lotzwil
-3842 * Lü
-5675
-Lucens
-1614
-Luchsingen
-1614 A Luchsingen-Augwil
-63
-Lufingen
-63 A Lufingen-Augwil
-5191
-Lugaggia
-5192
-Lugano
-5639
-Lully (VD)
-3595
-Lumbrein
-3595 A * Lumbrein-Surin
-5010
-Lumino
-1405
-Lungern
-4104
-Lupfig
-2830
-Lupsingen
-497
-Lüscherz
-2454
-Lüsslingen
-2083
-Lussy (FR)
-5640
-Lussy-sur-Morges
-2527
-Luterbach
-2455
-Lüterkofen-Ichertswil
-1135
-Luthern
-3393
-Lütisburg
-5606
-Lutry
-
-Zona
-1989
-
-1
-8
-8
-6
-2
-3
-0
-1
-0
-0
-1
-4
-1
-5
-0
-3
-2
-4
-1
-1
-3
-1
-3
-1
-10
-1
-2
-3
-2
-0
-0
-1
-1
-0
-0
-0
-3
-0
-0
-0
-8
-
-43
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-586
-955
-3033
-3891
-1061
-306
-415
-
-Lütschental
-Lützelflüh
-Lutzenberg
-Luzein
-Luzern
-Lyss
-Lyssach
-
-1
-1
-0
-0
-8
-6
-0
-
-332
-3783
-5116
-4253
-4032
-5317
-5193
-3953
-2853
-3926
-3954
-3912
-697
-1062
-5041
-5
-2026
-5194
-1006
-3253
-6457
-2206
-3533
-5195
-2140
-4941
-35
-6136
-6137
-6178
-8
-6085
-5196
-
-Madiswil
-Madulain
-Magadino
-Magden
-Mägenwil
-Maggia
-Magliaso
-Maienfeld
-Maisprach
-Maladers
-Malans
-Malix
-Malleray
-Malters
-Malvaglia
-Männedorf
-Mannens-Grandsivaz
-Manno
-Marbach (LU)
-Marbach (SG)
-Marin-Epagnier
-Marly
-Marmorera
-Maroggia
-Marsens
-Märstetten
-Marthalen
-Martigny
-Martigny-Combe
-Martisberg
-Maschwanden
-Mase
-Massagno
-
-1
-3
-1
-0
-0
-0
-1
-1
-0
-0
-0
-0
-1
-2
-0
-5
-0
-2
-0
-0
-5
-5
-2
-0
-0
-0
-0
-3
-0
-2
-0
-2
-8
-
-44
-
-*
-
-*
-*
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-6215
-Massongex
-2086
-Massonnens
-3943
-Mastrils
-5919
-Mathod
-3708 * Mathon
-2208
-Matran
-1615
-Matt
-587
-Matten bei Interlaken
-543
-Mattstetten
-2427
-Matzendorf
-4591
-Matzingen
-1091
-Mauensee
-195
-Maur
-5011
-Medeglia
-3983
-Medel (Lucmagn)
-3983 A * Medel (Lucmagn) Platta
-3692 * Medels im Rheinwald
-1063
-Meggen
-1064
-Meierskappel
-307
-Meikirch
-156
-Meilen
-6629
-Meinier
-390
-Meinisberg
-785
-Meiringen
-4202
-Meisterschwanden
-5197
-Melano
-333
-Melchnau
-5198
-Melide
-4033
-Mellingen
-3293
-Mels
-2620
-Meltingen
-5254
-Mendrisio
-4139
-Menziken
-1704
-Menzingen
-1136
-Menznau
-5318 * Menzonio
-4234
-Merenschwand
-2936
-Merishausen
-6715
-Mervelier
-741
-Merzligen
-3822
-Mesocco
-
-1
-1
-0
-0
-2
-2
-0
-4
-3
-0
-0
-0
-4
-0
-2
-3
-3
-6
-1
-6
-6
-9
-1
-4
-0
-0
-1
-2
-1
-1
-0
-4
-2
-2
-0
-2
-0
-0
-0
-1
-0
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-3822 A * Mesocco/San Bernardino
-2457
-Messen
-9
-Mettmenstetten
-2477
-Metzerlen
-5489
-Mex (VD)
-2271
-Meyriez
-6630
-Meyrin
-2087
-Mézières (FR)
-5791
-Mézières (VD)
-5199
-Mezzovico-Vira
-2088
-Middes
-6794
-Miécourt
-6241
-Miège
-5723
-Mies
-5118
-Minusio
-615
-Mirchel
-2272
-Misery
-1616
-Mitlödi
-3406
-Mogelsberg
-4254
-Möhlin
-6242
-Mollens (VS)
-1617
-Mollis
-3502 * Mon
-196
-Mönchaltorf
-5587
-Le Mont-sur-Lausanne
-5859
-Mont-sur-Rolle
-5201
-Montagnola
-2028
-Montagny-la-Ville
-2029
-Montagny-les-Monts
-5922
-Montagny-près-Yverdon
-6243
-Montana
-6243 A Montana-Station
-6243 B Montana-Village
-5756
-Montcherand
-5013
-Monte Carasso
-5202
-Monteggio
-2032
-Montet (Broye)
-6751
-Montfaucon
-4106
-Mönthal
-6153
-Monthey
-6482
-Montmollin
-
-3
-0
-1
-1
-1
-0
-13
-0
-1
-0
-0
-0
-0
-3
-8
-1
-0
-0
-0
-2
-0
-1
-2
-2
-8
-1
-2
-0
-0
-1
-2
-6
-6
-0
-4
-0
-0
-0
-0
-3
-0
-
-5792
-5886
-5492
-6717
-4277
-544
-5257
-5258
-5203
-6179
-5642
-742
-4203
-3596
-2143
-5527
-1366
-3214
-3394
-6507
-5678
-700
-6718
-5259
-4009
-4235
-6062
-668
-1618
-4278
-876
-3534
-4831
-4107
-2428
-4255
-546
-
-Montpreveyres
-Montreux
-Montricher
-Montsevelier
-Moosleerau
-Moosseedorf
-Morbio Inferiore
-Morbio Superiore
-Morcote
-Mörel
-Morges
-Mörigen
-Möriken-Wildegg
-Morissen
-Morlon
-Morrens (VD)
-Morschach
-Mörschwil
-Mosnang
-Môtiers (NE)
-Moudon
-Moutier
-Movelier
-Muggio
-Muhen
-Mühlau
-Mühlebach
-Mühleberg
-Mühlehorn
-Mühlethal
-Mühlethurnen
-Mulegns
-Müllheim
-Mülligen
-Mümliswil-Ramiswil
-Mumpf
-Münchenbuchsee/
-Zollikofen Station
-Münchenbuchsee
-Münchenstein
-Münchenwiler
-
-1
-8
-0
-0
-0
-7
-4
-1
-0
-1
-7
-2
-2
-2
-0
-2
-0
-2
-1
-0
-3
-3
-0
-1
-0
-0
-2
-2
-0
-1
-1
-2
-0
-0
-0
-0
-12
-
-546
-2810
-669
-
-*
-
-*
-
-*
-
-*
-
-A
-
-8
-12
-1
-
-45
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-547
-4172
-4746
-6006
-616
-6063
-2274
-498
-3202
-1367
-1367
-5120
-4279
-4236
-356
-6753
-2034
-2275
-3843
-3503
-2811
-5205
-
-Münchringen
-Münchwilen (AG)
-Münchwilen (TG)
-Mund
-Münsingen
-Münster (VS)
-Muntelier
-Müntschemier
-Muolen
-Muotathal
-Muotathal/Bisistal
-Muralto
-Murgenthal
-Muri (AG)
-Muri bei Bern
-Muriaux
-Murist
-Murten
-Müstair
-Mutten
-Muttenz
-Muzzano
-
-0
-0
-0
-2
-7
-2
-1
-1
-0
-0
-1
-8
-2
-2
-10
-0
-0
-5
-4
-2
-12
-1
-
-Näfels
-Naters
-Nax
-Nebikon
-Neerach
-Neftenbach
-Neggio
-Neirivue
-Nendaz
-Nendaz (Basse)
-Nendaz (Haute)
-Nennigkofen
-Nesslau
-Netstal
-Neuchâtel
-Neudorf
-Neuendorf
-Neuenegg
-
-0
-4
-2
-1
-1
-3
-1
-0
-1
-2
-3
-0
-1
-0
-7
-0
-0
-3
-
-670
-4034
-1093
-2937
-1705
-4498
-2904
-723
-2211
-743
-981
-2405
-3422
-2891
-2494
-6198
-89
-2495
-90
-3423
-617
-4204
-877
-4596
-982
-588
-4035
-1622
-6064
-91
-618
-4072
-2552
-724
-6508
-6754
-2213
-1094
-5207
-5260
-5408
-
-Neuenegg-Thörishaus
-Neuenhof
-Neuenkirch
-Neuhausen am Rheinfall
-Neuheim
-Neukirch an der Thur
-Neunkirch
-La Neuveville
-Neyruz (FR)
-Nidau
-Niederbipp
-Niederbuchsiten
-Niederbüren
-Niederdorf
-Niedererlinsbach
-Niedergesteln
-Niederglatt
-Niedergösgen
-Niederhasli
-Niederhelfenschwil
-Niederhünigen
-Niederlenz
-Niedermuhlern
-Niederneunforn
-Niederönz
-Niederried bei Interlaken
-Niederrohrdorf
-Niederurnen
-Niederwald
-Niederweningen
-Niederwichtrach
-Niederwil (AG)
-Niederwil (SO)
-Nods
-Noiraigue
-Le Noirmont
-Noréaz
-Nottwil
-Novaggio
-Novazzano
-Noville
-
-1619
-6007
-6086
-1137
-88
-223
-5206
-2144
-6024
-6024
-6024
-2459
-3355
-1620
-6458
-1092
-2404
-670
-
-46
-
-A
-
-*
-*
-
-A
-B
-
-A
-
-*
-
-Zona
-1989
-
-5
-6
-0
-5
-3
-0
-0
-3
-2
-8
-2
-0
-0
-0
-2
-0
-4
-2
-4
-0
-1
-1
-1
-0
-2
-1
-3
-1
-2
-0
-1
-0
-0
-0
-0
-2
-0
-2
-1
-1
-1
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-3693
-2478
-2621
-64
-5724
-1706
-357
-983
-4108
-2406
-3424
-418
-619
-2892
-1508
-2553
-3111
-4036
-65
-6112
-245
-4010
-2496
-4109
-2528
-6065
-92
-2497
-2972
-3375
-4173
-934
-1368
-1095
-4140
-935
-4073
-4256
-984
-589
-
-*
-
-*
-
-*
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Nufenen
-Nuglar-St. Pantaleon
-Nunningen
-Nürensdorf
-Nyon
-
-3
-0
-1
-4
-9
-
-Oberägeri
-Oberbalm
-Oberbipp
-Oberbözberg
-Oberbuchsiten
-Oberbüren
-Oberburg
-Oberdiessbach
-Oberdorf (BL)
-Oberdorf (NW)
-Oberdorf (SO)
-Oberegg
-Oberehrendingen
-Oberembrach
-Oberems
-Oberengstringen
-Oberentfelden
-Obererlinsbach
-Oberflachs
-Obergerlafingen
-Obergesteln
-Oberglatt
-Obergösgen
-Oberhallau
-Oberhelfenschwil
-Oberhof
-Oberhofen am Thunersee
-Oberiberg
-Oberkirch
-Oberkulm
-Oberlangenegg
-Oberlunkhofen
-Obermumpf
-Oberönz
-Oberried am Brienzersee
-
-1
-1
-1
-0
-1
-1
-3
-1
-1
-0
-1
-1
-2
-1
-2
-7
-4
-1
-0
-0
-2
-5
-3
-0
-0
-0
-5
-1
-1
-0
-1
-0
-0
-2
-1
-
-137
-3254
-4037
-4237
-3612
-2298
-4038
-36
-334
-620
-1623
-3407
-6066
-93
-621
-4074
-2812
-391
-766
-10
-1624
-985
-6798
-6798
-
-Oberrieden
-Oberriet (SG)
-Oberrohrdorf
-Oberrüti
-Obersaxen
-Oberschrot
-Obersiggenthal
-Oberstammheim
-Obersteckholz
-Oberthal
-Oberurnen
-Oberuzwil
-Oberwald
-Oberweningen
-Oberwichtrach
-Oberwil (AG)
-Oberwil (BL)
-Oberwil bei Büren
-Oberwil im Simmental
-Obfelden
-Obstalden
-Ochlenberg
-Ocourt
-Ocourt/Montvoie/
-La Motte
-Oekingen
-Oensingen
-Oeschgen
-Oetwil am See
-Oetwil an der Limmat
-Oftringen
-Olivone
-Ollon
-Ollon/Arveyes
-Ollon/Chesières
-Ollon/Villars
-Olsberg
-Olten
-Oltingen
-Onex
-Onnens (FR)
-
-2529
-2407
-4175
-157
-246
-4280
-5043
-5409
-5409
-5409
-5409
-4257
-2581
-2855
-6631
-2215
-
-*
-
-A
-
-A
-B
-C
-
-Zona
-1989
-
-6
-1
-2
-0
-2
-0
-5
-0
-1
-1
-2
-2
-2
-1
-2
-2
-8
-1
-1
-0
-0
-1
-0
-1
-0
-3
-0
-2
-5
-3
-0
-2
-4
-4
-4
-0
-5
-0
-13
-0
-
-47
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-66
-622
-5757
-5208
-2856
-5410
-5410
-
-Opfikon
-Oppligen
-Orbe
-Origlio
-Ormalingen
-Ormont-Dessous
-Ormont-Dessous/
-Comballaz
-Ormont-Dessous/Forclaz
-Ormont-Dessous/Mosses
-Ormont-Dessus
-Oron-la-Ville
-Orpund
-Orselina
-Orsières
-Orsières/Champex
-Orvin
-Osogna
-Ossingen
-Ostermundigen
-Otelfingen
-Othmarsingen
-Ottenbach
-Oulens-sous-Echallens
-
-3
-3
-2
-0
-8
-6
-2
-4
-0
-1
-0
-13
-1
-1
-1
-0
-
-Pagig
-Pailly
-Palagnedra
-Palézieux
-Pambio-Noranco
-Pampigny
-Le Pâquier (FR)
-Paradiso
-Parpan
-Paspels
-Paudex
-Payerne
-Pazzallo
-Peccia
-Peist
-Penthalaz
-
-2
-1
-1
-2
-1
-1
-1
-10
-2
-0
-8
-5
-1
-2
-2
-2
-
-5410
-5410
-5411
-5793
-744
-5121
-6034
-6034
-438
-5286
-37
-363
-94
-4205
-11
-5529
-3928
-5530
-5122
-5795
-5209
-5494
-2145
-5210
-3913
-3634
-5588
-5822
-5211
-5320
-3929
-5495
-
-48
-
-A
-B
-C
-
-A
-
-*
-*
-
-*
-
-*
-*
-
-Zona
-1989
-
-9
-1
-3
-1
-2
-2
-3
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-5496
-Penthaz
-6632
-Perly-Certoux
-701
-Perrefitte
-5860
-Perroy
-5076
-Personico
-439
-Péry
-6412
-Peseux
-3294
-Pfäfers
-3294 A Pfäfers-Margrethenberg
-177
-Pfäffikon
-1139
-Pfaffnau
-1096
-Pfeffikon
-2813
-Pfeffingen
-224
-Pfungen
-4837
-Pfyn
-5014
-Pianezzo
-392
-Pieterlen
-3613 * Pigniu/Panix
-2299 A Plaffeien/Schwarzsee
-6633
-Plan-les-Ouates
-2300
-Plasselb
-6719
-Pleigne
-6719 A * Pleigne/Lucelle
-5532
-Poliez-le-Grand
-5533
-Poliez-Pittet
-5077
-Pollegio
-5497
-Pompaples
-5926
-Pomy
-2147
-Pont-la-Ville
-5212
-Ponte Capriasca
-5213
-Ponte Tresa
-2217
-Ponthaux
-3784
-Pontresina
-3784 A * Pontresina/Bernina-Suot
-6437
-Les Ponts-de-Martel
-6800
-Porrentruy
-745
-Port
-6154
-Port-Valais
-5214
-Porza
-3561
-Poschiavo
-3561 A * Poschiavo-la Motta
-
-2
-9
-0
-0
-0
-1
-4
-1
-4
-4
-1
-0
-3
-3
-0
-1
-3
-3
-2
-10
-0
-1
-2
-0
-0
-0
-0
-0
-0
-1
-3
-0
-8
-9
-1
-4
-7
-2
-1
-1
-4
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-3561 B * Poschiavo-la Rösa
-3561 C * Poschiavo-Osp. Bernina
-3561 D * Poschiavo-Sfazu
-2219
-Posieux
-5725
-Prangins
-2220
-Praroman
-5078
-Prato (Leventina)
-5321 * Prato-Sornico
-2831
-Pratteln
-5215
-Pregassona
-6634
-Pregny-Chambesy
-725
-Prêles
-5015
-Preonzo
-6635
-Presinge
-5643
-Préverenges
-2221
-Prez-vers-Noréaz
-5589
-Prilly
-5607
-Puidoux
-5590
-Pully
-3785
-La Punt-Chamues-ch
-6636
-Puplinge
-5216
-Pura
-
-3
-3
-3
-4
-4
-0
-1
-2
-9
-8
-10
-0
-0
-4
-5
-0
-13
-3
-13
-3
-9
-1
-
-3295
-Quarten
-3295 A * Quarten-Quinten
-5079
-Quinto
-
-2
-3
-2
-
-309
-Radelfingen
-67
-Rafz
-1037
-Rain
-2832
-Ramlinsburg
-3751
-Ramosch
-3751 A * Ramosch/Vnà
-2963
-Ramsen
-5262
-Rancate
-5760
-Rances
-6287
-Randa
-6244
-Randogne
-6244 A Randogne/MontanaVermala
-310
-Rapperswil (BE)
-
-3
-1
-0
-0
-2
-4
-1
-0
-0
-2
-1
-6
-
-3336
-Rapperswil (SG)
-6199
-Raron
-1212 * Realp
-3255
-Rebstein
-2530
-Recherswil
-2301
-Rechthalten
-6067
-Reckingen (VS)
-6801
-Réclère
-6801 A * Réclère/Les Grottes
-703
-Reconvilier
-95
-Regensberg
-96
-Regensdorf
-3034
-Rehetobel
-567
-Reichenbach im
-Kandertal
-1345
-Reichenburg
-1140
-Reiden
-2893
-Reigoldswil
-4141
-Reinach (AG)
-2814
-Reinach (BL)
-4281
-Reitnau
-4315
-Rekingen (AG)
-2333
-Remaufens
-4039
-Remetschwil
-4110
-Remigen
-441
-Renan (BE)
-5591
-Renens (VD)
-3035
-Reute (AR)
-767
-Reutigen
-3723
-Rhäzüns
-38
-Rheinau
-3235
-Rheineck
-4258
-Rheinfelden
-2148
-Riaz
-1141
-Richenthal
-138
-Richterswil
-2857
-Rickenbach (BL)
-1097
-Rickenbach (LU)
-2582
-Rickenbach (SO)
-225
-Rickenbach (ZH)
-4751
-Rickenbach bei Wil
-
-0
-
-Luogo di lavoro
-
-Zona
-1989
-
-5
-0
-3
-0
-1
-0
-2
-0
-1
-1
-1
-8
-0
-3
-0
-1
-0
-2
-9
-0
-0
-0
-0
-0
-1
-13
-0
-1
-0
-0
-0
-4
-0
-0
-6
-0
-0
-2
-2
-3
-
-49
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-6139
-Riddes
-6008
-Ried bei Brig
-2276
-Ried bei Kerzers
-3314
-Rieden
-1625
-Riedern
-2554
-Riedholz
-2703
-Riehen
-3579 * Riein
-1369 * Riemenstalden
-4316
-Rietheim
-12
-Rifferswil
-879
-Riggisberg
-590
-Ringgenberg (BE)
-4111
-Riniken
-3536
-Riom-Parsonz
-5726
-La Rippe
-1707
-Risch
-6068 * Ritzingen
-5263
-Riva San Vitale
-5609
-Rivaz
-5217
-Rivera
-2149
-La Roche
-5413
-Roche (VD)
-6802 * Roche-d’Or
-6413
-Rochefort
-2479
-Rodersdorf
-653
-Roggenburg
-653 A * Roggenburg-Neumühle
-1142
-Roggliswil
-337
-Roggwil (BE)
-4431
-Roggwil (TG)
-4011
-Rohr (AG)
-338
-Rohrbach
-339
-Rohrbachgraben
-5861
-Rolle
-5761
-Romainmôtier-Envy
-5592
-Romanel-sur-Lausanne
-5645
-Romanel-sur-Morges
-4436
-Romanshorn
-1039
-Römerswil
-2096
-Romont (FR)
-
-2
-1
-0
-0
-1
-0
-11
-2
-1
-0
-0
-2
-3
-2
-2
-0
-1
-2
-0
-0
-1
-1
-0
-1
-0
-1
-0
-1
-0
-2
-0
-4
-1
-1
-5
-0
-6
-0
-3
-0
-3
-
-1007
-3537
-5125
-1065
-5798
-68
-3215
-3216
-650
-3808
-6721
-2222
-5842
-986
-
-Romoos
-Rona
-Ronco sopra Ascona
-Root
-Ropraz
-Rorbas
-Rorschach
-Rorschacherberg
-Röschenz
-Rossa
-Rossemaison
-Rossens (FR)
-Rossinière
-Röthenbach bei
-Herzogenbuchsee
-Röthenbach im
-Emmental
-Rothenbrunnen
-Rothenburg
-Rothenfluh
-Rothenthurm
-Rothrist
-Rottenschwil
-Rougemont
-Roveredo (GR)
-Roveredo (Tl)
-Rovio
-Rubigen
-Rüderswil
-Rüdlingen
-Rudolfstetten
-Rüdtligen-Alchenflüh
-Rue
-Rüeggisberg
-Rüegsau
-Rueun
-Rüfenach
-Rumisberg
-Rümlang
-Rümlingen
-Rünenberg
-Rupperswil
-
-50
-
-904
-3637
-1040
-2858
-1370
-4282
-4238
-5843
-3834
-5218
-5219
-623
-905
-2938
-4015
-420
-2097
-880
-956
-3614
-4112
-987
-97
-881
-2860
-4206
-
-*
-
-*
-
-Zona
-1989
-
-0
-2
-0
-1
-0
-4
-3
-4
-1
-1
-0
-0
-2
-1
-1
-0
-4
-0
-1
-3
-0
-3
-0
-1
-0
-5
-1
-0
-3
-2
-0
-2
-1
-0
-0
-1
-8
-1
-0
-0
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-853
-3580
-139
-178
-6637
-1098
-3103
-3256
-1626
-118
-393
-882
-340
-2555
-
-Rüschegg
-Ruschein
-Rüschlikon
-Russikon
-Russin
-Ruswil
-Rüte
-Rüthi (Rheintal)
-Rüti (GL)
-Rüti (ZH)
-Rüti bei Büren
-Rüti bei Riggisberg
-Rütschelen
-Rüttenen
-
-3788
-S-Chanf
-843
-Saanen
-843 A * Saanen-Abländschen
-3883
-Saas
-6288
-Saas Almagell
-6289
-Saas Balen
-6290
-Saas Fee
-6291
-Saas Grund
-1406
-Sachseln
-4283
-Safenwil
-3651
-Safien
-746
-Safnern
-6423
-La Sagne
-3581
-Sagogn
-706
-Saicourt
-6757
-Saignelégier
-6140
-Saillon
-5568
-Sainte-Croix
-5568 A * Sainte-Croix/L’Auberson
-5220
-Sala Capriasca
-4851
-Salenstein
-2152
-Sâle (Gruyère)
-6113
-Salgesch
-6264
-Salins
-4441
-Salmsach
-5265
-Salorino
-
-Zona
-1989
-
-1
-0
-7
-0
-4
-2
-0
-0
-0
-3
-1
-1
-1
-1
-4
-6
-7
-0
-4
-2
-5
-3
-1
-0
-3
-4
-0
-0
-1
-2
-0
-4
-5
-1
-0
-0
-0
-2
-1
-0
-
-N. Comune
-
-Luogo di lavoro
-
-3538 * Salouf
-6218
-Salvan
-3786
-Samedan
-3752 * Samnaun
-5127
-San Nazzaro
-3835
-San Vittore
-5017
-Sant’Antonino
-5018 A * Sant’Antonio/Carena
-3296
-Sargans
-4076
-Sarmenstorf
-1407
-Sarnen
-5498
-La Sarraz
-6638
-Satigny
-1371
-Sattel
-6484
-Savagnier
-6265
-Savièse
-5611
-Savigny
-3539
-Savognin
-5221
-Savosa
-5221 A Savosa/Crocifisso
-6141
-Saxon
-2939
-Schaffhausen
-4207
-Schafisheim
-906
-Schangnau
-3315
-Schänis
-3638
-Scharans
-1213
-Schattdorf
-786
-Schattenhalb
-3639 * Scheid
-1099
-Schenkon
-4113
-Scherz
-4688
-Scherzingen
-747
-Scheuren
-3962
-Schiers
-3962 A * Schiers/Schuders
-4114
-Schinznach Bad
-4115
-Schinznach Dorf
-226
-Schlatt
-3104
-Schlatt-Haslen
-98
-Schleinikon
-2952
-Schleitheim
-
-Zona
-1989
-
-2
-1
-8
-4
-0
-0
-1
-1
-2
-0
-1
-0
-6
-1
-0
-2
-3
-2
-4
-7
-2
-7
-1
-2
-1
-0
-0
-1
-3
-4
-0
-1
-1
-0
-3
-2
-0
-0
-0
-0
-1
-
-51
-
-172.220.111.31
-
-N. Comune
-
-Luogo di lavoro
-
-1100
-247
-4142
-624
-3582
-3338
-4143
-2305
-3514
-4318
-2461
-99
-4144
-140
-2815
-3003
-2583
-1041
-4756
-1143
-1346
-4259
-311
-1008
-4176
-748
-1627
-592
-1066
-341
-3004
-3105
-197
-1372
-3762
-988
-312
-1214
-119
-709
-1215
-
-Schlierbach
-Schlieren
-Schlossrued
-Schlosswil
-Schluein
-Schmerikon
-Schmiedrued
-Schmitten (FR)
-Schmitten (GR)
-Schneisingen
-Schnottwil
-Schöfflisdorf
-Schöftland
-Schönenberg (ZH)
-Schönenbuch
-Schönengrund
-Schönenwerd
-Schongau
-Schönholzerswilen
-Schötz
-Schübelbach
-Schupfart
-Schüpfen
-Schüpfheim
-Schwaderloch
-Schwadernau
-Schwanden (GL)
-Schwanden bei Brienz
-Schwarzenberg
-Schwarzhäusern
-Schwellbrunn
-Schwende
-Schwerzenbach
-Schwyz
-Scuol
-Seeberg
-Seedorf (BE)
-Seedorf (UR)
-Seegräben
-Seehof
-Seelisberg
-
-52
-
-*
-
-*
-
-Consiglio federale e Amministrazione federale
-
-Zona
-1989
-
-0
-8
-0
-0
-0
-0
-0
-2
-2
-0
-0
-1
-0
-1
-3
-0
-3
-0
-0
-1
-1
-0
-2
-3
-0
-1
-1
-2
-1
-1
-0
-0
-4
-2
-6
-1
-2
-0
-1
-1
-0
-
-N. Comune
-
-Luogo di lavoro
-
-4208
-Seengen
-2480
-Seewen
-3972
-Seewis im Prättigau
-883
-Seftigen
-6069 * Selkingen
-2833
-Seltisberg
-2556
-Selzach
-6035
-Sembrancher
-5019
-Sementina
-1102
-Sempach
-2336
-Semsales
-3274
-Sennwald
-3763
-Sent
-3763 A * Sent-Suren
-4209
-Seon
-5799
-Servion
-5222
-Sessa
-227
-Seuzach
-3275
-Sevelen
-3615 * Siat
-2953
-Siblingen
-6248
-Sierre
-4319
-Siglistorf
-907
-Signau
-5728
-Signy-Avenex
-938
-Sigriswil
-1216
-Silenen
-3640
-Sils im Domleschg
-3789 A * Sils im Engadin/Fex
-3789
-Sils im Engadin/Segl
-3790
-Silvaplana
-6009 * Simplon
-4239
-Sins
-6266
-Sion
-4764
-Sirnach
-499
-Siselen
-2861
-Sissach
-4177
-Sisseln
-2099
-Siviriez
-3823
-Soazza
-5081 * Sobrio
-
-Zona
-1989
-
-0
-0
-0
-1
-2
-1
-2
-0
-3
-2
-0
-0
-2
-3
-1
-0
-0
-5
-2
-2
-0
-4
-0
-1
-2
-4
-0
-0
-7
-6
-7
-4
-0
-6
-2
-1
-4
-0
-0
-0
-1
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-3774 * Soglio
-2601
-Solothurn
-5322
-Someo
-4446
-Sommeri
-3985
-Somvix
-444
-Sonceboz-Sombeval
-5129 * Sonogno
-5224
-Sonvico
-445
-Sonvilier
-6639
-Soral
-5225
-Sorengo
-2153
-Sorens
-6724
-Soyhières
-3023
-Speicher
-768
-Spiez
-1218
-Spiringen
-3694 * Splügen
-3694 A * Splügenberg
-4040
-Spreitenbach
-793
-St. Stephan
-2302
-St. Antoni
-3893 * St. Antönien
-3892 * St. Antönien/Ascharina
-6459
-St-Blaise
-3203
-St. Gallen
-3337
-St. Gallenkappel
-3236
-St. Margrethen
-3787
-St. Moritz
-3787 A St. Moritz/Champfer
-6292
-St. Niklaus
-3930 * St. Peter
-3376
-St. Peterzell
-2303
-St. Silvester
-2304
-St. Ursen
-2041
-St-Aubin (FR)
-6414
-St-Aubin-Sauges
-5535
-St-Barthélemy (VD)
-5727
-St-Cergue
-5727 A St-Cergue/La Cure
-5685
-St-Cierges
-5434
-St-George
-
-2
-5
-0
-0
-1
-0
-1
-1
-1
-4
-7
-0
-0
-2
-6
-0
-4
-5
-8
-3
-0
-3
-3
-5
-8
-0
-1
-12
-8
-3
-2
-0
-0
-0
-0
-2
-0
-3
-3
-1
-0
-
-6155
-St-Gingolph
-443
-St-Imier
-6245 * St-Jean
-5888
-St-Légier-la-Chiésaz
-6246
-St-Léonard
-5435
-St-Livres
-6247 * St-Luc
-2335
-St-Martin (FR)
-6087
-St-Martin (VS)
-6217
-St-Maurice
-5646
-St-Prex
-5610
-St-Saphorin (Lavaux)
-6509
-St-Sulpice (NE)
-5648
-St-Sulpice (VD)
-6804
-St-Ursanne
-3844 A * Sta. Maria im M./Umbrail
-3844 * Sta. Maria im Münstertal
-3810 * Sta. Maria in Calanca
-5266
-Stabio
-100
-Stadel
-158
-Stäfa
-4284
-Staffelbach
-6293
-Stalden (VS)
-6294
-Staldenried
-13
-Stallikon
-3775 * Stampa
-3775 A Stampa-Maloja
-1509
-Stans
-1510
-Stansstad
-2584
-Starrkirch-Wil
-4210
-Staufen
-4864
-Steckborn
-939
-Steffisburg
-6200
-Steg
-4260
-Stein (AG)
-3005
-Stein (AR)
-3356
-Stein (Toggenburg)
-2964
-Stein am Rhein
-3217
-Steinach
-1373
-Steinen
-1374
-Steinerberg
-
-2
-2
-2
-3
-2
-0
-2
-1
-2
-2
-3
-0
-0
-6
-0
-5
-4
-1
-1
-0
-5
-0
-1
-0
-3
-2
-4
-2
-2
-4
-0
-2
-7
-0
-1
-0
-0
-2
-2
-2
-0
-
-53
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-6070
-1708
-101
-179
-4041
-2919
-4606
-358
-3504
-4116
-4285
-749
-2499
-2532
-3695
-4012
-4510
-5501
-4178
-957
-3540
-3600
-1103
-3744
-750
-
-Steinhaus
-Steinhausen
-Steinmaur
-Sternenberg
-Stetten (AG)
-Stetten (SH)
-Stettfurt
-Stettlen
-Stierva
-Stilli
-Strengelbach
-Studen
-Stüsslingen
-Subingen
-Sufers
-Suhr
-Sulgen
-Sullens
-Sulz (AG)
-Sumiswald
-Sur
-Surcuolm
-Sursee
-Susch
-Sutz-Lattrigen
-
-2
-4
-1
-0
-0
-0
-0
-7
-2
-0
-2
-4
-0
-0
-2
-5
-2
-2
-0
-2
-2
-2
-5
-2
-4
-
-Tafers
-Tägerig
-Tägertschi
-Tägerwilen
-Tamins
-Tannay
-Tarasp
-Täsch
-Täuffelen
-Tavannes
-Tecknau
-Tegerfelden
-Tegna
-Tenero-Contra
-Tenna
-
-1
-1
-1
-4
-1
-3
-2
-2
-3
-1
-1
-0
-1
-4
-3
-
-2863
-2307
-6010
-5226
-3024
-4145
-3237
-4117
-39
-141
-2920
-2816
-6460
-941
-5689
-6640
-989
-942
-4612
-342
-2864
-3668
-3541
-2894
-4773
-884
-5649
-6296
-5227
-5889
-2154
-958
-446
-3641
-2973
-6510
-500
-5730
-5267
-2226
-1104
-
-Tenniken
-Tentlingen
-Termen
-Tesserete
-Teufen (AR)
-Teufenthal (AG)
-Thal
-Thalheim (AG)
-Thalheim an der Thur
-Thalwil
-Thayngen
-Therwil
-Thielle-Wavre
-Thierachern
-Thierrens
-Thônex
-Thörigen
-Thun
-Thundorf
-Thunstetten
-Thürnen
-Thusis
-Tinizon
-Titterten
-Tobel
-Toffen
-Tolochenaz
-Törbel
-Torricella-Taverne
-La Tour-de-Peilz
-La Tour-de-Trême
-Trachselwald
-Tramelan
-Trans
-Trasadingen
-Travers
-Treiten
-Trélex
-Tremona
-Treyvaux
-Triengen
-
-0
-0
-1
-1
-3
-0
-1
-0
-0
-7
-2
-6
-0
-3
-1
-13
-1
-7
-0
-2
-2
-2
-2
-0
-0
-4
-4
-2
-2
-7
-6
-2
-1
-3
-0
-0
-0
-0
-0
-0
-1
-
-2306
-4077
-625
-4696
-3733
-5729
-3745
-6295
-751
-713
-2862
-4320
-5130
-5131
-3652
-
-54
-
-*
-
-*
-
-*
-
-*
-*
-*
-
-*
-
-*
-
-*
-
-*
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-Zona
-1989
-
-6142 * Trient
-4
-2500
-Trimbach
-5
-3945
-Trimmis
-1
-3734
-Trin
-0
-3025
-Trogen
-2
-6641
-Troinex
-11
-6156
-Troistorrents
-2
-6156 A * Troistorrents/Morgins
-4
-908
-Trub
-1
-909
-Trubschachen
-0
-40
-Trüllikon
-0
-3987
-Trun
-0
-41
-Truttikon
-0
-3669 * Tschappina
-2
-3915 * Tschiertschen
-2
-3845 * Tschierv
-4
-3753 * Tschlin
-4
-3753 A * Tschlin-Martina/Strada
-3
-501
-Tschugg
-0
-3218
-Tübach
-0
-1347
-Tuggen
-0
-3986
-Tujetsch
-2
-3
-3986 A * Tujetsch/Rueras
-3986 B * Tujetsch/Tscharmut-Selva 3
-228
-Turbenthal
-0
-4042
-Turgi
-4
-6114
-Turtmann
-0
-752
-Tüscherz-Alfermée
-4
-753
-Twann
-5
-1067
-2308
-943
-4179
-4286
-4617
-944
-159
-4078
-1144
-1145
-
-Udligenswil
-Ueberstorf
-Uebeschi
-Ueken
-Uerkheim
-Uesslingen
-Uetendorf
-Uetikon am See
-Uezwil
-Uffikon
-Ufhusen
-
-1
-0
-2
-0
-0
-0
-4
-5
-0
-0
-0
-
-N. Comune
-
-Luogo di lavoro
-
-248
-6071
-4118
-1709
-6201
-4119
-3219
-4043
-249
-4013
-1375
-4146
-945
-4079
-1219
-593
-4044
-42
-3946
-250
-3670
-3006
-344
-2102
-551
-198
-885
-4451
-552
-3339
-3408
-
-Uitikon
-Ulrichen
-Umiken
-Unterägeri
-Unterbäch
-Unterbözberg
-Untereggen
-Unterehrendingen
-Unterengstringen
-Unterentfelden
-Unteriberg
-Unterkulm
-Unterlangenegg
-Unterlunkhofen
-Unterschächen
-Unterseen
-Untersiggenthal
-Unterstammheim
-Untervaz
-Urdorf
-Urmein
-Urnäsch
-Ursenbach
-Ursy
-Urtenen
-Uster
-Uttigen
-Uttwil
-Utzenstorf
-Uznach
-Uzwil
-
-7
-2
-2
-2
-2
-0
-0
-2
-6
-5
-1
-0
-1
-0
-0
-4
-4
-0
-1
-8
-2
-0
-1
-0
-7
-7
-1
-0
-1
-2
-2
-
-Vacallo
-Vaglio
-Val-d’Illiez
-Valangin
-Valchava
-Valcolla
-Valeyres-sous-Montagny
-Valeyres-sous-Rances
-Vallorbe
-
-4
-1
-2
-0
-3
-1
-0
-0
-2
-
-5268
-5228
-6157
-6485
-3846
-5229
-5933
-5763
-5764
-
-*
-
-*
-
-*
-*
-
-Zona
-1989
-
-55
-
-172.220.111.31
-
-N. Comune
-
-Consiglio federale e Amministrazione federale
-
-Luogo di lavoro
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-3603
-Vals
-6642
-Vandoeuvres
-6116
-Varen
-5731
-Le Vaud
-447
-Vauffelin
-5765
-Vaulion
-2155
-Vaulruz
-3506
-Vaz/Obervaz
-3506 A Vaz/Lenzerheide/Lai
-3506 B Vaz/Valbella/Vaz
-359
-Vechigen
-4120
-Veltheim (AG)
-6806
-Vendlincourt
-6249
-Venthône
-5132 * Vergeletto
-6726
-Vermes
-6088 * Vernamiège
-5230
-Vernate
-6219
-Vernayaz
-6643
-Vernier
-6220
-Vérossaz
-6511
-Les Verrières
-5133
-Verscio
-6644
-Versoix
-6025
-Vétroz
-5890
-Vevey
-6089
-Vex
-6250
-Veyras
-6645
-Veyrier
-6267
-Veysonnaz
-5891
-Veytaux
-5231
-Vezia
-5732
-Vich
-3776
-Vicosoprano
-3776 A * Vicosoprano-Casaccia
-6727
-Vicques
-5234
-Viganello
-3604 * Vignogn
-3605
-Villa (GR)
-5235
-Villa Luganese
-2279
-Villarepos
-
-2
-9
-0
-0
-1
-0
-0
-2
-4
-4
-6
-0
-0
-0
-1
-0
-2
-1
-0
-13
-0
-1
-1
-9
-0
-7
-0
-0
-13
-2
-3
-3
-0
-0
-3
-0
-10
-2
-2
-1
-0
-
-2109
-5570
-5537
-5651
-2228
-5538
-2111
-5414
-448
-5612
-4121
-4080
-4122
-3297
-502
-6158
-5134
-6297
-6298
-6251
-1068
-199
-6036
-4287
-1348
-6159
-3606
-2160
-5539
-5692
-5503
-5653
-2113
-2231
-5803
-5654
-
-Villarimboud
-Villars-Burquin
-Villars-le-Terroir
-Villars-Ste-Croix
-Villars-sur-Glâne
-Villars-Tiercelin
-Villaz-St-Pierre
-Villeneuve (VD)
-Villeret
-Villette (Lavaux)
-Villigen
-Villmergen
-Villnachern
-Vilters
-Vinelz
-Vionnaz
-Vira (Gambarogno)
-Visp
-Visperterminen
-Vissoie
-Vitznau
-Volketswil
-Vollèges
-Vordemwald
-Vorderthal
-Vouvry
-Vrin
-Vuadens
-Vuarrens
-Vucherens
-Vufflens-la-Ville
-Vufflens-le-Château
-Vuisternens-devant-Rom.
-Vuisternens-en-Ogoz
-Vulliens
-Vullierens
-
-0
-0
-1
-1
-5
-1
-0
-3
-1
-4
-3
-2
-0
-2
-0
-0
-1
-3
-2
-2
-1
-6
-0
-1
-0
-1
-3
-1
-0
-1
-2
-1
-0
-0
-0
-0
-
-Wachseldorn
-Wädenswil
-Wagenhausen
-Wahlen
-
-1
-6
-0
-1
-
-56
-
-946
-142
-4873
-651
-
-*
-
-Zona
-1989
-
-172.220.111.31
-
-Ordinanza sul personale federale. O del DFF
-
-N. Comune
-
-Luogo di lavoro
-
-854
-1710
-3036
-120
-2895
-4704
-3444
-3007
-3298
-626
-4261
-69
-991
-754
-44
-3616
-4240
-959
-2585
-3037
-1349
-992
-2586
-200
-993
-4781
-3276
-1220
-70
-886
-3377
-1146
-3316
-4262
-1069
-102
-4946
-251
-180
-2429
-394
-
-Wahlern
-Walchwil
-Wald (AR)
-Wald (ZH)
-Waldenburg
-Wäldi
-Waldkirch
-Waldstatt
-Walenstadt
-Walkringen
-Wallbach
-Wallisellen
-Walliswil bei Wangen
-Walperswil
-Waltalingen
-Waltensburg/Vuorz
-Waltenschwil
-Walterswil (BE)
-Walterswil (SO)
-Walzenhausen
-Wangen (SZ)
-Wangen an der Aare
-Wangen bei Olten
-Wangen-Brüttisellen
-Wangenried
-Wängi
-Wartau
-Wassen
-Wasterkingen
-Wattenwil
-Wattwil
-Wauwil
-Weesen
-Wegenstetten
-Weggis
-Weiach
-Weinfelden
-Weiningen (ZH)
-Weisslingen
-Welschenrohr
-Wengi
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-3
-2
-1
-1
-0
-0
-0
-0
-1
-1
-0
-9
-1
-1
-0
-0
-0
-1
-0
-0
-1
-3
-4
-6
-1
-0
-2
-0
-0
-1
-1
-0
-1
-0
-1
-0
-2
-5
-0
-0
-1
-
-2865
-1009
-4045
-14
-121
-4081
-3238
-995
-3523
-229
-4954
-1147
-4180
-3425
-71
-181
-2974
-182
-594
-3357
-4752
-6202
-554
-1148
-1149
-769
-4123
-1106
-72
-2866
-230
-230
-230
-230
-230
-2501
-2502
-4322
-3204
-2481
-4181
-
-Wenslingen
-Werthenstein
-Wettingen
-Wettswil am Albis
-Wetzikon (ZH)
-Widen
-Widnau
-Wiedlisbach
-Wiesen (GR)
-Wiesendangen
-Wigoltingen
-Wikon
-Wil (AG)
-Wil (SG)
-Wil (ZH)
-Wila
-Wilchingen
-Wildberg
-Wilderswil
-Wildhaus
-Wilen bei Wil
-Wiler (Lötschen)
-Wiler bei Utzenstorf
-Willisau Land
-Willisau Stadt
-Wimmis
-Windisch
-Winikon
-Winkel
-Wintersingen
-Winterthur
-Winterthur-Oberseen
-Winterthur-Reutlingen
-Winterthur-Sennhof
-Winterthur-Stadel
-Winznau
-Wisen (SO)
-Wislikofen
-Wittenbach
-Witterswil
-Wittnau
-
-*
-
-A
-B
-C
-D
-
-Zona
-1989
-
-0
-2
-7
-3
-5
-3
-0
-1
-2
-3
-0
-1
-0
-5
-0
-0
-1
-0
-2
-2
-3
-2
-0
-2
-2
-4
-4
-0
-4
-0
-8
-6
-6
-5
-6
-4
-0
-0
-5
-3
-0
-
-57
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-N. Comune
-
-Luogo di lavoro
-
-4082
-360
-4046
-1511
-3038
-4182
-2408
-1107
-1323
-627
-627
-755
-2309
-4791
-4047
-4048
-345
-424
-960
-
-Wohlen (AG)
-Wohlen bei Bern
-Wohlenschwil
-Wolfenschiessen
-Wolfhalden
-Wölflinswil
-Wolfwil
-Wolhusen
-Wollerau
-Worb
-Worb-Rüfenacht
-Worben
-Wünnewil-Flamatt
-Wuppenau
-Würenlingen
-Würenlos
-Wynau
-Wynigen
-Wyssachen
-
-4
-8
-0
-0
-0
-0
-0
-2
-2
-6
-8
-2
-5
-0
-3
-5
-0
-1
-1
-
-5655
-5938
-5939
-5415
-
-Yens
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
-1
-6
-1
-0
-
-628
-2868
-4183
-4263
-1150
-
-Zäziwil
-Zeglingen
-Zeihen
-Zeiningen
-Zell (LU)
-
-2
-0
-0
-0
-0
-
-A
-
-Zona
-1989
-
-N. Comune
-
-Luogo di lavoro
-
-231
-Zell (ZH)
-6299 * Zeneggen
-6300
-Zermatt
-3746
-Zernez
-3746 A * Zernez-la Drossa
-4147
-Zetzwil
-2834
-Ziefen
-4518
-Zihlschlacht
-887
-Zimmerwald
-3947
-Zizers
-4289
-Zofingen
-361
-Zollikofen
-161
-Zollikon
-2534
-Zuchwil
-4083
-Zufikon
-1711
-Zug
-1711 A Zug-Oberwil
-2622
-Zullwil
-160
-Zumikon
-2869
-Zunzgen
-3791
-Zuoz
-253
-Zürich
-4323
-Zurzach
-4264
-Zuzgen
-557
-Zuzwil (BE)
-3426
-Zuzwil (SG)
-794
-Zweisimmen
-652
-Zwingen
-6011 * Zwischbergen
-
-Zona
-1989
-
-2
-2
-6
-4
-5
-0
-0
-0
-1
-0
-3
-12
-9
-5
-2
-5
-4
-0
-6
-2
-5
-13
-3
-0
-0
-2
-6
-1
-5
-
-Seconda parte
-Indennità di residenza per centri d’esercizio o parti di esercizi trasferiti in
-un’altra località
-I centri d’esercizio o le parti di esercizi trasferiti in un’altra località per motivi geografici od organizzativi che continuano a formare un’unità organica o funzionale con
-l’esercizio principale o ai quali sono assegnate funzioni di natura regionale o interregionale sono classificati tenuto conto delle loro circostanze particolari.
 Sono centri d’esercizio o parti di esercizi nel senso sopra definito:
 
-58
+| Centri d’esercizio/Parti di esercizi | Zona |
+|---|---|
+| Brenzikofen, magazzino di sussistenza dell’esercito | 5 |
+| Cadenazzo, centro regionale merci | 6 |
+| Denges, stazione di smistamento | 11 |
+| Kloten, aeroporto | 13 |
+| Manno, amministrazione merci Lugano-Vedeggio | 10 |
+| Uttigen, deposito federale di munizioni | 5 |
+| Zimmerwald, UFTRM | 13 |
 
-172.220.111.31
+## Terza parte
 
-Ordinanza sul personale federale. O del DFF
-
-Centri d’esercizio/Parti di esercizi
-
-Zona
-
-Brenzikofen, magazzino di sussistenza dell’esercito
-Cadenazzo, centro regionale merci
-Denges, stazione di smistamento
-Kloten, aeroporto
-Manno, amministrazione merci Lugano-Vedeggio
-Uttigen, deposito federale di munizioni
-Zimmerwald, UFTRM
-
-5
-6
-11
-13
-10
-5
-13
-
-59
-
-172.220.111.31
-
-Consiglio federale e Amministrazione federale
-
-Terza parte
 Indennità di residenza ai sensi del numero 4 capoverso 1 lettera a
-Luogo di lavoro
 
-7101 Altenburg
-7202 Delle
-7301 Domodossola
-7303 Iselle
-7102 Jestetten
-7107 Konstanz
-7103 Lottstetten
-7302 Luino
-7008 Mauren (ink. Schaanwald)
-7201 Pontarlier
-7104 Rielasingen
-7010 Ruggell
-7203 St. Louis
-7105 Singen
-7106 Waldshut
-Rimanenti luoghi di lavoro in una zona di confine estera
-
-Zona
-
-4
-2
-4
-2
-4
-7
-4
-3
-3
-3
-4
-3
-4
-7
-5
-0
+| Luogo di lavoro | Zona |
+|---|---|
+| 7101 Altenburg | 4 |
+| 7202 Delle | 2 |
+| 7301 Domodossola | 4 |
+| 7303 Iselle | 2 |
+| 7102 Jestetten | 4 |
+| 7107 Konstanz | 7 |
+| 7103 Lottstetten | 4 |
+| 7302 Luino | 3 |
+| 7008 Mauren (ink. Schaanwald) | 3 |
+| 7201 Pontarlier | 3 |
+| 7104 Rielasingen | 4 |
+| 7010 Ruggell | 3 |
+| 7203 St. Louis | 4 |
+| 7105 Singen | 7 |
+| 7106 Waldshut | 5 |
+| Rimanenti luoghi di lavoro in una zona di confine estera | 0 |
 
 Supplemento ai sensi del numero 4 capoverso 1 lettera b
+
 Il supplemento ammonta a 1513 franchi all’anno (stato dell’indice del 2001).
+
 Supplemento ai sensi del numero 4 capoverso 1 lettera c
-Il supplemento ammonta a 1099 franchi all’anno per i figli fino ai 12 anni. Per quelli
-oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
-60
+Il supplemento ammonta a 1099 franchi all’anno per i figli fino ai 12 anni. Per quelli oltre i 12 anni esso ammonta a 1275 franchi (stato dell’indice del 2001).
 
-Ordinanza sul personale federale. O del DFF
+Allegato 2
 
-172.220.111.31
-Allegato 2121
-(art. 51b cpv. 1)
+(art. 51*b* cpv. 1)
 
-Tariffe per il rimborso dei costi per la custodia di bambini
-complementare alla famiglia
-Reddito lordo dell’economia
-Rimborso dei
-domestica al mese (in franchi) costi in %
+# Tariffe per il rimborso dei costi per la custodia di bambini complementare alla famiglia
 
-10 000 – 20 000
-9 400 – 9 999
-8 800 – 9 399
-8 200 – 8 799
-7 600 – 8 199
-7 000 – 7 599
-6 400 – 6 999
-5 800 – 6 399
-5 200 – 5 799
-4 600 – 5 199
-meno di 4 600
+1. Tariffe per la custodia in strutture d’accoglienza
 
-121
+| Quota della custodia | Numero di giorni alla settimana | Numero di ore al mese | Rimborso<br>(in fr.) |
+|---|---|---|---|
+| 10 % | 0,5 | 20 | 150 |
+| 20 % | 1 | 40 | 300 |
+| 30 % | 1,5 | 60 | 450 |
+| 40 % | 2 | 80 | 600 |
+| 50 % | 2,5 | 100 | 750 |
+| 60 % | 3 | 120 | 900 |
+| 70 % | 3,5 | 140 | 1050 |
+| 80 % | 4 | 160 | 1200 |
+| 90 % | 4,5 | 180 | 1350 |
+| 100 % | 5 | 200 | 1500 |
 
-50
-55
-60
-65
-70
-75
-80
-85
-90
-95
-100
+2. Tariffe per la custodia da parte di genitori diurni
 
-Introdotto dal n. II dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5967).
+| Quota della custodia | Numero di giorni alla <br>settimana | Numero di ore al mese | Rimborso<br>(in fr.) |
+|---|---|---|---|
+| 10 % | 0,5 | 20 | 113 |
+| 20 % | 1 | 40 | 225 |
+| 30 % | 1,5 | 60 | 338 |
+| 40 % | 2 | 80 | 450 |
+| 50 % | 2,5 | 100 | 563 |
+| 60 % | 3 | 120 | 675 |
+| 70 % | 3,5 | 140 | 788 |
+| 80 % | 4 | 160 | 900 |
+| 90 % | 4,5 | 180 | 1013 |
+| 100 % | 5 | 200 | 1125 |
 
-61
+3. Tariffe per la custodia da parte di persone private
 
-172.220.111.31
+| Quota della custodia | Numero di giorni alla<br>settimana | Numero di ore al mese | Rimborso<br>(in fr.) |
+|---|---|---|---|
+| 10 % | 0,5 | 20 | 75 |
+| 20 % | 1 | 40 | 150 |
+| 30 % | 1,5 | 60 | 225 |
+| 40 % | 2 | 80 | 300 |
+| 50 % | 2,5 | 100 | 375 |
+| 60 % | 3 | 120 | 450 |
+| 70 % | 3,5 | 140 | 525 |
+| 80 % | 4 | 160 | 600 |
+| 90 % | 4,5 | 180 | 675 |
+| 100 % | 5 | 200 | 750 |
 
-62
+Se le quote della custodia, il numero di giorni alla settimana o il numero di ore al mese si situano tra i valori indicati ai numeri 1–3, si arrotonda al valore inferiore.
 
-Consiglio federale e Amministrazione federale
+[^1]: Nuovo testo giusta il n. I dell’O del DFF del 15 ott. 2014, in vigore dal 1° gen. 2015 (RU 2014 3405).
+[^2]: RS 172.220.111.3
+[^3]: Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
+[^4]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^5]: Introdotto dal n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
+[^6]: Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^7]: Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+[^8]: Abrogato dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6575).
+[^9]: Originario avanti art. 7.
+[^10]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
+[^11]: Nuovo testo giusta il n. I1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° lug. 2008 (RU 2008 2739).
+[^12]: Abrogata dal n. I dell’O del DFF dell’11 dic. 2009, con effetto dal 1° gen. 2010 (RU 2009 6575).
+[^13]: Introdotta dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^14]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^15]: Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^16]: Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^17]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^18]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^19]: RS 822.11
+[^20]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^21]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^22]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^23]: RS 822.111
+[^24]: Abrogato dal n. I dell’O del DFF del 15 ott. 2014, con effetto dal 1° gen. 2015 (RU 2014 3405).
+[^25]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^26]: Abrogato dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+[^27]: Abrogato dal n. I dell’O del DFF del 16 dic. 2008, con effetto dal 1° gen. 2009 (RU 2008 6413).
+[^28]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^29]: Introdotto dal n. I dell’O del DFF del 5 dic. 2016 (RU 2016 4515). Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^30]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^31]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^32]: Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4013).
+[^33]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^34]: Abrogati dal n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema salariale del personale federale, con effetto dal 1° feb. 2009 (RU 2009 351).
+[^35]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^36]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^37]: RS 832.202
+[^38]: RS 833.11
+[^39]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^40]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^41]: Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+[^42]: Nuovo testo giusta il n. I 1 dell’O del DFF del 20 gen. 2009 sull’ottimizzazione del sistema salariale del personale federale, in vigore dal 1° feb. 2009 (RU 2009 351).
+[^43]: RS 831.10
+[^44]: RS 832.20
+[^45]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^46]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^47]: Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^48]: Abrogato dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4013).
+[^49]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^50]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^51]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^52]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^53]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^54]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^55]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^56]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^57]: Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6743).
+[^58]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^59]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^60]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° gen. 2014 (RU 2013 1605).
+[^61]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^62]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^63]: RS 822.11
+[^64]: RS 822.111
+[^65]: Introdotto dal n. I dell’O del DFF del 16 dic. 2008 (RU 2008 6413). Nuovo testo giusta il n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^66]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1605).
+[^67]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^68]: Introdotta dal n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^69]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^70]: Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
+[^71]: Nuovo testo giusta il n. I dell’O del DFF del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6743).
+[^72]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^73]: Introdotta dal n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^74]: Introdotto dal n. I dell’O del DFF del 25 ott. 2018, in vigore dal 1° gen. 2019 (RU 2018 4013).
+[^75]: Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^76]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^77]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^78]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^79]: Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^80]: Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020 (RU 2020 2225).
+[^81]: Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020 (RU 2020 2225).
+[^82]: Introdotto dal n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020 (RU 2020 2225).
+[^83]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^84]: Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6413).
+[^85]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^86]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^87]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^88]: Nuovo testo giusta il n. I dell’O del DFF del 16 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6413).
+[^89]: Nuovo testo giusta il n. I dell’O del DFF del 5 giu. 2020, in vigore dal 1° lug. 2020 (RU 2020 2225).
+[^90]: RS 172.010.331
+[^91]: La versione attuale della lista può essere consultata sul sito Internet dell’Ufficio federale dell’aviazione civile (www.ufac.admin.ch > Servizi > Compagnie aeree con divieto di atterraggio in Svizzera).
+[^92]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^93]: Introdotto dal n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^94]: FF 2012 8341
+[^95]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^96]: Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5967).
+[^97]: Abrogata dal n. I dell’O del DFF del 25 ott. 2018, con effetto dal 1° gen. 2019 (RU 2018 4013).
+[^98]: Introdotto dal n. I dell’O del DFF dell’8 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5967).
+[^99]: Abrogata dal n. I dell’O del DFF del 30 nov. 2012, con effetto dal 1° gen. 2013 (RU 2012 6973).
+[^100]: Nuovo testo giusta il n. I dell’O del DFF del 26 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4401).
+[^101]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^102]: Nuovo testo giusta il n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^103]: Abrogata dal n. I dell’O del DFF del 7 set. 2015, con effetto dal 1° gen. 2016 (RU 2015 3157).
+[^104]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^105]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^106]: Introdotto dal n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^107]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
+[^108]: Nuovo testo giusta il n. I dell’O del DFF del 5 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4515).
+[^109]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^110]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1605).
+[^111]: Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^112]: Introdotto dal n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 5399).
+[^113]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^114]: Nuovo testo giusta il n. I dell’O del DFF dell’11 dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6575).
+[^115]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^116]: Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^117]: Introdotto dal n. I dell’O del DFF del 22 set. 2009, in vigore dal 1° ott. 2009 (RU 2009 4771).
+[^118]: Introdotto n. I dell’O del DFF del 31 mag. 2013 (RU 2013 1605). Nuovo testo giusta il n. I dell’O del DFF del 13 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3811).
+[^119]: Nuovo testo giusta il n. I dell’O del DFF del 12 giu. 2015, in vigore dal 1° ago. 2015 (RU 2015 2249).
+[^120]: Abrogati dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
+[^121]: Abrogato dal n. I 1 dell’O del DFF del 16 giu. 2008 concernente modifiche del diritto federale in seguito al cambiamento di primato presso PUBLICA, con effetto dal 1° lug. 2008 (RU 2008 2739).
+[^122]: Abrogato dal n. I dell’O del DFF del 31 mag. 2013, con effetto dal 1° lug. 2013 (RU 2013 1605).
