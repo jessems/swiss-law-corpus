@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.3"
 title: "Verzeichnis der solothurnischen Gemeinden"
 lang: "de"
-version: "2020-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5171/show_as_json"
+version: "2021-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.3/versions/5176/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis der solothurnischen Gemeinden
 
-Vom 28.10.1997 (Stand 01.01.2020)
+Vom 28.10.1997 (Stand 01.01.2021)
 
 Der Kantonsrat von Solothurn
 
@@ -39,7 +39,7 @@ beschliesst:
   -  Buchegg (inkl. Bürgergemeinde Kyburg-Buchegg)
   -  Messen (ohne Bürgergemeinde Alt Messen, Brunnenthal, Balm)
 - c) Bezirk Thal
-  -  Gänsbrunnen
+  -  Welschenrohr-Gänsbrunnen (ohne Bürgergemeinde Welschenrohr)
   -  Matzendorf
   -  Holderbank
   -  Herbetswil
@@ -48,9 +48,10 @@ beschliesst:
   -  Meltingen
   -  Beinwil
   -  Nunningen
+  -  Himmelried
 - e) Bezirk Gösgen
   -  Stüsslingen
-  -  Rohr
+  -  …
   -  Erlinsbach SO (ohne Bürgergemeinde Obererlinsbach)
   -  Kienberg
 - f) Bezirk Dorneck
@@ -144,7 +145,7 @@ beschliesst:
   -  Laupersdorf
   -  …
   -  Mümliswil-Ramiswil
-  -  Welschenrohr
+  -  …
 - f) Bezirk Gäu
   -  Egerkingen
   -  Härkingen
@@ -203,7 +204,7 @@ beschliesst:
   -  Erschwil
   -  Fehren
   -  Grindel
-  -  Himmelried
+  -  …
   -  Kleinlützel
   -  …
   -  Zullwil
@@ -344,7 +345,7 @@ beschliesst:
   -  Erschwil
   -  Fehren
   -  Grindel
-  -  Himmelried
+  -  …
   -  Kleinlützel
   -  …
   -  Zullwil
@@ -363,18 +364,19 @@ beschliesst:
   -  Bettlach (Bettlach)
   -  Flumenthal (Flumenthal, Hubersdorf, Kammersrohr: exkl. Ortsteile vorderer und hinterer Mattenhof)
   -  Grenchen (Grenchen)
-  -  Günsberg (Balm b. Günsberg, Günsberg, Kammersrohr: Ortsteile vorderer und hinterer Mattenhof, Riedholz: Ortsteil Niederwil)
+  -  Günsberg (Balm bei Günsberg, Günsberg, Kammersrohr: Ortsteile vorderer und hinterer Mattenhof, Riedholz: Ortsteil Niederwil)
   -  Oberdorf (Langendorf, Lommiswil, Oberdorf)
   -  Selzach (Selzach)
   -  St. Niklaus (Feldbrunnen-St. Niklaus, Riedholz: exkl. Ortsteil Niederwil, Rüttenen, Solothurn: Ortsteil Steingrubenquartier)
 - b) Bezirke Wasseramt und Bucheggberg
   -  Aeschi (Aeschi, Bolken, Drei Höfe: Ortsteil Winistorf, Etziken, Hüniken)
-  -  Biberist (Biberist, Biezwil, Buchegg, Lohn-Ammannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Schnottwil, Unterramsern)
+  -  …
   -  Deitingen (Deitingen)
   -  Derendingen (Derendingen)
-  -  Kriegstetten-Gerlafingen (Drei Höfe: Ortsteile Heinrichswil und Hersiwil, Gerlafingen, Halten, Horriwil, Kriegstetten, Obergerlafingen, Oekingen, Recherswil)
+  -  …
   -  Luterbach (Luterbach)
   -  Subingen (Subingen)
+  -  Wasseramt West - Bucheggberg (Biberist, Biezwil, Buchegg, Drei Höfe: Ortsteile Heinrichswil und Hersiwil, Gerlafingen, Halten, Horriwil, Kriegstetten, Lohn-Ammannsegg, Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Messen, Obergerlafingen, Oekingen, Recherswil, Schnottwil, Unterramsern)
   -  Zuchwil (Zuchwil)
 - c) Bezirk Thal
   -  Aedermannsdorf (Aedermannsdorf)
@@ -386,7 +388,7 @@ beschliesst:
   -  Matzendorf (Matzendorf)
   -  Mümliswil (Mümliswil-Ramiswil: Ortsteil Mümliswil)
   -  Ramiswil (Mümliswil-Ramiswil: Ortsteil Ramiswil)
-  -  Welschenrohr-Gänsbrunnen (Gänsbrunnen, Welschenrohr)
+  -  Welschenrohr-Gänsbrunnen (Welschenrohr-Gänsbrunnen)
 - d) Bezirk Gäu
   -  Egerkingen (Egerkingen)
   -  Härkingen (Härkingen)
@@ -408,13 +410,13 @@ beschliesst:
   -  Walterswil-Rothacker (Walterswil)
   -  Wangen (Wangen)
 - f) Bezirk Gösgen
-  -  Erlinsbach (Erlinsbach)
+  -  Erlinsbach (Erlinsbach SO)
   -  Ifenthal (Hauenstein-Ifenthal)
   -  Kienberg (Kienberg)
   -  Lostorf (Lostorf)
   -  Niedergösgen (Niedergösgen)
   -  Obergösgen (Obergösgen)
-  -  Stüsslingen (Rohr, Stüsslingen)
+  -  Stüsslingen (Stüsslingen)
   -  Trimbach-Wisen (Trimbach, Wisen)
   -  Winznau (Winznau)
   -  …
@@ -448,12 +450,12 @@ beschliesst:
 <sup>1</sup> Im Kanton Solothurn bestehen folgende christkatholische Kirchgemeinden:
 
 - a)\* Bezirke Solothurn, Lebern, Bucheggberg und Wasseramt
-  -  Solothurn (Aeschi, Balm b. Günsberg, Bellach, Biberist, Biezwil, Bolken, Buchegg, Deitingen, Derendingen, Drei Höfe, Etziken, Feldbrunnen-St. Niklaus, Flumenthal, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
+  -  Solothurn (Aeschi, Balm bei Günsberg, Bellach, Biberist, Biezwil, Bolken, Buchegg, Deitingen, Derendingen, Drei Höfe, Etziken, Feldbrunnen-St. Niklaus, Flumenthal, Gerlafingen, Günsberg, Halten, Horriwil, Hubersdorf, Hüniken, Kammersrohr, Kriegstetten, Langendorf, Lohn-Ammannsegg, Lommiswil, Luterbach, Lüterkofen-Ichertswil, Lüterswil-Gächliwil, Lüsslingen-Nennigkofen, Messen, Oberdorf, Obergerlafingen, Oekingen, Recherswil, Riedholz, Rüttenen, Schnottwil, Solothurn, Subingen, Unterramsern, Zuchwil)
   -  Grenchen (Grenchen, Bettlach, Selzach)
 - b) Bezirke Thal, Gäu, Olten und Gösgen
-  -  Region Olten (Aedermannsdorf, Balsthal, Boningen, Dulliken, Egerkingen, Fulenbach, Gänsbrunnen, Gunzgen, Hauenstein-Ifenthal, Hägendorf, Härkingen, Herbetswil, Holderbank, Kappel, Kestenholz, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Wangen, Welschenrohr, Winznau, Wisen, Wolfwil)
+  -  Region Olten (Aedermannsdorf, Balsthal, Boningen, Dulliken, Egerkingen, Fulenbach, Gunzgen, Hauenstein-Ifenthal, Hägendorf, Härkingen, Herbetswil, Holderbank, Kappel, Kestenholz, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Neuendorf, Niederbuchsiten, Oberbuchsiten, Oensingen, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Wangen, Welschenrohr-Gänsbrunnen, Winznau, Wisen, Wolfwil)
   -  …
-  -  Schönenwerd-Niedergösgen (Däniken, Eppenberg-Wöschnau, Erlinsbach, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Rohr, Schönenwerd, Stüsslingen, Walterswil)
+  -  Schönenwerd-Niedergösgen (Däniken, Eppenberg-Wöschnau, Erlinsbach SO, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Schönenwerd, Stüsslingen, Walterswil)
   -  …
   -  …
 
@@ -465,7 +467,7 @@ beschliesst:
 
 - a) Bezirke Solothurn und Lebern
   -  Grenchen-Bettlach (Bettlach, Grenchen)
-  -  Solothurn (Balm b. Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Oberdorf, Riedholz, Rüttenen, Selzach, Solothurn)
+  -  Solothurn (Balm bei Günsberg, Bellach, Feldbrunnen-St. Niklaus, Flumenthal, Günsberg, Hubersdorf, Kammersrohr, Langendorf, Lommiswil, Oberdorf, Riedholz, Rüttenen, Selzach, Solothurn)
 - b) Bezirk Bucheggberg
   -  Aetingen-Mühledorf (Buchegg: Ortsteile Aetigkofen, Aetingen, Brügglen, Hessigkofen, Küttigkofen, Kyburg-Buchegg, Mühledorf und Tscheppach, Unterramsern)
   -  Lüsslingen (Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil)
@@ -475,15 +477,15 @@ beschliesst:
   -  Biberist-Gerlafingen (Biberist, Gerlafingen, Lohn-Ammannsegg, Obergerlafingen)
   -  Wasseramt (Aeschi, Bolken, Deitingen, Derendingen, Drei Höfe, Etziken, Halten, Horriwil, Hüniken, Kriegstetten, Luterbach, Oekingen, Recherswil, Subingen, Zuchwil)
 - d) Bezirk Thal
-  -  Thal (Aedermannsdorf, Balsthal, Gänsbrunnen, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr)
+  -  Thal (Aedermannsdorf, Balsthal, Herbetswil, Holderbank, Laupersdorf, Matzendorf, Mümliswil-Ramiswil, Welschenrohr-Gänsbrunnen)
   -  …
 - e) Bezirk Gäu, Olten und Gösgen
-  -  Erlinsbach (Erlinsbach)
+  -  Erlinsbach (Erlinsbach SO)
   -  Fulenbach (Fulenbach)
   -  Gäu (Egerkingen, Gunzgen, Härkingen, Neuendorf, Niederbuchsiten, Oberbuchsiten, Wolfwil)
   -  Oensingen (Oensingen, Kestenholz)
   -  Olten (Boningen, Dulliken, Hauenstein-Ifenthal, Hägendorf, Kappel, Olten, Rickenbach, Starrkirch-Wil, Trimbach, Walterswil, Wangen, Winznau, Wisen)
-  -  Niederamt (Däniken, Eppenberg-Wöschnau, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Rohr, Schönenwerd, Stüsslingen)
+  -  Niederamt (Däniken, Eppenberg-Wöschnau, Gretzenbach, Lostorf, Niedergösgen, Obergösgen, Schönenwerd, Stüsslingen)
   -  Kienberg (Kienberg)
 - f) Bezirk Dorneck
   -  Dornach-Gempen-Hochwald (Dornach, Gempen, Hochwald)
@@ -665,7 +667,22 @@ GS 94, 269
 | 03.09.2019 | 01.01.2020 | § 3 Abs. 1, k), 10. | aufgehoben | GS 2019, 28 |
 | 11.12.2019 | 01.01.2020 | § 6 Abs. 1, f), 3. | geändert | GS 2019, 53 |
 | 11.12.2019 | 01.01.2020 | § 6 Abs. 1, f), 4. | aufgehoben | GS 2019, 53 |
+| 06.05.2020 | 01.01.2021 | § 4 Abs. 1, b), 2. | aufgehoben | GS 2020, 19 |
+| 06.05.2020 | 01.01.2021 | § 4 Abs. 1, b), 5. | aufgehoben | GS 2020, 19 |
+| 06.05.2020 | 01.01.2021 | § 4 Abs. 1, b), 7.<sup>bis</sup> | eingefügt | GS 2020, 19 |
+| 01.07.2020 | 01.01.2021 | § 1 Abs. 1, e), 2. | aufgehoben | GS 2020, 40 |
+| 01.07.2020 | 01.01.2021 | § 4 Abs. 1, f), 7. | geändert | GS 2020, 40 |
 | 01.07.2020 | 01.01.2020 | § 4 Abs. 1, g), 6. | geändert | GS 2020, 40 |
+| 01.07.2020 | 01.01.2021 | § 5 Abs. 1, b), 3. | geändert | GS 2020, 40 |
+| 01.07.2020 | 01.01.2021 | § 6 Abs. 1, e), 6. | geändert | GS 2020, 40 |
+| 16.12.2020 | 01.01.2021 | § 1 Abs. 1, c), 1. | geändert | GS 2020, 88 |
+| 16.12.2020 | 01.01.2021 | § 1 Abs. 1, d), 4. | eingefügt | GS 2020, 97 |
+| 16.12.2020 | 01.01.2021 | § 2 Abs. 1, e), 8. | aufgehoben | GS 2020, 88 |
+| 16.12.2020 | 01.01.2021 | § 2 Abs. 1, k), 8. | aufgehoben | GS 2020, 97 |
+| 16.12.2020 | 01.01.2021 | § 3 Abs. 1, k), 8. | aufgehoben | GS 2020, 97 |
+| 16.12.2020 | 01.01.2021 | § 4 Abs. 1, c), 10. | geändert | GS 2020, 88 |
+| 16.12.2020 | 01.01.2021 | § 5 Abs. 1, b), 1. | geändert | GS 2020, 88 |
+| 16.12.2020 | 01.01.2021 | § 6 Abs. 1, d), 1. | geändert | GS 2020, 88 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -678,14 +695,17 @@ GS 94, 269
 | § 1 Abs. 1, b), 2. | 24.01.2006 | 01.01.2006 | eingefügt | - |
 | § 1 Abs. 1, b), 2. | 26.06.2013 | 01.01.2014 | geändert | GS 2013, 27 |
 | § 1 Abs. 1, b), 3. | 24.06.2009 | 01.01.2010 | eingefügt | - |
+| § 1 Abs. 1, c), 1. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
 | § 1 Abs. 1, c), 2. | 11.11.1998 | 01.01.1998 | eingefügt | - |
 | § 1 Abs. 1, c), 3. | 24.09.2002 | 01.01.2002 | eingefügt | - |
 | § 1 Abs. 1, c), 4. | 06.05.2003 | 01.01.2003 | eingefügt | - |
 | § 1 Abs. 1, c), 5. | 17.03.2004 | 01.01.2004 | eingefügt | - |
 | § 1 Abs. 1, d), 2. | 29.01.2003 | 01.01.2003 | eingefügt | - |
 | § 1 Abs. 1, d), 3. | 03.09.2019 | 01.01.2020 | eingefügt | GS 2019, 28 |
+| § 1 Abs. 1, d), 4. | 16.12.2020 | 01.01.2021 | eingefügt | GS 2020, 97 |
 | § 1 Abs. 1, e), 1. | 11.11.1998 | 01.01.1998 | eingefügt | - |
 | § 1 Abs. 1, e), 2. | 24.09.2002 | 01.01.2002 | eingefügt | - |
+| § 1 Abs. 1, e), 2. | 01.07.2020 | 01.01.2021 | aufgehoben | GS 2020, 40 |
 | § 1 Abs. 1, e), 3. | 24.01.2006 | 01.01.2006 | eingefügt | - |
 | § 1 Abs. 1, e), 4. | 04.11.2009 | 01.08.2009 | eingefügt | - |
 | § 1 Abs. 1, f), 1. | 08.05.2001 | 01.01.2001 | eingefügt | - |
@@ -731,6 +751,7 @@ GS 94, 269
 | § 2 Abs. 1, e), 3. | 06.05.2003 | 01.01.2003 | aufgehoben | - |
 | § 2 Abs. 1, e), 4. | 24.09.2002 | 01.01.2002 | aufgehoben | - |
 | § 2 Abs. 1, e), 6. | 11.11.1998 | 01.01.1998 | aufgehoben | - |
+| § 2 Abs. 1, e), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 88 |
 | § 2 Abs. 1, f), 6. | 11.03.2008 | 01.01.2008 | aufgehoben | - |
 | § 2 Abs. 1, g), 5. | 04.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 60 |
 | § 2 Abs. 1, g), 11. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
@@ -746,6 +767,7 @@ GS 94, 269
 | § 2 Abs. 1, i), 8. | 11.05.2005 | 01.01.2005 | aufgehoben | - |
 | § 2 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
 | § 2 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
+| § 2 Abs. 1, k), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 97 |
 | § 2 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 2 Abs. 1, k), 10. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 28 |
 | § 3 Abs. 1, b), 3. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
@@ -775,6 +797,7 @@ GS 94, 269
 | § 3 Abs. 1, i), 8. | 11.05.2005 | 01.01.2005 | aufgehoben | - |
 | § 3 Abs. 1, i), 10. | 26.03.2002 | 01.01.2001 | aufgehoben | - |
 | § 3 Abs. 1, k), 2. | 29.01.2003 | 01.01.2003 | aufgehoben | - |
+| § 3 Abs. 1, k), 8. | 16.12.2020 | 01.01.2021 | aufgehoben | GS 2020, 97 |
 | § 3 Abs. 1, k), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 3 Abs. 1, k), 10. | 03.09.2019 | 01.01.2020 | aufgehoben | GS 2019, 28 |
 | § 4 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -783,16 +806,21 @@ GS 94, 269
 | § 4 Abs. 1, a), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, b), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, b), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, b), 2. | 06.05.2020 | 01.01.2021 | aufgehoben | GS 2020, 19 |
 | § 4 Abs. 1, b), 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, b), 5. | 06.05.2020 | 01.01.2021 | aufgehoben | GS 2020, 19 |
+| § 4 Abs. 1, b), 7.<sup>bis</sup> | 06.05.2020 | 01.01.2021 | eingefügt | GS 2020, 19 |
 | § 4 Abs. 1, c), 3. | 09.11.2016 | 01.01.2017 | aufgehoben | GS 2016, 37 |
 | § 4 Abs. 1, c), 8. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, c), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, c), 10. | 09.11.2016 | 01.01.2017 | geändert | GS 2016, 37 |
 | § 4 Abs. 1, c), 10. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, c), 10. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
 | § 4 Abs. 1, e), 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, e), 7. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, e), 9. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, f), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 4 Abs. 1, f), 7. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
 | § 4 Abs. 1, f), 8. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 4 Abs. 1, f), 10. | 12.12.2017 | 01.01.2018 | aufgehoben | GS 2017, 57 |
 | § 4 Abs. 1, g), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -803,8 +831,10 @@ GS 94, 269
 | § 5 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 5 Abs. 1, b), 1. | 24.06.2009 | 01.01.2009 | geändert | - |
 | § 5 Abs. 1, b), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 5 Abs. 1, b), 1. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
 | § 5 Abs. 1, b), 2. | 24.06.2009 | 01.01.2009 | aufgehoben | - |
 | § 5 Abs. 1, b), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 5 Abs. 1, b), 3. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
 | § 5 Abs. 1, b), 4. | 08.09.1999 | 01.01.1999 | aufgehoben | - |
 | § 5 Abs. 1, b), 5. | 24.06.2009 | 01.01.2009 | aufgehoben | - |
 | § 6 Abs. 1, a), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
@@ -819,12 +849,14 @@ GS 94, 269
 | § 6 Abs. 1, c), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, d), 1. | 24.01.2006 | 01.01.2006 | geändert | - |
 | § 6 Abs. 1, d), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, d), 1. | 16.12.2020 | 01.01.2021 | geändert | GS 2020, 88 |
 | § 6 Abs. 1, d), 2. | 24.01.2006 | 01.01.2006 | aufgehoben | - |
 | § 6 Abs. 1, e), 1. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, e), 3. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, e), 5. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, e), 6. | 08.05.2001 | 01.01.2001 | geändert | - |
 | § 6 Abs. 1, e), 6. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
+| § 6 Abs. 1, e), 6. | 01.07.2020 | 01.01.2021 | geändert | GS 2020, 40 |
 | § 6 Abs. 1, e), 7. | 25.01.2005 | 01.01.2005 | eingefügt | - |
 | § 6 Abs. 1, f), 2. | 12.12.2017 | 01.01.2018 | geändert | GS 2017, 57 |
 | § 6 Abs. 1, f), 3. | 11.12.2019 | 01.01.2020 | geändert | GS 2019, 53 |
