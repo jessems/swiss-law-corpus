@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.325"
 title: "Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/1999/show_as_json"
+version: "2021-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/673.325/versions/2890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1575"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Allgemeine Versicherungsbedingungen für die Gebäudewasserversicherung
 
 (AVB Gebäudewasser)
 
-Vom 27.04.2012 (Stand 01.01.2015)
+Vom 27.04.2012 (Stand 01.01.2021)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 
@@ -31,56 +31,82 @@ beschliesst:
 
 <sup>1</sup> Die Gebäudewasserversicherung deckt das in der Police bezeichnete Gebäude gegen Schäden, die entstehen durch
 
-- a) ausfliessendes Wasser aus
-  -  privaten Wasserleitungen, die dem versicherten Gebäude dienen,
+- a) \* ausfliessende Flüssigkeiten oder Gase aus
+  -  privaten, bestimmungsgemäss flüssigkeits- beziehungsweise gasführenden Leitungen, die dem versicherten Gebäude oder einem sich darin befindlichen Betrieb dienen,
   -  Anlagen, Einrichtungen und Apparaten, die an diesen Leitungen angeschlossen sind,
-  -  Wasserbetten, Aquarien und Zierbrunnen,
-- b) Regen-, Schnee- und Schmelzwasser, das durch das Dach des versicherten Gebäudes, aus dessen Dachrinnen oder Aussenablaufrohren oder durch dessen geschlossene Fenster, Türen und Oberlichter ins Gebäude eingedrungen ist,
-- c) Wasser und andere Flüssigkeiten, die aus den zum versicherten Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen sowie aus Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen ausgelaufen sind.
+  -  …
+  -  den zum versicherten Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen sowie aus Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen,
+- b) \* Regen-, Schnee-, Schmelz- und Grundwasser, das durch die Gebäudehülle ins Gebäude eingedrungen ist,
+- c) \* …
+- d) \* plötzlich und unfallmässiges ausfliessendes Wasser aus Wasserbetten, Aquarien und Zierbrunnen, Bade- und Planschbecken und wasser-führenden Geräten (zum Beispiel Luftentfeuchter, Dampfgarer),
+- e) \* ausfliessendes Kondenswasser aus Kühlanlagen (zum Beispiel Kühlschränken, Gefrierschränken und Gefriertruhen, Klimaanlagen).
 
 <sup>2</sup> Versichert sind ferner Schäden im Innern des Gebäudes durch
 
 - a) Rückstau aus der Abwasserkanalisation des versicherten Gebäudes,
-- b) Grundwasser.
+- b) \* …
 
 ###### § 3 Nebenleistungen
 
-<sup>1</sup> Die Gebäudeversicherung ersetzt zudem
+<sup>1</sup> Die Gebäudewasserversicherung ersetzt zudem \*
 
-- a) Kosten für das Suchen (Lecksuchkosten) und Freilegen geborstener sowie das Zumauern oder Eindecken reparierter privater, flüssigkeitsführender Leitungen, auch solcher ausserhalb des Gebäudes, wenn diese dem versicherten Gebäude, den darin enthaltenen Anlagen, Einrichtungen und Apparaten sowie gegebenenfalls mitversicherten baulichen Anlagen der Umgebung dienen. Die Entschädigung erfolgt im Rahmen des Anteils, für den die beziehungsweise der Versicherte den Unterhalt als Eigentümerin beziehungsweise Eigentümer der beschädigten Leitung zu tragen hat. Sie beträgt pro Schadenereignis höchstens Fr. 10'000.–,
+- a) \* Kosten für das Suchen (Lecksuchkosten) und Freilegen geborstener sowie das Zumauern oder Eindecken reparierter privater, flüssigkeits- oder gasführender Leitungen, auch solcher ausserhalb des Gebäudes, wenn diese dem versicherten Gebäude, den darin enthaltenen Anlagen, Einrichtungen und Apparaten sowie gegebenenfalls mitversicherten baulichen Anlagen der Umgebung dienen. Die Entschädigung erfolgt im Rahmen des Anteils, für den die beziehungsweise der Versicherte den Unterhalt als Eigentümerin beziehungsweise Eigentümer der beschädigten Leitung zu tragen hat. Sie beträgt pro Schadenereignis höchstens Fr. 10'000.–,
 - b) Kosten für das Auftauen und Reparieren eingefrorener oder durch Frost beschädigter Wasserleitungen und daran angeschlossener Anlagen, Einrichtungen und Apparate im Innern des Gebäudes und Leitungen ausserhalb im Boden, wenn diese nur dem versicherten Gebäude sowie gegebenenfalls mitversicherter baulicher Anlagen der Umgebung dienen (Frostschäden),
-- c) Ausfall des Mietertrages während der Dauer der Unbenutzbarkeit der ganz oder teilweise beschädigten Räume, längstens aber während eines Jahres ab Datum des Schadeneintrittes. Diese Deckung gilt nicht bei Hotels und Gastwirtschaften,
-- d) Kosten für die Räumung der Schadenstätte von nicht mehr verwendbaren Teilen des versicherten Gebäudes und für deren Abfuhr bis zum nächsten geeigneten Ablagerungsort sowie für Ablagerung, Entsorgung und Vernichtung (Aufräumungskosten). Nicht entschädigt werden die Kosten für die Entsorgung oder Dekontamination (Recycling) von Luft, Wasser und Erdreich (inkl. Fauna und Flora), und zwar auch dann, wenn sie mit versicherten Sachen durchmischt oder belegt sind,
-- e) Schadenminderungskosten, die nach einem versicherten Schadensereignis durch geeignete Massnahmen entstehen, um die versicherten Sachen zu retten oder den daran entstandenen Schaden zu vermindern.
+- c) \* Ausfall des Mietertrages während der Dauer der Unbenutzbarkeit der ganz oder teilweise beschädigten Räume, längstens aber während 24 Monaten ab Datum des Schadeneintrittes. Diese Deckung gilt nicht bei Hotels und Gastwirtschaften,
+- d) \* Kosten für die Räumung der Schadenstätte von nicht mehr verwendbaren Teilen des versicherten Gebäudes und für deren Abfuhr bis zum nächsten geeigneten Ablagerungsort sowie für Ablagerung, Entsorgung und Vernichtung (Aufräumungskosten),
+- e) \* Schadenminderungskosten, die nach einem versicherten Schadensereignis durch geeignete Massnahmen entstehen, um die versicherten Sachen zu retten oder den daran entstandenen Schaden zu vermindern,
+- f) \* Kosten für das Verschieben oder Umlagern von Fahrhabe und Einrichtungen, wenn diese Massnahmen ausschliesslich wegen Wiederinstandstellungsarbeiten am versicherten Gebäude notwendig sind,
+- g) \* Dekontaminationskosten gemäss § 3a.
+
+###### § 3a \* Dekontaminationskosten
+
+<sup>1</sup> Zusätzlich sind Kosten versichert für
+
+- a) die Untersuchung, die Dekontamination sowie den Austausch von kontaminiertem Erdreich (inkl. Fauna und Flora) auf dem Grundstück auf dem sich das versicherte Gebäude befindet und sich der Wasserschaden ereignet hat,
+- b) den Transport von kontaminiertem Erdreich in eine Wiederaufbereitungsanlage und wieder zurück zur Schadenstätte,
+- c) den Transport von kontaminiertem Erdreich in die nächste geeignete Deponie und die dortige Ablagerung oder Vernichtung,
+- d) die anschliessende Wiederherstellung des Grundstücks in den Zustand wie vor Eintritt des Schadenfalls.
+
+<sup>2</sup> Dekontaminationskosten werden ersetzt, sofern und soweit sie
+
+- a) eine Kontamination betreffen, die nachweislich infolge eines versicherten Wasserschadens auf dem Grundstück, auf dem das versicherte Gebäude steht, entstanden ist,
+- b) aufgrund einer öffentlich-rechtlichen Verfügung notwendig werden, die innerhalb eines Jahres seit Eintritt des Schadens ergangen ist und sich auf gesetzliche Bestimmungen abstützt, die bei Eintritt des Schadens in Kraft waren,
+- c) nicht aus einem anderen Versicherungsvertrag entschädigt werden.
+
+<sup>3</sup> Wird durch den Schaden eine bestehende Kontamination erhöht, so werden nur Kosten ersetzt, die den für die Beseitigung der vorbestandenen Kontamination erforderlichen Betrag übersteigen, und zwar ohne Rücksicht darauf, ob und wann dieser Betrag ohne den Schaden aufgewendet worden wäre.
 
 ###### § 4 Zusatzversicherung
 
 <sup>1</sup> Es kann eine Zusatzversicherung mit folgendem Leistungsumfang abgeschlossen werden:
 
 - a) \* Erhöhung der in § 3 Abs. 1 lit. a vorgesehenen Entschädigung auf maximal den für das versicherte Gebäude festgelegten Versicherungswert,
-- b) \* Kosten für ein Wasserleitungsprovisorium, soweit dieses im Zusammenhang mit einem versicherten Schaden notwendig wird, bis höchstens Fr. 3'000.–,
-- c) Kosten für die Reparatur der beschädigten und das Spülen flüssigkeitsführender Leitungen, soweit im Zusammenhang mit einem versicherten Schaden notwendig, bis höchstens Fr. 500.–,
-- d) \* Kosten bis höchstens Fr. 3'000.– für die zweckmässige Suche nach der Ursache eines versicherten Schadens, wenn dieser nicht im Zusammenhang mit einem Leitungsbruch steht,
-- e) Schäden an dem in der Police bezeichneten Gebäude durch
-  -  Wasser, das aus im Freien aufgestellten Bade- und Planschbecken ausgelaufen ist,
-  -  Kondenswasser, das aus Kühlanlagen (z.B. Gefrierschränken und Gefriertruhen, Klimaanlagen) ausgelaufen ist. Nicht versichert sind Schäden an den Kühlanlagen selbst,
-- f) Schäden an von der Gebäudeeigentümerin beziehungsweise dem Gebäudeeigentümer selbst angeschafften und zwischengelagerten Baumaterialien soweit diese für einen Neu- beziehungsweise Umbau bestimmt sind und für diesen eine Bauzeitversicherung (steigende Versicherung) besteht.
+- b) \* Kosten für ein Leitungsprovisorium, soweit dieses im Zusammenhang mit einem versicherten Schaden notwendig wird, bis höchstens Fr. 5'000.–,
+- c) \* Kosten für die Reparatur der beschädigten und das Spülen flüssigkeits- oder gasführender Leitungen, soweit im Zusammenhang mit einem versicherten Schaden notwendig, bis höchstens Fr. 500.–,
+- d) \* Kosten bis höchstens Fr. 5'000.– für die zweckmässige Suche nach der Ursache eines Schadens, wenn dieser nicht im Zusammenhang mit einem Leitungsbruch steht und die Massnahmen mit der AGV abgesprochen wurden,
+- e) \* …
+- f) \* Schäden an von der Gebäudeeigentümerin beziehungsweise dem Gebäudeeigentümer selbst angeschafften und zwischengelagerten Baumaterialien soweit diese für einen Neu- beziehungsweise Umbau bestimmt sind und für diesen eine Bauzeitversicherung (steigende Versicherung) besteht,
+- g) \* Kosten für den Verlust von Flüssigkeiten oder Gasen im Zusammenhang mit einem versicherten Schaden bis maximal Fr. 5'000.–,
+- h) \* Schäden am Gebäude infolge ausgeflossenen Flüssigkeiten oder Gase aus Leitungen Dritter, ausser aus Leitungen von Bund, Kanton und Gemeinden.
 
 ###### § 5 Ausschlüsse
 
 <sup>1</sup> Von der Gebäudewasserversicherung ausgeschlossen sind:
 
-- a) Schäden, die durch Bodensenkung, schlechten Baugrund oder im Wesentlichen durch fehlerhafte Konstruktion oder mangelhaften Unterhalt verursacht werden,
+- a) \* Schäden, die durch Bodensenkung oder schlechten Baugrund verursacht werden,
 - b) \* Kosten für die Behebung der Schadenursache, zum Beispiel Reinigung, Ersatz oder Reparatur der schadenverursachenden Gebäudebestandteile, ausgenommen bei Frostschäden,
 - c) Unterhalts- und Schadenverhütungskosten,
-- d) Schäden durch Grund-, Regen-, Schnee-, Schmelzwasser an der Hausfassade (Aussenmauern samt Isolation) und am Dach (an der tragenden Konstruktion, dem Dachbelag und der Isolation) sowie Schäden infolge Eindringens von Wasser durch Hausfassaden, offene Fenster, Türen, Oberlichter und durch Öffnungen im Dach bei Neubauten, Umbauarbeiten und anderen Arbeiten,
+- d) \* Schäden durch Regen-, Schnee-, Schmelz- und Grundwasser an der Gebäudeaussenhülle, das heisst an der Hausfassade (Aussenmauern und dergleichen samt Wärmedämmung) und am Dach (an der tragenden Konstruktion, dem Dachbelag und der Wärmedämmung),
 - e) Kosten für das Auftauen und Reparieren von Dachrinnen und Aussenablaufrohren sowie für das Wegräumen von Schnee und Eis,
 - f) Schäden durch stetig ins Gebäude eindringendes Grundwasser,
 - g) Schäden durch künstlich erzeugten Frost,
 - h) Schäden durch Kondenswasserbildung,
-- i) Schäden beim Auffüllen der Flüssigkeitsbehälter und bei Revisionsarbeiten im Zusammenhang mit den zum versicherten Gebäude gehörenden Heizungs- und Tankanlagen, Kühlanlagen sowie Wärmeaustausch- und/oder Wärmepumpen-Kreislaufsystemen,
+- i) \* …
 - k) Schäden, die als Folge von Feuer, Rauch, Hitze, Blitzschlag, Explosion, Implosion, Sprengung, abstürzenden oder notlandenden Flugkörpern oder Teilen davon, Luftfracht eingeschlossen, sowie Elementarereignissen am Gebäude entstanden sind,
-- l) Schäden zufolge kriegerischer Ereignisse, Neutralitätsverletzungen, Unruhen aller Art, Erdbeben, Veränderungen der Atomkernstruktur.
+- l) \* Schäden zufolge kriegerischer Ereignisse, Neutralitätsverletzungen, Unruhen aller Art, Erdbeben, Veränderungen der Atomkernstruktur,
+- m) \* Schäden infolge Eindringens von Wasser durch offene Fenster, Türen, Oberlichter sowie durch Öffnung in der Gebäudehülle, ausgenommen Öffnungen, die nach den Regeln der Baukunde und dem Stand der Technik offen sein müssen,
+- n) \* Schäden, die im Wesentlichen durch fehlerhafte Konstruktion und unsachgemässe Ausführung verursacht werden, sofern ein Baubeteiligter (Unternehmer, Architekt, Ingenieur usw.) nach den gesetzlichen oder vertraglichen Bestimmungen für den Schaden einzustehen hat, oder die Gebäudeeigentümerin beziehungsweise der Gebäudeeigentümer selbst für den Mangel verantwortlich ist,
+- o) \* Schäden, die im Wesentlichen durch mangelhaften Unterhalt oder Unterlassung von Abwehrmassnahmen verursacht werden,
+- p) \* Schäden infolge allmählicher Einwirkung, es sei denn, die Einwirkung konnte visuell zu keiner Zeit erkannt werden.
 
 ###### § 6 Sorgfaltspflichten
 
@@ -108,6 +134,8 @@ beschliesst:
 - a) die Gefahrserhöhung in der Absicht, das Interesse des Versicherers zu wahren, vorgenommen worden ist,
 - b) die Gefahrserhöhung durch ein Gebot der Menschlichkeit veranlasst worden ist.
 
+<sup>3</sup> Die Entschädigung wird gekürzt oder fällt ganz weg, wenn infolge verspäteter Schadenmeldung die Ursachen oder das Ausmass des Schadens nicht mehr festgestellt werden können. \*
+
 ###### § 9 Berechnung der Entschädigung
 
 <sup>1</sup> Die Entschädigung wird berechnet auf der Basis der Schadensumme, unter Berücksichtigung der Nebenleistungen und einer allfälligen Kürzung.
@@ -121,6 +149,10 @@ beschliesst:
 <sup>3</sup> Ist ein Gebäude zum Abbruch bestimmt, entspricht die Schadensumme maximal dem Abbruchwert.
 
 <sup>4</sup> Wird innerhalb von drei Jahren ein Schaden nicht behoben, entspricht die Schadensumme dem Zeitwert der nicht wiederhergestellten Sache am Schadentag.
+
+###### § 10a \* Selbstbehalt
+
+<sup>1</sup> Sofern keine andere Vereinbarung getroffen wurde, hat die Eigentümerin oder der Eigentümer pro Schadenfall und Gebäude einen Selbstbehalt von Fr. 200.– zu tragen.
 
 ###### § 11 Automatische Anpassung an die Teuerung
 
@@ -180,7 +212,7 @@ beschliesst:
 
 ###### § 18 Doppelversicherung
 
-<sup>1</sup> Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäudewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig.
+<sup>1</sup> Hat der bzw. die Versicherte gegen dieselbe Gefahr eine weitere Gebäudewasserversicherung abgeschlossen, haftet die AGV nur anteilsmässig. Der nicht auf die AGV entfallende Anteil ist von der Deckung ausgeschlossen. \*
 
 ###### § 19 Verjährung
 
@@ -240,6 +272,41 @@ Troglia
 | 24.06.2014 | 01.01.2015 | § 5 Abs. 1, lit. b) | geändert | 2014/4-04 |
 | 24.06.2014 | 01.01.2015 | § 15a | eingefügt | 2014/4-04 |
 | 24.06.2014 | 01.01.2015 | § 15b | eingefügt | 2014/4-04 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. a) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. a), 1. | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. a), 3. | aufgehoben | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. a), 4. | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. b) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. c) | aufgehoben | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. d) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 1, lit. e) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 2 Abs. 2, lit. b) | aufgehoben | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1 | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. a) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. c) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. d) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. e) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. f) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3 Abs. 1, lit. g) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 3a | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. b) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. c) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. d) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. e) | aufgehoben | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. f) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. g) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 4 Abs. 1, lit. h) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. a) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. d) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. i) | aufgehoben | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. l) | geändert | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. m) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. n) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. o) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 5 Abs. 1, lit. p) | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 8 Abs. 3 | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 10a | eingefügt | 2020/14-01 |
+| 13.05.2020 | 01.01.2021 | § 18 Abs. 1 | geändert | 2020/14-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -247,12 +314,47 @@ Troglia
 |---|---|---|---|---|
 | Erlass | 27.04.2012 | 01.07.2012 | Erstfassung | 2012/3-12 |
 | Ingress | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 2 Abs. 1, lit. a) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 2 Abs. 1, lit. a), 1. | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 2 Abs. 1, lit. a), 3. | 13.05.2020 | 01.01.2021 | aufgehoben | 2020/14-01 |
+| § 2 Abs. 1, lit. a), 4. | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 2 Abs. 1, lit. b) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 2 Abs. 1, lit. c) | 13.05.2020 | 01.01.2021 | aufgehoben | 2020/14-01 |
+| § 2 Abs. 1, lit. d) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 2 Abs. 1, lit. e) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 2 Abs. 2, lit. b) | 13.05.2020 | 01.01.2021 | aufgehoben | 2020/14-01 |
+| § 3 Abs. 1 | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 3 Abs. 1, lit. a) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 3 Abs. 1, lit. c) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 3 Abs. 1, lit. d) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 3 Abs. 1, lit. e) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 3 Abs. 1, lit. f) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 3 Abs. 1, lit. g) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 3a | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
 | § 4 Abs. 1, lit. a) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
 | § 4 Abs. 1, lit. b) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 4 Abs. 1, lit. b) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 4 Abs. 1, lit. c) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
 | § 4 Abs. 1, lit. d) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 4 Abs. 1, lit. d) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 4 Abs. 1, lit. e) | 13.05.2020 | 01.01.2021 | aufgehoben | 2020/14-01 |
+| § 4 Abs. 1, lit. f) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 4 Abs. 1, lit. g) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 4 Abs. 1, lit. h) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 5 Abs. 1, lit. a) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
 | § 5 Abs. 1, lit. b) | 24.06.2014 | 01.01.2015 | geändert | 2014/4-04 |
+| § 5 Abs. 1, lit. d) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 5 Abs. 1, lit. i) | 13.05.2020 | 01.01.2021 | aufgehoben | 2020/14-01 |
+| § 5 Abs. 1, lit. l) | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
+| § 5 Abs. 1, lit. m) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 5 Abs. 1, lit. n) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 5 Abs. 1, lit. o) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 5 Abs. 1, lit. p) | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 8 Abs. 3 | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
+| § 10a | 13.05.2020 | 01.01.2021 | eingefügt | 2020/14-01 |
 | § 15a | 24.06.2014 | 01.01.2015 | eingefügt | 2014/4-04 |
 | § 15b | 24.06.2014 | 01.01.2015 | eingefügt | 2014/4-04 |
+| § 18 Abs. 1 | 13.05.2020 | 01.01.2021 | geändert | 2020/14-01 |
 | § 20 | 16.08.2013 | 01.01.2014 | Titel geändert | 2013/6-09 |
 | § 20 Abs. 1 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
 | § 20 Abs. 2 | 16.08.2013 | 01.01.2014 | geändert | 2013/6-09 |
