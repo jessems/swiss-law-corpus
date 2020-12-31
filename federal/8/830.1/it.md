@@ -5,1762 +5,878 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/510"
 title: "Legge federale del 6 ottobre 2000 sulla parte generale del diritto delle assicurazioni sociali (LPGA)"
 short: "LPGA"
 lang: "it"
-version: "2019-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20191001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-510-20191001-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/510/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2002-510-20210101-it-xml-1.xml"
+format: "akn"
 ---
 
 830.1
-Legge federale
-sulla parte generale del diritto delle assicurazioni sociali
+
+Legge federale<br>sulla parte generale del diritto delle assicurazioni sociali
+
 (LPGA)
-del 6 ottobre 2000 (Stato 1° ottobre 2019)
+
+del 6 ottobre 2000 (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1
-della Costituzione federale1;
-visto il rapporto di una commissione del Consiglio degli Stati
-del 27 settembre 19902;
-visti i pareri del Consiglio federale del 17 aprile 19913, del 17 agosto 19944 e del
-26 maggio 19995;
-visto il rapporto della Commissione della sicurezza sociale e della sanità del
-Consiglio nazionale del 26 marzo 19996,
+
+visti gli articoli 112 capoverso 1, 114 capoverso 1 e 117 capoverso 1 <br>della Costituzione federale[^1]; <br>visto il rapporto di una commissione del Consiglio degli Stati <br>del 27 settembre 1990[^2]; <br>visti i pareri del Consiglio federale del 17 aprile 1991[^3], del 17 agosto 1994[^4] <br>e del 26 maggio 1999[^5]; <br>visto il rapporto della Commissione della sicurezza sociale e della sanità <br>del Consiglio nazionale del 26 marzo 1999[^6],
+
 decreta:
 
-Capitolo 1: Campo d’applicazione
-Art. 1
+# Capitolo 1: Campo d’applicazione
 
-Scopo e oggetto
+###### Art. 1 Scopo e oggetto
 
-La presente legge coordina il diritto delle assicurazioni sociali della Confederazione
-e a tal fine:
-a.
+La presente legge coordina il diritto delle assicurazioni sociali della Confederazione e a tal fine:
 
-definisce principi, nozioni e istituti del diritto delle assicurazioni sociali;
+- a. definisce principi, nozioni e istituti del diritto delle assicurazioni sociali;
+- b. definisce le norme di una procedura uniforme e disciplina il contenzioso nell’ambito delle assicurazioni sociali;
+- c. armonizza le prestazioni;
+- d. disciplina il diritto di regresso delle assicurazioni sociali contro terzi.
 
-b.
+###### Art. 2 Campo d’applicazione e rapporto tra la parte generale e le singole leggi sulle assicurazioni sociali
 
-definisce le norme di una procedura uniforme e disciplina il contenzioso
-nell’ambito delle assicurazioni sociali;
+Le disposizioni della presente legge sono applicabili alle assicurazioni sociali disciplinate dalla legislazione federale, se e per quanto le singole leggi sulle assicurazioni sociali lo prevedano.
 
-c.
+# Capitolo 2: Definizione delle nozioni generali
 
-armonizza le prestazioni;
+###### Art. 3 Malattia
 
-d.
+<sup>1</sup> È considerata malattia qualsiasi danno alla salute fisica, mentale o psichica che non sia la conseguenza di un infortunio e che richieda un esame o una cura medica oppure provochi un’incapacità al lavoro.[^7]
 
-disciplina il diritto di regresso delle assicurazioni sociali contro terzi.
+<sup>2</sup> Sono considerate infermità congenite le malattie presenti a nascita avvenuta.
 
-Art. 2
+###### Art. 4[^8] Infortunio
 
-Campo d’applicazione e rapporto tra la parte generale e le singole
-leggi sulle assicurazioni sociali
+È considerato infortunio qualsiasi influsso dannoso, improvviso e involontario, apportato al corpo umano da un fattore esterno straordinario che comprometta la salute fisica, mentale o psichica o provochi la morte.
 
-Le disposizioni della presente legge sono applicabili alle assicurazioni sociali disciplinate dalla legislazione federale, se e per quanto le singole leggi sulle assicurazioni
-sociali lo prevedano.
+###### Art. 5 Maternità
 
-RU 2002 3371
-1
-RS 101
-2
-FF 1991 II 178
-3
-FF 1991 II 766
-4
-FF 1994 V 897
-5
-Non pubblicato nel FF; cfr. Boll. Uff. 1999 N 1241 e 1244.
-6
-FF 1999 3896
+La maternità comprende la gravidanza, il parto e la successiva convalescenza della madre.
 
-1
+###### Art. 6 Incapacità al lavoro
 
-830.1
+È considerata incapacità al lavoro qualsiasi incapacità, totale o parziale, derivante da un danno alla salute fisica, mentale o psichica, di compiere un lavoro ragionevolmente esigibile nella professione o nel campo d’attività abituale.[^9] In caso d’incapacità al lavoro di lunga durata possono essere prese in considerazione anche le mansioni esigibili in un’altra professione o campo d’attività.
 
-Assicurazione sociale
+###### Art. 7[^10] Incapacità al guadagno
 
-Capitolo 2: Definizione delle nozioni generali
-Art. 3
+<sup>1</sup> È considerata incapacità al guadagno la perdita, totale o parziale, della possibilità di guadagno sul mercato del lavoro equilibrato che entra in considerazione, provocata da un danno alla salute fisica, mentale o psichica e che perdura dopo aver sottoposto l’assicurato alle cure e alle misure d’integrazione ragionevolmente esigibili.
 
-Malattia
+<sup>2</sup> Per valutare la presenza di un’incapacità al guadagno sono considerate esclusivamente le conseguenze del danno alla salute. Inoltre, sussiste un’incapacità al guadagno soltanto se essa non è obiettivamente superabile.[^11]
 
-1 È considerata malattia qualsiasi danno alla salute fisica, mentale o psichica che non
+###### Art. 8 Invalidità
 
-sia la conseguenza di un infortunio e che richieda un esame o una cura medica
-oppure provochi un’incapacità al lavoro.7
-2 Sono considerate infermità congenite le malattie presenti a nascita avvenuta.
+<sup>1</sup> È considerata invalidità l’incapacità al guadagno totale o parziale presumibilmente permanente o di lunga durata.
 
-Art. 48
+<sup>2</sup> Gli assicurati minorenni senza attività lucrativa sono ritenuti invalidi se hanno un danno alla salute fisica, mentale o psichica che probabilmente provocherà un’incapacità al guadagno totale o parziale.[^12]
 
-Infortunio
+<sup>3</sup> Gli assicurati maggiorenni che prima di subire un danno alla salute fisica, mentale o psichica non esercitavano un’attività lucrativa e dai quali non si può ragionevolmente esigere che l’esercitino sono considerati invalidi se tale danno impedisce loro di svolgere le proprie mansioni consuete. L’articolo 7 capoverso 2 si applica per analogia.[^13] [^14]
 
-È considerato infortunio qualsiasi influsso dannoso, improvviso e involontario,
-apportato al corpo umano da un fattore esterno straordinario che comprometta la
-salute fisica, mentale o psichica o provochi la morte.
-Art. 5
+###### Art. 9 Grande invalidità
 
-Maternità
+È considerato grande invalido colui che, a causa di un danno alla salute, ha bisogno in modo permanente dell’aiuto di terzi o di una sorveglianza personale per compiere gli atti ordinari della vita.
 
-La maternità comprende la gravidanza, il parto e la successiva convalescenza della
-madre.
-Art. 6
+###### Art. 10 Salariati
 
-Incapacità al lavoro
+È considerato salariato chi per un lavoro dipendente riceve un salario determinante secondo la pertinente legge.
 
-È considerata incapacità al lavoro qualsiasi incapacità, totale o parziale, derivante da
-un danno alla salute fisica, mentale o psichica, di compiere un lavoro ragionevolmente esigibile nella professione o nel campo d’attività abituale.9 In caso
-d’incapacità al lavoro di lunga durata possono essere prese in considerazione anche
-le mansioni esigibili in un’altra professione o campo d’attività.
-Art. 710
-
-Incapacità al guadagno
-
-1 È considerata incapacità al guadagno la perdita, totale o parziale, della possibilità
-
-di guadagno sul mercato del lavoro equilibrato che entra in considerazione, provocata da un danno alla salute fisica, mentale o psichica e che perdura dopo aver sottoposto l’assicurato alle cure e alle misure d’integrazione ragionevolmente esigibili.
-2 Per valutare la presenza di un’incapacità al guadagno sono considerate esclusiva-
-
-mente le conseguenze del danno alla salute. Inoltre, sussiste un’incapacità al guadagno soltanto se essa non è obiettivamente superabile.11
-
-7
-8
-9
-10
-11
-
-2
-
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-
-Assicurazione sociale. LF
-
-Art. 8
-
-830.1
-
-Invalidità
-
-1 È considerata invalidità l’incapacità al guadagno totale o parziale presumibilmente
-
-permanente o di lunga durata.
-2 Gli assicurati minorenni senza attività lucrativa sono ritenuti invalidi se hanno un
-danno alla salute fisica, mentale o psichica che probabilmente provocherà un’incapacità al guadagno totale o parziale.12
-3 Gli assicurati maggiorenni che prima di subire un danno alla salute fisica, mentale
-
-o psichica non esercitavano un’attività lucrativa e dai quali non si può ragionevolmente esigere che l’esercitino sono considerati invalidi se tale danno impedisce loro
-di svolgere le proprie mansioni consuete. L’articolo 7 capoverso 2 si applica per
-analogia.13 14
-Art. 9
-
-Grande invalidità
-
-È considerato grande invalido colui che, a causa di un danno alla salute, ha bisogno
-in modo permanente dell’aiuto di terzi o di una sorveglianza personale per compiere
-gli atti ordinari della vita.
-Art. 10
-
-Salariati
-
-È considerato salariato chi per un lavoro dipendente riceve un salario determinante
-secondo la pertinente legge.
-Art. 11
-
-Datore di lavoro
+###### Art. 11 Datore di lavoro
 
 È considerato datore di lavoro chi impiega salariati.
-Art. 12
 
-Indipendenti
+###### Art. 12 Indipendenti
 
-1 È considerato lavoratore indipendente chi non consegue un reddito dall’esercizio di
+<sup>1</sup> È considerato lavoratore indipendente chi non consegue un reddito dall’esercizio di un’attività di salariato.
 
-un’attività di salariato.
-2 Un indipendente può essere contemporaneamente anche un salariato, se consegue
+<sup>2</sup> Un indipendente può essere contemporaneamente anche un salariato, se consegue un reddito per un lavoro dipendente.
 
-un reddito per un lavoro dipendente.
-Art. 13
+###### Art. 13 Domicilio e dimora abituale
 
-Domicilio e dimora abituale
+<sup>1</sup> Il domicilio di una persona è determinato secondo le disposizioni degli articoli 23–26 del Codice civile[^15].
 
-1 Il domicilio di una persona è determinato secondo le disposizioni degli articoli 23–
+<sup>2</sup> Una persona ha la propria dimora abituale nel luogo in cui vive[^16] per un periodo prolungato, anche se la durata del soggiorno è fin dall’inizio limitata.
 
-26 del Codice civile15.
+###### Art. 13a[^17] Unione domestica registrata
 
-12
-13
-14
-15
+<sup>1</sup> Per tutta la sua durata, nel diritto delle assicurazioni sociali l’unione domestica registrata è equiparata al matrimonio.
 
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-Frase introdotta dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
-dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Nuovo testo giusta il n. 2 dell’all. LF del 21 mar. 2003 (4a revisione dell’AI), in vigore
-dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
-RS 210
+<sup>2</sup> Il partner registrato superstite è equiparato al vedovo.
 
-3
+<sup>3</sup> Lo scioglimento giudiziale dell’unione domestica registrata è equiparato al divorzio.
 
-830.1
+# Capitolo 3: Disposizioni generali riguardanti le prestazioni e i contributi
 
-Assicurazione sociale
+## Sezione 1: Prestazioni in natura
 
-2 Una persona ha la propria dimora abituale nel luogo in cui vive16 per un periodo
-prolungato, anche se la durata del soggiorno è fin dall’inizio limitata.
+###### Art. 14
 
-Art. 13a17
+Sono prestazioni in natura segnatamente le cure medico-farmaceutiche, i mezzi ausiliari, i provvedimenti individuali di prevenzione e d’integrazione, le spese di trasporto e le prestazioni analoghe che sono forniti o rimborsati dalle singole assicurazioni sociali.
 
-Unione domestica registrata
+## Sezione 2: Prestazioni pecuniarie
 
-1 Per tutta la sua durata, nel diritto delle assicurazioni sociali l’unione domestica
+###### Art. 15 In generale
 
-registrata è equiparata al matrimonio.
-2 Il partner registrato superstite è equiparato al vedovo.
-3 Lo scioglimento giudiziale dell’unione domestica registrata è equiparato al divorzio.
+Le prestazioni pecuniarie comprendono in particolare le indennità giornaliere, le rendite, le prestazioni complementari annue, gli assegni per grandi invalidi e i loro complementi; non comprendono la sostituzione di una prestazione in natura a carico dell’assicurazione.
 
-Capitolo 3:
-Disposizioni generali riguardanti le prestazioni e i contributi
-Sezione 1: Prestazioni in natura
-Art. 14
-Sono prestazioni in natura segnatamente le cure medico-farmaceutiche, i mezzi
-ausiliari, i provvedimenti individuali di prevenzione e d’integrazione, le spese di trasporto e le prestazioni analoghe che sono forniti o rimborsati dalle singole assicurazioni sociali.
+###### Art. 16 Grado d’invalidità
 
-Sezione 2: Prestazioni pecuniarie
-Art. 15
+Per valutare il grado d’invalidità, il reddito che l’assicurato invalido potrebbe conseguire esercitando l’attività ragionevolmente esigibile da lui dopo la cura medica e l’eventuale esecuzione di provvedimenti d’integrazione, tenuto conto di una situazione equilibrata del mercato del lavoro, è confrontato con il reddito che egli avrebbe potuto ottenere se non fosse diventato invalido.
 
-In generale
+###### Art. 17 Revisione della rendita d’invalidità e di altre prestazioni durevoli
 
-Le prestazioni pecuniarie comprendono in particolare le indennità giornaliere, le
-rendite, le prestazioni complementari annue, gli assegni per grandi invalidi e i loro
-complementi; non comprendono la sostituzione di una prestazione in natura a carico
-dell’assicurazione.
-Art. 16
+<sup>1</sup> Se il grado d’invalidità del beneficiario della rendita subisce una notevole modificazione, per il futuro la rendita è aumentata o ridotta proporzionalmente o soppressa, d’ufficio o su richiesta.
 
-Grado d’invalidità
+<sup>2</sup> Ogni altra prestazione durevole accordata in virtù di una disposizione formalmente passata in giudicato è, d’ufficio o su richiesta, aumentata, diminuita o soppressa se le condizioni che l’hanno giustificata hanno subito una notevole modificazione.
 
-Per valutare il grado d’invalidità, il reddito che l’assicurato invalido potrebbe conseguire esercitando l’attività ragionevolmente esigibile da lui dopo la cura medica e
-l’eventuale esecuzione di provvedimenti d’integrazione, tenuto conto di una situazione equilibrata del mercato del lavoro, è confrontato con il reddito che egli avrebbe potuto ottenere se non fosse diventato invalido.
-
-16
-17
-
-4
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-Introdotto dal n. 28 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-
-Assicurazione sociale. LF
-
-Art. 17
-
-830.1
-
-Revisione della rendita d’invalidità e di altre prestazioni durevoli
-
-1 Se il grado d’invalidità del beneficiario della rendita subisce una notevole modifi-
-
-cazione, per il futuro la rendita è aumentata o ridotta proporzionalmente o soppressa,
-d’ufficio o su richiesta.
-2 Ogni altra prestazione durevole accordata in virtù di una disposizione formalmente
-
-passata in giudicato è, d’ufficio o su richiesta, aumentata, diminuita o soppressa se le
-condizioni che l’hanno giustificata hanno subito una notevole modificazione.
-Art. 18
-
-Importo massimo del guadagno assicurato
+###### Art. 18 Importo massimo del guadagno assicurato
 
 Per le assicurazioni sociali che accordano prestazioni pecuniarie fissate in percentuale del guadagno assicurato, il Consiglio federale fissa l’importo massimo di quest’ultimo.
-Art. 19
 
-Versamento di prestazioni pecuniarie
+###### Art. 19 Versamento di prestazioni pecuniarie
 
-1 In generale le prestazioni pecuniarie periodiche sono pagate mensilmente.
-2 Le indennità giornaliere e le prestazioni analoghe spettano al datore di lavoro nella
+<sup>1</sup> In generale le prestazioni pecuniarie periodiche sono pagate mensilmente.
 
-misura in cui egli continua a versare un salario all’assicurato nonostante il diritto a
-indennità giornaliere.
-3 Le rendite e gli assegni per grandi invalidi sono sempre pagati in anticipo per tutto
+<sup>2</sup> Le indennità giornaliere e le prestazioni analoghe spettano al datore di lavoro nella misura in cui egli continua a versare un salario all’assicurato nonostante il diritto a indennità giornaliere.
 
-il mese civile. Una prestazione che ne sostituisce un’altra precedente è versata solo
-per il mese successivo.
-4 Se il diritto a ricevere prestazioni è dimostrato e se il loro versamento tarda, posso-
+<sup>3</sup> Le rendite e gli assegni per grandi invalidi sono sempre pagati in anticipo per tutto il mese civile. Una prestazione che ne sostituisce un’altra precedente è versata solo per il mese successivo.
 
-no essere versati anticipi.
-Art. 20
+<sup>4</sup> Se il diritto a ricevere prestazioni è dimostrato e se il loro versamento tarda, possono essere versati anticipi.
 
-Garanzia d’impiego appropriato
+###### Art. 20 Garanzia d’impiego appropriato
 
-1 Le prestazioni pecuniarie possono essere versate, interamente o in parte, a un terzo
+<sup>1</sup>
 
-o a un’autorità che abbiano un obbligo legale o morale di assistenza nei riguardi del
-beneficiario o che lo assistano permanentemente, se:
-a.
+Le prestazioni pecuniarie possono essere versate, interamente o in parte, a un terzo o a un’autorità che abbiano un obbligo legale o morale di assistenza nei riguardi del beneficiario o che lo assistano permanentemente, se:
 
-il beneficiario non utilizza le prestazioni pecuniarie per il proprio mantenimento o per quello delle persone per cui deve provvedere oppure se è provato che non è in grado di utilizzarle a questo scopo; e se
+- a. il beneficiario non utilizza le prestazioni pecuniarie per il proprio mantenimento o per quello delle persone per cui deve provvedere oppure se è provato che non è in grado di utilizzarle a questo scopo; e se
+- b. egli stesso o le persone per cui deve provvedere dipendono dall’assistenza pubblica o privata per un motivo di cui alla lettera a.
 
-b.
+<sup>2</sup> Tali terzi o autorità non possono compensare le prestazioni versate loro con crediti nei confronti dell’avente diritto. È eccettuata la compensazione in caso di versamento retroattivo di prestazioni ai sensi dell’articolo 22 capoverso 2.
 
-egli stesso o le persone per cui deve provvedere dipendono dall’assistenza
-pubblica o privata per un motivo di cui alla lettera a.
+## Sezione 3: Riduzione e rifiuto di prestazioni
 
-2 Tali terzi o autorità non possono compensare le prestazioni versate loro con crediti
+###### Art. 21
 
-nei confronti dell’avente diritto. È eccettuata la compensazione in caso di versamento retroattivo di prestazioni ai sensi dell’articolo 22 capoverso 2.
+<sup>1</sup> Se l’assicurato ha provocato o aggravato l’evento assicurato intenzionalmente o commettendo intenzionalmente un crimine o un delitto, le prestazioni pecuniarie possono essergli[^18] temporaneamente o definitivamente ridotte oppure, in casi particolarmente gravi, rifiutate.
 
-5
+<sup>2</sup> Le prestazioni pecuniarie[^19] dovute ai congiunti o ai superstiti dell’assicurato sono ridotte o rifiutate solo se essi hanno provocato l’evento assicurato intenzionalmente o commettendo intenzionalmente un crimine o un delitto.
 
-830.1
+<sup>3</sup> Sempre che assicurazioni sociali con carattere di indennità per perdita di guadagno non prevedano prestazioni pecuniarie per congiunti, può essere ridotta al massimo la metà delle prestazioni pecuniarie di cui al capoverso 1. Per l’altra metà è fatta salva la riduzione di cui al capoverso 2.
 
-Assicurazione sociale
+<sup>4</sup> Le prestazioni possono essere temporaneamente o definitivamente ridotte o rifiutate se l’assicurato, nonostante una sollecitazione scritta che indichi le conseguenze giuridiche e un adeguato termine di riflessione, si sottrae, si oppone oppure, entro i limiti di quanto gli può essere chiesto, non si sottopone spontaneamente a una cura o a un provvedimento d’integrazione professionale ragionevolmente esigibile e che promette un notevole miglioramento della capacità di lavoro o una nuova possibilità di guadagno. Non si possono esigere cure e provvedimenti d’integrazione che rappresentano un pericolo per la vita o per la salute.
 
-Sezione 3: Riduzione e rifiuto di prestazioni
-Art. 21
-1 Se l’assicurato ha provocato o aggravato l’evento assicurato intenzionalmente o
+<sup>5</sup> Se l’assicurato sta scontando una pena o una misura, durante questo periodo il versamento di prestazioni pecuniarie con carattere di indennità per perdita di guadagno può essere parzialmente o totalmente sospeso. Se l’assicurato si sottrae all’esecuzione di una pena o di una misura, il versamento è sospeso dal momento in cui l’esecuzione avrebbe dovuto avere inizio. Fanno eccezione le prestazioni pecuniarie per i congiunti ai sensi del capoverso 3.[^20]
 
-commettendo intenzionalmente un crimine o un delitto, le prestazioni pecuniarie
-possono essergli18 temporaneamente o definitivamente ridotte oppure, in casi particolarmente gravi, rifiutate.
-2 Le prestazioni pecuniarie19 dovute ai congiunti o ai superstiti dell’assicurato sono
+## Sezione 4: Disposizioni speciali
 
-ridotte o rifiutate solo se essi hanno provocato l’evento assicurato intenzionalmente
-o commettendo intenzionalmente un crimine o un delitto.
-3 Sempre che assicurazioni sociali con carattere di indennità per perdita di guadagno
+###### Art. 22 Garanzia delle prestazioni
 
-non prevedano prestazioni pecuniarie per congiunti, può essere ridotta al massimo la
-metà delle prestazioni pecuniarie di cui al capoverso 1. Per l’altra metà è fatta salva
-la riduzione di cui al capoverso 2.
-4 Le prestazioni possono essere temporaneamente o definitivamente ridotte o rifiu-
+<sup>1</sup> Il diritto alle prestazioni non può essere ceduto né costituito in pegno. Qualsiasi cessione o costituzione in pegno è nulla.
 
-tate se l’assicurato, nonostante una sollecitazione scritta che indichi le conseguenze
-giuridiche e un adeguato termine di riflessione, si sottrae, si oppone oppure, entro i
-limiti di quanto gli può essere chiesto, non si sottopone spontaneamente a una cura o
-a un provvedimento d’integrazione professionale ragionevolmente esigibile e che
-promette un notevole miglioramento della capacità di lavoro o una nuova possibilità
-di guadagno. Non si possono esigere cure e provvedimenti d’integrazione che rappresentano un pericolo per la vita o per la salute.
-5 Se l’assicurato subisce una pena o una misura, durante questo periodo il versa-
+<sup>2</sup>
 
-mento di prestazioni pecuniarie con carattere di indennità per perdita di guadagno
-può essere parzialmente o totalmente sospeso; fanno eccezione quelle per i congiunti
-ai sensi del capoverso 3.
+I versamenti retroattivi di prestazioni dell’assicuratore sociale possono tuttavia essere ceduti:
 
-Sezione 4: Disposizioni speciali
-Art. 22
+- a. al datore di lavoro o all’assistenza pubblica o privata, se questi versano anticipi;
+- b. a un’assicurazione che fornisce prestazioni anticipate.
 
-Garanzia delle prestazioni
+###### Art. 23 Rinuncia a prestazioni
 
-1 Il diritto alle prestazioni non può essere ceduto né costituito in pegno. Qualsiasi
+<sup>1</sup> L’avente diritto può rinunciare a prestazioni assicurative. La rinuncia può essere revocata in qualsiasi momento con effetto per il futuro. La rinuncia e la revoca esigono la forma scritta.
 
-cessione o costituzione in pegno è nulla.
-2 I versamenti retroattivi di prestazioni dell’assicuratore sociale possono tuttavia
+<sup>2</sup> La rinuncia e la revoca sono nulle se pregiudicano gli interessi degni di protezione di altre persone, di istituzioni assicurative o assistenziali oppure se si propongono di eludere le prescrizioni legali.
 
-essere ceduti:
+<sup>3</sup> L’assicuratore deve confermare per scritto all’avente diritto la rinuncia e la revoca. Nella conferma occorre stabilire l’oggetto, l’ampiezza e le conseguenze della rinuncia e della revoca.
 
-18
-19
+###### Art. 24 Estinzione del diritto
 
-6
+<sup>1</sup> Il diritto a prestazioni o contributi arretrati si estingue cinque anni dopo la fine del mese per cui era dovuta la prestazione e cinque anni dopo lo scadere dell’anno civile per cui il contributo doveva essere pagato.
 
-a.
+<sup>2</sup> Se il responsabile del pagamento di contributi si è sottratto a quest’obbligo con una procedura punibile per la quale il diritto penale prevede un termine di prescrizione più lungo, è quest’ultimo a determinare il momento in cui il credito si estingue.
 
-al datore di lavoro o all’assistenza pubblica o privata, se questi versano anticipi;
+###### Art. 25 Restituzione
 
-b.
+<sup>1</sup> Le prestazioni indebitamente riscosse devono essere restituite. La restituzione non deve essere chiesta se l’interessato era in buona fede e verrebbe a trovarsi in gravi difficoltà.
 
-a un’assicurazione che fornisce prestazioni anticipate.
+<sup>2</sup> Il diritto di esigere la restituzione si estingue tre anni dopo che l’istituto d’assicurazione ha avuto conoscenza del fatto, ma al più tardi cinque anni dopo il versamento della prestazione.[^21] Se il credito deriva da un atto punibile per il quale il diritto penale prevede un termine di prescrizione più lungo, quest’ultimo è determinante.
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+<sup>3</sup> Può essere chiesto il rimborso di contributi pagati in eccesso. Il diritto si estingue un anno dopo che il contribuente ha avuto conoscenza dei pagamenti troppo elevati, al più tardi cinque anni dopo la fine dell’anno civile nel corso del quale i contributi sono stati pagati.
 
-Assicurazione sociale. LF
+###### Art. 26 Interessi di mora e interessi compensativi
 
-Art. 23
+<sup>1</sup> I crediti di contributi dovuti o di contributi indebitamente riscossi sottostanno rispettivamente a interessi di mora o rimunerativi. Il Consiglio federale può prevedere eccezioni per importi esigui e termini di breve durata.
 
-830.1
+<sup>2</sup> Sempre che l’assicurato si sia pienamente attenuto all’obbligo di collaborare, l’assicurazione sociale deve interessi di mora sulle sue prestazioni dopo 24 mesi dalla nascita del diritto, ma al più presto 12 mesi dopo che si è fatto valere il diritto.
 
-Rinuncia a prestazioni
+<sup>3</sup> Se i ritardi sono causati da assicuratori esteri non sono dovuti interessi di mora.[^22]
 
-1 L’avente diritto può rinunciare a prestazioni assicurative. La rinuncia può essere
+<sup>4</sup>
 
-revocata in qualsiasi momento con effetto per il futuro. La rinuncia e la revoca
-esigono la forma scritta.
-2 La rinuncia e la revoca sono nulle se pregiudicano gli interessi degni di protezione
+Non hanno diritto a interessi di mora:
 
-di altre persone, di istituzioni assicurative o assistenziali oppure se si propongono di
-eludere le prescrizioni legali.
-3 L’assicuratore deve confermare per scritto all’avente diritto la rinuncia e la revoca.
+- a. la persona avente diritto alle prestazioni o i suoi eredi, se le prestazioni sono versate retroattivamente a terzi;
+- b. i terzi che hanno versato anticipi o fornito prestazioni anticipate ai sensi dell’articolo 22 capoverso 2 e ai quali le prestazioni accordate retroattivamente sono state cedute;
+- c. le altre assicurazioni sociali che hanno fornito prestazioni anticipate ai sensi dell’articolo 70.[^23]
 
-Nella conferma occorre stabilire l’oggetto, l’ampiezza e le conseguenze della rinuncia e della revoca.
-Art. 24
+# Capitolo 4: Disposizioni generali di procedura
 
-Estinzione del diritto
+## Sezione 1: Informazione, assistenza amministrativa, obbligo del segreto
 
-1 Il diritto a prestazioni o contributi arretrati si estingue cinque anni dopo la fine del
+###### Art. 27 Informazione e consulenza
 
-mese per cui era dovuta la prestazione e cinque anni dopo lo scadere dell’anno civile
-per cui il contributo doveva essere pagato.
-2 Se il responsabile del pagamento di contributi si è sottratto a quest’obbligo con una
+<sup>1</sup> Gli assicuratori e gli organi esecutivi delle singole assicurazioni sociali, nei limiti delle loro competenze, sono tenuti ad informare le persone interessate sui loro diritti e obblighi.
 
-procedura punibile per la quale il diritto penale prevede un termine di prescrizione
-più lungo, è quest’ultimo a determinare il momento in cui il credito si estingue.
-Art. 25
+<sup>2</sup> Ognuno ha diritto, di regola gratuitamente, alla consulenza in merito ai propri diritti e obblighi. Sono competenti in materia gli assicuratori nei confronti dei quali gli interessati devono far valere i loro diritti o adempiere i loro obblighi. Per le consulenze che richiedono ricerche onerose, il Consiglio federale può prevedere la riscossione di emolumenti e stabilirne la tariffa.
 
-Restituzione
+<sup>3</sup> Se un assicuratore constata che un assicurato o i suoi congiunti possono rivendicare prestazioni di altre assicurazioni sociali, li informa immediatamente.
 
-1 Le prestazioni indebitamente riscosse devono essere restituite. La restituzione non
+###### Art. 28 Collaborazione nell’esecuzione
 
-deve essere chiesta se l’interessato era in buona fede e verrebbe a trovarsi in gravi
-difficoltà.
-2 Il diritto di esigere la restituzione si estingue dopo un anno a decorrere dal momen-
+<sup>1</sup> Gli assicurati e il loro datore di lavoro devono collaborare gratuitamente all’esecuzione delle varie leggi d’assicurazione sociale.
 
-to in cui l’istituto d’assicurazione ha avuto conoscenza del fatto, ma al più tardi
-cinque anni dopo il versamento della prestazione. Se il credito deriva da un atto
-punibile per il quale il diritto penale prevede un termine di prescrizione più lungo,
-quest’ultimo è determinante.
-3 Può essere chiesto il rimborso di contributi pagati in eccesso. Il diritto si estingue
+<sup>2</sup> Colui che rivendica prestazioni assicurative deve fornire gratuitamente tutte le informazioni necessarie per accertare i suoi diritti, stabilire le prestazioni assicurative e far valere il diritto di regresso.[^24]
 
-un anno dopo che il contribuente ha avuto conoscenza dei pagamenti troppo elevati,
-al più tardi cinque anni dopo la fine dell’anno civile nel corso del quale i contributi
-sono stati pagati.
-Art. 26
+<sup>3</sup> Chi rivendica prestazioni assicurative deve autorizzare tutte le persone e i servizi interessati, segnatamente il datore di lavoro, i medici, le assicurazioni e gli organi ufficiali, a fornire nel singolo caso tutte le informazioni necessarie per accertare il diritto alle prestazioni e far valere il diritto di regresso.[^25] Queste persone e questi servizi sono tenuti a dare le informazioni.
 
-Interessi di mora e interessi compensativi
+###### Art. 29 Rivendicazione del diritto alle prestazioni
 
-1 I crediti di contributi dovuti o di contributi indebitamente riscossi sottostanno
+<sup>1</sup> Colui che rivendica una prestazione deve annunciarsi all’assicuratore competente nella forma prescritta per l’assicurazione sociale interessata.
 
-rispettivamente a interessi di mora o rimunerativi. Il Consiglio federale può prevedere eccezioni per importi esigui e termini di breve durata.
-2 Sempre
+<sup>2</sup> Gli assicuratori sociali consegnano gratuitamente i formulari per la domanda e per l’accertamento del diritto a prestazioni; questi formulari devono essere trasmessi al competente assicuratore dopo essere stati compilati interamente e in modo veritiero dal richiedente o dal suo datore di lavoro ed eventualmente dal medico curante.
 
-che l’assicurato si sia pienamente attenuto all’obbligo di collaborare,
-l’assicurazione sociale deve interessi di mora sulle sue prestazioni dopo 24 mesi
-dalla nascita del diritto, ma al più presto 12 mesi dopo che si è fatto valere il diritto.
+<sup>3</sup> Se una domanda non rispetta le esigenze di forma o se è trasmessa a un servizio incompetente, per quanto riguarda l’osservanza dei termini e gli effetti giuridici collegati alla domanda è determinante la data in cui essa è stata consegnata alla posta o inoltrata a tale servizio.
 
-7
+###### Art. 30 Trasmissione obbligatoria
 
-830.1
+Tutti gli organi esecutivi delle assicurazioni sociali hanno l’obbligo di accettare le domande, le richieste e le memorie che pervengono loro per errore. Essi registrano la data d’inoltro e trasmettono i relativi documenti al competente servizio.
 
-Assicurazione sociale
+###### Art. 31 Notificazione nel caso di cambiamento delle condizioni
 
-3 Se i ritardi sono causati da assicuratori esteri non sono dovuti interessi di mora.20
-4 Non hanno diritto a interessi di mora:
+<sup>1</sup> L’avente diritto, i suoi congiunti o i terzi ai quali è versata la prestazione sono tenuti a notificare all’assicuratore o, secondo i casi, al competente organo esecutivo qualsiasi cambiamento importante sopraggiunto nelle condizioni determinanti per l’erogazione di una prestazione.
 
-a.
+<sup>2</sup> Qualsiasi persona o servizio che partecipa all’esecuzione delle assicurazioni sociali ha l’obbligo di informare l’assicuratore se apprende che le condizioni determinanti per l’erogazione di prestazioni hanno subìto modifiche.
 
-la persona avente diritto alle prestazioni o i suoi eredi, se le prestazioni sono
-versate retroattivamente a terzi;
+###### Art. 32 Assistenza giudiziaria e amministrativa
 
-b.
+<sup>1</sup>
 
-i terzi che hanno versato anticipi o fornito prestazioni anticipate ai sensi
-dell’articolo 22 capoverso 2 e ai quali le prestazioni accordate retroattivamente sono state cedute;
+Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, distretti, circoli e Comuni comunicano gratuitamente agli organi delle singole assicurazioni sociali, su richiesta scritta e motivata nei singoli casi, i dati necessari per:
 
-c.
+- a. determinare, modificare o restituire prestazioni;
+- b. prevenire versamenti indebiti;
+- c. fissare e riscuotere i contributi;
+- d. intraprendere azioni di regresso contro terzi responsabili.
 
-le altre assicurazioni sociali che hanno fornito prestazioni anticipate ai sensi
-dell’articolo 70.21
+<sup>2</sup> Alle stesse condizioni gli organi delle singole assicurazioni sociali si prestano reciprocamente assistenza.
 
-Capitolo 4: Disposizioni generali di procedura
-Sezione 1:
-Informazione, assistenza amministrativa, obbligo del segreto
-Art. 27
+<sup>3</sup> Gli organi di cui all’articolo 75*a* si comunicano reciprocamente i dati necessari per l’adempimento dei loro compiti secondo l’allegato II dell’Accordo del 21 giugno 1999[^26] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone) e secondo altre convenzioni internazionali in materia di sicurezza sociale.[^27]
 
-Informazione e consulenza
+###### Art. 33 Obbligo del segreto
 
-1 Gli assicuratori e gli organi esecutivi delle singole assicurazioni sociali, nei limiti
+Le persone che partecipano all’esecuzione e al controllo o alla sorveglianza dell’esecuzione delle leggi d’assicurazione sociale devono mantenere il segreto nei confronti di terzi.
 
-delle loro competenze, sono tenuti ad informare le persone interessate sui loro diritti
-e obblighi.
-2 Ognuno ha diritto, di regola gratuitamente, alla consulenza in merito ai propri
+## Sezione 2: Procedura in materia di assicurazioni sociali
 
-diritti e obblighi. Sono competenti in materia gli assicuratori nei confronti dei quali
-gli interessati devono far valere i loro diritti o adempiere i loro obblighi. Per le
-consulenze che richiedono ricerche onerose, il Consiglio federale può prevedere la
-riscossione di emolumenti e stabilirne la tariffa.
-3 Se un assicuratore constata che un assicurato o i suoi congiunti possono rivendicare
+###### Art. 34 Parti
 
-prestazioni di altre assicurazioni sociali, li informa immediatamente.
-Art. 28
+Sono considerate parti le persone i cui diritti o obblighi derivano dall’assicurazione sociale nonché le persone, le organizzazioni o le autorità che dispongono di un rimedio giuridico contro la decisione di un assicuratore o di un organo esecutivo dello stesso livello.
 
-Collaborazione nell’esecuzione
+###### Art. 35 Competenza
 
-1 Gli assicurati e il loro datore di lavoro devono collaborare gratuitamente all’esecu-
+<sup>1</sup> L’assicuratore esamina d’ufficio la propria competenza.
 
-zione delle varie leggi d’assicurazione sociale.
-2 Colui che rivendica prestazioni assicurative deve fornire gratuitamente tutte le
+<sup>2</sup> L’assicuratore che si reputa competente lo dichiara in una decisione formale qualora una parte ne contesti la competenza.
 
-informazioni necessarie per accertare i suoi diritti e per stabilire le prestazioni assicurative.
-3 Chi pretende prestazioni assicurative deve autorizzare22 tutte le persone e i servizi,
+<sup>3</sup> L’assicuratore che si reputa incompetente prende una decisione di non entrata nel merito qualora una parte ne affermi la competenza.
 
-segnatamente il datore di lavoro, i medici, le assicurazioni e gli organi ufficiali a
-fornire nel singolo caso tutte le informazioni, sempre che siano necessarie per accer-
+###### Art. 36 Ricusazione
 
-20
-21
-22
+<sup>1</sup> Le persone che devono prendere o preparare decisioni su diritti o obblighi devono ricusarsi se hanno un interesse personale nella questione o se, per altri motivi, potrebbero avere una prevenzione.
 
-8
+<sup>2</sup> Se la ricusazione è contestata, decide l’autorità di vigilanza. Se si tratta della ricusazione del membro di un collegio, decide il collegio in assenza dell’interessato.
 
-Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+###### Art. 37 Rappresentanza e patrocinio
 
-Assicurazione sociale. LF
+<sup>1</sup> La parte può farsi rappresentare, se non deve agire personalmente, o farsi patrocinare nella misura in cui l’urgenza di un’inchiesta non lo escluda.
 
-830.1
+<sup>2</sup> L’assicuratore può esigere che il rappresentante giustifichi i suoi poteri con una procura scritta.
 
-tare il diritto a prestazioni. Queste persone e questi servizi sono tenuti a dare le
-informazioni.
-Art. 29
+<sup>3</sup> Finché la parte non revochi la procura l’assicuratore comunica con il rappresentante.
 
-Rivendicazione del diritto alle prestazioni
+<sup>4</sup> Se le circostanze lo esigono, il richiedente può beneficiare di patrocinio gratuito.
 
-1 Colui che rivendica una prestazione deve annunciarsi all’assicuratore competente
+###### Art. 38 Computo e sospensione dei termini
 
-nella forma prescritta per l’assicurazione sociale interessata.
-2 Gli assicuratori sociali consegnano gratuitamente i formulari per la domanda e per
+<sup>1</sup> Se il termine è computato in giorni o in mesi e deve essere notificato alle parti, inizia a decorrere il giorno dopo la notificazione.
 
-l’accertamento del diritto a prestazioni; questi formulari devono essere trasmessi al
-competente assicuratore dopo essere stati compilati interamente e in modo veritiero
-dal richiedente o dal suo datore di lavoro ed eventualmente dal medico curante.
-3 Se una domanda non rispetta le esigenze di forma o se è trasmessa a un servizio
+<sup>2</sup> Se non deve essere notificato alle parti, esso inizia a decorrere il giorno dopo l’evento che lo ha provocato.
 
-incompetente, per quanto riguarda l’osservanza dei termini e gli effetti giuridici collegati alla domanda è determinante la data in cui essa è stata consegnata alla posta o
-inoltrata a tale servizio.
-Art. 30
+<sup>2bis</sup> Una comunicazione consegnata soltanto contro firma del destinatario o di un’altra persona autorizzata a ritirarla è considerata avvenuta il più tardi il settimo giorno dopo il primo infruttuoso tentativo di recapito.[^28]
 
-Trasmissione obbligatoria
+<sup>3</sup> Se l’ultimo giorno del termine è un sabato, una domenica o un giorno festivo riconosciuto dal diritto federale o cantonale, il termine scade il primo giorno feriale seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il suo rappresentante.[^29]
 
-Tutti gli organi esecutivi delle assicurazioni sociali hanno l’obbligo di accettare le
-domande, le richieste e le memorie che pervengono loro per errore. Essi registrano la
-data d’inoltro e trasmettono i relativi documenti al competente servizio.
-Art. 31
+<sup>4</sup>
 
-Notificazione nel caso di cambiamento delle condizioni
+I termini stabiliti dalla legge o dall’autorità in giorni o in mesi non decorrono:
 
-1 L’avente diritto, i suoi congiunti o i terzi ai quali è versata la prestazione sono
+- a. dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso;
+- b. dal 15 luglio al 15 agosto incluso;
+- c.[^30] dal 18 dicembre al 2 gennaio incluso.
 
-tenuti a notificare all’assicuratore o, secondo i casi, al competente organo esecutivo
-qualsiasi cambiamento importante sopraggiunto nelle condizioni determinanti per
-l’erogazione di una prestazione.
-2 Qualsiasi persona o servizio che partecipa all’esecuzione delle assicurazioni sociali
+###### Art. 39 Osservanza dei termini
 
-ha l’obbligo di informare l’assicuratore se apprende che le condizioni determinanti
-per l’erogazione di prestazioni hanno subìto modifiche.
-Art. 32
+<sup>1</sup> Le richieste scritte devono essere consegnate all’assicuratore oppure, a lui indirizzate, a un ufficio postale svizzero o a una rappresentanza diplomatica o consolare svizzera al più tardi l’ultimo giorno del termine.
 
-Assistenza giudiziaria e amministrativa
+<sup>2</sup> Se la parte si rivolge in tempo utile a un assicuratore incompetente, si considera che il termine è stato rispettato.
 
-1 Le autorità amministrative e giudiziarie della Confederazione, dei Cantoni, distret-
+###### Art. 40 Proroga dei termini e conseguenze dell’inosservanza
 
-ti, circoli e Comuni comunicano gratuitamente agli organi delle singole assicurazioni
-sociali, su richiesta scritta e motivata nei singoli casi, i dati necessari per:
-a.
+<sup>1</sup> Il termine legale non può essere prorogato.
 
-determinare, modificare o restituire prestazioni;
+<sup>2</sup> Se l’assicuratore assegna un termine per una determinata azione, commina contemporaneamente le conseguenze in caso d’inosservanza. Sono escluse conseguenze diverse da quelle comminate.
 
-b.
+<sup>3</sup> Il termine stabilito dall’assicuratore può essere prorogato, purché sussistano motivi sufficienti, se la parte ne fa richiesta prima della scadenza.
 
-prevenire versamenti indebiti;
+###### Art. 41[^31] Restituzione in termini
 
-c.
+Se il richiedente o il suo rappresentante è stato impedito, senza sua colpa, di agire entro il termine stabilito, lo stesso è restituito, sempre che l’interessato lo domandi adducendone i motivi entro 30 giorni dalla cessazione dell’impedimento e compia l’atto omesso.
 
-fissare e riscuotere i contributi;
+###### Art. 42 Diritto di audizione
 
-d.
+Le parti hanno il diritto di essere sentite. Non devono obbligatoriamente essere sentite prima di decisioni impugnabili mediante opposizione.
 
-intraprendere azioni di regresso contro terzi responsabili.
+###### Art. 43 Accertamento
 
-2 Alle stesse condizioni gli organi delle singole assicurazioni sociali si prestano
+<sup>1</sup> L’assicuratore esamina le domande, intraprende d’ufficio i necessari accertamenti e raccoglie le informazioni di cui ha bisogno. Le informazioni date oralmente devono essere messe per scritto.
 
-reciprocamente assistenza.
+<sup>2</sup> Se sono necessari e ragionevolmente esigibili esami medici o specialistici per la valutazione del caso, l’assicurato deve sottoporvisi.
 
-9
+<sup>3</sup> Se l’assicurato o altre persone che pretendono prestazioni, nonostante un’ingiunzione, rifiutano in modo ingiustificato di compiere il loro dovere d’informare o di collaborare, l’assicuratore può, dopo diffida scritta e avvertimento delle conseguenze giuridiche e dopo aver impartito un adeguato termine di riflessione, decidere in base agli atti o chiudere l’inchiesta e decidere di non entrare in materia[^32].
 
-830.1
-Art. 33
+###### Art. 43a[^33] Osservazione
 
-Assicurazione sociale
+<sup>1</sup>
 
-Obbligo del segreto
+L’assicuratore può osservare in segreto un assicurato ed effettuare registrazioni su supporto visivo e sonoro, nonché impiegare strumenti tecnici per localizzarlo se:
 
-Le persone che partecipano all’esecuzione e al controllo o alla sorveglianza dell’esecuzione delle leggi d’assicurazione sociale devono mantenere il segreto nei confronti
-di terzi.
+- a. in base a indizi concreti si può ritenere che l’assicurato percepisca o cerchi di percepire prestazioni indebite;
+- b. altrimenti gli accertamenti risulterebbero vani o eccessivamente difficili.
 
-Sezione 2: Procedura in materia di assicurazioni sociali
-Art. 34
+<sup>2</sup> L’osservazione è ordinata da una persona che esercita funzioni direttive nell’ambito in cui rientra il caso da trattare o nell’ambito delle prestazioni dell’assicuratore.
 
-Parti
+<sup>3</sup> L’impiego di strumenti tecnici per localizzare l’assicurato è soggetto ad autorizzazione.
 
-Sono considerate parti le persone i cui diritti o obblighi derivano dall’assicurazione
-sociale nonché le persone, le organizzazioni o le autorità che dispongono di un
-rimedio giuridico contro la decisione di un assicuratore o di un organo esecutivo
-dello stesso livello.
-Art. 35
+<sup>4</sup>
 
-Competenza
+L’assicurato può essere osservato soltanto se:
 
-1 L’assicuratore esamina d’ufficio la propria competenza.
-2 L’assicuratore che si reputa competente lo dichiara in una decisione formale qualo-
+- a. si trova in un luogo accessibile al pubblico; oppure
+- b. si trova in un luogo liberamente visibile da un luogo accessibile al pubblico.
 
-ra una parte ne contesti la competenza.
-3 L’assicuratore che si reputa incompetente prende una decisione di non entrata nel
+<sup>5</sup> Un’osservazione può essere svolta per al massimo 30 giorni nell’arco di sei mesi a contare dal primo giorno dell’osservazione. Questo periodo di sei mesi può essere prorogato al massimo di sei mesi, se sussistono motivi sufficienti.
 
-merito qualora una parte ne affermi la competenza.
-Art. 36
+<sup>6</sup> L’assicuratore può commissionare l’osservazione a specialisti esterni. Questi devono rispettare l’obbligo del segreto di cui all’articolo 33 e possono utilizzare le informazioni ottenute esclusivamente nel quadro del mandato loro conferito. L’assicuratore può utilizzare il materiale ottenuto in occasione di un’osservazione svolta da un altro assicuratore ai sensi della presente legge o da un assicuratore ai sensi della legge del 17 dicembre 2004[^34] sulla sorveglianza degli assicuratori, oppure svolta su incarico di questi ultimi, se tale osservazione soddisfaceva le condizioni di cui ai capoversi 1–5.
 
-Ricusazione
+<sup>7</sup> Al più tardi prima di emanare una decisione sulla prestazione in questione, l’assicuratore informa l’assicurato circa il motivo, il tipo e la durata dell’osservazione svolta.
 
-1 Le persone che devono prendere o preparare decisioni su diritti o obblighi devono
+<sup>8</sup>
 
-ricusarsi se hanno un interesse personale nella questione o se, per altri motivi, potrebbero avere una prevenzione.
-2 Se la ricusazione è contestata, decide l’autorità di vigilanza. Se si tratta della ricu-
+Se l’osservazione non ha permesso di confermare gli indizi di cui al capoverso 1 lettera a, l’assicuratore:
 
-sazione del membro di un collegio, decide il collegio in assenza dell’interessato.
-Art. 37
+- a. emana una decisione che indica il motivo, il tipo e la durata dell’osservazione svolta;
+- b. distrugge il materiale ottenuto in occasione dell’osservazione dopo che la decisione è passata in giudicato, se l’assicurato non ha richiesto esplicitamente che esso resti agli atti.
 
-Rappresentanza e patrocinio
+<sup>9</sup>
 
-1 La parte può farsi rappresentare, se non deve agire personalmente, o farsi patroci-
+Il Consiglio federale disciplina:
 
-nare nella misura in cui l’urgenza di un’inchiesta non lo escluda.
-2 L’assicuratore può esigere che il rappresentante giustifichi i suoi poteri con una
+- a. la procedura applicabile alla consultazione da parte dell’assicurato di tutto il materiale ottenuto in occasione dell’osservazione;
+- b. la conservazione e la distruzione del materiale ottenuto in occasione dell’osservazione;
+- c. le esigenze relative agli specialisti incaricati dell’osservazione.
 
-procura scritta.
-3 Finché la parte non revochi la procura l’assicuratore comunica con il rappresen-
+###### Art. 43b[^35] Osservazione: autorizzazione dell’impiego di strumenti tecnici per localizzare l’assicurato
 
-tante.
-4 Se le circostanze lo esigono, il richiedente può beneficiare di patrocinio gratuito.
+<sup>1</sup>
 
-Art. 38
+Se intende ordinare un’osservazione che prevede l’impiego di strumenti tecnici per localizzare l’assicurato, l’assicuratore sottopone al tribunale competente una domanda con:
 
-Computo e sospensione dei termini
+- a. l’indicazione dell’obiettivo specifico dell’osservazione;
+- b. i dati relativi alle persone interessate dall’osservazione;
+- c. le modalità previste dell’osservazione;
+- d. la giustificazione della necessità dell’impiego di strumenti tecnici per localizzare l’assicurato, nonché le ragioni per cui, senza l’impiego di tali strumenti, gli accertamenti già svolti non hanno dato esito positivo oppure risulterebbero vani o eccessivamente difficili;
+- e. l’indicazione dell’inizio e della fine dell’osservazione nonché il termine entro il quale essa deve essere eseguita;
+- f. i documenti essenziali ai fini dell’autorizzazione.
 
-1 Se il termine è computato in giorni o in mesi e deve essere notificato alle parti,
+<sup>2</sup> Il presidente della corte competente del tribunale competente decide quale giudice unico entro cinque giorni lavorativi dal ricevimento della domanda dell’assicuratore motivando succintamente la sua decisione; può delegare la decisione a un altro giudice.
 
-inizia a decorrere il giorno dopo la notificazione.
-10
+<sup>3</sup> Può concedere un’autorizzazione limitata nel tempo o vincolarla a oneri oppure esigere un complemento degli atti o ulteriori chiarimenti.
 
-Assicurazione sociale. LF
+<sup>4</sup>
 
-830.1
+Il tribunale competente è:
 
-2 Se non deve essere notificato alle parti, esso inizia a decorrere il giorno dopo
+- a. il tribunale cantonale delle assicurazioni del Cantone di domicilio dell’assicurato;
+- b. il Tribunale amministrativo federale, se l’assicurato è domiciliato all’estero.
 
-l’evento che lo ha provocato.
-2bis Una comunicazione consegnata soltanto contro firma del destinatario o di un’al-
+###### Art. 44 Perizia
 
-tra persona autorizzata a ritirarla è considerata avvenuta il più tardi il settimo giorno
-dopo il primo infruttuoso tentativo di recapito.23
-3 Se l’ultimo giorno del termine è un sabato, una domenica o un giorno festivo
+Se per chiarire i fatti l’assicuratore deve far ricorso ai servizi di un perito indipendente, ne comunica il nome alla parte. Essa può ricusare il perito per motivi fondati e presentare controproposte.
 
-riconosciuto dal diritto federale o cantonale, il termine scade il primo giorno feriale
-seguente. È determinante il diritto del Cantone in cui ha domicilio o sede la parte o il
-suo rappresentante.24
-4 I termini stabiliti dalla legge o dall’autorità in giorni o in mesi non decorrono:
+###### Art. 45 Spese d’accertamento
 
-a.
+<sup>1</sup> L’assicuratore assume le spese per l’accertamento, sempre che abbia ordinato i provvedimenti. Se non ha ordinato alcun provvedimento, ne assume ugualmente le spese se i provvedimenti erano indispensabili per la valutazione del caso oppure se fanno parte di prestazioni accordate successivamente.
 
-dal settimo giorno precedente la Pasqua al settimo giorno successivo alla Pasqua incluso;
+<sup>2</sup> L’assicuratore indennizza la parte, nonché le persone chiamate a fornire informazioni per le eventuali perdite di guadagno e spese.
 
-b.
+<sup>3</sup> Le spese possono essere addossate alla parte che, nonostante un’ingiunzione, ha impedito in modo ingiustificato l’inchiesta oppure l’ha ostacolata.
 
-dal 15 luglio al 15 agosto incluso;
+<sup>4</sup> Se un assicurato ha ottenuto o tentato di ottenere prestazioni assicurative fornendo scientemente indicazioni inesatte o in altro modo illecito, l’assicuratore può addebitargli le spese supplementari che ha sostenuto a causa del ricorso a specialisti incaricati di eseguire osservazioni nell’ambito della lotta contro la riscossione indebita di prestazioni.[^36]
 
-c.25 dal 18 dicembre al 2 gennaio incluso.
-Art. 39
+###### Art. 46 Gestione degli atti
 
-Osservanza dei termini
+Per ogni procedura in materia di assicurazioni sociali, l’assicuratore registra in modo sistematico tutti i documenti suscettibili di essere determinanti.
 
-1 Le richieste scritte devono essere consegnate all’assicuratore oppure, a lui indiriz-
+###### Art. 47 Consultazione degli atti
 
-zate, a un ufficio postale svizzero o a una rappresentanza diplomatica o consolare
-svizzera al più tardi l’ultimo giorno del termine.
-2 Se la parte si rivolge in tempo utile a un assicuratore incompetente, si considera
+<sup>1</sup>
 
-che il termine è stato rispettato.
-Art. 40
+Purché siano tutelati interessi privati preponderanti, hanno diritto di consultare gli atti:
 
-Proroga dei termini e conseguenze dell’inosservanza
+- a. l’assicurato per i dati che lo riguardano;
+- b. le parti per i dati di cui necessitano per tutelare un diritto o adempiere un obbligo conformemente a una legge d’assicurazione sociale oppure per far valere un rimedio giuridico contro una decisione emanata in base alla stessa legge;
+- c. le autorità competenti per i ricorsi contro decisioni emanate in base a una legge d’assicurazione sociale[^37], per i dati necessari per adempiere tale compito;
+- d. la persona responsabile e il suo assicuratore per i dati di cui necessitano per valutare un regresso dell’assicurazione sociale.
 
-1 Il termine legale non può essere prorogato.
-2 Se l’assicuratore assegna un termine per una determinata azione, commina con-
+<sup>2</sup> Nel caso di dati riguardanti la salute, la cui comunicazione potrebbe ripercuotersi sfavorevolmente sulla salute della persona autorizzata a consultare gli atti, si può esigere che essa designi un medico, incaricato di comunicarle questi dati.
 
-temporaneamente le conseguenze in caso d’inosservanza. Sono escluse conseguenze
-diverse da quelle comminate.
-3 Il termine stabilito dall’assicuratore può essere prorogato, purché sussistano motivi
+###### Art. 48 Presa in considerazione di atti segreti
 
-sufficienti, se la parte ne fa richiesta prima della scadenza.
-Art. 4126
+Un atto il cui esame è stato rifiutato alla parte può essere usato contro di essa solo qualora l’assicuratore gliene abbia comunicato oralmente o per scritto il contenuto essenziale riguardante la contestazione e le abbia permesso di pronunciarsi e di fornire controprove.
 
-Restituzione in termini
+###### Art. 49 Decisione
 
-Se il richiedente o il suo rappresentante è stato impedito, senza sua colpa, di agire
-entro il termine stabilito, lo stesso è restituito, sempre che l’interessato lo domandi
+<sup>1</sup> Nei casi di ragguardevole entità o quando vi è disaccordo con l’interessato l’assicuratore deve emanare per scritto le decisioni in materia di prestazioni, crediti e ingiunzioni*.*
 
-23
-24
-25
-26
+<sup>2</sup> Una domanda relativa a una decisione d’accertamento deve essere soddisfatta se il richiedente fa valere un interesse degno di protezione.
 
-Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+<sup>3</sup> Le decisioni sono accompagnate da un avvertimento relativo ai rimedi giuridici. Devono essere motivate se non corrispondono interamente alle richieste delle parti. La notificazione irregolare di una decisione non deve provocare pregiudizi per l’interessato.
 
-11
+<sup>4</sup> Se prende una decisione che concerne l’obbligo di un altro assicuratore di fornire prestazioni, l’assicuratore deve comunicare anche a lui la decisione. Quest’ultimo dispone dei medesimi rimedi giuridici dell’assicurato.
 
-830.1
+<sup>5</sup> Nella sua decisione l’assicuratore può revocare l’effetto sospensivo a un ricorso o a un’opposizione anche se la decisione concerne prestazioni pecuniarie. Sono eccettuate le decisioni concernenti la restituzione di prestazioni indebitamente riscosse.[^38]
 
-Assicurazione sociale
+###### Art. 50 Transazioni
 
-adducendone i motivi entro 30 giorni dalla cessazione dell’impedimento e compia
-l’atto omesso.
-Art. 42
+<sup>1</sup> Le controversie nell’ambito delle assicurazioni sociali possono essere composte con transazione.
 
-Diritto di audizione
+<sup>2</sup> L’assicuratore è tenuto a comunicare la transazione sotto forma di decisione impugnabile.
 
-Le parti hanno il diritto di essere sentite. Non devono obbligatoriamente essere
-sentite prima di decisioni impugnabili mediante opposizione.
-Art. 43
+<sup>3</sup> I capoversi 1 e 2 sono applicabili per analogia alla procedura di opposizione e nella procedura di ricorso.
 
-Accertamento
+###### Art. 51 Procedura semplificata
 
-1 L’assicuratore esamina le domande, intraprende d’ufficio i necessari accertamenti
+<sup>1</sup> Le prestazioni, i crediti e le ingiunzioni che non sono contemplati nell’articolo 49 capoverso 1 possono essere sbrigati con una procedura semplificata.
 
-e raccoglie le informazioni di cui ha bisogno. Le informazioni date oralmente devono essere messe per scritto.
-2 Se sono necessari e ragionevolmente esigibili esami medici o specialistici per la
+<sup>2</sup> L’interessato può esigere che sia emanata una decisione.[^39]
 
-valutazione del caso, l’assicurato deve sottoporvisi.
-3 Se l’assicurato o altre persone che pretendono prestazioni, nonostante un’ingiun-
+###### Art. 52 Opposizione
 
-zione, rifiutano in modo ingiustificato di compiere il loro dovere d’informare o di
-collaborare, l’assicuratore può, dopo diffida scritta e avvertimento delle conseguenze
-giuridiche e dopo aver impartito un adeguato termine di riflessione, decidere in base
-agli atti o chiudere l’inchiesta e decidere di non entrare in materia27.
-Art. 43a28
+<sup>1</sup> Le decisioni possono essere impugnate entro trenta giorni facendo opposizione presso il servizio che le ha notificate; fanno eccezione le decisioni processuali e pregiudiziali.
 
-Osservazione
+<sup>2</sup> Le decisioni su opposizione vanno pronunciate entro un termine adeguato. Sono motivate e contengono un avvertimento relativo ai rimedi giuridici.
 
-1 L’assicuratore può osservare in segreto un assicurato ed effettuare registrazioni su
+<sup>3</sup> La procedura d’opposizione è gratuita. Di regola non sono accordate ripetibili.
 
-supporto visivo e sonoro, nonché impiegare strumenti tecnici per localizzarlo se:
-a.
+<sup>4</sup> Nella sua decisione su opposizione l’assicuratore può revocare l’effetto sospensivo a un eventuale ricorso anche se la decisione su opposizione concerne prestazioni pecuniarie. Sono eccettuate le decisioni su opposizione concernenti la restituzione di prestazioni indebitamente riscosse.[^40]
 
-in base a indizi concreti si può ritenere che l’assicurato percepisca o cerchi
-di percepire prestazioni indebite;
+###### Art. 52a[^41] Sospensione cautelare delle prestazioni
 
-b.
+L’assicuratore può sospendere a titolo cautelare il versamento delle prestazioni se l’assicurato ha violato l’obbligo di notificazione di cui all’articolo 31 capoverso 1, se non ha reagito tempestivamente a una richiesta di verifica dell’esistenza in vita o dello stato civile oppure se vi è il sospetto fondato che riceva le prestazioni indebitamente.
 
-altrimenti gli accertamenti risulterebbero vani o eccessivamente difficili.
+###### Art. 53 Revisione e riconsiderazione
 
-2 L’osservazione è ordinata da una persona che esercita funzioni direttive nell’am-
+<sup>1</sup> Le decisioni e le decisioni su opposizione formalmente passate in giudicato devono essere sottoposte a revisione se l’assicurato o l’assicuratore scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non potevano essere prodotti in precedenza.
 
-bito in cui rientra il caso da trattare o nell’ambito delle prestazioni dell’assicuratore.
-3 L’impiego di strumenti tecnici per localizzare l’assicurato è soggetto ad autorizza-
+<sup>2</sup> L’assicuratore può tornare[^42] sulle decisioni o sulle decisioni su opposizione formalmente passate in giudicato se è provato che erano manifestamente errate e se la loro rettifica ha una notevole importanza.
 
-zione.
-4 L’assicurato può essere osservato soltanto se:
+<sup>3</sup> L’assicuratore può riconsiderare una decisione o una decisione su opposizione, contro le quali è stato inoltrato ricorso, fino all’invio del suo preavviso all’autorità di ricorso.
 
-a.
+###### Art. 54 Esecuzione
 
-si trova in un luogo accessibile al pubblico; oppure
+<sup>1</sup>
 
-b.
+Le decisioni e le decisioni su opposizione sono esecutive se:
 
-si trova in un luogo liberamente visibile da un luogo accessibile al pubblico.
+- a. non possono più essere impugnate mediante opposizione o ricorso;
+- b. possono ancora essere impugnate, ma l’opposizione o il ricorso non ha effetto sospensivo;
+- c. l’effetto sospensivo di un’opposizione o di un ricorso[^43] è stato revocato.
 
-5 Un’osservazione può essere svolta per al massimo 30 giorni nell’arco di sei mesi a
+<sup>2</sup> Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento di una somma in contanti o a fornire una cauzione sono parificate alle sentenze esecutive giusta l’articolo 80 della legge federale dell’11 aprile 1889[^44] sulla esecuzione e sul fallimento.
 
-contare dal primo giorno dell’osservazione. Questo periodo di sei mesi può essere
-prorogato al massimo di sei mesi, se sussistono motivi sufficienti.
+###### Art. 55 Regole particolari di procedura
 
-27
-28
+<sup>1</sup> Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 1968[^45] sulla procedura amministrativa.
 
-12
+<sup>1bis</sup> Il Consiglio federale può prevedere che le disposizioni della legge federale del 20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.[^46]
 
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+<sup>2</sup> La procedura dinanzi a un’autorità federale è retta dalla legge federale del 20 dicembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni, crediti e disposizioni concernenti il diritto delle assicurazioni sociali.
 
-Assicurazione sociale. LF
+## Sezione 3: Contenzioso
 
-830.1
+###### Art. 56 Diritto di ricorso
 
-6 L’assicuratore può commissionare l’osservazione a specialisti esterni. Questi devo-
+<sup>1</sup> Le decisioni su opposizione e quelle contro cui un’opposizione è esclusa possono essere impugnate mediante ricorso.
 
-no rispettare l’obbligo del segreto di cui all’articolo 33 e possono utilizzare le informazioni ottenute esclusivamente nel quadro del mandato loro conferito. L’assicuratore può utilizzare il materiale ottenuto in occasione di un’osservazione svolta da
-un altro assicuratore ai sensi della presente legge o da un assicuratore ai sensi della
-legge del 17 dicembre 200429 sulla sorveglianza degli assicuratori, oppure svolta su
-incarico di questi ultimi, se tale osservazione soddisfaceva le condizioni di cui ai
-capoversi 1–5.
-7 Al più tardi prima di emanare una decisione sulla prestazione in questione, l’as-
+<sup>2</sup> Il ricorso può essere interposto anche se l’assicuratore, nonostante la domanda dell’assicurato, non emana una decisione o una decisione su opposizione.
 
-sicuratore informa l’assicurato circa il motivo, il tipo e la durata dell’osservazione
-svolta.
-8 Se l’osservazione non ha permesso di confermare gli indizi di cui al capoverso 1
+###### Art. 57 Tribunale cantonale delle assicurazioni
 
-lettera a, l’assicuratore:
-a.
+Ogni Cantone istituisce un tribunale delle assicurazioni per giudicare come istanza unica i ricorsi in materia di assicurazioni sociali.
 
-emana una decisione che indica il motivo, il tipo e la durata dell’osservazione svolta;
+###### Art. 58 Competenza
 
-b.
+<sup>1</sup> È competente il tribunale delle assicurazioni del Cantone dove l’assicurato o il terzo è domiciliato nel momento in cui interpone ricorso.
 
-distrugge il materiale ottenuto in occasione dell’osservazione dopo che la
-decisione è passata in giudicato, se l’assicurato non ha richiesto esplicitamente che esso resti agli atti.
+<sup>2</sup> Se l’assicurato o il terzo è domiciliato all’estero, è competente il tribunale delle assicurazioni del Cantone dell’ultimo domicilio o in cui il suo ultimo datore di lavoro aveva domicilio; se non è possibile determinare alcuna di queste località, la competenza spetta al tribunale delle assicurazioni del Cantone in cui ha sede l’organo d’esecuzione.
 
-9 Il Consiglio federale disciplina:
+<sup>3</sup> L’autorità che si considera incompetente trasmette senza indugio il ricorso al competente tribunale delle assicurazioni.
 
-a.
-
-la procedura applicabile alla consultazione da parte dell’assicurato di tutto il
-materiale ottenuto in occasione dell’osservazione;
-
-b.
-
-la conservazione e la distruzione del materiale ottenuto in occasione dell’osservazione;
-
-c.
-
-le esigenze relative agli specialisti incaricati dell’osservazione.
-
-Art. 43b30
-
-Osservazione: autorizzazione dell’impiego di strumenti tecnici per
-localizzare l’assicurato
-
-1 Se intende ordinare un’osservazione che prevede l’impiego di strumenti tecnici per
-
-localizzare l’assicurato, l’assicuratore sottopone al tribunale competente una domanda con:
-
-29
-30
-
-a.
-
-l’indicazione dell’obiettivo specifico dell’osservazione;
-
-b.
-
-i dati relativi alle persone interessate dall’osservazione;
-
-c.
-
-le modalità previste dell’osservazione;
-
-d.
-
-la giustificazione della necessità dell’impiego di strumenti tecnici per localizzare l’assicurato, nonché le ragioni per cui, senza l’impiego di tali strumenti, gli accertamenti già svolti non hanno dato esito positivo oppure risulterebbero vani o eccessivamente difficili;
-
-RS 961.01
-Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-
-13
-
-830.1
-
-Assicurazione sociale
-
-e.
-
-l’indicazione dell’inizio e della fine dell’osservazione nonché il termine entro il quale essa deve essere eseguita;
-
-f.
-
-i documenti essenziali ai fini dell’autorizzazione.
-
-2 Il presidente della corte competente del tribunale competente decide quale giudice
-
-unico entro cinque giorni lavorativi dal ricevimento della domanda dell’assicuratore
-motivando succintamente la sua decisione; può delegare la decisione a un altro giudice.
-3 Può concedere un’autorizzazione limitata nel tempo o vincolarla a oneri oppure
-
-esigere un complemento degli atti o ulteriori chiarimenti.
-4 Il tribunale competente è:
-
-a.
-
-il tribunale cantonale delle assicurazioni del Cantone di domicilio dell’assicurato;
-
-b.
-
-il Tribunale amministrativo federale, se l’assicurato è domiciliato all’estero.
-
-Art. 44
-
-Perizia
-
-Se per chiarire i fatti l’assicuratore deve far ricorso ai servizi di un perito indipendente, ne comunica il nome alla parte. Essa può ricusare il perito per motivi fondati e
-presentare controproposte.
-Art. 45
-
-Spese d’accertamento
-
-1 L’assicuratore assume le spese per l’accertamento, sempre che abbia ordinato i
-
-provvedimenti. Se non ha ordinato alcun provvedimento, ne assume ugualmente le
-spese se i provvedimenti erano indispensabili per la valutazione del caso oppure se
-fanno parte di prestazioni accordate successivamente.
-2 L’assicuratore indennizza la parte, nonché le persone chiamate a fornire informa-
-
-zioni per le eventuali perdite di guadagno e spese.
-3 Le spese possono essere addossate alla parte che, nonostante un’ingiunzione, ha
-
-impedito in modo ingiustificato l’inchiesta oppure l’ha ostacolata.
-Art. 46
-
-Gestione degli atti
-
-Per ogni procedura in materia di assicurazioni sociali, l’assicuratore registra in modo
-sistematico tutti i documenti suscettibili di essere determinanti.
-Art. 47
-
-Consultazione degli atti
-
-1 Purché siano tutelati interessi privati preponderanti, hanno diritto di consultare gli
-
-atti:
-
-14
-
-a.
-
-l’assicurato per i dati che lo riguardano;
-
-b.
-
-le parti per i dati di cui necessitano per tutelare un diritto o adempiere un obbligo conformemente a una legge d’assicurazione sociale oppure per far va-
-
-Assicurazione sociale. LF
-
-830.1
-
-lere un rimedio giuridico contro una decisione emanata in base alla stessa
-legge;
-c.
-
-le autorità competenti per i ricorsi contro decisioni emanate in base a una
-legge d’assicurazione sociale31, per i dati necessari per adempiere tale compito;
-
-d.
-
-la persona responsabile e il suo assicuratore per i dati di cui necessitano per
-valutare un regresso dell’assicurazione sociale.
-
-2 Nel caso di dati riguardanti la salute, la cui comunicazione potrebbe ripercuotersi
-
-sfavorevolmente sulla salute della persona autorizzata a consultare gli atti, si può
-esigere che essa designi un medico, incaricato di comunicarle questi dati.
-Art. 48
-
-Presa in considerazione di atti segreti
-
-Un atto il cui esame è stato rifiutato alla parte può essere usato contro di essa solo
-qualora l’assicuratore gliene abbia comunicato oralmente o per scritto il contenuto
-essenziale riguardante la contestazione e le abbia permesso di pronunciarsi e di
-fornire controprove.
-Art. 49
-
-Decisione
-
-1 Nei casi di ragguardevole entità o quando vi è disaccordo con l’interessato l’assi-
-
-curatore deve emanare per scritto le decisioni in materia di prestazioni, crediti e
-ingiunzioni.
-2 Una domanda relativa a una decisione d’accertamento deve essere soddisfatta se il
-richiedente fa valere un interesse degno di protezione.
-3 Le decisioni sono accompagnate da un avvertimento relativo ai rimedi giuridici.
-
-Devono essere motivate se non corrispondono interamente alle richieste delle parti.
-La notificazione irregolare di una decisione non deve provocare pregiudizi per
-l’interessato.
-4 Se prende una decisione che concerne l’obbligo di un altro assicuratore di fornire
-prestazioni, l’assicuratore deve comunicare anche a lui la decisione. Quest’ultimo
-dispone dei medesimi rimedi giuridici dell’assicurato.
-
-Art. 50
-
-Transazioni
-
-1 Le controversie nell’ambito delle assicurazioni sociali possono essere composte
-
-con transazione.
-2 L’assicuratore è tenuto a comunicare la transazione sotto forma di decisione impu-
-
-gnabile.
-3 I capoversi 1 e 2 sono applicabili per analogia alla procedura di opposizione e nella
-
-procedura di ricorso.
-
-31
-
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-
-15
-
-830.1
-Art. 51
-
-Assicurazione sociale
-
-Procedura semplificata
-
-1 Le prestazioni, i crediti e le ingiunzioni che non sono contemplati nell’articolo 49
-
-capoverso 1 possono essere sbrigati con una procedura semplificata.
-2 L’interessato può esigere che sia emanata una decisione.32
-
-Art. 52
-
-Opposizione
-
-1 Le decisioni possono essere impugnate entro trenta giorni facendo opposizione
-
-presso il servizio che le ha notificate; fanno eccezione le decisioni processuali e
-pregiudiziali.
-2 Le decisioni su opposizione vanno pronunciate entro un termine adeguato. Sono
-motivate e contengono un avvertimento relativo ai rimedi giuridici.
-3 La procedura d’opposizione è gratuita. Di regola non sono accordate ripetibili.
-
-Art. 53
-
-Revisione e riconsiderazione
-
-1 Le decisioni e le decisioni su opposizione formalmente passate in giudicato devono
-
-essere sottoposte a revisione se l’assicurato o l’assicuratore scoprono successivamente nuovi fatti rilevanti o nuovi mezzi di prova che non potevano essere prodotti in precedenza.
-2 L’assicuratore può tornare33 sulle decisioni o sulle decisioni su opposizione for-
-
-malmente passate in giudicato se è provato che erano manifestamente errate e se la
-loro rettifica ha una notevole importanza.
-3 L’assicuratore può riconsiderare una decisione o una decisione su opposizione,
-
-contro le quali è stato inoltrato ricorso, fino all’invio del suo preavviso all’autorità di
-ricorso.
-Art. 54
-
-Esecuzione
-
-1 Le decisioni e le decisioni su opposizione sono esecutive se:
-
-a.
-
-non possono più essere impugnate mediante opposizione o ricorso;
-
-b.
-
-possono ancora essere impugnate, ma l’opposizione o il ricorso non ha effetto sospensivo;
-
-c.
-
-l’effetto sospensivo di un’opposizione o di un ricorso34 è stato revocato.
-
-2 Le decisioni e le decisioni su opposizione esecutive che condannano al pagamento
-
-di una somma in contanti o a fornire una cauzione sono parificate alle sentenze
-esecutive giusta l’articolo 80 della legge federale dell’11 aprile 188935 sulla esecuzione e sul fallimento.
-
-32
-33
-34
-35
-
-16
-
-RU 2005 1935
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-RS 281.1
-
-Assicurazione sociale. LF
-
-Art. 55
-
-830.1
-
-Regole particolari di procedura
-
-1 Le procedure che negli articoli 27–54 o nelle singole leggi non sono fissate in
-
-modo esaustivo sono disciplinate conformemente alla legge federale del 20 dicembre 196836 sulla procedura amministrativa.
-1bis Il Consiglio federale può prevedere che le disposizioni della legge federale del
-20 dicembre 1968 sulla procedura amministrativa concernenti le relazioni elettroniche con le autorità si applichino anche per le procedure secondo la presente legge.37
-2 La
-
-procedura dinanzi a un’autorità federale è retta dalla legge federale del
-20 dicembre 1968 sulla procedura amministrativa, salvo se si tratta di prestazioni,
-crediti e disposizioni concernenti il diritto delle assicurazioni sociali.
-
-Sezione 3: Contenzioso
-Art. 56
-
-Diritto di ricorso
-
-1 Le decisioni su opposizione e quelle contro cui un’opposizione è esclusa possono
-
-essere impugnate mediante ricorso.
-2 Il ricorso può essere interposto anche se l’assicuratore, nonostante la domanda
-
-dell’assicurato, non emana una decisione o una decisione su opposizione.
-Art. 57
-
-Tribunale cantonale delle assicurazioni
-
-Ogni Cantone istituisce un tribunale delle assicurazioni per giudicare come istanza
-unica i ricorsi in materia di assicurazioni sociali.
-Art. 58
-
-Competenza
-
-1 È competente il tribunale delle assicurazioni del Cantone dove l’assicurato o il
-
-terzo è domiciliato nel momento in cui interpone ricorso.
-2 Se l’assicurato o il terzo è domiciliato all’estero, è competente il tribunale delle
-
-assicurazioni del Cantone dell’ultimo domicilio o in cui il suo ultimo datore di
-lavoro aveva domicilio; se non è possibile determinare alcuna di queste località, la
-competenza spetta al tribunale delle assicurazioni del Cantone in cui ha sede
-l’organo d’esecuzione.
-3 L’autorità
-
-che si considera incompetente trasmette senza indugio il ricorso al
-competente tribunale delle assicurazioni.
-
-36
-37
-
-RS 172.021
-Introdotto dal n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-
-17
-
-830.1
-Art. 59
-
-Assicurazione sociale
-
-Legittimazione
+###### Art. 59 Legittimazione
 
 Ha diritto di ricorrere chiunque è toccato dalla decisione o dalla decisione su opposizione e ha un interesse degno di protezione al suo annullamento o alla sua modificazione.
-Art. 60
 
-Termine di ricorso
+###### Art. 60 Termine di ricorso
 
-1 Il ricorso deve essere interposto entro 30 giorni dalla notificazione della decisione
+<sup>1</sup> Il ricorso deve essere interposto entro 30 giorni dalla notificazione della decisione o della decisione contro cui l’opposizione è esclusa.
 
-o della decisione contro cui l’opposizione è esclusa.
-2 Gli articoli 38–41 sono applicabili per analogia.
+<sup>2</sup> Gli articoli 38–41 sono applicabili per analogia.
 
-Art. 61
+###### Art. 61 Regole di procedura
 
-Regole di procedura
+Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 1968[^47] sulla procedura amministrativa, la procedura dinanzi al tribunale cantonale delle assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
 
-Fatto salvo l’articolo 1 capoverso 3 della legge federale del 20 dicembre 196838 sulla
-procedura amministrativa, la procedura dinanzi al tribunale cantonale delle assicurazioni è retta dal diritto cantonale. Essa deve soddisfare le seguenti esigenze:
+- a.[^48] deve essere semplice, rapida e, di regola, pubblica;
+- b. il ricorso deve contenere, oltre alle conclusioni, una succinta relazione dei fatti e dei motivi invocati. Se l’atto non è conforme a queste regole, il tribunale delle assicurazioni accorda un termine adeguato all’autore per colmare le lacune, avvertendolo che in caso di inosservanza non si entrerà nel merito del ricorso;
+- c. il tribunale delle assicurazioni, con la collaborazione delle parti, stabilisce i fatti determinanti per la soluzione della controversia; raccoglie le necessarie prove e le valuta liberamente;
+- d. il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può cambiare una decisione o una decisione su opposizione a sfavore[^49] del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle parti la possibilità di esprimersi e di ritirare il ricorso;
+- e. se le circostanze lo giustificano le parti possono essere convocate all’udienza;
+- f. deve essere garantito il diritto di farsi patrocinare. Se le circostanze lo giustificano, il ricorrente può avere diritto al gratuito patrocinio;
+- f<sup>bis</sup>.[^50] in caso di controversie relative a prestazioni, la procedura è soggetta a spese se la singola legge interessata lo prevede; se la singola legge non lo prevede, il tribunale può imporre spese processuali alla parte che ha un comportamento temerario o sconsiderato;
+- g. il ricorrente che vince la causa ha diritto al rimborso delle ripetibili secondo quanto stabilito dal tribunale delle assicurazioni. L’importo è determinato senza tener conto del valore litigioso, ma secondo l’importanza della lite e la complessità del procedimento;
+- h. le decisioni, accompagnate da una motivazione, dall’indicazione dei rimedi giuridici e dai nomi dei membri del tribunale delle assicurazioni, sono comunicate per scritto;
+- i. le decisioni devono essere sottoposte a revisione se sono stati scoperti nuovi fatti o mezzi di prova oppure se il giudizio è stato influenzato da un crimine o da un delitto.
 
-38
-39
+###### Art. 62[^51] Tribunale federale
 
-18
+<sup>1</sup> Contro le decisioni emanate dai tribunali cantonali delle assicurazioni è ammissibile il ricorso al Tribunale federale secondo la legge del 17 giugno 2005[^52] sul Tribunale federale.
 
-a.
+<sup>1bis</sup> Il Consiglio federale disciplina il diritto degli organi d’esecuzione delle singole assicurazioni sociali di ricorrere al Tribunale federale.
 
-deve essere semplice, rapida, di regola pubblica e gratuita per le parti; la tassa di giudizio e le spese di procedura possono tuttavia essere imposte alla
-parte che ha un comportamento temerario o sconsiderato;
+<sup>2</sup> Per l’esecuzione delle decisioni su ricorso di prima istanza è applicabile per analogia l’articolo 54*.*
 
-b.
+# Capitolo 5: Regole di coordinamento
 
-il ricorso deve contenere, oltre alle conclusioni, una succinta relazione dei
-fatti e dei motivi invocati. Se l’atto non è conforme a queste regole, il tribunale delle assicurazioni accorda un termine adeguato all’autore per colmare
-le lacune, avvertendolo che in caso di inosservanza non si entrerà nel merito
-del ricorso;
+## Sezione 1: Coordinamento delle prestazioni
 
-c.
+###### Art. 63 In generale
 
-il tribunale delle assicurazioni, con la collaborazione delle parti, stabilisce i
-fatti determinanti per la soluzione della controversia; raccoglie le necessarie
-prove e le valuta liberamente;
+<sup>1</sup> Le regole di coordinamento della presente sezione si applicano alle prestazioni delle singole assicurazioni sociali.
 
-d.
+<sup>2</sup> L’assicurazione per la vecchiaia e per i superstiti e l’assicurazione per l’invalidità sono considerate insieme come un’unica assicurazione sociale.
 
-il tribunale delle assicurazioni non è legato alle conclusioni delle parti. Può
-cambiare una decisione o una decisione su opposizione a sfavore39 del ricorrente o accordargli più di quanto abbia chiesto; deve comunque dare alle
-parti la possibilità di esprimersi e di ritirare il ricorso;
+<sup>3</sup> Il coordinamento delle prestazioni all’interno di un’assicurazione sociale è retto dalla singola legge interessata.
 
-e.
+###### Art. 64 Cura medica
 
-se le circostanze lo giustificano le parti possono essere convocate all’udienza;
+<sup>1</sup> La cura medica è assunta esclusivamente da un’unica assicurazione sociale nella misura in cui le prestazioni sono prescritte dalla legge.
 
-f.
+<sup>2</sup>
 
-deve essere garantito il diritto di farsi patrocinare. Se le circostanze lo giustificano, il ricorrente può avere diritto al gratuito patrocinio;
+Se le condizioni della singola legge sono soddisfatte, la cura medica, nei limiti legali e nel seguente ordine è a carico:
 
-g.
+- a. dell’assicurazione militare;
+- b. dell’assicurazione contro gli infortuni;
+- c. dell’assicurazione per l’invalidità;
+- d. dell’assicurazione contro le malattie.
 
-il ricorrente che vince la causa ha diritto al rimborso delle ripetibili secondo
-quanto stabilito dal tribunale delle assicurazioni. L’importo è determinato
-senza tener conto del valore litigioso, ma secondo l’importanza della lite e la
-complessità del procedimento;
+<sup>3</sup> L’assicuratore sociale tenuto a versare prestazioni assume da solo e illimitatamente i costi della cura ospedaliera anche se il danno alla salute è solo parzialmente riconducibile a un evento assicurato di cui è tenuto ad assumere la copertura.
 
-RS 172.021
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+<sup>4</sup> L’assicuratore sociale tenuto a versare prestazioni prende inoltre a carico i danni alla salute per i quali in generale non deve rispondere se essi insorgono nel corso di una cura medica ospedaliera e non possono essere curati separatamente.
 
-Assicurazione sociale. LF
+###### Art. 65 Altre prestazioni in natura
 
-830.1
+Le altre prestazioni in natura quali ad esempio i mezzi ausiliari o i provvedimenti d’integrazione, secondo le disposizioni della singola legge e nel seguente ordine, sono assunte:
 
-h.
+- a. dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+- b. dall’assicurazione per l’invalidità o dall’assicurazione per la vecchiaia e per i superstiti;
+- c. dall’assicurazione contro le malattie.
 
-le decisioni, accompagnate da una motivazione, dall’indicazione dei rimedi
-giuridici e dai nomi dei membri del tribunale delle assicurazioni, sono comunicate per scritto;
+###### Art. 66 Rendite e assegni per grandi invalidi
 
-i.
+<sup>1</sup> Le rendite e le indennità in capitale delle varie assicurazioni sociali sono cumulabili, salvo nei casi di sovraindennizzo.
 
-le decisioni devono essere sottoposte a revisione se sono stati scoperti nuovi
-fatti o mezzi di prova oppure se il giudizio è stato influenzato da un crimine
-o da un delitto.
+<sup>2</sup>
 
-Art. 6240
+Le rendite e le indennità in capitale sono fornite secondo le disposizioni della singola legge interessata e nel seguente ordine:
 
-Tribunale federale
+- a. dall’assicurazione per la vecchiaia e per i superstiti o dall’assicurazione per l’invalidità;
+- b. dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+- c. dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la legge federale del 25 giugno 1982[^53] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità (LPP).
 
-1 Contro le decisioni emanate dai tribunali cantonali delle assicurazioni è ammissi-
+<sup>3</sup>
 
-bile il ricorso al Tribunale federale secondo la legge del 17 giugno 200541 sul Tribunale federale.
-1bis Il Consiglio federale disciplina il diritto degli organi d’esecuzione delle singole
-assicurazioni sociali di ricorrere al Tribunale federale.
-2 Per l’esecuzione delle decisioni su ricorso di prima istanza è applicabile per analo-
+Gli assegni per grandi invalidi sono accordati, secondo le disposizioni della singola legge interessata, esclusivamente e nel seguente ordine:
 
-gia l’articolo 54.
+- a. dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+- b. dall’assicurazione per l’invalidità o dall’assicurazione per la vecchiaia e per i superstiti.
 
-Capitolo 5: Regole di coordinamento
-Sezione 1: Coordinamento delle prestazioni
-Art. 63
+###### Art. 67 Cura medica e prestazioni pecuniarie
 
-In generale
+<sup>1</sup> Se il beneficiario d’indennità o di una rendita soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione sociale, l’assicuratore tenuto ad assumere la cura medica può, tenendo conto degli oneri familiari dell’assicurato, dedurre un importo fisso per le spese di mantenimento nello stabilimento. Questa deduzione può essere effettuata sull’indennità o sulla rendita.
 
-1 Le regole di coordinamento della presente sezione si applicano alle prestazioni
+<sup>2</sup> Se il beneficiario di un assegno per grandi invalidi soggiorna in uno stabilimento ospedaliero a spese dell’assicurazione sociale, il diritto all’assegno è soppresso per ogni mese civile intero trascorso nello stabilimento.[^54]
 
-delle singole assicurazioni sociali.
-2 L’assicurazione per la vecchiaia e per i superstiti e l’assicurazione per l’invalidità
+###### Art. 68 Indennità giornaliere e rendite
 
-sono considerate insieme come un’unica assicurazione sociale.
-3 Il coordinamento delle prestazioni all’interno di un’assicurazione sociale è retto
+Salvo sovraindennizzo, le indennità giornaliere sono cumulabili con le rendite di altre assicurazioni sociali.
 
-dalla singola legge interessata.
-Art. 64
+###### Art. 69 Sovraindennizzo
 
-Cura medica
+<sup>1</sup> Il concorso di prestazioni delle varie assicurazioni sociali non deve provocare un sovraindennizzo dell’avente diritto. Per il calcolo del sovraindennizzo sono considerate soltanto le prestazioni di medesima natura e destinazione fornite all’avente diritto in base all’evento dannoso.
 
-1 La cura medica è assunta esclusivamente da un’unica assicurazione sociale nella
+<sup>2</sup> Vi è sovraindennizzo se le prestazioni sociali legalmente dovute superano il guadagno di cui l’assicurato è stato presumibilmente privato in seguito all’evento assicurato, incluse le spese supplementari provocate dallo stesso evento ed eventuali diminuzioni di reddito subite da congiunti.
 
-misura in cui le prestazioni sono prescritte dalla legge.
-2 Se le condizioni della singola legge sono soddisfatte, la cura medica, nei limiti
+<sup>3</sup> Le prestazioni pecuniarie sono ridotte dell’importo del sovraindennizzo. Sono esenti da riduzioni le rendite dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione per l’invalidità nonché gli assegni per grandi invalidi e per menomazione dell’integrità. Per le prestazioni in capitale è tenuto conto del valore della corrispondente rendita.
 
-legali e nel seguente ordine è a carico:
+###### Art. 70 Prestazione anticipata
 
-40
-41
+<sup>1</sup> L’avente diritto può chiedere di riscuotere una prestazione anticipata se un evento assicurato fonda il diritto a prestazioni delle assicurazioni sociali ma sussiste un dubbio quanto al debitore delle suddette prestazioni.
 
-a.
+<sup>2</sup>
 
-dell’assicurazione militare;
+Sono tenute a versare prestazioni anticipate:
 
-b.
+- a. per le prestazioni in natura e le indennità giornaliere la cui assunzione da parte dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro le malattie;
+- b.[^55] per le prestazioni la cui assunzione da parte dell’assicurazione contro la disoccupazione, dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro la disoccupazione;
+- c. per le prestazioni la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità è contestata: l’assicurazione contro gli infortuni;
+- d. per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP[^56] è contestata: la previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la LPP.
 
-dell’assicurazione contro gli infortuni;
+<sup>3</sup> L’avente diritto deve annunciarsi presso le assicurazioni sociali che entrano in considerazione.
 
-c.
+###### Art. 71 Rimborso degli anticipi[^57]
 
-dell’assicurazione per l’invalidità;
+L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni secondo le disposizioni che disciplinano la sua attività. Se il caso è assunto da un altro assicuratore, questi deve rimborsare gli anticipi entro i limiti del suo obbligo di versare prestazioni.
 
-d.
+## Sezione 2: Regresso
 
-dell’assicurazione contro le malattie.
+###### Art. 72 Principio
 
-Nuovo testo giusta il n. 106 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-RS 173.110
+<sup>1</sup> All’insorgere dell’evento assicurato l’assicuratore è surrogato, fino all’ammontare delle prestazioni legali, nei diritti dell’assicurato e dei suoi superstiti contro i terzi responsabili.
 
-19
+<sup>2</sup> Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso dell’assicuratore.
 
-830.1
+<sup>3</sup> Ai diritti passati all’assicuratore sono applicabili i termini di prescrizione dei diritti del danneggiato. Per il diritto di regresso dell’assicuratore, i termini relativi decorrono tuttavia soltanto dal momento in cui questi è venuto a conoscenza delle prestazioni che è chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.[^58]
 
-Assicurazione sociale
+<sup>4</sup> Se il danneggiato è titolare di un credito diretto nei confronti dell’assicuratore di responsabilità civile, l’assicuratore è surrogato anche nel diritto del danneggiato. Le eccezioni derivate dal contratto di assicurazione non opponibili al danneggiato non possono essere fatte valere neppure dall’assicuratore per quanto riguarda il suo diritto di regresso.
 
-3 L’assicuratore sociale tenuto a versare prestazioni assume da solo e illimitatamente
+<sup>5</sup> Il Consiglio federale emana prescrizioni dettagliate sull’esercizio del diritto di regresso. Può in particolare ordinare che in caso di regresso contro un responsabile non titolare di un’assicurazione di responsabilità civile, i diversi assicuratori che partecipano al regresso facciano valere le loro pretese da un unico assicuratore. Il Consiglio federale disciplina la rappresentanza verso l’esterno nel caso in cui gli assicuratori interessati non giungano a un’intesa.
 
-i costi della cura ospedaliera anche se il danno alla salute è solo parzialmente riconducibile a un evento assicurato di cui è tenuto ad assumere la copertura.
-4 L’assicuratore sociale tenuto a versare prestazioni prende inoltre a carico i danni
+###### Art. 73 Estensione
 
-alla salute per i quali in generale non deve rispondere se essi insorgono nel corso di
-una cura medica ospedaliera e non possono essere curati separatamente.
-Art. 65
+<sup>1</sup> L’assicuratore è surrogato nei diritti dell’assicurato e dei suoi superstiti solo nella misura in cui le prestazioni accordate, sommate al risarcimento dovuto per lo stesso periodo dal terzo, superano il corrispondente danno.
 
-Altre prestazioni in natura
+<sup>2</sup> Tuttavia, se l’assicuratore ha ridotto le proprie prestazioni giusta l’articolo 21 capoverso 1, 2 o 4, i diritti dell’assicurato e dei suoi superstiti passano all’assicuratore nella misura in cui le sue prestazioni non ridotte, sommate al risarcimento dovuto per lo stesso periodo dal terzo, superano il corrispondente danno.[^59]
 
-Le altre prestazioni in natura quali ad esempio i mezzi ausiliari o i provvedimenti
-d’integrazione, secondo le disposizioni della singola legge e nel seguente ordine,
-sono assunte:
-a.
+<sup>3</sup> I diritti che non passano all’assicuratore restano acquisiti all’assicurato e ai suoi superstiti. Se può essere recuperata unicamente una parte dell’indennità dovuta dai terzi, l’assicurato e i suoi superstiti hanno un diritto preferenziale su questa parte.
 
-dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+###### Art. 74 Classificazione dei diritti
 
-b.
+<sup>1</sup> I diritti passano all’assicuratore per le prestazioni di uguale natura.
 
-dall’assicurazione per l’invalidità o dall’assicurazione per la vecchiaia e per
-i superstiti;
+<sup>2</sup>
 
-c.
+Sono segnatamente prestazioni di uguale natura:
 
-dall’assicurazione contro le malattie.
+- a. il rimborso delle spese di guarigione e d’integrazione da parte dell’assicuratore e del terzo;
+- b. l’indennità giornaliera e l’indennizzo per incapacità al lavoro;
+- c.[^60] le rendite d’invalidità o le rendite di vecchiaia accordate in loro vece e l’indennizzo per incapacità al guadagno nonché quello per danno pensionistico;
+- d.[^61] le prestazioni per grandi invalidi, il contributo per l’assistenza e il rimborso delle spese di cura e delle altre spese derivanti dalla grande invalidità;
+- e. l’indennità per menomazione dell’integrità e l’indennità per riparazione morale;
+- f. le rendite per superstiti e le indennità per perdita di sostegno;
+- g. le spese funerarie e le spese connesse con il decesso;
+- h.[^62] le spese d’accertamento e le spese per la valutazione del danno.
 
-Art. 66
+###### Art. 75 Limitazione del diritto di regresso
 
-Rendite e assegni per grandi invalidi
+<sup>1</sup> L’assicuratore può esercitare un diritto di regresso contro il coniuge dell’assicurato, i parenti dell’assicurato in linea ascendente o discendente o le persone che vivono in comunione domestica con l’assicurato unicamente se hanno provocato l’evento assicurato intenzionalmente o per negligenza grave.
 
-1 Le rendite e le indennità in capitale delle varie assicurazioni sociali sono cumula-
+<sup>2</sup> La stessa limitazione vale per il diritto di regresso relativo a un infortunio professionale contro il datore di lavoro dell’assicurato nonché contro i suoi familiari e salariati.
 
-bili, salvo nei casi di sovraindennizzo.
-2 Le rendite e le indennità in capitale sono fornite secondo le disposizioni della
+<sup>3</sup> La limitazione del diritto di regresso dell’assicuratore vien meno se e per quanto la persona contro cui è esercitato il regresso è assicurata obbligatoriamente per la responsabilità civile.[^63]
 
-singola legge interessata e nel seguente ordine:
-a.
+# Capitolo 5a:[^64] Esecuzione di convenzioni internazionali di sicurezza sociale
 
-dall’assicurazione per la vecchiaia e per i superstiti o dall’assicurazione per
-l’invalidità;
+###### Art. 75a Organi competenti
 
-b.
+Il Consiglio federale designa gli organi incaricati di svolgere i compiti previsti per le singole assicurazioni sociali, in particolare in qualità di autorità competente, organismo di collegamento e istituzione competente, secondo gli atti normativi di cui alla versione vincolante per la Svizzera dell’allegato II dell’Accordo sulla libera circolazione delle persone[^65] e secondo altre convenzioni internazionali in materia di sicurezza sociale.
 
-dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+###### Art. 75b Infrastruttura per l’esecuzione
 
-c.
+<sup>1</sup> Il Consiglio federale designa gli organi federali competenti per la predisposizione e la gestione dell’infrastruttura per lo scambio elettronico di dati con l’estero, in particolare dei necessari punti d’accesso elettronici e delle interfacce tra il sistema di scambio di dati nazionale e quello internazionale.
 
-dalla previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo la legge federale del 25 giugno 198242 sulla previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità (LPP).
+<sup>2</sup> Gli organi federali di cui al capoverso 1 possono accordare agli organi di cui all’articolo 75*a* l’accesso ai dati del settore di loro competenza mediante procedura di richiamo.
 
-3 Gli assegni per grandi invalidi sono accordati, secondo le disposizioni della singola
+###### Art. 75c Finanziamento dell’infrastruttura
 
-legge interessata, esclusivamente e nel seguente ordine:
-a.
+<sup>1</sup> Gli organi federali di cui all’articolo 75*b* riscuotono dalle istituzioni competenti di cui all’articolo 75*a* emolumenti per la connessione all’infrastruttura per lo scambio elettronico di dati con l’estero e per l’utilizzo della stessa.
 
-dall’assicurazione militare o dall’assicurazione contro gli infortuni;
+<sup>2</sup> Il Consiglio federale stabilisce gli emolumenti conformemente all’articolo 46*a* della legge del 21 marzo 1997[^66] sull’organizzazione del Governo e dell’Amministrazione. Consulta preventivamente gli organi interessati. Per il calcolo degli emolumenti tiene conto della misura in cui l’infrastruttura viene utilizzata.
 
-b.
+# Capitolo 6: Disposizioni varie
 
-dall’assicurazione per l’invalidità o dall’assicurazione per la vecchiaia e per
-i superstiti.
+###### Art. 76 Autorità di vigilanza
 
-Art. 67
+<sup>1</sup> Il Consiglio federale sorveglia l’applicazione delle assicurazioni sociali e ne rende regolarmente conto.
 
-Cura medica e prestazioni pecuniarie
+<sup>2</sup> In caso di violazione grave e ripetuta delle disposizioni legali da parte di un assicuratore, il Consiglio federale ordina le necessarie misure per ristabilire una gestione dell’assicurazione conforme alla legge.
 
-1 Se il beneficiario d’indennità o di una rendita soggiorna in uno stabilimento ospe-
+###### Art. 77 Contenuto dei rapporti e statistiche
 
-daliero a spese dell’assicurazione sociale, l’assicuratore tenuto ad assumere la cura
-medica può, tenendo conto degli oneri familiari dell’assicurato, dedurre un importo
-fisso per le spese di mantenimento nello stabilimento. Questa deduzione può essere
-effettuata sull’indennità o sulla rendita.
-42
+Le istituzioni di assicurazione sociale devono fornire alle autorità di vigilanza tutte le informazioni di cui esse hanno bisogno per controllare la loro attività e per compilare statistiche significative. Devono inoltre consegnare loro un rapporto e il bilancio annuale.
 
-20
+###### Art. 78 Responsabilità
 
-RS 831.40
+<sup>1</sup> Gli enti di diritto pubblico, gli organismi fondatori privati e gli assicuratori rispondono, in qualità di garanti dell’attività degli organi d’esecuzione delle assicurazioni sociali, per i danni causati illecitamente a un assicurato o a terzi da parte degli organi d’esecuzione o dei loro funzionari.
 
-Assicurazione sociale. LF
+<sup>2</sup> L’autorità competente emette una decisione sulle pretese di risarcimento.
 
-830.1
+<sup>3</sup> La responsabilità sussidiaria della Confederazione per organizzazioni esterne all’amministrazione ordinaria della Confederazione è disciplinata conformemente all’articolo 19 della legge del 14 marzo 1958[^67] sulla responsabilità.
 
-2 Se il beneficiario di un assegno per grandi invalidi soggiorna in uno stabilimento
+<sup>4</sup> Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente legge. Non è svolta alcuna procedura d’opposizione. Gli articoli 3–9, 11, 12, 20 capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono applicabili per analogia.
 
-ospedaliero a spese dell’assicurazione sociale, il diritto all’assegno è soppresso per
-ogni mese civile intero trascorso nello stabilimento.43
-Art. 68
+<sup>5</sup> Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle autorità e dei funzionari secondo le disposizioni del Codice penale[^68].
 
-Indennità giornaliere e rendite
+###### Art. 79 Disposizioni penali
 
-Salvo sovraindennizzo, le indennità giornaliere sono cumulabili con le rendite di
-altre assicurazioni sociali.
-Art. 69
+<sup>1</sup> Sono applicabili la parte generale del Codice penale[^69], nonché l’articolo 6 della legge del 22 marzo 1974[^70] sul diritto penale amministrativo.[^71]
 
-Sovraindennizzo
+<sup>2</sup> L’azione penale spetta ai Cantoni.
 
-1 Il concorso di prestazioni delle varie assicurazioni sociali non deve provocare un
+<sup>3</sup> Nell’ambito di procedimenti penali per violazione dell’articolo 148*a* del Codice penale e dell’articolo 87 della legge federale del 20 dicembre 1946[^72] sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.[^73]
 
-sovraindennizzo dell’avente diritto. Per il calcolo del sovraindennizzo sono considerate soltanto le prestazioni di medesima natura e destinazione fornite all’avente
-diritto in base all’evento dannoso.
-2 Vi è sovraindennizzo se le prestazioni sociali legalmente dovute superano il gua-
+###### Art. 80 Esenzione fiscale degli assicuratori
 
-dagno di cui l’assicurato è stato presumibilmente privato in seguito all’evento assicurato, incluse le spese supplementari provocate dallo stesso evento ed eventuali
-diminuzioni di reddito subite da congiunti.
-3 Le
+<sup>1</sup> Gli assicuratori e gli organi d’esecuzione sono esentati dalle imposte federali, cantonali e comunali nonché dalle imposte cantonali e comunali su successioni e donazioni nella misura in cui il loro reddito e la loro sostanza servono esclusivamente all’applicazione dell’assicurazione sociale, ad accordare o a garantire prestazioni delle assicurazioni sociali.
 
-prestazioni pecuniarie sono ridotte dell’importo del sovraindennizzo. Sono
-esenti da riduzioni le rendite dell’assicurazione per la vecchiaia e per i superstiti e
-dell’assicurazione per l’invalidità nonché gli assegni per grandi invalidi e per menomazione dell’integrità. Per le prestazioni in capitale è tenuto conto del valore della
-corrispondente rendita.
-Art. 70
+<sup>2</sup> I documenti utilizzati nell’applicazione dell’assicurazione sociale per corrispondere con gli assicurati o con terzi e altre organizzazioni sono esenti da tasse ed emolumenti pubblici. La riscossione dei contributi dovuti secondo la legge non è sottoposta alla tassa federale di bollo sui premi d’assicurazione.
 
-Prestazione anticipata
+# Capitolo 7: Disposizioni finali
 
-1 L’avente diritto può chiedere di riscuotere una prestazione anticipata se un evento
+###### Art. 81 Esecuzione
 
-assicurato fonda il diritto a prestazioni delle assicurazioni sociali ma sussiste un
-dubbio quanto al debitore delle suddette prestazioni.
-2 Sono tenute a versare prestazioni anticipate:
+Il Consiglio federale è incaricato dell’esecuzione della presente legge. Emana le necessarie disposizioni.
 
-43
+###### Art. 82 Disposizioni transitorie
 
-a.
+<sup>1</sup> Le disposizioni materiali della presente legge non sono applicabili alle prestazioni correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
 
-per le prestazioni in natura e le indennità giornaliere la cui assunzione da
-parte dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni, dell’assicurazione militare o dell’assicurazione per l’invalidità è
-contestata: l’assicurazione contro le malattie;
+<sup>2</sup> ...[^74]
 
-b.
+###### Art. 83[^75] Disposizione transitoria della modifica del 21 giugno 2019
 
-per le prestazioni la cui assunzione da parte dell’assicurazione contro la disoccupazione, dell’assicurazione contro le malattie, dell’assicurazione contro gli infortuni o dell’assicurazione per l’invalidità è contestata: l’assicurazione contro la disoccupazione;
+Ai ricorsi pendenti dinanzi al tribunale di primo grado al momento dell’entrata in vigore della modifica del 21 giugno 2019 si applica il diritto anteriore.
 
-c.
+###### Art. 84 Referendum ed entrata in vigore
 
-per le prestazioni la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale per la vecchiaia, i superstiti e l’invalidità è contestata: l’assicurazione
-contro gli infortuni;
-Nuovo testo giusta il n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore
-dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-21
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-830.1
+<sup>3</sup> L’articolo 83 capoverso 2 entra in vigore il primo giorno del secondo mese dopo la scadenza del termine inutilizzato di referendum o accettato che sia in votazione popolare.
 
-Assicurazione sociale
+Data dell’entrata in vigore:[^76] 1° gennaio 2003 <br>art. 83 cpv. 2: 1° marzo 2001
 
-d.
+Allegato
 
-per le rendite la cui assunzione da parte dell’assicurazione contro gli infortuni o dell’assicurazione militare o da parte della previdenza professionale
-per la vecchiaia, i superstiti e l’invalidità secondo la LPP44 è contestata: la
-previdenza professionale per la vecchiaia, i superstiti e l’invalidità secondo
-la LPP.
+# Modifica del diritto vigente
 
-3 L’avente diritto deve annunciarsi presso le assicurazioni sociali che entrano in
-considerazione.
+...[^77]
 
-Art. 71
-
-Rimborso degli anticipi45
-
-L’assicuratore tenuto a versare prestazioni anticipate eroga le prestazioni secondo le
-disposizioni che disciplinano la sua attività. Se il caso è assunto da un altro assicuratore, questi deve rimborsare gli anticipi entro i limiti del suo obbligo di versare
-prestazioni.
-
-Sezione 2: Regresso
-Art. 72
-
-Principio
-
-1 All’insorgere dell’evento assicurato l’assicuratore è surrogato, fino all’ammontare
-
-delle prestazioni legali, nei diritti dell’assicurato e dei suoi superstiti contro i terzi
-responsabili.
-2 Se vi sono più responsabili, questi rispondono in solido per le pretese di regresso
-
-dell’assicuratore.
-3 Ai diritti passati all’assicuratore sono applicabili i termini di prescrizione dei diritti
-
-del danneggiato; per il diritto di regresso dell’assicuratore, i termini decorrono tuttavia soltanto dal momento i cui questi è venuto a conoscenza delle prestazioni che è
-chiamato ad erogare e della persona soggetta all’obbligo del risarcimento.
-4 Se il danneggiato è titolare di un credito diretto nei confronti dell’assicuratore di
-
-responsabilità civile, l’assicuratore è surrogato anche nel diritto del danneggiato. Le
-eccezioni derivate dal contratto di assicurazione non opponibili al danneggiato non
-possono essere fatte valere neppure dall’assicuratore per quanto riguarda il suo
-diritto di regresso.
-5 Il Consiglio federale emana prescrizioni dettagliate sull’esercizio del diritto di
-
-regresso. Può in particolare ordinare che in caso di regresso contro un responsabile
-non titolare di un’assicurazione di responsabilità civile, i diversi assicuratori che
-partecipano al regresso facciano valere le loro pretese da un unico assicuratore. Il
-Consiglio federale disciplina la rappresentanza verso l’esterno nel caso in cui gli
-assicuratori interessati non giungano a un’intesa.
-
-44
-45
-
-22
-
-RS 831.40
-Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
-
-Assicurazione sociale. LF
-
-Art. 73
-
-830.1
-
-Estensione
-
-1 L’assicuratore è surrogato nei diritti dell’assicurato e dei suoi superstiti solo nella
-
-misura in cui le prestazioni accordate, sommate al risarcimento dovuto per lo stesso
-periodo dal terzo, superano il corrispondente danno.
-2 Tuttavia, se l’assicuratore ha ridotto le proprie prestazioni giusta l’articolo 21
-
-capoversi 1 e 2, i diritti dell’assicurato e dei suoi superstiti passano all’assicuratore
-nella misura in cui le prestazioni non ridotte, sommate al risarcimento dovuto per lo
-stesso periodo dal terzo, superano il corrispondente danno.
-3 I diritti che non passano all’assicuratore restano acquisiti all’assicurato e ai suoi
-
-superstiti. Se può essere recuperata unicamente una parte dell’indennità dovuta dai
-terzi, l’assicurato e i suoi superstiti hanno un diritto preferenziale su questa parte.
-Art. 74
-
-Classificazione dei diritti
-
-1 I diritti passano all’assicuratore per le prestazioni di uguale natura.
-2 Sono segnatamente prestazioni di uguale natura:
-
-a.
-
-il rimborso delle spese di guarigione e d’integrazione da parte dell’assicuratore e del terzo;
-
-b.
-
-l’indennità giornaliera e l’indennizzo per incapacità al lavoro;
-
-c.
-
-le rendite d’invalidità o le rendite di vecchiaia accordate in loro vece e
-l’indennizzo per incapacità al guadagno;
-
-d.46 le prestazioni per grandi invalidi, il contributo per l’assistenza e il rimborso
-delle spese di cura e delle altre spese derivanti dalla grande invalidità;
-e.
-
-l’indennità per menomazione dell’integrità e l’indennità per riparazione morale;
-
-f.
-
-le rendite per superstiti e le indennità per perdita di sostegno;
-
-g.
-
-le spese funerarie e le spese connesse con il decesso.
-
-Art. 75
-
-Limitazione del diritto di regresso
-
-1 L’assicuratore può esercitare un diritto di regresso contro il coniuge dell’assicu-
-
-rato, i parenti dell’assicurato in linea ascendente o discendente o le persone che
-vivono in comunione domestica con l’assicurato unicamente se hanno provocato
-l’evento assicurato intenzionalmente o per negligenza grave.
-2 La stessa limitazione vale per il diritto di regresso relativo a un infortunio profes-
-
-sionale contro il datore di lavoro dell’assicurato nonché contro i suoi familiari e
-salariati.
-3 La limitazione del diritto di regresso dell’assicuratore vien meno se e per quanto la
-
-persona contro cui è esercitato il regresso è assicurata obbligatoriamente per la
-responsabilità civile.47
-46
-
-Nuovo testo giusta il n. 3 dell’all. alla LF del 18 mar. 2011 (6a revisione AI, primo
-pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
-
-23
-
-830.1
-
-Assicurazione sociale
-
-Capitolo 6: Disposizioni varie
-Art. 76
-
-Autorità di vigilanza
-
-1 Il Consiglio federale sorveglia l’applicazione delle assicurazioni sociali e ne rende
-
-regolarmente conto.
-2 In caso di violazione grave e ripetuta delle disposizioni legali da parte di un assicu-
-
-ratore, il Consiglio federale ordina le necessarie misure per ristabilire una gestione
-dell’assicurazione conforme alla legge.
-Art. 77
-
-Contenuto dei rapporti e statistiche
-
-Le istituzioni di assicurazione sociale devono fornire alle autorità di vigilanza tutte
-le informazioni di cui esse hanno bisogno per controllare la loro attività e per compilare statistiche significative. Devono inoltre consegnare loro un rapporto e il bilancio
-annuale.
-Art. 78
-
-Responsabilità
-
-1 Gli enti di diritto pubblico, gli organismi fondatori privati e gli assicuratori rispon-
-
-dono, in qualità di garanti dell’attività degli organi d’esecuzione delle assicurazioni
-sociali, per i danni causati illecitamente a un assicurato o a terzi da parte degli organi
-d’esecuzione o dei loro funzionari.
-2 L’autorità competente emette una decisione sulle pretese di risarcimento.
-3 La
-
-responsabilità sussidiaria della Confederazione per organizzazioni esterne
-all’amministrazione ordinaria della Confederazione è disciplinata conformemente
-all’articolo 19 della legge del 14 marzo 195848 sulla responsabilità.
-
-4 Per le procedure di cui ai capoversi 1 e 3 si applicano le disposizioni della presente
-
-legge. Non è svolta alcuna procedura d’opposizione. Gli articoli 3–9, 11, 12, 20
-capoverso 1, 21 e 23 della legge del 14 marzo 1958 sulla responsabilità sono applicabili per analogia.
-5 Le persone che agiscono quali organi o funzionari di un’istituzione assicurativa, di
-
-un servizio di revisione o di controllo o alle quali sono affidati compiti nell’ambito
-delle singole leggi, sono sottoposte alla stessa responsabilità penale dei membri delle
-autorità e dei funzionari secondo le disposizioni del Codice penale49.
-Art. 79
-
-Disposizioni penali
-
-1 Sono applicabili la parte generale del Codice penale50, nonché l’articolo 6 della
-
-legge del 22 marzo 197451 sul diritto penale amministrativo.52
-47
-48
-49
-50
-51
-
-24
-
-Introdotto dal n. 2 dell’all. alla LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal
-1° gen. 2008 (RU 2007 5129; FF 2005 3989).
-RS 170.32
-RS 311.0
-RS 311.0
-RS 313.0
-
-Assicurazione sociale. LF
-
-830.1
-
-2 L’azione penale spetta ai Cantoni.
-3 Nell’ambito di procedimenti penali per violazione dell’articolo 148a del Codice
-penale e dell’articolo 87 della legge federale del 20 dicembre 194653 sull’assicurazione per la vecchiaia e per i superstiti, l’assicuratore può avvalersi nel procedimento dei diritti dell’accusatore privato.54
-
-Art. 80
-
-Esenzione fiscale degli assicuratori
-
-1 Gli assicuratori e gli organi d’esecuzione sono esentati dalle imposte federali,
-
-cantonali e comunali nonché dalle imposte cantonali e comunali su successioni e
-donazioni nella misura in cui il loro reddito e la loro sostanza servono esclusivamente all’applicazione dell’assicurazione sociale, ad accordare o a garantire prestazioni delle assicurazioni sociali.
-2 I documenti utilizzati nell’applicazione dell’assicurazione sociale per corrispon-
-
-dere con gli assicurati o con terzi e altre organizzazioni sono esenti da tasse ed
-emolumenti pubblici. La riscossione dei contributi dovuti secondo la legge non è
-sottoposta alla tassa federale di bollo sui premi d’assicurazione.
-
-Capitolo 7: Disposizioni finali
-Art. 81
-
-Esecuzione
-
-Il Consiglio federale è incaricato dell’esecuzione della presente legge. Emana le
-necessarie disposizioni.
-Art. 82
-
-Disposizioni transitorie
-
-1 Le disposizioni materiali della presente legge non sono applicabili alle prestazioni
-
-correnti e alle esigenze fissate prima della sua entrata in vigore. Su richiesta le
-rendita d’invalidità o per superstiti ridotte o rifiutate in seguito a colpa dell’assicurato saranno tuttavia riesaminate e, se necessario, fissate nuovamente secondo
-l’articolo 21 capoversi 1 e 2, al più presto a partire dall’entrata in vigore della presente legge.
-2 …55
-
-Art. 83
-
-Modifica del diritto vigente
-
-1 Gli articoli esposti in allegato sono abrogati o modificati.
-
-52
-53
-54
-55
-
-Nuovo testo giusta il n. II 28 dell’all. 1 del Codice di diritto processuale penale svizzero
-del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
-RS 831.10
-Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
-Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-
-25
-
-830.1
-
-Assicurazione sociale
-
-2 Prima dell’entrata in vigore della presente legge, l’Assemblea federale può modifi-
-
-care l’allegato, tramite ordinanza, per adattarlo a modifiche apportate ed entrate in
-vigore nelle leggi in questione dalla promulgazione della presente legge.
-Art. 84
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-3 L’articolo 83 capoverso 2 entra in vigore il primo giorno del secondo mese dopo la
-
-scadenza del termine inutilizzato di referendum o accettato che sia in votazione
-popolare.
-Data dell’entrata in vigore:56 1° gennaio 2003
-art. 83 cpv. 2: 1° marzo 2001
-
-56
-
-26
-
-DCF dell’11 set. 2002.
-
-830.1
-
-Assicurazione sociale. LF
-
-Allegato57
-
-Modifica del diritto vigente
-…58
-
-57
-58
-
-Aggiornato giusta il n. I delle O dell’Ass. fed. del 21 giu. 2002 e della LF del
-21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3472 3475; FF 2002 715).
-Le mod. possono essere consultate alla RU 2002 3371.
-
-27
-
-830.1
-
-28
-
-Assicurazione sociale
+[^1]: RS 101
+[^2]: FF 1991 II 178
+[^3]: FF 1991 II 766
+[^4]: FF 1994 V 897
+[^5]: Non pubblicato nel FF; cfr. Boll. Uff. 1999 N 1241 e 1244.
+[^6]: FF 1999 3896
+[^7]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^8]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^9]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^10]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^11]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^12]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^13]: Per. introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^14]: Nuovo testo giusta l’all. n. 2 della LF del 21 mar. 2003 (4a revisione dell’AI), in vigore dal 1° gen. 2004 (RU 2003 3837; FF 2001 2851).
+[^15]: RS 210
+[^16]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^17]: Introdotto dall’all. n. 28 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^18]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^19]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^20]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^21]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^22]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^23]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^24]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^25]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^26]: RS 0.142.112.681
+[^27]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^28]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^29]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^30]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^31]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^32]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^33]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^34]: RS 961.01
+[^35]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^36]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^37]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^38]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^39]: RU 2005 1935
+[^40]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^41]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^42]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^43]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^44]: RS 281.1
+[^45]: RS 172.021
+[^46]: Introdotto dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^47]: RS 172.021
+[^48]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^49]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^50]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^51]: Nuovo dall’all. n. 106 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^52]: RS 173.110
+[^53]: RS 831.40
+[^54]: Nuovo testo giusta l’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^55]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^56]: RS 831.40
+[^57]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC; RU 1974 1051).
+[^58]: Nuovo testo del per. giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^59]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^60]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^61]: Nuovo testo giusta l’all. n. 3 della LF del 18 mar. 2011 (6a revisione AI, primo pacchetto di misure), in vigore dal 1° gen. 2012 (RU 2011 5659; FF 2010 1603).
+[^62]: Introdotta dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^63]: Introdotto dall’all. n. 2 della LF del 6 ott. 2006 (5a revisione dell’AI), in vigore dal 1° gen. 2008 (RU 2007 5129; FF 2005 3989).
+[^64]: Introdotto dal n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^65]: RS 0.142.112.681
+[^66]: RS 172.010
+[^67]: RS 170.32
+[^68]: RS 311.0
+[^69]: RS 311.0
+[^70]: RS 313.0
+[^71]: Nuovo testo giusta l’all. n. II 28 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
+[^72]: RS 831.10
+[^73]: Introdotto dal n. I della LF del 16 mar. 2018 (Base legale per la sorveglianza degli assicurati), in vigore dal 1° ott. 2019 (RU 2019 2829; FF 2017 6361 6379).
+[^74]: Abrogato dal n. II 38 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^75]: Nuovo testo giusta il n. I della LF del 21 giu. 2019, in vigore dal 1° gen. 2021 (RU 2020 5137; FF 2018 1303).
+[^76]: DCF dell’11 set. 2002.
+[^77]: Le mod. possono essere consultate alla RU 2002 3371.
