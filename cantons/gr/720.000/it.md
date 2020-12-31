@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "720.000"
 title: "Steuergesetz für den Kanton Graubünden"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/188600/it"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/199164/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8092"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 720.000
 
 Legge sulle imposte per il Cantone dei Grigioni
-del 8 giugno 1986 (stato 1 gennaio 2020)
+del 8 giugno 1986 (stato 1 gennaio 2021)
 
 accettata dal Popolo l'8 giugno 19861)
 
@@ -20,15 +20,15 @@ accettata dal Popolo l'8 giugno 19861)
 Art. 1 *
 I. Oggetto della legge
 1
-Il Cantone riscuote secondo le disposizioni della presente legge *
+Il Cantone riscuote secondo le disposizioni della presente legge: *
 a)
 un'imposta sul reddito e sulla sostanza dalle persone fisiche nonché un'imposta sugli utili da sostanza immobiliare ) dalle persone fisiche e dalle persone
 giuridiche esonerate dalle imposte;
 b) * un'imposta sugli utili e sul capitale dalle persone giuridiche per il Cantone e
 per i comuni;
 c) * un'imposta alla fonte dalle persone fisiche e giuridiche per il Cantone, i comu ni e per le Chiese riconosciute dallo Stato con i loro comuni parrocchiali;
-d)
-un'imposta sulle successioni e sulle donazioni dalle persone fisiche e giuridiche;
+d) * un'imposta sull'eredità e un'imposta sulle donazioni dalle persone fisiche e
+giuridiche;
 e) * …
 f) * un'imposta di culto a favore delle Chiese riconosciute dallo Stato.
 2
@@ -107,7 +107,7 @@ Legge federale del 18 giu. 2004 sull'unione domestica registrata di coppie omose
 
 720.000
 Art. 4
-VI. Imposta cantonale semplice e tasso fiscale *
+VI. Compensazione degli effetti della progressione a freddo *
 1
 Se nel luglio di un anno civile l'indice nazionale dei prezzi al consumo varia del tre
 per cento o del relativo multiplo rispetto alla situazione di fine dicembre 2005, gli
@@ -117,6 +117,9 @@ nell'articolo 52 capoversi 1 e 3, nell'articolo 63 capoverso 1, nell'articolo 64
 gli importi nell'articolo 35 capoverso 3 e nell'articolo 63 capoverso 1 a 1 000 franchi. *
 2
 Per le persone giuridiche fanno stato gli importi validi alla fine del periodo fiscale.
+3
+Se la variazione dopo aver raggiunto il valore soglia di cui al capoverso 1 torna ad
+essere inferiore, la correzione dell'indice dell'anno in corso permane. *
 Art. 5
 VII. Agevolazioni fiscali *
 1
@@ -145,13 +148,15 @@ a)
 soggiorna nel Cantone almeno 30 giorni ed esercita in Svizzera un'attività lucrativa,
 b)
 soggiorna nel Cantone almeno 90 giorni senza esercitare in Svizzera un'attività lucrativa.
-4
-Non costituisce domicilio fiscale o dimora fiscale quella persona che soggiorna nel
-Cantone solo per frequentare un istituto scolastico o a scopo di cura e riposo e ha il
-proprio domicilio altrove.
+
 3
 
 720.000
+4
+
+Non costituisce domicilio fiscale o dimora fiscale quella persona che soggiorna nel
+Cantone solo per frequentare un istituto scolastico o a scopo di cura e riposo e ha il
+proprio domicilio altrove.
 Art. 7
 
 II. Assoggettamento limitato
@@ -196,23 +201,31 @@ h) * fungono da intermediari di fondi situati nel Cantone.
 2
 Se le retribuzioni non spettano alle persone suddette bensì a terzi, questi ultimi
 sono imponibili per esse.
+
+4
+
+720.000
 Art. 8a *
 III. Esenzione dall'assoggettamento
 1
 Sono fatti salvi i privilegi fiscali concessi in base all'articolo 2 capoverso 2 legge
 sullo Stato ospite1).
-
-1)
-
-4
-
-Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni, nonché sugli
-aiuti finanziari accordati dalla Svizzera quale Stato ospite (Legge sullo Stato ospite, LSO;
-RS 192.12)
-
-720.000
+Art. 8b *
+IV. Estensione dell'assoggettamento e ripartizione fiscale
+1
+L'assoggettamento in virtù dell'appartenenza personale è illimitato; esso non si
+estende tuttavia alle imprese, agli stabilimenti d'impresa e ai fondi siti fuori Cantone.
+2
+L'assoggettamento in virtù dell'appartenenza economica è limitato alla parte del
+reddito e della sostanza per cui sussiste un assoggettamento nel Cantone secondo
+l'articolo 7 e l'articolo 8. I contribuenti domiciliati all'estero devono assoggettare a
+imposizione almeno il reddito conseguito nel Cantone e la sostanza situata nel Can tone.
+3
+Un'impresa svizzera può compensare le perdite subite da uno stabilimento d'impresa situato all'estero con utili realizzati in Svizzera se lo Stato dello stabilimento
+d'impresa non ne ha già tenuto conto. Se questo stabilimento d'impresa registra degli
+utili nel corso dei sette esercizi seguenti, si deve procedere a una revisione della tassazione iniziale, fino a concorrenza dell'ammontare degli utili compensati nello Stato dello stabilimento d'impresa; in questo caso, le perdite subite da questo stabilimento d'impresa sono prese in considerazione a posteriori in Svizzera solo per determinare l'aliquota d'imposta. In tutti gli altri casi, le perdite subite all'estero sono pre se in considerazione esclusivamente per determinare l'aliquota d'imposta.
 Art. 9 *
-IV. Calcolo d'imposta
+V. Calcolo d'imposta *
 1
 I contribuenti parzialmente assoggettati all'imposta sul reddito e sulla sostanza nel
 Cantone devono l'imposta sugli elementi imponibili nel Cantone al tasso corrispondente alla totalità dei loro redditi e delle loro sostanze; importi esenti dall'imposta
@@ -223,8 +236,8 @@ imprese, stabilimenti d'impresa e fondi nel Cantone almeno al tasso corrisponden
 al reddito conseguito in Svizzera e alla sostanza giacente in Svizzera.
 Art. 10
 
-V. Condizioni speciali
-1. Coniugi e figli
+VI. Condizioni speciali
+1. Coniugi e figli *
 1
 Il reddito e la sostanza dei coniugi viventi di fatto e di diritto in costanza di matri monio vengono addizionati senza tener conto del regime dei beni.
 2
@@ -233,7 +246,17 @@ Il reddito e la sostanza dei coniugi viventi di fatto e di diritto in costanza d
 …*
 4
 …*
+1)
+
+Legge federale del 22 giugno 2007 sui privilegi, le immunità e le facilitazioni, nonché sugli
+aiuti finanziari accordati dalla Svizzera quale Stato ospite (Legge sullo Stato ospite, LSO;
+RS 192.12)
+
 5
+
+720.000
+5
+
 Il reddito e la sostanza del figlio soggetto all'autorità parentale o alla custodia, ad
 eccezione del reddito proveniente da attività lucrativa e sostitutivo nonché degli utili
 da sostanza immobiliare, vengono aggiunti al titolare dell'autorità parentale o della
@@ -246,7 +269,7 @@ Art. 11
 1
 Il reddito e la sostanza delle comunioni ereditarie, delle società semplici, delle so cietà in nome collettivo e in accomandita e di altre unioni di persone senza personalità giuridica vengono aggiunti proporzionalmente a quelli dei partecipanti.
 2
-Se le partecipazioni sono incerte o non comprovabili, il reddito e la sostanza vengono imposti come un tutto secondo le regole valide per le persone fisiche. 2)
+Se le partecipazioni sono incerte o non comprovabili, il reddito e la sostanza vengono imposti come un tutto secondo le regole valide per le persone fisiche. 1)
 3
 …*
 4
@@ -260,15 +283,7 @@ Se il contribuente muore, i suoi eredi gli succedono nei diritti e negli obbligh
 2
 Gli eredi rispondono solidalmente delle imposte dovute dal testatore fino
 all'ammontare della loro sostanza acquisita compresi gli anticipi sull'eredità.
-2)
-
-Art. 2 DELIG; CSC 720.015
-
-5
-
-720.000
 3
-
 Il coniuge superstite risponde con la sua parte dell'eredità e con la parte
 dell'aumento o dei beni comuni che eccede ciò che egli ottiene in base al diritto dei
 beni matrimoniali. *
@@ -283,7 +298,15 @@ Rispondono solidalmente con il contribuente:
 a) * i figli soggetti all'autorità parentale fino all'ammontare della quota dell'imposta complessiva che li concerne,
 b)
 i soci abitanti in Svizzera di una società semplice, di una società in nome collettivo o di una società in accomandita delle imposte dei soci o degli usufruttuari non abitanti in Svizzera, fino all'ammontare delle loro quote sociali,
+1)
+
+6
+
+Art. 2 DELIG; CSC 720.015
+
+720.000
 c)
+
 i partecipanti abitanti in Svizzera di altre unioni di persone senza personalità
 giuridica delle imposte dei partecipanti o degli usufruttuari non abitanti in
 Svizzera, fino all'importo delle loro quote sociali,
@@ -311,10 +334,6 @@ c) * non esercitano un'attività lucrativa in Svizzera.
 2
 I coniugi tassati congiuntamente devono entrambi soddisfare le condizioni di cui al
 capoverso 1. *
-
-6
-
-720.000
 Art. 15
 b) Computo
 1
@@ -329,6 +348,9 @@ a) * …
 b) * …
 c) * …
 d) * …
+7
+
+720.000
 e) * …
 f) * …
 3
@@ -355,12 +377,9 @@ la doppia imposizione.
 In caso di proventi sgravati dalle imposte nello Stato dal quale essi provengono e
 imponibili in Svizzera, singolarmente o congiuntamente ad altri proventi, all'aliquota
 applicabile al reddito complessivo, l'imposta non colpisce soltanto i proventi di cui
-al capoverso 3, ma anche tutti gli elementi del reddito e della sostanza provenienti
-dall'altro Stato, attribuiti alla Svizzera conformemente alla corrispondente convenzione in materia di doppia imposizione. *
+al capoverso 3, ma anche tutti gli elementi del reddito provenienti dall'altro Stato, attribuiti alla Svizzera conformemente alla corrispondente convenzione in materia di
+doppia imposizione. *
 
-7
-
-720.000
 1.2. IMPOSTA SUL REDDITO
 Art. 16
 
@@ -383,7 +402,11 @@ Sono soggette all'imposta tutte le entrate derivanti da un rapporto di lavoro co
 supplementi, i regali per anzianità di servizio e ricorrenze, le gratifiche, le mance, i
 tantième, i vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore
 e altri vantaggi valutabili in denaro.
+8
+
+720.000
 2
+
 Quale che sia il loro ammontare, le spese di formazione e perfezionamento professionali sostenute dal datore di lavoro, comprese le spese di riqualificazione, non costituiscono vantaggi valutabili in denaro ai sensi del capoverso 1. *
 Art. 17a *
 b) Partecipazioni di collaboratore
@@ -407,11 +430,7 @@ diminuito di un eventuale prezzo d'acquisto.
 Per il calcolo della prestazione imponibile relativa alle azioni di collaboratore si
 tiene conto dei termini di attesa accordando uno sconto del 6 per cento per anno di
 attesa sul valore venale delle azioni. Lo sconto si applica per dieci anni al massimo.
-8
-
-720.000
 3
-
 I vantaggi valutabili in denaro risultanti da opzioni di collaboratore bloccate o non
 quotate in borsa sono imponibili al momento dell'esercizio delle opzioni medesime.
 La prestazione imponibile corrisponde al valore venale dell'azione al momento
@@ -427,6 +446,10 @@ Se il contribuente non aveva domicilio o dimora fiscale in Svizzera durante l'in
 periodo tra l'acquisto e la nascita del diritto d'esercizio delle opzioni di collaboratore
 bloccate (art. 17b cpv. 3), i vantaggi valutabili in denaro risultanti da tali opzioni
 sono imponibili proporzionalmente al rapporto tra l'intero periodo e il periodo effettivamente trascorso in Svizzera.
+
+9
+
+720.000
 Art. 18
 
 3. Da attività lucrativa indipendente
@@ -448,14 +471,6 @@ proprietario le dichiari quale sostanza commerciale al momento dell'acquisto. *
 della semplice amministrazione della propria sostanza. *
 5
 Per i contribuenti che tengono una contabilità regolare fa stato per analogia l'articolo 79. *
-
-1)
-
-Art. 3 DELIG; CSC 720.015
-
-9
-
-720.000
 Art. 18a *
 b) Imposizione parziale nella sostanza commerciale
 1
@@ -467,6 +482,14 @@ capitali o di una società cooperativa.
 2
 L'imposizione parziale degli utili conseguiti con l'alienazione è concessa soltanto
 se i diritti di partecipazione alienati erano, per almeno un anno, di proprietà del con tribuente o dell'impresa di persone.
+
+1)
+
+10
+
+Art. 3 DELIG; CSC 720.015
+
+720.000
 Art. 18b *
 c) Fattispecie che giustificano un differimento
 1
@@ -497,10 +520,6 @@ a distinte ai sensi dell'articolo 127 capoverso 3.
 …*
 3
 Gli utili provenienti dall'alienazione, realizzazione e rivalutazione contabile di fondi agricoli e forestali vengono aggiunti alle entrate imponibili solo fino all'ammontare dei costi d'investimento.
-
-10
-
-720.000
 Art. 20 *
 f) Ristrutturazioni *
 1
@@ -514,7 +533,12 @@ in caso di trasferimento di un esercizio o di un ramo di attività a una persona
 giuridica;
 c)
 in caso di scambio di diritti di partecipazione o societari a seguito di ristrutturazioni ai sensi dell'articolo 83 capoverso 1 o di concentrazioni aventi carattere di fusione.
+
+11
+
+720.000
 2
+
 Nell'ambito di una ristrutturazione ai sensi del capoverso 1 lettera b, le riserve occulte trasferite sono tassate a posteriori secondo la procedura di cui all'articolo 145 e
 segg., se nei cinque anni seguenti la ristrutturazione diritti di partecipazione o societari sono alienati a un prezzo superiore al valore fiscalmente determinante del capita le proprio trasferito; la persona giuridica può in tal caso far valere corrispondenti riserve occulte già tassate come utili.
 3
@@ -540,13 +564,8 @@ e)
 le entrate derivanti da beni immateriali,
 f) * i proventi da quote di partecipazione a investimenti collettivi di capitale conformemente alla legge sugli investimenti collettivi ), nella misura in cui la totalità dei proventi dell'investimento collettivo di capitale supera i proventi del
 possesso fondiario diretto.
-11
-
-720.000
 2
-
 …*
-
 Art. 21a *
 b) Imposizione parziale nella sostanza privata
 1
@@ -554,6 +573,10 @@ Al fine di attenuare la doppia imposizione economica in caso di partecipazioni d
 prestazioni valutabili in denaro provenienti da azioni, quote in società a garanzia limitata o in società cooperative e buoni di partecipazione sono imponibili in ragione
 del 50 per cento se questi diritti di partecipazione rappresentano almeno il 10 per
 cento del capitale azionario o sociale di una società di capitali o di una società coo perativa. *
+
+12
+
+720.000
 Art. 21b *
 c) Liquidazione parziale indiretta e trasposizione
 1
@@ -585,16 +608,17 @@ Il rimborso degli apporti, dell'aggio e dei pagamenti suppletivi (riserve da app
 di capitale) forniti dai titolari dei diritti di partecipazione dopo il 31 dicembre 1996 è
 trattato in modo identico al rimborso del capitale azionario o sociale. È fatto salvo il
 capoverso 2.
-12
-
-720.000
 2
-
 Se, in occasione del rimborso di riserve da apporti di capitale di cui al capoverso 1,
 una società di capitali o società cooperativa quotata in una borsa svizzera non distribuisce altre riserve almeno per un importo equivalente, il rimborso è imponibile per
 un importo pari alla metà della differenza tra il rimborso stesso e la distribuzione
 delle altre riserve, ma al massimo per un importo pari a quello delle altre riserve disponibili nella società che possono essere distribuite in virtù del diritto commerciale.
+
+13
+
+720.000
 3
+
 Il capoverso 2 non è applicabile alle riserve da apporti di capitale:
 a)
 costituite, dopo il 24 febbraio 2008, mediante il conferimento di diritti di partecipazione o societari a una società di capitali o società cooperativa estera
@@ -638,17 +662,20 @@ proprietario o l'usufruttuario conseguirebbe in caso di locazione a terzi. *
 Per l'immobile abitato stabilmente al proprio domicilio viene calcolato il 70 per
 cento del valore locativo. Si deve tener conto di un'evidente sottoutilizzazione con
 una riduzione del valore locativo proprio. Il Governo disciplina i particolari. 1) *
+4
+Per i casi di rigore il Governo può prevedere una riduzione del valore locativo proprio dell'abitazione principale.2) *
+
 1)
+2)
+
+14
 
 Art. 5 segg. DELIG; CSC 720.015
-
-13
+Art. 10 DELIG; CSC 720.015
 
 720.000
-4
-
-Per i casi di rigore il Governo può prevedere una riduzione del valore locativo proprio dell'abitazione principale.2) *
 5
+
 Il valore locativo giusta il capoverso 1 lettera b) è imponibile anche quando il fondo è dato in locazione o affitto ad una persona, con la quale s'intrattengono stretti
 rapporti, ad una pigione considerevolmente divergente dal valore locativo di mercato. *
 Art. 23 *
@@ -694,17 +721,12 @@ partecipazioni alle eccedenze,
 b) * i proventi da assicurazioni di capitali con premio unico suscettibili di riscatto
 in caso di sopravvivenza o di riscatto, tranne che se queste assicurazioni di capitale servono alla previdenza. Serve alla previdenza il versamento della prestazione assicurativa dopo i 60 anni compiuti dell'assicurato in base ad un rapporto contrattuale che dura da almeno cinque anni, il quale è stato contratto
 prima del compimento del 66esimo anno di età,
-
-2)
-
-14
-
-Art. 10 DELIG; CSC 720.015
-
-720.000
 c) * i versamenti in capitale da altre assicurazioni, se la somma assicurata non serve da compenso per un danno patrimoniale subentrato,
 d) * le prestazioni da istituzioni della previdenza professionale, da forme riconosciute della previdenza individuale vincolata e da polizze di libero passaggio
 nonché da pagamenti dello stesso genere del datore di lavoro,
+15
+
+720.000
 e) * tutte le altre entrate che sostituiscono quelle provenienti da attività lucrativa
 comprese le indennità per perdita di guadagno,
 f) * le indennità per la cessazione o l'omissione di un'attività e per il non esercizio
@@ -738,17 +760,18 @@ sono escluse le indennità forfetarie ai quadri, le indennità di funzione, le i
 i) * i compensi per la contribuzione alle spese e dei lavori domestici che non sono
 stati dedotti dai genitori o nonni nelle precedenti tassazioni ordinarie,
 k) * i pagamenti di somme per riparazione morale,
-
-15
-
-720.000
-l) *
-
-le entrate in base alla legislazione federale sulle prestazioni complementari
+l) * le entrate in base alla legislazione federale sulle prestazioni complementari
 all'assicurazione per la vecchiaia, i superstiti e l'invalidità nonché altre prestazioni complementari dell'ente pubblico,
 m) * le vincite ai giochi da casinò ammessi secondo la legge federale sui giochi in
 denaro del 29 settembre 2017 (LGD) 1) realizzate nelle case da gioco, purché
 tali vincite non provengano da un'attività lucrativa indipendente;
+1)
+
+16
+
+RS 935.51
+
+720.000
 mbis) * le singole vincite fino a un milione di franchi ai giochi di grande estensione
 ammessi secondo la LGD e ai giochi da casinò in linea ammessi secondo la
 LGD;
@@ -763,7 +786,7 @@ III. Accertamento del reddito netto
 Chi svolge attività lucrativa dipendente può dedurre come spese professionali:
 a)
 le spese necessarie di trasporto dal luogo di domicilio al luogo di lavoro e vi ceversa;
-b) * le spese in più necessarie per il vitto e l'alloggio lontano dal luogo di domicilio e in caso di turni di lavoro pari all'importo delle forfetarie stabilite dal Go verno2);
+b) * le spese in più necessarie per il vitto e l'alloggio lontano dal luogo di domicilio e in caso di turni di lavoro pari all'importo delle forfetarie stabilite dal Go verno1);
 c) * le altre spese necessarie all'esercizio della professione in misura del dieci per
 cento delle entrate da attività lucrativa, al minimo 1200 franchi, al massimo
 comunque 3000 franchi; invece di questa deduzione il contribuente può far
@@ -771,7 +794,7 @@ valere le effettive spese necessarie comprovandole.
 d) * …
 2
 Per i gettoni di presenza e simili entrate il Governo fissa un limite d'esenzione
-d'imposta nonché un importo forfettario a titolo di spese per conseguire gli utili. 3)
+d'imposta nonché un importo forfettario a titolo di spese per conseguire gli utili. 2)
 Art. 32
 
 2. In caso di attività lucrativa indipendente
@@ -783,25 +806,28 @@ gli ammortamenti comprovati per diminuzioni di valore della sostanza commerciale
 b)
 gli accantonamenti per impegni il cui importo non è ancora definito oppure
 per altri rischi di perdite imminenti esistenti durante l'esercizio commerciale;
-
+c) * le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni
+esecutive del Governo;3)
+d) * le perdite di sostanza commerciale subentrate e contabilizzate;
+e) * i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 4), a
+istituzioni di previdenza a favore del proprio personale, per quanto sia escluso
+qualsiasi impiego contrario allo scopo;
 1)
 2)
 3)
+4)
 
-16
-
-RS 935.51
 CSC 720.015
 Art. 11 DELIG; CSC 720.015
+Art. 12 segg. DELIG; CSC 720.015
+RS 831.40
+
+17
 
 720.000
-c) * le riserve per future spese di ricerca e sviluppo nel quadro delle disposizioni
-esecutive del Governo;4)
-d) * le perdite di sostanza commerciale subentrate e contabilizzate;
-e) * i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 2), a
-istituzioni di previdenza a favore del proprio personale, per quanto sia escluso
-qualsiasi impiego contrario allo scopo;
-f) * gli interessi su debiti commerciali nonché gli interessi relativi a partecipazioni
+f) *
+
+gli interessi su debiti commerciali nonché gli interessi relativi a partecipazioni
 giusta l'articolo 18 capoverso 2;
 g) * le spese di formazione e perfezionamento professionali, comprese le spese di
 riqualificazione, del proprio personale.
@@ -822,7 +848,7 @@ mobili. *
 È escluso il trasferimento di riserve occulte dalla Svizzera. *
 3
 Se la sostituzione dei beni non viene effettuata nello stesso esercizio commerciale,
-può venir costituito un accantonamento nell'ambito delle riserve occulte, che di re gola deve essere impiegato entro due anni 3) per l'ammortamento del bene sostituito
+può venir costituito un accantonamento nell'ambito delle riserve occulte, che di re gola deve essere impiegato entro due anni 1) per l'ammortamento del bene sostituito
 oppure accreditato al conto profitti e perdite.
 4
 Sono considerati necessari all'azienda solo gli immobilizzi che servono direttamente all'esercizio; sono esclusi in particolare gli elementi patrimoniali che servono
@@ -833,20 +859,7 @@ d) Deduzione delle perdite *
 Le eccedenze di perdite dei sette esercizi commerciali precedenti il periodo fiscale
 possono venir dedotte per quanto non abbiano potuto essere considerate nel calcolo
 del reddito imponibile degli anni precedenti. *
-
-4)
-2)
-3)
-
-Art. 12 segg. DELIG; CSC 720.015
-RS 831.40
-Art. 15 DELIG; CSC 720.015
-
-17
-
-720.000
 2
-
 Con le prestazioni di terzi, fatte per pareggiare un bilancio passivo nell'ambito di
 un risanamento, possono venir compensate anche perdite risalenti a esercizi commerciali precedenti che fino allora non si potevano compensare con il reddito.
 3
@@ -858,8 +871,21 @@ Art. 35
 Per la sostanza privata possono essere dedotte:
 a) * le necessarie spese di amministrazione da parte di terzi e le imposte alla fonte
 estere che non possono essere né rimborsate né computate;
+1)
+
+18
+
+Art. 15 DELIG; CSC 720.015
+
+720.000
 b) * le spese di manutenzione di fondi, le spese di sistemazione degli immobili appena acquistati, i premi di assicurazione, le spese di amministrazione da parte
-di terzi e i canoni del diritto di superficie.
+di terzi e i canoni del diritto di superficie. Alle spese di manutenzione sono
+equiparati gli investimenti utili a risparmiare energia o a proteggere l'ambiente, per quanto questi siano deducibili ai fini dell'imposta federale diretta.
+1bis
+Le spese d'investimento di cui al capoverso 1 lettera b seconda frase e le spese di
+smantellamento in relazione a un edificio sostitutivo sono deducibili nei due periodi
+fiscali seguenti se esse non possono essere considerate integralmente ai fini fiscali
+nel periodo fiscale in corso in cui le spese sono state sostenute. *
 2
 Per i fondi sovredificati il contribuente può pretendere una deduzione globale fissata dal Governo in sostituzione di quella delle effettive spese d'amministrazione e di
 manutenzione.1) *
@@ -886,17 +912,19 @@ i contributi per l'acquisizione di diritti da forme riconosciute della previdenz
 individuale vincolata fino all'importo massimo giusta la LPP,
 g) * le spese per malattia e infortunio del contribuente e delle persone al cui sostentamento egli provvede, quando tali spese sono sopportate dal contribuente
 medesimo e superano il 5 per cento del reddito netto nell'anno di computo,
+gbis) * le spese per disabilità del contribuente o delle persone disabili ai sensi della
+legge del 13 dicembre 2002 sui disabili2), al cui sostentamento egli provvede,
+quando tali spese sono sopportate dal contribuente medesimo,
 
 1)
-
-18
+2)
 
 Art. 16 e seg. DELIG; CSC 720.015
+RS 151.3
+
+19
 
 720.000
-gbis) * le spese per disabilità del contribuente o delle persone disabili ai sensi della
-legge del 13 dicembre 2002 sui disabili1), al cui sostentamento egli provvede,
-quando tali spese sono sopportate dal contribuente medesimo,
 h) * i versamenti, premi e contributi del contribuente e delle persone al cui sostentamento egli provvede per l'assicurazione sulla vita, contro le malattie e, in
 quanto non compresa sotto la lettera d), contro gli infortuni nonché gli interessi dei capitali a risparmio sino a concorrenza di un ammontare complessivo di
 1.
@@ -930,22 +958,21 @@ n) * i costi delle poste giocate pari al 5 per cento, tuttavia al massimo 5000 f
 delle singole vincite dalla partecipazione ai giochi in denaro non esentate
 dall'imposta conformemente all'articolo 30 capoverso 1 lettere m-n. Dalle singole vincite ai giochi da casinò in linea di cui all'articolo 30 capoverso 1 lettera mbis sono dedotte le poste prelevate durante l'anno fiscale dal conto in linea
 del giocatore, tuttavia al massimo 25 000 franchi,
-
-1)
-
-RS 151.3
-
-19
-
-720.000
 o) * le spese di formazione e perfezionamento professionali, comprese le spese di
 riqualificazione, fino all'importo massimo di cui all'articolo 33 capoverso 1 lettera j della legge federale sull'imposta federale diretta del 14 dicembre
-1990 (LIFD)2), purché il contribuente:
+1990 (LIFD)1), purché il contribuente:
 1.
 abbia conseguito un diploma del livello secondario II, oppure
 2.
 abbia compiuto i 20 anni e non si tratti di costi di formazione sostenuti
 fino al conseguimento di un primo diploma del livello secondario II.
+1)
+
+20
+
+RS 642.11
+
+720.000
 Art. 37
 5. Spese non deducibili
 1
@@ -985,13 +1012,6 @@ g) * …
 h) * nel caso di contribuenti tassati separatamente con autorità parentale congiunta
 o con figli maggiorenni in formazione, ad ogni genitore viene accordata la
 metà della deduzione per figli se entrambi i genitori contribuiscono al sostentamento. È possibile la trasmissione al concubino.
-2)
-
-20
-
-RS 642.11
-
-720.000
 i) * …
 k) * …
 l) * …
@@ -999,6 +1019,10 @@ m) * …
 n) * …
 2
 Le deduzioni sociali vengono fissate in base alla situazione alla fine del periodo fiscale o dell'assoggettamento. *
+
+21
+
+720.000
 Art. 39
 
 V. Calcolo dell'imposta
@@ -1037,9 +1061,8 @@ q)
 11,3 % per ulteriori fr. 100 000.–,
 r)
 11,4 % per ulteriori fr. 100 000.–,
-s)
-11,6 % per ulteriori fr. 300 000.–,
-t) * 11,0 % per l'intero reddito imponibile, se questo supera fr. 700 500.–.
+s) * 11,6 % per ulteriori fr. 315 500.–,
+t) * 11,0 % per l'intero reddito imponibile, se questo supera fr. 716 000.–.
 2
 Per determinare l'aliquota d'imposta dei coniugi tassati congiuntamente il reddito
 imponibile viene diviso per 1,9. *
@@ -1052,15 +1075,8 @@ in misura principale.1) Il concubino non è considerato persona bisognosa di ass
 È determinante la situazione alla fine del periodo fiscale o dell'assoggettamento. *
 Art. 39a *
 
-1)
-
 …
 
-Art. 19 DELIG; CSC 720.015
-
-21
-
-720.000
 Art. 40 *
 
 3. Tacitamenti in capitale
@@ -1069,14 +1085,21 @@ a) Per prestazioni ricorrenti *
 Se il reddito comprende tacitamenti in capitale per prestazioni ricorrenti, l'imposta
 sul reddito è calcolata, tenendo conto delle altre entrate e delle deduzioni autorizzate, al tasso fiscale che sarebbe applicabile se fosse corrisposta una prestazione annua
 invece della prestazione unica.
+
+1)
+
+22
+
+Art. 19 DELIG; CSC 720.015
+
+720.000
 Art. 40a *
 b) Prestazioni da previdenza
 1
-Le prestazioni in capitale giusta l'articolo 29 capoverso 1 lettera d) nonché le somme versate in seguito a decesso, lesione corporale permanente o pregiudizio durevole della salute sono imposte separatamente all'aliquota che risulterebbe, se al posto
+Le prestazioni in capitale giusta l'articolo 29 capoverso 1 lettera d nonché le somme versate in seguito a decesso, lesione corporale permanente o pregiudizio durevole della salute sono imposte separatamente all'aliquota che risulterebbe, se al posto
 della prestazione in capitale venisse corrisposta una prestazione annuale pari a un
 quindicesimo della prestazione in capitale. Le prestazioni in capitale sono sempre
-soggette a un'imposta annuale intera. L'imposta annua viene riscossa almeno all'aliquota dell'1,5 per cento per coniugi, che vivono de iure et de facto in costanza di matrimonio, e all'aliquota del 2 per cento per gli altri contribuenti. L'onere massimo
-comporta il 2,6 per cento per i coniugi e il 4 per cento per gli altri contribuenti. *
+soggette a un'imposta annuale intera. L'imposta annua viene riscossa almeno all'aliquota dell'1,5 per cento. L'onere massimo comporta il 2 per cento. *
 2
 Le deduzioni sociali e le deduzioni generali non vengono concesse.
 3
@@ -1103,16 +1126,17 @@ I. Oggetto dell'imposta
 Sono soggetti all'imposta sugli utili da sostanza immobiliare:
 a)
 gli utili realizzati con l'alienazione di fondi della sostanza privata,
-22
-
-720.000
 b)
 gli utili realizzati dall'agricoltore con l'alienazione di fondi agricoli e forestali,
 c) * gli utili realizzati con l'alienazione di fondi da parte di persone giuridiche ai
-sensi dell'articolo 78 lettere e)-h); le disposizioni dell'articolo 81 lettera e)
-come pure dell'articolo 84 vengono applicate per analogia.
+sensi dell'articolo 78 capoverso 1 lettera e-lettera h nonché lettera j; le disposizioni dell'articolo 81 lettera e come pure dell'articolo 84 vengono applicate per
+analogia.
 2
 I diritti a sé stanti e permanenti non intavolati nel registro fondiario vengono parifi cati ai fondi.
+
+23
+
+720.000
 Art. 42
 
 II. Alienazione
@@ -1129,7 +1153,8 @@ b)
 il trasferimento di fondi nella sostanza commerciale,
 c) * l'aggravio di un fondo con servitù di diritto privato o restrizioni di diritto pub blico alla proprietà fondiaria, se pregiudicano lo sfruttamento incondizionato o
 il valore di alienazione del fondo in modo duraturo e importante e per questo
-viene corrisposto un indennizzo.
+viene corrisposto un indennizzo;
+d) * la fine dell'esenzione dall'assoggettamento di persone giuridiche conformemente all'articolo 78 capoverso 1 lettera e-lettera h nonché lettera j.
 Art. 43
 2. Alienazione rinviante l'imposizione
 1
@@ -1139,8 +1164,11 @@ legato), anticipo sull'eredità o donazione;1)
 b) * trapasso di proprietà tra coniugi nel contesto del regime dei beni nonché per
 indennizzo di contributi straordinari di un coniuge al mantenimento della famiglia (art. 165 CC) e di diritti relativi alla legislazione sul divorzio, per quanto entrambi i coniugi siano d'accordo;
 c) * ricomposizione particellare allo scopo di raggruppare terreni, arrotondare poderi agricoli, pianificare quartieri, rettificare confini o ricomporre particelle
-nella procedura d'espropriazione rispettivamente in caso di minaccia d'espropriazione,
+nella procedura d'espropriazione rispettivamente in caso di minaccia d'espropriazione;
 d) * …
+e) * ristrutturazioni conformemente all'articolo 20 capoverso 1 e all'articolo 83 capoverso 1 e capoverso 3. La dilazione fiscale viene concessa a condizione che
+vengano rispettati i termini di divieto di cui all'articolo 20 capoverso 2 e
+all'articolo 83 capoverso 2 e capoverso 4.
 Art. 44
 III. Rimborso *
 1
@@ -1150,11 +1178,12 @@ a)
 il ricavato dall'alienazione del primo immobile abitato permanentemente nel
 proprio domicilio entro due anni venga impiegato per l'acquisto di un fondo
 sostitutivo situato in Svizzera e destinato allo stesso uso,
+
 1)
 
-Art. 21 DELIG; CSC 720.015
+24
 
-23
+Art. 21 DELIG; CSC 720.015
 
 720.000
 b)
@@ -1165,8 +1194,7 @@ forestali gestiti in proprio e situati in Svizzera.
 2
 Su domanda motivata il termine di due anni può essere adeguatamente esteso. *
 3
-Se dopo una dilazione fiscale il bene sostituito acquistato in un altro Cantone viene
-alienato entro cinque anni senza che avvenga un'altra sostituzione di beni, l'utile differito viene tassato a condizione che sia stato possibile realizzarlo. *
+…*
 Art. 45
 IV. Soggetto fiscale
 1
@@ -1205,14 +1233,13 @@ a) Prezzo d'acquisto
 1
 È considerato prezzo d'acquisto il prezzo documentato della compra più tutte le altre prestazioni dell'acquirente. Le prestazioni fornite eludendo l'assoggettamento non
 vengono considerate.
-
-24
+2
+Se il prezzo d'acquisto non è accertabile, invece dello stesso si considera valore sostitutivo il valore imponibile della sostanza al momento dell'ultima alienazione causante l'imposizione.
+25
 
 720.000
-2
-
-Se il prezzo d'acquisto non è accertabile, invece dello stesso si considera valore sostitutivo il valore imponibile della sostanza al momento dell'ultima alienazione causante l'imposizione.
 3
+
 Se il fondo è stato trasferito dalla sostanza commerciale a quella privata, quale
 prezzo d'acquisto viene considerato il valore contabile determinante per il fisco al
 momento del trasferimento più gli utili per i quali si sono pagate le imposte all'atto
@@ -1228,9 +1255,9 @@ b)
 i contributi dei proprietari fondiari, quali i contributi di comprensorio per la
 costruzione e la correzione di strade, migliorie fondiarie, arginature di fiumi e
 torrenti nonché ripari antivalangari,
-c)
-i costi connessi con l'acquisto e l'alienazione del fondo comprese le usuali
-provvigioni e tasse di mediazione.
+c) * i costi connessi con l'acquisto e l'alienazione del fondo comprese le usuali
+provvigioni e tasse di mediazione,
+d) * le tasse sul plusvalore conformemente alla legge sulla pianificazione territoriale del Cantone dei Grigioni (LPTC)1).
 2
 Non si possono far valere le spese che hanno potuto essere dedotte dall'imposta sul
 reddito né il valore del proprio lavoro che non è stato imposto quale reddito.
@@ -1262,7 +1289,11 @@ VI. Tassazione
 L'imposta sugli utili da sostanza immobiliare comporta: *
 a)
 5 % per i primi fr. 9100.–,
-25
+1)
+
+26
+
+CSC 801.100
 
 720.000
 b)
@@ -1324,7 +1355,7 @@ l'imposizione. A tale trapasso di proprietà viene parificato il trasferimento d
 4
 …*
 
-26
+27
 
 720.000
 1.4. IMPOSTA SULLA SOSTANZA
@@ -1378,7 +1409,7 @@ Art. 58
 1
 I beni mobili e i crediti facenti parte della sostanza commerciale vengono imposti
 al valore determinante per l'imposta sul reddito.
-27
+28
 
 720.000
 2
@@ -1431,7 +1462,7 @@ Si tiene conto interamente dei debiti di cui il contribuente risponde da solo, m
 altri debiti, ad esempio debiti solidali e di fideiussione, sono deducibili solo nella
 misura in cui il contribuente debba onorarli.
 
-28
+29
 
 720.000
 2
@@ -1490,9 +1521,9 @@ h)
 1.5. TESTATICO
 Art. 65 *
 
-…
+30
 
-29
+…
 
 720.000
 1.6. BASI TEMPORALI
@@ -1543,7 +1574,7 @@ l'articolo 70 capoverso 2. *
 Se il contribuente eredita della sostanza nel corso del periodo fiscale, fa stato per
 analogia il capoverso 3.
 
-30
+31
 
 720.000
 Art. 69 *
@@ -1558,10 +1589,9 @@ congiuntamente. Il decesso fa stato quale conclusione dell'assoggettamento di en
 Art. 70 *
 V. Modifica dell'assoggettamento
 1
-In caso di cambiamento del domicilio fiscale all'interno della Svizzera, l'assoggettamento in virtù dell'appartenenza personale si realizza per l'intero periodo fiscale e
-nel cantone di domicilio del contribuente alla fine di tale periodo. Le prestazioni in
-capitale conformemente all'articolo 40a della legge sono tuttavia imponibili nel cantone di domicilio del contribuente al momento della loro scadenza. Per il rimanente
-è fatto salvo l'articolo 105b capoverso 2 della legge.
+In caso di cambiamento del domicilio fiscale all'interno della Svizzera, l'assoggettamento in virtù dell'appartenenza personale si realizza per l'intero periodo fiscale in
+corso nel Cantone di domicilio del contribuente alla fine di tale periodo. Le presta zioni in capitale conformemente all'articolo 40a della legge sono tuttavia imponibili
+nel Cantone di domicilio del contribuente al momento della loro scadenza. *
 2
 L'assoggettamento in un cantone diverso da quello del domicilio fiscale in virtù
 dell'appartenenza economica vale per l'intero periodo fiscale anche se è cominciato,
@@ -1585,9 +1615,9 @@ imposte è autorizzata al computo con le imposte federali, cantonali, comunali e
 culto provvisorie o definitive.
 Art. 73 *
 
-…
+32
 
-31
+…
 
 720.000
 2. Imposta sugli utili e sul capitale *
@@ -1627,9 +1657,9 @@ d) * da sole o insieme a terzi alienano diritti di partecipazione e ciò equival
 e) * commerciano con fondi situati nel Cantone.
 1)
 
-32
-
 Legge federale del 23 giu. 2006 sugli investimenti collettivi di capitale (Legge sugli investimenti collettivi, LICol; RS 951.31)
+
+33
 
 720.000
 2
@@ -1643,14 +1673,22 @@ c) * fungono da intermediari di fondi situati nel Cantone.
 Per stabilimento d'impresa si intende una sede fissa di affari o di lavoro dove si
 svolge, in tutto o in parte, l'attività di un'impresa. *
 Art. 75a *
-III. Ripartizione fiscale
+III. Estensione dell'assoggettamento e ripartizione fiscale *
 1
+L'assoggettamento in virtù dell'appartenenza personale è illimitato; esso non si
+estende tuttavia alle imprese, agli stabilimenti d'impresa e ai fondi siti fuori Cantone. *
+2
+L'assoggettamento in virtù dell'appartenenza economica è limitato alla parte
+dell'utile e del capitale per cui sussiste un assoggettamento nel Cantone conformemente all'articolo 75. Persone giuridiche aventi sede o amministrazione effettiva
+all'estero devono assoggettare a imposizione almeno l'utile conseguito nel Cantone e
+il capitale situato nel Cantone. *
+3
 Un'impresa svizzera può compensare le perdite subite da uno stabilimento d'impresa situato all'estero con utili realizzati in Svizzera se lo Stato dello stabilimento
 d'impresa non ne ha già tenuto conto. Se detto stabilimento d'impresa realizza utili
 nel corso dei sette anni successivi, un'ulteriore imposizione verrà effettuata in questi
 esercizi nella misura in cui i riporti di perdite sono compensati nello Stato dello sta bilimento d'impresa. Le perdite su immobili all'estero sono prese in considerazione
 soltanto se nello Stato interessato è tenuto uno stabilimento d'impresa. In tutti gli al tri casi, le perdite subite all'estero sono prese in considerazione esclusivamente per
-determinare l'aliquota d'imposta.
+determinare l'aliquota d'imposta. *
 Art. 76 *
 IV. Calcolo delle imposte
 1
@@ -1666,7 +1704,12 @@ V. Corresponsabilità *
 Delle imposte di una persona giuridica risponde solidalmente fino all'importo:
 a)
 della sostanza netta, chi al termine dell'obbligo fiscale è incaricato dell'amministrazione o della liquidazione,
+
+34
+
+720.000
 b)
+
 del ricavo netto, chi è incaricato della liquidazione di aziende commerciali o
 stabilimenti d'impresa oppure chi è incaricato dell'alienazione o della realizzazione di fondi o di crediti garantiti con pegno immobiliare nel Cantone.
 2
@@ -1678,9 +1721,6 @@ a)
 i soci di società commerciali estere o di altre collettività di persone straniere
 senza personalità giuridica,
 b) * la direzione di un fondo d'investimento con possesso fondiario diretto.
-33
-
-720.000
 c) * i compratori e i venditori di immobili siti nel Cantone, fino a concorrenza del
 tre per cento del prezzo d'acquisto, per le imposte dovute da un mediatore per
 tale attività, quando quest'ultimo non ha domicilio fiscale in Svizzera.
@@ -1712,7 +1752,13 @@ h)
 gli istituti di previdenza di imprese con sede o stabilimento d'impresa in Sviz zera e di imprese aventi stretti rapporti con gli stessi, per quanto le loro entrate
 e il loro valori patrimoniali servano permanentemente ed esclusivamente alla
 previdenza professionale, fatta eccezione per i plusvalori risultanti dall'alienazione di immobili,
-i) * gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e desti nati esclusivamente all'uso diretto da parte delle loro rappresentanze diplomatiche e consolari, nonché i beneficiari istituzionali esentati dall'assoggettamento conformemente all'articolo 2 capoverso 1 della legge sullo Stato ospite ) per
+
+35
+
+720.000
+i) *
+
+gli Stati esteri per quanto concerne i loro immobili situati in Svizzera e desti nati esclusivamente all'uso diretto da parte delle loro rappresentanze diplomatiche e consolari, nonché i beneficiari istituzionali esentati dall'assoggettamento conformemente all'articolo 2 capoverso 1 della legge sullo Stato ospite ) per
 immobili di proprietà dei beneficiari istituzionali che vengono utilizzati dai
 loro uffici,
 j) * gli investimenti collettivi di capitale con possesso fondiario diretto sempreché
@@ -1723,11 +1769,7 @@ k) * le imprese di trasporto e d'infrastruttura, titolari di una concessione fed
 che ricevono un'indennità per la loro attività o, in base alla concessione, devono mantenere un'impresa annuale di importanza nazionale; sono altresì esenti
 gli utili liberamente disponibili provenienti dall'attività concessionaria; sono
 tuttavia eccettuati dall'esenzione dall'imposta le aziende accessorie e gli immobili che non hanno una relazione necessaria con l'attività concessionaria.
-34
-
-720.000
 2
-
 Le persone giuridiche menzionate nel capoverso 1 lettere e-h e j sottostanno nondimeno all'imposta sugli utili da sostanza immobiliare secondo l'articolo 41 e segg., se
 il diritto federale lo consente. *
 3 1)
@@ -1756,7 +1798,18 @@ di beni patrimoniali investiti,
 gli ammortamenti e gli accantonamenti non giustificati dall'uso commerciale,
 3.
 i depositi versati a fondi di riserva,
+1)
+
+36
+
+Il 15 giugno 2009 il Gran Consiglio ha deciso la legge mantello sulla NPC grigionese. Con
+la legge mantello, nell'art. 78 è stato tra le altre cose introdotto un nuovo cpv. 3. Contro
+l'atto legislativo della legge mantello è stato lanciato un referendum. La legge mantello sulla
+NPC grigionese è stata respinta nella votazione del 7 marzo 2010.
+
+720.000
 4.
+
 i versamenti al proprio capitale con mezzi appartenenti alla persona giuridica, in quanto essi non provengono da riserve per cui sono state versate delle imposte,
 5.
 le distribuzioni dichiarate o dissimulate di utili,
@@ -1770,19 +1823,7 @@ c) * dei proventi non accreditati al conto profitti e perdite compresi gli utili
 d) * …
 2
 Le prestazioni a favore di soci o di persone con le quali esistono stretti rapporti personali, devono essere stimate secondo il loro valore reale.
-
-1)
-
-Il 15 giugno 2009 il Gran Consiglio ha deciso la legge mantello sulla NPC grigionese. Con
-la legge mantello, nell'art. 78 è stato tra le altre cose introdotto un nuovo cpv. 3. Contro
-l'atto legislativo della legge mantello è stato lanciato un referendum. La legge mantello sulla
-NPC grigionese è stata respinta nella votazione del 7 marzo 2010.
-
-35
-
-720.000
 3
-
 Le prestazioni che imprese miste d'interesse pubblico procurano in prevalenza a
 persone loro vicine devono essere stimate al valore di mercato, al loro prezzo di costo con l'aggiunta di un margine adeguato oppure al loro prezzo di vendita finale dedotto un margine di utile adeguato; il risultato di ciascuna impresa deve essere conformemente rettificato. Il Governo può emanare le relative disposizioni esecutive. 1) *
 Art. 79a *
@@ -1812,15 +1853,6 @@ e)
 le relazioni alle quali si applica la protezione in virtù di disposizioni di esecu zione della legge del 29 aprile 1998 sull'agricoltura7);
 f)
 i diritti esteri che corrispondono ai diritti di cui alle lettere a–e.
-Art. 79b *
-3. Brevetti e diritti analoghi: imposizione
-1
-Su richiesta del contribuente, l'utile netto da brevetti e diritti analoghi è considerato
-nel rapporto tra le spese di ricerca e sviluppo ammesse e le spese di ricerca e sviluppo complessive per ogni brevetto o diritto analogo (quoziente Nexus) con una riduzione del 90 per cento nel calcolo dell'utile netto imponibile.
-2
-L'utile netto da brevetti e diritti analoghi compresi nei prodotti è determinato diminuendo l'utile netto derivante da ciascun prodotto del 6 per cento dei costi attribuiti a
-ciascun prodotto nonché del compenso per l'uso del marchio.
-
 1)
 
 2)
@@ -1829,8 +1861,6 @@ ciascun prodotto nonché del compenso per l'uso del marchio.
 5)
 6)
 7)
-
-36
 
 Con DG del 19 ago. 1997 il Governo ha posto in vigore con effetto retroattivo al 1o gen.
 1997 l'art. 79 cpv. 3. Con l'entrata in vigore viene abrogato l'art. 191.
@@ -1841,9 +1871,18 @@ RS 232.16
 RS 812.21
 RS 910.1
 
-720.000
-3
+37
 
+720.000
+Art. 79b *
+3. Brevetti e diritti analoghi: imposizione
+1
+Su richiesta del contribuente, l'utile netto da brevetti e diritti analoghi è considerato
+nel rapporto tra le spese di ricerca e sviluppo ammesse e le spese di ricerca e sviluppo complessive per ogni brevetto o diritto analogo (quoziente Nexus) con una riduzione del 90 per cento nel calcolo dell'utile netto imponibile.
+2
+L'utile netto da brevetti e diritti analoghi compresi nei prodotti è determinato diminuendo l'utile netto derivante da ciascun prodotto del 6 per cento dei costi attribuiti a
+ciascun prodotto nonché del compenso per l'uso del marchio.
+3
 L'imposizione ad aliquota ridotta dell'utile netto da brevetti e diritti analoghi avviene dopo l'ingresso di questi diritti nel patent box solo se tale utile supera le spese di
 ricerca e sviluppo sostenute complessivamente fino all'ingresso e dedotte fiscalmente per tali diritti nonché un'eventuale deduzione secondo l'articolo 81a, per quanto
 questa sia effettivamente ammissibile. Nel quinto anno dall'ingresso nel patent box
@@ -1876,6 +1915,14 @@ Sono considerati fine dell'assoggettamento il trasferimento di beni, di esercizi
 rami d'attività o di funzioni dalla Svizzera in un'impresa o in uno stabilimento
 d'impresa situati all'estero, il passaggio a un'esenzione fiscale secondo l'articolo 78
 nonché il trasferimento all'estero della sede o dell'amministrazione effettiva.
+
+1)
+
+38
+
+RS 642.14
+
+720.000
 Art. 81 *
 6. Spese giustificate dall'uso commerciale *
 1
@@ -1884,22 +1931,12 @@ a) * le imposte della Confederazione, dei cantoni e dei comuni, eccettuate le im
 b)
 gli ammortamenti comprovati per diminuzione di valore della sostanza commerciale,
 c)
-gli accantonamenti per gli impegni il cui ammontare non è ancora stato stabilito oppure per altri imminenti rischi di perdite esistenti durante l'esercizio commerciale2),
-1)
-2)
-
-RS 642.14
-Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
-
-37
-
-720.000
+gli accantonamenti per gli impegni il cui ammontare non è ancora stato stabilito oppure per altri imminenti rischi di perdite esistenti durante l'esercizio commerciale1),
 d)
-
-gli accantonamenti per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive del Governo,1)
+gli accantonamenti per future spese di ricerca e sviluppo nel quadro delle disposizioni esecutive del Governo,2)
 e)
 le perdite sulla sostanza commerciale, per quanto siano state contabilizzate,
-f) * i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 2), a
+f) * i contributi periodici e una tantum, versati nel quadro della legge federale sulla previdenza professionale per la vecchiaia, i superstiti e l'invalidità (LPP) 3), a
 istituzioni di previdenza a favore del proprio personale, per quanto sia escluso
 qualsiasi impiego contrario allo scopo,
 g) * le prestazioni volontarie in denaro e in altri beni a persone giuridiche con sede
@@ -1924,8 +1961,23 @@ Su richiesta è permessa la deduzione in via aggiuntiva del 50 per cento delle s
 di ricerca e sviluppo giustificate dall'uso commerciale sostenute in Svizzera direttamente dal contribuente o indirettamente da terzi.
 2
 Sono considerate ricerca e sviluppo la ricerca scientifica e l'innovazione fondata
-sulla scienza di cui all'articolo 2 della legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione3).
+sulla scienza di cui all'articolo 2 della legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione4).
+
+1)
+2)
+3)
+4)
+
+Testo giusta decreto popolare del 13 giu. 1999; vedi nota all'art. 1 lett. b
+Art. 12 segg. DELIG; CSC 720.015
+RS 831.40
+RS 420.1
+
+39
+
+720.000
 3
+
 Una deduzione superiore è ammessa per:
 a)
 le spese per il personale direttamente imputabili alla ricerca e allo sviluppo, a
@@ -1935,18 +1987,6 @@ b)
 l'80 per cento delle spese per le attività di ricerca e sviluppo fatturate da terzi.
 4
 Se la persona che ha conferito il mandato di ricerca e sviluppo ha diritto alla relativa deduzione, il mandatario non può farla valere.
-
-1)
-2)
-3)
-
-38
-
-Art. 12 segg. DELIG; CSC 720.015
-RS 831.40
-RS 420.1
-
-720.000
 Art. 81b *
 8. Limitazione dello sgravio fiscale
 1
@@ -1987,6 +2027,10 @@ Le riserve occulte dichiarate sono ammortizzate annualmente mediante l'aliquota
 applicata a fini fiscali agli ammortamenti dei beni interessati.
 4
 Il valore aggiunto generato internamente e dichiarato deve essere ammortizzato entro dieci anni.
+
+40
+
+720.000
 Art. 83 *
 11. Ristrutturazioni *
 1
@@ -1995,12 +2039,7 @@ persona giuridica rimane assoggettata all'imposta in Svizzera e gli elementi fin
 allora determinanti per l'imposta sull'utile vengono ripresi:
 a)
 in caso di trasformazione in un'impresa di persone o in un'altra persona giuridica;
-
-39
-
-720.000
 b)
-
 in caso di divisione o di separazione di una persona giuridica, se vengono trasferiti uno o più esercizi o rami d'attività e nella misura in cui le persone giuri diche che sussistono dopo la scissione continuino un esercizio o un ramo
 d'attività;
 c)
@@ -2030,18 +2069,18 @@ Se riserve occulte vengono trasferite ad un'impresa esente da imposta, l'imposiz
 La società di capitali o società cooperativa che subisce una perdita contabile sulla
 partecipazione a un'altra società di capitali o cooperativa a seguito della ripresa degli
 attivi e dei passivi di quest'ultima non può dedurre fiscalmente tale perdita; un even tuale utile contabile sulla partecipazione è imponibile.
+41
+
+720.000
 Art. 84
 12. Sostituzione di beni *
 1
 In caso di sostituzione di immobilizzi necessari all'azienda, le riserve occulte possono essere trasferite su beni sostitutivi se questi beni sono parimenti necessari
 all'azienda. Rimane salva l'imposizione in caso di sostituzione di immobili con beni
 mobili. *
-40
-
-720.000
 2
-
 È escluso il trasferimento di riserve occulte fuori dalla Svizzera. *
+3
 Se la sostituzione dei beni non viene effettuata nel corso dello stesso esercizio
 commerciale può essere costituito un accantonamento pari all'ammontare delle riserve occulte. L'accantonamento è da utilizzare di regola entro due anni 1) per l'ammortamento del bene sostituito o da stornare a favore del conto profitti e perdite.
 4
@@ -2051,8 +2090,6 @@ all'azienda unicamente come investimento o soltanto tramite il loro reddito. *
 In caso di sostituzione di partecipazioni, le riserve occulte possono essere trasferite
 su una nuova partecipazione se la partecipazione alienata soddisfa i presupposti
 dell'articolo 88a capoverso 1 lettera b. *
-3
-
 Art. 85
 
 13. Prescrizioni speciali per associazioni, fondazioni e investimenti
@@ -2079,25 +2116,23 @@ I capoversi 1 e 2 si applicano anche in caso di trasferimento della sede o dell'
 Le società tassate secondo gli articoli 89-89b del diritto anteriore hanno diritto a
 compensare le perdite solo nella misura in cui risultati positivi sarebbero stati tassati
 come utili. *
+1)
+
+42
+
+Art. 15 DELIG; CSC 720.015
+
+720.000
 Art. 87
 
 II. Calcolo delle imposte
 1. In generale
 1
 L'imposta sull'utile ammonta al 4,5 per cento. *
-
-1)
-
-Art. 15 DELIG; CSC 720.015
-
-41
-
-720.000
 2
-
 Le persone giuridiche che perseguono scopi ideali non sono assoggettate all'imposta sugli utili a condizione che i loro utili imponibili non superino il limite di cui
 all'articolo 66a della legge federale sull'imposta federale diretta del 14 dicembre
-1990 (LIFD)2) e siano esclusivamente e irrevocabilmente destinati a tali scopi. *
+1990 (LIFD)1) e siano esclusivamente e irrevocabilmente destinati a tali scopi. *
 3
 Se una società di capitali o una società cooperativa fa parte di un gruppo internazionale, su richiesta l'aliquota d'imposta viene alzata nella misura necessaria affinché
 insieme all'imposta federale diretta venga raggiunto l'onere fiscale minimo accettato
@@ -2124,22 +2159,32 @@ c) * gli utili di rivalutazioni,
 d) * …
 4
 Il provento da una partecipazione non viene considerato nel calcolo della riduzione, quando un ammortamento legato alla distribuzione degli utili è effettuato su que sta partecipazione a carico dell'utile netto imponibile.
+
+1)
+
+RS 642.11
+
+43
+
+720.000
+5
+
+Riguardo alle società madri delle banche di rilevanza sistemica secondo l'artico lo 7 capoverso 1 della legge federale dell'8 novembre 1934 sulle banche e le casse di
+risparmio (legge sulle banche, LBCR) 1) per il calcolo del ricavato netto secondo il
+capoverso 2 non sono considerati né i costi di finanziamento né i crediti iscritti a bi lancio derivanti dal trasferimento interno al gruppo di risorse, relativi ai prestiti seguenti: *
+a)
+prestiti obbligatoriamente convertibili e prestiti con rinuncia al credito di cui
+all'articolo 11 capoverso 4 LBCR; e
+b)
+strumenti di debito a copertura delle perdite in caso di misure per insolvenza
+ai sensi degli articoli 28-32 LBCR.
 Art. 88a *
 b) Utili in capitale su partecipazioni
 1
 Appartengono al provento da partecipazioni anche gli utili in capitale: *
 a)
 se il ricavo dell'alienazione supera le spese di produzione e
-
-2)
-
-42
-
-RS 642.11
-
-720.000
 b)
-
 se la partecipazione alienata era pari almeno al 10 per cento del capitale azio nario o sociale dell'altra società oppure dava diritto ad almeno il 10 per cento
 degli utili e delle riserve di un'altra società ed era per almeno un anno detenuta
 dalla società di capitali o dalla società cooperativa. Se in seguito ad alienazio ne parziale della partecipazione la percentuale scende al di sotto del 10 per
@@ -2166,6 +2211,13 @@ Art. 89b *
 
 …
 
+1)
+
+44
+
+RS 952.0
+
+720.000
 2.3. IMPOSTA SUL CAPITALE
 Art. 90
 I. Oggetto
@@ -2182,12 +2234,7 @@ sostanza netta calcolata in base alle disposizioni per le persone fisiche.
 Il capitale proprio imponibile di società di capitali e cooperative viene aumentato
 della parte del capitale di terzi che dal punto di vista economico viene considerata
 capitale proprio.
-
-43
-
-720.000
 4
-
 Il capitale proprio imponibile si riduce in misura pari al rapporto tra le partecipa zioni secondo l'articolo 88, i diritti secondo l'articolo 79a e i mutui concessi a società
 del gruppo rispetto agli attivi complessivi. Tale riduzione non viene concessa a società con tassazione del capitale secondo l'articolo 92. *
 Art. 90a *
@@ -2222,6 +2269,10 @@ f)
 5,7 ‰ per l'importo rimanente.
 3
 Dal capitale o dalla sostanza netta delle persone giuridiche di cui all'articolo 87 capoverso 2 vengono detratti 100 000 franchi. *
+
+45
+
+720.000
 Art. 92
 2. Società senza attività commerciale *
 1
@@ -2239,9 +2290,6 @@ L'imposta cantonale semplice ammonta allo 0,05 per mille, tuttavia almeno a
 3
 …*
 
-44
-
-720.000
 2.4. IMPOSTA MINIMA
 Art. 93 *
 
@@ -2274,7 +2322,12 @@ L'imposta sull'utile è calcolata in base all'utile netto conseguito nel periodo
 2
 L'imposta sul capitale è calcolata in base alla situazione alla fine dell'esercizio
 commerciale. *
+
+46
+
+720.000
 3
+
 Se un esercizio commerciale comprende più o meno 12 mesi:
 a) * …
 b) * l'imposta sul capitale viene calcolata per la durata effettiva del periodo fiscale.
@@ -2286,9 +2339,6 @@ netto dell'ultimo esercizio commerciale. *
 5
 Se mutano le condizioni determinanti per la ripartizione fiscale intercantonale o internazionale, per la data del mutamento va effettuata una tassazione intermedia.
 
-45
-
-720.000
 2.6. COMUNI *
 Art. 97a' *
 III. Assegnazione dei mezzi
@@ -2324,6 +2374,10 @@ I. Principio
 1
 Per le Chiese riconosciute dallo Stato il Cantone riscuote l'imposta di culto
 sull'imposta sull'utile e sul capitale.
+
+47
+
+720.000
 Art. 97f *
 II. Obbligo fiscale
 1
@@ -2341,10 +2395,6 @@ La tassazione e la riscossione vengono eseguite dall'Amministrazione cantonale
 delle imposte insieme all'imposta cantonale.
 3
 …*
-
-46
-
-720.000
 Art. 97h *
 IV. Assegnazione dei mezzi
 1
@@ -2361,41 +2411,63 @@ a) Senza permesso di residenza o con domicilio all'estero
 Sono soggetti all'imposizione alla fonte:
 a) * i lavoratori stranieri senza un permesso di residenza della polizia degli stranieri, che hanno domicilio o dimora fiscale nel Cantone, per le loro entrate derivanti da attività lucrativa dipendente nonché per ogni reddito sostitutivo. Sono
 fatte salve le entrate tassate secondo l'articolo 99a;
-b)
-i lavoratori domiciliati all'estero, che nel Cantone svolgono attività lucrativa
+b) * i lavoratori domiciliati all'estero che nel Cantone svolgono un'attività lucrativa
 dipendente per breve tempo oppure quali frontalieri o pendolari settimanali,
-per le entrate dalla loro attività e per ogni reddito sostitutivo;
-c)
-i lavoratori domiciliati all'estero che percepiscono un salario o altre indennità
+per le entrate dalla loro attività e per ogni reddito sostitutivo. Sono fatti salvi i
+proventi tassati secondo l'articolo 99a;
+c) * i lavoratori domiciliati all'estero che percepiscono un salario o altre indennità
 per lavoro nei trasporti internazionali per acqua, aria o terra da datori di lavoro
-con sede o stabilimento d'impresa nel Cantone.
+con sede o stabilimento d'impresa nel Cantone; fa eccezione l'imposizione dei
+marittimi per il lavoro a bordo di una nave d'alto mare.
 2
 I coniugi che vivono in costanza di matrimonio di diritto o di fatto sono tassati nella procedura ordinaria, se uno di essi possiede la cittadinanza svizzera o il permesso
 di residenza. *
+
+48
+
+720.000
 Art. 99
 b) Calcolo dell'imposta
 1
-L'imposta è calcolata sulle entrate lorde in ragione dei tassi fiscali validi per il calcolo dell'imposta sul reddito delle persone fisiche e si estende a tutti i proventi da attività lucrativa dipendente, compresi i redditi accessori, i vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore e le prestazioni in natura, come pure
-ai proventi compensativi. *
+La ritenuta alla fonte è calcolata sui proventi lordi in ragione dei tassi fiscali validi
+per il calcolo dell'imposta sul reddito delle persone fisiche; essa comprende le imposte federali, cantonali e comunali nonché le imposte delle Chiese riconosciute dallo
+Stato e dei comuni parrocchiali. *
+1bis
+Sono imponibili: *
+a)
+le entrate derivanti da attività lucrativa dipendente secondo l'articolo 98 capoverso 1, i redditi accessori come vantaggi valutabili in denaro risultanti da partecipazioni di collaboratore e le prestazioni in natura, tuttavia non le spese di
+formazione e perfezionamento professionali sostenute dal datore di lavoro di
+cui all'articolo 17 capoverso 2; e
+b)
+proventi compensativi.
 2
 Le prestazioni in natura e le mance vengono valutate in base alle aliquote valide
 per l'assicurazione federale vecchiaia e superstiti.
 3
 Nel determinare le tariffe fiscali si tiene conto della situazione familiare (art. 39),
 degli importi globali per le spese professionali (art. 31), dei premi d'assicurazione
-(art. 36 lett. d, e ed h), nonché delle deduzioni per gli oneri familiari
-(art. 38 cpv. 1 lett. d). *
+(art. 36 lett. d, lett. e e lett. h), nonché delle deduzioni per gli oneri familiari
+(art. 38 cpv. 1 lett. d). L'Amministrazione delle imposte pubblica i singoli importi
+globali. *
 4
 L'imposta per coniugi viventi in costanza di matrimonio ed esercitanti entrambi attività lucrativa viene calcolata in base a una tariffa dei doppi redditi coniugali che
 tiene conto del secondo reddito, il quale aumenta la progressione, degli importi globali e delle deduzioni ai sensi del capoverso 3, nonché della detrazione per doppio
 reddito coniugale (articolo 38 lettera b). *
-47
+5
+…*
+5bis
+Sono applicabili i criteri definiti dall'Amministrazione federale delle contribuzioni in virtù dell'articolo 33 capoverso 4 della legge federale sull'armonizzazione delle
+imposte dirette dei Cantoni e dei Comuni1) riguardo alla considerazione delle tredicesime mensilità, delle gratifiche, dell'occupazione irregolare, del lavoro rimunerato
+su base oraria, del reddito derivante da un'attività lucrativa a tempo parziale o accessoria e degli elementi determinanti l'aliquota nonché regole inerenti il cambiamento
+di tariffa, l'adeguamento o la correzione retroattivi dei salari e prestazioni fornite prima dell'inizio o dopo il termine dell'impiego. *
+
+1)
+
+RS 642.14
+
+49
 
 720.000
-5
-
-…*
-
 Art. 99a *
 c) Procedura di conteggio semplificata
 1
@@ -2410,7 +2482,7 @@ percentuali per raggiungere un'aliquota d'imposta unitaria in tutta la Svizzera.
 Il debitore della prestazione imponibile è tenuto a consegnare periodicamente le
 imposte alla competente cassa di compensazione AVS. Esso risponde per il versamento dell'imposta. Si applica per analogia l'articolo 37a LIFD3).
 Art. 100
-2. Artisti e sportivi
+2. Artisti, sportivi e conferenzieri *
 1
 I professionisti dello spettacolo residenti all'estero quali i musicisti, gli attori nonché gli sportivi e i conferenzieri vengono imposti alla fonte per le entrate dalla loro
 attività personale nel Cantone e per altre indennità ad essa congiunte. *
@@ -2422,30 +2494,37 @@ L'organizzatore dello spettacolo nel Cantone risponde solidalmente dell'imposta.
 Le imposte per il Cantone e i comuni ammontano per ognuno al 6 per cento dei
 proventi imponibili. *
 5
-Sono considerati proventi imponibili le entrate lorde, comprensive di redditi accessori e indennità, fatta deduzione dei costi di conseguimento. *
+Sono considerati proventi imponibili i proventi lordi, comprensivi di redditi accessori e indennità, fatta deduzione dei costi di conseguimento. Questi ultimi ammontano: *
+a) * al 50 per cento dei proventi lordi per gli artisti;
+b) * al 20 per cento dei proventi lordi per gli sportivi e i conferenzieri.
+6
+L'imposta alla fonte non viene riscossa se i proventi lordi non raggiungono
+l'ammontare stabilito dal Dipartimento federale delle finanze in virtù dell'articolo 92 capoverso 5 della legge federale sull'imposta federale diretta 4). *
 Art. 101
 3. Consiglieri d'amministrazione
 1
 I membri residenti all'estero dell'amministrazione o della direzione di persone giuridiche con sede o amministrazione effettiva nel Cantone vengono imposti alla fonte
 per i tantième, i gettoni di presenza, le indennità fisse, i vantaggi valutabili in denaro
-risultanti da partecipazioni di collaboratore e simili rimunerazioni percepite. *
-2
-I membri residenti all'estero dell'amministrazione o della direzione di imprese estere, che conducono nel Cantone stabilimenti d'impresa o aziende commerciali, vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità fisse, i vantag gi valutabili in denaro risultanti da partecipazioni di collaboratore e simili rimunerazioni versate a carico degli stabilimenti d'impresa o delle aziende. *
+risultanti da partecipazioni di collaboratore e simili rimunerazioni percepite. Lo stesso vale se tali rimunerazioni sono versate a un terzo. *
 1)
 
 2)
 3)
+4)
 
-48
+50
 
 Legge federale concernente i provvedimenti in materia di lotta contro il lavoro nero del 17
 giugno 2005 (LLN; SR 822.41)
 Art. 45a DELIG; CSC 720.015
 Legge federale sull'imposta federale diretta del 14 dicembre 1990 (LIFD; RS 642.11)
+RS 642.11
 
 720.000
-3
+2
 
+I membri residenti all'estero dell'amministrazione o della direzione di imprese estere, che conducono nel Cantone stabilimenti d'impresa o aziende commerciali, vengono imposti alla fonte per i tantième, i gettoni di presenza, le indennità fisse, i vantag gi valutabili in denaro risultanti da partecipazioni di collaboratore e simili rimunerazioni versate a carico degli stabilimenti d'impresa o delle aziende. *
+3
 Le imposte per il Cantone e i comuni ammontano per ognuno al 10 per cento delle
 entrate lorde. *
 Art. 102 *
@@ -2481,94 +2560,170 @@ vantaggio valutabile in denaro.
 Art. 104
 II. Collaborazione del debitore della prestazione imponibile
 1
-Il debitore della prestazione imponibile riceve una provvigione di riscossione del
-tre per cento delle imposte conteggiate in caso di conteggio elettronico e del due per
-cento in caso di conteggio cartaceo e in cambio è tenuto a: *
+Il debitore della prestazione imponibile è tenuto a: *
 a)
 ritenere sui versamenti in contanti l'importo fiscale dovuto e in caso di altre
 prestazioni (in particolare prestazioni in natura e mance) riscuotere l'imposta
 dovuta dal creditore della prestazione,
+
+51
+
+720.000
 b) * compilare per il contribuente una distinta o una ricevuta della deduzione fiscale effettuata,
 c)
 trasmettere periodicamente all'Amministrazione cantonale delle imposte secondo le istruzioni della stessa le imposte ritenute o riscosse, fare i conti con
 essa e darle visione di tutti i documenti per il controllo della riscossione,
-49
-
-720.000
 d) * notificare all'autorità fiscale competente le persone soggette all'imposta alla
 fonte, entro 8 giorni dall'avvio dell'attività determinante l'imposta,
 e) * versare la quota proporzionale dell'imposta sulle opzioni di collaboratore esercitate all'estero; il datore di lavoro deve la quota proporzionale dell'imposta
 anche se il vantaggio valutabile in denaro è versato da una società estera del
 gruppo.
 2
-La deduzione fiscale va fatta anche se il contribuente è assoggettato all'imposta in
-un altro cantone. *
+La ritenuta alla fonte va fatta anche se il contribuente è assoggettato all'imposta in
+un altro Cantone. *
 3
 Il debitore della prestazione imponibile risponde del pagamento dell'imposta alla
 fonte.
+3bis
+Il debitore della prestazione imponibile riceve una provvigione di riscossione del
+due per cento dell'importo complessivo dell'imposta alla fonte in caso di conteggio
+elettronico e dell'uno per cento in caso di conteggio cartaceo. Per le prestazioni in
+capitale la provvigione di riscossione è pari all'uno per cento dell'ammontare complessivo dell'imposta alla fonte, ma al massimo a 50 franchi per ogni prestazione in
+capitale per quanto concerne l'imposta alla fonte di Confederazione, Cantone, Comune e di culto. *
 4
 L'Amministrazione cantonale delle imposte può esigere del tutto o in parte le prov vigioni di riscossione trattenute dal debitore della prestazione imponibile, se egli non
 adempie o non adempie in modo sufficiente i suoi obblighi di partecipazione conformemente al capoverso 1. *
-Art. 105
+Art. 105 *
+Art. 105a *
+
+…
 
 III. Riserva della tassazione ordinaria
-1. Tassazione ordinaria complementare
+1. Domicilio in Svizzera
+a) Tassazione ordinaria ulteriore obbligatoria *
 1
-Le persone soggette all'imposta alla fonte giusta l'articolo 98 capoverso 1 lettera a)
-o l'articolo 99a vengono tassate per il reddito non soggetto a deduzione fiscale alla
-fonte nonché per la loro sostanza nella procedura ordinaria. Per contribuenti di cui
-all'articolo 98 capoverso 1 lettera a fa stato per analogia l'articolo 9. *
-2
-…*
-3
-…*
-Art. 105a * 2. Tassazione ordinaria successiva
-1
-Se le entrate lorde soggette a deduzione fiscale alla fonte di una persona tassata secondo l'articolo 98 capoverso 1 lettera a) superano in un anno civile l'importo fissato
-dal Governo, viene effettuata una tassazione successiva per il reddito e la sostanza
-complessivi. L'imposta dedotta alla fonte viene computata senza l'aggiunta degli interessi; le imposte riscosse in eccedenza vengono rimborsate senza interessi.
+Le persone assoggettate all'imposta alla fonte conformemente all'articolo 98 capoverso 1 lettera a sono tassate secondo la procedura ordinaria ulteriore se: *
+a) * il loro reddito lordo nel corso di un anno fiscale raggiunge o supera l'importo
+stabilito dal Dipartimento federale delle finanze in virtù dell'articolo 33a capoverso 2 della legge federale sull'armonizzazione delle imposte dirette dei Cantoni e dei Comuni1); o
+b) * dispongono di sostanza e di proventi non imponibili alla fonte.
 2
 Se l'assoggettamento nel Cantone non è durato un anno civile intero, fanno stato le
 entrate lorde tassate alla fonte e convertite su dodici mesi.
-3
-Negli anni seguenti fino al termine dell'assoggettamento all'imposta alla fonte viene eseguita una tassazione posticipata per il reddito e la sostanza complessivi anche
-nel caso in cui l'importo stabilito dal Governo sia inferiore.
-4
-Le persone tassate secondo l'articolo 98 capoverso 1 lettera a, nonché i quasi residenti secondo l'articolo 98 capoverso 1 lettera b possono richiedere la concessione di
-deduzioni non considerate nelle tariffe. Il Governo fissa le deduzioni per le quali è
-possibile una correzione della tariffa. *
-5
-La correzione della tariffa e la tassazione ordinaria successiva possono essere chieste al massimo fino alla fine di marzo dell'anno successivo all'anno fiscale. *
+1)
 
-50
+52
+
+RS 642.14
 
 720.000
-6
-
-Se richiesto dalla giurisprudenza o da accordi internazionali il Governo può estendere la tassazione ordinaria successiva e la correzione della tariffa ad altre persone
-soggette all'imposta alla fonte. *
-Art. 105b *
-
-IV. Rapporti intercantonali
-1. Contribuenti extracantonali
-1
-Se il contribuente, per il quale il debitore della prestazione imponibile con domicilio, sede o stabilimento d'impresa nel Cantone ha effettuato la deduzione fiscale, non
-è soggetto all'obbligo fiscale nel Cantone, l'autorità fiscale cantonale bonifica le imposte pagate alla competente autorità fiscale del cantone autorizzato all'imposizione.
-2
-Se una persona fisica assoggettata all'imposta secondo l'articolo 98 capoverso 1 lettera a) e capoverso 2, nonché gli articoli 99 e 105a della legge trasferisce il proprio
-domicilio o la propria dimora all'interno della Svizzera, il cantone di domicilio o di
-dimora interessato ha diritto di tassarla proporzionalmente alla durata dell'assoggettamento. *
-Art. 105c * 2. Debitori extracantonali
-1
-I contribuenti imponibili in misura illimitata o limitata nel Cantone, per i quali un
-debitore extracantonale della prestazione imponibile ha effettuato la deduzione fiscale, sono soggetti all'obbligo dell'imposta alla fonte secondo la presente legge.
-2
-L'imposta dedotta e versata dal debitore extracantonale viene computata senza interessi a quella dovuta secondo la presente legge.
 3
-Le imposte riscosse in eccedenza vengono restituite senza interessi al contribuente;
-le imposte riscosse in misura insufficiente vengono incassate presso quest'ultimo
-senza interessi.
-Art. 105d * V. Quote dei comuni e dei comuni parrocchiali
+
+È tassato secondo la procedura ordinaria ulteriore anche il coniuge che vive in comunione domestica con una persona di cui al capoverso 1. *
+4
+Le persone che dispongono di sostanza e di proventi secondo il capoverso 1 lettera b devono chiedere la dichiarazione d'imposta all'Amministrazione cantonale delle
+imposte entro il 31 marzo dell'anno successivo al corrispondente anno fiscale. *
+5
+La tassazione ordinaria ulteriore si applica fino al termine dell'assoggettamento
+all'imposta alla fonte. *
+6
+L'imposta trattenuta alla fonte è computata senza interessi. *
+Art. 105abis * b) Tassazione ordinaria ulteriore su richiesta
+1
+Le persone assoggettate all'imposta alla fonte conformemente all'articolo 98 capoverso 1 lettera a e che non soddisfano nessuna delle condizioni di cui all'articolo 105a capoverso 1 sono tassate secondo la procedura ordinaria ulteriore su richiesta.
+2
+La richiesta concerne anche il coniuge non separato legalmente o di fatto del ri chiedente.
+3
+La richiesta deve essere presentata all'Amministrazione cantonale delle imposte entro il 31 marzo dell'anno successivo al corrispondente anno fiscale. Per le persone
+che lasciano la Svizzera il termine per la presentazione della richiesta scade al momento della notificazione della loro partenza.
+4
+Se la tassazione ordinaria ulteriore non è richiesta, l'imposta alla fonte sostituisce le
+imposte federali, cantonali, comunali e di culto sul reddito da attività lucrativa calcolate secondo la procedura ordinaria. Successivamente non sono concesse altre deduzioni supplementari.
+5
+È applicabile l'articolo 105a capoverso 5 e capoverso 6.
+Art. 105ater * 2. Domicilio all'estero
+a) Tassazione ordinaria ulteriore su richiesta
+1
+Le persone assoggettate all'imposta alla fonte secondo l'articolo 98 capoverso 1 lettera b o lettera c possono, entro il 31 marzo dell'anno successivo al corrispondente
+anno fiscale, richiedere una tassazione ordinaria ulteriore per ogni periodo fiscale se:
+a)
+la parte preponderante dei loro proventi mondiali, compresi i proventi del coniuge, è imponibile in Svizzera;
+b)
+la loro situazione è paragonabile a quella di un contribuente domiciliato in
+Svizzera; o
+c)
+siffatta tassazione è necessaria per far valere deduzioni previste in convenzioni intese ad evitare la doppia imposizione.
+2
+L'imposta trattenuta alla fonte è computata senza interessi.
+3
+Il Dipartimento federale delle finanze precisa, in collaborazione con i Cantoni, le
+condizioni menzionate nel capoverso 1 e disciplina la procedura.
+
+53
+
+720.000
+Art. 105aquater *
+b) Tassazione ordinaria ulteriore d'ufficio
+1
+In situazioni estreme, in particolare per quanto concerne le deduzioni forfettarie
+computate nell'aliquota dell'imposta alla fonte, l'Amministrazione cantonale delle
+imposte può procedere a una tassazione ordinaria ulteriore d'ufficio a favore o a sfavore del contribuente.
+2
+L'imposta trattenuta alla fonte è computata senza interessi.
+3
+Il Dipartimento federale delle finanze disciplina le condizioni di cui al capoverso 1
+in collaborazione con i Cantoni.
+Art. 105aquinquies *
+c) Imposta considerata
+1
+Se non avviene nessuna tassazione ordinaria ulteriore secondo l'articolo 105ater o
+l'articolo105aquater, l'imposta alla fonte sostituisce le imposte federali, cantonali, comunali, delle Chiese riconosciute dallo Stato e dei comuni parrocchiali riscosse sul
+reddito da attività lucrativa secondo la procedura ordinaria. Successivamente non
+sono concesse altre deduzioni supplementari.
+Art. 105b * IV. Competenza territoriale *
+1
+Il debitore della prestazione imponibile calcola e riscuote l'imposta alla fonte come
+segue: *
+a) * per i lavoratori di cui all'articolo 98 capoverso 1 lettera a: secondo il diritto del
+Cantone in cui il lavoratore ha il domicilio o la dimora fiscale alla scadenza
+della prestazione imponibile;
+b) * per le persone di cui all'articolo 98 capoverso 1 lettera b e lettera c nonché
+all'articolo 101 - articolo 103a: secondo il diritto del Cantone in cui il debitore
+della prestazione imponibile ha il domicilio o la dimora fiscale oppure la sede
+o l'amministrazione alla scadenza della prestazione imponibile; se la prestazione imponibile è versata da uno stabilimento d'impresa situato in un altro
+Cantone o dallo stabilimento di un'impresa senza sede o amministrazione effettiva in Svizzera, il calcolo e la riscossione dell'imposta alla fonte si fondano
+sul diritto del Cantone in cui è situato lo stabilimento d'impresa;
+c) * per le persone di cui all'articolo 100: secondo il diritto del Cantone in cui gli
+artisti, gli sportivi o i conferenzieri esercitano la loro attività.
+2
+Se il lavoratore di cui all'articolo 98 capoverso 1 lettera b è un dimorante settimanale, si applica per analogia il capoverso 1 lettera a. *
+3
+Il debitore della prestazione imponibile versa l'imposta alla fonte al Cantone competente secondo il capoverso 1. *
+4
+Per la tassazione ordinaria ulteriore è competente: *
+a)
+per i lavoratori di cui al capoverso 1 lettera a: il Cantone in cui il contribuente
+aveva il domicilio o la dimora fiscale alla fine del periodo fiscale o dell'assoggettamento;
+
+54
+
+720.000
+b)
+c)
+
+per le persone di cui al capoverso 1 lettera b: il Cantone in cui il contribuente
+esercitava l'attività lucrativa alla fine del periodo fiscale o dell'assoggettamento;
+per i lavoratori di cui al capoverso 2: il Cantone in cui il contribuente era dimorante settimanale alla fine del periodo fiscale o dell'assoggettamento.
+
+Art. 105c * V. Relazioni intercantonali *
+1
+Il Cantone competente secondo l'articolo 105b capoverso 4 ha diritto a eventuali
+importi di imposta alla fonte versati ad altri Cantoni durante l'anno civile. Le imposte riscosse in eccesso sono restituite al lavoratore senza interessi; è invece chiesto il
+pagamento senza interessi di quelle non ancora versate. *
+2
+I Cantoni si prestano gratuitamente assistenza amministrativa e giudiziaria per la riscossione dell'imposta alla fonte. *
+3
+…*
+Art. 105d * VI. Quote dei comuni e dei comuni parrocchiali *
 1
 Le quote dei comuni contenute nella deduzione fiscale vengono assegnate al comune in cui all'atto della scadenza della prestazione imponibile:
 a)
@@ -2583,20 +2738,26 @@ la persona giuridica o l'impresa estera, nella cui amministrazione o direzione �
 attivo un contribuente domiciliato all'estero, ha sede o stabilimento d'impresa;
 e)
 è situato il fondo su cui è garantito da pegno immobiliare o manuale un credito di un creditore o usufruttuario domiciliato all'estero.
+1bis
+Se il lavoratore di cui all'articolo 98 capoverso 1 lettera b è un dimorante settimanale, si applica per analogia il capoverso 1 lettera a. *
 2
 Le quote comunali delle imposte sulle prestazioni di previdenza vengono ripartite
 fra i comuni politici secondo il numero degli abitanti alla fine dell'anno precedente
 in base alla statistica federale annuale della popolazione.
-51
-
-720.000
 3
-
 Per la suddivisione tra i comuni parrocchiali e le Chiese di Stato si applica per analogia il capoverso 1. *
 4
 Il Governo disciplina la suddivisione delle imposte riscosse secondo la procedura
 di conteggio semplificata di cui all'articolo 99a1). *
-Art. 105e * VI. Comuni, Chiese riconosciute dallo Stato, comuni parrocchiali
+
+1)
+
+Art. 45a DELIG; CSC 720.015
+
+55
+
+720.000
+Art. 105e * VII. Comuni, Chiese riconosciute dallo Stato, comuni parrocchiali *
 1
 Le imposte alla fonte riscosse per i comuni, rispettivamente per le Chiese riconosciute dallo Stato e i loro comuni parrocchiali, dedotto l'indennizzo netto secondo
 l'articolo 165a e l'articolo 171 capoverso 2 lettera b, vengono trasmesse agli enti
@@ -2606,74 +2767,102 @@ L'attribuzione ai comuni avviene secondo i principi del diritto intercantonale s
 doppia imposizione. Le quote parti vengono accreditate periodicamente sul conto
 corrente del comune.
 
-5. Imposta sulle successioni e sulle donazioni *
+5. Imposta sull'eredità e sulle donazioni *
 Art. 106
 
 I. Oggetto dell'imposta
-1. Imposta sulle successioni *
+1. Imposta sull'eredità *
 1
-Sono soggetti all'imposta sulle successioni per la devoluzione per successione della
-sostanza netta del testatore specialmente: *
-a)
-la devoluzione di sostanza per successione in forza di legge, di contratto successorio o di successione testamentaria,
-b)
-l'anticipo sulla futura eredità,
-c)
-l'assegnazione per atto tra vivi allo scopo di fine ereditaria,
-d)
-la trasmissione di sostanza in seguito a donazione in caso di morte,
+Sono soggette all'imposta sull'eredità tutte le devoluzioni di sostanza (quote ereditarie e assegnazioni) in virtù del diritto successorio legale o in base a una disposizione a causa di morte. *
+a) * …
+b) * …
+c) * …
+d) * …
 e) * …
-f) * l'acquisizione di tacitamenti in capitale provenienti da assicurazione e da responsabilità civile che maturano in seguito al decesso, nella misura in cui ciò
-non venga tassato quale reddito,
-g)
-la devoluzione di sostanza in seguito a un contratto di vitalizio, ove la prestazione del costituente superi quella del debitore del vitalizio.
+f) * …
+g) * …
+2
+Sono imponibili in particolare le assegnazioni a seguito di istituzione d'erede o legato, donazione in caso di morte, costituzione di fondazioni fiscalmente riconosciute
+o trust e assegnazioni a fondazioni o a trust esistenti in caso di morte nonché a seguito di una sostituzione fedecommissaria. *
+3
+Assegnazioni di prestazioni assicurative che divengono dovute al momento del decesso o dopo il decesso del testatore sono soggette all'imposta sull'eredità, per quanto esse non vengano assoggettate quale reddito. *
 Art. 106a * 2. Imposta sulle donazioni
 1
 È soggetta all'imposta sulle donazioni, indipendentemente dall'intenzione di donare, ogni assegnazione volontaria fra i vivi mediante la quale qualcuno arricchisce un
 altro con i propri beni senza controprestazione corrispondente.
 2
-Si considerano donazioni anche:
-a)
-le assegnazioni fra vivi secondo accordo di reciprocità, quando la prestazione
-dell'uno sia evidentemente sproporzionata alla prestazione dell'altro;
-1)
-
-52
-
-Art. 45a DELIG; CSC 720.015
+Risultano imponibili in particolare donazioni tra vivi, anticipi sull'eredità a titolo di
+computo dell'eredità futura, assegnazioni secondo contratto, per quanto le prestazioni reciproche presentino una sproporzione evidente, nonché assegnazioni per la costituzione di fondazioni fiscalmente riconosciute o di trust oppure a fondazioni o a
+trust esistenti. *
+a) * …
+56
 
 720.000
-b)
-c)
-
-l'assegnazione a terzi di versamenti di capitale proveniente da assicurazione,
-se il tacitamento matura durante la vita dell'assicurato;
-l'assegnazione di beni patrimoniali per atto fra vivi destinata a uno speciale
-scopo.
-
-Art. 107
-II. Assoggettamento
-1
-Il beneficiario dell'assegnazione è soggetto all'obbligo fiscale, se:
-a)
-il testatore al momento del decesso aveva domicilio o dimora fiscale nel Can tone;
-b)
-la successione è stata aperta nel Cantone;
-c) * la persona assegnante aveva domicilio o dimora fiscale nel Cantone al momento del versamento dell'assegnazione;
-d) * …
-e) * la sostanza immobile situata nel Cantone o i diritti reali su di essa fanno parte
-della successione rispettivamente vengono trasferiti nella successione;
-f)
-viene trasferita sostanza mobile situata nel Cantone, la quale in base ad accor do bilaterale viene assegnata per l'imposizione allo Stato sede dello stabilimento d'impresa oppure allo Stato del luogo di situazione della cosa.
-2
-Il coniuge superstite, i discendenti e il concubino sono esenti dall'imposta. I figliastri e i figli affiliati sono equiparati ai discendenti. *
+b) * …
+c) * …
 3
-L'assegnazione di sostanza ad una fondazione con irrevocabile beneficio della persona assegnante o delle persone secondo il capoverso 2 è equiparata all'assegnazione
-diretta a questi beneficiari. *
+Assegnazioni di prestazioni assicurative che divengono dovute quando il donatore
+è ancora in vita sono soggette all'imposta sulle donazioni, per quanto esse non vengano assoggettate quale reddito. *
+Art. 107
+
+II. Assoggettamento
+1. In generale *
+1
+L'obbligo fiscale sussiste se: *
+a) * il testatore aveva il proprio ultimo domicilio nel Cantone;
+b) * il donatore al momento dell'assegnazione ha il proprio domicilio nel Cantone;
+c) * sono oggetto di devoluzione fondi situati nel Cantone o diritti relativi a tali
+fondi.
+d) * …
+e) * …
+f) * …
+2
+Nel contesto internazionale l'obbligo fiscale sussiste inoltre quando sostanza mobile imponibile nel Cantone è oggetto di devoluzione. *
+3
+…*
 4
-In caso di sostituzione fedecommissaria la successione viene tassata se l'erede istituito o l'erede sostituito è soggetto all'obbligo fiscale. *
+…*
+Art. 107a * 2. Soggetto fiscale
+1
+Il destinatario dell'assegnazione è soggetto all'obbligo fiscale (erede, legatario, donatario, beneficiario o altro avente diritto).
+2
+In caso di assegnazioni da usufrutti, altri diritti di godimento o da prestazioni ricorrenti è l'usufruttuario o il destinatario della prestazione a essere soggetto all'obbligo
+fiscale.
+3
+In caso di assegnazioni a una società di capitali o a una cooperativa è il proprietario
+della partecipazione a essere soggetto all'obbligo fiscale.
+4
+In caso di una sostituzione fedecommissaria sia l'erede istituito, sia l'erede sostitui to sono soggetti all'obbligo fiscale.
+Art. 107b * 3. Esenzione fiscale
+1
+Sono esenti dall'assoggettamento:
+a)
+i coniugi e i concubini;
+b)
+i discendenti, i figliastri e i figli affiliati e i discendenti non comuni di coniugi
+e concubini nonché i loro rispettivi discendenti;
+c)
+i genitori, il patrigno e la matrigna e i genitori affilianti;
+d)
+le persone giuridiche secondo l'articolo 78 con sede nel Cantone, per quanto la
+sostanza assegnata serva allo scopo privilegiato fiscalmente e non possa essere
+sottratta allo stesso;
+57
+
+720.000
+e)
+
+le persone giuridiche di fuori Cantone ai sensi dell'articolo 78 se previsto dal
+diritto federale o per quanto l'altro Cantone accordi la reciprocità o esista un
+accordo di reciprocità con un altro Stato.
+2
+Il Governo può estendere l'esenzione fiscale a beneficiari fuori Cantone, se e nella
+misura in cui l'altro Cantone o Stato accordi la reciprocità.
+3
+Fondazioni fiscalmente riconosciute e trust con irrevocabile beneficio della persona
+assegnante oppure di persone esenti dall'imposizione sono esentate dall'obbligo fiscale.
 Art. 108
-III. Momento dell'imposizione
+III. Diritto all'imposta *
 1
 Il diritto all'imposta sorge al momento del trasferimento della sostanza, rispettivamente dell'assegnazione. *
 2
@@ -2687,17 +2876,14 @@ Art. 109 *
 IV. Computo dell'imposta
 1. Base di calcolo
 1
-L'imposta viene calcolata in base al valore dell'intera sostanza netta indivisa, rispettivamente assegnata.
+L'imposizione viene calcolata sulla base del valore della sostanza netta oggetto di
+trasferimento al momento della devoluzione della sostanza. *
 2
-È determinante la situazione al momento del decesso, rispettivamente dell'assegnazione.
-
-53
-
-720.000
+…*
 Art. 110
 
-2. Computo oggettivo
-a) Attivi
+2. Attivi
+a) Principio *
 1
 Gli attivi vengono valutati al loro valore venale.
 2
@@ -2718,44 +2904,48 @@ in continuazione vengono valutati in base all'articolo 59 capoverso 2. *
 Se i fondi valutati in base al capoverso 2 lettera b vengono sottratti entro dieci anni
 all'utilizzo agricolo o forestale, nella procedura di ricupero d'imposta la tassazione
 avviene al valore venale. *
+
+58
+
+720.000
 Art. 111
-b) Passivi
+b) Casi particolari *
 1
-Vengono dedotti i debiti del testatore e i debiti trasferiti con l'assegnazione al beneficiario. Impegni eventuali, come quelli solidali e da fideiussione, sono deducibili
-solo nella misura in cui gli eredi ne debbano rispondere. *
+L'Amministrazione delle imposte e il contribuente possono chiedere una nuova stima per fondi. *
 2
-Gli usufrutti, i diritti d'abitazione, altri diritti di godimento e gli obblighi di presta zione ricorrenti, se esistenti sia prima che dopo il decesso del testatore, vengono calcolati al loro valore capitalizzato.
+Usufrutti, altri diritti di godimento, rendite e altre prestazioni ricorrenti vengono
+valutati secondo il loro valore capitalizzato. *
 3
-In caso di assoggettamento parziale i passivi si conteggiano pro rata.
+In caso di una sostituzione fedecommissaria che non si limita alla parte residua, la
+sostanza che viene devoluta all'erede istituito viene valutata al valore capitalizzato
+dell'eredità istituita. *
+4
+In caso di devoluzioni di sostanza da un contratto assicurativo, ai fini della valutazione risulta determinante il valore di riscatto o la prestazione assicurativa erogata. *
+5
+Se l'imposta sull'eredità viene addebitata alla massa successoria oppure se l'imposta
+sulle donazioni viene assunta dal donatore, l'assegnazione imponibile aumenta
+dell'importo d'imposta corrispondente. *
 Art. 112
 3. Deduzioni
 1
-Per il calcolo dell'imposta sulle successioni vengono dedotti dalla sostanza netta: *
-a)
-le spese di sepoltura usuali nella località;
-b)
-i prelevamenti per figli in fase di istruzione e colpiti da infermità ai sensi
-dell'articolo 631 capoverso 2 CC;
-c)
-i compensi per la contribuzione alle spese e dei lavori domestici di figli e abiatici;
-d)
-le spese di mantenimento, nell'economia domestica del defunto, ai sensi
-dell'articolo 606 CC.
+Per il calcolo dell'imposta vengono dedotti: *
+a) * debiti trasferiti con l'eredità o l'assegnazione tra vivi;
+b) * usufrutti, diritti d'abitazione, altri diritti di godimento e obblighi di prestazione
+ricorrenti ed esistenti prima del decesso del testatore o gravanti l'oggetto
+dell'imposta sulle donazioni;
+c) * spese di sepoltura e di manutenzione della tomba usuali nella località;
+d) * spese per l'esecuzione della successione nonché spese dell'esecuzione testamentaria e della divisione ereditaria;
+e) * spese giudiziarie e di avvocato per azioni di nullità, di riduzione o per petizioni d'eredità.
 2
 In caso di assoggettamento parziale le deduzioni si fanno pro rata.
-
-54
-
-720.000
 Art. 113
 4. Assegnazioni esenti da imposta
 1
-Le assegnazioni a persone giuridiche giusta l'articolo 78 che hanno sede nel Cantone sono esenti da imposta nella misura in cui la sostanza assegnata serva allo scopo
-privilegiato fiscalmente e non possa essere sottratta allo stesso.
+…*
 2
-Il Governo può estendere l'esenzione dall'imposta sulle successioni anche a beneficiari di fuori Cantone, se e nella misura in cui l'altro cantone o Stato accordi la reciprocità.
+…*
 3
-Sono esenti da imposta anche: *
+Sono esenti da imposta: *
 a)
 le usuali prestazioni necessarie al sostentamento e alla formazione;
 b)
@@ -2772,18 +2962,25 @@ V. Calcolo dell'imposta
 Nel calcolo dell'imposta vengono dedotti:
 a)
 dalle assegnazioni a persone bisognose: fr. 14 000.–;
-b)
-dalle assegnazioni a un genitore: fr. 100 000.–;
+59
+
+720.000
+b) * …
 c)
 da ogni altra assegnazione: fr. 7000.–.
 2
 In caso di assoggettamento parziale le deduzioni vengono concesse pro rata.
 3
-L'imposta ammonta al 10 per cento.
+L'imposta ammonta: *
+a) * al 5 per cento per beneficiari della stirpe dei genitori;
+b) * al 15 per cento per gli altri beneficiari.
+3bis
+Ai fini dell'attribuzione alla stirpe dei genitori, i figliastri e i figli affiliati e i di scendenti non comuni di coniugi e concubini nonché i loro rispettivi discendenti
+vengono equiparati ai figli naturali e ai loro discendenti. *
+3ter
+Per gli eredi sostituiti è determinante il rapporto di parentela con il testatore origi nario. *
 4
-In caso di più assegnazioni allo stesso beneficiario da parte della stessa persona la
-suddetta deduzione può essere fatta valere una sola volta entro un periodo di cinque
-anni.
+…*
 Art. 114a * VI. Successione d'impresa
 1
 L'imposta afferente la sostanza commerciale viene ridotta del 75 per cento se la sostanza commerciale viene trasferita gratuitamente ad un beneficiario che dirige la ri spettiva impresa.
@@ -2791,32 +2988,30 @@ L'imposta afferente la sostanza commerciale viene ridotta del 75 per cento se la
 La stessa riduzione viene concessa per una partecipazione di almeno il 40 per cento
 ad una persona giuridica che dirige un'azienda commerciale, se il beneficiario occupa una funzione direttiva.
 3
-La riduzione secondo il capoverso 1 viene meno successivamente se entro dieci
-anni i valori patrimoniali vengono sottratti all'azienda, se l'attività imprenditoriale
-direttiva viene interrotta o se l'attività viene trasferita all'estero. L'importo di cui
-l'imposta è stata ridotta viene riscosso quale ricupero d'imposta.
+La riduzione viene meno successivamente se entro dieci anni i valori patrimoniali
+vengono sottratti all'azienda, se l'azienda viene ceduta o viene trasferita all'estero, se
+l'attività imprenditoriale direttiva viene abbandonata o la partecipazione viene ceduta. *
+4
+L'importo di cui l'imposta è stata ridotta viene riscosso quale ricupero d'imposta. *
 Art. 115
-VII. Riscossione e responsabilità *
+VII. Responsabilità *
 1
-L'imposta sulle successioni va versata prelevandola dalla successione prima della
-divisione ereditaria e in una sola volta. *
-55
-
-720.000
+Per l'imposta sull'eredità dovuta da eredi e legatari con domicilio o sede all'estero
+gli eredi e i legatari rispondono solidalmente fino a concorrenza dell'importo che
+corrisponde al valore della sostanza a loro trasferita. Amministratori d'eredità, esecutori testamentari e altre persone incaricate della divisione dell'eredità che versano
+quote ereditarie prima che siano state versate le imposte sull'eredità dovute rispondono con tutto il loro patrimonio. *
 2
-
-Più beneficiari dei valori patrimoniali rispondono solidalmente dell'imposta fino
-all'ammontare della loro quota ereditaria. Se una parte della successione o dell'assegnazione viene devoluta all'estero e non si possono far valere diritti di regresso, la
-responsabilità dei beneficiari residenti in Svizzera si limita a quella parte d'imposta
-che essi devono pagare complessivamente. *
+Il donatore risponde solidalmente insieme al contribuente per l'imposta sulle donazioni. *
 3
 Per il resto fanno stato per analogia gli articoli 13 e 77.
 
 6. … *
 Art. 116 *
+60
 
 …
 
+720.000
 Art. 117 *
 
 …
@@ -2850,12 +3045,7 @@ funzioni d'ufficio. Essi rispondono delle contravvenzioni a norma di legge. *
 Gli atti fiscali non sono accessibili a terzi. Hanno diritto di prenderne visione le autorità giudiziarie e amministrative svizzere, se il diritto federale o cantonale lo prevede oppure nella misura in cui sussista un interesse pubblico preponderante. Entrambi i coniugi tassati in comune hanno il diritto di prendere visione dei loro atti fiscali. *
 3
 Col consenso del contribuente si possono fornire a terzi su richiesta scritta informazioni dai registri delle imposte.
-
-56
-
-720.000
 4
-
 Le disposizioni della legge sul principio di trasparenza non trovano applicazione in
 ambito fiscale. *
 Art. 122a * 2. Assistenza fra le autorità fiscali
@@ -2867,7 +3057,11 @@ Art. 122b * Trattamento dei dati
 L'Amministrazione federale delle contribuzioni e le autorità di cui all'articolo 122a
 si trasmettono i dati che possono essere utili per l'adempimento dei loro compiti. Le
 autorità di cui all'articolo 123 trasmettono alle autorità fiscali i dati che possono essere importanti per l'esecuzione della presente legge.
+61
+
+720.000
 2
+
 I dati sono trasmessi singolarmente, mediante liste o su supporti elettronici di dati.
 Possono essere resi accessibili anche mediante una procedura di richiamo. Questa
 assistenza amministrativa è gratuita.
@@ -2893,10 +3087,6 @@ possono essere modificati.
 2
 Il Governo emana le necessarie disposizioni esecutive in particolare in merito alla
 comunicazione, alla forza probatoria, alla durata della conservazione e alla cancella zione dei dati.
-
-57
-
-720.000
 Art. 123
 3. Assistenza di altre autorità
 1
@@ -2912,6 +3102,10 @@ trapasso di proprietà entro il termine di un mese. Inoltre se la fattispecie fi
 3
 La sovrastanza comunale o l'ufficio da essa designato dell'ultimo luogo di domicilio di una persona, porta l'Amministrazione cantonale delle imposte immediatamente
 a conoscenza dei decessi ad essa comunicati. *
+
+62
+
+720.000
 Art. 123a *
 
 II. Posizione dei coniugi nei confronti dell'imposta sul reddito e sulla
@@ -2935,14 +3129,6 @@ Il contribuente può farsi rappresentare in via contrattuale dinanzi alle autori
 2
 Quale rappresentante è ammesso chiunque possieda l'esercizio dei diritti civili.
 L'autorità può invitare il rappresentante a comprovare in forma scritta la sua procura.
-
-1)
-
-58
-
-Art. 47 DELIG; CSC 720.015
-
-720.000
 Art. 123c * IV. Delega necessaria
 1
 I contribuenti senza un indirizzo di recapito in Svizzera devono indicare, su richiesta dell'autorità di tassazione, una persona delegata residente in Svizzera.
@@ -2956,6 +3142,16 @@ I termini stabiliti dalla legge non possono essere prorogati.
 Un termine fissato da un'autorità deve essere prorogato, se esistono sufficienti motivi e se la richiesta è stata presentata entro la scadenza del termine.
 3
 Per il calcolo, il rispetto e la restituzione dei termini fanno stato le norme della legge sulla giustizia amministrativa2). *
+
+1)
+2)
+
+Art. 47 DELIG; CSC 720.015
+CSC 370.100
+
+63
+
+720.000
 Art. 125
 
 VI. Prescrizione
@@ -2994,15 +3190,7 @@ Art. 126
 Le imposte tassate cadono in prescrizione cinque anni dopo essere divenute esecutorie.
 2
 Per l'impedimento e la sospensione della prescrizione fa stato l'articolo 125 capoverso 2. *
-2)
-
-CSC 370.100
-
-59
-
-720.000
 3
-
 La prescrizione inizia da capo con: *
 a)
 ogni operazione d'ufficio intesa ad accertare o a far valere il credito fiscale e
@@ -3019,6 +3207,9 @@ d'imposta alla fonte causa delitto fiscale.
 La prescrizione subentra in ogni caso 10 anni dopo la fine dell'anno civile in cui le
 imposte sono state fissate con effetto esecutivo. *
 
+64
+
+720.000
 7.2. PROCEDURA DI TASSAZIONE
 Art. 126a * I. Diritti procedurali del contribuente
 1
@@ -3041,20 +3232,12 @@ d'imposta anche al termine dell'assoggettamento. *
 2
 Il contribuente deve compilare la sua dichiarazione d'imposta in modo veritiero e
 completo, firmarla validamente e inviarla con i documenti richiesti entro il termine
-stabilito. La firma digitale è equiparata alla firma autografa. Il Governo può ammettere l'inoltro della dichiarazione d'imposta per via elettronica. *
+stabilito. Il Governo può ammettere l'inoltro della dichiarazione d'imposta per via
+elettronica. *
 3
 Le persone fisiche con reddito da attività lucrativa indipendente e le persone giuridiche devono allegare alla dichiarazione d'imposta i conti annuali sottoscritti (bilanci, conto profitti e perdite e allegato) del periodo di computo oppure, in caso di contabilità semplificata secondo l'articolo 957 capoverso 2 CO, una distinta delle entrate
 e delle uscite, della situazione patrimoniale nonché dei prelievi e apporti privati. *
-
-1)
-
-60
-
-Art. 48 DELIG; CSC 720.015
-
-720.000
 4
-
 I moduli compilati in modo difettoso vengono rispediti per essere completati, fissando un termine adeguato.
 Art. 128
 2. Informazioni, mezzi di prova
@@ -3063,7 +3246,16 @@ L'autorità di tassazione designa il genere e il modo di dare informazioni nonch
 documenti da inoltrare per l'esame, fissando un termine adeguato.
 2
 Essa può ordinare in modo particolare l'esame dei libri contabili, effettuare sopralluoghi, far capo a perizie di esperti e chiedere di essere informata circa tutti i dati ne cessari a una tassazione esatta.
+
+1)
+
+Art. 48 DELIG; CSC 720.015
+
+65
+
+720.000
 3
+
 Le spese per le operazioni giusta il capoverso 2 possono essere interamente o in
 parte addebitate al contribuente o a chiunque altra persona tenuta a fornire informazioni, la quale ha reso necessarie le spese a causa di una violazione colposa degli obblighi procedurali. *
 4
@@ -3071,7 +3263,7 @@ Le persone fisiche con un reddito derivante da un'attività lucrativa indipenden
 le persone giuridiche sono tenute a conservare per 10 anni libri contabili, distinte ai
 sensi dell'articolo 127 capoverso 3 e altri documenti che hanno un rapporto con la
 loro attività. Il tipo e il modo della tenuta e della conservazione si conformano alle
-disposizioni del codice delle obbligazioni del 30 marzo 1911 2) (art. 957 – 958f). *
+disposizioni del codice delle obbligazioni del 30 marzo 1911 1) (art. 957 – 958f). *
 Art. 129
 3. Obbligo di terzi di rilasciare attestazioni
 1
@@ -3099,26 +3291,27 @@ Art. 130
 Per ogni anno fiscale risp. per ogni periodo fiscale devono presentare un'attestazione alle autorità di tassazione: *
 a)
 le persone giuridiche sulle prestazioni ai membri dell'amministrazione e di altri organi,
-2)
-
-RS 220
-
-61
-
-720.000
 b)
-c)
-
 le fondazioni anche sulle prestazioni ai loro beneficiari,
+c)
 le società di persone sulle quote di partecipazione dei loro soci al reddito e alla
 sostanza della società, sugli altri loro diritti verso la società stessa e su tutte le
 condizioni importanti per la tassazione dei soci,
 d) * le istituzioni della previdenza professionale e della previdenza individuale
 vincolata in merito alle prestazioni effettuate a favore di assicurati o beneficiari,
-1)
+2)
 e)
 f) * gli investimenti collettivi di capitale con possesso fondiario diretto sui rapporti
 determinanti per la tassazione del possesso fondiario diretto e dei suoi redditi,
+1)
+2)
+
+66
+
+RS 220
+La lett. e verrà posta in vigore in un secondo momento
+
+720.000
 g) * i datori di lavoro che accordano partecipazioni di collaboratore ai loro dipendenti, sui dati necessari per la loro tassazione; fanno stato le disposizioni esecutive secondo il diritto federale.
 Art. 130a *
 
@@ -3151,16 +3344,7 @@ Art. 132
 La decisione di tassazione deve essere notificata al contribuente per iscritto e muni ta di un'istruzione sui rimedi legali. Il Governo può ammettere la notifica elettronica. *
 2
 La notifica deve indicare e motivare brevemente ogni singola divergenza dalla dichiarazione d'imposta. *
-
-1)
-
-62
-
-La lett. e verrà posta in vigore in un secondo momento
-
-720.000
 3
-
 Qualora i contribuenti senza recapito in Svizzera omettano, malgrado la richiesta
 dell'autorità di tassazione, di indicare una persona delegata residente in Svizzera, il
 recapito può essere sostituito, a spese del contribuente, con la pubblicazione sul Foglio ufficiale cantonale. *
@@ -3173,11 +3357,15 @@ Qualora i creditori o i debitori della prestazione imponibile non acconsentano a
 deduzione d'imposta, l'Amministrazione cantonale delle imposte emana una decisione sulla sussistenza e l'estensione dell'assoggettamento.
 2
 Finché tale decisione non ha acquistato effetto esecutivo, il debitore di una presta zione imponibile resta soggetto alla deduzione fiscale.
+67
+
+720.000
 3
+
 Il Governo emana le necessarie disposizioni di attuazione. Esso può stipulare con
 altri Cantoni accordi di reciprocità sulla riscossione dell'imposta alla fonte nei rapporti intercantonali.
 Art. 134
-2. Imposta sulle successioni e sulle donazioni *
+2. Imposta sull'eredità e sulle donazioni *
 1
 Gli eredi o i loro rappresentanti devono inoltrare all'Amministrazione delle imposte, entro 90 giorni dal decesso del testatore, tutti i documenti necessari all'accerta mento dell'obbligo fiscale, come certificato ereditario, contratti di matrimonio, testa menti, ecc. *
 2
@@ -3199,11 +3387,7 @@ V. Decisione preliminare sull'assoggettamento soggettivo
 1
 Una volta avviata la procedura di tassazione, il contribuente può pretendere
 dall'autorità di tassazione una decisione preliminare sulla sussistenza di un assoggettamento soggettivo.
-63
-
-720.000
 2
-
 La decisione di accertamento in merito è parificata alle decisioni di tassazione e
 vale solo per il relativo periodo fiscale.
 
@@ -3214,11 +3398,14 @@ I. Reclamo
 1. Presupposti
 1
 Contro le decisioni definitive di tassazione il contribuente può presentare reclamo
-scritto all'autorità di tassazione entro 30 giorni dalla notifica della decisione di tassa zione. *
+scritto all'autorità di tassazione entro 30 giorni dalla notifica della decisione di tassa zione. Il Governo può ammettere l'inoltro del reclamo per via elettronica. *
 2
-Il reclamo presentato da un coerede contro una decisione di tassazione concernente
-l'imposta sulle successioni vale anche per le altre persone colpite dalla decisione.
+…*
+68
+
+720.000
 3
+
 Se il reclamo non contiene una proposta, non è motivato o non vengono menzionati
 gli eventuali mezzi di prova, l'autorità di tassazione può invitare il contribuente a
 completare il suo reclamo entro un termine di 10 giorni. *
@@ -3243,10 +3430,6 @@ parte al reclamante le spese di speciali indagini da lui causate con grave trasg
 4
 Non si dà seguito al ritiro del reclamo, se giusta le circostanze si deve presupporre
 che la tassazione era errata. *
-
-64
-
-720.000
 Art. 139
 
 II. Ricorso
@@ -3261,6 +3444,10 @@ indicate con precisione e, se possibile, allegate. *
 …*
 4
 …*
+
+69
+
+720.000
 Art. 140
 2. Procedura e decisione
 1
@@ -3295,12 +3482,7 @@ L'istanza di revisione si deve presentare entro 90 giorni da che si è scoperto 
 L'Amministrazione cantonale delle imposte è competente per giudicare le istanze
 di revisione di decisioni di tassazione e di reclamo, mentre la revisione di decisioni
 di ricorso spetta al Tribunale amministrativo.
-
-65
-
-720.000
 3
-
 Le norme procedurali adottate per la precedente decisione sono applicabili per analogia. Le decisioni di revisione dell'Amministrazione delle imposte possono essere
 impugnate mediante ricorso entro 30 giorni.
 Art. 143 *
@@ -3317,6 +3499,9 @@ dalla loro notifica. *
 La rettifica o il rifiuto di rettifica si può impugnare con i medesimi rimedi legali di
 cui ci si è valsi contro la decisione.
 
+70
+
+720.000
 7.4. RICUPERO D'IMPOSTA
 Art. 145
 I. Presupposti
@@ -3327,9 +3512,8 @@ che una tassazione omessa o incompleta è dovuta a un crimine o a un delitto con
 l'autorità di tassazione, l'imposta non incassata verrà riscossa insieme con l'interesse
 a titolo di ricupero d'imposta. *
 2
-Quale nuovo dato di fatto vale anche l'inosservanza del termine di divieto ai sensi
-degli articoli 20 e 83 nonché l'alienazione di un fondo dopo una sostituzione di beni
-intercantonale conformemente all'articolo 44. In caso di sostituzione di beni non viene riscosso un interesse di mora. *
+Quale nuovo dato di fatto vale anche l'inosservanza del termine di blocco ai sensi
+dell'articolo 20 e dell'articolo 83. *
 3
 Il ricupero d'imposta non può essere operato, nemmeno nel caso di valutazione insufficiente, se il contribuente ha presentato una dichiarazione completa e precisa del
 reddito, della sostanza, dell'utile netto o del capitale proprio e se l'autorità di tassazione ha accettato la valutazione. *
@@ -3345,10 +3529,6 @@ tempo quale introduzione della procedura di ricupero d'imposta.
 3
 Il diritto di stabilire un ricupero d'imposta si estingue dopo 15 anni dalla fine del
 periodo fiscale a cui esso si riferisce.
-
-66
-
-720.000
 Art. 147
 III. Procedura
 1
@@ -3366,6 +3546,10 @@ Una procedura non ancora introdotta o terminata all'atto del decesso del contrib
 Sono applicabili per analogia le prescrizioni sui principi procedurali generali, sulla
 procedura di tassazione e su quella di ricorso nonché le disposizioni sulla riscossione
 dell'imposta. *
+
+71
+
+720.000
 Art. 147a * IV. Procedura semplificata di ricupero d'imposta per gli eredi
 1
 Ogni erede ha diritto, indipendentemente dagli altri eredi, al ricupero semplificato
@@ -3392,12 +3576,7 @@ possa presumere che esiste solo poca sostanza.
 2
 L'inventario deve comprendere la sostanza del testatore, quella del coniuge vivente
 in costanza di matrimonio e quella dei figli minorenni soggetti alla sua autorità parentale, secondo l'ammontare esistente il giorno del decesso. *
-
-67
-
-720.000
 3
-
 L'autorità d'inventario può ordinare un divieto di disporre limitato a 90 giorni,
 come pure l'apposizione dei sigilli.
 Art. 149
@@ -3417,6 +3596,10 @@ secondo tempo.
 2
 Chi custodisce o amministra beni patrimoniali del testatore nonché eventuali suoi
 debitori è particolarmente obbligato a informare per iscritto gli eredi, che informeranno a loro volta l'autorità d'inventario.
+
+72
+
+720.000
 Art. 150
 III. Autorità
 1
@@ -3443,11 +3626,7 @@ della decisione di tassazione; la notifica deve essere effettuata al più tardi 
 c)
 le altre imposte e le multe con la notifica del conteggio fiscale provvisorio o
 della decisione di tassazione o di multa; un conteggio provvisorio può avvenire a partire dal momento in cui si è realizzata la fattispecie fiscale.
-68
-
-720.000
 2
-
 Per l'inizio della decorrenza del termine d'iscrizione di due anni delle ipoteche le gali conformemente alla legge d'introduzione al Codice civile svizzero ci si basa sulla notifica della decisione di tassazione.
 3
 Le imposte e le multe scadono tuttavia immediatamente:
@@ -3466,7 +3645,12 @@ II. Riscossione
 1
 La fatturazione provvisoria avviene in base alla dichiarazione d'imposta, all'ultima
 tassazione esecutoria oppure in base al probabile importo dovuto. Il conteggio provvisorio non è impugnabile. *
+
+73
+
+720.000
 2
+
 Se l'importo da versare risulta superiore a quello pagato, la differenza viene pretesa
 successivamente, se risulta inferiore, viene restituito con un interesse rimunerativo. *
 3
@@ -3496,13 +3680,6 @@ tassazione ai sensi dell'articolo 137. *
 4
 Per i pagamenti dell'imposta sugli utili da sostanza immobiliare avvenuti prima della scadenza del termine di pagamento, fino al momento della fatturazione viene ac creditato un interesse rimunerativo sui pagamenti anticipati. Esso corrisponde
 all'interesse rimunerativo conformemente all'articolo 152. *
-1)
-
-Art. 49 DELIG; CSC 720.015
-
-69
-
-720.000
 Art. 154
 3. Facilitazioni di pagamento
 1
@@ -3517,7 +3694,15 @@ presupposti o se le condizioni alle quali sono vincolate non sono soddisfatte. *
 Art. 154a * 4. Diffida
 1
 Se il credito non viene pagato alla scadenza del termine di pagamento, l'Amministrazione delle imposte invia una diffida con un termine di dieci giorni.
+1)
+
+74
+
+Art. 49 DELIG; CSC 720.015
+
+720.000
 2
+
 Se il pagamento non perviene entro il termine, l'Amministrazione delle imposte invia una seconda diffida. Per la seconda diffida viene riscossa una tassa, il cui ammontare deve essere fissato dal Governo 1). Le decisioni concernenti la determinazione degli interessi di mora sono decisioni di tassazione ai sensi dell'articolo 137. *
 Art. 155
 5. Esecuzione forzata *
@@ -3535,16 +3720,6 @@ Le imposte, le spese o le multe, la cui riscossione appare improbabile fin da pr
 a) * dall'Amministrazione cantonale delle imposte fino all'importo di 10 000 franchi per anno fiscale;
 b)
 dal Dipartimento delle finanze per importi superiori.
-
-1)
-2)
-
-70
-
-Art. 50 cpv. 1 DELIG; CSC 720.015
-Art. 50 cpv. 2 DELIG; CSC 720.015
-
-720.000
 Art. 156
 
 III. Condono
@@ -3554,8 +3729,7 @@ Le imposte, le spese o le multe possono venir condonate del tutto o in parte a c
 gravoso per altre ragioni.
 2
 La domanda di condono, motivata e corredata dei mezzi di prova necessari, va presentata per iscritto all'Amministrazione cantonale delle imposte. Non si può entrare
-nel merito di una domanda di condono che è stata presentata soltanto dopo l'avvio
-dell'esecuzione. *
+nel merito di una domanda di condono presentata soltanto dopo l'avvio dell'esecuzione. Il Governo può ammettere l'inoltro della domanda di condono per via elettronica. *
 3
 Decidono la domanda di condono relativa all'imposta cantonale *
 a)
@@ -3569,6 +3743,15 @@ il Governo per importi superiori.
 4
 Per domande di condono concernenti l'imposta federale diretta decide l'autorità
 competente per il condono dell'imposta cantonale. Se si tratta di decidere solo in merito al condono dell'imposta federale diretta, si applica per analogia il capoverso 3. *
+1)
+2)
+
+Art. 50 cpv. 1 DELIG; CSC 720.015
+Art. 50 cpv. 2 DELIG; CSC 720.015
+
+75
+
+720.000
 Art. 156a * 2. Casi particolari
 1
 In casi particolari in cui una riscossione delle imposte pare impossibile e potrebbe
@@ -3592,16 +3775,7 @@ imposte può pretendere in ogni momento una garanzia anche prima che l'accertame
 2
 La decisione deve precisare l'importo da garantire ed è immediatamente esecutiva.
 Essa è parificata a una sentenza giudiziaria nel senso dell'articolo 80 della legge federale sull'esecuzione e sul fallimento.
-
-1)
-
-Art. 51 DELIG; CSC 720.015
-
-71
-
-720.000
 2bis
-
 La garanzia deve essere prestata in denaro, tramite il deposito di titoli sicuri e
 quotati, con pegno immobiliare o tramite fideiussioni. *
 3
@@ -3619,7 +3793,18 @@ Art. 159
 Le persone giuridiche e le succursali di imprese estere possono essere cancellate
 dal registro di commercio soltanto con consenso dell'Amministrazione cantonale
 delle imposte.
+
+1)
+2)
+
+76
+
+Art. 51 DELIG; CSC 720.015
+RS 281.1
+
+720.000
 2
+
 Il consenso viene dato quando sono state pagate o garantite tutte le imposte ed
 eventuali multe.
 Art. 160 *
@@ -3648,13 +3833,7 @@ VI. Associazioni per la riscossione di imposte
 1
 Il Dipartimento delle finanze può concedere un abbuono ad associazioni per la riscossione di imposte e a simili organizzazioni che garantiscono l'incasso tempestivo
 e completo delle imposte di un gran numero di contribuenti.
-2)
 
-72
-
-RS 281.1
-
-720.000
 7.7. AUTORITÀ
 Art. 164 *
 
@@ -3670,6 +3849,10 @@ L'esecuzione della presente legge spetta all'Amministrazione cantonale delle imp
 Essa è responsabile anche per i compiti assegnati in base alle disposizioni della legge sulle imposte comunali e di culto per quanto le prescrizioni di seguito non dispongano altrimenti. *
 3
 Dietro indennizzo, essa può procedere ad azioni di incasso per conto di terzi. *
+
+77
+
+720.000
 Art. 165a * 2. Indennizzi
 1
 Il Cantone riceve un indennizzo per la riscossione e il conteggio di imposte comunali e di culto. Esso consiste in:
@@ -3693,28 +3876,13 @@ III. Attuazione del diritto federale
 1
 L'Amministrazione cantonale delle imposte è l'ufficio cantonale dell'imposta preventiva ai sensi della legge federale sull'imposta preventiva 3) e l'amministrazione
 cantonale per l'imposta federale diretta ai sensi della legge federale sull'imposta federale diretta4).
-1)
-2)
-3)
-4)
-
-Art. 60 cpv. 3 DELIG; CSC 720.015
-Art. 60 cpv. 4 DELIG; CSC 720.015
-Art. 35 cpv. 3 della legge federale del 13 ott. 1965 sull'imposta preventiva (LIP), RS 642.21
-Art. 104 cpv. 2 e 3 della legge federale del 14 dic. 1990 sull'imposta federale diretta (LIFD),
-RS 642.11
-
-73
-
-720.000
 2
-
 La tassazione dell'imposta federale diretta viene eseguita insieme a quella
 dell'imposta cantonale dalle autorità competenti per quest'ultima.
 3
 Il Tribunale amministrativo è commissione di ricorso ai sensi della legge federale
-sull'imposta preventiva1), rispettivamente della legge federale sull'imposta federale
-diretta2).
+sull'imposta preventiva5), rispettivamente della legge federale sull'imposta federale
+diretta6).
 4
 Le autorità penali sono competenti per il perseguimento e la valutazione di reati fiscali. *
 Art. 167 *
@@ -3725,13 +3893,32 @@ Art. 168 *
 
 …
 
+1)
+2)
+3)
+4)
+
+5)
+6)
+
+78
+
+Art. 60 cpv. 3 DELIG; CSC 720.015
+Art. 60 cpv. 4 DELIG; CSC 720.015
+Art. 35 cpv. 3 della legge federale del 13 ott. 1965 sull'imposta preventiva (LIP), RS 642.21
+Art. 104 cpv. 2 e 3 della legge federale del 14 dic. 1990 sull'imposta federale diretta (LIFD),
+RS 642.11
+Art. 35 cpv. 2 LIP
+Art. 104 cpv. 3 LIFD
+
+720.000
 Art. 169
 
 IV. Comuni
 1. Preparazione della tassazione
 1
 I comuni sono tenuti a:
-a) * eseguire, senza indennizzo, i lavori di preparazione prescritti dalle disposizioni esecutive del Governo;3)
+a) * eseguire, senza indennizzo, i lavori di preparazione prescritti dalle disposizioni esecutive del Governo;1)
 b) * riscuotere e consegnare immediatamente le imposte e gli interessi di mora tassati dall'autorità competente, se ad essi è stato affidato dall'Amministrazione
 cantonale delle imposte l'incarico di riscuotere le imposte;
 c) * provvedere alla tassazione dell'imposta sul reddito e sulla sostanza nonché riscuotere e consegnare senza indugio crediti fiscali pendenti nel caso in cui il
@@ -3744,28 +3931,11 @@ Art. 170
 2. Collaborazione alla tassazione
 1
 D'intesa con l'Amministrazione cantonale delle imposte il comune può collaborare
-alla tassazione.4) *
+alla tassazione.2) *
 2
-L'estensione della collaborazione5) viene fissata dall'Amministrazione cantonale
+L'estensione della collaborazione3) viene fissata dall'Amministrazione cantonale
 delle imposte su proposta del comune. *
-
-1)
-2)
-3)
-4)
-5)
-
-74
-
-Art. 35 cpv. 2 LIP
-Art. 104 cpv. 3 LIFD
-Art. 53 DELIG; CSC 720.015
-Art. 54 DELIG; CSC 720.015
-Art. 55 seg. DELIG; CSC 720.015
-
-720.000
 3
-
 Nell'ambito della sua collaborazione il comune può: *
 a)
 emettere autonomamente decisioni di tassazione per la Confederazione, il
@@ -3784,7 +3954,21 @@ Per la tassazione dell'imposta sul reddito e sulla sostanza il comune riceve
 un'indennità giusta le prescrizioni delle disposizioni esecutive emanate dal Governo4). L'indennità va calcolata sulla base delle prestazioni effettive e in considerazione
 delle spese del comune. Il Governo può versare complessivamente per tutti i comuni
 al massimo il 2 per cento del gettito fiscale cantonale risultante dall'imposta sul reddito e sulla sostanza.
+1)
+2)
+3)
+4)
+
+Art. 53 DELIG; CSC 720.015
+Art. 54 DELIG; CSC 720.015
+Art. 55 seg. DELIG; CSC 720.015
+Art. 59 DELIG; CSC 720.015
+
+79
+
+720.000
 2
+
 Il comune riceve:
 a)
 per l'incasso delle imposte a norma dell'articolo 169 capoverso 1 lettere b) e c)
@@ -3811,17 +3995,9 @@ I membri degli organi di tassazione si ricusano per l'intera durata della tassaz
 se:
 a)
 hanno un interesse personale;
-4)
-
-Art. 59 DELIG; CSC 720.015
-
-75
-
-720.000
 b)
-c)
-
 sono coniugati o fidanzati con il contribuente;
+c)
 sono parenti in linea diretta o nella linea laterale fino al secondo grado oppure
 affini del contribuente;
 d)
@@ -3833,6 +4009,9 @@ egli rende credibile un'evidente inimicizia o una concorrenza in affari.
 3
 Se la ricusa è controversa, decide il Dipartimento delle finanze.
 
+80
+
+720.000
 8. Disposizioni penali
 Art. 173 *
 
@@ -3874,10 +4053,6 @@ c)
 si adoperi seriamente per pagare l'imposta dovuta.
 4
 Per ogni ulteriore autodenuncia la multa viene ridotta a un quinto dell'imposta sottratta, alle condizioni previste dal capoverso 3. *
-
-76
-
-720.000
 Art. 175
 b) Tentativo di sottrazione
 1
@@ -3889,7 +4064,12 @@ c) Partecipazione di terzi
 1
 Chiunque, intenzionalmente, istiga a una sottrazione d'imposta, vi presta aiuto oppure, come rappresentante del contribuente, intenzionalmente la attua o vi partecipa,
 è punito con la multa indipendentemente dalla punibilità del contribuente.
+
+81
+
+720.000
 2
+
 La multa va sino a 10 000 franchi e in casi gravi o di recidiva sino a 50 000 fran chi. *
 3
 Se una persona di cui al capoverso 1 si autodenuncia spontaneamente per la prima
@@ -3924,20 +4104,20 @@ evase o tentato di evadere imposte, viene multata la persona giuridica.
 2
 L'articolo 176 si applica se nell'esercizio dell'attività di una persona giuridica è stata consumata (istigazione, aiuto o partecipazione) sottrazione d'imposta commessa
 da un terzo. *
-1)
-
-Cfr. articolo 13 capoverso 3 lettera f.
-
-77
-
-720.000
 3
-
 Sono salve le pene inflitte agli organi e ai rappresentanti della persona giuridica in
 virtù dell'articolo 176. *
 4
 I capoversi da l a 3 s'applicano per analogia alle corporazioni e agli stabilimenti di
 diritto estero, come anche alle comunità di persone straniere senza personalità giuridica. *
+
+1)
+
+82
+
+Cfr. articolo 13 capoverso 3 lettera f.
+
+720.000
 Art. 177a * b) Autodenuncia
 1
 Se una persona giuridica assoggettata all'imposta denuncia spontaneamente per la
@@ -3976,21 +4156,20 @@ più possibile presentare autodenuncia.
 Art. 178
 1
 …*
-1)
+2
+…*
+3
+…*
 
-78
+1)
 
 5. Responsabilità degli eredi
 
 Legge federale del 3 ottobre 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus; RS 221.301)
 
+83
+
 720.000
-2
-3
-
-…*
-…*
-
 Art. 178a * 6. Coniugi
 1
 Il contribuente che vive in comunione domestica con il proprio coniuge è multato
@@ -4031,7 +4210,7 @@ fiscale. *
 2
 …*
 
-79
+84
 
 720.000
 Art. 181
@@ -4076,7 +4255,7 @@ Resta riservata la pena per sottrazione d'imposta.
 In caso di autodenuncia per una sottrazione d'imposta ai sensi dell'articolo 174 capoverso 3 o 177a capoverso 1, si prescinde dall'avviare un procedimento penale per
 tutti gli altri reati commessi allo scopo della sottrazione d'imposta. La presente disposizione è applicabile anche ai casi di cui agli articoli 176 capoverso 3 e 177a capoversi 3 e 4. *
 
-80
+85
 
 720.000
 Art. 183 *
@@ -4128,6 +4307,8 @@ I versamenti sono considerati spese giustificate dall'uso commerciale. *
 
 3)
 
+86
+
 RS 312.0
 Le
 modifiche
@@ -4146,15 +4327,13 @@ indicate.
 
 Legge federale del 20 dic. 1985 sulla costituzione di riserve di crisi beneficianti di sgravi fiscali (LCRC), RS 823.33
 
-81
-
 720.000
 3
 
 Le riserve di crisi sono equiparate alle riserve palesi costituite con il reddito o gli
 utili tassati. *
 4
-Il Governo disciplina i dettagli.4) Esso può ridurre a dieci il numero dei dipendenti. *
+Il Governo disciplina i dettagli.1) Esso può ridurre a dieci il numero dei dipendenti. *
 Art. 187
 
 IV. Disposizioni transitorie
@@ -4190,11 +4369,11 @@ Art. 187b * 3. Riserve a seguito di dilazione fiscale
 Società di domicilio e società holding alle quali giusta il vecchio diritto è stata accordata una dilazione fiscale ai sensi dell'articolo 20 capoverso 3 lettera d) rispettivamente articolo 83 capoverso 3 lettera d), versano un'imposta sull'utile sulle riserve
 occulte realizzate che sono apportate alla persona giuridica tramite dilazione fiscale.
 La fine dell'assoggettamento nel Cantone è equiparata a una realizzazione.
-4)
-
-82
+1)
 
 Art. 66 e segg. DELIG; CSC 720.015
+
+87
 
 720.000
 2
@@ -4243,9 +4422,9 @@ vengono applicati di conseguenza per analogia l'articolo 48 capoverso 3 e l'arti
 
 1)
 
-Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus), RS 221.301
+88
 
-83
+Legge federale del 3 ott. 2003 sulla fusione, la scissione, la trasformazione e il trasferimento di patrimonio (Legge sulla fusione, LFus), RS 221.301
 
 720.000
 2
@@ -4290,7 +4469,7 @@ spese che sono in diretto rapporto con il conseguimento dei proventi straordinar
 L'imposta annua è riscossa all'aliquota del reddito complessivo degli anni 1999 e
 2000.
 
-84
+89
 
 720.000
 3
@@ -4336,7 +4515,7 @@ g) Imposta sulle successioni: anticipo ereditario
 Anticipi ereditari tra coniugi effettuati prima del 1° gennaio 2001 sono imposti per
 il 31 dicembre 2000. Per la valutazione dell'anticipo sull'eredità è determinante la situazione al momento del versamento.
 
-85
+90
 
 720.000
 2
@@ -4378,7 +4557,7 @@ vita al 1° gennaio 2008.
 3
 La presente disposizione si applica per analogia anche alle imposte comunali.
 
-86
+91
 
 720.000
 Art. 189
@@ -4422,7 +4601,7 @@ Art. 189d * e) Stralcio dell'imposizione quale società con statuto speciale
 1
 Se una persona giuridica è stata tassata conformemente agli articoli 89-89b del diritto anteriore, in caso di realizzazione le riserve occulte esistenti al termine di que sta imposizione, compreso il valore aggiunto generato internamente, sono tassate separatamente entro cinque anni, nella misura in cui non erano imponibili sino a quel
 momento. L'imposta cantonale semplice ammonta allo 0,5 per cento.
-87
+92
 
 720.000
 2
@@ -4453,8 +4632,11 @@ Con effetto al 1° luglio dell'anno n, tutte le imposte alla fonte non ancora fa
 o percepite passano al Cantone.
 4
 La regolamentazione dell'indennità si basa sulla regolamentazione delle competenze.
+Art. 191a * 8. Correzione della tariffa
+1
+La correzione della tariffa è ammessa ancora per l'anno fiscale 2020. Essa può es sere richiesta al più tardi entro il 31 marzo 2021.
 Art. 192
-8. Disposizioni complementari *
+9. Disposizioni complementari *
 1
 Il Governo mediante ordinanza può emanare altre disposizioni transitorie, se esse si
 impongono cogentemente per motivi giuridici o amministrativi o se l'applicazione
@@ -4466,29 +4648,27 @@ V. Entrata in vigore e abrogazioni
 La presente legge entra in vigore il 1° gennaio 1987.
 2
 Con l'entrata in vigore della presente legge sono abrogate le disposizioni contra stanti di altri atti legislativi.
-3
-È abrogata in modo particolare le legge cantonale sulle imposte del 21 giugno
-19641) con le sue successive modifiche, ove la presente legge non disponga diversamente.
-1)
-
-88
-
-AGS 1964, 441 e modifiche secondo indice CSC
+93
 
 720.000
-4
+3
 
+È abrogata in modo particolare le legge cantonale sulle imposte del 21 giugno
+19641) con le sue successive modifiche, ove la presente legge non disponga diversamente.
+4
 Se in disposizioni del diritto cantonale si rinvia a norme abrogate dalla presente
 legge, questi rinvii devono riferirsi alle disposizioni di quest'ultima.
 5
 La legge sull'assoggettamento delle persone giuridiche a un'imposta di culto del 26
 ottobre 1958 è abrogata2) *
 
+1)
 2)
 
-AGS 1958, 159 e AGS 2004, FUC 773
+94
 
-89
+AGS 1964, 441 e modifiche secondo indice CSC
+AGS 1958, 159 e AGS 2004, FUC 773
 
 720.000
 
@@ -4556,8 +4736,6 @@ Decisione
 10.03.1996
 10.03.1996
 
-90
-
 Entrata in vigore
 01.01.1987
 01.10.1994
@@ -4750,6 +4928,8 @@ introduzione
 Rimando AGS
 -
 
+95
+
 720.000
 Decisione
 10.03.1996
@@ -4818,6 +4998,8 @@ Decisione
 13.06.1999
 13.06.1999
 13.06.1999
+
+96
 
 Entrata in vigore
 01.01.1997
@@ -5026,8 +5208,6 @@ introduzione
 Rimando AGS
 -
 
-91
-
 720.000
 Decisione
 13.06.1999
@@ -5096,8 +5276,6 @@ Decisione
 13.06.1999
 13.06.1999
 13.06.1999
-
-92
 
 Entrata in vigore
 01.01.2001
@@ -5306,6 +5484,8 @@ modifica
 Rimando AGS
 -
 
+97
+
 720.000
 Decisione
 13.06.1999
@@ -5374,6 +5554,8 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
+
+98
 
 Entrata in vigore
 01.01.2001
@@ -5598,8 +5780,6 @@ Rimando AGS
 2006, 3319
 2006, 3319
 
-93
-
 720.000
 Decisione
 31.08.2006
@@ -5668,8 +5848,6 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
-
-94
 
 Entrata in vigore
 01.01.2007
@@ -5882,6 +6060,8 @@ Rimando AGS
 2006, 3319
 -
 
+99
+
 720.000
 Decisione
 17.10.2006
@@ -5950,6 +6130,8 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
+
+100
 
 Entrata in vigore
 01.01.2007
@@ -6158,8 +6340,6 @@ modifica
 Rimando AGS
 -
 
-95
-
 720.000
 Decisione
 17.10.2006
@@ -6228,8 +6408,6 @@ Decisione
 18.06.2009
 18.06.2009
 18.06.2009
-
-96
 
 Entrata in vigore
 01.01.2008
@@ -6438,6 +6616,8 @@ introduzione
 Rimando AGS
 -
 
+101
+
 720.000
 Decisione
 18.06.2009
@@ -6506,6 +6686,8 @@ Decisione
 31.08.2012
 31.08.2012
 31.08.2012
+
+102
 
 Entrata in vigore
 01.01.2010
@@ -6716,8 +6898,6 @@ Rimando AGS
 2010, 2409
 -
 
-97
-
 720.000
 Decisione
 31.08.2012
@@ -6786,8 +6966,6 @@ Decisione
 18.11.2014
 13.01.2015
 13.01.2015
-
-98
 
 Entrata in vigore
 01.01.2013
@@ -7026,6 +7204,8 @@ Rimando AGS
 2015-005
 2015-005
 
+103
+
 720.000
 Decisione
 13.01.2015
@@ -7072,28 +7252,30 @@ Decisione
 15.02.2016
 15.02.2016
 19.04.2016
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+
+104
 
 Entrata in vigore
 01.01.2016
@@ -7140,28 +7322,28 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.11.2016
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
 Art. 122 cpv. 1
@@ -7208,28 +7390,28 @@ Art. 165a cpv. 1, c)
 Art. 165a cpv. 1, g)
 Art. 165a cpv. 1, h)
 Art. 122 cpv. 4
-Art. 7 cpv. 1, d)
-Art. 8 cpv. 1, f)
-Art. 8 cpv. 1, h)
-Art. 18c
-Art. 19
-Art. 20
-Art. 20 cpv. 3
-Art. 21 cpv. 2
-Art. 21a cpv. 1
-Art. 21b cpv. 1, b)
-Art. 21c
-Art. 30 cpv. 1, m)
-Art. 30 cpv. 1, mbis)
-Art. 30 cpv. 1, mter)
-Art. 30 cpv. 1, n)
-Art. 32a
-Art. 33
-Art. 34
-Art. 36 cpv. 1, n)
-Art. 39 cpv. 1, a)
-Art. 39 cpv. 1, t)
-Art. 62a
+Art. 1 cpv. 1
+Art. 1 cpv. 1, d)
+Titolo 5.
+Art. 106
+Art. 106 cpv. 1
+Art. 106 cpv. 1, a)
+Art. 106 cpv. 1, b)
+Art. 106 cpv. 1, c)
+Art. 106 cpv. 1, d)
+Art. 106 cpv. 1, f)
+Art. 106 cpv. 1, g)
+Art. 106 cpv. 2
+Art. 106 cpv. 3
+Art. 106a cpv. 2
+Art. 106a cpv. 2, a)
+Art. 106a cpv. 2, b)
+Art. 106a cpv. 2, c)
+Art. 106a cpv. 3
+Art. 107
+Art. 107 cpv. 1
+Art. 107 cpv. 1, a)
+Art. 107 cpv. 1, b)
 
 Cambiamento
 modifica
@@ -7278,26 +7460,26 @@ introduzione
 introduzione
 modifica
 modifica
-introduzione
-introduzione
-modifica titolo
+modifica
 modifica titolo
 modifica
 abrogazione
-modifica
-modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
 introduzione
 modifica
-introduzione
-introduzione
-modifica
+abrogazione
+abrogazione
+abrogazione
 introduzione
 modifica titolo
-modifica titolo
 modifica
 modifica
 modifica
-introduzione
 
 Rimando AGS
 2015-005
@@ -7344,6 +7526,347 @@ Rimando AGS
 2016-003
 2016-003
 2016-019
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+
+720.000
+Decisione
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+
+Entrata in vigore
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+
+Elemento
+Art. 107 cpv. 1, c)
+Art. 107 cpv. 1, e)
+Art. 107 cpv. 1, f)
+Art. 107 cpv. 2
+Art. 107 cpv. 3
+Art. 107 cpv. 4
+Art. 107a
+Art. 107b
+Art. 108
+Art. 109 cpv. 1
+Art. 109 cpv. 2
+Art. 110
+Art. 111
+Art. 111 cpv. 1
+Art. 111 cpv. 2
+Art. 111 cpv. 3
+Art. 111 cpv. 4
+Art. 111 cpv. 5
+Art. 112 cpv. 1
+Art. 112 cpv. 1, a)
+Art. 112 cpv. 1, b)
+Art. 112 cpv. 1, c)
+Art. 112 cpv. 1, d)
+Art. 112 cpv. 1, e)
+Art. 113 cpv. 1
+Art. 113 cpv. 2
+Art. 113 cpv. 3
+Art. 114 cpv. 1, b)
+Art. 114 cpv. 3
+Art. 114 cpv. 3, a)
+Art. 114 cpv. 3, b)
+Art. 114 cpv. 3bis
+Art. 114 cpv. 3ter
+Art. 114 cpv. 4
+Art. 114a cpv. 3
+Art. 114a cpv. 4
+Art. 115
+Art. 115 cpv. 1
+Art. 115 cpv. 2
+Art. 134
+Art. 137 cpv. 2
+Art. 7 cpv. 1, d)
+Art. 8 cpv. 1, f)
+Art. 8 cpv. 1, h)
+Art. 18c
+Art. 19
+Art. 20
+Art. 20 cpv. 3
+Art. 21 cpv. 2
+Art. 21a cpv. 1
+Art. 21b cpv. 1, b)
+Art. 21c
+Art. 30 cpv. 1, m)
+Art. 30 cpv. 1, mbis)
+Art. 30 cpv. 1, mter)
+Art. 30 cpv. 1, n)
+Art. 32a
+Art. 33
+Art. 34
+Art. 36 cpv. 1, n)
+Art. 39 cpv. 1, a)
+Art. 39 cpv. 1, t)
+Art. 62a
+Art. 63
+Art. 75 cpv. 1, e)
+Art. 75 cpv. 2, a)
+
+Cambiamento
+modifica
+abrogazione
+abrogazione
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+modifica
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+modifica
+modifica
+
+Rimando AGS
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-033
+2019-033
+2019-033
 2019-033
 2019-033
 2019-033
@@ -7367,7 +7890,7 @@ Rimando AGS
 2019-033
 2019-033
 
-99
+105
 
 720.000
 Decisione
@@ -7402,11 +7925,43 @@ Decisione
 29.08.2019
 29.08.2019
 29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
+12.02.2020
+12.02.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
 
-100
+106
 
 Entrata in vigore
 01.01.2020
@@ -7440,14 +7995,43 @@ Entrata in vigore
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
+01.12.2020
+01.12.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2020
 01.01.2020
-01.01.2020
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elemento
-Art. 63
-Art. 75 cpv. 1, e)
-Art. 75 cpv. 2, a)
 Art. 75 cpv. 2, c)
 Art. 79 cpv. 1, c)
 Art. 79a
@@ -7479,11 +8063,43 @@ Art. 92 cpv. 1, c)
 Art. 92 cpv. 2
 Art. 189d
 Art. 190
+Art. 35 cpv. 1, b)
+Art. 35 cpv. 1bis
+Art. 4
+Art. 4 cpv. 3
+Art. 8b
+Art. 9
+Art. 10
+Art. 15 cpv. 4
+Art. 39 cpv. 1, s)
+Art. 39 cpv. 1, t)
+Art. 40a cpv. 1
+Art. 41 cpv. 1, c)
+Art. 42 cpv. 2, c)
+Art. 42 cpv. 2, d)
+Art. 43 cpv. 1, c)
+Art. 43 cpv. 1, e)
+Art. 44 cpv. 3
+Art. 49 cpv. 1, c)
+Art. 49 cpv. 1, d)
+Art. 70 cpv. 1
+Art. 75a
+Art. 75a cpv. 1
+Art. 75a cpv. 2
+Art. 75a cpv. 3
+Art. 88 cpv. 5
+Art. 98 cpv. 1, b)
+Art. 98 cpv. 1, c)
+Art. 99 cpv. 1
+Art. 99 cpv. 1bis
+Art. 99 cpv. 3
+Art. 99 cpv. 5bis
+Art. 100
+Art. 100 cpv. 5
+Art. 100 cpv. 5, a)
+Art. 100 cpv. 5, b)
 
 Cambiamento
-modifica titolo
-modifica
-modifica
 introduzione
 modifica
 introduzione
@@ -7515,6 +8131,41 @@ introduzione
 modifica
 introduzione
 modifica titolo
+modifica
+introduzione
+modifica titolo
+introduzione
+introduzione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+abrogazione
+modifica
+introduzione
+modifica
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
 
 Rimando AGS
 2019-033
@@ -7548,9 +8199,249 @@ Rimando AGS
 2019-033
 2019-033
 2019-033
-2019-033
-2019-033
-2019-033
+2020-043
+2020-043
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+
+720.000
+Decisione
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+
+Entrata in vigore
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+Elemento
+Art. 100 cpv. 6
+Art. 101 cpv. 1
+Art. 104 cpv. 1
+Art. 104 cpv. 2
+Art. 104 cpv. 3bis
+Art. 105
+Art. 105a
+Art. 105a cpv. 1
+Art. 105a cpv. 1, a)
+Art. 105a cpv. 1, b)
+Art. 105a cpv. 3
+Art. 105a cpv. 4
+Art. 105a cpv. 5
+Art. 105a cpv. 6
+Art. 105abis
+Art. 105ater
+Art. 105aquater
+Art. 105aquinquies
+Art. 105b
+Art. 105b cpv. 1
+Art. 105b cpv. 1, a)
+Art. 105b cpv. 1, b)
+Art. 105b cpv. 1, c)
+Art. 105b cpv. 2
+Art. 105b cpv. 3
+Art. 105b cpv. 4
+Art. 105c
+Art. 105c cpv. 1
+Art. 105c cpv. 2
+Art. 105c cpv. 3
+Art. 105d
+Art. 105d cpv. 1bis
+Art. 105e
+Art. 127 cpv. 2
+Art. 137 cpv. 1
+Art. 145 cpv. 2
+Art. 156 cpv. 2
+Art. 191a
+Art. 192
+
+Cambiamento
+introduzione
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+modifica titolo
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+abrogazione
+modifica titolo
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica titolo
+
+Rimando AGS
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+
+107
 
 720.000
 
@@ -7560,9 +8451,11 @@ atto normativo
 Art. 1
 Art. 1 cpv. 1
 Art. 1 cpv. 1
+Art. 1 cpv. 1
 Art. 1 cpv. 1, b)
 Art. 1 cpv. 1, b)
 Art. 1 cpv. 1, c)
+Art. 1 cpv. 1, d)
 Art. 1 cpv. 1, e)
 Art. 1 cpv. 1, f)
 Art. 1 cpv. 2
@@ -7578,7 +8471,9 @@ Art. 3 cpv. 4
 Art. 3 cpv. 5
 Art. 3 cpv. 6
 Art. 4
+Art. 4
 Art. 4 cpv. 1
+Art. 4 cpv. 3
 Art. 5
 Art. 5 cpv. 1, b)
 Art. 5 cpv. 1, c)
@@ -7595,7 +8490,10 @@ Art. 8 cpv. 1, f)
 Art. 8 cpv. 1, g)
 Art. 8 cpv. 1, h)
 Art. 8a
+Art. 8b
 Art. 9
+Art. 9
+Art. 10
 Art. 10 cpv. 2
 Art. 10 cpv. 3
 Art. 10 cpv. 4
@@ -7610,22 +8508,19 @@ Art. 13 cpv. 3, f)
 Art. 13 cpv. 3, g)
 Art. 14
 Art. 14 cpv. 1
-Art. 14 cpv. 1, a)
-Art. 14 cpv. 1, b)
-Art. 14 cpv. 1, c)
-Art. 14 cpv. 2
-Art. 15 cpv. 1
-Art. 15 cpv. 1, a)
-Art. 15 cpv. 1, b)
+
+108
 
 Decisione
 08.06.1986
 10.03.1996
 17.10.2006
 18.11.2014
+12.02.2019
 13.06.1999
 18.11.2014
 19.10.2010
+12.02.2019
 17.10.2006
 17.10.2006
 17.10.2006
@@ -7641,7 +8536,9 @@ Decisione
 19.10.2010
 19.10.2010
 17.10.2006
+20.10.2020
 19.10.2010
+20.10.2020
 17.10.2006
 21.10.2008
 13.06.1999
@@ -7658,7 +8555,10 @@ Decisione
 31.08.2012
 29.08.2019
 18.06.2009
+20.10.2020
 13.06.1999
+20.10.2020
+20.10.2020
 17.10.2006
 17.10.2006
 17.10.2006
@@ -7673,22 +8573,17 @@ Decisione
 17.10.2006
 10.03.1996
 23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
-23.09.2014
 
 Entrata in vigore
 01.01.1987
 01.01.1997
 01.01.2008
 01.01.2016
+01.01.2021
 01.01.2001
 01.01.2016
 01.01.2014
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
@@ -7704,7 +8599,9 @@ Entrata in vigore
 01.12.2011
 01.12.2011
 01.01.2008
+01.12.2020
 01.01.2011
+01.12.2020
 01.01.2008
 01.01.2009
 01.01.2001
@@ -7721,7 +8618,10 @@ Entrata in vigore
 01.01.2013
 01.01.2020
 01.01.2010
+01.01.2021
 01.01.2001
+01.01.2021
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
@@ -7736,13 +8636,6 @@ Entrata in vigore
 01.01.2008
 01.01.1997
 01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
 
 Cambiamento
 prima versione
@@ -7752,6 +8645,8 @@ modifica
 modifica
 modifica
 modifica
+modifica
+modifica
 abrogazione
 introduzione
 introduzione
@@ -7767,7 +8662,9 @@ modifica
 modifica
 abrogazione
 modifica titolo
+modifica titolo
 modifica
+introduzione
 modifica titolo
 modifica
 abrogazione
@@ -7782,9 +8679,12 @@ modifica
 modifica
 modifica
 abrogazione
+introduzione
 introduzione
 introduzione
 revisione totale
+modifica titolo
+modifica titolo
 abrogazione
 abrogazione
 abrogazione
@@ -7799,35 +8699,33 @@ modifica
 introduzione
 revisione totale
 modifica
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-introduzione
-introduzione
 
 Rimando AGS
 2014-031
+2019-015
 2014-031
+2019-015
 2014-031
+2021-007
+2021-007
 2006, 3319
 2019-033
 2019-033
 2019-033
+2021-007
+2021-007
+2021-007
 2014-020
-2014-020
-2014-020
-2014-020
-2014-020
-2014-020
-2014-020
-2014-020
-
-101
 
 720.000
 Elemento
+Art. 14 cpv. 1, a)
+Art. 14 cpv. 1, b)
+Art. 14 cpv. 1, c)
+Art. 14 cpv. 2
+Art. 15 cpv. 1
+Art. 15 cpv. 1, a)
+Art. 15 cpv. 1, b)
 Art. 15 cpv. 1, c)
 Art. 15 cpv. 2
 Art. 15 cpv. 2, a)
@@ -7838,6 +8736,7 @@ Art. 15 cpv. 2, e)
 Art. 15 cpv. 2, f)
 Art. 15 cpv. 3
 Art. 15 cpv. 3'
+Art. 15 cpv. 4
 Art. 15 cpv. 4
 Art. 16 cpv. 2
 Art. 17
@@ -7886,18 +8785,15 @@ Art. 28
 Art. 29 cpv. 1, b)
 Art. 29 cpv. 1, c)
 Art. 29 cpv. 1, d)
-Art. 29 cpv. 1, e)
-Art. 29 cpv. 1, f)
-Art. 29 cpv. 1, g)
-Art. 29 cpv. 1, h)
-Art. 30 cpv. 1, c)
-Art. 30 cpv. 1, d)
-Art. 30 cpv. 1, e)
-Art. 30 cpv. 1, f)
-
-102
 
 Decisione
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
+23.09.2014
 23.09.2014
 23.09.2014
 23.09.2014
@@ -7909,6 +8805,7 @@ Decisione
 19.10.2010
 23.09.2014
 23.09.2014
+20.10.2020
 17.10.2006
 31.08.2012
 15.02.2016
@@ -7956,16 +8853,15 @@ Decisione
 13.06.1999
 10.03.1996
 10.03.1996
-10.03.1996
-10.03.1996
-10.03.1996
-13.06.1999
-10.03.1996
-10.03.1996
-10.03.1996
-10.03.1996
 
 Entrata in vigore
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
+01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -7977,6 +8873,7 @@ Entrata in vigore
 01.01.2011
 01.01.2016
 01.01.2016
+01.01.2021
 01.01.2008
 01.01.2013
 01.01.2016
@@ -8024,17 +8921,16 @@ Entrata in vigore
 01.01.2001
 01.01.1997
 01.01.1997
-01.01.1997
-01.01.1997
-01.01.1997
-01.01.2001
-01.01.1997
-01.01.1997
-01.01.1997
-01.01.1997
 
 Cambiamento
 introduzione
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 modifica
 abrogazione
 abrogazione
@@ -8045,6 +8941,7 @@ abrogazione
 abrogazione
 introduzione
 introduzione
+modifica
 modifica
 revisione totale
 introduzione
@@ -8089,14 +8986,6 @@ abrogazione
 abrogazione
 abrogazione
 abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
 modifica
 modifica
 modifica
@@ -8112,6 +9001,14 @@ Rimando AGS
 2014-020
 2014-020
 2014-020
+2014-020
+2014-020
+2014-020
+2014-020
+2014-020
+2014-020
+2014-020
+2021-007
 2016-003
 2019-033
 2019-033
@@ -8123,8 +9020,18 @@ Rimando AGS
 2019-033
 -
 
+109
+
 720.000
 Elemento
+Art. 29 cpv. 1, e)
+Art. 29 cpv. 1, f)
+Art. 29 cpv. 1, g)
+Art. 29 cpv. 1, h)
+Art. 30 cpv. 1, c)
+Art. 30 cpv. 1, d)
+Art. 30 cpv. 1, e)
+Art. 30 cpv. 1, f)
 Art. 30 cpv. 1, g)
 Art. 30 cpv. 1, h)
 Art. 30 cpv. 1, hbis)
@@ -8158,6 +9065,8 @@ Art. 34 cpv. 1
 Art. 34 cpv. 3
 Art. 35 cpv. 1, a)
 Art. 35 cpv. 1, b)
+Art. 35 cpv. 1, b)
+Art. 35 cpv. 1bis
 Art. 35 cpv. 2
 Art. 35 cpv. 3
 Art. 36
@@ -8181,18 +9090,18 @@ Art. 38 cpv. 1, e)
 Art. 38 cpv. 1, f)
 Art. 38 cpv. 1, g)
 Art. 38 cpv. 1, h)
-Art. 38 cpv. 1, i)
-Art. 38 cpv. 1, k)
-Art. 38 cpv. 1, l)
-Art. 38 cpv. 1, m)
-Art. 38 cpv. 1, n)
-Art. 38 cpv. 2
-Art. 39 cpv. 1
-Art. 39 cpv. 1, a)
-Art. 39 cpv. 1, t)
-Art. 39 cpv. 2
+
+110
 
 Decisione
+10.03.1996
+10.03.1996
+10.03.1996
+13.06.1999
+10.03.1996
+10.03.1996
+10.03.1996
+10.03.1996
 10.03.1996
 31.08.2012
 31.08.2012
@@ -8226,6 +9135,8 @@ Decisione
 18.06.2004
 10.03.1996
 18.06.2009
+12.02.2020
+12.02.2020
 17.10.2006
 17.10.2006
 13.06.1999
@@ -8248,20 +9159,18 @@ Decisione
 17.10.2006
 17.10.2006
 17.10.2006
-17.10.2006
-13.06.1999
-13.06.1999
-13.06.1999
-13.06.1999
-13.06.1999
-17.10.2006
-17.10.2006
-29.08.2019
-29.08.2019
 17.10.2006
 
 Entrata in vigore
 01.01.1997
+01.01.1997
+01.01.1997
+01.01.2001
+01.01.1997
+01.01.1997
+01.01.1997
+01.01.1997
+01.01.1997
 01.01.2013
 01.01.2013
 01.01.1997
@@ -8294,6 +9203,8 @@ Entrata in vigore
 01.01.2005
 01.01.1997
 01.01.2010
+01.01.2021
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2001
@@ -8316,19 +9227,17 @@ Entrata in vigore
 01.01.2008
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2020
-01.01.2020
 01.01.2008
 
 Cambiamento
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 modifica
 modifica
 introduzione
@@ -8362,6 +9271,8 @@ modifica
 introduzione
 modifica
 modifica
+modifica
+introduzione
 modifica
 modifica
 revisione totale
@@ -8385,16 +9296,6 @@ abrogazione
 modifica
 abrogazione
 modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-modifica
-modifica
-modifica
-modifica
-modifica
 
 Rimando AGS
 2019-033
@@ -8408,17 +9309,27 @@ Rimando AGS
 2019-033
 2019-033
 2019-033
+2020-043
+2020-043
 2019-033
 2016-003
 2016-003
-2019-033
-2019-033
 -
-
-103
 
 720.000
 Elemento
+Art. 38 cpv. 1, i)
+Art. 38 cpv. 1, k)
+Art. 38 cpv. 1, l)
+Art. 38 cpv. 1, m)
+Art. 38 cpv. 1, n)
+Art. 38 cpv. 2
+Art. 39 cpv. 1
+Art. 39 cpv. 1, a)
+Art. 39 cpv. 1, s)
+Art. 39 cpv. 1, t)
+Art. 39 cpv. 1, t)
+Art. 39 cpv. 2
 Art. 39 cpv. 3
 Art. 39 cpv. 4
 Art. 39 cpv. 5
@@ -8428,19 +9339,28 @@ Art. 40
 Art. 40
 Art. 40a
 Art. 40a cpv. 1
+Art. 40a cpv. 1
 Art. 40a cpv. 4
 Art. 40b
 Art. 41 cpv. 1, c)
+Art. 41 cpv. 1, c)
 Art. 42 cpv. 2, c)
+Art. 42 cpv. 2, c)
+Art. 42 cpv. 2, d)
 Art. 43 cpv. 1, a)
 Art. 43 cpv. 1, b)
 Art. 43 cpv. 1, c)
+Art. 43 cpv. 1, c)
 Art. 43 cpv. 1, d)
+Art. 43 cpv. 1, e)
 Art. 44
 Art. 44 cpv. 1
 Art. 44 cpv. 2
 Art. 44 cpv. 3
+Art. 44 cpv. 3
 Art. 47 cpv. 2
+Art. 49 cpv. 1, c)
+Art. 49 cpv. 1, d)
 Art. 50 cpv. 2
 Art. 52 cpv. 1
 Art. 52 cpv. 3
@@ -8464,6 +9384,235 @@ Art. 63 cpv. 1
 Art. 63 cpv. 2
 Art. 63 cpv. 3
 Art. 64
+
+Decisione
+13.06.1999
+13.06.1999
+13.06.1999
+13.06.1999
+13.06.1999
+17.10.2006
+17.10.2006
+29.08.2019
+20.10.2020
+29.08.2019
+20.10.2020
+17.10.2006
+17.10.2006
+21.10.2008
+17.10.2006
+17.10.2006
+15.02.2016
+10.03.1996
+17.10.2006
+10.03.1996
+17.10.2006
+20.10.2020
+17.10.2006
+18.06.2009
+10.03.1996
+20.10.2020
+13.06.1999
+20.10.2020
+20.10.2020
+13.06.1999
+13.06.1999
+10.03.1996
+20.10.2020
+13.06.1999
+20.10.2020
+17.10.2006
+13.06.1999
+17.10.2006
+15.02.2016
+20.10.2020
+18.06.2009
+20.10.2020
+20.10.2020
+17.10.2006
+17.10.2006
+17.10.2006
+10.03.1996
+10.03.1996
+17.10.2006
+17.10.2006
+13.06.1999
+13.06.1999
+13.06.1999
+13.06.1999
+31.08.2012
+18.06.2004
+10.03.1996
+18.06.2009
+18.06.2009
+31.08.2012
+29.08.2019
+29.08.2019
+18.06.2009
+18.06.2009
+13.06.1999
+19.10.2010
+
+Entrata in vigore
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2008
+01.01.2008
+01.01.2009
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.1997
+01.01.2008
+01.01.1997
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2011
+01.01.1997
+01.01.2021
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2001
+01.01.1997
+01.01.2021
+01.01.2001
+01.01.2021
+01.01.2008
+01.01.2001
+01.01.2008
+01.03.2016
+01.01.2021
+01.01.2011
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.1997
+01.01.1997
+01.01.2008
+01.01.2007
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2005
+01.01.1997
+01.01.2011
+01.01.2011
+01.01.2013
+01.01.2020
+01.01.2020
+01.01.2010
+01.01.2010
+01.01.2001
+01.01.2011
+
+Cambiamento
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+abrogazione
+revisione totale
+modifica titolo
+introduzione
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+abrogazione
+modifica
+modifica
+abrogazione
+introduzione
+abrogazione
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+modifica
+modifica titolo
+
+Rimando AGS
+2019-033
+2021-007
+2019-033
+2021-007
+2016-003
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2016-003
+2021-007
+2021-007
+2021-007
+2019-033
+2019-033
+-
+
+111
+
+720.000
+Elemento
 Art. 64 cpv. 1
 Art. 64 cpv. 2
 Art. 64 cpv. 3
@@ -8475,6 +9624,7 @@ Art. 68
 Art. 68 cpv. 3
 Art. 69
 Art. 70
+Art. 70 cpv. 1
 Art. 71
 Titolo 1.7.
 Art. 72
@@ -8485,223 +9635,6 @@ Art. 74 cpv. 1
 Art. 74 cpv. 1bis
 Art. 74 cpv. 2
 Art. 74 cpv. 4
-
-104
-
-Decisione
-17.10.2006
-21.10.2008
-17.10.2006
-17.10.2006
-15.02.2016
-10.03.1996
-17.10.2006
-10.03.1996
-17.10.2006
-17.10.2006
-18.06.2009
-10.03.1996
-13.06.1999
-13.06.1999
-13.06.1999
-10.03.1996
-13.06.1999
-17.10.2006
-13.06.1999
-17.10.2006
-15.02.2016
-18.06.2009
-17.10.2006
-17.10.2006
-17.10.2006
-10.03.1996
-10.03.1996
-17.10.2006
-17.10.2006
-13.06.1999
-13.06.1999
-13.06.1999
-13.06.1999
-31.08.2012
-18.06.2004
-10.03.1996
-18.06.2009
-18.06.2009
-31.08.2012
-29.08.2019
-29.08.2019
-18.06.2009
-18.06.2009
-13.06.1999
-19.10.2010
-19.10.2010
-18.06.2009
-19.10.2010
-10.03.1996
-13.06.1999
-17.10.2006
-13.06.1999
-13.06.1999
-18.06.2004
-13.06.1999
-18.06.2004
-13.06.1999
-17.10.2006
-17.10.2006
-13.06.1999
-18.11.2014
-13.06.1999
-18.06.2004
-18.06.2004
-17.10.2006
-18.06.2004
-
-Entrata in vigore
-01.01.2008
-01.01.2009
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.1997
-01.01.2008
-01.01.1997
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.1997
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.1997
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2008
-01.03.2016
-01.01.2011
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.1997
-01.01.1997
-01.01.2008
-01.01.2007
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2005
-01.01.1997
-01.01.2011
-01.01.2011
-01.01.2013
-01.01.2020
-01.01.2020
-01.01.2010
-01.01.2010
-01.01.2001
-01.01.2011
-01.01.2011
-01.01.2010
-01.01.2011
-01.01.1997
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2001
-01.01.2005
-01.01.2001
-01.01.2005
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2016
-01.01.2001
-01.01.2005
-01.01.2005
-01.01.2007
-01.01.2005
-
-Cambiamento
-modifica
-abrogazione
-introduzione
-introduzione
-abrogazione
-revisione totale
-modifica titolo
-introduzione
-modifica
-modifica
-introduzione
-modifica
-introduzione
-modifica
-modifica
-modifica
-abrogazione
-modifica titolo
-modifica
-modifica
-introduzione
-abrogazione
-introduzione
-modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-abrogazione
-introduzione
-abrogazione
-modifica
-modifica titolo
-modifica
-modifica
-introduzione
-modifica
-introduzione
-introduzione
-modifica titolo
-modifica
-abrogazione
-modifica
-modifica titolo
-modifica
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-modifica
-revisione totale
-revisione totale
-modifica
-revisione totale
-revisione totale
-revisione totale
-introduzione
-revisione totale
-abrogazione
-modifica
-revisione totale
-modifica
-introduzione
-modifica
-introduzione
-
-Rimando AGS
-2016-003
-2016-003
-2019-033
-2019-033
-2014-031
--
-
-720.000
-Elemento
 Art. 74 cpv. 5
 Art. 75 cpv. 1, c)
 Art. 75 cpv. 1, d)
@@ -8713,6 +9646,10 @@ Art. 75 cpv. 2, b)
 Art. 75 cpv. 2, c)
 Art. 75 cpv. 3
 Art. 75a
+Art. 75a
+Art. 75a cpv. 1
+Art. 75a cpv. 2
+Art. 75a cpv. 3
 Art. 76
 Art. 77
 Art. 77 cpv. 3, b)
@@ -8742,34 +9679,32 @@ Art. 81 cpv. 1, g)
 Art. 81 cpv. 1, i)
 Art. 81 cpv. 2
 Art. 81 cpv. 3
-Art. 81a
-Art. 81b
-Art. 82
-Art. 82a
-Art. 83
-Art. 83
-Art. 83 cpv. 5
-Art. 84
-Art. 84 cpv. 1
-Art. 84 cpv. 2
-Art. 84 cpv. 4
-Art. 84 cpv. 5
-Art. 85
-Art. 85
-Art. 85 cpv. 2
-Art. 85 cpv. 3
-Art. 86
-Art. 86
-Art. 86 cpv. 3
-Art. 86 cpv. 4
-Art. 87 cpv. 1
-Art. 87 cpv. 1
-Art. 87 cpv. 2
-Art. 87 cpv. 2
-Art. 87 cpv. 3
-Art. 87 cpv. 3
+
+112
 
 Decisione
+19.10.2010
+18.06.2009
+19.10.2010
+10.03.1996
+13.06.1999
+17.10.2006
+13.06.1999
+13.06.1999
+18.06.2004
+13.06.1999
+18.06.2004
+20.10.2020
+13.06.1999
+17.10.2006
+17.10.2006
+13.06.1999
+18.11.2014
+13.06.1999
+18.06.2004
+18.06.2004
+17.10.2006
+18.06.2004
 18.06.2004
 10.03.1996
 17.10.2006
@@ -8781,6 +9716,10 @@ Decisione
 29.08.2019
 31.08.2012
 31.08.2012
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
 31.08.2012
 31.08.2012
 13.06.1999
@@ -8810,34 +9749,30 @@ Decisione
 15.02.2016
 18.06.2009
 18.06.2004
-29.08.2019
-29.08.2019
-29.08.2019
-29.08.2019
-18.10.2005
-29.08.2019
-29.08.2019
-29.08.2019
-18.06.2009
-13.06.1999
-10.03.1996
-18.06.2009
-17.10.2006
-29.08.2019
-13.06.1999
-17.10.2006
-10.03.1996
-29.08.2019
-18.06.2004
-29.08.2019
-18.06.2009
-29.08.2019
-17.10.2006
-20.10.2015
-19.10.2010
-29.08.2019
 
 Entrata in vigore
+01.01.2011
+01.01.2010
+01.01.2011
+01.01.1997
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
+01.01.2005
+01.01.2001
+01.01.2005
+01.01.2021
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2001
+01.01.2016
+01.01.2001
+01.01.2005
+01.01.2005
+01.01.2007
+01.01.2005
 01.01.2005
 01.01.1997
 01.01.2008
@@ -8849,6 +9784,10 @@ Entrata in vigore
 01.01.2020
 01.01.2013
 01.01.2013
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2013
 01.01.2013
 01.01.2001
@@ -8878,34 +9817,30 @@ Entrata in vigore
 01.01.2016
 01.01.2011
 01.01.2005
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2006
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2011
-01.01.2001
-01.01.1997
-01.01.2011
-01.01.2007
-01.01.2020
-01.01.2001
-01.01.2007
-01.01.1997
-01.01.2020
-01.01.2005
-01.01.2020
-01.01.2010
-01.01.2020
-01.01.2008
-01.01.2018
-01.01.2011
-01.01.2020
 
 Cambiamento
+modifica
+abrogazione
+abrogazione
+abrogazione
+revisione totale
+modifica
+revisione totale
+revisione totale
+modifica
+revisione totale
+revisione totale
+modifica
+revisione totale
+introduzione
+revisione totale
+abrogazione
+modifica
+revisione totale
+modifica
+introduzione
+modifica
+introduzione
 introduzione
 modifica
 modifica
@@ -8917,6 +9852,10 @@ abrogazione
 introduzione
 introduzione
 introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
 revisione totale
 modifica titolo
 modifica
@@ -8946,37 +9885,17 @@ modifica
 introduzione
 modifica
 introduzione
-introduzione
-introduzione
-modifica titolo
-introduzione
-revisione totale
-modifica titolo
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica titolo
-modifica
-modifica
-revisione totale
-modifica titolo
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
 
 Rimando AGS
+2021-007
+2014-031
 2019-033
 2019-033
 2019-033
+2021-007
+2021-007
+2021-007
+2021-007
 2015-005
 2019-033
 2019-033
@@ -8986,30 +9905,43 @@ Rimando AGS
 2019-033
 2015-005
 2016-003
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2019-033
-2016-003
-2019-033
-
-105
+-
 
 720.000
 Elemento
+Art. 81a
+Art. 81b
+Art. 82
+Art. 82a
+Art. 83
+Art. 83
+Art. 83 cpv. 5
+Art. 84
+Art. 84 cpv. 1
+Art. 84 cpv. 2
+Art. 84 cpv. 4
+Art. 84 cpv. 5
+Art. 85
+Art. 85
+Art. 85 cpv. 2
+Art. 85 cpv. 3
+Art. 86
+Art. 86
+Art. 86 cpv. 3
+Art. 86 cpv. 4
+Art. 87 cpv. 1
+Art. 87 cpv. 1
+Art. 87 cpv. 2
+Art. 87 cpv. 2
+Art. 87 cpv. 3
+Art. 87 cpv. 3
 Art. 88
 Art. 88 cpv. 1
 Art. 88 cpv. 2
 Art. 88 cpv. 3, a)
 Art. 88 cpv. 3, c)
 Art. 88 cpv. 3, d)
+Art. 88 cpv. 5
 Art. 88a
 Art. 88a cpv. 1
 Art. 88a cpv. 4
@@ -9043,43 +9975,41 @@ Art. 93
 Art. 94
 Art. 95
 Art. 96 cpv. 1
-Art. 96 cpv. 3
-Art. 97 cpv. 2
-Art. 97 cpv. 3, a)
-Art. 97 cpv. 3, b)
-Art. 97 cpv. 4
-Titolo 2.6.
-Art. 97a'
-Titolo 3.
-Art. 97a
-Art. 97b
-Art. 97c
-Art. 97d
-Titolo 3a.
-Art. 97e
-Art. 97f
-Art. 97g
-Art. 97g cpv. 3
-Art. 97h
-Art. 98 cpv. 1, a)
-Art. 98 cpv. 1, a)
-Art. 98 cpv. 2
-Art. 99 cpv. 1
-Art. 99 cpv. 3
-Art. 99 cpv. 3
-Art. 99 cpv. 4
-Art. 99 cpv. 5
-Art. 99a
-
-106
 
 Decisione
+29.08.2019
+29.08.2019
+29.08.2019
+29.08.2019
+18.10.2005
+29.08.2019
+29.08.2019
+29.08.2019
+18.06.2009
+13.06.1999
+10.03.1996
+18.06.2009
+17.10.2006
+29.08.2019
+13.06.1999
+17.10.2006
+10.03.1996
+29.08.2019
+18.06.2004
+29.08.2019
+18.06.2009
+29.08.2019
+17.10.2006
+20.10.2015
+19.10.2010
+29.08.2019
 10.03.1996
 18.06.2009
 13.06.1999
 13.06.1999
 13.06.1999
 13.06.1999
+20.10.2020
 13.06.1999
 18.06.2009
 31.08.2012
@@ -9113,41 +10043,41 @@ Decisione
 13.06.1999
 13.06.1999
 13.06.1999
-13.06.1999
-13.06.1999
-31.08.2012
-13.06.1999
-13.06.1999
-18.11.2014
-18.11.2014
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-18.11.2014
-31.08.2012
-17.10.2006
-15.02.2016
-10.03.1996
-31.08.2012
-18.06.2009
-15.02.2016
-18.06.2009
-18.06.2009
-15.02.2016
 
 Entrata in vigore
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2006
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2011
+01.01.2001
+01.01.1997
+01.01.2011
+01.01.2007
+01.01.2020
+01.01.2001
+01.01.2007
+01.01.1997
+01.01.2020
+01.01.2005
+01.01.2020
+01.01.2010
+01.01.2020
+01.01.2008
+01.01.2018
+01.01.2011
+01.01.2020
 01.01.1997
 01.01.2011
 01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
+01.01.2021
 01.01.2001
 01.01.2011
 01.01.2013
@@ -9181,41 +10111,41 @@ Entrata in vigore
 01.01.2001
 01.01.2001
 01.01.2001
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2001
-01.01.2001
-01.01.2016
-01.01.2016
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2016
-01.01.2013
-01.01.2008
-01.01.2016
-01.01.1997
-01.01.2013
-01.01.2010
-01.03.2016
-01.01.2010
-01.01.2010
-01.01.2016
 
 Cambiamento
+introduzione
+introduzione
+modifica titolo
+introduzione
+revisione totale
+modifica titolo
+modifica
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica
+revisione totale
+modifica titolo
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
 revisione totale
 modifica
 modifica
 abrogazione
 modifica
 abrogazione
+introduzione
 introduzione
 modifica
 introduzione
@@ -9249,39 +10179,26 @@ abrogazione
 abrogazione
 abrogazione
 modifica
-modifica
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-introduzione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-introduzione
-introduzione
-introduzione
-introduzione
-abrogazione
-revisione totale
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-abrogazione
-introduzione
 
 Rimando AGS
 2019-033
 2019-033
 2019-033
 2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2019-033
+2016-003
+2019-033
+2021-007
+2019-033
+2019-033
+2019-033
+2019-033
 2016-003
 2019-033
 2019-033
@@ -9290,19 +10207,55 @@ Rimando AGS
 2019-033
 2014-031
 2019-033
-2014-031
-2014-031
-2014-031
-2016-003
-2016-003
-2016-003
+-
+
+113
 
 720.000
 Elemento
+Art. 96 cpv. 3
+Art. 97 cpv. 2
+Art. 97 cpv. 3, a)
+Art. 97 cpv. 3, b)
+Art. 97 cpv. 4
+Titolo 2.6.
+Art. 97a'
+Titolo 3.
+Art. 97a
+Art. 97b
+Art. 97c
+Art. 97d
+Titolo 3a.
+Art. 97e
+Art. 97f
+Art. 97g
+Art. 97g cpv. 3
+Art. 97h
+Art. 98 cpv. 1, a)
+Art. 98 cpv. 1, a)
+Art. 98 cpv. 1, b)
+Art. 98 cpv. 1, c)
+Art. 98 cpv. 2
+Art. 99 cpv. 1
+Art. 99 cpv. 1
+Art. 99 cpv. 1bis
+Art. 99 cpv. 3
+Art. 99 cpv. 3
+Art. 99 cpv. 3
+Art. 99 cpv. 4
+Art. 99 cpv. 5
+Art. 99 cpv. 5bis
+Art. 99a
+Art. 100
 Art. 100 cpv. 1
 Art. 100 cpv. 2
 Art. 100 cpv. 4
 Art. 100 cpv. 5
+Art. 100 cpv. 5
+Art. 100 cpv. 5, a)
+Art. 100 cpv. 5, b)
+Art. 100 cpv. 6
+Art. 101 cpv. 1
 Art. 101 cpv. 1
 Art. 101 cpv. 2
 Art. 101 cpv. 3
@@ -9312,278 +10265,899 @@ Art. 103 cpv. 1
 Art. 103 cpv. 3
 Art. 103a
 Art. 104 cpv. 1
+Art. 104 cpv. 1
 Art. 104 cpv. 1, b)
 Art. 104 cpv. 1, d)
 Art. 104 cpv. 1, e)
 Art. 104 cpv. 2
+Art. 104 cpv. 2
+Art. 104 cpv. 3bis
 Art. 104 cpv. 4
+Art. 105
 Art. 105 cpv. 1
 Art. 105 cpv. 2
 Art. 105 cpv. 3
 Art. 105a
+Art. 105a
+
+114
+
+Decisione
+13.06.1999
+13.06.1999
+31.08.2012
+13.06.1999
+13.06.1999
+18.11.2014
+18.11.2014
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+18.11.2014
+31.08.2012
+17.10.2006
+15.02.2016
+20.10.2020
+20.10.2020
+10.03.1996
+31.08.2012
+20.10.2020
+20.10.2020
+18.06.2009
+15.02.2016
+20.10.2020
+18.06.2009
+18.06.2009
+20.10.2020
+15.02.2016
+20.10.2020
+13.06.1999
+13.06.1999
+13.06.1999
+13.06.1999
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+31.08.2012
+20.10.2020
+31.08.2012
+13.06.1999
+13.06.1999
+10.03.1996
+13.06.1999
+13.06.1999
+31.08.2012
+15.02.2016
+20.10.2020
+13.06.1999
+19.10.2010
+31.08.2012
+13.06.1999
+20.10.2020
+20.10.2020
+31.08.2010
+20.10.2020
+15.02.2016
+10.03.1996
+10.03.1996
+10.03.1996
+20.10.2020
+
+Entrata in vigore
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2001
+01.01.2001
+01.01.2016
+01.01.2016
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+01.01.2013
+01.01.2008
+01.01.2016
+01.01.2021
+01.01.2021
+01.01.1997
+01.01.2013
+01.01.2021
+01.01.2021
+01.01.2010
+01.03.2016
+01.01.2021
+01.01.2010
+01.01.2010
+01.01.2021
+01.01.2016
+01.01.2021
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2013
+01.01.2001
+01.01.2001
+01.01.1997
+01.01.2001
+01.01.2001
+01.01.2013
+01.01.2016
+01.01.2021
+01.01.2001
+01.01.2011
+01.01.2013
+01.01.2001
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2016
+01.01.1997
+01.01.1997
+01.01.1997
+01.01.2021
+
+Cambiamento
+modifica
+modifica
+abrogazione
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+revisione totale
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+modifica
+abrogazione
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+revisione totale
+revisione totale
+modifica
+modifica
+introduzione
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+abrogazione
+modifica
+abrogazione
+abrogazione
+introduzione
+modifica titolo
+
+Rimando AGS
+2014-031
+2014-031
+2014-031
+2016-003
+2021-007
+2021-007
+2021-007
+2021-007
+2016-003
+2021-007
+2021-007
+2016-003
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2016-003
+2021-007
+2021-007
+2021-007
+2021-007
+2016-003
+2021-007
+
+720.000
+Elemento
+Art. 105a cpv. 1
+Art. 105a cpv. 1, a)
+Art. 105a cpv. 1, b)
+Art. 105a cpv. 3
+Art. 105a cpv. 4
 Art. 105a cpv. 4
 Art. 105a cpv. 5
+Art. 105a cpv. 5
 Art. 105a cpv. 6
+Art. 105a cpv. 6
+Art. 105abis
+Art. 105ater
+Art. 105aquater
+Art. 105aquinquies
 Art. 105b
+Art. 105b
+Art. 105b cpv. 1
+Art. 105b cpv. 1, a)
+Art. 105b cpv. 1, b)
+Art. 105b cpv. 1, c)
 Art. 105b cpv. 2
+Art. 105b cpv. 2
+Art. 105b cpv. 3
+Art. 105b cpv. 4
 Art. 105c
+Art. 105c
+Art. 105c cpv. 1
+Art. 105c cpv. 2
+Art. 105c cpv. 3
 Art. 105d
+Art. 105d
+Art. 105d cpv. 1bis
 Art. 105d cpv. 3
 Art. 105d cpv. 4
 Art. 105e
+Art. 105e
+Titolo 5.
 Titolo 5.
 Art. 106
+Art. 106
 Art. 106 cpv. 1
+Art. 106 cpv. 1
+Art. 106 cpv. 1, a)
+Art. 106 cpv. 1, b)
+Art. 106 cpv. 1, c)
+Art. 106 cpv. 1, d)
 Art. 106 cpv. 1, e)
 Art. 106 cpv. 1, f)
+Art. 106 cpv. 1, f)
+Art. 106 cpv. 1, g)
+Art. 106 cpv. 2
+Art. 106 cpv. 3
 Art. 106a
+Art. 106a cpv. 2
+Art. 106a cpv. 2, a)
+Art. 106a cpv. 2, b)
+Art. 106a cpv. 2, c)
+Art. 106a cpv. 3
+Art. 107
+Art. 107 cpv. 1
+Art. 107 cpv. 1, a)
+Art. 107 cpv. 1, b)
+Art. 107 cpv. 1, c)
 Art. 107 cpv. 1, c)
 Art. 107 cpv. 1, d)
 Art. 107 cpv. 1, e)
+
+Decisione
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+31.08.2012
+20.10.2020
+19.10.2010
+20.10.2020
+19.10.2010
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+10.03.1996
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+18.06.2004
+20.10.2020
+20.10.2020
+20.10.2020
+10.03.1996
+20.10.2020
+20.10.2020
+20.10.2020
+20.10.2020
+10.03.1996
+20.10.2020
+20.10.2020
+15.02.2016
+15.02.2016
+19.10.2010
+20.10.2020
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+13.06.1999
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+17.10.2006
+
+Entrata in vigore
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2013
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2014
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1997
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2005
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1997
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.1997
+01.01.2021
+01.01.2021
+01.01.2016
+01.01.2016
+01.01.2014
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2001
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2008
+
+Cambiamento
+modifica
+introduzione
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+abrogazione
+introduzione
+modifica titolo
+introduzione
+modifica
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica titolo
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+abrogazione
+abrogazione
+introduzione
+introduzione
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+modifica
+abrogazione
+modifica
+
+Rimando AGS
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2021-007
+2016-003
+2016-003
+2021-007
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+-
+
+115
+
+720.000
+Elemento
+Art. 107 cpv. 1, e)
+Art. 107 cpv. 1, f)
+Art. 107 cpv. 2
 Art. 107 cpv. 2
 Art. 107 cpv. 3
+Art. 107 cpv. 3
 Art. 107 cpv. 4
+Art. 107 cpv. 4
+Art. 107a
+Art. 107b
+Art. 108
 Art. 108 cpv. 1
 Art. 108 cpv. 2
 Art. 108 cpv. 3
 Art. 108 cpv. 4
 Art. 109
+Art. 109 cpv. 1
+Art. 109 cpv. 2
+Art. 110
 Art. 110 cpv. 2, a)
 Art. 110 cpv. 2, c)
 Art. 110 cpv. 4
 Art. 110 cpv. 5
+Art. 111
 Art. 111 cpv. 1
+Art. 111 cpv. 1
+Art. 111 cpv. 2
+Art. 111 cpv. 3
+Art. 111 cpv. 4
+Art. 111 cpv. 5
 Art. 112 cpv. 1
+Art. 112 cpv. 1
+Art. 112 cpv. 1, a)
+Art. 112 cpv. 1, b)
+Art. 112 cpv. 1, c)
+Art. 112 cpv. 1, d)
+Art. 112 cpv. 1, e)
+Art. 113 cpv. 1
+Art. 113 cpv. 2
+Art. 113 cpv. 3
 Art. 113 cpv. 3
 Art. 114
+Art. 114 cpv. 1, b)
+Art. 114 cpv. 3
+Art. 114 cpv. 3, a)
+Art. 114 cpv. 3, b)
+Art. 114 cpv. 3bis
+Art. 114 cpv. 3ter
+Art. 114 cpv. 4
 Art. 114a
+Art. 114a cpv. 3
+Art. 114a cpv. 4
+Art. 115
 Art. 115
 Art. 115 cpv. 1
+Art. 115 cpv. 1
+Art. 115 cpv. 2
 Art. 115 cpv. 2
 Titolo 6.
 Art. 116
 Art. 117
 Art. 118
 Art. 119
-
-Decisione
-13.06.1999
-13.06.1999
-13.06.1999
-13.06.1999
-31.08.2012
-31.08.2012
-13.06.1999
-13.06.1999
-10.03.1996
-13.06.1999
-13.06.1999
-31.08.2012
-15.02.2016
-13.06.1999
-19.10.2010
-31.08.2012
-13.06.1999
-31.08.2010
-15.02.2016
-10.03.1996
-10.03.1996
-10.03.1996
-31.08.2012
-19.10.2010
-19.10.2010
-10.03.1996
-18.06.2004
-10.03.1996
-10.03.1996
-15.02.2016
-15.02.2016
-19.10.2010
-17.10.2006
-17.10.2006
-17.10.2006
-13.06.1999
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-13.06.1999
-17.10.2006
-17.10.2006
-13.06.1999
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
-
-Entrata in vigore
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2013
-01.01.2001
-01.01.2001
-01.01.1997
-01.01.2001
-01.01.2001
-01.01.2013
-01.01.2016
-01.01.2001
-01.01.2011
-01.01.2013
-01.01.2001
-01.01.2013
-01.01.2016
-01.01.1997
-01.01.1997
-01.01.1997
-01.01.2013
-01.01.2014
-01.01.2014
-01.01.1997
-01.01.2005
-01.01.1997
-01.01.1997
-01.01.2016
-01.01.2016
-01.01.2014
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-Cambiamento
-modifica
-modifica
-modifica
-introduzione
-modifica
-modifica
-modifica
-revisione totale
-revisione totale
-modifica
-modifica
-introduzione
-modifica
-modifica
-introduzione
-introduzione
-modifica
-introduzione
-modifica
-abrogazione
-abrogazione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-introduzione
-modifica
-introduzione
-introduzione
-modifica
-modifica titolo
-modifica
-abrogazione
-modifica
-introduzione
-modifica
-abrogazione
-modifica
-modifica
-introduzione
-introduzione
-modifica
-abrogazione
-abrogazione
-abrogazione
-revisione totale
-abrogazione
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-introduzione
-revisione totale
-introduzione
-modifica titolo
-modifica
-modifica
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-abrogazione
-
-Rimando AGS
-2016-003
-2016-003
-2016-003
-2016-003
--
-
-107
-
-720.000
-Elemento
 Art. 120
 Art. 121
 Art. 122 cpv. 1
+
+116
+
+Decisione
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+17.10.2006
+17.10.2006
+13.06.1999
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+13.06.1999
+17.10.2006
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+12.02.2019
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+17.10.2006
+13.01.2015
+
+Entrata in vigore
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2001
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2001
+01.01.2008
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2021
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2016
+
+Cambiamento
+abrogazione
+abrogazione
+modifica
+modifica
+introduzione
+abrogazione
+introduzione
+abrogazione
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+abrogazione
+revisione totale
+modifica
+abrogazione
+modifica titolo
+abrogazione
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+introduzione
+introduzione
+modifica
+modifica
+modifica
+modifica
+modifica
+modifica
+introduzione
+abrogazione
+abrogazione
+introduzione
+modifica
+revisione totale
+abrogazione
+modifica
+introduzione
+introduzione
+introduzione
+introduzione
+abrogazione
+introduzione
+modifica
+introduzione
+modifica titolo
+modifica titolo
+modifica
+modifica
+modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica
+
+Rimando AGS
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2019-015
+2015-005
+
+720.000
+Elemento
 Art. 122 cpv. 2
 Art. 122 cpv. 4
 Art. 122a
@@ -9610,6 +11184,7 @@ Art. 126 cpv. 4
 Art. 126a
 Art. 127 cpv. 1
 Art. 127 cpv. 2
+Art. 127 cpv. 2
 Art. 127 cpv. 3
 Art. 127 cpv. 3
 Art. 128 cpv. 3
@@ -9626,12 +11201,15 @@ Art. 132 cpv. 1
 Art. 132 cpv. 2
 Art. 132 cpv. 3
 Art. 134
+Art. 134
 Art. 134 cpv. 1
 Art. 134 cpv. 2
 Art. 134 cpv. 3
 Art. 135
 Art. 135a
 Art. 137 cpv. 1
+Art. 137 cpv. 1
+Art. 137 cpv. 2
 Art. 137 cpv. 3
 Art. 137 cpv. 4
 Art. 137a
@@ -9646,14 +11224,8 @@ Art. 141
 Art. 142
 Art. 143
 Art. 144
-Art. 144 cpv. 1
-
-108
 
 Decisione
-17.10.2006
-17.10.2006
-13.01.2015
 13.06.1999
 19.04.2016
 13.06.1999
@@ -9680,6 +11252,7 @@ Decisione
 13.06.1999
 13.06.1999
 31.08.2012
+20.10.2020
 10.03.1996
 15.02.2016
 13.06.1999
@@ -9696,12 +11269,15 @@ Decisione
 13.06.1999
 13.06.1999
 17.10.2006
+12.02.2019
 17.10.2006
 17.10.2006
 17.10.2006
 17.10.2006
 13.06.1999
 10.03.1996
+20.10.2020
+12.02.2019
 13.06.1999
 17.10.2006
 31.08.2006
@@ -9716,12 +11292,8 @@ Decisione
 31.08.2006
 31.08.2006
 31.08.2006
-13.06.1999
 
 Entrata in vigore
-01.01.2008
-01.01.2008
-01.01.2016
 01.01.2001
 01.11.2016
 01.01.2001
@@ -9748,6 +11320,7 @@ Entrata in vigore
 01.01.2001
 01.01.2001
 01.01.2013
+01.01.2021
 01.01.1997
 01.01.2016
 01.01.2001
@@ -9764,12 +11337,15 @@ Entrata in vigore
 01.01.2001
 01.01.2001
 01.01.2008
+01.01.2021
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2001
 01.01.1997
+01.01.2021
+01.01.2021
 01.01.2001
 01.01.2008
 01.01.2007
@@ -9784,12 +11360,8 @@ Entrata in vigore
 01.01.2007
 01.01.2007
 01.01.2007
-01.01.2001
 
 Cambiamento
-abrogazione
-abrogazione
-modifica
 modifica
 introduzione
 introduzione
@@ -9814,6 +11386,7 @@ modifica
 modifica
 introduzione
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -9832,12 +11405,15 @@ modifica
 modifica
 modifica
 modifica titolo
+modifica titolo
 modifica
 modifica
 introduzione
 abrogazione
 introduzione
 modifica
+modifica
+abrogazione
 modifica
 modifica
 introduzione
@@ -9852,18 +11428,20 @@ revisione totale
 revisione totale
 abrogazione
 modifica titolo
-modifica
 
 Rimando AGS
-2015-005
 2016-019
 2015-005
 2015-005
 2016-001
 2006, 3319
 2006, 3319
+2021-007
 2016-003
 2016-003
+2019-015
+2021-007
+2019-015
 2006, 3319
 2006, 3319
 2006, 3319
@@ -9874,11 +11452,14 @@ Rimando AGS
 2006, 3319
 2006, 3319
 2006, 3319
--
+
+117
 
 720.000
 Elemento
+Art. 144 cpv. 1
 Art. 145 cpv. 1
+Art. 145 cpv. 2
 Art. 145 cpv. 2
 Art. 145 cpv. 2
 Art. 145 cpv. 3
@@ -9916,6 +11497,7 @@ Art. 155 cpv. 4
 Art. 155 cpv. 4, a)
 Art. 156
 Art. 156 cpv. 2
+Art. 156 cpv. 2
 Art. 156 cpv. 3
 Art. 156 cpv. 4
 Art. 156a
@@ -9941,14 +11523,15 @@ Art. 165a cpv. 1, g)
 Art. 165a cpv. 1, h)
 Art. 166
 Art. 166 cpv. 4
-Art. 167
-Art. 168
-Art. 169 cpv. 1, a)
+
+118
 
 Decisione
 13.06.1999
+13.06.1999
 10.03.1996
 15.02.2016
+20.10.2020
 13.06.1999
 13.06.1999
 13.06.1999
@@ -9984,6 +11567,7 @@ Decisione
 15.02.2016
 18.06.2004
 31.08.2006
+20.10.2020
 18.06.2009
 18.06.2009
 18.06.2004
@@ -10009,14 +11593,13 @@ Decisione
 15.02.2016
 17.10.2006
 16.06.2010
-10.03.1996
-10.03.1996
-17.10.2006
 
 Entrata in vigore
 01.01.2001
+01.01.2001
 01.01.1997
 01.03.2016
+01.01.2021
 01.01.2001
 01.01.2001
 01.01.2001
@@ -10052,6 +11635,7 @@ Entrata in vigore
 01.01.2016
 01.01.2005
 01.01.2007
+01.01.2021
 01.01.2010
 01.01.2010
 01.01.2005
@@ -10077,13 +11661,12 @@ Entrata in vigore
 01.01.2016
 01.01.2008
 01.01.2011
-01.01.1997
-01.01.1997
-01.01.2008
 
 Cambiamento
 modifica
+modifica
 introduzione
+modifica
 modifica
 modifica
 modifica
@@ -10121,6 +11704,7 @@ modifica
 modifica titolo
 modifica
 modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -10144,13 +11728,11 @@ introduzione
 introduzione
 introduzione
 revisione totale
-modifica
-abrogazione
-abrogazione
 modifica
 
 Rimando AGS
 2016-003
+2021-007
 2016-001
 2015-006
 2006, 3320
@@ -10161,6 +11743,7 @@ Rimando AGS
 2016-003
 2016-003
 2006, 3319
+2021-007
 2006, 3319
 2006, 3319
 2016-003
@@ -10168,12 +11751,12 @@ Rimando AGS
 2016-003
 2016-003
 2010, 2409
--
-
-109
 
 720.000
 Elemento
+Art. 167
+Art. 168
+Art. 169 cpv. 1, a)
 Art. 169 cpv. 1, b)
 Art. 169 cpv. 1, c)
 Art. 169 cpv. 1, d)
@@ -10237,13 +11820,11 @@ Art. 183b
 Art. 183b cpv. 1
 Art. 183b cpv. 2
 Art. 185
-Art. 186
-Art. 186 cpv. 1
-Art. 186 cpv. 2
-
-110
 
 Decisione
+10.03.1996
+10.03.1996
+17.10.2006
 17.10.2006
 17.10.2006
 19.10.2010
@@ -10307,11 +11888,11 @@ Decisione
 20.10.2015
 20.10.2015
 17.10.2006
-17.10.2006
-17.10.2006
-17.10.2006
 
 Entrata in vigore
+01.01.1997
+01.01.1997
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2014
@@ -10375,11 +11956,11 @@ Entrata in vigore
 01.01.2017
 01.01.2017
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 
 Cambiamento
+abrogazione
+abrogazione
+modifica
 modifica
 modifica
 modifica
@@ -10443,9 +12024,6 @@ introduzione
 modifica
 modifica
 abrogazione
-modifica titolo
-modifica
-introduzione
 
 Rimando AGS
 2014-031
@@ -10461,8 +12039,13 @@ Rimando AGS
 2016-003
 -
 
+119
+
 720.000
 Elemento
+Art. 186
+Art. 186 cpv. 1
+Art. 186 cpv. 2
 Art. 186 cpv. 3
 Art. 186 cpv. 4
 Art. 187a
@@ -10495,10 +12078,17 @@ Art. 189d
 Art. 190
 Art. 190
 Art. 191
+Art. 191a
+Art. 192
 Art. 192
 Art. 193 cpv. 5
 
+120
+
 Decisione
+17.10.2006
+17.10.2006
+17.10.2006
 17.10.2006
 17.10.2006
 10.03.1996
@@ -10531,10 +12121,15 @@ Decisione
 18.06.2009
 29.08.2019
 19.10.2010
+20.10.2020
 19.10.2010
+20.10.2020
 17.10.2006
 
 Entrata in vigore
+01.01.2008
+01.01.2008
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.1997
@@ -10567,10 +12162,15 @@ Entrata in vigore
 01.01.2011
 01.01.2020
 01.01.2014
+01.01.2021
 01.01.2014
+01.01.2021
 01.01.2008
 
 Cambiamento
+modifica titolo
+modifica
+introduzione
 introduzione
 introduzione
 introduzione
@@ -10603,6 +12203,8 @@ introduzione
 modifica titolo
 modifica titolo
 revisione totale
+introduzione
+modifica titolo
 modifica titolo
 introduzione
 
@@ -10611,6 +12213,6 @@ Rimando AGS
 2016-003
 2019-033
 2019-033
+2021-007
+2021-007
 -
-
-111
