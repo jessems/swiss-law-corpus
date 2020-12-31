@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2020-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20201215/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20201215-it-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20210101-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>concernente la riduzione dei rischi nell’utilizzazione <br>di de
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, <br>ORRPChim)
 
-del 18 maggio 2005 (Stato 15 dicembre 2020) (Stato 15 dicembre 2020)
+del 18 maggio 2005 (Stato 1° gennaio 2021)
 
 Il Consiglio federale svizzero,
 
@@ -366,9 +366,9 @@ Allegato 1.1
   - – clordano (n. CAS 57-74-9);
   - – clorodecone (kepone, n. CAS 143-50-0);
   - – dieldrina (n. CAS 60-57-1);
-  - – endosulfano (n. CAS 115-29-7) e <br> i suoi isomeri (n. CAS 959-98-8 e n. CAS 33213-65-9);
+  - – endosulfano (n. CAS 115-29-7) e i suoi isomeri (n. CAS 959-98-8 e n. CAS 33213-65-9);
   - – endrina (n. CAS 72-20-8);
-  - – eptacloro (n. CAS 76-44-8) ed <br> eptacloro epossido (n. CAS 1024-57-3);
+  - – eptacloro (n. CAS 76-44-8) ed eptacloro epossido (n. CAS 1024-57-3);
   - – mirex (n. CAS 2385-85-5);
   - – toxafene (n. CAS 8001-35-2).
 - b. *Benzeni alogenati*
@@ -455,11 +455,11 @@ Allegato 1.2
   - – pentaclorofenolo (PCP n. CAS 87-86-5), i suoi sali e i composti pentaclorofenossici;
   - – tetraclorofenoli (TeCP), i loro sali e i composti tetraclorofenossici.
 - c. *Bifenili, terfenili e naftaline alogenati*
-  - – bifenili alogenati con formula C<sub>12</sub>H<sub>n</sub>X<sub>10–n</sub>;
+  - – bifenili alogenati con formula C<sub>12</sub>H<sub>n</sub>X<sub>10-n</sub>;
   - X = alogeno, 0 ≤ n ≤ 9;
-  - – terfenili alogenati con formula C<sub>18</sub>H<sub>n</sub>X<sub>14–n</sub>;
+  - – terfenili alogenati con formula C<sub>18</sub>H<sub>n</sub>X<sub>14-n</sub>;
   - X = alogeno, 0 ≤ n ≤ 13;
-  - – naftaline alogenate con formula C<sub>10</sub>H<sub>n</sub>X<sub>8–n</sub>;
+  - – naftaline alogenate con formula C<sub>10</sub>H<sub>n</sub>X<sub>8-n</sub>;
   - X = alogeno, 0 ≤ n ≤ 7.
 - f. *Diarilalcani alogenati*
   - – monometiltetraclorodifenilmetano (n. CAS 76253-60-6);
@@ -469,7 +469,7 @@ Allegato 1.2
 - h. *Acidi grassi triclorofenossici e loro derivati*
   - – 2,4,5-acido 2,4,5-triclorofenossiacetico (n. CAS 93-76-5), i suoi sali e i composti 2,4,5 fenossiacetilici;
   - – acido 2-(2,4,5 triclorofenossi)propionico (n. CAS 93-72-1), i suoi sali e i composti 2-(2,4,5-triclorofenossi)propionici.
-- i. *1,2,4-triclorobenzene (n. CAS 120-82-1).*
+- i. *1,2,4-triclorobenzene*(n. CAS 120-82-1).
 
 Allegato 1.3
 
@@ -764,7 +764,7 @@ Allegato 1.5
 <sup>1</sup> Sono considerati sostanze stabili nell’aria:
 
 - a. i fluorocarburi parzialmente alogenati secondo l’allegato F del Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono[^42];
-- b. gli altri composti organici fluorurati[^43] con una pressione di vapore di almeno 0,1 mbar a 20° C oppure con un punto di ebollizione di al massimo 240° C a 1013,25 mbar e il cui periodo di permanenza medio nell’atmosfera è di almeno 2 anni;
+- b gli altri composti organici fluorurati[^43] con una pressione di vapore di almeno 0,1 mbar a 20° C oppure con un punto di ebollizione di al massimo 240° C a 1013,25 mbar e il cui periodo di permanenza medio nell’atmosfera è di almeno 2 anni;
 - c. l’esafluoruro di zolfo (n. CAS 2551-62-4);
 - d. il trifluoruro di azoto (n. CAS 7783-54-2).
 
@@ -1125,8 +1125,8 @@ Allegato 1.7
 <sup>2</sup> È vietata l’immissione sul mercato:
 
 - a. di termometri per la misurazione della temperatura corporea e altri strumenti di misurazione contenenti mercurio (n. CAS 7439-97-6) e destinati al grande pubblico;
-- b. dei seguenti strumenti di misurazione contenenti mercurio (n. CAS 7439-<br>
-  97-6) o il cui impiego richiede l’uso di mercurio e destinati all’uso professionale o commerciale:
+- b.
+  dei seguenti strumenti di misurazione contenenti mercurio (n. CAS 7439-97-6) o il cui impiego richiede l’uso di mercurio e destinati all’uso professionale o commerciale:
   - 1. barometri,
   - 2. igrometri,
   - 3. manometri,
@@ -1136,13 +1136,13 @@ Allegato 1.7
   - 7. termometri e altre applicazioni termometriche non elettriche,
   - 8. picnometri,
   - 9. strumenti per la determinazione del punto di rammollimento;
-- c.[^51] ...
+- c. di interruttori e relè contenenti mercurio (n. CAS 7439-97-6);
 - d.
   dei seguenti tipi di prodotti contenenti composti di mercurio:
   - 1. prodotti fitosanitari,
-  - 2. biocidi secondo l’articolo 1*a* dell’ordinanza del 18 maggio 2005[^52] sui biocidi (OBioc),
+  - 2. biocidi secondo l’articolo 1*a* dell’ordinanza del 18 maggio 2005[^51] sui biocidi (OBioc),
   - 3. pitture e lacche,
-  - 4. prodotti cosmetici che, in virtù dell’articolo 54 capoversi 4 e 7 dell’ordinanza del 16 dicembre 2016[^53] sulle derrate alimentari e gli oggetti d’uso, non possono contenere composti di mercurio quali conservanti in prodotti per gli occhi,
+  - 4. prodotti cosmetici che, in virtù dell’articolo 54 capoversi 4 e 7 dell’ordinanza del 16 dicembre 2016[^52] sulle derrate alimentari e gli oggetti d’uso, non possono contenere composti di mercurio quali conservanti in prodotti per gli occhi,
   - 5. antisettici topici;
 - e. preparati e oggetti contenenti mercurio (n. CAS 7439-97-6) o composti di mercurio destinati a un’utilizzazione ignota prima del 1° gennaio 2018.
 
@@ -1169,7 +1169,7 @@ Allegato 1.7
 - a. destinati a essere utilizzati come componenti o pezzi di ricambio per apparecchiature che sono necessarie per la tutela degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari;
 - b. destinati a essere utilizzati come componenti o pezzi di ricambio per apparecchiature che, secondo l’allegato 2.18 numero 3, possono comprendere interruttori e relè contenenti mercurio;
 - c. destinati a essere utilizzati per altre apparecchiature non menzionate alla lettera b, che sono state o saranno immesse sul mercato secondo l’allegato 2.18 numero 8 capoversi 1 e 4;
-- d. destinati a essere utilizzati come pezzi di ricambio per gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/<br> 65/UE[^54].
+- d. destinati a essere utilizzati come pezzi di ricambio per gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/65/UE[^53].
 
 <sup>5</sup> Il divieto di immissione sul mercato di biocidi di cui al numero 1.1 capoverso 2 lettera d numero 2 non si applica agli scopi di ricerca e di sviluppo.
 
@@ -1220,7 +1220,7 @@ Nella domanda devono figurare almeno:
 
 Non necessita di un’autorizzazione chi importa:
 
-- a. mercurio (n. CAS 7439-97-6) o un preparato con un contenuto in massa di mercurio pari o superiore al 95 per cento da uno Stato Parte[^55] della Convenzione del 10 ottobre 2013[^56] sul mercurio (Convenzione di Minamata), se la sostanza o il preparato è destinato a scopi di analisi e ricerca;
+- a. mercurio (n. CAS 7439-97-6) o un preparato con un contenuto in massa di mercurio pari o superiore al 95 per cento da uno Stato Parte[^54] della Convenzione del 10 ottobre 2013[^55] sul mercurio (Convenzione di Minamata), se la sostanza o il preparato è destinato a scopi di analisi e ricerca;
 - b. un composto di mercurio o una lega di mercurio se la sostanza o il preparato è destinato a scopi di analisi e ricerca;
 - c. una sostanza menzionata alla lettera a o b oppure un preparato ivi menzionato per essere utilizzato quale sostanza, o in un preparato o in un oggetto, se la sostanza, il preparato o l’oggetto è destinato a scopi di analisi e di ricerca.
 
@@ -1241,7 +1241,7 @@ Nella domanda devono figurare almeno:
 - c.
   per ogni sostanza e ogni preparato da importare:
   - 1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
-  - 2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986[^57] sulla tariffa delle dogane (LTD),
+  - 2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986[^56] sulla tariffa delle dogane (LTD),
   - 3. il tipo d’impiego,
   - 4. la quantità prevista per l’importazione in chilogrammi,
   - 5. la conferma di cui al numero 1.4.3 lettera b;
@@ -1255,7 +1255,7 @@ Nella domanda devono figurare almeno:
 
 #### 1.4.6 Obblighi al momento dell’importazione e del conferimento in un deposito
 
-<sup>1</sup> La persona soggetta all’obbligo di dichiarazione di cui all’articolo 26 della legge del 18 marzo 2005[^58] sulle dogane (LD) deve indicare nella dichiarazione doganale:
+<sup>1</sup> La persona soggetta all’obbligo di dichiarazione di cui all’articolo 26 della legge del 18 marzo 2005[^57] sulle dogane (LD) deve indicare nella dichiarazione doganale:
 
 - a. che l’importazione di mercurio (n. CAS 7439-97-6), di un preparato con un contenuto in massa di mercurio pari o superiore al 95 per cento, di un composto di mercurio o di una lega di mercurio è soggetta ad autorizzazione secondo il presente allegato;
 - b. il numero dell’autorizzazione d’importazione.
@@ -1290,7 +1290,7 @@ Chi intende esportare mercurio (n. CAS 7439-97-6) o preparati con un contenuto i
 
 <sup>1</sup> Un’autorizzazione d’esportazione è rilasciata su domanda se il mercurio (n. CAS 7439-97-6) o i preparati con un contenuto in massa di mercurio pari o superiore al 95 per cento sono destinati, nel Paese di importazione, a scopi di analisi e ricerca e se all’UFAM è stata presentata una certificazione del Paese di importazione che approva tale importazione.
 
-<sup>2</sup> Se l’esportazione è destinata a un Paese che non è Parte[^59] della Convenzione di Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM una certificazione del Paese di importazione, secondo la quale quest’ultimo ha definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione del mercurio.
+<sup>2</sup> Se l’esportazione è destinata a un Paese che non è Parte[^58] della Convenzione di Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM una certificazione del Paese di importazione, secondo la quale quest’ultimo ha definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione del mercurio.
 
 #### 2.2.3 Domanda
 
@@ -1343,7 +1343,7 @@ L’esportatore deve conservare l’autorizzazione d’esportazione per un perio
 
 <sup>1</sup> Se il mercurio (n. CAS 7439-97-6), il composto di mercurio o il preparato mercuriale non è destinato all’elettrolisi cloroalcalina o alla fabbricazione di acetaldeide, cloruro di vinile, metilato o etilato di sodio o potassio, su domanda l’UFAM può, d’intesa con l’UFSP, autorizzare deroghe temporanee al divieto di cui al numero 3.1 lettera c.
 
-<sup>2</sup> È considerata autorizzazione concessa ai sensi del capoverso 1 un’autorizzazione basata sul numero 2.2 capoverso 1 del presente allegato nella versione del 1° luglio 2015[^60].
+<sup>2</sup> È considerata autorizzazione concessa ai sensi del capoverso 1 un’autorizzazione basata sul numero 2.2 capoverso 1 del presente allegato nella versione del 1° luglio 2015[^59].
 
 #### 3.2.2 Presupposti per il rilascio dell’autorizzazione
 
@@ -1382,7 +1382,7 @@ Nella domanda devono figurare almeno:
 | Manutenzione di saldatrici a rulli che funzionano con teste contenenti mercurio | 31 dicembre 2020 |
 | Fabbricazione di capsule di amalgama dentale | 31 dicembre 2027 |
 
-<sup>2</sup> Se l’esportazione è destinata a un Paese che non è Parte[^61] della Convezione di Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM una certificazione del Paese di importazione, secondo la quale quest’ultimo ha definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione del mercurio.
+<sup>2</sup> Se l’esportazione è destinata a un Paese che non è Parte[^60] della Convezione di Minamata, l’autorizzazione d’esportazione è rilasciata solo se è presentata all’UFAM una certificazione del Paese di importazione, secondo la quale quest’ultimo ha definito misure volte a proteggere la salute umana e l’ambiente per la manipolazione del mercurio.
 
 <sup>3</sup> Nella domanda devono figurare almeno:
 
@@ -1413,7 +1413,7 @@ Allegato 1.8
 
 - a. detersivi per tessili secondo l’allegato 2.1;
 - b. prodotti di pulizia secondo l’allegato 2.2;
-- c. cosmetici secondo l’articolo 53 dell’ordinanza del 16 dicembre 2016[^62] sulle derrate alimentari e gli oggetti d’uso;
+- c. cosmetici secondo l’articolo 53 dell’ordinanza del 16 dicembre 2016[^61] sulle derrate alimentari e gli oggetti d’uso;
 - d. prodotti per la lavorazione dei tessili;
 - e. prodotti per la lavorazione della pelle;
 - f. prodotti per la lavorazione dei metalli;
@@ -1472,10 +1472,10 @@ I prodotti tessili che contengono sostanze secondo il numero 1.1 e che sono dest
 
 <sup>1</sup> Per aeromobile ai sensi del numero 4 lettera a, numeri 1 e 3 si intende:
 
-- a. un aeromobile civile che è stato prodotto conformemente a un certificato di omologazione rilasciato conformemente al regolamento (UE) 2018/1139[^63] o a un’approvazione del progetto rilasciata conformemente alle disposizioni nazionali di uno Stato parte della Convenzione del 7 dicembre 1944[^64] relativa all’aviazione civile internazionale dell’Organizzazione dell’aviazione civile internazionale (OACI) o per il quale è stato rilasciato un certificato di aeronavigabilità da uno Stato parte dell’OACI conformemente all’allegato 8 della Convenzione[^65];
+- a. un aeromobile civile che è stato prodotto conformemente a un certificato di omologazione rilasciato conformemente al regolamento (UE) 2018/1139[^62] o a un’approvazione del progetto rilasciata conformemente alle disposizioni nazionali di uno Stato parte della Convenzione del 7 dicembre 1944[^63] relativa all’aviazione civile internazionale dell’Organizzazione dell’aviazione civile internazionale (OACI) o per il quale è stato rilasciato un certificato di aeronavigabilità da uno Stato parte dell’OACI conformemente all’allegato 8 della Convenzione[^64];
 - b. un aeromobile militare.
 
-<sup>2</sup> Per veicolo a motore ai sensi del numero 4 lettera a numeri 2 e 4 si intende un veicolo che rientra nelle classi M, N o O secondo l’allegato II parte A punto 1 della direttiva 2007/46/CE[^66].
+<sup>2</sup> Per veicolo a motore ai sensi del numero 4 lettera a numeri 2 e 4 si intende un veicolo che rientra nelle classi M, N o O secondo l’allegato II parte A punto 1 della direttiva 2007/46/CE[^65].
 
 ### 2.2 Divieti
 
@@ -1485,7 +1485,7 @@ I prodotti tessili che contengono sostanze secondo il numero 1.1 e che sono dest
 
 <sup>3</sup> L’allegato 2.18 si applica alle apparecchiature elettriche ed elettroniche contenenti DecaBDE.
 
-## 3[^67] ...
+## 3[^66] ...
 
 ## 4 Disposizioni transitorie
 
@@ -1519,7 +1519,7 @@ Allegato 1.10
 
 ## 1 Divieto
 
-<sup>1</sup> Le sostanze cancerogene, mutagene o pericolose per la riproduzione di cui all’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006 (regolamento EU-REACH)[^68] nonché le sostanze e i preparati che contengono sostanze di questo tipo non possono essere forniti al grande pubblico se il loro contenuto in massa supera il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^69].
+<sup>1</sup> Le sostanze cancerogene, mutagene o pericolose per la riproduzione di cui all’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006 (regolamento EU-REACH)[^67] nonché le sostanze e i preparati che contengono sostanze di questo tipo non possono essere forniti al grande pubblico se il loro contenuto in massa supera il valore soglia determinante di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^68].
 
 <sup>2</sup> L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 alle modifiche dell’allegato XVII appendici 1–6 del regolamento (CE) n. 1907/2006.
 
@@ -1533,7 +1533,7 @@ Allegato 1.10
 - b. colori per la pittura artistica, fatto salvo l’allegato 1.17;
 - c. carburanti per motori;
 - d. prodotti derivati da oli minerali utilizzati come combustibili in impianti di combustione mobili o fissi e come combustibili in sistemi chiusi;
-- e. sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento (CE) n. 1907/2006[^70] con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
+- e. sostanze di cui all’allegato XVII appendice 11 colonna 1 del regolamento (CE) n. 1907/2006[^69] con le applicazioni ivi elencate alla colonna 2 ed eventuali limitazioni.
 
 <sup>1bis</sup> Il divieto di cui al numero 1 capoverso 3 non si applica alla carta termica utilizzata per applicazioni speciali che richiedono specifiche tecniche aggiuntive. Tra queste rientrano in particolare le applicazioni:
 
@@ -1543,7 +1543,7 @@ Allegato 1.10
 
 <sup>2</sup> L’UFSP, d’intesa con l’UFAM e con la SECO, adegua il capoverso 1 lettera e alle modifiche dell’allegato XVII appendice 11 del regolamento (CE) n. 1907/2006.
 
-<sup>3</sup> Per le sostanze cancerogene, mutagene e pericolose per la riproduzione contenute in prodotti cosmetici si applica l’ordinanza del 16 dicembre 2016[^71] sulle derrate alimentari e gli oggetti d’uso.
+<sup>3</sup> Per le sostanze cancerogene, mutagene e pericolose per la riproduzione contenute in prodotti cosmetici si applica l’ordinanza del 16 dicembre 2016[^70] sulle derrate alimentari e gli oggetti d’uso.
 
 ## 3 Etichettatura particolare
 
@@ -1553,7 +1553,7 @@ Allegato 1.10
 
 ## 4 Disposizione transitoria della modifica del 31 ottobre 2018
 
-Le sostanze che in virtù del regolamento (UE) 2018/675[^72] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 31 maggio 2019.
+Le sostanze che in virtù del regolamento (UE) 2018/675[^71] sono ora elencate nell’allegato XVII appendici 1–6 del regolamento EU-REACH nonché le sostanze e i preparati che contengono sostanze di questo tipo possono essere forniti al grande pubblico fino al 31 maggio 2019.
 
 Allegato 1.11
 
@@ -1563,7 +1563,7 @@ Allegato 1.11
 
 ## 1 Definizione
 
-Sono considerati sostanze o preparati liquidi pericolosi i preparati liquidi con una delle caratteristiche di cui all’articolo 2 paragrafo 2 della direttiva 1999/45/CE[^73] e le sostanze e i preparati liquidi che soddisfano i criteri relativi a una delle seguenti classi o categorie di pericolo di cui all’allegato I del regolamento (CE) n. 1272/2008[^74]:
+Sono considerati sostanze o preparati liquidi pericolosi i preparati liquidi con una delle caratteristiche di cui all’articolo 2 paragrafo 2 della direttiva 1999/45/CE[^72] e le sostanze e i preparati liquidi che soddisfano i criteri relativi a una delle seguenti classi o categorie di pericolo di cui all’allegato I del regolamento (CE) n. 1272/2008[^73]:
 
 - a. classi di pericolo 2.1–2.4, 2.6, 2.7, 2.8 tipi A e B, 2.9, 2.10, 2.12, 2.13 categorie 1 e 2, 2.14 categorie 1 e 2, 2.15 tipi A–F;
 - b. classi di pericolo 3.1–3.6, 3.7 con effetti nocivi sulla funzione sessuale e la fertilità o sullo sviluppo, 3.8 con effetti diversi dagli effetti narcotici, 3.9 e 3.10;
@@ -1580,7 +1580,7 @@ Sono considerati sostanze o preparati liquidi pericolosi i preparati liquidi con
 
 <sup>2</sup> Non devono contenere né coloranti, eccetto per motivi fiscali, né sostanze odorose le sostanze e i preparati liquidi pericolosi:
 
-- a. che sono classificati come pericolosi se inalati e contrassegnati con la frase R 65 secondo l’allegato III della direttiva 67/548/CEE[^75] o con la frase H304 secondo l’allegato III del regolamento (CE) n. 1272/2008[^76]; e
+- a. che sono classificati come pericolosi se inalati e contrassegnati con la frase R 65 secondo l’allegato III della direttiva 67/548/CEE[^74] o con la frase H304 secondo l’allegato III del regolamento (CE) n. 1272/2008[^75]; e
 - b. che possono essere impiegati come combustibile in lampade ornamentali (oli lampanti) e sono destinati al grande pubblico.
 
 ## 3 Etichettatura particolare
@@ -1595,7 +1595,7 @@ Sono considerati sostanze o preparati liquidi pericolosi i preparati liquidi con
 
 <sup>1</sup> Gli oli lampanti e gli accendifuoco liquidi che riportano la frase di rischio R 65 o H304 e sono destinati al grande pubblico devono essere imballati in un recipiente nero e opaco, con una capacità non superiore a un litro.
 
-<sup>2</sup> Le lampade a olio decorative destinate al grande pubblico possono essere immesse sul mercato solo se conformi alle norma SN EN 14059:2002[^77].
+<sup>2</sup> Le lampade a olio decorative destinate al grande pubblico possono essere immesse sul mercato solo se conformi alle norma SN EN 14059:2002[^76].
 
 Allegato 1.12
 
@@ -1618,9 +1618,9 @@ Allegato 1.12
 - a. in sistemi chiusi nell’ambito di processi industriali;
 - b. a scopi di analisi e di ricerca.
 
-<sup>2</sup> Per le benzine sono fatte salve le disposizioni dell’ordinanza del 16 dicembre 1985[^78] contro l’inquinamento atmosferico.
+<sup>2</sup> Per le benzine sono fatte salve le disposizioni dell’ordinanza del 16 dicembre 1985[^77] contro l’inquinamento atmosferico.
 
-## 2[^79] Toluene
+## 2[^78] Toluene
 
 Sono vietati l’immissione sul mercato e l’impiego di toluene (n. CAS 108-88-3) e preparati con un contenuto in massa pari o superiore allo 0,1 per cento di toluene in colle e vernici spray destinate alla vendita al pubblico.
 
@@ -1634,8 +1634,8 @@ Allegato 1.13
 
 È considerato colorante blu il colorante azoico con i seguenti componenti:
 
-- a. disodio-(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-<br> naftolato)(1-(5-cloro-2-ossidofenilazo)-2-naftolato)cromato(1-)<br> (formula bruta C<sub>39</sub>H<sub>23</sub>ClCrN<sub>7</sub>O<sub>12</sub>S.2Na; n. CAS 118685-33-9); e
-- b. trisodio bis(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-<br> naftolato)cromato(1-) (formula bruta C<sub>46</sub>H<sub>30</sub>CrN<sub>10</sub>O<sub>20</sub>S<sub>2</sub>.3Na).
+- a. disodio-(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-naftolato)(1-(5-cloro-2-ossidofenilazo)-2-naftolato)cromato(1-)<br> (formula bruta C<sub>39</sub>H<sub>23</sub>ClCrN<sub>7</sub>O<sub>12</sub>S.2Na; n. CAS 118685-33-9); e
+- b. trisodio bis(6-(4-anisidino)-3-sulfonato-2-(3,5-dinitro-2-ossidofenilazo)-1-naftolato)cromato(1-) (formula bruta C<sub>46</sub>H<sub>30</sub>CrN<sub>10</sub>O<sub>20</sub>S<sub>2</sub>.3Na).
 
 ## 2 Divieti
 
@@ -1645,8 +1645,7 @@ Allegato 1.13
 - b. 4-aminobifenile (n. CAS 92-67-1) e i suoi sali;
 - c. benzidina (n. CAS 92-87-5) e i suoi sali;
 - d. 4-nitrobifenile (n. CAS 92-93-3).
-
-<sup>2</sup> Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con un contenuto in massa di sostanze di cui al paragrafo 1 pari o superiore allo 0,1 per cento.
+- [tab] <sup>2</sup> Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con un contenuto in massa di sostanze di cui al paragrafo 1 pari o superiore allo 0,1 per cento.
 
 <sup>3</sup> Il colorante blu come pure le sostanze e i preparati con un contenuto in massa di colorante blu pari o superiore allo 0,1 per cento non possono essere immessi sul mercato o impiegati per colorare prodotti tessili o in pelle.
 
@@ -1654,7 +1653,7 @@ Allegato 1.13
 
 <sup>1</sup> I divieti di cui al numero 2 capoversi 1 e 2 non si applicano all’immissione sul mercato e all’impiego a scopi di analisi e di ricerca.
 
-<sup>2</sup> Per i coloranti azoici impiegati in prodotti tessili e in pelle e che possono emettere sostanze di cui al numero 2 capoverso 1 o altre ammine aromatiche si applica l’articolo 64 capoverso 2 dell’ordinanza del 16 dicembre 2016[^80] sulle derrate alimentari e gli oggetti d’uso.
+<sup>2</sup> Per i coloranti azoici impiegati in prodotti tessili e in pelle e che possono emettere sostanze di cui al numero 2 capoverso 1 o altre ammine aromatiche si applica l’articolo 64 capoverso 2 dell’ordinanza del 16 dicembre 2016[^79] sulle derrate alimentari e gli oggetti d’uso.
 
 ## 4 Disposizione transitoria
 
@@ -1684,7 +1683,7 @@ Allegato 1.14
   - 1. stampi a una e due componenti vulcanizzati a temperatura ambiente (stampi RTV-2),
   - 2. rivestimenti per pareti e pavimenti.
 
-### 1.3 Relazione con l’ordinanza del 16 dicembre 2016[^81] sulle derrate alimentari e gli oggetti d’uso
+### 1.3 Relazione con l’ordinanza del 16 dicembre 2016[^80] sulle derrate alimentari e gli oggetti d’uso
 
 Si applica l’ordinanza sulle derrate alimentari e gli oggetti d’uso per i materiali tessili, i prodotti di pelletteria e altri oggetti che contengono composti di diottilstagno e destinati a entrare in contatto con il corpo umano, nonché per i materiali e gli oggetti contenenti composti di dibutilstagno e destinati a entrare in contatto con le derrate alimentari nell’ambito della fabbricazione, dell’impiego o dell’imballaggio delle stesse.
 
@@ -1695,7 +1694,7 @@ Si applica l’ordinanza sulle derrate alimentari e gli oggetti d’uso per i ma
 <sup>1</sup> Sono considerati prodotti di protezione:
 
 - a. i biocidi per la protezione dell’acqua non potabile dall’infestazione di organismi nocivi in ambito industriale, commerciale o comunale;
-- b. i biocidi appartenenti al tipo di prodotto 6 (preservanti per prodotti in scatola) di cui all’allegato 10 OBioc[^82];
+- b. i biocidi appartenenti al tipo di prodotto 6 (preservanti per prodotti in scatola) di cui all’allegato 10 OBioc[^81];
 - c. i biocidi appartenenti al tipo di prodotto 7 (preservanti per pellicole) di cui all’allegato 10 OBioc.
 
 <sup>2</sup> Le vernici antivegetative sono biocidi appartenenti al tipo di prodotto 21 di cui all’allegato 10 OBioc.
@@ -1720,7 +1719,7 @@ Sono vietati:
 
 ### 3.1 Divieti
 
-<sup>1</sup> Sono vietati l’immissione sul mercato e l’impiego di di-µ-ossi-di-n-butilstannio-<br>idrossiborano (DBB, n. CAS 75113-37-0).
+<sup>1</sup> Sono vietati l’immissione sul mercato e l’impiego di di-µ-ossi-di-n-butilstannio-idrossiborano (DBB, n. CAS 75113-37-0).
 
 <sup>2</sup> Sono inoltre vietati l’immissione sul mercato e l’impiego di sostanze e preparati con un contenuto in massa di DBB pari o superiore allo 0,1 per cento.
 
@@ -1760,12 +1759,12 @@ Allegato 1.15
 
 | Preparati | Valore limite |
 |---|---|
-| Leganti per la produzione di rivestimenti come strati di fondazione, portanti, leganti e di copertura | 100 mg/kg[^83] |
+| Leganti per la produzione di rivestimenti come strati di fondazione, portanti, leganti e di copertura | 100 mg/kg[^82] |
 | Preparati per il trattamento in superficie di rivestimenti | 100 mg/kg<sup>11</sup> |
 | Sigillanti per le commessure dei rivestimenti | 100 mg/kg<sup>11</sup> |
 | Pitture e lacche | 100 mg/kg<sup>11</sup> |
 
-<sup>2</sup> Sono considerati piattelli contenenti catrame gli oggetti che servono quale bersaglio aereo per il tiro sportivo e che contengono più di 30 mg di PAH per chilogrammo[^84].
+<sup>2</sup> Sono considerati piattelli contenenti catrame gli oggetti che servono quale bersaglio aereo per il tiro sportivo e che contengono più di 30 mg di PAH per chilogrammo[^83].
 
 ## 2 Divieti
 
@@ -1779,7 +1778,7 @@ E vietata:
 
 ## 3 Deroghe
 
-<sup>1</sup> I divieti di cui al numero 2 non si applicano se la Commissione Europea ha rilasciato autorizzazioni secondo l’articolo 60 capoverso 1 del regolamento (CE) n. 1907/<br>2006[^85].
+<sup>1</sup> I divieti di cui al numero 2 non si applicano se la Commissione Europea ha rilasciato autorizzazioni secondo l’articolo 60 capoverso 1 del regolamento (CE) n. 1907/2006[^84].
 
 <sup>2</sup> Su richiesta motivata, l’UFAM d’intesa con l’UFSP e la SECO può concedere deroghe temporanee ai divieti di cui al numero 2 lettere a–c ed e se:
 
@@ -1799,7 +1798,7 @@ Allegato 1.16
 
 Sono considerati acido perfluorottano sulfonato e suoi derivati (PFOS) le sostanze con la formula bruta C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X dove X significa OH, sale metallico [O<sup>–</sup>M<sup>+</sup>], alogenuro, ammide, e altri derivati compresi i polimeri.
 
-### 1.2 Divieti
+## 1.2 Divieti
 
 <sup>1</sup> Sono vietati la fabbricazione, l’immissione sul mercato e l’impiego di PFOS nonché di sostanze e preparati con un contenuto in massa di PFOS pari o superiore allo 0,001 per cento.
 
@@ -1832,11 +1831,11 @@ Sono considerati acido perfluorottano sulfonato e suoi derivati (PFOS) le sostan
 
 ## 2 ...
 
-## 3[^86] Fluoroalchilsilanoli e loro derivati
+## 3[^85] Fluoroalchilsilanoli e loro derivati
 
 ### 3.1 Definizioni
 
-<sup>1</sup> Sono considerati fluoroalchilsilanoli e loro derivati le sostanze con l’elemento strutturale C<sub>6</sub>F<sub>13</sub>(C<sub>2</sub>H<sub>4</sub>)Si(OH)<sub>n</sub>(OX)<sub>3–n</sub> con 0 ≤ n ≤ 3, dove X sta per: qualsiasi gruppo alchilico.
+<sup>1</sup> Sono considerati fluoroalchilsilanoli e loro derivati le sostanze con l’elemento strutturale C<sub>6</sub>F<sub>13</sub>(C<sub>2</sub>H<sub>4</sub>)Si(OH)<sub>n</sub>(OX)<sub>3-n</sub> con 0 ≤ n ≤ 3, dove X sta per: qualsiasi gruppo alchilico.
 
 <sup>2</sup> Le confezioni aerosol, gli spray a pompa e gli atomizzatori sono considerati come confezioni spray.
 
@@ -1856,7 +1855,7 @@ Allegato 1.17
 
 (art. 3)
 
-# Sostanze di cui all’allegato XIV del regolamento (CE) n. 1907/2006<sup>[^87]</sup>
+# Sostanze di cui all’allegato XIV del regolamento (CE) n. 1907/2006<sup>[^86]</sup>
 
 ## 1 Divieti
 
@@ -1866,7 +1865,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 
 <sup>1</sup> I divieti di cui al numero 1 non si applicano all’impiego:
 
-- a. come prodotto intermedio secondo l’articolo 2 capoverso 2 lettera j OPChim[^88];
+- a. come prodotto intermedio secondo l’articolo 2 capoverso 2 lettera j OPChim[^87];
 - b. nei farmaci;
 - c. nelle derrate alimentari e negli alimenti per animali;
 - d. nei prodotti fitosanitari;
@@ -1876,8 +1875,8 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 - h. in prodotti cosmetici, se la sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le seguenti proprietà intrinseche: «cancerogena», «mutagena», «pericolosa per la riproduzione» o «avente altri effetti gravi sulla salute umana»;
 - i. in materiali e oggetti destinati a entrare in contatto con derrate alimentari, se la sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le seguenti proprietà intrinseche: «cancerogena», «mutagena», «pericolosa per la riproduzione» o «avente altri effetti gravi sulla salute umana»;
 - j. nell’ambito della ricerca e dello sviluppo scientifici;
-- k. di sostanze presenti in preparati la cui concentrazione è inferiore allo 0,1 per cento in massa e incluse nell’elenco di cui al numero 5 sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006[^89];
-- l. di sostanze presenti in preparati la cui concentrazione è inferiore ai valori soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^90] che determinano la classificazione del preparato come pericoloso e incluse nell’elenco di cui al numero 5 non sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006.
+- k. di sostanze presenti in preparati la cui concentrazione è inferiore allo 0,1 per cento in massa e incluse nell’elenco di cui al numero 5 sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006[^88];
+- l. di sostanze presenti in preparati la cui concentrazione è inferiore ai valori soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^89] che determinano la classificazione del preparato come pericoloso e incluse nell’elenco di cui al numero 5 non sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006.
 
 <sup>2</sup> Un divieto ai sensi del numero 1 non si applica inoltre:
 
@@ -1938,7 +1937,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 | 1. | 5-ter-butil-2,4,6-trinitro-m-xilene (muschio xilene)<br>n. CE 201-329-4<br>n. CAS 81-15-2 | vPvB | 21 agosto<br>2014 | – | – |
 | 2. | 4,4’-diaminodifenilmetano (MDA) n. CE 202-974-4<br>n. CAS 101-77-9 | Cancerogeno<br>(categoria 1B) | 21 agosto <br>2014 | – | – |
 | 3. | ... |  |  |  |  |
-| 4. | Bis(2-etilesil) ftalato (DEHP) n. CE 204-211-0 n. CAS 117-81-7 | Tossico per la riproduzione (categoria 1B) | 21 febbraio 2015 | Usi nel confezionamento primario dei medicinali di cui al regolamento (CE) n. 726/ 2004[^91], alla direttiva 2001/82/ CE[^92] e/o alla direttiva 2001/83/ CE[^93] |  |
+| 4. | Bis(2-etilesil) ftalato (DEHP) n. CE 204-211-0 n. CAS 117-81-7 | Tossico per la riproduzione (categoria 1B) | 21 febbraio 2015 | Usi nel confezionamento primario dei medicinali di cui al regolamento (CE) n. 726/ 2004[^90], alla direttiva 2001/82/ CE[^91] e/o alla direttiva 2001/83/ CE[^92] |  |
 | 5. | Benzil-butil-ftalato (BBP)<br>n. CE 201-622-7<br>n. CAS 85-68-7 | Tossico per la riproduzione (categoria 1B) | 21 febbraio 2015 | Usi nel confezionamento primario dei medicinali di cui al regolamento (CE) <br>n. 726/2004, alla direttiva 2001/82/CE e/o alla direttiva 2001/83/CE |  |
 | 6. | Dibutil ftalato (DBP)<br>n. CE 201-557-4<br>n. CAS 84-74-2 | Tossico per la riproduzione (categoria 1B) | 21 febbraio 2015 | Usi nel confezionamento primario dei medicinali di cui al regolamento (CE) <br>n. 726/2004, alla direttiva 2001/82/CE e/o alla direttiva 2001/83/CE |  |
 | 7. | Diisobutil ftalato (DIBP) n. CE 201-553-2<br>n. CAS 84-69-5 | Tossico per la riproduzione (categoria 1B) | 21 febbraio 2015 | – | – |
@@ -1972,6 +1971,9 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 | 35. | Acido 1,2- <br>benzenedicarbossilico, esteri alchilici di-C7- 11-ramificati e lineari n. CE 271-084-6<br>n. CAS 68515-42-4 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 36. | Acido 1,2- <br>benzendicarbossilico, dipentilestere, ramificato e lineare <br>n. CE 284-032-2 n. CAS 84777-06-0 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 37. | Ftalato di bis(2-metossietile) n. CE 204-212-6 n. CAS 117-82-8 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
+
+| N. di registrazione | Sostanza | Proprietà intrinseche alla base dei divieti | Periodo di transizione | Impieghi o categorie di impiego esentati | Periodi di revisione |
+|---|---|---|---|---|---|
 | 38. | Dipentilftalato n. CE 205-017-9 n. CAS 131-18-0 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 39. | N-pentilisopentilftalato <br>n. CE —<br>n. CAS 776297-69-9 | Tossico per la riproduzione (categoria 1B) | 2 novembre 2023 | – | – |
 | 40. | Olio di antracene<br>n. CE 292-602-7 <br>n. CAS 90640-80-5 | Cancerogeno (categoria 1B), se il contenuto di benzo[a]pirene supera lo 0,005 %,<br>PBT, vPvB | 2 febbraio 2024 | – | – |
@@ -1985,6 +1987,9 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 | 48. | Perborato di sodio; acido perborico, sale di sodio<br>n. CE 239-172-9; <br>234-390-0 <br>n. CAS — | Tossico per la riproduzione (categoria 1B) | 2 febbraio 2024 | – | – |
 | 49. | Perossometaborato di sodio<br>n. CE 231-556-4 <br>n. CAS 7632-04-4 | Tossico per la riproduzione (categoria 1B) | 2 febbraio 2024 | – | – |
 | 50. | 5-sec-butil-2-(2,4-dimetilcicloes-3-en-1-il)-5- metil-1,3-diossano [1], 5-sec-butil-2-(4,6-dimetilcicloes-3-en-1-il)-5-metil-1,3-diossano [2] (comprendenti qualsiasi singolo stereoisomero di [1] e [2] o qualsiasi combinazione degli stessi)<br>n. CE — <br>n. CAS — | vPvB | 2 maggio 2024 | – | – |
+
+| N. di registrazione | Sostanza | Proprietà intrinseche alla base dei divieti | Periodo di transizione | Impieghi o categorie di impiego esentati | Periodi di revisione |
+|---|---|---|---|---|---|
 | 51. | 2-(2H-benzotriazol-2-il)-4,6-diterzpentilfenolo <br>(UV-328)<br>n. CE 247-384-8 <br>n. CAS 25973-55-1 | PBT, vPvB | 2 agosto 2024 | – | – |
 | 52. | 2,4-di-terz-butil-6-<br>(5-clorobenzotriazol-2-il) fenolo <br>(UV-327)<br>n. CE 223-383-8 <br>n. CAS 3864-99-1 | vPvB | 2 agosto 2024 | – | – |
 | 53. | 2-(2H-benzotriazol-<br>2-il)-4-(terz-butil)-6-(sec- butil)fenolo <br>(UV-350)<br>n. CE 253-037-1 <br>n. CAS 36437-37-3 | vPvB | 2 agosto 2024 | – | – |
@@ -2000,7 +2005,7 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 - a. produzione di un pezzo di ricambio destinato alla riparazione di un oggetto quando la sostanza interessata è o è stata impiegata nella produzione dell’oggetto, il cui funzionamento non è possibile senza l’impiego di questo pezzo di ricambio;
 - b. riparazione di un oggetto quando la sostanza interessata è o è stata impiegata nella produzione dell’oggetto, la cui riparazione è possibile soltanto con l’impiego di questa sostanza.
 
-<sup>2</sup> L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni di cui al capoverso 1. Nel far questo tiene conto delle modifiche dell’allegato XIV al regolamento (CE) n. 1907/2006[^94] e delle registrazioni nell’allegato 3 OPChim.
+<sup>2</sup> L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni di cui al capoverso 1. Nel far questo tiene conto delle modifiche dell’allegato XIV al regolamento (CE) n. 1907/2006[^93] e delle registrazioni nell’allegato 3 OPChim.
 
 Allegato 1.18
 
@@ -2029,10 +2034,10 @@ Allegato 1.18
 
 <sup>5</sup> Per aeromobile civile ai sensi dell’articolo 5 lettera a numeri 1 e 3 si intende:
 
-- a. un aeromobile civile prodotto conformemente a un certificato di omologazione rilasciato a norma del regolamento (UE) n. 2018/1139[^95] o a un’approvazione del progetto rilasciata a norma delle disposizioni nazionali di uno Stato parte della Convenzione del 7 dicembre 1944[^96] relativa all’aviazione civile internazionale dell’Organizzazione per l’aviazione civile internazionale (OACI), o per il quale è stato rilasciato un certificato di aeronavigabilità da uno Stato parte dell’OACI a norma dell’allegato 8 della Convenzione[^97].
+- a. un aeromobile civile prodotto conformemente a un certificato di omologazione rilasciato a norma del regolamento (UE) n. 2018/1139[^94] o a un’approvazione del progetto rilasciata a norma delle disposizioni nazionali di uno Stato parte della Convenzione del 7 dicembre 1944[^95] relativa all’aviazione civile internazionale dell’Organizzazione per l’aviazione civile internazionale (OACI), o per il quale è stato rilasciato un certificato di aeronavigabilità da uno Stato parte dell’OACI a norma dell’allegato 8 della Convenzione[^96].
 - b. un aeromobile militare.
 
-<sup>6</sup> Un veicolo a motore è definito come un veicolo che rientra nelle categorie M, N o O di cui all’allegato II, parte A punto 1 della direttiva 2007/46/CE[^98].
+<sup>6</sup> Un veicolo a motore è definito come un veicolo che rientra nelle categorie M, N o O di cui all’allegato II, parte A punto 1 della direttiva 2007/46/CE[^97].
 
 ## 2 Divieti
 
@@ -2040,7 +2045,7 @@ Allegato 1.18
 
 <sup>2</sup> Per l’immissione sul mercato di apparecchiature elettriche ed elettroniche contenenti ftalati si applica l’allegato 2.18.
 
-## 3 Relazione con l’ordinanza del 16 dicembre 2016[^99] sulle derrate alimentari e gli oggetti d’uso (ODerr)
+## 3 Relazione con l’ordinanza del 16 dicembre 2016[^98] sulle derrate alimentari e gli oggetti d’uso (ODerr)
 
 Per l’immissione sul mercato di materiali e oggetti, giocattoli e oggetti d’uso per lattanti e bambini piccoli si applica l’ODerr.
 
@@ -2049,8 +2054,8 @@ Per l’immissione sul mercato di materiali e oggetti, giocattoli e oggetti d’
 <sup>1</sup> Il divieto di cui al numero 2 capoverso 1 non si applica:
 
 - a. agli strumenti di misurazione da laboratorio e ai loro componenti;
-- b. al confezionamento primario dei medicinali contemplati dal regolamento (CE) n. 726/2004[^100], dalla direttiva 2001/82/CE[^101] e/o dalla direttiva 2001/<br> 83/CE[^102];
-- c. ai dispositivi medici che sottostanno all’ordinanza del 17 ottobre 2011[^103] relativa ai dispositivi medici nonché ai componenti per tali prodotti;
+- b. al confezionamento primario dei medicinali contemplati dal regolamento (CE) n. 726/2004[^99], dalla direttiva 2001/82/CE[^100] e/o dalla direttiva 2001/83/CE[^101];
+- c. ai dispositivi medici che sottostanno all’ordinanza del 17 ottobre 2011[^102] relativa ai dispositivi medici nonché ai componenti per tali prodotti;
 - d. agli oggetti destinati esclusivamente a uso industriale o agricolo o per uso esterno, a condizione che nessun materiale contenente ftalati entri in contatto con la mucosa umana o entri in contatto prolungato con la pelle umana.
 
 ## 5 Disposizioni transitorie
@@ -2101,9 +2106,9 @@ Allegato 2.1
 - e. tensioattivi anionici o non anionici la cui biodegradabilità primaria sia inferiore all’80 per cento;
 - f. tensioattivi cationici o anfoteri la cui biodegradabilità primaria è inferiore all’80 per cento;
 - g. tensioattivi la cui biodegradabilità finale sia inferiore al 60 per cento (mineralizzazione) o al 70 per cento (riduzione di carbonio organico disciolto);
-- h. tensioattivi compresi nell’elenco di cui all’allegato VI del regolamento (CE) n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004[^104], sui detergenti:
+- h. tensioattivi compresi nell’elenco di cui all’allegato VI del regolamento (CE) n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004[^103], sui detergenti:
 
-| Nome (Nomenclatura IUPAC<sup>[^105]</sup>) | N. EINECS o<br> N. ELINCS | N. CAS | Limitazioni |
+| Nome (Nomenclatura IUPAC<sup>[^104]</sup>) | N. EINECS o<br> N. ELINCS | N. CAS | Limitazioni |
 |---|---|---|---|
 
 <sup>2</sup> L’UFAM adegua le disposizioni di cui al capoverso 1 lettera h alle modifiche del regolamento (CE) n. 648/2004.
@@ -2144,13 +2149,13 @@ Allegato 2.1
 - d. gli sbiancanti ottici;
 - e. le sostanze odorose.
 
-<sup>3bis</sup> Se esiste una definizione INCI[^106], i conservanti devono essere indicati secondo tale definizione.
+<sup>3bis</sup> Se esiste una definizione INCI[^105], i conservanti devono essere indicati secondo tale definizione.
 
-<sup>4</sup> Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67 oppure da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n. 1223/2009[^107] sono aggiunte in concentrazione superiore allo 0,01 per cento del peso, esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
+<sup>4</sup> Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67 oppure da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n. 1223/2009[^106] sono aggiunte in concentrazione superiore allo 0,01 per cento del peso, esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
 
-<sup>4bis</sup> Per i detersivi per tessili occorre indicare il nome del prodotto nonché il nome, l’indirizzo e il numero di telefono del fabbricante. Se il detersivo per tessili è importato da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il numero di telefono del responsabile per la prima immissione sul mercato nello SEE. Ciò non si applica all’importazione di detersivi per tessili pericolosi ai sensi dell’articolo 3 OPChim[^108] che sono destinati al grande pubblico.
+<sup>4bis</sup> Per i detersivi per tessili occorre indicare il nome del prodotto nonché il nome, l’indirizzo e il numero di telefono del fabbricante. Se il detersivo per tessili è importato da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il numero di telefono del responsabile per la prima immissione sul mercato nello SEE. Ciò non si applica all’importazione di detersivi per tessili pericolosi ai sensi dell’articolo 3 OPChim[^107] che sono destinati al grande pubblico.
 
-<sup>5</sup> Per i detersivi per tessili devono essere indicati l’indirizzo postale, l’indirizzo <br>e-mail, se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei dati relativi agli ingredienti di cui al numero 5.
+<sup>5</sup> Per i detersivi per tessili devono essere indicati l’indirizzo postale, l’indirizzo e‑mail, se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei dati relativi agli ingredienti di cui al numero 5.
 
 <sup>6</sup> Le indicazioni sono da apporre sull’imballaggio. Se il detersivo per tessili è fornito per un impiego professionale o commerciale, le stesse indicazioni possono essere comunicate in un’altra forma appropriata (ad es. mediante schede tecniche dei dati o schede dei dati di sicurezza).
 
@@ -2173,20 +2178,20 @@ Allegato 2.1
 <sup>4</sup> La scheda dei dati relativi agli ingredienti deve contenere le seguenti indicazioni:
 
 - a. nome del detersivo;
-- b. il nome del fabbricante o della persona responsabile dell’immissione sul mercato nello SEE secondo l’articolo 2 punto 10 del regolamento (CE) n. 648/<br> 2004;
+- b. il nome del fabbricante o della persona responsabile dell’immissione sul mercato nello SEE secondo l’articolo 2 punto 10 del regolamento (CE) n. 648/2004;
 - c.
   tutti gli ingredienti in ordine decrescente in funzione del loro contenuto in peso, secondo la suddivisione seguente:
   - – pari o superiore al 10 per cento,
   - – pari o superiore all’1 per cento, ma inferiore al 10 per cento,
   - – pari o superiore allo 0,1 per cento, ma inferiore all’1 per cento,
   - – inferiore allo 0,1 per cento;
-- d. per ogni ingrediente devono essere indicate la denominazione chimica o IUPAC, il numero CAS e, se disponibili, la definizione INCI[^109] e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non sono considerate ingredienti.
+- d. per ogni ingrediente devono essere indicate la denominazione chimica o IUPAC, il numero CAS e, se disponibili, la definizione INCI<sup>[^108]</sup> e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non sono considerate ingredienti.
 
 ## 6 Deroghe
 
 <sup>1</sup> I requisiti di cui ai numeri 2–5 non si applicano all’importazione di detersivi per tessili se essi sono solo ulteriormente lavorati o diversamente imballati in Svizzera e riesportati nella loro totalità.
 
-<sup>2</sup> Il numero 2 capoverso 1 lettere e–h non si applica ai tensioattivi che sono principi attivi di disinfettanti omologati secondo l’OBioc[^110]. Inoltre, per tali disinfettanti non si applicano i numeri 4 e 5.
+<sup>2</sup> Il numero 2 capoverso 1 lettere e–h non si applica ai tensioattivi che sono principi attivi di disinfettanti omologati secondo l’OBioc<sup>[^109]</sup>. Inoltre, per tali disinfettanti non si applicano i numeri 4 e 5.
 
 <sup>3</sup> Il divieto di cui al numero 2 capoverso 1 lettera g non si applica ai seguenti tensioattivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/2004:
 
@@ -2250,9 +2255,9 @@ Allegato 2.2
 - c. tensioattivi anionici o non ionici la cui biodegradabilità primaria è inferiore all’80 per cento;
 - d. tensioattivi cationici o anfoteri, la cui biodegradabilità primaria è inferiore all’80 per cento;
 - e. tensioattivi la cui biodegradabilità finale è inferiore al 60 per cento (mineralizzazione) o al 70 per cento (riduzione di carbonio organico disciolto);
-- f. tensioattivi figuranti nell’elenco dell’allegato VI del regolamento (CE) n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004[^111], sui detergenti:
+- f. tensioattivi figuranti nell’elenco dell’allegato VI del regolamento (CE) n. 648/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004[^110], sui detergenti:
 
-| Nome (Nomenclatura IUPAC<sup>[^112]</sup>) | N. EINECS o <br>N. ELINCS | N. CAS | Limitazioni |
+| Nome (Nomenclatura IUPAC<sup>[^111]</sup>) | N. EINECS o <br>N. ELINCS | N. CAS | Limitazioni |
 |---|---|---|---|
 
 <sup>1bis</sup> I detersivi per lavastoviglie domestiche non possono essere immessi sul mercato se il loro contenuto complessivo in massa di fosforo è pari o superiore allo 0,3 per cento del dosaggio standard secondo il numero 4 capoverso 1.
@@ -2301,13 +2306,13 @@ Allegato 2.2
 - c. i disinfettanti;
 - d. le sostanze odorose.
 
-<sup>3bis</sup> Se esiste una definizione INCI[^113], i conservanti devono essere indicati secondo tale definizione.
+<sup>3bis</sup> Se esiste una definizione INCI[^112], i conservanti devono essere indicati secondo tale definizione.
 
-<sup>4</sup> Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67, oppure da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n. 1223/2009[^114] sono aggiunte in concentrazione superiore allo 0,01 per cento del peso, esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
+<sup>4</sup> Se sostanze odorose allergeniche riportate con i numeri di riferimento 45, 67, oppure da 69 a 92 nella colonna a dell’elenco di cui all’allegato III del regolamento (CE) n. 1223/2009[^113] sono aggiunte in concentrazione superiore allo 0,01 per cento del peso, esse devono essere indicate secondo la nomenclatura contemplata nel regolamento.
 
-<sup>4bis</sup> Per i prodotti di pulizia occorre indicare il nome del prodotto nonché il nome, l’indirizzo e il numero di telefono del fabbricante. Se il prodotto di pulizia è importato da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il numero di telefono dell’operatore economico responsabile per la prima immissione sul mercato nello SEE. Ciò non si applica all’importazione di prodotti di pulizia pericolosi ai sensi dell’articolo 3 OPChim[^115] che sono destinati al grande pubblico.
+<sup>4bis</sup> Per i prodotti di pulizia occorre indicare il nome del prodotto nonché il nome, l’indirizzo e il numero di telefono del fabbricante. Se il prodotto di pulizia è importato da uno Stato membro dello SEE è possibile indicare il nome, l’indirizzo e il numero di telefono dell’operatore economico responsabile per la prima immissione sul mercato nello SEE. Ciò non si applica all’importazione di prodotti di pulizia pericolosi ai sensi dell’articolo 3 OPChim[^114] che sono destinati al grande pubblico.
 
-<sup>5</sup> Per i prodotti di pulizia devono essere indicati l’indirizzo postale, l’indirizzo e-mail, se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei dati relativi agli ingredienti di cui al numero 5.
+<sup>5</sup> Per i prodotti di pulizia devono essere indicati l’indirizzo postale, l’indirizzo e‑mail, se disponibile, e il numero di telefono ai quali si può richiedere la scheda dei dati relativi agli ingredienti di cui al numero 5.
 
 <sup>6</sup> Le indicazioni sono da apporre sull’imballaggio. Se il prodotto di pulizia è fornito per un impiego professionale o commerciale, le stesse indicazioni possono essere comunicate in un’altra forma appropriata (ad es. mediante schede tecniche dei dati o schede dei dati di sicurezza).
 
@@ -2330,14 +2335,14 @@ Allegato 2.2
 <sup>4</sup> La scheda dei dati relativi agli ingredienti deve contenere le seguenti indicazioni:
 
 - a. nome del prodotto di pulizia;
-- b. il nome del fabbricante o della persona responsabile dell’immissione sul mercato nello SEE secondo l’articolo 2 punto 10 del regolamento (CE) n. 648/<br> 2004;
+- b. il nome del fabbricante o della persona responsabile dell’immissione sul mercato nello SEE secondo l’articolo 2 punto 10 del regolamento (CE) n. 648/2004;
 - c.
   tutti gli ingredienti in ordine decrescente in funzione del loro contenuto in peso, secondo la suddivisione seguente:
   - – pari o superiore al 10 per cento,
   - – pari o superiore all’1 per cento, ma inferiore al 10 per cento,
   - – pari o superiore allo 0,1 per cento, ma inferiore all’1 per cento,
   - – inferiore allo 0,1 per cento;
-- d. per ogni ingrediente devono essere indicate la denominazione chimica o IUPAC, il numero CAS e, se disponibili, la definizione INCI[^116] e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non sono considerate ingredienti.
+- d. per ogni ingrediente devono essere indicate la denominazione chimica o IUPAC, il numero CAS e, se disponibili, la definizione INCI[^115] e la definizione riportata nella farmacopea ufficiale svizzera o europea. Le impurità non sono considerate ingredienti.
 
 ## 6 Deroghe
 
@@ -2348,7 +2353,7 @@ Allegato 2.2
 - a. secondo lo stato della tecnica non esiste una sostanza alternativa; e
 - b. le sostanze menzionate non vengono impiegate in quantità superiori a quelle necessarie per lo scopo perseguito.
 
-<sup>3</sup> Il numero 2 capoverso 1 lettere c–f non si applica ai tensioattivi che sono principi attivi di disinfettanti omologati secondo l’OBioc[^117] o che soddisfano i requisiti fissati dall’ordinanza del 17 ottobre 2001[^118] relativa ai dispositivi medici. Inoltre, per tali disinfettanti non si applicano i numeri 4 e 5.
+<sup>3</sup> Il numero 2 capoverso 1 lettere c–f non si applica ai tensioattivi che sono principi attivi di disinfettanti omologati secondo l’OBioc[^116] o che soddisfano i requisiti fissati dall’ordinanza del 17 ottobre 2001[^117] relativa ai dispositivi medici. Inoltre, per tali disinfettanti non si applicano i numeri 4 e 5.
 
 <sup>4</sup> Il divieto di cui al numero 2 capoverso 1 lettera e non si applica ai seguenti tensioattivi figuranti nell’elenco dell’allegato V del regolamento (CE) n. 648/2004:
 
@@ -2406,7 +2411,7 @@ Allegato 2.3
   - 3. prodotti di pulizia,
   - 4. emulsioni autolucidanti,
   - 5. sigillanti per pavimenti;
-- b. vernici a spruzzo e prodotti di pulizia a spruzzo in confezioni aerosol con un contenuto in massa di 2-(2-butossietossi)etanolo (DEGBE, n. CAS 112-34-5) pari o superiore al 3 per cento, destinati al grande pubblico.
+- b. vernici a spruzzo e prodotti di pulizia a spruzzo in confezioni aerosol <br> con un contenuto in massa di 2-(2-butossietossi)etanolo (DEGBE, n. <br> CAS 112-34-5) pari o superiore al 3 per cento, destinati al grande pubblico.
 
 ### 1<sup>bis</sup>.2 Etichettatura particolare
 
@@ -2456,7 +2461,7 @@ Sono vietati:
 
 ### 4.2 Deroghe
 
-<sup>1</sup> Il divieto di cui al numero 4.1 lettera a non si applica alle sostanze stabili nell’aria e ai preparati contenenti sostanze stabili nell’aria che sono impiegati in impianti per il trattamento delle superfici secondo l’allegato 2 numero 87 dell’ordinanza del 16 dicembre 1985[^119] contro l’inquinamento atmosferico.
+<sup>1</sup> Il divieto di cui al numero 4.1 lettera a non si applica alle sostanze stabili nell’aria e ai preparati contenenti sostanze stabili nell’aria che sono impiegati in impianti per il trattamento delle superfici secondo l’allegato 2 numero 87 dell’ordinanza del 16 dicembre 1985[^118] contro l’inquinamento atmosferico.
 
 <sup>2</sup> Su domanda motivata, l’UFAM può concedere deroghe temporanee ai divieti di cui al numero 4.1 per altri impieghi se:
 
@@ -2466,7 +2471,7 @@ Sono vietati:
 
 ### 4.3 Etichettatura particolare
 
-<sup>1</sup> I contenitori che contengono o conterranno sostanze elencate nell’allegato I del regolamento (UE) n. 517/2014[^120] devono essere etichettati con i seguenti dati:
+<sup>1</sup> I contenitori che contengono o conterranno sostanze elencate nell’allegato I del regolamento (UE) n. 517/2014[^119] devono essere etichettati con i seguenti dati:
 
 - a. la dicitura: «Contiene gas fluorurati ad effetto serra»;
 - b. le designazioni chimiche abbreviate delle sostanze stabili nell’aria che sono nei contenitori, utilizzando la nomenclatura industriale riconosciuta per il campo di applicazione in questione;
@@ -2515,9 +2520,9 @@ Il Cantone può esigere dal detentore di rifiuti di solventi alogenati e dalle d
 
 ## 6 Disposizioni transitorie
 
-<sup>1</sup> Per vernici, adesivi di contatto e svernicianti è ammessa fino al 31 maggio 2020 anche un’etichettatura secondo i numeri 1.2, 2.1 e 3.2 ORRPChim nella versione del 7 novembre 2012[^121].
+<sup>1</sup> Per vernici, adesivi di contatto e svernicianti è ammessa fino al 31 maggio 2020 anche un’etichettatura secondo i numeri 1.2, 2.1 e 3.2 ORRPChim nella versione del 7 novembre 2012[^120].
 
-<sup>2</sup> Per i contenitori con sostanze stabili nell’aria elencate nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^122] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 4.3 ORRPChim nella versione del 7 novembre 2012.
+<sup>2</sup> Per i contenitori con sostanze stabili nell’aria elencate nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^121] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 4.3 ORRPChim nella versione del 7 novembre 2012.
 
 Allegato 2.4
 
@@ -2529,7 +2534,7 @@ Allegato 2.4
 
 ### 1.1 Definizioni
 
-<sup>1</sup> I prodotti per la protezione del legno sono biocidi appartenenti al tipo di prodotto 8 di cui all’allegato 10 dell’OBioc[^123].
+<sup>1</sup> I prodotti per la protezione del legno sono biocidi appartenenti al tipo di prodotto 8 di cui all’allegato 10 dell’OBioc[^122].
 
 <sup>2</sup> Sono considerate oli di catrame in particolare le seguenti sostanze:
 
@@ -2541,7 +2546,7 @@ Allegato 2.4
 - f. olio di antracene (n. CAS 90640-80-5);
 - g. acidi di catrame, carbone, petrolio greggio (n. CAS 95996-85-2);
 - h. creosoto, legname (n. CAS 8021-39-4);
-- i. catrame di carbone alcalino bassobollente, residui di estrazione <br> (n. CAS 122384-78-5).
+- i. catrame di carbone alcalino bassobollente, residui di estrazione (n. CAS 122384-78-5).
 
 ### 1.2 Divieti
 
@@ -2573,7 +2578,7 @@ Allegato 2.4
 
 <sup>4</sup> Il divieto di cui al numero 1.2 capoverso 3 non si applica all’importazione di legname se esso è solo ulteriormente lavorato o diversamente imballato in Svizzera e riesportato nella sua totalità.
 
-<sup>5</sup> L’organo di notifica (art. 77 OPChim[^124]) può concedere deroghe dal divieto di cui al numero 1.2 capoverso 3. Tale decisione è presa d’intesa con i servizi di valutazione competenti definiti nell’articolo 52 OBioc.
+<sup>5</sup> L’organo di notifica (art. 77 OPChim[^123]) può concedere deroghe dal divieto di cui al numero 1.2 capoverso 3. Tale decisione è presa d’intesa con i servizi di valutazione competenti definiti nell’articolo 52 OBioc.
 
 ### 1.4 Impiego in zone di protezione delle acque sotterranee
 
@@ -2628,7 +2633,7 @@ Le vernici antivegetative sono biocidi appartenenti al tipo di prodotto 21 di cu
 
 <sup>2</sup> Per le vernici antivegetative contenenti composti trialchilici o triarilici dello stagno si applicano le disposizioni dell’allegato 1.14.
 
-## 4<sup>bis</sup>[^125] Biocidi contro alghe e muschi
+## 4<sup>bis</sup><sup>[^124]</sup> Biocidi contro alghe e muschi
 
 ### 4<sup>bis</sup>.1 Definizioni
 
@@ -2699,7 +2704,7 @@ Allegato 2.5
 - b. nei cariceti e nelle paludi;
 - c. nelle siepi e nei boschetti campestri nonché in una striscia di 3 metri di larghezza lungo gli stessi;
 - d. nel bosco e in una striscia di tre metri di larghezza lungo il suo margine;
-- e. nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua giusta l’articolo 41*a* OPAc[^126] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a partire dal ciglio della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2009[^127];
+- e. nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua giusta l’articolo 41*a* OPAc[^125] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a partire dal ciglio della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2009[^126];
 - f. nella zona S1 di protezione delle acque sotterranee;
 - g. su e lungo binari ferroviari nelle zone S2 e S<sub>h</sub> di protezione delle acque sotterranee.
 
@@ -2710,7 +2715,7 @@ Allegato 2.5
 - c. su e lungo strade, sentieri e spiazzi;
 - d. su scarpate e strisce verdi lungo le strade e i binari ferroviari.
 
-<sup>3</sup> L’impiego di prodotti fitosanitari nelle zone S2 e S<sub>h</sub> di protezione delle acque sotterranee è disciplinato dall’ordinanza del 12 maggio 2010[^128] sui prodotti fitosanitari.
+<sup>3</sup> L’impiego di prodotti fitosanitari nelle zone S2 e S<sub>h</sub> di protezione delle acque sotterranee è disciplinato dall’ordinanza del 12 maggio 2010[^127] sui prodotti fitosanitari.
 
 <sup>4</sup> Per l’impiego di prodotti fitosanitari nei settori di alimentazione Z<sub>u</sub> e Z<sub>o</sub> i Cantoni, tenendo conto delle deroghe di cui al numero 1.2 capoversi 2, 4 e 5, fissano limitazioni che vanno oltre i requisiti posti dai capoversi 1 e 2 se ciò è necessario per la protezione delle acque. In particolare, limitano l’impiego di un prodotto fitosanitario nel settore d’alimentazione Z<sub>u</sub> se questo viene rilevato in un punto di captazione d’acqua potabile e se, ripetutamente, non vengono rispettati i requisiti fissati per le acque sotterranee utilizzate o che si prevede di utilizzare.
 
@@ -2753,6 +2758,173 @@ Allegato 2.5
 
 <sup>2</sup> Le piccole quantità di prodotti fitosanitari devono essere riprese gratuitamente.
 
+## 4 Esportazione
+
+### 4.1 Divieto
+
+È vietata l’esportazione o il trasferimento delle sostanze e dei preparati seguenti che contengono tali sostanze da un deposito doganale aperto, da un deposito doganale di merci di gran consumo o da un deposito franco doganale in un altro Paese:
+
+| Sostanza | Numero/i CAS rilevante/i |
+|---|---|
+| Atrazina | 1912-24-9 |
+| Diafentiuron | 80060-09-9 |
+| Metidation | 950-37-8 |
+| Paraquat<br>e i suoi sali, compresi: <br>‒ paraquat-dicloruro<br>‒ paraquat-dimetilsolfato | 4685-14-7<br><br>1910-42-5, 75365-73-0<br>2074-50-2 |
+| Profenofos | 41198-08-7 |
+
+### 4.2 Autorizzazione d’esportazione
+
+#### 4.2.1 Obbligo di autorizzazione
+
+Chi intende esportare le sostanze seguenti e i preparati che contengono tali sostanze o chi intende trasferirli in un altro Paese da un deposito doganale aperto, da un deposito doganale di merci di gran consumo o da un deposito franco doganale, necessita di un’autorizzazione dell’UFAM:
+
+| Sostanza | Numero/i CAS rilevante/i |
+|---|---|
+| 1,3-dicloropropene | 542-75-6 |
+| Acefato | 30560-19-1 |
+| Acetoclor | 34256-82-1 |
+| Alletrina | 584-79-2 |
+| Ametrina | 834-12-8 |
+| Amitraz | 33089-61-1 |
+| Antrachinone | 84-65-1 |
+| Arsenico e composti dell’arsenico | 7440-38-2 e altri |
+| Bendiocarb | 22781-23-3 |
+| Bensulide | 741-58-2 |
+| Bensultap | 17606-31-4 |
+| Bioalletrina | 584-79-2 |
+| Bioresmetrina | 28434-01-7 |
+| Bis(triclorometil)solfone | 3064-70-8 |
+| Bitertanolo | 55179-31-2 |
+| Bromacil | 314-40-9 |
+| Butafenacil | 134605-64-4 |
+| Butraline | 33629-47-9 |
+| Butilato | 2008-41-5 |
+| Cadusafos | 95465-99-9 |
+| Carbaril | 63-25-2 |
+| Carbendazim | 10605-21-7 |
+| Carbosulfan | 55285-14-8 |
+| Clorfenvinfos | 470-90-6 |
+| Cloropicrin | 76-06-2 |
+| Clortal-dimetile | 1861-32-1 |
+| Cloruro di colina | 67-48-1 |
+| Cinidon-etile | 142891-20-1 |
+| Cianammide | 420-04-2 |
+| Cianazina | 21725-46-2 |
+| Cibutrina | 28159-98-0 |
+| Ciflutrin | 68359-37-5 |
+| Ciexatin | 13121-70-5 |
+| Diazinone | 333-41-5 |
+| Diclobenil | 1194-65-6 |
+| Diclorvos | 62-73-7 |
+| Dicloran | 99-30-9 |
+| Dicrotofos | 141-66-2 |
+| Dimetenammide | 87674-68-8 |
+| Diniconazolo-M | 83657-18-5 |
+| Dinocap | 131-72-6 |
+| Dinoterb | 1420-07-1 |
+| Etion | 563-12-2 |
+| Etossichina | 91-53-2 |
+| Fenarimol | 60168-88-9 |
+| Fenbutatin ossido | 13356-08-6 |
+| Fenitrotione | 122-14-5 |
+| Fenpropatrin | 39515-41-8 |
+| Fention | 55-38-9 |
+| Fentin idrossido | 76-87-9 |
+| Fentin acetato | 900-95-8 |
+| Fenvalerate | 51630-58-1 |
+| Flurenol | 467-69-6 |
+| Flusilazolo | 85509-19-9 |
+| Furatiocarb | 65907-30-4 |
+| Guazatina | 108173-90-6 |
+| Esaconazolo | 79983-71-4 |
+| Idrametilnon | 67485-29-4 |
+| Ioxynil | 1689-83-4 |
+| Isoproturon | 34123-59-6 |
+| Malation | 121-75-5 |
+| Metabenztiazuron | 18691-97-9 |
+| Metoxuron | 19937-59-8 |
+| Mevinfos | 7786-34-7 |
+| Monolinuron | 1746-81-2 |
+| Nabam | 142-59-6 |
+| Naled | 300-76-5 |
+| Novaluron | 116714-46-6 |
+| Ometoato | 1113-02-6 |
+| Oxadiargil | 39807-15-3 |
+| Ossidemeton-metile | 301-12-2 |
+| Pebulato | 1114-71-2 |
+| Permetrina | 52645-53-1 |
+| Fosalone | 2310-17-0 |
+| Procimidone | 32809-16-8 |
+| Prometrina | 7287-19-6 |
+| Propaclor | 1918-16-7 |
+| Propanil | 709-98-8 |
+| Propargite | 2312-35-8 |
+| Propazina | 139-40-2 |
+| Profam | 122-42-9 |
+| Propoxur | 114-26-1 |
+| Resmetrin | 10453-86-8 |
+| Rotenone | 83-79-4 |
+| Siduron | 1982-49-6 |
+| Simazina | 122-34-9 |
+| Temefos | 3383-96-8 |
+| Terbacil | 5902-51-2 |
+| Terbufos | 13071-79-9 |
+| Terbutrina | 886-50-0 |
+| Tetraclorvinfos | 22248-79-9 |
+| Tetradifon | 116-29-0 |
+| Tetrametrina | 7696-12-0 |
+| Tiociclam idrogenossalato | 31895-22-4 |
+| Tiodicarb | 59669-26-0 |
+| Tiometon | 640-15-3 |
+| Tolilfluanide | 731-27-1 |
+| Triadimefon | 43121-43-3 |
+| Triasulfuron | 82097-50-5 |
+| Tridemorf | 24602-86-6 |
+| Trifluralin | 1582-09-8 |
+| Vamidotion | 2275-23-2 |
+| Vinclozolin | 50471-44-8 |
+| Zineb | 12122-67-7 |
+
+#### 4.2.2 Presupposti per il rilascio dell’autorizzazione
+
+<sup>1</sup> Un’autorizzazione d’esportazione è rilasciata se il richiedente presenta una domanda completa secondo il numero 4.2.3.
+
+<sup>2</sup> Se l’esportazione è destinata a un Paese che non è Parte[^128] della Convenzione di Rotterdam del 10 settembre 1998[^129] concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (Convenzione di Rotterdam), l’autorizzazione d’esportazione è rilasciata solo se il richiedente ha presentato all’UFAM un’attestazione dell’assenso del Paese di importazione.
+
+<sup>3</sup> Se l’esportazione è destinata a un Paese che è Parte della Convenzione di Rotterdam, l’autorizzazione d’esportazione è rilasciata solo se l’UFAM dispone dell’assenso del Paese di importazione.
+
+#### 4.2.3 Domanda
+
+Nella domanda devono figurare le seguenti indicazioni:
+
+- a. il nome e l’indirizzo del richiedente;
+- b. il nome e l’indirizzo degli importatori esteri, suddivisi per Paese destinatario;
+- c. il nome della sostanza di cui al numero 4.2.1, del preparato o dei preparati contenenti tale sostanza e, se del caso, il nome e i tenori della sostanza nei preparati;
+- d. la quantità annua in chilogrammi della sostanza o dei preparati prevista per l’esportazione, suddivisa per importatore e Paese destinatario;
+- e. le indicazioni relative alle contromisure da adottare in caso di infortunio, le indicazioni relative all’eliminazione senza danni e ad altre misure cautelative, quali le misure relative all’esposizione e alla diminuzione delle emissioni;
+- f. le indicazioni sulle utilizzazioni previste;
+- g. la scheda o le schede di dati di sicurezza di cui all’articolo 20 dell’ordinanza del 5 giugno 2015[^130] sui prodotti chimici;
+- h. se del caso, una certificazione secondo il numero 4.2.2 capoverso 2.
+
+#### 4.2.4 Decisione
+
+<sup>1</sup> L’UFAM decide entro 30 giorni dalla ricezione di tutti i documenti richiesti.
+
+<sup>2</sup> L’autorizzazione d’esportazione è rilasciata per un periodo massimo di dodici mesi e scade di volta in volta al termine dell’anno civile; è munita di un numero specifico per Paese.
+
+#### 4.2.5 Obblighi al momento dell’esportazione
+
+<sup>1</sup> La persona soggetta all’obbligo di dichiarazione di cui all’articolo 26 della legge del 18 marzo 2005[^131] sulle dogane deve indicare nella dichiarazione doganale:
+
+- a. che l’esportazione della sostanza di cui al numero 4.2.1 o dei preparati che contengono tale sostanza è soggetta ad autorizzazione conformemente al presente allegato;
+- b. il numero specifico per Paese dell’autorizzazione d’esportazione.
+
+<sup>2</sup> Su domanda dell’ufficio doganale la persona soggetta all’obbligo di dichiarazione deve presentare una copia dell’autorizzazione d’esportazione secondo il presente allegato.
+
+<sup>3</sup> In caso di trasferimento da un deposito doganale aperto, da un deposito di merci di gran consumo o da un deposito franco doganale, il depositario o il depositante deve indicare in un inventario il numero specifico per Paese dell’autorizzazione d’esportazione in un inventario di tutte le merci depositate.
+
+<sup>4</sup> Per l’etichetta e la messa a disposizione della scheda di dati di sicurezza si applicano le disposizioni di cui all’articolo 5 capoversi 1 e 3 dell’ordinanza PIC del 10 novembre 2004[^132].
+
 Allegato 2.6
 
 (art. 3)
@@ -2761,7 +2933,7 @@ Allegato 2.6
 
 ## 1 Definizioni
 
-<sup>1</sup> Nel presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 2001[^129] sui concimi (OCon).
+<sup>1</sup> Nel presente allegato si applicano le definizioni dell’ordinanza del 10 gennaio 2001[^133] sui concimi (OCon).
 
 <sup>2</sup> Le superfici coltivate a foraggio sono prati e pascoli, nonché superfici agricole, il cui raccolto viene impiegato interamente o in parte per l’alimentazione del bestiame. Fanno eccezione le superfici agricole dalle quali si raccolgono soltanto i chicchi o le pannocchie.
 
@@ -2787,8 +2959,8 @@ Allegato 2.6
 | Nichel (Ni) | 30 |
 | Piombo (Pb) | 120 |
 | Zinco (Zn) | 400** |
-| * a partire da una quota superiore al 50 % di escrementi di suini rispetto alla sostanza <br>secca 150 g/t TS |  |
-| ** a partire da una quota superiore al 50 % di escrementi di suini rispetto alla sostanza <br>secca 600 g/t TS |  |
+| * a partire da una quota superiore al 50 % di escrementi di suini rispetto alla sostanza secca 150 g/t TS |  |
+| ** a partire da una quota superiore al 50 % di escrementi di suini rispetto alla sostanza secca 600 g/t TS |  |
 
 <sup>2</sup> Per il compost e il digestato si applicano in via suppletiva le seguenti esigenze relative ai corpi estranei inerti:
 
@@ -2844,7 +3016,7 @@ Il tenore di inquinanti nei concimi organo-minerali non deve superare i valori l
 | Idrocarburi aromatici policiclici (PAH): | 25 grammi per tonnellata di fosforo (P)<sup>1</sup> |
 | Bifenili policlorati (PCB) | 0,5 grammi per tonnellata di fosforo (P)<sup>2</sup> |
 | Diossine (PCDD) e furani (PCDF) | 120 nanogrammi I-TEQ per chilogrammo di fosforo (P)<sup>3</sup> |
-| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): <br>naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene |  |
+| <sup>1</sup> Somma dei seguenti 16 composti PAH prioritari dell’EPA (Priority pollutants list): naftalina, acenaftilene, acenaftene, fluorene, fenantrene, antracene, fluorantene, pirene, benzo(a)antracene, crisene, benzo(b)fluorantene, benzo(k)fluorantene, benzo(a)pirene, indeno(1,2,3-cd)pirene, dibenz(a,h)antracene e benzo(ghi)perilene |  |
 | <sup>2</sup> Somma dei 7 isomeri secondo l’IRMM (Institute for Reference Materials and Measurements) IUPAC-n. 28, 52, 101, 118, 138, 153, 180 |  |
 | <sup>3</sup> I-TEQ = equivalente internazionale di tossicità |  |
 
@@ -2894,7 +3066,7 @@ Il tenore di inquinanti nei concimi organo-minerali non deve superare i valori l
 - a. nelle regioni protette in virtù del diritto federale o cantonale sulla protezione della natura, salvo che prescrizioni o accordi determinanti stabiliscano altrimenti;
 - b. nelle praterie a carice e nelle paludi per le quali non si applicano le disposizioni di cui alla lettera a;
 - c. nelle siepi e nei boschetti campestri nonché in una striscia di tre metri di larghezza lungo gli stessi;
-- d. nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua giusta l’articolo 41*a* OPAc[^130] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a partire dal ciglio della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2009[^131];
+- d. nelle acque superficiali e in una striscia di 3 metri di larghezza lungo le rive delle stesse; nel caso di corsi d’acqua per i quali è stato stabilito uno spazio riservato ai corsi d’acqua giusta l’articolo 41*a* OPAc[^134] oppure, in virtù dell’articolo 41*a* capoverso 5 OPAc, si è rinunciato espressamente a stabilire uno spazio riservato ai corsi d’acqua, la striscia viene misurata a partire dalla linea di sponda e per gli altri corsi d’acqua nonché per le acque stagnanti a partire dal ciglio della scarpata conformemente al Promemoria sulla corretta misurazione e gestione delle fasce tampone KIP/PIOCH 2009[^135];
 - e. nella zona S1 di protezione delle acque sotterranee.
 
 <sup>2</sup> I concimi aziendali fluidi e i concimi ottenuti dal riciclaggio fluidi non possono essere impiegati nelle zone S2 e S<sub>h</sub> di protezione delle acque sotterranee.
@@ -3035,9 +3207,9 @@ Allegato 2.9
 
 <sup>3</sup> Sono pneumatici ai sensi del presente allegato i pneumatici di veicoli delle classi seguenti:
 
-- a. classe M, N o O secondo l’allegato II paragrafo A della direttiva 2007/<br> 46/CE[^132];
-- b. classe T, R o S secondo l’allegato II capitolo A della direttiva 2003/37/CE[^133];
-- c. classi L1e–L7e secondo l’articolo 1 paragrafi 2 e 3 della direttiva 2002/<br> 24/CE[^134].
+- a. classe M, N o O secondo l’allegato II paragrafo A della direttiva 2007/46/CE[^136];
+- b. classe T, R o S secondo l’allegato II capitolo A della direttiva 2003/37/CE[^137];
+- c. classi L1e–L7e secondo l’articolo 1 paragrafi 2 e 3 della direttiva 2002/24/CE[^138].
 
 ## 2 Divieti
 
@@ -3072,13 +3244,13 @@ Allegato 2.9
     - – orologi da polso, bracciali, maschere, fasce per la fronte;
 - f. l’immissione sul mercato e l’impiego di acrilammide (n. CAS 79-06-1) nonché di sostanze e preparati con un contenuto in massa di acrilammide pari o superiore allo 0,1 per cento per applicazioni di consolidamento del suolo quali ad esempio l’iniezione, l’iniezione in profondità, la ripassatura dei giunti o la sigillatura.
 
-<sup>1bis</sup> I metodi di verifica e di analisi per la determinazione dei valori limite di cui al capoverso 1 lettere d ed e si fondano sull’allegato XVII voce 50 del regolamento (CE) n. 1907/2006[^135].
+<sup>1bis</sup> I metodi di verifica e di analisi per la determinazione dei valori limite di cui al capoverso 1 lettere d ed e si fondano sull’allegato XVII voce 50 del regolamento (CE) n. 1907/2006[^139].
 
 <sup>2</sup> Per le confezioni aerosol destinate alla fabbricazione di materie plastiche espanse si applica l’allegato 2.12.
 
 <sup>3</sup> Agli imballaggi di plastica contenenti cadmio si applica l’allegato 2.16 numero 4.
 
-<sup>4</sup> Ai giocattoli e agli oggetti per lattanti e bambini in tenera età contenenti idrocarburi policiclici aromatici di cui al capoverso 1 lettera d numero 2 si applica l’ordinanza del 16 dicembre 2016[^136] sulle derrate alimentari e gli oggetti d’uso.
+<sup>4</sup> Ai giocattoli e agli oggetti per lattanti e bambini in tenera età contenenti idrocarburi policiclici aromatici di cui al capoverso 1 lettera d numero 2 si applica l’ordinanza del 16 dicembre 2016<sup>[^140]</sup> sulle derrate alimentari e gli oggetti d’uso.
 
 ## 3 Deroghe
 
@@ -3123,7 +3295,7 @@ Allegato 2.9
 
 ## 4<sup>bis</sup> Imballaggio particolare
 
-L’imballaggio di un preparato, il cui contenuto in massa di diisocianato di metilendifenile è pari o superiore allo 0,1 per cento e che è destinato al grande pubblico, deve contenere guanti protettivi conformi alle prescrizioni di cui all’articolo 13 capoverso 2 in combinato disposto con l’articolo 12 capoverso 2 dell’ordinanza del 19 maggio 2010[^137] sulla sicurezza dei prodotti. Ciò non si applica agli imballaggi di colle a caldo.
+L’imballaggio di un preparato, il cui contenuto in massa di diisocianato di metilendifenile è pari o superiore allo 0,1 per cento e che è destinato al grande pubblico, deve contenere guanti protettivi conformi alle prescrizioni di cui all’articolo 13 capoverso 2 in combinato disposto con l’articolo 12 capoverso 2 dell’ordinanza del 19 maggio 2010[^141] sulla sicurezza dei prodotti. Ciò non si applica agli imballaggi di colle a caldo.
 
 ## 5 Obbligo di notifica
 
@@ -3168,13 +3340,13 @@ Allegato 2.10
 
 <sup>6</sup> Un apparecchio è un sistema di generazione di freddo dotato di una spina elettrica non collegato permanentemente a un condotto di distribuzione del freddo o del calore. Gli apparecchi fissi sono considerati apparecchi e non impianti.
 
-<sup>7</sup> Il freddo positivo è il raffreddamento di derrate alimentari o merci deperibili se la temperatura di utilizzo non è inferiore a 0 °C o se non si verifica alcun congelamento.[^138]
+<sup>7</sup> Il freddo positivo è il raffreddamento di derrate alimentari o merci deperibili se la temperatura di utilizzo non è inferiore a 0 °C o se non si verifica alcun congelamento.[^142]
 
-<sup>8</sup> Il freddo negativo è il raffreddamento di derrate alimentari o merci deperibili con una temperatura utile non inferiore a –25 °C.[^139]
+<sup>8</sup> Il freddo negativo è il raffreddamento di derrate alimentari o merci deperibili con una temperatura utile non inferiore a –25 °C.[^143]
 
-<sup>9</sup> La surgelazione è il raffreddamento di derrate alimentari o merci deperibili con una temperatura utile inferiore a –25 °C.[^140]
+<sup>9</sup> La surgelazione è il raffreddamento di derrate alimentari o merci deperibili con una temperatura utile inferiore a –25 °C.[^144]
 
-<sup>10</sup> La capacità di raffreddamento di un impianto è la sua effettiva capacità di raffreddamento ai picchi di consumo e per un impianto progettato secondo lo stato della tecnica. [^141]
+<sup>10</sup> La capacità di raffreddamento di un impianto è la sua effettiva capacità di raffreddamento ai picchi di consumo e per un impianto progettato secondo lo stato della tecnica. [^145]
 
 ## 2 Fabbricazione, immissione sul mercato, importazione ed esportazione
 
@@ -3215,18 +3387,18 @@ Allegato 2.10
   pompe di calore per l’approvvigionamento di calore di prossimità e a distanza:
   - 1. con una potenza di raffreddamento superiore a 600 kW, o
   - 2. se il prodotto refrigerante stabile nell’aria utilizzato presenta un potenziale di effetto serra superiore a 2100;
-- e. piste di pattinaggio con ghiaccio artificiale, esclusi gli impianti in eserciziotemporaneamente.[^142]
+- e. piste di pattinaggio con ghiaccio artificiale, esclusi gli impianti in eserciziotemporaneamente.[^146]
 
-<sup>4</sup> È vietata l’immissione sul mercato di impianti per l’utilizzo di aria fredda che funzionano con refrigeranti stabili nell’aria e che non sono dotati di un circuito del vettore del freddo se:
+<sup>4</sup> È vietata l'immissione sul mercato di impianti per l’utilizzo di aria fredda che funzionano con refrigeranti stabili nell’aria e che non sono dotati di un circuito del vettore del freddo se:
 
 - a. utilizzano almeno tre unità di evaporazione e hanno una potenza di raffreddamento superiore a 80 kW; o
-- b.[^143] utilizzano più di 40 unità di evaporazione.
+- b.[^147] utilizzano più di 40 unità di evaporazione.
 
-<sup>5</sup> È vietata l’immissione sul mercato di impianti con condensatori raffreddati ad aria contenenti un refrigerante stabile nell’aria con un potenziale di effetto serra superiore a 4000, nei limiti del potenziale di effetto serra massimo consentito conformemente al numero 2.1 capoverso 3.
+<sup>5</sup> È vietata l'immissione sul mercato di impianti con condensatori raffreddati ad aria contenenti un refrigerante stabile nell’aria con un potenziale di effetto serra superiore a 4000, nei limiti del potenziale di effetto serra massimo consentito conformemente al numero 2.1 capoverso 3.
 
 <sup>6</sup> È vietata l’immissione sul mercato di impianti dotati di un condensatore raffreddato ad aria e con una potenza di raffreddamento superiore a 100 kW se:
 
-- a.
+- a
   per kW di potenza di raffreddamento contengono:
   - 1. più di 0,18 kg di un prodotto refrigerante stabile nell’aria con un potenziale di effetto serra superiore a 1900,
   - 2. più di 0,4 kg di un prodotto refrigerante stabile nell’aria con un potenziale di effetto serra pari o inferiore a 1900;
@@ -3259,7 +3431,7 @@ Allegato 2.10
 - a. la surgelazione non può essere combinata con un freddo positivo;
 - b. secondo lo stato della tecnica non è disponibile un sostituto;
 - c. secondo lo stato della tecnica sono state selezionate le sostanze refrigeranti stabili nell’aria con il minor impatto sul clima; e
-- d. sono state adottate le misure disponibili secondo lo stato della tecnica per evitare le emissioni del prodotto refrigerante.[^144]
+- d. sono state adottate le misure disponibili secondo lo stato della tecnica per evitare le emissioni del prodotto refrigerante.[^148]
 
 <sup>5</sup> Gli impianti esistenti immessi legalmente sul mercato, la cui immissione sul mercato è soggetta ad autorizzazione, possono essere forniti a terzi per gli impieghi di cui al numero 2.1 capoverso 3 senza una nuova autorizzazione di immissione sul mercato se non vengono ristrutturati e non viene cambiata la loro ubicazione.
 
@@ -3277,7 +3449,7 @@ Allegato 2.10
 
 <sup>8</sup> Su domanda motivata, l’UFAM può concedere a un determinato impianto una deroga dal divieto di cui al numero 2.1 capoverso 3 se:
 
-- a. secondo lo stato della tecnica non è possibile rispettare le norme SN EN 378-1:2017, SN EN 378-2:2017 e SN EN 378-3:2017[^145] senza impiegare un prodotto refrigerante stabile nell’aria;
+- a. secondo lo stato della tecnica non è possibile rispettare le norme SN EN 378-1:2017, SN EN 378-2:2017 e SN EN 378-3:2017[^149] senza impiegare un prodotto refrigerante stabile nell’aria;
 - b. secondo lo stato della tecnica sono state selezionate le sostanze refrigeranti stabili nell’aria con il minor impatto sul clima; e
 - c. sono state adottate le misure disponibili secondo lo stato della tecnica per evitare le emissioni del prodotto refrigerante.
 
@@ -3285,7 +3457,7 @@ Allegato 2.10
 
 ### 2.3 Obblighi del gestore e obblighi di informazione relativi alle deroghe
 
-<sup>1</sup> Un impianto che può essere immesso sul mercato solo se è stata concessa una deroga secondo il numero 2.2 capoverso 8[^146], può essere messo in esercizio unicamente se il gestore di questo impianto si è previamente accertato dell’esistenza di tale deroga.
+<sup>1</sup> Un impianto che può essere immesso sul mercato solo se è stata concessa una deroga secondo il numero 2.2 capoverso 8[^150], può essere messo in esercizio unicamente se il gestore di questo impianto si è previamente accertato dell’esistenza di tale deroga.
 
 <sup>2</sup> Chi immette sul mercato un tale impianto deve mettere a disposizione del gestore gratuitamente una copia della deroga.
 
@@ -3293,7 +3465,7 @@ Allegato 2.10
 
 <sup>1</sup> I fabbricanti di apparecchi e impianti devono indicare inequivocabilmente sull’apparecchio o l’impianto il tipo e la quantità dei refrigeranti impiegati.
 
-<sup>2</sup> Gli apparecchi e impianti che contengono o conterranno refrigeranti elencati nell’allegato I del regolamento (UE) n. 517/2014[^147] devono essere etichettati con i seguenti dati:
+<sup>2</sup> Gli apparecchi e impianti che contengono o conterranno refrigeranti elencati nell’allegato I del regolamento (UE) n. 517/2014[^151] devono essere etichettati con i seguenti dati:
 
 - a. la dicitura: «Contiene gas fluorurati a effetto serra»;
 - b. le designazioni chimiche abbreviate dei refrigeranti che sono o saranno contenuti negli apparecchi e negli impianti, utilizzando la nomenclatura industriale riconosciuta per il campo di applicazione in questione;
@@ -3328,11 +3500,11 @@ Chi manipola o utilizza prodotti refrigeranti o apparecchi o impianti che conten
 
 È vietata la ricarica di apparecchi o impianti con prodotti refrigeranti che impoveriscono lo strato di ozono.
 
-#### 3.2.2 Deroghe
+#### 3.2.2[^152] Deroghe
 
 <sup>1</sup> Il divieto di cui al numero 3.2.1 non si applica alla ricarica di apparecchi che sono stati immessi sul mercato in base alla deroga di cui al numero 2.2 capoverso 6.
 
-<sup>2</sup> Qualora sia necessario per la sicurezza di una centrale nucleare o di un altro impianto particolarmente complesso, la deroga di cui all’allegato 2.10 numero 3.2.2 ORRPChim nella versione del 1° luglio 2015[^148] può essere prorogata se:
+<sup>2</sup> Qualora sia necessario per la sicurezza di una centrale nucleare o di un altro impianto particolarmente complesso, la deroga di cui all’allegato 2.10 numero 3.2.2 ORRPChim nella versione del 1° luglio 2015[^153] può essere prorogata se:
 
 - a. ragioni tecniche, aziendali ed economiche impediscono il rispetto del divieto entro i termini previsti; e
 - b. il richiedente ha acquistato prima del 1° gennaio 2015 la quantità di prodotto refrigerante contenente clorofluorocarburi rigenerati parzialmente alogenati prevista per l’eventuale ricarica.
@@ -3341,9 +3513,9 @@ Chi manipola o utilizza prodotti refrigeranti o apparecchi o impianti che conten
 
 #### 3.3.1 Divieto
 
-È vietata la ricarica con prodotti refrigeranti stabili nell’aria con un potenziale di effetto serra pari o superiore a 2500 in impianti con una capacità pari o superiore a 40 tonnellate di CO<sub>2</sub> equivalenti.
+## È vietata la ricarica con prodotti refrigeranti stabili nell’aria con un potenziale di effetto serra pari o superiore a 2500 in impianti con una capacità pari o superiore a 40 tonnellate di CO<sub>2</sub> equivalenti.
 
-#### 3.3.2[^149] Deroghe
+### 3.3.2 Deroghe
 
 Il divieto di cui al numero 3.3.1 non si applica alla ricarica:
 
@@ -3416,9 +3588,9 @@ L’UFAM emana raccomandazioni:
 
 <sup>1</sup> Il divieto di immissione sul mercato e di importazione a scopi privati di cui al numero 2.1 capoverso 2 non si applica ad apparecchi frigoriferi e congelatori per uso domestico, deumidificatori e climatizzatori fabbricati prima del 1° gennaio 2005.
 
-<sup>2</sup> Se per l’allestimento di un impianto stazionario contenente oltre 3 kg di prodotto refrigerante stabile nell’aria è stata concessa un’autorizzazione prima del 1° dicembre 2013 secondo il numero 3.3 della versione del 18 maggio 2005[^150], l’impianto può essere allestito solo entro il 31 dicembre 2016.
+<sup>2</sup> Se per l’allestimento di un impianto stazionario contenente oltre 3 kg di prodotto refrigerante stabile nell’aria è stata concessa un’autorizzazione prima del 1° dicembre 2013 secondo il numero 3.3 della versione del 18 maggio 2005[^154], l’impianto può essere allestito solo entro il 31 dicembre 2016.
 
-<sup>3</sup> Per gli apparecchi e gli impianti che contengono o conterranno prodotti refrigeranti stabili nell’aria elencati nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^151] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 2.3<sup>bis</sup> ORRPChim nella versione del 10 dicembre 2010[^152].
+<sup>3</sup> Per gli apparecchi e gli impianti che contengono o conterranno prodotti refrigeranti stabili nell’aria elencati nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^155] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 2.3<sup>bis</sup> ORRPChim nella versione del 10 dicembre 2010[^156].
 
 <sup>4</sup> Gli impianti e gli apparecchi per i quali non sono applicabili il numero 2.2 capoversi 2–4 e 6 perché vi è un sostituto a seguito di un cambiamento dello stato della tecnica possono ancora essere fabbricati, importati per scopi professionali o commerciali per sei mesi e ceduti a terzi per ulteriori sei mesi.
 
@@ -3486,14 +3658,14 @@ I divieti di cui al numero 2.1 non si applicano:
 - c.
   per ogni prodotto estinguente che impoverisce lo strato di ozono da esportare:
   - 1. il nome chimico secondo una nomenclatura internazionale riconosciuta,
-  - 2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986[^153] sulla tariffa delle dogane (LTD),
+  - 2. la voce tariffale secondo gli allegati della legge del 9 ottobre 1986[^157] sulla tariffa delle dogane (LTD),
   - 3. il nome e l’indirizzo del detentore precedente,
   - 4. la quantità prevista per l’esportazione in chilogrammi,
   - 5. la conferma di cui al capoverso 3 lettera b.
 
 <sup>3</sup> Un’autorizzazione d’esportazione è concessa se:
 
-- a. l’esportazione è effettuata verso Stati che si attengono alle disposizioni approvate dalla Svizzera del Protocollo di Montreal del 16 settembre 1987[^154] sulle sostanze che impoveriscono lo strato di ozono (Protocollo di Montreal) e alle sue modifiche del 29 giugno 1990[^155], 25 novembre 1992[^156], 17 settembre 1997[^157] e 3 dicembre 1999[^158]; e
+- a. l’esportazione è effettuata verso Stati che si attengono alle disposizioni approvate dalla Svizzera del Protocollo di Montreal del 16 settembre 1987[^158] sulle sostanze che impoveriscono lo strato di ozono (Protocollo di Montreal) e alle sue modifiche del 29 giugno 1990[^159], 25 novembre 1992[^160], 17 settembre 1997[^161] e 3 dicembre 1999[^162]; e
 - b. il destinatario conferma all’esportatore che impiegherà il prodotto estinguente esclusivamente per uno degli impieghi di cui al numero 3.2 capoverso 1 per i quali lo stato della tecnica in materia di prevenzione degli incendi non conosce alternative nel Paese destinatario. Nella conferma devono figurare indicazioni sull’ubicazione, sul tipo e sull’impiego dell’impianto nel quale il prodotto estinguente sarà utilizzato.
 
 <sup>4</sup> L’UFAM può esigere ulteriori indicazioni sulla provenienza e sulla destinazione del prodotto estinguente che impoverisce lo strato di ozono. Esso decide sulla domanda completa entro due mesi.
@@ -3553,7 +3725,7 @@ I detentori di apparecchi che contengono più di 8 kg di prodotti estinguenti ch
 
 ## 8 Etichettatura particolare
 
-<sup>1</sup> I fabbricanti devono etichettare gli estintori e gli impianti che contengono o conterranno prodotti estinguenti elencati nell’allegato I del regolamento (UE) n. 517/<br>2014[^159] con le seguenti indicazioni:
+<sup>1</sup> I fabbricanti devono etichettare gli estintori e gli impianti che contengono o conterranno prodotti estinguenti elencati nell’allegato I del regolamento (UE) n. 517/2014[^163] con le seguenti indicazioni:
 
 - a. la dicitura: «Contiene gas fluorurati a effetto serra»;
 - b. le designazioni chimiche abbreviate dei gas fluorurati a effetto serra che sono o saranno contenuti, utilizzando la nomenclatura industriale riconosciuta per il campo di applicazione in questione;
@@ -3563,7 +3735,7 @@ I detentori di apparecchi che contengono più di 8 kg di prodotti estinguenti ch
 
 ## 9 Disposizione transitoria
 
-Per gli estintori e gli impianti che contengono o conterranno prodotti estinguenti stabili nell’aria elencati nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^160] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 8 ORRPChim nella versione del 10 dicembre 2010[^161].
+Per gli estintori e gli impianti che contengono o conterranno prodotti estinguenti stabili nell’aria elencati nell’allegato A del Protocollo di Kyoto dell’11 dicembre 1997[^164] della Convenzione quadro delle Nazioni Unite sui cambiamenti climatici (Protocollo di Kyoto), fino al 31 maggio 2020 è ammessa anche un’etichettatura secondo l’articolo 8 ORRPChim nella versione del 10 dicembre 2010[^165].
 
 Allegato 2.12
 
@@ -3596,7 +3768,7 @@ Allegato 2.12
 
 - a. contengono cloruro di vinile; o
 - b.
-  contengono basi o acidi in fase liquida o solventi e devono essere contrassegnate conformemente all’allegato III della direttiva 67/548/CEE[^162] o all’allegato III del regolamento (CE) n. 1272/2008[^163] nel modo seguente:
+  contengono basi o acidi in fase liquida o solventi e devono essere contrassegnate conformemente all’allegato III della direttiva 67/548/CEE[^166] o all’allegato III del regolamento (CE) n. 1272/2008[^167] nel modo seguente:
   - 1. R23, R26, o
   - 2. H330, H331.
 
@@ -3605,7 +3777,7 @@ Allegato 2.12
 - 1. R34, R35, R41, o
 - 2. H314, H318.
 
-<sup>3</sup> Le confezioni aerosol per scopi d’intrattenimento e di decorazione non possono essere fornite al grande pubblico se contengono sostanze che, come tali o sotto forma di preparati, soddisfano i criteri di cui all’allegato I del regolamento (CE) n. 1272/<br>2008 per una delle classi di pericolo ivi menzionate e riportate qui di seguito:
+<sup>3</sup> Le confezioni aerosol per scopi d’intrattenimento e di decorazione non possono essere fornite al grande pubblico se contengono sostanze che, come tali o sotto forma di preparati, soddisfano i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008 per una delle classi di pericolo ivi menzionate e riportate qui di seguito:
 
 - a. classi di pericolo 2.2 (gas infiammabili), 2.6 (liquidi infiammabili) e 2.7 (solidi infiammabili);
 - b. classi di pericolo 2.9 (liquidi piroforici), 2.10 (solidi piroforici);
@@ -3623,7 +3795,7 @@ Allegato 2.12
 - a. secondo lo stato della tecnica non esistono ancora sostanze alternative a quelle stabili nell’aria, né a preparati e oggetti alternativi a quelli contenenti tali sostanze; e
 - b. la quantità e il potenziale effetto serra delle sostanze stabili nell’aria impiegate non sono superiori a quelli necessari secondo lo stato della tecnica ai fini della realizzazione degli obiettivi previsti.
 
-<sup>3</sup> Il divieto di fornire al grande pubblico di cui al numero 2 capoverso 3 non si applica alle confezioni aerosol menzionate nell’articolo 8 paragrafo 1*bis* della direttiva 75/324/CEE[^164], e conformi ai requisiti ivi riportati.
+<sup>3</sup> Il divieto di fornire al grande pubblico di cui al numero 2 capoverso 3 non si applica alle confezioni aerosol menzionate nell’articolo 8 paragrafo 1*bis* della direttiva 75/324/CEE[^168], e conformi ai requisiti ivi riportati.
 
 ## 4 Etichettatura particolare
 
@@ -3656,7 +3828,7 @@ Gli additivi per combustibili sono sostanze o preparati aggiunti ai combustibili
 
 ## 3 Aggiunta a combustibili
 
-Per l’aggiunta di additivi a combustibili si applicano i requisiti di cui all’allegato 5 dell’ordinanza del 16 dicembre 1985[^165] contro l’inquinamento atmosferico.
+Per l’aggiunta di additivi a combustibili si applicano i requisiti di cui all’allegato 5 dell’ordinanza del 16 dicembre 1985<sup>[^169]</sup> contro l’inquinamento atmosferico.
 
 Allegato 2.14
 
@@ -3684,7 +3856,7 @@ Allegato 2.14
 
 ## 3 Sorveglianza
 
-<sup>1</sup> Gli organi di controllo elencati nell’articolo 26 capoverso 1 dell’ordinanza del 7 novembre 2001[^166] sugli impianti a bassa tensione, nel quadro dei compiti esecutivi loro affidati, verificano anche se vengono utilizzati condensatori con un peso complessivo superiore a 1 kg contenenti sostanze nocive.
+<sup>1</sup> Gli organi di controllo elencati nell’articolo 26 capoverso 1 dell’ordinanza del 7 novembre 2001[^170] sugli impianti a bassa tensione, nel quadro dei compiti esecutivi loro affidati, verificano anche se vengono utilizzati condensatori con un peso complessivo superiore a 1 kg contenenti sostanze nocive.
 
 <sup>2</sup> Se sospettano o constatano un tale impiego, informano il proprietario dell’installazione e l’autorità del Cantone, sul cui territorio si trova l’installazione.
 
@@ -3715,7 +3887,7 @@ Allegato 2.15
 
 <sup>5</sup> Sono considerate pile industriali, le pile destinate esclusivamente a scopi industriali o commerciali o alla propulsione di veicoli elettrici di ogni tipo, nonché le altre pile che non sono considerate pile portatili o batterie per autoveicoli.
 
-<sup>6</sup> Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche[^167] di cui all’articolo 3 lettera a della direttiva 2002/96/CE[^168], alimentate o capaci di essere alimentate interamente o parzialmente da pile.
+<sup>6</sup> Sono considerate apparecchiature le apparecchiature elettriche ed elettroniche[^171] di cui all’articolo 3 lettera a della direttiva 2002/96/CE[^172], alimentate o capaci di essere alimentate interamente o parzialmente da pile.
 
 ## 2 Divieti
 
@@ -3739,13 +3911,13 @@ Allegato 2.15
 
 <sup>1</sup> I fabbricanti di pile e di veicoli o apparecchiature in cui sono incorporate pile devono garantire che sulle pile venga apposta un’indicazione relativa allo smaltimento attraverso la raccolta differenziata, visibile, ben leggibile e duratura. Sulle pile che contengono oltre 5 mg di mercurio, oltre 20 mg di cadmio o oltre 40 mg di piombo per kg, deve inoltre essere apposto il simbolo chimico Hg, Cd o Pb per il rispettivo metallo.
 
-<sup>2</sup> Le modalità di apposizione delle indicazioni secondo il capoverso 1 sono rette dall’articolo 21 della direttiva 2006/66/CE[^169].
+<sup>2</sup> Le modalità di apposizione delle indicazioni secondo il capoverso 1 sono rette dall’articolo 21 della direttiva 2006/66/CE[^173].
 
 <sup>3</sup> I fabbricanti di pile per autoveicoli e di pile ricaricabili portatili, nonché di veicoli e apparecchiature in cui sono incorporate tali pile, devono garantire che sulle pile dei veicoli e sulle pile portatili sia indicata la loro capacità, in modo visibile, leggibile e duraturo.
 
-<sup>4</sup> Il capoverso 3 non si applica alle pile ricaricabili portatili di cui all’allegato I del regolamento (UE) n. 1103/2010[^170].
+<sup>4</sup> Il capoverso 3 non si applica alle pile ricaricabili portatili di cui all’allegato I del regolamento (UE) n. 1103/2010[^174].
 
-<sup>5</sup> Le determinazione della capacità di cui al capoverso 3 e la veste grafica dell’etichetta indicante la capacità è retta dagli articoli 2–4 del regolamento (UE) n. 1103/<br>2010.
+<sup>5</sup> Le determinazione della capacità di cui al capoverso 3 e la veste grafica dell’etichetta indicante la capacità è retta dagli articoli 2–4 del regolamento (UE) n. 1103/2010.
 
 ### 4.2 Punti vendita e pubblicità
 
@@ -3761,7 +3933,7 @@ Allegato 2.15
 
 ### 5.1 Obbligo di riconsegna
 
-I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante che è tenuto a riprenderle o a un centro di raccolta per pile oppure nell’ambito delle apposite raccolte di pile. Le batterie dei veicoli possono essere consegnate anche a imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005[^171] sul traffico di rifiuti, a condizione che dette imprese di smaltimento ne accettano la consegna.
+I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante che è tenuto a riprenderle o a un centro di raccolta per pile oppure nell’ambito delle apposite raccolte di pile. Le batterie dei veicoli possono essere consegnate anche a imprese di smaltimento titolari di un’autorizzazione secondo l’articolo 10 dell’ordinanza del 22 giugno 2005[^175] sul traffico di rifiuti, a condizione che dette imprese di smaltimento ne accettano la consegna.
 
 ### 5.2 Obbligo di ripresa
 
@@ -3799,7 +3971,7 @@ I consumatori devono riconsegnare le pile per lo smaltimento a un commerciante c
 
 <sup>2</sup> I fabbricanti che conformemente al numero 6.1 capoverso 3 sono esentati dall’obbligo della tassa devono notificare ogni anno, entro il 31 marzo, all’organizzazione la quantità di pile immessa sul mercato durante l’anno precedente indicando i tipi e il loro tenore di sostanze nocive. L’organizzazione mette a loro disposizione formulari per la domanda in forma cartacea o elettronica. Essa trasmette all’UFAM le notifiche inoltrate, secondo le prescrizioni emanate da quest’ultimo.
 
-<sup>3</sup> Le imprese di smaltimento, autorizzate a prendere in consegna pile in virtù di un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005[^172] sul traffico di rifiuti, devono notificare entro il 30 aprile di ogni anno all’organizzazione, secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
+<sup>3</sup> Le imprese di smaltimento, autorizzate a prendere in consegna pile in virtù di un’autorizzazione di cui all’articolo 10 dell’ordinanza del 22 giugno 2005[^176] sul traffico di rifiuti, devono notificare entro il 30 aprile di ogni anno all’organizzazione, secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
 
 ### 6.4 Scadenza della tassa e termine di pagamento
 
@@ -3906,7 +4078,7 @@ Il cemento e i preparati contenenti cemento che, dopo l’idratazione, presentan
 
 <sup>1</sup> Il cemento e i preparati contenenti cemento che presentano un contenuto in massa di cromo(VI) solubile superiore allo 0,0002 per cento rispetto alla massa anidra del cemento stesso devono essere muniti di un’etichetta con la dicitura «Contiene cromo(VI). Può provocare reazioni allergiche».
 
-<sup>2</sup> Il capoverso 1 non si applica né al cemento né ai preparati contenenti cemento che sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008[^173] oppure secondo i criteri di cui all’allegato II parte A della direttiva 1999/45/CE[^174] e che devono essere contrassegnati con la frase H317 conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase R 43 conformemente all’allegato III della direttiva 67/548/CEE[^175].
+<sup>2</sup> Il capoverso 1 non si applica né al cemento né ai preparati contenenti cemento che sono classificati come sensibilizzanti secondo i criteri di cui all’allegato I del regolamento (CE) n. 1272/2008[^177] oppure secondo i criteri di cui all’allegato II parte A della direttiva 1999/45/CE[^178] e che devono essere contrassegnati con la frase H317 conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase <br>R 43 conformemente all’allegato III della direttiva 67/548/CEE[^179].
 
 <sup>3</sup> Per i cementi o i preparati contenenti cemento che contengono agenti riducenti è necessario indicare sull’imballaggio:
 
@@ -3978,7 +4150,7 @@ Sono oggetti cadmiati:
 
 ### 3<sup>bis</sup>.1 Definizione
 
-Per brasatura s’intende un procedimento di giunzione realizzato con l’ausilio di leghe a temperature superiori a 450°C.
+Per brasatura s'intende un procedimento di giunzione realizzato con l'ausilio di leghe a temperature superiori a 450°C.
 
 ### 3<sup>bis</sup>.2 Divieti
 
@@ -4002,7 +4174,7 @@ I divieti di cui al numero 3<sup>bis</sup>.2 non si applicano alle leghe per bra
 
 <sup>2</sup> Per l’immissione sul mercato di imballaggi, oggetti trattati con pitture e lacche, materiali legnosi nonché apparecchiature elettriche ed elettroniche contenenti piombo o composti di piombo si applicano il numero 4 e gli allegati 2.8, 2.17 e 2.18.
 
-### 3<sup>ter</sup>.3 Relazione con l’ordinanza del 16 dicembre 2016[^176] sulle derrate alimentari e gli oggetti d’uso (ODerr)
+### 3<sup>ter</sup>.3 Relazione con l’ordinanza del 16 dicembre 2016[^180] sulle derrate alimentari e gli oggetti d’uso (ODerr)
 
 Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocattoli, gioielli e stoppini di candele contenenti piombo o composti di piombo destinati al grande pubblico, e tali oggetti o loro parti accessibili possono, in condizioni d’uso normali o ragionevolmente prevedibili, essere messi in bocca dai bambini.
 
@@ -4010,7 +4182,7 @@ Si applica l’ODerr per l’immissione sul mercato di oggetti d’uso, giocatto
 
 <sup>1</sup> Il divieto di cui al numero 3<sup>ter</sup>.2 non si applica:
 
-- a. al vetro cristallo secondo l’allegato I (categorie 1, 2, 3 e 4) della direttiva 69/493/CEE[^177];
+- a. al vetro cristallo secondo l’allegato I (categorie 1, 2, 3 e 4) della direttiva 69/493/CEE[^181];
 - b. alle pietre preziose e semipreziose non sintetiche o ricostituite (voce tariffale 7103), eccetto quelle trattate con piombo, suoi composti o suoi preparati contenenti tale sostanza;
 - c. agli smalti, definiti come miscele vetrificabili risultanti dalla fusione, dalla vetrificazione o dalla sinterizzazione di minerali a una temperatura di almeno 500°C;
 - d. alle chiavi e alle serrature, compresi i lucchetti;
@@ -4051,13 +4223,13 @@ Gli imballaggi o i componenti di imballaggi non possono essere immessi sul merca
   - 3. l’introduzione di altro materiale non menzionato al numero 2 di questa lettera si limita alla quantità minima tecnicamente necessaria e comunque non supera il 20 per cento in massa,
   - 4. durante il riciclaggio non sono stati introdotti deliberatamente metalli pesanti.
 
-<sup>2</sup> Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, una deroga per altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del Consiglio, del 20 dicembre 1994[^178], sugli imballaggi e sui rifiuti d’imballaggio, come pure dello stato della tecnica.
+<sup>2</sup> Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, una deroga per altri imballaggi. A tal fine tiene conto delle decisioni della Commissione basate sull’articolo 11 paragrafo 3 della direttiva 94/62/CE del Parlamento europeo e del Consiglio, del 20 dicembre 1994[^182], sugli imballaggi e sui rifiuti d’imballaggio, come pure dello stato della tecnica.
 
 ## 5 Metalli pesanti in veicoli
 
 ### 5.1 Definizioni
 
-Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiva 2000/53/CE[^179] appartenenti alle categorie M<sub>1</sub> o N<sub>1</sub> dell’allegato II parte A numero 1 della direttiva 2007/46/CE[^180].
+Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiva 2000/53/CE[^183] appartenenti alle categorie M<sub>1</sub> o N<sub>1</sub> dell’allegato II parte A numero 1 della direttiva 2007/46/CE[^184].
 
 ### 5.2 Divieti
 
@@ -4069,7 +4241,7 @@ Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiv
 
 <sup>1</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica:
 
-- a. ai materiali e ai componenti per veicoli elencati senza un limite temporale nell’allegato II della direttiva 2000/53/CE[^181], alle condizioni ivi specificate;
+- a. ai materiali e ai componenti per veicoli elencati senza un limite temporale nell’allegato II della direttiva 2000/53/CE[^185], alle condizioni ivi specificate;
 - b.
   ai pezzi di ricambio per veicoli immessi sul mercato per la prima volta prima del 1° agosto 2006 sul mercato, ad eccezione di:
   - 1. pesi equilibratori,
@@ -4080,23 +4252,23 @@ Sono considerati veicoli le automobili e i veicoli utilitari secondo la direttiv
 
 ### 5.4 Etichettatura particolare
 
-I materiali e i componenti per veicoli devono essere etichettati o resi identificabili in con altri mezzi appropriati conformemente all’allegato II della direttiva 2000/<br>53/CE[^182].
+I materiali e i componenti per veicoli devono essere etichettati o resi identificabili in con altri mezzi appropriati conformemente all’allegato II della direttiva 2000/53/CE[^186].
 
 ### 5.5 Adeguamento delle eccezioni ed etichettatura
 
-<sup>1</sup> D’intesa con l’UFSP, l’UFAM può adeguare i numeri 5.3 capoverso 1, 5.4 e 7 capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE[^183].
+<sup>1</sup> D’intesa con l’UFSP, l’UFAM può adeguare i numeri 5.3 capoverso 1, 5.4 e 7 capoverso 2 alla versione vigente dell’allegato II della direttiva 2000/53/CE[^187].
 
 <sup>2</sup> Se nell’allegato II della direttiva 2000/53/CE è specificato per un materiale o un componente originale un termine di scadenza antecedente il 1° agosto 2006, per la loro immissione sul mercato come pezzi di ricambio si applica la disposizione di cui al numero 5.3 capoverso 1 lettera b.
 
-## 6 ...
+## 6 …
 
 ## 7 Disposizioni transitorie
 
 <sup>1</sup> Il divieto di cui al 1<sup>bis</sup>.2 non si applica all’immissione sul mercato di prodotti in pelle contenenti cromo forniti ai consumatori finali per la prima volta prima del 1° settembre 2016.
 
-<sup>1bis</sup> Il divieto di cui al numero 3<sup>ter</sup>.2 capoverso 1 non si applica agli oggetti immessi sul mercato per la prima volta prima del 1° gennaio 2019.
+<sup>1</sup><sup><sup>bis</sup></sup> Il divieto di cui al numero 3<sup>ter</sup>.2 capoverso 1 non si applica agli oggetti immessi sul mercato per la prima volta prima del 1° gennaio 2019.
 
-<sup>2</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica ai materiali e componenti per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE[^184] e se sono stati immessi sul mercato per la prima volta entro i termini e alle condizioni menzionati in tale allegato.
+<sup>2</sup> Il divieto di cui al numero 5.2 capoverso 1 non si applica ai materiali e componenti per veicoli, se sono elencati nell’allegato II della direttiva 2000/53/CE[^188] e se sono stati immessi sul mercato per la prima volta entro i termini e alle condizioni menzionati in tale allegato.
 
 <sup>3</sup> Il divieto di cui al numero 5.2 capoverso 2 non si applica ai veicoli che sono stati immessi per la prima volta sul mercato in Svizzera o in uno Stato membro dell’UE o dell’AELS che contengono materiali o componenti che possono essere immessi sul mercato secondo il capoverso 2.
 
@@ -4146,7 +4318,7 @@ Allegato 2.18
 
 ## 1 Definizioni
 
-<sup>1</sup> Per apparecchiature elettriche ed elettroniche si intendono gli apparecchi di cui all’articolo 3 punto 1 in combinato disposto con il punto 2 della direttiva 2011/<br>65/UE176[^185], che rientrano nelle categorie di cui all’allegato I di questa direttiva. Non sono considerate apparecchiature elettriche ed elettroniche le apparecchiature che sono necessarie per la tutela degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari nonché gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/65/UE secondo le definizioni di cui all’articolo 3 di questa direttiva.
+<sup>1</sup> Per apparecchiature elettriche ed elettroniche si intendono gli apparecchi di cui all’articolo 3 punto 1 in combinato disposto con il punto 2 della direttiva 2011/65/UE176[^189], che rientrano nelle categorie di cui all’allegato I di questa direttiva. Non sono considerate apparecchiature elettriche ed elettroniche le apparecchiature che sono necessarie per la tutela degli interessi di sicurezza essenziali della Svizzera, compresi armi, munizioni e materiale bellico per scopi militari nonché gli oggetti, le apparecchiature, gli utensili di grandi dimensioni, gli impianti di grandi dimensioni, i mezzi di trasporto, le macchine, i pannelli fotovoltaici e gli organi a canne di cui all’articolo 2 paragrafo 4 lettere b−k della direttiva 2011/65/UE secondo le definizioni di cui all’articolo 3 di questa direttiva.
 
 <sup>2</sup> Per cavi si intendono tutti i cavi con una tensione nominale inferiore ai 250 volt che servono da collegamento o da prolunga per collegare le apparecchiature elettriche ed elettroniche alla presa elettrica o per collegare tra di loro due o più apparecchiature elettriche ed elettroniche.
 
@@ -4174,9 +4346,9 @@ Allegato 2.18
 
 ## 2 Divieti
 
-<sup>1</sup> Le apparecchiature elettriche ed elettroniche, i cavi e i pezzi di ricambio non possono essere immessi sul mercato se il contenuto in massa delle seguenti sostanze elencate nell’allegato II della direttiva 2011/65/UE[^186] supera i valori massimi di concentrazione nei materiali omogenei sottoelencati:
+<sup>1</sup> Le apparecchiature elettriche ed elettroniche, i cavi e i pezzi di ricambio non possono essere immessi sul mercato se il contenuto in massa delle seguenti sostanze elencate nell’allegato II della direttiva 2011/65/UE[^190] supera i valori massimi di concentrazione nei materiali omogenei sottoelencati:
 
-| N. | Sostanze | Valori massimi di concentrazione <br>(contenuto in massa) |
+| N. | Sostanze | Valori massimi di concentrazione (contenuto in massa) |
 |---|---|---|
 | 1. | Piombo | 0,1 per cento |
 | 2. | Mercurio | 0,1 per cento |
@@ -4193,7 +4365,7 @@ Allegato 2.18
 
 ## 3 Deroghe
 
-I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio che contengono le sostanze menzionate negli allegati III e IV della direttiva 2011/65/UE[^187] per le applicazioni ivi riportate.
+I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed elettroniche, ai cavi e alle parti di ricambio che contengono le sostanze menzionate negli allegati III e IV della direttiva 2011/65/UE[^191] per le applicazioni ivi riportate.
 
 ## 4 Prescrizioni per gli attori economici
 
@@ -4201,11 +4373,11 @@ I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed
 
 <sup>1</sup> Fatti salvi i numeri 3 e 8, il fabbricante che immette sul mercato un’apparecchiatura elettrica o elettronica deve garantire che sia stata progettata e fabbricata conformemente alle esigenze di cui al numero 2.
 
-<sup>2</sup> Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire personalmente o fare eseguire la procedura di controllo interno della produzione conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE[^188].
+<sup>2</sup> Il fabbricante deve predisporre la documentazione tecnica necessaria ed eseguire personalmente o fare eseguire la procedura di controllo interno della produzione conformemente all’allegato II, modulo A, della decisione n. 768/2008/CE[^192].
 
 <sup>3</sup> Qualora la conformità delle apparecchiature elettriche o elettroniche alle prescrizioni di cui al numero 2 sia stata dimostrata dalla procedura di cui al capoverso 2, il fabbricante redige una dichiarazione di conformità conformemente al capoverso 4. Nei casi in cui le normative della Svizzera o dell’UE richiedono l’applicazione di una procedura di valutazione della conformità che sia almeno altrettanto rigorosa, la conformità alle prescrizioni di cui al numero 2 può essere dimostrata nel contesto di tale procedura. Può essere redatta una documentazione tecnica unica.
 
-<sup>4</sup> La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della direttiva 2011/65/UE[^189], contenere gli elementi indicati in tale allegato VI ed essere aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in inglese.
+<sup>4</sup> La dichiarazione di conformità deve avere la struttura tipo di cui all’allegato VI della direttiva 2011/65/UE[^193], contenere gli elementi indicati in tale allegato VI ed essere aggiornata periodicamente. Essa va redatta in una delle lingue ufficiali svizzere o in inglese.
 
 <sup>5</sup> Il fabbricante deve garantire che siano predisposte le procedure volte a garantire che la produzione in serie continui a essere conforme ai requisiti di cui al presente allegato. Vanno tenute in debito conto le modifiche della progettazione o delle caratteristiche degli apparecchi, nonché le modifiche delle norme armonizzate o delle specifiche tecniche in riferimento a cui è dichiarata la conformità delle apparecchiature elettriche ed elettroniche.
 
@@ -4271,7 +4443,7 @@ I divieti di cui al numero 2 non si applicano alle apparecchiature elettriche ed
 
 <sup>1</sup> L’UFAM, d’intesa con l’UFSP e la SECO, adegua le disposizioni del presente allegato nel modo seguente:
 
-- a. il numero 2 conformemente alle modifiche dell’allegato II della direttiva 2011/65/UE[^190];
+- a. il numero 2 conformemente alle modifiche dell’allegato II della direttiva 2011/65/UE[^194];
 - b. il numero 3 alla versione vigente degli allegati III e IV della direttiva 2011/65/UE.
 
 <sup>2</sup> L’UFAM indica nel Foglio federale il titolo nonché il riferimento o la fonte delle norme armonizzate di cui al numero 5 capoverso 2 lettera b.
@@ -4292,7 +4464,7 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 | Strumenti di monitoraggio e di controllo | 22 luglio 2014 |
 | Dispositivi medico-diagnostici in vitro | 22 luglio 2016 |
 | Strumenti di monitoraggio e di controllo industriali destinati esclusivamente a uso industriale e commerciale | 22 luglio 2017 |
-| Altre apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE[^191] (art. 4 par. 3 della direttiva 2011/65/UE)[^192] | 22 luglio 2019 |
+| Altre apparecchiature che non rientrano nell’ambito di applicazione della direttiva 2002/95/CE[^195] (art. 4 par. 3 della direttiva 2011/65/UE)[^196] | 22 luglio 2019 |
 
 - b. alle altre apparecchiature elettriche ed elettroniche immesse sul mercato in Svizzera o in uno Stato membro dell’UE o dell’AELS prima del 1° luglio 2006.
 
@@ -4366,145 +4538,149 @@ Per le pile incorporate nelle apparecchiature elettriche ed elettroniche si appl
 [^48]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione secondo GU L 150 del 20.5. 2014, pag. 195.
 [^49]: RS 0.814.011
 [^50]: RU 2011 113
-[^51]: In vigore dal 1° gen. 2021 (RU 2017 5963).
-[^52]: RS 813.12
-[^53]: RS 817.02
-[^54]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2017/2102, GU L 305 del 21.11.2017, pag. 8.
-[^55]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Disposizioni e procedure.
-[^56]: RS 0.814.82
-[^57]: RS 632.10
-[^58]: RS 631.0
-[^59]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
-[^60]: RU 2015 2367
-[^61]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
-[^62]: RS 817.02
-[^63]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio e che abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, GU L 212 del 22.8.2018, pag. 1.
-[^64]: RS 0.748.0
-[^65]: L’elenco degli Stati è disponibile su Internet all’indirizzo www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
-[^66]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, modificato dalla GU L 192 del 24.7.2017, pag. 1.
-[^67]: In vigore dal 1° giu. 2021 (RU 2019 1495).
-[^68]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento (UE) 2018/675, GU L 114 del 4.5.2018, pag. 4.
-[^69]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
-[^70]: Cfr. nota al n. 1 cpv. 1.
-[^71]: RS 817.02
-[^72]: Regolamento (UE) 2018/675 della Commissione, del 2 maggio 2018, recante modifica delle appendici dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH) per quanto riguarda le sostanze CMR, versione della GU L 114 del 4.5.2018, pag. 4.
-[^73]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/.
-[^74]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
-[^75]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
-[^76]: Cfr. nota al n. 1.
-[^77]: Questa norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzione (SNV), Sulzerstrasse 70, 8404 Winterthur; www.snv.ch.
-[^78]: RS 814.318.142.1
-[^79]: In vigore dal 1° set. 2008 (RU 2007 111).
+[^51]: RS 813.12
+[^52]: RS 817.02
+[^53]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2017/2102, GU L 305 del 21.11.2017, pag. 8.
+[^54]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Disposizioni e procedure.
+[^55]: RS 0.814.82
+[^56]: RS 632.10
+[^57]: RS 631.0
+[^58]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
+[^59]: RU 2015 2367
+[^60]: La lista delle Parti è pubblicata sul sito Internet dell’UFAM: www.ufam.admin.ch > Prodotti chimici > Informazioni per gli specialisti > Disposizioni e procedure.
+[^61]: RS 817.02
+[^62]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante regole comuni nel settore dell'aviazione civile e che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio e che abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, GU L 212 del 22.8.2018, pag. 1.
+[^63]: RS 0.748.0
+[^64]: L’elenco degli Stati è disponibile su Internet all’indirizzo www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
+[^65]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, modificato dalla GU L 192 del 24.7.2017, pag. 1.
+[^66]: In vigore dal 1° giu. 2021 (RU 2019 1495).
+[^67]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dic. 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato l’ultima volta dal regolamento (UE) 2018/675, GU L 114 del 4.5.2018, pag. 4.
+[^68]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) 2018/669, GU L 115 del 4.5.2018, pag. 1.
+[^69]: Cfr. nota al n. 1 cpv. 1.
+[^70]: RS 817.02
+[^71]: Regolamento (UE) 2018/675 della Commissione, del 2 maggio 2018, recante modifica delle appendici dell’allegato XVII del regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH) per quanto riguarda le sostanze CMR, versione della GU L 114 del 4.5.2018, pag. 4.
+[^72]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative degli Stati membri relative alla classificazione, all’imballaggio e all’etichettatura dei preparati pericolosi, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/.
+[^73]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
+[^74]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
+[^75]: Cfr. nota al n. 1.
+[^76]: Questa norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzione (SNV), Sulzerstrasse 70, 8404 Winterthur; www.snv.ch.
+[^77]: RS 814.318.142.1
+[^78]: In vigore dal 1° set. 2008 (RU 2007 111).
+[^79]: RS 817.02
 [^80]: RS 817.02
-[^81]: RS 817.02
-[^82]: RS 813.12
+[^81]: RS 813.12
+[^82]: Valore limite addizionato per i seguenti PAH: Naftalina (n. CAS 91-20-3), Acenaftilene (208-96-8), Acenaftene (83-32-9), Fluorene (86-73-7), Fenantrene (85-01-8), Antracene (120-12-7), Fluorantene (206-44-0), Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluorantene (205-99-2), Benzo[k]fluorantene (207-08-9), Benzo[a]pirene (50-32-8), Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e Benzo[g,h,i]perilene (191-24-2).
 [^83]: Valore limite addizionato per i seguenti PAH: Naftalina (n. CAS 91-20-3), Acenaftilene (208-96-8), Acenaftene (83-32-9), Fluorene (86-73-7), Fenantrene (85-01-8), Antracene (120-12-7), Fluorantene (206-44-0), Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluorantene (205-99-2), Benzo[k]fluorantene (207-08-9), Benzo[a]pirene (50-32-8), Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e Benzo[g,h,i]perilene (191-24-2).
-[^84]: Valore limite addizionato per i seguenti PAH: Naftalina (n. CAS 91-20-3), Acenaftilene (208-96-8), Acenaftene (83-32-9), Fluorene (86-73-7), Fenantrene (85-01-8), Antracene (120-12-7), Fluorantene (206-44-0), Pirene (129-00-0), Benzo[a]antracene (56-55-3), Crisene (218-01-9), Benzo[b]fluorantene (205-99-2), Benzo[k]fluorantene (207-08-9), Benzo[a]pirene (50-32-8), Indeno[1,2,3-cd]pirene (193-39-5), Dibenzo[a,h]antracene (53-70-3) e Benzo[g,h,i]perilene (191-24-2).
-[^85]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificata dal regolamento (CE) n. 453/2010 della Commissione del 20 maggio 2010, GU L 133 del 31.5.2010, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-[^86]: In vigore il 1° dic. 2020 (RU 2019 1495).
-[^87]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2020/171, GU L 35 del 7.2.2020, pag. 1.
-[^88]: RS 813.11
-[^89]: Cfr. nota a piè di pagina relativa al titolo del presente allegato.
-[^90]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/491, GU L 78 del 24.3.2015, pag. 12.
-[^91]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004, che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag.1; modificato da ultimo dal regolamento (UE) 1027/2012, GU L 316 del 14.11.2012, pag. 38.
-[^92]: Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali veterinari, GU L 311 del 28.11.2001, pag. 1, modificata da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
-[^93]: Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del 28.11.2001, pag. 67; modificata da ultimo dalla direttiva (UE) 2017/745, GU L 117 del 5.5.2017, pag. 1.
-[^94]: Cfr. nota a piè di pagina relativa al titolo di questo all.
-[^95]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio e che abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, modificato dalla GU L 212 del 22.8.2018, pag. 1.
-[^96]: RS 0.748.0
-[^97]: L’elenco degli Stati è disponibile sul sito Internet dell’OACI www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
-[^98]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, GU L 192 del 24.7.2017, pag. 1.
-[^99]: RS 817.02
-[^100]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004, che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali GU L 136 del 30.4.2004, pag.1; modificato da ultimo dal regolamento (EU) 1027/2012, GU L 316 del 14.11.2012, pag. 38.
-[^101]: Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali veterinari, GU L 311 del 28.11.2001, pag. 1, modificata da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
-[^102]: Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del 28.11.2001, pag. 67; modificata da ultimo dalla direttiva (UE) 2017/745, GU L 117 del 5.5.2017, pag. 1.
-[^103]: RS 812.213
-[^104]: GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento presso l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere visionati gratuitamente oppure consultati al seguente sito Internet: www.cheminfo.ch
-[^105]: International Union of Pure and Applied Chemistry.
-[^106]: International Nomenclature of Cosmetic Ingredients.
-[^107]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
-[^108]: RS 813.11
-[^109]: International Nomenclature of Cosmetic Ingredients.
-[^110]: RS 813.12
-[^111]: GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009 della Commissione, del 25 giugno 2009 (GU L 164 del 26.6.2009, pag. 3). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet www.cheminfo.ch.
-[^112]: International Union of Pure and Applied Chemistry.
-[^113]: International Nomenclature of Cosmetic Ingredients.
-[^114]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
-[^115]: RS 813.11
-[^116]: International Nomenclature of Cosmetic Ingredients.
-[^117]: RS 813.12
-[^118]: RS 812.213
-[^119]: RS 814.318.142.1
-[^120]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione secondo GU L 150 del 20.5.2014, pag. 195.
-[^121]: RU 2012 6161
-[^122]: RS 0.814.011
-[^123]: RS 813.12
-[^124]: RS 813.11
-[^125]: In vigore il 1° dic. 2020 (RU 2019 1495).
-[^126]: RS 814.201
-[^127]: Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
-[^128]: RS 916.161
-[^129]: RS 916.171
-[^130]: RS 814.201
-[^131]: Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
-[^132]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag.1; modificata l’ultima volta dal regolamento (UE) n. 65/2012, GU L 28 del 31.1.2012, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/
-[^133]: Direttiva 2003/37/CE del Parlamento europeo e del Consiglio, del 26 maggio 2003, relativa all’omologazione dei trattori agricoli o forestali, dei loro rimorchi e delle loro macchine intercambiabili trainate, nonché dei sistemi, componenti ed entità tecniche di tali veicoli e abroga la direttiva 74/150/CEE, GU L 171 del 9.7.2003, pag. 1; modificata l’ultima volta dalla direttiva 2010/62/UE, GU L 238 del 9.9.2010, pag. 7.
-[^134]: Direttiva 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione dei veicoli a motore a due o tre ruote e che abroga la direttiva 92/61/CEE del Consiglio, GU L124 del 9.5.2002, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1137/2008, GU L 311 del 21.11.2008, pag. 1.
-[^135]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione n. 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 326/2015, GU L 58 del 3.3.2015, pag. 43.
-[^136]: RS 817.02
-[^137]: RS 930.111
-[^138]: In vigore dal 1° gen. 2020 (RU 2019 1495).
-[^139]: In vigore dal 1° gen. 2020 (RU 2019 1495).
-[^140]: In vigore dal 1° gen. 2020 (RU 2019 1495).
-[^141]: In vigore dal 1° gen. 2020 (RU 2019 1495).
+[^84]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificata dal regolamento (CE) n. 453/2010 della Commissione del 20 maggio 2010, GU L 133 del 31.5.2010, pag. 1. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^85]: In vigore dal 1° dic. 2020 (RU 2019 1495).
+[^86]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) 2020/171, GU L 35 del 7.2.2020, pag. 1.
+[^87]: RS 813.11
+[^88]: Cfr. nota a piè di pagina relativa al titolo del presente allegato.
+[^89]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato da ultimo dal regolamento (UE) n. 2015/491, GU L 78 del 24.3.2015, pag. 12.
+[^90]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004, che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali, GU L 136 del 30.4.2004, pag.1; modificato da ultimo dal regolamento (UE) 1027/2012, GU L 316 del 14.11.2012, pag. 38.
+[^91]: Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali veterinari, GU L 311 del 28.11.2001, pag. 1, modificata da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
+[^92]: Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del 28.11.2001, pag. 67; modificata da ultimo dalla direttiva (UE) 2017/745, GU L 117 del 5.5.2017, pag. 1.
+[^93]: Cfr. nota a piè di pagina relativa al titolo di questo all.
+[^94]: Regolamento (UE) 2018/1139 del Parlamento europeo e del Consiglio, del 4 luglio 2018, recante regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia dell’Unione europea per la sicurezza aerea e che modifica i regolamenti (CE) n. 2111/2005, (CE) n. 1008/2008, (UE) n. 996/2010, (UE) n. 376/2014 e le direttive 2014/30/UE e 2014/53/UE del Parlamento europeo e del Consiglio e che abroga i regolamenti (CE) n. 552/2004 e (CE) n. 216/2008 del Parlamento europeo e del Consiglio e il regolamento (CEE) n. 3922/91 del Consiglio, modificato dalla GU L 212 del 22.8.2018, pag. 1.
+[^95]: RS 0.748.0
+[^96]: L’elenco degli Stati è disponibile sul sito Internet dell’OACI www.icao.int > Au sujet de l’OACI > Liste – États membres de l’OACI.
+[^97]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli (direttiva quadro), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2017/1347, GU L 192 del 24.7.2017, pag. 1.
+[^98]: RS 817.02
+[^99]: Regolamento (CE) n. 726/2004 del Parlamento europeo e del Consiglio, del 31 marzo 2004, che istituisce procedure comunitarie per l’autorizzazione e la sorveglianza dei medicinali per uso umano e veterinario, e che istituisce l’agenzia europea per i medicinali GU L 136 del 30.4.2004, pag.1; modificato da ultimo dal regolamento (EU) 1027/2012, GU L 316 del 14.11.2012, pag. 38.
+[^100]: Direttiva 2001/82/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali veterinari, GU L 311 del 28.11.2001, pag. 1, modificata da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
+[^101]: Direttiva 2001/83/CE del Parlamento europeo e del Consiglio, del 6 novembre 2001, recante un codice comunitario relativo ai medicinali per uso umano, GU L 311 del 28.11.2001, pag. 67; modificata da ultimo dalla direttiva (UE) 2017/745, GU L 117 del 5.5.2017, pag. 1.
+[^102]: RS 812.213
+[^103]: GU L 104 dell’8/4/2004, p. 1, modificata da ultimo dal regolamento (CE) n. 907/2006 della Commissione, del 20 giugno 2006 (GU L 168 del 21/6/2006, p. 5). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento presso l’Organo di notifica per i prodotti chimici, 3003 Berna, possono essere visionati gratuitamente oppure consultati al seguente sito Internet: www.cheminfo.ch
+[^104]: International Union of Pure and Applied Chemistry.
+[^105]: International Nomenclature of Cosmetic Ingredients.
+[^106]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
+[^107]: RS 813.11
+[^108]: International Nomenclature of Cosmetic Ingredients.
+[^109]: RS 813.12
+[^110]: GU L 104 dell’8/4/2004, pag. 1, modificato da ultimo dal regolamento (CE) n. 551/2009 della Commissione, del 25 giugno 2009 (GU L 164 del 26.6.2009, pag. 3). I testi degli atti giuridici dell’UE citati nel presente allegato possono essere ordinati contro pagamento o visionati gratuitamente presso l’Organo di notifica per i prodotti chimici, 3003 Berna, oppure consultati al sito internet www.cheminfo.ch.
+[^111]: International Union of Pure and Applied Chemistry.
+[^112]: International Nomenclature of Cosmetic Ingredients.
+[^113]: Regolamento (CE) n. 1223/2009 del Parlamento europeo e del Consiglio, del 30 novembre 2009, sui prodotti cosmetici, GU L 342 del 22.12.2009, pag. 59; modificato da ultimo dal regolamento (UE) n. 358/2014, GU L 107 del 10.4.2014, pag. 5.
+[^114]: RS 813.11
+[^115]: International Nomenclature of Cosmetic Ingredients.
+[^116]: RS 813.12
+[^117]: RS 812.213
+[^118]: RS 814.318.142.1
+[^119]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione secondo GU L 150 del 20.5.2014, pag. 195.
+[^120]: RU 2012 6161
+[^121]: RS 0.814.011
+[^122]: RS 813.12
+[^123]: RS 813.11
+[^124]: In vigore dal 1° dic. 2020 (RU 2019 1495).
+[^125]: RS 814.201
+[^126]: Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
+[^127]: RS 916.161
+[^128]: L’elenco può essere ordinato a pagamento presso l’UFAM, 3003 Berna oppure consultato gratuitamente sul sito Internet www.pic.int > Countries > Status of ratifications.
+[^129]: RS 0.916.21
+[^130]: RS 813.11
+[^131]: RS 631.0
+[^132]: RS 814.82
+[^133]: RS 916.171
+[^134]: RS 814.201
+[^135]: Il promemoria può essere richiesto presso Agridea, 8315 Lindau.
+[^136]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag.1; modificata l’ultima volta dal regolamento (UE) n. 65/2012, GU L 28 del 31.1.2012, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo http://eur-lex.europa.eu/
+[^137]: Direttiva 2003/37/CE del Parlamento europeo e del Consiglio, del 26 maggio 2003, relativa all’omologazione dei trattori agricoli o forestali, dei loro rimorchi e delle loro macchine intercambiabili trainate, nonché dei sistemi, componenti ed entità tecniche di tali veicoli e abroga la direttiva 74/150/CEE, GU L 171 del 9.7.2003, pag. 1; modificata l’ultima volta dalla direttiva 2010/62/UE, GU L 238 del 9.9.2010, pag. 7.
+[^138]: Direttiva 2002/24/CE del Parlamento europeo e del Consiglio, del 18 marzo 2002, relativa all’omologazione dei veicoli a motore a due o tre ruote e che abroga la direttiva 92/61/CEE del Consiglio, GU L124 del 9.5.2002, pag. 1; modificata l’ultima volta dal regolamento (CE) n. 1137/2008, GU L 311 del 21.11.2008, pag. 1.
+[^139]: Regolamento (CE) n. 1907/2006 del Parlamento europeo e del Consiglio, del 18 dicembre 2006, concernente la registrazione, la valutazione, l’autorizzazione e la restrizione delle sostanze chimiche (REACH), che istituisce un’Agenzia europea per le sostanze chimiche, che modifica la direttiva 1999/45/CE e che abroga il regolamento (CEE) n. 793/93 del Consiglio e il regolamento (CE) n. 1488/94 della Commissione, nonché la direttiva 76/769/CEE del Consiglio e le direttive della Commissione n. 91/155/CEE, 93/67/CEE, 93/105/CE e 2000/21/CE, GU L 396 del 30.12.2006, pag. 1; modificato da ultimo dal regolamento (UE) n. 326/2015, GU L 58 del 3.3.2015, pag. 43.
+[^140]: RS 817.02
+[^141]: RS 930.111
 [^142]: In vigore dal 1° gen. 2020 (RU 2019 1495).
 [^143]: In vigore dal 1° gen. 2020 (RU 2019 1495).
 [^144]: In vigore dal 1° gen. 2020 (RU 2019 1495).
-[^145]: Queste norme possono essere consultate gratuitamente o ottenute dietro pagamento presso l’Associazione svizzera di normalizzione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^146]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2019.
-[^147]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione secondo GU L 150 del 20.5.2014, pag. 195.
-[^148]: RU 2015 2367
-[^149]: Valido fino al 31 dic. 2029 (RU 2020 5125).
-[^150]: RU 2005 2917
-[^151]: RS 0.814.011
-[^152]: RU 2011 113
-[^153]: RS 632.10
-[^154]: RS 0.814.021
-[^155]: RS 0.814.021.1
-[^156]: RS 0.814.021.2
-[^157]: RS 0.814.021.3
-[^158]: RS 0.814.021.4
-[^159]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006 del Parlamento europeo e del Consiglio, versione secondo GU L 150 del 20.5.2014, pag. 195.
-[^160]: RS 0.814.011
-[^161]: RU 2011 113
-[^162]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.08.1967, pag. 1; modificata da ultimo dalla direttiva 2009/2/CE, GU L 11 del 16.01.2009, pag. 6.
-[^163]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; nella versione menzionata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno 2015 sui prodotti chimici (OPChim).
-[^164]: Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109.
-[^165]: RS 814.318.142.1
-[^166]: RS 734.27
-[^167]: Nuova espressione giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161). Di detta mod. è tenuto conto in tutto il presente testo.
-[^168]: Direttiva 2002/96/CE del Parlamento Europeo e del Consiglio, del 27 gennaio 2003, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-[^169]: Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006, relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
-[^170]: Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
-[^171]: RS 814.610
-[^172]: RS 814.610
-[^173]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
-[^174]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999 concernente il ravvicinamento delle disposizioni legislative concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag. 1.
-[^175]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
-[^176]: RS 817.02
-[^177]: Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969, pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006, pag. 81.
-[^178]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
-[^179]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
-[^180]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del 15.1.2015, pag. 1.
-[^181]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla direttiva delegata (UE) 2020/363, GU L 67 del 5.3.2020, pag. 119.
-[^182]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^183]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^184]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
-[^185]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
-[^186]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2015/863 della Commissione, GU L 137 del 4.6.2015, pag. 10.
-[^187]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2020/366, GU L 67 del 5.3.2020, pag. 129.
-[^188]: Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
-[^189]: Cfr. nota al n. 1 cpv. 1.
-[^190]: Cfr. nota al n. 1 cpv. 1.
-[^191]: Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata da ultimo dalla decisione 2011/534/UE, GU L 234 del 10.9.2010, pag. 44; abrogata dalla direttiva 2011/65/UE GU L 174 dell’1.7.2011, pag. 88.
-[^192]: Cfr. nota relativa al n. 1 cpv. 1.
+[^145]: In vigore dal 1° gen. 2020 (RU 2019 1495).
+[^146]: In vigore dal 1° gen. 2020 (RU 2019 1495).
+[^147]: In vigore dal 1° gen. 2020 (RU 2019 1495).
+[^148]: In vigore dal 1° gen. 2020 (RU 2019 1495).
+[^149]: Queste norme possono essere consultate gratuitamente o ottenute dietro pagamento presso l’Associazione svizzera di normalizzione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^150]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° giu. 2019.
+[^151]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006, versione secondo GU L 150 del 20.5.2014, pag. 195.
+[^152]: Valido fino al 31 dic. 2029 (RU 2020 5125).
+[^153]: RU 2015 2367
+[^154]: RU 2005 2917
+[^155]: RS 0.814.011
+[^156]: RU 2011 113
+[^157]: RS 632.10
+[^158]: RS 0.814.021
+[^159]: RS 0.814.021.1
+[^160]: RS 0.814.021.2
+[^161]: RS 0.814.021.3
+[^162]: RS 0.814.021.4
+[^163]: Regolamento (UE) n. 517/2014 del Parlamento europeo e del Consiglio, del 16 aprile 2014, sui gas fluorurati a effetto serra e che abroga il regolamento (CE) n. 842/2006 del Parlamento europeo e del Consiglio, versione secondo GU L 150 del 20.5.2014, pag. 195.
+[^164]: RS 0.814.011
+[^165]: RU 2011 113
+[^166]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.08.1967, pag. 1; modificata da ultimo dalla direttiva 2009/2/CE, GU L 11 del 16.01.2009, pag. 6.
+[^167]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; nella versione menzionata nell’allegato 2 numero 1 dell’ordinanza del 5 giugno 2015 sui prodotti chimici (OPChim).
+[^168]: Direttiva 75/324/CEE del Consiglio del 20 mag. 1975 per il ravvicinamento delle legislazioni degli Stati membri relative agli aerosol, GU L 147 del 9.6.1975, pag. 40; modificata l’ultima volta dal regolamento (CE) n. 219/2009, GU L 87 del 31.3.2009, pag. 109.
+[^169]: RS 814.318.142.1
+[^170]: RS 734.27
+[^171]: Nuova espressione giusta il n. I dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161). Di detta mod. è tenuto conto in tutto il presente testo.
+[^172]: Direttiva 2002/96/CE del Parlamento Europeo e del Consiglio, del 27 gennaio 2003, sui rifiuti di apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 24. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^173]: Direttiva 2006/66/CE del Parlamento europeo e del Consiglio, del 6 settembre 2006, relativa a pile e accumulatori e ai rifiuti di pile e accumulatori e che abroga la direttiva 91/157/CEE, GU L 266 del 26.9.2006, pag. 1; modificata da ultimo dalla direttiva 2008/103/CE, GU L 327 del 5.12.2008, pag. 7.
+[^174]: Regolamento (UE) n. 1103/2010 della Commissione, del 29 novembre 2010, che stabilisce, secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme relative all’etichettatura indicante la capacità di pile e accumulatori portatili secondari (ricaricabili) e per autoveicoli, GU L 313 del 30.11.2010, pag. 3.
+[^175]: RS 814.610
+[^176]: RS 814.610
+[^177]: Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio, del 16 dicembre 2008, relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pag. 3.
+[^178]: Direttiva 1999/45/CE del Parlamento europeo e del Consiglio, del 31 maggio 1999 concernente il ravvicinamento delle disposizioni legislative concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 30.7.1999, pag. 1; modificata l’ultima volta dalla direttiva 1272/2008 (CE), GU L 353 del 31.12.2008, pag. 1.
+[^179]: Direttiva 67/548/CEE del Consiglio, del 27 giugno 1967, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alla classificazione, all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 196 del 16.8.1967, pag. 1; modificata l’ultima volta dalla direttiva 2009/2/CE, GU L 11 del 16.1.2009, pag. 6.
+[^180]: RS 817.02
+[^181]: Direttiva 69/493/CEE del Consiglio, del 15 dicembre 1969, sul ravvicinamento delle legislazioni degli Stati membri relative al vetro cristallo, GU L 326 del 29.12.1969, pag. 36; modificata da ultimo dalla direttiva 2006/96/CE, GU L 363 del 20.12.2006, pag. 81.
+[^182]: GU L 365 del 31.12.1994, pag. 10. I testi degli atti giuridici dell’UE citati nel presente allegato possono essere consultati all’indirizzo www.cheminfo.ch.
+[^183]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, versione della GU L 269 del 21.10.2000, pag. 34.
+[^184]: Direttiva 2007/46/CE del Parlamento europeo e del Consiglio, del 5 settembre 2007, che istituisce un quadro per l’omologazione dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, componenti ed entità tecniche destinati a tali veicoli («direttiva quadro»), GU L 263 del 9.10.2007, pag. 1; modificata da ultimo dal regolamento (UE) 2015/45, GU L 9 del 15.1.2015, pag. 1.
+[^185]: Direttiva 2000/53/CE del Parlamento europeo e del Consiglio, del 18 settembre 2000, relativa ai veicoli fuori uso, GU L 269 del 21.10.2000, pag. 34; modificata da ultimo dalla direttiva delegata (UE) 2020/363, GU L 67 del 5.3.2020, pag. 119.
+[^186]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
+[^187]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
+[^188]: Cfr. nota a piè di pagina relativa al n. 5.3 cpv. 1.
+[^189]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88, modificata da ultimo dalla direttiva (UE) 2012/2017 del Parlamento europeo e del Consiglio, GU L 305 del 21.11.2017, pag. 8.
+[^190]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 del 1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2015/863 della Commissione, GU L 137 del 4.6.2015, pag. 10.
+[^191]: Direttiva 2011/65/UE del Parlamento europeo e del Consiglio, dell’8 giugno 2011, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 174 dell’1.7.2011, pag. 88; modificata da ultimo dalla direttiva delegata (UE) 2020/366, GU L 67 del 5.3.2020, pag. 129.
+[^192]: Decisione n. 768/2008/CE del Parlamento europeo e del Consiglio, del 9 luglio 2008, relativa a un quadro comune per la commercializzazione dei prodotti e che abroga la decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
+[^193]: Cfr. nota al n. 1 cpv. 1.
+[^194]: Cfr. nota al n. 1 cpv. 1.
+[^195]: Direttiva 2002/95/CE del Parlamento europeo e del Consiglio, del 27 gennaio 2003, sulla restrizione dell’uso di determinate sostanze pericolose nelle apparecchiature elettriche ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata da ultimo dalla decisione 2011/534/UE, GU L 234 del 10.9.2010, pag. 44; abrogata dalla direttiva 2011/65/UE GU L 174 dell’1.7.2011, pag. 88.
+[^196]: Cfr. nota relativa al n. 1 cpv. 1.
