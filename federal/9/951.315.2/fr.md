@@ -5,1020 +5,475 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/118"
 title: "Ordonnance du 6 décembre 2012 de l'Autorité fédérale de surveillance des marchés financiers sur la faillite de placements collectifs de capitaux (Ordonnance de la FINMA sur la faillite de placements collectifs, OFPC-FINMA)"
 short: "OFPC-FINMA"
 lang: "fr"
-version: "2013-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/118/20130301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-118-20130301-fr-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/118/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-118-20210101-fr-xml-6.xml"
+format: "akn"
 ---
 
 951.315.2
-Ordonnance
-de l’Autorité fédérale de surveillance des marchés
-financiers sur la faillite de placements collectifs de capitaux
-(Ordonnance de la FINMA sur la faillite de placements collectifs,
-OFPC-FINMA)
-du 6 décembre 2012 (Etat le 1er mars 2013)
+
+Ordonnance<br>de l’Autorité fédérale de surveillance des marchés financiers sur la faillite de placements collectifs de capitaux
+
+(Ordonnance de la FINMA sur la faillite de placements collectifs, OFPC-FINMA)
+
+du 6 décembre 2012 (État le 1<sup>er</sup> janvier 2021)
 
 L’Autorité fédérale de surveillance des marchés financiers (FINMA),
-vu l’art. 138, al. 3, de la loi du 23 juin 2006 sur les placements collectifs de capitaux
-(LPCC)1,
+
+vu l’art. 138, al. 3, de la loi du 23 juin 2006 sur les placements collectifs de capitaux (LPCC)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Dispositions générales
 
-Dispositions générales
+###### Art. 1 Objet
 
-Art. 1
+La présente ordonnance précise la procédure de faillite selon les art. 137 à 138*c* LPCC s’appliquant aux titulaires d’une autorisation visés à l’art. 2.
 
-Objet
+###### Art. 2 Champ d’application
 
-La présente ordonnance précise la procédure de faillite selon les art. 137 à 138c
-LPCC s’appliquant aux titulaires d’une autorisation visés à l’art. 2.
-Art. 2
+<sup>1</sup>
 
-Champ d’application
+La présente ordonnance s’applique aux institutions et personnes suivantes (titulaires de l’autorisation):
 
-La présente ordonnance s’applique aux institutions et personnes suivantes (titulaires
-de l’autorisation):
-a.
+- a.[^2] ...
+- b. les sociétés d’investissement à capital variable (SICAV) selon l’art. 13, al. 2, let. b, LPCC;
+- c. les sociétés en commandite de placements collectifs selon l’art. 13, al. 2, let. c, LPCC;
+- d. les sociétés d’investissement à capital fixe selon l’art. 13, al. 2, let. d, LPCC;
+- e.[^3] ...
+- f. toute personne physique ou morale qui opère sans l’autorisation requise selon l’art. 13, al. 2, let. a à d et f, LPCC.
 
-les directions de fonds selon l’art. 13, al. 2, let. a, LPCC;
+<sup>2</sup> Elle s’applique également à toute personne physique ou morale qui opère sans l’autorisation requise selon l’art. 13, al. 2, let. b à d, LPCC.[^4]
 
-b.
+###### Art. 3 Universalité
 
-les sociétés d’investissement à capital variable (SICAV) selon l’art. 13, al. 2,
-let. b, LPCC;
+<sup>1</sup> Lorsqu’une procédure de faillite est ouverte, elle s’étend à tous les biens réalisables appartenant au titulaire de l’autorisation à ce moment-là, qu’ils se trouvent en Suisse ou à l’étranger.
 
-c.
+<sup>2</sup> Tous les créanciers suisses et étrangers du titulaire de l’autorisation et de ses succursales étrangères sont, dans une même mesure et avec les mêmes privilèges, autorisés à participer à la procédure de faillite ouverte en Suisse.
 
-les sociétés en commandite de placements collectifs selon l’art. 13, al. 2,
-let. c, LPCC;
+<sup>3</sup> Sont considérés comme étant les biens d’une succursale suisse d’un titulaire de l’autorisation étranger tous les actifs constitués en Suisse et à l’étranger par les personnes qui ont agi pour cette succursale.
 
-d.
+###### Art. 4 Publications et communications
 
-les sociétés d’investissement à capital fixe selon l’art. 13, al. 2, let. d, LPCC;
+<sup>1</sup> Les publications sont effectuées dans la Feuille officielle suisse du commerce, sur le site Internet de la FINMA et dans les organes de publication d’après l’art. 39 de l’ordonnance du 22 novembre 2006 sur les placements collectifs[^5].
 
-e.
+<sup>2</sup> Les communications sont adressées directement aux créanciers dont le nom et l’adresse sont connus. La FINMA peut obliger les créanciers dont le siège ou le domicile se situe à l’étranger à désigner un mandataire chargé de recevoir les communications en Suisse si cela contribue à simplifier la procédure. Elle peut renoncer à la communication directe en cas d’urgence ou pour simplifier la procédure.
 
-les gestionnaires de fortune de placements collectifs selon l’art. 13, al. 2,
-let. f, LPCC;
+<sup>3</sup> La publication dans la Feuille officielle suisse du commerce fait foi pour le calcul des délais et les conséquences juridiques liées à la publication.
 
-f.
+###### Art. 5 Consultation des pièces
 
-toute personne physique ou morale qui opère sans l’autorisation requise
-selon l’art. 13, al. 2, let. a à d et f, LPCC.
+<sup>1</sup> Quiconque rend vraisemblable qu’il est directement touché dans ses propres intérêts pécuniaires par la faillite peut consulter les pièces concernant cette faillite; le secret professionnel doit être préservé autant que possible.[^6]
 
-Art. 3
+<sup>2</sup> La consultation des pièces peut être limitée à certaines étapes de la procédure ou être restreinte ou refusée en raison d’intérêts contraires prépondérants.
 
-Universalité
+<sup>3</sup> Quiconque consulte des pièces ne peut utiliser les informations obtenues que pour préserver ses propres intérêts pécuniaires directs.
 
-1 Lorsqu’une procédure de faillite est ouverte, elle s’étend à tous les biens réalisables
+<sup>4</sup> La consultation des pièces peut être subordonnée à une déclaration dont il ressort que les informations consultées sont utilisées uniquement en vue de préserver les propres intérêts pécuniaires directs du signataire. Elle peut être assortie de la menace des peines prévues aux art. 48 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^7] et 292 du Code pénal[^8].
 
-appartenant au titulaire de l’autorisation à ce moment-là, qu’ils se trouvent en Suisse
-ou à l’étranger.
-RO 2013 641
-1
-RS 951.31
+<sup>5</sup> Le liquidateur de la faillite et, après la clôture de la procédure de faillite, la FINMA prennent les décisions relatives à la consultation des pièces.
 
-1
+###### Art. 6 Dénonciation à la FINMA
 
-951.315.2
+<sup>1</sup> Quiconque est touché dans ses intérêts par la décision, l’acte ou l’omission d’une personne à qui la FINMA a confié des tâches en vertu de la présente ordonnance peut dénoncer les faits à la FINMA.
 
-Instituts de crédit
+<sup>2</sup> Les décisions prises par ces personnes ne sont pas des décisions au sens de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^9] et le dénonciateur n’a pas la qualité de partie au sens de ladite loi.
 
-2 Tous les créanciers suisses et étrangers du titulaire de l’autorisation et de ses suc-
+<sup>3</sup> La FINMA apprécie les faits qui font l’objet de la dénonciation, prend les mesures qui s’imposent et rend une décision si nécessaire.
 
-cursales étrangères sont, dans une même mesure et avec les mêmes privilèges,
-autorisés à participer à la procédure de faillite ouverte en Suisse.
-3 Sont considérés comme étant les biens d’une succursale suisse d’un titulaire de
+###### Art. 7 Recours à un liquidateur de la faillite
 
-l’autorisation étranger tous les actifs constitués en Suisse et à l’étranger par les
-personnes qui ont agi pour cette succursale.
-Art. 4
+<sup>1</sup> La FINMA nomme un liquidateur de la faillite par voie de décision si elle n’assume pas elle-même les tâches correspondantes.
 
-Publications et communications
+<sup>2</sup> Si elle nomme un liquidateur de la faillite, elle veille à ce que la personne choisie soit en mesure, tant sur le plan temporel que sur le plan technique, d’exercer le mandat de manière rigoureuse, efficace et effective et à ce qu’aucun conflit d’intérêt ne s’oppose à l’attribution du mandat.
 
-1 Les publications sont effectuées dans la Feuille officielle suisse du commerce, sur
+<sup>3</sup> Elle fixe le contenu du mandat, notamment les coûts, l’établissement de rapports et le contrôle du liquidateur de la faillite.
 
-le site Internet de la FINMA et dans les organes de publication d’après l’art. 39 de
-l’ordonnance du 22 novembre 2006 sur les placements collectifs2.
-2 Les communications sont adressées directement aux créanciers dont le nom et
-
-l’adresse sont connus. La FINMA peut obliger les créanciers dont le siège ou le
-domicile se situe à l’étranger à désigner un mandataire chargé de recevoir les communications en Suisse si cela contribue à simplifier la procédure. Elle peut renoncer
-à la communication directe en cas d’urgence ou pour simplifier la procédure.
-3 La publication dans la Feuille officielle suisse du commerce fait foi pour le calcul
-
-des délais et les conséquences juridiques liées à la publication.
-Art. 5
-
-Consultation des pièces
-
-1 Quiconque rend vraisemblable qu’il est directement touché par la faillite dans ses
-
-propres intérêts pécuniaires peut consulter les pièces concernant la faillite; le secret
-professionnel au sens de l’art. 148, al. 1, let. k, LPCC doit être préservé autant que
-possible.
-2 La consultation des pièces peut être limitée à certaines étapes de la procédure ou
-
-être restreinte ou refusée en raison d’intérêts contraires prépondérants.
-3 Quiconque consulte des pièces ne peut utiliser les informations obtenues que pour
-
-préserver ses propres intérêts pécuniaires directs.
-4 La consultation des pièces peut être subordonnée à une déclaration dont il ressort
-
-que les informations consultées sont utilisées uniquement en vue de préserver les
-propres intérêts pécuniaires directs du signataire. Elle peut être assortie de la menace
-des peines prévues aux art. 48 de la loi du 22 juin 2007 sur la surveillance des
-marchés financiers3 et 292 du Code pénal4.
-5 Le liquidateur de la faillite et, après la clôture de la procédure de faillite, la FINMA
-
-prennent les décisions relatives à la consultation des pièces.
-
-2
-3
-4
-
-2
-
-RS 951.311
-RS 956.1
-RS 311.0
-
-O de la FINMA sur la faillite de placements collectifs
-
-Art. 6
-
-951.315.2
-
-Dénonciation à la FINMA
-
-1 Quiconque est touché dans ses intérêts par la décision, l’acte ou l’omission d’une
-
-personne à qui la FINMA a confié des tâches en vertu de la présente ordonnance
-peut dénoncer les faits à la FINMA.
-2 Les décisions prises par ces personnes ne sont pas des décisions au sens de la loi
-
-fédérale du 20 décembre 1968 sur la procédure administrative5 et le dénonciateur n’a
-pas la qualité de partie au sens de ladite loi.
-3 La FINMA apprécie les faits qui font l’objet de la dénonciation, prend les mesures
-
-qui s’imposent et rend une décision si nécessaire.
-Art. 7
-
-Recours à un liquidateur de la faillite
-
-1 La
-
-FINMA nomme un liquidateur de la faillite par voie de décision si elle
-n’assume pas elle-même les tâches correspondantes.
-
-2 Si elle nomme un liquidateur de la faillite, elle veille à ce que la personne choisie
-
-soit en mesure, tant sur le plan temporel que sur le plan technique, d’exercer le
-mandat de manière rigoureuse, efficace et effective et à ce qu’aucun conflit d’intérêt
-ne s’oppose à l’attribution du mandat.
-3 Elle fixe le contenu du mandat, notamment les coûts, l’établissement de rapports et
-
-le contrôle du liquidateur de la faillite.
-Art. 8
-
-Tâches et compétences du liquidateur de la faillite
+###### Art. 8 Tâches et compétences du liquidateur de la faillite
 
 Le liquidateur de la faillite conduit la procédure. Il doit en particulier:
-a.
 
-établir les conditions techniques et administratives requises pour le bon
-déroulement de la procédure;
+- a. établir les conditions techniques et administratives requises pour le bon déroulement de la procédure;
+- b. veiller à la conservation et à la réalisation des actifs;
+- c. veiller à la gestion de l’entreprise dans la mesure nécessaire à la procédure de faillite;
+- d. représenter la masse en faillite devant les tribunaux et d’autres autorités.
 
-b.
+###### Art. 9 Tâches du liquidateur de la faillite en cas de faillite d’une SICAV
 
-veiller à la conservation et à la réalisation des actifs;
+En cas de faillite d’une SICAV, le liquidateur de la faillite se voit assigner les tâches suivantes en plus de celles visées à l’art. 8:
 
-c.
+- a. vérifier les créances à l’encontre des divers compartiments garantis, compte tenu de l’art. 94, al. 2, LPCC;
+- b. déterminer les créances que les compartiments détiennent les uns sur les autres et en tenir compte dans le cadre de la distribution des revenus des compartiments.
 
-veiller à la gestion de l’entreprise dans la mesure nécessaire à la procédure
-de faillite;
+###### Art. 10 For de la faillite
 
-d.
+<sup>1</sup> Le for de la faillite est au siège du titulaire de l’autorisation ou de la succursale d’un titulaire de l’autorisation étranger en Suisse.
 
-représenter la masse en faillite devant les tribunaux et d’autres autorités.
+<sup>2</sup> Si un titulaire de l’autorisation étranger a plusieurs succursales en Suisse, il n’existe qu’un seul for de la faillite. La FINMA désigne ce for.
 
-Art. 9
+<sup>3</sup> Pour les personnes physiques, le for de la faillite est au lieu de l’exploitation commerciale au moment de l’ouverture de la procédure de faillite.
 
-Tâches du liquidateur de la faillite en cas de faillite d’une SICAV
+###### Art. 11 Coordination
 
-En cas de faillite d’une SICAV, le liquidateur de la faillite se voit assigner les tâches
-suivantes en plus de celles visées à l’art. 8:
+Dans la mesure du possible, la FINMA et le liquidateur de la faillite coordonnent leurs actions avec les autorités et organes suisses et étrangers.
 
-5
+###### Art. 12 Reconnaissance des décisions de faillite et des mesures étrangères
 
-a.
+<sup>1</sup> Lorsque la FINMA reconnaît, conformément aux art. 138*c* LPCC et 37*g* de la loi du 8 novembre 1934 sur les banques (LB)[^10], une décision de faillite prononcée à l’étranger, les dispositions de la présente ordonnance s’appliquent au patrimoine se trouvant en Suisse.
 
-vérifier les créances à l’encontre des divers compartiments garantis, compte
-tenu de l’art. 94, al. 2, LPCC;
+<sup>2</sup> Même en l’absence de réciprocité, la FINMA peut accepter une demande de reconnaissance dans la mesure où cela sert les intérêts des créanciers concernés.
 
-b.
+<sup>3</sup> Elle désigne le for unique de la faillite en Suisse et le cercle des créanciers visés à l’art. 138*c* LPCC et l’art. 37*g*, al. 4, LB.
 
-déterminer les créances que les compartiments détiennent les uns sur les
-autres et en tenir compte dans le cadre de la distribution des revenus des
-compartiments.
+<sup>4</sup> Elle publie la reconnaissance et le cercle des créanciers.
 
-RS 172.021
+<sup>5</sup> Si elle reconnaît une autre mesure d’insolvabilité étrangère, elle détermine la procédure applicable.
 
-3
+# Section 2 Procédure
 
-951.315.2
-Art. 10
+###### Art. 13 Publication et appel aux créanciers
 
-Instituts de crédit
+<sup>1</sup> La FINMA notifie la décision de faillite au titulaire de l’autorisation et la publie en même temps que l’appel aux créanciers.
 
-For de la faillite
+<sup>2</sup>
 
-1 Le for de la faillite est au siège du titulaire de l’autorisation ou de la succursale
+La publication doit contenir notamment les informations suivantes:
 
-d’un titulaire de l’autorisation étranger en Suisse.
-2 Si
+- a. le nom du titulaire de l’autorisation, son siège et ses succursales;
+- b. la date et l’heure de l’ouverture de la faillite;
+- c. le for de la faillite;
+- d. le nom et l’adresse du liquidateur de la faillite;
+- e. la sommation faite aux créanciers et aux personnes qui ont des revendications à faire valoir sur des biens détenus par le titulaire de l’autorisation de produire en mains du liquidateur de la faillite, dans le délai imparti, leurs créances ou revendications et de lui remettre leurs moyens de preuve;
+- f. le rappel de l’obligation d’annonce et de mise à disposition au sens des art. 20 et 21.
 
-un titulaire de l’autorisation étranger a plusieurs succursales en Suisse, il
-n’existe qu’un seul for de la faillite. La FINMA désigne ce for.
+<sup>3</sup> Le liquidateur de la faillite peut remettre un exemplaire de la publication aux créanciers ainsi qu’aux investisseurs connus.
 
-3 Pour les personnes physiques, le for de la faillite est au lieu de l’exploitation com-
-
-merciale au moment de l’ouverture de la procédure de faillite.
-Art. 11
-
-Coordination
-
-Dans la mesure du possible, la FINMA et le liquidateur de la faillite coordonnent
-leurs actions avec les autorités et organes suisses et étrangers.
-Art. 12
-
-Reconnaissance des décisions de faillite et des mesures étrangères
-
-1 Lorsque la FINMA reconnaît, conformément aux art. 138c LPCC et 37g de la loi
-
-du 8 novembre 1934 sur les banques (LB)6, une décision de faillite prononcée à
-l’étranger, les dispositions de la présente ordonnance s’appliquent au patrimoine se
-trouvant en Suisse.
-2 Même
-
-en l’absence de réciprocité, la FINMA peut accepter une demande de
-reconnaissance dans la mesure où cela sert les intérêts des créanciers concernés.
-
-3 Elle désigne le for unique de la faillite en Suisse et le cercle des créanciers visés à
-
-l’art. 138c LPCC et l’art. 37g, al. 4, LB.
-4 Elle publie la reconnaissance et le cercle des créanciers.
-5 Si
-
-elle reconnaît une autre mesure d’insolvabilité étrangère, elle détermine la
-procédure applicable.
-
-Section 2
-
-Procédure
-
-Art. 13
-
-Publication et appel aux créanciers
-
-1 La FINMA notifie la décision de faillite au titulaire de l’autorisation et la publie en
-
-même temps que l’appel aux créanciers.
-2 La publication doit contenir notamment les informations suivantes:
-
-6
-
-4
-
-a.
-
-le nom du titulaire de l’autorisation, son siège et ses succursales;
-
-b.
-
-la date et l’heure de l’ouverture de la faillite;
-
-c.
-
-le for de la faillite;
-
-d.
-
-le nom et l’adresse du liquidateur de la faillite;
-
-e.
-
-la sommation faite aux créanciers et aux personnes qui ont des revendications à faire valoir sur des biens détenus par le titulaire de l’autorisation de
-RS 952.0
-
-O de la FINMA sur la faillite de placements collectifs
-
-951.315.2
-
-produire en mains du liquidateur de la faillite, dans le délai imparti, leurs
-créances ou revendications et de lui remettre leurs moyens de preuve;
-f.
-
-le rappel de l’obligation d’annonce et de mise à disposition au sens des
-art. 20 et 21.
-
-3 Le liquidateur de la faillite peut remettre un exemplaire de la publication aux
-créanciers ainsi qu’aux investisseurs connus.
-
-Art. 14
-
-Publication et appel aux créanciers en cas de faillite d’une SICAV
+###### Art. 14 Publication et appel aux créanciers en cas de faillite d’une SICAV
 
 En cas de faillite d’une SICAV, la publication doit comporter les indications suivantes, en plus de celles visées à l’art. 13:
-a.
 
-mention aux créanciers qu’ils doivent indiquer, concernant les créances à
-produire, lequel ou lesquels des compartiments de la SICAV est ou sont à
-faire valoir comme biens grevés;
+- a. mention aux créanciers qu’ils doivent indiquer, concernant les créances à produire, lequel ou lesquels des compartiments de la SICAV est ou sont à faire valoir comme biens grevés;
+- b.
+  sommation aux investisseurs de communiquer au liquidateur de la faillite dans le délai indiqué:
+  - 1. les compartiments auxquels ils participent, l’étendue de leur participation, leurs classes de parts, et
+  - 2. leurs moyens de preuve.
 
-b.
+###### Art. 15 Assemblée des créanciers
 
-sommation aux investisseurs de communiquer au liquidateur de la faillite
-dans le délai indiqué:
-1. les compartiments auxquels ils participent, l’étendue de leur participation, leurs classes de parts, et
-2. leurs moyens de preuve.
+<sup>1</sup> Si le liquidateur de la faillite estime qu’il est opportun de convoquer une assemblée des créanciers, il en fait la proposition à la FINMA. Cette dernière décide des compétences de l’assemblée des créanciers ainsi que du quorum des présences et des voix nécessaires à la prise des décisions.
 
-Art. 15
+<sup>2</sup> Tous les créanciers ont le droit de participer à l’assemblée des créanciers ou de s’y faire représenter. En cas de doute, le liquidateur décide de l’admission d’une personne.
 
-Assemblée des créanciers
+<sup>3</sup> Le liquidateur de la faillite mène les débats et établit un rapport sur l’état du patrimoine du titulaire de l’autorisation ainsi que sur l’avancement de la procédure.
 
-1 Si le liquidateur de la faillite estime qu’il est opportun de convoquer une assemblée
+<sup>4</sup> Les créanciers peuvent également prendre des décisions par voie de circulaire. Une proposition du liquidateur de la faillite est réputée acceptée par un créancier si celui-ci ne la rejette pas expressément dans le délai imparti.
 
-des créanciers, il en fait la proposition à la FINMA. Cette dernière décide des compétences de l’assemblée des créanciers ainsi que du quorum des présences et des
-voix nécessaires à la prise des décisions.
-2 Tous les créanciers ont le droit de participer à l’assemblée des créanciers ou de s’y
+###### Art. 16 Commission de surveillance
 
-faire représenter. En cas de doute, le liquidateur décide de l’admission d’une personne.
-3 Le liquidateur de la faillite mène les débats et établit un rapport sur l’état du patrimoine du titulaire de l’autorisation ainsi que sur l’avancement de la procédure.
-4 Les créanciers peuvent également prendre des décisions par voie de circulaire. Une
+<sup>1</sup> Sur proposition du liquidateur de la faillite, la FINMA décide de la désignation et de la composition d’une commission de surveillance et en définit les tâches et les compétences.
 
-proposition du liquidateur de la faillite est réputée acceptée par un créancier si celuici ne la rejette pas expressément dans le délai imparti.
-Art. 16
+<sup>2</sup> La FINMA nomme le président, détermine la procédure de prise des décisions et fixe l’indemnisation des membres.
 
-Commission de surveillance
+###### Art. 17 Droits des créanciers en cas de faillite d’une SICAV
 
-1 Sur proposition du liquidateur de la faillite, la FINMA décide de la désignation et
+<sup>1</sup> En cas de faillite d’une SICAV, les droits des créanciers concernent les compartiments sur lesquels sont émises les prétentions.
 
-de la composition d’une commission de surveillance et en définit les tâches et les
-compétences.
-2 La FINMA nomme le président, détermine la procédure de prise des décisions et
+<sup>2</sup> La FINMA peut, pour certains compartiments, prévoir une assemblée des créanciers et une commission de surveillance séparées.
 
-fixe l’indemnisation des membres.
+# Section 3 Actifs de la faillite
 
-5
+###### Art. 18 Prise d’inventaire
 
-951.315.2
-Art. 17
+<sup>1</sup> Le liquidateur de la faillite procède à l’inventaire des biens faisant partie de la masse en faillite.
 
-Instituts de crédit
+<sup>2</sup> À moins que la présente ordonnance n’en dispose autrement, la prise d’inventaire s’effectue conformément aux art. 221 à 229 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^11].
 
-Droits des créanciers en cas de faillite d’une SICAV
+<sup>3</sup> Le liquidateur de la faillite soumet à la FINMA les mesures nécessaires à la conservation des actifs de la masse.
 
-1 En cas de faillite d’une SICAV, les droits des créanciers concernent les comparti-
+<sup>4</sup> Il soumet l’inventaire à une personne choisie par les propriétaires du titulaire de l’autorisation pour officier comme organe. Il l’invite à déclarer si elle considère l’inventaire exact et complet. Sa déclaration doit être consignée dans l’inventaire.
 
-ments sur lesquels sont émises les prétentions.
-2 La FINMA peut, pour certains compartiments, prévoir une assemblée des créan-
+###### Art. 19 Prise d’inventaire en cas de faillite d’une SICAV
 
-ciers et une commission de surveillance séparées.
+Dans le cadre de l’inventaire, le liquidateur de la faillite consigne dans une section séparée les biens relevant d’un compartiment.
 
-Section 3
+###### Art. 20 Obligation de mise à disposition et d’annonce
 
-Actifs de la faillite
+<sup>1</sup> Les débiteurs du titulaire de l’autorisation ainsi que les personnes qui détiennent des biens du titulaire de l’autorisation à titre de gage ou à quelque titre que ce soit ont l’obligation de les annoncer au liquidateur de la faillite dans le délai de production visé à l’art. 13, al. 2, let. e, et de les mettre à sa disposition.
 
-Art. 18
+<sup>2</sup> Les dettes doivent également être annoncées lorsqu’elles font l’objet d’une compensation.
 
-Prise d’inventaire
+<sup>3</sup> Tout droit de préférence s’éteint si l’annonce ou la mise à disposition est omise de façon injustifiée.
 
-1 Le liquidateur de la faillite procède à l’inventaire des biens faisant partie de la
+###### Art. 21 Exceptions à l’obligation de mise à disposition
 
-masse en faillite.
-2 A moins que la présente ordonnance n’en dispose autrement, la prise d’inventaire
+<sup>1</sup> Les titres et les autres instruments financiers servant de sûretés ne doivent pas être remis dans la mesure où les conditions légales pour leur réalisation par le bénéficiaire des sûretés sont réunies.
 
-s’effectue conformément aux art. 221 à 229 de la loi fédérale du 11 avril 1889 sur la
-poursuite pour dettes et la faillite (LP)7.
-3 Le liquidateur de la faillite soumet à la FINMA les mesures nécessaires à la con-
+<sup>2</sup> Ces biens ainsi que la preuve du droit à leur réalisation doivent toutefois être annoncés au liquidateur de la faillite, qui doit les mentionner dans l’inventaire.
 
-servation des actifs de la masse.
-4 Il soumet l’inventaire à une personne choisie par les propriétaires du titulaire de
+<sup>3</sup> Le bénéficiaire des sûretés doit s’entendre avec le liquidateur de la faillite sur le calcul du produit de la réalisation de ces biens. Un éventuel excédent est versé à la masse en faillite, respectivement au compartiment correspondant.
 
-l’autorisation pour officier comme organe. Il l’invite à déclarer si elle considère
-l’inventaire exact et complet. Sa déclaration doit être consignée dans l’inventaire.
-Art. 19
+###### Art. 22[^12]
 
-Prise d’inventaire en cas de faillite d’une SICAV
+###### Art. 23 Revendications de tiers
 
-Dans le cadre de l’inventaire, le liquidateur de la faillite consigne dans une section
-séparée les biens relevant d’un compartiment.
-Art. 20
+<sup>1</sup> Le liquidateur de la faillite détermine si les biens revendiqués par des tiers doivent leur être remis.
 
-Obligation de mise à disposition et d’annonce
+<sup>2</sup> S’il considère qu’une revendication est fondée, il offre aux créanciers la possibilité de demander la cession du droit de la contester au sens de l’art. 260, al. 1 et 2, LP[^13] et leur fixe un délai raisonnable à cette fin.
 
-1 Les débiteurs du titulaire de l’autorisation ainsi que les personnes qui détiennent
+<sup>3</sup> S’il considère qu’une revendication est infondée ou si les créanciers ont demandé la cession du droit de la contester, il fixe au revendiquant un délai pendant lequel celui-ci peut saisir de sa revendication le juge du for de la faillite. Le revendiquant est réputé avoir renoncé à sa revendication s’il n’agit pas dans le délai imparti.
 
-des biens du titulaire de l’autorisation à titre de gage ou à quelque titre que ce soit
-ont l’obligation de les annoncer au liquidateur de la faillite dans le délai de production visé à l’art. 13, al. 2, let. e, et de les mettre à sa disposition.
-2 Les dettes doivent également être annoncées lorsqu’elles font l’objet d’une com-
+<sup>4</sup> En cas de cession du droit, l’action en revendication doit être dirigée contre les créanciers qui se sont fait céder le droit. Le liquidateur de la faillite informe le revendiquant de l’identité des cessionnaires au moment de la fixation du délai pour agir.
 
-pensation.
-3 Tout droit de préférence s’éteint si l’annonce ou la mise à disposition est omise de
+###### Art. 24 Créances, prétentions et révocations
 
-façon injustifiée.
-Art. 21
+<sup>1</sup> Les créances exigibles de la masse sont encaissées par le liquidateur de la faillite, le cas échéant par la voie de la poursuite.
 
-Exceptions à l’obligation de mise à disposition
+<sup>2</sup> Le liquidateur de la faillite examine les prétentions de la masse sur les choses mobilières qui se trouvent en possession ou copossession d’une tierce personne, ou sur les immeubles qui sont inscrits au registre foncier au nom d’une tierce personne.
 
-1 Les titres et les autres instruments financiers servant de sûretés ne doivent pas être
+<sup>3</sup> Il examine si les actes juridiques peuvent être révoqués selon les art. 285 à 292 LP[^14]. La durée d’un assainissement précédant l’ouverture de la faillite n’entre pas dans le calcul des délais mentionnés aux art. 286 à 288 LP.
 
-remis dans la mesure où les conditions légales pour leur réalisation par le bénéficiaire des sûretés sont réunies.
-7
+<sup>4</sup> Si le liquidateur de la faillite entend faire valoir en justice une créance contestée ou une prétention de la masse au sens des al. 2 ou 3, il demande à la FINMA son autorisation et les instructions nécessaires.
 
-6
+<sup>5</sup> S’il n’engage aucune action, il peut offrir aux créanciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP ou de réaliser les créances concernées et les autres prétentions conformément à l’art. 33.
 
-RS 281.1
+<sup>6</sup> S’il offre aux créanciers la possibilité de demander la cession, il leur fixe un délai raisonnable à cette fin.
 
-O de la FINMA sur la faillite de placements collectifs
+<sup>7</sup> La réalisation selon l’art. 33 est exclue pour les prétentions en matière de révocation au sens de l’al. 3 ainsi que pour celles en matière de responsabilité au sens de l’art. 145 LPCC.
 
-951.315.2
+###### Art. 25 Poursuite des procès civils et des procédures administratives
 
-2 Ces biens ainsi que la preuve du droit à leur réalisation doivent toutefois être
+<sup>1</sup> Le liquidateur de la faillite examine les prétentions de la masse qui, au moment de l’ouverture de la faillite, faisaient déjà l’objet d’un procès civil ou d’une procédure administrative, et fait une proposition à la FINMA quant à leur poursuite.
 
-annoncés au liquidateur de la faillite, qui doit les mentionner dans l’inventaire.
-3 Le bénéficiaire des sûretés doit s’entendre avec le liquidateur de la faillite sur le
+<sup>2</sup> Si la FINMA décide de ne pas poursuivre un tel procès ou une telle procédure, le liquidateur de la faillite offre aux créanciers la possibilité de demander la cession des droits selon l’art. 260, al. 1 et 2, LP[^15] et leur fixe un délai raisonnable à cette fin.
 
-calcul du produit de la réalisation de ces biens. Un éventuel excédent est versé à la
-masse en faillite, respectivement au compartiment correspondant.
-Art. 22
+###### Art. 26 Suspension faute d’actifs
 
-Distraction en cas de faillite d’une direction de fonds
+<sup>1</sup> Si les actifs ne suffisent pas à mener la procédure de faillite, le liquidateur de la faillite propose à la FINMA de suspendre la procédure faute d’actifs.
 
-Les avoirs et les droits d’un fonds de placement sont distraits selon l’art. 35 LPCC.
-Les créances de la direction de fonds selon l’art. 33 LPCC sont réservées.
-Art. 23
+<sup>2</sup> Dans des cas exceptionnels, la FINMA poursuit la procédure, même en l’absence d’actifs suffisants, notamment si elle revêt un intérêt particulier.
 
-Revendications de tiers
+<sup>3</sup> Si la FINMA a l’intention de suspendre la procédure, elle le fait savoir en le publiant. Elle mentionne que la procédure sera poursuivie si un créancier fournit, dans un certain délai, les sûretés exigées pour les frais de procédure qui ne sont pas couverts par les actifs. La FINMA fixe le délai et détermine le type de sûretés et leur montant.
 
-1 Le liquidateur de la faillite détermine si les biens revendiqués par des tiers doivent
+<sup>4</sup> Si les sûretés exigées ne sont pas fournies dans le délai indiqué, chaque créancier gagiste peut demander à la FINMA, dans le délai qu’elle aura imparti, la réalisation de son gage. La FINMA mandate un liquidateur de la faillite pour la réalisation des gages.
 
-leur être remis.
-2 S’il considère qu’une revendication est fondée, il offre aux créanciers la possibilité
+<sup>5</sup> La FINMA ordonne la réalisation des actifs d’une personne morale lorsqu’aucun créancier gagiste n’en a demandé la réalisation dans le délai imparti. Si un produit subsiste après paiement des coûts de réalisation et des charges grevant l’actif réalisé, il est versé à la Confédération après couverture des frais de la FINMA.
 
-de demander la cession du droit de la contester au sens de l’art. 260, al. 1 et 2, LP8 et
-leur fixe un délai raisonnable à cette fin.
-3 S’il considère qu’une revendication est infondée ou si les créanciers ont demandé
+<sup>6</sup> Si la procédure de faillite dirigée contre une personne physique a été suspendue faute d’actifs, l’art. 230, al. 3 et 4, LP[^16] s’applique à la procédure de poursuite.
 
-la cession du droit de la contester, il fixe au revendiquant un délai pendant lequel
-celui-ci peut saisir de sa revendication le juge du for de la faillite. Le revendiquant
-est réputé avoir renoncé à sa revendication s’il n’agit pas dans le délai imparti.
-4 En cas de cession du droit, l’action en revendication doit être dirigée contre les
+# Section 4 Passifs de la faillite
 
-créanciers qui se sont fait céder le droit. Le liquidateur de la faillite informe le
-revendiquant de l’identité des cessionnaires au moment de la fixation du délai pour
-agir.
-Art. 24
+###### Art. 27 Vérification des créances
 
-Créances, prétentions et révocations
+<sup>1</sup> Le liquidateur de la faillite examine les créances produites ainsi que celles découlant de la loi. Il peut, dans ce cadre, mener ses propres enquêtes et prier les créanciers de lui remettre des moyens de preuve complémentaires.
 
-1 Les créances exigibles de la masse sont encaissées par le liquidateur de la faillite,
+<sup>2</sup> Les créances inscrites au registre foncier, y compris l’intérêt courant, sont considérées comme découlant de la loi.
 
-le cas échéant par la voie de la poursuite.
-2 Le liquidateur de la faillite examine les prétentions de la masse sur les choses
+<sup>3</sup> Le liquidateur de la faillite consulte la personne désignée par les propriétaires du titulaire de l’autorisation pour officier comme organe à propos des créances.
 
-mobilières qui se trouvent en possession ou copossession d’une tierce personne, ou
-sur les immeubles qui sont inscrits au registre foncier au nom d’une tierce personne.
-3 Il examine si les actes juridiques peuvent être révoqués selon les art. 285 à 292
+###### Art. 28 Vérification des créances en cas de faillite d’une SICAV
 
-LP9. La durée d’un assainissement précédant l’ouverture de la faillite n’entre pas
-dans le calcul des délais mentionnés aux art. 286 à 288 LP.
-4 Si le liquidateur de la faillite entend faire valoir en justice une créance contestée ou
+<sup>1</sup> En cas de faillite d’une SICAV, le liquidateur de la faillite vérifie de surcroît l’existence et le montant des créances sur les divers compartiments.
 
-une prétention de la masse au sens des al. 2 ou 3, il demande à la FINMA son autorisation et les instructions nécessaires.
+<sup>2</sup> Sous réserve de l’al. 3, un compartiment d’investissement ne répond que de ses propres engagements. Le compartiment de la société répond à titre subsidiaire de ces engagements.
 
-8
-9
+<sup>3</sup> Si la limitation de responsabilité entre les compartiments dans les contrats avec des tiers n’est pas divulguée, le compartiment de la société répond en premier lieu et le compartiment d’investissement à titre subsidiaire, proportionnellement à sa part de la fortune du fonds.
 
-RS 281.1
-RS 281.1
+###### Art. 29 Collocation
 
-7
+<sup>1</sup> Le liquidateur de la faillite décide de l’acceptation d’une créance, de son montant et de son rang et établit l’état de collocation.
 
-951.315.2
+<sup>2</sup> Si un immeuble fait partie de la masse, le liquidateur de la faillite établit un état des charges y afférentes, comme les gages immobiliers, les servitudes, les charges foncières et les droits personnels annotés. L’état des charges fait partie intégrante de l’état de collocation.
 
-Instituts de crédit
+<sup>3</sup> En cas de faillite d’une SICAV, les créances colloquées sur les divers compartiments revendiqués en vue de la satisfaction des créances doivent être séparées les unes des autres.
 
-5 S’il n’engage aucune action, il peut offrir aux créanciers la possibilité d’en demander la cession selon l’art. 260, al. 1 et 2, LP ou de réaliser les créances concernées et
-les autres prétentions conformément à l’art. 33.
-6 S’il offre aux créanciers la possibilité de demander la cession, il leur fixe un délai
+###### Art. 30 Créances faisant l’objet d’un procès civil ou d’une procédure administrative
 
-raisonnable à cette fin.
-7 La réalisation selon l’art. 33 est exclue pour les prétentions en matière de révoca-
+<sup>1</sup> Les créances qui faisaient déjà l’objet d’un procès civil ou d’une procédure administrative en Suisse au moment de l’ouverture de la faillite sont dans un premier temps mentionnées pour mémoire dans l’état de collocation.
 
-tion au sens de l’al. 3 ainsi que pour celles en matière de responsabilité au sens de
-l’art. 145 LPCC.
-Art. 25
+<sup>2</sup> Si le liquidateur de la faillite renonce à poursuivre le procès civil ou la procédure administrative, il offre aux créanciers la possibilité de demander la cession des droits selon l’art. 260, al. 1, LP[^17].
 
-Poursuite des procès civils et des procédures administratives
+<sup>3</sup> Si ni la masse ni des créanciers cessionnaires ne poursuivent le procès civil ou la procédure administrative, la créance est considérée comme reconnue, et les créanciers n’ont plus le droit d’intenter une action en contestation de l’état de collocation.
 
-1 Le liquidateur de la faillite examine les prétentions de la masse qui, au moment de
+<sup>4</sup> Si des créanciers cessionnaires poursuivent le procès civil ou la procédure administrative, le montant à raison duquel la part du créancier qui succombe est réduite est dévolu auxdits créanciers cessionnaires jusqu’à concurrence de leur production et de leurs frais de procédure. Un éventuel excédent est versé à la masse en faillite ou au compartiment correspondant.
 
-l’ouverture de la faillite, faisaient déjà l’objet d’un procès civil ou d’une procédure
-administrative, et fait une proposition à la FINMA quant à leur poursuite.
-2 Si la FINMA décide de ne pas poursuivre un tel procès ou une telle procédure, le
+###### Art. 31 Consultation de l’état de collocation
 
-liquidateur de la faillite offre aux créanciers la possibilité de demander la cession des
-droits selon l’art. 260, al. 1 et 2, LP10 et leur fixe un délai raisonnable à cette fin.
-Art. 26
+<sup>1</sup> Les créanciers peuvent consulter l’état de collocation dans les limites prévues à l’art. 5 pendant 20 jours au minimum.
 
-Suspension faute d’actifs
+<sup>2</sup> Le liquidateur de la faillite publie la date à partir de laquelle l’état de collocation peut être consulté et sous quelle forme.
 
-1 Si les actifs ne suffisent pas à mener la procédure de faillite, le liquidateur de la
+<sup>3</sup> Il peut prévoir que la consultation se déroulera auprès de l’office des faillites au for de la faillite.
 
-faillite propose à la FINMA de suspendre la procédure faute d’actifs.
-2 Dans des cas exceptionnels, la FINMA poursuit la procédure, même en l’absence
+<sup>4</sup> Il communique à chaque créancier dont la créance n’a pas été colloquée comme elle était produite ou comme elle était inscrite au registre foncier les motifs pour lesquels sa production a été totalement ou partiellement écartée.
 
-d’actifs suffisants, notamment si elle revêt un intérêt particulier.
-3 Si la FINMA a l’intention de suspendre la procédure, elle le fait savoir en le
+###### Art. 32 Action en contestation de l’état de collocation
 
-publiant. Elle mentionne que la procédure sera poursuivie si un créancier fournit,
-dans un certain délai, les sûretés exigées pour les frais de procédure qui ne sont pas
-couverts par les actifs. La FINMA fixe le délai et détermine le type de sûretés et leur
-montant.
-4 Si les sûretés exigées ne sont pas fournies dans le délai indiqué, chaque créancier
+<sup>1</sup> Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP[^18].
 
-gagiste peut demander à la FINMA, dans le délai qu’elle aura imparti, la réalisation
-de son gage. La FINMA mandate un liquidateur de la faillite pour la réalisation des
-gages.
-5 La FINMA ordonne la réalisation des actifs d’une personne morale lorsqu’aucun
+<sup>2</sup> Le délai pour intenter l’action commence à courir à partir du moment où il devient possible de consulter l’état de collocation.
 
-créancier gagiste n’en a demandé la réalisation dans le délai imparti. Si un produit
-subsiste après paiement des coûts de réalisation et des charges grevant l’actif réalisé,
-il est versé à la Confédération après couverture des frais de la FINMA.
-6 Si la procédure de faillite dirigée contre une personne physique a été suspendue
+# Section 5 Réalisation
 
-faute d’actifs, l’art. 230, al. 3 et 4, LP11 s’applique à la procédure de poursuite.
+###### Art. 33 Mode de réalisation
 
-10
-11
+<sup>1</sup> Le liquidateur de la faillite décide du mode et du moment de la réalisation et procède à cette dernière.
 
-8
+<sup>2</sup> Les biens sur lesquels il existe des droits de gage peuvent être réalisés autrement que par la voie des enchères publiques uniquement avec l’accord des créanciers gagistes.
 
-RS 281.1
-RS 281.1
+<sup>3</sup>
 
-O de la FINMA sur la faillite de placements collectifs
+Les biens peuvent être réalisés sans délai:
 
-Section 4
+- a. s’ils sont exposés à une dépréciation rapide;
+- b. s’ils occasionnent des frais d’administration excessivement élevés;
+- c. s’ils sont négociés sur un marché représentatif, ou
+- d. s’ils n’ont pas de valeur significative.
 
-Passifs de la faillite
+###### Art. 34[^19]
 
-Art. 27
+###### Art. 35 Réalisation en cas de faillite d’une SICAV
 
-Vérification des créances
+<sup>1</sup> Si le maintien d’un ou de plusieurs compartiments est dans l’intérêt des investisseurs, le liquidateur de la faillite propose à la FINMA de le ou les transférer à une autre SICAV, avec tous les droits et obligations qui en découlent.
 
-951.315.2
+<sup>2</sup> S’il ne se trouve aucune autre SICAV prête à reprendre ce ou ces compartiments, le liquidateur de la faillite demande à la FINMA de procéder à la liquidation de celui-ci ou de ceux-ci dans le cadre de la faillite de la SICAV.
 
-1 Le liquidateur de la faillite examine les créances produites ainsi que celles décou-
+###### Art. 36 Enchères publiques
 
-lant de la loi. Il peut, dans ce cadre, mener ses propres enquêtes et prier les créanciers de lui remettre des moyens de preuve complémentaires.
-2 Les créances inscrites au registre foncier, y compris l’intérêt courant, sont considé-
+<sup>1</sup> Les enchères publiques se déroulent conformément aux art. 257 à 259 LP[^20], à moins que la présente ordonnance n’en dispose autrement.
 
-rées comme découlant de la loi.
-3 Le liquidateur de la faillite consulte la personne désignée par les propriétaires du
+<sup>2</sup> Le liquidateur de la faillite organise les enchères. Il peut fixer dans les conditions des enchères un prix d’adjudication minimum pour les premières enchères.
 
-titulaire de l’autorisation pour officier comme organe à propos des créances.
-Art. 28
+<sup>3</sup> Il indique dans la publication qu’il est possible de consulter les conditions des enchères. Il peut prévoir que la consultation aura lieu auprès de l’office des faillites ou des poursuites du lieu où se trouve l’objet.
 
-Vérification des créances en cas de faillite d’une SICAV
+###### Art. 37 Cession des droits
 
-1 En cas de faillite d’une SICAV, le liquidateur de la faillite vérifie de surcroît
+<sup>1</sup> Le liquidateur de la faillite définit dans l’attestation de cession des droits de la masse en faillite au sens de l’art. 260 LP[^21] le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage pendant ce délai, la cession est alors caduque.
 
-l’existence et le montant des créances sur les divers compartiments.
-2 Sous réserve de l’al. 3, un compartiment d’investissement ne répond que de ses
+<sup>2</sup> Les créanciers cessionnaires informent sans retard le liquidateur de la faillite et, après la clôture de la procédure de faillite, la FINMA du résultat de l’action engagée.
 
-propres engagements. Le compartiment de la société répond à titre subsidiaire de ces
-engagements.
-3 Si la limitation de responsabilité entre les compartiments dans les contrats avec des
+<sup>3</sup> Si aucun créancier ne demande la cession des droits ou si aucun créancier n’en fait usage pendant le délai fixé pour ouvrir une action, le liquidateur de la faillite et, après la clôture de la procédure de faillite, la FINMA décident d’une éventuelle réalisation de ces droits.
 
-tiers n’est pas divulguée, le compartiment de la société répond en premier lieu et le
-compartiment d’investissement à titre subsidiaire, proportionnellement à sa part de
-la fortune du fonds.
-Art. 29
+###### Art. 38 Recours contre les réalisations
 
-Collocation
+<sup>1</sup> Le liquidateur de la faillite établit périodiquement un plan des réalisations qui renseigne sur les actifs devant encore être réalisés et sur la manière de procéder.
 
-1 Le liquidateur de la faillite décide de l’acceptation d’une créance, de son montant
+<sup>2</sup> Les réalisations qui peuvent être effectuées sans délai au sens de l’art. 33, al. 3, ne doivent pas être mentionnées dans le plan des réalisations.
 
-et de son rang et établit l’état de collocation.
-2 Si un immeuble fait partie de la masse, le liquidateur de la faillite établit un état des
+<sup>3</sup> Une cession des droits au sens de l’art. 37 n’est pas considérée comme une réalisation.
 
-charges y afférentes, comme les gages immobiliers, les servitudes, les charges
-foncières et les droits personnels annotés. L’état des charges fait partie intégrante de
-l’état de collocation.
-3 En cas de faillite d’une SICAV, les créances colloquées sur les divers comparti-
+<sup>4</sup> Le liquidateur de la faillite communique le plan des réalisations aux créanciers en leur impartissant un délai pendant lequel ils peuvent demander à la FINMA de rendre une décision sujette à recours pour chaque réalisation prévue.
 
-ments revendiqués en vue de la satisfaction des créances doivent être séparées les
-unes des autres.
-Art. 30
+# Section 6 Distribution et clôture
 
-Créances faisant l’objet d’un procès civil ou
-d’une procédure administrative
+###### Art. 39 Dettes de la masse
 
-1 Les créances qui faisaient déjà l’objet d’un procès civil ou d’une procédure admi-
+<sup>1</sup>
 
-nistrative en Suisse au moment de l’ouverture de la faillite sont dans un premier
-temps mentionnées pour mémoire dans l’état de collocation.
+Sont couverts en premier lieu par la masse en faillite et dans l’ordre suivant:
 
-9
+- a. les engagements contractés par la masse en faillite pendant la durée de la procédure;
+- b. l’ensemble des frais pour l’ouverture et la liquidation de la procédure de faillite;
+- c. les engagements envers une banque dépositaire.
 
-951.315.2
+<sup>2</sup> En principe, le produit de la réalisation des compartiments d’investissement d’une SICAV ne peut servir à couvrir que les frais d’inventaire, de gestion et de réalisation du compartiment concerné.
 
-Instituts de crédit
+###### Art. 40 Distribution
 
-2 Si le liquidateur de la faillite renonce à poursuivre le procès civil ou la procédure
+<sup>1</sup> Le liquidateur de la faillite peut prévoir des répartitions provisoires. Il dresse à cet effet un tableau provisoire de distribution et le soumet à l’approbation de la FINMA.
 
-administrative, il offre aux créanciers la possibilité de demander la cession des droits
-selon l’art. 260, al. 1, LP12.
-3 Si ni la masse ni des créanciers cessionnaires ne poursuivent le procès civil ou la
+<sup>2</sup> ...[^22]
 
-procédure administrative, la créance est considérée comme reconnue, et les créanciers n’ont plus le droit d’intenter une action en contestation de l’état de collocation.
-4 Si des créanciers cessionnaires poursuivent le procès civil ou la procédure adminis-
+<sup>3</sup> Après l’approbation du tableau de distribution, le liquidateur de la faillite procède au paiement des créanciers.
 
-trative, le montant à raison duquel la part du créancier qui succombe est réduite est
-dévolu auxdits créanciers cessionnaires jusqu’à concurrence de leur production et de
-leurs frais de procédure. Un éventuel excédent est versé à la masse en faillite ou au
-compartiment correspondant.
-Art. 31
+<sup>4</sup>
 
-Consultation de l’état de collocation
+Aucun paiement n’est effectué pour des prétentions:
 
-1 Les créanciers peuvent consulter l’état de collocation dans les limites prévues à
+- a. dont le montant ne peut pas être fixé définitivement;
+- b. dont les ayants droit ne sont pas connus de manière définitive;
+- c. qui sont partiellement couvertes par des gages à l’étranger non réalisés, ou qui sont couvertes selon l’art. 21, ou
+- d. pour lesquelles les ayants droit vont probablement être partiellement désintéressés dans le cadre d’une procédure d’exécution forcée étrangère en relation avec la faillite.
 
-l’art. 5 pendant 20 jours au minimum.
-2 Le liquidateur de la faillite publie la date à partir de laquelle l’état de collocation
+###### Art. 41[^23]
 
-peut être consulté et sous quelle forme.
-3 Il peut prévoir que la consultation se déroulera auprès de l’office des faillites au for
+###### Art. 42 Distribution en cas de faillite d’une SICAV
 
-de la faillite.
-4 Il communique à chaque créancier dont la créance n’a pas été colloquée comme
+<sup>1</sup> Le produit de la réalisation des biens sert à désintéresser les créanciers des compartiments correspondants.
 
-elle était produite ou comme elle était inscrite au registre foncier les motifs pour
-lesquels sa production a été totalement ou partiellement écartée.
-Art. 32
+<sup>2</sup> Un éventuel excédent d’un compartiment revient aux actionnaires ayant droit à ce compartiment, en proportion de leur part.
 
-Action en contestation de l’état de collocation
+###### Art. 43 Rapport final et consignation
 
-1 Les actions en contestation de l’état de collocation sont régies par l’art. 250 LP13.
-2 Le délai pour intenter l’action commence à courir à partir du moment où il devient
+<sup>1</sup> Le liquidateur de la faillite adresse un rapport final à la FINMA résumant le déroulement de la procédure de faillite.
 
-possible de consulter l’état de collocation.
+<sup>2</sup>
 
-Section 5
+Le rapport final du liquidateur de la faillite contient en outre:
 
-Réalisation
+- a. un exposé sur l’issue de chaque procès ayant trait à la fixation de l’actif et du passif de la masse;
+- b. des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP[^24], et
+- c. une liste des dividendes non versés ainsi que des valeurs déposées distraites de la masse et non restituées avec l’indication des motifs pour lesquels le versement ou la restitution n’ont pas pu être exécutés.
 
-Art. 33
+<sup>3</sup> La FINMA adopte les dispositions nécessaires sur la consignation des dividendes non versés ainsi que des valeurs déposées distraites de la masse et non restituées.
 
-Mode de réalisation
+<sup>4</sup> La FINMA publie la clôture de la procédure de faillite.
 
-1 Le liquidateur de la faillite décide du mode et du moment de la réalisation et pro-
+###### Art. 44 Acte de défaut de biens
 
-cède à cette dernière.
-2 Les biens sur lesquels il existe des droits de gage peuvent être réalisés autrement
+<sup>1</sup> Les créanciers peuvent requérir auprès du liquidateur de la faillite et, après clôture de la procédure de faillite, auprès de la FINMA, contre paiement d’une contribution forfaitaire, un acte de défaut de biens pour le montant impayé de leur prétention, conformément à l’art. 265 LP[^25].
 
-que par la voie des enchères publiques uniquement avec l’accord des créanciers
-gagistes.
+<sup>2</sup> Le liquidateur de la faillite signale cette possibilité aux créanciers lors du paiement de leur part.
 
-12
-13
+###### Art. 45 Conservation des pièces
 
-10
+<sup>1</sup> La FINMA décide de la manière dont les pièces de la faillite et de l’activité commerciale doivent être conservées après la clôture ou la suspension de la procédure de faillite.
 
-RS 281.1
-RS 281.1
+<sup>2</sup> Les pièces de la faillite et de l’activité commerciale subsistantes doivent être détruites sur ordre de la FINMA après expiration d’un délai de dix ans suivant la clôture ou la suspension de la procédure de faillite.
 
-O de la FINMA sur la faillite de placements collectifs
+<sup>3</sup> Les dispositions légales spécifiques contraires qui régissent la conservation de certaines pièces sont réservées.
 
-951.315.2
+###### Art. 46 Biens découverts ultérieurement et biens consignés
 
-3 Les biens peuvent être réalisés sans délai:
+<sup>1</sup> Si des biens ou d’autres prétentions qui n’ont pas été inclus dans la masse en faillite sont découverts dans les dix ans suivant la clôture de la procédure de faillite, la FINMA charge un liquidateur de la faillite de reprendre la procédure de faillite sans autre formalité.
 
-a.
+<sup>2</sup> Les biens ou prétentions découverts ultérieurement sont distribués aux créanciers qui ont subi une perte et dont les données nécessaires au paiement sont connues du liquidateur de la faillite. Ce dernier peut inviter les créanciers à lui faire connaître leurs données actuelles en leur indiquant qu’à défaut ils seront déchus de leurs droits. Il leur fixe un délai raisonnable à cette fin.
 
-s’ils sont exposés à une dépréciation rapide;
+<sup>3</sup> La FINMA peut renoncer à reprendre la procédure de faillite s’il est manifeste que les coûts occasionnés par cette reprise ne seront pas couverts ou ne seront que légèrement dépassés par le produit escompté de la réalisation des biens découverts ultérieurement. Elle transfère alors les biens découverts ultérieurement à la Confédération.
 
-b.
+<sup>4</sup> Les biens consignés qui deviennent disponibles ou qui n’ont pas été retirés dans les dix ans sont également réalisés selon l’al. 1 et distribués selon l’al. 2, sous réserve d’une base légale spéciale contraire. L’al. 3 est réservé.
 
-s’ils occasionnent des frais d’administration excessivement élevés;
+# Section 7 Dispositions finales
 
-c.
+###### Art. 47 Disposition transitoire
 
-s’ils sont négociés sur un marché représentatif; ou
+La présente ordonnance s’applique aux procédures en cours au moment de son entrée en vigueur.
 
-d.
+###### Art. 48 Entrée en vigueur
 
-s’ils n’ont pas de valeur significative.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mars 2013.
 
-Art. 34
-
-Réalisation en cas de faillite d’une direction de fonds
-
-1 Si le maintien d’un ou de plusieurs fonds de placement est dans l’intérêt des inves-
-
-tisseurs, le liquidateur de la faillite propose à la FINMA de le ou les transférer à une
-autre direction de fonds, avec tous les droits et obligations qui en découlent.
-2 S’il ne se trouve aucune autre direction de fonds prête à reprendre ce ou ces fonds,
-
-le liquidateur de la faillite demande à la FINMA de procéder à la liquidation de
-celui-ci ou de ceux-ci dans le cadre de la faillite de la direction du fonds.
-Art. 35
-
-Réalisation en cas de faillite d’une SICAV
-
-1 Si le maintien d’un ou de plusieurs compartiments est dans l’intérêt des investis-
-
-seurs, le liquidateur de la faillite propose à la FINMA de le ou les transférer à une
-autre SICAV, avec tous les droits et obligations qui en découlent.
-2 S’il ne se trouve aucune autre SICAV prête à reprendre ce ou ces compartiments,
-
-le liquidateur de la faillite demande à la FINMA de procéder à la liquidation de
-celui-ci ou de ceux-ci dans le cadre de la faillite de la SICAV.
-Art. 36
-
-Enchères publiques
-
-1 Les enchères publiques se déroulent conformément aux art. 257 à 259 LP14, à
-
-moins que la présente ordonnance n’en dispose autrement.
-2 Le liquidateur de la faillite organise les enchères. Il peut fixer dans les conditions
-
-des enchères un prix d’adjudication minimum pour les premières enchères.
-3 Il indique dans la publication qu’il est possible de consulter les conditions des
-
-enchères. Il peut prévoir que la consultation aura lieu auprès de l’office des faillites
-ou des poursuites du lieu où se trouve l’objet.
-Art. 37
-
-Cession des droits
-
-1 Le liquidateur de la faillite définit dans l’attestation de cession des droits de la
-
-masse en faillite au sens de l’art. 260 LP15 le délai pendant lequel le créancier cessionnaire doit ouvrir l’action pour faire valoir la prétention. S’il n’en fait pas usage
-pendant ce délai, la cession est alors caduque.
-2 Les créanciers cessionnaires informent sans retard le liquidateur de la faillite et,
-
-après la clôture de la procédure de faillite, la FINMA du résultat de l’action engagée.
-14
-15
-
-RS 281.1
-RS 281.1
-
-11
-
-951.315.2
-
-Instituts de crédit
-
-3 Si aucun créancier ne demande la cession des droits ou si aucun créancier n’en fait
-
-usage pendant le délai fixé pour ouvrir une action, le liquidateur de la faillite et,
-après la clôture de la procédure de faillite, la FINMA décident d’une éventuelle
-réalisation de ces droits.
-Art. 38
-
-Recours contre les réalisations
-
-1 Le liquidateur de la faillite établit périodiquement un plan des réalisations qui
-
-renseigne sur les actifs devant encore être réalisés et sur la manière de procéder.
-2 Les réalisations qui peuvent être effectuées sans délai au sens de l’art. 33, al. 3, ne
-
-doivent pas être mentionnées dans le plan des réalisations.
-3 Une cession des droits au sens de l’art. 37 n’est pas considérée comme une réalisa-
-
-tion.
-4 Le liquidateur de la faillite communique le plan des réalisations aux créanciers en
-
-leur impartissant un délai pendant lequel ils peuvent demander à la FINMA de
-rendre une décision sujette à recours pour chaque réalisation prévue.
-
-Section 6
-
-Distribution et clôture
-
-Art. 39
-
-Dettes de la masse
-
-1 Sont couverts en premier lieu par la masse en faillite et dans l’ordre suivant:
-
-a.
-
-les engagements contractés par la masse en faillite pendant la durée de la
-procédure;
-
-b.
-
-l’ensemble des frais pour l’ouverture et la liquidation de la procédure de faillite;
-
-c.
-
-les engagements envers une banque dépositaire.
-
-2 En principe, le produit de la réalisation des compartiments d’investissement d’une
-
-SICAV ne peut servir à couvrir que les frais d’inventaire, de gestion et de réalisation
-du compartiment concerné.
-Art. 40
-
-Distribution
-
-1 Le liquidateur de la faillite peut prévoir des répartitions provisoires. Il dresse à cet
-
-effet un tableau provisoire de distribution et le soumet à l’approbation de la FINMA.
-2 Lorsque tous les actifs ont été réalisés et que tous les procès ayant trait à la fixation
-
-de l’actif et du passif de la masse sont terminés, le liquidateur de la faillite établit le
-tableau définitif de liquidation ainsi que le compte final et les soumet à l’approbation
-de la FINMA. Il n’est pas nécessaire d’attendre l’issue des procès intentés individuellement par des créanciers cessionnaires au sens de l’art. 260 LP16.
-
-16
-
-12
-
-RS 281.1
-
-O de la FINMA sur la faillite de placements collectifs
-
-951.315.2
-
-3 Après l’approbation du tableau de distribution, le liquidateur de la faillite procède
-
-au paiement des créanciers.
-4 Aucun paiement n’est effectué pour des prétentions:
-
-a.
-
-dont le montant ne peut pas être fixé définitivement;
-
-b.
-
-dont les ayants droit ne sont pas connus de manière définitive;
-
-c.
-
-qui sont partiellement couvertes par des gages à l’étranger non réalisés, ou
-qui sont couvertes selon l’art. 21; ou
-
-d.
-
-pour lesquelles les ayants droit vont probablement être partiellement désintéressés dans le cadre d’une procédure d’exécution forcée étrangère en relation
-avec la faillite.
-
-Art. 41
-
-Distribution en cas de faillite d’une direction de fonds
-
-1 Le produit de la réalisation des biens de la direction de fonds sert à désintéresser
-
-les créanciers.
-2 Le produit d’une éventuelle réalisation du fonds de placement sert à désintéresser
-
-les investisseurs, en proportion de leur part.
-Art. 42
-
-Distribution en cas de faillite d’une SICAV
-
-1 Le produit de la réalisation des biens sert à désintéresser les créanciers des compar-
-
-timents correspondants.
-2 Un éventuel excédent d’un compartiment revient aux actionnaires ayant droit à ce
-
-compartiment, en proportion de leur part.
-Art. 43
-
-Rapport final et consignation
-
-1 Le liquidateur de la faillite adresse un rapport final à la FINMA résumant le dérou-
-
-lement de la procédure de faillite.
-2 Le rapport final du liquidateur de la faillite contient en outre:
-
-a.
-
-un exposé sur l’issue de chaque procès ayant trait à la fixation de l’actif et du
-passif de la masse;
-
-b.
-
-des données sur l’état des droits cédés aux créanciers selon l’art. 260 LP17;
-et
-
-c.
-
-une liste des dividendes non versés ainsi que des valeurs déposées distraites
-de la masse et non restituées avec l’indication des motifs pour lesquels le
-versement ou la restitution n’ont pas pu être exécutés.
-
-3 La FINMA adopte les dispositions nécessaires sur la consignation des dividendes
-non versés ainsi que des valeurs déposées distraites de la masse et non restituées.
-4 La FINMA publie la clôture de la procédure de faillite.
-
-17
-
-RS 281.1
-
-13
-
-951.315.2
-Art. 44
-
-Instituts de crédit
-
-Acte de défaut de biens
-
-1 Les créanciers peuvent requérir auprès du liquidateur de la faillite et, après clôture
-
-de la procédure de faillite, auprès de la FINMA, contre paiement d’une contribution
-forfaitaire, un acte de défaut de biens pour le montant impayé de leur prétention,
-conformément à l’art. 265 LP18.
-2 Le liquidateur de la faillite signale cette possibilité aux créanciers lors du paiement
-de leur part.
-
-Art. 45
-
-Conservation des pièces
-
-1 La FINMA décide de la manière dont les pièces de la faillite et de l’activité com-
-
-merciale doivent être conservées après la clôture ou la suspension de la procédure de
-faillite.
-2 Les pièces de la faillite et de l’activité commerciale subsistantes doivent être
-
-détruites sur ordre de la FINMA après expiration d’un délai de dix ans suivant la
-clôture ou la suspension de la procédure de faillite.
-3 Les dispositions légales spécifiques contraires qui régissent la conservation de
-certaines pièces sont réservées.
-
-Art. 46
-
-Biens découverts ultérieurement et biens consignés
-
-1 Si des biens ou d’autres prétentions qui n’ont pas été inclus dans la masse en
-
-faillite sont découverts dans les dix ans suivant la clôture de la procédure de faillite,
-la FINMA charge un liquidateur de la faillite de reprendre la procédure de faillite
-sans autre formalité.
-2 Les biens ou prétentions découverts ultérieurement sont distribués aux créanciers
-
-qui ont subi une perte et dont les données nécessaires au paiement sont connues du
-liquidateur de la faillite. Ce dernier peut inviter les créanciers à lui faire connaître
-leurs données actuelles en leur indiquant qu’à défaut ils seront déchus de leurs
-droits. Il leur fixe un délai raisonnable à cette fin.
-3 La FINMA peut renoncer à reprendre la procédure de faillite s’il est manifeste que
-les coûts occasionnés par cette reprise ne seront pas couverts ou ne seront que légèrement dépassés par le produit escompté de la réalisation des biens découverts
-ultérieurement. Elle transfère alors les biens découverts ultérieurement à la Confédération.
-4 Les biens consignés qui deviennent disponibles ou qui n’ont pas été retirés dans les
-
-dix ans sont également réalisés selon l’al. 1 et distribués selon l’al. 2, sous réserve
-d’une base légale spéciale contraire. L’al. 3 est réservé.
-
-18
-
-14
-
-RS 281.1
-
-O de la FINMA sur la faillite de placements collectifs
-
-Section 7
-
-Dispositions finales
-
-Art. 47
-
-Disposition transitoire
-
-951.315.2
-
-La présente ordonnance s’applique aux procédures en cours au moment de son
-entrée en vigueur.
-Art. 48
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mars 2013.
-
-15
-
-951.315.2
-
-16
-
-Instituts de crédit
+[^1]: RS 951.31
+[^2]: Abrogée par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^3]: Abrogée par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^4]: Introduit par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^5]: RS 951.311
+[^6]: Nouvelle teneur selon l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, en vigueur depuis le 1er janv. 2021 (RO 2020 5327).
+[^7]: RS 956.1
+[^8]: RS 311.0
+[^9]: RS 172.021
+[^10]: RS 952.0
+[^11]: RS 281.1
+[^12]: Abrogé par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^13]: RS 281.1
+[^14]: RS 281.1
+[^15]: RS 281.1
+[^16]: RS 281.1
+[^17]: RS 281.1
+[^18]: RS 281.1
+[^19]: Abrogé par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^20]: RS 281.1
+[^21]: RS 281.1
+[^22]: Abrogé par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^23]: Abrogé par l’annexe ch. 2 de l’O de la FINMA du 4 nov. 2020 sur les établissements financiers, avec effet au 1er janv. 2021 (RO 2020 5327).
+[^24]: RS 281.1
+[^25]: RS 281.1
