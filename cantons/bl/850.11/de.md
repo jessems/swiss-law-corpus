@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2649/show_as_json"
+version: "2021-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/2805/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.01.2019)
+Vom 25.09.2001 (Stand 01.01.2021)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -69,12 +69,12 @@ beschliesst:
 
 <sup>1</sup> Das Mass der Unterstützungen an die Aufwendungen für den Grundbedarf beträgt monatlich bei einem Haushalt mit: \*
 
-- a. \* 1 Person CHF 986.–;
-- b. \* 2 Personen CHF 1'509.–;
-- c. \* 3 Personen CHF 1'834.–;
-- d. \* 4 Personen CHF 2'110.–;
-- e. \* 5 Personen CHF 2'386.–;
-- f. \* pro weitere Person plus CHF 200.–.
+- a. \* 1 Person CHF 997.–;
+- b. \* 2 Personen CHF 1'525.–;
+- c. \* 3 Personen CHF 1'854.–;
+- d. \* 4 Personen CHF 2'134.–;
+- e. \* 5 Personen CHF 2'413.–;
+- f. \* pro weitere Person plus CHF 202.–.
 - g. \* …
 - h. \* …
 
@@ -84,7 +84,7 @@ beschliesst:
 
 <sup>2<sup>ter</sup></sup> Wohnen unterstützte volljährige Kinder im Haushalt der nicht unterstützten Eltern oder umgekehrt, wird die Unterstützung für den Grundbedarf entsprechend ihrem Anteil an der Haushaltsgrösse gemäss Abs. 1 reduziert (Kopfquote) und um 20 % gekürzt. \*
 
-<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahre alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 755.–. \*
+<sup>3</sup> Wohnen unterstützte Personen, die zwischen 18 und 25 Jahren alt sind, in einem 1-Personen-Haushalt, beträgt die Unterstützung an ihre Aufwendungen für den Grundbedarf in der Regel monatlich CHF 763.–. \*
 
 ###### § 10 Mass des Grundbedarfs ohne Haushalt (§ 6 Abs. 2 SHG)
 
@@ -253,35 +253,54 @@ beschliesst:
 
 <sup>2</sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. \*
 
-<sup>3</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. \*
+<sup>3</sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton inklusiv aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. \*
 
 <sup>4</sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
 
-###### § 21 Kantonale Entschädigungen an die Gemeinden für Flüchtlinge
+###### § 21 Kantonale Entschädigungen an die Gemeinden für Flüchtlinge (§ 32 Abs. 3 SHG) \*
 
-<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung für:
+<sup>1</sup> Der Kanton entschädigt die Gemeinden für die Kosten für die anerkannten Flüchtlinge und die Schutzbedürftigen mit Aufenthaltsbewilligung mit pauschal CHF 42.– pro Person und Tag. \*
+
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+
+<sup>1<sup>bis</sup></sup> Die Gemeinden finanzieren mit dieser Pauschale: \*
 
 - a. den Grundbedarf,
-- b. die Wohnung,
-- c. die obligatorischen Versicherungen,
-- d. die medizinische Behandlung und Pflege,
-- e. \* die Eingliederung.
+- b. angemessene Wohnungskosten,
+- c. obligatorische Versicherungen,
+- d. medizinische Behandlungen und Pflege,
+- e. Tagesbetreuung und familienstützende Massnahmen,
+- f. weitere notwendige Aufwendungen.
 
-<sup>2</sup> Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesgelder.
+<sup>1<sup>ter</sup></sup> Die Gemeinden können mit dieser Pauschale weitere zweckdienliche Aufwendungen finanzieren. Dazu zählen insbesondere: \*
 
-<sup>2<sup>bis</sup></sup> Der Kanton entrichtet den Gemeinden die Aufwendungen quartalsweise. \*
+- a. Betreuungsleistungen, Begleitungen, niederschwellige Angebote zur Alltagsbewältigung;
+- b. interne Verrechnungen aus anderen Verwaltungsbereichen, die für den Asyl- und Flüchtlingsbereich Leistungen erbracht haben;
+- c. Unterstützungen von Projekten im Asyl- und Flüchtlingsbereich.
 
-<sup>2<sup>ter</sup></sup> Die Abrechnung ist spätestens 3 Monate nach Quartalsende dem Kanton einzureichen. \*
+<sup>1<sup>quater</sup></sup> Allfällige Überschüsse sind durch die Gemeinde einem Fonds zuzuweisen. Unterdeckungen werden maximal im Umfang der im Fonds erhaltenen Mittel diesem entnommen. \*
 
-<sup>2<sup>quater</sup></sup> Bei nicht fristgemässer Einreichung verwirkt der Anspruch. \*
+<sup>1<sup>quinquies</sup></sup> Über die Verwendung des Fonds befindet der Gemeinderat auf Antrag der Sozialhilfebehörde. \*
+
+<sup>1<sup>sexies</sup></sup> Der Kanton entschädigt die Gemeinden zudem für die Kosten, die diesen entstanden sind durch die Eingliederungsmassnahmen. \*
+
+<sup>2</sup> Die Dauer der Entschädigungen richtet sich nach der Dauer der erhaltenen Bundesgelder. \*
+
+<sup>2<sup>bis</sup></sup> Der Kanton entrichtet den Gemeinden die Kosten quartalsweise. \*
+
+<sup>2<sup>ter</sup></sup> Die Abrechnung für die Aufwendungen gemäss Abs. 1<sup>sexies</sup> ist spätestens 3 Monate nach Quartalsende dem Kanton inklusive aller notwendigen Unterlagen einzureichen. Als notwendige Unterlagen gelten die Verfügungen und die Rechnungsbelege der Leistungserbringenden. Zu vergüten sind die Leistungen, deren Rechnungsdatum in das abzurechnende Quartal fällt. \*
+
+<sup>2<sup>quater</sup></sup> Bei nicht fristgemässer Einreichung der Abrechnung gemäss Abs. 2<sup>ter</sup> verwirkt der Anspruch. \*
 
 <sup>2<sup>quinquies</sup></sup> Die Entschädigung für die Eingliederung erfolgt unter Vorbehalt einer möglichen Rückerstattungspflicht gegenüber dem Bund. \*
 
-<sup>3</sup> Der Kanton entrichtet den Gemeinden jährlich die erhaltenen, nicht verwendeten Bundesgelder, exkl. Integrationspauschale, soweit diese eine ständige kantonale Rückbehaltsreserve von CHF 100'000.– übersteigen. \*
+<sup>3</sup> Reicht die Pauschale gemäss Abs. 1 über die Dauer von jeweils 3 Jahren nachweislich nicht aus, um die Aufwendungen gemäss Abs. 1<sup>bis</sup> zu finanzieren, wird diese Unterdeckung durch den Kanton entschädigt, sofern die Unterdeckung nicht mit Mitteln aus dem Fonds finanziert werden kann. \*
 
-###### § 22 Weitere Zahlungen für Spezialfälle
-
-<sup>1</sup> Der Kanton leitet der Gemeinde die vom Bund erhaltene Betreuungs- und Verwaltungskostenpauschale für die anerkannten Spezialfälle, sog. medical und human cases, sowie die für diese Fälle erhaltenen ausserordentlichen Vergütungen weiter.
+###### § 22 \* …
 
 ###### § 23 Entschädigungen unter den Gemeinden (§ 4 Abs. 2 und § 31 Abs. 2 SHG)
 
@@ -667,6 +686,34 @@ GS 34.0262
 | 11.12.2018 | 01.01.2019 | § 25b Abs. 5 | eingefügt | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | Titel 5 | geändert | GS 2018.080 |
 | 11.12.2018 | 01.01.2019 | § 31b | eingefügt | GS 2018.080 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. a. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. b. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. c. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. d. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. e. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 1, Bst. f. | geändert | GS 2020.043 |
+| 12.05.2020 | 01.01.2021 | § 9 Abs. 3 | geändert | GS 2020.043 |
+| 17.11.2020 | 01.01.2021 | § 20 Abs. 3 | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 | Titel geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1 | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. a. | aufgehoben | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. b. | aufgehoben | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. c. | aufgehoben | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. d. | aufgehoben | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1, Bst. e. | aufgehoben | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>bis</sup> | eingefügt | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>ter</sup> | eingefügt | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quater</sup> | eingefügt | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quinquies</sup> | eingefügt | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 2 | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>bis</sup> | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>ter</sup> | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>quater</sup> | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 21 Abs. 3 | geändert | GS 2020.090 |
+| 17.11.2020 | 01.01.2021 | § 22 | aufgehoben | GS 2020.090 |
+| 24.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>quinquies</sup> | geändert | GS 2020.097 |
+| 24.11.2020 | 01.01.2021 | § 21 Abs. 1<sup>sexies</sup> | eingefügt | GS 2020.097 |
+| 24.11.2020 | 01.01.2021 | § 21 Abs. 2<sup>ter</sup> | geändert | GS 2020.097 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -687,11 +734,17 @@ GS 34.0262
 | § 9 | 06.09.2005 | 01.01.2006 | totalrevidiert | GS 35.654 |
 | § 9 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.604 |
 | § 9 Abs. 1, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. a. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. b. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. b. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. c. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. c. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. d. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. e. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. e. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. f. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 1, Bst. f. | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 9 Abs. 1, Bst. g. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 9 Abs. 1, Bst. h. | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 9 Abs. 2 | 24.10.2006 | 01.01.2007 | eingefügt | GS 35.1011 |
@@ -701,6 +754,7 @@ GS 34.0262
 | § 9 Abs. 2<sup>ter</sup> | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 9 Abs. 3 | 05.07.2011 | 01.01.2012 | geändert | GS 37.604 |
 | § 9 Abs. 3 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 9 Abs. 3 | 12.05.2020 | 01.01.2021 | geändert | GS 2020.043 |
 | § 10 Abs. 2 | 06.04.2004 | 01.04.2004 | geändert | GS 35.74 |
 | § 10 Abs. 2 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 10 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
@@ -758,13 +812,34 @@ GS 34.0262
 | § 20 | 27.04.2010 | 01.07.2010 | totalrevidiert | GS 37.66 |
 | § 20 Abs. 2 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 20 Abs. 3 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 20 Abs. 3 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 20 Abs. 4 | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 | 17.11.2020 | 01.01.2021 | Titel geändert | GS 2020.090 |
+| § 21 Abs. 1 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
+| § 21 Abs. 1, Bst. a. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
+| § 21 Abs. 1, Bst. b. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
+| § 21 Abs. 1, Bst. c. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
+| § 21 Abs. 1, Bst. d. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
 | § 21 Abs. 1, Bst. e. | 16.10.2007 | 01.01.2008 | geändert | GS 36.308 |
+| § 21 Abs. 1, Bst. e. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
+| § 21 Abs. 1<sup>bis</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
+| § 21 Abs. 1<sup>ter</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
+| § 21 Abs. 1<sup>quater</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
+| § 21 Abs. 1<sup>quinquies</sup> | 17.11.2020 | 01.01.2021 | eingefügt | GS 2020.090 |
+| § 21 Abs. 1<sup>quinquies</sup> | 24.11.2020 | 01.01.2021 | geändert | GS 2020.097 |
+| § 21 Abs. 1<sup>sexies</sup> | 24.11.2020 | 01.01.2021 | eingefügt | GS 2020.097 |
+| § 21 Abs. 2 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 21 Abs. 2<sup>bis</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>bis</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 21 Abs. 2<sup>ter</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>ter</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
+| § 21 Abs. 2<sup>ter</sup> | 24.11.2020 | 01.01.2021 | geändert | GS 2020.097 |
 | § 21 Abs. 2<sup>quater</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 21 Abs. 2<sup>quater</sup> | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
 | § 21 Abs. 2<sup>quinquies</sup> | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
 | § 21 Abs. 3 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
+| § 21 Abs. 3 | 17.11.2020 | 01.01.2021 | geändert | GS 2020.090 |
+| § 22 | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.090 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 27.04.2010 | 01.07.2010 | geändert | GS 37.66 |
 | § 23 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
