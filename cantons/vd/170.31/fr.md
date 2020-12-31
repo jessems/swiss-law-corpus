@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "170.31"
 title: "LOI sur la médiation administrative"
 lang: "fr"
-version: "2009-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b8311c7b-34e2-4590-9963-b99d0e460d79/html"
+version: "2021-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/31faad85-82d6-4661-83b7-1de38ba0f029/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24218"
 format: "portal-html"
 ---
@@ -80,6 +80,12 @@ décrète
 <sup>2</sup> L'élection se fait sur préavis du Bureau du Grand Conseil, qui consulte le Conseil d'Etat et le Tribunal cantonal.
 
 <sup>3</sup> L'élection s'effectue à la majorité absolue des suffrages valables au premier tour de scrutin et à la majorité relative au second tour, qui se déroule immédiatement ; le Bureau du Grand Conseil fixe les modalités de l'élection pour le surplus.
+
+<sup>4</sup> Avant d'entrer en fonctions, le médiateur cantonal solennise devant le Grand Conseil la promesse suivante :
+
+- "Vous promettez d'être fidèle à la Constitution fédérale et à la Constitution du Canton de Vaud, de maintenir et de défendre la liberté et l'indépendance du pays."
+- "Vous promettez de ne pas divulguer les faits dont vous aurez connaissance dans l'exercice de vos fonctions et qui ne doivent se révéler, si ce n'est en temps et lieu convenables."
+- "Vous promettez d'exercer vos fonctions avec conscience, diligence et fidélité, d'avoir, dans tout ce qui sera discuté, la justice et la vérité devant les yeux, de remplir avec intégrité et exactitude les diverses fonctions que la loi et ses dispositions d'application vous attribueront ou pourront vous attribuer."
 
 ###### Art. 8 Eligibilité
 
@@ -191,7 +197,7 @@ décrète
 
 <sup>2</sup> Cette obligation subsiste après la cessation des fonctions.
 
-<sup>3</sup> La violation de ce secret est sanctionnée par l'article 320 du Code pénal suisse .
+<sup>3</sup> La violation de ce secret est sanctionnée par l'article 320 du Code pénal suisse[^6] .
 
 ###### Art. 24 Voies de recours
 
