@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement général des filières de maturité professionnelle"
 lang: "fr"
-version: "2020-08-17"
-source: "https://www.lexfind.ch/tolv/190935/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/200569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,16 +18,15 @@ Règlement
 général des filières de maturité professionnelle
 
 Etat au
-17 août 2020
+1er janvier 2021
 
 La cheffe du Département de l'éducation et de la famille,
-vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
-20021);
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 20021);
 vu l'ordonnance sur la maturité professionnelle fédérale (OMPr), du 24 juin
 20092);
 vu la loi sur la formation professionnelle (LFP), du 22 février 20053);
-vu le règlement d'application de la loi cantonale sur la formation
-professionnelle, du 16 août 20064);
+vu le règlement d'application de la loi cantonale sur la formation professionnelle,
+du 16 août 20064);
 sur la proposition du service des formations postobligatoires et de l'orientation
 arrête:
 
@@ -43,8 +42,7 @@ différentes filières menant à la maturité professionnelle.
 Ecoles
 
 Art. 2 L'enseignement menant à la maturité professionnelle est dispensé par:
-– le Centre interrégional de formation des Montagnes neuchâteloises
-(CIFOM);
+– le Centre interrégional de formation des Montagnes neuchâteloises (CIFOM);
 – le Centre professionnel du Littoral neuchâtelois (CPLN);
 – l'Ecole supérieure de commerce du Lycée Jean-Piaget (LJP).
 
@@ -56,6 +54,9 @@ s'organisent selon les modèles suivants:
 - intégré (MP1): les cours de maturité sont suivis parallèlement aux cours
 professionnels durant trois ou quatre ans en fonction de la formation initiale
 choisie;
+- post-CFC (MP2): les cours théoriques relatifs à la maturité professionnelle
+sont suivis à temps complet durant une année ou à temps partiel durant deux
+ans après l'obtention du CFC.
 
 FO 2015 No 34
 1) RS 412.10
@@ -67,9 +68,6 @@ FO 2015 No 34
 1
 
 414.110.1
-- post-CFC (MP2): les cours théoriques relatifs à la maturité professionnelle
-sont suivis à temps complet durant une année ou à temps partiel durant
-deux ans après l'obtention du CFC.
 Autorité de
 surveillance
 
@@ -88,11 +86,10 @@ professionnelle qui comprend des représentants de:
 – la direction générale du CIFOM;
 – la direction générale du CPLN;
 – la direction du LJP;
-– la direction de l'école où est dispensée une filière de maturité
-professionnelle;
+– la direction de l'école où est dispensée une filière de maturité professionnelle;
 – la direction du service, qui assure la présidence.
-Elle représente une force de proposition au Département en matière de
-stratégie liée à la maturité professionnelle.
+Elle représente une force de proposition au Département en matière de stratégie
+liée à la maturité professionnelle.
 2
 
 Cette commission est l'organe permanent chargé de résoudre les problèmes
@@ -107,35 +104,45 @@ Cette commission est également compétente pour valider les plans d'études
 maturité professionnelle.
 
 CHAPITRE 2
-Admission
+Inscription et admission6)
 Conditions
 d'admission en
 filière MP3 en
 école à plein
 temps
 
-Art. 66) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
-pendant l’année civile en cours ou précédente et qui remplissent les exigences
-suivantes:
-a) avoir suivi l'anglais;
-b) avoir suivi au moins 3 disciplines de niveau 2 parmi les 5 suivantes:
-français, mathématiques, allemand, sciences de la nature et anglais au
-second semestre de la 11e;
-c) comptabiliser 29 points sur les 5 disciplines ci-dessus en fin d’année.
-Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
-minimum les conditions fixées par directive du département. Ces conditions
-font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
-l’élève n’est pas admissible en fin d’année.
+Art. 67) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile en
+cours ou précédente, les exigences suivantes à la fin du 1er semestre de 11e
+année :
+a) avoir suivi l’anglais ;
+b) avoir suivi au moins 3 disciplines en niveau 2 parmi les 5 disciplines à niveaux
+du cycle 3 ;
+c) comptabiliser 29 points dans les 5 disciplines à niveaux du cycle 3.
 2
+
+Sont admis comme élève régulier les élèves promus en fin de 11e, pendant
+l’année civile en cours ou précédente, et qui remplissent les exigences
+suivantes :
+a) avoir suivi l'anglais pendant toute la 11e ;
+b) avoir suivi au moins 3 disciplines en niveau 2 pendant toute la 11e parmi les
+5 disciplines à niveaux du cycle 3 ;
+c) comptabiliser 29 points sur les 5 disciplines à niveaux en fin de 11e.
 
 6)
+7)
 
 2
 
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 24 juin 2019 (FO 2020 N° 33) avec effet au 1 er janvier 2021
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
 
 414.110.1
+Les conditions d’inscription font partie intégrantes des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
 3
+
+4
 
 Les élèves qui ont terminé leur scolarité obligatoire avant 2018 doivent être
 promus de section maturité en fin de 11e.
@@ -145,73 +152,81 @@ filière MP4 en
 école à plein
 temps
 
-Art. 77) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
-pendant l’année civile en cours ou précédente et qui remplissent les exigences
-suivantes:
-a) avoir suivi l'anglais ;
-b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
-français, mathématiques, allemand, sciences de la nature et anglais au
-second semestre de la 11e;
-c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
-Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
-minimum les conditions fixées par directive du département. Ces conditions
-font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
-l’élève n’est pas admissible en fin d’année.
+Art. 78) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile en
+cours ou précédente, les exigences suivantes à la fin du 1er semestre de 11e :
+a) avoir suivi l’anglais ;
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
 2
 
+Sont admis comme élève régulier les élèves promus en fin de 11e, pendant
+l’année civile en cours ou précédente, et qui remplissent les exigences
+suivantes :
+a) avoir suivi l’anglais pendant toute la 11e ;
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3 en fin de
+11e.
+Les conditions d’inscription font partie intégrante des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
 3
 
-Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
-élèves promus de la section de maturité ainsi que ceux de la section moderne
-et d’une classe de raccordement qui ont rempli les conditions de promotion au
-terme du premier et du second semestre de 11e année avec un total de 18
-points au moins en français, allemand, anglais ou italien et mathématiques.
-Conditions
-Art. 7a8) 1Sont admis comme élève régulier, les élèves promus en fin de 11e
-d’admission en
-et au bénéfice d’un contrat d’apprentissage qui, pendant l’année civile en cours
-filière MP3 ou 4 en
-ou précédente, remplissent les exigences suivantes:
-dual
-
-a) avoir suivi l’anglais;
-b) avoir suivi au moins 2 disciplines de niveau 2 parmi les 5 suivantes:
-français, mathématiques, allemand, sciences de la nature et anglais au
-second semestre de la 11e;
-c) comptabiliser 26 points sur les 5 disciplines ci-dessus en fin d’année.
-Pour s’inscrire, les élèves doivent avoir réuni au 1er semestre de 11e au
-minimum les conditions fixées par directive du département. Ces conditions
-font partie intégrante des conditions d’admission; si elles ne sont pas atteintes,
-l’élève n’est pas admissible en fin d’année.
-2
-
-3
-
-Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
-élèves promus de la section de maturité ainsi que ceux de la section moderne
-et d’une classe de raccordement qui ont rempli les conditions de promotion au
-terme du premier et du second semestre de 11e année avec un total de 18
-points au moins en français, allemand, anglais ou italien et mathématiques et
-qui sont au bénéfice d’un contrat d’apprentissage.
 4
+
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section de maturité ainsi que ceux de la section moderne
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18 points
+au moins en français, allemand, anglais ou italien et mathématiques.
+Conditions
+Art. 7a9) 1Peuvent s’inscrire les élèves qui remplissent, pendant l’année civile
+d’admission en
+en cours ou précédente, les exigences suivantes à la fin du 1er semestre de 11e :
+filière MP3 ou 4 en
+dual
+a) avoir suivi l’anglais ;
+
+b) comptabiliser 26 points dans les 5 disciplines à niveaux du cycle 3.
+2
+
+Sont admis comme élève régulier les élèves promus en fin de 11e et au bénéfice
+d’un contrat d’apprentissage qui, pendant l’année civile en cours ou précédente,
+remplissent les exigences suivantes :
+a) avoir suivi l’anglais pendant toute la 11e ;
+b) comptabiliser 26 points sur les 5 disciplines à niveaux du cycle 3 en fin de
+11e.
+Les conditions d’inscription font partie intégrante des conditions d’admission ;
+si elles ne sont pas remplies, l’élève ne peut être admis en fin d’année.
+3
+
+4
+
+Pour ceux qui ont terminé leur scolarité obligatoire avant 2018, sont admis les
+élèves promus de la section de maturité ainsi que ceux de la section moderne
+et d’une classe de raccordement qui ont rempli les conditions de promotion au
+terme du premier et du second semestre de 11e année avec un total de 18 points
+au moins en français, allemand, anglais ou italien et mathématiques et qui sont
+au bénéfice d’un contrat d’apprentissage.
+
+8)
+
+9)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et modifié par A du 24
+juin 2019 (FO 2020 N° 33) avec effet au 1er janvier 2021
+
+3
+
+414.110.1
+5
 
 Pour la MP Economie & services, sont admis également les élèves promus de
 la section moderne et qui sont au bénéfice d’un contrat d’apprentissage.
 Pondération
 
-Art. 89) 1Pour calculer le nombre de points requis, à l’exception des résultats
-des élèves concernés par l’article 6, alinéa 3 et l’article 7, alinéa 3, les
-moyennes du premier semestre et de fin d’année sont pondérées comme suit:
-
-7)
-8)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Introduit par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-3
-
-414.110.1
+Art. 810) Pour calculer le nombre de points requis, à l’exception des résultats
+des élèves concernés par l’article 6, alinéa 4, l’article 7, alinéa 4 et l’article 7a,
+alinéa 4, les moyennes du premier semestre et de fin d’année sont pondérées
+comme suit :
 Niveau
 
 Facteur de pondération
@@ -231,16 +246,16 @@ Abrogé.
 Admission en
 maturité post-CFC
 
-Art. 9 1Sont admis en filière de maturité professionnelle post-CFC, les
-titulaires d'un CFC qui peuvent attester de la réussite du cours préparatoire ou
-qui ont réussi l'examen d'admission à cette filière.
+Art. 9 1Sont admis en filière de maturité professionnelle post-CFC, les titulaires
+d'un CFC qui peuvent attester de la réussite du cours préparatoire ou qui ont
+réussi l'examen d'admission à cette filière.
 2
 
 Les titulaires d'un CFC de commerce profil E peuvent accéder sans examen
 dans la filière travail social ou économie et services, type économie.
 Cas particuliers
 
-Art. 1010) 1Les élèves d’autres cantons issus de l’école publique sont admis
+Art. 1011) 1Les élèves d’autres cantons issus de l’école publique sont admis
 comme élèves réguliers s’ils remplissent les conditions d’admission de leur
 canton pour la filière visée. Les conditions particulières fixées dans les accords
 intercantonaux restent réservées.
@@ -254,9 +269,8 @@ atteintes pour des raisons de maîtrise de la langue d’enseignement.
 
 Le statut provisoire implique que les conditions de promotion doivent être
 atteintes à la fin du premier semestre pour pouvoir continuer le cursus. En cas
-de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se
-présenter dans une filière présentant des conditions d’accès au moins
-équivalentes.
+de non-atteinte des conditions, l’élève doit quitter l’école et ne peut se présenter
+dans une filière présentant des conditions d’accès au moins équivalentes.
 Les conditions d’accès pour les élèves issus d’une école privée suisse sont
 définies dans une directive du département.
 4
@@ -277,27 +291,26 @@ Art. 11 L'école se prononce, dans chaque cas, sur l'admission des élèves et
 auditeurs dont l'âge dépasse de plus de deux ans la norme reconnue pour un
 degré scolaire déterminé.
 
-Capacité d’accueil Art. 1211) 1Le nombre d’élèves à plein temps est fixé par le département.
+10)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat et A du 24 juin 2019
+(FO 2020 N° 33) avec effet au 1er janvier 2021
+11) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+4
+
+414.110.1
+Capacité d’accueil Art. 1212) 1Le nombre d’élèves à plein temps est fixé par le département.
 en filières en école
 2
 à plein temps
 La direction de l'école peut appliquer des critères de sélection ou organiser un
 
 concours d'entrée:
-- en MP santé et social, si le nombre de candidats est supérieur aux places
-de stage disponibles;
-- en MP technique, architecture et sciences de la vie, si le nombre de
-candidats est supérieur à la capacité d'accueil;
-9)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-11) Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-10)
-
-4
-
-414.110.1
+- en MP santé et social, si le nombre de candidats est supérieur aux places de
+stage disponibles;
+- en MP technique, architecture et sciences de la vie, si le nombre de candidats
+est supérieur à la capacité d'accueil;
 - en MP économie et services, si le nombre de candidats est supérieur à la
 capacité d’accueil.
 Auditeurs
@@ -309,8 +322,8 @@ Cours
 préparatoires
 
 Art. 14 Durant les apprentissages en dual ou les formations en école à plein
-temps, dans le but d'accéder en filière de maturité professionnelle post-CFC,
-les écoles peuvent organiser des cours préparatoires selon directive du
+temps, dans le but d'accéder en filière de maturité professionnelle post-CFC, les
+écoles peuvent organiser des cours préparatoires selon directive du
 Département.
 
 Cours de
@@ -332,8 +345,7 @@ qu'elles respectent les directives du Département et du service.
 3
 
 Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
-transfert implique est placée sous la responsabilité de la personne en
-formation.
+transfert implique est placée sous la responsabilité de la personne en formation.
 Prise en charge
 des acquis
 
@@ -348,15 +360,15 @@ CHAPITRE 3
 Personnes en formation
 Statut
 
-Art. 18 1Les personnes en formation sont soumises à la réglementation
-interne de l'école ou de l'établissement fréquenté.
+Art. 18 1Les personnes en formation sont soumises à la réglementation interne
+de l'école ou de l'établissement fréquenté.
 2
 
 Elles ont l'obligation de suivre tous les cours prévus à l'horaire.
 
 Pratique
 
-Art. 18a12)
+Art. 18a13)
 
 1
 
@@ -366,6 +378,16 @@ Les filières CFC/MP1 sont intégrées dans la pratique.
 
 Un stage en entreprise ou institution peut être imposé durant la formation. La
 personne en formation ne peut s’y soustraire.
+
+12)
+13)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+
+5
+
+414.110.1
 Une directive de la direction de l’école précise les modalités et conditions du
 stage.
 3
@@ -379,13 +401,6 @@ L’entreprise qui accueille un ou une stagiaire pour une durée supérieure à 
 mois doit être au bénéfice d’une autorisation de former.
 5
 
-12)
-
-Introduit par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-
-5
-
-414.110.1
 CHAPITRE 4
 Promotion
 Système de
@@ -436,8 +451,8 @@ La note globale (moyenne générale) correspond à la moyenne de toutes les
 notes de branches prises en compte, arrondie à la première décimale.
 Bulletin semestriel
 
-Art. 22 1Au terme de chaque semestre, l'école délivre un bulletin qui décide
-de la promotion dans le semestre suivant.
+Art. 22 1Au terme de chaque semestre, l'école délivre un bulletin qui décide de
+la promotion dans le semestre suivant.
 2
 
 Ce bulletin consigne les différentes notes, appréciations ou observations à
@@ -445,23 +460,15 @@ valeur promotionnelle ou indicative.
 3
 
 Seules les notes obtenues dans les branches enseignées comptent pour la
-promotion; la note du travail interdisciplinaire dans les branches (TIB) ne
-compte pas, mais doit figurer dans le bulletin.
+promotion; la note du travail interdisciplinaire dans les branches (TIB) ne compte
+pas, mais doit figurer dans le bulletin.
 Conditions de
 promotion
 
-Art. 2313) 1Sauf dispositions particulières, pour être promues dans le
-semestre subséquent, les personnes en formation doivent avoir effectué toutes
-les évaluations fixées par branche et par filière et satisfaire aux conditions
-cumulatives suivantes:
-a) remplir, pour les filières en école à plein temps, les conditions de la
-formation CFC;
-b) obtenir en principe, pour les filières en dual, une moyenne égale ou
-supérieure à 4.0 sur les moyennes semestrielles des branches théoriques;
-sont réservées les conditions de promotion particulières prévues à l’article
-53 du présent règlement pour les employé-e-s de commerce;
-c) obtenir dans les branches maturité professionnelle:
-13)
+Art. 2314) 1Sauf dispositions particulières, pour être promues dans le semestre
+subséquent, les personnes en formation doivent avoir effectué toutes les
+
+14)
 
 6
 
@@ -470,10 +477,19 @@ Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016, A
 2018 N° 28) avec effet au 20 août 2018
 
 414.110.1
+évaluations fixées par branche et par filière et satisfaire aux conditions
+cumulatives suivantes:
+a) remplir, pour les filières en école à plein temps, les conditions de la formation
+CFC;
+b) obtenir en principe, pour les filières en dual, une moyenne égale ou
+supérieure à 4.0 sur les moyennes semestrielles des branches théoriques;
+sont réservées les conditions de promotion particulières prévues à l’article 53
+du présent règlement pour les employé-e-s de commerce;
+c) obtenir dans les branches maturité professionnelle:
 - une moyenne générale égale ou supérieure à 4.0;
 - pas plus de deux moyennes de branche inférieures à 4.0;
-- une somme des écarts entre les notes insuffisantes et la note 4.0
-inférieure ou égale à 2.0.
+- une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure
+ou égale à 2.0.
 2
 
 En filière de maturité post-CFC à temps complet (1 an), les conditions de la
@@ -508,25 +524,32 @@ le cursus de formation, à l'exception de l'année terminale qui peut être rép
 une fois.
 2
 
-La répétition porte sur deux semestres minimum et il n'est tenu compte
-d'aucun acquis, à l'exception des notes d'examen et des notes suffisantes de
-branches dont l'enseignement est terminé.
+La répétition porte sur deux semestres minimum et il n'est tenu compte d'aucun
+acquis, à l'exception des notes d'examen et des notes suffisantes de branches
+dont l'enseignement est terminé.
 Répétition refusée
 
-Art. 27 La répétition peut être refusée, notamment lorsque l'échec est dû à
-des absences fréquentes ou délibérées ou à des résultats très nettement
+Art. 27 La répétition peut être refusée, notamment lorsque l'échec est dû à des
+absences fréquentes ou délibérées ou à des résultats très nettement
 insuffisants.
 
 Exclusion
 de la filière
 
-Art. 2814) Est exclue de l’enseignement menant à la maturité professionnelle
-la personne:
+Art. 2815) Est exclue de l’enseignement menant à la maturité professionnelle la
+personne:
 - qui est non promue et qui ne peut bénéficier d’une promotion conditionnelle
 ou répéter l’année;
-- qui suit l’enseignement menant à la maturité professionnelle post-CFC en
-un an et qui ne remplit pas les conditions de promotion.
+- qui suit l’enseignement menant à la maturité professionnelle post-CFC en un
+an et qui ne remplit pas les conditions de promotion.
 
+15)
+
+Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+
+7
+
+414.110.1
 Changement
 de filière
 
@@ -535,21 +558,12 @@ un changement de filière.
 
 Exceptions
 
-Art. 3015) La direction peut accorder une promotion conditionnelle en maturité
+Art. 3016) La direction peut accorder une promotion conditionnelle en maturité
 post-CFC à temps complet ou une promotion conditionnelle supplémentaire en
 maturité intégrée et en maturité post-CFC à temps partiel lorsque, pour cause
-de maladie, ou de circonstances particulières, les résultats ne répondraient
-pas aux conditions de promotion.
+de maladie, ou de circonstances particulières, les résultats ne répondraient pas
+aux conditions de promotion.
 
-14)
-15)
-
-Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-
-7
-
-414.110.1
 CHAPITRE 5
 Procédures de qualification
 Organisation
@@ -565,8 +579,8 @@ examens finaux écrits sont préparés en commun entre les responsables de
 branche.
 3
 
-En principe, la direction engage des experts externes qui évaluent et notent
-les examens finaux.
+En principe, la direction engage des experts externes qui évaluent et notent les
+examens finaux.
 Moment des
 examens
 
@@ -590,12 +604,16 @@ filière respective.
 
 Des directives particulières peuvent fixer ces modalités.
 
-Fraude
+Manquements
 
-Art. 34 Les candidats qui ont recours à des moyens frauduleux (telle que
-fraude ou tentative de fraude) sont exclus. Cette exclusion est considérée
-comme un échec à la session en cours. Les candidats ne peuvent se prévaloir
-d'aucun acquis.
+Art. 3417) 1En cas d'indiscipline ou de manquement grave durant un examen
+(telles que fraude ou tentative de fraude), les candidat-e-s sont exclu-e-s de la
+procédure de qualification menant à la maturité professionnelle. Le renvoi est
+considéré comme un échec à la session en cours. Les candidat-e-s ne peuvent
+se prévaloir d'aucun acquis.
+En cas d’absence ou de retard injustifié à un examen comptant dans la
+procédure de qualification, la note de 1.0 est attribuée à l’épreuve concernée.
+2
 
 Plagiat
 
@@ -608,6 +626,15 @@ Si, ultérieurement, il est prouvé que les affirmations du candidat ou de la
 candidate sont fausses, le travail sera considéré comme non exécuté.
 Jury d'examen
 
+16)
+17)
+
+8
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
+Teneur selon A du 11 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+
+414.110.1
 Art. 36 1Tous les examens sont appréciés et notés par un jury d'examen
 composé d'au minimum deux personnes, dont l'enseignant ou l'enseignante et
 un expert ou une experte.
@@ -627,21 +654,13 @@ d'examen selon l'article 17 et selon la directive du service.
 Travail
 interdisciplinaire
 
-Art. 3816) 1Le travail interdisciplinaire constitue une branche de la maturité
+Art. 3818) 1Le travail interdisciplinaire constitue une branche de la maturité
 professionnelle.
-
-16)
-
-8
-
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
-
-414.110.1
 2
 
 Il comprend à parts égales, la note du travail interdisciplinaire centré sur un
-projet (TIP) et la note d'école (TIB); la moyenne est arrondie au demi-point ou
-à l'entier.
+projet (TIP) et la note d'école (TIB); la moyenne est arrondie au demi-point ou à
+l'entier.
 3
 
 La note du TIP se compose à parts égales de l'évaluation de la démarche, du
@@ -658,7 +677,7 @@ Le dossier relatif au TIP remis après le délai imparti est sanctionné par la 
 sanctionné par la note 1.0.
 Calcul des notes
 
-Art. 3917) 1La note d'école correspond à la moyenne des notes de tous les
+Art. 3919) 1La note d'école correspond à la moyenne des notes de tous les
 bulletins semestriels. Elle est arrondie au demi-point ou à l'entier.
 2
 
@@ -675,18 +694,28 @@ première décimale.
 Conditions de
 réussite
 
-Art. 4018) 1Pour obtenir la maturité professionnelle, les candidats doivent
+Art. 4020) 1Pour obtenir la maturité professionnelle, les candidats doivent
 satisfaire aux conditions cumulatives suivantes:
 a) remplir les conditions d'obtention du CFC;
 b) obtenir dans les branches de maturité professionnelle:
 – une note globale égale ou supérieure à 4.0;
 – pas plus de deux moyennes de branche inférieures à 4.0;
-– une somme des écarts entre les notes insuffisantes et la note 4.0
-inférieure ou égale à 2.0.
+– une somme des écarts entre les notes insuffisantes et la note 4.0 inférieure
+ou égale à 2.0.
+18)
+
+Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
+Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
+20) Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1 er août 2016
+19)
+
+9
+
+414.110.1
 2
 
-Les conditions de réussite restent identiques si une ou des dispenses
-d'examen ont été octroyées.
+Les conditions de réussite restent identiques si une ou des dispenses d'examen
+ont été octroyées.
 3
 
 La mention "acquis" est inscrite en regard de la branche dispensée.
@@ -698,26 +727,15 @@ réunies, même en cours de formation en cas d'examens anticipés.
 Mention
 
 Art. 41 La mention "Très bien" est décernée aux candidats obtenant le
-certificat de maturité avec une note globale de 5.5 au moins et la mention
-"Bien" à ceux dont la note globale est de 5.0 au moins.
+certificat de maturité avec une note globale de 5.5 au moins et la mention "Bien"
+à ceux dont la note globale est de 5.0 au moins.
 
 Articulation CFC
 et maturité
 professionnelle
 
-Art. 42 1La personne qui échoue à l'examen de maturité professionnelle
-reçoit le CFC pour autant qu'elle remplisse les conditions requises pour
-l'obtenir.
-
-17)
-18)
-
-Teneur selon A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-Teneur selon A du 29 juin 2016 (FO 2016 N° 28) avec effet au 1er août 2016
-
-9
-
-414.110.1
+Art. 42 1La personne qui échoue à l'examen de maturité professionnelle reçoit
+le CFC pour autant qu'elle remplisse les conditions requises pour l'obtenir.
 2
 
 En cas d'échec au CFC et de réussite des examens de maturité, le titre de
@@ -748,9 +766,9 @@ examen oral s'il est insuffisant;
 c) la note d'école (TIB) est prise en compte si elle est suffisante.
 4
 
-Si une personne suit l'enseignement pendant au moins deux semestres en
-vue de répéter l'examen final, seules les nouvelles notes d'école comptent
-dans le calcul des notes.
+Si une personne suit l'enseignement pendant au moins deux semestres en vue
+de répéter l'examen final, seules les nouvelles notes d'école comptent dans le
+calcul des notes.
 5
 
 Lorsque la personne ne suit pas d'enseignement, seule compte la note
@@ -766,8 +784,8 @@ sous réserve des dispositions intercantonales.
 
 Répétants
 
-Art. 45 Les élèves domiciliés dans le canton et qui se présentent une
-seconde fois à l'examen ne sont pas soumis à un écolage.
+Art. 45 Les élèves domiciliés dans le canton et qui se présentent une seconde
+fois à l'examen ne sont pas soumis à un écolage.
 
 Frais de matériel
 
@@ -777,29 +795,25 @@ photocopies et supportent leurs frais de matériel.
 
 Un départ en cours d'année scolaire ne donne pas lieu à remboursement.
 
+10
+
+414.110.1
 TITRE II
 Dispositions particulières
 CHAPITRE PREMIER
 Maturité arts visuels et arts appliqués
 Admission
 
-Art. 4719) En dérogation aux articles 6 à 7, sont admis les élèves qui ont
-réussi le concours d'entrée et l'examen d'admission en maturité
-professionnelle arts visuels et arts appliqués.
+Art. 4721) En dérogation aux articles 6 à 7, sont admis les élèves qui ont réussi
+le concours d'entrée et l'examen d'admission en maturité professionnelle arts
+visuels et arts appliqués.
 
-19)
-
-10
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-414.110.1
 Promotion
 
-Art. 4820) 1En complément à l’article 23 et pour être promues dans le
-semestre subséquent, l’ensemble des moyennes finales de branches de
-maturité déjà obtenues par les personnes en formation ne doit pas constituer
-en soi une situation d’échec à la maturité professionnelle.
+Art. 4822) 1En complément à l’article 23 et pour être promues dans le semestre
+subséquent, l’ensemble des moyennes finales de branches de maturité déjà
+obtenues par les personnes en formation ne doit pas constituer en soi une
+situation d’échec à la maturité professionnelle.
 2
 
 Abrogé.
@@ -808,8 +822,7 @@ Examen de
 maturité
 professionnelle
 
-Art. 49 L'examen de maturité professionnelle porte sur les branches
-suivantes:
+Art. 49 L'examen de maturité professionnelle porte sur les branches suivantes:
 Branches
 Allemand
 Anglais
@@ -828,76 +841,79 @@ pratique et écrit
 
 Diplôme de l'Ecole Art. 50 1Pour obtenir le diplôme de l'Ecole d'arts appliqués (appelé diplôme
 d'arts appliqués
-N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au
+N'mod dans la formation de créateur ou créatrice de vêtements N'mod) au terme
 
-terme de sa formation, l'élève doit satisfaire aux conditions cumulatives
-suivantes:
+de sa formation, l'élève doit satisfaire aux conditions cumulatives suivantes:
 a) obtenir une moyenne générale annuelle de toutes les branches de 4.0 au
 moins;
 b) obtenir une moyenne annuelle dans la branche "Atelier" de 4.0 au moins;
 c) ne pas avoir plus de trois moyennes annuelles de branche inférieures à 4.0;
-d) la somme des écarts entre les moyennes annuelles de branche
-insuffisantes et 4.0 doit être inférieure ou égale à 3.0;
+d) la somme des écarts entre les moyennes annuelles de branche insuffisantes
+et 4.0 doit être inférieure ou égale à 3.0;
 e) ne pas avoir de moyenne annuelle de branche inférieure à 2.0;
 f) obtenir une moyenne au travail de diplôme de 4.0 au moins.
 2
 
-Les modalités du travail de diplôme pour les formations concernées sont
-fixées dans des directives de l'école.
+Les modalités du travail de diplôme pour les formations concernées sont fixées
+dans des directives de l'école.
 
 CHAPITRE 2
 Maturité économie et services, type "économie"
-Art. 5121)
+Art. 5123)
+
+21)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
+23) Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+22)
+
+11
+
+414.110.1
 Formation en
 école à plein
 temps
 
 Art. 52 Les filières maturité économie et services, type "économie" en école à
 plein temps font l'objet de deux règlements cantonaux séparés:
-a) filière selon le modèle 3i (intégré)22);
-b) filière selon le modèle 3+1 (concentré)23).
+a) filière selon le modèle 3i (intégré)24);
+b) filière selon le modèle 3+1 (concentré)25).
 
-20)
+Passage et
+promotion entre
+les différentes
+filières
 
-Teneur selon A du 1er avril 2020 (FO 2020 N° 14) avec effet à la rentrée scolaire 2020-2021
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-22) RSN 414.110.15.1
-23) RSN 414.110.15.2
-21)
-
-11
-
-414.110.1
-Promotion dans la
-filière CFC/MP
-intégrée au CFC
-d'employé de
-commerce voie
-duale
-
-Art. 5324) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
+Art. 5326) 1L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de
 non-promotion pour les branches CFC et qui n'a bénéficié d'aucune promotion
 conditionnelle dans le profil M, est soit promu conditionnellement dans le profil
 M ou soit recommandé pour un passage en profil E.
 2
 
-L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC selon l'Ordonnance du SEFRI sur la
-formation professionnelle initiale d'Employée de commerce/employé de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 2011, et
-qui a déjà bénéficié d'une promotion conditionnelle en profil M, peut:
+L'élève qui, au terme du 2ème ou 3ème semestre, est en situation de nonpromotion pour les branches CFC selon l'Ordonnance du SEFRI sur la formation
+professionnelle initiale d'Employée de commerce/employé de commerce avec
+certificat fédéral de capacité (CFC), du 26 septembre 2011, et qui a déjà
+bénéficié d'une promotion conditionnelle en profil M, peut:
 - redoubler dans le profil M;
 - redoubler dans le profil E;
 - poursuivre dans le profil E s'il a une moyenne générale de 4.0 et un écart à
 4.0 maximum de 1 point dans les branches ICA et E&S, un écart à 4.0
-maximum de 1 point pour les trois branches de langues. La branche E&S
-est pondérée 2 fois dans le calcul de l'écart et de la moyenne;
+maximum de 1 point pour les trois branches de langues. La branche E&S est
+pondérée 2 fois dans le calcul de l'écart et de la moyenne;
 - poursuivre dans le profil B.
+L’élève qui a une moyenne générale de 5.3 en profil E à la fin de la première
+année peut demander à être intégré dans le profil M.
+2bis
+
 3
 
 La décision finale est prise au terme d'un entretien entre la direction d'école,
 l'entreprise formatrice, le service et la personne en formation.
 Examen de
 maturité
+
+Manquements
 
 Art. 54 L'examen de maturité porte sur les branches suivantes:
 Branches
@@ -918,16 +934,24 @@ Economie et droit
 écrit
 écrit
 
-Prise en compte
-Art. 54a25) En précision à l'article 44, alinéa 2 de l'Ordonnance du SEFRI sur
-des notes de
-la formation professionnelle initiale d'Employée de commerce/employé de
-branche de
-commerce avec certificat fédéral de capacité (CFC), du 26 septembre 201126),
-maturité dans le
-CFC d'employé de les prestations CFC pour les branches communes (français, allemand, italien)
-commerce profil E, sont arrondies au demi-point ou à l'entier.
-voie duale
+Art. 54a27) En complément à l’article 34, alinéa 1, en cas d'indiscipline ou de
+manquement grave durant un examen dans des branches menant au CFC et à
+la maturité professionnelle, les candidat-e-s sont exclu-e-s des procédures de
+qualification menant aux deux titres. Le renvoi est considéré comme un échec à
+la session en cours. Les candidat-e-s ne peuvent se prévaloir d'aucun acquis.
+
+24)
+
+RSN 414.110.15.1
+RSN 414.110.15.2
+26) Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
+27) Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016 et modifié par A
+du 7 janvier 2021 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+25)
+
+12
+
+414.110.1
 Articulation de la
 maturité
 professionnelle
@@ -946,29 +970,19 @@ gestionnaire du
 commerce de
 détail
 
-Art. 56 Pour les candidats à la maturité professionnelle, l'obtention du CFC
-de gestionnaire du commerce de détail est basée, dans les branches et
-positions suivantes, sur les notes de branches de la maturité professionnelle
+Art. 56 Pour les candidats à la maturité professionnelle, l'obtention du CFC de
+gestionnaire du commerce de détail est basée, dans les branches et positions
+suivantes, sur les notes de branches de la maturité professionnelle
 
 2
 
 Les candidats qui échouent à la maturité professionnelle reçoivent un CFC de
-gestionnaire du commerce de détail pour autant qu'ils remplissent les
-conditions.
+gestionnaire du commerce de détail pour autant qu'ils remplissent les conditions.
 
 Branches de maturité
-24)
 
 Branches de CFC
 
-Teneur selon A du 26 juin 2018 (FO 2018 N° 28) avec effet au 20 août 2018
-Introduit par A du 16 mars 2016 (FO 2016 N° 13) avec effet au 1 er avril 2016
-26) RS 412.101.221.73
-25)
-
-12
-
-414.110.1
 Français
 Allemand/Anglais/Italien
 Economie et droit,
@@ -985,7 +999,7 @@ CHAPITRE 3
 Maturité santé et maturité travail social
 Admission
 
-Art. 5727) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
+Art. 5728) En dérogation à l’article 6, sont admis les élèves qui ont réussi le
 cours de maturité et sensibilisation à la profession.
 
 Promotion pour le
@@ -994,8 +1008,8 @@ ou d'assistant en
 soins et santé
 communautaire
 
-Art. 58 1En complément de l'article 23, les conditions cumulatives de
-promotion dans le semestre subséquent de la formation CFC sont:
+Art. 58 1En complément de l'article 23, les conditions cumulatives de promotion
+dans le semestre subséquent de la formation CFC sont:
 – une moyenne semestrielle des notes de connaissances professionnelles
 supérieure ou égale à 4.0;
 – une évaluation du stage accompli durant le semestre, s'il a lieu, supérieure
@@ -1013,8 +1027,8 @@ CFC d'assistante
 socio-éducative et
 d'assistant socioéducatif
 
-Art. 59 1En complément de l'article 23, les conditions cumulatives de
-promotion dans le semestre subséquent de la formation CFC sont:
+Art. 59 1En complément de l'article 23, les conditions cumulatives de promotion
+dans le semestre subséquent de la formation CFC sont:
 – une moyenne semestrielle des notes de connaissances professionnelles
 supérieure ou égale à 4.0;
 – une évaluation du stage accompli durant le semestre, s'il a lieu, supérieure
@@ -1030,6 +1044,13 @@ Un stage insuffisant peut être répété une seule fois.
 Examen de
 maturité
 
+28)
+
+Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+
+13
+
+414.110.1
 Art. 60 L'examen de maturité porte sur les branches suivantes:
 Branches
 
@@ -1057,13 +1078,6 @@ Examen de
 maturité
 
 Art. 61 L'examen de maturité porte sur les branches suivantes:
-27)
-
-Teneur selon A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-
-13
-
-414.110.1
 Branches
 Français
 Allemand
@@ -1084,8 +1098,8 @@ Forme
 
 CHAPITRE 5
 Maturité technique, architecture et sciences de la vie
-Art. 6228)
-Art. 6329)
+Art. 6229)
+Art. 6330)
 Examen de
 maturité
 
@@ -1106,6 +1120,52 @@ Forme
 écrit
 écrit
 
+CHAPITRE 631)
+Maturité économie et services, type « services » (nouveau)
+Examen de
+maturité
+
+Art. 64a32) L'examen de maturité porte sur les branches suivantes :
+
+29)
+
+Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
+Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
+31) Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+32) Introduit par A du 23 décembre 2020 (FO 2021 N° 2) avec effet au 1 er janvier 2021
+30)
+
+14
+
+414.110.1
+Branches
+
+Forme
+
+Français
+
+écrit et oral
+
+Allemand
+
+écrit et oral
+
+Anglais
+
+écrit et oral
+
+Mathématiques
+
+écrit
+
+Finances et comptabilité
+
+écrit
+
+Économie et droit
+
+écrit
+
 TITRE III
 Dispositions finales
 Entrée en vigueur
@@ -1118,13 +1178,13 @@ Des dispositions transitoires sont prévues pour les élèves soumis à l'ancien
 droit qui redoublent ou qui répètent une année.
 3
 
-Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
-législation neuchâteloise.
+Il sera publié dans la Feuille officielle et sera inséré au Recueil de la législation
+neuchâteloise.
 Abrogation
 
 Art. 66 Le présent règlement abroge:
 – le règlement organique des lycées d'enseignement professionnel, du 12 mai
-199930).
+199933).
 
 Recours
 
@@ -1133,22 +1193,13 @@ faire l'objet d'un recours auprès du Département de l'éducation et de la fami
 Château, 2001 Neuchâtel.
 2
 
-Le recours doit être adressé par écrit conformément à la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197931).
+Le recours doit être adressé par écrit conformément à la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197934).
 
-28)
+33)
+34)
 
-Abrogé par A du 20 mars 2018 (FO 2018 N° 14) avec effet immédiat
-Abrogé par A du 30 août 2017 (FO 2017 N° 39) avec effet à la rentrée scolaire 2017-2018
-30) FO 1999 N° 37
-29)
-
-14
-
-414.110.1
-
-31)
-
+FO 1999 N° 37
 RSN 152.130
 
 15
