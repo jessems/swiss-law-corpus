@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "420.111"
 title: "Energieverordnung"
 lang: "de"
-version: "2020-07-01"
-source: "https://www.lexfind.ch/tolv/189032/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/208083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17204"
 format: "pdf-layout"
 ---
@@ -254,7 +254,7 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 <sup>1</sup> Auf Förderbeiträge nach dieser Verordnung besteht kein Rechtsanspruch.
 
-<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie Mittel aus der Teilzweckbindung der CO[^2]-Abgabe dem Kanton zur Verfügung stehen.
+<sup>2</sup> Es werden nur solange Förderbeiträge bezahlt, wie dem Kanton Mittel aus der Teilzweckbindung der CO[^2]-Abgabe und ergänzende kantonale Beiträge zur Verfügung stehen.
 
 <sup>3</sup> Die Förderbedingungen basieren auf dem harmonisierten Fördermodell (HFM 2015) der Kantone.
 
@@ -272,7 +272,11 @@ Grossverbraucher, die Zielvereinbarungen gemäss § 9 des Gesetzes abschliessen 
 
 ###### § 32[^6] Beitragsberechtigung – a) Gebäudehülle und erneuerbare Energien
 
-Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
+<sup>1</sup> Beitragsberechtigt sind Sanierungen mit Einzelmassnahmen (HFM 2015, M-01 bis M-08) sowie umfassende Gesamtsanierungen ohne Etappierung (HFM 2015, M-12) gemäss Anhang 11.
+
+<sup>2</sup> Für Sanierungen mit Einzelmassnahmen (HFM 2015, M-02 bis M-08) stehen für ein einzelnes Modul jeweils höchstens 30% der jährlichen Mittel zur Verfügung. Der Regierungsrat kann diese Quote bei Bedarf jeweils im vierten Quartal anpassen.
+
+<sup>3</sup> Der maximale Beitrag für ein Fördergesuch beträgt Fr. 500 000.--.
 
 ###### § 33[^7] b) Energieberatung
 
@@ -280,9 +284,9 @@ Der Kanton fördert die energetische Gebäudeanalyse (Vor-Ort-Energieberatung) m
 
 ###### § 34[^8] Beitragsbedingungen
 
-<sup>1</sup> Förderberechtigt sind Gebäude, welche vor dem 1. Januar 2000 rechtskräftig bewilligt worden sind.
+<sup>1</sup> Eine Sanierung der Gebäudehülle (HFM 2015, M-01) ist nur beitragsberechtigt, wenn das Gebäude vor dem 1. Januar 2000 rechtskräftig bewilligt worden ist.
 
-<sup>2</sup> Kleinstprojekte mit einem resultierenden Förderbeitrag unter Fr. 3000.-- werden nicht gefördert. Ausgenommen sind Energieberatungen und Beiträge an Luft/Wasser-Wärmepumpen.
+<sup>2</sup> Kleinstprojekte für das Modul M-01 mit einem resultierenden Förderbeitrag unter Fr. 3000.-- werden nicht gefördert.
 
 <sup>3</sup> Vermieter sind zur Weitergabe der durch die Förderbeiträge erzielten Reduktion der Liegenschaftskosten infolge Ermässigung der Investitionskosten an die Mieterschaft verpflichtet.
 
@@ -319,8 +323,7 @@ Als massgebenden Stand der Technik gelten:
 | SIA-Norm 380/1 | Thermische Energie im Hochbau | Ausgabe 2009 |
 | SIA-Norm 382/1 | Lüftungs- und Klimaanlagen – Allgemeine Grundlagen und Anforderungen | Ausgabe 2007 |
 | SIA-Norm 384/1 | Heizungsanlagen in Gebäuden – Grundlagen und Anforderungen | Ausgabe 2009 |
-| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm- | Ausgabe 2003 |
-|  | Heizlast |  |
+| SIA-Norm 384.201 | Heizungsanlagen in Gebäuden – Verfahren zur Berechnung der Norm-Heizlast | Ausgabe 2003 |
 | SIA-Merkblatt 2024 | Standard-Nutzungsbedingungen für Energie- und Gebäudetechnik | Ausgabe 2007 |
 | SIA-Merkblatt 2028 | Klimadaten für Bauphysik, Energie- und Gebäudetechnik | Ausgabe 2009 |
 
@@ -525,46 +528,42 @@ Dämmstärken bei Luftkanälen, Rohren und Geräten von Lüftungs- und Klimaanla
 
 Förderbeiträge an Gebäude- und Gebäudetechniksanierungen mit Einzelmassnahmen sowie umfassende Gesamtsanierungen ohne Etappierung gemäss § 32
 
-Die Förderbeiträge entsprechen den Minimalfördersätzen gemäss HFM 2015.
+M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich, Fr. 60.-- pro m<sup>2</sup> Dämmfläche + Bonus Fr. 20.-- pro m<sup>2</sup> Dämmfläche für Fassade, Steildächer, Wand und Boden gegen Erdreich
 
-M-01: Wärmedämmung Fassade, Dach, Wand und Boden gegen Erdreich
+M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter Fr. 5000.-- pauschal
 
-M-02: Stückholzfeuerung, Pelletfeuerung mit Tagesbehälter
+M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung Fr. 4000.-- + Fr. 200.-- pro kW Leistung M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung Fr. 5000.-- + Fr. 200.-- pro kW Leistung
 
-M-03: Automatische Holzfeuerung bis 70 kWFL Feuerwärmeleistung
+M-05: Luft/Wasser-Wärmepumpe Fr. 4000.-- + Fr. 200.-- pro kW Leistung
 
-M-04: Automatische Holzfeuerung über 70 kWFL Feuerwärmeleistung
+M-06: Sole/Wasser-, Wasser/Wasser-Wärmepumpe Fr. 8000.-- + Fr. 200.-- pro kW Leistung
 
-M-05: Luft/Wasser-Wärmepumpe
+M-07: Anschluss an ein Wärmenetz Fr. 4000.-- + Fr. 200.-- pro kW Leistung
 
-M-06: Sole/Wasser-, Wasser/Wasser-Wärmepumpe
+M-08: Solarkollektoranlage Fr. 3000.-- + Fr. 500.-- pro kW Leistung
 
-M-07: Anschluss an ein Wärmenetz
+M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung) Fr. 100.-- pro m<sup>2</sup> Energiebezugsfläche für EFH Fr. 60.-- pro m<sup>2</sup> Energiebezugsfläche für MFH Fr. 40.-- pro m<sup>2</sup> Energiebezugsfläche für nicht Wohnbauten
 
-M-08: Solarkollektoranlage
-
-M-12: Umfassende Gesamtsanierung mit Minergie-Zertifikat (ohne Etappierung)
+Zusatzbeitrag Erstinstallation Wärmeverteilsystem für die Module M-02 bis M-07: Fr. 3000.-- pauschal
 
 # Anhang 12[^13]
 
 Förderbeitrag Energieberatung gemäss § 33
 
-Beitrag an die Energieberatung mit Bericht und Begehung vor Ort
+IM-12: Beitrag an die Energieberatung mit Bericht und Begehung vor Ort Für Ein- und Doppeleinfamilienhäuser Fr. 800.-- Für alle anderen Gebäudekategorien Fr. 1100.--
 
-| für Gebäudekategorie EFH | Fr. 800.-- |
-|---|---|
-| für alle anderen Gebäudekategorien | Fr. 1100.-- |
+IM-17: Impulsberatung «erneuerbar heizen» Fr. 500.--
 
-[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27) und vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j).
+[^1]: GS 22-94 mit Änderung vom 7. Dezember 2010 (GS 22-128), vom 20. Dezember 2016 (GS 24-94), vom 12. Dezember 2017 (GS 25-14), vom 3. Juli 2018 (GS 25-27), vom 3. Juni 2020 (RRB Anpassung diverser Erlasse aufgrund der Reorganisation des Umweltdepartements, GS 26-7j) und vom 22. Dezember 2020 (GS 26-36).
 [^2]: SRSZ 420.100.
 [^3]: Abs. 1 und 3 in der Fassung vom 3. Juni 2020.
-[^4]: Abs. 2, 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016.
+[^4]: Abs. 3 und 4 in der Fassung vom und Abs. 5 aufgehoben am 20. Dezember 2016; Abs. 2 in der Fassung vom 22. Dezember 2020.
 [^5]: Überschrift, Abs. 2 in der Fassung vom und Abs. 3 neu eingefügt am 20. Dezember 2016, bisheriger Abs. 3 wird zu Abs. 4.
-[^6]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 aufgehoben am 3. Juli 2018.
+[^6]: Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2017; Abs. 2 und 3 neu eingefügt am 22. Dezember 2020.
 [^7]: Fassung vom 20. Dezember 2016.
-[^8]: Abs. 1 und 3 in der Fassung vom 20. Dezember 2016; Abs. 2 in der Fassung vom 12. Dezember 2017.
+[^8]: Abs. 3 in der Fassung vom 20. Dezember 2016; Abs. 1 und 2 in der Fassung vom 22. Dezember 2020.
 [^9]: Abs. 2 in der Fassung vom 3. Juni 2020.
 [^10]: SRSZ 420.111.
-[^11]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619) und vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) in Kraft getreten.
-[^12]: Fassung vom 12. Dezember 2017.
-[^13]: Fassung vom 12. Dezember 2017.
+[^11]: Abl 2010 443; Änderungen vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2720), vom 20. Dezember 2016 am 1. Januar 2017 (Abl 2016 3011), vom 12. Dezember 2017 am 1. Januar 2018 (Abl 2017 2852), vom 3. Juli 2018 am 1. August 2018 (Abl 2018 1619), vom 3. Juni 2020 am 1. Juli 2020 (Abl 2020 1478) und vom 22. Dezember 2020 am 1. Januar 2021 (Abl 2021 4) in Kraft getreten.
+[^12]: Fassung vom 22. Dezember 2020.
+[^13]: Fassung vom 22. Dezember 2020.
