@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Décision n<sup>o</sup> 2/2019 du Comité des transports terrestres Communauté/Suisse du 13 décembre 2019 sur les mesures transitoires pour maintenir une circulation ferroviaire fluide entre la Suisse et l'Union européenne"
 lang: "fr"
-version: "2020-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20201211/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20201211-fr-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210101-fr-xml-1.xml"
 format: "akn"
 ---
 

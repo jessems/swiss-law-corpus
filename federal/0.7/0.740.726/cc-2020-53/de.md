@@ -4,8 +4,8 @@ sr: "0.740.726"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/53"
 title: "Beschluss Nr. 2/2019 vom 13. Dezember 2019 des Gemischten Landverkehrsausschusses Gemeinschaft/Schweiz zu den Übergangsmassnahmen zur Aufrechterhaltung eines reibungslosen Eisenbahnverkehrs zwischen der Schweiz und der Europäischen Union"
 lang: "de"
-version: "2020-12-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20201211/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20201211-de-xml-1.xml"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/53/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2020-53-20210101-de-xml-1.xml"
 format: "akn"
 ---
 
