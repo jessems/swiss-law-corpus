@@ -3,114 +3,99 @@ jurisdiction: "AI"
 number: "442.100"
 title: "Gesetz über die Errichtung einer Innerrhoder Kunststiftung"
 lang: "de"
-version: "2006-04-30"
-source: "https://www.lexfind.ch/tolv/187610/de"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/442.100/versions/2107/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/882"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
-1
+442.100
 
-474
+Gesetz über die Errichtung einer Innerrhoder Kunststiftung \*
 
-Gesetz
-über die Errichtung einer Innerrhoder Kunststiftung
-vom 25. April 19991
+vom 25.04.1999 (Stand 01.01.2021)
 
 Die Landsgemeinde des Kantons Appenzell I. Rh.,
-gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872,2
+
+gestützt auf Art. 20 Abs. 1 der Kantonsverfassung vom 24. Wintermonat 1872, \*
+
 beschliesst:
-Art. 1
-Unter dem Namen „Innerrhoder Kunststiftung“ besteht eine Stiftung mit Rechtspersönlichkeit nach öffentlichem Recht und mit Sitz in Appenzell.
 
-Rechtsform
+###### Art. 1 Rechtsform
 
-Art. 2
-Die Stiftung fördert das zeitgenössische Kunstschaffen durch
-1. Ausrichtung von Werkbeiträgen;
-2. Ausrichtung von Förderbeiträgen;
-3. Erwerb von künstlerischen Werken;
-4. Weitere Fördermassnahmen.
+<sup>1</sup> Unter dem Namen «Innerrhoder Kunststiftung» besteht eine Stiftung mit Rechtspersönlichkeit nach öffentlichem Recht und mit Sitz in Appenzell.
 
-Zweck
+###### Art. 2 Zweck
 
-Art. 3
-1
+<sup>1</sup> Die Stiftung fördert das zeitgenössische Kunstschaffen durch
 
-Die Stiftung Pro Innerrhoden wendet der Innerrhoder Kunststiftung Fr. 50'000.—
-aus ihrem Vermögen zu.
-2
+- 1. Ausrichtung von Werkbeiträgen;
+- 2. Ausrichtung von Förderbeiträgen;
+- 3. Erwerb von künstlerischen Werken;
+- 4. Weitere Fördermassnahmen.
 
-Mittel
+###### Art. 3 Mittel
 
-1
+<sup>1</sup> Die Stiftung Pro Innerrhoden wendet der Innerrhoder Kunststiftung Fr. 50'000.-- aus ihrem Vermögen zu.
 
-Alljährlich werden ihr /10 des kantonalen Anteils am Ertrag der Interkantonalen Landeslotterie zugewiesen.
-3
+<sup>2</sup> Alljährlich werden ihr 8% des kantonalen Anteils am Ertrag aus Grossspielen zugewiesen. \*
 
-Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch
-Spenden Dritter.
-Art. 4
-1
+<sup>3</sup> Weitere Zuwendungen erfolgen durch Beschluss des Grossen Rates und durch Spenden Dritter.
 
-Die Stiftung leistet nur dann Zuwendungen, wenn den unmittelbar Interessierten die
-Aufbringung der nötigen Mittel nicht oder nicht gänzlich zugemutet werden kann.
-2
+###### Art. 4 Beteiligung Dritter
 
-Die Stiftung kann ihre Zuwendungen von der Mitwirkung der interessierten öffentlichrechtlichen Körperschaften oder Privaten abhängig machen.
+<sup>1</sup> Die Stiftung leistet nur dann Zuwendungen, wenn den unmittelbar Interessierten die Aufbringung der nötigen Mittel nicht oder nicht gänzlich zugemutet werden kann.
 
-1 Mit Revision vom 30. April 2006.
-2 Titel und Ingress abgeändert durch LdsgB vom 30. April 2006.
+<sup>2</sup> Die Stiftung kann ihre Zuwendungen von der Mitwirkung der interessierten öffentlichrechtlichen Körperschaften oder Privaten abhängig machen.
 
-Beteiligung Dritter
+###### Art. 5 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – 56. Nachtrag – Dezember 2006
+<sup>1</sup> Beiträge an Kunstschaffende, Werke oder Kulturstätten setzen eine Beziehung zum Kanton voraus.
 
-474
+<sup>2</sup> Kunstschaffende haben eine Beziehung zum Kanton, wenn sie: \*
 
-2
+- a) seit wenigstens einem Jahr im Kanton wohnen und hauptsächlich im Kanton tätig sind;
+- b) nicht oder weniger als ein Jahr im Kanton wohnen, jedoch einen wesentlichen Lebensabschnitt im Kanton verbracht, einen bedeutenden Teil ihres Werkes im Kanton geschaffen haben oder für das kulturelle Leben des Kantons einen wesentlichen Beitrag leisten.
 
-Art. 51
-Voraussetzungen
+<sup>3</sup> Werke oder Kulturstätten haben eine Beziehung zum Kanton, wenn sie sich innerhalb des Kantons befinden und: \*
 
-1
+- a) einem grösseren Teil der appenzell-innerrhodischen Bevölkerung zugänglich sind;
+- b) das kulturelle Angebot im Kanton wesentlich erweitern.
 
-Beiträge an Kunstschaffende, Werke oder Kulturstätten setzen eine Beziehung zum
-Kanton voraus.
-2
+###### Art. 6 Stiftungsrat
 
-Kunstschaffende haben eine Beziehung zum Kanton, wenn sie:
-a) seit wenigstens einem Jahr im Kanton wohnen und hauptsächlich im Kanton
-tätig sind;
-b) nicht oder weniger als ein Jahr im Kanton wohnen, jedoch einen wesentlichen
-Lebensabschnitt im Kanton verbracht, einen bedeutenden Teil ihres Werkes im
-Kanton geschaffen haben oder für das kulturelle Leben des Kantons einen wesentlichen Beitrag leisten.
-3
+<sup>1</sup> Die Stiftung wird von einem Stiftungsrat von mindestens drei Mitgliedern verwaltet, dem kein Mitglied der Standeskommission angehören darf.
 
-Werke oder Kulturstätten haben eine Beziehung zum Kanton, wenn sie sich innerhalb des Kantons befinden und:
-a) einem grösseren Teil der appenzell-innerrhodischen Bevölkerung zugänglich
-sind;
-b) das kulturelle Angebot im Kanton wesentlich erweitern.
-Art. 6
-Stiftungsrat
+<sup>2</sup> Der Stiftungsrat, der von der Standeskommission gewählt wird, erstattet alljährlich Bericht zuhanden des Grossen Rates.
 
-1
+<sup>3</sup> Die Standeskommission erlässt ein Reglement für die Verwaltung der Stiftung.
 
-Die Stiftung wird von einem Stiftungsrat von mindestens drei Mitgliedern verwaltet,
-dem kein Mitglied der Standeskommission angehören darf.
-2
+###### Art. 7 \* Inkrafttreten
 
-Der Stiftungsrat, der von der Standeskommission gewählt wird, erstattet alljährlich
-Bericht zuhanden des Grossen Rates.
-3
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
 
-Die Standeskommission erlässt ein Reglement für die Verwaltung der Stiftung.
-Art. 72
+cGS -
 
-Inkrafttreten
+# Änderungstabelle – Nach Beschluss
 
-Dieses Gesetz tritt nach Annahme durch die Landsgemeinde in Kraft.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 25.04.1999 | 25.04.1999 | Erlass | Erstfassung | - |
+| 30.04.2006 | 30.04.2006 | Erlasstitel | geändert | - |
+| 30.04.2006 | 30.04.2006 | Ingress | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 2 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 5 Abs. 3 | geändert | - |
+| 30.04.2006 | 30.04.2006 | Art. 7 | geändert | - |
+| 23.08.2020 | 01.01.2021 | Art. 3 Abs. 2 | geändert | 2020-51 |
 
-1 Abgeändert (Abs. 2 und 3) durch LdsgB vom 30. April 2006.
-2 Abgeändert durch LdsgB vom 30. April 2006.
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 25.04.1999 | 25.04.1999 | Erstfassung | - |
+| Erlasstitel | 30.04.2006 | 30.04.2006 | geändert | - |
+| Ingress | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 3 Abs. 2 | 23.08.2020 | 01.01.2021 | geändert | 2020-51 |
+| Art. 5 Abs. 2 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 5 Abs. 3 | 30.04.2006 | 30.04.2006 | geändert | - |
+| Art. 7 | 30.04.2006 | 30.04.2006 | geändert | - |
