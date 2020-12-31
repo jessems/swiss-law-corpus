@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "673.343"
 title: "Tarif für die Gebäudewasserversicherung der Aargauischen Gebäudeversicherung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/5918/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192485/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1554"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Tarif für die Gebäudewasserversicherung der
 Aargauischen Gebäudeversicherung (Tarif
 Gebäudewasser)
-Vom 11. August 2011 (Stand 1. Januar 2015)
+Vom 11. August 2011 (Stand 1. Januar 2021)
 
 Der Verwaltungsrat der Aargauischen Gebäudeversicherung,
 gestützt auf die §§ 34 und 36 Abs. 3 des Gesetzes über die Gebäudeversicherung
@@ -23,18 +23,15 @@ der Allgemeinen Versicherungsbedingungen für die Gebäudewasserversicherung
 (AVB Gebäudewasser) vom 27. April 2014 2), *
 beschliesst:
 § 1
-1
-Der vorliegende Tarif regelt die Zusammensetzung der Prämie und Abgabe (Beitrag) sowie die Bemessung der Prämie.
+1 Der vorliegende Tarif regelt die Zusammensetzung der Prämie und Abgabe (Beitrag) sowie die Bemessung der Prämie.
 § 2
-1
-Der Beitrag setzt sich zusammen aus
+1 Der Beitrag setzt sich zusammen aus
 a)
 Prämie für die Versicherung des Gebäudewasserrisikos und
 b)
 Eidgenössische Stempelabgabe auf die Prämie für die Versicherung des Gebäudewasserrisikos.
 § 3
-1
-Die Prämie für die Versicherung des Gebäudewasserrisikos errechnet sich durch
+1 Die Prämie für die Versicherung des Gebäudewasserrisikos errechnet sich durch
 Multiplikation von Gebäudeversicherungswert und Prämiensatz. Der Prämiensatz
 wird durch die Unterzeichnung des Antrages anerkannt.
 
@@ -51,10 +48,9 @@ AGS 2011/6-12
 
 673.343
 § 4
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
-Wohngebäude (inkl. Ferienhäuser) ohne Selbstbehalt: *
-1
-
+1 Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
+Wohngebäude (inkl. Ferienhäuser) mit Selbstbehalt Fr. 200.– pro Schadenfall und
+Gebäude: *
 Versicherungswert in Fr.
 
 Prämiensatz in ‰ *
@@ -63,56 +59,56 @@ Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.33
+0.37 *
 
-38.–
+42.– *
 
 über 0.5 Mio. bis 1 Mio. *
 
-0.30
+0.33 *
 
-165.–
+185.– *
 
 über 1 Mio. bis 2 Mio. *
 
-0.29
+0.32 *
 
-300.–
+330.– *
 
 über 2 Mio. bis 5 Mio. *
 
-0.23
+0.25 *
 
-580.–
+640.– *
 
 über 5 Mio. bis 10 Mio. *
 
-0.19
+0.21 *
 
-1'150.–
+1'250.– *
 
 über 10 Mio. bis 20 Mio. *
 
-0.16
+0.18 *
 
-1'900.–
+2'100.– *
 
 über 20 Mio. bis 50 Mio. *
 
-0.13
+0.14 *
 
-3'200.–
+3'600.– *
 
 über 50 Mio. *
 
-0.10
+0.11 *
 
-6'500.–
+7'000.– *
 
-1bis
+1bis Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
 
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
-Wohngebäude (inkl. Ferienhäuser) mit Selbstbehalt von Fr. 500.– pro Ereignis: *
+Wohngebäude (inkl. Ferienhäuser) mit Selbstbehalt von Fr. 500.– pro Schadenfall
+und Gebäude: *
 Versicherungswert in Fr.
 
 Prämiensatz in ‰
@@ -121,59 +117,59 @@ Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.30
+0.33 *
 
-34.–
+37.– *
 
 über 0.5 Mio. bis 1 Mio.
 
-0.27
+0.30 *
 
-150.–
+165.– *
 
 über 1 Mio. bis 2 Mio.
 
-0.26
+0.29 *
 
-270.–
+300.– *
 
 über 2 Mio. bis 5 Mio.
 
-0.21
+0.23 *
 
-520.–
+580.– *
 
 über 5 Mio. bis 10 Mio.
 
-0.17
+0.19 *
 
-1'050.–
+1'150.– *
 
 über 10 Mio. bis 20 Mio.
 
-0.15
+0.17 *
 
-1'700.–
+1'900.– *
 
 über 20 Mio. bis 50 Mio.
 
-0.12
+0.13 *
 
-3'000.–
+3'400.– *
 
 über 50 Mio.
 
-0.09
+0.10 *
 
-6'000.–
+6'500.– *
 
 2
 
 673.343
-2
+2 Die
 
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen
-für Gastwirtschaftsbetriebe, Hotels, Motels, Gasthäuser, Restaurants ohne Selbstbehalt: *
+in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen
+für Gastwirtschaftsbetriebe, Hotels, Motels, Gasthäuser, Restaurants mit Selbstbehalt Fr. 200.– pro Schadenfall und Gebäude: *
 Versicherungswert in Fr.
 
 Prämiensatz in ‰ *
@@ -182,57 +178,56 @@ Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.57
+0.59 *
 
-57.–
+59.– *
 
 über 0.5 Mio. bis 1 Mio. *
 
-0.52
+0.54 *
 
-285.–
+295.– *
 
 über 1 Mio. bis 2 Mio. *
 
-0.48
+0.50 *
 
-520.–
+540.– *
 
 über 2 Mio. bis 5 Mio. *
 
-0.43
+0.45 *
 
-960.–
+1'000.– *
 
 über 5 Mio. bis 10 Mio. *
 
-0.38
+0.40 *
 
-2'150.–
+2'250.– *
 
 über 10 Mio. bis 20 Mio. *
 
-0.33
+0.34 *
 
-3'800.–
+4'000.– *
 
 über 20 Mio. bis 50 Mio. *
 
-0.29
+0.30 *
 
-6'600.–
+6'800.– *
 
 über 50 Mio. *
 
-0.24
+0.25 *
 
-14'500.–
+15'000.– *
 
-2bis
+2bis Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
 
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
 Gastwirtschaftsbetriebe, Hotels, Motels, Gasthäuser, Restaurants mit Selbstbehalt
-von Fr. 500.– pro Ereignis: *
+von Fr. 500.– pro Schadenfall und Gebäude: *
 Versicherungswert in Fr.
 
 Prämiensatz in ‰
@@ -241,115 +236,115 @@ Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.51
+0.53 *
 
-51.–.
+53.– *
 
 über 0.5 Mio. bis 1 Mio.
 
-0.47
+0.49 *
 
-255.–
+265.– *
 
 über 1 Mio. bis 2 Mio.
 
-0.43
+0.45 *
 
-470.–
+490.– *
 
 über 2 Mio. bis 5 Mio.
 
-0.39
+0.41 *
 
-860.–
+900.– *
 
 über 5 Mio. bis 10 Mio.
 
-0.34
+0.35 *
 
-1'950.–
+2'050.– *
 
 über 10 Mio. bis 20 Mio.
 
-0.30
+0.31 *
 
-3'400.–
+3'500.– *
 
 über 20 Mio. bis 50 Mio.
 
-0.26
+0.27 *
 
-6'000.–
+6'200.– *
 
 über 50 Mio.
 
-0.22
+0.23 *
 
-13'000.–
+13'500.– *
 
 3
 
 673.343
-3
+3 Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
 
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
-übrige Gebäude ohne Selbstbehalt: *
+übrige Gebäude mit Selbstbehalt Fr. 200.– pro Schadenfall und Gebäude: *
 Versicherungswert in Fr.
 
-Prämiensatz in o/oo Minimalprämie in Fr.
+Prämiensatz in o/oo
+
+Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.24
+0.26 *
 
-38.–
+41.– *
 
 über 0.5 Mio. bis 1 Mio. *
 
-0.21
+0.23 *
 
-120.–
+130.– *
 
 über 1 Mio. bis 2 Mio. *
 
-0.18
+0.19 *
 
-210.–
+230.– *
 
 über 2 Mio. bis 5 Mio. *
 
-0.16
+0.17 *
 
-360.–
+380.– *
 
 über 5 Mio. bis 10 Mio. *
 
-0.14
+0.15 *
 
-800.–
+850.– *
 
 über 10 Mio. bis 20 Mio. *
 
-0.11
+0.12 *
 
-1'400.–
+1'500.– *
 
 über 20 Mio. bis 50 Mio. *
 
-0.10
+0.11 *
 
-2'200.–
+2'400.– *
 
 über 50 Mio. *
 
-0.08
+0.09 *
 
-5'000.–
+5'500.– *
 
-3bis
+3bis Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
 
-Die in ‰ des Gebäudeversicherungswerts festgelegten Prämiensätze betragen für
-übrige Gebäude mit Selbstbehalt von Fr. 500.– pro Ereignis: *
+übrige Gebäude mit Selbstbehalt von Fr. 500.– pro Schadenfall und Gebäude: *
 Versicherungswert in Fr.
 
 Prämiensatz in ‰
@@ -358,153 +353,144 @@ Minimalprämie in Fr.
 
 bis und mit 0.5 Mio.
 
-0.22
+0.24 *
 
-34.–
+36.– *
 
 über 0.5 Mio. bis 1 Mio.
 
-0.19
+0.20 *
 
-110.–
+120.– *
 
 über 1 Mio. bis 2 Mio.
 
-0.16
+0.17 *
 
-190.–
+200.– *
 
 über 2 Mio. bis 5 Mio.
 
-0.14
+0.15 *
 
-320.–
+340.– *
 
 über 5 Mio. bis 10 Mio.
 
-0.12
+0.13 *
 
-700.–
+750.– *
 
 über 10 Mio. bis 20 Mio.
 
-0.10
+0.11 *
 
-1'200.–
+1'300.– *
 
 über 20 Mio. bis 50 Mio.
 
-0.09
+0.10 *
 
-2'000.–
+2'200.– *
 
 über 50 Mio.
 
-0.07
+0.08 *
 
-4'500.–
+5'000.– *
 
-4
+4 Die
 
-Die Prämie für die Zusatzversicherung "Aqua plus" beträgt pro Gebäude Fr. 33.–.
+Prämie für die Zusatzversicherung "Aqua plus" beträgt pro Gebäude
+Fr. 35.–. *
+5
 Aus wichtigen Gründen kann die Geschäftsleitung abweichende Prämiensätze
 festlegen.
-5
-
 § 5
-1
-Bei ausserordentlich schlechtem Schadenverlauf kann ein angemessener Zuschlag
-von bis zu 200 % oder ein Selbstbehalt pro Schadenereignis von max. Fr. 10'000.–
-erhoben werden.
-
+1 Bei ausserordentlich schlechtem Schadenverlauf kann ein angemessener Zuschlag
+von bis zu 200 % oder ein erhöhter Selbstbehalt pro Schadenereignis von max.
+Fr. 10'000.– erhoben werden. *
 4
 
 673.343
-2
+2 Der Prämienzuschlag beziehungsweise der erhöhte Selbstbehalt kann mit der Auf-
 
-Der Prämienzuschlag beziehungsweise der Selbstbehalt kann mit der Auflage verbunden werden, geeignete Massnahmen zur Risikominderung zu ergreifen.
-3
-Der Zuschlag beziehungsweise der Selbstbehalt wird aufgehoben, sobald
+lage verbunden werden, geeignete Massnahmen zur Risikominderung zu ergreifen. *
+3 Der Zuschlag beziehungsweise der erhöhte Selbstbehalt wird aufgehoben, sobald
 die beziehungsweise der Versicherte den Nachweis erbracht hat, dass das besondere
-Risiko durch geeignete Massnahmen eliminiert worden ist.
-4
-Das Kündigungsrecht der Parteien gemäss § 13 Abs. 3 AVB Gebäudewasser bleibt
+Risiko durch geeignete Massnahmen eliminiert worden ist. *
+4 Das Kündigungsrecht der Parteien gemäss § 13 Abs. 3 AVB Gebäudewasser bleibt
 von vorstehender Regelung unberührt. *
 § 6
-1
-Die Prämie für die Bauzeitversicherung wird vorschüssig als Pauschale entsprechend den bei der Anmeldung deklarierten Baukosten erhoben. Die Pauschalen betragen inkl. Umgebungsarbeiten:
+1 Die Prämie für die Bauzeitversicherung wird vorschüssig als Pauschale entsprechend den bei der Anmeldung deklarierten Baukosten erhoben. Die Pauschalen betragen inkl. Umgebungsarbeiten mit Selbstbehalt Fr. 200.– pro Schadenfall und
+Gebäude: *
 Baukosten bis Fr.
 
 Prämie in Fr.
 
 50'000.–
 
-14.–
+15.– *
 
 250'000.–
 
-29.–
+32.– *
 
 750'000.–
 
-95.–
+105.– *
 
 1'500'000.–
 
-190.–
+210.– *
 
 3'000'000.–
 
-476.–
+525.– *
 
 5'000'000.–
 
-857.–
+945.– *
 
 10'000'000.–
 
-1'143.–
+1'260.– *
 
 15'000'000.–
 
-1'905.–
+2'100.– *
 
 20'000'000.–
 
-3'333.–
+3'665.– *
 
 25'000'000.–
 
-5'524.–
+6'075.– *
 
 30'000'000.–
 
-6'667.–
+7'335.– *
 
 Ab 30 Millionen Franken Baukosten wird pro 5 Millionen Franken zusätzlich eine
-Pauschalprämie von Fr. 950.– erhoben.
-2
-Die Pauschale umfasst die Prämie für die Gebäudewasserversicherung und für die
+Pauschalprämie von Fr. 1'050.– erhoben.
+2 Die Pauschale umfasst die Prämie für die Gebäudewasserversicherung und für die
 Umgebungsversicherung, soweit diese im Zusammenhang mit dem Bauprojekt steht,
 von der Anmeldung zur Bauzeitversicherung bis zur Schätzung des neuen oder
 umgebauten Gebäudes. Sind die Bauarbeiten nach drei Jahren noch nicht beendet,
 wird eine Zwischenschätzung durchgeführt. Für den unfertigen Teil wird eine neue
 Bauzeitversicherung eröffnet.
-3
-Der ordentliche Beitrag wird ab dem Schätzungsdatum erhoben und wird bei der
+3 Der ordentliche Beitrag wird ab dem Schätzungsdatum erhoben und wird bei der
 Eröffnung der Schätzung zur Zahlung fällig.
-
 5
 
 673.343
-4
+4 Ergibt die Schätzung des fertigen Gebäudes eine Differenz zwischen den bei der
 
-Ergibt die Schätzung des fertigen Gebäudes eine Differenz zwischen den bei der
 Anmeldung der Bauzeitversicherung angegebenen Baukosten und dem rechtskräftigen Versicherungswert, die ausserhalb der Bandbreite gemäss der Tabelle in Absatz
 1 liegt, wird die Beitragsdifferenz zurückgezahlt oder nacherhoben.
 § 7
-1
-Dieser Tarif ist in der Gesetzessammlung zu publizieren. Er tritt am 1. Januar 2012
+1 Dieser Tarif ist in der Gesetzessammlung zu publizieren. Er tritt am 1. Januar 2012
 in Kraft.
 
 Aarau, 11. August 2011
@@ -527,172 +513,1621 @@ Beschluss
 24.06.2014
 24.06.2014
 24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
 
 Inkrafttreten
 01.07.2012
 01.01.2015
 01.01.2015
 01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+24.06.2014
+24.06.2014
+
 01.01.2015
 01.01.2015
 01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+
+01.01.2015
+
+24.06.2014
+24.06.2014
+24.06.2014
+
 01.01.2015
 01.01.2015
 01.01.2015
+
+24.06.2014
+
 01.01.2015
+
+24.06.2014
+
 01.01.2015
+
+24.06.2014
+
 01.01.2015
+
+24.06.2014
+
 01.01.2015
+
+24.06.2014
+
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+
+24.06.2014
+
 01.01.2015
 
 Element
 Ingress
 Ingress
 § 4 Abs. 1
-§ 4 Abs. 1, Tabelle, "Prämiensatz in ‰"
-§ 4 Abs. 1, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 1, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 1, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 1, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 1, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 1, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 1, Tabelle, "über 50 Mio."
+§ 4 Abs. 1, Tabelle,
+"Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio."
 § 4 Abs. 1bis
 § 4 Abs. 2
-§ 4 Abs. 2, Tabelle, "Prämiensatz in ‰"
-§ 4 Abs. 2, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 2, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 2, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 2, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 2, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 2, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 2, Tabelle, "über 50 Mio."
+§ 4 Abs. 2, Tabelle,
+"Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio."
 § 4 Abs. 2bis
 § 4 Abs. 3
-§ 4 Abs. 3, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 3, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 3, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 3, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 3, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 3, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 3, Tabelle, "über 50 Mio."
-§ 4 Abs. 3bis
-§ 5 Abs. 4
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio."
 
 Änderung
 geändert
 geändert
 geändert
 umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
-geändert
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
-geändert
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
-geändert
 
 AGS Fundstelle
 AGS 2012/3-12
 AGS 2014/4-5
 AGS 2014/4-5
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
+
+umbenannt
+
 AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
-AGS 2014/4-5
+
+eingefügt
+geändert
+umbenannt
+
 AGS 2014/4-5
 AGS 2014/4-5
 AGS 2014/4-5
 
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+eingefügt
+geändert
+umbenannt
+
+AGS 2014/4-5
+AGS 2014/4-5
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
+umbenannt
+
+AGS 2014/4-5
+
 7
+
+673.343
+Beschluss
+24.06.2014
+24.06.2014
+18.06.2020
+18.06.2020
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+8
+
+Element
+§ 4 Abs. 3bis
+§ 5 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 1, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 1bis
+§ 4 Abs. 1bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2014/4-5
+AGS 2014/4-5
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+673.343
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+Element
+§ 4 Abs. 1bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 2
+§ 4 Abs. 2, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+9
+
+673.343
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+10
+
+Element
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 2bis
+§ 4 Abs. 2bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+673.343
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+Element
+§ 4 Abs. 2bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 3
+§ 4 Abs. 3, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+o/oo"
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+11
+
+673.343
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+18.06.2020
+18.06.2020
+18.06.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+
+12
+
+Element
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio." / "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 3bis
+§ 4 Abs. 3bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 4
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+geändert
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+AGS 2020/14-02
+AGS 2020/14-02
+
+673.343
+Beschluss
+18.06.2020
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+18.06.2020
+
+01.01.2021
+
+Element
+§ 6 Abs. 1
+§ 6 Abs. 1, Tabelle,
+"50'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"250'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"750'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"1'500'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"3'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"5'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"10'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"15'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"20'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"25'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"30'000'000.–" / "Prämie
+in Fr."
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+geändert
+
+AGS 2020/14-02
+
+13
 
 673.343
 
@@ -701,170 +2136,1623 @@ Element
 Ingress
 Ingress
 § 4 Abs. 1
-§ 4 Abs. 1, Tabelle, "Prämiensatz in ‰"
-§ 4 Abs. 1, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 1, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 1, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 1, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 1, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 1, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 1, Tabelle, "über 50 Mio."
-§ 4 Abs. 1bis
-§ 4 Abs. 2
-§ 4 Abs. 2, Tabelle, "Prämiensatz in ‰"
-§ 4 Abs. 2, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 2, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 2, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 2, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 2, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 2, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 2, Tabelle, "über 50 Mio."
-§ 4 Abs. 2bis
-§ 4 Abs. 3
-§ 4 Abs. 3, Tabelle, "über 0.5 Mio. bis 1 Mio."
-§ 4 Abs. 3, Tabelle, "über 1 Mio. bis 2 Mio."
-§ 4 Abs. 3, Tabelle, "über 2 Mio. bis 5 Mio."
-§ 4 Abs. 3, Tabelle, "über 5 Mio. bis 10 Mio."
-§ 4 Abs. 3, Tabelle, "über 10 Mio. bis 20 Mio."
-§ 4 Abs. 3, Tabelle, "über 20 Mio. bis 50 Mio."
-§ 4 Abs. 3, Tabelle, "über 50 Mio."
-§ 4 Abs. 3bis
-§ 5 Abs. 4
+§ 4 Abs. 1
+§ 4 Abs. 1, Tabelle,
+"Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio."
 
-8
+14
 
 Beschluss
 27.04.2012
 24.06.2014
 24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
-24.06.2014
+18.06.2020
 24.06.2014
 
 Inkrafttreten
 01.07.2012
 01.01.2015
 01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
+01.01.2021
 01.01.2015
 
 Änderung
 geändert
 geändert
 geändert
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
 geändert
 umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
-geändert
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-umbenannt
-eingefügt
-geändert
 
 AGS Fundstelle
 AGS 2012/3-12
 AGS 2014/4-5
 AGS 2014/4-5
+AGS 2020/14-02
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+673.343
+Element
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio."
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 1, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 1bis
+§ 4 Abs. 1bis
+§ 4 Abs. 1bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 1bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 1bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+18.06.2020
+18.06.2020
+
+01.01.2015
+01.01.2021
+01.01.2021
+
+eingefügt
+geändert
+geändert
+
 AGS 2014/4-5
+AGS 2020/14-02
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+15
+
+673.343
+Element
+§ 4 Abs. 1bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 2, Tabelle,
+"Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio."
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+
+16
+
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+24.06.2014
+18.06.2020
+24.06.2014
+
+01.01.2015
+01.01.2021
+01.01.2015
+
+geändert
+geändert
+umbenannt
+
 AGS 2014/4-5
+AGS 2020/14-02
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+673.343
+Element
+§ 4 Abs. 2, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio."
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 2, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 2bis
+§ 4 Abs. 2bis
+§ 4 Abs. 2bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 2bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 2bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 3
+
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+18.06.2020
+18.06.2020
+
+01.01.2015
+01.01.2021
+01.01.2021
+
+eingefügt
+geändert
+geändert
+
 AGS 2014/4-5
+AGS 2020/14-02
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+geändert
+
 AGS 2014/4-5
+
+17
+
+673.343
+Element
+§ 4 Abs. 3
+§ 4 Abs. 3, Tabelle, "bis
+und mit 0.5 Mio." /
+"Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle, "bis
+und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio."
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio."
+
+18
+
+Beschluss
+18.06.2020
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+01.01.2021
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+
+01.01.2015
+
+umbenannt
+
 AGS 2014/4-5
+
+673.343
+Element
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio." / "Prämiensatz in o/oo"
+§ 4 Abs. 3, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 3bis
+§ 4 Abs. 3bis
+§ 4 Abs. 3bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"bis und mit 0.5 Mio." /
+"Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 0.5 Mio. bis 1
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 1 Mio. bis 2 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 2 Mio. bis 5 Mio."
+/ "Minimalprämie in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 5 Mio. bis 10
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 10 Mio. bis 20
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Prämiensatz in
+‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 20 Mio. bis 50
+Mio." / "Minimalprämie
+in Fr."
+§ 4 Abs. 3bis, Tabelle,
+"über 50 Mio." / "Prämiensatz in ‰"
+§ 4 Abs. 3bis, Tabelle,
+"über 50 Mio." / "Minimalprämie in Fr."
+§ 4 Abs. 4
+§ 5 Abs. 1
+§ 5 Abs. 2
+§ 5 Abs. 3
+§ 5 Abs. 4
+§ 6 Abs. 1
+
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+24.06.2014
+18.06.2020
+18.06.2020
+
+01.01.2015
+01.01.2021
+01.01.2021
+
+eingefügt
+geändert
+geändert
+
 AGS 2014/4-5
+AGS 2020/14-02
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+18.06.2020
+18.06.2020
+18.06.2020
+24.06.2014
+18.06.2020
+
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2015
+01.01.2021
+
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+AGS 2020/14-02
+AGS 2020/14-02
+AGS 2020/14-02
+AGS 2020/14-02
 AGS 2014/4-5
+AGS 2020/14-02
+
+19
+
+673.343
+Element
+§ 6 Abs. 1, Tabelle,
+"50'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"250'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"750'000.–" / "Prämie in
+Fr."
+§ 6 Abs. 1, Tabelle,
+"1'500'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"3'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"5'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"10'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"15'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"20'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"25'000'000.–" / "Prämie
+in Fr."
+§ 6 Abs. 1, Tabelle,
+"30'000'000.–" / "Prämie
+in Fr."
+
+20
+
+Beschluss
+18.06.2020
+
+Inkrafttreten
+01.01.2021
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
+
+18.06.2020
+
+01.01.2021
+
+geändert
+
+AGS 2020/14-02
