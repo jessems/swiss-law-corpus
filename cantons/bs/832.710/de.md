@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "832.710"
 title: "Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/4541/show_as_json"
+version: "2021-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/832.710/versions/5184/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3239"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung betreffend Ergänzungsleistungen und kantonale Beihilfen zur Alters-,
 
 (VELG)
 
-Vom 12. Dezember 1989 (Stand 1. Januar 2019)
+Vom 12. Dezember 1989 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -85,7 +85,7 @@ beschliesst:
 
 ###### § 10
 
-<sup>1</sup> Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf Fr. 385 pro Monat festgesetzt. \*
+<sup>1</sup> Der Betrag für persönliche Auslagen in Heimen und Spitälern wird auf Fr. 400 pro Monat festgesetzt. \*
 
 ## (I.)VII. Taxe für ambulante Pflege
 
@@ -99,15 +99,27 @@ beschliesst:
 
 - a) Alleinstehende
   -  ohne Kinder
-  -  1. und 2. Kind je
-  -  3. und 4. Kind je
-  -  5. und weitere Kinder je
+  -  1. und 2. Kind nach dem 11. Altersjahr je
+  -  3. und 4. Kind nach dem 11. Altersjahr je
+  -  5. und weitere Kinder nach dem 11. Altersjahr je
+  -  1. Kind vor dem 11. Altersjahr
+  -  2. Kind vor dem 11. Altersjahr
+  -  3. Kind vor dem 11. Altersjahr
+  -  4. Kind vor dem 11. Altersjahr
+  -  5. und weitere Kinder vor dem 11. Altersjahr je
 - b) Ehepaare und eingetragene Partnerschaften
   -  ohne Kinder
-  -  1. und 2. Kind je
-  -  3. und 4. Kind je
-  -  5. und weitere Kinder je
+  -  1. und 2. Kind nach dem 11. Altersjahr je
+  -  3. und 4. Kind nach dem 11. Altersjahr je
+  -  5. und weitere Kinder nach dem 11. Altersjahr je
+  -  1. Kind vor dem 11. Altersjahr
+  -  2. Kind vor dem 11. Altersjahr
+  -  3. Kind vor dem 11. Altersjahr
+  -  4. Kind vor dem 11. Altersjahr
+  -  5. und weitere Kinder vor dem 11. Altersjahr je
 - c) \* Waisen
+  -  nach dem 11. Altersjahr
+  -  vor dem 11. Altersjahr
 
 ## (I.)IX. Pflegebeihilfe
 
@@ -163,7 +175,7 @@ beschliesst:
 
 <sup>1</sup> Wer Anspruch auf Ergänzungsleistungen/Beihilfe erhebt, hat sich beim zuständigen Amt anzumelden und das Anmeldeformular zu unterzeichnen. Zur Anmeldung sind auch die in Art. 67 Abs. 1 AHVV[^4] genannten Personen und Stellen befugt.
 
-<sup>2</sup> Personen mit Wohnsitz in der Stadt Basel melden sich beim Amt für Sozialbeiträge an, Personen mit Wohnsitz in den Gemeinden Riehen oder Bettingen bei der Gemeindekanzlei Riehen. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> … \*
 
@@ -224,7 +236,6 @@ KB 30.12.1989
 | 18.12.2007 | 01.01.2008 | § 11 | aufgehoben | - |
 | 18.12.2007 | 01.01.2008 | § 13 | aufgehoben | - |
 | 18.12.2007 | 01.01.2008 | § 17 | eingefügt | - |
-| 18.12.2007 | 01.01.2008 | § 18 Abs. 2 | geändert | - |
 | 18.12.2007 | 01.01.2008 | § 19 | eingefügt | - |
 | 18.12.2007 | 01.01.2008 | § 22 | eingefügt | - |
 | 09.12.2008 | 01.01.2009 | § 6 | eingefügt | - |
@@ -241,21 +252,34 @@ KB 30.12.1989
 | 24.04.2018 | 01.05.2018 | § 5 Abs. 2 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 8 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 8 Abs. 2 | geändert | KB 07.11.2018 |
-| 24.04.2018 | 01.05.2018 | § 10 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 14 Abs. 4 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 14a Abs. 2 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 16 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 17 Abs. 1 | geändert | KB 07.11.2018 |
 | 24.04.2018 | 01.05.2018 | § 19 | aufgehoben | KB 07.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), aa) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ab) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ac) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. a), ad) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), ba) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bb) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bc) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. b), bd) | geändert | KB 24.11.2018 |
-| 20.11.2018 | 01.01.2019 | § 12 Abs. 1, lit. c) | geändert | KB 24.11.2018 |
+| 18.08.2020 | 01.01.2021 | § 10 Abs. 1 | geändert | KB 22.08.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), aa) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ab) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ac) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ad) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ae) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), af) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ag) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ah) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. a), ai) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), ba) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bb) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bc) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bd) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), be) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bf) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bg) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bh) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. b), bi) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. c) | geändert | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. c), ca) | eingefügt | KB 05.12.2020 |
+| 01.12.2020 | 01.01.2021 | § 12 Abs. 1, lit. c), cb) | eingefügt | KB 05.12.2020 |
+| 15.12.2020 | 01.01.2021 | § 18 Abs. 2 | aufgehoben | KB 06.01.2021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -286,18 +310,30 @@ KB 30.12.1989
 | § 8 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
 | § 8 Abs. 2 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
 | § 9 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
-| § 10 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
+| § 10 Abs. 1 | 18.08.2020 | 01.01.2021 | geändert | KB 22.08.2020 |
 | § 11 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | Titel (I.)VIII. | 20.12.2011 | 01.01.2012 | eingefügt | - |
-| § 12 Abs. 1, lit. a), aa) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. a), ab) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. a), ac) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. a), ad) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. b), ba) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. b), bb) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. b), bc) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. b), bd) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
-| § 12 Abs. 1, lit. c) | 20.11.2018 | 01.01.2019 | geändert | KB 24.11.2018 |
+| § 12 Abs. 1, lit. a), aa) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ab) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ac) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ad) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ae) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), af) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ag) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ah) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. a), ai) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), ba) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bb) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bc) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bd) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), be) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bf) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bg) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bh) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. b), bi) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. c) | 01.12.2020 | 01.01.2021 | geändert | KB 05.12.2020 |
+| § 12 Abs. 1, lit. c), ca) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
+| § 12 Abs. 1, lit. c), cb) | 01.12.2020 | 01.01.2021 | eingefügt | KB 05.12.2020 |
 | § 13 | 18.12.2007 | 01.01.2008 | aufgehoben | - |
 | § 14 Abs. 2, lit. b) | 04.05.1993 | 01.01.1993 | aufgehoben | - |
 | § 14 Abs. 2, lit. c) | 11.07.2006 | 10.12.2006 | geändert | - |
@@ -311,7 +347,7 @@ KB 30.12.1989
 | § 17 | 15.10.2002 | 01.01.2003 | Titel geändert | - |
 | § 17 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 | § 17 Abs. 1 | 24.04.2018 | 01.05.2018 | geändert | KB 07.11.2018 |
-| § 18 Abs. 2 | 18.12.2007 | 01.01.2008 | geändert | - |
+| § 18 Abs. 2 | 15.12.2020 | 01.01.2021 | aufgehoben | KB 06.01.2021 |
 | § 18 Abs. 3 | 15.10.2002 | 01.01.2003 | aufgehoben | - |
 | § 19 | 18.12.2007 | 01.01.2008 | eingefügt | - |
 | § 19 | 24.04.2018 | 01.05.2018 | aufgehoben | KB 07.11.2018 |
