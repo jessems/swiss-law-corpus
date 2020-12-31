@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "811.100"
-title: "Verordnung über die Ausübung und Beaufsichtigung der Gesundheitsberufe"
+title: "Verordnung über die Ausübung der Gesundheitsberufe"
 lang: "fr"
-version: "2020-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2573/show_as_json"
+version: "2021-01-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/811.100/versions/2774/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19419"
 format: "lexwork"
 ---
 
 811.100
 
-Ordonnance<br>sur l'exercice des professions de la santé et leur surveillance
+Ordonnance<br>sur l'exercice des professions de la santé \*
 
-du 18.03.2009 (état 01.03.2020)
+du 18.03.2009 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -21,20 +21,24 @@ vu les dispositions de la loi fédérale sur les professions médicales universi
 
 vu les dispositions de la loi fédérale sur les professions relevant du domaine de la psychologie du 18 mars 2011 (LPsy);
 
-vu les titres troisième, quatrième et onzième de la loi sur la santé du 14 février 2008 (LS);
+vu les dispositions de la loi fédérale sur les professions de la santé du 30 avril 2016 (LPSan);
 
-sur la proposition du Département de la santé, des affaires sociales et de l’énergie, \*
+vu les dispositions de la loi sur la santé du 12 mars 2020 (LS);
 
-ordonne:
+sur la proposition du département en charge de la santé, \*
+
+ordonne: [^1]
 
 # 1 Principes généraux
 
 ###### Art. 1 Liste des professions de la santé
 
-<sup>1</sup> Les professions de la santé comprennent:
+<sup>1</sup> Les professions de la santé soumises à autorisation comprennent: \*
 
-- a) les professions médicales au sens de la LPMéd à savoir: médecin, dentiste, chiropraticien, pharmacien;
-- b) \* les autres professions de la santé au sens de la LS à savoir: ambulancier, diététicienne, droguiste, ergothérapeute, hygiéniste dentaire, infirmière, logopédiste-orthophoniste, opticien, optométriste, ostéopathe, pédicure-podologue, physiothérapeute, psychologue-psychothérapeute, sage-femme.
+- a) \* les professions médicales au sens de la loi fédérale sur les professions médicales (LPMéd), à savoir: médecin, dentiste, chiropraticien, pharmacien;
+- b) \* les professions de la psychologie au sens de la loi fédérale sur les professions de la psychologie (LPsy), à savoir: psychologue-psychothérapeute;
+- c) \* les professions de la santé au sens de la loi fédérale sur les professions de la santé (LPSan), à savoir: infirmier, physiothérapeute, ostéopathe, ergothérapeute, sage-femme, diététicien, optométriste;
+- d) \* les autres professions de la santé au sens de la loi cantonale sur la santé (LS), à savoir: ambulancier, droguiste, hygiéniste dentaire, logopédiste-orthophoniste, naturopathe, opticien, pédicure-podologue.
 
 # 2 Exercice des professions de la santé
 
@@ -245,128 +249,57 @@ ordonne:
 
 <sup>2</sup> L’exigence prévue au précédent alinéa est impérative à partir du 1<sup>er</sup> janvier 2013.
 
+###### Art. 26b \* Naturopathes
+
+<sup>1</sup> L’autorisation de pratiquer en qualité de naturopathe est accordée aux personnes titulaires du diplôme fédéral de naturopathie. La dénomination professionnelle est protégée.
+
+<sup>2</sup> Le naturopathe ne peut fournir que les prestations pour lesquelles il a été dûment formé et possède l'expérience nécessaire.
+
+<sup>3</sup> Les naturopathes sont autorisés à poser des diagnostics individuels qui garantissent une application efficace des outils thérapeutiques de la médecine alternative.
+
+<sup>4</sup> Il est interdit aux naturopathes de délivrer des attestations et avis officiels relevant de la compétence des médecins, notamment les attestations d’incapacité de travail.
+
 ###### Art. 27 Psychologues-psychothérapeutes
 
-<sup>1</sup> L'autorisation de pratiquer comme psychologue-psychothérapeute à titre indépendant est délivrée par le département aux conditions fixées par la LPsy. \*
+<sup>1</sup> Tout professionnel de la psychologie au sens de la législation fédérale qui entend exercer une activité en tant que psychologue-psychothérapeute doit être au bénéfice d'une autorisation de pratique. La dénomination professionnelle est protégée. Le département est compétent pour délivrer les autorisations. \*
 
-<sup>2</sup> Le département peut désigner, au début de chaque période administrative, les membres d'une sous-commission de la commission de surveillance formée d'experts pour évaluer, sur demande du Service de la santé publique, la formation et l'expérience professionnelle des psychothérapeutes demandant une autorisation de pratique dans le canton. \*
+<sup>2</sup> Les psychologues-psychothérapeutes en formation postgrade doivent également être au bénéfice d’une autorisation de pratique pour exercer sous la surveillance et la responsabilité d'un psychologue-psychothérapeute ou d’un psychiatre dûment autorisé. Le département est compétent pour délivrer les autorisations. \*
 
-<sup>3</sup> Le département peut en outre consulter la sous-commission pour d'autres questions liées à l'exercice de la profession. \*
+<sup>3</sup> Le département peut déléguer la compétence de délivrer les autorisations de pratique à des institutions sanitaires avec mandat public. \*
 
-# 3 Surveillance des professions de la santé
+# 3 … \*
 
-## 3.1 Commission de surveillance
+## 3.1 … \*
 
-###### Art. 28 Commission
+###### Art. 28 \* …
 
-<sup>1</sup> La commission de surveillance est notamment chargée d’instruire des procédures disciplinaires à l’encontre des professionnels de la santé et de donner un préavis au département sur toute question touchant aux professions de la santé. Elle peut en outre rendre une décision quand la loi lui en donne le pouvoir.
+###### Art. 29 \* …
 
-<sup>2</sup> Le Conseil d’Etat nomme, au début de chaque période administrative, les membres de la commission de surveillance qui siègent dans la composition suivante:
+###### Art. 30 \* …
 
-- a) membres permanents:
-  -  trois représentants des professions médicales;
-  -  trois représentants des autres professions de la santé;
-  -  trois représentants des patients;
-  -  un juriste.
-- b) membre non permanent:
-  -  un professionnel exerçant la profession de la personne mise en cause.
+###### Art. 31 \* …
 
-<sup>3</sup> Il désigne, parmi les membres permanents, le président de la commission de surveillance qui doit être juriste. Il nomme en outre un suppléant pour chaque membre permanent.
+###### Art. 32 \* …
 
-<sup>4</sup> La commission de surveillance s’organise elle-même. Le secrétariat est assuré par un juriste de langue française et un juriste de langue allemande qui ne font pas partie de la commission.
+## 3.2 … \*
 
-<sup>5</sup> Le Conseil d’Etat peut lui rattacher une ou plusieurs sous-commissions, en vue de remplir des tâches spécifiques.
+###### Art. 33 \* …
 
-###### Art. 29 Attributions
+###### Art. 34 \* …
 
-<sup>1</sup> La commission de surveillance est compétente notamment pour:
+###### Art. 35 \* …
 
-- a) traiter des plaintes relatives à un comportement professionnel incorrect;
-- b) traiter des plaintes relatives à une violation des droits des patients;
-- c) traiter des conflits entre professionnels de la santé, dans la mesure où ils ne relèvent pas d'une autre instance ou des associations professionnelles;
-- d) préaviser le refus, le retrait ou la limitation d'une autorisation de pratique;
-- e) définir les usages admissibles en matière de publicité et de parrainage de manifestations;
-- f) reconnaître des diplômes et l'équivalence des titres de spécialiste, quand aucune autre instance n'est compétente;
-- g) prendre en charge les dossiers médicaux d'un praticien qui décède ou qui n'est plus en mesure de les conserver;
-- h) décider de la levée de mesures de contrainte.
+###### Art. 36 \* …
 
-<sup>2</sup> Elle peut être amenée en outre à examiner, à la demande du département, toute autre question relative à la surveillance des professions de la santé.
+###### Art. 37 \* …
 
-###### Art. 30 Secret de fonction
+###### Art. 38 \* …
 
-<sup>1</sup> Les membres de la commission de surveillance et leurs suppléants sont tenus d’observer le secret sur les faits dont ils ont connaissance dans le cadre des activités de la commission.
+###### Art. 39 \* …
 
-###### Art. 31 Séance plénière
+###### Art. 40 \* …
 
-<sup>1</sup> Les membres permanents, les membres non permanents ainsi que leurs suppléants se réunissent une fois par année pour rendre un rapport d’activité au Conseil d’Etat et examiner toute question relative à la surveillance des professions de la santé ou au fonctionnement de la commission.
-
-###### Art. 32 Financement
-
-<sup>1</sup> Le département garantit le déficit de la commission de surveillance pour les frais liés à l’exécution de la présente ordonnance. Il précise les modalités de financement de la commission de surveillance, s’agissant notamment de l’indemnisation des membres et de la rémunération des experts.
-
-<sup>2</sup> Demeure réservé l’article 49 pour les émoluments, frais et dépens.
-
-## 3.2 Procédure devant la commission de surveillance
-
-###### Art. 33 Saisine
-
-<sup>1</sup> La commission de surveillance peut agir à la demande du département, d’office, sur plainte ou sur dénonciation écrite, même pour les violations éventuelles des droits des patients.
-
-###### Art. 34 Délais
-
-<sup>1</sup> Les délais de prescription prévus à l’article 46 LPMéd sont applicables à la poursuite disciplinaire relevant de la surveillance des professions de la santé.
-
-###### Art. 35 Plaintes infondées
-
-<sup>1</sup> La commission de surveillance peut refuser d’entrer en matière sur des plaintes ou des dénonciations manifestement infondées.
-
-<sup>2</sup> Elle en informe alors le département et les parties concernées.
-
-###### Art. 36 Relations avec le médiateur
-
-<sup>1</sup> Si la commission de surveillance estime qu’un cas se prêterait bien à une médiation, elle propose au plaignant de s’adresser préalablement au médiateur.
-
-<sup>2</sup> Si le plaignant accepte la voie de la médiation, la plainte est transmise au médiateur.
-
-###### Art. 37 Instruction
-
-<sup>1</sup> L’instruction, si elle est nécessaire, est menée par une délégation de la commission de surveillance. Le président décide de la composition de la délégation en fonction des circonstances.
-
-<sup>2</sup> L’affaire est ensuite examinée par la commission, qui délibère valablement si cinq de ses membres sont présents.
-
-###### Art. 38 Qualité de partie
-
-<sup>1</sup> Dans les causes portant sur la levée de mesures de contrainte ou sur une allégation de violation d’un droit reconnu aux patients, le plaignant et le professionnel mis en cause ont qualité de partie.
-
-<sup>2</sup> S’il faut sauvegarder d’importants intérêts publics ou privés, l’audition des parties ou des témoins peut se dérouler en l’absence de la partie adverse. Cette dernière a alors la possibilité de prendre connaissance du procès-verbal d’audition.
-
-<sup>3</sup> Dans les autres procédures, seul le professionnel concerné a qualité de partie.
-
-<sup>4</sup> Lorsqu’une affaire a trait à un éventuel comportement professionnel incorrect, le plaignant ou, si la commission de surveillance l’estime opportun, le dénonciateur est informé brièvement du déroulement et de l’issue de la procédure.
-
-###### Art. 39 Préavis
-
-<sup>1</sup> La commission de surveillance adopte ses préavis à la majorité des membres présents; en cas d'égalité, le président a voix prépondérante.
-
-<sup>2</sup> Le préavis à l'intention du département contient une proposition de classement ou de sanction s’il s’agit d’une procédure concernant un comportement professionnel incorrect, une violation d’un droit reconnu aux patients ou une affaire de publicité.
-
-<sup>3</sup> Si la commission a été saisie par le département pour examiner l’opportunité de refuser, de retirer ou de limiter une autorisation de pratique, le préavis présente la détermination de la commission sur cette question.
-
-<sup>4</sup> De même, lorsque la commission est appelée à se pencher sur la reconnaissance d’un diplôme ou l’équivalence d’un titre de spécialiste, le préavis contient son appréciation à ce propos.
-
-###### Art. 40 Décisions
-
-<sup>1</sup> La commission de surveillance rend ses décisions à la majorité des membres présents; en cas d'égalité, le président a voix prépondérante.
-
-<sup>2</sup> Elle se prononce sans délai sur les demandes de levée des mesures de contrainte.
-
-<sup>3</sup> Pour les cas de peu de gravité au sens de l’article 82 alinéa 3 LS, la commission peut prononcer elle-même les sanctions prévues par la loi.
-
-<sup>4</sup> Les décisions de la commission peuvent faire l’objet d’un recours auprès du département.
-
-###### Art. 41 LPJA
-
-<sup>1</sup> Pour le surplus, la commission procède conformément aux dispositions de la loi sur la procédure et la juridiction administratives du 6 octobre 1976 (LPJA).
+###### Art. 41 \* …
 
 ## 3.3 … \*
 
@@ -386,21 +319,7 @@ ordonne:
 
 # 4 Dispositions transitoires et finales
 
-###### Art. 49 Emoluments, frais et dépens
-
-<sup>1</sup> Les prestations que le département ou que la commission de surveillance, ses sous-commissions et le(s) médiateur(s) fournissent en application de la présente ordonnance, notamment pour la délivrance d’autorisations et autres décisions, pour des inspections et des contrôles ainsi que les frais occasionnés par une procédure et les dépens peuvent faire l’objet d’un émolument dont le montant est fixé par le Conseil d’Etat par voie d'arrêté sous réserve de l’alinéa 2.
-
-<sup>2</sup> Les causes instruites par la commission de surveillance concernant d'éventuelles violations des droits des patients sont gratuites pour les patients, sous réserve de témérité ou de légèreté. \*
-
-<sup>3</sup> Pour les professionnels de la santé, l'émolument perçu pour les décisions rendues sur instruction de la commission est fixé en fonction de l'ampleur et de la difficulté des causes: \*
-
-- a) jusqu'à 500 francs pour les causes simples;
-- b) 500 à 1'000 francs pour les causes ordinaires;
-- c) 1'000 à 2'000 francs pour les causes complexes.
-
-Les frais d'expertises s'ajoutent à l'émolument.
-
-<sup>4</sup> Aucun émolument n'est perçu lorsqu'aucune violation des devoirs professionnels n'est retenue. \*
+###### Art. 49 \* …
 
 ###### Art. 50 Dispositions abrogatoires
 
@@ -415,6 +334,14 @@ Les frais d'expertises s'ajoutent à l'émolument.
 <sup>1</sup> Le département est chargé de l’application de la présente ordonnance.
 
 <sup>2</sup> Celle-ci sera publiée au Bulletin officiel pour entrer en vigueur en même temps que la loi sur la santé du 14 février 2008.
+
+# T1 Disposition transitoire de la modification du 16.06.2020 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Dans un délai de six mois à compter de l'entrée en vigueur de l’article 26b, les personnes exerçant la naturopathie qui répondent aux exigences de l’article 26b alinéa 1 doivent s’annoncer; elles doivent présenter une demande d'autorisation d'exercer dans un délai de douze mois.
+
+<sup>2</sup> Dans un délai de six mois à compter de l'entrée en vigueur de l’article 26b, les personnes exerçant la naturopathie qui ne répondent pas aux exigences de l’article 26b alinéa 1 doivent modifier leur appellation de manière à exclure toute confusion avec les naturopathes.
 
 RCV BO/Abl. 18/2009
 
@@ -447,15 +374,55 @@ RCV BO/Abl. 18/2009
 | 25.10.2017 | 01.01.2018 | Art. 49 al. 4 | introduit | BO/Abl. 44/2017 |
 | 08.08.2018 | 01.10.2018 | Art. 16a | introduit | BO/Abl. 33/2018 |
 | 20.11.2019 | 01.03.2020 | Art. 26 al. 4 | modifié | RO/AGS 2019-104 |
+| 16.06.2020 | 01.01.2021 | Préambule | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 1 al. 1 | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, a) | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, b) | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, c) | introduit | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 1 al. 1, d) | introduit | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 26b | introduit | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 27 al. 1 | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 27 al. 2 | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. 27 al. 3 | modifié | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Titre T1 | introduit | RO/AGS 2020-046 |
+| 16.06.2020 | 01.01.2021 | Art. T1-1 | introduit | RO/AGS 2020-046 |
+| 25.11.2020 | 01.01.2021 | Titre de l'acte législatif | modifié | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Préambule | modifié | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Titre 3 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Titre 3.1 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 28 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 29 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 30 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 31 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 32 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Titre 3.2 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 33 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 34 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 35 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 36 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 37 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 38 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 39 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 40 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 41 | abrogé | RO/AGS 2020-117 |
+| 25.11.2020 | 01.01.2021 | Art. 49 | abrogé | RO/AGS 2020-117 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 18.03.2009 | 01.07.2009 | première version | BO/Abl. 18/2009 |
+| Titre de l'acte législatif | 25.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-117 |
 | Préambule | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Préambule | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
+| Préambule | 25.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-117 |
+| Art. 1 al. 1 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
+| Art. 1 al. 1, a) | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
 | Art. 1 al. 1, b) | 16.12.2010 | 01.01.2011 | modifié | BO/Abl. 2/2011 |
 | Art. 1 al. 1, b) | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 1 al. 1, b) | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
+| Art. 1 al. 1, c) | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
+| Art. 1 al. 1, d) | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
 | Art. 11 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
 | Art. 16a | 08.08.2018 | 01.10.2018 | introduit | BO/Abl. 33/2018 |
 | Art. 21 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
@@ -463,9 +430,30 @@ RCV BO/Abl. 18/2009
 | Art. 26 | 18.12.2013 | 01.01.2014 | révisé totalement | BO/Abl. 52/2013 |
 | Art. 26 al. 4 | 20.11.2019 | 01.03.2020 | modifié | RO/AGS 2019-104 |
 | Art. 26a | 16.12.2010 | 01.01.2011 | introduit | BO/Abl. 2/2011 |
+| Art. 26b | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
 | Art. 27 al. 1 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 27 al. 1 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
 | Art. 27 al. 2 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 27 al. 2 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
 | Art. 27 al. 3 | 18.12.2013 | 01.01.2014 | modifié | BO/Abl. 52/2013 |
+| Art. 27 al. 3 | 16.06.2020 | 01.01.2021 | modifié | RO/AGS 2020-046 |
+| Titre 3 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Titre 3.1 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 28 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 29 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 30 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 31 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 32 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Titre 3.2 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 33 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 34 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 35 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 36 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 37 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 38 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 39 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 40 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
+| Art. 41 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
 | Titre 3.3 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
 | Art. 42 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
 | Art. 43 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
@@ -474,6 +462,11 @@ RCV BO/Abl. 18/2009
 | Art. 46 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
 | Art. 47 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
 | Art. 48 | 23.08.2017 | 01.01.2018 | abrogé | BO/Abl. 47/2017 |
+| Art. 49 | 25.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-117 |
 | Art. 49 al. 2 | 25.10.2017 | 01.01.2018 | modifié | BO/Abl. 44/2017 |
 | Art. 49 al. 3 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
 | Art. 49 al. 4 | 25.10.2017 | 01.01.2018 | introduit | BO/Abl. 44/2017 |
+| Titre T1 | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
+| Art. T1-1 | 16.06.2020 | 01.01.2021 | introduit | RO/AGS 2020-046 |
+
+[^1]: Dans la présente ordonnance, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
