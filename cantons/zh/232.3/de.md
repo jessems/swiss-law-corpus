@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "232.3"
 title: "Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/133861/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193130/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23896"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ A. Kindes- und Erwachsenenschutzkreise
 das Gebiet einer oder mehrerer politischer Gemeinden, die in der
 Regel im gleichen Bezirk liegen.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 1
 
@@ -122,7 +122,7 @@ keine Weisungen gebunden.
 sich regelmässig weiter.
 2 Die Aufsichtsbehörde gemäss § 13 sorgt für Weiterbildungsangebote. Der Kanton trägt die Kosten.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 3
 
@@ -224,7 +224,7 @@ Wohnsitz hat.
 2 Kommt die betroffene Person nachträglich in günstige wirtschaftliche Verhältnisse, kann die Gemeinde sie zur Nachzahlung der Kosten
 verpflichten.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 5
 
@@ -316,7 +316,7 @@ der Zuständigkeit für die Entlassung aus der Einrichtung.
 3 Beruht die Unterbringung auf einem Entscheid der KESB, teilt
 ihr die ärztliche Leitung der Einrichtung die Verlegung mit.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 7
 
@@ -424,7 +424,7 @@ Massnahmen.
 2 Sie hebt diese auf, wenn
 a. ihr Zweck erreicht ist oder nicht erreicht werden kann,
 b. eine fürsorgerische Unterbringung notwendig ist.
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 9
 
@@ -517,7 +517,7 @@ l. Feststellung der Wirksamkeit, Auslegung und Ergänzung des Vorsorgeauftrags s
 beauftragten Person (Art. 363, 364 und 366 ZGB),
 m. Prüfung der Kündigung des Vorsorgeauftrags (Art. 367 ZGB),
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 11
 
@@ -613,7 +613,7 @@ Fachperson übertragen werden.
 4 Aus wichtigen Gründen kann die betroffene Person die Anhörung
 durch das Kollegium verlangen.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 13
 
@@ -726,7 +726,7 @@ ZGB)
 tungen gemäss Art. 439 Abs. 1 ZGB ist das Einzelgericht am Ort der
 Einrichtung zuständig.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 15
 
@@ -808,12 +808,7 @@ Recht
 Abs. 1 sinngemäss anwendbar.
 
 7. Abschnitt: Weitere Bestimmungen
-§ 74. 1 Die KESB kann in hängigen Verfahren durch direkten Zugriff auf
-elektronischen Zugriff folgende Personendaten von den kommunalen Daten der
-Einwohnerregistern erheben: Name, Vorname, Geburtsdatum, Heimat- Einwohnerkontrolle
-ort, Geschlecht, Zivilstand, Adresse, Beruf, Datum und Herkunftsort
-bei Zuzug sowie Datum und Zielort bei Wegzug.
-2 Der Regierungsrat regelt die Beschränkung der Zahl der Zugriffsberechtigten, den Schutz des Zugriffs und sorgt für dessen Protokollierung.
+§ 74.23
 § 74 a.18 Die Kindes- und Erwachsenenschutzbehörden melden Amtliche
 Regelungen betreffend die elterliche Sorge über minderjährige Perso- Meldepflichten
 nen unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen der
@@ -835,23 +830,20 @@ Gemeinden
 § 3 Abs. 1 Satz 2,
 b. die Erweiterung bestehender Zweckverbandsstatuten um den
 Zweck der Schaffung einer gemeinsamen KESB.
+§ 78.3 1 Für längstens fünf Jahre ab Inkrafttreten dieses Gesetzes Voraussetzungen
+dürfen Personen ohne Ausbildungsabschluss gemäss § 6 Abs. 2 als Mit- für Mitglieder
+Ersatzglieder und Ersatzmitglieder der KESB ernannt werden. Die Personen und
+mitglieder
+müssen eine mindestens fünfjährige Tätigkeit im Bereich des Kindesund Erwachsenenschutzrechts nachweisen.
+2 § 9 Abs. 1 bleibt vorbehalten.
 
-1. 1. 20 - 107
+1. 1. 21 - 111
 
 17
 
 232.3
 
 EG KESR
-
-Voraussetzungen
-für Mitglieder
-und Ersatzmitglieder
-
-§ 78.3 1 Für längstens fünf Jahre ab Inkrafttreten dieses Gesetzes
-dürfen Personen ohne Ausbildungsabschluss gemäss § 6 Abs. 2 als Mitglieder und Ersatzmitglieder der KESB ernannt werden. Die Personen
-müssen eine mindestens fünfjährige Tätigkeit im Bereich des Kindesund Erwachsenenschutzrechts nachweisen.
-2 § 9 Abs. 1 bleibt vorbehalten.
 
 Sitz der KESB
 gemäss Art. 25
@@ -910,7 +902,6 @@ EG KESR
 
 Eingefügt durch Gesetz über das Meldewesen und die Einwohnerregister vom
 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2016.
-§ 74 wird auf den 1. Januar 2021 aufgehoben.
 19 Eingefügt durch G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
 seit 1. März 2017.
 20 Fassung gemäss G vom 25. April 2016 (OS 72, 13; ABl 2014-05-30). In Kraft
@@ -918,7 +909,9 @@ seit 1. März 2017.
 21 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 22 Fassung gemäss G vom 26. Februar 2018 (OS 74, 513; ABl 2017-06-30). In Kraft
 seit 1. November 2019.
-1. 1. 20 - 107
+23 Aufgehoben durch Gesetz über das Meldewesen und die Einwohnerregister
+vom 11. Mai 2015 (OS 70, 407; ABl 2014-10-31). In Kraft seit 1. Januar 2021.
+1. 1. 21 - 111
 
 19
 
