@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "831.0.11"
 title: "Ausführungsreglement zum Sozialhilfegesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/23986/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/220433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5404"
 format: "pdf"
 ---
 
 831.0.11
 Ausführungsreglement zum Sozialhilfegesetz (ARSHG)
-vom 30.11.1999 (Fassung in Kraft getreten am 01.08.2012)
+vom 30.11.1999 (Fassung in Kraft getreten am 01.01.2021)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Sozialhilfegesetz vom 14. November 1991 (SHG);
@@ -23,7 +23,9 @@ Art. 1
 Eigene Mittel (Art. 3 SHG)
 1
 Als eigene Mittel gelten insbesondere das Nettoerwerbseinkommen, die
-Leistungen der Sozialversicherungen, die familienrechtlichen Unterhaltsund Unterstützungsbeiträge sowie das Vermögen und die daraus stammenden Einkünfte.
+Leistungen der Sozialversicherungen, die familienrechtlichen Unterhalts- und
+Unterstützungsbeiträge sowie das Vermögen und die daraus stammenden
+Einkünfte.
 2
 Unter dem Nettoerwerbseinkommen ist das Einkommen nach Abzug der
 Soziallasten zu verstehen.
@@ -34,15 +36,13 @@ Mit der sozialen Eingliederungsmassnahme sollen die folgenden Ziele
 gemeinsam erreicht werden:
 a) Stärkung der sozialen Kompetenzen: persönliche Kompetenzen, Beziehungsfähigkeit und Anpassungsfähigkeit;
 b) Entwicklung von Sozialbeziehungen, die es der Person ermöglichen,
-mit ihrem aktiven Beitrag wieder am Austausch in der Gesellschaft
-teilzuhaben.
+mit ihrem aktiven Beitrag wieder am Austausch in der Gesellschaft teilzuhaben.
 2
 Die sozialen Eingliederungsmassnahmen verteilen sich auf sechs Kategorien:
 a) Ausbildung;
 b) persönliche Entwicklung;
 c) Entwicklung des persönlichen Wohlbefindens;
 d) gemeinschaftliche Tätigkeiten;
-
 1
 
 831.0.11
@@ -53,16 +53,16 @@ e) aktive Beteiligung am sozialen Austausch;
 f)
 für die Gesellschaft nützlich sein.
 3
-Das von der Direktion für Gesundheit und Soziales (die Direktion) erlassene Konzept für die sozialen Eingliederungsmassnahmen bestimmt den Rahmen für die konkrete Umsetzung der Massnahmen nach Absatz 2.
+Das von der Direktion für Gesundheit und Soziales (die Direktion) erlassene
+Konzept für die sozialen Eingliederungsmassnahmen bestimmt den Rahmen
+für die konkrete Umsetzung der Massnahmen nach Absatz 2.
 Art. 3
 Eingliederungsvertrag (Art. 4a SHG)
 1
-Das Projekt für die soziale Eingliederung wird vom Sozialdienst und der
-bedürftigen Person gemeinsam bestimmt. Diese kann selber ein Eingliede rungsprojekt vorschlagen.
+Das Projekt für die soziale Eingliederung wird vom Sozialdienst und der bedürftigen Person gemeinsam bestimmt. Diese kann selber ein Eingliederungsprojekt vorschlagen.
 2
 Bei der Bestimmung der Fähigkeiten und Möglichkeiten der bedürftigen
-Person sind namentlich ihre persönliche und familiäre Situation, ihre
-Berufsausbildung, ihr Alter und ihr Gesundheitszustand zu berücksichtigen.
+Person sind namentlich ihre persönliche und familiäre Situation, ihre Berufsausbildung, ihr Alter und ihr Gesundheitszustand zu berücksichtigen.
 3
 Neben der als Gegenleistung anerkannten Eingliederungsmassnahme nennt
 der Vertrag das Projekt und die zu seiner Umsetzung vorgesehenen Mittel,
@@ -79,11 +79,11 @@ Art. 5
 Art. 6
 Wohnsitzwechsel (Art. 9a SHG)
 1
-Der Entscheid der neuen Sozialkommission wird der vorherigen Sozialkommission mit Angabe der Rechtsmittel gemeldet. Beizulegen ist eine
-Sozialhilfeanzeige. Die Mitteilung des Entscheids nach Artikel 26 SHG
-bleibt vorbehalten.
+Der Entscheid der neuen Sozialkommission wird der vorherigen Sozialkommission mit Angabe der Rechtsmittel gemeldet. Beizulegen ist eine Sozialhilfeanzeige. Die Mitteilung des Entscheids nach Artikel 26 SHG bleibt vorbehalten.
 2
-Die materielle Hilfe wird dem vorherigen Sozialdienst innert sechzig Tagen nach Ablauf jedes Kalenderquartals in Rechnung gestellt. Die Rechnung wird innert einem Monat beglichen.
+Die materielle Hilfe wird dem vorherigen Sozialdienst innert sechzig Tagen
+nach Ablauf jedes Kalenderquartals in Rechnung gestellt. Die Rechnung wird
+innert einem Monat beglichen.
 3
 Aufgrund der Verteilung nach Artikel 34 Abs. 1 SHG hat der vorherige
 Sozialdienst die materielle Hilfe nicht zu vergüten, wenn es sich um einen
@@ -98,8 +98,8 @@ Sozialhilfe – R
 Art. 7
 Qualifiziertes Personal (Art. 18 Abs. 1 SHG)
 1
-Als qualifiziert gelten Personen mit einem anerkannten Diplom in Sozialarbeit oder mit einer Ausbildung beziehungsweise Berufserfahrung, die von
-der Direktion als gleichwertig anerkannt werden.
+Als qualifiziert gelten Personen mit einem anerkannten Diplom in Sozialarbeit oder mit einer Ausbildung beziehungsweise Berufserfahrung, die von der
+Direktion als gleichwertig anerkannt werden.
 Art. 8
 Materielle Hilfe (Art. 18 Abs. 2 Bst. b SHG)
 1
@@ -111,8 +111,8 @@ Art. 9
 Sozialhilfeanzeigen (Art. 18 Abs. 2 Bst. d SHG)
 1
 Die Sozialhilfeanzeigen müssen dem Kantonalen Sozialamt in der vom
-Bundesrecht oder von internationalen Vereinbarungen vorgeschriebenen
-Frist amtlich bekannt gemacht werden.
+Bundesrecht oder von internationalen Vereinbarungen vorgeschriebenen Frist
+amtlich bekannt gemacht werden.
 Art. 10
 
 Abrechnung über die materielle Hilfe (Art. 18 Abs. 2 Bst. e
@@ -152,7 +152,7 @@ Sozialhilfe – R
 Art. 14
 Sozialkommission – Zusammensetzung (Art. 19 SHG)
 1
-Die Mitglieder der Sozialkommission sind aus den verschiedenen politi schen, wirtschaftlichen und sozialen Kreisen zu wählen.
+Die Mitglieder der Sozialkommission sind aus den verschiedenen politischen, wirtschaftlichen und sozialen Kreisen zu wählen.
 2
 Eine Vertreterin oder ein Vertreter des Kantonalen Sozialamtes kann mit
 beratender Stimme an den Sitzungen der Sozialkommission teilnehmen.
@@ -179,11 +179,11 @@ Art. 17
 Verzeichnis der Eingliederungsmassnahmen (Art. 22 Abs. 1
 SHG)
 1
-Zusätzlich zum Konzept der Massnahmen zur sozialen Eingliederung
-übermittelt die Direktion den Sozialdiensten und interessierten Kreisen ein
-Verzeichnis von Eingliederungsmassnahmen.
+Zusätzlich zum Konzept der Massnahmen zur sozialen Eingliederung übermittelt die Direktion den Sozialdiensten und interessierten Kreisen ein Verzeichnis von Eingliederungsmassnahmen.
 2
-Die Sozialdienste, die Organisatoren der Massnahmen und die interessier ten Kreise unterbreiten ihre Vorschläge für soziale Eingliederungsmassnah men dem Kantonalen Sozialamt zur Genehmigung.
+Die Sozialdienste, die Organisatoren der Massnahmen und die interessierten
+Kreise unterbreiten ihre Vorschläge für soziale Eingliederungsmassnahmen
+dem Kantonalen Sozialamt zur Genehmigung.
 Art. 18
 Rückerstattung (Art. 20 und 30 SHG)
 1
@@ -200,9 +200,9 @@ zuständigen Amtsstelle eine retroaktive Rentenauszahlung zu seinen Gunsten.
 831.0.11
 
 Sozialhilfe – R
-3
 
-Die zurückbezahlten materiellen Hilfeleistungen sind Bestandteil der Aufstellungen nach Artikel 10 dieses Reglements, die dem Kantonalen Sozial amt vorgelegt werden.
+Die zurückbezahlten materiellen Hilfeleistungen sind Bestandteil der Aufstellungen nach Artikel 10 dieses Reglements, die dem Kantonalen Sozialamt
+vorgelegt werden.
 4
 Die zurückbezahlten materiellen Hilfeleistungen werden dem Kanton und
 den Gemeinden im Verhältnis zu den ausgerichteten Beträgen und gemäss
@@ -210,14 +210,18 @@ der Kostenverteilung nach den Artikeln 32 ff. SHG gutgeschrieben.
 5
 Wenn nötig nimmt das Kantonale Sozialamt die Aufteilung nach den Artikeln 32 ff. vor; dabei berücksichtigt es den Zeitpunkt oder den Zeitraum, für
 den die materiellen Hilfeleistungen gewährt wurden.
+3
+
 Art. 19
 Kostenaufteilung unter den Gemeinden (Art. 34 Abs. 1 SHG)
 1
 Unter Vorbehalt des Abzugs der finanziellen Beteiligung des Staates wird
 der zu Lasten aller Gemeinden des Bezirks gehende Anteil an den Ausgaben
-nach Artikel 32a Bst. b, c und d pro Kalenderjahr vom Kantonalen Sozialamt wie folgt bestimmt:
-a) Die Kosten der Personalschulung für die Umsetzung des Konzeptes
-der sozialen Eingliederungsmassnahmen werden im Verhältnis zur Anzahl Vollzeitstellen der Sozialdienste jedes Bezirks aufgeteilt.
+nach Artikel 32a Bst. b, c und d pro Kalenderjahr vom Kantonalen Sozialamt
+wie folgt bestimmt:
+a) Die Kosten der Personalschulung für die Umsetzung des Konzeptes der
+sozialen Eingliederungsmassnahmen werden im Verhältnis zur Anzahl
+Vollzeitstellen der Sozialdienste jedes Bezirks aufgeteilt.
 b) Die Kosten der Beurteilung nach Artikel 22a Abs. 3 SHG werden im
 Verhältnis zur Anzahl der sozialen Eingliederungsmassnahmen aufgeteilt, die während der Beurteilungsperiode in jedem Bezirk eingeführt
 wurden.
@@ -227,29 +231,68 @@ Bezirk aufgeteilt.
 Art. 20
 Aufteilung nach Bezirk (Art. 34 Abs. 2 SHG)
 1
-Für die Aufteilung unter allen Gemeinden des Bezirks ist der Zeitpunkt
-oder der Zeitraum massgeblich, in dem die Leistungen nach den Artikeln 32
-und 32a SHG gewährt wurden.
+Für die Aufteilung unter allen Gemeinden des Bezirks ist der Zeitpunkt oder
+der Zeitraum massgeblich, in dem die Leistungen nach den Artikeln 32 und
+32a SHG gewährt wurden.
 Art. 21
 Betriebskosten (Art. 34a SHG)
 1
 Als Betriebskosten der Sozialdienste gelten auch die Personalkosten.
-Art. 22
-Aufhebung bisherigen Rechts
+Art. 21a Bericht über die soziale Situation und die Armut
 1
-Das Ausführungsreglement vom 20. September 1993 zum Sozialhilfegesetz (SGF 831.0.11) wird aufgehoben.
-Art. 23
-Inkrafttreten und Veröffentlichung
-1
-Dieses Reglement tritt am 1. Januar 2000 in Kraft.
+Die Daten, die von den Stellen nach Artikel 34d Abs. 1 SHG zu übermitteln
+sind, werden in Anhang 1 dieses Reglements aufgezählt.
+
 5
 
 831.0.11
 
 Sozialhilfe – R
+
+Im Einvernehmen mit den anderen betroffenen Stellen legt das Kantonale
+Sozialamt die Referenzperioden und Fristen für die Übermittlung der Daten
+fest. Die Zusammenarbeit kann in einer Vereinbarung zwischen den betroffenen Stellen spezifiziert werden.
+3
+Die Datenübermittlung zur Erarbeitung des Berichts findet in Absprache mit
+dem Amt für Informatik und Telekommunikation über angemessene technische und organisatorische Massnahmen statt, welche die Datensicherheit
+gewährleisten (Verfügbarkeit, Integrität und Vertraulichkeit). Die Daten werden in Datenspeichern bearbeitet und aufbewahrt, deren Zugänge über
+Schnittstellen geschützt und auditierbar sind.
+4
+Das Amt für Statistik ernennt die Mitarbeiterinnen und Mitarbeiter, die im
+Amt zur Datenbearbeitung befugt sind. Sie unterliegen für Steuerdaten im
+eigentlichen Sinne dem Steuergeheimnis.
+5
+Die Datennutzung betrifft die Erarbeitung des Berichts.
 2
 
-Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessamm lung aufgenommen.
+Art. 22
+Aufhebung bisherigen Rechts
+1
+Das Ausführungsreglement vom 20. September 1993 zum Sozialhilfegesetz
+(SGF 831.0.11) wird aufgehoben.
+Art. 23
+Inkrafttreten und Veröffentlichung
+1
+Dieses Reglement tritt am 1. Januar 2000 in Kraft.
+2
+Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung
+aufgenommen.
+A1
+
+ANHANG 1 – Daten, die für den Bericht über die soziale Situation
+und die Armut zu übermitteln sind (Art. 21a)
+
+Art. A1-1 Daten des Amts für Bevölkerung und Migration
+1
+Das Amt für Bevölkerung und Migration übermittelt folgende Daten (FriPers-Daten):
+1.
+Name, Nachname, amtlicher Name, Name in ausländischem Pass, Ledigname, Allianzname, Aliasname, anderer Name
+2.
+Vorname, Rufname
+3.
+Demografische Daten: Geburtsdatum und Geburtsort, Geschlecht, Zivilstand, Todesdatum, Zivilstandsereignis
+4.
+Staatsangehörigkeit
 
 6
 
@@ -257,6 +300,165 @@ Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessamm lung aufge
 
 Sozialhilfe – R
 
+5.
+
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+
+Meldeverhältnis: Meldegemeinde, Meldeverhältnis, Wegzugsdatum
+und Zielort, Zuzugsdatum und Herkunftsort, Nebenwohnsitz bei Meldeverhältnis Hauptwohnsitz und Hauptwohnsicht bei Meldeverhältnis
+Nebenwohnsitz
+Adresse und Haushalt: Zustelladresse, Wohnadresse, Gebäudeidentifikator, Wohnungsidentifikator, Haushaltsart, Umzugsdatum
+Weitere Merkmale: Korrespondenzsprache, Haushaltsnummer, Konfessionszugehörigkeit, Muttersprache
+Identität der Ehegattin oder des Ehegatten oder der eingetragenen Partnerin/des eingetragenen Partners: Name, Vorname, Geburtsdatum, Geschlecht
+Identität der minderjährigen Kinder: Vorname, Geburtsdatum und Geburtsort, Geschlecht
+AHV-Versichertennummer
+Abstammung: Name und Vorname des Vaters, Name und Vorname der
+Mutter
+Heimatort oder Ausländerkategorie
+
+Art. A1-2 Daten des Kantonalen Sozialamts
+1
+Das Kantonale Sozialamt übermittelt folgende Daten (Sozialhilfe):
+1.
+Name
+2.
+Vorname
+3.
+Geburtsdatum
+4.
+Aktenheftnummer SHG
+5.
+Wohngemeinde
+6.
+Geschlecht
+7.
+AHV-Versichertennummer
+8.
+Zivilstand
+9.
+Staatsangehörigkeit
+10. Art der Aufenthaltsbewilligung
+11. Gesamtbetrag Sozialhilfe
+Art. A1-3 Daten der Kantonalen Sozialversicherungsanstalt
+1
+Die Kantonale Sozialversicherungsanstalt übermittelt folgende Daten (Daten bezüglich AHV/IV-Ergänzungsleistungen):
+1.
+AHV-Versichertennummer
+7
+
+831.0.11
+
+Sozialhilfe – R
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Name
+Vorname
+Geburtsdatum (Monat/Jahr)
+Rentenart
+Datum Beginn Ergänzungsleistungen
+Gemeinde des zivilrechtlichen Wohnsitzes
+Betrag der Ergänzungsleistung einschliesslich Prämienpauschale Krankenversicherung
+Heim (bei Heimaufenthalt)
+
+Art. A1-4 Daten des Amts für Ausbildungsbeiträge
+1
+Das Amt für Ausbildungsbeiträge übermittelt folgende Daten:
+1.
+Wohnsitz Ausland
+2.
+Geburtsdatum
+3.
+Studienstufe
+4.
+Erstausbildung
+5.
+Identifikator der Ausbildung
+6.
+Ausbildungsstufe
+7.
+Ausbildungsort
+8.
+Typ des Identifikators der Bildungsinstitution
+9.
+Code der Bildungsinstitution
+10. Identifikator der Bildungsinstitution
+11. Name der Bildungsinstitution
+12. Berufsmaturität während der beruflichen Grundbildung
+13. Staatsangehörigkeit
+14. Bezügeridentifikator
+15. Typ des Bezügeridentifikators
+16. Wohnsitz (Code amtliches und historisiertes Gemeindeverzeichnis)
+17. Ausländerkategorie
+18. Geschlecht
+19. Form der Ausbildungsbeiträge
+20. Identifikator des Ausbildungsbeitrags
+21. Höhe der Ausbildungsbeiträge
+8
+
+831.0.11
+
+Sozialhilfe – R
+
+Art. A1-5 Daten der Kantonalen Steuerverwaltung
+1
+Die Kantonale Steuerverwaltung übermittelt folgende Daten:
+1.
+Identität der Person (Name, Vorname, Geburtsdatum, AHV-Versichertennummer und Steuernummer)
+2.
+Zivilrechtlicher Wohnsitz
+3.
+Steuergemeinde
+4.
+Zivilstand gemäss Kantonaler Steuerverwaltung
+5.
+Anzahl deklarierte Kinder
+6.
+Anzahl abzugsberechtigte Kinder
+7.
+Unterstützungsbedürftige Personen
+8.
+Anzahl Tage der Steuerpflicht
+9.
+Einkommen aus unselbständiger Tätigkeit (Codes 1.110 bis 1.130)
+10. Einkommen aus selbständiger Tätigkeit (Codes 1.210, 1.220)
+11. Erwerb aus landwirtschaftlicher Tätigkeit (Codes 1.310, 1.330)
+12. Andere Erwerbseinkommen (Codes 1.410, 1.420)
+13. Erwerbsausfallentschädigungen (Codes 1.510 bis 1.530)
+14. Berufsauslagen (Codes 2.110 bis 2.510)
+15. Renten und Pensionen aus 1., 2. und 3. Säule (Codes 3.110 bis 3.140)
+16. Erhaltene Unterhaltsbeiträge (Code 3.150)
+17. Liegenschaftserträge (Codes 3.310 bis 3.350)
+18. Steuerwert der Immobilien (Codes 3.310 und 3.320)
+19. Total der Einkommen und Vermögen (Code 3.910)
+20. Pauschalabzug Krankenversicherung (Code 4.110)
+21. Private und geschäftliche Schuldzinsen und Schulden (Codes 4.210,
+4.220)
+22. Bezahlte Unterhaltsbeiträge (Code 4.340)
+23. AHV-Beiträge nichterwerbstätiger Personen (Code 4.350)
+24. Netto-Einkommen und -Vermögen vor Abzug für bescheidenes Einkommen (Code 6.910)
+25. Vermögenssteuerbetrag
+26. Einkommenssteuerbetrag
+27. Gesamtsteuerbetrag
+
+9
+
+831.0.11
+
+Sozialhilfe – R
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 30.11.1999
@@ -272,6 +474,13 @@ Beschluss
 02.07.2012
 02.07.2012
 06.07.2012
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
 
 Berührtes Element
 Erlass
@@ -287,6 +496,13 @@ Art. 5
 Art. 12
 Art. 13
 Art. 12
+Art. 21a
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Art. A1-3
+Art. A1-4
+Art. A1-5
 
 Änderungstyp
 Grunderlass
@@ -302,6 +518,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2000
@@ -317,6 +540,13 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.01.2000
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 523 / d 534
@@ -332,6 +562,13 @@ BL/AGS 1999 f 523 / d 534
 2012_058
 2012_058
 2012/27
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
 
 Inkrafttreten
 01.01.2000
@@ -347,6 +584,13 @@ Inkrafttreten
 01.01.2003
 01.01.2003
 01.01.2003
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Quelle (ASF seit 2002)
 BL/AGS 1999 f 523 / d 534
@@ -362,6 +606,13 @@ BL/AGS 1999 f 523 / d 534
 2002_120
 2002_120
 2002_120
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
+2020_144
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -378,6 +629,13 @@ Art. 16
 Art. 17
 Art. 18
 Art. 19
+Art. 21a
+Abschnitt A1
+Art. A1-1
+Art. A1-2
+Art. A1-3
+Art. A1-4
+Art. A1-5
 
 Änderungstyp
 Grunderlass
@@ -393,6 +651,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Beschluss
 30.11.1999
@@ -408,5 +673,12 @@ Beschluss
 14.11.2002
 14.11.2002
 14.11.2002
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
+03.11.2020
 
-7
+10
