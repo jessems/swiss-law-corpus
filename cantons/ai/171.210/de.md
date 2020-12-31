@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "171.210"
 title: "Geschäftsreglement des Grossen Rates"
 lang: "de"
-version: "2018-12-03"
-source: "https://ai.clex.ch/api/de/texts_of_law/171.210/versions/2266/show_as_json"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/171.210/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1179"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Grossen Rates \*
 
 (GrGR)
 
-vom 21.11.1994 (Stand 03.12.2018)
+vom 21.11.1994 (Stand 01.01.2021)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -65,7 +65,7 @@ beschliesst:
 - b) \* …
 - c) \* …
 
-<sup>4</sup> Der Präsident und der Vizepräsident des Grossen Rates dürfen nicht zugleich Präsident einer Aufsichtskommission oder einer vorberatenden Kommission sein. \*
+<sup>4</sup> Der Präsident und der Vizepräsident des Grossen Rates dürfen nicht zugleich Präsident der Staatswirtschaftlichen Kommission, der Gerichtskommission oder einer vorberatenden Kommission sein. \*
 
 ###### Art. 4 \* Büro des Grossen Rates
 
@@ -276,6 +276,14 @@ beschliesst:
 
 <sup>3</sup> Die Einzelheiten zu den Aufgaben und Kompetenzen der Staatswirtschaftlichen Kommission werden auf dem Verordnungsweg geregelt. \*
 
+###### Art. 31a \* Oberaufsicht Gerichte
+
+<sup>1</sup> Der Grosse Rat wählt aus seiner Mitte jeweils für ein Jahr die Gerichtskommission mit einem Präsidenten und zwei weiteren Mitgliedern.
+
+<sup>2</sup> Die Gerichtskommission führt jährlich zur Wahrnehmung der Oberaufsicht mindestens ein Gespräch mit dem Kantonsgerichtspräsidenten. Sie erstattet dem Grossen Rat jährlich Bericht.
+
+<sup>3</sup> Der Gerichtskommission können durch Verordnung weitere Funktionen im Zusammenhang mit den Gerichten übertragen werden.
+
 ###### Art. 32 \* Vorberatende Kommissionen
 
 <sup>1</sup> Der Grosse Rat wählt aus seiner Mitte für jeweils ein Jahr als ständige vorberatende Kommissionen mit je höchstens acht Mitgliedern: \*
@@ -315,9 +323,9 @@ beschliesst:
 
 ###### Art. 33 \* Wiederwahl und Ausscheiden
 
-<sup>1</sup> Die Wiederwahl in parlamentarische Aufsichtskommissionen oder vorberatende Kommissionen ist möglich.
+<sup>1</sup> Die Wiederwahl in die Staatswirtschaftliche Kommission, die Gerichtskommission oder vorberatende Kommissionen ist möglich. \*
 
-<sup>2</sup> Das Ausscheiden aus dem Grossen Rat hat das Ausscheiden aus parlamentarischen Aufsichtskommissionen oder vorberatenden Kommissionen zur Folge.
+<sup>2</sup> Das Ausscheiden aus dem Grossen Rat hat das Ausscheiden aus der Staatswirtschaftlichen Kommission, der Gerichtskommission oder vorberatenden Kommissionen zur Folge. \*
 
 ###### Art. 34 Weitere Kommissionen
 
@@ -333,7 +341,7 @@ beschliesst:
 
 ###### Art. 34b \* Kommissionsgeheimnis
 
-<sup>1</sup> Die Beratungen im Büro des Grossen Rates, in der Staatswirtschaftlichen Kommission und in den vorberatenden Kommissionen sind geheim.
+<sup>1</sup> Die Beratungen im Büro des Grossen Rates, in der Staatswirtschaftlichen Kommission, der Gerichtskommission und in den vorberatenden Kommissionen sind geheim. \*
 
 <sup>2</sup> Unter Vorbehalt abweichender Beschlüsse durch die Kommission dürfen nach Abschluss der Beratung eines Geschäfts die gefassten Beschlüsse und die Argumente zur weiteren politischen Meinungsbildung in den politischen Verbänden diskutiert werden. Nicht bekannt gegeben werden dürfen die Urheber der Meinungen und die einzelnen Stimmabgaben sowie weitere Belange, die ihrer Natur nach geheim sind.
 
@@ -459,6 +467,11 @@ cGS -
 | 03.12.2018 | 03.12.2018 | Art. 34a | eingefügt | -- |
 | 03.12.2018 | 03.12.2018 | Art. 34b | eingefügt | -- |
 | 03.12.2018 | 03.12.2018 | Art. 34c | eingefügt | -- |
+| 22.06.2020 | 01.01.2021 | Art. 3 Abs. 4 | geändert | 2020-23 |
+| 22.06.2020 | 01.01.2021 | Art. 31a | eingefügt | 2020-23 |
+| 22.06.2020 | 01.01.2021 | Art. 33 Abs. 1 | geändert | 2020-23 |
+| 22.06.2020 | 01.01.2021 | Art. 33 Abs. 2 | geändert | 2020-23 |
+| 22.06.2020 | 01.01.2021 | Art. 34b Abs. 1 | geändert | 2020-23 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -482,6 +495,7 @@ cGS -
 | Art. 3 Abs. 3, b) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 3 Abs. 3, c) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 3 Abs. 4 | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 3 Abs. 4 | 22.06.2020 | 01.01.2021 | geändert | 2020-23 |
 | Art. 4 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 4 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 5 | 18.06.2012 | 18.06.2012 | geändert | - |
@@ -542,6 +556,7 @@ cGS -
 | Art. 31 Abs. 1, b) | 03.12.2018 | 03.12.2018 | aufgehoben | -- |
 | Art. 31 Abs. 2 | 03.12.2018 | 03.12.2018 | geändert | -- |
 | Art. 31 Abs. 3 | 03.12.2018 | 03.12.2018 | geändert | -- |
+| Art. 31a | 22.06.2020 | 01.01.2021 | eingefügt | 2020-23 |
 | Art. 32 | 23.09.1996 | 23.09.1996 | geändert | - |
 | Art. 32 | 26.02.2007 | 01.06.2007 | geändert | - |
 | Art. 32 Abs. 1 | 18.06.2012 | 18.06.2012 | geändert | - |
@@ -562,9 +577,12 @@ cGS -
 | Art. 32a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 32b | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 33 | 18.06.2012 | 18.06.2012 | geändert | - |
+| Art. 33 Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | 2020-23 |
+| Art. 33 Abs. 2 | 22.06.2020 | 01.01.2021 | geändert | 2020-23 |
 | Art. 34 Abs. 2 | 18.06.2012 | 18.06.2012 | geändert | - |
 | Art. 34a | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 | Art. 34b | 03.12.2018 | 03.12.2018 | eingefügt | -- |
+| Art. 34b Abs. 1 | 22.06.2020 | 01.01.2021 | geändert | 2020-23 |
 | Art. 34c | 03.12.2018 | 03.12.2018 | eingefügt | -- |
 
 [^1]: Die Verwendung männlicher Bezeichnungen gilt sinngemäss für beide Geschlechter.
