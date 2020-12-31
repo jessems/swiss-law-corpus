@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I C/21/3"
 title: "Verordnung zum Betrieb einer kantonalen Datenplattform gemäss dem Einführungsgesetz zum Registerharmonisierungsgesetz"
 lang: "de"
-version: "2019-11-01"
-source: "https://www.lexfind.ch/tolv/36880/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193982/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7328"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ I C/21/3
 Verordnung zum Betrieb einer kantonalen
 Datenplattform gemäss dem Einführungsgesetz zum
 Registerharmonisierungsgesetz
-Vom 12. August 2014 (Stand 1. November 2019)
+Vom 12. August 2014 (Stand 1. Januar 2021)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) und Artikel 14
@@ -81,7 +81,8 @@ haben die Personen, die mit der Erfüllung der entsprechenden Verwaltungsaufgabe
 3
 Es werden folgende Zugriffsberechtigungen unterschieden:
 a.
-Einfach-Abfrage: Berechtigung für den einfachen Lese-Zugriff auf aktuelle Personendaten;
+Einfach-Abfrage: Berechtigung für den einfachen Lese-Zugriff auf
+aktuelle Personendaten;
 b.
 Historie: Berechtigung für den Zugriff auf nicht mehr aktuelle Personendaten um Abläufe nachvollziehbar zu machen;
 c.
@@ -164,6 +165,16 @@ Inhalt geändert
 
 SBE 2019 29
 
+08.12.2020
+
+01.01.2021
+
+Anhang Anhang 1
+
+Inhalt geändert
+
+SBE 2020 39
+
 3
 
 I C/21/3
@@ -208,6 +219,16 @@ Anhang Anhang 1
 Inhalt geändert
 
 SBE 2019 29
+
+Anhang Anhang 1
+
+08.12.2020
+
+01.01.2021
+
+Inhalt geändert
+
+SBE 2020 39
 
 4
 
@@ -393,6 +414,8 @@ Abteilung Umweltschutz und
 Energie
 Bau und Umwelt
 Geoinformation
+Bau und Umwelt
+Abteilung Jagd und Fischerei
 Volkswirtschaft und Inneres
 Departementssekretariat
 Volkswirtschaft und Inneres
@@ -404,9 +427,6 @@ Abteilung Arbeitsvermittlung
 (RAV)
 Volkswirtschaft und Inneres
 Arbeitslosenkasse
-Volkswirtschaft und Inneres
-Abteilung Kindes- und
-Erwachsenenschutz
 
 Personendaten 1
 
@@ -519,16 +539,12 @@ x
 x
 
 x
-x
 
 x
 
 x
 
 x
-
-x
-
 x
 
 x
@@ -653,49 +669,74 @@ x
 
 x
 
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 Automatisiert
 
 x
 
 Export
 
-Personendaten 6
-
 x
 
 Historie
-
-Personendaten 5
 
 x
 
 Einfach-Abfrage
 
-Personendaten 4
+x
 
+x
 x
 
 AuslandschweizerStimmregister
 
-Personendaten 3
-
-x
-
 Personendaten 8
 
-Personendaten 2
+Personendaten 7
+
+Personendaten 6
 
 x
 
-Personendaten 7
+Personendaten 5
+
+x
+
+Personendaten 4
+
+x
+
+Personendaten 3
+
+Personendaten 2
 
 Personendaten 1
 
 Verwaltungsstellen
 Volkswirtschaft und Inneres
+Abteilung Kindes- und
+Erwachsenenschutz
+Volkswirtschaft und Inneres
 Abteilung Soziale Dienste
 Volkswirtschaft und Inneres
 Abteilung Landwirtschaft
+Sozialversicherungen Glarus
 Sicherheit und Justiz
 Justizvollzug
 Sicherheit und Justiz
@@ -721,12 +762,36 @@ Sicherheit und Justiz
 Sachversicherung,
 Bereich Brandschutz und
 Feuerwehrwesen
+Gemeinde Glarus
+Einwohnerkontrolle
+Gemeinde Glarus Nord
+Einwohnerkontrolle
+Gemeinde Glarus Süd
+Einwohnerkontrolle
 
 x
 
 x
 
 x
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
+x
+
 x
 
 x
