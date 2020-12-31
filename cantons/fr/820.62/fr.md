@@ -1,19 +1,19 @@
 ---
 jurisdiction: "FR"
 number: "820.62"
-title: "Verordnung über den Kantonsanteil an den Kosten der Leistungen der Akut- und Übergangspflege"
+title: "Verordnung über den Kantonsanteil für das Jahr 2021 an den Kosten der Leistungen der Akut- und Übergangspflege"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.62/versions/6097/show_as_json"
+version: "2021-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/820.62/versions/6475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6491"
 format: "lexwork"
 ---
 
 820.62
 
-Ordonnance concernant la fixation de la part cantonale aux coûts des prestations de soins aigus et de transition
+Ordonnance fixant la part cantonale aux coûts des prestations de soins aigus et de transition pour l'année 2021
 
-du 25.03.2019 (version entrée en vigueur le 01.01.2020)
+du 23.03.2020 (version entrée en vigueur le 01.01.2021)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,18 +25,18 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> La part des pouvoirs publics aux coûts des prestations de soins aigus et de transition pour les patients et patientes domiciliés dans le canton est fixée à 55 %.
+<sup>1</sup> La part des pouvoirs publics aux coûts des prestations de soins aigus et de transition est fixée à 55 % pour l'année 2021.
 
-2019_019
+2020_032
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 25.03.2019 | Acte | acte de base | 01.01.2020 | 2019_019 |
+| 23.03.2020 | Acte | acte de base | 01.01.2021 | 2020_032 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 25.03.2019 | 01.01.2020 | 2019_019 |
+| Acte | acte de base | 23.03.2020 | 01.01.2021 | 2020_032 |
