@@ -5,1258 +5,641 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Legge federale del 4 ottobre 1963 sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (Legge sugli impianti di trasporto in condotta, LITC)"
 short: "LITC"
 lang: "it"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20200101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20200101-it-pdf-a.pdf"
-format: "pdf"
+version: "2021-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20210101-it-xml-2.xml"
+format: "akn"
 ---
 
-Legge federale
-sugli impianti di trasporto in condotta
-di combustibili e carburanti liquidi o gassosi
-
 746.1
 
-(Legge sugli impianti di trasporto in condotta, LITC1)
-del 4 ottobre 1963 (Stato 1° gennaio 2020)
+Legge federale<br>sugli impianti di trasporto in condotta <br>di combustibili e carburanti liquidi o gassosi
+
+(Legge sugli impianti di trasporto in condotta, LITC**[^1]**)
+
+del 4 ottobre 1963 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto gli articoli 23, 24quater, 26bis, 64 e 64bis della Costituzione federale2;3
-visto il messaggio del Consiglio federale del 28 settembre 19624,
+
+visto gli articoli 23, 24<sup>quater</sup>, 26<sup>bis</sup>, 64 e 64<sup>bis</sup> della Costituzione federale[^2];[^3] <br>visto il messaggio del Consiglio federale del 28 settembre 1962[^4],
+
 decreta:
 
-I. Disposizioni generali
-Art. 1
-Campo
-d’applicazione5
+# I. Disposizioni generali
 
-1 La presente legge si applica alle condotte per il trasporto del petrolio
+## Campo d’applicazione<sup>[^5]</sup>
 
-greggio, del gas naturale, di altri combustibili e carburanti liquidi o
-gassosi designati dal Consiglio federale, e agli impianti che servono al
-loro esercizio come le pompe e i serbatoi (detti complessivamente qui
-di seguito «impianti»).
-2 Essa è interamente applicabile:
+###### Art. 1
 
-a.
+<sup>1</sup> La presente legge si applica alle condotte per il trasporto del petrolio greggio, del gas naturale, di altri combustibili e carburanti liquidi o gassosi designati dal Consiglio federale, e agli impianti che servono al loro esercizio come le pompe e i serbatoi (detti complessivamente qui di seguito «impianti»).
 
-alle condotte aventi un diametro e una pressione d’esercizio
-maggiori di quelli stabiliti dal Consiglio federale;
+<sup>2</sup>
 
-b.
+Essa è interamente applicabile:
 
-alle condotte che traversano i confini della Svizzera, in quanto
-non siano considerate nella lettera a, eccettuate le condotte di
-distribuzione del gas urbano nell’ambito esclusivo della zona
-economica dell’impresa che lo fornisce.
+- a. alle condotte aventi un diametro e una pressione d’esercizio maggiori di quelli stabiliti dal Consiglio federale;
+- b. alle condotte che traversano i confini della Svizzera, in quanto non siano considerate nella lettera a, eccettuate le condotte di distribuzione del gas urbano nell’ambito esclusivo della zona economica dell’impresa che lo fornisce.
 
-3 Le condotte che non adempiono le condizioni stabilite nel capo-
+<sup>3</sup> Le condotte che non adempiono le condizioni stabilite nel capoverso 2 soggiacciono all’ordinamento speciale previsto nel capo IV.
 
-verso 2 soggiacciono all’ordinamento speciale previsto nel capo IV.
+<sup>4</sup> Il Consiglio federale può esentare dalla legge le condotte brevi, segnatamente quelle che sono parti costitutive d’impianti di deposito, travaso, trattamento o impiego di combustibili e di carburanti.
 
-RU 1964 95
-1
-Abbreviazione introdotta dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-2
-[CS 1 3; RU 1961 498, 1976 711]. Queste disp. corrispondono agli art. 81, 91, 122 e 123
-della Cost. federale del 18 apr. 1999 (RS 101).
-3
-Nuovo testo giusta il n. 21 dell’all. alla L del 24 mar. 2000 sul foro, in vigore dal
-1° gen. 2001, in vigore dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
-4
-FF 1962 1365
-5
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
+<sup>5</sup> ...[^6]
 
-1
+## 1. Approvazione dei piani
 
-746.1
+###### Art. 2[^7]
 
-Impianti di trasporto in condotta
+<sup>1</sup> Gli impianti di trasporto in condotta secondo l’articolo 1 capoverso 2 possono essere costruiti o modificati unicamente con l’approvazione dei piani da parte dell’autorità di vigilanza.
 
-4 Il
+<sup>2</sup> La procedura di approvazione dei piani è retta dalla legge federale del 20 dicembre 1968[^8] sulla procedura amministrativa, per quanto la presente legge non vi deroghi.[^9]
 
-Consiglio federale può esentare dalla legge le condotte brevi,
-segnatamente quelle che sono parti costitutive d’impianti di deposito,
-travaso, trattamento o impiego di combustibili e di carburanti.
+<sup>2bis</sup> Se sono necessarie espropriazioni, si applicano inoltre le disposizioni della legge federale del 20 giugno 1930[^10] sull’espropriazione (LEspr).[^11]
 
-5 …6
+<sup>3</sup> Con l’approvazione dei piani sono rilasciate tutte le autorizzazioni necessarie secondo il diritto federale.
 
-Art. 27
-1. Approvazione
-dei piani
+<sup>4</sup> Non è necessaria alcuna autorizzazione o piano del diritto cantonale. Va tenuto conto del diritto cantonale per quanto esso non limiti in modo sproporzionato l’adempimento dei compiti dell’esercente di un impianto di trasporto in condotta (impresa).
 
-1 Gli impianti di trasporto in condotta secondo l’articolo 1 capoverso 2
+## 2. Condizioni
 
-possono essere costruiti o modificati unicamente con l’approvazione
-dei piani da parte dell’autorità di vigilanza.
-2 La procedura d’approvazione dei piani è retta dalle disposizioni della
+### a. In generale<sup>[^12]</sup>
 
-presente legge e, in subordine, da quelle della legge federale del
-20 giugno 19308 sull’espropriazione (LEspr).
-3 Con l’approvazione dei piani sono rilasciate tutte le autorizzazioni
+###### Art. 3
 
-necessarie secondo il diritto federale.
-4 Non è necessaria alcuna autorizzazione o piano del diritto cantonale.
+<sup>1</sup>
 
-Va tenuto conto del diritto cantonale per quanto esso non limiti in
-modo sproporzionato l’adempimento dei compiti dell’esercente di un
-impianto di trasporto in condotta (impresa).
-Art. 3
-2. Condizioni
-a. In generale9
+L’approvazione dei piani va rifiutata oppure, se basta una misura meno radicale, va concessa con condizioni restrittive o oneri:[^13]
 
-6
-7
+- a. se la costruzione o l’esercizio dell’impianto ponesse in pericolo persone, beni o diritti importanti; in particolare, se vi fosse pericolo d’inquinamento delle acque o risultasse notevolmente pregiudicato il paesaggio;
+- b. se fosse perturbata un’opera pubblica esistente, ovvero impedita o notevolmente intralciata l’attuazione di un’opera progettata, quando un interesse pubblico prevalente esiga che siano rispettate;
+- c. se si opponga un interesse pubblico notevole alla creazione o alla tutela di quartieri d’abitazione o di zone industriali, fatto valere dal Cantone;
+- d. se è necessario alla sicurezza del Paese o al mantenimento dell’indipendenza o della neutralità della Svizzera, oppure a evitare una dipendenza economica contraria all’interesse generale del Paese;
+- e. [^14] quando l’impresa richiedente non soddisfa le condizioni dell’articolo 4, oppure
+- f. se altre cause imperative di diritto pubblico l’esigono.
 
-8
-9
+<sup>2</sup> L’approvazione dei piani non può essere né rifiutata né concessa con condizioni restrittive o oneri per ragioni diverse da quelle di cui al capoverso 1.[^15]
 
-10
+### b. Impresa estera
 
-2
+###### Art. 4[^16]
 
-1 L’approvazione dei piani va rifiutata oppure, se basta una misura
+Un’impresa estera deve avere un’amministrazione e una direzione dell’esercizio residenti in Svizzera, nonché un’organizzazione aziendale che garantisca il rispetto del diritto svizzero.
 
-meno radicale, va concessa con condizioni restrittive o oneri:10
-a.
+###### Art. 5 a 9[^17]
 
-se la costruzione o l’esercizio dell’impianto ponesse in pericolo persone, beni o diritti importanti; in particolare, se vi fosse
-pericolo d’inquinamento delle acque o risultasse notevolmente
-pregiudicato il paesaggio;
+## 3. Diritto di espropriazione
 
-b.
+###### Art. 10[^18]
 
-se fosse perturbata un’opera pubblica esistente, ovvero impedita o notevolmente intralciata l’attuazione di un’opera progettata, quando un interesse pubblico prevalente esiga che siano
-rispettate;
+All’impresa che domanda un’approvazione dei piani spetta il diritto di espropriazione.
 
-Abrogato dal n. 78 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-RS 711
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+## 4. Diritto all’incrocio delle vie di comunicazione<sup>[^19]</sup>
 
-L sugli impianti di trasporto in condotta
+###### Art. 11
 
-746.1
+<sup>1</sup> L’impresa è legittimata, mediante un’equa indennità, a incrociare le vie di comunicazione, sempreché, durante e dopo l’esecuzione dell’incrocio, siano presi i provvedimenti di sicurezza per evitare ogni disturbo al traffico e non sia pregiudicata la pianificazione delle vie di comunicazione. Durante la costruzione dell’incrocio, il traffico può essere limitato solo nella misura in cui sia necessario alla realizzazione dei lavori.[^20]
 
-c.
+<sup>2</sup> Le controversie circa l’adempimento delle condizioni stabilite nel capoverso 1 e l’ammontare dell’indennità sono decise secondo la LEspr.
 
-se si opponga un interesse pubblico notevole alla creazione o
-alla tutela di quartieri d’abitazione o di zone industriali, fatto
-valere dal Cantone;
+###### Art. 12[^21]
 
-d.
+## 5. Obbligo di trasporto<sup>[^22]</sup>
 
-se è necessario alla sicurezza del Paese o al mantenimento
-dell’indipendenza o della neutralità della Svizzera, oppure a
-evitare una dipendenza economica contraria all’interesse generale del Paese;
+###### Art. 13
 
-e. 11 quando l’impresa richiedente non soddisfa le condizioni
-dell’articolo 4, oppure
-f.
+<sup>1</sup> L’impresa[^23] è tenuta ad assumere mediante contratto il trasporto per terzi nei limiti delle possibilità tecniche e delle esigenze economiche dell’esercizio e purché il terzo offra una rimunerazione adeguata.
 
-se altre cause imperative di diritto pubblico l’esigono.
+<sup>2</sup> In caso di divergenze, sull’obbligo di concludere un contratto e sulle condizioni contrattuali decide l’Ufficio federale dell’energia (Ufficio federale).[^24]
 
-2 L’approvazione dei piani non può essere né rifiutata né concessa con
+<sup>3</sup> Sulle pretese di diritto civile derivanti dal contratto decidono i tribunali civili.[^25]
 
-condizioni restrittive o oneri per ragioni diverse da quelle di cui al
-capoverso 1.12
-Art. 413
-b. Impresa estera
+###### Art. 14 e 15[^26]
 
-Un’impresa estera deve avere un’amministrazione e una direzione
-dell’esercizio residenti in Svizzera, nonché un’organizzazione aziendale che garantisca il rispetto del diritto svizzero.
-Art. 5 a 914
-Art. 1015
+# II. Vigilanza, costruzione ed esercizio
 
-3. Diritto di
-espropriazione
+## 1. Vigilanza
 
-11
+### 1. Principio
 
-12
+###### Art. 16
 
-13
+<sup>1</sup> La costruzione, il mantenimento e l’esercizio degli impianti secondo l’articolo 1 capoverso 2 soggiacciono alla vigilanza della Confederazione.
 
-14
+<sup>2</sup> Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (Dipartimento) può estendere questa vigilanza alla costruzione, alla manutenzione e all’esercizio di altri impianti di trasporto in condotta, in quanto appartengano alla Confederazione o a un istituto federale.[^27]
 
-15
+### 2. Competenza
 
-All’impresa che domanda un’approvazione dei piani spetta il diritto di
-espropriazione.
+###### Art. 17[^28]
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+<sup>1</sup> L’autorità di vigilanza è l’Ufficio federale. Ai fini della vigilanza, può farsi assistere dai Cantoni e da associazioni private.
 
-3
+<sup>2</sup> Il Dipartimento istituisce una commissione per le questioni concernenti la sicurezza degli impianti di trasporto in condotta.
 
-746.1
+### 3. Contenuto
 
-Impianti di trasporto in condotta
+###### Art. 18[^29]
 
-Art. 11
-4. Diritto
-all’incrocio delle
-vie di comunicazione16
+L’Ufficio federale ordina le misure necessarie per la protezione delle persone, dei beni e dei diritti importanti. A questo scopo, può ordinare che l’equipaggiamento dell’impianto sia conforme allo sviluppo tecnico.
 
-1 L’impresa è legittimata, mediante un’equa indennità, a incrociare le
+### 4. Controllo
 
-vie di comunicazione, sempreché, durante e dopo l’esecuzione dell’incrocio, siano presi i provvedimenti di sicurezza per evitare ogni disturbo al traffico e non sia pregiudicata la pianificazione delle vie di
-comunicazione. Durante la costruzione dell’incrocio, il traffico può
-essere limitato solo nella misura in cui sia necessario alla realizzazione dei lavori.17
-2 Le controversie circa l’adempimento delle condizioni stabilite nel
+###### Art. 19
 
-capoverso 1 e l’ammontare dell’indennità sono decise secondo la
-LEspr.
-Art. 1218
-Art. 13
-5. Obbligo di
-trasporto19
+<sup>1</sup> Le persone cui è affidato il controllo della costruzione e dell’esercizio hanno il diritto d’accedere in ogni tempo a tutte le parti dell’impianto e di ricevere tutte le informazioni desiderate.
 
-1 L’impresa20 è tenuta ad assumere mediante contratto il trasporto per
-terzi nei limiti delle possibilità tecniche e delle esigenze economiche
-dell’esercizio e purché il terzo offra una rimunerazione adeguata.
-2 In caso di divergenze, sull’obbligo di concludere un contratto e sulle
+<sup>2</sup> Le persone e il materiale necessari al controllo devono essere forniti loro gratuitamente.
 
-condizioni contrattuali decide l’Ufficio federale dell’energia (Ufficio
-federale).21
-3 Sulle pretese di diritto civile derivanti dal contratto decidono i tribu-
+### 5. Rapporto di gestione e indicazione statistiche
 
-nali civili.22
+###### Art. 20
 
-16
+Le imprese di trasporto in condotta devono presentare ogni anno all’Ufficio federale[^30] il rapporto di gestione, con il conto annuale e il bilancio, e fornire alla stessa le indicazioni statistiche necessarie.
 
-17
+## 2. Costruzione
 
-18
-19
+### 1. Procedura ordinaria di approvazione dei piani
 
-20
+#### a. Introduzione
 
-21
-
-22
-
-4
-
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-L sugli impianti di trasporto in condotta
-
-746.1
-
-Art. 14 e 1523
-
-II. Vigilanza, costruzione ed esercizio
-1. Vigilanza
-Art. 16
-1. Principio
-
-1 La costruzione, il mantenimento e l’esercizio degli impianti secondo
-l’articolo 1 capoverso 2 soggiacciono alla vigilanza della Confederazione.
-2 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-
-delle comunicazioni (Dipartimento) può estendere questa vigilanza
-alla costruzione, alla manutenzione e all’esercizio di altri impianti di
-trasporto in condotta, in quanto appartengano alla Confederazione o a
-un istituto federale.24
-Art. 1725
-2. Competenza
-
-1 L’autorità di vigilanza è l’Ufficio federale. Ai fini della vigilanza,
-
-può farsi assistere dai Cantoni e da associazioni private.
-2 Il Dipartimento istituisce una commissione per le questioni concer-
-
-nenti la sicurezza degli impianti di trasporto in condotta.
-Art. 1826
-3. Contenuto
-
-L’Ufficio federale ordina le misure necessarie per la protezione delle
-persone, dei beni e dei diritti importanti. A questo scopo, può ordinare
-che l’equipaggiamento dell’impianto sia conforme allo sviluppo tecnico.
-Art. 19
-
-4. Controllo
-
-1 Le persone cui è affidato il controllo della costruzione e dell’eserci-
-
-zio hanno il diritto d’accedere in ogni tempo a tutte le parti dell’impianto e di ricevere tutte le informazioni desiderate.
-23
-
-24
-
-25
-
-26
-
-Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
-FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-5
-
-746.1
-
-Impianti di trasporto in condotta
-
-2 Le persone e il materiale necessari al controllo devono essere forniti
-
-loro gratuitamente.
-Art. 20
-5. Rapporto di
-gestione e
-indicazione
-statistiche
-
-Le imprese di trasporto in condotta devono presentare ogni anno
-all’Ufficio federale27 il rapporto di gestione, con il conto annuale e il
-bilancio, e fornire alla stessa le indicazioni statistiche necessarie.
-
-2. Costruzione
-Art. 2128
-1. Procedura
-ordinaria di
-approvazione dei
-piani
-a. Introduzione
+###### Art. 21[^31]
 
 La domanda di approvazione dei piani va presentata, con la documentazione necessaria, all’Ufficio federale. Questo esamina se la documentazione è completa e, se del caso, chiede di completarla.
-Art. 21a29
 
-b. Picchettamento
+#### b. Picchettamento
 
-1 Prima del deposito pubblico della domanda, l’impresa deve mettere
+###### Art. 21a[^32]
 
-in evidenza sul terreno, mediante picchettamento, il tracciato degli
-impianti di trasporto in condotta.
-2 Le
+<sup>1</sup> Prima del deposito pubblico della domanda, l’impresa deve mettere in evidenza sul terreno, mediante picchettamento, il tracciato degli impianti di trasporto in condotta.
 
-obiezioni contro il picchettamento devono essere presentate
-subito, al più tardi però entro il termine di deposito dei piani, presso
-l’Ufficio federale.
-Art. 21b30
-
-c. Consultazione, 1 L’Ufficio federale trasmette la domanda ai Cantoni interessati invipubblicazione e
-tandoli a esprimere il loro parere entro tre mesi. In casi motivati tale
-deposito dei
-piani
-termine può eccezionalmente essere prorogato.
-2 La domanda deve essere pubblicata negli organi ufficiali dei Cantoni
+<sup>2</sup> Le obiezioni contro il picchettamento devono essere presentate subito, al più tardi però entro il termine di deposito dei piani, presso l’Ufficio federale.
 
-e dei Comuni interessati e depositata pubblicamente durante 30 giorni.
+#### c. Consultazione, pubblicazione e deposito dei piani
 
-27
+###### Art. 21b[^33]
 
-28
+<sup>1</sup> L’Ufficio federale trasmette la domanda ai Cantoni interessati invitandoli a esprimere il loro parere entro tre mesi. In casi motivati tale termine può eccezionalmente essere prorogato.
 
-29
+<sup>2</sup> La domanda deve essere pubblicata negli organi ufficiali dei Cantoni e dei Comuni interessati e depositata pubblicamente durante 30 giorni.
 
-30
+<sup>3</sup> ...[^34]
 
-6
+#### d. ...
 
-Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
+###### Art. 22[^35]
 
-L sugli impianti di trasporto in condotta
+#### e. Opposizione
 
-746.1
+###### Art. 22a[^36]
 
-3 Il deposito pubblico ha per conseguenza il bando di espropriazione
+<sup>1</sup> Chi ha qualità di parte secondo le disposizioni della legge federale del 20 dicembre 1968[^37] sulla procedura amministrativa può, durante il termine di deposito dei piani, fare opposizione presso l’Ufficio federale.[^38] Se non fa opposizione, è escluso dal seguito della procedura.
 
-di cui agli articoli 42–44 LEspr31.
-Art. 2232
-d. Avviso
-personale
+<sup>2</sup> Chi ha qualità di parte secondo le disposizioni della LEspr[^39] può, durante il termine di deposito dei piani, far valere tutte le istanze di cui all’articolo 33 LEspr.[^40]
 
-Al più tardi con il deposito pubblico della domanda l’impresa deve
-inviare agli aventi diritto all’indennità secondo l’articolo 31 LEspr33
-un avviso personale relativo ai diritti da espropriare.
-Art. 22a34
+<sup>3</sup> I Comuni salvaguardano i loro interessi mediante opposizione.
 
-e. Opposizione
+#### f. Eliminazione delle divergenze nella Amministrazione federale
 
-1 Chi
+###### Art. 22b[^41]
 
-ha qualità di parte secondo le prescrizioni della legge del
-20 dicembre 196835 sulla procedura amministrativa o della LEspr36
-può, durante il termine di deposito dei piani, fare opposizione presso
-l’Ufficio federale. Se non fa opposizione, è escluso dal seguito della
-procedura.
-2 Entro il termine di deposito dei piani vanno sollevate tutte le obie-
+La procedura di eliminazione delle divergenze nell’Amministrazione federale è disciplinata dall’articolo 62*b* della legge del 21 marzo 1997[^42] sull’organizzazione del Governo e dell’Amministrazione.
 
-zioni relative al diritto d’espropriazione e vanno presentate tutte le
-domande di indennità o di prestazioni in natura. Successive opposizioni e domande secondo gli articoli 39–41 LEspr devono essere presentate all’Ufficio federale.
-3 I Comuni salvaguardano i loro interessi mediante opposizione.
+### 2. Approvazione dei piani; durata di validità, ricorso
 
-Art. 22b37
-f. Eliminazione
-delle divergenze
-nella Amministrazione
-federale
+###### Art. 23[^43]
 
-31
-32
+<sup>1</sup> Con l’approvazione dei piani l’Ufficio federale decide simultaneamente anche circa le opposizioni relative al diritto di espropriazione.
 
-33
-34
+<sup>2</sup> L’approvazione dei piani decade se entro un anno dal passaggio in giudicato della decisione non è stato dato inizio all’esecuzione del progetto di costruzione. Per gravi motivi, l’Ufficio federale può prorogare adeguatamente la durata di validità dell’approvazione.
 
-35
-36
-37
+<sup>3</sup> ...[^44]
 
-38
+### 3. Procedura semplificata
 
-La procedura di eliminazione delle divergenze nell’Amministrazione
-federale è disciplinata dall’articolo 62b della legge del 21 marzo
-199738 sull’organizzazione del Governo e dell’Amministrazione.
+###### Art. 24[^45]
 
-RS 711
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-RS 711
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-RS 172.021
-RS 711
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-RS 172.010
+<sup>1</sup>
 
-7
+La procedura semplificata di approvazione dei piani è applicata a:
 
-746.1
+- a. progetti limitati localmente e che concernono pochi interessati chiaramente individuabili;
+- b. impianti di trasporto in condotta la cui modifica o trasformazione della destinazione non alterano in maniera sostanziale l’aspetto esterno, non ledono interessi degni di protezione di terzi e hanno soltanto ripercussioni insignificanti sulla pianificazione del territorio e sull’ambiente;
+- c. impianti di trasporto in condotta che sono rimossi entro tre anni al più tardi.
 
-Impianti di trasporto in condotta
+<sup>2</sup> Ai piani particolareggiati che si basano su un progetto già approvato si applica la procedura semplificata.
 
-Art. 2339
-2. Approvazione
-dei piani; durata
-di validità,
-ricorso
+<sup>3</sup> L’Ufficio federale può ordinare il picchettamento. La domanda non è né pubblicata né depositata pubblicamente. L’Ufficio federale sottopone il progetto agli interessati, sempreché non abbiano dato precedentemente il loro consenso per scritto; questi possono fare opposizione entro 30 giorni. L’Ufficio federale può chiedere un parere a Cantoni e Comuni. Impartisce un termine adeguato a tal fine.
 
-1 Con l’approvazione dei piani l’Ufficio federale decide simultanea-
+<sup>4</sup> Per il rimanente si applicano le disposizioni sulla procedura ordinaria. In caso di dubbio è eseguita la procedura ordinaria.
 
-mente anche circa le opposizioni relative al diritto di espropriazione.
-2 L’approvazione dei piani decade se entro un anno dal passaggio in
+### 4. Inizio della costruzione<sup>[^46]</sup>
 
-giudicato della decisione non è stato dato inizio all’esecuzione del
-progetto di costruzione. Per gravi motivi, l’Ufficio federale può prorogare adeguatamente la durata di validità dell’approvazione.
-3 …40
+###### Art. 25
 
-Art. 2441
-3. Procedura
-semplificata
+La costruzione non può essere incominciata prima dell’approvazione definitiva dei piani.
 
-1 La procedura semplificata di approvazione dei piani è applicata a:
+### 5. Procedura di conciliazione e di stima; immissione in possesso anticipata[^47]
 
-a.
+###### Art. 26[^48]
 
-progetti limitati localmente e che concernono pochi interessati
-chiaramente individuabili;
+<sup>1</sup> Dopo la conclusione della procedura di approvazione dei piani è eseguita, se necessario, la procedura di conciliazione e di stima dinanzi alla Commissione federale di stima (Commissione di stima) secondo le disposizioni della LEspr[^49].[^50]
 
-b.
+<sup>2</sup> ...[^51]
 
-impianti di trasporto in condotta la cui modifica o trasformazione della destinazione non alterano in maniera sostanziale
-l’aspetto esterno, non ledono interessi degni di protezione di
-terzi e hanno soltanto ripercussioni insignificanti sulla pianificazione del territorio e sull’ambiente;
+<sup>3</sup> Il presidente della Commissione di stima può, sulla base di una decisione esecutiva di approvazione dei piani, autorizzare l’immissione in possesso anticipata. Si presume che, senza l’immissione in possesso anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il rimanente si applica l’articolo 76 LEspr.
 
-c.
+### 6. Misure di protezione durante la costruzione<sup>[^52]</sup>
 
-impianti di trasporto in condotta che sono rimossi entro tre anni al più tardi.
+###### Art. 27
 
-2 Ai piani particolareggiati che si basano su un progetto già approvato
+<sup>1</sup> L’impresa[^53] prende le misure necessarie alla sicurezza della costruzione, delle persone, dei beni e dei diritti importanti, e per evitare ai vicini le molestie che non si possa ragionevolmente pretendere abbiano a sopportare.
 
-si applica la procedura semplificata.
-3 L’Ufficio federale può ordinare il picchettamento. La domanda non è
+<sup>2</sup> Ove i lavori di costruzione tocchino opere pubbliche, come vie di comunicazione, altre condotte e simili impianti, l’impresa deve vegliare affinché siano mantenute all’uso in conformità del pubblico interesse.
 
-né pubblicata né depositata pubblicamente. L’Ufficio federale sottopone il progetto agli interessati, sempreché non abbiano dato precedentemente il loro consenso per scritto; questi possono fare opposizione entro 30 giorni. L’Ufficio federale può chiedere un parere a
-Cantoni e Comuni. Impartisce un termine adeguato a tal fine.
-4 Per il rimanente si applicano le disposizioni sulla procedura ordina-
+<sup>3</sup> Durante la costruzione, dev’essere assicurata l’utilizzazione economica della proprietà fondiaria.
 
-ria. In caso di dubbio è eseguita la procedura ordinaria.
+### 7. Progetti di costruzione di terzi
 
-39
+###### Art. 28[^54]
 
-40
-41
+La costruzione e la modifica di edifici e impianti di terzi può essere autorizzata unicamente previo consenso dell’Ufficio federale, se:
 
-8
+- a. incrocia impianti di trasporto in condotta;
+- b. potrebbe compromettere la sicurezza d’esercizio dell’impianto di trasporto in condotta.
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Abrogato dal n. 78 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 FF 2001 3764).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+### 8. Spese<sup>[^55]</sup>
 
-L sugli impianti di trasporto in condotta
+###### Art. 29
 
-746.1
+<sup>1</sup> Se un nuovo impianto di trasporto in condotta pregiudica vie di comunicazione, condotte o altri impianti, o se nuove opere di questo genere pregiudicano un impianto di trasporto in condotta già esistente, le spese dei provvedimenti necessari ad eliminare il pregiudizio sono, salvo patto contrario, a carico della nuova opera.
 
-Art. 25
-4. Inizio della
-costruzione42
+<sup>2</sup> Le contestazioni derivanti dall’applicazione di questa norma sono trattate secondo la procedura prevista dalla LEspr[^56].[^57]
 
-La costruzione non può essere incominciata prima dell’approvazione
-definitiva dei piani.
-Art. 2643
+## 3. Esercizio
 
-1 Dopo la conclusione della procedura di approvazione dei piani è ese5. Procedura di
-stima; immissione in possesso guita, se necessario, la procedura di stima dinanzi alla Commissione
-anticipata
-federale di stima (Commissione di stima) secondo le disposizioni della
+### 1. Autorizzazione d’esercizio
 
-LEspr44. Vengono discusse soltanto le pretese annunciate.
-2 L’Ufficio
+###### Art. 30[^58]
 
-federale trasmette al presidente della Commissione di
-stima i piani approvati, il piano di espropriazione, la tabella dei fondi
-di cui si chiede l’espropriazione e le pretese annunciate.
+<sup>1</sup> Per l’esercizio di impianti di trasporto in condotta occorre l’autorizzazione dell’Ufficio federale.
 
-3 Il presidente della Commissione di stima può, sulla base di una deci-
+<sup>2</sup>
 
-sione esecutiva di approvazione dei piani, autorizzare l’immissione in
-possesso anticipata. Si presume che, senza l’immissione in possesso
-anticipata, l’espropriante subirebbe un significativo pregiudizio. Per il
-rimanente si applica l’articolo 76 LEspr.
-Art. 27
-6. Misure di protezione durante
-la costruzione45
+L’autorizzazione d’esercizio è rilasciata se:
 
-1 L’impresa46 prende le misure necessarie alla sicurezza della costru-
+- a. l’impianto di trasporto in condotta è conforme alla presente legge, alle disposizioni d’esecuzione e all’approvazione dei piani;
+- b. l’impresa dispone del personale necessario per un esercizio sicuro dell’impianto e per la riparazione immediata dei danni;
+- c. è stata conclusa l’assicurazione di responsabilità civile prescritta.
 
-zione, delle persone, dei beni e dei diritti importanti, e per evitare ai
-vicini le molestie che non si possa ragionevolmente pretendere abbiano a sopportare.
-2 Ove i lavori di costruzione tocchino opere pubbliche, come vie di
+### 2. Efficacia operativa e sicurezza dell’esercizio
 
-comunicazione, altre condotte e simili impianti, l’impresa deve vegliare affinché siano mantenute all’uso in conformità del pubblico interesse.
-3 Durante la costruzione, dev’essere assicurata l’utilizzazione econo-
+###### Art. 31[^59]
 
-mica della proprietà fondiaria.
+Gli impianti di trasporto in condotta vanno mantenuti in uno stato di efficacia operativa e di conformità alle esigenze di sicurezza.
 
-42
+### 3. Guasti
 
-43
+###### Art. 32
 
-44
-45
+<sup>1</sup> Quando l’impianto cessi d’essere stagno, l’impresa deve prendere immediatamente tutte le misure opportune per evitare o restringere il danno e rimuovere al più presto il danno o il pericolo di danni.
 
-46
+<sup>2</sup> L’Ufficio federale e il posto d’allarme designato dal Governo cantonale ne devono essere avvisati senza indugio.
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-RS 711
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+### 4. Sospensione dell’esercizio
 
-9
+###### Art. 32a[^60]
 
-746.1
+<sup>1</sup> Qualora le condizioni menzionate nell’articolo 30 capoverso 2 non siano più soddisfatte, l’esercizio dev’essere sospeso; la sospensione va notificata all’Ufficio federale.
 
-Impianti di trasporto in condotta
+<sup>2</sup> L’Ufficio federale può ordinare la sospensione dell’esercizio, segnatamente in caso di grave o ripetuta inosservanza delle prescrizioni della presente legge, delle disposizioni di esecuzione, dell’approvazione dei piani o delle sue stesse istruzioni.
 
-Art. 2847
-7. Progetti di
-costruzione di
-terzi
+<sup>3</sup> Prima di prendere la sua decisione, l’Ufficio federale consulta i Cantoni interessati e l’impresa.
 
-La costruzione e la modifica di edifici e impianti di terzi può essere
-autorizzata unicamente previo consenso dell’Ufficio federale, se:
-a.
+### 5. Smantellamento dell’impianto
 
-incrocia impianti di trasporto in condotta;
+###### Art. 32b[^61]
 
-b.
+Qualora un impianto cessi l’esercizio, l’impresa deve smantellarlo a sue spese e ristabilire lo stato anteriore, nella misura in cui lo esiga l’interesse pubblico.
 
-potrebbe compromettere la sicurezza d’esercizio dell’impianto
-di trasporto in condotta.
+### 6. Proprietà
 
-Art. 29
-8. Spese48
-
-1 Se un nuovo impianto di trasporto in condotta pregiudica vie di
-
-comunicazione, condotte o altri impianti, o se nuove opere di questo
-genere pregiudicano un impianto di trasporto in condotta già esistente,
-le spese dei provvedimenti necessari ad eliminare il pregiudizio sono,
-salvo patto contrario, a carico della nuova opera.
-2 Le contestazioni derivanti dall’applicazione di questa norma sono
-
-trattate secondo la procedura prevista negli articoli 57 e seguenti della
-LEspr.
-
-3. Esercizio
-Art. 3049
-1. Autorizzazione d’esercizio
-
-1 Per l’esercizio di impianti di trasporto in condotta occorre l’auto-
-
-rizzazione dell’Ufficio federale.
-2 L’autorizzazione d’esercizio è rilasciata se:
-
-47
-
-48
-
-49
-
-10
-
-a.
-
-l’impianto di trasporto in condotta è conforme alla presente
-legge, alle disposizioni d’esecuzione e all’approvazione dei
-piani;
-
-b.
-
-l’impresa dispone del personale necessario per un esercizio
-sicuro dell’impianto e per la riparazione immediata dei danni;
-
-c.
-
-è stata conclusa l’assicurazione di responsabilità civile prescritta.
-
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-
-L sugli impianti di trasporto in condotta
-
-746.1
-
-Art. 3150
-2. Efficacia operativa e sicurezza
-dell’esercizio
-
-Gli impianti di trasporto in condotta vanno mantenuti in uno stato di
-efficacia operativa e di conformità alle esigenze di sicurezza.
-Art. 32
-
-3. Guasti
-
-1 Quando l’impianto cessi d’essere stagno, l’impresa deve prendere
-
-immediatamente tutte le misure opportune per evitare o restringere il
-danno e rimuovere al più presto il danno o il pericolo di danni.
-2 L’Ufficio federale e il posto d’allarme designato dal Governo canto-
-
-nale ne devono essere avvisati senza indugio.
-Art. 32a51
-4. Sospensione
-dell’esercizio
-
-1 Qualora le condizioni menzionate nell’articolo 30 capoverso 2 non
-
-siano più soddisfatte, l’esercizio dev’essere sospeso; la sospensione va
-notificata all’Ufficio federale.
-2 L’Ufficio federale può ordinare la sospensione dell’esercizio, segna-
-
-tamente in caso di grave o ripetuta inosservanza delle prescrizioni
-della presente legge, delle disposizioni di esecuzione, dell’approvazione dei piani o delle sue stesse istruzioni.
-3 Prima di prendere la sua decisione, l’Ufficio federale consulta i Can-
-
-toni interessati e l’impresa.
-Art. 32b52
-5. Smantellamento dell’impianto
-
-Qualora un impianto cessi l’esercizio, l’impresa deve smantellarlo a
-sue spese e ristabilire lo stato anteriore, nella misura in cui lo esiga
-l’interesse pubblico.
-Art. 32c53
-
-6. Proprietà
-
-50
-
-51
-
-52
-
-53
+###### Art. 32c[^62]
 
 Salvo disposizione contraria, l’impianto di trasporto in condotta è di proprietà dell’impresa cui è stata concessa l’autorizzazione d’esercizio.
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
+# III. Responsabilità civile e assicurazione
 
-11
+## 1. Responsabilità civile
 
-746.1
+### a. Principio
 
-Impianti di trasporto in condotta
+###### Art. 33
 
-III. Responsabilità civile e assicurazione
-Art. 33
-1. Responsabilità 1 Se per l’esercizio di un impianto di trasporto in condotta, ovvero per
-civile
-un difetto o una manipolazione difettosa d’un simile impianto non in
-a. Principio
+<sup>1</sup> Se per l’esercizio di un impianto di trasporto in condotta, ovvero per un difetto o una manipolazione difettosa d’un simile impianto non in esercizio, una persona rimane uccisa o lesa nella salute, oppure è recato un danno materiale, l’impresa ne è responsabile. Se l’impianto non gli appartiene, il proprietario risponde con lui solidalmente.
 
-esercizio, una persona rimane uccisa o lesa nella salute, oppure è
-recato un danno materiale, l’impresa ne è responsabile. Se l’impianto
-non gli appartiene, il proprietario risponde con lui solidalmente.
+<sup>2</sup> L’impresa o il proprietario è liberato dalla responsabilità qualora provi che il danno è stato cagionato da evento naturale straordinario, da avvenimento bellico o da colpa grave del danneggiato, sempreché non vi sia colpa da parte sua o di persona per la quale debba rispondere.
 
-2 L’impresa o il proprietario è liberato dalla responsabilità qualora
-provi che il danno è stato cagionato da evento naturale straordinario,
-da avvenimento bellico o da colpa grave del danneggiato, sempreché
-non vi sia colpa da parte sua o di persona per la quale debba rispondere.
-3 La responsabilità per danni alla merce trasportata si determina se-
+<sup>3</sup> La responsabilità per danni alla merce trasportata si determina secondo le norme del Codice delle obbligazioni[^63].
 
-condo le norme del Codice delle obbligazioni54.
-Art. 34
-b. Risarcimento,
-riparazione, ecc.
+### b. Risarcimento, riparazione, ecc.
 
-Il modo e la misura del risarcimento, il pagamento di una indennità a
-titolo di riparazione, la responsabilità di più persone e il regresso tra
-obbligati si determinano secondo le disposizioni del Codice delle
-obbligazioni55 concernenti gli atti illeciti.
-Art. 35
+###### Art. 34
 
-2. Assicurazione
-sulla responsabilità civile
-a. Principio
+Il modo e la misura del risarcimento, il pagamento di una indennità a titolo di riparazione, la responsabilità di più persone e il regresso tra obbligati si determinano secondo le disposizioni del Codice delle obbligazioni[^64] concernenti gli atti illeciti.
 
-1 L’impresa
+## 2. Assicurazione sulla responsabilità civile
 
-è tenuta a stipulare con un’impresa d’assicurazione,
-ammessa a operare in Svizzera, un’assicurazione per coprire i rischi
-assicurabili della sua responsabilità civile secondo gli articoli 33 e 34.
+### a. Principio
 
-2 L’assicurazione deve coprire, per ogni sinistro, i diritti dei danneg-
+###### Art. 35
 
-giati fino a una somma di almeno:
-a.
+<sup>1</sup> L’impresa è tenuta a stipulare con un’impresa d’assicurazione, ammessa a operare in Svizzera, un’assicurazione per coprire i rischi assicurabili della sua responsabilità civile secondo gli articoli 33 e 34.
 
-10 milioni di franchi, se si tratta d’impianto di trasporto in
-condotta di combustibili o di carburanti liquidi;
+<sup>2</sup>
 
-b.
+L’assicurazione deve coprire, per ogni sinistro, i diritti dei danneggiati fino a una somma di almeno:
 
-5 milioni di franchi, se si tratta d’impianto di trasporto in condotta di combustibili o carburanti gassosi.
+- a. 10 milioni di franchi, se si tratta d’impianto di trasporto in condotta di combustibili o di carburanti liquidi;
+- b. 5 milioni di franchi, se si tratta d’impianto di trasporto in condotta di combustibili o carburanti gassosi.
 
-3 Queste somme possono essere ristrette o aumentate nell’approva-
+<sup>3</sup> Queste somme possono essere ristrette o aumentate nell’approvazione dei piani[^65], secondo che l’interesse pubblico lo permetta, rispettivamente lo esiga.
 
-zione dei piani56, secondo che l’interesse pubblico lo permetta, rispettivamente lo esiga.
+<sup>4</sup> L’Ufficio federale può esentare interamente o in parte dall’obbligo di stipulare un’assicurazione, qualora sia prestata in altro modo una garanzia equivalente.
 
-54
-55
-56
+<sup>5</sup> La Confederazione e i Cantoni non sono tenuti ad assicurarsi per gli impianti che esercitano.
 
-12
+### b. Sospensione e cessazione dell’assicurazione
 
-RS 220
-RS 220
-Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
+###### Art. 36
 
-L sugli impianti di trasporto in condotta
+La sospensione e la cessazione dell’assicurazione devono essere notificate dall’assicuratore all’Ufficio federale. Esse hanno effetto 30 giorni dopo che questa ne abbia avuto notizia, sempreché nel frattempo non sia stata stipulata una nuova assicurazione.
 
-746.1
+### c. Azione contro l’assicuratore; eccezioni; regresso
 
-4 L’Ufficio federale può esentare interamente o in parte dall’obbligo di
+###### Art. 37
 
-stipulare un’assicurazione, qualora sia prestata in altro modo una
-garanzia equivalente.
-5 La Confederazione e i Cantoni non sono tenuti ad assicurarsi per gli
+<sup>1</sup> Il danneggiato ha un’azione diretta contro l’assicuratore, nei limiti della copertura assicurata.
 
-impianti che esercitano.
-Art. 36
-b. Sospensione e
-cessazione
-dell’assicurazione
+<sup>2</sup> Le eccezioni derivanti dal contratto d’assicurazione o dalla legge federale del 2 aprile 1908[^66] sul contratto d’assicurazione non sono opponibili al danneggiato.
 
-La sospensione e la cessazione dell’assicurazione devono essere notificate dall’assicuratore all’Ufficio federale. Esse hanno effetto
-30 giorni dopo che questa ne abbia avuto notizia, sempreché nel frattempo non sia stata stipulata una nuova assicurazione.
+<sup>3</sup> L’assicuratore ha il regresso contro lo stipulante, nella misura in cui avrebbe diritto di negare o ridurre la sua prestazione secondo il contratto d’assicurazione o la legge federale del 2 aprile 1908 sul contratto d’assicu-razione.
 
-c. Azione contro
-l’assicuratore;
-eccezioni;
-regresso
+### d. Pluralità di danneggiati
 
-1 Il danneggiato ha un’azione diretta contro l’assicuratore, nei limiti
+###### Art. 38
 
-Art. 37
-della copertura assicurata.
-2 Le eccezioni derivanti dal contratto d’assicurazione o dalla legge
+<sup>1</sup> Se le pretese dei danneggiati superano la copertura assicurata, il diritto dei singoli verso l’assicuratore è ridotto proporzionatamente al rapporto fra detta copertura e il totale delle pretese.
 
-federale del 2 aprile 190857 sul contratto d’assicurazione non sono
-opponibili al danneggiato.
-3 L’assicuratore ha il regresso contro lo stipulante, nella misura in cui
-avrebbe diritto di negare o ridurre la sua prestazione secondo il contratto
-d’assicurazione o la legge federale del 2 aprile 1908 sul contratto d’assicurazione.
+<sup>2</sup> Il danneggiato che propone per primo l’azione e l’assicuratore convenuto possono chiedere al giudice adito di invitare gli altri danneggiati a promuovere presso di lui la loro azione entro un determinato termine, indicando loro le conseguenze di un’omissione. Il giudice decide sulla ripartizione dell’indennità d’assicurazione. Nella ripartizione, le pretese avanzate nel termine stabilito devono essere soddisfatte per prime, senza riguardo alle rimanenti.
 
-Art. 38
-d. Pluralità di
-danneggiati
+<sup>3</sup> L’assicuratore che, ignaro delle altre pretese, ha pagato in buona fede a un danneggiato una somma superiore a quella che proporzionatamente gli spettava, è liberato dai suoi obblighi verso gli altri danneggiati fino a concorrenza della somma pagata.
 
-1 Se le pretese dei danneggiati superano la copertura assicurata, il
+## 3. Disposizioni comuni
 
-diritto dei singoli verso l’assicuratore è ridotto proporzionatamente al
-rapporto fra detta copertura e il totale delle pretese.
-2 Il danneggiato che propone per primo l’azione e l’assicuratore con-
+### a. Prescrizione
 
-venuto possono chiedere al giudice adito di invitare gli altri danneggiati a promuovere presso di lui la loro azione entro un determinato
-termine, indicando loro le conseguenze di un’omissione. Il giudice
-decide sulla ripartizione dell’indennità d’assicurazione. Nella ripartizione, le pretese avanzate nel termine stabilito devono essere soddisfatte per prime, senza riguardo alle rimanenti.
-3 L’assicuratore che, ignaro delle altre pretese, ha pagato in buona
+###### Art. 39[^67]
 
-fede a un danneggiato una somma superiore a quella che proporzionatamente gli spettava, è liberato dai suoi obblighi verso gli altri danneggiati fino a concorrenza della somma pagata.
+<sup>1</sup> L’azione di risarcimento o di riparazione per danni cagionati da un impianto di trasporto in condotta si prescrive secondo le disposizioni del Codice delle obbligazioni[^68] concernenti gli atti illeciti.
 
-57
+<sup>2</sup> Il regresso tra le persone civilmente responsabili d’un evento dannoso e il regresso dell’assicuratore si prescrivono in tre anni dal giorno in cui la prestazione è stata interamente fornita e il responsabile è noto.
 
-RS 221.229.1
+### b. ...
 
-13
+###### Art. 40[^69]
 
-746.1
+# IV. Impianti sottoposti alla vigilanza dei Cantoni
 
-Impianti di trasporto in condotta
+## 1. Principio
 
-Art. 3958
-3. Disposizioni
-comuni
-a. Prescrizione
-
-1 L’azione di risarcimento o di riparazione per danni cagionati da un
-
-impianto di trasporto in condotta si prescrive secondo le disposizioni
-del Codice delle obbligazioni59 concernenti gli atti illeciti.
-2 Il regresso tra le persone civilmente responsabili d’un evento dan-
-
-noso e il regresso dell’assicuratore si prescrivono in tre anni dal giorno
-in cui la prestazione è stata interamente fornita e il responsabile è
-noto.
-Art. 4060
-b. …
+###### Art. 41[^70]
 
-IV. Impianti sottoposti alla vigilanza dei Cantoni
-Art. 4161
-1. Principio
+Gli impianti non considerati nell’articolo 1 capoverso 2 e non esentati dalla presente legge in virtù dell’articolo 1 capoverso 4 sono sottoposti, oltre che alle disposizioni del presente capo, soltanto a quelle sull’obbligo di trasporto (art. 13), sulla responsabilità civile e sull’assicurazione (capo III), sulle pene e sulle misure amministrative (capo V) e alle prescrizioni di sicurezza da emanarsi dal Consiglio federale.
 
-Gli impianti non considerati nell’articolo 1 capoverso 2 e non esentati
-dalla presente legge in virtù dell’articolo 1 capoverso 4 sono sottoposti, oltre che alle disposizioni del presente capo, soltanto a quelle
-sull’obbligo di trasporto (art. 13), sulla responsabilità civile e sull’assicurazione (capo III), sulle pene e sulle misure amministrative (capo V)
-e alle prescrizioni di sicurezza da emanarsi dal Consiglio federale.
-Art. 42
+## 2. Obbligo d’una licenza
 
-2. Obbligo d’una
-licenza
+###### Art. 42
 
-1 La costruzione e l’esercizio di impianti secondo l’articolo 41, in
+<sup>1</sup> La costruzione e l’esercizio di impianti secondo l’articolo 41, in quanto non soggiacciano alla vigilanza della Confederazione in virtù dell’articolo 16 capoverso 2, sono sottoposti all’obbligo di una licenza del Governo cantonale o d’un ufficio da esso designato.
 
-quanto non soggiacciano alla vigilanza della Confederazione in virtù
-dell’articolo 16 capoverso 2, sono sottoposti all’obbligo di una licenza
-del Governo cantonale o d’un ufficio da esso designato.
-2 La licenza non può essere negata né sottoposta a condizioni o a oneri
+<sup>2</sup> La licenza non può essere negata né sottoposta a condizioni o a oneri restrittivi, se non nei casi previsti nell’articolo 3 capoverso 1 lettere a a d. Sono riservati le condizioni e gli oneri che servono all’applicazione di altre norme legali.
 
-restrittivi, se non nei casi previsti nell’articolo 3 capoverso 1 lettere a a
-d. Sono riservati le condizioni e gli oneri che servono all’applicazione
-di altre norme legali.
-Art. 43
-3. Vigilanza e
-alta vigilanza
+## 3. Vigilanza e alta vigilanza
 
-58
-59
-60
-61
+###### Art. 43
 
-14
+Gli impianti con licenza cantonale secondo l’articolo 42 soggiacciono alla vigilanza del Cantone e all’alta vigilanza della Confederazione.
 
-Gli impianti con licenza cantonale secondo l’articolo 42 soggiacciono
-alla vigilanza del Cantone e all’alta vigilanza della Confederazione.
+# V. Pene e misure amministrative[^71]
 
-Nuovo testo giusta il n. 13 dell’all. alla LF del 15 giu. 2018 (Revisione della disciplina
-della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-RS 220
-Abrogato dal n. 21 dell’all. alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2017
-(RU 2000 2355; FF 1999 2427).
-Nuovo testo giusta il n. II 11 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal
-1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+## 1. Danneggiamento di impianti di trasporti in condotta e perturbamento dell’esercizio
 
-L sugli impianti di trasporto in condotta
+###### Art. 44
 
-746.1
-
-V. Pene e misure amministrative62
-Art. 44
-1 Chiunque intenzionalmente guasta un impianto di trasporto in con1. Danneggiamento di impiandotta e con ciò, in particolare cagionando un inquinamento o altro
-ti di trasporti in
-condotta e perdannoso perturbamento delle acque aperte o del sottosuolo, mette
-turbamento
-scientemente in pericolo la vita o la salute delle persone o cosa altrui
-dell’esercizio
-
-di notevole valore, è punito con la reclusione o la detenzione.
-
-2 Chiunque intenzionalmente impedisce, perturba o pone in pericolo
-
-l’esercizio di un impianto di trasporto in condotta d’interesse pubblico
-è punito con la detenzione, sempreché non sia applicabile il capoverso 1.
-3 La pena è della detenzione o della multa se il colpevole ha agito per
-
-negligenza.
-Art. 45
-2. Infrazioni
-della legge
-
-1. Chiunque dà informazioni inesatte o incomplete per ottenere un’approvazione dei piani,
-chiunque, senz’esserne autorizzato, incomincia o prosegue la costruzione d’un impianto di trasporto in condotta oppure un’opera di cui
-all’articolo 28,
-chiunque, senz’esserne autorizzato, imprende o prosegue l’esercizio
-d’un impianto di trasporto in condotta,
-chiunque non osserva le condizioni o gli oneri attenenti a un’approvazione dei piani, oppure l’obbligo di stipulare un’assicurazione o di
-fornire garanzie,
-chiunque, cessando d’essere stagno un impianto di trasporto in condotta, non provvede immediatamente ai rimedi e agli avvisi previsti
-nell’articolo 32,
-è punito, ove abbia agito con intenzione, né il fatto costituisca un reato
-più grave, con l’arresto o con la multa fino a 20 000 franchi. Il tentativo e la complicità sono punibili.
-Se le condizioni o gli oneri inosservati sono stati posti per tutelare la
-sicurezza del Paese, l’indipendenza o la neutralità della Svizzera o per
-evitare una dipendenza economica incompatibile con l’interesse generale del Paese, può essere pronunciata la detenzione.
-2. La pena è della multa fino a 10 000 franchi, se il colpevole ha agito
-per negligenza.
-
-62
+<sup>1</sup> Chiunque intenzionalmente guasta un impianto di trasporto in condotta e con ciò, in particolare cagionando un inquinamento o altro dannoso perturbamento delle acque aperte o del sottosuolo, mette scientemente in pericolo la vita o la salute delle persone o cosa altrui di notevole valore, è punito con la reclusione o la detenzione.
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+<sup>2</sup> Chiunque intenzionalmente impedisce, perturba o pone in pericolo l’esercizio di un impianto di trasporto in condotta d’interesse pubblico è punito con la detenzione, sempreché non sia applicabile il capoverso 1.
 
-15
+<sup>3</sup> La pena è della detenzione o della multa se il colpevole ha agito per negligenza.
 
-746.1
+## 2. Infrazioni della legge
 
-Impianti di trasporto in condotta
-
-3. Il Consiglio federale può comminare le stesse pene per le infrazioni
-delle disposizioni d’applicazione.
-4. …63
-Art. 45a64
-2a Altre disposizioni penali
-
-Le disposizioni speciali della legge federale del 22 marzo 197465 sul
-diritto penale amministrativo (art. 14 a 18) sono applicabili.
-Art. 4666
-
-3. Disposizioni
-generali
-
-1 Le disposizioni generali del Codice penale svizzero67 si applicano
-alle infrazioni di cui all’articolo 44.
-2 Le disposizioni generali della legge federale del 22 marzo 197468 sul
-diritto penale amministrativo (art. 2 a 13) si applicano alle infrazioni
-di cui agli articoli 45 e 45a.
-
-Art. 46a69
-3a Procedura e
-competenza
-
-1 Le infrazioni previste nell’articolo 44 soggiacciono alla giurisdizione
-
-penale federale.
-2 Le infrazioni di cui agli articoli 45 e 45a sono perseguite e giudicate
+###### Art. 45
 
-dall’Ufficio federale, secondo le norme procedurali della legge federale del 22 marzo 197470. sul diritto penale amministrativo
-Art. 47
-4. Misure amministrative
+<sup>1.</sup> Chiunque dà informazioni inesatte o incomplete per ottenere un’approvazione dei piani, <br>chiunque, senz’esserne autorizzato, incomincia o prosegue la costruzione d’un impianto di trasporto in condotta oppure un’opera di cui all’articolo 28, <br>chiunque, senz’esserne autorizzato, imprende o prosegue l’esercizio d’un impianto di trasporto in condotta, <br>chiunque non osserva le condizioni o gli oneri attenenti a un’approvazione dei piani, oppure l’obbligo di stipulare un’assicurazione o di fornire garanzie, <br>chiunque, cessando d’essere stagno un impianto di trasporto in condotta, non provvede immediatamente ai rimedi e agli avvisi previsti nell’articolo 32, <br>è punito, ove abbia agito con intenzione, né il fatto costituisca un reato più grave, con l’arresto o con la multa fino a 20 000 franchi. Il tentativo e la complicità sono punibili.
 
-1 Qualora, nonostante un avvertimento, non sia osservata, nel termine
+Se le condizioni o gli oneri inosservati sono stati posti per tutelare la sicurezza del Paese, l’indipendenza o la neutralità della Svizzera o per evitare una dipendenza economica incompatibile con l’interesse generale del Paese, può essere pronunciata la detenzione.
 
-stabilito, una decisione dell’Ufficio federale, questa può eseguirla o
-farla eseguire a spese dell’inadempiente, senza pregiudizio dell’azione
-penale.
-2 …71
+<sup>2.</sup> La pena è della multa fino a 10 000 franchi, se il colpevole ha agito per negligenza.
 
-63
-64
-65
-66
-67
-68
-69
-70
-71
+<sup>3.</sup> Il Consiglio federale può comminare le stesse pene per le infrazioni delle disposizioni d’applicazione.
 
-16
+<sup>4.</sup> ...[^72]
 
-Abrogato dal n. 14 dell’all. al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-Introdotto dal n. 14 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Nuovo testo giusta il n. 14 dell’all. al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
-RS 311.0
-RS 313.0
-Introdotto dal n. 14 dell’all. al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857;
-FF 1971 I 727).
-RS 313.0
-Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF
-1998 2029).
+## 2a Altre disposizioni penali
 
-L sugli impianti di trasporto in condotta
+###### Art. 45a[^73]
 
-746.1
+Le disposizioni speciali della legge federale del 22 marzo 1974[^74] sul diritto penale amministrativo (art. 14 a 18) sono applicabili.
 
-Art. 47a72
-5. Trattamento
-di dati personali
+## 3. Disposizioni generali
 
-1 Le autorità incaricate dell’esecuzione trattano i dati personali neces-
+###### Art. 46[^75]
 
-sari all’applicazione della presente legge, compresi i dati relativi ai
-procedimenti amministrativi e penali e alle sanzioni secondo gli articoli 44 e seguenti.
-2 Possono conservare tali dati in forma elettronica e, se necessario per
+<sup>1</sup> Le disposizioni generali del Codice penale svizzero[^76] si applicano alle infrazioni di cui all’articolo 44.
 
-l’esecuzione unitaria della presente legge, scambiarseli.
+<sup>2</sup> Le disposizioni generali della legge federale del 22 marzo 1974[^77] sul diritto penale amministrativo (art. 2 a 13) si applicano alle infrazioni di cui agli articoli 45 e 45<sup>a</sup>.
 
-VI. Disposizioni transitorie e finali
-Art. 48
-1. Diritto transitorio
-a. Principio
+## 3a Procedura e competenza
 
-1 La
+###### Art. 46a[^78]
 
-presente legge è applicabile, a contare dall’entrata in vigore,
-anche agli impianti di trasporto in condotta in costruzione o in esercizio, riservati gli articoli 49 e 50.
+<sup>1</sup> Le infrazioni previste nell’articolo 44 soggiacciono alla giurisdizione penale federale.
 
-2 Qualora una misura presa in virtù dell’articolo 49 o 50 equivalga a
+<sup>2</sup> Le infrazioni di cui agli articoli 45 e 45<sup>a</sup> sono perseguite e giudicate dall’Ufficio federale, secondo le norme procedurali della legge federale del 22 marzo 1974[^79]. sul diritto penale amministrativo
 
-un’espropriazione, è dovuta un’indennità. Circa la pretesa d’indennità
-decide il Tribunale federale.
-Art. 49
-1 I diritti acquisiti in virtù d’una licenza o d’una concessione cantonale
-b. Impianti con
-licenza o concessono riconosciuti conformemente al capoverso 2.
-sione cantonale
-2 Il
+## 4. Misure amministrative
 
-titolare d’una licenza o d’una concessione cantonale è esente,
-durante la validità della stessa ma non oltre 50 anni dal momento
-dell’entrata in vigore della presente legge, dall’obbligo di chiedere una
-concessione federale. Nel termine di 2 anni da quel momento, egli
-deve conformarsi alle prescrizioni dell’articolo 4. I diritti e gli obblighi del titolare d’una licenza o d’una concessione di costruire e di
-esercitare un impianto di trasporto in condotta, conferita dal Cantone
-prima dell’entrata in vigore della presente legge, non possono essere
-modificati a suo svantaggio in virtù della stessa, se non per cause
-imperative d’interesse pubblico.
+###### Art. 47
 
-3 Nel termine di 3 mesi dall’entrata in vigore della presente legge, i
+<sup>1</sup> Qualora, nonostante un avvertimento, non sia osservata, nel termine stabilito, una decisione dell’Ufficio federale, questa può eseguirla o farla eseguire a spese dell’inadempiente, senza pregiudizio dell’azione penale.
 
-Cantoni trasmettono al Dipartimento tutti i documenti circa gli impianti considerati nell’articolo 1 capoverso 2 da essi autorizzati o conceduti.
+<sup>2</sup> ...[^80]
 
-72
+## 5. Trattamento di dati personali
 
-Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071
-3124; FF 1998 2029).
+###### Art. 47a[^81]
 
-17
+<sup>1</sup> Le autorità incaricate dell’esecuzione trattano i dati personali necessari all’applicazione della presente legge, compresi i dati relativi ai procedimenti amministrativi e penali e alle sanzioni secondo gli articoli 44 e seguenti.
 
-746.1
+<sup>2</sup> Possono conservare tali dati in forma elettronica e, se necessario per l’esecuzione unitaria della presente legge, scambiarseli.
 
-Impianti di trasporto in condotta
+# VI. Disposizioni transitorie e finali
 
-Art. 50
-c. Impianti senza 1 L’impresa per il quale non sia stata accordata una licenza o una conlicenza o concescessione cantonale, deve, entro tre mesi dall’entrata in vigore della
-sione cantonale
+## 1. Diritto transitorio
 
-presente legge, presentare, all’ufficio competente per l’impianto del
-quale si tratta, una domanda di licenza o di concessione, corredata di
-tutte le indicazioni necessarie.
+### a. Principio
 
-2 Fino
+###### Art. 48
 
-alla decisione sulla domanda, l’impresa può proseguire la
-costruzione o l’esercizio, salvo disposizione contraria dell’autorità
-competente ad accordare la licenza o la concessione.
+<sup>1</sup> La presente legge è applicabile, a contare dall’entrata in vigore, anche agli impianti di trasporto in condotta in costruzione o in esercizio, riservati gli articoli 49 e 50.
 
-3 La licenza o la concessione dev’essere accordata, sempreché non
+<sup>2</sup> Qualora una misura presa in virtù dell’articolo 49 o 50 equivalga a un’espropriazione, è dovuta un’indennità. Circa la pretesa d’indennità decide il Tribunale federale.
 
-ostino cause imperative d’interesse pubblico.
-Art. 5173
-2. Disposizioni
-transitorie relative alla
-modifica del
-18 giugno 1999
+### b. Impianti con licenza o concessione cantonale
 
-1 Le concessioni esistenti al momento dell’entrata in vigore della pre-
+###### Art. 49
 
-sente modifica non sono rinnovate alla loro scadenza. Gli impianti
-possono essere tenuti in esercizio.
-2 Le domande di concessione pendenti divengono prive d’oggetto.
-3 Le domande di approvazione dei piani pendenti al momento dell’en-
+<sup>1</sup> I diritti acquisiti in virtù d’una licenza o d’una concessione cantonale sono riconosciuti conformemente al capoverso 2.
 
-trata in vigore della presente legge sono giudicate secondo il nuovo
-diritto.
-4 Ai ricorsi pendenti si applica il diritto procedurale previgente.
-5 Se, per ragioni di cui il concessionario non è tenuto a rispondere,
+<sup>2</sup> Il titolare d’una licenza o d’una concessione cantonale è esente, durante la validità della stessa ma non oltre 50 anni dal momento dell’entrata in vigore della presente legge, dall’obbligo di chiedere una concessione federale. Nel termine di 2 anni da quel momento, egli deve conformarsi alle prescrizioni dell’articolo 4. I diritti e gli obblighi del titolare d’una licenza o d’una concessione di costruire e di esercitare un impianto di trasporto in condotta, conferita dal Cantone prima dell’entrata in vigore della presente legge, non possono essere modificati a suo svantaggio in virtù della stessa, se non per cause imperative d’interesse pubblico.
 
-deve essere sospeso o limitato l’esercizio di un impianto di trasporto
-in condotta per cui una concessione è stata accordata prima dell’entrata in vigore della presente legge, la Confederazione versa al concessionario un’adeguata indennità per il danno che ne risulta.
-Art. 52
-3. Esecuzione
+<sup>3</sup> Nel termine di 3 mesi dall’entrata in vigore della presente legge, i Cantoni trasmettono al Dipartimento tutti i documenti circa gli impianti considerati nell’articolo 1 capoverso 2 da essi autorizzati o conceduti.
 
-1 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della
+### c. Impianti senza licenza o concessione cantonale
 
-presente legge.
-2 Esso emana le necessarie prescrizioni d’applicazione, che indicano
+###### Art. 50
 
-segnatamente:74
+<sup>1</sup> L’impresa per il quale non sia stata accordata una licenza o una concessione cantonale, deve, entro tre mesi dall’entrata in vigore della presente legge, presentare, all’ufficio competente per l’impianto del quale si tratta, una domanda di licenza o di concessione, corredata di tutte le indicazioni necessarie.
 
-73
+<sup>2</sup> Fino alla decisione sulla domanda, l’impresa può proseguire la costruzione o l’esercizio, salvo disposizione contraria dell’autorità competente ad accordare la licenza o la concessione.
 
-74
+<sup>3</sup> La licenza o la concessione dev’essere accordata, sempreché non ostino cause imperative d’interesse pubblico.
 
-18
+## 2. Disposizioni transitorie relative alla modifica del 18 giugno 1999
 
-1.
+###### Art. 51[^82]
 
-gli uffici federali incaricati dell’esecuzione, i loro compiti e la
-loro collaborazione con gli altri uffici interessati;
+<sup>1</sup> Le concessioni esistenti al momento dell’entrata in vigore della presente modifica non sono rinnovate alla loro scadenza. Gli impianti possono essere tenuti in esercizio.
 
-2.
+<sup>2</sup> Le domande di concessione pendenti divengono prive d’oggetto.
 
-i requisiti che gli impianti devono avere a tutela delle persone,
-delle cose e dei diritti importanti;
+<sup>3</sup> Le domande di approvazione dei piani pendenti al momento dell’entrata in vigore della presente legge sono giudicate secondo il nuovo diritto.
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
+<sup>4</sup> Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-L sugli impianti di trasporto in condotta
+<sup>5</sup> Se, per ragioni di cui il concessionario non è tenuto a rispondere, deve essere sospeso o limitato l’esercizio di un impianto di trasporto in condotta per cui una concessione è stata accordata prima dell’entrata in vigore della presente legge, la Confederazione versa al concessionario un’adeguata indennità per il danno che ne risulta.
 
-746.1
+## 3. Esecuzione
 
-3.75 la procedura di approvazione dei piani;
-4.76 le tasse per l’attività dell’Ufficio federale.
-3 I Cantoni regolano, in quanto occorra, le competenze per i compiti
+###### Art. 52
 
-loro assegnati e la procedura applicabile.
-Data dell’entrata in vigore: 1° marzo 196477.
+<sup>1</sup> Il Consiglio federale stabilisce il giorno dell’entrata in vigore della presente legge.
 
-75
+<sup>2</sup>
 
-75
+Esso emana le necessarie prescrizioni d’applicazione, che indicano segnatamente:[^83]
 
-77
+- 1. gli uffici federali incaricati dell’esecuzione, i loro compiti e la loro collaborazione con gli altri uffici interessati;
+- 2. i requisiti che gli impianti devono avere a tutela delle persone, delle cose e dei diritti importanti;
+- 3.[^84] la procedura di approvazione dei piani;
+- 4.[^85] le tasse per l’attività dell’Ufficio federale.
 
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071 3124; FF 1998 2029).
-DCF del 25 feb. 1964.
+<sup>3</sup> I Cantoni regolano, in quanto occorra, le competenze per i compiti loro assegnati e la procedura applicabile.
 
-19
+Data dell’entrata in vigore: 1° marzo 1964[^86].
 
-746.1
-
-20
-
-Impianti di trasporto in condotta
+[^1]: Abbreviazione introdotta dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^2]: [CS 1 3; RU 1961 498,1976 711]. Queste disp. corrispondono agli art. 81, 91, 122 e 123 della Cost. federale del 18 apr. 1999 (RS 101).
+[^3]: Nuovo testo giusta l’all. n. 21 alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001, in vigore dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
+[^4]: FF 1962 1365
+[^5]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^6]: Abrogato dall’all. n. 78 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^7]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^8]: RS 172.021
+[^9]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^10]: RS 711
+[^11]: Introdotto dall’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^12]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^13]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^14]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^15]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^16]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^17]: Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^18]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^19]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^20]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^21]: Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
+[^22]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^23]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^24]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^25]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^26]: Abrogati dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^27]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^28]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^29]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^30]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^31]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^32]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^33]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^34]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^35]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^36]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^37]: RS 172.021
+[^38]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^39]: RS 711
+[^40]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^41]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^42]: RS 172.010
+[^43]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^44]: Abrogato dall’all. n. 78 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 FF 2001 3764).
+[^45]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^46]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^47]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^48]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^49]: RS 711
+[^50]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^51]: Abrogato dall’all. n. 15 della LF del 19 giu. 2020, con effetto dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^52]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^53]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^54]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^55]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^56]: RS 711
+[^57]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
+[^58]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^59]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^60]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^61]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^62]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^63]: RS 220
+[^64]: RS 220
+[^65]: Nuova denominazione giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029). Di detta modifica è stato tenuto conto in tutto il presente testo.
+[^66]: RS 221.229.1
+[^67]: Nuovo testo giusta l’all. n. 13 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^68]: RS 220
+[^69]: Abrogato dell’all. n. 21 alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
+[^70]: Nuovo testo giusta l’all. n. II 11 alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^71]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
+[^72]: Abrogato dall’all. n. 14 al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^73]: Introdotto dall’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^74]: RS 313.0
+[^75]: Nuovo testo giusta l’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
+[^76]: RS 311.0
+[^77]: RS 313.0
+[^78]: Introdotto dall’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^79]: RS 313.0
+[^80]: Abrogato dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071; FF 1998 2029).
+[^81]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^82]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^83]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^84]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^85]: 75 Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
+[^86]: DCF del 25 feb. 1964.
