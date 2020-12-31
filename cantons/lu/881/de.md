@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "881"
 title: "Gesetz über die Ergänzungsleistungen zur AHV/IV"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/58164/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193611/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11001"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 881
 Gesetz
 über die Ergänzungsleistungen zur AHV/IV
-vom 10. September 2007 (Stand 1. Januar 2020)
+vom 10. September 2007 (Stand 1. Januar 2021)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 13. März 2007 1,
@@ -162,6 +162,12 @@ Die Gemeinden tragen den Aufwand, der nach Abzug des Bundesbeitrages verbleibt. 
 Der Anteil der einzelnen Gemeinden am Aufwand berechnet sich nach Massgabe der
 ständigen Wohnbevölkerung des Vorjahres gemäss den Erhebungen der Lustat Statistik
 Luzern. *
+3bis
+
+Für den Zeitraum vom 1. Januar 2021 bis zum 31. Dezember 2022 trägt in Abweichung von Absatz 3 die Wohnsitzgemeinde den Aufwand für Ergänzungsleistungen zu
+einer AHV-Rente für die anrechenbare Tagestaxe von Personen, die dauernd oder längere Zeit in einem Heim leben, soweit diese 165 Franken übersteigt. Massgebend ist der
+Durchschnitt der Kosten der betreffenden Wohnsitzgemeinde an den Stichtagen 31.
+März, 30. Juni, 30. September und 31. Dezember. *
 4
 
 Die Ausgleichskasse Luzern stellt den Gemeinden deren Anteil am Aufwand in Rechnung. *
@@ -223,6 +229,7 @@ Erlass
 § 12 Abs. 2
 § 12 Abs. 2
 § 12 Abs. 3
+§ 12 Abs. 3bis
 § 12 Abs. 4
 
 Beschlussdatum
@@ -243,6 +250,7 @@ Beschlussdatum
 12.12.2016
 18.02.2019
 10.09.2018
+26.10.2020
 18.02.2019
 
 Inkrafttreten
@@ -263,6 +271,7 @@ Inkrafttreten
 01.03.2017
 01.01.2020
 01.01.2019
+01.01.2021
 01.01.2020
 
 Änderung
@@ -284,6 +293,7 @@ geändert
 geändert
 geändert
 eingefügt
+eingefügt
 
 Fundstelle G
 K 2007 2497 | G 2007 372
@@ -303,6 +313,7 @@ G 2019-017
 G 2017-034
 G 2019-017
 G 2018-066
+G 2021-006
 G 2019-017
 
 6
@@ -329,6 +340,7 @@ Beschlussdatum
 18.02.2019
 18.02.2019
 18.02.2019
+26.10.2020
 
 Inkrafttreten
 01.01.2008
@@ -349,6 +361,7 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.01.2021
 
 Element
 Erlass
@@ -369,6 +382,7 @@ Erlass
 § 12 Abs. 1
 § 12 Abs. 2
 § 12 Abs. 4
+§ 12 Abs. 3bis
 
 Änderung
 Erstfassung
@@ -388,6 +402,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 
 Fundstelle G
@@ -409,3 +424,4 @@ G 2019-017
 G 2019-017
 G 2019-017
 G 2019-017
+G 2021-006
