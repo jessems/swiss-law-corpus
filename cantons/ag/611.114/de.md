@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "611.114"
 title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.lexfind.ch/tolv/188412/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/244085/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1718"
 format: "pdf"
 ---
@@ -14,39 +14,44 @@ format: "pdf"
 Verordnung
 über die Verwendung der Mittel des Swisslos-Sportfonds
 (Swisslos-Sportfonds-Verordnung, SLSFV)
-Vom 20. Mai 2015 (Stand 1. Juni 2020)
+Vom 20. Mai 2015 (Stand 1. Januar 2021)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben
-und Finanzen (DAF) vom 5. Juni 2012 1),
+gestützt auf § 3 Abs. 3 des Geldspielgesetzes des Kantons Aargau (GSG) vom
+30. Juni 2020 1) und § 33 des Dekrets über die wirkungsorientierte Steuerung von
+Aufgaben und Finanzen (DAF) vom 5. Juni 2012 2), *
 beschliesst:
 
 1. Beiträge
 1.1. Allgemeines
 § 1
 Grundsätze
-1 Die Mittel des Swisslos-Sportfonds des Kantons Aargau werden zur Sport- und
-Bewegungsförderung verwendet.
-2 Die Verwendung von Mitteln aus dem Swisslos-Sportfonds zur Finanzierung von
+1
+Die Mittel des Swisslos-Sportfonds des Kantons Aargau werden zur Sport- und Bewegungsförderung verwendet.
+2
+Die Verwendung von Mitteln aus dem Swisslos-Sportfonds zur Finanzierung von
 Tätigkeiten im Kernbereich der öffentlichen Aufgaben und von Vorhaben, die keinen gemeinnützigen Zwecken dienen, ist ausgeschlossen.
-3 Es besteht kein Rechtsanspruch auf Beiträge aus dem Swisslos-Sportfonds.
-4 Beitragszusicherungen und -leistungen können mit Auflagen und Bedingungen
+3
+Es besteht kein Rechtsanspruch auf Beiträge aus dem Swisslos-Sportfonds.
+4
+Beitragszusicherungen und -leistungen können mit Auflagen und Bedingungen
 verbunden werden.
 
 1)
+2)
 
+SAR 959.300
 SAR 612.310
 
 * Änderungstabellen am Schluss des Erlasses
-AGS 2015/3-18
 
 1
 
 611.114
-
 § 2
 Förderbereiche
-1 Beiträge können in folgenden Bereichen geleistet werden:
+1
+Beiträge können in folgenden Bereichen geleistet werden:
 a)
 Sportbauten und -anlagen,
 b)
@@ -63,95 +68,121 @@ Sportveranstaltungen und Projekte.
 1.2. Sportbauten und -anlagen
 § 3
 Gegenstand
-1 Beiträge können ausgerichtet werden an den Erwerb, die Erstellung, die Erneuerung und die Erweiterung zweckmässiger Sportbauten und -anlagen mit Standort im
+1
+Beiträge können ausgerichtet werden an den Erwerb, die Erstellung, die Erneuerung und die Erweiterung zweckmässiger Sportbauten und -anlagen mit Standort im
 Kanton Aargau oder mit Bezug zum Aargauer Sport, wenn der Bedarf nach der Baute oder der Anlage ausgewiesen ist.
-2 Keine Beiträge werden insbesondere ausgerichtet an Klub- und Aufenthaltsräume,
+2
+Keine Beiträge werden insbesondere ausgerichtet an Klub- und Aufenthaltsräume,
 den Landerwerb, die Baurechtszinsen sowie an den Unterhalt von Bauten und Anlagen mit Ausnahme der Präparierung von Skipisten und Loipen.
 § 4
 Höhe der Beiträge
 1
 Die Beiträge betragen maximal 40 % der anrechenbaren Kosten, jedoch höchstens
-Fr. 200'000.– pro Baute oder Anlage innert fünf Jahren. Aufwendungen, die im Kostenvoranschlag nicht enthalten sind, und Überschreitungen des Kostenvoranschlags
-von über 15 % können nicht angerechnet werden. *
-2 An Bauten und Anlagen, die von mindestens überregionalem Interesse sind, können höhere Beiträge gewährt werden. Die Vorgaben gemäss Absatz 1 müssen dabei
+Fr. 200'000.– pro Baute oder Anlage innert fünf Jahren. Aufwendungen, die im
+Kostenvoranschlag nicht enthalten sind, und Überschreitungen des Kostenvoranschlags von über 15 % können nicht angerechnet werden. *
+2
+An Bauten und Anlagen, die von mindestens überregionalem Interesse sind, können höhere Beiträge gewährt werden. Die Vorgaben gemäss Absatz 1 müssen dabei
 nicht beachtet werden.
 § 5
 Beitragsgesuche
-1 Beitragsgesuche sind zusammen mit dem Projektbeschrieb, den Projektplänen,
+1
+Beitragsgesuche sind zusammen mit dem Projektbeschrieb, den Projektplänen,
 dem Finanzierungskonzept, allfälligen Baurechts-, Kauf-, Miet- oder Pachtverträgen
 sowie einem detaillierten Kostenvoranschlag vor dem Erwerb beziehungsweise vor
 Baubeginn dem Departement Bildung, Kultur und Sport (BKS) einzureichen.
-2 Bei Gesuchen gemäss § 4 Abs. 2 ist zusätzlich ein Bericht zur raum- und verkehrsplanerischen Zweckmässigkeit des Standorts einzureichen.
-3 Auf Gesuche, die erst nach dem Erwerb beziehungsweise nach Baubeginn eingereicht werden, wird nicht eingetreten.
+2
+Bei Gesuchen gemäss § 4 Abs. 2 ist zusätzlich ein Bericht zur raum- und verkehrsplanerischen Zweckmässigkeit des Standorts einzureichen.
+3
+Auf Gesuche, die erst nach dem Erwerb beziehungsweise nach Baubeginn eingereicht werden, wird nicht eingetreten.
 
 2
 
 611.114
 § 6
 Beitragszusicherungen und Auszahlung
-1 Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, kantonalen und kommunalen
+1
+Beitragszusicherungen erfolgen unter dem Vorbehalt, dass alle notwendigen Bewilligungen und Zustimmungen des eidgenössischen, kantonalen und kommunalen
 Rechts erteilt werden.
-2 Beitragszusicherungen verfallen, wenn innert drei Jahren seit der Zusicherung kein
+2
+Beitragszusicherungen verfallen, wenn innert drei Jahren seit der Zusicherung kein
 Erwerb erfolgt beziehungsweise mit dem Bauvorhaben nicht begonnen wird.
-3 Zugesicherte Beiträge werden nach Vorlage der Kaufpreisüberweisung beziehungsweise der Bauabrechnung und der Zahlungsbelege ausbezahlt, sofern die Abrechnung innert fünf Jahren seit der Beitragszusicherung eingereicht wird. Auf begründetes Gesuch hin kann diese Frist verlängert werden.
+3
+Zugesicherte Beiträge werden nach Vorlage der Kaufpreisüberweisung beziehungsweise der Bauabrechnung und der Zahlungsbelege ausbezahlt, sofern die Abrechnung innert fünf Jahren seit der Beitragszusicherung eingereicht wird. Auf begründetes Gesuch hin kann diese Frist verlängert werden.
 
 1.3. Sportgeräte und -material
 § 7
 Gegenstand und Höhe der Beiträge
-1 Die Anschaffung von Sportgeräten und -material kann mit einem Beitrag bis maximal 40 % der ausgewiesenen Kosten unterstützt werden.
-2 An persönliche Sportgeräte, -bekleidung und persönliches Sportmaterial werden
+1
+Die Anschaffung von Sportgeräten und -material kann mit einem Beitrag bis maximal 40 % der ausgewiesenen Kosten unterstützt werden.
+2
+An persönliche Sportgeräte, -bekleidung und persönliches Sportmaterial werden
 keine Beiträge ausgerichtet.
 § 8
 Beitragsgesuche
-1 Pro Kalenderjahr kann dem BKS ein Beitragsgesuch gestellt werden.
-2 Gesuche sind mit dem offiziellen Formular unter Beilage der Rechnungen und
+1
+Pro Kalenderjahr kann dem BKS ein Beitragsgesuch gestellt werden.
+2
+Gesuche sind mit dem offiziellen Formular unter Beilage der Rechnungen und
 Zahlungsbelege einzureichen.
-3 Keine Beiträge können ausgerichtet werden, wenn die Rechnungsstellung bei der
+3
+Keine Beiträge können ausgerichtet werden, wenn die Rechnungsstellung bei der
 Gesuchseingabe über drei Jahre zurückliegt.
 
 1.4. Kurse und Lager
 § 9
 Aus- und Weiterbildungskurse
-1 Beiträge können ausgerichtet werden an Aus- und Weiterbildungskurse für Trainerinnen und Trainer sowie Funktionärinnen und Funktionäre, die von aargauischen,
-interkantonalen und nationalen Sport- und Jugendverbänden sowie von Swiss
-Olympic im Kanton Aargau durchgeführt werden.
-2 Pro teilnehmende Person und Kurstag werden Fr. 30.–, für Halbtages- und Abendkurse Fr. 15.– ausgerichtet.
-3 Sportverbänden kann für Leitende von Schieds- und Kampfrichterkursen,
-die Absolventinnen und Absolventen dieser Kurse im praktischen Einsatz inspizieren, ein Beitrag von Fr. 50.– pro Inspektionstag ausgerichtet werden.
+1
+Beiträge können ausgerichtet werden an Aus- und Weiterbildungskurse für Trainerinnen und Trainer sowie Funktionärinnen und Funktionäre, die von aargauischen,
+interkantonalen und nationalen Sport- und Jugendverbänden sowie von Swiss Olympic im Kanton Aargau durchgeführt werden.
+2
+Pro teilnehmende Person und Kurstag werden Fr. 30.–, für Halbtages- und Abendkurse Fr. 15.– ausgerichtet.
+3
+Sportverbänden kann für Leitende von Schieds- und Kampfrichterkursen, die Absolventinnen und Absolventen dieser Kurse im praktischen Einsatz inspizieren, ein
+Beitrag von Fr. 50.– pro Inspektionstag ausgerichtet werden.
 
 3
 
 611.114
-4 Nicht beitragsberechtigt sind Kurse, die nach den Vorschriften des Bundesgesetzes
+4
 
+Nicht beitragsberechtigt sind Kurse, die nach den Vorschriften des Bundesgesetzes
 über die Förderung von Sport und Bewegung (Sportförderungsgesetz, SpoFöG) vom
-17. Juni 2011 1) unterstützt werden.
+17. Juni 2011 3) unterstützt werden.
 § 10
 Sport- und Jugendlager
-1 Beiträge können ausgerichtet werden an Lager, die mindestens fünf Tage dauern,
+1
+Beiträge können ausgerichtet werden an Lager, die mindestens fünf Tage dauern,
 deren Programme mehrheitlich aus sportlichen Tätigkeiten bestehen und die von
 aargauischen Sport- und Jugendverbänden durchgeführt werden.
-2 Pro teilnehmende Person und Lagerwoche werden Fr. 40.– ausgerichtet.
-3 An Lager von interkantonalen und nationalen Sport- und Jugendverbänden können
+2
+Pro teilnehmende Person und Lagerwoche werden Fr. 40.– ausgerichtet.
+3
+An Lager von interkantonalen und nationalen Sport- und Jugendverbänden können
 für Personen mit Wohnsitz im Kanton Aargau Beiträge gemäss Absatz 2 ausgerichtet werden.
-4 Lager, die gemäss den Vorschriften des Sportförderungsgesetzes unterstützt werden, können mit Ausnahme der Lager nationaler Verbände keine Beiträge erhalten.
+4
+Lager, die gemäss den Vorschriften des Sportförderungsgesetzes unterstützt werden, können mit Ausnahme der Lager nationaler Verbände keine Beiträge erhalten.
 § 11
 Beitragsgesuche und Abrechnung
-1 Beitragsgesuche sind dem BKS jeweils vor Kurs- oder Lagerbeginn mit dem offiziellen Formular einzureichen. Auf verspätet eingereichte Gesuche wird nicht eingetreten.
-2 Die Abrechnung ist dem BKS innert 30 Tagen seit Kurs- oder Lagerende einzureichen.
-3 Wird die Abrechnung ohne zwingenden Grund verspätet eingereicht, kann der
-Beitrag gekürzt oder gestrichen werden.
+1
+Beitragsgesuche sind dem BKS jeweils vor Kurs- oder Lagerbeginn mit dem offiziellen Formular einzureichen. Auf verspätet eingereichte Gesuche wird nicht eingetreten.
+2
+Die Abrechnung ist dem BKS innert 30 Tagen seit Kurs- oder Lagerende einzureichen.
+3
+Wird die Abrechnung ohne zwingenden Grund verspätet eingereicht, kann der Beitrag gekürzt oder gestrichen werden.
 
 1.5. Breitensport
 § 12
 Nachwuchsförderung
-1 Die Nachwuchsförderung der aargauischen Sport- und Jugendverbände kann mit
+1
+Die Nachwuchsförderung der aargauischen Sport- und Jugendverbände kann mit
 jährlichen Beiträgen unterstützt werden.
-2 Ausser- und interkantonale Verbände können für die Förderung ihrer Jugendmitglieder mit Wohnsitz im Kanton Aargau Beiträge erhalten, wenn ein entsprechender
+2
+Ausser- und interkantonale Verbände können für die Förderung ihrer Jugendmitglieder mit Wohnsitz im Kanton Aargau Beiträge erhalten, wenn ein entsprechender
 aargauischer Verband fehlt.
-3 Die Beiträge bemessen sich nach Art und Umfang der Förderungs- und Ausbildungsmassnahmen sowie nach der Grösse des Verbands und dem prozentualen Anteil an Jugendmitgliedern.
+3
+Die Beiträge bemessen sich nach Art und Umfang der Förderungs- und Ausbildungsmassnahmen sowie nach der Grösse des Verbands und dem prozentualen Anteil an Jugendmitgliedern.
 
-1)
+3)
 
 4
 
@@ -161,19 +192,21 @@ SR 415.0
 1.6. Nachwuchsleistungs- und Spitzensport
 § 13
 Förderbeiträge
-1 Athletinnen und Athleten, die eine Swiss Olympic Card (Gold, Silber, Bronze,
-Elite) besitzen und im Kanton Aargau Wohnsitz haben, können mit Förderbeiträgen
-unterstützt werden. Die Beiträge werden anhand der Kriterien für Entschädigungen
-der Sporthilfe Schweiz festgelegt.
-2 Aargauer Mannschaften der höchsten und der zweithöchsten nationalen Liga können mit Förderbeiträgen unterstützt werden, wenn sie über ein nachhaltiges Förderkonzept verfügen. Die Höhe der Beiträge ist abhängig von der Einstufung der Sportart durch Swiss Olympic, der Bedeutung der Sportart im Kanton und der Qualität
+1
+Athletinnen und Athleten, die eine Swiss Olympic Card (Gold, Silber, Bronze, Elite) besitzen und im Kanton Aargau Wohnsitz haben, können mit Förderbeiträgen unterstützt werden. Die Beiträge werden anhand der Kriterien für Entschädigungen der
+Sporthilfe Schweiz festgelegt.
+2
+Aargauer Mannschaften der höchsten und der zweithöchsten nationalen Liga können mit Förderbeiträgen unterstützt werden, wenn sie über ein nachhaltiges Förderkonzept verfügen. Die Höhe der Beiträge ist abhängig von der Einstufung der Sportart durch Swiss Olympic, der Bedeutung der Sportart im Kanton und der Qualität
 des Förderkonzepts.
-3 Regionale und nationale Trainingsstützpunkte im Kanton Aargau, die vom Bund
+3
+Regionale und nationale Trainingsstützpunkte im Kanton Aargau, die vom Bund
 über die J+S Nachwuchsförderung unterstützt werden, sowie Trainingsstützpunkte
 im Kanton für den Spitzensport können an die Entschädigung der Trainerinnen,
 Trainer und Betreuungspersonen der Athletinnen und Athleten Förderbeiträge erhalten. Die Beiträge werden anhand der Kriterien des Bundes bei der J+S Nachwuchsförderung festgelegt.
 § 14
 Erfolgsbeiträge
-1 Athletinnen und Athleten mit Wohnsitz im Kanton Aargau, die an Olympischen
+1
+Athletinnen und Athleten mit Wohnsitz im Kanton Aargau, die an Olympischen
 oder Paralympischen Spielen teilnehmen, können folgende Erfolgsbeiträge erhalten:
 a)
 Goldmedaille
@@ -190,15 +223,19 @@ Fr. 4'000.–
 e)
 Teilnahme
 Fr. 2'000.–
-2 Aargauer Teams, die an Olympischen oder Paralympischen Spielen teilnehmen,
+2
+Aargauer Teams, die an Olympischen oder Paralympischen Spielen teilnehmen,
 können Erfolgsbeiträge gemäss Absatz 1 erhalten.
-3 Aargauer Teams und Mannschaften, die an Schweizermeisterschaften der Elite
+3
+Aargauer Teams und Mannschaften, die an Schweizermeisterschaften der Elite
 oder in der höchsten nationalen Liga eine Platzierung unter den ersten drei erreichen,
 können Erfolgsbeiträge erhalten. Die Höhe der Beiträge ist abhängig von der Einstufung der Sportart durch Swiss Olympic und der Bedeutung der Sportart im Kanton.
 § 15
 Sportmedizinische Untersuchungen
-1 Sportmedizinische Untersuchungen, die beim Besuch eines speziellen aargauischen Bildungsangebots für Sportlerinnen und Sportler absolviert werden müssen,
-können mit Beiträgen unterstützt werden.
+1
+Sportmedizinische Untersuchungen, die beim Besuch eines speziellen aargauischen
+Bildungsangebots für Sportlerinnen und Sportler absolviert werden müssen, können
+mit Beiträgen unterstützt werden.
 
 5
 
@@ -206,46 +243,53 @@ können mit Beiträgen unterstützt werden.
 1.7. Sportveranstaltungen und Projekte
 § 16
 Sportveranstaltungen
-1 Internationale, nationale, kantonale und regionale Sportveranstaltungen, die im
+1
+Internationale, nationale, kantonale und regionale Sportveranstaltungen, die im
 Kanton Aargau durchgeführt werden, können mit Beiträgen, Ehrengaben und Defizitgarantien unterstützt werden.
 § 17
 Projekte
-1 Projekte zur Sport- und Bewegungsförderung und zur Erschliessung neuer Zielgruppen können mit Beiträgen unterstützt werden.
-2 Die Teilnahme an nationalen Präventionsprogrammen kann mit Beiträgen unterstützt werden.
+1
+Projekte zur Sport- und Bewegungsförderung und zur Erschliessung neuer Zielgruppen können mit Beiträgen unterstützt werden.
+2
+Die Teilnahme an nationalen Präventionsprogrammen kann mit Beiträgen unterstützt werden.
 
 1.8. Weitere Bestimmungen
 § 18
 Sichtbarmachung der Unterstützung
-1 Wer mit Mitteln aus dem Swisslos-Sportfonds des Kantons Aargau unterstützt
+1
+Wer mit Mitteln aus dem Swisslos-Sportfonds des Kantons Aargau unterstützt
 wird, ist verpflichtet, die Unterstützung gemäss den Vorgaben und Abmachungen
 sichtbar zu machen.
 § 19
 Kürzung, Verweigerung und Rückforderung von Beiträgen
-1 Werden Vorschriften dieser Verordnung missachtet, Beiträge zu Unrecht beansprucht oder zweckwidrig verwendet, Auflagen, Bedingungen und Abmachungen
+1
+Werden Vorschriften dieser Verordnung missachtet, Beiträge zu Unrecht beansprucht oder zweckwidrig verwendet, Auflagen, Bedingungen und Abmachungen
 nicht eingehalten, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
-2 Die strafrechtliche Verfolgung bleibt vorbehalten.
+2
+Die strafrechtliche Verfolgung bleibt vorbehalten.
 
 2. Organisation
 § 20
 Zuständigkeiten des Regierungsrats
-1 Der Regierungsrat
+1
+Der Regierungsrat
 a)
 genehmigt die Finanzplanung, das jährliche Budget und die Jahresrechnung
 und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts
-mit Jahresrechnung über die Verwendung der Mittel aus dem SwisslosSportfonds,
+mit Jahresrechnung über die Verwendung der Mittel aus dem Swisslos-Sportfonds,
 b)
 entscheidet über Beitragsgesuche, wenn der beantragte Beitrag Fr. 250'000.–
 übersteigt,
 c)
-wählt die Mitglieder der Sportkommission einschliesslich der Präsidentin
-beziehungsweise des Präsidenten.
+wählt die Mitglieder der Sportkommission einschliesslich der Präsidentin beziehungsweise des Präsidenten.
 
 6
 
 611.114
 § 21
 Zuständigkeiten des BKS
-1 Das BKS
+1
+Das BKS
 a)
 entscheidet über die Beitragsgesuche, soweit nicht der Regierungsrat zuständig ist,
 b)
@@ -254,18 +298,19 @@ stellt dem Regierungsrat Antrag zu Gesuchen um Ausrichtung von Beiträgen
 c)
 prüft die Abrechnungen und Belege und veranlasst die Auszahlung der zugesicherten und zugesprochenen Beiträge,
 d)
-erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und
-unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung,
+erstellt die Jahresrechnung, lässt sie durch die Finanzkontrolle prüfen und unterbreitet sie dem Regierungsrat zusammen mit dem Jahresbericht zur Genehmigung,
 e)
 führt die Geschäfte der Sportkommission.
 § 22
 Sportkommission
-1 Die Sportkommission ist beratendes Organ des Regierungsrats und des BKS in
-Belangen des Sports und bezüglich des Vollzugs dieser Verordnung.
-2 Sie setzt sich aus neun bis elf Mitgliedern zusammen. Die Leiterin beziehungsweise der Leiter der Sektion Sport des BKS gehört der Kommission von Amtes wegen
+1
+Die Sportkommission ist beratendes Organ des Regierungsrats und des BKS in Belangen des Sports und bezüglich des Vollzugs dieser Verordnung.
+2
+Sie setzt sich aus neun bis elf Mitgliedern zusammen. Die Leiterin beziehungsweise der Leiter der Sektion Sport des BKS gehört der Kommission von Amtes wegen
 an. Die anderen Departemente sind je mit einem Mitglied in der Sportkommission
 vertreten.
-3 Die Mitglieder der Sportkommission erhalten zu Lasten des Swisslos-Sportfonds
+3
+Die Mitglieder der Sportkommission erhalten zu Lasten des Swisslos-Sportfonds
 Sitzungsgelder und Reiseentschädigungen gemäss den entsprechenden kantonalen
 Bestimmungen.
 
@@ -275,12 +320,15 @@ Bestimmungen.
 …
 
 § 23a * Sonderregelung COVID-19
-1 Zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen
+1
+Zur subsidiären Abfederung der durch die Bekämpfung des Coronavirus (COVID19) entstandenen finanziellen Schäden von natürlichen und juristischen Personen
 können unter der Voraussetzung von § 1 Abs. 1 Unterstützungsbeiträge geleistet
 werden.
-2 Dasselbe gilt für Athletinnen und Athleten des Nachwuchsleistungs- und des Spitzensports gemäss § 13 Abs. 1 sowie für regionale und nationale Trainingsstützpunkte im Kanton Aargau gemäss § 13 Abs. 3.
+2
+Dasselbe gilt für Athletinnen und Athleten des Nachwuchsleistungs- und des Spitzensports gemäss § 13 Abs. 1 sowie für regionale und nationale Trainingsstützpunkte im Kanton Aargau gemäss § 13 Abs. 3.
 § 23b * Übergangsbestimmung zur Änderung vom 20. Mai 2020
-1 Die im Zeitpunkt des Inkrafttretens der Rechtsänderung hängigen Gesuche werden
+1
+Die im Zeitpunkt des Inkrafttretens der Rechtsänderung hängigen Gesuche werden
 nach neuem Recht beurteilt.
 
 7
@@ -288,7 +336,8 @@ nach neuem Recht beurteilt.
 611.114
 § 24
 Inkrafttreten
-1 Diese Verordnung tritt am 1. August 2015 in Kraft.
+1
+Diese Verordnung tritt am 1. August 2015 in Kraft.
 
 Aarau, 20. Mai 2015
 
@@ -304,34 +353,44 @@ GRÜNENFELDER
 
 Änderungstabelle - Nach Beschluss
 Beschluss
+20.05.2015
 15.04.2020
 20.05.2020
 20.05.2020
 20.05.2020
+11.11.2020
 
 Inkrafttreten
+01.08.2015
 20.04.2020
 01.06.2020
 01.06.2020
 01.06.2020
+01.01.2021
 
 Element
+Erlass
 § 23a
 § 4 Abs. 1
 § 23
 § 23b
+Ingress
 
 Änderung
+Erstfassung
 eingefügt
 geändert
 aufgehoben
 eingefügt
+geändert
 
 AGS Fundstelle
-AGS 2020/5-10
-AGS 2020/8-01
-AGS 2020/8-01
-AGS 2020/8-01
+2015/3-18
+2020/5-10
+2020/8-01
+2020/8-01
+2020/8-01
+2020/15-24
 
 9
 
@@ -339,6 +398,8 @@ AGS 2020/8-01
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+Ingress
 § 4 Abs. 1
 § 23
 § 23a
@@ -347,25 +408,33 @@ Element
 10
 
 Beschluss
+20.05.2015
+11.11.2020
 20.05.2020
 20.05.2020
 15.04.2020
 20.05.2020
 
 Inkrafttreten
+01.08.2015
+01.01.2021
 01.06.2020
 01.06.2020
 20.04.2020
 01.06.2020
 
 Änderung
+Erstfassung
+geändert
 geändert
 aufgehoben
 eingefügt
 eingefügt
 
 AGS Fundstelle
-AGS 2020/8-01
-AGS 2020/8-01
-AGS 2020/5-10
-AGS 2020/8-01
+2015/3-18
+2020/15-24
+2020/8-01
+2020/8-01
+2020/5-10
+2020/8-01
