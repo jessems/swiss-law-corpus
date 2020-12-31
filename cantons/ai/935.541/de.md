@@ -1,0 +1,48 @@
+---
+jurisdiction: "AI"
+number: "935.541"
+title: "Grossratsbeschluss über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019"
+lang: "de"
+version: "2021-01-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/935.541/versions/2105/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/33238"
+format: "lexwork"
+---
+
+935.541
+
+Grossratsbeschluss über den Beitritt zum Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019
+
+(GSK)
+
+vom 02.12.2019 (Stand 01.01.2021)
+
+Der Grosse Rat des Kantons Appenzell I.Rh.,
+
+gestützt auf Art. 2 Abs. 3 und Art. 27 Abs. 3 der Kantonsverfassung vom 24. Wintermonat 1872,
+
+beschliesst:
+
+###### Art. 1 Beitritt
+
+<sup>1</sup> Der Kanton Appenzell I.Rh. tritt dem Gesamtschweizerischen Geldspielkonkordat vom 20. Mai 2019 bei.
+
+###### Art. 2 Vollzug
+
+<sup>1</sup> Der Vollzug des Konkordats obliegt der Standeskommission.
+
+<sup>2</sup> Für geringfügige Änderungen des Konkordats ist die Standeskommission zuständig.
+
+cGS 2020-53
+
+# Änderungstabelle – Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 02.12.2019 | 01.01.2021 | Erlass | Erstfassung | 2020-53 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 02.12.2019 | 01.01.2021 | Erstfassung | 2020-53 |
