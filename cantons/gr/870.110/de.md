@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "870.110"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/40974/de"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/192738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7863"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung zum Einführungsgesetz zum Bundesgesetz
 über den Strassenverkehr (RVzEGzSVG)
-Vom 8. Dezember 2008 (Stand 1. Januar 2020)
+Vom 8. Dezember 2008 (Stand 1. Januar 2021)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 8. Dezember 2008
@@ -215,8 +215,8 @@ Art. 15
 Ermässigung von Amtes wegen
 1
 Die Verkehrssteuer wird ermässigt:
-a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 110 g/km;
-b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 95 g/km;
+a) * um 60 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 105 g/km (nach NEFZ1)) beziehungsweise 125 g/km (nach WLTP2));
+b) * um 80 Prozent für leichte Motorfahrzeuge mit einem maximalen CO2-Ausstoss von 90 g/km (nach NEFZ) beziehungsweise 110 g/km (nach WLTP);
 c)
 um 80 Prozent für schwere Motorfahrzeuge der jeweils strengsten auf dem
 Schweizer Markt erhältlichen EURO-Klasse.
@@ -244,6 +244,11 @@ b) * um 50 Prozent für Fahrzeuge, die gemäss Fahrzeugausweis im öffentlichen
 Linienverkehr eingesetzt werden.
 2
 Erlass und Ermässigung gelten ab Gesuchseingang. Bereits bezahlte Verkehrssteuern werden nur für das laufende Jahr und in sinngemässer Anwendung von Artikel 13 Absatz 3 erstattet.
+1)
+2)
+
+Neuer Europäischer Fahrzyklus
+Worldwide harmonized Light vehicles Test Procedure
 
 5
 
@@ -310,9 +315,9 @@ Erhebung von Sicherheitsleistungen richtet sich nach dem Bundesrecht.
 Art. 21
 Inkraftsetzung
 1
-Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 19771).
+Diese Verordnung tritt auf den 1. Januar 2009 in Kraft. Sie ersetzt die regierungsrätliche Vollziehungsverordnung vom 24. Oktober 19773).
 
-1)
+3)
 
 AGS 1977, 209 und Änderungen gemäss Register Amtliche Gesetzessammlung
 
@@ -337,6 +342,8 @@ Beschluss
 19.12.2017
 10.12.2019
 10.12.2019
+10.11.2020
+10.11.2020
 
 8
 
@@ -356,6 +363,8 @@ Inkrafttreten
 01.01.2018
 01.01.2020
 01.01.2020
+01.01.2021
+01.01.2021
 
 Element
 Erlass
@@ -373,6 +382,8 @@ Art. 2 Abs. 1
 Art. 2 Abs. 1, b)
 Art. 20
 Art. 20 Abs. 1
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
 
 Änderung
 Erstfassung
@@ -390,6 +401,8 @@ geändert
 geändert
 Titel geändert
 aufgehoben
+geändert
+geändert
 
 AGS Fundstelle
 2010, 4817
@@ -402,6 +415,8 @@ AGS Fundstelle
 2017-048
 2019-030
 2019-030
+2020-051
+2020-051
 
 870.110
 
@@ -415,6 +430,8 @@ Art. 3 Abs. 1, d)
 Art. 14 Abs. 1
 Art. 15 Abs. 1, a)
 Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, a)
+Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
 Art. 15 Abs. 1, b)
 Art. 16 Abs. 1, b)
@@ -432,8 +449,10 @@ Beschluss
 09.09.2014
 09.09.2014
 27.09.2016
+10.11.2020
 09.09.2014
 27.09.2016
+10.11.2020
 09.09.2014
 21.12.2010
 21.12.2010
@@ -449,8 +468,10 @@ Inkrafttreten
 01.01.2015
 01.01.2015
 01.01.2017
+01.01.2021
 01.01.2015
 01.01.2017
+01.01.2021
 01.10.2014
 01.01.2011
 01.01.2011
@@ -470,6 +491,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
 totalrevidiert
 Titel geändert
 aufgehoben
@@ -480,7 +503,9 @@ AGS Fundstelle
 2017-048
 2010, 4817
 2016-022
+2020-051
 2016-022
+2020-051
 2010, 4817
 2010, 4817
 2019-030
