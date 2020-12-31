@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "871.11"
 title: "Ordonnance sur la protection contre les incendies et les dangers naturels et sur le ramonage"
 lang: "fr"
-version: "2015-02-24"
-source: "https://www.lexfind.ch/tolv/49111/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/193569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9271"
 format: "pdf"
 ---
@@ -97,9 +97,9 @@ titulaire et, en règle générale, à un employé et à un apprenti.
 
 Les communes peuvent, au besoin, être réparties entre plusieurs
 arrondissements.
-4 Le
+4
 
-département auquel est rattaché l'Etablissement cantonal d'assurance
+Le département auquel est rattaché l'Etablissement cantonal d'assurance
 immobilière et de prévention (dénommé ci-après : "le Département") est
 habilité à apporter des modifications mineures aux limites des
 arrondissements.
@@ -507,11 +507,6 @@ et normes en vigueur au moment de l'établissement du dossier
 N°
 
 Titre du document
-I.
-
-1
-
-9)
 
 Auteur
 
@@ -521,7 +516,8 @@ AEAI
 
 1-15fr
 
-Protection contre les incendies
+I.9) Protection contre les incendies
+1
 
 Norme de protection incendie
 Directives de protection incendie
@@ -586,8 +582,8 @@ AEAI
 
 9
 
-Signalisation des voies d'évacuation – Eclairage de sécurité –
-Alimentation de sécurité
+Signalisation des voies d'évacuation – Eclairage de
+sécurité – Alimentation de sécurité
 
 AEAI
 
@@ -688,7 +684,6 @@ Répertoire "Autres dispositions"
 AEAI
 
 40-15fr
-
 10
 
 871.11
@@ -697,7 +692,8 @@ II. Protection contre les dangers naturels
 1. Actions sur les structures porteuses
 22
 
-L'ensemble des normes sur les structures porteuses
+L'ensemble des normes sur les structures
+porteuses
 
 SIA
 
@@ -722,25 +718,31 @@ Norme 469
 
 25
 
-Vérification de la sécurité parasismique des bâtiments
-existants
+Vérification de la
+bâtiments existants
 
 SIA
 
 Norme 2018
 
+sécurité
+
+parasismique
+
+des
+
 2. Autres recommandations
 26
 
-Recommandations "Protection des objets contre les dangers
-naturels gravitationnels"
+Recommandations "Protection des objets contre les
+dangers naturels gravitationnels"
 
 AEAI
 
 27
 
-Recommandations "Protection des objets contre les dangers
-naturels météorologiques"
+Recommandations "Protection des objets contre les
+dangers naturels météorologiques"
 
 AEAI
 
@@ -756,7 +758,8 @@ Evacuation des eaux des biens-fonds
 
 SN 592000
 
-3. Normes relatives aux produits de constructions
+3. Normes relatives aux produits de
+constructions
 30
 
 Façades
@@ -799,8 +802,8 @@ Norme 271
 
 AEAI : Association des établissements cantonaux d'assurance incendie
 SIA : Société suisse des ingénieurs et des architectes
-Les normes, directives et recommandations de l'AEAI peuvent être consultées sur le site
-http://bsvonline.vkf.ch ou auprès de l'ECA Jura.
+Les normes, directives et recommandations de l'AEAI peuvent être consultées sur le
+site http://bsvonline.vkf.ch ou auprès de l'ECA Jura.
 
 11
 
@@ -824,9 +827,9 @@ Fréquences
 
 I.
 
-Installations servant au chauffage de locaux, à
-la préparation d'eau chaude et à la cuisson
-(sans cuisinières à gaz)
+Installations servant au chauffage de
+locaux, à la préparation d'eau chaude et à
+la cuisson (sans cuisinières à gaz)
 
 1.
 
@@ -863,26 +866,22 @@ Installations de chauffage à tirage naturel
 
 2.2
 
-Installations de chauffage avec régulation des gaz
-de combustion
+Installations de chauffage avec régulation des
+gaz de combustion
 
 2 fois par an
 
 2.3
 
-Installations d'appoint (cheminée
+Installations d'appoint (cheminée de salon,
 fourneaux-cheminées, etc.)
 
 1 fois par an*
 
-de
+*) en cas d'exploitation purement occasion-
 
-salon,
-
-*)
-
-en cas d'exploitation purement occasionnelle : d'entente avec le propriétaire ou l'exploitant
-de l'immeuble
+nelle : d'entente avec le propriétaire ou
+l'exploitant de l'immeuble
 3.
 
 Installations à combustibles gazeux
@@ -904,7 +903,6 @@ Installations avec brûleur à air pulsé > 70 kW
 Installations avec brûleur atmosphérique
 
 1 fois tous les 2 ans
-
 12
 
 871.11
@@ -914,22 +912,27 @@ Installations avec brûleur atmosphérique
 Installations de chauffage à plusieurs
 combustibles
 Les fréquences de nettoyage indiquées sous
-chiffres I.1, I.2 et I.3 sont applicables par analogie
-en fonction de la durée d'exploitation de
-l'installation avec chacun des combustibles.
+chiffres I.1, I.2 et I.3 sont applicables par
+analogie en fonction de la durée d'exploitation
+de
+l'installation
+avec
+chacun
+des
+combustibles.
 
 II.
 
-Installations de chauffage professionnelles et
-industrielles
+Installations de chauffage professionnelles
+et industrielles
 Il s'agit des installations de chauffage qui ne
 tombent pas sous les catégories précitées
 (fumoirs, chaudrons de fromagerie, fours à
-pâtisserie, chaudières à vapeur, étuves à émailler,
-installations de séchage, etc.).
+pâtisserie, chaudières à vapeur, étuves à
+émailler, installations de séchage, etc.).
 Les fréquences de contrôle et de nettoyage
-doivent être fixées d'entente avec la direction de
-l'exploitation.
+doivent être fixées d'entente avec la direction
+de l'exploitation.
 
 13
 
@@ -940,14 +943,14 @@ Taxe de base, taxes par objet, taxe selon le temps effectif et
 salaire horaire
 
 I. Taxe de base
-La taxe de base correspond à dix-sept minutes selon le salaire horaire du maître
-ramoneur.
-Pour les immeubles avec chauffages individuels pouvant être nettoyés en une seule
-opération, la taxe de base s’élève à cinq minutes par appartement, mais au moins à
-dix-sept minutes par immeuble.
+La taxe de base correspond à dix-sept minutes selon le salaire horaire du
+maître ramoneur.
+Pour les immeubles avec chauffages individuels pouvant être nettoyés en
+une seule opération, la taxe de base s’élève à cinq minutes par appartement,
+mais au moins à dix-sept minutes par immeuble.
 II. Taxes par objet et taxe selon le temps effectif
-1. Chauffages centraux (conduits de fumée, quelle que soit leur longueur, et
-tuyaux de raccordement jusqu’à 3 m de longueur inclus )
+1. Chauffages centraux (conduits de fumée, quelle que soit leur longueur,
+et tuyaux de raccordement jusqu’à 3 m de longueur inclus )
 Chaudière
 
 Puissance en kW
@@ -1045,6 +1048,9 @@ Jusqu'à
 
 190
 
+14
+
+871.11
 450.1
 
 - 500
@@ -1057,9 +1063,6 @@ Jusqu'à
 
 210
 
-14
-
-871.11
 600.1
 
 - 700
@@ -1107,12 +1110,12 @@ A partir de
 
 Nettoyages des installations de filtrage
 
+temps effectif
+
 2.
 
-Cuisinières, poêles en faïence et fours à chauffage central avec 3
-carneaux
-
-temps effectif
+Cuisinières, poêles en faïence et fours à chauffage central avec
+3 carneaux
 
 Jusqu'à
 
@@ -1138,9 +1141,9 @@ Majoration pour four à rôtir
 
 3.
 
-Fourneaux, fourneaux à banc, fourneaux portatifs,
-fourneaux en faïence, fourneaux de bain, fours et
-installations similaires
+Fourneaux, fourneaux à banc, fourneaux
+portatifs, fourneaux en faïence, fourneaux de
+bain, fours et installations similaires
 
 Taxe de base avec un carneau
 
@@ -1165,16 +1168,17 @@ Taxe de base avec 3 trous de cuisson
 10
 
 Majoration pour chaque trou supplémentaire
-( sont considérés comme trous de cuisson le four, le bain-marie
-amovible ou fixe et les plaques de cuisson)
+( sont considérés comme trous de cuisson le four, le bainmarie amovible ou fixe et les plaques de cuisson)
 
 4
 
+15
+
+871.11
 Majoration pour chauffe-eau et bouilleur intégrés
+5.
 
 4
-
-5.
 
 Cuisinières à plaques
 
@@ -1182,13 +1186,10 @@ Jusqu’à une surface de cuisinière de 30 dm2
 
 18
 
-Majoration pour chaque tranche de 10 dm2 supplémentaire
+Majoration pour chaque tranche de 10 dm 2 supplémentaire
 
 4
 
-15
-
-871.11
 Majoration pour chauffe-eau et bouilleur intégrés
 
 4
@@ -1226,24 +1227,25 @@ Pulseur d’air nécessaire à la combustion
 
 8.
 
-Cheminées de salon, fumoirs, chambres-fumoirs et
-installations similaires
+Cheminées de salon, fumoirs, chambres-fumoirs
+et installations similaires
 
 temps effectif
 
 Conduits de fumée et tuyaux
 
-Pour les chauffages centraux ( chiffre 1 ), le contrôle et le nettoyage des conduits de
-fumée, quelle que soit leur longueur, et des tuyaux de raccordement allant jusqu’à 3
-m de longueur sont compris dans le temps imparti. Pour les tuyaux de plus 3 m de
-longueur, la position 8.4 est applicable. Pour tous les chauffages centraux spéciaux
-( chiffre 2 ) et les fourneaux isolés ( chiffres 3 à 7 ), le contrôle et le nettoyage du
-conduit de fumée et des tuyaux de raccordement excédant 1 m de longueur sont
+Pour les chauffages centraux ( chiffre 1 ), le contrôle et le nettoyage des
+conduits de fumée, quelle que soit leur longueur, et des tuyaux de
+raccordement allant jusqu’à 3 m de longueur sont compris dans le temps
+imparti. Pour les tuyaux de plus 3 m de longueur, la position 8.4 est
+applicable. Pour tous les chauffages centraux spéciaux ( chiffre 2 ) et les
+fourneaux isolés ( chiffres 3 à 7 ), le contrôle et le nettoyage du conduit de
+fumée et des tuyaux de raccordement excédant 1 m de longueur sont
 facturés séparément.
 8.1
 
-Conduits de fumée (pour les installations thermiques mentionnées aux
-chiffres 2 à 7)
+Conduits de fumée (pour les installations thermiques mentionnées
+aux chiffres 2 à 7)
 
 Jusqu’à 9.00 m de longueur
 
@@ -1261,10 +1263,14 @@ Jusqu’à 9.00 m de longueur
 
 Conduits de fumée pénétrables
 
-Conduits de fumée dans lesquels le ramoneur doit pénétrer
-pour procéder au nettoyage
+Conduits de fumée dans lesquels le ramoneur doit
+pénétrer pour procéder au nettoyage
 
 temps effectif
+
+16
+
+871.11
 
 8.3
 
@@ -1274,9 +1280,9 @@ temps effectif
 
 8.4
 
-Tuyaux de raccordement excédant 1 m (pour les installations thermiques
-mentionnées aux chiffres 2 à 7) ou 3 m (pour les installations thermiques
-mentionnées au chiffre 1)
+Tuyaux de raccordement excédant 1 m (pour les installations
+thermiques mentionnées aux chiffres 2 à 7) ou 3 m (pour les
+installations thermiques mentionnées au chiffre 1)
 
 1.01 - 5.00 m de longueur
 
@@ -1291,10 +1297,6 @@ mentionnées au chiffre 1)
 
 temps effectif
 
-16
-
-871.11
-
 9.
 
 Installations de chauffage à gaz
@@ -1306,8 +1308,9 @@ temps effectif
 
 Installations industrielles
 
-Installations dans des exploitations artisanales, industrielles et
-similaires qui ne servent pas au chauffage de locaux
+Installations dans des exploitations artisanales,
+industrielles et similaires qui ne servent pas au chauffage
+de locaux
 
 temps effectif
 
@@ -1322,40 +1325,39 @@ temps effectif
 Nettoyage avec des produits alcalins
 
 Les coûts supplémentaires ne doivent pas excéder env. 50 % des coûts du
-nettoyage mécanique, sans compter la taxe de base. Dans ces coûts sont compris
-le temps de travail supplémentaire et le matériel.
+nettoyage mécanique, sans compter la taxe de base. Dans ces coûts sont
+compris le temps de travail supplémentaire et le matériel.
 III.8)
 
 Salaire horaire
 
-Le salaire horaire (sans TVA) déterminant pour le calcul de la taxe de base, des
-taxes par objet et de la taxe selon le temps effectif est le suivant :
+Le salaire horaire (sans TVA) déterminant pour le calcul de la taxe de base,
+des taxes par objet et de la taxe selon le temps effectif est le suivant :
 Par heure
 
 Par minute
 
-
+ Maîtres ramoneurs, employés
 
-Maîtres ramoneurs, employés
+Fr. 78.00
 
-Fr. 72.00
+Fr. 1.30
 
-Fr. 1.20
+ Apprentis (uniquement pour le
+travail selon le temps effectif)
 
-
+Fr. 26.40
 
-Apprentis (uniquement pour le travail
-selon le temps effectif)
+Fr. 0.44
 
-Fr. 24.00
+Le présent salaire horaire est arrêté à l'indice des prix à la consommation
+(IPC) de septembre 2020 : 98.5 points (décembre 2010 = 100).
+Le Département indexe, par voie d'arrêté, le salaire horaire en fonction de
+l'indice des prix à la consommation chaque fois que celui-ci a varié de 3 %
+depuis la dernière adaptation.
+17
 
-Fr. 0.40
-
-Le présent salaire horaire est arrêté à l'indice des prix à la consommation (IPC) de
-septembre 2012 : 99.3 points (décembre 2010 = 100).
-Le Département indexe, par voie d'arrêté, le salaire horaire en fonction de l'indice
-des prix à la consommation chaque fois que celui-ci a varié de 3 % depuis la
-dernière adaptation.
+871.11
 
 1)
 2)
@@ -1367,6 +1369,10 @@ dernière adaptation.
 
 7)
 
+8)
+
+9)
+
 RSJU 871.1
 RSJU 173.31
 RSJU 173.11
@@ -1377,17 +1383,9 @@ Nouvelle teneur selon le ch. XXIV de l'ordonnance du 29 mai 2012 modifiant les a
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
 Nouvelle teneur de l'annexe selon le ch. I de l'ordonnance du 6 novembre 2012, en
 vigueur depuis le 1er janvier 2013
-
-17
-
-871.11
-
-8)
-
-9)
-
 Nouvelle teneur selon le ch. I de l'ordonnance du 6 novembre 2012, en vigueur depuis le
-1er janvier 2013
+1er janvier 2013. Nouvelle teneur selon le ch. I de l'ordonnance du 8 décembre 2020, en
+vigueur depuis le 1er janvier 2021
 Nouvelle teneur selon le ch. I de l'ordonnance du 24 février 2015
 
 18
