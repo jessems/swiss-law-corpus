@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.410"
 title: "Verordnung über die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/182031/fr"
+version: "2021-01-01"
+source: "https://www.lexfind.ch/tolv/194800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32190"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant le traitement des employés de
 l'Etat du Valais *
-du 10.07.1997 (état 01.01.2020)
+du 10.07.1997 (état 01.01.2021)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 de la Constitution cantonale;
@@ -639,9 +639,17 @@ Congé paternité
 
 Un congé paternité de dix jours ouvrables est accordé sur présentation de
 la copie de l'extrait de naissance ou de la reconnaissance en paternité, à
-prendre dans les deux mois qui suivent la date de l’accouchement ou le retour de l’enfant au domicile familial en cas d’hospitalisation prolongée de
-celui-ci.
+prendre dans les six mois qui suivent la date de l’accouchement ou le retour de l’enfant au domicile familial en cas d’hospitalisation prolongée de
+celui-ci. *
 1
+
+Ces jours peuvent se prendre sous forme de semaines ou par jours isolés
+en tenant compte dans la mesure du possible de l'organisation de l'entité. *
+2
+
+L'indemnité de la caisse de compensation appartient à l'employeur qui
+poursuit le versement du traitement dans sa totalité. *
+3
 
 Art. 26
 
@@ -675,15 +683,15 @@ Cette mesure peut être cumulée avec celle prévue à l’article 42e de la
 présente ordonnance. *
 5
 
+12
+
+172.410
 Art. 26b * Réduction de l’horaire hebdomadaire de travail sans réduction
 de traitement
 Dès le début de l’âge flexible de la retraite, anticipé de 2 ans pour le personnel des établissements pénitentiaires et de la police cantonale, l’employé bénéficie d’une réduction d’une heure de l’horaire hebdomadaire
 (pour un temps plein). Ce droit s’exerce pro rata temporis pour les employés à temps partiel.
 1
 
-12
-
-172.410
 Cette réduction est octroyée au plus tard jusqu’à l’âge légal AVS, anticipé
 de 2 ans pour le personnel des établissements pénitentiaires et de la police
 cantonale.
@@ -724,6 +732,9 @@ supplémentaires, celles-ci doivent être compensées en jours, demi-jours ou
 sous forme d'heures éparses. *
 1
 
+13
+
+172.410
 Au cas où ces heures supplémentaires ne peuvent être compensées par
 des congés équivalents, celles-ci sont indemnisées par heure, à 125 pourcent du traitement converti à l'heure. Toutefois, un maximum de 100 heures
 supplémentaires sera indemnisé. L'indemnisation se fait lors de la cessation des rapports de service ou, sur décision du Conseil d'Etat, exceptionnellement au cours de l'activité. *
@@ -732,9 +743,6 @@ supplémentaires sera indemnisé. L'indemnisation se fait lors de la cessation d
 Au 31 décembre de chaque année, les heures supplémentaires dépassant 100 heures sont supprimées. *
 3
 
-13
-
-172.410
 Pour les employés rangés dans les classes de traitement 1 à 6, les
 heures supplémentaires ne peuvent être compensées que par des
 congés. *
@@ -773,16 +781,16 @@ de travailler la nuit, le dimanche et les jours fériés sont réglées de la ma
 
 a) * service de nuit, douze francs par heure;
 b) * service du dimanche et des jours fériés, six francs par heure.
+
+14
+
+172.410
 Les indemnités spéciales servies au personnel infirmier et au personnel
 de maison du centre médico-éducatif de La Castalie dont la fonction comporte l'obligation de travailler la nuit, le dimanche et les jours fériés sont réglées de la manière suivante: *
 3
 
 a) * service de nuit, sept francs par heure;
 b) * service du dimanche et des jours fériés, six francs par heure.
-
-14
-
-172.410
 Le travail de nuit est celui qui se fait entre 20 heures et 6 heures, dès 18
 heures le samedi, dimanche et jour férié. Le travail du dimanche et des
 jours fériés est celui qui s'effectue entre le samedi ou veille de fête à 18
@@ -822,6 +830,9 @@ de travail ordinaire (semaine) et de 48 francs par jour entier (24 heures) duran
 est de six francs par heure. *
 1
 
+15
+
+172.410
 Le temps d'intervention, y compris le temps de déplacement, est compensé en congé à raison de 125 pour cent dans la mesure où les besoins du
 service le permettent. Si tel n'est pas le cas, ce temps est indemnisé à 125
 pour cent du traitement.
@@ -830,9 +841,6 @@ pour cent du traitement.
 Les diverses indemnités concernant le service de piquet sont comptabilisées également en cas d'intervention pendant le service de piquet. *
 3
 
-15
-
-172.410
 Les modalités de paiement des indemnités sont arrêtées par le Département en charge des finances cantonales. *
 4
 
@@ -881,6 +889,9 @@ La gratuité pour l'ensemble des repas est également accordée au personnel éd
 Cette manière de faire est applicable à tous les établissements hospitaliers cantonaux et sert de référence pour les institutions privées subventionnées par l'Etat.
 5
 
+16
+
+172.410
 Art. 31
 
 Indemnités pour activités en dehors du temps normal de travail
@@ -889,9 +900,6 @@ Sont considérés comme étant en dehors de l'horaire normal de travail
 tous les jours de congé officiel. *
 1
 
-16
-
-172.410
 Toute indemnité est supprimée aux employés appelés à accomplir, pendant l'horaire normal de travail, des tâches ne figurant pas dans leur cahier
 des charges. L'indemnité à verser aux employés de l'Etat pour des tâches
 ne figurant pas dans leur cahier des charges et accomplies en dehors de
@@ -930,6 +938,9 @@ Est considéré comme chef-expert, l’employé responsable de tous les experts 
 département concerné.
 3
 
+17
+
+172.410
 Art. 32a * b) Expert, chef-expert ou chargé de cours pour la formation
 professionnelle
 L’employé désigné par décision du chef du département en charge de la
@@ -940,9 +951,6 @@ le temps de travail, dans une mesure compatible avec la bonne marche du
 service. Aucune indemnité ne lui est versée. *
 1
 
-17
-
-172.410
 L’employé désigné comme expert, chef-expert ou chargé de cours dans le
 cadre d’une formation professionnelle de base qui accomplit cette tâche en
 dehors de son temps de travail, bénéficie des indemnités fixées par décision du Conseil d’Etat. Aucune heure ne lui est accordée comme temps de
@@ -981,6 +989,9 @@ Demeurent réservées les dispositions du règlement sur le temps de travail, re
 spéciales relatives à certaines catégories de personnel.
 2
 
+18
+
+172.410
 Art. 33a * Gestion du temps de travail, des absences, horaire variable
 La gestion du temps de travail et des absences des employés est assurée
 par les chefs de service et les supérieurs directs avec le soutien du SRH.
@@ -989,9 +1000,6 @@ par les chefs de service et les supérieurs directs avec le soutien du SRH.
 Le Conseil d’Etat arrête, par voie de règlement, les dispositions nécessaires.
 2
 
-18
-
-172.410
 Art. 33b * Heures variables
 Lors du décès d'un employé le solde des heures variables est payé à 100
 pour cent.
@@ -1043,6 +1051,9 @@ cantonale *
 
 32 jours
 
+19
+
+172.410
 Pour l’employé engagé à temps partiel, le nombre annuel de jours de vacances est proportionnel à son taux d’activité. *
 2
 
@@ -1051,9 +1062,6 @@ moins dix jours de vacances consécutifs. Une exception à cette règle doit
 faire l'objet d'une demande au chef de service. *
 3
 
-19
-
-172.410
 Les vacances doivent être prises durant l'année calendaire (du 1 er janvier
 au 31 décembre). Lorsque, en raison de circonstances exceptionnelles, les
 vacances ne peuvent pas être prises durant cette période, elles sont reportées au plus tard jusqu'au 30 avril de l'année suivante. Le solde des vacances de l'année non prises au 30 avril de l'année suivante est abandonné
@@ -1097,13 +1105,29 @@ aux vacances sera opérée à partir du 60ème jour, samedis, dimanches et
 jours fériés compris.
 4
 
+20
+
+172.410
 En cas de congé non payé, une réduction proportionnelle du droit aux vacances sera opérée à partir du 1 er jour d’absence, samedis, dimanches et
 jours fériés compris.
 5
 
-20
+6
 
-172.410
+Il n'y a pas de réduction des vacances si: *
+
+a)
+b)
+c)
+d)
+
+une employée, en raison d’une grossesse, est empêchée de travailler
+pendant deux mois au plus;
+une employée a pris un congé de maternité;
+un employé a pris un congé de paternité, ou
+un employé a bénéficié d’un congé de prise en charge au sens de
+l’article 37b.
+
 Art. 36b * Prise, interruption et déplacement des vacances
 L'employé qui est malade ou qui a un accident pendant ses vacances,
 doit présenter un certificat médical dès son 1 er jour de maladie ou d’accident. Dans ce cas, les vacances sont considérées comme interrompues.
@@ -1126,41 +1150,32 @@ Des congés spéciaux, à prendre en relation avec l’événement, sont accord�
 
 a)
 
-b)
-
-c)
-
-d)
-
 décès:
-1.
-cinq jours: conjoint, partenaire, son enfant,
+1. * cinq jours: conjoint, partenaire enregistré, concubin, son enfant,
 2.
 trois jours: père, mère,
 3.
 deux jours: frère, sœur, beau-père, belle-mère;
-décès, si l'ensevelissement a lieu un jour ouvrable:
-1.
-un jour: petit-enfant, grand-parent, arrière-grand-parent, beaufrère, belle-sœur, oncle, tante, neveu, nièce,
-2.
-demi-jour: cousin(e) 1er degré, parrain, marraine, filleul(e);
-mariage:
-1.
-six jours ouvrables: son propre mariage (à prendre au plus tard
-une année après le mariage civil),
-2.
-un jour: mariage d'un ascendant ou d'un descendant (enfant et
-petit-enfant, frère ou soeur, beau-frère ou belle-soeur), à condition que la cérémonie ait lieu un jour ouvrable;
-déménagement de la résidence principale: un jour ouvrable.
-
-Pour les cas de maladie ou d'accident d'un proche, le chef de service est
-compétent pour accorder un congé ne dépassant pas cinq jours ouvrables,
-pour une seule et même maladie ou accident. Ce nombre de jour est déterminé selon les besoins et la gravité de la maladie ou de l'accident. Toutefois, un maximum de dix jours par année peut être accordé à un employé. *
-2
-
+b) * décès, si l'ensevelissement a lieu un jour de travail:
+1. * un jour: petit-enfant, grand-parent, arrière-grand-parent, beaufrère, belle-sœur, oncle, tante, neveu, nièce, beau-fils, belle-fille,
+gendre, bru,
 21
 
 172.410
+2.
+demi-jour: cousin(e) 1er degré, parrain, marraine, filleul(e);
+c) * mariage civil/partenariat enregistré:
+1. * six jours de travail à prendre dans les douze mois qui suivent
+son propre mariage civil/partenariat enregistré,
+2. * un jour de travail: mariage civil/partenariat enregistré d'un parent jusqu'au deuxième degré inclus, à condition que la cérémonie ait lieu un jour de travail;
+d) * déménagement de la résidence principale au maximum une fois par
+année: un jour de travail;
+e) * pour les cas particuliers (notamment événement à l'étranger), le chef
+du Département décide.
+2
+
+…*
+
 3
 
 Tous les autres congés sont déduits des congés règlementaires.
@@ -1175,15 +1190,30 @@ considérées comme concubins, les personnes vivant en couple sous le
 même toit. *
 5
 
-Art. 37a * Enterrement d'un collègue de service ou d'un membre de la famille proche d'un collègue de service
+Art. 37a * Congé pour la prise en charge de proches *
+Pour les cas de maladie ou d'accident d'un membre de la famille ou du
+partenaire, le chef de service est compétent pour accorder un congé ne dépassant pas cinq jours ouvrables, pour une seule et même maladie ou accident. Ce nombre de jours est déterminé selon les besoins et la gravité de la
+maladie ou de l'accident. Toutefois, un maximum de dix jours par année
+peut être accordé à un employé au cas où plusieurs maladies ou accidents
+d'un ou des proches devaient se présenter au cours d'une même année. *
+1
+
+2
+
+22
+
+…*
+
+172.410
+Art. 37c * Enterrement d'un collègue de service ou d'un membre de la famille proche d'un collègue de service
 Lors de l’enterrement d'un collègue de service ou d'un membre de la famille proche de ce dernier, le chef de service est responsable de désigner
 les employés qui s'y rendront. Dans ce cas, la durée effective de l'enterre ment ainsi que le temps de déplacement peuvent être comptabilisés quelle
-que soit l'heure de l'ensevelissement, jusqu'à concurrence de la durée ordinaire d'une journée de travail (8h24). *
+que soit l'heure de l'ensevelissement, jusqu'à concurrence de la durée ordinaire d'une journée de travail (8h24).
 1
 
 Si un employé décide de son propre gré de se rendre à l'ensevelissement
 d'un collègue de service, le temps s'y référant sera décompté de son solde
-du temps de travail mobile. *
+du temps de travail mobile.
 2
 
 Art. 38
@@ -1212,9 +1242,6 @@ considérable, il sera opéré une réduction adéquate du taux d'activité, ave
 réduction correspondante du traitement. *
 5
 
-22
-
-172.410
 Par voie de directives, le Conseil d'Etat règle le détail de l'application des
 dispositions susmentionnées. *
 6
@@ -1226,6 +1253,9 @@ travail mis en place par l'Etat du Valais et qu'il participe en qualité de repr
 sont considérées comme temps de travail. *
 1
 
+23
+
+172.410
 Le Conseil d'Etat accorde des congés payés jusqu`à cinq jours au maximum par année aux présidents des associations de personnel et à leurs
 remplaçants et jusqu'à trois jours au maximum pour les autres membres
 des comités des associations de personnel affiliées à la Fédération.
@@ -1267,14 +1297,10 @@ Le Chef de service est compétent pour l’octroi de congés payés spéciaux
 1
 
 a)
-
-participation à une formation au niveau cantonal ou national;
-23
-
-172.410
 b)
 c)
 
+participation à une formation au niveau cantonal ou national;
 accomplissement d'une inspection de matériel et d'installation de lutte
 contre le feu, ordonnée par l'Etat;
 participation à un cours communal de sapeurs-pompiers organisé par
@@ -1289,6 +1315,9 @@ doivent faire l’objet d’une demande de congé ordinaire, à faire valoir sur
 vacances, en tenant compte des besoins et des exigences du service.
 3
 
+24
+
+172.410
 Art. 41
 1
 
@@ -1322,9 +1351,6 @@ payé (assurance-accident, éventuellement prévoyance professionnelle,
 etc.). *
 5
 
-24
-
-172.410
 Art. 41a * Congé parental
 Les employés parents d’enfants de 0 à 12 ans ont droit à un congé parental sans traitement de dix jours maximum par année (prorata temporis).
 1
@@ -1341,6 +1367,9 @@ La reconnaissance de la fidélité des collaborateurs en activité ou mis au
 bénéfice de la retraite fait l’objet d’une ordonnance spécifique. *
 1
 
+25
+
+172.410
 2
 
 …*
@@ -1371,7 +1400,7 @@ pendant la 1er année
 
 6 mois
 
-pendant la 2 année
+pendant la 2e année
 
 8 mois
 
@@ -1384,7 +1413,6 @@ pendant la 3 année
 13 1/2 mois
 
 e
-e
 
 e
 
@@ -1393,9 +1421,6 @@ moins, le traitement est égal à la moitié de la durée totale d'engagement,
 telle que fixée dans la décision d’engagement.
 2
 
-25
-
-172.410
 Art. 42c * Rapports avec les rentes AI
 Lorsque l’employé bénéficie d’une rente de l’assurance invalidité fédérale
 (AI) le traitement est réduit ou supprimé en conséquence.
@@ -1405,13 +1430,9 @@ En cas d’attribution des rentes de l’AI avec effet rétroactif l’Etat du V
 peut exiger le versement de ces rentes dans la mesure où il a servi un traitement durant la période concernée.
 2
 
-Art. 42d * Affiliation à l’institution de prévoyance
-L’assurance pour les prestations de retraite débute le 1er janvier de l’année qui suit le 21ème anniversaire.
-1
+26
 
-L’obligation d’affiliation est fondée lorsque le traitement annuel est supérieur au salaire minimum selon l’article 2 LPP. Les dispositions du règlement de base de CPVAL s’appliquent.
-2
-
+172.410
 Art. 42e * Renoncement à un poste avec reprise d’un poste de niveau inférieur
 Dans le cadre de la mobilité professionnelle l’employé a la possibilité de
 renoncer à son poste, au plus tôt dès le début de l’âge flexible de la retraite, anticipé de 2 ans pour le personnel des établissements pénitentiaires
@@ -1438,12 +1459,19 @@ l’employé poursuit son activité professionnelle après ces 3 années ou aude
 conditions liées au nouveau poste prendront effet.
 5
 
-26
-
-172.410
 Cette mesure peut être cumulée avec celle prévue à l’article 26 de la pré sente ordonnance.
 6
 
+Art. 42d * Affiliation à l’institution de prévoyance
+L’assurance pour les prestations de retraite débute le 1er janvier de l’année qui suit le 21ème anniversaire.
+1
+
+L’obligation d’affiliation est fondée lorsque le traitement annuel est supérieur au salaire minimum selon l’article 2 LPP. Les dispositions du règlement de base de CPVAL s’appliquent.
+2
+
+27
+
+172.410
 8 Dispositions transitoires et finales
 Art. 43
 
@@ -1490,22 +1518,22 @@ Dispositions particulières
 Le Conseil d'Etat peut prévoir, pour certains services spécifiques, des dispositions particulières concernant la procédure d'appréciation des prestations et du comportement.
 1
 
-27
-
-172.410
 Art. 45
 1
+
+28
 
 Entrée en vigueur
 
 La présente ordonnance sera publiée au Bulletin officiel.
 
+172.410
 Elle entre en vigueur au 1er janvier 1998, à l'exception des articles 14 à 23
 concernant le correctif, l'augmentation progressive liée à la prestation, la
 prime de performance, et les paliers d'attente, pour lesquels l'entrée en vigueur est fixée au 1er janvier 1999.
 2
 
-28
+29
 
 172.410
 
@@ -1711,6 +1739,8 @@ Art. 12 al. 1, b)
 Art. 12 al. 1, c)
 Art. 12 al. 1, d)
 
+30
+
 modifié
 modifié
 introduit
@@ -1774,8 +1804,6 @@ BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
-
-29
 
 172.410
 Décision
@@ -2030,8 +2058,6 @@ introduit
 modifié
 modifié
 
-30
-
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
@@ -2067,6 +2093,8 @@ BO/Abl. 17/2008
 BO/Abl. 17/2008
 BO/Abl. 26/2008
 BO/Abl. 26/2008
+
+31
 
 172.410
 Décision
@@ -2099,12 +2127,6 @@ vigueur
 01.01.2011
 01.01.2011
 01.07.2011
-
-Elément
-
-Modification
-
-Source publication
 
 22.06.2011
 22.06.2011
@@ -2140,83 +2162,6 @@ Art. 4 al. 2
 Art. 4 al. 3
 Art. 4 al. 4
 Art. 5a
-
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-
-BO/Abl. 26/2008
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 52/2010
-BO/Abl. 26/2011
-
-modifié
-titre modifié
-introduit
-introduit
-introduit
-révisé
-totalement
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
 
 22.06.2011
 22.06.2011
@@ -2323,42 +2268,124 @@ Art. 24 al. 5
 Art. 24 al. 6
 Art. 25 al. 3
 
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
+32
+
+Elément
+
+Modification
+
+Source publication
+
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
+BO/Abl. 52/2010
 BO/Abl. 26/2011
 
-31
+modifié
+titre modifié
+introduit
+introduit
+introduit
+révisé
+totalement
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
 
 172.410
 Décision
@@ -2564,42 +2591,42 @@ personnel des
 pénitentiaires et de
 la police cantonale"
 
-32
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
 
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
+33
 
 172.410
 Décision
@@ -2760,7 +2787,7 @@ Art. 40
 01.01.2020
 01.01.2020
 01.01.2020
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2020
 01.01.2020
@@ -2854,44 +2881,44 @@ modifié
 modifié
 modifié
 
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
-RO/AGS 2020-011
+34
 
-33
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
+RO/AGS 2020-011
 
 172.410
 Décision
@@ -2909,15 +2936,47 @@ vigueur
 18.12.2019
 18.12.2019
 18.12.2019
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 
 01.01.2020
 01.01.2020
 01.01.2020
 01.01.2020
+01.09.2020
 01.01.2020
-01.01.2020
-
-34
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 
 Elément
 
@@ -2939,8 +2998,25 @@ Art. 36b al. 2
 Art. 41 al. 2
 Art. 41 al. 4
 Art. 41a al. 2
-Art. 42d
 Art. 42e
+Art. 42d
+Art. 25f al. 1
+Art. 25f al. 2
+Art. 25f al. 3
+Art. 36a al. 6
+Art. 37 al. 1, a), 1.
+Art. 37 al. 1, b)
+Art. 37 al. 1, b), 1.
+Art. 37 al. 1, c)
+Art. 37 al. 1, c), 1.
+Art. 37 al. 1, c), 2.
+Art. 37 al. 1, d)
+Art. 37 al. 1, e)
+Art. 37 al. 2
+Art. 37a
+Art. 37a al. 1
+Art. 37a al. 2
+Art. 37c
 
 abrogé
 renommé
@@ -2954,6 +3030,23 @@ modifié
 modifié
 introduit
 introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+titre modifié
+modifié
+abrogé
+introduit
 
 RO/AGS 2020-011
 RO/AGS 2020-011
@@ -2961,6 +3054,25 @@ RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
 RO/AGS 2020-011
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+
+35
 
 172.410
 
@@ -3124,6 +3236,8 @@ Art. 12 al. 2
 01.01.2007
 01.01.2007
 
+36
+
 Modification
 
 Source publication
@@ -3228,8 +3342,6 @@ BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
 BO/Abl. 49/2006
-
-35
 
 172.410
 Elément
@@ -3485,8 +3597,6 @@ modifié
 introduit
 modifié
 
-36
-
 BO/Abl. 49/2006
 BO/Abl. 26/2011
 BO/Abl. 26/2011
@@ -3521,6 +3631,8 @@ BO/Abl. 17/2008
 BO/Abl. 26/2011
 BO/Abl. 17/2008
 BO/Abl. 26/2011
+
+37
 
 172.410
 Elément
@@ -3544,58 +3656,14 @@ vigueur
 01.07.2005
 01.07.2011
 
-Modification
-
-Source publication
-BO/Abl. 28/2005
-BO/Abl. 26/2011
-BO/Abl. 28/2005
-BO/Abl. 26/2011
-
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.01.2020
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.07.2011
-01.01.2000
-
-introduit
-modifié
-introduit
-révisé
-totalement
-modifié
-introduit
-introduit
-introduit
-introduit
-titre modifié
-modifié
-modifié
-abrogé
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-
 Art. 25b al. 2
 Art. 25c
 Art. 25d
 Art. 25e
 Art. 25f
+Art. 25f al. 1
+Art. 25f al. 2
+Art. 25f al. 3
 Art. 26
 Art. 26 al. 1
 Art. 26 al. 1
@@ -3613,6 +3681,9 @@ Art. 27 al. 2
 22.06.2011
 22.06.2011
 22.06.2011
+23.12.2020
+23.12.2020
+23.12.2020
 18.12.2019
 22.06.2011
 18.12.2019
@@ -3655,9 +3726,6 @@ Art. 29 al. 3
 Art. 29 al. 3, a)
 Art. 29 al. 3, b)
 Art. 29 al. 4
-Art. 29 al. 5
-Art. 29 al. 5
-Art. 29a
 
 27.06.2001
 22.12.2004
@@ -3689,9 +3757,61 @@ Art. 29a
 22.12.2010
 22.12.2010
 22.12.2010
-22.12.2010
-18.12.2019
-17.01.2001
+
+38
+
+Modification
+
+Source publication
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+BO/Abl. 28/2005
+BO/Abl. 26/2011
+
+01.01.2020
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2020
+01.07.2011
+01.01.2020
+01.07.2011
+01.01.2020
+01.01.2020
+01.01.2020
+01.01.2020
+01.09.2020
+01.07.2011
+01.01.2000
+
+introduit
+modifié
+introduit
+révisé
+totalement
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
 
 24.08.2001
 01.01.2005
@@ -3723,9 +3843,6 @@ Art. 29a
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2020
-01.01.2001
 
 modifié
 modifié
@@ -3757,15 +3874,15 @@ modifié
 introduit
 introduit
 introduit
-introduit
-modifié
-introduit
 
 RO/AGS 2020-011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
 RO/AGS 2020-011
 BO/Abl. 26/2011
 RO/AGS 2020-011
@@ -3808,17 +3925,15 @@ BO/Abl. 52/2010
 BO/Abl. 52/2010
 BO/Abl. 52/2010
 BO/Abl. 52/2010
-BO/Abl. 52/2010
-RO/AGS 2020-011
-BO/Abl. 5/2001
-
-37
 
 172.410
 Elément
 
 Décision
 
+Art. 29 al. 5
+Art. 29 al. 5
+Art. 29a
 Art. 29b
 Art. 29b al. 1
 Art. 29b al. 3
@@ -3832,6 +3947,9 @@ Art. 31 al. 3
 Art. 31 al. 4
 Art. 32
 
+22.12.2010
+18.12.2019
+17.01.2001
 17.01.2001
 23.04.2008
 23.04.2008
@@ -3847,6 +3965,9 @@ Art. 32
 
 Entrée en
 vigueur
+01.01.2011
+01.01.2020
+01.01.2001
 01.01.2001
 01.07.2008
 01.07.2008
@@ -3859,6 +3980,73 @@ vigueur
 01.07.2011
 01.07.2011
 01.07.2011
+
+Modification
+
+Source publication
+BO/Abl. 52/2010
+RO/AGS 2020-011
+BO/Abl. 5/2001
+BO/Abl. 5/2001
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 26/2008
+BO/Abl. 52/2010
+RO/AGS 2020-011
+BO/Abl. 26/2011
+RO/AGS 2020-011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2020
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2005
+01.07.2011
+01.01.2012
+01.01.2012
+
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+révisé
+totalement
+modifié
+introduit
+modifié
+introduit
+révisé
+totalement
+introduit
+introduit
+modifié
+titre modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 
 Art. 32 al. 1
 Art. 32a
@@ -3920,70 +4108,6 @@ la police cantonale"
 22.06.2011
 22.06.2011
 22.06.2011
-
-38
-
-Modification
-
-Source publication
-BO/Abl. 5/2001
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 26/2008
-BO/Abl. 52/2010
-RO/AGS 2020-011
-BO/Abl. 26/2011
-RO/AGS 2020-011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2020
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2005
-01.07.2011
-01.01.2012
-01.01.2012
-
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-révisé
-totalement
-modifié
-introduit
-modifié
-introduit
-révisé
-totalement
-introduit
-introduit
-modifié
-titre modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-
 22.06.2011
 
 01.01.2012
@@ -4026,20 +4150,12 @@ BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 
+39
+
 172.410
 Elément
 
 Décision
-
-Modification
-
-Source publication
-
-18.12.2019
-
-Entrée en
-vigueur
-01.01.2020
 
 Art. 36 al. 1,
 Tableau, "dès 57
@@ -4063,18 +4179,32 @@ Art. 36 al. 7
 Art. 36 al. 8
 Art. 36 al. 8
 Art. 36a
+Art. 36a al. 6
 Art. 36b
 Art. 36b al. 2
 Art. 37 al. 1
 Art. 37 al. 1
+Art. 37 al. 1, a), 1.
+Art. 37 al. 1, b)
+Art. 37 al. 1, b), 1.
+Art. 37 al. 1, c)
+Art. 37 al. 1, c), 1.
+Art. 37 al. 1, c), 2.
+Art. 37 al. 1, d)
+Art. 37 al. 1, e)
+Art. 37 al. 2
 Art. 37 al. 2
 Art. 37 al. 2
 Art. 37 al. 4
 Art. 37 al. 4
 Art. 37 al. 5
 Art. 37a
+Art. 37a
+Art. 37a al. 1
 Art. 37a al. 1
 Art. 37a al. 2
+Art. 37a al. 2
+Art. 37c
 Art. 38 al. 1
 Art. 38 al. 1
 Art. 38 al. 2
@@ -4082,9 +4212,18 @@ Art. 38 al. 3
 Art. 38 al. 4
 Art. 38 al. 5
 Art. 38 al. 5
-Art. 38 al. 6
-Art. 38a
-Art. 38a
+
+40
+
+Modification
+
+Source publication
+
+18.12.2019
+
+Entrée en
+vigueur
+01.01.2020
 
 renommé
 
@@ -4103,25 +4242,36 @@ RO/AGS 2020-011
 24.01.2007
 22.06.2011
 22.06.2011
+23.12.2020
 22.06.2011
 18.12.2019
 24.01.2007
 22.06.2011
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
+23.12.2020
 24.01.2007
 22.06.2011
+23.12.2020
 24.01.2007
 22.06.2011
 22.06.2011
 24.01.2007
+23.12.2020
 22.06.2011
+23.12.2020
+22.06.2011
+23.12.2020
+23.12.2020
+27.09.2000
 22.06.2011
 27.09.2000
-22.06.2011
 27.09.2000
-27.09.2000
-27.09.2000
-27.09.2000
-22.06.2011
 27.09.2000
 27.09.2000
 22.06.2011
@@ -4139,28 +4289,86 @@ RO/AGS 2020-011
 01.01.2007
 01.07.2011
 01.07.2011
+01.01.2021
 01.07.2011
 01.01.2020
 01.01.2007
 01.07.2011
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
+01.01.2021
 01.01.2007
 01.07.2011
+01.01.2021
 01.01.2007
 01.07.2011
 01.07.2011
 01.01.2007
+01.01.2021
 01.07.2011
+01.01.2021
 01.07.2011
-13.10.2000
-01.07.2011
-13.10.2000
-13.10.2000
-13.10.2000
-13.10.2000
-01.07.2011
-13.10.2000
+01.01.2021
+01.01.2021
 13.10.2000
 01.07.2011
+13.10.2000
+13.10.2000
+13.10.2000
+13.10.2000
+01.07.2011
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+abrogé
+introduit
+abrogé
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
 
 BO/Abl. 26/2011
 BO/Abl. 26/2011
@@ -4175,97 +4383,58 @@ BO/Abl. 26/2011
 BO/Abl. 6/2007
 BO/Abl. 26/2011
 BO/Abl. 26/2011
+RO/AGS 2020-129
 BO/Abl. 26/2011
 RO/AGS 2020-011
 BO/Abl. 6/2007
 BO/Abl. 26/2011
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
+RO/AGS 2020-129
 BO/Abl. 6/2007
 BO/Abl. 26/2011
+RO/AGS 2020-129
 BO/Abl. 6/2007
 BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 6/2007
+RO/AGS 2020-129
 BO/Abl. 26/2011
+RO/AGS 2020-129
+BO/Abl. 26/2011
+RO/AGS 2020-129
+RO/AGS 2020-129
+BO/Abl. 41/2000
 BO/Abl. 26/2011
 BO/Abl. 41/2000
-BO/Abl. 26/2011
 BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 41/2000
-BO/Abl. 26/2011
 BO/Abl. 41/2000
 BO/Abl. 41/2000
 BO/Abl. 26/2011
 
-24.01.2007
-24.01.2007
-22.06.2011
-22.06.2011
-22.06.2011
-22.06.2011
-24.01.2007
-22.06.2011
-24.01.2007
+172.410
+Elément
+
+Décision
+
+Art. 38 al. 6
+Art. 38a
+Art. 38a
+
+27.09.2000
+27.09.2000
 22.06.2011
 
-01.01.2007
-01.01.2007
+Entrée en
+vigueur
+13.10.2000
+13.10.2000
 01.07.2011
-01.07.2011
-01.07.2011
-01.07.2011
-01.01.2007
-01.07.2011
-01.01.2007
-01.07.2011
-
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-introduit
-abrogé
-introduit
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-révisé
-totalement
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
 
 Art. 38a al. 1
 Art. 39 al. 1
@@ -4277,31 +4446,30 @@ Art. 39 al. 2
 Art. 39 al. 2
 Art. 39 al. 3
 Art. 39 al. 3
-
-BO/Abl. 6/2007
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-BO/Abl. 6/2007
-BO/Abl. 26/2011
-
-39
-
-172.410
-Elément
-
-Décision
-
 Art. 40
 
+24.01.2007
+24.01.2007
+22.06.2011
+22.06.2011
+22.06.2011
+22.06.2011
+24.01.2007
+22.06.2011
+24.01.2007
+22.06.2011
 22.06.2011
 
-Entrée en
-vigueur
+01.01.2007
+01.01.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.01.2007
+01.07.2011
+01.01.2007
+01.07.2011
 01.07.2011
 
 Art. 41 al. 1
@@ -4346,8 +4514,8 @@ Art. 42 al. 3
 Art. 42a
 Art. 42b
 Art. 42c
-Art. 42d
 Art. 42e
+Art. 42d
 Art. 43 al. 4
 
 22.06.2011
@@ -4366,16 +4534,28 @@ Art. 43 al. 4
 01.07.2011
 01.07.2011
 01.07.2011
-01.01.2020
+01.09.2020
 01.01.2020
 01.01.2008
-
-40
 
 Modification
 
 Source publication
 
+introduit
+introduit
+révisé
+totalement
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
 révisé
 totalement
 modifié
@@ -4400,6 +4580,19 @@ introduit
 introduit
 abrogé
 
+BO/Abl. 41/2000
+BO/Abl. 41/2000
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
+BO/Abl. 6/2007
+BO/Abl. 26/2011
 BO/Abl. 26/2011
 BO/Abl. 30/2005
 BO/Abl. 26/2011
@@ -4421,3 +4614,5 @@ BO/Abl. 26/2011
 RO/AGS 2020-011
 RO/AGS 2020-011
 BO/Abl. 49/2006
+
+41
